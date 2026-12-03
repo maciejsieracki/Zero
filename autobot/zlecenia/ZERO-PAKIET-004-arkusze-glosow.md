@@ -35,3 +35,6 @@ BAZA:          HEAD galezi roboczej
 OBIEG:         Operator -> Evaluator (10 punktow) -> Obrona przy zarzutach -> Final Control (per zarzut) -> Integration (osobny commit na temat, ECHO-042)
 
 RUNDA: w kolejce, Sonnet 5.5 (ECHO-042) (fala 1); rundy 1-3 z 3; licznik w rejestrze aktualizuje orkiestrator po zakonczeniu workflow
+
+
+ADNOTACJA ECHO-048 (2026-12-03): narzedzie docelowe Seedance 2.5 (16A; zastepuje Kling 4.0 w tresci wytworu); limit 5 rund, wznowienie od rundy 4, PASS z uwagami dla zarzutow czysto kosmetycznych po rundzie 3 (15A).
