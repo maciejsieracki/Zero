@@ -134,3 +134,8 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 - Właściciel: głos Marty brzmi jak w pudle z odbiciami; biuro jest wygłuszone. Nowe nagrania z ElevenLabs („Alicja”) nadal miały ten charakter — to cecha samego głosu/nagrania, nie miksu.
 - Poprawka: 4 kwestie Marty przepuszczone przez izolator głosu ElevenLabs (audio-isolation; krótkie dopełnione ciszą do 5,2 s, bo minimum to 4,6 s, potem obcięte do oryginalnej długości) → `media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/`; w miksie dodatkowo korekcja „pudła”: -4 dB w 400 Hz, +2 dB w 3,5 kHz. Pauzy bez zmian (synchronizacja ust zachowana).
 - Tło ciszej o 40% (×3 → ×1,8).
+
+## Ujęcie I v2 — wynik (2026-12-05)
+
+- Klip S2-I 9 s (0,6081 USD), prompt „dwójka z boku, dokładnie dwie osoby”. W kadrze tylko Tomek (z lewej, puste ręce) i Marta (z prawej, z raportem); szklane drzwi w tle zamknięte; mapa Polski. Błąd z v1 (podwójny Tomek) nie wystąpił.
+- Usta Marty (półprofil): zamknięte do ok. 2,8 s, ruch ok. 2,9–8,1 s — później i krócej niż kwestia (nowy plik `S2_MARTA_I_sluchaj` 6,64 s mowy). Ustawienie: kwestia od 2,6 s klipu (1,6 s po wycięciu zapasu), ostatnia klatka przytrzymana 0,4 s (`EXT` w skrypcie), żeby kwestia nie weszła w J. Po wycięciu zapasu 8,4 s; tło 41,29–49,69. Podgląd `S2_podglad_A-I.mp4` (49,76 s).

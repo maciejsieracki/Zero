@@ -31,7 +31,11 @@ U = {
     'G': (0, 5.0, 31.29, [(os.path.join(EF, 'S2_teczka_papiery.mp3'), 0.35, 2.84, False)]),
     'H': (0, 5.0, 36.29, [(os.path.join(EF, 'S2_szafa_zamkniecie.mp3'), 0.1, 2.90, False),
                           (os.path.join(EF, 'S2_raport_podanie.mp3'), 0.6, 3.95, False)]),
+    'I': (1.0, 8.4, 41.29, [(os.path.join(MC, 'S2_MARTA_I_sluchaj.mp3'), 0.67, 1.60, 'marta')]),
 }
+
+# przytrzymanie ostatniej klatki (s), gdy kwestia jest dluzsza niz ruch ust w klipie
+EXT = {'I': 0.4}
 
 
 def run(c):
@@ -56,7 +60,9 @@ for k, (zap, dl, t0, ev) in U.items():
         labs.append(f'[e{i}]')
     fc.append(''.join(labs) + f'amix=inputs={len(labs)}:normalize=0:duration=first[a]')
     o = os.path.join(OUT, f'S2-{k}_z_dzwiekiem.mp4')
-    run(cmd + ['-filter_complex', ';'.join(fc), '-map', '0:v', '-map', '[a]', '-t', str(dl), '-c:v', 'libx264', '-crf', '18',
+    if k in EXT:
+        fc.append(f'[0:v]tpad=stop_mode=clone:stop_duration={EXT[k]}[v]')
+    run(cmd + ['-filter_complex', ';'.join(fc), '-map', '[v]' if k in EXT else '0:v', '-map', '[a]', '-t', str(dl), '-c:v', 'libx264', '-crf', '18',
                '-preset', 'veryfast', '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-ac', '2', o])
     parts.append(o)
 lst = os.path.join(TMP, 'lista.txt')
