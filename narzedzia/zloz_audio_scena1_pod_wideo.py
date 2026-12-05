@@ -5,7 +5,7 @@ Kwestie ElevenLabs sa przyspieszane (atempo) tak, by miescily sie w oknie ruchu 
 import sys; sys.path.insert(0,'narzedzia')
 import zloz_audio_scen as Z
 H=Z.hist; T=Z.T; PH=Z.PHONE
-K04,K05,K06,K07=19,39,61,69
+K04,K05,K06,K07=19,39,61,66.5
 def dl(n,start,tempo,who,**k):
     return dict(path=H(n),start=start,tempo=tempo,kind='dialog',who=who,target=(-12 if n in Z.OVERRIDE else None),**k)
 ev=[
@@ -26,4 +26,4 @@ ev=[
  dl(17,K06+3.90,1.30,'KAROLINA'),
  Z.fx('S1_smiech_Karolina_krotki_delikatny',K07+2.7,target=-14),
 ]
-Z.build('media/scena1/SCENA1_audio_pod_wideo_v1.mp3',79,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,[],ev)
+Z.build('media/scena1/SCENA1_audio_pod_wideo_v2.mp3',76.5,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,[],ev)

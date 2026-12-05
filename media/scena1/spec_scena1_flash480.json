@@ -57,11 +57,12 @@
    "duration_s": 4,
    "generate_audio": false,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning on Nowy Swiat street in Warsaw. Image 1 shows the sweater. Close insert on the chest of a pale yellow cable-knit sweater with exactly ONE cartoon dinosaur in round glasses, clearly visible, centered. Soft golden light from the left, very slow push-in. Timing within this clip: at about 2 seconds the fabric moves slightly with a breath. No people's faces, no speech, no music, no text on the sweater."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning on Nowy Swiat street in Warsaw. Image 1 is Michal's pale yellow cable-knit sweater with ONE cartoon dinosaur in round glasses on the chest; Image 2 is Karolina's green jacket sleeve and bare hand. Close medium insert on Michal's chest, his face is out of frame. The dinosaur on the chest is clearly visible and centered. Soft golden light from the left, almost static camera with a very slow push-in. Timeline in seconds from the clip start: at about 0.6 seconds Karolina's hand in a green jacket sleeve, bare fingers without rings, enters from the right and takes hold of the yellow knit fabric right next to the dinosaur; from 1.2 to 3.5 seconds she gently pinches and tugs the sweater fabric next to the dinosaur, curiously and with amusement, as if inspecting the knit; the dinosaur stays fully visible the whole time. No speech, no music, no on-screen text."
    },
    "references": {
     "images": [
-     "../referencje/postacie/MICHAL_22_glowny.jpg"
+     "../referencje/postacie/MICHAL_22_glowny.jpg",
+     "../referencje/postacie/KAROLINA_19_glowny.jpg"
     ]
    }
   },
@@ -155,7 +156,7 @@
    "duration_s": 5,
    "generate_audio": false,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning on Nowy Swiat street in Warsaw. Image 3 shows the exact location, keep its architecture. Image 1 is Michal and Image 2 is Karolina. Wide shot from behind: they walk together along the low stone wall toward the university building. Michal always on the LEFT of the frame and Karolina always on the RIGHT. Michal wears the pale yellow cable-knit sweater with exactly ONE cartoon dinosaur in round glasses; Karolina has dark shoulder-length hair and a green jacket over a cream blouse, bare hands without rings. Static camera. Timing within this clip: at about 1.2 seconds Karolina turns back, looks at his sweater and laughs softly with a smile, Michal spreads his arms with a smile and does not laugh out loud. Nobody speaks. No music, no on-screen text."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning on Nowy Swiat street in Warsaw. Image 3 shows the exact location, keep its architecture. Image 1 is Michal and Image 2 is Karolina. Wide shot from behind: they walk together side by side along the low stone wall toward the university building, holding hands. Michal on the LEFT, Karolina on the RIGHT. Michal wears the pale yellow cable-knit sweater. On the BACK of the sweater, centered between the shoulder blades, there is one small flat cartoon dinosaur patch in round glasses, exactly the same size as the dinosaur on the front of the sweater, clearly visible in every frame from the first to the last, it never appears or disappears and never changes size. Karolina has dark shoulder-length hair and a green jacket. Static camera. Timing within this clip: at about 2.5 seconds Karolina turns her head back, looks at his sweater and laughs softly with a smile, Michal spreads his arms with a smile and does not laugh out loud. Nobody speaks. No music, no on-screen text."
    },
    "references": {
     "images": [
