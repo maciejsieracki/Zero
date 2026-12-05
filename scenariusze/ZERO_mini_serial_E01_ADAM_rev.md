@@ -1,6 +1,6 @@
 ZERO -- SERIAL
 ODCINEK 1: ADAM
-Format: ok. 60 minut
+Format: ok. 60 minut (w tym czołówka i Scena 15)
 Gatunek: Sci-Fi / Dramat społeczny
 Autor koncepcji: Maciej Sieracki
 
@@ -420,7 +420,7 @@ Chowa telefon. Wraca do monitorów.
 
 
 ---
-BLOK PRZESZŁOŚCI (2) -- WARSZAWA, KILKA LAT PO PRZYJEŹDZIE
+BLOK PRZESZŁOŚCI (2) -- WARSZAWA, OK. 11 LAT PO PRZYJEŹDZIE
 ---
 
 
@@ -1047,7 +1047,7 @@ Chowa go z powrotem. To nie jest moment na instynkty.
 
 SCENA 12  [CZAS: ok. 5 min]
 INT. SZPITAL BIELAŃSKI, OIT -- NOC
-T MINUS 2 DNI
+T MINUS 1 DZIEŃ
 
   Paweł na łóżku. Monitor. Gorączka wysoka.
 
@@ -1105,7 +1105,7 @@ Monitor bije. Bije. Bije.
 
 SCENA 13  [CZAS: ok. 2 min]
 INT. SZPITAL BIELAŃSKI, KORYTARZ -- ŚWIT
-T MINUS 1 DZIEŃ
+T ZERO
 
   Aga siedzi na krześle przy ścianie. Oczy suche.
   Za zmęczona na płacz.

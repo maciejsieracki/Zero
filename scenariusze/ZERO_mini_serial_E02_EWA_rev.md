@@ -39,10 +39,9 @@ OBSADA -- ODCINEK 2
                              Matka dwóch córek: Hania (4 l.) i Zosia (2 l.).
                              Córka Very Strand.
                              Przyjaciółka Marty -- znajomość z czasów studenckich.
-  Wicepremier Katarzyna Wolska  ~58 lat. Dawna minister finansów. Twarda.
+  Wicepremier, od T+2 p.o. premiera, Anna Wolska  51 lat. Dawna minister finansów. Twarda.
   Prof. Vera Strand           64 lata. Norweska wirusolog. Mówi po polsku z akcentem.
                              Przybywa na farmę jako nieznajoma. Matka Agi.
-                             Widz jeszcze tego nie wie.
   Zofia                      ~55 lat. Ciotka Marty. Farmerka. Konkretna, niesentymentalna.
   Helena                     ~50 lat. Kobieta z wioski.
   Basia                      ~45 lat. Sąsiadka Zofii.
@@ -58,12 +57,13 @@ T PLUS 9
   zobaczyć, że na lądzie zostało jeszcze kilka osób -- garstka, która
   trzymała terminal na siłę. I że nic nie mogły zrobić. Bez muzyki.
   Nie celebrujemy katastrofy. Pokazujemy ją chłodno i nieuchronnie.
+  Statek zgubił kurs w nocy -- autopilot nie utrzymał linii.
 
 UJĘCIE 1 -- terminal o świcie.
 Gazoport: rząd srebrnych zbiorników, estakada przeładunkowa, długie
 nabrzeże. Prawie pusto -- ostatnia obsada to garstka kobiet. TRZY
 stoją na molo z lornetkami i radiem. W budynku operacyjnym, za szybą,
-kilka sylwetek przy konsolach. Cały terminal trzyma się na tych
+kilka kobiecych sylwetek przy konsolach. Cały terminal trzyma się na tych
 kilku osobach. Para snuje się z instalacji.
 
 UJĘCIE 2 -- z morza.
@@ -80,7 +80,7 @@ UJĘCIE 4 -- uderzenie.
 Powolne, jak wypadek w zwolnionym tempie. Burta wchodzi w nabrzeże.
 Huk metalu o metal, pękające rury. Potem -- po kilku sekundach --
 ogień. Zbiornik. Rozległy. Jasny. Terminal znika w płomieniach.
-Trzy kobiety na molo giną. Sylwetki w budynku operacyjnym -- giną.
+Trzy kobiety na molo giną. Kobiece sylwetki w budynku operacyjnym -- giną.
 Ten jeden procent obsady, który jeszcze był.
 
 UJĘCIE 5 -- z daleka.
@@ -97,7 +97,7 @@ potem echo, potem nic. Żadnych wozów strażackich. Nikt nie przyjedzie.
 
 SCENA 1  [CZAS: ok. 3 min]
 MONTAŻ -- AFTERMATH
-T PLUS 1 DO T PLUS 8
+T PLUS 1 DO T PLUS 2
 
   Bez muzyki. Odgłosy rzeczywistości: kroki, wiatr, odległe syreny.
   Temperatura barwna spada o pół stopnia względem E01. Świat jest
@@ -108,7 +108,7 @@ T PLUS 1: Ulica w Warszawie. Ranek. Prawie pusta.
           zatrzymywania się -- po prostu idzie i płacze.
           Sklep z zasuwami w połowie opuszczonymi.
 
-T PLUS 2: Sala konferencyjna. Wicepremier KATARZYNA WOLSKA
+T PLUS 2: Sala konferencyjna. Wicepremier ANNA WOLSKA
           przy podium. Twarz bez smutku -- albo smutek tak stary
           że już niewidoczny. Mówi do kamer.
 
@@ -117,41 +117,9 @@ T PLUS 2: Sala konferencyjna. Wicepremier KATARZYNA WOLSKA
   Przejmuję pełnię władzy wykonawczej.
   Służby są w gotowości.
 
-  WICEPREMIER WOLSKA
-  Apeluję do wszystkich obywatelek o spokój
-  i wzajemną pomoc. Sytuacja jest poważna,
-  ale jest pod kontrolą.
-  Zabezpieczcie źródła wody na kilka dni.
-  Możliwe są przerwy w dostawach energii --
-  jeśli macie dostęp do agregatu, przygotujcie go.
-  Nie wychodźcie bez potrzeby. Pomagajcie sobie
-  nawzajem. Damy radę.
-
 Kamera na jej twarz przez chwilę po zakończeniu zdania.
 Nic się nie zmienia na tej twarzy.
 Za nią -- dwie kobiety z aktówkami. Patrzą w punkt.
-
-T PLUS 3: Sklep spożywczy. Kolejka do kasy -- wyłącznie kobiety. Dłuższa niż zwykle. Kilka wózków po brzegi. Ktoś kłóci się przy ostatnim opakowaniu kawy.
-          Ktokolwiek był na kasie -- zostawił ją. Kobieta za lada
-          robi co może.
-
-T PLUS 4: Blok mieszkalny. Na drzwiach kartka:
-          "Pani Małgorzata -- mamy jedzenie. Prosimy dzwonić."
-          Obok: "Zostawiamy wodę na korytarzu dla wszystkich."
-
-T PLUS 5: Szpital. Drzwi zamknięte. Kartka:
-          "Przyjmujemy tylko stany nagłe. Przepraszamy."
-
-T PLUS 6: Wieczór. Karolina w salonie -- telefon przy uchu.
-          Marta z PSE. Krótka rozmowa. Karolina mówi coś.
-          Marta odpowiada. Cisza. Rozłączenie.
-          Karolina trzyma telefon w ręce i patrzy w okno.
-
-T PLUS 8: Wschodnia Warszawa, blok. Kobieta na balkonie.
-          Siedzi. Herbata stygnie obok. Patrzy w ulice.
-          Ulica jest pusta.
-
-  Napis biały na czarnym: T PLUS 8 DNI
 
 
 
@@ -304,6 +272,18 @@ Wstaje.
 Zbiera teczki. Wychodzi.
 Pozostałe kobiety przez chwilę siedzą w ciszy.
 
+Wolska przy podium. Odczytuje komunikat do kamer.
+
+  P.O. PREMIERA WOLSKA
+  Apeluję do wszystkich obywatelek o spokój
+  i wzajemną pomoc. Sytuacja jest poważna,
+  ale jest pod kontrolą.
+  Zabezpieczcie źródła wody na kilka dni.
+  Możliwe są przerwy w dostawach energii --
+  jeśli macie dostęp do agregatu, przygotujcie go.
+  Nie wychodźcie bez potrzeby. Pomagajcie sobie
+  nawzajem. Damy radę.
+
 
 
 SCENA 2  [CZAS: ok. 2,5 min]
@@ -397,7 +377,7 @@ Wpisuje: "Y chromosome cascade selective immune response."
 Artykuł. Czyta tytuł. Czyta raz jeszcze.
 
 Autor: prof. Marek Dąbrowski, Uniwersytet Warszawski.
-Data: osiemnaście lat temu.
+Data: dwanaście lat temu.
 
 Aga czyta abstrakt. Metodologia. Mechanizm jest znajomy --
 bo widzi go na tablicy od pięciu dni.
@@ -407,7 +387,7 @@ Małym drukiem: "Dane wstępne: V. Strand (materiały niepublikowane)."
 
 Aga zatrzymuje się na tym przypisie.
 Patrzy na niego przez chwilę. Pisze w notatniku:
-"V. Strand. Kim jest?"
+"V. Strand. Mama. Tata to opublikował?"
 
 Zamyka laptopa. Siedzi bez ruchu.
 
@@ -418,7 +398,7 @@ Nieznany numer.
   Doktor Bryk.
 
   GŁOS (kobieta, oficjalny ton, krótko)
-  Pani doktor. Dzwonię z Gabinetu Wicepremiera.
+  Pani doktor. Dzwonię z Gabinetu p.o. premiera.
   Wiemy kim pani jest i co pani robi.
   Czy możemy liczyć że pani dołączy do zespołu?
 
@@ -591,7 +571,23 @@ Marta odkłada telefon. Beata patrzy pytająco.
 
 SCENA 5A  [CZAS: ok. 3 min]
 MONTAŻ -- CHAOS
-T PLUS 7 DO T PLUS 8
+T PLUS 3 DO T PLUS 8
+
+T PLUS 3: Sklep spożywczy. Kolejka do kasy -- wyłącznie kobiety. Dłuższa niż zwykle. Kilka wózków po brzegi. Ktoś kłóci się przy ostatnim opakowaniu kawy.
+          Ktokolwiek był na kasie -- zostawił ją. Kobieta za lada
+          robi co może.
+
+T PLUS 4: Blok mieszkalny. Na drzwiach kartka:
+          "Pani Małgorzata -- mamy jedzenie. Prosimy dzwonić."
+          Obok: "Zostawiamy wodę na korytarzu dla wszystkich."
+
+T PLUS 5: Szpital. Drzwi zamknięte. Kartka:
+          "Przyjmujemy tylko stany nagłe. Przepraszamy."
+
+T PLUS 6: Wieczór. Karolina w salonie -- telefon przy uchu.
+          Marta z PSE. Krótka rozmowa. Karolina mówi coś.
+          Marta odpowiada. Cisza. Rozłączenie.
+          Karolina trzyma telefon w ręce i patrzy w okno.
 
 T PLUS 7, POŁUDNIE:
 EXT. SUPERMARKET, WOLA -- WARSZAWA
@@ -617,7 +613,7 @@ Nie wchodzą.
   POLICJANTKA (do radiotelefonu, bez emocji)
   Wisła -- sytuacja na Wolskiej. Prosimy o wsparcie.
 
-  GŁOS W RADIU
+  GŁOS W RADIU (kobieta)
   Wsparcia nie ma. Jesteście same.
 
 Policjantki patrzą na siebie. Zostają.
@@ -647,6 +643,12 @@ EXT. SKLEP SPOŻYWCZY, MOKOTÓW
   Marta przejeżdża samochodem -- jedzie do PSE.
   Widzi kolejkę przez boczną szybę.
   Nie zwalnia.
+
+T PLUS 8: Wschodnia Warszawa, blok. Kobieta na balkonie.
+          Siedzi. Herbata stygnie obok. Patrzy w ulice.
+          Ulica jest pusta.
+
+  Napis biały na czarnym: T PLUS 8 DNI
 
 
 SCENA 5  [CZAS: ok. 2,5 min]
@@ -862,7 +864,7 @@ Marta patrzy na mapę.
 
 SCENA 7  [CZAS: ok. 2,5 min]
 MONTAŻ -- KASKADA
-T PLUS 9 DO T PLUS 11
+T PLUS 9 DO T PLUS 10
 
   Muzyka: zaczyna się od dołu -- tylko kontrabas,
   powolne bicie. Rośnie bardzo mało.
@@ -892,7 +894,7 @@ T PLUS 10, POŁUDNIE:
   zatrzymuje. Nad Zatoką Pomorską słup dymu.
 
 T PLUS 10, POPOŁUDNIE:
-  Wicepremier Wolska -- BRIEFING 3.
+  P.o. premiera Wolska -- BRIEFING 3.
   Stoi przy podium. Za nią -- mniej personelu niż poprzednio.
 
   WOLSKA
@@ -902,35 +904,6 @@ T PLUS 10, POPOŁUDNIE:
 Cięcie -- nie na efekt dramatyczny.
 Cięcie bo Marta wyłącza telewizor przy konsoli.
 Nie ma czasu słuchać.
-
-T PLUS 10, WIECZÓR:
-  Rafineria. Ujęcie nocne.
-  Pożar na jednym z bloków -- na razie kontrolowany.
-  Niski wybuch, nie kataklizm. Słup dymu.
-  Alarm automatyczny wyje sam dla siebie.
-  Nikt nie jedzie.
-
-T PLUS 11, ŚWIT:
-  Lotnisko Chopina. Pas startowy pusty.
-  Dwa samoloty stoją od dni przy bramkach.
-  Gdzieś ponad miastem -- odgłos silników.
-  Zmniejsza się. Potem cisza.
-  Potem daleki grzmot. Nie burza.
-
-T PLUS 11, RANEK:
-  Latarnie uliczne nie gasną rano -- nie paliły się w nocy.
-  Ulica w dziennym świetle wygląda prawie normalnie.
-  Tylko bez ruchu.
-  I bez śmieciarek -- od tygodnia.
-  Worki przy koszach. Potem przy słupach.
-  Potem na chodnikach.
-  Zapach zaczyna się.
-  Ze studzienki kanalizacyjnej wydobywa się para.
-  Oczyszczalnia nie pracuje.
-
-  Centrum PSE -- za oknem świt.
-  Beata i Ania zbierają się do wyjścia.
-  Marta zostaje sama przy wygasłej konsoli.
 
 
 
@@ -1238,6 +1211,35 @@ Pije.
 Wychodzą. Marta zostaje sama.
 
 
+MONTAŻ -- PO WYŁĄCZENIU
+T PLUS 10 DO T PLUS 11
+
+T PLUS 10, WIECZÓR:
+  Rafineria. Ujęcie nocne.
+  Pożar na jednym z bloków -- na razie kontrolowany.
+  Niski wybuch, nie kataklizm. Słup dymu.
+  Alarm automatyczny wyje sam dla siebie.
+  Nikt nie jedzie.
+
+T PLUS 11, ŚWIT:
+  Lotnisko Chopina. Pas startowy pusty.
+  Dwa samoloty stoją od dni przy bramkach.
+  Gdzieś ponad miastem -- odgłos silników.
+  Zmniejsza się. Potem cisza.
+  Potem daleki grzmot. Nie burza.
+
+T PLUS 11, RANEK:
+  Latarnie uliczne nie gasną rano -- nie paliły się w nocy.
+  Ulica w dziennym świetle wygląda prawie normalnie.
+  Tylko bez ruchu.
+  I bez śmieciarek -- od tygodnia.
+  Worki przy koszach. Potem przy słupach.
+  Potem na chodnikach.
+  Zapach zaczyna się.
+  Ze studzienki kanalizacyjnej wydobywa się para.
+  Oczyszczalnia nie pracuje.
+
+
 SCENA 8  [CZAS: ok. 2 min]
 INT. STUDIO TELEWIZYJNE -- BRIEFING 4
 T PLUS 10
@@ -1251,7 +1253,7 @@ T PLUS 10
   Chcialabym powiedzieć kilka słów o tym
   co nas czeka w ciągu najbliższych...
 
-Ktoś poza kadrem mówi coś cicho.
+Asystentka poza kadrem mówi coś cicho.
 Wolska urywa. Patrzy w bok.
 
 Chwila.
@@ -1316,7 +1318,7 @@ T PLUS 11
 Czyta z kartki. Podnosi wzrok do kamery.
 
   PREZENTERKA
-  Odczytuję komunikat wicepremier Wolskiej z godziny
+  Odczytuję komunikat p.o. premiera Wolskiej z godziny
   czternastej: "Jeżeli ktoś ma rodzinę na wsi --
   prosimy o tymczasowe wyjechanie. Wieś daje
   większe szanse na wodę i żywność w najbliższych
@@ -1519,7 +1521,7 @@ Karolina kiwa głową. To wystarczy.
 Wraca do swojego pokoju dopakować.
 
 Na zewnątrz -- ulica. Inne kobiety też pakują auta.
-Inni wynoszą rzeczy. Bez pośpiechu, bez paniki.
+Inne wynoszą rzeczy. Bez pośpiechu, bez paniki.
 Jak wspólna, milcząca decyzja podjęta przez wszystkich naraz.
 
 Marta zamyka drzwi. Nie ogląda się.
@@ -1532,8 +1534,8 @@ T PLUS 12
   Marta prowadzi. Karolina patrzy przez okno.
   Warszawa odprowadza je w ciszy.
 
-Za oknem: porzucone auto na poboczu. Ktoś dostosował
-sobie ciezarowke do prowadzenia. Na skrzyzowaniu --
+Za oknem: porzucone auto na poboczu. Ciężarówka dostosowana do prowadzenia --
+w kabinie nikogo nie widać. Na skrzyzowaniu --
 kobieta kieruje ruchem gestami, bez znaków.
 
   KAROLINA
@@ -1872,7 +1874,7 @@ Wstaje, oddala się o kilka kroków.
   AGA (cicho przez telefon)
   Tak.
   Rozumiem.
-  Jutro rano.
+  Oddzwonię rano.
 
 Odkłada. Przez chwilę stoi odwrócona do ognia plecami.
 
@@ -1880,8 +1882,8 @@ Podchodzi do Very, która siedzi na skraju kręgu.
 Kuca przy niej. Mówi bardzo cicho.
 
   AGA
-  Jutro rano jadę do Warszawy.
-  Chcę żebyś pojechała ze mną.
+  Jutro rano może będę musiała jechać do Warszawy.
+  Jeśli tak, chcę żebyś pojechała ze mną.
   Potrzebują kogoś do analizy wirusa.
 
 Vera patrzy na nią. Długa chwila.
@@ -1899,7 +1901,7 @@ Vera patrzy na nią. Długa chwila.
 Aga wstaje. Podchodzi do Zofii, która siedzi z boku.
 
   AGA (cicho, żeby inne nie słyszały)
-  Zofia. Jutro rano muszę wyjechać.
+  Zofia. Jutro rano może będę musiała wyjechać.
   Nie wiem na jak długo.
 
   ZOFIA
@@ -1926,7 +1928,7 @@ Odwraca głowę zanim Aga siada.
 Siada. Patrzy w ogień.
 
   AGA (do Marty, cicho)
-  Jutro rano muszę jechać.
+  Jutro rano może będę musiała jechać.
 
   MARTA (tak samo cicho)
   Wiem.
@@ -1946,7 +1948,7 @@ Aga kiwa głową.
   Zawsze.
 
 Ogień. Kobiety przy ognisku.
-Gdzieś z tyłu ktoś zaczyna śpiewać -- niski głos, stara pieśń,
+Gdzieś z tyłu ktoś zaczyna śpiewać -- niski kobiecy głos, stara pieśń,
 pół-ludowa. Nie wiadomo kto. Nie ważne.
 Jedna dołącza. Potem następna.
 
@@ -2023,6 +2025,7 @@ Z czerni wyłania się rząd świateł, kilka lamp naftowych kołyszących się
 w rytm kroków. Idą. Nie widać twarzy, tylko ciemne kształty. Kobiety,
 jedna za drugą. Bliżej, w blasku lampy na moment błyska metal. Motyka.
 Łopata. Ostrze sztyletu. Kilof zarzucony na ramię. Trzonek kopaczki.
+Jedna lampa wyłuskuje kobiecą dłoń lub warkocz -- widz wie, że to kobiety.
 Dziewięć sylwetek. Idą w stronę farmy. Nie biegną. Idą równo, spokojnie,
 jak ktoś, kto już podjął decyzję.
 
@@ -2049,7 +2052,7 @@ KONIEC ODCINKA 2.
   PODSUMOWANIE CZASU -- ODCINEK 2
 
   PROLOG     Uderzenie gazowca w terminal LNG (T+9)          ok. 2,0 min
-  Scena 1    Aftermath montaż + komunikat Wolskiej (T+1-8)   ok. 3,0 min
+  Scena 1    Aftermath montaż + komunikat Wolskiej (T+1-2)   ok. 3,0 min
   Scena 1A   Narada rządu 1 -- prąd/woda/rafinerie (T+3)     ok. 2,5 min
   Scena 2    PSE Dzień 3 -- mapa i trzy kobiety               ok. 2,5 min
   Scena 3    Szpital, Aga, wezwanie rządowe (T+5)             ok. 3,0 min
@@ -2096,7 +2099,7 @@ KONIEC ODCINKA 2.
   i niemożność odejścia od konsekwencji własnych czynów.
   Woda będzie ciekła po raz pierwszy w następnej scenie.
 
-  AGA: Odchodzi. Wie gdzie. Nie mówi. Najkrótsze pożegnanie
+  AGA: Może odejdzie -- decyzja zapada w E03. Wie gdzie. Nie mówi. Najkrótsze pożegnanie
   między dwoma bliskimi osobami, jakie możliwe.
 
   PROLOG (UDERZENIE): Gazowiec-widmo z końca E01 dochodzi do brzegu
