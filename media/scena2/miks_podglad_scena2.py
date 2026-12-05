@@ -26,6 +26,8 @@ U = {
     'E': (1.0, 3.0, 25.09, [(os.path.join(MC, 'S2_MARTA_E_raport.mp3'), 0.67, 0.10, True)]),
     'F': (1.0, 3.2, 28.09, [(os.path.join(HI, '030_1795776968_tPchUh1XZ1VlSF13Xutz.mp3'), 0.67, 0.25, True)]),
     'G': (0, 5.0, 31.29, [(os.path.join(EF, 'S2_teczka_papiery.mp3'), 0.35, 2.84, False)]),
+    'H': (0, 5.0, 36.29, [(os.path.join(EF, 'S2_szafa_zamkniecie.mp3'), 0.1, 2.90, False),
+                          (os.path.join(EF, 'S2_raport_podanie.mp3'), 0.6, 3.95, False)]),
 }
 
 

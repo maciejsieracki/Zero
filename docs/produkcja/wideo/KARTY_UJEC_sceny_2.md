@@ -113,3 +113,8 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 - **Marta:** 4 kwestie sceny 2 nagrane od nowa w ElevenLabs głosem „Alicja” (eleven_v4, te same teksty i znaczniki): `media/elevenlabs_nowe/E01_S02_marta_czysta/tts/S2_MARTA_{C_wiem,E_raport,I_sluchaj,J_niewazne}.mp3` (koszt 0,0279 USD w kredytach). Pauzy prawie identyczne jak w starych nagraniach → te same wejścia w C (1,20 s) i E (0,10 s) trafiają w usta.
 - **Głosy bez pogłosu:** usunięte moje echo sali; głos czysty (tylko filtr 70 Hz), na środku.
 - G przyjęte przez właściciela bez poprawek obrazu (kubek zostaje); poprawiany był tylko dźwięk (2026-12-05).
+
+## Ujęcie H — wynik (2026-12-05)
+
+- Klip S2-H 5 s (0,3391 USD). 0–1,3 s Marta idzie z żółtą teczką (szeroki plan sali); **1,33–1,46 s generator zrobił przenikanie do bliskiego planu szafy, która jest już OTWARTA** — samego otwierania nie widać (wbrew „No cut inside the clip” i „szafa zamknięta na starcie”); 1,5–2,5 s kładzie teczkę na półkę; 3,1–3,4 s zamyka drzwiczki (zamknięte od 3,4); 3,5 s Tomek wchodzi z lewej z raportem; 4,25–4,5 s Marta bierze raport.
+- Dźwięk: `S2_szafa_zamkniecie.mp3` (zatrzask na 3,4 s, ×0,1), `S2_raport_podanie.mp3` (szelest kartek ok. 4,3 s, ×0,6); bez dźwięku otwierania (otwarcia nie widać); tło 36,29–41,29. Podgląd `S2_podglad_A-H.mp4` (41,36 s).
