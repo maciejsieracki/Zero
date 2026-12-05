@@ -1,0 +1,13 @@
+{
+ "prompt": "Character reference sheet, Modern Japanese anime style, clean line art, soft cel shading, matching Image 1 exactly. The woman from Image 1 (Vera, 64 years old: tall, angular face, high cheekbones, straight nose, light blue-grey eyes, thin straight eyebrows, narrow lips, fair skin, no makeup, no jewelry, short-cropped silver-grey hair with blond streaks) - SAME face and hair as Image 1. She now wears a white one-piece protective laboratory coverall (biosafety suit) with an attached white hood around her face and a large fully TRANSPARENT clear plastic visor in front of her face, so her whole face, eyes and lips are clearly visible through the visor (no reflection, no fog); white protective gloves; one flat pocket on the right thigh. Full body, standing, facing the camera, arms relaxed along the body, plain light grey background, even studio light. Exactly one person. No text, no logos, no badges, no name tags.",
+ "size": "1708x960",
+ "inputs": [
+  "../referencje/postacie/VERA_dzis64_glowny.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

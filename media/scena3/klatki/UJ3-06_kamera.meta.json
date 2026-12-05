@@ -1,0 +1,13 @@
+{
+ "prompt": "Modern Japanese anime style, clean line art, soft cel shading, same style and cold light as Image 1. CLOSE-UP from below of the small white security camera mounted on a short bracket on the white tiled wall (the camera from Image 1). A single square YELLOW sticky note is stuck flat over the camera lens, covering the lens and the red LED completely, so no red light is visible. No hands, no people. No text on the note or the camera, no logos. Full-frame 16:9 image filling the whole canvas, NO black bars at the top or bottom.",
+ "size": "1708x960",
+ "inputs": [
+  "referencje/05_M05_glowny_v3_pelny_kadr.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

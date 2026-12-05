@@ -1,0 +1,14 @@
+{
+ "prompt": "Character reference, Modern Japanese anime style, clean line art, soft cel shading, same style as Image 1. The woman from Image 1 in exactly the same white protective coverall with white hood and large fully TRANSPARENT clear visor (face, eyes and lips clearly visible through the visor, no fog, no reflection), white gloves. Her face and hair exactly as in Image 2 (64 years old, angular face, high cheekbones, light blue-grey eyes, short silver-grey hair with blond streaks, no makeup). MEDIUM SHOT from the waist up, she is seen in strict PROFILE facing LEFT (looking to the left side of the image), calm still face, mouth closed, arms down. Plain light grey background, cold even light. Exactly one person. No text, no logos.",
+ "size": "1708x960",
+ "inputs": [
+  "referencje/02_VERA64_kombinezon_glowny.jpg",
+  "../referencje/postacie/VERA_dzis64_profil_lewo.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

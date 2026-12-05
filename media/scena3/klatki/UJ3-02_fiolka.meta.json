@@ -1,0 +1,13 @@
+{
+ "prompt": "Modern Japanese anime style, clean line art, soft cel shading, same style and lighting as Image 1. CLOSE-UP INSERT: the small clear glass vial with a silver cap and colorless liquid standing on the stainless steel work surface inside the laminar flow safety cabinet from Image 1, seen through the slanted glass front from the SIDE at an angle (not straight on), the perforated back wall of the cabinet softly out of focus behind it, cold white fluorescent light. No people, no hands, no reflections of people. No label, no text. Full-frame 16:9 image filling the whole canvas, NO black bars at the top or bottom.",
+ "size": "1708x960",
+ "inputs": [
+  "referencje/05_M05_glowny_v3_pelny_kadr.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

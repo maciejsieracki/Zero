@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit Image 1. Keep EXACTLY everything in Image 1 (camera, framing, room, safety cabinet, walls, papers, floor, light, anime style, nobody in the room). Change ONLY the small glass vial with the silver cap inside the cabinet: it stands on exactly the same spot, cap closed, but it is now EMPTY (clear glass, no liquid inside). No people. No text. Full-frame 16:9 image filling the whole canvas, NO black bars.",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-07_baza_N.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

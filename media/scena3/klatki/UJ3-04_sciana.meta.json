@@ -1,0 +1,13 @@
+{
+ "prompt": "Modern Japanese anime style, clean line art, soft cel shading, same style and cold light as Image 1. CLOSE-UP of a part of the white tiled wall with several printed scientific sheets with charts pinned to it; in the CENTER one sheet with a single hand-drawn growth curve in blue pen (an S-shaped rising curve on simple axes), and below the curve an EMPTY blank area of the paper (no words). Camera straight in front of the wall, static. No readable letters, no numbers, no words anywhere, all small print rendered as unreadable grey lines. No people, no hands, no shadows of people. Full-frame 16:9 image filling the whole canvas, NO black bars at the top or bottom.",
+ "size": "1708x960",
+ "inputs": [
+  "referencje/06_M05_widok_N_pelny_kadr.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

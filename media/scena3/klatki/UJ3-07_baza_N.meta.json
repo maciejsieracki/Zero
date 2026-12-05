@@ -1,0 +1,14 @@
+{
+ "prompt": "Modern Japanese anime style, clean line art, soft cel shading, exactly the same laboratory, cabinet, vial, tiles, papers and cold fluorescent light as Image 1 and Image 2. MEDIUM WIDE SHOT from the middle of the room looking at the wall with the pinned printed papers (as in Image 2): the WHOLE laminar flow safety cabinet (steel base with doors, slanted glass front with the opening for hands at the bottom, the small glass vial with silver cap standing near the front left corner of the work surface inside) stands against that wall in the LEFT half of the frame; the RIGHT half of the frame shows empty floor in front of the tiled wall with some pinned papers. Static camera at eye level. Nobody in the room, no people, no reflections. No text, no readable letters. Full-frame 16:9 image filling the whole canvas, NO black bars at the top or bottom.",
+ "size": "1708x960",
+ "inputs": [
+  "referencje/05_M05_glowny_v3_pelny_kadr.jpg",
+  "referencje/06_M05_widok_N_pelny_kadr.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
