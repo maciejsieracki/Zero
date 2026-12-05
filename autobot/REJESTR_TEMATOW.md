@@ -33,6 +33,7 @@ Stan na 2026-11-27 (aktualizowany przez orkiestratora po kazdym zdarzeniu termin
 | ZERO-PAKIET-005-biblia-lokacji | A05 biblia lokacji | **PASS w dodatkowej rundzie 6 z 6** (2026-12-05, ECHO-049; Evaluator CLEAR, FC 0 zarzutow; Integration INTEGRATED_VERIFIED, commit 16f453b) | A05 zatwierdzony, cel Seedance 2.5
 | ZERO-PAKIET-004-arkusze-glosow | A04 arkusze glosow | **PASS z uwagami w dodatkowej rundzie 6 z 6** (2026-12-05, ECHO-049; Integration INTEGRATED_VERIFIED, commit d4bfb5e) | A04 zatwierdzony z uwaga: E-6-1 zdanie w 0.5 (L132) pomija miejsca z licznikami GG-04 (L153), GG-07 (L156), notke pod 4.10 (L433), GO-01 (L559), GO-13 (L571); wartosci poprawne
 | ZERO-PAKIET-011-rejestr-decyzji | E01 rejestr decyzji kanonicznych | w toku (dodatkowa runda ECHO-049, start 2026-12-05, partia 3; runda 6 z 6) | E01_rejestr NIEZATWIERDZONY: 4 zarzuty r5: E-5-2 NIE-kosmetyczny (sek. 10: PK-A05/RD-K15 i PK-A06/RD-K24 niespojne z polem Wplyw kart; opis metody L1567 falszywy), E-5-1 kosmetyczny (spis tresci L14 "12.4-12.6" vs 12.1-12.7), E-5-3 kosmetyczny (legenda nie definiuje [TECH], F5/F7, T0/T-n), E-5-4 kosmetyczny (opisy stanu innych plikow L48, L113, L542/1060/1268, L858) [ECHO-049: jedna dodatkowa runda, bez dalszych]
+| ZERO-KANON-001-tabela-zmian-kanonicznych | Tabela zmian kanonicznych E01/E02 z decyzji ECHO-050..058, -060 (bez edycji scenariuszy) | w toku (runda 1 z 3, start 2026-12-05) | Sonnet 5.5; zlecenie `zlecenia/ZERO-KANON-001-tabela-zmian-kanonicznych.md`; scenariusze S-K1..S-K7 |
 | ZERO-ANALIZA-003-produkcja-e01-spojnosc | Raport spojnosci i kompletnosci materialow produkcyjnych E01 (wgrane przez wlasciciela i z archiwum) wzgledem scenariusza E01 i decyzji; luki i propozycje rozbudowy; przenoszalnosc na Kling 4.0 (ECHO-037) | **PASS w dodatkowej rundzie 6 z 6** (2026-12-05, ECHO-049, wf_c229b09d-998; Evaluator CLEAR, FC 0 zarzutow; Integration INTEGRATED_VERIFIED, commit 28b21a5) | raport i tabela_rozbieznosci zatwierdzone (cel Seedance 2.5; R-37 i R-39 WYCOFANE po odczycie pelnych plikow, R-36 przepisana, R-34 poprawiona)
 
 
@@ -104,3 +105,14 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 - 2026-12-03: **uchybienie orkiestratora (Final Control P-1, P-3-1):** wiersze ZERO-UJECIA-006 i -007 nie zostaly dodane do rejestru przy starcie workflow weil29zv5; dodane po fakcie. Zasada: przed startem kazdego tematu wiersz w rejestrze (status "w toku, runda 1 z N") jest dopisywany tym samym krokiem, nie po zakonczeniu.
 - 2026-12-03: **uchybienie orkiestratora (parametr scenarios):** w args workflow dla UJECIA-006..011 podano S-J1..S-J5 bez S-J7 (ECHO-047), mimo ze zlecenia wymagaja S-J7; Evaluator sprawdzal S-J7 z tresci zlecenia niespojnie (UJECIA-008 r3 bez S-J7; Final Control sprawdzil S-J7 sam: PRAWDA). Naprawa: od UJECIA-012 parametr scenarios zawiera S-J7; nowe zlecenia nie wymagaja zmian.
 - 2026-12-03 (uchybienie orkiestratora): kopia robocza archiwum (scratchpad/zero-extract) miala 3 pliki wejsciowe po 0 B (v4, Clip10, Instrukcja Flow); trzy rundy ANALIZA-003 oparly sie na tym i Final Control wykryl to dopiero w rundzie 5. Naprawa: kopia odtworzona z zero-unrar (hashe 6704b01f..., adb0bac3..., 2ccc9273...); przed kazdym tematem czytajacym archiwum orkiestrator sprawdza `find -size 0`. Ani ANALIZA-003, ani PAKIET-003 nie maja juz rund w limicie 5: nie wznawiam ich bez decyzji wlasciciela (pytanie 15 UJECIA / dodatkowa runda).
+
+
+## Kolejka wynikajaca z odpowiedzi na pytania 1-15 (2026-12-05, ECHO-050..064)
+
+- ZERO-KANON-001-tabela-zmian-kanonicznych — w toku (patrz Aktywne).
+- ZERO-PAKIET-025-wariant-anime (ECHO-059) — w kolejce; start po zamknieciu PAKIET-011 i KANON-001; zlecenie i scenariusze do utworzenia przed startem.
+- ZERO-UJECIA-006b..011b (ECHO-064) — warstwa wykonania aktorskiego S-J7 dla UJ07..UJ12; start po decyzji o UJECIA-006/-008 i po KANON-001.
+- ZERO-RESEARCH-004 (filtry tresci) przed ZERO-PROCES-004 (ECHO-063) — nastepny wolny temat w puli.
+- ZERO-RESEARCH-009 NIE powstaje (ECHO-062, pyt. 13 uchylone).
+- Wypelnienia luk czasu (ECHO-061): w plikach scen i UJECIA-023, etykieta WYPELNIENIE, bez pytania do wlasciciela.
+- Edycja `scenariusze/` wg tabeli zmian: dopiero po zamknieciu plikow produkcyjnych (zadanie #13), z backupem G4.
