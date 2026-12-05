@@ -106,3 +106,9 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 - Klip S2-G 5 s (0,3391 USD). Żółta teczka bez napisu leży na papierach; ok. 2,5 s dłoń Marty (ciemny rękaw) wchodzi z prawej, 3,25–4,25 s dotyka teczki, 4,5–4,75 s ją podnosi. Jedna dłoń, telebim z zieloną mapą Polski w tle.
 - Odstępstwa: kadr z boku pod kątem, nie z góry; teczka leży NA papierach (nie w połowie pod nimi); **kubek na biurku jest czarny, ceramiczny — w A i C Marta ma kubek na wynos** (błąd ciągłości rekwizytu).
 - Dźwięk: `S2_teczka_papiery.mp3` (szelest papieru i teczki, ×0,35, wejście dźwięku ok. 3,5 s); tło 31,29–36,29. Podgląd `S2_podglad_A-G.mp4` (36,36 s).
+
+## Nowe tło i czysty głos Marty (właściciel, 2026-12-05)
+
+- **Tło:** stare `S2_tlo_dyspozytornia_biuro.mp3` usunięte (stały szum — nigdy nie schodziło poniżej -65 dB). Nowe `media/elevenlabs_nowe/efekty/S2_tlo_biuro_czyste.mp3` (ElevenLabs, 22 s: pojedyncze stuknięcia klawiatur, kliknięcia, daleki cichy gwar; między dźwiękami prawie cisza — 13 przerw > 0,3 s poniżej -65 dB; bez buczenia, wentylatorów, klimatyzacji, szumu), głośność ×4, zapętlane.
+- **Marta:** 4 kwestie sceny 2 nagrane od nowa w ElevenLabs głosem „Alicja” (eleven_v4, te same teksty i znaczniki): `media/elevenlabs_nowe/E01_S02_marta_czysta/tts/S2_MARTA_{C_wiem,E_raport,I_sluchaj,J_niewazne}.mp3` (koszt 0,0279 USD w kredytach). Pauzy prawie identyczne jak w starych nagraniach → te same wejścia w C (1,20 s) i E (0,10 s) trafiają w usta.
+- **Głosy bez pogłosu:** usunięte moje echo sali; głos czysty (tylko filtr 70 Hz), na środku.

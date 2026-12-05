@@ -1,0 +1,28 @@
+{
+  "id": "S2_MARTA_E_raport",
+  "kind": "tts",
+  "tool_version": "1.1.0",
+  "model": "eleven_v4",
+  "voice_id": "ldzFbnOs5w23MLcNBXQx",
+  "chars": 54,
+  "output_format": "mp3_44100_128",
+  "params": {
+    "text": "[brisk, businesslike] To czekamy na raport. Co innego?",
+    "model_id": "eleven_v4",
+    "language_code": "pl",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    }
+  },
+  "spec_hash": "276f65805bf42df54e42d0742e65d2d0df0442bf706359000773314798de7ab0",
+  "duration_s": 2.273,
+  "file": "S2_MARTA_E_raport.mp3",
+  "sha256": "13df3218db88ce16c6d69d7b58902bf2b70fea2c08f0833e80797a06898227fd",
+  "bytes": 36823,
+  "estimated_usd": 0.00432,
+  "actual_usd": 0.00432,
+  "actual_usd_note": "znaki x cena katalogowa; nie rozliczenie planu",
+  "provider_request_id": "OKEd8cQirFKjxxCIy3fY",
+  "created_at": "2026-12-05T18:32:53Z"
+}

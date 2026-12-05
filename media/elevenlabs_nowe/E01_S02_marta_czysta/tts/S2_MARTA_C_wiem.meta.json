@@ -1,0 +1,28 @@
+{
+  "id": "S2_MARTA_C_wiem",
+  "kind": "tts",
+  "tool_version": "1.1.0",
+  "model": "eleven_v4",
+  "voice_id": "ldzFbnOs5w23MLcNBXQx",
+  "chars": 81,
+  "output_format": "mp3_44100_128",
+  "params": {
+    "text": "[focused, professional, calm] Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?",
+    "model_id": "eleven_v4",
+    "language_code": "pl",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    }
+  },
+  "spec_hash": "f58945e7078dc10bae3844a5620cb1cc2e41d3e378c878604b2c3874af12d9f2",
+  "duration_s": 3.971,
+  "file": "S2_MARTA_C_wiem.mp3",
+  "sha256": "9fb033d99c0ee57665678440fd482073ae06112ce41018e54f421b39cf2b9f10",
+  "bytes": 63990,
+  "estimated_usd": 0.00648,
+  "actual_usd": 0.00648,
+  "actual_usd_note": "znaki x cena katalogowa; nie rozliczenie planu",
+  "provider_request_id": "zhzkMCUxOEUwUkvoDIGS",
+  "created_at": "2026-12-05T18:32:52Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "S2_MARTA_I_sluchaj",
+  "kind": "tts",
+  "tool_version": "1.1.0",
+  "model": "eleven_v4",
+  "voice_id": "ldzFbnOs5w23MLcNBXQx",
+  "chars": 146,
+  "output_format": "mp3_44100_128",
+  "params": {
+    "text": "[casual, trying to sound offhand, slightly hesitant] Słuchaj, ta koleżanka Agi Bryk ze studiów, [beat] Marta ma na imię jak ja, dzwoniła ostatnio?",
+    "model_id": "eleven_v4",
+    "language_code": "pl",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    }
+  },
+  "spec_hash": "323c04c0ccd5292ba4f0093a1a6d16c5265c35bd0039a9392f1cb0987392c27a",
+  "duration_s": 7.001,
+  "file": "S2_MARTA_I_sluchaj.mp3",
+  "sha256": "3e7d18bdf443d9909cf941990e9ffda6d6b38cf0f6a4346b425d773ae4a55900",
+  "bytes": 112474,
+  "estimated_usd": 0.01168,
+  "actual_usd": 0.01168,
+  "actual_usd_note": "znaki x cena katalogowa; nie rozliczenie planu",
+  "provider_request_id": "5BbPvRqcUIpfZoVkpZsX",
+  "created_at": "2026-12-05T18:32:55Z"
+}

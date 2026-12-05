@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "project": "ZERO",
+ "comment": "Scena 2: kwestie Marty nagrane od nowa, czysty glos (wlasciciel 2026-12-05)",
+ "lines": [
+  {
+   "id": "S2_MARTA_C_wiem",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[focused, professional, calm] Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 2",
+   "comment": "MARTA / Alicja"
+  },
+  {
+   "id": "S2_MARTA_E_raport",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[brisk, businesslike] To czekamy na raport. Co innego?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 2",
+   "comment": "MARTA / Alicja"
+  },
+  {
+   "id": "S2_MARTA_I_sluchaj",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[casual, trying to sound offhand, slightly hesitant] Słuchaj, ta koleżanka Agi Bryk ze studiów, [beat] Marta ma na imię jak ja, dzwoniła ostatnio?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 2",
+   "comment": "MARTA / Alicja"
+  },
+  {
+   "id": "S2_MARTA_J_niewazne",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[dismissive, tired, quick] Nieważne, za dużo na głowie. Idę do sali.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 2",
+   "comment": "MARTA / Alicja"
+  }
+ ]
+}

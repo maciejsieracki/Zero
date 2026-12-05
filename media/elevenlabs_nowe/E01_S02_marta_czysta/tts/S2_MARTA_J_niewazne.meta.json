@@ -1,0 +1,28 @@
+{
+  "id": "S2_MARTA_J_niewazne",
+  "kind": "tts",
+  "tool_version": "1.1.0",
+  "model": "eleven_v4",
+  "voice_id": "ldzFbnOs5w23MLcNBXQx",
+  "chars": 68,
+  "output_format": "mp3_44100_128",
+  "params": {
+    "text": "[dismissive, tired, quick] Nieważne, za dużo na głowie. Idę do sali.",
+    "model_id": "eleven_v4",
+    "language_code": "pl",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75
+    }
+  },
+  "spec_hash": "699fc23348fa2f03ca00436a678b5b6b943ad2d1bd279fa073928d69a62db70e",
+  "duration_s": 3.239,
+  "file": "S2_MARTA_J_niewazne.mp3",
+  "sha256": "689c875ae411306c4c33e8276f6063666f97586e5b0d8350e5026312a5432d44",
+  "bytes": 52287,
+  "estimated_usd": 0.00544,
+  "actual_usd": 0.00544,
+  "actual_usd_note": "znaki x cena katalogowa; nie rozliczenie planu",
+  "provider_request_id": "7SmlAQ8Aym37BV3i6gcM",
+  "created_at": "2026-12-05T18:32:56Z"
+}
