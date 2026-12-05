@@ -149,3 +149,10 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 
 - Klip S2-L 10 s (0,6753 USD). Plan ogólny z góry, kamera odjeżdża i się wznosi; Marta z raportem idzie między biurkami, siada ok. 4,5–5,0 s, do końca widoczna (mała) przy biurku; plecak na krześle obok; zielona mapa Polski. Dźwięk: krzesło przy siadaniu (`S2_krzeslo`, wejście 4,35 s), tło 55,19–65,19 z wyciszeniem na ostatnie 1,5 s.
 - **Scena 2 kompletna:** `media/E01_ADAM_do_testow/E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4` (65,3 s, A–L, zapasy wycięte). Koszt wideo sceny 2 dziś: A 0,6753 + B 0,3391 + C 0,4063 + D 0,4063 + E 0,2718 + F 0,3391 + G 0,3391 + H 0,3391 + I v1 0,6081 (odrzucone) + I v2 0,6081 + J 0,4063 + L 0,6753 = **5,51 USD** (plus wcześniejsze A v1/v2).
+
+### S2-L v2 — poprawka: Marta omija biurko i krzesło (2026-12-05)
+
+- Uwaga właściciela: w v1 Marta przechodziła przez biurko i krzesło. v1 w `media/scena2/wideo/odrzucone/S2-L_v1_przez_biurko.mp4`.
+- Prompt: start state (Marta w wolnym przejściu, jej biurko na końcu rzędu), ruch sekunda po sekundzie (0–3 s przejście, 3–3,8 s obejście końca rzędu, odsunięcie krzesła ręką, siadanie), PHYSICAL RULE (biurka i krzesła są twarde, chodzi tylko po wolnej podłodze).
+- Wynik (kontrola klatek 4 fps + zbliżenie 6 fps): idzie przejściem, obchodzi koniec rzędu, staje obok krzesła, siada ok. 6,3 s. Brak przenikania przez meble.
+- Dźwięk krzesła przesunięty na 6,05 s (siadanie). Koszt: 0,6753 USD.

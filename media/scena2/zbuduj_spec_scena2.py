@@ -125,12 +125,18 @@ S = [
 ),
  ('S2-L', '51.2-61.0', 0, 10, [M, L('glowny')], [],
   MT + 'is Image 1. WIDE HIGH SHOT of the whole control room, the camera slowly pulls back and rises during the whole '
-  'clip. START STATE: Marta walks between the desks holding the printed report; her backpack hangs on the empty chair '
-  'next to her own chair and her coffee cup stands on her desk. STAGING: 0-5.0 s she walks calmly (not fast) between the desks to her own '
-  'desk; 5.0-5.8 s she sits down on her own chair (the chair stays in place); from 5.8 s she puts the report on the '
-  'desk and turns to her monitors, staying seated to the end. Operators keep working calmly, the huge wall screen with '
-  'the GREEN calm map of Poland dominates the frame. Marta stays visible, small, at her desk until the last frame. No '
-  'door is opened, nobody enters or leaves the room. ' + SIL
+  'clip. The rows of desks are separated by WIDE EMPTY AISLES. START STATE: Marta stands in an empty aisle between two '
+  'rows of desks, holding the printed report; her own desk is at the END of the row on her right, her office chair is '
+  'pushed in under that desk, her backpack hangs on the empty chair next to it, her coffee cup stands on her desk. '
+  'STAGING second by second: 0-3.0 s she walks calmly (not fast) straight along the EMPTY AISLE, nothing in her way; '
+  '3.0-3.8 s she walks AROUND the end of the desk row, staying in the free floor space, keeping a clear distance from '
+  'every desk and chair; 3.8-4.6 s she stops beside her desk and pulls her chair out from under the desk with her right '
+  'hand; 4.6-5.4 s she sits down on that chair; from 5.4 s she puts the report on the desk and turns to her monitors, '
+  'staying seated to the end. PHYSICAL RULE: desks and chairs are solid objects; Marta walks only on free floor; her '
+  'body and legs NEVER pass through, overlap or clip into any desk, chair or monitor; she never steps over furniture; no '
+  'desk or chair stands between her and her path. Operators keep working calmly, the huge wall screen with the GREEN '
+  'calm map of Poland dominates the frame. Marta stays visible, small, at her desk until the last frame. No door is '
+  'opened, nobody enters or leaves the room. ' + SIL
 ),
 ]
 clips = []
