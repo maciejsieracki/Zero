@@ -280,3 +280,4 @@ Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne
 - Szept Very (E01-S03-001, polski) na 33,5 s (UJ3-08 + 1,5 s), ×1,5, średnio -28 dB (ok. 14 dB nad tłem).
 - Szelest karteczki 22,0 s i 23,2 s (UJ3-05): zastępczo wycinki `S2_raport_podanie` ×0,4 — docelowo osobny efekt.
 - Bez kroków, bez klików kapsla, bez śluzy (D-5/D-6), bez muzyki.
+- **Poprawka właściciela 2 („szept OK, ale bez dźwięków i szumu, jakby samochody za oknem”): tło laboratorium usunięte całkowicie.** Zostają tylko szept (33,5 s) i szelest karteczki (22,0 i 23,2 s); między nimi cisza cyfrowa.
