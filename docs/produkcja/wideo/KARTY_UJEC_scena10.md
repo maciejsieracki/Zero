@@ -52,9 +52,9 @@ W tej sekwencji **zamknięte cały czas i poza kadrem** — nikt nie wchodzi ani
 regale (z jej prawej, patrząc od pokoju — z lewej w kadrze) a okrągłym stolikiem; kolana podciągnięte, twarzą do
 pokoju. **Fotel ze swetrem** ok. 2 m od niej, w prawym rogu.
 
-**Wolna droga (UJ17-07):** z miejsca pod oknem jeden krok w przód (od ściany) na dywan → w prawo po dywanie, przed
+**Wolna droga (UJ17-07):** z miejsca pod oknem jeden krok w przód (od ściany) na dywan → w prawo kadru (jej lewa strona) po dywanie, przed
 stolikiem od strony pokoju (NIE między stolikiem a kaloryferem) → staje na skraju dywanu przodem do fotela, ok. 0,5 m przed
-nim. Bez przeszkód; telefon zostaje przy ścianie poza drogą.
+nim. Bez przeszkód; telefon zostaje przy ścianie z jej prawej strony (w kadrze z lewej, od strony doniczki), poza drogą.
 
 **Oś akcji sceny 10:** Karolina zawsze po LEWEJ stronie kadru (pod oknem), fotel ze swetrem po PRAWEJ. W zbliżeniach
 Karolina w 3/4 patrzy w PRAWO (na fotel poza kadrem); okno nad nią i za nią. Kamera zawsze po stronie pokoju (dywanu),
@@ -138,8 +138,8 @@ speak”, „No cut inside the clip”, „the door of the room is never visible
 - **Kadr:** plan zbliżony Karoliny (głowa i ramiona), kamera na wysokości jej oczu, lekko z lewej, ona w 3/4 zwrócona w
   PRAWO kadru (ref. `KAROLINA_19_3_4_prawo`); tło: kaloryfer i dolna część okna za nią, nieostre. Kamera statyczna.
 - **Start:** siedzi pod oknem, telefon w PRAWEJ ręce na wysokości piersi (koniec UJ17-03).
-- **Sekunda po sekundzie:** 0–0,3 wdech; 0,3–1,3 unosi telefon PRAWĄ ręką do prawego ucha (ucho po dalszej stronie
-  głowy — telefon częściowo zasłonięty włosami, widać dłoń i krawędź telefonu); brwi lekko uniesione, wzrok w dół w
+- **Sekunda po sekundzie:** 0–0,3 wdech; 0,3–1,3 unosi telefon PRAWĄ ręką do prawego ucha (przy zwrocie w prawo kadru to
+  ucho od strony kamery — widać dłoń i telefon przy uchu, włosy odsunięte); brwi lekko uniesione, wzrok w dół w
   prawo, na punkt na podłodze; 1,3–1,5 nieruchomo, czeka; **1,50–3,93 z telefonu słychać automat** — ona słucha bez ruchu,
   na „niedostępny” (ok. 3,0–3,9) brwi opadają i ściągają się, usta zaciskają, jeden przełyk; 3,93–4,3 sekunda
   bezruchu; 4,3–5,0 opuszcza telefon przed siebie na wysokość piersi, kciuk prawej dłoni kończy połączenie (ekran gaśnie);
@@ -189,7 +189,7 @@ speak”, „No cut inside the clip”, „the door of the room is never visible
 - **Sekunda po sekundzie:** 0–0,5 siedzi, wdech; 0,5–1,5 PRAWĄ ręką bierze telefon z kolana i kładzie go na podłodze
   przy ścianie, z prawej strony, ekranem w dół lub w górę (czarny); 1,5–3,0 opiera LEWĄ dłoń o podłogę i powoli wstaje
   (najpierw na kolano, potem na nogi), bez pośpiechu; 3,0–3,6 robi jeden krok w przód, od ściany, na dywan; 3,6–5,2 skręca
-  w prawo i idzie dwa–trzy spokojne kroki po dywanie, PRZED stolikiem (od strony pokoju), nie dotyka go; 5,2–6,0 staje
+  w prawo kadru (w swoją lewą) i idzie dwa–trzy spokojne kroki po dywanie, PRZED stolikiem (od strony pokoju), nie dotyka go; 5,2–6,0 staje
   ok. 0,5 m przed fotelem, przodem do niego, wstrzymuje oddech, ręce opuszczone.
 - **Dźwięk:** stuk telefonu o podłogę (ok. 1,3 s, z klatek), szelest ubrania przy wstawaniu (1,5–3,0); kroków NIE
   dodajemy (dywan, spokojny chód); bez muzyki.
