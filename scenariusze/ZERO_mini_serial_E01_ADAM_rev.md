@@ -71,6 +71,7 @@ na wynos, rowery, psy na smyczach, mężczyźni i kobiety razem,
 
 KAROLINA i MICHAŁ siedzą na murku przed budynkiem uczelni.
 On ma sweter -- jasnożółty, z nadrukiem dinozaura w okularach (z przodu i na plecach).
+Siedzą spokojnie i patrzą na siebie. Karolina chwyta w palce jego sweter przy dinozaurze.
 
   KAROLINA
   Skąd ty w ogóle masz takie rzeczy.
@@ -119,7 +120,8 @@ podaje jej rękę.
 Idą razem w stronę budynku. Karolina odwraca się raz jeszcze
 i patrzy na jego sweter ze śmiechem. On rozkłada ręce.
 
-Kamera zostaje na pustym murku przez chwilę.
+Przy torach zatrzymują się -- jedzie tramwaj. Stoją obok siebie, trzymając się za ręce,
+i czekają, aż przejedzie. Nikt nie znika z kadru.
 Świat trwa. Ciepło. Kompletność.
 
 

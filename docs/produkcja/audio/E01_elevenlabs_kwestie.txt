@@ -507,7 +507,7 @@ KONTEKST (ECHO-068):
   Scena, miejsce i moment T: EXT./INT. WARSZAWA — RANEK, ZWYKŁY DZIEŃ (SC L63); miejsce kwestii: murek przed budynkiem uczelni (SC L72); napis T: BRAK DANYCH (nagłówek bez napisu T, SC L62-L66)
   Kto słyszy i z jakiej odległości: Michał obok na murku, ok. 0,5 m
   Kwestia poprzednia: E01-S01-004 (MICHAŁ): „A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.”
-  Kwestia następna: E01-S01-006 (MICHAŁ): „Odbierz, odbierz.”
+  Kwestia następna: E01-S01-006 (MICHAŁ): „No weź, odbierz.”
   Relacja rozmówców: para, razem (SC L36 „Chłopak Karoliny”); żartują i dogryzają sobie ciepło
   Rola i funkcja postaci: 19 lat, córka Marty, studentka informatyki (SC L35); funkcja: zwyczajny świat sprzed katastrofy i jej późniejsza utrata
   Co postać wie i czego nie wie: wie, że ma zajęcia za osiem minut (SC L105) i że sweter dostał Michał od mamy (SC L79); o zagrożeniu nie wie nic (SC L65-L66); kontekst sceny: nikt w scenie nie zna zagrożenia: SC L65-L66 „Żadnego niepokoju”, „To jest świat, który działa”
@@ -537,9 +537,9 @@ LINIA SCENARIUSZA: L96 (etykieta mówcy w L95; scenariusz ZERO_mini_serial_E01_A
 POSTAĆ: MICHAŁ
 GŁOS (symbol z instrukcji .md): G-MICHAL (arkusz GL-02 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
-Odbierz, odbierz.
+No weź, odbierz.
 TEKST DO WKLEJENIA (ElevenLabs v4; znaczniki w nawiasach kwadratowych są PROPOZYCJĄ, tekst bez nawiasów = tekst dosłowny):
-[encouraging, light, quick] Odbierz, odbierz.
+[encouraging, light, quick] No weź, odbierz.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
@@ -594,7 +594,7 @@ USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I
 KONTEKST (ECHO-068):
   Scena, miejsce i moment T: EXT./INT. WARSZAWA — RANEK, ZWYKŁY DZIEŃ (SC L63); miejsce kwestii: murek przed budynkiem uczelni (SC L72); napis T: BRAK DANYCH (nagłówek bez napisu T, SC L62-L66)
   Kto słyszy i z jakiej odległości: Michał obok; Marta w słuchawce (nie słychać jej głosu na tym etapie)
-  Kwestia poprzednia: E01-S01-006 (MICHAŁ): „Odbierz, odbierz.”
+  Kwestia poprzednia: E01-S01-006 (MICHAŁ): „No weź, odbierz.”
   Kwestia następna: E01-S01-008 (MARTA): „Karolina, czy wzięłaś klucze od piwnicy, bo --”
   Relacja rozmówców: para, razem (SC L36 „Chłopak Karoliny”); żartują i dogryzają sobie ciepło
   Rola i funkcja postaci: 19 lat, córka Marty, studentka informatyki (SC L35); funkcja: zwyczajny świat sprzed katastrofy i jej późniejsza utrata

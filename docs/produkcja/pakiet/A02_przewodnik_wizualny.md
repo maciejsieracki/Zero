@@ -770,7 +770,7 @@ Zgodnosc z PR2: czasy (start, koniec, klatki) i dlugosci klipow (9, 6, 3, 20, 19
 | K04 -> K05 | CUT (ciecie montazowe) | PR2: K05 jest nowym ujeciem bez `first_frame` (PR2 L639); ciecie na zblizenie telefonu | montaz; zgodnosc ukladu siedzenia, ubioru, swiatla i tla miedzy kl. 911 i kl. 948 (tabela ciaglosci: PR2 sek. 7 poz. 7); kl. 912 to ciecie na zblizenie telefonu, ktore nie musi kontynuowac ukladu (PR2 L639) |
 | K05 -> K06 | ciaglosc klatek (`last_frame` -> `first_frame`) | oboje stoja twarza w twarz (PR2 T11) | `first_frame` K06 = ostatnia klatka K05 (klip z postaciami: bez `reference_image` w tym zadaniu, V-19) |
 | K06 -> K07 | CUT, zmiana planu na szeroki | «Idą razem w stronę budynku.» (SC L119) | montaz |
-| K07 -> K08 | CUT, pusty kadr po wyjsciu | «Kamera zostaje na pustym murku przez chwilę.» (SC L122) | montaz; K08 z planszy pustego murku |
+| K07+K08 | jedno ujecie bez ciecia (ECHO-099) | «Przy torach zatrzymują się -- jedzie tramwaj. [...] Nikt nie znika z kadru.» (SC, po zmianie) | jedno 10-sekundowe ujecie z widoku S lokalizacji M01; K08 z pustego murka usuniete |
 
 Zgodnosc z istniejacymi ujeciami: lotnicze K01 (KBP-01), pusty murek K08 (KBP-02) i insert swetra K03 (KBP-03) sa tymi samymi kadrami co w PR2; dodatkowe kadry uzupelniajace i przejscia Sceny 1 (propozycje z miejscem w osi czasu w ms i klatkach, bez zmiany kanonicznych kwestii i ich czasu) zbiera osobna pozycja B07 (PAKIET-024).
 

@@ -1,3 +1,5 @@
+> **UWAGA (ECHO-099):** ten dokument to wcześniejszy plan dla Klinga. Aktualny stan produkcji Sceny 1 (Seedance, 76,5 s) jest w `docs/produkcja/wideo/ROZPISKA_sceny_1_czasy_z_audio.md`, sekcja „STAN KOŃCOWY ZGODNY Z WIDEO”.
+
 # ZERO — E01 ADAM — Scena 1 — plik produkcyjny dla Kling 4.0
 
 Temat: ZERO-PROD-002-scena1-kling (ECHO-036, sprostowanie ECHO-037: narzedzie docelowe = **Kling 4.0**, nie Seedance, nie Veo). Rola: Operator (Opus 5.5), runda 3 z 3 (poprawki rund 2-3: E-1-x, E-2-1). Data: 2026-11-28.

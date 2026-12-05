@@ -114,3 +114,8 @@ Pliki: `media/scena1/SCENA1_audio_pod_wideo_v1.mp3/.json`, `SCENA1_wideo_audio_v
 - Konsola ModelArk → Model activation → Vision models: `Dreamina-Seedance-2.5-flash` oraz `Dola-Seedream-5.5` są **Activated**, kolumna „Free inference quota” = „–” (brak darmowej puli dla tych modeli; darmowe 500 tys. tokenów dotyczy wybranych modeli językowych).
 - Cena Seedance 2.5 Flash: **0,0070 USD / 1000 tokenów** (wejście bez wideo), 0,0043 USD / 1000 tokenów (z wideo na wejściu). Seedream 5.5: 0,020–0,079 USD za obraz wyjściowy. Sprawdzenie: 1 612 848 tokenów × 0,0070 = ok. 11,29 USD, zgodnie z naszym szacunkiem (0,0674 USD/s).
 - Płatność według zużycia, bez limitu tokenów; przełącznik „upper limit of model usage” wyłączony. Saldo konta: w sekcji rozliczeń konsoli, nie na tym ekranie.
+
+## Aktualizacja 2026-12-05 (ECHO-099) — zgodność z wideo
+- Scena 1: stan końcowy w `ROZPISKA_sceny_1_czasy_z_audio.md`, sekcja „STAN KOŃCOWY ZGODNY Z WIDEO”; wideo `SCENA1_wideo_audio_v13.mp4` (76,5 s), audio `SCENA1_audio_pod_wideo_v6.mp3`. K07 i K08 zastąpione jednym ujęciem (idą, zatrzymują się, tramwaj przejeżdża, stoją).
+- Zmiana procesu (decyzja właściciela): sceny 2 i kolejne — najpierw wideo, potem audio dopasowane do ruchu ust (bez przyspieszania dialogów). Scena 2 ma zaakceptowane audio FINAL; sposób postępowania ze sceną 2 (zachować audio FINAL i dopasować wideo albo zrobić audio od nowa) wymaga potwierdzenia właściciela przed generowaniem.
+- Dokumentacja zsynchronizowana z wideo: scenariusz E01 (naszywka z przodu i z tyłu, dotyk swetra, „No weź, odbierz.”, zakończenie przy torach), A02, A03, A04, A06, `E01_elevenlabs_kwestie.txt`, audiobook.

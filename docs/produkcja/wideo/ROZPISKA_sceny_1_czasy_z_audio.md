@@ -23,3 +23,23 @@ Referencje: MICHAL_22_glowny, KAROLINA_19_glowny, M01_NOWY_SWIAT_MUREK_glowny (K
 - Prompty K04 i K07: Michał uśmiecha się, nie śmieje się na głos. K04–K06: „single continuous shot”.
 - Treść kwestii w promptach = tekst nagrań ElevenLabs (sprawdzone dla wszystkich 12 kwestii); czasy kwestii = czasy z `SCENA1_audio_FINAL.json`.
 - Brakujących nagrań nie ma: nic nie zlecono do ElevenLabs.
+
+## STAN KOŃCOWY ZGODNY Z WIDEO (ECHO-099, 2026-12-05) — obowiązuje zamiast tabeli wyżej
+
+Tabela na początku tego pliku to plan z audio FINAL (79 s). Wyprodukowana scena ma **76,5 s** i audio dopasowane do wideo (`SCENA1_audio_pod_wideo_v6.mp3`; wideo `SCENA1_wideo_audio_v13.mp4`).
+
+| Klip | Czas w scenie | Plik | Zdarzenia (stan faktyczny) |
+|---|---|---|---|
+| K01 | 0–9 s | `S1-K01.mp4` | widok z góry, tramwaj, kamera przy murku |
+| K02 | 9–15 s | `S1-K02.mp4` | siedzą spokojnie i patrzą na siebie (nikt nie wskazuje dinozaura) |
+| K03 | 15–19 s | `S1-K03.mp4` | Karolina dotyka swetra przy dinozaurze, zanim zapyta „Skąd ty to masz” |
+| K04 | 19–39 s | `S1-K04.mp4` | dialog + śmiech Karoliny i cichy śmiech Michała; telefon wibruje 37,8 s |
+| K05 | 39–61 s | `S1-K05.mp4` | „Moja mama.” 41,4–42,15 s (otwarcie ust, pomiar na zbliżeniach ust, ECHO-094); rozmowa z Martą; Michał wstaje |
+| K06 | 61–66,5 s | `S1-K06.mp4` (przycięty z 8 s) | idą w stronę budynku; przycięty, żeby nie kończył się widokiem z tyłu bez naszywki (ECHO-090) |
+| K07+K08 | 66,5–76,5 s | `S1-K0708.mp4` (jedno ujęcie 10 s, widok S lokalizacji M01) | idą po bruku przed murkiem, Karolina odwraca się i śmieje ok. 69 s, Michał rozkłada ręce; zatrzymują się przy torach; tramwaj przejeżdża prosto po torach za nimi; stoją widoczni do końca (ECHO-099) |
+
+Zmiany względem planu: K07 i K08 zastąpione jednym ujęciem; poprzednie wersje zarchiwizowane w `media/scena1/wideo/` (`S1-K07_v*.mp4`, `S1-K08_v1_*.mp4`). Naszywka z dinozaurem: z przodu i na plecach, w każdym klipie.
+
+Audio (v6) — przyspieszenia linii wprowadzone przy dopasowaniu do ruchu ust (`atempo`): Karolina 1,30 (19,4 s), Michał 1,25 (21,6 s), Karolina 1,15 (26,05 s), Michał 1,17 (29,6 s), „Moja mama.” 1,30 (40,92 s), Michał „No weź, odbierz.” 1,30 (42,1 s), pozostałe 1,0–1,3. Śmiech Karoliny 33,3 s i 68,9 s, śmiech Michała (take A) 34,7 s, wibracja telefonu 37,8 s. Decyzja właściciela: w kolejnych scenach najpierw wideo, potem audio, żeby nie przyspieszać dialogów (ECHO-099).
+
+Koszt wideo Sceny 1 (Seedance 2.5 Flash 480p, bez wersji odrzuconych): ok. 5,3 USD; łącznie z poprawkami K02, K03, K07 (8 wersji) i K08 oraz obrazami referencyjnymi — patrz rachunek w `INSTRUKCJA_unikanie_bledow_generowania_wideo.md`, sekcja 5.

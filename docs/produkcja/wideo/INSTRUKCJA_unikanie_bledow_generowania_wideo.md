@@ -63,9 +63,8 @@ przy wysyłce pliku. Nie pytaj o rzeczy, które da się obejrzeć na kadrze.
 ## 5. Koszty i konto BytePlus (ModelArk)
 
 - Seedance 2.5 Flash 480p: ok. 0,067 USD za sekundę wideo; klip 5 s ≈ 0,34 USD, 20 s ≈ 1,35 USD. Rozliczane za udane klipy.
-- Konto to płatność za zużycie (pay-as-you-go): brak puli darmowych tokenów w konsoli (Model activation: „–”), saldo ani limit
-  nie są dostępne przez klucz API. Grudzień (do 2026-12-05): 30 USD na rachunku; moje wyliczenie samych klipów było niższe
-  (ok. 11 USD) — rozbieżność niewyjaśniona (obrazy Seedream, testy?). Sprawdzić: Billing center → Bill management → Bill details.
+- Konto: płatność za zużycie (pay-as-you-go) **pokryta planem oszczędnościowym** (Savings plan) kupionym za 30 USD miesięcznie. Bill details (zrzut właściciela, 2026-12-05): „AI-SavingsPlans”, tryb Yearly/monthly, 30,00 USD; zużycie z odliczeniem od planu: ModelArk_video_generation 12,985 USD (= ok. 1,855 mln tokenów × 0,007 USD/1K, zgodne z moim liczeniem), Seedream (obrazy) 5,514 USD; razem odliczone 18,499 USD; do zapłaty 30,00 USD (sam plan). Pozostało w planie ok. 11,5 USD (30,00 − 18,50) — sprawdzić w Billing center → „Savings plans”.
+- Saldo ani limit nie są dostępne przez klucz API; tokeny z API (suma z zadań) zgadzają się z rachunkiem co do centa, więc można je liczyć samemu: koszt = tokeny × 0,007 USD/1K (bez wideo na wejściu).
 - Pakiety: Billing center → „Resource package” (lewe menu). Sprawdzone 2026-12-05 (zrzut właściciela): lista PUSTA („There is currently no content”) — brak wykupionego pakietu, więc nie ma „pozostałych tokenów”; płacimy za zużycie. Limit można tylko ustawić samemu (patrz niżej).
 - Automatyczne obciążenie karty przy saldzie 50 USD lub 2. dnia miesiąca — to próg rozliczenia, nie limit.
 - Limit zużycia można ustawić w konsoli ModelArk (opcja „upper limit of model usage”) — niewłączony.
@@ -86,3 +85,9 @@ przy wysyłce pliku. Nie pytaj o rzeczy, które da się obejrzeć na kadrze.
 - [ ] Usta vs głos zmierzone na zbliżeniach ust, nie na całej twarzy
 - [ ] Tylko to, co właściciel wskazał, zostało zmienione; reszta bez zmian (porównaj `git show --stat`)
 - [ ] ECHO dopisane, commit i push, plik wysłany, podany koszt
+
+## 8. Zmiana procesu: najpierw wideo, potem audio (decyzja właściciela, 2026-12-05)
+Cytat: „W kolejnych scenach będziemy generować najpierw wideo, a potem audio, żeby tak nie robić [przyspieszać dialogów]. Być może użyjemy tego Eleven Labs leap.”
+- Dotychczas (sceny 0–1): audio zaakceptowane → wideo → audio dopasowane do ruchu ust (`atempo` do 1,3×, linie przyspieszone). To powodowało przyspieszone dialogi.
+- Od sceny 3 (i scena 2 po potwierdzeniu): (1) rozpiska ujęć i opis działań BEZ narzucania czasów kwestii, (2) generowanie wideo, (3) pomiar ruchu ust na zbliżeniach, (4) nagranie kwestii w ElevenLabs tak, żeby trafiały w usta (długość kwestii dopasowana do czasu mowy w wideo), (5) montaż.
+- „ElevenLabs leap” — nazwa narzędzia podana przez właściciela, do potwierdzenia i sprawdzenia (zakres, cena, polski) przed użyciem; nie zakładamy, co robi.

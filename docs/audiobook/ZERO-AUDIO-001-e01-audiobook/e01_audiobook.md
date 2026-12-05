@@ -24,7 +24,7 @@ Telefon Karoliny wibruje. Patrzy na ekran.
 
 — Moja mama.
 
-— Odbierz, odbierz.
+— No weź, odbierz.
 
 Karolina odbiera.
 

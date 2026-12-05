@@ -209,11 +209,11 @@ Zlecenie: kanon wygladu Karoliny wg instrukcji (ciemne wlosy do ramion, zielona 
 | Cecha | Wartosc | Zrodlo | Uwaga |
 |---|---|---|---|
 | Sweter | jasnozolty z nadrukiem dinozaura w okularach | **KANON-SC** `SC L73` `On ma sweter -- jasnożółty, z nadrukiem dinozaura w okularach.` | kolor dinozaura i dokladny nadruk w SC nieokreslone |
-| Nadruk — szczegoly robocze | jeden dinozaur na srodku piersi; w `F1` "approximately 12-15 cm tall", zwrocony w prawo, z duza glowa | `F1 L64-L68` | **RZ-02**: `UAF L22` i `F1 L65` `EXACTLY ONE green cartoon dinosaur` (bez okularow, zielony); SC i `BS10 L47` maja okulary. **Q-02** |
+| Nadruk — szczegoly robocze | jeden dinozaur na srodku piersi i jeden taki sam, tego samego rozmiaru, na plecach (SC L73; ECHO-089); w `F1` "approximately 12-15 cm tall", zwrocony w prawo, z duza glowa | `F1 L64-L68` | **RZ-02**: `UAF L22` i `F1 L65` `EXACTLY ONE green cartoon dinosaur` (bez okularow, zielony); SC i `BS10 L47` maja okulary. **Q-02** |
 | Wlosy | brazowe, srednia dlugosc (nieco za uszami), lekka naturalna fala | `UAF L24` `Brown medium-length hair, gentle face.`; `F1 L69-L70` | SC milczy |
 | Twarz | lagodna, otwarta, bez brody lub z bardzo lekkim zarostem | `UAF L24`; `F1 L70`; `A02 L38` `Twarz otwarta, nieironiczna` | rysy szczegolowe: BRAK DANYCH |
 | Sweter — faktura | gruby warkocz, nieco za duzy, listwy na dole i rekawach | `F1 L63-L65` | rzad 4 |
-| Czego NIE ma | drugiego dinozaura, innego nadruku, wzoru powtarzalnego | `UAF L22-L24`; `UAB L6-L9` | zgodne z `SC L73` (jeden nadruk); jedyna rozbieznosc: okulary dinozaura (RZ-02, Q-02) |
+| Czego NIE ma | drugiego dinozaura na piersi, nadruku na rekawach, innego nadruku, wzoru powtarzalnego | `UAF L22-L24`; `UAB L6-L9` | zgodne z `SC L73` (jeden nadruk); jedyna rozbieznosc: okulary dinozaura (RZ-02, Q-02) |
 
 ### 2.3 Zasady wspolne wygladu i generowania postaci (obowiazuja w calej biblii)
 
