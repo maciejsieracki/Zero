@@ -123,3 +123,8 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 
 - Pomiar: w poprzednim tle (i w każdej z 3 nowych prób ElevenLabs) pasmo poniżej 200 Hz było tak głośne jak samo biuro (np. -56,6 vs -58,3 dB) — to jest to buczenie; ElevenLabs dokłada je mimo zakazu w opisie.
 - Nowe tło `media/elevenlabs_nowe/efekty/S2_tlo_biuro_bez_buczenia.mp3`: tylko klawiatury, kliknięcia, kartki (wariant 2 z 3) + filtr: 2× górnoprzepustowy 250 Hz, odszumianie (afftdn -60 dB), dolnoprzepustowy 12 kHz. Wynik: pasmo < 200 Hz -85 dB (o 25 dB ciszej niż biuro), 9 przerw ciszy. Głośność ×3. Efekty (drzwi, szafa, kartki) też z filtrem 120 Hz. W gotowych ujęciach niskie pasmo 17–24 dB poniżej reszty. Dialogi bez zmian (przyjęte).
+
+## Ujęcie I v1 — ODRZUCONE przeze mnie (2026-12-05)
+
+- Klip S2-I 9 s (0,6081 USD). Błąd krytyczny: ujęcie „zza lewego ramienia Tomka” — generator zrobił z ramienia drugiego mężczyznę w jasnoniebieskiej koszuli, podobnego do Tomka, a obok stoi „prawdziwy” Tomek → w kadrze dwóch Tomków. Klip w `media/scena2/wideo/odrzucone/S2-I_v1_podwojny_Tomek.mp4` (+ arkusz klatek). Nie użyty.
+- Poprawka w promptach I i J (J miało to samo ryzyko „zza ramienia Marty”): dwójka z boku, Tomek z lewej, Marta z prawej, „EXACTLY TWO people… each appears ONCE… no shoulder or head in the foreground”.
