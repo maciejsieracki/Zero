@@ -298,3 +298,8 @@ Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne
 - **Odchylenie UJ3-10:** Vera zostaje przy boksie do ok. 2,5 s, ok. 3,0 s odwraca się przodem do kamery, wychodzi prawą
   krawędzią dopiero ok. 5,5–5,75 s (karta: do 2,8 s). Rozwiązanie bez płatnej powtórki: stopklatka ostatniej klatki 2,5 s
   pod napis. Powtórka klipu (6 s ≈ 0,41 USD) tylko na polecenie.
+
+## Połączenie scen 2 i 3 (2026-12-05)
+
+`media/E01_ADAM_do_testow/E01_SCENA02-03_ADAM_PSE_i_Oslo.mp4` — 114,75 s (scena 2: 0–65,25 s, scena 3: od 65,25 s),
+twarde cięcie, dźwięk 48 kHz. Karteczka na kamerze zostaje (decyzja właściciela).
