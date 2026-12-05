@@ -1,0 +1,44 @@
+{
+  "id": "VERA_dzis64_profil_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "878b80b4241ac89ac936c8273da41f2d78ca6dd995598bbb5cd153a939bf7863",
+  "prompt_chars": 1307,
+  "reference_ids": [
+    "VERA_dzis64_glowny",
+    "VERA_dzis64_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "VERA_dzis64_glowny",
+      "sha256": "2125b15b637e35a79b0371f4731f788ec6e644e500d9fc0e440411d3193d2fe3"
+    },
+    {
+      "id": "VERA_dzis64_sylwetka",
+      "sha256": "6054b8aee47507f2a5d47c04b930bae5e3fed5f274b094616fb34004461fc790"
+    }
+  ],
+  "spec_hash": "48fe7cef2a49e104815ccbe27dfe02d8c1b954e4c6bb236752ec77112efddd38",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "VERA_dzis64_profil_prawo.jpg",
+  "bytes": 196705,
+  "sha256": "70afa22f1fcca2a81f787d6c160447102e00289072626567b42141bad32b70c3",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.076,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:39:51Z"
+}

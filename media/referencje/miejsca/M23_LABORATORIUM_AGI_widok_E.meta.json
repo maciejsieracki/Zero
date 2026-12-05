@@ -1,0 +1,39 @@
+{
+  "id": "M23_LABORATORIUM_AGI_widok_E",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "99eef1b0e662b03913fa81beab0409a4803ead011f998f48da98eaf0582ef684",
+  "prompt_chars": 890,
+  "reference_ids": [
+    "M23_LABORATORIUM_AGI_glowny"
+  ],
+  "references": [
+    {
+      "id": "M23_LABORATORIUM_AGI_glowny",
+      "sha256": "5785a3db7ec3727a60263362021d196796ac622a29f8b8edc0ad481fa9baf6b3"
+    }
+  ],
+  "spec_hash": "8a61fd6eb382b31f6d8832f2f50536af77ef1bc1d65261fb94b27edbd921df79",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M23_LABORATORIUM_AGI_widok_E.jpg",
+  "bytes": 429785,
+  "sha256": "ebae1150e0cb7ed66a1b6daeffaf73e033c6eb8e880441dc950dc65078d56822",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 21.256,
+  "reason": "referencja M23_LABORATORIUM_AGI_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:40:43Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "M22_ESA_DARMSTADT_KONTROLA_widok_S",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "c05e60ad525a67a6301f5fb3d124f1921becef19575f3b52544565225a45ec2b",
+  "prompt_chars": 911,
+  "reference_ids": [
+    "M22_ESA_DARMSTADT_KONTROLA_glowny"
+  ],
+  "references": [
+    {
+      "id": "M22_ESA_DARMSTADT_KONTROLA_glowny",
+      "sha256": "175209dda2ef5de3918d87895736f3468fc20555f459daf4404180d779af72a4"
+    }
+  ],
+  "spec_hash": "3505fa728a5e8a82abd46eb67e4c176b3cd127e3eb9db445a4d4fd3635136df4",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M22_ESA_DARMSTADT_KONTROLA_widok_S.jpg",
+  "bytes": 476779,
+  "sha256": "f569d145e0e04b6b90116d46c9656a0388e7920328d5789e80f030c6b3c02b94",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 19.84,
+  "reason": "referencja M22_ESA_DARMSTADT_KONTROLA_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:39:13Z"
+}

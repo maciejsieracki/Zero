@@ -1,0 +1,44 @@
+{
+  "id": "VERA_P2_35_profil_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "c20ad0461251b86250942f9f76b4023f8bdf7ae85453d98bb802dd0b34a68d3f",
+  "prompt_chars": 1329,
+  "reference_ids": [
+    "VERA_P2_35_glowny",
+    "VERA_P2_35_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "VERA_P2_35_glowny",
+      "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e"
+    },
+    {
+      "id": "VERA_P2_35_sylwetka",
+      "sha256": "65e46f1f3f13a3d82656c673853c662ac8a3f71b44f4f807edf23923e9908ffb"
+    }
+  ],
+  "spec_hash": "5d070c108e1ff9a37c0bf1612a9ea8e73ec9a96721b9f974f35847a7fa7cbe95",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "VERA_P2_35_profil_lewo.jpg",
+  "bytes": 186537,
+  "sha256": "3c3a494dab58f50e25dffd8117937a4dce35d1c8959f8a376ed2c1ab7f23ac9a",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.654,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:41:28Z"
+}

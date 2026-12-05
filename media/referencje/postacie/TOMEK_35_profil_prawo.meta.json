@@ -1,0 +1,44 @@
+{
+  "id": "TOMEK_35_profil_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "35f64ea0e728c3f8dca6b4e52ee5b927ce55493cc3134e7550fd90694f955c4b",
+  "prompt_chars": 1190,
+  "reference_ids": [
+    "TOMEK_35_glowny",
+    "TOMEK_35_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "TOMEK_35_glowny",
+      "sha256": "21a68a62a4d9ff73df3a4b388a357393e9bd22bc461d1eba3e19b7b1fcba9d54"
+    },
+    {
+      "id": "TOMEK_35_sylwetka",
+      "sha256": "b462bf9e863b6df9d91bc2c0c9af5a955ff05d7c7be6e372921e6ed32e19723a"
+    }
+  ],
+  "spec_hash": "50ce656e21d15d1f35f8673401e1277806824951be8d81a0d63bd7d7f711117c",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "TOMEK_35_profil_prawo.jpg",
+  "bytes": 206872,
+  "sha256": "1f028736fd6ad126dfc2a1d93c2bd35136ccfe6a4b2fa24b1afb56e2bb7b5bf8",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.104,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:38:56Z"
+}

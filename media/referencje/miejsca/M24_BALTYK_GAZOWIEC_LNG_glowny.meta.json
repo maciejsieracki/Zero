@@ -1,0 +1,32 @@
+{
+  "id": "M24_BALTYK_GAZOWIEC_LNG_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "d2b9273ae8056fc81c4f954ebd39fb7eb388332de532221e9937efcddd299d36",
+  "prompt_chars": 834,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "e1a50ad1673cd51b6d7c2db9fb74517e84133e826a083be8cfaf2aad02b9b0fd",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M24_BALTYK_GAZOWIEC_LNG_glowny.jpg",
+  "bytes": 394353,
+  "sha256": "43ce7a5a8988642bcf7decce7414e56025116c9a5e28523e537e880dcdb5aef3",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.735,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:41:45Z"
+}

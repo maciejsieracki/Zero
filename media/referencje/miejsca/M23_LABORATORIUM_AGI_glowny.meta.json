@@ -1,0 +1,32 @@
+{
+  "id": "M23_LABORATORIUM_AGI_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "6469e00bebebb36d0f814b217eb6c3eff57031e102f006a2d8959eaac04bcc6f",
+  "prompt_chars": 847,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "f5124f769163826c11c5615505ddc421a2854c2ec23d2dc5e4c24319773af3cd",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M23_LABORATORIUM_AGI_glowny.jpg",
+  "bytes": 416134,
+  "sha256": "5785a3db7ec3727a60263362021d196796ac622a29f8b8edc0ad481fa9baf6b3",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 26.963,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:39:58Z"
+}
