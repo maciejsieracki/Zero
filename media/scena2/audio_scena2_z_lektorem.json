@@ -1,0 +1,90 @@
+{
+ "opis": "scena2/audio_scena2_z_lektorem (z lektorem), zlozone z kopii historii ElevenLabs, przerwy 0,4 s (dialog) i 0,7 s (lektor)",
+ "lacznie_ms": 85926,
+ "pozycje": [
+  {
+   "plik": "025_1795776949_iCVekGrlTLe1i7sPIRXz.mp3",
+   "nr": 25,
+   "postac": "LEKTOR",
+   "start_ms": 0,
+   "koniec_ms": 23327
+  },
+  {
+   "plik": "022_1795776945_T9VMZBk9HnTVi7GigAYv.mp3",
+   "nr": 22,
+   "postac": "TOMEK",
+   "start_ms": 24027,
+   "koniec_ms": 27502
+  },
+  {
+   "plik": "028_1795776956_MtGKSuqgq1GiKRDtMfMm.mp3",
+   "nr": 28,
+   "postac": "MARTA",
+   "start_ms": 27902,
+   "koniec_ms": 31951
+  },
+  {
+   "plik": "021_1795776943_WxOSkn8rclTHofDX38aS.mp3",
+   "nr": 21,
+   "postac": "TOMEK",
+   "start_ms": 32351,
+   "koniec_ms": 33657
+  },
+  {
+   "plik": "024_1795776947_kqGr5EpSABg2ZxByjKN5.mp3",
+   "nr": 24,
+   "postac": "MARTA",
+   "start_ms": 34057,
+   "koniec_ms": 36486
+  },
+  {
+   "plik": "030_1795776968_tPchUh1XZ1VlSF13Xutz.mp3",
+   "nr": 30,
+   "postac": "TOMEK",
+   "start_ms": 36886,
+   "koniec_ms": 39472
+  },
+  {
+   "plik": "029_1795776957_57JEQiXjwcj92goQxah3.mp3",
+   "nr": 29,
+   "postac": "LEKTOR",
+   "start_ms": 40172,
+   "koniec_ms": 62376
+  },
+  {
+   "plik": "027_1795776955_puTE7lAh4KGLoJNHkytN.mp3",
+   "nr": 27,
+   "postac": "LEKTOR",
+   "start_ms": 63076,
+   "koniec_ms": 67909
+  },
+  {
+   "plik": "026_1795776952_QjRh65ziJSLVjmgNX7Di.mp3",
+   "nr": 26,
+   "postac": "MARTA",
+   "start_ms": 68609,
+   "koniec_ms": 75688
+  },
+  {
+   "plik": "031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+   "nr": 31,
+   "postac": "TOMEK",
+   "start_ms": 76088,
+   "koniec_ms": 77081
+  },
+  {
+   "plik": "023_1795776945_dXFsCm7SEvhTTgmaUhQg.mp3",
+   "nr": 23,
+   "postac": "MARTA",
+   "start_ms": 77481,
+   "koniec_ms": 80485
+  },
+  {
+   "plik": "032_1795776974_2owt0vHiW2cNVJVDcX7T.mp3",
+   "nr": 32,
+   "postac": "LEKTOR",
+   "start_ms": 81185,
+   "koniec_ms": 85626
+  }
+ ]
+}

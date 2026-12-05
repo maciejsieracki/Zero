@@ -1,0 +1,104 @@
+{
+ "opis": "scena1/audio_scena1_z_lektorem (z lektorem), zlozone z kopii historii ElevenLabs, przerwy 0,4 s (dialog) i 0,7 s (lektor)",
+ "lacznie_ms": 69721,
+ "pozycje": [
+  {
+   "plik": "015_1795776638_7omEQriDXTzjsWW4fCZ6.mp3",
+   "nr": 15,
+   "postac": "LEKTOR",
+   "start_ms": 0,
+   "koniec_ms": 20349
+  },
+  {
+   "plik": "006_1795776627_h6uSY32MKrd5P85fTpQ9.mp3",
+   "nr": 6,
+   "postac": "KAROLINA",
+   "start_ms": 21049,
+   "koniec_ms": 23897
+  },
+  {
+   "plik": "008_1795776628_F38NkFoS0fSR97QxWsfw.mp3",
+   "nr": 8,
+   "postac": "MICHAL",
+   "start_ms": 24297,
+   "koniec_ms": 28973
+  },
+  {
+   "plik": "012_1795776632_LrUTUEbi8N7FwhOMGcjV.mp3",
+   "nr": 12,
+   "postac": "KAROLINA",
+   "start_ms": 29373,
+   "koniec_ms": 33239
+  },
+  {
+   "plik": "016_1795776641_D03U3BkY6v54l1XHgQHO.mp3",
+   "nr": 16,
+   "postac": "MICHAL",
+   "start_ms": 33639,
+   "koniec_ms": 37766
+  },
+  {
+   "plik": "019_1795776660_NHNqRgIH5LQWBzzUXtaM.mp3",
+   "nr": 19,
+   "postac": "LEKTOR",
+   "start_ms": 38466,
+   "koniec_ms": 44187
+  },
+  {
+   "plik": "007_1795776627_pxJnqOJjPzwWZMByfo2i.mp3",
+   "nr": 7,
+   "postac": "KAROLINA",
+   "start_ms": 44887,
+   "koniec_ms": 47003
+  },
+  {
+   "plik": "014_1795776637_N1OENLsIk5N3VHpNQGKd.mp3",
+   "nr": 14,
+   "postac": "MICHAL",
+   "start_ms": 47403,
+   "koniec_ms": 49440
+  },
+  {
+   "plik": "011_1795776630_QMrqxTmFUcVhGHuLLdLM.mp3",
+   "nr": 11,
+   "postac": "KAROLINA",
+   "start_ms": 49840,
+   "koniec_ms": 53236
+  },
+  {
+   "plik": "018_1795776654_n0h8hQtK0DVba7FOuVjY.mp3",
+   "nr": 18,
+   "postac": "MARTA",
+   "start_ms": 53636,
+   "koniec_ms": 57111
+  },
+  {
+   "plik": "013_1795776636_BtgOkFBQNxHqzus9YleK.mp3",
+   "nr": 13,
+   "postac": "KAROLINA",
+   "start_ms": 57511,
+   "koniec_ms": 60515
+  },
+  {
+   "plik": "010_1795776630_G8VH2Edqq6oo8mLiUZ1Z.mp3",
+   "nr": 10,
+   "postac": "MARTA",
+   "start_ms": 60915,
+   "koniec_ms": 64232
+  },
+  {
+   "plik": "009_1795776629_mdzJ1FXGd1dORR1F1Ydd.mp3",
+   "nr": 9,
+   "postac": "MICHAL",
+   "start_ms": 64632,
+   "koniec_ms": 66983
+  },
+  {
+   "plik": "017_1795776643_A1DIASp1P9SlePkouq3C.mp3",
+   "nr": 17,
+   "postac": "KAROLINA",
+   "start_ms": 67383,
+   "koniec_ms": 69421
+  }
+ ]
+}
