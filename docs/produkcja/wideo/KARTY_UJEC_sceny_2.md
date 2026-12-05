@@ -94,3 +94,9 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 
 - Głosy to nagrania właściciela z historii ElevenLabs (Flows, eleven_v4): Marta = „Alicja” (ldzFbnOs5w23MLcNBXQx), Tomek = „Maciej – Calm and Natural” (Felxk19qinu917ocW9Ma) — nic nie generowałem.
 - Przyczyna: suchy głos mono, dokładnie na środku, bez akustyki sali, na tle szerokiego stereo biura. Poprawka: filtr 90 Hz + krótkie odbicia sali, różne w lewym i prawym kanale (głos „siedzi” w pomieszczeniu). Miks A–E w jednym skrypcie `media/scena2/miks_podglad_scena2.py` (z kontrolą obecności audio).
+
+## Ujęcie F — wynik (2026-12-05)
+
+- Klip S2-F 5 s (0,3391 USD). Tomek stoi z lewej, patrzy w prawo, wydruki w ręce, lekki uśmiech; za nim zielona mapa Polski. Kamera bardziej na wysokości oczu niż „z dołu” — czytelne, nie poprawiam.
+- Usta: 1,3–2,2 s, pauza 2,3–2,5, 2,6–3,6 s → plik 030 wchodzi w 1,25 s klipu (pauza w pliku 1,10–1,41 trafia w zamknięte usta).
+- Po wycięciu zapasu 3,2 s; tło 28,09–31,29. Podgląd `S2_podglad_A-F.mp4` (31,35 s); starsze podglądy A-B…A-E usunięte (zastąpione).
