@@ -1,0 +1,88 @@
+# ZERO — instrukcja: jak unikać błędów przy generowaniu wideo i audio
+
+Obowiązkowa lektura przed każdym zleceniem generowania (Seedance, Seedream, ElevenLabs) i przed każdym
+montażem sceny. Powstała 2026-12-05 na podstawie scen 0, 1 i 2 (E01) i prośby właściciela:
+„zapisz, jakie problemy napotkaliśmy i jak je rozwiązaliśmy, żebyśmy zawsze to czytali”.
+Decyzja: ECHO-097. Każdy nowy błąd dopisujemy tutaj (data, objaw, przyczyna, rozwiązanie).
+
+## 0. Zasady nadrzędne (w skrócie)
+
+1. Każdą scenę najpierw zaplanuj z czasami z gotowego audio, potem generuj wideo, potem dopasuj audio do wideo.
+   Nie generuj wideo drugi raz, żeby naprawić timing — audio da się przesunąć za darmo, wideo kosztuje.
+2. Przed pokazaniem właścicielowi wideo obejrzyj je sam: arkusz klatek co ok. 0,8 s plus ostatnia klatka.
+3. Zmieniaj jedną rzecz naraz. Wszystko, co właściciel zaakceptował, zostaje nietknięte (klipy, linie audio).
+4. Każdą starą wersję klipu archiwizuj pod nazwą z powodem (np. `S1-K07_v5_daleko_za_murkiem_znikaja.mp4`).
+5. Każdy plik produkcyjny: commit + push od razu (ECHO-082), wpis ECHO z cytatem właściciela i „ODCZYT ORKIESTRATORA”.
+6. Płatne generowanie: tylko po wyraźnym poleceniu właściciela, z podaniem kwoty (dry-run → `--execute --budget-usd`).
+
+## 1. Dopasowanie głosu do ruchu ust
+
+| Objaw | Przyczyna | Rozwiązanie |
+|---|---|---|
+| „Mówi Karolina, a film pokazuje Michała i odwrotnie” | Audio zatwierdzone przed wideo; Seedance układa ruch po swojemu | Zmierz ruch ust w gotowym wideo i przesuń linie audio (ECHO-088). Wideo nie generuj ponownie. |
+| „Moja mama” 1 s za wcześnie/za późno, kilka poprawek z rzędu (ECHO-092, 094) | Mierzyłem ruch w całej okolicy twarzy: wyłapywał ruch głowy i włosów, nie ust | Mierz TYLKO na zbliżeniach ust (crop ok. 130x70 px, klatka co 0,1 s, arkusz 4x3). Szukaj klatek z otwartymi ustami; początek mowy = pierwsza klatka z otwartymi ustami. Przesuń tylko tę jedną linię; resztę zostaw. |
+| Linia audio ma w pliku ciszę/oddech na początku lub końcu | ElevenLabs dodaje oddech/ogon | Dopasuj początek MOWY (nie pliku): `start = czas_ust − offset_mowy_w_pliku / tempo`; ogon obetnij `trim=` + `fade_out=` |
+| Nakładanie się linii po przesunięciu | Za późny start jednej, za wczesny drugiej | Sprawdź obwiednię RMS w oknie ±3 s (skrypt w sesji) i kolejną linię drugiej postaci |
+
+Kolejność pracy: (1) audio zatwierdzone, (2) wideo z promptem z osią czasu, (3) pomiar ust na zbliżeniach,
+(4) przeliczenie startów linii, (5) tylko niezbędne przesunięcia, (6) nowa wersja audio `..._vN.mp3`, (7) montaż.
+
+## 2. Ciągłość postaci i rekwizytów
+
+- Naszywka z dinozaurem w okularach: ZAWSZE z przodu I z tyłu swetra Michała, ten sam rozmiar, w KAŻDYM
+  klipie i w KAŻDYM prompcie („visible in every frame”). Błąd: w ostatnim ujęciu dinozaur „pojawiał się
+  znikąd” na plecach, bo wcześniejszy klip kończył się widokiem z tyłu bez naszywki. Rozwiązanie: naszywka w
+  promptach wszystkich klipów + przycięcie klipu, który kończył się widokiem z tyłu (K06 do 5,5 s).
+  Do zrobienia: dodać plecy z naszywką do obrazów referencyjnych i do E02.
+- Michał nie wskazuje palcem dinozaura (wyglądało dziwnie): w prompcie wprost „does not point at the dinosaur”,
+  początek sceny: siedzą spokojnie i patrzą na siebie. Karolina ma dotknąć swetra przy dinozaurze, zanim zapyta „skąd to masz”.
+- Śmiech: zgodnie ze scenariuszem. W K07 śmieje się cicho Karolina; Michał uśmiecha się i rozkłada ręce, nie śmieje się głośno.
+- Tło musi się zgadzać między klipami (szyldy, kamienice). Problem otwarty: tło K04/K05/K06 różni się (ściana vs szyld).
+
+## 3. Kamera, kąt i cięcie („urwana klatka”)
+
+To kosztowało najwięcej prób (K07: 8 wersji, ok. 0,34 USD każda).
+
+| Objaw | Przyczyna | Rozwiązanie |
+|---|---|---|
+| Nowe ujęcie wygląda jak urwany kadr/przeskok | Ten sam punkt widzenia, tylko postacie „skaczą dalej” | Cięcie musi zmieniać KĄT, nie tylko odległość: kamera ok. 60° w bok i dalej |
+| Prompt „dwa razy dalej / bardziej z lewej” nic nie zmienia | Model trzyma się zdjęcia referencyjnego miejsca; instrukcje słowne o kamerze są słabe | Zmień zdjęcie referencyjne miejsca na widok z INNEGO kąta tej samej lokalizacji (`M01_NOWY_SWIAT_MUREK_widok_S/E/N/W.jpg`) |
+| Po usunięciu zdjęcia miejsca pojawiają się inne kamienice i szyldy | Bez referencji model wymyśla otoczenie (K07 v7: szare kamienice) | NIE usuwaj referencji miejsca. Podaj widok z nowego kąta i napisz „keep exactly the same buildings, shop fronts and signs as Image 3” |
+| Postacie „wskakują” za murek i znikają w ostatniej klatce | Prompt nie określał strony murku ani widoczności do końca | Napisz: strona murku (street side, wall on their right), „fully visible head to feet in every frame”, „remain clearly visible in the very last frame, do NOT disappear/fade out” |
+| Odległość | Rozmiar postaci zależy też od referencji | Podawaj proporcje (np. „about one eighth/tenth of the frame height”) i sprawdzaj pierwszą oraz ostatnią klatkę |
+
+Tanie sprawdzenie kadru: najpierw obraz Seedream (ok. 0,02–0,08 USD) z nowego kąta na bazie referencji miejsca,
+dopiero potem klip wideo (0,34 USD za 5 s). Użyj go jako zdjęcia miejsca (obraz referencyjny).
+
+## 4. Niejasne polecenia właściciela
+
+Gdy sformułowanie jest dwuznaczne („po prawej, po lewej stronie murku”): wybierz najbardziej prawdopodobną
+interpretację wizualną, zapisz ją w ECHO jako „ODCZYT ORKIESTRATORA” i wyraźnie napisz o niej właścicielowi
+przy wysyłce pliku. Nie pytaj o rzeczy, które da się obejrzeć na kadrze.
+
+## 5. Koszty i konto BytePlus (ModelArk)
+
+- Seedance 2.5 Flash 480p: ok. 0,067 USD za sekundę wideo; klip 5 s ≈ 0,34 USD, 20 s ≈ 1,35 USD. Rozliczane za udane klipy.
+- Konto to płatność za zużycie (pay-as-you-go): brak puli darmowych tokenów w konsoli (Model activation: „–”), saldo ani limit
+  nie są dostępne przez klucz API. Grudzień (do 2026-12-05): 30 USD na rachunku; moje wyliczenie samych klipów było niższe
+  (ok. 11 USD) — rozbieżność niewyjaśniona (obrazy Seedream, testy?). Sprawdzić: Billing center → Bill management → Bill details.
+- Pakiety: Billing center → „Resource package” (lewe menu). Jeśli pusty, brak wykupionego limitu.
+- Automatyczne obciążenie karty przy saldzie 50 USD lub 2. dnia miesiąca — to próg rozliczenia, nie limit.
+- Limit zużycia można ustawić w konsoli ModelArk (opcja „upper limit of model usage”) — niewłączony.
+
+## 6. Narzędzia i pliki
+
+- `narzedzia/zero_gen/zero_gen.py klip SPEC --id ID [--execute --budget-usd N] --out DIR` (SPEC pozycyjnie; domyślnie dry-run).
+  Klucze przez proxy (`ARK_API_KEY=proxy-injected`), nigdy w repozytorium. Wynik poza repo, potem kopia do `media/scenaN/wideo/`.
+- Audio: `narzedzia/zloz_audio_scen.py`, `narzedzia/zloz_audio_scena1_pod_wideo.py` (lista zdarzeń `dl(...)`, `Z.fx(...)`).
+- Montaż: ffmpeg concat z klipów przyciętych do 854x480/24 fps + audio (patrz lista w sesji), potem plik `SCENAN_wideo_audio_vK.mp4`.
+- Limit pliku 90 MB (ECHO-083). Pliki wersji zostawiamy; stare klipy archiwizujemy pod nazwą z powodem.
+
+## 7. Lista kontrolna przed wysłaniem sceny właścicielowi
+
+- [ ] Arkusz klatek co 0,8 s + ostatnia klatka: postacie widoczne, naszywka z dinozaurem (przód i tył) obecna
+- [ ] Tło i szyldy zgodne z referencją miejsca (bez nowych budynków)
+- [ ] Cięcia: nowy kąt, nie ten sam punkt widzenia
+- [ ] Usta vs głos zmierzone na zbliżeniach ust, nie na całej twarzy
+- [ ] Tylko to, co właściciel wskazał, zostało zmienione; reszta bez zmian (porównaj `git show --stat`)
+- [ ] ECHO dopisane, commit i push, plik wysłany, podany koszt
