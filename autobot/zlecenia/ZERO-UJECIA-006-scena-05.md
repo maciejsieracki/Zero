@@ -32,3 +32,6 @@ BAZA:          HEAD galezi roboczej
 OBIEG:         Operator -> Evaluator (10 punktow) -> Obrona przy zarzutach -> Final Control (per zarzut) -> Integration (osobny commit na temat, ECHO-042)
 
 RUNDA: w kolejce, Sonnet 5.5 (ECHO-042); rundy 1-3 z 3; licznik w rejestrze aktualizuje orkiestrator po zakonczeniu workflow
+
+
+ADNOTACJA ECHO-049 (2026-12-05): jednorazowa dodatkowa runda (opcja C); bez resetu licznika; po niej temat zamkniety albo wraca do wlasciciela.
