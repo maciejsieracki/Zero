@@ -83,3 +83,9 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 - Dźwięk: tło biura 20,09–25,09 (zapętlenie z przenikaniem 0,15 s na 22,04). Zapas 1 s wycięty → `S2-D_z_dzwiekiem.mp4`; podgląd `S2_podglad_A-D.mp4` (25,15 s).
 
 - Okna ust E, F, I, J przeliczone z mowy netto (pliki 024, 030, 026, 031, 023 — mowa od 0 s, koniec bez ciszy): E 1,20–3,31; F 1,23–3,63; I 1,30–8,01; J Tomek 1,18–1,90, Marta 2,57–5,37.
+
+## Ujęcie E — wynik (2026-12-05)
+
+- Klip S2-E 4 s (0,2718 USD). Zbliżenie Marty, patrzy w lewo w stronę Tomka (kierunek zgodny z osią), po kwestii opuszcza wzrok. Twarz bliżej środka/lewej kadru — zbliżenie pojedyncze, oś nie cierpi.
+- Usta: 1,1–2,4 s, pauza 2,5–2,6, 2,6–3,1 s, zamknięte od 3,2 → plik 024 wchodzi w 1,1 s klipu (pauza w pliku 1,20–1,46 trafia w zamknięte usta).
+- Dźwięk: tło 25,09–28,09 (zapętlenie `-stream_loop`). Zapas 1 s wycięty → `S2-E_z_dzwiekiem.mp4` (3,0 s); podgląd `S2_podglad_A-E.mp4` (28,15 s). Kontrola audio wszystkich ujęć A–E: ścieżka obecna, poziomy -43…-31 dB.
