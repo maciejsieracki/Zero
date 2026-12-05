@@ -7,8 +7,8 @@
   "output_format": "jpeg",
   "response_format": "b64_json",
   "watermark": false,
-  "prompt_sha256": "9377439831bd112507e0150bd026709890dd34daafacbaf7206e7e480db59c02",
-  "prompt_chars": 728,
+  "prompt_sha256": "1daf2679157f113733c80a1e05e54a9041e60ecfa17a1b26ec5dcf2c4eed7481",
+  "prompt_chars": 998,
   "reference_ids": [
     "M02_PSE_SALA_PL_glowny"
   ],
@@ -18,7 +18,7 @@
       "sha256": "75a02347916e396725347c362617f6760172bcdcfbdbfab424250540f016d580"
     }
   ],
-  "spec_hash": "014d8db5aedff6aa15944a588e004aa58afd5fbe63b896d5cc983eddfe74a3de",
+  "spec_hash": "7c07eacf0dfb62d61d8134ba37ccb265e3aca8bac49bc89eb83178732d525b32",
   "usage": {
     "input_images": 1,
     "generated_images": 1,
@@ -27,13 +27,13 @@
   },
   "usage_output_tokens": 14400,
   "file": "M02_PSE_SALA_PL_mapa_czerwona.jpg",
-  "bytes": 471488,
-  "sha256": "73fd8d5f5651f1c4dd0482632bf1a05e928c98ee5d3e26aeb3daab18ddbf0797",
+  "bytes": 464559,
+  "sha256": "6549d8cc4983f2ef84ccb7a0d442ee27c08714309117ed4e75787c179c90cc80",
   "estimated_usd_min": 0.028,
   "estimated_usd_max": 0.043,
   "actual_usd": null,
   "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
-  "elapsed_s": 15.957,
+  "elapsed_s": 17.544,
   "reason": "brak wyniku",
-  "created_at": "2026-12-05T17:06:34Z"
+  "created_at": "2026-12-05T17:53:32Z"
 }

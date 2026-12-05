@@ -1,0 +1,39 @@
+{
+  "id": "M01_NOWY_SWIAT_zero_day",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "0b47b2186202ea7060a8575fcf4016481aad171d56c237a213c6310035bce6dd",
+  "prompt_chars": 815,
+  "reference_ids": [
+    "M01_NOWY_SWIAT_MUREK_glowny"
+  ],
+  "references": [
+    {
+      "id": "M01_NOWY_SWIAT_MUREK_glowny",
+      "sha256": "18030c1c8e4cc62bba6c0f0a767399ef98edfe0455a83e61887883c460b7db97"
+    }
+  ],
+  "spec_hash": "f9742bec4f2d0c5bbecf35a3a092d5658ad4d0e1bea5c33d3a2a88bce4821ce3",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M01_NOWY_SWIAT_zero_day.jpg",
+  "bytes": 574046,
+  "sha256": "76e592ef239249c4836b1a2d0e22542c70d92d74238750701a7f833670a0be54",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.044,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:07:29Z"
+}

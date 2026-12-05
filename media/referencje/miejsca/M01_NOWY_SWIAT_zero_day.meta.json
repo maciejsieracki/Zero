@@ -7,18 +7,18 @@
   "output_format": "jpeg",
   "response_format": "b64_json",
   "watermark": false,
-  "prompt_sha256": "0b47b2186202ea7060a8575fcf4016481aad171d56c237a213c6310035bce6dd",
-  "prompt_chars": 815,
+  "prompt_sha256": "6a39bf1bf0567ecc592acb58488e255d2221b1d8a5cf6c366e78abd52bbae055",
+  "prompt_chars": 1051,
   "reference_ids": [
-    "M01_NOWY_SWIAT_MUREK_glowny"
+    "M01_NOWY_SWIAT_SZYNY_POZIOME_widok_N"
   ],
   "references": [
     {
-      "id": "M01_NOWY_SWIAT_MUREK_glowny",
-      "sha256": "18030c1c8e4cc62bba6c0f0a767399ef98edfe0455a83e61887883c460b7db97"
+      "id": "M01_NOWY_SWIAT_SZYNY_POZIOME_widok_N",
+      "sha256": "80a589893fd24b4c94bdee0676f9bceef1c7a2f5b70bd3d0a06562aac4871703"
     }
   ],
-  "spec_hash": "f9742bec4f2d0c5bbecf35a3a092d5658ad4d0e1bea5c33d3a2a88bce4821ce3",
+  "spec_hash": "c34b768433e89ef13b0209b3b9fb3cacc885ba7a47a87c627357c48d196d2e96",
   "usage": {
     "input_images": 1,
     "generated_images": 1,
@@ -27,13 +27,13 @@
   },
   "usage_output_tokens": 14400,
   "file": "M01_NOWY_SWIAT_zero_day.jpg",
-  "bytes": 574046,
-  "sha256": "76e592ef239249c4836b1a2d0e22542c70d92d74238750701a7f833670a0be54",
+  "bytes": 507956,
+  "sha256": "fb53827afad46702061eafd46450d337002d0fed6d138f3ffc88cf6164969ede",
   "estimated_usd_min": 0.028,
   "estimated_usd_max": 0.043,
   "actual_usd": null,
   "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
-  "elapsed_s": 17.044,
+  "elapsed_s": 22.208,
   "reason": "brak wyniku",
-  "created_at": "2026-12-05T17:07:29Z"
+  "created_at": "2026-12-05T17:54:13Z"
 }

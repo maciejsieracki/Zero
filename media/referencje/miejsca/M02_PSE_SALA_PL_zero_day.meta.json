@@ -7,8 +7,8 @@
   "output_format": "jpeg",
   "response_format": "b64_json",
   "watermark": false,
-  "prompt_sha256": "53d6ecb8603e264438cbdf1818b76c810d6ea0dc36a0675f460946ee2ec8a5d6",
-  "prompt_chars": 875,
+  "prompt_sha256": "dffe923da64c3ce667d8e9d0678560005639c942968d16eab2ed6406a701ed94",
+  "prompt_chars": 1149,
   "reference_ids": [
     "M02_PSE_SALA_PL_glowny"
   ],
@@ -18,7 +18,7 @@
       "sha256": "75a02347916e396725347c362617f6760172bcdcfbdbfab424250540f016d580"
     }
   ],
-  "spec_hash": "295a8e87197772df8222d996691393b68bd2920b515ef176c57431d9e1c1a94e",
+  "spec_hash": "c1859f724f916b80dc7fc70c3d5603d8ebf291173c7623dd09b3ce71beb6a1f2",
   "usage": {
     "input_images": 1,
     "generated_images": 1,
@@ -27,13 +27,13 @@
   },
   "usage_output_tokens": 14400,
   "file": "M02_PSE_SALA_PL_zero_day.jpg",
-  "bytes": 465872,
-  "sha256": "341be949b245d81a9afda373fb524be90a048fc89685404b0afa295919f71f3f",
+  "bytes": 371114,
+  "sha256": "b2b95dd5c791445feee7eac83613a5541672db223840583e8c392b064e1a6a0a",
   "estimated_usd_min": 0.028,
   "estimated_usd_max": 0.043,
   "actual_usd": null,
   "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
-  "elapsed_s": 22.002,
+  "elapsed_s": 19.45,
   "reason": "brak wyniku",
-  "created_at": "2026-12-05T17:06:56Z"
+  "created_at": "2026-12-05T17:53:51Z"
 }

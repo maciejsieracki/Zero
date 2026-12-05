@@ -1,0 +1,46 @@
+[
+ {
+  "id": "M02_PSE_SALA_PL_glowny",
+  "prompt_en": "(istniejacy, nie generowac)",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M02_PSE_SALA_PL_glowny.jpg"
+ },
+ {
+  "id": "M01_NOWY_SWIAT_SZYNY_POZIOME_widok_N",
+  "prompt_en": "(istniejacy, nie generowac)",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M01_NOWY_SWIAT_SZYNY_POZIOME_widok_N.jpg"
+ },
+ {
+  "id": "M02_PSE_SALA_PL_mapa_czerwona",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place, the same camera angle, architecture and drawing style. Change only the big wall screen: the same outline map of POLAND is now filled mostly with strong deep RED (clearly red, not orange), with many bright red alarm points and red lines of the grid network, only small leftover orange patches; the room light slightly colder with a faint red glow from the wall screen on the consoles. Same room, same chairs, same desks. No text on the screen. Do NOT include: people, human figures, faces or silhouettes of people; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M02_PSE_SALA_PL_glowny"
+  ],
+  "out_path": "miejsca/M02_PSE_SALA_PL_mapa_czerwona.jpg",
+  "status_zrodla": "ECHO-106 poprawka wlasciciela: mapa_pomaranczowa"
+ },
+ {
+  "id": "M02_PSE_SALA_PL_zero_day",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place, the same camera angle, architecture and drawing style. ZERO DAY state: the same outline map of POLAND on the wall screen is almost entirely DARK RED with large BLACK dead zones (blackouts) spreading over it, only a few small red points still lit; the control room is almost deserted: at most three consoles look recently used (chairs pulled out, no people), abandoned mugs and papers, one overturned office chair in the aisle; ceiling lights dimmed, a strong red glow from the wall screen across the dark room. Clearly darker and more alarming than a normal working day. No text on the screen. Do NOT include: people, human figures, faces or silhouettes of people; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M02_PSE_SALA_PL_glowny"
+  ],
+  "out_path": "miejsca/M02_PSE_SALA_PL_zero_day.jpg",
+  "status_zrodla": "ECHO-106 poprawka wlasciciela: mapa_pomaranczowa"
+ },
+ {
+  "id": "M01_NOWY_SWIAT_zero_day",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place, the same camera angle, architecture and drawing style. ZERO DAY state of the same street: exactly the same buildings and the same single HORIZONTAL tram track running straight across the street as in the reference (no low wall, no diagonal tracks, no extra tracks); the street completely empty: no pedestrians, no tram, no bicycles, no cars, cafe chairs stacked on the tables, long calm morning shadows, and only one small dog without a leash far away on the pavement (the only living creature). Do NOT include: people, human figures, faces or silhouettes of people; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M01_NOWY_SWIAT_SZYNY_POZIOME_widok_N"
+  ],
+  "out_path": "miejsca/M01_NOWY_SWIAT_zero_day.jpg",
+  "status_zrodla": "ECHO-106 poprawka wlasciciela: murek_tory_ukosne"
+ }
+]
