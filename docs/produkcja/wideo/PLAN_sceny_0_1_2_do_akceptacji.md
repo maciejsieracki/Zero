@@ -77,3 +77,9 @@ Razem do wygenerowania: 61 s, ok. 4,1 USD. Pliki 025, 027, 029, 032 to narracja 
 - Muzyka (fortepian, pad), ambient z ElevenLabs Sound Effects dla Scen 1–2 (do decyzji właściciela).
 - Lip Sync w ElevenLabs (odrzucony przez właściciela po teście 1).
 - Sceny po Scenie 2 — kolejna do wyboru po akceptacji tej trójki (propozycja: blok przeszłości P1, 4 min; potem Scena 3 Oslo).
+
+## Aktualizacja 2026-12-05 (ECHO-084)
+- Film **bez Lektora**: kwestie postaci z `media/scena1/audio_scena1_bez_lektora.mp3` (42,0 s) i `media/scena2/audio_scena2_bez_lektora.mp3` (28,0 s), plan czasowy w pliku `.json` obok.
+- Tla: Scena 0 = `media/scena0/tlo/tlo_scena0_A_C_62s.mp3`; Scena 1 = `media/elevenlabs_projekt/tla/S1_tlo_ulica_Warszawa_tramwaj_*.mp3`; Scena 2 = `media/elevenlabs_projekt/tla/S6_tlo_PSE_2026-12-05T09-01-58.mp3` (pętla w ffmpeg).
+- Klipy Sceny 1 z mową: K04 (20 s, 4 kwestie, ok. 15,5 s dialogu), K05 (22 s, 6 kwestii, ok. 19 s), K06 (8 s, 2 kwestie). Sceny 2 z mową: S2-B, S2-C, S2-E. Długości klipów bez zmian.
+- Stan: czeka na zgodę właściciela z kwotą (Scena 0 ok. 3,2 USD; limit całości 20 USD).
