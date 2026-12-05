@@ -144,3 +144,8 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 
 - Klip S2-J 6 s (0,4063 USD). Dwójka z boku przy szklanej ścianie/drzwiach: Tomek z lewej, Marta z prawej z raportem; dokładnie dwie osoby. Ok. 2,5–2,75 s Marta macha ręką; 4,5 s odwraca się i odchodzi w głąb (tyłem do kamery), ok. 5,75 s wychodzi z kadru w prawo. Drzwi nie są otwierane.
 - Usta (klatki co 0,25 s): Tomek „Co?” ok. 0,7–1,1 s (wcześniej niż okno 1,18); Marta ok. 2,4–4,0 s, końcówka „Idę do sali.” już w odchodzeniu. Zapas wycinany tylko 0,5 s (żeby „Co?” zostało); „Co?” (031) na 0,2 s, Marta (`S2_MARTA_J_niewazne`, izolowana) na 1,9 s po wycięciu. Długość 5,5 s; tło 49,69–55,19. Podgląd `S2_podglad_A-J.mp4`.
+
+## Ujęcie L i cała scena (2026-12-05)
+
+- Klip S2-L 10 s (0,6753 USD). Plan ogólny z góry, kamera odjeżdża i się wznosi; Marta z raportem idzie między biurkami, siada ok. 4,5–5,0 s, do końca widoczna (mała) przy biurku; plecak na krześle obok; zielona mapa Polski. Dźwięk: krzesło przy siadaniu (`S2_krzeslo`, wejście 4,35 s), tło 55,19–65,19 z wyciszeniem na ostatnie 1,5 s.
+- **Scena 2 kompletna:** `media/E01_ADAM_do_testow/E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4` (65,3 s, A–L, zapasy wycięte). Koszt wideo sceny 2 dziś: A 0,6753 + B 0,3391 + C 0,4063 + D 0,4063 + E 0,2718 + F 0,3391 + G 0,3391 + H 0,3391 + I v1 0,6081 (odrzucone) + I v2 0,6081 + J 0,4063 + L 0,6753 = **5,51 USD** (plus wcześniejsze A v1/v2).
