@@ -1061,6 +1061,70 @@ class TestKlip(Base):
         self.assertEqual(self.files_under(outside), [])
         self.assertEqual(STATE.count("POST", "/v1/text-to-speech"), 0)
 
+    # ----- poprawka rundy 5 (E-4-1): dowiazania symboliczne dla logu, metadanych, .tmp/.part/.prev -----
+
+    def symlink_or_skip(self, target, link):
+        os.makedirs(os.path.dirname(link), exist_ok=True)
+        try:
+            os.symlink(target, link)
+        except NotImplementedError:
+            self.skipTest("dowiazania symboliczne niedostepne na tym systemie plikow")
+
+    def outside_file(self, name="poza.txt"):
+        path = os.path.join(self.tmp, name)
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write("ORYGINAL")
+        return path
+
+    def assertUntouched(self, path):
+        with open(path, encoding="utf-8") as fh:
+            self.assertEqual(fh.read(), "ORYGINAL", f"zapis poza --out: {path}")
+
+    def test_symlinked_log_cannot_write_outside_out(self):
+        """E-4-1: <out>/zero_gen.log.jsonl jako dowiazanie do pliku poza --out: kod 2, plik poza
+        --out nietkniety, zadnego wywolania sieciowego (tts, klip, pobierz, anuluj)."""
+        outside = self.outside_file("log_poza.jsonl")
+        self.symlink_or_skip(outside, os.path.join(self.out, "zero_gen.log.jsonl"))
+        self.seed_task()
+        for argv in (("tts", self.spec_path, "--id", "T-L1", "--execute", "--budget-usd", "5"),
+                     ("klip", self.spec_path, "--id", "T-C1", "--execute", "--budget-usd", "5"),
+                     ("pobierz", "--task-id", "t1", "--name", "ok", "--execute"),
+                     ("anuluj", "--task-id", "t1", "--execute")):
+            code, o, e = self.run_cli(*argv)
+            self.assertEqual(code, 2, f"{argv[0]}: {o}{e}")
+            self.assertIn("log JSONL", o + e)
+            self.assertNotIn("Traceback", o + e)
+            self.assertUntouched(outside)
+        self.assertEqual(STATE.requests, [], "przy odrzuconym logu nie wolno wysylac zadan")
+        self.assertEqual(STATE.download_hits, [])
+
+    def test_symlinked_meta_tmp_and_part_cannot_write_outside_out(self):
+        """E-4-1: dowiazania w miejscu plikow pomocniczych (.meta.json, .meta.json.tmp, .mp4.part,
+        _last.jpg.part, .mp4.prev) nie przekierowuja zapisu poza --out (kod 2)."""
+        self.seed_task()
+        for suffix in ("ok.meta.json", "ok.meta.json.tmp", "ok.mp4.part", "ok_last.jpg.part", "ok.mp4"):
+            outside = self.outside_file("poza_" + suffix.replace(".", "_"))
+            link = os.path.join(self.out, "klip", "ok", suffix)
+            self.symlink_or_skip(outside, link)
+            code, o, e = self.run_cli("pobierz", "--task-id", "t1", "--name", "ok", "--execute")
+            self.assertEqual(code, 2, f"{suffix}: {o}{e}")
+            self.assertNotIn("Traceback", o + e)
+            self.assertUntouched(outside)
+            os.unlink(link)
+
+    def test_symlinked_prev_cannot_write_outside_out(self):
+        """E-4-1: <plik>.prev jako dowiazanie poza --out (kopia poprzedniej wersji) jest odrzucone."""
+        outside = self.outside_file("prev_poza.txt")
+        first = self.run_cli("tts", self.spec_path, "--id", "T-L1", "--execute", "--budget-usd", "5")
+        self.assertEqual(first[0], 0, first[1] + first[2])
+        res = [os.path.join(dp, f) for dp, _, fns in os.walk(os.path.join(self.out, "tts"))
+               for f in fns if not f.endswith(".meta.json")][0]
+        self.symlink_or_skip(outside, res + ".prev")
+        code, o, e = self.run_cli("tts", self.spec_path, "--id", "T-L1", "--execute", "--budget-usd", "5",
+                                  "--force")
+        self.assertEqual(code, 2, o + e)
+        self.assertUntouched(outside)
+
     def test_tampered_metadata_cannot_redirect_writes(self):
         """E-3-1: pole id/task_id w metadanych na dysku nie staje sie elementem sciezki zapisu."""
         self.assertEqual(self.run_cli("klip", self.spec_path, "--id", "T-C1", "--execute",
@@ -1583,6 +1647,85 @@ class TestCompose(Base):
         self.assertIn("pominieto", out)
         self.assertEqual(STATE.requests, [], "zloz jest lokalne - bez sieci")
         self.assertNoSecrets(self.all_text(self.out))
+
+    # ----- poprawka rundy 5 (E-4-1): zloz nie zapisuje poza --out przez dowiazania -----
+
+    def compose_spec(self, name="E41.json"):
+        spec = {"version": 1, "clips": [{"id": "c1", "prompt_en": "x"}],
+                "compose": [{"id": "m1", "clips": ["c1"], "output_file": "m1.mp4"}]}
+        return self.write_spec(spec, name)
+
+    def tree(self, root):
+        found = []
+        for dp, dn, fns in os.walk(root):
+            found.extend(os.path.relpath(os.path.join(dp, f), root) for f in fns)
+        return sorted(found)
+
+    def test_zloz_symlinked_montaz_dir_refused(self):
+        """E-4-1 (1): <out>/montaz jako dowiazanie do katalogu poza --out, klip na miejscu:
+        zloz --execute konczy sie kodem 2, nic nie powstaje poza --out (ani m1.mp4, ani meta)."""
+        self.make_clip("c1", 1.0, audio=False)
+        outside = os.path.join(self.tmp, "poza_montaz")
+        os.makedirs(outside)
+        try:
+            os.symlink(outside, os.path.join(self.out, "montaz"))
+        except (OSError, NotImplementedError):
+            self.skipTest("dowiazania symboliczne niedostepne")
+        sp = self.compose_spec()
+        for extra in ((), ("--execute",)):
+            code, o, e = self.run_cli("zloz", sp, "--all", *extra)
+            self.assertEqual(code, 2, f"{extra}: {o}{e}")
+            self.assertIn("montazu", o + e)
+            self.assertNotIn("Traceback", o + e)
+            self.assertEqual(self.tree(outside), [])
+
+    def test_zloz_symlinked_output_and_meta_refused(self):
+        """E-4-1: <out>/montaz/m1.mp4, m1.meta.json i m1.meta.json.tmp jako dowiazania do plikow
+        poza --out: kod 2, pliki poza --out nietkniete."""
+        self.make_clip("c1", 1.0, audio=False)
+        sp = self.compose_spec()
+        os.makedirs(os.path.join(self.out, "montaz"))
+        for name in ("m1.mp4", "m1.meta.json", "m1.meta.json.tmp"):
+            outside = os.path.join(self.tmp, "poza_" + name)
+            with open(outside, "w", encoding="utf-8") as fh:
+                fh.write("ORYGINAL")
+            link = os.path.join(self.out, "montaz", name)
+            try:
+                os.symlink(outside, link)
+            except (OSError, NotImplementedError):
+                self.skipTest("dowiazania symboliczne niedostepne")
+            code, o, e = self.run_cli("zloz", sp, "--all", "--execute")
+            self.assertEqual(code, 2, f"{name}: {o}{e}")
+            self.assertNotIn("Traceback", o + e)
+            with open(outside, encoding="utf-8") as fh:
+                self.assertEqual(fh.read(), "ORYGINAL", name)
+            os.unlink(link)
+
+    def test_zloz_symlinked_log_refused(self):
+        """E-4-1 (2): <out>/zero_gen.log.jsonl jako dowiazanie do pliku poza --out: zloz --execute
+        konczy sie kodem 2, wpis zloz_gotowe nie trafia poza --out, montaz nie powstaje."""
+        self.make_clip("c1", 1.0, audio=False)
+        outside = os.path.join(self.tmp, "log_poza.jsonl")
+        with open(outside, "w", encoding="utf-8") as fh:
+            fh.write("ORYGINAL")
+        try:
+            os.symlink(outside, os.path.join(self.out, "zero_gen.log.jsonl"))
+        except (OSError, NotImplementedError):
+            self.skipTest("dowiazania symboliczne niedostepne")
+        code, o, e = self.run_cli("zloz", self.compose_spec(), "--all", "--execute")
+        self.assertEqual(code, 2, o + e)
+        self.assertIn("log JSONL", o + e)
+        with open(outside, encoding="utf-8") as fh:
+            self.assertEqual(fh.read(), "ORYGINAL")
+        self.assertFalse(os.path.exists(os.path.join(self.out, "montaz", "m1.mp4")))
+
+    def test_zloz_regular_dirs_still_work(self):
+        """E-4-1: obrona nie psuje zwyklego przebiegu (brak dowiazan: kod 0, wynik w --out)."""
+        self.make_clip("c1", 1.0, audio=False)
+        code, o, e = self.run_cli("zloz", self.compose_spec(), "--all", "--execute")
+        self.assertEqual(code, 0, o + e)
+        self.assertTrue(os.path.isfile(os.path.join(self.out, "montaz", "m1.mp4")))
+        self.assertTrue(os.path.isfile(os.path.join(self.out, "zero_gen.log.jsonl")))
 
     def test_compose_reports_missing_inputs(self):
         spec = json.loads(json.dumps(SPEC))

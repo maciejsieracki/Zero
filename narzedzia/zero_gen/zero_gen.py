@@ -104,6 +104,7 @@ class Runtime:
         self.now = now or time.time
         self.red = Redactor([self.env.get("ARK_API_KEY", ""), self.env.get("ELEVENLABS_API_KEY", "")])
         self.log = None
+        self.out_root = None  # ustawiane przez out_dir(); korzen obrony realpath dla KAZDEGO zapisu
 
     @staticmethod
     def _write(stream, text):
@@ -129,12 +130,14 @@ class JsonlLog:
         self.path = path
         self.rt = rt
         self.command = command
+        inside_out(rt, path, "log JSONL")  # obrona realpath przed utworzeniem czegokolwiek
         os.makedirs(os.path.dirname(path), exist_ok=True)
 
     def write(self, event, **fields):
         rec = {"ts": self.rt.iso(), "polecenie": self.command, "zdarzenie": event}
         rec.update(fields)
         line = json.dumps(self.rt.red.obj(rec), ensure_ascii=False, sort_keys=False)
+        inside_out(self.rt, self.path, "log JSONL")  # ponownie: dowiazanie moglo powstac w trakcie pracy
         with open(self.path, "a", encoding="utf-8") as fh:
             fh.write(line + "\n")
 
@@ -344,8 +347,10 @@ def read_json(path):
 
 
 def write_json(path, data, rt):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
     tmp = path + ".tmp"
+    inside_out(rt, path, "plik metadanych")
+    inside_out(rt, tmp, "plik tymczasowy metadanych")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(tmp, "w", encoding="utf-8") as fh:
         json.dump(rt.red.obj(data), fh, ensure_ascii=False, indent=2)
         fh.write("\n")
@@ -357,7 +362,9 @@ def write_json(path, data, rt):
 # ---------------------------------------------------------------------------
 
 def out_dir(args, rt):
-    return os.path.abspath(args.out or rt.env.get("ZERO_GEN_OUT") or "zero_gen_out")
+    out = os.path.abspath(args.out or rt.env.get("ZERO_GEN_OUT") or "zero_gen_out")
+    rt.out_root = out
+    return out
 
 
 def warn_overrun(guard, budget, rt, item_id):
@@ -396,6 +403,14 @@ def ensure_inside(out, path, what="sciezka"):
         raise UserError(f"{what}: sciezka {os.path.basename(path)!r} wychodzi poza katalog wynikow {out} "
                         "(np. przez dowiazanie symboliczne) - zapis odrzucony", EXIT_SAFETY)
     return path
+
+
+def inside_out(rt, path, what="sciezka"):
+    """Kazdy zapis (log, metadane, pliki tymczasowe .tmp/.part, kopie .prev) przechodzi tu: realpath
+    wzgledem --out ustawionego przez out_dir(). Brak korzenia = odmowa (kod 2), nie zapis."""
+    if rt.out_root is None:
+        raise UserError(f"{what}: brak katalogu wynikow --out - zapis odrzucony", EXIT_SAFETY)
+    return ensure_inside(rt.out_root, path, what)
 
 
 def paths_for_line(out, req):
@@ -638,7 +653,9 @@ def cmd_tts(args, rt):
             continue
         prev = [p for p in (r["res"], r["meta_path"]) if os.path.exists(p)]
         for p in prev:
+            inside_out(rt, p + ".prev", "kopia .prev")
             os.replace(p, p + ".prev")
+        inside_out(rt, r["res"], "plik kwestii")
         os.makedirs(os.path.dirname(r["res"]), exist_ok=True)
         with open(r["res"], "wb") as fh:
             fh.write(audio)
@@ -687,6 +704,10 @@ def finalize_task(task, meta, paths, cfg, rt):
                               "wynik nie jest juz dostepny - wygeneruj klip ponownie (--force)")
     ext = ".mov" if (task.get("output_format") or meta.get("output_format")) == "mov" else ".mp4"
     video = os.path.splitext(paths["video"])[0] + ext  # z zwalidowanych paths, nie z meta["id"]
+    inside_out(rt, video, "plik wideo klipu")  # .mov to inna sciezka niz sprawdzona w paths_for_clip
+    inside_out(rt, video + ".part", "plik czesciowy wideo")
+    inside_out(rt, paths["last"] + ".part", "plik czesciowy ostatniej klatki")
+    inside_out(rt, paths["meta"] + ".tmp", "plik tymczasowy metadanych")  # przed pobraniem, nie po
     os.makedirs(paths["dir"], exist_ok=True)
     cb = retry_logger(rt, "pobierz", meta["id"])
     try:
@@ -862,6 +883,7 @@ def cmd_klip(args, rt):
                     return EXIT_BUDGET
                 for p in (r["paths"]["meta"], r["paths"]["video"], r["paths"]["last"]):
                     if os.path.exists(p):
+                        inside_out(rt, p + ".prev", "kopia .prev")
                         os.replace(p, p + ".prev")
                 meta = {"id": r["id"], "kind": "klip", "tool_version": TOOL_VERSION,
                         "model": r["model"], "seed": r["body"].get("seed"),
@@ -1325,14 +1347,15 @@ def cmd_zloz(args, rt):
                 code = EXIT_ERR
                 continue
             rt.say(f"  {cid}: (dry-run: pokazuje plan mimo brakow)")
-        montaz_dir = os.path.join(out, "montaz")
+        montaz_dir = ensure_inside(out, os.path.join(out, "montaz"), "katalog montazu")
         out_path = os.path.join(montaz_dir, comp.get("output_file") or (cid + ".mp4"))
         if os.path.commonpath([os.path.realpath(montaz_dir),
                                os.path.realpath(out_path)]) != os.path.realpath(montaz_dir):
             rt.say(f"  [BLAD] {cid}: plik wyjsciowy wychodzi poza {montaz_dir} - pomijam")
             code = EXIT_SAFETY
             continue
-        meta_path = os.path.splitext(out_path)[0] + ".meta.json"
+        ensure_inside(out, out_path, f"montaz {cid}")
+        meta_path = ensure_inside(out, os.path.splitext(out_path)[0] + ".meta.json", f"metadane montazu {cid}")
         have_tools = bool(ffmpeg and shutil.which("ffprobe"))
         if not (args.execute or have_tools) or miss:
             rt.say(f"  {cid}: plan: klipy {clip_ids}, kwestie "
