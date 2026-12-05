@@ -1,0 +1,39 @@
+{
+  "id": "M02_PSE_SALA_glowny_PL",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "ff49dfe6e7d0f2253b6e66d6d4ec464c949c707632bf45491c23fe679c8b2dbc",
+  "prompt_chars": 719,
+  "reference_ids": [
+    "M02_PSE_SALA_glowny"
+  ],
+  "references": [
+    {
+      "id": "M02_PSE_SALA_glowny",
+      "sha256": "9b842d789f9c6d7e9697976d17b68829666638a6a106e45c69a336158d6d6a14"
+    }
+  ],
+  "spec_hash": "f1cb2b98b5aa1f177c882960142c4fef224a1402c8521779e61d9d79450c1915",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M02_PSE_SALA_PL_glowny.jpg",
+  "bytes": 494840,
+  "sha256": "75a02347916e396725347c362617f6760172bcdcfbdbfab424250540f016d580",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.272,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:14:02Z"
+}

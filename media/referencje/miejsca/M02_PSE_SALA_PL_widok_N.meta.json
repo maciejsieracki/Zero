@@ -1,0 +1,39 @@
+{
+  "id": "M02_PSE_SALA_widok_N_PL",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "ff49dfe6e7d0f2253b6e66d6d4ec464c949c707632bf45491c23fe679c8b2dbc",
+  "prompt_chars": 719,
+  "reference_ids": [
+    "M02_PSE_SALA_widok_N"
+  ],
+  "references": [
+    {
+      "id": "M02_PSE_SALA_widok_N",
+      "sha256": "0112fe9359ffa4b4f59aa2fff653ca6cdf686d45dde7d4945584443d793c597d"
+    }
+  ],
+  "spec_hash": "4a13c6d794f9b50fc7c671e542814566369792245e6ba1313f780860a340d5ce",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M02_PSE_SALA_PL_widok_N.jpg",
+  "bytes": 455527,
+  "sha256": "f87f05c05db5e4385789f6a8f3e18c4f7dad24136867e7d3fbeab4d47b4daf64",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 15.268,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:14:17Z"
+}

@@ -1,0 +1,7 @@
+file 'media/scena1/montaz_v17/c1.mp4'
+file 'media/scena1/montaz_v17/c2.mp4'
+file 'media/scena1/montaz_v17/c3.mp4'
+file 'media/scena1/montaz_v17/c4.mp4'
+file 'media/scena1/montaz_v17/c5.mp4'
+file 'media/scena1/montaz_v17/c6.mp4'
+file 'media/scena1/montaz_v17/c78.mp4'
