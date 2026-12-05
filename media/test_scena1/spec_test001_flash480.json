@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "project": "ZERO-TEST-001",
+  "comment": "Wariant C (ECHO-080): otwarcie Sceny 1 E01, styl anime, Seedance 2.5 Flash 480p, glos referencyjny z nagran ElevenLabs. Najtansze ustawienia (ECHO-080).",
+  "clips": [
+    {
+      "id": "TEST001-S1-otwarcie-flash480",
+      "scene": "Scena 1, otwarcie",
+      "model": "dreamina-seedance-2-5-flash-261115",
+      "style": "ANIME",
+      "prompt_en": {
+        "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning on Nowy Swiat street in Warsaw (Image 3 shows the exact location, keep its architecture and the low grey stone wall). Image 1 is Michal and Image 2 is Karolina. They sit side by side on the low stone wall in front of the university building: Michal always on the LEFT of the frame, Karolina always on the RIGHT. Michal wears the pale yellow cable-knit sweater with exactly ONE cartoon dinosaur in round glasses; Karolina has dark shoulder-length hair and a green jacket. Medium two-shot, static camera, calm warm light, relaxed young couple, small natural gestures, mouths move in sync with the speech. Image 2 uses the voice timbre from Audio 1. Image 1 uses the voice timbre from Audio 2. Dialogue in Polish, in this order. Karolina, amused and teasing: {Skąd ty w ogóle masz takie rzeczy.} Michal, proudly with a grin, a little sheepish: {Mama kupiła na świętego Mikołaja. Powiedziałem, że ładny.} Karolina, dry and deadpan, barely holding back a laugh: {Mikołaj przynosi dzieciom do szóstego roku życia.} Michal, playful and cheeky: {A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.} No background music. No other people in the foreground, no on-screen text, no logos."
+      },
+      "duration_s": 17,
+      "resolution": "480p",
+      "ratio": "16:9",
+      "generate_audio": true,
+      "return_last_frame": false,
+      "watermark": false,
+      "references": {
+        "images": [
+          "../referencje/postacie/MICHAL_22_glowny.jpg",
+          "../referencje/postacie/KAROLINA_19_glowny.jpg",
+          "../referencje/miejsca/M01_NOWY_SWIAT_MUREK_glowny.jpg"
+        ],
+        "audio": [
+          "ref_audio/karolina_ref.mp3",
+          "ref_audio/michal_ref.mp3"
+        ]
+      }
+    }
+  ]
+}
