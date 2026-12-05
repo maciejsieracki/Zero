@@ -4,7 +4,7 @@ Uzycie: python3 narzedzia/zloz_audio_scen.py   (buduje Sceny 0, 1, 2 do media/sc
 import json,subprocess,glob,os,re
 H='media/elevenlabs_historia/'; T='media/elevenlabs_projekt/tla/'; X='media/dzwieki_dodatkowe/'
 # Podmiany pojedynczych kwestii (nowe nagrania ElevenLabs): numer w historii -> plik
-OVERRIDE={14:'media/elevenlabs_nowe/Michal_odbierz_odbierz_takeA.mp3'}  # ECHO-085: Odbierz, odbierz. bez euforii
+OVERRIDE={14:'media/elevenlabs_nowe/Michal_no_wez_odbierz_takeB.mp3'}  # ECHO-085: 'No weź, odbierz.' troskliwie
 def hist(n): return OVERRIDE.get(n) or glob.glob(H+f'{n:03d}_*.mp3')[0]
 def dur(p): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p]))
 def peak(p):
@@ -36,7 +36,7 @@ def build(out,total,bg,bg_gain,dialog_groups,events):
             if not first: t+=gap
             first=False
             filt=PHONE if who=='MARTA_TEL' else None
-            p=hist(n); add(p,t,filt=filt,kind='dialog',who=who.replace('_TEL',''))
+            p=hist(n); add(p,t,filt=filt,kind='dialog',who=who.replace('_TEL',''),target=(-12 if n in OVERRIDE else None))
             t+=dur(p)
     for e in events: add(**e)
     fc=';'.join(chains)+';[bg]'+''.join(labels)+f'amix=inputs={len(labels)+1}:normalize=0:duration=first[o]'
@@ -57,13 +57,13 @@ if __name__=='__main__':
       fx('S0_pianino_A4',31.0,target=-18,kind='muzyka'),fx('S0_pianino_A4',42.0,target=-12,kind='muzyka'),
       fx('S0_pad_Amoll',29.5,target=-30,fade_in=4,fade_out=3,kind='muzyka')])
     # Scena 1 (79 s)
-    if not ONLY or '1' in ONLY: build('media/scena1/SCENA1_audio_pelne_v3.mp3',79,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,
+    if not ONLY or '1' in ONLY: build('media/scena1/SCENA1_audio_pelne_v4.mp3',79,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,
       [(19.5,[(6,'KAROLINA'),(8,'MICHAL'),(12,'KAROLINA'),(16,'MICHAL')]),
        (39.5,[(7,'KAROLINA'),(14,'MICHAL'),(11,'KAROLINA'),(18,'MARTA_TEL',-0.35),(13,'KAROLINA',-0.3),(10,'MARTA_TEL')]),
        (61.5,[(9,'MICHAL'),(17,'KAROLINA')])],[
-      fx('S1_smiech_Karolina_Michal',36.4,trim=2.6,fade_out=0.6,target=-8),
+      fx('S1_smiech_Karolina_Michal_delikatny',36.4,trim=2.6,fade_out=0.6,target=-14),
       fx('S1_telefon_wibracja',38.2,target=-12),
-      fx('S1_smiech_Karolina_krotki',70.2,target=-10)])
+      fx('S1_smiech_Karolina_krotki_delikatny',70.2,target=-14)])
     # Scena 2 (61 s)
     if not ONLY or '2' in ONLY: build('media/scena2/SCENA2_audio_pelne_v2.mp3',61,T+'S6_tlo_PSE_2026-12-05T09-01-58.mp3',-4,
       [(10.5,[(22,'TOMEK'),(28,'MARTA'),(21,'TOMEK')]),(23.5,[(24,'MARTA'),(30,'TOMEK')]),(39.0,[(26,'MARTA'),(31,'TOMEK'),(23,'MARTA')])],[
