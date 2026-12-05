@@ -57,11 +57,12 @@ if __name__=='__main__':
       fx('S0_pianino_A4',31.0,target=-18,kind='muzyka'),fx('S0_pianino_A4',42.0,target=-12,kind='muzyka'),
       fx('S0_pad_Amoll',29.5,target=-30,fade_in=4,fade_out=3,kind='muzyka')])
     # Scena 1 (79 s)
-    if not ONLY or '1' in ONLY: build('media/scena1/SCENA1_audio_FINAL.mp3',79,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,
+    if not ONLY or '1' in ONLY: build('media/scena1/SCENA1_audio_FINAL_v2_smiech_Michala.mp3',79,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,
       [(19.5,[(6,'KAROLINA'),(8,'MICHAL'),(12,'KAROLINA'),(16,'MICHAL')]),
        (39.5,[(7,'KAROLINA'),(14,'MICHAL'),(11,'KAROLINA'),(18,'MARTA_TEL',-0.35),(13,'KAROLINA',-0.3),(10,'MARTA_TEL')]),
        (61.5,[(9,'MICHAL'),(17,'KAROLINA')])],[
       fx('S1_smiech_Karolina_krotki_delikatny',36.4,target=-14),
+      dict(path='media/elevenlabs_nowe/Michal_smiech_delikatny_takeA.mp3',start=36.6,target=-17),  # ECHO-087: cichy smiech Michala (take A)
       fx('S1_telefon_wibracja',38.2,target=-12),
       fx('S1_smiech_Karolina_krotki_delikatny',70.2,target=-14)])
     # Scena 2 (61 s)
