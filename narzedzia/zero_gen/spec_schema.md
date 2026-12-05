@@ -8,6 +8,9 @@ sekcjach `clips`, `lines`, `compose`, `defaults` oraz na najwyzszym poziomie jes
 plikow wynikowych, wiec warto stosowac ID z planow produkcyjnych (np. identyfikatory kwestii
 i ujec). Przyklad ponizej uzywa wylacznie neutralnych identyfikatorow `TEST-*`.
 
+Uwaga: polecenia `obraz` i `podglad` (Seedream 5.5, ZERO-INTEG-002) czytaja OSOBNY format listy
+zadan obrazowych opisany w sekcji 7 (nie ten plik `version 1`).
+
 Zrodla parametrow: BytePlus ModelArk (create/get/cancel task, model-list, pricing; odczyt
 2026-12-05, adresy w `README.md`) oraz ElevenLabs (text-to-speech convert, models; odczyt
 2026-12-05). Pole oznaczone [NP] ma zachowanie NIEPOTWIERDZONE (patrz `README.md`).
@@ -190,3 +193,61 @@ seed (jesli byl), status, tokeny i koszt szacowany oraz faktyczny. Ten sam `spec
 pozycja jest pomijana (`POMINIETO`), chyba ze podano `--force`. Zmiana tekstu, modelu,
 glosu, parametrow lub rozdzielczosci zmienia hash i wymusza ponowne wygenerowanie.
 Poprzedni wynik przy `--force` jest zachowywany jako `*.prev`.
+
+## 7. Lista zadan obrazowych (polecenia `obraz` i `podglad`, ZERO-INTEG-002)
+
+Polecenia `obraz` i `podglad` **nie** czytaja pliku `version 1` z sekcji 1-6. Czytaja osobny plik
+JSON (`--spec`) z lista zadan obrazowych, w formacie ustalonym przez ZERO-REF-001/-002
+(`docs/produkcja/referencje/R01_postacie_E01_anime_spec.json`: tablica zadan;
+`R02_miejsca_E01_sc1-10_anime_spec.json`: obiekt z polem `zadania`). Akceptowane sa obie
+postaci: **tablica zadan** albo **obiekt z tablica w polu `zadania`** (alias: `tasks`). Pozostale
+pola obiektu najwyzszego poziomu sa ignorowane. Format pol REF moze sie nieznacznie zmieniac:
+skrypt wymaga tylko pol z tabeli ponizej, a **dodatkowe pola w zadaniu sa dozwolone i
+ignorowane** (inaczej niz w sekcjach 1-6, gdzie nieznane pole jest bledem).
+
+### 7.1 Pola zadania
+
+| Pole | Wymagane | Opis |
+|---|---|---|
+| `id` | tak | Unikalne; tylko litery, cyfry, `.`, `_`, `-` (pierwszy znak: litera lub cyfra; bez ukosnikow, spacji, `..`). |
+| `prompt_en` | tak | Niepusty opis (prompt) wysylany do modelu. |
+| `size` | tak | `SZEROKOSCxWYSOKOSC` (np. `1728x2304`, `2560x1440`) albo preset `1K`, `1.5K`, `2K`. Dokumentacja Seedream 5.5 (odczyt 2026-12-05): lacznie pikseli [1280x720, 2880x2880]; rozmiar poza zakresem daje ostrzezenie (API moze odrzucic). |
+| `reference_ids` | nie (domyslnie `[]`) | Lista `id` zadan, ktorych **wyniki** sa obrazami wejsciowymi (kolejnosc zachowana). Wszystkie musza istniec w pliku. Maks. 10 (limit Seedream 5.5 z dokumentacji). |
+| `out_path` | tak | Sciezka wzgledna, segmenty wg `id`, rozszerzenie `.jpg`, np. `media/referencje/postacie/KAROLINA_19_glowny.jpg`. Przedrostek `media/referencje/` jest zdejmowany: plik laduje w `<--out-root>/postacie/KAROLINA_19_glowny.jpg`. Odrzucane: `/abs`, `C:\...`, `..`, `.`, puste segmenty, `\`, katalog `podglad/`, dwa zadania z tym samym `out_path` (bez rozrozniania wielkosci liter). |
+| `blokada` | nie | Niepusty tekst (albo `true`) = zadanie wstrzymane (np. do decyzji wlasciciela); pomijane razem z pochodnymi, dopoki nie podasz `--odblokuj <id>`. |
+| `opcjonalne` | nie | `true` = zadanie mozna pominac flaga `--bez-opcjonalnych` (z pochodnymi). |
+| `osoba`, `miejsce`, `grupa` | nie | Nazwa grupy dla planszy zbiorczej `podglad` (pierwsze niepuste z tych pol; inaczej pierwszy katalog `out_path`). |
+| `rola`, `etap`, `status_zrodla`, `kamera_pl`, `sekwencje`, `tryb`, ... | nie | Ignorowane przez skrypt (informacje dla czlowieka). |
+
+### 7.2 Graf i kolejnosc
+
+`reference_ids` tworza graf skierowany. Skrypt wykonuje zadania w kolejnosci topologicznej (przy
+rownych szansach: kolejnosc z pliku), wiec obraz glowny (bez `reference_ids`) powstaje przed
+pochodnymi (widoki, warianty wieku). Kod 2 (bez polaczenia) dla: cyklu (komunikat podaje
+ciag `A -> B -> A`), zadania odwolujacego sie do siebie, brakujacego `reference_id`,
+zdublowanego `id`, zlego `id`/`out_path`/`size`, pustego `prompt_en`, wiecej niz 10
+referencji.
+
+### 7.3 Hash, metadane i pliki
+
+Hash zadania (`spec_hash` w `<id>.meta.json`) = SHA-256 z: model, `prompt_en`, `size`, format
+wyjsciowy (`jpeg`) i hashe **tresci plikow** referencji (w kolejnosci `reference_ids`). Zmiana
+dowolnego z nich (rowniez reczna podmiana pliku referencji) uniewaznia zadanie i jego pochodne.
+Metadane: `id`, `kind: "obraz"`, `model`, `size`, `prompt_sha256`, `reference_ids`,
+`references[].sha256`, `spec_hash`, `usage` (cala odpowiedz `usage`) i `usage_output_tokens`,
+`file`, `bytes`, `sha256`, `estimated_usd_min`/`_max`, `actual_usd` (zawsze `null`: cena
+NIEPOTWIERDZONA), `elapsed_s`, `created_at`. Wynik `<id>.jpg` jest zapisywany tylko po kontroli
+sygnatury JPEG (`FF D8 FF`) i niezerowego rozmiaru.
+
+### 7.4 Przyklad (neutralny, tylko do testow)
+
+```json
+[
+  {"id": "TEST-OSOBA-glowny", "osoba": "Osoba testowa", "prompt_en": "Anime portrait, plain grey background.",
+   "size": "1728x2304", "reference_ids": [], "out_path": "media/referencje/postacie/TEST-OSOBA-glowny.jpg"},
+  {"id": "TEST-OSOBA-3_4_lewo", "osoba": "Osoba testowa",
+   "prompt_en": "Use the input reference image as the identity source. Change only the view: three-quarter left.",
+   "size": "1728x2304", "reference_ids": ["TEST-OSOBA-glowny"],
+   "out_path": "media/referencje/postacie/TEST-OSOBA-3_4_lewo.jpg"}
+]
+```

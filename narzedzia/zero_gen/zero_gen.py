@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""zero_gen.py - sterowanie generowaniem ZERO: Seedance 2.5 (REST BytePlus ModelArk) i
-ElevenLabs (tekst na mowe) z jednego pliku specyfikacji JSON.
+"""zero_gen.py - sterowanie generowaniem ZERO: Seedance 2.5 i Seedream 5.5 (REST BytePlus
+ModelArk) oraz ElevenLabs (tekst na mowe) z plikow specyfikacji JSON.
 
-Tylko biblioteka standardowa (Python 3.10+). ffmpeg/ffprobe opcjonalnie (polecenie `zloz`).
+Tylko biblioteka standardowa (Python 3.10+). ffmpeg/ffprobe opcjonalnie (`zloz`, `podglad`).
 
-Polecenia: tts, klip, status, pobierz, anuluj, kosztorys, modele, zloz.
+Polecenia: tts, klip, obraz, podglad, status, pobierz, anuluj, kosztorys, modele, zloz.
 DOMYSLNIE DRY-RUN: bez --execute nie ma zadnego polaczenia sieciowego ani zapisu wynikow.
-Realne generowanie (tts, klip) wymaga jednoczesnie --execute i --budget-usd N.
+Realne generowanie (tts, klip, obraz) wymaga jednoczesnie --execute i --budget-usd N.
 Klucze tylko ze zmiennych srodowiskowych ARK_API_KEY i ELEVENLABS_API_KEY.
 Szczegoly: README.md, spec_schema.md, docs/produkcja/integracja/RUNBOOK_wlasciciel.md
 """
@@ -34,8 +34,9 @@ if _HERE not in sys.path:  # dziala tez z `python3 -I zero_gen.py` (tryb izolowa
 import budget_guard as bg  # noqa: E402
 import elevenlabs_client as ec  # noqa: E402
 import seedance_client as sc  # noqa: E402
+import seedream_client as sd  # noqa: E402
 
-TOOL_VERSION = "1.0.0"
+TOOL_VERSION = "1.1.0"
 EXIT_OK, EXIT_ERR, EXIT_SAFETY, EXIT_BUDGET, EXIT_EXPIRED, EXIT_FAILED, EXIT_TIMEOUT = 0, 1, 2, 3, 4, 5, 6
 TERMINAL = ("succeeded", "failed", "expired", "cancelled")
 URL_TTL_S = 24 * 3600  # video_url wazny 24 h [S2]
@@ -44,6 +45,7 @@ DEFAULT_CONFIG = {
     "ark_base_url": sc.DEFAULT_ARK_BASE_URL,
     "elevenlabs_base_url": ec.DEFAULT_ELEVEN_BASE_URL,
     "seedance_model": sc.DEFAULT_SEEDANCE_MODEL,
+    "seedream_model": sd.DEFAULT_SEEDREAM_MODEL,
     "elevenlabs_model": ec.DEFAULT_ELEVEN_MODEL,
     "poll_interval_s": 10.0,
     "timeout_s": 3600.0,
@@ -172,6 +174,7 @@ def load_config(rt, path=None):
             cfg[k] = v
     env_map = {"ARK_BASE_URL": "ark_base_url", "ELEVENLABS_BASE_URL": "elevenlabs_base_url",
                "ZERO_GEN_SEEDANCE_MODEL": "seedance_model",
+               "ZERO_GEN_SEEDREAM_MODEL": "seedream_model",
                "ZERO_GEN_ELEVENLABS_MODEL": "elevenlabs_model"}
     for ev, ck in env_map.items():
         if rt.env.get(ev):
@@ -1434,6 +1437,805 @@ def cmd_zloz(args, rt):
 
 
 # ---------------------------------------------------------------------------
+# Polecenie: obraz (Seedream 5.5) - ZERO-INTEG-002
+# ---------------------------------------------------------------------------
+# Lista zadan JSON (R01 postacie, R02 miejsca): graf referencji (reference_ids), kolejnosc
+# topologiczna, obraz wejsciowy = plik wyniku wczesniejszego zadania (data URL JPEG).
+# Parametry API i limity: seedream_client.py (zrodla z adresem i data odczytu).
+
+REPO_OUT_ALLOWED = ("media", "referencje")   # JEDYNY katalog repozytorium dozwolony jawnie (stala)
+SPEC_OUT_PREFIX = REPO_OUT_ALLOWED           # przedrostek out_path w specyfikacjach R01/R02
+PREVIEW_DIR = "podglad"                      # zarezerwowany katalog podgladow w --out-root
+RESERVED_NAMES = {"zero_gen.log.jsonl"}
+MAX_CONSECUTIVE_FAILURES = 3                 # tyle bledow z rzedu przerywa przebieg
+MAX_SPEC_ERRORS_SHOWN = 25
+MODEL_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._:-]{0,127}\Z")
+
+# akcje decyzji o zadaniu
+A_GEN, A_SKIP, A_NOMETA, A_NOSEL, A_OPT, A_BLOCK, A_REFFAIL, A_REFSKIP, A_REFMISSING, A_LIMIT = (
+    "GEN", "SKIP", "NOMETA", "NOSEL", "OPT", "BLOCK", "REFFAIL", "REFSKIP", "REFMISSING", "LIMIT")
+ACTION_TEXT = {
+    A_GEN: "do wygenerowania", A_SKIP: "POMINIETO (ten sam hash; --force wymusza)",
+    A_NOMETA: "POMINIETO (plik istnieje bez .meta.json; --force nadpisze, kopia .prev)",
+    A_NOSEL: "poza --only", A_OPT: "POMINIETO (opcjonalne, --bez-opcjonalnych)",
+    A_BLOCK: "ZABLOKOWANE", A_REFFAIL: "POMINIETO (blad referencji)",
+    A_REFSKIP: "POMINIETO (referencja pominieta)", A_REFMISSING: "BRAK REFERENCJI",
+    A_LIMIT: "poza --limit"}
+
+
+def split_out_path(value):
+    """out_path ze specyfikacji -> lista segmentow wzgledem --out-root. ValueError z polskim
+    komunikatem. Przedrostek media/referencje/ jest zdejmowany (wynik laduje w <out-root>/...).
+    Odrzuca: sciezki bezwzgledne (rowniez C:\\), '..', '.', puste segmenty, ukosnik odwrotny, NUL,
+    segmenty spoza SAFE_ID, rozszerzenie inne niz .jpg, zarezerwowany katalog podglad/."""
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError("out_path jest wymagany (tekst, np. media/referencje/postacie/X.jpg)")
+    if "\x00" in value or "\\" in value:
+        raise ValueError("out_path: niedozwolony znak (NUL albo ukosnik odwrotny); uzywaj '/'")
+    if value.startswith("/") or os.path.isabs(value) or re.match(r"[A-Za-z]:", value):
+        raise ValueError("out_path: sciezka bezwzgledna niedozwolona (podaj sciezke wzgledna, "
+                         "np. media/referencje/postacie/X.jpg)")
+    parts = value.split("/")
+    if any(p in ("", ".", "..") for p in parts):
+        raise ValueError("out_path: puste segmenty, '.' i '..' sa niedozwolone")
+    for p in parts:
+        if not ec.SAFE_ID.fullmatch(p):
+            raise ValueError(f"out_path: segment {p!r} niedozwolony - tylko litery, cyfry, '.', '_' i "
+                             "'-' (pierwszy znak: litera lub cyfra; bez spacji)")
+    if tuple(parts[:len(SPEC_OUT_PREFIX)]) == SPEC_OUT_PREFIX and len(parts) > len(SPEC_OUT_PREFIX):
+        parts = parts[len(SPEC_OUT_PREFIX):]
+    last = parts[-1]
+    if not last.lower().endswith(".jpg") or len(last) <= 4:
+        raise ValueError("out_path musi konczyc sie nazwa pliku .jpg (wyniki to pliki JPEG)")
+    if len(parts) > 1 and parts[0].lower() == PREVIEW_DIR:
+        raise ValueError(f"out_path: katalog {PREVIEW_DIR}/ jest zarezerwowany dla polecenia podglad")
+    if len(parts) == 1 and last.lower() in RESERVED_NAMES:
+        raise ValueError(f"out_path: nazwa {last} jest zarezerwowana")
+    return parts
+
+
+def _fold_name(text):
+    """Nazwa grupy -> SAFE_ID (bez polskich znakow, spacje na '_')."""
+    import unicodedata
+    t = str(text).replace("\u0142", "l").replace("\u0141", "L")
+    t = unicodedata.normalize("NFKD", t)
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    t = re.sub(r"[^A-Za-z0-9._-]+", "_", t).strip("._-")
+    return t or "grupa"
+
+
+def load_image_spec(path):
+    """Wczytuje i waliduje liste zadan obrazowych. Zwraca liste zadan (dict) w kolejnosci pliku.
+    Bledy tresci -> UserError(EXIT_SAFETY=2) PRZED jakimkolwiek polaczeniem; nieczytelny plik -> 1.
+    Format: tablica zadan albo obiekt z polem zadania/tasks (R01: tablica, R02: obiekt); dodatkowe
+    pola (osoba, miejsce, rola, status_zrodla, ...) sa dozwolone i ignorowane."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            data = json.load(fh)
+    except OSError as exc:
+        raise UserError(f"specyfikacja {path}: {exc}") from None
+    except ValueError as exc:
+        raise UserError(f"specyfikacja {path}: niepoprawny JSON: {exc}") from None
+    items = data
+    if isinstance(data, dict):
+        items = data.get("zadania", data.get("tasks"))
+    if not isinstance(items, list) or not items:
+        raise UserError("specyfikacja obrazow musi byc niepusta lista zadan (tablica JSON) albo obiektem "
+                        "z polem \"zadania\" (patrz spec_schema.md, sekcja obraz)", EXIT_SAFETY)
+    errs, tasks, seen_id, seen_path = [], [], {}, {}
+    for i, it in enumerate(items):
+        if not isinstance(it, dict):
+            errs.append(f"zadanie[{i}] musi byc obiektem")
+            continue
+        tid = it.get("id")
+        label = f"zadanie[{i}] ({tid})"
+        ok_id = isinstance(tid, str) and ec.SAFE_ID.fullmatch(tid) is not None
+        if not ok_id:
+            errs.append(f"{label}: id jest wymagane i moze zawierac tylko litery, cyfry, '.', '_' i '-' "
+                        "(pierwszy znak: litera lub cyfra; bez ukosnikow, spacji i '..')")
+        elif tid in seen_id:
+            errs.append(f"{label}: zdublowane id (juz w zadanie[{seen_id[tid]}])")
+        else:
+            seen_id[tid] = i
+        prompt = it.get("prompt_en")
+        if not isinstance(prompt, str) or not prompt.strip():
+            errs.append(f"{label}: prompt_en jest wymagany (niepusty tekst)")
+        size = it.get("size")
+        warn = None
+        try:
+            sd.parse_size(size)
+            warn = sd.size_warning(size)
+        except ValueError as exc:
+            errs.append(f"{label}: {exc}")
+        refs = it.get("reference_ids", [])
+        if refs is None:
+            refs = []
+        if not isinstance(refs, list) or not all(isinstance(r, str) for r in refs):
+            errs.append(f"{label}: reference_ids musi byc lista id (tekstow)")
+            refs = []
+        else:
+            for r in refs:
+                if not ec.SAFE_ID.fullmatch(r):
+                    errs.append(f"{label}: reference_ids: {r!r} nie jest poprawnym id")
+            if len(set(refs)) != len(refs):
+                errs.append(f"{label}: reference_ids zawiera powtorzone id")
+            if ok_id and tid in refs:
+                errs.append(f"{label}: zadanie odwoluje sie samo do siebie (cykl)")
+        parts = None
+        try:
+            parts = split_out_path(it.get("out_path"))
+        except ValueError as exc:
+            errs.append(f"{label}: {exc}")
+        if parts is not None:
+            key = "/".join(parts).lower()  # bez rozrozniania wielkosci liter (Windows, macOS)
+            if key in seen_path:
+                errs.append(f"{label}: out_path {'/'.join(parts)!r} zdublowany (juz w zadanie[{seen_path[key]}])")
+            else:
+                seen_path[key] = i
+        group = next((str(it[k]) for k in ("osoba", "miejsce", "grupa")
+                      if isinstance(it.get(k), str) and it[k].strip()), None)
+        if group is None and parts is not None and len(parts) > 1:
+            group = parts[0]
+        tasks.append({"id": tid, "idx": i, "prompt": prompt if isinstance(prompt, str) else "",
+                      "size": size, "refs": list(refs), "parts": parts, "group": group or "wszystko",
+                      "blokada": it.get("blokada"), "opcjonalne": bool(it.get("opcjonalne")),
+                      "rola": it.get("rola"), "size_warning": warn})
+    ids = set(seen_id)
+    for t in tasks:
+        for r in t["refs"]:
+            if r not in ids and ec.SAFE_ID.fullmatch(r):
+                errs.append(f"zadanie {t['id']}: brakujace reference_id {r!r} (nie ma takiego zadania "
+                            "w specyfikacji)")
+    if not errs:
+        try:
+            topo_order(tasks)
+        except ValueError as exc:
+            errs.append(str(exc))
+    if errs:
+        shown = errs[:MAX_SPEC_ERRORS_SHOWN]
+        more = f"\n  - ... i {len(errs) - len(shown)} kolejnych" if len(errs) > len(shown) else ""
+        raise UserError("specyfikacja obrazow niepoprawna (nic nie wyslano, brak polaczenia):\n  - "
+                        + "\n  - ".join(shown) + more, EXIT_SAFETY)
+    return tasks
+
+
+def topo_order(tasks):
+    """Kolejnosc topologiczna (algorytm Kahna; przy rownych szansach kolejnosc z pliku, wiec obraz
+    glowny idzie przed pochodnymi). ValueError z opisem cyklu."""
+    import heapq
+    by_id = {t["id"]: t for t in tasks}
+    indeg = {t["id"]: len(t["refs"]) for t in tasks}
+    children = {t["id"]: [] for t in tasks}
+    for t in tasks:
+        for r in t["refs"]:
+            children[r].append(t["id"])
+    heap = [(by_id[i]["idx"], i) for i, d in indeg.items() if d == 0]
+    heapq.heapify(heap)
+    order = []
+    while heap:
+        _, i = heapq.heappop(heap)
+        order.append(by_id[i])
+        for c in children[i]:
+            indeg[c] -= 1
+            if indeg[c] == 0:
+                heapq.heappush(heap, (by_id[c]["idx"], c))
+    if len(order) != len(tasks):
+        left = {i for i, d in indeg.items() if d > 0}
+        cur = min(left, key=lambda i: by_id[i]["idx"])
+        trail = []
+        while cur not in trail:
+            trail.append(cur)
+            cur = next(r for r in by_id[cur]["refs"] if r in left)
+        cyc = trail[trail.index(cur):] + [cur]
+        raise ValueError("cykl w grafie referencji (reference_ids): " + " -> ".join(cyc))
+    return order
+
+
+def find_repo_root(rt):
+    """Korzen repozytorium ZERO: ZERO_GEN_REPO_ROOT (testy) albo katalog z .git powyzej skryptu."""
+    forced = rt.env.get("ZERO_GEN_REPO_ROOT")
+    if forced:
+        return os.path.abspath(forced)
+    p = _HERE
+    while True:
+        if os.path.exists(os.path.join(p, ".git")):
+            return p
+        parent = os.path.dirname(p)
+        if parent == p:
+            return None
+        p = parent
+
+
+def resolve_out_root(args, rt):
+    """--out-root: domyslnie <repo>/media/referencje. Zwraca (sciezka, opis_polozenia, dozwolony_zapis).
+    Odrzuca '..', NUL, pusta wartosc (kod 2). rt.out_root = katalog, wzgledem ktorego kazdy zapis
+    przechodzi obrone realpath (inside_out)."""
+    raw = args.out_root
+    repo = find_repo_root(rt)
+    if raw is None:
+        path = os.path.join(repo or os.getcwd(), *REPO_OUT_ALLOWED)
+    else:
+        if not isinstance(raw, str) or not raw.strip() or "\x00" in raw:
+            raise UserError("--out-root: pusta lub niepoprawna wartosc", EXIT_SAFETY)
+        if ".." in re.split(r"[\\/]+", raw):
+            raise UserError("--out-root: segment '..' jest niedozwolony (podaj sciezke jawna, bez '..')",
+                            EXIT_SAFETY)
+        path = os.path.abspath(raw)
+    real = os.path.realpath(path)
+    rt.out_root = path
+    if not in_git_repo(real):
+        return path, "poza repozytorium git", True
+    allowed = False
+    if repo:
+        base = os.path.realpath(os.path.join(repo, *REPO_OUT_ALLOWED))
+        try:
+            allowed = os.path.commonpath([base, real]) == base
+        except ValueError:
+            allowed = False
+    if allowed:
+        return path, f"w repozytorium, dozwolony jawnie ({'/'.join(REPO_OUT_ALLOWED)})", True
+    if getattr(args, "allow_repo_out", False):
+        return path, "w repozytorium, dozwolony flaga --allow-repo-out", True
+    return path, "w repozytorium: zapis wymaga --allow-repo-out", False
+
+
+def task_paths(out_root, t):
+    res = os.path.join(out_root, *t["parts"])
+    stem = os.path.splitext(res)[0]
+    return {"res": ensure_inside(out_root, res, f"obraz {t['id']}"),
+            "meta": ensure_inside(out_root, stem + ".meta.json", f"metadane {t['id']}")}
+
+
+def jpeg_file_ok(path):
+    try:
+        if os.path.getsize(path) <= 3:
+            return False
+        with open(path, "rb") as fh:
+            return sd.is_jpeg(fh.read(8) + b"\x00")
+    except OSError:
+        return False
+
+
+class ImgCtx:
+    """Stan planowania/wykonania. changed = zadania wygenerowane w tym przebiegu (w dry-run:
+    symulowane) - ich pochodne musza powstac od nowa."""
+
+    def __init__(self, order, out_root, model, selected, force, unlock, limit, skip_optional):
+        self.by_id = {t["id"]: t for t in order}
+        self.out_root, self.model = out_root, model
+        self.selected, self.force, self.unlock = selected, force, unlock
+        self.limit, self.skip_optional = limit, skip_optional
+        self.changed, self.failed, self.skipped = set(), {}, {}
+        self.gen_count = 0
+        self._sha = {}
+
+    def paths(self, tid):
+        return task_paths(self.out_root, self.by_id[tid])
+
+    def file_ok(self, tid):
+        return jpeg_file_ok(self.paths(tid)["res"])
+
+    def file_sha(self, tid):
+        p = self.paths(tid)["res"]
+        try:
+            key = (p, os.path.getmtime(p), os.path.getsize(p))
+        except OSError:
+            return None
+        if key not in self._sha:
+            self._sha[key] = sha256_file(p)
+        return self._sha[key]
+
+
+def image_task_hash(model, t, ref_sha):
+    """Hash idempotencji: prompt + size + model + format + hashe TRESCI plikow referencji (w kolejnosci
+    reference_ids). Zmiana referencji (nowy plik) zmienia hash pochodnych."""
+    return spec_hash({"v": 1, "model": model, "prompt": t["prompt"], "size": t["size"],
+                      "output_format": sd.OUTPUT_FORMAT, "refs": list(ref_sha)})
+
+
+def decide(t, ctx):
+    """Decyzja o jednym zadaniu (bez efektow ubocznych). Zwraca dict(action, reason, hash, ref_sha)."""
+    def out(action, reason="", h=None, ref_sha=None):
+        return {"action": action, "reason": reason, "hash": h, "ref_sha": ref_sha}
+    if t["id"] not in ctx.selected:
+        return out(A_NOSEL)
+    if ctx.skip_optional and t["opcjonalne"]:
+        ctx.skipped[t["id"]] = "opcjonalne"
+        return out(A_OPT)
+    if t["blokada"] and t["id"] not in ctx.unlock:
+        ctx.skipped[t["id"]] = "zablokowane"
+        return out(A_BLOCK, f"blokada: {t['blokada']}")
+    for r in t["refs"]:
+        if r in ctx.failed:
+            return out(A_REFFAIL, f"referencja {r}: {ctx.failed[r]}")
+        if r in ctx.changed or ctx.file_ok(r):
+            continue
+        if r in ctx.skipped:
+            ctx.skipped[t["id"]] = f"zalezy od {r}"
+            return out(A_REFSKIP, f"referencja {r} pominieta ({ctx.skipped[r]}) i nie ma jej pliku")
+        return out(A_REFMISSING, f"referencja {r} nie istnieje (brak pliku) i nie jest w tym przebiegu "
+                                 "(dodaj ja do --only albo wygeneruj najpierw)")
+    ref_sha = []
+    for r in t["refs"]:
+        ref_sha.append(ctx.file_sha(r) if ctx.file_ok(r) else None)
+    pending = [r for r in t["refs"] if r in ctx.changed]
+    h = image_task_hash(ctx.model, t, ref_sha) if None not in ref_sha else None
+    p = ctx.paths(t["id"])
+    exists = jpeg_file_ok(p["res"])
+    if pending:
+        action, why = A_GEN, f"referencja {', '.join(pending)} zmieniona w tym przebiegu"
+    elif ctx.force:
+        action, why = A_GEN, "--force"
+    elif exists:
+        meta = read_json(p["meta"])
+        if not isinstance(meta, dict):
+            return out(A_NOMETA, "istnieje plik bez metadanych", h, ref_sha)
+        if meta.get("spec_hash") == h:
+            return out(A_SKIP, "ten sam hash", h, ref_sha)
+        action, why = A_GEN, "zmieniony hash (prompt, referencje, size lub model)"
+    elif os.path.exists(p["res"]):
+        action, why = A_GEN, "wynik uszkodzony (nie JPEG lub pusty)"
+    else:
+        action, why = A_GEN, "brak wyniku"
+    if ctx.limit is not None and ctx.gen_count >= ctx.limit:
+        ctx.skipped[t["id"]] = "poza --limit"
+        return out(A_LIMIT, f"limit {ctx.limit} zadan osiagniety")
+    return out(action, why, h, ref_sha)
+
+
+def parse_id_list(values, tasks, what):
+    """--only / --odblokuj: id po przecinku (powtarzalne); nieznane id -> kod 2. Pusta lista -> kod 2."""
+    ids = {t["id"] for t in tasks}
+    wanted = []
+    for part in values:
+        wanted.extend(p.strip() for p in part.split(",") if p.strip())
+    if not wanted:
+        raise UserError(f"{what}: pusta lista id", EXIT_SAFETY)
+    missing = [w for w in wanted if w not in ids]
+    if missing:
+        raise UserError(f"{what}: brak w specyfikacji: {', '.join(missing)}", EXIT_SAFETY)
+    return set(wanted)
+
+
+def make_seedream(cfg, rt, model, item_id):
+    return sd.SeedreamClient(cfg["ark_base_url"], rt.env["ARK_API_KEY"], model=model,
+                             timeout=max(cfg["http_timeout_s"], 180.0), retries=cfg["max_retries"],
+                             backoff_base=cfg["backoff_base_s"], sleep=rt.sleep,
+                             on_retry=retry_logger(rt, "obraz", item_id))
+
+
+def obraz_gate(args, rt, budget, writable, where):
+    """Warunki realnego przebiegu: --execute + --budget-usd + ARK_API_KEY + dozwolony katalog wynikow."""
+    if not args.execute:
+        return None
+    if budget is None:
+        raise UserError("Realne wywolanie wymaga jednoczesnie --execute i --budget-usd N (limit kosztu "
+                        "w USD). Bez --budget-usd nic nie wyslano.", EXIT_SAFETY)
+    if not rt.env.get("ARK_API_KEY"):
+        raise UserError("Brak zmiennej srodowiskowej z kluczem: ARK_API_KEY. Klucz ustaw tylko w "
+                        "zmiennej (nigdy w pliku ani w czacie); patrz RUNBOOK_wlasciciel.md.", EXIT_SAFETY)
+    if not writable:
+        raise UserError(f"Katalog wynikow {rt.out_root} lezy w repozytorium git ({where}). Inne polecenia "
+                        "odrzucaja katalogi w repozytorium (wideo i audio sa duze); dla obrazow "
+                        "referencyjnych dozwolony jest jawnie tylko media/referencje albo flaga "
+                        "--allow-repo-out.", EXIT_SAFETY)
+    return bg.BudgetGuard(budget)
+
+
+def fmt_rel(out_root, path):
+    try:
+        return os.path.relpath(path, out_root)
+    except ValueError:
+        return path
+
+
+def cmd_obraz(args, rt):
+    cfg = load_config(rt, args.config)
+    model = args.model or cfg["seedream_model"]
+    if not isinstance(model, str) or not MODEL_RE.fullmatch(model):
+        raise UserError(f"--model: niepoprawny identyfikator modelu {model!r}", EXIT_SAFETY)
+    budget = None
+    if args.budget_usd is not None:
+        try:
+            budget = bg.parse_limit(args.budget_usd)
+        except ValueError as exc:
+            raise UserError(str(exc), EXIT_SAFETY) from None
+    if args.limit is not None and args.limit < 1:
+        raise UserError("--limit musi byc liczba calkowita >= 1", EXIT_SAFETY)
+    tasks = load_image_spec(args.spec)            # kod 2: id, cykl, brakujace reference_id, out_path
+    order = topo_order(tasks)
+    rlim, rconf = sd.ref_limit(model)
+    too_many = [f"{t['id']} ({len(t['refs'])})" for t in tasks if len(t["refs"]) > rlim]
+    if too_many:
+        raise UserError(f"zbyt wiele obrazow wejsciowych (limit {rlim} na zadanie dla {model}, "
+                        f"{'dokumentacja' if rconf else 'NIEPOTWIERDZONE'}): " + ", ".join(too_many),
+                        EXIT_SAFETY)
+    out_root, where, writable = resolve_out_root(args, rt)
+    for t in tasks:
+        t.update(task_paths(out_root, t))          # realpath + dowiazania symboliczne: kod 2, przed siecia
+    selected = parse_id_list(args.only, tasks, "--only") if args.only else {t["id"] for t in tasks}
+    unlock = parse_id_list(args.odblokuj, tasks, "--odblokuj") if args.odblokuj else set()
+    over = (cfg.get("price_override") or {}).get("seedream")
+    try:
+        ests = {t["id"]: bg.estimate_seedream(len(t["refs"]), over) for t in tasks}
+    except ValueError as exc:
+        raise UserError(f"konfiguracja: {exc}") from None
+    guard = obraz_gate(args, rt, budget, writable, where) if args.execute else None
+
+    def new_ctx():
+        return ImgCtx(order, out_root, model, selected, args.force, unlock, args.limit,
+                      args.bez_opcjonalnych)
+
+    sim = new_ctx()
+    plan = []
+    for t in order:
+        d = decide(t, sim)
+        if d["action"] == A_GEN:
+            sim.gen_count += 1
+            sim.changed.add(t["id"])
+        plan.append((t, d))
+    missing = [f"{t['id']}: {d['reason']}" for t, d in plan if d["action"] == A_REFMISSING]
+    if missing:
+        raise UserError("brak obrazow referencyjnych (nic nie wyslano):\n  - " + "\n  - ".join(missing),
+                        EXIT_SAFETY)
+    todo = [(t, d) for t, d in plan if d["action"] == A_GEN]
+    tot_max = sum(ests[t["id"]]["usd_max"] for t, _ in todo)
+    tot_min = sum(ests[t["id"]]["usd_min"] for t, _ in todo)
+    n_in = sum(len(t["refs"]) for t, _ in todo)
+    mode = "EXECUTE" if args.execute else "DRY-RUN (bez polaczenia sieciowego i bez zapisu)"
+    rt.say(f"obraz [{mode}]  model: {model}")
+    rt.say(f"  specyfikacja: {args.spec} ({len(tasks)} zadan), katalog wynikow: {out_root} [{where}]")
+    rt.say(f"  limit obrazow wejsciowych: {rlim} na zadanie ("
+           + (f"Seedream 5.5, dokumentacja {sd.DOC_URLS['images']}, odczyt {sd.DOC_DATE}" if rconf
+              else "NIEPOTWIERDZONE dla tego modelu, przyjeto wartosc zachowawcza") + ")")
+    for t in order:
+        if t["size_warning"]:
+            rt.say(f"  [UWAGA] {t['id']}: {t['size_warning']}")
+    n_skip_hash = sum(1 for _, d in plan if d["action"] in (A_SKIP, A_NOMETA))
+    rt.say(f"  kolejnosc wykonania (graf reference_ids; obraz glowny przed pochodnymi), do "
+           f"wygenerowania: {len(todo)} z {len(tasks)}:")
+    for n, (t, d) in enumerate(plan, 1):
+        e = ests[t["id"]]
+        extra = ""
+        if d["reason"] and d["action"] in (A_BLOCK, A_REFFAIL, A_REFSKIP):
+            extra = f" ({d['reason'][:110]}{'...' if len(d['reason']) > 110 else ''})"
+        elif d["action"] == A_GEN and d["reason"] not in ("brak wyniku",) and not d["reason"].startswith("referencja"):
+            extra = f" ({d['reason']})"
+        rt.say(f"  {n:>3}. {t['id']}  {t['size']}  wejsc: {len(t['refs'])}"
+               + (f" [{', '.join(t['refs'])}]" if t["refs"] else "")
+               + f"  {fmt_usd(e['usd_max'])} max  -> {fmt_rel(out_root, t['res'])}  "
+               + f"[{ACTION_TEXT[d['action']]}]{extra}")
+    for t, d in plan:
+        if d["action"] == A_NOMETA:
+            rt.say(f"  [UWAGA] {t['id']}: plik wyniku istnieje bez .meta.json (nie powstal w tym narzedziu): "
+                   "nie nadpisuje; uzyj --force, zeby wygenerowac (poprzedni plik trafi do .prev)")
+    rt.say(f"  szacunek kosztu do wygenerowania: {tot_min:.4f}-{tot_max:.4f} USD "
+           f"({len(todo)} obrazow wyjsciowych + {n_in} obrazow wejsciowych); pominiete z hasha: {n_skip_hash}")
+    rt.say(f"  [NOTA] {bg.SEEDREAM_PRICE_NOTE}; cennik: {bg.SEEDREAM_PRICE_URL} (odczyt {bg.PRICE_SOURCE_DATE}, "
+           "tylko wzor rozliczenia)")
+    for note in sorted({n for e in ests.values() for n in e["notes"]} - {bg.SEEDREAM_PRICE_NOTE}):
+        rt.say(f"  [NOTA] {note}")
+    if budget is not None:
+        verdict = "miesci sie w limicie" if tot_max <= budget + 1e-9 else "PRZEKRACZA LIMIT"
+        rt.say(f"  limit --budget-usd {budget:.4f} USD: szacunek gorny {verdict}")
+    if not args.execute:
+        if todo:
+            t, _ = todo[0]
+            imgs = [f"data:image/jpeg;base64,<obraz z wyniku {r}>" for r in t["refs"]]
+            pv = sd.build_request(model, t["prompt"][:160] + f"... ({len(t['prompt'])} znakow)", t["size"], imgs)
+            rt.say(f"\n  Zapytanie (podglad, pierwsze zadanie: {t['id']}; pozostale analogicznie):")
+            rt.say(f"  POST {cfg['ark_base_url']}{sd.IMAGES_PATH}")
+            rt.say("  Naglowki: Authorization: Bearer ***, Content-Type: application/json")
+            preview(rt, pv)
+        rt.say("\nDRY-RUN: nic nie wyslano i nic nie zapisano. Aby wykonac: dodaj --execute --budget-usd N "
+               "(klucz w zmiennej ARK_API_KEY).")
+        return EXIT_OK
+    return run_obraz(args, rt, cfg, model, order, ests, new_ctx(), guard, budget, todo, out_root, tot_max)
+
+
+def run_obraz(args, rt, cfg, model, order, ests, ctx, guard, budget, todo, out_root, tot_max):
+    if not args.czesciowo:
+        try:
+            guard.preflight([(t["id"], ests[t["id"]]["usd"]) for t, _ in todo])
+        except bg.BudgetExceeded as exc:
+            rt.say(f"PRZERWANO: {exc}. (--czesciowo generuje kolejne zadania az do wyczerpania limitu.)")
+            return EXIT_BUDGET
+    rt.log = JsonlLog(os.path.join(out_root, "zero_gen.log.jsonl"), rt, "obraz")
+    rt.log.write("obraz_przebieg_start", model=model, zadan=len(order), do_wygenerowania=len(todo),
+                 limit_usd=budget, szacunek_gorny_usd=round(tot_max, 6))
+    done = failed = skipped = consecutive = 0
+    overrun = False
+    for t in order:
+        d = decide(t, ctx)
+        a = d["action"]
+        tid = t["id"]
+        if a != A_GEN:
+            if a != A_NOSEL:
+                skipped += 1 if a in (A_SKIP, A_NOMETA) else 0
+                rt.say(f"  [POMINIETO] {tid}: {ACTION_TEXT[a]}" + (f" - {d['reason']}" if d["reason"] and a != A_SKIP else ""))
+                rt.log.write("obraz_pominiety", id=tid, powod=a, opis=d["reason"])
+            if a == A_REFFAIL:
+                ctx.failed[tid] = d["reason"]
+            continue
+        ctx.gen_count += 1
+        est = ests[tid]
+        try:
+            guard.before_item(tid, est["usd"])
+        except bg.BudgetExceeded as exc:
+            rt.say(f"PRZERWANO: {exc}")
+            rt.log.write("budzet_przerwano", id=tid, blad=str(exc), wydano_usd=round(guard.spent, 6))
+            rt.say(f"Razem faktyczny koszt tej sesji (gorny szacunek): {fmt_usd(guard.spent)} (limit {budget:.4f} USD)")
+            return EXIT_BUDGET
+        p = ctx.paths(tid)
+        for extra in (p["res"] + ".part", p["res"] + ".prev", p["meta"] + ".prev", p["meta"] + ".tmp"):
+            inside_out(rt, extra, "plik pomocniczy obrazu")   # przed wyslaniem platnego zapytania
+        ref_sha = d["ref_sha"] or []
+        try:
+            imgs = []
+            for r in t["refs"]:
+                with open(ctx.paths(r)["res"], "rb") as fh:
+                    imgs.append(sd.data_url_jpeg(fh.read()))
+        except (OSError, ValueError) as exc:
+            failed += 1
+            consecutive += 1
+            ctx.failed[tid] = "nie mozna wczytac obrazu referencyjnego"
+            rt.say(f"  [BLAD] {tid}: nie mozna wczytac obrazu referencyjnego: {exc}")
+            rt.log.write("obraz_blad", id=tid, blad=f"referencja: {exc}")
+            if consecutive >= MAX_CONSECUTIVE_FAILURES:
+                break
+            continue
+        body = sd.build_request(model, t["prompt"], t["size"], imgs)
+        rt.log.write("obraz_start", id=tid, model=model, size=t["size"], wejsc=len(t["refs"]),
+                     reference_ids=t["refs"], powod=d["reason"], params=body,
+                     koszt_szacowany_usd=est["usd"])
+        t0 = rt.now()
+        try:
+            raw, usage = make_seedream(cfg, rt, model, tid).generate(body)
+        except sd.SeedreamError as exc:
+            failed += 1
+            consecutive += 1
+            ctx.failed[tid] = str(exc)[:120]
+            if exc.billed:
+                guard.record(est["usd"])
+            rt.say(f"  [BLAD] {tid}: {exc}")
+            rt.log.write("obraz_blad", id=tid, blad=str(exc), kod=exc.code, status=exc.status,
+                         mogl_byc_rozliczony=exc.billed)
+            if exc.fatal:
+                rt.say("PRZERWANO: blad dotyczy calego konta/klucza/modelu, dalsze zadania pominieto.")
+                break
+            if consecutive >= MAX_CONSECUTIVE_FAILURES:
+                rt.say(f"PRZERWANO: {MAX_CONSECUTIVE_FAILURES} bledy z rzedu; napraw przyczyne i uruchom "
+                       "ponownie (gotowe obrazy zostana pominiete).")
+                break
+            continue
+        consecutive = 0
+        elapsed = round(rt.now() - t0, 3)
+        inside_out(rt, p["res"], "plik wyniku obrazu")
+        inside_out(rt, p["res"] + ".part", "plik czesciowy obrazu")
+        os.makedirs(os.path.dirname(p["res"]), exist_ok=True)
+        inside_out(rt, p["res"] + ".part", "plik czesciowy obrazu")  # ponownie po utworzeniu katalogow
+        with open(p["res"] + ".part", "wb") as fh:
+            fh.write(raw)
+        for pth in (p["res"], p["meta"]):  # poprzedni wynik i metadane -> .prev (jedna wersja wstecz)
+            inside_out(rt, pth + ".prev", "kopia .prev")
+            if os.path.exists(pth):
+                os.replace(pth, pth + ".prev")
+        os.replace(p["res"] + ".part", p["res"])
+        if not jpeg_file_ok(p["res"]):
+            failed += 1
+            ctx.failed[tid] = "zapisany plik nie jest poprawnym JPEG"
+            rt.say(f"  [BLAD] {tid}: zapisany plik nie przeszedl kontroli JPEG")
+            continue
+        guard.record(est["usd"])
+        tokens = usage.get("output_tokens") if isinstance(usage, dict) else None
+        meta_ref = [{"id": r, "sha256": s} for r, s in zip(t["refs"], ref_sha)]
+        write_json(p["meta"], {
+            "id": tid, "kind": "obraz", "tool_version": TOOL_VERSION, "model": model, "size": t["size"],
+            "output_format": sd.OUTPUT_FORMAT, "response_format": "b64_json", "watermark": False,
+            "prompt_sha256": hashlib.sha256(t["prompt"].encode("utf-8")).hexdigest(),
+            "prompt_chars": len(t["prompt"]), "reference_ids": t["refs"], "references": meta_ref,
+            "spec_hash": d["hash"], "usage": usage, "usage_output_tokens": tokens,
+            "file": os.path.basename(p["res"]), "bytes": len(raw), "sha256": sha256_file(p["res"]),
+            "estimated_usd_min": est["usd_min"], "estimated_usd_max": est["usd_max"],
+            "actual_usd": None, "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+            "elapsed_s": elapsed, "reason": d["reason"], "created_at": rt.iso()}, rt)
+        ctx.changed.add(tid)
+        done += 1
+        rt.log.write("obraz_gotowe", id=tid, plik=p["res"], bytes=len(raw), output_tokens=tokens,
+                     czas_s=elapsed, koszt_szacowany_usd=est["usd"])
+        rt.say(f"  [OK] {tid} -> {fmt_rel(out_root, p['res'])} ({len(raw)} B"
+               + (f", output_tokens {tokens}" if tokens is not None else "") + ")")
+        if warn_overrun(guard, budget, rt, tid):
+            overrun = True
+            break
+    stale_set = set()
+    grew = True
+    while grew:  # nieaktualne sa tez wnuki: pochodne pochodnych, ktorych nie ma w --only
+        grew = False
+        for t in order:
+            if (t["id"] not in ctx.selected and t["id"] not in stale_set
+                    and any(r in ctx.changed or r in stale_set for r in t["refs"])):
+                stale_set.add(t["id"])
+                grew = True
+    stale = [t["id"] for t in order if t["id"] in stale_set]
+    if stale:
+        rt.say("  [UWAGA] pochodne spoza --only sa teraz NIEAKTUALNE (ich referencja sie zmienila): "
+               + ", ".join(stale) + "; uruchom ponownie bez --only albo z ich id.")
+    rt.log.write("obraz_przebieg_koniec", wygenerowano=done, bledy=failed, pominieto=skipped,
+                 wydano_usd=round(guard.spent, 6))
+    rt.say(f"Razem: wygenerowano {done}, pominieto {skipped}, bledy {failed}; koszt sesji (gorny szacunek) "
+           f"{fmt_usd(guard.spent)} (limit {budget:.4f} USD)")
+    if overrun:
+        return EXIT_BUDGET
+    return EXIT_ERR if failed else EXIT_OK
+
+
+# ---------------------------------------------------------------------------
+# Polecenie: podglad (ffmpeg) - zmniejszone JPEG i plansze zbiorcze do akceptacji
+# ---------------------------------------------------------------------------
+
+PREVIEW_LONG_SIDE = 1280
+SHEET_COLS = 4
+SHEET_CELL_PORTRAIT = (480, 640)
+SHEET_CELL_LANDSCAPE = (640, 360)
+SHEET_BG = "0x202020"
+
+
+def build_preview_command(ffmpeg, src, dst):
+    """Zmniejszenie do dluzszego boku <= 1280 px (bez powiekszania). Czysta funkcja."""
+    vf = (f"scale='min({PREVIEW_LONG_SIDE},iw)':'min({PREVIEW_LONG_SIDE},ih)':"
+          "force_original_aspect_ratio=decrease")
+    return [ffmpeg, "-hide_banner", "-loglevel", "error", "-y", "-pattern_type", "none", "-i", src,
+            "-vf", vf, "-frames:v", "1", "-q:v", "3", "-f", "image2", dst]
+
+
+def build_sheet_command(ffmpeg, files, cell, cols, dst):
+    """Plansza zbiorcza: kafelki (xstack) o stalym rozmiarze komorki, od lewej do prawej i z gory
+    na dol w kolejnosci `files`. Czysta funkcja."""
+    cw, ch = cell
+    n = len(files)
+    cmd = [ffmpeg, "-hide_banner", "-loglevel", "error", "-y"]
+    for f in files:
+        cmd += ["-pattern_type", "none", "-i", f]
+    parts = []
+    for i in range(n):
+        parts.append(f"[{i}:v]scale={cw - 8}:{ch - 8}:force_original_aspect_ratio=decrease,"
+                     f"pad={cw}:{ch}:(ow-iw)/2:(oh-ih)/2:color={SHEET_BG},setsar=1[v{i}]")
+    if n == 1:
+        graph = ";".join(parts).replace("[v0]", "[out]")
+    else:
+        layout = "|".join(f"{(i % cols) * cw}_{(i // cols) * ch}" for i in range(n))
+        graph = ";".join(parts) + ";" + "".join(f"[v{i}]" for i in range(n)) + \
+            f"xstack=inputs={n}:layout={layout}[out]"
+    cmd += ["-filter_complex", graph, "-map", "[out]", "-frames:v", "1", "-q:v", "3", "-f", "image2", dst]
+    return cmd
+
+
+def run_ffmpeg(cmd):
+    try:
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+    except (OSError, subprocess.SubprocessError) as exc:
+        return False, str(exc)
+    if res.returncode != 0:
+        return False, "\n".join(res.stderr.strip().splitlines()[-6:])
+    return True, ""
+
+
+def cmd_podglad(args, rt):
+    tasks = load_image_spec(args.spec)
+    out_root, where, writable = resolve_out_root(args, rt)
+    for t in tasks:
+        t.update(task_paths(out_root, t))
+    selected = parse_id_list(args.only, tasks, "--only") if args.only else {t["id"] for t in tasks}
+    dry = bool(args.dry_run)
+    ffmpeg = shutil.which("ffmpeg")
+    if not dry:
+        if not writable:
+            raise UserError(f"Katalog wynikow {out_root} lezy w repozytorium git ({where}): dozwolony jest "
+                            "jawnie tylko media/referencje albo flaga --allow-repo-out.", EXIT_SAFETY)
+        if not ffmpeg:
+            raise UserError("brak ffmpeg w PATH - polecenie `podglad` korzysta z ffmpeg. Zainstaluj ffmpeg "
+                            "(https://ffmpeg.org/download.html), otworz nowe okno terminala i ponow "
+                            "(RUNBOOK_wlasciciel.md, krok o podgladach). Same obrazy sa w katalogu wynikow "
+                            "i mozna je obejrzec bez podgladu.", EXIT_ERR)
+    groups, used_names = {}, {}
+    for t in tasks:
+        if t["id"] in selected:
+            groups.setdefault(t["group"], []).append(t)
+    rt.say(f"podglad [{'DRY-RUN (nic nie jest zapisywane)' if dry else 'EXECUTE'}]  (operacja lokalna: "
+           "bez sieci i bez kosztu API)")
+    rt.say(f"  specyfikacja: {args.spec}, katalog wynikow: {out_root} [{where}], podglady: {PREVIEW_DIR}/")
+    if ffmpeg is None:
+        rt.say("  [UWAGA] ffmpeg nie jest dostepny w PATH: wykonanie (bez --dry-run) zakonczy sie bledem")
+    if not dry:
+        rt.log = JsonlLog(os.path.join(out_root, "zero_gen.log.jsonl"), rt, "podglad")
+    made = reused = missing = sheets = failed = 0
+    sheet_dir = ensure_inside(out_root, os.path.join(out_root, PREVIEW_DIR, "plansze"), "katalog plansz")
+    for gname, members in groups.items():
+        present, previews = [], []
+        for t in members:
+            if not jpeg_file_ok(t["res"]):
+                missing += 1
+                rt.say(f"  - {t['id']}: brak obrazu (jeszcze nie wygenerowany albo to nie JPEG): pomijam")
+                continue
+            dst = ensure_inside(out_root, os.path.join(out_root, PREVIEW_DIR, *t["parts"]), f"podglad {t['id']}")
+            present.append(t)
+            previews.append(dst)
+            fresh = (os.path.isfile(dst) and os.path.getmtime(dst) >= os.path.getmtime(t["res"])
+                     and not args.force)
+            if fresh:
+                reused += 1
+                continue
+            rt.say(f"  - {t['id']} -> {fmt_rel(out_root, dst)} (dluzszy bok {PREVIEW_LONG_SIDE} px)")
+            if dry:
+                continue
+            inside_out(rt, dst, "podglad")
+            tmp = dst + ".part"
+            inside_out(rt, tmp, "plik czesciowy podgladu")
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            inside_out(rt, tmp, "plik czesciowy podgladu")
+            ok, why = run_ffmpeg(build_preview_command(ffmpeg, t["res"], tmp))
+            if not ok:
+                failed += 1
+                rt.say(f"  [BLAD] {t['id']}: ffmpeg nie utworzyl podgladu: {why}")
+                rt.log.write("podglad_blad", id=t["id"], blad=why)
+                if os.path.exists(tmp):
+                    os.remove(tmp)
+                continue
+            os.replace(tmp, dst)
+            made += 1
+            rt.log.write("podglad_gotowy", id=t["id"], plik=dst)
+        if not present:
+            continue
+        base = _fold_name(gname)
+        name, k = base, 2
+        while name.lower() in used_names and used_names[name.lower()] != gname:
+            name, k = f"{base}_{k}", k + 1
+        used_names[name.lower()] = gname
+        sheet = ensure_inside(out_root, os.path.join(sheet_dir, name + ".jpg"), f"plansza {gname}")
+        listing = ensure_inside(out_root, os.path.join(sheet_dir, name + ".txt"), f"opis planszy {gname}")
+        first = present[0]
+        portrait = True
+        wh = None
+        try:
+            wh = sd.parse_size(first["size"])
+        except ValueError:
+            wh = None
+        if wh:
+            portrait = wh[1] >= wh[0]
+        cell = SHEET_CELL_PORTRAIT if portrait else SHEET_CELL_LANDSCAPE
+        cols = min(SHEET_COLS, len(present))
+        rows = -(-len(present) // cols)
+        rt.say(f"  PLANSZA {gname}: {len(present)} kafelkow ({cols}x{rows}) -> {fmt_rel(out_root, sheet)}")
+        if dry:
+            continue
+        text = "\n".join(f"{i + 1:>3}. rzad {i // cols + 1}, kolumna {i % cols + 1}: {t['id']}"
+                         for i, t in enumerate(present)) + "\n"
+        tmp = sheet + ".part"
+        for pth in (sheet, listing, tmp):
+            inside_out(rt, pth, "plansza")
+        os.makedirs(sheet_dir, exist_ok=True)
+        inside_out(rt, tmp, "plansza")
+        ok, why = run_ffmpeg(build_sheet_command(ffmpeg, [t["res"] for t in present], cell, cols, tmp))
+        if not ok:
+            failed += 1
+            rt.say(f"  [BLAD] plansza {gname}: ffmpeg: {why}")
+            rt.log.write("plansza_blad", grupa=gname, blad=why)
+            if os.path.exists(tmp):
+                os.remove(tmp)
+            continue
+        os.replace(tmp, sheet)
+        with open(listing, "w", encoding="utf-8") as fh:
+            fh.write(f"Plansza: {gname}\nKolejnosc kafelkow (od lewej do prawej, z gory na dol):\n" + text)
+        sheets += 1
+        rt.log.write("plansza_gotowa", grupa=gname, plik=sheet, kafelkow=len(present))
+    rt.say(f"Razem: nowe podglady {made}, aktualne {reused}, plansze {sheets}, brak obrazu {missing}, bledy {failed}")
+    if dry:
+        rt.say("DRY-RUN: nic nie zapisano. Uruchom bez --dry-run, aby utworzyc podglady i plansze.")
+    return EXIT_ERR if failed else EXIT_OK
+
+
+# ---------------------------------------------------------------------------
 # CLI
 # ---------------------------------------------------------------------------
 
@@ -1470,6 +2272,48 @@ def build_parser():
     s.add_argument("--poll-interval", dest="poll_interval", type=float, help="odstep odpytywania, s")
     s.add_argument("--timeout", type=float, help="maks. czas oczekiwania na zadanie, s")
     s.set_defaults(func=cmd_klip)
+
+    s = sub.add_parser("obraz", help="Seedream 5.5: obrazy referencyjne z listy zadan (graf reference_ids)",
+                       description="Generuje obrazy z listy zadan JSON (R01 postacie, R02 miejsca) w "
+                                   "kolejnosci grafu referencji. Domyslnie DRY-RUN (bez sieci i zapisu); "
+                                   "realny przebieg: --execute --budget-usd N.")
+    s.add_argument("--spec", required=True, help="lista zadan JSON (id, prompt_en, size, reference_ids, out_path)")
+    s.add_argument("--out-root", dest="out_root",
+                   help="katalog wynikow (domyslnie <repo>/media/referencje); out_path ze specyfikacji "
+                        "ladzi wzgledem niego (przedrostek media/referencje/ jest zdejmowany)")
+    s.add_argument("--only", action="append", help="tylko te id (powtarzalne lub po przecinku)")
+    s.add_argument("--limit", type=int, metavar="N", help="wygeneruj najwyzej N obrazow w tym przebiegu")
+    s.add_argument("--model", help="identyfikator modelu (domyslnie z konfiguracji: seedream_model)")
+    s.add_argument("--config", help="plik konfiguracji JSON (albo $ZERO_GEN_CONFIG)")
+    s.add_argument("--execute", action="store_true",
+                   help="wykonaj naprawde (domyslnie DRY-RUN: bez sieci i bez zapisu)")
+    s.add_argument("--budget-usd", dest="budget_usd", metavar="N",
+                   help="limit kosztu w USD (wymagany z --execute)")
+    s.add_argument("--force", action="store_true", help="generuj ponownie mimo tego samego hasha (kopia .prev)")
+    s.add_argument("--all", action="store_true", help="(bez efektu: bez --only generowane sa wszystkie zadania)")
+    s.add_argument("--allow-repo-out", dest="allow_repo_out", action="store_true",
+                   help="zezwol na --out-root w repozytorium git poza jawnie dozwolonym media/referencje")
+    s.add_argument("--odblokuj", action="append",
+                   help="id zadan z polem blokada, ktore swiadomie generujesz (powtarzalne lub po przecinku)")
+    s.add_argument("--bez-opcjonalnych", dest="bez_opcjonalnych", action="store_true",
+                   help="pomin zadania z opcjonalne=true (i ich pochodne)")
+    s.add_argument("--czesciowo", action="store_true",
+                   help="zamiast odmowy z gory (szacunek > limit) generuj kolejne zadania az do wyczerpania limitu")
+    s.set_defaults(func=cmd_obraz)
+
+    s = sub.add_parser("podglad", help="ffmpeg: zmniejszone JPEG (1280 px) i plansze zbiorcze obrazow",
+                       description="Z gotowych obrazow tworzy podglady (dluzszy bok 1280 px) w podglad/ oraz "
+                                   "jedna plansze zbiorcza na osobe/miejsce w podglad/plansze/. Lokalnie, bez "
+                                   "sieci i kosztu.")
+    s.add_argument("--spec", required=True, help="ta sama lista zadan JSON co dla `obraz`")
+    s.add_argument("--out-root", dest="out_root", help="katalog z obrazami (domyslnie <repo>/media/referencje)")
+    s.add_argument("--only", action="append", help="tylko te id (powtarzalne lub po przecinku)")
+    s.add_argument("--dry-run", dest="dry_run", action="store_true", help="tylko pokaz plan, nic nie zapisuj")
+    s.add_argument("--execute", action="store_true", help="(bez efektu: podglad dziala lokalnie od razu)")
+    s.add_argument("--force", action="store_true", help="utworz podglady ponownie mimo aktualnych")
+    s.add_argument("--allow-repo-out", dest="allow_repo_out", action="store_true",
+                   help="zezwol na --out-root w repozytorium git poza jawnie dozwolonym media/referencje")
+    s.set_defaults(func=cmd_podglad)
 
     for name, fn, helptxt in (("status", cmd_status, "stan zadania Seedance"),
                               ("pobierz", cmd_pobierz, "pobierz wynik zakonczonego zadania (24 h)"),

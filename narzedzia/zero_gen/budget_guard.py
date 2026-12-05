@@ -14,6 +14,14 @@ Zrodla cen i parametrow (odczyt 2026-12-05, tylko dokumentacja dostawcow):
        https://elevenlabs.io/pricing/api
        To ceny katalogowe API; plany abonamentowe odliczaja kredyty wg wlasnego
        przelicznika (nie jest to tu modelowane).
+  [P4] BytePlus ModelArk, sekcja "Image generation models" (ZERO-INTEG-002, odczyt 2026-12-05):
+       https://docs.byteplus.com/en/docs/modelark/model-pricing
+       Potwierdzony jest TYLKO wzor rozliczenia: koszt zadania = suma (kazdy obraz wejsciowy x
+       cena obrazu wejsciowego) + suma (kazdy obraz wyjsciowy x cena obrazu wyjsciowego we
+       wlasciwym progu), a obrazy niewygenerowane (np. odrzucone przez moderacje) nie sa
+       rozliczane. Ceny jednostkowe NIE zostaly odczytane z dokumentacji (tabela cen nie
+       jest dostepna w tekscie strony): stale ponizej to zalozenie z ECHO-075 pkt 5
+       (zrodla zewnetrzne), NIEPOTWIERDZONE.
 Wszystko, czego nie ma w tych zrodlach, jest oznaczone confirmed=False
 (NIEPOTWIERDZONE) i liczone zachowawczo (w gore).
 """
@@ -93,6 +101,17 @@ ELEVEN_TTS_PRICE_PER_1K = {
 }
 ELEVEN_FALLBACK_PRICE_PER_1K = 0.08  # najwyzsza znana stawka - dla modeli spoza tabeli
 
+# --- Seedream (obrazy): ZALOZENIE z ECHO-075 pkt 5, NIEPOTWIERDZONE [P4] ----
+# Konfigurowalne: price_override.seedream = {"usd_per_output_image_min": ...,
+# "usd_per_output_image_max": ..., "usd_per_input_image": ...}.
+SEEDREAM_PRICE_URL = "https://docs.byteplus.com/en/docs/modelark/model-pricing"
+SEEDREAM_USD_PER_OUTPUT_MIN = 0.02    # NIEPOTWIERDZONE
+SEEDREAM_USD_PER_OUTPUT_MAX = 0.035   # NIEPOTWIERDZONE (limit budzetu liczy wartosc GORNA)
+SEEDREAM_USD_PER_INPUT = 0.008        # NIEPOTWIERDZONE
+SEEDREAM_PRICE_NOTE = ("ceny obrazow NIEPOTWIERDZONE (zalozenie ECHO-075: 0,02-0,035 USD za obraz "
+                       "wyjsciowy + 0,008 USD za obraz wejsciowy; zrodla zewnetrzne); limit "
+                       "--budget-usd liczy wartosc gorna")
+
 # Maks. liczba znakow na zadanie. Dla eleven_v4 dokumentacja jest sprzeczna:
 # strona modeli 100 000, FAQ cennika 10 000. Przyjeto nizsza (bezpieczna) wartosc.
 ELEVEN_CHAR_LIMITS = {
@@ -102,6 +121,34 @@ ELEVEN_CHAR_LIMITS = {
     "eleven_flash_v2_5": 40000,
     "eleven_flash_v2": 30000,
 }
+
+
+def estimate_seedream(n_inputs: int, overrides: dict | None = None) -> dict:
+    """Szacunek kosztu jednego obrazu Seedream: 1 obraz wyjsciowy + n_inputs obrazow wejsciowych.
+
+    Zwraca dict: usd (wartosc GORNA, uzywana przez limit), usd_min, usd_max, confirmed (zawsze
+    False: ceny jednostkowe sa NIEPOTWIERDZONE [P4]), notes[]. Nie laczy sie z siecia."""
+    overrides = overrides or {}
+    notes = [SEEDREAM_PRICE_NOTE]
+
+    def _num(key, default):
+        v = overrides.get(key)
+        if v is None:
+            return default
+        if isinstance(v, bool) or not isinstance(v, (int, float)) or not math.isfinite(v) or v < 0:
+            raise ValueError(f"price_override.seedream.{key} musi byc liczba >= 0")
+        notes.append(f"{key} z konfiguracji (price_override), NIEPOTWIERDZONE")
+        return float(v)
+
+    out_min = _num("usd_per_output_image_min", SEEDREAM_USD_PER_OUTPUT_MIN)
+    out_max = _num("usd_per_output_image_max", SEEDREAM_USD_PER_OUTPUT_MAX)
+    per_in = _num("usd_per_input_image", SEEDREAM_USD_PER_INPUT)
+    if out_max < out_min:
+        out_min = out_max
+    usd_min = out_min + n_inputs * per_in
+    usd_max = out_max + n_inputs * per_in
+    return {"usd": round(usd_max, 6), "usd_min": round(usd_min, 6), "usd_max": round(usd_max, 6),
+            "inputs": n_inputs, "confirmed": False, "notes": notes}
 
 
 class BudgetExceeded(Exception):

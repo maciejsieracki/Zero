@@ -7,6 +7,9 @@ specyfikacji z kroku 6 zapisujesz dokladnie tak, jak podano (bez nawiasow ostryc
 kluczy do czatu, do plikow w repozytorium ani do maila.** Jak przekazac klucze bezpiecznie:
 krok 9.
 
+Obrazy referencyjne postaci i miejsc (polecenia `obraz` i `podglad`, Seedream 5.5): **Czesc II** na koncu
+tego pliku (kroki 12 do 16).
+
 Stan na 2026-12-05. Nazwy przyciskow w konsolach BytePlus i ElevenLabs moga sie zmienic;
 tam, gdzie nie udalo sie ich potwierdzic w dokumentacji, jest adnotacja NIEPOTWIERDZONE.
 Narzedzie nie zostalo jeszcze uruchomione na prawdziwych kontach: ten runbook prowadzi do
@@ -312,3 +315,253 @@ test omija temat (kadr bez ludzi); skrypt nie wykrywa twarzy samodzielnie.
 
 Po tescie odeslij: wynik `meta.json` obu plikow (bez kluczy, plik ich nie zawiera) oraz
 odpowiedz A, B lub C na pytanie ABC z poczatku.
+
+## Czesc II. Obrazy referencyjne postaci i miejsc (polecenia `obraz` i `podglad`, ZERO-INTEG-002)
+
+Ta czesc dotyczy innego zadania niz kroki 1 do 11: generowania **obrazow referencyjnych**
+(postacie z listy R01, miejsca z listy R02) w modelu **Seedream 5.5** (BytePlus ModelArk,
+identyfikator `dola-seedream-5-5-261028`). Kroki 1 do 3 (konto BytePlus, klucz API) i krok 5
+(Python) sa wspolne; **Seedance ani ElevenLabs nie sa tu potrzebne**, a aktywacja Seedance 2.5
+(prog 30 USD z kroku 2) nie dotyczy obrazow. Czy model Seedream 5.5 trzeba osobno aktywowac w
+konsoli, mowi komunikat `ModelNotOpen` (patrz tabela ponizej); sposob aktywacji jest
+**NIEPOTWIERDZONY** w tym runbooku: wejdz w konsoli ModelArk na strone **Model activation** i
+poszukaj modelu o tej nazwie.
+
+**Uczciwa informacja o stanie rzeczy:** polecenia `obraz` i `podglad` byly sprawdzone wylacznie na
+lokalnym serwerze udajacym API. Zadne prawdziwe wywolanie nie zostalo wykonane. Pierwsze
+prawdziwe wywolanie wykonasz Ty, dlatego zaczynamy od probki 2 obrazow za kilka centow.
+
+### Ile to kosztuje (szacunek, ceny NIEPOTWIERDZONE)
+
+Cena za jeden obraz Seedream 5.5 **nie zostala potwierdzona** w dokumentacji (podany jest tylko
+wzor rozliczenia). Skrypt liczy zalozenie z decyzji ECHO-075: 0,02 do 0,035 USD za obraz
+wyjsciowy plus 0,008 USD za kazdy obraz wejsciowy (referencje). Limit kosztu jest sprawdzany
+wzgledem wartosci **gornej**. Szacunki skryptu z 2026-12-05:
+
+| Lista zadan | Liczba zadan | Szacunek |
+|---|---|---|
+| R01 (postacie) | 124, z czego 4 zablokowane (Q-10) i pomijane: 120 | ok. 3,18 do 4,98 USD |
+| R02 (miejsca) | 62 | ok. 1,64 do 2,57 USD |
+
+Propozycja limitu calej serii: **15 USD** (to tylko propozycja, decyzja nalezy do Ciebie; limit
+jest sufitem, a nie przewidywanym kosztem). Rzeczywisty koszt sprawdz w konsoli BytePlus po
+probce i **popraw ceny**, jesli sie roznia (patrz "Poprawa cen" nizej).
+
+### Krok 12. Przygotowanie (jednorazowo)
+
+1. Masz juz konto i klucz BytePlus (kroki 1 i 3) oraz Pythona (krok 5). Nie masz? Wroc do tych
+   krokow.
+2. Wejdz w terminalu do **korzenia repozytorium Zero** (folder, w ktorym widzisz `narzedzia`,
+   `docs` i `media`).
+3. Ustaw klucz BytePlus **tylko w tym oknie terminala** (nie zapisuj go w pliku ani w czacie).
+   Wartosc wpisz zamiast `<TWOJ_KLUCZ_BYTEPLUS>`, bez nawiasow ostrych.
+
+   **Windows PowerShell:**
+
+   ```
+   $env:ARK_API_KEY = "<TWOJ_KLUCZ_BYTEPLUS>"
+   ```
+
+   **macOS / Linux:**
+
+   ```
+   export ARK_API_KEY='<TWOJ_KLUCZ_BYTEPLUS>'
+   ```
+
+4. Sprawdz, czy Python dziala: `python --version` (Windows) lub `python3 --version`
+   (macOS i Linux). Dalej zamiast `python` pisz `python3`, jesli tak jest u Ciebie.
+
+### Krok 13. Probe na sucho (zero kosztu, bez internetu)
+
+To polecenie **niczego nie wysyla i niczego nie zapisuje**; nie potrzebuje nawet klucza. Pokazuje,
+ile zadan jest na liscie, w jakiej kolejnosci beda wykonane, ile obrazow wejsciowych ma kazde i
+ile to bedzie kosztowac.
+
+**Windows PowerShell:**
+
+```
+python narzedzia\zero_gen\zero_gen.py obraz --spec docs\produkcja\referencje\R02_miejsca_E01_sc1-10_anime_spec.json
+```
+
+**macOS / Linux:**
+
+```
+python3 narzedzia/zero_gen/zero_gen.py obraz --spec docs/produkcja/referencje/R02_miejsca_E01_sc1-10_anime_spec.json
+```
+
+Oczekiwany wynik: napis `DRY-RUN`, lista zadan w kolejnosci wykonania (**obraz glowny miejsca
+lub postaci jest zawsze przed obrazami pochodnymi**, ktore dostaja go jako obraz wejsciowy),
+rozmiary, liczba obrazow wejsciowych, status (do wygenerowania lub pominiete) i szacowany koszt
+(zakres od-do). To samo zrob z listami R01: zamien nazwe pliku na
+`R01_postacie_E01_anime_spec.json`. Jesli widzisz komunikat zaczynajacy sie od `odmowa` albo
+`BLAD`, nic sie nie stalo; skopiuj wydruk (nie zawiera kluczy) i odeslij.
+
+### Krok 14. Probka: 2 obrazy za kilka centow
+
+Najpierw tylko **dwa pierwsze zadania** z limitem **1 USD** (sufit, nie koszt: realnie najwyzej ok.
+0,08 USD wg zalozenia). Dwa pierwsze zadania to obraz glowny i jeden obraz pochodny,
+wiec sprawdzisz od razu, czy przekazywanie obrazu wejsciowego dziala.
+
+**Windows PowerShell:**
+
+```
+python narzedzia\zero_gen\zero_gen.py obraz --spec docs\produkcja\referencje\R02_miejsca_E01_sc1-10_anime_spec.json --limit 2 --execute --budget-usd 1
+```
+
+**macOS / Linux:**
+
+```
+python3 narzedzia/zero_gen/zero_gen.py obraz --spec docs/produkcja/referencje/R02_miejsca_E01_sc1-10_anime_spec.json --limit 2 --execute --budget-usd 1
+```
+
+Oba warunki (`--execute` i `--budget-usd`) sa obowiazkowe razem; bez jednego skrypt odmawia
+**zanim cokolwiek wysle**. Oczekiwany wynik: dwie linie `[OK] <id> -> <sciezka>` i na koncu
+podsumowanie z kosztem. Obrazy laduja w `media\referencje\...` (patrz "Gdzie sa obrazy").
+**Otworz oba pliki i obejrzyj je.** Potem otworz konsole BytePlus i porownaj rzeczywisty
+koszt z szacunkiem skryptu. Jesli ceny sa inne, popraw je (nizej) **przed** uruchomieniem serii.
+
+Powtorzenie tego samego polecenia **nie kosztuje drugi raz**: gotowe obrazy sa pomijane
+(`POMINIETO`), bo skrypt zapisuje obok kazdego obrazu plik `.meta.json` z odciskiem zadania.
+
+### Krok 15. Cala seria
+
+Gdy probka Ci odpowiada: uruchom reszte listy z limitem calej serii (tu propozycja 15 USD;
+Ty decydujesz o kwocie). Gotowe obrazy z kroku 14 zostana pominiete.
+
+**Windows PowerShell:**
+
+```
+python narzedzia\zero_gen\zero_gen.py obraz --spec docs\produkcja\referencje\R02_miejsca_E01_sc1-10_anime_spec.json --execute --budget-usd 15
+python narzedzia\zero_gen\zero_gen.py obraz --spec docs\produkcja\referencje\R01_postacie_E01_anime_spec.json --execute --budget-usd 15
+```
+
+**macOS / Linux:**
+
+```
+python3 narzedzia/zero_gen/zero_gen.py obraz --spec docs/produkcja/referencje/R02_miejsca_E01_sc1-10_anime_spec.json --execute --budget-usd 15
+python3 narzedzia/zero_gen/zero_gen.py obraz --spec docs/produkcja/referencje/R01_postacie_E01_anime_spec.json --execute --budget-usd 15
+```
+
+Co warto wiedziec:
+
+* Limit dotyczy **jednego uruchomienia** polecenia. Dwa polecenia powyzej to dwa osobne limity
+  (lacznie do 30 USD); jesli chcesz miec jeden sufit, uzyj mniejszej kwoty przy kazdym.
+* Jesli szacunek jest wyzszy niz limit, skrypt **nic nie wysyla** i konczy sie kodem 3. Mozesz
+  zwiekszyc limit albo dodac `--czesciowo` (wtedy generuje kolejne zadania az do wyczerpania
+  limitu, a reszte dokonczysz kolejnym uruchomieniem).
+* Przerwanie (Ctrl+C) niczego nie psuje: ponowne uruchomienie tego samego polecenia dokonczy
+  tylko brakujace obrazy.
+* Chcesz tylko wybrane obrazy: `--only ID1,ID2` (obraz referencyjny spoza listy musi juz istniec).
+* Przy liscie R01 przeczytaj dodatkowo "Zadania zablokowane (Q-10)" nizej.
+
+### Krok 16. Podglady i plansze do akceptacji (`podglad`, lokalnie, bez kosztu)
+
+Obrazy z generatora sa duze. Polecenie `podglad` robi z nich zmniejszone JPEG (dluzszy bok do
+1280 px, bez powiekszania) i **po jednej planszy zbiorczej na kazda osobe i kazde miejsce**
+(wszystkie obrazy jednej osoby lub miejsca w jednym pliku), zebys mogl obejrzec komplet naraz.
+Wymaga programu **ffmpeg**; nie laczy sie z internetem i nic nie kosztuje.
+
+**Instalacja ffmpeg (jednorazowo).** Sprawdz, czy masz: `ffmpeg -version`. Jesli komenda nie
+istnieje, pobierz program ze strony https://ffmpeg.org/download.html i postepuj wg instrukcji
+dla swojego systemu albo uzyj menedzera pakietow systemu (konkretne polecenie instalacji
+zalezy od systemu i jest **NIEPOTWIERDZONE** w tym runbooku). Na Windows po rozpakowaniu
+trzeba dodac folder z `ffmpeg.exe` do zmiennej PATH; zamknij i otworz PowerShell ponownie.
+Bez ffmpeg skrypt wypisze komunikat i niczego nie utworzy.
+
+**Windows PowerShell:**
+
+```
+python narzedzia\zero_gen\zero_gen.py podglad --spec docs\produkcja\referencje\R02_miejsca_E01_sc1-10_anime_spec.json
+```
+
+**macOS / Linux:**
+
+```
+python3 narzedzia/zero_gen/zero_gen.py podglad --spec docs/produkcja/referencje/R02_miejsca_E01_sc1-10_anime_spec.json
+```
+
+Powtorz z `R01_postacie_E01_anime_spec.json`. Dodaj `--dry-run`, jesli chcesz zobaczyc sam plan.
+
+Wyniki: zmniejszone obrazy w `media\referencje\podglad\...`, plansze w
+`media\referencje\podglad\plansze\<nazwa osoby lub miejsca>.jpg`. Obok kazdej planszy lezy
+plik `.txt` z kolejnoscia kafelkow (od lewej do prawej, z gory na dol), zebys wiedzial, ktory
+kafelek to ktory obraz. Otworz plansze zwyklym podgladem obrazow i zaakceptuj lub zglos uwagi.
+
+### Gdzie sa obrazy i slady
+
+| Co | Gdzie (wzgledem korzenia repozytorium) |
+|---|---|
+| Obrazy (wynik) | `media/referencje/<podkatalog z listy zadan>/<id>.jpg` |
+| Opis kazdego obrazu (model, rozmiar, zuzycie, odcisk zadania, czas) | obok obrazu: `<id>.meta.json` |
+| Zmniejszone podglady | `media/referencje/podglad/...` |
+| Plansze zbiorcze | `media/referencje/podglad/plansze/<osoba lub miejsce>.jpg` i `.txt` |
+| Dziennik (czas, polecenie, parametry bez kluczy) | `media/referencje/zero_gen.log.jsonl` |
+| Poprzednia wersja po `--force` | `<id>.jpg.prev` i `<id>.meta.json.prev` |
+
+Domyslny folder `media/referencje` w repozytorium jest dozwolony **tylko dla polecenia
+`obraz`**: obrazy referencyjne sa wynikiem, ktory akceptujesz i ktory ma trafic do repozytorium.
+Pozostale polecenia (klipy, glos) odrzucaja katalog w repozytorium, bo wideo i audio sa duze.
+Jesli chcesz inny folder, podaj `--out-root <FOLDER>`; folder w repozytorium inny niz
+`media/referencje` wymaga dodatkowo `--allow-repo-out`. **Skrypt niczego nie dodaje do
+repozytorium** (zadnego `git add` ani `commit`); ewentualne zatwierdzenie plikow to osobna
+decyzja.
+
+### Co jesli obraz Ci sie nie podoba albo zmieniasz opis
+
+* **Chcesz wygenerowac jeden obraz ponownie** (kosztuje): `--only <id> --force`. Poprzedni plik
+  zostaje jako `.prev`. Obrazy pochodne tego obrazu zostana wtedy **wygenerowane od nowa** przy
+  kolejnym uruchomieniu bez `--only` (dostaja nowy obraz wejsciowy), co tez kosztuje; dry-run
+  pokaze to przed wydaniem pieniedzy.
+* **Podmieniasz obraz recznie** (np. wlasny, zaakceptowany plik pod ta sama nazwa): pochodne
+  uznaja go za zmiane obrazu wejsciowego i tez zostana wygenerowane od nowa. Jesli tego nie
+  chcesz, nie uruchamiaj `obraz` bez `--only`.
+* **Zmieniasz tekst opisu (prompt) w pliku JSON**: odcisk zadania sie zmienia, wiec to zadanie
+  (i jego pochodne) powstanie od nowa. Zmiana niczego innego nie jest zauwazana.
+* **Plik obrazu istnieje, ale nie powstal w tym narzedziu** (brak `.meta.json`, np. Twoje
+  wczesniejsze probki): skrypt go **nie nadpisze** i ostrzeze. Nadpisanie to swiadome `--force`.
+
+### Zadania zablokowane (Q-10)
+
+Lista R01 ma **4 zadania z polem `blokada` (Q-10)**. Skrypt **domyslnie ich nie generuje** (ani
+ich pochodnych) i pokazuje je w dry-runie. To pytanie produkcyjne jest otwarte i **wymaga Twojej
+decyzji** (przed jej podjeciem nie generuj tych obrazow). Jesli zdecydujesz sie je wygenerowac,
+podaj ich id swiadomie: `--odblokuj ID1,ID2`. Zadania oznaczone w liscie jako opcjonalne mozesz
+pominac przez `--bez-opcjonalnych` (razem z ich pochodnymi).
+
+### Poprawa cen po probce
+
+Jesli rzeczywista cena obrazu z konsoli BytePlus rozni sie od zalozenia, **nie zmieniaj kodu**:
+utworz plik konfiguracji JSON poza repozytorium, np. `C:\zero_test\konfiguracja.json` (macOS i
+Linux: `~/zero_test/konfiguracja.json`):
+
+```json
+{"price_override": {"seedream": {"usd_per_output_image_max": 0.05, "usd_per_input_image": 0.01}}}
+```
+
+(wartosci tu to tylko przyklad ksztaltu, wpisz swoje) i dodaj do polecenia `obraz` opcje
+`--config <sciezka_do_tego_pliku>`. Plik nie moze zawierac kluczy.
+
+### Stare probki sa naprawde plikami PNG
+
+Wczesniejsze probki w `media/test_styl_anime/` maja rozszerzenie `.jpg`, ale w srodku sa to
+pliki **PNG**: Seedream 5.5 domyslnie zwraca PNG, jesli nie poprosi sie o inny format (zrodlo:
+https://docs.byteplus.com/en/docs/modelark/image-generation-api, odczyt 2026-12-05). Nowe
+polecenie `obraz` prosi o JPEG i **odrzuca** odpowiedz, ktora JPEG nie jest, wiec obrazy z
+`media/referencje` maja zgodny format. Skrypt nie zmienia starych probek. Jesli program do obrazow
+ostrzega o niezgodnym rozszerzeniu starej probki, to nie blad skryptu, tylko ta rozbieznosc.
+
+### Gdy cos pojdzie nie tak (obrazy)
+
+| Objaw | Co zrobic |
+|---|---|
+| `odmowa: ... --budget-usd` (kod 2) | Dodaj `--budget-usd N` razem z `--execute`. |
+| Brak klucza `ARK_API_KEY` (kod 2) | Ustaw zmienna z kroku 12 w TYM samym oknie terminala (nie dotyczy dry-runu). |
+| `przekracza limit` (kod 3), nic nie wyslano | Szacunek jest wyzszy niz limit: zwieksz limit swiadomie albo dodaj `--czesciowo`, albo zmniejsz liczbe zadan (`--only`, `--limit`). |
+| HTTP 401, `AuthenticationError` | Klucz jest zly, wygasl lub nie zostal ustawiony. Utworz nowy w konsoli (krok 3), ustaw ponownie. Klucz nie jest wypisywany. Przebieg zatrzymuje sie na pierwszym takim bledzie. |
+| HTTP 404, `ModelNotOpen` | Model Seedream 5.5 nie jest aktywowany na Twoim koncie albo identyfikator jest inny. Aktywuj go w konsoli ModelArk (**Model activation**; dokladne nazwy przyciskow NIEPOTWIERDZONE) i sprawdz identyfikator; jesli jest inny, podaj go przez `--model <ID>` albo zmienna `ZERO_GEN_SEEDREAM_MODEL`. |
+| HTTP 429 | Zbyt wiele zapytan lub limit konta. Skrypt sam ponawia do 4 razy z przerwami. Jesli to nie pomaga: odczekaj kilka minut i uruchom to samo polecenie; gotowe obrazy sa pomijane. |
+| Odmowa tresci (`SensitiveContentDetected`) | Filtr BytePlus odrzucil jeden prompt lub obraz wejsciowy. Skrypt pomija to zadanie i jego pochodne i **idzie dalej**. Zmien opis w liscie zadan (to Twoja decyzja produkcyjna) i uruchom ponownie. Czy odrzucone zadanie jest rozliczane, jest NIEPOTWIERDZONE (dokumentacja mowi, ze obrazy niewygenerowane nie sa rozliczane). |
+| Trzy bledy zadan z rzedu | Skrypt przerywa przebieg, zeby nie palic limitu. Przeczytaj komunikat bledu, napraw przyczyne i uruchom ponownie. |
+| `ffmpeg` nie znaleziony (podglad) | Zainstaluj ffmpeg (krok 16). Obrazy sa nietkniete. |
+| Komunikat o sciezce lub dowiazaniu (kod 2) | Skrypt odrzucil niebezpieczna sciezke (np. `..`, sciezka bezwzgledna w liscie zadan, katalog poza dozwolonym). Nic nie zapisal. Popraw `out_path` lub `--out-root`. |
+| Plik wyniku bez `.meta.json` | Skrypt nie nadpisuje obcych plikow. Przenies go albo uzyj `--force`. |
