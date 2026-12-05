@@ -32,9 +32,13 @@ S = [
  ('S2-A', '0-10.0', 0, 10, [M, T, L('glowny')], [],
   MT + 'is Image 1, ' + TM + 'is Image 2. Opening WIDE shot: the camera starts high above the desks and slowly descends '
   'and pushes in toward the room during the whole clip, the green map of Poland on the wall screen clearly visible. '
-  'Tomek stands at the left among the desks holding a few printed pages. At about 7.5 seconds Marta enters through the '
-  'glass door on the RIGHT side carrying a takeaway coffee cup and a tablet, a small backpack on one shoulder, already '
-  'reading the tablet; at about 9 seconds Tomek turns his head toward her. ' + SIL),
+  'Tomek stands at the left among the desks holding a few printed pages. The glass door on the RIGHT side of the room is '
+  'CLOSED at the start. DOOR ACTION (must be clearly visible): at about 5.5 s Marta appears behind the closed glass door, '
+  'carrying a takeaway coffee cup in her right hand and a tablet in her left hand, a small backpack on one shoulder; at '
+  'about 6.0 s she pushes the door handle with her left elbow and OPENS the glass door; she walks in SLOWLY, calmly, '
+  'already glancing at the tablet; at about 7.5 s she turns and CLOSES the glass door behind her with her elbow, the door '
+  'is fully shut again by 8.0 s; then she walks slowly into the room. At about 9 s Tomek turns his head toward her. '
+  'She never runs. ' + SIL),
  ('S2-B', '10.0-14.17', 0, 5, [T, TR, L('widok_W')], [AT],
   TM + 'is Image 1 and Image 2. MEDIUM CLOSE-UP of Tomek standing by the desks on the LEFT third of the frame, camera '
   'slightly below his eye level, slow gentle push-in during the whole clip, the green wall screen out of focus behind '
