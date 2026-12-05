@@ -1,0 +1,476 @@
+# E01 — Blok P2 (Warszawa, ok. 11 lat po przyjeździe): karty ujęć z rozpisaniem sekunda po sekundzie
+
+Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
+sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
+
+Podstawa: plan `docs/produkcja/ujecia/UJ08_blok_p2.md` (sek. 2, 3A–3C, 3E, 3.4, 5, 6; kwestie, kolejność, źródła), okna ust z
+realnego audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md` (sekcja `## UJ08_blok_p2`), mowa netto
+`docs/produkcja/audio/E01_czasy_realne.json` (E01-P2-001…018), rejestr błędów `INSTRUKCJA_unikanie_bledow_generowania_wideo.md`
+(§0, §3, §9, §11, §12, §14 i dodatki po scenie 02), wzór `KARTY_UJEC_P1.md`. Obrazy referencyjne obejrzane na planszach
+`/tmp/claude-0/plansze/UJ08_blok_p2_*.jpg` (M09, M10, M10 w lustrze, VERA_P2_35, DABROWSKI_P2_41, kierunki 3/4, AGA starsze).
+Ten plik niczego nie generuje i nic nie kosztuje.
+
+## 0. Co zmieniam względem planu UJ08 (i dlaczego — z rejestru błędów)
+
+| Plan UJ08 | Zmiana | Błąd z rejestru, który to wymusza |
+|---|---|---|
+| UJ8-04, -08, -10, -12: „Vera L-kadru, nieostro” / „Dąbrowski P-kadru, nieostro”; UJ8-23 „przez ramię” | w zbliżeniach mówiący SAM w kadrze, partner poza kadrem (kierunek spojrzenia); w planach średnich partner najwyżej DALEJ od kamery niż mówiący, nigdy na pierwszym planie; UJ8-23 bez ramienia | S2-I: ramię/głowa na pierwszym planie = druga, zdublowana postać |
+| UJ8-05 i UJ8-06: ta sama zbliżona dwójka po cięciu, kwestia K04 „ciąg dalej” | jeden klip „UJ8-05/06” (7 s): Vera urywa, Marek kończy zdanie w tym samym ujęciu | rejestr scen 0–1: ten sam punkt widzenia po cięciu = urwana klatka; dwa klipy → jedno ujęcie |
+| Pozycje L/P „PROPOZYCJA” (sek. 1.2 planu): Vera z lewej strony tablicy, kamera dowolna | Vera stoi/siedzi po WSCHODNIEJ stronie (przy oknach), Marek po ZACHODNIEJ (przy blatach); wszystkie ujęcia z postaciami kręcone od strony tablicy (stanowiska K1, K2, K4) — wtedy Vera zawsze po LEWEJ, Marek po PRAWEJ i widać ich twarze także na siedząco (szczegóły sek. 1) | „Strony bohaterów zmieniają się między ujęciami” (dodatki sc. 02): oś akcji jedna dla całej sceny |
+| UJ8-07 „Vera siada. Marek siada obok”, miejsca do siedzenia BRAK DANYCH (LK-02); na referencji krzesła stoją pod tablicą tyłem do niej | dwa krzesła ustawione ok. 1,5 m przed tablicą, siedziskami DO tablicy (poprawa referencji, sek. 5); siadanie: odkładają kredę, krok w tył, siadają; kamera statyczna, TRYB KLATEK; 5 s zamiast 3 | S2-L: siadanie/ruch przy meblach bez wyznaczonej drogi; S2-C: dużo akcji w krótkim klipie |
+| UJ8-15/16 „zbiera papiery” (gdzie — BRAK DANYCH) | papiery leżą na blacie przy zachodniej ścianie (tak jest na referencji `glowny`); Marek wstaje, dwa kroki w prawo kadru po wolnej podłodze do blatu; TRYB KLATEK w UJ8-15 | S2-L v2: droga skąd–dokąd po wolnej podłodze |
+| UJ8-17 „zbliżenie Very, wstaje i wychodzi z kadru” | plan średni (nie zbliżenie), Vera mówi, wstaje i odchodzi w głąb ku drzwiom; drzwi w tle ZAMKNIĘTE, w tym klipie do nich nie dochodzi; 7 s; TRYB KLATEK | S2-H: zmiana planu w jednym klipie; S2-A: drzwi bez jawnego stanu |
+| UJ8-18 „Vera poza kadrem”, dźwięk drzwi „ZAŁOŻENIE” | Marek po prawej przy blacie, w głębi kadru Vera otwiera drzwi, wychodzi i zamyka je za sobą — z ręką i sekundą; 5 s (2 s ciszy po zamknięciu, ROZP L536) | S2-A: drzwi zawsze z jawnym otwarciem/zamknięciem; dźwięk na zmierzone klatki |
+| UJ8-24 „kamera podążająca za dzieckiem” | kamera STATYCZNA, droga Agi po wolnej podłodze (dywanik na środku) opisana; TRYB KLATEK | S2-L v2: ruch postaci między meblami + ruchoma kamera = przechodzenie przez meble |
+| UJ8-25 „Aga chwyta fartuch mamy” (tylko BEAT 20) | bez fartucha i bez chwytania: Vera nie ma fartucha na referencji; Aga staje obok i patrzy w górę | strój z referencji, nie ze scenariusza/beatów (dodatki sc. 02) |
+| UJ8-28 bierze Agę na ręce, okno 1,30–3,17 | najpierw podnosi (0,3–1,8 s), potem mówi: okno przesunięte o +1,00 s → 2,30–4,17; klip 7 s | S2-C: akcja fizyczna kończy się PRZED oknem mowy |
+| UJ8-23 „(wstaje, idzie)” w środku kwestii | „Pod czerwonym.” na siedząco, wstaje w pauzie wewnątrz nagrania, „Już widzę.” na stojąco, potem wychodzi; 7 s; TRYB KLATEK; miejsce pauzy z odsłuchu (sek. 5) | S2-C; S2-L |
+| Napis „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.” w UJ8-01 | tylko w montażu (prompt: zero tekstu w kadrze); równania na tablicy jako schemat bez liter i cyfr | AN3 R-45; generator psuje napisy |
+| Kuchnia: Vera przy kuchence L, Marek P (PROPOZYCJA), a referencja `M10…glowny` ma kuchenkę po PRAWEJ | referencja kuchni odbita w lustrze (bez kosztu): kuchenka z lewej, stół z prawej — oś planu zachowana | oś akcji; referencja zgodna z inscenizacją (§12 pkt 3) |
+| Tło dźwiękowe laboratorium „szum wentylacji” (BEAT L20) | „cicha sala, odległa cisza budynku” — BEZ szumu wentylacji i bez buczenia (kontrola pasma < 200 Hz) | dodatki sc. 02: tło z buczeniem / „szum” |
+| Okna mowy | z mowy netto (realne audio), +1 s zapasu; ruch fizyczny kończy się PRZED oknem albo okno przesunięte | S2-B, S2-C, S2-D |
+
+## 1. Geografia miejsc (stała dla wszystkich ujęć)
+
+Uwaga ogólna: widoki `_widok_N/E/S/W` obu lokacji są ze sobą NIESPÓJNE (generowane osobno: w M09 tablica pojawia się na
+dwóch różnych ścianach, w M10 kuchenka, lodówka i drzwi są w każdym widoku gdzie indziej). Dlatego obowiązuje JEDEN obraz
+główny na lokację, a widoki z innych stron trzeba zrobić na jego bazie (sek. 5). Poniżej układ wyprowadzony z obrazu głównego.
+
+**Laboratorium UW (M09), obraz główny `M09_UW_LABORATORIUM_TABLICA_glowny` (= `widok_N`).** Kierunki umowne: tablica na
+ścianie PÓŁNOCNEJ (na wprost w `glowny`), zielona, z dwoma kolorami kredy (biała i żółta) — schemat z prostokątów i strzałek.
+Ściana WSCHODNIA (prawa w `glowny`): dwa duże okna, za nimi noc i światła miasta, pod oknami parapet. Ściana ZACHODNIA (lewa):
+ciągły blat laboratoryjny z szufladami, na nim lampka i luźne kartki. Przed oknami (prawy pierwszy plan `glowny`) drewniany
+stolik z lampką i kartkami. Pod tablicą stoją dwa drewniane krzesła — do przestawienia (sek. 5). Światło: noc, ciepłe lampki
+biurkowe, bez górnych świetlówek. **Drzwi:** w ścianie POŁUDNIOWEJ, nieco na zachód od środka (`widok_S`): drewniane, gładkie,
+klamka po PRAWEJ stronie skrzydła (patrząc od środka sali), zawiasy po lewej, otwierają się DO ŚRODKA sali (ustalenie dla
+inscenizacji — referencja nie pokazuje kierunku). **Wolna podłoga:** pas ok. 1,5 m między tablicą a krzesłami; od krzeseł do
+blatu zachodniego ok. 1,5 m; od krzesła Very do drzwi — prosto na południe, między krzesłami a stolikiem przy oknie.
+
+**Stanowiska kamery w laboratorium (stałe):**
+- **K1** — róg przy OKNACH, przy prawym końcu tablicy, patrzy na południowy zachód. Vera bliżej kamery i po LEWEJ, Marek
+  dalej i po PRAWEJ, tablica przy prawej krawędzi kadru; postacie zwrócone do tablicy = twarzą w 3/4 do kamery. Tło: blat
+  zachodni, ściana południowa z drzwiami.
+- **K2** — róg przy BLATACH, przy lewym końcu tablicy, patrzy na południowy wschód. Marek bliżej i po PRAWEJ, Vera dalej po
+  LEWEJ; tablica przy lewej krawędzi. Tło: okna wschodnie, ściana południowa z drzwiami.
+- **K3** — na wprost tablicy z sali (jak `glowny`), tylko inserty bez postaci (UJ8-01, UJ8-19).
+- **K4** — przy tablicy, plecami do niej, patrzy na południe: dwa krzesła z siedzącymi twarzą do kamery; Vera LEWA, Marek
+  PRAWY; tło: ściana południowa z drzwiami (zamknięte), z prawej koniec blatu zachodniego, z lewej okna.
+
+**Oś akcji P2 (laboratorium):** Vera zawsze po LEWEJ i patrzy w PRAWO (na Marka i na tablicę); Marek zawsze po PRAWEJ i patrzy
+w LEWO (na Verę i na tablicę). Żadne ujęcie z postaciami nie jest kręcone od strony sali (od południa) — inaczej strony się
+odwracają.
+
+**Kuchnia (M10), obraz główny `M10_KUCHNIA_VERA_MAREK_glowny` ODBITY W LUSTRZE (`…glowny_lustro`, sek. 5).** W lustrze:
+lewy pierwszy plan — kuchenka elektryczna (garnek z pokrywką, czajnik), obok blat z szufladami i deskami; w głębi z lewej
+lodówka; na tylnej ścianie od lewej: krzesełko dziecięce (drewniane, zielone siedzisko) PUSTE przy ścianie, potem
+**przejście do korytarzyka — sama futryna, BEZ drzwi**; w głębi korytarzyka drzwi ZAMKNIĘTE przez całą scenę; z prawej
+przejścia kredens; prawa ściana: okno z firanką i zlewem. Na środku podłogi dywanik; z prawej okrągły stół z trzema krzesłami
+(lewe — od strony przejścia, tylne — przed kredensem, przednie prawe). Światło: lampa sufitowa, w oknie dzień (pora dnia
+w SCEN nie podana, LK-07 — zostawiam światło z referencji). **Wolna podłoga:** dywanik między kuchenką a stołem; droga od
+tylnego krzesła stołu w lewo, za lewym krzesłem, do przejścia (ok. 2 m); droga od przejścia skosem do kuchenki (ok. 3 m), obok
+krzesełka dziecięcego, bez dotykania go.
+
+**Stanowiska kamery w kuchni:** **KA** — plan ogólny jak `glowny_lustro`, ale kamera ok. 1,5 m dalej (kuchenka cała w kadrze,
+nikt przy samej kamerze; sek. 5); **KB** — od strony okna/zlewu, ok. 45° w prawo od KA, na stół i przejście (tło: kredens,
+przejście); **KC** — od strony stołu na kuchenkę (tło: lodówka, półka, ściana). **Oś akcji kuchni:** Vera przy kuchence po
+LEWEJ, Marek przy stole i w przejściu po PRAWEJ; Aga wbiega z przejścia w głębi.
+
+**Barwa:** pośrednia — cieplejsza niż Oslo, chłodniejsza niż dzisiejsza Warszawa (BEAT L17, rząd 4; SCEN dla P2 milczy) — każdy
+prompt. Laboratorium: noc, ciepłe lampki; kuchnia: ciepłe światło domowe.
+
+## 2. Postacie (opis stroju z obrazów referencyjnych, nie ze scenariusza)
+
+| Postać | Referencje | Wygląd do promptu |
+|---|---|---|
+| Vera (ok. 35) | `VERA_P2_35_glowny`; patrzy w PRAWO: `_profil_prawo`, `_3_4_prawo` (na obrazie twarz zwrócona w lewo kadru — sprawdzić kierunek przy pierwszym klipie); `_tyl` (UJ8-17, -18) | jasne blond włosy do ramion, luźno upięte z tyłu, kilka pasm przy twarzy; granatowa, prawie czarna bluzka z długim rękawem, okrągły dekolt, rękawy lekko podciągnięte; ciemnografitowe proste spodnie; czarne płaskie buty. Bez fartucha, bez biżuterii |
+| Dąbrowski / Marek (ok. 41) | `DABROWSKI_P2_41_glowny`; patrzy w LEWO: `_profil_lewo`, `_3_4_lewo` (kierunek 3/4 sprawdzić przy pierwszym klipie); `_tyl` | krótkie ciemnobrązowe włosy, lekko potargane, gładko ogolony; szarooliwkowa koszula z kołnierzykiem i kieszenią na piersi, rękawy podwinięte do łokci; czarne spodnie; ciemnoszare buty |
+| Aga (4–5) | **BRAK** (zadania `AGA_P2_mala_*` zablokowane: zgoda właściciela na wizerunek dziecka, R01 sek. 8.4) | z R01 (do potwierdzenia): mała dziewczynka 4–5 lat, krótkie ciemnobrązowe włosy, duże ciemnobrązowe oczy, prosty pastelowy sweterek i spodnie bez napisów |
+
+Rekwizyty spoza referencji (opisywać w KAŻDYM prompcie, w którym są): kreda BIAŁA (Marek, prawa ręka), kreda ŻÓŁTA (Vera,
+prawa ręka) — przypisanie kolorów to PROPOZYCJA (LK-10); kartki na blacie; drewniana łyżka (Vera, prawa ręka, cała kuchnia);
+kilka luźnych kartek (Marek przy stole); gruby plik wydruku (Marek, prawa ręka). Wszystkie kartki i wydruki bez czytelnego tekstu.
+
+## 3. Ciągłość rekwizytów i drzwi (stan na początku i końcu każdego ujęcia)
+
+**Laboratorium**
+
+| Rekwizyt | UJ8-01 | UJ8-02–04 | UJ8-05/06 | UJ8-07 | UJ8-08–14 | UJ8-15 | UJ8-16 | UJ8-17 | UJ8-18 | UJ8-19 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Kreda biała (Marek) | na półce tablicy | w PRAWEJ ręce Marka | w prawej ręce | 0,2–0,8 s odkłada na półkę tablicy | na półce | na półce | na półce | na półce | na półce | na półce |
+| Kreda żółta (Vera) | na półce tablicy | w PRAWEJ ręce Very | w prawej ręce | 0,2–0,8 s odkłada na półkę | na półce | na półce | na półce | na półce | na półce | na półce |
+| Schemat na tablicy | stan A | UJ8-02: Marek dopisuje strzałkę (biała), Vera poprawia żółtym znakiem → stan B | stan B | stan B | stan B | stan B | stan B | stan B | stan B | stan B (= koniec UJ8-02) |
+| Kartki | na blacie zachodnim | na blacie | na blacie | na blacie | na blacie | 3,5–5,0 s Marek zaczyna je zbierać | składa w stos obiema rękami | stos w rękach Marka (tło) | stos w LEWEJ ręce Marka | — |
+| Krzesła (2) | — | ok. 1,5 m przed tablicą, siedziskami do tablicy, puste | puste | siadają: Vera wschodnie, Marek zachodnie | oboje siedzą | Marek wstaje, jego krzesło zostaje w miejscu | Vera siedzi | Vera wstaje, krzesło zostaje | oba puste | — |
+| Drzwi sali | — | zamknięte | zamknięte | zamknięte | zamknięte (widać w K4) | zamknięte | zamknięte | zamknięte (tło) | Vera otwiera 0,6–1,3 s, zamyka za sobą 2,1–2,7 s | zamknięte (poza kadrem) |
+
+**Kuchnia**
+
+| Rekwizyt | UJ8-20 | UJ8-21 | UJ8-22 | UJ8-23 | UJ8-24 | UJ8-25–26 | UJ8-27 | UJ8-28 | UJ8-29–30 |
+|---|---|---|---|---|---|---|---|---|---|
+| Łyżka (Vera) | w PRAWEJ ręce, miesza | w prawej (tło/poza kadrem) | w prawej, miesza | w prawej, miesza | w prawej | w prawej, uniesiona nad garnkiem | w prawej (tło) | w prawej (poza kadrem) | w prawej, opuszczona przy biodrze |
+| Garnek | na kuchence, pokrywka zdjęta, leży na blacie obok | bez zmian | bez zmian | bez zmian | bez zmian | bez zmian | bez zmian | bez zmian | bez zmian |
+| Kartki Marka | w LEWEJ ręce, prawa na stole | w lewej ręce | (poza kadrem) | 1,5–2,6 s odkłada na stół; zostają na stole | na stole | na stole | na stole | na stole | na stole |
+| Krzesło Marka (tylne) | wsunięte, Marek siedzi | siedzi | — | odsuwa je do tyłu wstając; zostaje odsunięte | odsunięte, puste | odsunięte | odsunięte | odsunięte | odsunięte |
+| Wydruk serii 3 | — | — | — | — | — | — | wnosi w PRAWEJ ręce; 2,0–2,8 s kładzie na stole | na stole | na stole |
+| Krzesełko dziecięce | puste przy ścianie | puste | puste | puste | puste, Aga go nie dotyka | puste | puste | puste | puste |
+| Przejście do korytarzyka | bez drzwi; drzwi w głębi korytarzyka zamknięte | j.w. | j.w. | Marek wychodzi przez nie w lewo | Aga wbiega przez nie | j.w. | Marek wraca przez nie | j.w. | j.w. |
+
+## 4. Karty ujęć
+
+Oznaczenia: **czas klipu** = sekundy od początku generowanego klipu (z zapasem 1 s przed mową; zapas wycinany w montażu).
+„Okno ust” = jedyny czas, gdy dana osoba porusza ustami (z sekcji `## UJ08_blok_p2`; mowa netto z `E01_czasy_realne.json`).
+Każdy prompt zawiera: barwę z sek. 1, opis postaci i rekwizytów z sek. 2, oś akcji, „EXACTLY N people … each appears ONCE,
+nobody close to the camera, no shoulder or head in the foreground”, „No cut inside the clip”, zakaz tekstu (tablica: „abstract
+boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
+
+### UJ8-01 — insert: tablica, dwa kolory pisma (bez mowy) — 4 s
+- **Kadr:** K3, plan bliski tablicy na wprost (`M09…glowny`/`widok_N`, kadr ciasny na tablicę), kamera statyczna (ewentualnie
+  dojazd o kilka procent bez zmiany planu). Bez postaci, bez rąk.
+- **Start / sekunda po sekundzie:** 0–4,0 nieruchomy schemat: białe i żółte linie obok siebie; lampka daje ciepłe światło z
+  lewej; za oknami (poza kadrem) noc. Nic się nie rusza.
+- **Dźwięk:** cicha sala, bez szumu i buczenia; napis bloku w montażu.
+- **Koniec:** stan A tablicy (ten sam co w UJ8-19, z różnicą strzałki z UJ8-02 — patrz sek. 3).
+- **NIGDY:** litery, cyfry, czytelne równania; ludzie, ręce, cienie postaci.
+
+### UJ8-02 — pracują przy tablicy (bez mowy) — 4 s
+- **Kadr:** K1, plan ogólny, kamera statyczna na wysokości oczu (plan „kamera z ręki” z ROZP — nie: statyczna). Vera LEWA,
+  bliżej (ok. 3 m od kamery), Marek PRAWY, dalej; oboje ok. 0,5 m przed tablicą, twarzą do niej (3/4 do kamery); krzesła
+  za nimi, puste. „EXACTLY TWO people”.
+- **Start:** Marek trzyma białą kredę w prawej ręce przy tablicy; Vera żółtą kredę w prawej ręce opuszczonej.
+- **Sekunda po sekundzie:** 0–1,5 Marek prawą ręką rysuje krótką strzałkę między dwoma prostokątami; 1,5–3,0 Vera unosi
+  prawą rękę i żółtą kredą stawia mały znak poprawki obok jego strzałki; Marek patrzy; 3,0–4,0 Marek raz kiwa głową, oboje
+  patrzą na tablicę. Usta zamknięte cały klip.
+- **Dźwięk:** skrobanie kredy 0,3–1,5 i 1,8–2,8 (dopasować do klatek); tło: cicha sala.
+- **Koniec:** oboje przy tablicy, kreda w prawych rękach, ręce opuszczone.
+- **NIGDY:** nikt nie stoi tyłem do kamery w całości; brak liter na tablicy; nikt nie siada.
+
+### UJ8-03 — „Tu jest problem…” (okno Very) — 14 s
+- **Kadr:** K1, plan średni Very (od pasa), 3/4, patrzy w PRAWO (na tablicę i na Marka). Marek poza kadrem z prawej. Tablica
+  przy prawej krawędzi. Kamera statyczna. „EXACTLY ONE person”.
+- **Start:** jak koniec UJ8-02; żółta kreda w prawej ręce.
+- **Sekunda po sekundzie:** 0–1,3 patrzy na schemat, unosi prawą rękę z kredą i wskazuje czubkiem kredy jeden prostokąt
+  (nie pisze) — gest kończy się przed mową; 1,50–11,95 **mówi** spokojnie i precyzyjnie, wzrok przechodzi ze schematu na
+  Marka (w prawo poza kadr) i z powrotem; ok. połowy kwestii przesuwa kredę do drugiego prostokąta (bez pisania); krótki
+  oddech w środku zdania; 12,0–14,0 opuszcza rękę, patrzy w prawo na Marka, czeka, usta zamknięte.
+- **Okno ust:** Vera 1,50–11,95 (E01-P2-001, mowa netto 10,45 s).
+- **Koniec:** Vera stoi, ręka z kredą opuszczona, patrzy w prawo.
+- **NIGDY:** nie pisze; nie wychodzi z kadru; brak drugiej osoby w kadrze.
+
+### UJ8-04 — „Masz rację. Diabeł tkwi w wariancie rs1799945.” (okno Dąbrowskiego) — 10 s
+- **Kadr:** K2, zbliżenie Marka (od piersi), 3/4, patrzy w LEWO-w górę (na tablicę). Vera poza kadrem z lewej. Tło: okna, noc,
+  nieostro. Kamera statyczna. „EXACTLY ONE person”.
+- **Start:** biała kreda w prawej ręce opuszczonej (poza dołem kadru).
+- **Sekunda po sekundzie:** 0–1,9 milczy, oczy wodzą po schemacie, brwi lekko ściągnięte (SCEN „patrzy, milczy przez
+  chwilę”); 2,00–8,55 **mówi** — przyznaje rację bez ironii, brwi unoszą się przy „Masz rację”, kącik ust łagodnieje;
+  identyfikator czyta spokojnie; 8,6–10,0 cichy wydech, wzrok dalej na tablicy, usta zamknięte.
+- **Okno ust:** Dąbrowski 2,00–8,55 (E01-P2-002, mowa netto 6,55 s). UWAGA: plan zakładał ok. 2,8 s; 6,55 s na 7 słów —
+  **odsłuch przed generowaniem** (sek. 5): czy identyfikator jest czytany cyfra po cyfrze, czy w pliku są długie pauzy.
+- **Koniec:** jak start.
+
+### UJ8-05/06 — „Właśnie. Więc musimy —” / „— wbudować drugi filtr. Tak.” (okna Very i Dąbrowskiego) — 7 s (jeden klip zamiast dwóch)
+- **Kadr:** K1, zbliżona dwójka z niższej pozycji (kamera na wysokości piersi), Vera LEWA bliżej, Marek PRAWY dalej, oboje
+  ramię w ramię przed tablicą, twarzami do niej (3/4 do kamery). Kamera statyczna. „EXACTLY TWO people, each appears ONCE”.
+- **Start:** oboje z kredą w prawych rękach, patrzą na schemat.
+- **Sekunda po sekundzie:** 0–1,3 patrzą na schemat, Vera bierze krótki oddech; 1,50–3,21 **Vera mówi** szybko i żywo, urywa
+  w pół słowa; Marek ma usta zamknięte; 3,30–5,49 **Marek mówi** od razu, bez pauzy, wzrok na tablicy, przy „filtr” wskazuje
+  kredą miejsce na schemacie (bez pisania); Vera usta zamknięte, kiwa głową; 5,5–7,0 oboje patrzą na tablicę, nie patrzą na
+  siebie (SCEN L455), usta zamknięte.
+- **Okna ust:** Vera 1,50–3,21 (E01-P2-003, mowa 1,71 s; w osobnym klipie było też 1,50–3,21); Marek 3,30–5,49 (E01-P2-004,
+  mowa 2,19 s; w osobnym klipie było 1,20–3,39 — przesunięte o +2,10 s, bo łączę klipy). Do potwierdzenia przez właściciela
+  (sek. 5).
+- **Koniec:** jak start.
+- **NIGDY:** nikt nie mówi poza swoim oknem; nie odwracają się do siebie.
+
+### UJ8-07 — siadają obok siebie (bez mowy) — 5 s (zamiast 3) — TRYB KLATEK
+- **Kadr:** K2, plan ogólny (lustrzany do UJ8-02): Marek PRAWY bliżej, Vera LEWA dalej; tablica przy lewej krawędzi; widać
+  oba krzesła i podłogę. Kamera STATYCZNA. „EXACTLY TWO people”.
+- **Metoda:** pierwsza klatka (Seedream na bazie widoku K2): oboje stoją przy tablicy z kredą; ostatnia klatka: oboje siedzą
+  na krzesłach twarzą do tablicy, blisko siebie, kreda na półce. Obie do akceptacji.
+- **Sekunda po sekundzie:** 0,2–0,8 oboje odkładają kredę prawą ręką na półkę tablicy; 0,8–1,8 Vera robi krok w tył do
+  swojego (wschodniego) krzesła, lewą ręką dotyka oparcia i siada; 1,5–3,0 Marek robi krok w tył do swojego (zachodniego)
+  krzesła i siada obok niej, barki prawie się stykają; krzesła stoją w miejscu, nikt ich nie przesuwa; 3,0–5,0 siedzą
+  swobodnie, patrzą na tablicę, twarze neutralne (to normalne — SCEN L457).
+- **Dźwięk:** dwa krzesła przy siadaniu (momenty z klatek), szelest ubrań.
+- **Koniec:** = ostatnia klatka.
+- **NIGDY:** nikt nie siada obok krzesła ani przez krzesło; krzesła nie przesuwają się, nie znikają; nikt nie siada tyłem do tablicy.
+- **Kontrola:** cały klip co 0,25 s + wycinek na nogi i krzesła (S2-L v2).
+
+### UJ8-08 — „Wiesz, co jest w tym niezwykłe?” (okno Dąbrowskiego) — 5 s
+- **Kadr:** K2, plan średni Marka siedzącego, 3/4, patrzy w LEWO-w górę na schemat (NIE na Verę). Vera dalej od kamery, przy
+  lewej krawędzi, nieostra, patrzy na niego — albo poza kadrem (ciaśniejszy kadr). Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,3 patrzy na schemat; 1,50–3,46 **mówi** z namysłem, brwi lekko uniesione przy „niezwykłe”;
+  3,5–5,0 dalej patrzy na tablicę, usta zamknięte.
+- **Okno ust:** Dąbrowski 1,50–3,46 (E01-P2-005, mowa 1,96 s). Vera: usta zamknięte.
+- **NIGDY:** Vera nie na pierwszym planie; Marek nie odwraca się do niej.
+
+### UJ8-09 — „Co?” (okno Very) — 5 s
+- **Kadr:** K1, zbliżenie Very (od piersi), siedzi, 3/4, patrzy w PRAWO na Marka (poza kadrem). Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,1 przenosi wzrok z tablicy na Marka (w prawo); 1,30–2,02 **mówi** jedno słowo, spokojnie;
+  2,1–5,0 czeka, usta zamknięte, krótko wstrzymany oddech.
+- **Okno ust:** Vera 1,30–2,02 (E01-P2-006, mowa 0,72 s; „one short word, mouth moves only about 0.7 s”).
+
+### UJ8-10 — „Że zaczęłaś ten projekt jako doktorantka…” (okno Dąbrowskiego) — 11 s
+- **Kadr:** K2, zbliżenie Marka (od piersi), inny kadr niż UJ8-08 (ciaśniejszy, niżej), patrzy w LEWO-w górę na tablicę, nie na
+  Verę. Vera poza kadrem. Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,3 patrzy na tablicę; 1,50–6,76 **mówi** cicho i szczerze, krótka pauza po „doktorantka”,
+  cień ciepła w kąciku ust przy „ty wyjaśniasz”; 6,8–11,0 wydech, milknie, dalej patrzy na tablicę, usta zamknięte.
+- **Okno ust:** Dąbrowski 1,50–6,76 (E01-P2-007, mowa 5,26 s).
+
+### UJ8-11 — „Vera patrzy na niego. On patrzy na tablicę.” (bez mowy) — 4 s
+- **Kadr:** K4, plan zbliżony na dwójkę siedzącą, na wprost: Vera LEWA, Marek PRAWY; tło: ściana południowa, drzwi ZAMKNIĘTE.
+  Kamera statyczna. „EXACTLY TWO people”.
+- **Sekunda po sekundzie:** 0–4,0 Vera patrzy w prawo na Marka, oczy miękkie, usta zamknięte; Marek patrzy na tablicę (tuż nad
+  obiektywem), twarz neutralna; nic się nie rusza.
+- **NIGDY:** nikt nie mówi; drzwi w tle się nie otwierają.
+
+### UJ8-12 — „Pracowałam nad tym od wielu lat.” (okno Very) — 6 s
+- **Kadr:** K1, zbliżenie Very, bliżej niż UJ8-09 (inna wielkość planu), patrzy w PRAWO na Marka.
+- **Sekunda po sekundzie:** 0–1,3 wdech, patrzy na niego; 1,50–3,62 **mówi** cicho i poważnie (SCEN „cicho”), mikropauza
+  po „tym”; 3,7–6,0 trzyma spojrzenie, usta zamknięte.
+- **Okno ust:** Vera 1,50–3,62 (E01-P2-008, mowa 2,12 s).
+
+### UJ8-13 — „Wiem. Dlatego mówię.” i odwraca się (okno Dąbrowskiego) — 6 s
+- **Kadr:** K2, zbliżenie Marka, patrzy na tablicę; Vera poza kadrem. Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,3 patrzy na tablicę; 1,50–3,35 **mówi** cicho, ciepło; 3,4–3,8 cisza; 3,8–5,2 powoli
+  odwraca twarz w LEWO, ku Verze (odwrócenie PO kwestii — SCEN L478, Q-11 A); 5,2–6,0 patrzy na nią, usta zamknięte.
+- **Okno ust:** Dąbrowski 1,50–3,35 (E01-P2-009, mowa 1,85 s).
+- **Koniec:** Marek zwrócony w lewo, ku Verze.
+
+### UJ8-14 — cisza, twarze blisko (bez mowy) — 4 s
+- **Kadr:** K4, zbliżona dwójka (ciaśniejsza niż UJ8-11): twarze blisko, Vera LEWA patrzy w prawo, Marek PRAWY patrzy w lewo.
+  Kamera statyczna. „EXACTLY TWO people”.
+- **Sekunda po sekundzie:** 0–4,0 patrzą sobie w oczy, ledwie widoczny oddech, bez uśmiechu, bez dotyku, bez ruchu („nie
+  rozegrać dramatycznie”, BEAT L155; Q-10: tylko tekst SCEN).
+- **NIGDY:** pocałunek, dotyk, przybliżanie się; nikt nie mówi.
+
+### UJ8-15 — Marek wstaje i idzie do blatu (bez mowy) — 5 s — TRYB KLATEK
+- **Kadr:** K4, plan średni szerszy niż UJ8-14 (widać oba krzesła, prawą krawędzią koniec blatu zachodniego z kartkami);
+  kamera STATYCZNA. „EXACTLY TWO people”.
+- **Metoda:** pierwsza klatka = koniec UJ8-14 w szerszym kadrze; ostatnia klatka: Marek stoi przy blacie (prawa krawędź
+  kadru), bokiem, dłonie na kartkach; Vera siedzi; jego krzesło puste w miejscu.
+- **Sekunda po sekundzie:** 0–0,6 Marek odrywa wzrok od Very, patrzy w dół; 0,6–1,8 wstaje (dłonie na kolanach), krzesło
+  zostaje; 1,8–3,5 dwa spokojne kroki w PRAWO kadru po wolnej podłodze, obok swojego krzesła, do blatu; 3,5–5,0 staje przy
+  blacie bokiem do kamery i zaczyna zgarniać kartki obiema rękami; Vera siedzi, patrzy w dół, usta zamknięte.
+- **Dźwięk:** krzesło przy wstawaniu, szelest kartek (z klatek); kroków nie dodajemy.
+- **Koniec:** = ostatnia klatka; drzwi w tle zamknięte.
+- **NIGDY:** Marek nie przechodzi przez krzesło; Vera nie wstaje.
+
+### UJ8-16 — „Jest późno. Jutro o ósmej mamy radę wydziału.” (okno Dąbrowskiego) — 7 s
+- **Kadr:** K2, plan średni Marka przy blacie: odwrócony do blatu (twarz 3/4 z przodu-prawej, wzrok w dół na kartki). Vera
+  dalej, przy lewej krawędzi, siedzi, nieostra, patrzy na niego. Kamera statyczna. „EXACTLY TWO people, nobody close to the camera”.
+- **Sekunda po sekundzie:** 0–1,1 składa kartki w stos obiema rękami; 1,30–4,64 **mówi** rzeczowo, nie patrząc na Verę, ręce
+  tylko lekko wyrównują stos (bez chodzenia); 4,7–7,0 stuka stosem o blat i bierze go w obie ręce; Vera usta zamknięte.
+- **Okno ust:** Dąbrowski 1,30–4,64 (E01-P2-010, mowa 3,34 s).
+- **Koniec:** Marek stoi przy blacie ze stosem kartek w obu rękach.
+
+### UJ8-17 — „Wiem. Idę.” — Vera wstaje i odchodzi ku drzwiom (okno Very) — 7 s (zamiast 6) — TRYB KLATEK
+- **Kadr:** K1, plan średni Very (nie zbliżenie), siedzi na wschodnim krześle; w głębi z prawej Marek przy blacie (mały,
+  nieostry, plecami), w głębi na środku ściana z DRZWIAMI ZAMKNIĘTYMI. Kamera STATYCZNA. „EXACTLY TWO people”.
+- **Metoda:** pierwsza klatka: Vera siedzi, Marek w tle przy blacie; ostatnia klatka: Vera plecami do kamery ok. 1,5 m przed
+  zamkniętymi drzwiami, jej krzesło puste w miejscu. Obie do akceptacji.
+- **Sekunda po sekundzie:** 0–1,3 patrzy w prawo na Marka; 1,50–2,86 **mówi** spokojnie, „Idę.” ciszej; 2,9–3,3 krótko
+  patrzy w dół; 3,3–4,3 wstaje (krzesło zostaje), robi krok w bok od krzesła; 4,3–7,0 spokojnie (nie biegnie) idzie w głąb,
+  plecami do kamery, prosto ku drzwiom po wolnej podłodze między krzesłami a stolikiem przy oknie; do drzwi NIE dochodzi.
+- **Okno ust:** Vera 1,50–2,86 (E01-P2-011, mowa 1,36 s).
+- **Koniec:** = ostatnia klatka; drzwi zamknięte.
+- **NIGDY:** drzwi nie otwierają się w tym klipie; Vera nie przechodzi przez stolik ani krzesło; kroków nie dodajemy.
+
+### UJ8-18 — Marek patrzy, jak Vera wychodzi; drzwi (bez mowy) — 5 s (zamiast 3)
+- **Kadr:** K2, plan średni: Marek PRAWA strona kadru przy blacie, ze stosem kartek; w głębi na środku drzwi i Vera (mała, daleko).
+  Kamera statyczna. „EXACTLY TWO people, nobody close to the camera”.
+- **Start:** = koniec UJ8-17: Vera plecami do kamery ok. 1,5 m przed zamkniętymi drzwiami.
+- **Sekunda po sekundzie:** 0–0,6 Vera dochodzi do drzwi; Marek odwraca głowę przez lewe ramię i patrzy za nią (w lewo-w głąb);
+  0,6–0,8 Vera kładzie PRAWĄ dłoń na klamce (prawa strona skrzydła); 0,8–1,3 naciska klamkę i ciągnie drzwi do siebie —
+  skrzydło otwiera się DO ŚRODKA sali, na zawiasach po lewej; 1,3–2,1 Vera przechodzi przez otwór na korytarz (ciemny);
+  2,1–2,7 z korytarza ciągnie drzwi za sobą LEWĄ ręką — drzwi całkowicie zamknięte w 2,7 s; 2,7–5,0 Marek patrzy jeszcze
+  na zamknięte drzwi, potem wolno wraca wzrokiem do kartek; usta zamknięte cały klip.
+- **Dźwięk:** klamka (ok. 0,8 s), zamknięcie drzwi (ok. 2,7 s) — na zmierzone klatki; potem ok. 2 s ciszy (ROZP L536).
+- **Koniec:** drzwi zamknięte, Marek sam, stos kartek w LEWEJ ręce.
+- **NIGDY:** drzwi nie zostają otwarte; Vera nie przechodzi przez zamknięte drzwi; Marek nie rusza się z miejsca.
+- **Wariant zastępczy (decyzja właściciela):** ciasny kadr Marka bez drzwi, oba dźwięki drzwi spoza kadru (taniej o ryzyko).
+
+### UJ8-19 — insert: tablica, dwa kolory pisma (bez mowy) — 4 s
+- **Kadr:** K3, jak UJ8-01 (ten sam kadr, stan B tablicy — ze strzałką i żółtym znakiem z UJ8-02). Bez postaci.
+- **Sekunda po sekundzie:** 0–4,0 nieruchomo. Ostatnie 0,5 s: dźwięk sali cichnie (most do kuchni, PTW-W2, Q-13).
+- **NIGDY:** tekst, ludzie, cienie.
+
+### UJ8-20 — kuchnia, inny dzień (bez mowy) — 4 s
+- **Kadr:** KA, plan ogólny (`M10…glowny_lustro`, poszerzony — sek. 5), kamera statyczna. Vera LEWA przy kuchence, Marek PRAWY
+  na tylnym krześle przy stole (przed kredensem), twarzą do kamery. „EXACTLY TWO people”. Krzesełko dziecięce PUSTE przy ścianie.
+- **Sekunda po sekundzie:** 0–4,0 Vera stoi przy kuchence bokiem, prawą ręką miesza drewnianą łyżką w garnku (pokrywka leży
+  na blacie); Marek czyta kilka luźnych kartek trzymanych w LEWEJ ręce, prawa na stole, ok. 2,5 s przewraca kartkę; nikt nie
+  mówi.
+- **Dźwięk:** łyżka o garnek (cicho), z pokoju poza kadrem zabawa dziecka (SCEN L499); bez buczenia lodówki.
+- **Koniec:** jak start.
+- **NIGDY:** w kadrze nie ma dziecka; drzwi w głębi korytarzyka zamknięte; brak tekstu na kartkach.
+
+### UJ8-21 — „Vera — gdzie jest wydruk z serii trzeciej?” (okno Dąbrowskiego) — 6 s
+- **Kadr:** KB, plan średni Marka przy stole, 3/4, wzrok w dół na kartki (nie podnosi wzroku, SCEN L502); tło: kredens i
+  przejście. Vera poza kadrem z lewej. Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,1 czyta; 1,30–4,19 **mówi** mimochodem, krótka pauza po „Vera”, wzrok na kartce; 4,2–6,0 czeka
+  na odpowiedź, dalej czyta, usta zamknięte.
+- **Okno ust:** Dąbrowski 1,30–4,19 (E01-P2-012, mowa netto 2,89 s; w pliku mowa od 0,19 s — plik wchodzi na oś w 1,11 s).
+
+### UJ8-22 — „Na twoim biurku, pod czerwonym segregatorem.” (okno Very) — 6 s
+- **Kadr:** KC, plan średni Very przy kuchence, 3/4, wzrok w dół na garnek; nie odwraca się. Marek poza kadrem. Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,3 miesza; 1,50–4,35 **mówi** od razu, z pamięci, cień ciepła w kąciku ust, dalej miesza
+  (ręka tylko krąży łyżką); 4,4–6,0 miesza, usta zamknięte.
+- **Okno ust:** Vera 1,50–4,35 (E01-P2-013, mowa 2,85 s).
+- **Dźwięk:** łyżka o garnek (cicho, nie na słowach).
+
+### UJ8-23 — „Pod czerwonym. (wstaje, idzie) Już widzę.” (okno Dąbrowskiego) — 7 s (zamiast 6) — TRYB KLATEK
+- **Kadr:** KA, plan średni-ogólny (ciaśniejszy niż UJ8-20): stół, tylne krzesło, przejście; Vera z lewej przy kuchence (w tle,
+  miesza). Kamera STATYCZNA (bez ujęcia przez ramię). „EXACTLY TWO people”.
+- **Metoda:** pierwsza klatka = Marek siedzi z kartkami; ostatnia klatka: puste przejście, krzesło odsunięte, kartki na stole.
+- **Sekunda po sekundzie:** 0–1,3 czyta; 1,50–~2,3 **mówi „Pod czerwonym.”** na siedząco; w pauzie nagrania odkłada kartki
+  LEWĄ ręką na stół i wstaje, odsuwając krzesło do tyłu (ku kredensowi); ~2,8–3,77 **mówi „Już widzę.”** na stojąco;
+  3,8–6,0 obchodzi lewe krzesło od tyłu i idzie spokojnie (nie biegnie) do przejścia; 6,0–6,6 przechodzi przez przejście i
+  skręca w lewo w korytarzyku, znika; 6,6–7,0 puste przejście. Vera cały czas miesza w tle.
+- **Okno ust:** Dąbrowski 1,50–3,77 (E01-P2-014, mowa 2,27 s). Podział okna na dwie frazy i moment wstania — z odsłuchu
+  (sek. 5); jeśli w pliku nie ma pauzy, wstaje dopiero po 3,77 (Q-12 C).
+- **Koniec:** = ostatnia klatka.
+- **NIGDY:** nie przechodzi przez stół, krzesło ani krzesełko dziecięce; drzwi w głębi korytarzyka się nie otwierają.
+
+### UJ8-24 — Aga wbiega do kuchni (bez mowy) — 4 s — TRYB KLATEK (wymaga referencji Agi)
+- **Kadr:** KA, plan ogólny, kamera STATYCZNA (zamiast „kamera śledząca dziecko”). Vera LEWA przy kuchence. „EXACTLY TWO people”.
+- **Metoda:** pierwsza klatka: puste przejście, Vera miesza; ostatnia klatka: Aga stoi obok Very z jej prawej strony (pół kroku
+  od kuchenki), Vera z łyżką w prawej ręce patrzy na nią.
+- **Sekunda po sekundzie:** 0–0,5 z korytarzyka (zza lewej krawędzi przejścia) wybiega Aga; 0,5–2,6 biegnie lekko po wolnej
+  podłodze przez środek kuchni (po dywaniku) skosem w lewo ku kuchence, obok krzesełka dziecięcego, nie dotykając go;
+  1,5–2,5 Vera odwraca głowę w prawo, łagodny uśmiech, łyżka nad garnkiem; 2,6–4,0 Aga zatrzymuje się z prawej strony
+  Very, patrzy w górę.
+- **Dźwięk:** lekki bieg dziecka (bieg — wyjątek od zasady „bez kroków”; z klatek), zabawa z pokoju cichnie.
+- **Koniec:** = ostatnia klatka; Marka nie ma.
+- **NIGDY:** Aga nie biegnie przez stół, krzesła ani krzesełko; nie dotyka kuchenki; drzwi w głębi zamknięte.
+
+### UJ8-25 — „Mamma! Pappa powiedział, że możemy jutro do parku!” (okno Agi) — 7 s
+- **Kadr:** KC szerzej (zbliżona dwójka): Vera LEWA (przy kuchence, łyżka w prawej ręce), Aga PRAWA (niższa, patrzy w górę na
+  mamę). Kamera statyczna. „EXACTLY TWO people”.
+- **Sekunda po sekundzie:** 0–1,3 Aga stoi, łapie oddech, patrzy w górę; 1,50–4,79 **Aga mówi** z przejęciem, oczy szeroko,
+  brwi w górę (bez chwytania fartucha — brak fartucha); Vera patrzy w dół na nią, półuśmiech, usta zamknięte; 4,8–7,0 Aga czeka,
+  przestępuje z nogi na nogę.
+- **Okno ust:** Aga 1,50–4,79 (E01-P2-015, mowa 3,29 s). Vera: usta zamknięte.
+- **NIGDY:** Aga nie dotyka kuchenki ani garnka.
+
+### UJ8-26 — „Powiedział? To znaczy, że idziemy.” (okno Very) — 5 s
+- **Kadr:** KC, zbliżenie Very, patrzy w PRAWO-w dół (na Agę poza kadrem poniżej prawej krawędzi). Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,1 patrzy na Agę; 1,30–3,65 **mówi** od razu, bez zastanowienia (SCEN L516), brwi lekko w górę
+  przy „Powiedział?”; 3,7–5,0 wzrok idzie w prawo-w górę, za Agą, która odwraca się ku przejściu (taty jeszcze nie widać).
+- **Okno ust:** Vera 1,30–3,65 (E01-P2-016, mowa 2,35 s).
+
+### UJ8-27 — Marek wraca z wydrukiem; „Pappaaaaa. Jutro park?” (okno Agi) — 5 s — TRYB KLATEK
+- **Kadr:** KA, plan średni-ogólny na środek kuchni i przejście; Vera z lewej w tle przy kuchence. Kamera STATYCZNA.
+  „EXACTLY THREE people, each appears ONCE”.
+- **Metoda:** pierwsza klatka: Aga przy Verze, puste przejście; ostatnia klatka: Marek krok za przejściem, pochylony ku Adze,
+  wydruk leży na stole, Aga przed nim.
+- **Sekunda po sekundzie:** 0–1,0 Marek wchodzi przez przejście (z lewej strony korytarzyka) z grubym plikiem wydruku w PRAWEJ
+  ręce; 0,3–1,3 Aga biegnie od Very do niego po dywaniku i staje przed nim; 1,50–4,00 **Aga woła i pyta** (twarz z profilu,
+  zwrócona do taty); 2,0–2,8 Marek PRAWĄ ręką kładzie wydruk na brzegu stołu obok przejścia; 2,8–5,0 uśmiecha się szerzej i
+  pochyla ku niej; Vera w tle z łyżką, patrzy.
+- **Okno ust:** Aga 1,50–4,00 (E01-P2-017, mowa 2,50 s). Marek i Vera: usta zamknięte.
+- **NIGDY:** Marek nie przechodzi przez stół; drzwi w głębi zamknięte; wydruk bez tekstu.
+
+### UJ8-28 — bierze Agę na ręce; „Jutro park. Obiecuję.” (okno Dąbrowskiego) — 7 s (zamiast 6)
+- **Kadr:** KB, zbliżona dwójka Marek–Aga (od strony okna; tło: przejście, lodówka); Vera poza kadrem. Kamera statyczna.
+  „EXACTLY TWO people”.
+- **Sekunda po sekundzie:** 0,3–1,8 Marek bierze Agę pod pachy obiema rękami i podnosi; sadza ją na LEWYM przedramieniu,
+  prawa dłoń na jej plecach; Aga obejmuje go za szyję; 1,8–2,2 spokój; 2,30–4,17 **mówi** ciepło, patrzy na nią;
+  4,2–7,0 Aga śmieje się, mruży oczy, głowa lekko w tył (SCEN L525); Marek usta zamknięte, uśmiecha się.
+- **Okno ust:** Dąbrowski 2,30–4,17 (E01-P2-018, mowa 1,87 s; w tabeli audio 1,30–3,17 — przesunięte o +1,00 s, bo podnoszenie
+  musi się skończyć przed mową). Aga: usta zamknięte do 4,2 s, potem śmiech (osobny dźwięk — sek. 5).
+- **NIGDY:** dziecko nie wisi w powietrzu bez podparcia; nie przenika przez jego ręce.
+
+### UJ8-29 — troje w jednym kadrze (bez mowy) — 4 s
+- **Kadr:** KA, plan ogólny (kluczowy kadr OPIS L74): Vera LEWA przy kuchence z łyżką w prawej ręce; Marek z Agą na rękach
+  w głębi, między stołem a krzesełkiem dziecięcym, przed przejściem. Kamera statyczna. „EXACTLY THREE people, each appears ONCE”.
+- **Sekunda po sekundzie:** 0–4,0 Aga śmieje się na rękach (cichnie); Marek uśmiechnięty, lekko ją kołysze; Vera nieruchomo,
+  patrzy na nich, spokojny półuśmiech. Nikt nie chodzi, nikt nie mówi.
+- **Koniec:** jak start.
+
+### UJ8-30 — Vera patrzy na nich (bez mowy) — 4 s
+- **Kadr:** KC, plan średni Very (szerszy niż UJ8-26), łyżka w prawej ręce opuszczona; patrzy w PRAWO (na Marka i Agę poza
+  kadrem). Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,0 patrzy, oczy miękkie; 1,0–3,0 półuśmiech powoli gaśnie do spokoju („Zwykła scena.
+  Zupełnie zwykła.”); 3,0–4,0 wzrok zostaje, oddech spokojny, usta zamknięte.
+- **Dźwięk:** dźwięki kuchni cichną, ok. 1 s ciszy na końcu; potem CUT do Sceny 6 (sek. 5.2 planu, Q-09).
+- **Koniec:** ostatni kadr bloku P2.
+
+## 5. Przygotowanie przed generowaniem (tanie kroki, do zgody właściciela)
+
+1. **Laboratorium — obraz główny z krzesłami i wolną drogą** (Seedream na bazie `M09…glowny`, ok. 0,04 USD): dwa krzesła
+   przestawione ok. 1,5 m przed tablicę, siedziskami DO tablicy, ok. 0,5 m od siebie; wolny pas od krzeseł do blatu
+   zachodniego i od wschodniego krzesła do drzwi; kartki na blacie zachodnim; reszta bez zmian.
+2. **Laboratorium — widoki K1, K2, K4** na bazie obrazu z pkt 1 (3 × ok. 0,04 USD). K4 zastępuje `widok_S`, na którym jest
+   druga tablica na złej ścianie (usunąć). Sprawdzić: drzwi w ścianie południowej, klamka po prawej, brak napisów.
+3. **Kuchnia — odbicie lustrzane `M10…glowny`** (PIL, bez kosztu) i jego wersja szersza, z kamerą ok. 1,5 m dalej (Seedream,
+   ok. 0,04 USD); **widoki KB i KC** na bazie wersji lustrzanej (2 × ok. 0,04 USD). Pozostałe widoki M10 nie używać (niespójne).
+4. **Klatki do trybu klatek** (pierwsza + ostatnia, każda do akceptacji): UJ8-07, UJ8-15, UJ8-17, UJ8-18 (opcjonalnie), UJ8-23,
+   UJ8-24, UJ8-27 — 14 obrazów × ok. 0,04 USD = ok. 0,56 USD.
+5. **Referencja małej Agi — BRAK, zablokowana** (`AGA_P2_mala_*`, R01 sek. 8.4: zgoda właściciela na wizerunek dziecka). Bez
+   niej nie da się zrobić UJ8-24…29 ani ich klatek. Po zdjęciu blokady: 4 obrazy × ok. 0,04 USD = ok. 0,16 USD.
+6. **Odsłuchy przed generowaniem (decyzje właściciela):**
+   - E01-P2-002 „Masz rację. Diabeł tkwi w wariancie rs1799945.” — 6,55 s mowy na 7 słów (plan: ok. 2,8 s): jak czytany
+     identyfikator, czy nie ma długich pauz.
+   - E01-P2-014 „Pod czerwonym. (wstaje, idzie) Już widzę.” — sprawdzić, czy didaskalium „wstaje, idzie” NIE zostało
+     przeczytane; gdzie jest pauza między frazami (moment wstania w UJ8-23).
+   - E01-P2-001 — 10,45 s (plan 8,8 s); tylko potwierdzić tempo.
+   - E01-P2-015, -016 — tekst nagrany po polsku, a SCEN mówi „po norwesku — napisy polskie” (Q-06 planu); decyzja, czy zostaje.
+   - Śmiech Agi (UJ8-28, -29) i zabawa dziecka w tle — nie ma ich w audio; osobny dźwięk do przygotowania (płatny, nie robię).
+7. **Decyzje inscenizacyjne do akceptacji:** strony przy tablicy (Vera przy oknach, Marek przy blatach) i kamera tylko od
+   strony tablicy; połączenie UJ8-05/06 i nowe okno Marka 3,30–5,49; drzwi widoczne w UJ8-18 (albo wariant zastępczy);
+   kolory kredy (biała = Marek, żółta = Vera); kuchnia w lustrze; dzień w oknie kuchni (LK-07).
+
+## 6. Długości i koszt (Seedance 2.5 Flash 480p, ok. 0,0675 USD/s)
+
+| Ujęcie | Generować (s) | Koszt (USD) |
+|---|---|---|
+| UJ8-01 | 4 | 0,27 |
+| UJ8-02 | 4 | 0,27 |
+| UJ8-03 | 14 | 0,95 |
+| UJ8-04 | 10 | 0,68 |
+| UJ8-05/06 | 7 | 0,47 |
+| UJ8-07 | 5 | 0,34 |
+| UJ8-08 | 5 | 0,34 |
+| UJ8-09 | 5 | 0,34 |
+| UJ8-10 | 11 | 0,74 |
+| UJ8-11 | 4 | 0,27 |
+| UJ8-12 | 6 | 0,41 |
+| UJ8-13 | 6 | 0,41 |
+| UJ8-14 | 4 | 0,27 |
+| UJ8-15 | 5 | 0,34 |
+| UJ8-16 | 7 | 0,47 |
+| UJ8-17 | 7 | 0,47 |
+| UJ8-18 | 5 | 0,34 |
+| UJ8-19 | 4 | 0,27 |
+| UJ8-20 | 4 | 0,27 |
+| UJ8-21 | 6 | 0,41 |
+| UJ8-22 | 6 | 0,41 |
+| UJ8-23 | 7 | 0,47 |
+| UJ8-24 | 4 | 0,27 |
+| UJ8-25 | 7 | 0,47 |
+| UJ8-26 | 5 | 0,34 |
+| UJ8-27 | 5 | 0,34 |
+| UJ8-28 | 7 | 0,47 |
+| UJ8-29 | 4 | 0,27 |
+| UJ8-30 | 4 | 0,27 |
+| **Razem wideo (29 klipów)** | **172 s** | **ok. 11,61 USD** |
+| w tym laboratorium (UJ8-01…19, 18 klipów) | 113 s | ok. 7,63 USD |
+| w tym kuchnia (UJ8-20…30, 11 klipów) | 59 s | ok. 3,98 USD |
+| Obrazy przygotowawcze (sek. 5, pkt 1–4) | 21 obrazów | ok. 0,84 USD |
+| Referencje małej Agi (po zdjęciu blokady) | 4 obrazy | ok. 0,16 USD |
+
+Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne polecenie z kwotą. Kuchnia z Agą (UJ8-24…29)
+dopiero po referencji Agi.
+
+## 7. Kontrola każdego wygenerowanego ujęcia (zanim pokażę właścicielowi)
+
+1. Cały klip od 0 s w pełnej rozdzielczości, co 0,25 s; przy siadaniu, wstawaniu, chodzeniu i biegu dodatkowo 10 kl./s na
+   wycinku stóp.
+2. Stopy zawsze na podłodze; sylwetka nie nachodzi na krzesła, blat, stół, krzesełko dziecięce, kuchenkę, drzwi.
+3. Liczba osób = tyle, ile w karcie; nikt nie jest zdublowany; strony kadru zgodne z osią (Vera z lewej, Marek z prawej).
+4. Drzwi sali: zamknięte wszędzie poza UJ8-18; otwarcie i zamknięcie w UJ8-18 tam, gdzie w karcie; drzwi w korytarzyku
+   kuchni zawsze zamknięte; dźwięki nałożone na zmierzone klatki.
+5. Usta: pomiar na wycinku ust co 0,1 s; plik audio przesuwany do ruchu ust (bez ponownego generowania).
+6. Rekwizyty zgodne z tabelą w sek. 3 na początku i na końcu klipu (kreda w prawej ręce, łyżka w prawej ręce Very, wydruk).
+7. Tablica, kartki, wydruk: brak czytelnych liter i cyfr.
+8. Po miksie: strumień audio i poziom > -60 dB; tło bez buczenia (pasmo < 200 Hz).
