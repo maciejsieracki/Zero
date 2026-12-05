@@ -1,0 +1,39 @@
+{
+  "id": "M03_UW_KORYTARZ_WYDZIALU_widok_N",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "29e95d642e867e1692b3999402ac68c024e0465130b52d5fe41e0f7b2e74fa47",
+  "prompt_chars": 1349,
+  "reference_ids": [
+    "M03_UW_KORYTARZ_WYDZIALU_glowny"
+  ],
+  "references": [
+    {
+      "id": "M03_UW_KORYTARZ_WYDZIALU_glowny",
+      "sha256": "b620d55ff9f5f46ca5f0b8a4203787fb74f1ad0c3c8ae930639c30e6286e2220"
+    }
+  ],
+  "spec_hash": "0f555bf2933d252f8a961da6cac471c076155c95a259c4e28db5d196d0201edf",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M03_UW_KORYTARZ_WYDZIALU_widok_N.jpg",
+  "bytes": 396975,
+  "sha256": "599127628b76695c068863e82e2537f871313a05d7fc94e90e661fb9611ae472",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 22.797,
+  "reason": "referencja M03_UW_KORYTARZ_WYDZIALU_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:52:17Z"
+}
