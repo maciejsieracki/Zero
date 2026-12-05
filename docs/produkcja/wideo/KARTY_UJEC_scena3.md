@@ -281,3 +281,20 @@ Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne
 - Szelest karteczki 22,0 s i 23,2 s (UJ3-05): zastępczo wycinki `S2_raport_podanie` ×0,4 — docelowo osobny efekt.
 - Bez kroków, bez klików kapsla, bez śluzy (D-5/D-6), bez muzyki.
 - **Poprawka właściciela 2 („szept OK, ale bez dźwięków i szumu, jakby samochody za oknem”): tło laboratorium usunięte całkowicie.** Zostają tylko szept (33,5 s) i szelest karteczki (22,0 i 23,2 s); między nimi cisza cyfrowa.
+
+## Wynik generowania i montaż (2026-12-05)
+
+- **Koszt:** wideo 10 klipów, 52 s = 3,53 USD (Seedance 2.5 Flash 480p); obrazy Seedream (klatki, referencje, odrzucone) ok. 0,63 USD.
+- **Plik sceny:** `media/E01_ADAM_do_testow/E01_SCENA03_ADAM_Oslo_BSL4_T_minus_14.mp4` — 49,5 s, 854×480, 24 kl/s.
+  Skrypt: `media/scena3/montaz/zloz_scene3.sh`; dźwięk: `media/scena3/montaz/S3_audio_montaz_49_5s.wav`;
+  kontrola klatek co 0,5 s: `media/scena3/montaz/S3_kontrola_klatki_co_0_5s.jpg`.
+- **Oś montażu:** 01 0–4 | 02 4–7 | 03 7–15 | 04 15–18 („Adam” nakładką) | 05 18–27 | 06 27–30 | 07 30–33 (klip 1–4 s) |
+  08 33–36 (klip 1–4 s) | 09 36–41 | 10 41–47 + stopklatka pustego kadru 47–49,5 z napisem „T MINUS 14 DNI”.
+- **Dźwięk:** bez tła (cisza cyfrowa); szept „Już po wszystkim.” od 33,5 s (napis PL 33,5–35,3); szelest karteczki 22,5 i 23,25 s.
+  Pomiar: poza szeptem i szelestem -91 dB (cisza); szept max -9,8 dB.
+- **Weryfikacja klipów (co 0,25 s + zbliżenia):** 01, 02, 04, 06 statyczne; 03 profil w lewo; 05 marsz, karteczka 4,5 s,
+  przyklejona 5,25 s; 07 wejście z prawej, pochylenie przy boksie bez przenikania; 08 usta tylko 1,75–2,75 s klipu;
+  09 dwie dłonie, zakrętka zdjęta i założona; stopy na podłodze wszędzie.
+- **Odchylenie UJ3-10:** Vera zostaje przy boksie do ok. 2,5 s, ok. 3,0 s odwraca się przodem do kamery, wychodzi prawą
+  krawędzią dopiero ok. 5,5–5,75 s (karta: do 2,8 s). Rozwiązanie bez płatnej powtórki: stopklatka ostatniej klatki 2,5 s
+  pod napis. Powtórka klipu (6 s ≈ 0,41 USD) tylko na polecenie.
