@@ -63,6 +63,12 @@ Katalog archiwum: `/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013
 | Zxx / Kxx | zdarzenie / kwestia z listy w sek. 2 (podstawa kontroli pelnosci) |
 | U1...U5, BEAT n | numer ujecia w sekcji SCENA 6 rozpiski [ROZP] (U1-U5 wg jej podzialu na ujecia; ROZP L586, L595, L605, L618, L631) / numer beatu 7 s w [BEAT] (BEAT 0-13) |
 | PSE, ESA | nazwy wlasne tak, jak stoja w [SCEN] L532 i L570; rozwiniec w uzytych zrodlach nie ma i nie dopisuje ich (LK-11) |
+| POV | z ang. point of view: kadr z punktu widzenia (linii wzroku) postaci lub stanowiska, np. PK9-5 (sek. 6.2) |
+| W2 | oznaczenie wstawki medialnej T-7 (WSTAWKA MEDIALNA, SCEN L588) w wierszu AN1 L556 (`| 10 | W2 | L588 | T-7, SMS 18:23 |`); w tym pliku uzyty tylko w sek. 5.2 (wiersz o skoku oznaczen T-9 do T-7) |
+| T0 | dzien zero odliczania T MINUS wg AN1: dzien Sceny 14 (AN1 L30 "a na T0 pada „SIGNAL INTERRUPTED” (L1188)"); skrot z AN1, nie z tresci SCEN; uzyty w RZ-08 i Q-08 |
+| n/d | nie dotyczy: pole bez wartosci, bo ujecie jest bez mowy lub wiersz zbiorczy nie ma takiej wartosci (tabele sek. 4.1 i 4.2) |
+| P2 | SCENA P2, blok przeszlosci w SCEN (naglowek SCEN L427), poprzedza SCENE 6 w kolejnosci scenariusza |
+| ID, TV, API, MCP | identyfikator (pole naglowka sek. 1) / telewizja (TV: w cytatach z [PRZ] i [DZW], sek. 5.2) / interfejs programistyczny (API) / protokol narzedzi (MCP); API i MCP wystepuja tylko w zdaniu, ze ich nie wywolano |
 | EN / PL / L / P | angielski / polski / lewa / prawa strona od strony kamery (widza) |
 | CUT, SFX, INT., T MINUS n DNI, T-n | ciecie (zmiana ujecia bez efektu) / efekt dzwiekowy / wnetrze (z naglowka sceny) / odliczanie do wydarzenia fabularnego wg [SCEN] (np. T-7 = T MINUS 7 DNI) |
 | ECHO-nnn, G1...G7, ABC | numer decyzji wlasciciela w `autobot/DECYZJE.md` / granice nienaruszalne w `autobot/WYBORY_TRWALE.md` (uzyte: G2 tresci dialogow nie zmieniamy samowolnie, G3 kanon rozstrzyga wylacznie wlasciciel, G4 backup przed zmiana scenariusza, G7 poza zakresem E03 i pliki spoza allowlisty) / pytanie z trzema wariantami A, B, C |

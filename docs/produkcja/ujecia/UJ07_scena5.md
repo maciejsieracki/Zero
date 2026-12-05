@@ -1,6 +1,6 @@
 # ZERO — E01 ADAM — SCENA 5 — podzial na ujecia (UJ07)
 
-Temat: ZERO-UJECIA-006-scena-05 (ECHO-044). Rola: Operator, runda 3 z 3 (poprawki wg werdyktu NAPRAW: spojnosc UJ7-04, okno mowy K07, rozbieznosc przejscia Scena 5 -> P2 jako RZ-17; pozostala tresc ujec bez zmian; poprawka P-1 dotyczy rejestru poza ta allowlista; model Sonnet 5.5, ECHO-042). Data: 2026-11-28.
+Temat: ZERO-UJECIA-006-scena-05 (ECHO-044). Rola: Operator (model Sonnet 5.5, ECHO-042). Data: 2026-11-28.
 Status: plan podzialu na ujecia w sekundach (ms zostaja na pozniej, ECHO-044 pkt 4) z warstwa wykonania aktorskiego (ECHO-047). Niczego nie wygenerowano, nie wywolano API ani MCP, nie zalozono kont ani kluczy. Brak rankingu i wyboru narzedzia w tym pliku (ECHO-027); ujecia sa niezalezne od narzedzia (ECHO-046 pkt 4); decyzja wlasciciela o narzedziu docelowym (Seedance 2.5, ECHO-048 pkt 16A) jest tylko odnotowana w sek. 1.2 i Q-12.
 
 **Zastrzezenie nadrzedne.** Kanon tresci = scenariusz E01 (rzad 1). Polskie kwestie sa przepisane doslownie (G2). Angielskie brzmienie kwestii jest wylacznie PROPOZYCJA (ECHO-003). Wszystko, czego nie ma w scenariuszu (kadry bez postaci, przejscia, oddech, pauzy, pozycje L/P, dzwieki zdarzen, mikroreakcje z beatow, glos, akcent i mimika), jest oznaczone PROPOZYCJA, ZALOZENIE albo znacznikiem zrodla rzedu 4 i nie jest kanonem (G3). Czasy sa policzone z tresci i z rozpiski, nie dociagniete do czasu deklarowanego; rozbieznosc jest jawna (sek. 4.4 i 7). Scenariusz tej sekwencji nie zawiera tresci na 2 min, a ten plik jej nie wymysla.
@@ -17,7 +17,7 @@ Status: plan podzialu na ujecia w sekundach (ms zostaja na pozniej, ECHO-044 pkt
 | Data | 2026-11-28 (data zlecenia; zrodla i liczby sprawdzone ponownie 2026-12-03) |
 | Sekwencja | SCENA 5, odcinek E01 ADAM (SCEN L369-L419; L420-L421 puste); w kolejnosci scenariusza po WSTAWCE MEDIALNEJ T-10 (SCEN L351-L366), przed BLOKIEM PRZESZLOSCI (2) i SCENA P2 (SCEN L423-L427) |
 | Miejsce | INT. CENTRUM PSE -- POPOŁUDNIE; znacznik czasu T MINUS 9 DNI (SCEN L370-L371), bez napisu ekranowego w scenariuszu |
-| Postacie w sekwencji | Marta Kowalska, 38 lat (SCEN L33; jedyna postac widoczna w kadrze); Marcin, glos przez radio, poza kadrem (SCEN L376; BEAT L11: technik terenowy, "tylko glos, nie widac twarzy"); Karolina Kowalska, 19 lat, glos z telefonu, poza kadrem (SCEN L35, L388; BEAT L12); Michał wspomniany w kwestiach, nie pojawia sie (SCEN L389, L396); Aga adresatka SMS-a, nie pojawia sie (SCEN L416) |
+| Postacie w sekwencji | Marta Kowalska, 38 lat (SCEN L33; jedyna postac widoczna w kadrze); Marcin, glos przez radio, poza kadrem (SCEN L376; BEAT L11: technik terenowy, "tylko glos, nie widac twarzy"); Karolina Kowalska, 19 lat, glos z telefonu, poza kadrem (SCEN L35, L388; BEAT L12); Michał wspomniany w kwestiach, nie pojawia sie (SCEN L389, L396); Aga adresatka SMS-a, nie pojawia sie (SCEN L416-L417) |
 | Czas wg scenariusza (etykieta CZAS) | `[CZAS: ok. 2 min]` (SCEN L369) = 120 s |
 | Czas wg tabeli rozpiski | 2 min 00 s = 120 s (ROZP L1527 oraz L480 "PRZYJĘTY CZAS SCENY 5: 120s = 2 min 00s"); suma ujec samej rozpiski: 59 s (ROZP L476) |
 | Czas wg ANALIZA-001 | 2 min = 120 s (AN1T L15; AN1 L553: start 15:15, koniec 17:15 wg kolejnosci pliku); PROPOZYCJA analizy: sc. 5 bez zmiany metrazu, z insertem Piotra (AN1 L638) |
@@ -37,6 +37,7 @@ Hierarchia (zlecenie): SCEN (rzad 1) > ECHO (decyzje wlasciciela) > dokumenty pr
 | AN3T | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/tabela_rozbieznosci.md` (rzad 4) | `34cf3a787b4a69ce4d9f0422cac8648596f25b955d0723bb18a37a2cbe47bd66` |
 | ROZP | archiwum `ZERO_produkcja_flow/ZERO_E01_rozpiska_sekundowa.md` (sekcja SCENA 5: L435-L480; tabela: L1527) | `27a985315822cba2c5387ab9fffa17f5346374d626308476e516dc9dc610c4d0` |
 | BEAT | archiwum `ZERO_produkcja_flow/ZERO_E01_Scena5_beaty_7s_ENG.md` (BEAT 0-13; w AN3: BS5) | `42b4908c41cc8604ee819e7641524daf6d7057116e84a3f81a1993fe41da8615` |
+| BW10 | archiwum `ZERO_produkcja_flow/ZERO_E01_Wstawka_T-10_beaty_7s_ENG.md` (beaty wstawki T-10; uzyty tylko jako odnosnik do wariantu kolejnosci w sek. 5.1 i Q-02) | `4dec337105296386387276b3cc07833a119e1f1571ac81c96ef6828da9257444` |
 | NOTA | archiwum `ZERO_E01_produkcja/01_nota_rezyserska.md` (tylko L10, jezyk kamery scen 1-6, oraz L28, zasada ciec miedzy blokami przeszlosci a terazniejszoscia; nie byla na liscie wejsc zlecenia, uzyta pomocniczo) | `a8d02ff0952ed38ea0ca6cdc95e557179f46a9b2e13b6abfad2914b69ec4f774` |
 | POST | `.../02_charakterystyki_postaci.md` | `96db68af07fc1c25ada7bf4032b4bf57f315e7d3369b4c3974a28ef377434f12` |
 | OPIS | `.../03_opisy_wizualne_scen.md` (identyczny hash z kopia wgrana przez wlasciciela) | `36b4c783dec70dfa7889f3fc9db1d137bf9bb361fc4830fb0da1c92cc6431492` |
@@ -50,7 +51,7 @@ Hierarchia (zlecenie): SCEN (rzad 1) > ECHO (decyzje wlasciciela) > dokumenty pr
 | PROD2 | `docs/produkcja/ZERO-PROD-002-scena1-kling/scena1_kling.md` (wzor formatu ujec) | `9f1cc804ecbfcdba3ad58236a0d789012d899c184b00b4e723880fc8c932dda2` |
 | ECHO | `autobot/DECYZJE.md` (uzyte tutaj: ECHO-003, 027, 041, 042, 044, 046, 047, 048; plik zywy, hash z chwili weryfikacji) | `ab5e996342eeec12b140e6bafc550de9ed73349be6a33e0ab8517d80db32cf1e` |
 
-Katalog archiwum: `/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/zero-extract/Zero/ZERO_DO_PRZENIESIENIA/` (poza repozytorium; tylko odczyt); skroty ROZP i BEAT = podkatalog `ZERO_produkcja_flow/`, skroty NOTA, POST...POD i TECH = podkatalog `ZERO_E01_produkcja/`. Pliki 03-07 z archiwum i wgrane przez wlasciciela (`/root/.claude/uploads/3337db06-529b-5b00-81d6-a0a7013a451d/`) maja identyczne SHA-256 (porownane). Numery linii pochodza z tych plikow; cytaty z rzedu 1 zachowuja diakrytyki.
+Katalog archiwum: `/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/zero-extract/Zero/ZERO_DO_PRZENIESIENIA/` (poza repozytorium; tylko odczyt); skroty ROZP, BEAT i BW10 = podkatalog `ZERO_produkcja_flow/`, skroty NOTA, POST...POD i TECH = podkatalog `ZERO_E01_produkcja/`. Pliki 03-07 z archiwum i wgrane przez wlasciciela (`/root/.claude/uploads/3337db06-529b-5b00-81d6-a0a7013a451d/`) maja identyczne SHA-256 (porownane). Numery linii pochodza z tych plikow; cytaty z rzedu 1 zachowuja diakrytyki.
 
 ### 1.2 Znaczniki pochodzenia i konwencje
 
