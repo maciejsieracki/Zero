@@ -47,60 +47,88 @@ S = [
   'sobie.} From 3.97 to the end his mouth is closed, he keeps looking to the right. ' + LIP),
  ('S2-C', '14.17-18.62', 1.0, 6, [M, ML, L('widok_N')], [AM],
   MT + 'is Image 1 and Image 2. MEDIUM SHOT of Marta on the RIGHT side of the frame at her desk, seen from the front '
-  'left; the camera slowly pushes in from medium shot to medium close-up. From 0 to 1.6 s she lowers herself onto her '
-  'office chair and sits down, puts the takeaway coffee cup on the desk and lets the small backpack slide from her '
-  'shoulder onto the back of the chair; her eyes stay on the tablet the whole time. Timeline: from 0 to 1.20 nobody '
-  'speaks. Speaking window 1.20 to 5.25 Marta (voice of Audio 1), calm and matter-of-fact, not looking up from the '
-  'tablet, says {Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?} From 5.25 to the end her mouth is closed. ' + LIP),
+  'left; the camera slowly pushes in from medium shot to medium close-up. START STATE: Marta stands right next to her '
+  'own office chair (the chair is pulled out from the desk and stays in place, it does not roll), takeaway coffee cup in '
+  'her RIGHT hand, tablet in her LEFT hand, small backpack on her right shoulder. STAGING second by second: 0.0-0.4 s '
+  'she puts the coffee cup down on the desk with her right hand; 0.4-0.9 s she slips the backpack off her shoulder with '
+  'the right hand and hangs it on the back of the chair; 0.9-1.6 s she sits down calmly on that chair, tablet held in '
+  'both hands in front of her; from 1.6 s to the end she sits still, eyes on the tablet, coffee on the desk, backpack on '
+  'the chair back. Her eyes stay on the tablet the whole time. Timeline: from 0 to 1.20 nobody speaks, mouth closed. '
+  'Speaking window 1.20 to 5.25 Marta (voice of Audio 1), calm and matter-of-fact, not looking up from the tablet, says '
+  '{Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?} From 5.25 to the end her mouth is closed. ' + LIP + 'NEVER: no door of any kind is opened or closed in this clip, nobody runs, nobody enters or leaves the frame unless written above, no props appear or disappear, no extra hands. '
+),
  ('S2-D', '18.62-23.3', 1.0, 6, [T, M, L('widok_E')], [AT],
-  TM + 'is Image 1, ' + MT + 'is Image 2. TWO-SHOT from the side: Tomek stands on the LEFT next to the desk, Marta sits '
-  'on the RIGHT at her desk looking at her tablet (coffee cup on the desk, backpack on the chair back); slow lateral '
-  'camera dolly along the desk, sunlight from the big windows behind. Timeline: from 0 to 1.20 nobody speaks. Speaking '
-  'window 1.20 to 2.51 Tomek (voice of Audio 1; Marta does NOT speak in this clip), short, says {Od siódmej.} After that '
-  'nobody speaks; at about 3.5 s Marta nods slightly without looking up; both mouths closed until the end. ' + LIP),
+  TM + 'is Image 1, ' + MT + 'is Image 2. TWO-SHOT from the side: Tomek stands on the LEFT next to the desk holding a '
+  'few printed pages, Marta sits on the RIGHT on her office chair at her desk looking at her tablet held in both hands '
+  '(coffee cup on the desk, backpack hanging on the back of her chair); slow lateral camera dolly along the desk, '
+  'sunlight from the big windows behind. Both stay in place the whole clip (nobody stands up, nobody walks). Timeline: '
+  'from 0 to 1.20 nobody speaks. Speaking window 1.20 to 2.51 Tomek (voice of Audio 1; Marta does NOT speak in this '
+  'clip), short, says {Od siódmej.} After that nobody speaks; at about 3.5 s Marta nods slightly without looking up; '
+  'both mouths closed until the end. ' + LIP + 'NEVER: no door of any kind is opened or closed in this clip, nobody runs, nobody enters or leaves the frame unless written above, no props appear or disappear, no extra hands. '
+),
  ('S2-E', '23.3-26.1', 1.0, 4, [M, ML, L('widok_W')], [AM],
-  MT + 'is Image 1 and Image 2. CLOSE-UP of Marta\'s face, three-quarter from the left, on the RIGHT of the frame, soft '
-  'light of the monitor on her face, very slow push-in. At 0.9 s she raises her eyes from the tablet and looks to the '
-  'LEFT toward Tomek (off-screen). Timeline: from 0 to 1.20 nobody speaks. Speaking window 1.20 to 3.63 Marta (voice '
-  'of Audio 1) says {To czekamy na raport. Co innego?} From 3.63 to the end her mouth is closed. ' + LIP),
+  MT + 'is Image 1 and Image 2. CLOSE-UP of Marta\'s face, three-quarter from the left, on the RIGHT of the frame, '
+  'seated, soft light of the monitor on her face, very slow push-in. STAGING: 0-0.9 s eyes down on the tablet; at 0.9 s '
+  'she raises her eyes and looks to the LEFT toward Tomek (off-screen) and keeps looking at him while speaking; after '
+  'the line she lowers her eyes back to the tablet. Timeline: from 0 to 1.20 nobody speaks. Speaking window 1.20 to '
+  '3.63 Marta (voice of Audio 1) says {To czekamy na raport. Co innego?} From 3.63 to the end her mouth is closed. ' + LIP + 'NEVER: no door of any kind is opened or closed in this clip, nobody runs, nobody enters or leaves the frame unless written above, no props appear or disappear, no extra hands. '
+),
  ('S2-F', '26.1-29.2', 1.0, 5, [T, TR, L('widok_N')], [AT],
   TM + 'is Image 1 and Image 2. MEDIUM SHOT of Tomek from a low angle (camera at desk height, looking slightly up), '
-  'Tomek on the LEFT of the frame looking to the RIGHT, the green wall screen with the map of Poland and the ceiling '
-  'behind him; static camera. He shrugs lightly and smiles. Timeline: from 0 to 1.23 nobody speaks. Speaking window '
-  '1.23 to 3.82 Tomek (voice of Audio 1), relaxed, says {Nic pilnego. Normalna środa.} From 3.82 to the end his mouth '
-  'is closed. ' + LIP),
+  'Tomek standing on the LEFT of the frame looking to the RIGHT, holding a few printed pages in one hand, the green wall '
+  'screen with the map of Poland and the ceiling behind him; static camera. STAGING: 0-1.2 s still, looking right; at '
+  'about 1.1 s a light shrug and a small smile; he does not walk. The map stays GREEN the whole time. Timeline: from 0 '
+  'to 1.23 nobody speaks. Speaking window 1.23 to 3.82 Tomek (voice of Audio 1), relaxed, says {Nic pilnego. Normalna '
+  'środa.} From 3.82 to the end his mouth is closed. ' + LIP + 'NEVER: no door of any kind is opened or closed in this clip, nobody runs, nobody enters or leaves the frame unless written above, no props appear or disappear, no extra hands. '
+),
  ('S2-G', '29.2-34.0', 0, 5, [M, L('glowny')], [],
-  'INSERT, top-down close shot of Marta\'s desk: a few printed reports, her takeaway coffee cup, her tablet, and between '
-  'them a flat YELLOW HARDCOVER FOLDER lying flat, half covered by papers. Slow push-in toward the yellow folder from 0 '
-  'to 3.5 s. At about 3.5 s Marta\'s hand (Image 1, dark charcoal jacket sleeve) enters from the RIGHT, slides the '
-  'papers aside and picks up the yellow folder. The folder has no text, no label. ' + SIL),
+  'INSERT, top-down close shot of Marta\'s desk: a few printed reports, her takeaway coffee cup, her tablet lying on '
+  'the desk, and between them a flat YELLOW HARDCOVER FOLDER lying flat, half covered by papers. START STATE: only the '
+  'desk and these objects, no hands. STAGING: 0-3.5 s slow push-in toward the yellow folder, nothing moves; at 3.5 s '
+  'ONE hand of Marta (Image 1, dark charcoal jacket sleeve) enters from the RIGHT edge; 3.5-4.2 s it slides the papers '
+  'aside; 4.2-5.0 s it picks up the yellow folder and lifts it slightly. Coffee cup and tablet stay where they are. The '
+  'folder has no text, no label. Only one hand in the frame. ' + SIL
+),
  ('S2-H', '34.0-38.7', 0, 5, [M, T, L('glowny')], [],
-  MT + 'is Image 1, ' + TM + 'is Image 2. MEDIUM SHOT, the camera follows Marta from the side (tracking shot) as she '
-  'walks, without the backpack, from her desk to the tall grey metal cabinet by the wall (the cabinet from the location '
-  'image), holding the yellow hardcover folder. At about 1.0 s she opens the cabinet door, puts the yellow folder '
-  'inside, and closes the door between 1.6 and 3.6 s. At about 4.0 s Tomek steps into the frame from the LEFT and hands '
-  'her a few printed pages (a report); she takes them at 4.4 s with a short nod. ' + SIL),
+  MT + 'is Image 1, ' + TM + 'is Image 2. MEDIUM SHOT, the camera follows Marta from the side (tracking shot). The tall '
+  'grey metal cabinet by the wall is exactly the one from the location image; it has ONE hinged door that is CLOSED at '
+  'the start. START STATE: Marta stands by her desk, without the backpack, holding the yellow hardcover folder in her '
+  'RIGHT hand. STAGING second by second: 0-0.9 s she walks calmly (not fast) to the cabinet; 0.9-1.5 s with her LEFT '
+  'hand she pulls the cabinet door OPEN (it swings open toward her); 1.5-2.4 s she puts the yellow folder on a shelf '
+  'inside; 2.4-3.6 s she pushes the cabinet door CLOSED with her left hand, the door is fully shut at 3.6 s and stays '
+  'shut; at about 4.0 s Tomek steps into the frame from the LEFT and hands her a few printed pages (a report); she takes '
+  'them with her right hand at 4.4 s with a short nod. Nobody speaks, all mouths stay closed. No other door is opened. ' + SIL
+),
  ('S2-I', '38.7-46.3', 1.0, 9, [M, T, L('widok_S')], [AM],
-  MT + 'is Image 1, ' + TM + 'is Image 2. Near the glass exit door of the control room. From 0 to 1.0 s Marta walks '
-  'toward the exit with the printed report in her hand (no backpack, no tablet); Tomek stands by the door on the LEFT. '
-  'At about 1.0 s she stops beside him, on the RIGHT, and turns her head to him; the camera settles into a medium '
-  'two-shot over Tomek\'s left shoulder (his shoulder in the left foreground) onto Marta\'s face. Timeline: from 0 to '
-  '1.30 nobody speaks. Speaking window 1.30 to 8.38 Marta (voice of Audio 1), casually, as if in passing, says '
-  '{Słuchaj — ta koleżanka Agi Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?} Tomek listens with his '
-  'mouth closed the whole time, slightly puzzled. From 8.38 to the end both mouths closed. ' + LIP),
+  MT + 'is Image 1, ' + TM + 'is Image 2. Near the glass exit door of the control room; the glass door stays CLOSED for '
+  'the whole clip and nobody touches it, nobody goes through it. START STATE: Tomek stands by the closed glass door on '
+  'the LEFT with empty hands; Marta walks toward him from the right holding the printed report in her right hand (no '
+  'backpack, no tablet, no coffee). STAGING: 0-1.0 s Marta walks slowly toward Tomek; at 1.0 s she stops beside him, on '
+  'the RIGHT, and turns her head to him; the camera settles into a medium two-shot over Tomek\'s left shoulder (his '
+  'shoulder in the left foreground) onto Marta\'s face; both then stand still. Timeline: from 0 to 1.30 nobody speaks. '
+  'Speaking window 1.30 to 8.38 Marta (voice of Audio 1), casually, as if in passing, says {Słuchaj — ta koleżanka Agi '
+  'Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?} Tomek listens with his mouth closed the whole time, '
+  'slightly puzzled. From 8.38 to the end both mouths closed. ' + LIP
+),
  ('S2-J', '46.3-51.2', 1.0, 6, [T, M, L('widok_S')], [AT, AM],
   TM + 'is Image 1, ' + MT + 'is Image 2. Reverse angle by the glass exit door: OVER MARTA\'S RIGHT SHOULDER (her '
-  'shoulder in the right foreground) onto Tomek\'s face on the LEFT, medium close, static camera. Timeline: from 0 to '
-  '1.18 nobody speaks. Speaking window 1.18 to 2.17 Tomek (Image 1, voice of Audio 1), not understanding, says {Co?} '
-  'Speaking window 2.57 to 5.58 Marta (Image 2, voice of Audio 2), waving it off with a small smile and turning away, '
-  'says {Nieważne, za dużo na głowie. Idę do sali.} At about 5.6 s Marta walks out of the frame to the RIGHT; Tomek '
-  'stays by the door, mouth closed. ' + LIP),
+  'shoulder in the right foreground) onto Tomek\'s face on the LEFT, medium close, static camera. The glass exit door '
+  'stays CLOSED for the whole clip, nobody touches it and nobody goes through it. Marta holds the printed report. '
+  'Timeline: from 0 to 1.18 nobody speaks. Speaking window 1.18 to 2.17 Tomek (Image 1, voice of Audio 1), not '
+  'understanding, says {Co?} Speaking window 2.57 to 5.58 Marta (Image 2, voice of Audio 2), waving it off with a small '
+  'smile, says {Nieważne, za dużo na głowie. Idę do sali.} STAGING: at about 5.0 s she starts to turn away; at about 5.6 '
+  's she walks calmly (not fast) out of the frame to the RIGHT, back INTO the control room (NOT through the door); Tomek '
+  'stays by the closed door alone, mouth closed, until the end. ' + LIP
+),
  ('S2-L', '51.2-61.0', 0, 10, [M, L('glowny')], [],
   MT + 'is Image 1. WIDE HIGH SHOT of the whole control room, the camera slowly pulls back and rises during the whole '
-  'clip. Marta, holding the printed report, walks between the desks back to her own desk (her backpack still hangs on '
-  'her chair, her coffee cup on the desk), sits down on her chair at about 5.8 s and turns to her monitors. Operators '
-  'keep working calmly, the huge wall screen with the GREEN calm map of Poland dominates the frame. An ordinary '
-  'Wednesday. Marta stays visible, small, at her desk until the last frame. ' + SIL),
+  'clip. START STATE: Marta walks between the desks holding the printed report; her backpack hangs on her empty chair '
+  'and her coffee cup stands on her desk. STAGING: 0-5.0 s she walks calmly (not fast) between the desks to her own '
+  'desk; 5.0-5.8 s she sits down on her own chair (the chair stays in place); from 5.8 s she puts the report on the '
+  'desk and turns to her monitors, staying seated to the end. Operators keep working calmly, the huge wall screen with '
+  'the GREEN calm map of Poland dominates the frame. Marta stays visible, small, at her desk until the last frame. No '
+  'door is opened, nobody enters or leaves the room. ' + SIL
+),
 ]
 clips = []
 for cid, czas, zapas, dur, imgs, aud, body in S:

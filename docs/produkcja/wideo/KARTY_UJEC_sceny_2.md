@@ -52,3 +52,19 @@ Wspólne: sala jak na referencji `M02_PSE_SALA_PL_*` (biurka, monitory, okna, su
 
 - Nowy klip S2-A (0,6753 USD), prompt z jawną akcją drzwi. Odczyt z klatek: drzwi zamknięte na starcie; ok. 5,2 s Marta za szybą łapie klamkę; 5,6–6,2 s otwiera; 6,6 s jest w środku; 8,0–8,6 s domyka drzwi ręką za sobą.
 - Dźwięk: `S2_drzwi_otwarcie.mp3` (klik klamki na 5,6 s), `S2_drzwi_zamkniecie.mp3` (zatrzask ok. 8,6 s), oba ×0,2 (szczyt poniżej głosu); tło biura jak wyżej; bez kroków. Stary `S2_drzwi_szklane.mp3` nieużywany.
+
+## Scenografia sekunda po sekundzie C–L (przegląd przed generowaniem, 2026-12-05)
+
+Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); każdy prompt kończy lista „NIGDY” (żadne drzwi poza opisanymi, nikt nie biegnie, rekwizyty nie znikają).
+
+| Ujęcie | Ryzyko znalezione | Ustalenie w prompcie |
+|---|---|---|
+| C | siadanie (krzesło mogło odjechać/zniknąć), kolejność rąk z kawą, tabletem i plecakiem | start: stoi przy odsuniętym krześle, kawa w PRAWEJ, tablet w LEWEJ, plecak na ramieniu; 0,0–0,4 kawa na biurko; 0,4–0,9 plecak na oparcie; 0,9–1,6 siada; potem siedzi, wzrok w tablecie |
+| D | Marta mogła wstać / Tomek odejść | oboje na miejscach cały klip; Tomek z wydrukami, kawa i plecak bez zmian |
+| E | — | wzrok: w dół → 0,9 s na Tomka → po kwestii z powrotem w tablet |
+| F | mapa zmienia kolor, Tomek idzie | stoi, wydruki w ręce, wzruszenie ramion 1,1 s, mapa ZIELONA |
+| G | druga ręka, znikający tablet/kawa | tylko jedna dłoń z prawej od 3,5 s; 3,5–4,2 odsuwa papiery; 4,2–5,0 bierze teczkę |
+| H | **drzwiczki szafy** (jak drzwi w A) | szafa z JEDNYMI drzwiczkami, zamknięta na starcie; 0,9–1,5 otwiera LEWĄ ręką; 1,5–2,4 teczka na półkę; 2,4–3,6 zamyka, zamknięta do końca; 4,0 Tomek z lewej z raportem, 4,4 Marta bierze PRAWĄ. Dźwięk: otwarcie i zamknięcie szafy kładzione na klatki |
+| I | **szklane drzwi wyjściowe** w kadrze — ktoś mógł je otworzyć/przejść | drzwi ZAMKNIĘTE cały klip, nikt ich nie dotyka; Tomek z pustymi rękami, Marta z raportem |
+| J | Marta „wychodzi w prawo” — mogła wyjść przez drzwi | drzwi zamknięte; „Idę do sali” = odchodzi w prawo W GŁĄB SALI, NIE przez drzwi; spokojnie |
+| L | siadanie, plecak/kawa | plecak wisi na krześle, kawa na biurku; 0–5,0 idzie; 5,0–5,8 siada; raport na biurko. Dźwięk krzesła na klatki |
