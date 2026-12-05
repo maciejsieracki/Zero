@@ -42,3 +42,8 @@ Wspólne: sala jak na referencji `M02_PSE_SALA_PL_*` (biurka, monitory, okna, su
 1. Referencje sali z mapą Polski (5 obrazów) → sprawdzam (mapa, brak napisów, szafa, drzwi) → pokazuję.
 2. Ujęcia po jednym, w kolejności A, B, C…; każde: arkusz klatek co 0,8 s + ostatnia, oś (Tomek lewo/Marta prawo), mapa Polski, strój, rekwizyty, pomiar ust na zbliżeniach → pokazuję właścicielowi. Poprawiamy tylko wskazane ujęcie.
 3. Po akceptacji wszystkich: montaż (wycięcie zapasu), przesunięcie dźwięków krzesła i kroków wg klatek, plik `media/E01_ADAM_do_testow/E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4`.
+
+## Poprawka dźwięku po odsłuchu A+B (właściciel, 2026-12-05)
+
+- Tło sceny 2: zamiast `S6_tlo_PSE` (brzmiał jak transformator) — `media/elevenlabs_nowe/efekty/S2_tlo_dyspozytornia_biuro.mp3` (22 s: wentylatory komputerów, monitory, klawiatury, kliknięcia, cichy gwar biura), głośność ×2,8, ciągłe przez kolejne ujęcia (A: 0–10,04 s, B: 10,04–15,09 s; dalej zapętlone z przenikaniem).
+- Kroki Marty w A usunięte (idzie powoli — bez dźwięku butów). `S2_kroki_marty.mp3` i `S2_kroki_sala.mp3` nie są używane w scenie 2. Drzwi szklane zostają.
