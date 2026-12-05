@@ -1,0 +1,77 @@
+# ZERO E01 — Sceny 0, 1 i 2 (styl anime, najniższa jakość) — plan do akceptacji
+
+Stan: PROPOZYCJA do akceptacji właściciela. Nic płatnego nie zostało uruchomione.
+Data: 2026-12-05. Ustawienia (zgodnie z ECHO-081): Seedance 2.5 **Flash**, **480p**, 16:9, 24 kl./s, styl japońskiego anime.
+Cena odniesienia: pomiar z testu 1 = 1,1461 USD za 17 s (163 727 tokenów) = ok. 0,0674 USD/s.
+
+## Czym jest „Scena 0”
+Scenariusz nie ma Sceny 0. Rozumiem przez nią **czołówkę** (62 s, wspólna dla E01–E03; plik `ZERO_VEO3_INTRO_czolowka_ENG.md` z archiwum), bez dialogów. Do potwierdzenia przez właściciela.
+
+## Scena 0 — czołówka (62 s: 46 s do wygenerowania + 16 s kart czarnych i napisów)
+
+| Klip | Czas w czołówce | Treść | Generowanie |
+|---|---|---|---|
+| S0-00 | 0–4 s | czerń, cisza, pierwsza nuta fortepianu | ffmpeg (czarna klatka), bez Seedance |
+| S0-01 | 4–10 s (6 s) | krzesło przy stole, kubek kawy, kurtka | Seedance, text-to-video, dźwięk z tłem |
+| S0-02 | 10–16 s (6 s) | telefon z czarnym ekranem na blacie | Seedance, j.w. |
+| S0-03 | 16–22 s (6 s) | pusty murek, Nowy Świat | Seedance + referencja M01 (mur/murek) |
+| S0-04 | 22–28 s (6 s) | żółty sweter na fotelu | Seedance, j.w. |
+| S0-05 | 28–34 s (6 s) | żółta teczka na biurku | Seedance, j.w. |
+| S0-06 | 34–41 s (7 s) | mapa sieci energetycznej (abstrakcyjna) | Seedance, j.w. |
+| S0-07 | 41–50 s (9 s) | pusta ulica Warszawy, szerokie ujęcie, wejście tytułu ZERO | Seedance + referencja M01 |
+| S0-08..10 | 50–62 s | czerń z tytułem ZERO, cisza, karta „A D A M” | ffmpeg (napisy z czcionką serif), bez Seedance |
+
+Napisy produkcyjne i tytuły dodaję w ffmpeg (zgodnie z plikiem czołówki: nie generować tekstu w wideo).
+Dźwięk: „raz z tłem” = Seedance generuje ambient razem z obrazem (bez mowy), zostawiam go. Motyw fortepianowy i pad syntezatora **nie są** generowane teraz (muzyka to osobna decyzja).
+Pliki Seedance łączą się w jedno ujęcie bez przerw, a A/B z pliku czołówki są scalone w jeden klip.
+Do wygenerowania: 46 s, ok. 3,1 USD.
+
+## Scena 1 — Nowy Świat / murek (plan ujęć z `scena1_kling.md`: 75 s; długości zmienione tylko tam, gdzie wymaga tego audio lub minimum Flasha 4 s)
+
+Uwaga o czasie: nagłówek scenariusza podaje ok. 3,5 min, ale plan ujęć (K01–K08) i same kwestie mieszczą się w ok. 75–80 s. Brakujące ok. 135 s to montaż miejski, którego scenariusz nie rozpisuje (decyzja P-1 w planie). Robię wersję 75–80 s.
+
+| Klip | Długość | Treść | Referencje obrazowe | Kwestie (pliki ElevenLabs z historii) |
+|---|---|---|---|---|
+| K01 | 9 s | Nowy Świat z góry, kamera schodzi do ulicy | M01 (widok N) | brak mowy, tylko ambient |
+| K02 | 6 s | dwójka na murku, plan średni (Michał LEWA, Karolina PRAWA) | MICHAL_22, KAROLINA_19, M01 | brak mowy |
+| K03 | 4 s (w planie 3 s) | insert: sweter z dinozaurem | MICHAL_22 (sweter) | brak mowy |
+| K04 | 20 s | dialog o swetrze | MICHAL_22, KAROLINA_19, M01 | 006 Karolina, 008 Michał, 012 Karolina, 016 Michał |
+| K05 | 22 s (w planie 19 s) | telefon od mamy | j.w. | 005 „Moja mama.”, 014 „Odbierz, odbierz.”, 011 Karolina, 018 Marta (telefon), 013 Karolina, 010 Marta (telefon) |
+| K06 | 8 s | rytuał: kawa po wykładzie | j.w. | 009 Michał, 017 Karolina |
+| K07 | 5 s | plan szeroki, idą do budynku | j.w. | brak mowy |
+| K08 | 5 s | pusty murek | M01 | brak mowy |
+
+Razem do wygenerowania: 79 s, ok. 5,3 USD. Wszystkie 12 kwestii ze scenariusza już mam w ElevenLabs (nie generuję nowych głosów).
+K05 wydłużony do 22 s, bo kwestie z ElevenLabs trwają łącznie ok. 16 s i potrzebują przerw na odebranie telefonu.
+
+## Scena 2 — Centrum Dyspozytorskie PSE (plan ujęć `UJ02_scena2.md`: 60 s)
+
+Ujęcia UJ2-01..13 zgrupowane w klipy po min. 4 s (Flash).
+
+| Klip | Ujęcia | Długość | Treść | Referencje | Kwestie (pliki ElevenLabs) |
+|---|---|---|---|---|---|
+| S2-A | UJ2-01..02 | 10 s | Marta wchodzi na salę, mapa sieci na telebimie | MARTA_38, M02_PSE_SALA | brak mowy |
+| S2-B | UJ2-03..05 | 13 s | Tomek i Marta: „Rogowiec”, „Mamy Marcina?”, „Od siódmej” | MARTA_38, TOMEK_35, M02 | 022 Tomek, 028 Marta, 021 Tomek |
+| S2-C | UJ2-06..07 | 8 s | „To czekamy na raport”, „Nic pilnego. Normalna środa.” | j.w. | 024 Marta, 030 Tomek |
+| S2-D | UJ2-08..09 | 7 s | żółta teczka na biurku, Marta odkłada ją do szafy | MARTA_38, M02 | brak mowy |
+| S2-E | UJ2-10..12 | 18 s (w planie 17 s) | przy wyjściu: pytanie o koleżankę Agi, „Co?”, „Nieważne…” | j.w. | 026 Marta (7,1 s), 031 Tomek, 023 Marta |
+| S2-F | UJ2-13 | 5 s | szeroki plan sali, Marta siada | M02 | brak mowy |
+
+Razem do wygenerowania: 61 s, ok. 4,1 USD. Pliki 025, 027, 029, 032 to narracja didaskaliów (z audiobooka), nie wchodzą do filmu.
+
+## Sposób wykonania (jak w teście 1, który właściciel ocenił jako „super”)
+1. Klipy w Seedance Flash 480p: obrazy referencyjne (postacie, miejsce) + opis ujęcia w stylu anime.
+   Dla ujęć z mową zachowuję recepturę testu 1 (referencja audio z ElevenLabs użyta tylko dla rytmu mówienia).
+2. Dźwięk Seedance usuwam z klipów z mową; kwestie z ElevenLabs nakładam w ffmpeg w miejsca, w których w wideo faktycznie padają głosy (wykrywanie po ciszach).
+3. Klipy bez mowy zachowują ambient Seedance.
+4. Sklejam klipy w sceny, a sceny w jeden plik (ffmpeg, bez ponownego kodowania, jeśli parametry są te same).
+
+## Koszt i ograniczenie
+- Jeden przebieg: 46 + 79 + 61 = 186 s ≈ **12,5 USD** (Flash 480p, 0,0674 USD/s).
+- Z poprawkami (zakładam ok. 1,5 generacji na klip): ok. **19 USD**. Proponowany limit: **20 USD**.
+- Wcześniejsze szacunki ECHO-081 (20/31/46 USD) zakładały 5 min (3,5+1,5), a plany ujęć mają 2,3 min.
+
+## Czego nie robię teraz
+- Muzyka (fortepian, pad), ambient z ElevenLabs Sound Effects dla Scen 1–2 (do decyzji właściciela).
+- Lip Sync w ElevenLabs (odrzucony przez właściciela po teście 1).
+- Sceny po Scenie 2 — kolejna do wyboru po akceptacji tej trójki (propozycja: blok przeszłości P1, 4 min; potem Scena 3 Oslo).
