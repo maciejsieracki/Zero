@@ -44,7 +44,7 @@ V4_MODELS = ("eleven_v4", "eleven_v4_turbo")
 V4_ALLOWED_SETTINGS = ("stability", "similarity_boost", "clone_strength")
 ALL_SETTINGS = ("stability", "similarity_boost", "style", "speed", "use_speaker_boost",
                 "clone_strength")
-SAFE_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+SAFE_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*\Z")  # \Z: bez konczacego "\n"
 SAFE_VOICE = re.compile(r"^[A-Za-z0-9_-]+$")
 OUTPUT_FORMAT_RE = re.compile(r"^(mp3|opus|pcm|wav|ulaw|alaw)_\d+(_\d+)?$")
 EST_CHARS_PER_S = 14.0  # WYLICZENIE robocze (dry-run bez MP3), NIEPOTWIERDZONE

@@ -953,6 +953,159 @@ class TestKlip(Base):
         code, out, err = self.run_cli("tts", self.write_spec(good, "kw_ok.json"), "--all")
         self.assertEqual(code, 0, out + err)
 
+    # ----- poprawka rundy 4 (E-3-1): --name i --task-id nie wychodza poza --out -----
+
+    def seed_task(self, tid="t1"):
+        STATE.tasks[tid] = {"seq": ["succeeded"], "polls": 0, "scenario": "ok", "deleted": False,
+                            "cancelled": False,
+                            "body": {"model": "dreamina-seedance-2-5-260628", "resolution": "480p",
+                                     "duration": 4}}
+
+    def files_under(self, root):
+        found = []
+        for dp, _, fns in os.walk(root):
+            found.extend(os.path.relpath(os.path.join(dp, f), root) for f in fns)
+        return sorted(found)
+
+    def test_task_id_name_cannot_escape_out_dir(self):
+        """E-3-1: dokladnie scenariusz zarzutu (--task-id t1 --name ../../../escaped
+        --out <TMP>/base/a/b/out) konczy sie kodem 2, bez zapisu i bez wywolania API."""
+        self.seed_task()
+        base = os.path.join(self.tmp, "base")
+        out = os.path.join(base, "a", "b", "out")
+        before = self.files_under(self.tmp)
+        code, o, e = self.run_cli("pobierz", "--task-id", "t1", "--name", "../../../escaped",
+                                  "--execute", "--out", out)
+        self.assertEqual(code, 2, o + e)
+        self.assertIn("--name", o + e)
+        self.assertNotIn("Traceback", o + e)
+        self.assertEqual(self.files_under(self.tmp), before)
+        self.assertFalse(os.path.exists(os.path.join(base, "a", "escaped")))
+        self.assertFalse(os.path.exists(out))
+        self.assertEqual(STATE.count("GET", "/api/v3/contents"), 0)
+        self.assertEqual(STATE.download_hits, [])
+
+    def test_task_id_name_rejects_all_unsafe_forms_in_every_command(self):
+        """E-3-1: '..', ukosniki, sciezka bezwzgledna, odwrotny ukosnik, spacja, nowa linia,
+        pusta nazwa: --name i --task-id odrzucone (kod 2) w pobierz/status/anuluj,
+        w dry-run i z --execute; nic nie powstaje poza --out i nic nie idzie do API."""
+        self.seed_task()
+        outside = os.path.join(self.tmp, "poza")
+        bad_names = ("../../../escaped", "..", ".", "../x", "a/b", "a\\b", outside, "/tmp/x",
+                     "ze spacja", "x\n", "", ".ukryty", "%2e%2e")
+        before = self.files_under(self.tmp)
+        for cmd in ("pobierz", "status", "anuluj"):
+            for extra in ((), ("--execute",)):
+                for bad in bad_names:
+                    code, o, e = self.run_cli(cmd, "--task-id", "t1", "--name", bad, *extra)
+                    self.assertEqual(code, 2, f"{cmd} {extra} --name {bad!r}: {o}{e}")
+                    self.assertIn("--name", o + e)
+                    self.assertNotIn("Traceback", o + e)
+                for bad in bad_names[:-1]:
+                    if bad == "":
+                        continue
+                    code, o, e = self.run_cli(cmd, "--task-id", bad, *extra)
+                    self.assertEqual(code, 2, f"{cmd} {extra} --task-id {bad!r}: {o}{e}")
+                    self.assertIn("--task-id", o + e)
+                    self.assertNotIn("Traceback", o + e)
+        self.assertEqual(self.files_under(self.tmp), before)
+        self.assertFalse(os.path.exists(outside))
+        self.assertFalse(os.path.exists(self.out))
+        self.assertEqual(STATE.count("GET", "/api/v3/contents"), 0)
+        self.assertEqual(STATE.count("DELETE", "/api/v3/contents"), 0)
+
+    def test_task_id_with_safe_name_still_works(self):
+        self.seed_task()
+        code, o, e = self.run_cli("pobierz", "--task-id", "t1", "--name", "E01-S03-005.v2",
+                                  "--execute")
+        self.assertEqual(code, 0, o + e)
+        d = os.path.join(self.out, "klip", "E01-S03-005.v2")
+        with open(os.path.join(d, "E01-S03-005.v2.mp4"), "rb") as fh:
+            self.assertEqual(fh.read(), VIDEO_BYTES)
+        self.assertEqual(self.files_under(self.tmp).count("spec.json"), 1)
+        # bez --name nazwa = task id
+        code, o, e = self.run_cli("pobierz", "--task-id", "t1", "--execute")
+        self.assertEqual(code, 0, o + e)
+        self.assertTrue(os.path.isfile(os.path.join(self.out, "klip", "t1", "t1.mp4")))
+
+    def test_symlinked_output_dirs_cannot_redirect_writes(self):
+        """E-3-1: obrona realpath: dowiazanie symboliczne w <out> (klip, klip/<id>, tts) nie
+        przekierowuje zapisu poza --out (kod 2, nic nie zapisane w celu dowiazania)."""
+        outside = os.path.join(self.tmp, "poza")
+        os.makedirs(outside)
+        try:
+            os.makedirs(self.out)
+            os.symlink(outside, os.path.join(self.out, "klip"))
+        except (OSError, NotImplementedError):
+            self.skipTest("dowiazania symboliczne niedostepne na tym systemie plikow")
+        self.seed_task()
+        code, o, e = self.run_cli("pobierz", "--task-id", "t1", "--name", "ok", "--execute")
+        self.assertEqual(code, 2, o + e)
+        self.assertEqual(self.files_under(outside), [])
+        self.assertEqual(STATE.download_hits, [])
+        # klip z pliku specyfikacji idzie tym samym kodem (paths_for_clip)
+        code, o, e = self.run_cli("klip", self.spec_path, "--id", "T-C1", "--execute", "--budget-usd", "5")
+        self.assertEqual(code, 2, o + e)
+        self.assertEqual(self.files_under(outside), [])
+        os.unlink(os.path.join(self.out, "klip"))
+        # dowiazanie na poziomie katalogu klipu: <out>/klip/ok -> poza
+        os.makedirs(os.path.join(self.out, "klip"))
+        os.symlink(outside, os.path.join(self.out, "klip", "ok"))
+        code, o, e = self.run_cli("pobierz", "--task-id", "t1", "--name", "ok", "--execute")
+        self.assertEqual(code, 2, o + e)
+        self.assertEqual(self.files_under(outside), [])
+        # dowiazanie <out>/tts -> poza (kwestie)
+        os.symlink(outside, os.path.join(self.out, "tts"))
+        code, o, e = self.run_cli("tts", self.spec_path, "--id", "T-L1", "--execute", "--budget-usd", "5")
+        self.assertEqual(code, 2, o + e)
+        self.assertEqual(self.files_under(outside), [])
+        self.assertEqual(STATE.count("POST", "/v1/text-to-speech"), 0)
+
+    def test_tampered_metadata_cannot_redirect_writes(self):
+        """E-3-1: pole id/task_id w metadanych na dysku nie staje sie elementem sciezki zapisu."""
+        self.assertEqual(self.run_cli("klip", self.spec_path, "--id", "T-C1", "--execute",
+                                      "--budget-usd", "5", "--no-wait")[0], 0)
+        mp = os.path.join(self.out, "klip", "T-C1", "T-C1.meta.json")
+        meta = load_json(mp)
+        STATE.tasks["cgt-mock-001"]["seq"] = ["succeeded"]
+        meta["id"] = "../../../evil"
+        with open(mp, "w", encoding="utf-8") as fh:
+            json.dump(meta, fh)
+        before_tmp = self.files_under(self.tmp)
+        code, o, e = self.run_cli("pobierz", self.spec_path, "--id", "T-C1", "--execute")
+        self.assertEqual(code, 0, o + e)
+        self.assertFalse(any("evil" in f for f in self.files_under(self.tmp)), self.files_under(self.tmp))
+        self.assertTrue(os.path.isfile(os.path.join(self.out, "klip", "T-C1", "T-C1.mp4")))
+        self.assertGreaterEqual(len(self.files_under(self.tmp)), len(before_tmp))
+        meta["id"] = "T-C1"
+        meta["task_id"] = "../../x"
+        with open(mp, "w", encoding="utf-8") as fh:
+            json.dump(meta, fh)
+        code, o, e = self.run_cli("status", self.spec_path, "--id", "T-C1", "--execute")
+        self.assertEqual(code, 2, o + e)
+        self.assertIn("task_id", o + e)
+
+    def test_compose_clip_ids_and_path_helpers_reject_unsafe_names(self):
+        """E-3-1: compose[].clips[] to id klipow (nie sciezki); helpery sciezek same odmawiaja."""
+        for bad in ("../../etc/passwd", "a/b", "..", "ze spacja", "/abs"):
+            spec = {"version": 1, "clips": [{"id": "A", "prompt_en": "x"}],
+                    "compose": [{"id": "M", "clips": ["A", bad]}]}
+            code, o, e = self.run_cli("zloz", self.write_spec(spec, "montaz_zly_klip.json"), "--all")
+            self.assertEqual(code, 1, f"{bad!r}: {o}{e}")
+            self.assertIn("clips", o + e)
+            self.assertNotIn("Traceback", o + e)
+        for bad in ("../x", "a/b", "..", "", None, 5, "x\n", "/abs"):
+            with self.assertRaises(zg.UserError) as cm:
+                zg.paths_for_clip(self.out, bad)
+            self.assertEqual(cm.exception.code, 2)
+            with self.assertRaises(zg.UserError):
+                zg.existing_clip_video(self.out, bad)
+        with self.assertRaises(zg.UserError) as cm:
+            zg.paths_for_line(self.out, {"out_name": "../x.mp3"})
+        self.assertEqual(cm.exception.code, 2)
+        self.assertIsNone(ec.SAFE_ID.match("x\n"))
+        self.assertIsNotNone(ec.SAFE_ID.match("E01-S03-005.mp3"))
+
     def test_wrong_field_types_give_clean_error_not_traceback(self):
         """E-2-2: zle typy pol specyfikacji to czytelny blad i kod 1 (nie traceback) w kazdym
         poleceniu, ktore buduje zapytania."""

@@ -258,6 +258,11 @@ def validate_compose_item(it, label):
     clips = it.get("clips")
     if clips is not None and (not isinstance(clips, list) or not all(isinstance(c, str) for c in clips)):
         errs.append(f"{label}: clips musi byc lista id klipow (tekstow)")
+    elif clips is not None:
+        for c in clips:
+            if not ec.SAFE_ID.fullmatch(c):
+                errs.append(f"{label}: clips: {c!r} nie jest poprawnym id klipu (litery, cyfry, '.', "
+                            "'_', '-'; bez ukosnikow i '..') - id wskazuje plik w <out>/klip/")
     lines = it.get("lines")
     if lines is not None:
         if not isinstance(lines, list):
@@ -369,22 +374,52 @@ def warn_overrun(guard, budget, rt, item_id):
     return True
 
 
+def require_safe_name(value, what):
+    """Kazda nazwa, ktora staje sie elementem sciezki zapisu (--name, --task-id, id klipu, id kwestii,
+    output_file), musi byc sama nazwa pliku wg ec.SAFE_ID. Inaczej kod wyjscia 2 (bez zapisu)."""
+    if not isinstance(value, str) or not ec.SAFE_ID.fullmatch(value):
+        raise UserError(f"{what}: niedozwolona nazwa {value!r} - dozwolone tylko litery, cyfry, '.', "
+                        "'_' i '-' (pierwszy znak: litera lub cyfra; bez ukosnikow, '..', sciezek "
+                        "bezwzglednych i spacji); nazwa tworzy sciezke zapisu w --out", EXIT_SAFETY)
+    return value
+
+
+def ensure_inside(out, path, what="sciezka"):
+    """Obrona realpath: po rozwiazaniu dowiazan symbolicznych sciezka musi lezec wewnatrz --out."""
+    try:
+        root = os.path.realpath(out)
+        real = os.path.realpath(path)
+        inside = real != root and os.path.commonpath([root, real]) == root
+    except (OSError, RuntimeError, ValueError):
+        inside = False
+    if not inside:
+        raise UserError(f"{what}: sciezka {os.path.basename(path)!r} wychodzi poza katalog wynikow {out} "
+                        "(np. przez dowiazanie symboliczne) - zapis odrzucony", EXIT_SAFETY)
+    return path
+
+
 def paths_for_line(out, req):
-    res = os.path.join(out, "tts", req["out_name"])
+    require_safe_name(req.get("out_name"), "plik kwestii")
+    res = ensure_inside(out, os.path.join(out, "tts", req["out_name"]), "plik kwestii")
     stem = os.path.splitext(res)[0]
-    return res, stem + ".meta.json"
+    return res, ensure_inside(out, stem + ".meta.json", "metadane kwestii")
 
 
 def paths_for_clip(out, cid, ext=".mp4"):
+    require_safe_name(cid, "id klipu")
     d = os.path.join(out, "klip", cid)
-    return {"dir": d, "video": os.path.join(d, cid + ext), "last": os.path.join(d, cid + "_last.jpg"),
-            "meta": os.path.join(d, cid + ".meta.json")}
+    res = {"dir": d, "video": os.path.join(d, cid + ext), "last": os.path.join(d, cid + "_last.jpg"),
+           "meta": os.path.join(d, cid + ".meta.json")}
+    for key, val in res.items():
+        ensure_inside(out, val, f"klip {cid} ({key})")
+    return res
 
 
 def existing_clip_video(out, cid):
+    require_safe_name(cid, "id klipu")
     d = os.path.join(out, "klip", cid)
     for ext in (".mp4", ".mov"):
-        p = os.path.join(d, cid + ext)
+        p = ensure_inside(out, os.path.join(d, cid + ext), f"klip {cid}")
         if os.path.isfile(p):
             return p
     return None
@@ -651,7 +686,7 @@ def finalize_task(task, meta, paths, cfg, rt):
         return EXIT_EXPIRED, ("adres video_url wygasl (24 h od zakonczenia, dokumentacja [S2]); "
                               "wynik nie jest juz dostepny - wygeneruj klip ponownie (--force)")
     ext = ".mov" if (task.get("output_format") or meta.get("output_format")) == "mov" else ".mp4"
-    video = os.path.join(paths["dir"], meta["id"] + ext)
+    video = os.path.splitext(paths["video"])[0] + ext  # z zwalidowanych paths, nie z meta["id"]
     os.makedirs(paths["dir"], exist_ok=True)
     cb = retry_logger(rt, "pobierz", meta["id"])
     try:
@@ -915,7 +950,12 @@ def resolve_task_targets(args, rt, spec_needed=True):
     out = out_dir(args, rt)
     targets = []
     if args.task_id:
-        targets.append((args.name or args.task_id, args.task_id, None))
+        require_safe_name(args.task_id, "--task-id")
+        if args.name is not None:
+            require_safe_name(args.name, "--name")
+        item = args.name if args.name is not None else args.task_id
+        paths_for_clip(out, item)  # obrona realpath przed jakimkolwiek zapisem lub wywolaniem
+        targets.append((item, args.task_id, None))
         return cfg, out, targets
     if not args.spec:
         raise UserError("podaj plik specyfikacji (z --id) albo --task-id")
@@ -926,6 +966,7 @@ def resolve_task_targets(args, rt, spec_needed=True):
         if not meta or not meta.get("task_id"):
             raise UserError(f"klip {clip['id']}: brak metadanych z task_id w {out} "
                             "(nie wysylano albo inny --out)")
+        require_safe_name(meta["task_id"], f"klip {clip['id']}: task_id w metadanych")
         targets.append((clip["id"], meta["task_id"], mp))
     return cfg, out, targets
 
