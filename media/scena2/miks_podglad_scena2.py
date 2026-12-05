@@ -32,6 +32,8 @@ U = {
     'H': (0, 5.0, 36.29, [(os.path.join(EF, 'S2_szafa_zamkniecie.mp3'), 0.1, 2.90, False),
                           (os.path.join(EF, 'S2_raport_podanie.mp3'), 0.6, 3.95, False)]),
     'I': (1.0, 8.4, 41.29, [(os.path.join(MC, 'S2_MARTA_I_sluchaj.mp3'), 0.67, 1.60, 'marta')]),
+    'J': (0.5, 5.5, 49.69, [(os.path.join(HI, '031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3'), 0.67, 0.20, True),
+                            (os.path.join(MC, 'S2_MARTA_J_niewazne.mp3'), 0.67, 1.90, 'marta')]),
 }
 
 # przytrzymanie ostatniej klatki (s), gdy kwestia jest dluzsza niz ruch ust w klipie

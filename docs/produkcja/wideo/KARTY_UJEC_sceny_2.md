@@ -139,3 +139,8 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 
 - Klip S2-I 9 s (0,6081 USD), prompt „dwójka z boku, dokładnie dwie osoby”. W kadrze tylko Tomek (z lewej, puste ręce) i Marta (z prawej, z raportem); szklane drzwi w tle zamknięte; mapa Polski. Błąd z v1 (podwójny Tomek) nie wystąpił.
 - Usta Marty (półprofil): zamknięte do ok. 2,8 s, ruch ok. 2,9–8,1 s — później i krócej niż kwestia (nowy plik `S2_MARTA_I_sluchaj` 6,64 s mowy). Ustawienie: kwestia od 2,6 s klipu (1,6 s po wycięciu zapasu), ostatnia klatka przytrzymana 0,4 s (`EXT` w skrypcie), żeby kwestia nie weszła w J. Po wycięciu zapasu 8,4 s; tło 41,29–49,69. Podgląd `S2_podglad_A-I.mp4` (49,76 s).
+
+## Ujęcie J — wynik (2026-12-05)
+
+- Klip S2-J 6 s (0,4063 USD). Dwójka z boku przy szklanej ścianie/drzwiach: Tomek z lewej, Marta z prawej z raportem; dokładnie dwie osoby. Ok. 2,5–2,75 s Marta macha ręką; 4,5 s odwraca się i odchodzi w głąb (tyłem do kamery), ok. 5,75 s wychodzi z kadru w prawo. Drzwi nie są otwierane.
+- Usta (klatki co 0,25 s): Tomek „Co?” ok. 0,7–1,1 s (wcześniej niż okno 1,18); Marta ok. 2,4–4,0 s, końcówka „Idę do sali.” już w odchodzeniu. Zapas wycinany tylko 0,5 s (żeby „Co?” zostało); „Co?” (031) na 0,2 s, Marta (`S2_MARTA_J_niewazne`, izolowana) na 1,9 s po wycięciu. Długość 5,5 s; tło 49,69–55,19. Podgląd `S2_podglad_A-J.mp4`.
