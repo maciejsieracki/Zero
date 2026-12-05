@@ -1,0 +1,39 @@
+{
+  "id": "REZYDENTKA_28_sylwetka",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "5b4417f9c0d2ff60cdf4976719c25cacfb53b1274a84f0ad2ee2cb3387593182",
+  "prompt_chars": 1020,
+  "reference_ids": [
+    "REZYDENTKA_28_glowny"
+  ],
+  "references": [
+    {
+      "id": "REZYDENTKA_28_glowny",
+      "sha256": "be42ed18479e4c83889440c693fe008adf7b1c01594d0e325be8a3b97c0af59d"
+    }
+  ],
+  "spec_hash": "b830bca20d33a8f05177a15308ac6eecc5e691cee3117372636cce0876767ce5",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "REZYDENTKA_28_sylwetka.jpg",
+  "bytes": 232579,
+  "sha256": "980b4615641c56c9c6bdddff1c1e4e1452f4389f9892e31ccee8abad06ff1ee4",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.756,
+  "reason": "referencja REZYDENTKA_28_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:37:00Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "M21_OSLO_HOTEL_widok_N",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "0e8a78439b1e0974daafbae0db67b9e55a5ab2e965eacc830fc5279e3c02d575",
+  "prompt_chars": 901,
+  "reference_ids": [
+    "M21_OSLO_HOTEL_glowny"
+  ],
+  "references": [
+    {
+      "id": "M21_OSLO_HOTEL_glowny",
+      "sha256": "0ede3caeb5d8fcf46afde58204b7a80c76bca89844ef980c8d88526f33dade40"
+    }
+  ],
+  "spec_hash": "c0065fb7258012028e5cb23833fcd374181b24c0b107f7736724b960a6b7960b",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M21_OSLO_HOTEL_widok_N.jpg",
+  "bytes": 363130,
+  "sha256": "d84e083c87a14ff908f3156ad239eb54584bdc747e45a5c9ed6606e1c4cc2591",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 23.136,
+  "reason": "referencja M21_OSLO_HOTEL_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:36:37Z"
+}

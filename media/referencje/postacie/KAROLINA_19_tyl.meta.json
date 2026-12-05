@@ -1,0 +1,44 @@
+{
+  "id": "KAROLINA_19_tyl",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "750e599a2c3bbd353331b8647fe1e5fdc1ddfb1b252d0a5dc7e64b4931fef716",
+  "prompt_chars": 1614,
+  "reference_ids": [
+    "KAROLINA_19_glowny",
+    "KAROLINA_19_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "KAROLINA_19_glowny",
+      "sha256": "369834b0772a36a22f2aa1202ee4f0fb5941f5ad13c3a894758dbcb475d98db4"
+    },
+    {
+      "id": "KAROLINA_19_sylwetka",
+      "sha256": "520923178f076690d17c6798905a1724f282aa04d7947b51dfa0926b250c5800"
+    }
+  ],
+  "spec_hash": "ad48972fd0cbadf89f4a6cffc47ad5d141fcde643fce305b6c16c2a3fb8dfeb7",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "KAROLINA_19_tyl.jpg",
+  "bytes": 228702,
+  "sha256": "16092d5ec17bd5c414b74da0bbfbfd9a4ab5ba91d0bc5ad397bedfab960a98d6",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 21.57,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:37:22Z"
+}

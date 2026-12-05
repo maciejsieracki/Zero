@@ -1,0 +1,32 @@
+{
+  "id": "M21_OSLO_HOTEL_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "63343cc39e7e6516650d012ff5181b1e6278ee50b33a19f7bd4cdd011213c92e",
+  "prompt_chars": 854,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "0149d2d9173bc87bae33d5dfc0cf77e508542f1b23358df9ad6887afa0e2fbe6",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M21_OSLO_HOTEL_glowny.jpg",
+  "bytes": 398452,
+  "sha256": "0ede3caeb5d8fcf46afde58204b7a80c76bca89844ef980c8d88526f33dade40",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.52,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:36:14Z"
+}
