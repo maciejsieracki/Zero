@@ -1,6 +1,6 @@
 # ZERO — E01 ADAM — SCENA 12 — podzial na ujecia (UJ19)
 
-Temat: ZERO-UJECIA-018-scena-12 (ECHO-044). Rola: Operator. Data: 2026-11-28 (data zlecenia; zrodla i liczby sprawdzone ponownie 2026-12-03).
+Temat: ZERO-UJECIA-018-scena-12 (ECHO-044). Rola: Operator. Data: 2026-11-28 (data zlecenia; zrodla i liczby sprawdzone ponownie 2026-12-05).
 Status: plan podzialu na ujecia w sekundach (milisekundy zostaja na pozniej, ECHO-044 pkt 4) z warstwa wykonania aktorskiego (ECHO-047). Niczego nie wygenerowano, nie wywolano zadnych interfejsow zewnetrznych, nie zalozono kont ani kluczy, nie uzyto sieci. Plik nie wybiera narzedzia i nie tworzy rankingu (ECHO-027); ujecia sa niezalezne od narzedzia (ECHO-046 pkt 4); decyzja wlasciciela o narzedziu docelowym (Seedance 2.5, ECHO-048 pkt 16A) jest tylko odnotowana w sek. 4.5.
 
 **Zastrzezenie nadrzedne.** Kanon tresci = scenariusz E01 (rzad 1). Polskie kwestie sa przepisane doslownie (G2). Angielskie brzmienia sa wylacznie PROPOZYCJA (ECHO-003). Wszystko, czego nie ma w scenariuszu (kadry bez postaci, przejscia, oddech, pauzy, strony L/P, uklad sali, dzwieki zdarzen, mikroreakcje, glos, akcent i mimika), jest oznaczone PROPOZYCJA, ZALOZENIE albo znacznikiem zrodla rzedu 4 i nie jest kanonem (G3). Czasy sa policzone z tresci i z rozpiski, nie dociagniete do czasu deklarowanego; rozbieznosc jest jawna (sek. 4.4 i 7). Scenariusz tej sekwencji nie ma tresci na 5 minut, a ten plik jej nie wymysla.
@@ -14,7 +14,7 @@ Status: plan podzialu na ujecia w sekundach (milisekundy zostaja na pozniej, ECH
 | Pole | Wartosc |
 |---|---|
 | ID | UJ19 (temat ZERO-UJECIA-018-scena-12) |
-| Data | 2026-11-28 (data zlecenia); zrodla i SHA-256 sprawdzone ponownie 2026-12-03 |
+| Data | 2026-11-28 (data zlecenia); zrodla i SHA-256 sprawdzone ponownie 2026-12-05 |
 | Sekwencja | SCENA 12, odcinek E01 ADAM (SCEN L1048-L1103); w kolejnosci scenariusza po SCENIE 11 (SCEN L1005-L1045), przed SCENA 13 (SCEN L1106) |
 | Miejsce | `INT. SZPITAL BIELAŃSKI, OIT -- NOC` (SCEN L1049); znacznik czasu `T MINUS 2 DNI` (SCEN L1050); czy znacznik jest napisem ekranowym: BRAK DANYCH (LK-09) |
 | Postacie w sekwencji | Dr Aga Bryk z d. Strand, 34 lata (SCEN L39), mowi; Dr Pawel Bryk, 38 lat (SCEN L42), mowi; nikt inny nie wystepuje i nie jest wspomniany poza Bozena i dziewczynkami (SCEN L1079-L1082, wspomniane, nie w kadrze) |
@@ -23,7 +23,7 @@ Status: plan podzialu na ujecia w sekundach (milisekundy zostaja na pozniej, ECH
 | Czas wg ANALIZA-001 | 5 min = 300 s (AN1T L27; AN1 L565: 47:15-52:15 wg kolejnosci pliku); PROPOZYCJA analizy: 4 min (AN1 L650) |
 | Czas tego podzialu | 79 s (sek. 4.3; suma ujec przeliczona skryptem pomocniczym w scratchpadzie tuz przed oddaniem) |
 
-### 1.1 Zrodla i skroty (tylko odczyt; SHA-256 przeliczone ponownie 2026-12-03)
+### 1.1 Zrodla i skroty (tylko odczyt; SHA-256 przeliczone ponownie 2026-12-05)
 
 Hierarchia (zlecenie): SCEN (rzad 1) > ECHO (decyzje wlasciciela) > dokumenty produkcyjne i raport ANALIZA-003 (rzad 4). Sprzecznosci zrodel sa zapisane z dwoma cytatami i nie sa rozstrzygane (G3).
 
@@ -33,8 +33,8 @@ Hierarchia (zlecenie): SCEN (rzad 1) > ECHO (decyzje wlasciciela) > dokumenty pr
 | MANIF | `scenariusze/MANIFEST.sha256` | `ae826cc3989822ace0030574c09e60d4a235d63d8ae5f23e3a143d2f3221b205` |
 | AN1 | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/raport.md` | `69157791ed43dc12b50ff71fe979b39ab2ade93d88fe0461faa6ec44a12c4839` |
 | AN1T | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/tabela_scen.md` | `f07ab61e727e715b755f9adcc05714ce72e1cb096699a039a7e73a988b775d65` |
-| AN3 | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/raport.md` (rzad 4; R-22 muzyka, R-53 nazwa wirusa) | `f5a9a43c127a00d64f3a1889ce390a4808cbc87c864141cef6cf61a7b153dbe1` |
-| AN3T | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/tabela_rozbieznosci.md` (rzad 4) | `34cf3a787b4a69ce4d9f0422cac8648596f25b955d0723bb18a37a2cbe47bd66` |
+| AN3 | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/raport.md` (rzad 4; R-22 muzyka, R-53 nazwa wirusa) | `785f9e30f8a7491086aa04816791d0264c22f66819d3e52f153cd497fe01f43e` |
+| AN3T | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/tabela_rozbieznosci.md` (rzad 4) | `2126bfb0cc8a01916201121b6548ffdc69e3710ec964a233aa4cd0b5c846e8c3` |
 | ROZP | archiwum `ZERO_produkcja_flow/ZERO_E01_rozpiska_sekundowa.md` (sekcja SCENA 12: L1218-L1277; tabela sekwencji: L1519-L1542; tempo dialogu: L5) | `27a985315822cba2c5387ab9fffa17f5346374d626308476e516dc9dc610c4d0` |
 | BEAT | archiwum `ZERO_produkcja_flow/ZERO_E01_Scena12_beaty_7s_ENG.md` (BEAT 1-17; w AN3 ten sam plik nosi etykiete BS12) | `32373b6aecd78e4f541e7249d2ffa920795831c37634223e8c4d7714f053161b` |
 | NOTA | archiwum `ZERO_E01_produkcja/01_nota_rezyserska.md` (L12-L14: jezyk kamery w scenach 7-11 i 12-14) | `a8d02ff0952ed38ea0ca6cdc95e557179f46a9b2e13b6abfad2914b69ec4f774` |
@@ -47,12 +47,12 @@ Hierarchia (zlecenie): SCEN (rzad 1) > ECHO (decyzje wlasciciela) > dokumenty pr
 | TECH | `.../08_noty_techniczne.md` (rzad 4; L62-L75 OIT) | `8f173fc023b33fa15b0eddf1f878c1f7444888f784b93100827b9b8bce8293fa` |
 | HAND | archiwum `ZERO_HANDOFF_przekazanie.md` (sprawdzony pomocniczo) | `0d9740dd31f397275576f4acc1b0f5a0659ae1baa727716745fc6f1d5a3040a8` |
 | PROD2 | `docs/produkcja/ZERO-PROD-002-scena1-kling/scena1_kling.md` (wzor formatu ujec) | `9f1cc804ecbfcdba3ad58236a0d789012d899c184b00b4e723880fc8c932dda2` |
-| ECHO | `autobot/DECYZJE.md` (cytowane w tresci: ECHO-003, 020, 027, 041, 044, 046, 047, 048; plik zywy, hash z chwili weryfikacji) | `ab5e996342eeec12b140e6bafc550de9ed73349be6a33e0ab8517d80db32cf1e` |
-| KRYT | `autobot/SCENARIUSZE.md` (kryteria S-J1...S-J7) | `d5212212efa6f38b819cc747b608f586b38f4fe17796a651088bcbc684230f4b` |
+| ECHO | `autobot/DECYZJE.md` (cytowane w tresci: ECHO-003, 020, 027, 041, 044, 046, 047, 048; plik zywy, zmienia sie w trakcie pracy; cytowany po identyfikatorach ECHO) | bez hasha (zmienny) |
+| KRYT | `autobot/SCENARIUSZE.md` (kryteria S-J1...S-J7) | `c965a94b183877aaa187f56b9fdc38072c2b9d0f6c160dcab08437583a32e978` |
 | GRAN | `autobot/WYBORY_TRWALE.md` (granice nienaruszalne G1-G7; w tresci uzyte: G2, G3, G7) | `ee45294c95ca493afaa6ef61a6ba2c4edf0dc53699fbf46d0adff0aa05e97f7b` |
-| ZLEC | `autobot/zlecenia/ZERO-UJECIA-018-scena-12.md` (zapis zlecenia tego tematu) | `fbd9534c664f04ce198789c8d45c6ca7f4bc231ddb110f34bcd0bba68b2e0070` |
+| ZLEC | `autobot/zlecenia/ZERO-UJECIA-018-scena-12.md` (zapis zlecenia tego tematu) | `d57c37a6b0c6e1384935ded11d0b70276ea415ff2d58c703e07b790624b4ad9b` |
 
-Katalog archiwum: `/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/zero-extract/Zero/ZERO_DO_PRZENIESIENIA/` (poza repozytorium; tylko odczyt); skroty ROZP i BEAT = podkatalog `ZERO_produkcja_flow/`, skroty NOTA, POST...TECH = podkatalog `ZERO_E01_produkcja/`. Pliki 03-07 z archiwum i wgrane przez wlasciciela (`/root/.claude/uploads/3337db06-529b-5b00-81d6-a0a7013a451d/`) maja identyczne SHA-256 (porownane 2026-12-03). Numery linii pochodza z tych plikow; cytaty z rzedu 1 zachowuja diakrytyki.
+Katalog archiwum: `/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/zero-extract/Zero/ZERO_DO_PRZENIESIENIA/` (poza repozytorium; tylko odczyt); skroty ROZP i BEAT = podkatalog `ZERO_produkcja_flow/`, skroty NOTA, POST...TECH = podkatalog `ZERO_E01_produkcja/`. Pliki 03-07 z archiwum i wgrane przez wlasciciela (`/root/.claude/uploads/3337db06-529b-5b00-81d6-a0a7013a451d/`) maja identyczne SHA-256 (porownane 2026-12-05). Numery linii pochodza z tych plikow; cytaty z rzedu 1 zachowuja diakrytyki.
 
 ### 1.2 Tabela skrotow, znacznikow i konwencji
 
@@ -156,11 +156,11 @@ Mowia dwie postacie: Pawel (K01, K03, K05, K07, K09, K10, K12) i Aga (K02, K04, 
 ---
 ## 3. TABELA UJEC
 
-Tabela jest podzielona na czesci 3A, 3B i 3C o wspolnym id (komplet pol ujecia), czesc 3D rozbija kazde ujecie na kroki po najwyzej 3 s, czesci 3E, 3F i 3G zawieraja warstwe wykonania aktorskiego (ECHO-047): 3E wykonanie kazdej kwestii, 3F wykonanie postaci w kadrze (mimika z czasem i gest), 3G wpis w dwoch formach (opis do promptu EN oraz rezyseria glosu dla polskiej sciezki dubbingowej). Podzial jest drobniejszy niz w ROZP (cztery ujecia) i zblizony do BEAT (siedemnascie beatow, w tym trzy ciche): kazda kwestia i kazde zdarzenie scenariusza ma wlasne ujecie lub jest w ujeciu wskazanym w sek. 2. Rozbieznosci: sek. 4.4 i 7.1.
+Tabela jest podzielona na czesci 3A, 3B i 3C o wspolnym id (komplet pol ujecia), czesc 3D rozbija kazde ujecie na kroki po najwyzej 3 s, czesci 3E, 3F i 3G zawieraja warstwe wykonania aktorskiego (ECHO-047): 3E wykonanie kazdej kwestii, 3F wykonanie postaci w kadrze (mimika z czasem i gest), 3G wpis w dwoch formach (opis do promptu EN oraz rezyseria glosu dla polskiej sciezki dubbingowej). Podzial jest drobniejszy niz w ROZP (cztery ujecia) i zblizony do BEAT (siedemnascie beatow, w tym cztery ciche bez dialogu: beaty 1, 8, 12 i 17): kazda kwestia i kazde zdarzenie scenariusza ma wlasne ujecie lub jest w ujeciu wskazanym w sek. 2. Rozbieznosci: sek. 4.4 i 7.1.
 
 ### 3.1 Plan OIT (ZALOZENIE; zrodla nie podaja ukladu)
 
-Zrodla mowia tylko tyle: lozko z uniesionym wezglowiem i barierkami, monitor przy lozku, wenflon i kroplowka, nocne przygaszone oswietlenie ([TECH] L67-L70), kabel monitora ([BEAT] L13), zielonkawoszara paleta i odlegly szum wentylacji ([BEAT] L15, L17), kamera przy lozku na poziomie twarzy ([OPIS] L98). Ukladu sali, okien, drzwi i innych lozek zrodla nie podaja (LK-02). Dla ciaglosci L/P przyjeto uklad roboczy (PROPOZYCJA, do potwierdzenia w karcie lokacji; Q-11): lozko biegnie w poprzek kadru, wezglowie po L; Pawel lezy na plecach z uniesionym wezglowiem, twarz obrocona ku P (ku Adze); Aga siedzi na krzesle przy lozku po P od jego glowy, w profilu zwrocona ku L; monitor stoi w glebi nad wezglowiem po L i swieci; kroplowka na stojaku w glebi po L; ich zlaczone dlonie leza na poscieli miedzy nimi, a wenflon jest w drugiej rece Pawla, dalej od kamery, zeby nie przeszkadzal w trzymaniu reki (ZALOZENIE). Kamera we wszystkich ujeciach pozostaje po jednej stronie lozka (os spojrzen pozioma), na poziomie twarzy, nieruchoma ([OPIS] L98 `Nieruchoma`; [ROZP] L1225 `kamera statyczna`). Wyglad (ZALOZENIE): Aga, 34 lata ([SCEN] L39), krotkie wlosy ([SCEN] L299), ciemne ([BEAT] L12), bialy kitel ([BEAT] L12), twarz zmeczona, ale opanowana ([BEAT] L12); Pawel, 38 lat ([SCEN] L42), twarz zarumieniona goraczka ([BEAT] L13), ubranie pacjenta: BRAK DANYCH (LK-03; prompty mowia ogolnie `hospital gown`). Swiatlo: chlodne, przytlumione, zrodlem jest glownie monitor ([BEAT] L15; [TECH] L70). Zgodnosc stron z karta lokacji: Q-11.
+Zrodla mowia tylko tyle: lozko z uniesionym wezglowiem i barierkami, monitor przy lozku, wenflon i kroplowka, nocne przygaszone oswietlenie ([TECH] L67-L70), kabel monitora ([BEAT] L13), zielonkawoszara paleta i odlegly szum wentylacji ([BEAT] L15, L17), kamera przy lozku na poziomie twarzy ([OPIS] L98). Ukladu sali, okien, drzwi i innych lozek zrodla nie podaja (LK-02). Dla ciaglosci L/P przyjeto uklad roboczy (PROPOZYCJA, do potwierdzenia w karcie lokacji; Q-11): lozko biegnie w poprzek kadru, wezglowie po L; Pawel lezy na plecach z uniesionym wezglowiem, twarz obrocona ku P (ku Adze); Aga siedzi na krzesle przy lozku po P od jego glowy, w profilu zwrocona ku L; monitor stoi w glebi nad wezglowiem po L i swieci; kroplowka na stojaku w glebi po L; ich zlaczone dlonie leza na poscieli miedzy nimi, a wenflon jest w drugiej rece Pawla, dalej od kamery, zeby nie przeszkadzal w trzymaniu reki (ZALOZENIE). Kamera we wszystkich ujeciach pozostaje po jednej stronie lozka (os spojrzen pozioma), na poziomie twarzy, nieruchoma ([OPIS] L98 `Nieruchoma`; [ROZP] L1225 `kamera statyczna`). Wyglad (ZALOZENIE): Aga, 34 lata ([SCEN] L39), krotkie wlosy ([SCEN] L299), ciemne ([BEAT] L12), bialy kitel ([BEAT] L12), twarz zmeczona, ale opanowana ([BEAT] L12); Pawel, 38 lat ([SCEN] L42), twarz zarumieniona goraczka ([BEAT] L13), ubranie pacjenta: BRAK DANYCH (LK-03; prompty w sek. 3G i 6.2 nie opisuja ubrania Pawla, okreslaja jako szpitalne tylko lozko, przescieradlo i wozek: `hospital bed`, `hospital sheet`, `hospital trolley`). Swiatlo: chlodne, przytlumione, zrodlem jest glownie monitor ([BEAT] L15; [TECH] L70). Zgodnosc stron z karta lokacji: Q-11.
 
 ### 3A. Typ, czas, plan i kamera, obsada i pozycje
 
@@ -550,7 +550,7 @@ Wiek i imiona postaci nie sa rozbiezne w zrodlach tej sekwencji: Aga 34 lata ([S
 |---|---|---|---|
 | LK-01 | tresci na ok. 221 s roznicy miedzy 300 s a 79 s (sek. 4.4): scenariusz ma trzynascie kwestii, zamkniecie oczu, uscisk i bit monitora | czas z tresci; brak wypelniania | Q-01 |
 | LK-02 | uklad OIT: strona lozka, kamera wzgledem lozka, pozycje postaci, wejscia (zrodla: lozko z uniesionym wezglowiem, barierki, monitor przy lozku, [TECH] L67-L70) | uklad roboczy (ZALOZENIE) w sek. 3.1; przyjety, by L/P byly spojne w kolejnych ujeciach | Q-11, karta lokacji |
-| LK-03 | wyglad Agi i Pawla w tej scenie: ubranie pacjenta, wlosy Pawla, stan twarzy poza `gorączka widoczna na twarzy` ([BEAT] L13), co Aga ma na sobie poza `biały kitel` ([BEAT] L12) | prompty mowia ogolnie `hospital gown` i opisuja tylko to, co jest w BEAT | Q-14, arkusze postaci |
+| LK-03 | wyglad Agi i Pawla w tej scenie: ubranie pacjenta, wlosy Pawla, stan twarzy poza `gorączka widoczna na twarzy` ([BEAT] L13), co Aga ma na sobie poza `biały kitel` ([BEAT] L12) | prompty w sek. 3G i 6.2 nie opisuja ubrania pacjenta (nie ma w nich `hospital gown`); opisuja tylko to, co jest w BEAT, a jako szpitalne okreslaja tylko lozko, przescieradlo i wozek (`hospital bed`, `hospital sheet`, `hospital trolley`) | Q-14, arkusze postaci |
 | LK-04 | glos, tembr i akcent Agi i Pawla w tej scenie (jedyna wskazowka: `głosem, który gorączka już trochę zmieniła`, SCEN L1057) | akcent i tembr jako PROPOZYCJA w sek. 3E i 3G | Q-12, arkusze glosow |
 | LK-05 | tempo bitu monitora, wartosci na ekranie, zegar | bez cyfr i zegara; do liczenia UJ19-19 przyjeto jedno uderzenie na sekunde (ZALOZENIE) | plan dzwieku; Q-13 |
 | LK-06 | momenty i poziomy dzwiekow zdarzen (poscielanie, uscisk, oddech), glosnosc bitu pod mowa | oznaczone PROPOZYCJA w kolumnie dzwieku | plan dzwieku |
