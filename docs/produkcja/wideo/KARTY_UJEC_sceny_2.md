@@ -75,3 +75,9 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 - Usta (wycinki co 0,1 s): „Wiem.” 2,2–2,4; „Widziałam wieczorem.” ok. 3,3–3,9; „Mamy Marcina na miejscu?” ok. 4,5–5,4 → ok. 1,0 s później niż okno 1,20 (mimo zapasu). Naprawa bez kosztów: plik 028 wchodzi w 2,2 s klipu (= 1,2 s po wycięciu zapasu); pauzy w pliku (0,58–0,82 i 1,95–2,38) trafiają w zamknięte usta.
 - Dźwięk: tło biura 15,09–20,09, krzesło (`dzwieki_dodatkowe/S2_krzeslo.mp3`, ×0,6) przy siadaniu. Zapas 1 s wycięty → `media/scena2/montaz/S2-C_z_dzwiekiem.mp4` (5,0 s); podgląd `S2_podglad_A-C.mp4` (20,15 s).
 - Ciągłość dla D i L poprawiona w promptach: plecak wisi na krześle OBOK krzesła Marty.
+
+## Ujęcie D — wynik (2026-12-05)
+
+- Klip S2-D 6 s (0,4063 USD). Oboje na miejscach, Tomek z wydrukami z lewej, Marta siedzi z prawej z tabletem, mapa Polski na ścianie z lewej — zgodnie ze scenografią. Odstępstwo: plecak wisi na oparciu krzesła MARTY (w C — na krześle obok); kubek z kawą słabo widoczny.
+- Usta Tomka: ruch ok. 1,0–2,8 s (dłużej niż kwestia „Od siódmej.”, która w pliku 021 trwa netto 0,66 s: 0,28–0,94). Przyczyna: okno w karcie 1,20–2,51 liczone z DŁUGOŚCI PLIKU (1,31 s), nie z mowy netto. Ustawienie: mowa w 1,45–2,11 s klipu (środek ruchu ust).
+- Dźwięk: tło biura 20,09–25,09 (zapętlenie z przenikaniem 0,15 s na 22,04). Zapas 1 s wycięty → `S2-D_z_dzwiekiem.mp4`; podgląd `S2_podglad_A-D.mp4` (25,15 s).
