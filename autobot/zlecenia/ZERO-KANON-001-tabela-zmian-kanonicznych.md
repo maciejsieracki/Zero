@@ -1,7 +1,7 @@
 # ZERO-KANON-001-tabela-zmian-kanonicznych
 
 WYZWALACZ:  decyzje wlasciciela ECHO-050..058 i ECHO-060 (2026-12-05, odpowiedzi 1A, 2A, 3B, 4A, 5A, 6A, 7A, 8A, 9A, 11A); ECHO-045 (E01/E02 podstawa produkcji z wyjatkiem rozstrzygnietych decyzji).
-GOAL:       Istnieje zweryfikowany plik `docs/produkcja/kanon/KANON_ZMIANY_E01_E02.md`: wiazaca tabela zmian kanonicznych E01/E02 wynikajacych z decyzji ECHO-050..058 i ECHO-060 — dla kazdej decyzji lista miejsc w scenariuszach i plikach produkcyjnych (plik, linia, cytat), minimalne nowe brzmienie oznaczone PROPOZYCJA ZMIANY, mapa wplywu na pliki produkcyjne i sprawdzenie konfliktow miedzy decyzjami; scenariusze nie sa zmieniane.
+GOAL:       Istnieje zweryfikowany plik `docs/produkcja/kanon/KANON_ZMIANY_E01_E02.md`: wiazaca tabela zmian kanonicznych E01/E02 wynikajacych z decyzji ECHO-050..058 i ECHO-060 (pyt. 1-9 i 11): dla kazdej decyzji lista miejsc w scenariuszach i plikach produkcyjnych (plik, linia, cytat), minimalne nowe brzmienie oznaczone PROPOZYCJA ZMIANY, mapa wplywu na pliki produkcyjne i sprawdzenie konfliktow miedzy decyzjami; scenariusze nie sa zmieniane.
 KONIEC:     PRAWDA gdy scenariusze S-K1..S-K7 z `autobot/SCENARIUSZE.md` (sekcja "Temat ZERO-KANON-001-tabela-zmian-kanonicznych") przechodza; zadna zmiana poza allowlista.
 
 WEJSCIA (tylko odczyt; hierarchia: decyzje ECHO-050..058, ECHO-060 > scenariusze E01/E02 `_rev` > raporty analizy i dokumenty produkcyjne):
