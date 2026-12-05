@@ -70,7 +70,7 @@ na wynos, rowery, psy na smyczach, mężczyźni i kobiety razem,
 śmiech przy stolikach. Zwykły ranek.
 
 KAROLINA i MICHAŁ siedzą na murku przed budynkiem uczelni.
-On ma sweter -- jasnożółty, z nadrukiem dinozaura w okularach.
+On ma sweter -- jasnożółty, z nadrukiem dinozaura w okularach (z przodu i na plecach).
 
   KAROLINA
   Skąd ty w ogóle masz takie rzeczy.
