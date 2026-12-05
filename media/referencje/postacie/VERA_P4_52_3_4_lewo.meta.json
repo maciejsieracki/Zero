@@ -1,0 +1,39 @@
+{
+  "id": "VERA_P4_52_3_4_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "5a9b223288c47df0991944d22a5b4e75bb285a6f5d12da87ad785336af094c4e",
+  "prompt_chars": 1171,
+  "reference_ids": [
+    "VERA_P4_52_glowny"
+  ],
+  "references": [
+    {
+      "id": "VERA_P4_52_glowny",
+      "sha256": "5f4b592af2269f3a548fd5562d799d62527631ea641b1e4295dcc79893ab985a"
+    }
+  ],
+  "spec_hash": "fc6ee2b1799db687fb54d24b5d55d61d9d95dd441181cf95655b9d34cf91586a",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "VERA_P4_52_3_4_lewo.jpg",
+  "bytes": 299417,
+  "sha256": "c8565684a32f62a508f8998a400437328e8e5cbc58a7e5dc004fd70cba2ed0f3",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.979,
+  "reason": "referencja VERA_P4_52_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:22:08Z"
+}

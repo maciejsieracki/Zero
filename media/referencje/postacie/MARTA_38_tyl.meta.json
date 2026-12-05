@@ -1,0 +1,44 @@
+{
+  "id": "MARTA_38_tyl",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "bc27f01dace3987aa76058da8a67898d9f71ae9b08016ddab6682f88e0b11d71",
+  "prompt_chars": 1448,
+  "reference_ids": [
+    "MARTA_38_glowny",
+    "MARTA_38_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "MARTA_38_glowny",
+      "sha256": "c38dcecb82182ed4ce8cf9a69a87794f35b50ea03455e6a7a238211c836833de"
+    },
+    {
+      "id": "MARTA_38_sylwetka",
+      "sha256": "75a61bbe08f2dd087a2ed4a7e0ba5396619fbefe1f45c595c322b3866fb36f2c"
+    }
+  ],
+  "spec_hash": "8df78a3207ea428ecc04b23856b2c0d7050a1fe6634bf13fadee2cef6eb0a6ad",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "MARTA_38_tyl.jpg",
+  "bytes": 198812,
+  "sha256": "2f568d8579d3364006fa8d2b128e5c1fe5a0cba3406f792eb924741f0ea8eea5",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.496,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:19:23Z"
+}

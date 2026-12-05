@@ -1,0 +1,39 @@
+{
+  "id": "M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_E",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "72353b6378519a00d0916f7967f6558ee7c0947bd52d34f7798fd88c70d324d5",
+  "prompt_chars": 917,
+  "reference_ids": [
+    "M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny"
+  ],
+  "references": [
+    {
+      "id": "M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny",
+      "sha256": "6ad122383185d0c02e12193d14f74aaaddc9449f9b05167c0e57428b405d9a96"
+    }
+  ],
+  "spec_hash": "e8d1c490dad0162cbbe4b5aee3a4abd295fec60267ddbfea24c85e8e0baaf308",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_E.jpg",
+  "bytes": 311944,
+  "sha256": "c6543d544810fcff9067bebdf4b5aad04987cb629f8334754292c09068b7893d",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.271,
+  "reason": "referencja M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:22:39Z"
+}

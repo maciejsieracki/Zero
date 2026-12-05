@@ -1,0 +1,2216 @@
+[
+ {
+  "id": "E01-S01-001",
+  "scena": "SCENA 1",
+  "postac": "KAROLINA",
+  "tekst": "Skąd ty w ogóle masz takie rzeczy.",
+  "cel_ms": 2500,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "006_1795776627_h6uSY32MKrd5P85fTpQ9.mp3",
+  "plik_ms": 2847,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-002",
+  "scena": "SCENA 1",
+  "postac": "MICHAŁ",
+  "tekst": "Mama kupiła na świętego Mikołaja. Powiedziałem, że ładny.",
+  "cel_ms": 2875,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "001_1795776117_ao2Xs53MU5OXHsBC5Jhi.mp3",
+  "plik_ms": 3788,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-003",
+  "scena": "SCENA 1",
+  "postac": "KAROLINA",
+  "tekst": "Mikołaj przynosi dzieciom do szóstego roku życia.",
+  "cel_ms": 2500,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "003_1795776122_VuSb4Ns0dSVMMboZWwHf.mp3",
+  "plik_ms": 3004,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-004",
+  "scena": "SCENA 1",
+  "postac": "MICHAŁ",
+  "tekst": "A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.",
+  "cel_ms": 4000,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "004_1795776185_JEnZRf31RCVcru8I6uaS.mp3",
+  "plik_ms": 4127,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-005",
+  "scena": "SCENA 1",
+  "postac": "KAROLINA",
+  "tekst": "Moja mama.",
+  "cel_ms": 750,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "005_1795776185_n6bcwEm2yJj4skbeQKrB.mp3",
+  "plik_ms": 1149,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-006",
+  "scena": "SCENA 1",
+  "postac": "MICHAŁ",
+  "tekst": "No weź, odbierz.",
+  "cel_ms": 750,
+  "okno_ms": null,
+  "dopasowanie": 0.95,
+  "plik": "020_1795776851_Nm2CwPgQUNsJ7QQ5VngT.mp3",
+  "plik_ms": 2691,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-007",
+  "scena": "SCENA 1",
+  "postac": "KAROLINA",
+  "tekst": "Mamo -- tak, już wychodziłam, wiem, że --",
+  "cel_ms": 2250,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "011_1795776630_QMrqxTmFUcVhGHuLLdLM.mp3",
+  "plik_ms": 3396,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-008",
+  "scena": "SCENA 1",
+  "postac": "MARTA",
+  "tekst": "Karolina, czy wzięłaś klucze od piwnicy, bo --",
+  "cel_ms": 2500,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "018_1795776654_n0h8hQtK0DVba7FOuVjY.mp3",
+  "plik_ms": 3474,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-009",
+  "scena": "SCENA 1",
+  "postac": "KAROLINA",
+  "tekst": "Mamo, mam zajęcia za osiem minut.",
+  "cel_ms": 2250,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "013_1795776636_BtgOkFBQNxHqzus9YleK.mp3",
+  "plik_ms": 3004,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-010",
+  "scena": "SCENA 1",
+  "postac": "MARTA",
+  "tekst": "Tak, tak, dobrze, to do wieczora.",
+  "cel_ms": 2250,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "010_1795776630_G8VH2Edqq6oo8mLiUZ1Z.mp3",
+  "plik_ms": 3318,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-011",
+  "scena": "SCENA 1",
+  "postac": "MICHAŁ",
+  "tekst": "No to co, kawa po wykładzie?",
+  "cel_ms": 2250,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "009_1795776629_mdzJ1FXGd1dORR1F1Ydd.mp3",
+  "plik_ms": 2351,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S01-012",
+  "scena": "SCENA 1",
+  "postac": "KAROLINA",
+  "tekst": "Kawa po wykładzie.",
+  "cel_ms": 1125,
+  "okno_ms": null,
+  "dopasowanie": 1.0,
+  "plik": "017_1795776643_A1DIASp1P9SlePkouq3C.mp3",
+  "plik_ms": 2038,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S02-001",
+  "scena": "SCENA 2",
+  "postac": "TOMEK",
+  "tekst": "Dobry. Rogowiec znowu dał znać o sobie.",
+  "cel_ms": 2800,
+  "okno_ms": [
+   10500,
+   13300
+  ],
+  "dopasowanie": 1.0,
+  "plik": "022_1795776945_T9VMZBk9HnTVi7GigAYv.mp3",
+  "plik_ms": 3474,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S02-002",
+  "scena": "SCENA 2",
+  "postac": "MARTA",
+  "tekst": "Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?",
+  "cel_ms": 2800,
+  "okno_ms": [
+   14500,
+   17300
+  ],
+  "dopasowanie": 1.0,
+  "plik": "028_1795776956_MtGKSuqgq1GiKRDtMfMm.mp3",
+  "plik_ms": 4049,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S02-003",
+  "scena": "SCENA 2",
+  "postac": "TOMEK",
+  "tekst": "Od siódmej.",
+  "cel_ms": 800,
+  "okno_ms": [
+   20500,
+   21300
+  ],
+  "dopasowanie": 1.0,
+  "plik": "021_1795776943_WxOSkn8rclTHofDX38aS.mp3",
+  "plik_ms": 1306,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S02-004",
+  "scena": "SCENA 2",
+  "postac": "MARTA",
+  "tekst": "To czekamy na raport. Co innego?",
+  "cel_ms": 2400,
+  "okno_ms": [
+   23500,
+   25900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "024_1795776947_kqGr5EpSABg2ZxByjKN5.mp3",
+  "plik_ms": 2429,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S02-005",
+  "scena": "SCENA 2",
+  "postac": "TOMEK",
+  "tekst": "Nic pilnego. Normalna środa.",
+  "cel_ms": 1600,
+  "okno_ms": [
+   28500,
+   30100
+  ],
+  "dopasowanie": 1.0,
+  "plik": "030_1795776968_tPchUh1XZ1VlSF13Xutz.mp3",
+  "plik_ms": 2586,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S02-006",
+  "scena": "SCENA 2",
+  "postac": "MARTA",
+  "tekst": "Słuchaj -- ta koleżanka Agi Bryk ze studiów, Marta ma na imię jak ja, dzwoniła ostatnio?",
+  "cel_ms": 6000,
+  "okno_ms": [
+   39000,
+   45000
+  ],
+  "dopasowanie": 1.0,
+  "plik": "026_1795776952_QjRh65ziJSLVjmgNX7Di.mp3",
+  "plik_ms": 7079,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S02-007",
+  "scena": "SCENA 2",
+  "postac": "TOMEK",
+  "tekst": "Co?",
+  "cel_ms": 400,
+  "okno_ms": [
+   46500,
+   46900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+  "plik_ms": 993,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S02-008",
+  "scena": "SCENA 2",
+  "postac": "MARTA",
+  "tekst": "Nieważne, za dużo na głowie. Idę do sali.",
+  "cel_ms": 3200,
+  "okno_ms": [
+   49500,
+   52700
+  ],
+  "dopasowanie": 1.0,
+  "plik": "023_1795776945_dXFsCm7SEvhTTgmaUhQg.mp3",
+  "plik_ms": 3004,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-001",
+  "scena": "SCENA P1",
+  "postac": "VERA",
+  "tekst": "Przepraszam... gabinet profesora Dąbrowskiego? Numer...",
+  "cel_ms": 2000,
+  "okno_ms": [
+   5000,
+   7000
+  ],
+  "dopasowanie": 1.0,
+  "plik": "037_1795782942_SqYxswpn1mk9xEOsveEG.mp3",
+  "plik_ms": 4519,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-002",
+  "scena": "SCENA P1",
+  "postac": "STUDENTKA",
+  "tekst": "Drugie piętro, w lewo, ostatnie drzwi.",
+  "cel_ms": 2400,
+  "okno_ms": [
+   9500,
+   11900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "043_1795782952_4Oyd1yhyPIxNnwHnRtD0.mp3",
+  "plik_ms": 2847,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-003",
+  "scena": "SCENA P1",
+  "postac": "VERA",
+  "tekst": "Dziękuję. Dziękuję bardzo.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   13500,
+   14700
+  ],
+  "dopasowanie": 1.0,
+  "plik": "044_1795782952_myvazLOarjkmZ1fwSfGn.mp3",
+  "plik_ms": 2926,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-004",
+  "scena": "SCENA P1",
+  "postac": "DĄBROWSKI",
+  "tekst": "Vera Strand?",
+  "cel_ms": 800,
+  "okno_ms": [
+   26500,
+   27300
+  ],
+  "dopasowanie": 1.0,
+  "plik": "042_1795782951_9L8vZ6FQw6xYQOXEQjhM.mp3",
+  "plik_ms": 3396,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-005",
+  "scena": "SCENA P1",
+  "postac": "VERA",
+  "tekst": "Tak. Przyjechałam na -- stypendium doktoranckie. Departament wirusologii. Pan profesor... pan jest opiekunem naukowym?",
+  "cel_ms": 5200,
+  "okno_ms": [
+   29500,
+   34700
+  ],
+  "dopasowanie": 1.0,
+  "plik": "041_1795782950_UePv0087Q941YxQcLS5s.mp3",
+  "plik_ms": 8908,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-006",
+  "scena": "SCENA P1",
+  "postac": "DĄBROWSKI",
+  "tekst": "Doktorem. Jeszcze nie profesorem. Wejdź.",
+  "cel_ms": 2000,
+  "okno_ms": [
+   37000,
+   39000
+  ],
+  "dopasowanie": 1.0,
+  "plik": "036_1795782941_qbR1zaKSHbOnZrItu4jk.mp3",
+  "plik_ms": 3788,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-007",
+  "scena": "SCENA P1",
+  "postac": "DĄBROWSKI",
+  "tekst": "Twój projekt doktorski -- chromosom Y, mechanizmy selekcji. Czytałem propozycję. Ciekawe podejście.",
+  "cel_ms": 4400,
+  "okno_ms": [
+   44500,
+   48900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "047_1795782963_8avC1Bq4JCn4e2OZnz3p.mp3",
+  "plik_ms": 7967,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-008",
+  "scena": "SCENA P1",
+  "postac": "VERA",
+  "tekst": "Dziękuję.",
+  "cel_ms": 400,
+  "okno_ms": [
+   51500,
+   51900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "048_1795782970_0oKDRbBjLwjawRzqKM4L.mp3",
+  "plik_ms": 1411,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-009",
+  "scena": "SCENA P1",
+  "postac": "DĄBROWSKI",
+  "tekst": "Mówię \"ciekawe\", bo jest niekonwencjonalne, nie dlatego, że jest łatwe do obrony. W Polsce recenzenci są konserwatywni. Będziesz musiała uzasadniać każdy krok.",
+  "cel_ms": 8800,
+  "okno_ms": [
+   54500,
+   63300
+  ],
+  "dopasowanie": 1.0,
+  "plik": "049_1795782979_Zw1zmrYntr3J3HLQtCJW.mp3",
+  "plik_ms": 9561,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-010",
+  "scena": "SCENA P1",
+  "postac": "VERA",
+  "tekst": "Rozumiem.",
+  "cel_ms": 400,
+  "okno_ms": [
+   64500,
+   64900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "046_1795782959_V4s1JwppYkpxWFTjffjw.mp3",
+  "plik_ms": 1411,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-011",
+  "scena": "SCENA P1",
+  "postac": "DĄBROWSKI",
+  "tekst": "Po polsku mówisz dobrze jak na pierwsze tygodnie.",
+  "cel_ms": 3200,
+  "okno_ms": [
+   68000,
+   71200
+  ],
+  "dopasowanie": 1.0,
+  "plik": "045_1795782956_t8AwcpfIeDRE0LQS2UTy.mp3",
+  "plik_ms": 3004,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-012",
+  "scena": "SCENA P1",
+  "postac": "VERA",
+  "tekst": "Uczyłam się rok przed przyjazdem. Słowniki, kursy. Wiedziałam, że tu jadę.",
+  "cel_ms": 4400,
+  "okno_ms": [
+   73500,
+   77900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "034_1795782939_AxcWNpj2bicVpiZeEwuh.mp3",
+  "plik_ms": 5564,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P1-013",
+  "scena": "SCENA P1",
+  "postac": "DĄBROWSKI",
+  "tekst": "W takim razie -- zaczynamy.",
+  "cel_ms": 1600,
+  "okno_ms": [
+   84500,
+   86100
+  ],
+  "dopasowanie": 1.0,
+  "plik": "033_1795782938_TH3VEN50RkOz7B1auQrf.mp3",
+  "plik_ms": 2273,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S03-001",
+  "scena": "SCENA 3",
+  "postac": "VERA",
+  "tekst": "Już po wszystkim.",
+  "cel_ms": 1500,
+  "okno_ms": [
+   31500,
+   33000
+  ],
+  "dopasowanie": 1.0,
+  "plik": "064_1795783536_yYbe00yNBZks231aknVN.mp3",
+  "plik_ms": 1646,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-001",
+  "scena": "SCENA 4",
+  "postac": "PAWEŁ",
+  "tekst": "Obiad odpada. Mam operację o czternastej i raport po.",
+  "cel_ms": 3600,
+  "okno_ms": [
+   7500,
+   11100
+  ],
+  "dopasowanie": 1.0,
+  "plik": "068_1795799784_w3CzYHQd8aJa0ramd5r3.mp3",
+  "plik_ms": 3318,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-002",
+  "scena": "SCENA 4",
+  "postac": "AGA",
+  "tekst": "Wiem. Jest zupa w termosie.",
+  "cel_ms": 2000,
+  "okno_ms": [
+   13500,
+   15500
+  ],
+  "dopasowanie": 1.0,
+  "plik": "067_1795799784_8eKq3DHhQyYtkQZcFyfd.mp3",
+  "plik_ms": 2429,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-003",
+  "scena": "SCENA 4",
+  "postac": "PAWEŁ",
+  "tekst": "Kochana jesteś.",
+  "cel_ms": 800,
+  "okno_ms": [
+   17500,
+   18300
+  ],
+  "dopasowanie": 1.0,
+  "plik": "066_1795799783_yas3gTw5ptBMT7qemrEr.mp3",
+  "plik_ms": 1411,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-004",
+  "scena": "SCENA 4",
+  "postac": "AGA",
+  "tekst": "Wiem o tym.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   20500,
+   21700
+  ],
+  "dopasowanie": 1.0,
+  "plik": "065_1795799783_s8QRHqnP6fyaItZACCK4.mp3",
+  "plik_ms": 2691,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-005",
+  "scena": "SCENA 4",
+  "postac": "AGA",
+  "tekst": "Kiedy pojawiła się wysypka?",
+  "cel_ms": 1600,
+  "okno_ms": [
+   29500,
+   31100
+  ],
+  "dopasowanie": 1.0,
+  "plik": "078_1795799813_esa3NF3b35qHQJfwfZLB.mp3",
+  "plik_ms": 1959,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-006",
+  "scena": "SCENA 4",
+  "postac": "JOANNA",
+  "tekst": "Wczoraj wieczór. Doktor Bryk -- mamy podobny przypadek w sali ósmej. I jeden na izbie przyjęć od rana.",
+  "cel_ms": 6800,
+  "okno_ms": [
+   32500,
+   39300
+  ],
+  "dopasowanie": 1.0,
+  "plik": "072_1795799798_A8cODRyvp7oSukyLVM7G.mp3",
+  "plik_ms": 7001,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-007",
+  "scena": "SCENA 4",
+  "postac": "AGA",
+  "tekst": "Wszyscy mężczyźni?",
+  "cel_ms": 800,
+  "okno_ms": [
+   41500,
+   42300
+  ],
+  "dopasowanie": 1.0,
+  "plik": "074_1795799807_F38ejXwvpt311fFKJkg1.mp3",
+  "plik_ms": 1646,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-008",
+  "scena": "SCENA 4",
+  "postac": "JOANNA",
+  "tekst": "Tak.",
+  "cel_ms": 400,
+  "okno_ms": [
+   44500,
+   44900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3",
+  "plik_ms": 993,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-009",
+  "scena": "SCENA 4",
+  "postac": "AGA",
+  "tekst": "Zgłoś do nadzoru epidemicznego. I zbierz wymazy od wszystkich trzech.",
+  "cel_ms": 4000,
+  "okno_ms": [
+   52500,
+   56500
+  ],
+  "dopasowanie": 1.0,
+  "plik": "073_1795799801_bRxC2HOJyKNTA93fDD5B.mp3",
+  "plik_ms": 4519,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-010",
+  "scena": "SCENA 4",
+  "postac": "JOANNA",
+  "tekst": "Już zleciłam. Doktor -- myśli pani, że to poważne?",
+  "cel_ms": 3200,
+  "okno_ms": [
+   58500,
+   61700
+  ],
+  "dopasowanie": 1.0,
+  "plik": "077_1795799812_tG9A0eI8R9BL5Iq4X2li.mp3",
+  "plik_ms": 4284,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S04-011",
+  "scena": "SCENA 4",
+  "postac": "AGA",
+  "tekst": "Nie wiem jeszcze. Dlatego pytam.",
+  "cel_ms": 2000,
+  "okno_ms": [
+   63500,
+   65500
+  ],
+  "dopasowanie": 1.0,
+  "plik": "076_1795799808_YUblRv8sNgSODdEgEIR6.mp3",
+  "plik_ms": 3239,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-W10-001",
+  "scena": "WSTAWKA MEDIALNA T-10",
+  "postac": "PREZENTERKA",
+  "tekst": "Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne posiedzenie w Genewie. Temat: niezidentyfikowane zachorowania wśród mężczyzn w Niemczech, Francji i Skandynawii. Rzecznik WHO zapewnił, że sytuacja jest monitorowana i nie ma podstaw do niepokoju.",
+  "cel_ms": 12800,
+  "okno_ms": [
+   4500,
+   8100
+  ],
+  "dopasowanie": 1.0,
+  "plik": "086_1795800183_jmSyFZaWKgFI9X7ASWP9.mp3",
+  "plik_ms": 17006,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S05-001",
+  "scena": "SCENA 5",
+  "postac": "MARCIN",
+  "tekst": "Izolacja wygląda na R-17 jak myśleliśmy. Mogę naprawić ale potrzebuję zgody na odłączenie czasowe.",
+  "cel_ms": 5600,
+  "okno_ms": [
+   4500,
+   10100
+  ],
+  "dopasowanie": 0.93,
+  "plik": "085_1795800180_QBrx0BLJ7UoB64g0G1Pe.mp3",
+  "plik_ms": 7158,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S05-002",
+  "scena": "SCENA 5",
+  "postac": "MARTA",
+  "tekst": "Daj mi pół godziny. Sprawdzę obciążenie na odcinku.",
+  "cel_ms": 3200,
+  "okno_ms": [
+   13500,
+   16700
+  ],
+  "dopasowanie": 1.0,
+  "plik": "094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3",
+  "plik_ms": 3474,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S05-003",
+  "scena": "SCENA 5",
+  "postac": "MARTA",
+  "tekst": "Hej. Co tam?",
+  "cel_ms": 1200,
+  "okno_ms": [
+   24500,
+   25700
+  ],
+  "dopasowanie": 1.0,
+  "plik": "089_1795800187_ALav1qmrEMc9xwPdiETi.mp3",
+  "plik_ms": 2116,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S05-004",
+  "scena": "SCENA 5",
+  "postac": "KAROLINA",
+  "tekst": "Mamo, byliśmy z Michałem na tej wystawie o której mówiłam.",
+  "cel_ms": 4000,
+  "okno_ms": [
+   27500,
+   31500
+  ],
+  "dopasowanie": 1.0,
+  "plik": "091_1795800193_B6YCwMNVFJy3ntNMuodw.mp3",
+  "plik_ms": 3474,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S05-005",
+  "scena": "SCENA 5",
+  "postac": "MARTA",
+  "tekst": "Tej w Zachęcie?",
+  "cel_ms": 1200,
+  "okno_ms": [
+   33500,
+   34700
+  ],
+  "dopasowanie": 1.0,
+  "plik": "079_1795800169_DUj0AFdoXlBRDl2S1HU8.mp3",
+  "plik_ms": 1489,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S05-006",
+  "scena": "SCENA 5",
+  "postac": "KAROLINA",
+  "tekst": "Tak. I jest jeden obraz, ten wielki z wodospadem, i Michał powiedział, że mu przypomina tatę.",
+  "cel_ms": 6400,
+  "okno_ms": [
+   36500,
+   42900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "081_1795800170_sxfHPfG3njPSF8gdpicQ.mp3",
+  "plik_ms": 6348,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S05-007",
+  "scena": "SCENA 5",
+  "postac": "MARTA",
+  "tekst": "I co? Przypomina?",
+  "cel_ms": 2200,
+  "okno_ms": [
+   48500,
+   50700
+  ],
+  "dopasowanie": 1.0,
+  "plik": "093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3",
+  "plik_ms": 2116,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S05-008",
+  "scena": "SCENA 5",
+  "postac": "KAROLINA",
+  "tekst": "Nie wiem. Może trochę. Mamo -- wszystko dobrze?",
+  "cel_ms": 2800,
+  "okno_ms": [
+   51500,
+   54300
+  ],
+  "dopasowanie": 1.0,
+  "plik": "092_1795800193_u4glfqDuN9gkcoGVnWwf.mp3",
+  "plik_ms": 5068,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S05-009",
+  "scena": "SCENA 5",
+  "postac": "MARTA",
+  "tekst": "Tak. Idź oglądać wystawę. Dobranoc kochanie.",
+  "cel_ms": 2400,
+  "okno_ms": [
+   57500,
+   59900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3",
+  "plik_ms": 4284,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-001",
+  "scena": "SCENA P2",
+  "postac": "VERA",
+  "tekst": "Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny -- zadziała na XY, ale też na część XX z anomalią chromosomową.",
+  "cel_ms": 8800,
+  "okno_ms": [
+   7500,
+   16700
+  ],
+  "dopasowanie": 0.36,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-002",
+  "scena": "SCENA P2",
+  "postac": "DĄBROWSKI",
+  "tekst": "Masz rację. Diabeł tkwi w wariancie rs1799945.",
+  "cel_ms": 2800,
+  "okno_ms": [
+   19000,
+   21800
+  ],
+  "dopasowanie": 0.36,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-003",
+  "scena": "SCENA P2",
+  "postac": "VERA",
+  "tekst": "Właśnie. Więc musimy --",
+  "cel_ms": 1200,
+  "okno_ms": [
+   23500,
+   25500
+  ],
+  "dopasowanie": 0.47,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-004",
+  "scena": "SCENA P2",
+  "postac": "DĄBROWSKI",
+  "tekst": "-- wbudować drugi filtr. Tak.",
+  "cel_ms": 1600,
+  "okno_ms": [
+   26200,
+   28600
+  ],
+  "dopasowanie": 0.41,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-005",
+  "scena": "SCENA P2",
+  "postac": "DĄBROWSKI",
+  "tekst": "Wiesz, co jest w tym niezwykłe?",
+  "cel_ms": 2400,
+  "okno_ms": [
+   33500,
+   35900
+  ],
+  "dopasowanie": 0.56,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-006",
+  "scena": "SCENA P2",
+  "postac": "VERA",
+  "tekst": "Co?",
+  "cel_ms": 400,
+  "okno_ms": [
+   37300,
+   37700
+  ],
+  "dopasowanie": 1.0,
+  "plik": "031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+  "plik_ms": 993,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-007",
+  "scena": "SCENA P2",
+  "postac": "DĄBROWSKI",
+  "tekst": "Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja nie widziałem.",
+  "cel_ms": 6400,
+  "okno_ms": [
+   40500,
+   48500
+  ],
+  "dopasowanie": 0.34,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-008",
+  "scena": "SCENA P2",
+  "postac": "VERA",
+  "tekst": "Pracowałam nad tym od wielu lat.",
+  "cel_ms": 2400,
+  "okno_ms": [
+   53500,
+   56700
+  ],
+  "dopasowanie": 0.43,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-009",
+  "scena": "SCENA P2",
+  "postac": "DĄBROWSKI",
+  "tekst": "Wiem. Dlatego mówię.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   58500,
+   61300
+  ],
+  "dopasowanie": 0.58,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-010",
+  "scena": "SCENA P2",
+  "postac": "DĄBROWSKI",
+  "tekst": "Jest późno. Jutro o ósmej mamy radę wydziału.",
+  "cel_ms": 3200,
+  "okno_ms": [
+   69300,
+   73300
+  ],
+  "dopasowanie": 0.43,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-011",
+  "scena": "SCENA P2",
+  "postac": "VERA",
+  "tekst": "Wiem. Idę.",
+  "cel_ms": 800,
+  "okno_ms": [
+   74500,
+   76100
+  ],
+  "dopasowanie": 0.56,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-012",
+  "scena": "SCENA P2",
+  "postac": "DĄBROWSKI",
+  "tekst": "Vera -- gdzie jest wydruk z serii trzeciej?",
+  "cel_ms": 2300,
+  "okno_ms": [
+   88300,
+   90600
+  ],
+  "dopasowanie": 0.44,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-013",
+  "scena": "SCENA P2",
+  "postac": "VERA",
+  "tekst": "Na twoim biurku, pod czerwonym segregatorem.",
+  "cel_ms": 2000,
+  "okno_ms": [
+   92500,
+   94800
+  ],
+  "dopasowanie": 0.4,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-014",
+  "scena": "SCENA P2",
+  "postac": "DĄBROWSKI",
+  "tekst": "Pod czerwonym. (wstaje, idzie) Już widzę.",
+  "cel_ms": 1300,
+  "okno_ms": [
+   96500,
+   97800
+  ],
+  "dopasowanie": 0.45,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-015",
+  "scena": "SCENA P2",
+  "postac": "AGA",
+  "tekst": "Mamma! Pappa powiedział, że możemy jutro do parku!",
+  "cel_ms": 2700,
+  "okno_ms": [
+   103500,
+   106800
+  ],
+  "dopasowanie": 0.46,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-016",
+  "scena": "SCENA P2",
+  "postac": "VERA",
+  "tekst": "Powiedział? To znaczy, że idziemy.",
+  "cel_ms": 1700,
+  "okno_ms": [
+   108300,
+   110000
+  ],
+  "dopasowanie": 0.45,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-017",
+  "scena": "SCENA P2",
+  "postac": "AGA",
+  "tekst": "Pappaaaaa. Jutro park?",
+  "cel_ms": 2000,
+  "okno_ms": [
+   111500,
+   113500
+  ],
+  "dopasowanie": 0.33,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P2-018",
+  "scena": "SCENA P2",
+  "postac": "DĄBROWSKI",
+  "tekst": "Jutro park. Obiecuję.",
+  "cel_ms": 1000,
+  "okno_ms": [
+   114300,
+   115600
+  ],
+  "dopasowanie": 0.37,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S06-001",
+  "scena": "SCENA 6",
+  "postac": "DYŻURNA",
+  "tekst": "Marta -- masz pilny na wewnętrznym. Numer trzy.",
+  "cel_ms": 2800,
+  "okno_ms": [
+   3500,
+   6300
+  ],
+  "dopasowanie": 0.43,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S06-002",
+  "scena": "SCENA 6",
+  "postac": "MARTA",
+  "tekst": "Kowalska, słucham.",
+  "cel_ms": 800,
+  "okno_ms": [
+   12500,
+   13300
+  ],
+  "dopasowanie": 0.4,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S06-003",
+  "scena": "SCENA 6",
+  "postac": "MARTA",
+  "tekst": "Kiedy?",
+  "cel_ms": 400,
+  "okno_ms": [
+   24500,
+   24900
+  ],
+  "dopasowanie": 0.4,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S06-004",
+  "scena": "SCENA 6",
+  "postac": "MARTA",
+  "tekst": "Rozumiem. Przekażę dalej.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   33500,
+   34700
+  ],
+  "dopasowanie": 0.52,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S06-005",
+  "scena": "SCENA 6",
+  "postac": "TOMEK",
+  "tekst": "Co?",
+  "cel_ms": 400,
+  "okno_ms": [
+   40500,
+   40900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+  "plik_ms": 993,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S06-006",
+  "scena": "SCENA 6",
+  "postac": "MARTA",
+  "tekst": "Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu.",
+  "cel_ms": 4400,
+  "okno_ms": [
+   42500,
+   46900
+  ],
+  "dopasowanie": 0.43,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S06-007",
+  "scena": "SCENA 6",
+  "postac": "TOMEK",
+  "tekst": "Pewnie zakłócenia. Zdarzało się.",
+  "cel_ms": 1600,
+  "okno_ms": [
+   50500,
+   52100
+  ],
+  "dopasowanie": 0.5,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S06-008",
+  "scena": "SCENA 6",
+  "postac": "MARTA",
+  "tekst": "Tak. Pewnie zakłócenia.",
+  "cel_ms": 1900,
+  "okno_ms": [
+   53500,
+   55400
+  ],
+  "dopasowanie": 0.55,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-001",
+  "scena": "SCENA P3",
+  "postac": "AGA",
+  "tekst": "Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.",
+  "cel_ms": 3300,
+  "okno_ms": [
+   23500,
+   27500
+  ],
+  "dopasowanie": 0.48,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-002",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Zupa w garnku. Podgrzej.",
+  "cel_ms": 1600,
+  "okno_ms": [
+   28500,
+   31700
+  ],
+  "dopasowanie": 0.46,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-003",
+  "scena": "SCENA P3",
+  "postac": "AGA",
+  "tekst": "Wszystko dobrze?",
+  "cel_ms": 700,
+  "okno_ms": [
+   37500,
+   38500
+  ],
+  "dopasowanie": 0.95,
+  "plik": "092_1795800193_u4glfqDuN9gkcoGVnWwf.mp3",
+  "plik_ms": 5068,
+  "plik_wiele_kwestii": true
+ },
+ {
+  "id": "E01-P3-004",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Tak.",
+  "cel_ms": 400,
+  "okno_ms": [
+   40500,
+   40900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3",
+  "plik_ms": 993,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-005",
+  "scena": "SCENA P3",
+  "postac": "AGA",
+  "tekst": "Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.",
+  "cel_ms": 3000,
+  "okno_ms": [
+   43500,
+   47200
+  ],
+  "dopasowanie": 0.49,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-006",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Idź, jeśli chcesz.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   49000,
+   51000
+  ],
+  "dopasowanie": 0.4,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-007",
+  "scena": "SCENA P3",
+  "postac": "AGA",
+  "tekst": "Mamo.",
+  "cel_ms": 300,
+  "okno_ms": [
+   52800,
+   53100
+  ],
+  "dopasowanie": 0.46,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-008",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Aga. Zjedz zupę.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   55500,
+   57100
+  ],
+  "dopasowanie": 0.43,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-009",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Wiem o Kaśce.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   68500,
+   70100
+  ],
+  "dopasowanie": 0.64,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-010",
+  "scena": "SCENA P3",
+  "postac": "DĄBROWSKI",
+  "tekst": "Vera --",
+  "cel_ms": 400,
+  "okno_ms": [
+   75000,
+   75400
+  ],
+  "dopasowanie": 0.53,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-011",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.",
+  "cel_ms": 3600,
+  "okno_ms": [
+   77300,
+   82900
+  ],
+  "dopasowanie": 0.42,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-012",
+  "scena": "SCENA P3",
+  "postac": "DĄBROWSKI",
+  "tekst": "Nie wiem.",
+  "cel_ms": 800,
+  "okno_ms": [
+   89000,
+   90200
+  ],
+  "dopasowanie": 0.44,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-013",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "To ja wiem.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   95500,
+   96700
+  ],
+  "dopasowanie": 0.53,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-014",
+  "scena": "SCENA P3",
+  "postac": "AGA",
+  "tekst": "Naprawdę wyjeżdżasz.",
+  "cel_ms": 800,
+  "okno_ms": [
+   118000,
+   119200
+  ],
+  "dopasowanie": 0.39,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-015",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Tak.",
+  "cel_ms": 400,
+  "okno_ms": [
+   121500,
+   121900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3",
+  "plik_ms": 993,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-016",
+  "scena": "SCENA P3",
+  "postac": "AGA",
+  "tekst": "Do Norwegii.",
+  "cel_ms": 800,
+  "okno_ms": [
+   124500,
+   125300
+  ],
+  "dopasowanie": 0.34,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-017",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Jest projekt w Oslo. Dostałam finansowanie.",
+  "cel_ms": 2400,
+  "okno_ms": [
+   127500,
+   130700
+  ],
+  "dopasowanie": 0.47,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-018",
+  "scena": "SCENA P3",
+  "postac": "AGA",
+  "tekst": "To nie dlatego.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   133500,
+   134700
+  ],
+  "dopasowanie": 0.5,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-019",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Nie tylko dlatego.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   137500,
+   139500
+  ],
+  "dopasowanie": 0.51,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-020",
+  "scena": "SCENA P3",
+  "postac": "AGA",
+  "tekst": "Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść.",
+  "cel_ms": 4000,
+  "okno_ms": [
+   144500,
+   152100
+  ],
+  "dopasowanie": 0.38,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-021",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Aga.",
+  "cel_ms": 400,
+  "okno_ms": [
+   154500,
+   154900
+  ],
+  "dopasowanie": 0.33,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-022",
+  "scena": "SCENA P3",
+  "postac": "AGA",
+  "tekst": "Co?",
+  "cel_ms": 400,
+  "okno_ms": [
+   157500,
+   157900
+  ],
+  "dopasowanie": 1.0,
+  "plik": "031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+  "plik_ms": 993,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-023",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Muszę wyjechać. To było moje. Ten projekt, ta praca. Muszę to zrobić sama, bez -- bez tego wszystkiego.",
+  "cel_ms": 6800,
+  "okno_ms": [
+   160500,
+   168900
+  ],
+  "dopasowanie": 0.4,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-024",
+  "scena": "SCENA P3",
+  "postac": "AGA",
+  "tekst": "Wrócisz?",
+  "cel_ms": 400,
+  "okno_ms": [
+   174500,
+   176100
+  ],
+  "dopasowanie": 0.4,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P3-025",
+  "scena": "SCENA P3",
+  "postac": "VERA",
+  "tekst": "Zadzwonię, kiedy dojadę.",
+  "cel_ms": 1200,
+  "okno_ms": [
+   180000,
+   182400
+  ],
+  "dopasowanie": 0.42,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S07-001",
+  "scena": "SCENA 7",
+  "postac": "LEKARZ Z BERLINA",
+  "tekst": "Śmiertelność wynosi już kilkadziesiąt procent wśród hospitalizowanych. Samo leczenie objawowe nie daje efektów.",
+  "cel_ms": 5500,
+  "okno_ms": [
+   4500,
+   10000
+  ],
+  "dopasowanie": 0.33,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S07-002",
+  "scena": "SCENA 7",
+  "postac": "AGA",
+  "tekst": "Mechanizm?",
+  "cel_ms": 400,
+  "okno_ms": [
+   12500,
+   12900
+  ],
+  "dopasowanie": 0.95,
+  "plik": "047_1795782963_8avC1Bq4JCn4e2OZnz3p.mp3",
+  "plik_ms": 7967,
+  "plik_wiele_kwestii": true
+ },
+ {
+  "id": "E01-S07-003",
+  "scena": "SCENA 7",
+  "postac": "LEKARZ Z BERLINA",
+  "tekst": "Chromosom Y. Wirus rozpoznaje specyficzną sekwencję na ramieniu krótkim i uruchamia kaskadę w komórkach odpornościowych. To nie jest mutacja naturalna. Nikt nie ewoluuje z taką precyzją.",
+  "cel_ms": 11800,
+  "okno_ms": [
+   14500,
+   21400
+  ],
+  "dopasowanie": 0.33,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S07-004",
+  "scena": "SCENA 7",
+  "postac": "AGA",
+  "tekst": "Ktoś to zaprojektował.",
+  "cel_ms": 1900,
+  "okno_ms": [
+   33500,
+   35400
+  ],
+  "dopasowanie": 0.41,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S07-005",
+  "scena": "SCENA 7",
+  "postac": "LEKARZ Z BERLINA",
+  "tekst": "Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.",
+  "cel_ms": 4000,
+  "okno_ms": [
+   37500,
+   41500
+  ],
+  "dopasowanie": 0.36,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-W05-001",
+  "scena": "WSTAWKA MEDIALNA T-5",
+  "postac": "EPIDEMIOLOG",
+  "tekst": "Śmiertelność u mężczyzn -- we wszystkich udokumentowanych przypadkach -- jest bliska stuprocentowej. Wirus rozpoznaje sekwencję chromosomu Y. Nie mamy leczenia przyczynowego. Pracujemy.",
+  "cel_ms": 8000,
+  "okno_ms": [
+   4500,
+   5700
+  ],
+  "dopasowanie": 0.35,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-P4-001",
+  "scena": "SCENA P4",
+  "postac": "VERA",
+  "tekst": "Moje.",
+  "cel_ms": 1000,
+  "okno_ms": [
+   49500,
+   50500
+  ],
+  "dopasowanie": 0.46,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S09-001",
+  "scena": "SCENA 9",
+  "postac": "KAROLINA",
+  "tekst": "Michał mówi, że jego tata jest w szpitalu od wczoraj.",
+  "cel_ms": 5400,
+  "okno_ms": [
+   5500,
+   10900
+  ],
+  "dopasowanie": 0.41,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S09-002",
+  "scena": "SCENA 9",
+  "postac": "KAROLINA",
+  "tekst": "Mamo.",
+  "cel_ms": 500,
+  "okno_ms": [
+   15500,
+   16000
+  ],
+  "dopasowanie": 0.46,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S09-003",
+  "scena": "SCENA 9",
+  "postac": "MARTA",
+  "tekst": "Słyszę.",
+  "cel_ms": 500,
+  "okno_ms": [
+   18500,
+   19000
+  ],
+  "dopasowanie": 0.35,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S09-004",
+  "scena": "SCENA 9",
+  "postac": "KAROLINA",
+  "tekst": "Czy to jest...",
+  "cel_ms": 2000,
+  "okno_ms": [
+   21500,
+   23500
+  ],
+  "dopasowanie": 0.48,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S09-005",
+  "scena": "SCENA 9",
+  "postac": "MARTA",
+  "tekst": "Nie wiem jeszcze.",
+  "cel_ms": 1500,
+  "okno_ms": [
+   24500,
+   26000
+  ],
+  "dopasowanie": 0.95,
+  "plik": "076_1795799808_YUblRv8sNgSODdEgEIR6.mp3",
+  "plik_ms": 3239,
+  "plik_wiele_kwestii": true
+ },
+ {
+  "id": "E01-S09-006",
+  "scena": "SCENA 9",
+  "postac": "KAROLINA",
+  "tekst": "On jest zdrowy. Ma gorączkę, ale powiedzieli, że to nie...",
+  "cel_ms": 5500,
+  "okno_ms": [
+   30500,
+   36000
+  ],
+  "dopasowanie": 0.44,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S09-007",
+  "scena": "SCENA 9",
+  "postac": "MARTA",
+  "tekst": "Karolina.",
+  "cel_ms": 500,
+  "okno_ms": [
+   37500,
+   38000
+  ],
+  "dopasowanie": 0.43,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S09-008",
+  "scena": "SCENA 9",
+  "postac": "KAROLINA",
+  "tekst": "Co?",
+  "cel_ms": 500,
+  "okno_ms": [
+   40500,
+   41000
+  ],
+  "dopasowanie": 1.0,
+  "plik": "031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+  "plik_ms": 993,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S09-009",
+  "scena": "SCENA 9",
+  "postac": "MARTA",
+  "tekst": "Jedz.",
+  "cel_ms": 500,
+  "okno_ms": [
+   43500,
+   44000
+  ],
+  "dopasowanie": 0.33,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S10-001",
+  "scena": "SCENA 10",
+  "postac": "AUTOMAT",
+  "tekst": "Numer jest chwilowo niedostępny.",
+  "cel_ms": 2500,
+  "okno_ms": [
+   12500,
+   15000
+  ],
+  "dopasowanie": 0.39,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S11-001",
+  "scena": "SCENA 11",
+  "postac": "MARTA",
+  "tekst": "Gdzie jest Tomek?",
+  "cel_ms": 1200,
+  "okno_ms": [
+   4500,
+   5700
+  ],
+  "dopasowanie": 0.54,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S11-002",
+  "scena": "SCENA 11",
+  "postac": "BEATA",
+  "tekst": "Dzwoniła jego żona. Ma gorączkę od przedwczoraj. I Marek też nie będzie. I Kacper powiedział, że...",
+  "cel_ms": 7500,
+  "okno_ms": [
+   7500,
+   10600
+  ],
+  "dopasowanie": 0.42,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S11-003",
+  "scena": "SCENA 11",
+  "postac": "MARTA",
+  "tekst": "Dobrze. Przejmujemy ich stanowiska. Ty dajesz radę przy R-szesnaście?",
+  "cel_ms": 4100,
+  "okno_ms": [
+   21500,
+   25600
+  ],
+  "dopasowanie": 0.41,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S11-004",
+  "scena": "SCENA 11",
+  "postac": "BEATA",
+  "tekst": "Dawałam radę na szkoleniu trzy lata temu.",
+  "cel_ms": 3200,
+  "okno_ms": [
+   27500,
+   30700
+  ],
+  "dopasowanie": 0.42,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S11-005",
+  "scena": "SCENA 11",
+  "postac": "MARTA",
+  "tekst": "To dajesz radę teraz.",
+  "cel_ms": 1600,
+  "okno_ms": [
+   32500,
+   34100
+  ],
+  "dopasowanie": 0.51,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S11-006",
+  "scena": "SCENA 11",
+  "postac": "MARTA",
+  "tekst": "Agnieszka -- bierz R-dziewiętnaście. Ela -- R-dwadzieścia dwa. Loginy na karteczkach przy klawiaturach.",
+  "cel_ms": 5000,
+  "okno_ms": [
+   41500,
+   46500
+  ],
+  "dopasowanie": 0.35,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-001",
+  "scena": "SCENA 12",
+  "postac": "PAWEŁ",
+  "tekst": "Przepraszam, że zawsze mówiłem, że nie umiesz się rozluźnić w weekendy.",
+  "cel_ms": 6900,
+  "okno_ms": [
+   7500,
+   14400
+  ],
+  "dopasowanie": 0.43,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-002",
+  "scena": "SCENA 12",
+  "postac": "AGA",
+  "tekst": "Nie przepraszaj za to teraz.",
+  "cel_ms": 2500,
+  "okno_ms": [
+   15500,
+   18000
+  ],
+  "dopasowanie": 0.5,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-003",
+  "scena": "SCENA 12",
+  "postac": "PAWEŁ",
+  "tekst": "Miałaś rację, że ta kuchnia jest za mała.",
+  "cel_ms": 5000,
+  "okno_ms": [
+   19500,
+   24500
+  ],
+  "dopasowanie": 0.42,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-004",
+  "scena": "SCENA 12",
+  "postac": "AGA",
+  "tekst": "Paweł.",
+  "cel_ms": 500,
+  "okno_ms": [
+   26500,
+   27000
+  ],
+  "dopasowanie": 0.29,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-005",
+  "scena": "SCENA 12",
+  "postac": "PAWEŁ",
+  "tekst": "Co?",
+  "cel_ms": 600,
+  "okno_ms": [
+   29500,
+   30100
+  ],
+  "dopasowanie": 1.0,
+  "plik": "031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+  "plik_ms": 993,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-006",
+  "scena": "SCENA 12",
+  "postac": "AGA",
+  "tekst": "Nie rób podsumowania.",
+  "cel_ms": 1500,
+  "okno_ms": [
+   32500,
+   34000
+  ],
+  "dopasowanie": 0.46,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-007",
+  "scena": "SCENA 12",
+  "postac": "PAWEŁ",
+  "tekst": "Dziewczynki są u twojej mamy sąsiadki?",
+  "cel_ms": 3500,
+  "okno_ms": [
+   38500,
+   42000
+  ],
+  "dopasowanie": 0.41,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-008",
+  "scena": "SCENA 12",
+  "postac": "AGA",
+  "tekst": "Tak. U Bożeny. Śpią już pewnie.",
+  "cel_ms": 3600,
+  "okno_ms": [
+   44500,
+   48100
+  ],
+  "dopasowanie": 0.49,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-009",
+  "scena": "SCENA 12",
+  "postac": "PAWEŁ",
+  "tekst": "Dobrze.",
+  "cel_ms": 600,
+  "okno_ms": [
+   50500,
+   51100
+  ],
+  "dopasowanie": 0.48,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-010",
+  "scena": "SCENA 12",
+  "postac": "PAWEŁ",
+  "tekst": "Aga.",
+  "cel_ms": 600,
+  "okno_ms": [
+   58500,
+   59100
+  ],
+  "dopasowanie": 0.33,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-011",
+  "scena": "SCENA 12",
+  "postac": "AGA",
+  "tekst": "Jestem.",
+  "cel_ms": 500,
+  "okno_ms": [
+   61500,
+   62000
+  ],
+  "dopasowanie": 0.5,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-012",
+  "scena": "SCENA 12",
+  "postac": "PAWEŁ",
+  "tekst": "Zostań.",
+  "cel_ms": 600,
+  "okno_ms": [
+   64500,
+   65100
+  ],
+  "dopasowanie": 0.47,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S12-013",
+  "scena": "SCENA 12",
+  "postac": "AGA",
+  "tekst": "Jestem tu. Nigdzie nie idę.",
+  "cel_ms": 2900,
+  "okno_ms": [
+   67500,
+   70400
+  ],
+  "dopasowanie": 0.44,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S13-001",
+  "scena": "SCENA 13",
+  "postac": "JOANNA",
+  "tekst": "O której?",
+  "cel_ms": 1100,
+  "okno_ms": [
+   8500,
+   9600
+  ],
+  "dopasowanie": 0.56,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S13-002",
+  "scena": "SCENA 13",
+  "postac": "AGA",
+  "tekst": "O czwartej czternaście.",
+  "cel_ms": 1700,
+  "okno_ms": [
+   11500,
+   13200
+  ],
+  "dopasowanie": 0.5,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S13-003",
+  "scena": "SCENA 13",
+  "postac": "AGA",
+  "tekst": "Ilu mamy nowych od północy?",
+  "cel_ms": 2800,
+  "okno_ms": [
+   21500,
+   24300
+  ],
+  "dopasowanie": 0.43,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S13-004",
+  "scena": "SCENA 13",
+  "postac": "JOANNA",
+  "tekst": "Nie liczyłam.",
+  "cel_ms": 1100,
+  "okno_ms": [
+   26500,
+   27600
+  ],
+  "dopasowanie": 0.55,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S13-005",
+  "scena": "SCENA 13",
+  "postac": "AGA",
+  "tekst": "Policz. I przygotuj drugie piętro -- będziemy potrzebować miejsca.",
+  "cel_ms": 4400,
+  "okno_ms": [
+   29500,
+   33900
+  ],
+  "dopasowanie": 0.46,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-W01-001",
+  "scena": "WSTAWKA MEDIALNA T-1",
+  "postac": "PREMIER",
+  "tekst": "Ogłaszam stan wyjątkowy na terenie całego kraju. Wzywam wszystkich obywateli do...",
+  "cel_ms": 5500,
+  "okno_ms": [
+   6500,
+   12000
+  ],
+  "dopasowanie": 0.48,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S14-001",
+  "scena": "SCENA 14 — ZERO DAY",
+  "postac": "RZECZNIK WHO",
+  "tekst": "Wirus Y. Klinicznie HYV-1. Śmiertelność u mężczyzn: sto procent. Nie odnotowano żadnego przypadku przeżycia.",
+  "cel_ms": 7000,
+  "okno_ms": [
+   47000,
+   48000
+  ],
+  "dopasowanie": 0.36,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ },
+ {
+  "id": "E01-S14-002",
+  "scena": "SCENA 14 — ZERO DAY",
+  "postac": "AGA",
+  "tekst": "To niemożliwe.",
+  "cel_ms": 2000,
+  "okno_ms": [
+   85000,
+   87000
+  ],
+  "dopasowanie": 0.38,
+  "plik": null,
+  "plik_ms": null,
+  "plik_wiele_kwestii": false
+ }
+]

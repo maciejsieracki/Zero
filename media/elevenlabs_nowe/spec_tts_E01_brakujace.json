@@ -1,0 +1,1131 @@
+{
+ "version": 1,
+ "project": "ZERO",
+ "comment": "E01 brakujace kwestie (ECHO-104)",
+ "lines": [
+  {
+   "id": "E01-P2-001",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[focused, confident, thinking aloud] Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny -- zadziała na XY, ale też na część XX z anomalią chromosomową.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 8800 ms",
+   "previous_text": "Tak. Idź oglądać wystawę. Dobranoc kochanie.",
+   "next_text": "Masz rację. Diabeł tkwi w wariancie rs1799945."
+  },
+  {
+   "id": "E01-P2-002",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[warm, thoughtful, impressed] Masz rację. Diabeł tkwi w wariancie er-es jeden siedem dziewięć dziewięć dziewięć cztery pięć.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 2800 ms",
+   "previous_text": "Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny -- zadziała na XY, ale też na część XX z anomalią chromosomową.",
+   "next_text": "Właśnie. Więc musimy --"
+  },
+  {
+   "id": "E01-P2-003",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[eager, quick, in sync] Właśnie. Więc musimy --",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1200 ms",
+   "previous_text": "Masz rację. Diabeł tkwi w wariancie rs1799945.",
+   "next_text": "-- wbudować drugi filtr. Tak."
+  },
+  {
+   "id": "E01-P2-004",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[warm, quick, finishing her sentence] -- wbudować drugi filtr. Tak.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 1600 ms",
+   "previous_text": "Właśnie. Więc musimy --",
+   "next_text": "Wiesz, co jest w tym niezwykłe?"
+  },
+  {
+   "id": "E01-P2-005",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[thoughtful, warm, building up to something] Wiesz, co jest w tym niezwykłe?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 2400 ms",
+   "previous_text": "-- wbudować drugi filtr. Tak.",
+   "next_text": "Co?"
+  },
+  {
+   "id": "E01-P2-007",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[warm, sincere, impressed, unhurried] Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja nie widziałem.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 6400 ms",
+   "previous_text": "Co?",
+   "next_text": "Pracowałam nad tym od wielu lat."
+  },
+  {
+   "id": "E01-P2-008",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[quiet, tired pride, understated] Pracowałam nad tym od wielu lat.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 2400 ms",
+   "previous_text": "Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja nie widziałem.",
+   "next_text": "Wiem. Dlatego mówię."
+  },
+  {
+   "id": "E01-P2-009",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[warm, gentle] Wiem. Dlatego mówię.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 1200 ms",
+   "previous_text": "Pracowałam nad tym od wielu lat.",
+   "next_text": "Jest późno. Jutro o ósmej mamy radę wydziału."
+  },
+  {
+   "id": "E01-P2-010",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[tired, gentle, matter-of-fact] Jest późno. Jutro o ósmej mamy radę wydziału.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 3200 ms",
+   "previous_text": "Wiem. Dlatego mówię.",
+   "next_text": "Wiem. Idę."
+  },
+  {
+   "id": "E01-P2-011",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[tired, warm, brief] Wiem. Idę.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 800 ms",
+   "previous_text": "Jest późno. Jutro o ósmej mamy radę wydziału.",
+   "next_text": "Vera -- gdzie jest wydruk z serii trzeciej?"
+  },
+  {
+   "id": "E01-P2-012",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[absent-minded, domestic, casual] Vera -- gdzie jest wydruk z serii trzeciej?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 2300 ms",
+   "previous_text": "Wiem. Idę.",
+   "next_text": "Na twoim biurku, pod czerwonym segregatorem."
+  },
+  {
+   "id": "E01-P2-013",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[calm, domestic, slightly amused] Na twoim biurku, pod czerwonym segregatorem.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 2000 ms",
+   "previous_text": "Vera -- gdzie jest wydruk z serii trzeciej?",
+   "next_text": "Pod czerwonym. (wstaje, idzie) Już widzę."
+  },
+  {
+   "id": "E01-P2-014",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[distracted, domestic, casual] Pod czerwonym. Już widzę.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 1300 ms",
+   "previous_text": "Na twoim biurku, pod czerwonym segregatorem.",
+   "next_text": "Mamma! Pappa powiedział, że możemy jutro do parku!"
+  },
+  {
+   "id": "E01-P2-015",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[child, excited, breathless] Mamma! Pappa powiedział, że możemy jutro do parku!",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 2700 ms",
+   "previous_text": "Pod czerwonym. (wstaje, idzie) Już widzę.",
+   "next_text": "Powiedział? To znaczy, że idziemy."
+  },
+  {
+   "id": "E01-P2-016",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[warm, automatic, amused] Powiedział? To znaczy, że idziemy.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1700 ms",
+   "previous_text": "Mamma! Pappa powiedział, że możemy jutro do parku!",
+   "next_text": "Pappaaaaa. Jutro park?"
+  },
+  {
+   "id": "E01-P2-017",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[child, excited, drawn-out “Pappaaaa”] Pappaaaaa. Jutro park?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 2000 ms",
+   "previous_text": "Powiedział? To znaczy, że idziemy.",
+   "next_text": "Jutro park. Obiecuję."
+  },
+  {
+   "id": "E01-P2-018",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[tender, warm, fatherly] Jutro park. Obiecuję.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P2",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 1000 ms",
+   "previous_text": "Pappaaaaa. Jutro park?",
+   "next_text": "Marta -- masz pilny na wewnętrznym. Numer trzy."
+  },
+  {
+   "id": "E01-S06-002",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[crisp, professional, picking up the phone] Kowalska, słucham.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 6",
+   "comment": "MARTA / Alicja / cel 800 ms",
+   "previous_text": "Marta -- masz pilny na wewnętrznym. Numer trzy.",
+   "next_text": "Kiedy?"
+  },
+  {
+   "id": "E01-S06-003",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[alert, short, listening] Kiedy?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 6",
+   "comment": "MARTA / Alicja / cel 400 ms",
+   "previous_text": "Kowalska, słucham.",
+   "next_text": "Rozumiem. Przekażę dalej."
+  },
+  {
+   "id": "E01-S06-004",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[controlled, steady, professional] Rozumiem. Przekażę dalej.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 6",
+   "comment": "MARTA / Alicja / cel 1200 ms",
+   "previous_text": "Kiedy?",
+   "next_text": "Co?"
+  },
+  {
+   "id": "E01-S06-006",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[quiet, controlled, factual] Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 6",
+   "comment": "MARTA / Alicja / cel 4400 ms",
+   "previous_text": "Co?",
+   "next_text": "Pewnie zakłócenia. Zdarzało się."
+  },
+  {
+   "id": "E01-S06-007",
+   "voice_id": "Felxk19qinu917ocW9Ma",
+   "text": "[reassuring, slightly too casual, easy] Pewnie zakłócenia. Zdarzało się.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 6",
+   "comment": "TOMEK / Maciej – Calm and Natural / cel 1600 ms",
+   "previous_text": "Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu.",
+   "next_text": "Tak. Pewnie zakłócenia."
+  },
+  {
+   "id": "E01-S06-008",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[very calm, level, quietly unconvinced] Tak. Pewnie zakłócenia.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 6",
+   "comment": "MARTA / Alicja / cel 1900 ms",
+   "previous_text": "Pewnie zakłócenia. Zdarzało się.",
+   "next_text": "Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej."
+  },
+  {
+   "id": "E01-P3-001",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[natural, young, slightly tired, casual] Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 3300 ms",
+   "previous_text": "Tak. Pewnie zakłócenia.",
+   "next_text": "Zupa w garnku. Podgrzej."
+  },
+  {
+   "id": "E01-P3-002",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[calm, level, controlled, guarded] Zupa w garnku. Podgrzej.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1600 ms",
+   "previous_text": "Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.",
+   "next_text": "Wszystko dobrze?"
+  },
+  {
+   "id": "E01-P3-005",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[careful, quiet, not convinced, letting it go] Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 3000 ms",
+   "previous_text": "Tak.",
+   "next_text": "Idź, jeśli chcesz."
+  },
+  {
+   "id": "E01-P3-006",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[level, tired, withholding] Idź, jeśli chcesz.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1200 ms",
+   "previous_text": "Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.",
+   "next_text": "Mamo."
+  },
+  {
+   "id": "E01-P3-007",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[quiet, pleading, short] Mamo.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 300 ms",
+   "previous_text": "Idź, jeśli chcesz.",
+   "next_text": "Aga. Zjedz zupę."
+  },
+  {
+   "id": "E01-P3-008",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[gentle, closing, maternal, guarded] Aga. Zjedz zupę.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1200 ms",
+   "previous_text": "Mamo.",
+   "next_text": "Wiem o Kaśce."
+  },
+  {
+   "id": "E01-P3-009",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[quiet, flat, controlled, no drama] Wiem o Kaśce.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1200 ms",
+   "previous_text": "Aga. Zjedz zupę.",
+   "next_text": "Vera --"
+  },
+  {
+   "id": "E01-P3-010",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[caught off guard, hesitant, trailing off] Vera --",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 400 ms",
+   "previous_text": "Wiem o Kaśce.",
+   "next_text": "Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec."
+  },
+  {
+   "id": "E01-P3-011",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[calm, firm, controlled] Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 3600 ms",
+   "previous_text": "Vera --",
+   "next_text": "Nie wiem."
+  },
+  {
+   "id": "E01-P3-012",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "text": "[helpless, honest, flat, long pause before] Nie wiem.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 800 ms",
+   "previous_text": "Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.",
+   "next_text": "To ja wiem."
+  },
+  {
+   "id": "E01-P3-013",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[quiet, final, composed] To ja wiem.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1200 ms",
+   "previous_text": "Nie wiem.",
+   "next_text": "Naprawdę wyjeżdżasz."
+  },
+  {
+   "id": "E01-P3-014",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[quiet, hurt, flat statement] Naprawdę wyjeżdżasz.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 800 ms",
+   "previous_text": "To ja wiem.",
+   "next_text": "Tak."
+  },
+  {
+   "id": "E01-P3-016",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[quiet, flat] Do Norwegii.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 800 ms",
+   "previous_text": "Tak.",
+   "next_text": "Jest projekt w Oslo. Dostałam finansowanie."
+  },
+  {
+   "id": "E01-P3-017",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[level, matter-of-fact, guarded] Jest projekt w Oslo. Dostałam finansowanie.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 2400 ms",
+   "previous_text": "Do Norwegii.",
+   "next_text": "To nie dlatego."
+  },
+  {
+   "id": "E01-P3-018",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[quiet, certain, perceptive] To nie dlatego.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 1200 ms",
+   "previous_text": "Jest projekt w Oslo. Dostałam finansowanie.",
+   "next_text": "Nie tylko dlatego."
+  },
+  {
+   "id": "E01-P3-019",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[quiet, honest, pained] Nie tylko dlatego.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1200 ms",
+   "previous_text": "To nie dlatego.",
+   "next_text": "Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść."
+  },
+  {
+   "id": "E01-P3-020",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[firm, angry underneath, pleading] Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 4000 ms",
+   "previous_text": "Nie tylko dlatego.",
+   "next_text": "Aga."
+  },
+  {
+   "id": "E01-P3-021",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[gentle, restraining] Aga.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 400 ms",
+   "previous_text": "Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść.",
+   "next_text": "Co?"
+  },
+  {
+   "id": "E01-P3-023",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[quiet, firm, honest, breaking slightly] Muszę wyjechać. To było moje. Ten projekt, ta praca. Muszę to zrobić sama, bez -- bez tego wszystkiego.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 6800 ms",
+   "previous_text": "Co?",
+   "next_text": "Wrócisz?"
+  },
+  {
+   "id": "E01-P3-024",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[very quiet, vulnerable] Wrócisz?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 400 ms",
+   "previous_text": "Muszę wyjechać. To było moje. Ten projekt, ta praca. Muszę to zrobić sama, bez -- bez tego wszystkiego.",
+   "next_text": "Zadzwonię, kiedy dojadę."
+  },
+  {
+   "id": "E01-P3-025",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[quiet, evasive, tired] Zadzwonię, kiedy dojadę.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P3",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1200 ms",
+   "previous_text": "Wrócisz?",
+   "next_text": "Śmiertelność wynosi już kilkadziesiąt procent wśród hospitalizowanych. Samo leczenie objawowe nie daje efektów."
+  },
+  {
+   "id": "E01-S07-004",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[very quiet, stunned, to herself] Ktoś to zaprojektował.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 7",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 1900 ms",
+   "previous_text": "Chromosom Y. Wirus rozpoznaje specyficzną sekwencję na ramieniu krótkim i uruchamia kaskadę w komórkach odpornościowych. To nie jest mutacja naturalna. Nikt nie ewoluuje z taką precyzją.",
+   "next_text": "Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo."
+  },
+  {
+   "id": "E01-P4-001",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "text": "[whispering, very quiet, barely voiced] Moje.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA P4",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1000 ms",
+   "previous_text": "Śmiertelność u mężczyzn -- we wszystkich udokumentowanych przypadkach -- jest bliska stuprocentowej. Wirus rozpoznaje sekwencję chromosomu Y. Nie mamy leczenia przyczynowego. Pracujemy.",
+   "next_text": "Michał mówi, że jego tata jest w szpitalu od wczoraj."
+  },
+  {
+   "id": "E01-S09-001",
+   "voice_id": "AwWFxYalAvioLDuxV9WV",
+   "text": "[quiet, anxious, trying to sound matter-of-fact] Michał mówi, że jego tata jest w szpitalu od wczoraj.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 9",
+   "comment": "KAROLINA / Natalia - Nice & Friendly / cel 5400 ms",
+   "previous_text": "Moje.",
+   "next_text": "Mamo."
+  },
+  {
+   "id": "E01-S09-002",
+   "voice_id": "AwWFxYalAvioLDuxV9WV",
+   "text": "[small, pleading, quiet] Mamo.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 9",
+   "comment": "KAROLINA / Natalia - Nice & Friendly / cel 500 ms",
+   "previous_text": "Michał mówi, że jego tata jest w szpitalu od wczoraj.",
+   "next_text": "Słyszę."
+  },
+  {
+   "id": "E01-S09-003",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[low, controlled, brief] Słyszę.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 9",
+   "comment": "MARTA / Alicja / cel 500 ms",
+   "previous_text": "Mamo.",
+   "next_text": "Czy to jest..."
+  },
+  {
+   "id": "E01-S09-004",
+   "voice_id": "AwWFxYalAvioLDuxV9WV",
+   "text": "[trailing off, afraid, barely finishing the thought] Czy to jest...",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 9",
+   "comment": "KAROLINA / Natalia - Nice & Friendly / cel 2000 ms",
+   "previous_text": "Słyszę.",
+   "next_text": "Nie wiem jeszcze."
+  },
+  {
+   "id": "E01-S09-006",
+   "voice_id": "AwWFxYalAvioLDuxV9WV",
+   "text": "[quiet, rapid, hopeful, trailing off] On jest zdrowy. Ma gorączkę, ale powiedzieli, że to nie...",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 9",
+   "comment": "KAROLINA / Natalia - Nice & Friendly / cel 5500 ms",
+   "previous_text": "Nie wiem jeszcze.",
+   "next_text": "Karolina."
+  },
+  {
+   "id": "E01-S09-007",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[firm, gentle, calling her back] Karolina.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 9",
+   "comment": "MARTA / Alicja / cel 500 ms",
+   "previous_text": "On jest zdrowy. Ma gorączkę, ale powiedzieli, że to nie...",
+   "next_text": "Co?"
+  },
+  {
+   "id": "E01-S09-009",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[gentle, firm, motherly] Jedz.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 9",
+   "comment": "MARTA / Alicja / cel 500 ms",
+   "previous_text": "Co?",
+   "next_text": "Numer jest chwilowo niedostępny."
+  },
+  {
+   "id": "E01-S11-001",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[brisk, alert, quiet worry] Gdzie jest Tomek?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 11",
+   "comment": "MARTA / Alicja / cel 1200 ms",
+   "previous_text": "Numer jest chwilowo niedostępny.",
+   "next_text": "Dzwoniła jego żona. Ma gorączkę od przedwczoraj. I Marek też nie będzie. I Kacper powiedział, że..."
+  },
+  {
+   "id": "E01-S11-003",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[decisive, clipped, commanding] Dobrze. Przejmujemy ich stanowiska. Ty dajesz radę przy R-szesnaście?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 11",
+   "comment": "MARTA / Alicja / cel 4100 ms",
+   "previous_text": "Dzwoniła jego żona. Ma gorączkę od przedwczoraj. I Marek też nie będzie. I Kacper powiedział, że...",
+   "next_text": "Dawałam radę na szkoleniu trzy lata temu."
+  },
+  {
+   "id": "E01-S11-005",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[firm, level, not unkind] To dajesz radę teraz.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 11",
+   "comment": "MARTA / Alicja / cel 1600 ms",
+   "previous_text": "Dawałam radę na szkoleniu trzy lata temu.",
+   "next_text": "Agnieszka -- bierz R-dziewiętnaście. Ela -- R-dwadzieścia dwa. Loginy na karteczkach przy klawiaturach."
+  },
+  {
+   "id": "E01-S11-006",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "text": "[commanding, rapid, calm, not turning around] Agnieszka -- bierz R-dziewiętnaście. Ela -- R-dwadzieścia dwa. Loginy na karteczkach przy klawiaturach.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 11",
+   "comment": "MARTA / Alicja / cel 5000 ms",
+   "previous_text": "To dajesz radę teraz.",
+   "next_text": "Przepraszam, że zawsze mówiłem, że nie umiesz się rozluźnić w weekendy."
+  },
+  {
+   "id": "E01-S12-001",
+   "voice_id": "ihTsqWCgsTDbANOCuZD2",
+   "text": "[hoarse, feverish, tender, apologetic, weak] Przepraszam, że zawsze mówiłem, że nie umiesz się rozluźnić w weekendy.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "PAWEŁ / Jarosław - Naturalny i stanowczy / cel 6900 ms",
+   "previous_text": "Agnieszka -- bierz R-dziewiętnaście. Ela -- R-dwadzieścia dwa. Loginy na karteczkach przy klawiaturach.",
+   "next_text": "Nie przepraszaj za to teraz."
+  },
+  {
+   "id": "E01-S12-002",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[soft, controlled, near whisper] Nie przepraszaj za to teraz.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 2500 ms",
+   "previous_text": "Przepraszam, że zawsze mówiłem, że nie umiesz się rozluźnić w weekendy.",
+   "next_text": "Miałaś rację, że ta kuchnia jest za mała."
+  },
+  {
+   "id": "E01-S12-003",
+   "voice_id": "ihTsqWCgsTDbANOCuZD2",
+   "text": "[hoarse, weak, tender irony] Miałaś rację, że ta kuchnia jest za mała.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "PAWEŁ / Jarosław - Naturalny i stanowczy / cel 5000 ms",
+   "previous_text": "Nie przepraszaj za to teraz.",
+   "next_text": "Paweł."
+  },
+  {
+   "id": "E01-S12-004",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[soft, urgent, near whisper] Paweł.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 500 ms",
+   "previous_text": "Miałaś rację, że ta kuchnia jest za mała.",
+   "next_text": "Co?"
+  },
+  {
+   "id": "E01-S12-006",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[quiet, pleading, controlled] Nie rób podsumowania.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 1500 ms",
+   "previous_text": "Co?",
+   "next_text": "Dziewczynki są u twojej mamy sąsiadki?"
+  },
+  {
+   "id": "E01-S12-007",
+   "voice_id": "ihTsqWCgsTDbANOCuZD2",
+   "text": "[hoarse, weak, concerned, fatherly] Dziewczynki są u twojej mamy sąsiadki?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "PAWEŁ / Jarosław - Naturalny i stanowczy / cel 3500 ms",
+   "previous_text": "Nie rób podsumowania.",
+   "next_text": "Tak. U Bożeny. Śpią już pewnie."
+  },
+  {
+   "id": "E01-S12-008",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[soft, reassuring, near whisper] Tak. U Bożeny. Śpią już pewnie.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 3600 ms",
+   "previous_text": "Dziewczynki są u twojej mamy sąsiadki?",
+   "next_text": "Dobrze."
+  },
+  {
+   "id": "E01-S12-009",
+   "voice_id": "ihTsqWCgsTDbANOCuZD2",
+   "text": "[hoarse, relieved, very weak] Dobrze.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "PAWEŁ / Jarosław - Naturalny i stanowczy / cel 600 ms",
+   "previous_text": "Tak. U Bożeny. Śpią już pewnie.",
+   "next_text": "Aga."
+  },
+  {
+   "id": "E01-S12-010",
+   "voice_id": "ihTsqWCgsTDbANOCuZD2",
+   "text": "[barely audible, hoarse, eyes closed, calling her name] Aga.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "PAWEŁ / Jarosław - Naturalny i stanowczy / cel 600 ms",
+   "previous_text": "Dobrze.",
+   "next_text": "Jestem."
+  },
+  {
+   "id": "E01-S12-011",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[tender, steady, quiet] Jestem.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 500 ms",
+   "previous_text": "Aga.",
+   "next_text": "Zostań."
+  },
+  {
+   "id": "E01-S12-012",
+   "voice_id": "ihTsqWCgsTDbANOCuZD2",
+   "text": "[barely a whisper, hoarse, very weak] Zostań.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "PAWEŁ / Jarosław - Naturalny i stanowczy / cel 600 ms",
+   "previous_text": "Jestem.",
+   "next_text": "Jestem tu. Nigdzie nie idę."
+  },
+  {
+   "id": "E01-S12-013",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[low, soft, steady, near whisper] Jestem tu. Nigdzie nie idę.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 12",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 2900 ms",
+   "previous_text": "Zostań.",
+   "next_text": "O której?"
+  },
+  {
+   "id": "E01-S13-001",
+   "voice_id": "NOWYzprzTwfZQqU76pBX",
+   "text": "[very quiet, gentle, professional, tired] O której?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 13",
+   "comment": "JOANNA / Klara PRO / cel 1100 ms",
+   "previous_text": "Jestem tu. Nigdzie nie idę.",
+   "next_text": "O czwartej czternaście."
+  },
+  {
+   "id": "E01-S13-002",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[flat, dry, exhausted, no vibrato] O czwartej czternaście.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 13",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 1700 ms",
+   "previous_text": "O której?",
+   "next_text": "Ilu mamy nowych od północy?"
+  },
+  {
+   "id": "E01-S13-003",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[flat, exhausted, returning to work mode] Ilu mamy nowych od północy?",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 13",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 2800 ms",
+   "previous_text": "O czwartej czternaście.",
+   "next_text": "Nie liczyłam."
+  },
+  {
+   "id": "E01-S13-004",
+   "voice_id": "NOWYzprzTwfZQqU76pBX",
+   "text": "[quiet, tired, flat] Nie liczyłam.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 13",
+   "comment": "JOANNA / Klara PRO / cel 1100 ms",
+   "previous_text": "Ilu mamy nowych od północy?",
+   "next_text": "Policz. I przygotuj drugie piętro -- będziemy potrzebować miejsca."
+  },
+  {
+   "id": "E01-S13-005",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[firm, level, leader mode returning] Policz. I przygotuj drugie piętro -- będziemy potrzebować miejsca.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 13",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 4400 ms",
+   "previous_text": "Nie liczyłam.",
+   "next_text": "Ogłaszam stan wyjątkowy na terenie całego kraju. Wzywam wszystkich obywateli do..."
+  },
+  {
+   "id": "E01-S14-002",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "text": "[whispering, stunned, to herself, no tremor] To niemożliwe.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 14 — ZERO DAY",
+   "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 2000 ms",
+   "previous_text": "Wirus Y. Klinicznie HYV-1. Śmiertelność u mężczyzn: sto procent. Nie odnotowano żadnego przypadku przeżycia."
+  }
+ ]
+}

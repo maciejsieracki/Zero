@@ -1,0 +1,39 @@
+{
+  "id": "DABROWSKI_P3_55_3_4_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "5f6b899a9625d08dd6b7956ed0a1d711fdc9fec5579f594f94ab3fefe6805e6d",
+  "prompt_chars": 1155,
+  "reference_ids": [
+    "DABROWSKI_P3_55_glowny"
+  ],
+  "references": [
+    {
+      "id": "DABROWSKI_P3_55_glowny",
+      "sha256": "8065bd892964d2db8be10d9d017cf194ade319c0f02e97a3cbc722f82c06750a"
+    }
+  ],
+  "spec_hash": "efc5842637ea6d8dc4f93f5e1bfcf4aadf076957fcca932f51e5a5a9297628b5",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "DABROWSKI_P3_55_3_4_lewo.jpg",
+  "bytes": 294566,
+  "sha256": "493a0dc8eb50244ae4d7dc2154adb760ea78fd255b691e8ebc64bfadeb1d8ef6",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 29.605,
+  "reason": "referencja DABROWSKI_P3_55_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:23:29Z"
+}

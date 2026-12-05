@@ -1,0 +1,32 @@
+{
+  "id": "M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "99e2a7e8c6dd7963ae44696a3a956999711db3e1c13daffbf2436e65f34a31f6",
+  "prompt_chars": 1033,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "67a9c3a3c27ceec32568efbe548a6802a9e1ca6b36b7bc6075e4c4f2462ae56b",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny.jpg",
+  "bytes": 362631,
+  "sha256": "6ad122383185d0c02e12193d14f74aaaddc9449f9b05167c0e57428b405d9a96",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.791,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:21:58Z"
+}

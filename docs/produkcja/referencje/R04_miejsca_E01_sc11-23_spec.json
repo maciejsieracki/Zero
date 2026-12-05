@@ -1,0 +1,739 @@
+[
+ {
+  "id": "M06_SZPITAL_KORYTARZ_ODDZIALU_glowny",
+  "prompt_en": "istniejacy obraz (nie generowac ponownie)",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M06_SZPITAL_KORYTARZ_ODDZIALU_glowny.jpg",
+  "grupa": "istniejace"
+ },
+ {
+  "id": "M02_PSE_SALA_PL_glowny",
+  "prompt_en": "istniejacy obraz (nie generowac ponownie)",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M02_PSE_SALA_PL_glowny.jpg",
+  "grupa": "istniejace"
+ },
+ {
+  "id": "M01_NOWY_SWIAT_MUREK_glowny",
+  "prompt_en": "istniejacy obraz (nie generowac ponownie)",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M01_NOWY_SWIAT_MUREK_glowny.jpg",
+  "grupa": "istniejace"
+ },
+ {
+  "id": "M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of a dim hospital meeting room in the evening: a long conference table with one open laptop, two large wall screens glowing pale blue-white (empty, no faces, no text) as the main light source, and on the opposite wall a large glass window onto a brightly lit hospital corridor with cold fluorescent light. Dark navy walls, cold palette. Camera in the corner by the door at eye height, looking diagonally across the table so that both the screens and the glass window are visible. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny.jpg",
+  "grupa": "M13_SZPITAL_SALA_WIDEOKONFERENCJI",
+  "sekwencje": "Scena 7"
+ },
+ {
+  "id": "M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the door end of the table facing the two wall screens. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny"
+  ],
+  "out_path": "miejsca/M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_N.jpg",
+  "grupa": "M13_SZPITAL_SALA_WIDEOKONFERENCJI",
+  "sekwencje": "Scena 7"
+ },
+ {
+  "id": "M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the screens facing the large glass window onto the corridor. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny"
+  ],
+  "out_path": "miejsca/M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_E.jpg",
+  "grupa": "M13_SZPITAL_SALA_WIDEOKONFERENCJI",
+  "sekwencje": "Scena 7"
+ },
+ {
+  "id": "M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the glass window looking back across the table toward the door. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny"
+  ],
+  "out_path": "miejsca/M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_S.jpg",
+  "grupa": "M13_SZPITAL_SALA_WIDEOKONFERENCJI",
+  "sekwencje": "Scena 7"
+ },
+ {
+  "id": "M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the side of the table facing the side wall with the door. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny"
+  ],
+  "out_path": "miejsca/M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_W.jpg",
+  "grupa": "M13_SZPITAL_SALA_WIDEOKONFERENCJI",
+  "sekwencje": "Scena 7"
+ },
+ {
+  "id": "M14_SZPITAL_OIT_NOC_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of a night intensive-care room: one bed with a raised head section and side rails, head against the wall, empty and neatly made; a bedside monitor on the right side of the bed showing a single green heart trace and no numbers; an IV stand; one plain chair beside the bed; dimmed greenish-grey night light, one small lamp. Camera at the foot of the bed at chair height, looking toward the head of the bed. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M14_SZPITAL_OIT_NOC_glowny.jpg",
+  "grupa": "M14_SZPITAL_OIT_NOC",
+  "sekwencje": "Scena 12"
+ },
+ {
+  "id": "M14_SZPITAL_OIT_NOC_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the foot of the bed facing the head of the bed. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M14_SZPITAL_OIT_NOC_glowny"
+  ],
+  "out_path": "miejsca/M14_SZPITAL_OIT_NOC_widok_N.jpg",
+  "grupa": "M14_SZPITAL_OIT_NOC",
+  "sekwencje": "Scena 12"
+ },
+ {
+  "id": "M14_SZPITAL_OIT_NOC_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the monitor facing across the bed toward the chair. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M14_SZPITAL_OIT_NOC_glowny"
+  ],
+  "out_path": "miejsca/M14_SZPITAL_OIT_NOC_widok_E.jpg",
+  "grupa": "M14_SZPITAL_OIT_NOC",
+  "sekwencje": "Scena 12"
+ },
+ {
+  "id": "M14_SZPITAL_OIT_NOC_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the head of the bed looking toward the door at the foot end. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M14_SZPITAL_OIT_NOC_glowny"
+  ],
+  "out_path": "miejsca/M14_SZPITAL_OIT_NOC_widok_S.jpg",
+  "grupa": "M14_SZPITAL_OIT_NOC",
+  "sekwencje": "Scena 12"
+ },
+ {
+  "id": "M14_SZPITAL_OIT_NOC_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the chair facing across the bed toward the monitor. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M14_SZPITAL_OIT_NOC_glowny"
+  ],
+  "out_path": "miejsca/M14_SZPITAL_OIT_NOC_widok_W.jpg",
+  "grupa": "M14_SZPITAL_OIT_NOC",
+  "sekwencje": "Scena 12"
+ },
+ {
+  "id": "M15_SALON_MARTY_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of a modest Warsaw living room in the evening: a sofa and an armchair facing a television in the corner (the screen dark grey, nothing readable), a warm table lamp beside the sofa, a low coffee table with an empty plate and a fork, curtained dark window. Warm lamp light mixed with a cool bluish glow from the television, slightly desaturated. Camera behind and to the side of the armchair so the television, the sofa and the armchair are all visible. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M15_SALON_MARTY_glowny.jpg",
+  "grupa": "M15_SALON_MARTY",
+  "sekwencje": "Scena 9"
+ },
+ {
+  "id": "M15_SALON_MARTY_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands behind the sofa facing the television corner. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M15_SALON_MARTY_glowny"
+  ],
+  "out_path": "miejsca/M15_SALON_MARTY_widok_N.jpg",
+  "grupa": "M15_SALON_MARTY",
+  "sekwencje": "Scena 9"
+ },
+ {
+  "id": "M15_SALON_MARTY_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the television facing the sofa and the armchair. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M15_SALON_MARTY_glowny"
+  ],
+  "out_path": "miejsca/M15_SALON_MARTY_widok_E.jpg",
+  "grupa": "M15_SALON_MARTY",
+  "sekwencje": "Scena 9"
+ },
+ {
+  "id": "M15_SALON_MARTY_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the window looking back toward the room door. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M15_SALON_MARTY_glowny"
+  ],
+  "out_path": "miejsca/M15_SALON_MARTY_widok_S.jpg",
+  "grupa": "M15_SALON_MARTY",
+  "sekwencje": "Scena 9"
+ },
+ {
+  "id": "M15_SALON_MARTY_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the door facing the window and the armchair. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M15_SALON_MARTY_glowny"
+  ],
+  "out_path": "miejsca/M15_SALON_MARTY_widok_W.jpg",
+  "grupa": "M15_SALON_MARTY",
+  "sekwencje": "Scena 9"
+ },
+ {
+  "id": "M16_POKOJ_KAROLINY_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of a small student bedroom in the afternoon: a window with a wide sill and free floor space under it, soft natural daylight from the window; one upholstered armchair in the corner; a bed and a desk only at the edge of the frame; pale walls. Camera by the door at eye height looking toward the window and the armchair in the corner. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M16_POKOJ_KAROLINY_glowny.jpg",
+  "grupa": "M16_POKOJ_KAROLINY",
+  "sekwencje": "Scena 10, Scena 14"
+ },
+ {
+  "id": "M16_POKOJ_KAROLINY_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the door facing the window. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M16_POKOJ_KAROLINY_glowny"
+  ],
+  "out_path": "miejsca/M16_POKOJ_KAROLINY_widok_N.jpg",
+  "grupa": "M16_POKOJ_KAROLINY",
+  "sekwencje": "Scena 10, Scena 14"
+ },
+ {
+  "id": "M16_POKOJ_KAROLINY_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands under the window facing the armchair in the corner. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M16_POKOJ_KAROLINY_glowny"
+  ],
+  "out_path": "miejsca/M16_POKOJ_KAROLINY_widok_E.jpg",
+  "grupa": "M16_POKOJ_KAROLINY",
+  "sekwencje": "Scena 10, Scena 14"
+ },
+ {
+  "id": "M16_POKOJ_KAROLINY_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the window looking back toward the door. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M16_POKOJ_KAROLINY_glowny"
+  ],
+  "out_path": "miejsca/M16_POKOJ_KAROLINY_widok_S.jpg",
+  "grupa": "M16_POKOJ_KAROLINY",
+  "sekwencje": "Scena 10, Scena 14"
+ },
+ {
+  "id": "M16_POKOJ_KAROLINY_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the armchair facing the desk and the bed. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M16_POKOJ_KAROLINY_glowny"
+  ],
+  "out_path": "miejsca/M16_POKOJ_KAROLINY_widok_W.jpg",
+  "grupa": "M16_POKOJ_KAROLINY",
+  "sekwencje": "Scena 10, Scena 14"
+ },
+ {
+  "id": "M17_OSLO_MIESZKANIE_VERY_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of a sparse, ascetic apartment in Oslo at night: a desk with a laptop and neat stacks of printouts, a single desk lamp as the main light, a large window onto calm night-time Oslo with distant lights, bare walls, no decorations, cold blue-grey palette. Camera from the room entrance looking toward the desk and the window. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg",
+  "grupa": "M17_OSLO_MIESZKANIE_VERY",
+  "sekwencje": "Scena 8"
+ },
+ {
+  "id": "M17_OSLO_MIESZKANIE_VERY_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the entrance facing the desk and the window. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M17_OSLO_MIESZKANIE_VERY_glowny"
+  ],
+  "out_path": "miejsca/M17_OSLO_MIESZKANIE_VERY_widok_N.jpg",
+  "grupa": "M17_OSLO_MIESZKANIE_VERY",
+  "sekwencje": "Scena 8"
+ },
+ {
+  "id": "M17_OSLO_MIESZKANIE_VERY_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the desk facing the bare side wall. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M17_OSLO_MIESZKANIE_VERY_glowny"
+  ],
+  "out_path": "miejsca/M17_OSLO_MIESZKANIE_VERY_widok_E.jpg",
+  "grupa": "M17_OSLO_MIESZKANIE_VERY",
+  "sekwencje": "Scena 8"
+ },
+ {
+  "id": "M17_OSLO_MIESZKANIE_VERY_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the window looking back into the room toward the entrance. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M17_OSLO_MIESZKANIE_VERY_glowny"
+  ],
+  "out_path": "miejsca/M17_OSLO_MIESZKANIE_VERY_widok_S.jpg",
+  "grupa": "M17_OSLO_MIESZKANIE_VERY",
+  "sekwencje": "Scena 8"
+ },
+ {
+  "id": "M17_OSLO_MIESZKANIE_VERY_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the desk facing the window and the city. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M17_OSLO_MIESZKANIE_VERY_glowny"
+  ],
+  "out_path": "miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg",
+  "grupa": "M17_OSLO_MIESZKANIE_VERY",
+  "sekwencje": "Scena 8"
+ },
+ {
+  "id": "M18_OSLO_GABINET_UNIWERSYTET_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of a small university office in Oslo on a rainy day: a tidy desk with a laptop, bookshelves, a window with steady rain streaming down the glass, cool steel-grey daylight. Camera by the door looking toward the desk and the rainy window. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M18_OSLO_GABINET_UNIWERSYTET_glowny.jpg",
+  "grupa": "M18_OSLO_GABINET_UNIWERSYTET",
+  "sekwencje": "Blok P4"
+ },
+ {
+  "id": "M18_OSLO_GABINET_UNIWERSYTET_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the door facing the desk and the window. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M18_OSLO_GABINET_UNIWERSYTET_glowny"
+  ],
+  "out_path": "miejsca/M18_OSLO_GABINET_UNIWERSYTET_widok_N.jpg",
+  "grupa": "M18_OSLO_GABINET_UNIWERSYTET",
+  "sekwencje": "Blok P4"
+ },
+ {
+  "id": "M18_OSLO_GABINET_UNIWERSYTET_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the desk facing the bookshelves. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M18_OSLO_GABINET_UNIWERSYTET_glowny"
+  ],
+  "out_path": "miejsca/M18_OSLO_GABINET_UNIWERSYTET_widok_E.jpg",
+  "grupa": "M18_OSLO_GABINET_UNIWERSYTET",
+  "sekwencje": "Blok P4"
+ },
+ {
+  "id": "M18_OSLO_GABINET_UNIWERSYTET_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the window looking back toward the door. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M18_OSLO_GABINET_UNIWERSYTET_glowny"
+  ],
+  "out_path": "miejsca/M18_OSLO_GABINET_UNIWERSYTET_widok_S.jpg",
+  "grupa": "M18_OSLO_GABINET_UNIWERSYTET",
+  "sekwencje": "Blok P4"
+ },
+ {
+  "id": "M18_OSLO_GABINET_UNIWERSYTET_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the bookshelves facing the window. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M18_OSLO_GABINET_UNIWERSYTET_glowny"
+  ],
+  "out_path": "miejsca/M18_OSLO_GABINET_UNIWERSYTET_widok_W.jpg",
+  "grupa": "M18_OSLO_GABINET_UNIWERSYTET",
+  "sekwencje": "Blok P4"
+ },
+ {
+  "id": "M19_OSLO_LAB_NOCNY_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of a dark university laboratory at night: one workstation lit by a single work lamp, a blank whiteboard beside it, benches with equipment fading into darkness, cold palette. Camera at the end of the bench aisle looking toward the lit workstation. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M19_OSLO_LAB_NOCNY_glowny.jpg",
+  "grupa": "M19_OSLO_LAB_NOCNY",
+  "sekwencje": "Blok P4"
+ },
+ {
+  "id": "M19_OSLO_LAB_NOCNY_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the end of the aisle facing the lit workstation. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M19_OSLO_LAB_NOCNY_glowny"
+  ],
+  "out_path": "miejsca/M19_OSLO_LAB_NOCNY_widok_N.jpg",
+  "grupa": "M19_OSLO_LAB_NOCNY",
+  "sekwencje": "Blok P4"
+ },
+ {
+  "id": "M19_OSLO_LAB_NOCNY_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the workstation facing the whiteboard. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M19_OSLO_LAB_NOCNY_glowny"
+  ],
+  "out_path": "miejsca/M19_OSLO_LAB_NOCNY_widok_E.jpg",
+  "grupa": "M19_OSLO_LAB_NOCNY",
+  "sekwencje": "Blok P4"
+ },
+ {
+  "id": "M19_OSLO_LAB_NOCNY_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the workstation looking back down the dark aisle. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M19_OSLO_LAB_NOCNY_glowny"
+  ],
+  "out_path": "miejsca/M19_OSLO_LAB_NOCNY_widok_S.jpg",
+  "grupa": "M19_OSLO_LAB_NOCNY",
+  "sekwencje": "Blok P4"
+ },
+ {
+  "id": "M19_OSLO_LAB_NOCNY_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the benches facing the dark windows. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M19_OSLO_LAB_NOCNY_glowny"
+  ],
+  "out_path": "miejsca/M19_OSLO_LAB_NOCNY_widok_W.jpg",
+  "grupa": "M19_OSLO_LAB_NOCNY",
+  "sekwencje": "Blok P4"
+ },
+ {
+  "id": "M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of a bare, bright press-conference hall: a lectern with a microphone and a glass of water on a low stage, a plain pale-blue backdrop without any logo, rows of empty chairs for journalists, cameras on tripods at the back. Clean even light. Camera from the middle of the chair rows facing the lectern. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny.jpg",
+  "grupa": "M20_GENEWA_SALA_KONFERENCYJNA_WHO",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M20_GENEWA_SALA_KONFERENCYJNA_WHO_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands between the chair rows facing the lectern. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny"
+  ],
+  "out_path": "miejsca/M20_GENEWA_SALA_KONFERENCYJNA_WHO_widok_N.jpg",
+  "grupa": "M20_GENEWA_SALA_KONFERENCYJNA_WHO",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M20_GENEWA_SALA_KONFERENCYJNA_WHO_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the side wall facing across the chairs. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny"
+  ],
+  "out_path": "miejsca/M20_GENEWA_SALA_KONFERENCYJNA_WHO_widok_E.jpg",
+  "grupa": "M20_GENEWA_SALA_KONFERENCYJNA_WHO",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M20_GENEWA_SALA_KONFERENCYJNA_WHO_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the lectern looking toward the chairs and the cameras. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny"
+  ],
+  "out_path": "miejsca/M20_GENEWA_SALA_KONFERENCYJNA_WHO_widok_S.jpg",
+  "grupa": "M20_GENEWA_SALA_KONFERENCYJNA_WHO",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M20_GENEWA_SALA_KONFERENCYJNA_WHO_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the opposite side wall facing across the chairs. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny"
+  ],
+  "out_path": "miejsca/M20_GENEWA_SALA_KONFERENCYJNA_WHO_widok_W.jpg",
+  "grupa": "M20_GENEWA_SALA_KONFERENCYJNA_WHO",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M21_OSLO_HOTEL_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of an anonymous hotel room in Oslo at night: a neatly made bed, a television on a low cabinet showing a dark world map with orange zones (no labels), no personal belongings, cold light from the screen on the bedspread, a curtained window. Camera by the door looking toward the bed and the television. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M21_OSLO_HOTEL_glowny.jpg",
+  "grupa": "M21_OSLO_HOTEL",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M21_OSLO_HOTEL_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands by the door facing the bed and the television. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M21_OSLO_HOTEL_glowny"
+  ],
+  "out_path": "miejsca/M21_OSLO_HOTEL_widok_N.jpg",
+  "grupa": "M21_OSLO_HOTEL",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M21_OSLO_HOTEL_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the bed facing the television. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M21_OSLO_HOTEL_glowny"
+  ],
+  "out_path": "miejsca/M21_OSLO_HOTEL_widok_E.jpg",
+  "grupa": "M21_OSLO_HOTEL",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M21_OSLO_HOTEL_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the window looking back toward the door. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M21_OSLO_HOTEL_glowny"
+  ],
+  "out_path": "miejsca/M21_OSLO_HOTEL_widok_S.jpg",
+  "grupa": "M21_OSLO_HOTEL",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M21_OSLO_HOTEL_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the television facing the bed. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M21_OSLO_HOTEL_glowny"
+  ],
+  "out_path": "miejsca/M21_OSLO_HOTEL_widok_W.jpg",
+  "grupa": "M21_OSLO_HOTEL",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M22_ESA_DARMSTADT_KONTROLA_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of a spaceflight control room: rows of consoles with screens, one central console with a single screen glowing with an illegible status line, large dark wall displays with abstract orbit lines, cool dark interior where screens are the main light source, no logos. Camera from the back row looking toward the central console. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M22_ESA_DARMSTADT_KONTROLA_glowny.jpg",
+  "grupa": "M22_ESA_DARMSTADT_KONTROLA",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M22_ESA_DARMSTADT_KONTROLA_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands from the back row facing the central console and the wall displays. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M22_ESA_DARMSTADT_KONTROLA_glowny"
+  ],
+  "out_path": "miejsca/M22_ESA_DARMSTADT_KONTROLA_widok_N.jpg",
+  "grupa": "M22_ESA_DARMSTADT_KONTROLA",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M22_ESA_DARMSTADT_KONTROLA_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the side aisle facing across the console rows. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M22_ESA_DARMSTADT_KONTROLA_glowny"
+  ],
+  "out_path": "miejsca/M22_ESA_DARMSTADT_KONTROLA_widok_E.jpg",
+  "grupa": "M22_ESA_DARMSTADT_KONTROLA",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M22_ESA_DARMSTADT_KONTROLA_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the wall displays looking back over the consoles. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M22_ESA_DARMSTADT_KONTROLA_glowny"
+  ],
+  "out_path": "miejsca/M22_ESA_DARMSTADT_KONTROLA_widok_S.jpg",
+  "grupa": "M22_ESA_DARMSTADT_KONTROLA",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M22_ESA_DARMSTADT_KONTROLA_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the opposite side aisle facing across the console rows. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M22_ESA_DARMSTADT_KONTROLA_glowny"
+  ],
+  "out_path": "miejsca/M22_ESA_DARMSTADT_KONTROLA_widok_W.jpg",
+  "grupa": "M22_ESA_DARMSTADT_KONTROLA",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M23_LABORATORIUM_AGI_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of a small modern laboratory: one white bench with a computer screen showing two aligned abstract genetic sequences as coloured bars (no letters), a stool, pipettes and racks, cold white light, the screen as a soft light source. Camera from the doorway looking toward the bench and the screen. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M23_LABORATORIUM_AGI_glowny.jpg",
+  "grupa": "M23_LABORATORIUM_AGI",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M23_LABORATORIUM_AGI_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands from the doorway facing the bench and the screen. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M23_LABORATORIUM_AGI_glowny"
+  ],
+  "out_path": "miejsca/M23_LABORATORIUM_AGI_widok_N.jpg",
+  "grupa": "M23_LABORATORIUM_AGI",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M23_LABORATORIUM_AGI_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the bench facing the shelves. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M23_LABORATORIUM_AGI_glowny"
+  ],
+  "out_path": "miejsca/M23_LABORATORIUM_AGI_widok_E.jpg",
+  "grupa": "M23_LABORATORIUM_AGI",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M23_LABORATORIUM_AGI_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at the bench looking back toward the doorway. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M23_LABORATORIUM_AGI_glowny"
+  ],
+  "out_path": "miejsca/M23_LABORATORIUM_AGI_widok_S.jpg",
+  "grupa": "M23_LABORATORIUM_AGI",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M23_LABORATORIUM_AGI_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands beside the stool facing the window. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M23_LABORATORIUM_AGI_glowny"
+  ],
+  "out_path": "miejsca/M23_LABORATORIUM_AGI_widok_W.jpg",
+  "grupa": "M23_LABORATORIUM_AGI",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M24_BALTYK_GAZOWIEC_LNG_glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Very wide view of a dark-hulled LNG carrier ship at dawn on a flat steel-grey Baltic sea with low mist over the water, four large white spherical tank domes on deck, a long wake behind it, cold dawn light, nobody visible on deck. Camera high above the sea at a distance, three-quarter view from the bow. Light and colour as described. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "miejsca/M24_BALTYK_GAZOWIEC_LNG_glowny.jpg",
+  "grupa": "M24_BALTYK_GAZOWIEC_LNG",
+  "sekwencje": "Scena 15"
+ },
+ {
+  "id": "M24_BALTYK_GAZOWIEC_LNG_widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands high above the sea ahead of the bow, the ship coming toward the camera. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M24_BALTYK_GAZOWIEC_LNG_glowny"
+  ],
+  "out_path": "miejsca/M24_BALTYK_GAZOWIEC_LNG_widok_N.jpg",
+  "grupa": "M24_BALTYK_GAZOWIEC_LNG",
+  "sekwencje": "Scena 15"
+ },
+ {
+  "id": "M24_BALTYK_GAZOWIEC_LNG_widok_E",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its east side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands on the deck level beside the tank domes looking along the deck toward the bow. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M24_BALTYK_GAZOWIEC_LNG_glowny"
+  ],
+  "out_path": "miejsca/M24_BALTYK_GAZOWIEC_LNG_widok_E.jpg",
+  "grupa": "M24_BALTYK_GAZOWIEC_LNG",
+  "sekwencje": "Scena 15"
+ },
+ {
+  "id": "M24_BALTYK_GAZOWIEC_LNG_widok_S",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its south side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands high above the sea behind the stern, the wake in the foreground. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M24_BALTYK_GAZOWIEC_LNG_glowny"
+  ],
+  "out_path": "miejsca/M24_BALTYK_GAZOWIEC_LNG_widok_S.jpg",
+  "grupa": "M24_BALTYK_GAZOWIEC_LNG",
+  "sekwencje": "Scena 15"
+ },
+ {
+  "id": "M24_BALTYK_GAZOWIEC_LNG_widok_W",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its west side (north, east, south and west are only working labels of the place plan, not compass directions): the camera stands at sea level beside the hull, the dark hull filling half of the frame. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M24_BALTYK_GAZOWIEC_LNG_glowny"
+  ],
+  "out_path": "miejsca/M24_BALTYK_GAZOWIEC_LNG_widok_W.jpg",
+  "grupa": "M24_BALTYK_GAZOWIEC_LNG",
+  "sekwencje": "Scena 15"
+ },
+ {
+  "id": "M02_PSE_SALA_PL_popoludnie",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place, the same camera angle, architecture and drawing style. Change only the light: late afternoon, warm low sun from the windows, longer shadows. The wall map of Poland stays green. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M02_PSE_SALA_PL_glowny"
+  ],
+  "out_path": "miejsca/M02_PSE_SALA_PL_popoludnie.jpg",
+  "grupa": "stany",
+  "sekwencje": "Scena 5, Scena 6"
+ },
+ {
+  "id": "M02_PSE_SALA_PL_mapa_pomaranczowa",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place, the same camera angle, architecture and drawing style. Change only the big wall screen: the same map of Poland now shows several ORANGE points and a few orange lines among the green network, no red, no text. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M02_PSE_SALA_PL_glowny"
+  ],
+  "out_path": "miejsca/M02_PSE_SALA_PL_mapa_pomaranczowa.jpg",
+  "grupa": "stany",
+  "sekwencje": "Scena 5, Scena 6"
+ },
+ {
+  "id": "M02_PSE_SALA_PL_mapa_czerwona",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place, the same camera angle, architecture and drawing style. Change only the big wall screen: the same map of Poland is now mostly ORANGE with a few RED points, no text. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M02_PSE_SALA_PL_glowny"
+  ],
+  "out_path": "miejsca/M02_PSE_SALA_PL_mapa_czerwona.jpg",
+  "grupa": "stany",
+  "sekwencje": "Scena 11"
+ },
+ {
+  "id": "M02_PSE_SALA_PL_zero_day",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place, the same camera angle, architecture and drawing style. The same control room almost deserted: at most three occupied-looking consoles (chairs pulled out, no people), abandoned mugs, one overturned office chair; the wall map of Poland is nearly all ORANGE with many RED points; dimmer light. No people, no text. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M02_PSE_SALA_PL_glowny"
+  ],
+  "out_path": "miejsca/M02_PSE_SALA_PL_zero_day.jpg",
+  "grupa": "stany",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M06_SZPITAL_KORYTARZ_ODDZIALU_swit_pusty",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place, the same camera angle, architecture and drawing style. The same corridor at first grey dawn light through the windows, completely empty, empty chairs along the wall, quiet, no trolleys. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M06_SZPITAL_KORYTARZ_ODDZIALU_glowny"
+  ],
+  "out_path": "miejsca/M06_SZPITAL_KORYTARZ_ODDZIALU_swit_pusty.jpg",
+  "grupa": "stany",
+  "sekwencje": "Scena 13"
+ },
+ {
+  "id": "M01_NOWY_SWIAT_zero_day",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place, the same camera angle, architecture and drawing style. The same street completely empty: no pedestrians, no tram, no bicycles, cafe chairs stacked, long calm morning shadows, and only one small dog without a leash far away on the pavement. No people. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M01_NOWY_SWIAT_MUREK_glowny"
+  ],
+  "out_path": "miejsca/M01_NOWY_SWIAT_zero_day.jpg",
+  "grupa": "stany",
+  "sekwencje": "Scena 14"
+ },
+ {
+  "id": "M16_POKOJ_KAROLINY_zero_day",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place, the same camera angle, architecture and drawing style. The same room darker and colder, dim light; on the armchair lies a pale yellow cable-knit sweater with a small cartoon green dinosaur in round glasses, the only warm colour in the frame; a smartphone lying face up on the floor under the window, screen dark. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M16_POKOJ_KAROLINY_glowny"
+  ],
+  "out_path": "miejsca/M16_POKOJ_KAROLINY_zero_day.jpg",
+  "grupa": "stany",
+  "sekwencje": "Scena 14"
+ }
+]
