@@ -16,7 +16,7 @@ ev=[
  Z.fx('S1_smiech_Karolina_krotki_delikatny',K04+14.3,target=-14),
  dict(path='media/elevenlabs_nowe/Michal_smiech_delikatny_takeA.mp3',start=K04+15.7,target=-17),
  Z.fx('S1_telefon_wibracja',K04+18.8,target=-12),
- dl(7, K05+0.75,1.30,'KAROLINA'),
+ dl(7, K05-0.25,1.30,'KAROLINA'),
  dl(14,K05+3.10,1.30,'MICHAL'),
  dl(11,K05+6.50,1.00,'KAROLINA'),
  dl(18,K05+9.30,1.20,'MARTA',filt=PH,trim=2.0,fade_out=0.25),
@@ -26,4 +26,4 @@ ev=[
  dl(17,K06+3.90,1.30,'KAROLINA'),
  Z.fx('S1_smiech_Karolina_krotki_delikatny',K07+2.3,target=-14),
 ]
-Z.build('media/scena1/SCENA1_audio_pod_wideo_v3.mp3',76.5,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,[],ev)
+Z.build('media/scena1/SCENA1_audio_pod_wideo_v4.mp3',76.5,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,[],ev)
