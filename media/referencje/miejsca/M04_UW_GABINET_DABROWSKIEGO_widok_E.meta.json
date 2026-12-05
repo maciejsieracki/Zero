@@ -1,0 +1,39 @@
+{
+  "id": "M04_UW_GABINET_DABROWSKIEGO_widok_E",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "12fee44192529daabc4d3e90247bdfd6e06c2e51719976b401544d6eb496eb71",
+  "prompt_chars": 1335,
+  "reference_ids": [
+    "M04_UW_GABINET_DABROWSKIEGO_glowny"
+  ],
+  "references": [
+    {
+      "id": "M04_UW_GABINET_DABROWSKIEGO_glowny",
+      "sha256": "9f4055417e21c8cb8f832c6e6aae10a9abce4aa3683bb0ae1fd40d9701fd27c9"
+    }
+  ],
+  "spec_hash": "ec2eb277d35a9212b4763513c7b8a4dccef250b21774e975c36578ba1fb81379",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M04_UW_GABINET_DABROWSKIEGO_widok_E.jpg",
+  "bytes": 567840,
+  "sha256": "a3fa01cc095eaf98b56e15e88f98baa0bccb64f8318fe9d0210002c179e729ca",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 22.079,
+  "reason": "referencja M04_UW_GABINET_DABROWSKIEGO_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:30:09Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "KAROLINA_19_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "594bc4ad4af3b5540cf106a5622e5f475254b3c972aefc945af7f3736459c67f",
+  "prompt_chars": 1243,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "46cc9405cbd60bab947ca1c549d385fec8e840f9e540b0e7b8851c6f09213b4e",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "KAROLINA_19_glowny.jpg",
+  "bytes": 409407,
+  "sha256": "369834b0772a36a22f2aa1202ee4f0fb5941f5ad13c3a894758dbcb475d98db4",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.866,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:25:50Z"
+}

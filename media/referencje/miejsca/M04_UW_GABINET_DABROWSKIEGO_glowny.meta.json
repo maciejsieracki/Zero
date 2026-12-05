@@ -1,0 +1,32 @@
+{
+  "id": "M04_UW_GABINET_DABROWSKIEGO_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "6e8f31a2597b54d981012ac28419e22efba91f64392d705efbf03c3e8fb04eea",
+  "prompt_chars": 1673,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "bf7ba71d852d77a7c2d6d2b963c2be396b8909c965bc350d7ae3d781e8db0f41",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M04_UW_GABINET_DABROWSKIEGO_glowny.jpg",
+  "bytes": 657368,
+  "sha256": "9f4055417e21c8cb8f832c6e6aae10a9abce4aa3683bb0ae1fd40d9701fd27c9",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 27.059,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:29:28Z"
+}

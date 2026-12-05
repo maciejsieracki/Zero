@@ -1,0 +1,39 @@
+{
+  "id": "MICHAL_22_sylwetka",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "198d599e564327d814c198622a0d96e174a2fa3b2ad662df383458e715e85e95",
+  "prompt_chars": 1421,
+  "reference_ids": [
+    "MICHAL_22_glowny"
+  ],
+  "references": [
+    {
+      "id": "MICHAL_22_glowny",
+      "sha256": "3c5c1e0ade4be07d034a5b6ca203465116e967314400b00ad7c813f98112c000"
+    }
+  ],
+  "spec_hash": "fdc46a6a4bd6aba5e84e5a969db4f424ef8c32c7ddf6081744840a5f6ae97063",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "MICHAL_22_sylwetka.jpg",
+  "bytes": 284945,
+  "sha256": "3032080c556f947a151e1e94a47aefb0d587d6c400549fb213e53ec35b7780a7",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.875,
+  "reason": "referencja MICHAL_22_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:24:19Z"
+}

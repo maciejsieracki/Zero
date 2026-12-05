@@ -1,0 +1,39 @@
+{
+  "id": "M01_NOWY_SWIAT_MUREK_widok_E",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "4a8792f8588ea9a907b1a7f04d4d400a07ed13433c63e1ef531c7a996d48c635",
+  "prompt_chars": 1703,
+  "reference_ids": [
+    "M01_NOWY_SWIAT_MUREK_glowny"
+  ],
+  "references": [
+    {
+      "id": "M01_NOWY_SWIAT_MUREK_glowny",
+      "sha256": "18030c1c8e4cc62bba6c0f0a767399ef98edfe0455a83e61887883c460b7db97"
+    }
+  ],
+  "spec_hash": "95442287c4171b2623f68f8b63d4f30eab9306ad159f3be86b496987a4b79689",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M01_NOWY_SWIAT_MUREK_widok_E.jpg",
+  "bytes": 584978,
+  "sha256": "70cb59faa54a31933927177f9ff64ba7d7b4cf4951e66032effc40fac064f613",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 22.727,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:25:56Z"
+}

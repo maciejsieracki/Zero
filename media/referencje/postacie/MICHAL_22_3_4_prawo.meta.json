@@ -1,0 +1,39 @@
+{
+  "id": "MICHAL_22_3_4_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "a8904d8033d59798fc320a421edfd2141c7c49b76ba2c94c6cb1217f30e977e9",
+  "prompt_chars": 1404,
+  "reference_ids": [
+    "MICHAL_22_glowny"
+  ],
+  "references": [
+    {
+      "id": "MICHAL_22_glowny",
+      "sha256": "3c5c1e0ade4be07d034a5b6ca203465116e967314400b00ad7c813f98112c000"
+    }
+  ],
+  "spec_hash": "a8608b59a20ebd07c64be61ca42981435f3d8f3afa91292c8bf1cd5397f8a72b",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "MICHAL_22_3_4_prawo.jpg",
+  "bytes": 411584,
+  "sha256": "6d56f57e145496ef45b5f58264b9fe4279955f645a9f4a0bfcb35a4503d5fcea",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.947,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:27:05Z"
+}

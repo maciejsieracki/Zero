@@ -1,0 +1,39 @@
+{
+  "id": "KAROLINA_19_3_4_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "0714b4e94745abd4baebf763b0f9e216ed9b33681464c8032960e23d399071da",
+  "prompt_chars": 1458,
+  "reference_ids": [
+    "KAROLINA_19_glowny"
+  ],
+  "references": [
+    {
+      "id": "KAROLINA_19_glowny",
+      "sha256": "369834b0772a36a22f2aa1202ee4f0fb5941f5ad13c3a894758dbcb475d98db4"
+    }
+  ],
+  "spec_hash": "3fb73330a21a45a314035fd5b5b59c6a4738a3461354fb430e7da225e5fbb9be",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "KAROLINA_19_3_4_prawo.jpg",
+  "bytes": 360137,
+  "sha256": "705765bfa6db48cdc449ba5969b376ad49db0cba244fce1932e9eedb57b8d357",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.422,
+  "reason": "referencja KAROLINA_19_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:26:27Z"
+}

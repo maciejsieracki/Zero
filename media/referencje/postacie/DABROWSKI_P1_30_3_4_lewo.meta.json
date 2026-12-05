@@ -1,0 +1,39 @@
+{
+  "id": "DABROWSKI_P1_30_3_4_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "12afed97c223c70af2db6b4bb9cc0923309ef807bed687991a2f3464231aac6c",
+  "prompt_chars": 1203,
+  "reference_ids": [
+    "DABROWSKI_P1_30_glowny"
+  ],
+  "references": [
+    {
+      "id": "DABROWSKI_P1_30_glowny",
+      "sha256": "13676f999ef479396a32ddd32e77e604c6d774faa939e3fff5119de40ebf5807"
+    }
+  ],
+  "spec_hash": "6c2a38d131aff6c9a21f6d8f9135a62c25202e0b66c1feddd3f776b5ab211d8e",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "DABROWSKI_P1_30_3_4_lewo.jpg",
+  "bytes": 339235,
+  "sha256": "8b29460ffc15cdccd31de2cf6770995ed5b4c10d48e85b8166486de406632d38",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.514,
+  "reason": "referencja DABROWSKI_P1_30_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:34:09Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "VERA_P2_35_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "9b62d37dbfc60e2c7b6e3d60aa1eb537c7fc1bedbb39659172f315ba9682ee16",
+  "prompt_chars": 1348,
+  "reference_ids": [
+    "VERA_dzis64_glowny"
+  ],
+  "references": [
+    {
+      "id": "VERA_dzis64_glowny",
+      "sha256": "2125b15b637e35a79b0371f4731f788ec6e644e500d9fc0e440411d3193d2fe3"
+    }
+  ],
+  "spec_hash": "8ca8ea7d5adf2e032bf83a71a8f2997ee717ff7349d21d99681446404c606771",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "VERA_P2_35_glowny.jpg",
+  "bytes": 274648,
+  "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.154,
+  "reason": "referencja VERA_dzis64_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:32:14Z"
+}

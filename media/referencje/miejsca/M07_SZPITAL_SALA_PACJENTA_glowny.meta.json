@@ -1,0 +1,32 @@
+{
+  "id": "M07_SZPITAL_SALA_PACJENTA_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "59ae99f3bb50ee0d021a771391a3d200c667d4a95bd6e03f6ef07232d87727cd",
+  "prompt_chars": 1470,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "3acf4759e888bcca22dd884cfc54a0afd9c25c4cb30d0239677492b562221ed3",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M07_SZPITAL_SALA_PACJENTA_glowny.jpg",
+  "bytes": 304301,
+  "sha256": "a2e38ed8f25a7f3241c00563572d0833f65ae123201014e64cf0081368be0aa0",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 22.322,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:35:01Z"
+}

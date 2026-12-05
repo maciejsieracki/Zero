@@ -1,0 +1,39 @@
+{
+  "id": "M06_SZPITAL_KORYTARZ_ODDZIALU_widok_S",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "8ef34bf7f87a63ba97094697b108bc89162d691b31d1fbf412f4fd9a9216fe0d",
+  "prompt_chars": 1326,
+  "reference_ids": [
+    "M06_SZPITAL_KORYTARZ_ODDZIALU_glowny"
+  ],
+  "references": [
+    {
+      "id": "M06_SZPITAL_KORYTARZ_ODDZIALU_glowny",
+      "sha256": "b25f39c2fefca2c7da97b5a768e5f868af5caf8453a661854c819983c4c05038"
+    }
+  ],
+  "spec_hash": "f6baa64d01a6dbf4c4a521234404c7770c31d68f363b627a10561632f84b8416",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M06_SZPITAL_KORYTARZ_ODDZIALU_widok_S.jpg",
+  "bytes": 351649,
+  "sha256": "0a748f77c1d2a7efa0e2a7a0d4b55e39881f06811ad0ac3fe3b8c2dfdaf34d91",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.968,
+  "reason": "referencja M06_SZPITAL_KORYTARZ_ODDZIALU_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:34:19Z"
+}

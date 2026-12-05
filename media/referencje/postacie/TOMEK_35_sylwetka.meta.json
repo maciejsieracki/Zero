@@ -1,0 +1,39 @@
+{
+  "id": "TOMEK_35_sylwetka",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "46d38868afa318f5ba47b61e5884d2aede28556b5cd7e0a69592f53588a08cb7",
+  "prompt_chars": 1116,
+  "reference_ids": [
+    "TOMEK_35_glowny"
+  ],
+  "references": [
+    {
+      "id": "TOMEK_35_glowny",
+      "sha256": "21a68a62a4d9ff73df3a4b388a357393e9bd22bc461d1eba3e19b7b1fcba9d54"
+    }
+  ],
+  "spec_hash": "c64b3c9b7c7e7db71fad4aad36ccf9d9816bda7b6c2f0fc8caae8a1c55fed18d",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "TOMEK_35_sylwetka.jpg",
+  "bytes": 241223,
+  "sha256": "b462bf9e863b6df9d91bc2c0c9af5a955ff05d7c7be6e372921e6ed32e19723a",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.432,
+  "reason": "referencja TOMEK_35_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:29:29Z"
+}

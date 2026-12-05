@@ -1,0 +1,39 @@
+{
+  "id": "MARTA_38_3_4_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "436fd3e12b746c045dbc4d1fa1fb53ae31866d2eb01798b5160d064606460eb2",
+  "prompt_chars": 1290,
+  "reference_ids": [
+    "MARTA_38_glowny"
+  ],
+  "references": [
+    {
+      "id": "MARTA_38_glowny",
+      "sha256": "c38dcecb82182ed4ce8cf9a69a87794f35b50ea03455e6a7a238211c836833de"
+    }
+  ],
+  "spec_hash": "f660c911bb5279207db2512fa9b4b2b5a89c5ed24e1d9131abdc1a97475ea9d1",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "MARTA_38_3_4_lewo.jpg",
+  "bytes": 280510,
+  "sha256": "e59849e336744710c8f88f7d3329be91029ae40025eceae1f61f97a3ddc28a34",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.515,
+  "reason": "referencja MARTA_38_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:27:41Z"
+}

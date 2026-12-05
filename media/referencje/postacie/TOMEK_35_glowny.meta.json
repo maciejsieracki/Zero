@@ -1,0 +1,32 @@
+{
+  "id": "TOMEK_35_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "eef4d779f942eb4fe003ef2ba6f7352eafd7ad99a624ba0dad20894b0540a0ea",
+  "prompt_chars": 884,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "1292cc96e1c35ac4d11ef6cbf9e4ad6f821aa3bc3f18f65685f165525d6ceff1",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "TOMEK_35_glowny.jpg",
+  "bytes": 378133,
+  "sha256": "21a68a62a4d9ff73df3a4b388a357393e9bd22bc461d1eba3e19b7b1fcba9d54",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 13.9,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:28:36Z"
+}

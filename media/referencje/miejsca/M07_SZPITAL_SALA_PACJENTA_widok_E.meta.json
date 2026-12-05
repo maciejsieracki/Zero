@@ -1,0 +1,39 @@
+{
+  "id": "M07_SZPITAL_SALA_PACJENTA_widok_E",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "74c5b0cf3901e1170901d0c1a71863af20281d1a5dbb01586852765542f09335",
+  "prompt_chars": 1284,
+  "reference_ids": [
+    "M07_SZPITAL_SALA_PACJENTA_glowny"
+  ],
+  "references": [
+    {
+      "id": "M07_SZPITAL_SALA_PACJENTA_glowny",
+      "sha256": "a2e38ed8f25a7f3241c00563572d0833f65ae123201014e64cf0081368be0aa0"
+    }
+  ],
+  "spec_hash": "6631be8fecd87c5a038bd24e1d71e809e8401aec57bce3eca55dac92b7e17bcd",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M07_SZPITAL_SALA_PACJENTA_widok_E.jpg",
+  "bytes": 273576,
+  "sha256": "8879c7cc290b661f0847e738e75d35b1df4b37f0f2d257626734871a604b4026",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 19.195,
+  "reason": "referencja M07_SZPITAL_SALA_PACJENTA_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:35:37Z"
+}

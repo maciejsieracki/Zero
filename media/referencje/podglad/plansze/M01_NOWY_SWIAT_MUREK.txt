@@ -1,0 +1,4 @@
+Plansza: M01_NOWY_SWIAT_MUREK
+Kolejnosc kafelkow (od lewej do prawej, z gory na dol):
+  1. rzad 1, kolumna 1: M01_NOWY_SWIAT_MUREK_glowny
+  2. rzad 1, kolumna 2: M01_NOWY_SWIAT_MUREK_widok_N

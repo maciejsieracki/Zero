@@ -1,0 +1,32 @@
+{
+  "id": "M06_SZPITAL_KORYTARZ_ODDZIALU_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "beaf923cfd50a1888b19688425b279edbeb62bef0779a2e0d9e39561df877843",
+  "prompt_chars": 1572,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "8afec683779bfce5da0887c74655e9ae75d6d8669829512293d8fff0e6bdf6e1",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M06_SZPITAL_KORYTARZ_ODDZIALU_glowny.jpg",
+  "bytes": 416371,
+  "sha256": "b25f39c2fefca2c7da97b5a768e5f868af5caf8453a661854c819983c4c05038",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 24.731,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:33:14Z"
+}

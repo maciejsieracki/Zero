@@ -1,0 +1,39 @@
+{
+  "id": "VERA_dzis64_sylwetka",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "271d61fde379cb2f6d12fa55e1b4e7b6dc6fbade89701d4f540ed7922059913f",
+  "prompt_chars": 1233,
+  "reference_ids": [
+    "VERA_dzis64_glowny"
+  ],
+  "references": [
+    {
+      "id": "VERA_dzis64_glowny",
+      "sha256": "2125b15b637e35a79b0371f4731f788ec6e644e500d9fc0e440411d3193d2fe3"
+    }
+  ],
+  "spec_hash": "9cf898d6f4f64e1ad567fb7502cf845ea45dc55e90f3b83022503f7855f3241f",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "VERA_dzis64_sylwetka.jpg",
+  "bytes": 212917,
+  "sha256": "6054b8aee47507f2a5d47c04b930bae5e3fed5f274b094616fb34004461fc790",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 21.337,
+  "reason": "referencja VERA_dzis64_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:30:40Z"
+}

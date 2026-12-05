@@ -1,0 +1,39 @@
+{
+  "id": "M05_OSLO_LAB_BSL4_widok_S",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "125171e429a5fd4a95dd19b503cfc92b59293325494b2e2c406dfc474cf0bfd8",
+  "prompt_chars": 1458,
+  "reference_ids": [
+    "M05_OSLO_LAB_BSL4_glowny"
+  ],
+  "references": [
+    {
+      "id": "M05_OSLO_LAB_BSL4_glowny",
+      "sha256": "4bf843648718f6e318e99a7f270df5b9cb6b6113812ede2421adc64c1e0b0666"
+    }
+  ],
+  "spec_hash": "87af303bc6e200d0a3f755ea08e3a45753d41ca8ebbed64c9ceae5f44c46faec",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M05_OSLO_LAB_BSL4_widok_S.jpg",
+  "bytes": 296266,
+  "sha256": "f9232fba33ec6d5bd702b9e82c592d7865f735c8ce079b7ac0edbf5af6f0eaf2",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.119,
+  "reason": "referencja M05_OSLO_LAB_BSL4_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:32:13Z"
+}
