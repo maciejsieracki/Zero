@@ -89,3 +89,8 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 - Klip S2-E 4 s (0,2718 USD). Zbliżenie Marty, patrzy w lewo w stronę Tomka (kierunek zgodny z osią), po kwestii opuszcza wzrok. Twarz bliżej środka/lewej kadru — zbliżenie pojedyncze, oś nie cierpi.
 - Usta: 1,1–2,4 s, pauza 2,5–2,6, 2,6–3,1 s, zamknięte od 3,2 → plik 024 wchodzi w 1,1 s klipu (pauza w pliku 1,20–1,46 trafia w zamknięte usta).
 - Dźwięk: tło 25,09–28,09 (zapętlenie `-stream_loop`). Zapas 1 s wycięty → `S2-E_z_dzwiekiem.mp4` (3,0 s); podgląd `S2_podglad_A-E.mp4` (28,15 s). Kontrola audio wszystkich ujęć A–E: ścieżka obecna, poziomy -43…-31 dB.
+
+## Poprawka brzmienia głosów (właściciel: „mówi jak z pudełka, ze środka”, 2026-12-05)
+
+- Głosy to nagrania właściciela z historii ElevenLabs (Flows, eleven_v4): Marta = „Alicja” (ldzFbnOs5w23MLcNBXQx), Tomek = „Maciej – Calm and Natural” (Felxk19qinu917ocW9Ma) — nic nie generowałem.
+- Przyczyna: suchy głos mono, dokładnie na środku, bez akustyki sali, na tle szerokiego stereo biura. Poprawka: filtr 90 Hz + krótkie odbicia sali, różne w lewym i prawym kanale (głos „siedzi” w pomieszczeniu). Miks A–E w jednym skrypcie `media/scena2/miks_podglad_scena2.py` (z kontrolą obecności audio).
