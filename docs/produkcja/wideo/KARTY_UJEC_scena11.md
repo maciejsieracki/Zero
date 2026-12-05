@@ -80,7 +80,7 @@ Głosy: Marta = pliki E01-S11-001/003/005/006, Beata = E01-S11-002/004 (`media/e
 | Kubek Tomka (czarny, ceramiczny) | na blacie stanowiska Tomka, z lewej od klawiatury, obok kartki | to samo (w UJ18-02 i -04/05 nieostry w tle z prawej) | stoi; Marta go NIE dotyka | poza kadrem | stoi przy jej lewej dłoni (krawędź kadru) | poza kadrem | stoi obok klawiatury Marty | stoi |
 | Krzesło Tomka | odsunięte od biurka, lekko obrócone | odsunięte (tło) | 2,5–3,2 s Marta obraca je PRAWĄ ręką, 3,2–4,2 siada, 4,2–5,0 podjeżdża do biurka | — | Marta siedzi | — | siedzi | siedzi |
 | Drugie puste stanowisko | krzesło wsunięte, monitor ciemny | to samo (tło) | to samo, z prawej od Marty | — | — | — | to samo | — |
-| Beata / jej krzesło | stanowisko Beaty poza kadrem albo puste krzesło Beaty niewidoczne (Beata jeszcze nie w kadrze — patrz karta) | siedzi przy swojej konsoli; od UJ18-02 1,6 s obrócona głową i barkami ku Marcie, krzesło stoi w miejscu | siedzi, 0–1 s wraca wzrokiem do swojego ekranu | poza kadrem | poza kadrem | poza kadrem | poza kadrem | poza kadrem |
+| Beata / jej krzesło | stanowisko Beaty poza kadrem | siedzi przy swojej konsoli; od UJ18-02 1,6 s obrócona głową i barkami ku Marcie, krzesło stoi w miejscu | siedzi, 0–1 s wraca wzrokiem do swojego ekranu | poza kadrem | poza kadrem | poza kadrem | poza kadrem | poza kadrem |
 | Telefon Marty | — | w prawej kieszeni kurtki (niewidoczny) | w kieszeni | — | w kieszeni | — | w kieszeni | 0,3–1,0 wyjmuje PRAWĄ ręką, 1,0–2,2 patrzy, 2,2–3,0 chowa do prawej kieszeni |
 | Laptop Agnieszki | — | — | — | zamknięty, pod LEWĄ pachą | poza kadrem | 0,3–1,0 kładzie na blacie, 3,0–4,0 otwiera | otwarty na blacie (sylwetka w tle UJ18-12) | — |
 | Laptop Eli | — | — | — | zamknięty, pod LEWĄ pachą | poza kadrem | 0,6–1,3 kładzie na blacie, 3,5–4,5 otwiera | otwarty | — |
@@ -204,7 +204,7 @@ dosłownie; tam, gdzie je zmieniam, jest to zapisane.
   po wolnej podłodze przejścia ZA oparciami krzeseł, obok sąsiedniego pustego stanowiska (nie dotyka go); jednocześnie
   0,5–1,5 Beata obraca głowę i barki z powrotem do swojego ekranu i kładzie dłonie na klawiaturze; 2,5–3,2 Marta staje przy
   odsuniętym krześle Tomka, PRAWĄ ręką bierze oparcie i obraca krzesło siedziskiem do siebie; 3,2–4,2 siada; 4,2–5,0
-  lewą stopą/obiema rękami na krawędzi blatu przysuwa się z krzesłem do biurka; 5,0–6,0 kładzie dłonie na klawiaturze,
+  obiema rękami na krawędzi blatu przysuwa się z krzesłem do biurka; 5,0–6,0 kładzie dłonie na klawiaturze,
   wzrok na monitorze Tomka, na ułamek sekundy na kubku. Kubka nikt nie dotyka.
 - **Dźwięk:** krzesło przy siadaniu i podjeżdżaniu (moment z klatek, ok. 3,5 i 4,5 s); kroków nie dodajemy.
 - **Koniec:** = ostatnia klatka: Marta siedzi przy konsoli Tomka, Beata pracuje przy swojej.
@@ -309,7 +309,7 @@ dosłownie; tam, gdzie je zmieniam, jest to zapisane.
 4. **Kąt UJ18-02 / -09a (z tyłu rzędu, z boku):** sprawdzić, czy któryś poprawiony widok pokazuje rząd od tyłu z przejściem; jeśli
    nie — pierwsza klatka UJ18-09a posłuży też jako referencja miejsca dla UJ18-02 i -04/05 (bez dodatkowego kosztu).
 5. **Odsłuch E01-S11-002** (6,26 s mowy, 6,69 s pliku): potwierdzić, że pauza 2,99–3,23 s leży między „…od przedwczoraj.”
-   a „I Marek…” (pomiar ffmpeg, bez słuchania) — od tego zależy cięcie UJ18-03 / UJ18-04/05.
+   a „I Marek…” (pauza zmierzona ffmpeg `silencedetect`; potwierdzić odsłuchem) — od tego zależy cięcie UJ18-03 / UJ18-04/05.
 6. **Decyzja:** zgoda na zmianę okien S11-002 względem pliku dopasowania (1,50–4,49 i 1,50–4,53 zamiast 1.50–7.00 i 1.00–1.76).
 7. **Agnieszka:** referencja `glowny` (włosy rozpuszczone) vs `_tyl` (kucyk) — przyjmuję niski kucyk; ewentualna poprawa
    `glowny` ok. 0,04 USD.
