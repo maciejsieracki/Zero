@@ -1,0 +1,39 @@
+{
+  "id": "M01_NOWY_SWIAT_SZYNY_POZIOME_widok_N",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "9699ea858cfd120a1c2919ef0ebaa6a0ed793b61fb27af9303a468fad5b46b94",
+  "prompt_chars": 870,
+  "reference_ids": [
+    "M01_NOWY_SWIAT_BEZ_MURKA_widok_N"
+  ],
+  "references": [
+    {
+      "id": "M01_NOWY_SWIAT_BEZ_MURKA_widok_N",
+      "sha256": "2c1d631706c73227f62f669746c9b89a38d6decde7d9dde900ab322e83a18628"
+    }
+  ],
+  "spec_hash": "5a379aca72ca3f62ec337f286f52abc34b3d27cc9ecc236026285830f2f5fe30",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M01_NOWY_SWIAT_SZYNY_POZIOME_widok_N.jpg",
+  "bytes": 548357,
+  "sha256": "80a589893fd24b4c94bdee0676f9bceef1c7a2f5b70bd3d0a06562aac4871703",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 24.813,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T15:49:30Z"
+}

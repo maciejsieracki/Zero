@@ -36,7 +36,7 @@ Tabela na początku tego pliku to plan z audio FINAL (79 s). Wyprodukowana scena
 | K04 | 19–39 s | `S1-K04.mp4` | dialog + śmiech Karoliny i cichy śmiech Michała; telefon wibruje 37,8 s |
 | K05 | 39–61 s | `S1-K05.mp4` | „Moja mama.” 41,4–42,15 s (otwarcie ust, pomiar na zbliżeniach ust, ECHO-094); rozmowa z Martą; Michał wstaje |
 | K06 | 61–66,5 s | `S1-K06.mp4` (przycięty z 8 s) | idą w stronę budynku; przycięty, żeby nie kończył się widokiem z tyłu bez naszywki (ECHO-090) |
-| K07+K08 | 66,5–76,5 s | `S1-K0708.mp4` (jedno ujęcie 10 s, widok S lokalizacji M01) | idą po bruku przed murkiem, Karolina odwraca się i śmieje ok. 69 s, Michał rozkłada ręce; zatrzymują się przy torach; tramwaj przejeżdża prosto po torach za nimi; stoją widoczni do końca (ECHO-099) |
+| K07+K08 | 66,5–76,5 s | `S1-K0708.mp4` (jedno ujęcie 10 s, widok S lokalizacji M01) | idą po bruku przed murkiem, Karolina odwraca się i śmieje ok. 69 s, Michał rozkłada ręce; zatrzymują się przy torach; tramwaj przejeżdża prosto po torach za nimi; gdy tył tramwaju ich minie (ok. 74 s), od razu przechodzą przez tory na drugą stronę, widoczni do końca (ECHO-101; wcześniej ECHO-099) |
 
 Zmiany względem planu: K07 i K08 zastąpione jednym ujęciem; poprzednie wersje zarchiwizowane w `media/scena1/wideo/` (`S1-K07_v*.mp4`, `S1-K08_v1_*.mp4`). Naszywka z dinozaurem: z przodu i na plecach, w każdym klipie.
 

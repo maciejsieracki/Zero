@@ -106,3 +106,10 @@ Cytat: „ruch warg trwał dokładnie tyle, ile trwają dialogi, żeby nie trzeb
 - Kontynuacja od klatki (`first_frame`) dziedziczy błąd z klatki — nie naprawia go. Jeśli błąd jest od pierwszej sekundy, trzeba przerobić cały klip.
 - Jeśli właściciel mówi „tu nie można oszczędzać”, zlecamy cały klip od nowa, nie łatamy fragmentu.
 - Dwa klipy z jednym cięciem można zastąpić jednym ujęciem (K07+K08), gdy cięcie jest widoczne jako skok.
+- Tramwaj musi jechać KOŁAMI PO SZYNACH. Jeśli szyny w referencji biegną ukośnie, a tramwaj w wideo jedzie poziomo, koła lądują na bruku — sam opis w prompcie tego nie naprawi. Rozwiązanie (K01, ECHO-101): poprawić referencję tak, by był jeden wyraźny tor równoległy do kierunku jazdy (`M01_NOWY_SWIAT_SZYNY_POZIOME_widok_N.jpg`), i w prompcie opisać kierunek jazdy zgodny z torem. Przed wysłaniem sprawdzić powiększenie kół (wycinek dołu kadru).
+- Zachowanie ludzi ma być naturalne: przy przejeździe tramwaju czekają, aż tył tramwaju ich minie, i od razu przechodzą — nie stoją bez celu do końca i nie ruszają, zanim tramwaj ich minie. W prompcie podać sekundę, w której tył pojazdu mija postacie, i to, że ruszają dokładnie wtedy.
+
+## 11. Ruch kamery i różnorodność kadrów (polecenie właściciela, 2026-12-05)
+- Właściciel: „Staraj się też manewrować kadrem, odległością, przybliżeniami [...] w innych scenach w całym filmie. Żeby to nie było suche i jednostronne.”
+- Każda scena od sceny 2: mieszać plany (ogólny, średni, zbliżenie, detal), kąty (z dołu, z góry, przez ramię) i ruch (najazd, odjazd, jazda boczna, podążanie). Nie więcej niż dwa kolejne ujęcia z tego samego planu i kąta.
+- Każde ujęcie generujemy osobno i pokazujemy właścicielowi osobno; scalamy dopiero po akceptacji wszystkich, poprawiamy tylko wskazane ujęcie.

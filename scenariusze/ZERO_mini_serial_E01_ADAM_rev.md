@@ -121,7 +121,7 @@ Idą razem w stronę budynku. Karolina odwraca się raz jeszcze
 i patrzy na jego sweter ze śmiechem. On rozkłada ręce.
 
 Przy torach zatrzymują się -- jedzie tramwaj. Stoją obok siebie, trzymając się za ręce,
-i czekają, aż przejedzie. Nikt nie znika z kadru.
+i czekają, aż przejedzie. Gdy tylko tył tramwaju ich minie, od razu ruszają i przechodzą przez tory na drugą stronę ulicy -- naturalnie, jak ludzie, którzy idą, gdy tylko droga jest wolna. Nikt nie znika z kadru.
 Świat trwa. Ciepło. Kompletność.
 
 
