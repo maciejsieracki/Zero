@@ -123,20 +123,19 @@ S = [
   's she walks calmly (not fast) out of the frame to the RIGHT, back INTO the control room (NOT through the door); Tomek '
   'stays by the closed door alone, mouth closed, until the end. ' + LIP
 ),
- ('S2-L', '51.2-61.0', 0, 10, [M, L('glowny')], [],
-  MT + 'is Image 1. WIDE HIGH SHOT of the whole control room, the camera slowly pulls back and rises during the whole '
-  'clip. The rows of desks are separated by WIDE EMPTY AISLES. START STATE: Marta stands in an empty aisle between two '
-  'rows of desks, holding the printed report; her own desk is at the END of the row on her right, her office chair is '
-  'pushed in under that desk, her backpack hangs on the empty chair next to it, her coffee cup stands on her desk. '
-  'STAGING second by second: 0-3.0 s she walks calmly (not fast) straight along the EMPTY AISLE, nothing in her way; '
-  '3.0-3.8 s she walks AROUND the end of the desk row, staying in the free floor space, keeping a clear distance from '
-  'every desk and chair; 3.8-4.6 s she stops beside her desk and pulls her chair out from under the desk with her right '
-  'hand; 4.6-5.4 s she sits down on that chair; from 5.4 s she puts the report on the desk and turns to her monitors, '
-  'staying seated to the end. PHYSICAL RULE: desks and chairs are solid objects; Marta walks only on free floor; her '
-  'body and legs NEVER pass through, overlap or clip into any desk, chair or monitor; she never steps over furniture; no '
-  'desk or chair stands between her and her path. Operators keep working calmly, the huge wall screen with the GREEN '
-  'calm map of Poland dominates the frame. Marta stays visible, small, at her desk until the last frame. No door is '
-  'opened, nobody enters or leaves the room. ' + SIL
+ ('S2-L', '51.2-61.0', 0, 10, [], [],
+  # v3: tryb klatek (pierwsza + ostatnia), kamera statyczna; v1/v2 przechodzily przez biurka (odrzucone/)
+  'The first frame and the last frame are given as images: keep EXACTLY that room, camera and furniture. STATIC CAMERA: '
+  'the camera does not move, zoom or pan at all. START (first frame): Marta (dark brown hair tied back, dark charcoal '
+  'zip-up jacket) stands on the free floor on the right, just inside the glass door, holding the printed report; her own '
+  'office chair with the black backpack hanging on its back is pushed in under the desk at the right end of the front '
+  'desk row, to her left. STAGING second by second: 0-4.0 s she walks slowly and calmly (not fast) to the LEFT, a few '
+  'steps on the empty floor in FRONT of the desk row (the camera side of the desks), straight toward her chair, passing '
+  'behind the empty chair in the right foreground; 4.0-5.0 s she stops behind her chair and pulls it out from under the '
+  'desk with her right hand; 5.0-6.0 s she sits down on it; 6.0-10 s she puts the report on the desk and works at her '
+  'monitors, seated, exactly as in the last frame. PHYSICAL RULE: desks and chairs are solid; she walks only on free '
+  'floor; her body and legs NEVER pass through, overlap or clip into any desk, chair or monitor; she never goes behind '
+  'or between the desks of the row; no furniture moves except her own chair. Nobody else walks, no door opens. ' + SIL
 ),
 ]
 clips = []
@@ -146,6 +145,9 @@ for cid, czas, zapas, dur, imgs, aud, body in S:
          'scene': f'Scena 02, ujecie {cid[3:]} ({czas} s w scenie; w montazu pominac pierwsze {zapas} s klipu)',
          'duration_s': dur, 'generate_audio': bool(aud), 'prompt_en': {'ANIME': P + body + END},
          'references': {'images': imgs}}
+    if cid == 'S2-L':  # tryb klatek: bez referencji obrazow, ratio adaptive
+        c.pop('references'); c['ratio'] = 'adaptive'; c['prompt_en'] = {'ANIME': P.split(' The location image')[0] + ' ' + body + END}
+        c['first_frame'] = 'klatki/S2-L_v3_pierwsza_klatka.jpg'; c['last_frame'] = 'klatki/S2-L_v3_ostatnia_klatka.jpg'
     if aud:
         c['references']['audio'] = aud
     clips.append(c)

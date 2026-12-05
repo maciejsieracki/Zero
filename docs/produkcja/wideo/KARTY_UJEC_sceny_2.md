@@ -156,3 +156,10 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 - Prompt: start state (Marta w wolnym przejściu, jej biurko na końcu rzędu), ruch sekunda po sekundzie (0–3 s przejście, 3–3,8 s obejście końca rzędu, odsunięcie krzesła ręką, siadanie), PHYSICAL RULE (biurka i krzesła są twarde, chodzi tylko po wolnej podłodze).
 - Wynik (kontrola klatek 4 fps + zbliżenie 6 fps): idzie przejściem, obchodzi koniec rzędu, staje obok krzesła, siada ok. 6,3 s. Brak przenikania przez meble.
 - Dźwięk krzesła przesunięty na 6,05 s (siadanie). Koszt: 0,6753 USD.
+
+### S2-L v3 — tryb klatek, Marta idzie od drzwi i obchodzi meble (2026-12-06)
+
+- Uwaga właściciela do v2: przechodzi przez dwa biurka (potwierdzone: 0,5–1,0 s i 3,0–3,75 s) i idzie ze środka sali zamiast od drzwi, przy których była rozmowa (I/J). v2 w `wideo/odrzucone/S2-L_v2_przez_dwa_biurka.mp4`.
+- Metoda: pierwsza + ostatnia klatka (`klatki/S2-L_v3_pierwsza_klatka.jpg` z Seedream: Marta przy szklanych drzwiach, krzesło z plecakiem wsunięte; `klatki/S2-L_v3_ostatnia_klatka.jpg` = koniec v2: siedzi na tym samym krześle). Kamera statyczna. Prompt w `zbuduj_spec_scena2.py`.
+- Kontrola (cały klip, pełna rozdzielczość, co 0,25 s; mijanie krzesła 10 kl./s): 0–1,5 s stoi przy drzwiach; 1,5–3,0 s idzie w lewo po wolnej podłodze PRZED krzesłem (nogi zasłaniają krzesło, nic nie przenika); 3,25 s chwyta krzesło; ok. 5,6 s siada; do 10 s pracuje. Plansze: `klatki/S2-L_v3_kontrola_*.jpg`.
+- Dźwięk krzesła 5,35 s. Koszt: klatka startowa 2× Seedream ok. 0,07 USD + wideo 0,6753 USD.
