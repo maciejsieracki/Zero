@@ -19,12 +19,14 @@ Scenariusz nie ma Sceny 0. Rozumiem przez nią **czołówkę** (62 s, wspólna d
 | S0-05 | 28–34 s (6 s) | żółta teczka na biurku | Seedance, j.w. |
 | S0-06 | 34–41 s (7 s) | mapa sieci energetycznej (abstrakcyjna) | Seedance, j.w. |
 | S0-07 | 41–50 s (9 s) | pusta ulica Warszawy, szerokie ujęcie, wejście tytułu ZERO | Seedance + referencja M01 |
-| S0-08..10 | 50–62 s | czerń z tytułem ZERO, cisza, karta „A D A M” | ffmpeg (napisy z czcionką serif), bez Seedance |
+| S0-08 | 50–55 s | tytuł serialu „ZERO” — napis w stylu anime, wjeżdża z czerni (od ok. 47 s nakłada się na pustą ulicę), potem zanika | plansza z napisem: Seedream 5.5 (1 obraz, ok. 0,04 USD), animacja wejścia i zaniku w ffmpeg |
+| S0-09 | 55–57 s | czerń, cisza (ZERO i ADAM nigdy razem na ekranie) | ffmpeg |
+| S0-10 | 57–62 s | karta odcinka „ADAM” — napis w tym samym stylu anime | plansza z napisem: Seedream 5.5 (1 obraz, ok. 0,04 USD), wejście i zanik w ffmpeg |
 
-Napisy produkcyjne i tytuły dodaję w ffmpeg (zgodnie z plikiem czołówki: nie generować tekstu w wideo).
+Tytuł „ZERO” i kartę „ADAM” robię jako dwie plansze graficzne w stylu anime (Seedream 5.5, bez wideo); poprawność liter sprawdzam po wygenerowaniu i w razie literówki generuję ponownie. Animację wejścia i zaniku robię w ffmpeg. Napisy produkcyjne (WYPRODUKOWAŁ, SCENARIUSZ, REŻYSERIA, PRODUKCJA) dodaję w ffmpeg zwykłym krojem, w stylu zbliżonym do planszy tytułowej. Powód: Seedance źle radzi sobie z napisami (plik czołówki zaleca nakładanie tekstu poza generatorem).
 Dźwięk: „raz z tłem” = Seedance generuje ambient razem z obrazem (bez mowy), zostawiam go. Motyw fortepianowy i pad syntezatora **nie są** generowane teraz (muzyka to osobna decyzja).
 Pliki Seedance łączą się w jedno ujęcie bez przerw, a A/B z pliku czołówki są scalone w jeden klip.
-Do wygenerowania: 46 s, ok. 3,1 USD.
+Do wygenerowania: 46 s wideo (ok. 3,1 USD) + 2 plansze tytułowe (ok. 0,1 USD).
 
 ## Scena 1 — Nowy Świat / murek (plan ujęć z `scena1_kling.md`: 75 s; długości zmienione tylko tam, gdzie wymaga tego audio lub minimum Flasha 4 s)
 
