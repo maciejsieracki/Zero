@@ -146,6 +146,6 @@ Cytat: „każde ujęcie musi mieć swój referencyjny opis”. Przed wygenerowa
 
 ## 13. Nazwy plików do oglądania i testów (polecenie właściciela, 2026-12-05)
 Cytat: „najpierw scena, potem E01, potem […] ADAM […] chcę, żeby się układały chronologicznie […] scena zerowa jest sceną zero”.
-- Wzór: `SCENA<NN>_E<EE>_<TYTUŁ_ODCINKA>_<Tytuł_sceny>.mp4`, numer sceny dwucyfrowy od `00` (czołówka). Złożenie kilku scen: `SCENA<NN>-<MM>_E01_ADAM_<Tytuł>.mp4`.
+- Wzór (poprawiony przez właściciela, żeby całe odcinki układały się po kolei): `E<EE>_SCENA<NN>_<TYTUŁ_ODCINKA>_<Tytuł_sceny>.mp4`, numer sceny dwucyfrowy od `00` (czołówka), np. `E01_SCENA00_ADAM_Czolowka.mp4`. Złożenie kilku scen: `E01_SCENA00-01_ADAM_<Tytuł>.mp4`.
 - Pliki do pokazywania i testów trafiają do `media/E01_ADAM_do_testow/` (kopie gotowych wersji). Pliki robocze w `media/scenaN/` zostają bez zmian.
 - Tytuły E01: SCENA00 Czołówka; SCENA01 Nowy Świat — Michał i Karolina; SCENA02 Centrum dyspozytorskie PSE — Normalna środa.
