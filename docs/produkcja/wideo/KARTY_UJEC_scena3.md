@@ -273,3 +273,10 @@ Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne
 6. Rekwizyty zgodne z tabelą w sek. 3 na początku i na końcu klipu (fiolka i kapsel, karteczka, dioda kamery).
 7. Brak tekstu w obrazie (wydruki, krzywa, fiolka, kamera); napisy i „T MINUS 14 DNI” tylko w montażu.
 8. Po miksie: strumień audio i poziom > -60 dB; szum wentylacji bez buczenia (pasmo < 200 Hz ≥ 15 dB ciszej).
+
+## Podgląd audio całej sceny (2026-12-05, przed wideo)
+- `media/scena3/audio/S3_podglad_audio_cala_scena.mp3` (47 s, oś montażu z sek. 6).
+- Tło: `S4_tlo_laboratorium_BSL4` (ElevenLabs, 30 s, zapętlone) przefiltrowane → `media/scena3/audio/S3_tlo_laboratorium_bez_buczenia.wav` (3× górnoprzepustowy 300 Hz, odszumianie, dolnoprzepustowy 12 kHz). Przed filtrem pasmo < 200 Hz było GŁOŚNIEJSZE od reszty (-40,7 vs -46,7 dB) — to było buczenie; po filtrze -67,1 vs -52,0 dB (15 dB ciszej). Głośność ×3, średnio -42,6 dB.
+- Szept Very (E01-S03-001, polski) na 33,5 s (UJ3-08 + 1,5 s), ×1,5, średnio -28 dB (ok. 14 dB nad tłem).
+- Szelest karteczki 22,0 s i 23,2 s (UJ3-05): zastępczo wycinki `S2_raport_podanie` ×0,4 — docelowo osobny efekt.
+- Bez kroków, bez klików kapsla, bez śluzy (D-5/D-6), bez muzyki.
