@@ -3,7 +3,9 @@
 Uzycie: python3 narzedzia/zloz_audio_scen.py   (buduje Sceny 0, 1, 2 do media/scenaN/*_v2.mp3 + .json)"""
 import json,subprocess,glob,os,re
 H='media/elevenlabs_historia/'; T='media/elevenlabs_projekt/tla/'; X='media/dzwieki_dodatkowe/'
-def hist(n): return glob.glob(H+f'{n:03d}_*.mp3')[0]
+# Podmiany pojedynczych kwestii (nowe nagrania ElevenLabs): numer w historii -> plik
+OVERRIDE={14:'media/elevenlabs_nowe/Michal_odbierz_odbierz_takeA.mp3'}  # ECHO-085: Odbierz, odbierz. bez euforii
+def hist(n): return OVERRIDE.get(n) or glob.glob(H+f'{n:03d}_*.mp3')[0]
 def dur(p): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p]))
 def peak(p):
     o=subprocess.run(['ffmpeg','-hide_banner','-i',p,'-af','volumedetect','-f','null','-'],capture_output=True,text=True).stderr
@@ -44,16 +46,18 @@ def build(out,total,bg,bg_gain,dialog_groups,events):
     json.dump({'opis':'Pelne audio sceny: tlo + dialogi + efekty (ECHO-084/085)','lacznie_s':total,'tlo':os.path.basename(bg),'zdarzenia':meta},open(out.replace('.mp3','.json'),'w'),ensure_ascii=False,indent=1)
     print(out,round(dur(out),1),'s',len(meta),'zdarzen')
 def fx(name,start,**k): return dict(path=X+name+'.mp3',start=start,**k)
+import sys
+ONLY=set(sys.argv[1:])
 if __name__=='__main__':
     # Scena 0 (62 s): tlo A+C + pianino + pad
-    build('media/scena0/SCENA0_audio_pelne_v2.mp3',62,'media/scena0/tlo/tlo_scena0_A_C_62s.mp3',0,[],[
+    if not ONLY or '0' in ONLY: build('media/scena0/SCENA0_audio_pelne_v2.mp3',62,'media/scena0/tlo/tlo_scena0_A_C_62s.mp3',0,[],[
       fx('S0_pianino_A4',2.0,target=-14,kind='muzyka'),fx('S0_pianino_A4',6.0,target=-14,kind='muzyka'),
       fx('S0_pianino_Bb4',11.0,target=-14,kind='muzyka'),
       fx('S0_pianino_A4',22.5,target=-16,kind='muzyka'),fx('S0_pianino_A4',23.7,target=-16,kind='muzyka'),
       fx('S0_pianino_A4',31.0,target=-18,kind='muzyka'),fx('S0_pianino_A4',42.0,target=-12,kind='muzyka'),
       fx('S0_pad_Amoll',29.5,target=-30,fade_in=4,fade_out=3,kind='muzyka')])
     # Scena 1 (79 s)
-    build('media/scena1/SCENA1_audio_pelne_v2.mp3',79,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,
+    if not ONLY or '1' in ONLY: build('media/scena1/SCENA1_audio_pelne_v3.mp3',79,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,
       [(19.5,[(6,'KAROLINA'),(8,'MICHAL'),(12,'KAROLINA'),(16,'MICHAL')]),
        (39.5,[(7,'KAROLINA'),(14,'MICHAL'),(11,'KAROLINA'),(18,'MARTA_TEL',-0.35),(13,'KAROLINA',-0.3),(10,'MARTA_TEL')]),
        (61.5,[(9,'MICHAL'),(17,'KAROLINA')])],[
@@ -61,7 +65,7 @@ if __name__=='__main__':
       fx('S1_telefon_wibracja',38.2,target=-12),
       fx('S1_smiech_Karolina_krotki',70.2,target=-10)])
     # Scena 2 (61 s)
-    build('media/scena2/SCENA2_audio_pelne_v2.mp3',61,T+'S6_tlo_PSE_2026-12-05T09-01-58.mp3',-4,
+    if not ONLY or '2' in ONLY: build('media/scena2/SCENA2_audio_pelne_v2.mp3',61,T+'S6_tlo_PSE_2026-12-05T09-01-58.mp3',-4,
       [(10.5,[(22,'TOMEK'),(28,'MARTA'),(21,'TOMEK')]),(23.5,[(24,'MARTA'),(30,'TOMEK')]),(39.0,[(26,'MARTA'),(31,'TOMEK'),(23,'MARTA')])],[
       fx('S2_kroki_sala',11.0,trim=3.5,fade_out=0.8,target=-20),fx('S2_krzeslo',13.9,target=-18),
       fx('S2_szafa_drzwiczki',35.6,target=-16),fx('S2_kroki_sala',49.6,trim=4.0,fade_out=1.0,target=-20),

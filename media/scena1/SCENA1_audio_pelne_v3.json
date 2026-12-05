@@ -1,0 +1,112 @@
+{
+ "opis": "Pelne audio sceny: tlo + dialogi + efekty (ECHO-084/085)",
+ "lacznie_s": 79,
+ "tlo": "S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3",
+ "zdarzenia": [
+  {
+   "rodzaj": "dialog",
+   "plik": "006_1795776627_h6uSY32MKrd5P85fTpQ9.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 19500,
+   "koniec_ms": 22347
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "008_1795776628_F38NkFoS0fSR97QxWsfw.mp3",
+   "postac": "MICHAL",
+   "start_ms": 22747,
+   "koniec_ms": 27423
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "012_1795776632_LrUTUEbi8N7FwhOMGcjV.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 27823,
+   "koniec_ms": 31689
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "016_1795776641_D03U3BkY6v54l1XHgQHO.mp3",
+   "postac": "MICHAL",
+   "start_ms": 32089,
+   "koniec_ms": 36217
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "007_1795776627_pxJnqOJjPzwWZMByfo2i.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 39500,
+   "koniec_ms": 41616
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "Michal_odbierz_odbierz_takeA.mp3",
+   "postac": "MICHAL",
+   "start_ms": 42016,
+   "koniec_ms": 44210
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "011_1795776630_QMrqxTmFUcVhGHuLLdLM.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 44610,
+   "koniec_ms": 48006
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "018_1795776654_n0h8hQtK0DVba7FOuVjY.mp3",
+   "postac": "MARTA",
+   "start_ms": 47656,
+   "koniec_ms": 51130
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "013_1795776636_BtgOkFBQNxHqzus9YleK.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 50830,
+   "koniec_ms": 53834
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "010_1795776630_G8VH2Edqq6oo8mLiUZ1Z.mp3",
+   "postac": "MARTA",
+   "start_ms": 54234,
+   "koniec_ms": 57552
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "009_1795776629_mdzJ1FXGd1dORR1F1Ydd.mp3",
+   "postac": "MICHAL",
+   "start_ms": 61500,
+   "koniec_ms": 63851
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "017_1795776643_A1DIASp1P9SlePkouq3C.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 64251,
+   "koniec_ms": 66289
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S1_smiech_Karolina_Michal.mp3",
+   "postac": "",
+   "start_ms": 36400,
+   "koniec_ms": 39000
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S1_telefon_wibracja.mp3",
+   "postac": "",
+   "start_ms": 38200,
+   "koniec_ms": 40238
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S1_smiech_Karolina_krotki.mp3",
+   "postac": "",
+   "start_ms": 70200,
+   "koniec_ms": 72238
+  }
+ ]
+}
