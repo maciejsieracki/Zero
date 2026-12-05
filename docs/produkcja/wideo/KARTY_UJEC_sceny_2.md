@@ -100,3 +100,9 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 - Klip S2-F 5 s (0,3391 USD). Tomek stoi z lewej, patrzy w prawo, wydruki w ręce, lekki uśmiech; za nim zielona mapa Polski. Kamera bardziej na wysokości oczu niż „z dołu” — czytelne, nie poprawiam.
 - Usta: 1,3–2,2 s, pauza 2,3–2,5, 2,6–3,6 s → plik 030 wchodzi w 1,25 s klipu (pauza w pliku 1,10–1,41 trafia w zamknięte usta).
 - Po wycięciu zapasu 3,2 s; tło 28,09–31,29. Podgląd `S2_podglad_A-F.mp4` (31,35 s); starsze podglądy A-B…A-E usunięte (zastąpione).
+
+## Ujęcie G — wynik (2026-12-05)
+
+- Klip S2-G 5 s (0,3391 USD). Żółta teczka bez napisu leży na papierach; ok. 2,5 s dłoń Marty (ciemny rękaw) wchodzi z prawej, 3,25–4,25 s dotyka teczki, 4,5–4,75 s ją podnosi. Jedna dłoń, telebim z zieloną mapą Polski w tle.
+- Odstępstwa: kadr z boku pod kątem, nie z góry; teczka leży NA papierach (nie w połowie pod nimi); **kubek na biurku jest czarny, ceramiczny — w A i C Marta ma kubek na wynos** (błąd ciągłości rekwizytu).
+- Dźwięk: `S2_teczka_papiery.mp3` (szelest papieru i teczki, ×0,35, wejście dźwięku ok. 3,5 s); tło 31,29–36,29. Podgląd `S2_podglad_A-G.mp4` (36,36 s).

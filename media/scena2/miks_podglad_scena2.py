@@ -27,6 +27,7 @@ U = {
     'D': (1.0, 5.0, 20.09, [(os.path.join(HI, '021_1795776943_WxOSkn8rclTHofDX38aS.mp3'), 0.67, 0.17, True)]),
     'E': (1.0, 3.0, 25.09, [(os.path.join(HI, '024_1795776947_kqGr5EpSABg2ZxByjKN5.mp3'), 0.67, 0.10, True)]),
     'F': (1.0, 3.2, 28.09, [(os.path.join(HI, '030_1795776968_tPchUh1XZ1VlSF13Xutz.mp3'), 0.67, 0.25, True)]),
+    'G': (0, 5.0, 31.29, [(os.path.join(EF, 'S2_teczka_papiery.mp3'), 0.35, 2.84, False)]),
 }
 
 
