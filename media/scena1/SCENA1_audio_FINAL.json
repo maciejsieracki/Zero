@@ -96,6 +96,13 @@
   },
   {
    "rodzaj": "efekt",
+   "plik": "Michal_smiech_delikatny_takeA.mp3",
+   "postac": "",
+   "start_ms": 36600,
+   "koniec_ms": 38638
+  },
+  {
+   "rodzaj": "efekt",
    "plik": "S1_telefon_wibracja.mp3",
    "postac": "",
    "start_ms": 38200,
