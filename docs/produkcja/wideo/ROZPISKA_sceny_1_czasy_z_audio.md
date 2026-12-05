@@ -17,3 +17,9 @@ Razem: 79 s, ok. **5,32 USD** (ok. 79 tys. tokenów × 9,65 = ok. 762 tys. token
 
 Montaż: dźwięk Seedance usuwany ze wszystkich klipów, nakładam `SCENA1_audio_FINAL.mp3`. Dopasowanie po wygenerowaniu: sprawdzam usta i zdarzenia względem audio, rozjazdy do ok. 0,5 s korygują ffmpeg.
 Referencje: MICHAL_22_glowny, KAROLINA_19_glowny, M01_NOWY_SWIAT_MUREK_glowny (K01: widok_N), referencje głosu z testu 1 w K04–K06.
+
+## Poprawki (ECHO-086)
+- Scenariusz: SC l. 96 „No weź, odbierz.”, SC l. 87 śmiech Karoliny cichy, Michał uśmiecha się (zgodnie z audio, w którym jest tylko śmiech Karoliny).
+- Prompty K04 i K07: Michał uśmiecha się, nie śmieje się na głos. K04–K06: „single continuous shot”.
+- Treść kwestii w promptach = tekst nagrań ElevenLabs (sprawdzone dla wszystkich 12 kwestii); czasy kwestii = czasy z `SCENA1_audio_FINAL.json`.
+- Brakujących nagrań nie ma: nic nie zlecono do ElevenLabs.

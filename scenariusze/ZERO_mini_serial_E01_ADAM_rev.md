@@ -84,7 +84,7 @@ On ma sweter -- jasnożółty, z nadrukiem dinozaura w okularach.
   MICHAŁ
   A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.
 
-Karolina śmieje się głośno. Michał też. Bierze jej rękę.
+Karolina śmieje się cicho, przez uśmiech. Michał uśmiecha się i bierze jej rękę.
 Zwykła, młoda, prosta chwila. Nic się nie zapowiada.
 
 Telefon Karoliny wibruje.
@@ -93,7 +93,7 @@ Telefon Karoliny wibruje.
   Moja mama.
 
   MICHAŁ
-  Odbierz, odbierz.
+  No weź, odbierz.
 
   KAROLINA (odbiera)
   Mamo -- tak, już wychodziłam, wiem, że --
