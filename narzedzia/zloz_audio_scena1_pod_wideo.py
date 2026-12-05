@@ -24,6 +24,6 @@ ev=[
  dl(10,K05+14.80,1.00,'MARTA',filt=PH),
  dl(9, K06+0.40,1.20,'MICHAL'),
  dl(17,K06+3.90,1.30,'KAROLINA'),
- Z.fx('S1_smiech_Karolina_krotki_delikatny',K07+2.3,target=-14),
+ Z.fx('S1_smiech_Karolina_krotki_delikatny',K07+2.4,target=-14),
 ]
-Z.build('media/scena1/SCENA1_audio_pod_wideo_v4.mp3',76.5,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,[],ev)
+Z.build('media/scena1/SCENA1_audio_pod_wideo_v5.mp3',76.5,T+'S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3',-4,[],ev)
