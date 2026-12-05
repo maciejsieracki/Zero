@@ -118,3 +118,8 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 
 - Klip S2-H 5 s (0,3391 USD). 0–1,3 s Marta idzie z żółtą teczką (szeroki plan sali); **1,33–1,46 s generator zrobił przenikanie do bliskiego planu szafy, która jest już OTWARTA** — samego otwierania nie widać (wbrew „No cut inside the clip” i „szafa zamknięta na starcie”); 1,5–2,5 s kładzie teczkę na półkę; 3,1–3,4 s zamyka drzwiczki (zamknięte od 3,4); 3,5 s Tomek wchodzi z lewej z raportem; 4,25–4,5 s Marta bierze raport.
 - Dźwięk: `S2_szafa_zamkniecie.mp3` (zatrzask na 3,4 s, ×0,1), `S2_raport_podanie.mp3` (szelest kartek ok. 4,3 s, ×0,6); bez dźwięku otwierania (otwarcia nie widać); tło 36,29–41,29. Podgląd `S2_podglad_A-H.mp4` (41,36 s).
+
+## Tło bez buczenia (właściciel: „cały czas coś buczy”, 2026-12-05)
+
+- Pomiar: w poprzednim tle (i w każdej z 3 nowych prób ElevenLabs) pasmo poniżej 200 Hz było tak głośne jak samo biuro (np. -56,6 vs -58,3 dB) — to jest to buczenie; ElevenLabs dokłada je mimo zakazu w opisie.
+- Nowe tło `media/elevenlabs_nowe/efekty/S2_tlo_biuro_bez_buczenia.mp3`: tylko klawiatury, kliknięcia, kartki (wariant 2 z 3) + filtr: 2× górnoprzepustowy 250 Hz, odszumianie (afftdn -60 dB), dolnoprzepustowy 12 kHz. Wynik: pasmo < 200 Hz -85 dB (o 25 dB ciszej niż biuro), 9 przerw ciszy. Głośność ×3. Efekty (drzwi, szafa, kartki) też z filtrem 120 Hz. W gotowych ujęciach niskie pasmo 17–24 dB poniżej reszty. Dialogi bez zmian (przyjęte).

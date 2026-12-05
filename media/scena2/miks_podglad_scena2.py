@@ -2,14 +2,15 @@
 """Miks dzwieku ujec sceny 2 (podglad dla wlasciciela). Jedno zrodlo prawdy dla A-E (dalej dopisywac kolejne).
 Glosy: Tomek = nagrania wlasciciela z historii ElevenLabs ("Maciej - Calm and Natural"); Marta = kwestie nagrane od nowa
 glosem "Alicja" (media/elevenlabs_nowe/E01_S02_marta_czysta). Glos czysty, bez poglosu i efektow (decyzja wlasciciela).
-Tlo: S2_tlo_biuro_czyste.mp3 (biuro: klawiatury, klikniecia, cichy gwar; bez szumu i buczenia), zapetlone -stream_loop.
+Tlo: S2_tlo_biuro_bez_buczenia.mp3 (ElevenLabs: tylko klawiatury, klikniecia, kartki; po filtrze: 2x gornoprzepustowy 250 Hz,
+odszumianie afftdn -60 dB, dolnoprzepustowy 12 kHz - zero buczenia), zapetlone -stream_loop. Efekty: filtr 120 Hz.
 Po miksie: kontrola, ze kazde ujecie ma sciezke audio (rejestr bledow). Uzycie: python3 miks_podglad_scena2.py"""
 import os, subprocess, json
 H = os.path.dirname(os.path.abspath(__file__))
 MED = os.path.dirname(H)
 EF = os.path.join(MED, 'elevenlabs_nowe/efekty')
 HI = os.path.join(MED, 'elevenlabs_historia')
-TLO = os.path.join(EF, 'S2_tlo_biuro_czyste.mp3')
+TLO = os.path.join(EF, 'S2_tlo_biuro_bez_buczenia.mp3')
 MC = os.path.join(MED, 'elevenlabs_nowe/E01_S02_marta_czysta/tts')
 OUT = os.path.join(H, 'montaz')
 TMP = '/tmp/claude-0/s2_miks'
@@ -39,7 +40,7 @@ parts = []
 for k, (zap, dl, t0, ev) in U.items():
     v = os.path.join(H, 'wideo', f'S2-{k}.mp4')
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(zap), '-i', v, '-stream_loop', '2', '-i', TLO]
-    fc = [f'[1:a]atrim={t0}:{t0 + dl},asetpts=PTS-STARTPTS,volume=4' + (',afade=t=in:d=0.6' if k == 'A' else '') + '[bg]']
+    fc = [f'[1:a]atrim={t0}:{t0 + dl},asetpts=PTS-STARTPTS,volume=3' + (',afade=t=in:d=0.6' if k == 'A' else '') + '[bg]']
     labs = ['[bg]']
     for i, (p, vol, st, glos) in enumerate(ev):
         cmd += ['-i', p]
@@ -48,7 +49,7 @@ for k, (zap, dl, t0, ev) in U.items():
         if glos:
             fc.append(f'[{n}:a]volume={vol},{GLOS},adelay={ms}|{ms}[e{i}]')
         else:
-            fc.append(f'[{n}:a]volume={vol},pan=stereo|c0=c0|c1=c0,adelay={ms}|{ms}[e{i}]')
+            fc.append(f'[{n}:a]volume={vol},highpass=f=120,pan=stereo|c0=c0|c1=c0,adelay={ms}|{ms}[e{i}]')
         labs.append(f'[e{i}]')
     fc.append(''.join(labs) + f'amix=inputs={len(labs)}:normalize=0:duration=first[a]')
     o = os.path.join(OUT, f'S2-{k}_z_dzwiekiem.mp4')
