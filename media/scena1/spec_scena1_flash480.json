@@ -174,15 +174,15 @@
    "return_last_frame": false,
    "watermark": false,
    "id": "S1-K08",
-   "scene": "Scena 1, K08 (74-79 s)",
+   "scene": "Scena 1, K08 (71,5-76,5 s)",
    "duration_s": 5,
    "generate_audio": false,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning on Nowy Swiat street in Warsaw. Image 1 shows the exact location, keep its architecture. The low grey stone wall is completely empty, nobody there. Static wide shot, warm golden light, a faint breeze moves the leaves. Timing within this clip: at about 2 seconds a tram passes quietly far in the background. No people in the foreground, no speech, no music, no on-screen text."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning on Nowy Swiat street in Warsaw. Image 1 shows the exact location from exactly this camera position and angle: keep EXACTLY the same buildings, tenement houses, shop fronts and signs (Bookshop, Cafe, Pharmacy), the same low grey stone wall and the same street, do not invent other buildings or signs. Static wide shot, the camera does not move, no zoom, no pan. The street is completely empty, nobody in the frame, no people anywhere. A faint breeze, warm golden light. The tram rails run perfectly STRAIGHT across the whole frame from the left edge to the right edge in front of the shop fronts, and they continue straight behind the low stone wall, nothing blocks or cuts the rails. Timing within this clip: at about 1 second a modern tram enters the frame from the left edge and drives straight along the rails at a calm constant speed, left to right, in the middle distance, in front of the shop fronts. It follows the rails exactly, it does NOT turn, does NOT curve, does NOT drive through or into any building, and it leaves the frame at the right edge at about 4 seconds. Then the street is empty again. No speech, no music, no on-screen text."
    },
    "references": {
     "images": [
-     "../referencje/miejsca/M01_NOWY_SWIAT_MUREK_glowny.jpg"
+     "../referencje/miejsca/M01_NOWY_SWIAT_MUREK_widok_S.jpg"
     ]
    }
   }
