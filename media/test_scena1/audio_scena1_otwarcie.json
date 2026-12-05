@@ -1,0 +1,39 @@
+{
+ "opis": "Test: otwarcie Sceny 1 E01, wymiana Karolina-Michal, audio z kopii historii ElevenLabs (bez nowego generowania)",
+ "przerwa_ms": 400,
+ "lacznie_ms": 16717,
+ "kwestie": [
+  {
+   "kwestia": 1,
+   "postac": "KAROLINA",
+   "start_ms": 0,
+   "koniec_ms": 2847,
+   "plik": "006_1795776627_h6uSY32MKrd5P85fTpQ9.mp3",
+   "tekst": "[amused, teasing, smiling] Skąd ty w ogóle masz takie rzeczy."
+  },
+  {
+   "kwestia": 2,
+   "postac": "MICHAL",
+   "start_ms": 3247,
+   "koniec_ms": 7923,
+   "plik": "008_1795776628_F38NkFoS0fSR97QxWsfw.mp3",
+   "tekst": "[proudly, with a grin, a little sheepish] Mama kupiła na świętego Mikołaja. [beat] Powiedziałem, że ładny."
+  },
+  {
+   "kwestia": 3,
+   "postac": "KAROLINA",
+   "start_ms": 8323,
+   "koniec_ms": 12189,
+   "plik": "012_1795776632_LrUTUEbi8N7FwhOMGcjV.mp3",
+   "tekst": "[dry, deadpan, barely holding back a laugh] Mikołaj przynosi dzieciom do szóstego roku życia."
+  },
+  {
+   "kwestia": 4,
+   "postac": "MICHAL",
+   "start_ms": 12589,
+   "koniec_ms": 16717,
+   "plik": "016_1795776641_D03U3BkY6v54l1XHgQHO.mp3",
+   "tekst": "[playfully, cheeky, smiling] A mi przynosi do teraz, bo mama mówi, że jestem grzeczny."
+  }
+ ]
+}
