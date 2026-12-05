@@ -89,5 +89,5 @@ Razem do wygenerowania: 61 s, ok. 4,1 USD. Pliki 025, 027, 029, 032 to narracja 
 |---|---|
 | S1 krótki śmiech Karoliny (`S1_smiech_Karolina_krotki_delikatny.mp3`) | ZAAKCEPTOWANY przez właściciela |
 | S1 wspólny śmiech Karoliny i Michała (`..._Michal_delikatny.mp3`) | czeka na ocenę |
-| S1 kwestia „No weź, odbierz.” (podejście B w scenie; A dostępne) | czeka na ocenę i potwierdzenie brzmienia tekstu (ECHO-085) |
+| S1 kwestia „No weź, odbierz.” (podejście B) | ZAAKCEPTOWANA przez właściciela; Scena 1 złożona w `media/scena1/SCENA1_audio_FINAL.mp3` (kopia v4). Zmiana tekstu w scenariuszu (SC l. 96) do wpisania w partii poprawek kanonicznych |
 | Reszta audio Scen 0, 1 i 2 (v2/v4) | czeka na ocenę |
