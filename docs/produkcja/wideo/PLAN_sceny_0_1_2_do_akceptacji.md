@@ -83,3 +83,11 @@ Razem do wygenerowania: 61 s, ok. 4,1 USD. Pliki 025, 027, 029, 032 to narracja 
 - Tla: Scena 0 = `media/scena0/tlo/tlo_scena0_A_C_62s.mp3`; Scena 1 = `media/elevenlabs_projekt/tla/S1_tlo_ulica_Warszawa_tramwaj_*.mp3`; Scena 2 = `media/elevenlabs_projekt/tla/S6_tlo_PSE_2026-12-05T09-01-58.mp3` (pętla w ffmpeg).
 - Klipy Sceny 1 z mową: K04 (20 s, 4 kwestie, ok. 15,5 s dialogu), K05 (22 s, 6 kwestii, ok. 19 s), K06 (8 s, 2 kwestie). Sceny 2 z mową: S2-B, S2-C, S2-E. Długości klipów bez zmian.
 - Stan: czeka na zgodę właściciela z kwotą (Scena 0 ok. 3,2 USD; limit całości 20 USD).
+
+## Stan akceptacji audio (2026-12-05)
+| Element | Stan |
+|---|---|
+| S1 krótki śmiech Karoliny (`S1_smiech_Karolina_krotki_delikatny.mp3`) | ZAAKCEPTOWANY przez właściciela |
+| S1 wspólny śmiech Karoliny i Michała (`..._Michal_delikatny.mp3`) | czeka na ocenę |
+| S1 kwestia „No weź, odbierz.” (podejście B w scenie; A dostępne) | czeka na ocenę i potwierdzenie brzmienia tekstu (ECHO-085) |
+| Reszta audio Scen 0, 1 i 2 (v2/v4) | czeka na ocenę |
