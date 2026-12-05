@@ -1,6 +1,6 @@
 # ZERO — E01 ADAM — SCENA 13 — podzial na ujecia (UJ20)
 
-Temat: ZERO-UJECIA-019-scena-13 (ECHO-044). Rola: Operator. Data: 2026-11-28 (data zlecenia; zrodla, hashe i liczby sprawdzone ponownie 2026-12-03).
+Temat: ZERO-UJECIA-019-scena-13 (ECHO-044). Rola: Operator. Data: 2026-11-28 (data zlecenia; zrodla, hashe i liczby sprawdzone ponownie 2026-12-05).
 Status: plan podzialu na ujecia w sekundach (milisekundy zostaja na pozniej, ECHO-044 pkt 4) z warstwa wykonania aktorskiego (ECHO-047). Niczego nie wygenerowano, nie wywolano zadnych interfejsow zewnetrznych, nie zalozono kont ani kluczy, nie uzyto sieci. Plik nie wybiera narzedzia i nie tworzy rankingu (ECHO-027); ujecia sa niezalezne od narzedzia (ECHO-046 pkt 4); decyzja wlasciciela o narzedziu docelowym (ECHO-048 pkt 16A) jest tylko odnotowana w sek. 4.5.
 
 **Zastrzezenie nadrzedne.** Kanon tresci = scenariusz E01 (rzad 1). Polskie kwestie sa przepisane doslownie (G2). Angielskie brzmienia sa wylacznie PROPOZYCJA (ECHO-003). Dla tej sekwencji nie istnieje plik beatow (archiwum ma pliki beatow dla innych sekwencji, dla SCENY 13 nie ma); opis ujec jest zbudowany wylacznie ze scenariusza i z rozpiski sekundowej, a angielskie brzmienia kwestii nie maja zrodla w zadnym beacie. Wszystko, czego nie ma w scenariuszu (kadry bez postaci, przejscia, strony L/P, uklad korytarza, dzwieki zdarzen, mikroreakcje, glos, akcent i mimika), jest oznaczone PROPOZYCJA, ZALOZENIE albo znacznikiem zrodla rzedu 4 i nie jest kanonem (G3). Czasy sa policzone z tresci i z rozpiski, nie dociagniete do czasu deklarowanego; rozbieznosc jest jawna (sek. 4.4 i 7). Scenariusz tej sekwencji nie ma tresci na 2 minuty, a ten plik jej nie wymysla.
@@ -14,7 +14,7 @@ Status: plan podzialu na ujecia w sekundach (milisekundy zostaja na pozniej, ECH
 | Pole | Wartosc |
 |---|---|
 | ID | UJ20 (temat ZERO-UJECIA-019-scena-13) |
-| Data | 2026-11-28 (data zlecenia); zrodla i SHA-256 sprawdzone ponownie 2026-12-03 |
+| Data | 2026-11-28 (data zlecenia); zrodla i SHA-256 sprawdzone ponownie 2026-12-05 |
 | Sekwencja | SCENA 13, odcinek E01 ADAM (SCEN L1106-L1137); w kolejnosci scenariusza po SCENIE 12 (SCEN L1048-L1103), przed WSTAWKA MEDIALNA -- T MINUS 1 DZIEN (SCEN L1140) |
 | Miejsce | `INT. SZPITAL BIELAŃSKI, KORYTARZ -- ŚWIT` (SCEN L1107); znacznik czasu akcji `T MINUS 1 DZIEŃ` (SCEN L1108); czy znacznik jest napisem ekranowym: BRAK DANYCH (LK-09) |
 | Postacie w sekwencji | Dr Aga Bryk z d. Strand, 34 lata (SCEN L39, L299), mowi; Joanna, mowi (SCEN L1113-L1127); w SCENIE 4 ta sama imieniem postac nosi role `PIELĘGNIARKA JOANNA` (SCEN L321); to, ze to ta sama osoba, jest ZALOZENIEM (RZ-09); nikt inny nie wystepuje i nie jest wspomniany |
@@ -23,7 +23,7 @@ Status: plan podzialu na ujecia w sekundach (milisekundy zostaja na pozniej, ECH
 | Czas wg ANALIZA-001 | 2 min = 120 s (AN1 L566: 52:15-54:15 wg kolejnosci pliku; AN1T L28); PROPOZYCJA analizy: 2 min, bez zmian (AN1 L651) |
 | Czas tego podzialu | 46 s (sek. 4.3; suma ujec przeliczona skryptem pomocniczym w scratchpadzie tuz przed oddaniem) |
 
-### 1.1 Zrodla i skroty (tylko odczyt; SHA-256 przeliczone ponownie 2026-12-03)
+### 1.1 Zrodla i skroty (tylko odczyt; SHA-256 przeliczone ponownie 2026-12-05)
 
 Hierarchia (zlecenie): SCEN (rzad 1) > ECHO (decyzje wlasciciela) > dokumenty produkcyjne i raport ANALIZA-003 (rzad 4). Sprzecznosci zrodel sa zapisane z dwoma cytatami i nie sa rozstrzygane (G3).
 
@@ -33,8 +33,8 @@ Hierarchia (zlecenie): SCEN (rzad 1) > ECHO (decyzje wlasciciela) > dokumenty pr
 | MANIF | `scenariusze/MANIFEST.sha256` | `ae826cc3989822ace0030574c09e60d4a235d63d8ae5f23e3a143d2f3221b205` |
 | AN1 | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/raport.md` | `69157791ed43dc12b50ff71fe979b39ab2ade93d88fe0461faa6ec44a12c4839` |
 | AN1T | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/tabela_scen.md` | `f07ab61e727e715b755f9adcc05714ce72e1cb096699a039a7e73a988b775d65` |
-| AN3 | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/raport.md` (rzad 4; sekcja L-07: brak beatow SCENY 13 i propozycja struktury z samego scenariusza) | `f5a9a43c127a00d64f3a1889ce390a4808cbc87c864141cef6cf61a7b153dbe1` |
-| AN3T | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/tabela_rozbieznosci.md` (rzad 4; R-15: czas SCENY 13 w rozpisce) | `34cf3a787b4a69ce4d9f0422cac8648596f25b955d0723bb18a37a2cbe47bd66` |
+| AN3 | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/raport.md` (rzad 4; sekcja L-07: brak beatow SCENY 13 i propozycja struktury z samego scenariusza) | `785f9e30f8a7491086aa04816791d0264c22f66819d3e52f153cd497fe01f43e` |
+| AN3T | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/tabela_rozbieznosci.md` (rzad 4; R-15: czas SCENY 13 w rozpisce) | `2126bfb0cc8a01916201121b6548ffdc69e3710ec964a233aa4cd0b5c846e8c3` |
 | ROZP | archiwum `ZERO_produkcja_flow/ZERO_E01_rozpiska_sekundowa.md` (sekcja SCENA 13: L1281-L1324; tabela sekwencji: L1519-L1542; tempo dialogu: L5) | `27a985315822cba2c5387ab9fffa17f5346374d626308476e516dc9dc610c4d0` |
 | BS4 | archiwum `ZERO_produkcja_flow/ZERO_E01_Scena4_beaty_7s_ENG.md` (nie jest plikiem beatow SCENY 13; uzyty tylko do opisu Joanny L12 i reguly jezyka dialogu L20) | `22b186d544448e7c9bc16ffea451ea1302849e96b98f413ee526f62997e59dc2` |
 | BT1 | archiwum `ZERO_produkcja_flow/ZERO_E01_Wstawka_T-1_beaty_7s_ENG.md` (beaty nastepnej sekwencji; uzyty tylko do kolejnosci kadrow wejsciowych tej wstawki i reguly jezyka L20) | `3c79b88acb244670e83b21ca27b93ed956dd997d22ab252e355057c1ff3f3ae9` |
@@ -48,12 +48,12 @@ Hierarchia (zlecenie): SCEN (rzad 1) > ECHO (decyzje wlasciciela) > dokumenty pr
 | TECH | `.../08_noty_techniczne.md` (rzad 4; L75 smierc Pawla poza kadrem) | `8f173fc023b33fa15b0eddf1f878c1f7444888f784b93100827b9b8bce8293fa` |
 | HAND | archiwum `ZERO_HANDOFF_przekazanie.md` (sprawdzony pomocniczo; nie zawiera tresci SCENY 13) | `0d9740dd31f397275576f4acc1b0f5a0659ae1baa727716745fc6f1d5a3040a8` |
 | PROD2 | `docs/produkcja/ZERO-PROD-002-scena1-kling/scena1_kling.md` (wzor formatu ujec) | `9f1cc804ecbfcdba3ad58236a0d789012d899c184b00b4e723880fc8c932dda2` |
-| ECHO | `autobot/DECYZJE.md` (cytowane w tresci: ECHO-003, 027, 041, 044, 046, 047, 048; plik zywy, hash z chwili weryfikacji) | `ab5e996342eeec12b140e6bafc550de9ed73349be6a33e0ab8517d80db32cf1e` |
-| KRYT | `autobot/SCENARIUSZE.md` (kryteria tematow ZERO-UJECIA) | `d5212212efa6f38b819cc747b608f586b38f4fe17796a651088bcbc684230f4b` |
+| ECHO | `autobot/DECYZJE.md` (cytowane w tresci po identyfikatorach: ECHO-003, 027, 041, 044, 046, 047, 048; plik zywy, dopisywany w trakcie prac, wiec hash nie jest podawany) | n/d (plik zywy) |
+| KRYT | `autobot/SCENARIUSZE.md` (kryteria tematow ZERO-UJECIA) | `c965a94b183877aaa187f56b9fdc38072c2b9d0f6c160dcab08437583a32e978` |
 | GRAN | `autobot/WYBORY_TRWALE.md` (granice nienaruszalne G1-G7; w tresci uzyte: G2, G3, G7) | `ee45294c95ca493afaa6ef61a6ba2c4edf0dc53699fbf46d0adff0aa05e97f7b` |
-| ZLEC | `autobot/zlecenia/ZERO-UJECIA-019-scena-13.md` (zapis zlecenia tego tematu) | `df3084e2f80fd8da495558d1e4129affcbabe56b25e7a3fd39a23401f9962cfc` |
+| ZLEC | `autobot/zlecenia/ZERO-UJECIA-019-scena-13.md` (zapis zlecenia tego tematu) | `4eb8a5962e93aa4ce4d3a55af551d0147faa11959a282a279cb5ee3ab10d5769` |
 
-Katalog archiwum: `/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/zero-extract/Zero/ZERO_DO_PRZENIESIENIA/` (poza repozytorium; tylko odczyt); skroty ROZP, BS4 i BT1 = podkatalog `ZERO_produkcja_flow/`, skroty NOTA, POST, OPIS, DZW, INS, PRZ, POD i TECH = podkatalog `ZERO_E01_produkcja/`. Pliki OPIS, DZW, INS, PRZ i POD z archiwum i wgrane przez wlasciciela (`/root/.claude/uploads/3337db06-529b-5b00-81d6-a0a7013a451d/`) maja identyczne SHA-256 (porownane 2026-12-03). Numery linii pochodza z tych plikow; cytaty z rzedu 1 zachowuja diakrytyki.
+Katalog archiwum: `/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/zero-extract/Zero/ZERO_DO_PRZENIESIENIA/` (poza repozytorium; tylko odczyt); skroty ROZP, BS4 i BT1 = podkatalog `ZERO_produkcja_flow/`, skroty NOTA, POST, OPIS, DZW, INS, PRZ, POD i TECH = podkatalog `ZERO_E01_produkcja/`. Pliki OPIS, DZW, INS, PRZ i POD z archiwum i wgrane przez wlasciciela (`/root/.claude/uploads/3337db06-529b-5b00-81d6-a0a7013a451d/`) maja identyczne SHA-256 (porownane 2026-12-05). Numery linii pochodza z tych plikow; cytaty z rzedu 1 zachowuja diakrytyki.
 
 ### 1.2 Tabela skrotow, znacznikow i konwencji
 
@@ -65,7 +65,7 @@ Skroty zrodel (SCEN, MANIF, AN1, AN1T, AN3, AN3T, ROZP, BS4, BT1, NOTA, POST, OP
 | [ROZP], [NOTA], [POST], [POD], [DZW], [PRZ], [TECH], [OPIS], [INS], [BS4], [BT1] | szczegol z dokumentu produkcyjnego (rzad 4); nie jest kanonem |
 | Lnn, Lnn-Lmm | numer linii (zakres linii) pliku zrodlowego o podanym skrocie |
 | ECHO-nnn | numer decyzji lub zapisu wlasciciela w pliku ECHO (np. ECHO-047 = warstwa wykonania aktorskiego, ECHO-048 pkt 16A = narzedzie docelowe i klip 4-30 s) |
-| R-nn, E01-nn, D-nn | numer rozbieznosci w AN3 (R), pozycji audytu w AN1 (E01) i decyzji kanonicznej w AN1 (D) |
+| R-nn, L-nn, E01-nn, D-nn | numer rozbieznosci w AN3 (R), luki w AN3 (L; np. L-07 = brak beatow SCENY 13 i SCENY 15), pozycji audytu w AN1 (E01) i decyzji kanonicznej w AN1 (D); L-nn z lacznikiem to luka AN3, a LK-nn to luka tego pliku |
 | PROPOZYCJA | propozycja rezyserska lub brzmienie EN; nie jest kanonem; wymaga akceptacji wlasciciela. W warstwie wykonania (sek. 3E-3G) kazdy element spoza scenariusza ma dopisek "(PROPOZYCJA)" |
 | ZALOZENIE | wartosc przyjeta na potrzeby planu, do zmierzenia; zrodla milcza lub sie roznia |
 | BRAK DANYCH | zrodla milcza; rozstrzygnie plan lokacji, arkusz postaci lub glosow albo odpowiedz wlasciciela (sek. 7.3) |
@@ -96,6 +96,7 @@ Skroty zrodel (SCEN, MANIF, AN1, AN1T, AN3, AN3T, ROZP, BS4, BT1, NOTA, POST, OP
 | SFX | efekt dzwiekowy zdarzenia (np. kroki, szelest) |
 | ambient | tlo dzwiekowe miejsca (tu: cichy korytarz szpitala o swicie) |
 | plan szeroki, plan sredni, zblizenie, dwa plany | wielkosci kadru: caly korytarz z postaciami, pol-postac, twarz lub detal, dwie postacie w kadrze |
+| plan pelny | kadr, w ktorym postac (tu: dwie postacie) jest widoczna w calej sylwetce, od stop do glow, z niewielkim marginesem otoczenia; nazwa pochodzi z ROZP (L1308 `plan pełny`), ktora go nie definiuje, wiec definicja jest PROPOZYCJA odczytu; uzyty w UJ20-10 |
 | insert | kadr detalu lub szczegolu bez zmiany miejsca akcji (tu: tylko propozycje PK20-2 i PK20-6) |
 | lip-sync | zgodnosc ruchu ust postaci z dzwiekiem mowy |
 | dubbing | polska sciezka glosowa nagrana lub zsyntezowana osobno i nalozona w montazu |
@@ -232,7 +233,7 @@ Kwestie: mowca; PL kanon doslownie; EN PROPOZYCJA (wersje EN sa brzmieniem wlasn
 
 ### 3E. Wykonanie kwestii: wymowa, tempo, akcent, tembr, stan emocjonalny, sytuacja (ECHO-047)
 
-Zrodla stanu emocjonalnego i podtekstu: [SCEN] (L1110-L1111 `Oczy suche.` / `Za zmęczona na płacz.`, L1115 `(cicho)`, L1123 `(po długiej chwili)`, L1133-L1137 wstanie i odejscie bez ogladania sie), [POD] (L129 podtekst: `Aga nie może teraz płakać.` ... `Praca jako przetrwanie.`; L131 wskazowka dla aktorki: `Aga CHCE się zatrzymać. To musi być widoczne przez sekundę`), [ROZP] (L1283 stan Agi; L1299 `Joanna cicho`; L1307 tytul ujecia `Aga wraca do pracy`), [POST] (L64-L66 Aga: profesjonalizm, skrotowe, cieple malzenstwo szpitalnych lekarzy), [BS4] (L12 Joanna: `Spokojna, profesjonalna`). POD nie ma wpisu o kwestiach Joanny, a POST o Joannie; jej stan emocjonalny to PROPOZYCJA odczytu z didaskalium `cicho`. Gdzie zrodla milcza (glos, tembr, wiek brzmieniowy, akcent, pauzy, oddech), wpis jest PROPOZYCJA albo BRAK DANYCH. Niedoskonalosci mowy (zacinanie, szorstki poczatek po dlugiej ciszy, zawieszony oddech) sa tylko tam, gdzie wynikaja ze scenariusza (`Za zmęczona na płacz.`, `po długiej chwili`) albo sa oznaczone PROPOZYCJA. Kanon mowi o zmeczeniu Agi, a nie o chrypce; dopisek o chrypce jest zawsze PROPOZYCJA. Jezyk mowy w generatorze (PL czy EN: RZ-02, Q-04) i akcent (Q-09) nie sa rozstrzygniete; opis akcentu podaje oba warianty. Tempo: sek. 4.1 (Joanna 1,8 sl/s, Aga 1,8 sl/s, a w K05 2,2 sl/s); pauzy z tej tabeli sa wliczone do czasow kwestii. Wykonanie nie rozstrzyga, kim dla Joanny byl Pawel, ani co znaczy `nowych` i co ma byc na `drugie piętro` (LK-07).
+Zrodla stanu emocjonalnego i podtekstu: [SCEN] (L1110-L1111 `Oczy suche.` / `Za zmęczona na płacz.`, L1115 `(cicho)`, L1123 `(po długiej chwili)`, L1133-L1137 wstanie i odejscie bez ogladania sie), [POD] (L129 podtekst: `Aga nie może teraz płakać.` ... `Praca jako przetrwanie.`; L131 wskazowka dla aktorki: `Aga CHCE się zatrzymać. To musi być widoczne przez sekundę`), [ROZP] (L1283 stan Agi; L1299 `Joanna cicho`; L1307 tytul ujecia `Aga wraca do pracy`), [POST] (L64-L66 Aga: profesjonalizm, skrotowe, cieple malzenstwo szpitalnych lekarzy), [BS4] (L12 Joanna: `Spokojna, profesjonalna`). POD cytuje kwestie Joanny (L125 `JOANNA: "O której?"`), ale nie podaje jej podtekstu (podtekst L129 dotyczy Agi); POST nie ma wpisu o Joannie; podtekst Joanny to PROPOZYCJA odczytu z didaskalium `cicho`. Gdzie zrodla milcza (glos, tembr, wiek brzmieniowy, akcent, pauzy, oddech), wpis jest PROPOZYCJA albo BRAK DANYCH. Niedoskonalosci mowy (zacinanie, szorstki poczatek po dlugiej ciszy, zawieszony oddech) sa tylko tam, gdzie wynikaja ze scenariusza (`Za zmęczona na płacz.`, `po długiej chwili`) albo sa oznaczone PROPOZYCJA. Kanon mowi o zmeczeniu Agi, a nie o chrypce; dopisek o chrypce jest zawsze PROPOZYCJA. Jezyk mowy w generatorze (PL czy EN: RZ-02, Q-04) i akcent (Q-09) nie sa rozstrzygniete; opis akcentu podaje oba warianty. Tempo: sek. 4.1 (Joanna 1,8 sl/s, Aga 1,8 sl/s, a w K05 2,2 sl/s); pauzy z tej tabeli sa wliczone do czasow kwestii. Wykonanie nie rozstrzyga, kim dla Joanny byl Pawel, ani co znaczy `nowych` i co ma byc na `drugie piętro` (LK-07).
 
 | kwestia | mowca i glos | wymowa i tempo | akcent | tembr i rejestr | stan emocjonalny i podtekst (zrodlo) | sytuacja |
 |---|---|---|---|---|---|---|
@@ -252,7 +253,7 @@ Czasy "w ujeciu" liczone od poczatku danego ujecia (0 s = pierwsza klatka ujecia
 | UJ20-02 | Aga: 0-2 s wzrok przed siebie, nie obraca glowy ku Joannie; ok. 2,0 s ledwo widoczny ruch oddechu przy usiadnieciu Joanny; 2-5 s wzrok przed siebie, oddech wolny (PROPOZYCJA). Joanna: 0-2 s idzie od L, wzrok na Adze, krok powolny i cichy, brwi lekko sciagniete; 2-3 s siada; 3-5 s wzrok przed siebie, usta zamkniete, oddech cichy | Joanna siada obok bez dotykania Agi (PROPOZYCJA: zrodlo mowi `Siada obok. Cisza.`, [SCEN] L1113), dlonie na kolanach; Aga bez ruchu |
 | UJ20-03 | Joanna: 0-0,5 s wzrok na Adze, cichy wdech; 0,5-1,6 s mowi: brwi lekko uniesione w srodku (ostrozne pytanie; PROPOZYCJA), oczy na Adze, usta oszczedne; 1,6-3 s usta zamkniete, wzrok na Adze, czeka, oddech cichy; ok. 2,3 s jedno wolne mrugniecie (PROPOZYCJA) | glowa lekko obrocona ku P; bez gestu rak |
 | UJ20-04 | Aga: 0-0,5 s wzrok przed siebie, krotki wydech; 0,5-2,2 s mowi: usta ledwo sie poruszaja, brwi bez ruchu, wzrok przed siebie, szczeka lekko napieta na "czternaście" (PROPOZYCJA); 2,2-3 s usta zamkniete, maly przelyk; oczy suche | glowa nieruchoma; bez gestu |
-| UJ20-05 | Joanna: 0-1 s wzrok na Adze poza kadrem, usta zamkniete; 1-2 s kiwa glowa raz, powoli ([SCEN] L1121), brwi lekko w gore i opadaja (PROPOZYCJA); 2-3 s wzrok opada lub wraca na Age, cichy wydech | jedno kiwniecie glowa; bez dalszego gestu |
+| UJ20-05 | Joanna: 0-1 s wzrok na Adze poza kadrem, usta zamkniete; 1-2 s kiwa glowa raz ([SCEN] L1121 `Joanna kiwa głową.`; tempo kiwniecia: PROPOZYCJA, wolne, bo SCEN go nie podaje), brwi lekko w gore i opadaja (PROPOZYCJA); 2-3 s wzrok opada lub wraca na Age, cichy wydech | jedno kiwniecie glowa; bez dalszego gestu |
 | UJ20-06 | Aga: 0-4 s wzrok przed siebie, nieruchoma, oddech wolny; ok. 2,0 s maly przelyk (PROPOZYCJA). Joanna: 0-4 s patrzy przed siebie lub na podloge, brwi lekko sciagniete, oddech cichy; ok. 3,0 s zerka na Age i wraca wzrokiem (PROPOZYCJA) | nikt sie nie rusza poza oddechem; dlonie na kolanach |
 | UJ20-07 | Aga: 0-0,5 s wzrok przed siebie, wyrazny wdech; 0,5-3,8 s (PL 0,5-3,3 s) mowi: brwi bez ruchu, usta ledwo, wzrok przed siebie, nie na Joanne; do 5,0 s usta zamkniete, wzrok trwa przed siebie, oddech wolny; oczy suche | glowa nieruchoma; bez gestu |
 | UJ20-08 | Joanna: 0-0,5 s wzrok na Adze; 0,5-2,2 s (PL 0,5-1,6 s) mowi: brwi lekko sciagniete (powaga, nie wina; PROPOZYCJA), usta oszczedne; do 3 s usta zamkniete, wzrok na Adze, oddech cichy | glowa lekko obrocona ku P; bez gestu |
@@ -262,7 +263,7 @@ Czasy "w ujeciu" liczone od poczatku danego ujecia (0 s = pierwsza klatka ujecia
 
 ### 3G. Wpis w dwoch formach: opis do promptu EN oraz rezyseria glosu dla polskiej sciezki dubbingowej (PROPOZYCJA)
 
-Opis do promptu laczy ujecie z wykonaniem (sek. 3A-3F). Wyglad = ZALOZENIE wg [BS4] L10, L12 i [SCEN] L299 (Aga: 34 lata, krotkie ciemne wlosy, bialy kitel jako ZALOZENIE ciaglosci, twarz zmeczona, ale opanowana, oczy suche; Joanna: 40+ lat, fartuch pielegniarski, spokojna; ubior w tej sekwencji BRAK DANYCH: LK-03). Miejsce `hospital corridor at dawn` wynika z [SCEN] L1107; swiatlo (chlodne, przygaszone lampy i chlodne swiatlo switu z okna w glebi) i rzad krzesel przy scianie to PROPOZYCJA (LK-02, Q-13); `chair against the wall` wynika z [SCEN] L1110. Smierci Pawla w promptach nie pokazujemy i nie wymieniamy; wirus nie jest wymieniany. Czy generator odda subtelna mimike, cichy glos i zawieszone zdania: BRAK DANYCH (LK-10). Bez muzyki w promptach klipow ([DZW] L37). Kwestie w cudzyslowie to wersje EN z sek. 3B. Opis `a single slow nod` w UJ20-05 wynika z [SCEN] L1121. Rezyseria glosu dotyczy polskiej sciezki dubbingowej (emocja, tempo, pauzy; tempo wg sek. 4.1); w ujeciach, w ktorych dlugosc liczona jest wg dluzszego EN, polska kwestia konczy sie wczesniej niz okno EN, a ruch ust wynika z EN; wyrownanie zalezy od odpowiedzi na Q-04. Gdzie ujecie nie ma glosu postaci, wpis opisuje sciezke ambientu i krokow.
+Opis do promptu laczy ujecie z wykonaniem (sek. 3A-3F). Wyglad = ZALOZENIE wg [BS4] L10, L12 i [SCEN] L299 (Aga: 34 lata, krotkie ciemne wlosy, bialy kitel jako ZALOZENIE ciaglosci, twarz zmeczona, ale opanowana, oczy suche; Joanna: 40+ lat, fartuch pielegniarski, spokojna; ubior w tej sekwencji BRAK DANYCH: LK-03). Miejsce `hospital corridor at dawn` wynika z [SCEN] L1107; swiatlo (chlodne, przygaszone lampy i chlodne swiatlo switu z okna w glebi) i rzad krzesel przy scianie to PROPOZYCJA (LK-02, Q-13); `chair against the wall` wynika z [SCEN] L1110. Smierci Pawla w promptach nie pokazujemy i nie wymieniamy; wirus nie jest wymieniany. Czy generator odda subtelna mimike, cichy glos i zawieszone zdania: BRAK DANYCH (LK-10). Bez muzyki w promptach klipow ([DZW] L37). Kwestie w cudzyslowie to wersje EN z sek. 3B. Gest kiwniecia w UJ20-05 (`a single ... nod`) wynika z [SCEN] L1121 (`Joanna kiwa głową.`); okreslenie `slow` (tempo kiwniecia) jest PROPOZYCJA, bo SCEN nie podaje tempa. Rezyseria glosu dotyczy polskiej sciezki dubbingowej (emocja, tempo, pauzy; tempo wg sek. 4.1); w ujeciach, w ktorych dlugosc liczona jest wg dluzszego EN, polska kwestia konczy sie wczesniej niz okno EN, a ruch ust wynika z EN; wyrownanie zalezy od odpowiedzi na Q-04. Gdzie ujecie nie ma glosu postaci, wpis opisuje sciezke ambientu i krokow.
 
 | id | opis do promptu EN (ujecie + wykonanie) | rezyseria glosu PL (emocja, tempo, pauzy) |
 |---|---|---|
@@ -356,7 +357,7 @@ Kolumna "roznica" = wartosc zrodla minus 46 s (czas tego pliku).
 | ANALIZA-001 (AN1T L28; AN1 L566) | 120 | +74 | 2 min (52:15-54:15) |
 | PROPOZYCJA ANALIZY-001 (AN1 L651) | 120 | +74 | bez zmian (2 min); nie jest decyzja |
 | Suma ujec rozpiski, ROZP L1320 | 41 | -5 | uzgodnienie w sek. 4.3 |
-| Beaty | n/d | n/d | pliku beatow dla tej sekwencji nie ma (AN3 L-07; AN3 L137) |
+| Beaty | n/d | n/d | pliku beatow dla tej sekwencji nie ma (AN3 L202: `brak pliku beatów`; AN3 sekcja L-07, L727) |
 | Ten plik przy tempie 2,5 sl/s | 45 | -1 | wariant z sek. 4.3 |
 | Ten plik przy minimum ujecia dialogowego 2 s | 46 | 0 | wariant z sek. 4.3 (wejscie 0,5 s i reakcja 0,5 s nie zmieniaja zaokraglenia) |
 | Ten plik przy minimum 4 s tylko dla ujec dialogowych (UJ20-03, UJ20-04, UJ20-08) | 49 | +3 | wariant z sek. 4.3; UJ20-01 i UJ20-05 bez mowy zostaja 3 s |
@@ -443,6 +444,7 @@ Zasada: sprzecznosci zrodel sa zapisane z dwoma cytatami i nie sa rozstrzygane (
 | RZ-08 | czy SCENA 13 jest oddzielna sekwencja | `Należy sprawdzić, czy scenariusz nie zawiera sceny 13 jako oddzielnej (odcinek nie numuje Sceny 13 w spisie — w dokumencie scenariusza jest, ale pominięta w indeksie blokowym).` (ROZP L1575) | `## SCENA 13 — INT. SZPITAL BIELAŃSKI, KORYTARZ — ŚWIT, T MINUS 1 DZIEŃ` (ROZP L1281); `SCENA 13  [CZAS: ok. 2 min]` (SCEN L1106) | SCENA 13 jest oddzielna sekwencja wg SCEN; ROZP opiera sie na starszym pliku scenariusza (ROZP L4 `ZERO_mini_serial_E01_ADAM.md`); pytania: n/d |
 | RZ-09 | rola Joanny | `JOANNA (cicho)` bez wskazania roli (SCEN L1115); `Joanna podchodzi.` (SCEN L1113); obsada SCEN L31-L47 nie ma Joanny | `PIELĘGNIARKA JOANNA czeka.` (SCEN L321, SCENA 4); `Pielęgniarka Joanna — 40+ lat. Fartuch pielęgniarski.` (BS4 L12) | to ta sama osoba (ZALOZENIE); Q-15 |
 | RZ-10 | interpunkcja cytatu w ROZP | `Policz. I przygotuj drugie piętro -- będziemy` / `potrzebować miejsca.` (SCEN L1130-L1131) | `Policz. I przygotuj drugie piętro — będziemy potrzebować miejsca.` (ROZP L1312, myslnik dlugi) | cytaty w pliku z SCEN (rzad 1); roznica nie ma wplywu na czas; pytania: n/d |
+| RZ-11 | okreslenie ciszy przed K03 | `AGA (po długiej chwili)` (SCEN L1123); `Aga po długiej chwili: "Ilu mamy nowych od północy?"` (ROZP L1310) | `**AGA (po chwili):** "Ilu mamy nowych od północy?"` (POD L127) | cisza przed K03 wg SCEN (dluzsza); POD i jego wskazowka nie podaja czasu, wiec dlugosc ciszy zostaje LK-06 (UJ20-06 4 s); Q-06 |
 
 Wiek i imiona postaci nie sa rozbiezne w zrodlach tej sekwencji: Aga 34 lata ([SCEN] L39, L299; [BS4] L10); imie Joanny jest jednolite (SCEN L321, L1113; BS4 L12); wiek Joanny podaje tylko BS4 L12 (40+; rzad 4).
 
@@ -455,7 +457,7 @@ Wiek i imiona postaci nie sa rozbiezne w zrodlach tej sekwencji: Aga 34 lata ([S
 | LK-03 | wyglad Agi i Joanny w tej sekwencji: ubior (kitel, stetoskop, fartuch), wlosy Joanny, stan po nocy dyzuru | prompty mowia `white doctor's coat` i `nurse's uniform` wg poprzednich scen (ZALOZENIE ciaglosci) | Q-08, arkusze postaci |
 | LK-04 | glos, tembr i akcent Agi i Joanny w tej sekwencji (wskazowki: `cicho`, SCEN L1115; stan zmeczenia Agi, SCEN L1111) | akcent i tembr jako PROPOZYCJA w sek. 3E i 3G | Q-09, arkusze glosow |
 | LK-05 | sklad i poziom ambientu korytarza, rodzaj posadzki i obuwia, ewentualne odlegle glosy lub sygnaly szpitala; momenty i poziomy dzwiekow zdarzen (kroki, siadanie, wstawanie) | ambient bardzo cichy, zdarzenia dzwiekowe oznaczone PROPOZYCJA | plan dzwieku |
-| LK-06 | dlugosc ciszy po `Cisza.` (SCEN L1113) i `po długiej chwili` (SCEN L1123); ROZP: 7 s razem z K03 | UJ20-02 5 s (z podejsciem), UJ20-06 4 s; wariant ok. 7 s: PK20-4 | Q-06 |
+| LK-06 | dlugosc ciszy po `Cisza.` (SCEN L1113) i `po długiej chwili` (SCEN L1123; POD L127 ma `po chwili`: RZ-11); ROZP: 7 s razem z K03 | UJ20-02 5 s (z podejsciem), UJ20-06 4 s; wariant ok. 7 s: PK20-4 | Q-06 |
 | LK-07 | kim dla Joanny byl Pawel i skad wie o jego smierci; co znacza `nowych` i co ma byc na `drugie piętro`; dlaczego Joanna nie liczyla | plik nie interpretuje tresci; opisy wykonania sa oznaczone PROPOZYCJA odczytu | wlasciciel (G3) |
 | LK-08 | ile czasu uplynelo od smierci do tej sekwencji i kiedy dokladnie zaczyna sie `ŚWIT` wzgledem 04:14; `Cięcie w chwilę po śmierci Pawła` (PRZ L148) wobec `od północy` (SCEN L1124) | smierc poza kadrem; pora wg naglowka SCEN | Q-12, Q-13 |
 | LK-09 | czy `T MINUS 1 DZIEŃ` jest napisem na ekranie | nie wpisano napisu do ujec | wlasciciel |
@@ -474,7 +476,7 @@ Kazda odpowiedz wlasciciela jest wpisem w ECHO; plik zadnego pytania nie rozstrz
 | Q-03 | jak konczy sie SCENA 13 (sek. 5.2; RZ-05) | PT20-D twardy CUT TO, kroki urywaja sie | PT20-E post-lap krokow ok. 1 s pod wstawka | PT20-F CUT TO po PK20-3 (+3 s) | PT20-D |
 | Q-04 | w jakim jezyku mowia postacie w klipach (RZ-02) | polski, wersja EN nie jest uzywana | angielski z lip-sync, polskie napisy w poscie (BS4 L20) | angielski w klipach i polska sciezka dubbingowa (ECHO-047 dwie formy) | C: dwie formy w sek. 3E i 3G |
 | Q-05 | jak zaczyna sie sekwencja (sek. 3A) | UJ20-01 Aga sama, potem UJ20-02 wejscie Joanny (8 s) | jedno ujecie srednie jak ROZP U1 (4 s) | jedno ujecie szersze bez ciecia, ok. 8 s | A |
-| Q-06 | tempo mowy i dlugosc ciszy (RZ-06, LK-06) | 1,8 i 2,2 sl/s, cisza UJ20-06 4 s (suma 46 s) | tempo 2,5 sl/s (ROZP L5): 45 s | cisza ok. 7 s wg okna ROZP (PK20-4): 49 s | A |
+| Q-06 | tempo mowy i dlugosc ciszy (RZ-06, RZ-11, LK-06) | 1,8 i 2,2 sl/s, cisza UJ20-06 4 s (suma 46 s) | tempo 2,5 sl/s (ROZP L5): 45 s | cisza ok. 7 s wg okna ROZP (PK20-4): 49 s | A |
 | Q-07 | co robi Joanna po wyjsciu Agi (UJ20-10, UJ20-11; LK-07) | zostaje siedzac, poza kadrem | zostaje siedzac, w kadrze na pierwszym planie, nieostra | wstaje i odchodzi wykonac polecenie (nowe zdarzenie, wymaga decyzji wlasciciela, G3) | A |
 | Q-08 | wyglad i ubior Agi i Joanny (LK-03) | jak w poprzednich scenach: kitel Agi, fartuch Joanny | ubior po nocnym dyzurze, zmieniony wzgledem poprzednich scen | wg arkuszy postaci po zatwierdzeniu | A w promptach; ubior: BRAK DANYCH |
 | Q-09 | glos i akcent postaci (LK-04) | PL: wymowa ogolnopolska; EN: lekki polski akcent | EN: akcent neutralny | wg arkuszy glosow po zatwierdzeniu | A |
