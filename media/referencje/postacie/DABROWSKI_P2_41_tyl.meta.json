@@ -1,0 +1,44 @@
+{
+  "id": "DABROWSKI_P2_41_tyl",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "3df6ee7e8389166b1cfa81262742e275ca50e92e60be731bc9e767d2fcf04578",
+  "prompt_chars": 1352,
+  "reference_ids": [
+    "DABROWSKI_P2_41_glowny",
+    "DABROWSKI_P2_41_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "DABROWSKI_P2_41_glowny",
+      "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be"
+    },
+    {
+      "id": "DABROWSKI_P2_41_sylwetka",
+      "sha256": "2495cb2b8d264cc97985c3333b553859c439130eb27ba736b67ab5f082a6997d"
+    }
+  ],
+  "spec_hash": "9f198628ef1c5ef067b2756e6a1ade275bb1a3b1c1cb6e7ffd8322d18a9f4ac6",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "DABROWSKI_P2_41_tyl.jpg",
+  "bytes": 218917,
+  "sha256": "e403c860f5b30a52770763b25c031768d809e4ec8f876870cba369cdd72c1f7e",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.537,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:07:34Z"
+}

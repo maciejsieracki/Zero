@@ -1,0 +1,39 @@
+{
+  "id": "M06_SZPITAL_KORYTARZ_ODDZIALU_swit_pusty",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "6e15a95dcf8b12988ee2880bbf7a104870a372291e03c770fe358c16d767a97f",
+  "prompt_chars": 750,
+  "reference_ids": [
+    "M06_SZPITAL_KORYTARZ_ODDZIALU_glowny"
+  ],
+  "references": [
+    {
+      "id": "M06_SZPITAL_KORYTARZ_ODDZIALU_glowny",
+      "sha256": "b25f39c2fefca2c7da97b5a768e5f868af5caf8453a661854c819983c4c05038"
+    }
+  ],
+  "spec_hash": "b0fea68e4a3854f42548e9aad67b3edbd9eefea692d9ad27a65240b09262af63",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M06_SZPITAL_KORYTARZ_ODDZIALU_swit_pusty.jpg",
+  "bytes": 352256,
+  "sha256": "a52c8b9ea400c798693278775ba99259a2cd7d262e7bcd2d80c021fd41ccf58a",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.324,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:07:12Z"
+}

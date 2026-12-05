@@ -1,0 +1,39 @@
+{
+  "id": "M02_PSE_SALA_PL_mapa_pomaranczowa",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "e45439d12bf9176a376ec7ecbe5b0c1f7a7057d0ab5bb14c98821115ff362e6c",
+  "prompt_chars": 772,
+  "reference_ids": [
+    "M02_PSE_SALA_PL_glowny"
+  ],
+  "references": [
+    {
+      "id": "M02_PSE_SALA_PL_glowny",
+      "sha256": "75a02347916e396725347c362617f6760172bcdcfbdbfab424250540f016d580"
+    }
+  ],
+  "spec_hash": "adf89eabda17a0c7b3d808d35f407c542dda46383adc38392420533d9d7a4638",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M02_PSE_SALA_PL_mapa_pomaranczowa.jpg",
+  "bytes": 478597,
+  "sha256": "aca02d58ac9c639b3614886c3abfeb0a8522947c11478546566803fd2e2c29bb",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.061,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:06:18Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "DABROWSKI_P1_30_tyl",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "6ce60b6fd45d18f1ac6a7d310990bb777f028288d3e8ad9718bd30d707f44ac3",
+  "prompt_chars": 1361,
+  "reference_ids": [
+    "DABROWSKI_P1_30_glowny",
+    "DABROWSKI_P1_30_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "DABROWSKI_P1_30_glowny",
+      "sha256": "13676f999ef479396a32ddd32e77e604c6d774faa939e3fff5119de40ebf5807"
+    },
+    {
+      "id": "DABROWSKI_P1_30_sylwetka",
+      "sha256": "5766115385f5b6a5f92c293f5a4cd0fc71507b27609b8af64a08f3ba98d4e156"
+    }
+  ],
+  "spec_hash": "ccf49ad481497a82c3d6699fadd1ee758949a3682cb72ec145facc46a29bce71",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "DABROWSKI_P1_30_tyl.jpg",
+  "bytes": 212879,
+  "sha256": "3a2a25cbf70f6de46d20ba3acddcb88baceef9e71d19e3eeee68f539e222be7f",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 19.274,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:06:36Z"
+}
