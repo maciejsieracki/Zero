@@ -163,3 +163,6 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 - Metoda: pierwsza + ostatnia klatka (`klatki/S2-L_v3_pierwsza_klatka.jpg` z Seedream: Marta przy szklanych drzwiach, krzesło z plecakiem wsunięte; `klatki/S2-L_v3_ostatnia_klatka.jpg` = koniec v2: siedzi na tym samym krześle). Kamera statyczna. Prompt w `zbuduj_spec_scena2.py`.
 - Kontrola (cały klip, pełna rozdzielczość, co 0,25 s; mijanie krzesła 10 kl./s): 0–1,5 s stoi przy drzwiach; 1,5–3,0 s idzie w lewo po wolnej podłodze PRZED krzesłem (nogi zasłaniają krzesło, nic nie przenika); 3,25 s chwyta krzesło; ok. 5,6 s siada; do 10 s pracuje. Plansze: `klatki/S2-L_v3_kontrola_*.jpg`.
 - Dźwięk krzesła 5,35 s. Koszt: klatka startowa 2× Seedream ok. 0,07 USD + wideo 0,6753 USD.
+
+## Scena 2 — ZAMKNIĘTA (właściciel, 2026-12-05)
+- Właściciel przejrzał całą scenę i zamknął ją w obecnej postaci: `media/E01_ADAM_do_testow/E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4` (65,3 s). Ujęcie H zostaje bez poprawki.

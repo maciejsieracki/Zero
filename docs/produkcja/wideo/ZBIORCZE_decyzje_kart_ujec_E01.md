@@ -91,4 +91,4 @@ Razem z obrazami ok. **125–126 USD** (bez poprawek i powtórek; z doświadczen
 
 ## 7. Scena 2
 
-Gotowa (65,3 s). Jedna znana wada: w ujęciu H generator zrobił przenikanie do szafy już otwartej (1,33–1,46 s). Poprawka trybem klatek ok. 0,41 USD — tylko na polecenie.
+Zamknięta przez właściciela 2026-12-05 (65,3 s), ujęcie H bez poprawki.
