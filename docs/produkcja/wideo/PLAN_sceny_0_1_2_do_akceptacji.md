@@ -99,5 +99,5 @@ Scena 1: audio **ZAAKCEPTOWANE przez właściciela** (`media/scena1/SCENA1_audio
 - Audio Sceny 2 i Sceny 0: **ZAAKCEPTOWANE przez właściciela** → `media/scena2/SCENA2_audio_FINAL.mp3` (61 s), `media/scena0/SCENA0_audio_FINAL.mp3` (62 s); plany czasowe w `.json`.
 - Scena 0: 7 klipów Seedance Flash 480p w `media/scena0/wideo/` (444 744 tokenów, 3,11 USD; razem z testem 1: 608 471 tokenów). Prompty zawierają czasy zsynchronizowane z nutami fortepianu.
 - Plansze tytułowe (Seedream 5.5, ok. 0,08 USD): `media/scena0/plansze/ZERO_tytul.jpg`, `ADAM_karta.jpg`; napisy poprawne.
-- Złożenie: `media/scena0/SCENA0_FINAL_wideo_audio.mp4` (62 s): czerń 0–4 s, klipy 4–50 s, ZERO 47–55 s (wejście 2 s, zanik 2 s), czerń 55–57 s, ADAM 57–62 s.
+- Złożenie (korekta właściciela: ZERO na początku, ADAM na końcu): `media/scena0/SCENA0_FINAL_wideo_audio.mp4` (62 s): „ZERO” 0–4 s na czarnym tle (wejście 0,3–1,5 s, nuta fortepianu w 2 s, zanik 3–4 s), klipy 4–50 s, czerń 50–56 s, „ADAM” 56–62 s (wejście 1 s, zanik 1,5 s).
 - Kroki Marty w audio Sceny 2 (11,0 s) → przy rozpisce ujęć S2-A dopasowuję wideo (wejście Marty na salę ok. 10,5–11 s), audio nie jest zmieniane.
