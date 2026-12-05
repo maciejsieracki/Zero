@@ -104,15 +104,18 @@ S = [
   'the whole clip and nobody touches it, nobody goes through it. START STATE: Tomek stands by the closed glass door on '
   'the LEFT with empty hands; Marta walks toward him from the right holding the printed report in her right hand (no '
   'backpack, no tablet, no coffee). STAGING: 0-1.0 s Marta walks slowly toward Tomek; at 1.0 s she stops beside him, on '
-  'the RIGHT, and turns her head to him; the camera settles into a medium two-shot over Tomek\'s left shoulder (his '
-  'shoulder in the left foreground) onto Marta\'s face; both then stand still. Timeline: from 0 to 1.30 nobody speaks. '
+  'the RIGHT, and turns her head to him; the camera settles into a MEDIUM TWO-SHOT FROM THE SIDE: Tomek on the LEFT, '
+  'Marta on the RIGHT, facing each other, both visible from the knees up; both then stand still. EXACTLY TWO people in '
+  'the foreground (Tomek and Marta, each appears ONCE); nobody close to the camera, no shoulder or head in the '
+  'foreground, no third person near them; operators only far in the background, small. Timeline: from 0 to 1.30 nobody speaks. '
   'Speaking window 1.30 to 8.01 Marta (voice of Audio 1), casually, as if in passing, says {Słuchaj — ta koleżanka Agi '
   'Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?} Tomek listens with his mouth closed the whole time, '
   'slightly puzzled. From 8.01 to the end both mouths closed. ' + LIP
 ),
  ('S2-J', '46.3-51.2', 1.0, 6, [T, M, L('widok_S')], [AT, AM],
-  TM + 'is Image 1, ' + MT + 'is Image 2. Reverse angle by the glass exit door: OVER MARTA\'S RIGHT SHOULDER (her '
-  'shoulder in the right foreground) onto Tomek\'s face on the LEFT, medium close, static camera. The glass exit door '
+  TM + 'is Image 1, ' + MT + 'is Image 2. By the glass exit door: MEDIUM CLOSE TWO-SHOT FROM THE SIDE, a bit closer than '
+  'the previous shot, static camera: Tomek on the LEFT, Marta on the RIGHT, facing each other. EXACTLY TWO people in '
+  'the foreground (each appears ONCE); nobody close to the camera, no shoulder or head in the foreground. The glass exit door '
   'stays CLOSED for the whole clip, nobody touches it and nobody goes through it. Marta holds the printed report. '
   'Timeline: from 0 to 1.18 nobody speaks. Speaking window 1.18 to 1.90 Tomek (Image 1, voice of Audio 1), not '
   'understanding, says {Co?} Speaking window 2.57 to 5.37 Marta (Image 2, voice of Audio 2), waving it off with a small '
