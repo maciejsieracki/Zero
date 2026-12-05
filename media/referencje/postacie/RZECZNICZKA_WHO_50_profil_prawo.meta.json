@@ -7,23 +7,23 @@
   "output_format": "jpeg",
   "response_format": "b64_json",
   "watermark": false,
-  "prompt_sha256": "06bd0b60fd0389ebd79e1921449b9836c25a45955475b7e309aaf7449f028fb8",
-  "prompt_chars": 1142,
+  "prompt_sha256": "9cb67f739bc0bbfb99e2e62041a7dd6c38d17820cb7353711f5a0c5b10f29c6c",
+  "prompt_chars": 575,
   "reference_ids": [
-    "RZECZNICZKA_WHO_50_glowny",
+    "RZECZNICZKA_WHO_50_profil_prawo_v1",
     "RZECZNICZKA_WHO_50_sylwetka"
   ],
   "references": [
     {
-      "id": "RZECZNICZKA_WHO_50_glowny",
-      "sha256": "174cc0f02466c133e703935f332161a22a759c01ddc04058a2e272261b421326"
+      "id": "RZECZNICZKA_WHO_50_profil_prawo_v1",
+      "sha256": "0d92f593548e0b11354da0d768975a7a3f79c8d54fe73a47ea7fa5d1704aa442"
     },
     {
       "id": "RZECZNICZKA_WHO_50_sylwetka",
       "sha256": "4a9b076f5c87cba136903c33bb281c35dcb36b6a9bcc50e2d0a35234d7d4f7c8"
     }
   ],
-  "spec_hash": "085c011b7407cf4696f33a5056c451f91bd281d6e72243e1d3e11a6fb0d52025",
+  "spec_hash": "ee84c57331bb1502b461264cf520f1e65cef5b755cabbeed431e1e3081516310",
   "usage": {
     "input_images": 2,
     "generated_images": 1,
@@ -32,13 +32,13 @@
   },
   "usage_output_tokens": 15552,
   "file": "RZECZNICZKA_WHO_50_profil_prawo.jpg",
-  "bytes": 191613,
-  "sha256": "0d92f593548e0b11354da0d768975a7a3f79c8d54fe73a47ea7fa5d1704aa442",
+  "bytes": 198460,
+  "sha256": "4388683155fd8ebfc364558da43e5b61221160a7a2fe02cf3d1f29d9871bc664",
   "estimated_usd_min": 0.036,
   "estimated_usd_max": 0.051,
   "actual_usd": null,
   "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
-  "elapsed_s": 15.216,
+  "elapsed_s": 14.148,
   "reason": "brak wyniku",
-  "created_at": "2026-12-05T17:17:05Z"
+  "created_at": "2026-12-05T17:42:17Z"
 }

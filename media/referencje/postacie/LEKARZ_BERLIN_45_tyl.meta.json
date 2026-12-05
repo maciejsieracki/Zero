@@ -7,23 +7,23 @@
   "output_format": "jpeg",
   "response_format": "b64_json",
   "watermark": false,
-  "prompt_sha256": "b02f6c10472f2f0853ba0adc4d8033c011392f22fb8832a5e7fe167afa945718",
-  "prompt_chars": 1192,
+  "prompt_sha256": "d8e7b215bc1af8c5affc51b8c213cfdfc2fb627b4c1b4bb936de9b50719cb6c5",
+  "prompt_chars": 648,
   "reference_ids": [
-    "LEKARZ_BERLIN_45_glowny",
+    "LEKARZ_BERLIN_45_tyl_v1",
     "LEKARZ_BERLIN_45_sylwetka"
   ],
   "references": [
     {
-      "id": "LEKARZ_BERLIN_45_glowny",
-      "sha256": "1421eb0df488524500a4f21539819f9207af33e5b316cd0cae69812d5a025b0b"
+      "id": "LEKARZ_BERLIN_45_tyl_v1",
+      "sha256": "84f17d82dd8bf1d722495843edd7e72c5f7c7e15b7ab25a97f0a19af89a966f0"
     },
     {
       "id": "LEKARZ_BERLIN_45_sylwetka",
       "sha256": "e42dcfbeb2127eedbaee6bde26bb3cd610ef1beef795f80c1edde3d09afe9bbf"
     }
   ],
-  "spec_hash": "594f25ef5361e85ea1f2b70109c86d47012992352382f28219a3df08d5146856",
+  "spec_hash": "15b22ea7007f4a86d2a79b328091c198de3902351a1730d68efd7980446ca288",
   "usage": {
     "input_images": 2,
     "generated_images": 1,
@@ -32,13 +32,13 @@
   },
   "usage_output_tokens": 15552,
   "file": "LEKARZ_BERLIN_45_tyl.jpg",
-  "bytes": 201301,
-  "sha256": "84f17d82dd8bf1d722495843edd7e72c5f7c7e15b7ab25a97f0a19af89a966f0",
+  "bytes": 210854,
+  "sha256": "5e641d8b5d0dad445fffce51989093ae5dfd52aada48b569bf66738bd3681082",
   "estimated_usd_min": 0.036,
   "estimated_usd_max": 0.051,
   "actual_usd": null,
   "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
-  "elapsed_s": 19.829,
+  "elapsed_s": 18.158,
   "reason": "brak wyniku",
-  "created_at": "2026-12-05T17:20:03Z"
+  "created_at": "2026-12-05T17:41:17Z"
 }

@@ -1,0 +1,241 @@
+[
+ {
+  "id": "LEKARZ_BERLIN_45_sylwetka",
+  "prompt_en": "(istniejacy, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/LEKARZ_BERLIN_45_sylwetka.jpg"
+ },
+ {
+  "id": "MICHAL_22_glowny",
+  "prompt_en": "(istniejacy, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/MICHAL_22_glowny.jpg"
+ },
+ {
+  "id": "MICHAL_22_tyl",
+  "prompt_en": "(istniejacy, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/MICHAL_22_tyl.jpg"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_glowny_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/LEKARZ_BERLIN_45_glowny_v1_bez_fartucha.jpg"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_glowny",
+  "prompt_en": "Edit the FIRST input image: the man now wears an open knee-length WHITE doctor's lab coat over his dark shirt and dark trousers, exactly the same white coat as in the SECOND input image (same length, same collar, same pockets), seen from this camera view. Keep his glasses, face and hair unchanged. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "LEKARZ_BERLIN_45_glowny_v1",
+   "LEKARZ_BERLIN_45_sylwetka"
+  ],
+  "out_path": "postacie/LEKARZ_BERLIN_45_glowny.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: bez_fartucha"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_3_4_lewo_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/LEKARZ_BERLIN_45_3_4_lewo_v1_bez_fartucha.jpg"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_3_4_lewo",
+  "prompt_en": "Edit the FIRST input image: the man now wears an open knee-length WHITE doctor's lab coat over his dark shirt and dark trousers, exactly the same white coat as in the SECOND input image (same length, same collar, same pockets), seen from this camera view. Keep his glasses, face and hair unchanged. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "LEKARZ_BERLIN_45_3_4_lewo_v1",
+   "LEKARZ_BERLIN_45_sylwetka"
+  ],
+  "out_path": "postacie/LEKARZ_BERLIN_45_3_4_lewo.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: bez_fartucha"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_3_4_prawo_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/LEKARZ_BERLIN_45_3_4_prawo_v1_bez_fartucha.jpg"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_3_4_prawo",
+  "prompt_en": "Edit the FIRST input image: the man now wears an open knee-length WHITE doctor's lab coat over his dark shirt and dark trousers, exactly the same white coat as in the SECOND input image (same length, same collar, same pockets), seen from this camera view. Keep his glasses, face and hair unchanged. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "LEKARZ_BERLIN_45_3_4_prawo_v1",
+   "LEKARZ_BERLIN_45_sylwetka"
+  ],
+  "out_path": "postacie/LEKARZ_BERLIN_45_3_4_prawo.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: bez_fartucha"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_tyl_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/LEKARZ_BERLIN_45_tyl_v1_bez_fartucha.jpg"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_tyl",
+  "prompt_en": "Edit the FIRST input image: the man now wears an open knee-length WHITE doctor's lab coat over his dark shirt and dark trousers, exactly the same white coat as in the SECOND input image (same length, same collar, same pockets), seen from this camera view. Keep his glasses, face and hair unchanged. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "LEKARZ_BERLIN_45_tyl_v1",
+   "LEKARZ_BERLIN_45_sylwetka"
+  ],
+  "out_path": "postacie/LEKARZ_BERLIN_45_tyl.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: bez_fartucha"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_profil_lewo_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/LEKARZ_BERLIN_45_profil_lewo_v1_bez_fartucha.jpg"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_profil_lewo",
+  "prompt_en": "Edit the FIRST input image: the man now wears an open knee-length WHITE doctor's lab coat over his dark shirt and dark trousers, exactly the same white coat as in the SECOND input image (same length, same collar, same pockets), seen from this camera view. Keep his glasses, face and hair unchanged. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "LEKARZ_BERLIN_45_profil_lewo_v1",
+   "LEKARZ_BERLIN_45_sylwetka"
+  ],
+  "out_path": "postacie/LEKARZ_BERLIN_45_profil_lewo.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: bez_fartucha"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_profil_prawo_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/LEKARZ_BERLIN_45_profil_prawo_v1_bez_fartucha.jpg"
+ },
+ {
+  "id": "LEKARZ_BERLIN_45_profil_prawo",
+  "prompt_en": "Edit the FIRST input image: the man now wears an open knee-length WHITE doctor's lab coat over his dark shirt and dark trousers, exactly the same white coat as in the SECOND input image (same length, same collar, same pockets), seen from this camera view. Keep his glasses, face and hair unchanged. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "LEKARZ_BERLIN_45_profil_prawo_v1",
+   "LEKARZ_BERLIN_45_sylwetka"
+  ],
+  "out_path": "postacie/LEKARZ_BERLIN_45_profil_prawo.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: bez_fartucha"
+ },
+ {
+  "id": "RZECZNICZKA_WHO_50_tyl_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/RZECZNICZKA_WHO_50_tyl_v1_spodnie.jpg"
+ },
+ {
+  "id": "RZECZNICZKA_WHO_50_tyl",
+  "prompt_en": "Edit the FIRST input image: replace her trousers with exactly the same dark knee-length straight pencil SKIRT as in the SECOND input image, with bare lower legs and the same dark low-heeled shoes; jacket and blouse unchanged. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "RZECZNICZKA_WHO_50_tyl_v1",
+   "RZECZNICZKA_WHO_50_sylwetka_v1"
+  ],
+  "out_path": "postacie/RZECZNICZKA_WHO_50_tyl.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: spodnie"
+ },
+ {
+  "id": "RZECZNICZKA_WHO_50_profil_prawo_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/RZECZNICZKA_WHO_50_profil_prawo_v1_spodnie.jpg"
+ },
+ {
+  "id": "RZECZNICZKA_WHO_50_profil_prawo",
+  "prompt_en": "Edit the FIRST input image: replace her trousers with exactly the same dark knee-length straight pencil SKIRT as in the SECOND input image, with bare lower legs and the same dark low-heeled shoes; jacket and blouse unchanged. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "RZECZNICZKA_WHO_50_profil_prawo_v1",
+   "RZECZNICZKA_WHO_50_sylwetka_v1"
+  ],
+  "out_path": "postacie/RZECZNICZKA_WHO_50_profil_prawo.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: spodnie"
+ },
+ {
+  "id": "MICHAL_22_profil_lewo_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/MICHAL_22_profil_lewo_v1_dinozaur_z_boku.jpg"
+ },
+ {
+  "id": "MICHAL_22_profil_lewo",
+  "prompt_en": "Edit the FIRST input image (exact side profile): the yellow cable-knit sweater has exactly TWO identical small cartoon green dinosaur patches with round glasses: one in the CENTER of the CHEST on the front (as in the SECOND input image) and one CENTERED BETWEEN THE SHOULDER BLADES on the back (as in the THIRD input image). In this side view the front patch is seen at the front edge of the chest and the back patch at the back edge of the back, both foreshortened. There is NO dinosaur on the side of the sweater, on the sleeve or on the arm; the side and the sleeve are plain yellow knit. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "MICHAL_22_profil_lewo_v1",
+   "MICHAL_22_glowny",
+   "MICHAL_22_tyl"
+  ],
+  "out_path": "postacie/MICHAL_22_profil_lewo.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: dinozaur_z_boku"
+ },
+ {
+  "id": "MICHAL_22_profil_prawo_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/MICHAL_22_profil_prawo_v1_dinozaur_z_boku.jpg"
+ },
+ {
+  "id": "MICHAL_22_profil_prawo",
+  "prompt_en": "Edit the FIRST input image (exact side profile): the yellow cable-knit sweater has exactly TWO identical small cartoon green dinosaur patches with round glasses: one in the CENTER of the CHEST on the front (as in the SECOND input image) and one CENTERED BETWEEN THE SHOULDER BLADES on the back (as in the THIRD input image). In this side view the front patch is seen at the front edge of the chest and the back patch at the back edge of the back, both foreshortened. There is NO dinosaur on the side of the sweater, on the sleeve or on the arm; the side and the sleeve are plain yellow knit. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "MICHAL_22_profil_prawo_v1",
+   "MICHAL_22_glowny",
+   "MICHAL_22_tyl"
+  ],
+  "out_path": "postacie/MICHAL_22_profil_prawo.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: dinozaur_z_boku"
+ },
+ {
+  "id": "RZECZNICZKA_WHO_50_sylwetka_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/RZECZNICZKA_WHO_50_sylwetka_v1_spodnie.jpg"
+ },
+ {
+  "id": "RZECZNICZKA_WHO_50_sylwetka",
+  "prompt_en": "Edit the FIRST input image: she wears exactly the same dark knee-length straight pencil SKIRT as in the SECOND input image (not trousers), with BOTH lower legs bare and the same natural skin tone on both legs, and the same dark low-heeled shoes; jacket, blouse, face and hair unchanged. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "RZECZNICZKA_WHO_50_sylwetka_v1",
+   "RZECZNICZKA_WHO_50_tyl"
+  ],
+  "out_path": "postacie/RZECZNICZKA_WHO_50_sylwetka.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: spodnica wszedzie"
+ },
+ {
+  "id": "RZECZNICZKA_WHO_50_profil_lewo_v1",
+  "prompt_en": "(archiwum, nie generowac)",
+  "size": "1728x2304",
+  "reference_ids": [],
+  "out_path": "postacie/RZECZNICZKA_WHO_50_profil_lewo_v1_ciemna_noga.jpg"
+ },
+ {
+  "id": "RZECZNICZKA_WHO_50_profil_lewo",
+  "prompt_en": "Edit the FIRST input image: she wears exactly the same dark knee-length straight pencil SKIRT as in the SECOND input image (not trousers), with BOTH lower legs bare and the same natural skin tone on both legs, and the same dark low-heeled shoes; jacket, blouse, face and hair unchanged. Art style: modern Japanese anime and manga style, clean line art, soft cel shading, plain light-grey studio background, soft even daylight; natural semi-realistic proportions and muted natural colors. Keep exactly the same face, hairstyle, body, pose, camera view, framing and background as in the FIRST input image. No text, no logos, no watermark.",
+  "size": "1728x2304",
+  "reference_ids": [
+   "RZECZNICZKA_WHO_50_profil_lewo_v1",
+   "RZECZNICZKA_WHO_50_tyl"
+  ],
+  "out_path": "postacie/RZECZNICZKA_WHO_50_profil_lewo.jpg",
+  "status_zrodla": "ECHO-105 poprawka wlasciciela: spodnica wszedzie"
+ }
+]

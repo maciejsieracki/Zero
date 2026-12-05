@@ -1,0 +1,44 @@
+{
+  "id": "RZECZNICZKA_WHO_50_profil_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "c838269ce0019b13f646e0e923a09aaba451105a14cb26b72ffe6750be00dd0e",
+  "prompt_chars": 1140,
+  "reference_ids": [
+    "RZECZNICZKA_WHO_50_glowny",
+    "RZECZNICZKA_WHO_50_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "RZECZNICZKA_WHO_50_glowny",
+      "sha256": "174cc0f02466c133e703935f332161a22a759c01ddc04058a2e272261b421326"
+    },
+    {
+      "id": "RZECZNICZKA_WHO_50_sylwetka",
+      "sha256": "4a9b076f5c87cba136903c33bb281c35dcb36b6a9bcc50e2d0a35234d7d4f7c8"
+    }
+  ],
+  "spec_hash": "4773489e2a8640c5b0c69b53cef5cc5f03eef4a2b6a9d8bf1ea2a2aaecf802e2",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "RZECZNICZKA_WHO_50_profil_lewo.jpg",
+  "bytes": 195121,
+  "sha256": "98dd8a38887e9e74ff449f7125cf946b2be9c813a8a7f17e5f7e036550a18c22",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.226,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:16:50Z"
+}

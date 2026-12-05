@@ -7,23 +7,23 @@
   "output_format": "jpeg",
   "response_format": "b64_json",
   "watermark": false,
-  "prompt_sha256": "c838269ce0019b13f646e0e923a09aaba451105a14cb26b72ffe6750be00dd0e",
-  "prompt_chars": 1140,
+  "prompt_sha256": "c00990a4f849b72aa38bede609a1aa2a56932caeba20d8b985154dde5fb927e4",
+  "prompt_chars": 636,
   "reference_ids": [
-    "RZECZNICZKA_WHO_50_glowny",
-    "RZECZNICZKA_WHO_50_sylwetka"
+    "RZECZNICZKA_WHO_50_profil_lewo_v1",
+    "RZECZNICZKA_WHO_50_tyl"
   ],
   "references": [
     {
-      "id": "RZECZNICZKA_WHO_50_glowny",
-      "sha256": "174cc0f02466c133e703935f332161a22a759c01ddc04058a2e272261b421326"
+      "id": "RZECZNICZKA_WHO_50_profil_lewo_v1",
+      "sha256": "98dd8a38887e9e74ff449f7125cf946b2be9c813a8a7f17e5f7e036550a18c22"
     },
     {
-      "id": "RZECZNICZKA_WHO_50_sylwetka",
-      "sha256": "4a9b076f5c87cba136903c33bb281c35dcb36b6a9bcc50e2d0a35234d7d4f7c8"
+      "id": "RZECZNICZKA_WHO_50_tyl",
+      "sha256": "59a68f9123ac9b268ed9c0b04db0576162fd1d7d93338e4d179b0057797c7a08"
     }
   ],
-  "spec_hash": "4773489e2a8640c5b0c69b53cef5cc5f03eef4a2b6a9d8bf1ea2a2aaecf802e2",
+  "spec_hash": "f82a86d8dd92b7c5d7255cc82f414bfd2b04e49ec181d8b26f4f5478185b89c1",
   "usage": {
     "input_images": 2,
     "generated_images": 1,
@@ -32,13 +32,13 @@
   },
   "usage_output_tokens": 15552,
   "file": "RZECZNICZKA_WHO_50_profil_lewo.jpg",
-  "bytes": 195121,
-  "sha256": "98dd8a38887e9e74ff449f7125cf946b2be9c813a8a7f17e5f7e036550a18c22",
+  "bytes": 198785,
+  "sha256": "ca6a66cb593258baad516c577e161a25e20d14f980d211bbbdfdaaa5b556078b",
   "estimated_usd_min": 0.036,
   "estimated_usd_max": 0.051,
   "actual_usd": null,
   "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
-  "elapsed_s": 18.226,
+  "elapsed_s": 15.695,
   "reason": "brak wyniku",
-  "created_at": "2026-12-05T17:16:50Z"
+  "created_at": "2026-12-05T17:44:15Z"
 }

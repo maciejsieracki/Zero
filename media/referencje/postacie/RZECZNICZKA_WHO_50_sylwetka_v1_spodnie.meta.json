@@ -1,0 +1,39 @@
+{
+  "id": "RZECZNICZKA_WHO_50_sylwetka",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "659624a401e41e3650d126aadc04a47bd935f3e0d74b34b7c9ab35be1c4f56c8",
+  "prompt_chars": 1068,
+  "reference_ids": [
+    "RZECZNICZKA_WHO_50_glowny"
+  ],
+  "references": [
+    {
+      "id": "RZECZNICZKA_WHO_50_glowny",
+      "sha256": "174cc0f02466c133e703935f332161a22a759c01ddc04058a2e272261b421326"
+    }
+  ],
+  "spec_hash": "1a22aae1b3744117deea92ae1072110144fe9f9c3afdea6bf48dc832989df558",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "RZECZNICZKA_WHO_50_sylwetka.jpg",
+  "bytes": 214686,
+  "sha256": "4a9b076f5c87cba136903c33bb281c35dcb36b6a9bcc50e2d0a35234d7d4f7c8",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.478,
+  "reason": "referencja RZECZNICZKA_WHO_50_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:29:54Z"
+}
