@@ -1,0 +1,32 @@
+{
+  "id": "M22_ESA_DARMSTADT_KONTROLA_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "bd23288ed38eaa9f9c4fb3d11dfeedb3c7a6da2ede61094ce27987b2e8176e16",
+  "prompt_chars": 878,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "b60d5c3ecb2946804a70e2b35959ebeba82ece0331307bc77d1bc3717951ee43",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M22_ESA_DARMSTADT_KONTROLA_glowny.jpg",
+  "bytes": 523133,
+  "sha256": "175209dda2ef5de3918d87895736f3468fc20555f459daf4404180d779af72a4",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 34.097,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:38:16Z"
+}
