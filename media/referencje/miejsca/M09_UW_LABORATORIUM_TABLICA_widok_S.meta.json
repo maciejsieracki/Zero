@@ -1,0 +1,39 @@
+{
+  "id": "M09_UW_LABORATORIUM_TABLICA_widok_S",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "d79081ee6ae5c2af869f9382f622e01f8ea68f29141df73f3168d61065308016",
+  "prompt_chars": 1322,
+  "reference_ids": [
+    "M09_UW_LABORATORIUM_TABLICA_glowny"
+  ],
+  "references": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    }
+  ],
+  "spec_hash": "40a0eaee85a60758c465c003e3dc33f799be1d6c421d33f858ac5109ffba4bed",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M09_UW_LABORATORIUM_TABLICA_widok_S.jpg",
+  "bytes": 348065,
+  "sha256": "d99f0b56379091a3091f3a83022fc0973bc70aff233d9f5f104815a8baf6a5ff",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 21.601,
+  "reason": "referencja M09_UW_LABORATORIUM_TABLICA_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:39:21Z"
+}

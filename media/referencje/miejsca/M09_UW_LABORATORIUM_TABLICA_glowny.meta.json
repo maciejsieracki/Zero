@@ -1,0 +1,32 @@
+{
+  "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "8274ef3a89055bf9f41ea1ab653a3988fb204dd6bf702d53d4078c64eb6bb847",
+  "prompt_chars": 1613,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "c7674ba309523e9fce7003cbb734890e21bd4684737f8b31d93a479c8b91ff5f",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+  "bytes": 422651,
+  "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 22.537,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:38:21Z"
+}

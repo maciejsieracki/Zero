@@ -1,0 +1,39 @@
+{
+  "id": "PACJENT_45_3_4_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "2969d0f8edb83e05066fa9f35b1e71057667417acd542c91dbfcc1a78ea3f969",
+  "prompt_chars": 1079,
+  "reference_ids": [
+    "PACJENT_45_glowny"
+  ],
+  "references": [
+    {
+      "id": "PACJENT_45_glowny",
+      "sha256": "4c5a7cc2ee52adec0bbaa28fdf9703890ba9650610f9133cc4db3ed4a7b2f0f3"
+    }
+  ],
+  "spec_hash": "5e93033235fbf630052b9c22bbd8f2c70c1f8b832fddae8bf55dee6d12eb7686",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "PACJENT_45_3_4_lewo.jpg",
+  "bytes": 383842,
+  "sha256": "9a5a8c01b665273d9c8f95b2ae615ae3bf85382de7a7147abff76639a1a654c8",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 23.455,
+  "reason": "referencja PACJENT_45_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:43:34Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "STUDENTKA_P1_20_3_4_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "e89d10b23835aeae4bc793e75e446db2bc62124771019d42b8b8ff84d9c2928b",
+  "prompt_chars": 1038,
+  "reference_ids": [
+    "STUDENTKA_P1_20_glowny"
+  ],
+  "references": [
+    {
+      "id": "STUDENTKA_P1_20_glowny",
+      "sha256": "d9f855395ac99a7633254376f3168f12e51de3f114ecc9f10bac5ba860590d04"
+    }
+  ],
+  "spec_hash": "b343608cc2b89b5deadc9a175db16d5ed9d31e7219cc96ff39299dbcc98f5609",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "STUDENTKA_P1_20_3_4_prawo.jpg",
+  "bytes": 334128,
+  "sha256": "4e8a76511423cd1e20b585881402c8ea49836ff3eb561f72683ad17205f05bb2",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 15.53,
+  "reason": "referencja STUDENTKA_P1_20_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:42:35Z"
+}

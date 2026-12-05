@@ -1,0 +1,39 @@
+{
+  "id": "M11_SZPITAL_WEJSCIE_KOLEJKA_widok_E",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "ac694178f3784397d8c2f559dc3b3ee56b0d793ea93299f47654d0e191a8d606",
+  "prompt_chars": 1453,
+  "reference_ids": [
+    "M11_SZPITAL_WEJSCIE_KOLEJKA_glowny"
+  ],
+  "references": [
+    {
+      "id": "M11_SZPITAL_WEJSCIE_KOLEJKA_glowny",
+      "sha256": "310f7d446f9404eb1feb02b2f533a53af0676b27026433ba657b11a9048462fc"
+    }
+  ],
+  "spec_hash": "1cb4560d1822248fef4437b26cc52643e9191a392d2f6bc18f9af561638ea2b4",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M11_SZPITAL_WEJSCIE_KOLEJKA_widok_E.jpg",
+  "bytes": 406147,
+  "sha256": "8fffd8742bb8d9b224a87b59383ae44081a67fb9d1452adafe75f715e1e61972",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.535,
+  "reason": "referencja M11_SZPITAL_WEJSCIE_KOLEJKA_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:42:29Z"
+}

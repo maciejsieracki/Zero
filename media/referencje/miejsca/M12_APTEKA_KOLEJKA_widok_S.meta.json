@@ -1,0 +1,39 @@
+{
+  "id": "M12_APTEKA_KOLEJKA_widok_S",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "206304c3b5c136e53d11c9a354470b74143b4dbbece7b9dc850ad2b98891f1d7",
+  "prompt_chars": 1279,
+  "reference_ids": [
+    "M12_APTEKA_KOLEJKA_glowny"
+  ],
+  "references": [
+    {
+      "id": "M12_APTEKA_KOLEJKA_glowny",
+      "sha256": "47a9058069eebf922f10ed30bfcbeeef4a0b9a6ec96b857ade856935a70ba9bc"
+    }
+  ],
+  "spec_hash": "92a0fe95503488410f54fa951cf4f9ec04214ede857e48f45990fdb1c200b66d",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M12_APTEKA_KOLEJKA_widok_S.jpg",
+  "bytes": 392691,
+  "sha256": "9c23cc55ae09dd8730df4665558fb90d8eccecc23e26d3468e121cf1d54454ff",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.148,
+  "reason": "referencja M12_APTEKA_KOLEJKA_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:44:29Z"
+}

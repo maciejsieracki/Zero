@@ -1,0 +1,39 @@
+{
+  "id": "M10_KUCHNIA_VERA_MAREK_widok_S",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "815039d2609c6c3dfcc77a668ac6bf455f0ba661f62d211d5901ec5aa2cc0b65",
+  "prompt_chars": 1349,
+  "reference_ids": [
+    "M10_KUCHNIA_VERA_MAREK_glowny"
+  ],
+  "references": [
+    {
+      "id": "M10_KUCHNIA_VERA_MAREK_glowny",
+      "sha256": "a4d14fdc72092634f89426ea356458fec5220e7d4a6742524d752a72d1864c3b"
+    }
+  ],
+  "spec_hash": "c8adeb4f005f44074eda8258ada503706f9c08b02b6c1514d12e5da15125c7a1",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M10_KUCHNIA_VERA_MAREK_widok_S.jpg",
+  "bytes": 346417,
+  "sha256": "5c6003a64f8104ce1057f710aa71e90be121c2d8b60ee152f378b9da1b1e3e36",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.177,
+  "reason": "referencja M10_KUCHNIA_VERA_MAREK_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:41:09Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "M08_STUDIO_TV_INFORMACYJNE_widok_W",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "b76ed1803b5b6a1515603afec0035521880d9715b2d99d7ddcb4aae5d0dba5fb",
+  "prompt_chars": 1425,
+  "reference_ids": [
+    "M08_STUDIO_TV_INFORMACYJNE_glowny"
+  ],
+  "references": [
+    {
+      "id": "M08_STUDIO_TV_INFORMACYJNE_glowny",
+      "sha256": "67fa348b2d335bda34a2fd9e7242570e651960e10f01de9dd8fe81b2495014c0"
+    }
+  ],
+  "spec_hash": "5063428246fcb64166d9cd3dfbb1e232d945232398154f042b4be57f8f45b440",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M08_STUDIO_TV_INFORMACYJNE_widok_W.jpg",
+  "bytes": 259790,
+  "sha256": "150fd7c28fb1e299dfe7f2e54b1bb59325a656aea42c270609daa4bf521adb22",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.82,
+  "reason": "referencja M08_STUDIO_TV_INFORMACYJNE_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:37:58Z"
+}

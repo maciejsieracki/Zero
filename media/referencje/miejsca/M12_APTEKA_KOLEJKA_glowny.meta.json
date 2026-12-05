@@ -1,0 +1,32 @@
+{
+  "id": "M12_APTEKA_KOLEJKA_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "6593b492f5e599b54064b962ec75e2e54c7ccc177e265c9ea50be33d759296cd",
+  "prompt_chars": 1340,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "c71d0695d0e82ee98949661b1eed76e7844da4917c4be0d8618fc295e6ceef86",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M12_APTEKA_KOLEJKA_glowny.jpg",
+  "bytes": 445484,
+  "sha256": "47a9058069eebf922f10ed30bfcbeeef4a0b9a6ec96b857ade856935a70ba9bc",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 23.567,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:43:37Z"
+}

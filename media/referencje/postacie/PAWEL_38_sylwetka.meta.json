@@ -1,0 +1,39 @@
+{
+  "id": "PAWEL_38_sylwetka",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "317fa1cec24d34fdf532a3a1f122d1c2dab9d758f9788b9aad89c90a91da9d22",
+  "prompt_chars": 1209,
+  "reference_ids": [
+    "PAWEL_38_glowny"
+  ],
+  "references": [
+    {
+      "id": "PAWEL_38_glowny",
+      "sha256": "d3bcca168dd430f2825525a97fedff2277a5b3eeccecb80b0181557079104796"
+    }
+  ],
+  "spec_hash": "db9c222caf222c2686e5f183d2b07d989fd5073dc16aed67b3257fd7836c416f",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "PAWEL_38_sylwetka.jpg",
+  "bytes": 235191,
+  "sha256": "5e0152fa8e952124416937570e7901952d19243380494a6c91c297521ad0816f",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.536,
+  "reason": "referencja PAWEL_38_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:38:19Z"
+}

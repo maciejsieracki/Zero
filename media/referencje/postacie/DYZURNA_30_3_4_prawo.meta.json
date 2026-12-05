@@ -1,0 +1,39 @@
+{
+  "id": "DYZURNA_30_3_4_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "d2265c80cca60b28a99d695344d99ce1d38d45d570132240e409bb55ef4e94dd",
+  "prompt_chars": 1044,
+  "reference_ids": [
+    "DYZURNA_30_glowny"
+  ],
+  "references": [
+    {
+      "id": "DYZURNA_30_glowny",
+      "sha256": "0b78186bf22069a79ed81b6b06f54b5ddaf4f1bcee125e59346ebb2e2383f485"
+    }
+  ],
+  "spec_hash": "4efd6e353a1c8ad4c5448785e03fd53d659240a82dd7029214bea31021e5354a",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "DYZURNA_30_3_4_prawo.jpg",
+  "bytes": 299883,
+  "sha256": "ccd5b9e9ac64accd0cebaf55f647852a09cc34e1653e1a5e5f24a01f691f4234",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.519,
+  "reason": "referencja DYZURNA_30_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:41:24Z"
+}

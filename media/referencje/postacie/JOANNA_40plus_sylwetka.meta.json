@@ -1,0 +1,39 @@
+{
+  "id": "JOANNA_40plus_sylwetka",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "3e0b8211cdd03194db15ac70541d4beb94fac38f11f130ae28c49cac07d9466e",
+  "prompt_chars": 1101,
+  "reference_ids": [
+    "JOANNA_40plus_glowny"
+  ],
+  "references": [
+    {
+      "id": "JOANNA_40plus_glowny",
+      "sha256": "1302d71ccbaac0fbed1674eef63519639690ca5c8f91677b1a64ec63cc628310"
+    }
+  ],
+  "spec_hash": "2140678a13a1030012f23d13a7c4ee425dc5beceaba449032be390547b88c6c0",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "JOANNA_40plus_sylwetka.jpg",
+  "bytes": 261685,
+  "sha256": "d848d970ae9854b56746ab102fbaffd2fe89be3dee6e29511353442bfffd2ea5",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 15.921,
+  "reason": "referencja JOANNA_40plus_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T12:40:36Z"
+}

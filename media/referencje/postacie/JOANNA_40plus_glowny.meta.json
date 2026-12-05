@@ -1,0 +1,32 @@
+{
+  "id": "JOANNA_40plus_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "ec0e38b60aec1b7e69bac54a48c41cf0332225f7bea7e32681dcfef6978083dd",
+  "prompt_chars": 869,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "a5743d0b0e516d7cc17cbafe2f33a1ab78ed4c2a71d6326c7eae3f606d5a227c",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "JOANNA_40plus_glowny.jpg",
+  "bytes": 385607,
+  "sha256": "1302d71ccbaac0fbed1674eef63519639690ca5c8f91677b1a64ec63cc628310",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 15.73,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:39:48Z"
+}

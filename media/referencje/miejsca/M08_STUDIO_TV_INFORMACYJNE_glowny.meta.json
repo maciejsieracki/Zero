@@ -1,0 +1,32 @@
+{
+  "id": "M08_STUDIO_TV_INFORMACYJNE_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "1989cc347cafbc383fdb091bdfb42d4480e8a4d669e3f4894926058c8771c7be",
+  "prompt_chars": 1448,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "0ba0c3a590716617ec0e575ac6ce24886c4f923045b81642be47af9f743fceed",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M08_STUDIO_TV_INFORMACYJNE_glowny.jpg",
+  "bytes": 306097,
+  "sha256": "67fa348b2d335bda34a2fd9e7242570e651960e10f01de9dd8fe81b2495014c0",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.233,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T12:36:35Z"
+}
