@@ -68,3 +68,10 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 | I | **szklane drzwi wyjściowe** w kadrze — ktoś mógł je otworzyć/przejść | drzwi ZAMKNIĘTE cały klip, nikt ich nie dotyka; Tomek z pustymi rękami, Marta z raportem |
 | J | Marta „wychodzi w prawo” — mogła wyjść przez drzwi | drzwi zamknięte; „Idę do sali” = odchodzi w prawo W GŁĄB SALI, NIE przez drzwi; spokojnie |
 | L | siadanie, plecak/kawa | plecak wisi na krześle, kawa na biurku; 0–5,0 idzie; 5,0–5,8 siada; raport na biurko. Dźwięk krzesła na klatki |
+
+## Ujęcie C — wynik (2026-12-05)
+
+- Klip S2-C 6 s (0,4063 USD), scenografia sekunda po sekundzie. Odczyt z klatek: 0,75–1,25 s kawa na biurko; 1,25–1,5 s siada; 1,5–2,75 s zdejmuje plecak już na siedząco i wiesza go na **sąsiednim krześle** (z lewej kadru), nie na swoim oparciu — kolejność odwrócona względem promptu, ale czytelna; od 3,0 s siedzi z tabletem. Marta w środku kadru (nie z prawej) — ujęcie pojedyncze, oś nie cierpi.
+- Usta (wycinki co 0,1 s): „Wiem.” 2,2–2,4; „Widziałam wieczorem.” ok. 3,3–3,9; „Mamy Marcina na miejscu?” ok. 4,5–5,4 → ok. 1,0 s później niż okno 1,20 (mimo zapasu). Naprawa bez kosztów: plik 028 wchodzi w 2,2 s klipu (= 1,2 s po wycięciu zapasu); pauzy w pliku (0,58–0,82 i 1,95–2,38) trafiają w zamknięte usta.
+- Dźwięk: tło biura 15,09–20,09, krzesło (`dzwieki_dodatkowe/S2_krzeslo.mp3`, ×0,6) przy siadaniu. Zapas 1 s wycięty → `media/scena2/montaz/S2-C_z_dzwiekiem.mp4` (5,0 s); podgląd `S2_podglad_A-C.mp4` (20,15 s).
+- Ciągłość dla D i L poprawiona w promptach: plecak wisi na krześle OBOK krzesła Marty.

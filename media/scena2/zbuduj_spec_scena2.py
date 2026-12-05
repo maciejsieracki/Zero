@@ -60,7 +60,7 @@ S = [
  ('S2-D', '18.62-23.3', 1.0, 6, [T, M, L('widok_E')], [AT],
   TM + 'is Image 1, ' + MT + 'is Image 2. TWO-SHOT from the side: Tomek stands on the LEFT next to the desk holding a '
   'few printed pages, Marta sits on the RIGHT on her office chair at her desk looking at her tablet held in both hands '
-  '(coffee cup on the desk, backpack hanging on the back of her chair); slow lateral camera dolly along the desk, '
+  '(coffee cup on the desk, her backpack hanging on the back of the empty office chair right next to her, as in the previous shot); slow lateral camera dolly along the desk, '
   'sunlight from the big windows behind. Both stay in place the whole clip (nobody stands up, nobody walks). Timeline: '
   'from 0 to 1.20 nobody speaks. Speaking window 1.20 to 2.51 Tomek (voice of Audio 1; Marta does NOT speak in this '
   'clip), short, says {Od siódmej.} After that nobody speaks; at about 3.5 s Marta nods slightly without looking up; '
@@ -122,8 +122,8 @@ S = [
 ),
  ('S2-L', '51.2-61.0', 0, 10, [M, L('glowny')], [],
   MT + 'is Image 1. WIDE HIGH SHOT of the whole control room, the camera slowly pulls back and rises during the whole '
-  'clip. START STATE: Marta walks between the desks holding the printed report; her backpack hangs on her empty chair '
-  'and her coffee cup stands on her desk. STAGING: 0-5.0 s she walks calmly (not fast) between the desks to her own '
+  'clip. START STATE: Marta walks between the desks holding the printed report; her backpack hangs on the empty chair '
+  'next to her own chair and her coffee cup stands on her desk. STAGING: 0-5.0 s she walks calmly (not fast) between the desks to her own '
   'desk; 5.0-5.8 s she sits down on her own chair (the chair stays in place); from 5.8 s she puts the report on the '
   'desk and turns to her monitors, staying seated to the end. Operators keep working calmly, the huge wall screen with '
   'the GREEN calm map of Poland dominates the frame. Marta stays visible, small, at her desk until the last frame. No '
