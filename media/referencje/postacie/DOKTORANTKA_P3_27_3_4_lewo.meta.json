@@ -1,0 +1,39 @@
+{
+  "id": "DOKTORANTKA_P3_27_3_4_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "c449be25f84e8bc4392b67689e7cb9d4f5ba05908357f1769b43c338ba587f08",
+  "prompt_chars": 1018,
+  "reference_ids": [
+    "DOKTORANTKA_P3_27_glowny"
+  ],
+  "references": [
+    {
+      "id": "DOKTORANTKA_P3_27_glowny",
+      "sha256": "62dfa9f7917a5eaddfdda853d8ee6ad3999925c75b93e8a8d0396117f09e2b75"
+    }
+  ],
+  "spec_hash": "a49bdae05de42eb8a12c043d99c05e8c7420935175042c3e77d010df475ae85a",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "DOKTORANTKA_P3_27_3_4_lewo.jpg",
+  "bytes": 425713,
+  "sha256": "3446c6715dfbd838669f1758419abf2744d5eb55991107de65d2ddd3a063c341",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.573,
+  "reason": "referencja DOKTORANTKA_P3_27_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:35:13Z"
+}

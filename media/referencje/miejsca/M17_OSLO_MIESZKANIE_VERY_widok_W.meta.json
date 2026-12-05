@@ -1,0 +1,39 @@
+{
+  "id": "M17_OSLO_MIESZKANIE_VERY_widok_W",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "7160f27571c80f838d53de9816543eef4a4c3a203702573590b2353e682c7c7a",
+  "prompt_chars": 901,
+  "reference_ids": [
+    "M17_OSLO_MIESZKANIE_VERY_glowny"
+  ],
+  "references": [
+    {
+      "id": "M17_OSLO_MIESZKANIE_VERY_glowny",
+      "sha256": "732c279d10684677eb3392147bb39cc832f3f9b43c9f4c0451fc208be64d2c4d"
+    }
+  ],
+  "spec_hash": "778377d24e5dae2ef2ed44ba787145a42e0b8108616f37310b316dc84229e689",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M17_OSLO_MIESZKANIE_VERY_widok_W.jpg",
+  "bytes": 335373,
+  "sha256": "d9b2a2190d187dd703d9da1786d0fe2e63594271b6b02367029ff107f7ab1891",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.501,
+  "reason": "referencja M17_OSLO_MIESZKANIE_VERY_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:30:48Z"
+}

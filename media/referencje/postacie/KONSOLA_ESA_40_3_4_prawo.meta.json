@@ -1,0 +1,39 @@
+{
+  "id": "KONSOLA_ESA_40_3_4_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "ee2d69d005dde6f4c49b44388de86ba0786e5c91014b4430c94cfbc28127ac35",
+  "prompt_chars": 1051,
+  "reference_ids": [
+    "KONSOLA_ESA_40_glowny"
+  ],
+  "references": [
+    {
+      "id": "KONSOLA_ESA_40_glowny",
+      "sha256": "fb6d25036336ece66a7549baf706ff84e76b280254d1c7a6135ac6b0c3ea7145"
+    }
+  ],
+  "spec_hash": "70a9abda848f15af39d8282888f68a31119c5cc640b1a08e5c7aeb0e327b0f8b",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "KONSOLA_ESA_40_3_4_prawo.jpg",
+  "bytes": 299011,
+  "sha256": "34eeeb64b7f447ebdade39115b7e606748675a025af15d0cbe1352737435d36e",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.181,
+  "reason": "referencja KONSOLA_ESA_40_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:34:20Z"
+}

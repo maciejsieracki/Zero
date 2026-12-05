@@ -1,0 +1,39 @@
+{
+  "id": "M19_OSLO_LAB_NOCNY_widok_S",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "6de1c0f5bb1d14c74695cd81d5ec854ee286b03870c8ae86259dfa5581218d6a",
+  "prompt_chars": 907,
+  "reference_ids": [
+    "M19_OSLO_LAB_NOCNY_glowny"
+  ],
+  "references": [
+    {
+      "id": "M19_OSLO_LAB_NOCNY_glowny",
+      "sha256": "6d1cdcde2e5617d05404fb13934b84a5a8d7ef87585f17d9899778447f45d6ef"
+    }
+  ],
+  "spec_hash": "d693033b915afe757a0e5ec7f6ed34ea123694453b6d7fbdd68c77d5b631b813",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M19_OSLO_LAB_NOCNY_widok_S.jpg",
+  "bytes": 338435,
+  "sha256": "d6231c1419ff97b1cd13d0f78281cb6437058d400924c6c162bd90f557958d5d",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 19.897,
+  "reason": "referencja M19_OSLO_LAB_NOCNY_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:33:57Z"
+}

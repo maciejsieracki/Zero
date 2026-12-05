@@ -1,0 +1,32 @@
+{
+  "id": "M18_OSLO_GABINET_UNIWERSYTET_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "df3e632407457be7c69c241bfc87c7a40cbb465f0212e828932130f9bb6f3a7c",
+  "prompt_chars": 789,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "9ecd6d4f369dd653fc48a0396a040f7b556044746886832988341b4233d5da3d",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M18_OSLO_GABINET_UNIWERSYTET_glowny.jpg",
+  "bytes": 412909,
+  "sha256": "d9ad2611727128232ecff833d6c258f6bebba0ee987e4159ed8c0525f8e60c20",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 26.454,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:31:15Z"
+}

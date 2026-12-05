@@ -1,0 +1,39 @@
+{
+  "id": "AGA_P3_19_sylwetka",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "3e23786f892b1d2b8e87205ca25358d3ca210cd823fe812042bdcd6c8ad28a60",
+  "prompt_chars": 1135,
+  "reference_ids": [
+    "AGA_P3_19_glowny"
+  ],
+  "references": [
+    {
+      "id": "AGA_P3_19_glowny",
+      "sha256": "f0f4817f551711adcb8cc214b1f9c3b0f705c92ad919dff8e17bc63aad847b5e"
+    }
+  ],
+  "spec_hash": "5067058a60d7e82608218a571db2427d694b703c94a113b3d745e95935b5e9da",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "AGA_P3_19_sylwetka.jpg",
+  "bytes": 242601,
+  "sha256": "9888f6d3f0def5a083757d3f02072e677af9de770d4b7b00218ebab50a32afc5",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 19.626,
+  "reason": "referencja AGA_P3_19_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:25:16Z"
+}

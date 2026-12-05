@@ -1,0 +1,39 @@
+{
+  "id": "EPIDEMIOLOG_50_sylwetka",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "4f48fe4eb28417861ff9e4efabb36b0e60d26ca7af496167989a1ef272e5cdad",
+  "prompt_chars": 1063,
+  "reference_ids": [
+    "EPIDEMIOLOG_50_glowny"
+  ],
+  "references": [
+    {
+      "id": "EPIDEMIOLOG_50_glowny",
+      "sha256": "0f897893453625894669e01d4beb9ea5615340962980ebc174ad2c89800b4895"
+    }
+  ],
+  "spec_hash": "fb68fc594d70b2f97a622aedaeb4c6bb954b39972b74e309aa8543c28c3cd68d",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "EPIDEMIOLOG_50_sylwetka.jpg",
+  "bytes": 220006,
+  "sha256": "955d8ad449adda6ab7712df237de7d4fb8eafd454b28537e639ff1366e9e8d32",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.324,
+  "reason": "referencja EPIDEMIOLOG_50_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:28:48Z"
+}

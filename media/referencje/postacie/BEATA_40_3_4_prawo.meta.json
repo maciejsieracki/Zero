@@ -1,0 +1,39 @@
+{
+  "id": "BEATA_40_3_4_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "9e5f3fd6c17e19cc46d4addd15581c0675a906c16557b99c901a150487359f3c",
+  "prompt_chars": 1079,
+  "reference_ids": [
+    "BEATA_40_glowny"
+  ],
+  "references": [
+    {
+      "id": "BEATA_40_glowny",
+      "sha256": "bfff06d2b391c86901bd55e58fdb3446b93a95005b0b2cda48b2964d6392e42a"
+    }
+  ],
+  "spec_hash": "22ccb2bad4d10a5e8f8ea51a429cd1093185eb42a3b2c8f2bd431130adb0bdd3",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "BEATA_40_3_4_prawo.jpg",
+  "bytes": 324977,
+  "sha256": "75ef7dd22b5b4c31b5c40e00d2bdb2a9764cfaec5e8aeb8efb5a7cda402d149f",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 15.626,
+  "reason": "referencja BEATA_40_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:26:09Z"
+}

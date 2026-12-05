@@ -1,0 +1,32 @@
+{
+  "id": "M16_POKOJ_KAROLINY_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "798907aad9d3223d89d4aa640dab1299a6f0938f146e7ad246d62c5e2f651e14",
+  "prompt_chars": 885,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "de77d06269ead55b9aa52c870d298dd52337d0212afc210194029dc72f888abf",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M16_POKOJ_KAROLINY_glowny.jpg",
+  "bytes": 468163,
+  "sha256": "06610750c573443644b82ee83e1e768a1d40473d00c1838a1b56574323d834d1",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 23.882,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:27:26Z"
+}

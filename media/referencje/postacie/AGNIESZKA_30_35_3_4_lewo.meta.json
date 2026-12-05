@@ -1,0 +1,39 @@
+{
+  "id": "AGNIESZKA_30_35_3_4_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "6b05b6b78349eb59a91d8c82a06310e30b0644e7640777238c0b301565472487",
+  "prompt_chars": 1053,
+  "reference_ids": [
+    "AGNIESZKA_30_35_glowny"
+  ],
+  "references": [
+    {
+      "id": "AGNIESZKA_30_35_glowny",
+      "sha256": "a496f26fe9e22bda2b8a7a30a30c9d7dfe67732b446a706a3e817f7fd2a412a4"
+    }
+  ],
+  "spec_hash": "0223ec0716c539b5ba6841601c78255e33c2e55767a44b041746529990e0c759",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "AGNIESZKA_30_35_3_4_lewo.jpg",
+  "bytes": 396907,
+  "sha256": "1a6399820afd3a17fa4e5d561f59af24d197eabb9269ad378579ef5315e85228",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.124,
+  "reason": "referencja AGNIESZKA_30_35_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:30:27Z"
+}

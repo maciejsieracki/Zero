@@ -1,0 +1,39 @@
+{
+  "id": "M15_SALON_MARTY_widok_S",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "5fd1cc24fdc6790ee84aadd27ab287edb77fdff81bd1ab2f025ce31770a59e2b",
+  "prompt_chars": 903,
+  "reference_ids": [
+    "M15_SALON_MARTY_glowny"
+  ],
+  "references": [
+    {
+      "id": "M15_SALON_MARTY_glowny",
+      "sha256": "b6ef5c5e527ff03e69decfa5c874489174459f36e8ff7a4308c62843bfc946b4"
+    }
+  ],
+  "spec_hash": "8b70811aec6c59c6bdb0a748ce7efa18dd5169ce1027366f6ea647a01efeb84d",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M15_SALON_MARTY_widok_S.jpg",
+  "bytes": 325306,
+  "sha256": "6c3940ed069d28ef262ab50fb5f2c333d97a1c7edecb6b36e07052bad2562ed8",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 25.28,
+  "reason": "referencja M15_SALON_MARTY_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:26:44Z"
+}

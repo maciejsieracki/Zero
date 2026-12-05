@@ -1,0 +1,39 @@
+{
+  "id": "M16_POKOJ_KAROLINY_widok_N",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "73427aca735a2c93680a584dcf1fe8c3587b031bce186f1b34359df885cb8609",
+  "prompt_chars": 885,
+  "reference_ids": [
+    "M16_POKOJ_KAROLINY_glowny"
+  ],
+  "references": [
+    {
+      "id": "M16_POKOJ_KAROLINY_glowny",
+      "sha256": "06610750c573443644b82ee83e1e768a1d40473d00c1838a1b56574323d834d1"
+    }
+  ],
+  "spec_hash": "2917901a47f5699ece2561a7e641224fe554e23520aad7a89edc770c49005ada",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M16_POKOJ_KAROLINY_widok_N.jpg",
+  "bytes": 439876,
+  "sha256": "bb867ef879f3761e07666c336529ff1ca27f8a1117c88fb1c5544e996785e123",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.76,
+  "reason": "referencja M16_POKOJ_KAROLINY_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:27:47Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "M15_SALON_MARTY_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "3f5a9bc3e299f40e7a82427f44b5d60089eda340c338ea1509be3f6f73586ae0",
+  "prompt_chars": 1005,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "337ba350afbf8c14e8e4f39801b1acae18979f788685cfa73b485b37a2623f5a",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M15_SALON_MARTY_glowny.jpg",
+  "bytes": 403803,
+  "sha256": "b6ef5c5e527ff03e69decfa5c874489174459f36e8ff7a4308c62843bfc946b4",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 24.525,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:25:36Z"
+}

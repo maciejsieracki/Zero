@@ -1,0 +1,39 @@
+{
+  "id": "M20_GENEWA_SALA_KONFERENCYJNA_WHO_widok_E",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "6d182561291568c72014045683990eb9ea930b92b0cb0ce6fc818c79465081b9",
+  "prompt_chars": 896,
+  "reference_ids": [
+    "M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny"
+  ],
+  "references": [
+    {
+      "id": "M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny",
+      "sha256": "7ed822b29169943e6eac537b1640b647b43fde233fdcac1dccc799534b91c51d"
+    }
+  ],
+  "spec_hash": "d10e955813c714322870c3ab29df51e2b1d638a05036fb3002fb34b6f23518ff",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M20_GENEWA_SALA_KONFERENCYJNA_WHO_widok_E.jpg",
+  "bytes": 418296,
+  "sha256": "66a6192c164e37282341b30d983630af7c30a20c56174ed77284a3f00e802a1a",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 21.415,
+  "reason": "referencja M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:35:17Z"
+}

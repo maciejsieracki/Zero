@@ -1,0 +1,32 @@
+{
+  "id": "M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "e822f5eed8ec5257da3db60c6c709d4e0eac45a83aa01d0435e8266b1d0c7de3",
+  "prompt_chars": 853,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "c213b514c22873e430763fa456b590f969b980ad106eccee7109968b544be41a",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M20_GENEWA_SALA_KONFERENCYJNA_WHO_glowny.jpg",
+  "bytes": 480726,
+  "sha256": "7ed822b29169943e6eac537b1640b647b43fde233fdcac1dccc799534b91c51d",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 24.352,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:34:37Z"
+}

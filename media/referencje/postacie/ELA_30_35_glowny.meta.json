@@ -1,0 +1,32 @@
+{
+  "id": "ELA_30_35_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "9e7118d3f992c924bfd6bf8ce436ee2ff59488f6f1e4e08d2ee710fed5f4b116",
+  "prompt_chars": 850,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "c50b94196030f3aa6dbda62e0476ca903aed5d6ead5d4a8b74cc8e81669a2427",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "ELA_30_35_glowny.jpg",
+  "bytes": 397958,
+  "sha256": "8740fefcb7df6fda6d69f1740a10517000508c3524d03f01d777d06644473ce0",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 19.686,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:31:24Z"
+}

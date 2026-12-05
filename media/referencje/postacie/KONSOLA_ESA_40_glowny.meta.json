@@ -1,0 +1,32 @@
+{
+  "id": "KONSOLA_ESA_40_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "5a7d751db1e4a93f521df4bd7920181cca099a7586663af5446e12f516c25852",
+  "prompt_chars": 836,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "6c221035ac44cffc39397061f03fb4934ef5593f0f825ac58d89eb12412a9067",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "KONSOLA_ESA_40_glowny.jpg",
+  "bytes": 329176,
+  "sha256": "fb6d25036336ece66a7549baf706ff84e76b280254d1c7a6135ac6b0c3ea7145",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.103,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:33:45Z"
+}

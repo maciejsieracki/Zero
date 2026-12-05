@@ -1,0 +1,39 @@
+{
+  "id": "M18_OSLO_GABINET_UNIWERSYTET_widok_E",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "d8611f406f92e28f6db27f6592ba1a165960590f4ce634095de9da0cfa154942",
+  "prompt_chars": 893,
+  "reference_ids": [
+    "M18_OSLO_GABINET_UNIWERSYTET_glowny"
+  ],
+  "references": [
+    {
+      "id": "M18_OSLO_GABINET_UNIWERSYTET_glowny",
+      "sha256": "d9ad2611727128232ecff833d6c258f6bebba0ee987e4159ed8c0525f8e60c20"
+    }
+  ],
+  "spec_hash": "2390b4732aba9ad6b54e06c2799c9c2f8f46102f6e774cca1750c86259fe9edb",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M18_OSLO_GABINET_UNIWERSYTET_widok_E.jpg",
+  "bytes": 456126,
+  "sha256": "7b14bb9b2df37c6f66f8519099a6d52f4ca1395ed7fb9d189e3a990f7e47bd56",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.456,
+  "reason": "referencja M18_OSLO_GABINET_UNIWERSYTET_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:31:51Z"
+}

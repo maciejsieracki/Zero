@@ -1,0 +1,39 @@
+{
+  "id": "ELA_30_35_sylwetka",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "ddc78d74a3fd04a4e9649128390c8834ed1fc52dff2fa5c130c97e0d2a1b7213",
+  "prompt_chars": 1082,
+  "reference_ids": [
+    "ELA_30_35_glowny"
+  ],
+  "references": [
+    {
+      "id": "ELA_30_35_glowny",
+      "sha256": "8740fefcb7df6fda6d69f1740a10517000508c3524d03f01d777d06644473ce0"
+    }
+  ],
+  "spec_hash": "627844469396b04aaa86c67b63fd9d0f2cbe460eef4b35c70551287a8ec58908",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "ELA_30_35_sylwetka.jpg",
+  "bytes": 223862,
+  "sha256": "5274b9b77da451e209165a76fb835755949e0b9a71960ab60e465060ec489dbd",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.404,
+  "reason": "referencja ELA_30_35_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:32:20Z"
+}

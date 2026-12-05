@@ -259,6 +259,21 @@
    "next_text": "Marta -- masz pilny na wewnętrznym. Numer trzy."
   },
   {
+   "id": "E01-S06-001",
+   "voice_id": "F4S1QHSHuBfGEaPzx8aN",
+   "text": "[raised voice across a large room, businesslike, urgent but not alarmed] Marta -- masz pilny na wewnętrznym. Numer trzy.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 6",
+   "comment": "DYŻURNA / Ania / cel 2800 ms",
+   "previous_text": "Jutro park. Obiecuję.",
+   "next_text": "Kowalska, słucham."
+  },
+  {
    "id": "E01-S06-002",
    "voice_id": "ldzFbnOs5w23MLcNBXQx",
    "text": "[crisp, professional, picking up the phone] Kowalska, słucham.",
@@ -664,6 +679,36 @@
    "next_text": "Śmiertelność wynosi już kilkadziesiąt procent wśród hospitalizowanych. Samo leczenie objawowe nie daje efektów."
   },
   {
+   "id": "E01-S07-001",
+   "voice_id": "4uhvFPkbY1bS6SM5NREF",
+   "text": "[serious, measured, formal, slightly echoing over a video link] Śmiertelność wynosi już kilkadziesiąt procent wśród hospitalizowanych. Samo leczenie objawowe nie daje efektów.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 7",
+   "comment": "LEKARZ Z BERLINA / Liam - Warm & Articulate / cel 5500 ms",
+   "previous_text": "Zadzwonię, kiedy dojadę.",
+   "next_text": "Mechanizm?"
+  },
+  {
+   "id": "E01-S07-003",
+   "voice_id": "4uhvFPkbY1bS6SM5NREF",
+   "text": "[serious, measured, grave, over a video link] Chromosom Y. Wirus rozpoznaje specyficzną sekwencję na ramieniu krótkim i uruchamia kaskadę w komórkach odpornościowych. To nie jest mutacja naturalna. Nikt nie ewoluuje z taką precyzją.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 7",
+   "comment": "LEKARZ Z BERLINA / Liam - Warm & Articulate / cel 11800 ms",
+   "previous_text": "Mechanizm?",
+   "next_text": "Ktoś to zaprojektował."
+  },
+  {
    "id": "E01-S07-004",
    "voice_id": "hq1SDzCP9HutY7Ea9PAW",
    "text": "[very quiet, stunned, to herself] Ktoś to zaprojektował.",
@@ -677,6 +722,36 @@
    "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 1900 ms",
    "previous_text": "Chromosom Y. Wirus rozpoznaje specyficzną sekwencję na ramieniu krótkim i uruchamia kaskadę w komórkach odpornościowych. To nie jest mutacja naturalna. Nikt nie ewoluuje z taką precyzją.",
    "next_text": "Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo."
+  },
+  {
+   "id": "E01-S07-005",
+   "voice_id": "4uhvFPkbY1bS6SM5NREF",
+   "text": "[official, measured, conclusive, over a video link] Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 7",
+   "comment": "LEKARZ Z BERLINA / Liam - Warm & Articulate / cel 4000 ms",
+   "previous_text": "Ktoś to zaprojektował.",
+   "next_text": "Śmiertelność u mężczyzn -- we wszystkich udokumentowanych przypadkach -- jest bliska stuprocentowej. Wirus rozpoznaje sekwencję chromosomu Y. Nie mamy leczenia przyczynowego. Pracujemy."
+  },
+  {
+   "id": "E01-W05-001",
+   "voice_id": "aAY9hMI6VU335JUszdRs",
+   "text": "[tired, direct, plain, no cushioning, broadcast] Śmiertelność u mężczyzn -- we wszystkich udokumentowanych przypadkach -- jest bliska stuprocentowej. Wirus rozpoznaje sekwencję chromosomu Y. Nie mamy leczenia przyczynowego. Pracujemy.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "WSTAWKA MEDIALNA T-5",
+   "comment": "EPIDEMIOLOG / Aleksandra AGK - Calm & Warm / cel 8000 ms",
+   "previous_text": "Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.",
+   "next_text": "Moje."
   },
   {
    "id": "E01-P4-001",
@@ -799,6 +874,21 @@
    "next_text": "Numer jest chwilowo niedostępny."
   },
   {
+   "id": "E01-S10-001",
+   "voice_id": "ITNQJp1lNjWbRXyrydj4",
+   "text": "[flat, polite, recorded announcement, neutral] Numer jest chwilowo niedostępny.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 10",
+   "comment": "AUTOMAT / Melania PL - Warm, clear & professional / cel 2500 ms",
+   "previous_text": "Jedz.",
+   "next_text": "Gdzie jest Tomek?"
+  },
+  {
    "id": "E01-S11-001",
    "voice_id": "ldzFbnOs5w23MLcNBXQx",
    "text": "[brisk, alert, quiet worry] Gdzie jest Tomek?",
@@ -814,6 +904,21 @@
    "next_text": "Dzwoniła jego żona. Ma gorączkę od przedwczoraj. I Marek też nie będzie. I Kacper powiedział, że..."
   },
   {
+   "id": "E01-S11-002",
+   "voice_id": "ITNQJp1lNjWbRXyrydj4",
+   "text": "[hurried, nervous, trailing off] Dzwoniła jego żona. Ma gorączkę od przedwczoraj. I Marek też nie będzie. I Kacper powiedział, że...",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 11",
+   "comment": "BEATA / Melania PL - Warm, clear & professional / cel 7500 ms",
+   "previous_text": "Gdzie jest Tomek?",
+   "next_text": "Dobrze. Przejmujemy ich stanowiska. Ty dajesz radę przy R-szesnaście?"
+  },
+  {
    "id": "E01-S11-003",
    "voice_id": "ldzFbnOs5w23MLcNBXQx",
    "text": "[decisive, clipped, commanding] Dobrze. Przejmujemy ich stanowiska. Ty dajesz radę przy R-szesnaście?",
@@ -827,6 +932,21 @@
    "comment": "MARTA / Alicja / cel 4100 ms",
    "previous_text": "Dzwoniła jego żona. Ma gorączkę od przedwczoraj. I Marek też nie będzie. I Kacper powiedział, że...",
    "next_text": "Dawałam radę na szkoleniu trzy lata temu."
+  },
+  {
+   "id": "E01-S11-004",
+   "voice_id": "ITNQJp1lNjWbRXyrydj4",
+   "text": "[unsure, quiet, honest] Dawałam radę na szkoleniu trzy lata temu.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 11",
+   "comment": "BEATA / Melania PL - Warm, clear & professional / cel 3200 ms",
+   "previous_text": "Dobrze. Przejmujemy ich stanowiska. Ty dajesz radę przy R-szesnaście?",
+   "next_text": "To dajesz radę teraz."
   },
   {
    "id": "E01-S11-005",
@@ -1112,6 +1232,36 @@
    "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 4400 ms",
    "previous_text": "Nie liczyłam.",
    "next_text": "Ogłaszam stan wyjątkowy na terenie całego kraju. Wzywam wszystkich obywateli do..."
+  },
+  {
+   "id": "E01-W01-001",
+   "voice_id": "4sTkAZ73VySRfc1SEE97",
+   "text": "[hoarse, exhausted, formal, voice fraying, cutting off] Ogłaszam stan wyjątkowy na terenie całego kraju. Wzywam wszystkich obywateli do...",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "WSTAWKA MEDIALNA T-1",
+   "comment": "PREMIER / Warsaw Raw - Polish Narrator / cel 5500 ms",
+   "previous_text": "Policz. I przygotuj drugie piętro -- będziemy potrzebować miejsca.",
+   "next_text": "Wirus Y. Klinicznie HYV-1. Śmiertelność u mężczyzn: sto procent. Nie odnotowano żadnego przypadku przeżycia."
+  },
+  {
+   "id": "E01-S14-001",
+   "voice_id": "aAY9hMI6VU335JUszdRs",
+   "text": "[calm, composed, official, level, English] Wirus Y. Klinicznie ha-igrek-fał-jeden. Śmiertelność u mężczyzn: sto procent. Nie odnotowano żadnego przypadku przeżycia.",
+   "model": "eleven_v4",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "language_code": "pl",
+   "scene": "SCENA 14 — ZERO DAY",
+   "comment": "RZECZNIK WHO / Aleksandra AGK - Calm & Warm / cel 7000 ms",
+   "previous_text": "Ogłaszam stan wyjątkowy na terenie całego kraju. Wzywam wszystkich obywateli do...",
+   "next_text": "To niemożliwe."
   },
   {
    "id": "E01-S14-002",

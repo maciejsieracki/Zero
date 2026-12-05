@@ -1,0 +1,32 @@
+{
+  "id": "DOKTORANTKA_P3_27_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "e306f4103595588b3370021074fd76af16accecc4ca1d76674a99e1c594a2cef",
+  "prompt_chars": 805,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "773083f0dcd9d32df824c05d66f3a63a9736e72b460cecf0ead5922c4019e470",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "DOKTORANTKA_P3_27_glowny.jpg",
+  "bytes": 437265,
+  "sha256": "62dfa9f7917a5eaddfdda853d8ee6ad3999925c75b93e8a8d0396117f09e2b75",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.69,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:34:56Z"
+}

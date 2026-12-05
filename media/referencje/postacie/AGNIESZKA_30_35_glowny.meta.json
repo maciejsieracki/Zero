@@ -1,0 +1,32 @@
+{
+  "id": "AGNIESZKA_30_35_glowny",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "a94601b2acebf0aa7b79f818e8e4c6702009d53ade7364303426d54c831e5a4d",
+  "prompt_chars": 840,
+  "reference_ids": [],
+  "references": [],
+  "spec_hash": "3cc1f09aa9075ff56b0d231051a5a48a6279f9ddb7ff83b85532dc0d999f8ec4",
+  "usage": {
+    "input_images": 0,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "AGNIESZKA_30_35_glowny.jpg",
+  "bytes": 423448,
+  "sha256": "a496f26fe9e22bda2b8a7a30a30c9d7dfe67732b446a706a3e817f7fd2a412a4",
+  "estimated_usd_min": 0.02,
+  "estimated_usd_max": 0.035,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 15.451,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T16:30:10Z"
+}
