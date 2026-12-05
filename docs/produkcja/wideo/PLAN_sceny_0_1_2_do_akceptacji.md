@@ -105,3 +105,7 @@ Scena 1: audio **ZAAKCEPTOWANE przez właściciela** (`media/scena1/SCENA1_audio
 ## Scena 1: audio zamknięte, wideo zlecone (2026-12-05)
 - `media/scena1/SCENA1_audio_FINAL.mp3` = wersja z cichym śmiechem Michała (take A, 36,6 s), **ZAAKCEPTOWANA** przez właściciela (ECHO-087). Poprzednia: `SCENA1_audio_FINAL_v1_bez_smiechu_Michala.mp3`.
 - Wideo: 8 klipów Seedance Flash 480p, ok. 5,31 USD, limit 6 USD, zlecone na polecenie właściciela („zlecaj wideo sceny 1”).
+
+## Scena 1: audio dopasowane do wideo (ECHO-088, 2026-12-05)
+Po ocenie wersji 1 (kwestie nie pasowały do ruchu ust) przesunięto audio do gotowych klipów, bez generowania nowych. Czasy wzięto z pomiaru ruchu ust w klipach (różnica klatek w obszarze twarzy każdej postaci) i z mowy Seedance (tempo i wysokość głosu). Kwestie ElevenLabs przyspieszono (atempo 1,0–1,3), żeby mieściły się w oknach ruchu ust; Marta (telefon) w K05 obcięta w 50,0 s zgodnie ze scenariuszem („bo --”). Śmiech Karoliny 33,3 s, Michała 34,7 s, wibracja telefonu 37,8 s, śmiech Karoliny przy odwróceniu w K07: 71,7 s.
+Pliki: `media/scena1/SCENA1_audio_pod_wideo_v1.mp3/.json`, `SCENA1_wideo_audio_v2_audio_pod_wideo.mp4`; skrypt `narzedzia/zloz_audio_scena1_pod_wideo.py`.

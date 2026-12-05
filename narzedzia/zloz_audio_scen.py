@@ -13,14 +13,15 @@ def peak(p):
 PHONE='highpass=f=350,lowpass=f=3200,volume=2dB'
 def build(out,total,bg,bg_gain,dialog_groups,events):
     inputs=[];chains=[];labels=[];meta=[]
-    def add(path,start,trim=None,fade_out=0.0,fade_in=0.0,gain=None,target=None,filt=None,kind='efekt',who=''):
+    def add(path,start,trim=None,fade_out=0.0,fade_in=0.0,gain=None,target=None,filt=None,kind='efekt',who='',tempo=1.0):
         i=len(inputs);inputs.append(path)
         f=[]
         if trim: f.append(f'atrim=0:{trim},asetpts=PTS-STARTPTS')
         if filt: f.append(filt)
         g=gain if gain is not None else (target-peak(path) if target is not None else 0)
         if g: f.append(f'volume={g:.1f}dB')
-        d=trim or dur(path)
+        d=(trim or dur(path))/tempo
+        if tempo!=1.0: f.append(f'atempo={tempo}')
         if fade_in: f.append(f'afade=t=in:d={fade_in}')
         if fade_out: f.append(f'afade=t=out:st={max(0,d-fade_out):.2f}:d={fade_out}')
         ms=round(start*1000); f.append(f'adelay={ms}|{ms}')
