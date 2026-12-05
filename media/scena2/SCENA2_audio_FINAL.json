@@ -1,0 +1,98 @@
+{
+ "opis": "Pelne audio sceny: tlo + dialogi + efekty (ECHO-084/085)",
+ "lacznie_s": 61,
+ "tlo": "S6_tlo_PSE_2026-12-05T09-01-58.mp3",
+ "zdarzenia": [
+  {
+   "rodzaj": "dialog",
+   "plik": "022_1795776945_T9VMZBk9HnTVi7GigAYv.mp3",
+   "postac": "TOMEK",
+   "start_ms": 10500,
+   "koniec_ms": 13974
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "028_1795776956_MtGKSuqgq1GiKRDtMfMm.mp3",
+   "postac": "MARTA",
+   "start_ms": 14374,
+   "koniec_ms": 18423
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "021_1795776943_WxOSkn8rclTHofDX38aS.mp3",
+   "postac": "TOMEK",
+   "start_ms": 18823,
+   "koniec_ms": 20129
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "024_1795776947_kqGr5EpSABg2ZxByjKN5.mp3",
+   "postac": "MARTA",
+   "start_ms": 23500,
+   "koniec_ms": 25929
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "030_1795776968_tPchUh1XZ1VlSF13Xutz.mp3",
+   "postac": "TOMEK",
+   "start_ms": 26329,
+   "koniec_ms": 28916
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "026_1795776952_QjRh65ziJSLVjmgNX7Di.mp3",
+   "postac": "MARTA",
+   "start_ms": 39000,
+   "koniec_ms": 46079
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+   "postac": "TOMEK",
+   "start_ms": 46479,
+   "koniec_ms": 47472
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "023_1795776945_dXFsCm7SEvhTTgmaUhQg.mp3",
+   "postac": "MARTA",
+   "start_ms": 47872,
+   "koniec_ms": 50876
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S2_kroki_sala.mp3",
+   "postac": "",
+   "start_ms": 11000,
+   "koniec_ms": 14500
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S2_krzeslo.mp3",
+   "postac": "",
+   "start_ms": 13900,
+   "koniec_ms": 15938
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S2_szafa_drzwiczki.mp3",
+   "postac": "",
+   "start_ms": 35600,
+   "koniec_ms": 37638
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S2_kroki_sala.mp3",
+   "postac": "",
+   "start_ms": 49600,
+   "koniec_ms": 53600
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S2_krzeslo.mp3",
+   "postac": "",
+   "start_ms": 57000,
+   "koniec_ms": 59038
+  }
+ ]
+}

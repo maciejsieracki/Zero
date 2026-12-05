@@ -1,0 +1,39 @@
+{
+  "id": "ADAM_karta",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "29bf01a31b359a0c4b624966d4fdc2ece3fa3682d7a283cef1b0da0db7d84059",
+  "prompt_chars": 404,
+  "reference_ids": [
+    "ZERO_tytul"
+  ],
+  "references": [
+    {
+      "id": "ZERO_tytul",
+      "sha256": "8627396c97760cb943c0b7743e5408aa2df746143be3475c9f7ac55cd48abb0c"
+    }
+  ],
+  "spec_hash": "135ff74947f0060558908474620a4c135d7791a03569cf5205d1e74e12c508d0",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "ADAM_karta.jpg",
+  "bytes": 127193,
+  "sha256": "5d35180face1a1b1fdf3678fdf50218cc09ab632beb1a98a056362461adc547c",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 14.365,
+  "reason": "referencja ZERO_tytul zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T13:57:01Z"
+}
