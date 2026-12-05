@@ -1,0 +1,585 @@
+# E01 — Blok P3 („Zdrada”, Warszawa, ok. 25 lat po przyjeździe): karty ujęć z rozpisaniem sekunda po sekundzie
+
+Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
+sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
+
+Podstawa: plan `docs/produkcja/ujecia/UJ11_blok_p3.md` (sek. 2, 3A–3C, 3.4, 5, 6: kwestie, kolejność, akcja, ciągłość),
+okna ust i długości z realnego audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md` (sekcja „## UJ11_blok_p3”),
+mowa netto `docs/produkcja/audio/E01_czasy_realne.json` (E01-P3-001…025), rejestr błędów
+`INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (§0, §3, §9, §11, §12, §14 i dodatki po scenie 02), wzór
+`KARTY_UJEC_P1.md`. Referencje obejrzane na planszach `/tmp/claude-0/plansze/UJ11_blok_p3_*.jpg` (M03, M04, M10, VERA_P3_49,
+AGA_P3_19, DABROWSKI_P3_55, DOKTORANTKA_P3_27). Ten plik niczego nie generuje i nic nie kosztuje.
+
+## 0. Co zmieniam względem planu UJ11 (i dlaczego — z rejestru błędów)
+
+| Plan UJ11 | Zmiana | Błąd z rejestru, który to wymusza |
+|---|---|---|
+| Zbliżenia z drugą osobą „nieostro L/P-kadru” (UJ11-07, -09, -10, -12, -17, -19, -21, -22, -29…-34, -36…-39, -41, -42) | w każdym zbliżeniu postać SAMA w kadrze; rozmówca poza kadrem, relację daje kierunek spojrzenia; dwójki tylko z boku (UJ11-06, -15, -16, -40, -43, -44) | S2-I: głowa/ramię drugiej osoby przy kamerze = zdublowana postać |
+| UJ11-28 „od strony drzwi lub zza ramienia Very” | Aga sama w drzwiach, kamera z wnętrza gabinetu od strony Very (Very nie ma w kadrze) | S2-I |
+| UJ11-23 „zbliżenie przechodzące w plan średni”, Vera wstaje i wychodzi | jeden plan średni od początku, kamera statyczna; akcja (krzesło, wstanie, wyjście) PO oknie mowy; 7 s zamiast 6 | S2-H: zmiana planu w klipie; S2-C |
+| UJ11-08 „Aga podgrzewa, siada, patrzy” w 4 s (lodówka → kuchenka → stół → krzesło) | dwa klipy: UJ11-08a (zamyka lodówkę, podgrzewa, 6 s) i UJ11-08b (przenosi garnek na stół, odsuwa krzesło ręką, siada; 7 s, TRYB KLATEK) | S2-C: dużo akcji = spóźnienia; S2-L: chodzenie między meblami i siadanie bez odsunięcia krzesła |
+| UJ11-35 Aga podchodzi i siada w 4 s | 6 s, kamera STATYCZNA, droga od drzwi do krzesła po wolnej podłodze, krzesło odsuwa ręką; TRYB KLATEK | S2-L v1/v2 |
+| UJ11-05 Aga wchodzi, rzuca plecak, otwiera lodówkę w 4 s | 6 s; wejście przez otwarte przejście bez skrzydła (żadne drzwi się nie otwierają), lodówka otwierana jawnie ręką i w stronę | S2-A (drzwi), S2-C |
+| UJ11-16 „Vera … stoi” (BEAT 12), a SCEN L698 „Wstaje.” | Vera w nocnej kuchni SIEDZI przy stole od UJ11-16 do UJ11-23 (inaczej nie może wstać) — rozbieżność w planie, wybór wg SCEN | §14 pkt 3: stan końcowy = stan startowy następnego |
+| UJ11-01 i UJ11-04 „odgłos kroków” (BEAT) | kroków nie dodajemy (spokojny, równy chód) | decyzja właściciela ze sc. 2 |
+| Seria zbliżeń naprzemiennych (UJ11-09…14, UJ11-29…34, UJ11-36…42) | zróżnicowane wielkości planu i wysokości kamery (sek. 4: plan zbliżony / zbliżenie / duże zbliżenie, z góry / z dołu) | §11: ten sam plan i kąt najwyżej dwa razy z rzędu |
+| Okna ust UJ11-11, -12, -18, -21, -33, -34, -42 | przesunięte o czas akcji/pauzy przed kwestią (liczby w kartach, oryginał w nawiasie) | S2-C (akcja przed mową), SCEN „(krótka cisza)”, „(długa chwila)”, „Nie odwraca się od razu” |
+| Plik dopasowania przypisuje E01-P3-023 (K23) do UJ11-01 i UJ11-02, a UJ11-39 nie ma okna | UJ11-01 i -02 bez mowy (5 s każde); UJ11-39 okno VERA P3-023 1,00–8,50 (mowa netto 7,50 s) | błąd skryptu dopasowania (do poprawy w `dopasuj_ujecia_do_audio_E01.py`, sek. 5) |
+| Napis „WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE.” | tylko w montażu (prompt: zero tekstu w kadrze) | AN3 R-45 |
+| Wszystkie okna mowy | z mowy netto (realne audio), +1 s zapasu; poza oknem usta zamknięte; słuchający poza kadrem lub z zamkniętymi ustami | §9, S2-B, S2-D |
+
+## 1. Geografia miejsc (stała dla wszystkich ujęć)
+
+**Korytarz wydziału (M03).** Jak w P1: patrząc wzdłuż korytarza (`glowny`/`widok_N`) — OKNA na całej lewej ścianie,
+pod nimi kaloryfery; DRZWI gabinetów na prawej ścianie (`widok_E` = ściana z drzwiami na wprost); w głębi drzwi w
+ścianie szczytowej. Podłoga z płytek, wolna, bez mebli — ruch kamery za idącą postacią bezpieczny. Drzwi: drewniane,
+klamka przy LEWEJ krawędzi (widok z korytarza), zawiasy po prawej, otwierają się DO ŚRODKA gabinetu (zgodnie z
+zaakceptowaną kartą P1). Na jednych drzwiach tablica korkowa z kartkami — kartki bez czytelnego tekstu.
+**Gabinet Marka = drugie drzwi po prawej**, UCHYLONE do środka na ok. 25 cm przez UJ11-01…04; szpara przy lewej
+(klamkowej) krawędzi skrzydła. Żadne inne drzwi w korytarzu nie są otwarte.
+
+**Gabinet Marka (M04, widziany tylko przez szparę w UJ11-02).** Od drzwi (`glowny`/`widok_N`): na wprost okno, przed nim
+biurko w poprzek pokoju, za biurkiem zielone krzesło obrotowe, lampka, papiery, segregatory; z lewej tablica, z prawej
+regały. Decyzja do potwierdzenia: czy w P3 (25 lat po P1) to ten sam gabinet bez zmian (LK-01 planu) — proponuję tak.
+
+**Mieszkanie: kuchnia (M10).** Referencje M10 nie są ze sobą w pełni spójne (lodówka na `widok_E` stoi na ścianie
+wschodniej, na `widok_W` — na zachodniej), więc przyjmuję jedną mapę i każde ujęcie dostaje widok, który jej nie łamie:
+- ściana N (`widok_N` na wprost): okno z zasłonami, pod oknem zlew w szafce; z prawej kredens;
+- ściana E (`widok_E` na wprost): zlew z lewej, kuchenka gazowa z garnkiem, wiszące szafki, LODÓWKA w prawym rogu
+  (klamka przy LEWEJ krawędzi drzwi lodówki → drzwi otwierają się w PRAWO, w stronę przejścia);
+- ściana S (`widok_S`): drewniane drzwi (ZAMKNIĘTE przez całą sekwencję, nikt ich nie dotyka) oraz OTWARTE PRZEJŚCIE
+  bez skrzydła do przedpokoju — jedyna droga wejścia i wyjścia (Aga wchodzi, Vera wychodzi);
+- środek: okrągły drewniany stół, 4 krzesła. **Wolna podłoga:** pas między blatem (ściana E) a stołem — od przejścia
+  do lodówki i kuchenki; pas od stołu do przejścia w ścianie S.
+- Na wszystkich widokach jest wysokie krzesełko dziecięce — w P3 (Aga ma 19 lat) do usunięcia z referencji (sek. 5).
+- Wszystkie widoki są dzienne — potrzebne warianty wieczór/noc (sek. 5).
+
+**Gabinet Very (pakowanie, UJ11-26…44) — BRAK REFERENCJI.** Do przygotowania (sek. 5) wg planu: Vera i pudła po LEWEJ,
+drzwi i krzesło przy biurku po PRAWEJ. Wymagany układ (patrząc z głównego widoku): lewa ściana — zdjęcia w ramkach i
+półka z książkami; środek — biurko w poprzek; przy prawym końcu biurka (od strony pokoju) jedno drewniane krzesło;
+prawa ściana — drzwi, OTWARTE do środka, skrzydło oparte o ścianę przez całą sekwencję (nikt ich nie dotyka);
+**wolna podłoga** od drzwi do krzesła (3 kroki) i między lewą ścianą a biurkiem (miejsce Very). Pudło A (otwarte) na
+lewym końcu biurka, pudło B (zaklejone) i jedna walizka (zamknięta, stojąca) na podłodze pod lewą ścianą — od
+pierwszego kadru (żeby nic nie „pojawiało się”; na końcu SCEN L760: dwa pudełka i jedna walizka).
+
+**Oś akcji P3:** Vera zawsze po LEWEJ i patrzy w PRAWO; Marek, doktorantka i Aga zawsze po PRAWEJ i patrzą w LEWO
+(w dwójkach i w zbliżeniach na rozmówcę). W korytarzu drzwi gabinetu Marka po PRAWEJ Very. Kuchnia wieczorem: Vera po
+północnej stronie stołu (lewa w `widok_E`), Aga po południowej (prawa). Kuchnia nocą (kamera od wschodu, `widok_W`):
+Vera przy stole po LEWEJ, Marek przy zlewie pod oknem po PRAWEJ; wyjście Very w LEWO (przejście w ścianie S).
+
+**Barwa:** korytarz — światło dzienne + świetlówki; kuchnia wieczorem — ciepłe światło lampy sufitowej, okno
+granatowe; kuchnia nocą — przygaszona lampa, czarne okno ze światłami miasta; gabinet Very — zimne, puste światło
+(BEAT L17). Wszystko lekko wyblakłe jak inne bloki przeszłości — każdy prompt.
+
+## 2. Postacie (opis stroju z obrazów referencyjnych, nie ze scenariusza)
+
+| Postać | Referencje | Wygląd do promptu |
+|---|---|---|
+| Vera (ok. 49) | `VERA_P3_49_glowny`, `_3_4_prawo` (patrzy w prawo), `_tyl` | jasne blond włosy z siwymi pasmami, upięte w niski kok; szczupła twarz, zmarszczki przy oczach; czarny żakiet, kremowa bluzka z okrągłym dekoltem, czarne spodnie, czarne płaskie buty. Rekwizyty spoza referencji (w każdym prompcie): korytarz — ciemna skórzana teczka w LEWEJ ręce; kuchnia wieczorem — biały kubek herbaty |
+| Aga (19) | `AGA_P3_19_glowny`, `_3_4_lewo` (patrzy w lewo), `_tyl` | ciemnobrązowe włosy do brody (bob z przedziałkiem z boku); szarobrązowy luźny sweter z okrągłym dekoltem, niebieskie dżinsy, białe tenisówki. Rekwizyt: ciemny plecak na PRAWYM ramieniu (tylko UJ11-05) |
+| Marek Dąbrowski (ok. 55) | `DABROWSKI_P3_55_glowny`, `_3_4_lewo` (patrzy w lewo), `_tyl` | siwe, krótkie włosy; granatowy sweter w serek na kremowej koszuli z kołnierzykiem; szarobrązowe spodnie, ciemnobrązowe buty |
+| Doktorantka (ok. 27) | `DOKTORANTKA_P3_27_glowny`, `_3_4_prawo` | proste popielatoblond włosy do ramion; kremowa lniana bluzka ze stójką, podwinięte rękawy; czarne spodnie. Tylko UJ11-02; ma jasne włosy jak Vera — w UJ11-02 Very NIE ma w kadrze |
+
+Uwagi: (1) Vera i Aga mają ten sam strój w kuchni i w gabinecie „kilka tygodni później” — referencje są jedne; jeśli
+właściciel chce stroju domowego/innego, to nowe referencje (sek. 5, opcja). (2) Referencje rozstrzygają RZ-03 i RZ-04
+planu: Vera „ciemny żakiet, włosy upięte”, Marek siwy w swetrze (zgodnie z BEAT). (3) Głosy: w każdym prompcie z mową
+„VERA (voice of Audio 1)” itd., osoba mówiąca = Image 1.
+
+## 3. Ciągłość rekwizytów i drzwi (stan na początku i końcu każdego ujęcia)
+
+| Rekwizyt | UJ11-01–04 | UJ11-05 | UJ11-06–07 | UJ11-08a | UJ11-08b | UJ11-09–14 | UJ11-15 |
+|---|---|---|---|---|---|---|---|
+| Teczka Very | w LEWEJ ręce, ręka opuszczona | — | — | — | — | — | — |
+| Drzwi gabinetu Marka | uchylone do środka ok. 25 cm, bez zmian | — | — | — | — | — | — |
+| Plecak Agi | — | na PRAWYM ramieniu → 1,5–2,0 s zsuwa i rzuca na podłogę przy przejściu (prawa krawędź kadru) | leży na podłodze przy przejściu | leży | leży | leży (poza kadrem zbliżeń) | leży |
+| Lodówka | — | zamknięta → 4,5–5,5 s Aga otwiera LEWĄ ręką, drzwi w prawo | otwarta, Aga trzyma lewą ręką krawędź drzwi | 0–1,0 s zamyka LEWĄ ręką; dalej zamknięta | zamknięta | zamknięta | zamknięta |
+| Kubek herbaty Very (biały) | — | na stole przed Verą, obie dłonie na kubku | to samo | to samo | to samo | to samo; Vera NIGDY nie pije | to samo, nietknięty |
+| Garnek z zupą | — | na kuchence | na kuchence | na kuchence, gaz włączony 2,5 s | 0–0,8 gaz wyłączony; 0,8–3,8 Aga przenosi garnek (ścierka w obu dłoniach) na drewnianą podstawkę na środku stołu | na podstawce na stole (UJ11-11: chochla) | na stole |
+| Talerz i łyżka Agi | — | pusty głęboki talerz i łyżka na miejscu Agi (prawa strona stołu) | to samo | to samo | to samo | UJ11-11: nalewa zupę; potem talerz pełny | je łyżką (PRAWA ręka) |
+| Drzwi drewniane kuchni (ściana S) | — | zamknięte | zamknięte | zamknięte | zamknięte | zamknięte | zamknięte |
+| Krzesło Agi | — | wsunięte | wsunięte | wsunięte | 3,8–5,0 s odsuwa PRAWĄ ręką, siada | siedzi | siedzi |
+
+| Rekwizyt | UJ11-16–22 | UJ11-23 | UJ11-24–25 | UJ11-26–27 | UJ11-28–34 | UJ11-35 | UJ11-36–44 |
+|---|---|---|---|---|---|---|---|
+| Krzesło Very (kuchnia, noc) | Vera siedzi | 2,5–3,5 s odsuwa krzesło (obie dłonie na blacie, odpycha się), wstaje; krzesło zostaje odsunięte | odsunięte, puste | — | — | — | — |
+| Stół w kuchni nocą | pusty (bez kubka i talerzy) | pusty | pusty | — | — | — | — |
+| Kran | zakręcony, bez wody | zakręcony | zakręcony | — | — | — | — |
+| Drzwi gabinetu Very | — | — | — | otwarte do środka, skrzydło przy ścianie | otwarte, Aga stoi w progu (nie dotyka) | otwarte | otwarte |
+| Pudło A | — | — | — | otwarte na lewym końcu biurka, do połowy pełne | to samo, przybywa książek | to samo | to samo; w UJ11-44 prawie pełne |
+| Pudło B i walizka | — | — | — | na podłodze pod lewą ścianą (B zaklejone, walizka zamknięta, stoi) | bez zmian | bez zmian | bez zmian (w kadrze UJ11-44) |
+| Zdjęcia na ścianie | — | — | — | UJ11-26: kilka ramek na ścianie; UJ11-27: jedna zdjęta do pudła | ściana prawie pusta, jaśniejsze prostokąty po ramkach (wariant referencji „w trakcie”) | to samo | to samo |
+| Książka w ręce Very | — | — | — | UJ11-26: z półki do pudła | UJ11-30, -32: jedna książka w PRAWEJ ręce, kładzie ją do pudła PO kwestii | — | UJ11-39: dłonie oparte o biurko; UJ11-42, -44: wkłada książkę |
+| Krzesło przy biurku | — | — | — | puste, wsunięte | puste | 3,0–4,0 s Aga odsuwa PRAWĄ ręką, 4,0–5,0 siada | Aga siedzi do końca |
+
+W całej sekwencji **nikt nie otwiera ani nie zamyka żadnych drzwi** (pokojowych): drzwi Marka są uchylone od początku,
+w kuchni używane jest przejście bez skrzydła, drzwi gabinetu Very są otwarte od początku. Jedyne „drzwi” w ruchu —
+lodówka (UJ11-05, -08a).
+
+## 4. Karty ujęć
+
+Oznaczenia: **czas klipu** = sekundy od początku generowanego klipu (z zapasem 1 s przed mową; zapas wycinany w
+montażu). „Okno ust” = jedyny czas, gdy dana osoba porusza ustami; w nawiasie oryginał z pliku dopasowania, jeśli okno
+przesunąłem. Każdy prompt zawiera: barwę z sek. 1, opis postaci z sek. 2, oś akcji, „EXACTLY N people … each appears
+ONCE, nobody close to the camera, no shoulder or head in the foreground”, „No cut inside the clip”, zakaz tekstu,
+muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „VERA (voice of Audio 1)”.
+
+### UJ11-01 — korytarz, Vera idzie z teczką (bez mowy) — 5 s
+- **Kadr:** plan ogólny korytarza od tyłu, kamera na wysokości oczu (`M03…glowny`); powolna jazda za Verą (dozwolona:
+  korytarz bez mebli). Okna z lewej, drzwi z prawej. Pusty korytarz (statystów brak — założenie planu).
+- **Start:** Vera w kadrze, w lewej połowie środka korytarza, tyłem do kamery, w ruchu; teczka w LEWEJ ręce.
+- **Sekunda po sekundzie:** 0–3,0 idzie pewnie, spokojnie (nie biegnie), środkiem korytarza; mija pierwsze drzwi po
+  prawej (zamknięte); 3,0–4,0 zbliża się do drugich drzwi po prawej — UCHYLONYCH (szpara ok. 25 cm, z wnętrza ciepłe
+  światło); zwalnia; 4,0–5,0 prawie staje na wysokości szpary, głowa lekko w PRAWO, w 3/4 z tyłu.
+- **Koniec:** Vera stoi przy uchylonych drzwiach (po jej prawej), teczka w lewej ręce.
+- **Dźwięk:** tło korytarza (cisza uczelni, bez buczenia); kroków nie dodajemy; muzyka przeszłości w montażu, wygasa
+  w UJ11-02/03 (DZW L28).
+- **NIGDY:** inne drzwi nie są otwarte; nikt nie wychodzi z gabinetu; żadnego napisu w kadrze (napis tylko w montażu).
+
+### UJ11-02 — przez szparę: Marek i doktorantka (bez kwestii) — 5 s — pierwsza klatka z Seedream
+- **Kadr:** POV Very, plan zbliżony przez szparę. Kamera STATYCZNA (bez mikroruchu — prosty kadr). Prawe ok. 55% kadru:
+  ciemne skrzydło drzwi, nieostre (przedmiot, nie osoba); lewa część: przez szparę widać biurko i okno w tle
+  (`M04…glowny`/`widok_N`). Very nie ma w kadrze. „EXACTLY TWO people”.
+- **Start:** Marek siedzi za biurkiem na zielonym krześle, twarzą do kamery w 3/4 (prawa część szpary); doktorantka stoi
+  po jego PRAWEJ stronie (lewa część szpary), pochylona nad biurkiem, opiera lewą dłoń o blat, zbyt blisko niego.
+- **Sekunda po sekundzie:** 0–1,0 oboje patrzą na papier na biurku; 1,0–2,5 Marek mówi coś cicho, z bliska, ledwie
+  porusza ustami (szept bez słów); 2,5–3,5 doktorantka śmieje się cicho, odchyla głowę; 3,0–3,5 Marek kładzie PRAWĄ
+  dłoń na jej lewym ramieniu; 3,5–5,0 dłoń zostaje na ramieniu (nie koleżeńskie klepnięcie — dłoń spoczywa), oboje
+  uśmiechnięci; nie patrzą w stronę drzwi.
+- **Okno ust:** brak kwestii. Ruch ust Marka 1,0–2,5 (szept), śmiech doktorantki 2,5–3,5.
+- **Dźwięk:** przytłumiony śmiech kobiety (ok. 2,5 s, na zmierzone klatki), szept bez słów ledwie słyszalny; bez muzyki
+  w klipie.
+- **Koniec:** dłoń Marka na jej ramieniu, oboje przy biurku.
+- **NIGDY:** drzwi nie ruszają się; nikt nie patrzy w kamerę; brak pocałunku i innych gestów spoza SCEN; tekst na
+  papierach nieczytelny.
+
+### UJ11-03 — twarz Very (bez mowy) — 5 s
+- **Kadr:** zbliżenie Very (od piersi), 3/4, patrzy w PRAWO (na szparę poza kadrem); tło: okna korytarza nieostre
+  (`M03…widok_W`). Kamera statyczna. Sama w kadrze, bez skrawka drzwi na pierwszym planie.
+- **Sekunda po sekundzie:** 0–4,0 patrzy nieruchomo w prawo, twarz kamienna, jedno mrugnięcie ok. 2,0 s („może cztery
+  sekundy”, SCEN L627); 4,0–4,5 przełyka; 4,5–5,0 odwraca wzrok od drzwi, przed siebie (w głąb korytarza).
+- **Koniec:** twarz bez wyrazu, wzrok przed siebie. Usta zamknięte cały klip.
+- **Dźwięk:** ambient prawie do zera, ledwie słyszalny oddech (opcja).
+- **NIGDY:** łzy, grymas, otwarte usta.
+
+### UJ11-04 — Vera idzie dalej (bez mowy) — 4 s
+- **Kadr:** plan średni od tyłu, kamera STATYCZNA w korytarzu ok. 3 m za Verą, na wysokości oczu (`M03…glowny`/`widok_N`);
+  uchylone drzwi Marka po prawej w pierwszym planie średnim (bez postaci w szparze).
+- **Start:** Vera stoi tyłem przy szparze (od kolan w górę), teczka w LEWEJ ręce.
+- **Sekunda po sekundzie:** 0–0,5 rusza; 0,5–4,0 idzie równym krokiem (nie szybciej niż w UJ11-01) w głąb korytarza po
+  wolnej podłodze, nie odwraca głowy; oddala się do ok. 1/3 wysokości kadru.
+- **Koniec:** Vera daleko w głębi, nadal w kadrze, tyłem.
+- **Dźwięk:** tło korytarza; bez kroków.
+- **NIGDY:** nie zawraca; drzwi się nie zamykają; nikt nie wychodzi z gabinetu.
+
+### UJ11-05 — mieszkanie wieczorem: Aga wraca (bez mowy) — 6 s (zamiast 4)
+- **Kadr:** plan ogólny kuchni, kamera statyczna (`M10…widok_E` w wariancie wieczornym, sek. 5): stół na środku-lewo,
+  kuchenka z garnkiem, lodówka w prawym rogu, przy prawej krawędzi otwarte przejście. „EXACTLY TWO people”.
+- **Start:** Vera siedzi po lewej stronie stołu, twarzą w prawo, obie dłonie na białym kubku; Aga poza kadrem za prawą
+  krawędzią (w przejściu).
+- **Sekunda po sekundzie:** 0–1,5 Aga wchodzi przez przejście z prawej krawędzi, plecak na PRAWYM ramieniu; 1,5–2,0 zsuwa
+  plecak i rzuca go na podłogę tuż przy przejściu; 2,0–4,5 robi 2–3 kroki po wolnej podłodze wzdłuż blatu do lodówki
+  (nie obok stołu); 4,5–5,5 LEWĄ ręką łapie klamkę przy lewej krawędzi lodówki i otwiera drzwi w PRAWO; 5,5–6,0
+  zagląda do środka. Vera nieruchoma, patrzy w kubek.
+- **Dźwięk:** cisza domu (bez szumu i buczenia), plecak o podłogę (ok. 1,8 s), otwarcie lodówki (ok. 4,8 s), cichy szum
+  lodówki od otwarcia — wszystko na zmierzone klatki; bez muzyki.
+- **Koniec:** Aga przy otwartej lodówce (prawa część kadru), Vera przy stole.
+- **NIGDY:** drzwi drewniane (ściana S) się nie otwierają; Aga nie przechodzi przez stół ani krzesła; Vera nie pije.
+
+### UJ11-06 — „Mamo, jest coś do jedzenia?…” (okno Agi) — 7 s
+- **Kadr:** plan średni dwójki z boku, kamera niżej i bliżej niż UJ11-05 (`M10…widok_E` wieczór): Vera LEWA przy stole,
+  Aga PRAWA przy otwartej lodówce. Kamera statyczna. „EXACTLY TWO people, each appears ONCE, nobody close to the camera”.
+- **Start:** = koniec UJ11-05; Aga lewą ręką trzyma krawędź otwartych drzwi lodówki.
+- **Sekunda po sekundzie:** 0–0,9 Aga patrzy do lodówki; 0,9 odwraca głowę w lewo, do matki; 1,00–4,87 **Aga mówi**
+  naturalnie, raz zerka z powrotem do lodówki; Vera patrzy w kubek, usta zamknięte; 4,9–7,0 Aga czeka, patrzy na
+  matkę.
+- **Okno ust:** Aga 1,00–4,87 (E01-P3-001, mowa netto 3,87 s). Vera: usta zamknięte.
+- **Koniec:** Aga przy otwartej lodówce, Vera przy stole.
+- **NIGDY:** Vera nie podnosi kubka; Aga niczego nie wyjmuje z lodówki.
+
+### UJ11-07 — „Zupa w garnku. Podgrzej.” (okno Very) — 7 s
+- **Kadr:** zbliżenie Very (od piersi), 3/4, wzrok w dół na stół/kubek (BEAT 5–6); tło: okno z zasłonami nieostre
+  (`M10…widok_N` wieczór). Sama w kadrze. Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,0 patrzy w kubek; 1,00–3,27 **mówi** spokojnie, bez emocji, nie podnosi wzroku;
+  3,3–7,0 milczy, kciuk raz przesuwa się po kubku.
+- **Okno ust:** Vera 1,00–3,27 (E01-P3-002, mowa 2,27 s).
+- **Koniec:** jak start.
+
+### UJ11-08a — Aga podgrzewa zupę (bez mowy) — 6 s (nowy podział)
+- **Kadr:** plan średni Agi samej przy kuchence, z boku (`M10…widok_E` wieczór, kadr na blat, kuchenkę i lodówkę).
+  Kamera statyczna. „EXACTLY ONE person”.
+- **Start:** Aga przy otwartej lodówce (lewa ręka na drzwiach).
+- **Sekunda po sekundzie:** 0–1,0 LEWĄ ręką zamyka lodówkę; 1,0–2,0 dwa kroki w lewo wzdłuż blatu do kuchenki;
+  2,0–2,5 PRAWĄ ręką przekręca pokrętło, pod garnkiem mały niebieski płomień; 2,5–5,0 bierze chochlę z garnka, powoli
+  miesza; 5,0–6,0 odkłada chochlę do garnka, czeka przy kuchence.
+- **Dźwięk:** domknięcie lodówki (ok. 0,9 s), zapalenie gazu (ok. 2,3 s), cichy stuk chochli.
+- **Koniec:** Aga przy kuchence, gaz włączony, chochla w garnku.
+- **NIGDY:** Aga nie nalewa jeszcze zupy; nic nie wypada; ogień tylko pod garnkiem.
+
+### UJ11-08b — przenosi garnek, siada naprzeciw matki (bez mowy) — 7 s — TRYB KLATEK
+- **Kadr:** plan średni szeroki z boku (`M10…widok_E` wieczór): stół w środku, Vera LEWA, kuchenka z tyłu. Kamera
+  STATYCZNA. „EXACTLY TWO people”.
+- **Metoda:** pierwsza klatka (Seedream): Aga przy kuchence, gaz włączony, Vera przy stole z kubkiem; ostatnia klatka
+  (Seedream): garnek na drewnianej podstawce na środku stołu, Aga siedzi po prawej stronie stołu twarzą do Very, krzesło
+  przysunięte. Obie do akceptacji właściciela.
+- **Sekunda po sekundzie:** 0–0,8 PRAWĄ ręką wyłącza gaz; 0,8–1,8 bierze ścierkę z blatu, chwyta oba uchwyty garnka
+  przez ścierkę; 1,8–3,8 niesie garnek 3 krokami po wolnej podłodze od kuchenki do stołu (prosto, nie obchodząc Very) i
+  stawia na podstawce; 3,8–5,0 PRAWĄ ręką odsuwa swoje krzesło od stołu; 5,0–6,0 siada; 6,0–7,0 przysuwa się, patrzy
+  na matkę. Vera nieruchoma, dłonie na kubku.
+- **Dźwięk:** garnek na podstawce (ok. 3,7 s), krzesło (ok. 4,2 i 5,5 s) — z klatek.
+- **Koniec:** = ostatnia klatka.
+- **NIGDY:** nikt nie przechodzi przez stół ani krzesło; Aga nie siada bez odsunięcia krzesła; garnek nie znika.
+- **Kontrola:** cały klip co 0,25 s + wycinek na stopy (S2-L v2).
+
+### UJ11-09 — „Wszystko dobrze?” (okno Agi) — 4 s
+- **Kadr:** zbliżenie Agi (od piersi), 3/4, patrzy w LEWO (na matkę poza kadrem); tło: ściana z przejściem nieostra
+  (`M10…widok_S` wieczór). Sama w kadrze. Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,0 patrzy na matkę uważnie; 1,00–1,70 **mówi** cicho; 1,7–4,0 czeka, usta zamknięte.
+- **Okno ust:** Aga 1,00–1,70 („one short line, mouth moves only about 0.7 s”). UWAGA: E01-P3-003 to plik wspólny
+  (5,07 s, kilka kwestii, mowa 4,77 s) — okno wzięte z planu; **do odsłuchu i wycięcia samej kwestii** (sek. 5).
+
+### UJ11-10 — „Tak.” (okno Very) — 5 s
+- **Kadr:** zbliżenie Very, 3/4, patrzy w PRAWO na Agę (BEAT 8; rozbieżność RZ-17 — wybieram BEAT 8); tło: okno nieostre.
+  Nieco wyższy kąt niż UJ11-07.
+- **Sekunda po sekundzie:** 0–1,0 podnosi wzrok na córkę; 1,00–1,60 **mówi**; 1,6–5,0 milczy, wzrok wraca na kubek
+  ok. 3,5 s.
+- **Okno ust:** Vera 1,00–1,60 (E01-P3-004, mowa 0,60 s; plik zaczyna mowę w 0,17 s — wejście pliku 0,83 s).
+
+### UJ11-11 — „Tata dzwonił…” (okno Agi) — 7 s
+- **Kadr:** plan średni Agi samej przy stole (od pasa, widać garnek i talerz), z boku, patrzy w dół i w lewo; tło:
+  ściana S nieostra. Kamera statyczna. Very nie ma w kadrze.
+- **Sekunda po sekundzie:** 0,2–1,8 PRAWĄ ręką nabiera chochlą zupę z garnka i nalewa do swojego talerza, odkłada
+  chochlę do garnka; 2,00–5,20 **mówi** mimochodem, patrzy w talerz, raz zerka w lewo na matkę; 5,3–7,0 bierze łyżkę
+  do prawej ręki, nie je, czeka.
+- **Okno ust:** Aga 2,00–5,20 (E01-P3-005, mowa 3,20 s; oryginał 1,00–4,20 — przesunięte o 1 s, bo nalewanie musi się
+  skończyć przed mową, S2-C).
+- **Dźwięk:** chochla, zupa do talerza (0,5–1,6 s).
+- **Koniec:** talerz pełny, łyżka w prawej ręce.
+
+### UJ11-12 — „Idź, jeśli chcesz.” (okno Very) — 6 s
+- **Kadr:** zbliżenie Very z wyższego kąta (lekko z góry), wzrok w stół; tło: blat i kubek.
+- **Sekunda po sekundzie:** 0–1,5 krótka cisza, patrzy w kubek; 1,50–3,15 **mówi** równo; 3,2–6,0 milczy, krótki
+  wydech nosem ok. 3,5 s.
+- **Okno ust:** Vera 1,50–3,15 (E01-P3-006, mowa 1,65 s; oryginał 1,00–2,65 — przesunięte o 0,5 s na „(krótka cisza)”).
+
+### UJ11-13 — „Mamo.” (okno Agi) — 5 s
+- **Kadr:** plan zbliżony Agi (od pasa, łyżka w dłoni), z niższego kąta, patrzy w LEWO; sama w kadrze.
+- **Sekunda po sekundzie:** 0–1,0 patrzy na matkę z troską; 1,00–1,56 **mówi** cicho; 1,6–5,0 czeka, łyżka nieruchoma.
+- **Okno ust:** Aga 1,00–1,56 (E01-P3-007, mowa 0,56 s, „mouth moves only about 0.6 s”; plik od 0,20 s).
+
+### UJ11-14 — „Aga. Zjedz zupę.” (okno Very) — 5 s
+- **Kadr:** duże zbliżenie twarzy Very (inna wielkość niż UJ11-10/12), wzrok w dół, nie unosi głowy (BEAT 11).
+- **Sekunda po sekundzie:** 0–1,0 nieruchoma; 1,00–2,80 **mówi** spokojnie, definitywnie; 2,8–5,0 milczy.
+- **Okno ust:** Vera 1,00–2,80 (E01-P3-008, mowa 1,80 s; plik od 0,16 s).
+
+### UJ11-15 — Aga zaczyna jeść, Vera nie pije herbaty (bez mowy) — 6 s
+- **Kadr:** plan średni dwójki przy stole z boku, kamera na wysokości blatu (`M10…widok_E` wieczór): Vera LEWA, Aga
+  PRAWA, garnek na środku. Kamera statyczna. „EXACTLY TWO people”.
+- **Sekunda po sekundzie:** 0–2,0 Aga patrzy na matkę (SCEN L666); 2,0–6,0 zaczyna jeść, łyżka w PRAWEJ ręce, spokojnie;
+  Vera cały czas obie dłonie na kubku, patrzy w kubek — NIE pije (SCEN L667).
+- **Dźwięk:** łyżka o talerz (z klatek); cisza domu.
+- **Koniec:** Aga je, Vera z nietkniętą herbatą.
+- **NIGDY:** Vera nie podnosi kubka do ust.
+
+### UJ11-16 — kuchnia nocą: cisza (bez mowy) — 4 s
+- **Kadr:** plan ogólny kuchni od wschodu (`M10…widok_W` w wariancie nocnym, sek. 5): stół LEWA-środek, zlew pod czarnym
+  oknem na PRAWEJ ścianie. Kamera statyczna. „EXACTLY TWO people”.
+- **Start/akcja:** Vera SIEDZI przy stole po lewej, twarzą w prawo, dłonie splecione na pustym blacie; Marek stoi przy
+  zlewie po prawej, plecami do Very, twarzą do okna, dłonie oparte o krawędź zlewu. 0–4,0 nikt się nie rusza; Vera
+  patrzy na jego plecy ok. 3,0–4,0.
+- **Dźwięk:** gęsta cisza, cichy szum lodówki (bez buczenia), bez muzyki.
+- **Koniec:** bez zmian.
+- **NIGDY:** woda z kranu; trzecia osoba (Aga śpi, poza kadrem).
+
+### UJ11-17 — „Wiem o Kaśce.” (okno Very) — 5 s
+- **Kadr:** zbliżenie Very siedzącej, 3/4, patrzy w PRAWO (na plecy Marka poza kadrem); tło: ściana S z przejściem,
+  nieostra, nocne światło. Sama w kadrze.
+- **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–2,15 **mówi** bez dramatyzmu, bez łez; 2,2–5,0 patrzy dalej.
+- **Okno ust:** Vera 1,00–2,15 (E01-P3-009, mowa 1,15 s).
+
+### UJ11-18 — „Vera —” plecami (okno Marka) — 7 s
+- **Kadr:** plan średni Marka samego przy zlewie, z tyłu w 3/4 (widać policzek i linię szczęki z profilu), czarne
+  okno przed nim. Kamera statyczna. Very nie ma w kadrze.
+- **Sekunda po sekundzie:** 0–3,0 stoi plecami, nie odwraca się (SCEN L678), dłonie na krawędzi zlewu, głowa lekko
+  opuszczona; 3,00–4,15 **mówi „Vera —”** nie odwracając się, urywa; 4,2–7,0 stoi tak samo.
+- **Okno ust:** Marek 3,00–4,15 (E01-P3-010, mowa 1,15 s; oryginał 1,00–2,15 — przesunięte o 2 s na „nie odwraca się od
+  razu”). 1,15 s na dwie sylaby — do odsłuchu (sek. 5).
+- **NIGDY:** nie odwraca się w tym klipie; kran zakręcony.
+
+### UJ11-19 — „Nie chcę wyjaśnień…” (okno Very) — 8 s
+- **Kadr:** plan zbliżony Very siedzącej (od pasa, dłonie na blacie), z niższego kąta niż UJ11-17, patrzy w PRAWO.
+- **Sekunda po sekundzie:** 0–1,0 patrzy na jego plecy; 1,00–4,51 **mówi** spokojnie, przerywa mu; dłonie nieruchome;
+  4,6–8,0 patrzy na niego, czeka.
+- **Okno ust:** Vera 1,00–4,51 (E01-P3-011, mowa 3,51 s; plik od 0,21 s).
+
+### UJ11-20 — Marek odwraca się (bez mowy) — 4 s
+- **Kadr:** plan średni Marka przy zlewie, od przodu-boku (okno częściowo za nim). Kamera statyczna. Sam w kadrze.
+- **Sekunda po sekundzie:** 0–1,0 stoi bokiem do kamery, twarzą do okna; 1,0–3,0 powoli odwraca się w LEWO, dłonie
+  zsuwają się ze zlewu; 3,0–4,0 stoi oparty plecami o zlew, patrzy w LEWO na Verę.
+- **Dźwięk:** szelest swetra (z klatek); cisza.
+- **Koniec:** Marek tyłem do zlewu, patrzy w lewo. Usta zamknięte.
+
+### UJ11-21 — „Nie wiem.” (okno Marka) — 7 s
+- **Kadr:** zbliżenie Marka, 3/4, patrzy w LEWO; tło: czarne okno ze światłami miasta, nieostre. Sam w kadrze.
+- **Sekunda po sekundzie:** 0–2,5 długa chwila: patrzy na nią, raz przełyka, raz opuszcza wzrok i wraca; 2,50–4,85
+  **mówi** cicho, uczciwie; 4,9–7,0 patrzy na nią.
+- **Okno ust:** Marek 2,50–4,85 (E01-P3-012, mowa 2,35 s; oryginał 1,00–3,35 — przesunięte o 1,5 s na „(długa chwila)”).
+  2,35 s na dwa słowa (cel 0,8 s) — **do odsłuchu** (czy w pliku nie ma pauzy/oddechu; jeśli plik przycięty, okno
+  skrócić do realnej mowy).
+
+### UJ11-22 — Vera kiwa głową (bez mowy) — 4 s
+- **Kadr:** zbliżenie Very siedzącej, prawie en face, patrzy lekko w PRAWO; inny kąt niż UJ11-17 (bliżej, wyżej).
+- **Sekunda po sekundzie:** 0–1,5 patrzy na niego; 1,5–2,5 kiwa głową raz, powoli; 2,5–4,0 twarz: odpowiedź, której się
+  spodziewała i której się bała. Usta zamknięte cały klip.
+
+### UJ11-23 — „To ja wiem.”, wstaje i wychodzi (okno Very) — 7 s (zamiast 6)
+- **Kadr:** plan średni Very przy stole (od kolan), z boku, kamera STATYCZNA; po lewej krawędzi kadru wolna podłoga w
+  stronę przejścia (ściana S). Jeden plan przez cały klip — bez najazdu i odjazdu. Sama w kadrze.
+- **Start:** siedzi, dłonie na blacie, patrzy w PRAWO.
+- **Sekunda po sekundzie:** 0–1,0 patrzy na Marka; 1,00–1,87 **mówi**; 1,9–2,5 nieruchomo; 2,5–3,5 odpycha się dłońmi
+  od blatu, krzesło odjeżdża do tyłu, wstaje; 3,5–4,5 odwraca się w LEWO; 4,5–7,0 idzie 2–3 spokojnymi krokami po
+  wolnej podłodze w lewo i wychodzi z kadru lewą krawędzią (do przejścia — poza kadrem).
+- **Okno ust:** Vera 1,00–1,87 (E01-P3-013, mowa 0,87 s, „mouth moves only about 0.9 s”).
+- **Dźwięk:** krzesło po podłodze (ok. 3,0 s, z klatek); bez kroków.
+- **Koniec:** puste krzesło odsunięte od stołu, Very nie ma.
+- **NIGDY:** nie przechodzi przez krzesło ani stół; żadne drzwi się nie otwierają.
+
+### UJ11-24 — Marek zostaje przy zlewie (bez mowy) — 4 s
+- **Kadr:** plan średni Marka od tyłu, przy zlewie, twarzą do czarnego okna ze światłami miasta (`M10…widok_N` noc);
+  inny kąt niż UJ11-18 (prosto od tyłu, dalej). Kamera statyczna. Sam w kadrze.
+- **Sekunda po sekundzie:** 0–1,5 odwraca się z powrotem do okna (po odejściu Very); 1,5–4,0 stoi, dłonie na krawędzi
+  zlewu, patrzy przez okno, nieruchomy.
+- **Koniec:** Marek tyłem, przy oknie.
+
+### UJ11-25 — Warszawa nocą za oknem (bez postaci) — 4 s — pierwsza klatka z Seedream
+- **Kadr:** widok przez okno kuchni (POV Marka), statyczny: rozproszone światła okien i latarni, kamienice w oddali,
+  słabe odbicie ciemnej kuchni w szybie; bez ludzi, bez czytelnych szyldów.
+- **Akcja:** 0–4,0 nieruchomo; tylko drobne migotanie świateł.
+- **Dźwięk:** daleki szum miasta, cisza kuchni wygasa przed cięciem.
+
+### UJ11-26 — gabinet Very, pakowanie (bez mowy) — 5 s (zamiast 4)
+- **Kadr:** plan średni Very przy lewym końcu biurka, kamera statyczna (nowa referencja gabinetu Very, widok „przed”,
+  sek. 5): ściana ze zdjęciami i półka z książkami z lewej, pudło A na biurku, pudło B i walizka pod ścianą. Sama.
+- **Sekunda po sekundzie:** 0–1,5 PRAWĄ ręką zdejmuje książkę z półki; 1,5–3,0 odwraca się do biurka, wkłada książkę
+  grzbietem do góry do pudła A; 3,0–5,0 sięga po następną, spokojnie, metodycznie.
+- **Dźwięk:** książka o tekturę (ok. 2,8 s), echo pustego pokoju; bez muzyki.
+- **NIGDY:** grzbiety i zdjęcia bez czytelnego tekstu i twarzy.
+
+### UJ11-27 — dłonie: zdjęcie ze ściany do pudła (insert) — 4 s
+- **Kadr:** detal dłoni Very (bez twarzy), ściana i brzeg pudła A; kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,5 obie dłonie zdejmują oprawione zdjęcie z gwoździa (zdjęcie odwrócone tyłem do kamery —
+  treść nieznana, LK-03); 1,5–3,0 przenoszą je do pudła; 3,0–4,0 kładą płasko na książkach. Na ścianie zostaje jaśniejszy
+  prostokąt.
+- **Dźwięk:** szelest, ramka o książki (ok. 3,5 s).
+
+### UJ11-28 — Aga stoi w drzwiach (bez mowy) — 4 s
+- **Kadr:** plan pełny Agi w otwartych drzwiach (prawa ściana), kamera z wnętrza gabinetu od strony Very (Very NIE ma w
+  kadrze, bez ramienia na pierwszym planie), statyczna; widok referencji „drzwi” (sek. 5).
+- **Start/akcja:** Aga stoi w progu, ręce wzdłuż ciała, nie dotyka drzwi (skrzydło otwarte do środka, oparte o ścianę);
+  0–4,0 patrzy w LEWO na matkę, nieruchoma; z lewej słychać pakowanie.
+- **Dźwięk:** pakowanie poza kadrem (cicho).
+- **NIGDY:** drzwi się nie ruszają; Aga nie wchodzi do pokoju.
+
+### UJ11-29 — „Naprawdę wyjeżdżasz.” (okno Agi) — 6 s
+- **Kadr:** plan zbliżony Agi w progu (od pasa), 3/4, patrzy w LEWO; tło: futryna i jasny korytarz nieostro. Sama.
+- **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–2,38 **mówi** (stwierdzenie, nie pytanie); 2,4–6,0 patrzy dalej;
+  z lewej pakowanie trwa (dźwięk).
+- **Okno ust:** Aga 1,00–2,38 (E01-P3-014, mowa 1,38 s; plik od 0,21 s). Język: SCEN „po norwesku — napisy polskie”,
+  nagranie po polsku (Q-05/RZ-05 planu) — decyzja właściciela.
+
+### UJ11-30 — „Tak.” (okno Very) — 5 s
+- **Kadr:** zbliżenie Very z boku, patrzy w DÓŁ do pudła (BEAT 21); dłonie z książką na dole kadru; sama.
+- **Sekunda po sekundzie:** 0–1,0 układa książkę w pudle PRAWĄ ręką; 1,00–1,60 **mówi**, nie przerywając pakowania (ręce
+  poruszają się wolno, tylko dłonie); 1,6–5,0 dalej układa książki, nie patrzy na córkę.
+- **Okno ust:** Vera 1,00–1,60 (E01-P3-015, mowa 0,60 s; ten sam plik co P3-004).
+- **Kontrola:** czy ruch rąk nie opóźnił ust (S2-C) — pomiar po generacji.
+
+### UJ11-31 — „Do Norwegii.” (okno Agi) — 5 s
+- **Kadr:** zbliżenie Agi w progu (od piersi), 3/4, patrzy w LEWO; bliżej niż UJ11-29. Sama. Stoi (SCEN: siada dopiero
+  po K19; rozbieżność RZ-12 — wybieram SCEN).
+- **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–2,05 **mówi**; 2,1–5,0 czeka.
+- **Okno ust:** Aga 1,00–2,05 (E01-P3-016, mowa 1,05 s).
+
+### UJ11-32 — „Jest projekt w Oslo…” (okno Very) — 7 s
+- **Kadr:** plan średni Very przy biurku z wyższego kąta (widać pudło A), patrzy w pudło; książka w PRAWEJ ręce. Sama.
+- **Sekunda po sekundzie:** 0–1,0 trzyma książkę nad pudłem; 1,00–4,06 **mówi** równo, nie odkładając książki;
+  4,2–5,5 kładzie książkę do pudła; 5,5–7,0 wyrównuje ją dłonią.
+- **Okno ust:** Vera 1,00–4,06 (E01-P3-017, mowa 3,06 s).
+- **Dźwięk:** książka o dno pudła (ok. 5,3 s).
+
+### UJ11-33 — „To nie dlatego.” (okno Agi) — 5 s
+- **Kadr:** duże zbliżenie Agi (twarz), 3/4, patrzy w LEWO. Sama.
+- **Sekunda po sekundzie:** 0–1,5 „po chwili”: patrzy, zaciska usta; 1,50–2,52 **mówi** wprost; 2,6–5,0 patrzy, czeka.
+- **Okno ust:** Aga 1,50–2,52 (E01-P3-018, mowa 1,02 s; oryginał 1,00–2,02 — przesunięte o 0,5 s na „(po chwili)”).
+- **Dźwięk:** pakowanie poza kadrem cichnie.
+
+### UJ11-34 — „Nie tylko dlatego.” (okno Very) — 5 s
+- **Kadr:** zbliżenie Very, 3/4, en face bardziej niż UJ11-30, patrzy w PRAWO na córkę. Sama.
+- **Sekunda po sekundzie:** 0–1,2 zatrzymuje ręce (dłonie poza kadrem nieruchome), podnosi wzrok na córkę (SCEN L726);
+  1,80–2,99 **mówi** uczciwie, nie ucieka wzrokiem; 3,0–5,0 patrzy na nią.
+- **Okno ust:** Vera 1,80–2,99 (E01-P3-019, mowa 1,19 s; oryginał 1,00–2,19 — przesunięte o 0,8 s, bo zatrzymanie i
+  podniesienie wzroku musi się skończyć przed mową; plik od 0,15 s).
+
+### UJ11-35 — Aga podchodzi i siada przy biurku (bez mowy) — 6 s (zamiast 4) — TRYB KLATEK
+- **Kadr:** plan ogólny gabinetu, kamera STATYCZNA (widok „z boku na biurko”, sek. 5): Vera LEWA przy pudle A, drzwi
+  przy prawej krawędzi, krzesło przy prawym końcu biurka. „EXACTLY TWO people”.
+- **Metoda:** pierwsza klatka: Aga w progu, Vera przy pudle patrzy na nią; ostatnia klatka: Aga siedzi na krześle przy
+  biurku twarzą w lewo, Vera stoi. Obie do akceptacji.
+- **Sekunda po sekundzie:** 0–0,5 Aga w progu; 0,5–3,0 idzie 3 spokojnymi krokami po wolnej podłodze od drzwi do
+  krzesła (nie obok biurka, nie przez pudła); 3,0–4,0 PRAWĄ ręką odsuwa krzesło od biurka; 4,0–5,0 siada; 5,0–6,0
+  obraca się lekko w lewo, patrzy na matkę. Vera stoi nieruchomo, patrzy na nią.
+- **Dźwięk:** krzesło (ok. 3,5 i 4,5 s, z klatek); bez kroków.
+- **NIGDY:** nikt nie przechodzi przez biurko, krzesło, pudła; drzwi się nie ruszają.
+- **Kontrola:** cały klip co 0,25 s + wycinek stóp.
+
+### UJ11-36 — „Nie musisz uciekać…” (okno Agi) — 12 s
+- **Kadr:** zbliżenie Agi siedzącej (od piersi), 3/4, patrzy w LEWO w górę (matka stoi); sama. Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,0 patrzy na matkę; 1,00–5,34 **mówi** lekko podniesionym głosem (BEAT 26), dłonie na
+  kolanach, raz pochyla się do przodu przy „To ty powinnaś zostać”; 5,4–12,0 milczy, patrzy na matkę, oddycha szybciej,
+  potem się uspokaja; usta zamknięte.
+- **Okno ust:** Aga 1,00–5,34 (E01-P3-020, mowa 4,34 s). Długość 12 s z pliku dopasowania (plan 10 s zostaje, kwestia
+  krótsza — 6,7 s ciszy); decyzja do potwierdzenia: można skrócić do 8 s (oszczędność 0,27 USD).
+
+### UJ11-37 — „Aga.” (okno Very) — 5 s
+- **Kadr:** plan zbliżony Very stojącej (od pasa), z niższego kąta (z poziomu siedzącej Agi), patrzy w PRAWO w dół.
+- **Sekunda po sekundzie:** 0–1,0 patrzy na córkę; 1,00–1,68 **mówi**; 1,7–5,0 milczy.
+- **Okno ust:** Vera 1,00–1,68 (E01-P3-021, mowa 0,68 s).
+
+### UJ11-38 — „Co?” (okno Agi) — 5 s
+- **Kadr:** duże zbliżenie Agi (inna wielkość niż UJ11-36), patrzy w LEWO w górę.
+- **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–1,72 **mówi**; 1,8–5,0 czeka.
+- **Okno ust:** Aga 1,00–1,72 (E01-P3-022, mowa 0,72 s).
+
+### UJ11-39 — „Muszę wyjechać…” (okno Very) — 10 s
+- **Kadr:** plan średni Very przy biurku (od pasa), 3/4, dłonie oparte o blat obok pudła A, patrzy w PRAWO na córkę,
+  w połowie wzrok ucieka w bok („jakby tłumaczyła tylko sobie”, BEAT 27). Sama. Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,0 opiera dłonie o biurko; 1,00–8,50 **mówi** wolno; przy „bez — bez” naturalna pauza i
+  opuszczony wzrok; dłonie nieruchome; 8,5–10,0 milczy, wzrok wraca na córkę.
+- **Okno ust:** Vera 1,00–8,50 (E01-P3-023, mowa netto 7,50 s; plik od 0,24 s). Uwaga: plik dopasowania błędnie przypisał
+  tę kwestię do UJ11-01/02 — tu wartość policzona z `E01_czasy_realne.json`.
+
+### UJ11-40 — Aga patrzy na matkę (bez mowy) — 4 s
+- **Kadr:** plan zbliżony dwójki z boku (od pasa): Vera LEWA stoi przy biurku, Aga PRAWA siedzi; biurko między nimi.
+  Kamera statyczna. „EXACTLY TWO people, each appears ONCE, nobody close to the camera”.
+- **Akcja:** 0–4,0 Aga patrzy na matkę długo (SCEN L747); Vera patrzy na pudło. Usta obu zamknięte.
+
+### UJ11-41 — „Wrócisz?” (okno Agi) — 6 s
+- **Kadr:** zbliżenie Agi siedzącej, 3/4, patrzy w LEWO w górę; sama.
+- **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–1,81 **mówi** cicho; 1,9–6,0 czeka na odpowiedź, nie spuszcza wzroku.
+- **Okno ust:** Aga 1,00–1,81 (E01-P3-024, mowa 0,81 s).
+
+### UJ11-42 — „Zadzwonię, kiedy dojadę.” (okno Very) — 7 s
+- **Kadr:** zbliżenie Very, 3/4; sama. Kamera statyczna.
+- **Sekunda po sekundzie:** 0–1,5 milczy, patrzy na córkę (w PRAWO); 1,5–2,7 odwraca głowę i tułów w LEWO, do pudła A;
+  3,00–4,80 **mówi**, nie patrząc na Agę; 4,9–7,0 PRAWĄ ręką wkłada książkę do pudła.
+- **Okno ust:** Vera 3,00–4,80 (E01-P3-025, mowa 1,80 s; oryginał 1,00–2,80 — przesunięte o 2 s na „(milczy przez
+  chwilę)” i obrót, który musi się skończyć przed mową).
+
+### UJ11-43 — cisza: to nie jest odpowiedź (bez mowy) — 4 s
+- **Kadr:** plan zbliżony dwójki z boku, z wyższego kąta niż UJ11-40: Vera LEWA odwrócona do pudła, Aga PRAWA siedzi i
+  patrzy na nią. Kamera statyczna. „EXACTLY TWO people”.
+- **Akcja:** 0–4,0 obie nieruchome, cisza; Vera trzyma dłonie na brzegu pudła. Usta zamknięte.
+
+### UJ11-44 — Vera wraca do pakowania, Aga patrzy (bez mowy) — 6 s
+- **Kadr:** plan ogólny gabinetu (widok „w trakcie”): Vera LEWA przy pudle A, Aga PRAWA na krześle, pudło B i walizka pod
+  lewą ścianą, otwarte drzwi z prawej. Dozwolony bardzo wolny odjazd kamery (nikt nie chodzi). „EXACTLY TWO people”.
+- **Sekunda po sekundzie:** 0–2,0 Vera zdejmuje z półki książkę; 2,0–3,5 wkłada ją do pudła A; 3,5–6,0 sięga po
+  następną; Aga cały czas siedzi i patrzy na nią.
+- **Dźwięk:** pakowanie cichnie do ciszy i urywa się na cięciu do Sceny 7 (PTO-B planu); bez muzyki w klipie.
+- **Koniec (ostatni kadr bloku):** dwa pudła i jedna walizka w kadrze, Vera pakuje, Aga na krześle.
+- **NIGDY:** Vera nie wychodzi; nowe pudła się nie pojawiają.
+
+## 5. Przygotowanie przed generowaniem (tanie kroki, do zgody właściciela)
+
+1. **M10 kuchnia — warianty i poprawki** (Seedream na bazie istniejących widoków, ok. 0,04 USD każdy):
+   (a) `widok_E` wieczór (lampa, granatowe okno), bez krzesełka dziecięcego, na stole biały kubek po lewej, pusty
+   talerz głęboki z łyżką po prawej, drewniana podstawka na środku; garnek na kuchence;
+   (b) `widok_N` wieczór (tło zbliżeń Very), bez krzesełka;
+   (c) `widok_W` noc (przygaszona lampa, czarne okno ze światłami miasta, pusty stół), bez krzesełka;
+   (d) widok przez okno kuchni nocą (pierwsza klatka UJ11-25). Razem 4 obrazy ≈ 0,16 USD.
+   Sprawdzić: brak czytelnych napisów, krzesełko usunięte, lodówka i przejście w ścianie S na swoim miejscu.
+2. **M04 — kadr przez szparę** (pierwsza klatka UJ11-02: skrzydło drzwi z prawej, przez szparę Marek i doktorantka przy
+   biurku): 1 obraz ≈ 0,04 USD. Do decyzji: czy gabinet Marka w P3 = M04 bez zmian.
+3. **Gabinet Very — BRAK REFERENCJI** (nowa lokacja, nazwa robocza `M25_UW_GABINET_VERY` — do nadania): wg układu z
+   sek. 1: (a) widok główny „przed” (zdjęcia na ścianie, książki na półce), (b) ten sam „w trakcie” (ściana prawie
+   pusta, jaśniejsze prostokąty, półka w połowie pusta), (c) widok na drzwi w prawej ścianie (otwarte do środka,
+   skrzydło przy ścianie), (d) widok z boku na biurko z krzesłem (dwójki i UJ11-35). 4 obrazy ≈ 0,16 USD.
+4. **Klatki do trybu klatek:** UJ11-08b (2), UJ11-35 (2) ≈ 0,16 USD; każda do akceptacji.
+5. **Odsłuchy przed generowaniem:** (a) E01-P3-003 „Wszystko dobrze?” — plik wspólny 5,07 s z kilkoma kwestiami (mowa
+   4,77 s): wyciąć samą kwestię i zmierzyć (okno 1,00–1,70 wzięte z planu); (b) E01-P3-012 „Nie wiem.” — 2,35 s na
+   dwa słowa (cel 0,8 s); (c) E01-P3-010 „Vera —” — 1,15 s na dwie sylaby (cel 0,4 s). Jeśli pliki zostaną przycięte,
+   okna skrócić do realnej mowy.
+6. **Poprawka skryptu dopasowania** (bez kosztów): `narzedzia/dopasuj_ujecia_do_audio_E01.py` przypisuje E01-P3-023 do
+   UJ11-01/02 zamiast UJ11-39 — poprawić i przeliczyć sekcję „## UJ11_blok_p3” (tego pliku nie zmieniałem).
+7. **Decyzje właściciela:** język K14–K25 (SCEN: po norwesku, nagrania po polsku — Q-05); strój Very i Agi w domu i po
+   kilku tygodniach (jedne referencje — opcjonalnie nowe warianty po 0,04 USD); UJ11-36: 12 s czy 8 s.
+
+Razem obrazy: 13 × ok. 0,04 USD ≈ **0,52 USD**.
+
+## 6. Długości i koszt (Seedance 2.5 Flash 480p, ok. 0,0675 USD/s)
+
+| Ujęcie | Generować (s) | Koszt (USD) |
+|---|---|---|
+| UJ11-01 | 5 | 0,34 |
+| UJ11-02 | 5 | 0,34 |
+| UJ11-03 | 5 | 0,34 |
+| UJ11-04 | 4 | 0,27 |
+| UJ11-05 | 6 | 0,41 |
+| UJ11-06 | 7 | 0,47 |
+| UJ11-07 | 7 | 0,47 |
+| UJ11-08a | 6 | 0,41 |
+| UJ11-08b | 7 | 0,47 |
+| UJ11-09 | 4 | 0,27 |
+| UJ11-10 | 5 | 0,34 |
+| UJ11-11 | 7 | 0,47 |
+| UJ11-12 | 6 | 0,41 |
+| UJ11-13 | 5 | 0,34 |
+| UJ11-14 | 5 | 0,34 |
+| UJ11-15 | 6 | 0,41 |
+| UJ11-16 | 4 | 0,27 |
+| UJ11-17 | 5 | 0,34 |
+| UJ11-18 | 7 | 0,47 |
+| UJ11-19 | 8 | 0,54 |
+| UJ11-20 | 4 | 0,27 |
+| UJ11-21 | 7 | 0,47 |
+| UJ11-22 | 4 | 0,27 |
+| UJ11-23 | 7 | 0,47 |
+| UJ11-24 | 4 | 0,27 |
+| UJ11-25 | 4 | 0,27 |
+| UJ11-26 | 5 | 0,34 |
+| UJ11-27 | 4 | 0,27 |
+| UJ11-28 | 4 | 0,27 |
+| UJ11-29 | 6 | 0,41 |
+| UJ11-30 | 5 | 0,34 |
+| UJ11-31 | 5 | 0,34 |
+| UJ11-32 | 7 | 0,47 |
+| UJ11-33 | 5 | 0,34 |
+| UJ11-34 | 5 | 0,34 |
+| UJ11-35 | 6 | 0,41 |
+| UJ11-36 | 12 | 0,81 |
+| UJ11-37 | 5 | 0,34 |
+| UJ11-38 | 5 | 0,34 |
+| UJ11-39 | 10 | 0,68 |
+| UJ11-40 | 4 | 0,27 |
+| UJ11-41 | 6 | 0,41 |
+| UJ11-42 | 7 | 0,47 |
+| UJ11-43 | 4 | 0,27 |
+| UJ11-44 | 6 | 0,41 |
+| **Razem wideo (45 klipów)** | **255 s** | **ok. 17,21 USD** (255 × 0,0675; suma zaokrąglonych pozycji 17,27) |
+| Obrazy przygotowawcze (sek. 5) | 13 obrazów | ok. 0,52 USD |
+
+Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne polecenie z kwotą.
+
+## 7. Kontrola każdego wygenerowanego ujęcia (zanim pokażę właścicielowi)
+
+1. Cały klip od 0 s w pełnej rozdzielczości, co 0,25 s; przy chodzeniu i siadaniu (UJ11-05, -08a, -08b, -23, -35)
+   dodatkowo 10 kl./s na wycinku stóp.
+2. Stopy zawsze na podłodze; sylwetka nie nachodzi na stół, krzesło, blat, biurko, pudła.
+3. Liczba osób = tyle, ile w karcie; nikt nie jest zdublowany (szczególnie dwie blondynki w P3 — Vera i doktorantka nigdy
+   w jednym kadrze); strony kadru zgodne z osią (Vera z lewej).
+4. Drzwi: żadne drzwi nie otwierają się ani nie zamykają; drzwi Marka uchylone w UJ11-01…04; lodówka otwiera się w prawo
+   (UJ11-05) i zamyka (UJ11-08a); dźwięki nałożone na zmierzone klatki.
+5. Usta: pomiar na wycinku ust co 0,1 s; plik audio przesuwany do ruchu ust (bez ponownego generowania); słuchający ma
+   usta zamknięte; w UJ11-30 sprawdzić, czy ruch rąk nie opóźnił ust.
+6. Rekwizyty zgodne z tabelą w sek. 3 na początku i na końcu klipu (kubek nietknięty, garnek, talerz, plecak, pudła,
+   walizka, zdjęcia).
+7. Po miksie: strumień audio i poziom > -60 dB; tło bez buczenia (pasmo < 200 Hz).
