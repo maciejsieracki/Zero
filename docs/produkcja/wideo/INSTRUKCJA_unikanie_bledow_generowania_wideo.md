@@ -162,3 +162,4 @@ Cytat: „najpierw scena, potem E01, potem […] ADAM […] chcę, żeby się uk
 | Efekt dźwiękowy przed ruchem po zmianie podziału na ujęcia | po montażu przesunąć efekty do klatek (bez zmiany tempa) |
 | Rekwizyt z akcji nie ma go na widoku miejsca (szafa) | wybrać widok, na którym rekwizyt jest |
 | Specyfikacja poprawiana ręcznie w JSON | specyfikację budować skryptem z kart ujęć (`media/scenaN/zbuduj_spec_scenaN.py`) |
+| Ujęcie z kwestią bez zapasu (S2-B, okno 0,50–3,97 s): generator zaczął ruch ust 1,4 s później (1,9–4,7 s) | KAŻDE ujęcie z mową ma 1 s zapasu, także gdy kwestia jest od razu po cięciu; jeśli już się stało: nie generować ponownie, przesunąć plik audio do zmierzonego ruchu ust (pomiar wycinków ust co 0,1 s) i przesunąć dalsze audio sceny |
