@@ -66,7 +66,7 @@ przy wysyłce pliku. Nie pytaj o rzeczy, które da się obejrzeć na kadrze.
 - Konto to płatność za zużycie (pay-as-you-go): brak puli darmowych tokenów w konsoli (Model activation: „–”), saldo ani limit
   nie są dostępne przez klucz API. Grudzień (do 2026-12-05): 30 USD na rachunku; moje wyliczenie samych klipów było niższe
   (ok. 11 USD) — rozbieżność niewyjaśniona (obrazy Seedream, testy?). Sprawdzić: Billing center → Bill management → Bill details.
-- Pakiety: Billing center → „Resource package” (lewe menu). Jeśli pusty, brak wykupionego limitu.
+- Pakiety: Billing center → „Resource package” (lewe menu). Sprawdzone 2026-12-05 (zrzut właściciela): lista PUSTA („There is currently no content”) — brak wykupionego pakietu, więc nie ma „pozostałych tokenów”; płacimy za zużycie. Limit można tylko ustawić samemu (patrz niżej).
 - Automatyczne obciążenie karty przy saldzie 50 USD lub 2. dnia miesiąca — to próg rozliczenia, nie limit.
 - Limit zużycia można ustawić w konsoli ModelArk (opcja „upper limit of model usage”) — niewłączony.
 
