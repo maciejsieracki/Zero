@@ -4,14 +4,14 @@
 |---|---|
 | ID tematu | ZERO-PAKIET-011-rejestr-decyzji (pozycja pakietu E01: "Rejestr decyzji kanonicznych"; ECHO-040, fala 1) |
 | Plik | `docs/produkcja/pakiet/E01_rejestr_decyzji_kanonicznych.md` |
-| Data | 2026-11-28 (utworzenie); poprawki: 2026-12-03 i 2026-12-05 (sek. 12.4-12.8) |
-| Rola | Operator (Sonnet 5.5, ECHO-042); jednorazowa poprawka wskazanych zarzutow wg ECHO-049 (zakres: sek. 12.8) |
+| Data | 2026-11-28 (utworzenie); poprawki: 2026-12-03 i 2026-12-05 (sek. 12.4-12.9) |
+| Rola | Operator (Sonnet 5.5, ECHO-042); poprawki wskazanych zarzutow wg ECHO-049 (zakres: sek. 12.8) oraz aktualizacja rejestru o decyzje ECHO-050..070 wg ECHO-065 (zakres: sek. 1.5 i 12.9) |
 | Narzedzie docelowe | Seedance 2.5 (ECHO-048, odpowiedz 16A; Kling 4.0 z ECHO-037 jest tylko historycznym zrodlem); rejestr nie wybiera wariantu ani drogi uruchomienia i nie ocenia narzedzi (ECHO-027) |
 | Zakres | odcinek E01 (E03 poza zakresem, ECHO-005); szczegolowo tylko Scena 1 (tam, gdzie decyzja jej dotyczy); inne sceny tylko na poziomie wymaganym przez dana pozycje |
 | Charakter pliku | Rejestr PYTAN i stanu decyzji. Nie rozstrzyga kanonu ani produktu za wlasciciela (G2, G3). Warianty A/B/C to PROPOZYCJE do wyboru; odpowiedz wlasciciela staje sie wpisem ECHO. Kolejnosc rozstrzygania to PROPOZYCJA, nie decyzja. |
 | Czego plik nie robi | nie zmienia scenariusza ani innych plikow wejsciowych; nie zawiera nowych faktow kanonu (imion, dat, zdarzen, kwestii); nie generuje obrazow, glosow ani wideo; nie uzywa sieci, kont, kluczy ani API |
 
-**Spis tresci:** 0 naglowek i legenda; 1 decyzje juz podjete (ECHO) i ustalenia archiwalne; 2 indeks zbiorczy, poziomy zaleznosci i kolejnosc, mapowanie zrodel; 3 karty decyzji kanonicznych; 4 karty decyzji produktowych; 5 granice modelu (Seedance 2.5); 6 kadry bez postaci i przejscia (ECHO-041); 7 rozbieznosci zrodel; 8 E02 i E03 (informacyjnie); 9 pytania ABC do wlasciciela; 10 powiazania z plikami pakietu; 11 co jeszcze dolozyc; 12 kontrola zakresu i hashe (12.1 hashe, 12.2 zgloszenia, 12.3 BRAK DANYCH, 12.4-12.8 poprawki wg zarzutow Final Control, zakresy w tytulach sekcji).
+**Spis tresci:** 0 naglowek i legenda; 1 decyzje juz podjete (ECHO; 1.5 = ECHO-050..070 i pozycje rozstrzygniete) i ustalenia archiwalne; 2 indeks zbiorczy, poziomy zaleznosci i kolejnosc, mapowanie zrodel; 3 karty decyzji kanonicznych; 4 karty decyzji produktowych; 5 granice modelu (Seedance 2.5); 6 kadry bez postaci i przejscia (ECHO-041); 7 rozbieznosci zrodel; 8 E02 i E03 (informacyjnie); 9 pytania ABC do wlasciciela; 10 powiazania z plikami pakietu; 11 co jeszcze dolozyc; 12 kontrola zakresu i hashe (12.1 hashe, 12.2 zgloszenia, 12.3 BRAK DANYCH, 12.4-12.9 poprawki wg zarzutow Final Control, zakresy w tytulach sekcji).
 
 ---
 
@@ -23,16 +23,16 @@ scenariusz E01 (rzad 1) > decyzje wlasciciela ECHO (rzad 2) > raport ANALIZA-003
 
 ### 0.2 Lista plikow wejsciowych (tylko odczyt) z hashami SHA-256
 
-Hashe policzone `sha256sum` 2026-12-05 na poczatku pracy i tuz przed oddaniem pliku (sek. 12.1); wyjatek: DEC (`autobot/DECYZJE.md`) jest dopisywany w trakcie pracy, wiec nie ma hasha, a jego wpisy sa cytowane po identyfikatorze ECHO i numerze linii. Skroty uzywane w cytatach: SC = scenariusz E01; DEC = `autobot/DECYZJE.md`; N01, N02, N08 = pliki 01, 02, 08 z `ZERO_E01_produkcja` (w ANALIZA-003 nazwane A01, A02, A08); U03..U07 = pliki 03..07 z uploadow; P2 = PROD-002. Cytat `SC L16` oznacza linie 16 pliku SC; tekst w odwrotnych apostrofach jest doslownym fragmentem tej jednej linii (zweryfikowany skryptem pomocniczym w scratchpadzie sesji). `AN1`, `AN2`, `AN3` = raporty ANALIZA-001, -002, -003, powolania wedlug ID punktu (np. AN1 E01-02, AN3 R-07, AN3 Q8). `PL` = PLAN_WDROZENIA_ZERO.md (D1-D16). `HO` = handoff z 2026-10-11 (wiersz HO w tabeli ponizej); odnosnik `HO sek. 4A pkt 3` oznacza sekcje 4, podsekcje A, punkt 3 handoffu, a numer linii podaje cytat `HO Lnn`. `BS2` i `BS8` = pliki beatow Sceny 2 i Sceny 8 z kopii archiwum (`ZERO_produkcja_flow/ZERO_E01_Scena2_beaty_7s_ENG.md` i `ZERO_produkcja_flow/ZERO_E01_Scena8_beaty_7s_ENG.md`); w rejestrze wystepuja tylko w cytatach posrednich wg ANALIZA-003 (numery linii z AN3 R-11, R-12 i R-62), nie sa wejsciem odczytanym bezposrednio i dlatego nie maja wiersza w tabeli ponizej. `A01`, `A02`, `A08` bez przedrostka PK- to wylacznie nazwy plikow 01, 02, 08 z `ZERO_E01_produkcja` w ANALIZA-003 (w rejestrze: N01, N02, N08); pliki pakietu zawsze maja przedrostek PK- (np. PK-A08 = `A08_przewodnik_promptow_kling.md`), wiec `A08` i `PK-A08` to rozne obiekty. `UJECIE n` = ujecie numer n w Scenie 15 scenariusza (naglowki UJECIE w SC, np. `SC L1234`). Oznaczenia wewnetrzne PROD-002 (P2): `P2 Pn` = pytanie ABC n z sek. 8.2, `P2 Tn` = wiersz n tabeli odstepstw od dokumentow o czasie z sek. 4.1, `P2 Zn` = stala zasada n z sek. 2, `P2 En` = zdarzenie n osi czasu z sek. 4.3 (E014-E019 = napis ZERO), `Kxx` = klip K01-K08 tego planu. `ROZP Un` i `Un` bez zera (np. U2, U6) = ujecie n rozpiski sekundowej ARS (odpowiada klipowi Kn w PROD-002); to nie sa pliki U03..U07 z uploadow. Nazwy wlasne i skroty z tresci scenariusza i raportow (PSE, UW, BSL-4, OIT, WHO, ESA, TVN, EKG oraz KSE z AN2 D-16) sa uzywane w brzmieniu zrodla; zrodla nie podaja ich rozwiniec i rejestr ich nie dopisuje (BRAK DANYCH w SC i AN2). `R1S`, `R2S`, `R3S` = pliki `seedance.md` badan RESEARCH-001, -002, -003; `R5` = zestawienie zbiorcze RESEARCH-005 (`zestawienie_zbiorcze.md`). Pozostale skroty w tabeli ponizej (SCN, WT, ZL, PRZ, PL, AN1T, AN2, AN2T, AN3T, HO, ADR, ARS, UKS, UAF, UIF, UAB, UVK, MF) oznaczaja pliki o podanej sciezce; kazdy skrot uzyty w cytatach `KEY Lnn` jest w tej tabeli albo zdefiniowany w tym akapicie (HO, BS2, BS8, A01, A02, A08, UJECIE).
+Hashe policzone `sha256sum` 2026-12-05 na poczatku pracy i tuz przed oddaniem pliku (sek. 12.1); wyjatek: pliki zywe (DEC = `autobot/DECYZJE.md`, SCN = `autobot/SCENARIUSZE.md`, ZL = zlecenie tematu) sa dopisywane w trakcie pracy, wiec nie maja hasha: DEC jest cytowany po identyfikatorze ECHO i numerze linii (stan 2026-12-05), SCN po identyfikatorach kryteriow (S-D1..S-D7, S-U8, S-U9), ZL po identyfikatorze tematu i adnotacjach ECHO. Skroty uzywane w cytatach: SC = scenariusz E01; DEC = `autobot/DECYZJE.md`; N01, N02, N08 = pliki 01, 02, 08 z `ZERO_E01_produkcja` (w ANALIZA-003 nazwane A01, A02, A08); U03..U07 = pliki 03..07 z uploadow; P2 = PROD-002. Cytat `SC L16` oznacza linie 16 pliku SC; tekst w odwrotnych apostrofach jest doslownym fragmentem tej jednej linii (zweryfikowany skryptem pomocniczym w scratchpadzie sesji). `AN1`, `AN2`, `AN3` = raporty ANALIZA-001, -002, -003, powolania wedlug ID punktu (np. AN1 E01-02, AN3 R-07, AN3 Q8). `PL` = PLAN_WDROZENIA_ZERO.md (D1-D16). `HO` = handoff z 2026-10-11 (wiersz HO w tabeli ponizej); odnosnik `HO sek. 4A pkt 3` oznacza sekcje 4, podsekcje A, punkt 3 handoffu, a numer linii podaje cytat `HO Lnn`. `BS2` i `BS8` = pliki beatow Sceny 2 i Sceny 8 z kopii archiwum (`ZERO_produkcja_flow/ZERO_E01_Scena2_beaty_7s_ENG.md` i `ZERO_produkcja_flow/ZERO_E01_Scena8_beaty_7s_ENG.md`); w rejestrze wystepuja tylko w cytatach posrednich wg ANALIZA-003 (numery linii z AN3 R-11, R-12 i R-62), nie sa wejsciem odczytanym bezposrednio i dlatego nie maja wiersza w tabeli ponizej. `A01`, `A02`, `A08` bez przedrostka PK- to wylacznie nazwy plikow 01, 02, 08 z `ZERO_E01_produkcja` w ANALIZA-003 (w rejestrze: N01, N02, N08); pliki pakietu zawsze maja przedrostek PK- (np. PK-A08 = `A08_przewodnik_promptow_kling.md`), wiec `A08` i `PK-A08` to rozne obiekty. `UJECIE n` = ujecie numer n w Scenie 15 scenariusza (naglowki UJECIE w SC, np. `SC L1234`). Oznaczenia wewnetrzne PROD-002 (P2): `P2 Pn` = pytanie ABC n z sek. 8.2, `P2 Tn` = wiersz n tabeli odstepstw od dokumentow o czasie z sek. 4.1, `P2 Zn` = stala zasada n z sek. 2, `P2 En` = zdarzenie n osi czasu z sek. 4.3 (E014-E019 = napis ZERO), `Kxx` = klip K01-K08 tego planu. `ROZP Un` i `Un` bez zera (np. U2, U6) = ujecie n rozpiski sekundowej ARS (odpowiada klipowi Kn w PROD-002); to nie sa pliki U03..U07 z uploadow. Nazwy wlasne i skroty z tresci scenariusza i raportow (PSE, UW, BSL-4, OIT, WHO, ESA, TVN, EKG oraz KSE z AN2 D-16) sa uzywane w brzmieniu zrodla; zrodla nie podaja ich rozwiniec i rejestr ich nie dopisuje (BRAK DANYCH w SC i AN2). `R1S`, `R2S`, `R3S` = pliki `seedance.md` badan RESEARCH-001, -002, -003; `R5` = zestawienie zbiorcze RESEARCH-005 (`zestawienie_zbiorcze.md`). Pozostale skroty w tabeli ponizej (SCN, WT, ZL, PRZ, PL, AN1T, AN2, AN2T, AN3T, HO, ADR, ARS, UKS, UAF, UIF, UAB, UVK, MF) oznaczaja pliki o podanej sciezce; kazdy skrot uzyty w cytatach `KEY Lnn` jest w tej tabeli albo zdefiniowany w tym akapicie (HO, BS2, BS8, A01, A02, A08, UJECIE).
 
 | ID | Plik | Rzad | Rola | Zakres odczytu | SHA-256 |
 |---|---|---|---|---|---|
 | SC | `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md` | 1 | scenariusz E01 (tresc rozstrzygajaca) | calosc | `b0264c950cbafe7181234554136f6cb65a826c12c88a96730917f9c0825f4340` |
 | MF | `scenariusze/MANIFEST.sha256` | 1 | manifest hashy scenariuszy | calosc (zgodnosc hasha SC) | `ae826cc3989822ace0030574c09e60d4a235d63d8ae5f23e3a143d2f3221b205` |
-| DEC | `autobot/DECYZJE.md` | 2 | decyzje wlasciciela (wpisy ECHO) | calosc (w tym ECHO-046, ECHO-047, ECHO-048 i ECHO-049, sek. 1.2) | brak hasha (plik zmienia sie w trakcie pracy; cytaty wg ID ECHO i linii) |
+| DEC | `autobot/DECYZJE.md` | 2 | decyzje wlasciciela (wpisy ECHO) | calosc (w tym ECHO-046..049 w sek. 1.2 i ECHO-050..070 w sek. 1.5) | brak hasha (plik zywy; cytaty wg ID ECHO i linii) |
 | WT | `autobot/WYBORY_TRWALE.md` | 2 | granice G1-G7, parametry procesu, wybory otwarte | calosc | `ee45294c95ca493afaa6ef61a6ba2c4edf0dc53699fbf46d0adff0aa05e97f7b` |
-| SCN | `autobot/SCENARIUSZE.md` | proces | kryteria S-D1..S-D7, S-U8, S-U9 | calosc | `c965a94b183877aaa187f56b9fdc38072c2b9d0f6c160dcab08437583a32e978` |
-| ZL | `autobot/zlecenia/ZERO-PAKIET-011-rejestr-decyzji.md` | proces | zlecenie tego tematu | calosc | `2ceb42b4a780cc58cf7d4432379670f98a2d7c1ce1b88617c730e2af9b56825d` |
+| SCN | `autobot/SCENARIUSZE.md` | proces | kryteria S-D1..S-D7, S-U8, S-U9 | sek. "Tematy ZERO-PAKIET-001..022" i "Tematy ZERO-PAKIET-023 i -024" | brak hasha (plik zywy; cytowany po identyfikatorach kryteriow S-D1..S-D7, S-U8, S-U9) |
+| ZL | `autobot/zlecenia/ZERO-PAKIET-011-rejestr-decyzji.md` | proces | zlecenie tego tematu | calosc (w tym adnotacje ECHO-048, ECHO-049, ECHO-065) | brak hasha (plik zywy; cytowany po identyfikatorze tematu i adnotacjach ECHO) |
 | PL | `PLAN_WDROZENIA_ZERO.md` | 4 | plan wdrozenia, decyzje D1-D16 | calosc | `8aec58877dbcf25ddda090cfd3bd021a7f0884b7001ca1fee4191f3567062171` |
 | AN1 | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/raport.md` | 4 | analiza E01: logika, timing, napiecie (D-01..D-15) | sek. (a), (b), (f); (c), (d), (e) tylko naglowki | `69157791ed43dc12b50ff71fe979b39ab2ade93d88fe0461faa6ec44a12c4839` |
 | AN1T | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/tabela_scen.md` | 4 | tabela scen E01 | tylko hash (tresc nie byla potrzebna) | `f07ab61e727e715b755f9adcc05714ce72e1cb096699a039a7e73a988b775d65` |
@@ -73,7 +73,10 @@ Hashe policzone `sha256sum` 2026-12-05 na poczatku pracy i tuz przed oddaniem pl
 | ROZBIEZNOSC ZRODEL | dwa zrodla mowia co innego; zapisane z dwoma cytatami, bez rozstrzygniecia |
 | NIEPOTWIERDZONE | zrodlo rzedu 4-5, wniosek lub odczyt posredni |
 | OTWARTA | brak odpowiedzi wlasciciela w DECYZJE.md |
-| ROZSTRZYGNIETA (ECHO-nnn) | wlasciciel odpowiedzial jednoznacznie; numer wpisu w DECYZJE.md |
+| OTWARTA (czesciowo rozstrzygnieta: ECHO-nnn) | wlasciciel rozstrzygnal tylko wskazany fragment pytania (pole "Decyzje ECHO dotykajace pozycji" w karcie); reszta nadal wymaga odpowiedzi; pozycja ma numer w sek. 2.2 i pytanie w sek. 9 |
+| OTWARTA (kontekst: ECHO-nnn) | wpis ECHO dotyczy tej samej sprawy, ale nie odpowiada na pytanie karty; pozycja jest w pelni otwarta (pole "Decyzje ECHO dotykajace pozycji") |
+| ROZSTRZYGNIETA (ECHO-nnn) | wlasciciel odpowiedzial jednoznacznie; numer wpisu w DECYZJE.md; karta podaje wybrany wariant (albo "odpowiedz wlasna") i cytat odpowiedzi; litera odpowiedzi wlasciciela (np. "4a") jest litera jego listy pytan i moze byc inna niz litera wariantu karty; odczyt Orkiestratora zawarty we wpisie ECHO nie jest odpowiedzia wlasciciela i jest cytowany jako odczyt (jak w ECHO-044); pozycja ROZSTRZYGNIETA nie ma numeru w sek. 2.2 ani pytania w sek. 9 |
+| WYPELNIENIE | etykieta z ECHO-061 dla kadru wypelniajacego powiazanego z scena; w rejestrze towarzyszy oznaczeniu PROPOZYCJA REZYSERSKA i nie jest nowym faktem kanonu |
 | [KANON] / [PRODUKT] | rodzaj decyzji: kanoniczna (postacie, fakty, os czasu, tresc scen) albo produktowa/kosztowa/techniczna (jak wykonujemy) |
 | poziom zaleznosci | liczba okreslajaca, ile kolejnych odpowiedzi poprzedza dana pozycje: 0 = nie zalezy od innej pozycji rejestru (sek. 2.2) |
 | [TECH] | oznaczenie pola Decyzja w AN3 (`AN3 L13` `porządek techniczny, bez zmiany treści`); punkt AN3 z samym [TECH] nie jest pytaniem rejestru (sek. 2.3) |
@@ -102,8 +105,8 @@ Zasada (DEC L3): wpis w DECYZJE.md powstaje wylacznie po jednoznacznej odpowiedz
 | ECHO-030 | 2026-11-28 | `DEC L36` `tylko najnowsza wersja kazdego systemu to co jest aktualnie dostepne` | dotyczy zestawienia zbiorczego (RESEARCH-005/-007), nie wskazuje narzedzia | w rejestrze Seedance 2.5 i jego wariant flash opisane wg najnowszych zatwierdzonych badan (R1S, R2S, R3S, R5); starsze generacje Klinga (2.x, 3.0) tylko jako zrodlo rozbieznosci (RZ-22) |
 | ECHO-031 | 2026-11-28 | `DEC L37` `tylko te ktore sa w grze i ich najnowsze wersje` | dotyczy zestawienia zbiorczego; modele niedostepne znikaja z jego tresci | w rejestrze nie ma modeli niedostepnych ani wygasajacych jako opcji |
 | ECHO-036 | 2026-11-28 | `DEC L42` `co do milisekundy` (os czasu dla Sceny 1; pkt 3: plan wzorcowy, nie gwarancja) | precyzja do ms nie jest gwarantowana przez zadne narzedzie; tolerancja i tempo nie sa ustalone (RD-P09) | os czasu w ms jest planem i kryterium kontroli (sek. 5); plik Sceny 1 z osia w ms (PROD-002) jest zrodlem formatu, nie narzedzia (ECHO-048) |
-| ECHO-037 | 2026-11-28 | `DEC L43` `Nie dla Seedance, tylko dla Kling mowilem.` (wpis historyczny: zastapiony w tresci wytworu przez ECHO-048) | pkt 4: `DEC L43` `droga uruchomienia Klinga (MCP z konta aplikacji albo API z kluczem) pozostaje wyborem wlasciciela` | zrodlo historyczne: pliki PROD-002 powstaly pod Kling 4.0; po ECHO-048 narzedziem docelowym jest Seedance 2.5; droga uruchomienia = RD-P12; pozycja narzedzia RD-P27 rozstrzygnieta (ECHO-048); przy sprzecznosci PL L118 z ECHO-037 i ECHO-048: sek. 7, RZ-19 |
-| ECHO-048 | 2026-12-03 | `DEC L54` `Narzedzie docelowe = Seedance 2.5 (16A)`; cytat wlasciciela: `DEC L54` `16A, 15A` | zakres mowy i dzwieku NIE jest decyzja: `DEC L54` `zakres mowy/dzwieku (pytanie wlasciciela o ElevenLabs i lip-sync, 2026-12-03) NIE jest decyzja`; wariant (2.5 czy flash) i droga uruchomienia nie sa rozstrzygniete | narzedzie docelowe wytworu = Seedance 2.5 (prompt po angielsku, klip 4-30 s, do 30 obrazow referencyjnych, 24 fps; glos polski poza modelem); RD-P27 rozstrzygnieta; strategia mowy: RD-P03, RD-P04; wariant i droga: RD-P10, RD-P12; limit rund i PASS z uwagami (15A) dotycza procesu, nie tresci rejestru |
+| ECHO-037 | 2026-11-28 | `DEC L43` `Nie dla Seedance, tylko dla Kling mowilem.` (wpis historyczny: zastapiony w tresci wytworu przez ECHO-048) | pkt 4: `DEC L43` `droga uruchomienia Klinga (MCP z konta aplikacji albo API z kluczem) pozostaje wyborem wlasciciela` | zrodlo historyczne: pliki PROD-002 powstaly pod Kling 4.0; po ECHO-048 narzedziem docelowym jest Seedance 2.5; droga uruchomienia = RD-P12 (rozstrzygnieta w ECHO-069); pozycja narzedzia RD-P27 rozstrzygnieta (ECHO-048); przy sprzecznosci PL L118 z ECHO-037 i ECHO-048: sek. 7, RZ-19 |
+| ECHO-048 | 2026-12-03 | `DEC L54` `Narzedzie docelowe = Seedance 2.5 (16A)`; cytat wlasciciela: `DEC L54` `16A, 15A` | zakres mowy i dzwieku NIE jest decyzja: `DEC L54` `zakres mowy/dzwieku (pytanie wlasciciela o ElevenLabs i lip-sync, 2026-12-03) NIE jest decyzja`; wariant (2.5 czy flash) i droga uruchomienia nie byly rozstrzygniete w tym wpisie (droga: pozniej ECHO-069, sek. 1.5) | narzedzie docelowe wytworu = Seedance 2.5 (prompt po angielsku, klip 4-30 s, do 30 obrazow referencyjnych, 24 fps; glos polski poza modelem); RD-P27 rozstrzygnieta; strategia mowy: RD-P03, RD-P04; wariant: RD-P10; droga uruchomienia: RD-P12 (rozstrzygnieta w ECHO-069); limit rund i PASS z uwagami (15A) dotycza procesu, nie tresci rejestru |
 
 ### 1.2 Inne wpisy ECHO, od ktorych zalezy rejestr
 
@@ -119,13 +122,13 @@ Zasada (DEC L3): wpis w DECYZJE.md powstaje wylacznie po jednoznacznej odpowiedz
 | ECHO-040 | 2026-11-28 | `DEC L46` `tylko i wylacznie szczegolowo pierwszej sceny` | inne sceny tylko w zakresie wymaganym | w rejestrze Scena 1 szczegolowo tylko tam, gdzie decyzja jej dotyczy (RD-P02, P05, P16-P18, P24) |
 | ECHO-041 | 2026-11-28 | `DEC L47` `kadry bez postaci` i przejscia maja byc zachowane; kadry spoza SC = PROPOZYCJA REZYSERSKA | nie wskazuje ilosci ani zatwierdzajacego | sek. 6 oraz RD-P21, RD-P22, RD-P23 |
 | ECHO-042 | 2026-11-28 | `DEC L48` `Dzialaj na Sonet piec i pol` | dotyczy modelu rol w nowych tematach pakietu | metadane tematu (naglowek) |
-| ECHO-044 | 2026-11-28 | `DEC L50` `sceny pociete na ujecia` (odczyt Orkiestratora: podzial sekwencji E01 na ujecia, tematy ZERO-UJECIA; luki w czasie jako PROPOZYCJA kadrow, `DEC L50` `PROPOZYCJA REZYSERSKA do Twojej akceptacji`) | dopisek "do Twojej akceptacji" jest ODCZYTEM Orkiestratora, nie odpowiedzia wlasciciela na RD-P21..P23; os w ms dla innych scen odlozona | wplyw na RD-P01 (luki metrazu), RD-P21, RD-P22, RD-P23; ZERO-UJECIA jako pliki zalezne (sek. 10) |
+| ECHO-044 | 2026-11-28 | `DEC L50` `sceny pociete na ujecia` (odczyt Orkiestratora: podzial sekwencji E01 na ujecia, tematy ZERO-UJECIA; luki w czasie jako PROPOZYCJA kadrow, `DEC L50` `PROPOZYCJA REZYSERSKA do Twojej akceptacji`) | dopisek "do Twojej akceptacji" jest ODCZYTEM Orkiestratora, nie odpowiedzia wlasciciela na RD-P21..P23 (odpowiedz wlasciciela: ECHO-061, sek. 1.5); os w ms dla innych scen odlozona | wplyw na RD-P01 (luki metrazu), RD-P21, RD-P22, RD-P23; ZERO-UJECIA jako pliki zalezne (sek. 10) |
 | ECHO-043 | 2026-11-28 | `DEC L49` `Pula rownoleglych tematow = 4` | pytanie 13 (przejscie zamykajace ANALIZA-003) nadal bez odpowiedzi | ANALIZA-003 jest wejsciem rzedu 4 (sek. 0.1) |
 | ECHO-045 | 2026-11-28 | `DEC L51` `Tresc pierwszego i drugiego serialu jest zaakceptowana` (odczyt Orkiestratora w DEC L51: scenariusze E01 i E02 w wersjach `_rev` sa podstawa produkcji; E03 poza zakresem) | wg odczytu Orkiestratora w DEC L51 akceptacja tresci NIE rozstrzyga decyzji kanonicznych z ANALIZA-001 (D-01..D-15) i ANALIZA-002 (D-01..D-17) ani sprzecznosci wewnatrz scenariuszy; wymagaja one jednoznacznej odpowiedzi wlasciciela; wskazanie luk z gory = ten rejestr | rejestr zbiera te decyzje jako pytania ABC (sek. 2-4, 9); zadna pozycja nie zostaje uznana za rozstrzygnieta przez ECHO-045; scenariusz E01 pozostaje podstawa (rzad 1) |
 | ECHO-046 | 2026-12-03 | `DEC L52` `Tak, zeby nie trzeba bylo nic tlumaczyc, tylko wklejac konkretne sceny z podzialem na milisekundy.` (odczyt Orkiestratora w DEC L52: samowystarczalne pliki scen dla kazdej sekwencji) | `DEC L52` `milisekundowa precyzja zostaje planem wzorcowym i kryterium kontroli, nie gwarancja modelu` | wymog dotyczy plikow scen (inne tematy pakietu), nie tego rejestru; w rejestrze: RD-P09, RD-P14 (os w ms i siatka klatek), sek. 5 |
 | ECHO-047 | 2026-12-03 | `DEC L53` `System musi znac dokladnie wszystko co ma nagrac` (odczyt Orkiestratora w DEC L53: warstwa wykonania aktorskiego dla kwestii i ujec) | `DEC L53` `model nie gwarantuje identycznego tembru i akcentu w kolejnych klipach`; nic nie dopisuje do kanonu | wymog dotyczy plikow scen; w rejestrze: RD-K10 (jezyk kwestii), RD-P04 (strategia dialogow), RD-P17 (glos Marty), RD-P05 (mowcy w klipie) |
 
-Pozostale wpisy ECHO (001-002, 004, 006-007, 009-019, 021, 024-026, 028-029, 032-033, 035, 039, 049) dotycza procesu, badan dostawcow lub pakietu jako calosci i nie zawieraja decyzji kanonicznych ani produktowych dla E01.
+Pozostale wpisy ECHO (001-002, 004, 006-007, 009-019, 021, 024-026, 028-029, 032-033, 035, 039, 049, 063-068, 070) dotycza procesu, badan dostawcow lub pakietu jako calosci i nie zawieraja decyzji kanonicznych ani produktowych dla pozycji rejestru (wpisy ECHO-050..070 sa omowione w sek. 1.5, wlacznie z tymi, ktore dotycza procesu).
 
 ### 1.3 Lista decyzji podjetych w skrocie (tylko pozycje rozstrzygajace tresc rejestru)
 
@@ -135,8 +138,17 @@ Pozostale wpisy ECHO (001-002, 004, 006-007, 009-019, 021, 024-026, 028-029, 032
 | 2 | Brak rankingu i rekomendacji narzedzi; wybor u wlasciciela | ECHO-027 | RD-P10, RD-P12, RD-P20 |
 | 3 | W porownaniach tylko najnowsze wersje systemow w grze | ECHO-030, ECHO-031 | RD-P10 (Seedance 2.5 i 2.5 flash) |
 | 4 | Os czasu w milisekundach dla Sceny 1 jako plan wzorcowy | ECHO-036 | RD-P09, RD-P14 |
-| 5 | Narzedziem docelowym jest Seedance 2.5 (zastepuje Kling 4.0 z ECHO-037); wariant i droga uruchomienia u wlasciciela | ECHO-048 | RD-P10, RD-P12, RD-P20, RD-P27 (rozstrzygnieta) |
+| 5 | Narzedziem docelowym jest Seedance 2.5 (zastepuje Kling 4.0 z ECHO-037); wariant u wlasciciela, droga uruchomienia rozstrzygnieta w ECHO-069 (wiersz 12) | ECHO-048 | RD-P10, RD-P12 (rozstrzygnieta, ECHO-069), RD-P20, RD-P27 (rozstrzygnieta) |
 | 6 | Pliki scen: samowystarczalne, z osia w ms i zsynchronizowanymi tekstami; warstwa wykonania aktorskiego (odczyt Orkiestratora; zakres mowy i dzwieku nie jest decyzja) | ECHO-046, ECHO-047 | RD-P04, RD-P09, RD-P14 |
+| 7 | Wolska = Anna, 51 lat (zgodnie z E03) | ECHO-052 | RD-K24 (rozstrzygnieta) |
+| 8 | Pawel umiera T0 04:14; dodane ujecie Dabrowskiego z Vera | ECHO-053 | RD-K06, RD-K07 (rozstrzygniete), RD-K23 (kontekst) |
+| 9 | E01 = 60 min z czolowka i Scena 15 | ECHO-058 | RD-P01 (rozstrzygnieta), RD-K14 (czesciowo) |
+| 10 | Karolina: ciemne wlosy do ramion, zielona kurtka | ECHO-060 | RD-K16 (rozstrzygnieta), RD-K27 (czesciowo) |
+| 11 | Wypelnienia przygotowuje Operator sam, bez pytania wlasciciela; w kontekscie i powiazane z scena (etykieta WYPELNIENIE) | ECHO-061 | RD-P21, RD-P22, RD-P23 (rozstrzygniete) |
+| 12 | Sterowanie generowaniem: lokalny skrypt Pythona na czystym REST API (nie MCP) | ECHO-069 | RD-P12 (rozstrzygnieta) |
+| 13 | Aga w E02 sc. 3 rozpoznaje oboje rodzicow; jedna os czasu Very i Agi; zmiany E02 (montaze 1 i 7, prolog T+9, zasada "bez mezczyzn", telefon satelitarny) | ECHO-050, ECHO-051, ECHO-054..057 | RD-K02 (czesciowo), RD-K12 (kontekst), RD-K14 (czesciowo); sek. 8 |
+| 14 | Ujecia w dwoch stylach (realistyczny i anime), wybor stylu pozniej | ECHO-059 | RD-P28 (kontekst); pytanie o styl nie ma karty |
+| 15 | Glos polski generowany w ElevenLabs (zalozenie wlasciciela); instrukcje glosu z pelnym kontekstem | ECHO-062, ECHO-066..068 | RD-P04, RD-P15 (kontekst) |
 
 ### 1.4 Ustalenia archiwalne bez wpisu ECHO (rzad 4) — NIE sa liczone jako podjete
 
@@ -147,149 +159,183 @@ Log decyzji rewizyjnych z archiwum (ADR, bez dat) zawiera ustalenia z wczesniejs
 | RD-H01 | `ADR L12` `Nazwa wirusa = „wirus Y"` (klinicznie HYV-1) | zgodne: `SC L593` `WIRUS Y (HYV-1)` | "ADAM-1" nadal w materialach produkcyjnych (RZ-20) |
 | RD-H02 | `ADR L16` `„Adam" zostaje WYŁĄCZNIE jako:` kryptonim projektu Very i tytul E01 | zgodne: `SC L273` `Napis pod nią: "Adam".` oraz `SC L919` `Jedno słowo: "Adam."` | wplywa na RD-P08 (tekst w obrazie) |
 | RD-H03 | `ADR L22` `Sugerowane: **„Tomasz Kamiński"**.` (pacjent zero) | E01 nie podaje pacjenta zero (brak nazwiska w SC) | dotyczy E02; informacyjnie |
-| RD-H04 | os Very i Agi: `ADR L25` `Vera urodziła Agę w wieku 30 lat.`; napisy P1-P4 | zgodne: `SC L186` `WARSZAWA. 40 LAT WCZEŚNIEJ`, `SC L431` `OK. 11 LAT PO PRZYJEŹDZIE`, `SC L615` `OK. 25 LAT PO PRZYJEŹDZIE`, `SC L869` `DWA LATA PO WYJEŹDZIE Z WARSZAWY` | materialy produkcyjne maja stare napisy (RZ-04, RZ-05, RZ-06) |
+| RD-H04 | os Very i Agi: `ADR L25` `Vera urodziła Agę w wieku 30 lat.`; napisy P1-P4 | zgodne: `SC L186` `WARSZAWA. 40 LAT WCZEŚNIEJ`, `SC L431` `OK. 11 LAT PO PRZYJEŹDZIE`, `SC L615` `OK. 25 LAT PO PRZYJEŹDZIE`, `SC L869` `DWA LATA PO WYJEŹDZIE Z WARSZAWY` | materialy produkcyjne maja stare napisy (RZ-04, RZ-05, RZ-06); ECHO-051 (jedna os czasu Very i Agi, P2 Vera 35 lat, P3 Vera 49 lat) zgadza sie z wiekiem w SC (RZ-06) |
 | RD-H05 | `ADR L42` `Zasiać przyjaźń Marta–Aga` | wdrozone czesciowo i budzi zastrzezenia: `SC L164` `Słuchaj -- ta koleżanka Agi Bryk ze studiów, Marta` | patrz RD-K13 |
-| RD-H06 | `ADR L44` `Metraż realny ~52 min + czołówka (62 s)` | niewdrozone, sprzeczne: `SC L3` `Format: ok. 60 minut` | patrz RD-P01 |
+| RD-H06 | `ADR L44` `Metraż realny ~52 min + czołówka (62 s)` | niewdrozone, sprzeczne: `SC L3` `Format: ok. 60 minut` | patrz RD-P01 (rozstrzygnieta w ECHO-058: 60 min z czolowka) |
 | RD-H07 | `ADR L31` `Usunąć Idę i wszystkie poboczne wątki Very.` | E01 nie zawiera postaci Idy (brak w SC) | dotyczy E02; informacyjnie |
 | RD-H08 | `ADR L7` `Załoga Ares IV = 55 osób` | E01 nie podaje liczby zalogi; sprzecznosc zrodel E03: `UKS L11` `Liczebność załogi Ares IV — 6 czy 55?` | E03 poza zakresem (ECHO-005); informacyjnie |
+
+### 1.5 Decyzje ECHO-050..070 i ich skutek dla rejestru (stan na 2026-12-05)
+
+Zasada czytania wpisow: status ROZSTRZYGNIETA opiera sie na slowach wlasciciela (pole "Cytat" we wpisie ECHO) i na tresci wpisu. Fragmenty oznaczone we wpisie jako ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem) sa cytowane jako odczyty, nie jako odpowiedzi wlasciciela (tak samo jak ECHO-044). Litery odpowiedzi wlasciciela ("1a", "11a") sa literami jego listy pytan; karty rejestru nazywaja wlasciwy wariant (A, B, C) albo "odpowiedz wlasna". Wykonanie zmian w scenariuszach E01 i E02 (ECHO-070) nie jest dzielem tego rejestru. Pozycje, do ktorych wlasciciel sie nie odniosl, zostaja OTWARTE (DEC L78: otwarte nadal m.in. Piotr, Michal, Dabrowski maz lub partner, rok terazniejszosci, Marta i Aga, logika Sceny 15, instytucje, kolejnosc poczatku, zakonczenie).
+
+| ECHO | Odpowiedz wlasciciela (cytat) | Pozycje rejestru i sek. 8 | Stan pozycji po wpisie | Granice (czego wpis nie rozstrzyga) |
+|---|---|---|---|---|
+| ECHO-050 | `DEC L56` `Cytat: "1a"` (Aga w E02 sc. 3 rozpoznaje oboje rodzicow) | RD-K02; AN2 D-02 (sek. 8) | AN2 D-02 ROZSTRZYGNIETA (wariant A); RD-K02 OTWARTA, czesciowo rozstrzygnieta (nota i obsada) | podobienstwo Very i Agi (wariant B karty) i konkretne zmiany tekstu: tabela zmian (ZERO-KANON-001), nie rejestr |
+| ECHO-051 | `DEC L57` `Cytat: "2a"` (jedna os czasu Very i Agi; P2 Vera 35 lat, P3 Vera 49 lat) | RD-K12 (kontekst) | RD-K12 OTWARTA (kontekst) | rok bezwzgledny zalezy od roku terazniejszosci, ktory nie jest rozstrzygniety (odczyt Orkiestratora w tym wpisie) |
+| ECHO-052 | `DEC L58` `Cytat: "3b"` (Wolska = Anna, 51 lat) | RD-K24; AN2 D-03 | ROZSTRZYGNIETA (wariant B); AN2 D-03 ROZSTRZYGNIETA | konsekwencja dla generalicy Sowy nie jest wymieniona; funkcja Wolskiej wg E03, o ile E03 ja okresla |
+| ECHO-053 | `DEC L59` `Cytat: "4a"` (Pawel umiera T0 04:14; Dabrowski z ujeciem z Vera) | RD-K06, RD-K07, RD-K23 | RD-K06 (wariant B) i RD-K07 (wariant A) ROZSTRZYGNIETE; RD-K23 OTWARTA (kontekst) | tresc ujecia Dabrowskiego z Vera (nowy element, WYPELNIENIE wg odczytu Orkiestratora) |
+| ECHO-054 | `DEC L60` `Cytat: "5a"` (przebudowa montazy 1 i 7 w E02) | AN2 D-08 (sek. 8) | AN2 D-08 ROZSTRZYGNIETA (wariant A); brak pozycji E01 | E02 poza zakresem pakietu E01 |
+| ECHO-055 | `DEC L61` `Cytat: "a"` (prolog E02 = T+9 ze zdaniem o zgubionym kursie) | AN2 D-05; RD-K14 (czesc) | ROZSTRZYGNIETA wg odczytu Orkiestratora (litera "a" bez numeru, odczyt: `DEC L61` `odpowiedz "a" bez numeru czytam jako 6A`); RD-K14 OTWARTA, czesciowo rozstrzygnieta | logika sc. 15 w E01 pozostaje otwarta |
+| ECHO-056 | `DEC L62` `Cytat: "7a"` (zasada "bez mezczyzn" w E02 absolutna) | AN2 D-06 (sek. 8) | AN2 D-06 ROZSTRZYGNIETA (wariant A) | E02 poza zakresem; wyjatki: zmarli z E01 i zdjecia (wg wpisu) |
+| ECHO-057 | `DEC L63` `Cytat: "8a"` (telefon satelitarny: w E02 "oddzwonie rano", przyjecie w E03) | AN2 D-10 (sek. 8) | AN2 D-10 ROZSTRZYGNIETA (wariant A) | E03 poza zakresem (ECHO-005) |
+| ECHO-058 | `DEC L64` `Cytat: "9a"` (E01 = 60 min z czolowka i Scena 15) | RD-P01, RD-K14 (czesc); PL D1 (czesc E01) | RD-P01 ROZSTRZYGNIETA (wariant A); RD-K14 OTWARTA, czesciowo rozstrzygnieta | metraz E02: wpis mowi tylko `DEC L64` `E02 po ECHO`; faktyczny metraz E01 wynika z plikow scen (odczyt Orkiestratora) |
+| ECHO-059 | `DEC L65` `10 wariant a + b będziemy realizować ujęcia zarówno w jednym jak i w drugim stylu` | RD-P28 (kontekst); pytanie o styl nie ma karty w rejestrze | RD-P28 OTWARTA (kontekst) | ostateczny wybor stylu to pozniejsza decyzja wlasciciela |
+| ECHO-060 | `DEC L66` `Cytat: "11a"` (Karolina: ciemne wlosy do ramion, zielona kurtka) | RD-K16, RD-K27 | RD-K16 ROZSTRZYGNIETA (wariant A); RD-K27 OTWARTA, czesciowo rozstrzygnieta | plan kostiumow per scena i dzien |
+| ECHO-061 | `DEC L67` `12a - Wypełnienia sam przygotowujesz, nie pytasz się mnie.` | RD-P21, RD-P22, RD-P23 | wszystkie trzy ROZSTRZYGNIETE (odpowiedz wlasna) | kto kontroluje wypelnienia poza wlascicielem: wpis tego nie okresla |
+| ECHO-062 | `DEC L68` `Cidens może się połączyć z Eleven Labs i tak będziemy to generować, więc pytanie bezzasadne.` (pyt. 13 uchylone) | RD-P04, RD-P15 (kontekst) | RD-P04 i RD-P15 OTWARTE (kontekst) | szczegoly techniczne audio: NIEPOTWIERDZONE (wg wpisu do testu zerowego) |
+| ECHO-063 | `DEC L69` `Cytat: "14a"` (RESEARCH-004 przed PROCES-004) | brak pozycji rejestru (kolejnosc tematow) | bez wplywu na statusy | filtry tresci i prawa (RD-K15, RD-P11, RD-P15, RD-P19) zaleza od wynikow tematu ECHO-023, ktore nie sa wejsciem rejestru |
+| ECHO-064 | `DEC L70` `Cytat: "15a"` (warstwa wykonania aktorskiego jako osobne tematy UJECIA-006b..011b) | brak pozycji rejestru | bez wplywu na statusy | rozwija ECHO-047 dla plikow ujec |
+| ECHO-065 | `DEC L71` `Tak, zatwierdzam rundę dla tych pięciu` | caly rejestr (aktualizacja o ECHO-050..064 wg zakresu wpisu) | podstawa tej aktualizacji | zakres: poprawki wskazanych zarzutow; bez dalszych rund |
+| ECHO-066 | `DEC L72` `musze zobaczyć, jak krok po kroku spiąć Seedance 2.5 z Lip Sync w ElevenLabs? Tak` | RD-P04 (kontekst) | RD-P04 OTWARTA (kontekst) | `DEC L72` `wybor sciezki pozostaje Twoj` |
+| ECHO-067, ECHO-068 | zlecenie instrukcji audio ElevenLabs dla E01 i wymog pola KONTEKST dla glosu (`DEC L74` `Instrukcje do głosu muszą zawierać wszystkie elementy związane z kontekstem`) | brak pozycji rejestru | bez wplywu na statusy | nie wybiera glosow z biblioteki ani nie zaklada kont (wg wpisu ECHO-067) |
+| ECHO-069 | `DEC L75` `każ Claude Code napisać lokalny skrypt Pythona na czystym REST API (Podejście 2)` | RD-P12 | ROZSTRZYGNIETA (wariant A) | miejsce pierwszego uruchomienia; konto i klucze po stronie wlasciciela |
+| ECHO-070 | `DEC L76` `Przygotuj dopiero, jak wprowadzisz wszystkie zmiany, które wcześniej były w pytaniach` | brak pozycji rejestru (kolejnosc i zgoda na edycje scenariuszy E01 i E02 przez ZERO-KANON-002) | bez wplywu na statusy | E03 pozostaje nietkniety (ECHO-005) |
+
+Tabela pozycji, ktorych status sie zmienil, i liczniki: sek. 2.1. Pozycje rozstrzygniete maja w karcie pole "Rozstrzygniecie" z cytatem i wybranym wariantem; pozycje czesciowo rozstrzygniete lub z kontekstem ECHO maja pole "Decyzje ECHO dotykajace pozycji".
+
 
 ---
 
 ## 2. Indeks zbiorczy, kolejnosc rozstrzygania i mapowanie zrodel
 
-Rejestr laczy w jedna liste wszystkie otwarte decyzje z: ANALIZA-001 (D-01..D-15), ANALIZA-003 (Q1..Q31, pola Decyzja R-01..R-67 oraz luki L-02 i L-03), PLAN_WDROZENIA (D1-D16), ZERO-PROD-002 (P-1..P-11 i sek. 7), konsultacji scenariuszowej (UKS), przegladu 2026-11-27 (PRZ sek. 11) oraz ANALIZA-002 (D-01..D-17, dla E02, informacyjnie, sek. 8). Pozycje powtarzajace sie w kilku zrodlach sa scalone w jedna z numerem RD. Pozycje z kartami: RD-K02..RD-K32 (kanon), RD-P01..RD-P29 (produkt; RD-P21..P23 w sek. 6); RD-K01 (ECHO-020) i RD-P27 (ECHO-048) sa rozstrzygniete (indeks 2.1 podaje ich status). Pozycje RD-K32 (AN3 Q31, R-10) i RD-P29 (AN3 Q23, R-67) odpowiadaja pytaniom AN3 Q21..Q31, ktorych wczesniejsza wersja rejestru nie obejmowala. Dla kazdej karty: pytanie, kontekst z cytatami, warianty A/B/C po dwa plusy i dwa minusy (PROPOZYCJE), wplyw na pakiet i klipy, status, kolejnosc.
+Rejestr laczy w jedna liste wszystkie otwarte decyzje z: ANALIZA-001 (D-01..D-15), ANALIZA-003 (Q1..Q31, pola Decyzja R-01..R-67 oraz luki L-02 i L-03), PLAN_WDROZENIA (D1-D16), ZERO-PROD-002 (P-1..P-11 i sek. 7), konsultacji scenariuszowej (UKS), przegladu 2026-11-27 (PRZ sek. 11) oraz ANALIZA-002 (D-01..D-17, dla E02, informacyjnie, sek. 8). Pozycje powtarzajace sie w kilku zrodlach sa scalone w jedna z numerem RD. Pozycje z kartami: RD-K02..RD-K32 (kanon), RD-P01..RD-P29 (produkt; RD-P21..P23 w sek. 6); pozycje rozstrzygniete wpisami ECHO (RD-K01, RD-P27 oraz dalsze, sek. 1.5) maja status ROZSTRZYGNIETA w indeksie 2.1 i w kartach, nie maja numeru w sek. 2.2 ani pytania w sek. 9. Pozycje RD-K32 (AN3 Q31, R-10) i RD-P29 (AN3 Q23, R-67) odpowiadaja pytaniom AN3 Q21..Q31, ktorych wczesniejsza wersja rejestru nie obejmowala. Dla kazdej karty: pytanie, kontekst z cytatami, warianty A/B/C po dwa plusy i dwa minusy (PROPOZYCJE), wplyw na pakiet i klipy, status, kolejnosc. Karty pozycji rozstrzygnietych po 2026-12-03 zachowuja pelna tresc i maja dodatkowo pola "Rozstrzygniecie" i "Co zostaje otwarte".
 
 ### 2.1 Indeks zbiorczy (wszystkie pozycje)
+
+Liczniki statusow (wyliczone z kolumny "Status" ponizszego indeksu; ta sama liczba pozycji OTWARTA ma numer w sek. 2.2 i pytanie w sek. 9; ustalenia archiwalne RD-H01..RD-H08 z sek. 1.4 nie sa liczone):
+
+| Status | Liczba | Pozycje |
+|---|---|---|
+| wszystkie pozycje z kartami | 61 | RD-K01..RD-K32 i RD-P01..RD-P29 |
+| ROZSTRZYGNIETA | 11 | RD-K01, RD-K06, RD-K07, RD-K16, RD-K24, RD-P01, RD-P12, RD-P21, RD-P22, RD-P23, RD-P27 |
+| OTWARTA (razem) | 50 | wszystkie pozostale |
+| w tym OTWARTA, czesciowo rozstrzygnieta | 3 | RD-K02, RD-K14, RD-K27 |
+| w tym OTWARTA, z kontekstem ECHO bez rozstrzygniecia | 5 | RD-K12, RD-K23, RD-P04, RD-P15, RD-P28 |
+| w tym OTWARTA, bez zmian | 42 | pozostale |
+
+Rozstrzygniete przed 2026-12-05: RD-K01 (ECHO-020), RD-P27 (ECHO-048); rozstrzygniete wpisami ECHO-050..070: RD-K06, RD-K07, RD-K16, RD-K24, RD-P01, RD-P12, RD-P21, RD-P22, RD-P23 (sek. 1.5).
 
 | ID | Typ | Pytanie (skrot) | Status | Poziom zaleznosci | Kolejnosc | Zrodla (odpowiedniki) | Karta |
 |---|---|---|---|---|---|---|---|
 | RD-K01 | KANON | Czy widz wie w E01, ze Aga jest corka Very? | ROZSTRZYGNIETA (ECHO-020) | - | - (podjeta) | AN1 D-01, PL D10, AN2 D-01 | sek. 1 |
-| RD-K02 | KANON | Jak E01 ma zrealizowac ECHO-020 (widz wie od E01, ze Vera jest matka Agi, a Aga jeszcze nie): co z nota i obsada, ktore mowia odwrotnie, i czy wsad ... | OTWARTA | 0 | 7 | AN1 E01-01, E01-14, E01-32 (D-01 rozstrzygnieta ECHO-020); ... | sek. 3 |
+| RD-K02 | KANON | Jak E01 ma zrealizowac ECHO-020 (widz wie od E01, ze Vera jest matka Agi, a Aga jeszcze nie): co z nota i obsada, ktore mowia odwrotnie, i czy wsad ... | OTWARTA (czesc: ECHO-050) | 0 | 4 | AN1 E01-01, E01-14, E01-32 (D-01 rozstrzygnieta ECHO-020); ... | sek. 3 |
 | RD-K03 | KANON | Kiedy zaczyna sie milczenie Ares IV w E01 (od T-11, od T0, czy awaria a potem zerwanie) i jak ma je liczyc E03? | OTWARTA | 0 | 1 | AN1 D-02, E01-02, E01-11; ... | sek. 3 |
-| RD-K04 | KANON | Co robi Vera w sc. 3 (niszczy ostatnia probke, rozsyla wirusa czy pozostaje to tajemnica) i jak wirus trafia z Oslo do Warszawy? | OTWARTA | 0 | 2 | AN1 D-03, E01-13, E01-24; ... | sek. 3 |
-| RD-K05 | KANON | Kiedy Vera i Marek zostali para: przed scena przy tablicy w P2 (dlugoletnie malzenstwo) czy w jej trakcie? | OTWARTA | 3 | 28 | AN1 D-04, E01-03; ... | sek. 3 |
-| RD-K06 | KANON | W ktorym dniu umiera Pawel: T-1 (jak jest) czy T0 o 04:14? | OTWARTA | 3 | 8 | AN1 D-05, E01-16, E01-04; ... | sek. 3 |
-| RD-K07 | KANON | Czy smierc Dabrowskiego ma ujecie lub sygnal w E01? | OTWARTA | 5 | 29 | AN1 D-06, E01-12; ... | sek. 3 |
-| RD-K08 | KANON | Czy Piotr ma w E01 imie lub twarz (w dialogu, na zdjeciu, oba, czy bez zmian)? | OTWARTA | 1 | 9 | AN1 D-07, E01-11, E01-34; ... | sek. 3 |
-| RD-K09 | KANON | Czy los Michala jest w E01 potwierdzony (niedopowiedzenie, ujecie ekranu telefonu, czy dopiero E02)? | OTWARTA | 2 | 30 | AN1 D-08, N-08; ... | sek. 3 |
-| RD-K10 | KANON | Jaka jest regula jezykowa Very i Agi w E01 (norweski, polski) i w jakim jezyku w klipie maja zabrzmiec kwestie norweskie i polskie kwestie Very w P1? | OTWARTA | 1 | 18 | AN1 D-10, E01-15; ... | sek. 3 |
-| RD-K11 | KANON | Czy Dabrowski jest bylym mezem czy bylym partnerem Very i jakie nazwisko nosi Aga? | OTWARTA | 0 | 31 | AN1 D-11, E01-39; ... | sek. 3 |
-| RD-K12 | KANON | Czy podajemy rok teraznosci (i tym samym epoke blokow przeszlosci), czy zostaje "bez roku"? | OTWARTA | 0 | 5 | AN1 D-12, E01-25, E01-26, N-09 | sek. 3 |
-| RD-K13 | KANON | Jakie jest zrodlo przyjazni Marty i Agi ("ze studiow", "z akademika", inne) i czy E01 ma ja czytelnie zasiac? | OTWARTA | 2 | 32 | AN1 D-13, E01-10, E01-40, E01-31; ... | sek. 3 |
-| RD-K14 | KANON | Jaka jest logika sc. 15 (T+8, stan zalogi gazowca) i czy sc. 15 wchodzi do E01 i do wsadu? | OTWARTA | 5 | 33 | AN1 D-14, E01-29, E01-17; ... | sek. 3 |
-| RD-K15 | KANON | Czy realne marki i instytucje (TVN, TVN24, CNN, WHO, ESA, PSE, Szpital Bielanski, UW, Gazoport Swinoujscie) zostaja, czy zastepujemy je fikcyjnymi? | OTWARTA | 0 | 12 | AN1 D-15, E01-23, E01-28, E01-45; ... | sek. 3 |
-| RD-K16 | KANON | Jakie wlosy (kolor, dlugosc, fryzura) ma Karolina w calym E01: jasne czy ciemnobrazowe do ramion? | OTWARTA | 0 | 10 | AN3 Q1, R-07, L-01; ... | sek. 3 |
-| RD-K17 | KANON | Czy dinozaur na swetrze Michala ma okulary i jaki ma kolor? | OTWARTA | 0 | 11 | AN3 Q2, R-09; ... | sek. 3 |
-| RD-K18 | KANON | Ktora kolejnosc obowiazuje na poczatku odcinka: sc. 2, P1, sc. 3 (scenariusz) czy sc. 2, sc. 3, P1 (materialy produkcyjne)? | OTWARTA | 2 | 22 | AN3 Q9, R-02; ... | sek. 3 |
-| RD-K19 | KANON | Jak konczy sie odcinek: wedlug scenariusza (Aga "To niemozliwe", Vera, czern, sc. 15) czy wedlug noty (Marta z zolta teczka i zdjeciem Piotra, Aga ... | OTWARTA | 4 | 13 | AN3 Q10, R-26, R-28; ... | sek. 3 |
-| RD-K20 | KANON | Jaki stroj i wyglad ma Marta (bluza PSE, marynarka, "mundur") i Vera w kazdej epoce? | OTWARTA | 1 | 17 | AN3 Q15, R-11, R-12, L-01 | sek. 3 |
-| RD-K21 | KANON | Gdzie lezy sweter w sc. 10 i 14: na krzesle czy na fotelu, i czy to "pokoj" czy "mieszkanie" Karoliny? | OTWARTA | 1 | 23 | AN3 Q16, R-13, L-02; ... | sek. 3 |
-| RD-K22 | KANON | Czy kolega z PSE w sc. 11 nadal ma sie nazywac "Marek" (zmiana imienia to zmiana kwestii)? | OTWARTA | 0 | 34 | AN3 Q17, R-59; ... | sek. 3 |
-| RD-K23 | KANON | Czy porzadkujemy os T w E01 (trzy cofniecia kolejnosci i SMS-y Michala), przestawiajac segmenty, zmieniajac etykiety, czy zostawiamy jak jest? | OTWARTA | 2 | 4 | AN1 E01-08, E01-07, N-04, E01-06, N-06 (kolejnosc poprawek: AN1 f1 krok 2-3; bez numeru D); ... | sek. 3 |
-| RD-K24 | KANON | Jakie imie i wiek ma Wolska (E01 pokazuje tylko "Wicepremier Wolska", bez imienia i bez zblizenia twarzy)? | OTWARTA | 0 | 35 | PL D4, sek. 4B; ... | sek. 3 |
-| RD-K25 | KANON | Ile lat temu opublikowal Dabrowski artykul (ok. 12 czy 18) i co z liczba "pieciu plus trzynastu lat" w P4? | OTWARTA | 0 | 36 | PL D7; ... | sek. 3 |
-| RD-K26 | KANON | Co oznacza "dwie sekwencje genetyczne / To niemozliwe" w Zero Day i czy rozwijamy watek odpornosci ("ocalaly chlopiec")? | OTWARTA | 1 | 37 | PL D8; ... | sek. 3 |
-| RD-K27 | KANON | Jaki plan kostiumow ma Karolina per scena i dzien (sc. 1, sc. 9 w T-6, sc. 10 w T-5, sc. 14 w T0): jeden staly stroj, kostium zmienny w ... | OTWARTA | 4 | 38 | AN3 R-08, L-01; UAF L25; N02 L24; ... | sek. 3 |
-| RD-K28 | KANON | Jaki plan stanow mapy PSE na osi T przyjmujemy: wedlug scenariusza (sc. 5: telebimy spokojne, bez zmiany mapy) czy wedlug U03 i U05 (sc. 5: ... | OTWARTA | 4 | 39 | AN3 R-50, R-51, L-06; U03 L64; U05 L68-L72; ... | sek. 3 |
-| RD-K29 | KANON | Czy przypis o V. Strand w artykule Dabrowskiego ma miec jedno brzmienie w calym E01, czy zostaja dwa rozne brzmienia w dwoch scenach (sc. 8 ... | OTWARTA | 0 | 40 | AN3 R-54; AN1 E01-27; U05 L77; SC L819, L889; ... | sek. 3 |
-| RD-K30 | KANON | Ktory dzien osi T maja sceny 1 i 2 (SC nie podaje T; beaty dopisuja T-14) i czy potwierdzamy go jako dzien sc. 1-2? | OTWARTA | 3 | 19 | AN3 R-62; AN1 N-10; SC L12, L63, L127; ... | sek. 3 |
-| RD-K31 | KANON | Czy mieszkanie Very i Marka w P2 (ok. 11 lat po przyjezdzie) i w P3 (ok. 25 lat po przyjezdzie) to jedno mieszkanie pokazane w dwoch ... | OTWARTA | 0 | 41 | AN3 L-02; SC L428, L495, L612, L634; ... | sek. 3 |
-| RD-K32 | KANON | Czy nazwisko Michala w materialach ma byc zgodne z SC (Zawadzki), czy zmiana nazwiska jest zamierzona (N02: Wisniewski)? | OTWARTA | 0 | 42 | AN3 Q31, R-10 | sek. 3 |
-| RD-P01 | PRODUKT | Jaki jest docelowy metraz E01 (60, 65 czy 52-55 min, z czolowka czy bez) i czy sc. 15 miesci sie w nim? | OTWARTA | 1 | 3 | AN1 D-09, E01-30, sek. d4; ... | sek. 4 |
-| RD-P02 | PRODUKT | Ktora wersja Sceny 1 jest baza produkcji i jaki jest jej metraz (75 s z PROD-002, ok. 210 s z SC, 84 s z rozpiski)? | OTWARTA | 3 | 24 | AN3 Q3, R-34, R-40; ... | sek. 4 |
-| RD-P03 | PRODUKT | Czy regula audio to "dwie warstwy" (w klipie dialog, ambient i efekty bez muzyki, muzyka w montazu) i czy dopuszczamy muzyke diegetyczna (kawiarnia, ... | OTWARTA | 0 | 14 | AN3 Q4, R-21, R-22, R-24, R-43, R-57, L-11; ... | sek. 4 |
-| RD-P04 | PRODUKT | Jaka strategia dialogow przy polskim glosie powstajacym poza modelem (ECHO-048): ruch ust w klipie wg angielskiej kwestii z promptu i dopasowanie w ... | OTWARTA | 2 | 25 | AN3 Q5, L-05; ... | sek. 4 |
-| RD-P05 | PRODUKT | Czy w jednym klipie Seedance 2.5 moze mowic kilka osob kolejno (jedna naraz), czy zostaje zasada "jedna osoba na klip"? | OTWARTA | 1 | 43 | AN3 Q7, R-35; ... | sek. 4 |
-| RD-P06 | PRODUKT | Jaki rytm i czas ma montaz Zero Day (3-4 s, 5 s czy ok. 7 s na ujecie) i jak konczy sie muzyka sc. 14? | OTWARTA | 5 | 20 | AN3 Q12, R-24, R-25; ... | sek. 4 |
-| RD-P07 | PRODUKT | Jaki typ i czas maja oba czarne ekrany sc. 14 (ciecie czy fade; ile ms)? | OTWARTA | 6 | 44 | AN3 Q13, R-27, L-08; ... | sek. 4 |
-| RD-P08 | PRODUKT | Gdzie realizujemy napisy T i P1-P4, paski TV, SMS-y i ekrany: w montazu czy w obrazie, i po polsku? | OTWARTA | 1 | 15 | AN3 Q14, R-45, L-10; ... | sek. 4 |
-| RD-P09 | PRODUKT | Jaka tolerancje czasu (ms) uznajemy przy weryfikacji klipu i jakie tempo mowy PL i EN przyjmujemy do osi? | OTWARTA | 2 | 45 | AN3 Q18, L-09, R-18; ... | sek. 4 |
-| RD-P10 | PRODUKT | Wariant i rozdzielczosc: Seedance 2.5 (4-30 s, do 4k, klatka koncowa, do 30 obrazow referencyjnych) czy Seedance 2.5 flash (4-30 s, maks. 720p, do 10 ... | OTWARTA | 1 | 46 | AN3 Q19, R-29, R-33, L-04, L-15; ... | sek. 4 |
-| RD-P11 | PRODUKT | Czy przed pelnym wsadem robimy test scen ryzykownych dla filtrow tresci (wysypka, martwi marynarze, laboratorium z fiolka, marki)? | OTWARTA | 0 | 26 | AN3 Q20, L-17; ... | sek. 4 |
-| RD-P12 | PRODUKT | Jaka droga uruchomienia Seedance 2.5: API BytePlus ModelArk (klucz API), oficjalne CLI arkcli, czy serwer MCP spoza dostawcy? | OTWARTA | 1 | 47 | ECHO-037 pkt 4 (zasada: droge wybiera wlasciciel); ... | sek. 4 |
-| RD-P13 | PRODUKT | Jaki jest kanal i model wydania serialu (platforma, odcinki co tydzien czy calosc, pokaz zamkniety)? | OTWARTA | 0 | 48 | PL D16, F7; ... | sek. 4 |
-| RD-P14 | PRODUKT | Jak traktujemy siatke klatek 24 fps (41,667 ms na klatke) wobec osi czasu w ms: os w ms zaokraglona do klatek, os w ms jako plan z kontrola na ... | OTWARTA | 1 | 27 | P2 P-9, sek. 1 i sek. 6 krok 2; ... | sek. 4 |
-| RD-P15 | PRODUKT | Skad biora sie obrazy referencyjne postaci (reference_image), plansze tla i probki glosu, skoro w repozytorium nie ma zadnych obrazow ani nagran? | OTWARTA | 2 | 21 | P2 sek. 3 i sek. 7 poz. 1, 2, 3; ... | sek. 4 |
-| RD-P16 | PRODUKT | Jak zapewnic ciaglosc postaci i kadru miedzy klipami: klatka startowa (i koncowa) bez obrazow referencyjnych, obrazy referencyjne (reference_image) ... | OTWARTA | 3 | 49 | P2 P-3, sek. 3 (Kxx_last_frame.png); ... | sek. 4 |
-| RD-P17 | PRODUKT | Jak realizujemy glos Marty w Scenie 1 (kwestie L08 i L10 przez telefon): glos w klipie z referencja barwy, cisza w klipie i glos w montazu, czy glos ... | OTWARTA | 3 | 50 | P2 P-4, sek. 3 (VOICE_MARTA); ... | sek. 4 |
-| RD-P18 | PRODUKT | Jak dlugi ma byc insert swetra w Scenie 1: 4 s (pelny klip, minimum Seedance 2.5), 2 s (przyciety w montazu) czy usuniety? | OTWARTA | 1 | 51 | P2 P-6, T3; ... | sek. 4 |
-| RD-P19 | PRODUKT | Jakie jest zrodlo muzyki (kompozytor, biblioteka z licencja komercyjna, generator z licencja) dla warstwy montazu? | OTWARTA | 6 | 52 | PL D14, F5; ... | sek. 4 |
-| RD-P20 | PRODUKT | Czy przed pelnym wsadem robimy test zerowy (jeden klip) i czy test obejmuje tylko Seedance 2.5, czy tez wariant 2.5 flash? | OTWARTA | 0 | 6 | PL D2 (czesc: zakres testu), D3 (czesc: test); ... | sek. 4 |
-| RD-P21 | PRODUKT | Czy dopuszczamy kadry uzupelniajace spoza scenariusza (establishing, detale, kadry przejsciowe, puste kadry, atmosfera, przebitki)? | OTWARTA | 2 | 16 | ECHO-041; ... | sek. 6 |
-| RD-P22 | PRODUKT | W jakiej ilosci dopuszczamy kadry uzupelniajace spoza scenariusza (limit na sekwencje, na minute ekranowa, czy limit czasu)? | OTWARTA | 3 | 53 | ECHO-041; ... | sek. 6 |
-| RD-P23 | PRODUKT | Kto zatwierdza kadry uzupelniajace spoza scenariusza: wlasciciel kazdy, wlasciciel katalog a kontrola jakosci pojedyncze, czy operator pakietu te ... | OTWARTA | 3 | 54 | ECHO-041; ... | sek. 6 |
-| RD-P24 | PRODUKT | Czy Karolina ma w Scenie 1 plecak (lub torbe)? | OTWARTA | 1 | 55 | P2 sek. 7 poz. 10; ... | sek. 4 |
-| RD-P25 | PRODUKT | Czy tytul "ZERO" pojawia sie w Scenie 1 (w montazu na K01 w 6000-8000 ms albo na poczatku K02), czy tylko w czolowce odcinka? | OTWARTA | 4 | 56 | P2 P-7, T9, E014-E019; AN3 R-41; PL D12; ... | sek. 4 |
-| RD-P26 | PRODUKT | Jaka muzyka w Scenie 1: brak muzyki w calej scenie (tylko ambient), muzyka "ciepla, ambientowa, miejska" w montazu, czy tylko diegetyczna ... | OTWARTA | 1 | 57 | P2 P-8, sek. 7 poz. 13; AN3 R-21, R-43, R-57; SC L65; ... | sek. 4 |
+| RD-K04 | KANON | Co robi Vera w sc. 3 (niszczy ostatnia probke, rozsyla wirusa czy pozostaje to tajemnica) i jak wirus trafia z Oslo do Warszawy? | OTWARTA | 0 | 6 | AN1 D-03, E01-13, E01-24; ... | sek. 3 |
+| RD-K05 | KANON | Kiedy Vera i Marek zostali para: przed scena przy tablicy w P2 (dlugoletnie malzenstwo) czy w jej trakcie? | OTWARTA | 1 | 24 | AN1 D-04, E01-03; ... | sek. 3 |
+| RD-K06 | KANON | W ktorym dniu umiera Pawel: T-1 (jak jest) czy T0 o 04:14? | ROZSTRZYGNIETA (ECHO-053) | - | - (podjeta) | AN1 D-05, E01-16, E01-04; ... | sek. 3 |
+| RD-K07 | KANON | Czy smierc Dabrowskiego ma ujecie lub sygnal w E01? | ROZSTRZYGNIETA (ECHO-053) | - | - (podjeta) | AN1 D-06, E01-12; ... | sek. 3 |
+| RD-K08 | KANON | Czy Piotr ma w E01 imie lub twarz (w dialogu, na zdjeciu, oba, czy bez zmian)? | OTWARTA | 1 | 7 | AN1 D-07, E01-11, E01-34; ... | sek. 3 |
+| RD-K09 | KANON | Czy los Michala jest w E01 potwierdzony (niedopowiedzenie, ujecie ekranu telefonu, czy dopiero E02)? | OTWARTA | 2 | 25 | AN1 D-08, N-08; ... | sek. 3 |
+| RD-K10 | KANON | Jaka jest regula jezykowa Very i Agi w E01 (norweski, polski) i w jakim jezyku w klipie maja zabrzmiec kwestie norweskie i polskie kwestie Very w P1? | OTWARTA | 1 | 14 | AN1 D-10, E01-15; ... | sek. 3 |
+| RD-K11 | KANON | Czy Dabrowski jest bylym mezem czy bylym partnerem Very i jakie nazwisko nosi Aga? | OTWARTA | 0 | 26 | AN1 D-11, E01-39; ... | sek. 3 |
+| RD-K12 | KANON | Czy podajemy rok teraznosci (i tym samym epoke blokow przeszlosci), czy zostaje "bez roku"? | OTWARTA (kontekst: ECHO-051) | 0 | 2 | AN1 D-12, E01-25, E01-26, N-09 | sek. 3 |
+| RD-K13 | KANON | Jakie jest zrodlo przyjazni Marty i Agi ("ze studiow", "z akademika", inne) i czy E01 ma ja czytelnie zasiac? | OTWARTA | 2 | 27 | AN1 D-13, E01-10, E01-40, E01-31; ... | sek. 3 |
+| RD-K14 | KANON | Jaka jest logika sc. 15 (T+8, stan zalogi gazowca) i czy sc. 15 wchodzi do E01 i do wsadu? | OTWARTA (czesc: ECHO-055, ECHO-058) | 3 | 28 | AN1 D-14, E01-29, E01-17; ... | sek. 3 |
+| RD-K15 | KANON | Czy realne marki i instytucje (TVN, TVN24, CNN, WHO, ESA, PSE, Szpital Bielanski, UW, Gazoport Swinoujscie) zostaja, czy zastepujemy je fikcyjnymi? | OTWARTA | 0 | 8 | AN1 D-15, E01-23, E01-28, E01-45; ... | sek. 3 |
+| RD-K16 | KANON | Jakie wlosy (kolor, dlugosc, fryzura) ma Karolina w calym E01: jasne czy ciemnobrazowe do ramion? | ROZSTRZYGNIETA (ECHO-060) | - | - (podjeta) | AN3 Q1, R-07, L-01; ... | sek. 3 |
+| RD-K17 | KANON | Czy dinozaur na swetrze Michala ma okulary i jaki ma kolor? | OTWARTA | 0 | 5 | AN3 Q2, R-09; ... | sek. 3 |
+| RD-K18 | KANON | Ktora kolejnosc obowiazuje na poczatku odcinka: sc. 2, P1, sc. 3 (scenariusz) czy sc. 2, sc. 3, P1 (materialy produkcyjne)? | OTWARTA | 0 | 18 | AN3 Q9, R-02; ... | sek. 3 |
+| RD-K19 | KANON | Jak konczy sie odcinek: wedlug scenariusza (Aga "To niemozliwe", Vera, czern, sc. 15) czy wedlug noty (Marta z zolta teczka i zdjeciem Piotra, Aga ... | OTWARTA | 2 | 9 | AN3 Q10, R-26, R-28; ... | sek. 3 |
+| RD-K20 | KANON | Jaki stroj i wyglad ma Marta (bluza PSE, marynarka, "mundur") i Vera w kazdej epoce? | OTWARTA | 1 | 12 | AN3 Q15, R-11, R-12, L-01 | sek. 3 |
+| RD-K21 | KANON | Gdzie lezy sweter w sc. 10 i 14: na krzesle czy na fotelu, i czy to "pokoj" czy "mieszkanie" Karoliny? | OTWARTA | 1 | 19 | AN3 Q16, R-13, L-02; ... | sek. 3 |
+| RD-K22 | KANON | Czy kolega z PSE w sc. 11 nadal ma sie nazywac "Marek" (zmiana imienia to zmiana kwestii)? | OTWARTA | 0 | 29 | AN3 Q17, R-59; ... | sek. 3 |
+| RD-K23 | KANON | Czy porzadkujemy os T w E01 (trzy cofniecia kolejnosci i SMS-y Michala), przestawiajac segmenty, zmieniajac etykiety, czy zostawiamy jak jest? | OTWARTA (kontekst: ECHO-053) | 1 | 13 | AN1 E01-08, E01-07, N-04, E01-06, N-06 (kolejnosc poprawek: AN1 f1 krok 2-3; bez numeru D); ... | sek. 3 |
+| RD-K24 | KANON | Jakie imie i wiek ma Wolska (E01 pokazuje tylko "Wicepremier Wolska", bez imienia i bez zblizenia twarzy)? | ROZSTRZYGNIETA (ECHO-052) | - | - (podjeta) | PL D4, sek. 4B; ... | sek. 3 |
+| RD-K25 | KANON | Ile lat temu opublikowal Dabrowski artykul (ok. 12 czy 18) i co z liczba "pieciu plus trzynastu lat" w P4? | OTWARTA | 0 | 30 | PL D7; ... | sek. 3 |
+| RD-K26 | KANON | Co oznacza "dwie sekwencje genetyczne / To niemozliwe" w Zero Day i czy rozwijamy watek odpornosci ("ocalaly chlopiec")? | OTWARTA | 1 | 31 | PL D8; ... | sek. 3 |
+| RD-K27 | KANON | Jaki plan kostiumow ma Karolina per scena i dzien (sc. 1, sc. 9 w T-6, sc. 10 w T-5, sc. 14 w T0): jeden staly stroj, kostium zmienny w ... | OTWARTA (czesc: ECHO-060) | 3 | 32 | AN3 R-08, L-01; UAF L25; N02 L24; ... | sek. 3 |
+| RD-K28 | KANON | Jaki plan stanow mapy PSE na osi T przyjmujemy: wedlug scenariusza (sc. 5: telebimy spokojne, bez zmiany mapy) czy wedlug U03 i U05 (sc. 5: ... | OTWARTA | 3 | 33 | AN3 R-50, R-51, L-06; U03 L64; U05 L68-L72; ... | sek. 3 |
+| RD-K29 | KANON | Czy przypis o V. Strand w artykule Dabrowskiego ma miec jedno brzmienie w calym E01, czy zostaja dwa rozne brzmienia w dwoch scenach (sc. 8 ... | OTWARTA | 0 | 34 | AN3 R-54; AN1 E01-27; U05 L77; SC L819, L889; ... | sek. 3 |
+| RD-K30 | KANON | Ktory dzien osi T maja sceny 1 i 2 (SC nie podaje T; beaty dopisuja T-14) i czy potwierdzamy go jako dzien sc. 1-2? | OTWARTA | 2 | 15 | AN3 R-62; AN1 N-10; SC L12, L63, L127; ... | sek. 3 |
+| RD-K31 | KANON | Czy mieszkanie Very i Marka w P2 (ok. 11 lat po przyjezdzie) i w P3 (ok. 25 lat po przyjezdzie) to jedno mieszkanie pokazane w dwoch ... | OTWARTA | 0 | 35 | AN3 L-02; SC L428, L495, L612, L634; ... | sek. 3 |
+| RD-K32 | KANON | Czy nazwisko Michala w materialach ma byc zgodne z SC (Zawadzki), czy zmiana nazwiska jest zamierzona (N02: Wisniewski)? | OTWARTA | 0 | 36 | AN3 Q31, R-10 | sek. 3 |
+| RD-P01 | PRODUKT | Jaki jest docelowy metraz E01 (60, 65 czy 52-55 min, z czolowka czy bez) i czy sc. 15 miesci sie w nim? | ROZSTRZYGNIETA (ECHO-058) | - | - (podjeta) | AN1 D-09, E01-30, sek. d4; ... | sek. 4 |
+| RD-P02 | PRODUKT | Ktora wersja Sceny 1 jest baza produkcji i jaki jest jej metraz (75 s z PROD-002, ok. 210 s z SC, 84 s z rozpiski)? | OTWARTA | 0 | 20 | AN3 Q3, R-34, R-40; ... | sek. 4 |
+| RD-P03 | PRODUKT | Czy regula audio to "dwie warstwy" (w klipie dialog, ambient i efekty bez muzyki, muzyka w montazu) i czy dopuszczamy muzyke diegetyczna (kawiarnia, ... | OTWARTA | 0 | 10 | AN3 Q4, R-21, R-22, R-24, R-43, R-57, L-11; ... | sek. 4 |
+| RD-P04 | PRODUKT | Jaka strategia dialogow przy polskim glosie powstajacym poza modelem (ECHO-048): ruch ust w klipie wg angielskiej kwestii z promptu i dopasowanie w ... | OTWARTA (kontekst: ECHO-062, ECHO-066) | 2 | 21 | AN3 Q5, L-05; ... | sek. 4 |
+| RD-P05 | PRODUKT | Czy w jednym klipie Seedance 2.5 moze mowic kilka osob kolejno (jedna naraz), czy zostaje zasada "jedna osoba na klip"? | OTWARTA | 1 | 37 | AN3 Q7, R-35; ... | sek. 4 |
+| RD-P06 | PRODUKT | Jaki rytm i czas ma montaz Zero Day (3-4 s, 5 s czy ok. 7 s na ujecie) i jak konczy sie muzyka sc. 14? | OTWARTA | 3 | 16 | AN3 Q12, R-24, R-25; ... | sek. 4 |
+| RD-P07 | PRODUKT | Jaki typ i czas maja oba czarne ekrany sc. 14 (ciecie czy fade; ile ms)? | OTWARTA | 4 | 38 | AN3 Q13, R-27, L-08; ... | sek. 4 |
+| RD-P08 | PRODUKT | Gdzie realizujemy napisy T i P1-P4, paski TV, SMS-y i ekrany: w montazu czy w obrazie, i po polsku? | OTWARTA | 1 | 11 | AN3 Q14, R-45, L-10; ... | sek. 4 |
+| RD-P09 | PRODUKT | Jaka tolerancje czasu (ms) uznajemy przy weryfikacji klipu i jakie tempo mowy PL i EN przyjmujemy do osi? | OTWARTA | 2 | 39 | AN3 Q18, L-09, R-18; ... | sek. 4 |
+| RD-P10 | PRODUKT | Wariant i rozdzielczosc: Seedance 2.5 (4-30 s, do 4k, klatka koncowa, do 30 obrazow referencyjnych) czy Seedance 2.5 flash (4-30 s, maks. 720p, do 10 ... | OTWARTA | 1 | 40 | AN3 Q19, R-29, R-33, L-04, L-15; ... | sek. 4 |
+| RD-P11 | PRODUKT | Czy przed pelnym wsadem robimy test scen ryzykownych dla filtrow tresci (wysypka, martwi marynarze, laboratorium z fiolka, marki)? | OTWARTA | 0 | 22 | AN3 Q20, L-17; ... | sek. 4 |
+| RD-P12 | PRODUKT | Jaka droga uruchomienia Seedance 2.5: API BytePlus ModelArk (klucz API), oficjalne CLI arkcli, czy serwer MCP spoza dostawcy? | ROZSTRZYGNIETA (ECHO-069) | - | - (podjeta) | ECHO-037 pkt 4 (zasada: droge wybiera wlasciciel); ... | sek. 4 |
+| RD-P13 | PRODUKT | Jaki jest kanal i model wydania serialu (platforma, odcinki co tydzien czy calosc, pokaz zamkniety)? | OTWARTA | 0 | 41 | PL D16, F7; ... | sek. 4 |
+| RD-P14 | PRODUKT | Jak traktujemy siatke klatek 24 fps (41,667 ms na klatke) wobec osi czasu w ms: os w ms zaokraglona do klatek, os w ms jako plan z kontrola na ... | OTWARTA | 1 | 23 | P2 P-9, sek. 1 i sek. 6 krok 2; ... | sek. 4 |
+| RD-P15 | PRODUKT | Skad biora sie obrazy referencyjne postaci (reference_image), plansze tla i probki glosu, skoro w repozytorium nie ma zadnych obrazow ani nagran? | OTWARTA (kontekst: ECHO-062) | 2 | 17 | P2 sek. 3 i sek. 7 poz. 1, 2, 3; ... | sek. 4 |
+| RD-P16 | PRODUKT | Jak zapewnic ciaglosc postaci i kadru miedzy klipami: klatka startowa (i koncowa) bez obrazow referencyjnych, obrazy referencyjne (reference_image) ... | OTWARTA | 3 | 42 | P2 P-3, sek. 3 (Kxx_last_frame.png); ... | sek. 4 |
+| RD-P17 | PRODUKT | Jak realizujemy glos Marty w Scenie 1 (kwestie L08 i L10 przez telefon): glos w klipie z referencja barwy, cisza w klipie i glos w montazu, czy glos ... | OTWARTA | 3 | 43 | P2 P-4, sek. 3 (VOICE_MARTA); ... | sek. 4 |
+| RD-P18 | PRODUKT | Jak dlugi ma byc insert swetra w Scenie 1: 4 s (pelny klip, minimum Seedance 2.5), 2 s (przyciety w montazu) czy usuniety? | OTWARTA | 1 | 44 | P2 P-6, T3; ... | sek. 4 |
+| RD-P19 | PRODUKT | Jakie jest zrodlo muzyki (kompozytor, biblioteka z licencja komercyjna, generator z licencja) dla warstwy montazu? | OTWARTA | 4 | 45 | PL D14, F5; ... | sek. 4 |
+| RD-P20 | PRODUKT | Czy przed pelnym wsadem robimy test zerowy (jeden klip) i czy test obejmuje tylko Seedance 2.5, czy tez wariant 2.5 flash? | OTWARTA | 0 | 3 | PL D2 (czesc: zakres testu), D3 (czesc: test); ... | sek. 4 |
+| RD-P21 | PRODUKT | Czy dopuszczamy kadry uzupelniajace spoza scenariusza (establishing, detale, kadry przejsciowe, puste kadry, atmosfera, przebitki)? | ROZSTRZYGNIETA (ECHO-061) | - | - (podjeta) | ECHO-041; ... | sek. 6 |
+| RD-P22 | PRODUKT | W jakiej ilosci dopuszczamy kadry uzupelniajace spoza scenariusza (limit na sekwencje, na minute ekranowa, czy limit czasu)? | ROZSTRZYGNIETA (ECHO-061) | - | - (podjeta) | ECHO-041; ... | sek. 6 |
+| RD-P23 | PRODUKT | Kto zatwierdza kadry uzupelniajace spoza scenariusza: wlasciciel kazdy, wlasciciel katalog a kontrola jakosci pojedyncze, czy operator pakietu te ... | ROZSTRZYGNIETA (ECHO-061) | - | - (podjeta) | ECHO-041; ... | sek. 6 |
+| RD-P24 | PRODUKT | Czy Karolina ma w Scenie 1 plecak (lub torbe)? | OTWARTA | 0 | 46 | P2 sek. 7 poz. 10; ... | sek. 4 |
+| RD-P25 | PRODUKT | Czy tytul "ZERO" pojawia sie w Scenie 1 (w montazu na K01 w 6000-8000 ms albo na poczatku K02), czy tylko w czolowce odcinka? | OTWARTA | 2 | 47 | P2 P-7, T9, E014-E019; AN3 R-41; PL D12; ... | sek. 4 |
+| RD-P26 | PRODUKT | Jaka muzyka w Scenie 1: brak muzyki w calej scenie (tylko ambient), muzyka "ciepla, ambientowa, miejska" w montazu, czy tylko diegetyczna ... | OTWARTA | 1 | 48 | P2 P-8, sek. 7 poz. 13; AN3 R-21, R-43, R-57; SC L65; ... | sek. 4 |
 | RD-P27 | PRODUKT | Ktore narzedzie jest narzedziem produkcyjnym (glownym) dla E01? | ROZSTRZYGNIETA (ECHO-048) | - | - (podjeta) | PL D2, L118; PRZ pyt. 8; ECHO-007, ECHO-027, ECHO-034, ECHO-037, ECHO-048 | sek. 4 |
-| RD-P28 | PRODUKT | Jak zatwierdzamy look serialu (paleta, swiatlo i korekcja barwna na osi T i w epokach): tabela proponowana w pakiecie, referencje looku od ... | OTWARTA | 0 | 58 | AN3 L-03; SC L13, L23, L66, L262; N01 L12, L14, L24; U03 L88; ... | sek. 4 |
-| RD-P29 | PRODUKT | Jak realizujemy wstawki medialne (T-10, T-7, T-5, T-1): pelny kadr 16:9 z grafika i paskiem dodawanymi w montazu, czy klip z ekranem telewizora w ... | OTWARTA | 2 | 59 | AN3 Q23, R-67, L-04, L-13; ... | sek. 4 |
+| RD-P28 | PRODUKT | Jak zatwierdzamy look serialu (paleta, swiatlo i korekcja barwna na osi T i w epokach): tabela proponowana w pakiecie, referencje looku od ... | OTWARTA (kontekst: ECHO-059) | 0 | 49 | AN3 L-03; SC L13, L23, L66, L262; N01 L12, L14, L24; U03 L88; ... | sek. 4 |
+| RD-P29 | PRODUKT | Jak realizujemy wstawki medialne (T-10, T-7, T-5, T-1): pelny kadr 16:9 z grafika i paskiem dodawanymi w montazu, czy klip z ekranem telewizora w ... | OTWARTA | 2 | 50 | AN3 Q23, R-67, L-04, L-13; ... | sek. 4 |
 
 ### 2.2 Kolejnosc rozstrzygania (PROPOZYCJA wynikajaca z zaleznosci, nie decyzja)
 
-Zasada kolejnosci (jedyna): numer w kolumnie "Kolejnosc" wynika wylacznie z pola "zalezy od" w tej tabeli i w kartach. Kazda pozycja stoi PO wszystkich pozycjach rejestru, od ktorych zalezy (sortowanie topologiczne); w obrebie pozycji dostepnych jako nastepne pierwsza jest ta, od ktorej zalezy (bezposrednio i posrednio) najwiecej innych pozycji, przy remisie kanon przed produktem i wedlug numeru RD. "Poziom zaleznosci" = 0, gdy pozycja nie zalezy od innej pozycji rejestru (mozna odpowiedziec od razu), a n = 1 + najwyzszy poziom pozycji, od ktorych zalezy. Relacja "powiazana z" jest miekka (odpowiedzi warto dac razem) i nie narzuca kolejnosci. Zaleznosci od ECHO, od tematow poza rejestrem (RESEARCH-004, E03, pilot) i od wlasciciela nie sa pozycjami rejestru i nie wchodza do numeracji; sa podane jako warunek zewnetrzny. Kolumna "blokuje" jest wyprowadzona z odwrocenia pol "zalezy od" (plus pliki pakietu, ktore czekaja na odpowiedz). Kontrola mechaniczna (skrypt w scratchpadzie sesji): dla kazdej pary (X zalezy od Y) numer Y jest mniejszy niz numer X, a numery kolejnosci nie powtarzaja sie i nie maja luk. Pozycje bez zaleznosci i bez pozycji zaleznych (poziom 0, nie blokuja niczego) stoja wg tej zasady na koncu. Pary, ktore w pierwszej wersji zalezaly od siebie nawzajem (RD-K16 i RD-P15; RD-K12 i RD-P08), maja jeden kierunek: RD-K16 przed RD-P15 (wyglad Karoliny jest wejsciem do referencji) oraz RD-K12 przed RD-P08 (decyzja o roku w kadrze jest wejsciem do decyzji o miejscu napisow); to PROPOZYCJA kolejnosci. Wlasciciel moze odpowiadac w dowolnej kolejnosci, ale odpowiedz na pozycje zalezna ma sens dopiero po odpowiedzi na te, od ktorych zalezy. Decyzje pojedynczo (PL sek. 5): kazda odpowiedz = wpis ECHO. Poprawki tekstu scenariusza wg kolejnosci AN1 f1 to osobny temat poprawek i nie sa podstawa numeracji tego rejestru.
+Zasada kolejnosci (jedyna): numer w kolumnie "Kolejnosc" wynika wylacznie z pola "zalezy od" w tej tabeli i w kartach. Kazda pozycja stoi PO wszystkich pozycjach rejestru, od ktorych zalezy (sortowanie topologiczne); w obrebie pozycji dostepnych jako nastepne pierwsza jest ta, od ktorej zalezy (bezposrednio i posrednio) najwiecej innych pozycji, przy remisie kanon przed produktem i wedlug numeru RD. "Poziom zaleznosci" = 0, gdy pozycja nie zalezy od innej pozycji rejestru (mozna odpowiedziec od razu), a n = 1 + najwyzszy poziom pozycji, od ktorych zalezy. Relacja "powiazana z" jest miekka (odpowiedzi warto dac razem) i nie narzuca kolejnosci. Zaleznosci od ECHO, od tematow poza rejestrem (RESEARCH-004, E03, pilot) i od wlasciciela nie sa pozycjami rejestru i nie wchodza do numeracji; sa podane jako warunek zewnetrzny. Kolumna "blokuje" jest wyprowadzona z odwrocenia pol "zalezy od" (plus pliki pakietu, ktore czekaja na odpowiedz). Kontrola mechaniczna (skrypt w scratchpadzie sesji): dla kazdej pary (X zalezy od Y) numer Y jest mniejszy niz numer X, a numery kolejnosci nie powtarzaja sie i nie maja luk. Pozycje bez zaleznosci i bez pozycji zaleznych (poziom 0, nie blokuja niczego) stoja wg tej zasady na koncu. Pary, ktore w pierwszej wersji zalezaly od siebie nawzajem (RD-K16 i RD-P15; RD-K12 i RD-P08), maja jeden kierunek: RD-K16 przed RD-P15 (wyglad Karoliny jest wejsciem do referencji) oraz RD-K12 przed RD-P08 (decyzja o roku w kadrze jest wejsciem do decyzji o miejscu napisow); to PROPOZYCJA kolejnosci. Wlasciciel moze odpowiadac w dowolnej kolejnosci, ale odpowiedz na pozycje zalezna ma sens dopiero po odpowiedzi na te, od ktorych zalezy. Decyzje pojedynczo (PL sek. 5): kazda odpowiedz = wpis ECHO. Poprawki tekstu scenariusza wg kolejnosci AN1 f1 to osobny temat poprawek i nie sa podstawa numeracji tego rejestru. Stan po wpisach ECHO-050..070: pozycje ROZSTRZYGNIETA (sek. 2.1) nie maja numeru; zaleznosc od pozycji rozstrzygnietej jest zapisana jako "ECHO-nnn (RD-xx rozstrzygnieta)" i nie podnosi poziomu; numeracja, poziomy i numery pytan Q-nn sa wyliczone od nowa ta sama zasada po zdjeciu pozycji rozstrzygnietych (RD-K16 jest rozstrzygnieta, wiec RD-P15 zalezy od niej tylko jako od ECHO-060).
 
 | Kolejnosc | ID | Poziom zaleznosci | Pytanie (skrot) | Zalezy od / blokuje / powiazana z |
 |---|---|---|---|---|
-| 1 | RD-K03 | 0 | Kiedy zaczyna sie milczenie Ares IV w E01 (od T-11, od T0, czy awaria a potem zerwanie) i jak ma je liczyc E03? | zalezy od: decyzji o E03 (poza zakresem pakietu); blokuje: RD-P01, RD-K23, RD-K08, RD-K19 |
-| 2 | RD-K04 | 0 | Co robi Vera w sc. 3 (niszczy ostatnia probke, rozsyla wirusa czy pozostaje to tajemnica) i jak wirus trafia z Oslo do Warszawy? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-P01, RD-K23, RD-K26; powiazana z: RD-K15 (bez wymogu kolejnosci) |
-| 3 | RD-P01 | 1 | Jaki jest docelowy metraz E01 (60, 65 czy 52-55 min, z czolowka czy bez) i czy sc. 15 miesci sie w nim? | zalezy od: RD-K03, RD-K04; blokuje: RD-K23, RD-P21, RD-P06, RD-K18, RD-P02, RD-K05, RD-P22, RD-P25, budzet |
-| 4 | RD-K23 | 2 | Czy porzadkujemy os T w E01 (trzy cofniecia kolejnosci i SMS-y Michala), przestawiajac segmenty, zmieniajac etykiety, czy zostawiamy jak jest? | zalezy od: RD-K03, RD-K04, RD-P01; blokuje: RD-K06, RD-K30, RD-K28, spis przejsc |
-| 5 | RD-K12 | 0 | Czy podajemy rok teraznosci (i tym samym epoke blokow przeszlosci), czy zostaje "bez roku"? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-P08, RD-K20; powiazana z: RD-K25 (bez wymogu kolejnosci) |
-| 6 | RD-P20 | 0 | Czy przed pelnym wsadem robimy test zerowy (jeden klip) i czy test obejmuje tylko Seedance 2.5, czy tez wariant 2.5 flash? | zalezy od: wlasciciela (ECHO-027); blokuje: RD-P04, RD-P14, RD-P05, RD-P09, RD-P10, RD-P12, RD-P16; powiazana z: RD-P28 (bez wymogu kolejnosci) |
-| 7 | RD-K02 | 0 | Jak E01 ma zrealizowac ECHO-020 (widz wie od E01, ze Vera jest matka Agi, a Aga jeszcze nie): co z nota i obsada, ktore mowia odwrotnie, i czy wsad ... | zalezy od: ECHO-020 (podjeta); blokuje: RD-K20, RD-K10, arkusz Agi w PK-A03 |
-| 8 | RD-K06 | 3 | W ktorym dniu umiera Pawel: T-1 (jak jest) czy T0 o 04:14? | zalezy od: RD-K23; blokuje: RD-K19 |
-| 9 | RD-K08 | 1 | Czy Piotr ma w E01 imie lub twarz (w dialogu, na zdjeciu, oba, czy bez zmian)? | zalezy od: RD-K03; blokuje: RD-K19 |
-| 10 | RD-K16 | 0 | Jakie wlosy (kolor, dlugosc, fryzura) ma Karolina w calym E01: jasne czy ciemnobrazowe do ramion? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-K20, RD-P15, RD-K27, RD-P24, arkusz Karoliny i obrazy referencyjne |
-| 11 | RD-K17 | 0 | Czy dinozaur na swetrze Michala ma okulary i jaki ma kolor? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-P15, RD-K21, RD-P18, arkusz Michala |
-| 12 | RD-K15 | 0 | Czy realne marki i instytucje (TVN, TVN24, CNN, WHO, ESA, PSE, Szpital Bielanski, UW, Gazoport Swinoujscie) zostaja, czy zastepujemy je fikcyjnymi? | zalezy od: ECHO-023 (RESEARCH-004); blokuje: RD-P08; powiazana z: RD-K04 (bez wymogu kolejnosci) |
-| 13 | RD-K19 | 4 | Jak konczy sie odcinek: wedlug scenariusza (Aga "To niemozliwe", Vera, czern, sc. 15) czy wedlug noty (Marta z zolta teczka i zdjeciem Piotra, Aga ... | zalezy od: RD-K03, RD-K06, RD-K08; blokuje: RD-P06, RD-K07, RD-K14, RD-P07 |
-| 14 | RD-P03 | 0 | Czy regula audio to "dwie warstwy" (w klipie dialog, ambient i efekty bez muzyki, muzyka w montazu) i czy dopuszczamy muzyke diegetyczna (kawiarnia, ... | zalezy od: ECHO-008 (regula audio u wlasciciela); blokuje: RD-P06, RD-P19, RD-P26 |
-| 15 | RD-P08 | 1 | Gdzie realizujemy napisy T i P1-P4, paski TV, SMS-y i ekrany: w montazu czy w obrazie, i po polsku? | zalezy od: RD-K12, RD-K15; blokuje: RD-K09, RD-K13, RD-P25, RD-P29; powiazana z: RD-K29 (bez wymogu kolejnosci) |
-| 16 | RD-P21 | 2 | Czy dopuszczamy kadry uzupelniajace spoza scenariusza (establishing, detale, kadry przejsciowe, puste kadry, atmosfera, przebitki)? | zalezy od: RD-P01; blokuje: RD-P02, RD-P22, RD-P23, PK-A09, PK-B07; powiazana z: RD-K28 (bez wymogu kolejnosci) |
-| 17 | RD-K20 | 1 | Jaki stroj i wyglad ma Marta (bluza PSE, marynarka, "mundur") i Vera w kazdej epoce? | zalezy od: RD-K12, RD-K02, RD-K16; blokuje: RD-P15, arkusze Marty i Very; powiazana z: RD-K27 (bez wymogu kolejnosci) |
-| 18 | RD-K10 | 1 | Jaka jest regula jezykowa Very i Agi w E01 (norweski, polski) i w jakim jezyku w klipie maja zabrzmiec kwestie norweskie i polskie kwestie Very w P1? | zalezy od: RD-K02, ECHO-020 (RD-K01 rozstrzygnieta); blokuje: RD-P04 |
-| 19 | RD-K30 | 3 | Ktory dzien osi T maja sceny 1 i 2 (SC nie podaje T; beaty dopisuja T-14) i czy potwierdzamy go jako dzien sc. 1-2? | zalezy od: RD-K23; blokuje: RD-K27, RD-K28, PK-B01 (dzien sceny 1) |
-| 20 | RD-P06 | 5 | Jaki rytm i czas ma montaz Zero Day (3-4 s, 5 s czy ok. 7 s na ujecie) i jak konczy sie muzyka sc. 14? | zalezy od: RD-P01, RD-K19, RD-P03; blokuje: RD-P07, RD-P19 |
-| 21 | RD-P15 | 2 | Skad biora sie obrazy referencyjne postaci (reference_image), plansze tla i probki glosu, skoro w repozytorium nie ma zadnych obrazow ani nagran? | zalezy od: RD-K16, RD-K17, RD-K20, ECHO-023 (RESEARCH-004); blokuje: RD-P16, RD-P17, PK-B06 |
-| 22 | RD-K18 | 2 | Ktora kolejnosc obowiazuje na poczatku odcinka: sc. 2, P1, sc. 3 (scenariusz) czy sc. 2, sc. 3, P1 (materialy produkcyjne)? | zalezy od: RD-P01; blokuje: RD-K05, spis przejsc (sek. 6) |
-| 23 | RD-K21 | 1 | Gdzie lezy sweter w sc. 10 i 14: na krzesle czy na fotelu, i czy to "pokoj" czy "mieszkanie" Karoliny? | zalezy od: RD-K17; blokuje: RD-K09; powiazana z: RD-K31 (bez wymogu kolejnosci) |
-| 24 | RD-P02 | 3 | Ktora wersja Sceny 1 jest baza produkcji i jaki jest jej metraz (75 s z PROD-002, ok. 210 s z SC, 84 s z rozpiski)? | zalezy od: RD-P01, RD-P21; blokuje: RD-P25, PK-B07 |
-| 25 | RD-P04 | 2 | Jaka strategia dialogow przy polskim glosie powstajacym poza modelem (ECHO-048): ruch ust w klipie wg angielskiej kwestii z promptu i dopasowanie w ... | zalezy od: RD-P20, RD-K10; blokuje: RD-P17, PK-D02, PK-B03 |
-| 26 | RD-P11 | 0 | Czy przed pelnym wsadem robimy test scen ryzykownych dla filtrow tresci (wysypka, martwi marynarze, laboratorium z fiolka, marki)? | zalezy od: ECHO-023 (RESEARCH-004); blokuje: RD-K14, czesc PK-A09 |
-| 27 | RD-P14 | 1 | Jak traktujemy siatke klatek 24 fps (41,667 ms na klatke) wobec osi czasu w ms: os w ms zaokraglona do klatek, os w ms jako plan z kontrola na ... | zalezy od: RD-P20; blokuje: RD-P09 |
-| 28 | RD-K05 | 3 | Kiedy Vera i Marek zostali para: przed scena przy tablicy w P2 (dlugoletnie malzenstwo) czy w jej trakcie? | zalezy od: RD-P01, RD-K18; blokuje: brak; powiazana z: RD-K11, RD-K25 (bez wymogu kolejnosci) |
-| 29 | RD-K07 | 5 | Czy smierc Dabrowskiego ma ujecie lub sygnal w E01? | zalezy od: RD-K19; blokuje: brak; powiazana z: RD-K26 (bez wymogu kolejnosci) |
-| 30 | RD-K09 | 2 | Czy los Michala jest w E01 potwierdzony (niedopowiedzenie, ujecie ekranu telefonu, czy dopiero E02)? | zalezy od: RD-P08, RD-K21; blokuje: brak |
-| 31 | RD-K11 | 0 | Czy Dabrowski jest bylym mezem czy bylym partnerem Very i jakie nazwisko nosi Aga? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-K05 (bez wymogu kolejnosci) |
-| 32 | RD-K13 | 2 | Jakie jest zrodlo przyjazni Marty i Agi ("ze studiow", "z akademika", inne) i czy E01 ma ja czytelnie zasiac? | zalezy od: RD-P08; blokuje: brak |
-| 33 | RD-K14 | 5 | Jaka jest logika sc. 15 (T+8, stan zalogi gazowca) i czy sc. 15 wchodzi do E01 i do wsadu? | zalezy od: RD-K19, RD-P11; blokuje: PK-A09 w czesci sc. 15 |
-| 34 | RD-K22 | 0 | Czy kolega z PSE w sc. 11 nadal ma sie nazywac "Marek" (zmiana imienia to zmiana kwestii)? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak |
-| 35 | RD-K24 | 0 | Jakie imie i wiek ma Wolska (E01 pokazuje tylko "Wicepremier Wolska", bez imienia i bez zblizenia twarzy)? | zalezy od: decyzji dla E02 i E03 (poza zakresem); blokuje: brak |
-| 36 | RD-K25 | 0 | Ile lat temu opublikowal Dabrowski artykul (ok. 12 czy 18) i co z liczba "pieciu plus trzynastu lat" w P4? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-K12, RD-K05, RD-K29 (bez wymogu kolejnosci) |
-| 37 | RD-K26 | 1 | Co oznacza "dwie sekwencje genetyczne / To niemozliwe" w Zero Day i czy rozwijamy watek odpornosci ("ocalaly chlopiec")? | zalezy od: RD-K04, ECHO-020 (RD-K01, wariant A); blokuje: brak; powiazana z: RD-K07 (bez wymogu kolejnosci) |
-| 38 | RD-K27 | 4 | Jaki plan kostiumow ma Karolina per scena i dzien (sc. 1, sc. 9 w T-6, sc. 10 w T-5, sc. 14 w T0): jeden staly stroj, kostium zmienny w czasie czy ... | zalezy od: RD-K16, RD-K30; blokuje: PK-A03 (kostiumy), PK-B06; powiazana z: RD-K20, RD-P24 (bez wymogu kolejnosci) |
-| 39 | RD-K28 | 4 | Jaki plan stanow mapy PSE na osi T przyjmujemy: wedlug scenariusza (sc. 5: telebimy spokojne, bez zmiany mapy) czy wedlug U03 i U05 (sc. 5: wiecej ... | zalezy od: RD-K23, RD-K30; blokuje: PK-A06 (stany mapy); powiazana z: RD-P21, RD-P28 (bez wymogu kolejnosci) |
-| 40 | RD-K29 | 0 | Czy przypis o V. Strand w artykule Dabrowskiego ma miec jedno brzmienie w calym E01, czy zostaja dwa rozne brzmienia w dwoch scenach (sc. 8 i P4)? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: PK-A06 (przypis); powiazana z: RD-P08, RD-K25 (bez wymogu kolejnosci) |
-| 41 | RD-K31 | 0 | Czy mieszkanie Very i Marka w P2 (ok. 11 lat po przyjezdzie) i w P3 (ok. 25 lat po przyjezdzie) to jedno mieszkanie pokazane w dwoch epokach, czy dwa ... | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-K21 (bez wymogu kolejnosci) |
-| 42 | RD-K32 | 0 | Czy nazwisko Michala w materialach ma byc zgodne z SC (Zawadzki), czy zmiana nazwiska jest zamierzona (N02: Wisniewski)? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: arkusz Michala (PK-A03) |
-| 43 | RD-P05 | 1 | Czy w jednym klipie Seedance 2.5 moze mowic kilka osob kolejno (jedna naraz), czy zostaje zasada "jedna osoba na klip"? | zalezy od: RD-P20; blokuje: plan klipow dialogowych |
-| 44 | RD-P07 | 6 | Jaki typ i czas maja oba czarne ekrany sc. 14 (ciecie czy fade; ile ms)? | zalezy od: RD-K19, RD-P06; blokuje: brak |
-| 45 | RD-P09 | 2 | Jaka tolerancje czasu (ms) uznajemy przy weryfikacji klipu i jakie tempo mowy PL i EN przyjmujemy do osi? | zalezy od: RD-P20, RD-P14; blokuje: brak |
-| 46 | RD-P10 | 1 | Wariant i rozdzielczosc: Seedance 2.5 (4-30 s, do 4k, klatka koncowa, do 30 obrazow referencyjnych) czy Seedance 2.5 flash (4-30 s, maks. 720p, do 10 ... | zalezy od: RD-P20; blokuje: budzet PK-C03 |
-| 47 | RD-P12 | 1 | Jaka droga uruchomienia Seedance 2.5: API BytePlus ModelArk (klucz API), oficjalne CLI arkcli, czy serwer MCP spoza dostawcy? | zalezy od: RD-P20; blokuje: brak |
-| 48 | RD-P13 | 0 | Jaki jest kanal i model wydania serialu (platforma, odcinki co tydzien czy calosc, pokaz zamkniety)? | zalezy od: wyniku pilota (PL G1: pilot Sceny 1); blokuje: brak |
-| 49 | RD-P16 | 3 | Jak zapewnic ciaglosc postaci i kadru miedzy klipami: klatka startowa (i koncowa) bez obrazow referencyjnych, obrazy referencyjne (reference_image) ... | zalezy od: RD-P20, RD-P15; blokuje: brak |
-| 50 | RD-P17 | 3 | Jak realizujemy glos Marty w Scenie 1 (kwestie L08 i L10 przez telefon): glos w klipie z referencja barwy, cisza w klipie i glos w montazu, czy glos ... | zalezy od: RD-P15, RD-P04; blokuje: brak |
-| 51 | RD-P18 | 1 | Jak dlugi ma byc insert swetra w Scenie 1: 4 s (pelny klip, minimum Seedance 2.5), 2 s (przyciety w montazu) czy usuniety? | zalezy od: RD-K17; blokuje: brak |
-| 52 | RD-P19 | 6 | Jakie jest zrodlo muzyki (kompozytor, biblioteka z licencja komercyjna, generator z licencja) dla warstwy montazu? | zalezy od: RD-P03, RD-P06; blokuje: brak; powiazana z: RD-P26 (bez wymogu kolejnosci) |
-| 53 | RD-P22 | 3 | W jakiej ilosci dopuszczamy kadry uzupelniajace spoza scenariusza (limit na sekwencje, na minute ekranowa, czy limit czasu)? | zalezy od: RD-P01, RD-P21; blokuje: brak |
-| 54 | RD-P23 | 3 | Kto zatwierdza kadry uzupelniajace spoza scenariusza: wlasciciel kazdy, wlasciciel katalog a kontrola jakosci pojedyncze, czy operator pakietu te ... | zalezy od: RD-P21; blokuje: brak |
-| 55 | RD-P24 | 1 | Czy Karolina ma w Scenie 1 plecak (lub torbe)? | zalezy od: RD-K16; blokuje: brak; powiazana z: RD-K27 (bez wymogu kolejnosci) |
-| 56 | RD-P25 | 4 | Czy tytul "ZERO" pojawia sie w Scenie 1 (w montazu na K01 w 6000-8000 ms albo na poczatku K02), czy tylko w czolowce odcinka? | zalezy od: RD-P01, RD-P08, RD-P02; blokuje: tor napis w PROD-002 i PK-D01 |
-| 57 | RD-P26 | 1 | Jaka muzyka w Scenie 1: brak muzyki w calej scenie (tylko ambient), muzyka "ciepla, ambientowa, miejska" w montazu, czy tylko diegetyczna muzyka z ... | zalezy od: RD-P03; blokuje: PK-A07, PK-B04; powiazana z: RD-P19 (bez wymogu kolejnosci) |
-| 58 | RD-P28 | 0 | Jak zatwierdzamy look serialu (paleta, swiatlo i korekcja barwna na osi T i w epokach): tabela proponowana w pakiecie, referencje looku od ... | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-P20, RD-K28 (bez wymogu kolejnosci) |
-| 59 | RD-P29 | 2 | Jak realizujemy wstawki medialne (T-10, T-7, T-5, T-1): pelny kadr 16:9 z grafika i paskiem dodawanymi w montazu, czy klip z ekranem telewizora w ... | zalezy od: RD-P08; blokuje: PK-A09 (wstawki), PK-D01 |
+| 1 | RD-K03 | 0 | Kiedy zaczyna sie milczenie Ares IV w E01 (od T-11, od T0, czy awaria a potem zerwanie) i jak ma je liczyc E03? | zalezy od: decyzji o E03 (poza zakresem pakietu); blokuje: RD-K23, RD-K08, RD-K19 |
+| 2 | RD-K12 | 0 | Czy podajemy rok teraznosci (i tym samym epoke blokow przeszlosci), czy zostaje "bez roku"? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-P08, RD-K20; powiazana z: RD-K25 (bez wymogu kolejnosci) |
+| 3 | RD-P20 | 0 | Czy przed pelnym wsadem robimy test zerowy (jeden klip) i czy test obejmuje tylko Seedance 2.5, czy tez wariant 2.5 flash? | zalezy od: wlasciciela (ECHO-027); blokuje: RD-P04, RD-P14, RD-P05, RD-P09, RD-P10, RD-P16; powiazana z: RD-P28 (bez wymogu kolejnosci) |
+| 4 | RD-K02 | 0 | Jak E01 ma zrealizowac ECHO-020 (widz wie od E01, ze Vera jest matka Agi, a Aga jeszcze nie): co z nota i obsada, ktore mowia odwrotnie, i czy wsad ... | zalezy od: ECHO-020 (podjeta); blokuje: RD-K20, RD-K10, arkusz Agi w PK-A03 |
+| 5 | RD-K17 | 0 | Czy dinozaur na swetrze Michala ma okulary i jaki ma kolor? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-P15, RD-K21, RD-P18, arkusz Michala |
+| 6 | RD-K04 | 0 | Co robi Vera w sc. 3 (niszczy ostatnia probke, rozsyla wirusa czy pozostaje to tajemnica) i jak wirus trafia z Oslo do Warszawy? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-K23, RD-K26; powiazana z: RD-K15 (bez wymogu kolejnosci) |
+| 7 | RD-K08 | 1 | Czy Piotr ma w E01 imie lub twarz (w dialogu, na zdjeciu, oba, czy bez zmian)? | zalezy od: RD-K03; blokuje: RD-K19 |
+| 8 | RD-K15 | 0 | Czy realne marki i instytucje (TVN, TVN24, CNN, WHO, ESA, PSE, Szpital Bielanski, UW, Gazoport Swinoujscie) zostaja, czy zastepujemy je fikcyjnymi? | zalezy od: ECHO-023 (RESEARCH-004); blokuje: RD-P08; powiazana z: RD-K04 (bez wymogu kolejnosci) |
+| 9 | RD-K19 | 2 | Jak konczy sie odcinek: wedlug scenariusza (Aga "To niemozliwe", Vera, czern, sc. 15) czy wedlug noty (Marta z zolta teczka i zdjeciem Piotra, Aga ... | zalezy od: RD-K03, ECHO-053 (RD-K06 rozstrzygnieta), RD-K08; blokuje: RD-P06, RD-K14, RD-P07 |
+| 10 | RD-P03 | 0 | Czy regula audio to "dwie warstwy" (w klipie dialog, ambient i efekty bez muzyki, muzyka w montazu) i czy dopuszczamy muzyke diegetyczna (kawiarnia, ... | zalezy od: ECHO-008 (regula audio u wlasciciela); blokuje: RD-P06, RD-P19, RD-P26 |
+| 11 | RD-P08 | 1 | Gdzie realizujemy napisy T i P1-P4, paski TV, SMS-y i ekrany: w montazu czy w obrazie, i po polsku? | zalezy od: RD-K12, RD-K15; blokuje: RD-K09, RD-K13, RD-P25, RD-P29; powiazana z: RD-K29 (bez wymogu kolejnosci) |
+| 12 | RD-K20 | 1 | Jaki stroj i wyglad ma Marta (bluza PSE, marynarka, "mundur") i Vera w kazdej epoce? | zalezy od: RD-K12, RD-K02, ECHO-060 (RD-K16 rozstrzygnieta); blokuje: RD-P15, arkusze Marty i Very; powiazana z: RD-K27 (bez wymogu kolejnosci) |
+| 13 | RD-K23 | 1 | Czy porzadkujemy os T w E01 (trzy cofniecia kolejnosci i SMS-y Michala), przestawiajac segmenty, zmieniajac etykiety, czy zostawiamy jak jest? | zalezy od: RD-K03, RD-K04, ECHO-058 (RD-P01 rozstrzygnieta); blokuje: RD-K30, RD-K28, spis przejsc |
+| 14 | RD-K10 | 1 | Jaka jest regula jezykowa Very i Agi w E01 (norweski, polski) i w jakim jezyku w klipie maja zabrzmiec kwestie norweskie i polskie kwestie Very w P1? | zalezy od: RD-K02, ECHO-020 (RD-K01 rozstrzygnieta); blokuje: RD-P04 |
+| 15 | RD-K30 | 2 | Ktory dzien osi T maja sceny 1 i 2 (SC nie podaje T; beaty dopisuja T-14) i czy potwierdzamy go jako dzien sc. 1-2? | zalezy od: RD-K23; blokuje: RD-K27, RD-K28, PK-B01 (dzien sceny 1) |
+| 16 | RD-P06 | 3 | Jaki rytm i czas ma montaz Zero Day (3-4 s, 5 s czy ok. 7 s na ujecie) i jak konczy sie muzyka sc. 14? | zalezy od: ECHO-058 (RD-P01 rozstrzygnieta), RD-K19, RD-P03; blokuje: RD-P07, RD-P19 |
+| 17 | RD-P15 | 2 | Skad biora sie obrazy referencyjne postaci (reference_image), plansze tla i probki glosu, skoro w repozytorium nie ma zadnych obrazow ani nagran? | zalezy od: ECHO-060 (RD-K16 rozstrzygnieta), RD-K17, RD-K20, ECHO-023 (RESEARCH-004); blokuje: RD-P16, RD-P17, PK-B06 |
+| 18 | RD-K18 | 0 | Ktora kolejnosc obowiazuje na poczatku odcinka: sc. 2, P1, sc. 3 (scenariusz) czy sc. 2, sc. 3, P1 (materialy produkcyjne)? | zalezy od: ECHO-058 (RD-P01 rozstrzygnieta); blokuje: RD-K05, spis przejsc (sek. 6) |
+| 19 | RD-K21 | 1 | Gdzie lezy sweter w sc. 10 i 14: na krzesle czy na fotelu, i czy to "pokoj" czy "mieszkanie" Karoliny? | zalezy od: RD-K17; blokuje: RD-K09; powiazana z: RD-K31 (bez wymogu kolejnosci) |
+| 20 | RD-P02 | 0 | Ktora wersja Sceny 1 jest baza produkcji i jaki jest jej metraz (75 s z PROD-002, ok. 210 s z SC, 84 s z rozpiski)? | zalezy od: ECHO-058 (RD-P01 rozstrzygnieta), ECHO-061 (RD-P21 rozstrzygnieta); blokuje: RD-P25, PK-B07 |
+| 21 | RD-P04 | 2 | Jaka strategia dialogow przy polskim glosie powstajacym poza modelem (ECHO-048): ruch ust w klipie wg angielskiej kwestii z promptu i dopasowanie w ... | zalezy od: RD-P20, RD-K10; blokuje: RD-P17, PK-D02, PK-B03 |
+| 22 | RD-P11 | 0 | Czy przed pelnym wsadem robimy test scen ryzykownych dla filtrow tresci (wysypka, martwi marynarze, laboratorium z fiolka, marki)? | zalezy od: ECHO-023 (RESEARCH-004); blokuje: RD-K14, czesc PK-A09 |
+| 23 | RD-P14 | 1 | Jak traktujemy siatke klatek 24 fps (41,667 ms na klatke) wobec osi czasu w ms: os w ms zaokraglona do klatek, os w ms jako plan z kontrola na ... | zalezy od: RD-P20; blokuje: RD-P09 |
+| 24 | RD-K05 | 1 | Kiedy Vera i Marek zostali para: przed scena przy tablicy w P2 (dlugoletnie malzenstwo) czy w jej trakcie? | zalezy od: ECHO-058 (RD-P01 rozstrzygnieta), RD-K18; blokuje: brak; powiazana z: RD-K11, RD-K25 (bez wymogu kolejnosci) |
+| 25 | RD-K09 | 2 | Czy los Michala jest w E01 potwierdzony (niedopowiedzenie, ujecie ekranu telefonu, czy dopiero E02)? | zalezy od: RD-P08, RD-K21; blokuje: brak |
+| 26 | RD-K11 | 0 | Czy Dabrowski jest bylym mezem czy bylym partnerem Very i jakie nazwisko nosi Aga? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-K05 (bez wymogu kolejnosci) |
+| 27 | RD-K13 | 2 | Jakie jest zrodlo przyjazni Marty i Agi ("ze studiow", "z akademika", inne) i czy E01 ma ja czytelnie zasiac? | zalezy od: RD-P08; blokuje: brak |
+| 28 | RD-K14 | 3 | Jaka jest logika sc. 15 (T+8, stan zalogi gazowca) i czy sc. 15 wchodzi do E01 i do wsadu? | zalezy od: RD-K19, RD-P11; blokuje: PK-A09 w czesci sc. 15 |
+| 29 | RD-K22 | 0 | Czy kolega z PSE w sc. 11 nadal ma sie nazywac "Marek" (zmiana imienia to zmiana kwestii)? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak |
+| 30 | RD-K25 | 0 | Ile lat temu opublikowal Dabrowski artykul (ok. 12 czy 18) i co z liczba "pieciu plus trzynastu lat" w P4? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-K12, RD-K05, RD-K29 (bez wymogu kolejnosci) |
+| 31 | RD-K26 | 1 | Co oznacza "dwie sekwencje genetyczne / To niemozliwe" w Zero Day i czy rozwijamy watek odpornosci ("ocalaly chlopiec")? | zalezy od: RD-K04, ECHO-020 (RD-K01, wariant A); blokuje: brak; powiazana z: RD-K07 (bez wymogu kolejnosci) |
+| 32 | RD-K27 | 3 | Jaki plan kostiumow ma Karolina per scena i dzien (sc. 1, sc. 9 w T-6, sc. 10 w T-5, sc. 14 w T0): jeden staly stroj, kostium zmienny w czasie czy ... | zalezy od: ECHO-060 (RD-K16 rozstrzygnieta), RD-K30; blokuje: PK-A03 (kostiumy), PK-B06; powiazana z: RD-K20, RD-P24 (bez wymogu kolejnosci) |
+| 33 | RD-K28 | 3 | Jaki plan stanow mapy PSE na osi T przyjmujemy: wedlug scenariusza (sc. 5: telebimy spokojne, bez zmiany mapy) czy wedlug U03 i U05 (sc. 5: wiecej ... | zalezy od: RD-K23, RD-K30; blokuje: PK-A06 (stany mapy); powiazana z: RD-P21, RD-P28 (bez wymogu kolejnosci) |
+| 34 | RD-K29 | 0 | Czy przypis o V. Strand w artykule Dabrowskiego ma miec jedno brzmienie w calym E01, czy zostaja dwa rozne brzmienia w dwoch scenach (sc. 8 i P4)? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: PK-A06 (przypis); powiazana z: RD-P08, RD-K25 (bez wymogu kolejnosci) |
+| 35 | RD-K31 | 0 | Czy mieszkanie Very i Marka w P2 (ok. 11 lat po przyjezdzie) i w P3 (ok. 25 lat po przyjezdzie) to jedno mieszkanie pokazane w dwoch epokach, czy dwa ... | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-K21 (bez wymogu kolejnosci) |
+| 36 | RD-K32 | 0 | Czy nazwisko Michala w materialach ma byc zgodne z SC (Zawadzki), czy zmiana nazwiska jest zamierzona (N02: Wisniewski)? | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: arkusz Michala (PK-A03) |
+| 37 | RD-P05 | 1 | Czy w jednym klipie Seedance 2.5 moze mowic kilka osob kolejno (jedna naraz), czy zostaje zasada "jedna osoba na klip"? | zalezy od: RD-P20; blokuje: plan klipow dialogowych |
+| 38 | RD-P07 | 4 | Jaki typ i czas maja oba czarne ekrany sc. 14 (ciecie czy fade; ile ms)? | zalezy od: RD-K19, RD-P06; blokuje: brak |
+| 39 | RD-P09 | 2 | Jaka tolerancje czasu (ms) uznajemy przy weryfikacji klipu i jakie tempo mowy PL i EN przyjmujemy do osi? | zalezy od: RD-P20, RD-P14; blokuje: brak |
+| 40 | RD-P10 | 1 | Wariant i rozdzielczosc: Seedance 2.5 (4-30 s, do 4k, klatka koncowa, do 30 obrazow referencyjnych) czy Seedance 2.5 flash (4-30 s, maks. 720p, do 10 ... | zalezy od: RD-P20; blokuje: budzet PK-C03 |
+| 41 | RD-P13 | 0 | Jaki jest kanal i model wydania serialu (platforma, odcinki co tydzien czy calosc, pokaz zamkniety)? | zalezy od: wyniku pilota (PL G1: pilot Sceny 1); blokuje: brak |
+| 42 | RD-P16 | 3 | Jak zapewnic ciaglosc postaci i kadru miedzy klipami: klatka startowa (i koncowa) bez obrazow referencyjnych, obrazy referencyjne (reference_image) ... | zalezy od: RD-P20, RD-P15; blokuje: brak |
+| 43 | RD-P17 | 3 | Jak realizujemy glos Marty w Scenie 1 (kwestie L08 i L10 przez telefon): glos w klipie z referencja barwy, cisza w klipie i glos w montazu, czy glos ... | zalezy od: RD-P15, RD-P04; blokuje: brak |
+| 44 | RD-P18 | 1 | Jak dlugi ma byc insert swetra w Scenie 1: 4 s (pelny klip, minimum Seedance 2.5), 2 s (przyciety w montazu) czy usuniety? | zalezy od: RD-K17; blokuje: brak |
+| 45 | RD-P19 | 4 | Jakie jest zrodlo muzyki (kompozytor, biblioteka z licencja komercyjna, generator z licencja) dla warstwy montazu? | zalezy od: RD-P03, RD-P06; blokuje: brak; powiazana z: RD-P26 (bez wymogu kolejnosci) |
+| 46 | RD-P24 | 0 | Czy Karolina ma w Scenie 1 plecak (lub torbe)? | zalezy od: ECHO-060 (RD-K16 rozstrzygnieta); blokuje: brak; powiazana z: RD-K27 (bez wymogu kolejnosci) |
+| 47 | RD-P25 | 2 | Czy tytul "ZERO" pojawia sie w Scenie 1 (w montazu na K01 w 6000-8000 ms albo na poczatku K02), czy tylko w czolowce odcinka? | zalezy od: ECHO-058 (RD-P01 rozstrzygnieta), RD-P08, RD-P02; blokuje: tor napis w PROD-002 i PK-D01 |
+| 48 | RD-P26 | 1 | Jaka muzyka w Scenie 1: brak muzyki w calej scenie (tylko ambient), muzyka "ciepla, ambientowa, miejska" w montazu, czy tylko diegetyczna muzyka z ... | zalezy od: RD-P03; blokuje: PK-A07, PK-B04; powiazana z: RD-P19 (bez wymogu kolejnosci) |
+| 49 | RD-P28 | 0 | Jak zatwierdzamy look serialu (paleta, swiatlo i korekcja barwna na osi T i w epokach): tabela proponowana w pakiecie, referencje looku od ... | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-P20, RD-K28 (bez wymogu kolejnosci) |
+| 50 | RD-P29 | 2 | Jak realizujemy wstawki medialne (T-10, T-7, T-5, T-1): pelny kadr 16:9 z grafika i paskiem dodawanymi w montazu, czy klip z ekranem telewizora w ... | zalezy od: RD-P08; blokuje: PK-A09 (wstawki), PK-D01 |
 
 ### 2.3 Mapowanie zrodel na pozycje rejestru
 
@@ -339,8 +385,9 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant C | C (PROPOZYCJA). Wiedza widza tylko z kwestii i napisow (bez rozwiazan wizualnych): wlasciciel wskazuje, w ktorym segmencie widz ma pewnosc (np. P2 albo sc. 8) i reszta jest neutralna wizualnie. Plusy: (1) precyzyjna kontrola momentu ujawnienia bez ingerencji w wyglad postaci; (2) pasuje do ECHO-020 (Aga nie wie, widz wie) przy minimalnym wsadzie. Minusy: (1) wymaga decyzji, ktory segment jest punktem pewnosci (G3) i ewentualnej zmiany didaskaliow (G2); (2) czesc dokumentow (N02 L68, beaty P2/P3) trzeba osobno zaktualizowac. |
 | Wplyw na pakiet i klipy | PK-A01 biblia serialu (zasady narracji), PK-A03 biblia postaci (arkusze Very i Agi, pole "podobienstwo"), PK-B03 dialogi (Mamma w P2 poza Scena 1), PK-E02 plan testow; klipy: zdjecie profilowe sc. 8 (insert telefonu); Scena 1 bez wplywu |
 | Blokuje / zalezy od | zalezy od: ECHO-020 (podjeta); blokuje: RD-K20, RD-K10, arkusz Agi w PK-A03 |
-| Status | OTWARTA (konsekwencja ECHO-020; zapis w scenariuszu odroczony do tematu poprawek) |
-| Kolejnosc rozstrzygania | 7 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Decyzje ECHO dotykajace pozycji | CZESC ROZSTRZYGNIETA (nota i obsada, czesc wspolna wariantow A i B): ECHO-050 `DEC L56` `Cytat: "1a"` `DEC L56` `Zmieniamy zapis "widz jeszcze nie wie"` (w AN2 D-02 to wariant A: `AN2 L875` `A: rozpoznaje oboje`); zgoda na edycje scenariusza wg ECHO-050..058 i ECHO-060: `DEC L76` `zgode na edycje plikow` (temat ZERO-KANON-002). NIEROZSTRZYGNIETE: czy wsad wspiera widoczne podobienstwo Very i Agi (wariant B) albo wiedza widza ma pochodzic tylko z kwestii i napisow (wariant C); sam zapis w SC L16 i L41 zmienia osobny temat, nie rejestr |
+| Status | OTWARTA (czesciowo rozstrzygnieta: ECHO-050; konsekwencja ECHO-020; zapis w scenariuszu odroczony do tematu poprawek) |
+| Kolejnosc rozstrzygania | 4 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K03 — Kiedy zaczyna sie milczenie Ares IV w E01 (od T-11, od T0, czy awaria a potem zerwanie) i jak ma je liczyc ...
 
@@ -354,7 +401,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant B | B (PROPOZYCJA). Awaria na T-11, lacznosc wraca (jedna linia w sc. 11), zerwanie na T0. Plusy: (1) zachowuje niepokoj Marty od sc. 6; (2) napis "SIGNAL INTERRUPTED" pozostaje prawdziwy. Minusy: (1) dodaje nowa linie dialogu w sc. 11 (G2); (2) wymaga uzgodnienia z E03 (poza zakresem tego rejestru). |
 | Wariant C | C (PROPOZYCJA). Milczenie ciagle od T-11, ekran w sc. 14 zmieniony na "NO CONTACT: DAY 11". Plusy: (1) sc. 6 bez zmian; (2) najprostszy montaz Zero Day. Minusy: (1) zmienia tekst ekranu SC L1188 (kanon); (2) E03 musi wyjasnic dlugi okres ciszy. |
 | Wplyw na pakiet i klipy | PK-A06 rekwizyty (ekran ESA, telefon wewnetrzny), PK-A07 dzwiek (telefon sc. 6, sygnal), PK-A01; klipy: sc. 6 i ujecie ESA w sc. 14 (poza Scena 1); Scena 1 bez wplywu |
-| Blokuje / zalezy od | zalezy od: decyzji o E03 (poza zakresem pakietu); blokuje: RD-P01, RD-K23, RD-K08, RD-K19 |
+| Blokuje / zalezy od | zalezy od: decyzji o E03 (poza zakresem pakietu); blokuje: RD-K23, RD-K08, RD-K19 |
 | Status | OTWARTA |
 | Kolejnosc rozstrzygania | 1 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
@@ -370,9 +417,9 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant B | B (PROPOZYCJA). Vera rozsyla wirusa (jedno ujecie w sc. 3 lub 8: bilety, lista adresow, paczki). Plusy: (1) wyjasnia droge Oslo do Warszawy; (2) wzmacnia odpowiedzialnosc Very i spojnosc z tropem do niej (AN1 E01-24). Minusy: (1) dodaje zdarzenie spoza SC (G3); (2) ujecie rozsylki to dodatkowe ryzyko filtrow tresci (RD-P11, BRAK DANYCH w badaniach). |
 | Wariant C | C (PROPOZYCJA). Tajemnica zostaje, w E02 lub E03 jedna linia o dlugim okresie bezobjawowym. Plusy: (1) SC prawie bez zmian (przestawienie L282 za L284); (2) zachowuje niedopowiedzenie. Minusy: (1) luka logiczna zostaje dla widza E01 (AN1); (2) okres utajenia staje sie faktem fikcji (nie nauki; NIEPOTWIERDZONE) do zapisania poza E01. |
 | Wplyw na pakiet i klipy | PK-A01, PK-A05 lokacja BSL-4 (boks, fiolka), PK-A06 rekwizyty (fiolka pelna do pustej, karteczka), PK-A07 dzwiek (szum wentylacji); klipy: sc. 3 (poza Scena 1); Scena 1 bez wplywu |
-| Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-P01, RD-K23, RD-K26; powiazana z: RD-K15 (bez wymogu kolejnosci) |
+| Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-K23, RD-K26; powiazana z: RD-K15 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 2 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 6 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K05 — Kiedy Vera i Marek zostali para: przed scena przy tablicy w P2 (dlugoletnie malzenstwo) czy w jej trakcie?
 
@@ -386,9 +433,9 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant B | B (PROPOZYCJA). Dopiero w trakcie: napis przed kuchnia, tablica "ok. 5 lat po przyjezdzie" (AN1 wariant 1). Plusy: (1) zachowuje napiecie sceny przy tablicy; (2) wyraznie rozdziela dwa momenty czasu. Minusy: (1) dodaje napis i dodatkowy wiek Very (ok. 29) w arkuszu postaci; (2) zmienia napis SC L431 (kanon). |
 | Wariant C | C (PROPOZYCJA). Scena przy tablicy przeniesiona na koniec P1, w P2 tylko kuchnia (AN1 wariant 3). Plusy: (1) P2 staje sie jednorodne; (2) P1 zyskuje dalszy ciag lat pracy. Minusy: (1) zmienia strukture P1 (koniec `SC L254` `Zaczynają.`); (2) zmienia metraz P1 i P2 (RD-P01). |
 | Wplyw na pakiet i klipy | PK-A03 (wiek Very i Dabrowskiego w epokach), PK-A05 (laboratorium UW, mieszkanie), PK-D01 plan montazu; klipy: P2 (poza Scena 1) |
-| Blokuje / zalezy od | zalezy od: RD-P01, RD-K18; blokuje: brak; powiazana z: RD-K11, RD-K25 (bez wymogu kolejnosci) |
+| Blokuje / zalezy od | zalezy od: ECHO-058 (RD-P01 rozstrzygnieta), RD-K18; blokuje: brak; powiazana z: RD-K11, RD-K25 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 28 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 24 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K06 — W ktorym dniu umiera Pawel: T-1 (jak jest) czy T0 o 04:14?
 
@@ -403,8 +450,10 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant C | C (PROPOZYCJA). "W pierwszym dniu" jako subiektywny skrot Agi, daty bez zmian (AN1 wariant 3). Plusy: (1) zadnych zmian w E01 i E03; (2) najmniejszy koszt. Minusy: (1) pozostaje niejednoznacznosc dla widza i dla nota L27; (2) decyzja o nocie nadal potrzebna. |
 | Wplyw na pakiet i klipy | PK-A01 (os czasu T), PK-C01 tracker; klipy: sc. 12-13 i montaz sc. 14 (poza Scena 1); Scena 1 bez wplywu |
 | Blokuje / zalezy od | zalezy od: RD-K23; blokuje: RD-K19 |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 8 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Rozstrzygniecie | wariant B tej karty (T0 o 04:14; w AN1 D-05 to wariant B: `AN1 L804` `A T-1 (jak jest) / B T0, 04:14`). Litera "a" w cytacie wlasciciela jest litera jego listy pytan (pyt. 4), nie litera wariantu tej karty. Tresc wpisu: `DEC L59` `Nota i E03 zgodne; przesuniecie naglowkow sc. 12-13`. |
+| Co zostaje otwarte | wykonanie zmiany w scenariuszu (naglowki sc. 12-13): zgoda wlasciciela na edycje w ECHO-070 (`DEC L76` `zgode na edycje plikow`; temat ZERO-KANON-002), nie jest dzielem rejestru; wplyw na os T: RD-K23 (OTWARTA); kwestia w E03 poza zakresem (ECHO-005) |
+| Status | ROZSTRZYGNIETA (ECHO-053): `DEC L59` `Cytat: "4a"` `DEC L59` `Pawel umiera T0 04:14` |
+| Kolejnosc rozstrzygania | - (podjeta, ECHO-053; karta zachowana jako zapis wariantow i kontekstu) |
 
 #### RD-K07 — Czy smierc Dabrowskiego ma ujecie lub sygnal w E01?
 
@@ -419,8 +468,10 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant C | C (PROPOZYCJA). Brak ujecia w E01, sygnal ze zywym Dabrowskim w sc. 8 (wywiad na portalu) lub zostawienie E02/E03 (AN1 wariant 3). Plusy: (1) montaz sc. 14 bez zmian; (2) zachowuje niewiedze widza. Minusy: (1) nota SC L47 pozostaje bez pokrycia, do poprawienia; (2) zmienia tresc naglowka SC L813 (kanon). |
 | Wplyw na pakiet i klipy | PK-A03 (czy Dabrowski zyje w teraznosci), PK-A07 dzwiek, PK-D01; klipy: sc. 14 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: RD-K19; blokuje: brak; powiazana z: RD-K26 (bez wymogu kolejnosci) |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 29 (poziom zaleznosci 5; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Rozstrzygniecie | wariant A tej karty (ujecie z Vera; w AN1 D-06 to wariant A: `AN1 L805` `A tak, ujęcie z Verą / B tak, z Agą / C nie`). Litera "a" w cytacie wlasciciela jest litera jego listy pytan (pyt. 4), nie litera wariantu tej karty. Jeden wpis rozstrzyga dwie pozycje rejestru: dzien smierci Pawla (RD-K06) i ujecie Dabrowskiego z Vera (ta karta). |
+| Co zostaje otwarte | tresc i miejsce ujecia nie sa okreslone przez wlasciciela; opis wariantu A (nekrolog lub lista zmarlych z nazwiskiem) zostaje PROPOZYCJA; wg odczytu Orkiestratora ujecie jest nowym elementem spoza scenariusza i `DEC L59` `powstaje jako WYPELNIENIE (ECHO-061) powiazane ze scena`; dopisek do montazu sc. 14 wplywa na RD-P06 (rytm montazu) |
+| Status | ROZSTRZYGNIETA (ECHO-053): `DEC L59` `Cytat: "4a"` `DEC L59` `Dabrowski z ujeciem z Vera` |
+| Kolejnosc rozstrzygania | - (podjeta, ECHO-053; karta zachowana jako zapis wariantow i kontekstu) |
 
 #### RD-K08 — Czy Piotr ma w E01 imie lub twarz (w dialogu, na zdjeciu, oba, czy bez zmian)?
 
@@ -437,7 +488,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A03 (czy Piotr ma arkusz postaci), PK-A06 (zdjecie, teczka), PK-B03; klipy: sc. 5, 6 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: RD-K03; blokuje: RD-K19 |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 9 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 7 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K09 — Czy los Michala jest w E01 potwierdzony (niedopowiedzenie, ujecie ekranu telefonu, czy dopiero E02)?
 
@@ -453,7 +504,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A03 (czy Michal pojawia sie w arkuszu jako zmarly), PK-A06 rekwizyty (sweter, telefon), PK-D01; klipy: sc. 10 i 14 (poza Scena 1); Scena 1: Michal zywy, bez wplywu |
 | Blokuje / zalezy od | zalezy od: RD-P08, RD-K21; blokuje: brak |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 30 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 25 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K10 — Jaka jest regula jezykowa Very i Agi w E01 (norweski, polski) i w jakim jezyku w klipie maja zabrzmiec ...
 
@@ -469,7 +520,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A04 arkusze glosow (jezyk, akcent), PK-A08 przewodnik promptow (jezyk w cudzyslowie), PK-B03 dialogi, PK-D02 plan polskiego glosu; klipy: P1-P4, sc. 3, 8 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: RD-K02, ECHO-020 (RD-K01 rozstrzygnieta); blokuje: RD-P04 |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 18 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 14 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K11 — Czy Dabrowski jest bylym mezem czy bylym partnerem Very i jakie nazwisko nosi Aga?
 
@@ -485,7 +536,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A03 (karta Dabrowskiego i Very, pole "relacja"), PK-A01; klipy: P1-P3 (poza Scena 1), brak wplywu na dialogi |
 | Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-K05 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 31 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 26 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K12 — Czy podajemy rok teraznosci (i tym samym epoke blokow przeszlosci), czy zostaje "bez roku"?
 
@@ -500,8 +551,9 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant C | C (PROPOZYCJA). Rok w kadrze jako napis lub system "X LAT WCZESNIEJ" (P1 40, P2 29, P3 15, P4 12; AN1 N-09). Plusy: (1) jeden czytelny system napisow; (2) widz nie musi liczyc. Minusy: (1) zmienia trzy napisy SC (L186, L431, L869; G2); (2) napisy w obrazie lub montazu (RD-P08). |
 | Wplyw na pakiet i klipy | PK-A02 przewodnik wizualny (epoki), PK-A06 rekwizyty (telefony, laptopy w P4), PK-A08; klipy: P1-P4 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-P08, RD-K20; powiazana z: RD-K25 (bez wymogu kolejnosci) |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 5 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Decyzje ECHO dotykajace pozycji | DECYZJA ECHO DOTYKA POZYCJI, NIE ROZSTRZYGAJAC JEJ: ECHO-051 `DEC L57` `Cytat: "2a"` `DEC L57` `jedna os czasu Very i Agi` (P2 Vera 35 lat, P3 Vera 49 lat, podany rok; poprawic napisy w E01 i E02; wiek zgodny z SC L429 i L613, RZ-06). Rok bezwzgledny: `DEC L57` `rok bezwzgledny zalezy od otwartej decyzji o roku terazniejszosci (nie rozstrzygnieta)`; rok terazniejszosci wlasciciel nadal wymienia wsrod otwartych: `DEC L78` `rok terazniejszosci`. Pytanie karty (rok terazniejszosci, warianty A, B, C) zostaje OTWARTE |
+| Status | OTWARTA (kontekst: ECHO-051; pytanie karty nierozstrzygniete) |
+| Kolejnosc rozstrzygania | 2 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K13 — Jakie jest zrodlo przyjazni Marty i Agi ("ze studiow", "z akademika", inne) i czy E01 ma ja czytelnie zasiac?
 
@@ -517,7 +569,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A03 (pole "relacje"), PK-A06 (kontakt w telefonie Marty), PK-B03; klipy: sc. 2 i 5 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: RD-P08; blokuje: brak |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 32 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 27 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K14 — Jaka jest logika sc. 15 (T+8, stan zalogi gazowca) i czy sc. 15 wchodzi do E01 i do wsadu?
 
@@ -532,8 +584,9 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant C | C (PROPOZYCJA). Zmiana T+8 na T+1 lub T+2 (i przesuniecie prologu E02). Plusy: (1) usuwa sprzecznosc czasowa; (2) sc. 15 blizej T0. Minusy: (1) zmienia naglowek SC L1228 i prolog E02 (poza zakresem); (2) zalezy od RD-K03. |
 | Wplyw na pakiet i klipy | PK-A01, PK-A05 lokacja Baltyk/gazowiec (czy w ogole potrzebna), PK-A09 katalog kadrow (sc. 15: ujecia bez postaci), PK-B07 (poza Scena 1); klipy: sc. 15 (wymaga testu filtrow tresci: RD-P11) |
 | Blokuje / zalezy od | zalezy od: RD-K19, RD-P11; blokuje: PK-A09 w czesci sc. 15 |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 33 (poziom zaleznosci 5; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Decyzje ECHO dotykajace pozycji | CZESC ROZSTRZYGNIETA: (1) czy sc. 15 wchodzi do E01: ECHO-058 `DEC L64` `Cytat: "9a"` `DEC L64` `E01 = 60 min z czolowka i Scena 15`; (2) prolog E02 = T+9 (AN2 D-05 wariant A, E02 poza zakresem): ECHO-055 `DEC L61` `prolog E02 = T+9 ze zdaniem o zgubionym kursie`. NIEROZSTRZYGNIETE: logika sc. 15 (T+8, stan zalogi gazowca; warianty A, B, C karty): `DEC L78` `logika Sceny 15`; udzial sc. 15 we wsadzie zalezy od testu filtrow tresci (RD-P11) |
+| Status | OTWARTA (czesciowo rozstrzygnieta: ECHO-055, ECHO-058) |
+| Kolejnosc rozstrzygania | 28 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K15 — Czy realne marki i instytucje (TVN, TVN24, CNN, WHO, ESA, PSE, Szpital Bielanski, UW, Gazoport Swinoujscie) ...
 
@@ -549,7 +602,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-C04 prawa i licencje, PK-A02, PK-A06 (teksty ekranowe), PK-A08; klipy: wstawki medialne, sc. 14 (ESA, WHO), sc. 4, 15; Scena 1: tylko ogolny zolty tramwaj (P2 sek. 3 REF_TRAMWAJ) |
 | Blokuje / zalezy od | zalezy od: ECHO-023 (RESEARCH-004); blokuje: RD-P08; powiazana z: RD-K04 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 12 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 8 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K16 — Jakie wlosy (kolor, dlugosc, fryzura) ma Karolina w calym E01: jasne czy ciemnobrazowe do ramion?
 
@@ -564,8 +617,10 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant C | C (PROPOZYCJA). Wlasciciel podaje inny opis (np. po obejrzeniu referencji z archiwalnych klipow lub nowych obrazow). Plusy: (1) pelna kontrola nad kanonem wygladu; (2) jeden opis dla wszystkich plikow. Minusy: (1) dodatkowy krok (referencje do zatwierdzenia) opozni arkusz w PK-A03; (2) rozbieznosc z CLIP 0 i beatami pozostaje do poprawienia. |
 | Wplyw na pakiet i klipy | PK-A03 biblia postaci (arkusz Karoliny), PK-B06 paczka referencji, PK-A08 (opis w prompcie), PROD-002 (stale zasady Z3 i referencja EL_KAROLINA; plan historyczny); klipy: Scena 1 (K02, K04-K07) oraz sc. 9, 10, 14 |
 | Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-K20, RD-P15, RD-K27, RD-P24, arkusz Karoliny i obrazy referencyjne |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 10 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Rozstrzygniecie | wariant A tej karty (ciemnobrazowe wlosy do ramion). Litera "a" w cytacie wlasciciela jest litera jego listy pytan (pyt. 11), nie litera wariantu tej karty. Tresc wpisu: `DEC L66` `Zgodne z instrukcja produkcyjna; poprawic A03 (charakterystyki mowily jasne wlosy)`. Pytanie karty dotyczylo calego E01, wpis nie wprowadza wyjatkow. Rozbieznosc RZ-07 (N02 L24 vs UAF L26) ma rozstrzygniecie wlasciciela; cytaty w sek. 7 zostaja jako zapis zrodel. |
+| Co zostaje otwarte | zielona kurtka: wplyw na RD-K27 (plan kostiumow per scena i dzien, OTWARTA); poprawa arkusza Karoliny w PK-A03 oraz dokumentow rzedu 4 (N02, beaty sc. 9-10) to osobne tematy (G6), nie rejestr |
+| Status | ROZSTRZYGNIETA (ECHO-060): `DEC L66` `Cytat: "11a"` `DEC L66` `ciemne wlosy do ramion, zielona kurtka` |
+| Kolejnosc rozstrzygania | - (podjeta, ECHO-060; karta zachowana jako zapis wariantow i kontekstu) |
 
 #### RD-K17 — Czy dinozaur na swetrze Michala ma okulary i jaki ma kolor?
 
@@ -581,7 +636,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A03 (Michal), PK-A06 rekwizyty (sweter), PK-B06 (REF_SWETER_DINOZAUR), PK-A08; klipy: Scena 1 (K03 insert swetra, K02, K04-K07), sc. 10 i 14 |
 | Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: RD-P15, RD-K21, RD-P18, arkusz Michala |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 11 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 5 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K18 — Ktora kolejnosc obowiazuje na poczatku odcinka: sc. 2, P1, sc. 3 (scenariusz) czy sc. 2, sc. 3, P1 (materialy ...
 
@@ -595,9 +650,9 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant B | B (PROPOZYCJA). Kolejnosc sc. 2, sc. 3, P1 (zgodna z U06 i N01; AN1 N-05 wariant 1). Plusy: (1) krzywa Adam i fiolka sa wyzwalaczem mlodej Very; (2) pierwszy "hak" w 4-5 minucie (AN1). Minusy: (1) przestawienie segmentow w SC (osobny temat poprawek); (2) zmienia metraz poczatku (RD-P01). |
 | Wariant C | C (PROPOZYCJA). Kolejnosc SC i teaser 10-15 s z sc. 3 przed sc. 1 (AN1 N-05 wariant 2). Plusy: (1) sc. 1 bez zmian; (2) dodaje wczesny sygnal zagrozenia. Minusy: (1) nowy element spoza SC (G3); (2) koliduje z "pierwsze zimne ujecie w calym odcinku" (`SC L261` `Pierwsze zimne ujęcie w całym odcinku.`). |
 | Wplyw na pakiet i klipy | PK-A09 katalog kadrow i przejsc (spis przejsc 2-P1-3), PK-D01 plan montazu, PK-A02 (kolor: ciepla sc. 2, zimna sc. 3); klipy: poczatek odcinka; Scena 1 bez wplywu (jej koniec i poczatek sc. 2 zachowane) |
-| Blokuje / zalezy od | zalezy od: RD-P01; blokuje: RD-K05, spis przejsc (sek. 6) |
+| Blokuje / zalezy od | zalezy od: ECHO-058 (RD-P01 rozstrzygnieta); blokuje: RD-K05, spis przejsc (sek. 6) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 22 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 18 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K19 — Jak konczy sie odcinek: wedlug scenariusza (Aga "To niemozliwe", Vera, czern, sc. 15) czy wedlug noty (Marta ...
 
@@ -611,9 +666,9 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant B | B (PROPOZYCJA). Zakonczenie wedlug noty (trzy kadry; Marta z teczka i zdjeciem Piotra; Aga przy zwlokach; Vera). Plusy: (1) spelnia obietnice noty; (2) silny osobisty cliffhanger. Minusy: (1) wymaga nowych ujec (zdjecie Piotra: RD-K08; Aga przy zwlokach: RD-K06) i zmiany sc. 14-15 (G3); (2) sc. 15 przestaje byc koncem odcinka. |
 | Wariant C | C (PROPOZYCJA). Wedlug scenariusza plus jedno mikroujecie: Marta otwiera szafe, patrzy na teczke i nie otwiera jej (AN1 E01-04 wariant 2). Plusy: (1) splaca zasiew SC L158 i L582-L583; (2) nie wymaga zdjecia Piotra. Minusy: (1) dodaje ujecie spoza SC (G3, ok. 5 s w sc. 14); (2) nota SC L26-L28 nadal do poprawy. |
 | Wplyw na pakiet i klipy | PK-A06 rekwizyty (teczka, mapa), PK-A09 (przejscia 14-15, czern), PK-D01 plan montazu; klipy: sc. 14 i 15 (poza Scena 1); Scena 1 bez wplywu |
-| Blokuje / zalezy od | zalezy od: RD-K03, RD-K06, RD-K08; blokuje: RD-P06, RD-K07, RD-K14, RD-P07 |
+| Blokuje / zalezy od | zalezy od: RD-K03, ECHO-053 (RD-K06 rozstrzygnieta), RD-K08; blokuje: RD-P06, RD-K14, RD-P07 |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 13 (poziom zaleznosci 4; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 9 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K20 — Jaki stroj i wyglad ma Marta (bluza PSE, marynarka, "mundur") i Vera w kazdej epoce?
 
@@ -627,9 +682,9 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant B | B (PROPOZYCJA). Kostium Marty zmienny w czasie (np. marynarka w sc. 2, bluza lub inny stroj w sc. 11, 14) i oddzielny wyglad Very per epoka. Plusy: (1) oddaje upadek ladu w sc. 11 i 14 (N08, ewolucja sali PSE); (2) wiecej informacji dla obrazow referencyjnych per scena. Minusy: (1) wymaga planu kostiumow per scena i dzien (AN3 R-08); (2) duzo dodatkowych referencji (RD-P15). |
 | Wariant C | C (PROPOZYCJA). Wlasciciel opisuje Marte i Vere w kazdej epoce samodzielnie. Plusy: (1) pelna kontrola kanonu; (2) usuwa sprzecznosci rzedu 4. Minusy: (1) najdluzszy czas przygotowania arkusza w PK-A03; (2) blokuje obrazy referencyjne Very (piec wizerunkow). |
 | Wplyw na pakiet i klipy | PK-A03 biblia postaci (arkusze Marty i Very w 5 epokach), PK-B06, PK-A08; klipy: Marta w sc. 2, 5, 6, 11, 14 i telefon w Scenie 1 (tylko glos); Vera w sc. 3, 8, P1-P4 |
-| Blokuje / zalezy od | zalezy od: RD-K12, RD-K02, RD-K16; blokuje: RD-P15, arkusze Marty i Very; powiazana z: RD-K27 (bez wymogu kolejnosci) |
+| Blokuje / zalezy od | zalezy od: RD-K12, RD-K02, ECHO-060 (RD-K16 rozstrzygnieta); blokuje: RD-P15, arkusze Marty i Very; powiazana z: RD-K27 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 17 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 12 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K21 — Gdzie lezy sweter w sc. 10 i 14: na krzesle czy na fotelu, i czy to "pokoj" czy "mieszkanie" Karoliny?
 
@@ -645,7 +700,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A05 biblia lokacji (pokoj Karoliny), PK-A06 rekwizyty (sweter), PK-B05 ciaglosc; klipy: sc. 10, 14 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: RD-K17; blokuje: RD-K09; powiazana z: RD-K31 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 23 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 19 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K22 — Czy kolega z PSE w sc. 11 nadal ma sie nazywac "Marek" (zmiana imienia to zmiana kwestii)?
 
@@ -661,7 +716,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A03 (postac epizodyczna Marek z PSE, Beata, Agnieszka, Ela), PK-B03 dialogi; klipy: sc. 11 (poza Scena 1); brak wplywu na Scene 1 |
 | Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 34 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 29 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K23 — Czy porzadkujemy os T w E01 (trzy cofniecia kolejnosci i SMS-y Michala), przestawiajac segmenty, zmieniajac ...
 
@@ -675,9 +730,10 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant B | B (PROPOZYCJA). Zmienic etykiety T (wstawka T-10 jako T-9, sc. 8 jako T-7, sc. 9 jako T-5 rano; AN1 E01-08 wariant 2). Plusy: (1) kolejnosc plikow bez zmian; (2) male zmiany w naglowkach. Minusy: (1) zmienia naglowki SC (G2); (2) SMS Michala (09:47 vs "wczoraj") nadal wymaga osobnej decyzji. |
 | Wariant C | C (PROPOZYCJA). Zostawic kolejnosc i etykiety (cofniecia wyczuwalne tylko czesciowo, AN1). Plusy: (1) zero zmian w SC; (2) zero kosztu przebudowy. Minusy: (1) krzywa informacji i napiecia pozostaje oslabiona (AN1 N-04, N-06); (2) SMS Michala 09:47 i "Po wczoraj: nic" nadal koliduja. |
 | Wplyw na pakiet i klipy | PK-A09 (spis przejsc w kolejnosci SC), PK-D01 plan montazu, PK-A01 (os czasu T), PK-C01 tracker; klipy: cala os odcinka poza Scena 1 |
-| Blokuje / zalezy od | zalezy od: RD-K03, RD-K04, RD-P01; blokuje: RD-K06, RD-K30, RD-K28, spis przejsc |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 4 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Blokuje / zalezy od | zalezy od: RD-K03, RD-K04, ECHO-058 (RD-P01 rozstrzygnieta); blokuje: RD-K30, RD-K28, spis przejsc |
+| Decyzje ECHO dotykajace pozycji | DECYZJA ECHO DOTYKA POZYCJI, NIE ROZSTRZYGAJAC JEJ: ECHO-053 `DEC L59` `przesuniecie naglowkow sc. 12-13` (dzien smierci Pawla, RD-K06) zmienia naglowki T dwoch scen osi; pytanie karty (trzy cofniecia kolejnosci i SMS-y Michala) zostaje OTWARTE |
+| Status | OTWARTA (kontekst: ECHO-053; pytanie karty nierozstrzygniete) |
+| Kolejnosc rozstrzygania | 13 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K24 — Jakie imie i wiek ma Wolska (E01 pokazuje tylko "Wicepremier Wolska", bez imienia i bez zblizenia twarzy)?
 
@@ -692,8 +748,10 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant C | C (PROPOZYCJA). W E01 bez imienia i wieku (tylko "Wolska" i sylwetka tylem), decyzja dla E02/E03 osobno. Plusy: (1) E01 niezalezne od sporu; (2) kamera i tak nie pokazuje twarzy z bliska (SC L1153). Minusy: (1) arkusz postaci Wolskiej niepelny; (2) decyzja nadal potrzebna dla E02 i E03. |
 | Wplyw na pakiet i klipy | PK-A03 (karta Wolskiej, wiek sylwetki), PK-A09 (ujecie za plecami premiera); klipy: wstawka T-1 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: decyzji dla E02 i E03 (poza zakresem); blokuje: brak |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 35 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Rozstrzygniecie | wariant B tej karty (Anna, 51 lat; w AN2 D-03 to wariant B: `AN2 L876` `B: Anna 51 (+ zmiana gen. Sowy)`). Litera "b" w cytacie wlasciciela jest litera jego listy pytan (pyt. 3), nie litera wariantu tej karty. Odczyt Orkiestratora w tym wpisie: `DEC L58` `E01 bez zmian, o ile nie wystepuje imie`. |
+| Co zostaje otwarte | konsekwencja wariantu B dla generalicy Sowy (AN2 D-03) nie jest wymieniona we wpisie ECHO-052; funkcja Wolskiej w E02 (AN2 D-12): `DEC L58` `funkcja (p.o. premiera od T+2) wg E03, o ile E03 ja okresla`; zmiany w E02 i E03 poza zakresem (ECHO-005) |
+| Status | ROZSTRZYGNIETA (ECHO-052): `DEC L58` `Cytat: "3b"` `DEC L58` `Wolska = Anna, 51 lat (zgodnie z E03)` |
+| Kolejnosc rozstrzygania | - (podjeta, ECHO-052; karta zachowana jako zapis wariantow i kontekstu) |
 
 #### RD-K25 — Ile lat temu opublikowal Dabrowski artykul (ok. 12 czy 18) i co z liczba "pieciu plus trzynastu lat" w P4?
 
@@ -709,7 +767,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A03 (wiek Very w P4), PK-A06 (artykul, przypis), PK-B03; klipy: P4 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-K12, RD-K05, RD-K29 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 36 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 30 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K26 — Co oznacza "dwie sekwencje genetyczne / To niemozliwe" w Zero Day i czy rozwijamy watek odpornosci ("ocalaly ...
 
@@ -725,7 +783,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A01 (zasady swiata), PK-A06 rekwizyty (ekran z sekwencjami), PK-A09; klipy: sc. 14 ujecie Agi (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: RD-K04, ECHO-020 (RD-K01, wariant A); blokuje: brak; powiazana z: RD-K07 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 37 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 31 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K27 — Jaki plan kostiumow ma Karolina per scena i dzien (sc. 1, sc. 9 w T-6, sc. 10 w T-5, sc. 14 w T0): jeden ...
 
@@ -739,9 +797,10 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wariant B | B (PROPOZYCJA). Plan kostiumow per scena i dzien: osobny stroj dla sc. 1, sc. 9 (T-6), sc. 10 (T-5) i sc. 14 (T0), wpisany do arkusza Karoliny (stroje podaje lub zatwierdza wlasciciel). Plusy: (1) realizm uplywu dni i czytelna ciaglosc w obrebie sceny; (2) stroj sc. 14 moze wspierac zmiane stanu postaci (bez nowych kwestii). Minusy: (1) wiecej obrazow referencyjnych i prob (RD-P15); (2) kazdy stroj to nowy fakt wizualny spoza SC (G3), wymaga zatwierdzenia wlasciciela. |
 | Wariant C | C (PROPOZYCJA). Jeden stroj w dniach zwyklych (sc. 1, 9, 10) i osobny stroj tylko w sc. 14 (T0). Plusy: (1) mniej arkuszy niz w wariancie B; (2) akcent wizualny na Zero Day. Minusy: (1) sc. 9 (T-6) i sc. 10 (T-5) to rozne dni, wiec jeden stroj pozostaje uproszczeniem; (2) stroj sc. 14 jest nowym faktem wizualnym spoza SC (G3). |
 | Wplyw na pakiet i klipy | PK-A03 biblia postaci (arkusz Karoliny: pole kostiumy per scena i dzien), PK-A06 ciaglosc, PK-B05 ciaglosc Sceny 1, PK-B06 referencje; klipy: Scena 1 (stroj Karoliny w promptach klipow z Karolina), sc. 9, 10, 14 poza Scena 1 |
-| Blokuje / zalezy od | zalezy od: RD-K16, RD-K30; blokuje: PK-A03 (kostiumy), PK-B06; powiazana z: RD-K20, RD-P24 (bez wymogu kolejnosci) |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 38 (poziom zaleznosci 4; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Blokuje / zalezy od | zalezy od: ECHO-060 (RD-K16 rozstrzygnieta), RD-K30; blokuje: PK-A03 (kostiumy), PK-B06; powiazana z: RD-K20, RD-P24 (bez wymogu kolejnosci) |
+| Decyzje ECHO dotykajace pozycji | CZESC ROZSTRZYGNIETA: kurtka Karoliny jest zielona (ECHO-060 `DEC L66` `Cytat: "11a"` `DEC L66` `ciemne wlosy do ramion, zielona kurtka`; wpis: `DEC L66` `Zgodne z instrukcja produkcyjna`). NIEROZSTRZYGNIETE: plan kostiumow per scena i dzien (sc. 1, 9, 10, 14) i reszta stroju; wpis nie wybiera wariantow A, B ani C |
+| Status | OTWARTA (czesciowo rozstrzygnieta: ECHO-060) |
+| Kolejnosc rozstrzygania | 32 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K28 — Jaki plan stanow mapy PSE na osi T przyjmujemy: wedlug scenariusza (sc. 5: telebimy spokojne, bez zmiany ...
 
@@ -757,7 +816,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A06 biblia rekwizytow i ciaglosci (rekwizyt: mapa PSE, stany na osi T), PK-A05 (karta lokacji PSE), PK-A02 (kolory ostrzegawcze), PK-A09 (inserty bez postaci); klipy: inserty mapy w sc. 2, 5, 11, 14 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: RD-K23, RD-K30; blokuje: PK-A06 (stany mapy); powiazana z: RD-P21, RD-P28 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 39 (poziom zaleznosci 4; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 33 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K29 — Czy przypis o V. Strand w artykule Dabrowskiego ma miec jedno brzmienie w calym E01, czy zostaja dwa rozne ...
 
@@ -773,7 +832,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A06 (rekwizyt: artykul i przypis, tekst ekranowy), PK-A08 (tekst w obrazie: czytelnosc BRAK DANYCH), PK-D01 plan montazu (insert); klipy: insert artykulu w sc. 8 i P4 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: PK-A06 (przypis); powiazana z: RD-P08, RD-K25 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 40 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 34 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K30 — Ktory dzien osi T maja sceny 1 i 2 (SC nie podaje T; beaty dopisuja T-14) i czy potwierdzamy go jako dzien ...
 
@@ -789,7 +848,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A03 (kostiumy sc. 1), PK-A05 i PK-A06 (swiatlo dnia, mapa), PK-B01 karta Sceny 1 (pole "dzien T"), PK-B05; klipy: Scena 1 i sc. 2 (dzien w opisie scenografii, bez napisu w kadrze) |
 | Blokuje / zalezy od | zalezy od: RD-K23; blokuje: RD-K27, RD-K28, PK-B01 (dzien sceny 1) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 19 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 15 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K31 — Czy mieszkanie Very i Marka w P2 (ok. 11 lat po przyjezdzie) i w P3 (ok. 25 lat po przyjezdzie) to jedno ...
 
@@ -805,7 +864,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A05 biblia lokacji (karta: mieszkanie Very i Marka, jeden lub dwa stany), PK-A06 rekwizyty i ciaglosc (krzeselko dzieciece w P2, stol i lodowka w P3), PK-A02 przewodnik wizualny (wnetrza P2 i P3); klipy: P2 i P3 (poza Scena 1); Scena 1 bez wplywu |
 | Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-K21 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 41 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 35 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-K32 — Czy nazwisko Michala w materialach ma byc zgodne z SC (Zawadzki), czy zmiana nazwiska jest zamierzona (N02: ...
 
@@ -821,7 +880,7 @@ Kazda karta: pytanie, kontekst z cytatami, trzy warianty (PROPOZYCJE) po dwa plu
 | Wplyw na pakiet i klipy | PK-A03 biblia postaci (arkusz Michala), PK-B06 paczka referencji (nazwy zestawow), PK-D01 plan montazu (napisy koncowe); klipy: brak (nazwisko nie pada w dialogu) |
 | Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: arkusz Michala (PK-A03) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 42 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 36 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 ---
 
@@ -842,8 +901,10 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wariant C | C (PROPOZYCJA). Cel ok. 52-55 min (ADR, ARS) z czolowka 62 s. Plusy: (1) nizszy koszt generacji; (2) zgodne z ADR (log decyzji rewizyjnych). Minusy: (1) podstawa liczbowa (ARS 52:15) to blad rachunkowy (AN3 R-14); (2) wymaga skrocenia scen lub wyciecia (zmiana tresci, G2, G3). |
 | Wplyw na pakiet i klipy | PK-A01 biblia serialu (format), PK-C03 budzet (liczba sekund), PK-C01 tracker, PK-D01 plan montazu, PK-E02 plan testow; klipy: liczba i dlugosc klipow calego odcinka; Scena 1 (RD-P02) |
 | Blokuje / zalezy od | zalezy od: RD-K03, RD-K04; blokuje: RD-K23, RD-P21, RD-P06, RD-K18, RD-P02, RD-K05, RD-P22, RD-P25, budzet |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 3 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Rozstrzygniecie | wariant A tej karty (cel 60 min, SC L3), z czolowka i ze Scena 15 w odcinku. Litera "a" w cytacie wlasciciela jest litera jego listy pytan (pyt. 9), nie litera wariantu tej karty. Odczyt Orkiestratora w tym wpisie (do sprostowania przez wlasciciela): `DEC L64` `60 min to cel produkcyjny; faktyczny metraz wyniknie z plikow scen`. |
+| Co zostaje otwarte | rozklad metrazu na sceny (redystrybucja wg AN1 d4) nie jest we wpisie okreslony i wynika z plikow scen; baza Sceny 1 i jej metraz: RD-P02 (OTWARTA); logika sc. 15: RD-K14 (czesciowo, OTWARTA); luki czasu wypelnia sie wg ECHO-061 (RD-P21, RD-P22, RD-P23) |
+| Status | ROZSTRZYGNIETA (ECHO-058): `DEC L64` `Cytat: "9a"` `DEC L64` `E01 = 60 min z czolowka i Scena 15` |
+| Kolejnosc rozstrzygania | - (podjeta, ECHO-058; karta zachowana jako zapis wariantow i kontekstu) |
 
 #### RD-P02 — Ktora wersja Sceny 1 jest baza produkcji i jaki jest jej metraz (75 s z PROD-002, ok. 210 s z SC, 84 s z ...
 
@@ -857,9 +918,9 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wariant B | B (PROPOZYCJA). Rozszerzenie do ok. 210 s klipami miejskimi wylacznie z elementow SC L68-L70 (P2 sek. 7 poz. 12). Plusy: (1) zgodne z etykieta SC L62; (2) kadry miejskie bez postaci buduja realny wyglad (ECHO-041). Minusy: (1) 6 dodatkowych klipow = wyzszy koszt (P2 sek. 7 poz. 12); (2) kadry spoza dialogu to PROPOZYCJA REZYSERSKA (G3). |
 | Wariant C | C (PROPOZYCJA). Dociagniecie do 84 s wg rozpiski (dluzsze ujecia U2 i U6 rozpiski ARS bez nowych kwestii). Plusy: (1) zgodne z rozpiska ARS (rzad 4); (2) male wydluzenie, bez nowych klipow. Minusy: (1) rozpiska opiera sie na starszej wersji scenariusza (AN3 R-20); (2) ujecie U2 rozpiski ARS nie ma w SC kwestii, wiec wydluzenie to martwa cisza lub dopisek (P2 T2). |
 | Wplyw na pakiet i klipy | PK-B01 karta Sceny 1, PK-B03 dialogi, PK-B04 sygnaly, PK-B05 ciaglosc, PK-B06 referencje, PK-B07 kadry uzupelniajace, PROD-002 (os czasu), PROD-003 (wersja tekstowa); klipy: K01-K08 i ewentualne klipy miejskie |
-| Blokuje / zalezy od | zalezy od: RD-P01, RD-P21; blokuje: RD-P25, PK-B07 |
+| Blokuje / zalezy od | zalezy od: ECHO-058 (RD-P01 rozstrzygnieta), ECHO-061 (RD-P21 rozstrzygnieta); blokuje: RD-P25, PK-B07 |
 | Status | OTWARTA (brak wpisu ECHO o bazie i metrazu Sceny 1; plik Sceny 1: `docs/produkcja/ZERO-PROD-002-scena1-kling/scena1_kling.md`) |
-| Kolejnosc rozstrzygania | 24 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 20 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P03 — Czy regula audio to "dwie warstwy" (w klipie dialog, ambient i efekty bez muzyki, muzyka w montazu) i czy ...
 
@@ -875,7 +936,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-A07 biblia dzwieku, PK-A08 przewodnik promptow (zdanie "no BGM"), PK-B04 sygnaly, PK-D03 muzyka/grade/eksport, PK-C02 kontrola jakosci; klipy: wszystkie (zdanie w prompcie); Scena 1: zastosowanie reguly w RD-P26 |
 | Blokuje / zalezy od | zalezy od: ECHO-008 (regula audio u wlasciciela); blokuje: RD-P06, RD-P19, RD-P26 |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 14 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 10 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P04 — Jaka strategia dialogow przy polskim glosie powstajacym poza modelem (ECHO-048): ruch ust w klipie wg ...
 
@@ -890,8 +951,9 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wariant C | C (PROPOZYCJA). Proba polskiej mowy wprost w Seedance 2.5 (kwestie kanonu PL w prompcie), wybor po tescie; zapas: wariant A lub B. Plusy: (1) moze dac polski lip-sync bez dubbingu; (2) test na wlasnym klipie zamyka BRAK DANYCH o polskim. Minusy: (1) polski nie jest na liscie 11 jezykow (R2S L24); jakosc i akcent: BRAK DANYCH; (2) koszt testu (RD-P10, RD-P20) i niezgodnosc z zalozeniem polskiego glosu poza modelem (AN3 L860). |
 | Wplyw na pakiet i klipy | PK-A04 arkusze glosow, PK-A08, PK-B03 arkusz dialogow (kolumny PL i EN), PK-D02 plan polskiego glosu, PK-E02 plan testow; klipy: wszystkie z dialogiem; Scena 1: PROD-002 P-2 (plan historyczny) |
 | Blokuje / zalezy od | zalezy od: RD-P20, RD-K10; blokuje: RD-P17, PK-D02, PK-B03 |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 25 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Decyzje ECHO dotykajace pozycji | DECYZJE ECHO DOTYKAJA POZYCJI, NIE ROZSTRZYGAJAC JEJ: zalozenie wlasciciela o zrodle polskiego glosu (ECHO-062, `DEC L68` `Cidens może się połączyć z Eleven Labs i tak będziemy to generować`); odczyt Orkiestratora: `DEC L68` `pliki scen zakladaja generowanie polskiego glosu przez ElevenLabs podlaczone do Seedance (zalozenie wlasciciela)`; szczegoly techniczne (format audio, znaczniki czasu, lip-sync): `DEC L68` `NIEPOTW. do sprawdzenia w tescie zerowym`; sciezka polaczenia z Seedance (ECHO-066): `DEC L72` `wybor sciezki pozostaje Twoj`. Wybor strategii dialogow (warianty A, B, C karty) zostaje OTWARTY |
+| Status | OTWARTA (kontekst: ECHO-062, ECHO-066; pytanie karty nierozstrzygniete) |
+| Kolejnosc rozstrzygania | 21 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P05 — Czy w jednym klipie Seedance 2.5 moze mowic kilka osob kolejno (jedna naraz), czy zostaje zasada "jedna osoba ...
 
@@ -907,7 +969,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-A08, PK-B03, PK-B05 ciaglosc, PK-C02 kontrola jakosci; klipy: K04, K05 (Scena 1), sc. 11, 14 (poza Scena 1) |
 | Blokuje / zalezy od | zalezy od: RD-P20; blokuje: plan klipow dialogowych |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 43 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 37 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P06 — Jaki rytm i czas ma montaz Zero Day (3-4 s, 5 s czy ok. 7 s na ujecie) i jak konczy sie muzyka sc. 14?
 
@@ -921,9 +983,9 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wariant B | B (PROPOZYCJA). Ujecia ok. 5 s, motyw glowny 4-5 s przed czernia (U04 L54). Plusy: (1) zgodne z N08 L105 i U03 L113; (2) etykieta SC (ok. 4 min) blizej spelnienia. Minusy: (1) motyw glowny w E01 to nowy element dzwiekowy (RD-P03); (2) wymaga licencji muzyki (RD-P19). |
 | Wariant C | C (PROPOZYCJA). Ujecia ok. 7 s (beaty), ostatni smyczek urwany (beaty). Plusy: (1) ujecia zgodne z beatami 7 s i klipem >= 4 s; (2) dluzszy oddech sceny. Minusy: (1) suma ok. 112 s (16 beatow po ok. 7 s, AN3 R-25) nie zgadza sie z etykieta 4 min; (2) zalezy od RD-P03 (muzyka w klipie). |
 | Wplyw na pakiet i klipy | PK-D01 plan montazu, PK-D03 muzyka/grade/eksport, PK-A09 (przejscia 14-15), PK-A07; klipy: sc. 14 (poza Scena 1) |
-| Blokuje / zalezy od | zalezy od: RD-P01, RD-K19, RD-P03; blokuje: RD-P07, RD-P19 |
+| Blokuje / zalezy od | zalezy od: ECHO-058 (RD-P01 rozstrzygnieta), RD-K19, RD-P03; blokuje: RD-P07, RD-P19 |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 20 (poziom zaleznosci 5; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 16 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P07 — Jaki typ i czas maja oba czarne ekrany sc. 14 (ciecie czy fade; ile ms)?
 
@@ -939,7 +1001,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-A09 katalog przejsc (HARD CUT TO BLACK), PK-D01, PK-A07 (cisza po czerni); klipy: czern to montaz, nie klip (brak klipu generowanego) |
 | Blokuje / zalezy od | zalezy od: RD-K19, RD-P06; blokuje: brak |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 44 (poziom zaleznosci 6; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 38 (poziom zaleznosci 4; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P08 — Gdzie realizujemy napisy T i P1-P4, paski TV, SMS-y i ekrany: w montazu czy w obrazie, i po polsku?
 
@@ -955,7 +1017,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-A02 przewodnik wizualny (typografia), PK-A06 (lista tekstow), PK-D01, PK-A08 (zdanie w prompcie); klipy: wstawki, sc. 3, 8, P1-P4, 14; Scena 1: insert ekranu telefonu (P2 sek. 7 poz. 15); napis "ZERO" osobno w RD-P25 |
 | Blokuje / zalezy od | zalezy od: RD-K12, RD-K15; blokuje: RD-K09, RD-K13, RD-P25, RD-P29; powiazana z: RD-K29 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 15 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 11 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P09 — Jaka tolerancje czasu (ms) uznajemy przy weryfikacji klipu i jakie tempo mowy PL i EN przyjmujemy do osi?
 
@@ -971,7 +1033,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-C02 kontrola jakosci (kryteria), PK-B03, PK-B04, PK-A08; klipy: wszystkie; Scena 1: sek. 6 PROD-002 |
 | Blokuje / zalezy od | zalezy od: RD-P20, RD-P14; blokuje: brak |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 45 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 39 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P10 — Wariant i rozdzielczosc: Seedance 2.5 (4-30 s, do 4k, klatka koncowa, do 30 obrazow referencyjnych) czy ...
 
@@ -987,7 +1049,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-C03 budzet i koszty, PK-A08, PK-B05, PK-C01; klipy: wszystkie; Scena 1: PROD-002 sek. 1 i sek. 7 poz. 5 (plan historyczny) |
 | Blokuje / zalezy od | zalezy od: RD-P20; blokuje: budzet PK-C03 |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 46 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 40 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P11 — Czy przed pelnym wsadem robimy test scen ryzykownych dla filtrow tresci (wysypka, martwi marynarze, ...
 
@@ -1003,7 +1065,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-C04 prawa i licencje, PK-E02 plan testow, PK-A09 (sc. 15), PK-A08; klipy: sc. 3, 4, 15, wstawki z markami |
 | Blokuje / zalezy od | zalezy od: ECHO-023 (RESEARCH-004); blokuje: RD-K14, czesc PK-A09 |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 26 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 22 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P12 — Jaka droga uruchomienia Seedance 2.5: API BytePlus ModelArk (klucz API), oficjalne CLI arkcli, czy serwer MCP ...
 
@@ -1018,8 +1080,10 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wariant C | C (PROPOZYCJA). Serwer MCP spoza dostawcy (spolecznosciowy lub polooficjalny) do sterowania z Claude Code. Plusy: (1) sterowanie generowaniem z poziomu Claude Code przez narzedzia MCP (R3S L129); (2) czesc serwerow dziala na kluczu BytePlus (R3S L132). Minusy: (1) brak oficjalnego serwera MCP (R3S L92); wszystkie rzad 4, NIEPOTWIERDZONE co do jakosci (R3S L132); (2) kod osob trzecich z dostepem do klucza API (ocena PROPOZYCJA). |
 | Wplyw na pakiet i klipy | PK-A08 przewodnik promptow (opakowanie wywolania), PK-C01 tracker, PK-C03 budzet, PK-C04 prawa i licencje, PK-E02; klipy: wszystkie (tresc promptu taka sama; zmienia sie opakowanie) |
 | Blokuje / zalezy od | zalezy od: RD-P20; blokuje: brak |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 47 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Rozstrzygniecie | wariant A tej karty (API BytePlus ModelArk bezposrednio, REST, klucz API); wlasciciel wskazal droge na czystym REST API. Odczyt Orkiestratora w tym wpisie (do sprostowania): `DEC L75` `wlasny skrypt Python (tylko biblioteka standardowa) wolajacy bezposrednio REST API BytePlus ModelArk (Seedance 2.5) i ElevenLabs, a NIE serwer MCP`; wariant C karty (serwer MCP spoza dostawcy) jest tym odczytem wykluczony. |
+| Co zostaje otwarte | wariant B karty (oficjalne CLI arkcli) nie jest we wpisie wymieniony; konto BytePlus, aktywacja modelu, saldo i klucz API (konto i sekrety poza rejestrem, R3S L25) to kroki po stronie wlasciciela, klucze: `DEC L75` `klucze wylacznie ze zmiennych srodowiskowych (nigdy w plikach i czacie)`; miejsce pierwszego uruchomienia skryptu: pytanie ABC w runbooku (`DEC L75` `wybor miejsca pierwszego testu jest Twoj`); wariant i rozdzielczosc: RD-P10; zakres testu zerowego: RD-P20 (pole zalezy od: RD-P20 w tej karcie jest tylko zapisem zrodlowym) |
+| Status | ROZSTRZYGNIETA (ECHO-069): `DEC L75` `lokalny skrypt Pythona na czystym REST API (Podejście 2)` |
+| Kolejnosc rozstrzygania | - (podjeta, ECHO-069; karta zachowana jako zapis wariantow i kontekstu) |
 
 #### RD-P13 — Jaki jest kanal i model wydania serialu (platforma, odcinki co tydzien czy calosc, pokaz zamkniety)?
 
@@ -1035,7 +1099,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-D03 muzyka, grade i eksport (format wyjsciowy, napisy koncowe), PK-C04 prawa i licencje (oznaczenie AI), PK-E02 plan testow; klipy: brak; wplyw na eksport, nie na generowanie |
 | Blokuje / zalezy od | zalezy od: wyniku pilota (PL G1: pilot Sceny 1); blokuje: brak |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 48 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 41 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P14 — Jak traktujemy siatke klatek 24 fps (41,667 ms na klatke) wobec osi czasu w ms: os w ms zaokraglona do ...
 
@@ -1051,7 +1115,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-B04 sygnaly (klatki), PK-B05 ciaglosc (klatki first_frame i last_frame), PK-C02, PK-D01 (ustawienie projektu montazowego); klipy: wszystkie (kolumny klatek w osi czasu); Scena 1: sek. 4 PROD-002 (plan historyczny) |
 | Blokuje / zalezy od | zalezy od: RD-P20; blokuje: RD-P09 |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 27 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 23 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P15 — Skad biora sie obrazy referencyjne postaci (reference_image), plansze tla i probki glosu, skoro w ...
 
@@ -1065,9 +1129,10 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wariant B | B (PROPOZYCJA). Obrazy wygenerowane gdzie indziej (inny generator obrazu, klatki istniejace poza repozytorium) oraz probki glosu nagrane przez aktorow lub wlasciciela. Plusy: (1) pelna zgodnosc z decyzjami RD-K16, RD-K17, RD-K20 (obrazy robione pod nie); (2) glos naturalny i prawnie czysty przy zgodach (PK-C04). Minusy: (1) obrazy o twarzach realistycznych moga wymagac drogi przez zasoby `asset://` (R3S L29); skutecznosc: BRAK DANYCH; (2) klatki z Flow nie maja okularow dinozaura (RD-K17) i maja wlosy wg Flow (RD-K16). |
 | Wariant C | C (PROPOZYCJA). Zasoby `asset://`: gotowe "digital characters" lub zasoby prawdziwych osob (aktorzy, modele) po weryfikacji i autoryzacji. Plusy: (1) droga opisana przez dostawce dla prawdziwych twarzy (R3S L29); (2) wieksza kontrola nad wygladem i referencje wielokatne (przod, 3/4, sylwetka; P2 sek. 3). Minusy: (1) prawa i zgody (PK-C04), koszt i procedura autoryzacji osoby (szczegoly: BRAK DANYCH); (2) dostepnosc dla konta wlasciciela i poza Chinami: NIEPOTWIERDZONE (R3S L28). |
 | Wplyw na pakiet i klipy | PK-A03 biblia postaci (kolumna "zrodlo referencji"), PK-A04 arkusze glosow, PK-B06 paczka referencji, PK-C04; klipy: wszystkie z postaciami; Scena 1: referencje postaci Michal i Karolina, plansze tla i probki glosu (P2 sek. 3, nazwy zestawow historyczne) |
-| Blokuje / zalezy od | zalezy od: RD-K16, RD-K17, RD-K20, ECHO-023 (RESEARCH-004); blokuje: RD-P16, RD-P17, PK-B06 |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 21 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Blokuje / zalezy od | zalezy od: ECHO-060 (RD-K16 rozstrzygnieta), RD-K17, RD-K20, ECHO-023 (RESEARCH-004); blokuje: RD-P16, RD-P17, PK-B06 |
+| Decyzje ECHO dotykajace pozycji | DECYZJE ECHO DOTYKAJA POZYCJI, NIE ROZSTRZYGAJAC JEJ: probki glosu - zalozenie wlasciciela, ze glosy generuje ElevenLabs (ECHO-062, `DEC L68` `Cidens może się połączyć z Eleven Labs i tak będziemy to generować`); wyglad Karoliny rozstrzygniety (RD-K16, ECHO-060). Zrodlo obrazow referencyjnych i plansz tla (warianty A, B, C karty) zostaje OTWARTE |
+| Status | OTWARTA (kontekst: ECHO-062; pytanie karty nierozstrzygniete) |
+| Kolejnosc rozstrzygania | 17 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P16 — Jak zapewnic ciaglosc postaci i kadru miedzy klipami: klatka startowa (i koncowa) bez obrazow referencyjnych, ...
 
@@ -1083,7 +1148,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-B05 arkusz ciaglosci Sceny 1 (pary klatek wg PROD-002: K02-K04, K05-K06; plan historyczny), PK-A08, PK-B06; klipy: K04 i K06 (Scena 1), pozostale sceny |
 | Blokuje / zalezy od | zalezy od: RD-P20, RD-P15; blokuje: brak |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 49 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 42 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P17 — Jak realizujemy glos Marty w Scenie 1 (kwestie L08 i L10 przez telefon): glos w klipie z referencja barwy, ...
 
@@ -1099,7 +1164,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-A04 arkusze glosow (Marta), PK-B03 dialogi (L08, L10), PK-B04 sygnaly (glos z telefonu), PK-D02; klipy: K05 (Scena 1), sc. 2, 5, 6 (Marta) |
 | Blokuje / zalezy od | zalezy od: RD-P15, RD-P04; blokuje: brak |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 50 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 43 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P18 — Jak dlugi ma byc insert swetra w Scenie 1: 4 s (pelny klip, minimum Seedance 2.5), 2 s (przyciety w montazu) ...
 
@@ -1115,7 +1180,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-B01 karta Sceny 1, PK-B05 (insert), PK-A06 (sweter), PROD-002 (os czasu K03 i dalsze klipy; plan historyczny); klipy: K03 |
 | Blokuje / zalezy od | zalezy od: RD-K17; blokuje: brak |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 51 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 44 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P19 — Jakie jest zrodlo muzyki (kompozytor, biblioteka z licencja komercyjna, generator z licencja) dla warstwy ...
 
@@ -1131,7 +1196,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-D03 muzyka, grade i eksport, PK-A07 biblia dzwieku, PK-C04 prawa i licencje, PK-C03 budzet; klipy: brak (muzyka poza klipem, o ile RD-P03 = A) |
 | Blokuje / zalezy od | zalezy od: RD-P03, RD-P06; blokuje: brak; powiazana z: RD-P26 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 52 (poziom zaleznosci 6; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 45 (poziom zaleznosci 4; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P20 — Czy przed pelnym wsadem robimy test zerowy (jeden klip) i czy test obejmuje tylko Seedance 2.5, czy tez ...
 
@@ -1145,9 +1210,9 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wariant B | B (PROPOZYCJA). Test porownawczy Seedance 2.5 i 2.5 flash na tym samym klipie (bez rankingu i rekomendacji, ECHO-027). Plusy: (1) wlasciciel widzi oba wyniki obok siebie; (2) odpowiada tez na pytanie o wariant (RD-P10). Minusy: (1) dwa razy wiecej kosztow i pracy; (2) flash ma maks. 720p (R1S L23), wiec porownanie dotyczy 720p. |
 | Wariant C | C (PROPOZYCJA). Bez testu, wsad pod Seedance 2.5 od razu. Plusy: (1) najszybszy start; (2) zgodne z ECHO-048. Minusy: (1) os czasu pozostaje planem bez pomiaru (fps, tempo); (2) ryzyko przerobienia plikow po pierwszych klipach. |
 | Wplyw na pakiet i klipy | PK-E02 wersje i plan testow (pilot, scena 1, odcinek), PK-C03 budzet (koszt testu), PK-A08, PK-C01 tracker; klipy: pierwszy klip testowy Sceny 1 (K05 lub K04 wg PROD-002) |
-| Blokuje / zalezy od | zalezy od: wlasciciela (ECHO-027); blokuje: RD-P04, RD-P14, RD-P05, RD-P09, RD-P10, RD-P12, RD-P16; powiazana z: RD-P28 (bez wymogu kolejnosci) |
+| Blokuje / zalezy od | zalezy od: wlasciciela (ECHO-027); blokuje: RD-P04, RD-P14, RD-P05, RD-P09, RD-P10, RD-P16; powiazana z: RD-P28 (bez wymogu kolejnosci) |
 | Status | OTWARTA (narzedzie: ECHO-048; zakres testu u wlasciciela, ECHO-027) |
-| Kolejnosc rozstrzygania | 6 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 3 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P24 — Czy Karolina ma w Scenie 1 plecak (lub torbe)?
 
@@ -1161,9 +1226,9 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wariant B | B (PROPOZYCJA). Bez plecaka (reka wolna, telefon). Plusy: (1) mniej rekwizytow do ciaglosci; (2) zgodne z SC, ktory plecaka nie opisuje. Minusy: (1) sprzeczne z N02 L24 (dokument rzedu 4); (2) E02 i E03 moga zalozyc plecak (poza zakresem). |
 | Wariant C | C (PROPOZYCJA). Torba zamiast plecaka. Plusy: (1) latwiejsza do ukrycia w kadrze; (2) brak konfliktu z kurtka. Minusy: (1) nowy wymysl spoza SC i N02; (2) wymaga referencji i opisu w arkuszu. |
 | Wplyw na pakiet i klipy | PK-A06 rekwizyty, PK-A03 (Karolina), PK-B05 ciaglosc; klipy: K02, K04-K07 (Scena 1) |
-| Blokuje / zalezy od | zalezy od: RD-K16; blokuje: brak; powiazana z: RD-K27 (bez wymogu kolejnosci) |
+| Blokuje / zalezy od | zalezy od: ECHO-060 (RD-K16 rozstrzygnieta); blokuje: brak; powiazana z: RD-K27 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 55 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 46 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P25 — Czy tytul "ZERO" pojawia sie w Scenie 1 (w montazu na K01 w 6000-8000 ms albo na poczatku K02), czy tylko w ...
 
@@ -1177,9 +1242,9 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wariant B | B (PROPOZYCJA). Bez napisu w Scenie 1; tytul tylko w czolowce odcinka (62 s wg ADR). Plusy: (1) zgodne z SC (brak tytulu w sc. 1); (2) K01 i K02 bez nakladek, prostszy tor napis. Minusy: (1) zalezy od RD-P01 (czy czolowka w ogole jest w E01); (2) PROD-002 wymaga korekty toru napis (E006, E014, E016, E019, E020). |
 | Wariant C | C (PROPOZYCJA). Napis "ZERO" na poczatku K02 (po zakonczeniu K01, czyli od 9000 ms osi sceny). Plusy: (1) K01 bez nakladki; (2) napis wchodzi po ujeciu otwierajacym, nie nakladajac sie na nie. Minusy: (1) K02 ma postac (Michal wg P2 T2), wiec napis pada na ujecie z postacia; (2) PROD-002 wymaga przesuniecia toru napis z K01 do K02. |
 | Wplyw na pakiet i klipy | PK-B01 karta Sceny 1 (pole napis ZERO), PK-D01 plan montazu (tor napis), PK-A02 przewodnik wizualny (typografia tytulu), PK-D03 (czolowka i eksport); klipy: K01 i K02 Sceny 1 (tor napis w montazu; prompt klipu bez tekstu w kazdym wariancie) |
-| Blokuje / zalezy od | zalezy od: RD-P01, RD-P08, RD-P02; blokuje: tor napis w PROD-002 i PK-D01 |
+| Blokuje / zalezy od | zalezy od: ECHO-058 (RD-P01 rozstrzygnieta), RD-P08, RD-P02; blokuje: tor napis w PROD-002 i PK-D01 |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 56 (poziom zaleznosci 4; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 47 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P26 — Jaka muzyka w Scenie 1: brak muzyki w calej scenie (tylko ambient), muzyka "ciepla, ambientowa, miejska" w ...
 
@@ -1195,7 +1260,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-A07 biblia dzwieku (mapa muzyczna Sceny 1), PK-B01 karta Sceny 1 (pole muzyka Sceny 1), PK-B04 arkusz sygnalow dzwiekowych (os w ms), PK-D03 muzyka, grade i eksport, PK-C02 kontrola jakosci (brak muzyki w klipie); klipy: K01-K08 Sceny 1 (prompty bez muzyki w kazdym wariancie; muzyka tylko w montazu) |
 | Blokuje / zalezy od | zalezy od: RD-P03; blokuje: PK-A07, PK-B04; powiazana z: RD-P19 (bez wymogu kolejnosci) |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 57 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 48 (poziom zaleznosci 1; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P27 — Ktore narzedzie jest narzedziem produkcyjnym (glownym) dla E01?
 
@@ -1220,8 +1285,9 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wariant C | C (PROPOZYCJA). Tabela looku jest robocza do testu zerowego (RD-P20); look zatwierdza wlasciciel po obejrzeniu pierwszych klipow. Plusy: (1) akceptacja na obrazie, a nie na opisie; (2) mniejsze ryzyko przerobienia calej tabeli po wygenerowaniu pierwszych klipow. Minusy: (1) pierwsze prompty powstaja na roboczym looku, wiec ewentualne powtorki generacji kosztuja (PK-C03); (2) zalezy od zgody na test zerowy (RD-P20). |
 | Wplyw na pakiet i klipy | PK-A02 przewodnik wizualny (tabela palet i swiatla na osi T), PK-A08 przewodnik promptow (zdanie look w prompcie), PK-D03 muzyka, grade i eksport (wspolna korekcja barwna), PK-B01 karta Sceny 1 (paleta Sceny 1, SC L66); klipy: wszystkie klipy odcinka (zdanie look w kazdym prompcie), w tym K01-K08 Sceny 1 |
 | Blokuje / zalezy od | zalezy od: brak (nie zalezy od innych pozycji rejestru); blokuje: brak; powiazana z: RD-P20, RD-K28 (bez wymogu kolejnosci) |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 58 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Decyzje ECHO dotykajace pozycji | DECYZJA ECHO DOTYKA POZYCJI, NIE ROZSTRZYGAJAC JEJ: ECHO-059 `DEC L65` `realizujemy ujecia w OBU stylach, decyzja pozniej` (odczyt Orkiestratora: `DEC L65` `styl A = realistyczny film, styl B = manga/anime`; `DEC L65` `A02 przewodnik wizualny, A03/A05 (wyglad) i A08 (przewodnik promptow) dostaja wariant anime`). Sposob zatwierdzania looku (warianty A, B, C karty) oraz ostateczny wybor stylu (`DEC L65` `ostateczny wybor stylu to pozniejsza decyzja wlasciciela`) zostaja OTWARTE |
+| Status | OTWARTA (kontekst: ECHO-059; pytanie karty nierozstrzygniete) |
+| Kolejnosc rozstrzygania | 49 (poziom zaleznosci 0; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 #### RD-P29 — Jak realizujemy wstawki medialne (T-10, T-7, T-5, T-1): pelny kadr 16:9 z grafika i paskiem dodawanymi w ...
 
@@ -1237,7 +1303,7 @@ Pozycje RD-P21, RD-P22, RD-P23 (kadry uzupelniajace spoza scenariusza: czy, ile,
 | Wplyw na pakiet i klipy | PK-A09 katalog (wstawki), PK-D01 plan montazu, PK-B04 sygnaly, PK-A02 przewodnik wizualny (format wstawek); klipy: wstawki T-10, T-7, T-5, T-1 |
 | Blokuje / zalezy od | zalezy od: RD-P08; blokuje: PK-A09 (wstawki), PK-D01 |
 | Status | OTWARTA |
-| Kolejnosc rozstrzygania | 59 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Kolejnosc rozstrzygania | 50 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
 
 ---
 
@@ -1281,6 +1347,8 @@ Kazde twierdzenie o mozliwosciach lub ograniczeniach Seedance 2.5 w tym pliku po
 
 ECHO-041 (`DEC L47` `kadry bez postaci`): pakiet ma zachowac kadry bez postaci i rozne przejscia, ktore nadaja filmowi realny wyglad; kadry uzupelniajace spoza scenariusza sa PROPOZYCJA REZYSERSKA i nie zmieniaja kanonu (G2, G3). Ta sekcja ma dwie funkcje: (a) zebrac decyzje wymagane do kadrow uzupelniajacych (RD-P21, RD-P22, RD-P23: czy dopuszczamy kadry spoza scenariusza, w jakiej ilosci, kto je zatwierdza) jako pytania ABC; (b) wskazac, ktore kadry bez postaci i przejscia sa JUZ w scenariuszu i od ktorych decyzji z rejestru zaleza. Kadr bez postaci = bez postaci fabularnych z obsady; statysci i tlo (przechodnie, tlum bez twarzy) moga byc w kadrze (wg SC L68-L70, U03 L8).
 
+Stan po ECHO-061: RD-P21, RD-P22 i RD-P23 sa ROZSTRZYGNIETE (odpowiedz wlasna wlasciciela, `DEC L67` `nie pytasz się mnie`); karty w sek. 6.2 zachowuja pytania i warianty jako zapis, a pole "Rozstrzygniecie" podaje, co wlasciciel odpowiedzial i co zostaje otwarte. Funkcja (a) tej sekcji jest wiec historyczna; funkcja (b) i tabele 6.3-6.5 obowiazuja bez zmian. Kadry uzupelniajace spoza scenariusza sa oznaczane WYPELNIENIE i PROPOZYCJA REZYSERSKA (sek. 0.3); nie wprowadzaja nowych faktow kanonu.
+
 Wzorce wykonania w Seedance 2.5 uzyte w tabelach (podstawa: sek. 5):
 
 | Wzorzec | Opis | Podstawa |
@@ -1307,8 +1375,10 @@ Wszystkie opisy EN do promptow w tabelach to PROPOZYCJA (G2); kanon polski bez z
 | Wariant C | C (PROPOZYCJA). Tak, szeroko: katalog kadrow (PK-A09) zatwierdzany zbiorczo, wlasciciel odrzuca pojedyncze pozycje. Plusy: (1) najszybsza droga do pelnego katalogu; (2) jedna sesja decyzyjna. Minusy: (1) ryzyko dodania zbyt wielu elementow spoza SC (G3); (2) trudniej utrzymac metraz i koszt (RD-P01, PK-C03). |
 | Wplyw na pakiet i klipy | PK-A09 katalog ujec uzupelniajacych i przejsc (zakres), PK-B07 kadry uzupelniajace Sceny 1, PK-D01 plan montazu, PK-C03 budzet; klipy: kadry bez postaci w calym odcinku, ze Scena 1 wlacznie |
 | Blokuje / zalezy od | zalezy od: RD-P01; blokuje: RD-P02, RD-P22, RD-P23, PK-A09, PK-B07; powiazana z: RD-K28 (bez wymogu kolejnosci) |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 16 (poziom zaleznosci 2; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Rozstrzygniecie | odpowiedz wlasna wlasciciela (nie litera A, B ani C): tak, dopuszczamy kadry uzupelniajace (wypelnienia), wlasciciel ich nie zatwierdza, przygotowuje je Operator; warunek: `DEC L67` `Muszą mieścić się w kontekście i być powiązane z daną sceną.` Odpowiedz zgadza sie z ta czescia wariantow B i C, ktora mowi "tak", i nie jest wariantem A (nie). Odczyt Orkiestratora w tym wpisie (do sprostowania): `DEC L67` `oznaczam je w plikach etykieta WYPELNIENIE` oraz `DEC L67` `nie wprowadza nowych faktow kanonu ani nowych postaci/wydarzen`. |
+| Co zostaje otwarte | rejestr zachowuje oznaczenie PROPOZYCJA REZYSERSKA dla kadrow spoza SC (ECHO-041, legenda 0.3) i dodaje etykiete WYPELNIENIE (ECHO-061); ilosc: RD-P22; zatwierdzanie: RD-P23; konkretne wypelnienia powstaja w plikach scen i w tabeli zbiorczej, nie w rejestrze (sek. 6.3 zostaje zapisem kadrow z SC i propozycji) |
+| Status | ROZSTRZYGNIETA (ECHO-061): `DEC L67` `Wypełnienia sam przygotowujesz, nie pytasz się mnie.` |
+| Kolejnosc rozstrzygania | - (podjeta, ECHO-061; karta zachowana jako zapis wariantow i kontekstu) |
 
 #### RD-P22 — W jakiej ilosci dopuszczamy kadry uzupelniajace spoza scenariusza (limit na sekwencje, na minute ekranowa, ...
 
@@ -1323,8 +1393,10 @@ Wszystkie opisy EN do promptow w tabelach to PROPOZYCJA (G2); kanon polski bez z
 | Wariant C | C (PROPOZYCJA). Bez limitu liczbowego, limit czasu: kadry uzupelniajace do ustalonego procentu czasu odcinka (procent do podania przez wlasciciela). Plusy: (1) kontrola nad metrazem i kosztem; (2) swoboda rozmieszczenia. Minusy: (1) wymaga decyzji o procencie (PROPOZYCJA, BRAK DANYCH); (2) trudniejszy audyt zgodnosci. |
 | Wplyw na pakiet i klipy | PK-A09 (rytm uzycia), PK-B07, PK-C03 budzet (liczba sekund i klipow), PK-D01; klipy: kadry bez postaci (koszt wg ceny za sekunde z R1S L18, G-M21; klip trwa min. 4 s, G-M1) |
 | Blokuje / zalezy od | zalezy od: RD-P01, RD-P21; blokuje: brak |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 53 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Rozstrzygniecie | odpowiedz wlasna wlasciciela (nie litera A, B ani C): wlasciciel nie ustala limitu liczbowego, procentu ani rytmu wypelnien i nie chce byc o to pytany; ilosc wynika z kontekstu sceny (`DEC L67` `Muszą mieścić się w kontekście i być powiązane z daną sceną.`). Odczyt Orkiestratora w tym wpisie (do sprostowania): luki wzgledem celu metrazu wypelnia sie wypelnieniami (`DEC L67` `luki czasu (Scena 1: 84 s z 210 s; E01: 22:12 min w ujeciach wobec ok. 59-60 min) wypelniam ujeciami wypelniajacymi`). Zadna z liczb wariantow A, B i C nie zostala wybrana. |
+| Co zostaje otwarte | brak limitu liczbowego w decyzji wlasciciela (to nie jest BRAK DANYCH w badaniach, tylko brak limitu); kontrola ilosci przez cel metrazu E01 (RD-P01, ECHO-058); koszt generowania wypelnien w budzecie (PK-C03) |
+| Status | ROZSTRZYGNIETA (ECHO-061): `DEC L67` `Wypełnienia sam przygotowujesz, nie pytasz się mnie.` |
+| Kolejnosc rozstrzygania | - (podjeta, ECHO-061; karta zachowana jako zapis wariantow i kontekstu) |
 
 #### RD-P23 — Kto zatwierdza kadry uzupelniajace spoza scenariusza: wlasciciel kazdy, wlasciciel katalog a kontrola jakosci ...
 
@@ -1339,8 +1411,10 @@ Wszystkie opisy EN do promptow w tabelach to PROPOZYCJA (G2); kanon polski bez z
 | Wariant C | C (PROPOZYCJA). Operator pakietu zatwierdza kadry wynikajace z SC, wlasciciel tylko te spoza SC. Plusy: (1) szybka praca nad kadrami z SC (sekcja 6.3); (2) wlasciciel widzi tylko prawdziwe wyjatki. Minusy: (1) Evaluator pakietu nie ma pelnej wiedzy o ewentualnych zmianach kanonu; (2) granica "z SC / spoza SC" bywa sporna (np. KB-11: okno bez Very). |
 | Wplyw na pakiet i klipy | PK-A09, PK-B07, PK-C02 kontrola jakosci, PK-E02 wersje i plan testow; klipy: kadry bez postaci w calym odcinku |
 | Blokuje / zalezy od | zalezy od: RD-P21; blokuje: brak |
-| Status | OTWARTA |
-| Kolejnosc rozstrzygania | 54 (poziom zaleznosci 3; PROPOZYCJA kolejnosci wynikajaca z pola zalezy od, nie decyzja) |
+| Rozstrzygniecie | odpowiedz wlasna wlasciciela (nie litera A, B ani C): wlasciciel NIE zatwierdza ani pojedynczych wypelnien, ani ich katalogu (`DEC L67` `nie pytasz się mnie`); przygotowuje je Operator. Wczesniejszy odczyt Orkiestratora `DEC L50` `PROPOZYCJA REZYSERSKA do Twojej akceptacji` (ECHO-044, sek. 1.2) jest starszy i nie byl odpowiedzia wlasciciela na to pytanie. |
+| Co zostaje otwarte | kto kontroluje wypelnienia poza wlascicielem: wpis tego nie okresla (BRAK DANYCH w ECHO); w procesie kryteria S-D2 (brak nowych faktow kanonu) i S-D7 (kadry bez postaci, oznaczenie PROPOZYCJA REZYSERSKA) obowiazuja dla kazdego pliku pakietu; checklista kontroli wypelnien (sek. 11 poz. 11) jest technika, nie decyzja |
+| Status | ROZSTRZYGNIETA (ECHO-061): `DEC L67` `Wypełnienia sam przygotowujesz, nie pytasz się mnie.` |
+| Kolejnosc rozstrzygania | - (podjeta, ECHO-061; karta zachowana jako zapis wariantow i kontekstu) |
 
 ### 6.3 Kadry bez postaci
 
@@ -1432,15 +1506,15 @@ Kazda pozycja ma dwa cytaty (doslowne fragmenty linii wskazanego pliku). Hierarc
 
 | ID | Temat | Cytat A | Cytat B | Waga / uwaga | Pozycja rejestru |
 |---|---|---|---|---|---|
-| RZ-01 | wiedza widza o Verze i Adze | `SC L16` `Widz nie wie jeszcze, że Aga jest córką Very.` | `DEC L26` `Widz wie od E01, ze Vera jest matka Agi; Aga jeszcze nie.` | KRYTYCZNA (AN3 R-48); scenariusz (rzad 1) vs decyzja wlasciciela (rzad 2); ECHO-020 odracza zapis w SC | RD-K01, RD-K02 |
+| RZ-01 | wiedza widza o Verze i Adze | `SC L16` `Widz nie wie jeszcze, że Aga jest córką Very.` | `DEC L26` `Widz wie od E01, ze Vera jest matka Agi; Aga jeszcze nie.` | KRYTYCZNA (AN3 R-48); scenariusz (rzad 1) vs decyzja wlasciciela (rzad 2); ECHO-020 odracza zapis w SC; STAN PO ECHO-050: `DEC L56` `Zmieniamy zapis "widz jeszcze nie wie"` (E02 sc. 3: wlasciciel wybral rozpoznanie obojga rodzicow); zapis w SC wykonuje osobny temat (ECHO-070), rejestr cytuje SC bez zmian | RD-K01, RD-K02 |
 | RZ-02 | poczatek milczenia Ares IV | `SC L569` `Ares IV milczy od czterdziestu ośmiu godzin.` | `SC L1188` `Miga ekran: "ARES IV -- SIGNAL INTERRUPTED."` | KRYTYCZNA (AN1 E01-02); wewnatrz rzedu 1 | RD-K03 |
 | RZ-03 | Dabrowski: maz czy partner | `SC L45` `Były mąż Very,` | `HO L82` `były partner Very` | rzad 1 vs rzad 2 (HO zawiera bledy wg PL sek. 4A) | RD-K11 |
 | RZ-04 | napis bloku P2 | `SC L431` `Napis: "WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE."` | `U06 L63` `Napis: "WARSZAWA. CZTERY LATA PÓŹNIEJ."` | WYSOKA (AN3 R-03); stary napis w materiale rzedu 4 | RD-K12, RD-K05 |
 | RZ-05 | napis bloku P3 | `SC L615` `Napis: "WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE."` | `U06 L85` `Napis: "WARSZAWA. OSIEMNAŚCIE LAT PO PRZYJEŹDZIE."` | WYSOKA (AN3 R-04) | RD-K12 |
-| RZ-06 | wiek Very w P2 i P3 | `SC L429` `VERA MA OKOŁO 35 LAT` oraz `SC L613` `VERA MA OKOŁO 49 LAT` | `N01 L38` `Vera 28 lat` oraz `N01 L39` `Vera 46 lat` | WYSOKA (AN3 R-05); materialy produkcyjne nieaktualne | RD-K20, RD-K12 |
-| RZ-07 | wlosy Karoliny | `N02 L24` `Jasne włosy, niski kucyk lub luźno` | `UAF L26` `Dark brown shoulder-length` | KRYTYCZNA (AN3 R-07); SC milczy | RD-K16 |
+| RZ-06 | wiek Very w P2 i P3 | `SC L429` `VERA MA OKOŁO 35 LAT` oraz `SC L613` `VERA MA OKOŁO 49 LAT` | `N01 L38` `Vera 28 lat` oraz `N01 L39` `Vera 46 lat` | WYSOKA (AN3 R-05); materialy produkcyjne nieaktualne; STAN PO ECHO-051: `DEC L57` `P2 Vera 35 lat, P3 Vera 49 lat` (zgodne z SC; N01 jest materialem rzedu 4) | RD-K20, RD-K12 |
+| RZ-07 | wlosy Karoliny | `N02 L24` `Jasne włosy, niski kucyk lub luźno` | `UAF L26` `Dark brown shoulder-length` | KRYTYCZNA (AN3 R-07); SC milczy; STAN PO ECHO-060: wlasciciel wybral `DEC L66` `ciemne wlosy do ramion, zielona kurtka` (wg wpisu: `DEC L66` `charakterystyki mowily jasne wlosy`) | RD-K16 (rozstrzygnieta, ECHO-060) |
 | RZ-08 | nadruk swetra Michala | `SC L73` `z nadrukiem dinozaura w okularach` | `UAF L22` `EXACTLY ONE green cartoon dinosaur` | WYSOKA (AN3 R-09); w SC dodatkowo krotsze `SC L1181` `Żółty. Z dinozaurem.` bez "w okularach" | RD-K17 |
-| RZ-09 | metraz E01 | `SC L3` `Format: ok. 60 minut` | `ARS L1554` `52 min 15s` oraz `HO L42` `~65 min` | WYSOKA (AN3 R-14: suma 52:15 to blad rachunkowy) | RD-P01 |
+| RZ-09 | metraz E01 | `SC L3` `Format: ok. 60 minut` | `ARS L1554` `52 min 15s` oraz `HO L42` `~65 min` | WYSOKA (AN3 R-14: suma 52:15 to blad rachunkowy); STAN PO ECHO-058: `DEC L64` `E01 = 60 min z czolowka i Scena 15` (zgodne z SC L3); rozbieznosc dotyczy zrodel starszych (ARS, HO) | RD-P01 (rozstrzygnieta, ECHO-058) |
 | RZ-10 | muzyka w klipach | `UAF L50` `birds). NO music, NO score.` | `SC L65` `Muzyka: ciepła, ambientowa, miejska. Żadnego niepokoju.` | WYSOKA (AN3 R-21); do pogodzenia tylko jako dwie warstwy | RD-P03 |
 | RZ-11 | kolejnosc sc. 2, P1, sc. 3 | `SC L177` `BLOK PRZESZŁOŚCI (1) -- WARSZAWA, LATA WCZEŚNIEJ` oraz `SC L257` `SCENA 3  [CZAS: ok. 2,5 min]` | `U06 L24` `SCENA 2 → SCENA 3` oraz `U06 L31` `SCENA 3 → SCENA P1` | WYSOKA (AN3 R-02) | RD-K18 |
 | RZ-12 | cliffhanger z noty | `SC L27` `teczką i zdjęciem Piotra` | `SC L1200` `Powrót do Marty. Siedzi sama przy głównej konsoli.` | SREDNIA (AN3 R-28); wewnatrz rzedu 1 | RD-K19 |
@@ -1457,8 +1531,11 @@ Kazda pozycja ma dwa cytaty (doslowne fragmenty linii wskazanego pliku). Hierarc
 | RZ-23 | mapa PSE w sc. 5 | `SC L373` `Telebimy spokojne.` | `U05 L68` `INSERT na mapę: więcej pomarańczowego` | SREDNIA (AN3 R-50); SC (rzad 1) vs material rzedu 4 (U03 L64, U05 L68) | RD-K28 |
 | RZ-24 | przypis w artykule Dabrowskiego | `SC L889` `Dane wstępne: V. Strand (materiały niepublikowane).` | `U05 L77` `V. Strand (dane własne, niepublikowane)` | WYSOKA (AN3 R-54); dodatkowo wewnatrz rzedu 1: `SC L819` `V. Strand (dane własne, niepublikowane).` vs SC L889 | RD-K29 |
 | RZ-25 | napis ZERO w Scenie 1 | `P2 L170` `napis "ZERO" (BEAT, Clip00, VEO: tylko rzad 4, nie SCEN)` | `UAF L45` `never burn` | SREDNIA (AN3 R-41); w SC sc. 1 nie ma tytulu, a regula Flow zakazuje wypalania tekstu w wideo | RD-P25 |
-| RZ-26 | stroj Karoliny | `UAF L25` `KAROLINA: a GREEN jacket over a cream/light top.` | `N02 L24` `Ubranie studenckie` | SREDNIA (AN3 R-08); oba rzad 4, SC milczy o stroju Karoliny | RD-K27 |
+| RZ-26 | stroj Karoliny | `UAF L25` `KAROLINA: a GREEN jacket over a cream/light top.` | `N02 L24` `Ubranie studenckie` | SREDNIA (AN3 R-08); oba rzad 4, SC milczy o stroju Karoliny; STAN PO ECHO-060: wlasciciel wybral `DEC L66` `zielona kurtka` (zgodne z UAF L25); plan kostiumow per scena i dzien i reszta stroju zostaja otwarte (RD-K27) | RD-K27 |
 | RZ-27 | nazwisko Michala | `SC L36` `Michał Zawadzki` | `N02 L34` `MICHAŁ WIŚNIEWSKI` | SREDNIA (AN3 R-10); SC (rzad 1) vs charakterystyki postaci (rzad 4); nazwisko nie pada w dialogu E01 | RD-K32 |
+| RZ-28 | dzien smierci Pawla | `SC L1108` `T MINUS 1 DZIEŃ` | `DEC L59` `Pawel umiera T0 04:14` | scenariusz (rzad 1) vs decyzja wlasciciela (rzad 2); ECHO-070 daje zgode na edycje scenariusza (temat ZERO-KANON-002), do tego czasu SC mowi inaczej; nota `SC L27` `Aga przy zwłokach Pawła` (RD-K06) | RD-K06 (rozstrzygnieta, ECHO-053), RD-K23 |
+
+Wiersze RZ-01, RZ-06, RZ-07, RZ-09 i RZ-26 maja dopisek "STAN PO ECHO": cytaty A i B pozostaja, a dopisek podaje, co wlasciciel wybral; dopisek nie zmienia plikow zrodlowych (G6).
 
 Rozbieznosci miedzy dokumentami rzedu 4 a scenariuszem, ktore AN3 oznacza jako czysto techniczne (np. napisy P2 i P3 w U06, wiek Very w N01) rejestr tylko odnotowuje; ich korekta w materialach to osobny temat (G6: materialy zrodlowe nie sa modyfikowane).
 
@@ -1466,20 +1543,22 @@ Rozbieznosci miedzy dokumentami rzedu 4 a scenariuszem, ktore AN3 oznacza jako c
 
 ## 8. E02 i E03 (informacyjnie, poza zakresem pakietu E01)
 
-Pozycje ponizej pochodza z ANALIZA-002 (D-01..D-17), PLAN_WDROZENIA (D1, D5, D6, D13), konsultacji (UKS) i przegladu (PRZ). Sa zebrane, zeby lista decyzji kanonicznych byla kompletna, ale NIE sa rozstrzygane ani rozwijane (ECHO-005: E03 poza zakresem; E02 informacyjnie). Warianty A/B/C sa w zrodle wskazanym w kolumnie "Warianty" (nie sa powtarzane, bo nie dotycza pakietu E01). Status wszystkich: OTWARTA (brak wpisu ECHO), poza RD-K01 (ECHO-020).
+Pozycje ponizej pochodza z ANALIZA-002 (D-01..D-17), PLAN_WDROZENIA (D1, D5, D6, D13), konsultacji (UKS) i przegladu (PRZ). Sa zebrane, zeby lista decyzji kanonicznych byla kompletna, ale NIE sa rozstrzygane ani rozwijane (ECHO-005: E03 poza zakresem; E02 informacyjnie). Warianty A/B/C sa w zrodle wskazanym w kolumnie "Warianty" (nie sa powtarzane, bo nie dotycza pakietu E01). Status: OTWARTA (brak wpisu ECHO), poza RD-K01 (ECHO-020) i pozycjami z odpowiedzia wlasciciela w ECHO-050..058 (AN2 D-02, D-03, D-05, D-06, D-08, D-10 oraz czesc E01 pozycji PL D1; sek. 1.5). Ich status ROZSTRZYGNIETA dotyczy wylacznie wyboru wariantu; wykonanie zmian w E02 jest poza zakresem pakietu E01 (ECHO-005).
 
 | ID zrodla | Pytanie (skrot) | Warianty (zrodlo) | Wplyw na E01 i pakiet E01 | Status |
 |---|---|---|---|---|
-| PL D1 (czesc) | metraz i format calego serialu (3 x ok. 65 min), czy skracac | PL sek. 5 (decyzja po pilocie) | E01: RD-P01; E02 i E03 poza zakresem | OTWARTA |
+| PL D1 (czesc) | metraz i format calego serialu (3 x ok. 65 min), czy skracac | PL sek. 5 (decyzja po pilocie) | E01: RD-P01; E02 i E03 poza zakresem | CZESC E01 ROZSTRZYGNIETA (ECHO-058: `DEC L64` `Cytat: "9a"`); E02 i E03 OTWARTA |
 | PL D5 | los Zofii: nazwisko, "wuj" | PL sek. 5; AN2 D-09 | brak (Zofia nie wystepuje w E01) | OTWARTA |
 | PL D6 | 8:40 jako czas oczekiwania na odpowiedz; napis 78,3 mln km | PL sek. 5 | brak (E03) | OTWARTA |
 | PL D13 | "szczepionka" zamiast "antidotum"; test na ochotniku | PL sek. 5 | brak (E03) | OTWARTA |
-| AN2 D-02 | czy Aga w sc. 3 E02 rozpoznaje matke i ojca | AN2 f2 D-02 (A/B/C) | RD-K02 (konsekwencja ECHO-020), RD-K25 | OTWARTA |
-| AN2 D-06 | zasada "bez mezczyzn" w E02: zakres i wyjatki | AN2 f2 D-06 | wyjatki dotycza zmarlych z E01 i zdjec Pawla i Piotra (RD-K08) | OTWARTA |
+| AN2 D-02 | czy Aga w sc. 3 E02 rozpoznaje matke i ojca | AN2 f2 D-02 (A/B/C) | RD-K02 (konsekwencja ECHO-020), RD-K25 | ROZSTRZYGNIETA (ECHO-050, wariant A: `AN2 L875` `A: rozpoznaje oboje`) |
+| AN2 D-03 | imie i wiek Wolskiej | AN2 f2 D-03 (A/B) | RD-K24 (rozstrzygnieta) | ROZSTRZYGNIETA (ECHO-052, wariant B: `AN2 L876` `B: Anna 51 (+ zmiana gen. Sowy)`); zmiana gen. Sowy: wpis jej nie wymienia |
+| AN2 D-05 | prolog: T+8 czy T+9; dryf czy kurs | AN2 f2 D-05 (A/B/C) | RD-K14 (czesc: logika sc. 15 w E01 zostaje otwarta) | ROZSTRZYGNIETA wg odczytu Orkiestratora (ECHO-055, wariant A: `AN2 L878` `A: T+9 + zdanie o zgubionym kursie`; odczyt: `DEC L61` `odpowiedz "a" bez numeru czytam jako 6A`) |
+| AN2 D-06 | zasada "bez mezczyzn" w E02: zakres i wyjatki | AN2 f2 D-06 | wyjatki dotycza zmarlych z E01 i zdjec Pawla i Piotra (RD-K08) | ROZSTRZYGNIETA (ECHO-056, wariant A: `AN2 L879` `A: żaden żywy mężczyzna w kadrze i dźwięku`) |
 | AN2 D-07 | docelowy metraz E02 | AN2 f2 D-07 | brak | OTWARTA |
-| AN2 D-08 | struktura montazy 1 i 7 E02 | AN2 f2 D-08 | brak | OTWARTA |
+| AN2 D-08 | struktura montazy 1 i 7 E02 | AN2 f2 D-08 | brak | ROZSTRZYGNIETA (ECHO-054, wariant A: `AN2 L881` `A: montaż 1 do T+2 + komunikat po 1A`) |
 | AN2 D-09 | Zofia: nazwisko, maz, los | AN2 f2 D-09 | brak | OTWARTA |
-| AN2 D-10 | kiedy Aga przyjmuje wezwanie i skad ma telefon | AN2 f2 D-10 | RD-K13 (zasiew przyjazni) | OTWARTA |
+| AN2 D-10 | kiedy Aga przyjmuje wezwanie i skad ma telefon | AN2 f2 D-10 | RD-K13 (zasiew przyjazni) | ROZSTRZYGNIETA (ECHO-057, wariant A: `AN2 L883` `A: w E03, w E02 „Oddzwonię rano”`) |
 | AN2 D-11 | teczka i list (E02) | AN2 f2 D-11 | RD-K19 (teczka w E01) | OTWARTA |
 | AN2 D-12 | tytul Wolskiej w E02 | AN2 f2 D-12 | RD-K24 (E01 pokazuje "Wicepremier Wolska") | OTWARTA |
 | AN2 D-13 | trzecia kobieta w PSE w E02 (Ela z E01 lub Ania) | AN2 f2 D-13 | E01: Ela w sc. 11 (`SC L1037` `Agnieszka -- bierz R-dziewiętnaście. Ela -- R-dwadzieścia dwa.`); RD-K22 | OTWARTA |
@@ -1496,69 +1575,60 @@ Pozycje ponizej pochodza z ANALIZA-002 (D-01..D-17), PLAN_WDROZENIA (D1, D5, D6,
 
 ## 9. Pytania ABC do wlasciciela
 
-Zasada (DEC L3, PL sek. 5): decyzje pojedynczo; rekomendacja nie staje sie decyzja przez brak sprzeciwu; odpowiedz wlasciciela = wpis ECHO. Format odpowiedzi: `RD-K02 = B` (litera wariantu) plus ewentualna uwaga; wariant "inny" opisuje wlasciciel wlasnym zdaniem (wtedy odpowiedz: `RD-xx = C` z opisem albo `RD-xx = wlasny`). Wyjatek: karta RD-K08 (Q-09) ma cztery warianty A-D, bo pytanie obejmuje odpowiedz "bez zmian" (wariant D z AN1 D-07). Pelny opis kazdego wariantu (plusy, minusy, kontekst z cytatami) jest w kartach (sek. 3, 4, 6); ponizsza lista to skrot do szybkiego odpowiadania w proponowanej kolejnosci (sek. 2.2; numer Q-nn = numer w kolumnie "Kolejnosc" i wynika z pola "zalezy od": pytanie zalezne stoi po pytaniach, od ktorych zalezy). RD-K01 (ECHO-020) i RD-P27 (ECHO-048) sa juz rozstrzygniete, wiec nie maja pytan. Numer Q-nn jest numerem z kolumny "Kolejnosc" w sek. 2.2 (jedna zasada, bez osobnego licznika); Q-H dotyczy ustalen archiwalnych (sek. 1.4).
+Zasada (DEC L3, PL sek. 5): decyzje pojedynczo; rekomendacja nie staje sie decyzja przez brak sprzeciwu; odpowiedz wlasciciela = wpis ECHO. Format odpowiedzi: `RD-K02 = B` (litera wariantu) plus ewentualna uwaga; wariant "inny" opisuje wlasciciel wlasnym zdaniem (wtedy odpowiedz: `RD-xx = C` z opisem albo `RD-xx = wlasny`). Wyjatek: karta RD-K08 (Q-07) ma cztery warianty A-D, bo pytanie obejmuje odpowiedz "bez zmian" (wariant D z AN1 D-07). Pelny opis kazdego wariantu (plusy, minusy, kontekst z cytatami) jest w kartach (sek. 3, 4, 6); ponizsza lista to skrot do szybkiego odpowiadania w proponowanej kolejnosci (sek. 2.2; numer Q-nn = numer w kolumnie "Kolejnosc" i wynika z pola "zalezy od": pytanie zalezne stoi po pytaniach, od ktorych zalezy). Pozycje ROZSTRZYGNIETE (sek. 2.1: RD-K01, RD-P27 i pozycje z sek. 1.5) nie maja pytan: pytanie zostalo zamkniete wpisem ECHO, a ich karty zachowuja warianty jako zapis. Pytania do pozycji czesciowo rozstrzygnietych (RD-K02, RD-K14, RD-K27) i z kontekstem ECHO (RD-K12, RD-K23, RD-P04, RD-P15, RD-P28) maja na poczatku komorki "Pytanie" dopisek w nawiasie kwadratowym; sama tresc pytania i warianty A, B, C sa bez zmian. Numery Q-nn zostaly wyliczone od nowa po zdjeciu pozycji rozstrzygnietych (numer Q-nn z wczesniejszych wersji pliku nie obowiazuje). Numer Q-nn jest numerem z kolumny "Kolejnosc" w sek. 2.2 (jedna zasada, bez osobnego licznika); Q-H dotyczy ustalen archiwalnych (sek. 1.4).
 
 | Nr | ID | Pytanie | A | B | C |
 |---|---|---|---|---|---|
 | Q-01 | RD-K03 | Kiedy zaczyna sie milczenie Ares IV w E01 (od T-11, od T0, czy awaria a potem zerwanie) i jak ma je liczyc E03? | Milczenie zaczyna sie od T0 (telefon z sc. 6 przeniesiony na T-1 lub T0 i polaczony z ujeciem ESA) | Awaria na T-11, lacznosc wraca (jedna linia w sc. 11), zerwanie na T0 | Milczenie ciagle od T-11, ekran w sc. 14 zmieniony na "NO CONTACT: DAY 11" |
-| Q-02 | RD-K04 | Co robi Vera w sc. 3 (niszczy ostatnia probke, rozsyla wirusa czy pozostaje to tajemnica) i jak wirus trafia z Oslo do Warszawy? | Sc. 3 to zniszczenie ostatniej probki, a uwolnienie nastapilo wczesniej i wieloogniskowo | Vera rozsyla wirusa (jedno ujecie w sc. 3 lub 8: bilety, lista adresow, paczki) | Tajemnica zostaje, w E02 lub E03 jedna linia o dlugim okresie bezobjawowym |
-| Q-03 | RD-P01 | Jaki jest docelowy metraz E01 (60, 65 czy 52-55 min, z czolowka czy bez) i czy sc. 15 miesci sie w nim? | Cel 60 min (SC L3) z redystrybucja metrazu wg AN1 d4 | Cel ok. 65 min (HO) | Cel ok. 52-55 min (ADR, ARS) z czolowka 62 s |
-| Q-04 | RD-K23 | Czy porzadkujemy os T w E01 (trzy cofniecia kolejnosci i SMS-y Michala), przestawiajac segmenty, zmieniajac etykiety, czy zostawiamy jak jest? | Przestawic segmenty: wstawka T-10 przed sc. 4, sc. 8 przed sc. 7, sc. 9 przed wstawka T-5 (AN1 E01-08 wariant 1) | Zmienic etykiety T (wstawka T-10 jako T-9, sc. 8 jako T-7, sc. 9 jako T-5 rano; AN1 E01-08 wariant 2) | Zostawic kolejnosc i etykiety (cofniecia wyczuwalne tylko czesciowo, AN1) |
-| Q-05 | RD-K12 | Czy podajemy rok teraznosci (i tym samym epoke blokow przeszlosci), czy zostaje "bez roku"? | Wlasciciel podaje rok teraznosci, epoka kazdego bloku wynika z niego (tylko w dokumentacji, nie w kadrze) | Bez roku: unikamy w kadrze techniki datujacej i identyfikatora (AN1 wariant 2 dla E01-26 i 1 dla E01-25) | Rok w kadrze jako napis lub system "X LAT WCZESNIEJ" (P1 40, P2 29, P3 15, P4 12; AN1 N-09) |
-| Q-06 | RD-P20 | Czy przed pelnym wsadem robimy test zerowy (jeden klip) i czy test obejmuje tylko Seedance 2.5, czy tez wariant 2.5 flash? | Test zerowy tylko w Seedance 2.5 (jeden klip dialogowy, np. K05 wg PROD-002) | Test porownawczy Seedance 2.5 i 2.5 flash na tym samym klipie (bez rankingu i rekomendacji, ECHO-027) | Bez testu, wsad pod Seedance 2.5 od razu |
-| Q-07 | RD-K02 | Jak E01 ma zrealizowac ECHO-020 (widz wie od E01, ze Vera jest matka Agi, a Aga jeszcze nie): co z nota i obsada, ktore mowia odwrotnie, i czy wsad (arkusze postaci, kadry) ma to wspierac widocznym podobienstwem Very i Agi? | Tylko nota i obsada: poprawic SC L16 i L41 na zgodne z ECHO-020, sceny P2, P3, sc. 8 bez zmian, bez celowego podobienstwa twarzy w wsadzie | Nota i obsada oraz swiadome podobienstwo Very i Agi (wspolna cecha wygladu w arkuszach postaci i w zdjeciu profilowym sc. 8) | Wiedza widza tylko z kwestii i napisow (bez rozwiazan wizualnych): wlasciciel wskazuje, w ktorym segmencie widz ma pewnosc (np. P2 albo sc. 8) i reszta jest neutralna wizualnie |
-| Q-08 | RD-K06 | W ktorym dniu umiera Pawel: T-1 (jak jest) czy T0 o 04:14? | T-1 jak jest, kwestia E03 dostosowana | T0 o 04:14: naglowki sc. 12-13 przesuniete, montaz Zero Day zaczyna sie od Agi (AN1 wariant 2) | "W pierwszym dniu" jako subiektywny skrot Agi, daty bez zmian (AN1 wariant 3) |
-| Q-09 | RD-K08 | Czy Piotr ma w E01 imie lub twarz (w dialogu, na zdjeciu, oba, czy bez zmian)? Cztery warianty: A, B, C w kolumnach oraz D = bez zmian (E01 bez imienia i bez zdjecia Piotra, AN1 D-07 wariant D; opis w karcie RD-K08) | Imie w dialogu (np. krotkie pytanie Tomka i odpowiedz Marty w sc. 6, AN1 wariant 1) | Zdjecie Piotra jako tapeta prywatnego telefonu Marty w sc. 5 (AN1 wariant 2, insert bez dialogu) | Oba: imie w dialogu i zdjecie (AN1 D-07 wariant C) |
-| Q-10 | RD-K16 | Jakie wlosy (kolor, dlugosc, fryzura) ma Karolina w calym E01: jasne czy ciemnobrazowe do ramion? | Ciemnobrazowe wlosy do ramion (wersja Flow, na ktorej powstal CLIP 0) | Jasne wlosy, niski kucyk lub luzno (N02) | Wlasciciel podaje inny opis (np. po obejrzeniu referencji z archiwalnych klipow lub nowych obrazow) |
-| Q-11 | RD-K17 | Czy dinozaur na swetrze Michala ma okulary i jaki ma kolor? | Okulary tak (SC L73), kolor zielony z archiwalnych promptow | Okulary tak, kolor wskazuje wlasciciel (SC milczy) | Bez okularow (zmiana SC L73 i L994) |
-| Q-12 | RD-K15 | Czy realne marki i instytucje (TVN, TVN24, CNN, WHO, ESA, PSE, Szpital Bielanski, UW, Gazoport Swinoujscie) zostaja, czy zastepujemy je fikcyjnymi? | Realne marki i instytucje z zastrzezeniem w napisach koncowych | Wszystko fikcyjne (nazwy zamienione) | Marki medialne zastepowane fikcyjnymi (TVN, TVN24, CNN), instytucje po konsultacji prawnej (wariant z PL D15) |
-| Q-13 | RD-K19 | Jak konczy sie odcinek: wedlug scenariusza (Aga "To niemozliwe", Vera, czern, sc. 15) czy wedlug noty (Marta z zolta teczka i zdjeciem Piotra, Aga przy zwlokach, Vera ostatnia) i czy Marta ma w sc. 14 teczke lub zdjecie Piotra? | Zakonczenie wedlug scenariusza (Aga, Vera, czern, sc. 15), nota poprawiona | Zakonczenie wedlug noty (trzy kadry; Marta z teczka i zdjeciem Piotra; Aga przy zwlokach; Vera) | Wedlug scenariusza plus jedno mikroujecie: Marta otwiera szafe, patrzy na teczke i nie otwiera jej (AN1 E01-04 wariant 2) |
-| Q-14 | RD-P03 | Czy regula audio to "dwie warstwy" (w klipie dialog, ambient i efekty bez muzyki, muzyka w montazu) i czy dopuszczamy muzyke diegetyczna (kawiarnia, jingle TV) w klipie? | Dwie warstwy: klip bez muzyki (zakaz "no BGM" w kazdym prompcie), cala muzyka (takze diegetyczna) dochodzi w montazu wg jednej mapy | Dwie warstwy, ale muzyka diegetyczna (kawiarnia, jingle TV) dopuszczona w klipie | Muzyka z klipu dopuszczona tam, gdzie SC ja podaje (sc. 1 i 14), bez zakazu w prompcie |
-| Q-15 | RD-P08 | Gdzie realizujemy napisy T i P1-P4, paski TV, SMS-y i ekrany: w montazu czy w obrazie, i po polsku? | Wszystkie napisy i teksty w montazu (po polsku), klip bez tekstu ("no subtitles, no on-screen text") | Teksty w scenografii generowane w kadrze (np. krzywa "Adam", wydruki), reszta (napisy T i P, paski, SMS-y) w montazu | Wszystko w obrazie (model generuje napisy i paski) |
-| Q-16 | RD-P21 | Czy dopuszczamy kadry uzupelniajace spoza scenariusza (establishing, detale, kadry przejsciowe, puste kadry, atmosfera, przebitki)? | Nie: tylko kadry bez postaci wprost wynikajace z tekstu SC (sekcja 6.3, wpisy z SC), bez dodatkowych | Tak, w obrebie typow z ECHO-041, kazdy kadr jako PROPOZYCJA REZYSERSKA zatwierdzany osobno | Tak, szeroko: katalog kadrow (PK-A09) zatwierdzany zbiorczo, wlasciciel odrzuca pojedyncze pozycje |
-| Q-17 | RD-K20 | Jaki stroj i wyglad ma Marta (bluza PSE, marynarka, "mundur") i Vera w kazdej epoce? | Jeden kostium Marty (bluza firmowa PSE, N02) i arkusz Very w pieciu epokach wg N02 i N08 | Kostium Marty zmienny w czasie (np. marynarka w sc. 2, bluza lub inny stroj w sc. 11, 14) i oddzielny wyglad Very per epoka | Wlasciciel opisuje Marte i Vere w kazdej epoce samodzielnie |
-| Q-18 | RD-K10 | Jaka jest regula jezykowa Very i Agi w E01 (norweski, polski) i w jakim jezyku w klipie maja zabrzmiec kwestie norweskie i polskie kwestie Very w P1? | Norweski w chwilach intymnych i sama ze soba, polski w pracy i przy ludziach, akcent wraca w Oslo (AN1 wariant 1 i 3) | Wszystko po polsku (z akcentem w P1 i Oslo) | Wszystko wedlug sceny (jak jest: kwestie norweskie z napisami polskimi), regula opisana w nocie |
-| Q-19 | RD-K30 | Ktory dzien osi T maja sceny 1 i 2 (SC nie podaje T; beaty dopisuja T-14) i czy potwierdzamy go jako dzien sc. 1-2? | Sc. 1-2 = T-14 (jak w beatach), zapisane tylko w dokumentacji, bez napisu w kadrze | Sc. 1-2 sa dniem wczesniejszym niz T-14 (dzien przed osia, bez numeru T w dokumentacji) | Sc. 1-2 bez przypisanego dnia T (jak w SC): stan mapy, statysci i swiatlo wg ogolnego "zwyklego dnia", plan stanow tylko od sc. 3 |
-| Q-20 | RD-P06 | Jaki rytm i czas ma montaz Zero Day (3-4 s, 5 s czy ok. 7 s na ujecie) i jak konczy sie muzyka sc. 14? | Ujecia 3-4 s, muzyka wygasa, koniec w ciszy (U03) | Ujecia ok. 5 s, motyw glowny 4-5 s przed czernia (U04 L54) | Ujecia ok. 7 s (beaty), ostatni smyczek urwany (beaty) |
-| Q-21 | RD-P15 | Skad biora sie obrazy referencyjne postaci (reference_image), plansze tla i probki glosu, skoro w repozytorium nie ma zadnych obrazow ani nagran? | Obrazy referencyjne generowane na koncie narzedzia (Seedance 2.x, Seedream 5.0) i uzywane jako referencje | Obrazy wygenerowane gdzie indziej (inny generator obrazu, klatki istniejace poza repozytorium) oraz probki glosu nagrane przez aktorow lub wlasciciela | Zasoby `asset://`: gotowe "digital characters" lub zasoby prawdziwych osob (aktorzy, modele) po weryfikacji i autoryzacji |
-| Q-22 | RD-K18 | Ktora kolejnosc obowiazuje na poczatku odcinka: sc. 2, P1, sc. 3 (scenariusz) czy sc. 2, sc. 3, P1 (materialy produkcyjne)? | Obowiazuje kolejnosc SC (sc. 2, P1, sc. 3); spis przejsc przepisany pod nia | Kolejnosc sc. 2, sc. 3, P1 (zgodna z U06 i N01; AN1 N-05 wariant 1) | Kolejnosc SC i teaser 10-15 s z sc. 3 przed sc. 1 (AN1 N-05 wariant 2) |
-| Q-23 | RD-K21 | Gdzie lezy sweter w sc. 10 i 14: na krzesle czy na fotelu, i czy to "pokoj" czy "mieszkanie" Karoliny? | "Fotel" i "pokoj Karoliny" wszedzie (AN1 E01-37) | Dwa rozne miejsca swiadomie: krzeslo w pokoju (sc. 10), fotel w innym pomieszczeniu (sc. 14) | "Krzeslo" wszedzie |
-| Q-24 | RD-P02 | Ktora wersja Sceny 1 jest baza produkcji i jaki jest jej metraz (75 s z PROD-002, ok. 210 s z SC, 84 s z rozpiski)? | Baza = PROD-002 (K01-K08, 75 s; dialog i zdarzenia SC bez dodatkowego montazu miejskiego) | Rozszerzenie do ok. 210 s klipami miejskimi wylacznie z elementow SC L68-L70 (P2 sek. 7 poz. 12) | Dociagniecie do 84 s wg rozpiski (dluzsze ujecia U2 i U6 rozpiski ARS bez nowych kwestii) |
-| Q-25 | RD-P04 | Jaka strategia dialogow przy polskim glosie powstajacym poza modelem (ECHO-048): ruch ust w klipie wg angielskiej kwestii z promptu i dopasowanie w montazu, klipy bez ruchu ust w mowie (glos PL jako off), czy proba polskiej mowy wprost w Seedance 2.5? | Ruch ust wg kwestii EN z promptu (lip-sync w klipie), polski glos wstawiony w montazu w oknach kwestii (tempo wg RD-P09) | Klipy bez widocznego ruchu ust w mowie (postac odwrocona, mowa jako off lub przez telefon), glos PL jako off wstawiony w montazu | Proba polskiej mowy wprost w Seedance 2.5 (kwestie kanonu PL w prompcie), wybor po tescie; zapas: wariant A lub B |
-| Q-26 | RD-P11 | Czy przed pelnym wsadem robimy test scen ryzykownych dla filtrow tresci (wysypka, martwi marynarze, laboratorium z fiolka, marki)? | Test sciezki ryzykownych scen przed pelnym wsadem | Test dopiero przy generowaniu danej sceny | Bez testu, ryzyko zablokowanych klipow przyjete |
-| Q-27 | RD-P14 | Jak traktujemy siatke klatek 24 fps (41,667 ms na klatke) wobec osi czasu w ms: os w ms zaokraglona do klatek, os w ms jako plan z kontrola na zmierzonym pliku, czy os w klatkach jako jednostka podstawowa? | Os w ms zaokraglona do pelnych klatek (wielokrotnosci 41,667 ms; 3 klatki = 125 ms) | Os w ms jako plan bez zaokraglania; kontrola na zmierzonym pliku po pierwszym klipie | Os w klatkach 24 fps jako jednostka podstawowa, ms wyliczane (klatka x 41,667 ms) |
-| Q-28 | RD-K05 | Kiedy Vera i Marek zostali para: przed scena przy tablicy w P2 (dlugoletnie malzenstwo) czy w jej trakcie? | Para od dawna: didaskalia gra bliskosc pary (AN1 wariant 2) | Dopiero w trakcie: napis przed kuchnia, tablica "ok. 5 lat po przyjezdzie" (AN1 wariant 1) | Scena przy tablicy przeniesiona na koniec P1, w P2 tylko kuchnia (AN1 wariant 3) |
-| Q-29 | RD-K07 | Czy smierc Dabrowskiego ma ujecie lub sygnal w E01? | Jedno ujecie bez dialogu: Vera w hotelu widzi nekrolog lub liste zmarlych z nazwiskiem (AN1 wariant 1) | Ujecie przy Adze: telefon bez dzwieku w laboratorium przerywa porownanie sekwencji (AN1 wariant 2) | Brak ujecia w E01, sygnal ze zywym Dabrowskim w sc. 8 (wywiad na portalu) lub zostawienie E02/E03 (AN1 wariant 3) |
-| Q-30 | RD-K09 | Czy los Michala jest w E01 potwierdzony (niedopowiedzenie, ujecie ekranu telefonu, czy dopiero E02)? | Niedopowiedzenie zostaje, decyzja zapisana w nocie | Jedno ujecie ekranu telefonu Karoliny: nieodebrane polaczenie od mamy Michala (AN1 wariant 2) | Potwierdzenie dopiero w E02 |
-| Q-31 | RD-K11 | Czy Dabrowski jest bylym mezem czy bylym partnerem Very i jakie nazwisko nosi Aga? | Partner: zmiana opisu w obsadzie SC L45 na zgodny z HO, nazwisko Agi bez zmian | Maz, a Aga nosi nazwisko matki: wyjasnienie w dokumentacji (SC L45 bez zmian) | Zostaje bez wyjasnienia: w pakiecie uzywane jest tylko "Vera i Marek" bez okreslenia statusu |
-| Q-32 | RD-K13 | Jakie jest zrodlo przyjazni Marty i Agi ("ze studiow", "z akademika", inne) i czy E01 ma ja czytelnie zasiac? | "Ze studiow" jak jest, ale kwestia Marty przepisana tak, by czytala sie jako zasiew relacji (AN1 propozycja brzmienia zalezy od decyzji) | "Z akademika" (AN1 E01-40) | Inne zrodlo znajomosci podane przez wlasciciela, E01 pokazuje tylko SMS bez wyjasnienia (AN1 wariant 1: usuniecie wymiany SC L161-L171) |
-| Q-33 | RD-K14 | Jaka jest logika sc. 15 (T+8, stan zalogi gazowca) i czy sc. 15 wchodzi do E01 i do wsadu? | Ostatnie zgony na pokladzie niedawno (dopuszczenie zgonow po T0, zmiana SC L1196 w razie potrzeby) i format "T PLUS 8 DNI" | Statek stal na kotwicy i ruszyl (np. zerwal sie) | Zmiana T+8 na T+1 lub T+2 (i przesuniecie prologu E02) |
-| Q-34 | RD-K22 | Czy kolega z PSE w sc. 11 nadal ma sie nazywac "Marek" (zmiana imienia to zmiana kwestii)? | Zmiana imienia kolegi na inne (AN1 propozycja "Jacek") i "trzy miejsca puste" | Zostaje "Marek", rozroznienie tylko w dokumentacji ("Marek z PSE" vs "Marek Dabrowski") | Wlasciciel wskazuje inne imie lub inna liczbe nieobecnych |
-| Q-35 | RD-K24 | Jakie imie i wiek ma Wolska (E01 pokazuje tylko "Wicepremier Wolska", bez imienia i bez zblizenia twarzy)? | Katarzyna, ok. 58 lat (jak w E02) | Anna, 51 lat (jak w E03), z konsekwencja zmiany generalicy Sowy (AN2 D-03) | W E01 bez imienia i wieku (tylko "Wolska" i sylwetka tylem), decyzja dla E02/E03 osobno |
-| Q-36 | RD-K25 | Ile lat temu opublikowal Dabrowski artykul (ok. 12 czy 18) i co z liczba "pieciu plus trzynastu lat" w P4? | Ok. 12 lat: zmiana liczby w SC L885-L886 (np. "cwierc wieku pracy", PROPOZYCJA AN1) i w E02 | 18 lat: zmiana wieku Very w P4 lub napisu (AN2 D-04 wariant B) | Bez liczby w E01 ("cale jej zycie zawodowe", PROPOZYCJA AN1), E02 do uzgodnienia |
-| Q-37 | RD-K26 | Co oznacza "dwie sekwencje genetyczne / To niemozliwe" w Zero Day i czy rozwijamy watek odpornosci ("ocalaly chlopiec")? | Druga sekwencja to stare dane osobiste (np. archiwum matki), "To niemozliwe" znaczy rozpoznanie (AN1 wariant 1; zalezny od RD-K01) | Dwie probki od roznych pacjentow, identyczne (AN1 wariant 2) | Watek odpornosci: sekwencje pokazuja ocalalego (zmiana SC L1196 "zadnego przypadku przezycia") |
-| Q-38 | RD-K27 | Jaki plan kostiumow ma Karolina per scena i dzien (sc. 1, sc. 9 w T-6, sc. 10 w T-5, sc. 14 w T0): jeden staly stroj, kostium zmienny w czasie czy plan podany przez wlasciciela? | Jeden staly stroj we wszystkich dniach i scenach (jak regula UAF L25: zielona kurtka na jasnym topie), zapis w arkuszu Karoliny | Plan kostiumow per scena i dzien: osobny stroj dla sc. 1, sc. 9 (T-6), sc. 10 (T-5) i sc. 14 (T0), wpisany do arkusza Karoliny (stroje podaje lub zatwierdza wlasciciel) | Jeden stroj w dniach zwyklych (sc. 1, 9, 10) i osobny stroj tylko w sc. 14 (T0) |
-| Q-39 | RD-K28 | Jaki plan stanow mapy PSE na osi T przyjmujemy: wedlug scenariusza (sc. 5: telebimy spokojne, bez zmiany mapy) czy wedlug U03 i U05 (sc. 5: wiecej pomaranczowego; sc. 11: pomarancz i czerwone punkty; sc. 14: prawie cala pomaranczowa) i na ktore dni T? | Obowiazuje SC: w sc. 5 telebimy spokojne i mapa bez zmiany stanu, U03 i U05 do poprawy w osobnym temacie, inserty sc. 11 i 14 wg SC i U05 | Plan stanow wg U05: zielona w sc. 2, wiecej pomaranczowego w sc. 5, pomarancz i kilka czerwonych punktow w sc. 11, prawie cala pomaranczowa z trzema pulsujacymi punktami w sc. 14 | Plan stanow na osi T podaje wlasciciel (tabela: dzien T i stan mapy, niezaleznie od U05 i beatow), wspolny dla sc. 2, 5, 6, 11, 14 |
-| Q-40 | RD-K29 | Czy przypis o V. Strand w artykule Dabrowskiego ma miec jedno brzmienie w calym E01, czy zostaja dwa rozne brzmienia w dwoch scenach (sc. 8 i P4)? | Obowiazuje SC: dwa rozne przypisy w dwoch scenach (sc. 8 i P4), insert P4 w U05 poprawiony osobnym tematem na brzmienie SC L889 | Ujednolicic na brzmienie ze sc. 8 ("V. Strand (dane wlasne, niepublikowane)", jak w U05 L77) | Ujednolicic na brzmienie z P4 ("Dane wstepne: V. Strand (materialy niepublikowane)", strona czternasta) |
-| Q-41 | RD-K31 | Czy mieszkanie Very i Marka w P2 (ok. 11 lat po przyjezdzie) i w P3 (ok. 25 lat po przyjezdzie) to jedno mieszkanie pokazane w dwoch epokach, czy dwa rozne mieszkania? | To samo mieszkanie w P2 i P3: jedna karta lokacji z dwoma stanami epoki (stale elementy ukladu kuchni i stolu, zmienne elementy wg tekstu SC: P2 krzeselko dzieciece SC L498, P3 plecak przy drzwiach i lodowka SC L637) | Dwa rozne mieszkania: P2 i P3 jako osobne lokacje bez wspolnych stalych elementow | Wlasciciel okresla, ktore stale elementy sa wspolne w obu epokach i co zmienia sie po latach; reszta wg epoki |
-| Q-42 | RD-K32 | Czy nazwisko Michala w materialach ma byc zgodne z SC (Zawadzki), czy zmiana nazwiska jest zamierzona (N02: Wisniewski)? | Obowiazuje SC: Michal Zawadzki; materialy produkcyjne (N02) do poprawy osobnym tematem po decyzjach (G6) | Zmiana nazwiska Michala na Wisniewski (zmiana SC osobnym tematem po backupie, G1 i G4) | Nazwisko Michala nie jest uzywane w tekstach ekranowych, napisach koncowych ani w nazwach zestawow referencji E01 (zestawy nazywane imieniem) |
-| Q-43 | RD-P05 | Czy w jednym klipie Seedance 2.5 moze mowic kilka osob kolejno (jedna naraz), czy zostaje zasada "jedna osoba na klip"? | Kilku mowcow kolejno w jednym klipie (jak w planie PROD-002 K04 i K05), zawsze jeden naraz | Jedna kwestia = jeden klip (minimum klipu 4 s, R3S L66), jak w beatach Flow (P2 sek. 7 poz. 11) | Decyzja po tescie zerowym mierzacym blad przy kilku mowcach (P2 sek. 7 poz. 4) |
-| Q-44 | RD-P07 | Jaki typ i czas maja oba czarne ekrany sc. 14 (ciecie czy fade; ile ms)? | Ciecie w czern (bez fade), cisza min. 3 s po ciecie (U06) | Fade do czerni (ARS), czas w ms do ustalenia | Czern tylko na koncu odcinka (srodkowy usuniety, AN1 N-03 wariant 1), typ jak w A lub B |
-| Q-45 | RD-P09 | Jaka tolerancje czasu (ms) uznajemy przy weryfikacji klipu i jakie tempo mowy PL i EN przyjmujemy do osi? | +/- 2 klatki (+/- 83,3 ms przy 24 fps) dla startu kwestii, tempo 2,8 sl/s | +/- 6 klatek (+/- 250 ms) | Inna wartosc lub tempo podane przez wlasciciela (po tescie zerowym K05) |
-| Q-46 | RD-P10 | Wariant i rozdzielczosc: Seedance 2.5 (4-30 s, do 4k, klatka koncowa, do 30 obrazow referencyjnych) czy Seedance 2.5 flash (4-30 s, maks. 720p, do 10 obrazow), 720p, 1080p czy 4k, i jaki budzet prob? | Seedance 2.5, 1080p | Seedance 2.5: 720p do prob ustawienia i testow, 1080p do klipow finalnych | Seedance 2.5 flash, 720p |
-| Q-47 | RD-P12 | Jaka droga uruchomienia Seedance 2.5: API BytePlus ModelArk (klucz API), oficjalne CLI arkcli, czy serwer MCP spoza dostawcy? | API BytePlus ModelArk bezposrednio (REST lub SDK, klucz API) | Oficjalne CLI dostawcy (arkcli) uruchamiane z powloki | Serwer MCP spoza dostawcy (spolecznosciowy lub polooficjalny) do sterowania z Claude Code |
-| Q-48 | RD-P13 | Jaki jest kanal i model wydania serialu (platforma, odcinki co tydzien czy calosc, pokaz zamkniety)? | Odcinki co tydzien (po jednym) | Caly serial naraz | Pokaz zamkniety przed publicznym (PL sek. 7 F7) |
-| Q-49 | RD-P16 | Jak zapewnic ciaglosc postaci i kadru miedzy klipami: klatka startowa (i koncowa) bez obrazow referencyjnych, obrazy referencyjne (reference_image) bez klatki startowej, czy przedluzanie (extend) z wideo wejsciowym? | Klatka startowa (i opcjonalnie koncowa) bez obrazow referencyjnych; klatka startowa nastepnego klipu = ostatnia klatka poprzedniego | Obrazy referencyjne (reference_image, do 30) bez klatki startowej; ciaglosc kadru opisana w prompcie i dopasowana w montazu | Przedluzanie (extend) z wideo wejsciowym zamiast osobnych klipow tam, gdzie scena ma byc ciagla |
-| Q-50 | RD-P17 | Jak realizujemy glos Marty w Scenie 1 (kwestie L08 i L10 przez telefon): glos w klipie z referencja barwy, cisza w klipie i glos w montazu, czy glos bez referencji? | Glos z telefonu generowany w klipie z referencja barwy glosu (reference_audio; ta sama referencja w Scenie 2) | Cisza w oknach L08 i L10 w klipie, glos Marty wstawiony w montazu | Glos generowany bez referencji barwy, podmieniany w montazu |
-| Q-51 | RD-P18 | Jak dlugi ma byc insert swetra w Scenie 1: 4 s (pelny klip, minimum Seedance 2.5), 2 s (przyciety w montazu) czy usuniety? | Pelny klip 4 s (minimum Seedance 2.5) | Klip 4 s przyciety w montazu do 2 s (U05 L24), reszta sceny liczona od przyciecia | Insert usuniety |
-| Q-52 | RD-P19 | Jakie jest zrodlo muzyki (kompozytor, biblioteka z licencja komercyjna, generator z licencja) dla warstwy montazu? | Kompozytor (muzyka na zamowienie) | Biblioteka z licencja komercyjna | Generator muzyki z licencja |
-| Q-53 | RD-P22 | W jakiej ilosci dopuszczamy kadry uzupelniajace spoza scenariusza (limit na sekwencje, na minute ekranowa, czy limit czasu)? | Do jednego kadru bez postaci na sekwencje (scene, blok przeszlosci lub wstawke) | Jeden do dwoch kadrow na minute ekranowa (PROPOZYCJA REZYSERSKA) | Bez limitu liczbowego, limit czasu: kadry uzupelniajace do ustalonego procentu czasu odcinka (procent do podania przez wlasciciela) |
-| Q-54 | RD-P23 | Kto zatwierdza kadry uzupelniajace spoza scenariusza: wlasciciel kazdy, wlasciciel katalog a kontrola jakosci pojedyncze, czy operator pakietu te zgodne z tekstem SC? | Wlasciciel zatwierdza kazdy kadr spoza SC pojedynczo | Wlasciciel zatwierdza katalog zasad (typy, rytm), a pojedyncze kadry zgodne z katalogiem przechodza kontrole jakosci wg checklisty (PK-C02) | Operator pakietu zatwierdza kadry wynikajace z SC, wlasciciel tylko te spoza SC |
-| Q-55 | RD-P24 | Czy Karolina ma w Scenie 1 plecak (lub torbe)? | Plecak tak (zgodnie z N02), teczka niewidoczna w E01 | Bez plecaka (reka wolna, telefon) | Torba zamiast plecaka |
-| Q-56 | RD-P25 | Czy tytul "ZERO" pojawia sie w Scenie 1 (w montazu na K01 w 6000-8000 ms albo na poczatku K02), czy tylko w czolowce odcinka? | Napis "ZERO" w montazu na K01 w 6000-8000 ms (wejscie fade in 6000-6500 ms, stoi 6500-7500 ms, wyjscie 7500-8000 ms wg osi PROD-002 E014-E019) | Bez napisu w Scenie 1; tytul tylko w czolowce odcinka (62 s wg ADR) | Napis "ZERO" na poczatku K02 (po zakonczeniu K01, czyli od 9000 ms osi sceny) |
-| Q-57 | RD-P26 | Jaka muzyka w Scenie 1: brak muzyki w calej scenie (tylko ambient), muzyka "ciepla, ambientowa, miejska" w montazu, czy tylko diegetyczna muzyka z kawiarni w montazu? | Brak muzyki w calej Scenie 1: tylko ambient miasta i dzwieki zdarzen (jak regula UAF L50) | Muzyka "ciepla, ambientowa, miejska" (SC L65) dodana w montazu pod klipami jako osobna sciezka | Tylko muzyka diegetyczna z kawiarni, cicho, dolozona w montazu |
-| Q-58 | RD-P28 | Jak zatwierdzamy look serialu (paleta, swiatlo i korekcja barwna na osi T i w epokach): tabela proponowana w pakiecie, referencje looku od wlasciciela, czy dopiero po tescie zerowym? | Wlasciciel akceptuje tabele looku proponowana w pakiecie (segment x T x pora x paleta x swiatlo x grade, z jednym zdaniem EN do promptu; wartosci liczbowe to PROPOZYCJA REZYSERSKA) jako look serialu przed pierwszym wsadem | Wlasciciel dostarcza referencje looku (zdjecia, kadry, opis), a tabela jest do nich dopasowana | Tabela looku jest robocza do testu zerowego (RD-P20); look zatwierdza wlasciciel po obejrzeniu pierwszych klipow |
-| Q-59 | RD-P29 | Jak realizujemy wstawki medialne (T-10, T-7, T-5, T-1): pelny kadr 16:9 z grafika i paskiem dodawanymi w montazu, czy klip z ekranem telewizora w kadrze? | Pelny kadr 16:9 z grafika i paskiem dodawanymi w montazu (tlo lub ujecie z klipu, tekst poza klipem) | Klip z ekranem telewizora w kadrze, pasek i napisy generowane w obrazie | Hybryda: klip 16:9 z efektem kadru telewizyjnego bez tekstu, pasek i napisy w montazu |
+| Q-02 | RD-K12 | [KONTEKST ECHO-051 (`DEC L57` `jedna os czasu Very i Agi`); pytanie o rok teraznosci zostaje OTWARTE (`DEC L78` `rok terazniejszosci`).] Czy podajemy rok teraznosci (i tym samym epoke blokow przeszlosci), czy zostaje "bez roku"? | Wlasciciel podaje rok teraznosci, epoka kazdego bloku wynika z niego (tylko w dokumentacji, nie w kadrze) | Bez roku: unikamy w kadrze techniki datujacej i identyfikatora (AN1 wariant 2 dla E01-26 i 1 dla E01-25) | Rok w kadrze jako napis lub system "X LAT WCZESNIEJ" (P1 40, P2 29, P3 15, P4 12; AN1 N-09) |
+| Q-03 | RD-P20 | Czy przed pelnym wsadem robimy test zerowy (jeden klip) i czy test obejmuje tylko Seedance 2.5, czy tez wariant 2.5 flash? | Test zerowy tylko w Seedance 2.5 (jeden klip dialogowy, np. K05 wg PROD-002) | Test porownawczy Seedance 2.5 i 2.5 flash na tym samym klipie (bez rankingu i rekomendacji, ECHO-027) | Bez testu, wsad pod Seedance 2.5 od razu |
+| Q-04 | RD-K02 | [CZESCIOWO ROZSTRZYGNIETA wpisem ECHO-050 (`DEC L56` `Cytat: "1a"`): zapis "widz jeszcze nie wie" w nocie i obsadzie zostaje zmieniony (temat poprawek); otwarte zostaje, czy wsad wspiera widoczne podobienstwo Very i Agi (B) albo wiedza widza ma wynikac tylko z kwestii i napisow (C).] Jak E01 ma zrealizowac ECHO-020 (widz wie od E01, ze Vera jest matka Agi, a Aga jeszcze nie): co z nota i obsada, ktore mowia odwrotnie, i czy wsad (arkusze postaci, kadry) ma to wspierac widocznym podobienstwem Very i Agi? | Tylko nota i obsada: poprawic SC L16 i L41 na zgodne z ECHO-020, sceny P2, P3, sc. 8 bez zmian, bez celowego podobienstwa twarzy w wsadzie | Nota i obsada oraz swiadome podobienstwo Very i Agi (wspolna cecha wygladu w arkuszach postaci i w zdjeciu profilowym sc. 8) | Wiedza widza tylko z kwestii i napisow (bez rozwiazan wizualnych): wlasciciel wskazuje, w ktorym segmencie widz ma pewnosc (np. P2 albo sc. 8) i reszta jest neutralna wizualnie |
+| Q-05 | RD-K17 | Czy dinozaur na swetrze Michala ma okulary i jaki ma kolor? | Okulary tak (SC L73), kolor zielony z archiwalnych promptow | Okulary tak, kolor wskazuje wlasciciel (SC milczy) | Bez okularow (zmiana SC L73 i L994) |
+| Q-06 | RD-K04 | Co robi Vera w sc. 3 (niszczy ostatnia probke, rozsyla wirusa czy pozostaje to tajemnica) i jak wirus trafia z Oslo do Warszawy? | Sc. 3 to zniszczenie ostatniej probki, a uwolnienie nastapilo wczesniej i wieloogniskowo | Vera rozsyla wirusa (jedno ujecie w sc. 3 lub 8: bilety, lista adresow, paczki) | Tajemnica zostaje, w E02 lub E03 jedna linia o dlugim okresie bezobjawowym |
+| Q-07 | RD-K08 | Czy Piotr ma w E01 imie lub twarz (w dialogu, na zdjeciu, oba, czy bez zmian)? Cztery warianty: A, B, C w kolumnach oraz D = bez zmian (E01 bez imienia i bez zdjecia Piotra, AN1 D-07 wariant D; opis w karcie RD-K08) | Imie w dialogu (np. krotkie pytanie Tomka i odpowiedz Marty w sc. 6, AN1 wariant 1) | Zdjecie Piotra jako tapeta prywatnego telefonu Marty w sc. 5 (AN1 wariant 2, insert bez dialogu) | Oba: imie w dialogu i zdjecie (AN1 D-07 wariant C) |
+| Q-08 | RD-K15 | Czy realne marki i instytucje (TVN, TVN24, CNN, WHO, ESA, PSE, Szpital Bielanski, UW, Gazoport Swinoujscie) zostaja, czy zastepujemy je fikcyjnymi? | Realne marki i instytucje z zastrzezeniem w napisach koncowych | Wszystko fikcyjne (nazwy zamienione) | Marki medialne zastepowane fikcyjnymi (TVN, TVN24, CNN), instytucje po konsultacji prawnej (wariant z PL D15) |
+| Q-09 | RD-K19 | Jak konczy sie odcinek: wedlug scenariusza (Aga "To niemozliwe", Vera, czern, sc. 15) czy wedlug noty (Marta z zolta teczka i zdjeciem Piotra, Aga przy zwlokach, Vera ostatnia) i czy Marta ma w sc. 14 teczke lub zdjecie Piotra? | Zakonczenie wedlug scenariusza (Aga, Vera, czern, sc. 15), nota poprawiona | Zakonczenie wedlug noty (trzy kadry; Marta z teczka i zdjeciem Piotra; Aga przy zwlokach; Vera) | Wedlug scenariusza plus jedno mikroujecie: Marta otwiera szafe, patrzy na teczke i nie otwiera jej (AN1 E01-04 wariant 2) |
+| Q-10 | RD-P03 | Czy regula audio to "dwie warstwy" (w klipie dialog, ambient i efekty bez muzyki, muzyka w montazu) i czy dopuszczamy muzyke diegetyczna (kawiarnia, jingle TV) w klipie? | Dwie warstwy: klip bez muzyki (zakaz "no BGM" w kazdym prompcie), cala muzyka (takze diegetyczna) dochodzi w montazu wg jednej mapy | Dwie warstwy, ale muzyka diegetyczna (kawiarnia, jingle TV) dopuszczona w klipie | Muzyka z klipu dopuszczona tam, gdzie SC ja podaje (sc. 1 i 14), bez zakazu w prompcie |
+| Q-11 | RD-P08 | Gdzie realizujemy napisy T i P1-P4, paski TV, SMS-y i ekrany: w montazu czy w obrazie, i po polsku? | Wszystkie napisy i teksty w montazu (po polsku), klip bez tekstu ("no subtitles, no on-screen text") | Teksty w scenografii generowane w kadrze (np. krzywa "Adam", wydruki), reszta (napisy T i P, paski, SMS-y) w montazu | Wszystko w obrazie (model generuje napisy i paski) |
+| Q-12 | RD-K20 | Jaki stroj i wyglad ma Marta (bluza PSE, marynarka, "mundur") i Vera w kazdej epoce? | Jeden kostium Marty (bluza firmowa PSE, N02) i arkusz Very w pieciu epokach wg N02 i N08 | Kostium Marty zmienny w czasie (np. marynarka w sc. 2, bluza lub inny stroj w sc. 11, 14) i oddzielny wyglad Very per epoka | Wlasciciel opisuje Marte i Vere w kazdej epoce samodzielnie |
+| Q-13 | RD-K23 | [KONTEKST ECHO-053 (przesuniecie naglowkow sc. 12-13); pytanie o os T zostaje OTWARTE.] Czy porzadkujemy os T w E01 (trzy cofniecia kolejnosci i SMS-y Michala), przestawiajac segmenty, zmieniajac etykiety, czy zostawiamy jak jest? | Przestawic segmenty: wstawka T-10 przed sc. 4, sc. 8 przed sc. 7, sc. 9 przed wstawka T-5 (AN1 E01-08 wariant 1) | Zmienic etykiety T (wstawka T-10 jako T-9, sc. 8 jako T-7, sc. 9 jako T-5 rano; AN1 E01-08 wariant 2) | Zostawic kolejnosc i etykiety (cofniecia wyczuwalne tylko czesciowo, AN1) |
+| Q-14 | RD-K10 | Jaka jest regula jezykowa Very i Agi w E01 (norweski, polski) i w jakim jezyku w klipie maja zabrzmiec kwestie norweskie i polskie kwestie Very w P1? | Norweski w chwilach intymnych i sama ze soba, polski w pracy i przy ludziach, akcent wraca w Oslo (AN1 wariant 1 i 3) | Wszystko po polsku (z akcentem w P1 i Oslo) | Wszystko wedlug sceny (jak jest: kwestie norweskie z napisami polskimi), regula opisana w nocie |
+| Q-15 | RD-K30 | Ktory dzien osi T maja sceny 1 i 2 (SC nie podaje T; beaty dopisuja T-14) i czy potwierdzamy go jako dzien sc. 1-2? | Sc. 1-2 = T-14 (jak w beatach), zapisane tylko w dokumentacji, bez napisu w kadrze | Sc. 1-2 sa dniem wczesniejszym niz T-14 (dzien przed osia, bez numeru T w dokumentacji) | Sc. 1-2 bez przypisanego dnia T (jak w SC): stan mapy, statysci i swiatlo wg ogolnego "zwyklego dnia", plan stanow tylko od sc. 3 |
+| Q-16 | RD-P06 | Jaki rytm i czas ma montaz Zero Day (3-4 s, 5 s czy ok. 7 s na ujecie) i jak konczy sie muzyka sc. 14? | Ujecia 3-4 s, muzyka wygasa, koniec w ciszy (U03) | Ujecia ok. 5 s, motyw glowny 4-5 s przed czernia (U04 L54) | Ujecia ok. 7 s (beaty), ostatni smyczek urwany (beaty) |
+| Q-17 | RD-P15 | [KONTEKST ECHO-062 (probki glosu: zalozenie ElevenLabs) i ECHO-060 (wyglad Karoliny rozstrzygniety, RD-K16); zrodlo obrazow referencyjnych i plansz tla zostaje OTWARTE.] Skad biora sie obrazy referencyjne postaci (reference_image), plansze tla i probki glosu, skoro w repozytorium nie ma zadnych obrazow ani nagran? | Obrazy referencyjne generowane na koncie narzedzia (Seedance 2.x, Seedream 5.0) i uzywane jako referencje | Obrazy wygenerowane gdzie indziej (inny generator obrazu, klatki istniejace poza repozytorium) oraz probki glosu nagrane przez aktorow lub wlasciciela | Zasoby `asset://`: gotowe "digital characters" lub zasoby prawdziwych osob (aktorzy, modele) po weryfikacji i autoryzacji |
+| Q-18 | RD-K18 | Ktora kolejnosc obowiazuje na poczatku odcinka: sc. 2, P1, sc. 3 (scenariusz) czy sc. 2, sc. 3, P1 (materialy produkcyjne)? | Obowiazuje kolejnosc SC (sc. 2, P1, sc. 3); spis przejsc przepisany pod nia | Kolejnosc sc. 2, sc. 3, P1 (zgodna z U06 i N01; AN1 N-05 wariant 1) | Kolejnosc SC i teaser 10-15 s z sc. 3 przed sc. 1 (AN1 N-05 wariant 2) |
+| Q-19 | RD-K21 | Gdzie lezy sweter w sc. 10 i 14: na krzesle czy na fotelu, i czy to "pokoj" czy "mieszkanie" Karoliny? | "Fotel" i "pokoj Karoliny" wszedzie (AN1 E01-37) | Dwa rozne miejsca swiadomie: krzeslo w pokoju (sc. 10), fotel w innym pomieszczeniu (sc. 14) | "Krzeslo" wszedzie |
+| Q-20 | RD-P02 | Ktora wersja Sceny 1 jest baza produkcji i jaki jest jej metraz (75 s z PROD-002, ok. 210 s z SC, 84 s z rozpiski)? | Baza = PROD-002 (K01-K08, 75 s; dialog i zdarzenia SC bez dodatkowego montazu miejskiego) | Rozszerzenie do ok. 210 s klipami miejskimi wylacznie z elementow SC L68-L70 (P2 sek. 7 poz. 12) | Dociagniecie do 84 s wg rozpiski (dluzsze ujecia U2 i U6 rozpiski ARS bez nowych kwestii) |
+| Q-21 | RD-P04 | [KONTEKST ECHO-062 i ECHO-066 (glos PL przez ElevenLabs podlaczone do Seedance jako zalozenie wlasciciela; szczegoly techniczne NIEPOTW.); wybor strategii dialogow zostaje OTWARTY.] Jaka strategia dialogow przy polskim glosie powstajacym poza modelem (ECHO-048): ruch ust w klipie wg angielskiej kwestii z promptu i dopasowanie w montazu, klipy bez ruchu ust w mowie (glos PL jako off), czy proba polskiej mowy wprost w Seedance 2.5? | Ruch ust wg kwestii EN z promptu (lip-sync w klipie), polski glos wstawiony w montazu w oknach kwestii (tempo wg RD-P09) | Klipy bez widocznego ruchu ust w mowie (postac odwrocona, mowa jako off lub przez telefon), glos PL jako off wstawiony w montazu | Proba polskiej mowy wprost w Seedance 2.5 (kwestie kanonu PL w prompcie), wybor po tescie; zapas: wariant A lub B |
+| Q-22 | RD-P11 | Czy przed pelnym wsadem robimy test scen ryzykownych dla filtrow tresci (wysypka, martwi marynarze, laboratorium z fiolka, marki)? | Test sciezki ryzykownych scen przed pelnym wsadem | Test dopiero przy generowaniu danej sceny | Bez testu, ryzyko zablokowanych klipow przyjete |
+| Q-23 | RD-P14 | Jak traktujemy siatke klatek 24 fps (41,667 ms na klatke) wobec osi czasu w ms: os w ms zaokraglona do klatek, os w ms jako plan z kontrola na zmierzonym pliku, czy os w klatkach jako jednostka podstawowa? | Os w ms zaokraglona do pelnych klatek (wielokrotnosci 41,667 ms; 3 klatki = 125 ms) | Os w ms jako plan bez zaokraglania; kontrola na zmierzonym pliku po pierwszym klipie | Os w klatkach 24 fps jako jednostka podstawowa, ms wyliczane (klatka x 41,667 ms) |
+| Q-24 | RD-K05 | Kiedy Vera i Marek zostali para: przed scena przy tablicy w P2 (dlugoletnie malzenstwo) czy w jej trakcie? | Para od dawna: didaskalia gra bliskosc pary (AN1 wariant 2) | Dopiero w trakcie: napis przed kuchnia, tablica "ok. 5 lat po przyjezdzie" (AN1 wariant 1) | Scena przy tablicy przeniesiona na koniec P1, w P2 tylko kuchnia (AN1 wariant 3) |
+| Q-25 | RD-K09 | Czy los Michala jest w E01 potwierdzony (niedopowiedzenie, ujecie ekranu telefonu, czy dopiero E02)? | Niedopowiedzenie zostaje, decyzja zapisana w nocie | Jedno ujecie ekranu telefonu Karoliny: nieodebrane polaczenie od mamy Michala (AN1 wariant 2) | Potwierdzenie dopiero w E02 |
+| Q-26 | RD-K11 | Czy Dabrowski jest bylym mezem czy bylym partnerem Very i jakie nazwisko nosi Aga? | Partner: zmiana opisu w obsadzie SC L45 na zgodny z HO, nazwisko Agi bez zmian | Maz, a Aga nosi nazwisko matki: wyjasnienie w dokumentacji (SC L45 bez zmian) | Zostaje bez wyjasnienia: w pakiecie uzywane jest tylko "Vera i Marek" bez okreslenia statusu |
+| Q-27 | RD-K13 | Jakie jest zrodlo przyjazni Marty i Agi ("ze studiow", "z akademika", inne) i czy E01 ma ja czytelnie zasiac? | "Ze studiow" jak jest, ale kwestia Marty przepisana tak, by czytala sie jako zasiew relacji (AN1 propozycja brzmienia zalezy od decyzji) | "Z akademika" (AN1 E01-40) | Inne zrodlo znajomosci podane przez wlasciciela, E01 pokazuje tylko SMS bez wyjasnienia (AN1 wariant 1: usuniecie wymiany SC L161-L171) |
+| Q-28 | RD-K14 | [CZESCIOWO ROZSTRZYGNIETA: sc. 15 jest w E01 (ECHO-058, `DEC L64` `E01 = 60 min z czolowka i Scena 15`) i prolog E02 = T+9 (ECHO-055); otwarta zostaje logika sc. 15 (`DEC L78` `logika Sceny 15`).] Jaka jest logika sc. 15 (T+8, stan zalogi gazowca) i czy sc. 15 wchodzi do E01 i do wsadu? | Ostatnie zgony na pokladzie niedawno (dopuszczenie zgonow po T0, zmiana SC L1196 w razie potrzeby) i format "T PLUS 8 DNI" | Statek stal na kotwicy i ruszyl (np. zerwal sie) | Zmiana T+8 na T+1 lub T+2 (i przesuniecie prologu E02) |
+| Q-29 | RD-K22 | Czy kolega z PSE w sc. 11 nadal ma sie nazywac "Marek" (zmiana imienia to zmiana kwestii)? | Zmiana imienia kolegi na inne (AN1 propozycja "Jacek") i "trzy miejsca puste" | Zostaje "Marek", rozroznienie tylko w dokumentacji ("Marek z PSE" vs "Marek Dabrowski") | Wlasciciel wskazuje inne imie lub inna liczbe nieobecnych |
+| Q-30 | RD-K25 | Ile lat temu opublikowal Dabrowski artykul (ok. 12 czy 18) i co z liczba "pieciu plus trzynastu lat" w P4? | Ok. 12 lat: zmiana liczby w SC L885-L886 (np. "cwierc wieku pracy", PROPOZYCJA AN1) i w E02 | 18 lat: zmiana wieku Very w P4 lub napisu (AN2 D-04 wariant B) | Bez liczby w E01 ("cale jej zycie zawodowe", PROPOZYCJA AN1), E02 do uzgodnienia |
+| Q-31 | RD-K26 | Co oznacza "dwie sekwencje genetyczne / To niemozliwe" w Zero Day i czy rozwijamy watek odpornosci ("ocalaly chlopiec")? | Druga sekwencja to stare dane osobiste (np. archiwum matki), "To niemozliwe" znaczy rozpoznanie (AN1 wariant 1; zalezny od RD-K01) | Dwie probki od roznych pacjentow, identyczne (AN1 wariant 2) | Watek odpornosci: sekwencje pokazuja ocalalego (zmiana SC L1196 "zadnego przypadku przezycia") |
+| Q-32 | RD-K27 | [CZESCIOWO ROZSTRZYGNIETA: kurtka Karoliny jest zielona (ECHO-060, `DEC L66` `zielona kurtka`); otwarty plan kostiumow per scena i dzien.] Jaki plan kostiumow ma Karolina per scena i dzien (sc. 1, sc. 9 w T-6, sc. 10 w T-5, sc. 14 w T0): jeden staly stroj, kostium zmienny w czasie czy plan podany przez wlasciciela? | Jeden staly stroj we wszystkich dniach i scenach (jak regula UAF L25: zielona kurtka na jasnym topie), zapis w arkuszu Karoliny | Plan kostiumow per scena i dzien: osobny stroj dla sc. 1, sc. 9 (T-6), sc. 10 (T-5) i sc. 14 (T0), wpisany do arkusza Karoliny (stroje podaje lub zatwierdza wlasciciel) | Jeden stroj w dniach zwyklych (sc. 1, 9, 10) i osobny stroj tylko w sc. 14 (T0) |
+| Q-33 | RD-K28 | Jaki plan stanow mapy PSE na osi T przyjmujemy: wedlug scenariusza (sc. 5: telebimy spokojne, bez zmiany mapy) czy wedlug U03 i U05 (sc. 5: wiecej pomaranczowego; sc. 11: pomarancz i czerwone punkty; sc. 14: prawie cala pomaranczowa) i na ktore dni T? | Obowiazuje SC: w sc. 5 telebimy spokojne i mapa bez zmiany stanu, U03 i U05 do poprawy w osobnym temacie, inserty sc. 11 i 14 wg SC i U05 | Plan stanow wg U05: zielona w sc. 2, wiecej pomaranczowego w sc. 5, pomarancz i kilka czerwonych punktow w sc. 11, prawie cala pomaranczowa z trzema pulsujacymi punktami w sc. 14 | Plan stanow na osi T podaje wlasciciel (tabela: dzien T i stan mapy, niezaleznie od U05 i beatow), wspolny dla sc. 2, 5, 6, 11, 14 |
+| Q-34 | RD-K29 | Czy przypis o V. Strand w artykule Dabrowskiego ma miec jedno brzmienie w calym E01, czy zostaja dwa rozne brzmienia w dwoch scenach (sc. 8 i P4)? | Obowiazuje SC: dwa rozne przypisy w dwoch scenach (sc. 8 i P4), insert P4 w U05 poprawiony osobnym tematem na brzmienie SC L889 | Ujednolicic na brzmienie ze sc. 8 ("V. Strand (dane wlasne, niepublikowane)", jak w U05 L77) | Ujednolicic na brzmienie z P4 ("Dane wstepne: V. Strand (materialy niepublikowane)", strona czternasta) |
+| Q-35 | RD-K31 | Czy mieszkanie Very i Marka w P2 (ok. 11 lat po przyjezdzie) i w P3 (ok. 25 lat po przyjezdzie) to jedno mieszkanie pokazane w dwoch epokach, czy dwa rozne mieszkania? | To samo mieszkanie w P2 i P3: jedna karta lokacji z dwoma stanami epoki (stale elementy ukladu kuchni i stolu, zmienne elementy wg tekstu SC: P2 krzeselko dzieciece SC L498, P3 plecak przy drzwiach i lodowka SC L637) | Dwa rozne mieszkania: P2 i P3 jako osobne lokacje bez wspolnych stalych elementow | Wlasciciel okresla, ktore stale elementy sa wspolne w obu epokach i co zmienia sie po latach; reszta wg epoki |
+| Q-36 | RD-K32 | Czy nazwisko Michala w materialach ma byc zgodne z SC (Zawadzki), czy zmiana nazwiska jest zamierzona (N02: Wisniewski)? | Obowiazuje SC: Michal Zawadzki; materialy produkcyjne (N02) do poprawy osobnym tematem po decyzjach (G6) | Zmiana nazwiska Michala na Wisniewski (zmiana SC osobnym tematem po backupie, G1 i G4) | Nazwisko Michala nie jest uzywane w tekstach ekranowych, napisach koncowych ani w nazwach zestawow referencji E01 (zestawy nazywane imieniem) |
+| Q-37 | RD-P05 | Czy w jednym klipie Seedance 2.5 moze mowic kilka osob kolejno (jedna naraz), czy zostaje zasada "jedna osoba na klip"? | Kilku mowcow kolejno w jednym klipie (jak w planie PROD-002 K04 i K05), zawsze jeden naraz | Jedna kwestia = jeden klip (minimum klipu 4 s, R3S L66), jak w beatach Flow (P2 sek. 7 poz. 11) | Decyzja po tescie zerowym mierzacym blad przy kilku mowcach (P2 sek. 7 poz. 4) |
+| Q-38 | RD-P07 | Jaki typ i czas maja oba czarne ekrany sc. 14 (ciecie czy fade; ile ms)? | Ciecie w czern (bez fade), cisza min. 3 s po ciecie (U06) | Fade do czerni (ARS), czas w ms do ustalenia | Czern tylko na koncu odcinka (srodkowy usuniety, AN1 N-03 wariant 1), typ jak w A lub B |
+| Q-39 | RD-P09 | Jaka tolerancje czasu (ms) uznajemy przy weryfikacji klipu i jakie tempo mowy PL i EN przyjmujemy do osi? | +/- 2 klatki (+/- 83,3 ms przy 24 fps) dla startu kwestii, tempo 2,8 sl/s | +/- 6 klatek (+/- 250 ms) | Inna wartosc lub tempo podane przez wlasciciela (po tescie zerowym K05) |
+| Q-40 | RD-P10 | Wariant i rozdzielczosc: Seedance 2.5 (4-30 s, do 4k, klatka koncowa, do 30 obrazow referencyjnych) czy Seedance 2.5 flash (4-30 s, maks. 720p, do 10 obrazow), 720p, 1080p czy 4k, i jaki budzet prob? | Seedance 2.5, 1080p | Seedance 2.5: 720p do prob ustawienia i testow, 1080p do klipow finalnych | Seedance 2.5 flash, 720p |
+| Q-41 | RD-P13 | Jaki jest kanal i model wydania serialu (platforma, odcinki co tydzien czy calosc, pokaz zamkniety)? | Odcinki co tydzien (po jednym) | Caly serial naraz | Pokaz zamkniety przed publicznym (PL sek. 7 F7) |
+| Q-42 | RD-P16 | Jak zapewnic ciaglosc postaci i kadru miedzy klipami: klatka startowa (i koncowa) bez obrazow referencyjnych, obrazy referencyjne (reference_image) bez klatki startowej, czy przedluzanie (extend) z wideo wejsciowym? | Klatka startowa (i opcjonalnie koncowa) bez obrazow referencyjnych; klatka startowa nastepnego klipu = ostatnia klatka poprzedniego | Obrazy referencyjne (reference_image, do 30) bez klatki startowej; ciaglosc kadru opisana w prompcie i dopasowana w montazu | Przedluzanie (extend) z wideo wejsciowym zamiast osobnych klipow tam, gdzie scena ma byc ciagla |
+| Q-43 | RD-P17 | Jak realizujemy glos Marty w Scenie 1 (kwestie L08 i L10 przez telefon): glos w klipie z referencja barwy, cisza w klipie i glos w montazu, czy glos bez referencji? | Glos z telefonu generowany w klipie z referencja barwy glosu (reference_audio; ta sama referencja w Scenie 2) | Cisza w oknach L08 i L10 w klipie, glos Marty wstawiony w montazu | Glos generowany bez referencji barwy, podmieniany w montazu |
+| Q-44 | RD-P18 | Jak dlugi ma byc insert swetra w Scenie 1: 4 s (pelny klip, minimum Seedance 2.5), 2 s (przyciety w montazu) czy usuniety? | Pelny klip 4 s (minimum Seedance 2.5) | Klip 4 s przyciety w montazu do 2 s (U05 L24), reszta sceny liczona od przyciecia | Insert usuniety |
+| Q-45 | RD-P19 | Jakie jest zrodlo muzyki (kompozytor, biblioteka z licencja komercyjna, generator z licencja) dla warstwy montazu? | Kompozytor (muzyka na zamowienie) | Biblioteka z licencja komercyjna | Generator muzyki z licencja |
+| Q-46 | RD-P24 | Czy Karolina ma w Scenie 1 plecak (lub torbe)? | Plecak tak (zgodnie z N02), teczka niewidoczna w E01 | Bez plecaka (reka wolna, telefon) | Torba zamiast plecaka |
+| Q-47 | RD-P25 | Czy tytul "ZERO" pojawia sie w Scenie 1 (w montazu na K01 w 6000-8000 ms albo na poczatku K02), czy tylko w czolowce odcinka? | Napis "ZERO" w montazu na K01 w 6000-8000 ms (wejscie fade in 6000-6500 ms, stoi 6500-7500 ms, wyjscie 7500-8000 ms wg osi PROD-002 E014-E019) | Bez napisu w Scenie 1; tytul tylko w czolowce odcinka (62 s wg ADR) | Napis "ZERO" na poczatku K02 (po zakonczeniu K01, czyli od 9000 ms osi sceny) |
+| Q-48 | RD-P26 | Jaka muzyka w Scenie 1: brak muzyki w calej scenie (tylko ambient), muzyka "ciepla, ambientowa, miejska" w montazu, czy tylko diegetyczna muzyka z kawiarni w montazu? | Brak muzyki w calej Scenie 1: tylko ambient miasta i dzwieki zdarzen (jak regula UAF L50) | Muzyka "ciepla, ambientowa, miejska" (SC L65) dodana w montazu pod klipami jako osobna sciezka | Tylko muzyka diegetyczna z kawiarni, cicho, dolozona w montazu |
+| Q-49 | RD-P28 | [KONTEKST ECHO-059 (ujecia w obu stylach: realistycznym i anime, wybor pozniej); sposob zatwierdzania looku zostaje OTWARTY.] Jak zatwierdzamy look serialu (paleta, swiatlo i korekcja barwna na osi T i w epokach): tabela proponowana w pakiecie, referencje looku od wlasciciela, czy dopiero po tescie zerowym? | Wlasciciel akceptuje tabele looku proponowana w pakiecie (segment x T x pora x paleta x swiatlo x grade, z jednym zdaniem EN do promptu; wartosci liczbowe to PROPOZYCJA REZYSERSKA) jako look serialu przed pierwszym wsadem | Wlasciciel dostarcza referencje looku (zdjecia, kadry, opis), a tabela jest do nich dopasowana | Tabela looku jest robocza do testu zerowego (RD-P20); look zatwierdza wlasciciel po obejrzeniu pierwszych klipow |
+| Q-50 | RD-P29 | Jak realizujemy wstawki medialne (T-10, T-7, T-5, T-1): pelny kadr 16:9 z grafika i paskiem dodawanymi w montazu, czy klip z ekranem telewizora w kadrze? | Pelny kadr 16:9 z grafika i paskiem dodawanymi w montazu (tlo lub ujecie z klipu, tekst poza klipem) | Klip z ekranem telewizora w kadrze, pasek i napisy generowane w obrazie | Hybryda: klip 16:9 z efektem kadru telewizyjnego bez tekstu, pasek i napisy w montazu |
 | Q-H | RD-H01..H05 | Czy potwierdzasz jako kanon pakietu ustalenia archiwalne z ADR (wirus Y; "Adam" jako kryptonim; os Very i Agi i napisy P1-P4; zasiew przyjazni Marta-Aga)? | Tak, wszystkie (wpis ECHO) | Tylko wskazane numery RD-H (podaje wlasciciel) | Nie; traktowac jako material rzedu 4 bez mocy kanonu |
 
 Odpowiedzi nie wywoluja zmian w scenariuszu ani w plikach pakietu: zmiany tresci wykonuje osobny temat poprawek (backup G4, hash G1), a pliki pakietu uzupelnia sie po odpowiedziach (sek. 10).
@@ -1567,34 +1637,34 @@ Odpowiedzi nie wywoluja zmian w scenariuszu ani w plikach pakietu: zmiany tresci
 
 ## 10. Powiazania z innymi plikami pakietu i dokumentami
 
-Pliki pakietu produkcyjnego E01 (zlecenia ZERO-PAKIET-001..024; nazwy plikow z zlecen; zlecenie PAKIET-008 ma w nazwie "kling", a narzedziem docelowym jest Seedance 2.5, ECHO-048). Rejestr nie opiera sie na zadnym pliku pakietu jako zrodle faktow. Kolumna "pozycje rejestru" jest wygenerowana z pol "Wplyw na pakiet i klipy" kart (kontrola skryptem w scratchpadzie: zbior RD w kazdym wierszu PK = zbior kart z tym PK w polu Wplyw; pozycje w kolejnosci z sek. 2.2; kolumna "Co plik musi zrobic z odpowiedziami" powoluje wylacznie RD z kolumny "Pozycje rejestru" tego samego wiersza).
+Pliki pakietu produkcyjnego E01 (zlecenia ZERO-PAKIET-001..024; nazwy plikow z zlecen; zlecenie PAKIET-008 ma w nazwie "kling", a narzedziem docelowym jest Seedance 2.5, ECHO-048). Rejestr nie opiera sie na zadnym pliku pakietu jako zrodle faktow. Dwie kolumny pozycji sa wygenerowane z pol "Wplyw na pakiet i klipy" kart (kontrola skryptem w scratchpadzie: suma zbioru OTWARTYCH i zbioru ROZSTRZYGNIETYCH w kazdym wierszu PK = zbior kart z tym PK w polu Wplyw; pozycje otwarte w kolejnosci z sek. 2.2, rozstrzygniete wg numeru; kolumna "Co plik musi zrobic z odpowiedziami" powoluje wylacznie RD z tych dwoch kolumn tego samego wiersza). Pozycje ROZSTRZYGNIETE plik stosuje wg pola "Rozstrzygniecie" karty i wpisu ECHO (sek. 1.5), nie wg wariantow karty; wykonanie zmian w scenariuszach nalezy do osobnego tematu (ECHO-070).
 
-| Plik pakietu | Plik | Zlecenie | Pozycje rejestru, ktore go dotycza | Co plik musi zrobic z odpowiedziami |
-|---|---|---|---|---|
-| PK-A01 | `A01_biblia_serialu.md` | ZERO-PAKIET-001 | RD-K03, RD-K04, RD-P01, RD-K23, RD-K02, RD-K06, RD-K11, RD-K14, RD-K26 | zasady narracji i swiata (RD-K02, K03, K04, K14, P01; kierunek z ECHO-020); bez nowych faktow |
-| PK-A02 | `A02_przewodnik_wizualny.md` | ZERO-PAKIET-002 | RD-K12, RD-K15, RD-P08, RD-K18, RD-K28, RD-K31, RD-P25, RD-P28, RD-P29 | palety, epoki, typografia (RD-K12, K15, P08); look serialu (RD-P28); jedna konwencja napisow |
-| PK-A03 | `A03_biblia_postaci.md` | ZERO-PAKIET-003 | RD-K02, RD-K08, RD-K16, RD-K17, RD-K20, RD-K30, RD-P15, RD-K05, RD-K07, RD-K09, RD-K11, RD-K13, RD-K22, RD-K24, RD-K25, RD-K27, RD-K32, RD-P24 | arkusze postaci: wlosy, kostiumy, wiek, epoki, podobienstwo Very i Agi (RD-K02, K16, K17, K20, K22, K24) |
-| PK-A04 | `A04_arkusze_glosow.md` | ZERO-PAKIET-004 | RD-K10, RD-P15, RD-P04, RD-P17 | jezyk, akcent i glos postaci (RD-K10, P04, P15, P17) |
-| PK-A05 | `A05_biblia_lokacji.md` | ZERO-PAKIET-005 | RD-K04, RD-K30, RD-K21, RD-K05, RD-K14, RD-K28, RD-K31 | karty lokacji: pokoj Karoliny, mieszkanie Very i Marka, PSE, BSL-4, Oslo (RD-K21, K31, K04) |
-| PK-A06 | `A06_biblia_rekwizytow_i_ciaglosci.md` | ZERO-PAKIET-006 | RD-K03, RD-K04, RD-K12, RD-K08, RD-K17, RD-K15, RD-K19, RD-P08, RD-K30, RD-K21, RD-K09, RD-K13, RD-K25, RD-K26, RD-K27, RD-K28, RD-K29, RD-K31, RD-P18, RD-P24 | rejestr rekwizytow i tekstow ekranowych (RD-K17, K19, K21, P08, P24) |
-| PK-A07 | `A07_biblia_dzwieku.md` | ZERO-PAKIET-007 | RD-K03, RD-K04, RD-P03, RD-P06, RD-K07, RD-P07, RD-P19, RD-P26 | mapa dzwieku i muzyki w dwoch warstwach (RD-P03, P06, P19) |
-| PK-A08 | `A08_przewodnik_promptow_kling.md` | ZERO-PAKIET-008 | RD-K12, RD-P20, RD-K16, RD-K17, RD-K15, RD-P03, RD-P08, RD-K20, RD-K10, RD-P04, RD-P11, RD-K29, RD-P05, RD-P09, RD-P10, RD-P12, RD-P16, RD-P28 | szablon promptu z zasadami stalymi (RD-K16, K17, P03, P04, P10, P12, P16) |
-| PK-A09 | `A09_katalog_ujec_uzupelniajacych_i_przejsc.md` | ZERO-PAKIET-023 | RD-K23, RD-K19, RD-P21, RD-P06, RD-K18, RD-P11, RD-K14, RD-K24, RD-K26, RD-K28, RD-P07, RD-P22, RD-P23, RD-P29 | typologia kadrow bez postaci i spis przejsc (RD-P21, P22, P23, K18, K19, P07); sek. 6 tego rejestru jako wejscie |
-| PK-B01 | `B01_karta_sceny1.md` | ZERO-PAKIET-012 | RD-K30, RD-P02, RD-P18, RD-P25, RD-P26, RD-P28 | karta Sceny 1 (RD-P02, P18) |
-| PK-B03 | `B03_arkusz_dialogow_s1.md` | ZERO-PAKIET-013 | RD-K02, RD-K08, RD-K10, RD-P02, RD-P04, RD-K13, RD-K22, RD-K25, RD-P05, RD-P09, RD-P17 | tabela kwestii PL i EN (RD-P04, P05, P17) |
-| PK-B04 | `B04_arkusz_sygnalow_dzwiekowych_s1.md` | ZERO-PAKIET-014 | RD-P03, RD-P02, RD-P14, RD-P09, RD-P17, RD-P26, RD-P29 | os dzwiekow w ms (RD-P09, P14, P03) |
-| PK-B05 | `B05_arkusz_ciaglosci_s1.md` | ZERO-PAKIET-015 | RD-K30, RD-K21, RD-P02, RD-P14, RD-K27, RD-P05, RD-P10, RD-P16, RD-P18, RD-P24 | ciaglosc klatek i rekwizytow (RD-P14, P16, P24, K21) |
-| PK-B06 | `B06_paczka_referencji_s1.md` | ZERO-PAKIET-016 | RD-K16, RD-K17, RD-K20, RD-P15, RD-P02, RD-K27, RD-K32, RD-P16 | referencje i obrazy referencyjne (RD-K16, K17, P15) |
-| PK-B07 | `B07_kadry_uzupelniajace_i_przejscia_s1.md` | ZERO-PAKIET-024 | RD-P21, RD-P02, RD-K14, RD-P22, RD-P23 | kadry uzupelniajace Sceny 1 (RD-P21, P22, P23, P02) |
-| PK-C01 | `C01_tracker_produkcji.md` | ZERO-PAKIET-017 | RD-P01, RD-K23, RD-P20, RD-K06, RD-P10, RD-P12 | tracker (decyzje jako zadania, RD wg kolejnosci z sek. 2.2) |
-| PK-C02 | `C02_kontrola_jakosci.md` | ZERO-PAKIET-018 | RD-P03, RD-P14, RD-P05, RD-P09, RD-P23, RD-P26 | kryteria kontroli (RD-P09, P03, P05, P23) |
-| PK-C03 | `C03_budzet_i_koszty.md` | ZERO-PAKIET-009 | RD-P01, RD-P20, RD-P21, RD-P10, RD-P12, RD-P19, RD-P22 | koszt wg RD-P01, P10, P12, P20, P22 |
-| PK-C04 | `C04_prawa_i_licencje.md` | ZERO-PAKIET-010 | RD-K15, RD-P15, RD-P11, RD-P12, RD-P13, RD-P19 | prawa i licencje (RD-K15, P11, P15, P19; temat ECHO-023) |
-| PK-D01 | `D01_plan_montazu.md` | ZERO-PAKIET-019 | RD-P01, RD-K23, RD-K19, RD-P08, RD-P21, RD-P06, RD-K18, RD-P14, RD-K05, RD-K07, RD-K09, RD-K29, RD-K32, RD-P07, RD-P22, RD-P25, RD-P29 | plan montazu (RD-K18, K23, P06, P07, P08) |
-| PK-D02 | `D02_plan_polskiego_glosu.md` | ZERO-PAKIET-020 | RD-K10, RD-P04, RD-P17 | plan polskiego glosu (RD-K10, P04, P17) |
-| PK-D03 | `D03_muzyka_grade_eksport.md` | ZERO-PAKIET-021 | RD-P03, RD-P06, RD-P13, RD-P19, RD-P25, RD-P26, RD-P28 | muzyka, grade i eksport (RD-P03, P06, P13, P19) |
-| PK-E02 | `E02_wersje_i_plan_testow.md` | ZERO-PAKIET-022 | RD-P01, RD-P20, RD-K02, RD-P04, RD-P11, RD-P12, RD-P13, RD-P23 | plan testow: test zerowy i filtry (RD-P20, P11) |
-| PK-E01 | `E01_rejestr_decyzji_kanonicznych.md` | ZERO-PAKIET-011 | wszystkie | po odpowiedziach: aktualizacja statusow i wpisy ECHO |
+| Plik pakietu | Plik | Zlecenie | Pozycje OTWARTE, ktore go dotycza (kolejnosc wg sek. 2.2) | Pozycje ROZSTRZYGNIETE, ktore go dotycza (wg numeru) | Co plik musi zrobic z odpowiedziami |
+|---|---|---|---|---|---|
+| PK-A01 | `A01_biblia_serialu.md` | ZERO-PAKIET-001 | RD-K03, RD-K02, RD-K04, RD-K23, RD-K11, RD-K14, RD-K26 | RD-K06, RD-P01 | zasady narracji i swiata (RD-K02, K03, K04, K14, P01; kierunek z ECHO-020); bez nowych faktow |
+| PK-A02 | `A02_przewodnik_wizualny.md` | ZERO-PAKIET-002 | RD-K12, RD-K15, RD-P08, RD-K18, RD-K28, RD-K31, RD-P25, RD-P28, RD-P29 | brak | palety, epoki, typografia (RD-K12, K15, P08); look serialu (RD-P28); jedna konwencja napisow |
+| PK-A03 | `A03_biblia_postaci.md` | ZERO-PAKIET-003 | RD-K02, RD-K17, RD-K08, RD-K20, RD-K30, RD-P15, RD-K05, RD-K09, RD-K11, RD-K13, RD-K22, RD-K25, RD-K27, RD-K32, RD-P24 | RD-K07, RD-K16, RD-K24 | arkusze postaci: wlosy, kostiumy, wiek, epoki, podobienstwo Very i Agi (RD-K02, K16, K17, K20, K22, K24) |
+| PK-A04 | `A04_arkusze_glosow.md` | ZERO-PAKIET-004 | RD-K10, RD-P15, RD-P04, RD-P17 | brak | jezyk, akcent i glos postaci (RD-K10, P04, P15, P17) |
+| PK-A05 | `A05_biblia_lokacji.md` | ZERO-PAKIET-005 | RD-K04, RD-K30, RD-K21, RD-K05, RD-K14, RD-K28, RD-K31 | brak | karty lokacji: pokoj Karoliny, mieszkanie Very i Marka, PSE, BSL-4, Oslo (RD-K21, K31, K04) |
+| PK-A06 | `A06_biblia_rekwizytow_i_ciaglosci.md` | ZERO-PAKIET-006 | RD-K03, RD-K12, RD-K17, RD-K04, RD-K08, RD-K15, RD-K19, RD-P08, RD-K30, RD-K21, RD-K09, RD-K13, RD-K25, RD-K26, RD-K27, RD-K28, RD-K29, RD-K31, RD-P18, RD-P24 | brak | rejestr rekwizytow i tekstow ekranowych (RD-K17, K19, K21, P08, P24) |
+| PK-A07 | `A07_biblia_dzwieku.md` | ZERO-PAKIET-007 | RD-K03, RD-K04, RD-P03, RD-P06, RD-P07, RD-P19, RD-P26 | RD-K07 | mapa dzwieku i muzyki w dwoch warstwach (RD-P03, P06, P19) |
+| PK-A08 | `A08_przewodnik_promptow_kling.md` | ZERO-PAKIET-008 | RD-K12, RD-P20, RD-K17, RD-K15, RD-P03, RD-P08, RD-K20, RD-K10, RD-P04, RD-P11, RD-K29, RD-P05, RD-P09, RD-P10, RD-P16, RD-P28 | RD-K16, RD-P12 | szablon promptu z zasadami stalymi (RD-K16, K17, P03, P04, P10, P12, P16) |
+| PK-A09 | `A09_katalog_ujec_uzupelniajacych_i_przejsc.md` | ZERO-PAKIET-023 | RD-K19, RD-K23, RD-P06, RD-K18, RD-P11, RD-K14, RD-K26, RD-K28, RD-P07, RD-P29 | RD-K24, RD-P21, RD-P22, RD-P23 | typologia kadrow bez postaci i spis przejsc (RD-P21, P22, P23, K18, K19, P07); sek. 6 tego rejestru jako wejscie |
+| PK-B01 | `B01_karta_sceny1.md` | ZERO-PAKIET-012 | RD-K30, RD-P02, RD-P18, RD-P25, RD-P26, RD-P28 | brak | karta Sceny 1 (RD-P02, P18) |
+| PK-B03 | `B03_arkusz_dialogow_s1.md` | ZERO-PAKIET-013 | RD-K02, RD-K08, RD-K10, RD-P02, RD-P04, RD-K13, RD-K22, RD-K25, RD-P05, RD-P09, RD-P17 | brak | tabela kwestii PL i EN (RD-P04, P05, P17) |
+| PK-B04 | `B04_arkusz_sygnalow_dzwiekowych_s1.md` | ZERO-PAKIET-014 | RD-P03, RD-P02, RD-P14, RD-P09, RD-P17, RD-P26, RD-P29 | brak | os dzwiekow w ms (RD-P09, P14, P03) |
+| PK-B05 | `B05_arkusz_ciaglosci_s1.md` | ZERO-PAKIET-015 | RD-K30, RD-K21, RD-P02, RD-P14, RD-K27, RD-P05, RD-P10, RD-P16, RD-P18, RD-P24 | brak | ciaglosc klatek i rekwizytow (RD-P14, P16, P24, K21) |
+| PK-B06 | `B06_paczka_referencji_s1.md` | ZERO-PAKIET-016 | RD-K17, RD-K20, RD-P15, RD-P02, RD-K27, RD-K32, RD-P16 | RD-K16 | referencje i obrazy referencyjne (RD-K16, K17, P15) |
+| PK-B07 | `B07_kadry_uzupelniajace_i_przejscia_s1.md` | ZERO-PAKIET-024 | RD-P02, RD-K14 | RD-P21, RD-P22, RD-P23 | kadry uzupelniajace Sceny 1 (RD-P21, P22, P23, P02) |
+| PK-C01 | `C01_tracker_produkcji.md` | ZERO-PAKIET-017 | RD-P20, RD-K23, RD-P10 | RD-K06, RD-P01, RD-P12 | tracker (decyzje jako zadania, RD wg kolejnosci z sek. 2.2) |
+| PK-C02 | `C02_kontrola_jakosci.md` | ZERO-PAKIET-018 | RD-P03, RD-P14, RD-P05, RD-P09, RD-P26 | RD-P23 | kryteria kontroli (RD-P09, P03, P05, P23) |
+| PK-C03 | `C03_budzet_i_koszty.md` | ZERO-PAKIET-009 | RD-P20, RD-P10, RD-P19 | RD-P01, RD-P12, RD-P21, RD-P22 | koszt wg RD-P01, P10, P12, P20, P22 |
+| PK-C04 | `C04_prawa_i_licencje.md` | ZERO-PAKIET-010 | RD-K15, RD-P15, RD-P11, RD-P13, RD-P19 | RD-P12 | prawa i licencje (RD-K15, P11, P15, P19; temat ECHO-023) |
+| PK-D01 | `D01_plan_montazu.md` | ZERO-PAKIET-019 | RD-K19, RD-P08, RD-K23, RD-P06, RD-K18, RD-P14, RD-K05, RD-K09, RD-K29, RD-K32, RD-P07, RD-P25, RD-P29 | RD-K07, RD-P01, RD-P21, RD-P22 | plan montazu (RD-K18, K23, P06, P07, P08) |
+| PK-D02 | `D02_plan_polskiego_glosu.md` | ZERO-PAKIET-020 | RD-K10, RD-P04, RD-P17 | brak | plan polskiego glosu (RD-K10, P04, P17) |
+| PK-D03 | `D03_muzyka_grade_eksport.md` | ZERO-PAKIET-021 | RD-P03, RD-P06, RD-P13, RD-P19, RD-P25, RD-P26, RD-P28 | brak | muzyka, grade i eksport (RD-P03, P06, P13, P19) |
+| PK-E02 | `E02_wersje_i_plan_testow.md` | ZERO-PAKIET-022 | RD-P20, RD-K02, RD-P04, RD-P11, RD-P13 | RD-P01, RD-P12, RD-P23 | plan testow: test zerowy i filtry (RD-P20, P11) |
+| PK-E01 | `E01_rejestr_decyzji_kanonicznych.md` | ZERO-PAKIET-011 | wszystkie OTWARTE | wszystkie ROZSTRZYGNIETE | po odpowiedziach: aktualizacja statusow i wpisy ECHO |
 
 Pozostale powiazania:
 
@@ -1603,8 +1673,15 @@ Pozostale powiazania:
 | ZERO-PROD-002 (`scena1_kling.md`; w pakiecie punkt "B02: lista ujec z osia ms") | plik Sceny 1 (K01-K08, 75 s) pisany pod Kling 4.0, zrodlo formatu (ECHO-048); jego pytania P-1..P-11 sa wlaczone do rejestru (P-7 jako RD-P25, P-8 jako RD-P26, kazde z wlasnymi wariantami) | RD-K16, RD-K17, RD-P02, RD-P03, RD-P04, RD-P05, RD-P08, RD-P09, RD-P10, RD-P12, RD-P14, RD-P15, RD-P16, RD-P17, RD-P18, RD-P19, RD-P20, RD-P21, RD-P22, RD-P24, RD-P25, RD-P26 |
 | ZERO-PROD-003 (wersja .txt Sceny 1) | po odpowiedziach na pytania Sceny 1; ECHO-038 | RD-P02, P04, P05, P08, P12, P16..P18, P24, P25, P26 |
 | ZERO-UJECIA-001..023 (ECHO-044: podzial sekwencji E01 na ujecia; zlecenia w `autobot/zlecenia/`) | pliki zalezne: wykorzystaja odpowiedzi o kolejnosci segmentow, metrazu, kadrach bez postaci i przejsciach; luki w czasie sa tam jawne i nie wypelniane trescia | RD-K18, RD-K23, RD-P01, RD-P21, RD-P22, RD-P23 |
+| ZERO-KANON-001 (tabela zmian kanonicznych; temat wskazany w ECHO-050, ECHO-051, ECHO-053 i ECHO-070) | miejsca zmian w scenariuszach wynikajace z ECHO-050..058 i ECHO-060; wedlug wpisow tabela nie wpisuje nowych faktow ponad decyzje | RD-K02, RD-K06, RD-K07, RD-K12, RD-K14, RD-K16, RD-K23, RD-K24, RD-K27, RD-P01 |
+| ZERO-KANON-002 (wdrozenie zmian w scenariuszach; ECHO-070) | edycja plikow scenariuszy E01 i E02 po backupie (G4) zgodnie z ECHO-050..058 i ECHO-060; po edycji numery linii `SC Lnn` cytowane w rejestrze i hash SC (sek. 12.1) wymagaja odswiezenia (sek. 11 poz. 14) | te same pozycje co ZERO-KANON-001 |
+| ZERO-PAKIET-025 (wariant anime; ECHO-059) | wedlug wpisu pliki A02, A03, A05 i A08 dostaja wariant anime obok realistycznego; ostateczny wybor stylu to pozniejsza decyzja wlasciciela | RD-P28 |
+| ZERO-PAKIET-026 (instrukcja audio ElevenLabs dla E01; ECHO-067, ECHO-068, ECHO-070) | instrukcja glosu z polem KONTEKST wg ECHO-068; zalozenie wlasciciela o glosie z ElevenLabs: ECHO-062 | RD-P04, RD-P15 |
+| ZERO-RESEARCH-009 (Seedance 2.5 i ElevenLabs krok po kroku; ECHO-066) | wedlug wpisu wybor sciezki pozostaje wlasciciela (`DEC L72` `wybor sciezki pozostaje Twoj`); rejestr nie wybiera sciezki (ECHO-027) | RD-P04, RD-P12 |
+| ZERO-INTEG-001 (skrypt REST Seedance i ElevenLabs; ECHO-069) | wybor drogi na czystym REST API jest ECHO-069 (RD-P12); klucze wylacznie ze zmiennych srodowiskowych | RD-P12 |
+| ZERO-UJECIA-006b..011b (warstwa wykonania aktorskiego; ECHO-064) | rozwija ECHO-047 dla plikow ujec; brak pozycji rejestru | brak |
 | ZERO-PLAN-002 (dokument zbiorczy pakietu, po fali 3) | korzysta z listy decyzji jako stanu "otwarte decyzje" | wszystkie |
-| `scenariusze/` i temat poprawek scenariusza | po odpowiedziach: backup (G4), edycja, regeneracja beatow, rozpiski i czytanek; G1 chroni scenariusze w tematach analizy i pakietu | RD-K02..RD-K32, RD-P01 |
+| `scenariusze/` i temat poprawek scenariusza | po odpowiedziach: backup (G4), edycja, regeneracja beatow, rozpiski i czytanek; G1 chroni scenariusze w tematach analizy i pakietu; zgoda wlasciciela na edycje scenariuszy E01 i E02 w zakresie ECHO-050..058 i ECHO-060: `DEC L76` `zgode na edycje plikow` (temat ZERO-KANON-002; E03 nietkniety, ECHO-005) | RD-K02..RD-K32, RD-P01 |
 | ZERO-ANALIZA-003 (`docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/raport.md`) | wejscie rzedu 4; po ewentualnych zmianach raportu rejestr wymaga odswiezenia | wszystkie z zrodlem AN3 |
 | ZERO-RESEARCH-004 (ECHO-023, warunki komercyjne i filtry) | rozstrzyga BRAK DANYCH o filtrach, prawach do twarzy i glosu | RD-K15, RD-P11, RD-P15, RD-P19 |
 
@@ -1617,35 +1694,38 @@ Wszystko ponizej to PROPOZYCJA Operatora (nie kanon). Kolumna "Decyzja wlascicie
 | Nr | Co dolozyc | Uzasadnienie | Decyzja wlasciciela |
 |---|---|---|---|
 | 1 | Formularz odpowiedzi (lista "RD-xx = litera" z data) i zasada wpisu ECHO po kazdej odpowiedzi | DEC L3: wpis tylko po jednoznacznej odpowiedzi; rejestr latwiej aktualizowac z jednolitym zapisem | nie (technika) |
-| 2 | Temat poprawek scenariusza E01 po decyzjach (kolejnosc wg AN1 f1: struktura, os informacji, logika blokow, watki, rytm konca, punktowe, fakty, dokumentacja) | G1-G4; scenariusz zmienia tylko osobny temat po backupie | tak (zlecenie tematu) |
+| 2 | Temat poprawek scenariusza E01 po decyzjach (kolejnosc wg AN1 f1: struktura, os informacji, logika blokow, watki, rytm konca, punktowe, fakty, dokumentacja); dla ECHO-050..058 i ECHO-060 zgoda jest w ECHO-070 (ZERO-KANON-002), dla pozycji nadal OTWARTYCH najpierw odpowiedzi | G1-G4; scenariusz zmienia tylko osobny temat po backupie | zgoda: ECHO-070 (pozycje rozstrzygniete); pozostale: tak (zlecenie tematu po odpowiedziach) |
 | 3 | Aktualizacja dokumentow produkcyjnych rzedu 4 (U06 przejscia, N01, N02, N08, rozpiska) osobnym tematem po decyzjach | sprzecznosci z SC w RZ-04..RZ-06, RZ-20 powstaly ze starszych wersji scenariusza (AN3 R-20); G6 zabrania zmian w materialach zrodlowych w tym temacie | tak (zlecenie tematu) |
 | 4 | Odswiezenie rejestru po ewentualnych zmianach raportu ANALIZA-003 (wejscie rzedu 4; punkty R-36..R-39 raportu nie sa uzyte w rejestrze) | rejestr korzysta z pytan Q1..Q31 i pol Decyzja raportu (sek. 0.1) | nie (porzadek procesu) |
-| 5 | Dostosowanie do Seedance 2.5 dokumentow pakietu pisanych pod Kling 4.0, po odpowiedziach na RD-P10 i RD-P12 | ECHO-048 pkt 16A: dokumenty pakietu pisane pod Klinga do dostosowania; wariant i droga uruchomienia nie sa rozstrzygniete | nie (zakres zlecen pakietu) |
+| 5 | Dostosowanie do Seedance 2.5 dokumentow pakietu pisanych pod Kling 4.0, po odpowiedzi na RD-P10 (droga uruchomienia RD-P12 jest rozstrzygnieta w ECHO-069) | ECHO-048 pkt 16A: dokumenty pakietu pisane pod Klinga do dostosowania; wariant i rozdzielczosc nie sa rozstrzygniete | nie (zakres zlecen pakietu) |
 | 6 | Macierz zaleznosci decyzji (graf RD -> pliki pakietu) jako osobny diagram | ulatwia wybor kolejnosci odpowiedzi; sek. 2.2 i 6.5 daja zalazek | nie (technika) |
 | 7 | Rejestr decyzji E02 i E03 jako osobne tematy po decyzjach E01 | sek. 8 zbiera tylko informacyjnie; ECHO-005 wylacza E03 do odwolania | tak (zakres) |
 | 8 | Wlaczenie wynikow RESEARCH-004 (filtry, prawa do twarzy i glosu, licencje) do kart RD-K15, RD-P11, RD-P15, RD-P19 | zamknie BRAK DANYCH o filtrach tresci (G-M22) | nie (po wykonaniu tematu) |
 | 9 | Protokol testu zerowego pod Seedance 2.5 (jeden klip, np. K05, minimum 4 s): zgodnosc siatki 24 fps z osia w ms, tempo mowy EN i ruch ust (pod glos polski poza modelem, RD-P04), dwoch mowcow w klipie, skutecznosc zdania "no BGM", klatki startowej i koncowej oraz przedluzania (extend) | odpowiada na BRAK DANYCH G-M9, G-M11, G-M12, G-M13, G-M17, G-M18, G-M19; zasila RD-P04, RD-P09, RD-P14, RD-P16 | tak (zgoda na koszt, RD-P20) |
 | 10 | Dziennik zmian rejestru (wersja, data, hash) po kazdej odpowiedzi | PK-E02 (wersje i hashe); powtarzalne audyty | nie (technika) |
-| 11 | Checklista zatwierdzania kadrow uzupelniajacych (zgodnosc z SC, brak nowych faktow, typ z ECHO-041) | zalezy od RD-P23; wejscie dla PK-C02 | tak (RD-P23) |
+| 11 | Checklista zatwierdzania kadrow uzupelniajacych (zgodnosc z SC, brak nowych faktow, typ z ECHO-041) | RD-P23 jest rozstrzygnieta (ECHO-061, odpowiedz wlasna); wejscie dla PK-C02; kryteria S-D2 i S-D7 obowiazuja dla kazdego pliku pakietu | nie (technika; wlasciciel nie zatwierdza wypelnien, ECHO-061) |
 | 12 | Lista postaci epizodycznych bez arkuszy (Joanna, Beata, Agnieszka, Ela, dyzurna, Marcin glosem, prezenterka, epidemiolog, premier, lekarz z Berlina, rzeczniczka WHO, doktorantka, studentka, pacjent) | AN3 L-01; RD-K22 i RD-K24 dotycza czesci z nich | tak (zakres arkuszy, PK-A03) |
 | 13 | Spis tekstow ekranowych z decyzja "w klipie / w montazu" | AN3 L-10; wejscie dla RD-P08 | tak (RD-P08) |
+| 14 | Odswiezenie numerow linii `SC Lnn` i hasha SC w rejestrze po wdrozeniu zmian w scenariuszach (ECHO-070) | cytaty rejestru wskazuja linie obecnej wersji scenariusza (hash w sek. 12.1); po edycji pliku numery linii i hash sie zmienia | nie (porzadek procesu) |
+| 15 | Wpis ECHO do sprostowania odczytow Orkiestratora uzytych jako podstawa kart (ECHO-050, -053, -055, -058, -069) | karty cytuja odczyty jako odczyty (sek. 1.5); sprostowanie wlasciciela zmienia status odpowiedniej karty | tak (jedno zdanie wlasciciela, jesli odczyt jest bledny) |
 
 ---
 
 ## 12. Kontrola zakresu i hashe
 
 - **Pliki zmienione przez Operatora:** wylacznie `docs/produkcja/pakiet/E01_rejestr_decyzji_kanonicznych.md` (plik z allowlisty). Zadnego pliku wejsciowego (`scenariusze/`, `autobot/`, `docs/analiza/`, `docs/research/`, `docs/produkcja/ZERO-PROD-002-*`, `docs/przeglad-2026-11-27/`, uploads, kopia archiwum) nie edytowano.
-- **Pliki pomocnicze:** skrypty edytujace i weryfikujace (wstawianie cytatow z plikow zrodlowych z kontrola dopasowania, walidacja kart, kontrola zaleznosci) leza w scratchpadzie sesji (`/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/p011r4/` i `.../scratchpad/p011r6/`), poza repozytorium. Zadne skrypty z archiwum ani z uploadow nie byly uruchamiane.
+- **Pliki pomocnicze:** skrypty edytujace i weryfikujace (wstawianie cytatow z plikow zrodlowych z kontrola dopasowania, walidacja kart, kontrola zaleznosci) leza w scratchpadzie sesji (`/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/p011r4/`, `.../scratchpad/p011r6/` i `.../scratchpad/p011r7/`), poza repozytorium. Zadne skrypty z archiwum ani z uploadow nie byly uruchamiane.
 - **Siec i sekrety:** brak odczytow sieci, kont, kluczy, wywolan API i generowania obrazow, glosow lub wideo; brak sekretow w pliku.
 - **Git:** brak polecen zmieniajacych stan (commit, push, add, checkout).
 - **Cytaty:** kazdy cytat w odwrotnych apostrofach w formie `PLIK Lnn` jest doslownym fragmentem wskazanej linii pliku zrodlowego; skrypt kontrolny w scratchpadzie sprawdza to dla calego pliku (tez dla cytatow wpisanych recznie) i zglasza kazde niedopasowanie.
-- **Kontrola mechaniczna kart:** kazda karta ma wszystkie pola (typ, zrodla, pytanie, kontekst, trzy warianty A/B/C po dwa plusy i dwa minusy (wyjatek: RD-K08 ma dodatkowo wariant D, neutralny z AN1 D-07), wplyw na pakiet i klipy, zaleznosci, status, kolejnosc); karty rozstrzygniete (RD-K01, RD-P27) maja pola Status, Zrodla, Kontekst historyczny, Co zostaje otwarte i Kolejnosc; brak pustych komorek; numery kolejnosci nie powtarzaja sie i nie maja luk; dla kazdej pary "X zalezy od Y" numer Y jest mniejszy niz numer X; wiersze indeksu 2.1, tabeli 2.2 i pytan Q w sek. 9 odpowiadaja kartom; zbior RD w wierszach sek. 10 = zbior kart z danym PK w polu Wplyw, a RD powolane w ostatniej kolumnie wiersza naleza do jego kolumny "Pozycje rejestru"; sek. 6.5 = odwrocenie kolumn "Decyzje zalezne" tabel 6.3 i 6.4. Liczby w tych kontrolach nie sa wpisane do pliku, bo wynikaja z jego tresci.
+- **Kontrola mechaniczna kart:** kazda karta ma wszystkie pola (typ, zrodla, pytanie, kontekst, trzy warianty A/B/C po dwa plusy i dwa minusy (wyjatek: RD-K08 ma dodatkowo wariant D, neutralny z AN1 D-07), wplyw na pakiet i klipy, zaleznosci, status, kolejnosc); karty RD-K01 i RD-P27 maja pola Status, Zrodla, Kontekst historyczny, Co zostaje otwarte i Kolejnosc; karty rozstrzygniete wpisami ECHO-050..070 zachowuja pelna tresc (warianty A/B/C) i maja dodatkowo pola Rozstrzygniecie i Co zostaje otwarte; karty czesciowo rozstrzygniete i z kontekstem ECHO maja pole Decyzje ECHO dotykajace pozycji; liczniki w sek. 2.1 sa wyliczone z kolumny Status; brak pustych komorek; numery kolejnosci pozycji OTWARTYCH nie powtarzaja sie i nie maja luk (pozycje ROZSTRZYGNIETE nie maja numeru); dla kazdej pary "X zalezy od Y" numer Y jest mniejszy niz numer X; wiersze indeksu 2.1, tabeli 2.2 i pytan Q w sek. 9 odpowiadaja kartom; suma kolumn pozycji otwartych i rozstrzygnietych w wierszach sek. 10 = zbior kart z danym PK w polu Wplyw, a RD powolane w ostatniej kolumnie wiersza naleza do jednej z tych dwoch kolumn; sek. 6.5 = odwrocenie kolumn "Decyzje zalezne" tabel 6.3 i 6.4. Liczby w tych kontrolach nie sa wpisane do pliku, bo wynikaja z jego tresci.
+- **Pliki zywe:** DEC (`autobot/DECYZJE.md`), SCN (`autobot/SCENARIUSZE.md`), ZL (zlecenie tematu) i pliki w rundach nie maja hasha w pliku; sa cytowane po identyfikatorach (ECHO-nnn z numerem linii wg stanu 2026-12-05; S-D1..S-D7, S-U8, S-U9; ID tematu), zgodnie z ECHO-065 pkt 4.
 - **Ranking i narzedzie (ECHO-027):** plik nie zawiera rankingu ani rekomendacji wyboru narzedzia lub wariantu; wartosci kosztow i parametrow to dane zatwierdzonych badan z oznaczeniem pewnosci.
 - **E03:** poza zakresem (ECHO-005); pojawia sie tylko w sek. 8 jako informacja.
 
 ### 12.1 Hashe plikow wejsciowych
 
-Hashe policzone `sha256sum` 2026-12-05: pierwsza kolumna na poczatku pracy nad ta sekcja, druga w kontroli koncowej tuz przed oddaniem pliku. Te same hashe sa w sek. 0.2. Zgodnosc = oba hashe takie same (pliki wejsciowe nie byly edytowane przez Operatora). Hashe AN3 i AN3T (raport.md i tabela_rozbieznosci.md raportu ANALIZA-003) sa zgodne z wartosciami wskazanymi przez Orkiestratora: AN3 `785f9e30f8a7491086aa04816791d0264c22f66819d3e52f153cd497fe01f43e`, AN3T `2126bfb0cc8a01916201121b6548ffdc69e3710ec964a233aa4cd0b5c846e8c3`.
+Hashe policzone `sha256sum` 2026-12-05: pierwsza kolumna na poczatku pracy nad ta sekcja, druga w kontroli koncowej tuz przed oddaniem pliku. Te same hashe sa w sek. 0.2. Zgodnosc = oba hashe takie same (pliki wejsciowe nie byly edytowane przez Operatora). Pliki zywe (DEC, SCN, ZL) nie maja hasha w tej tabeli ani w sek. 0.2: DEC jest cytowany po ECHO-nnn i numerze linii (stan 2026-12-05), SCN po identyfikatorach scenariuszy S-D1..S-D7, S-U8, S-U9, ZL po identyfikatorze tematu. Hashe AN3 i AN3T (raport.md i tabela_rozbieznosci.md raportu ANALIZA-003) sa zgodne z wartosciami wskazanymi przez Orkiestratora: AN3 `785f9e30f8a7491086aa04816791d0264c22f66819d3e52f153cd497fe01f43e`, AN3T `2126bfb0cc8a01916201121b6548ffdc69e3710ec964a233aa4cd0b5c846e8c3`.
 
 | ID | Plik | SHA-256 przy edycji sekcji 12 | SHA-256 w kontroli koncowej | Zgodnosc |
 |---|---|---|---|---|
@@ -1653,8 +1733,8 @@ Hashe policzone `sha256sum` 2026-12-05: pierwsza kolumna na poczatku pracy nad t
 | MF | `scenariusze/MANIFEST.sha256` | `ae826cc3989822ace0030574c09e60d4a235d63d8ae5f23e3a143d2f3221b205` | `ae826cc3989822ace0030574c09e60d4a235d63d8ae5f23e3a143d2f3221b205` | zgodny |
 | DEC | `autobot/DECYZJE.md` | brak hasha (plik zmienia sie w trakcie pracy) | brak hasha | nie dotyczy (cytaty wg ID ECHO i linii) |
 | WT | `autobot/WYBORY_TRWALE.md` | `ee45294c95ca493afaa6ef61a6ba2c4edf0dc53699fbf46d0adff0aa05e97f7b` | `ee45294c95ca493afaa6ef61a6ba2c4edf0dc53699fbf46d0adff0aa05e97f7b` | zgodny |
-| SCN | `autobot/SCENARIUSZE.md` | `c965a94b183877aaa187f56b9fdc38072c2b9d0f6c160dcab08437583a32e978` | `c965a94b183877aaa187f56b9fdc38072c2b9d0f6c160dcab08437583a32e978` | zgodny |
-| ZL | `autobot/zlecenia/ZERO-PAKIET-011-rejestr-decyzji.md` | `2ceb42b4a780cc58cf7d4432379670f98a2d7c1ce1b88617c730e2af9b56825d` | `2ceb42b4a780cc58cf7d4432379670f98a2d7c1ce1b88617c730e2af9b56825d` | zgodny |
+| SCN | `autobot/SCENARIUSZE.md` | brak hasha (plik zywy) | brak hasha (plik zywy) | nie dotyczy (cytowany po identyfikatorach) |
+| ZL | `autobot/zlecenia/ZERO-PAKIET-011-rejestr-decyzji.md` | brak hasha (plik zywy) | brak hasha (plik zywy) | nie dotyczy (cytowany po identyfikatorach) |
 | PL | `PLAN_WDROZENIA_ZERO.md` | `8aec58877dbcf25ddda090cfd3bd021a7f0884b7001ca1fee4191f3567062171` | `8aec58877dbcf25ddda090cfd3bd021a7f0884b7001ca1fee4191f3567062171` | zgodny |
 | AN1 | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/raport.md` | `69157791ed43dc12b50ff71fe979b39ab2ade93d88fe0461faa6ec44a12c4839` | `69157791ed43dc12b50ff71fe979b39ab2ade93d88fe0461faa6ec44a12c4839` | zgodny |
 | AN1T | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/tabela_scen.md` | `f07ab61e727e715b755f9adcc05714ce72e1cb096699a039a7e73a988b775d65` | `f07ab61e727e715b755f9adcc05714ce72e1cb096699a039a7e73a988b775d65` | zgodny |
@@ -1690,10 +1770,12 @@ Hashe policzone `sha256sum` 2026-12-05: pierwsza kolumna na poczatku pracy nad t
 - Dokumenty pakietu i zlecenia pisane pod Kling 4.0 (np. `autobot/zlecenia/ZERO-PAKIET-008-przewodnik-promptow-kling.md`, `docs/produkcja/ZERO-PROD-002-scena1-kling/scena1_kling.md`) wymagaja dostosowania do ECHO-048 pkt 16A; rejestr ich nie zmienia (RZ-19, RZ-21, RZ-22).
 - `autobot/WYBORY_TRWALE.md` jest zrodlem rozbieznosci RZ-17 i RZ-18 (granice G1-G7, pula tematow, model rol) wobec ECHO-022, ECHO-042 i ECHO-043; aktualizacja pliku nalezy do Orkiestratora.
 - Rejestr wymaga odswiezenia po kazdej zmianie raportu ANALIZA-003 (sek. 11, poz. 4).
+- Po wdrozeniu ECHO-070 (ZERO-KANON-002) scenariusze E01 i E02 zostana zmienione; numery linii `SC Lnn` i hash SC w rejestrze wymagaja wtedy odswiezenia (sek. 11, poz. 14). Rejestr scenariuszy nie zmienia.
+- Wpisy ECHO-050, -053, -055, -058 i -069 zawieraja odczyty Orkiestratora do sprostowania jednym zdaniem; rejestr cytuje je jako odczyty (sek. 1.5), a sprostowanie zmienilaby status kart RD-K02, RD-K06, RD-K07, RD-K14, RD-P01 lub RD-P12 (sek. 11, poz. 15).
 
 ### 12.3 Wykaz BRAK DANYCH uzytych w pliku
 
-limit dlugosci pola promptu (G-M16); polski jako jezyk mowy oficjalnie (G-M8) i jakosc polskiej mowy, akcent (G-M10); poprawnosc ruchu ust dla polskiego i norweskiego (G-M9); klatka koncowa w wariancie flash (G-M2, G-M5); limit liczby mowcow w klipie (G-M11); wplyw polskiej probki glosu na mowe (G-M7); skutecznosc zdania wylaczajacego muzyke w naszych scenach (G-M12); skutecznosc klatek kluczowych i przedluzania na naszych kadrach (G-M5, G-M13); utrzymanie wygladu postaci z obrazow referencyjnych miedzy klipami (G-M6); dryf postaci i niechciane ciecia w dlugich klipach (G-M18); skutecznosc sterowania ruchem kamery z promptu (G-M19); parametr czasu zdarzenia (G-M17); czytelnosc tekstu w obrazie (RD-P08); filtry tresci i realistyczne twarze dla scen tego odcinka (G-M22; RD-P11, RD-P15); zrodla muzyki i licencje (RD-P19); dlugosc przenikania DISSOLVE i czasy mostow dzwiekowych w ms (sek. 6.4); kanal wydania (RD-P13); poziomy i czas wejscia muzyki Sceny 1 wzgledem dialogu i ambientu w ms (RD-P26); czytelnosc przypisu w obrazie (RD-K29); wplyw opisu palety i swiatla w prompcie na wynik (RD-P28).
+limit dlugosci pola promptu (G-M16); polski jako jezyk mowy oficjalnie (G-M8) i jakosc polskiej mowy, akcent (G-M10); poprawnosc ruchu ust dla polskiego i norweskiego (G-M9); klatka koncowa w wariancie flash (G-M2, G-M5); limit liczby mowcow w klipie (G-M11); wplyw polskiej probki glosu na mowe (G-M7); skutecznosc zdania wylaczajacego muzyke w naszych scenach (G-M12); skutecznosc klatek kluczowych i przedluzania na naszych kadrach (G-M5, G-M13); utrzymanie wygladu postaci z obrazow referencyjnych miedzy klipami (G-M6); dryf postaci i niechciane ciecia w dlugich klipach (G-M18); skutecznosc sterowania ruchem kamery z promptu (G-M19); parametr czasu zdarzenia (G-M17); czytelnosc tekstu w obrazie (RD-P08); filtry tresci i realistyczne twarze dla scen tego odcinka (G-M22; RD-P11, RD-P15); zrodla muzyki i licencje (RD-P19); dlugosc przenikania DISSOLVE i czasy mostow dzwiekowych w ms (sek. 6.4); kanal wydania (RD-P13); rok terazniejszosci (rok bezwzgledny osi Very i Agi, RD-K12, ECHO-051); format audio, znaczniki czasu i lip-sync przy glosie z ElevenLabs podlaczonym do Seedance (NIEPOTW. wg ECHO-062; RD-P04); tresc ujecia Dabrowskiego z Vera (RD-K07, ECHO-053); funkcja Wolskiej wg E03 (RD-K24, ECHO-052); konsekwencja zmiany Wolskiej dla generalicy Sowy (AN2 D-03, ECHO-052); poziomy i czas wejscia muzyki Sceny 1 wzgledem dialogu i ambientu w ms (RD-P26); czytelnosc przypisu w obrazie (RD-K29); wplyw opisu palety i swiatla w prompcie na wynik (RD-P28).
 
 ### 12.4 Poprawki rundy 2 (werdykt NAPRAW Final Control; tylko wskazany zakres)
 
@@ -1743,5 +1825,14 @@ limit dlugosci pola promptu (G-M16); polski jako jezyk mowy oficjalnie (G-M8) i 
 | 4 (kosmetyczny) | opisy stanu innych plikow lub tematow zastapione neutralnym odsylaczem do sciezki lub formula "wyniki tematu nie sa wejsciem rejestru": wiersz P2 w sek. 0.2, wpis ECHO-023 w sek. 1.2, karta RD-K15 (kontekst), karta RD-P02 (status), karta RD-P15 (kontekst), G-M22 w sek. 5 | sek. 0.2, 1.2, 3, 4, 5 |
 | Hashe wejsc | hashe AN3 i AN3T przeliczone `sha256sum` 2026-12-05 i zgodne z wartosciami wskazanymi przez Orkiestratora (sek. 12.1); ZL przeliczony; DEC bez hasha (plik zmienia sie w trakcie pracy), cytaty wg ID ECHO i linii; mapowanie punktow AN3 po przeliczeniu: R-30 (Q21) i R-34 (Q3) przeniesione z listy "bez osobnej decyzji" do mapowania na RD-P16 i RD-P02 (zgodnie z polami Zrodla tych kart) | sek. 0.2, 2.3, 12.1 |
 | Naglowek | licznik rundy usuniety z naglowka; wpisy ECHO-049 dodane do listy pozostalych wpisow w sek. 1.2 | naglowek, sek. 1.2 |
+
+### 12.9 Poprawki wskazanych zarzutow i aktualizacja o ECHO-050..070 (ECHO-065; tylko wskazany zakres)
+
+| Zarzut | Co poprawiono | Gdzie |
+|---|---|---|
+| E-6-1 (merytoryczny) | pozycje rozstrzygniete wpisami ECHO-050..070 maja status ROZSTRZYGNIETA z numerem ECHO i wybranym wariantem (cytat odpowiedzi wlasciciela; odczyty Orkiestratora oznaczone jako odczyty): RD-K06, RD-K07, RD-K16, RD-K24, RD-P01, RD-P12, RD-P21, RD-P22, RD-P23; czesciowo rozstrzygniete (OTWARTA, czesc): RD-K02, RD-K14, RD-K27; z kontekstem ECHO bez rozstrzygniecia: RD-K12, RD-K23, RD-P04, RD-P15, RD-P28; pozostale karty bez decyzji zostaja OTWARTE; zaktualizowane: liczniki i legenda statusow, indeks 2.1, numeracja i poziomy zaleznosci 2.2 (wyliczone od nowa ta sama zasada), pytania Q-nn w sek. 9, sek. 6.1-6.2, 7 (RZ-28 i dopiski STAN PO ECHO), 8, 10 (zaleznosci od plikow pakietu i dokumentow), 11 i 12; nowa sek. 1.5 (wpisy ECHO-050..070 i ich skutek); bez nowych faktow ponad decyzje | sek. 0.3, 1.5, 2, 3, 4, 6-12 |
+| E-6-2 (kosmetyczny) | hash `autobot/SCENARIUSZE.md` usuniety z sek. 0.2 i 12.1 (plik zywy); SCN cytowany po identyfikatorach scenariuszy S-D1..S-D7, S-U8, S-U9; ten sam zapis dla DEC i ZL | sek. 0.2, 12.1 |
+| Hashe stabilnych plikow | przeliczone `sha256sum` tuz przed oddaniem pliku (sek. 12.1 i 0.2); hashe AN3 i AN3T zgodne z wartosciami wskazanymi przez Orkiestratora; plikow zywych, plikow w rundach i zlecen nie hashowano | sek. 0.2, 12.1 |
+| Naglowek | bez licznika rundy; zakres aktualizacji podany jako ECHO-065 | naglowek |
 
 *Koniec pliku.*
