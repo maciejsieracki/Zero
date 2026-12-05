@@ -1,0 +1,44 @@
+{
+  "id": "DABROWSKI_P3_55_tyl",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "6738e490050061bab2c0ad6bd691e28697437178cdf25fefc7190f17a18dc40a",
+  "prompt_chars": 1313,
+  "reference_ids": [
+    "DABROWSKI_P3_55_glowny",
+    "DABROWSKI_P3_55_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "DABROWSKI_P3_55_glowny",
+      "sha256": "8065bd892964d2db8be10d9d017cf194ade319c0f02e97a3cbc722f82c06750a"
+    },
+    {
+      "id": "DABROWSKI_P3_55_sylwetka",
+      "sha256": "b8376362bb42cc51080a9cac30907316d92fef150a112f88e7fc685e7e48293b"
+    }
+  ],
+  "spec_hash": "6dfb29ff83fbeee94d935b0e908a97b19a08fb3b98430679b40b6c4d96a94679",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "DABROWSKI_P3_55_tyl.jpg",
+  "bytes": 220385,
+  "sha256": "dd6576e46761d02637c34656f2e24764ba626327a149c9c60cd92b6b8a80a134",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.843,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:08:27Z"
+}

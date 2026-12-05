@@ -1,0 +1,44 @@
+{
+  "id": "DABROWSKI_P2_41_profil_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "27e43af9b33ef79d81b4dc7bb3c3eaf778d416c83d5f580f28fc244f990e6ad2",
+  "prompt_chars": 1287,
+  "reference_ids": [
+    "DABROWSKI_P2_41_glowny",
+    "DABROWSKI_P2_41_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "DABROWSKI_P2_41_glowny",
+      "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be"
+    },
+    {
+      "id": "DABROWSKI_P2_41_sylwetka",
+      "sha256": "2495cb2b8d264cc97985c3333b553859c439130eb27ba736b67ab5f082a6997d"
+    }
+  ],
+  "spec_hash": "ccb9a5840f49e53c759d6a95ae08af9a9fbebd00a9dc150a92b38bfd6ee58db4",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "DABROWSKI_P2_41_profil_prawo.jpg",
+  "bytes": 202337,
+  "sha256": "7e320d3533176d1fc8d7b418df79c1ee2726e9ca0b3ab7dcda8ee96ca44c951a",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 16.763,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:08:08Z"
+}
