@@ -1,0 +1,44 @@
+{
+  "id": "VERA_P3_49_profil_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "46f7aff29619f7367be8f80da75c1d04c7ee236c7f5a6809ec8d047d827fb5d9",
+  "prompt_chars": 1295,
+  "reference_ids": [
+    "VERA_P3_49_glowny",
+    "VERA_P3_49_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "VERA_P3_49_glowny",
+      "sha256": "92108e6c775d8ae94dc6ba7afa8f77aac42a84b041952af0ae8bb06c7196915f"
+    },
+    {
+      "id": "VERA_P3_49_sylwetka",
+      "sha256": "5b846116fd5a619067d3651fb135f5c6606aef3bafc5dc313093427fc034c890"
+    }
+  ],
+  "spec_hash": "0f8812311190dc473b8931bf59e7feec154485a8ed97ce1eec48b6f32f815cf7",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "VERA_P3_49_profil_prawo.jpg",
+  "bytes": 194945,
+  "sha256": "5afadcc39cc5f685b1172131e89dcd7a7546a1df54e66a8717e9069f1c9652e7",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 19.271,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:05:22Z"
+}

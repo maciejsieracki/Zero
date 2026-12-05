@@ -1,0 +1,39 @@
+{
+  "id": "M24_BALTYK_GAZOWIEC_LNG_widok_W",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "d2568378e9a7c02003b81cc0901fca7a52a58becf7bcf009935a1c3de3e19853",
+  "prompt_chars": 924,
+  "reference_ids": [
+    "M24_BALTYK_GAZOWIEC_LNG_glowny"
+  ],
+  "references": [
+    {
+      "id": "M24_BALTYK_GAZOWIEC_LNG_glowny",
+      "sha256": "43ce7a5a8988642bcf7decce7414e56025116c9a5e28523e537e880dcdb5aef3"
+    }
+  ],
+  "spec_hash": "56b8cfad334417931d756181165454ca720b6be68e2b725f079fc4c5d0eff84e",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M24_BALTYK_GAZOWIEC_LNG_widok_W.jpg",
+  "bytes": 285688,
+  "sha256": "66cbdf30d6faeb643e5bdb15dba8c73ffdb9a85a7ca05ed667029362e4c3fbaa",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 21.06,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:05:42Z"
+}

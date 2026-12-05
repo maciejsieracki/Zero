@@ -1,0 +1,44 @@
+{
+  "id": "VERA_P4_52_tyl",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "f36e3b4a6a4d6ec99f4a9a99872fe14edf1f4923df7d5295b6a1441baf5e178e",
+  "prompt_chars": 1329,
+  "reference_ids": [
+    "VERA_P4_52_glowny",
+    "VERA_P4_52_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "VERA_P4_52_glowny",
+      "sha256": "5f4b592af2269f3a548fd5562d799d62527631ea641b1e4295dcc79893ab985a"
+    },
+    {
+      "id": "VERA_P4_52_sylwetka",
+      "sha256": "487077761edf9a01fa2468852798b4db15eb5de9ee34967fff89f68916dab690"
+    }
+  ],
+  "spec_hash": "ac932666be2754b9d1fc02fd774112992dc453f49cceae96fa9d6c170d710a5f",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "VERA_P4_52_tyl.jpg",
+  "bytes": 205988,
+  "sha256": "439d6bb7acb19fdd30de0ea5763c50507320f5c66d699d21cbce0946bb8e5170",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 19.262,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:05:41Z"
+}
