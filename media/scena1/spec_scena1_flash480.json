@@ -185,6 +185,28 @@
      "../referencje/miejsca/M01_NOWY_SWIAT_MUREK_widok_S.jpg"
     ]
    }
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "16:9",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "S1-K0708",
+   "scene": "Scena 1, K07+K08 jedno ujecie (66,5-76,5 s): ida, zatrzymuja sie, przejezdza tramwaj, stoja do konca",
+   "duration_s": 10,
+   "generate_audio": false,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning on Nowy Swiat street in Warsaw. Image 3 shows the exact location from exactly this camera position and angle: keep EXACTLY the same buildings, tenement houses, shop fronts and signs (Bookshop, Cafe, Pharmacy), the same low grey stone wall, the same street and the same tram tracks as in Image 3, do not invent other buildings or signs. Image 1 is Michal and Image 2 is Karolina. One continuous static wide shot, the camera does not move, no zoom, no pan, no cut. The two figures are small in the frame, each about one eighth of the frame height. They are on the cobblestone street on the street side of the low stone wall, in front of it and never behind it, fully visible from head to feet in every frame. The tram rails run perfectly straight across the whole frame from the left edge to the right edge in front of the shop fronts, nothing blocks them. Timing within this clip: from 0 to about 4 seconds Michal and Karolina walk away from the camera together side by side, holding hands, toward the tram rails, Michal on the LEFT and Karolina on the RIGHT, seen from behind at a three-quarter angle. At about 2.5 seconds Karolina turns her head back toward him and laughs softly with a smile, Michal spreads his arms with a smile and does not laugh out loud. At about 4 seconds they stop at the edge of the tram rails because a tram is coming and stand still side by side, holding hands, seen from behind, waiting. At about 5 seconds a modern tram enters the frame from the left edge and drives straight along the rails at a calm constant speed, left to right, passing in front of the shop fronts, behind the two standing people. It follows the rails exactly, it does NOT turn, does NOT curve, does NOT drive through or into any building, and it leaves the frame at the right edge at about 8.5 seconds. Michal and Karolina keep standing still and waiting, clearly visible, until the very last frame of the clip. They do NOT disappear, do NOT walk out of the frame, do NOT fade out. Michal wears the pale yellow cable-knit sweater with one small flat cartoon dinosaur patch in round glasses on the back, same size as the one on the front. Karolina has dark shoulder-length hair and a green jacket. Nobody speaks. No music, no on-screen text."
+   },
+   "references": {
+    "images": [
+     "../referencje/postacie/MICHAL_22_glowny.jpg",
+     "../referencje/postacie/KAROLINA_19_glowny.jpg",
+     "../referencje/miejsca/M01_NOWY_SWIAT_MUREK_widok_S.jpg"
+    ]
+   }
   }
  ]
 }
