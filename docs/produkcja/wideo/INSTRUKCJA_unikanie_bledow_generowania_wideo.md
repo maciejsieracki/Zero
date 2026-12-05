@@ -113,3 +113,39 @@ Cytat: „ruch warg trwał dokładnie tyle, ile trwają dialogi, żeby nie trzeb
 - Właściciel: „Staraj się też manewrować kadrem, odległością, przybliżeniami [...] w innych scenach w całym filmie. Żeby to nie było suche i jednostronne.”
 - Każda scena od sceny 2: mieszać plany (ogólny, średni, zbliżenie, detal), kąty (z dołu, z góry, przez ramię) i ruch (najazd, odjazd, jazda boczna, podążanie). Nie więcej niż dwa kolejne ujęcia z tego samego planu i kąta.
 - Każde ujęcie generujemy osobno i pokazujemy właścicielowi osobno; scalamy dopiero po akceptacji wszystkich, poprawiamy tylko wskazane ujęcie.
+
+## 12. Karta ujęcia — obowiązkowa dla KAŻDEGO ujęcia (polecenie właściciela, 2026-12-05)
+Cytat: „każde ujęcie musi mieć swój referencyjny opis”. Przed wygenerowaniem każde ujęcie ma w pliku `KARTY_UJEC_sceny_N.md` wiersz z polami:
+1. **Czas w scenie** i czas lokalny (granice na pełnych sekundach generatora, 4–30 s; nadmiar przycinamy w montażu).
+2. **Plan, kąt, ruch kamery** (§11) — inny niż w poprzednim ujęciu.
+3. **Referencja miejsca = widok z właściwej strony** (`_widok_N/E/S/W`), nie zawsze `glowny`. Najpierw sprawdzić, czy na obrazie NIE MA elementów, których nie chcemy w wideo (murek, ukośne szyny). Jeśli są — najpierw poprawić obraz (Seedream, ok. 0,04 USD), potem wideo.
+4. **Referencje postaci** (główny + widok 3/4 zgodny z kierunkiem patrzenia) i **głosy** tylko osób mówiących w ujęciu.
+5. **Akcja z sekundami** i **okna mowy** co do 0,01 s (§9); naturalne zachowanie ludzi (np. ruszają, gdy tylko tramwaj ich minie).
+6. **Czego nie może być** (zdania-strażnicy: „does NOT …”) — z listy błędów poniżej, jeśli dotyczą.
+7. **Stan ostatniej klatki** (kto jest w kadrze, gdzie stoi) — żeby kolejne ujęcie się kleiło i nikt nie znikał.
+8. **Ciągłość**: strój, rekwizyty (dinozaur przód i tył, żółta teczka bez napisu), kolor mapy, pora dnia.
+9. Długość generowania i koszt.
+
+### Rejestr błędów scen 0–1 i zastosowanych rozwiązań (do przejrzenia przy każdej nowej scenie)
+| Błąd | Przyczyna | Rozwiązanie | Gdzie |
+|---|---|---|---|
+| Murek „wyrasta” za tramwajem | murek był na obrazie referencyjnym | nowa referencja bez murka, całe ujęcie od nowa | ECHO-100 |
+| Tramwaj jedzie obok szyn / koła na bruku | szyny na referencji ukośne, tramwaj poziomo | referencja z jednym torem równoległym do kierunku jazdy + opis kierunku; sprawdzić powiększenie kół | ECHO-101 |
+| Tramwaj skręca przez budynki | brak toru na wprost w kadrze | widok z toru na wprost, „does NOT turn” | ECHO-098 |
+| Postacie znikają w ostatniej klatce / za murkiem | brak warunku widoczności i strony murku | „visible head to feet in every frame, until the last frame”, strona murku | ECHO-096 |
+| Cięcie wygląda jak urwana klatka | ten sam punkt widzenia | inny kąt (widok z innej strony), albo jedno ujęcie zamiast dwóch | ECHO-097, 099 |
+| Inne kamienice po usunięciu referencji | model wymyśla tło | nigdy nie usuwać referencji miejsca, zmieniać widok | ECHO-097 |
+| Dinozaur pojawia się na plecach znikąd | brak naszywki z tyłu w poprzednich klipach | naszywka z przodu i z tyłu w każdym prompcie | ECHO-089, 090 |
+| Michał wskazuje dinozaura (sztuczne) | prompt | „does not point” | ECHO-089 |
+| Głos nie trafia w usta, poprawki po kilka razy | pomiar ruchu całej twarzy | pomiar tylko na zbliżeniu ust, krok 0,1 s | ECHO-094 |
+| Przyspieszone dialogi | audio przed wideo | wideo najpierw, okna mowy w prompcie | ECHO-099, 100 |
+| Kontynuacja od klatki powiela błąd | `first_frame` dziedziczy klatkę | przerobić cały klip | ECHO-100 |
+| Ludzie stoją bez celu albo ruszają za wcześnie | brak opisu naturalnego zachowania | podać sekundę zdarzenia i reakcję „od razu, gdy …” | ECHO-101 |
+| Zadania nie da się anulować | API anuluje tylko kolejkę | nie zlecać `--all`, zanim plan jest zatwierdzony; zlecać po jednym ujęciu | ECHO-101 |
+| Odwrotne zrozumienie uwagi właściciela | dwuznaczne zdanie | przed płatnym generowaniem jednym zdaniem napisać, co zmieniam | ECHO-101 |
+
+## 13. Nazwy plików do oglądania i testów (polecenie właściciela, 2026-12-05)
+Cytat: „najpierw scena, potem E01, potem […] ADAM […] chcę, żeby się układały chronologicznie […] scena zerowa jest sceną zero”.
+- Wzór: `SCENA<NN>_E<EE>_<TYTUŁ_ODCINKA>_<Tytuł_sceny>.mp4`, numer sceny dwucyfrowy od `00` (czołówka). Złożenie kilku scen: `SCENA<NN>-<MM>_E01_ADAM_<Tytuł>.mp4`.
+- Pliki do pokazywania i testów trafiają do `media/E01_ADAM_do_testow/` (kopie gotowych wersji). Pliki robocze w `media/scenaN/` zostają bez zmian.
+- Tytuły E01: SCENA00 Czołówka; SCENA01 Nowy Świat — Michał i Karolina; SCENA02 Centrum dyspozytorskie PSE — Normalna środa.

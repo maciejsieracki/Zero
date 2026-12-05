@@ -1,4 +1,6 @@
-# Scena 2 — rozpiska ujęć z oknami mowy (do akceptacji; nic nie wygenerowano)
+# Scena 2 — rozpiska ujęć z oknami mowy — ZASTĄPIONA (wersja statyczna)
+
+> Nieaktualne: obowiązuje `KARTY_UJEC_sceny_2.md` (zmienny kadr, ECHO-102). Poniżej wersja archiwalna.
 
 Źródło czasów: `media/scena2/SCENA2_audio_FINAL.json` (61 s, zaakceptowane). Specyfikacja: `media/scena2/spec_scena2_flash480.json` (Seedance 2.5 Flash 480p, styl anime, dry-run 4,10 USD). Zasada ECHO-100: okno mowy w każdym klipie = czas nagrania kwestii; ruch ust dokładnie w oknie, poza nim usta zamknięte; bez przyspieszania dźwięku (instrukcja, sekcja 9). Czasy lokalne = od początku klipu; granice klipów na pełnych sekundach.
 
