@@ -1,0 +1,39 @@
+{
+  "id": "M14_SZPITAL_OIT_NOC_widok_S",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "0ec1708a6e8fc93497d7eb381d27616a08254e2825a45ddd9dd3e482b69e3a9e",
+  "prompt_chars": 918,
+  "reference_ids": [
+    "M14_SZPITAL_OIT_NOC_glowny"
+  ],
+  "references": [
+    {
+      "id": "M14_SZPITAL_OIT_NOC_glowny",
+      "sha256": "f665f1ce7fd29f294cd07a33b6ee52e9602274c2d253569ae9ac56f879fafc93"
+    }
+  ],
+  "spec_hash": "d730566a64086a0ed508869e5710a5d461345625d92e3d56a681269b9158da90",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M14_SZPITAL_OIT_NOC_widok_S.jpg",
+  "bytes": 384480,
+  "sha256": "b2fa2d57193185ec42185f695104b0cde1fbbfc99436f3ceedc119cb0a6acb02",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.127,
+  "reason": "referencja M14_SZPITAL_OIT_NOC_glowny zmieniona w tym przebiegu",
+  "created_at": "2026-12-05T16:24:51Z"
+}
