@@ -1,9 +1,9 @@
 # ZERO — E01 ADAM — A03 Biblia postaci z arkuszami referencji
 
 **ID tematu:** ZERO-PAKIET-003-biblia-postaci (pozycja A03 pakietu produkcyjnego; ECHO-040, wymog ECHO-041)
-**Data:** 2026-11-28 (utworzenie); aktualizacja 2026-12-03 (runda 4, adnotacja ECHO-048)
-**Rola / runda:** Operator (Sonnet 5.5, ECHO-042), runda 4 (limit 5 rund wg ECHO-048). Runda 4 zmienia narzedzie docelowe z Klinga 4.0 na Seedance 2.5 w calej tresci wytworu (ECHO-048, 16A), porzadkuje odwolania wewnetrzne, identyfikatory i definicje skrotow oraz usuwa opisy stanu innych plikow; tresc kanoniczna (cytaty ze scenariusza, karty postaci, rozbieznosci zrodel RZ-01..RZ-20) bez zmian; dodano rozbieznosc RZ-21 i pytania Q-17, Q-18.
-**Narzedzie docelowe:** Seedance 2.5 (ECHO-048: wlasciciel wskazal Seedance 2.5; plik nie porownuje narzedzi i niczego nie rekomenduje — ECHO-027). Prompty po angielsku; klip 4-30 s; do 30 obrazow referencyjnych na zadanie; 24 klatki na sekunde, czyli 41,667 ms na klatke; polski glos ma powstawac poza modelem (zalozenie zlecenia rundy 4; zakres mowy i dzwieku nie jest decyzja wlasciciela: `DEC L54` `NIE jest decyzja`; Q-08). Mozliwosci narzedzia: wylacznie sekcja 7 (z odnosnikami do badan) albo BRAK DANYCH.
+**Data:** 2026-11-28 (utworzenie); ostatnia aktualizacja 2026-12-05 (adnotacje ECHO-048 i ECHO-049)
+**Rola:** Operator (Sonnet 5.5, ECHO-042). Narzedzie docelowe Seedance 2.5 obowiazuje w calej tresci wytworu (ECHO-048, 16A). Jawne rozbieznosci zrodel: RZ-01..RZ-21 (sekcja 3); pytania ABC do wlasciciela: Q-01..Q-18 (sekcja 11).
+**Narzedzie docelowe:** Seedance 2.5 (ECHO-048: wlasciciel wskazal Seedance 2.5; plik nie porownuje narzedzi i niczego nie rekomenduje — ECHO-027). Prompty po angielsku; klip 4-30 s; do 30 obrazow referencyjnych na zadanie; 24 klatki na sekunde, czyli 41,667 ms na klatke; polski glos ma powstawac poza modelem (zalozenie zlecenia po ECHO-048; zakres mowy i dzwieku nie jest decyzja wlasciciela: `DEC L54` `NIE jest decyzja`; Q-08). Mozliwosci narzedzia: wylacznie sekcja 7 (z odnosnikami do badan) albo BRAK DANYCH.
 **Zakres:** odcinek E01 ADAM. E03 poza zakresem (ECHO-005). Szczegolowo tylko Scena 1 (sekcja 6); pozostale sceny tylko na poziomie wymaganym przez biblie postaci (wyglad, ubior i zachowanie postaci w scenie, bez rozpisywania scen).
 **Status pliku:** plan i specyfikacja do akceptacji wlasciciela. Niczego nie wygenerowano (zadnych obrazow, glosow ani wideo), nie wywolano API ani MCP, nie zalozono kont ani kluczy, nie uzyto sieci. Nie dopisano zadnego faktu kanonu: wszystko, co pochodzi "od rezysera", jest oznaczone PROPOZYCJA REZYSERSKA, a decyzje kanoniczne i produktowe sa wylacznie pytaniami ABC (sekcja 11; G2, G3).
 
@@ -16,9 +16,9 @@
 
 **Hierarchia przy sprzecznosci (zlecenie):** scenariusz E01 (rzad 1) > decyzje wlasciciela ECHO (rzad 2) > raport ANALIZA-003 i dokumenty produkcyjne (rzad 4). Sprzecznosci zapisano jawnie z dwoma cytatami; nie sa rozstrzygane (G3).
 
-**Konwencja cytatow.** `SC L73` = linia pliku `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md` (rzad 1). Skroty z tabeli ponizej + `L` + numer linii pliku. `A/` = `/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/zero-extract/Zero/ZERO_DO_PRZENIESIENIA/` (kopia archiwum, tylko odczyt), `U/` = `/root/.claude/uploads/3337db06-529b-5b00-81d6-a0a7013a451d/` (pliki wgrane przez wlasciciela, tylko odczyt). Numery linii badan: `R002 L27` = linia 27 pliku `docs/research/ZERO-RESEARCH-002-audio-i-jezyk-polski/seedance.md` itd. (numery linii policzone `grep -n` 2026-12-03). Cytat w nawiasie `` `SKROT Lnn` `tekst` `` jest dokladnym fragmentem wskazanej linii (lub zakresu linii) pliku wejsciowego.
+**Konwencja cytatow.** `SC L73` = linia pliku `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md` (rzad 1). Skroty z tabeli ponizej + `L` + numer linii pliku. `A/` = `/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/zero-extract/Zero/ZERO_DO_PRZENIESIENIA/` (kopia archiwum, tylko odczyt), `U/` = `/root/.claude/uploads/3337db06-529b-5b00-81d6-a0a7013a451d/` (pliki wgrane przez wlasciciela, tylko odczyt). Numery linii badan: `R002 L27` = linia 27 pliku `docs/research/ZERO-RESEARCH-002-audio-i-jezyk-polski/seedance.md` itd. (numery linii policzone `grep -n`, stan z 2026-12-05). Cytat w nawiasie `` `SKROT Lnn` `tekst` `` jest dokladnym fragmentem wskazanej linii (lub zakresu linii) pliku wejsciowego.
 
-### 0.1 Pliki wejsciowe z SHA-256 (policzone 2026-12-03 `sha256sum`; ponownie po pracy)
+### 0.1 Pliki wejsciowe z SHA-256 (policzone `sha256sum`, stan z 2026-12-05; wyjatek: wiersz DEC, patrz nizej)
 
 Wejscia to wylacznie pliki spoza `docs/produkcja/pakiet/`; inne pliki pakietu nie sa wejsciem tego pliku (powiazania: sekcja 12).
 
@@ -26,12 +26,12 @@ Wejscia to wylacznie pliki spoza `docs/produkcja/pakiet/`; inne pliki pakietu ni
 |---|---|---|---|
 | SC | `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md` | 1 (rozstrzyga) | `b0264c950cbafe7181234554136f6cb65a826c12c88a96730917f9c0825f4340` |
 | MF | `scenariusze/MANIFEST.sha256` | 1 (manifest) | `ae826cc3989822ace0030574c09e60d4a235d63d8ae5f23e3a143d2f3221b205` |
-| DEC | `autobot/DECYZJE.md` | 2 (decyzje wlasciciela) | `ab5e996342eeec12b140e6bafc550de9ed73349be6a33e0ab8517d80db32cf1e` |
+| DEC | `autobot/DECYZJE.md` | 2 (decyzje wlasciciela; rejestr zywy, dopisywany na biezaco przez orkiestratora) | BRAK HASHA (plik zmienia sie poza tym tematem; cytaty po numerach ECHO i liniach `DEC Lnn`, sprawdzone w stanie z 2026-12-05) |
 | PLAN | `PLAN_WDROZENIA_ZERO.md` | 4 | `8aec58877dbcf25ddda090cfd3bd021a7f0884b7001ca1fee4191f3567062171` |
 | AN1 | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/raport.md` | 4 (analiza zatwierdzona) | `69157791ed43dc12b50ff71fe979b39ab2ade93d88fe0461faa6ec44a12c4839` |
 | AN1T | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/tabela_scen.md` | 4 | `f07ab61e727e715b755f9adcc05714ce72e1cb096699a039a7e73a988b775d65` |
-| AN3 | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/raport.md` | 4 (raport ANALIZA-003) | `76eafb91ac14eff4877d439fa4196fd199a06782c8704a284a1cf96fae2f6390` |
-| AN3T | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/tabela_rozbieznosci.md` | 4 (tabela rozbieznosci ANALIZA-003) | `f8b9c824d611a6e29abeb2e8c9cb44778cbb08a9c51dc1ff464caeadc0e1292a` |
+| AN3 | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/raport.md` | 4 (raport ANALIZA-003) | `785f9e30f8a7491086aa04816791d0264c22f66819d3e52f153cd497fe01f43e` |
+| AN3T | `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/tabela_rozbieznosci.md` | 4 (tabela rozbieznosci ANALIZA-003) | `2126bfb0cc8a01916201121b6548ffdc69e3710ec964a233aa4cd0b5c846e8c3` |
 | R001 | `docs/research/ZERO-RESEARCH-001-porownanie-generatorow-wideo/seedance.md` | badanie zatwierdzone (plik o Seedance 2.5) | `8b96637c192a59720af293fada9c31fb811b73c4c79f88710f3ea10bb21a75a0` |
 | R002 | `docs/research/ZERO-RESEARCH-002-audio-i-jezyk-polski/seedance.md` | badanie zatwierdzone (plik o Seedance 2.5) | `7eb598b6da6a9eed173ca113ef64f93eec5048ded4d38d01fb3a020ab1ccf7dd` |
 | R003 | `docs/research/ZERO-RESEARCH-003-api-i-mcp-sterowanie/seedance.md` | badanie zatwierdzone (plik o Seedance 2.5) | `534edcb5f8c6e10c9ada819300b4ebcf5e6d7623db80255bd5a97ef5d8726239` |
@@ -222,7 +222,7 @@ Zlecenie: kanon wygladu Karoliny wg instrukcji (ciemne wlosy do ramion, zielona 
 | W-1 | W KAZDYM prompcie opisac kazda postac w kadrze: twarz, wlosy, wiek, budowe oraz pelny ubior ze wskazaniem, czego postac NIE ma ("co ma i czego NIE ma"); model dopisuje wlasne elementy, gdy ich nie opisano (przebiera Karoline, dodaje obraczke, zmienia kurtke) | `UAB L3-L9`; `P002` sek. 2 (Z3) | MATERIAL-R4, wlasciciel wprowadzil zasade naczelna w metodzie A/B |
 | W-2 | Scena 1, ujecia dwoch postaci: Michal ZAWSZE po LEWEJ, Karolina ZAWSZE po PRAWEJ, bez lustrzanego odbicia kadru. Zasada dotyczy Sceny 1; dla pozostalych scen BRAK DANYCH (zadne zrodlo nie zapisuje stron L/P poza Scena 1) | `UAF L16-L19`; `P002` sek. 2 (Z1) | MATERIAL-R4; dla innych scen strony ustala karta sceny (PAKIET-012+) |
 | W-3 | Kazdy wariant wiekowy postaci to osobny zestaw referencji ZR (Vera piec wariantow, Dabrowski trzy, Aga trzy). Nie generowac "starzenia" jednym zestawem | sekcja 9; AN3 luka L-01 | PROPOZYCJA REZYSERSKA |
-| W-4 | Jedna osoba mowi naraz; sluchajacy ma zamkniete usta; nikt inny nie wypowiada slow | `UAF L47-L48`; `R002 L25` (pole 4a: "One speaker at a time") | MATERIAL-R4 + badanie |
+| W-4 | Jedna osoba mowi naraz; sluchajacy ma zamkniete usta; nikt inny nie wypowiada slow | `UAF L47-L48`; `R002 L26` (wiersz "Mowcy w klipie": co najmniej 2 mowcow w klipie; limit liczbowy: BRAK DANYCH) | MATERIAL-R4 (zasada jednego mowcy naraz pochodzi z `UAF`; badanie R002 nie podaje takiej zasady ani limitu mowcow) |
 | W-5 | Zadnych dodatkowych postaci poza opisana w kadrze (zasady dla kadrow bez postaci i tla: sekcja 10.4) | sekcja 10.4 | PROPOZYCJA REZYSERSKA |
 | W-6 | Wyglad kazdej postaci zapisany w tej biblii jest jedynym zrodlem opisu postaci w promptach pakietu; zmiany wygladu tylko przez nowa wersje tego pliku po decyzji wlasciciela | zlecenie | PROPOZYCJA REZYSERSKA |
 | W-7 | Obrazy referencyjne postaci powstaja z opisow (sekcja 8), nie z wizerunkow realnych osob. Seedance 2.5 nie przyjmuje bezposrednio obrazow referencyjnych z prawdziwymi twarzami: obejscia to wyniki wygenerowane na tym samym koncie albo zasoby `asset://` (R003 L29). Czy filtruje tresci z nieletnimi (mala Aga), wysypke i zwloki — BRAK DANYCH w zatwierdzonych badaniach (temat ECHO-023 niewykonany: `DEC L29`) | `R003 L29`; `DEC L29` | BRAK DANYCH, Q-09, Q-10 |
@@ -1420,7 +1420,7 @@ Powiazania sa deklaracja zaleznosci po numerze tematu (ECHO-040); plik nie opisu
 ## 14. Kontrola zakresu i niezmiennosci (S-D5)
 
 - **Zmieniony plik:** wylacznie `docs/produkcja/pakiet/A03_biblia_postaci.md`. Skrypty pomocnicze (weryfikacja cytatow, tabel, odwolan i hashy) leza w scratchpadzie sesji, poza repozytorium; pliki wejsciowe tylko czytane, zaden skrypt z archiwum nie byl uruchamiany.
-- **Hashe wejsc:** sumy SHA-256 wszystkich wejsc z tabeli 0.1 policzone `sha256sum` przed edycja i po edycji sa identyczne z tabela; `sha256sum -c MANIFEST.sha256` w katalogu `scenariusze/` daje OK dla trzech scenariuszy (scenariusz E01 ma hash z tabeli 0.1).
+- **Hashe wejsc:** sumy SHA-256 wejsc z tabeli 0.1 (z wyjatkiem wiersza DEC, ktory jest rejestrem zywym i hasha nie ma) policzone `sha256sum` w stanie z 2026-12-05 sa identyczne z tabela; hashe raportu i tabeli rozbieznosci ANALIZA-003 (AN3, AN3T) przeliczono po zamknieciu tego tematu analizy; `sha256sum -c MANIFEST.sha256` w katalogu `scenariusze/` daje OK dla trzech scenariuszy (scenariusz E01 ma hash z tabeli 0.1). Cytaty z DEC sprawdzono po numerach ECHO i liniach w tym samym stanie.
 - **Kontrola cytatow:** kazdy cytat w postaci `SKROT Lnn` + `cytat` jest podciagiem wskazanej linii lub zakresu linii pliku wejsciowego (skrypt `python3 -I`); cytaty z raportu ANALIZA-003 sprawdzono w plikach zrodlowych.
 - **Kontrola tabel i odwolan:** kazdy wiersz tabeli ma tyle kolumn co naglowek; brak pustych komorek; kazdy identyfikator uzyty w tekscie (CH, RZ, W, RF, ZR, ZP, K, KBP, PR, Z, WK, Q, QA) jest zdefiniowany w tym pliku; kazdy skrot ma definicje (0.4).
 - **Brak:** odczytow sieci, kont, kluczy, wywolan API i MCP, generowania obrazow, glosow i wideo, sekretow; E03 poza zakresem (ECHO-005); rankingu i wyboru narzedzia (ECHO-027: narzedzie docelowe Seedance 2.5 wskazal wlasciciel w ECHO-048; wariant, rozdzielczosc i droga dostepu pozostaja przy wlascicielu).
