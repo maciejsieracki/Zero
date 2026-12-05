@@ -41,3 +41,6 @@ ADNOTACJA ECHO-048 (2026-12-03): narzedzie docelowe Seedance 2.5 (16A; zastepuje
 
 
 ADNOTACJA ECHO-049 (2026-12-05): jednorazowa dodatkowa runda (opcja C); bez resetu licznika; po niej temat zamkniety albo wraca do wlasciciela.
+
+
+ADNOTACJA ECHO-065 (2026-12-05): wspolna ostatnia runda (runda 7 z 7) za zgoda wlasciciela ("Tak, zatwierdzam rundę dla tych pięciu"); bez resetu licznika i bez dalszych rund.

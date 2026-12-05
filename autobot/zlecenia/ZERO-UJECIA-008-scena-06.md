@@ -35,3 +35,6 @@ RUNDA: w kolejce, Sonnet 5.5 (ECHO-042); rundy 1-3 z 3; licznik w rejestrze aktu
 
 
 ADNOTACJA ECHO-049 (2026-12-05): jednorazowa dodatkowa runda (opcja C); bez resetu licznika; po niej temat zamkniety albo wraca do wlasciciela.
+
+
+ADNOTACJA ECHO-065 (2026-12-05): wspolna ostatnia runda (runda 5 z 5) za zgoda wlasciciela ("Tak, zatwierdzam rundę dla tych pięciu"); bez resetu licznika i bez dalszych rund.
