@@ -1,0 +1,44 @@
+{
+  "id": "PREMIER_55_profil_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "35ac676c034f62a1d064f60c2fde8dc97b4b5368b133e88327cf2c1ee2f2931d",
+  "prompt_chars": 1178,
+  "reference_ids": [
+    "PREMIER_55_glowny",
+    "PREMIER_55_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "PREMIER_55_glowny",
+      "sha256": "14005ccb0f290bfeb8ff969fe6b6753f5998d8ddebb661c8daafd3b344288fd7"
+    },
+    {
+      "id": "PREMIER_55_sylwetka",
+      "sha256": "ea318d55a32e5384d20d8580de41f40f20c0b3b6322ce8eb94ec407fb8cc48da"
+    }
+  ],
+  "spec_hash": "e8405db473b51d835f5ce25f76e65c36e167a9426beaa15f4f26ae080574dbda",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "PREMIER_55_profil_prawo.jpg",
+  "bytes": 193931,
+  "sha256": "a6f4c3c246286f0d245bb131a2de8e791216d7991acfa8fbc097ad82abc68f17",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.301,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:15:19Z"
+}

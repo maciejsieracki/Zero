@@ -1,0 +1,44 @@
+{
+  "id": "ELA_30_35_profil_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "35882c0432341165a14a9ba93c71648e8da80eaa71d5760931379595bf15940d",
+  "prompt_chars": 1154,
+  "reference_ids": [
+    "ELA_30_35_glowny",
+    "ELA_30_35_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "ELA_30_35_glowny",
+      "sha256": "8740fefcb7df6fda6d69f1740a10517000508c3524d03f01d777d06644473ce0"
+    },
+    {
+      "id": "ELA_30_35_sylwetka",
+      "sha256": "5274b9b77da451e209165a76fb835755949e0b9a71960ab60e465060ec489dbd"
+    }
+  ],
+  "spec_hash": "14525ce8e4b131066d6afad65ac7409e5c605e847ee94f24b6fab9afb2a2a9e4",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "ELA_30_35_profil_lewo.jpg",
+  "bytes": 201210,
+  "sha256": "54860d87008a9c5d572202245e4f4c46ea5e8f1145ce318f34f9c498efa81e52",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.679,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:18:34Z"
+}

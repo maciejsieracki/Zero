@@ -1,0 +1,44 @@
+{
+  "id": "KONSOLA_ESA_40_tyl",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "f2afb6577aa1ec0575c3fd9815c3beebbc3954e114f7981a1c76f578eb0c25bf",
+  "prompt_chars": 1207,
+  "reference_ids": [
+    "KONSOLA_ESA_40_glowny",
+    "KONSOLA_ESA_40_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "KONSOLA_ESA_40_glowny",
+      "sha256": "fb6d25036336ece66a7549baf706ff84e76b280254d1c7a6135ac6b0c3ea7145"
+    },
+    {
+      "id": "KONSOLA_ESA_40_sylwetka",
+      "sha256": "f24577891bf92f678d540a133c7ed5c644216d2ea57aebb41f68a7ab8c9064e9"
+    }
+  ],
+  "spec_hash": "942dfafc016453024492fffa3c98e2c3a36f3c72545984bbc23a4b9a0fcc8484",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "KONSOLA_ESA_40_tyl.jpg",
+  "bytes": 195040,
+  "sha256": "164abbd07d23402e5120b56488a0ab6e284406e7e15a314f3df481c41fea26fa",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.838,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:20:58Z"
+}

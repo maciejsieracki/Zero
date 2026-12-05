@@ -1,0 +1,44 @@
+{
+  "id": "PAWEL_38_profil_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "51c0f27c5b2b7cbf1e4005df913d16a43e334feeb1e0c93f645eb57a69d6261e",
+  "prompt_chars": 1283,
+  "reference_ids": [
+    "PAWEL_38_glowny",
+    "PAWEL_38_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "PAWEL_38_glowny",
+      "sha256": "d3bcca168dd430f2825525a97fedff2277a5b3eeccecb80b0181557079104796"
+    },
+    {
+      "id": "PAWEL_38_sylwetka",
+      "sha256": "5e0152fa8e952124416937570e7901952d19243380494a6c91c297521ad0816f"
+    }
+  ],
+  "spec_hash": "5b09d1cfc7750fdaba8c90782705e5572d73d3d5c7f12ba37dc743a3997a9d60",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "PAWEL_38_profil_prawo.jpg",
+  "bytes": 205145,
+  "sha256": "3cb6a763554a2ced51972da06fdc80f177dfdf95aa238c3d3d0c303baf144314",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.259,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:11:41Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "STUDENTKA_P1_20_profil_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "08e17a48e1f53e555f83f0cc424b87d3724082bc9b8d559bfcb1535bc4630de5",
+  "prompt_chars": 1127,
+  "reference_ids": [
+    "STUDENTKA_P1_20_glowny",
+    "STUDENTKA_P1_20_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "STUDENTKA_P1_20_glowny",
+      "sha256": "d9f855395ac99a7633254376f3168f12e51de3f114ecc9f10bac5ba860590d04"
+    },
+    {
+      "id": "STUDENTKA_P1_20_sylwetka",
+      "sha256": "69a82f74ca888d2c7e8865006d043788e2fe95a5c7da82270a998d006efeeb04"
+    }
+  ],
+  "spec_hash": "d7441bdd7564eb2be3e6909616ff30f6eb1f84892aa87fd145908bba6de43c78",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "STUDENTKA_P1_20_profil_lewo.jpg",
+  "bytes": 227828,
+  "sha256": "144c8a15d6e694b8f4163839d7a125ae97ef3c710aebdc8842c3f920040e3784",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 20.347,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:22:11Z"
+}

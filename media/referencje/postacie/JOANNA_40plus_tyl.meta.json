@@ -1,0 +1,44 @@
+{
+  "id": "JOANNA_40plus_tyl",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "64f7923082c4a99d8e2a6f85f2e567777d56d20bfdec43ff968485f7168cd647",
+  "prompt_chars": 1240,
+  "reference_ids": [
+    "JOANNA_40plus_glowny",
+    "JOANNA_40plus_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "JOANNA_40plus_glowny",
+      "sha256": "1302d71ccbaac0fbed1674eef63519639690ca5c8f91677b1a64ec63cc628310"
+    },
+    {
+      "id": "JOANNA_40plus_sylwetka",
+      "sha256": "d848d970ae9854b56746ab102fbaffd2fe89be3dee6e29511353442bfffd2ea5"
+    }
+  ],
+  "spec_hash": "c07ad0c6be4b36cbe8913b3b443139eaf20cc35de9dbf3d9ef1119ca5d8a9d15",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "JOANNA_40plus_tyl.jpg",
+  "bytes": 232778,
+  "sha256": "ae0c9e2ce533a252ad3387168fcb4cb7b72f5bb4c8e6e05188fcbf410225db8d",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 21.723,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:12:58Z"
+}

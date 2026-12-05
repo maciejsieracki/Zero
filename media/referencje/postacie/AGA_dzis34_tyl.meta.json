@@ -1,0 +1,44 @@
+{
+  "id": "AGA_dzis34_tyl",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "fd76cfbfc532e7acf9efc678cd686919547fc82f8aaeea0683c81aa8576a4065",
+  "prompt_chars": 1420,
+  "reference_ids": [
+    "AGA_dzis34_glowny",
+    "AGA_dzis34_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "AGA_dzis34_glowny",
+      "sha256": "1f171f69c118f86c074b6b8147c5677fc82a7eb4bb40077c17cf44cc0e8e0b49"
+    },
+    {
+      "id": "AGA_dzis34_sylwetka",
+      "sha256": "dd2d58e6bb02c299534ecab6ae874e798a36d80d919614d2cfd367108adc74e9"
+    }
+  ],
+  "spec_hash": "4060628047beab00fd9704b7fd3abf252969be3a844fb3ec535e39672bac97f2",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "AGA_dzis34_tyl.jpg",
+  "bytes": 207896,
+  "sha256": "fac3d8d5c1ec00df876719ed6d7c0e11bb69a846280e97e3cbf00d5df3337a23",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.604,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:09:21Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "AGNIESZKA_30_35_profil_lewo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "6b794c8f2e29c987b2f28ed7177d63e5318bc37f34311f497239f94eacc67fc9",
+  "prompt_chars": 1144,
+  "reference_ids": [
+    "AGNIESZKA_30_35_glowny",
+    "AGNIESZKA_30_35_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "AGNIESZKA_30_35_glowny",
+      "sha256": "a496f26fe9e22bda2b8a7a30a30c9d7dfe67732b446a706a3e817f7fd2a412a4"
+    },
+    {
+      "id": "AGNIESZKA_30_35_sylwetka",
+      "sha256": "a2e99669f4756a6e45d502f0c77cf627eb631933361bcee1fb460926edbd6fcf"
+    }
+  ],
+  "spec_hash": "5cc2737237434211d126af6bb1db9a814d12541dc8d86673b4a8a955a9af4759",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "AGNIESZKA_30_35_profil_lewo.jpg",
+  "bytes": 213938,
+  "sha256": "965787a3c341612c43fe809ae420cc7ea527013c7152c3fbbe169fa5585b9a48",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 15.934,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:17:38Z"
+}

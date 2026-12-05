@@ -1,0 +1,44 @@
+{
+  "id": "DABROWSKI_P3_55_profil_prawo",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "64551aff74788001dc63fed6c960d60898dcfd1aaad3364230acbe12bd79628c",
+  "prompt_chars": 1248,
+  "reference_ids": [
+    "DABROWSKI_P3_55_glowny",
+    "DABROWSKI_P3_55_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "DABROWSKI_P3_55_glowny",
+      "sha256": "8065bd892964d2db8be10d9d017cf194ade319c0f02e97a3cbc722f82c06750a"
+    },
+    {
+      "id": "DABROWSKI_P3_55_sylwetka",
+      "sha256": "b8376362bb42cc51080a9cac30907316d92fef150a112f88e7fc685e7e48293b"
+    }
+  ],
+  "spec_hash": "1508bdd5ccf254fafd2b8b2fbcacc3ff713ba1d71549822b08d9584588d5d52d",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "DABROWSKI_P3_55_profil_prawo.jpg",
+  "bytes": 207062,
+  "sha256": "d8bc5ba459ce823ad6607856dedff28cf882a5303bfae9721958573f29a2ee93",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 15.183,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:09:02Z"
+}

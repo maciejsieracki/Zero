@@ -1,0 +1,44 @@
+{
+  "id": "REZYDENTKA_28_tyl",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "1728x2304",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "33018d020cab4c386fae549564fbf4d4ecac84dfbe0eb0d0db424173edf3a184",
+  "prompt_chars": 1159,
+  "reference_ids": [
+    "REZYDENTKA_28_glowny",
+    "REZYDENTKA_28_sylwetka"
+  ],
+  "references": [
+    {
+      "id": "REZYDENTKA_28_glowny",
+      "sha256": "be42ed18479e4c83889440c693fe008adf7b1c01594d0e325be8a3b97c0af59d"
+    },
+    {
+      "id": "REZYDENTKA_28_sylwetka",
+      "sha256": "980b4615641c56c9c6bdddff1c1e4e1452f4389f9892e31ccee8abad06ff1ee4"
+    }
+  ],
+  "spec_hash": "8cee2255dc9b88189c8cb0a93ef4471ecb419bb819a555938dd94c1a81fb5e22",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 15552,
+    "total_tokens": 15552
+  },
+  "usage_output_tokens": 15552,
+  "file": "REZYDENTKA_28_tyl.jpg",
+  "bytes": 218099,
+  "sha256": "68d85cebbd21325cce4f64c2b1d78e0b9a151ded61e5d1e194589e566743f975",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 17.439,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-05T17:24:35Z"
+}
