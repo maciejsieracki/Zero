@@ -1,0 +1,20 @@
+[
+ {
+  "id": "ZERO_tytul",
+  "prompt_en": "Anime opening title card in the style of a Japanese anime series title screen. Pure black background. Centered, large, elegant bold white letters spelling exactly the four letters Z E R O with wide letter spacing, a soft thin white glow around the letters and a few very faint horizontal light streaks. Minimalist, clean, cinematic, 16:9. The only text is Z E R O. No other words, no subtitle, no logo.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "plansze/ZERO_tytul.jpg",
+  "grupa": "tytuly"
+ },
+ {
+  "id": "ADAM_karta",
+  "prompt_en": "Anime episode title card in the style of a Japanese anime series episode screen. Pure black background. Centered, large, elegant bold white letters spelling exactly the four letters A D A M with wide letter spacing, a soft thin white glow around the letters and a few very faint horizontal light streaks. Minimalist, clean, cinematic, 16:9. The only text is A D A M. No other words, no subtitle, no logo.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "ZERO_tytul"
+  ],
+  "out_path": "plansze/ADAM_karta.jpg",
+  "grupa": "tytuly"
+ }
+]

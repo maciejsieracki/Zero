@@ -1,0 +1,64 @@
+{
+ "opis": "scena2/SCENA2_audio_pelne_tlo_dialogi: dialogi z kopii historii ElevenLabs + tlo, ulozone wg planu klipow (bez Lektora, ECHO-084)",
+ "lacznie_s": 61,
+ "tlo": "S6_tlo_PSE_2026-12-05T09-01-58.mp3",
+ "poziom_tla_db": -4,
+ "kwestie": [
+  {
+   "nr": 22,
+   "postac": "TOMEK",
+   "plik": "022_1795776945_T9VMZBk9HnTVi7GigAYv.mp3",
+   "start_ms": 10500,
+   "koniec_ms": 13974
+  },
+  {
+   "nr": 28,
+   "postac": "MARTA",
+   "plik": "028_1795776956_MtGKSuqgq1GiKRDtMfMm.mp3",
+   "start_ms": 14374,
+   "koniec_ms": 18423
+  },
+  {
+   "nr": 21,
+   "postac": "TOMEK",
+   "plik": "021_1795776943_WxOSkn8rclTHofDX38aS.mp3",
+   "start_ms": 18823,
+   "koniec_ms": 20129
+  },
+  {
+   "nr": 24,
+   "postac": "MARTA",
+   "plik": "024_1795776947_kqGr5EpSABg2ZxByjKN5.mp3",
+   "start_ms": 23500,
+   "koniec_ms": 25929
+  },
+  {
+   "nr": 30,
+   "postac": "TOMEK",
+   "plik": "030_1795776968_tPchUh1XZ1VlSF13Xutz.mp3",
+   "start_ms": 26329,
+   "koniec_ms": 28916
+  },
+  {
+   "nr": 26,
+   "postac": "MARTA",
+   "plik": "026_1795776952_QjRh65ziJSLVjmgNX7Di.mp3",
+   "start_ms": 39000,
+   "koniec_ms": 46079
+  },
+  {
+   "nr": 31,
+   "postac": "TOMEK",
+   "plik": "031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+   "start_ms": 46479,
+   "koniec_ms": 47472
+  },
+  {
+   "nr": 23,
+   "postac": "MARTA",
+   "plik": "023_1795776945_dXFsCm7SEvhTTgmaUhQg.mp3",
+   "start_ms": 47872,
+   "koniec_ms": 50876
+  }
+ ]
+}

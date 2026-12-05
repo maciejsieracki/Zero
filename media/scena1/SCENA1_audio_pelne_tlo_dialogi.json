@@ -1,0 +1,92 @@
+{
+ "opis": "scena1/SCENA1_audio_pelne_tlo_dialogi: dialogi z kopii historii ElevenLabs + tlo, ulozone wg planu klipow (bez Lektora, ECHO-084)",
+ "lacznie_s": 79,
+ "tlo": "S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3",
+ "poziom_tla_db": -4,
+ "kwestie": [
+  {
+   "nr": 6,
+   "postac": "KAROLINA",
+   "plik": "006_1795776627_h6uSY32MKrd5P85fTpQ9.mp3",
+   "start_ms": 19500,
+   "koniec_ms": 22347
+  },
+  {
+   "nr": 8,
+   "postac": "MICHAL",
+   "plik": "008_1795776628_F38NkFoS0fSR97QxWsfw.mp3",
+   "start_ms": 22747,
+   "koniec_ms": 27423
+  },
+  {
+   "nr": 12,
+   "postac": "KAROLINA",
+   "plik": "012_1795776632_LrUTUEbi8N7FwhOMGcjV.mp3",
+   "start_ms": 27823,
+   "koniec_ms": 31689
+  },
+  {
+   "nr": 16,
+   "postac": "MICHAL",
+   "plik": "016_1795776641_D03U3BkY6v54l1XHgQHO.mp3",
+   "start_ms": 32089,
+   "koniec_ms": 36217
+  },
+  {
+   "nr": 7,
+   "postac": "KAROLINA",
+   "plik": "007_1795776627_pxJnqOJjPzwWZMByfo2i.mp3",
+   "start_ms": 39500,
+   "koniec_ms": 41616
+  },
+  {
+   "nr": 14,
+   "postac": "MICHAL",
+   "plik": "014_1795776637_N1OENLsIk5N3VHpNQGKd.mp3",
+   "start_ms": 42016,
+   "koniec_ms": 44053
+  },
+  {
+   "nr": 11,
+   "postac": "KAROLINA",
+   "plik": "011_1795776630_QMrqxTmFUcVhGHuLLdLM.mp3",
+   "start_ms": 44453,
+   "koniec_ms": 47849
+  },
+  {
+   "nr": 18,
+   "postac": "MARTA",
+   "plik": "018_1795776654_n0h8hQtK0DVba7FOuVjY.mp3",
+   "start_ms": 48249,
+   "koniec_ms": 51724
+  },
+  {
+   "nr": 13,
+   "postac": "KAROLINA",
+   "plik": "013_1795776636_BtgOkFBQNxHqzus9YleK.mp3",
+   "start_ms": 52124,
+   "koniec_ms": 55128
+  },
+  {
+   "nr": 10,
+   "postac": "MARTA",
+   "plik": "010_1795776630_G8VH2Edqq6oo8mLiUZ1Z.mp3",
+   "start_ms": 55528,
+   "koniec_ms": 58845
+  },
+  {
+   "nr": 9,
+   "postac": "MICHAL",
+   "plik": "009_1795776629_mdzJ1FXGd1dORR1F1Ydd.mp3",
+   "start_ms": 61500,
+   "koniec_ms": 63851
+  },
+  {
+   "nr": 17,
+   "postac": "KAROLINA",
+   "plik": "017_1795776643_A1DIASp1P9SlePkouq3C.mp3",
+   "start_ms": 64251,
+   "koniec_ms": 66289
+  }
+ ]
+}
