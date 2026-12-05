@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""Buduje media/scena2/spec_scena2_flash480.json z kart ujec (docs/produkcja/wideo/KARTY_UJEC_sceny_2.md).
+Wersja 3 (ECHO-103): mapa Polski na referencjach (M02_PSE_SALA_PL_*), os akcji (Tomek zawsze z LEWEJ kadru,
+Marta z PRAWEJ), jawne przypisanie glosow, zapas 1 s przed pierwsza kwestia (przycinany w montazu),
+szafa z referencji 'glowny', ciaglosc rekwizytow (plecak, kawa, tablet, raport), stroj zgodny z referencja."""
+import json, os
+H = os.path.dirname(os.path.abspath(__file__))
+P = ('Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. '
+     'Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary '
+     'Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like '
+     'Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, '
+     'never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this '
+     'camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not '
+     'invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is '
+     'always on the RIGHT side of the frame and looks to the left (when they face each other). ')
+MT = ('Marta (about 38, exactly as in her reference image: dark brown hair loosely tied back, dark charcoal zip-up jacket, '
+      'dark top) ')
+TM = 'Tomek (about 35, exactly as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) '
+LIP = ('LIP-SYNC RULE: a person\'s mouth moves ONLY inside the speaking windows given above, the movement starts at the '
+       'window start and stops at the window end; before and after the window the mouth is closed and still; the line is '
+       'spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener '
+       'keeps the mouth closed. Dialogue in Polish. ')
+SIL = 'Nobody speaks, all mouths stay closed. '
+END = 'No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos.'
+R = '../referencje/'
+M, T = R + 'postacie/MARTA_38_glowny.jpg', R + 'postacie/TOMEK_35_glowny.jpg'
+ML, TR = R + 'postacie/MARTA_38_3_4_lewo.jpg', R + 'postacie/TOMEK_35_3_4_prawo.jpg'
+L = lambda v: R + 'miejsca/M02_PSE_SALA_PL_' + v + '.jpg'
+AM, AT = 'ref_audio/marta_ref.mp3', 'ref_audio/tomek_ref.mp3'
+# (id, czas w scenie, zapas_s, generowane_s, obrazy, glosy, opis)
+S = [
+ ('S2-A', '0-10.0', 0, 10, [M, T, L('glowny')], [],
+  MT + 'is Image 1, ' + TM + 'is Image 2. Opening WIDE shot: the camera starts high above the desks and slowly descends '
+  'and pushes in toward the room during the whole clip, the green map of Poland on the wall screen clearly visible. '
+  'Tomek stands at the left among the desks holding a few printed pages. At about 7.5 seconds Marta enters through the '
+  'glass door on the RIGHT side carrying a takeaway coffee cup and a tablet, a small backpack on one shoulder, already '
+  'reading the tablet; at about 9 seconds Tomek turns his head toward her. ' + SIL),
+ ('S2-B', '10.0-14.17', 0, 5, [T, TR, L('widok_W')], [AT],
+  TM + 'is Image 1 and Image 2. MEDIUM CLOSE-UP of Tomek standing by the desks on the LEFT third of the frame, camera '
+  'slightly below his eye level, slow gentle push-in during the whole clip, the green wall screen out of focus behind '
+  'him. He looks to the RIGHT toward Marta (off-screen) and nods once at 0.2 s. Timeline: from 0 to 0.50 nobody speaks. '
+  'Speaking window 0.50 to 3.97 Tomek (voice of Audio 1), casual and friendly, says {Dobry. Rogowiec znowu dał znać o '
+  'sobie.} From 3.97 to the end his mouth is closed, he keeps looking to the right. ' + LIP),
+ ('S2-C', '14.17-18.62', 1.0, 6, [M, ML, L('widok_N')], [AM],
+  MT + 'is Image 1 and Image 2. MEDIUM SHOT of Marta on the RIGHT side of the frame at her desk, seen from the front '
+  'left; the camera slowly pushes in from medium shot to medium close-up. From 0 to 1.6 s she lowers herself onto her '
+  'office chair and sits down, puts the takeaway coffee cup on the desk and lets the small backpack slide from her '
+  'shoulder onto the back of the chair; her eyes stay on the tablet the whole time. Timeline: from 0 to 1.20 nobody '
+  'speaks. Speaking window 1.20 to 5.25 Marta (voice of Audio 1), calm and matter-of-fact, not looking up from the '
+  'tablet, says {Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?} From 5.25 to the end her mouth is closed. ' + LIP),
+ ('S2-D', '18.62-23.3', 1.0, 6, [T, M, L('widok_E')], [AT],
+  TM + 'is Image 1, ' + MT + 'is Image 2. TWO-SHOT from the side: Tomek stands on the LEFT next to the desk, Marta sits '
+  'on the RIGHT at her desk looking at her tablet (coffee cup on the desk, backpack on the chair back); slow lateral '
+  'camera dolly along the desk, sunlight from the big windows behind. Timeline: from 0 to 1.20 nobody speaks. Speaking '
+  'window 1.20 to 2.51 Tomek (voice of Audio 1; Marta does NOT speak in this clip), short, says {Od siódmej.} After that '
+  'nobody speaks; at about 3.5 s Marta nods slightly without looking up; both mouths closed until the end. ' + LIP),
+ ('S2-E', '23.3-26.1', 1.0, 4, [M, ML, L('widok_W')], [AM],
+  MT + 'is Image 1 and Image 2. CLOSE-UP of Marta\'s face, three-quarter from the left, on the RIGHT of the frame, soft '
+  'light of the monitor on her face, very slow push-in. At 0.9 s she raises her eyes from the tablet and looks to the '
+  'LEFT toward Tomek (off-screen). Timeline: from 0 to 1.20 nobody speaks. Speaking window 1.20 to 3.63 Marta (voice '
+  'of Audio 1) says {To czekamy na raport. Co innego?} From 3.63 to the end her mouth is closed. ' + LIP),
+ ('S2-F', '26.1-29.2', 1.0, 5, [T, TR, L('widok_N')], [AT],
+  TM + 'is Image 1 and Image 2. MEDIUM SHOT of Tomek from a low angle (camera at desk height, looking slightly up), '
+  'Tomek on the LEFT of the frame looking to the RIGHT, the green wall screen with the map of Poland and the ceiling '
+  'behind him; static camera. He shrugs lightly and smiles. Timeline: from 0 to 1.23 nobody speaks. Speaking window '
+  '1.23 to 3.82 Tomek (voice of Audio 1), relaxed, says {Nic pilnego. Normalna środa.} From 3.82 to the end his mouth '
+  'is closed. ' + LIP),
+ ('S2-G', '29.2-34.0', 0, 5, [M, L('glowny')], [],
+  'INSERT, top-down close shot of Marta\'s desk: a few printed reports, her takeaway coffee cup, her tablet, and between '
+  'them a flat YELLOW HARDCOVER FOLDER lying flat, half covered by papers. Slow push-in toward the yellow folder from 0 '
+  'to 3.5 s. At about 3.5 s Marta\'s hand (Image 1, dark charcoal jacket sleeve) enters from the RIGHT, slides the '
+  'papers aside and picks up the yellow folder. The folder has no text, no label. ' + SIL),
+ ('S2-H', '34.0-38.7', 0, 5, [M, T, L('glowny')], [],
+  MT + 'is Image 1, ' + TM + 'is Image 2. MEDIUM SHOT, the camera follows Marta from the side (tracking shot) as she '
+  'walks, without the backpack, from her desk to the tall grey metal cabinet by the wall (the cabinet from the location '
+  'image), holding the yellow hardcover folder. At about 1.0 s she opens the cabinet door, puts the yellow folder '
+  'inside, and closes the door between 1.6 and 3.6 s. At about 4.0 s Tomek steps into the frame from the LEFT and hands '
+  'her a few printed pages (a report); she takes them at 4.4 s with a short nod. ' + SIL),
+ ('S2-I', '38.7-46.3', 1.0, 9, [M, T, L('widok_S')], [AM],
+  MT + 'is Image 1, ' + TM + 'is Image 2. Near the glass exit door of the control room. From 0 to 1.0 s Marta walks '
+  'toward the exit with the printed report in her hand (no backpack, no tablet); Tomek stands by the door on the LEFT. '
+  'At about 1.0 s she stops beside him, on the RIGHT, and turns her head to him; the camera settles into a medium '
+  'two-shot over Tomek\'s left shoulder (his shoulder in the left foreground) onto Marta\'s face. Timeline: from 0 to '
+  '1.30 nobody speaks. Speaking window 1.30 to 8.38 Marta (voice of Audio 1), casually, as if in passing, says '
+  '{Słuchaj — ta koleżanka Agi Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?} Tomek listens with his '
+  'mouth closed the whole time, slightly puzzled. From 8.38 to the end both mouths closed. ' + LIP),
+ ('S2-J', '46.3-51.2', 1.0, 6, [T, M, L('widok_S')], [AT, AM],
+  TM + 'is Image 1, ' + MT + 'is Image 2. Reverse angle by the glass exit door: OVER MARTA\'S RIGHT SHOULDER (her '
+  'shoulder in the right foreground) onto Tomek\'s face on the LEFT, medium close, static camera. Timeline: from 0 to '
+  '1.18 nobody speaks. Speaking window 1.18 to 2.17 Tomek (Image 1, voice of Audio 1), not understanding, says {Co?} '
+  'Speaking window 2.57 to 5.58 Marta (Image 2, voice of Audio 2), waving it off with a small smile and turning away, '
+  'says {Nieważne, za dużo na głowie. Idę do sali.} At about 5.6 s Marta walks out of the frame to the RIGHT; Tomek '
+  'stays by the door, mouth closed. ' + LIP),
+ ('S2-L', '51.2-61.0', 0, 10, [M, L('glowny')], [],
+  MT + 'is Image 1. WIDE HIGH SHOT of the whole control room, the camera slowly pulls back and rises during the whole '
+  'clip. Marta, holding the printed report, walks between the desks back to her own desk (her backpack still hangs on '
+  'her chair, her coffee cup on the desk), sits down on her chair at about 5.8 s and turns to her monitors. Operators '
+  'keep working calmly, the huge wall screen with the GREEN calm map of Poland dominates the frame. An ordinary '
+  'Wednesday. Marta stays visible, small, at her desk until the last frame. ' + SIL),
+]
+clips = []
+for cid, czas, zapas, dur, imgs, aud, body in S:
+    c = {'model': 'dreamina-seedance-2-5-flash-261115', 'style': 'ANIME', 'resolution': '480p', 'ratio': '16:9',
+         'return_last_frame': False, 'watermark': False, 'id': cid,
+         'scene': f'Scena 02, ujecie {cid[3:]} ({czas} s w scenie; w montazu pominac pierwsze {zapas} s klipu)',
+         'duration_s': dur, 'generate_audio': bool(aud), 'prompt_en': {'ANIME': P + body + END},
+         'references': {'images': imgs}}
+    if aud:
+        c['references']['audio'] = aud
+    clips.append(c)
+json.dump({'version': 1, 'project': 'ZERO',
+           'comment': 'Scena 02 v3 (ECHO-103): zbudowane przez zbuduj_spec_scena2.py z kart ujec KARTY_UJEC_sceny_2.md. '
+                      'Czas lokalny = czas sceny - start ujecia + zapas.', 'clips': clips},
+          open(os.path.join(H, 'spec_scena2_flash480.json'), 'w'), indent=1, ensure_ascii=False)
+print('ok', len(clips))

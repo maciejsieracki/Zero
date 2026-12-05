@@ -149,3 +149,16 @@ Cytat: „najpierw scena, potem E01, potem […] ADAM […] chcę, żeby się uk
 - Wzór (poprawiony przez właściciela, żeby całe odcinki układały się po kolei): `E<EE>_SCENA<NN>_<TYTUŁ_ODCINKA>_<Tytuł_sceny>.mp4`, numer sceny dwucyfrowy od `00` (czołówka), np. `E01_SCENA00_ADAM_Czolowka.mp4`. Złożenie kilku scen: `E01_SCENA00-01_ADAM_<Tytuł>.mp4`.
 - Pliki do pokazywania i testów trafiają do `media/E01_ADAM_do_testow/` (kopie gotowych wersji). Pliki robocze w `media/scenaN/` zostają bez zmian.
 - Tytuły E01: SCENA00 Czołówka; SCENA01 Nowy Świat — Michał i Karolina; SCENA02 Centrum dyspozytorskie PSE — Normalna środa.
+
+### Dodatki do rejestru po przeglądzie sceny 02 (ECHO-103)
+| Błąd / ryzyko | Rozwiązanie |
+|---|---|
+| Na referencji miejsca treść z innego kraju (mapa Japonii na telebimie PSE) | przy każdej referencji sprawdzić mapy, flagi, napisy, tablice: muszą pasować do miejsca akcji; poprawić obraz przed wideo |
+| Strony bohaterów zmieniają się między ujęciami | ustalić oś akcji dla sceny (kto z lewej, kto z prawej) i wpisać do KAŻDEGO promptu |
+| Błędne przypisanie głosu do osoby | w każdym ujęciu jawnie „X (voice of Audio n)”; osoba mówiąca pierwsza = Image 1 |
+| Kwestia tuż po starcie klipu | 1 s zapasu na początku klipu, okna mowy +1 s, zapas wycinany w montażu |
+| Opis stroju niezgodny z obrazem referencyjnym | opis stroju przepisać z obrazu referencyjnego, nie ze scenariusza |
+| Rekwizyty znikają/pojawiają się | w karcie ujęcia stan rekwizytów na początku i końcu (plecak, kubek, tablet, teczka, raport) |
+| Efekt dźwiękowy przed ruchem po zmianie podziału na ujęcia | po montażu przesunąć efekty do klatek (bez zmiany tempa) |
+| Rekwizyt z akcji nie ma go na widoku miejsca (szafa) | wybrać widok, na którym rekwizyt jest |
+| Specyfikacja poprawiana ręcznie w JSON | specyfikację budować skryptem z kart ujęć (`media/scenaN/zbuduj_spec_scenaN.py`) |

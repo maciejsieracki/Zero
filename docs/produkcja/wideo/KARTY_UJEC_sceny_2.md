@@ -1,25 +1,44 @@
-# SCENA02_E01_ADAM — Centrum dyspozytorskie PSE („Normalna środa”) — karty ujęć
+# E01_SCENA02_ADAM — Centrum dyspozytorskie PSE („Normalna środa”) — karty ujęć (wersja 3)
 
-Stan: **do akceptacji właściciela, nic z tej listy (poza A) nie wygenerowano**. Specyfikacja: `media/scena2/spec_scena2_flash480.json` (wersja ze zmiennym kadrem; poprzednia statyczna: `spec_scena2_flash480_v1_statyczne.json`). Dry-run: 10 ujęć, 56 s, **3,77 USD**.
-Zasady: instrukcja `INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (§9 okna mowy, §11 ruch kamery, §12 karta ujęcia). Czas lokalny = czas sceny − start ujęcia. Audio: `media/scena2/SCENA2_audio_FINAL.mp3` (61 s) — bez przyspieszania.
-Każde ujęcie generujemy osobno i pokazujemy osobno; scalamy dopiero po akceptacji wszystkich; poprawiamy tylko wskazane ujęcie.
+Stan: **do akceptacji właściciela; nic z tej wersji nie wygenerowano.** Przegląd wg rejestru błędów scen 00–01 (instrukcja §12) wykonany 2026-12-05 (ECHO-103).
+Pliki: specyfikacja `media/scena2/spec_scena2_flash480.json` budowana skryptem `media/scena2/zbuduj_spec_scena2.py` (zmiany TYLKO w skrypcie, potem przebudowa); referencje sali z mapą Polski `media/scena2/spec_ref_M02_mapa_Polski.json`. Poprzednie wersje: `spec_scena2_flash480_v1_statyczne.json`.
+Audio: `media/scena2/SCENA2_audio_FINAL.mp3` (61 s) — kwestie bez zmiany tempa.
 
-Wspólne dla wszystkich ujęć: sala PSE jak na referencji M02 (te same biurka, monitory, okna, sufit), telebim z ZIELONĄ, spokojną mapą sieci przez całą scenę; Marta (38): włosy upięte, ciemnoszara bluza, plecak na jednym ramieniu, kubek kawy na wynos, tablet; Tomek (35): jasnoniebieska koszula z podwiniętymi rękawami, ciemne spodnie. Żadnych napisów, muzyki, logo. Słuchacz ma zamknięte usta.
+## Wyniki przeglądu (co poprawiłem przed generowaniem)
+| # | Problem znaleziony w przeglądzie | Ryzyko | Poprawka |
+|---|---|---|---|
+| 1 | **Na telebimie we wszystkich referencjach sali jest mapa Japonii**, nie Polski (także w nagranym ujęciu A i rezerwowym K02) | widz od razu zobaczy „Japonię” | 5 obrazów sali poprawionych na mapę Polski (Seedream, ok. 0,22 USD) przed wideo; ujęcie A nagrane od nowa; K02 i stare A tylko w archiwum |
+| 2 | Szafa na teczkę: brak szafy na widoku S użytym w H | model dorobi inną szafę/pokój | H na widoku `glowny` (szara szafa przy ścianie jest na obrazie) |
+| 3 | Oś akcji: w B Tomek patrzy w prawo, a w D/E Marta była po lewej i patrzyła w prawo | „skaczące” strony przy cięciach | stała zasada w KAŻDYM prompcie: Tomek zawsze z LEWEJ kadru, Marta z PRAWEJ |
+| 4 | Przypisanie głosu: zdanie „osoba N = Audio N” było błędne w D (obraz 1 = Marta, audio 1 = Tomek) | zły głos / mówi zła osoba | w każdym ujęciu jawnie „Tomek (voice of Audio 1)”, kolejność obrazów = osoba mówiąca pierwsza |
+| 5 | Kwestie zaczynały się 0,18–0,30 s po starcie klipu | pierwsze klatki generatora są najsłabsze, ruch ust nie trafia | 1 s zapasu na początku klipu w C, D, E, F, I, J (okna przesunięte o +1 s); zapas wycinamy w montażu |
+| 6 | Strój Marty w opisie („bluza, plecak”) ≠ referencja (ciemnografitowa kurtka na zamek) | niespójny wygląd między ujęciami | opis = referencja; plecak tylko jako rekwizyt w A i C |
+| 7 | Ciągłość rekwizytów: plecak, kawa, tablet, raport | rekwizyty pojawiają się/znikają | plecak od C na oparciu krzesła; kawa od C na biurku; tablet zostaje na biurku od G; raport od H do L w ręce Marty |
+| 8 | Dźwięki nie zgadzają się z nowym podziałem: krzesło 13,9 s (Marta siada dopiero w C ok. 14,4–14,8 s); kroki 49,6 s (Marta jeszcze mówi, wychodzi ok. 50,9 s) | dźwięk przed ruchem | po wideo: krzesło → ok. 14,5 s, kroki → ok. 50,9 s (przesunięcie bez zmiany tempa; dokładnie wg pomiaru klatek) |
+| 9 | Statyczne ujęcie A wbrew poleceniu o ruchu kamery | „sucho” | A z powolnym zjazdem kamery i wejściem Marty przez szklane drzwi po prawej |
+| 10 | Postacie tła podobne do bohaterów | pomyłka widza | „none of them looks like Marta or Tomek” |
+| 11 | Wyjście Marty w J | znikanie | wychodzi z kadru w prawo celowo (cięcie na L), w L widoczna do końca |
 
-| Ujęcie | Czas w scenie | Plan / kąt / ruch kamery | Referencje (obrazy; głos) | Akcja i okna mowy (czas lokalny) | Czego nie może być | Stan ostatniej klatki | Gen. | Koszt |
+## Karty ujęć
+Wspólne: sala jak na referencji `M02_PSE_SALA_PL_*` (biurka, monitory, okna, sufit, szklane drzwi, szara szafa), telebim z ZIELONĄ spokojną mapą Polski przez całą scenę; Tomek zawsze z lewej, Marta z prawej; tło bez osób podobnych do bohaterów; bez napisów i muzyki; słuchacz ma zamknięte usta. „Zapas” = sekundy na początku klipu wycinane w montażu; okna mowy podane w czasie klipu (z zapasem).
+
+| Ujęcie | Czas w scenie | Plan / kąt / ruch | Referencje (obrazy; głos) | Akcja i okna mowy (czas klipu) | Czego nie może być | Ostatnia klatka | Zapas / gen. | Koszt |
 |---|---|---|---|---|---|---|---|---|
-| A | 0–10,0 s | plan ogólny sali, statyczny, z góry zza biurek | MARTA_38_glowny, TOMEK_35_glowny, M02 glowny | sala pracuje; ok. 8,5 s Marta wchodzi z kawą, plecakiem, tabletem | — | Marta w przejściu między biurkami | **już jest** (`media/scena2/wideo/S2-A.mp4`, 0,68 USD) | 0 |
-| B | 10,0–14,17 | zbliżenie średnie Tomka, kamera lekko poniżej oczu, powolny najazd | TOMEK glowny + 3/4 prawo, M02 widok_W; głos Tomka | 0,2 s kiwa głową w prawo; **0,50–3,97** „Dobry. Rogowiec znowu dał znać o sobie.” | ruch ust poza oknem | Tomek patrzy w prawo, usta zamknięte | 5 s | 0,34 |
-| C | 14,17–18,62 | plan średni Marty z przodu z lewej, najazd do półzbliżenia | MARTA glowny + 3/4 lewo, M02 widok_N; głos Marty | siada (0–0,6 s), odstawia kawę, oczy w tablecie; **0,20–4,25** „Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?” | odrywanie wzroku od tabletu | siedzi, patrzy w tablet | 5 s | 0,34 |
-| D | 18,62–23,3 | dwójka z boku, jazda boczna wzdłuż biurka, okna w tle | MARTA, TOMEK, M02 widok_E; głos Tomka | **0,20–1,51** Tomek „Od siódmej.”; ok. 2,5 s Marta lekko kiwa głową | ruch ust Marty | oboje w kadrze | 5 s | 0,34 |
-| E | 23,3–26,1 | zbliżenie twarzy Marty 3/4 z prawej, światło monitora, minimalny najazd | MARTA glowny + 3/4 prawo, M02 widok_W; głos Marty | podnosi wzrok; **0,20–2,63** „To czekamy na raport. Co innego?”; wraca do tabletu | — | patrzy w tablet | 4 s (użyte 2,8) | 0,27 |
-| F | 26,1–29,2 | Tomek z dołu (kamera na wysokości biurka), telebim i sufit za nim, statyczna | TOMEK glowny + 3/4 lewo, M02 widok_N; głos Tomka | wzrusza ramionami, uśmiech; **0,23–2,82** „Nic pilnego. Normalna środa.” | mapa nie może zmienić koloru | usta zamknięte | 4 s (użyte 3,1) | 0,27 |
-| G | 29,2–34,0 | detal z góry: biurko, najazd na żółtą teczkę | MARTA glowny, M02 glowny | żółta teczka w twardej okładce, płasko, w połowie przykryta papierami; ok. 3,5 s dłoń Marty odsuwa papiery i bierze teczkę | napis na teczce | teczka w dłoni | 5 s | 0,34 |
-| H | 34,0–38,7 | plan średni, kamera podąża bokiem za Martą | MARTA, TOMEK, M02 widok_S | idzie do szarej szafy; otwiera ok. 1,0 s; chowa teczkę; drzwiczki **1,6–3,6** (dźwięk szafy); ok. 4,0 s Tomek wchodzi z lewej i podaje raport, ona bierze 4,4 s | rozmowa | raport w ręce Marty | 5 s | 0,34 |
-| I | 38,7–46,3 | podążanie do szklanych drzwi wyjścia, potem dwójka zza ramienia Tomka na Martę | MARTA, TOMEK, M02 widok_S; głos Marty | zatrzymuje się przy Tomku 0,2 s; **0,30–7,38** „Słuchaj — ta koleżanka Agi Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?” (mimochodem) | ruch ust Tomka | Tomek lekko zdziwiony | 8 s | 0,54 |
-| J | 46,3–51,2 | kontrplan: zza ramienia Marty na Tomka, statyczna | MARTA, TOMEK, M02 widok_S; głosy Tomka i Marty | **0,18–1,17** Tomek „Co?”; **1,57–4,58** Marta „Nieważne, za dużo na głowie. Idę do sali.” (macha ręką, odwraca się); ok. 4,6 s wychodzi z kadru w lewo | — | Tomek sam w drzwiach | 5 s | 0,34 |
-| L | 51,2–61,0 | plan ogólny z góry, kamera powoli odjeżdża i wznosi się | MARTA glowny, M02 glowny | Marta wraca między biurkami do miejsca, siada ok. **5,8 s** (dźwięk krzesła 57 s), zwraca się do monitorów; zielona mapa dominuje | Marta nie znika z kadru | Marta mała przy biurku, spokojna sala | 10 s | 0,67 |
+| A | 0–10,0 | ogólny z góry, powolny zjazd i najazd | Marta, Tomek, sala `glowny` | Tomek z lewej z wydrukami; ok. 7,5 s Marta wchodzi szklanymi drzwiami z prawej (kawa, tablet, plecak na ramieniu, czyta); ok. 9 s Tomek odwraca głowę | mapa Japonii, rozmowa | Marta w sali, Tomek patrzy na nią | 0 / 10 s | 0,67 |
+| B | 10,0–14,17 | zbliżenie średnie Tomka, lekko z dołu, najazd | Tomek + 3/4 prawo, `widok_W`; głos Tomka | 0,2 s kiwa głową w prawo; **0,50–3,97** „Dobry. Rogowiec znowu dał znać o sobie.” | ruch ust poza oknem | patrzy w prawo | 0 / 5 s | 0,34 |
+| C | 14,17–18,62 | średni Marty z przodu z lewej, najazd do półzbliżenia | Marta + 3/4 lewo, `widok_N`; głos Marty | 0–1,6 siada, kawa na biurko, plecak na oparcie, wzrok w tablecie; **1,20–5,25** „Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?” | odrywanie wzroku | siedzi, tablet | 1 / 6 s | 0,40 |
+| D | 18,62–23,3 | dwójka z boku, jazda wzdłuż biurka | Tomek, Marta, `widok_E`; głos Tomka | **1,20–2,51** Tomek „Od siódmej.”; ok. 3,5 s Marta lekko kiwa głową | Marta mówi | oboje | 1 / 6 s | 0,40 |
+| E | 23,3–26,1 | zbliżenie twarzy Marty 3/4 z lewej, minimalny najazd | Marta + 3/4 lewo, `widok_W`; głos Marty | 0,9 s podnosi wzrok w lewo; **1,20–3,63** „To czekamy na raport. Co innego?” | — | wraca do tabletu | 1 / 4 s | 0,27 |
+| F | 26,1–29,2 | Tomek z dołu, telebim z mapą Polski za nim, statyczna | Tomek + 3/4 prawo, `widok_N`; głos Tomka | wzrusza ramionami; **1,23–3,82** „Nic pilnego. Normalna środa.” | zmiana koloru mapy | usta zamknięte | 1 / 5 s | 0,34 |
+| G | 29,2–34,0 | detal z góry, najazd na żółtą teczkę | Marta, `glowny` | raporty, kawa, tablet, żółta twarda teczka płasko w połowie pod papierami; 3,5 s dłoń Marty z prawej bierze teczkę | napis na teczce | teczka w dłoni | 0 / 5 s | 0,34 |
+| H | 34,0–38,7 | średni, kamera podąża bokiem | Marta, Tomek, `glowny` (szafa) | idzie bez plecaka do szarej szafy; 1,0 otwiera; chowa teczkę; drzwiczki **1,6–3,6** (dźwięk szafy 35,6–37,6 s); 4,0 Tomek z lewej podaje raport, 4,4 bierze | rozmowa, inna szafa | raport w ręce | 0 / 5 s | 0,34 |
+| I | 38,7–46,3 | podąża do szklanych drzwi, potem dwójka zza lewego ramienia Tomka | Marta, Tomek, `widok_S`; głos Marty | 0–1,0 idzie z raportem; 1,0 staje przy Tomku; **1,30–8,38** „Słuchaj — ta koleżanka Agi Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?” | Tomek rusza ustami | Tomek zdziwiony | 1 / 9 s | 0,61 |
+| J | 46,3–51,2 | kontrplan zza prawego ramienia Marty na Tomka | Tomek, Marta, `widok_S`; głosy Tomka i Marty | **1,18–2,17** Tomek „Co?”; **2,57–5,58** Marta „Nieważne, za dużo na głowie. Idę do sali.” (macha ręką); 5,6 wychodzi w prawo | — | Tomek sam przy drzwiach | 1 / 6 s | 0,40 |
+| L | 51,2–61,0 | ogólny z góry, odjazd i wznoszenie | Marta, `glowny` | wraca z raportem między biurkami, siada ok. **5,8 s** (krzesło 57,0 s), zwraca się do monitorów | Marta znika | Marta mała przy biurku | 0 / 10 s | 0,67 |
 
-Razem do wygenerowania: **56 s, 3,77 USD** (A już opłacone). Rezerwa: `media/scena2/wideo/S2-K02_v1_statyczny_rezerwa.mp4` (statyczna dwójka 11 s z wejściem Marty; opłacona, może zastąpić B–D, jeśli właściciel woli).
+**Koszt:** referencje 0,22 USD + 11 ujęć (71 s) 4,77 USD = **ok. 5,0 USD**. Już wydane na scenę 02 i odrzucone (mapa Japonii, statyka): S2-A 0,68 + S2-K02 0,74 USD (archiwum).
 
-Sprawdzenie po każdym ujęciu (przed pokazaniem): arkusz klatek co 0,8 s + ostatnia klatka; zgodność sali z referencją; mapa zielona; strój Marty i Tomka; pomiar ust na zbliżeniach (krok 0,1 s) względem okna mowy.
+## Kolejność pracy
+1. Referencje sali z mapą Polski (5 obrazów) → sprawdzam (mapa, brak napisów, szafa, drzwi) → pokazuję.
+2. Ujęcia po jednym, w kolejności A, B, C…; każde: arkusz klatek co 0,8 s + ostatnia, oś (Tomek lewo/Marta prawo), mapa Polski, strój, rekwizyty, pomiar ust na zbliżeniach → pokazuję właścicielowi. Poprawiamy tylko wskazane ujęcie.
+3. Po akceptacji wszystkich: montaż (wycięcie zapasu), przesunięcie dźwięków krzesła i kroków wg klatek, plik `media/E01_ADAM_do_testow/E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4`.

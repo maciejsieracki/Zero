@@ -1,7 +1,7 @@
 {
  "version": 1,
  "project": "ZERO",
- "comment": "Scena 2 v2 - zmienne plany i ruch kamery (polecenie wlasciciela, ECHO-101/102); karty ujec: docs/produkcja/wideo/KARTY_UJEC_sceny_2.md; ujecie A = istniejacy S2-A.mp4 (media/scena2/wideo). Czasy lokalne = czas sceny minus start ujecia.",
+ "comment": "Scena 02 v3 (ECHO-103): zbudowane przez zbuduj_spec_scena2.py z kart ujec KARTY_UJEC_sceny_2.md. Czas lokalny = czas sceny - start ujecia + zapas.",
  "clips": [
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -10,18 +10,40 @@
    "ratio": "16:9",
    "return_last_frame": false,
    "watermark": false,
+   "id": "S2-A",
+   "scene": "Scena 02, ujecie A (0-10.0 s w scenie; w montazu pominac pierwsze 0 s klipu)",
+   "duration_s": 10,
+   "generate_audio": false,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). Marta (about 38, exactly as in her reference image: dark brown hair loosely tied back, dark charcoal zip-up jacket, dark top) is Image 1, Tomek (about 35, exactly as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 2. Opening WIDE shot: the camera starts high above the desks and slowly descends and pushes in toward the room during the whole clip, the green map of Poland on the wall screen clearly visible. Tomek stands at the left among the desks holding a few printed pages. At about 7.5 seconds Marta enters through the glass door on the RIGHT side carrying a takeaway coffee cup and a tablet, a small backpack on one shoulder, already reading the tablet; at about 9 seconds Tomek turns his head toward her. Nobody speaks, all mouths stay closed. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
+   },
+   "references": {
+    "images": [
+     "../referencje/postacie/MARTA_38_glowny.jpg",
+     "../referencje/postacie/TOMEK_35_glowny.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_PL_glowny.jpg"
+    ]
+   }
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "16:9",
+   "return_last_frame": false,
+   "watermark": false,
    "id": "S2-B",
-   "scene": "Scena 2, ujecie B (10.0-14.17 s)",
+   "scene": "Scena 02, ujecie B (10.0-14.17 s w scenie; w montazu pominac pierwsze 0 s klipu)",
    "duration_s": 5,
    "generate_audio": true,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE dispatch centre) in Warsaw, the same ordinary Wednesday morning, many desks with monitors, a few operators working quietly, a huge wall screen showing a calm GREEN map of the Polish power grid (it stays green and calm the whole time). The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling and wall screen, do not invent other rooms. Tomek (about 35, as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 1 and Image 2. MEDIUM CLOSE-UP of Tomek standing by the desks, camera slightly below his eye level, slow gentle push-in toward his face during the whole clip. Behind him, out of focus, the green wall screen. He looks to the right of the frame toward someone who has just come in and nods once at 0.2 s. Timeline: from 0 to 0.50 nobody speaks. Speaking window 0.50 to 3.97 Tomek, casual and friendly, says {Dobry. Rogowiec znowu dał znać o sobie.} From 3.97 to the end his mouth is closed, he keeps looking to the right. Image of the person N uses the voice timbre of Audio N in the order given. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens, no logos."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). Tomek (about 35, exactly as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 1 and Image 2. MEDIUM CLOSE-UP of Tomek standing by the desks on the LEFT third of the frame, camera slightly below his eye level, slow gentle push-in during the whole clip, the green wall screen out of focus behind him. He looks to the RIGHT toward Marta (off-screen) and nods once at 0.2 s. Timeline: from 0 to 0.50 nobody speaks. Speaking window 0.50 to 3.97 Tomek (voice of Audio 1), casual and friendly, says {Dobry. Rogowiec znowu dał znać o sobie.} From 3.97 to the end his mouth is closed, he keeps looking to the right. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
    },
    "references": {
     "images": [
      "../referencje/postacie/TOMEK_35_glowny.jpg",
      "../referencje/postacie/TOMEK_35_3_4_prawo.jpg",
-     "../referencje/miejsca/M02_PSE_SALA_widok_W.jpg"
+     "../referencje/miejsca/M02_PSE_SALA_PL_widok_W.jpg"
     ],
     "audio": [
      "ref_audio/tomek_ref.mp3"
@@ -36,17 +58,17 @@
    "return_last_frame": false,
    "watermark": false,
    "id": "S2-C",
-   "scene": "Scena 2, ujecie C (14.17-18.62 s)",
-   "duration_s": 5,
+   "scene": "Scena 02, ujecie C (14.17-18.62 s w scenie; w montazu pominac pierwsze 1.0 s klipu)",
+   "duration_s": 6,
    "generate_audio": true,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE dispatch centre) in Warsaw, the same ordinary Wednesday morning, many desks with monitors, a few operators working quietly, a huge wall screen showing a calm GREEN map of the Polish power grid (it stays green and calm the whole time). The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling and wall screen, do not invent other rooms. Marta (about 38, as in her reference image: dark hair tied up, dark grey hoodie, backpack on one shoulder, takeaway coffee cup and a tablet) is Image 1 and Image 2. MEDIUM SHOT from the front-left of Marta at her desk: at 0 s she is already lowering herself onto her office chair, she sits down by 0.6 s, puts the coffee cup on the desk, the backpack slides off her shoulder onto the chair back, her eyes stay on the tablet the whole time. The camera slowly pushes in from medium shot to medium close-up. Timeline: from 0 to 0.20 nobody speaks. Speaking window 0.20 to 4.25 Marta, calm and matter-of-fact, not looking up from the tablet, says {Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?} From 4.25 to the end her mouth is closed. Image of the person N uses the voice timbre of Audio N in the order given. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens, no logos."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). Marta (about 38, exactly as in her reference image: dark brown hair loosely tied back, dark charcoal zip-up jacket, dark top) is Image 1 and Image 2. MEDIUM SHOT of Marta on the RIGHT side of the frame at her desk, seen from the front left; the camera slowly pushes in from medium shot to medium close-up. From 0 to 1.6 s she lowers herself onto her office chair and sits down, puts the takeaway coffee cup on the desk and lets the small backpack slide from her shoulder onto the back of the chair; her eyes stay on the tablet the whole time. Timeline: from 0 to 1.20 nobody speaks. Speaking window 1.20 to 5.25 Marta (voice of Audio 1), calm and matter-of-fact, not looking up from the tablet, says {Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?} From 5.25 to the end her mouth is closed. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
    },
    "references": {
     "images": [
      "../referencje/postacie/MARTA_38_glowny.jpg",
      "../referencje/postacie/MARTA_38_3_4_lewo.jpg",
-     "../referencje/miejsca/M02_PSE_SALA_widok_N.jpg"
+     "../referencje/miejsca/M02_PSE_SALA_PL_widok_N.jpg"
     ],
     "audio": [
      "ref_audio/marta_ref.mp3"
@@ -61,17 +83,17 @@
    "return_last_frame": false,
    "watermark": false,
    "id": "S2-D",
-   "scene": "Scena 2, ujecie D (18.62-23.3 s)",
-   "duration_s": 5,
+   "scene": "Scena 02, ujecie D (18.62-23.3 s w scenie; w montazu pominac pierwsze 1.0 s klipu)",
+   "duration_s": 6,
    "generate_audio": true,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE dispatch centre) in Warsaw, the same ordinary Wednesday morning, many desks with monitors, a few operators working quietly, a huge wall screen showing a calm GREEN map of the Polish power grid (it stays green and calm the whole time). The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling and wall screen, do not invent other rooms. Marta (about 38, as in her reference image: dark hair tied up, dark grey hoodie, backpack on one shoulder, takeaway coffee cup and a tablet) is Image 1, Tomek (about 35, as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 2. TWO-SHOT from the side: Marta sits at her desk on the left looking at her tablet, Tomek stands on the right next to the desk; slow lateral camera dolly from right to left along the desk, sunlight from the big windows behind. Timeline: from 0 to 0.20 nobody speaks. Speaking window 0.20 to 1.51 Tomek, short, says {Od siódmej.} After that nobody speaks; at about 2.5 s Marta nods slightly without looking up; both mouths closed until the end. Image of the person N uses the voice timbre of Audio N in the order given. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens, no logos."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). Tomek (about 35, exactly as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 1, Marta (about 38, exactly as in her reference image: dark brown hair loosely tied back, dark charcoal zip-up jacket, dark top) is Image 2. TWO-SHOT from the side: Tomek stands on the LEFT next to the desk, Marta sits on the RIGHT at her desk looking at her tablet (coffee cup on the desk, backpack on the chair back); slow lateral camera dolly along the desk, sunlight from the big windows behind. Timeline: from 0 to 1.20 nobody speaks. Speaking window 1.20 to 2.51 Tomek (voice of Audio 1; Marta does NOT speak in this clip), short, says {Od siódmej.} After that nobody speaks; at about 3.5 s Marta nods slightly without looking up; both mouths closed until the end. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
    },
    "references": {
     "images": [
-     "../referencje/postacie/MARTA_38_glowny.jpg",
      "../referencje/postacie/TOMEK_35_glowny.jpg",
-     "../referencje/miejsca/M02_PSE_SALA_widok_E.jpg"
+     "../referencje/postacie/MARTA_38_glowny.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_PL_widok_E.jpg"
     ],
     "audio": [
      "ref_audio/tomek_ref.mp3"
@@ -86,17 +108,17 @@
    "return_last_frame": false,
    "watermark": false,
    "id": "S2-E",
-   "scene": "Scena 2, ujecie E (23.3-26.1 s)",
+   "scene": "Scena 02, ujecie E (23.3-26.1 s w scenie; w montazu pominac pierwsze 1.0 s klipu)",
    "duration_s": 4,
    "generate_audio": true,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE dispatch centre) in Warsaw, the same ordinary Wednesday morning, many desks with monitors, a few operators working quietly, a huge wall screen showing a calm GREEN map of the Polish power grid (it stays green and calm the whole time). The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling and wall screen, do not invent other rooms. Marta (about 38, as in her reference image: dark hair tied up, dark grey hoodie, backpack on one shoulder, takeaway coffee cup and a tablet) is Image 1 and Image 2. CLOSE-UP of Marta's face, three-quarter from the right, at her desk, soft light of the monitor on her face, static camera with a very slow push-in. She raises her eyes from the tablet toward Tomek (off-screen right). Timeline: from 0 to 0.20 nobody speaks. Speaking window 0.20 to 2.63 Marta says {To czekamy na raport. Co innego?} From 2.63 to the end her mouth is closed, she looks back at the tablet. Image of the person N uses the voice timbre of Audio N in the order given. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens, no logos."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). Marta (about 38, exactly as in her reference image: dark brown hair loosely tied back, dark charcoal zip-up jacket, dark top) is Image 1 and Image 2. CLOSE-UP of Marta's face, three-quarter from the left, on the RIGHT of the frame, soft light of the monitor on her face, very slow push-in. At 0.9 s she raises her eyes from the tablet and looks to the LEFT toward Tomek (off-screen). Timeline: from 0 to 1.20 nobody speaks. Speaking window 1.20 to 3.63 Marta (voice of Audio 1) says {To czekamy na raport. Co innego?} From 3.63 to the end her mouth is closed. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
    },
    "references": {
     "images": [
      "../referencje/postacie/MARTA_38_glowny.jpg",
-     "../referencje/postacie/MARTA_38_3_4_prawo.jpg",
-     "../referencje/miejsca/M02_PSE_SALA_widok_W.jpg"
+     "../referencje/postacie/MARTA_38_3_4_lewo.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_PL_widok_W.jpg"
     ],
     "audio": [
      "ref_audio/marta_ref.mp3"
@@ -111,17 +133,17 @@
    "return_last_frame": false,
    "watermark": false,
    "id": "S2-F",
-   "scene": "Scena 2, ujecie F (26.1-29.2 s)",
-   "duration_s": 4,
+   "scene": "Scena 02, ujecie F (26.1-29.2 s w scenie; w montazu pominac pierwsze 1.0 s klipu)",
+   "duration_s": 5,
    "generate_audio": true,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE dispatch centre) in Warsaw, the same ordinary Wednesday morning, many desks with monitors, a few operators working quietly, a huge wall screen showing a calm GREEN map of the Polish power grid (it stays green and calm the whole time). The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling and wall screen, do not invent other rooms. Tomek (about 35, as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 1 and Image 2. MEDIUM SHOT of Tomek from a low angle (camera at desk height, looking slightly up), the big green wall screen and the ceiling behind him; static camera. He shrugs lightly and smiles. Timeline: from 0 to 0.23 nobody speaks. Speaking window 0.23 to 2.82 Tomek, relaxed, says {Nic pilnego. Normalna środa.} From 2.82 to the end his mouth is closed. Image of the person N uses the voice timbre of Audio N in the order given. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens, no logos."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). Tomek (about 35, exactly as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 1 and Image 2. MEDIUM SHOT of Tomek from a low angle (camera at desk height, looking slightly up), Tomek on the LEFT of the frame looking to the RIGHT, the green wall screen with the map of Poland and the ceiling behind him; static camera. He shrugs lightly and smiles. Timeline: from 0 to 1.23 nobody speaks. Speaking window 1.23 to 3.82 Tomek (voice of Audio 1), relaxed, says {Nic pilnego. Normalna środa.} From 3.82 to the end his mouth is closed. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
    },
    "references": {
     "images": [
      "../referencje/postacie/TOMEK_35_glowny.jpg",
-     "../referencje/postacie/TOMEK_35_3_4_lewo.jpg",
-     "../referencje/miejsca/M02_PSE_SALA_widok_N.jpg"
+     "../referencje/postacie/TOMEK_35_3_4_prawo.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_PL_widok_N.jpg"
     ],
     "audio": [
      "ref_audio/tomek_ref.mp3"
@@ -136,16 +158,16 @@
    "return_last_frame": false,
    "watermark": false,
    "id": "S2-G",
-   "scene": "Scena 2, ujecie G (29.2-34.0 s)",
+   "scene": "Scena 02, ujecie G (29.2-34.0 s w scenie; w montazu pominac pierwsze 0 s klipu)",
    "duration_s": 5,
    "generate_audio": false,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE dispatch centre) in Warsaw, the same ordinary Wednesday morning, many desks with monitors, a few operators working quietly, a huge wall screen showing a calm GREEN map of the Polish power grid (it stays green and calm the whole time). The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling and wall screen, do not invent other rooms. INSERT, top-down close shot of Marta's desk: reports, a takeaway coffee cup, a tablet, and between them a flat YELLOW HARDCOVER FOLDER lying flat, half covered by papers. Slow push-in toward the yellow folder from 0 to 3.5 s. At about 3.5 s Marta's hand (Image 1, dark grey hoodie sleeve) enters from the right, slides the papers aside and picks up the yellow folder. Nobody speaks. The folder has no text on it. Nobody speaks, all mouths closed. No cut inside the clip. No background music, no on-screen text, no readable letters on screens, no logos."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). INSERT, top-down close shot of Marta's desk: a few printed reports, her takeaway coffee cup, her tablet, and between them a flat YELLOW HARDCOVER FOLDER lying flat, half covered by papers. Slow push-in toward the yellow folder from 0 to 3.5 s. At about 3.5 s Marta's hand (Image 1, dark charcoal jacket sleeve) enters from the RIGHT, slides the papers aside and picks up the yellow folder. The folder has no text, no label. Nobody speaks, all mouths stay closed. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
    },
    "references": {
     "images": [
      "../referencje/postacie/MARTA_38_glowny.jpg",
-     "../referencje/miejsca/M02_PSE_SALA_glowny.jpg"
+     "../referencje/miejsca/M02_PSE_SALA_PL_glowny.jpg"
     ]
    }
   },
@@ -157,17 +179,17 @@
    "return_last_frame": false,
    "watermark": false,
    "id": "S2-H",
-   "scene": "Scena 2, ujecie H (34.0-38.7 s)",
+   "scene": "Scena 02, ujecie H (34.0-38.7 s w scenie; w montazu pominac pierwsze 0 s klipu)",
    "duration_s": 5,
    "generate_audio": false,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE dispatch centre) in Warsaw, the same ordinary Wednesday morning, many desks with monitors, a few operators working quietly, a huge wall screen showing a calm GREEN map of the Polish power grid (it stays green and calm the whole time). The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling and wall screen, do not invent other rooms. Marta (about 38, as in her reference image: dark hair tied up, dark grey hoodie, backpack on one shoulder, takeaway coffee cup and a tablet) is Image 1, Tomek (about 35, as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 2. MEDIUM SHOT, the camera follows Marta from the side (tracking shot) as she walks from her desk to a tall grey metal cabinet by the wall with the yellow hardcover folder in her hand. At about 1.0 s she opens the cabinet door, puts the yellow folder inside, and closes the door between 1.6 and 3.6 s. At about 4.0 s Tomek steps into the frame from the left and hands her a few printed pages (a report); she takes them at 4.4 s with a short nod. Nobody speaks, mouths closed. Nobody speaks, all mouths closed. No cut inside the clip. No background music, no on-screen text, no readable letters on screens, no logos."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). Marta (about 38, exactly as in her reference image: dark brown hair loosely tied back, dark charcoal zip-up jacket, dark top) is Image 1, Tomek (about 35, exactly as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 2. MEDIUM SHOT, the camera follows Marta from the side (tracking shot) as she walks, without the backpack, from her desk to the tall grey metal cabinet by the wall (the cabinet from the location image), holding the yellow hardcover folder. At about 1.0 s she opens the cabinet door, puts the yellow folder inside, and closes the door between 1.6 and 3.6 s. At about 4.0 s Tomek steps into the frame from the LEFT and hands her a few printed pages (a report); she takes them at 4.4 s with a short nod. Nobody speaks, all mouths stay closed. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
    },
    "references": {
     "images": [
      "../referencje/postacie/MARTA_38_glowny.jpg",
      "../referencje/postacie/TOMEK_35_glowny.jpg",
-     "../referencje/miejsca/M02_PSE_SALA_widok_S.jpg"
+     "../referencje/miejsca/M02_PSE_SALA_PL_glowny.jpg"
     ]
    }
   },
@@ -179,17 +201,17 @@
    "return_last_frame": false,
    "watermark": false,
    "id": "S2-I",
-   "scene": "Scena 2, ujecie I (38.7-46.3 s)",
-   "duration_s": 8,
+   "scene": "Scena 02, ujecie I (38.7-46.3 s w scenie; w montazu pominac pierwsze 1.0 s klipu)",
+   "duration_s": 9,
    "generate_audio": true,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE dispatch centre) in Warsaw, the same ordinary Wednesday morning, many desks with monitors, a few operators working quietly, a huge wall screen showing a calm GREEN map of the Polish power grid (it stays green and calm the whole time). The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling and wall screen, do not invent other rooms. Marta (about 38, as in her reference image: dark hair tied up, dark grey hoodie, backpack on one shoulder, takeaway coffee cup and a tablet) is Image 1, Tomek (about 35, as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 2. Near the glass exit door of the control room. The camera follows Marta walking toward the exit with the printed report in her hand; she passes Tomek, who stands by the door, and at about 0.2 s she stops beside him and turns her head to him, the camera settles into a medium two-shot over Tomek's shoulder on Marta. Timeline: from 0 to 0.30 nobody speaks. Speaking window 0.30 to 7.38 Marta, casually, as if in passing, says {Słuchaj — ta koleżanka Agi Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?} Tomek listens with his mouth closed the whole time, slightly puzzled. From 7.38 to the end both mouths closed. Image of the person N uses the voice timbre of Audio N in the order given. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens, no logos."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). Marta (about 38, exactly as in her reference image: dark brown hair loosely tied back, dark charcoal zip-up jacket, dark top) is Image 1, Tomek (about 35, exactly as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 2. Near the glass exit door of the control room. From 0 to 1.0 s Marta walks toward the exit with the printed report in her hand (no backpack, no tablet); Tomek stands by the door on the LEFT. At about 1.0 s she stops beside him, on the RIGHT, and turns her head to him; the camera settles into a medium two-shot over Tomek's left shoulder (his shoulder in the left foreground) onto Marta's face. Timeline: from 0 to 1.30 nobody speaks. Speaking window 1.30 to 8.38 Marta (voice of Audio 1), casually, as if in passing, says {Słuchaj — ta koleżanka Agi Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?} Tomek listens with his mouth closed the whole time, slightly puzzled. From 8.38 to the end both mouths closed. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
    },
    "references": {
     "images": [
      "../referencje/postacie/MARTA_38_glowny.jpg",
      "../referencje/postacie/TOMEK_35_glowny.jpg",
-     "../referencje/miejsca/M02_PSE_SALA_widok_S.jpg"
+     "../referencje/miejsca/M02_PSE_SALA_PL_widok_S.jpg"
     ],
     "audio": [
      "ref_audio/marta_ref.mp3"
@@ -204,17 +226,17 @@
    "return_last_frame": false,
    "watermark": false,
    "id": "S2-J",
-   "scene": "Scena 2, ujecie J (46.3-51.2 s)",
-   "duration_s": 5,
+   "scene": "Scena 02, ujecie J (46.3-51.2 s w scenie; w montazu pominac pierwsze 1.0 s klipu)",
+   "duration_s": 6,
    "generate_audio": true,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE dispatch centre) in Warsaw, the same ordinary Wednesday morning, many desks with monitors, a few operators working quietly, a huge wall screen showing a calm GREEN map of the Polish power grid (it stays green and calm the whole time). The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling and wall screen, do not invent other rooms. Marta (about 38, as in her reference image: dark hair tied up, dark grey hoodie, backpack on one shoulder, takeaway coffee cup and a tablet) is Image 1, Tomek (about 35, as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 2. Reverse angle: OVER MARTA'S SHOULDER onto Tomek's face by the glass exit door, medium close; static camera. Timeline: from 0 to 0.18 nobody speaks. Speaking window 0.18 to 1.17 Tomek, not understanding, says {Co?} (Image 2 uses the voice of Audio 1). Speaking window 1.57 to 4.58 Marta, waving it off with a small smile, turning away, says {Nieważne, za dużo na głowie. Idę do sali.} (Image 1 uses the voice of Audio 2). At about 4.6 s Marta walks out of the frame to the left; Tomek stays, mouth closed. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens, no logos."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). Tomek (about 35, exactly as in his reference image: light blue shirt with rolled-up sleeves, dark trousers) is Image 1, Marta (about 38, exactly as in her reference image: dark brown hair loosely tied back, dark charcoal zip-up jacket, dark top) is Image 2. Reverse angle by the glass exit door: OVER MARTA'S RIGHT SHOULDER (her shoulder in the right foreground) onto Tomek's face on the LEFT, medium close, static camera. Timeline: from 0 to 1.18 nobody speaks. Speaking window 1.18 to 2.17 Tomek (Image 1, voice of Audio 1), not understanding, says {Co?} Speaking window 2.57 to 5.58 Marta (Image 2, voice of Audio 2), waving it off with a small smile and turning away, says {Nieważne, za dużo na głowie. Idę do sali.} At about 5.6 s Marta walks out of the frame to the RIGHT; Tomek stays by the door, mouth closed. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows given above, the movement starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line is spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
    },
    "references": {
     "images": [
-     "../referencje/postacie/MARTA_38_glowny.jpg",
      "../referencje/postacie/TOMEK_35_glowny.jpg",
-     "../referencje/miejsca/M02_PSE_SALA_widok_S.jpg"
+     "../referencje/postacie/MARTA_38_glowny.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_PL_widok_S.jpg"
     ],
     "audio": [
      "ref_audio/tomek_ref.mp3",
@@ -230,16 +252,16 @@
    "return_last_frame": false,
    "watermark": false,
    "id": "S2-L",
-   "scene": "Scena 2, ujecie L (51.2-61.0 s)",
+   "scene": "Scena 02, ujecie L (51.2-61.0 s w scenie; w montazu pominac pierwsze 0 s klipu)",
    "duration_s": 10,
    "generate_audio": false,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE dispatch centre) in Warsaw, the same ordinary Wednesday morning, many desks with monitors, a few operators working quietly, a huge wall screen showing a calm GREEN map of the Polish power grid (it stays green and calm the whole time). The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling and wall screen, do not invent other rooms. Marta (about 38, as in her reference image: dark hair tied up, dark grey hoodie, backpack on one shoulder, takeaway coffee cup and a tablet) is Image 1. WIDE HIGH SHOT of the whole control room, the camera slowly pulls back and rises during the whole clip. Marta walks between the desks back to her place with the printed report, sits down on her chair at about 5.8 s and turns to her monitors. Operators keep working calmly, the huge wall screen with the GREEN calm map of Poland dominates the frame. An ordinary Wednesday. Nobody speaks. Marta stays visible, small, at her desk until the last frame. Nobody speaks, all mouths closed. No cut inside the clip. No background music, no on-screen text, no readable letters on screens, no logos."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of the large modern power-grid control room (PSE national dispatch centre) in Warsaw, Poland, an ordinary Wednesday morning, desks with monitors, a few operators working quietly in the background (none of them looks like Marta or Tomek), a huge wall screen showing a calm GREEN power-grid map of POLAND (the outline of Poland, never Japan, never islands, no text), it stays green and calm the whole time. The location image shows the exact room from this camera side: keep EXACTLY the same architecture, desks, monitors, windows, ceiling, glass door and wall screen, do not invent other rooms. SCREEN DIRECTION: Tomek is always on the LEFT side of the frame and looks to the right; Marta is always on the RIGHT side of the frame and looks to the left (when they face each other). Marta (about 38, exactly as in her reference image: dark brown hair loosely tied back, dark charcoal zip-up jacket, dark top) is Image 1. WIDE HIGH SHOT of the whole control room, the camera slowly pulls back and rises during the whole clip. Marta, holding the printed report, walks between the desks back to her own desk (her backpack still hangs on her chair, her coffee cup on the desk), sits down on her chair at about 5.8 s and turns to her monitors. Operators keep working calmly, the huge wall screen with the GREEN calm map of Poland dominates the frame. An ordinary Wednesday. Marta stays visible, small, at her desk until the last frame. Nobody speaks, all mouths stay closed. No cut inside the clip. No background music, no on-screen text, no readable letters on screens or papers, no logos."
    },
    "references": {
     "images": [
      "../referencje/postacie/MARTA_38_glowny.jpg",
-     "../referencje/miejsca/M02_PSE_SALA_glowny.jpg"
+     "../referencje/miejsca/M02_PSE_SALA_PL_glowny.jpg"
     ]
    }
   }
