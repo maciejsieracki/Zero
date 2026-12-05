@@ -47,3 +47,8 @@ Wspólne: sala jak na referencji `M02_PSE_SALA_PL_*` (biurka, monitory, okna, su
 
 - Tło sceny 2: zamiast `S6_tlo_PSE` (brzmiał jak transformator) — `media/elevenlabs_nowe/efekty/S2_tlo_dyspozytornia_biuro.mp3` (22 s: wentylatory komputerów, monitory, klawiatury, kliknięcia, cichy gwar biura), głośność ×2,8, ciągłe przez kolejne ujęcia (A: 0–10,04 s, B: 10,04–15,09 s; dalej zapętlone z przenikaniem).
 - Kroki Marty w A usunięte (idzie powoli — bez dźwięku butów). `S2_kroki_marty.mp3` i `S2_kroki_sala.mp3` nie są używane w scenie 2. Drzwi szklane zostają.
+
+## Ujęcie A v3 — drzwi otwierane i zamykane (właściciel, 2026-12-05)
+
+- Nowy klip S2-A (0,6753 USD), prompt z jawną akcją drzwi. Odczyt z klatek: drzwi zamknięte na starcie; ok. 5,2 s Marta za szybą łapie klamkę; 5,6–6,2 s otwiera; 6,6 s jest w środku; 8,0–8,6 s domyka drzwi ręką za sobą.
+- Dźwięk: `S2_drzwi_otwarcie.mp3` (klik klamki na 5,6 s), `S2_drzwi_zamkniecie.mp3` (zatrzask ok. 8,6 s), oba ×0,2 (szczyt poniżej głosu); tło biura jak wyżej; bez kroków. Stary `S2_drzwi_szklane.mp3` nieużywany.
