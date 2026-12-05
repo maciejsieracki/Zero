@@ -11,20 +11,22 @@ MED = os.path.dirname(H)
 EF = os.path.join(MED, 'elevenlabs_nowe/efekty')
 HI = os.path.join(MED, 'elevenlabs_historia')
 TLO = os.path.join(EF, 'S2_tlo_biuro_bez_buczenia.mp3')
-MC = os.path.join(MED, 'elevenlabs_nowe/E01_S02_marta_czysta/tts')
+MC = os.path.join(MED, 'elevenlabs_nowe/E01_S02_marta_czysta/izolowane')
 OUT = os.path.join(H, 'montaz')
 TMP = '/tmp/claude-0/s2_miks'
 os.makedirs(TMP, exist_ok=True)
-GLOS = 'highpass=f=70,pan=stereo|c0=c0|c1=c0'  # czysty glos, bez poglosu (wlasciciel 2026-12-05)
+GLOS = 'highpass=f=70,pan=stereo|c0=c0|c1=c0'
+# Marta: nagrania po izolatorze glosu ElevenLabs (usuwa poglos/odbicia) + korekcja 'pudelka': -4 dB w 400 Hz, +2 dB w 3,5 kHz
+MARTA_EQ = 'equalizer=f=400:t=q:w=1.2:g=-4,equalizer=f=3500:t=q:w=1:g=2'  # czysty glos, bez poglosu (wlasciciel 2026-12-05)
 # id: (zapas_s, dlugosc_s, tlo_od_s, [(plik, glosnosc, start_s_po_wycieciu, czy_glos)])
 U = {
     'A': (0, 10.04, 0.0, [(os.path.join(EF, 'S2_drzwi_otwarcie.mp3'), 0.2, 5.41, False),
                           (os.path.join(EF, 'S2_drzwi_zamkniecie.mp3'), 0.2, 8.20, False)]),
     'B': (0, 5.085, 10.04, [(os.path.join(HI, '022_1795776945_T9VMZBk9HnTVi7GigAYv.mp3'), 0.67, 1.78, True)]),
-    'C': (1.0, 5.0, 15.09, [(os.path.join(MC, 'S2_MARTA_C_wiem.mp3'), 0.67, 1.20, True),
+    'C': (1.0, 5.0, 15.09, [(os.path.join(MC, 'S2_MARTA_C_wiem.mp3'), 0.67, 1.20, 'marta'),
                             (os.path.join(MED, 'dzwieki_dodatkowe/S2_krzeslo.mp3'), 0.6, 0.03, False)]),
     'D': (1.0, 5.0, 20.09, [(os.path.join(HI, '021_1795776943_WxOSkn8rclTHofDX38aS.mp3'), 0.67, 0.17, True)]),
-    'E': (1.0, 3.0, 25.09, [(os.path.join(MC, 'S2_MARTA_E_raport.mp3'), 0.67, 0.10, True)]),
+    'E': (1.0, 3.0, 25.09, [(os.path.join(MC, 'S2_MARTA_E_raport.mp3'), 0.67, 0.10, 'marta')]),
     'F': (1.0, 3.2, 28.09, [(os.path.join(HI, '030_1795776968_tPchUh1XZ1VlSF13Xutz.mp3'), 0.67, 0.25, True)]),
     'G': (0, 5.0, 31.29, [(os.path.join(EF, 'S2_teczka_papiery.mp3'), 0.35, 2.84, False)]),
     'H': (0, 5.0, 36.29, [(os.path.join(EF, 'S2_szafa_zamkniecie.mp3'), 0.1, 2.90, False),
@@ -40,14 +42,15 @@ parts = []
 for k, (zap, dl, t0, ev) in U.items():
     v = os.path.join(H, 'wideo', f'S2-{k}.mp4')
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(zap), '-i', v, '-stream_loop', '2', '-i', TLO]
-    fc = [f'[1:a]atrim={t0}:{t0 + dl},asetpts=PTS-STARTPTS,volume=3' + (',afade=t=in:d=0.6' if k == 'A' else '') + '[bg]']
+    fc = [f'[1:a]atrim={t0}:{t0 + dl},asetpts=PTS-STARTPTS,volume=1.8' + (',afade=t=in:d=0.6' if k == 'A' else '') + '[bg]']
     labs = ['[bg]']
     for i, (p, vol, st, glos) in enumerate(ev):
         cmd += ['-i', p]
         n = i + 2
         ms = int(round(st * 1000))
         if glos:
-            fc.append(f'[{n}:a]volume={vol},{GLOS},adelay={ms}|{ms}[e{i}]')
+            eq = (MARTA_EQ + ',') if glos == 'marta' else ''
+            fc.append(f'[{n}:a]volume={vol},{eq}{GLOS},adelay={ms}|{ms}[e{i}]')
         else:
             fc.append(f'[{n}:a]volume={vol},highpass=f=120,pan=stereo|c0=c0|c1=c0,adelay={ms}|{ms}[e{i}]')
         labs.append(f'[e{i}]')

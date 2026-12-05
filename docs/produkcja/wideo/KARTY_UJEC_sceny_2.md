@@ -128,3 +128,9 @@ Wszystkie poniższe ustalenia są wpisane w prompty (`zbuduj_spec_scena2.py`); k
 
 - Klip S2-I 9 s (0,6081 USD). Błąd krytyczny: ujęcie „zza lewego ramienia Tomka” — generator zrobił z ramienia drugiego mężczyznę w jasnoniebieskiej koszuli, podobnego do Tomka, a obok stoi „prawdziwy” Tomek → w kadrze dwóch Tomków. Klip w `media/scena2/wideo/odrzucone/S2-I_v1_podwojny_Tomek.mp4` (+ arkusz klatek). Nie użyty.
 - Poprawka w promptach I i J (J miało to samo ryzyko „zza ramienia Marty”): dwójka z boku, Tomek z lewej, Marta z prawej, „EXACTLY TWO people… each appears ONCE… no shoulder or head in the foreground”.
+
+## Głos Marty bez „pudła” + ciszej tło (właściciel, 2026-12-05)
+
+- Właściciel: głos Marty brzmi jak w pudle z odbiciami; biuro jest wygłuszone. Nowe nagrania z ElevenLabs („Alicja”) nadal miały ten charakter — to cecha samego głosu/nagrania, nie miksu.
+- Poprawka: 4 kwestie Marty przepuszczone przez izolator głosu ElevenLabs (audio-isolation; krótkie dopełnione ciszą do 5,2 s, bo minimum to 4,6 s, potem obcięte do oryginalnej długości) → `media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/`; w miksie dodatkowo korekcja „pudła”: -4 dB w 400 Hz, +2 dB w 3,5 kHz. Pauzy bez zmian (synchronizacja ust zachowana).
+- Tło ciszej o 40% (×3 → ×1,8).
