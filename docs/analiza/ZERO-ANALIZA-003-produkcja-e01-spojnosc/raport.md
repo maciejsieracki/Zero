@@ -2,13 +2,13 @@
 
 **GOAL (dosłownie ze zlecenia, z adnotacją ECHO-048):** Istnieje zweryfikowany raport spojnosci i kompletnosci materialow produkcyjnych E01 (dokumenty wgrane przez wlasciciela i z archiwum) wzgledem aktualnego scenariusza E01 i decyzji wlasciciela: rozbieznosci z cytatami, luki potrzebne do wsadu dla modelu wideo, podzial na to, co przenosi sie na Seedance 2.5, a co jest tylko dla Flow/Veo lub Klinga, oraz PROPOZYCJE rozbudowy — bez zmiany jakiegokolwiek dokumentu zrodlowego.
 
-Data: 2026-12-03. Rola: Operator, runda 5 z 5 (wznowienie wg ECHO-048, 15A; licznik rund nie jest zerowany). Zakres zmian tej rundy: spójność odnośników (listy R-nn w kolumnie Wynik inwentarza i w tabeli 1.6 zgodne z sekcją 2), definicja liczby segmentów i spisu przejść (tabela 1.6, L-08) oraz pytania Q23–Q31 dla rozbieżności z decyzją [KANON] lub [PRODUKT], które nie miały pytania w sekcji 5. Treść rozbieżności, luk, tablicy przenoszalności (Seedance 2.5, ECHO-048, 16A) i zakresu rozbudowy bez zmian merytorycznych. Tryb: tylko odczyt. Żaden plik wejściowy (uploads, archiwum, `scenariusze/`, `docs/`) nie został zmieniony; żaden skrypt z archiwum nie był uruchamiany; brak odczytów sieci.
+Data: 2026-12-05. Rola: Operator. Zakres poprawek tej wersji (tylko wskazane miejsca): (1) ponowny odczyt trzech plików kopii roboczej archiwum, które w poprzedniej wersji raportu miały 0 B, a po naprawie kopii mają treść: `ZERO_VEO3_E01_Scena1_ENG_v4.md` (V4, 21882 B, SHA-256 `6704b01f…`), `ZERO_E01_S1_Clip10.md` (C10, 282 B, `adb0bac3…`) i `ZERO_INSTRUKCJA_Flow_scena1_ciaglosc.md` (kopia UIF w archiwum, 8295 B, `2ccc9273…`); przeliczono od nowa R-36, R-37, R-38 i R-39 (R-37 i R-39 nie potwierdziły się na pełnych plikach i są wycofane; numeracja pozostaje bez zmian), wiersze inwentarza tych plików, luki L-05, L-07, L-09 i L-15, pytanie Q3 oraz odnośniki w tabeli 1.6 i w sekcjach 4 i 6; (2) R-34: poprawiona reprodukcja wyszukiwania słowa „class”; (3) hash pliku `autobot/DECYZJE.md` nie jest wpisywany (plik jest dopisywany w trakcie pracy), a jego wpisy są cytowane po identyfikatorach ECHO-nnn. Treść pozostałych rozbieżności, tablica przenoszalności (Seedance 2.5, ECHO-048, 16A) i zakres rozbudowy bez zmian merytorycznych. Tryb: tylko odczyt. Żaden plik wejściowy (uploads, archiwum, `scenariusze/`, `docs/`) nie został zmieniony; żaden skrypt z archiwum nie był uruchamiany; brak odczytów sieci.
 
-Narzędzie docelowe: **Seedance 2.5** (ECHO-048, 16A; `autobot/DECYZJE.md` L54): prompt po angielsku, klip 4–30 s, do 30 obrazów referencyjnych, 24 fps (1000 ms / 24 = 41,667 ms na klatkę); polski głos powstaje poza modelem (wytyczna wykonania tej rundy; wybór usługi głosowej nie jest rozstrzygnięty — `DECYZJE.md L54`: „zakres mowy/dzwieku … NIE jest decyzja”). Kling zostaje w raporcie wyłącznie jako historyczne źródło w wejściach (porównanie UVK dotyczy Kling 2.6/3.0). Twierdzenia o Seedance pochodzą wyłącznie z zatwierdzonych badań (R001, R002, R003 — pliki `seedance.md` — oraz R005) albo z ECHO-048; czego tam nie ma, oznaczono BRAK DANYCH lub PROPOZYCJA. Raport nie wybiera wariantu (2.5 albo 2.5 flash), rozdzielczości ani drogi dostępu (ECHO-027) — to pytania w sekcji 5.
+Narzędzie docelowe: **Seedance 2.5** (ECHO-048, 16A; `autobot/DECYZJE.md`): prompt po angielsku, klip 4–30 s, do 30 obrazów referencyjnych, 24 fps (1000 ms / 24 = 41,667 ms na klatkę); polski głos powstaje poza modelem (wytyczna zlecenia; wybór usługi głosowej nie jest rozstrzygnięty — wpis ECHO-048: „zakres mowy/dzwieku … NIE jest decyzja”). Kling zostaje w raporcie wyłącznie jako historyczne źródło w wejściach (porównanie UVK dotyczy Kling 2.6/3.0). Twierdzenia o Seedance pochodzą wyłącznie z zatwierdzonych badań (R001, R002, R003 — pliki `seedance.md` — oraz R005) albo z ECHO-048; czego tam nie ma, oznaczono BRAK DANYCH lub PROPOZYCJA. Raport nie wybiera wariantu (2.5 albo 2.5 flash), rozdzielczości ani drogi dostępu (ECHO-027) — to pytania w sekcji 5.
 
 **Hierarchia przy sprzeczności (zlecenie):** scenariusz E01 (rząd 1) > decyzje właściciela ECHO > dokumenty produkcyjne (rząd 4). Rozbieżności nie są rozstrzygane — zapisane są obie wersje, a decyzja należy do właściciela (G3).
 
-**Konwencja cytatów.** `SC L123` = linia pliku `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md`; `U05 L14` = linia pliku z tabeli 1 (skrót w kolumnie „ID”). Cytat w odwrotnych apostrofach jest dosłownym fragmentem jednej linii (skopiowanym z wyniku `cat -n`/`grep -n`). Badania: `R001 seedance L18` = `docs/research/ZERO-RESEARCH-001-porownanie-generatorow-wideo/seedance.md`, linia 18; analogicznie `R002 seedance` = `docs/research/ZERO-RESEARCH-002-audio-i-jezyk-polski/seedance.md`, `R003 seedance` = `docs/research/ZERO-RESEARCH-003-api-i-mcp-sterowanie/seedance.md`, `R005` = `docs/research/ZERO-RESEARCH-005-zestawienie-zbiorcze/zestawienie_zbiorcze.md`. `AN1` = `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/raport.md`. `DECYZJE.md Lnn` = linia pliku `autobot/DECYZJE.md`.
+**Konwencja cytatów.** `SC L123` = linia pliku `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md`; `U05 L14` = linia pliku z tabeli 1 (skrót w kolumnie „ID”). Cytat w odwrotnych apostrofach jest dosłownym fragmentem jednej linii (skopiowanym z wyniku `cat -n`/`grep -n`). Badania: `R001 seedance L18` = `docs/research/ZERO-RESEARCH-001-porownanie-generatorow-wideo/seedance.md`, linia 18; analogicznie `R002 seedance` = `docs/research/ZERO-RESEARCH-002-audio-i-jezyk-polski/seedance.md`, `R003 seedance` = `docs/research/ZERO-RESEARCH-003-api-i-mcp-sterowanie/seedance.md`, `R005` = `docs/research/ZERO-RESEARCH-005-zestawienie-zbiorcze/zestawienie_zbiorcze.md`. `AN1` = `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/raport.md`. `DECYZJE.md` ECHO-nnn = wpis o tym identyfikatorze w `autobot/DECYZJE.md` (cytowany po identyfikatorze, nie po numerze linii, bo plik jest dopisywany).
 
 **Konwencja propozycji.** Każde nowe brzmienie, uzupełnienie, wariant i zakres to **PROPOZYCJA** (ECHO-003, G2, G3). Przy każdej propozycji jest oznaczenie **[KANON]** (wymaga decyzji kanonicznej właściciela), **[PRODUKT]** (decyzja produktowa/kosztowa właściciela) albo **[TECH]** (porządek techniczny, bez zmiany treści).
 
@@ -27,7 +27,7 @@ Pełna tabela rozbieżności: `tabela_rozbieznosci.md` (identyfikatory R-nn). W 
 | ARS, ADR, ARP, AHO | archiwum: rozpiska sekundowa, log decyzji rewizyjnych, raport repercusji spójności, handoff |
 | BS1–BS12, BP1–BP4, BW10, BW7, BW5, BW1, BZD | pliki beatów: sceny 1–12, bloki przeszłości P1–P4, wstawki T-10, T-7, T-5, T-1, scena 14 (Zero Day) |
 | C00–C11 | klipy Sceny 1 (`ZERO_E01_S1_Clip00.md` … `Clip11.md`) |
-| F1, F1E, V4 | pełne prompty Veo Sceny 1: oryginał, wersja z utwardzeniem, plik „v4” |
+| F1, F1E, V4 | prompty Veo Sceny 1: pełny oryginał (F1), wersja z utwardzeniem (F1E), plik „v4” (V4; wskazany jako aktywny przez ADR i AHO) |
 | AN1 | raport ANALIZA-001; jego identyfikatory D-nn, N-nn, E01-nn odsyłają do pozycji w tym raporcie |
 | R-nn, L-nn, Qn | rozbieżność, luka i pytanie do właściciela w tym raporcie |
 | R001, R002, R003, R005 | zatwierdzone badania, patrz konwencja cytatów |
@@ -72,7 +72,7 @@ Pełna tabela rozbieżności: `tabela_rozbieznosci.md` (identyfikatory R-nn). W 
 
 ## 1. Inwentarz wejść (z SHA-256 i oceną)
 
-SHA-256 policzone `sha256sum` i powtórzone 2026-12-03 przed i po pracy tej rundy (sekcja 7); wartości w tabelach 1.1–1.5 zgadzają się z bieżącymi plikami. „Data/wersja”: data z treści pliku, jeśli jest; w przeciwnym razie data pliku w archiwum (mtime po rozpakowaniu, orientacyjnie). Wynik: **zgodny** / **z rozbieżnościami** / **nieaktualny** (zawiera stan sprzed rewizji kanonu albo dotyczy narzędzi/wersji, które nie są już bieżące) / **pusty**. Numery R-nn w kolumnie Wynik (tabele 1.2–1.4) wskazują rozbieżności z sekcji 2, w których dany dokument występuje: w cytacie z numerem linii, w tytule albo w komentarzu (pliki puste V4 i C10 — z nazwą pliku). SC jest punktem odniesienia i występuje w większości pozycji, więc nie ma listy. Brak sc. 15 w dokumentach opisuje R-01 oraz tabela 1.6.
+SHA-256 policzone `sha256sum` 2026-12-05 przed pracą i po pracy (sekcja 7); wartości w tabelach 1.1–1.4 i 1.5 (poza DEC) zgadzają się z bieżącymi plikami. Kopia robocza archiwum użyta w poprzedniej wersji raportu miała trzy pliki o rozmiarze 0 B (V4, C10 i kopia UIF); została naprawiona, a trzy pliki odczytano ponownie (V4 21882 B, C10 282 B, UIF 8295 B). „Data/wersja”: data z treści pliku, jeśli jest; w przeciwnym razie data pliku w archiwum (mtime po rozpakowaniu, orientacyjnie). Wynik: **zgodny** / **z rozbieżnościami** / **nieaktualny** (zawiera stan sprzed rewizji kanonu albo dotyczy narzędzi/wersji, które nie są już bieżące). Numery R-nn w kolumnie Wynik (tabele 1.2–1.4) wskazują rozbieżności z sekcji 2, w których dany dokument występuje: w cytacie z numerem linii, w tytule albo w komentarzu (R-37 i R-39 są wycofane — sekcja 2 — więc nie występują w tej kolumnie). SC jest punktem odniesienia i występuje w większości pozycji, więc nie ma listy. Brak sc. 15 w dokumentach opisuje R-01 oraz tabela 1.6.
 
 Ścieżki bazowe: `U/` = `/root/.claude/uploads/3337db06-529b-5b00-81d6-a0a7013a451d/`; `A/` = `/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/zero-extract/Zero/ZERO_DO_PRZENIESIENIA/`.
 
@@ -92,13 +92,13 @@ SHA-256 policzone `sha256sum` i powtórzone 2026-12-03 przed i po pracy tej rund
 | U05 | `d029e8a1-05_inserty_closeup.md` | inserty rekwizytów, lista ciągłości | jw., identyczny z `A/…/05_inserty_closeup.md` | `e0f4b32d1639b72bf4eedab1bf95dda2fe7134b2d9eac903cb6dd93027e84949` | z rozbieżnościami, częściowo nieaktualny (R-13, R-28, R-49, R-50, R-51, R-53, R-54, R-64) |
 | U06 | `4f2b6ba0-06_przejscia_scen.md` | lista przejść między scenami | jw., identyczny z `A/…/06_przejscia_scen.md` | `bfcf4f77c2bce33a4224e4a2af977b9bed76975d24d4a2568381b377c14670b2` | nieaktualny (stare napisy P2/P3, stara kolejność, brak sc. 15: R-01, R-02, R-03, R-04, R-27, R-64, R-65, R-66) |
 | U07 | `758ebb13-07_podtekst_dialogowy.md` | podtekst kwestii dla aktorów | jw., identyczny z `A/…/07_podtekst_dialogowy.md` | `29f0bd62cd358af71d881cab31674bb76afe5c9d26a7f5207b30ef9839156ba7` | z rozbieżnościami drobnymi (R-59, R-60) |
-| UIF | `9db824e4-ZERO_INSTRUKCJA_Flow_scena1_ciaglosc.md` | instrukcja krok po kroku: Scena 1 we Flow, ciągłość klatek | brak daty; **kopia w archiwum `A/ZERO_produkcja_flow/ZERO_INSTRUKCJA_Flow_scena1_ciaglosc.md` jest pusta** (0 bajtów, hash pustego pliku `e3b0c442…b855`) — jedyną pełną wersją jest upload | `2ccc9273c40ea24c0869bf53b89a72a977592b4ca4a4107efab402ec64acc3f6` | z rozbieżnościami; narzędziowo tylko Flow (R-29, R-30, R-34, R-35, R-38, R-39, R-40, R-41) |
+| UIF | `9db824e4-ZERO_INSTRUKCJA_Flow_scena1_ciaglosc.md` | instrukcja krok po kroku: Scena 1 we Flow, ciągłość klatek | brak daty; kopia w archiwum `A/ZERO_produkcja_flow/ZERO_INSTRUKCJA_Flow_scena1_ciaglosc.md` (128 l., 8295 B) ma ten sam SHA-256 co upload | `2ccc9273c40ea24c0869bf53b89a72a977592b4ca4a4107efab402ec64acc3f6` | z rozbieżnościami; narzędziowo tylko Flow (R-29, R-30, R-34, R-35, R-38, R-40, R-41) |
 | UAF | `ee92a910-ZERO_instrukcje_dla_agenta_Flow.md` | stałe zasady dla Agenta Flow (postacie, L/P, wygląd, tło, światło, dialog EN, bez muzyki, tempo) | jw., identyczny z `A/ZERO_produkcja_flow/…` | `ccd9f2ee35ebe96881502882c1ebaa330201d334dcd4b78f5f36fcaa35427022` | z rozbieżnościami (R-07, R-08, R-09, R-21, R-29, R-41, R-43, R-45, R-57) |
 | UKS | `85b2d98d-ZERO_konsultacja_scenariuszowa.md` | konsultacja A–D dla E01–E03 | jw., identyczny z `A/ZERO_produkcja_flow/…` | `147a2ac66f5d212b2672840b6266b483e2ac4d85af1a06bf7de44550de89ab22` | nieaktualny dla E01 (R-03, R-63) |
 | UAB | `949ae02c-ZERO_metoda_AB_montaz.md` | metoda A (Extend) / B (Save frame → Start Image) | jw., identyczny | `adfc08d896d22cdfdabe9bb949dd6db80febb4c5ee871270e39e75ed2bdd46c4` | narzędziowo tylko Flow/Veo/Omni Flash; z rozbieżnościami (R-29, R-31) |
 | UVK | `618926d1-ZERO_porownanie_Veo_vs_Kling.md` | porównanie Veo 3.1 vs Kling 2.6/3.0 | „(2026)”; identyczny | `4159997a99842772df9f75af5bc242c183e74cd6fcc04515ae58f92653e71b2b` | nieaktualny (R-29, R-30, R-31, R-32, R-33) |
 
-Uwaga: każdy plik wgrany jest bajtowo identyczny z kopią w archiwum, z wyjątkiem UIF (w archiwum pusty).
+Uwaga: każdy z dziesięciu plików wgranych jest bajtowo identyczny z kopią w archiwum (porównanie SHA-256), także UIF po naprawie kopii roboczej archiwum.
 
 ### 1.3 Wejścia B — archiwum (kopia rozpakowana, tylko odczyt)
 
@@ -108,10 +108,10 @@ Uwaga: każdy plik wgrany jest bajtowo identyczny z kopią w archiwum, z wyjątk
 | A02 | `ZERO_E01_produkcja/02_charakterystyki_postaci.md` | wygląd i pierwsze wejście postaci | mtime 2026-06-09 | `96db68af07fc1c25ada7bf4032b4bf57f315e7d3369b4c3974a28ef377434f12` | z rozbieżnościami (R-06, R-07, R-08, R-10, R-11, R-12, R-48) |
 | A08 | `ZERO_E01_produkcja/08_noty_techniczne.md` | scenografia, ewolucja sali PSE, wstawki, OIT, kostiumy epok, mapa świata | mtime 2026-06-09 | `8f173fc023b33fa15b0eddf1f878c1f7444888f784b93100827b9b8bce8293fa` | nieaktualny (R-05, R-06, R-12, R-22, R-25, R-44, R-52, R-53, R-64, R-67) |
 | ARS | `ZERO_produkcja_flow/ZERO_E01_rozpiska_sekundowa.md` (1581 l.) | rozpiska sekundowa całego E01 (22 sekwencje) | „Data opracowania: 2026-06-07”; podstawa: `ZERO_mini_serial_E01_ADAM.md` (nie `_rev`) | `27a985315822cba2c5387ab9fffa17f5346374d626308476e516dc9dc610c4d0` | z rozbieżnościami, w tym błędy rachunkowe (R-01, R-02, R-03, R-13, R-14, R-15, R-16, R-17, R-18, R-19, R-20, R-25, R-27, R-40) |
-| ADR | `ZERO_produkcja_flow/ZERO_decyzje_rewizja.md` | log decyzji rewizyjnych (wirus Y, „Adam” jako kryptonim, oś Very/Agi) | mtime 2026-06-09 | `97e2508fd3298463ffd8056977514e5ec454e5590a9ff9552e6bab4663f08b33` | zgodny z SC w punktach E01 (napisy P2/P3: R-03, R-05; wirus Y: R-53); wskazuje pusty plik jako aktywny (R-38); metraż „~52 min” (R-14) |
+| ADR | `ZERO_produkcja_flow/ZERO_decyzje_rewizja.md` | log decyzji rewizyjnych (wirus Y, „Adam” jako kryptonim, oś Very/Agi) | mtime 2026-06-09 | `97e2508fd3298463ffd8056977514e5ec454e5590a9ff9552e6bab4663f08b33` | zgodny z SC w punktach E01 (napisy P2/P3: R-03, R-05; wirus Y: R-53); wskazuje V4 jako aktywny plik promptów (L75; R-38); metraż „~52 min” (R-14) |
 | ARP | `ZERO_produkcja_flow/ZERO_repercusje_spojnosc.md` | raport, co poprawić po rewizji kanonu | „Data analizy: 2026-06-07” | `c7118df06c8342d183a03b8d7a79532803119026beb21c9202badcd9cfcde13c` | nieaktualny (R-64) |
-| AHO | `ZERO_HANDOFF_przekazanie.md` (katalog nadrzędny) | handoff (stan na 8 czerwca 2026) | „Stan na: 8 czerwca 2026” | `0d9740dd31f397275576f4acc1b0f5a0659ae1baa727716745fc6f1d5a3040a8` | z rozbieżnościami (R-01, R-07, R-21, R-38, R-39, R-40); jedyna wzmianka o sc. 15 w archiwum (L101–L103, R-01) |
-| BS1 | `ZERO_produkcja_flow/ZERO_Scena1_beaty_7s_ENG.md` | beaty ~7 s Sceny 1 (BEAT 0–11) | mtime 2026-06-09 | `af81d101ac32e74c1dab3b18f934583fc76d3030967534760728fc95f9502788` | z rozbieżnościami (R-32, R-36, R-37, R-41) |
+| AHO | `ZERO_HANDOFF_przekazanie.md` (katalog nadrzędny) | handoff (stan na 8 czerwca 2026) | „Stan na: 8 czerwca 2026” | `0d9740dd31f397275576f4acc1b0f5a0659ae1baa727716745fc6f1d5a3040a8` | z rozbieżnościami (R-01, R-07, R-21, R-38, R-40); jedyna wzmianka o sc. 15 w archiwum (L101–L103, R-01) |
+| BS1 | `ZERO_produkcja_flow/ZERO_Scena1_beaty_7s_ENG.md` | beaty ~7 s Sceny 1 (BEAT 0–11) | mtime 2026-06-09 | `af81d101ac32e74c1dab3b18f934583fc76d3030967534760728fc95f9502788` | z rozbieżnościami (R-32, R-36, R-41) |
 | BS2 | `…/ZERO_E01_Scena2_beaty_7s_ENG.md` | beaty sc. 2 | jw. | `a8250b53ecb882f52b26575af8ec4ed32b5d08a936bbcc410a3f88dbe3439c87` | z rozbieżnościami (R-11, R-62) |
 | BS3 | `…/ZERO_E01_Scena3_beaty_7s_ENG.md` | beaty sc. 3 | jw. | `1f2d121f12ba7ebc7b58ee0cc87b889c68b7e018e46348a2e06b586310167955` | z rozbieżnościami (R-12, R-45, R-46) |
 | BS4 | `…/ZERO_E01_Scena4_beaty_7s_ENG.md` | beaty sc. 4 | jw. | `22b186d544448e7c9bc16ffea451ea1302849e96b98f413ee526f62997e59dc2` | zgodny (kwestie i zdarzenia pokrywają SC L298–L348; dopisany kolor włosów Agi — dopuszczalne uzupełnienie) |
@@ -133,10 +133,10 @@ Uwaga: każdy plik wgrany jest bajtowo identyczny z kopią w archiwum, z wyjątk
 | BW1 | `…/ZERO_E01_Wstawka_T-1_beaty_7s_ENG.md` | beaty wstawki T-1 | jw. | `3c79b88acb244670e83b21ca27b93ed956dd997d22ab252e355057c1ff3f3ae9` | zgodny (kwestia premiera urwana jak SC L1148–L1149; Wolska bez zbliżenia) |
 | BZD | `…/ZERO_E01_ZeroDay_beaty_7s_ENG.md` | beaty sc. 14 (16 beatów) | jw. | `afe204abfd4a9a5934f9b3989c97c320b22bb607c248573c75dc7e48c828e165` | z rozbieżnościami (R-23, R-24, R-25, R-27) |
 | C00–C09, C11 | `…/ZERO_E01_S1_Clip00.md` … `Clip09.md`, `Clip11.md` | klipy Sceny 1 (prompt akcji pod Agenta Flow) | jw. | pełne hashe w tabeli 1.4 | z rozbieżnościami (R-36, R-41, R-42; podział na pliki w tabeli 1.4) |
-| C10 | `…/ZERO_E01_S1_Clip10.md` | klip 10 (wg BS1 BEAT 10: Karolina „Coffee after the lecture.”) | plik pusty | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` (hash pustego pliku) | **pusty** (R-37) |
+| C10 | `…/ZERO_E01_S1_Clip10.md` (4 l., 282 B) | klip 10 (wg BS1 BEAT 10: Karolina „Coffee after the lecture.”) | mtime kopii po naprawie 2026-12-03 (nie jest datą powstania) | `adb0bac30db7651dbdf609e7832b635e1ca71b689ad08d7fd4389ab441d9f249` | zgodny z SC L117 i BS1 BEAT 10 (R-37 wycofana); wymaga przekształcenia pod Seedance (sekcja 4b) |
 | F1 | `…/ZERO_VEO3_E01_Scena1_FULL_ENG.md` (1372 l.) | pełne prompty Veo, CLIP 0–6 | mtime 2026-06-09 | `888eb9ca8845f3969d435720288eb2348c61654e20e1da80128af024e1179f88` | z rozbieżnościami (R-07, R-09, R-34, R-35, R-38, R-40, R-41, R-43, R-44) |
 | F1E | `…/ZERO_VEO3_E01_Scena1_FULL_ENG_edited.md` (1431 l.) | jw. + utwardzenie (Karolina bez swetra, tło stabilne) | jw. | `da93621c1576eb5dd111e6f5ee776b00be55f18406751b5f41ce14e3af0f2e1c` | jak F1 (R-34; `diff` pokazuje wyłącznie dopiski utwardzające, te same braki kwestii) |
-| V4 | `A/ZERO_VEO3_E01_Scena1_ENG_v4.md` | wg AHO L230 i ADR L75 „aktywne prompty Sceny 1” | plik pusty | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` | **pusty** (R-38) |
+| V4 | `A/ZERO_VEO3_E01_Scena1_ENG_v4.md` (440 l., 21882 B) | prompty Sceny 1 EN, CLIP 0–6 (V4 L2: „Scene 1 COMPLETE”); „aktywne prompty Sceny 1” wg AHO L230 i ADR L75, „wersja 7-klipowa EN (skrót, też aktualna)” wg AHO L265 | brak daty w treści; mtime kopii po naprawie 2026-12-03 (nie jest datą powstania) | `6704b01f95e0d4d4d3557008182ad2da6100ae53f65aaeb43c7a48a3018d34b1` | z rozbieżnościami (R-38, R-40, R-41); kwestie sc. 1 kompletne wobec SC, w tym 6 brakujących w F1 (V4 L206, L263, L270, L307, L310, L312) |
 
 Pliki archiwum spoza listy zlecenia (tylko inwentarz, bez analizy merytorycznej): `ZERO_VEO3_INTRO_czolowka_ENG.md` `c1b3f1c426d74963d5093538aa9ce03146d279485520e3aa8f37c821a2c2aebe`, `ZERO_czolowka.md` `c559f138f39308debe4b55757f2caf0799bbcfbe6d025716d2435bf628efbcaa`, `ZERO_VEO3_TEST_Scena1_Epilog_ENG.md` `5a1311b113672de34aaee6ef2bfbbd2b23934eab6982383ec78928938879dfad`, `ZERO_kontekst_sesji.md` `1a1167e888ee2e0fccd12132808b81ea64249054f871dcb18a512d946925117f`, `00_WELCOME.md` `292a64a470c3ba07e744296b234964a8c4bc9bd1f2b07dd6609592ac0b4b86b3`. Pliki `.xlsx` w `_backups/` (budżet, Energomat) dotyczą innych spraw — poza zakresem.
 
@@ -154,18 +154,18 @@ Pliki archiwum spoza listy zlecenia (tylko inwentarz, bez analizy merytorycznej)
 | `ZERO_E01_S1_Clip07.md` | klip sc. 1 nr 07 | `d4aa1fe8c7191d7948e17731583d635926305901733affae9a4908cc1ceb7f29` | zgodny z SC w kwestii i akcji; wymaga przekształcenia pod Seedance (sekcja 4b) |
 | `ZERO_E01_S1_Clip08.md` | klip sc. 1 nr 08 | `a406fd5a170bf62205c2644a37f80ad43d2264f76034cac630b7b1f144dbfc37` | z rozbieżnościami (R-36: odpowiedź Marty bez tekstu) |
 | `ZERO_E01_S1_Clip09.md` | klip sc. 1 nr 09 | `6412479c3e8d34aa3fc49110a9e193a857a65294dedc33b2e48e3ada8b9e8393` | zgodny z SC w kwestii i akcji; wymaga przekształcenia pod Seedance (sekcja 4b) |
-| `ZERO_E01_S1_Clip10.md` | klip sc. 1 nr 10 | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` (pusty) | **pusty** (R-37) |
+| `ZERO_E01_S1_Clip10.md` | klip sc. 1 nr 10 | `adb0bac30db7651dbdf609e7832b635e1ca71b689ad08d7fd4389ab441d9f249` | zgodny z SC L117 i BS1 BEAT 10 (R-37 wycofana); wymaga przekształcenia pod Seedance (sekcja 4b) |
 | `ZERO_E01_S1_Clip11.md` | klip sc. 1 nr 11 | `93c9dc88e5f1803c1ba6c90ea76033e8295802963d3397387c8f45a0beb539f1` | zgodny z SC w kwestii i akcji; wymaga przekształcenia pod Seedance (sekcja 4b) |
 
 ### 1.5 Wejścia C i D (odczyt pomocniczy, bez zmian)
 
-Hierarchia: scenariusz (tabela 1.1) rozstrzyga treść; poniższe pliki służą do krzyżowego sprawdzenia, a nie jako źródło faktu o scenariuszu. SHA-256 z chwili odczytu 2026-12-03. `DECYZJE.md` jest dziennikiem dopisywanym w toku procesu, więc jego późniejszy hash może się różnić; cytaty odwołują się do numerów ECHO i do linii obowiązujących w chwili odczytu.
+Hierarchia: scenariusz (tabela 1.1) rozstrzyga treść; poniższe pliki służą do krzyżowego sprawdzenia, a nie jako źródło faktu o scenariuszu. SHA-256 z chwili odczytu 2026-12-05. Hash pliku `DECYZJE.md` nie jest wpisany: plik jest dziennikiem dopisywanym w trakcie pracy, więc cytaty odwołują się do identyfikatorów ECHO-nnn (np. ECHO-048, ECHO-049), a nie do numerów linii ani sumy kontrolnej.
 
 | ID | Plik | Rola | SHA-256 |
 |---|---|---|---|
 | AN1 | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/raport.md` | zatwierdzona analiza E01 | `69157791ed43dc12b50ff71fe979b39ab2ade93d88fe0461faa6ec44a12c4839` |
 | AN1T | `docs/analiza/ZERO-ANALIZA-001-e01-logika-timing-napiecie/tabela_scen.md` | tabela scen z ANALIZA-001 | `f07ab61e727e715b755f9adcc05714ce72e1cb096699a039a7e73a988b775d65` |
-| DEC | `autobot/DECYZJE.md` | decyzje właściciela cytowane w raporcie (ECHO-nnn) | `ab5e996342eeec12b140e6bafc550de9ed73349be6a33e0ab8517d80db32cf1e` |
+| DEC | `autobot/DECYZJE.md` | decyzje właściciela cytowane w raporcie (ECHO-nnn) | nie wpisano (plik dopisywany równolegle; cytaty po identyfikatorach ECHO-nnn) |
 | PLAN | `PLAN_WDROZENIA_ZERO.md` | plan wdrożenia, lista D1–D16 | `8aec58877dbcf25ddda090cfd3bd021a7f0884b7001ca1fee4191f3567062171` |
 | R001 | `docs/research/ZERO-RESEARCH-001-porownanie-generatorow-wideo/seedance.md` | badanie: Seedance, parametry i koszt | `8b96637c192a59720af293fada9c31fb811b73c4c79f88710f3ea10bb21a75a0` |
 | R002 | `docs/research/ZERO-RESEARCH-002-audio-i-jezyk-polski/seedance.md` | badanie: Seedance, dźwięk i język polski | `7eb598b6da6a9eed173ca113ef64f93eec5048ded4d38d01fb3a020ab1ccf7dd` |
@@ -180,7 +180,7 @@ Segmentów SC jest 23: 15 scen, 4 bloki przeszłości (P1–P4) i 4 wstawki medi
 
 | Segment (SC) | U03 | U04 | U05 | U06 | U07 | A08 | ARS | B | C | Uwagi |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Sc. 1 (L62) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | BS1 ✗ R-36 | C00–C11 ✗ R-36, R-37; F1 ✗ R-34 | kwestie Marty przez telefon nie są kwestiami w beatach/klipach; Clip10 pusty; F1 bez 6 kwestii |
+| Sc. 1 (L62) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | BS1 ✗ R-36 | C00–C11 ✗ R-36; F1 ✗ R-34; V4 ✓ kwestie (R-38) | kwestie Marty przez telefon bez tekstu w BS1, C08 i F1 (R-36), w V4 są; Clip10 zgodny z BS1 i SC; F1 bez 6 kwestii |
 | Sc. 2 (L126) | ✓ | ✓ | ✓ | ✗ R-02 | ✓ | ✓ | ✓ | BS2 ✓ | — | U06: 2→3 zamiast 2→P1 |
 | P1 (L181) | ✓ (opisana po sc. 3) | ✓ | — | ✓ | ✓ | ✓ | ✓ | BP1 ✗ R-45 | — | napis EN w kadrze |
 | Sc. 3 (L257) | ✓ (opisana przed P1) | ✓ | ✓ | ✗ R-02 | ✓ | ✓ | ✓ | BS3 ✗ R-45 | — | U06: 3→P1 zamiast 3→4 |
@@ -204,7 +204,7 @@ Segmentów SC jest 23: 15 scen, 4 bloki przeszłości (P1–P4) i 4 wstawki medi
 | Sc. 14 Zero Day (L1157) | ✗ R-25, R-26 | ✗ R-24 | ✓ (R-51) | ✗ R-27 | — | ✗ R-25 | ✓ (R-16) | BZD ✗ R-23, R-24, R-25, R-27 | — | — |
 | Sc. 15 Statek widmo (L1226) | **—** | **—** | **—** | **—** | **—** | **—** | **—** | **— brak** | **—** | segment nieobecny we wszystkich materiałach produkcyjnych (U03–U07, A, F1, rozpiska, beaty); w archiwum wspomina go tylko handoff AHO L101–L103 (`**NOWA KOŃCÓWKA: SCENA 15 — STATEK WIDMO** (T+8, świt). Gazowiec LNG dryfuje pustym`) — opis jednoakapitowy, bez kadrów, dźwięku i czasu (R-01) |
 
-Wniosek z pokrycia: materiały produkcyjne obejmują wszystkie segmenty SC z wyjątkiem sc. 15; pliki beatów obejmują wszystkie segmenty z wyjątkiem sc. 13 i 15; klipy istnieją tylko dla sc. 1 (i jeden z nich jest pusty).
+Wniosek z pokrycia: materiały produkcyjne obejmują wszystkie segmenty SC z wyjątkiem sc. 15; pliki beatów obejmują wszystkie segmenty z wyjątkiem sc. 13 i 15; klipy Clip00–11 oraz prompty F1 i V4 istnieją tylko dla sc. 1 (wszystkie 12 plików klipów ma treść).
 
 ---
 
@@ -447,8 +447,8 @@ Wszystkie cytaty poniżej sprawdzone automatycznie: każdy tekst w odwrotnych ap
 
 - **Wersja A:** `UIF L7` `- Prompty: **ZERO_VEO3_E01_Scena1_FULL_ENG.md** (CLIP 0–6, pełny detal)`; `F1 L3` `7 klipow: CLIP 0–6`
 - **Wersja B:** `SC L85` `A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.`; `SC L96` `Odbierz, odbierz.`; `SC L99` `Mamo -- tak, już wychodziłam, wiem, że --`; `SC L102` `Karolina, czy wzięłaś klucze od piwnicy, bo --`; `SC L105` `Mamo, mam zajęcia za osiem minut.`; `SC L108` `Tak, tak, dobrze, to do wieczora.`
-- **Wpływ na generowanie:** F1 (i F1E, np. `F1E L407` `"Where do you even get things like this."`) zawiera tylko kwestie: „Where do you even get things like this.” (L413), „Mom bought it…/I said it was nice.” (L594–L595), „Saint Nicholas brings gifts…” (L772), „My mom.” (L948), „So then — coffee…/Coffee after the lecture.” (L1132–L1133). Brakuje 6 kwestii SC (grep F1 na „behaved”, „Answer it”, „class”, „keys”: brak). Wsad z F1 wyciąłby całą rozmowę telefoniczną.
-- **Decyzja:** Wsad Sceny 1 budować z SC, nie z F1 [TECH]; F1 tylko jako wzór opisu.
+- **Wpływ na generowanie:** F1 (i F1E, np. `F1E L407` `"Where do you even get things like this."`) zawiera tylko kwestie: „Where do you even get things like this.” (L413), „Mom bought it…/I said it was nice.” (L594–L595), „Saint Nicholas brings gifts…” (L772), „My mom.” (L948), „So then — coffee…/Coffee after the lecture.” (L1132–L1133). Brakuje 6 kwestii SC. Reprodukcja: `grep -n -i -w` osobno dla wyrażeń „behaved”, „Answer it”, „class”, „keys”, „eight minutes”, „see you tonight”, „already leaving” na F1 i na F1E nie daje żadnego trafienia (`-w` = całe słowo); to samo bez `-w` trafia tylko w „neoclassical” (F1 L81, L284; F1E L81, L287 — opis fasad, nie kwestia). Wsad z F1 wyciąłby całą rozmowę telefoniczną. Wszystkie 6 kwestii ma natomiast V4 (V4 L206, L263, L270, L307, L310, L312), więc braki dotyczą F1 i F1E, nie V4 (R-38).
+- **Decyzja:** Źródłem kwestii jest SC, nie F1 [TECH]; F1 tylko jako wzór opisu; baza opisu Sceny 1 (V4, Clip00–11, F1) — Q3 [PRODUKT].
 
 ### R-35 — Dwie osoby mówią w jednym klipie (F1 CLIP 5) vs zasada „jedna osoba w klipie” (ŚREDNIA)
 
@@ -457,39 +457,39 @@ Wszystkie cytaty poniżej sprawdzone automatycznie: każdy tekst w odwrotnych ap
 - **Wpływ na generowanie:** Sprzeczność między plikami Flow. Seedance 2.5 dopuszcza co najmniej dwóch mówców w klipie (limit nie podany; R002 seedance L26), a dostawca opisuje ryzyko pomylenia głosów i postaci przy wielu osobach (R002 seedance L46) — zasada „jedna osoba naraz” przenosi się jako reguła promptu, zasada „jedna osoba na klip” jest wyborem produkcyjnym.
 - **Decyzja:** Wybrać regułę dla Seedance 2.5 [PRODUKT] (Q7).
 
-### R-36 — Kwestie Marty przez telefon w beatach i klipach są „cichym głosem”, bez tekstu (WYSOKA)
+### R-36 — Kwestie Marty przez telefon: pełny tekst EN tylko w V4; BS1, C08, F1 i F1E go nie mają (ŚREDNIA)
 
 - **Wersja A:** `BS1 L59` `Faint mother's voice on the phone, then`; `BS1 L61` `A faint mother's voice replies, the call ends; Karolina lowers the phone. ~7 s.`; `C08 L4` `A faint mother voice replies, the call ends, she lowers the phone.`
-- **Wersja B:** `SC L101` `MARTA (przez telefon, słychać, że jest w pośpiechu)`; `SC L102` `Karolina, czy wzięłaś klucze od piwnicy, bo --`; `SC L108` `Tak, tak, dobrze, to do wieczora.`
-- **Wpływ na generowanie:** Dwie kanoniczne kwestie Marty nie mają tekstu EN ani czasu; „Mamo -- tak, już wychodziłam, wiem, że --” (SC L99) i „Mamo, mam zajęcia za osiem minut.” (L105) są, ale odpowiedzi nie. Przy osi ms to dziura w dialogu i w dźwięku (głos z telefonu). PLAN D12 wymienia „dopisać kwestie Marty”.
-- **Decyzja:** Dodać obie kwestie (głos z telefonu, offscreen) [TECH]; brzmienie EN jako PROPOZYCJA (sekcja 3, L-05).
+- **Wersja B:** `V4 L307` `"Karolina, did you take the basement keys because —"`; `V4 L312` `5-7s: MOTHER'S VOICE faint: "Yes yes, okay — see you tonight." Click. Call ends.`; `SC L102` `Karolina, czy wzięłaś klucze od piwnicy, bo --`; `SC L108` `Tak, tak, dobrze, to do wieczora.`
+- **Wpływ na generowanie:** Obie kwestie Marty z telefonu (SC L101–L102, L108) mają w V4 brzmienie EN i okna czasu w pełnych sekundach (V4 L305 „0-3s”, L306–L307, L312 „5-7s”), razem z odpowiedzią Karoliny `V4 L310` `THE WOMAN says: "Mom, I have class in eight minutes."`. W BS1 (BEAT 8), C08 (Clip08) i w F1/F1E (R-34) tekstu kwestii Marty nie ma — jest tylko „faint mother's voice”. Poza tym `C07 L4` `Mom, yes, I was already leaving, I know that.` kończy kwestię bez urwania z SC L99 (`Mamo -- tak, już wychodziłam, wiem, że --`), które zachowują BS1 L54 i V4 L270. Wsad zbudowany z Clip00–11 miałby dziurę w dialogu i w dźwięku (głos z telefonu), a zbudowany z V4 — nie. To rozbieżność między plikami Sceny 1, a nie brak tekstu w całym archiwum; waga ŚREDNIA (rośnie do WYSOKIEJ, jeśli bazą zostaną Clip00–11 — Q3). Wcześniejsze stwierdzenie, że kwestii Marty nie ma w żadnym pliku, wynikało z pustej kopii V4 i jest wycofane.
+- **Decyzja:** W bazie bez tekstu (Clip00–11, BS1, F1) dodać obie kwestie Marty (głos z telefonu, offscreen) [TECH]; brzmienie EN jako PROPOZYCJA do akceptacji (G2) — gotowe sformułowania są w V4 L307 i L312; wybór bazy: Q3 (sekcja 3, L-05).
 
-### R-37 — Klip 10 Sceny 1 jest pusty (WYSOKA)
+### R-37 — WYCOFANA: Klip 10 Sceny 1 nie jest pusty (kopia robocza archiwum była uszkodzona)
 
-- **Wersja A:** `BS1 L71` `Karolina, same calm, holds his gaze and says: "Coffee after the lecture."`
-- **Wersja B:** `SC L117` `Kawa po wykładzie.`
-- **Wpływ na generowanie:** Plik `ZERO_E01_S1_Clip10.md` (C10) ma 0 bajtów (SHA-256 pustego pliku) — kwestia SC L117 nie ma promptu klipu (jest tylko w BS1 BEAT 10).
-- **Decyzja:** Odtworzyć z BS1 BEAT 10 [TECH].
+- **Wersja A:** `C10 L4` `Both standing. Karolina, same calm, says at once: "Coffee after the lecture."`; `BS1 L71` `Karolina, same calm, holds his gaze and says: "Coffee after the lecture."`
+- **Wersja B:** `SC L117` `Kawa po wykładzie.`; `V4 L366` `"Coffee after the lecture."`
+- **Wpływ na generowanie:** Brak. Plik `ZERO_E01_S1_Clip10.md` (C10) ma 282 B (SHA-256 `adb0bac3…d249`) i treść zgodną z BS1 BEAT 10 oraz z SC L117; poprzednie stwierdzenie „plik ma 0 bajtów” wynikało z uszkodzonej kopii roboczej archiwum. Pozycja zostaje w numeracji (inne dokumenty mogą się na nią powoływać), bez wagi.
+- **Decyzja:** Brak (porównanie zgodne).
 
-### R-38 — „Aktywny plik promptów Sceny 1” jest pusty; dwa dokumenty wskazują różne wersje (WYSOKA)
+### R-38 — Trzy wersje „aktywnych promptów Sceny 1”: V4 (7 klipów, max 9 s), Clip00–11 (12 × ~7 s) i F1 (7 klipów, max 10 s, bez 6 kwestii) (WYSOKA)
 
-- **Wersja A:** `ADR L75` `- Aktywny plik promptów klipów: ZERO_VEO3_E01_Scena1_ENG_v4.md`; `AHO L230` `aktywne prompty Sceny 1 (7 klipów EN)`
-- **Wersja B:** `AHO L263` `**aktualny, granularny podział na klipy ~7 s**`; `UIF L7` `**ZERO_VEO3_E01_Scena1_FULL_ENG.md** (CLIP 0–6, pełny detal)`
-- **Wpływ na generowanie:** `A/ZERO_VEO3_E01_Scena1_ENG_v4.md` (V4) ma 0 bajtów; równocześnie AHO nazywa Clip00–11 materiałem głównym, a UIF każe wklejać F1. Trzy „aktualne” wersje, z których jedna pusta, a jedna (F1 L3: CLIP 0–6) niepełna (R-34).
-- **Decyzja:** Wskazać jedną wersję bazową Sceny 1 [PRODUKT] (PLAN D12: Clip00–11 + archiwizacja v4 i FULL).
+- **Wersja A:** `ADR L75` `- Aktywny plik promptów klipów: ZERO_VEO3_E01_Scena1_ENG_v4.md`; `AHO L230` `aktywne prompty Sceny 1 (7 klipów EN)`; `V4 L4` `Each clip: max 9 seconds`
+- **Wersja B:** `AHO L263` `**aktualny, granularny podział na klipy ~7 s**`; `UIF L7` `- Prompty: **ZERO_VEO3_E01_Scena1_FULL_ENG.md** (CLIP 0–6, pełny detal)`
+- **Wpływ na generowanie:** V4 (`A/ZERO_VEO3_E01_Scena1_ENG_v4.md`, 440 l., 21882 B) istnieje i ma 7 klipów CLIP 0–6 (V4 L32, L96, L175, L233, L285, L330, L390), limit „max 9 seconds” (V4 L4), napis „ZERO” w klipie 0 w sekundzie 7 (V4 L77; zob. R-41) oraz wszystkie kwestie sc. 1 z SC, także 6 brakujących w F1 (V4 L206, L263, L270, L307, L310, L312). Clip00–11 to 12 klipów ~7 s z kwestiami Karoliny i Michała, bez tekstu kwestii Marty (R-36). F1 ma CLIP 0–6 do 10 s i nie ma 6 kwestii (R-34). Plik wskazany jako aktywny (V4: ADR L75, AHO L230) nie jest ani tym, który UIF każe wklejać (F1), ani tym, który AHO L263 nazywa głównym materiałem roboczym (Clip00–11); AHO L265 nazywa V4 „skrótem” (krótszy opis niż w F1), ale w zakresie kwestii V4 jest kompletny, a F1 nie. Trzy wersje różnią się liczbą klipów (7 / 12 / 7), maks. długością klipu (9 / ~7 / 10 s) i kompletem kwestii (komplet / bez Marty / bez 6 kwestii). Żadna nie ma osi w ms.
+- **Decyzja:** Wskazać jedną wersję bazową Sceny 1 [PRODUKT] (Q3); PLAN D12 wymienia Clip00–11 + archiwizację v4 i FULL.
 
-### R-39 — Instrukcja Flow: kopia w archiwum pusta, pełna tylko w uploadzie (NISKA)
+### R-39 — WYCOFANA: kopia instrukcji Flow w archiwum nie jest pusta
 
 - **Wersja A:** `UIF L1` `# ZERO — Instrukcja krok po kroku: Scena 1 we Flow + ciągłość klatek między ujęciami`
 - **Wersja B:** `AHO L297` `ciągłość ujęć w Scenie 1.`
-- **Wpływ na generowanie:** Archiwum zawiera ten plik jako pusty (0 bajtów); AHO opisuje go jako istniejący. Źródłem jest tylko upload z 2026-11-28.
-- **Decyzja:** Brak decyzji; odnotować przy porządkowaniu archiwum [TECH].
+- **Wpływ na generowanie:** Brak. Kopia `A/ZERO_produkcja_flow/ZERO_INSTRUKCJA_Flow_scena1_ciaglosc.md` (128 l., 8295 B) ma ten sam SHA-256 co upload (`2ccc9273…c3f6`); poprzednie stwierdzenie „kopia w archiwum pusta (0 B)” wynikało z uszkodzonej kopii roboczej archiwum. Pozycja zostaje w numeracji, bez wagi.
+- **Decyzja:** Brak (pliki identyczne).
 
 ### R-40 — Liczba klipów Sceny 1: 7 (CLIP 0–6) vs 12 (Clip00–11) (ŚREDNIA)
 
 - **Wersja A:** `UIF L7` `(CLIP 0–6, pełny detal)`
 - **Wersja B:** `AHO L263` `Clip11.md`
-- **Wpływ na generowanie:** Dwa niezgodne podziały tej samej sceny (F1 L3: 7 klipów; beaty: 12 × ~7 s). Rozpiska ma jeszcze trzeci (8 ujęć, 84 s; ARS L16–L110).
+- **Wpływ na generowanie:** Dwa niezgodne podziały tej samej sceny (F1 L3: 7 klipów; beaty: 12 × ~7 s); V4 ma ten sam podział 7-klipowy co F1 (V4 L32, L96, L175, L233, L285, L330, L390), więc 7 klipów występuje w dwóch plikach promptów (F1, V4), a 12 w beatach i w Clip00–11. Rozpiska ma jeszcze trzeci (8 ujęć, 84 s; ARS L16–L110).
 - **Decyzja:** Jeden podział, przebudowany pod 4–30 s [TECH] po R-38.
 
 ### R-41 — Tytuł „ZERO” w pierwszym klipie: 6 s / 6–7 s / 7 s / 9 s; scenariusz go nie ma (ŚREDNIA)
@@ -544,7 +544,7 @@ Wszystkie cytaty poniżej sprawdzone automatycznie: każdy tekst w odwrotnych ap
 ### R-48 — Wiedza widza o relacji Vera–Aga (ECHO-020) vs dokumenty (KRYTYCZNA)
 
 - **Wersja A:** `A02 L68` `Aga jest córką Very. Widz nie wie. Nie dajemy żadnych wskazówek.`; `BS8 L70` `(widz nie wie jeszcze że to córka)`; `SC L16` `Widz nie wie jeszcze, że Aga jest córką Very.`
-- **Wersja B:** `DECYZJE.md L26` `Widz wie od E01, ze Vera jest matka Agi; Aga jeszcze nie.`
+- **Wersja B:** `DECYZJE.md ECHO-020` `Widz wie od E01, ze Vera jest matka Agi; Aga jeszcze nie.`
 - **Wpływ na generowanie:** Decyzja kanoniczna ECHO-020 (2026-11-27) jest nowsza od SC (nota L16, L41) i od materiałów; wskazówki aktorskie (A02 L64: „Nie podkreślamy podobieństwa fizycznego”) i kadrowanie sc. 8 (kontakt „Aga”, SC L824) są pisane pod wariant „widz nie wie”. Zapis w SC dopiero osobnym tematem (ECHO-020).
 - **Decyzja:** Potwierdzić, że wsad realizuje ECHO-020 i jak (np. podobieństwo Very i Agi w obrazach referencyjnych) [KANON].
 
@@ -715,7 +715,7 @@ Wymóg właściciela (ECHO-036): sceny rozbite **co do milisekundy** — kwestie
 
 ### L-05 Dialogi: angielski w klipie, polski głos w montażu
 - **Stan:** reguła „dialog EN (lip-sync), polskie napisy w poście” (UAF L45–L46; UIF L10–L11); AHO L214–L216: polski lektor nakładany w montażu; tabela PL→EN tylko dla sc. 1 (AHO L271–L278) i to w wersji skróconej (np. „Skąd masz takie rzeczy?” zamiast SC L76 „Skąd ty w ogóle masz takie rzeczy.”). Beaty mają EN dla sc. 2–12, P1–P4, wstawek i sc. 14.
-- **Brakuje:** (a) EN dla sc. 13 (brak pliku), dla dwóch kwestii Marty z sc. 1 (R-36) i dla Clip10 (R-37); (b) reguły dla kwestii norweskich (R-46) i polszczyzny Very (R-47); (c) zasady, jak polski głos z montażu ma się zgrać z ruchem ust wygenerowanym dla EN (różna długość kwestii); (d) jednej tabeli kwestii PL kanon ↔ EN.
+- **Brakuje:** (a) EN dla sc. 13 (brak pliku) oraz dla dwóch kwestii Marty z sc. 1 w Clip00–11, BS1 i F1 (R-36; w V4 brzmienie EN jest — V4 L307, L312); (b) reguły dla kwestii norweskich (R-46) i polszczyzny Very (R-47); (c) zasady, jak polski głos z montażu ma się zgrać z ruchem ust wygenerowanym dla EN (różna długość kwestii); (d) jednej tabeli kwestii PL kanon ↔ EN.
 - **Dlaczego:** w Seedance 2.5 dialog pisze się w prompcie, a dla dialogu niechińskiego dostawca zaleca wskazać język przed kwestią (R002 seedance L41); oficjalna lista mowy to 11 języków bez polskiego i bez norweskiego (R002 seedance L23), polski = BRAK DANYCH (R002 seedance L24); niezależnego testu polskiej mowy w Seedance nie znaleziono (R002 seedance L44). Lip-sync jest opisany dla serii 2.5 (R002 seedance L25), a polski głos ma powstać poza modelem (ECHO-048) — ruch ust wygenerowany dla EN nie będzie odpowiadał polskiej mowie bez dopasowania w montażu.
 - **PROPOZYCJA:** tabela kwestii (wszystkie 23 segmenty): ID kwestii, segment, mówca, on/offscreen (telefon, radio, TV), tekst PL dosłownie z SC (z numerem linii), tekst EN do promptu jako PROPOZYCJA (G2), liczba słów i sylab PL/EN, czas PL i EN przy ustalonym tempie, język mowy w klipie, uwagi aktorskie z U07. Strategia (EN w klipie + polski głos spoza modelu / polski bezpośrednio / bez ruchu ust) **[PRODUKT]** (PLAN D3, Q5); język Very i Agi **[KANON]** (PLAN D11).
 
@@ -724,12 +724,12 @@ Wymóg właściciela (ECHO-036): sceny rozbite **co do milisekundy** — kwestie
 - **Brakuje:** jednego rejestru rekwizytów z wyglądem i stanem **per scena**: teczka (biurko sc. 2 → szafa sc. 2, 6, 14; czy pojawia się w sc. 14 — R-28), sweter (nadruk — R-09; sc. 1 na Michale, sc. 10 krzesło/fotel → w rękach Karoliny, sc. 14 fotel ×2 — R-13), telefon Karoliny (treści i godziny SMS: 18:23 T-7, 09:47 T-5, „wczoraj, wieczór” sc. 10; czarny ekran sc. 14), drugi telefon Marty i SMS do Agi (SC L415–L418), telefon Very i kontakt „Aga” ze zdjęciem (SC L824–L825), karteczka żółta, fiolka (pełna → pusta), ściana z krzywą „Adam” (sc. 3) i tablica „Adam.” (P4), wydruk z przypisem (sc. 8) i strona artykułu z przypisem (P4) — dwa różne teksty (R-54), mapa PSE (4 stany), mapa świata (sc. 14, dwa ujęcia), monitor EKG, termos (sc. 4 tylko w dialogu), tablica z dwoma kolorami pisma (P2), czerwony segregator (P2), krzesełko dziecięce (P2), pudełka i walizka (P3), kubki i przewrócone krzesło (sc. 14), ekran ESA „ARES IV -- SIGNAL INTERRUPTED.” (SC L1188), ekran nawigacji gazowca „SWINOUJSCIE -- GAZOPORT” (SC L1250–L1251).
 - **PROPOZYCJA:** rejestr: rekwizyt, wygląd (EN), sceny, stan w każdej scenie, kto trzyma/gdzie leży (L/P), tekst na rekwizycie (dosłownie z SC), czy generowany w klipie czy dodawany w montażu (teksty ekranów — L-10). **[TECH]**; R-09, R-13, R-28 **[KANON]**.
 
-### L-07 Brakujące beaty sc. 13 i sc. 15 (oraz dziury w sc. 1)
-- **Stan:** brak pliku beatów sc. 13 i sc. 15; sc. 15 nie występuje w żadnym materiale produkcyjnym (R-01); jedyna wzmianka w archiwum to handoff AHO L101–L103 (jednoakapitowy opis „nowej końcówki”, bez kadrów, dźwięku i czasu — przydatny tylko jako potwierdzenie zakresu, źródłem treści pozostaje SC). W sc. 1: Clip10 pusty (R-37), kwestie Marty bez tekstu (R-36).
+### L-07 Brakujące beaty sc. 13 i sc. 15 (oraz kwestie Marty w sc. 1)
+- **Stan:** brak pliku beatów sc. 13 i sc. 15; sc. 15 nie występuje w żadnym materiale produkcyjnym (R-01); jedyna wzmianka w archiwum to handoff AHO L101–L103 (jednoakapitowy opis „nowej końcówki”, bez kadrów, dźwięku i czasu — przydatny tylko jako potwierdzenie zakresu, źródłem treści pozostaje SC). W sc. 1: kwestie Marty bez tekstu w Clip00–11, BS1 i F1 (R-36; tekst EN jest w V4); Clip10 istnieje i jest zgodny z BS1 BEAT 10 (R-37 wycofana).
 - **PROPOZYCJA (tylko z SC, bez nowych zdarzeń i kwestii):**
   - **Sc. 13** (SC L1106–L1137): B0 korytarz o świcie, Aga na krześle przy ścianie, oczy suche (L1110–L1111); B1 Joanna podchodzi i siada obok, cisza (L1113); B2 Joanna „O której?” (L1116); B3 Aga „O czwartej czternaście.” (L1119), Joanna kiwa głową (L1121); B4 Aga po długiej chwili „Ilu mamy nowych od północy?” (L1124); B5 Joanna „Nie liczyłam.” (L1127); B6 Aga „Policz. I przygotuj drugie piętro -- będziemy potrzebować miejsca.” (L1130–L1131); B7 Aga wstaje, prostuje się, odchodzi korytarzem plecami do kamery, nie odwraca się (L1133–L1137). Dźwięk: tylko kroki (U04 L37). Waga emocjonalna z U07 L123–L131.
   - **Sc. 15** (SC L1226–L1260): U1 bardzo szeroko z góry — gazowiec LNG, cztery kopuły, kilwater, nikogo na pokładzie (L1234–L1238); U2 pokład bliżej — flaga, pusty mostek, ciała marynarzy, mewa siada i odlatuje, trzeszczący metal, lina o maszt „raz, drugi” (L1240–L1245); U3 detal mostka — czerwona lampka, ekran nawigacji, napis „SWINOUJSCIE -- GAZOPORT” (L1247–L1251); U4 szeroko — statek wychodzi z kadru ku lądowi i światłom terminalu (L1253–L1256); cisza dłuższa niż wygodna (L1258); czarny ekran (L1260). Bez muzyki (L1230). Wymaga sprawdzenia filtrów treści (ciała) — L-17.
-  - **Sc. 1:** odtworzyć Clip10 z BS1 BEAT 10 i dodać dwie kwestie Marty jako głos z telefonu.
+  - **Sc. 1:** w bazie wybranej w Q3, jeśli nie ma w niej tekstu, dodać dwie kwestie Marty jako głos z telefonu (brzmienie EN: V4 L307, L312 — PROPOZYCJA do akceptacji); Clip10 istnieje (C10) i nie wymaga uzupełnienia.
 - Oznaczenie: **[TECH]** (treść wprost z SC); struktura końca odcinka (R-26) **[KANON]**.
 
 ### L-08 Spis przejść
@@ -738,10 +738,10 @@ Wymóg właściciela (ECHO-036): sceny rozbite **co do milisekundy** — kwestie
 - **PROPOZYCJA:** spis przejść w kolejności SC, po jednym wierszu na segment (przejście wychodzące; segmentów jest 23: 15 scen, 4 bloki przeszłości i 4 wstawki; ostatni wiersz to wyjście z sc. 15 do napisów końcowych) oraz osobny wiersz dla czerni środkowej sc. 14 (SC L1211, R-27). Pola wiersza: od → do, typ, czas w ms (start/koniec nakładki), dźwięk przez cięcie (co, od ms do ms, poziom), napis wchodzący, czy klatka końcowa klipu A jest klatką startową klipu B. **[TECH]**; kolejność (R-02) **[KANON]**; typ czerni **[PRODUKT]**.
 
 ### L-09 Precyzja „co do milisekundy” — czego brakuje materiałom
-1. **Rozdzielczość czasu:** wszystkie materiały podają przedziały w pełnych sekundach (ARS „0–3s”, F1 „5–9 s”, beaty „~7 s”); żadna wartość nie jest w ms ani w klatkach.
+1. **Rozdzielczość czasu:** wszystkie materiały podają przedziały w pełnych sekundach (ARS „0–3s”, F1 „5–9 s”, V4 „0-3s” w V4 L305, beaty „~7 s”); żadna wartość nie jest w ms ani w klatkach.
 2. **Nierozdzielony zapas czasu:** 110 pól „Czas ujęcia” rozpiski sumuje się do 1332 s (22 min 12 s), a „przyjęte” czasy do 3540 s (59 min 00 s) — 2208 s (36 min 48 s) nie jest przypisane do żadnego ujęcia ani zdarzenia (R-14..R-16). Dla porównania 22 deklaracje „**CZAS …**” sekwencji dają 1291 s (21 min 31 s) i nie zgadzają się z sumą ujęć (R-16: P2, P3, P4, sc. 14). Oś ms nie może powstać z sum, tylko z ujęć.
 3. **Tempo mowy:** trzy wartości dla polskiego (R-18), brak dla angielskiego, liczby słów liczone błędnie (R-17); brak pauz między kwestiami (np. „Krótka cisza po stronie Marty”, SC L398; „po dłuższej chwili”, SC L1090) wyrażonych w ms.
-4. **Kto mówi kiedy:** brak tabeli „mówca / start ms / koniec ms / tekst” dla żadnej sceny; F1 ma tylko przybliżenia w sekundach (np. L1132–L1133).
+4. **Kto mówi kiedy:** brak tabeli „mówca / start ms / koniec ms / tekst” dla żadnej sceny; F1 i V4 mają tylko przybliżenia w sekundach (np. F1 L1132–L1133; V4 L305–L312).
 5. **Dźwięki tła i efekty:** wyłącznie opisowo (U04 sek. „Sound design”, A08); jedyne zdarzenia z czasem to F1 CLIP 0 (tramwaj 0–4 s, gołębie ~2 s, dzwonek ~6 s — F1 L196–L199) i U04 L24/L62 („cisza przez 3 sekundy”). Brak startu/końca/poziomu dla: wibracji telefonu (SC L90), głosu z telefonu (sc. 1, 5), radia Marcina (sc. 5), telefonu wewnętrznego (sc. 6), beepu EKG (sc. 12, rytm i moment milknięcia), syren przy punktach mapy (SC L1163–L1164, L1202), szelestu karteczki i szumu wentylacji (sc. 3), sygnału i poczty głosowej (T-5), automatu „Numer jest chwilowo niedostępny.” (sc. 10), trzeszczenia metalu i uderzeń liny (sc. 15, „raz, drugi”).
 6. **Poziomy:** brak jakiejkolwiek skali głośności (dB/LUFS lub poziomów względnych) dla dialogu, ambientu, efektów i muzyki.
 7. **Zdarzenia obrazu:** gesty i ruchy (np. „Bierze jej rękę”, SC L87; „Zasłania obiektyw”, SC L276; „Kciuk przy przycisku. Nie naciska.”, SC L828) mają w F1 i ARS tylko sekundę lub przedział; brak klatki kluczowej dla `first_frame`/`last_frame`.
@@ -772,11 +772,11 @@ Wymóg właściciela (ECHO-036): sceny rozbite **co do milisekundy** — kwestie
 ### L-14 Głosy postaci
 - **Stan:** jedynie opis akcentu Very (BP1 L108) i barwy w kilku beatach.
 - **Brakuje:** arkusza głosów (wiek, barwa, tempo, akcent, wymowa) i decyzji, czy używać referencji audio w Seedance.
-- **Dlaczego:** Seedance 2.5 przyjmuje `reference_audio` jako referencję barwy głosu — do 10 klipów po 2–30 s, łącznie do 30 s; 2.5 flash do 5 klipów (R002 seedance L28); klatki startowej nie można łączyć z `reference_audio` (R002 seedance L30). Czy referencja z polskiej próbki daje polską mowę — BRAK DANYCH (R002 seedance L24). Dostawca opisuje, że przy referencji audio głos w wyniku może znacznie odbiegać od referencji (dokumentacja serii 2.0; R002 seedance L50). Wymóg ECHO-047 (wymowa, akcent, tembr, mimika; `DECYZJE.md L53`) rozszerza arkusz o te pola.
+- **Dlaczego:** Seedance 2.5 przyjmuje `reference_audio` jako referencję barwy głosu — do 10 klipów po 2–30 s, łącznie do 30 s; 2.5 flash do 5 klipów (R002 seedance L28); klatki startowej nie można łączyć z `reference_audio` (R002 seedance L30). Czy referencja z polskiej próbki daje polską mowę — BRAK DANYCH (R002 seedance L24). Dostawca opisuje, że przy referencji audio głos w wyniku może znacznie odbiegać od referencji (dokumentacja serii 2.0; R002 seedance L50). Wymóg ECHO-047 (wymowa, akcent, tembr, mimika; wpis ECHO-047 w `DECYZJE.md`) rozszerza arkusz o te pola.
 - **PROPOZYCJA:** arkusz głosów EN (do klipu) i PL (do montażu) dla każdej mówiącej postaci, z polami: wiek, barwa, tempo, akcent, wymowa, mimika towarzysząca; przy scenach z wieloma mówcami (sc. 11: Marta, Beata; sc. 14: rzeczniczka, Aga) zaplanować kolejność referencji i ewentualny podział na klipy (R002 seedance L46). **[PRODUKT]** (głosy syntetyczne vs nagrane), **[TECH]**.
 
 ### L-15 Plan klipów pod zakres 4–30 s
-- **Stan:** beaty ~7 s i klipy ≤ 10 s (R-29); 12 klipów sc. 1 (R-40).
+- **Stan:** beaty ~7 s i klipy ≤ 10 s (R-29); sc. 1 ma 7 klipów w F1 i w V4 oraz 12 w Clip00–11 (R-40).
 - **PROPOZYCJA:** dla każdej sceny tabela klipów: ID klipu, zakres zdarzeń z master timeline (L-09), długość całkowita 4–30 s, tryb (T2V / I2V z `first_frame` / I2V z `first_frame`+`last_frame` / referencje: `reference_image`, `reference_video`, `reference_audio` / przedłużanie), liczba obrazów referencyjnych (do 30), ostatnia klatka → następny klip, liczba prób. Zasady pomocnicze: (1) tryby obraz-do-wideo i referencji wykluczają się w jednym zadaniu (R003 seedance L62; R002 seedance L54), więc dla każdego klipu trzeba wybrać, czy tożsamość postaci niesie klatka startowa, czy obrazy referencyjne (Q21); (2) ten sam kadr i ciągła akcja → jeden dłuższy klip (zamiast Extend z Flow); (3) zmiana planu, kąta, miejsca, insert → nowy klip z klatką startową, a `return_last_frame: true` zwraca URL ostatniej klatki do łańcuchowania klipów (R003 seedance L41) — to przeniesienie metody A/B z UAB L12–L31; (4) limit 3 zadań równoległych na koncie indywidualnym (R003 seedance L48) wpływa na harmonogram. **[TECH]**; wariant 2.5 / 2.5 flash i rozdzielczość **[PRODUKT]**.
 
 ### L-16 Kontrola jakości po klipie
@@ -826,7 +826,7 @@ Podstawa: zatwierdzone badania R001, R002 i R003 (pliki `seedance.md`) oraz R005
 | Extend +7 s w SceneBuilder (metoda A) | UAB L14–L18; UIF L79–L86 | jeden klip do 30 s albo przedłużanie wideo jako osobny tryb (wejście łącznie ≤ 30 s, droższe) albo cięcia z `first_frame` | R003 seedance L63, L66; R001 seedance L56 |
 | „4x warianty” w jednym generowaniu | UIF L25 | osobne zadania (limit 3 równoległych na koncie indywidualnym); `seed` daje tylko „similar results” | R003 seedance L48, L68 |
 | Zakaz muzyki z panelu agenta | UAF L50 | „no BGM” w każdym prompcie + kontrola pliku; `generate_audio: false` wyłączyłoby całe audio; zakaz bywa niepełny | R002 seedance L27, L48 |
-| Napis „ZERO” w CLIP 0 i napisy T/P w kadrze | F1 L188; C00 L4; BP1 L3 | „no subtitles” w prompcie; tytuł i napisy w montażu | R002 seedance L48 |
+| Napis „ZERO” w CLIP 0 i napisy T/P w kadrze | F1 L188; V4 L77; C00 L4; BP1 L3 | „no subtitles” w prompcie; tytuł i napisy w montażu | R002 seedance L48 |
 | Kwestie norweskie i polskie Very | SC L281, L513–L520, L711–L756, L900–L901; BP2 L26; BP3 L21 | norweski i polski poza listą 11 języków; do decyzji: EN z akcentem, mowa bez ruchu ust i głos w montażu, albo test | R002 seedance L23–L24 |
 | Dwie osoby mówiące w jednym klipie (F1 CLIP 5) vs „jedna osoba na klip” | F1 L1131; UIF L11 | dopuszczalne kilka kwestii kolejno w jednym klipie (co najmniej dwóch mówców), do decyzji (Q7) | R002 seedance L26, L46 |
 | Rozpiska sekundowa | ARS | master timeline w ms z kolumną klatki (24 fps; 41,667 ms na klatkę) | R001 seedance L27; L-09 |
@@ -840,7 +840,7 @@ Podstawa: zatwierdzone badania R001, R002 i R003 (pliki `seedance.md`) oraz R005
 | SceneBuilder, „Dodaj do sceny/Filmu”, Extend +7 s, łańcuch do ~148 s | UIF L79–L86, L106–L110; UAB L14–L18, L34–L44 | funkcje Flow/Veo |
 | Ograniczenia Omni Flash (brak Extend, 10 s) i spór o pierwszą klatkę w Omni Flash | UAB L34–L41; UVK L9 | dotyczy Google (R-31) |
 | Throttling Flow („system zajęty”), plan Google AI Pro | UIF L22–L23; AHO L185, L218 | dotyczy Google |
-| Długości 4/6/8/10 s, „do not exceed 10 s” | UIF L24; F1 każdy CLIP „Duration” | limit Flow/Veo (R-29) |
+| Długości 4/6/8/10 s, „do not exceed 10 s” | UIF L24; F1 każdy CLIP „Duration”; V4 L4 („max 9 seconds”) | limit Flow/Veo (R-29) |
 | Tabela i wnioski porównania Veo vs Kling 2.6/3.0 (cena, extend, 10 s) | UVK L5–L39 | dotyczy Kling 2.6/3.0, nie Seedance; ECHO-027 (bez rankingu) |
 | Wskazówki „jeśli Veo 3 pisze zajęty — Fast/Flash” | UIF L22–L23 | dotyczy Google |
 | Ograniczenie Veo dotyczące twarzy realnych osób | AHO L192 | dotyczy Veo; dla Seedance — L-17 |
@@ -855,7 +855,7 @@ Zasada: decyzje kanoniczne i produktowe są tu wyłącznie pytaniami; raport ich
 |---|---|---|---|
 | Q1 | Jakie włosy (kolor, długość, fryzura) ma Karolina w całym E01: jasne (A02, beaty sc. 9–10) czy ciemnobrązowe do ramion (Flow, F1, handoff)? | KANON | R-07, L-01 |
 | Q2 | Czy dinozaur na swetrze Michała ma okulary (SC L73) i jaki ma kolor? | KANON | R-09 |
-| Q3 | Która wersja Sceny 1 jest bazą do przebudowy pod Seedance 2.5: Clip00–11, beaty BS1, F1 (CLIP 0–6), czy nowy podział z SC? | PRODUKT | R-34, R-38, R-40 |
+| Q3 | Która wersja Sceny 1 jest bazą do przebudowy pod Seedance 2.5: V4 (7 klipów, max 9 s, komplet kwestii z SC), Clip00–11 (12 × ~7 s, bez tekstu kwestii Marty), beaty BS1, F1/F1E (CLIP 0–6, bez 6 kwestii), czy nowy podział budowany bezpośrednio z SC? Co z kwestiami Marty, jeśli baza nie ma ich tekstu (brzmienie EN istnieje w V4 L307, L312)? | PRODUKT | R-34, R-36, R-38, R-40 |
 | Q4 | Czy reguła audio to „dwie warstwy”: w klipie dialog + ambient + efekty bez muzyki i bez napisów, a muzyka (wg mapy U04) w montażu? Czy dopuszczamy muzykę diegetyczną (kawiarnia, jingle TV) w klipie? | PRODUKT | R-21, R-22, R-43, R-57, L-11 |
 | Q5 | Przy polskim głosie powstającym poza modelem (ECHO-048): czy ruch ust w klipie ma odpowiadać angielskiej kwestii z promptu (lip-sync) i być dopasowany w montażu, czy klipy mają unikać ruchu ust w mowie (głos PL jako off), czy próbujemy polskiego wprost (status BRAK DANYCH)? | PRODUKT | L-05 (PLAN D3) |
 | Q6 | W jakim języku w klipie mają paść kwestie norweskie (Vera, Aga) i polskie kwestie Very w P1? | KANON | R-46, R-47 (PLAN D11) |
@@ -906,7 +906,7 @@ Zakres jest propozycją do akceptacji; narzędzie docelowe wskazał właściciel
 10. **Prompty EN** zbudowane z karty zasad + akcji z beatów (po korekcie rozbieżności) + sekcji audio.
 11. **Checklista QA i procedura weryfikacji** (L-16): transkrypcja ze znacznikami słów, pomiar względem osi ms, tolerancja (Q18), powtórka klipu.
 
-**Uzupełnienia treści (tylko z SC):** beaty sc. 13 i sc. 15 (L-07), Clip10 i kwestie Marty w sc. 1 (R-36, R-37), usunięcie dopisanego dialogu z T-7 (R-56), poprawa tekstów ekranowych zgodnie z SC (R-19, R-49, R-54).
+**Uzupełnienia treści (tylko z SC):** beaty sc. 13 i sc. 15 (L-07), kwestie Marty w sc. 1, jeśli wybrana baza ich nie ma (R-36; brzmienie EN w V4), usunięcie dopisanego dialogu z T-7 (R-56), poprawa tekstów ekranowych zgodnie z SC (R-19, R-49, R-54).
 
 **Czego wsad nie powinien przejmować z materiałów bez decyzji:** wieków i napisów z U06/A01/A08 (R-03..R-05), metrażu 52:15 (R-14), F1 jako źródła kwestii (R-34), funkcji tylko Flow/Veo (4c), wniosków rankingowych z UVK (ECHO-027).
 
@@ -917,7 +917,7 @@ Kolejność pracy (PROPOZYCJA): decyzje Q1–Q8 oraz Q21–Q22 → pakiet wspól
 ## 7. Kontrola zakresu i niezmienności (S-A14)
 
 - **Pliki zmienione przez Operatora:** wyłącznie `docs/analiza/ZERO-ANALIZA-003-produkcja-e01-spojnosc/raport.md` i `tabela_rozbieznosci.md` (oba z allowlisty). Pomocnicze skrypty kontroli cytatów i listy hashy leżą w katalogu roboczym sesji (scratchpad), poza repozytorium.
-- **Hashe wejść:** sumy SHA-256 wszystkich wejść z sekcji 1 (wgrane przez właściciela, archiwum, `scenariusze/`) policzone `sha256sum` 2026-12-03 przed pracą i po pracy tej rundy; listy identyczne (`diff` bez różnic) i zgodne z wartościami w tabelach sekcji 1. Hashe plików z tabeli 1.5 odczytane przed pracą i po pracy są takie same.
+- **Hashe wejść:** sumy SHA-256 wszystkich wejść z sekcji 1 (wgrane przez właściciela, archiwum, `scenariusze/`) policzone `sha256sum` 2026-12-05 przed pracą i po pracy; listy identyczne (`diff` bez różnic) i zgodne z wartościami w tabelach sekcji 1. Hashe plików z tabeli 1.5 (poza `DECYZJE.md`, którego hash nie jest wpisany) odczytane przed pracą i po pracy są takie same. Trzy pliki kopii roboczej archiwum, które w poprzedniej wersji raportu miały 0 B, odczytano ponownie: V4 `6704b01f…` (21882 B), C10 `adb0bac3…` (282 B), kopia UIF `2ccc9273…` (8295 B; identyczna z uploadem).
 - **Sieć i sekrety:** brak odczytów sieci; brak kluczy i sekretów w zapisach.
 - **Skrypty z archiwum:** żaden nie był uruchamiany.
 - **Ranking i wybór narzędzia:** raport nie zawiera rankingu ani rekomendacji wyboru narzędzia, wariantu (2.5 / 2.5 flash), rozdzielczości ani drogi dostępu (ECHO-027); to pytania Q19, Q21 i Q22. Fragmenty UVK z wnioskami typu „Kling wygrywa” (UVK L39) są opisane wyłącznie jako treść źródła (nieaktualnego wobec narzędzia docelowego).
