@@ -1,0 +1,48 @@
+[
+ {
+  "id": "M01_NOWY_SWIAT_MUREK_glowny",
+  "miejsce": "M01_NOWY_SWIAT_MUREK",
+  "rola": "glowny",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Wide establishing view of one fixed stretch of Nowy Swiat street in Warsaw on an ordinary warm morning, with a low knee-height grey stone wall on the pavement in front of a university building. Camera: standing on the pavement near the east end of the wall at eye height, looking diagonally west along the street at about 45 degrees to the wall. Contents (only these): the low knee-height grey dressed-stone wall (flat chipped top, completely empty) runs diagonally across the lower part of the frame; behind it on the right the plain pale front of a historic university building with a modest entrance (a few steps and a double door); on the left a wide cobblestone pavement and a street with a single tram line (rails only, no tram) and overhead wires on wooden poles; across the street pale cream-and-beige 3-4 storey tenement facades with neoclassical pilasters and ground-floor shopfronts with large display windows (a bookshop, a cafe, a pharmacy) with blank unreadable signs; a few empty cafe tables with chairs on the far pavement; pale blue sky. Light and colour: ordinary warm morning, low golden sun at the far left end of the street, long soft shadows falling to the right and toward the viewer, warm saturated colours: cream, beige, gold, pale grey stone. No tram, cyclists, dog, pigeons, cafe guests, cars or crowd in the frame (moving elements are added later in video); no trees, flowers, snow or other seasonal details (the season is not specified); no shop sign text; nothing on top of the wall. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames; any objects, furniture or props other than those listed above.",
+  "size": "2560x1440",
+  "reference_ids": [],
+  "out_path": "media/referencje/miejsca/M01_NOWY_SWIAT_MUREK_glowny.jpg",
+  "sekwencje": [
+   "Scena 1"
+  ],
+  "status_zrodla": "A05 KL-01 [SC]+[R4]; kadr W1 = A05 5.1.2 (PROPOZYCJA)",
+  "kamera_pl": "chodnik przy wschodnim koncu murku, wysokosc oczu, ukosnie (ok. 45 st.) wzdluz ulicy na zachod (to widok W1 z A05)",
+  "opcjonalne": false,
+  "liczba_obrazow_wejsciowych": 0,
+  "tryb": "text-to-image"
+ },
+ {
+  "id": "M01_NOWY_SWIAT_MUREK_widok_N",
+  "miejsce": "M01_NOWY_SWIAT_MUREK",
+  "rola": "widok_N",
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the reference image as the master image of this exact place: keep exactly the same architecture, materials, furniture, colours, time of day, light and drawing style, and do not redesign anything. Show the same place from its north side (the words north, east, south and west are only working labels of the place plan, not compass directions). Camera: standing on the pavement in front of the middle of the wall, facing north toward the wall and the university. Contents (only these): the low grey stone wall runs across the lower third of the frame, empty, with a flat chipped top; behind it the plain pale front of the university building with a modest entrance (a few steps and a double door) and tall windows; wide cobblestone pavement in the foreground; no tram line in view. Light and colour: golden morning sun raking from the left across the facade, long soft shadows falling to the right. No tram, cyclists, dog, pigeons, cafe guests, cars or crowd in the frame (moving elements are added later in video); no trees, flowers, snow or other seasonal details (the season is not specified); no shop sign text; nothing on top of the wall. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames; any objects, furniture or props other than those listed above.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M01_NOWY_SWIAT_MUREK_glowny"
+  ],
+  "out_path": "media/referencje/miejsca/M01_NOWY_SWIAT_MUREK_widok_N.jpg",
+  "sekwencje": [
+   "Scena 1"
+  ],
+  "status_zrodla": "A05 REF-NS-03 (PROPOZYCJA)",
+  "kamera_pl": "srodek murku, kamera ku uczelni",
+  "opcjonalne": false,
+  "liczba_obrazow_wejsciowych": 1,
+  "tryb": "image-to-image"
+ },
+ {
+  "id": "M01_NOWY_SWIAT_BEZ_MURKA_widok_N",
+  "prompt_en": "Anime background art, the exact same location as the reference image: same tenement houses, same facades, same shop fronts and signs, same pavement, same lighting and warm golden morning light, same camera angle. IMPORTANT CHANGE: remove the low grey stone wall completely and everything that looks like a wall, raised terrace, planter, ledge or barrier. Where the wall was, show only open flat cobblestone street and pavement with tram tracks running along the street, nothing blocking the view of the street. No people, no vehicles, no text other than the shop signs already present. Same anime style, 16:9.",
+  "size": "2560x1440",
+  "reference_ids": [
+   "M01_NOWY_SWIAT_MUREK_widok_N"
+  ],
+  "out_path": "media/referencje/miejsca/M01_NOWY_SWIAT_BEZ_MURKA_widok_N.jpg",
+  "grupa": "miejsca"
+ }
+]

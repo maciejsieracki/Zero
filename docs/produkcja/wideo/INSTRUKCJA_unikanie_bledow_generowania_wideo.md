@@ -91,3 +91,18 @@ Cytat: „W kolejnych scenach będziemy generować najpierw wideo, a potem audio
 - Dotychczas (sceny 0–1): audio zaakceptowane → wideo → audio dopasowane do ruchu ust (`atempo` do 1,3×, linie przyspieszone). To powodowało przyspieszone dialogi.
 - Od sceny 3 (i scena 2 po potwierdzeniu): (1) rozpiska ujęć i opis działań BEZ narzucania czasów kwestii, (2) generowanie wideo, (3) pomiar ruchu ust na zbliżeniach, (4) nagranie kwestii w ElevenLabs tak, żeby trafiały w usta (długość kwestii dopasowana do czasu mowy w wideo), (5) montaż.
 - „ElevenLabs leap” — nazwa narzędzia podana przez właściciela, do potwierdzenia i sprawdzenia (zakres, cena, polski) przed użyciem; nie zakładamy, co robi.
+
+## 9. Okna mowy: ruch ust ma trwać dokładnie tyle, co kwestia (decyzja właściciela, ECHO-100)
+Cytat: „ruch warg trwał dokładnie tyle, ile trwają dialogi, żeby nie trzeba było przyspieszać dźwięku albo dźwięk nie wychodził poza ruszanie lub też ruch nie był dłuższy niż sam dźwięk”.
+- W prompcie KAŻDEJ kwestii podajemy okno mowy (czas lokalny od początku klipu, z dokładnością do 0,01 s) = faktyczny czas trwania nagrania z `SCENAN_audio_FINAL.json`. Poza oknem usta są zamknięte i nieruchome. Słuchacz ma zamknięte usta.
+- Dopisek w prompcie: kwestia ma być wypowiedziana spokojnie tak, żeby wypełniła okno dokładnie (ani krócej, ani dłużej).
+- Granice klipów układamy tak, żeby kwestia nie zaczynała się w pierwszej klatce klipu (zapas ok. 0,5–1 s). Czasy klipu muszą być całkowite (4–30 s, wymóg generatora).
+- Referencja głosu: jako Audio 1/2 podajemy rzeczywiste nagrania danych postaci z ElevenLabs (`media/scenaN/ref_audio/`), nie próbki przypadkowe.
+- Po wygenerowaniu: zmierz początek i koniec ruchu ust (zbliżenia ust, krok 0,1 s) i porównaj z oknem. Dopuszczalne przesunięcie startu linii (bez zmiany tempa) do ok. 0,2 s; tempo 1,0–1,05. Większa różnica = decyzja z właścicielem, nie cichy `atempo`.
+- Hipoteza do sprawdzenia na pierwszym klipie z dialogiem sceny 2: czy Seedance trzyma okna co do 0,2 s. Wynik dopisać tutaj.
+
+## 10. Lekcje z poprawek końcówki sceny 1 (2026-12-05)
+- Niechciany element w obrazie referencyjnym (np. murek w widoku miejsca) pojawia się w wideo, nawet gdy prompt każe go pominąć. Najpierw popraw REFERENCJĘ: obraz z Seedream na bazie istniejącego zdjęcia z poleceniem usunięcia elementu (ok. 0,04 USD), sprawdź go, dopiero potem wideo. Instrukcja słowna „bez murka” nie wystarcza.
+- Kontynuacja od klatki (`first_frame`) dziedziczy błąd z klatki — nie naprawia go. Jeśli błąd jest od pierwszej sekundy, trzeba przerobić cały klip.
+- Jeśli właściciel mówi „tu nie można oszczędzać”, zlecamy cały klip od nowa, nie łatamy fragmentu.
+- Dwa klipy z jednym cięciem można zastąpić jednym ujęciem (K07+K08), gdy cięcie jest widoczne jako skok.

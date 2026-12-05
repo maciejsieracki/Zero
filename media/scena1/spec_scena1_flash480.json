@@ -15,11 +15,11 @@
    "duration_s": 9,
    "generate_audio": false,
    "prompt_en": {
-    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning on Nowy Swiat street in Warsaw. Image 1 shows the exact location, keep its architecture. High wide establishing view of Nowy Swiat street from above, camera slowly descending toward street level. A yellow Warsaw tram glides along the tracks, people with takeaway coffees, a few bicycles, a dog on a leash, men and women together, ordinary morning. Soft long shadows, light from the left. Timing within this clip: at about 3 seconds the tram passes through the frame; from about 7 seconds the camera settles near the low stone wall. No speech, no music, no on-screen text."
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning on Nowy Swiat street in Warsaw. Image 1 shows the exact location: keep EXACTLY the same tenement houses, facades, shop fronts and signs (Cafe, green shop sign), the same entrance door with steps, the same open cobblestone street with tram tracks running along the street. IMPORTANT: there is NO stone wall anywhere in this shot, no low wall, no terrace, no ledge, no barrier, no fence; the street and the tram tracks are completely open the whole time, nothing grows or appears out of the ground at any moment. High wide establishing view of the street from above, camera slowly descending toward street level. A yellow Warsaw tram glides along the tracks in the street, people with takeaway coffees walk on the pavement, a few bicycles, a dog on a leash, men and women together, ordinary morning. Soft long shadows, light from the left. Timing within this clip: at about 3 seconds the tram passes through the frame along the tracks and leaves the frame by about 7 seconds, after that the open street and the tracks are empty and calm, and from about 7 seconds the camera settles at street level in front of the building. No speech, no music, no on-screen text."
    },
    "references": {
     "images": [
-     "../referencje/miejsca/M01_NOWY_SWIAT_MUREK_widok_N.jpg"
+     "../referencje/miejsca/M01_NOWY_SWIAT_BEZ_MURKA_widok_N.jpg"
     ]
    }
   },

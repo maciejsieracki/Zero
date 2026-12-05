@@ -1,0 +1,151 @@
+{
+ "version": 1,
+ "project": "ZERO",
+ "comment": "Scena 2 - okna mowy z SCENA2_audio_FINAL.json (czas lokalny = czas sceny minus start klipu). Dry-run only do akceptacji.",
+ "clips": [
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "16:9",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "S2-K01",
+   "scene": "Scena 2, K01 (0-10 s)",
+   "duration_s": 10,
+   "generate_audio": false,
+   "references": {
+    "images": [
+     "../referencje/postacie/MARTA_38_glowny.jpg",
+     "../referencje/postacie/TOMEK_35_glowny.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_glowny.jpg"
+    ]
+   },
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of a large modern power-grid control room in Warsaw, the same morning, many screens and desks, a huge wall screen showing a calm green map of the Polish power grid. Image 3 shows the exact room, keep its architecture and layout. Image 1 is Marta, image 2 is Tomek; both look exactly as in their reference images (Marta: hair tied up, backpack on one shoulder, coffee cup and tablet; Tomek: shirt with rolled-up sleeves). Wide static establishing shot of the control room from above and behind the desks, many operators at monitors, the green map on the wall screen. At about 8.5 seconds, at the far end of the room, Marta appears in the doorway with a coffee cup, a backpack and a tablet, reading the tablet while walking in. Static camera. Nobody speaks. No background music, no on-screen text, no logos."
+   }
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "16:9",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "S2-K02",
+   "scene": "Scena 2, K02 (10-21 s)",
+   "duration_s": 11,
+   "generate_audio": true,
+   "references": {
+    "images": [
+     "../referencje/postacie/MARTA_38_glowny.jpg",
+     "../referencje/postacie/TOMEK_35_glowny.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_glowny.jpg"
+    ],
+    "audio": [
+     "ref_audio/marta_ref.mp3",
+     "ref_audio/tomek_ref.mp3"
+    ]
+   },
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of a large modern power-grid control room in Warsaw, the same morning, many screens and desks, a huge wall screen showing a calm green map of the Polish power grid. Image 3 shows the exact room, keep its architecture and layout. Image 1 is Marta, image 2 is Tomek; both look exactly as in their reference images (Marta: hair tied up, backpack on one shoulder, coffee cup and tablet; Tomek: shirt with rolled-up sleeves). Medium two-shot, static camera. Marta walks in reading her tablet, Tomek stands near her desk and nods toward her. Marta sits down at her desk at about 3.9 seconds without taking her eyes off the tablet. Timeline in seconds from the clip start: from 0 to 0.50 nobody speaks, Tomek nods toward Marta. Speaking window 0.50 to 3.97 Tomek, casual, says {Dobry. Rogowiec znowu dał znać o sobie.} Speaking window 4.37 to 8.42 Marta, sitting, not looking up from the tablet, says {Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?} Speaking window 8.82 to 10.13 Tomek, short, says {Od siódmej.} From 10.13 to the end nobody speaks. Image 1 uses the voice timbre from Audio 1. Image 2 uses the voice timbre from Audio 2. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows below, and the mouth movement lasts exactly as long as the window, it starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line must be spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. Single continuous shot, no cuts, no zoom changes. No background music, no on-screen text, no logos. "
+   }
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "16:9",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "S2-K03",
+   "scene": "Scena 2, K03 (21-29 s)",
+   "duration_s": 8,
+   "generate_audio": true,
+   "references": {
+    "images": [
+     "../referencje/postacie/MARTA_38_glowny.jpg",
+     "../referencje/postacie/TOMEK_35_glowny.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_glowny.jpg"
+    ],
+    "audio": [
+     "ref_audio/marta_ref.mp3",
+     "ref_audio/tomek_ref.mp3"
+    ]
+   },
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of a large modern power-grid control room in Warsaw, the same morning, many screens and desks, a huge wall screen showing a calm green map of the Polish power grid. Image 3 shows the exact room, keep its architecture and layout. Image 1 is Marta, image 2 is Tomek; both look exactly as in their reference images (Marta: hair tied up, backpack on one shoulder, coffee cup and tablet; Tomek: shirt with rolled-up sleeves). Medium two-shot, static camera, same desks, Marta sitting with the tablet, Tomek standing beside. Timeline in seconds from the clip start: from 0 to 2.5 nobody speaks, Marta nods slightly. Speaking window 2.50 to 4.93 Marta, says {To czekamy na raport. Co innego?} Speaking window 5.33 to 7.92 Tomek, calm, says {Nic pilnego. Normalna środa.} From 7.92 to the end Marta nods once and nobody speaks (the clip ends at 8.0). Image 1 uses the voice timbre from Audio 1. Image 2 uses the voice timbre from Audio 2. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows below, and the mouth movement lasts exactly as long as the window, it starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line must be spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. Single continuous shot, no cuts, no zoom changes. No background music, no on-screen text, no logos. "
+   }
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "16:9",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "S2-K04",
+   "scene": "Scena 2, K04 (29-38 s)",
+   "duration_s": 9,
+   "generate_audio": false,
+   "references": {
+    "images": [
+     "../referencje/postacie/MARTA_38_glowny.jpg",
+     "../referencje/postacie/TOMEK_35_glowny.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_glowny.jpg"
+    ]
+   },
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of a large modern power-grid control room in Warsaw, the same morning, many screens and desks, a huge wall screen showing a calm green map of the Polish power grid. Image 3 shows the exact room, keep its architecture and layout. Image 1 is Marta, image 2 is Tomek; both look exactly as in their reference images (Marta: hair tied up, backpack on one shoulder, coffee cup and tablet; Tomek: shirt with rolled-up sleeves). Medium close shot on Marta's desk, static camera. Between reports and a coffee mug lies a flat yellow hardcover folder, half covered by papers. Marta takes the folder, stands up, puts it into a cabinet next to the desk and closes the cabinet door at about 6.6 to 8.6 seconds. At the end she takes a report from Tomek's hand. Nobody speaks, no dialogue. Nobody speaks. No background music, no on-screen text, no logos."
+   }
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "16:9",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "S2-K05",
+   "scene": "Scena 2, K05 (38-51 s)",
+   "duration_s": 13,
+   "generate_audio": true,
+   "references": {
+    "images": [
+     "../referencje/postacie/MARTA_38_glowny.jpg",
+     "../referencje/postacie/TOMEK_35_glowny.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_glowny.jpg"
+    ],
+    "audio": [
+     "ref_audio/marta_ref.mp3",
+     "ref_audio/tomek_ref.mp3"
+    ]
+   },
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of a large modern power-grid control room in Warsaw, the same morning, many screens and desks, a huge wall screen showing a calm green map of the Polish power grid. Image 3 shows the exact room, keep its architecture and layout. Image 1 is Marta, image 2 is Tomek; both look exactly as in their reference images (Marta: hair tied up, backpack on one shoulder, coffee cup and tablet; Tomek: shirt with rolled-up sleeves). Medium two-shot at the exit of the control room, static camera. Marta with the report in her hand passes Tomek, stops for a second, then continues towards the room. Timeline in seconds from the clip start: from 0 to 1.00 nobody speaks, Marta stops. Speaking window 1.00 to 8.08 Marta, casual as if in passing, says {Słuchaj — ta koleżanka Agi Bryk ze studiów, Marta ma na imię jak ja, dzwoniła ostatnio?} Speaking window 8.48 to 9.47 Tomek, not understanding the question, says {Co?} Speaking window 9.87 to 12.88 Marta says {Nieważne, za dużo na głowie. Idę do sali.} and walks towards the room. Image 1 uses the voice timbre from Audio 1. Image 2 uses the voice timbre from Audio 2. LIP-SYNC RULE: a person's mouth moves ONLY inside the speaking windows below, and the mouth movement lasts exactly as long as the window, it starts at the window start and stops at the window end; before and after the window the mouth is closed and still; the line must be spoken at a calm natural pace so that it fills exactly its window, never shorter and never longer. The listener keeps the mouth closed. Dialogue in Polish. Single continuous shot, no cuts, no zoom changes. No background music, no on-screen text, no logos. "
+   }
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "16:9",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "S2-K06",
+   "scene": "Scena 2, K06 (51-61 s)",
+   "duration_s": 10,
+   "generate_audio": false,
+   "references": {
+    "images": [
+     "../referencje/postacie/MARTA_38_glowny.jpg",
+     "../referencje/postacie/TOMEK_35_glowny.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_glowny.jpg"
+    ]
+   },
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Interior of a large modern power-grid control room in Warsaw, the same morning, many screens and desks, a huge wall screen showing a calm green map of the Polish power grid. Image 3 shows the exact room, keep its architecture and layout. Image 1 is Marta, image 2 is Tomek; both look exactly as in their reference images (Marta: hair tied up, backpack on one shoulder, coffee cup and tablet; Tomek: shirt with rolled-up sleeves). Wide static shot of the control room. Marta walks back to her desk with the report and sits down at about 6 seconds, in front of her monitors; operators work in the background; the green map on the wall screen stays calm. A normal Wednesday. Nobody speaks. Nobody speaks. No background music, no on-screen text, no logos."
+   }
+  }
+ ]
+}
