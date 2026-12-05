@@ -1,0 +1,2290 @@
+[
+ {
+  "plik": "001_1795776117_ao2Xs53MU5OXHsBC5Jhi.mp3",
+  "history_item_id": "ao2Xs53MU5OXHsBC5Jhi",
+  "date_unix": 1795776117,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 57,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "Mama kupiła na świętego Mikołaja. Powiedziałem, że ładny.",
+    "voice_id": "TfkrMC39TgmIwxRUP4Bd",
+    "voice_name": "Patryk | Conversational Speaker"
+   }
+  ],
+  "text": null,
+  "rozmiar": 77958
+ },
+ {
+  "plik": "002_1795776121_XrlVn3vR9CZMSZPDFF5k.mp3",
+  "history_item_id": "XrlVn3vR9CZMSZPDFF5k",
+  "date_unix": 1795776121,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 264,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "Zero. Odcinek pierwszy. Adam. Warszawa, ranek, zwykły dzień. Tramwaj na Nowym Świecie, ludzie z kawami na wynos, rowery, psy na smyczach. Karolina i Michał siedzą na murku przed budynkiem uczelni. On ma na sobie jasnożółty sweter z nadrukiem dinozaura w okularach.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 334167
+ },
+ {
+  "plik": "003_1795776122_VuSb4Ns0dSVMMboZWwHf.mp3",
+  "history_item_id": "VuSb4Ns0dSVMMboZWwHf",
+  "date_unix": 1795776122,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 49,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "Mikołaj przynosi dzieciom do szóstego roku życia.",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 65419
+ },
+ {
+  "plik": "004_1795776185_JEnZRf31RCVcru8I6uaS.mp3",
+  "history_item_id": "JEnZRf31RCVcru8I6uaS",
+  "date_unix": 1795776185,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 69,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[playfully] A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.",
+    "voice_id": "TfkrMC39TgmIwxRUP4Bd",
+    "voice_name": "Patryk | Conversational Speaker"
+   }
+  ],
+  "text": null,
+  "rozmiar": 83391
+ },
+ {
+  "plik": "005_1795776185_n6bcwEm2yJj4skbeQKrB.mp3",
+  "history_item_id": "n6bcwEm2yJj4skbeQKrB",
+  "date_unix": 1795776185,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 10,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "Moja mama.",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 35744
+ },
+ {
+  "plik": "006_1795776627_h6uSY32MKrd5P85fTpQ9.mp3",
+  "history_item_id": "h6uSY32MKrd5P85fTpQ9",
+  "date_unix": 1795776627,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 61,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[amused, teasing, smiling] Skąd ty w ogóle masz takie rzeczy.",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 62911
+ },
+ {
+  "plik": "007_1795776627_pxJnqOJjPzwWZMByfo2i.mp3",
+  "history_item_id": "pxJnqOJjPzwWZMByfo2i",
+  "date_unix": 1795776627,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 38,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[fondly, with a small sigh] Moja mama.",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 51208
+ },
+ {
+  "plik": "008_1795776628_F38NkFoS0fSR97QxWsfw.mp3",
+  "history_item_id": "F38NkFoS0fSR97QxWsfw",
+  "date_unix": 1795776628,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 106,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[proudly, with a grin, a little sheepish] Mama kupiła na świętego Mikołaja. [beat] Powiedziałem, że ładny.",
+    "voice_id": "TfkrMC39TgmIwxRUP4Bd",
+    "voice_name": "Patryk | Conversational Speaker"
+   }
+  ],
+  "text": null,
+  "rozmiar": 92168
+ },
+ {
+  "plik": "009_1795776629_mdzJ1FXGd1dORR1F1Ydd.mp3",
+  "history_item_id": "mdzJ1FXGd1dORR1F1Ydd",
+  "date_unix": 1795776629,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 53,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[warm, hopeful, smiling] No to co, kawa po wykładzie?",
+    "voice_id": "TfkrMC39TgmIwxRUP4Bd",
+    "voice_name": "Patryk | Conversational Speaker"
+   }
+  ],
+  "text": null,
+  "rozmiar": 54970
+ },
+ {
+  "plik": "010_1795776630_G8VH2Edqq6oo8mLiUZ1Z.mp3",
+  "history_item_id": "G8VH2Edqq6oo8mLiUZ1Z",
+  "date_unix": 1795776630,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 79,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[soft, understanding, tender, over the phone] Tak, tak, dobrze, to do wieczora.",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 70434
+ },
+ {
+  "plik": "011_1795776630_QMrqxTmFUcVhGHuLLdLM.mp3",
+  "history_item_id": "QMrqxTmFUcVhGHuLLdLM",
+  "date_unix": 1795776630,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 97,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[patient, slightly hurried, affectionate but a bit tired] Mamo, tak, już wychodziłam, wiem, że...",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 71688
+ },
+ {
+  "plik": "012_1795776632_LrUTUEbi8N7FwhOMGcjV.mp3",
+  "history_item_id": "LrUTUEbi8N7FwhOMGcjV",
+  "date_unix": 1795776632,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 93,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[dry, deadpan, barely holding back a laugh] Mikołaj przynosi dzieciom do szóstego roku życia.",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 79211
+ },
+ {
+  "plik": "013_1795776636_BtgOkFBQNxHqzus9YleK.mp3",
+  "history_item_id": "BtgOkFBQNxHqzus9YleK",
+  "date_unix": 1795776636,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 61,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[gently exasperated, quick] Mamo, mam zajęcia za osiem minut.",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 65419
+ },
+ {
+  "plik": "014_1795776637_N1OENLsIk5N3VHpNQGKd.mp3",
+  "history_item_id": "N1OENLsIk5N3VHpNQGKd",
+  "date_unix": 1795776637,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 46,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[encouraging, kind, smiling] Odbierz, odbierz.",
+    "voice_id": "TfkrMC39TgmIwxRUP4Bd",
+    "voice_name": "Patryk | Conversational Speaker"
+   }
+  ],
+  "text": null,
+  "rozmiar": 49954
+ },
+ {
+  "plik": "015_1795776638_7omEQriDXTzjsWW4fCZ6.mp3",
+  "history_item_id": "7omEQriDXTzjsWW4fCZ6",
+  "date_unix": 1795776638,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 329,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, warm, unhurried] Zero. Odcinek pierwszy. Adam. [pause] Warszawa, ranek, zwykły dzień. Tramwaj na Nowym Świecie, ludzie z kawami na wynos, rowery, psy na smyczach. [gently, with a hint of a smile] Karolina i Michał siedzą na murku przed budynkiem uczelni. On ma na sobie jasnożółty sweter z nadrukiem dinozaura w okularach.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 342944
+ },
+ {
+  "plik": "016_1795776641_D03U3BkY6v54l1XHgQHO.mp3",
+  "history_item_id": "D03U3BkY6v54l1XHgQHO",
+  "date_unix": 1795776641,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 86,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[playfully, cheeky, smiling] A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.",
+    "voice_id": "TfkrMC39TgmIwxRUP4Bd",
+    "voice_name": "Patryk | Conversational Speaker"
+   }
+  ],
+  "text": null,
+  "rozmiar": 83391
+ },
+ {
+  "plik": "017_1795776643_A1DIASp1P9SlePkouq3C.mp3",
+  "history_item_id": "A1DIASp1P9SlePkouq3C",
+  "date_unix": 1795776643,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 48,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[softly, happy, with a smile] Kawa po wykładzie.",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 49954
+ },
+ {
+  "plik": "018_1795776654_n0h8hQtK0DVba7FOuVjY.mp3",
+  "history_item_id": "n0h8hQtK0DVba7FOuVjY",
+  "date_unix": 1795776654,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 98,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[warm, caring, slightly distracted, over the phone] Karolina, czy wzięłaś klucze od piwnicy, bo...",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 72942
+ },
+ {
+  "plik": "019_1795776660_NHNqRgIH5LQWBzzUXtaM.mp3",
+  "history_item_id": "NHNqRgIH5LQWBzzUXtaM",
+  "date_unix": 1795776660,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 87,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[warm, light] Karolina śmieje się głośno. Michał też. [pause] Telefon Karoliny wibruje.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 108887
+ },
+ {
+  "plik": "020_1795776851_Nm2CwPgQUNsJ7QQ5VngT.mp3",
+  "history_item_id": "Nm2CwPgQUNsJ7QQ5VngT",
+  "date_unix": 1795776851,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 74,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[casual, matter-of-fact, calm, slightly nudging] No weź, odbierz. To mama.",
+    "voice_id": "TfkrMC39TgmIwxRUP4Bd",
+    "voice_name": "Patryk | Conversational Speaker"
+   }
+  ],
+  "text": null,
+  "rozmiar": 60403
+ },
+ {
+  "plik": "021_1795776943_WxOSkn8rclTHofDX38aS.mp3",
+  "history_item_id": "WxOSkn8rclTHofDX38aS",
+  "date_unix": 1795776943,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 34,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[easy, matter-of-fact] Od siódmej.",
+    "voice_id": "Felxk19qinu917ocW9Ma",
+    "voice_name": "Maciej – Calm and Natural"
+   }
+  ],
+  "text": null,
+  "rozmiar": 38251
+ },
+ {
+  "plik": "022_1795776945_T9VMZBk9HnTVi7GigAYv.mp3",
+  "history_item_id": "T9VMZBk9HnTVi7GigAYv",
+  "date_unix": 1795776945,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 80,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[relaxed, friendly, casual morning tone] Dobry. Rogowiec znowu dał znać o sobie.",
+    "voice_id": "Felxk19qinu917ocW9Ma",
+    "voice_name": "Maciej – Calm and Natural"
+   }
+  ],
+  "text": null,
+  "rozmiar": 72942
+ },
+ {
+  "plik": "023_1795776945_dXFsCm7SEvhTTgmaUhQg.mp3",
+  "history_item_id": "dXFsCm7SEvhTTgmaUhQg",
+  "date_unix": 1795776945,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 68,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[dismissive, tired, quick] Nieważne, za dużo na głowie. Idę do sali.",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 65419
+ },
+ {
+  "plik": "024_1795776947_kqGr5EpSABg2ZxByjKN5.mp3",
+  "history_item_id": "kqGr5EpSABg2ZxByjKN5",
+  "date_unix": 1795776947,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 54,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[brisk, businesslike] To czekamy na raport. Co innego?",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 56224
+ },
+ {
+  "plik": "025_1795776949_iCVekGrlTLe1i7sPIRXz.mp3",
+  "history_item_id": "iCVekGrlTLe1i7sPIRXz",
+  "date_unix": 1795776949,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 352,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, observant, unhurried] Centrum Dyspozytorskie PSE, Warszawa. To samo rano. [pause] Sala pełna ludzi, ekranów, rozmów. Ogromna sala operacyjna. Na telebimie mapa sieci energetycznej Polski w czasie rzeczywistym. Zielona, spokojna. [warmly] Marta wchodzi z kawą i plecakiem, już przy wejściu czyta raport na tablecie. Tomek kiwa głową w jej stronę.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 390591
+ },
+ {
+  "plik": "026_1795776952_QjRh65ziJSLVjmgNX7Di.mp3",
+  "history_item_id": "QjRh65ziJSLVjmgNX7Di",
+  "date_unix": 1795776952,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 146,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[casual, trying to sound offhand, slightly hesitant] Słuchaj, ta koleżanka Agi Bryk ze studiów, [beat] Marta ma na imię jak ja, dzwoniła ostatnio?",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 130620
+ },
+ {
+  "plik": "027_1795776955_puTE7lAh4KGLoJNHkytN.mp3",
+  "history_item_id": "puTE7lAh4KGLoJNHkytN",
+  "date_unix": 1795776955,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 80,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, neutral] Przy wyjściu z sali Marta mija Tomka. Zatrzymuje się na sekundę.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 94676
+ },
+ {
+  "plik": "028_1795776956_MtGKSuqgq1GiKRDtMfMm.mp3",
+  "history_item_id": "MtGKSuqgq1GiKRDtMfMm",
+  "date_unix": 1795776956,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 111,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[focused, professional, without looking up from the tablet] Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 82137
+ },
+ {
+  "plik": "029_1795776957_57JEQiXjwcj92goQxah3.mp3",
+  "history_item_id": "57JEQiXjwcj92goQxah3",
+  "date_unix": 1795776957,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 332,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, then quietly ominous] Marta kiwa głową. Normalna środa. [pause] Na biurku Marty, między raportami i kubkiem, żółta teczka w twardej okładce. Leży płasko, zakryta papierami. [slower, low] Widz ją widzi przez chwilę. Nie wie jeszcze, co to. [pause] Marta odkłada teczkę do szafy. Zamyka. Bierze raport od Tomka. Normalna środa.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 372619
+ },
+ {
+  "plik": "030_1795776968_tPchUh1XZ1VlSF13Xutz.mp3",
+  "history_item_id": "tPchUh1XZ1VlSF13Xutz",
+  "date_unix": 1795776968,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 67,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[unbothered, light shrug in the voice] Nic pilnego. Normalna środa.",
+    "voice_id": "Felxk19qinu917ocW9Ma",
+    "voice_name": "Maciej – Calm and Natural"
+   }
+  ],
+  "text": null,
+  "rozmiar": 58731
+ },
+ {
+  "plik": "031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+  "history_item_id": "f0UqNzqYf8HyC83PXKbC",
+  "date_unix": 1795776973,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 33,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[puzzled, genuinely confused] Co?",
+    "voice_id": "Felxk19qinu917ocW9Ma",
+    "voice_name": "Maciej – Calm and Natural"
+   }
+  ],
+  "text": null,
+  "rozmiar": 33236
+ },
+ {
+  "plik": "032_1795776974_2owt0vHiW2cNVJVDcX7T.mp3",
+  "history_item_id": "2owt0vHiW2cNVJVDcX7T",
+  "date_unix": 1795776974,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 93,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[quiet, flat, with a hint of unease] Normalna środa. [pause] Marta wraca do swoich monitorów.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 88407
+ },
+ {
+  "plik": "033_1795782938_TH3VEN50RkOz7B1auQrf.mp3",
+  "history_item_id": "TH3VEN50RkOz7B1auQrf",
+  "date_unix": 1795782938,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 56,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[warm, decisive, with a smile] W takim razie, zaczynamy.",
+    "voice_id": "jGk1sjruA9wQTyWDbhL9",
+    "voice_name": "Matt – Deep & Calm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 53716
+ },
+ {
+  "plik": "034_1795782939_AxcWNpj2bicVpiZeEwuh.mp3",
+  "history_item_id": "AxcWNpj2bicVpiZeEwuh",
+  "date_unix": 1795782939,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 133,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, proud but modest, slight Norwegian accent] Uczyłam się rok przed przyjazdem. Słowniki, kursy. [firmly] Wiedziałam, że tu jadę.",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 106379
+ },
+ {
+  "plik": "035_1795782939_WYG5OlGBkmP0qH4JtRHM.mp3",
+  "history_item_id": "WYG5OlGBkmP0qH4JtRHM",
+  "date_unix": 1795782939,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 107,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[soft, thoughtful] Dąbrowski kiwa głową. Coś w jego twarzy, nie ocena. [pause] Bardziej... zainteresowanie.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 142323
+ },
+ {
+  "plik": "036_1795782941_qbR1zaKSHbOnZrItu4jk.mp3",
+  "history_item_id": "qbR1zaKSHbOnZrItu4jk",
+  "date_unix": 1795782941,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 74,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[dry, amused, welcoming] Doktorem. Jeszcze nie profesorem. [warmly] Wejdź.",
+    "voice_id": "jGk1sjruA9wQTyWDbhL9",
+    "voice_name": "Matt – Deep & Calm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 77958
+ },
+ {
+  "plik": "037_1795782942_SqYxswpn1mk9xEOsveEG.mp3",
+  "history_item_id": "SqYxswpn1mk9xEOsveEG",
+  "date_unix": 1795782942,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 114,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[polite, shy, a little uncertain, slight Norwegian accent] Przepraszam... gabinet profesora Dąbrowskiego? Numer...",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 89660
+ },
+ {
+  "plik": "038_1795782943_zZNsuTE98FNDZTXA7n7m.mp3",
+  "history_item_id": "zZNsuTE98FNDZTXA7n7m",
+  "date_unix": 1795782943,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 101,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, quiet, tender] Siada przy biurku. Vera siada naprzeciwko. Wyjmuje notatnik. [pause] Zaczynają.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 128113
+ },
+ {
+  "plik": "039_1795782946_9KGMeoGAErUv46AjGiR6.mp3",
+  "history_item_id": "9KGMeoGAErUv46AjGiR6",
+  "date_unix": 1795782946,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 176,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, warm, wry] Wchodzi. Gabinet. Książki wszędzie, wydruki, tablice z równaniami. Na biurku kawa, segregatory i coś, co wygląda jak trzy niedokończone artykuły jednocześnie.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 205017
+ },
+ {
+  "plik": "040_1795782949_JgpnONtxdPR9GMelgc2g.mp3",
+  "history_item_id": "JgpnONtxdPR9GMelgc2g",
+  "date_unix": 1795782949,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 315,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, warm, nostalgic, unhurried] Korytarz Wydziału Biologii UW, gabinet Dąbrowskiego. Przeszłość. [pause] Vera, dwadzieścia cztery lata, jasna, z nieśmiałą pewnością kogoś, kto jest mądry i wie o tym, ale jest w nowym miejscu. Duży plecak, mapa kampusu w ręce. [gently] Lekki akcent, kiedy pyta o drogę po polsku.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 337928
+ },
+ {
+  "plik": "041_1795782950_UePv0087Q941YxQcLS5s.mp3",
+  "history_item_id": "UePv0087Q941YxQcLS5s",
+  "date_unix": 1795782950,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 171,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[polite, hesitant, slight Norwegian accent] Tak. Przyjechałam na... stypendium doktoranckie. Departament wirusologii. [unsure] Pan profesor... pan jest opiekunem naukowym?",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 159878
+ },
+ {
+  "plik": "042_1795782951_9L8vZ6FQw6xYQOXEQjhM.mp3",
+  "history_item_id": "9L8vZ6FQw6xYQOXEQjhM",
+  "date_unix": 1795782951,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 59,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[distracted, tired, casual, as if remembering] Vera Strand?",
+    "voice_id": "jGk1sjruA9wQTyWDbhL9",
+    "voice_name": "Matt – Deep & Calm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 71688
+ },
+ {
+  "plik": "043_1795782952_4Oyd1yhyPIxNnwHnRtD0.mp3",
+  "history_item_id": "4Oyd1yhyPIxNnwHnRtD0",
+  "date_unix": 1795782952,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 68,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[friendly, quick, in passing] Drugie piętro, w lewo, ostatnie drzwi.",
+    "voice_id": "F4S1QHSHuBfGEaPzx8aN",
+    "voice_name": "Ania"
+   }
+  ],
+  "text": null,
+  "rozmiar": 62911
+ },
+ {
+  "plik": "044_1795782952_myvazLOarjkmZ1fwSfGn.mp3",
+  "history_item_id": "myvazLOarjkmZ1fwSfGn",
+  "date_unix": 1795782952,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 91,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[grateful, warm, careful pronunciation, slight Norwegian accent] Dziękuję. Dziękuję bardzo.",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 64165
+ },
+ {
+  "plik": "045_1795782956_t8AwcpfIeDRE0LQS2UTy.mp3",
+  "history_item_id": "t8AwcpfIeDRE0LQS2UTy",
+  "date_unix": 1795782956,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 74,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[impressed, light smile] Po polsku mówisz dobrze jak na pierwsze tygodnie.",
+    "voice_id": "jGk1sjruA9wQTyWDbhL9",
+    "voice_name": "Matt – Deep & Calm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 65419
+ },
+ {
+  "plik": "046_1795782959_V4s1JwppYkpxWFTjffjw.mp3",
+  "history_item_id": "V4s1JwppYkpxWFTjffjw",
+  "date_unix": 1795782959,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 65,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[composed, quietly determined, slight Norwegian accent] Rozumiem.",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 39923
+ },
+ {
+  "plik": "047_1795782963_8avC1Bq4JCn4e2OZnz3p.mp3",
+  "history_item_id": "8avC1Bq4JCn4e2OZnz3p",
+  "date_unix": 1795782963,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 154,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[professional, thoughtful, genuinely interested] Twój projekt doktorski, chromosom Y, mechanizmy selekcji. Czytałem propozycję. [pause] Ciekawe podejście.",
+    "voice_id": "jGk1sjruA9wQTyWDbhL9",
+    "voice_name": "Matt – Deep & Calm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 144831
+ },
+ {
+  "plik": "048_1795782970_0oKDRbBjLwjawRzqKM4L.mp3",
+  "history_item_id": "0oKDRbBjLwjawRzqKM4L",
+  "date_unix": 1795782970,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 52,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[quiet, relieved, slight Norwegian accent] Dziękuję.",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 39923
+ },
+ {
+  "plik": "049_1795782979_Zw1zmrYntr3J3HLQtCJW.mp3",
+  "history_item_id": "Zw1zmrYntr3J3HLQtCJW",
+  "date_unix": 1795782979,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 217,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[candid, matter-of-fact, a little blunt but kind] Mówię ciekawe, bo jest niekonwencjonalne, nie dlatego, że jest łatwe do obrony. W Polsce recenzenci są konserwatywni. [serious] Będziesz musiała uzasadniać każdy krok.",
+    "voice_id": "jGk1sjruA9wQTyWDbhL9",
+    "voice_name": "Matt – Deep & Calm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 170327
+ },
+ {
+  "plik": "050_1795783016_bgmNl17zlr5YGkEh4dai.mp3",
+  "history_item_id": "bgmNl17zlr5YGkEh4dai",
+  "date_unix": 1795783016,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 252,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, observant] Idzie. Zatrzymuje się przed drzwiami. Puka. [pause] Otwiera Marek Dąbrowski, trzydzieści lat, nieogolony, w za dużej bluzie, z kawą w ręce. Widzi ją. [with a hint of humor] Przez sekundę wygląda, jakby zapomniał, że ktoś miał przyjść.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 259770
+ },
+ {
+  "plik": "051_1795783031_xO8Pp8NVbv3dDXkOoPU1.mp3",
+  "history_item_id": "xO8Pp8NVbv3dDXkOoPU1",
+  "date_unix": 1795783031,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 103,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[flat, neutral, polite, matter-of-fact, no emotion, slight Norwegian accent] Dziękuję. Dziękuję bardzo.",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 54970
+ },
+ {
+  "plik": "052_1795783076_3YVVd5AP2Ku8IehvpiR4.mp3",
+  "history_item_id": "3YVVd5AP2Ku8IehvpiR4",
+  "date_unix": 1795783076,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 133,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[flat, neutral, polite, matter-of-fact, speaking Polish with a clear Norwegian accent, foreign intonation] Dziękuję. Dziękuję bardzo.",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 57478
+ },
+ {
+  "plik": "053_1795783077_TZ1qA2Y7Kngj6hnuxC8p.mp3",
+  "history_item_id": "TZ1qA2Y7Kngj6hnuxC8p",
+  "date_unix": 1795783077,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 156,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[polite, shy, a little uncertain, speaking Polish with a clear Norwegian accent, foreign intonation] Przepraszam... gabinet profesora Dąbrowskiego? Numer...",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 89660
+ },
+ {
+  "plik": "054_1795783078_9UjGKbFeH3foTWLWBvi7.mp3",
+  "history_item_id": "9UjGKbFeH3foTWLWBvi7",
+  "date_unix": 1795783078,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 213,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[polite, hesitant, speaking Polish with a clear Norwegian accent, foreign intonation] Tak. Przyjechałam na... stypendium doktoranckie. Departament wirusologii. [unsure] Pan profesor... pan jest opiekunem naukowym?",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 162803
+ },
+ {
+  "plik": "055_1795783085_2JNKfh50XYZsGnrrWdzw.mp3",
+  "history_item_id": "2JNKfh50XYZsGnrrWdzw",
+  "date_unix": 1795783085,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 175,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, proud but modest, speaking Polish with a clear Norwegian accent, foreign intonation] Uczyłam się rok przed przyjazdem. Słowniki, kursy. [firmly] Wiedziałam, że tu jadę.",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 106379
+ },
+ {
+  "plik": "056_1795783089_7TbWdUChE9luP5HW6M8l.mp3",
+  "history_item_id": "7TbWdUChE9luP5HW6M8l",
+  "date_unix": 1795783089,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 94,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[quiet, relieved, speaking Polish with a clear Norwegian accent, foreign intonation] Dziękuję.",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 36998
+ },
+ {
+  "plik": "057_1795783089_JPxvq1pWqpX1KiizU1gE.mp3",
+  "history_item_id": "JPxvq1pWqpX1KiizU1gE",
+  "date_unix": 1795783089,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 107,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[composed, quietly determined, speaking Polish with a clear Norwegian accent, foreign intonation] Rozumiem.",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 36998
+ },
+ {
+  "plik": "058_1795783149_ayobMyNAaT87k97wCc8f.mp3",
+  "history_item_id": "ayobMyNAaT87k97wCc8f",
+  "date_unix": 1795783149,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 118,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, warm but restrained, professional, a professor speaking to a student, matter-of-fact] W takim razie, zaczynamy.",
+    "voice_id": "jGk1sjruA9wQTyWDbhL9",
+    "voice_name": "Matt – Deep & Calm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 54970
+ },
+ {
+  "plik": "059_1795783217_W9Ik5KHOMApf0iOdoavn.mp3",
+  "history_item_id": "W9Ik5KHOMApf0iOdoavn",
+  "date_unix": 1795783217,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 210,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[polite, hesitant, speaking Polish with a clear German accent, foreign intonation] Tak. Przyjechałam na... stypendium doktoranckie. Departament wirusologii. [unsure] Pan profesor... pan jest opiekunem naukowym?",
+    "voice_id": "C8ZVSJxcymeT86xT429O",
+    "voice_name": "Luiza - Crisp, Rich and Expressive"
+   }
+  ],
+  "text": null,
+  "rozmiar": 166565
+ },
+ {
+  "plik": "060_1795783516_hFUTLxHU57Qt3MCBx2sd.mp3",
+  "history_item_id": "hFUTLxHU57Qt3MCBx2sd",
+  "date_unix": 1795783516,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 180,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[low, flat, chilling, slow] Otwiera fiolkę. Praca trwa krótko. [pause] Zamknięta. Skończone. [pause] Wychodzi. Kamera zostaje przy pustym boksie. [pause, slower] Fiolka jest pusta.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 211287
+ },
+ {
+  "plik": "061_1795783517_m7CVvVyIlVQzoqWRkoqP.mp3",
+  "history_item_id": "m7CVvVyIlVQzoqWRkoqP",
+  "date_unix": 1795783517,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 190,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[low, flat, deliberate] Vera odwraca się do kamery przemysłowej w rogu. Wyjmuje z kieszeni żółtą karteczkę samoprzylepną. Zasłania obiektyw. [pause] Dokładnie. Bez pośpiechu. Wraca do boksu.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 206271
+ },
+ {
+  "plik": "062_1795783518_gCyVyPrj1AgJSZovZFd2.mp3",
+  "history_item_id": "gCyVyPrj1AgJSZovZFd2",
+  "date_unix": 1795783518,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 267,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[cold, flat, hushed, clinical] Laboratorium Biosafety Level 4, Oslo. Teraźniejszość. [pause] T minus czternaście dni. [pause] Pierwsze zimne ujęcie w całym odcinku. Barwa spada natychmiast. Fluorescencja, czerń, biel. Cisza zamiast miejskiego hałasu. Szum wentylacji.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 319956
+ },
+ {
+  "plik": "063_1795783532_DB347FIHRBTvlc2qVXLi.mp3",
+  "history_item_id": "DB347FIHRBTvlc2qVXLi",
+  "date_unix": 1795783532,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 454,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[low, slow, controlled, quietly ominous] Vera Strand, sześćdziesiąt cztery lata, stoi przy boksie laminarnym w kombinezonie P3. Przed nią na blacie fiolka z bezbarwnym płynem. [pause] Vera patrzy na nią długo. Nie z wahaniem. [slower] Z czymś w rodzaju spokoju osoby, która po bardzo wielu latach doszła tam, gdzie chciała dojść. [pause] Na ścianie jedyny odręcznie napisany element pośród wydruków naukowych, krzywa wzrostu. Napis pod nią. [pause] Adam.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 476273
+ },
+ {
+  "plik": "064_1795783536_yYbe00yNBZks231aknVN.mp3",
+  "history_item_id": "yYbe00yNBZks231aknVN",
+  "date_unix": 1795783536,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 104,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[very quiet, flat, calm, exhausted, final, speaking Polish with a clear German accent] Już po wszystkim.",
+    "voice_id": "6BJSwM3QRbAChpMT6OLF",
+    "voice_name": "Irene wise and confident"
+   }
+  ],
+  "text": null,
+  "rozmiar": 43685
+ },
+ {
+  "plik": "065_1795799783_s8QRHqnP6fyaItZACCK4.mp3",
+  "history_item_id": "s8QRHqnP6fyaItZACCK4",
+  "date_unix": 1795799783,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 54,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[dry, matter-of-fact, a hint of amusement] Wiem o tym.",
+    "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+    "voice_name": "Kinga – Warm & Energetic Polish Voice"
+   }
+  ],
+  "text": null,
+  "rozmiar": 60403
+ },
+ {
+  "plik": "066_1795799783_yas3gTw5ptBMT7qemrEr.mp3",
+  "history_item_id": "yas3gTw5ptBMT7qemrEr",
+  "date_unix": 1795799783,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 57,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[warm, grateful, light smile, in passing] Kochana jesteś.",
+    "voice_id": "ihTsqWCgsTDbANOCuZD2",
+    "voice_name": "Jarosław - Naturalny i stanowczy"
+   }
+  ],
+  "text": null,
+  "rozmiar": 39923
+ },
+ {
+  "plik": "067_1795799784_8eKq3DHhQyYtkQZcFyfd.mp3",
+  "history_item_id": "8eKq3DHhQyYtkQZcFyfd",
+  "date_unix": 1795799784,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 72,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[brisk, dry, affectionate, without stopping] Wiem. Jest zupa w termosie.",
+    "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+    "voice_name": "Kinga – Warm & Energetic Polish Voice"
+   }
+  ],
+  "text": null,
+  "rozmiar": 56224
+ },
+ {
+  "plik": "068_1795799784_w3CzYHQd8aJa0ramd5r3.mp3",
+  "history_item_id": "w3CzYHQd8aJa0ramd5r3",
+  "date_unix": 1795799784,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 88,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[hurried, tired, warm, in passing] Obiad odpada. Mam operację o czternastej i raport po.",
+    "voice_id": "ihTsqWCgsTDbANOCuZD2",
+    "voice_name": "Jarosław - Naturalny i stanowczy"
+   }
+  ],
+  "text": null,
+  "rozmiar": 70434
+ },
+ {
+  "plik": "069_1795799789_IJ5fgK8fOCEJ94oUF96p.mp3",
+  "history_item_id": "IJ5fgK8fOCEJ94oUF96p",
+  "date_unix": 1795799789,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 359,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, observant, brisk] Szpital Bielański, Oddział Chorób Zakaźnych. Ranek. [pause] T minus dziewięć dni. [pause] Szpital działa pełną parą. Hałas, ruch. Aga Bryk idzie korytarzem z wynikami, czyta w ruchu. Trzydzieści cztery lata. Krótkie włosy, twarz skupiona, krok pewny. Przy wejściu do sali Paweł, chirurg, z grupą studentów. Mija ją w przeciwną stronę.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 382650
+ },
+ {
+  "plik": "070_1795799793_avRAXNF7GmtYHEta6yR0.mp3",
+  "history_item_id": "avRAXNF7GmtYHEta6yR0",
+  "date_unix": 1795799793,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 289,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, flat, observant] Mijają się. Żadne nie patrzy drugiemu w oczy, nie kłótnia, małżeństwo po kilku latach szpitalnych dyżurów. [pause] Aga wchodzi do sali. Przy łóżku mężczyzna, około czterdziestu pięciu lat. Gorączka. Dziwna symetryczna wysypka wzdłuż szyi. Pielęgniarka Joanna czeka.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 323718
+ },
+ {
+  "plik": "071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3",
+  "history_item_id": "SxFLBAt7TKDcQxSntgOv",
+  "date_unix": 1795799794,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 26,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[quiet, grave, short] Tak.",
+    "voice_id": "NOWYzprzTwfZQqU76pBX",
+    "voice_name": "Klara PRO"
+   }
+  ],
+  "text": null,
+  "rozmiar": 33236
+ },
+ {
+  "plik": "072_1795799798_A8cODRyvp7oSukyLVM7G.mp3",
+  "history_item_id": "A8cODRyvp7oSukyLVM7G",
+  "date_unix": 1795799798,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 136,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[professional, concerned, measured] Wczoraj wieczór. Doktor Bryk, mamy podobny przypadek w sali ósmej. I jeden na izbie przyjęć od rana.",
+    "voice_id": "NOWYzprzTwfZQqU76pBX",
+    "voice_name": "Klara PRO"
+   }
+  ],
+  "text": null,
+  "rozmiar": 129367
+ },
+ {
+  "plik": "073_1795799801_bRxC2HOJyKNTA93fDD5B.mp3",
+  "history_item_id": "bRxC2HOJyKNTA93fDD5B",
+  "date_unix": 1795799801,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 98,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[firm, clinical, controlled] Zgłoś do nadzoru epidemicznego. I zbierz wymazy od wszystkich trzech.",
+    "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+    "voice_name": "Kinga – Warm & Energetic Polish Voice"
+   }
+  ],
+  "text": null,
+  "rozmiar": 89660
+ },
+ {
+  "plik": "074_1795799807_F38ejXwvpt311fFKJkg1.mp3",
+  "history_item_id": "F38ejXwvpt311fFKJkg1",
+  "date_unix": 1795799807,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 48,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[alert, controlled, clinical] Wszyscy mężczyźni?",
+    "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+    "voice_name": "Kinga – Warm & Energetic Polish Voice"
+   }
+  ],
+  "text": null,
+  "rozmiar": 43685
+ },
+ {
+  "plik": "075_1795799808_S4c33OwwmhSY8P5D2TZX.mp3",
+  "history_item_id": "S4c33OwwmhSY8P5D2TZX",
+  "date_unix": 1795799808,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 174,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[low, slow, focused] Aga patrzy na wysypkę. Palcem w rękawiczce przesuwa wzdłuż linii zmian skóry. Jej twarz, skupienie kliniczne. [pause] Nie strach. Rozpoznawanie anomalii.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 207525
+ },
+ {
+  "plik": "076_1795799808_YUblRv8sNgSODdEgEIR6.mp3",
+  "history_item_id": "YUblRv8sNgSODdEgEIR6",
+  "date_unix": 1795799808,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 64,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[quiet, honest, steady] Nie wiem jeszcze. [pause] Dlatego pytam.",
+    "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+    "voice_name": "Kinga – Warm & Energetic Polish Voice"
+   }
+  ],
+  "text": null,
+  "rozmiar": 69180
+ },
+ {
+  "plik": "077_1795799812_tG9A0eI8R9BL5Iq4X2li.mp3",
+  "history_item_id": "tG9A0eI8R9BL5Iq4X2li",
+  "date_unix": 1795799812,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 84,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[efficient, then uneasy] Już zleciłam. [hesitant] Doktor, myśli pani, że to poważne?",
+    "voice_id": "NOWYzprzTwfZQqU76pBX",
+    "voice_name": "Klara PRO"
+   }
+  ],
+  "text": null,
+  "rozmiar": 85899
+ },
+ {
+  "plik": "078_1795799813_esa3NF3b35qHQJfwfZLB.mp3",
+  "history_item_id": "esa3NF3b35qHQJfwfZLB",
+  "date_unix": 1795799813,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 57,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[professional, focused, calm] Kiedy pojawiła się wysypka?",
+    "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+    "voice_name": "Kinga – Warm & Energetic Polish Voice"
+   }
+  ],
+  "text": null,
+  "rozmiar": 48700
+ },
+ {
+  "plik": "079_1795800169_DUj0AFdoXlBRDl2S1HU8.mp3",
+  "history_item_id": "DUj0AFdoXlBRDl2S1HU8",
+  "date_unix": 1795800169,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 50,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[warm, attentive, a little amused] Tej w Zachęcie?",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 41177
+ },
+ {
+  "plik": "080_1795800169_adMOecRvmSYhcBhAOlJj.mp3",
+  "history_item_id": "adMOecRvmSYhcBhAOlJj",
+  "date_unix": 1795800169,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 50,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[quiet, slow, flat] Krótka cisza po stronie Marty.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 61657
+ },
+ {
+  "plik": "081_1795800170_sxfHPfG3njPSF8gdpicQ.mp3",
+  "history_item_id": "sxfHPfG3njPSF8gdpicQ",
+  "date_unix": 1795800170,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 149,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[enthusiastic, then lightly thoughtful, over the phone] Tak. I jest jeden obraz, ten wielki z wodospadem, i Michał powiedział, że mu przypomina tatę.",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 118918
+ },
+ {
+  "plik": "082_1795800171_nCD03pNgHmVdHMalwDuo.mp3",
+  "history_item_id": "nCD03pNgHmVdHMalwDuo",
+  "date_unix": 1795800171,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 167,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, neutral, focused] Centrum PSE, popołudnie. T minus dziewięć dni. [pause] Marta przy konsolach. Telebimy spokojne. Rozmawia przez słuchawki z Marcinem w terenie.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 192060
+ },
+ {
+  "plik": "083_1795800179_iirOc7kt3pJEIj0bWabb.mp3",
+  "history_item_id": "iirOc7kt3pJEIj0bWabb",
+  "date_unix": 1795800179,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 54,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, flat] Telefon na biurku. Wyświetlacz. Karolina.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 75450
+ },
+ {
+  "plik": "084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3",
+  "history_item_id": "F4u3RAU12W9AuY4nTPpJ",
+  "date_unix": 1795800180,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 98,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[soft, steady, tender but guarded, composed] Tak. Idź oglądać wystawę. [pause] Dobranoc, kochanie.",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 85899
+ },
+ {
+  "plik": "085_1795800180_QBrx0BLJ7UoB64g0G1Pe.mp3",
+  "history_item_id": "QBrx0BLJ7UoB64g0G1Pe",
+  "date_unix": 1795800180,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 177,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[professional, practical, over a radio headset, slightly outdoors] Izolacja wygląda na R-siedemnaście, jak myśleliśmy. Mogę naprawić, ale potrzebuję zgody na odłączenie czasowe.",
+    "voice_id": "4uhvFPkbY1bS6SM5NREF",
+    "voice_name": "Liam - Warm & Articulate"
+   }
+  ],
+  "text": null,
+  "rozmiar": 131874
+ },
+ {
+  "plik": "086_1795800183_jmSyFZaWKgFI9X7ASWP9.mp3",
+  "history_item_id": "jmSyFZaWKgFI9X7ASWP9",
+  "date_unix": 1795800183,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 337,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[professional, steady, composed news anchor tone, concern held under control] Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne posiedzenie w Genewie. Temat. [pause] Niezidentyfikowane zachorowania wśród mężczyzn w Niemczech, Francji i Skandynawii. Rzecznik WHO zapewnił, że sytuacja jest monitorowana i nie ma podstaw do niepokoju.",
+    "voice_id": "ITNQJp1lNjWbRXyrydj4",
+    "voice_name": "Melania PL - Warm, clear & professional"
+   }
+  ],
+  "text": null,
+  "rozmiar": 289445
+ },
+ {
+  "plik": "087_1795800184_yNCbX3TLBfJkuG716YJm.mp3",
+  "history_item_id": "yNCbX3TLBfJkuG716YJm",
+  "date_unix": 1795800184,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 147,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[flat, neutral, controlled] Kadr telewizyjny. Ton profesjonalny. [pause] Zarządzany niepokój. [pause] Studio informacyjne. Prezenterka przy biurku.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 156116
+ },
+ {
+  "plik": "088_1795800185_TRU9Yd673753sdsHcL9l.mp3",
+  "history_item_id": "TRU9Yd673753sdsHcL9l",
+  "date_unix": 1795800185,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 377,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[low, quiet, reflective] Rozłączenie. Marta patrzy przez chwilę przed siebie. Potem wraca do monitorów. [pause] Ale ta chwila została. Widz to widział. [pause] Na chwilę przed powrotem do pracy Marta odblokowuje drugi telefon, prywatny. Pisze krótką wiadomość. [pause] Aga, jutro możesz pogadać? Przepraszam, że znowu o złej porze. M. [pause] Chowa telefon. Wraca do monitorów.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 417340
+ },
+ {
+  "plik": "089_1795800187_ALav1qmrEMc9xwPdiETi.mp3",
+  "history_item_id": "ALav1qmrEMc9xwPdiETi",
+  "date_unix": 1795800187,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 64,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[warm, softened, a mother switching from work mode] Hej. Co tam?",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 51208
+ },
+ {
+  "plik": "090_1795800191_GZozteWPZpuWCjbtSZKU.mp3",
+  "history_item_id": "GZozteWPZpuWCjbtSZKU",
+  "date_unix": 1795800191,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 183,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, flat, slightly ironic] Pasek na dole. WHO, posiedzenie kryzysowe. [pause] Prezenterka przechodzi do następnego tematu. Gospodarka. Wybory lokalne w Austrii. [pause] Normalność.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 207525
+ },
+ {
+  "plik": "091_1795800193_B6YCwMNVFJy3ntNMuodw.mp3",
+  "history_item_id": "B6YCwMNVFJy3ntNMuodw",
+  "date_unix": 1795800193,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 113,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[cheerful, lively, over the phone, young and relaxed] Mamo, byliśmy z Michałem na tej wystawie, o której mówiłam.",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 72942
+ },
+ {
+  "plik": "092_1795800193_u4glfqDuN9gkcoGVnWwf.mp3",
+  "history_item_id": "u4glfqDuN9gkcoGVnWwf",
+  "date_unix": 1795800193,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 97,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[unsure, gentle, concerned, over the phone] Nie wiem. Może trochę. [pause] Mamo, wszystko dobrze?",
+    "voice_id": "AwWFxYalAvioLDuxV9WV",
+    "voice_name": "Natalia - Nice & Friendly"
+   }
+  ],
+  "text": null,
+  "rozmiar": 98438
+ },
+ {
+  "plik": "093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3",
+  "history_item_id": "lLXPIVe5mn6EXn8KDrwU",
+  "date_unix": 1795800199,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 70,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[controlled, careful, hiding emotion, quietly tight] I co? Przypomina?",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 51208
+ },
+ {
+  "plik": "094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3",
+  "history_item_id": "LGAjeUktkHHq6PLfrjEH",
+  "date_unix": 1795800219,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 91,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[focused, calm, decisive, businesslike] Daj mi pół godziny. Sprawdzę obciążenie na odcinku.",
+    "voice_id": "ldzFbnOs5w23MLcNBXQx",
+    "voice_name": "Alicja"
+   }
+  ],
+  "text": null,
+  "rozmiar": 72942
+ },
+ {
+  "plik": "095_1795800398_TrWDYRmYrhxdCQsc5QBA.mp3",
+  "history_item_id": "TrWDYRmYrhxdCQsc5QBA",
+  "date_unix": 1795800398,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 74,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[quiet, gentle, careful, a mother hiding her pain, warm] I co? Przypomina?",
+    "voice_id": "aAY9hMI6VU335JUszdRs",
+    "voice_name": "Aleksandra AGK - Calm & Warm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 82137
+ },
+ {
+  "plik": "096_1795800398_YuHeSiklWd5QtIkpGYiu.mp3",
+  "history_item_id": "YuHeSiklWd5QtIkpGYiu",
+  "date_unix": 1795800398,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 57,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[warm, loving, attentive, gently smiling] Tej w Zachęcie?",
+    "voice_id": "aAY9hMI6VU335JUszdRs",
+    "voice_name": "Aleksandra AGK - Calm & Warm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 43685
+ },
+ {
+  "plik": "097_1795800398_ZFNT3NlnoxN1kOUwh0WW.mp3",
+  "history_item_id": "ZFNT3NlnoxN1kOUwh0WW",
+  "date_unix": 1795800398,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 109,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[tender, loving mother, warm smile in the voice, softly relieved to hear her daughter] Hej, kochanie. Co tam?",
+    "voice_id": "aAY9hMI6VU335JUszdRs",
+    "voice_name": "Aleksandra AGK - Calm & Warm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 56224
+ },
+ {
+  "plik": "098_1795800398_aGUpITmjjd3jBHQhK7pE.mp3",
+  "history_item_id": "aGUpITmjjd3jBHQhK7pE",
+  "date_unix": 1795800398,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 100,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[focused, calm, decisive, businesslike but warm] Daj mi pół godziny. Sprawdzę obciążenie na odcinku.",
+    "voice_id": "aAY9hMI6VU335JUszdRs",
+    "voice_name": "Aleksandra AGK - Calm & Warm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 72942
+ },
+ {
+  "plik": "099_1795800399_Xznan4M9XdCwkFYGKzHy.mp3",
+  "history_item_id": "Xznan4M9XdCwkFYGKzHy",
+  "date_unix": 1795800399,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 103,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[very soft, loving, holding back emotion, tender] Tak. Idź oglądać wystawę. [pause] Dobranoc, kochanie.",
+    "voice_id": "aAY9hMI6VU335JUszdRs",
+    "voice_name": "Aleksandra AGK - Calm & Warm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 89660
+ },
+ {
+  "plik": "100_1796461042_XWlqlqoSwDR5dprJdnGD.mp3",
+  "history_item_id": "XWlqlqoSwDR5dprJdnGD",
+  "date_unix": 1796461042,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 74,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[quiet, gentle, careful, a mother hiding her pain, warm] I co, przypomina?",
+    "voice_id": "aAY9hMI6VU335JUszdRs",
+    "voice_name": "Aleksandra AGK - Calm & Warm"
+   }
+  ],
+  "text": null,
+  "rozmiar": 48700
+ },
+ {
+  "plik": "101_1796461532_EN8jPpB2cvGTDdQtZdjQ.mp3",
+  "history_item_id": "EN8jPpB2cvGTDdQtZdjQ",
+  "date_unix": 1796461532,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 188,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, flat, slightly ironic] Pasek na dole. /ˈvuxaɔ/, posiedzenie kryzysowe. [pause] Prezenterka przechodzi do następnego tematu. Gospodarka. Wybory lokalne w Austrii. [pause] Normalność.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 198330
+ },
+ {
+  "plik": "102_1796461534_RdfU0b8T5CiF4aVcFS5L.mp3",
+  "history_item_id": "RdfU0b8T5CiF4aVcFS5L",
+  "date_unix": 1796461534,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 342,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[professional, steady, composed news anchor tone, concern held under control] Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne posiedzenie w Genewie. Temat. [pause] Niezidentyfikowane zachorowania wśród mężczyzn w Niemczech, Francji i Skandynawii. Rzecznik /ˈvuxaɔ/ zapewnił, że sytuacja jest monitorowana i nie ma podstaw do niepokoju.",
+    "voice_id": "ITNQJp1lNjWbRXyrydj4",
+    "voice_name": "Melania PL - Warm, clear & professional"
+   }
+  ],
+  "text": null,
+  "rozmiar": 291953
+ },
+ {
+  "plik": "103_1796462216_sSifF1fGeKOLshm1Y9g3.mp3",
+  "history_item_id": "sSifF1fGeKOLshm1Y9g3",
+  "date_unix": 1796462216,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 187,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[calm, flat, slightly ironic] Pasek na dole. Wu Ha O, posiedzenie kryzysowe. [pause] Prezenterka przechodzi do następnego tematu. Gospodarka. Wybory lokalne w Austrii. [pause] Normalność.",
+    "voice_id": "4sTkAZ73VySRfc1SEE97",
+    "voice_name": "Warsaw Raw - Polish Narrator"
+   }
+  ],
+  "text": null,
+  "rozmiar": 195822
+ },
+ {
+  "plik": "104_1796462217_PQw4j7YWyRPYDj4mf6uC.mp3",
+  "history_item_id": "PQw4j7YWyRPYDj4mf6uC",
+  "date_unix": 1796462217,
+  "model_id": "eleven_v4",
+  "source": "Flows",
+  "voice_id": null,
+  "voice_name": null,
+  "znaki": 341,
+  "settings": {
+   "stability": 0.5
+  },
+  "dialogue": [
+   {
+    "text": "[professional, steady, composed news anchor tone, concern held under control] Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne posiedzenie w Genewie. Temat. [pause] Niezidentyfikowane zachorowania wśród mężczyzn w Niemczech, Francji i Skandynawii. Rzecznik Wu Ha O zapewnił, że sytuacja jest monitorowana i nie ma podstaw do niepokoju.",
+    "voice_id": "ITNQJp1lNjWbRXyrydj4",
+    "voice_name": "Melania PL - Warm, clear & professional"
+   }
+  ],
+  "text": null,
+  "rozmiar": 293207
+ }
+]
