@@ -8,5 +8,7 @@
 | 2026-12-06 | Scena 4: D1 lustro referencji sali — TAK; D2 rękawiczki jasnoniebieskie, studenci wg propozycji z karty; D3 Aga zdejmuje rękawiczki (poza kadrem w UJ5-14, wychodzi z gołymi dłońmi); D4 wysypka jako dwa klipy (UJ5-12a detal + UJ5-12b twarz) | KARTY_UJEC_scena4.md |
 | 2026-12-06 | Scena 4: zmiana kwestii E01-S04-004 „Wiem o tym.” na „Ty też.” (z uśmiechem, żona do męża); przerwa po „Kochana jesteś.” skrócona do ok. 0,7 s; reszta audio przyjęta | KARTY_UJEC_scena4.md, media/scena4/audio |
 | 2026-12-06 | Scena 4: audio zaakceptowane („Teraz jest super, brzmi naturalnie”) — przerwy między kwestiami 0,6–0,8 s, montaż 66,2 s (`media/scena4/audio/zloz_podglad_audio_scena4.py`) | KARTY_UJEC_scena4.md, media/scena4/audio |
+| 2026-12-06 | Scena 4: tło — A) ciche tło oddziału (korytarz ×0,8, sala przytłumiona ×0,25, monitor); obrazy przygotowawcze — A) zaakceptowane wszystkie; napis „T MINUS 9 DNI” — A) w montażu na początku (pierwsze ujęcie korytarza, ok. 2 s) | KARTY_UJEC_scena4.md |
+| 2026-12-06 | Kolejność odcinka (Q-08): A) scena 2 → blok P1 → scena 3 (zgodnie ze scenariuszem); plik scen 2+3 bez P1 jest roboczy | UJ04_scena3.md Q-08, montaż E01 |
 
 Akceptacja obejmuje zmiany opisane w sekcji 0 każdej karty. Pytania z sekcji 5 (warianty A/B, brakujące referencje, odsłuchy, zgoda na wizerunek dziecka, język nagrań) pozostają otwarte do osobnej decyzji. Nie jest to zgoda na płatne generowanie.

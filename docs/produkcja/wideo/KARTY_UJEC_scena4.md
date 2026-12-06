@@ -466,3 +466,7 @@ i badanie wysypki (8,2 s). Uwaga dla wideo: części ujęć po kwestii (np. UJ5-
 nie wejdą do montażu — sprawdzić ciągłość kartek na cięciu UJ5-06 → UJ5-06b.
 
 **Audio sceny 4 zaakceptowane przez właściciela (2026-12-06): „Teraz jest super, brzmi naturalnie.”**
+
+**Decyzje ABC (2026-12-06):** tło A) ciche tło oddziału (wersja `S4_podglad_audio_cala_scena_z_tlem.mp3`); obrazy
+przygotowawcze A) zaakceptowane; napis „T MINUS 9 DNI” A) w montażu na początku, na UJ5-01 (ok. 2 s, jak w scenie 3).
+Kolejność odcinka: scena 2 → P1 → scena 3 (Q-08 A).
