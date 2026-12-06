@@ -10,13 +10,13 @@
   "quality": "draft",
   "style": "ANIME",
   "mode": "first_frame",
-  "spec_hash": "1454c86f4ae6810e18f9fd8b68e79c52232b8d1348b53fcea8567a30f2ed816d",
+  "spec_hash": "0a7dd162ff957e181a78c00314a2d4e6cc0d3af3d6238385ca6c096fe690526c",
   "params": {
     "model": "dreamina-seedance-2-5-flash-261115",
     "content": [
       {
         "type": "text",
-        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH bed, the door on the LEFT wall and the people for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Hospital room: door on the LEFT wall, bed with light blue sheets in the middle with its head at the far wall, blue chair at the head of the bed on the left, window on the RIGHT wall. No monitor visible. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. Joanna (nurse, 40+): dark brown hair in a low bun with a few loose strands, light blue nurse tunic with a round collar and buttons, short sleeves, light blue trousers, white clogs; hands clasped in front of her. The patient (about 45): grey tousled hair, grey stubble, flushed cheeks, tired half-closed eyes, cream-white hospital gown tied at the neck, a SYMMETRICAL rash of small raised dull-red spots along BOTH sides of his neck exactly as in his reference; he lies on his back in the bed, never sits up, never speaks, mouth closed. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. Joanna stays standing at the RIGHT side of the bed by the window for the whole clip and never walks. Aga stands at the CLOSED door on the LEFT wall with her right gloved hand on the handle. Second by second: Speaking window 0.30 to 3.00: AGA turns her head over her shoulder towards Joanna and says quietly and honestly in Polish {Nie wiem jeszcze. Dlatego pytam.} (short pause between the two sentences); Joanna listens, mouth closed. 3.2-4.2 s Aga presses the handle and opens the door INTO the room. 4.2-5.6 s Aga steps out through the doorway into the bright corridor and disappears behind the door; she walks only through the open doorway, never through the wall. 5.6-6.6 s the door swings shut and is closed. 6.6-8.0 s silence: in the room only Joanna and the patient; Joanna looks at the closed door, mouth closed. The patient lies still, eyes half closed, mouth closed. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY THREE people while Aga is in the room, then EXACTLY TWO (Joanna and the patient) after she leaves; nobody else enters. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH bed, the door on the LEFT wall and the people for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Hospital room: door on the LEFT wall, bed with light blue sheets in the middle with its head at the far wall, blue chair at the head of the bed on the left, window on the RIGHT wall. No monitor visible. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. Joanna (nurse, 40+): dark brown hair in a low bun with a few loose strands, light blue nurse tunic with a round collar and buttons, short sleeves, light blue trousers, white clogs; hands clasped in front of her. The patient (about 45): grey tousled hair, grey stubble, flushed cheeks, tired half-closed eyes, cream-white hospital gown tied at the neck, a SYMMETRICAL rash of small raised dull-red spots along BOTH sides of his neck exactly as in his reference; he lies on his back in the bed, never sits up, never speaks, mouth closed. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. Joanna stays standing at the RIGHT side of the bed by the window for the whole clip and never walks. Aga stands at the CLOSED door on the LEFT wall with her right gloved hand on the handle. Second by second: Speaking window 0.30 to 3.00: AGA turns her head over her shoulder towards Joanna and says quietly and honestly in Polish {Nie wiem jeszcze. Dlatego pytam.} (short pause between the two sentences); Joanna listens, mouth closed. DOOR GEOMETRY: the door is hinged on its LEFT edge; the handle is on its RIGHT edge (the edge nearest Aga), exactly as in the first frame. 3.0-3.3 s Aga takes her right hand off the handle and grips the same handle with her LEFT gloved hand. 3.3-4.2 s with her LEFT hand she presses the handle and pulls the door open INTO the room; the door swings on its LEFT hinges towards the left wall, so the opening appears on the RIGHT side of the door frame, right next to Aga. 4.2-5.6 s Aga steps out through that opening on the RIGHT side of the frame into the bright corridor and disappears; she never passes the left (hinge) side and never walks through the wall. 5.6-6.6 s the door swings shut on its left hinges and is closed. 6.6-8.0 s silence: in the room only Joanna and the patient; Joanna looks at the closed door, mouth closed. The patient lies still, eyes half closed, mouth closed. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY THREE people while Aga is in the room, then EXACTLY TWO (Joanna and the patient) after she leaves; nobody else enters. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
       },
       {
         "type": "image_url",
@@ -44,17 +44,17 @@
   "output_format": null,
   "estimated_usd": 0.562464,
   "status": "succeeded",
-  "submitted_at": "2026-12-06T10:08:40Z",
-  "task_id": "cgt-20261206180842-nu9v6",
-  "api_created_at": 1796551723,
-  "api_updated_at": 1796551799,
-  "api_seed": 82177,
+  "submitted_at": "2026-12-06T11:18:32Z",
+  "task_id": "cgt-20261206191834-xhsrr",
+  "api_created_at": 1796555915,
+  "api_updated_at": 1796555968,
+  "api_seed": 27179,
   "api_duration": 8,
   "api_fps": 24,
   "video_file": "UJ5-15.mp4",
-  "video_sha256": "fa9bac0283e35d802073d2d5867ba9065a05f45b55802dcdca461c8cc3ca0e0f",
+  "video_sha256": "e824934268ad85dc681a7618857d4f6dbeab80220b7a6a0f2717e813b3af11d9",
   "completion_tokens": 77260,
   "actual_usd": 0.54082,
   "actual_usd_note": "completion_tokens x stawka cennika",
-  "finished_at": "2026-12-06T10:10:09Z"
+  "finished_at": "2026-12-06T11:19:40Z"
 }
