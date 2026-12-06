@@ -115,6 +115,32 @@ clips = [
   'downwards, gently, without pressing; Joanna watches, mouth closed. 7.5-10.0 s Aga takes her hand away, straightens up '
   'and raises her eyes to Joanna; both mouths closed. The patient lies still, eyes half closed, mouth closed, breathing '
   'calmly. ' + LIP + PHYS + THREE},
+ {'id': 'UJ5-15a', 'duration_s': 5, 'first_frame': K + 'UJ5-15_start.jpg', 'last_frame': K + 'UJ5-15_cel_drzwi_otwarte.jpg',
+  'speaks': True,
+  'body': 'The first frame and the last frame are given as images: keep EXACTLY that room, camera, framing, furniture '
+  'and light; the clip must end exactly on the last frame. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
+  'Joanna stays standing at the RIGHT side of the bed by the window for the whole clip and never walks. THE DOOR: its '
+  'hinges are on the LEFT door-frame post (nearer the camera); its only handle is on its RIGHT edge; it opens INTO the '
+  'room, the door leaf swinging from the left post towards the camera until it lies against the left wall, exactly as in '
+  'the last frame; the opening appears on the RIGHT side, next to Aga. The handle never appears on any other edge. '
+  'Second by second: Speaking window 0.30 to 3.00: AGA, standing at the closed door with her hand on the handle, turns her '
+  'head over her shoulder towards Joanna and says quietly and honestly in Polish {Nie wiem jeszcze. Dlatego pytam.} '
+  '(short pause between the two sentences); Joanna listens, mouth closed. 3.0-3.4 s Aga puts her LEFT gloved hand on the '
+  'handle. 3.4-4.4 s with her LEFT hand she presses the handle and pulls the door open towards herself and the camera; '
+  'she steps back half a step to let the door leaf swing past, the leaf swings to the left against the left wall. '
+  '4.4-5.0 s she steps into the open doorway towards the bright corridor, seen from behind, her left hand on the edge of '
+  'the door, ending exactly on the last frame. The patient lies still, eyes half closed, mouth closed. ' + LIP + PHYS + THREE},
+ {'id': 'UJ5-15b', 'duration_s': 4, 'first_frame': K + 'UJ5-15_cel_drzwi_otwarte.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light and the open '
+  'door for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
+  'Joanna stays standing at the RIGHT side of the bed by the window and never walks. THE DOOR: hinges on the LEFT '
+  'door-frame post, the leaf now open against the left wall, the handle on its free edge; it can only swing back the '
+  'same way it opened. Second by second: 0-1.2 s Aga lets go of the door and walks out through the doorway into the '
+  'bright corridor and out of sight to the right behind the wall; she never walks through the wall. 1.2-2.6 s the door '
+  'swings back by itself on its door closer from the left wall to the door frame (the same hinge on the LEFT post) and '
+  'shuts; nobody touches it. 2.6-4.0 s the door is closed; in the room only Joanna and the patient; Joanna looks at the '
+  'closed door, mouth closed. The patient lies still, eyes half closed, mouth closed. Nobody speaks. ' + PHYS +
+  'EXACTLY THREE people while Aga is visible, then EXACTLY TWO (Joanna and the patient); nobody else enters.'},
  {'id': 'UJ5-15', 'duration_s': 8, 'first_frame': K + 'UJ5-15_start.jpg', 'speaks': True,
   'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
   'bed, the door on the LEFT wall and the people for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +

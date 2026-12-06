@@ -139,6 +139,39 @@
    "ratio": "adaptive",
    "return_last_frame": false,
    "watermark": false,
+   "id": "UJ5-15a",
+   "scene": "Scena 04, ujecie UJ5-15a (KARTY_UJEC_scena4.md)",
+   "duration_s": 5,
+   "generate_audio": true,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. The first frame and the last frame are given as images: keep EXACTLY that room, camera, framing, furniture and light; the clip must end exactly on the last frame. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Hospital room: door on the LEFT wall, bed with light blue sheets in the middle with its head at the far wall, blue chair at the head of the bed on the left, window on the RIGHT wall. No monitor visible. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. Joanna (nurse, 40+): dark brown hair in a low bun with a few loose strands, light blue nurse tunic with a round collar and buttons, short sleeves, light blue trousers, white clogs; hands clasped in front of her. The patient (about 45): grey tousled hair, grey stubble, flushed cheeks, tired half-closed eyes, cream-white hospital gown tied at the neck, a SYMMETRICAL rash of small raised dull-red spots along BOTH sides of his neck exactly as in his reference; he lies on his back in the bed, never sits up, never speaks, mouth closed. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. Joanna stays standing at the RIGHT side of the bed by the window for the whole clip and never walks. THE DOOR: its hinges are on the LEFT door-frame post (nearer the camera); its only handle is on its RIGHT edge; it opens INTO the room, the door leaf swinging from the left post towards the camera until it lies against the left wall, exactly as in the last frame; the opening appears on the RIGHT side, next to Aga. The handle never appears on any other edge. Second by second: Speaking window 0.30 to 3.00: AGA, standing at the closed door with her hand on the handle, turns her head over her shoulder towards Joanna and says quietly and honestly in Polish {Nie wiem jeszcze. Dlatego pytam.} (short pause between the two sentences); Joanna listens, mouth closed. 3.0-3.4 s Aga puts her LEFT gloved hand on the handle. 3.4-4.4 s with her LEFT hand she presses the handle and pulls the door open towards herself and the camera; she steps back half a step to let the door leaf swing past, the leaf swings to the left against the left wall. 4.4-5.0 s she steps into the open doorway towards the bright corridor, seen from behind, her left hand on the edge of the door, ending exactly on the last frame. The patient lies still, eyes half closed, mouth closed. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY THREE people: Aga, Joanna and the patient in the bed, each appears ONCE, nobody close to the camera.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+   },
+   "first_frame": "klatki/UJ5-15_start.jpg",
+   "last_frame": "klatki/UJ5-15_cel_drzwi_otwarte.jpg"
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ5-15b",
+   "scene": "Scena 04, ujecie UJ5-15b (KARTY_UJEC_scena4.md)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light and the open door for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Hospital room: door on the LEFT wall, bed with light blue sheets in the middle with its head at the far wall, blue chair at the head of the bed on the left, window on the RIGHT wall. No monitor visible. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. Joanna (nurse, 40+): dark brown hair in a low bun with a few loose strands, light blue nurse tunic with a round collar and buttons, short sleeves, light blue trousers, white clogs; hands clasped in front of her. The patient (about 45): grey tousled hair, grey stubble, flushed cheeks, tired half-closed eyes, cream-white hospital gown tied at the neck, a SYMMETRICAL rash of small raised dull-red spots along BOTH sides of his neck exactly as in his reference; he lies on his back in the bed, never sits up, never speaks, mouth closed. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. Joanna stays standing at the RIGHT side of the bed by the window and never walks. THE DOOR: hinges on the LEFT door-frame post, the leaf now open against the left wall, the handle on its free edge; it can only swing back the same way it opened. Second by second: 0-1.2 s Aga lets go of the door and walks out through the doorway into the bright corridor and out of sight to the right behind the wall; she never walks through the wall. 1.2-2.6 s the door swings back by itself on its door closer from the left wall to the door frame (the same hinge on the LEFT post) and shuts; nobody touches it. 2.6-4.0 s the door is closed; in the room only Joanna and the patient; Joanna looks at the closed door, mouth closed. The patient lies still, eyes half closed, mouth closed. Nobody speaks. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY THREE people while Aga is visible, then EXACTLY TWO (Joanna and the patient); nobody else enters. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+   },
+   "first_frame": "klatki/UJ5-15_cel_drzwi_otwarte.jpg"
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
    "id": "UJ5-15",
    "scene": "Scena 04, ujecie UJ5-15 (KARTY_UJEC_scena4.md)",
    "duration_s": 8,
