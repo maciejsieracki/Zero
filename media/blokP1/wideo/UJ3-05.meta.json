@@ -1,0 +1,86 @@
+{
+  "id": "UJ3-05",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "1e0bb063c2460ae895eda13732011da01507310973966136ed799a804b6ca401",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. Wide shot of the corridor wall with the wooden office doors, seen straight on as in the corridor reference; the LAST door on the RIGHT is the office. All doors stay CLOSED for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Vera (24) exactly as in her reference: long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes; a LARGE dark backpack on BOTH shoulders. Second by second: 0-0.5 s Vera enters the frame from the LEFT edge and walks calmly along the door wall on the free floor about one metre from the wall, the folded map in her LEFT hand. 0.5-2.8 s she passes the first doors and stops in front of the LAST door on the right. 2.8-3.3 s she turns to face the door (her back partly to the camera) and takes a breath. 3.5-4.3 s she knocks three times with the knuckles of her RIGHT hand on the door at face height (at about 3.6, 3.9 and 4.2 s). 4.3-5.0 s she lowers her hand and waits; the door stays closed. Nobody speaks. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY ONE person: Vera. Nobody else in the corridor. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAAA8AAAAasCAIAA...<2728011 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<279359 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<418907 znakow>"
+        },
+        "role": "reference_image"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 5,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/referencje/VERA_P1_24_plecak.jpg",
+      "sha256": "09d1d27638607bbeb076a51e6143df5465dc401b4c882913da7debcda2738c22",
+      "bytes": 2045989
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/VERA_P1_24_profil_prawo.jpg",
+      "sha256": "c51779bea352f0d96c65a13b385ebf76cc43499d1f26c08a65584da967f3b2e6",
+      "bytes": 209500
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_widok_E.jpg",
+      "sha256": "d1ec142a2be26243c69ab9eef218a19f90b3741f261800fa1ecc0f61b6c1e4f2",
+      "bytes": 314163
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.336263,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T23:05:30Z",
+  "task_id": "cgt-20261207070531-eksyf",
+  "api_created_at": 1796598332,
+  "api_updated_at": 1796598371,
+  "api_seed": 77352,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ3-05.mp4",
+  "video_sha256": "d6f2a7d2f58be5f3b70e5d69a8687e6196167c92ae44ca99a21b99f3ce7ca059",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T23:06:16Z"
+}
