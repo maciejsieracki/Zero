@@ -93,6 +93,17 @@ clips = [
   'Joanna nods ONCE, mouth closed. 6.5-8.0 s silence, both stand on their sides of the bed, mouths closed. Joanna does '
   'NOT nod before 5.8 s. The patient lies still, eyes half closed, mouth closed. Nobody touches the patient. '
   + LIP + PHYS + THREE},
+ {'id': 'UJ5-14', 'duration_s': 7, 'first_frame': K + 'UJ5-14_start.jpg', 'speaks': True,
+  'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
+  'bed, the door on the LEFT wall and the people for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
+  'Joanna stays standing at the RIGHT side of the bed by the window for the whole clip and never walks. Second by second: '
+  'Speaking window 0.30 to 1.30: JOANNA answers at once, matter-of-fact, in Polish {Już zleciłam.} Aga gives one short '
+  'nod. 1.3-4.5 s Aga turns and walks with a calm, quick step on the FREE FLOOR along the left side of the bed towards the '
+  'door on the LEFT wall, never through the bed or the chair, feet always on the floor. Speaking window 2.00 to 4.80: '
+  'JOANNA, now uneasy, following Aga with her eyes, asks in Polish {Doktor, myśli pani, że to poważne?} 4.5-7.0 s Aga '
+  'stops at the CLOSED door, her right bare or gloved hand on the door handle, her back half turned to the camera, '
+  'mouth closed; the door stays closed; silence, Joanna looks at Aga, mouth closed. Aga never speaks in this clip. The '
+  'patient lies still, eyes half closed, mouth closed. ' + LIP + PHYS + THREE},
  {'id': 'UJ5-01', 'duration_s': 4,
   'images': [P + 'AGA_dzis34_tyl.jpg', M6 + 'glowny.jpg'],
   'body': 'Image 1 is Aga seen from behind, Image 2 is the exact hospital ward corridor (keep its walls, doors, windows, '

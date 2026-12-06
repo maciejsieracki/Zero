@@ -196,3 +196,10 @@ Wzór: `docs/produkcja/wideo/KARTY_UJEC_P1.md`. Każda sekwencja dostaje plik `K
 | Błąd | Zasada |
 |---|---|
 | Scena 4: klipy odrzucone za inscenizację (postacie oddalają się w trakcie rozmowy, stoją za daleko, idą „ze ściany” przy perspektywicznym widoku korytarza) — ok. 2,1 USD | Przed każdym ujęciem jedna plansza Seedream: kadry co 1 s, podpis akcji pod każdym; akceptacja właściciela → klatka startowa → klip. Ujęcia z ruchem w poprzek korytarza: widok ściśle z boku, ściana równoległa do kadru, wszyscy na środku korytarza, stopy na jednej linii podłogi. |
+
+## §17. Łańcuch „ostatnia klatka → pierwsza klatka” kumuluje szum
+Każde przejście (wyjęcie ostatniej klatki z klipu 480p i podanie jej jako first_frame) dokłada kolorowy szum
+(fioletowo-zielone plamy na gładkich ścianach). W scenie 4 po 5 ogniwach (UJ5-09→14) obraz był wyraźnie zniszczony,
+a kamera zaczęła dryfować. Zasada: łańcuch najwyżej 2–3 ogniwa; potem nowy start z CZYSTEJ klatki (pierwotna klatka
+zaakceptowana lub ostatnia klatka najwcześniejszego klipu), z tymi samymi pozycjami osób. Filtry odszumiające
+(hqdn3d, nlmeans) nie usuwają plam bez rozmycia konturów. Porównanie: `media/scena4/plansze/ciaglosc/S4_narastanie_szumu_09_11_13_14.jpg`.
