@@ -147,7 +147,7 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 - **Start:** drzwi zamknięte, klamka po LEWEJ stronie drzwi.
 - **Sekunda po sekundzie:** 0–1,0 drzwi zamknięte, nic się nie dzieje; 1,0–1,3 klamka opuszcza się; 1,3–2,2 drzwi
   otwierają się DO ŚRODKA gabinetu, skrzydło odchodzi od kamery w prawo (zawiasy po prawej); w progu staje Dąbrowski:
-  LEWA ręka na klamce od środka, w PRAWEJ kubek kawy na wysokości piersi; 2,2–3,3 patrzy prosto w kamerę (na Verę), brwi
+  PRAWA ręka na klamce od środka (klamka po lewej stronie kadru → otwiera PRAWĄ, zasada drzwi właściciela), w LEWEJ kubek kawy na wysokości piersi; 2,2–3,3 patrzy prosto w kamerę (na Verę), brwi
   w górę, jakby zapomniał, że ktoś miał przyjść — sekunda bez ruchu; 3,3–4,0 twarz wraca do uprzejmej, neutralnej;
   4,0–4,8 **mówi „Vera Strand?”** (raz); 4,8–10,0 czeka na odpowiedź, usta zamknięte, lekko unosi brwi.
 - **Okno ust:** Dąbrowski 4,00–4,80 (E01-P1-004, plik przycięty:
@@ -163,7 +163,7 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
   nobody close to the camera”.
 - **Start:** jak koniec UJ3-06/07; Vera wyprostowana, mapa w lewej ręce opuszczonej, plecak na ramionach.
 - **Sekunda po sekundzie:** 0–1,3 stoją, patrzą na siebie; 1,50–10,21 **Vera mówi** sztywno, wyprostowana, ręce wzdłuż
-  ciała (mała gestykulacja prawą dłonią przy „Departament wirusologii”); Dąbrowski słucha, kubek w prawej ręce, lewa
+  ciała (mała gestykulacja prawą dłonią przy „Departament wirusologii”); Dąbrowski słucha, kubek w LEWEJ ręce, prawa
   na krawędzi drzwi, usta zamknięte; 10,3–12,0 Vera kończy i czeka; Dąbrowski patrzy na nią.
 - **Okno ust:** Vera 1,50–10,21 (E01-P1-005, mowa 8,71 s, pauzy wewnątrz naturalne). Dąbrowski: usta zamknięte.
 - **Koniec:** bez zmian względem startu.
@@ -173,7 +173,7 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 - **Kadr:** zbliżenie Dąbrowskiego (od piersi), 3/4, patrzy w LEWO; w tle wnętrze gabinetu za nim (regał), nieostre.
   Kamera statyczna. Very nie ma w kadrze.
 - **Start:** stoi w progu, kubek w prawej ręce, lewa na klamce.
-- **Sekunda po sekundzie:** 0–2,0 patrzy na nią w milczeniu (ocenia); 2,00–5,55 **mówi**; przy „Wejdź” ruch głową w
+- **Sekunda po sekundzie:** 0–2,0 patrzy na nią w milczeniu (ocenia); 0,5–1,5 przekłada kubek z LEWEJ ręki do PRAWEJ (ciągłość z UJ3-10); 2,00–5,55 **mówi**; przy „Wejdź” ruch głową w
   stronę wnętrza; 5,6–6,4 LEWĄ ręką pcha drzwi szerzej do środka; 6,4–7,0 robi krok w tył i w prawo, zwalniając przejście
   (pozostaje w kadrze).
 - **Okno ust:** Dąbrowski 2,00–5,55 (E01-P1-006, mowa 3,55 s).
