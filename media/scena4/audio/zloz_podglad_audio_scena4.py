@@ -20,8 +20,8 @@ for uid, d, cut, k, okno in U:
     start[uid] = t
     if k:
         q = dict(J['E01-S04-' + k])
-        if k == '004':  # w oryginale kwestia powiedziana DWA razy (STT ElevenLabs) — uzyte jedno powtorzenie
-            q.update(plik='media/scena4/audio/dialogi/E01-S04-004_Wiem_o_tym_jedno_powtorzenie.wav', mowa_od_s=0.18)
+        if k == '004':  # nowe nagranie (wlasciciel 2026-12-06): z usmiechem, zona do meza; jedno powtorzenie (STT)
+            q.update(plik='media/scena4/audio/dialogi/E01-S04-004_Wiem_o_tym_z_usmiechem.wav', mowa_od_s=0.24)
         ev.append((R + q['plik'].split('media/', 1)[1], t + okno - cut - q['mowa_od_s'], 1.0, ''))
     t += d - cut
 T = t

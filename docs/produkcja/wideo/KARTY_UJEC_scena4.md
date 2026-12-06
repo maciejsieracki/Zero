@@ -441,3 +441,10 @@ Pauzy wewnątrz: S04-006 (0,48 s po „wieczór.” i po „ósmej”), S04-010 
 Było 2,96 s ciszy (19,66 → 22,62). Montaż: UJ5-05 kończy się na 3,0 s klipu (po kwestii, bez powrotu głowy na wprost),
 UJ5-06 zaczyna się od 1,2 s klipu. Teraz przerwa 0,80 s (19,62 → 20,42, STT). „Wiem o tym.” jeden raz (STT). Scena
 w podglądzie: 87,8 s.
+
+**Poprawka właściciela (2026-12-06): „Wiem o tym.” — z uśmiechem, żona do męża.** Nowe nagranie ElevenLabs (głos Agi
+`Kinga – Warm & Energetic Polish Voice`, eleven_v4, stability 0,5, tag „[warmly, smiling, affectionate, a wife to her
+husband]”). 3 próby: v3 odrzucona (śmiech + powtórzenie „wiem o tym, wiem o tym”), v1 użyta, v2 zapasowa. Plik
+`media/scena4/audio/dialogi/E01-S04-004_Wiem_o_tym_z_usmiechem.wav` (0–1,45 s); mowa 0,24–1,22 s.
+**Okno ust UJ5-06: 1,50–2,48** (mowa netto 0,98 s). W podglądzie: „Kochana jesteś.” do 19,62, „Wiem o tym.” 20,32–21,28
+(przerwa 0,70 s, STT). Poprzednie przycięcie przeniesione do `media/archiwum_robocze/scena4/`. Reszta audio przyjęta.
