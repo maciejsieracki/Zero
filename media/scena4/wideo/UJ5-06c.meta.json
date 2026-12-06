@@ -1,0 +1,60 @@
+{
+  "id": "UJ5-06c",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 7,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "d12fb3dfec25e4b871aeeddc787f174e2ad42cbfd5d6286f8bcf9f160c318704",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. The first frame is given as an image: keep EXACTLY that corridor wall, door, handrail, camera, framing, light and Aga for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. She wears NO gloves. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. THE DOOR, seen frontally from the corridor: a single plain grey hinged door without a window, its two hinges on its RIGHT edge, its only lever handle on its LEFT edge (one lever on each side of the door at the same place). It is a normal swing door on hinges, NOT a sliding door: it rotates around the vertical line of its RIGHT edge and nothing else; the right edge never moves. It opens INTO the room, AWAY from the camera. There is NO door closer: the door moves ONLY when Aga moves it with her hand. Behind the door only a bright pale room wall is visible, no bed, no people. Second by second: 0-0.7 s Aga stands with her back to the camera, her RIGHT hand on the lever (hand over the lever, from above), white papers lowered in her LEFT hand. 0.7-1.8 s with her RIGHT hand she presses the lever down and pushes the door away from herself; the door rotates on its RIGHT hinges into the room, the opening grows on the LEFT side. 1.8-3.0 s she walks calmly through the opening into the room (two steps), her right hand leaves the lever. 3.0-3.8 s just inside the room she turns back to face the corridor and the camera; while turning she passes the papers from her LEFT hand to her RIGHT hand. 3.8-4.3 s with her LEFT hand she takes the inner lever on the room side of the door (her hand over the lever); her hand never touches the corridor-side lever. 4.3-5.6 s with her LEFT hand she pushes the door shut towards the corridor; the door rotates back on its RIGHT hinges, and in the narrowing gap her face and her left hand on the inner lever are visible until the door closes. 5.6-7.0 s the door is closed and still, the corridor is empty, nobody in the frame. Nobody else ever enters or leaves; no other door; nobody speaks. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY ONE person: Aga, appearing ONCE. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<149267 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 7,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena4/klatki/UJ5-06c_start.jpg",
+      "sha256": "d21e7133c158d107f0f426fd495084e0cf0780732bd4094c7893313110070200",
+      "bytes": 111933
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.492156,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T12:21:50Z",
+  "task_id": "cgt-20261206202152-12w73",
+  "api_created_at": 1796559712,
+  "api_updated_at": 1796559789,
+  "api_seed": 26808,
+  "api_duration": 7,
+  "api_fps": 24,
+  "video_file": "UJ5-06c.mp4",
+  "video_sha256": "f6bb27c8f84ce38fe2077f516eb515d09a96eb82d616fcf154f8328ed0689fa5",
+  "completion_tokens": 67652,
+  "actual_usd": 0.473564,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T12:23:18Z"
+}
