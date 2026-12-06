@@ -83,6 +83,16 @@ clips = [
   'RIGHT gloved hand along the rash on the side of the patient\'s neck, from below the ear downwards, gently, without '
   'pressing. 4.5-5.0 s Aga takes her hand away from his neck. The patient lies still, eyes half closed, mouth closed, '
   'breathing calmly. ' + LIP + PHYS + THREE},
+ {'id': 'UJ5-13', 'duration_s': 8, 'first_frame': K + 'UJ5-13_start.jpg', 'speaks': True,
+  'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
+  'bed and the three people in their places for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
+  'Aga (LEFT side of the bed, light blue gloves) and Joanna (RIGHT side, by the window) stay on their sides of the bed; '
+  'nobody walks, nobody changes side. Second by second: 0-1.0 s Aga straightens up, lowers her gloved hands and raises '
+  'her eyes to Joanna. Speaking window 1.00 to 5.50: AGA, calm and firm, standing straight, no gestures, says in Polish '
+  '{Zgłoś do nadzoru epidemicznego. I zbierz wymazy od wszystkich trzech.} Joanna listens, mouth closed. 5.8-6.5 s '
+  'Joanna nods ONCE, mouth closed. 6.5-8.0 s silence, both stand on their sides of the bed, mouths closed. Joanna does '
+  'NOT nod before 5.8 s. The patient lies still, eyes half closed, mouth closed. Nobody touches the patient. '
+  + LIP + PHYS + THREE},
  {'id': 'UJ5-01', 'duration_s': 4,
   'images': [P + 'AGA_dzis34_tyl.jpg', M6 + 'glowny.jpg'],
   'body': 'Image 1 is Aga seen from behind, Image 2 is the exact hospital ward corridor (keep its walls, doors, windows, '

@@ -88,6 +88,22 @@
    "model": "dreamina-seedance-2-5-flash-261115",
    "style": "ANIME",
    "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ5-13",
+   "scene": "Scena 04, ujecie UJ5-13 (KARTY_UJEC_scena4.md)",
+   "duration_s": 8,
+   "generate_audio": true,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH bed and the three people in their places for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Hospital room: door on the LEFT wall, bed with light blue sheets in the middle with its head at the far wall, blue chair at the head of the bed on the left, window on the RIGHT wall. No monitor visible. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. Joanna (nurse, 40+): dark brown hair in a low bun with a few loose strands, light blue nurse tunic with a round collar and buttons, short sleeves, light blue trousers, white clogs; hands clasped in front of her. The patient (about 45): grey tousled hair, grey stubble, flushed cheeks, tired half-closed eyes, cream-white hospital gown tied at the neck, a SYMMETRICAL rash of small raised dull-red spots along BOTH sides of his neck exactly as in his reference; he lies on his back in the bed, never sits up, never speaks, mouth closed. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. Aga (LEFT side of the bed, light blue gloves) and Joanna (RIGHT side, by the window) stay on their sides of the bed; nobody walks, nobody changes side. Second by second: 0-1.0 s Aga straightens up, lowers her gloved hands and raises her eyes to Joanna. Speaking window 1.00 to 5.50: AGA, calm and firm, standing straight, no gestures, says in Polish {Zgłoś do nadzoru epidemicznego. I zbierz wymazy od wszystkich trzech.} Joanna listens, mouth closed. 5.8-6.5 s Joanna nods ONCE, mouth closed. 6.5-8.0 s silence, both stand on their sides of the bed, mouths closed. Joanna does NOT nod before 5.8 s. The patient lies still, eyes half closed, mouth closed. Nobody touches the patient. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY THREE people: Aga, Joanna and the patient in the bed, each appears ONCE, nobody close to the camera.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+   },
+   "first_frame": "klatki/UJ5-13_start.jpg"
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
    "ratio": "16:9",
    "return_last_frame": false,
    "watermark": false,
