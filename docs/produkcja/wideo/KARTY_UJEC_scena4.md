@@ -485,3 +485,7 @@ Kolejność odcinka: scena 2 → P1 → scena 3 (Q-08 A).
 - **Uzupełnienie (właściciel, 2026-12-06):** w odrzuconym UJ5-08 v1 pacjent ma DWIE głowy (na poduszce i do góry nogami
   przy kamerze). Przeoczone w mojej kontroli — zasada dopisana do `INSTRUKCJA_unikanie_bledow_generowania_wideo.md` §15
   (liczenie głów/rąk/nóg każdej osoby w pełnej klatce). UJ5-07 sprawdzony ponownie pod tym kątem: jedna głowa pacjenta.
+- **UJ5-08_start v2 (decyzja B właściciela, 2026-12-06, ok. 0,035 USD):** v1 odrzucona — łóżko za krótkie przy ujęciu od nóg
+  (barierka pod klatką piersiową, pacjent „bez nóg”); v1 w `klatki/odrzucone/`. Prompt v2: łóżko ok. 2 m, zarys obu nóg i stóp
+  pod prześcieradłem przy barierce, Aga bliżej głowy pacjenta, „exactly ONE head and two hands”. Kontrola: 3 osoby, po 1 głowie,
+  po 2 dłonie (pacjent obie na prześcieradle, Aga w niebieskich rękawiczkach, Joanna splecione), stopy na podłodze, wysypka widoczna.
