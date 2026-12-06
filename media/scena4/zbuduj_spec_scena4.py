@@ -73,6 +73,16 @@ clips = [
   'neck, asks in Polish {Wszyscy mężczyźni?} (two words, her mouth moves only about 1.4 s). 1.90-4.0 s silence, Aga '
   'keeps looking at his neck, mouth closed. Joanna looks at Aga, mouth closed the whole clip. The patient lies still, '
   'eyes half closed, mouth closed. Nobody touches the patient. ' + LIP + PHYS + THREE},
+ {'id': 'UJ5-11', 'duration_s': 5, 'first_frame': K + 'UJ5-11_start.jpg', 'speaks': True,
+  'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
+  'bed and the three people in their places for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
+  'Aga (LEFT side of the bed, light blue gloves) stays leaning over the patient; Joanna (RIGHT side, by the window) stays '
+  'where she is; nobody walks, nobody changes side. Second by second: Speaking window 0.30 to 0.90: JOANNA answers '
+  'immediately, quietly and gravely, one short word in Polish {Tak.} (her mouth moves only about 0.6 s); after that her '
+  'mouth stays closed and she watches Aga. 1.0-4.5 s Aga, mouth closed, slowly runs the extended index finger of her '
+  'RIGHT gloved hand along the rash on the side of the patient\'s neck, from below the ear downwards, gently, without '
+  'pressing. 4.5-5.0 s Aga takes her hand away from his neck. The patient lies still, eyes half closed, mouth closed, '
+  'breathing calmly. ' + LIP + PHYS + THREE},
  {'id': 'UJ5-01', 'duration_s': 4,
   'images': [P + 'AGA_dzis34_tyl.jpg', M6 + 'glowny.jpg'],
   'body': 'Image 1 is Aga seen from behind, Image 2 is the exact hospital ward corridor (keep its walls, doors, windows, '

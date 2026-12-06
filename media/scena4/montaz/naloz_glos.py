@@ -30,6 +30,7 @@ KLIPY = {
  'UJ5-08': (0.25, [('005', 0.8)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
  'UJ5-09': (0.25, [('006', 0.6)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
  'UJ5-10': (0.25, [('007', 2.2)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
+ 'UJ5-11': (0.25, [('008', 1.1)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
 }
 def zrob(cid, tlo, kw, ef=()):
     src = W + cid + '.mp4'; out = W + 'z_glosem/' + cid + '_z_glosem.mp4'

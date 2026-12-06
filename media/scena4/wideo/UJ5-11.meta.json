@@ -1,0 +1,60 @@
+{
+  "id": "UJ5-11",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "48da37c3eebc988ef99587d7182b7736f82f1e8ae2e1e448ed317574d5ad7d86",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH bed and the three people in their places for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Hospital room: door on the LEFT wall, bed with light blue sheets in the middle with its head at the far wall, blue chair at the head of the bed on the left, window on the RIGHT wall. No monitor visible. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. Joanna (nurse, 40+): dark brown hair in a low bun with a few loose strands, light blue nurse tunic with a round collar and buttons, short sleeves, light blue trousers, white clogs; hands clasped in front of her. The patient (about 45): grey tousled hair, grey stubble, flushed cheeks, tired half-closed eyes, cream-white hospital gown tied at the neck, a SYMMETRICAL rash of small raised dull-red spots along BOTH sides of his neck exactly as in his reference; he lies on his back in the bed, never sits up, never speaks, mouth closed. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. Aga (LEFT side of the bed, light blue gloves) stays leaning over the patient; Joanna (RIGHT side, by the window) stays where she is; nobody walks, nobody changes side. Second by second: Speaking window 0.30 to 0.90: JOANNA answers immediately, quietly and gravely, one short word in Polish {Tak.} (her mouth moves only about 0.6 s); after that her mouth stays closed and she watches Aga. 1.0-4.5 s Aga, mouth closed, slowly runs the extended index finger of her RIGHT gloved hand along the rash on the side of the patient's neck, from below the ear downwards, gently, without pressing. 4.5-5.0 s Aga takes her hand away from his neck. The patient lies still, eyes half closed, mouth closed, breathing calmly. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY THREE people: Aga, Joanna and the patient in the bed, each appears ONCE, nobody close to the camera.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD//gAQTGF2Y...<66771 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena4/klatki/UJ5-11_start.jpg",
+      "sha256": "3ac9ce639a9451b98a2e1161e2d11c64454164cdfc33b8149c055ef1dd046c5a",
+      "bytes": 50059
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.35154,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T05:49:36Z",
+  "task_id": "cgt-20261206134937-qgwxe",
+  "api_created_at": 1796536178,
+  "api_updated_at": 1796536240,
+  "api_seed": 58435,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ5-11.mp4",
+  "video_sha256": "a3b616663a4c2c422bf06d1f1753293b84adae7723e49e53f305b3d000e37ea3",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T05:50:43Z"
+}
