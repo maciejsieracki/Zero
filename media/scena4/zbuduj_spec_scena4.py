@@ -141,19 +141,21 @@ clips = [
   'shuts; nobody touches it. 2.6-4.0 s the door is closed; in the room only Joanna and the patient; Joanna looks at the '
   'closed door, mouth closed. The patient lies still, eyes half closed, mouth closed. Nobody speaks. ' + PHYS +
   'EXACTLY THREE people while Aga is visible, then EXACTLY TWO (Joanna and the patient); nobody else enters.'},
- {'id': 'UJ5-16', 'duration_s': 5, 'first_frame': K + 'UJ5-16_start.jpg',
+ {'id': 'UJ5-16', 'duration_s': 6, 'first_frame': K + 'UJ5-16_start.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that camera, framing, wall, door, chair, bed end, light and '
   'Aga for the whole clip. ' + STATIC + AGA + ONE +
   'THE DOOR, seen frontally: a single hinged door, its two hinges on its LEFT edge, its only lever handle on its RIGHT '
-  'edge. It is a normal swing door on hinges, NOT a sliding door: it rotates around the vertical line of its LEFT edge '
-  'and nothing else; the left edge never moves. Second by second: 0-0.6 s Aga stands with her back to the camera, her '
-  'RIGHT gloved hand on the handle. 0.6-1.6 s with her RIGHT hand she presses the lever down and pushes the door away '
-  'from the camera: the door swings open AWAY from us into the bright corridor, rotating on its LEFT hinges, its right '
-  'edge moving away into the corridor; the opening grows from the RIGHT side of the frame. 1.6-2.8 s Aga walks forwards '
-  'through the open doorway into the bright corridor and turns right out of sight behind the wall; she lets go of the '
-  'handle. 2.8-4.0 s the door swings back by itself on its door closer, rotating on the same LEFT hinges, and shuts '
-  'quietly; nobody touches it. 4.0-5.0 s the door is closed and still, nobody in the frame. Aga never comes back, nobody '
-  'else enters. Nobody speaks. ' + PHYS + 'EXACTLY ONE person (Aga) until she leaves, then NOBODY in the frame.'},
+  'edge (one lever on each side of the door at the same place). It is a normal swing door on hinges, NOT a sliding door: '
+  'it rotates around the vertical line of its LEFT edge and nothing else; the left edge never moves. It opens INTO the '
+  'room, towards the camera. There is NO door closer: the door moves ONLY when Aga moves it with her hand. '
+  'Second by second: 0-0.6 s Aga stands with her back to the camera, her RIGHT gloved hand on the handle. 0.6-1.6 s with '
+  'her RIGHT hand she presses the lever and pulls the door open towards herself; the door rotates on its LEFT hinges '
+  'into the room, the opening grows on the RIGHT side. 1.6-2.8 s she walks through the opening into the bright corridor. '
+  '2.8-3.4 s standing just outside in the corridor she turns back to face the door and takes the outer lever handle on '
+  'the RIGHT edge of the door with her RIGHT gloved hand. 3.4-4.6 s with her RIGHT hand she pulls the door shut behind '
+  'her; the door rotates back on its LEFT hinges; we see her right hand and arm and part of her face in the narrowing gap '
+  'until the door closes completely; she never comes back into the room. 4.6-6.0 s the door is closed and still, nobody '
+  'in the frame, nobody else enters. Nobody speaks. ' + PHYS + 'EXACTLY ONE person (Aga), then NOBODY in the frame.'},
  {'id': 'UJ5-15', 'duration_s': 8, 'first_frame': K + 'UJ5-15_start.jpg', 'speaks': True,
   'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
   'bed, the door on the LEFT wall and the people for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
