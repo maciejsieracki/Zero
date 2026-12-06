@@ -464,3 +464,5 @@ generowane w pełnej długości z sek. 6, cięcia tylko w montażu): 01 0–4 | 
 Dłuższe ciche fragmenty zostają tylko tam, gdzie jest akcja bez słów: przejście Agi do sali + rękawiczki (13,7 s)
 i badanie wysypki (8,2 s). Uwaga dla wideo: części ujęć po kwestii (np. UJ5-06 opuszczanie kartek, UJ5-05 powrót głowy)
 nie wejdą do montażu — sprawdzić ciągłość kartek na cięciu UJ5-06 → UJ5-06b.
+
+**Audio sceny 4 zaakceptowane przez właściciela (2026-12-06): „Teraz jest super, brzmi naturalnie.”**
