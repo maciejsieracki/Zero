@@ -126,8 +126,28 @@ będą miały znaczenie (każdy ok. 3,5-4 s):
   - mapa sieci energetycznej na monitorze;
   - pusta ulica Warszawy, szeroko.
 
-Czerń. Wchodzi i znika karta odcinka: "ADAM".
+Zaraz po pustej ulicy (bez czerni pomiędzy -- jak w filmie 35 s)
+wchodzi i znika karta odcinka: "ADAM".
 ZERO i ADAM nigdy nie są razem na ekranie.
+
+  SCENOPIS WG FILMU (WIĄŻĄCY -- ECHO-112)
+  Tak wygląda zaakceptowany film. Każda kolejna wersja (inny styl,
+  wyższa jakość) ma powtórzyć te same ujęcia, kadry, kierunki,
+  akcje i czasy. Czas = sekundy w scenie. Szczegóły (obrazy wejściowe,
+  polecenia): docs/produkcja/wideo/regeneracja/REGENERACJA_sceny_0.md
+
+  0,0-4,0    Plansza "ZERO" na czerni (wejście, nuta fortepianu, zanik).
+  4,0-8,0    Krzesło, na nim kurtka, obok kubek kawy -- statyczna,
+             bardzo wolny najazd; para z kubka przy nucie.
+  8,0-11,5   Telefon z czarnym ekranem -- detal, statyczna.
+  11,5-15,0  Pusty murek na Nowym Świecie -- szeroki, statyczny.
+  15,0-18,5  Żółty sweter przewieszony przez fotel -- wolny najazd.
+  18,5-22,0  Żółta teczka na biurku -- wolny najazd, światło przy nucie.
+  22,0-25,5  Mapa sieci energetycznej na monitorze -- ekran na cały kadr.
+  25,5-29,5  Pusta ulica Warszawy -- szeroki, statyczny, niebo się rozjaśnia.
+  29,5-35,0  Karta odcinka "ADAM" (ten sam krój co ZERO) -- wejście i zanik.
+  Dźwięk: fortepian i cichy pad, bez dialogów i lektora.
+
 
 
 ---
@@ -183,6 +203,36 @@ wychodzi PRAWĄ krawędzią kadru (jak w filmie -- ECHO-111).
 Nie odwraca się do kamery. Nie wraca.
 Kamera zostaje przy pustym boksie. Fiolka stoi na swoim miejscu.
 Jest pusta.
+
+
+
+  SCENOPIS WG FILMU (WIĄŻĄCY -- ECHO-112)
+  Tak wygląda zaakceptowany film. Każda kolejna wersja (inny styl,
+  wyższa jakość) ma powtórzyć te same ujęcia, kadry, kierunki,
+  akcje i czasy. Czas = sekundy w scenie. Szczegóły (obrazy wejściowe,
+  polecenia): docs/produkcja/wideo/regeneracja/REGENERACJA_sceny_3.md
+
+  0,3-3,3    Napis "T−14" na środku (pojawia się i znika).
+  0-4        Ogólny sali z zachodniego końca: Vera od tyłu przed boksem.
+             Statyczna.
+  4-7        Insert: fiolka z bezbarwnym płynem na blacie w komorze.
+  7-15       Średni z boku: Vera po PRAWEJ, w profilu patrzy w LEWO
+             na fiolkę (boks/fiolka zawsze z LEWEJ). Jeden plan cały czas.
+  15-18      Zbliżenie ściany: wydruki i odręczna krzywa wzrostu;
+             podpis "Adam" nakładany w montażu (niebieski, odręczny krój).
+  18-27      Ogólny (kadr jak 0-4): Vera odwraca się, ok. 4 kroki
+             po przekątnej w prawo pod kamerę przemysłową, wyjmuje żółtą
+             karteczkę (ok. 22,5 s, szelest), przykleja na obiektyw
+             (ok. 23,25 s, szelest).
+  27-30      Insert z dołu: kamera przemysłowa zaklejona żółtą karteczką.
+  30-33      Średni boksu: Vera wchodzi z PRAWEJ, pochyla się,
+             wsuwa dłonie w szczelinę.
+  33-36      Zbliżenie twarzy za wizjerem, 3/4, patrzy w lewo w dół;
+             szept "Nå er alt over." 33,70-34,86 (usta 33,75-34,75).
+  36-42      Średni boksu (kierunek jak 30-33): Vera prostuje się,
+             wychodzi PRAWĄ stroną kadru; zostaje pusty boks i pusta fiolka.
+  42-44,5    Stopklatka ostatniej klatki.
+  Dźwięk: cisza (bez tła i wentylacji), szept, dwa szelesty karteczki.
 
 
 SCENA 1  [CZAS: 1:16,5]
@@ -258,6 +308,47 @@ Nikt nie znika z kadru -- są widoczni do ostatniej klatki.
 Świat trwa. Ciepło. Kompletność.
 
 
+
+  SCENOPIS WG FILMU (WIĄŻĄCY -- ECHO-112)
+  Tak wygląda zaakceptowany film. Każda kolejna wersja (inny styl,
+  wyższa jakość) ma powtórzyć te same ujęcia, kadry, kierunki,
+  akcje i czasy. Czas = sekundy w scenie. Szczegóły (obrazy wejściowe,
+  polecenia): docs/produkcja/wideo/regeneracja/REGENERACJA_sceny_1.md
+
+  0-9        Wysoki plan ogólny Nowego Światu, tramwaj jedzie po torach;
+             od ok. 7 s kamera zjeżdża do poziomu ulicy. Bez murka.
+  9-15       Plan średni, dwójka na murku: Karolina i Michał patrzą
+             na siebie. Statyczna.
+  15-19      Insert: pierś Michała (twarz poza kadrem), dłoń Karoliny
+             chwyta sweter obok dinozaura; bardzo wolny najazd.
+  19-39      Plan średni, dwójka, statyczna, jedno ujęcie:
+             19,04 KAROLINA "Skąd ty w ogóle masz takie rzeczy."
+             21,38 MICHAŁ "Mama kupiła na świętego Mikołaja.
+                   Powiedziałem, że ładny."
+             25,49 KAROLINA "Mikołaj przynosi dzieciom do szóstego
+                   roku życia."
+             29,06 MICHAŁ "A mi przynosi do teraz, bo mama mówi,
+                   że jestem grzeczny."
+             33,30 śmiech Karoliny, 34,70 cichy śmiech Michała;
+             37,80 wibruje telefon.
+  39-61      Ten sam kadr:
+             40,80 KAROLINA "Moja mama."
+             42,46 MICHAŁ "No weź, odbierz." (troskliwie, spokojnie)
+             45,71 KAROLINA "Mamo, tak, już wychodziłam, wiem, że..."
+             48,30 MARTA (telefon, urwane "bo --")
+             50,20 KAROLINA "Mamo, mam zajęcia za osiem minut."
+             53,80 MARTA (telefon)
+             Pod koniec Michał wstaje.
+  61-66,5    Ten sam kadr (Michał stoi):
+             61,08 MICHAŁ "No to co, kawa po wykładzie?"
+             64,68 KAROLINA "Kawa po wykładzie." -- wstają.
+  66,5-76,5  Szeroki, statyczny, od tyłu 3/4 (widok na południe):
+             idą, stają przy torach, przejeżdża tramwaj, przechodzą
+             przez tory; 68,90 śmiech Karoliny (odwraca się).
+  Dźwięk: tło ulicy z tramwajem, głos Marty z filtrem telefonu.
+  Wersja filmu: v19 (kwestie pod zmierzony ruch ust).
+
+
 SCENA 2  [CZAS: 1:05,3]
 INT. CENTRUM DYSPOZYTORSKIE PSE, WARSZAWA -- TO SAMO RANO
 
@@ -328,6 +419,43 @@ po wolnej podłodze przed rzędem biurek do swojego krzesła
 odsuwa je prawą ręką, siada, kładzie raport na biurku.
 Nikt nie przechodzi przez meble.
 Normalna środa. Marta wraca do swoich monitorów.
+
+
+
+  SCENOPIS WG FILMU (WIĄŻĄCY -- ECHO-112)
+  Tak wygląda zaakceptowany film. Każda kolejna wersja (inny styl,
+  wyższa jakość) ma powtórzyć te same ujęcia, kadry, kierunki,
+  akcje i czasy. Czas = sekundy w scenie. Szczegóły (obrazy wejściowe,
+  polecenia): docs/produkcja/wideo/regeneracja/REGENERACJA_sceny_2.md
+
+  0-10       A: ogólny z góry, powolny zjazd i najazd; Tomek z lewej,
+             szklane drzwi z prawej; Marta wchodzi, zamyka drzwi.
+  10-15      B: zbliżenie średnie Tomka, lekko z dołu, najazd;
+             11,84 TOMEK "Dobry. Rogowiec znowu dał znać o sobie."
+  15-20      C: średni Marty z przodu z lewej, najazd do półzbliżenia;
+             Marta siada, potem wiesza plecak;
+             16,35 MARTA "Wiem. Widziałam wieczorem. Mamy Marcina
+                   na miejscu?"
+  20-25      D: dwójka z boku, jazda wzdłuż biurka;
+             20,32 TOMEK "Od siódmej."
+  25-28      E: zbliżenie twarzy Marty 3/4 z lewej;
+             25,25 MARTA "To czekamy na raport. Co innego?"
+  28-31,4    F: Tomek na wysokości oczu, telebim za nim, statyczna;
+             28,40 TOMEK "Nic pilnego. Normalna środa."
+  31,4-36,4  G: detal biurka z boku pod kątem, najazd na żółtą teczkę
+             leżącą na papierach, obok czarny ceramiczny kubek.
+  36,4-41,4  H: średni, podąża bokiem; szafa już otwarta, Marta
+             odkłada teczkę.
+  41,4-49,8  I: dwójka z boku przy zamkniętych szklanych drzwiach;
+             42,96 MARTA -- kwestia (od ECHO-111: "Słuchaj, Aga Bryk
+             dzwoniła ostatnio?"; w obecnym filmie stara wersja).
+  49,8-55,3  J: dwójka z boku, bliżej, statyczna;
+             49,97 TOMEK "Co?"
+             51,67 MARTA "Nieważne, za dużo na głowie. Idę do sali."
+             Marta odchodzi w prawo, w głąb sali.
+  55,3-65,3  L: ogólny, kamera STATYCZNA: Marta idzie przed rzędem
+             biurek do swojego krzesła, odsuwa je prawą ręką, siada.
+  Dźwięk: tło sali bez buczenia, efekty na zmierzonych klatkach.
 
 
 WSTAWKA MEDIALNA -- T−10  [CZAS: ok. 0,75 min]
@@ -432,6 +560,50 @@ za sobą PRAWĄ ręką. W kadrze zostaje wezgłowie z pacjentem i krzesło.
 Przed wyjściem Aga zdejmuje rękawiczki (poza kadrem, zanim podejdzie
 do drzwi) i wychodzi z gołymi rękami. (Decyzja właściciela 2026-12-06,
 ECHO-110 -- obowiązuje od najbliższego generowania.)
+
+
+
+  SCENOPIS WG FILMU (WIĄŻĄCY -- ECHO-112)
+  Tak wygląda zaakceptowany film. Każda kolejna wersja (inny styl,
+  wyższa jakość) ma powtórzyć te same ujęcia, kadry, kierunki,
+  akcje i czasy. Czas = sekundy w scenie. Szczegóły (obrazy wejściowe,
+  polecenia): docs/produkcja/wideo/regeneracja/REGENERACJA_sceny_4.md
+
+  0-2,6      Napis "T−9".
+  0-4        Aga idzie korytarzem z wynikami -- ogólny od tyłu, kamera
+             jedzie za nią; okna z LEWEJ, drzwi z PRAWEJ.
+  4-12,4     Ściśle z boku, statyczna: spotkanie, studenci mijają
+             i znikają; 6,50 PAWEŁ "Obiad odpada. Mam operację
+             o czternastej i raport po."; 10,30 AGA "Wiem. Jest zupa
+             w termosie."
+  12,4-18    Dwójka od pasa, Aga z LEWEJ, Paweł z PRAWEJ;
+             13,15 PAWEŁ "Kochana jesteś." -- pocałunek w czoło;
+             16,60 AGA "Ty też." (w następnej wersji: Paweł obejmuje
+             ją jedną ręką za ramię -- ECHO-107).
+  18-22,7    Jak 4-12,4: Paweł w lewo, Aga w prawo.
+  22,7-28,7  Drzwi NA WPROST od korytarza, zawiasy z prawej,
+             klamka z lewej: Aga otwiera PRAWĄ, wchodzi, zamyka LEWĄ.
+  28,7-35,7  Ogólny sali: Aga podchodzi do łóżka z lewej, odkłada
+             wyniki, zakłada jasnoniebieskie rękawiczki.
+  35,7-66,5  Jeden kadr K1: od nóg łóżka na wprost, Aga z LEWEJ,
+             Joanna z PRAWEJ, pacjent w środku. Statyczna.
+             35,97 AGA "Kiedy pojawiła się wysypka?"
+             38,27 JOANNA "Wczoraj wieczór. Doktor Bryk -- mamy podobny
+                   przypadek w sali ósmej. I jeden na izbie przyjęć
+                   od rana."
+             45,77 AGA "Wszyscy mężczyźni?" 47,38 JOANNA "Tak."
+             Aga palcem przesuwa wzdłuż wysypki spod ucha w dół.
+             53,18 AGA "Zgłoś do nadzoru epidemicznego. I zbierz
+                   wymazy od wszystkich trzech."
+             58,39 JOANNA "Już zleciłam." 60,68 "Pani doktor --
+                   myśli pani, że to poważne?" -- Aga idzie do drzwi.
+             63,75 AGA (ręka na klamce) "Nie wiem jeszcze. Dlatego pytam."
+  66,5-72,5  Drzwi NA WPROST od środka, klamka z prawej, zawiasy
+             z lewej: Aga otwiera LEWĄ, wychodzi, zamyka PRAWĄ;
+             w prawym dolnym rogu wezgłowie z pacjentem i krzesło.
+             (W następnej wersji bez rękawiczek -- ECHO-110.)
+  Dźwięk: tło korytarza, w sali ciszej + monitor 72/min; drzwi,
+  kroki studentów, zakładanie rękawiczek.
 
 
 ---

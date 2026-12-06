@@ -1,0 +1,1416 @@
+ZERO -- SERIAL
+ODCINEK 1: ADAM
+Format: ok. 60 minut (w tym czołówka i Scena 15)
+Gatunek: Sci-Fi / Dramat społeczny
+Autor koncepcji: Maciej Sieracki
+
+
+NOTA REŻYSERSKA
+
+Odcinek działa na dwóch torach narracyjnych.
+
+TOR A -- TERAŹNIEJSZOŚĆ: Warszawa i Oslo, T−14 do T0 (epilog: T+8).
+Ciepłe barwy. Żyjące miasto. Ludzie, którzy jeszcze nie wiedzą.
+Trzy wątki równoległe: Marta i Karolina (PSE, dom),
+Aga Bryk (szpital, pierwsze przypadki), media (eskalacja).
+Widz dowiaduje się, że Aga jest córką Very, w bloku P2 ("Mamma!");
+potwierdzają to P3 i scena 8.
+
+TOR B -- PRZESZŁOŚĆ: Warszawa, lata wcześniej.
+Pełne sceny z historii Very i Dąbrowskiego -- nie przebitki,
+nie migawki. Sceny z dialogiem, konfliktem, życiem.
+Cztery bloki przeszłości rozmieszczone przez cały odcinek,
+każdy wyzwolony przez coś w teraźniejszości.
+Barwa: pośrednia -- cieplejsza niż Oslo Very, chłodniejsza
+niż dzisiejsza Warszawa.
+
+Zakończenie (ECHO-111): Zero Day (T0) kończy się Agą, która porównuje
+dwie sekwencje ("To niemożliwe."), i Verą patrzącą na własne dłonie.
+W Zero Day jest tylko jeden czarny ekran -- na samym końcu montażu.
+Potem scena 15 (T+8, statek widmo) i koniec odcinka.
+
+
+OBSADA -- ODCINEK 1
+
+  Dr Marta Kowalska          38 lat. Analityczka sieci PSE. Skupiona, pragmatyczna.
+                             Żona Piotra Kowalskiego -- astronauty Ares IV.
+  Karolina Kowalska          19 lat. Córka Marty i Piotra. Studentka informatyki.
+  Michał Zawadzki            22 lata. Chłopak Karoliny. Zwykły, ciepły, żywy.
+  Prof. Vera Strand          64 lata. Norweska wirusolog. Mówi po polsku z akcentem.
+                             Twórczyni wirusa Y. Tylko ona wie.
+  Dr Aga Bryk z d. Strand    34 lata. Doktor chorób zakaźnych, Szpital Bielański.
+                             Żona Pawła. Matka dwóch córek. Córka Very.
+                             Widz dowiaduje się tego w bloku P2.
+  Dr Paweł Bryk              38 lat. Chirurg, Szpital Bielański. Mąż Agi.
+                             Umiera w T0 o 4:14.
+  Tomek Wiśniewski           35 lat. Podwładny Marty w PSE.
+  Prof. Marek Dąbrowski      70 lat. Polski wirusolog, UW. Były mąż Very,
+                             ojciec Agi. Pojawia się tylko w scenach przeszłości
+                             i umiera poza kadrem w Zero Day.
+
+  EPIZODY (ECHO-111)
+  Piotr Kowalski             Mąż Marty, astronauta Ares IV. Nie pojawia się
+                             w kadrze; jego imię pada w scenie 6.
+  Pielęgniarka Joanna        Szpital Bielański (sceny 4, 13).
+  Beata                      Dyspozytorka PSE (scena 11).
+  Marcin                     Technik PSE w terenie, tylko głos przez radio (scena 5).
+  Dyżurna PSE                (scena 6).
+  Agnieszka, Ela             Dyspozytorki PSE przejmujące stanowiska (scena 11).
+  Pacjent                    Ok. 45 lat, pierwszy przypadek (scena 4).
+  Studenci Pawła             Dwie studentki i student (scena 4).
+  Lekarz z Berlina           Wideokonferencja (scena 7).
+  Prezenterka                Wstawki medialne (T−10, T−1).
+  Epidemiolog                Wstawka T−5.
+  Premier                    Wstawka T−1.
+  Wicepremier Wolska         Wstawka T−1 (stoi za premierem).
+  Rzeczniczka WHO            Zero Day.
+  Pracownica ESA             Zero Day (Darmstadt).
+  Studentka                  Blok P1 (wskazuje Verze drogę).
+  Mała Aga                   4-5 lat, blok P2.
+  Doktorantka                Ok. 27 lat, blok P3.
+
+
+NOTA JĘZYKOWA
+
+Vera mówi po polsku przez cały E01 -- z wyraźnym norweskim akcentem.
+Nauczyła się przez lata w Warszawie. W scenach przeszłości jej polski
+jest mniej płynny (jest młodsza, uczy się). W scenach teraźniejszości
+(Oslo) mówi do siebie po norwesku -- napisy polskie
+(wyjątek: szept w scenie 3 bez napisów, ECHO-109).
+Z Agą rozmawiały po norwesku -- ale w E01 nie ma ich wspólnej sceny.
+
+
+NOTA PRODUKCYJNA (2026-12-06, ECHO-107)
+
+Sceny 0-4 zostały uzupełnione zgodnie z wersją wyprodukowaną
+i zaakceptowaną przez właściciela (film anime, Seedance + ElevenLabs).
+Obowiązują przy kolejnych wersjach. Szczegóły ujęć i wszystkie poprawki:
+docs/produkcja/wideo/regeneracja/REGENERACJA_sceny_0..4.md.
+Napisy czasu w filmie: tylko "T−N" (np. "T−14"), znak minus, bez słowa
+"dni". Napis stoi na POCZĄTKU sceny, której dotyczy.
+Drzwi pokazujemy na wprost. Klamka po prawej: otwiera LEWĄ ręką,
+zamyka PRAWĄ. Klamka po lewej: otwiera PRAWĄ, zamyka LEWĄ.
+Drzwi nie zamykają się same.
+Kolejność odcinka (ECHO-108, ECHO-111 -- czas T zawsze maleje):
+czołówka -> SCENA 3 (T−14) -> SCENA 1 -> SCENA 2 -> wstawka T−10
+-> SCENA 4 (T−9) -> blok P1 -> SCENA 5 (T−9) -> blok P2 -> SCENA 6 (T−9)
+-> SCENA 8 (T−8) -> wstawka T−7 -> blok P3 -> SCENA 7 (T−7)
+-> SCENA 9 (T−6) -> wstawka T−5 -> blok P4 -> SCENA 10 (T−5)
+-> SCENA 11 (T−4) -> SCENA 12 (T−1) -> wstawka T−1 -> SCENA 13 (T0)
+-> SCENA 14 Zero Day (T0) -> SCENA 15 (T+8).
+Bloki przeszłości: napisy liczone od teraźniejszości
+(40, 29, 15 i 12 lat wcześniej).
+Numery scen zostają bez zmian (pliki produkcyjne się do nich odwołują).
+ZASADA (właściciel 2026-12-06, ECHO-111): przy rozbieżności prawdą jest
+obecny film -- scenariusz dopasowujemy do filmu (z pytaniem kontrolnym ABC,
+jeśli zmiana jest istotna). Czasy scen 0-4 = czasy w filmie.
+
+
+---
+
+
+SCENA 0 -- CZOŁÓWKA  [CZAS: 35 s]
+
+  Bez dialogów i bez lektora. Tło miejskie, fortepian, cichy pad.
+  Napisy tylko jako osobne plansze (nigdy w generatorze wideo).
+
+Czerń. Wjeżdża tytuł: "ZERO". Znika. (ok. 4 s)
+
+Krótkie, spokojne obrazy -- zwykłe rzeczy, które za chwilę
+będą miały znaczenie (każdy ok. 3,5-4 s):
+  - krzesło, na nim kurtka, obok kubek kawy;
+  - telefon z czarnym ekranem;
+  - pusty murek na Nowym Świecie;
+  - żółty sweter przewieszony przez fotel;
+  - żółta teczka na biurku;
+  - mapa sieci energetycznej na monitorze;
+  - pusta ulica Warszawy, szeroko.
+
+Czerń. Wchodzi i znika karta odcinka: "ADAM".
+ZERO i ADAM nigdy nie są razem na ekranie.
+
+
+---
+
+
+SCENA 3  [CZAS: 44,5 s]
+INT. LABORATORIUM BIOSAFETY LEVEL 4, OSLO -- TERAŹNIEJSZOŚĆ
+T−14
+
+  Napis na początku sceny: T−14 (pojawia się i znika w pierwszych sekundach).
+
+  Pierwsza scena odcinka po czołówce (decyzja właściciela, ECHO-108):
+  mocny początek, widz nie wie jeszcze, o co chodzi.
+  Pierwsze zimne ujęcie w całym odcinku.
+  Barwa spada natychmiast: fluorescencja, czerń, biel.
+  Cisza zamiast miejskiego hałasu. Bez szumu wentylacji, bez tła --
+  w laboratorium jest cicho (decyzja właściciela).
+
+VERA STRAND -- 64 lata -- stoi przy boksie laminarnym
+w białym jednoczęściowym kombinezonie z kapturem, z dużym
+przezroczystym wizjerem (twarz i usta widoczne), w białych
+rękawicach. Przed nią na blacie, w komorze: fiolka z bezbarwnym płynem.
+Drzwi śluzy są poza kadrem i nigdy nie otwierają się w kadrze.
+
+Vera patrzy na nią długo. Nie z wahaniem.
+Z czymś w rodzaju spokoju osoby, która po bardzo wielu latach
+doszła tam, gdzie chciała dojść.
+
+Na ścianie: jedyny odręcznie napisany element pośród wydruków
+naukowych -- krzywa wzrostu. Napis pod nią: "Adam"
+(dodany w montażu, nie generowany w obrazie).
+
+Vera odwraca się do kamery przemysłowej (na ścianie, ok. 2 m,
+na wysokości górnej krawędzi szyby boksu -- nie musi na nic wchodzić).
+Kilka spokojnych kroków. Wyjmuje z kieszeni żółtą karteczkę
+samoprzylepną. Zasłania obiektyw. Dokładnie. Bez pośpiechu.
+Zbliżenie: kamera zaklejona żółtą karteczką. Karteczka zostaje.
+
+Wraca do boksu. Pochyla się, wsuwa dłonie w otwór pod szybą.
+
+  VERA (do siebie, szeptem, po norwesku -- BEZ napisów polskich)
+  Nå er alt over.
+
+  (Znaczenie: „Już po wszystkim.” Decyzja właściciela 2026-12-06,
+  ECHO-109: szept po norwesku, bez polskiego napisu.)
+
+(Zbliżenie dłoni przy fiolce -- odkręcanie i zakręcanie -- USUNIĘTE
+z filmu i ze scenariusza: decyzja właściciela 2026-12-06, ECHO-111.
+Nic nie wnosiło. Po szepcie od razu wyjście.)
+
+Vera wyciąga dłonie, prostuje się, odwraca się i spokojnie
+wychodzi PRAWĄ krawędzią kadru (jak w filmie -- ECHO-111).
+Nie odwraca się do kamery. Nie wraca.
+Kamera zostaje przy pustym boksie. Fiolka stoi na swoim miejscu.
+Jest pusta.
+
+
+SCENA 1  [CZAS: 1:16,5]
+EXT./INT. WARSZAWA -- RANEK, ZWYKŁY DZIEŃ
+
+  Muzyka: ciepła, ambientowa, miejska. Żadnego niepokoju.
+  Barwy: złociste, nasycone. To jest świat, który działa.
+
+Warszawa z zewnątrz. Tramwaj na Nowym Świecie jedzie prosto po torach
+(koła na szynach). W tym pierwszym ujęciu nie ma murka. Ludzie z kawami
+na wynos, rowery, psy na smyczach, mężczyźni i kobiety razem,
+śmiech przy stolikach. Zwykły ranek.
+
+KAROLINA i MICHAŁ siedzą na murku przed budynkiem uczelni.
+On ma sweter -- jasnożółty, z naszywką dinozaura w okularach z przodu i taką samą
+na plecach (w każdym ujęciu).
+Siedzą spokojnie i patrzą na siebie. Nikt nic nie pokazuje palcem.
+Zbliżenie: Karolina chwyta w palce jego sweter obok dinozaura
+(dinozaur cały czas widoczny). Dopiero potem pada pytanie.
+
+  KAROLINA
+  Skąd ty w ogóle masz takie rzeczy.
+
+  MICHAŁ (wzruszenie ramionami, bez wstydu)
+  Mama kupiła na świętego Mikołaja. Powiedziałem, że ładny.
+
+  KAROLINA
+  Mikołaj przynosi dzieciom do szóstego roku życia.
+
+  MICHAŁ
+  A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.
+
+Karolina śmieje się cicho, przez uśmiech. Michał też, ciszej, chwilę po niej. Bierze jej rękę.
+Zwykła, młoda, prosta chwila. Nic się nie zapowiada.
+
+Telefon Karoliny wibruje.
+
+  KAROLINA (patrzy na ekran)
+  Moja mama.
+
+  MICHAŁ
+  No weź, odbierz.
+
+  KAROLINA (odbiera)
+  Mamo -- tak, już wychodziłam, wiem, że --
+
+  MARTA (przez telefon, słychać, że jest w pośpiechu)
+  Karolina, czy wzięłaś klucze od piwnicy, bo --
+
+  KAROLINA
+  Mamo, mam zajęcia za osiem minut.
+
+  MARTA
+  Tak, tak, dobrze, to do wieczora.
+
+Rozłączenie. Karolina chowa telefon. Michał wstaje z murka,
+podaje jej rękę.
+
+  MICHAŁ
+  No to co, kawa po wykładzie?
+
+  KAROLINA
+  Kawa po wykładzie.
+
+Nowe ujęcie, z innego kąta: szeroko, od tyłu, z dalsza.
+Idą razem w stronę budynku. Karolina odwraca się raz jeszcze
+i patrzy na jego sweter ze śmiechem. On rozkłada ręce.
+
+Przy torach zatrzymują się -- jedzie tramwaj. Stoją obok siebie, trzymając się za ręce,
+i czekają, aż przejedzie. Gdy tylko tył tramwaju ich minie, od razu ruszają i przechodzą przez tory na drugą stronę ulicy -- naturalnie, jak ludzie, którzy idą, gdy tylko droga jest wolna
+(nie czekają, aż tramwaj wyjedzie z kadru). Ten sam tramwaj co na początku sceny.
+Nikt nie znika z kadru -- są widoczni do ostatniej klatki.
+Świat trwa. Ciepło. Kompletność.
+
+
+SCENA 2  [CZAS: 1:05,3]
+INT. CENTRUM DYSPOZYTORSKIE PSE, WARSZAWA -- TO SAMO RANO
+
+  Sala pełna ludzi, ekranów, rozmów.
+
+Ogromna sala operacyjna. Na telebimie mapa sieci energetycznej
+Polski w czasie rzeczywistym (zarys Polski, bez napisów). Zielona, spokojna.
+Kamera powoli zjeżdża i najeżdża na salę.
+
+Szklane drzwi sali są zamknięte. MARTA otwiera je, wchodzi
+powoli (nie biegnie) i zamyka je za sobą ręką. Ma kawę na wynos
+(papierowy kubek z wieczkiem), tablet i czarny plecak.
+Już przy wejściu czyta raport na tablecie. TOMEK kiwa głową w jej stronę.
+Bez odgłosu kroków.
+
+  TOMEK
+  Dobry. Rogowiec znowu dał znać o sobie.
+
+Marta odstawia kawę i siada przy biurku; dopiero siedząc zdejmuje
+plecak i wiesza go na oparciu pustego krzesła obok swojego.
+(Kolejność jak w filmie -- decyzja właściciela 2026-12-06, ECHO-110.)
+
+  MARTA (siedząc, nie odrywając wzroku od tabletu)
+  Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?
+
+  TOMEK
+  Od siódmej.
+
+  MARTA
+  To czekamy na raport. Co innego?
+
+  TOMEK
+  Nic pilnego. Normalna środa.
+
+Marta kiwa głową. Normalna środa.
+
+Na biurku Marty, przy raportach i czarnym ceramicznym kubku: żółta teczka
+w twardej okładce. Leży płasko na papierach (ujęcie z boku, jak w filmie).
+Widz ją widzi przez chwilę. Nie wie jeszcze, co to.
+
+Marta odkłada teczkę do szafy (szara szafa, jedne drzwiczki,
+już OTWARTA na początku ujęcia -- otwierania nie pokazujemy; zamyka LEWĄ).
+Bierze raport od Tomka PRAWĄ ręką. Jedno ujęcie = jedno miejsce.
+(Kubek, teczka i szafa jak w filmie -- decyzja właściciela 2026-12-06, ECHO-110.)
+Normalna środa.
+
+Przy szklanych drzwiach sali (zamkniętych) Marta mija Tomka.
+Zatrzymuje się na sekundę. W kadrze dokładnie dwie osoby.
+
+  MARTA (jakby mimochodem)
+  Słuchaj -- Aga Bryk dzwoniła ostatnio?
+
+  (Kwestia uproszczona -- ECHO-111. W obecnym filmie jest jeszcze
+  stara wersja; nowe nagranie i synchronizacja przy regeneracji.)
+
+  TOMEK (nie rozumiejąc pytania)
+  Co?
+
+  MARTA (macha ręką, z lekkim uśmiechem)
+  Nieważne, za dużo na głowie. Idę do sali.
+
+Kończy kwestię, odwraca się i spokojnie odchodzi w prawo,
+w głąb sali -- NIE przez drzwi. Tomek zostaje sam przy drzwiach.
+
+Kamera statyczna, ogólny plan sali. Marta z raportem idzie
+po wolnej podłodze przed rzędem biurek do swojego krzesła
+(puste, wsunięte pod biurko; plecak wisi na krześle obok),
+odsuwa je prawą ręką, siada, kładzie raport na biurku.
+Nikt nie przechodzi przez meble.
+Normalna środa. Marta wraca do swoich monitorów.
+
+
+WSTAWKA MEDIALNA -- T−10  [CZAS: ok. 0,75 min]
+
+  Kadr telewizyjny. Ton: profesjonalny. Zarządzany niepokój.
+
+Studio informacyjne. Prezenterka przy biurku.
+
+  PREZENTERKA
+  Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne
+  posiedzenie w Genewie. Temat: niezidentyfikowane
+  zachorowania wśród mężczyzn w Niemczech, Francji
+  i Skandynawii. Rzecznik WHO zapewnił, że sytuacja
+  jest monitorowana i nie ma podstaw do niepokoju.
+
+Pasek na dole: "WHO -- POSIEDZENIE KRYZYSOWE."
+Prezenterka przechodzi do następnego tematu.
+Gospodarka. Wybory lokalne w Austrii. Normalność.
+
+
+SCENA 4  [CZAS: 1:12,5]
+INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH -- RANEK
+T−9
+
+  Napis na początku sceny: T−9.
+
+  Szpital działa pełną parą. Hałas, ruch.
+
+AGA BRYK idzie korytarzem z wynikami, czyta w ruchu (kamera za nią).
+34 lata. Krótkie włosy, twarz skupiona, krok pewny.
+Z naprzeciwka -- PAWEŁ, chirurg, z trzema studentami
+(dwie studentki z kucykami, student jasny blondyn).
+Korytarz widziany ściśle z boku. Aga i Paweł idą ku sobie
+i zatrzymują się blisko siebie, twarzą w twarz (ok. 0,8 m).
+Studenci nie zatrzymują się -- przechodzą za nimi i znikają z kadru.
+Zostają tylko oni dwoje.
+
+  PAWEŁ
+  Obiad odpada. Mam operację o czternastej i raport po.
+
+  AGA
+  Wiem. Jest zupa w termosie.
+
+  PAWEŁ (ciepło)
+  Kochana jesteś.
+
+Paweł delikatnie obejmuje ją jedną ręką za ramię (bark)
+i krótko całuje w czoło. Puszcza ją.
+
+  AGA (z uśmiechem)
+  Ty też.
+
+Potem każde idzie w swoją stronę -- Paweł w lewo, Aga w prawo.
+Naturalnie, bez teatralności: małżeństwo po kilku latach
+szpitalnych dyżurów.
+
+Drzwi sali, kamera na wprost od korytarza. Gładkie szare drzwi
+bez okienka, zawiasy po prawej, klamka po LEWEJ, otwierają się do sali.
+Aga otwiera je PRAWĄ ręką, wchodzi, odwraca się, przekłada wyniki
+do prawej ręki i zamyka drzwi za sobą LEWĄ ręką (klamka od środka).
+
+Sala: jedno łóżko pełnej długości. Na łóżku -- mężczyzna, około 45 lat.
+Gorączka. Dziwna symetryczna wysypka wzdłuż szyi.
+
+PIELĘGNIARKA JOANNA czeka po drugiej stronie łóżka, przy oknie.
+Aga podchodzi do łóżka z lewej strony, odkłada wyniki i zakłada
+jasnoniebieskie rękawiczki. Rozmawiają naprzeciw siebie,
+nad łóżkiem, na wysokości szyi pacjenta. Nikt nie zmienia strony.
+
+  AGA
+  Kiedy pojawiła się wysypka?
+
+  JOANNA
+  Wczoraj wieczór. Doktor Bryk -- mamy podobny przypadek
+  w sali ósmej. I jeden na izbie przyjęć od rana.
+
+  AGA
+  Wszyscy mężczyźni?
+
+  JOANNA
+  Tak.
+
+Aga patrzy na wysypkę. Palcem wskazującym prawej dłoni
+w rękawiczce przesuwa wzdłuż linii zmian skóry, spod ucha w dół. Jej twarz -- skupienie kliniczne.
+Nie strach. Rozpoznawanie anomalii.
+
+  AGA
+  Zgłoś do nadzoru epidemicznego. I zbierz wymazy
+  od wszystkich trzech.
+
+  JOANNA
+  Już zleciłam. Pani doktor -- myśli pani, że to poważne?
+
+Aga idzie do drzwi po wolnej podłodze wzdłuż łóżka. Joanna zostaje na miejscu.
+
+  AGA (już z ręką na klamce)
+  Nie wiem jeszcze. Dlatego pytam.
+
+Drzwi od środka, kamera na wprost: klamka po PRAWEJ, zawiasy po lewej.
+Aga otwiera drzwi LEWĄ ręką, wychodzi, odwraca się i zamyka je
+za sobą PRAWĄ ręką. W kadrze zostaje wezgłowie z pacjentem i krzesło.
+Przed wyjściem Aga zdejmuje rękawiczki (poza kadrem, zanim podejdzie
+do drzwi) i wychodzi z gołymi rękami. (Decyzja właściciela 2026-12-06,
+ECHO-110 -- obowiązuje od najbliższego generowania.)
+
+
+---
+BLOK PRZESZŁOŚCI (1) -- WARSZAWA, 40 LAT WCZEŚNIEJ
+---
+
+
+SCENA P1  [CZAS: ok. 4 min]
+INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO -- PRZESZŁOŚĆ
+(VERA MA 24 LATA)
+
+  Barwa cieplejsza niż Oslo Very, chłodniejsza niż dzisiejsza Warszawa.
+  Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."
+
+Korytarz wydziału. Vera -- 24 lata, jasna, nieśmiała pewność siebie
+kogoś, kto jest mądry i wie o tym, ale jest w nowym miejscu.
+Duży plecak, mapa kampusu w ręce, lekki akcent, kiedy pyta
+o drogę po polsku.
+
+  VERA (do przechodzącej studentki, po polsku z silnym akcentem)
+  Przepraszam... gabinet profesora Dąbrowskiego? Numer...
+
+  STUDENTKA (wskazuje)
+  Drugie piętro, w lewo, ostatnie drzwi.
+
+  VERA
+  Dziękuję. Dziękuję bardzo.
+
+Idzie. Zatrzymuje się przed drzwiami. Puka.
+
+Otwiera MAREK DĄBROWSKI -- 30 lat, nieogolony, w za dużej bluzie,
+z kawą w ręce. Widzi ją. Przez sekundę wygląda, jakby zapomniał,
+że ktoś miał przyjść.
+
+  DĄBROWSKI
+  Vera Strand?
+
+  VERA (po polsku, sztywno)
+  Tak. Przyjechałam na -- stypendium doktoranckie.
+  Departament wirusologii. Pan profesor... pan jest
+  opiekunem naukowym?
+
+  DĄBROWSKI
+  (patrzy na nią przez chwilę)
+  Doktorem. Jeszcze nie profesorem. Wejdź.
+
+Wchodzi. Gabinet: książki wszędzie, wydruki, tablice z równaniami.
+Na biurku kawa, segregatory i coś, co wygląda jak trzy niedokończone
+artykuły jednocześnie.
+
+  DĄBROWSKI (zagarniając ze stołu miejsce)
+  Czytałem propozycję. Ciekawe podejście.
+
+  VERA
+  Dziękuję.
+
+  DĄBROWSKI
+  Mówię "ciekawe", bo jest niekonwencjonalne, nie dlatego,
+  że jest łatwe do obrony. W Polsce recenzenci są
+  konserwatywni. Będziesz musiała uzasadniać każdy krok.
+
+  VERA (spokojnie)
+  Rozumiem.
+
+  DĄBROWSKI
+  (patrzy na nią)
+  Po polsku mówisz dobrze jak na pierwsze tygodnie.
+
+  VERA
+  Uczyłam się rok przed przyjazdem. Słowniki, kursy.
+  Wiedziałam, że tu jadę.
+
+Dąbrowski kiwa głową. Coś w jego twarzy -- nie ocena.
+Bardziej: zainteresowanie.
+
+  DĄBROWSKI
+  W takim razie -- zaczynamy.
+
+Siada przy biurku. Vera siada naprzeciwko. Wyjmuje notatnik.
+Zaczynają.
+
+
+SCENA 5  [CZAS: ok. 2 min]
+INT. CENTRUM PSE -- POPOŁUDNIE
+T−9
+
+Marta przy konsolach. Telebimy spokojne. Rozmawia
+przez słuchawki z Marcinem w terenie.
+
+  MARCIN (przez radio)
+  Izolacja wygląda na R-17 jak myśleliśmy. Mogę naprawić
+  ale potrzebuję zgody na odłączenie czasowe.
+
+  MARTA
+  Daj mi pół godziny. Sprawdzę obciążenie na odcinku.
+
+Telefon na biurku. Wyświetlacz: "Karolina"
+
+  MARTA (odbiera, miękko)
+  Hej. Co tam?
+
+  KAROLINA (cicho, jakby z knajpy)
+  Mamo, byliśmy z Michałem na tej wystawie o której mówiłam.
+
+  MARTA
+  Tej w Zachęcie?
+
+  KAROLINA
+  Tak. I jest jeden obraz, ten wielki z wodospadem,
+  i Michał powiedział, że mu przypomina tatę.
+
+Krótka cisza po stronie Marty.
+
+  MARTA (innym głosem -- trochę cieplejszym i bardziej
+  skupionym naraz)
+  I co? Przypomina?
+
+  KAROLINA
+  Nie wiem. Może trochę. Mamo -- wszystko dobrze?
+
+  MARTA
+  Tak. Idź oglądać wystawę. Dobranoc kochanie.
+
+Rozłączenie. Marta patrzy przez chwilę przed siebie.
+Potem wraca do monitorów.
+
+Ale ta chwila została. Widz to widział.
+
+Na chwilę przed powrotem do pracy -- Marta odblokowuje
+drugi telefon, prywatny. Pisze krótką wiadomość:
+"Aga, jutro możesz pogadać? Przepraszam, że znowu
+o złej porze. M."
+Chowa telefon. Wraca do monitorów.
+
+
+---
+BLOK PRZESZŁOŚCI (2) -- WARSZAWA, 29 LAT WCZEŚNIEJ
+---
+
+
+SCENA P2  [CZAS: ok. 4 min]
+INT. LABORATORIUM UW / MIESZKANIE -- PRZESZŁOŚĆ
+(VERA MA OKOŁO 35 LAT)
+
+  Napis dyskretny w rogu: "WARSZAWA. 29 LAT WCZEŚNIEJ."
+  Vera swobodniejsza, pewniejsza. Polski prawie bez akcentu.
+
+Laboratorium, późny wieczór. Vera i Marek przy tej samej tablicy.
+On pisze, ona poprawia, on kiwa głową. Para, która przez kilkanaście
+lat nauczyła się myśleć razem.
+
+Na tablicy: wspólny schemat. Dwa kolory pisma -- jej i jego.
+
+  VERA (wskazując na równanie)
+  Tu jest problem. Wektor przy tej sekwencji nie jest
+  wystarczająco selektywny -- zadziała na XY, ale też
+  na część XX z anomalią chromosomową.
+
+  DĄBROWSKI
+  (patrzy, milczy przez chwilę)
+  Masz rację. Diabeł tkwi w wariancie rs1799945.
+
+  VERA
+  Właśnie. Więc musimy --
+
+  DĄBROWSKI
+  -- wbudować drugi filtr. Tak.
+
+Kończą zdania wzajemnie. Nie zauważają, że to robią.
+
+Vera siada. Marek siada obok. Blisko -- ale to jest normalne,
+tyle razy siedzieli tak przy tej tablicy.
+
+  DĄBROWSKI (patrząc na schemat)
+  Wiesz, co jest w tym niezwykłe?
+
+  VERA
+  Co?
+
+  DĄBROWSKI
+  Że zaczęłaś ten projekt jako doktorantka i teraz
+  ty wyjaśniasz mi rzeczy, których ja nie widziałem.
+
+Vera patrzy na niego. On patrzy na tablicę.
+
+  VERA (cicho)
+  Pracowałam nad tym od wielu lat.
+
+  DĄBROWSKI
+  Wiem. Dlatego mówię.
+
+Chwila ciszy. On odwraca się. Ich twarze blisko.
+
+Coś jest w tej ciszy -- nie po raz pierwszy, widz to czuje.
+Ale ani jedno, ani drugie nie robi nic.
+
+Marek wstaje. Zbiera papiery.
+
+  DĄBROWSKI
+  Jest późno. Jutro o ósmej mamy radę wydziału.
+
+  VERA
+  Wiem. Idę.
+
+Wychodzi. On patrzy za nią przez chwilę.
+Potem patrzy na tablicę. Na dwa kolory pisma.
+
+
+Cięcie. Mieszkanie. Inny dzień.
+
+Mała kuchnia. Vera przy kuchence, Marek czyta przy stole.
+Przy ścianie -- krzesełko dziecięce. Puste -- dziecko gdzieś
+w pokoju, słychać zabawę. Codzienność, która się zrosła
+z codziennością i nie pamięta początku.
+
+  DĄBROWSKI (nie odrywając wzroku od papieru)
+  Vera -- gdzie jest wydruk z serii trzeciej?
+
+  VERA (miesza coś na kuchence)
+  Na twoim biurku, pod czerwonym segregatorem.
+
+  DĄBROWSKI
+  Pod czerwonym. (wstaje, idzie) Już widzę.
+
+Z pokoju: AGA (mała, może 4-5 lat) wybiega do kuchni.
+
+  AGA (po norwesku -- napisy polskie)
+  Mamma! Pappa powiedział, że możemy jutro do parku!
+
+  VERA (po norwesku, automatycznie, bez zastanowienia)
+  Powiedział? To znaczy, że idziemy.
+
+  AGA (do Marka, który wraca z wydrukiem)
+  Pappaaaaa. Jutro park?
+
+  DĄBROWSKI (po polsku, bierze ją na ręce)
+  Jutro park. Obiecuję.
+
+Aga się śmieje. Vera patrzy na nich przez chwilę
+z łyżką w ręce. Zwykła scena. Zupełnie zwykła.
+
+Koniec bloku przeszłości.
+
+
+SCENA 6  [CZAS: ok. 2 min]
+INT. CENTRUM PSE -- POPOŁUDNIE
+T−9
+
+  Normalna popołudniowa zmiana.
+
+Marta przy konsolach. Telebimy spokojne. Oblicza coś,
+rozmawia z Tomkiem przy mapie sieci.
+
+Nagle: zadzwoniła dyżurna z drugiego końca sali.
+
+  DYŻURNA
+  Marta -- masz pilny na wewnętrznym. Numer trzy.
+
+Marta idzie do telefonu.
+
+  MARTA (odbiera)
+  Kowalska, słucham.
+
+Słucha. Jej twarz się nie zmienia -- ale coś w niej
+zatrzymuje się na sekundę.
+
+  MARTA
+  Kiedy?
+
+Słucha dalej.
+
+  MARTA
+  Rozumiem. Przekażę dalej.
+
+Odkłada słuchawkę. Stoi przez chwilę.
+
+Tomek podchodzi.
+
+  TOMEK
+  Co?
+
+  MARTA
+  Ares IV milczy od czterdziestu ośmiu godzin.
+  ESA nie ma kontaktu. Z Piotrem też.
+
+  (Ares IV -- kiedy statek milknie: T−9 czy dopiero T0 --
+  decyzja razem z E03, ECHO-111. Do tego czasu tekst bez zmian.)
+
+Tomek patrzy na nią.
+
+  TOMEK
+  Pewnie zakłócenia. Zdarzało się.
+
+  MARTA (bardzo spokojnie)
+  Tak. Pewnie zakłócenia.
+
+Wraca do swoich monitorów. Twarz neutralna, zawodowa.
+
+Tylko raz -- przez jedną sekundę -- patrzy na szafę
+gdzie leży żółta teczka.
+
+Potem wraca do pracy.
+
+
+SCENA 8  [CZAS: ok. 1,5 min]
+INT. MIESZKANIE VERY, OSLO -- WIECZÓR
+T−8
+
+  Mieszkanie ascetyczne. Tu się pracuje, nie żyje.
+
+Vera przy laptopie. Portal newsowy. Nagłówek:
+"TAJEMNICZA CHOROBA MĘŻCZYZN -- TRZECI PRZYPADEK W BERLINIE."
+
+Vera czyta. Jej twarz -- skupienie. Kalkulacja.
+
+Obok laptopa: wydruki. Na wierzchu strona tytułowa publikacji.
+Nazwisko autora: prof. Marek Dąbrowski.
+W przypisach, drobnym drukiem: "V. Strand (dane własne, niepublikowane)."
+
+Vera przesuwa wydruk. Chowa pod innymi papierami.
+Bierze telefon. Patrzy na ekran.
+
+Kontakt: "Aga". Zdjęcie profilowe -- Aga z dwiema małymi
+dziewczynkami, wszyscy w parku, słońce.
+
+Vera patrzy na zdjęcie przez chwilę.
+Kciuk przy przycisku. Nie naciska.
+
+Odkłada telefon ekranem do dołu.
+Podchodzi do okna. Oslo w nocy -- spokojne, nieświadome.
+
+Trzeci przypadek w Berlinie. Vera wie, co to znaczy.
+Tylko ona wie.
+
+
+WSTAWKA MEDIALNA -- T−7  [CZAS: ok. 1 min]
+
+  Kilka ekranów naraz. Ton zmienił się --
+  nie panika, ale już nie spokój.
+
+Pasek TVN: "WIRUS Y (HYV-1): ŚMIERTELNOŚĆ U MĘŻCZYZN WYSOKA -- WHO POTWIERDZA"
+Pasek TVN24: "WIRUS Y -- ŚMIERTELNOŚĆ BARDZO WYSOKA U HOSPITALIZOWANYCH MĘŻCZYZN"
+Pasek CNN po angielsku: "MALE DEATHS SURGE ACROSS EUROPE"
+
+Kolejka przed szpitalem w Warszawie -- długa, spokojna.
+Kolejka przed apteką -- wykupione maseczki.
+
+Kadr: telefon Karoliny. Wiadomość od Michała, godzina 18:23:
+"Cześć :) słyszałaś o tym? Tata mówi żeby się nie panikować.
+Mam trochę gardło ale pewnie z klimy. Jutro normalnie tak?"
+Karolina pisze odpowiedź. Widz nie widzi treści.
+
+
+---
+BLOK PRZESZŁOŚCI (3) -- WARSZAWA, ZDRADA
+---
+
+
+SCENA P3  [CZAS: ok. 5 min]
+INT. KORYTARZ WYDZIAŁU / GABINET / MIESZKANIE -- PRZESZŁOŚĆ
+(VERA MA OKOŁO 49 LAT)
+
+  Napis dyskretny w rogu: "WARSZAWA. 15 LAT WCZEŚNIEJ."
+  Vera w pełni siebie -- doświadczona, pewna, u szczytu kariery.
+  Ale coś w jej twarzy czytamy inaczej niż wtedy.
+
+Korytarz wydziału. Vera idzie z teczką. Mija gabinet Marka.
+Drzwi uchylone.
+
+Przez szparę: Marek przy biurku. Obok niego -- DOKTORANTKA,
+może 27 lat. Przechylona nad jego biurkiem. Zbyt blisko.
+On coś do niej mówi, cicho. Ona się śmieje.
+Jego ręka na jej ramieniu. Nie dotykiem koleżeńskim.
+
+Vera zatrzymuje się. Patrzy przez może cztery sekundy.
+
+Potem idzie dalej. Równym krokiem. Twarz -- kamienna.
+Tak wygląda coś, co człowiek wiedział od jakiegoś czasu
+i właśnie przestał móc nie wiedzieć.
+
+
+Cięcie. Mieszkanie. Wieczór.
+
+Vera siedzi przy stole. Aga (19 lat) właśnie wróciła --
+odrzuca plecak przy drzwiach, otwiera lodówkę.
+
+  AGA (po polsku, naturalnie)
+  Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.
+
+  VERA (po polsku, spokojnie)
+  Zupa w garnku. Podgrzej.
+
+Aga podgrzewa. Siada przy stole. Patrzy na matkę.
+
+  AGA
+  Wszystko dobrze?
+
+  VERA
+  Tak.
+
+  AGA (nie jest przekonana, ale nie drąży)
+  Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.
+
+  VERA
+  (krótka cisza)
+  Idź, jeśli chcesz.
+
+  AGA
+  Mamo.
+
+  VERA
+  Aga. Zjedz zupę.
+
+Aga patrzy na matkę przez chwilę. Zaczyna jeść.
+Vera siedzi przy stole z herbatą. Nie pije jej.
+
+
+Cięcie. Później tej samej nocy.
+
+Vera i Marek w kuchni. Aga śpi. Cisza między nimi
+gęstsza niż powinna być o tej porze w domu.
+
+  VERA (bez dramatyzmu, po polsku)
+  Wiem o Kaśce.
+
+Marek stoi przy zlewie. Nie odwraca się od razu.
+
+  DĄBROWSKI
+  Vera --
+
+  VERA
+  Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.
+
+Marek odwraca się. Patrzy na nią.
+
+  DĄBROWSKI
+  (długa chwila)
+  Nie wiem.
+
+Vera kiwa głową. Jakby to była odpowiedź, której
+się spodziewała i której się bała jednocześnie.
+
+  VERA
+  To ja wiem.
+
+Wstaje. Wychodzi z kuchni.
+
+Marek zostaje przy zlewie. Patrzy przez okno.
+Za oknem Warszawa w nocy.
+
+
+Cięcie. Kilka tygodni później.
+
+Vera w gabinecie, pakuje rzeczy do pudełka. Spokojnie,
+metodycznie. Zdjęcia ze ściany. Książki z półki.
+
+AGA stoi w drzwiach. Patrzy.
+
+  AGA (po norwesku -- napisy polskie)
+  Naprawdę wyjeżdżasz.
+
+  VERA (po norwesku, nie przerywając pakowania)
+  Tak.
+
+  AGA
+  Do Norwegii.
+
+  VERA
+  Jest projekt w Oslo. Dostałam finansowanie.
+
+  AGA (po chwili)
+  To nie dlatego.
+
+Vera zatrzymuje się. Patrzy na córkę.
+
+  VERA
+  Nie tylko dlatego.
+
+Aga podchodzi. Siada na krześle przy biurku.
+
+  AGA
+  Nie musisz uciekać. To ty powinnaś zostać.
+  On powinien wyjść.
+
+  VERA
+  Aga.
+
+  AGA
+  Co?
+
+  VERA
+  Muszę wyjechać. To było moje. Ten projekt, ta praca.
+  Muszę to zrobić sama, bez -- bez tego wszystkiego.
+
+Aga patrzy na matkę przez długą chwilę.
+
+  AGA (cicho)
+  Wrócisz?
+
+  VERA
+  (milczy przez chwilę)
+  Zadzwonię, kiedy dojadę.
+
+To nie jest odpowiedź na pytanie. Obie o tym wiedzą.
+
+Vera wraca do pakowania.
+Aga zostaje na krześle i patrzy, jak matka pakuje swoje życie
+do dwóch pudełek i jednej walizki.
+
+Koniec bloku przeszłości.
+
+
+SCENA 7  [CZAS: ok. 3 min]
+INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH -- WIECZÓR
+T−7
+
+  Wideokonferencja. Twarze lekarzy z Europy na ekranie.
+
+  LEKARZ Z BERLINA
+  Śmiertelność wynosi już kilkadziesiąt procent wśród
+  hospitalizowanych. Samo leczenie objawowe nie daje efektów.
+
+  AGA
+  Mechanizm?
+
+  LEKARZ Z BERLINA
+  Chromosom Y. Wirus rozpoznaje specyficzną sekwencję
+  na ramieniu krótkim i uruchamia kaskadę w komórkach
+  odpornościowych. To nie jest mutacja naturalna.
+  Nikt nie ewoluuje z taką precyzją.
+
+Cisza na połączeniu.
+
+  AGA (bardzo cicho)
+  Ktoś to zaprojektował.
+
+  LEKARZ Z BERLINA
+  Mechanizm wyklucza ewolucję naturalną.
+  WHO i Interpol prowadzą śledztwo.
+
+Aga rozłącza połączenie. Siedzi bez ruchu.
+
+Wstaje. Idzie do okna. Na korytarzu za szybą -- Paweł.
+Żywy. Rozmawia z rezydentką, gestykuluje, tłumaczy.
+
+Aga kładzie dłoń na szybie.
+
+Chromosom Y. Selektywna sekwencja. Kaskada odpornościowa.
+
+Jej twarz -- skupienie lekarki. Ale pod spodem coś jeszcze.
+Coś, czego widz jeszcze nie potrafi nazwać.
+
+
+SCENA 9  [CZAS: ok. 3 min]
+INT. SALON MARTY -- WIECZÓR
+T−6
+
+  Telewizor. Program informacyjny.
+
+Na pasku: "WIRUS Y (HYV-1): WHO -- ŚMIERTELNOŚĆ U MĘŻCZYZN BARDZO WYSOKA."
+
+Marta na kanapie. Karolina na fotelu z telefonem.
+To nie jest już zwykły wieczór.
+
+  KAROLINA (nie odrywając wzroku od telefonu)
+  Michał mówi, że jego tata jest w szpitalu od wczoraj.
+
+Marta nic nie mówi.
+
+  KAROLINA
+  Mamo.
+
+  MARTA
+  Słyszę.
+
+  KAROLINA
+  Czy to jest...
+
+  MARTA
+  Nie wiem jeszcze.
+
+Karolina patrzy na ekran telefonu. Michał pisał.
+Teraz nie pisze.
+
+  KAROLINA (cicho)
+  On jest zdrowy. Ma gorączkę, ale powiedzieli, że to nie...
+
+  MARTA
+  Karolina.
+
+  KAROLINA
+  Co?
+
+  MARTA
+  Jedz.
+
+Karolina patrzy na talerz, który stoi przed nią
+od pół godziny i jest nietknięty. Bierze widelec.
+
+Telewizor gada. Marta słucha.
+
+
+WSTAWKA MEDIALNA -- T−5  [CZAS: ok. 1 min]
+
+  To już nie jest zarządzany niepokój.
+
+Studio. Epidemiolog -- zmęczona, bez owijania w bawełnę:
+
+  EPIDEMIOLOG
+  Śmiertelność u mężczyzn -- we wszystkich
+  udokumentowanych przypadkach -- jest bardzo
+  wysoka. Wirus rozpoznaje sekwencję
+  chromosomu Y. Nie mamy leczenia przyczynowego.
+  Pracujemy.
+
+Cisza w studiu po tym zdaniu.
+
+Kadr: telefon Karoliny.
+Wiadomość od Michała, godzina 09:47:
+"Jestem w szpitalu, to pewnie nic. Przyjdź dzisiaj?"
+Karolina wybiera jego numer.
+Sygnał. Sygnał. Poczta głosowa.
+Karolina odkłada telefon. Patrzy w ścianę.
+
+
+---
+BLOK PRZESZŁOŚCI (4) -- KRADZIEŻ BADAŃ
+---
+
+
+SCENA P4  [CZAS: ok. 3,5 min]
+INT. GABINET W OSLO / MIESZKANIE W OSLO -- PRZESZŁOŚĆ
+(VERA MA OKOŁO 52 LATA)
+
+  Napis dyskretny w rogu: "OSLO. 12 LAT WCZEŚNIEJ."
+  Vera w Norwegii -- wróciła do swojego języka, swojego miasta.
+  Ale nie do siebie.
+
+Gabinet na uniwersytecie w Oslo. Vera przy laptopie.
+Ktoś przysłał jej link. Otwiera.
+
+Strona czasopisma naukowego. Artykuł.
+Tytuł: "Selektywna kaskada odpornościowa przy sekwencji
+chromosomu Y -- nowy mechanizm i implikacje kliniczne."
+Autor: prof. Marek Dąbrowski, Uniwersytet Warszawski.
+
+Vera czyta. Zaczyna od tytułu. Czyta każde zdanie.
+Jej twarz -- nic. Absolutnie nic.
+
+Czyta dalej. Metodologia. Wyniki. Dyskusja.
+To są jej wyniki. Jej metodologia. Jej pięć lat pracy
+przed wyjazdem i trzynaście lat przed tym.
+
+W przypisach, drobnym drukiem, na stronie czternastej:
+"Dane wstępne: V. Strand (materiały niepublikowane)."
+
+Vera zatrzymuje się na tym przypisie. Czyta go trzy razy.
+
+Zamyka laptopa.
+
+Siedzi w ciszy przez bardzo długą chwilę.
+
+Potem wstaje. Podchodzi do okna.
+Oslo w deszczu. Jej miasto. Jej okno.
+
+  VERA (do siebie, bardzo cicho, po norwesku -- napisy)
+  Moje.
+
+Jedno słowo.
+
+Stoi przy oknie. Deszcz pada.
+
+Cięcie. Laboratorium. Noc.
+
+Vera przy stanowisku. Nie projekt, który finansuje uczelnia.
+Coś osobnego, nocnego, skrywanego.
+
+Na ekranie: sekwencja. Znana jej na pamięć.
+Chromosom Y. Kaskada odpornościowa.
+
+Vera zaczyna wpisywać zmiany. Nie terapeutyczne.
+Coś innego. Coś czego nikt nie zlecił.
+
+Na tablicy obok: napis. Właśnie go napisała.
+Jedno słowo: "Adam."
+
+Kamera zostaje na tym słowie.
+
+Koniec bloku przeszłości.
+
+
+SCENA 10  [CZAS: ok. 2,5 min]
+INT. POKÓJ KAROLINY -- POPOŁUDNIE
+T−5
+
+  Cisza. Bez muzyki.
+
+Karolina siedzi na podłodze pod oknem.
+Telefon na kolanie, ekran ku górze.
+
+Ostatnia wiadomość od Michała: "Gorączka trochę spada.
+Nie martw się." Godzina: wczoraj, wieczór.
+Po wczoraj: nic.
+
+Karolina wychodzi do galerii połączeń. Naciska jego numer.
+Automat: "Numer jest chwilowo niedostępny."
+
+Rozłącza. Siedzi.
+
+Na krześle w kącie pokoju -- zostawiony sweter.
+Jasnożółty. Z dinozaurem w okularach.
+
+Karolina patrzy na niego przez długi czas.
+
+Wstaje. Podchodzi. Bierze sweter w dwie ręce.
+Nie zakłada. Tylko trzyma.
+
+Siada z powrotem na podłodze.
+Sweter w ramionach. Okno. Niebo. Cisza.
+
+
+SCENA 11  [CZAS: ok. 3,5 min]
+INT. CENTRUM PSE -- RANEK
+T−4
+
+  Sala normalnie wyglądająca -- ale dwa miejsca są puste.
+
+  MARTA (do Beaty)
+  Gdzie jest Tomek?
+
+  BEATA
+  Dzwoniła jego żona. Ma gorączkę od przedwczoraj.
+  I Marek też nie będzie. I Kacper powiedział, że...
+
+Beata urywa. Patrzą na siebie.
+
+Nie trzeba kończyć zdania.
+
+  MARTA
+  Dobrze. Przejmujemy ich stanowiska.
+  Ty dajesz radę przy R-szesnaście?
+
+  BEATA
+  Dawałam radę na szkoleniu trzy lata temu.
+
+  MARTA
+  To dajesz radę teraz.
+
+Marta siada przy konsoli Tomka. Dwie inne kobiety
+wchodzą do sali z laptopami. Marta kiwa głową
+w stronę wolnych stanowisk.
+
+  MARTA (nie odwracając się)
+  Agnieszka -- bierz R-dziewiętnaście. Ela -- R-dwadzieścia dwa.
+  Loginy na karteczkach przy klawiaturach.
+
+Nie pyta, czy dadzą radę. Zakłada, że dadzą.
+
+Mapa za nią -- więcej pomarańczowych punktów niż tydzień temu.
+
+Marta sprawdza telefon przez sekundę -- instynkt.
+Chowa go z powrotem. To nie jest moment na instynkty.
+
+
+SCENA 12  [CZAS: ok. 5 min]
+INT. SZPITAL BIELAŃSKI, OIT -- NOC
+T−1
+
+  Paweł na łóżku. Monitor. Gorączka wysoka.
+
+Aga przy nim. Siedzi. Trzyma go za rękę.
+Lekarka i żona naraz. Obie wiedzą.
+
+  PAWEŁ (głosem, który gorączka już trochę zmieniła)
+  Przepraszam, że zawsze mówiłem, że nie umiesz się
+  rozluźnić w weekendy.
+
+  AGA
+  Nie przepraszaj za to teraz.
+
+  PAWEŁ
+  Miałaś rację, że ta kuchnia jest za mała.
+
+  AGA
+  Paweł.
+
+  PAWEŁ
+  Co?
+
+  AGA
+  Nie rób podsumowania.
+
+Cisza. Monitor bije.
+
+  PAWEŁ
+  Dziewczynki są u twojej mamy sąsiadki?
+
+  AGA
+  Tak. U Bożeny. Śpią już pewnie.
+
+  PAWEŁ
+  Dobrze.
+
+Zamyka oczy. Monitor bije dalej.
+Aga patrzy na jego twarz.
+
+  PAWEŁ (po dłuższej chwili, nie otwierając oczu)
+  Aga.
+
+  AGA
+  Jestem.
+
+  PAWEŁ
+  Zostań.
+
+  AGA
+  Jestem tu. Nigdzie nie idę.
+
+Aga ściska jego rękę. Mocniej niż trzeba.
+Monitor bije. Bije. Bije.
+
+
+WSTAWKA MEDIALNA -- T−1  [CZAS: ok. 0,75 min]
+
+  Kilka kanałów wyłączyło się bez wyjaśnienia. Zostały trzy.
+
+Prezenterka -- ta sama bluzka drugi dzień z rzędu.
+Premier na żywo -- blady, tygodniowy brak snu:
+
+  PREMIER
+  Ogłaszam stan wyjątkowy na terenie całego kraju.
+  Wzywam wszystkich obywateli do...
+
+Za plecami premiera -- kobieta. Wicepremier Wolska.
+Obserwuje go. Wie, co będzie. Czeka.
+Kamera ani razu nie trafia na jej twarz z bliska.
+Ale stoi tam. Patrzy.
+
+
+SCENA 13  [CZAS: ok. 2 min]
+INT. SZPITAL BIELAŃSKI, KORYTARZ -- ŚWIT
+T0
+
+  Aga siedzi na krześle przy ścianie. Oczy suche.
+  Za zmęczona na płacz.
+
+Joanna podchodzi. Siada obok. Cisza.
+
+  JOANNA (cicho)
+  O której?
+
+  AGA
+  O czwartej czternaście.
+
+  (Paweł umiera o 4:14 w dniu T0 -- Zero Day. ECHO-111.)
+
+Joanna kiwa głową.
+
+  AGA (po długiej chwili)
+  Ilu mamy nowych od północy?
+
+  JOANNA
+  Nie liczyłam.
+
+  AGA
+  Policz. I przygotuj drugie piętro -- będziemy
+  potrzebować miejsca.
+
+Aga wstaje. Prostuje się.
+I idzie dalej.
+
+Widz widzi jej plecy, jak idzie korytarzem.
+Nie odwraca się.
+
+
+SCENA 14 -- ZERO DAY  [CZAS: ok. 4 min]
+MONTAŻ -- T0
+
+  Muzyka: narasta od zera. Smyczki, cisza, smyczki.
+
+Mapa świata. Pomarańczowa -- od brzegów ku środkowi.
+Pierwsze czerwone punkty. Przy każdym z nich -- sygnał syreny alarmowej.
+Cichy. Odległy. Powtarzający się.
+
+WHO. Kobieta na podium. Czyta coś z kartki.
+Nie może skończyć. Ktoś jej podaje szklankę wody.
+
+Ulice Warszawy. Puste. Jeden pies bez smyczy.
+
+Centrum PSE. Marta i dwie kobiety przy konsolach.
+Osiemdziesiąt procent stanowisk pustych.
+Zostawione kubki. Krzesło przewrócone.
+
+Szpital. Aga biegnie korytarzem.
+Biegnie i nie zatrzymuje się.
+
+Mieszkanie Karoliny. Karolina siedzi na podłodze pod oknem.
+Telefon w ręce. Czarny ekran.
+Sweter Michała leży na fotelu.
+Żółty. Z dinozaurem.
+
+Vera w anonimowym hotelu w Oslo. Telewizor. Mapa świata.
+Na jej twarzy -- nie triumf. Absolutna, zimna pustka.
+Jakby dopiero teraz rozumiała pełną wagę tego, co zrobiła.
+
+Centrum dowodzenia ESA, Darmstadt. Kobieta przy konsoli.
+Miga ekran: "ARES IV -- SIGNAL INTERRUPTED."
+Kobieta wpatruje się w ekran.
+
+Genewa. Konferencja prasowa WHO. Ta sama kobieta, co wcześniej
+przy podium -- teraz skończyła czytać. Podnosi głowę.
+
+  RZECZNIK WHO (po angielsku -- napisy polskie)
+  Wirus Y. Klinicznie HYV-1. Śmiertelność u mężczyzn:
+  sto procent. Nie odnotowano żadnego przypadku przeżycia.
+
+Sala bez pytań. Cisza zamiast pytań.
+
+Powrót do Marty. Siedzi sama przy głównej konsoli.
+Mapa za nią prawie cała pomarańczowa.
+Kilkanaście czerwonych punktów -- każdy z sygnałem alarmowym.
+Od brzegów ku środkowi. Jeszcze nie wszystko. Ale już wiadomo.
+
+Marta podnosi głowę. Patrzy na mapę.
+
+Karolina. Siedzi na podłodze pod oknem.
+Sweter Michała leży na fotelu.
+Żółty. Z dinozaurem.
+
+Cięcie.
+
+Aga -- przy stole w laboratorium.
+Na ekranie dwie sekwencje genetyczne, ułożone obok siebie.
+Porównuje je. Ręce się nie trzęsą.
+Patrzy na wynik.
+
+  AGA (szeptem, do siebie)
+  To niemożliwe.
+
+Vera -- w hotelu. Telewizor wyłączony.
+Patrzy na własne dłonie.
+
+Czarny ekran.
+
+SCENA 15 -- STATEK WIDMO  [CZAS: ok. 1,5 min]
+EXT. BAŁTYK / POKŁAD GAZOWCA LNG -- ŚWIT
+T+8
+
+  Reżysersko: bez muzyki. Tylko morze, wiatr i metal. Pokazujemy mało
+  i powoli -- to nie scena akcji, to obraz, który ma ciążyć. Cała groza
+  jest w tym, że nikt nie żyje, a maszyna płynie dalej.
+
+UJĘCIE 1 -- bardzo szeroko, z góry.
+Otwarte morze o świcie. Płaska, stalowa woda, mgła nad powierzchnią.
+Na środku kadru ogromny gazowiec LNG -- ciemny kadłub, cztery białe
+kopuły zbiorników jak katedry. Płynie. Powoli, równo, prosto. Za rufą
+leniwy kilwater. Żadnej sylwetki na pokładzie. A jednak idzie kursem.
+
+UJĘCIE 2 -- pokład, bliżej.
+Wiatr szarpie postrzępioną flagą. Pusty, oszklony mostek -- nikogo.
+Na pokładzie, pod nadbudówką, leżą postacie. Mężczyźni. Nieruchomi.
+Robocze kombinezony, kaski potoczone obok głów. Jeden osunięty przy
+relingu, jakby przysnął. Mewa siada mu na ramieniu, po chwili odlatuje.
+Metal trzeszczy. Luźna lina uderza o maszt -- raz, drugi. Poza tym nic.
+
+UJĘCIE 3 -- detal mostka.
+Na pulpicie miga czerwona lampka -- w pustkę. Ekran nawigacji:
+kurs ustawiony, prędkość stała, autopilot trzyma linię. Na monitorze
+pełzną współrzędne i jedna nazwa portu docelowego: SWINOUJSCIE --
+GAZOPORT. Nikt tego nie czyta. Statek sam pamięta, dokąd miał płynąć.
+
+UJĘCIE 4 -- powrót na szeroko.
+Gazowiec wychodzi z kadru, dziób wycelowany w cienką kreskę lądu na
+horyzoncie. Tam, daleko, majaczą światła terminalu. Statek widmo idzie
+do portu. Mewy. Woda. Trzeszczący metal.
+
+  Cisza trzyma się dłużej, niż jest wygodnie.
+
+Czarny ekran.
+
+
+KONIEC ODCINKA 1
