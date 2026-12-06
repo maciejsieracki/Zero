@@ -15,7 +15,8 @@ Q = {'001': (H + '068_1795799784_w3CzYHQd8aJa0ramd5r3.mp3', 0.0), '002': (H + '0
      '008': (H + '071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3', 0.0),
      '009': (H + '073_1795799801_bRxC2HOJyKNTA93fDD5B.mp3', 0.0),
      '010a': (D + 'E01-S04-010a_Juz_zlecilam.wav', 0.0),
-     '010b': (D + 'E01-S04-010b_Pani_doktor.wav', 0.0)}
+     '010b': (D + 'E01-S04-010b_Pani_doktor.wav', 0.0),
+     '011': (H + '076_1795799808_YUblRv8sNgSODdEgEIR6.mp3', 0.0)}
 TLO = R + 'scena4/audio/S4_tlo_oddzial_bez_buczenia.wav'
 W = R + 'scena4/wideo/'
 # klip: (glosnosc tla, [(kwestia, start mowy w klipie [s])], [(plik efektu, start [s], glosnosc)])
@@ -34,6 +35,7 @@ KLIPY = {
  'UJ5-09': (0.25, [('006', 0.6)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
  'UJ5-14': (0.25, [('010a', 0.5), ('010b', 2.75)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
  'UJ5-10_11': (0.25, [('007', 1.9), ('008', 3.35)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
+ 'UJ5-15': (0.25, [('011', 0.25)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35), (R + 'elevenlabs_nowe/efekty/S2_drzwi_otwarcie.mp3', 4.1, 0.7), (R + 'elevenlabs_nowe/efekty/S2_drzwi_zamkniecie.mp3', 6.4, 0.7)]),
  'UJ5-13': (0.25, [('009', 0.35)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
 }
 def zrob(cid, tlo, kw, ef=()):

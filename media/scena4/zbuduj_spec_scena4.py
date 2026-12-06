@@ -115,6 +115,19 @@ clips = [
   'downwards, gently, without pressing; Joanna watches, mouth closed. 7.5-10.0 s Aga takes her hand away, straightens up '
   'and raises her eyes to Joanna; both mouths closed. The patient lies still, eyes half closed, mouth closed, breathing '
   'calmly. ' + LIP + PHYS + THREE},
+ {'id': 'UJ5-15', 'duration_s': 8, 'first_frame': K + 'UJ5-15_start.jpg', 'speaks': True,
+  'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
+  'bed, the door on the LEFT wall and the people for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
+  'Joanna stays standing at the RIGHT side of the bed by the window for the whole clip and never walks. Aga stands at the '
+  'CLOSED door on the LEFT wall with her right gloved hand on the handle. Second by second: Speaking window 0.30 to 3.00: '
+  'AGA turns her head over her shoulder towards Joanna and says quietly and honestly in Polish {Nie wiem jeszcze. Dlatego '
+  'pytam.} (short pause between the two sentences); Joanna listens, mouth closed. 3.2-4.2 s Aga presses the handle and '
+  'opens the door INTO the room. 4.2-5.6 s Aga steps out through the doorway into the bright corridor and disappears '
+  'behind the door; she walks only through the open doorway, never through the wall. 5.6-6.6 s the door swings shut and '
+  'is closed. 6.6-8.0 s silence: in the room only Joanna and the patient; Joanna looks at the closed door, mouth closed. '
+  'The patient lies still, eyes half closed, mouth closed. ' + LIP + PHYS +
+  'EXACTLY THREE people while Aga is in the room, then EXACTLY TWO (Joanna and the patient) after she leaves; nobody else '
+  'enters.'},
  {'id': 'UJ5-01', 'duration_s': 4,
   'images': [P + 'AGA_dzis34_tyl.jpg', M6 + 'glowny.jpg'],
   'body': 'Image 1 is Aga seen from behind, Image 2 is the exact hospital ward corridor (keep its walls, doors, windows, '
