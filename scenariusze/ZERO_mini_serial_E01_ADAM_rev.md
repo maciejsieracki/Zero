@@ -56,6 +56,43 @@ jest mniej płynny (jest młodsza, uczy się). W scenach teraźniejszości
 Z Agą rozmawiały po norwesku -- ale w E01 nie ma ich wspólnej sceny.
 
 
+NOTA PRODUKCYJNA (2026-12-06, ECHO-107)
+
+Sceny 0-4 zostały uzupełnione zgodnie z wersją wyprodukowaną
+i zaakceptowaną przez właściciela (film anime, Seedance + ElevenLabs).
+Obowiązują przy kolejnych wersjach. Szczegóły ujęć i wszystkie poprawki:
+docs/produkcja/wideo/regeneracja/REGENERACJA_sceny_0..4.md.
+Napisy czasu w filmie: tylko "T−N" (np. "T−14"), znak minus, bez słowa
+"dni". Napis stoi na POCZĄTKU sceny, której dotyczy.
+Drzwi pokazujemy na wprost. Klamka po prawej: otwiera LEWĄ ręką,
+zamyka PRAWĄ. Klamka po lewej: otwiera PRAWĄ, zamyka LEWĄ.
+Drzwi nie zamykają się same.
+
+
+---
+
+
+SCENA 0 -- CZOŁÓWKA  [CZAS: 35 s]
+
+  Bez dialogów i bez lektora. Tło miejskie, fortepian, cichy pad.
+  Napisy tylko jako osobne plansze (nigdy w generatorze wideo).
+
+Czerń. Wjeżdża tytuł: "ZERO". Znika. (ok. 4 s)
+
+Krótkie, spokojne obrazy -- zwykłe rzeczy, które za chwilę
+będą miały znaczenie (każdy ok. 3,5-4 s):
+  - krzesło, na nim kurtka, obok kubek kawy;
+  - telefon z czarnym ekranem;
+  - pusty murek na Nowym Świecie;
+  - żółty sweter przewieszony przez fotel;
+  - żółta teczka na biurku;
+  - mapa sieci energetycznej na monitorze;
+  - pusta ulica Warszawy, szeroko.
+
+Czerń. Wchodzi i znika karta odcinka: "ADAM".
+ZERO i ADAM nigdy nie są razem na ekranie.
+
+
 ---
 
 
@@ -65,13 +102,17 @@ EXT./INT. WARSZAWA -- RANEK, ZWYKŁY DZIEŃ
   Muzyka: ciepła, ambientowa, miejska. Żadnego niepokoju.
   Barwy: złociste, nasycone. To jest świat, który działa.
 
-Warszawa z zewnątrz. Tramwaj na Nowym Świecie. Ludzie z kawami
+Warszawa z zewnątrz. Tramwaj na Nowym Świecie jedzie prosto po torach
+(koła na szynach). W tym pierwszym ujęciu nie ma murka. Ludzie z kawami
 na wynos, rowery, psy na smyczach, mężczyźni i kobiety razem,
 śmiech przy stolikach. Zwykły ranek.
 
 KAROLINA i MICHAŁ siedzą na murku przed budynkiem uczelni.
-On ma sweter -- jasnożółty, z nadrukiem dinozaura w okularach (z przodu i na plecach).
-Siedzą spokojnie i patrzą na siebie. Karolina chwyta w palce jego sweter przy dinozaurze.
+On ma sweter -- jasnożółty, z naszywką dinozaura w okularach z przodu i taką samą
+na plecach (w każdym ujęciu).
+Siedzą spokojnie i patrzą na siebie. Nikt nic nie pokazuje palcem.
+Zbliżenie: Karolina chwyta w palce jego sweter obok dinozaura
+(dinozaur cały czas widoczny). Dopiero potem pada pytanie.
 
   KAROLINA
   Skąd ty w ogóle masz takie rzeczy.
@@ -85,7 +126,7 @@ Siedzą spokojnie i patrzą na siebie. Karolina chwyta w palce jego sweter przy 
   MICHAŁ
   A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.
 
-Karolina śmieje się cicho, przez uśmiech. Michał też, ciszej. Bierze jej rękę.
+Karolina śmieje się cicho, przez uśmiech. Michał też, ciszej, chwilę po niej. Bierze jej rękę.
 Zwykła, młoda, prosta chwila. Nic się nie zapowiada.
 
 Telefon Karoliny wibruje.
@@ -108,7 +149,7 @@ Telefon Karoliny wibruje.
   MARTA
   Tak, tak, dobrze, to do wieczora.
 
-Rozłączenie. Karolina chowa telefon. Michał wstaje,
+Rozłączenie. Karolina chowa telefon. Michał wstaje z murka,
 podaje jej rękę.
 
   MICHAŁ
@@ -117,11 +158,14 @@ podaje jej rękę.
   KAROLINA
   Kawa po wykładzie.
 
+Nowe ujęcie, z innego kąta: szeroko, od tyłu, z dalsza.
 Idą razem w stronę budynku. Karolina odwraca się raz jeszcze
 i patrzy na jego sweter ze śmiechem. On rozkłada ręce.
 
 Przy torach zatrzymują się -- jedzie tramwaj. Stoją obok siebie, trzymając się za ręce,
-i czekają, aż przejedzie. Gdy tylko tył tramwaju ich minie, od razu ruszają i przechodzą przez tory na drugą stronę ulicy -- naturalnie, jak ludzie, którzy idą, gdy tylko droga jest wolna. Nikt nie znika z kadru.
+i czekają, aż przejedzie. Gdy tylko tył tramwaju ich minie, od razu ruszają i przechodzą przez tory na drugą stronę ulicy -- naturalnie, jak ludzie, którzy idą, gdy tylko droga jest wolna
+(nie czekają, aż tramwaj wyjedzie z kadru). Ten sam tramwaj co na początku sceny.
+Nikt nie znika z kadru -- są widoczni do ostatniej klatki.
 Świat trwa. Ciepło. Kompletność.
 
 
@@ -131,15 +175,22 @@ INT. CENTRUM DYSPOZYTORSKIE PSE, WARSZAWA -- TO SAMO RANO
   Sala pełna ludzi, ekranów, rozmów.
 
 Ogromna sala operacyjna. Na telebimie mapa sieci energetycznej
-Polski w czasie rzeczywistym. Zielona, spokojna.
+Polski w czasie rzeczywistym (zarys Polski, bez napisów). Zielona, spokojna.
+Kamera powoli zjeżdża i najeżdża na salę.
 
-MARTA wchodzi z kawą i plecakiem, już przy wejściu czyta raport
-na tablecie. TOMEK kiwa głową w jej stronę.
+Szklane drzwi sali są zamknięte. MARTA otwiera je, wchodzi
+powoli (nie biegnie) i zamyka je za sobą ręką. Ma kawę na wynos
+(papierowy kubek z wieczkiem), tablet i czarny plecak.
+Już przy wejściu czyta raport na tablecie. TOMEK kiwa głową w jej stronę.
+Bez odgłosu kroków.
 
   TOMEK
   Dobry. Rogowiec znowu dał znać o sobie.
 
-  MARTA (siadając, nie odrywając wzroku od tabletu)
+Marta odstawia kawę, wiesza plecak na oparciu pustego krzesła
+obok swojego i siada.
+
+  MARTA (siedząc, nie odrywając wzroku od tabletu)
   Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?
 
   TOMEK
@@ -153,14 +204,17 @@ na tablecie. TOMEK kiwa głową w jej stronę.
 
 Marta kiwa głową. Normalna środa.
 
-Na biurku Marty, między raportami i kubkiem: żółta teczka
-w twardej okładce. Leży płasko, zakryta papierami.
+Na biurku Marty, między raportami i kubkiem na wynos: żółta teczka
+w twardej okładce. Leży płasko, do połowy zakryta papierami (ujęcie z góry).
 Widz ją widzi przez chwilę. Nie wie jeszcze, co to.
 
-Marta odkłada teczkę do szafy. Zamyka. Bierze raport od Tomka.
+Marta odkłada teczkę do szafy (szara szafa, jedne drzwiczki:
+otwiera LEWĄ, zamyka LEWĄ). Bierze raport od Tomka PRAWĄ ręką.
+Jedno ujęcie = jedno miejsce; szafa zamknięta na początku ujęcia.
 Normalna środa.
 
-Przy wyjściu z sali Marta mija Tomka. Zatrzymuje się na sekundę.
+Przy szklanych drzwiach sali (zamkniętych) Marta mija Tomka.
+Zatrzymuje się na sekundę. W kadrze dokładnie dwie osoby.
 
   MARTA (jakby mimochodem)
   Słuchaj -- ta koleżanka Agi Bryk ze studiów, Marta
@@ -169,9 +223,17 @@ Przy wyjściu z sali Marta mija Tomka. Zatrzymuje się na sekundę.
   TOMEK (nie rozumiejąc pytania)
   Co?
 
-  MARTA
+  MARTA (macha ręką, z lekkim uśmiechem)
   Nieważne, za dużo na głowie. Idę do sali.
 
+Kończy kwestię, odwraca się i spokojnie odchodzi w prawo,
+w głąb sali -- NIE przez drzwi. Tomek zostaje sam przy drzwiach.
+
+Kamera statyczna, ogólny plan sali. Marta z raportem idzie
+po wolnej podłodze przed rzędem biurek do swojego krzesła
+(puste, wsunięte pod biurko; plecak wisi na krześle obok),
+odsuwa je prawą ręką, siada, kładzie raport na biurku.
+Nikt nie przechodzi przez meble.
 Normalna środa. Marta wraca do swoich monitorów.
 
 
@@ -260,67 +322,99 @@ SCENA 3  [CZAS: ok. 2,5 min]
 INT. LABORATORIUM BIOSAFETY LEVEL 4, OSLO -- TERAŹNIEJSZOŚĆ
 T MINUS 14 DNI
 
+  Napis na początku sceny: T−14 (pojawia się i znika w pierwszych sekundach).
+
   Pierwsze zimne ujęcie w całym odcinku.
   Barwa spada natychmiast: fluorescencja, czerń, biel.
-  Cisza zamiast miejskiego hałasu. Szum wentylacji.
+  Cisza zamiast miejskiego hałasu. Bez szumu wentylacji, bez tła --
+  w laboratorium jest cicho (decyzja właściciela).
 
 VERA STRAND -- 64 lata -- stoi przy boksie laminarnym
-w kombinezonie P3. Przed nią na blacie: fiolka z bezbarwnym płynem.
+w białym jednoczęściowym kombinezonie z kapturem, z dużym
+przezroczystym wizjerem (twarz i usta widoczne), w białych
+rękawicach. Przed nią na blacie, w komorze: fiolka z bezbarwnym płynem.
+Drzwi śluzy są poza kadrem i nigdy nie otwierają się w kadrze.
 
 Vera patrzy na nią długo. Nie z wahaniem.
 Z czymś w rodzaju spokoju osoby, która po bardzo wielu latach
 doszła tam, gdzie chciała dojść.
 
 Na ścianie: jedyny odręcznie napisany element pośród wydruków
-naukowych -- krzywa wzrostu. Napis pod nią: "Adam".
+naukowych -- krzywa wzrostu. Napis pod nią: "Adam"
+(dodany w montażu, nie generowany w obrazie).
 
-Vera odwraca się do kamery przemysłowej w rogu. Wyjmuje
-z kieszeni żółtą karteczkę samoprzylepną. Zasłania obiektyw.
-Dokładnie. Bez pośpiechu.
+Vera odwraca się do kamery przemysłowej (na ścianie, ok. 2 m,
+na wysokości górnej krawędzi szyby boksu -- nie musi na nic wchodzić).
+Kilka spokojnych kroków. Wyjmuje z kieszeni żółtą karteczkę
+samoprzylepną. Zasłania obiektyw. Dokładnie. Bez pośpiechu.
+Zbliżenie: kamera zaklejona żółtą karteczką. Karteczka zostaje.
 
-Wraca do boksu.
+Wraca do boksu. Pochyla się, wsuwa dłonie w otwór pod szybą.
 
-  VERA (do siebie, szeptem, po norwesku -- napisy polskie)
+  VERA (do siebie, szeptem -- napis polski na dole kadru)
   Już po wszystkim.
 
-Otwiera fiolkę. Praca trwa krótko. Zamknięta. Skończone.
+  (W wersji wyprodukowanej szept jest po polsku; nota językowa
+  przewiduje norweski -- język szeptu do potwierdzenia przez właściciela.)
 
-Wychodzi. Kamera zostaje przy pustym boksie.
-Fiolka jest pusta.
+Zbliżenie dłoni: otwiera fiolkę, krótka praca, zakręca.
+Dokładnie dwie dłonie, nic się nie rozlewa. Skończone.
 
-  Napis: T MINUS 14 DNI
+Vera wyciąga dłonie, prostuje się, odwraca w LEWO -- w stronę
+śluzy -- i spokojnie wychodzi lewą krawędzią kadru.
+Nie odwraca się do kamery. Nie wraca.
+Kamera zostaje przy pustym boksie. Fiolka stoi na swoim miejscu.
+Jest pusta.
 
 
 SCENA 4  [CZAS: ok. 3 min]
 INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH -- RANEK
 T MINUS 9 DNI
 
+  Napis na początku sceny: T−9.
+
   Szpital działa pełną parą. Hałas, ruch.
 
-AGA BRYK idzie korytarzem z wynikami, czyta w ruchu.
+AGA BRYK idzie korytarzem z wynikami, czyta w ruchu (kamera za nią).
 34 lata. Krótkie włosy, twarz skupiona, krok pewny.
-Przy wejściu do sali -- PAWEŁ, chirurg, z grupą studentów.
-Mija ją w przeciwną stronę.
-
-  PAWEŁ (nie zatrzymując się)
-  Obiad odpada. Mam operację o czternastej i raport po.
-
-  AGA (też nie zatrzymując się)
-  Wiem. Jest zupa w termosie.
+Z naprzeciwka -- PAWEŁ, chirurg, z trzema studentami
+(dwie studentki z kucykami, student jasny blondyn).
+Korytarz widziany ściśle z boku. Aga i Paweł idą ku sobie
+i zatrzymują się blisko siebie, twarzą w twarz (ok. 0,8 m).
+Studenci nie zatrzymują się -- przechodzą za nimi i znikają z kadru.
+Zostają tylko oni dwoje.
 
   PAWEŁ
-  Kochana jesteś.
+  Obiad odpada. Mam operację o czternastej i raport po.
 
   AGA
-  Wiem o tym.
+  Wiem. Jest zupa w termosie.
 
-Mijają się. Żadne nie patrzy drugiemu w oczy --
-nie kłótnia, małżeństwo po kilku latach szpitalnych dyżurów.
+  PAWEŁ (ciepło)
+  Kochana jesteś.
 
-Aga wchodzi do sali. Przy łóżku -- mężczyzna, około 45 lat.
+Paweł delikatnie obejmuje ją jedną ręką za ramię (bark)
+i krótko całuje w czoło. Puszcza ją.
+
+  AGA (z uśmiechem)
+  Ty też.
+
+Potem każde idzie w swoją stronę -- Paweł w lewo, Aga w prawo.
+Naturalnie, bez teatralności: małżeństwo po kilku latach
+szpitalnych dyżurów.
+
+Drzwi sali, kamera na wprost od korytarza. Gładkie szare drzwi
+bez okienka, zawiasy po prawej, klamka po LEWEJ, otwierają się do sali.
+Aga otwiera je PRAWĄ ręką, wchodzi, odwraca się, przekłada wyniki
+do prawej ręki i zamyka drzwi za sobą LEWĄ ręką (klamka od środka).
+
+Sala: jedno łóżko pełnej długości. Na łóżku -- mężczyzna, około 45 lat.
 Gorączka. Dziwna symetryczna wysypka wzdłuż szyi.
 
-PIELĘGNIARKA JOANNA czeka.
+PIELĘGNIARKA JOANNA czeka po drugiej stronie łóżka, przy oknie.
+Aga podchodzi do łóżka z lewej strony, odkłada wyniki i zakłada
+jasnoniebieskie rękawiczki. Rozmawiają naprzeciw siebie,
+nad łóżkiem, na wysokości szyi pacjenta. Nikt nie zmienia strony.
 
   AGA
   Kiedy pojawiła się wysypka?
@@ -335,8 +429,8 @@ PIELĘGNIARKA JOANNA czeka.
   JOANNA
   Tak.
 
-Aga patrzy na wysypkę. Palcem w rękawiczce przesuwa wzdłuż
-linii zmian skóry. Jej twarz -- skupienie kliniczne.
+Aga patrzy na wysypkę. Palcem wskazującym prawej dłoni
+w rękawiczce przesuwa wzdłuż linii zmian skóry, spod ucha w dół. Jej twarz -- skupienie kliniczne.
 Nie strach. Rozpoznawanie anomalii.
 
   AGA
@@ -346,8 +440,15 @@ Nie strach. Rozpoznawanie anomalii.
   JOANNA
   Już zleciłam. Pani doktor -- myśli pani, że to poważne?
 
-  AGA (już wychodzi)
+Aga idzie do drzwi po wolnej podłodze wzdłuż łóżka. Joanna zostaje na miejscu.
+
+  AGA (już z ręką na klamce)
   Nie wiem jeszcze. Dlatego pytam.
+
+Drzwi od środka, kamera na wprost: klamka po PRAWEJ, zawiasy po lewej.
+Aga otwiera drzwi LEWĄ ręką, wychodzi, odwraca się i zamyka je
+za sobą PRAWĄ ręką. W kadrze zostaje wezgłowie z pacjentem i krzesło.
+(Rękawiczki przy wyjściu -- zdejmuje czy nie -- do decyzji właściciela.)
 
 
 WSTAWKA MEDIALNA -- T MINUS 10 DNI  [CZAS: ok. 0,75 min]

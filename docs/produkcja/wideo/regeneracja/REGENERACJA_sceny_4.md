@@ -252,3 +252,8 @@ Zasady: łańcuch ostatnia→pierwsza klatka najwyżej 2–3 ogniwa (§17); każ
 4. UJ5-16: chwyt klamki i klamka zewnętrzna (§18 uzupełnienie) — do naprawy.
 5. Pochodzenie `klatki/UJ5-16_start.jpg` — BRAK DANYCH.
 6. Gwar korytarza przy otwartych drzwiach w UJ5-16 (tło ×0,25 zamiast ×0,8) — do rozważenia.
+
+## 6. Zmiana na następne wersje (właściciel 2026-12-06, ECHO-107)
+
+- **UJ5-04 „Kochana jesteś.”:** Paweł nie tylko całuje Agę w czoło, ale też delikatnie obejmuje ją jedną ręką za ramię (bark). Polecenie w `media/scena4/zbuduj_spec_scena4.py` uzupełnione: „gently puts ONE arm around the shoulders of Aga (his hand rests lightly on her far shoulder) … then lets go of her shoulder”. Zaakceptowany klip zostaje bez zmian (tylko do następnych wersji). `PROMPTY_sceny_4.md` pokazuje polecenie wysłane dla przyjętego klipu, więc tego zdania tam nie ma. Przy regeneracji klatkę startową `UJ5-04_start.jpg` zostawić; objęcie zaczyna się w 2,3 s.
+- Scenariusz E01 (scena 4) uzupełniony o tę zmianę i o całą inscenizację z produkcji.
