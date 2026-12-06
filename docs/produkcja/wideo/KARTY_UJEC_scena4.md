@@ -456,3 +456,11 @@ Agi, eleven_v4, tag „[warmly, smiling, affectionate, a wife to her husband, so
 `media/scena4/audio/dialogi/E01-S04-004_Ty_tez.wav` (0–1,0 s), mowa 0,06–0,80 s (netto 0,74 s).
 **Okno ust UJ5-06: 1,50–2,24.** Prompt UJ5-06: „says {Ty też.} — two very short words, mouth moves only about 0.7 s”.
 W podglądzie: „Kochana jesteś.” do 19,62, „Ty też.” 20,30–21,06 (przerwa 0,68 s, STT). Nagrania „Wiem o tym” → archiwum.
+
+**Poprawka właściciela (2026-12-06): krótsze przerwy między kwestiami.** Montaż (wejście–wyjście w czasie klipu; klipy
+generowane w pełnej długości z sek. 6, cięcia tylko w montażu): 01 0–4 | 02/03 0–6,9 | 04 1,3–3,9 | 05 1,2–3,0 |
+06 1,2–3,2 | 06b 0–5,4 | 07 0–7 | 08 1,2–3,3 | 09 1,3–8,5 | 10 1,3–3,0 | 11 1,2–2,6 | 12a 0–4 | 12b 0–3 | 13 1,2–6,2 |
+14 1,4–5,8 | 15 1,3–9,0. Scena 66,2 s (było 87,8). Przerwy między kwestiami 0,60–0,82 s (STT całego podglądu).
+Dłuższe ciche fragmenty zostają tylko tam, gdzie jest akcja bez słów: przejście Agi do sali + rękawiczki (13,7 s)
+i badanie wysypki (8,2 s). Uwaga dla wideo: części ujęć po kwestii (np. UJ5-06 opuszczanie kartek, UJ5-05 powrót głowy)
+nie wejdą do montażu — sprawdzić ciągłość kartek na cięciu UJ5-06 → UJ5-06b.

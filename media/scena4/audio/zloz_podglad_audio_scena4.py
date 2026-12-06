@@ -9,15 +9,16 @@ J = {k['id']: k for k in json.load(open('docs/produkcja/audio/E01_czasy_realne.j
 # (ujecie, koniec uzytego fragmentu klipu [s], wyciete z poczatku, kwestia, okno ust od startu klipu)
 # UJ5-05 konczy sie w montazu na 3,0 s klipu, UJ5-06 zaczyna od 1,2 s: przerwa Kochana jestes -> Wiem o tym ok. 0,75 s
 # (uwaga wlasciciela 2026-12-06: przerwa byla za duza, ok. 3 s)
-U = [('UJ5-01', 4, 0, None, 0), ('UJ5-02/03', 9, 0, '001', 3.5), ('UJ5-04', 6, 1, '002', 1.5),
-     ('UJ5-05', 3.0, 1, '003', 1.5), ('UJ5-06', 6, 1.2, '004', 1.5), ('UJ5-06b', 6, 0, None, 0),
-     ('UJ5-07', 7, 0, None, 0), ('UJ5-08', 4, 1, '005', 1.5), ('UJ5-09', 10, 1, '006', 1.5),
-     ('UJ5-10', 5, 1, '007', 1.5), ('UJ5-11', 5, 1, '008', 1.5), ('UJ5-12a', 5, 0, None, 0),
-     ('UJ5-12b', 4, 0, None, 0), ('UJ5-13', 8, 1, '009', 1.5), ('UJ5-14', 7, 1, '010', 1.5),
-     ('UJ5-15', 9, 1, '011', 1.5)]
-t = 0.0; ev = []; start = {}
+# Przerwy miedzy kwestiami ok. 0,6-0,8 s (uwaga wlasciciela 2026-12-06: przerwy brzmialy nienaturalnie)
+U = [('UJ5-01', 4, 0, None, 0), ('UJ5-02/03', 6.9, 0, '001', 3.5), ('UJ5-04', 3.9, 1.3, '002', 1.5),
+     ('UJ5-05', 3.0, 1.2, '003', 1.5), ('UJ5-06', 3.2, 1.2, '004', 1.5), ('UJ5-06b', 5.4, 0, None, 0),
+     ('UJ5-07', 7, 0, None, 0), ('UJ5-08', 3.3, 1.2, '005', 1.5), ('UJ5-09', 8.5, 1.3, '006', 1.5),
+     ('UJ5-10', 3.0, 1.3, '007', 1.5), ('UJ5-11', 2.6, 1.2, '008', 1.5), ('UJ5-12a', 4, 0, None, 0),
+     ('UJ5-12b', 3, 0, None, 0), ('UJ5-13', 6.2, 1.2, '009', 1.5), ('UJ5-14', 5.8, 1.4, '010', 1.5),
+     ('UJ5-15', 9, 1.3, '011', 1.5)]
+t = 0.0; ev = []; start = {}; ciecie = {}
 for uid, d, cut, k, okno in U:
-    start[uid] = t
+    start[uid] = t; ciecie[uid] = cut
     if k:
         q = dict(J['E01-S04-' + k])
         if k == '004':  # zmiana tekstu (wlasciciel 2026-12-06): "Ty tez." zamiast "Wiem o tym.", z usmiechem; raz (STT)
@@ -26,11 +27,11 @@ for uid, d, cut, k, okno in U:
     t += d - cut
 T = t
 E = R + 'elevenlabs_nowe/efekty/'
-# drzwi: UJ5-06b klamka+otwarcie 0,9 s, domkniecie 5,0 s; UJ5-15 (po wycieciu 1 s) klamka 3,7, domkniecie 7,0
+# drzwi: UJ5-06b klamka+otwarcie 0,9 s, domkniecie 5,0 s; UJ5-15 klamka 4,7 s, domkniecie 8,0 s czasu klipu
 ev += [(E + 'S2_drzwi_otwarcie.mp3', start['UJ5-06b'] + 0.9, 0.7, ''),
        (E + 'S2_drzwi_zamkniecie.mp3', start['UJ5-06b'] + 4.9, 0.7, ''),
-       (E + 'S2_drzwi_otwarcie.mp3', start['UJ5-15'] + 3.7, 0.7, ''),
-       (E + 'S2_drzwi_zamkniecie.mp3', start['UJ5-15'] + 6.9, 0.7, '')]
+       (E + 'S2_drzwi_otwarcie.mp3', start['UJ5-15'] + 4.7 - ciecie['UJ5-15'], 0.7, ''),
+       (E + 'S2_drzwi_zamkniecie.mp3', start['UJ5-15'] + 7.9 - ciecie['UJ5-15'], 0.7, '')]
 # kroki studentow cicho w tle UJ5-02/03 (do dopasowania do tempa po wygenerowaniu wideo)
 K = R + 'dzwieki_dodatkowe/S2_kroki_sala.mp3'
 ev += [(K, start['UJ5-02/03'] + 0.5, 0.3, ''), (K, start['UJ5-02/03'] + 4.5, 0.3, '')]
@@ -48,7 +49,7 @@ fl.append(f'[{nm}]atrim=0:{T - m0},asetpts=PTS-STARTPTS,aresample=48000,adelay={
 lab.append('[mon]')
 if '--bez-tla' not in sys.argv:
     n = len(ev) + 2; B = 'media/scena4/audio/S4_tlo_oddzial_bez_buczenia.wav'
-    s_in = start['UJ5-07']; s_out = start['UJ5-15'] + 4.0; s_cl = start['UJ5-15'] + 7.0
+    s_in = start['UJ5-07']; s_out = start['UJ5-15'] + 5.0 - ciecie['UJ5-15']; s_cl = start['UJ5-15'] + 8.0 - ciecie['UJ5-15']
     inp += ['-stream_loop', '-1', '-i', B]
     # korytarz glosno (x0,8), w sali przytlumiony zza drzwi (x0,25); w UJ5-15 drzwi otwarte 4,0-7,0
     vexpr = (f"if(lt(t,{s_in}),0.8,if(lt(t,{s_out}),0.25,if(lt(t,{s_cl}),0.8,0.25)))")
