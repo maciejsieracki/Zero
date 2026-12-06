@@ -1,0 +1,60 @@
+{
+  "id": "UJ5-16",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "411af12489ede55a0e66d7acb38dac38810e404df9add3b13dd69a0eded5a119",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. The first frame is given as an image: keep EXACTLY that camera, framing, wall, door, chair, bed end, light and Aga for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. THE DOOR, seen frontally: a single hinged door, its two hinges on its LEFT edge, its only lever handle on its RIGHT edge. It is a normal swing door on hinges, NOT a sliding door: it rotates around the vertical line of its LEFT edge and nothing else; the left edge never moves. Second by second: 0-0.6 s Aga stands with her back to the camera, her RIGHT gloved hand on the handle. 0.6-1.6 s with her RIGHT hand she presses the lever down and pushes the door away from the camera: the door swings open AWAY from us into the bright corridor, rotating on its LEFT hinges, its right edge moving away into the corridor; the opening grows from the RIGHT side of the frame. 1.6-2.8 s Aga walks forwards through the open doorway into the bright corridor and turns right out of sight behind the wall; she lets go of the handle. 2.8-4.0 s the door swings back by itself on its door closer, rotating on the same LEFT hinges, and shuts quietly; nobody touches it. 4.0-5.0 s the door is closed and still, nobody in the frame. Aga never comes back, nobody else enters. Nobody speaks. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY ONE person (Aga) until she leaves, then NOBODY in the frame. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAFAAUBAAD//gAQTGF2Y...<52419 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena4/klatki/UJ5-16_start.jpg",
+      "sha256": "e901f849bc7818c2e3e4f825487de00e906d3a94a23d7b3fed1956166341cf58",
+      "bytes": 39297
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.35154,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T11:52:28Z",
+  "task_id": "cgt-20261206195230-uo7zc",
+  "api_created_at": 1796557953,
+  "api_updated_at": 1796557993,
+  "api_seed": 9075,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ5-16.mp4",
+  "video_sha256": "599b68aaa264699edd040ea473e607fd53203b3b637dd8905af18c7c432f968f",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T11:53:17Z"
+}

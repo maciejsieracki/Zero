@@ -37,6 +37,7 @@ KLIPY = {
  'UJ5-10_11': (0.25, [('007', 1.9), ('008', 3.35)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
  'UJ5-15': (0.25, [('011', 0.4)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35), (R + 'elevenlabs_nowe/efekty/S2_drzwi_otwarcie.mp3', 3.6, 0.7), (R + 'elevenlabs_nowe/efekty/S2_drzwi_zamkniecie.mp3', 7.25, 0.7)]),
  'UJ5-15a': (0.25, [('011', 0.32)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35), (R + 'elevenlabs_nowe/efekty/S2_drzwi_otwarcie.mp3', 3.4, 0.7)]),
+ 'UJ5-16': (0.25, [], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35), (R + 'elevenlabs_nowe/efekty/S2_drzwi_otwarcie.mp3', 0.55, 0.7), (R + 'elevenlabs_nowe/efekty/S2_drzwi_zamkniecie.mp3', 3.7, 0.7)]),
  'UJ5-13': (0.25, [('009', 0.35)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
 }
 def zrob(cid, tlo, kw, ef=()):

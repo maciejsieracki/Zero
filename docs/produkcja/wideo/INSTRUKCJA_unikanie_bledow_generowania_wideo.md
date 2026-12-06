@@ -203,3 +203,13 @@ Każde przejście (wyjęcie ostatniej klatki z klipu 480p i podanie jej jako fir
 a kamera zaczęła dryfować. Zasada: łańcuch najwyżej 2–3 ogniwa; potem nowy start z CZYSTEJ klatki (pierwotna klatka
 zaakceptowana lub ostatnia klatka najwcześniejszego klipu), z tymi samymi pozycjami osób. Filtry odszumiające
 (hqdn3d, nlmeans) nie usuwają plam bez rozmycia konturów. Porównanie: `media/scena4/plansze/ciaglosc/S4_narastanie_szumu_09_11_13_14.jpg`.
+
+## §18. Drzwi na zawiasach — kręcić na wprost, nie wzdłuż ściany
+
+Lekcja z UJ5-15 (scena 4): gdy kamera patrzy na drzwi z boku, prawie wzdłuż ściany, Seedance i Seedream nie umieją pokazać obrotu skrzydła na zawiasie. Odwracają zawias, przerzucają klamkę na drugą krawędź albo przesuwają skrzydło jak w drzwiach przesuwnych. Opis słowny ani klatka docelowa tego nie naprawiły (pięć prób wideo, dwie klatki).
+
+Zasada:
+- otwieranie i zamykanie drzwi kręcimy osobnym ujęciem z kamery na wprost drzwi;
+- najpierw plansza w Seedream z zamkniętymi drzwiami, z widocznymi zawiasami po jednej stronie i klamką po drugiej;
+- w opisie: „swing door on hinges, NOT a sliding door, rotates around the vertical line of its hinge edge”;
+- w ujęciu bocznym kończymy na ręce na klamce i tniemy na ujęcie na wprost.
