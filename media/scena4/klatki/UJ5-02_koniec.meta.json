@@ -1,0 +1,15 @@
+{
+ "prompt": "Image 1 is the exact hospital ward corridor seen across from the door wall towards the window wall: keep EXACTLY its windows, pillars, floor, light and perspective, modern Japanese anime style, cold white fluorescent light plus bright morning daylight. Image 2 is Aga (34): dark brown chin-length bob, long white doctor's coat to the knees, muted pink top, navy trousers, black flat shoes, stethoscope around the neck. Image 3 is Pawel (38), her husband: tousled dark brown hair, a few days of stubble, green V-neck short-sleeved surgical scrubs, black shoes, empty hands. Every person has exactly ONE head, two arms and two legs; nobody is duplicated. MEDIUM-WIDE SHOT, both fully visible from head to feet, figures large in the frame (about two thirds of the frame height), standing on the free floor in the centre of the frame, close to each other, about 0.8 m apart, facing each other: Aga on the LEFT in right profile, the white papers lowered in her LEFT hand at waist height, looking up at Pawel with a soft smile; Pawel on the RIGHT in left profile, a head taller, looking down at her warmly, arms relaxed. Natural, relaxed married couple talking for a moment in the corridor. Nobody else in the corridor. EXACTLY TWO people. Both feet of each person on the floor. No text, letters, numbers or logos anywhere.",
+ "size": "1708x960",
+ "inputs": [
+  "../referencje/miejsca/M06_SZPITAL_KORYTARZ_ODDZIALU_widok_W.jpg",
+  "../referencje/postacie/AGA_dzis34_profil_prawo.jpg",
+  "../referencje/postacie/PAWEL_38_profil_lewo.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

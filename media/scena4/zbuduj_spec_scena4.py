@@ -65,63 +65,37 @@ clips = [
   'on, reading. Far in the background (about 15 m away), out of focus, one person in light grey clothes crosses the '
   'corridor from right to left. Nobody in a green outfit, nobody else in a long white coat. Nobody speaks. '
   'EXACTLY TWO people: Aga and the one distant blurred passer-by, each appears ONCE. ' + PHYS},
- {'id': 'UJ5-02_03', 'duration_s': 9, 'speaks': True,
-  'images': [P + 'PAWEL_38_profil_lewo.jpg', P + 'AGA_dzis34_profil_prawo.jpg', R + 'STUDENCI_3_glowny.jpg',
-             M6 + 'widok_W.jpg'],
-  'audio': ['ref_audio/pawel_S04-001.mp3'],
-  'body': 'Image 1 is Pawel, Image 2 is Aga, Image 3 is the three medical students, Image 4 is the exact hospital ward '
-  'corridor seen across towards the window wall (keep its walls, windows, floor and light). ' + CORR + PAWEL + AGA +
-  STUD + ONE + 'MEDIUM-WIDE SHOT, STATIC CAMERA standing by the door wall and looking across the corridor at the window '
-  'wall: everybody is fully visible from head to feet and walks ACROSS the frame. Aga walks from LEFT to RIGHT on the far '
-  'lane, about 4.5 m from the camera, close to the windows; Pawel and the students walk from RIGHT to LEFT on the near '
-  'lane, about 3 m from the camera. ' + STATIC + 'Second by second: 0-1.0 s Aga enters at the LEFT edge reading the white '
-  'papers in her LEFT hand, Pawel enters at the RIGHT edge, hands empty. 1.0-2.0 s the three students enter behind Pawel '
-  'in a row, 1-2 m behind him, carrying notebooks. 2.0-3.0 s Pawel and Aga approach the centre; Aga does not look up from '
-  'her papers, Pawel looks ahead. About 3.0 s they pass each other in the centre on their separate lanes (Pawel on the '
-  'near lane briefly hides part of Aga) - nobody stops, nobody touches anybody. 3.0-3.5 s Pawel turns his head slightly '
-  'to his right, over his shoulder, towards Aga, without looking her in the eyes, still walking left. Speaking window '
-  '3.50 to 6.63: Pawel (voice of Audio 1), matter-of-fact and warm, everyday, says while walking {Obiad odpada. Mam '
-  'operację o czternastej i raport po.} Aga keeps walking right reading her papers, mouth closed; 3.5-5.5 s the students '
-  'pass Aga on their lane, silent. 6.6-9.0 s Pawel reaches the LEFT edge, Aga the RIGHT edge; nobody turns back, nobody '
-  'changes direction. Only Pawel speaks; Aga and the students keep their mouths closed the whole clip. ' + LIP + PHYS +
-  'EXACTLY FIVE people: Aga, Pawel and the three students, each appears ONCE, nobody closer than 3 m to the camera.'},
- {'id': 'UJ5-04', 'duration_s': 6, 'speaks': True,
-  'images': [P + 'AGA_dzis34_3_4_lewo.jpg', P + 'PAWEL_38_tyl.jpg', R + 'STUDENCI_3_glowny.jpg', M6 + 'widok_E.jpg'],
-  'audio': ['ref_audio/aga_S04-002.mp3'],
-  'body': 'Image 1 is Aga, Image 2 is Pawel seen from behind, Image 3 is the three medical students, Image 4 is the exact '
-  'hospital ward corridor (doors and chairs on the LEFT, windows on the RIGHT; keep its walls, floor and light). ' + CORR
-  + AGA + PAWEL + STUD + ONE + 'MEDIUM SHOT of Aga from the front, from the waist up, about 2.5 m from the camera, a '
-  'little right of centre; the camera moves backwards at her walking pace, so she stays the same size. Far behind her '
-  '(8-12 m), small and getting smaller, Pawel and the three students walk AWAY with their backs to the camera. 0-1.3 s '
-  'Aga walks towards the camera reading the white papers in her LEFT hand, she does not turn round. Speaking window 1.50 '
-  'to 3.58: Aga (voice of Audio 1), calm and warm, without looking up from the papers and without looking back, says '
-  '{Wiem. Jest zupa w termosie.} 3.6-6.0 s she walks on and turns over a page with her RIGHT hand, mouth closed. Pawel '
-  'and the students never turn round and never speak. No thermos visible anywhere. Nobody walks between Aga and the '
-  'camera. ' + LIP + PHYS + 'EXACTLY FIVE people: Aga in the foreground, Pawel and three students small in the far '
-  'background, each appears ONCE.'},
- {'id': 'UJ5-05', 'duration_s': 5, 'speaks': True,
-  'images': [P + 'PAWEL_38_3_4_prawo.jpg', R + 'STUDENCI_3_glowny.jpg', M6 + 'widok_N.jpg'],
-  'audio': ['ref_audio/pawel_S04-003.mp3'],
-  'body': 'Image 1 is Pawel, Image 2 is the three medical students, Image 3 is the exact hospital ward corridor (windows '
-  'on the LEFT, doors on the RIGHT; keep its walls, floor and light). ' + CORR + PAWEL + STUD + ONE + 'MEDIUM SHOT of '
-  'Pawel from the front, from the waist up, in focus; the camera moves backwards at his walking pace. 1.5-2 m behind him '
-  'the three students walk, out of focus. Aga is NOT in the frame, no shoulder in the foreground. 0-1.2 s Pawel walks '
-  'towards the camera, arms by his sides, looking ahead. 1.2-1.5 s he turns his head slightly to his right, over his '
-  'shoulder (his body keeps facing forward, he does not stop). Speaking window 1.50 to 2.91: Pawel (voice of Audio 1), '
-  'warm, in passing, says {Kochana jesteś.} - two short words, the mouth moves only about 1.4 s. 3.0-5.0 s his head turns '
-  'back to the front, he walks on with a slight smile, mouth closed. The students keep their mouths closed. ' + LIP +
-  PHYS + 'EXACTLY FOUR people: Pawel and the three students, each appears ONCE, nobody close to the camera.'},
- {'id': 'UJ5-06', 'duration_s': 5, 'speaks': True,
-  'images': [P + 'AGA_dzis34_profil_prawo.jpg', M6 + 'widok_W.jpg'],
-  'audio': ['ref_audio/aga_S04-004.mp3'],
-  'body': 'Image 1 is Aga, Image 2 is the exact hospital ward corridor window wall (background, out of focus, bright). '
-  + CORR + AGA + ONE + 'CLOSE SHOT of Aga from the chest up, from the side, three-quarter profile facing RIGHT; the '
-  'camera tracks sideways together with her, so she stays in the centre of the frame while the blurred window wall '
-  'slides past behind her from right to left. 0-1.3 s she walks reading the white papers held in her LEFT hand at chest '
-  'height. Speaking window 1.50 to 2.24: Aga (voice of Audio 1), calm, with a little warm smile, without lifting her head '
-  'and without looking back, says {Ty też.} - two very short words, the mouth moves only about 0.7 s. 2.3-3.5 s mouth '
-  'closed, she lowers the papers to her waist. 3.5-5.0 s she looks up, ahead and slightly to the right (towards the door '
-  'of the patient\'s room ahead of her). No cut, no zoom. ' + LIP + PHYS + 'EXACTLY ONE person: Aga, nobody else.'},
+ {'id': 'UJ5-02_rozmowa', 'duration_s': 10, 'first_frame': K + 'UJ5-02_start.jpg', 'last_frame': K + 'UJ5-02_koniec.jpg',
+  'speaks': True,
+  'body': 'The first frame and the last frame are given as images: keep EXACTLY that corridor, camera, framing and light; '
+  'the clip must end exactly on the last frame. ' + STATIC + CORR + AGA + PAWEL + STUD + ONE + 'Natural, relaxed '
+  'married couple meeting for a moment at work, nothing theatrical. Second by second: 0-2.3 s Aga (left) walks to the '
+  'right reading her papers, Pawel (right) walks to the left towards her with a small warm smile; they meet and STOP on '
+  'the free floor in the centre, about 0.8 m apart, facing each other. 1.5-5.5 s the three students do NOT stop: they '
+  'keep walking to the left in a row along the window side, pass BEHIND the couple without touching anybody and leave '
+  'the frame at the LEFT edge, so that from 5.5 s only Aga and Pawel are in the corridor. Speaking window 2.60 to 5.73: '
+  'Pawel, looking at Aga, matter-of-fact and warm, says in Polish {Obiad odpada. Mam operację o czternastej i raport '
+  'po.} Aga listens, mouth closed, lowers the papers a little and looks up at him. Speaking window 6.30 to 8.38: Aga, '
+  'calm, with a soft smile, says in Polish {Wiem. Jest zupa w termosie.} Pawel listens, mouth closed, smiling. 8.4-10.0 s '
+  'both stand still, smiling at each other, mouths closed, exactly as in the last frame. Nobody else speaks. ' + LIP +
+  PHYS + 'At most FIVE people at the start (Aga, Pawel, three students), each appears ONCE; at the end EXACTLY TWO.'},
+ {'id': 'UJ5-04_pocalunek', 'duration_s': 6, 'first_frame': K + 'UJ5-04_start.jpg', 'speaks': True,
+  'body': 'The first frame is given as an image: keep EXACTLY that corridor, framing, light and both people. ' + STATIC +
+  CORR + AGA + PAWEL + ONE + 'MEDIUM TWO-SHOT from the waist up, Aga on the LEFT, Pawel on the RIGHT, standing close. '
+  'Natural, tender, everyday gesture of a married couple, nothing theatrical. Second by second: 0-0.8 s they look at each '
+  'other. Speaking window 0.80 to 2.21: Pawel, warm, says in Polish {Kochana jesteś.} - two short words, the mouth moves '
+  'only about 1.4 s. 2.3-3.8 s Pawel leans down and gently kisses Aga on the FOREHEAD (a short, light kiss), she closes '
+  'her eyes for a moment and smiles; he straightens up again by 3.9 s. Speaking window 4.30 to 5.05: Aga, with a warm '
+  'smile, looking up at him, says in Polish {Ty też.} - two very short words, the mouth moves only about 0.7 s. '
+  '5.1-6.0 s both smile, mouths closed. Nobody else in the frame. ' + LIP + PHYS + 'EXACTLY TWO people, each appears ONCE.'},
+ {'id': 'UJ5-05_rozejscie', 'duration_s': 5, 'first_frame': K + 'UJ5-02_koniec.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that corridor, camera, framing and light. ' + STATIC + CORR +
+  AGA + PAWEL + ONE + 'Natural parting of a married couple at work. Second by second: 0-0.8 s they stand facing each '
+  'other and exchange a last short smile, Pawel gives a small nod. 0.8-4.5 s Pawel turns to his left and walks away to '
+  'the LEFT along the corridor at a normal pace (towards where his students went) and leaves the frame at the LEFT edge; '
+  'at the same time Aga turns to her right and walks away to the RIGHT, raising her papers to read again, and leaves the '
+  'frame at the RIGHT edge. 4.5-5.0 s the corridor is empty. Nobody looks back, nobody speaks, all mouths closed. ' + PHYS
+  + 'EXACTLY TWO people, each appears ONCE, nobody else.'},
  {'id': 'UJ5-06b', 'duration_s': 6,
   'images': [P + 'AGA_dzis34_tyl.jpg', M6 + 'widok_N.jpg'],
   'body': 'Image 1 is Aga seen from behind, Image 2 is the exact hospital ward corridor (windows on the LEFT, doors on '
