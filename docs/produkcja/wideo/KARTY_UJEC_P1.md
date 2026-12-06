@@ -247,7 +247,7 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 - **Start:** stoi za biurkiem; zielone krzesło wsunięte za biurkiem po jego lewej (prawa strona kadru).
 - **Sekunda po sekundzie:** 0–1,3 stoi; 1,50–3,47 **mówi**; 3,6–4,4 PRAWĄ ręką odsuwa krzesło od biurka; 4,4–5,4 siada
   na nim; 5,4–6,0 przysuwa się do biurka.
-- **Okno ust:** Dąbrowski 1,50–3,47 (E01-P1-013, mowa 1,97 s).
+- **Okno ust:** Dąbrowski 1,50–3,47 (E01-P1-013, mowa 1,97 s; nowe próby spokojne ECHO-118 — take do wyboru, mowa 1,66–1,87 s).
 - **Dźwięk:** krzesło przy siadaniu (moment z klatek).
 - **Koniec:** siedzi za biurkiem.
 - **NIGDY:** nie siada przed mową; nie przechodzi przez krzesło; krzesło nie znika.
