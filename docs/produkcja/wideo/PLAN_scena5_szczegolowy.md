@@ -41,6 +41,7 @@ odrzucone klipy scen 2 i 4.
 | B20 | Tło z buczeniem, głos „z pudełka” (S2) | tak | tło sali ze sc. 2 po poprawce (bez buczenia), kontrola `lowpass/highpass 200`; głos z radia/telefonu zawężony pasmowo, bez pogłosu |
 | B21 | Plik po miksie bez audio (S2-D) | tak | `ffprobe` + `volumedetect` po każdym miksie |
 | B22 | Moja kontrola przepuściła błąd (S2-L v2, S4 UJ5-08, S4 pomyłka stron klamki) | tak | kontrola co 0,25 s CAŁEGO klipu w pełnej rozdzielczości + wycinki dłoni 10 kl./s; przed pokazaniem właścicielowi opis słowny tego, co widać, w kategoriach z tabeli „ręka/ucho/przedmiot” |
+| B24 | Pusta sala przy gwarze biura (uwaga właściciela do planu sceny 5, 2026-12-06: „za mało ludzi przy biurkach […] praktycznie wszystko powinno być zajęte […] normalny biurowy harmider”) | tak | sala prawie pełna (ok. 90% stanowisk zajętych) w każdym ujęciu, w którym widać tło; tło dźwiękowe = gwar rozmów, klawiatury, kliknięcia. Ryzyka tłumu (B6, B7, B18) opisane w sek. 2a |
 | B23 | Mylenie stron (moje: „klamka po lewej/prawej”) | tak — prawa/lewa Marty vs kadru | w tym pliku ZAWSZE piszę „jej prawa ręka” (strona ciała Marty) albo „prawa krawędź kadru” (strona obrazu) — nigdy samo „po prawej” |
 
 ### 1a. Co w starej karcie `KARTY_UJEC_scena5.md` było opisane za słabo lub błędnie
@@ -77,7 +78,25 @@ Sala M02 PL (referencje `M02_PSE_SALA_PL_popoludnie` dla UJ7-01, `M02_PSE_SALA_P
   - **telefon stacjonarny** (szary, z słuchawką na widełkach) w LEWYM tylnym rogu biurka, z lewej od lewego monitora (jak w S2-L v3) — nie dzwoni, nikt go
     nie dotyka przez całą scenę;
   - brak plecaka, kubka, papierów.
-- Krzesło: czarne obrotowe na kółkach, z podłokietnikami. Sąsiednie krzesła po obu stronach PUSTE.
+- Krzesło: czarne obrotowe na kółkach, z podłokietnikami. Marta siedzi na końcu rzędu od strony okien (z jej prawej nie ma
+  już stanowiska). Stanowisko bezpośrednio z JEJ LEWEJ jest wolne, krzesło wsunięte pod biurko — to miejsce na kamerę K2–K5
+  (decyzja D7); dalsze stanowiska tego rzędu są zajęte.
+### 2a. Sala pełna ludzi (uwaga właściciela, 2026-12-06)
+Przed epidemią to normalnie działające centrum: **prawie wszystkie stanowiska zajęte** (ok. 25–30 operatorów w kadrze
+ogólnym; wolne tylko pojedyncze krzesła, w tym to z lewej strony Marty). Zasady, żeby tłum nie wywołał starych błędów:
+- operatorzy SIEDZĄ przy swoich biurkach przez cały klip: piszą, klikają myszą, patrzą w monitory, niektórzy mówią do
+  zestawów słuchawkowych, ktoś obraca głowę do sąsiada; NIKT nie wstaje, nie chodzi, nie przechodzi przed kamerą, nie podchodzi
+  do Marty, nie patrzy w kamerę ani na Martę (B6, B18);
+- nikt w tle nie wygląda jak Marta: brak kobiet z ciemnym niskim kokiem w ciemnografitowej kurtce; operatorzy w jasnych
+  koszulach, swetrach w różnych kolorach, różne fryzury, kobiety i mężczyźni (B6, duplikat);
+- w ujęciach bliskich (K2–K5) tłum jest w tle nieostry, mały, za Martą i z lewej, przy końcach rzędów pod oknami; nikt bliżej
+  niż ok. 3 m od kamery, nikt na pierwszym planie (B6: „no shoulder or head in the foreground”);
+- w insertach z góry (K6) widać tylko blat Marty — żadnych cudzych rąk;
+- dźwięk: gwar sali przez całą scenę — niewyraźne rozmowy (bez słów do zrozumienia), stukot klawiatur, kliknięcia myszy,
+  odległe krótkie sygnały konsol; BEZ dzwonków innych telefonów (żeby nie mylić z wibracją telefonu Marty) i BEZ buczenia;
+  pod kwestiami gwar ściszany o ok. 6–8 dB; podczas „3 s ciszy” (UJ7-09/10) gwar zostaje, ale ciszej — cisza dotyczy
+  rozmowy Marty, nie sali (do akceptacji, D8).
+
 - **Oś akcji:** kamera (K2–K5) stoi po LEWEJ stronie Marty (od strony głębi sali), patrzy w stronę okien. Dlatego:
   Marta w PRAWEJ połowie kadru, patrzy w LEWO kadru (na monitory/telebim); tło za nią = jasne okna, nieostre. Jej prawe ucho
   i prawa ręka są po stronie DALSZEJ od kamery (telefon nie zasłania ust). Kamera nigdy nie przechodzi na prawą stronę Marty.
@@ -191,8 +210,10 @@ Każdy prompt zawiera bloki stałe:
   and NO visible pockets, dark t-shirt, dark trousers”;
 - OŚ: „Marta is in the RIGHT half of the frame and looks toward the LEFT of the frame; the bright windows are behind her, out of
   focus”;
-- JEDNA OSOBA: „EXACTLY ONE person in the frame (Marta), she appears ONCE, nobody else enters, no shoulder or head in the
-  foreground”;
+- JEDNA OSOBA NA PIERWSZYM PLANIE: „EXACTLY ONE person in the foreground (Marta), she appears ONCE. Behind her, small and out
+  of focus, the control room is full: many operators sit at their desks and work (typing, looking at monitors, some talking
+  into headsets). They all stay seated the whole clip, nobody stands up, nobody walks, nobody comes closer, nobody looks at
+  Marta or at the camera; none of them has a dark bun or a graphite jacket. No shoulder or head in the foreground.”;
 - FIZYKA: „the desk, keyboard, phones, headset and chair are solid; her hands never pass through them; she has exactly two
   hands”;
 - ZAKAZY: „No cut inside the clip. Static camera. No readable text anywhere (screens, phones, map). No music. No backpack,
@@ -200,15 +221,15 @@ Każdy prompt zawiera bloki stałe:
 
 ### UJ7-01 — K1, plan ogólny sali, bez mowy — 4 s
 - **Start (klatka z `popoludnie`):** Marta siedzi przy swoim biurku, widziana od tyłu w 3/4, słuchawki na głowie; prawa ręka
-  na myszy, lewa na blacie z lewej od klawiatury. Dokładnie **2 statystów** w głębi: jeden w drugim rzędzie z lewej, jeden w
-  trzecim rzędzie przy środku — siedzą tyłem, krótkie jasne włosy / łysiejący mężczyzna, jasne koszule (nie podobni do
-  Marty). Szklane drzwi na prawym pierwszym planie ZAMKNIĘTE.
-- **0,0–1,5** wszyscy siedzą i pracują; Marta patrzy w swój lewy monitor. **1,5–3,0** Marta powoli przenosi wzrok na prawy
+  na myszy, lewa na blacie z lewej od klawiatury. Sala **prawie pełna**: przy niemal każdym biurku siedzi
+  operator (ok. 25–30 osób, widzianych głównie od tyłu), wolne tylko pojedyncze krzesła, w tym stanowisko z lewej strony
+  Marty; wszyscy pracują (klawiatury, myszy, kilku mówi do zestawów słuchawkowych); nikt nie wygląda jak Marta (sek. 2a). Szklane drzwi na prawym pierwszym planie ZAMKNIĘTE.
+- **0,0–1,5** wszyscy siedzą i pracują, kilku operatorów lekko porusza głowami i rękami nad klawiaturą; Marta patrzy w swój lewy monitor. **1,5–3,0** Marta powoli przenosi wzrok na prawy
   monitor (lekki obrót głowy w prawo). **3,0–4,0** nieruchomieje, jakby słuchała w słuchawkach; ręce bez zmian.
 - **Koniec:** jak start, wzrok na prawym monitorze.
-- **NIGDY:** drzwi się otwierają; ktoś wstaje, wchodzi, przechodzi; trzeci statysta; mapa zmienia kolor; statysta z kokiem
-  lub w graficie.
-- **Dźwięk:** tło sali; w ostatniej 0,5 s cichy trzask radia (wejście Marcina).
+- **NIGDY:** drzwi się otwierają; ktoś wstaje, wchodzi, przechodzi; ktoś stoi przy Marcie; mapa zmienia kolor; operator z
+  ciemnym kokiem w graficie (druga Marta); ludzie zlewają się w jedno ciało lub przenikają przez biurka.
+- **Dźwięk:** pełny gwar sali (sek. 2a); w ostatniej 0,5 s cichy trzask radia (wejście Marcina).
 
 ### UJ7-02 — K2, plan średni, Marcin przez radio (Marta milczy) — 10 s
 - **Start:** Marta przodem do monitorów, słuchawki na głowie (mikrofon przy prawym kąciku ust, po stronie dalszej od kamery);
@@ -334,6 +355,10 @@ Każdy prompt zawiera bloki stałe:
   dźwięku/kontekście, B) nakładka z treścią w montażu, C) pominąć.
 - **D5 — „Karolina” na ekranie (UJ7-04):** A) nakładka w montażu (proponuję), B) bez imienia.
 - **D6 — UJ7-15 kamera:** A) statyczna (proponuję, B10), B) bardzo wolny odjazd.
+- **D7 — miejsce dla kamery w ujęciach bliskich:** A) jedno wolne stanowisko z lewej strony Marty, reszta rzędu zajęta
+  (proponuję — inaczej sąsiad byłby na pierwszym planie, a to rodzi duplikaty postaci, B6), B) sąsiad z lewej siedzi, kamera
+  tylko z dalszej odległości (plany średnie, bez dużych zbliżeń).
+- **D8 — gwar w „3 s ciszy” (UJ7-09/10):** A) gwar zostaje, ściszony (proponuję), B) gwar normalny, C) prawie cisza.
 
 ## 10. Koszty (do akceptacji, nic nie generuję bez polecenia)
 
@@ -353,7 +378,8 @@ Kolejność wykonania: (1) wzorce → akceptacja; (2) klatki startowe partiami p
 
 1. Cały klip od 0 s, pełna rozdzielczość, co 0,25 s; dłonie (UJ7-03, -04, -12, -14, -15) i obrót krzesła (UJ7-06, -15)
    dodatkowo 10 kl./s na wycinku.
-2. Liczę: osoby (1; w UJ7-01 + 2 statystów), głowy, ręce, dłonie — początek, środek, koniec.
+2. Liczę: osoby na pierwszym planie (tylko Marta), głowy, ręce, dłonie — początek, środek, koniec; w tle: nikt nie wstaje,
+   nie chodzi, nie zbliża się, żadna postać nie zlewa się z inną ani z biurkiem, nikt nie wygląda jak Marta.
 3. Tabela sek. 5: która ręka, które ucho, gdzie słuchawki, gdzie oba telefony, krzesło — na początku i na końcu klipu.
 4. Usta na wycinku co 0,1 s: ruch tylko w oknie; w UJ7-02, -06, -08, -11 brak ruchu przez cały klip.
 5. Drzwi zamknięte, telefon stacjonarny w miejscu, mapa zielona, brak plecaka/kubka, brak tekstu.
