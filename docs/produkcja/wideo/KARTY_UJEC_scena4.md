@@ -482,3 +482,6 @@ Kolejność odcinka: scena 2 → P1 → scena 3 (Q-08 A).
   ocenić; łamie „nobody close to the camera” i oś sali. `media/scena4/wideo/odrzucone/UJ5-08_v1_kamera_od_glowy.mp4`.
   Wniosek: ujęcia w sali (08, 09, 10, 11, 13, 14) robić w TRYBIE KLATEK — pierwsza klatka z Seedream od strony nóg łóżka
   (na bazie `UJ5-07_koniec` / `widok_N_lustro`), żeby generator nie wymyślał kąta kamery.
+- **Uzupełnienie (właściciel, 2026-12-06):** w odrzuconym UJ5-08 v1 pacjent ma DWIE głowy (na poduszce i do góry nogami
+  przy kamerze). Przeoczone w mojej kontroli — zasada dopisana do `INSTRUKCJA_unikanie_bledow_generowania_wideo.md` §15
+  (liczenie głów/rąk/nóg każdej osoby w pełnej klatce). UJ5-07 sprawdzony ponownie pod tym kątem: jedna głowa pacjenta.
