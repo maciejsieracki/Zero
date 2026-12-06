@@ -56,8 +56,10 @@ J = {
    'centred in front of the window, parallel to it, about 1.5 metres away from the window wall; behind it, between the desk and '
    'the window, the green swivel chair with plenty of room for a man to sit, its back to the window, framed by the window glass. '
    'WIDE free floor on BOTH sides of the desk: about 1.5 metres between the left end of the desk and the blackboard wall and '
-   'about 1.5 metres between the right end of the desk and the bookshelves. The wooden guest chair stands in front of the desk '
-   'on the left, close to the desk. Free floor between the camera and the desk. The open door leaf at the right edge of the '
+   'about 1.5 metres between the right end of the desk and the bookshelves. The small wooden guest chair is PULLED IN TO THE '
+   'DESK: it stands directly at the FRONT edge of the desk, slightly left of the desk centre, its seat partly under the desk '
+   'top, facing the desk and the green chair, its back towards the camera - a visitor chair placed for a conversation across '
+   'the desk, NOT standing aside. Free floor between the camera and the desk. The open door leaf at the right edge of the '
    'frame. Nobody in the room. ' + ANIME),
  'M04_gabinet_z_boku': (['referencje/'], ['referencje/M04_gabinet_wolna_droga.jpg', M + 'M04_UW_GABINET_DABROWSKIEGO_widok_W.jpg'], '1708x960',
    'The SAME office as in the input images, a new camera position: the camera stands at the bookshelf wall and looks across the '
