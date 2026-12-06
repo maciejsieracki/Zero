@@ -13,3 +13,4 @@
 
 Akceptacja obejmuje zmiany opisane w sekcji 0 każdej karty. Pytania z sekcji 5 (warianty A/B, brakujące referencje, odsłuchy, zgoda na wizerunek dziecka, język nagrań) pozostają otwarte do osobnej decyzji. Nie jest to zgoda na płatne generowanie.
 | 2026-12-06 | Scena 4, korytarz (UJ5-02..06) | Właściciel: obecna inscenizacja „dziwaczna” — postacie za daleko od siebie, rozmawiają oddalając się. NOWA INSCENIZACJA: Aga i Paweł idą ku sobie, na czas dialogu zatrzymują się blisko siebie, po „Kochana jesteś.” Paweł całuje żonę w czoło, ona mówi „Ty też.”, potem każde idzie w swoją stronę. Naturalnie, bez dziwactw. Klipy UJ5-04/05/06 z partii 1 wychodzą z montażu (UJ5-01, -06b, -08 zostają). Rozpis ujęć do akceptacji. |
+| 2026-12-06 | Scena 4, korytarz — studenci | Właściciel: studenci idą dalej korytarzem (mijają Agę i odchodzą), zatrzymuje się tylko Paweł przy Adze. |
