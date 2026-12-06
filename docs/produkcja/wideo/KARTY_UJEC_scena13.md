@@ -26,7 +26,7 @@ nie kosztuje.
 | Wózek(i) zabiegowe na `widok_E`/`glowny` | usunięte z referencji (sek. 5): w scenie nie występują, a stoją na drodze Agi | §10 (niechciany element z referencji wchodzi do wideo), S2-L |
 | Okna mowy z planu (tempo 1,8 sł./s, wersje EN, np. K03 21,5–24,8 s) | okna z mowy NETTO realnego audio PL, +1 s zapasu (1,50 s od startu klipu); wersje EN nie wyznaczają długości | S2-B, S2-C, S2-D; ECHO-104 |
 | Ujęcia 3-sekundowe (UJ20-01, -03, -04, -05, -08) | generowane jako klipy 4 s (zapas 1 s na początku), w montażu przycięte do długości planu | wymóg generatora 4–15 s; §9 |
-| `T MINUS 1 DZIEŃ` (LK-09: napis czy nie) | zero tekstu w kadrze; ewentualny napis tylko w montażu; identyfikator Agi i tabliczki na drzwiach bez czytelnego tekstu | AN3 R-45; generator psuje napisy |
+| `T−1` (LK-09: napis czy nie) | zero tekstu w kadrze; ewentualny napis tylko w montażu; identyfikator Agi i tabliczki na drzwiach bez czytelnego tekstu | AN3 R-45; generator psuje napisy |
 | Zbliżenia naprzemienne (ROZP „naprzemiennie”) | każda postać SAMA w zbliżeniu, rozmówczyni poza kadrem, kierunek spojrzenia z osi (sek. 1); żadnego ramienia na pierwszym planie | S2-I (ramię = zdublowana postać) |
 
 ## 1. Geografia miejsca (stała dla wszystkich ujęć)
@@ -288,7 +288,7 @@ kwotą.
 - **D2** — E01-S13-005: czy krótsze pauzy (0,38 / 0,14 s) są akceptowalne.
 - **D3** — kroki Agi w UJ20-11: zostawić wg [DZW] L37 („Tylko kroki.”) jako wyjątek od zasady „bez kroków przy spokojnym
   chodzie” (proponuję: zostawić).
-- **D4** — napis `T MINUS 1 DZIEŃ`: tylko w montażu albo wcale (LK-09 planu); w obrazie nigdy.
+- **D4** — napis `T−1`: tylko w montażu albo wcale (LK-09 planu); w obrazie nigdy.
 - **D5** — UJ20-01 z kąta wzdłuż korytarza (Aga w 3/4) zamiast frontalnie (plan) — proponuję jak w tej karcie.
 
 ## 7. Kontrola każdego wygenerowanego ujęcia (zanim pokażę właścicielowi)

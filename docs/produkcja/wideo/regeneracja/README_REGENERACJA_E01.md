@@ -83,6 +83,8 @@ Każda pozycja powstała z konkretnego błędu (w nawiasie scena lub paragraf in
 11. **Łańcuch klatek** (§17): najwyżej 2–3 ogniwa, potem czysta klatka.
 12. **Dźwięk** (sc. 2): tło bez buczenia (kontrola pasma < 200 Hz, filtry), głos bez dodanego pogłosu; efekty (drzwi,
     krzesło, kroki) nakładane na zmierzone klatki ruchu, nie przed ruchem.
+13. **Napisy czasu akcji** (decyzja 2026-12-06): tylko w montażu, format „T−N” (znak minus U+2212), bez słowa
+    MINUS i bez „dni”; ten sam w każdej wersji językowej.
 
 ## 4. Kontrola każdego klipu (bez zmian przy wyższej jakości)
 

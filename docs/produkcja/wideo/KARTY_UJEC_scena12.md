@@ -31,7 +31,7 @@ pacjentem), (4) oczy Pawła (otwarte do UJ19-12, potem zamknięte do końca), (5
 | Monitor „bije” (bit) bez czasu | jeden skok linii EKG na sekundę w stałych chwilach klipu (0,5 / 1,5 / 2,5 …); dźwięk bitu nakładany w montażu na zmierzone klatki skoku, tam gdzie ekran jest w kadrze; w pozostałych ujęciach jednolity metronom 1/s przez cięcia | S2-A / dodatek: dźwięk zdarzenia musi trafić w klatkę; LK-05 |
 | Tło: „odległy szum wentylacji” (BEAT L17) | tło bez buczenia: wentylacja tylko jako bardzo cichy szum powietrza bez pasma < 200 Hz, z przerwami ciszy; kontrola jak w sc. 2 | dodatek ECHO-103: buczenie tła z ElevenLabs |
 | Okna mowy z planu (7,5–14,4 s itd., tempo 1,7/2,0 sł./s) | okna z mowy NETTO realnych plików S12 (sek. 4), wszystkie od 1,50 s; ruchy (pochylenie, kiwnięcie, zamknięcie oczu) przed oknem albo po nim | S2-B, S2-C, S2-D |
-| Napis „T MINUS 2 DNI” (LK-09) | tylko w montażu, jeśli właściciel zdecyduje; w obrazie zero tekstu (identyfikator Agi pusty, ekran monitora bez cyfr) | AN3 R-45; generator psuje napisy |
+| Napis „T−2” (LK-09) | tylko w montażu, jeśli właściciel zdecyduje; w obrazie zero tekstu (identyfikator Agi pusty, ekran monitora bez cyfr) | AN3 R-45; generator psuje napisy |
 
 ## 1. Geografia miejsca (stała dla wszystkich ujęć)
 

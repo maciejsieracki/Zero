@@ -27,7 +27,7 @@ realnego audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md` (tylko s
 | Okna mowy z planu (2,5 sł./s, np. K04 1,2 s) | okna z mowy NETTO realnego audio, +1 s zapasu (1,50 s od startu klipu); ruch fizyczny kończy się PRZED oknem | S2-B, S2-C, S2-D |
 | Statyści / studenci: „liczba i wygląd BRAK DANYCH” | 3 studentów z wyglądem odróżnialnym od Agi i Pawła (PROPOZYCJA do akceptacji), nikt w zielonym stroju chirurgicznym i nikt z krótkimi ciemnymi włosami w długim białym fartuchu | S2-I (zdublowane postacie), ECHO-103 |
 | Dźwięk planu: „kroki” w każdym ujęciu korytarza | kroków Agi NIE dodajemy (spokojny, pewny chód — decyzja właściciela z sc. 2); kroki tylko jako część tła oddziału | §13 dodatki (S2-A: kroki tylko, gdy pasują do tempa) |
-| Brak napisu ekranowego „T MINUS 9 DNI” w scenariuszu (RZ-13) | zero tekstu w kadrze; ewentualny napis tylko w montażu (decyzja Q-09 planu) | AN3 R-45; generator psuje napisy |
+| Brak napisu ekranowego „T−9” w scenariuszu (RZ-13) | zero tekstu w kadrze; ewentualny napis tylko w montażu (decyzja Q-09 planu) | AN3 R-45; generator psuje napisy |
 
 ## 1. Geografia miejsc (stała dla wszystkich ujęć)
 
@@ -468,7 +468,7 @@ nie wejdą do montażu — sprawdzić ciągłość kartek na cięciu UJ5-06 → 
 **Audio sceny 4 zaakceptowane przez właściciela (2026-12-06): „Teraz jest super, brzmi naturalnie.”**
 
 **Decyzje ABC (2026-12-06):** tło A) ciche tło oddziału (wersja `S4_podglad_audio_cala_scena_z_tlem.mp3`); obrazy
-przygotowawcze A) zaakceptowane; napis „T MINUS 9 DNI” A) w montażu na początku, na UJ5-01 (ok. 2 s, jak w scenie 3).
+przygotowawcze A) zaakceptowane; napis „T−9” A) w montażu na początku, na UJ5-01 (ok. 2 s, jak w scenie 3).
 Kolejność odcinka: scena 2 → P1 → scena 3 (Q-08 A).
 
 ## Klipy próbne (2026-12-06, decyzja właściciela B: najpierw 1–2 klipy) — koszt 0,7454 USD

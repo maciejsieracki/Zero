@@ -26,7 +26,7 @@ i pauzy `docs/produkcja/audio/E01_czasy_realne.json` (E01-S07-001…005) oraz po
 | UJ12-12: „w głębi opcjonalnie nieostra sylwetka Pawła” (PROPOZYCJA reżyserska) | nie używam: korytarz rozmyty, BEZ ludzi; w kadrze tylko prawa dłoń Agi | S2-I / zasada „EXACTLY N people”: każda dodatkowa sylwetka to ryzyko dubla |
 | Dźwięk: „szum wentylacji”, „lekki reverb łącza” ([BEAT] L19, [DZW] L29) | tło bez szumu wentylacji i bez buczenia; głos lekarza czysty, bez dodanego pogłosu (decyzja właściciela, jeśli chce inaczej) | dodatki ECHO-103: „szum”, „głos z pudełka”, buczenie < 200 Hz |
 | Okna mowy z tempa „ok. 2,5 sł/s” (plan, sek. 4.1) | okna z mowy NETTO realnych plików (S07-001…005), +1,5 s zapasu; pauzy wewnątrz kwestii zmierzone w plikach | S2-B, S2-C, S2-D |
-| „T MINUS 7 DNI” (nagłówek SCEN L767) | tylko w montażu, jeśli w ogóle (LK-12); w prompcie zero tekstu w kadrze | AN3 R-45; generator psuje napisy |
+| „T−7” (nagłówek SCEN L767) | tylko w montażu, jeśli w ogóle (LK-12); w prompcie zero tekstu w kadrze | AN3 R-45; generator psuje napisy |
 
 ## 1. Geografia miejsca (stała dla wszystkich ujęć)
 

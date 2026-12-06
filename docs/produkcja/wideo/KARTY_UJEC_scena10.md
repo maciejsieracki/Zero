@@ -1,4 +1,4 @@
-# E01 — Scena 10 (pokój Karoliny, T MINUS 5 DNI): karty ujęć z rozpisaniem sekunda po sekundzie
+# E01 — Scena 10 (pokój Karoliny, T−5): karty ujęć z rozpisaniem sekunda po sekundzie
 
 Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
 sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
@@ -105,7 +105,7 @@ speak”, „No cut inside the clip”, „the door of the room is never visible
 - **Dźwięk:** cisza pokoju + bardzo odległy ambient dzielnicy (bez buczenia; kontrola pasma < 200 Hz); bez muzyki.
 - **Koniec:** jak start (telefon na kolanie, wzrok na ekranie).
 - **NIGDY:** fotel i sweter nie w kadrze; nie mówi; nie płacze (oczy suche); nie patrzy w kamerę; brak napisu
-  „T MINUS 5 DNI” w obrazie (ewentualnie montaż, LK-12).
+  „T−5” w obrazie (ewentualnie montaż, LK-12).
 
 ### UJ17-02 — ekran telefonu: ostatnia wiadomość, potem nic (bez mowy) — 5 s
 - **Kadr:** zbliżenie telefonu z góry (z perspektywy Karoliny), leży nieruchomo na jej prawym kolanie; w kadrze tylko

@@ -23,11 +23,11 @@ Ten plik niczego nie generuje i nic nie kosztuje.
 | UJ3-08 szept: okno 31,5–33,0 s sceny (szacunek 1,5 s) | okno ust z mowy NETTO 1,50–2,88 s klipu (1,38 s), klip 4 s z 1 s zapasu; ręce nieruchome przed oknem | S2-B, S2-D, §9 |
 | UJ3-02, -04, -06 (inserty po 3 s) | generować 4 s (minimum generatora), w montażu 3 s | §12 pkt 1 (czasy całkowite, 4–15 s) |
 | UJ3-04 „napis ma być czytelny” ([BEAT] L63) | krzywa wzrostu narysowana, podpis NIECZYTELNY w obrazie; słowo „Adam” jako nakładka w montażu (decyzja D-3) | AN3 R-45; generator psuje napisy; zakaz tekstu w obrazie |
-| UJ3-11 napis „T MINUS 14 DNI” jako osobny klip 4 s (tabela audio) | bez osobnego klipu: UJ3-10 generowany 6 s, ostatnie 2 s = tło napisu (kadr pusty, nic się nie dzieje); napis tylko w montażu | ta sama klatka co UJ3-10 (plan 3C) — osobny klip = skok obrazu; oszczędność 4 s |
+| UJ3-11 napis „T−14” jako osobny klip 4 s (tabela audio) | bez osobnego klipu: UJ3-10 generowany 6 s, ostatnie 2 s = tło napisu (kadr pusty, nic się nie dzieje); napis tylko w montażu | ta sama klatka co UJ3-10 (plan 3C) — osobny klip = skok obrazu; oszczędność 4 s |
 | UJ3-09 „nie pokazuje, co dzieje się z zawartością”, a UJ3-10 „fiolka jest pusta” | stan płynu na końcu UJ3-09 zapisany jawnie jako decyzja D-4 (bez niej płyn „znika” między ujęciami) | ECHO-103: rekwizyty znikają / zmieniają się między klipami |
 | Kombinezon P3: brak obrazu referencyjnego (referencje Very 64 l. = ciemna koszulka, „no protective coverall”) | przed wideo: referencje Very w kombinezonie (sek. 5), opis stroju z nich | ECHO-103: opis stroju z obrazu referencyjnego, nie ze scenariusza |
 | Wyjście Very (UJ3-10): „drzwi: BRAK DANYCH” | śluza = ściana W (`widok_W`), poza kadrem przez cały UJ3-10; Vera wychodzi lewą krawędzią kadru w jej stronę; drzwi śluzy NIE są pokazywane ani otwierane w kadrze (SCEN L286: „Kamera zostaje przy pustym boksie”) | S2-A: drzwi w kadrze muszą mieć rozpisane otwarcie i zamknięcie — tu ich w kadrze nie ma |
-| Napisy PL do szeptu, napis „T MINUS 14 DNI” | tylko w montażu (prompt: zero tekstu w kadrze) | AN3 R-45 |
+| Napisy PL do szeptu, napis „T−14” | tylko w montażu (prompt: zero tekstu w kadrze) | AN3 R-45 |
 
 ## 1. Geografia miejsca (stała dla wszystkich ujęć)
 
@@ -208,7 +208,7 @@ Szum wentylacji ma być miękkim „powietrzem”, nie buczeniem — kontrola pa
 - **Sekunda po sekundzie:** 0–0,3 bez ruchu; 0,3–0,8 wysuwa obie dłonie ze szczeliny i prostuje się; 0,8–1,3 obraca się
   w LEWO (w stronę śluzy); 1,3–2,8 idzie spokojnie w lewo po wolnej podłodze przed boksem i wychodzi z kadru LEWĄ
   krawędzią (cała sylwetka znika za krawędzią do 2,8 s); 2,8–6,0 kadr pusty: boks, pusta fiolka, nic się nie rusza
-  (od 4,0 s ten sam kadr = tło napisu „T MINUS 14 DNI”, UJ3-11, nakładany w montażu).
+  (od 4,0 s ten sam kadr = tło napisu „T−14”, UJ3-11, nakładany w montażu).
 - **Dźwięk:** wentylacja bez wygaszenia; kroków nie dodajemy; dźwięku śluzy poza kadrem nie dodajemy, chyba że D-6.
 - **Koniec:** = ostatnia klatka (pusty boks, pusta fiolka). Napis tylko w montażu, 4,0–6,0 s.
 - **NIGDY:** Vera nie wraca do kadru; drzwi w kadrze się nie pojawiają ani nie otwierają; fiolka nie znika z blatu
@@ -271,7 +271,7 @@ Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne
 4. Drzwi śluzy: nie widać ich i nie otwierają się w żadnym klipie; boks zawsze po lewej, kamera przemysłowa po prawej.
 5. Usta: tylko UJ3-08, pomiar na wycinku ust co 0,1 s; plik audio przesuwany do ruchu ust (bez ponownego generowania).
 6. Rekwizyty zgodne z tabelą w sek. 3 na początku i na końcu klipu (fiolka i kapsel, karteczka, dioda kamery).
-7. Brak tekstu w obrazie (wydruki, krzywa, fiolka, kamera); napisy i „T MINUS 14 DNI” tylko w montażu.
+7. Brak tekstu w obrazie (wydruki, krzywa, fiolka, kamera); napisy i „T−14” tylko w montażu.
 8. Po miksie: strumień audio i poziom > -60 dB; szum wentylacji bez buczenia (pasmo < 200 Hz ≥ 15 dB ciszej).
 
 ## Podgląd audio całej sceny (2026-12-05, przed wideo)
@@ -289,7 +289,7 @@ Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne
   Skrypt: `media/scena3/montaz/zloz_scene3.sh`; dźwięk: `media/scena3/montaz/S3_audio_montaz_49_5s.wav`;
   kontrola klatek co 0,5 s: `media/scena3/montaz/S3_kontrola_klatki_co_0_5s.jpg`.
 - **Oś montażu:** 01 0–4 | 02 4–7 | 03 7–15 | 04 15–18 („Adam” nakładką) | 05 18–27 | 06 27–30 | 07 30–33 (klip 1–4 s) |
-  08 33–36 (klip 1–4 s) | 09 36–41 | 10 41–47 + stopklatka pustego kadru 47–49,5 z napisem „T MINUS 14 DNI”.
+  08 33–36 (klip 1–4 s) | 09 36–41 | 10 41–47 + stopklatka pustego kadru 47–49,5 z napisem „T−14”.
 - **Dźwięk:** bez tła (cisza cyfrowa); szept „Już po wszystkim.” od 33,5 s (napis PL 33,5–35,3); szelest karteczki 22,5 i 23,25 s.
   Pomiar: poza szeptem i szelestem -91 dB (cisza); szept max -9,8 dB.
 - **Weryfikacja klipów (co 0,25 s + zbliżenia):** 01, 02, 04, 06 statyczne; 03 profil w lewo; 05 marsz, karteczka 4,5 s,

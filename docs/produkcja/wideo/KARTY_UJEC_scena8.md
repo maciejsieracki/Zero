@@ -1,4 +1,4 @@
-# E01 — Scena 8 (Oslo, mieszkanie Very, T MINUS 8 DNI): karty ujęć z rozpisaniem sekunda po sekundzie
+# E01 — Scena 8 (Oslo, mieszkanie Very, T−8): karty ujęć z rozpisaniem sekunda po sekundzie
 
 Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
 sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.

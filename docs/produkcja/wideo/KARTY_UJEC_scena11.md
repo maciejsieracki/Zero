@@ -1,4 +1,4 @@
-# E01 — Scena 11 (Centrum PSE, T MINUS 4 DNI, ranek): karty ujęć z rozpisaniem sekunda po sekundzie
+# E01 — Scena 11 (Centrum PSE, T−4, ranek): karty ujęć z rozpisaniem sekunda po sekundzie
 
 Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
 sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
@@ -26,7 +26,7 @@ Obejrzane referencje: plansze `/tmp/claude-0/plansze/UJ18_scena11_*.jpg`. Ten pl
 | Plan 3B/3G: „hum systemów i klimatyzacji wyraźny” ([DZW] L74), „kroki dwóch osób” | tło bez buczenia (jak sc. 2: klawiatury, kliknięcia, przerwy ciszy, pasmo < 200 Hz wycięte); kroków NIE dodajemy (spokojny chód). Napięcie ciszy = brak głosów, nie buczenie | rejestr sc. 2: „cały czas coś buczy”, „szum”; decyzja właściciela z sc. 2 o krokach. **Rozbieżność z [DZW] — decyzja właściciela** |
 | Plan 3G: prompty i mowa po angielsku (Q-04) | mowa PL z gotowych plików E01-S11-001…006 (ECHO-104); w prompcie polski tekst kwestii i „X (voice of Audio n)” | §9, ECHO-103 (przypisanie głosu) |
 | Strój: plan „dark work outfit”, Beata „krótkie jasne włosy” ([BEAT]) | strój przepisany z obrazów referencyjnych (sek. 2) | ECHO-103: opis stroju z referencji, nie ze scenariusza |
-| `T MINUS 4 DNI` (LK-12) | jeśli będzie napisem — tylko w montażu; w obrazie zero tekstu | AN3 R-45; generator psuje napisy |
+| `T−4` (LK-12) | jeśli będzie napisem — tylko w montażu; w obrazie zero tekstu | AN3 R-45; generator psuje napisy |
 | Okna mowy | z mowy netto (realne audio), ≥ 1 s zapasu (tu 1,5 s); ruch fizyczny kończy się PRZED oknem; słuchająca ma usta zamknięte | S2-B, S2-C, S2-D |
 
 ## 1. Geografia miejsca (stała dla wszystkich ujęć)

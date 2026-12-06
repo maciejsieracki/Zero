@@ -1,4 +1,4 @@
-# E01 — Scena 9 (salon Marty, T MINUS 6 DNI): karty ujęć z rozpisaniem sekunda po sekundzie
+# E01 — Scena 9 (salon Marty, T−6): karty ujęć z rozpisaniem sekunda po sekundzie
 
 Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
 sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
@@ -15,7 +15,7 @@ generuje i nic nie kosztuje.
 | Plan UJ16 | Zmiana | Błąd z rejestru, który to wymusza |
 |---|---|---|
 | Wygląd: Marta „ciemne włosy, sweter, spodnie”, Karolina „jasne włosy, bluza” (sek. 3G, ZAŁOŻENIE wg BEAT) | strój i włosy przepisane z obrazów referencyjnych (sek. 2): Karolina ma CIEMNOBRĄZOWE długie włosy i oliwkową kurtkę koszulową; Marta ciemnografitową bluzę na zamek | dodatki sc. 02: „opis stroju niezgodny z obrazem referencyjnym”. Rozstrzyga to w praktyce Q-09 i RZ-08 — **do potwierdzenia przez właściciela** |
-| UJ16-01, -14: pasek TE01 „WIRUS Y (HYV-1)…” czytelny w obrazie TV | TV w obrazie pokazuje tylko nieostrego prezentera i ciemny pasek BEZ liter; tekst TE01 wstawiany w montażu jako grafika na pasek (prompt: zero tekstu w kadrze). Tak samo „T MINUS 6 DNI” (jeśli to napis — LK-12) | AN3 R-45, KARTY_UJEC_P1 sek. 0: generator psuje napisy, polskie znaki (LK-09) |
+| UJ16-01, -14: pasek TE01 „WIRUS Y (HYV-1)…” czytelny w obrazie TV | TV w obrazie pokazuje tylko nieostrego prezentera i ciemny pasek BEZ liter; tekst TE01 wstawiany w montażu jako grafika na pasek (prompt: zero tekstu w kadrze). Tak samo „T−6” (jeśli to napis — LK-12) | AN3 R-45, KARTY_UJEC_P1 sek. 0: generator psuje napisy, polskie znaki (LK-09) |
 | Układ salonu „ZAŁOŻENIE” (sek. 3.1): kanapa L, fotel P blisko kamery, TV w rogu z prawej | układ wzięty z JEDNEGO widoku referencji `M15_SALON_MARTY_widok_E` (kanapa z lewej na pierwszym planie, fotel z prawej w głębi, stolik z talerzem między nimi, TV w głębi pośrodku). Fotel NIE jest blisko kamery | S2-I: postać blisko kamery = zdublowana postać; S2-L: geografia z referencji, nie z opisu. Widoki M15 nie są ze sobą spójne (sek. 1) — dlatego jeden widok + wycinki |
 | UJ16-03: ten sam plan szeroki co UJ16-01 zaraz po jednym zbliżeniu | UJ16-03 = plan średni dwójki (ciaśniej, niżej, ten sam bok osi); plan szeroki tylko w UJ16-01 i UJ16-14 (klamra) | §3 i §11: ten sam punkt widzenia po cięciu wygląda jak urwana klatka; różnicować plany |
 | Zbliżenia Karoliny (02, 04, 06, 08, 10) i Marty (05, 07, 09, 11) „jak UJ16-02 / jak UJ16-05” — ten sam kadr 5 i 4 razy | różne wielkości planu na zmianę (plan średni zbliżony / zbliżenie / zbliżenie bliższe / plan średni z telefonem) przy tym samym boku osi | §11: nie więcej niż dwa ujęcia z tego samego planu i kąta; urozmaicenie |
@@ -269,7 +269,7 @@ zakaz muzyki i logo. Głos prezentera, ambient i efekty — tylko w montażu (ni
    talerzem, telefon w lewej na kolanach, Marta bez zmian. Do akceptacji.
 4. **Wycinki tła zbliżeń** (PIL z obrazu z pkt 1, 0 USD): lewa część (lampa, zasłona, okno) — tło Marty; prawa część
    (ściana z listwami, framuga) — tło Karoliny; środek (stolik z talerzem) — UJ16-03, -12, -13.
-5. **Decyzja: napis TE01 i „T MINUS 6 DNI”** — tylko w montażu (grafika na pasek TV w UJ16-01 i -14); polskie znaki
+5. **Decyzja: napis TE01 i „T−6”** — tylko w montażu (grafika na pasek TV w UJ16-01 i -14); polskie znaki
    wpisane ręcznie. Do potwierdzenia.
 6. **Odsłuchy (właściciel, przed generowaniem):**
    - E01-S09-005 „Nie wiem jeszcze.” — plik wspólny z kilkoma kwestiami, mowa netto 2,68 s na 3 słowa; wyciąć samą
