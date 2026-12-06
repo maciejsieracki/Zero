@@ -17,7 +17,9 @@ t = 0.0; ev = []; start = {}
 for uid, d, cut, k, okno in U:
     start[uid] = t
     if k:
-        q = J['E01-S04-' + k]
+        q = dict(J['E01-S04-' + k])
+        if k == '004':  # w oryginale kwestia powiedziana DWA razy (STT ElevenLabs) — uzyte jedno powtorzenie
+            q.update(plik='media/scena4/audio/dialogi/E01-S04-004_Wiem_o_tym_jedno_powtorzenie.wav', mowa_od_s=0.18)
         ev.append((R + q['plik'].split('media/', 1)[1], t + okno - cut - q['mowa_od_s'], 1.0, ''))
     t += d - cut
 T = t
@@ -27,12 +29,23 @@ ev += [(E + 'S2_drzwi_otwarcie.mp3', start['UJ5-06b'] + 0.9, 0.7, ''),
        (E + 'S2_drzwi_zamkniecie.mp3', start['UJ5-06b'] + 4.9, 0.7, ''),
        (E + 'S2_drzwi_otwarcie.mp3', start['UJ5-15'] + 3.7, 0.7, ''),
        (E + 'S2_drzwi_zamkniecie.mp3', start['UJ5-15'] + 6.9, 0.7, '')]
+# kroki studentow cicho w tle UJ5-02/03 (do dopasowania do tempa po wygenerowaniu wideo)
+K = R + 'dzwieki_dodatkowe/S2_kroki_sala.mp3'
+ev += [(K, start['UJ5-02/03'] + 0.5, 0.3, ''), (K, start['UJ5-02/03'] + 4.5, 0.3, '')]
+# zakladanie rekawiczek w UJ5-07 (3,8-6,0 s klipu)
+ev += [(
+         R + 'scena4/audio/S4_rekawiczki_zakladanie.mp3', start['UJ5-07'] + 3.8, 0.6, '')]
 inp = ['-f', 'lavfi', '-t', f'{T}', '-i', 'anullsrc=r=48000:cl=stereo']; fl = []; lab = ['[0]']
 for i, (f, at, vol, _) in enumerate(ev, 1):
     inp += ['-i', f]; ms = int(round(max(at, 0) * 1000))
     fl.append(f'[{i}]aresample=48000,aformat=channel_layouts=stereo,volume={vol},adelay={ms}|{ms}[e{i}]'); lab.append(f'[e{i}]')
+# sygnal monitora poza kadrem przez caly czas w sali (UJ5-07 .. koniec UJ5-15)
+nm = len(ev) + 1; Mo = 'media/scena4/audio/S4_monitor_sygnal_72_min.wav'; m0 = start['UJ5-07']
+inp += ['-stream_loop', '-1', '-i', Mo]
+fl.append(f'[{nm}]atrim=0:{T - m0},asetpts=PTS-STARTPTS,aresample=48000,adelay={int(m0*1000)}|{int(m0*1000)}[mon]')
+lab.append('[mon]')
 if '--bez-tla' not in sys.argv:
-    n = len(ev) + 1; B = 'media/scena4/audio/S4_tlo_oddzial_bez_buczenia.wav'
+    n = len(ev) + 2; B = 'media/scena4/audio/S4_tlo_oddzial_bez_buczenia.wav'
     s_in = start['UJ5-07']; s_out = start['UJ5-15'] + 4.0; s_cl = start['UJ5-15'] + 7.0
     inp += ['-stream_loop', '-1', '-i', B]
     # korytarz glosno (x0,8), w sali przytlumiony zza drzwi (x0,25); w UJ5-15 drzwi otwarte 4,0-7,0

@@ -405,3 +405,34 @@ Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne
   skrypt `media/scena4/audio/zloz_podglad_audio_scena4.py`. Starty kwestii zmierzone (silencedetect) = okna ust ±0,13 s.
   Drzwi: efekty ze sceny 2 (`S2_drzwi_otwarcie/zamkniecie`). Brak sygnału monitora (efekt do wygenerowania w ElevenLabs).
 - **Odsłuch:** w E01-S04-004 „Wiem o tym.” jest wewnętrzna pauza ok. 0,4 s (podgląd 23,48–23,90 s).
+
+## Audio i obrazy dopracowane (2026-12-06, polecenie właściciela „dopracuj dźwięki, dialogi i obrazy”)
+
+**Dialogi — sprawdzone rozpoznawaniem mowy ElevenLabs (scribe_v1, słowa z czasami):** 10 z 11 plików = dokładnie tekst
+scenariusza. **E01-S04-004 „Wiem o tym.” — kwestia powiedziana DWA razy** (0,30–1,00 i 1,70–2,40 s). Użyte jedno
+powtorzenie: `media/scena4/audio/dialogi/E01-S04-004_Wiem_o_tym_jedno_powtorzenie.wav` (0–1,30 s, wyciszenie od 1,12 s);
+mowa netto 0,82 s (od 0,18 s). Okno ust UJ5-06: **1,50–2,32** (zamiast 1,50–4,01). „Kochana jesteś.” (1,06 s mowy) i
+„Wszyscy mężczyźni?” (1,12 s) — bez dodatkowych słów, długość naturalna; zostają.
+Pauzy wewnątrz: S04-006 (0,48 s po „wieczór.” i po „ósmej”), S04-010 (0,5 s po „Doktor,” — myślnik w scenariuszu) — zostają.
+
+**Efekty:**
+- `S4_monitor_sygnal_72_min.wav` — sygnał monitora (1 kHz, 90 ms, 72/min), syntetyczny (ffmpeg, 0 USD, bez szumu),
+  w sali od UJ5-07 do końca, cicho (max ok. -30 dB w miksie).
+- `S4_rekawiczki_zakladanie.mp3` — ElevenLabs (sound-generation), UJ5-07 od 3,8 s; wariant 2 nieużyty (głośniejszy dół).
+- Drzwi: `S2_drzwi_otwarcie/zamkniecie` (UJ5-06b, UJ5-15); kroki studentów `S2_kroki_sala` ×0,3 w UJ5-02/03 — po
+  wygenerowaniu wideo dopasować do tempa kroków.
+- Tło oddziału bez buczenia (jak wyżej).
+
+**Obrazy (Seedream 5.5, 7 obrazów ≈ 0,25 USD, w tym 1 odrzucony):**
+- `referencje/PACJENT_45_wysypka_3_4_prawo.jpg` — symetryczna wysypka (czerwone grudki pasami po obu stronach szyi), bez
+  krwi i ran; generator przyjął kadr (LK-05 dla obrazu: OK).
+- `referencje/M07_SZPITAL_SALA_PACJENTA_widok_S_lustro_poprawiony.jpg` — ściana z drzwiami bez łóżka i krzesła, klamka po
+  PRAWEJ (UJ5-10, -12b, -15).
+- `referencje/STUDENCI_3_glowny.jpg` — dwie kobiety z kucykami (ciemny blond, czarne), mężczyzna jasny blond; fartuchy do
+  połowy uda (krótsze niż Agi), szare ubrania, zeszyty.
+- `klatki/UJ5-07_start.jpg` — Aga przy zamkniętych drzwiach z kartkami, pacjent z wysypką, Joanna po prawej przy oknie.
+- `klatki/UJ5-07_koniec.jpg` (z tej samej linii co start — ten sam kadr) — Aga po lewej stronie łóżka, w jasnoniebieskich
+  rękawiczkach, ręce opuszczone, obie stopy na podłodze obok łóżka, kartek brak. Odrzucony v1
+  (`klatki/odrzucone/UJ5-07_koniec_v1_dlon_na_barierce.jpg`): dłoń na barierce, buty pod łóżkiem (ryzyko przenikania).
+  Uwaga: Aga stoi bliżej środka łóżka niż szyi — pochylenie w ostatniej sekundzie wystarczy.
+- `klatki/UJ5-15_start.jpg` — Aga tyłem przy zamkniętych drzwiach, prawa goła dłoń na klamce (prawa krawędź drzwi).

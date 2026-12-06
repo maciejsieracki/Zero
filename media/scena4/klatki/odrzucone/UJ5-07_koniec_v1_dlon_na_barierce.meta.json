@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY the same room, camera, framing, light, bed, chair, door, window, the same patient lying in the bed with the rash on his neck, and Joanna EXACTLY where she stands now (right of the bed, hands clasped) - only Aga changes. Aga (same woman, same face, bob haircut, white doctor's coat, pink top, navy trousers, black shoes, stethoscope) now stands on the free floor at the LEFT side of the bed, close to it at the height of the patient's NECK, between the chair and the bed side rail but NOT touching the bed or the chair, feet on the floor. She now wears LIGHT BLUE nitrile gloves on both hands; her hands hang down along her body; the papers are gone (folded in her coat pocket, not visible). She leans forward very slightly and looks down at the patient's neck, calm clinical focus. EXACTLY THREE people in the image, each once; nobody stands at the door any more; the door stays closed. No text, letters, numbers or logos anywhere.",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ5-07_start.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

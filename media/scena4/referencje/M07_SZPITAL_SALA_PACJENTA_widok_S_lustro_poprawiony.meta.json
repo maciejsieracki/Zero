@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY the same hospital room wall, the same grey door in the middle with the handle on its RIGHT edge, the same small sign with an arrow pictogram next to the door, the same light switch, walls, floor, ceiling, cold white light and anime style, the same camera position and framing. REMOVE the hospital bed in the foreground completely and REMOVE the blue chair completely: show the empty clean floor in their place, continuing the same floor and wall. Nothing else changes. No people. No text, letters or numbers anywhere.",
+ "size": "2560x1440",
+ "inputs": [
+  "referencje/M07_SZPITAL_SALA_PACJENTA_widok_S_lustro.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ }
+}
