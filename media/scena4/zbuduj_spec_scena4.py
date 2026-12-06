@@ -64,6 +64,15 @@ clips = [
   'w sali ósmej. I jeden na izbie przyjęć od rana.} around 4-5 s she glances briefly to the LEFT towards the door and '
   'back to Aga. Aga listens, mouth closed the whole clip. 8.20-10.0 s silence, both look at each other, mouths closed. '
   'The patient lies still, eyes half closed, mouth closed. Nobody touches the patient. ' + LIP + PHYS + THREE},
+ {'id': 'UJ5-10', 'duration_s': 4, 'first_frame': K + 'UJ5-10_start.jpg', 'speaks': True,
+  'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
+  'bed and the three people in their places for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
+  'Aga (LEFT side of the bed, light blue gloves) and Joanna (RIGHT side of the bed, by the window) stay exactly where they '
+  'are; nobody walks, nobody changes side. Second by second: 0-0.50 s Aga lowers her eyes from Joanna to the patient\'s '
+  'neck and leans slightly over him, not touching him. Speaking window 0.50 to 1.90: AGA, calm and clinical, eyes on his '
+  'neck, asks in Polish {Wszyscy mężczyźni?} (two words, her mouth moves only about 1.4 s). 1.90-4.0 s silence, Aga '
+  'keeps looking at his neck, mouth closed. Joanna looks at Aga, mouth closed the whole clip. The patient lies still, '
+  'eyes half closed, mouth closed. Nobody touches the patient. ' + LIP + PHYS + THREE},
  {'id': 'UJ5-01', 'duration_s': 4,
   'images': [P + 'AGA_dzis34_tyl.jpg', M6 + 'glowny.jpg'],
   'body': 'Image 1 is Aga seen from behind, Image 2 is the exact hospital ward corridor (keep its walls, doors, windows, '

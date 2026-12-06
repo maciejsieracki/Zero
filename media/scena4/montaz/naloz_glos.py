@@ -10,7 +10,9 @@ D = R + 'scena4/audio/dialogi/'
 Q = {'001': (H + '068_1795799784_w3CzYHQd8aJa0ramd5r3.mp3', 0.0), '002': (H + '067_1795799784_8eKq3DHhQyYtkQZcFyfd.mp3', 0.0),
      '003': (H + '066_1795799783_yas3gTw5ptBMT7qemrEr.mp3', 0.0), '004': (D + 'E01-S04-004_Ty_tez.wav', 0.06),
      '005': (H + '078_1795799813_esa3NF3b35qHQJfwfZLB.mp3', 0.0),
-     '006': (H + '072_1795799798_A8cODRyvp7oSukyLVM7G.mp3', 0.0)}
+     '006': (H + '072_1795799798_A8cODRyvp7oSukyLVM7G.mp3', 0.0),
+     '007': (H + '074_1795799807_F38ejXwvpt311fFKJkg1.mp3', 0.0),
+     '008': (H + '071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3', 0.0)}
 TLO = R + 'scena4/audio/S4_tlo_oddzial_bez_buczenia.wav'
 W = R + 'scena4/wideo/'
 # klip: (glosnosc tla, [(kwestia, start mowy w klipie [s])], [(plik efektu, start [s], glosnosc)])
@@ -27,6 +29,7 @@ KLIPY = {
  # sala: tlo ciche, sygnal monitora; usta Agi od ok. 0,8 s
  'UJ5-08': (0.25, [('005', 0.8)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
  'UJ5-09': (0.25, [('006', 0.6)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
+ 'UJ5-10': (0.25, [('007', 2.2)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
 }
 def zrob(cid, tlo, kw, ef=()):
     src = W + cid + '.mp4'; out = W + 'z_glosem/' + cid + '_z_glosem.mp4'
