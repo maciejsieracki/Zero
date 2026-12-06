@@ -280,3 +280,7 @@ Cały klip od 0 s w pełnej rozdzielczości co 0,25 s; przy chodzeniu wycinek st
 - Ujęcie A v1 i K02 leżą w `wideo/`, nie w `wideo/odrzucone/` (niespójne z konwencją; tylko porządek).
 - Strona zawiasów szklanych drzwi i kierunek ich otwierania — nieustalone (BRAK DANYCH); ważne także dla scen 5, 6, 11, 14.
 - Stanowisko Tomka w sali — nieustalone (BRAK DANYCH).
+
+## 6. Poprawki dokumentów 2026-12-06
+
+- **S2-L, plecak:** polecenie mówiło, że czarny plecak wisi na oparciu krzesła Marty. Pierwsza klatka pokazuje plecak na sąsiednim krześle (po prawej), a krzesło Marty jest puste i wsunięte pod biurko. Tekst polecenia w `media/scena2/zbuduj_spec_scena2.py` poprawiony tak, żeby zgadzał się z klatką.

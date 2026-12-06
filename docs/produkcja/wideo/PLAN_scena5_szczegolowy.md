@@ -1,4 +1,4 @@
-# E01 — Scena 5 (Centrum PSE, popołudnie, T minus 9 dni): plan szczegółowy przed generowaniem
+# E01 — Scena 5 (Centrum PSE, popołudnie, T−9): plan szczegółowy przed generowaniem
 
 Polecenie właściciela (2026-12-06, po zamknięciu sceny 4): „przygotuj cały plan bardzo szczegółowo kolejnej sceny,
 z uwzględnieniem różnych błędów […] sprawdź listę dotychczasowych błędów i typów błędów, żeby się nie powielały […]

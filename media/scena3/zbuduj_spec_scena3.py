@@ -88,8 +88,8 @@ S = [
  ('UJ3-10', 6, ('ffl', K + 'UJ3-10_start.jpg', K + 'UJ3-10_koniec.jpg'), None,
   FRL + STATIC + VERA + 'START (first frame): Vera stands bent forward in front of the glass safety cabinet, both '
   'gloved hands in the opening under the glass. Second by second: 0-0.3 s no movement; 0.3-0.8 s she pulls both hands '
-  'out of the opening and straightens up; 0.8-1.3 s she turns to her RIGHT, away from the cabinet; 1.3-2.8 s she walks '
-  'calmly (not fast) to the RIGHT on the free floor and leaves the frame through the RIGHT edge, her whole body is out '
+  'out of the opening and straightens up; 0.8-1.3 s she turns to her LEFT (west, toward the airlock), away from the cabinet; 1.3-2.8 s she walks '
+  'calmly (not fast) to the LEFT on the free floor and leaves the frame through the LEFT edge, her whole body is out '
   'of the frame by 2.8 s; 2.8-6.0 s the frame is empty: the cabinet and the small empty vial on its spot, nothing '
   'moves, exactly as in the last frame. She never comes back. No door is visible or opened. ' + PHYS + ONE + SIL),
 ]

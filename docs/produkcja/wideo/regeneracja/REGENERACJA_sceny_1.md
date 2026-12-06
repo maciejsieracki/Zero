@@ -189,3 +189,12 @@ Filtr telefonu: `highpass=350 Hz, lowpass=3200 Hz, +2 dB`. Tło: `media/elevenla
 5. **Kontrola po generacji (obowiązkowa):** cały klip co 0,25 s w pełnej rozdzielczości; liczba osób, głów i dłoni; naszywka przód/tył; murek tylko tam, gdzie ma być; koła na szynach; postacie widoczne w ostatniej klatce; usta tylko u mówiącego (instrukcja §7, §14 p. 7, §15).
 6. **Otwarte sprawy (do decyzji właściciela):** punkty [O] z 2b (typ tramwaju, strony postaci od tyłu, dźwięk tramwaju, zmienne plany w K02–K06); zmiana procesu na „wideo najpierw” dla sceny 1 przy regeneracji (dla scen 2+ już obowiązuje).
 7. Przed regeneracją przeczytać `INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (§0–§14, rejestr błędów scen 0–1); płatne generowanie tylko po zgodzie z kwotą, po jednym ujęciu (ECHO-101: zadania nie da się anulować).
+
+## 6. Poprawki dokumentów 2026-12-06 (polecenie właściciela: „dokumenty popraw”)
+
+- **Dinozaur w poleceniach K02, K04, K05, K06:** było „exactly ONE cartoon dinosaur in round glasses (on the chest)”, jest „one cartoon dinosaur patch in round glasses on the chest and one same-size dinosaur patch on the back” (zgodnie z referencją: naszywka z przodu i z tyłu). Zaakceptowane klipy powstały ze starym brzmieniem (commit `84290de`).
+- **Okna mowy K04–K06:** zastąpione zmierzonymi oknami ruchu ust z zaakceptowanych klipów (pierwsza klatka z otwartymi ustami, pomiar co 1/24 s). Dzięki temu audio v8 (`SCENA1_audio_pod_wideo_v8.mp3`) pasuje do klipu wygenerowanego ponownie.
+  - K04: Karolina 0,2–1,9; Michał 2,7–5,9; Karolina 7,1–9,9; Michał 10,2–13,6; śmiech od 14,1.
+  - K05: Karolina 2,4–3,1 („Moja mama”); Michał 3,6–5,0 („No weź, odbierz” — kwestia dłuższa niż ruch ust; właściciel 2026-12-06: zostawiamy); Karolina 6,9–8,9; głos mamy z telefonu 9,0–11,3; Karolina 11,4–13,5; telefon 14,0–18,6.
+  - K06: Michał 0,3–2,1; Karolina 3,85–4,8.
+  - Poprzednie okna pochodziły z planu 79 s i nie zgadzały się z ruchem ust w klipach.

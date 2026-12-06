@@ -221,3 +221,7 @@ właściciel wybrał ciszę; przy regeneracji nie przywracać tła bez jego zgod
 | Q-08: kolejność | rozstrzygnięta 2026-12-06: scena 2 → blok P1 → scena 3 |
 | Pochodzenie `05_…_pelny_kadr` i `06_…_pelny_kadr`, powód odrzucenia `UJ3-10_koniec_v1`, faktyczne wejście `UJ3-10_koniec` | BRAK DANYCH |
 | Szum wentylacji ze scenariusza (L263) wobec decyzji „bez tła” | obowiązuje decyzja właściciela (bez tła) |
+
+## 6. Poprawki dokumentów 2026-12-06
+
+- **UJ3-10, kierunek wyjścia Very:** polecenie w `media/scena3/zbuduj_spec_scena3.py` mówiło „turns to her RIGHT … leaves the frame through the RIGHT edge”. Karta ujęć: śluza jest w ścianie W, kadr patrzy na N, więc zachód = lewo i Vera wychodzi lewą krawędzią. Polecenie poprawione na LEFT (zgodnie z geografią i kartą). Zaakceptowany klip v1 powstał z poleceniem RIGHT i Vera wychodzi w prawo — przy regeneracji używać poprawionego polecenia.

@@ -9,6 +9,8 @@ Scenariusz nie ma Sceny 0. Rozumiem przez nią **czołówkę** (62 s, wspólna d
 
 ## Scena 0 — czołówka (62 s: 46 s do wygenerowania + 16 s kart czarnych i napisów)
 
+> **Nieaktualne (2026-12-06):** kolejność napisów zmieniona — ZERO na początku, ADAM na końcu (commit `d78b09c`); scena 0 w montażu skrócona do 35 s (`media/scena0/montaz/skroc_scene0_35s.sh`). Tabela poniżej to plan pierwotny.
+
 | Klip | Czas w czołówce | Treść | Generowanie |
 |---|---|---|---|
 | S0-00 | 0–4 s | czerń, cisza, pierwsza nuta fortepianu | ffmpeg (czarna klatka), bez Seedance |
