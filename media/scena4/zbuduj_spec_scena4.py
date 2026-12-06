@@ -144,12 +144,14 @@ clips = [
  {'id': 'UJ5-16', 'duration_s': 6, 'first_frame': K + 'UJ5-16_start.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that camera, framing, wall, door, chair, bed end, light and '
   'Aga for the whole clip. ' + STATIC + AGA + ONE +
+  'The head end of the bed with its pillow at the RIGHT edge of the picture and the blue plastic chair standing against '
+  'the wall beside it stay EXACTLY in place for the whole clip; nothing disappears, nothing moves. '
   'THE DOOR, seen frontally: a single hinged door, its two hinges on its LEFT edge, its only lever handle on its RIGHT '
   'edge (one lever on each side of the door at the same place). It is a normal swing door on hinges, NOT a sliding door: '
   'it rotates around the vertical line of its LEFT edge and nothing else; the left edge never moves. It opens INTO the '
   'room, towards the camera. There is NO door closer: the door moves ONLY when Aga moves it with her hand. '
-  'Second by second: 0-0.6 s Aga stands with her back to the camera, her RIGHT gloved hand on the handle. 0.6-1.6 s with '
-  'her RIGHT hand she presses the lever and pulls the door open towards herself; the door rotates on its LEFT hinges '
+  'Second by second: 0-0.6 s Aga stands with her back to the camera, her LEFT gloved hand on the handle. 0.6-1.6 s with '
+  'her LEFT hand she presses the lever and pulls the door open towards herself; the door rotates on its LEFT hinges '
   'into the room, the opening grows on the RIGHT side. 1.6-2.8 s she walks through the opening into the bright corridor. '
   '2.8-3.4 s standing just outside in the corridor she turns back to face the door and takes the outer lever handle on '
   'the RIGHT edge of the door with her RIGHT gloved hand. 3.4-4.6 s with her RIGHT hand she pulls the door shut behind '
