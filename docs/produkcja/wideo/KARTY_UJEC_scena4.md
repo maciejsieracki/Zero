@@ -489,3 +489,14 @@ Kolejność odcinka: scena 2 → P1 → scena 3 (Q-08 A).
   (barierka pod klatką piersiową, pacjent „bez nóg”); v1 w `klatki/odrzucone/`. Prompt v2: łóżko ok. 2 m, zarys obu nóg i stóp
   pod prześcieradłem przy barierce, Aga bliżej głowy pacjenta, „exactly ONE head and two hands”. Kontrola: 3 osoby, po 1 głowie,
   po 2 dłonie (pacjent obie na prześcieradle, Aga w niebieskich rękawiczkach, Joanna splecione), stopy na podłodze, wysypka widoczna.
+
+### Partia 1 — wynik generowania (2026-12-06, decyzja B właściciela; faktycznie 2,64 USD)
+| Klip | Tryb | Wynik kontroli (co 0,25 s, liczenie osób/głów/dłoni) | Uwagi do montażu |
+|---|---|---|---|
+| UJ5-08 | klatka v2 | OK: 3 osoby, po 1 głowie; łóżko pełnej długości; Aga w rękawiczkach | usta Agi ruszają się ok. 0,75–3,0 s (wcześniej niż okno 1,50) → w montażu kwestię 005 ustawić od ok. 0,8 s klipu (cięcie początku ok. 0,5 s) |
+| UJ5-01 | referencje | OK: 1 osoba (statysty nie ma — dopuszczalne), wózek i krzesła przy prawej ścianie, kartki w rękach | — |
+| UJ5-04 | referencje | OK: Aga + w głębi Paweł i 2 studentów (nie 3; daleko, nieostro); na początku patrzy w kamerę, potem w kartki | usta ok. 2,25–3,5 i krótko 4,75–5,25 → kwestię 002 ustawić od ok. 2,2 s klipu; końcówkę po 4,6 s wyciąć |
+| UJ5-05 | referencje | OK: Paweł + 2 studentów za nim; głowa przez ramię 1,75–3,25 | usta ok. 2,25–3,25 → kwestię 003 od ok. 2,2 s klipu |
+| UJ5-06 | referencje | OK: 1 osoba, kamera jedzie bokiem, uśmiech | usta ok. 1,75–2,25 (zgodnie z oknem), 3,5–5,0 patrzy przed siebie |
+| UJ5-06b | referencje | OK z uwagą: drzwi otwierają się NA KORYTARZ (Aga ciągnie je do siebie, wchodzi za skrzydło), zamknięte od 5,5 s; 0–1,0 s plecy Agi tuż przy kamerze | w montażu zacząć od ok. 1,25 s; efekty drzwi przesunąć: klamka ok. 2,6 s, otwarcie 2,75–3,5, domknięcie ok. 5,3 s klipu |
+| UJ5-02/03 | referencje | ODRZUCONY: zdublowana blondynka-studentka (6 osób zamiast 5), Aga i Paweł zatrzymują się twarzą w twarz | `wideo/odrzucone/UJ5-02_03_v1_zdublowana_studentka.mp4` |

@@ -1,0 +1,86 @@
+{
+  "id": "UJ5-06",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "1d41af0ef54725e832b4cce45030592efed735b5f0010d0655b66a733b355dd2",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. Image 1 is Aga, Image 2 is the exact hospital ward corridor window wall (background, out of focus, bright). Hospital ward corridor in Warsaw, present day, morning: long corridor, doors along one wall, windows along the other, cold white fluorescent light plus bright morning daylight from the windows; nobody in the corridor except the people named below. SCREEN DIRECTION: in side views Aga always walks from LEFT to RIGHT and Pawel with the students from RIGHT to LEFT. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. CLOSE SHOT of Aga from the chest up, from the side, three-quarter profile facing RIGHT; the camera tracks sideways together with her, so she stays in the centre of the frame while the blurred window wall slides past behind her from right to left. 0-1.3 s she walks reading the white papers held in her LEFT hand at chest height. Speaking window 1.50 to 2.24: Aga (voice of Audio 1), calm, with a little warm smile, without lifting her head and without looking back, says {Ty też.} - two very short words, the mouth moves only about 0.7 s. 2.3-3.5 s mouth closed, she lowers the papers to her waist. 3.5-5.0 s she looks up, ahead and slightly to the right (towards the door of the patient's room ahead of her). No cut, no zoom. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY ONE person: Aga, nobody else. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<284111 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<439787 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "audio_url",
+        "audio_url": {
+          "url": "data:audio/mp3;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLj...<54866 znakow>"
+        },
+        "role": "reference_audio"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/scena4/../referencje/postacie/AGA_dzis34_profil_prawo.jpg",
+      "sha256": "e3ef0052c2c901b1f95e4737cf2eec98f6f38f7336f48045aaa4c0577a5d9c70",
+      "bytes": 213065
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/scena4/../referencje/miejsca/M06_SZPITAL_KORYTARZ_ODDZIALU_widok_W.jpg",
+      "sha256": "e898c84efabe02d1ac310fcd79f948ed838dd77a20207fbec5f24bab0235f903",
+      "bytes": 329821
+    },
+    {
+      "role": "reference_audio",
+      "path": "/home/user/Zero/media/scena4/ref_audio/aga_S04-004.mp3",
+      "sha256": "8e8991e7ae9fbbf34c06b0b1b73656a25e45bd6fb08b292cdcf56d36736c7223",
+      "bytes": 41133
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.336263,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T04:57:08Z",
+  "task_id": "cgt-20261206125710-irztr",
+  "api_created_at": 1796533033,
+  "api_updated_at": 1796533101,
+  "api_seed": 97719,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ5-06.mp4",
+  "video_sha256": "bc63fa9786725f20f5c085e8ae2ba787c243a45156e24007dd01b785d3de5da7",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T04:58:28Z"
+}

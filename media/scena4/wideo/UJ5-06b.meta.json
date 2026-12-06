@@ -1,0 +1,73 @@
+{
+  "id": "UJ5-06b",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 6,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "427e7dbdc7754d115571bd752df7a5e2e8f227c63fccf3bab3cc79f78bc171fd",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. Image 1 is Aga seen from behind, Image 2 is the exact hospital ward corridor (windows on the LEFT, doors on the RIGHT; keep its walls, doors, floor and light). Hospital ward corridor in Warsaw, present day, morning: long corridor, doors along one wall, windows along the other, cold white fluorescent light plus bright morning daylight from the windows; nobody in the corridor except the people named below. SCREEN DIRECTION: in side views Aga always walks from LEFT to RIGHT and Pawel with the students from RIGHT to LEFT. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. MEDIUM-WIDE SHOT, STATIC CAMERA in the corridor; the first door in the RIGHT wall stands about one third of the frame width from the right edge; it is a plain door with the handle on its LEFT edge and hinges on its RIGHT edge, and it is CLOSED in the first frame. The corridor is empty apart from Aga. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Second by second: 0-0.8 s Aga, her back three-quarters to the camera, walks along the right wall on the free floor the last 1.5 m to the door, the white papers lowered in her LEFT hand, and turns to face the door. 0.8-1.2 s with her RIGHT hand she presses the handle. 1.2-2.3 s she pushes the door - it swings INWARDS into the room, away from the camera. 2.3-3.5 s she steps through the doorway with two calm steps and disappears into the room. 3.5-4.0 s the door stands open, behind it only the bright wall of the room, nobody visible. 4.0-5.0 s the door swings back and CLOSES (closed from inside, her hand not visible). 5.0-6.0 s the door is closed, the corridor is empty. The door never opens towards the corridor; no other door opens; nobody comes out; no room number, no signs. Nobody speaks. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY ONE person: Aga, appearing ONCE. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<277219 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<513343 znakow>"
+        },
+        "role": "reference_image"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 6,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/scena4/../referencje/postacie/AGA_dzis34_tyl.jpg",
+      "sha256": "fac3d8d5c1ec00df876719ed6d7c0e11bb69a846280e97e3cbf00d5df3337a23",
+      "bytes": 207896
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/scena4/../referencje/miejsca/M06_SZPITAL_KORYTARZ_ODDZIALU_widok_N.jpg",
+      "sha256": "ca873eca0f6211ba20c808391a44e96d93d98c3e7c8a5a81e8e2bfc545f84034",
+      "bytes": 384988
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.403515,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T04:57:08Z",
+  "task_id": "cgt-20261206125710-7vpcw",
+  "api_created_at": 1796533030,
+  "api_updated_at": 1796533464,
+  "api_seed": 69262,
+  "api_duration": 6,
+  "api_fps": 24,
+  "video_file": "UJ5-06b.mp4",
+  "video_sha256": "06c639a25f050e7e86a01f98dafacf4e86ccce55b22b0e68b86dc55a530192aa",
+  "completion_tokens": 58045,
+  "actual_usd": 0.406315,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T05:04:27Z"
+}

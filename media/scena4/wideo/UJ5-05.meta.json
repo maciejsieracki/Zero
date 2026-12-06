@@ -1,0 +1,99 @@
+{
+  "id": "UJ5-05",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "e5861f9e6c64c7eacae22d526491ab775f5fc179545924ebed8e4b2096bec0d8",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. Image 1 is Pawel, Image 2 is the three medical students, Image 3 is the exact hospital ward corridor (windows on the LEFT, doors on the RIGHT; keep its walls, floor and light). Hospital ward corridor in Warsaw, present day, morning: long corridor, doors along one wall, windows along the other, cold white fluorescent light plus bright morning daylight from the windows; nobody in the corridor except the people named below. SCREEN DIRECTION: in side views Aga always walks from LEFT to RIGHT and Pawel with the students from RIGHT to LEFT. Pawel (38): tousled dark brown hair, a few days of stubble, green V-neck surgical scrub top with short sleeves, green scrub trousers, black shoes, nothing in his hands. Three medical students exactly as in their reference: two young women with LONG hair tied in ponytails and one young man with short fair hair, all in short hip-length white coats over light grey clothes, carrying notebooks; they are silent. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. MEDIUM SHOT of Pawel from the front, from the waist up, in focus; the camera moves backwards at his walking pace. 1.5-2 m behind him the three students walk, out of focus. Aga is NOT in the frame, no shoulder in the foreground. 0-1.2 s Pawel walks towards the camera, arms by his sides, looking ahead. 1.2-1.5 s he turns his head slightly to his right, over his shoulder (his body keeps facing forward, he does not stop). Speaking window 1.50 to 2.91: Pawel (voice of Audio 1), warm, in passing, says {Kochana jesteś.} - two short words, the mouth moves only about 1.4 s. 3.0-5.0 s his head turns back to the front, he walks on with a slight smile, mouth closed. The students keep their mouths closed. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY FOUR people: Pawel and the three students, each appears ONCE, nobody close to the camera. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<415531 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<383347 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<513343 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "audio_url",
+        "audio_url": {
+          "url": "data:audio/mp3;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLj...<54694 znakow>"
+        },
+        "role": "reference_audio"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/scena4/../referencje/postacie/PAWEL_38_3_4_prawo.jpg",
+      "sha256": "e77025dde84bfc7eee76b25d922bd1930b3852681a810f3bcfd22354a7402ee2",
+      "bytes": 311631
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/scena4/referencje/STUDENCI_3_glowny.jpg",
+      "sha256": "145e4eb7438d049ac2bbe948cbe060f24b8bfb7bcf2d70717000f2e6bbaa96d6",
+      "bytes": 287491
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/scena4/../referencje/miejsca/M06_SZPITAL_KORYTARZ_ODDZIALU_widok_N.jpg",
+      "sha256": "ca873eca0f6211ba20c808391a44e96d93d98c3e7c8a5a81e8e2bfc545f84034",
+      "bytes": 384988
+    },
+    {
+      "role": "reference_audio",
+      "path": "/home/user/Zero/media/scena4/ref_audio/pawel_S04-003.mp3",
+      "sha256": "3e11ecede35392e399cfd7d764a220881799bf346eb2f677e4fbb58bf67b9338",
+      "bytes": 41004
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.336263,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T04:57:08Z",
+  "task_id": "cgt-20261206125710-sn2l7",
+  "api_created_at": 1796533034,
+  "api_updated_at": 1796533124,
+  "api_seed": 59015,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ5-05.mp4",
+  "video_sha256": "728a3e2e4f5a21e0cec8ccd83d44c5ad3bfc92a7aae9790c1112b32bbebe51d9",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T04:58:49Z"
+}
