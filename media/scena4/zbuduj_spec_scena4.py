@@ -83,16 +83,15 @@ clips = [
   'RIGHT gloved hand along the rash on the side of the patient\'s neck, from below the ear downwards, gently, without '
   'pressing. 4.5-5.0 s Aga takes her hand away from his neck. The patient lies still, eyes half closed, mouth closed, '
   'breathing calmly. ' + LIP + PHYS + THREE},
- {'id': 'UJ5-13', 'duration_s': 8, 'first_frame': K + 'UJ5-13_start.jpg', 'speaks': True,
+ {'id': 'UJ5-13', 'duration_s': 6, 'first_frame': K + 'UJ5-09_start.jpg', 'speaks': True,
   'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
   'bed and the three people in their places for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
-  'Aga (LEFT side of the bed, light blue gloves) and Joanna (RIGHT side, by the window) stay on their sides of the bed; '
-  'nobody walks, nobody changes side. Second by second: 0-1.0 s Aga straightens up, lowers her gloved hands and raises '
-  'her eyes to Joanna. Speaking window 1.00 to 5.50: AGA, calm and firm, standing straight, no gestures, says in Polish '
-  '{Zgłoś do nadzoru epidemicznego. I zbierz wymazy od wszystkich trzech.} Joanna listens, mouth closed. 5.8-6.5 s '
-  'Joanna nods ONCE, mouth closed. 6.5-8.0 s silence, both stand on their sides of the bed, mouths closed. Joanna does '
-  'NOT nod before 5.8 s. The patient lies still, eyes half closed, mouth closed. Nobody touches the patient. '
-  + LIP + PHYS + THREE},
+  'Aga (LEFT side of the bed, light blue gloves, standing straight, hands lowered) and Joanna (RIGHT side, by the window) '
+  'stay on their sides of the bed, facing each other; nobody walks, nobody changes side. Speaking window 0.30 to 4.80: '
+  'AGA, calm and firm, looking at Joanna, no gestures, says in Polish {Zgłoś do nadzoru epidemicznego. I zbierz wymazy od '
+  'wszystkich trzech.} Joanna listens, mouth closed. 5.0-5.6 s Joanna nods ONCE, mouth closed; she does NOT nod before '
+  '5.0 s. 5.6-6.0 s both stand still, mouths closed. The patient lies still, eyes half closed, mouth closed. Nobody touches '
+  'the patient. ' + LIP + PHYS + THREE},
  {'id': 'UJ5-14', 'duration_s': 7, 'first_frame': K + 'UJ5-14_start.jpg', 'speaks': True,
   'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
   'bed, the door on the LEFT wall and the people for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
@@ -104,6 +103,18 @@ clips = [
   'stops at the CLOSED door, her right gloved hand on the door handle, her back half turned to the camera, '
   'mouth closed; the door stays closed; silence, Joanna looks at Aga, mouth closed. Aga never speaks in this clip. The '
   'patient lies still, eyes half closed, mouth closed. ' + LIP + PHYS + THREE},
+ {'id': 'UJ5-10_11', 'duration_s': 10, 'first_frame': K + 'UJ5-09_start.jpg', 'speaks': True,
+  'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
+  'bed and the three people in their places for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
+  'Aga (LEFT side of the bed, light blue gloves) and Joanna (RIGHT side, by the window) stay on their sides of the bed; '
+  'nobody walks, nobody changes side. Second by second: 0-0.50 s Aga lowers her eyes from Joanna to the patient\'s neck. '
+  'Speaking window 0.50 to 1.90: AGA, calm and clinical, eyes on his neck, asks in Polish {Wszyscy mężczyźni?} (two words, '
+  'mouth moves only about 1.4 s). Speaking window 2.40 to 3.00: JOANNA answers at once, quietly and gravely, one short word '
+  'in Polish {Tak.} (mouth moves only about 0.6 s). 3.2-7.5 s Aga, mouth closed, leans over the patient and slowly runs '
+  'the extended index finger of her RIGHT gloved hand along the rash on the side of his neck, from below the ear '
+  'downwards, gently, without pressing; Joanna watches, mouth closed. 7.5-10.0 s Aga takes her hand away, straightens up '
+  'and raises her eyes to Joanna; both mouths closed. The patient lies still, eyes half closed, mouth closed, breathing '
+  'calmly. ' + LIP + PHYS + THREE},
  {'id': 'UJ5-01', 'duration_s': 4,
   'images': [P + 'AGA_dzis34_tyl.jpg', M6 + 'glowny.jpg'],
   'body': 'Image 1 is Aga seen from behind, Image 2 is the exact hospital ward corridor (keep its walls, doors, windows, '

@@ -32,10 +32,9 @@ KLIPY = {
  # sala: tlo ciche, sygnal monitora; usta Agi od ok. 0,8 s
  'UJ5-08': (0.25, [('005', 0.8)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
  'UJ5-09': (0.25, [('006', 0.6)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
- 'UJ5-10': (0.25, [('007', 2.2)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
  'UJ5-14': (0.25, [('010a', 0.5), ('010b', 2.75)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
- 'UJ5-13': (0.25, [('009', 0.7)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
- 'UJ5-11': (0.25, [('008', 1.1)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
+ 'UJ5-10_11': (0.25, [('007', 1.9), ('008', 3.35)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
+ 'UJ5-13': (0.25, [('009', 0.35)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
 }
 def zrob(cid, tlo, kw, ef=()):
     src = W + cid + '.mp4'; out = W + 'z_glosem/' + cid + '_z_glosem.mp4'
