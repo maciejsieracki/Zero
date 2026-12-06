@@ -6,9 +6,11 @@ R = 'media/'
 J = {k['id']: k for k in json.load(open('docs/produkcja/audio/E01_czasy_realne.json'))['kwestie']} \
     if isinstance(json.load(open('docs/produkcja/audio/E01_czasy_realne.json')), dict) else \
     {k['id']: k for k in json.load(open('docs/produkcja/audio/E01_czasy_realne.json'))}
-# (ujecie, dlugosc klipu, wyciete z poczatku, kwestia, okno ust od startu klipu)
+# (ujecie, koniec uzytego fragmentu klipu [s], wyciete z poczatku, kwestia, okno ust od startu klipu)
+# UJ5-05 konczy sie w montazu na 3,0 s klipu, UJ5-06 zaczyna od 1,2 s: przerwa Kochana jestes -> Wiem o tym ok. 0,75 s
+# (uwaga wlasciciela 2026-12-06: przerwa byla za duza, ok. 3 s)
 U = [('UJ5-01', 4, 0, None, 0), ('UJ5-02/03', 9, 0, '001', 3.5), ('UJ5-04', 6, 1, '002', 1.5),
-     ('UJ5-05', 5, 1, '003', 1.5), ('UJ5-06', 6, 1, '004', 1.5), ('UJ5-06b', 6, 0, None, 0),
+     ('UJ5-05', 3.0, 1, '003', 1.5), ('UJ5-06', 6, 1.2, '004', 1.5), ('UJ5-06b', 6, 0, None, 0),
      ('UJ5-07', 7, 0, None, 0), ('UJ5-08', 4, 1, '005', 1.5), ('UJ5-09', 10, 1, '006', 1.5),
      ('UJ5-10', 5, 1, '007', 1.5), ('UJ5-11', 5, 1, '008', 1.5), ('UJ5-12a', 5, 0, None, 0),
      ('UJ5-12b', 4, 0, None, 0), ('UJ5-13', 8, 1, '009', 1.5), ('UJ5-14', 7, 1, '010', 1.5),

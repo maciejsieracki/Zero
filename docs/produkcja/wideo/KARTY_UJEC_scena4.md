@@ -436,3 +436,8 @@ Pauzy wewnątrz: S04-006 (0,48 s po „wieczór.” i po „ósmej”), S04-010 
   (`klatki/odrzucone/UJ5-07_koniec_v1_dlon_na_barierce.jpg`): dłoń na barierce, buty pod łóżkiem (ryzyko przenikania).
   Uwaga: Aga stoi bliżej środka łóżka niż szyi — pochylenie w ostatniej sekundzie wystarczy.
 - `klatki/UJ5-15_start.jpg` — Aga tyłem przy zamkniętych drzwiach, prawa goła dłoń na klamce (prawa krawędź drzwi).
+
+**Poprawka właściciela (2026-12-06): za duża przerwa „Kochana jesteś.” → „Wiem o tym.”, bez powtórzenia.**
+Było 2,96 s ciszy (19,66 → 22,62). Montaż: UJ5-05 kończy się na 3,0 s klipu (po kwestii, bez powrotu głowy na wprost),
+UJ5-06 zaczyna się od 1,2 s klipu. Teraz przerwa 0,80 s (19,62 → 20,42, STT). „Wiem o tym.” jeden raz (STT). Scena
+w podglądzie: 87,8 s.
