@@ -292,3 +292,8 @@ Cytat: „5 — zostawiamy i poprawiamy w ten sposób scenariusz, jak mamy we fi
 - **H (szafa):** w filmie szafa już otwarta na początku ujęcia, otwierania nie ma — scenariusz poprawiony na to.
 - **D (plecak):** w filmie Marta najpierw siada, potem wiesza plecak — scenariusz poprawiony na tę kolejność.
 - Przy regeneracji w lepszej jakości odtwarzać to, co jest w filmie (nie starą wersję scenariusza).
+
+## 8. Kwestia Marty przy drzwiach (właściciel 2026-12-06, seria 2 odp. 12A, ECHO-111)
+
+- Scenariusz: „Słuchaj — Aga Bryk dzwoniła ostatnio?” zamiast „ta koleżanka Agi Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?”.
+- W obecnym filmie jest stara kwestia. Nowe nagranie (głos Marty) i synchronizacja ust — dopiero przy regeneracji, po pytaniu kontrolnym (zasada: film = prawda).

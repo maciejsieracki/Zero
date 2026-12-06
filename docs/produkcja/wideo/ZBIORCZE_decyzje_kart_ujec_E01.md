@@ -6,7 +6,7 @@ Stan: 2026-12-05. Wszystkie 21 sekwencji po scenie 2 mają karty sekunda po seku
 
 | Sekwencja | Klipy | Wideo [s] | Wideo [USD] | Obrazy przygot. [USD] |
 |---|---|---|---|---|
-| P1 | — | 138 | 9,30 | 0,25 |
+| P1 | 19 | 134 | 9,05 (UJ3-11 skrócone do 8 s, ECHO-111) | 0,25 |
 | Wstawka T-10 | 4 | 31 | 2,09 | 0,08–0,16 |
 | Scena 3 | 10 | 52 | 3,51 | 0,44 |
 | Scena 4 | 16 | 100 | 6,75 | 0,16–0,24 |
@@ -27,7 +27,7 @@ Stan: 2026-12-05. Wszystkie 21 sekwencji po scenie 2 mają karty sekunda po seku
 | Wstawka T-1 | 3 | 21 | 1,42 | 0,28–0,32 |
 | Scena 14 | 15 | 98 | 6,62 | 0,28 |
 | Scena 15 | 8 | 60 | 4,05 | 0,36 |
-| **Razem** | | **1767 s (29,5 min)** | **ok. 119,3 USD** | **ok. 5,9–6,9 USD** |
+| **Razem** | | **1763 s (29,4 min)** | **ok. 119,0 USD** | **ok. 5,9–6,9 USD** |
 
 Razem z obrazami ok. **125–126 USD** (bez poprawek i powtórek; z doświadczenia sceny 2 trzeba liczyć ok. 20–30 % zapasu na powtórki). Tańsze warianty (stopklatki zamiast klipów: T-7 B, T-5, sc. 8, 10, 11, 15) obniżają sumę o kilka USD.
 

@@ -232,3 +232,11 @@ właściciel wybrał ciszę; przy regeneracji nie przywracać tła bez jego zgod
 - Nowe nagranie: `media/elevenlabs_nowe/E01_S03_vera_norweski/E01-S03-001_VERA_NO_szept.mp3` — „Nå er alt over.”, głos „Irene wise and confident” (`6BJSwM3QRbAChpMT6OLF`), eleven_v4, tagi: whispering, very quiet, flat, calm, exhausted, final. Wybrane drugie powtórzenie z `take3.mp3` (2,60–3,80 s; STT scribe_v1: język nor, „Nå er alt over.”, mowa 1,02 s). Pozostałe próby obok (take1: tekst powtórzony dwa razy; take2: „Nå, nå er alt over.”).
 - Montaż `media/scena3/montaz/zloz_scene3.sh`: głośność ×1,0 (szczyt -6,4 dB, jak poprzedni polski ×1,5), start pliku 33,69 s → mowa 33,70–34,86 s sceny; ruch ust UJ3-08 33,75–34,75 s. Polski napis usunięty. Napis „T−14” bez zmian.
 - Przy regeneracji: okno ust UJ3-08 ok. 1,0 s („one short whispered line”), szept po norwesku, bez napisu.
+
+## 8. UJ3-09 wycięte (właściciel 2026-12-06, ECHO-111)
+
+Cytat: „całą tą scenę wymiany zakrętki po prostu bym usunął, jest niepotrzebne” (zbliżenie dłoni w komorze było źle wygenerowane i nic nie wnosiło).
+- `media/scena3/montaz/zloz_scene3.sh`: UJ3-09 usunięte z montażu; scena ma teraz **44,5 s** (UJ3-10 od 36,0 s, stopklatka do 44,5 s). Szept (33,70 s), szelest karteczki i napis T−14 bez zmian.
+- Plik testowy sceny 3 i złożenie `…kolejnosc_0-3-1-2-4.mp4` (4:53,8) przebudowane; kontrola co 5 s: przesunięcia 0,000.
+- Przy regeneracji w lepszej jakości: **nie generować UJ3-09**. Klatka `klatki/UJ3-09_dlonie.jpg` i klip `wideo/UJ3-09.mp4` zostają tylko jako archiwum.
+- Scenariusz: akapit o zbliżeniu dłoni usunięty; wyjście Very w PRAWO, jak w filmie (zasada: obecny film = prawda).

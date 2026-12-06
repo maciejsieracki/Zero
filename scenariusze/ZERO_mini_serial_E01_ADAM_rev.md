@@ -9,11 +9,12 @@ NOTA REŻYSERSKA
 
 Odcinek działa na dwóch torach narracyjnych.
 
-TOR A -- TERAŹNIEJSZOŚĆ: Warszawa i Oslo, T-14 do T=0.
+TOR A -- TERAŹNIEJSZOŚĆ: Warszawa i Oslo, T−14 do T0 (epilog: T+8).
 Ciepłe barwy. Żyjące miasto. Ludzie, którzy jeszcze nie wiedzą.
 Trzy wątki równoległe: Marta i Karolina (PSE, dom),
 Aga Bryk (szpital, pierwsze przypadki), media (eskalacja).
-Widz nie wie jeszcze, że Aga jest córką Very.
+Widz dowiaduje się, że Aga jest córką Very, w bloku P2 ("Mamma!");
+potwierdzają to P3 i scena 8.
 
 TOR B -- PRZESZŁOŚĆ: Warszawa, lata wcześniej.
 Pełne sceny z historii Very i Dąbrowskiego -- nie przebitki,
@@ -23,9 +24,10 @@ każdy wyzwolony przez coś w teraźniejszości.
 Barwa: pośrednia -- cieplejsza niż Oslo Very, chłodniejsza
 niż dzisiejsza Warszawa.
 
-Odcinek kończy się Zero Day. Cliffhanger: Marta z żółtą
-teczką i zdjęciem Piotra. Aga przy zwłokach Pawła.
-Vera w hotelu patrzy na mapę świata.
+Zakończenie (ECHO-111): Zero Day (T0) kończy się Agą, która porównuje
+dwie sekwencje ("To niemożliwe."), i Verą patrzącą na własne dłonie.
+W Zero Day jest tylko jeden czarny ekran -- na samym końcu montażu.
+Potem scena 15 (T+8, statek widmo) i koniec odcinka.
 
 
 OBSADA -- ODCINEK 1
@@ -38,13 +40,34 @@ OBSADA -- ODCINEK 1
                              Twórczyni wirusa Y. Tylko ona wie.
   Dr Aga Bryk z d. Strand    34 lata. Doktor chorób zakaźnych, Szpital Bielański.
                              Żona Pawła. Matka dwóch córek. Córka Very.
-                             Widz tego jeszcze nie wie.
+                             Widz dowiaduje się tego w bloku P2.
   Dr Paweł Bryk              38 lat. Chirurg, Szpital Bielański. Mąż Agi.
-                             Umrze w tym odcinku.
+                             Umiera w T0 o 4:14.
   Tomek Wiśniewski           35 lat. Podwładny Marty w PSE.
   Prof. Marek Dąbrowski      70 lat. Polski wirusolog, UW. Były mąż Very,
                              ojciec Agi. Pojawia się tylko w scenach przeszłości
                              i umiera poza kadrem w Zero Day.
+
+  EPIZODY (ECHO-111)
+  Piotr Kowalski             Mąż Marty, astronauta Ares IV. Nie pojawia się
+                             w kadrze; jego imię pada w scenie 6.
+  Pielęgniarka Joanna        Szpital Bielański (sceny 4, 13).
+  Beata                      Dyspozytorka PSE (scena 11).
+  Marcin                     Technik PSE w terenie, tylko głos przez radio (scena 5).
+  Dyżurna PSE                (scena 6).
+  Agnieszka, Ela             Dyspozytorki PSE przejmujące stanowiska (scena 11).
+  Pacjent                    Ok. 45 lat, pierwszy przypadek (scena 4).
+  Studenci Pawła             Dwie studentki i student (scena 4).
+  Lekarz z Berlina           Wideokonferencja (scena 7).
+  Prezenterka                Wstawki medialne (T−10, T−1).
+  Epidemiolog                Wstawka T−5.
+  Premier                    Wstawka T−1.
+  Wicepremier Wolska         Wstawka T−1 (stoi za premierem).
+  Rzeczniczka WHO            Zero Day.
+  Pracownica ESA             Zero Day (Darmstadt).
+  Studentka                  Blok P1 (wskazuje Verze drogę).
+  Mała Aga                   4-5 lat, blok P2.
+  Doktorantka                Ok. 27 lat, blok P3.
 
 
 NOTA JĘZYKOWA
@@ -52,7 +75,8 @@ NOTA JĘZYKOWA
 Vera mówi po polsku przez cały E01 -- z wyraźnym norweskim akcentem.
 Nauczyła się przez lata w Warszawie. W scenach przeszłości jej polski
 jest mniej płynny (jest młodsza, uczy się). W scenach teraźniejszości
-(Oslo) mówi do siebie po norwesku -- napisy polskie.
+(Oslo) mówi do siebie po norwesku -- napisy polskie
+(wyjątek: szept w scenie 3 bez napisów, ECHO-109).
 Z Agą rozmawiały po norwesku -- ale w E01 nie ma ich wspólnej sceny.
 
 
@@ -67,9 +91,19 @@ Napisy czasu w filmie: tylko "T−N" (np. "T−14"), znak minus, bez słowa
 Drzwi pokazujemy na wprost. Klamka po prawej: otwiera LEWĄ ręką,
 zamyka PRAWĄ. Klamka po lewej: otwiera PRAWĄ, zamyka LEWĄ.
 Drzwi nie zamykają się same.
-Kolejność początku (ECHO-108): czołówka -> SCENA 3 (laboratorium, T−14)
--> SCENA 1 -> SCENA 2 -> SCENA 4 -> blok P1 -> wstawka T−10 -> SCENA 5.
+Kolejność odcinka (ECHO-108, ECHO-111 -- czas T zawsze maleje):
+czołówka -> SCENA 3 (T−14) -> SCENA 1 -> SCENA 2 -> wstawka T−10
+-> SCENA 4 (T−9) -> blok P1 -> SCENA 5 (T−9) -> blok P2 -> SCENA 6 (T−9)
+-> SCENA 8 (T−8) -> wstawka T−7 -> blok P3 -> SCENA 7 (T−7)
+-> SCENA 9 (T−6) -> wstawka T−5 -> blok P4 -> SCENA 10 (T−5)
+-> SCENA 11 (T−4) -> SCENA 12 (T−1) -> wstawka T−1 -> SCENA 13 (T0)
+-> SCENA 14 Zero Day (T0) -> SCENA 15 (T+8).
+Bloki przeszłości: napisy liczone od teraźniejszości
+(40, 29, 15 i 12 lat wcześniej).
 Numery scen zostają bez zmian (pliki produkcyjne się do nich odwołują).
+ZASADA (właściciel 2026-12-06, ECHO-111): przy rozbieżności prawdą jest
+obecny film -- scenariusz dopasowujemy do filmu (z pytaniem kontrolnym ABC,
+jeśli zmiana jest istotna). Czasy scen 0-4 = czasy w filmie.
 
 
 ---
@@ -99,9 +133,9 @@ ZERO i ADAM nigdy nie są razem na ekranie.
 ---
 
 
-SCENA 3  [CZAS: ok. 2,5 min]
+SCENA 3  [CZAS: 44,5 s]
 INT. LABORATORIUM BIOSAFETY LEVEL 4, OSLO -- TERAŹNIEJSZOŚĆ
-T MINUS 14 DNI
+T−14
 
   Napis na początku sceny: T−14 (pojawia się i znika w pierwszych sekundach).
 
@@ -140,17 +174,18 @@ Wraca do boksu. Pochyla się, wsuwa dłonie w otwór pod szybą.
   (Znaczenie: „Już po wszystkim.” Decyzja właściciela 2026-12-06,
   ECHO-109: szept po norwesku, bez polskiego napisu.)
 
-Zbliżenie dłoni: otwiera fiolkę, krótka praca, zakręca.
-Dokładnie dwie dłonie, nic się nie rozlewa. Skończone.
+(Zbliżenie dłoni przy fiolce -- odkręcanie i zakręcanie -- USUNIĘTE
+z filmu i ze scenariusza: decyzja właściciela 2026-12-06, ECHO-111.
+Nic nie wnosiło. Po szepcie od razu wyjście.)
 
-Vera wyciąga dłonie, prostuje się, odwraca w LEWO -- w stronę
-śluzy -- i spokojnie wychodzi lewą krawędzią kadru.
+Vera wyciąga dłonie, prostuje się, odwraca się i spokojnie
+wychodzi PRAWĄ krawędzią kadru (jak w filmie -- ECHO-111).
 Nie odwraca się do kamery. Nie wraca.
 Kamera zostaje przy pustym boksie. Fiolka stoi na swoim miejscu.
 Jest pusta.
 
 
-SCENA 1  [CZAS: ok. 3,5 min]
+SCENA 1  [CZAS: 1:16,5]
 EXT./INT. WARSZAWA -- RANEK, ZWYKŁY DZIEŃ
 
   Muzyka: ciepła, ambientowa, miejska. Żadnego niepokoju.
@@ -223,7 +258,7 @@ Nikt nie znika z kadru -- są widoczni do ostatniej klatki.
 Świat trwa. Ciepło. Kompletność.
 
 
-SCENA 2  [CZAS: ok. 1,5 min]
+SCENA 2  [CZAS: 1:05,3]
 INT. CENTRUM DYSPOZYTORSKIE PSE, WARSZAWA -- TO SAMO RANO
 
   Sala pełna ludzi, ekranów, rozmów.
@@ -273,8 +308,10 @@ Przy szklanych drzwiach sali (zamkniętych) Marta mija Tomka.
 Zatrzymuje się na sekundę. W kadrze dokładnie dwie osoby.
 
   MARTA (jakby mimochodem)
-  Słuchaj -- ta koleżanka Agi Bryk ze studiów, Marta
-  ma na imię jak ja, dzwoniła ostatnio?
+  Słuchaj -- Aga Bryk dzwoniła ostatnio?
+
+  (Kwestia uproszczona -- ECHO-111. W obecnym filmie jest jeszcze
+  stara wersja; nowe nagranie i synchronizacja przy regeneracji.)
 
   TOMEK (nie rozumiejąc pytania)
   Co?
@@ -293,9 +330,27 @@ Nikt nie przechodzi przez meble.
 Normalna środa. Marta wraca do swoich monitorów.
 
 
-SCENA 4  [CZAS: ok. 3 min]
+WSTAWKA MEDIALNA -- T−10  [CZAS: ok. 0,75 min]
+
+  Kadr telewizyjny. Ton: profesjonalny. Zarządzany niepokój.
+
+Studio informacyjne. Prezenterka przy biurku.
+
+  PREZENTERKA
+  Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne
+  posiedzenie w Genewie. Temat: niezidentyfikowane
+  zachorowania wśród mężczyzn w Niemczech, Francji
+  i Skandynawii. Rzecznik WHO zapewnił, że sytuacja
+  jest monitorowana i nie ma podstaw do niepokoju.
+
+Pasek na dole: "WHO -- POSIEDZENIE KRYZYSOWE."
+Prezenterka przechodzi do następnego tematu.
+Gospodarka. Wybory lokalne w Austrii. Normalność.
+
+
+SCENA 4  [CZAS: 1:12,5]
 INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH -- RANEK
-T MINUS 9 DNI
+T−9
 
   Napis na początku sceny: T−9.
 
@@ -380,7 +435,7 @@ ECHO-110 -- obowiązuje od najbliższego generowania.)
 
 
 ---
-BLOK PRZESZŁOŚCI (1) -- WARSZAWA, LATA WCZEŚNIEJ
+BLOK PRZESZŁOŚCI (1) -- WARSZAWA, 40 LAT WCZEŚNIEJ
 ---
 
 
@@ -428,8 +483,7 @@ Na biurku kawa, segregatory i coś, co wygląda jak trzy niedokończone
 artykuły jednocześnie.
 
   DĄBROWSKI (zagarniając ze stołu miejsce)
-  Twój projekt doktorski -- chromosom Y, mechanizmy
-  selekcji. Czytałem propozycję. Ciekawe podejście.
+  Czytałem propozycję. Ciekawe podejście.
 
   VERA
   Dziękuję.
@@ -460,27 +514,9 @@ Siada przy biurku. Vera siada naprzeciwko. Wyjmuje notatnik.
 Zaczynają.
 
 
-WSTAWKA MEDIALNA -- T MINUS 10 DNI  [CZAS: ok. 0,75 min]
-
-  Kadr telewizyjny. Ton: profesjonalny. Zarządzany niepokój.
-
-Studio informacyjne. Prezenterka przy biurku.
-
-  PREZENTERKA
-  Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne
-  posiedzenie w Genewie. Temat: niezidentyfikowane
-  zachorowania wśród mężczyzn w Niemczech, Francji
-  i Skandynawii. Rzecznik WHO zapewnił, że sytuacja
-  jest monitorowana i nie ma podstaw do niepokoju.
-
-Pasek na dole: "WHO -- POSIEDZENIE KRYZYSOWE."
-Prezenterka przechodzi do następnego tematu.
-Gospodarka. Wybory lokalne w Austrii. Normalność.
-
-
 SCENA 5  [CZAS: ok. 2 min]
 INT. CENTRUM PSE -- POPOŁUDNIE
-T MINUS 9 DNI
+T−9
 
 Marta przy konsolach. Telebimy spokojne. Rozmawia
 przez słuchawki z Marcinem w terenie.
@@ -532,7 +568,7 @@ Chowa telefon. Wraca do monitorów.
 
 
 ---
-BLOK PRZESZŁOŚCI (2) -- WARSZAWA, OK. 11 LAT PO PRZYJEŹDZIE
+BLOK PRZESZŁOŚCI (2) -- WARSZAWA, 29 LAT WCZEŚNIEJ
 ---
 
 
@@ -540,7 +576,7 @@ SCENA P2  [CZAS: ok. 4 min]
 INT. LABORATORIUM UW / MIESZKANIE -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 35 LAT)
 
-  Napis: "WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE."
+  Napis dyskretny w rogu: "WARSZAWA. 29 LAT WCZEŚNIEJ."
   Vera swobodniejsza, pewniejsza. Polski prawie bez akcentu.
 
 Laboratorium, późny wieczór. Vera i Marek przy tej samej tablicy.
@@ -642,7 +678,7 @@ Koniec bloku przeszłości.
 
 SCENA 6  [CZAS: ok. 2 min]
 INT. CENTRUM PSE -- POPOŁUDNIE
-T MINUS 9 DNI
+T−9
 
   Normalna popołudniowa zmiana.
 
@@ -679,7 +715,10 @@ Tomek podchodzi.
 
   MARTA
   Ares IV milczy od czterdziestu ośmiu godzin.
-  ESA nie ma kontaktu.
+  ESA nie ma kontaktu. Z Piotrem też.
+
+  (Ares IV -- kiedy statek milknie: T−9 czy dopiero T0 --
+  decyzja razem z E03, ECHO-111. Do tego czasu tekst bez zmian.)
 
 Tomek patrzy na nią.
 
@@ -697,13 +736,44 @@ gdzie leży żółta teczka.
 Potem wraca do pracy.
 
 
-WSTAWKA MEDIALNA -- T MINUS 7 DNI  [CZAS: ok. 1 min]
+SCENA 8  [CZAS: ok. 1,5 min]
+INT. MIESZKANIE VERY, OSLO -- WIECZÓR
+T−8
+
+  Mieszkanie ascetyczne. Tu się pracuje, nie żyje.
+
+Vera przy laptopie. Portal newsowy. Nagłówek:
+"TAJEMNICZA CHOROBA MĘŻCZYZN -- TRZECI PRZYPADEK W BERLINIE."
+
+Vera czyta. Jej twarz -- skupienie. Kalkulacja.
+
+Obok laptopa: wydruki. Na wierzchu strona tytułowa publikacji.
+Nazwisko autora: prof. Marek Dąbrowski.
+W przypisach, drobnym drukiem: "V. Strand (dane własne, niepublikowane)."
+
+Vera przesuwa wydruk. Chowa pod innymi papierami.
+Bierze telefon. Patrzy na ekran.
+
+Kontakt: "Aga". Zdjęcie profilowe -- Aga z dwiema małymi
+dziewczynkami, wszyscy w parku, słońce.
+
+Vera patrzy na zdjęcie przez chwilę.
+Kciuk przy przycisku. Nie naciska.
+
+Odkłada telefon ekranem do dołu.
+Podchodzi do okna. Oslo w nocy -- spokojne, nieświadome.
+
+Trzeci przypadek w Berlinie. Vera wie, co to znaczy.
+Tylko ona wie.
+
+
+WSTAWKA MEDIALNA -- T−7  [CZAS: ok. 1 min]
 
   Kilka ekranów naraz. Ton zmienił się --
   nie panika, ale już nie spokój.
 
 Pasek TVN: "WIRUS Y (HYV-1): ŚMIERTELNOŚĆ U MĘŻCZYZN WYSOKA -- WHO POTWIERDZA"
-Pasek TVN24: "WIRUS Y -- ŚMIERTELNOŚĆ BLISKA 100% U HOSPITALIZOWANYCH MĘŻCZYZN"
+Pasek TVN24: "WIRUS Y -- ŚMIERTELNOŚĆ BARDZO WYSOKA U HOSPITALIZOWANYCH MĘŻCZYZN"
 Pasek CNN po angielsku: "MALE DEATHS SURGE ACROSS EUROPE"
 
 Kolejka przed szpitalem w Warszawie -- długa, spokojna.
@@ -724,7 +794,7 @@ SCENA P3  [CZAS: ok. 5 min]
 INT. KORYTARZ WYDZIAŁU / GABINET / MIESZKANIE -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 49 LAT)
 
-  Napis: "WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE."
+  Napis dyskretny w rogu: "WARSZAWA. 15 LAT WCZEŚNIEJ."
   Vera w pełni siebie -- doświadczona, pewna, u szczytu kariery.
   Ale coś w jej twarzy czytamy inaczej niż wtedy.
 
@@ -876,7 +946,7 @@ Koniec bloku przeszłości.
 
 SCENA 7  [CZAS: ok. 3 min]
 INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH -- WIECZÓR
-T MINUS 7 DNI
+T−7
 
   Wideokonferencja. Twarze lekarzy z Europy na ekranie.
 
@@ -915,38 +985,56 @@ Jej twarz -- skupienie lekarki. Ale pod spodem coś jeszcze.
 Coś, czego widz jeszcze nie potrafi nazwać.
 
 
-SCENA 8  [CZAS: ok. 1,5 min]
-INT. MIESZKANIE VERY, OSLO -- WIECZÓR
-T MINUS 8 DNI
+SCENA 9  [CZAS: ok. 3 min]
+INT. SALON MARTY -- WIECZÓR
+T−6
 
-  Mieszkanie ascetyczne. Tu się pracuje, nie żyje.
+  Telewizor. Program informacyjny.
 
-Vera przy laptopie. Portal newsowy. Nagłówek:
-"TAJEMNICZA CHOROBA MĘŻCZYZN -- TRZECI PRZYPADEK W BERLINIE."
+Na pasku: "WIRUS Y (HYV-1): WHO -- ŚMIERTELNOŚĆ U MĘŻCZYZN BARDZO WYSOKA."
 
-Vera czyta. Jej twarz -- skupienie. Kalkulacja.
+Marta na kanapie. Karolina na fotelu z telefonem.
+To nie jest już zwykły wieczór.
 
-Obok laptopa: wydruki. Na wierzchu strona tytułowa publikacji.
-Nazwisko autora: prof. Marek Dąbrowski.
-W przypisach, drobnym drukiem: "V. Strand (dane własne, niepublikowane)."
+  KAROLINA (nie odrywając wzroku od telefonu)
+  Michał mówi, że jego tata jest w szpitalu od wczoraj.
 
-Vera przesuwa wydruk. Chowa pod innymi papierami.
-Bierze telefon. Patrzy na ekran.
+Marta nic nie mówi.
 
-Kontakt: "Aga". Zdjęcie profilowe -- Aga z dwiema małymi
-dziewczynkami, wszyscy w parku, słońce.
+  KAROLINA
+  Mamo.
 
-Vera patrzy na zdjęcie przez chwilę.
-Kciuk przy przycisku. Nie naciska.
+  MARTA
+  Słyszę.
 
-Odkłada telefon ekranem do dołu.
-Podchodzi do okna. Oslo w nocy -- spokojne, nieświadome.
+  KAROLINA
+  Czy to jest...
 
-Trzeci przypadek w Berlinie. Vera wie, co to znaczy.
-Tylko ona wie.
+  MARTA
+  Nie wiem jeszcze.
+
+Karolina patrzy na ekran telefonu. Michał pisał.
+Teraz nie pisze.
+
+  KAROLINA (cicho)
+  On jest zdrowy. Ma gorączkę, ale powiedzieli, że to nie...
+
+  MARTA
+  Karolina.
+
+  KAROLINA
+  Co?
+
+  MARTA
+  Jedz.
+
+Karolina patrzy na talerz, który stoi przed nią
+od pół godziny i jest nietknięty. Bierze widelec.
+
+Telewizor gada. Marta słucha.
 
 
-WSTAWKA MEDIALNA -- T MINUS 5 DNI  [CZAS: ok. 1 min]
+WSTAWKA MEDIALNA -- T−5  [CZAS: ok. 1 min]
 
   To już nie jest zarządzany niepokój.
 
@@ -954,8 +1042,8 @@ Studio. Epidemiolog -- zmęczona, bez owijania w bawełnę:
 
   EPIDEMIOLOG
   Śmiertelność u mężczyzn -- we wszystkich
-  udokumentowanych przypadkach -- jest bliska
-  stuprocentowej. Wirus rozpoznaje sekwencję
+  udokumentowanych przypadkach -- jest bardzo
+  wysoka. Wirus rozpoznaje sekwencję
   chromosomu Y. Nie mamy leczenia przyczynowego.
   Pracujemy.
 
@@ -978,7 +1066,7 @@ SCENA P4  [CZAS: ok. 3,5 min]
 INT. GABINET W OSLO / MIESZKANIE W OSLO -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 52 LATA)
 
-  Napis: "OSLO. DWA LATA PO WYJEŹDZIE Z WARSZAWY."
+  Napis dyskretny w rogu: "OSLO. 12 LAT WCZEŚNIEJ."
   Vera w Norwegii -- wróciła do swojego języka, swojego miasta.
   Ale nie do siebie.
 
@@ -1035,58 +1123,9 @@ Kamera zostaje na tym słowie.
 Koniec bloku przeszłości.
 
 
-SCENA 9  [CZAS: ok. 3 min]
-INT. SALON MARTY -- WIECZÓR
-T MINUS 6 DNI
-
-  Telewizor. Program informacyjny.
-
-Na pasku: "WIRUS Y (HYV-1): WHO POTWIERDZA -- ŚMIERTELNOŚĆ 100% U MĘŻCZYZN."
-
-Marta na kanapie. Karolina na fotelu z telefonem.
-To nie jest już zwykły wieczór.
-
-  KAROLINA (nie odrywając wzroku od telefonu)
-  Michał mówi, że jego tata jest w szpitalu od wczoraj.
-
-Marta nic nie mówi.
-
-  KAROLINA
-  Mamo.
-
-  MARTA
-  Słyszę.
-
-  KAROLINA
-  Czy to jest...
-
-  MARTA
-  Nie wiem jeszcze.
-
-Karolina patrzy na ekran telefonu. Michał pisał.
-Teraz nie pisze.
-
-  KAROLINA (cicho)
-  On jest zdrowy. Ma gorączkę, ale powiedzieli, że to nie...
-
-  MARTA
-  Karolina.
-
-  KAROLINA
-  Co?
-
-  MARTA
-  Jedz.
-
-Karolina patrzy na talerz, który stoi przed nią
-od pół godziny i jest nietknięty. Bierze widelec.
-
-Telewizor gada. Marta słucha.
-
-
 SCENA 10  [CZAS: ok. 2,5 min]
 INT. POKÓJ KAROLINY -- POPOŁUDNIE
-T MINUS 5 DNI
+T−5
 
   Cisza. Bez muzyki.
 
@@ -1116,7 +1155,7 @@ Sweter w ramionach. Okno. Niebo. Cisza.
 
 SCENA 11  [CZAS: ok. 3,5 min]
 INT. CENTRUM PSE -- RANEK
-T MINUS 4 DNI
+T−4
 
   Sala normalnie wyglądająca -- ale dwa miejsca są puste.
 
@@ -1159,7 +1198,7 @@ Chowa go z powrotem. To nie jest moment na instynkty.
 
 SCENA 12  [CZAS: ok. 5 min]
 INT. SZPITAL BIELAŃSKI, OIT -- NOC
-T MINUS 1 DZIEŃ
+T−1
 
   Paweł na łóżku. Monitor. Gorączka wysoka.
 
@@ -1215,9 +1254,26 @@ Aga ściska jego rękę. Mocniej niż trzeba.
 Monitor bije. Bije. Bije.
 
 
+WSTAWKA MEDIALNA -- T−1  [CZAS: ok. 0,75 min]
+
+  Kilka kanałów wyłączyło się bez wyjaśnienia. Zostały trzy.
+
+Prezenterka -- ta sama bluzka drugi dzień z rzędu.
+Premier na żywo -- blady, tygodniowy brak snu:
+
+  PREMIER
+  Ogłaszam stan wyjątkowy na terenie całego kraju.
+  Wzywam wszystkich obywateli do...
+
+Za plecami premiera -- kobieta. Wicepremier Wolska.
+Obserwuje go. Wie, co będzie. Czeka.
+Kamera ani razu nie trafia na jej twarz z bliska.
+Ale stoi tam. Patrzy.
+
+
 SCENA 13  [CZAS: ok. 2 min]
 INT. SZPITAL BIELAŃSKI, KORYTARZ -- ŚWIT
-T ZERO
+T0
 
   Aga siedzi na krześle przy ścianie. Oczy suche.
   Za zmęczona na płacz.
@@ -1229,6 +1285,8 @@ Joanna podchodzi. Siada obok. Cisza.
 
   AGA
   O czwartej czternaście.
+
+  (Paweł umiera o 4:14 w dniu T0 -- Zero Day. ECHO-111.)
 
 Joanna kiwa głową.
 
@@ -1249,25 +1307,8 @@ Widz widzi jej plecy, jak idzie korytarzem.
 Nie odwraca się.
 
 
-WSTAWKA MEDIALNA -- T MINUS 1 DZIEŃ  [CZAS: ok. 0,75 min]
-
-  Kilka kanałów wyłączyło się bez wyjaśnienia. Zostały trzy.
-
-Prezenterka -- ta sama bluzka drugi dzień z rzędu.
-Premier na żywo -- blady, tygodniowy brak snu:
-
-  PREMIER
-  Ogłaszam stan wyjątkowy na terenie całego kraju.
-  Wzywam wszystkich obywateli do...
-
-Za plecami premiera -- kobieta. Wicepremier Wolska.
-Obserwuje go. Wie, co będzie. Czeka.
-Kamera ani razu nie trafia na jej twarz z bliska.
-Ale stoi tam. Patrzy.
-
-
 SCENA 14 -- ZERO DAY  [CZAS: ok. 4 min]
-MONTAŻ -- T ZERO
+MONTAŻ -- T0
 
   Muzyka: narasta od zera. Smyczki, cisza, smyczki.
 
@@ -1320,7 +1361,7 @@ Karolina. Siedzi na podłodze pod oknem.
 Sweter Michała leży na fotelu.
 Żółty. Z dinozaurem.
 
-Czarny ekran.
+Cięcie.
 
 Aga -- przy stole w laboratorium.
 Na ekranie dwie sekwencje genetyczne, ułożone obok siebie.
@@ -1337,7 +1378,7 @@ Czarny ekran.
 
 SCENA 15 -- STATEK WIDMO  [CZAS: ok. 1,5 min]
 EXT. BAŁTYK / POKŁAD GAZOWCA LNG -- ŚWIT
-T PLUS 8
+T+8
 
   Reżysersko: bez muzyki. Tylko morze, wiatr i metal. Pokazujemy mało
   i powoli -- to nie scena akcji, to obraz, który ma ciążyć. Cała groza

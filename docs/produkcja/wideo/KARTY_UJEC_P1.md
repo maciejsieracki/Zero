@@ -187,14 +187,16 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
   na tablicy nieczytelne równania (bez liter).
 - **Kontrola:** cały klip co 0,25 s w pełnej rozdzielczości + wycinek na stopy obu postaci (rejestr S2-L v2).
 
-### UJ3-11 — „Twój projekt doktorski…” (okno Dąbrowskiego) — 12 s
+### UJ3-11 — „Czytałem propozycję. Ciekawe podejście.” (okno Dąbrowskiego) — 8 s
 - **Kadr:** plan średni DĄBROWSKIEGO samego za biurkiem, od przodu w 3/4, patrzy w LEWO (na Verę poza kadrem); w tle
   okno. Bez ramienia Very. Kamera statyczna (lub bardzo wolny najazd o kilka procent — bez zmiany planu).
 - **Start:** stoi za biurkiem, kubek na prawym rogu, bałagan papierów na blacie.
 - **Sekunda po sekundzie:** 0,3–2,3 obiema rękami zsuwa papiery i segregatory z LEWEJ połowy blatu na prawą stronę
-  (robi miejsce), kubka nie rusza; 2,50–10,25 **mówi** (okno przesunięte o 1 s, bo akcja musi się skończyć przed mową —
-  rejestr S2-C), stoi wyprostowany, prawa ręka oparta na stosie segregatorów; 10,3–12,0 patrzy na nią, usta zamknięte.
-- **Okno ust:** Dąbrowski 2,50–10,25 (E01-P1-007, mowa 7,75 s).
+  (robi miejsce), kubka nie rusza; 2,50–5,25 **mówi** (okno przesunięte o 1 s, bo akcja musi się skończyć przed mową —
+  rejestr S2-C), stoi wyprostowany, prawa ręka oparta na stosie segregatorów; 5,3–8,0 patrzy na nią, usta zamknięte.
+- **Okno ust:** Dąbrowski 2,50–5,25 (E01-P1-007 przycięte:
+  `media/elevenlabs_nowe/E01_P1_dabrowski/E01-P1-007_DABROWSKI_Czytalem_propozycje_przyciete.mp3`, 3,16 s, mowa 0,18–2,92 s;
+  plik wstawiać od 2,32 s). Zdanie „Twój projekt doktorski — chromosom Y, mechanizmy selekcji.” usunięte (właściciel 5B, ECHO-111).
 - **Dźwięk:** szelest papierów 0,3–2,3 (dopasować do klatek).
 - **Koniec:** lewa połowa blatu wolna, papiery po prawej, kubek na prawym rogu.
 
@@ -296,7 +298,7 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 | UJ3-08 | 12 | 0,81 |
 | UJ3-09 | 7 | 0,47 |
 | UJ3-10 | 6 | 0,41 |
-| UJ3-11 | 12 | 0,81 |
+| UJ3-11 | 8 | 0,54 |
 | UJ3-12 | 5 | 0,34 |
 | UJ3-13 | 12 | 0,81 |
 | UJ3-14 | 6 | 0,41 |
@@ -306,7 +308,7 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 | UJ3-18 | 6 | 0,41 |
 | UJ3-19 | 6 | 0,41 |
 | UJ3-20 | 5 | 0,34 |
-| **Razem wideo** | **138 s** | **ok. 9,30 USD** |
+| **Razem wideo** | **134 s** | **ok. 9,05 USD** |
 | Obrazy przygotowawcze (sek. 5) | 5–6 obrazów | ok. 0,25 USD |
 
 Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne polecenie z kwotą.

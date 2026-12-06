@@ -7,7 +7,7 @@
 | `E01_SCENA00-01_ADAM_Czolowka_i_Nowy_Swiat.mp4` | Sceny 00 i 01 złączone | 1:51,5 | złożenie dwóch powyższych |
 | `E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4` | Scena 02 — Centrum PSE, „Normalna środa” (ujęcia A–L) | 1:05,3 | `media/scena2/montaz/S2_podglad_A-L.mp4` (skrypt `media/scena2/miks_podglad_scena2.py`) |
 | `E01_SCENA02-03_ADAM_PSE_i_Oslo.mp4` | Sceny 02 i 03 złączone | 1:54,8 | złożenie |
-| `E01_SCENA03_ADAM_Oslo_BSL4.mp4` | Scena 03 — Oslo, BSL-4, napis „T−14” na początku (0,3–3,3 s) | 0:49,5 | `media/scena3/montaz/zloz_scene3.sh` |
+| `E01_SCENA03_ADAM_Oslo_BSL4.mp4` | Scena 03 — Oslo, BSL-4, napis „T−14” na początku (0,3–3,3 s); bez zbliżenia dłoni z zakrętką (UJ3-09 wycięte, ECHO-111) | 0:44,5 | `media/scena3/montaz/zloz_scene3.sh` |
 | `E01_SCENA04_ADAM_Szpital_Aga.mp4` | Scena 04 — szpital, Aga, napis „T−9” | 1:12,5 | `media/scena4/SCENA4_FINAL_wideo_audio.mp4` |
 | `E01_SCENA00-04_ADAM_calosc.mp4` | Sceny 00–04 po kolei (blok P1 między 02 a 03 jeszcze niewygenerowany) | 4:58,8 | złożenie pięciu scen |
 
@@ -15,7 +15,7 @@ Napisy czasu akcji: format „T−N” (bez słowa MINUS i bez „dni”), decyz
 
 **Scena 3 (ECHO-109, 2026-12-06):** szept Very po norwesku („Nå er alt over.”), bez polskiego napisu — `E01_SCENA03_ADAM_Oslo_BSL4.mp4` i złożenie w nowej kolejności są już w tej wersji. Starsze złożenia (`…calosc.mp4`, `…calosc_v19.mp4`, `…SCENA02-03…`) mają jeszcze polski szept i starą kolejność.
 
-**Nowa kolejność (ECHO-108, 2026-12-06):** `E01_SCENA00-04_ADAM_calosc_kolejnosc_0-3-1-2-4.mp4` (4:58,8) — czołówka → scena 3 (laboratorium, od 0:35) → scena 1 (od 1:24,5) → scena 2 (od 2:41) → scena 4 (od 3:46,3). Te same zaakceptowane pliki scen (scena 1 = v17), tylko inna kolejność. Po scenie 4 wejdzie blok P1.
+**Nowa kolejność (ECHO-108, 2026-12-06):** `E01_SCENA00-04_ADAM_calosc_kolejnosc_0-3-1-2-4.mp4` (4:53,8) — czołówka → scena 3 (laboratorium, od 0:35) → scena 1 (od 1:19,5) → scena 2 (od 2:36) → scena 4 (od 3:41,3). Scena 1 = v19, scena 3 bez UJ3-09 (ECHO-111). Wg scenariusza (ECHO-111) między sceną 2 a 4 wejdzie wstawka T−10, a po scenie 4 blok P1.
 
 **Scena 1 = v19 (ECHO-110, 2026-12-06):** właściciel zaakceptował v19. Plik sceny 01, złożenie 00–01 i złożenie w nowej kolejności `…kolejnosc_0-3-1-2-4.mp4` zawierają już v19 (kontrola co 5 s: przesunięcia 0,000). Starsze `…calosc.mp4` ma jeszcze v17.
 
