@@ -39,7 +39,7 @@ wzdłuż regałów do prawego końca biurka i za biurko; oraz od drzwi do krzes�
 Plan z góry: `media/blokP1/plansze/S5_plan_gabinetu.jpg`. Okno na ścianie północnej; za biurkiem, plecami do okna, zielony fotel
 Dąbrowskiego (za fotelem ZAWSZE okno, nigdy regał); biurko w poprzek pokoju przed oknem; krzesło gościa przed biurkiem od strony
 drzwi, z lewej; tablica na lewej ścianie; regały na prawej ścianie; drzwi w ścianie południowej przy regałach.
-- **K1 — od drzwi** (`media/blokP1/referencje/M04_gabinet_wolna_droga.jpg`): okno na wprost, tablica z lewej, regały z prawej.
+- **K1 — od drzwi** (`media/blokP1/referencje/M04_gabinet_K1_od_drzwi.jpg`): okno na wprost, tablica z lewej, regały z prawej.
   Zbliżenia Dąbrowskiego (UJ3-11, -13, -15, -17, -18): w tle okno.
 - **K2 — z boku, od regałów** (`media/blokP1/referencje/M04_gabinet_z_boku.jpg`): tablica na wprost, drzwi z LEWEJ, okno z PRAWEJ;
   krzesło gościa z lewej strony biurka, zielony fotel z prawej. Dwójki i ruch: UJ3-10, -16, -19, -20. Zbliżenia Very (UJ3-12, -14):

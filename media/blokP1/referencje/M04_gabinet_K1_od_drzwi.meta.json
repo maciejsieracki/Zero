@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the FIRST image: keep the same office, camera position, light, blackboard on the left wall, bookshelves on the right wall, the window on the far wall and the wooden guest chair. MOVE THE DESK AND THE GREEN CHAIR TO THE LEFT so that the desk stands centred directly IN FRONT OF THE WINDOW, parallel to the window wall, and the green desk chair stands between the desk and the window, exactly in the middle of the window, its back to the window. Seen from the camera, the green chair is framed by the window glass on both sides; NO bookshelf is behind or next to the green chair - the bookshelves begin clearly to the RIGHT of the window, beyond the end of the desk. The wooden guest chair stands in front of the desk on the left, on the camera side. Free floor between the camera and the desk. Nobody in the room. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "referencje/M04_gabinet_wolna_droga.jpg",
+  "referencje/M04_gabinet_z_boku.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
