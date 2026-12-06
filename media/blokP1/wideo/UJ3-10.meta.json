@@ -1,0 +1,73 @@
+{
+  "id": "UJ3-10",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 6,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_last_frame",
+  "spec_hash": "0782a6e4b60020a5ca6b93ee9b34bf5b915962adfbf8df5ae618a5164dad50db",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. The first frame and the last frame are given as images: keep EXACTLY that office, camera, framing, furniture and light; the clip must end exactly on the last frame. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The office: window on the far wall, the desk in front of it, the green swivel chair behind the desk with ONLY the window behind it, the small wooden guest chair at the front of the desk on the door side, blackboard and bookshelves on the side walls; the door stays where it is. Vera (24) exactly as in her reference: long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes; a LARGE dark backpack on BOTH shoulders. Dabrowski (30) exactly as in his reference: short messy dark brown hair, a few days of stubble, an oversized brown sweatshirt, dark trousers. Second by second: 0-1.2 s Vera takes one step over the threshold into the office; at the same time Dabrowski walks slowly on the free floor towards the window end of the desk. 1.2-2.4 s Vera turns to the door and with her RIGHT hand on the handle closes it behind her - the door is fully closed at 2.4 s; the folded map stays in her LEFT hand. Dabrowski walks AROUND the end of the desk (never through it) and stands behind the desk next to the green chair. 2.4-3.5 s Vera takes two calm steps towards the desk on the free floor and stops by the wooden guest chair. 3.0-3.5 s Dabrowski puts the mug down on the corner of the desk. 3.5-6.0 s Vera slowly looks around: bookshelves, the blackboard, the desk; a small smile of recognition. Nobody speaks. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. Nobody walks through the desk, a chair or a pile of books. EXACTLY TWO people, each appears ONCE. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<3120999 znakow>"
+        },
+        "role": "first_frame"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<3076507 znakow>"
+        },
+        "role": "last_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 6,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/blokP1/klatki/UJ3-10_start.jpg",
+      "sha256": "738d355663ab0d381c13a7e5d645858794926340fc1947326df1f5e66d18ec47",
+      "bytes": 2340732
+    },
+    {
+      "role": "last_frame",
+      "path": "/home/user/Zero/media/blokP1/klatki/UJ3-10_koniec.jpg",
+      "sha256": "c8c7261115319727fb4c4af28876bbc98cdbc6431ac150bc41860c5f9ca68fab",
+      "bytes": 2307363
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.421848,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T23:06:29Z",
+  "task_id": "cgt-20261207070631-fe64o",
+  "api_created_at": 1796598393,
+  "api_updated_at": 1796598436,
+  "api_seed": 57128,
+  "api_duration": 6,
+  "api_fps": 24,
+  "video_file": "UJ3-10.mp4",
+  "video_sha256": "69eb12b2efe453278f2248dcbe556c6d93bfdce29e8160099ca9166c34e59623",
+  "completion_tokens": 58045,
+  "actual_usd": 0.406315,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T23:07:27Z"
+}
