@@ -352,7 +352,11 @@ Nikt nie znika z kadru -- są widoczni do ostatniej klatki.
 SCENA 2  [CZAS: 1:05,3]
 INT. CENTRUM DYSPOZYTORSKIE PSE, WARSZAWA -- TO SAMO RANO
 
-  Sala pełna ludzi, ekranów, rozmów.
+  Sala pełna ludzi, ekranów, rozmów. W KADRZE: prawie wszystkie
+  stanowiska zajęte przez dyspozytorów przy pracy (stukot klawiatur
+  ma swoje źródło w obrazie); jedno wolne miejsce -- Marty.
+  (Poprawka na następną wersję -- właściciel 2026-12-06, ECHO-114:
+  w obecnym filmie słychać pełną salę, a ludzi w kadrze jest mało.)
 
 Ogromna sala operacyjna. Na telebimie mapa sieci energetycznej
 Polski w czasie rzeczywistym (zarys Polski, bez napisów). Zielona, spokojna.
@@ -416,6 +420,10 @@ w głąb sali -- NIE przez drzwi. Tomek zostaje sam przy drzwiach.
 Kamera statyczna, ogólny plan sali. Marta z raportem idzie
 po wolnej podłodze przed rzędem biurek do swojego krzesła
 (puste, wsunięte pod biurko; plecak wisi na krześle obok),
+(CIĄGŁOŚĆ PLECAKA -- poprawka na następną wersję, ECHO-114: plecak od
+chwili powieszenia CAŁY CZAS wisi na oparciu krzesła OBOK Marty;
+nigdy nie przeskakuje na jej własne krzesło. W obecnym filmie
+najpierw stoi obok, potem nagle wisi na jej krześle.)
 odsuwa je prawą ręką, siada, kładzie raport na biurku.
 Nikt nie przechodzi przez meble.
 Normalna środa. Marta wraca do swoich monitorów.

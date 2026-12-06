@@ -298,3 +298,8 @@ Cytat: „5 — zostawiamy i poprawiamy w ten sposób scenariusz, jak mamy we fi
 - Scenariusz: „Słuchaj — Aga Bryk dzwoniła ostatnio?” zamiast „ta koleżanka Agi Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?”.
 - W obecnym filmie jest stara kwestia. Nowe nagranie (głos Marty) i synchronizacja ust — dopiero przy regeneracji, po pytaniu kontrolnym (zasada: film = prawda).
 - **Nagranie wybrane (2026-12-06):** `media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/S2_MARTA_I_aga.mp3` (próba 3, 3,00 s, mowa 0,22–2,74 s). Przy regeneracji ujęcia I okno ust ok. 2,5 s (zamiast 1,30–8,01).
+
+## 9. Poprawki na następną wersję (właściciel 2026-12-06, ECHO-114)
+
+1. **Ciągłość plecaka:** w filmie plecak najpierw jest obok Marty / na krześle obok, a potem nagle wisi na jej krześle (L). Przy regeneracji: od powieszenia plecak cały czas na oparciu krzesła OBOK Marty, w każdym ujęciu (C, D, G, H, L) ten sam stan.
+2. **Pełna sala:** dźwięk to gwar i stukot klawiatur, a w kadrze prawie nikogo. Przy regeneracji: w ujęciach A, D, H, L prawie wszystkie stanowiska zajęte przez pracujących dyspozytorów, jedno wolne — Marty. Dopisać do poleceń „the room is almost full: nearly every desk is occupied by a dispatcher working at the keyboard; only Marta's desk is free”.

@@ -213,9 +213,11 @@ clips = [
   CORR + AGA + PAWEL + ONE + 'MEDIUM TWO-SHOT from the waist up, Aga on the LEFT, Pawel on the RIGHT, standing close. '
   'Natural, tender, everyday gesture of a married couple, nothing theatrical. Second by second: 0-0.8 s they look at each '
   'other. Speaking window 0.80 to 2.21: Pawel, warm, says in Polish {Kochana jesteś.} - two short words, the mouth moves '
-  'only about 1.4 s. 2.3-3.8 s Pawel gently puts ONE arm around the shoulders of Aga (his hand rests lightly on her far shoulder), leans down and '
-  'gently kisses her on the FOREHEAD (a short, light kiss), then lets go of her shoulder; she closes '
-  'her eyes for a moment and smiles; he straightens up again by 3.9 s. Speaking window 4.30 to 5.05: Aga, with a warm '
+  'only about 1.4 s. 2.3-3.9 s Pawel steps half a step closer so their bodies almost touch, wraps ONE arm tenderly '
+  'around her shoulders, his hand warmly holding her far shoulder and drawing her gently against his chest (an '
+  'affectionate half-hug, close, NOT stiff, NOT at arm\'s length), leans down and kisses her on the FOREHEAD (a short, '
+  'light kiss); she leans into him, closes her eyes for a moment and smiles; by 3.9 s he straightens up and his hand '
+  'slides off her shoulder, they stay close. Speaking window 4.30 to 5.05: Aga, with a warm '
   'smile, looking up at him, says in Polish {Ty też.} - two very short words, the mouth moves only about 0.7 s. '
   '5.1-6.0 s both smile, mouths closed. Nobody else in the frame. ' + LIP + PHYS + 'EXACTLY TWO people, each appears ONCE.'},
  {'id': 'UJ5-05_rozejscie', 'duration_s': 5, 'first_frame': K + 'UJ5-02_koniec.jpg',
