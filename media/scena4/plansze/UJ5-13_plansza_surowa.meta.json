@@ -1,0 +1,13 @@
+{
+ "prompt": "A clean STORYBOARD SHEET for one anime film shot: exactly 8 panels of equal size in a 5 x 2 grid, read left to right, top to bottom, thin white gutters, every panel the SAME camera framing (static camera) showing the action one second apart. Modern Japanese anime style, simple but clear drawings. Shot: Medium-wide shot across the bed from its foot (full-length bed): Aga on the LEFT side of the bed facing right, Joanna on the RIGHT side facing left, patient lying in the middle, static camera. Hospital room: door on the LEFT wall, bed with light blue sheets in the middle (head at the far wall), blue chair at the head of the bed on the left, window on the RIGHT wall, cold white light plus morning daylight. Aga: dark brown chin-length bob, long white doctor's coat, muted pink top, navy trousers, stethoscope, LIGHT BLUE nitrile gloves. Joanna (nurse, 40+): dark brown hair in a low bun, light blue nurse tunic and trousers, white clogs. Patient (45): grey tousled hair, grey stubble, cream hospital gown, symmetrical dull-red spot rash on BOTH sides of his neck, lies on his back. Panel 1 (second 0): Aga looks up at Joanna. Panel 2 (second 1): Aga gives an instruction, standing straight. Panel 3 (second 2): Aga speaking, Joanna listening. Panel 4 (second 3): Aga speaking. Panel 5 (second 4): Aga speaking. Panel 6 (second 5): Aga finishes, mouth closed. Panel 7 (second 6): Joanna nods once. Panel 8 (second 7): both stand still. Every person has exactly ONE head and two hands. No text, no numbers, no captions, no speech bubbles anywhere.",
+ "size": "2560x1440",
+ "inputs": [
+  "klatki/UJ5-08_start.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ }
+}
