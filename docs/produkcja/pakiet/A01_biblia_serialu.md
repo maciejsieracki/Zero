@@ -425,7 +425,7 @@ Szczegóły napisów T i P i ich realizacji: `A02_przewodnik_wizualny.md` (rytm 
 | RL-09 | doktorantka — opiekun naukowy | Vera — Dąbrowski (P1) | `SC L213` `Departament wirusologii. Pan profesor... pan jest`; `SC L214` `opiekunem naukowym?` | kanon SC |
 | RL-10 | ojciec — córka | Dąbrowski — Aga | `SC L46` `ojciec Agi.`; `SC L520` `Pappaaaaa. Jutro park?`; `SC L654` `Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.` | kanon SC; sprzeczność „sobota” a noc w kuchni — AN1 E01-05 |
 | RL-11 | znajome (Marta — Aga) | Marta — Aga | `SC L417` `"Aga, jutro możesz pogadać? Przepraszam, że znowu`; `SC2 L41` `Przyjaciółka Marty -- znajomość z czasów studenckich.` | źródło relacji w E01 niejasne (jedyny ślad: SMS i pytanie `SC L164`) — AN1 E01-10, D-13; „ze studiów” z obsady E02 |
-| RL-12 | lekarka — pielęgniarka | Aga — Joanna | `SC L321` `PIELĘGNIARKA JOANNA czeka.`; `SC L345` `Już zleciłam. Doktor -- myśli pani, że to poważne?` | kanon SC |
+| RL-12 | lekarka — pielęgniarka | Aga — Joanna | `SC L321` `PIELĘGNIARKA JOANNA czeka.`; `SC L345` `Już zleciłam. Pani doktor -- myśli pani, że to poważne?` | kanon SC |
 | RL-13 | współpraca w PSE | Marta — Marcin, Beata, Agnieszka, Ela | `SC L374` `przez słuchawki z Marcinem w terenie.`; `SC L1037` `Agnieszka -- bierz R-dziewiętnaście. Ela -- R-dwadzieścia dwa.` | kanon SC |
 | RL-14 | rodzice — syn | rodzice Michała — Michał | `SC L79` `Mama kupiła na świętego Mikołaja. Powiedziałem, że ładny.`; `SC L938` | kanon SC |
 | RL-15 | opieka nad dziećmi | Bożena — dwie córki Agi | `SC L1082` `Tak. U Bożeny. Śpią już pewnie.` | kanon SC; RK-23 |

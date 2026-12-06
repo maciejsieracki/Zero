@@ -402,11 +402,11 @@ Kolejność ekranowa SC; oś T wg napisów (kolejność dni nie jest w SC ściś
 | Barwa | praktyczna, równa, średnia, bez ozdób (PROPOZYCJA) |
 | Tempo | S4: 2,7–3,0; S13: 2,0–2,4 (PROPOZYCJA) |
 | Akcent i język | polski standardowy; akcent: BRAK DANYCH (szukano: SZ-AK) |
-| Emocjonalność | S4: rzeczowa czujność, pytanie pod którym jest niepokój (`SC L345` `Już zleciłam. Doktor -- myśli pani, że to poważne?`); S13: `SC L1115` `JOANNA (cicho)` |
+| Emocjonalność | S4: rzeczowa czujność, pytanie pod którym jest niepokój (`SC L345` `Już zleciłam. Pani doktor -- myśli pani, że to poważne?`); S13: `SC L1115` `JOANNA (cicho)` |
 | Zmiana głosu w czasie | S4 głos pracy na pełnych obrotach → S13 po nocy ściszony, bez pytań (`SC L1127` `Nie liczyłam.`) (PROPOZYCJA REZYSERSKA) |
 | Wymowa, rytm i mimika towarzysząca (PROPOZYCJA REZYSERSKA; ECHO-047) | wymowa: zawodowo wyraźna, bez ozdób; S13 przyciszona (`SC L1115` `JOANNA (cicho)`). Rytm: krótkie pytania (`SC L1116` `O której?`). Mimika: S4 czujne spojrzenie; S13 twarz zmęczona po nocy |
 | Opis do zaprojektowania głosu (EN, PROPOZYCJA) | `Woman, an experienced ward nurse. Steady, practical mid-range voice, brisk and exact; on the night shift's last hour, quiet and tired.` |
-| Próbne linie (PL kanon; EN PROPOZYCJA) | (1) `SC L345` `Już zleciłam. Doktor -- myśli pani, że to poważne?` — „I've already ordered it. Doctor -- do you think it's serious?”; (2) `SC L1116` `O której?` — „What time?”; (3) `SC L1127` `Nie liczyłam.` — „I didn't count.” |
+| Próbne linie (PL kanon; EN PROPOZYCJA) | (1) `SC L345` `Już zleciłam. Pani doktor -- myśli pani, że to poważne?` — „I've already ordered it. Doctor -- do you think it's serious?”; (2) `SC L1116` `O której?` — „What time?”; (3) `SC L1127` `Nie liczyłam.` — „I didn't count.” |
 | Wskazanie dla Seedance 2.5 | referencja audio `VOICE_JOANNA` powiązana z referencją obrazową Joanny (`A03`); S4: trzech mówców w segmencie (Paweł, Aga, Joanna), limit liczby mówców w klipie BRAK DANYCH (GG-07) |
 | Wskazanie dla dubbingu PL | aktorka głosowa 40–55; S13: głos wchodzi przed obrazem (PD-01) |
 | Rozbieżności i BRAK DANYCH | wiek w SC: BRAK DANYCH (szukano: SZ-WI; wartość tylko z MAT-R4 `BS4 L12`); akcent: BRAK DANYCH (szukano: SZ-AK) |

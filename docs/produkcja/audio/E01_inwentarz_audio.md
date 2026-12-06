@@ -74,7 +74,7 @@
 | E01-S04-007 | AGA | Wszyscy mężczyźni? | 800 | 074_1795799807_F38ejXwvpt311fFKJkg1.mp3 | 1646 |  |
 | E01-S04-008 | JOANNA | Tak. | 400 | 071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3 | 993 |  |
 | E01-S04-009 | AGA | Zgłoś do nadzoru epidemicznego. I zbierz wymazy od wszystkich trzech. | 4000 | 073_1795799801_bRxC2HOJyKNTA93fDD5B.mp3 | 4519 |  |
-| E01-S04-010 | JOANNA | Już zleciłam. Doktor -- myśli pani, że to poważne? | 3200 | 077_1795799812_tG9A0eI8R9BL5Iq4X2li.mp3 | 4284 |  |
+| E01-S04-010 | JOANNA | Już zleciłam. Pani doktor -- myśli pani, że to poważne? | 3200 | 077_1795799812_tG9A0eI8R9BL5Iq4X2li.mp3 | 4284 |  |
 | E01-S04-011 | AGA | Nie wiem jeszcze. Dlatego pytam. | 2000 | 076_1795799808_YUblRv8sNgSODdEgEIR6.mp3 | 3239 |  |
 | E01-W10-001 | PREZENTERKA | Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne posiedzenie w G | 12800 | 086_1795800183_jmSyFZaWKgFI9X7ASWP9.mp3 | 17006 |  |
 | E01-S05-001 | MARCIN | Izolacja wygląda na R-17 jak myśleliśmy. Mogę naprawić ale potrzebuję  | 5600 | 085_1795800180_QBrx0BLJ7UoB64g0G1Pe.mp3 | 7158 |  |

@@ -43,7 +43,7 @@ U = {
    [K for K in ['klatki/UJ5-08_start.jpg']]),
  'UJ5-14': (7, 'Medium close shot of JOANNA alone, lower angle and more from the side than before (three-quarter profile to the LEFT), blurred window behind, static camera.',
    ['looks left at Aga', 'speaks matter-of-factly', 'eyes start following Aga moving left', 'asks with worry, looking towards the door', 'asks, worried', 'mouth closed, looking at the door', 'looking at the door'],
-   ['patrzy na Agę', '„Już zleciłam.”', 'wzrok podąża za Agą', '„Doktor — myśli pani…”', '„…że to poważne?”', 'patrzy ku drzwiom', 'patrzy ku drzwiom'],
+   ['patrzy na Agę', '„Już zleciłam.”', 'wzrok podąża za Agą', '„Pani doktor — myśli pani…”', '„…że to poważne?”', 'patrzy ku drzwiom', 'patrzy ku drzwiom'],
    [P + 'JOANNA_40plus_profil_lewo.jpg', R + 'M07_SZPITAL_SALA_PACJENTA_widok_W_lustro.jpg']),
  'UJ5-15': (9, 'Medium shot inside the room facing the wall with the door straight ahead (door in the centre, hinges on its LEFT edge, handle on its RIGHT edge), static camera; only Aga, no gloves.',
    ['Aga stands at the closed door, back to camera, right hand on the handle, turns her head over her right shoulder', 'speaks over her shoulder', 'speaking, hand on the handle', 'finishes, turns head back to the door', 'presses the handle', 'pulls the door open INTO the room, steps half a step right', 'steps through the doorway into the bright empty corridor', 'pulls the door closed from the corridor', 'door closed, nobody in the frame'],

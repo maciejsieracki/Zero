@@ -94,7 +94,7 @@ Pomiar: `python3 narzedzia/czasy_realne_E01.py` (ffmpeg silencedetect -40 dB / 0
 | E01-S04-007 | AGA | Wszyscy mężczyźni? | 0.8 | 1.65 | 0.00–1.32 | 1.32 | +0.52 | historia wlasciciela |
 | E01-S04-008 | JOANNA | Tak. | 0.4 | 0.99 | 0.17–0.76 | 0.60 | +0.20 | historia wlasciciela |
 | E01-S04-009 | AGA | Zgłoś do nadzoru epidemicznego. I zbierz wymazy od wszystkic | 4.0 | 4.52 | 0.00–4.33 | 4.33 | +0.33 | historia wlasciciela |
-| E01-S04-010 | JOANNA | Już zleciłam. Doktor -- myśli pani, że to poważne? | 3.2 | 4.28 | 0.00–3.96 | 3.96 | +0.76 | historia wlasciciela |
+| E01-S04-010 | JOANNA | Już zleciłam. Pani doktor -- myśli pani, że to poważne? | 3.2 | 4.28 | 0.00–3.96 | 3.96 | +0.76 | historia wlasciciela |
 | E01-S04-011 | AGA | Nie wiem jeszcze. Dlatego pytam. | 2.0 | 3.24 | 0.18–2.86 | 2.68 | +0.68 | historia wlasciciela |
 
 ## WSTAWKA MEDIALNA T-10

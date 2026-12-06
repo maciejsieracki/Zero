@@ -92,7 +92,7 @@ Podstawa kontroli pelnosci: kazda pozycja ponizej trafia do co najmniej jednego 
 | K08 | L333-L334 | `JOANNA` / `Tak.` | kwestia | UJ5-11 |
 | Z11 | L336-L338 | `Aga patrzy na wysypkę. Palcem w rękawiczce przesuwa wzdłuż` / `linii zmian skóry. Jej twarz -- skupienie kliniczne.` / `Nie strach. Rozpoznawanie anomalii.` | zdarzenie (akcja, wyraz twarzy) | UJ5-12 |
 | K09 | L340-L342 | `AGA` / `Zgłoś do nadzoru epidemicznego. I zbierz wymazy` / `od wszystkich trzech.` | kwestia | UJ5-13 |
-| K10 | L344-L345 | `JOANNA` / `Już zleciłam. Doktor -- myśli pani, że to poważne?` | kwestia | UJ5-14 |
+| K10 | L344-L345 | `JOANNA` / `Już zleciłam. Pani doktor -- myśli pani, że to poważne?` | kwestia | UJ5-14 |
 | K11 | L347-L348 | `AGA (już wychodzi)` / `Nie wiem jeszcze. Dlatego pytam.` | kwestia i zdarzenie (wyjscie) | UJ5-15 |
 
 Mowcy w sekwencji: Aga (K02, K04, K05, K07, K09, K11), Pawel (K01, K03), Joanna (K06, K08, K10). Pacjent i studenci nie maja kwestii. Brak kwestii mowionych rownoczesnie; brak muzyki ([SCEN] nie wskazuje muzyki; [DZW] L22; [BEAT] L17).
@@ -146,7 +146,7 @@ Kwestie: mowca; PL kanon doslownie; EN PROPOZYCJA (wersje EN z [BEAT] L33, L38, 
 | UJ5-11 | Joanna odpowiada krotko; Aga bez ruchu przez sekunde (BEAT, nie kanon) | JOANNA: PL "Tak." / EN PROPOZYCJA: "Yes."; okno mowy 44,5-44,9 s | ambient jak UJ5-07; SFX: monitor; muzyka: brak; cisza: brak |
 | UJ5-12 | Aga patrzy na wysypke; palcem w rekawiczce przesuwa wzdluz linii zmian skory; jej twarz: skupienie kliniczne, nie strach, rozpoznawanie anomalii | brak | ambient jak UJ5-07; SFX: monitor; szelest rekawiczki: BRAK DANYCH (nie dodaje); muzyka: brak; cisza: brak |
 | UJ5-13 | Aga wydaje polecenie; Joanna kiwa glowa (BEAT, nie kanon) | AGA: PL "Zgłoś do nadzoru epidemicznego. I zbierz wymazy od wszystkich trzech." / EN PROPOZYCJA: "Report to epidemiological surveillance. And take swabs from all three."; okno mowy 52,5-56,5 s | ambient jak UJ5-07; SFX: monitor; muzyka: brak; cisza: brak |
-| UJ5-14 | Joanna odpowiada i pyta; Aga juz rusza do wyjscia | JOANNA: PL "Już zleciłam. Doktor -- myśli pani, że to poważne?" / EN PROPOZYCJA: "Already ordered. Doctor -- do you think it's serious?"; okno mowy 58,5-61,7 s | ambient jak UJ5-07; SFX: monitor, kroki Agi; muzyka: brak; cisza: brak |
+| UJ5-14 | Joanna odpowiada i pyta; Aga juz rusza do wyjscia | JOANNA: PL "Już zleciłam. Pani doktor -- myśli pani, że to poważne?" / EN PROPOZYCJA: "Already ordered. Doctor -- do you think it's serious?"; okno mowy 58,5-61,7 s | ambient jak UJ5-07; SFX: monitor, kroki Agi; muzyka: brak; cisza: brak |
 | UJ5-15 | Aga w drzwiach, juz wychodzac, odpowiada przez ramie; wychodzi; drzwi zamykaja sie | AGA (już wychodzi): PL "Nie wiem jeszcze. Dlatego pytam." / EN PROPOZYCJA: "I don't know yet. That's why I'm asking."; okno mowy 63,5-66,7 s | ambient: sala, z otwartymi drzwiami wchodzi halas korytarza (PROPOZYCJA); SFX: kroki, drzwi ([BEAT] L90 "Drzwi zamykają się"); muzyka: brak; cisza: brak |
 
 ### 3C. Przejscie wyjsciowe, zrodlo, uwagi ciaglosci

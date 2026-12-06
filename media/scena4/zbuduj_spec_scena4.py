@@ -100,7 +100,7 @@ clips = [
   'Speaking window 0.30 to 1.30: JOANNA answers at once, matter-of-fact, in Polish {Już zleciłam.} Aga gives one short '
   'nod. 1.3-4.5 s Aga turns and walks with a calm, quick step on the FREE FLOOR along the left side of the bed towards the '
   'door on the LEFT wall, never through the bed or the chair, feet always on the floor. Speaking window 2.00 to 4.80: '
-  'JOANNA, now uneasy, following Aga with her eyes, asks in Polish {Doktor, myśli pani, że to poważne?} 4.5-7.0 s Aga '
+  'JOANNA, now uneasy, following Aga with her eyes, asks in Polish {Pani doktor, myśli pani, że to poważne?} 4.5-7.0 s Aga '
   'stops at the CLOSED door, her right bare or gloved hand on the door handle, her back half turned to the camera, '
   'mouth closed; the door stays closed; silence, Joanna looks at Aga, mouth closed. Aga never speaks in this clip. The '
   'patient lies still, eyes half closed, mouth closed. ' + LIP + PHYS + THREE},

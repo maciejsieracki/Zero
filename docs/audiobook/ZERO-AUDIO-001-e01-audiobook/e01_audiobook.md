@@ -190,7 +190,7 @@ Aga patrzy na wysypkę. Palcem w rękawiczce przesuwa wzdłuż linii zmian na sk
 
 — Zgłoś do nadzoru epidemicznego. I zbierz wymazy od wszystkich trzech.
 
-— Już zleciłam. Doktor — myśli pani, że to poważne?
+— Już zleciłam. Pani doktor — myśli pani, że to poważne?
 
 Aga jest już w drzwiach.
 

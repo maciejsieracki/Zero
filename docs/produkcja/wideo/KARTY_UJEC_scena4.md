@@ -283,7 +283,7 @@ camera”, „No cut inside the clip”, „no text, letters, numbers or logos a
 - **Koniec:** obie stoją po swoich stronach łóżka.
 - **NIGDY:** nikt nie przechodzi na drugą stronę łóżka; Joanna nie kiwa głową przed końcem kwestii (przed 5,9 s).
 
-### UJ5-14 — „Już zleciłam. Doktor — myśli pani…” (okno Joanny) — 7 s
+### UJ5-14 — „Już zleciłam. Pani doktor — myśli pani…” (okno Joanny) — 7 s
 - **Kadr:** plan średni zbliżony JOANNY samej, z niższej pozycji i bardziej z boku niż UJ5-09 (profil 3/4 w lewo); tło:
   ściana z oknem, nieostra; łóżko pod dolną krawędzią. Aga POZA kadrem (właśnie rusza do drzwi). Kamera statyczna.
   „EXACTLY ONE person”.

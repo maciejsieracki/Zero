@@ -2193,7 +2193,7 @@ KONTEKST (ECHO-068):
   Scena, miejsce i moment T: INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH — RANEK, T MINUS 9 DNI (SC L293-L294)
   Kto słyszy i z jakiej odległości: korytarz: Paweł i Aga mijają się w ruchu, ok. 1-2 m (SC L298-L301); potem Aga i pielęgniarka Joanna rozmawiają przy sali, ok. 1 m (SC L321 „Joanna czeka”)
   Kwestia poprzednia: E01-S04-008 (JOANNA): „Tak.”
-  Kwestia następna: E01-S04-010 (JOANNA): „Już zleciłam. Doktor -- myśli pani, że to poważne?”
+  Kwestia następna: E01-S04-010 (JOANNA): „Już zleciłam. Pani doktor -- myśli pani, że to poważne?”
   Relacja rozmówców: lekarka i pielęgniarka oddziału; Joanna zwraca się do Agi „Doktor Bryk”/„Doktor” (SC L327, L345)
   Rola i funkcja postaci: 34 lata, doktor chorób zakaźnych, Szpital Bielański (SC L39); żona Pawła; córka Very (wiedza widza: ECHO-020, rozbieżność z SC L41 pokazana w instrukcji)
   Co postać wie i czego nie wie: wie, że Paweł nie zje obiadu; zbiera dane o wysypce (SC L324-L345); nie zna przyczyny; kontekst sceny: T MINUS 9 DNI: lekarze widzą pierwszy lokalny klaster wysypki (SC L324-L331); nikt nie zna przyczyny
@@ -2224,9 +2224,9 @@ LINIA SCENARIUSZA: L345 (etykieta mówcy w L344; scenariusz ZERO_mini_serial_E01
 POSTAĆ: JOANNA
 GŁOS (symbol z instrukcji .md): G-JOANNA (arkusz GL-09 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
-Już zleciłam. Doktor -- myśli pani, że to poważne?
+Już zleciłam. Pani doktor -- myśli pani, że to poważne?
 TEKST DO WKLEJENIA (ElevenLabs v4; znaczniki w nawiasach kwadratowych są PROPOZYCJĄ, tekst bez nawiasów = tekst dosłowny):
-[practical, quietly worried, brisk] Już zleciłam. Doktor -- myśli pani, że to poważne?
+[practical, quietly worried, brisk] Już zleciłam. Pani doktor -- myśli pani, że to poważne?
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
@@ -2281,7 +2281,7 @@ USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I
 KONTEKST (ECHO-068):
   Scena, miejsce i moment T: INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH — RANEK, T MINUS 9 DNI (SC L293-L294)
   Kto słyszy i z jakiej odległości: korytarz: Paweł i Aga mijają się w ruchu, ok. 1-2 m (SC L298-L301); potem Aga i pielęgniarka Joanna rozmawiają przy sali, ok. 1 m (SC L321 „Joanna czeka”)
-  Kwestia poprzednia: E01-S04-010 (JOANNA): „Już zleciłam. Doktor -- myśli pani, że to poważne?”
+  Kwestia poprzednia: E01-S04-010 (JOANNA): „Już zleciłam. Pani doktor -- myśli pani, że to poważne?”
   Kwestia następna: BRAK (ostatnia kwestia sekwencji)
   Relacja rozmówców: lekarka i pielęgniarka oddziału; Joanna zwraca się do Agi „Doktor Bryk”/„Doktor” (SC L327, L345)
   Rola i funkcja postaci: 34 lata, doktor chorób zakaźnych, Szpital Bielański (SC L39); żona Pawła; córka Very (wiedza widza: ECHO-020, rozbieżność z SC L41 pokazana w instrukcji)

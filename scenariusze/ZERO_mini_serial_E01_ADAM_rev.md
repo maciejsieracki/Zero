@@ -344,7 +344,7 @@ Nie strach. Rozpoznawanie anomalii.
   od wszystkich trzech.
 
   JOANNA
-  Już zleciłam. Doktor -- myśli pani, że to poważne?
+  Już zleciłam. Pani doktor -- myśli pani, że to poważne?
 
   AGA (już wychodzi)
   Nie wiem jeszcze. Dlatego pytam.
