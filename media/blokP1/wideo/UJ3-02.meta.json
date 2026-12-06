@@ -1,0 +1,86 @@
+{
+  "id": "UJ3-02",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 9,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "284ec40c93d700c1c07fbde2d5358e0fcc1ce862a04c65578fc6f74e865f077f",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. Medium two-shot from the side: the camera stands by the window wall and looks at the wall with the wooden doors (like the corridor reference). STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University faculty corridor exactly as in the corridor reference: a long corridor with WINDOWS along the whole LEFT wall and radiators under them, wooden office doors along the RIGHT wall, free floor without any furniture. Vera (24) exactly as in her reference: long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes; a LARGE dark backpack on BOTH shoulders. The student (about 20) exactly as in her reference: brown hair in a ponytail with a fringe, light grey sweater with a white collar, blue jeans; a folder and notebooks under her RIGHT arm. Vera stands in the LEFT half of the frame in profile facing RIGHT, holding the unfolded paper map with both hands. Second by second: 0-1.2 s the student walks along the corridor from the RIGHT edge towards the middle, in three-quarter view facing left. At 1.2 s Vera lifts her RIGHT hand slightly (excuse me) and the student slows down. At 1.5 s the student stops about one metre from Vera, facing her, on the RIGHT. Speaking window 2.00 to 6.09: Vera, shy and polite, with a foreign accent, says in Polish {Przepraszam... gabinet profesora Dąbrowskiego? Numer...}; she looks once at the student and once at the map and points with a finger at the map on the last word. The student listens, mouth closed. 6.1-9.0 s both stand still facing each other; the student tilts her head, thinking, mouth closed; Vera mouth closed. The student never speaks. Nobody else in the foreground. Vera never leaves the frame. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY TWO people: Vera and the student, each appears ONCE. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<492731 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<450167 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<418907 znakow>"
+        },
+        "role": "reference_image"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 9,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/VERA_P1_24_3_4_prawo.jpg",
+      "sha256": "db38b3b34ce5813f89e4ac7ab10fbc905fba5ae9c8a211674525c910dab669fe",
+      "bytes": 369531
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/STUDENTKA_P1_20_3_4_lewo.jpg",
+      "sha256": "e203bce6eaff9852d04f2d82076176f58452f860877b9c0767c96761ad41d01e",
+      "bytes": 337607
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_widok_E.jpg",
+      "sha256": "d1ec142a2be26243c69ab9eef218a19f90b3741f261800fa1ecc0f61b6c1e4f2",
+      "bytes": 314163
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.605272,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T22:28:28Z",
+  "task_id": "cgt-20261207062831-q7kpg",
+  "api_created_at": 1796596112,
+  "api_updated_at": 1796596158,
+  "api_seed": 78085,
+  "api_duration": 9,
+  "api_fps": 24,
+  "video_file": "UJ3-02.mp4",
+  "video_sha256": "4fd6b93c11c9016bda363d7c805251275f3c516b17d6584c97064634603badba",
+  "completion_tokens": 86867,
+  "actual_usd": 0.608069,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T22:29:27Z"
+}

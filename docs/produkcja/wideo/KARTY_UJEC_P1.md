@@ -234,7 +234,7 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
   układ pokoju po serii zbliżeń. „EXACTLY TWO people, each appears ONCE”.
 - **Sekunda po sekundzie:** 0–1,3 patrzą na siebie; 1,50–7,40 **Vera mówi** skromnie i cicho, lekko onieśmielona wobec profesora, wzrok chwilami w dół (także przy „Wiedziałam, że tu jadę.” — miękko, nie stanowczo; ECHO-116); Dąbrowski
   słucha, usta zamknięte, dłonie na blacie; 7,5–9,0 cisza, oboje stoją.
-- **Okno ust:** Vera 1,50–7,40 (E01-P1-012 nagrane od nowa: `media/elevenlabs_nowe/E01_P1_vera/E01-P1-012_VERA_uczylam_sie_skromnie_take1.mp3`, mowa 0,10–6,00 s).
+- **Okno ust:** Vera 1,50–7,40 (E01-P1-012 nagrane od nowa: `media/elevenlabs_nowe/E01_P1_vera/E01-P1-012_VERA_uczylam_sie_skromnie_take3.mp3`, mowa 0,10–5,94 s; take3 wybrany, ECHO-117).
 - **NIGDY:** nikt nie stoi na biurku ani w biurku; nogi Very przed biurkiem, nogi Dąbrowskiego za biurkiem przez cały klip.
 
 ### UJ3-17 — Dąbrowski kiwa głową (bez mowy) — 4 s
