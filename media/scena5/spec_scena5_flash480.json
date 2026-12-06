@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "project": "ZERO",
+ "comment": "Scena 05 (PSE, popoludnie): zbuduj_spec_scena5.py z KARTY_UJEC_scena5.md",
+ "clips": [
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "16:9",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ7-01",
+   "scene": "Scena 05, ujecie UJ7-01 (KARTY_UJEC_scena5.md)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the windows on the right falling on the floor. Wide shot of the room from standing eye height from the side of the glass door, like the room reference. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Control room exactly as in the room reference: on the far front wall a large video wall showing a CALM GREEN map of POLAND with thin white grid lines (the map stays green the whole clip, no orange or red points); rows of console desks facing the video wall, each with two monitors, a keyboard and a black desk phone; black swivel office chairs on wheels; a row of large windows on the RIGHT; ceiling with air-conditioning panels; light technical floor. A glass door in the near wall on the right foreground stays CLOSED the whole clip. Marta (38) exactly as in her reference, seen from behind in three-quarter view: dark brown hair pinned low in a loose bun with a few loose strands, loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers; she wears BLACK over-ear headphones with a boom microphone on the RIGHT side of her face. Marta sits at a desk in the SECOND row in the RIGHT half of the frame, facing her two monitors and the video wall, her RIGHT hand resting on the mouse. In the background two or three operators sit far away at distant desks, small and slightly out of focus, working calmly; NONE of them has dark hair in a bun or a dark graphite jacket, so there is only ONE Marta. Second by second: 0-1.5 s everyone works calmly; Marta looks at her LEFT monitor. 1.5-3.0 s she slowly moves her gaze from the left monitor to the RIGHT monitor with a slight turn of her head (the outline of her cheek becomes visible). 3.0-4.0 s she becomes still, as if she started listening to something in her headphones; her right hand stays on the mouse. Nobody speaks, no visible mouths move. PHYSICAL RULE: desks, chairs, walls and the door are solid; nobody stands up, walks, enters or leaves; nobody passes through furniture or another person. Every person has exactly ONE head, two arms and two legs.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors or the video wall, no logos."
+   },
+   "references": {
+    "images": [
+     "../referencje/postacie/MARTA_38_tyl.jpg",
+     "../referencje/miejsca/M02_PSE_SALA_PL_popoludnie.jpg"
+    ]
+   }
+  }
+ ]
+}
