@@ -24,7 +24,7 @@ Mapa czasów (ujęcia, kwestie, efekty): `P1_audio_calosc.json`. Skrypt: `zloz_a
 | UJ3-13 | 79 | Dąbrowski „Mówię «ciekawe»…” 80,50 |
 | UJ3-14 | 91 | Vera „Rozumiem.” 92,50 |
 | UJ3-15 | 97 | Dąbrowski „Po polsku mówisz dobrze…” 99,00 |
-| UJ3-16 | 104 | Vera „Uczyłam się rok przed przyjazdem…” 105,50 |
+| UJ3-16 | 104 | Vera „Uczyłam się rok przed przyjazdem…” 105,50 (nagrane od nowa, skromnie — ECHO-116) |
 | UJ3-17 | 113 | — |
 | UJ3-18 | 117 | Dąbrowski „W takim razie — zaczynamy.” 118,50 |
 | UJ3-19 | 123 | plecak, krzesło, notatnik |

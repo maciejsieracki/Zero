@@ -681,7 +681,7 @@ artykuły jednocześnie.
   (patrzy na nią)
   Po polsku mówisz dobrze jak na pierwsze tygodnie.
 
-  VERA
+  VERA (skromnie, cicho, trochę onieśmielona -- także końcówka)
   Uczyłam się rok przed przyjazdem. Słowniki, kursy.
   Wiedziałam, że tu jadę.
 
