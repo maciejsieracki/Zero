@@ -144,7 +144,7 @@ clips = [
  {'id': 'UJ5-16', 'duration_s': 6, 'first_frame': K + 'UJ5-16_start.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that camera, framing, wall, door, chair, bed end, light and '
   'Aga for the whole clip. ' + STATIC + AGA + ONE +
-  'The head end of the bed with its pillow at the RIGHT edge of the picture and the blue plastic chair standing against '
+  'The head end of the bed at the RIGHT edge of the picture with the patient lying still on his back, head on the pillow, eyes half closed, and the blue plastic chair standing against '
   'the wall beside it stay EXACTLY in place for the whole clip; nothing disappears, nothing moves. '
   'THE DOOR, seen frontally: a single hinged door, its two hinges on its LEFT edge, its only lever handle on its RIGHT '
   'edge (one lever on each side of the door at the same place). It is a normal swing door on hinges, NOT a sliding door: '
@@ -157,7 +157,7 @@ clips = [
   'the RIGHT edge of the door with her RIGHT gloved hand. 3.4-4.6 s with her RIGHT hand she pulls the door shut behind '
   'her; the door rotates back on its LEFT hinges; we see her right hand and arm and part of her face in the narrowing gap '
   'until the door closes completely; she never comes back into the room. 4.6-6.0 s the door is closed and still, nobody '
-  'in the frame, nobody else enters. Nobody speaks. ' + PHYS + 'EXACTLY ONE person (Aga), then NOBODY in the frame.'},
+  'in the frame except the patient, nobody else enters. Nobody speaks. ' + PHYS + 'EXACTLY TWO people (Aga and the patient in the bed), then only the patient; nobody else.'},
  {'id': 'UJ5-15', 'duration_s': 8, 'first_frame': K + 'UJ5-15_start.jpg', 'speaks': True,
   'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
   'bed, the door on the LEFT wall and the people for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
