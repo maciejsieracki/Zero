@@ -191,3 +191,8 @@ Wzór: `docs/produkcja/wideo/KARTY_UJEC_P1.md`. Każda sekwencja dostaje plik `K
 | Błąd | Zasada |
 |---|---|
 | S4-UJ5-08 v1 (tryb referencji, kadr „przez łóżko”): pacjent ma DWIE głowy — jedną na poduszce, drugą do góry nogami na pierwszym planie przy kamerze, przy jednym tułowiu. Przeoczone w mojej kontroli (opisałem to jako „głowa do góry nogami przy kamerze”) — wyłapał właściciel. | Kontrola KAŻDEGO klipu: dla każdej osoby policzyć głowy, ręce, dłonie i nogi w pełnej klatce (nie w miniaturce) na początku, w środku i na końcu klipu; dziwny element ciała przy krawędzi kadru = podejrzenie duplikatu, nie „inny kąt”. Leżąca postać: w prompcie „he has exactly ONE head, on the pillow at the far end of the bed”; kadr przez łóżko tylko w TRYBIE KLATEK (klatka z Seedream sprawdzona przed wideo). |
+
+## 16. Plansza przed klipem (decyzja właściciela, 2026-12-06)
+| Błąd | Zasada |
+|---|---|
+| Scena 4: klipy odrzucone za inscenizację (postacie oddalają się w trakcie rozmowy, stoją za daleko, idą „ze ściany” przy perspektywicznym widoku korytarza) — ok. 2,1 USD | Przed każdym ujęciem jedna plansza Seedream: kadry co 1 s, podpis akcji pod każdym; akceptacja właściciela → klatka startowa → klip. Ujęcia z ruchem w poprzek korytarza: widok ściśle z boku, ściana równoległa do kadru, wszyscy na środku korytarza, stopy na jednej linii podłogi. |
