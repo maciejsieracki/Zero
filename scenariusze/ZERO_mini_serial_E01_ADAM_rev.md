@@ -134,11 +134,11 @@ Zbliżenie: kamera zaklejona żółtą karteczką. Karteczka zostaje.
 
 Wraca do boksu. Pochyla się, wsuwa dłonie w otwór pod szybą.
 
-  VERA (do siebie, szeptem -- napis polski na dole kadru)
-  Już po wszystkim.
+  VERA (do siebie, szeptem, po norwesku -- BEZ napisów polskich)
+  Nå er alt over.
 
-  (W wersji wyprodukowanej szept jest po polsku; nota językowa
-  przewiduje norweski -- język szeptu do potwierdzenia przez właściciela.)
+  (Znaczenie: „Już po wszystkim.” Decyzja właściciela 2026-12-06,
+  ECHO-109: szept po norwesku, bez polskiego napisu.)
 
 Zbliżenie dłoni: otwiera fiolkę, krótka praca, zakręca.
 Dokładnie dwie dłonie, nic się nie rozlewa. Skończone.

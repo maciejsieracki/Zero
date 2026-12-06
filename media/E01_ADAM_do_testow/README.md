@@ -13,6 +13,8 @@
 
 Napisy czasu akcji: format „T−N” (bez słowa MINUS i bez „dni”), decyzja właściciela 2026-12-06.
 
+**Scena 3 (ECHO-109, 2026-12-06):** szept Very po norwesku („Nå er alt over.”), bez polskiego napisu — `E01_SCENA03_ADAM_Oslo_BSL4.mp4` i złożenie w nowej kolejności są już w tej wersji. Starsze złożenia (`…calosc.mp4`, `…calosc_v19.mp4`, `…SCENA02-03…`) mają jeszcze polski szept i starą kolejność.
+
 **Nowa kolejność (ECHO-108, 2026-12-06):** `E01_SCENA00-04_ADAM_calosc_kolejnosc_0-3-1-2-4.mp4` (4:58,8) — czołówka → scena 3 (laboratorium, od 0:35) → scena 1 (od 1:24,5) → scena 2 (od 2:41) → scena 4 (od 3:46,3). Te same zaakceptowane pliki scen (scena 1 = v17), tylko inna kolejność. Po scenie 4 wejdzie blok P1.
 
 **Wariant do obejrzenia:** `E01_SCENA00-04_ADAM_calosc_v19.mp4` (4:58,8) — to samo co `E01_SCENA00-04_ADAM_calosc.mp4`, ale scena 1 w wersji v19 (`media/scena1/SCENA1_wideo_audio_v19.mp4`: kwestie przesunięte pod zmierzony ruch ust, audio v8). Zaakceptowana pozostaje wersja z v17, dopóki właściciel nie zdecyduje inaczej.

@@ -225,3 +225,10 @@ właściciel wybrał ciszę; przy regeneracji nie przywracać tła bez jego zgod
 ## 6. Poprawki dokumentów 2026-12-06
 
 - **UJ3-10, kierunek wyjścia Very:** polecenie w `media/scena3/zbuduj_spec_scena3.py` mówiło „turns to her RIGHT … leaves the frame through the RIGHT edge”. Karta ujęć: śluza jest w ścianie W, kadr patrzy na N, więc zachód = lewo i Vera wychodzi lewą krawędzią. Polecenie poprawione na LEFT (zgodnie z geografią i kartą). Zaakceptowany klip v1 powstał z poleceniem RIGHT i Vera wychodzi w prawo — przy regeneracji używać poprawionego polecenia.
+
+## 7. Szept po norwesku (właściciel 2026-12-06, ECHO-109)
+
+- „Zmieńmy już po wszystkim, nagrajmy już ścieżkę dźwiękową po norwesku, bez napisów polskich.”
+- Nowe nagranie: `media/elevenlabs_nowe/E01_S03_vera_norweski/E01-S03-001_VERA_NO_szept.mp3` — „Nå er alt over.”, głos „Irene wise and confident” (`6BJSwM3QRbAChpMT6OLF`), eleven_v4, tagi: whispering, very quiet, flat, calm, exhausted, final. Wybrane drugie powtórzenie z `take3.mp3` (2,60–3,80 s; STT scribe_v1: język nor, „Nå er alt over.”, mowa 1,02 s). Pozostałe próby obok (take1: tekst powtórzony dwa razy; take2: „Nå, nå er alt over.”).
+- Montaż `media/scena3/montaz/zloz_scene3.sh`: głośność ×1,0 (szczyt -6,4 dB, jak poprzedni polski ×1,5), start pliku 33,69 s → mowa 33,70–34,86 s sceny; ruch ust UJ3-08 33,75–34,75 s. Polski napis usunięty. Napis „T−14” bez zmian.
+- Przy regeneracji: okno ust UJ3-08 ok. 1,0 s („one short whispered line”), szept po norwesku, bez napisu.
