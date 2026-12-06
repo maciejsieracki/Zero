@@ -470,3 +470,15 @@ nie wejdą do montażu — sprawdzić ciągłość kartek na cięciu UJ5-06 → 
 **Decyzje ABC (2026-12-06):** tło A) ciche tło oddziału (wersja `S4_podglad_audio_cala_scena_z_tlem.mp3`); obrazy
 przygotowawcze A) zaakceptowane; napis „T MINUS 9 DNI” A) w montażu na początku, na UJ5-01 (ok. 2 s, jak w scenie 3).
 Kolejność odcinka: scena 2 → P1 → scena 3 (Q-08 A).
+
+## Klipy próbne (2026-12-06, decyzja właściciela B: najpierw 1–2 klipy) — koszt 0,7454 USD
+
+- **UJ5-07 (7 s, tryb klatek, 0,4736 USD) — OK.** Kontrola co 0,25 s + zbliżenia: Aga idzie 0,5–2,0 s po wolnej podłodze,
+  stopy na podłodze, łóżka nie dotyka; składa i chowa kartki do kieszeni ok. 2,5–3,5 s; wyjmuje jasnoniebieskie
+  rękawiczki ok. 4,7 s i zakłada je do ok. 6,7 s; Joanna stoi; pacjent leży; drzwi zamknięte; kamera statyczna.
+  Odchylenie: na końcu Aga stoi wyprostowana (bez pochylenia) — jak ostatnia klatka. `media/scena4/wideo/UJ5-07.mp4`.
+- **UJ5-08 (4 s, tryb referencji + głos, 0,2718 USD) — ODRZUCONY.** Generator ustawił kamerę od WEZGŁOWIA: głowa
+  pacjenta do góry nogami na pierwszym planie przy kamerze, wysypka niewidoczna, twarz Agi pochylona — ust nie da się
+  ocenić; łamie „nobody close to the camera” i oś sali. `media/scena4/wideo/odrzucone/UJ5-08_v1_kamera_od_glowy.mp4`.
+  Wniosek: ujęcia w sali (08, 09, 10, 11, 13, 14) robić w TRYBIE KLATEK — pierwsza klatka z Seedream od strony nóg łóżka
+  (na bazie `UJ5-07_koniec` / `widok_N_lustro`), żeby generator nie wymyślał kąta kamery.
