@@ -241,8 +241,9 @@ Bez odgłosu kroków.
   TOMEK
   Dobry. Rogowiec znowu dał znać o sobie.
 
-Marta odstawia kawę, wiesza plecak na oparciu pustego krzesła
-obok swojego i siada.
+Marta odstawia kawę i siada przy biurku; dopiero siedząc zdejmuje
+plecak i wiesza go na oparciu pustego krzesła obok swojego.
+(Kolejność jak w filmie -- decyzja właściciela 2026-12-06, ECHO-110.)
 
   MARTA (siedząc, nie odrywając wzroku od tabletu)
   Wiem. Widziałam wieczorem. Mamy Marcina na miejscu?
@@ -258,13 +259,14 @@ obok swojego i siada.
 
 Marta kiwa głową. Normalna środa.
 
-Na biurku Marty, między raportami i kubkiem na wynos: żółta teczka
-w twardej okładce. Leży płasko, do połowy zakryta papierami (ujęcie z góry).
+Na biurku Marty, przy raportach i czarnym ceramicznym kubku: żółta teczka
+w twardej okładce. Leży płasko na papierach (ujęcie z boku, jak w filmie).
 Widz ją widzi przez chwilę. Nie wie jeszcze, co to.
 
-Marta odkłada teczkę do szafy (szara szafa, jedne drzwiczki:
-otwiera LEWĄ, zamyka LEWĄ). Bierze raport od Tomka PRAWĄ ręką.
-Jedno ujęcie = jedno miejsce; szafa zamknięta na początku ujęcia.
+Marta odkłada teczkę do szafy (szara szafa, jedne drzwiczki,
+już OTWARTA na początku ujęcia -- otwierania nie pokazujemy; zamyka LEWĄ).
+Bierze raport od Tomka PRAWĄ ręką. Jedno ujęcie = jedno miejsce.
+(Kubek, teczka i szafa jak w filmie -- decyzja właściciela 2026-12-06, ECHO-110.)
 Normalna środa.
 
 Przy szklanych drzwiach sali (zamkniętych) Marta mija Tomka.
@@ -372,7 +374,9 @@ Aga idzie do drzwi po wolnej podłodze wzdłuż łóżka. Joanna zostaje na miej
 Drzwi od środka, kamera na wprost: klamka po PRAWEJ, zawiasy po lewej.
 Aga otwiera drzwi LEWĄ ręką, wychodzi, odwraca się i zamyka je
 za sobą PRAWĄ ręką. W kadrze zostaje wezgłowie z pacjentem i krzesło.
-(Rękawiczki przy wyjściu -- zdejmuje czy nie -- do decyzji właściciela.)
+Przed wyjściem Aga zdejmuje rękawiczki (poza kadrem, zanim podejdzie
+do drzwi) i wychodzi z gołymi rękami. (Decyzja właściciela 2026-12-06,
+ECHO-110 -- obowiązuje od najbliższego generowania.)
 
 
 ---

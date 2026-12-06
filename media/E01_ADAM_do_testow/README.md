@@ -3,7 +3,7 @@
 | Plik | Zawartość | Długość | Źródło |
 |---|---|---|---|
 | `E01_SCENA00_ADAM_Czolowka.mp4` | Scena 00 — czołówka (ZERO na początku, ADAM na końcu) | 0:35 | `media/scena0/SCENA0_FINAL_35s.mp4` (skrót zaakceptowanej wersji, `media/scena0/montaz/skroc_scene0_35s.sh`; wariant 30 s obok) |
-| `E01_SCENA01_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4` | Scena 01 — Nowy Świat, Michał i Karolina | 1:16,5 | `media/scena1/SCENA1_wideo_audio_v17.mp4` (zaakceptowana) |
+| `E01_SCENA01_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4` | Scena 01 — Nowy Świat, Michał i Karolina | 1:16,5 | `media/scena1/SCENA1_wideo_audio_v19.mp4` (zaakceptowana — v19, właściciel 1B, ECHO-110; wcześniej v17) |
 | `E01_SCENA00-01_ADAM_Czolowka_i_Nowy_Swiat.mp4` | Sceny 00 i 01 złączone | 1:51,5 | złożenie dwóch powyższych |
 | `E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4` | Scena 02 — Centrum PSE, „Normalna środa” (ujęcia A–L) | 1:05,3 | `media/scena2/montaz/S2_podglad_A-L.mp4` (skrypt `media/scena2/miks_podglad_scena2.py`) |
 | `E01_SCENA02-03_ADAM_PSE_i_Oslo.mp4` | Sceny 02 i 03 złączone | 1:54,8 | złożenie |
@@ -17,7 +17,9 @@ Napisy czasu akcji: format „T−N” (bez słowa MINUS i bez „dni”), decyz
 
 **Nowa kolejność (ECHO-108, 2026-12-06):** `E01_SCENA00-04_ADAM_calosc_kolejnosc_0-3-1-2-4.mp4` (4:58,8) — czołówka → scena 3 (laboratorium, od 0:35) → scena 1 (od 1:24,5) → scena 2 (od 2:41) → scena 4 (od 3:46,3). Te same zaakceptowane pliki scen (scena 1 = v17), tylko inna kolejność. Po scenie 4 wejdzie blok P1.
 
-**Wariant do obejrzenia:** `E01_SCENA00-04_ADAM_calosc_v19.mp4` (4:58,8) — to samo co `E01_SCENA00-04_ADAM_calosc.mp4`, ale scena 1 w wersji v19 (`media/scena1/SCENA1_wideo_audio_v19.mp4`: kwestie przesunięte pod zmierzony ruch ust, audio v8). Zaakceptowana pozostaje wersja z v17, dopóki właściciel nie zdecyduje inaczej.
+**Scena 1 = v19 (ECHO-110, 2026-12-06):** właściciel zaakceptował v19. Plik sceny 01, złożenie 00–01 i złożenie w nowej kolejności `…kolejnosc_0-3-1-2-4.mp4` zawierają już v19 (kontrola co 5 s: przesunięcia 0,000). Starsze `…calosc.mp4` ma jeszcze v17.
+
+**Wariant do obejrzenia:** `E01_SCENA00-04_ADAM_calosc_v19.mp4` (4:58,8) — to samo co `E01_SCENA00-04_ADAM_calosc.mp4`, ale scena 1 w wersji v19 (`media/scena1/SCENA1_wideo_audio_v19.mp4`: kwestie przesunięte pod zmierzony ruch ust, audio v8). (Historyczne — v19 zaakceptowana w ECHO-110.)
 
 Złożenia robi `narzedzia/zlacz_sceny.sh` (obraz i dźwięk każdej sceny przycięte do długości obrazu — bez sumowania przesunięć).
 

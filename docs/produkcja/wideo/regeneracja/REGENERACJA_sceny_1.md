@@ -198,3 +198,9 @@ Filtr telefonu: `highpass=350 Hz, lowpass=3200 Hz, +2 dB`. Tło: `media/elevenla
   - K05: Karolina 2,4–3,1 („Moja mama”); Michał 3,6–5,0 („No weź, odbierz” — kwestia dłuższa niż ruch ust; właściciel 2026-12-06: zostawiamy); Karolina 6,9–8,9; głos mamy z telefonu 9,0–11,3; Karolina 11,4–13,5; telefon 14,0–18,6.
   - K06: Michał 0,3–2,1; Karolina 3,85–4,8.
   - Poprzednie okna pochodziły z planu 79 s i nie zgadzały się z ruchem ust w klipach.
+
+## 7. Akceptacja v19 (właściciel 2026-12-06, odpowiedź 1B, ECHO-110)
+
+- Zaakceptowana wersja sceny 1: `media/scena1/SCENA1_wideo_audio_v19.mp4` (76,5 s; kwestie przesunięte pod zmierzony ruch ust, audio v8). Zastępuje v17.
+- Skopiowana do `media/E01_ADAM_do_testow/E01_SCENA01_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4`; przebudowane złożenia 00–01 oraz `…kolejnosc_0-3-1-2-4.mp4`.
+- Tła, szyld i tramwaj (7A): zostają na później — nie poprawiamy teraz.

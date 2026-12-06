@@ -137,10 +137,10 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
   otwierają się DO ŚRODKA gabinetu, skrzydło odchodzi od kamery w prawo (zawiasy po prawej); w progu staje Dąbrowski:
   LEWA ręka na klamce od środka, w PRAWEJ kubek kawy na wysokości piersi; 2,2–3,3 patrzy prosto w kamerę (na Verę), brwi
   w górę, jakby zapomniał, że ktoś miał przyjść — sekunda bez ruchu; 3,3–4,0 twarz wraca do uprzejmej, neutralnej;
-  4,0–7,1 **mówi „Vera Strand?”**; 7,1–10,0 czeka na odpowiedź, usta zamknięte, lekko unosi brwi.
-- **Okno ust:** Dąbrowski 4,00–7,08 (E01-P1-004). UWAGA: nagranie dwóch słów trwa 3,08 s i ma w środku dwie pauzy
-  (0–1,08 / 1,27–1,77 / 2,16–3,07 s) — **do odsłuchu przez właściciela przed generowaniem** (czy to „Vera… Strand?”, czy
-  w pliku jest coś dodatkowego); jeśli plik zostanie przycięty, okno skrócić do realnej mowy.
+  4,0–4,8 **mówi „Vera Strand?”** (raz); 4,8–10,0 czeka na odpowiedź, usta zamknięte, lekko unosi brwi.
+- **Okno ust:** Dąbrowski 4,00–4,80 (E01-P1-004, plik przycięty:
+  `media/elevenlabs_nowe/E01_P1_dabrowski/E01-P1-004_DABROWSKI_Vera_Strand_przyciete.mp3`, 1,18 s, mowa 0,22–0,96 s;
+  plik wstawiać od 3,78 s). Stary plik zawierał „Vera Strand? Vera Strand?” — przycięty do jednego razu (właściciel 9B, ECHO-110).
 - **Dźwięk:** klamka (ok. 1,0 s), skrzypnięcie otwieranych drzwi (1,3–2,2 s) — oba nakładane na zmierzone klatki.
 - **Koniec:** drzwi otwarte do środka, Dąbrowski w progu z kubkiem w prawej ręce, lewa na klamce.
 - **NIGDY:** kamera nie zbliża się; drzwi nie otwierają się na korytarz; Dąbrowski nie wychodzi na korytarz; nie pije.
@@ -281,7 +281,7 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 2. **Widok z boku na biurko** (UJ3-16, -19): sprawdzić, czy któryś z widoków M04 pokazuje biurko z boku; jeśli nie —
    Seedream z `glowny` (ok. 0,04 USD).
 3. **Klatki do trybu klatek:** UJ3-10 (2 obrazy), UJ3-19 (1–2 obrazy) — ok. 0,04 USD każdy, każdy do akceptacji.
-4. **Odsłuch E01-P1-004 „Vera Strand?”** (3,08 s z pauzami) — decyzja właściciela, czy plik zostaje.
+4. ~~Odsłuch E01-P1-004 „Vera Strand?”~~ — ROZSTRZYGNIĘTE (9B, ECHO-110): przycięte za darmo do jednego „Vera Strand?” (0,74 s mowy).
 
 ## 6. Długości i koszt (Seedance 2.5 Flash 480p, ok. 0,0675 USD/s)
 

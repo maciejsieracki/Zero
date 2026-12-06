@@ -284,3 +284,11 @@ Cały klip od 0 s w pełnej rozdzielczości co 0,25 s; przy chodzeniu wycinek st
 ## 6. Poprawki dokumentów 2026-12-06
 
 - **S2-L, plecak:** polecenie mówiło, że czarny plecak wisi na oparciu krzesła Marty. Pierwsza klatka pokazuje plecak na sąsiednim krześle (po prawej), a krzesło Marty jest puste i wsunięte pod biurko. Tekst polecenia w `media/scena2/zbuduj_spec_scena2.py` poprawiony tak, żeby zgadzał się z klatką.
+
+## 7. Rozbieżności zostają w filmie — scenariusz dopasowany (właściciel 2026-12-06, odpowiedź 5, ECHO-110)
+
+Cytat: „5 — zostawiamy i poprawiamy w ten sposób scenariusz, jak mamy we filmie”.
+- **G (teczka):** w filmie czarny ceramiczny kubek, teczka leży na papierach, ujęcie z boku — scenariusz poprawiony na to.
+- **H (szafa):** w filmie szafa już otwarta na początku ujęcia, otwierania nie ma — scenariusz poprawiony na to.
+- **D (plecak):** w filmie Marta najpierw siada, potem wiesza plecak — scenariusz poprawiony na tę kolejność.
+- Przy regeneracji w lepszej jakości odtwarzać to, co jest w filmie (nie starą wersję scenariusza).

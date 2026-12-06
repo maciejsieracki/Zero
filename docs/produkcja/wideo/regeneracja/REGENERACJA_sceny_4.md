@@ -257,3 +257,8 @@ Zasady: łańcuch ostatnia→pierwsza klatka najwyżej 2–3 ogniwa (§17); każ
 
 - **UJ5-04 „Kochana jesteś.”:** Paweł nie tylko całuje Agę w czoło, ale też delikatnie obejmuje ją jedną ręką za ramię (bark). Polecenie w `media/scena4/zbuduj_spec_scena4.py` uzupełnione: „gently puts ONE arm around the shoulders of Aga (his hand rests lightly on her far shoulder) … then lets go of her shoulder”. Zaakceptowany klip zostaje bez zmian (tylko do następnych wersji). `PROMPTY_sceny_4.md` pokazuje polecenie wysłane dla przyjętego klipu, więc tego zdania tam nie ma. Przy regeneracji klatkę startową `UJ5-04_start.jpg` zostawić; objęcie zaczyna się w 2,3 s.
 - Scenariusz E01 (scena 4) uzupełniony o tę zmianę i o całą inscenizację z produkcji.
+
+## 7. Rękawiczki przy wyjściu (właściciel 2026-12-06, odpowiedź 6B, ECHO-110)
+
+- Przy najbliższym generowaniu: Aga zdejmuje rękawiczki poza kadrem, zanim podejdzie do drzwi, i wychodzi z gołymi rękami. Scenariusz uzupełniony.
+- Wyjście Very w prawo w scenie 3 (4A) zostaje w filmie bez zmian.
