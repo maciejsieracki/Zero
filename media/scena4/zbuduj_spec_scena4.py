@@ -130,7 +130,7 @@ clips = [
   'she steps back half a step to let the door leaf swing past, the leaf swings to the left against the left wall. '
   '4.4-5.0 s she steps into the open doorway towards the bright corridor, seen from behind, her left hand on the edge of '
   'the door, ending exactly on the last frame. The patient lies still, eyes half closed, mouth closed. ' + LIP + PHYS + THREE},
- {'id': 'UJ5-15b', 'duration_s': 4, 'first_frame': K + 'UJ5-15_cel_drzwi_otwarte.jpg',
+ {'id': 'UJ5-15b', 'duration_s': 4, 'first_frame': K + 'UJ5-15b_start.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light and the open '
   'door for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
   'Joanna stays standing at the RIGHT side of the bed by the window and never walks. THE DOOR: hinges on the LEFT '
