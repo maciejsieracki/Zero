@@ -179,6 +179,11 @@ clips = [
   'body': 'Close-up of DABROWSKI ALONE, almost frontal, looking slightly to the LEFT; behind him the window, out of focus. '
   + STATIC + DAB + 'Second by second: 0-1.5 s he looks. 1.5-2.5 s he nods once, slowly. 2.5-4.0 s interest in his face, '
   'not judgement. His mouth stays closed for the whole clip; nobody speaks. ' + PHYS + 'EXACTLY ONE person: Dabrowski.'},
+ {'id': 'UJ3-17_v2', 'duration_s': 4, 'first_frame': K + 'UJ3-17_start.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that close-up, the camera, the framing, the light and the '
+  'background - behind him ONLY the window, out of focus, no bookshelves - for the whole clip. ' + STATIC + DAB +
+  'Second by second: 0-1.5 s he looks slightly to the LEFT. 1.5-2.5 s he nods once, slowly. 2.5-4.0 s interest in his '
+  'face, not judgement. His mouth stays closed for the whole clip; nobody speaks. ' + PHYS + 'EXACTLY ONE person: Dabrowski.'},
  {'id': 'UJ3-18', 'duration_s': 6, 'speaks': True,
   'images': [P + 'DABROWSKI_P1_30_3_4_lewo.jpg', R + 'M04_gabinet_K1_od_drzwi.jpg'],
   'body': 'Medium wide shot of DABROWSKI ALONE behind his desk (camera K1 from the door side, wider than before so the '

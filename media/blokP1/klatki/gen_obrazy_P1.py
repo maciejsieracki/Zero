@@ -61,6 +61,14 @@ J = {
    'top, facing the desk and the green chair, its back towards the camera - a visitor chair placed for a conversation across '
    'the desk, NOT standing aside. Free floor between the camera and the desk. The open door leaf at the right edge of the '
    'frame. Nobody in the room. ' + ANIME),
+ 'UJ3-06-07_koniec': (['klatki/'], ['klatki/UJ3-06-07_start.jpg', P + 'DABROWSKI_P1_30_glowny.jpg', 'referencje/M04_gabinet_K1_od_drzwi.jpg'], '1708x960',
+   'Edit the FIRST image: keep EXACTLY the same camera, framing, corridor wall, door frame, light and colours. Change: the wooden '
+   'door is now OPEN, swung INTO the office on its hinges on the RIGHT side of the door frame: the door leaf is seen INSIDE the '
+   'room, at a steep angle, behind the doorway on the right, its inner side and its handle facing the doorway. There is only '
+   'ONE door leaf and only ONE handle. Through the open doorway we see the office of the third image (window, bookshelves) out '
+   'of focus. ' + DAB + 'He stands IN the doorway facing the camera, seen from the waist up, eyebrows slightly raised; his '
+   'RIGHT hand rests on the inner handle of the open door leaf (on the right), his LEFT hand holds a white coffee mug at chest '
+   'height. EXACTLY ONE person. Nobody in the corridor. ' + ANIME),
  'M04_gabinet_z_boku': (['referencje/'], ['referencje/M04_gabinet_wolna_droga.jpg', M + 'M04_UW_GABINET_DABROWSKIEGO_widok_W.jpg'], '1708x960',
    'The SAME office as in the input images, a new camera position: the camera stands at the bookshelf wall and looks across the '
    'room towards the blackboard wall, at chest height, static. The wooden desk stands in the middle of the frame seen from its '

@@ -345,6 +345,22 @@
    "model": "dreamina-seedance-2-5-flash-261115",
    "style": "ANIME",
    "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ3-17_v2",
+   "scene": "Blok P1, ujecie UJ3-17_v2 (KARTY_UJEC_P1.md)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. The first frame is given as an image: keep EXACTLY that close-up, the camera, the framing, the light and the background - behind him ONLY the window, out of focus, no bookshelves - for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Dabrowski (30) exactly as in his reference: short messy dark brown hair, a few days of stubble, an oversized brown sweatshirt, dark trousers. Second by second: 0-1.5 s he looks slightly to the LEFT. 1.5-2.5 s he nods once, slowly. 2.5-4.0 s interest in his face, not judgement. His mouth stays closed for the whole clip; nobody speaks. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY ONE person: Dabrowski. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+   },
+   "first_frame": "klatki/UJ3-17_start.jpg"
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
    "ratio": "16:9",
    "return_last_frame": false,
    "watermark": false,
