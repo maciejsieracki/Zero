@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the FIRST image: keep EXACTLY the same office, camera, framing, light, window, blackboard, bookshelves, guest chair, desk and the free floor. Only change: the green desk chair must stand BETWEEN the desk and the WINDOW, centred behind the middle of the desk, directly in front of the window, with its back to the window and its seat facing the desk and the camera - exactly like in the second image, where the green chair stands between the desk and the window. Behind the green chair there is ONLY the window, NOT the bookshelves. Nobody in the room. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "referencje/M04_gabinet_wolna_droga.jpg",
+  "referencje/M04_gabinet_z_boku.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
