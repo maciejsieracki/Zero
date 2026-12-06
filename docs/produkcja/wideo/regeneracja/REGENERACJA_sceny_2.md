@@ -303,3 +303,8 @@ Cytat: „5 — zostawiamy i poprawiamy w ten sposób scenariusz, jak mamy we fi
 
 1. **Ciągłość plecaka:** w filmie plecak najpierw jest obok Marty / na krześle obok, a potem nagle wisi na jej krześle (L). Przy regeneracji: od powieszenia plecak cały czas na oparciu krzesła OBOK Marty, w każdym ujęciu (C, D, G, H, L) ten sam stan.
 2. **Pełna sala:** dźwięk to gwar i stukot klawiatur, a w kadrze prawie nikogo. Przy regeneracji: w ujęciach A, D, H, L prawie wszystkie stanowiska zajęte przez pracujących dyspozytorów, jedno wolne — Marty. Dopisać do poleceń „the room is almost full: nearly every desk is occupied by a dispatcher working at the keyboard; only Marta's desk is free”.
+
+## 10. Nowa kwestia Marty w filmie (ECHO-120/121, 2026-12-06)
+- Ujęcie I w filmie = `media/scena2/wideo/S2-I_aga.mp4`: S2-I od 1,0 s, odcinek 0–3,75 s zwolniony ×1,3 + 3,75–4,25 s; 5,375 s. Kwestia „Słuchaj, Aga Bryk dzwoniła ostatnio?” (`S2_MARTA_I_aga.mp3`, take3) od 2,17 s w ujęciu, mowa 2,38–4,92 s, usta ok. 2,25–4,75 s.
+- Scena 2 = 62,2 s (I 41,3–46,7, J 46,7–52,2, L 52,2–62,2). Skrypt: `media/scena2/miks_podglad_scena2.py`.
+- Przy regeneracji w innym stylu: ujęcie I generować od razu jako ok. 5,4 s z jednym oknem ust ok. 2,3–4,8 s (zamiast zwalniania).

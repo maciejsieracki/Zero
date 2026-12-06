@@ -5,7 +5,7 @@
 | `E01_SCENA00_ADAM_Czolowka.mp4` | Scena 00 — czołówka (ZERO na początku, ADAM na końcu) | 0:35 | `media/scena0/SCENA0_FINAL_35s.mp4` (skrót zaakceptowanej wersji, `media/scena0/montaz/skroc_scene0_35s.sh`; wariant 30 s obok) |
 | `E01_SCENA01_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4` | Scena 01 — Nowy Świat, Michał i Karolina | 1:16,5 | `media/scena1/SCENA1_wideo_audio_v19.mp4` (zaakceptowana — v19, właściciel 1B, ECHO-110; wcześniej v17) |
 | `E01_SCENA00-01_ADAM_Czolowka_i_Nowy_Swiat.mp4` | Sceny 00 i 01 złączone | 1:51,5 | złożenie dwóch powyższych |
-| `E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4` | Scena 02 — Centrum PSE, „Normalna środa” (ujęcia A–L) | 1:05,3 | `media/scena2/montaz/S2_podglad_A-L.mp4` (skrypt `media/scena2/miks_podglad_scena2.py`) |
+| `E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4` | Scena 02 — Centrum PSE, „Normalna środa” (ujęcia A–L); kwestia Marty „Słuchaj, Aga Bryk dzwoniła ostatnio?” (ECHO-121) | 1:02,2 | `media/scena2/montaz/S2_podglad_A-L.mp4` (skrypt `media/scena2/miks_podglad_scena2.py`) |
 | `E01_SCENA02-03_ADAM_PSE_i_Oslo.mp4` | Sceny 02 i 03 złączone | 1:54,8 | złożenie |
 | `E01_SCENA03_ADAM_Oslo_BSL4.mp4` | Scena 03 — Oslo, BSL-4, napis „T−14” na początku (0,3–3,3 s); bez zbliżenia dłoni z zakrętką (UJ3-09 wycięte, ECHO-111) | 0:44,5 | `media/scena3/montaz/zloz_scene3.sh` |
 | `E01_SCENA04_ADAM_Szpital_Aga.mp4` | Scena 04 — szpital, Aga, napis „T−9”; pocałunek w czoło z czułym objęciem barku (UJ5-04 v2, ECHO-119) | 1:12,5 | `media/scena4/SCENA4_FINAL_wideo_audio.mp4` |
@@ -26,3 +26,5 @@ Złożenia robi `narzedzia/zlacz_sceny.sh` (obraz i dźwięk każdej sceny przyc
 Wzór nazw: instrukcja `docs/produkcja/wideo/INSTRUKCJA_unikanie_bledow_generowania_wideo.md`, §13.
 
 **Scena 4 = UJ5-04 v2 (ECHO-119, 2026-12-06):** pocałunek w czoło z objęciem barku. Plik sceny 04 i złożenie `…kolejnosc_0-3-1-2-4.mp4` mają już v2 (kontrola co 5 s: przesunięcia 0,000). Starsze złożenia mają v1.
+
+**Scena 2 z nową kwestią Marty (ECHO-121, 2026-12-06):** „Słuchaj, Aga Bryk dzwoniła ostatnio?” w ujęciu I (skrócone i zwolnione, bez generowania). Złożenie 0-3-1-2-4: 4:50,7 — scena 2 od 2:36, scena 4 od 3:38,2; kontrola co 5 s: 0,000.

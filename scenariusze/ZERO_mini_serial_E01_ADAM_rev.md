@@ -349,7 +349,7 @@ Nikt nie znika z kadru -- są widoczni do ostatniej klatki.
   Wersja filmu: v19 (kwestie pod zmierzony ruch ust).
 
 
-SCENA 2  [CZAS: 1:05,3]
+SCENA 2  [CZAS: 1:02,2]
 INT. CENTRUM DYSPOZYTORSKIE PSE, WARSZAWA -- TO SAMO RANO
 
   Sala pełna ludzi, ekranów, rozmów. W KADRZE: prawie wszystkie
@@ -405,8 +405,7 @@ Zatrzymuje się na sekundę. W kadrze dokładnie dwie osoby.
   MARTA (jakby mimochodem)
   Słuchaj -- Aga Bryk dzwoniła ostatnio?
 
-  (Kwestia uproszczona -- ECHO-111. W obecnym filmie jest jeszcze
-  stara wersja; nowe nagranie i synchronizacja przy regeneracji.)
+  (Kwestia uproszczona -- ECHO-111; w filmie od ECHO-121.)
 
   TOMEK (nie rozumiejąc pytania)
   Co?
@@ -454,15 +453,14 @@ Normalna środa. Marta wraca do swoich monitorów.
              leżącą na papierach, obok czarny ceramiczny kubek.
   36,4-41,4  H: średni, podąża bokiem; szafa już otwarta, Marta
              odkłada teczkę.
-  41,4-49,8  I: dwójka z boku przy zamkniętych szklanych drzwiach;
-             42,96 MARTA -- kwestia (od ECHO-111: "Słuchaj, Aga Bryk
-             dzwoniła ostatnio?" -- nagranie S2_MARTA_I_aga.mp3, mowa 2,5 s;
-             w obecnym filmie stara wersja).
-  49,8-55,3  J: dwójka z boku, bliżej, statyczna;
-             49,97 TOMEK "Co?"
-             51,67 MARTA "Nieważne, za dużo na głowie. Idę do sali."
+  41,3-46,7  I: dwójka z boku przy zamkniętych szklanych drzwiach;
+             43,70 MARTA "Słuchaj, Aga Bryk dzwoniła ostatnio?"
+             (nagranie S2_MARTA_I_aga.mp3, mowa 2,5 s; ECHO-121).
+  46,7-52,2  J: dwójka z boku, bliżej, statyczna;
+             46,93 TOMEK "Co?"
+             48,63 MARTA "Nieważne, za dużo na głowie. Idę do sali."
              Marta odchodzi w prawo, w głąb sali.
-  55,3-65,3  L: ogólny, kamera STATYCZNA: Marta idzie przed rzędem
+  52,2-62,2  L: ogólny, kamera STATYCZNA: Marta idzie przed rzędem
              biurek do swojego krzesła, odsuwa je prawą ręką, siada.
   Dźwięk: tło sali bez buczenia, efekty na zmierzonych klatkach.
 
