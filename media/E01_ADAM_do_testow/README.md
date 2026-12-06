@@ -28,3 +28,5 @@ Wzór nazw: instrukcja `docs/produkcja/wideo/INSTRUKCJA_unikanie_bledow_generowa
 **Scena 4 = UJ5-04 v2 (ECHO-119, 2026-12-06):** pocałunek w czoło z objęciem barku. Plik sceny 04 i złożenie `…kolejnosc_0-3-1-2-4.mp4` mają już v2 (kontrola co 5 s: przesunięcia 0,000). Starsze złożenia mają v1.
 
 **Scena 2 z nową kwestią Marty (ECHO-121, 2026-12-06):** „Słuchaj, Aga Bryk dzwoniła ostatnio?” w ujęciu I (skrócone i zwolnione, bez generowania). Złożenie 0-3-1-2-4: 4:50,7 — scena 2 od 2:36, scena 4 od 3:38,2; kontrola co 5 s: 0,000.
+
+**Scena 5 — podgląd (ECHO-135, 2026-12-06):** `E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_podglad.mp4` (2:10,5) — dawny blok P1, 19 ujęć z `media/blokP1/wideo/` + audio (kwestie, efekty, tło). Robią go `media/blokP1/montaz/zloz_audio_S5_podglad.py` i `zloz_wideo_S5_podglad.sh`. Wersja robocza: UJ3-06/07 (drzwi przesuwne, przycięte do 8,25 s) i UJ3-09 (przycięte do 5,3 s) czekają na poprawki v2.

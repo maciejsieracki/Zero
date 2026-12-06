@@ -1,0 +1,10 @@
+#!/bin/bash
+# PODGLAD sceny 5 (dawny P1): klipy przyciete do dlugosci z zloz_audio_S5_podglad.py + audio S5_audio_podglad.wav
+# Uruchamiac z katalogu repozytorium. Najpierw: python3 -I media/blokP1/montaz/zloz_audio_S5_podglad.py
+set -e
+W=media/blokP1/wideo; O=media/blokP1/montaz
+L="UJ3-01:96 UJ3-02_v2:216 UJ3-03:144 UJ3-04:168 UJ3-05:120 UJ3-06-07:198 UJ3-08:288 UJ3-09:127 UJ3-10:144 UJ3-11:192 UJ3-12:120 UJ3-13:288 UJ3-14:144 UJ3-15:168 UJ3-16:216 UJ3-17_v2:96 UJ3-18:144 UJ3-19:144 UJ3-20:120"
+ins=(); f=""; n=0
+for x in $L; do ins+=(-i $W/${x%:*}.mp4); f+="[$n:v]trim=end_frame=${x#*:},setpts=PTS-STARTPTS,fps=24,format=yuv420p[v$n];"; n=$((n+1)); done
+c=""; for i in $(seq 0 $((n-1))); do c+="[v$i]"; done
+ffmpeg -v error -y "${ins[@]}" -i $O/S5_audio_podglad.wav -filter_complex "${f}${c}concat=n=$n:v=1:a=0[v]" -map "[v]" -map $n:a -c:v libx264 -crf 20 -preset medium -c:a aac -b:a 192k -shortest $O/SCENA5_podglad_wideo_audio.mp4

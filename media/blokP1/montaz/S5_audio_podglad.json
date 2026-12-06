@@ -1,0 +1,325 @@
+{
+ "opis": "Pelne audio bloku P1 pod KARTY_UJEC_P1.md",
+ "dlugosc_s": 130.55,
+ "ujecia": [
+  {
+   "ujecie": "UJ3-01",
+   "start_s": 0,
+   "dlugosc_s": 4
+  },
+  {
+   "ujecie": "UJ3-02",
+   "start_s": 4,
+   "dlugosc_s": 9
+  },
+  {
+   "ujecie": "UJ3-03",
+   "start_s": 13,
+   "dlugosc_s": 6
+  },
+  {
+   "ujecie": "UJ3-04",
+   "start_s": 19,
+   "dlugosc_s": 7
+  },
+  {
+   "ujecie": "UJ3-05",
+   "start_s": 26,
+   "dlugosc_s": 5
+  },
+  {
+   "ujecie": "UJ3-06/07",
+   "start_s": 31,
+   "dlugosc_s": 8.25
+  },
+  {
+   "ujecie": "UJ3-08",
+   "start_s": 39.25,
+   "dlugosc_s": 12
+  },
+  {
+   "ujecie": "UJ3-09",
+   "start_s": 51.25,
+   "dlugosc_s": 5.3
+  },
+  {
+   "ujecie": "UJ3-10",
+   "start_s": 56.55,
+   "dlugosc_s": 6
+  },
+  {
+   "ujecie": "UJ3-11",
+   "start_s": 62.55,
+   "dlugosc_s": 8
+  },
+  {
+   "ujecie": "UJ3-12",
+   "start_s": 70.55,
+   "dlugosc_s": 5
+  },
+  {
+   "ujecie": "UJ3-13",
+   "start_s": 75.55,
+   "dlugosc_s": 12
+  },
+  {
+   "ujecie": "UJ3-14",
+   "start_s": 87.55,
+   "dlugosc_s": 6
+  },
+  {
+   "ujecie": "UJ3-15",
+   "start_s": 93.55,
+   "dlugosc_s": 7
+  },
+  {
+   "ujecie": "UJ3-16",
+   "start_s": 100.55,
+   "dlugosc_s": 9
+  },
+  {
+   "ujecie": "UJ3-17",
+   "start_s": 109.55,
+   "dlugosc_s": 4
+  },
+  {
+   "ujecie": "UJ3-18",
+   "start_s": 113.55,
+   "dlugosc_s": 6
+  },
+  {
+   "ujecie": "UJ3-19",
+   "start_s": 119.55,
+   "dlugosc_s": 6
+  },
+  {
+   "ujecie": "UJ3-20",
+   "start_s": 125.55,
+   "dlugosc_s": 5
+  }
+ ],
+ "zdarzenia": [
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-001",
+   "postac": "VERA",
+   "plik": "media/elevenlabs_historia/037_1795782942_SqYxswpn1mk9xEOsveEG.mp3",
+   "ujecie": "UJ3-02",
+   "start_pliku_s": 5.83,
+   "mowa_od_s": 6.0
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-002",
+   "postac": "STUDENTKA",
+   "plik": "media/elevenlabs_historia/043_1795782952_4Oyd1yhyPIxNnwHnRtD0.mp3",
+   "ujecie": "UJ3-03",
+   "start_pliku_s": 14.99,
+   "mowa_od_s": 15.0
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-003",
+   "postac": "VERA",
+   "plik": "media/elevenlabs_nowe/E01_P1_vera/E01-P1-003_VERA_dziekuje_bardzo_take2.mp3",
+   "ujecie": "UJ3-04",
+   "start_pliku_s": 20.87,
+   "mowa_od_s": 21.0
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-004",
+   "postac": "DABROWSKI",
+   "plik": "media/elevenlabs_nowe/E01_P1_dabrowski/E01-P1-004_DABROWSKI_Vera_Strand_przyciete.mp3",
+   "ujecie": "UJ3-06/07",
+   "start_pliku_s": 35.46,
+   "mowa_od_s": 35.5
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-005",
+   "postac": "VERA",
+   "plik": "media/elevenlabs_historia/041_1795782950_UePv0087Q941YxQcLS5s.mp3",
+   "ujecie": "UJ3-08",
+   "start_pliku_s": 41.19,
+   "mowa_od_s": 41.25
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-006",
+   "postac": "DABROWSKI",
+   "plik": "media/elevenlabs_historia/036_1795782941_qbR1zaKSHbOnZrItu4jk.mp3",
+   "ujecie": "UJ3-09",
+   "start_pliku_s": 53.13,
+   "mowa_od_s": 53.25
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-007",
+   "postac": "DABROWSKI",
+   "plik": "media/elevenlabs_nowe/E01_P1_dabrowski/E01-P1-007_DABROWSKI_Czytalem_propozycje_przyciete.mp3",
+   "ujecie": "UJ3-11",
+   "start_pliku_s": 65.37,
+   "mowa_od_s": 65.55
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-008",
+   "postac": "VERA",
+   "plik": "media/elevenlabs_historia/048_1795782970_0oKDRbBjLwjawRzqKM4L.mp3",
+   "ujecie": "UJ3-12",
+   "start_pliku_s": 72.37,
+   "mowa_od_s": 72.55
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-009",
+   "postac": "DABROWSKI",
+   "plik": "media/elevenlabs_historia/049_1795782979_Zw1zmrYntr3J3HLQtCJW.mp3",
+   "ujecie": "UJ3-13",
+   "start_pliku_s": 77.01,
+   "mowa_od_s": 77.05
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-010",
+   "postac": "VERA",
+   "plik": "media/elevenlabs_historia/046_1795782959_V4s1JwppYkpxWFTjffjw.mp3",
+   "ujecie": "UJ3-14",
+   "start_pliku_s": 90.45,
+   "mowa_od_s": 90.55
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-011",
+   "postac": "DABROWSKI",
+   "plik": "media/elevenlabs_historia/045_1795782956_t8AwcpfIeDRE0LQS2UTy.mp3",
+   "ujecie": "UJ3-15",
+   "start_pliku_s": 95.95,
+   "mowa_od_s": 96.05
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-012",
+   "postac": "VERA",
+   "plik": "media/elevenlabs_nowe/E01_P1_vera/E01-P1-012_VERA_uczylam_sie_skromnie_take3.mp3",
+   "ujecie": "UJ3-16",
+   "start_pliku_s": 101.95,
+   "mowa_od_s": 102.05
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-P1-013",
+   "postac": "DABROWSKI",
+   "plik": "media/elevenlabs_nowe/E01_P1_dabrowski/E01-P1-013_DABROWSKI_zaczynamy_spokojnie_take2.mp3",
+   "ujecie": "UJ3-18",
+   "start_pliku_s": 114.95,
+   "mowa_od_s": 115.05
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "pukniecie 1",
+   "plik": "media/blokP1/audio/efekty_syntetyczne/pukniecie.wav",
+   "ujecie": "UJ3-05",
+   "zdarzenie_s": 29.6
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "pukniecie 2",
+   "plik": "media/blokP1/audio/efekty_syntetyczne/pukniecie.wav",
+   "ujecie": "UJ3-05",
+   "zdarzenie_s": 29.9
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "pukniecie 3",
+   "plik": "media/blokP1/audio/efekty_syntetyczne/pukniecie.wav",
+   "ujecie": "UJ3-05",
+   "zdarzenie_s": 30.2
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "klamka i otwieranie drzwi",
+   "plik": "media/elevenlabs_nowe/efekty/S2_drzwi_otwarcie.mp3",
+   "ujecie": "UJ3-06/07",
+   "zdarzenie_s": 32.0
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "zamkniecie drzwi",
+   "plik": "media/elevenlabs_nowe/efekty/S2_drzwi_zamkniecie.mp3",
+   "ujecie": "UJ3-10",
+   "zdarzenie_s": 58.95
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "kubek na blacie",
+   "plik": "media/blokP1/audio/efekty_syntetyczne/kubek.wav",
+   "ujecie": "UJ3-10",
+   "zdarzenie_s": 59.85
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "szelest papierow",
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "ujecie": "UJ3-11",
+   "zdarzenie_s": 63.05
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "szelest papierow 2",
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "ujecie": "UJ3-11",
+   "zdarzenie_s": 63.95
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "krzeslo Dabrowskiego",
+   "plik": "media/dzwieki_dodatkowe/S2_krzeslo.mp3",
+   "ujecie": "UJ3-18",
+   "zdarzenie_s": 117.95
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "plecak o podloge",
+   "plik": "media/blokP1/audio/efekty_syntetyczne/plecak.wav",
+   "ujecie": "UJ3-19",
+   "zdarzenie_s": 120.85
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "krzeslo goscia odsuwane",
+   "plik": "media/dzwieki_dodatkowe/S2_krzeslo.mp3",
+   "ujecie": "UJ3-19",
+   "zdarzenie_s": 121.55
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "krzeslo goscia siadanie",
+   "plik": "media/dzwieki_dodatkowe/S2_krzeslo.mp3",
+   "ujecie": "UJ3-19",
+   "zdarzenie_s": 122.55
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "notatnik na blacie",
+   "plik": "media/blokP1/audio/efekty_syntetyczne/notatnik.wav",
+   "ujecie": "UJ3-19",
+   "zdarzenie_s": 125.05
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "kartki na blacie",
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "ujecie": "UJ3-20",
+   "zdarzenie_s": 126.05
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "dlugopis",
+   "plik": "media/blokP1/audio/efekty_syntetyczne/dlugopis.wav",
+   "ujecie": "UJ3-20",
+   "zdarzenie_s": 127.05
+  }
+ ]
+}
