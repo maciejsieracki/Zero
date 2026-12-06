@@ -1,0 +1,14 @@
+{
+ "prompt": "Character reference sheet on a plain light grey background, full body, standing, three-quarter view facing RIGHT. Vera (24, the same young woman as in the Vera input image, same face): long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes, and a LARGE dark navy hiking-style backpack worn on BOTH shoulders (both straps visible over her shoulders). She holds an unfolded paper campus map with BOTH hands in front of her chest (the map shows only coloured shapes and lines, no letters). EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "960x1708",
+ "inputs": [
+  "../referencje/postacie/VERA_P1_24_glowny.jpg",
+  "../referencje/postacie/VERA_P1_24_tyl.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

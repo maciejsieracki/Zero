@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY the same office, camera, framing, light, window, blackboard, bookshelves, desk, green desk chair behind the desk and wooden guest chair in front of the desk. Only change: The office floor has a clear free path: there are NO book stacks or papers on the floor between the door and the desk, along the bookshelves to the end of the desk, and around both chairs; the remaining book stacks stand only against the walls and under the blackboard. Nobody in the room. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "../referencje/miejsca/M04_UW_GABINET_DABROWSKIEGO_glowny.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

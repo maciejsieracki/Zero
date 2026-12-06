@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY the same office, camera, framing, light and furniture. Changes: the door is now fully CLOSED. Vera (same woman, same backpack on both shoulders, folded map in her LEFT hand) now stands on the free floor about one and a half metres in front of the desk next to the wooden guest chair, looking around the room with a small smile. Dabrowski (same man) now stands BEHIND the desk next to the green desk chair, facing the room; the white coffee mug stands on the right corner of the desk; his hands are empty. Nobody stands at the door. EXACTLY TWO people, each once, both feet on the floor, nobody inside or on the furniture. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-10_start.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

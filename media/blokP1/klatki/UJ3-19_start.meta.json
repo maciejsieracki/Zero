@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY that office, camera, framing, light and furniture. Add two people. Vera (24, the same young woman as in the Vera input image, same face): long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes, and a LARGE dark navy hiking-style backpack worn on BOTH shoulders (both straps visible over her shoulders). She stands on the LEFT, in front of the desk next to the wooden guest chair (the chair is still pushed in), facing RIGHT, a folded paper map in her LEFT hand. Dabrowski (30, the same man as in his input image, same face): short tousled dark brown hair, a few days of stubble, an oversized brown sweatshirt, dark trousers. He SITS on the green desk chair BEHIND the desk on the RIGHT, facing LEFT towards her, forearms on the desk; a white coffee mug on the desk corner nearest the window. EXACTLY TWO people, each once; Vera's feet on the floor in front of the desk. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "referencje/M04_gabinet_z_boku.jpg",
+  "referencje/VERA_P1_24_plecak.jpg",
+  "../referencje/postacie/DABROWSKI_P1_30_3_4_lewo.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

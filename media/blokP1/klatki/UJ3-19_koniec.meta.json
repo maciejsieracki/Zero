@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY the same office, camera, framing, light, furniture and Dabrowski sitting behind the desk. Changes for Vera only: she now SITS on the wooden guest chair, pulled out a little from the desk, facing RIGHT towards Dabrowski; she no longer wears the backpack - the dark navy backpack stands on the floor to the LEFT of her chair with the folded map lying on top of it; a closed notebook lies on the desk in front of her. EXACTLY TWO people, each once. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-19_start.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

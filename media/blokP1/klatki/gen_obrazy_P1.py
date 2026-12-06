@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""Obrazy wzorcowe sceny 5 (dawny blok P1), Seedream 5.5 (edycja z obrazami wejsciowymi). ECHO-127.
+Uzycie (z katalogu media/blokP1): ARK_API_KEY=proxy-injected python3 klatki/gen_obrazy_P1.py ID [ID...]
+Kazdy obraz: <out>.jpg + <out>.meta.json (prompt, wejscia, usage)."""
+import base64, json, os, sys, urllib.request, urllib.error
+BASE = 'https://ark.ap-southeast.bytepluses.com/api/v3/images/generations'
+MODEL = 'dola-seedream-5-5-261028'
+P, M = '../referencje/postacie/', '../referencje/miejsca/'
+ANIME = ('Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style '
+         'as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ')
+VERA = ('Vera (24, the same young woman as in the Vera input image, same face): long straight light blonde hair worn loose, '
+        'olive-grey knitted sweater, dark trousers, flat dark shoes, and a LARGE dark navy hiking-style backpack worn on BOTH '
+        'shoulders (both straps visible over her shoulders). ')
+DAB = ('Dabrowski (30, the same man as in his input image, same face): short tousled dark brown hair, a few days of stubble, '
+       'an oversized brown sweatshirt, dark trousers. ')
+ROOMFREE = ('The office floor has a clear free path: there are NO book stacks or papers on the floor between the door and the '
+            'desk, along the bookshelves to the end of the desk, and around both chairs; the remaining book stacks stand only '
+            'against the walls and under the blackboard. ')
+J = {
+ 'VERA_P1_24_plecak': (['referencje/'], [P + 'VERA_P1_24_glowny.jpg', P + 'VERA_P1_24_tyl.jpg'], '960x1708',
+   'Character reference sheet on a plain light grey background, full body, standing, three-quarter view facing RIGHT. ' + VERA +
+   'She holds an unfolded paper campus map with BOTH hands in front of her chest (the map shows only coloured shapes and lines, no '
+   'letters). EXACTLY ONE person. ' + ANIME),
+ 'M04_gabinet_wolna_droga': (['referencje/'], [M + 'M04_UW_GABINET_DABROWSKIEGO_glowny.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY the same office, camera, framing, light, window, blackboard, bookshelves, desk, green desk chair '
+   'behind the desk and wooden guest chair in front of the desk. Only change: ' + ROOMFREE + 'Nobody in the room. ' + ANIME),
+ 'M04_gabinet_z_boku': (['referencje/'], ['referencje/M04_gabinet_wolna_droga.jpg', M + 'M04_UW_GABINET_DABROWSKIEGO_widok_W.jpg'], '1708x960',
+   'The SAME office as in the input images, a new camera position: the camera stands at the bookshelf wall and looks across the '
+   'room towards the blackboard wall, at chest height, static. The wooden desk stands in the middle of the frame seen from its '
+   'END (side view): the window side of the desk on the RIGHT, the door side on the LEFT. Behind the desk on the RIGHT side the '
+   'green desk chair, pushed in; in front of the desk on the LEFT side the wooden guest chair, pushed in. On the desk: messy '
+   'papers and folders. The blackboard with chalk diagrams (no readable letters) on the back wall, part of the window at the '
+   'RIGHT edge. ' + ROOMFREE + 'Nobody in the room. ' + ANIME),
+ 'UJ3-10_start': (['klatki/'], ['referencje/M04_gabinet_wolna_droga.jpg', P + 'DABROWSKI_P1_30_glowny.jpg', 'referencje/VERA_P1_24_plecak.jpg', M + 'M04_UW_GABINET_DABROWSKIEGO_widok_S.jpg'], '1708x960',
+   'The SAME office (first input image for the room, fourth input image shows the door wall). Wide static shot from the window '
+   'side of the room looking towards the door: the wooden door on the RIGHT part of the frame, the bookshelves along the wall, '
+   'the end of the desk with the wooden guest chair visible in the foreground on the left. The door is OPEN inwards into the '
+   'room. ' + VERA + 'She stands IN the doorway, facing into the room, holding a folded paper map in her LEFT hand. ' + DAB +
+   'He stands one step inside the room next to the door, turned towards the desk, holding a white coffee mug in his RIGHT hand. '
+   + ROOMFREE + 'EXACTLY TWO people, each once, both feet on the floor. ' + ANIME),
+ 'UJ3-10_koniec': (['klatki/'], ['klatki/UJ3-10_start.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY the same office, camera, framing, light and furniture. Changes: the door is now fully CLOSED. '
+   'Vera (same woman, same backpack on both shoulders, folded map in her LEFT hand) now stands on the free floor about one and a '
+   'half metres in front of the desk next to the wooden guest chair, looking around the room with a small smile. Dabrowski '
+   '(same man) now stands BEHIND the desk next to the green desk chair, facing the room; the white coffee mug stands on the '
+   'right corner of the desk; his hands are empty. Nobody stands at the door. EXACTLY TWO people, each once, both feet on the '
+   'floor, nobody inside or on the furniture. ' + ANIME),
+ 'UJ3-19_start': (['klatki/'], ['referencje/M04_gabinet_z_boku.jpg', 'referencje/VERA_P1_24_plecak.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY that office, camera, framing, light and furniture. Add two people. ' + VERA + 'She stands '
+   'on the LEFT, in front of the desk next to the wooden guest chair (the chair is still pushed in), facing RIGHT, a folded paper '
+   'map in her LEFT hand. ' + DAB + 'He SITS on the green desk chair BEHIND the desk on the RIGHT, facing LEFT towards her, '
+   'forearms on the desk; a white coffee mug on the desk corner nearest the window. EXACTLY TWO people, each once; Vera\'s feet '
+   'on the floor in front of the desk. ' + ANIME),
+ 'UJ3-19_koniec': (['klatki/'], ['klatki/UJ3-19_start.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY the same office, camera, framing, light, furniture and Dabrowski sitting behind the desk. '
+   'Changes for Vera only: she now SITS on the wooden guest chair, pulled out a little from the desk, facing RIGHT towards '
+   'Dabrowski; she no longer wears the backpack - the dark navy backpack stands on the floor to the LEFT of her chair with the '
+   'folded map lying on top of it; a closed notebook lies on the desk in front of her. EXACTLY TWO people, each once. ' + ANIME),
+}
+def gen(i):
+    (od,), ins, size, prompt = J[i]
+    imgs = ['data:image/jpeg;base64,' + base64.b64encode(open(p, 'rb').read()).decode() for p in ins]
+    body = {'model': MODEL, 'prompt': prompt, 'size': size, 'response_format': 'b64_json', 'watermark': False,
+            'image': imgs[0] if len(imgs) == 1 else imgs}
+    req = urllib.request.Request(BASE, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json',
+          'Authorization': 'Bearer ' + os.environ.get('ARK_API_KEY', 'proxy-injected')})
+    try:
+        r = json.loads(urllib.request.urlopen(req, timeout=300).read())
+    except urllib.error.HTTPError as e:
+        print(i, 'HTTP', e.code, e.read().decode()[:400]); return
+    out = od + i
+    open(out + '.jpg', 'wb').write(base64.b64decode(r['data'][0]['b64_json']))
+    json.dump({'prompt': prompt, 'size': size, 'inputs': ins, 'usage': r.get('usage')}, open(out + '.meta.json', 'w'), indent=1)
+    print(i, 'OK', r.get('usage'))
+if __name__ == '__main__':
+    for i in sys.argv[1:]: gen(i)

@@ -1,0 +1,16 @@
+{
+ "prompt": "The SAME office (first input image for the room, fourth input image shows the door wall). Wide static shot from the window side of the room looking towards the door: the wooden door on the RIGHT part of the frame, the bookshelves along the wall, the end of the desk with the wooden guest chair visible in the foreground on the left. The door is OPEN inwards into the room. Vera (24, the same young woman as in the Vera input image, same face): long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes, and a LARGE dark navy hiking-style backpack worn on BOTH shoulders (both straps visible over her shoulders). She stands IN the doorway, facing into the room, holding a folded paper map in her LEFT hand. Dabrowski (30, the same man as in his input image, same face): short tousled dark brown hair, a few days of stubble, an oversized brown sweatshirt, dark trousers. He stands one step inside the room next to the door, turned towards the desk, holding a white coffee mug in his RIGHT hand. The office floor has a clear free path: there are NO book stacks or papers on the floor between the door and the desk, along the bookshelves to the end of the desk, and around both chairs; the remaining book stacks stand only against the walls and under the blackboard. EXACTLY TWO people, each once, both feet on the floor. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "referencje/M04_gabinet_wolna_droga.jpg",
+  "../referencje/postacie/DABROWSKI_P1_30_glowny.jpg",
+  "referencje/VERA_P1_24_plecak.jpg",
+  "../referencje/miejsca/M04_UW_GABINET_DABROWSKIEGO_widok_S.jpg"
+ ],
+ "usage": {
+  "input_images": 4,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
