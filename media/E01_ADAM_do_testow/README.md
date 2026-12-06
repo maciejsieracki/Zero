@@ -13,6 +13,8 @@
 
 Napisy czasu akcji: format „T−N” (bez słowa MINUS i bez „dni”), decyzja właściciela 2026-12-06.
 
+**Wariant do obejrzenia:** `E01_SCENA00-04_ADAM_calosc_v19.mp4` (4:58,8) — to samo co `E01_SCENA00-04_ADAM_calosc.mp4`, ale scena 1 w wersji v19 (`media/scena1/SCENA1_wideo_audio_v19.mp4`: kwestie przesunięte pod zmierzony ruch ust, audio v8). Zaakceptowana pozostaje wersja z v17, dopóki właściciel nie zdecyduje inaczej.
+
 Złożenia robi `narzedzia/zlacz_sceny.sh` (obraz i dźwięk każdej sceny przycięte do długości obrazu — bez sumowania przesunięć).
 
 Wzór nazw: instrukcja `docs/produkcja/wideo/INSTRUKCJA_unikanie_bledow_generowania_wideo.md`, §13.
