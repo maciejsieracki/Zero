@@ -1,0 +1,86 @@
+{
+  "id": "UJ3-13",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 12,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "7b7b71ec620663be4abeab8187daa76b2d5199b2e479b1331b1df43c9a63b214",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. Medium shot of DABROWSKI ALONE behind his desk from a LOWER camera position than before (camera at desk height, slightly from the left), he is in three-quarter profile looking to the LEFT; behind him the window. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Dabrowski (30) exactly as in his reference: short messy dark brown hair, a few days of stubble, an oversized brown sweatshirt, dark trousers. Second by second: 0-1.3 s he leans forward and puts both palms flat on the desk top. Speaking window 1.50 to 11.06: direct and matter-of-fact he says in Polish {Mówię „ciekawe”, bo jest niekonwencjonalne, nie dlatego, że jest łatwe do obrony. W Polsce recenzenci są konserwatywni. Będziesz musiała uzasadniać każdy krok.} with one calm gesture of his RIGHT hand at the word \"konserwatywni\". 11.1-12.0 s silent, looking left. He does not sit down and does not take the mug. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY ONE person: Dabrowski. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<452339 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<263331 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<3152859 znakow>"
+        },
+        "role": "reference_image"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 12,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/DABROWSKI_P1_30_3_4_lewo.jpg",
+      "sha256": "8b29460ffc15cdccd31de2cf6770995ed5b4c10d48e85b8166486de406632d38",
+      "bytes": 339235
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/DABROWSKI_P1_30_profil_lewo.jpg",
+      "sha256": "5a243ad29823e66deb56da20ecd17c39647e9fc4a8d7ef70ddb5eab45be7bd6c",
+      "bytes": 197480
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/referencje/M04_gabinet_K1_od_drzwi.jpg",
+      "sha256": "cbdb62927160519834cc39c1449555924649c96b13fce4c423f02617637fb5ee",
+      "bytes": 2364625
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.80703,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T23:07:27Z",
+  "task_id": "cgt-20261207070729-yok1p",
+  "api_created_at": 1796598451,
+  "api_updated_at": 1796598498,
+  "api_seed": 97711,
+  "api_duration": 12,
+  "api_fps": 24,
+  "video_file": "UJ3-13.mp4",
+  "video_sha256": "08b07476a20a08ddd05b93891a056b1083c3dd129f370ad4903297cca9156e0b",
+  "completion_tokens": 115690,
+  "actual_usd": 0.80983,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T23:08:25Z"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "UJ3-12",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "8ae640600040c68c042009e41135d1c031298b17d8e972cc05e868b83eea99b8",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. Close shot of VERA ALONE from the chest up, three-quarter view, she looks to the RIGHT of the frame (at Dabrowski, off-screen); behind her the office wall with the blackboard and the door, out of focus. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Vera (24) exactly as in her reference: long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes; a LARGE dark backpack on BOTH shoulders. Second by second: 0-1.3 s she looks, serious. Speaking window 1.50 to 2.76: short and serious she says in Polish {Dziękuję.} (one short word, her mouth moves only about 1.3 s). 2.8-5.0 s she keeps looking, mouth closed, a barely visible nod. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY ONE person: Vera. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAAA8AAAAasCAIAA...<2728011 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<492731 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<3175915 znakow>"
+        },
+        "role": "reference_image"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 5,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/referencje/VERA_P1_24_plecak.jpg",
+      "sha256": "09d1d27638607bbeb076a51e6143df5465dc401b4c882913da7debcda2738c22",
+      "bytes": 2045989
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/VERA_P1_24_3_4_prawo.jpg",
+      "sha256": "db38b3b34ce5813f89e4ac7ab10fbc905fba5ae9c8a211674525c910dab669fe",
+      "bytes": 369531
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/referencje/M04_gabinet_z_boku.jpg",
+      "sha256": "75b80ab7164ca494cea3cc3bbc2f3aed059b3a9db5c822a7c70c89a933efa062",
+      "bytes": 2381919
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.336263,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T23:07:27Z",
+  "task_id": "cgt-20261207070730-1foid",
+  "api_created_at": 1796598452,
+  "api_updated_at": 1796598491,
+  "api_seed": 41204,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ3-12.mp4",
+  "video_sha256": "6b55228863e7c6bf5c61e42b29358ba876ce2cd25d11895264c58039d158246d",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T23:08:15Z"
+}
