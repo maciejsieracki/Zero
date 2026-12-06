@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the FIRST image: keep the same office, camera position, light, window, blackboard on the left wall, bookshelves on the right wall, lamp, mug and papers. ONLY CHANGE: MOVE THE DESK FORWARD, TOWARDS THE CAMERA, about 1.5 metres away from the window wall, as in the second image. Between the back edge of the desk and the window there is now a wide free strip of floor with ENOUGH ROOM FOR A MAN TO SIT: the green swivel desk chair stands in that strip, behind the desk, in the middle of the window, its back to the window, not touching the window sill. The green chair is still framed by the window glass, NO bookshelf behind it. THE ROOM IS LARGER AND WIDER than in the first image, like in the second image: about 1.5 metres of free floor between the LEFT end of the desk and the blackboard wall, and about 1.5 metres between the RIGHT end of the desk and the bookshelves; the camera sees more of the side walls and the floor. The wooden guest chair stands right AT the front of the desk on the left, on the camera side. Free floor between the camera and the desk. Nobody in the room. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "referencje/M04_gabinet_K1_od_drzwi.jpg",
+  "referencje/M04_gabinet_z_boku.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

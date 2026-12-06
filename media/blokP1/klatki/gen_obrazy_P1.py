@@ -44,8 +44,21 @@ J = {
    'window wall, as in the second image. Between the back edge of the desk and the window there is now a wide free strip of '
    'floor with ENOUGH ROOM FOR A MAN TO SIT: the green swivel desk chair stands in that strip, behind the desk, in the middle '
    'of the window, its back to the window, not touching the window sill. The green chair is still framed by the window glass, '
-   'NO bookshelf behind it. The wooden guest chair stands right AT the front of the desk on the left, on the camera side. Free '
-   'floor between the camera and the desk. Nobody in the room. ' + ANIME),
+   'NO bookshelf behind it. THE ROOM IS LARGER AND WIDER than in the first image, like in the second image: about 1.5 metres of '
+   'free floor between the LEFT end of the desk and the blackboard wall, and about 1.5 metres between the RIGHT end of the desk '
+   'and the bookshelves; the camera sees more of the side walls and the floor. The wooden guest chair stands right AT the front '
+   'of the desk on the left, on the camera side. Free floor between the camera and the desk. Nobody in the room. ' + ANIME),
+ 'M04_gabinet_K1_od_drzwi_v5': (['referencje/'], ['referencje/M04_gabinet_K1_od_drzwi_v4.jpg', 'referencje/M04_gabinet_z_boku.jpg'], '1708x960',
+   'Draw a NEW wide shot of the SAME professor office as in the input images (same furniture, colours, light and style), but '
+   'the ROOM IS BIGGER: about 5 metres wide and 6 metres deep. Camera in the doorway on the near wall, chest height, wide lens, '
+   'static, looking straight at the window wall. The window is in the middle of the far wall. The blackboard hangs on the LEFT '
+   'side wall, the tall bookshelves stand along the RIGHT side wall and begin only to the right of the window. The desk stands '
+   'centred in front of the window, parallel to it, about 1.5 metres away from the window wall; behind it, between the desk and '
+   'the window, the green swivel chair with plenty of room for a man to sit, its back to the window, framed by the window glass. '
+   'WIDE free floor on BOTH sides of the desk: about 1.5 metres between the left end of the desk and the blackboard wall and '
+   'about 1.5 metres between the right end of the desk and the bookshelves. The wooden guest chair stands in front of the desk '
+   'on the left, close to the desk. Free floor between the camera and the desk. The open door leaf at the right edge of the '
+   'frame. Nobody in the room. ' + ANIME),
  'M04_gabinet_z_boku': (['referencje/'], ['referencje/M04_gabinet_wolna_droga.jpg', M + 'M04_UW_GABINET_DABROWSKIEGO_widok_W.jpg'], '1708x960',
    'The SAME office as in the input images, a new camera position: the camera stands at the bookshelf wall and looks across the '
    'room towards the blackboard wall, at chest height, static. The wooden desk stands in the middle of the frame seen from its '
