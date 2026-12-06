@@ -67,6 +67,9 @@ Napisy czasu w filmie: tylko "T−N" (np. "T−14"), znak minus, bez słowa
 Drzwi pokazujemy na wprost. Klamka po prawej: otwiera LEWĄ ręką,
 zamyka PRAWĄ. Klamka po lewej: otwiera PRAWĄ, zamyka LEWĄ.
 Drzwi nie zamykają się same.
+Kolejność początku (ECHO-108): czołówka -> SCENA 3 (laboratorium, T−14)
+-> SCENA 1 -> SCENA 2 -> SCENA 4 -> blok P1 -> wstawka T−10 -> SCENA 5.
+Numery scen zostają bez zmian (pliki produkcyjne się do nich odwołują).
 
 
 ---
@@ -94,6 +97,57 @@ ZERO i ADAM nigdy nie są razem na ekranie.
 
 
 ---
+
+
+SCENA 3  [CZAS: ok. 2,5 min]
+INT. LABORATORIUM BIOSAFETY LEVEL 4, OSLO -- TERAŹNIEJSZOŚĆ
+T MINUS 14 DNI
+
+  Napis na początku sceny: T−14 (pojawia się i znika w pierwszych sekundach).
+
+  Pierwsza scena odcinka po czołówce (decyzja właściciela, ECHO-108):
+  mocny początek, widz nie wie jeszcze, o co chodzi.
+  Pierwsze zimne ujęcie w całym odcinku.
+  Barwa spada natychmiast: fluorescencja, czerń, biel.
+  Cisza zamiast miejskiego hałasu. Bez szumu wentylacji, bez tła --
+  w laboratorium jest cicho (decyzja właściciela).
+
+VERA STRAND -- 64 lata -- stoi przy boksie laminarnym
+w białym jednoczęściowym kombinezonie z kapturem, z dużym
+przezroczystym wizjerem (twarz i usta widoczne), w białych
+rękawicach. Przed nią na blacie, w komorze: fiolka z bezbarwnym płynem.
+Drzwi śluzy są poza kadrem i nigdy nie otwierają się w kadrze.
+
+Vera patrzy na nią długo. Nie z wahaniem.
+Z czymś w rodzaju spokoju osoby, która po bardzo wielu latach
+doszła tam, gdzie chciała dojść.
+
+Na ścianie: jedyny odręcznie napisany element pośród wydruków
+naukowych -- krzywa wzrostu. Napis pod nią: "Adam"
+(dodany w montażu, nie generowany w obrazie).
+
+Vera odwraca się do kamery przemysłowej (na ścianie, ok. 2 m,
+na wysokości górnej krawędzi szyby boksu -- nie musi na nic wchodzić).
+Kilka spokojnych kroków. Wyjmuje z kieszeni żółtą karteczkę
+samoprzylepną. Zasłania obiektyw. Dokładnie. Bez pośpiechu.
+Zbliżenie: kamera zaklejona żółtą karteczką. Karteczka zostaje.
+
+Wraca do boksu. Pochyla się, wsuwa dłonie w otwór pod szybą.
+
+  VERA (do siebie, szeptem -- napis polski na dole kadru)
+  Już po wszystkim.
+
+  (W wersji wyprodukowanej szept jest po polsku; nota językowa
+  przewiduje norweski -- język szeptu do potwierdzenia przez właściciela.)
+
+Zbliżenie dłoni: otwiera fiolkę, krótka praca, zakręca.
+Dokładnie dwie dłonie, nic się nie rozlewa. Skończone.
+
+Vera wyciąga dłonie, prostuje się, odwraca w LEWO -- w stronę
+śluzy -- i spokojnie wychodzi lewą krawędzią kadru.
+Nie odwraca się do kamery. Nie wraca.
+Kamera zostaje przy pustym boksie. Fiolka stoi na swoim miejscu.
+Jest pusta.
 
 
 SCENA 1  [CZAS: ok. 3,5 min]
@@ -237,136 +291,6 @@ Nikt nie przechodzi przez meble.
 Normalna środa. Marta wraca do swoich monitorów.
 
 
----
-BLOK PRZESZŁOŚCI (1) -- WARSZAWA, LATA WCZEŚNIEJ
----
-
-
-SCENA P1  [CZAS: ok. 4 min]
-INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO -- PRZESZŁOŚĆ
-(VERA MA 24 LATA)
-
-  Barwa cieplejsza niż Oslo Very, chłodniejsza niż dzisiejsza Warszawa.
-  Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."
-
-Korytarz wydziału. Vera -- 24 lata, jasna, nieśmiała pewność siebie
-kogoś, kto jest mądry i wie o tym, ale jest w nowym miejscu.
-Duży plecak, mapa kampusu w ręce, lekki akcent, kiedy pyta
-o drogę po polsku.
-
-  VERA (do przechodzącej studentki, po polsku z silnym akcentem)
-  Przepraszam... gabinet profesora Dąbrowskiego? Numer...
-
-  STUDENTKA (wskazuje)
-  Drugie piętro, w lewo, ostatnie drzwi.
-
-  VERA
-  Dziękuję. Dziękuję bardzo.
-
-Idzie. Zatrzymuje się przed drzwiami. Puka.
-
-Otwiera MAREK DĄBROWSKI -- 30 lat, nieogolony, w za dużej bluzie,
-z kawą w ręce. Widzi ją. Przez sekundę wygląda, jakby zapomniał,
-że ktoś miał przyjść.
-
-  DĄBROWSKI
-  Vera Strand?
-
-  VERA (po polsku, sztywno)
-  Tak. Przyjechałam na -- stypendium doktoranckie.
-  Departament wirusologii. Pan profesor... pan jest
-  opiekunem naukowym?
-
-  DĄBROWSKI
-  (patrzy na nią przez chwilę)
-  Doktorem. Jeszcze nie profesorem. Wejdź.
-
-Wchodzi. Gabinet: książki wszędzie, wydruki, tablice z równaniami.
-Na biurku kawa, segregatory i coś, co wygląda jak trzy niedokończone
-artykuły jednocześnie.
-
-  DĄBROWSKI (zagarniając ze stołu miejsce)
-  Twój projekt doktorski -- chromosom Y, mechanizmy
-  selekcji. Czytałem propozycję. Ciekawe podejście.
-
-  VERA
-  Dziękuję.
-
-  DĄBROWSKI
-  Mówię "ciekawe", bo jest niekonwencjonalne, nie dlatego,
-  że jest łatwe do obrony. W Polsce recenzenci są
-  konserwatywni. Będziesz musiała uzasadniać każdy krok.
-
-  VERA (spokojnie)
-  Rozumiem.
-
-  DĄBROWSKI
-  (patrzy na nią)
-  Po polsku mówisz dobrze jak na pierwsze tygodnie.
-
-  VERA
-  Uczyłam się rok przed przyjazdem. Słowniki, kursy.
-  Wiedziałam, że tu jadę.
-
-Dąbrowski kiwa głową. Coś w jego twarzy -- nie ocena.
-Bardziej: zainteresowanie.
-
-  DĄBROWSKI
-  W takim razie -- zaczynamy.
-
-Siada przy biurku. Vera siada naprzeciwko. Wyjmuje notatnik.
-Zaczynają.
-
-
-SCENA 3  [CZAS: ok. 2,5 min]
-INT. LABORATORIUM BIOSAFETY LEVEL 4, OSLO -- TERAŹNIEJSZOŚĆ
-T MINUS 14 DNI
-
-  Napis na początku sceny: T−14 (pojawia się i znika w pierwszych sekundach).
-
-  Pierwsze zimne ujęcie w całym odcinku.
-  Barwa spada natychmiast: fluorescencja, czerń, biel.
-  Cisza zamiast miejskiego hałasu. Bez szumu wentylacji, bez tła --
-  w laboratorium jest cicho (decyzja właściciela).
-
-VERA STRAND -- 64 lata -- stoi przy boksie laminarnym
-w białym jednoczęściowym kombinezonie z kapturem, z dużym
-przezroczystym wizjerem (twarz i usta widoczne), w białych
-rękawicach. Przed nią na blacie, w komorze: fiolka z bezbarwnym płynem.
-Drzwi śluzy są poza kadrem i nigdy nie otwierają się w kadrze.
-
-Vera patrzy na nią długo. Nie z wahaniem.
-Z czymś w rodzaju spokoju osoby, która po bardzo wielu latach
-doszła tam, gdzie chciała dojść.
-
-Na ścianie: jedyny odręcznie napisany element pośród wydruków
-naukowych -- krzywa wzrostu. Napis pod nią: "Adam"
-(dodany w montażu, nie generowany w obrazie).
-
-Vera odwraca się do kamery przemysłowej (na ścianie, ok. 2 m,
-na wysokości górnej krawędzi szyby boksu -- nie musi na nic wchodzić).
-Kilka spokojnych kroków. Wyjmuje z kieszeni żółtą karteczkę
-samoprzylepną. Zasłania obiektyw. Dokładnie. Bez pośpiechu.
-Zbliżenie: kamera zaklejona żółtą karteczką. Karteczka zostaje.
-
-Wraca do boksu. Pochyla się, wsuwa dłonie w otwór pod szybą.
-
-  VERA (do siebie, szeptem -- napis polski na dole kadru)
-  Już po wszystkim.
-
-  (W wersji wyprodukowanej szept jest po polsku; nota językowa
-  przewiduje norweski -- język szeptu do potwierdzenia przez właściciela.)
-
-Zbliżenie dłoni: otwiera fiolkę, krótka praca, zakręca.
-Dokładnie dwie dłonie, nic się nie rozlewa. Skończone.
-
-Vera wyciąga dłonie, prostuje się, odwraca w LEWO -- w stronę
-śluzy -- i spokojnie wychodzi lewą krawędzią kadru.
-Nie odwraca się do kamery. Nie wraca.
-Kamera zostaje przy pustym boksie. Fiolka stoi na swoim miejscu.
-Jest pusta.
-
-
 SCENA 4  [CZAS: ok. 3 min]
 INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH -- RANEK
 T MINUS 9 DNI
@@ -449,6 +373,87 @@ Drzwi od środka, kamera na wprost: klamka po PRAWEJ, zawiasy po lewej.
 Aga otwiera drzwi LEWĄ ręką, wychodzi, odwraca się i zamyka je
 za sobą PRAWĄ ręką. W kadrze zostaje wezgłowie z pacjentem i krzesło.
 (Rękawiczki przy wyjściu -- zdejmuje czy nie -- do decyzji właściciela.)
+
+
+---
+BLOK PRZESZŁOŚCI (1) -- WARSZAWA, LATA WCZEŚNIEJ
+---
+
+
+SCENA P1  [CZAS: ok. 4 min]
+INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO -- PRZESZŁOŚĆ
+(VERA MA 24 LATA)
+
+  Barwa cieplejsza niż Oslo Very, chłodniejsza niż dzisiejsza Warszawa.
+  Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."
+
+Korytarz wydziału. Vera -- 24 lata, jasna, nieśmiała pewność siebie
+kogoś, kto jest mądry i wie o tym, ale jest w nowym miejscu.
+Duży plecak, mapa kampusu w ręce, lekki akcent, kiedy pyta
+o drogę po polsku.
+
+  VERA (do przechodzącej studentki, po polsku z silnym akcentem)
+  Przepraszam... gabinet profesora Dąbrowskiego? Numer...
+
+  STUDENTKA (wskazuje)
+  Drugie piętro, w lewo, ostatnie drzwi.
+
+  VERA
+  Dziękuję. Dziękuję bardzo.
+
+Idzie. Zatrzymuje się przed drzwiami. Puka.
+
+Otwiera MAREK DĄBROWSKI -- 30 lat, nieogolony, w za dużej bluzie,
+z kawą w ręce. Widzi ją. Przez sekundę wygląda, jakby zapomniał,
+że ktoś miał przyjść.
+
+  DĄBROWSKI
+  Vera Strand?
+
+  VERA (po polsku, sztywno)
+  Tak. Przyjechałam na -- stypendium doktoranckie.
+  Departament wirusologii. Pan profesor... pan jest
+  opiekunem naukowym?
+
+  DĄBROWSKI
+  (patrzy na nią przez chwilę)
+  Doktorem. Jeszcze nie profesorem. Wejdź.
+
+Wchodzi. Gabinet: książki wszędzie, wydruki, tablice z równaniami.
+Na biurku kawa, segregatory i coś, co wygląda jak trzy niedokończone
+artykuły jednocześnie.
+
+  DĄBROWSKI (zagarniając ze stołu miejsce)
+  Twój projekt doktorski -- chromosom Y, mechanizmy
+  selekcji. Czytałem propozycję. Ciekawe podejście.
+
+  VERA
+  Dziękuję.
+
+  DĄBROWSKI
+  Mówię "ciekawe", bo jest niekonwencjonalne, nie dlatego,
+  że jest łatwe do obrony. W Polsce recenzenci są
+  konserwatywni. Będziesz musiała uzasadniać każdy krok.
+
+  VERA (spokojnie)
+  Rozumiem.
+
+  DĄBROWSKI
+  (patrzy na nią)
+  Po polsku mówisz dobrze jak na pierwsze tygodnie.
+
+  VERA
+  Uczyłam się rok przed przyjazdem. Słowniki, kursy.
+  Wiedziałam, że tu jadę.
+
+Dąbrowski kiwa głową. Coś w jego twarzy -- nie ocena.
+Bardziej: zainteresowanie.
+
+  DĄBROWSKI
+  W takim razie -- zaczynamy.
+
+Siada przy biurku. Vera siada naprzeciwko. Wyjmuje notatnik.
+Zaczynają.
 
 
 WSTAWKA MEDIALNA -- T MINUS 10 DNI  [CZAS: ok. 0,75 min]
