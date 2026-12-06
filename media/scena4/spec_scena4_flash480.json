@@ -287,6 +287,22 @@
      "../referencje/miejsca/M06_SZPITAL_KORYTARZ_ODDZIALU_widok_N.jpg"
     ]
    }
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ5-06c",
+   "scene": "Scena 04, ujecie UJ5-06c (KARTY_UJEC_scena4.md)",
+   "duration_s": 7,
+   "generate_audio": false,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw hospital, infectious diseases ward, present day, morning: cold white fluorescent light plus bright morning daylight from the window. The first frame is given as an image: keep EXACTLY that corridor wall, door, handrail, camera, framing, light and Aga for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Aga (34): dark brown straight chin-length bob, long white doctor's coat to the knees with side pockets, muted pink top, navy trousers, black flat shoes, stethoscope around the neck, ID badge on the chest pocket without readable text. She wears NO gloves. Every person has exactly ONE head, two arms and two legs; no duplicated people or body parts. THE DOOR, seen frontally from the corridor: a single plain grey hinged door without a window, its two hinges on its RIGHT edge, its only lever handle on its LEFT edge (one lever on each side of the door at the same place). It is a normal swing door on hinges, NOT a sliding door: it rotates around the vertical line of its RIGHT edge and nothing else; the right edge never moves. It opens INTO the room, AWAY from the camera. There is NO door closer: the door moves ONLY when Aga moves it with her hand. Behind the door only a bright pale room wall is visible, no bed, no people. Second by second: 0-0.7 s Aga stands with her back to the camera, her RIGHT hand on the lever (hand over the lever, from above), white papers lowered in her LEFT hand. 0.7-1.8 s with her RIGHT hand she presses the lever down and pushes the door away from herself; the door rotates on its RIGHT hinges into the room, the opening grows on the LEFT side. 1.8-3.0 s she walks calmly through the opening into the room (two steps), her right hand leaves the lever. 3.0-3.8 s just inside the room she turns back to face the corridor and the camera; while turning she passes the papers from her LEFT hand to her RIGHT hand. 3.8-4.3 s with her LEFT hand she takes the inner lever on the room side of the door (her hand over the lever); her hand never touches the corridor-side lever. 4.3-5.6 s with her LEFT hand she pushes the door shut towards the corridor; the door rotates back on its RIGHT hinges, and in the narrowing gap her face and her left hand on the inner lever are visible until the door closes. 5.6-7.0 s the door is closed and still, the corridor is empty, nobody in the frame. Nobody else ever enters or leaves; no other door; nobody speaks. PHYSICAL RULE: the bed, chair, door and walls are solid; people walk only on the free floor; nobody passes through, overlaps or clips into the bed, the chair, the door or another person; feet always on the floor. EXACTLY ONE person: Aga, appearing ONCE. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere, no logos."
+   },
+   "first_frame": "klatki/UJ5-06c_start.jpg"
   }
  ]
 }

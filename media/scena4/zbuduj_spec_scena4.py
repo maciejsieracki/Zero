@@ -239,6 +239,24 @@ clips = [
   '4.0-5.0 s the door swings back and CLOSES (closed from inside, her hand not visible). 5.0-6.0 s the door is closed, '
   'the corridor is empty. The door never opens towards the corridor; no other door opens; nobody comes out; no room '
   'number, no signs. Nobody speaks. ' + PHYS + 'EXACTLY ONE person: Aga, appearing ONCE.'},
+ {'id': 'UJ5-06c', 'duration_s': 7, 'first_frame': K + 'UJ5-06c_start.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that corridor wall, door, handrail, camera, framing, light and '
+  'Aga for the whole clip. ' + STATIC + AGA + 'She wears NO gloves. ' + ONE +
+  'THE DOOR, seen frontally from the corridor: a single plain grey hinged door without a window, its two hinges on its RIGHT '
+  'edge, its only lever handle on its LEFT edge (one lever on each side of the door at the same place). It is a normal swing '
+  'door on hinges, NOT a sliding door: it rotates around the vertical line of its RIGHT edge and nothing else; the right edge '
+  'never moves. It opens INTO the room, AWAY from the camera. There is NO door closer: the door moves ONLY when Aga moves it '
+  'with her hand. Behind the door only a bright pale room wall is visible, no bed, no people. '
+  'Second by second: 0-0.7 s Aga stands with her back to the camera, her RIGHT hand on the lever (hand over the lever, from '
+  'above), white papers lowered in her LEFT hand. 0.7-1.8 s with her RIGHT hand she presses the lever down and pushes the door '
+  'away from herself; the door rotates on its RIGHT hinges into the room, the opening grows on the LEFT side. 1.8-3.0 s she '
+  'walks calmly through the opening into the room (two steps), her right hand leaves the lever. 3.0-3.8 s just inside the room '
+  'she turns back to face the corridor and the camera; while turning she passes the papers from her LEFT hand to her RIGHT hand. '
+  '3.8-4.3 s with her LEFT hand she takes the inner lever on the room side of the door (her hand over the lever); her hand never '
+  'touches the corridor-side lever. 4.3-5.6 s with her LEFT hand she pushes the door shut towards the corridor; the door '
+  'rotates back on its RIGHT hinges, and in the narrowing gap her face and her left hand on the inner lever are visible until '
+  'the door closes. 5.6-7.0 s the door is closed and still, the corridor is empty, nobody in the frame. Nobody else ever '
+  'enters or leaves; no other door; nobody speaks. ' + PHYS + 'EXACTLY ONE person: Aga, appearing ONCE.'},
 ]
 out = []
 for c in clips:
