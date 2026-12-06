@@ -13,7 +13,19 @@ Q = {'001': (H + '068_1795799784_w3CzYHQd8aJa0ramd5r3.mp3', 0.0), '002': (H + '0
 TLO = R + 'scena4/audio/S4_tlo_oddzial_bez_buczenia.wav'
 W = R + 'scena4/wideo/'
 # klip: (glosnosc tla, [(kwestia, start mowy w klipie [s])], [(plik efektu, start [s], glosnosc)])
-KLIPY = {}
+KLIPY = {
+ # rozmowa: usta Pawla ok. 2,5-4,5 s, Agi ok. 6,3-7,3 s; w montazu ciecie na 8,4 s (przeskok kadru przy 8,5 s)
+ 'UJ5-02_rozmowa': (0.8, [('001', 2.5), ('002', 6.3)], [(R + 'dzwieki_dodatkowe/S2_kroki_sala.mp3', 0.0, 0.3)]),
+ # pocalunek w czolo ok. 2,5-3,5 s; usta Pawla od 0,75 s, Agi ok. 4,2 s
+ 'UJ5-04_pocalunek': (0.8, [('003', 0.75), ('004', 4.2)], []),
+ 'UJ5-05_rozejscie': (0.8, [], []),
+ 'UJ5-01': (0.8, [], []),
+ # drzwi otwieraja sie na korytarz: klamka/otwarcie ok. 2,6 s, domkniecie ok. 5,3 s
+ 'UJ5-06b': (0.8, [], [(R + 'elevenlabs_nowe/efekty/S2_drzwi_otwarcie.mp3', 2.6, 0.7), (R + 'elevenlabs_nowe/efekty/S2_drzwi_zamkniecie.mp3', 5.2, 0.7)]),
+ 'UJ5-07': (0.25, [], [(R + 'scena4/audio/S4_rekawiczki_zakladanie.mp3', 4.7, 0.6), (R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
+ # sala: tlo ciche, sygnal monitora; usta Agi od ok. 0,8 s
+ 'UJ5-08': (0.25, [('005', 0.8)], [(R + 'scena4/audio/S4_monitor_sygnal_72_min.wav', 0.0, 0.35)]),
+}
 def zrob(cid, tlo, kw, ef=()):
     src = W + cid + '.mp4'; out = W + 'z_glosem/' + cid + '_z_glosem.mp4'
     os.makedirs(W + 'z_glosem', exist_ok=True)

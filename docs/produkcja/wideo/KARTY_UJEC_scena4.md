@@ -500,3 +500,12 @@ Kolejność odcinka: scena 2 → P1 → scena 3 (Q-08 A).
 | UJ5-06 | referencje | OK: 1 osoba, kamera jedzie bokiem, uśmiech | usta ok. 1,75–2,25 (zgodnie z oknem), 3,5–5,0 patrzy przed siebie |
 | UJ5-06b | referencje | OK z uwagą: drzwi otwierają się NA KORYTARZ (Aga ciągnie je do siebie, wchodzi za skrzydło), zamknięte od 5,5 s; 0–1,0 s plecy Agi tuż przy kamerze | w montażu zacząć od ok. 1,25 s; efekty drzwi przesunąć: klamka ok. 2,6 s, otwarcie 2,75–3,5, domknięcie ok. 5,3 s klipu |
 | UJ5-02/03 | referencje | ODRZUCONY: zdublowana blondynka-studentka (6 osób zamiast 5), Aga i Paweł zatrzymują się twarzą w twarz | `wideo/odrzucone/UJ5-02_03_v1_zdublowana_studentka.mp4` |
+
+### Nowa inscenizacja korytarza — wynik (2026-12-06)
+Klatki UJ5-02 v2: widok ściśle z boku, ściana równoległa do kadru, wszyscy na środku korytarza (v1 odrzucona — „wychodzą ze ściany”).
+| Klip | Kontrola | Montaż |
+|---|---|---|
+| UJ5-02_rozmowa (10 s, klatka start+koniec) | OK: 5 osób, studenci mijają parę od strony okien i wychodzą lewą krawędzią ok. 6,5 s; Aga i Paweł stoją ok. 0,8 m od siebie; przy 8,5 s skok kadru do klatki końcowej | 0–8,4 s; 001 od 2,5 s, 002 od 6,3 s; kroki studentów ×0,3 |
+| UJ5-04_pocalunek (6 s, klatka start) | OK: 2 osoby; pocałunek w czoło 2,5–3,5 s, Aga zamyka oczy i się uśmiecha | 0–5,6 s; 003 od 0,75 s, 004 od 4,2 s |
+| UJ5-05_rozejscie (5 s, klatka = koniec UJ5-02) | OK: Paweł w lewo, Aga w prawo, mijają się ok. 2 s (Paweł przed nią, bez przenikania) | 0–4,6 s |
+Głosy nałożone skryptem `media/scena4/montaz/naloz_glos.py` (`wideo/z_glosem/`). Podgląd `S4_podglad_korytarz_i_sala_z_glosem.mp4` (37,9 s): UJ5-01 → 02 → 04 → 05 → 06b (od 1,25 s) → 07 → 08; STT: każda kwestia raz, w kolejności. Odrzucone z wersji v1 klatek: UJ5-02_rozmowa i UJ5-05_rozejscie (ok. 1,05 USD).
