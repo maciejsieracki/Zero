@@ -24,7 +24,7 @@ KLIPY = {
  # rozmowa: usta Pawla ok. 2,5-4,5 s, Agi ok. 6,3-7,3 s; w montazu ciecie na 8,4 s (przeskok kadru przy 8,5 s)
  'UJ5-02_rozmowa': (0.8, [('001', 2.5), ('002', 6.3)], [(R + 'dzwieki_dodatkowe/S2_kroki_sala.mp3', 0.0, 0.3)]),
  # pocalunek w czolo ok. 2,5-3,5 s; usta Pawla od 0,75 s, Agi ok. 4,2 s
- 'UJ5-04_pocalunek': (0.8, [('003', 0.75), ('004', 4.2)], []),
+ 'UJ5-04_pocalunek_v2': (0.8, [('003', 0.75), ('004', 4.2)], []),  # v2 zaakceptowane (ECHO-119); v1 zostaje w wideo/
  'UJ5-05_rozejscie': (0.8, [], []),
  'UJ5-01': (0.8, [], []),
  # drzwi otwieraja sie na korytarz: klamka/otwarcie ok. 2,6 s, domkniecie ok. 5,3 s

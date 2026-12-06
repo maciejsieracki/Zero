@@ -24,7 +24,7 @@ KW=[('E01-P1-001','VERA',H+'037_1795782942_SqYxswpn1mk9xEOsveEG.mp3',0.17,'UJ3-0
     ('E01-P1-010','VERA',H+'046_1795782959_V4s1JwppYkpxWFTjffjw.mp3',0.10,'UJ3-14',1.50),
     ('E01-P1-011','DABROWSKI',H+'045_1795782956_t8AwcpfIeDRE0LQS2UTy.mp3',0.10,'UJ3-15',2.00),
     ('E01-P1-012','VERA',N+'E01_P1_vera/E01-P1-012_VERA_uczylam_sie_skromnie_take3.mp3',0.10,'UJ3-16',1.50),  # ECHO-117: skromnie, take3 wybrany przez wlasciciela
-    ('E01-P1-013','DABROWSKI',H+'033_1795782938_TH3VEN50RkOz7B1auQrf.mp3',0.11,'UJ3-18',1.50)]
+    ('E01-P1-013','DABROWSKI',N+'E01_P1_dabrowski/E01-P1-013_DABROWSKI_zaczynamy_spokojnie_take2.mp3',0.10,'UJ3-18',1.50)]  # ECHO-118: spokojnie, take2 wybrany przez wlasciciela
 E2=N+'efekty/'; D='media/dzwieki_dodatkowe/'; K=OUT+'efekty_syntetyczne/'
 # (opis, plik, moment zdarzenia w pliku [s], ujecie, moment w klipie [s], glosnosc)
 EF=[('pukniecie 1',K+'pukniecie.wav',0.0,'UJ3-05',3.6,0.5),('pukniecie 2',K+'pukniecie.wav',0.0,'UJ3-05',3.9,0.5),

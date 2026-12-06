@@ -8,7 +8,7 @@
 | `E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4` | Scena 02 — Centrum PSE, „Normalna środa” (ujęcia A–L) | 1:05,3 | `media/scena2/montaz/S2_podglad_A-L.mp4` (skrypt `media/scena2/miks_podglad_scena2.py`) |
 | `E01_SCENA02-03_ADAM_PSE_i_Oslo.mp4` | Sceny 02 i 03 złączone | 1:54,8 | złożenie |
 | `E01_SCENA03_ADAM_Oslo_BSL4.mp4` | Scena 03 — Oslo, BSL-4, napis „T−14” na początku (0,3–3,3 s); bez zbliżenia dłoni z zakrętką (UJ3-09 wycięte, ECHO-111) | 0:44,5 | `media/scena3/montaz/zloz_scene3.sh` |
-| `E01_SCENA04_ADAM_Szpital_Aga.mp4` | Scena 04 — szpital, Aga, napis „T−9” | 1:12,5 | `media/scena4/SCENA4_FINAL_wideo_audio.mp4` |
+| `E01_SCENA04_ADAM_Szpital_Aga.mp4` | Scena 04 — szpital, Aga, napis „T−9”; pocałunek w czoło z czułym objęciem barku (UJ5-04 v2, ECHO-119) | 1:12,5 | `media/scena4/SCENA4_FINAL_wideo_audio.mp4` |
 | `E01_SCENA00-04_ADAM_calosc.mp4` | Sceny 00–04 po kolei (blok P1 między 02 a 03 jeszcze niewygenerowany) | 4:58,8 | złożenie pięciu scen |
 
 Napisy czasu akcji: format „T−N” (bez słowa MINUS i bez „dni”), decyzja właściciela 2026-12-06.
@@ -24,3 +24,5 @@ Napisy czasu akcji: format „T−N” (bez słowa MINUS i bez „dni”), decyz
 Złożenia robi `narzedzia/zlacz_sceny.sh` (obraz i dźwięk każdej sceny przycięte do długości obrazu — bez sumowania przesunięć).
 
 Wzór nazw: instrukcja `docs/produkcja/wideo/INSTRUKCJA_unikanie_bledow_generowania_wideo.md`, §13.
+
+**Scena 4 = UJ5-04 v2 (ECHO-119, 2026-12-06):** pocałunek w czoło z objęciem barku. Plik sceny 04 i złożenie `…kolejnosc_0-3-1-2-4.mp4` mają już v2 (kontrola co 5 s: przesunięcia 0,000). Starsze złożenia mają v1.

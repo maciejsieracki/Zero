@@ -266,3 +266,4 @@ Zasady: łańcuch ostatnia→pierwsza klatka najwyżej 2–3 ogniwa (§17); każ
 ## 8. UJ5-04 v2 — czułe objęcie (ECHO-117)
 - Treść ujęcia jak w `media/scena4/zbuduj_spec_scena4.py` (UJ5-04): 2,3–3,9 s Paweł przysuwa się, obejmuje JEDNYM ramieniem jej bark, przyciąga ją łagodnie i całuje w czoło; ona się wtula; do 3,9 s prostuje się, ręka zsuwa się z barku. NIE sztywno, NIE na odległość.
 - Wynik: `wideo/UJ5-04_pocalunek_v2.mp4` (kontrola: objęcie 1,75–4,25 s, pocałunek 2,5–3,75 s). Montaż: cięcie 0–5,64 s, w scenie 12,40–18,04 s; głos 003 przy 0,75 s, 004 przy 4,2 s (bez zmian względem v1).
+- **Zaakceptowane przez właściciela (ECHO-119):** „Poprawka sceny cztery wyszła super. Możesz zastosować.” — v2 wpięte do `SCENA4_FINAL_wideo_audio.mp4` (klatki 298–432 podmienione, długość 72,512 s bez zmian) i do złożenia 0-3-1-2-4.
