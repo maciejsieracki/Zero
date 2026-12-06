@@ -448,7 +448,8 @@ Normalna środa. Marta wraca do swoich monitorów.
              odkłada teczkę.
   41,4-49,8  I: dwójka z boku przy zamkniętych szklanych drzwiach;
              42,96 MARTA -- kwestia (od ECHO-111: "Słuchaj, Aga Bryk
-             dzwoniła ostatnio?"; w obecnym filmie stara wersja).
+             dzwoniła ostatnio?" -- nagranie S2_MARTA_I_aga.mp3, mowa 2,5 s;
+             w obecnym filmie stara wersja).
   49,8-55,3  J: dwójka z boku, bliżej, statyczna;
              49,97 TOMEK "Co?"
              51,67 MARTA "Nieważne, za dużo na głowie. Idę do sali."

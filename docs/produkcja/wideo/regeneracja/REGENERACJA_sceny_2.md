@@ -297,3 +297,4 @@ Cytat: „5 — zostawiamy i poprawiamy w ten sposób scenariusz, jak mamy we fi
 
 - Scenariusz: „Słuchaj — Aga Bryk dzwoniła ostatnio?” zamiast „ta koleżanka Agi Bryk ze studiów, Marta, ma na imię jak ja, dzwoniła ostatnio?”.
 - W obecnym filmie jest stara kwestia. Nowe nagranie (głos Marty) i synchronizacja ust — dopiero przy regeneracji, po pytaniu kontrolnym (zasada: film = prawda).
+- **Nagranie wybrane (2026-12-06):** `media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/S2_MARTA_I_aga.mp3` (próba 3, 3,00 s, mowa 0,22–2,74 s). Przy regeneracji ujęcia I okno ust ok. 2,5 s (zamiast 1,30–8,01).

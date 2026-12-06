@@ -13,3 +13,6 @@ Polecenie: `[casual, trying to sound offhand, slightly hesitant] Słuchaj, Aga B
 Izolator ElevenLabs przyjmuje min. 4,6 s, więc przed izolacją dodano 2,2 s ciszy na końcu, a po izolacji przycięto do długości oryginału.
 Wybór próby: właściciel (po odsłuchu). Do filmu wejdzie przy regeneracji ujęcia I (stara kwestia trwała 6,97 s, nowa ok. 2,6 s mowy — ujęcie trzeba wygenerować od nowa z nowym oknem ust).
 Koszt: 3 × ok. 0,005 USD (TTS) + izolacja i kontrola STT kilku sekund.
+
+**WYBRANA: próba 3** (`S2_MARTA_I_aga_take3_izol.mp3`, 3,00 s, mowa 0,22–2,74 s) — właściciel 2026-12-06.
+Kopia do użycia: `../izolowane/S2_MARTA_I_aga.mp3`.
