@@ -24,6 +24,12 @@ J = {
  'M04_gabinet_wolna_droga': (['referencje/'], [M + 'M04_UW_GABINET_DABROWSKIEGO_glowny.jpg'], '1708x960',
    'Edit the image: keep EXACTLY the same office, camera, framing, light, window, blackboard, bookshelves, desk, green desk chair '
    'behind the desk and wooden guest chair in front of the desk. Only change: ' + ROOMFREE + 'Nobody in the room. ' + ANIME),
+ 'M04_gabinet_wolna_droga_v2': (['referencje/'], ['referencje/M04_gabinet_wolna_droga.jpg', 'referencje/M04_gabinet_z_boku.jpg'], '1708x960',
+   'Edit the FIRST image: keep EXACTLY the same office, camera, framing, light, window, blackboard, bookshelves, guest chair, '
+   'desk and the free floor. Only change: the green desk chair must stand BETWEEN the desk and the WINDOW, centred behind the '
+   'middle of the desk, directly in front of the window, with its back to the window and its seat facing the desk and the '
+   'camera - exactly like in the second image, where the green chair stands between the desk and the window. Behind the green '
+   'chair there is ONLY the window, NOT the bookshelves. Nobody in the room. ' + ANIME),
  'M04_gabinet_z_boku': (['referencje/'], ['referencje/M04_gabinet_wolna_droga.jpg', M + 'M04_UW_GABINET_DABROWSKIEGO_widok_W.jpg'], '1708x960',
    'The SAME office as in the input images, a new camera position: the camera stands at the bookshelf wall and looks across the '
    'room towards the blackboard wall, at chest height, static. The wooden desk stands in the middle of the frame seen from its '
