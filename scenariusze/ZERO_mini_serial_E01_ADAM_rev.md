@@ -638,8 +638,8 @@ o drogę po polsku.
   STUDENTKA (wskazuje)
   Drugie piętro, w lewo, ostatnie drzwi.
 
-  VERA
-  Dziękuję. Dziękuję bardzo.
+  VERA (neutralnie, uprzejmie -- jak w sekretariacie)
+  Dziękuję bardzo.
 
 Idzie. Zatrzymuje się przed drzwiami. Puka.
 

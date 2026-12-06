@@ -13,7 +13,7 @@ Mapa czasów (ujęcia, kwestie, efekty): `P1_audio_calosc.json`. Skrypt: `zloz_a
 | UJ3-01 | 0 | — |
 | UJ3-02 | 4 | Vera „Przepraszam… gabinet profesora Dąbrowskiego?” 6,00 |
 | UJ3-03 | 13 | Studentka „Drugie piętro, w lewo, ostatnie drzwi.” 14,50 |
-| UJ3-04 | 19 | Vera „Dziękuję. Dziękuję bardzo.” 20,50 |
+| UJ3-04 | 19 | Vera „Dziękuję bardzo.” 20,50 (nagrane od nowa, neutralnie — ECHO-115) |
 | UJ3-05 | 26 | puka 29,6 / 29,9 / 30,2 |
 | UJ3-06/07 | 31 | Dąbrowski „Vera Strand?” 35,00 |
 | UJ3-08 | 41 | Vera „Tak. Przyjechałam na — stypendium…” 42,50 |

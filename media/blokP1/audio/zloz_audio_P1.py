@@ -14,7 +14,7 @@ TOTAL=t
 # (id, postac, plik, poczatek mowy w pliku [s], ujecie, poczatek okna ust w klipie [s])
 KW=[('E01-P1-001','VERA',H+'037_1795782942_SqYxswpn1mk9xEOsveEG.mp3',0.17,'UJ3-02',2.00),
     ('E01-P1-002','STUDENTKA',H+'043_1795782952_4Oyd1yhyPIxNnwHnRtD0.mp3',0.01,'UJ3-03',1.50),
-    ('E01-P1-003','VERA',H+'044_1795782952_myvazLOarjkmZ1fwSfGn.mp3',0.03,'UJ3-04',1.50),
+    ('E01-P1-003','VERA',N+'E01_P1_vera/E01-P1-003_VERA_dziekuje_bardzo_take2.mp3',0.13,'UJ3-04',1.50),  # ECHO-115: neutralnie, bez powtorzenia
     ('E01-P1-004','DABROWSKI',N+'E01_P1_dabrowski/E01-P1-004_DABROWSKI_Vera_Strand_przyciete.mp3',0.04,'UJ3-06/07',4.00),
     ('E01-P1-005','VERA',H+'041_1795782950_UePv0087Q941YxQcLS5s.mp3',0.06,'UJ3-08',1.50),
     ('E01-P1-006','DABROWSKI',H+'036_1795782941_qbR1zaKSHbOnZrItu4jk.mp3',0.12,'UJ3-09',2.00),

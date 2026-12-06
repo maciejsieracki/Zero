@@ -106,14 +106,14 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 - **Koniec:** studentka stoi, ręka opuszczona, patrzy w lewo.
 - **NIGDY:** w kadrze nie ma drugiej osoby ani ramienia/głowy na pierwszym planie.
 
-### UJ3-04 — „Dziękuję. Dziękuję bardzo.” (okno Very) — 7 s
+### UJ3-04 — „Dziękuję bardzo.” (okno Very) — 7 s
 - **Kadr:** zbliżenie Very (od piersi w górę), 3/4, patrzy w PRAWO; tło: drzwi na ścianie korytarza (`M03…widok_E`),
   nieostre. Kamera statyczna.
 - **Start:** Vera trzyma rozłożoną mapę obiema rękami na wysokości piersi (krawędź mapy w dolnej części kadru).
-- **Sekunda po sekundzie:** 0–1,3 patrzy w prawo, kiwa raz głową; 1,50–4,19 **mówi**, z ulgą, lekko się uśmiecha;
+- **Sekunda po sekundzie:** 0–1,3 patrzy w prawo, kiwa raz głową; 1,50–2,50 **mówi**, neutralnie i uprzejmie, jak do kogoś w sekretariacie (bez ulgi, bez wzruszenia); 2,5–4,3 krótki uprzejmy uśmiech, usta zamknięte;
   4,3–5,0 wodzi wzrokiem w prawo, jakby studentka odchodziła (studentki NIE widać); 5,0–6,5 składa mapę na pół obiema
   rękami, patrząc na nią; 6,5–7,0 trzyma złożoną mapę w lewej ręce.
-- **Okno ust:** Vera 1,50–4,19 (E01-P1-003, mowa 2,69 s).
+- **Okno ust:** Vera 1,50–2,50 (E01-P1-003 nagrane od nowa: `media/elevenlabs_nowe/E01_P1_vera/E01-P1-003_VERA_dziekuje_bardzo_take2.mp3`, mowa 0,13–1,13 s; właściciel 2026-12-06, ECHO-115).
 - **Koniec:** Vera sama, złożona mapa w lewej ręce.
 
 ### UJ3-05 — drugie piętro, dochodzi do drzwi i puka (bez mowy) — 5 s
