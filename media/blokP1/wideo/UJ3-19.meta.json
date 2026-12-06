@@ -1,0 +1,73 @@
+{
+  "id": "UJ3-19",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 6,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_last_frame",
+  "spec_hash": "7d4408c2a1288f283c7a0b6bd7f6d991baa8f2fadc554e70402a9e523dac0b95",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. The first frame and the last frame are given as images: keep EXACTLY that office, camera, framing, furniture and light; the clip must end exactly on the last frame. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The office: window on the far wall, the desk in front of it, the green swivel chair behind the desk with ONLY the window behind it, the small wooden guest chair at the front of the desk on the door side, blackboard and bookshelves on the side walls; the door stays where it is. Vera (24) exactly as in her reference: long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes; Dabrowski (30) exactly as in his reference: short messy dark brown hair, a few days of stubble, an oversized brown sweatshirt, dark trousers. Dabrowski sits behind the desk on the green chair the whole clip, looks at Vera, mouth closed. Second by second: 0-1.5 s Vera slides the backpack off her shoulders and puts it on the floor on the LEFT side of the guest chair, and puts the folded map on top of the backpack. 1.5-2.5 s with her RIGHT hand she pulls the wooden guest chair out from the desk. 2.5-3.5 s she sits down on it. 3.5-5.0 s she leans to the left and takes a notebook out of the top pocket of the backpack. 5.0-6.0 s she puts the notebook on the desk in front of her. Nobody speaks. She never sits with the backpack on; the chair never passes through the desk. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY TWO people, each appears ONCE. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<3100867 znakow>"
+        },
+        "role": "first_frame"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<3072787 znakow>"
+        },
+        "role": "last_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 6,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/blokP1/klatki/UJ3-19_start.jpg",
+      "sha256": "a692450fd751c347c7ac03602f0a8f6fb68a578031840b75cef1a171dbb4319c",
+      "bytes": 2325631
+    },
+    {
+      "role": "last_frame",
+      "path": "/home/user/Zero/media/blokP1/klatki/UJ3-19_koniec.jpg",
+      "sha256": "9d0f0513fc2be55f6dd9d5d8acb80481e2b47cac0304924e2d46535193f0bf40",
+      "bytes": 2304571
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.421848,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T23:09:22Z",
+  "task_id": "cgt-20261207070923-prmlk",
+  "api_created_at": 1796598565,
+  "api_updated_at": 1796598604,
+  "api_seed": 86320,
+  "api_duration": 6,
+  "api_fps": 24,
+  "video_file": "UJ3-19.mp4",
+  "video_sha256": "c962b571401eea7ccb7dbb368827bd8e7de1de5517d3dd9cf9a24a7265396e71",
+  "completion_tokens": 58045,
+  "actual_usd": 0.406315,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T23:10:10Z"
+}

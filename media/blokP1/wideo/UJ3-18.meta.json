@@ -1,0 +1,73 @@
+{
+  "id": "UJ3-18",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 6,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "59f220df9ff85a814fb89c36d552eae935163803158605aadc9f665b2f62bcce",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. Medium wide shot of DABROWSKI ALONE behind his desk (camera K1 from the door side, wider than before so the green swivel chair is visible); behind him ONLY the window. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Dabrowski (30) exactly as in his reference: short messy dark brown hair, a few days of stubble, an oversized brown sweatshirt, dark trousers. He stands behind the desk; the green swivel chair is pushed in behind the desk at his side, in front of the window. Second by second: 0-1.3 s he stands. Speaking window 1.50 to 3.47: calm and decided, like a professor to his PhD student, he says in Polish {W takim razie — zaczynamy.} 3.6-4.4 s with his RIGHT hand he pulls the green chair out from the desk. 4.4-5.4 s he sits down on it. 5.4-6.0 s he pulls himself closer to the desk. He does not sit before speaking; the chair never passes through the desk. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY ONE person: Dabrowski. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<452339 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<3152859 znakow>"
+        },
+        "role": "reference_image"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 6,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/DABROWSKI_P1_30_3_4_lewo.jpg",
+      "sha256": "8b29460ffc15cdccd31de2cf6770995ed5b4c10d48e85b8166486de406632d38",
+      "bytes": 339235
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/referencje/M04_gabinet_K1_od_drzwi.jpg",
+      "sha256": "cbdb62927160519834cc39c1449555924649c96b13fce4c423f02617637fb5ee",
+      "bytes": 2364625
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.403515,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T23:09:22Z",
+  "task_id": "cgt-20261207070924-9o4cj",
+  "api_created_at": 1796598565,
+  "api_updated_at": 1796598603,
+  "api_seed": 13688,
+  "api_duration": 6,
+  "api_fps": 24,
+  "video_file": "UJ3-18.mp4",
+  "video_sha256": "f2a8a34fa1c13b562def9506b469abcd0623d336a3b3b5e158d1f05fe1c38e9d",
+  "completion_tokens": 58045,
+  "actual_usd": 0.406315,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T23:10:10Z"
+}
