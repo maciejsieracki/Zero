@@ -392,3 +392,16 @@ Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne
 7. Brak tekstu, liter i cyfr w kadrze (tabliczki, identyfikator, kartki wyników).
 8. Po miksie: strumień audio i poziom > -60 dB; tło bez buczenia (pasmo < 200 Hz), tło sali z przerwami ciszy między
    sygnałami monitora.
+
+## Decyzje właściciela i przygotowanie (2026-12-06)
+
+- **D1** lustro sali — TAK: `media/scena4/referencje/M07_SZPITAL_SALA_PACJENTA_{glowny,widok_N,widok_W,widok_S,widok_E}_lustro.jpg` (PIL, 0 USD).
+- **D2** rękawiczki jasnoniebieskie; studenci wg propozycji z sek. 2. **D3** Aga zdejmuje rękawiczki (poza kadrem, UJ5-14).
+  **D4** wysypka jako dwa klipy (UJ5-12a + UJ5-12b).
+- **Tło oddziału:** `media/scena4/audio/S4_tlo_oddzial_bez_buczenia.wav` — z `S5_tlo_szpital_oddzial_zakazny` (szeroki szum
+  poniżej ok. 600 Hz, jak „samochody”): 3× highpass 300 Hz, afftdn, lowpass 12 kHz; pasmo < 200 Hz z -41,8 do -66,3 dB.
+  W podglądzie: korytarz ×0,8, w sali (drzwi zamknięte) ×0,25, w UJ5-15 przy otwartych drzwiach znów ×0,8.
+- **Podgląd audio (90 s, zapas 1 s przed mową wycięty):** `S4_podglad_audio_cala_scena_z_tlem.mp3` i `…_bez_tla.mp3`,
+  skrypt `media/scena4/audio/zloz_podglad_audio_scena4.py`. Starty kwestii zmierzone (silencedetect) = okna ust ±0,13 s.
+  Drzwi: efekty ze sceny 2 (`S2_drzwi_otwarcie/zamkniecie`). Brak sygnału monitora (efekt do wygenerowania w ElevenLabs).
+- **Odsłuch:** w E01-S04-004 „Wiem o tym.” jest wewnętrzna pauza ok. 0,4 s (podgląd 23,48–23,90 s).

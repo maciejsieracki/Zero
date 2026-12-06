@@ -5,5 +5,6 @@
 | 2026-12-05 | „Jest OK” — wzór karty sekunda po sekundzie przyjęty | KARTY_UJEC_P1.md |
 | 2026-12-05 | „Akceptuję poprawki” — przyjęte zmiany względem planów ujęć (sekcja 0 każdej karty) | wstawka_T10, scena3, scena4, scena5, P2, wstawka_T7, scena6, scena7, scena8, P3 |
 | 2026-12-05 | „Jest ok, możemy zamknąć” — scena 2 zamknięta w obecnej postaci (65,3 s, A–J + L v3), ujęcie H bez poprawki | KARTY_UJEC_sceny_2.md, E01_SCENA02_ADAM_Centrum_PSE_Normalna_sroda.mp4 |
+| 2026-12-06 | Scena 4: D1 lustro referencji sali — TAK; D2 rękawiczki jasnoniebieskie, studenci wg propozycji z karty; D3 Aga zdejmuje rękawiczki (poza kadrem w UJ5-14, wychodzi z gołymi dłońmi); D4 wysypka jako dwa klipy (UJ5-12a detal + UJ5-12b twarz) | KARTY_UJEC_scena4.md |
 
 Akceptacja obejmuje zmiany opisane w sekcji 0 każdej karty. Pytania z sekcji 5 (warianty A/B, brakujące referencje, odsłuchy, zgoda na wizerunek dziecka, język nagrań) pozostają otwarte do osobnej decyzji. Nie jest to zgoda na płatne generowanie.
