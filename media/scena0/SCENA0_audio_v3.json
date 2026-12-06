@@ -1,0 +1,63 @@
+{
+ "opis": "Pelne audio sceny: tlo + dialogi + efekty (ECHO-084/085)",
+ "lacznie_s": 62,
+ "tlo": "tlo_scena0_A_C_62s.mp3",
+ "zdarzenia": [
+  {
+   "rodzaj": "muzyka",
+   "plik": "S0_pianino_A4.mp3",
+   "postac": "",
+   "start_ms": 2000,
+   "koniec_ms": 6049
+  },
+  {
+   "rodzaj": "muzyka",
+   "plik": "S0_pianino_A4.mp3",
+   "postac": "",
+   "start_ms": 6000,
+   "koniec_ms": 10049
+  },
+  {
+   "rodzaj": "muzyka",
+   "plik": "S0_pianino_Bb4.mp3",
+   "postac": "",
+   "start_ms": 11042,
+   "koniec_ms": 15091
+  },
+  {
+   "rodzaj": "muzyka",
+   "plik": "S0_pianino_A4.mp3",
+   "postac": "",
+   "start_ms": 22625,
+   "koniec_ms": 26674
+  },
+  {
+   "rodzaj": "muzyka",
+   "plik": "S0_pianino_A4.mp3",
+   "postac": "",
+   "start_ms": 23825,
+   "koniec_ms": 27874
+  },
+  {
+   "rodzaj": "muzyka",
+   "plik": "S0_pianino_A4.mp3",
+   "postac": "",
+   "start_ms": 31167,
+   "koniec_ms": 35216
+  },
+  {
+   "rodzaj": "muzyka",
+   "plik": "S0_pianino_A4.mp3",
+   "postac": "",
+   "start_ms": 42250,
+   "koniec_ms": 46299
+  },
+  {
+   "rodzaj": "muzyka",
+   "plik": "S0_pad_Amoll.mp3",
+   "postac": "",
+   "start_ms": 29500,
+   "koniec_ms": 49536
+  }
+ ]
+}
