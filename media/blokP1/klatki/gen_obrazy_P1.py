@@ -38,6 +38,14 @@ J = {
    'framed by the window glass on both sides; NO bookshelf is behind or next to the green chair - the bookshelves begin clearly '
    'to the RIGHT of the window, beyond the end of the desk. The wooden guest chair stands in front of the desk on the left, on '
    'the camera side. Free floor between the camera and the desk. Nobody in the room. ' + ANIME),
+ 'M04_gabinet_K1_od_drzwi_v4': (['referencje/'], ['referencje/M04_gabinet_K1_od_drzwi.jpg', 'referencje/M04_gabinet_z_boku.jpg'], '1708x960',
+   'Edit the FIRST image: keep the same office, camera position, light, window, blackboard on the left wall, bookshelves on the '
+   'right wall, lamp, mug and papers. ONLY CHANGE: MOVE THE DESK FORWARD, TOWARDS THE CAMERA, about 1.5 metres away from the '
+   'window wall, as in the second image. Between the back edge of the desk and the window there is now a wide free strip of '
+   'floor with ENOUGH ROOM FOR A MAN TO SIT: the green swivel desk chair stands in that strip, behind the desk, in the middle '
+   'of the window, its back to the window, not touching the window sill. The green chair is still framed by the window glass, '
+   'NO bookshelf behind it. The wooden guest chair stands right AT the front of the desk on the left, on the camera side. Free '
+   'floor between the camera and the desk. Nobody in the room. ' + ANIME),
  'M04_gabinet_z_boku': (['referencje/'], ['referencje/M04_gabinet_wolna_droga.jpg', M + 'M04_UW_GABINET_DABROWSKIEGO_widok_W.jpg'], '1708x960',
    'The SAME office as in the input images, a new camera position: the camera stands at the bookshelf wall and looks across the '
    'room towards the blackboard wall, at chest height, static. The wooden desk stands in the middle of the frame seen from its '
