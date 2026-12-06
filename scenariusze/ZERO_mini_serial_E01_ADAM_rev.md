@@ -1,6 +1,6 @@
 ZERO -- SERIAL
 ODCINEK 1: ADAM
-Format: ok. 60 minut (w tym czołówka i Scena 15)
+Format: ok. 60 minut (w tym czołówka i scena 19)
 Gatunek: Sci-Fi / Dramat społeczny
 Autor koncepcji: Maciej Sieracki
 
@@ -13,8 +13,8 @@ TOR A -- TERAŹNIEJSZOŚĆ: Warszawa i Oslo, T−14 do T0 (epilog: T+8).
 Ciepłe barwy. Żyjące miasto. Ludzie, którzy jeszcze nie wiedzą.
 Trzy wątki równoległe: Marta i Karolina (PSE, dom),
 Aga Bryk (szpital, pierwsze przypadki), media (eskalacja).
-Widz dowiaduje się, że Aga jest córką Very, w bloku P2 ("Mamma!");
-potwierdzają to P3 i scena 8.
+Widz dowiaduje się, że Aga jest córką Very, w scenie 7 (blok P2) ("Mamma!");
+potwierdzają to scena 10 (blok P3) i scena 9.
 
 TOR B -- PRZESZŁOŚĆ: Warszawa, lata wcześniej.
 Pełne sceny z historii Very i Dąbrowskiego -- nie przebitki,
@@ -27,7 +27,7 @@ niż dzisiejsza Warszawa.
 Zakończenie (ECHO-111): Zero Day (T0) kończy się Agą, która porównuje
 dwie sekwencje ("To niemożliwe."), i Verą patrzącą na własne dłonie.
 W Zero Day jest tylko jeden czarny ekran -- na samym końcu montażu.
-Potem scena 15 (T+8, statek widmo) i koniec odcinka.
+Potem scena 19 (T+8, statek widmo) i koniec odcinka.
 
 
 OBSADA -- ODCINEK 1
@@ -40,7 +40,7 @@ OBSADA -- ODCINEK 1
                              Twórczyni wirusa Y. Tylko ona wie.
   Dr Aga Bryk z d. Strand    34 lata. Doktor chorób zakaźnych, Szpital Bielański.
                              Żona Pawła. Matka dwóch córek. Córka Very.
-                             Widz dowiaduje się tego w bloku P2.
+                             Widz dowiaduje się tego w scenie 7 (blok P2).
   Dr Paweł Bryk              38 lat. Chirurg, Szpital Bielański. Mąż Agi.
                              Umiera w T0 o 4:14.
   Tomek Wiśniewski           35 lat. Podwładny Marty w PSE.
@@ -50,24 +50,24 @@ OBSADA -- ODCINEK 1
 
   EPIZODY (ECHO-111)
   Piotr Kowalski             Mąż Marty, astronauta Ares IV. Nie pojawia się
-                             w kadrze; jego imię pada w scenie 6.
-  Pielęgniarka Joanna        Szpital Bielański (sceny 4, 13).
-  Beata                      Dyspozytorka PSE (scena 11).
-  Marcin                     Technik PSE w terenie, tylko głos przez radio (scena 5).
-  Dyżurna PSE                (scena 6).
-  Agnieszka, Ela             Dyspozytorki PSE przejmujące stanowiska (scena 11).
+                             w kadrze; jego imię pada w scenie 8.
+  Pielęgniarka Joanna        Szpital Bielański (sceny 4, 17).
+  Beata                      Dyspozytorka PSE (scena 15).
+  Marcin                     Technik PSE w terenie, tylko głos przez radio (scena 6).
+  Dyżurna PSE                (scena 8).
+  Agnieszka, Ela             Dyspozytorki PSE przejmujące stanowiska (scena 15).
   Pacjent                    Ok. 45 lat, pierwszy przypadek (scena 4).
   Studenci Pawła             Dwie studentki i student (scena 4).
-  Lekarz z Berlina           Wideokonferencja (scena 7).
+  Lekarz z Berlina           Wideokonferencja (scena 11).
   Prezenterka                Wstawki medialne (T−10, T−1).
   Epidemiolog                Wstawka T−5.
   Premier                    Wstawka T−1.
   Wicepremier Wolska         Wstawka T−1 (stoi za premierem).
   Rzeczniczka WHO            Zero Day.
   Pracownica ESA             Zero Day (Darmstadt).
-  Studentka                  Blok P1 (wskazuje Verze drogę).
-  Mała Aga                   4-5 lat, blok P2.
-  Doktorantka                Ok. 27 lat, blok P3.
+  Studentka                  Scena 5 (blok P1) (wskazuje Verze drogę).
+  Mała Aga                   4-5 lat, scena 7 (blok P2).
+  Doktorantka                Ok. 27 lat, scena 10 (blok P3).
 
 
 NOTA JĘZYKOWA
@@ -76,7 +76,7 @@ Vera mówi po polsku przez cały E01 -- z wyraźnym norweskim akcentem.
 Nauczyła się przez lata w Warszawie. W scenach przeszłości jej polski
 jest mniej płynny (jest młodsza, uczy się). W scenach teraźniejszości
 (Oslo) mówi do siebie po norwesku -- napisy polskie
-(wyjątek: szept w scenie 3 bez napisów, ECHO-109).
+(wyjątek: szept w scenie 1 bez napisów, ECHO-109).
 Z Agą rozmawiały po norwesku -- ale w E01 nie ma ich wspólnej sceny.
 
 
@@ -91,16 +91,23 @@ Napisy czasu w filmie: tylko "T−N" (np. "T−14"), znak minus, bez słowa
 Drzwi pokazujemy na wprost. Klamka po prawej: otwiera LEWĄ ręką,
 zamyka PRAWĄ. Klamka po lewej: otwiera PRAWĄ, zamyka LEWĄ.
 Drzwi nie zamykają się same.
-Kolejność odcinka (ECHO-108, ECHO-111 -- czas T zawsze maleje):
-czołówka -> SCENA 3 (T−14) -> SCENA 1 -> SCENA 2 -> wstawka T−10
--> SCENA 4 (T−9) -> blok P1 -> SCENA 5 (T−9) -> blok P2 -> SCENA 6 (T−9)
--> SCENA 8 (T−8) -> wstawka T−7 -> blok P3 -> SCENA 7 (T−7)
--> SCENA 9 (T−6) -> wstawka T−5 -> blok P4 -> SCENA 10 (T−5)
--> SCENA 11 (T−4) -> SCENA 12 (T−1) -> wstawka T−1 -> SCENA 13 (T0)
--> SCENA 14 Zero Day (T0) -> SCENA 15 (T+8).
+Kolejność odcinka (ECHO-108, ECHO-111 -- czas T zawsze maleje).
+NUMERACJA SCEN = KOLEJNOŚĆ W FILMIE (ECHO-123); bloki przeszłości liczą się
+jako sceny, wstawki medialne nie mają numeru; w nawiasie dawny numer:
+SCENA 0 czołówka -> SCENA 1 Oslo (T−14; dawniej 3) -> SCENA 2 Nowy Świat
+(dawniej 1) -> SCENA 3 PSE (dawniej 2) -> wstawka T−10 -> SCENA 4 szpital
+(T−9) -> SCENA 5 Vera, przeszłość (dawniej blok P1) -> SCENA 6 PSE (T−9;
+dawniej 5) -> SCENA 7 przeszłość (dawniej blok P2) -> SCENA 8 (T−9; dawniej 6)
+-> SCENA 9 (T−8; dawniej 8) -> wstawka T−7 -> SCENA 10 przeszłość (dawniej
+blok P3) -> SCENA 11 (T−7; dawniej 7) -> SCENA 12 (T−6; dawniej 9) ->
+wstawka T−5 -> SCENA 13 przeszłość (dawniej blok P4) -> SCENA 14 (T−5;
+dawniej 10) -> SCENA 15 (T−4; dawniej 11) -> SCENA 16 (T−1; dawniej 12) ->
+wstawka T−1 -> SCENA 17 (T0; dawniej 13) -> SCENA 18 Zero Day (T0; dawniej
+14) -> SCENA 19 statek widmo (T+8; dawniej 15).
 Bloki przeszłości: napisy liczone od teraźniejszości
 (40, 29, 15 i 12 lat wcześniej).
-Numery scen zostają bez zmian (pliki produkcyjne się do nich odwołują).
+Foldery robocze, karty i oznaczenia ujęć (UJ…) mają DAWNE numery --
+przejście nowy <-> dawny numer: docs/produkcja/NUMERACJA_SCEN_E01.md (ECHO-123).
 ZASADA (właściciel 2026-12-06, ECHO-111): przy rozbieżności prawdą jest
 obecny film -- scenariusz dopasowujemy do filmu (z pytaniem kontrolnym ABC,
 jeśli zmiana jest istotna). Czasy scen 0-4 = czasy w filmie.
@@ -109,7 +116,7 @@ jeśli zmiana jest istotna). Czasy scen 0-4 = czasy w filmie.
 ---
 
 
-SCENA 0 -- CZOŁÓWKA  [CZAS: 35 s]
+SCENA 0 -- CZOŁÓWKA  [dawniej: SCENA 0]  [CZAS: 35 s]
 
   Bez dialogów i bez lektora. Tło miejskie, fortepian, cichy pad.
   Napisy tylko jako osobne plansze (nigdy w generatorze wideo).
@@ -153,7 +160,7 @@ ZERO i ADAM nigdy nie są razem na ekranie.
 ---
 
 
-SCENA 3  [CZAS: 44,5 s]
+SCENA 1  [dawniej: SCENA 3]  [CZAS: 44,5 s]
 INT. LABORATORIUM BIOSAFETY LEVEL 4, OSLO -- TERAŹNIEJSZOŚĆ
 T−14
 
@@ -235,7 +242,7 @@ Jest pusta.
   Dźwięk: cisza (bez tła i wentylacji), szept, dwa szelesty karteczki.
 
 
-SCENA 1  [CZAS: 1:16,5]
+SCENA 2  [dawniej: SCENA 1]  [CZAS: 1:16,5]
 EXT./INT. WARSZAWA -- RANEK, ZWYKŁY DZIEŃ
 
   Muzyka: ciepła, ambientowa, miejska. Żadnego niepokoju.
@@ -349,7 +356,7 @@ Nikt nie znika z kadru -- są widoczni do ostatniej klatki.
   Wersja filmu: v19 (kwestie pod zmierzony ruch ust).
 
 
-SCENA 2  [CZAS: 1:02,2]
+SCENA 3  [dawniej: SCENA 2]  [CZAS: 1:02,2]
 INT. CENTRUM DYSPOZYTORSKIE PSE, WARSZAWA -- TO SAMO RANO
 
   Sala pełna ludzi, ekranów, rozmów. W KADRZE: prawie wszystkie
@@ -483,7 +490,7 @@ Prezenterka przechodzi do następnego tematu.
 Gospodarka. Wybory lokalne w Austrii. Normalność.
 
 
-SCENA 4  [CZAS: 1:12,5]
+SCENA 4  [dawniej: SCENA 4]  [CZAS: 1:12,5]
 INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH -- RANEK
 T−9
 
@@ -618,7 +625,7 @@ BLOK PRZESZŁOŚCI (1) -- WARSZAWA, 40 LAT WCZEŚNIEJ
 ---
 
 
-SCENA P1  [CZAS: ok. 4 min]
+SCENA 5  [dawniej: blok P1]  [CZAS: ok. 4 min]
 INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO -- PRZESZŁOŚĆ
 (VERA MA 24 LATA)
 
@@ -693,7 +700,7 @@ Siada przy biurku. Vera siada naprzeciwko. Wyjmuje notatnik.
 Zaczynają.
 
 
-SCENA 5  [CZAS: ok. 2 min]
+SCENA 6  [dawniej: SCENA 5]  [CZAS: ok. 2 min]
 INT. CENTRUM PSE -- POPOŁUDNIE
 T−9
 
@@ -751,7 +758,7 @@ BLOK PRZESZŁOŚCI (2) -- WARSZAWA, 29 LAT WCZEŚNIEJ
 ---
 
 
-SCENA P2  [CZAS: ok. 4 min]
+SCENA 7  [dawniej: blok P2]  [CZAS: ok. 4 min]
 INT. LABORATORIUM UW / MIESZKANIE -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 35 LAT)
 
@@ -855,7 +862,7 @@ z łyżką w ręce. Zwykła scena. Zupełnie zwykła.
 Koniec bloku przeszłości.
 
 
-SCENA 6  [CZAS: ok. 2 min]
+SCENA 8  [dawniej: SCENA 6]  [CZAS: ok. 2 min]
 INT. CENTRUM PSE -- POPOŁUDNIE
 T−9
 
@@ -915,7 +922,7 @@ gdzie leży żółta teczka.
 Potem wraca do pracy.
 
 
-SCENA 8  [CZAS: ok. 1,5 min]
+SCENA 9  [dawniej: SCENA 8]  [CZAS: ok. 1,5 min]
 INT. MIESZKANIE VERY, OSLO -- WIECZÓR
 T−8
 
@@ -969,7 +976,7 @@ BLOK PRZESZŁOŚCI (3) -- WARSZAWA, ZDRADA
 ---
 
 
-SCENA P3  [CZAS: ok. 5 min]
+SCENA 10  [dawniej: blok P3]  [CZAS: ok. 5 min]
 INT. KORYTARZ WYDZIAŁU / GABINET / MIESZKANIE -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 49 LAT)
 
@@ -1123,7 +1130,7 @@ do dwóch pudełek i jednej walizki.
 Koniec bloku przeszłości.
 
 
-SCENA 7  [CZAS: ok. 3 min]
+SCENA 11  [dawniej: SCENA 7]  [CZAS: ok. 3 min]
 INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH -- WIECZÓR
 T−7
 
@@ -1164,7 +1171,7 @@ Jej twarz -- skupienie lekarki. Ale pod spodem coś jeszcze.
 Coś, czego widz jeszcze nie potrafi nazwać.
 
 
-SCENA 9  [CZAS: ok. 3 min]
+SCENA 12  [dawniej: SCENA 9]  [CZAS: ok. 3 min]
 INT. SALON MARTY -- WIECZÓR
 T−6
 
@@ -1241,7 +1248,7 @@ BLOK PRZESZŁOŚCI (4) -- KRADZIEŻ BADAŃ
 ---
 
 
-SCENA P4  [CZAS: ok. 3,5 min]
+SCENA 13  [dawniej: blok P4]  [CZAS: ok. 3,5 min]
 INT. GABINET W OSLO / MIESZKANIE W OSLO -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 52 LATA)
 
@@ -1302,7 +1309,7 @@ Kamera zostaje na tym słowie.
 Koniec bloku przeszłości.
 
 
-SCENA 10  [CZAS: ok. 2,5 min]
+SCENA 14  [dawniej: SCENA 10]  [CZAS: ok. 2,5 min]
 INT. POKÓJ KAROLINY -- POPOŁUDNIE
 T−5
 
@@ -1332,7 +1339,7 @@ Siada z powrotem na podłodze.
 Sweter w ramionach. Okno. Niebo. Cisza.
 
 
-SCENA 11  [CZAS: ok. 3,5 min]
+SCENA 15  [dawniej: SCENA 11]  [CZAS: ok. 3,5 min]
 INT. CENTRUM PSE -- RANEK
 T−4
 
@@ -1375,7 +1382,7 @@ Marta sprawdza telefon przez sekundę -- instynkt.
 Chowa go z powrotem. To nie jest moment na instynkty.
 
 
-SCENA 12  [CZAS: ok. 5 min]
+SCENA 16  [dawniej: SCENA 12]  [CZAS: ok. 5 min]
 INT. SZPITAL BIELAŃSKI, OIT -- NOC
 T−1
 
@@ -1450,7 +1457,7 @@ Kamera ani razu nie trafia na jej twarz z bliska.
 Ale stoi tam. Patrzy.
 
 
-SCENA 13  [CZAS: ok. 2 min]
+SCENA 17  [dawniej: SCENA 13]  [CZAS: ok. 2 min]
 INT. SZPITAL BIELAŃSKI, KORYTARZ -- ŚWIT
 T0
 
@@ -1486,7 +1493,7 @@ Widz widzi jej plecy, jak idzie korytarzem.
 Nie odwraca się.
 
 
-SCENA 14 -- ZERO DAY  [CZAS: ok. 4 min]
+SCENA 18 -- ZERO DAY  [dawniej: SCENA 14]  [CZAS: ok. 4 min]
 MONTAŻ -- T0
 
   Muzyka: narasta od zera. Smyczki, cisza, smyczki.
@@ -1555,7 +1562,7 @@ Patrzy na własne dłonie.
 
 Czarny ekran.
 
-SCENA 15 -- STATEK WIDMO  [CZAS: ok. 1,5 min]
+SCENA 19 -- STATEK WIDMO  [dawniej: SCENA 15]  [CZAS: ok. 1,5 min]
 EXT. BAŁTYK / POKŁAD GAZOWCA LNG -- ŚWIT
 T+8
 
