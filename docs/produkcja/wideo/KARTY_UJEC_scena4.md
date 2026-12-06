@@ -448,3 +448,11 @@ husband]”). 3 próby: v3 odrzucona (śmiech + powtórzenie „wiem o tym, wiem
 `media/scena4/audio/dialogi/E01-S04-004_Wiem_o_tym_z_usmiechem.wav` (0–1,45 s); mowa 0,24–1,22 s.
 **Okno ust UJ5-06: 1,50–2,48** (mowa netto 0,98 s). W podglądzie: „Kochana jesteś.” do 19,62, „Wiem o tym.” 20,32–21,28
 (przerwa 0,70 s, STT). Poprzednie przycięcie przeniesione do `media/archiwum_robocze/scena4/`. Reszta audio przyjęta.
+
+**Zmiana tekstu (właściciel 2026-12-06): E01-S04-004 „Wiem o tym.” → „Ty też.”** (odpowiedź Agi na „Kochana jesteś.”,
+z uśmiechem, żona do męża; „Wiem o tym.” oklepane i powtarzało „Wiem.” z S04-002). Nagranie ElevenLabs (ten sam głos
+Agi, eleven_v4, tag „[warmly, smiling, affectionate, a wife to her husband, softly]”), 3 próby: v1 i v2 odrzucone
+(powtórzenie „Ty też. Ty też.”), v3 użyta, +6 dB do poziomu innych kwestii Agi. Plik
+`media/scena4/audio/dialogi/E01-S04-004_Ty_tez.wav` (0–1,0 s), mowa 0,06–0,80 s (netto 0,74 s).
+**Okno ust UJ5-06: 1,50–2,24.** Prompt UJ5-06: „says {Ty też.} — two very short words, mouth moves only about 0.7 s”.
+W podglądzie: „Kochana jesteś.” do 19,62, „Ty też.” 20,30–21,06 (przerwa 0,68 s, STT). Nagrania „Wiem o tym” → archiwum.
