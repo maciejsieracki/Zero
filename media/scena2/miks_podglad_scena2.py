@@ -31,14 +31,17 @@ U = {
     'G': (0, 5.0, 31.29, [(os.path.join(EF, 'S2_teczka_papiery.mp3'), 0.35, 2.84, False)]),
     'H': (0, 5.0, 36.29, [(os.path.join(EF, 'S2_szafa_zamkniecie.mp3'), 0.1, 2.90, False),
                           (os.path.join(EF, 'S2_raport_podanie.mp3'), 0.6, 3.95, False)]),
-    'I': (1.0, 8.4, 41.29, [(os.path.join(MC, 'S2_MARTA_I_sluchaj.mp3'), 0.67, 1.60, 'marta')]),
-    'J': (0.5, 5.5, 49.69, [(os.path.join(HI, '031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3'), 0.67, 0.20, True),
+    # I: nowa kwestia Marty (ECHO-111 12A, take3, ECHO-120): klip S2-I_aga.mp4 = S2-I od 1,0 s, 0-3,75 s zwolnione x1,3
+    # (ruch ust 1,75-3,6 s -> 2,28-4,68 s) + 3,75-4,25 s bez zmian; mowa od 2,28 s (plik: mowa od 0,11 s)
+    'I': (0, 5.375, 41.29, [(os.path.join(MC, 'S2_MARTA_I_aga.mp3'), 0.67, 2.17, 'marta')]),
+    'J': (0.5, 5.5, 46.665, [(os.path.join(HI, '031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3'), 0.67, 0.20, True),
                             (os.path.join(MC, 'S2_MARTA_J_niewazne.mp3'), 0.67, 1.90, 'marta')]),
-    'L': (0, 10.0, 55.19, [(os.path.join(MED, 'dzwieki_dodatkowe/S2_krzeslo.mp3'), 0.6, 5.35, False)]),
+    'L': (0, 10.0, 52.165, [(os.path.join(MED, 'dzwieki_dodatkowe/S2_krzeslo.mp3'), 0.6, 5.35, False)]),
 }
 
 # przytrzymanie ostatniej klatki (s), gdy kwestia jest dluzsza niz ruch ust w klipie
-EXT = {'I': 0.4}
+EXT = {}  # wczesniej {'I': 0.4} dla starej, dlugiej kwestii
+SRC = {'I': 'S2-I_aga.mp4'}  # klip zrodlowy inny niz S2-{k}.mp4
 
 
 def run(c):
@@ -47,7 +50,7 @@ def run(c):
 
 parts = []
 for k, (zap, dl, t0, ev) in U.items():
-    v = os.path.join(H, 'wideo', f'S2-{k}.mp4')
+    v = os.path.join(H, 'wideo', SRC.get(k, f'S2-{k}.mp4'))
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(zap), '-i', v, '-stream_loop', '2', '-i', TLO]
     fc = [f'[1:a]atrim={t0}:{t0 + dl},asetpts=PTS-STARTPTS,volume=1.8' + (',afade=t=in:d=0.6' if k == 'A' else '') + (f',afade=t=out:st={dl - 1.5}:d=1.5' if k == list(U)[-1] else '') + '[bg]']
     labs = ['[bg]']
