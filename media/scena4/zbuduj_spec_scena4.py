@@ -54,6 +54,16 @@ clips = [
   'professional, not taking her eyes off his neck, says in Polish {Kiedy pojawiła się wysypka?} From 3.10 to the end her '
   'mouth is closed. Joanna looks at Aga, ready to answer, mouth closed the whole clip. The patient lies still, eyes half '
   'closed, mouth closed. Nobody touches the patient. Nobody changes place. ' + LIP + PHYS + THREE},
+ {'id': 'UJ5-09', 'duration_s': 10, 'first_frame': K + 'UJ5-09_start.jpg', 'speaks': True,
+  'body': 'The first frame is given as an image: keep EXACTLY that room, camera, framing, furniture, light, the FULL-LENGTH '
+  'bed and the three people in their places for the whole clip. ' + STATIC + ROOM + AGA + JOANNA + PAC + ONE +
+  'Aga (LEFT side of the bed, light blue gloves) and Joanna (RIGHT side of the bed, by the window) stand facing each '
+  'other across the bed and stay exactly where they are; nobody walks, nobody changes side. Second by second: 0-1.50 s '
+  'Joanna looks at Aga with a serious face, hands clasped, nobody speaks; Aga turns her head to look at Joanna. Speaking '
+  'window 1.50 to 8.20: JOANNA calmly and factually says in Polish {Wczoraj wieczór. Doktor Bryk — mamy podobny przypadek '
+  'w sali ósmej. I jeden na izbie przyjęć od rana.} around 4-5 s she glances briefly to the LEFT towards the door and '
+  'back to Aga. Aga listens, mouth closed the whole clip. 8.20-10.0 s silence, both look at each other, mouths closed. '
+  'The patient lies still, eyes half closed, mouth closed. Nobody touches the patient. ' + LIP + PHYS + THREE},
  {'id': 'UJ5-01', 'duration_s': 4,
   'images': [P + 'AGA_dzis34_tyl.jpg', M6 + 'glowny.jpg'],
   'body': 'Image 1 is Aga seen from behind, Image 2 is the exact hospital ward corridor (keep its walls, doors, windows, '
