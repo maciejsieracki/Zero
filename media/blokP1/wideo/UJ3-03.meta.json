@@ -1,0 +1,86 @@
+{
+  "id": "UJ3-03",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 6,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "fd78b9c4785bc5b5bb2137f6fde5a21669641709155b9eb8f82bfec55d96949a",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. Medium close shot of the STUDENT ALONE, front three-quarter view, she looks to the LEFT of the frame (at Vera, who is off-screen on the left). Behind her the corridor wall with the windows, slightly out of focus. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The student (about 20) exactly as in her reference: brown hair in a ponytail with a fringe, light grey sweater with a white collar, blue jeans; a folder and notebooks under her RIGHT arm. Second by second: 0-1.3 s she stands and thinks, mouth closed. Speaking window 1.50 to 4.13: friendly and helpful she says in Polish {Drugie piętro, w lewo, ostatnie drzwi.}; at about 1.6 s she raises her LEFT hand and points up and to the left of the frame, at the words \"w lewo\" she waves her hand to the left, at the words \"ostatnie drzwi\" her hand points forward. 4.2-5.0 s she lowers her hand. 5.0-6.0 s a small smile, she stands still, mouth closed. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY ONE person in the frame: the student. No shoulder, head or arm of anybody else in the foreground. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<450167 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<485467 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<496971 znakow>"
+        },
+        "role": "reference_image"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 6,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/STUDENTKA_P1_20_3_4_lewo.jpg",
+      "sha256": "e203bce6eaff9852d04f2d82076176f58452f860877b9c0767c96761ad41d01e",
+      "bytes": 337607
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/STUDENTKA_P1_20_glowny.jpg",
+      "sha256": "d9f855395ac99a7633254376f3168f12e51de3f114ecc9f10bac5ba860590d04",
+      "bytes": 364083
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_widok_W.jpg",
+      "sha256": "b4a63e9a10947a1d32c3b32b0d3768b6af7a4af865bbf345d8108292a8b75fcc",
+      "bytes": 372711
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.403515,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T23:04:31Z",
+  "task_id": "cgt-20261207070433-egslp",
+  "api_created_at": 1796598275,
+  "api_updated_at": 1796598317,
+  "api_seed": 33984,
+  "api_duration": 6,
+  "api_fps": 24,
+  "video_file": "UJ3-03.mp4",
+  "video_sha256": "7dac445c8ceefd5ec677ce0514365f80d0cab6292de9a0dcdc6104a59e2ea4fc",
+  "completion_tokens": 58045,
+  "actual_usd": 0.406315,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T23:05:29Z"
+}

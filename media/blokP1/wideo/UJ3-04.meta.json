@@ -1,0 +1,86 @@
+{
+  "id": "UJ3-04",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 7,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "9c5a545a247872ef256d173cd48b385b3b8b41fe0c07f0c97117902464503695",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. Close shot of VERA ALONE from the chest up, three-quarter view, she looks to the RIGHT of the frame; behind her the corridor wall with wooden doors, out of focus. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Vera (24) exactly as in her reference: long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes; a LARGE dark backpack on BOTH shoulders. From the first frame she holds the UNFOLDED paper map with both hands at chest height (the edge of the map at the bottom of the frame); the backpack straps are visible on her shoulders. Second by second: 0-1.3 s she looks to the right and nods once. Speaking window 1.50 to 2.50: neutral and polite, she says in Polish {Dziękuję bardzo.} 2.5-4.3 s a short polite smile, mouth closed. 4.3-5.0 s her eyes follow somebody walking away to the right (nobody else is visible). 5.0-6.5 s looking down at the map she folds it in half with both hands. 6.5-7.0 s she holds the folded map in her LEFT hand. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY ONE person in the frame: Vera. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAAA8AAAAasCAIAA...<2728011 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<492731 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<418907 znakow>"
+        },
+        "role": "reference_image"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 7,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/referencje/VERA_P1_24_plecak.jpg",
+      "sha256": "09d1d27638607bbeb076a51e6143df5465dc401b4c882913da7debcda2738c22",
+      "bytes": 2045989
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/VERA_P1_24_3_4_prawo.jpg",
+      "sha256": "db38b3b34ce5813f89e4ac7ab10fbc905fba5ae9c8a211674525c910dab669fe",
+      "bytes": 369531
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_widok_E.jpg",
+      "sha256": "d1ec142a2be26243c69ab9eef218a19f90b3741f261800fa1ecc0f61b6c1e4f2",
+      "bytes": 314163
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.470768,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T23:04:31Z",
+  "task_id": "cgt-20261207070433-nsfy1",
+  "api_created_at": 1796598275,
+  "api_updated_at": 1796598320,
+  "api_seed": 7016,
+  "api_duration": 7,
+  "api_fps": 24,
+  "video_file": "UJ3-04.mp4",
+  "video_sha256": "8f66d58123989511d9e087f5ed315a3bb815a6bf1103dc55ad4e42fdb130d4cf",
+  "completion_tokens": 67652,
+  "actual_usd": 0.473564,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T23:05:30Z"
+}
