@@ -1,0 +1,73 @@
+{
+  "id": "UJ3-01",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "16:9",
+  "duration": 4,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "reference",
+  "spec_hash": "415be3c8edc38b39dda3267bb765a6306977398e2880f57157cd3baea0d3a218",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. Wide shot of the corridor, camera low at eye height, looking along the corridor; the camera slowly travels forward behind Vera (gentle follow, no shake). University faculty corridor exactly as in the corridor reference: a long corridor with WINDOWS along the whole LEFT wall and radiators under them, wooden office doors along the RIGHT wall, free floor without any furniture. Vera (24) exactly as in her reference: long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes; a LARGE dark backpack on BOTH shoulders. Far in the background two or three students walk in both directions along the RIGHT half of the corridor, small and out of focus; NONE of them has light blonde hair, so there is only ONE Vera. Second by second: 0-1.0 s the middle of the corridor is empty, then Vera enters the frame from the LOWER LEFT edge with her back to the camera and walks calmly (she does not run) along the middle of the corridor. 1.0-3.0 s she keeps walking, holding an unfolded paper city map with BOTH hands in front of her; she raises her eyes and looks around once to the left (windows) and once to the right (doors). 3.0-4.0 s she slows down, seen from the waist up from behind and in three-quarter view, standing in the LEFT half of the frame, the map in both hands, the backpack on both shoulders. Nobody speaks. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<284755 znakow>"
+        },
+        "role": "reference_image"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6/oKSlACE...<594431 znakow>"
+        },
+        "role": "reference_image"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "16:9",
+    "duration": 4,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/postacie/VERA_P1_24_tyl.jpg",
+      "sha256": "0ba98b1fb6de6d6354a8966fd8f9c69628148bfc4b65157d5fe985fcdc76f174",
+      "bytes": 213548
+    },
+    {
+      "role": "reference_image",
+      "path": "/home/user/Zero/media/blokP1/../referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_glowny.jpg",
+      "sha256": "b620d55ff9f5f46ca5f0b8a4203787fb74f1ad0c3c8ae930639c30e6286e2220",
+      "bytes": 445804
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.26901,
+  "status": "succeeded",
+  "submitted_at": "2026-12-06T22:22:27Z",
+  "task_id": "cgt-20261207062229-pp3r0",
+  "api_created_at": 1796595749,
+  "api_updated_at": 1796595787,
+  "api_seed": 73163,
+  "api_duration": 4,
+  "api_fps": 24,
+  "video_file": "UJ3-01.mp4",
+  "video_sha256": "61653f0988f8d0fef36aaf7ecbfc05bdaa347fd434874abec3ccb5304276ab09",
+  "completion_tokens": 38830,
+  "actual_usd": 0.27181,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-06T22:23:13Z"
+}
