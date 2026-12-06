@@ -31,20 +31,20 @@ J = {
    'green desk chair, pushed in; in front of the desk on the LEFT side the wooden guest chair, pushed in. On the desk: messy '
    'papers and folders. The blackboard with chalk diagrams (no readable letters) on the back wall, part of the window at the '
    'RIGHT edge. ' + ROOMFREE + 'Nobody in the room. ' + ANIME),
- 'UJ3-10_start': (['klatki/'], ['referencje/M04_gabinet_wolna_droga.jpg', P + 'DABROWSKI_P1_30_glowny.jpg', 'referencje/VERA_P1_24_plecak.jpg', M + 'M04_UW_GABINET_DABROWSKIEGO_widok_S.jpg'], '1708x960',
-   'The SAME office (first input image for the room, fourth input image shows the door wall). Wide static shot from the window '
-   'side of the room looking towards the door: the wooden door on the RIGHT part of the frame, the bookshelves along the wall, '
-   'the end of the desk with the wooden guest chair visible in the foreground on the left. The door is OPEN inwards into the '
-   'room. ' + VERA + 'She stands IN the doorway, facing into the room, holding a folded paper map in her LEFT hand. ' + DAB +
-   'He stands one step inside the room next to the door, turned towards the desk, holding a white coffee mug in his RIGHT hand. '
-   + ROOMFREE + 'EXACTLY TWO people, each once, both feet on the floor. ' + ANIME),
+ 'UJ3-10_start': (['klatki/'], ['referencje/M04_gabinet_z_boku.jpg', 'referencje/VERA_P1_24_plecak.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
+   'Edit the FIRST image: keep EXACTLY that office, camera, framing, light and furniture (door on the LEFT wall, blackboard on '
+   'the back wall, desk in the middle seen from its end, wooden guest chair on the LEFT side of the desk, green desk chair on the '
+   'RIGHT side of the desk, window at the RIGHT edge). Changes: the door on the LEFT is OPEN inwards into the room. ' + VERA +
+   'She stands IN the open doorway on the left, facing into the room, a folded paper map in her LEFT hand. ' + DAB + 'He stands '
+   'one step inside the room near the door, on the free floor between the door and the desk, turned towards the desk, holding '
+   'a white coffee mug in his RIGHT hand at chest height. Nothing else changes. EXACTLY TWO people, each once, feet on the floor. ' + ANIME),
  'UJ3-10_koniec': (['klatki/'], ['klatki/UJ3-10_start.jpg'], '1708x960',
-   'Edit the image: keep EXACTLY the same office, camera, framing, light and furniture. Changes: the door is now fully CLOSED. '
-   'Vera (same woman, same backpack on both shoulders, folded map in her LEFT hand) now stands on the free floor about one and a '
-   'half metres in front of the desk next to the wooden guest chair, looking around the room with a small smile. Dabrowski '
-   '(same man) now stands BEHIND the desk next to the green desk chair, facing the room; the white coffee mug stands on the '
-   'right corner of the desk; his hands are empty. Nobody stands at the door. EXACTLY TWO people, each once, both feet on the '
-   'floor, nobody inside or on the furniture. ' + ANIME),
+   'Edit the image: keep EXACTLY the same office, camera, framing, light and furniture. Changes: the door on the LEFT is now fully '
+   'CLOSED. Vera (same woman, same backpack on both shoulders, folded map in her LEFT hand) stands on the free floor next to the '
+   'wooden guest chair on the LEFT side of the desk, facing RIGHT, looking around with a small smile. Dabrowski (same man) stands '
+   'on the RIGHT side of the desk next to the green desk chair (between the desk and the window), facing LEFT; the white coffee '
+   'mug stands on the desk corner nearest the window; his hands are empty. Nobody at the door. EXACTLY TWO people, each once, '
+   'feet on the floor, nobody inside or on the furniture. ' + ANIME),
  'UJ3-19_start': (['klatki/'], ['referencje/M04_gabinet_z_boku.jpg', 'referencje/VERA_P1_24_plecak.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY that office, camera, framing, light and furniture. Add two people. ' + VERA + 'She stands '
    'on the LEFT, in front of the desk next to the wooden guest chair (the chair is still pushed in), facing RIGHT, a folded paper '

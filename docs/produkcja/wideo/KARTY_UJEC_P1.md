@@ -35,6 +35,18 @@ okno, przed nim biurko w poprzek pokoju; za biurkiem (od strony okna) zielone kr
 książkami. Na podłodze stosy książek i papierów. **Wolna droga** (do przygotowania na referencji, sek. 5): od drzwi
 wzdłuż regałów do prawego końca biurka i za biurko; oraz od drzwi do krzesła gościa przed biurkiem.
 
+**Gabinet — JEDEN układ i DWIE kamery (ECHO-128, właściciel: „na każdym ujęciu krzesła, biurko oraz okno jest w innym miejscu … powinno być ujednolicone”).**
+Plan z góry: `media/blokP1/plansze/S5_plan_gabinetu.jpg`. Okno na ścianie północnej; za biurkiem, plecami do okna, zielony fotel
+Dąbrowskiego (za fotelem ZAWSZE okno, nigdy regał); biurko w poprzek pokoju przed oknem; krzesło gościa przed biurkiem od strony
+drzwi, z lewej; tablica na lewej ścianie; regały na prawej ścianie; drzwi w ścianie południowej przy regałach.
+- **K1 — od drzwi** (`media/blokP1/referencje/M04_gabinet_wolna_droga.jpg`): okno na wprost, tablica z lewej, regały z prawej.
+  Zbliżenia Dąbrowskiego (UJ3-11, -13, -15, -17, -18): w tle okno.
+- **K2 — z boku, od regałów** (`media/blokP1/referencje/M04_gabinet_z_boku.jpg`): tablica na wprost, drzwi z LEWEJ, okno z PRAWEJ;
+  krzesło gościa z lewej strony biurka, zielony fotel z prawej. Dwójki i ruch: UJ3-10, -16, -19, -20. Zbliżenia Very (UJ3-12, -14):
+  w tle drzwi/ściana południowa, nieostro.
+- Inne położenia kamery w gabinecie są ZAKAZANE. Kontrola każdego obrazu i ujęcia przed pokazaniem: porównać z planem (okno,
+  fotel, krzesło gościa, drzwi, tablica, regały).
+
 **Oś akcji P1:** Vera zawsze po LEWEJ stronie kadru i patrzy w prawo; studentka i Dąbrowski zawsze po PRAWEJ i patrzą
 w lewo (gdy są z Verą w jednym kadrze albo gdy w zbliżeniu patrzą na nią). Vera idzie korytarzem od lewej do prawej.
 
