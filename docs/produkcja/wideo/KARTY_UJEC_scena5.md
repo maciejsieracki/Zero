@@ -98,8 +98,8 @@ chair, desk, keyboard and phones are solid, her hands never pass through them”
 - **Kadr:** plan ogólny sali z wysokości stojącego człowieka, od strony szklanych drzwi (`M02_PSE_SALA_PL_popoludnie`);
   kamera statyczna (ROZP L440). Telebim z zieloną mapą w głębi na środku, okna z prawej.
 - **Start:** Marta siedzi przy biurku w drugim rzędzie, w PRAWEJ połowie kadru, widziana z tyłu w 3/4 (`MARTA_38_tyl`),
-  przodem do monitorów i telebimu, słuchawki na głowie; prawa dłoń na myszy. W głębi 2–3 nieostrych operatorów siedzi
-  przy dalszych biurkach. Szklane drzwi na prawym pierwszym planie ZAMKNIĘTE.
+  przodem do monitorów i telebimu, słuchawki na głowie; prawa dłoń na myszy. Sala PRAWIE PEŁNA (ECHO-122): operatorzy
+  siedzą przy niemal każdym biurku, dalsi nieostrzy; wolne są tylko biurka tuż obok Marty. Szklane drzwi na prawym pierwszym planie ZAMKNIĘTE.
 - **Sekunda po sekundzie:** 0–1,5 wszyscy pracują spokojnie, nikt nie wstaje; Marta patrzy w lewy monitor; 1,5–3,0
   przesuwa wzrok z lewego monitora na prawy (lekki obrót głowy, widać zarys policzka); 3,0–4,0 nieruchomieje, jakby
   zaczęła słuchać (prawa dłoń zostaje na myszy).

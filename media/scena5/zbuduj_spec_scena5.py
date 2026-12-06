@@ -14,8 +14,11 @@ MARTA = ('Marta (38) exactly as in her reference, seen from behind in three-quar
          'loose bun with a few loose strands, loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under '
          'it, dark straight trousers; she wears BLACK over-ear headphones with a boom microphone on the RIGHT side of her face. ')
 STATIC = 'STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. '
-EXTRAS = ('In the background two or three operators sit far away at distant desks, small and slightly out of focus, '
-          'working calmly; NONE of them has dark hair in a bun or a dark graphite jacket, so there is only ONE Marta. ')
+# ECHO-122: sala prawie pelna (wlasciciel: "a" -- jak uwaga do sc. 2, ECHO-114); obok Marty wolne miejsca (zblizenia w UJ7-02..15)
+EXTRAS = ('The room is ALMOST FULL: operators sit at nearly every desk in all rows, men and women of different ages in '
+          'shirts, sweaters and light jackets, all seated and working calmly, the farther ones slightly out of focus; only '
+          'the desks directly to the left and right of Marta are empty. NONE of the operators has dark hair in a low bun or '
+          'a dark graphite jacket, so there is only ONE Marta. ')
 PHYS = ('PHYSICAL RULE: desks, chairs, walls and the door are solid; nobody stands up, walks, enters or leaves; nobody '
         'passes through furniture or another person. Every person has exactly ONE head, two arms and two legs. ')
 END = ('No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers '
