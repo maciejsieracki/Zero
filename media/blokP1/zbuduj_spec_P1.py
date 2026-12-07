@@ -353,6 +353,26 @@ clips = [
   'notebook and starts writing with a pen. Quiet work, nobody speaks, all mouths closed. The door stays closed, the mug '
   'stays on the desk. ' + PHYS + 'EXACTLY TWO people, each appears ONCE.'},
 ]
+# ECHO-142: drzwi na korytarzu z matowa szybka, klamka (DZWIGNIA) po prawej, bez tablicy korkowej; klamka nigdy nie zmienia ksztaltu
+DRZWI_KORYTARZ = ('All office doors in the corridor are the SAME plain dark brown wooden doors with ONE small frosted glass '
+  'window in the upper part, hinges on the LEFT edge and a dark metal LEVER handle (a horizontal bar) on the RIGHT edge; '
+  'NO cork board, NO papers, NO stickers, NO signs on any door. ')
+KLAMKA = ('The door handle is a dark metal LEVER handle (a straight horizontal bar) on BOTH sides of the door for the WHOLE '
+  'clip; it NEVER turns into a round knob, never changes shape, size or colour, and stays on the same edge of the leaf. ')
+def _klon(src, nowe_id, **zm):
+    c = dict(next(x for x in clips if x['id'] == src)); c['id'] = nowe_id; c.pop('images', None) if 'first_frame' in zm else None
+    dop = zm.pop('dopisek', ''); c.update(zm); c['body'] = c['body'] + ' ' + dop; clips.append(c)
+_klon('UJ3-01', 'UJ3-01_v2', first_frame=K + 'UJ3-01_start_v3.jpg',
+      dopisek='The first frame is given as an image: keep EXACTLY that corridor, its doors, windows and light. ' + DRZWI_KORYTARZ)
+_klon('UJ3-04', 'UJ3-04_v2', first_frame=K + 'UJ3-04_start_v4.jpg',
+      dopisek='The first frame is given as an image: keep EXACTLY that framing, Vera and the doors behind her. ' + DRZWI_KORYTARZ)
+_klon('UJ3-05', 'UJ3-05_v2', first_frame=K + 'UJ3-05_start_v2.jpg', last_frame=K + 'UJ3-05_koniec_v2.jpg',
+      dopisek='The first and the last frame are given as images: keep EXACTLY that corridor, the FOUR identical doors and the '
+      'light; the clip ends exactly on the last frame. ' + DRZWI_KORYTARZ + 'Vera knocks on the FIRST door from the RIGHT '
+      '(the fourth, last door) - she walks past the other three doors. In her LEFT hand the FOLDED map hangs down. ' + KLAMKA)
+_klon('UJ3-06-07_v2', 'UJ3-06-07_v3', first_frame=K + 'UJ3-06-07_start_v3.jpg',
+      dopisek='The door leaf has ONE small frosted glass window in its upper part, which moves together with the leaf. ' + KLAMKA)
+
 out = []
 for c in clips:
     out.append({'model': 'dreamina-seedance-2-5-flash-261115', 'style': 'ANIME', 'resolution': '480p', 'ratio': '16:9',
@@ -362,6 +382,7 @@ for c in clips:
                 **({'references': {'images': c['images']}} if 'images' in c else {}),
                 **({k: c[k] for k in ('first_frame', 'last_frame') if k in c}),
                 **({'ratio': 'adaptive'} if 'first_frame' in c else {})})
+
 json.dump({'version': 1, 'project': 'ZERO', 'comment': 'Blok P1 (Vera, UW, przeszlosc): zbuduj_spec_P1.py z KARTY_UJEC_P1.md',
            'clips': out}, open(os.path.join(H, 'spec_P1_flash480.json'), 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'klipow,', sum(c['duration_s'] for c in out), 's')
