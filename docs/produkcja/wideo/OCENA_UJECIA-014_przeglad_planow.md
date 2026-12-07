@@ -117,3 +117,112 @@ kartach nie ma ujęć TV, więc ich brak jest uzasadniony. Wynik: **OK**.
   Dopisać w A0.1 „poza wyjątkiem z A0.2”.
 - **N9 (T−7, T−5, scena10):** reguła „liczba widocznych dłoni = 2” przy telefonie Karoliny nie wynika z ECHO-182 (ta
   decyzja dotyczy liczby kartek). Oznaczyć jako PROPOZYCJĘ, a nie jako decyzję.
+
+---
+
+# Runda 2 (commit `ec41104`)
+
+Data: 2026-12-07. Koszt 0: grep i lokalny pomiar `ffmpeg`. Allowlista zachowana: zmieniono 12 plików, wszystkie
+z zakresu tematu (karty niegotowe, przegląd, dwie analizy).
+
+**Werdykt rundy 2: PASS.** Uwagi N1–N9 zamknięte. Sek. 9 obu analiz jest zgodna ze scenariuszem, specyfikacją głosów,
+checklistą WY i logiem kredytów. Dwie drobne uwagi R2-a i R2-b nie blokują pracy.
+
+## R2.1 Uwagi N1–N9
+
+| Nr | Sprawdzenie | Wynik |
+|---|---|---|
+| N1 | `KARTY_UJEC_P2/P3/P4` A0.1 „Epoka”: każda karta podaje tylko swoją epokę (29 / 15 / 12 lat), a za błąd uznaje inne epoki. Grep „about 15 years ago” itp. w kartach P nie znajduje już sprzeczności | zamknięte |
+| N2 | Karta scena6 A0.2 i analiza sceny 8 (decyzja 5) wskazują ten sam plik `…_v1_CS05.mp3`. Kształt muzyki: 30 % od S06-001 w UJ9-02 (ECHO-173) | zamknięte |
+| N3 | PRZEGLAD: pyt. 3 i 5 przeniesione do nowej sek. 6 „Rzeczy już rozstrzygnięte”. Tam: Q25, ECHO-189, ECHO-111 7A, Q18 B. ECHO-202 cytowane: PRZEGLAD 3×, analiza sceny 7 4×, analiza sceny 8 5×. Karta scena10: muzyka podana jako „decyzja podjęta” | zamknięte |
+| N4 | `KARTY_UJEC_scena14`: stare wpisy czerni UJ22-13 (tabela sek. 0 i tabela ciągłości) oznaczone jako nieaktualne [ECHO-111 9A] | zamknięte |
+| N5 | PRZEGLAD sek. 1: osobno ECHO-123 (numeracja) i ECHO-157 („następna” pozycja) | zamknięte |
+| N6 | Pauza S06-006 = 2,94–3,60 w karcie (A0.3) i w analizie. W analizie nie ma już wartości 3,01 | zamknięte |
+| N7 | scena13 „T0 (litera T i cyfra 0, bez znaku)”, scena15 „T+8 (znak plus)”. Grep „U+2212” w kartach scena13–15 nic nie zwraca. W scenie 14 napis czasu był opisany tylko jako pytanie, więc nie dotyczy | zamknięte |
+| N8 | A0.1 „Muzyka” w scena14 i scena15 ma dopisek „poza wyjątkiem z A0.2” | zamknięte |
+| N9 | „Dwie dłonie” w T−7 oznaczone jako PROPOZYCJA. W T−5 i scena10 tej reguły nigdy nie było (grep), więc nic tam nie zmieniono | zamknięte |
+
+## R2.2 Sek. 9 „Lista nagrań do sesji dograń”
+
+### (a) Teksty wg scenariusza
+
+Sprawdziłem 7 kwestii, wszystkie są dosłownie zgodne z `ZERO_mini_serial_E01_ADAM_rev.md`:
+
+| Kwestia | Linia scenariusza |
+|---|---|
+| P2-005 | L1284 |
+| P2-008 | L1296 |
+| P2-012 | L1326 |
+| P2-013 | L1329 |
+| P2-016 | L1340 |
+| S06-001 | L1366 |
+| S06-006 | L1392–1393, z „Z Piotrem też.” |
+
+Teksty dla generatora są identyczne z `spec_tts_E01_brakujace.json`. Jedyna różnica jest zamierzona: w S06-006 dopisano
+„Z Piotrem też.” i zapis fonetyczny.
+
+### (b) Głosy
+
+Arkusz A04 przypisuje profile postaciom: GL-03 Marta, GL-04 Tomek, GL-05 Vera, GL-06 Dąbrowski, DR-03 dyżurna.
+Konkretne głosy generatora pochodzą ze specyfikacji TTS. Identyfikatory zgadzają się z listą w
+`E01_elevenlabs_instrukcja.md`:
+
+| Postać | Głos | Identyfikator |
+|---|---|---|
+| Vera | Luiza | `C8ZVS…` |
+| Dąbrowski | Matt | `jGk1s…` |
+| Marta | Alicja | `ldzFb…` |
+| dyżurna | Ania | `F4S1Q…` |
+| mała Aga | Kinga | — |
+
+**R2-a (drobne):** nazwy głosów pochodzą ze specyfikacji TTS, nie z A04 (A04 zawiera profile, nie nazwy). Warto to
+dopisać w źródle.
+
+### (c) Wymowa
+
+- S06-006: „Ares cztery”, „Esa”, z wariantem „E-S-A” do testu. Zgodne z WY-02.
+- P2-002 (grupa C): „er-es jeden siedem dziewięć dziewięć dziewięć cztery pięć” = rs1799945. Zgodne z WY-02.
+- WHO (WY-01) w tych kwestiach nie występuje.
+
+### (d) Przelicznik kredytów
+
+Log `WHO_T10_koszt_log.json` podaje 82 kredyty za 165 znaków (długość tekstu sprawdziłem: 165). To daje 0,497 kredytu na
+znak. Liczby znaków przeliczyłem skryptem:
+
+| Pozycja | Znaki | Kredyty |
+|---|---|---|
+| Scena 7, grupa B | 357 | 178 |
+| Scena 7, grupa C (Dąbrowski: 9 kwestii, 695 znaków ze spec) | 883 | 438 |
+| Scena 8, grupa A | 113 | 56 |
+| Scena 8, grupa B | 214 | 106 |
+| Scena 8, grupa C | 24 | 12 |
+
+Kwota obowiązkowa ok. 56 kredytów i ok. 340 kredytów razem z warunkowymi (178 + 162) są policzone poprawnie.
+
+**R2-b (drobne):** według pola `uwaga_licznik` w logu 82 kredyty obejmują też 3 krótkie kontrolne zamiany mowy na tekst.
+Przelicznik 0,5 kredytu na znak jest więc górnym oszacowaniem, co jest bezpieczne.
+
+### (e) Ucięcia: pomiar własny
+
+Pomiar: mono 48 kHz, szczyt w ostatnich 30 ms i w ostatniej ramce 10 ms. Dla porównania kwestie zakończone naturalnie:
+S06-004 ma −66,5 / −72,6 dBFS, P2-001 ma −37,4 dBFS.
+
+| Kwestia | Szczyt w ostatnich 30 ms [dBFS] | Szczyt w ostatnich 10 ms [dBFS] | > −35 dB w ostatnich 30 ms? | Ocena |
+|---|---|---|---|---|
+| E01-S06-003 „Kiedy?” | −17,5 | −17,5 | tak | **ucięta: plik kończy się w pełnej mowie, bez wybrzmienia** |
+| E01-P2-012 „…serii trzeciej?” | −15,4 | −15,4 | tak | **ucięta: pełna mowa w ostatniej ramce** |
+| E01-P2-008 „…od wielu lat.” | −24,1 | −24,8 | tak | **ucięta: brak wybrzmienia** |
+| E01-P2-016 „…że idziemy.” | −20,2 | −27,9 | tak | **ucięta: brak wybrzmienia** |
+| E01-P2-005 „…niezwykłe?” | −27,0 | −31,6 | tak | prawdopodobnie ucięta: zanik zaczęty, mowa nadal > −35 dB |
+| E01-S06-001 „…Numer trzy.” | −24,7 | −34,6 | tak | na granicy: zanik prawie do −35 dB w ostatniej ramce |
+| E01-P2-013 „…segregatorem.” | −18,4 | −39,9 | tak | raczej przycięta ciasno: ostatnia ramka już poniżej progu |
+| E01-S06-002 „…słucham.” | −31,9 | −44,7 | tak | raczej przycięta ciasno: ostatnia ramka poniżej progu |
+
+Wniosek:
+- Według kryterium koordynatora (obwiednia > −35 dB w ostatnich 30 ms) wszystkie 8 plików kończą się w trakcie mowy.
+- Bez wybrzmienia są **S06-003, P2-012, P2-008 i P2-016**. W ostatniej ramce 10 ms mają ponad −30 dBFS, więc ucięcie
+  jest praktycznie pewne.
+- **P2-005 i S06-001** są prawdopodobnie ucięte.
+- **P2-013 i S06-002** schodzą w ostatniej ramce poniżej progu. Może to być ciasne przycięcie bez utraty słowa.
+- Ustawienie ich jako „warunkowych, po odsłuchu” jest prawidłowe. Pomiar wystarcza, żeby te cztery pierwsze kwestie
+  uznać za faktycznie ucięte.
