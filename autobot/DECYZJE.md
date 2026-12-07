@@ -500,3 +500,17 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   tonacja, długość); generowanie tylko, gdy żaden istniejący utwór nie pasuje — z uzasadnieniem w opisie muzyki.
 - Zastosowanie: ECHO-178 (scena 4, sala pacjenta) realizowane z istniejącego materiału (faktura smyczków TM-03
   z OIT jako pierwszy wybór), 0 kredytów; limit 1 200 kredytów z ECHO-178 nieużywany.
+
+## ECHO-180 (2026-12-07) — Q23 A: wideo sceny 6; kontrola czasów dialogów przed nagraniami
+
+- Cytat: „jak dla mnie jest okej, możesz nagrać wszystkie sceny, zobaczymy jak to wyjdzie, będziemy poprawiać na
+  bieżąco. Pamiętaj też o dobrym dobraniu dźwięku, muzyki oraz dialogi, żeby się pokrywały z tym, […] co mówi.
+  Sprawdź jeszcze czy na pewno masz do dialogów, które już mamy, dobrze policzone w instrukcjach dla agenta czasy,
+  żeby nic się nam nie rozeszło.”
+- Q23 = A: klatki sceny 6 zaakceptowane; generujemy wideo sceny 6 (ok. 6,50 USD, twardy limit 7,00 USD), potem
+  montaż z dialogiem, efektami (krzesło, kurtka) i muzyką 50/30/50.
+- Wymóg przed każdym nagraniem: czasy w instrukcjach/kartach ujęć sprawdzone względem rzeczywistych plików audio
+  dialogów (długości kwestii, okna ust, długości klipów); rozbieżność > 40 ms = poprawka przed generowaniem.
+- ODCZYT ORKIESTRATORA: „wszystkie sceny” = zgoda na nagrywanie kolejnych scen w kolejności filmu (ECHO-157,
+  ECHO-169). Koszt pozostałych scen nie był podany — przed ich generowaniem podaję koszt łączny (pytanie Q24);
+  teraz startuje tylko scena 6 (koszt znany) i bezpłatny audyt czasów wszystkich dialogów + wycena reszty.
