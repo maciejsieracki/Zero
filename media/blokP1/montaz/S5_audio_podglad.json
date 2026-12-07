@@ -291,14 +291,21 @@
    "opis": "krzeslo goscia odsuwane",
    "plik": "media/dzwieki_dodatkowe/S2_krzeslo.mp3",
    "ujecie": "UJ3-19",
-   "zdarzenie_s": 125.0
+   "zdarzenie_s": 124.7
   },
   {
    "rodzaj": "efekt",
    "opis": "krzeslo goscia siadanie",
    "plik": "media/dzwieki_dodatkowe/S2_krzeslo.mp3",
    "ujecie": "UJ3-19",
-   "zdarzenie_s": 126.0
+   "zdarzenie_s": 126.3
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "krzeslo goscia dosuwanie",
+   "plik": "media/dzwieki_dodatkowe/S2_krzeslo.mp3",
+   "ujecie": "UJ3-19",
+   "zdarzenie_s": 126.9
   },
   {
    "rodzaj": "efekt",

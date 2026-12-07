@@ -149,3 +149,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Vera STOI w każdym ujęciu do UJ3-19 (tam pierwszy raz siada). Dąbrowski siedzi w UJ3-13/15/16/17 i patrzy na nią LEKKO W GÓRĘ; w UJ3-18 stoi („on wstał, niech już tak będzie”), mówi „zaczynamy” i siada.
 - UJ3-18: Vera stoi przy pustym krześle gościa; krzesło nie znika.
 - Najpierw klatki do akceptacji, potem wideo. Nic nie generujemy bez zgody i kwoty.
+
+## ECHO-139 (2026-12-07) — Scena 5, UJ3-19/20: fotelik gościa z podłokietnikami
+- Krzesło gościa w gabinecie to drewniany fotelik z DWOMA podłokietnikami (jak w UJ3-18) — w każdym ujęciu.
+- UJ3-19: Vera płynnie odsuwa fotelik, siada MIĘDZY podłokietnikami, potem siedząc dosuwa go do biurka; krzesło nie teleportuje się, nic nie przenika przez oparcia.
+- Zatwierdzone klatki: UJ3-19_start_v2, UJ3-19_koniec_v2. Klipy: UJ3-19_v2 (0,406 USD), UJ3-20_v2 (0,339 USD); klatki 2 × ~0,04 USD.

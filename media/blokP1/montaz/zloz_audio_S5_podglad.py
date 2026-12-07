@@ -40,8 +40,9 @@ EF=[('pukniecie 1',K+'pukniecie.wav',0.0,'UJ3-05',3.6,0.5),('pukniecie 2',K+'puk
     ('szelest papierow 2',E2+'S2_teczka_papiery.mp3',0.77,'UJ3-11',1.4,0.3),
     ('krzeslo Dabrowskiego',D+'S2_krzeslo.mp3',0.45,'UJ3-18',4.4,0.5),
     ('plecak o podloge',K+'plecak.wav',0.0,'UJ3-19',1.3,0.45),
-    ('krzeslo goscia odsuwane',D+'S2_krzeslo.mp3',0.45,'UJ3-19',2.0,0.45),
-    ('krzeslo goscia siadanie',D+'S2_krzeslo.mp3',0.45,'UJ3-19',3.0,0.45),
+    ('krzeslo goscia odsuwane',D+'S2_krzeslo.mp3',0.45,'UJ3-19',1.7,0.45),  # ECHO-139: UJ3-19_v2 przesuwa fotelik 1.6-2.9 s
+    ('krzeslo goscia siadanie',D+'S2_krzeslo.mp3',0.45,'UJ3-19',3.3,0.45),
+    ('krzeslo goscia dosuwanie',D+'S2_krzeslo.mp3',0.45,'UJ3-19',3.9,0.3),
     ('notatnik na blacie',K+'notatnik.wav',0.0,'UJ3-19',5.5,0.4),
     ('kartki na blacie',E2+'S2_teczka_papiery.mp3',0.77,'UJ3-20',0.5,0.25),
     ('dlugopis',K+'dlugopis.wav',0.0,'UJ3-20',1.5,0.25)]
