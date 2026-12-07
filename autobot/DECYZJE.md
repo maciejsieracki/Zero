@@ -399,3 +399,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   rozwijane ani miksowane do czasu produkcji tych scen.
 - Korekta orkiestratora: wcześniejsze zlecenia (ECHO-159, ECHO-166) wygenerowały muzykę na zapas — błąd kolejności
   względem tej zasady; nowych utworów do przodu nie zlecam.
+
+## ECHO-170 (2026-12-07) — Najpierw poprawne klatki sceny 6
+
+- Cytat: „Najpierw do sceny sześć przygotuj mi poprawne zdjęcia.”
+- ODCZYT ORKIESTRATORA: Q15 = B (przed wideo poprawki klatek). Kryterium poprawności = ECHO-167 zastosowane do
+  sceny 6: na każdej klatce każde widoczne krzesło przy biurku zajęte przez pracującego operatora, wolne tylko jedno
+  ustalone miejsce (biurko obok Marty, nieobecna koleżanka — ECHO-160); nikt nie stoi; geografia wg rund 1–5.
+  Zgoda na edycję: ok. 0,04 USD/obraz, twardy limit 1,00 USD. Wideo (ok. 6,50 USD) dopiero po akceptacji nowego
+  arkusza. Do sprostowania jednym zdaniem.
