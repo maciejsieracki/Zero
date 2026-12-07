@@ -1,0 +1,492 @@
+{
+ "opis": "Pomiar ruchu ust (ROI, roznice klatek minus ROI kontrolny) vs obwiednia mowy, scena 6",
+ "ujecia": [
+  {
+   "ujecie": "UJ7-02",
+   "plik": "UJ7-02_v1.mp4",
+   "roi_ust": [
+    462,
+    500,
+    155,
+    185
+   ],
+   "roi_kontrolny": [
+    462,
+    500,
+    120,
+    150
+   ],
+   "wycinek_K": [
+    0.0,
+    8.9
+   ],
+   "rodzaj": "glos zza kadru / bez mowy - usta maja byc zamkniete",
+   "otwarcie_srednia": 0.144,
+   "otwarcie_maks": 0.469,
+   "otwarcie_maks_K": 3.33,
+   "otwarcie_min": 0.028,
+   "roznice_klatek_maks": 0.17
+  },
+  {
+   "ujecie": "UJ7-03",
+   "plik": "UJ7-03_v1.mp4",
+   "roi_ust": [
+    480,
+    550,
+    140,
+    185
+   ],
+   "roi_kontrolny": [
+    480,
+    550,
+    95,
+    135
+   ],
+   "wycinek_K": [
+    1.0,
+    9.0
+   ],
+   "otwarcie_prog": 0.174,
+   "otwarcie_segmenty_K": [
+    [
+     1.167,
+     5.083
+    ],
+    [
+     7.125,
+     7.375
+    ]
+   ],
+   "mowa_segmenty_K": [
+    [
+     1.5,
+     2.37
+    ],
+    [
+     3.08,
+     4.1
+    ],
+    [
+     4.28,
+     4.32
+    ]
+   ],
+   "mowa_generatora_segmenty_K": [
+    [
+     1.22,
+     3.9
+    ],
+    [
+     6.67,
+     6.7
+    ],
+    [
+     8.21,
+     8.57
+    ],
+    [
+     8.91,
+     8.97
+    ]
+   ],
+   "rodzaj": "Marta mowi w kadrze",
+   "kwestia": "E01-S05-002",
+   "przesuniecie_audio_s": 0.0,
+   "mowa_K": [
+    1.5,
+    4.32
+   ],
+   "opoznienie_korelacja_ms": 958,
+   "korelacja": 0.586,
+   "poczatek_ruchu_ust_K": 1.167,
+   "opoznienie_poczatku_ms": -333,
+   "otwarcie_poza_oknem_maks": 0.263,
+   "otwarcie_w_oknie_srednia": 0.236,
+   "otwarcie_poza_oknem_srednia": 0.114
+  },
+  {
+   "ujecie": "UJ7-05",
+   "plik": "UJ7-05_v1.mp4",
+   "roi_ust": [
+    470,
+    560,
+    230,
+    295
+   ],
+   "roi_kontrolny": [
+    470,
+    560,
+    170,
+    225
+   ],
+   "wycinek_K": [
+    0.5,
+    3.9
+   ],
+   "otwarcie_prog": 0.076,
+   "otwarcie_segmenty_K": [
+    [
+     2.458,
+     2.833
+    ]
+   ],
+   "mowa_segmenty_K": [
+    [
+     1.5,
+     2.18
+    ],
+    [
+     2.7,
+     3.19
+    ]
+   ],
+   "mowa_generatora_segmenty_K": [
+    [
+     2.58,
+     2.96
+    ],
+    [
+     4.11,
+     4.53
+    ]
+   ],
+   "rodzaj": "Marta mowi w kadrze",
+   "kwestia": "E01-S05-003",
+   "przesuniecie_audio_s": 0.0,
+   "mowa_K": [
+    1.5,
+    3.19
+   ],
+   "opoznienie_korelacja_ms": 792,
+   "korelacja": 0.635,
+   "poczatek_ruchu_ust_K": 2.458,
+   "opoznienie_poczatku_ms": 958,
+   "otwarcie_poza_oknem_maks": 0.013,
+   "otwarcie_w_oknie_srednia": 0.046,
+   "otwarcie_poza_oknem_srednia": 0.008
+  },
+  {
+   "ujecie": "UJ7-06",
+   "plik": "UJ7-06_v1.mp4",
+   "roi_ust": [
+    450,
+    505,
+    185,
+    225
+   ],
+   "roi_kontrolny": [
+    450,
+    505,
+    150,
+    182
+   ],
+   "wycinek_K": [
+    1.1,
+    5.5
+   ],
+   "rodzaj": "glos zza kadru / bez mowy - usta maja byc zamkniete",
+   "otwarcie_srednia": 0.413,
+   "otwarcie_maks": 0.827,
+   "otwarcie_maks_K": 4.79,
+   "otwarcie_min": 0.289,
+   "roznice_klatek_maks": 0.66
+  },
+  {
+   "ujecie": "UJ7-07",
+   "plik": "UJ7-07_v1.mp4",
+   "roi_ust": [
+    435,
+    525,
+    270,
+    335
+   ],
+   "roi_kontrolny": [
+    435,
+    525,
+    215,
+    265
+   ],
+   "wycinek_K": [
+    1.1,
+    3.3
+   ],
+   "otwarcie_prog": 0.111,
+   "otwarcie_segmenty_K": [
+    [
+     2.375,
+     2.625
+    ],
+    [
+     2.667,
+     2.917
+    ],
+    [
+     3.042,
+     3.25
+    ]
+   ],
+   "mowa_segmenty_K": [
+    [
+     1.51,
+     2.66
+    ]
+   ],
+   "mowa_generatora_segmenty_K": [
+    [
+     2.52,
+     3.38
+    ]
+   ],
+   "rodzaj": "Marta mowi w kadrze",
+   "kwestia": "E01-S05-005",
+   "przesuniecie_audio_s": 0.0,
+   "mowa_K": [
+    1.51,
+    2.66
+   ],
+   "opoznienie_korelacja_ms": 792,
+   "korelacja": 0.854,
+   "poczatek_ruchu_ust_K": 2.375,
+   "opoznienie_poczatku_ms": 865,
+   "otwarcie_poza_oknem_maks": 0.148,
+   "otwarcie_w_oknie_srednia": 0.072,
+   "otwarcie_poza_oknem_srednia": 0.087
+  },
+  {
+   "ujecie": "UJ7-08",
+   "plik": "UJ7-08_v1.mp4",
+   "roi_ust": [
+    460,
+    520,
+    185,
+    225
+   ],
+   "roi_kontrolny": [
+    460,
+    520,
+    150,
+    182
+   ],
+   "wycinek_K": [
+    1.1,
+    8.0
+   ],
+   "rodzaj": "glos zza kadru / bez mowy - usta maja byc zamkniete",
+   "otwarcie_srednia": 0.044,
+   "otwarcie_maks": 0.153,
+   "otwarcie_maks_K": 7.88,
+   "otwarcie_min": 0.006,
+   "roznice_klatek_maks": 3.77
+  },
+  {
+   "ujecie": "UJ7-09-10",
+   "plik": "UJ7-09-10_v1.mp4",
+   "roi_ust": [
+    505,
+    625,
+    270,
+    335
+   ],
+   "roi_kontrolny": [
+    505,
+    625,
+    215,
+    265
+   ],
+   "wycinek_K": [
+    1.0,
+    6.8
+   ],
+   "otwarcie_prog": 0.069,
+   "otwarcie_segmenty_K": [
+    [
+     4.875,
+     5.333
+    ],
+    [
+     6.25,
+     6.375
+    ],
+    [
+     6.625,
+     6.875
+    ]
+   ],
+   "mowa_segmenty_K": [
+    [
+     4.5,
+     4.91
+    ],
+    [
+     5.48,
+     6.16
+    ]
+   ],
+   "mowa_generatora_segmenty_K": [
+    [
+     4.98,
+     5.38
+    ],
+    [
+     6.36,
+     6.89
+    ]
+   ],
+   "rodzaj": "Marta mowi w kadrze",
+   "kwestia": "E01-S05-007",
+   "przesuniecie_audio_s": 0.0,
+   "mowa_K": [
+    4.5,
+    6.16
+   ],
+   "opoznienie_korelacja_ms": 708,
+   "korelacja": 0.528,
+   "poczatek_ruchu_ust_K": 4.875,
+   "opoznienie_poczatku_ms": 375,
+   "otwarcie_poza_oknem_maks": 0.13,
+   "otwarcie_w_oknie_srednia": 0.033,
+   "otwarcie_poza_oknem_srednia": 0.016
+  },
+  {
+   "ujecie": "UJ7-11",
+   "plik": "UJ7-11_v1.mp4",
+   "roi_ust": [
+    465,
+    510,
+    100,
+    128
+   ],
+   "roi_kontrolny": [
+    465,
+    510,
+    72,
+    98
+   ],
+   "wycinek_K": [
+    1.1,
+    6.3
+   ],
+   "rodzaj": "glos zza kadru / bez mowy - usta maja byc zamkniete",
+   "otwarcie_srednia": 0.123,
+   "otwarcie_maks": 0.128,
+   "otwarcie_maks_K": 4.67,
+   "otwarcie_min": 0.107,
+   "roznice_klatek_maks": 1.84
+  },
+  {
+   "ujecie": "UJ7-12",
+   "plik": "UJ7-12_v1.mp4",
+   "roi_ust": [
+    475,
+    565,
+    235,
+    290
+   ],
+   "roi_kontrolny": [
+    475,
+    565,
+    180,
+    230
+   ],
+   "wycinek_K": [
+    1.1,
+    9.0
+   ],
+   "otwarcie_prog": 0.238,
+   "otwarcie_segmenty_K": [
+    [
+     1.458,
+     1.708
+    ],
+    [
+     2.625,
+     2.708
+    ],
+    [
+     2.917,
+     3.208
+    ],
+    [
+     3.542,
+     3.625
+    ],
+    [
+     3.75,
+     3.792
+    ]
+   ],
+   "mowa_segmenty_K": [
+    [
+     1.51,
+     2.04
+    ],
+    [
+     2.44,
+     3.69
+    ],
+    [
+     4.44,
+     5.48
+    ]
+   ],
+   "mowa_generatora_segmenty_K": [
+    [
+     1.51,
+     1.81
+    ],
+    [
+     2.74,
+     3.94
+    ],
+    [
+     4.88,
+     5.86
+    ],
+    [
+     7.9,
+     7.93
+    ]
+   ],
+   "rodzaj": "Marta mowi w kadrze",
+   "kwestia": "E01-S05-009",
+   "przesuniecie_audio_s": 0.0,
+   "mowa_K": [
+    1.51,
+    5.48
+   ],
+   "opoznienie_korelacja_ms": 167,
+   "korelacja": 0.361,
+   "poczatek_ruchu_ust_K": 1.458,
+   "opoznienie_poczatku_ms": -52,
+   "otwarcie_poza_oknem_maks": 0.223,
+   "otwarcie_w_oknie_srednia": 0.208,
+   "otwarcie_poza_oknem_srednia": 0.184
+  },
+  {
+   "ujecie": "UJ7-13",
+   "plik": "UJ7-13_v1.mp4",
+   "roi_ust": [
+    520,
+    560,
+    115,
+    145
+   ],
+   "roi_kontrolny": [
+    520,
+    560,
+    88,
+    112
+   ],
+   "wycinek_K": [
+    1.0,
+    4.0
+   ],
+   "rodzaj": "glos zza kadru / bez mowy - usta maja byc zamkniete",
+   "otwarcie_srednia": 0.045,
+   "otwarcie_maks": 0.05,
+   "otwarcie_maks_K": 3.21,
+   "otwarcie_min": 0.037,
+   "roznice_klatek_maks": 0.25
+  }
+ ]
+}

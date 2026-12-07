@@ -1,0 +1,186 @@
+{
+ "opis": "Kontrola synchronizacji ust w GOTOWYM filmie sceny 6 v1 (ZERO-E01-S6-WIDEO-007). Bez kosztu.",
+ "film": "media/scena5/montaz/SCENA6_v1_bez_muzyki.mp4",
+ "ujecia": [
+  {
+   "ujecie": "UJ7-02",
+   "rodzaj": "glos zza kadru albo bez mowy: usta zamkniete",
+   "otwarcie_maks": 0.467,
+   "otwarcie_mediana": 0.073,
+   "otwarcie_p95": 0.363
+  },
+  {
+   "ujecie": "UJ7-03",
+   "kwestia": "E01-S05-002",
+   "rodzaj": "Marta mowi w kadrze",
+   "segmenty": [
+    {
+     "mowa_S": [
+      13.4,
+      14.27
+     ],
+     "usta_od_S": 13.458,
+     "przesuniecie_ms": 58,
+     "kontrast": 0.103
+    },
+    {
+     "mowa_S": [
+      14.633,
+      15.653
+     ],
+     "usta_od_S": 14.667,
+     "przesuniecie_ms": 34,
+     "kontrast": 0.114
+    }
+   ],
+   "przesuniecie_poczatku_kwestii_ms": 58,
+   "opoznienie_korelacja_ms": -42,
+   "korelacja": 0.698,
+   "wynik": "OK"
+  },
+  {
+   "ujecie": "UJ7-05",
+   "kwestia": "E01-S05-003",
+   "rodzaj": "Marta mowi w kadrze",
+   "segmenty": [
+    {
+     "mowa_S": [
+      25.9,
+      26.58
+     ],
+     "usta_od_S": 25.917,
+     "przesuniecie_ms": 17,
+     "kontrast": 0.134
+    },
+    {
+     "mowa_S": [
+      27.45,
+      27.94
+     ],
+     "usta_od_S": 27.5,
+     "przesuniecie_ms": 50,
+     "kontrast": 0.051
+    }
+   ],
+   "przesuniecie_poczatku_kwestii_ms": 17,
+   "opoznienie_korelacja_ms": -167,
+   "korelacja": 0.616,
+   "wynik": "OK"
+  },
+  {
+   "ujecie": "UJ7-06",
+   "rodzaj": "glos zza kadru albo bez mowy: usta zamkniete",
+   "otwarcie_maks": 0.828,
+   "otwarcie_mediana": 0.324,
+   "otwarcie_p95": 0.807
+  },
+  {
+   "ujecie": "UJ7-07",
+   "kwestia": "E01-S05-005",
+   "rodzaj": "Marta mowi w kadrze",
+   "segmenty": [
+    {
+     "mowa_S": [
+      33.11,
+      34.26
+     ],
+     "usta_od_S": 33.167,
+     "przesuniecie_ms": 57,
+     "kontrast": 0.173
+    }
+   ],
+   "przesuniecie_poczatku_kwestii_ms": 57,
+   "opoznienie_korelacja_ms": -208,
+   "korelacja": 0.839,
+   "wynik": "OK"
+  },
+  {
+   "ujecie": "UJ7-08",
+   "rodzaj": "glos zza kadru albo bez mowy: usta zamkniete",
+   "otwarcie_maks": 0.049,
+   "otwarcie_mediana": 0.036,
+   "otwarcie_p95": 0.048
+  },
+  {
+   "ujecie": "UJ7-09/10",
+   "kwestia": "E01-S05-007",
+   "rodzaj": "Marta mowi w kadrze",
+   "segmenty": [
+    {
+     "mowa_S": [
+      45.3,
+      45.71
+     ],
+     "usta_od_S": 45.25,
+     "przesuniecie_ms": -50,
+     "kontrast": 0.083
+    },
+    {
+     "mowa_S": [
+      46.68,
+      47.36
+     ],
+     "usta_od_S": 46.667,
+     "przesuniecie_ms": -13,
+     "kontrast": 0.122
+    }
+   ],
+   "przesuniecie_poczatku_kwestii_ms": -50,
+   "opoznienie_korelacja_ms": -42,
+   "korelacja": 0.801,
+   "wynik": "OK"
+  },
+  {
+   "ujecie": "UJ7-11",
+   "rodzaj": "glos zza kadru albo bez mowy: usta zamkniete",
+   "otwarcie_maks": 0.129,
+   "otwarcie_mediana": 0.124,
+   "otwarcie_p95": 0.128
+  },
+  {
+   "ujecie": "UJ7-12",
+   "kwestia": "E01-S05-009",
+   "rodzaj": "Marta mowi w kadrze",
+   "segmenty": [
+    {
+     "mowa_S": [
+      53.21,
+      53.74
+     ],
+     "usta_od_S": 53.167,
+     "przesuniecie_ms": -43,
+     "kontrast": 0.112
+    },
+    {
+     "mowa_S": [
+      54.307,
+      55.557
+     ],
+     "usta_od_S": 54.333,
+     "przesuniecie_ms": 26,
+     "kontrast": 0.109
+    },
+    {
+     "mowa_S": [
+      56.515,
+      57.555
+     ],
+     "usta_od_S": 56.5,
+     "przesuniecie_ms": -15,
+     "kontrast": 0.077
+    }
+   ],
+   "przesuniecie_poczatku_kwestii_ms": -43,
+   "opoznienie_korelacja_ms": -250,
+   "korelacja": 0.765,
+   "wynik": "OK"
+  },
+  {
+   "ujecie": "UJ7-13",
+   "rodzaj": "glos zza kadru albo bez mowy: usta zamkniete",
+   "otwarcie_maks": 0.049,
+   "otwarcie_mediana": 0.046,
+   "otwarcie_p95": 0.049
+  }
+ ]
+}

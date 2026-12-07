@@ -1,0 +1,531 @@
+{
+ "opis": "Scena 6 v1: os montazu (obraz + dzwiek), ZERO-E01-S6-WIDEO-007",
+ "dlugosc_s": 73.7,
+ "fps": 24,
+ "przesuniecia_obrazu_s": {
+  "UJ7-03": -0.333,
+  "UJ7-05": 0.958,
+  "UJ7-07": 0.833,
+  "UJ7-09/10": 0.375
+ },
+ "przesuniete_ciecia_s": {
+  "UJ7-09/10": -0.8
+ },
+ "ujecia": [
+  {
+   "ujecie": "UJ7-01",
+   "plik": "UJ7-01_v1.mp4",
+   "klatka_od": 0,
+   "klatek": 96,
+   "wycinek_obrazu_K": [
+    0.0,
+    4.0
+   ],
+   "przesuniecie_obrazu_s": 0.0,
+   "scena_od_s": 0.0,
+   "scena_do_s": 4.0
+  },
+  {
+   "ujecie": "UJ7-02",
+   "plik": "UJ7-02_v1.mp4",
+   "klatka_od": 0,
+   "klatek": 214,
+   "wycinek_obrazu_K": [
+    0.0,
+    8.917
+   ],
+   "przesuniecie_obrazu_s": 0.0,
+   "scena_od_s": 4.0,
+   "scena_do_s": 12.917
+  },
+  {
+   "ujecie": "UJ7-03",
+   "plik": "UJ7-03_v1.mp4",
+   "klatka_od": 16,
+   "klatek": 192,
+   "wycinek_obrazu_K": [
+    0.667,
+    8.667
+   ],
+   "przesuniecie_obrazu_s": -0.333,
+   "scena_od_s": 12.917,
+   "scena_do_s": 20.917
+  },
+  {
+   "ujecie": "UJ7-04",
+   "plik": "UJ7-04_v1.mp4",
+   "klatka_od": 0,
+   "klatek": 96,
+   "wycinek_obrazu_K": [
+    0.0,
+    4.0
+   ],
+   "przesuniecie_obrazu_s": 0.0,
+   "scena_od_s": 20.917,
+   "scena_do_s": 24.917
+  },
+  {
+   "ujecie": "UJ7-05",
+   "plik": "UJ7-05_v1.mp4",
+   "klatka_od": 35,
+   "klatek": 81,
+   "wycinek_obrazu_K": [
+    1.458,
+    4.833
+   ],
+   "przesuniecie_obrazu_s": 0.958,
+   "scena_od_s": 24.917,
+   "scena_do_s": 28.292
+  },
+  {
+   "ujecie": "UJ7-06",
+   "plik": "UJ7-06_v1.mp4",
+   "klatka_od": 26,
+   "klatek": 106,
+   "wycinek_obrazu_K": [
+    1.083,
+    5.5
+   ],
+   "przesuniecie_obrazu_s": 0.0,
+   "scena_od_s": 28.292,
+   "scena_do_s": 32.708
+  },
+  {
+   "ujecie": "UJ7-07",
+   "plik": "UJ7-07_v1.mp4",
+   "klatka_od": 46,
+   "klatek": 53,
+   "wycinek_obrazu_K": [
+    1.917,
+    4.125
+   ],
+   "przesuniecie_obrazu_s": 0.833,
+   "scena_od_s": 32.708,
+   "scena_do_s": 34.917
+  },
+  {
+   "ujecie": "UJ7-08",
+   "plik": "UJ7-08_v1.mp4",
+   "klatka_od": 26,
+   "klatek": 146,
+   "wycinek_obrazu_K": [
+    1.083,
+    7.167
+   ],
+   "przesuniecie_obrazu_s": 0.0,
+   "scena_od_s": 34.917,
+   "scena_do_s": 41.0
+  },
+  {
+   "ujecie": "UJ7-09/10",
+   "plik": "UJ7-09-10_v1.mp4",
+   "klatka_od": 14,
+   "klatek": 158,
+   "wycinek_obrazu_K": [
+    0.583,
+    7.167
+   ],
+   "przesuniecie_obrazu_s": 0.375,
+   "scena_od_s": 41.0,
+   "scena_do_s": 47.583
+  },
+  {
+   "ujecie": "UJ7-11",
+   "plik": "UJ7-11_v1.mp4",
+   "klatka_od": 26,
+   "klatek": 125,
+   "wycinek_obrazu_K": [
+    1.083,
+    6.292
+   ],
+   "przesuniecie_obrazu_s": 0.0,
+   "scena_od_s": 47.583,
+   "scena_do_s": 52.792
+  },
+  {
+   "ujecie": "UJ7-12",
+   "plik": "UJ7-12_v1.mp4",
+   "klatka_od": 26,
+   "klatek": 190,
+   "wycinek_obrazu_K": [
+    1.083,
+    9.0
+   ],
+   "przesuniecie_obrazu_s": 0.0,
+   "scena_od_s": 52.792,
+   "scena_do_s": 60.708
+  },
+  {
+   "ujecie": "UJ7-13",
+   "plik": "UJ7-13_v1.mp4",
+   "klatka_od": 24,
+   "klatek": 72,
+   "wycinek_obrazu_K": [
+    1.0,
+    4.0
+   ],
+   "przesuniecie_obrazu_s": 0.0,
+   "scena_od_s": 60.708,
+   "scena_do_s": 63.708
+  },
+  {
+   "ujecie": "UJ7-14",
+   "plik": "UJ7-14_v1.mp4",
+   "klatka_od": 0,
+   "klatek": 120,
+   "wycinek_obrazu_K": [
+    0.0,
+    5.0
+   ],
+   "przesuniecie_obrazu_s": 0.0,
+   "scena_od_s": 63.708,
+   "scena_do_s": 68.708
+  },
+  {
+   "ujecie": "UJ7-15",
+   "plik": "UJ7-15_v1.mp4",
+   "klatka_od": 0,
+   "klatek": 120,
+   "wycinek_obrazu_K": [
+    0.0,
+    5.0
+   ],
+   "przesuniecie_obrazu_s": 0.0,
+   "scena_od_s": 68.708,
+   "scena_do_s": 73.708
+  }
+ ],
+ "zdarzenia": [
+  {
+   "rodzaj": "efekt",
+   "opis": "szum radia - wejscie (squelch)",
+   "ujecie": "UJ7-01",
+   "moment_w_klipie_dzwieku_s": 3.55,
+   "start_s": 3.55,
+   "koniec_s": 3.9,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "szum radia pod glosem Marcina",
+   "ujecie": "UJ7-02",
+   "moment_w_klipie_dzwieku_s": 1.25,
+   "start_s": 5.25,
+   "koniec_s": 12.65,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-001",
+   "czesc": 0,
+   "postac": "MARCIN",
+   "ujecie": "UJ7-02",
+   "tekst": "Izolacja wygląda na R-17 jak myśleliśmy. Mogę naprawić ale potrzebuję zgody na odłączenie czasowe.",
+   "plik": "085_1795800180_QBrx0BLJ7UoB64g0G1Pe.mp3",
+   "czas_pliku_od_s": 0.0,
+   "czas_pliku_do_s": 7.158,
+   "start_s": 5.4,
+   "przesuniecie_s": 0.0,
+   "start_pliku_podglad_v2_s": 5.4
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "Marta pisze na klawiaturze (notatka)",
+   "ujecie": "UJ7-02",
+   "moment_w_klipie_dzwieku_s": 3.0,
+   "start_s": 7.0,
+   "koniec_s": 9.5,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "szum radia - koniec (squelch)",
+   "ujecie": "UJ7-02",
+   "moment_w_klipie_dzwieku_s": 8.55,
+   "start_s": 12.55,
+   "koniec_s": 12.8,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-002",
+   "czesc": 0,
+   "postac": "MARTA",
+   "ujecie": "UJ7-03",
+   "tekst": "Daj mi pół godziny. Sprawdzę obciążenie na odcinku.",
+   "plik": "094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3",
+   "czas_pliku_od_s": 0.0,
+   "czas_pliku_do_s": 1.28,
+   "start_s": 13.34,
+   "przesuniecie_s": 0.0,
+   "start_pliku_podglad_v2_s": 13.34
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-002",
+   "czesc": 1,
+   "postac": "MARTA",
+   "ujecie": "UJ7-03",
+   "tekst": "",
+   "plik": "094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3",
+   "czas_pliku_od_s": 1.28,
+   "czas_pliku_do_s": 3.474,
+   "start_s": 14.273,
+   "przesuniecie_s": -0.347,
+   "start_pliku_podglad_v2_s": 13.34
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "sluchawki odlozone na blat",
+   "ujecie": "UJ7-03",
+   "moment_w_klipie_dzwieku_s": 8.208,
+   "start_s": 20.108,
+   "koniec_s": 20.728,
+   "korekta": "kontakt z blatem w klipie 7,875 s (8 kl/s)"
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "wibracja telefonu (ekran sie rozswietla)",
+   "ujecie": "UJ7-04",
+   "moment_w_klipie_dzwieku_s": 1.04,
+   "start_s": 21.94,
+   "koniec_s": 23.4,
+   "korekta": "ekran rozswietla sie w klipie 1,04 s (jasnosc), dlon chwyta ok. 2,5 s"
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-003",
+   "czesc": 0,
+   "postac": "MARTA",
+   "ujecie": "UJ7-05",
+   "tekst": "Hej. Co tam?",
+   "plik": "089_1795800187_ALav1qmrEMc9xwPdiETi.mp3",
+   "czas_pliku_od_s": 0.0,
+   "czas_pliku_do_s": 1.06,
+   "start_s": 25.78,
+   "przesuniecie_s": 0.0,
+   "start_pliku_podglad_v2_s": 25.78
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-003",
+   "czesc": 1,
+   "postac": "MARTA",
+   "ujecie": "UJ7-05",
+   "tekst": "",
+   "plik": "089_1795800187_ALav1qmrEMc9xwPdiETi.mp3",
+   "czas_pliku_od_s": 1.06,
+   "czas_pliku_do_s": 2.116,
+   "start_s": 27.19,
+   "przesuniecie_s": 0.35,
+   "start_pliku_podglad_v2_s": 25.78
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-004",
+   "czesc": 0,
+   "postac": "KAROLINA",
+   "ujecie": "UJ7-06",
+   "tekst": "Mamo, byliśmy z Michałem na tej wystawie o której mówiłam.",
+   "plik": "091_1795800193_B6YCwMNVFJy3ntNMuodw.mp3",
+   "czas_pliku_od_s": 0.0,
+   "czas_pliku_do_s": 3.474,
+   "start_s": 28.58,
+   "przesuniecie_s": 0.0,
+   "start_pliku_podglad_v2_s": 28.58
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "skrzyp krzesla obrotowego - obrot od monitorow (ElevenLabs)",
+   "ujecie": "UJ7-06",
+   "moment_w_klipie_dzwieku_s": 4.7,
+   "start_s": 31.9,
+   "koniec_s": 32.45,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "skrzyp krzesla obrotowego - obrot od monitorow (ElevenLabs)",
+   "ujecie": "UJ7-06",
+   "moment_w_klipie_dzwieku_s": 4.7,
+   "start_s": 31.9,
+   "koniec_s": 32.45,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-005",
+   "czesc": 0,
+   "postac": "MARTA",
+   "ujecie": "UJ7-07",
+   "tekst": "Tej w Zachęcie?",
+   "plik": "079_1795800169_DUj0AFdoXlBRDl2S1HU8.mp3",
+   "czas_pliku_od_s": 0.0,
+   "czas_pliku_do_s": 1.489,
+   "start_s": 33.04,
+   "przesuniecie_s": 0.0,
+   "start_pliku_podglad_v2_s": 33.04
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-006",
+   "czesc": 0,
+   "postac": "KAROLINA",
+   "ujecie": "UJ7-08",
+   "tekst": "Tak. I jest jeden obraz, ten wielki z wodospadem, i Michał powiedział, że mu przypomina tatę.",
+   "plik": "081_1795800170_sxfHPfG3njPSF8gdpicQ.mp3",
+   "czas_pliku_od_s": 0.0,
+   "czas_pliku_do_s": 6.348,
+   "start_s": 35.26,
+   "przesuniecie_s": 0.0,
+   "start_pliku_podglad_v2_s": 35.26
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-007",
+   "czesc": 0,
+   "postac": "MARTA",
+   "ujecie": "UJ7-09/10",
+   "tekst": "I co? Przypomina?",
+   "plik": "093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3",
+   "czas_pliku_od_s": 0.0,
+   "czas_pliku_do_s": 0.78,
+   "start_s": 45.22,
+   "przesuniecie_s": 0.0,
+   "start_pliku_podglad_v2_s": 45.22
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-007",
+   "czesc": 1,
+   "postac": "MARTA",
+   "ujecie": "UJ7-09/10",
+   "tekst": "",
+   "plik": "093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3",
+   "czas_pliku_od_s": 0.78,
+   "czas_pliku_do_s": 2.116,
+   "start_s": 46.4,
+   "przesuniecie_s": 0.4,
+   "start_pliku_podglad_v2_s": 45.22
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-008",
+   "czesc": 0,
+   "postac": "KAROLINA",
+   "ujecie": "UJ7-11",
+   "tekst": "Nie wiem. Może trochę. Mamo -- wszystko dobrze?",
+   "plik": "092_1795800193_u4glfqDuN9gkcoGVnWwf.mp3",
+   "czas_pliku_od_s": 0.46,
+   "czas_pliku_do_s": 5.068,
+   "start_s": 48.0,
+   "przesuniecie_s": 0.0,
+   "start_pliku_podglad_v2_s": 48.0
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-009",
+   "czesc": 0,
+   "postac": "MARTA",
+   "ujecie": "UJ7-12",
+   "tekst": "Tak. Idź oglądać wystawę. Dobranoc kochanie.",
+   "plik": "084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3",
+   "czas_pliku_od_s": 0.0,
+   "czas_pliku_do_s": 0.8,
+   "start_s": 53.14,
+   "przesuniecie_s": 0.0,
+   "start_pliku_podglad_v2_s": 53.14
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-009",
+   "czesc": 1,
+   "postac": "MARTA",
+   "ujecie": "UJ7-12",
+   "tekst": "",
+   "plik": "084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3",
+   "czas_pliku_od_s": 0.8,
+   "czas_pliku_do_s": 2.63,
+   "start_s": 54.107,
+   "przesuniecie_s": 0.167,
+   "start_pliku_podglad_v2_s": 53.14
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-009",
+   "czesc": 2,
+   "postac": "MARTA",
+   "ujecie": "UJ7-12",
+   "tekst": "",
+   "plik": "084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3",
+   "czas_pliku_od_s": 2.63,
+   "czas_pliku_do_s": 4.284,
+   "start_s": 56.145,
+   "przesuniecie_s": 0.375,
+   "start_pliku_podglad_v2_s": 53.14
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "sluzbowy telefon odlozony na blat",
+   "ujecie": "UJ7-14",
+   "moment_w_klipie_dzwieku_s": 0.45,
+   "start_s": 64.15,
+   "koniec_s": 64.77,
+   "korekta": "telefon dotyka blatu w klipie ok. 0,45 s (8 kl/s)"
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "stukniecia kciukow (SMS do Agi)",
+   "ujecie": "UJ7-14",
+   "moment_w_klipie_dzwieku_s": 2.2,
+   "start_s": 65.9,
+   "koniec_s": 67.9,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "szelest kurtki - telefon do kieszeni (ElevenLabs)",
+   "ujecie": "UJ7-15",
+   "moment_w_klipie_dzwieku_s": 0.85,
+   "start_s": 69.55,
+   "koniec_s": 70.7,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "szelest kurtki - telefon do kieszeni (ElevenLabs)",
+   "ujecie": "UJ7-15",
+   "moment_w_klipie_dzwieku_s": 0.85,
+   "start_s": 69.55,
+   "koniec_s": 70.7,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "skrzyp krzesla obrotowego - powrot do monitorow (ElevenLabs)",
+   "ujecie": "UJ7-15",
+   "moment_w_klipie_dzwieku_s": 2.0,
+   "start_s": 70.7,
+   "koniec_s": 71.9,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "skrzyp krzesla obrotowego - powrot do monitorow (ElevenLabs)",
+   "ujecie": "UJ7-15",
+   "moment_w_klipie_dzwieku_s": 2.0,
+   "start_s": 70.7,
+   "koniec_s": 71.9,
+   "korekta": ""
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "klawisze - powrot do pracy",
+   "ujecie": "UJ7-15",
+   "moment_w_klipie_dzwieku_s": 3.5,
+   "start_s": 72.2,
+   "koniec_s": 73.7,
+   "korekta": ""
+  }
+ ]
+}
