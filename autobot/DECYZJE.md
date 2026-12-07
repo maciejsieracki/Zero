@@ -622,3 +622,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Odpowiedź właściciela: „E01_M_wstawkaT10_dzingiel_TV_v2a.mp3 a wstawka będzie lepsza.”
 - Do wstawki T−10 idzie dżingiel `E01_M_wstawkaT10_dzingiel_TV_v2a.mp3` (zamiast v2c). Wynik v4, koszt 0,
   ten sam poziom (−18,8 dB względem pliku), wybrzmienie przed pierwszym słowem; reszta jak v3.
+
+## ECHO-193 (2026-12-07) — T−10 v4 dostarczona; odczyt „mamy już wszystko”
+
+- Słowa właściciela: „Jak poprawisz, to mamy już wszystko.” Następnie: „Jeszcze chciałbym usłyszeć to wuhao”.
+- ODCZYT ORKIESTRATORA (podany właścicielowi, do sprostowania jednym zdaniem): wstawka T−10 zaakceptowana po v4;
+  uśmiech prezenterki zostaje (Q31 = A); scena 6 v4 zaakceptowana. Warunek: odsłuch „wu-ha-o” przez właściciela
+  (wysłano fragment i całą v4) — do jego potwierdzenia T−10 nie jest zamknięta.
+- Ocena v3: PASS z uwagami, v4: PASS (obraz i mowa = v3, dżingiel v2a na −18,8 dB, bez limitera).
+- Decyzja techniczna orkiestratora (koszt 0): rampa wejścia dżingla skrócona z 0,5 s do ok. 20 ms (wynik v5),
+  bo obecna przycisza pierwsze uderzenie o ok. 11 dB, a właściciel wybrał v2a po odsłuchu pełnego pliku.
