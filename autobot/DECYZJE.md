@@ -690,3 +690,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   zostaje cicha (szept); sala w scenie 4 jak w ECHO-178; czołówka (sc. 0) — głośność całości dopasowana do reszty
   z osobnych ścieżek (narzedzia/zloz_audio_scen.py), muzyka bez zmian charakteru. Muzyka względem pliku bez zmian (ECHO-184).
 - Nowe wersje scen jako _vN (bez nadpisywania), potem ponowne złożenie części (v2). Koszt 0.
+
+## ECHO-200 (2026-12-07) — Części w pełnej jakości, bez limitu rozmiaru (zmienia ECHO-198)
+
+- Słowa właściciela: „ja nie chcę żadnego pogarszania, chcę mieć pełne wersje. Jeżeli go nie będę mógł wysłać przez
+  WhatsAppa, to go wyślę inaczej. Nie chcemy robić sobie okrojonych wersji”.
+- Uchylony limit 25 MB z ECHO-198. Zasada: części składane bez utraty jakości względem scen — obraz kopiowany bez
+  ponownego kodowania, jeśli parametry scen na to pozwalają; jeśli nie, kodowanie wizualnie bezstratne. Audio w wysokiej
+  jakości. Podział na części ok. 4 min zostaje. Limit 90 MB na plik w repozytorium zostaje.
+- Części v1 (600 kb/s) zostają w repozytorium jako historia, do recenzji nie idą.
