@@ -34,3 +34,24 @@ Na blacie, tuż nad stosem kartek, w miejscu przedniej krawędzi usuniętej klaw
 - **U1:** karta UJ6-01 (za BEAT, rząd 4) wymienia „kamerę telewizyjną w tle”. W T10-01 jej nie ma. Scenariusz (rząd 1) jej nie wymaga. Logo kanału celowo pominięto (RZ-10, Q-05 otwarte). Decyzja należy do właściciela.
 - **U2:** w T10-02 panele boczne to podświetlone, rozmyte ekrany, a w T10-01 i T10-04 te same miejsca są ciemne. Między ujęciami jest cięcie, różnica jest drobna.
 - Pasek WHO i podpisy dochodzą w montażu (karta 3.5). Ich brak w obrazie nie jest błędem.
+
+---
+
+## Runda 2 (commit fad378d, ocena 2026-12-07)
+
+Raportu Operatora, meta.json ani skryptów nie czytałem. Dowody to obrazy i moje własne pomiary.
+
+### STATUS: PASS-WITH-NOTES
+
+| Punkt | Wynik |
+|---|---|
+| Smuga z v2 (x 600–745, y 693–712) | **Usunięta.** Profil jasności w poprzek pasa (kolumny x 620/670/720/740, y 680–720) jest równy, 240–248. Dawny spadek do ok. 204 zniknął. Ciemne pojedyncze piksele zostały tylko na ostrej krawędzi kartek (y ok. 705–718), tak jak w v1 i v2. Na wycinkach 1:1 i 3× smugi nie widać. |
+| Nowy ślad po zamalowaniu | Brak. Nie ma płaskiej plamy, krawędzi maski ani zmiany odcienia blatu. Kartki i dłonie są nienaruszone. Na lewym końcu górnej krawędzi kartki zostaje drobny ogonek linii (ok. x 687, y 703). Wygląda jak krawędź kartki i nie przeszkadza. |
+| Identyczność poza obszarem | Zmienione piksele względem v2 mieszczą się w prostokącie x 598–748, y 690–719 (2458 px). Poza nim obraz jest identyczny z v2 co do piksela. |
+| v2 w `odrzucone/` | OK, git mv (R100). v3 to nowy plik pod nową nazwą. |
+| T10-01..03 | Bez zmian: jeden commit 6de6e17, brak różnic do HEAD. |
+| Plansza FINAL | v3 na pozycji 4, duże białe podpisy na czarnym pasku, OK. |
+
+### Uwaga (proces)
+
+Plik `T10_klatki_FINAL_do_akceptacji.jpg` zmienił treść pod tą samą nazwą (427424 → 429746 B). Poprzednia wersja jest zachowana jako `odrzucone/T10_klatki_FINAL_do_akceptacji_v1.jpg`, więc nic nie przepadło. Formalnie jest to jednak nadpisanie. Na przyszłość lepiej nadawać planszy nową nazwę `_vN`.
