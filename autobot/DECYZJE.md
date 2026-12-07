@@ -154,3 +154,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Krzesło gościa w gabinecie to drewniany fotelik z DWOMA podłokietnikami (jak w UJ3-18) — w każdym ujęciu.
 - UJ3-19: Vera płynnie odsuwa fotelik, siada MIĘDZY podłokietnikami, potem siedząc dosuwa go do biurka; krzesło nie teleportuje się, nic nie przenika przez oparcia.
 - Zatwierdzone klatki: UJ3-19_start_v2, UJ3-19_koniec_v2. Klipy: UJ3-19_v2 (0,406 USD), UJ3-20_v2 (0,339 USD); klatki 2 × ~0,04 USD.
+
+## ECHO-140 (2026-12-07) — Scena 5, UJ3-16: mapa w lewej ręce w dół
+- Vera w UJ3-16 nie czyta z mapy: złożona mapa w LEWEJ (dalszej od kamery) ręce, opuszczona przy udzie, jak w UJ3-18; prawa ręka pusta; patrzy na Dąbrowskiego.
+- Zatwierdzona klatka: UJ3-16_start_v4 (v3 odrzucona — mapa w prawej ręce). Klip UJ3-16_v3 (~0,61 USD) czeka na odblokowanie uprawnienia.
+
+## ECHO-141 (2026-12-07) — Przyszłe zdjęcia referencyjne w OpenAI (GPT Image)
+- Klucz API OpenAI dodany jako sekret środowiska dla api.openai.com (działa, /v1/models HTTP 200).
+- Na teraz właściciel nie używa OpenAI (limit wykorzystany) — dokończenie bieżącej pracy dalej w Seedream.
+- W przyszłości klatki referencyjne będą robione w GPT Image (modele dostępne: gpt-image-2.6-flare / -sunburst, 2.5-flare / -sunburst; gpt-image-2 przestarzały).
+- Cennik (stan 2026-12-07, wg dokumentacji OpenAI): rozliczanie tokenami — wejście obrazu 8 USD/1M, wyjście obrazu 30 USD/1M, tryb Batch o połowę taniej; cen za sztukę dla 2.5/2.6 OpenAI nie publikuje. Orientacyjnie (gpt-image-2, 1536x1024): low 0,005, medium 0,041, high 0,165 USD za obraz. Przed pierwszym użyciem: obraz testowy i odczyt faktycznego zużycia tokenów.
+- Sunburst — precyzja edycji (dla poprawek klatek); Flare — szybkie generowanie.
