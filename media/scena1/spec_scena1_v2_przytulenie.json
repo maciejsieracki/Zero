@@ -26,6 +26,22 @@
    "ratio": "adaptive",
    "return_last_frame": false,
    "watermark": false,
+   "id": "S1-K03_v2",
+   "scene": "Scena z Karolina i Michalem, K03_v2 (15-19 s), insert zblizenie: Karolina glaszcze sweter obok dinozaura",
+   "duration_s": 4,
+   "generate_audio": false,
+   "first_frame": "klatki/S1-K03_start_v3.jpg",
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, exactly the same style as the first frame. Warm golden morning light, soft bokeh street background. The first frame is given as an image: keep EXACTLY that framing, light, colors and both people for the whole clip. Close-up insert of Michal's chest: pale yellow cable-knit sweater with the green cartoon dinosaur wearing round glasses on the chest; Michal's face stays out of frame above the top edge. Karolina is snuggled against him from the RIGHT, her head leaning on his chest, long dark brown hair, olive-green jacket. Michal's arm is around her shoulders and his hand rests on her shoulder for the whole clip, it stays there. Action over 4 seconds: the fingertips of Karolina's LEFT hand slowly and tenderly STROKE the knitted sweater right next to the dinosaur, small gentle strokes up and down; she does NOT pinch, does NOT grab, the fabric is NOT pulled. The whole dinosaur stays fully visible and unchanged, never covered by the hand. A very slow, gentle push-in of the camera. Nobody speaks. EXACTLY TWO people. Only ONE hand of Karolina in frame, with exactly five fingers, anatomically correct. No cut inside the clip, no on-screen text, no music, no logos."
+   }
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
    "id": "S1-K04_v2",
    "scene": "Scena z Karolina i Michalem, K04_v2 (19-41 s), przytulenie, mowa w naturalnym tempie (ECHO-146)",
    "duration_s": 22,
