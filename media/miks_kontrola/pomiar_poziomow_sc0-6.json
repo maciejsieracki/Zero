@@ -1,0 +1,585 @@
+[
+ {
+  "id": "0",
+  "nazwa": "czolowka",
+  "plik": "media/E01_ADAM_sceny_finalne/E01_SCENA00_ADAM_Czolowka.mp4",
+  "calosc": {
+   "I_LUFS": -31.0,
+   "true_peak_dBTP": -12.2,
+   "LRA_LU": 14.7
+  },
+  "mowa": null,
+  "mowa_powod": "scena bez mowy (czolowka bez Lektora, REGENERACJA_sceny_0.md)",
+  "tlo": null,
+  "tlo_powod": "brak wersji bez muzyki - tlo, fortepian i pad zmiksowane w jednym pliku; nie da sie oddzielic tla pomiarem pliku",
+  "informacyjnie_dolny_poziom_P10_RMS_dBFS_z_muzyka": -160.3,
+  "informacyjnie_mediana_RMS_dBFS_z_muzyka": -40.6,
+  "muzyka": null,
+  "muzyka_powod": "muzyka (fortepian A4/Bb4 + pad a-moll) wpleciona w zaakceptowany miks; brak wersji bez muzyki -> regresja niemozliwa"
+ },
+ {
+  "id": "1",
+  "nazwa": "Oslo BSL-4",
+  "plik": "media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4.mp4",
+  "calosc": {
+   "I_LUFS": -23.4,
+   "true_peak_dBTP": -9.4,
+   "LRA_LU": 12.8
+  },
+  "calosc_wersja_z_muzyka": {
+   "plik": "media/muzyka/E01/podglad/E01_SCENA01_z_muzyka_podglad_v1.mp4",
+   "I_LUFS": -25.5,
+   "true_peak_dBTP": -9.4
+  },
+  "mowa": {
+   "zrodlo": "media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4.mp4",
+   "okno_dialogu_s": [
+    33.4,
+    35.16
+   ],
+   "prog_bloku_LUFS": -39.0,
+   "blokow_mowy": 14,
+   "blokow_w_oknie": 17,
+   "mowa_LUFS": -23.1,
+   "okno_dialogu_calosc_LUFS": -23.1,
+   "mowa_LUFS_w_wersji_z_muzyka": -23.1
+  },
+  "tlo": null,
+  "tlo_powod": "za malo blokow ciszy miedzy frazami (0 < 5)",
+  "informacyjnie_RMS_blokow_nie_mowy": [],
+  "tlo_poza_oknem_dialogu": {
+   "zrodlo": "media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4.mp4",
+   "blokow": 296,
+   "RMS_mediana_dBFS": -240.0,
+   "RMS_P90_dBFS": -240.0,
+   "M_mediana_LUFS": -163.5
+  },
+  "muzyka": {
+   "z_muzyka": "media/muzyka/E01/podglad/E01_SCENA01_z_muzyka_podglad_v1.mp4",
+   "bez_muzyki": "media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4.mp4",
+   "plik_muzyki": "media/muzyka/E01/E01_M_scena01_TM03_BSL4_v1_CS04.mp3",
+   "doklejka": null,
+   "okna": {
+    "przed_pierwsza": {
+     "okno_s": [
+      2.1,
+      33.1
+     ],
+     "wzmocnienie_dB": [
+      -35.51
+     ],
+     "R2": 0.9997,
+     "reszta_RMS_dBFS": -53.6,
+     "muzyka_skladowa_LUFS": -54.9
+    },
+    "pod_dialogiem": {
+     "okno_s": [
+      33.9,
+      34.66
+     ],
+     "wzmocnienie_dB": [
+      -40.09
+     ],
+     "R2": 0.7219,
+     "reszta_RMS_dBFS": -56.0,
+     "muzyka_skladowa_LUFS": -55.9
+    },
+    "po_ostatniej": {
+     "okno_s": [
+      35.46,
+      42.3
+     ],
+     "wzmocnienie_dB": [
+      -35.51
+     ],
+     "R2": 0.9999,
+     "reszta_RMS_dBFS": -52.9,
+     "muzyka_skladowa_LUFS": -54.0
+    }
+   }
+  }
+ },
+ {
+  "id": "2",
+  "nazwa": "Nowy Swiat",
+  "plik": "media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4",
+  "calosc": {
+   "I_LUFS": -28.1,
+   "true_peak_dBTP": -7.7,
+   "LRA_LU": 14.3
+  },
+  "calosc_wersja_z_muzyka": {
+   "plik": "media/muzyka/E01/podglad/E01_SCENA02_z_muzyka_podglad_v3.mp4",
+   "I_LUFS": -28.2,
+   "true_peak_dBTP": -7.8
+  },
+  "mowa": {
+   "zrodlo": "media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4",
+   "okno_dialogu_s": [
+    19.48,
+    70.94
+   ],
+   "prog_bloku_LUFS": -33.6,
+   "blokow_mowy": 349,
+   "blokow_w_oknie": 515,
+   "mowa_LUFS": -26.4,
+   "okno_dialogu_calosc_LUFS": -27.0,
+   "mowa_LUFS_w_wersji_z_muzyka": -26.1
+  },
+  "tlo": {
+   "zrodlo": "media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4",
+   "blokow": 68,
+   "RMS_mediana_dBFS": -44.6,
+   "RMS_P10_dBFS": -46.2,
+   "RMS_P90_dBFS": -37.5,
+   "M_mediana_LUFS": -42.8
+  },
+  "muzyka": {
+   "z_muzyka": "media/muzyka/E01/podglad/E01_SCENA02_z_muzyka_podglad_v3.mp4",
+   "bez_muzyki": "media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4",
+   "plik_muzyki": "media/muzyka/E01/E01_M_scena02_TM01_terazniejszosc_v1.mp3",
+   "doklejka": null,
+   "okna": {
+    "przed_pierwsza": {
+     "okno_s": [
+      2.1,
+      19.18
+     ],
+     "wzmocnienie_dB": [
+      -18.72
+     ],
+     "R2": 0.9981,
+     "reszta_RMS_dBFS": -34.9,
+     "muzyka_skladowa_LUFS": -35.4
+    },
+    "pod_dialogiem": {
+     "okno_s": [
+      19.98,
+      70.44
+     ],
+     "wzmocnienie_dB": [
+      -23.23
+     ],
+     "R2": 0.9936,
+     "reszta_RMS_dBFS": -37.0,
+     "muzyka_skladowa_LUFS": -37.9
+    },
+    "po_ostatniej": {
+     "okno_s": [
+      71.24,
+      78.84
+     ],
+     "wzmocnienie_dB": [
+      -18.72
+     ],
+     "R2": 0.9988,
+     "reszta_RMS_dBFS": -36.6,
+     "muzyka_skladowa_LUFS": -35.9
+    }
+   }
+  }
+ },
+ {
+  "id": "3",
+  "nazwa": "Centrum PSE",
+  "plik": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda.mp4",
+  "calosc": {
+   "I_LUFS": -28.4,
+   "true_peak_dBTP": -9.5,
+   "LRA_LU": 21.6
+  },
+  "calosc_wersja_z_muzyka": {
+   "plik": "media/muzyka/E01/podglad/E01_SCENA03_z_muzyka_podglad_v2.mp4",
+   "I_LUFS": -31.0,
+   "true_peak_dBTP": -9.6
+  },
+  "mowa": {
+   "zrodlo": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda.mp4",
+   "okno_dialogu_s": [
+    11.75,
+    52.18
+   ],
+   "prog_bloku_LUFS": -44.3,
+   "blokow_mowy": 231,
+   "blokow_w_oknie": 407,
+   "mowa_LUFS": -27.5,
+   "okno_dialogu_calosc_LUFS": -27.7,
+   "mowa_LUFS_w_wersji_z_muzyka": -27.8
+  },
+  "tlo": {
+   "zrodlo": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda.mp4",
+   "blokow": 85,
+   "RMS_mediana_dBFS": -58.9,
+   "RMS_P10_dBFS": -67.7,
+   "RMS_P90_dBFS": -51.4,
+   "M_mediana_LUFS": -54.4
+  },
+  "muzyka": {
+   "z_muzyka": "media/muzyka/E01/podglad/E01_SCENA03_z_muzyka_podglad_v2.mp4",
+   "bez_muzyki": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda.mp4",
+   "plik_muzyki": "media/muzyka/E01/E01_M_scena03_TM01_poranek_PSE_v1.mp3",
+   "doklejka": null,
+   "okna": {
+    "przed_pierwsza": {
+     "okno_s": [
+      2.1,
+      11.45
+     ],
+     "wzmocnienie_dB": [
+      -20.81
+     ],
+     "R2": 0.9991,
+     "reszta_RMS_dBFS": -37.1,
+     "muzyka_skladowa_LUFS": -37.9
+    },
+    "pod_dialogiem": {
+     "okno_s": [
+      12.25,
+      51.68
+     ],
+     "wzmocnienie_dB": [
+      -25.33
+     ],
+     "R2": 0.9955,
+     "reszta_RMS_dBFS": -39.5,
+     "muzyka_skladowa_LUFS": -40.3
+    },
+    "po_ostatniej": {
+     "okno_s": [
+      52.48,
+      60.33
+     ],
+     "wzmocnienie_dB": [
+      -20.81
+     ],
+     "R2": 0.9998,
+     "reszta_RMS_dBFS": -32.1,
+     "muzyka_skladowa_LUFS": -32.7
+    }
+   }
+  }
+ },
+ {
+  "id": "T10",
+  "nazwa": "wstawka T-10 v7",
+  "plik": "media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v7.mp4",
+  "calosc": {
+   "I_LUFS": -23.9,
+   "true_peak_dBTP": -7.4,
+   "LRA_LU": 7.1
+  },
+  "calosc_wersja_bez_muzyki": {
+   "plik": "media/wstawkaT10/montaz/T10_v7_bez_muzyki.mp4",
+   "I_LUFS": -23.6,
+   "true_peak_dBTP": -7.4
+  },
+  "mowa": {
+   "zrodlo": "media/wstawkaT10/montaz/T10_v7_bez_muzyki.mp4",
+   "okno_dialogu_s": [
+    3.13,
+    22.3
+   ],
+   "prog_bloku_LUFS": -31.4,
+   "blokow_mowy": 148,
+   "blokow_w_oknie": 192,
+   "mowa_LUFS": -23.5,
+   "okno_dialogu_calosc_LUFS": -23.6,
+   "mowa_LUFS_w_wersji_z_muzyka": -23.5
+  },
+  "tlo": {
+   "zrodlo": "media/wstawkaT10/montaz/T10_v7_bez_muzyki.mp4",
+   "blokow": 18,
+   "RMS_mediana_dBFS": -41.9,
+   "RMS_P10_dBFS": -43.4,
+   "RMS_P90_dBFS": -39.7,
+   "M_mediana_LUFS": -41.2
+  },
+  "muzyka": {
+   "z_muzyka": "media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v7.mp4",
+   "bez_muzyki": "media/wstawkaT10/montaz/T10_v7_bez_muzyki.mp4",
+   "plik_muzyki": "media/muzyka/E01/E01_M_wstawkaT10_dzingiel_TV_v2a.mp3",
+   "doklejka": null,
+   "okna": {
+    "dzingiel_przed_mowa": {
+     "okno_s": [
+      0.05,
+      2.75
+     ],
+     "wzmocnienie_dB": [
+      -18.9
+     ],
+     "R2": 0.9959,
+     "reszta_RMS_dBFS": -31.1,
+     "muzyka_skladowa_LUFS": -29.3
+    }
+   }
+  }
+ },
+ {
+  "id": "4",
+  "nazwa": "Szpital Aga",
+  "plik": "media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga.mp4",
+  "calosc": {
+   "I_LUFS": -24.1,
+   "true_peak_dBTP": -3.6,
+   "LRA_LU": 19.3
+  },
+  "calosc_wersja_z_muzyka": {
+   "plik": "media/muzyka/E01/podglad/E01_SCENA04_z_muzyka_podglad_v2.mp4",
+   "I_LUFS": -24.5,
+   "true_peak_dBTP": -3.5
+  },
+  "mowa": {
+   "zrodlo": "media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga.mp4",
+   "okno_dialogu_s": [
+    6.22,
+    66.75
+   ],
+   "prog_bloku_LUFS": -39.4,
+   "blokow_mowy": 312,
+   "blokow_w_oknie": 605,
+   "mowa_LUFS": -23.6,
+   "okno_dialogu_calosc_LUFS": -23.9,
+   "mowa_LUFS_w_wersji_z_muzyka": -23.6
+  },
+  "tlo": {
+   "zrodlo": "media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga.mp4",
+   "blokow": 192,
+   "RMS_mediana_dBFS": -51.8,
+   "RMS_P10_dBFS": -62.5,
+   "RMS_P90_dBFS": -47.1,
+   "M_mediana_LUFS": -49.7
+  },
+  "muzyka": {
+   "z_muzyka": "media/muzyka/E01/podglad/E01_SCENA04_z_muzyka_podglad_v2.mp4",
+   "bez_muzyki": "media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga.mp4",
+   "plik_muzyki": "media/muzyka/E01/E01_M_scena04_montaz_korytarz_sala_v2.mp3",
+   "doklejka": null,
+   "okna": {
+    "przed_pierwsza": {
+     "okno_s": [
+      2.1,
+      5.92
+     ],
+     "wzmocnienie_dB": [
+      -6.01
+     ],
+     "R2": 0.9998,
+     "reszta_RMS_dBFS": -38.8,
+     "muzyka_skladowa_LUFS": -39.7
+    },
+    "pod_dialogiem": {
+     "okno_s": [
+      6.72,
+      66.25
+     ],
+     "wzmocnienie_dB": [
+      -10.53
+     ],
+     "R2": 0.9837,
+     "reszta_RMS_dBFS": -44.0,
+     "muzyka_skladowa_LUFS": -44.5
+    },
+    "po_ostatniej": {
+     "okno_s": [
+      67.05,
+      70.31
+     ],
+     "wzmocnienie_dB": [
+      -6.02
+     ],
+     "R2": 0.9905,
+     "reszta_RMS_dBFS": -42.9,
+     "muzyka_skladowa_LUFS": -43.5
+    },
+    "pod_dialogiem_korytarz": {
+     "okno_s": [
+      6.72,
+      27.3
+     ],
+     "wzmocnienie_dB": [
+      -10.52
+     ],
+     "R2": 0.9895,
+     "reszta_RMS_dBFS": -40.9,
+     "muzyka_skladowa_LUFS": -41.8
+    },
+    "pod_dialogiem_sala": {
+     "okno_s": [
+      30.0,
+      66.25
+     ],
+     "wzmocnienie_dB": [
+      -10.55
+     ],
+     "R2": 0.9664,
+     "reszta_RMS_dBFS": -47.6,
+     "muzyka_skladowa_LUFS": -48.4
+    }
+   }
+  }
+ },
+ {
+  "id": "5",
+  "nazwa": "UW Vera v7 / podglad v8 (WZORZEC)",
+  "plik": "media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v8.mp4",
+  "calosc": {
+   "I_LUFS": -22.0,
+   "true_peak_dBTP": -2.8,
+   "LRA_LU": 17.5
+  },
+  "calosc_wersja_bez_muzyki": {
+   "plik": "media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4",
+   "I_LUFS": -21.1,
+   "true_peak_dBTP": -2.6
+  },
+  "mowa": {
+   "zrodlo": "media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4",
+   "okno_dialogu_s": [
+    5.71,
+    95.77
+   ],
+   "prog_bloku_LUFS": -37.5,
+   "blokow_mowy": 487,
+   "blokow_w_oknie": 900,
+   "mowa_LUFS": -20.6,
+   "okno_dialogu_calosc_LUFS": -20.8,
+   "mowa_LUFS_w_wersji_z_muzyka": -20.6
+  },
+  "tlo": {
+   "zrodlo": "media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4",
+   "blokow": 261,
+   "RMS_mediana_dBFS": -48.5,
+   "RMS_P10_dBFS": -56.1,
+   "RMS_P90_dBFS": -42.7,
+   "M_mediana_LUFS": -47.9
+  },
+  "muzyka": {
+   "z_muzyka": "media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v8.mp4",
+   "bez_muzyki": "media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4",
+   "plik_muzyki": "media/muzyka/E01/E01_M_scena05_TM02w1_przeszlosc_v1_amoll.mp3",
+   "doklejka": "1.0:95.75",
+   "okna": {
+    "przed_pierwsza": {
+     "okno_s": [
+      2.1,
+      5.41
+     ],
+     "wzmocnienie_dB": [
+      -18.84,
+      -240.0
+     ],
+     "R2": 0.9977,
+     "reszta_RMS_dBFS": -37.4,
+     "muzyka_skladowa_LUFS": -38.0
+    },
+    "pod_dialogiem": {
+     "okno_s": [
+      6.21,
+      95.27
+     ],
+     "wzmocnienie_dB": [
+      -23.19,
+      -240.0
+     ],
+     "R2": 0.9581,
+     "reszta_RMS_dBFS": -40.4,
+     "muzyka_skladowa_LUFS": -40.4
+    },
+    "po_ostatniej": {
+     "okno_s": [
+      96.07,
+      106.64
+     ],
+     "wzmocnienie_dB": [
+      -18.73,
+      -18.73
+     ],
+     "R2": 0.9998,
+     "reszta_RMS_dBFS": -33.6,
+     "muzyka_skladowa_LUFS": -34.6
+    }
+   }
+  }
+ },
+ {
+  "id": "6",
+  "nazwa": "PSE Marta v4 (WZORZEC TLA)",
+  "plik": "media/E01_ADAM_sceny_finalne/E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v4.mp4",
+  "calosc": {
+   "I_LUFS": -29.3,
+   "true_peak_dBTP": -8.2,
+   "LRA_LU": 10.1
+  },
+  "calosc_wersja_bez_muzyki": {
+   "plik": "media/scena5/montaz/SCENA6_v4_bez_muzyki.mp4",
+   "I_LUFS": -28.3,
+   "true_peak_dBTP": -8.3
+  },
+  "mowa": {
+   "zrodlo": "media/scena5/montaz/SCENA6_v4_bez_muzyki.mp4",
+   "okno_dialogu_s": [
+    5.21,
+    57.2
+   ],
+   "prog_bloku_LUFS": -44.1,
+   "blokow_mowy": 347,
+   "blokow_w_oknie": 520,
+   "mowa_LUFS": -28.0,
+   "okno_dialogu_calosc_LUFS": -28.1,
+   "mowa_LUFS_w_wersji_z_muzyka": -27.7
+  },
+  "tlo": {
+   "zrodlo": "media/scena5/montaz/SCENA6_v4_bez_muzyki.mp4",
+   "blokow": 93,
+   "RMS_mediana_dBFS": -64.7,
+   "RMS_P10_dBFS": -73.5,
+   "RMS_P90_dBFS": -53.3,
+   "M_mediana_LUFS": -61.8
+  },
+  "muzyka": {
+   "z_muzyka": "media/E01_ADAM_sceny_finalne/E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v4.mp4",
+   "bez_muzyki": "media/scena5/montaz/SCENA6_v4_bez_muzyki.mp4",
+   "plik_muzyki": "media/muzyka/E01/E01_M_scena06_TM01_popoludnie_telefon_v1_CS05.mp3",
+   "doklejka": null,
+   "okna": {
+    "przed_pierwsza": {
+     "okno_s": [
+      2.1,
+      4.91
+     ],
+     "wzmocnienie_dB": [
+      -18.85
+     ],
+     "R2": 0.9998,
+     "reszta_RMS_dBFS": -36.6,
+     "muzyka_skladowa_LUFS": -37.8
+    },
+    "pod_dialogiem": {
+     "okno_s": [
+      5.71,
+      56.7
+     ],
+     "wzmocnienie_dB": [
+      -23.21
+     ],
+     "R2": 0.9963,
+     "reszta_RMS_dBFS": -38.6,
+     "muzyka_skladowa_LUFS": -39.4
+    },
+    "po_ostatniej": {
+     "okno_s": [
+      57.51,
+      70.87
+     ],
+     "wzmocnienie_dB": [
+      -18.74
+     ],
+     "R2": 0.9972,
+     "reszta_RMS_dBFS": -32.0,
+     "muzyka_skladowa_LUFS": -32.7
+    }
+   }
+  }
+ }
+]
