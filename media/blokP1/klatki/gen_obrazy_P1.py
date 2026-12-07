@@ -124,25 +124,24 @@ J = {
    'Changes for Vera only: she now SITS on the wooden guest chair, pulled out a little from the desk, facing RIGHT towards '
    'Dabrowski; she no longer wears the backpack - the dark navy backpack stands on the floor to the LEFT of her chair with the '
    'folded map lying on top of it; a closed notebook lies on the desk in front of her. EXACTLY TWO people, each once. ' + ANIME),
-    'UJ3-16_start_v2': (['klatki/'], ['klatki/UJ3-16_klatka0_stara.jpg', 'referencje/VERA_P1_24_plecak.jpg'], '1708x960',
-   'Edit the first image: keep EXACTLY the same office, camera, framing, light, furniture, door, blackboard and window, and '
-   'Dabrowski standing on the RIGHT behind the desk by the green chair, facing LEFT. Changes for Vera only: she now SITS on '
-   'the wooden guest chair on the LEFT side of the desk, the chair pulled out a little from the desk, she faces RIGHT '
-   'towards Dabrowski, hands in her lap; she no longer wears the backpack - the dark navy backpack stands on the floor to '
-   'the LEFT of her chair with the folded paper map lying on top of it. The wooden guest chair stays in the frame, '
-   'complete, with all four legs on the floor. EXACTLY TWO people, each once. ' + ANIME),
+    'UJ3-13_start': (['klatki/'], ['klatki/UJ3-11_koniec_stary.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY the same office, camera, framing, window, desk, papers, mug and light. Dabrowski '
+   'STANDS UPRIGHT behind the desk (he does NOT sit, the green chair stays pushed in behind him), both palms resting flat '
+   'on the desk top, leaning forward only a little; head turned in three-quarter to the LEFT of the frame, his eyes look '
+   'to the LEFT at his OWN eye height (at a standing person), NOT down at the desk. EXACTLY ONE person. ' + ANIME),
+ 'UJ3-15_start_v2': (['klatki/'], ['klatki/UJ3-15_klatka0_stara.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY the same close shot, camera, framing, window background and light, and the same man. '
+   'The ONLY change: his head is upright (not tilted down) and his eyes look to the LEFT of the frame at his OWN eye height, '
+   'as at a standing person of his height in front of him - NOT downwards. Attentive, calm face, mouth closed. EXACTLY ONE '
+   'person, no bookshelves behind him. ' + ANIME),
  'UJ3-18_start_v2': (['klatki/'], ['klatki/UJ3-18_klatka0_stara.jpg', 'referencje/VERA_P1_24_plecak.jpg', 'referencje/M04_gabinet_K1_od_drzwi.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY the same office, camera, framing, light, furniture and Dabrowski standing behind the '
-   'desk in front of the window. Add in the FOREGROUND, in front of the desk on the near (camera) side, slightly LEFT of '
-   'centre, the wooden guest chair (as in the third image) with Vera SITTING on it, seen from behind three-quarter, her '
-   'back and the back of her head to the camera, facing the desk and Dabrowski; long straight platinum-blonde hair, '
-   'grey-olive sweater, dark trousers (as in the second image); she does NOT wear the backpack - the dark navy backpack '
-   'stands on the floor to the LEFT of her chair. Her figure covers only the lower-left part of the desk front, Dabrowski '
-   'stays fully visible. EXACTLY TWO people, each once. ' + ANIME),
- 'UJ3-19_start_v2': (['klatki/'], ['klatki/UJ3-19_koniec.jpg'], '1708x960',
-   'Edit the image: keep EXACTLY everything - office, camera, framing, light, furniture, both people sitting in exactly '
-   'the same poses and places, the backpack with the map on the floor. The ONLY change: there is NO notebook on the desk in '
-   'front of Vera (that part of the desk top is empty); her hands rest in her lap. EXACTLY TWO people, each once. ' + ANIME),
+   'desk in front of the window. Add in front of the desk on the near (camera) side, LEFT of centre, the wooden guest chair '
+   '(as in the third image) pushed in to the desk front, EMPTY. Next to the chair, on its LEFT side, Vera STANDS, seen from '
+   'behind three-quarter, her back and the back of her head to the camera, facing Dabrowski: long straight platinum-blonde '
+   'hair, grey-olive sweater, dark trousers, a LARGE dark navy backpack on BOTH shoulders, a folded paper map in her LEFT '
+   'hand (as in the second image). She covers only the lower-left part of the desk front; Dabrowski stays fully visible. '
+   'EXACTLY TWO people, each once. ' + ANIME),
 }
 def gen(i):
     (od,), ins, size, prompt = J[i]
