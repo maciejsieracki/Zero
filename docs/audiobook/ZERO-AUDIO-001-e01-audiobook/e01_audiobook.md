@@ -88,7 +88,7 @@ Normalna środa. Marta wraca do swoich monitorów.
 
 ## Blok przeszłości pierwszy. Warszawa, lata wcześniej. Scena pe jeden. Wydział biologii Uniwersytetu Warszawskiego. Vera ma dwadzieścia cztery lata.
 
-Barwa się zmienia. Jest chłodniejsza niż dzisiejsza Warszawa. Żadnego napisu, żadnej daty. Nie wiadomo jeszcze, gdzie i kiedy jesteśmy.
+Barwa się zmienia. Jest chłodniejsza niż dzisiejsza Warszawa. W rogu ekranu pojawia się dyskretny napis: Warszawa. Czterdzieści lat wcześniej.
 
 Korytarz wydziału. Vera ma dwadzieścia cztery lata. Jasna, z nieśmiałą pewnością siebie kogoś, kto jest mądry i o tym wie, ale jest w nowym miejscu. Na plecach duży plecak, w ręce mapa kampusu. Zatrzymuje przechodzącą studentkę i pyta po polsku, z silnym akcentem.
 

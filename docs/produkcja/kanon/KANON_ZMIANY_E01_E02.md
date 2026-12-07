@@ -228,7 +228,7 @@ Liczniki (kolumny W1…W4 = linie / wystąpienia dla każdego wzorca osobno; „
 
 | Blok | Vera (źródło) | Aga | Dąbrowski | Napis w scenariuszu | Odległość od R (WYLICZENIE) | Rok |
 |---|---|---|---|---|---|---|
-| P1 | 24 (E01 L183) | nie urodzona | 30 (E01 L204) | „40 LAT WCZEŚNIEJ" [ECHO-150: napis usunięty, w filmie brak] (L186) | R−40 (64−24) | BRAK DANYCH (zależy od R) |
+| P1 | 24 (E01 L183) | nie urodzona | 30 (E01 L204) | „40 LAT WCZEŚNIEJ" [ECHO-151: napis w filmie po angielsku: „WARSAW. 40 YEARS AGO”] (L186) | R−40 (64−24) | BRAK DANYCH (zależy od R) |
 | P2 | 35 (E01 L429) | 5 = 35−30; scenariusz „może 4-5 lat" (L511) | 41 = 30+11 (WYLICZENIE; w scenariuszu BRAK DANYCH) | „OK. 11 LAT PO PRZYJEŹDZIE" (L431) | R−29 (64−35) | BRAK DANYCH |
 | P3 | 49 (E01 L613) | 19 (L636) | 55 = 30+25 (WYLICZENIE) | „OK. 25 LAT PO PRZYJEŹDZIE" (L615) | R−15 (64−49) | BRAK DANYCH |
 | P4 | 52 (E01 L867) | 22 = 52−30 (WYLICZENIE) | 58 = 70−12 (WYLICZENIE) | „DWA LATA PO WYJEŹDZIE Z WARSZAWY" (L869) | R−12 (64−52); wyjazd z Warszawy R−14 | BRAK DANYCH |
@@ -242,7 +242,7 @@ Rok teraźniejszości jest otwartą decyzją (RD-K12 w `E01_rejestr_decyzji_kano
 | Plik | Linia | Cytat aktualny (do 25 słów) | Nowe brzmienie | Uzasadnienie |
 |---|---|---|---|---|
 | E01 | 423 | BLOK PRZESZŁOŚCI (2) -- WARSZAWA, KILKA LAT PO PRZYJEŹDZIE | PROPOZYCJA ZMIANY: BLOK PRZESZŁOŚCI (2) -- WARSZAWA, OK. 11 LAT PO PRZYJEŹDZIE | nagłówek bloku („kilka lat") jest mniej precyzyjny niż napis L431 („OK. 11 LAT") i wiek Very 35; jedna oś |
-| E01 | 186 | Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ." [ECHO-150: napis usunięty, w filmie brak] | PROPOZYCJA ZMIANY: napis zostaje; po decyzji o roku teraźniejszości dopisać rok = R−40 (do tego czasu: BRAK DANYCH, bez roku) | ECHO-051: „podany rok" tylko jeśli wynika ze źródeł (odczyt orkiestratora) |
+| E01 | 186 | Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ." [ECHO-151: napis w filmie po angielsku: „WARSAW. 40 YEARS AGO”] | PROPOZYCJA ZMIANY: napis zostaje; po decyzji o roku teraźniejszości dopisać rok = R−40 (do tego czasu: BRAK DANYCH, bez roku) | ECHO-051: „podany rok" tylko jeśli wynika ze źródeł (odczyt orkiestratora) |
 | E01 | 431 | Napis: "WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE." | PROPOZYCJA ZMIANY: napis zostaje; po decyzji o roku dopisać rok = R−29 (Vera 35); do tego czasu BRAK DANYCH | P2 Vera 35 (ECHO-051) |
 | E01 | 615 | Napis: "WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE." | PROPOZYCJA ZMIANY: napis zostaje; po decyzji o roku dopisać rok = R−15 (Vera 49); do tego czasu BRAK DANYCH | P3 Vera 49 (ECHO-051) |
 | E01 | 869 | Napis: "OSLO. DWA LATA PO WYJEŹDZIE Z WARSZAWY." | PROPOZYCJA ZMIANY: napis zostaje; po decyzji o roku dopisać rok = R−12 (Vera 52); do tego czasu BRAK DANYCH | jedna oś: P4 Vera 52 = 12 lat przed teraźniejszością |
@@ -957,7 +957,7 @@ Liczniki (kolumna W1 = linie / wystąpienia; „Linie unikalne" = suma mnogości
 | Plik | Linia | Cytat aktualny (do 25 słów) | Nowe brzmienie | Uzasadnienie |
 |---|---|---|---|---|
 | E01 | 1226 | SCENA 15 -- STATEK WIDMO  [CZAS: ok. 1,5 min] | BEZ ZMIANY (kontrola zgodności): Scena 15 wchodzi w 60 min; etykieta 1,5 min zostaje | ECHO-058 |
-| E01 | 186 | Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ." [ECHO-150: napis usunięty, w filmie brak] | BEZ ZMIANY (kontrola zgodności): nie dotyczy metrażu (kontrola, że napisy P nie zmieniają czasu) | ECHO-051 × ECHO-058: napisy bez wpływu na etykiety |
+| E01 | 186 | Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ." [ECHO-151: napis w filmie po angielsku: „WARSAW. 40 YEARS AGO”] | BEZ ZMIANY (kontrola zgodności): nie dotyczy metrażu (kontrola, że napisy P nie zmieniają czasu) | ECHO-051 × ECHO-058: napisy bez wpływu na etykiety |
 
 **(c) Wpływ na pliki produkcyjne**
 

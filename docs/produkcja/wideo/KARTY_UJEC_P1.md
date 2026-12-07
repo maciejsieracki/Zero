@@ -1,4 +1,4 @@
-# E01 — Blok P1 (Warszawa, ok. 40 lat przed teraźniejszością; bez napisu na ekranie — ECHO-150): karty ujęć z rozpisaniem sekunda po sekundzie
+# E01 — Blok P1 (Warszawa, 40 lat wcześniej; napis w filmie „WARSAW. 40 YEARS AGO” — ECHO-151): karty ujęć z rozpisaniem sekunda po sekundzie
 
 Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
 sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
@@ -39,8 +39,11 @@ UJ3-12, UJ3-13_v2, UJ3-14, UJ3-15_v2, UJ3-16_v3, UJ3-17_v3, UJ3-18_v2, UJ3-19_v2
   „Flashback: University of Warsaw, about 15 years ago” — przy KAŻDEJ regeneracji tego NIE powtarzać. Scena 5 dzieje się
   ok. 40 lat przed teraźniejszością (Vera ma 24 lata); w poleceniu pisać np. „Flashback: University of Warsaw, about
   40 years ago” (albo bez liczby lat, tylko epoka i wygląd). Pliki spec `media/*.json` przyjętych klipów zostają bez zmian.
-- **Napis „WARSZAWA. 40 LAT WCZEŚNIEJ.” — USUNIĘTY (ECHO-150).** Właściciel: „Po prostu to się zaczyna tajemniczo, bez
-  żadnych informacji.” Scena 5 zaczyna się bez napisu czasu i miejsca; w montażu nic nie dodajemy.
+- **Napis czasu i miejsca — po angielsku „WARSAW. 40 YEARS AGO” (ECHO-151, uchyla ECHO-150 pkt 1).** Właściciel:
+  „…czterdzieści lat wcześniej też musimy dołożyć, bo inaczej nie będzie wiadomo, że to jest retrospekcja.”, „Ale nie
+  dodałbym to po polsku, tylko po angielsku.” Napis dodany w montażu bez kosztów (`narzedzia/napis_czasu.sh`): lewy dolny
+  róg, 0,5–4,5 s sceny, wejście i zanik 0,4 s, `#F2F2F2` z cieniem; plik
+  `media/blokP1/montaz/SCENA5_podglad_wideo_audio_napis.mp4` (w scenie 05 i złożeniu 00–05 w `media/E01_ADAM_do_testow`).
 
 ## 0. Co zmieniam względem planu UJ03 (i dlaczego — z rejestru błędów)
 
@@ -53,7 +56,7 @@ UJ3-12, UJ3-13_v2, UJ3-14, UJ3-15_v2, UJ3-16_v3, UJ3-17_v3, UJ3-18_v2, UJ3-19_v2
 | UJ3-19: siada + wyjmuje notatnik w 4 s, plecak „BRAK DANYCH” | 6 s; plecak zdejmuje i stawia, krzesło odsuwa ręką, siada, notatnik z plecaka; tryb klatek | S2-C: dużo akcji = spóźnienia; S2-L: siadanie bez odsunięcia krzesła |
 | Drzwi gabinetu: tylko „puka”, „otwiera”, „Wchodzi” | otwarcie, otwarcie szerzej i ZAMKNIĘCIE za Verą rozpisane z ręką i sekundą | S2-A: drzwi bez jawnego otwarcia/zamknięcia |
 | Mapa kampusu, kawa, plecak: częściowo „BRAK DANYCH” | tabela ciągłości rekwizytów (sek. 3): kto, w której ręce, od–do | ECHO-103: rekwizyty znikają / pojawiają się |
-| Napis „WARSZAWA. 40 LAT WCZEŚNIEJ.” w obrazie | tylko w montażu (prompt: zero tekstu w kadrze); ECHO-150: napis usunięty, w filmie brak — w montażu też nie dodajemy | AN3 R-45; generator psuje napisy |
+| Napis „WARSZAWA. 40 LAT WCZEŚNIEJ.” w obrazie | tylko w montażu (prompt: zero tekstu w kadrze); ECHO-151: napis w filmie po angielsku: „WARSAW. 40 YEARS AGO” — dodany w montażu (0,5–4,5 s) | AN3 R-45; generator psuje napisy |
 | Okna mowy | z mowy netto (realne audio), +1 s zapasu; ruch fizyczny kończy się PRZED oknem albo okno przesunięte | S2-B, S2-C, S2-D |
 
 ## 1. Geografia miejsc (stała dla wszystkich ujęć)

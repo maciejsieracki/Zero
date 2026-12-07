@@ -413,7 +413,7 @@ Podkarty 04a-04d tej samej lokacji; wspolne: szpital «dziala», nie jest opuszc
 
 ### 5.5 KL-05 Uniwersytet Warszawski: korytarz wydzialu, gabinet Dabrowskiego, laboratorium (P1, P2, P3)
 
-Dwie epoki tego samego miejsca: P1 («WARSZAWA. 40 LAT WCZEŚNIEJ.» [ECHO-150: napis usunięty, w filmie brak] SC L186) i P3 («WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE.» SC L615); laboratorium z tablica w P2 (SC L428). Wiek postaci i wyglad epok: `A03_biblia_postaci.md`.
+Dwie epoki tego samego miejsca: P1 («WARSZAWA. 40 LAT WCZEŚNIEJ.» [ECHO-151: napis w filmie po angielsku: „WARSAW. 40 YEARS AGO”] SC L186) i P3 («WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE.» SC L615); laboratorium z tablica w P2 (SC L428). Wiek postaci i wyglad epok: `A03_biblia_postaci.md`.
 
 | Pole | Wartosc |
 |---|---|

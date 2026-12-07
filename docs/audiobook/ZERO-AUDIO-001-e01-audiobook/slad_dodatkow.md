@@ -19,7 +19,7 @@ Numeracja linii zrodlowych: plik scenariusza, wersja z MANIFEST.sha256.
 | 11 | Scena 2 | "zamyka drzwiczki" | L158 `Marta odkłada teczkę do szafy. Zamyka.` |
 | 12 | Scena 2 | "pyta jakby mimochodem" | L163 `MARTA (jakby mimochodem)` |
 | 13 | P1 | "Barwa sie zmienia. Jest chlodniejsza niz dzisiejsza Warszawa." | L185 `Barwa cieplejsza niż Oslo Very, chłodniejsza niż dzisiejsza Warszawa.` (porownanie z Oslo pominiete, bo Oslo pojawia sie dopiero w Scenie 3, L261; poprawka E-1-2 runda 2) |
-| 14 | P1 | (ECHO-150, 2026-12-07: zdanie o napisie usuniete; teraz "Zadnego napisu, zadnej daty. Nie wiadomo jeszcze, gdzie i kiedy jestesmy.") dawniej: "W rogu obrazu pojawia sie dyskretny napis: Warszawa, czterdziesci lat wczesniej." | dawniej L186 `Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."`; napis usuniety ze scenariusza (ECHO-150) |
+| 14 | P1 | "W rogu ekranu pojawia sie dyskretny napis: Warszawa. Czterdziesci lat wczesniej." (ECHO-151, 2026-12-07: napis wraca; w ECHO-150 zdanie bylo zastapione przez "Zadnego napisu, zadnej daty. Nie wiadomo jeszcze, gdzie i kiedy jestesmy."; pierwotnie: "W rogu obrazu pojawia sie dyskretny napis: Warszawa, czterdziesci lat wczesniej.") | scena 5: `Napis dyskretny w rogu (po angielsku, ECHO-151): "WARSAW. 40 YEARS AGO"` -- w filmie po angielsku, w audiobooku po polsku dla sluchacza |
 | 15 | P1 | "Na plecach duzy plecak, w rece mapa kampusu" | L190 `Duży plecak, mapa kampusu w ręce` |
 | 16 | P1 | "Vera idzie. Schody, korytarz, ostatnie drzwi." | L197 `Drugie piętro, w lewo, ostatnie drzwi.` + L202 `Idzie. Zatrzymuje się przed drzwiami.` |
 | 17 | P1 | "cos, co wyglada na trzy niedokonczone artykuly naraz" | L221-L222 `trzy niedokończone artykuły jednocześnie` |

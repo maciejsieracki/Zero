@@ -63,7 +63,7 @@ Kolumny: ID | ECHO | plik | linia stara (z KANON-001) | linia nowa | tekst przed
 | ID | ECHO | Plik | Linia stara | Linia nowa | Tekst przed | Tekst po | Status |
 |---|---|---|---|---|---|---|---|
 | W-051-1 | 051 | E01 | 423 | 423 | `BLOK PRZESZŁOŚCI (2) -- WARSZAWA, KILKA LAT PO PRZYJEŹDZIE` | `BLOK PRZESZŁOŚCI (2) -- WARSZAWA, OK. 11 LAT PO PRZYJEŹDZIE` | WDROŻONE; DO PRZEGLĄDU WŁAŚCICIELA (nagłówek bloku) |
-| W-051-2 | 051 | E01 | 186 | 186 | `Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."` [ECHO-150: napis usunięty, w filmie brak] | bez zmiany (PROPOZYCJA: napis zostaje; rok R−40 dopiero po decyzji o roku teraźniejszości; do tego czasu BRAK DANYCH) | NAPIS ZOSTAJE (zgodnie z PROPOZYCJĄ) |
+| W-051-2 | 051 | E01 | 186 | 186 | `Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."` [ECHO-151: napis w filmie po angielsku: „WARSAW. 40 YEARS AGO”] | bez zmiany (PROPOZYCJA: napis zostaje; rok R−40 dopiero po decyzji o roku teraźniejszości; do tego czasu BRAK DANYCH) | NAPIS ZOSTAJE (zgodnie z PROPOZYCJĄ) |
 | W-051-3 | 051 | E01 | 431 | 431 | `Napis: "WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE."` | bez zmiany (rok R−29: BRAK DANYCH) | NAPIS ZOSTAJE |
 | W-051-4 | 051 | E01 | 615 | 615 | `Napis: "WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE."` | bez zmiany (rok R−15: BRAK DANYCH) | NAPIS ZOSTAJE |
 | W-051-5 | 051 | E01 | 869 | 869 | `Napis: "OSLO. DWA LATA PO WYJEŹDZIE Z WARSZAWY."` | bez zmiany (rok R−12: BRAK DANYCH) | NAPIS ZOSTAJE |

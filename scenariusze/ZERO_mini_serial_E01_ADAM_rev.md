@@ -104,10 +104,11 @@ wstawka T−5 -> SCENA 13 przeszłość (dawniej blok P4) -> SCENA 14 (T−5;
 dawniej 10) -> SCENA 15 (T−4; dawniej 11) -> SCENA 16 (T−1; dawniej 12) ->
 wstawka T−1 -> SCENA 17 (T0; dawniej 13) -> SCENA 18 Zero Day (T0; dawniej
 14) -> SCENA 19 statek widmo (T+8; dawniej 15).
-Bloki przeszłości: napisy liczone od teraźniejszości (29, 15 i 12 lat
-wcześniej). Blok 1 (scena 5, ok. 40 lat przed teraźniejszością) -- BEZ
-napisu na ekranie: scena zaczyna się tajemniczo, bez informacji o czasie
-i miejscu (właściciel 2026-12-07, ECHO-150).
+Bloki przeszłości: napisy liczone od teraźniejszości
+(40, 29, 15 i 12 lat wcześniej). Napis bloku 1 (scena 5) jest w filmie
+po angielsku: "WARSAW. 40 YEARS AGO" (właściciel 2026-12-07, ECHO-151;
+uchyla ECHO-150 pkt 1). Język napisów pozostałych bloków na ekranie --
+sprawa otwarta (do decyzji właściciela).
 Foldery robocze, karty i oznaczenia ujęć (UJ…) mają DAWNE numery --
 przejście nowy <-> dawny numer: docs/produkcja/NUMERACJA_SCEN_E01.md (ECHO-123).
 ZASADA (właściciel 2026-12-06, ECHO-111): przy rozbieżności prawdą jest
@@ -651,8 +652,7 @@ ECHO-110 -- obowiązuje od najbliższego generowania.)
 
 
 ---
-BLOK PRZESZŁOŚCI (1) -- WARSZAWA, ok. 40 lat przed teraźniejszością
-(bez napisu na ekranie -- ECHO-150)
+BLOK PRZESZŁOŚCI (1) -- WARSZAWA, 40 LAT WCZEŚNIEJ
 ---
 
 
@@ -661,7 +661,8 @@ INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO -- PRZESZŁOŚĆ
 (VERA MA 24 LATA)
 
   Barwa cieplejsza niż Oslo Very, chłodniejsza niż dzisiejsza Warszawa.
-  Bez napisu czasu i miejsca (ECHO-150).
+  Napis dyskretny w rogu (po angielsku, ECHO-151): "WARSAW. 40 YEARS AGO"
+  -- w filmie 0,5-4,5 s.
 
 Korytarz wydziału. Vera -- 24 lata, jasna, nieśmiała pewność siebie
 kogoś, kto jest mądry i wie o tym, ale jest w nowym miejscu.
@@ -742,8 +743,10 @@ z Polski (kanon od ECHO-147).
   Tak wygląda zamknięty film sceny 5 (ECHO-144). Każda kolejna wersja
   ma powtórzyć te same ujęcia, kadry, kierunki, akcje i czasy.
   Czas = sekundy w scenie (w złożeniu 00-05 scena zaczyna się
-  w 4:50,7). Film: media/blokP1/montaz/SCENA5_podglad_wideo_audio.mp4
-  (134 s). Szczegóły (karty ujęć UJ3-01..20 z folderu media/blokP1,
+  w 4:50,7). Film: media/blokP1/montaz/SCENA5_podglad_wideo_audio_napis.mp4
+  (134 s; z napisem, ECHO-151; bez napisu:
+  media/blokP1/montaz/SCENA5_podglad_wideo_audio.mp4).
+  Szczegóły (karty ujęć UJ3-01..20 z folderu media/blokP1,
   klatki, polecenia): docs/produkcja/wideo/KARTY_UJEC_P1.md
 
   Stałe: korytarz -- okna po lewej, po prawej rząd jednakowych drzwi
@@ -756,6 +759,9 @@ z Polski (kanon od ECHO-147).
   regały z prawej. Vera zawsze z LEWEJ kadru, rozmówca z PRAWEJ.
   Vera STOI w każdym ujęciu aż do UJ3-19.
 
+  0,5-4,5    Napis "WARSAW. 40 YEARS AGO" w lewym dolnym rogu
+             (wejście i zanik 0,4 s, #F2F2F2 z cieniem; montaż,
+             narzedzia/napis_czasu.sh; ECHO-151).
   0-4        Korytarz, Vera wchodzi od lewej, plecami do kamery, idzie
              środkiem z rozłożoną mapą w obu rękach, rozgląda się.
   4-13       Vera zatrzymuje studentkę, odwraca mapę zadrukiem do niej;

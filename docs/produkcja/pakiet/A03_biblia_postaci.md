@@ -281,7 +281,7 @@ Skala wag (wplyw na generowanie referencji i klipow): **KRYTYCZNA** — arkusz p
 ### RZ-08 — Wiek Dabrowskiego w blokach (SREDNIA)
 - **Wersja A (SC):** `SC L204` `MAREK DĄBROWSKI -- 30 lat`; `SC L45` `70 lat.`; `SC L431` `Napis: "WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE."`; `SC L615` `Napis: "WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE."`
 - **Wersja B (materialy):** `BP2 L11` `Marek Dąbrowski (ok. 41 lat)`; `BP3 L13` `Prof. Marek Dąbrowski (ok. 55 lat)`; `A08 L93` `- P2 (34 lata)`; `A08 L94` `- P3 (48 lat)`; `A02 L95` `30 → 52 lata (cztery bloki)`
-- **Wyliczenie z SC (arytmetyka, nie nowy fakt):** P1 30 lat + 11 lat = ok. 41 (P2), 30 + 25 = ok. 55 (P3); wiek 70 dzis = 30 + 40 lat (napis P1 `SC L186` `"WARSZAWA. 40 LAT WCZEŚNIEJ."` [ECHO-150: napis usunięty, w filmie brak]). Beaty `BP2`/`BP3` sa zgodne z wyliczeniem; `A08` i `A02` nie.
+- **Wyliczenie z SC (arytmetyka, nie nowy fakt):** P1 30 lat + 11 lat = ok. 41 (P2), 30 + 25 = ok. 55 (P3); wiek 70 dzis = 30 + 40 lat (napis P1 `SC L186` `"WARSZAWA. 40 LAT WCZEŚNIEJ."` [ECHO-151: napis w filmie po angielsku: „WARSAW. 40 YEARS AGO”]). Beaty `BP2`/`BP3` sa zgodne z wyliczeniem; `A08` i `A02` nie.
 - **Wplyw:** w P4 SC Dabrowskiego nie ma na ekranie (tylko nazwisko autora: `SC L879` `Autor: prof. Marek Dąbrowski, Uniwersytet Warszawski.`), wiec "cztery bloki" z `A02` nie ma pokrycia.
 - **Stan:** wiek wyliczony z SC (30 / ok. 41 / ok. 55) jako wartosc robocza; brak pytania.
 
