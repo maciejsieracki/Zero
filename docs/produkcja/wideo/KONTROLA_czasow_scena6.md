@@ -64,3 +64,20 @@ Długość sceny 73,7 s bez zmian.
 - Scenariusz (blok „SCENOPIS WG AUDIO — ZMIERZONY (ECHO-156)”) nie był zmieniany (chroniony MANIFEST.sha256); jego okna są
   szersze o 20–160 ms na końcu — do naniesienia przy najbliższej zmianie scenariusza. Źródłem dla wideo są karty i spec.
 - Wynik binarny ETAP 0: **PASS** — po korekcie 0 rozbieżności > 40 ms.
+
+## 5. Po generowaniu i montażu (ETAP 1–2)
+
+- Klipy: 14 × `media/scena5/wideo/UJ7-xx_v1.mp4`, koszt faktyczny **6,4954 USD** (limit 7,00; log `S6_wideo_koszt_log.json`), 0 ponowień.
+- Usta w obrazie (`pomiar_ust_S6.py`: udział ciemnych/jasnych pikseli w ROI ust; kontrola krzyżowa ścieżką dźwięku generatora)
+  były w klipach przesunięte względem okien: UJ7-03 −0,33 s, UJ7-05 +0,96 s, UJ7-07 +0,83 s, UJ7-09/10 +0,38 s (druga fraza +0,77),
+  UJ7-12 0 / +0,17 / +0,38 s dla trzech fraz. Korekta w montażu `zloz_S6_v1.py` bez ruszania osi sceny: przesunięty wycinek
+  obrazu w klipie (UJ7-03, -05, -07, -09/10) + przesunięte części kwestii w ciszy wewnątrz kwestii (002: druga fraza −0,347;
+  003: „Co tam?” +0,35; 007: „Przypomina?” +0,40; 009: +0,167 i +0,375). Inne kwestie nie ruszone.
+- Wynik (`S6_v1_kontrola_ust.json`, film gotowy): przesunięcie początku kwestii usta–mowa: 002 +58 ms, 003 +17, 005 +57,
+  007 −50, 009 −43 ms (wszystkie frazy ≤ 58 ms). Uwaga: w 005, 003 i 009 usta zamykają się wcześniej niż koniec dźwięku
+  (korelacja −170…−250 ms) — generator mówił krócej niż nagranie.
+- UJ7-08: od K 7,21 generator dał otwarte usta i wytrzeszcz (westchnienie) — cięcie do UJ7-09/10 przesunięte z S 41,8 na 41,0
+  (dźwięk bez zmian). UJ7-13: przy przełknięciu (S ok. 62,7–63,0) usta lekko się rozchylają — zostawione, opisane.
+- Efekty dopasowane do obrazu: wibracja od rozświetlenia ekranu (UJ7-04 K 1,04, nie 0,2), słuchawki na blat (UJ7-03 K 7,875),
+  telefon na blat (UJ7-14 K 0,45).
+- Muzyka (`miks_muzyka_pod_scene.py`, pierwsza 5,51, ostatnia 57,555): odczyt −6,01 / −10,52 / −6,01 dB = 50/30/50.
