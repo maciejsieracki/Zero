@@ -970,7 +970,7 @@ Chowa telefon. Wraca do monitorów.
 
   UJ7-02  S 4,00-12,90 | klip 12 s, wycinek K 0,0-8,9 | MARCIN (radio)
     Kadr: plan średni (od pasa), z przodu-lewej, Marta 3/4 profil w lewo,
-    słuchawki, mikrofon po PRAWEJ stronie twarzy; kamera statyczna.
+    słuchawki, mikrofon po LEWEJ stronie twarzy (od strony kamery, nie zasłania ust); kamera statyczna.
     Kwestia: MARCIN E01-S05-001 S 5,50-12,36 = K 1,50-8,36: „Izolacja
     wygląda na R-17 jak myśleliśmy. Mogę naprawić ale potrzebuję zgody
     na odłączenie czasowe.” „jak myśleliśmy” K 3,74-4,50; „zgody na
@@ -995,7 +995,7 @@ Chowa telefon. Wraca do monitorów.
 
   UJ7-03  S 12,90-20,90 | klip 9 s, wycinek K 1,0-9,0 | MARTA
     Kadr: plan zbliżony (od piersi), bardziej z przodu, lekko z dołu;
-    słuchawki na głowie, mikrofon przy kąciku ust po prawej (nie zasłania).
+    słuchawki na głowie, mikrofon przy kąciku ust po lewej, od strony kamery (nie zasłania).
     Kwestia: MARTA E01-S05-002 S 13,40-16,36 = K 1,50-4,46: „Daj mi pół
     godziny. Sprawdzę obciążenie na odcinku.” „pół godziny” K 1,96-2,58;
     pauza ok. K 2,58-2,98; „Sprawdzę…” od K 2,98.
