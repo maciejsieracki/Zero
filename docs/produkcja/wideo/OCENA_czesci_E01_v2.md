@@ -68,3 +68,25 @@ w każdej scenie (najniżej sc 6: 0,99903).
 - Pełne dekodowanie obu plików przechodzi bez błędów. Format: H.264 High, 854×480, 24 kl./s, yuv420p, AAC 48 kHz stereo.
 - Pliki przekraczają 25 MB. To zgodne z ECHO-200 (pełna jakość).
 - Commit 82eb1d1 dodaje pliki tylko w `media/E01_ADAM_odcinki/`, niczego nie nadpisuje.
+
+---
+
+## Dodatek — część 1 v3 (commit b9d2c30): poprawka luki w sc 3
+
+**Werdykt: PASS.** Plik `media/E01_ADAM_odcinki/E01_ADAM_czesc1_v3.mp4`. Wszystkie liczby z mojego pomiaru.
+
+1. **A/V sc 3 względem źródła = 0 klatek.** Źródło sc 3 rozwinąłem do stałych 24 kl./s (`fps=24`, klatka 15,065 s powtórzona)
+   i porównałem SSIM z klatkami 3853–5345 części (1493 klatki). Po 15,1 s SSIM przy przesunięciu 0 wynosi
+   **0,99928** (min. 0,9976). Przy przesunięciu ±1 klatka spada do 0,975 (min. 0,50), więc pomiar jest czuły na jedną klatkę.
+   Przesunięcie dźwięku względem źródła wynosi 0 próbek w 1., 14., 16., 40. i 60. sekundzie sceny (korelacja ≥ 0,9998).
+   Dźwięk sc 3 ma 62,2083 s wobec 62,2065 s w źródle: dopełnienie 1,9 ms ciszy (RMS −100 dBFS). Głośność i szczyt
+   −23,1 LUFS / −3,0 dBTP, tak jak w źródle.
+2. **Reszta = v2.**
+   - Sc 0–2: obraz SSIM 1,0 (3853 klatki), dźwięk identyczny co do próbki.
+   - T−10: obraz SSIM 1,0 (564 klatki) względem v2 przesuniętej o 1 klatkę. Dźwięk: przesunięcie 0 na początku i końcu
+     wstawki względem źródła, −21,1 LUFS / −4,7 dBTP, tak jak w źródle. Różnice próbek do ±0,024 względem v2 wynikają
+     z ponownego kodowania AAC (inny podział ramek po przesunięciu o 1 klatkę), nie ze zmiany miksu.
+3. **5910 klatek**, 246,250 s. Brak luk w znacznikach czasu. Kolejność atomów: `ftyp, moov, free, mdat`. 77,1 MB.
+   Całość: −22,9 LUFS / −1,9 dBTP.
+4. **Pozostałe 7 źródeł bez luk:** sc 0, sc 1 v2, sc 2 v2, T−10 v8, sc 4 v2, sc 5 podgląd v8, sc 6 v5 mają 0 odstępów
+   `pts_time` innych niż 1/24 s (sprawdzone ffprobe, klatka po klatce). Część 2 v2 nie wymaga poprawki.
