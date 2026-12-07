@@ -230,3 +230,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Właściciel (odpowiedź A): „wszystkie po angielsku, tak samo jak ten (np. „WARSAW. 29 YEARS AGO”)”. Rozstrzyga sprawę otwartą z ECHO-151 (język napisów bloków przeszłości).
 - Napisy na ekranie: scena 5 „WARSAW. 40 YEARS AGO” (już w filmie), scena 7 (dawny P2) „WARSAW. 29 YEARS AGO”, scena 10 (dawny P3) „WARSAW. 15 YEARS AGO”, scena 13 (dawny P4) „OSLO. 12 YEARS AGO”. Ten sam wygląd i czas co w scenie 5 (`narzedzia/napis_czasu.sh`, dodawane w montażu bez kosztów).
 - Scenariusz E01 poprawiony (kopia `scenariusze/_kopie_przed_ECHO-152/`, `MANIFEST.sha256` zaktualizowany): trzy linie napisów i nota o napisach bloków przeszłości. Nagłówki bloków (np. „BLOK PRZESZŁOŚCI (2) -- WARSZAWA, 29 LAT WCZEŚNIEJ”) zostają po polsku — to opis dla czytelnika, nie tekst na ekranie. Napisy „T MINUS …” poza zakresem tej decyzji.
+
+## ECHO-153 (2026-12-07) — Kolejność pracy nad sceną: audio → oś czasu w scenariuszu → wideo
+
+- Właściciel wybrał metodę „najpierw audio” (bez wysyłania audio do Seedance jako referencji: tryb referencji wyklucza pierwszą klatkę, a referencja dotyczy barwy głosu, nie ust) i dodał krok: przed generowaniem wideo dokładnie mierzymy w audio czas każdej kwestii i każdego dźwięku i wpisujemy to do scenariusza.
+- Kolejność dla każdej nowej sceny:
+  1. Audio sceny złożone z naturalnych nagrań (tempo 1,0).
+  2. Pomiar: start i koniec mowy każdej kwestii (z obwiedni i z zamiany mowy na tekst, co do 0,01 s) oraz moment każdego dźwięku (telefon, kroki, drzwi itd.).
+  3. Do scenariusza (blok „SCENOPIS WG AUDIO”, przed wideo) i do kart ujęć: oś czasu sceny i podział na ujęcia — granice ujęć i okna mowy w czasie sceny i w czasie ujęcia.
+  4. Polecenia wideo dostają te czasy (w ujęciu, zaokrąglone do 0,1 s — generator nie trzyma się milisekund).
+  5. Po wygenerowaniu pomiar ust co 0,1 s; dopasowanie bez kosztów: zwolnienie obrazu tylko w oknie mowy (do ok. 30%), start dźwięku w klatce otwarcia ust; głosu nigdy nie przyspieszamy.
+- Koszt dźwięku w Seedance: według rachunków K02 (bez dźwięku) i K04 (z dźwiękiem) ten sam, ok. 0,067–0,068 USD/s.
