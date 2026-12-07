@@ -33,6 +33,13 @@ J = {
    'jacket cuff) rests close to the dinosaur, her fingers about to gently pinch the knitted sweater right next to the dinosaur, '
    'the whole dinosaur clearly visible, not covered. NOT an arm reaching in from far away: she is right there, leaning on him. '
    'EXACTLY TWO people, only these parts visible, one hand of Karolina in frame, anatomically correct. ' + ANIME),
+
+ 'S1-K03_start_v3': (['klatki/S1-K03_start_v2.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY the same close-up, camera, light, background, sweater, dinosaur, Karolina\'s hair, jacket and '
+   'Michal\'s arm. The ONLY change is Karolina\'s hand: she no longer pinches or grabs the sweater. Her LEFT hand now rests '
+   'softly and flat on the knitted sweater right next to the dinosaur, the fingertips gently touching the knit, relaxed, as if '
+   'tenderly stroking it with her fingers; the fabric is smooth, NOT pulled or gathered. The whole dinosaur stays clearly '
+   'visible, not covered. One hand of Karolina in frame, five fingers, anatomically correct. ' + ANIME),
 }
 def gen(i):
     ins, size, prompt = J[i]

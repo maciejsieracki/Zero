@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY the same close-up, camera, light, background, sweater, dinosaur, Karolina's hair, jacket and Michal's arm. The ONLY change is Karolina's hand: she no longer pinches or grabs the sweater. Her LEFT hand now rests softly and flat on the knitted sweater right next to the dinosaur, the fingertips gently touching the knit, relaxed, as if tenderly stroking it with her fingers; the fabric is smooth, NOT pulled or gathered. The whole dinosaur stays clearly visible, not covered. One hand of Karolina in frame, five fingers, anatomically correct. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the first input image. Warm golden morning light. No text, letters or logos. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/S1-K03_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
