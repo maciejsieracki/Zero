@@ -29,6 +29,20 @@ L = {
    'exactly the same.' + STYL),
 }
 
+# --- runda 3 (ECHO-182): wszedzie DOKLADNIE 2 kartki (jedna pod dlonmi, jedna po prawej rece prezenterki = lewa strona kadru) ---
+KART = (' Keep both hands, fingers, sleeves and the remaining sheet(s) exactly the same. Plain white desk top where the removed '
+        'paper was, same smooth white surface and soft light, no shadow, no mark.')
+L['T10-02-kartki'] = ('T10-02_start.jpg', (420, 560, 1290, 800), [], (1180, 680, 1280, 720),
+   'On the white news desk there must be EXACTLY TWO single sheets of paper: one single sheet in the centre under her '
+   'hands, and one single sheet on the LEFT of the image. Remove completely the sheet of paper on the RIGHT of the image, '
+   'and remove the extra sheets stacked under the centre sheet (the centre must be ONE flat single sheet with one clean '
+   'outline).' + KART + STYL)
+L['T10-04-kartki'] = ('T10-04_start_v3.jpg', (480, 560, 1120, 860), [], (500, 640, 600, 700),
+   'On the white news desk there must be EXACTLY TWO single sheets of paper: one single sheet under her hands and one '
+   'single sheet lying flat to the LEFT of it. Remove completely the sheet of paper in the lower right in front of her '
+   'hands, the small sheet peeking out behind the left hand, and the extra layered sheets under the left sheet (each of '
+   'the two sheets is ONE flat sheet with one clean outline).' + KART + STYL)
+
 def _P(p):   # baza przeniesiona po akceptacji poprawki do odrzucone/
     return p if os.path.exists(p) else os.path.join(os.path.dirname(p), 'odrzucone', os.path.basename(p))
 

@@ -8,7 +8,21 @@
    "baza": "T10-04_start.jpg",
    "czas": "2026-12-07 17:58:11",
    "usd": 0.04
+  },
+  {
+   "id": "T10-02-kartki_p1",
+   "latka": "T10-02-kartki",
+   "baza": "T10-02_start.jpg",
+   "czas": "2026-12-07 18:20:33",
+   "usd": 0.04
+  },
+  {
+   "id": "T10-04-kartki_p1",
+   "latka": "T10-04-kartki",
+   "baza": "T10-04_start_v3.jpg",
+   "czas": "2026-12-07 18:20:50",
+   "usd": 0.04
   }
  ],
- "suma_usd": 0.04
+ "suma_usd": 0.12
 }

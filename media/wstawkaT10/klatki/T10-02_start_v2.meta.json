@@ -1,0 +1,37 @@
+{
+ "temat": "ZERO-E01-T10-KLATKI-009",
+ "runda": 3,
+ "decyzja": "ECHO-182 (dokladnie 2 kartki)",
+ "baza": "odrzucone/T10-02_start.jpg",
+ "format": "PNG",
+ "metoda": "latka lokalna: wycinek -> edycja -> wklejenie maska (bez dloni i rekawow)",
+ "wynik_edycji": "T10-02-kartki_p1.png",
+ "wycinek": [
+  420,
+  560,
+  1290,
+  800
+ ],
+ "maska_obszar": [
+  [
+   734,
+   672
+  ],
+  [
+   1172,
+   672
+  ],
+  [
+   1172,
+   716
+  ],
+  [
+   734,
+   716
+  ]
+ ],
+ "zamalowania": [],
+ "rozmycie_px": 0.0,
+ "poza_maska_max_roznica": 0,
+ "px_w_masce": 15080
+}

@@ -123,3 +123,32 @@ Kontrola gęsta (każda kolumna 600–747): spadki > 5 występują tylko w wiers
 antyaliasing krawędzi kartki) i przy lewym rogu małej kartki (x 688–691, y 702) — to kontury kartek, nie smuga.
 Obejrzane 1:1 i 3×: smugi brak, kartki i dłonie bez zmian. T10-04_start_v3: K1–K12 = PRAWDA (do weryfikacji Evaluatora).
 Koszt rundy 2: 0 USD; suma tematu 0,04 USD.
+
+## 9. Runda 3 (ECHO-182: wszędzie dokładnie 2 kartki)
+
+Liczenie wyłącznie na obrazie (wycinki 3×, kontury kartek 5–6×). Wzorzec ułożenia = T10-01: jedna kartka pod dłońmi,
+jedna po prawej ręce prezenterki (lewa strona kadru).
+
+| Klatka | Przed | Opis przed | Po | Opis po |
+|---|---|---|---|---|
+| T10-01_start (v1) | 2 | lewa strona kadru: 1 kartka; środek pod dłońmi: 1 kartka | 2 | bez zmian |
+| T10-02_start → v2 | 4–5 | lewa: 1; środek: stos 2–3 kartek (dwie dolne wystają klinami po prawej, ok. x 930–965, i dolną krawędzią y 710–713); prawa: 1 (x 945–1150) | 2 | lewa: 1 (oryginał, nietknięta); środek: 1 płaska kartka z jednym konturem; prawa kartka usunięta, blat z cieniem rękawa jak po lewej |
+| T10-03_start (v1) | n/d | biurko poza kadrem | n/d | bez zmian |
+| T10-04_start_v3 → v4 | 4–5 | pod dłońmi: 1; po lewej: stos 2 kartek (warstwy na lewej krawędzi); z przodu z prawej: 1; mała kartka wystająca za lewą dłonią (x 684–702, y 701–711) | 2 | pod dłońmi: 1; po lewej (bliżej kamery): 1; kartka z przodu, stos i mała kartka usunięte |
+
+Metoda (`latka_kartki_T10_r3.py`): wycinek → edycja (2 wywołania, `gen_obrazy_T10_r1.py gen T10-02-kartki T10-04-kartki`)
+→ wklejenie maską obszaru kartek MINUS dłonie i rękawy (skóra/brązowy rękaw w bazie lub wyniku, +2 px), więc dłonie i
+rękawy są pikselami bazy; korekta koloru gładkim polem (sigma 12 px) z pasa wokół maski, bez skalowania kontrastu i bez
+rozmycia; resztka małej kartki w T10-04 zamalowana interpolacją poziomą blatu. Poza maską różnica 0 (obie klatki).
+Błąd pośredni wyłapany na obrazie: pierwsze sklejenie (rozmycie i skalowanie kontrastu) dawało rozmyte, „duchowe”
+kartki i schodek przy rogu w T10-02 (szare kontury brane za rękaw) — poprawione przed zapisem.
+
+Profil jasności (L) w miejscach usunięć: T10-02, kolumny x 1060–1160 co 20, y 684–714: 232–244 (odniesienie poza
+łatką x 1185/1200: 239–245) — spadek ≤ 7 tylko w wierszu 684 tuż pod rękawem; x 980–1040 = 206–227 to cień rękawa
+(w bazie ten sam cień w y 711–714: 210–223; symetryczny do cienia lewego rękawa). T10-04, kolumny x 740–940 co 40,
+y 760–805: 213–239, bez skoków między wierszami > 4; przy x 940 = 213–218 wobec odniesienia x 1010/1030 = 208–214.
+Wycinek 1:1 i 3×: brak smug, krawędzi łatki i resztek kartek.
+
+Pliki: `T10-02_start_v2.jpg`, `T10-04_start_v4.jpg` (+ meta); do `odrzucone/`: `T10-02_start`, `T10-04_start_v3`.
+Plansza pod nową nazwą `T10_klatki_FINAL_v2_do_akceptacji.jpg` (poprzednia `T10_klatki_FINAL_do_akceptacji.jpg` bez zmian).
+Koszt rundy 3: 0,08 USD; suma tematu 0,12 USD / 0,60 USD.
