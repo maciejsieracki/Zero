@@ -1,0 +1,34 @@
+{
+ "id": "M02_PSE_SALA_PL_popoludnie_v2",
+ "kind": "obraz",
+ "temat": "ZERO-E01-REF-001-sala-pse-pelna",
+ "decyzja": "ECHO-167",
+ "model": "dola-seedream-5-5-261028",
+ "size": "2560x1440",
+ "tryb": "edycja",
+ "response_format": "b64_json",
+ "watermark": false,
+ "prompt": "Edit the input image ONLY by adding seated people. Keep EXACTLY the same as in the input image: the camera position, lens, framing and perspective, the lighting and colours, the architecture (walls, ceiling, cable trays, windows, glass walls and the glass door), every desk, monitor, keyboard, desk telephone and chair in the same place, the cabinet and the plants, and the big wall screen with EXACTLY the same picture on it as in the input image (same map, same colours, unchanged). Make the control room FULLY STAFFED: on EVERY chair at EVERY desk and workstation - in the foreground, in the middle and in every row in the depth - sits a different control-room operator, seated on the chair, facing their own monitors and calmly working (hands on the keyboard or mouse; some wear a headset, some hold a desk phone receiver). Every workstation with monitors has exactly one seated person, including the desks at the left and right edges of the frame and the desks partly cut off by the frame. Varied men and women of different ages: short hair, grey hair, light blond or reddish hair, some bald; muted office clothes: white or pale shirts, pale blouses, grey, beige or green sweaters, cardigans. People further away are smaller and softer. Chairs that MUST each have a seated operator on them (check every one): the big chair in the bottom-LEFT corner at the desk with the coffee mug and papers: a grey-haired man in a beige sweater sits there reading the papers (do not add monitors to that desk); the chairs at the desks along the LEFT edge of the frame; the LEFT chair at the big desk in the centre (in front of the two monitors left of the frame centre); the chair at the desk on the right, in front of the single monitor near the windows; IMPORTANT: the large black office chair in the bottom-RIGHT corner, closest to the camera, left of the glass door frame, in front of the desk with papers: a man with short grey hair in a white shirt SITS IN this chair with his back to the camera, his head and shoulders rise above the backrest and cover its top edge, his hands on the papers on that desk; the chair behind the glass door on the far right; and EVERY chair in the back rows: above every chair back in the depth there is the head and shoulders of a seated person. EXACTLY ONE chair stays EMPTY - this is the reserved seat: the chair at the RIGHT workstation of the large desk in the centre of the frame (the chair in front of the two monitors just to the right of the frame centre, in the middle distance; NOT the big foreground chair at the right).  That chair is empty and clean: no jacket, no coat, no bag, no backpack, no object on it or hanging on it. Apart from this ONE chair there is NO other empty chair at any desk in the whole image. Nobody standing, nobody walking, nobody in the aisles, nobody in a doorway; every glass door stays CLOSED. Hair and clothes of the operators: every woman has short hair or loose light-coloured hair (blond, grey, red, light brown) falling freely; every man has short neat hair; everyone wears light or mid-tone clothes (white, cream, beige, light grey, sage green); nobody wears a dark jacket. Exactly ONE big wall screen (do not add any screen). No readable text, letters or numbers anywhere. Same modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted background, exactly like the input image.",
+ "reference_ids": [
+  "M02_PSE_SALA_PL_popoludnie"
+ ],
+ "references": [
+  {
+   "id": "M02_PSE_SALA_PL_popoludnie",
+   "sha256": "4f629efe27874395c3087d5eb079236fff9c2f68fc87c9e7ebe4032fb8c32e8d"
+  }
+ ],
+ "proba": 2,
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "file": "M02_PSE_SALA_PL_popoludnie_v2.jpg",
+ "bytes": 5024188,
+ "sha256": "891f17dc2a74ed4b7ba83e20f7d4192a531d0d0b28274a7d8c7fe6df52b3ff17",
+ "estimated_usd_max": 0.043,
+ "elapsed_s": 35.2,
+ "created_at": "2026-12-07T17:01:04Z"
+}

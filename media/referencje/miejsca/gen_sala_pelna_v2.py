@@ -65,8 +65,9 @@ O_GLOWNY = occ([
  'the chairs at the desks along the LEFT edge of the frame',
  'the LEFT chair at the big desk in the centre (in front of the two monitors left of the frame centre)',
  'the chair at the desk on the right, in front of the single monitor near the windows',
- 'the big chair in the RIGHT foreground, partly cut off by the bottom edge, next to the glass door frame: an operator sits on '
- 'it seen from behind (head, shoulders and back above the chair back), working at the desk with papers on the right',
+ 'IMPORTANT: the large black office chair in the bottom-RIGHT corner, closest to the camera, left of the glass door frame, in '
+ 'front of the desk with papers: a man with short grey hair in a white shirt SITS IN this chair with his back to the camera, '
+ 'his head and shoulders rise above the backrest and cover its top edge, his hands on the papers on that desk',
  'the chair behind the glass door on the far right'])
 O_N = occ(['the LEFT and the MIDDLE big chairs at the front desk nearest to the camera (operators seen from behind, heads and '
            'shoulders above the chair backs)', 'every chair at the desks on the left side and on the right side of the frame',
