@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY the same background (the light building wall with windows), light, camera, lens and framing (medium two-shot, static, both seen from the knees up on the stone wall). The ONLY change is their pose: Michal (LEFT, the same young man as in the Michal input image, same face, the same light yellow cable-knit sweater with the green cartoon dinosaur wearing glasses on the chest) puts his LEFT arm around Karolina's shoulders and holds her close. Karolina (RIGHT, the same young woman as in the Karolina input image, same face, long dark brown hair, the same olive-green jacket over a white top, light trousers) is snuggled against him: her body leans into his side, her head rests lightly against his shoulder, and her RIGHT hand lies flat on his chest NEXT TO the dinosaur patch, so the whole dinosaur stays clearly visible. They sit close together on the low stone wall, relaxed and natural, warm soft smiles, looking at each other. EXACTLY TWO people, each once, both hands of each visible and anatomically correct. Karolina looks down at his sweater with a curious, teasing little smile. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the first input image. Warm golden morning light. No text, letters or logos. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/S1-K04_klatka0_stara.jpg",
+  "../referencje/postacie/MICHAL_22_glowny.jpg",
+  "../referencje/postacie/KAROLINA_19_glowny.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
