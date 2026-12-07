@@ -107,8 +107,9 @@ wstawka T−1 -> SCENA 17 (T0; dawniej 13) -> SCENA 18 Zero Day (T0; dawniej
 Bloki przeszłości: napisy liczone od teraźniejszości
 (40, 29, 15 i 12 lat wcześniej). Napis bloku 1 (scena 5) jest w filmie
 po angielsku: "WARSAW. 40 YEARS AGO" (właściciel 2026-12-07, ECHO-151;
-uchyla ECHO-150 pkt 1). Język napisów pozostałych bloków na ekranie --
-sprawa otwarta (do decyzji właściciela).
+uchyla ECHO-150 pkt 1). Wszystkie napisy "ile lat wcześniej" są na ekranie
+po angielsku (właściciel 2026-12-07, ECHO-152): "WARSAW. 29 YEARS AGO",
+"WARSAW. 15 YEARS AGO", "OSLO. 12 YEARS AGO".
 Foldery robocze, karty i oznaczenia ujęć (UJ…) mają DAWNE numery --
 przejście nowy <-> dawny numer: docs/produkcja/NUMERACJA_SCEN_E01.md (ECHO-123).
 ZASADA (właściciel 2026-12-06, ECHO-111): przy rozbieżności prawdą jest
@@ -887,7 +888,7 @@ SCENA 7  [dawniej: blok P2]  [CZAS: ok. 4 min]
 INT. LABORATORIUM UW / MIESZKANIE -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 35 LAT)
 
-  Napis dyskretny w rogu: "WARSZAWA. 29 LAT WCZEŚNIEJ."
+  Napis dyskretny w rogu (po angielsku, ECHO-152): "WARSAW. 29 YEARS AGO"
   Vera swobodniejsza, pewniejsza. Polski prawie bez akcentu.
 
 Laboratorium, późny wieczór. Vera i Marek przy tej samej tablicy.
@@ -1105,7 +1106,7 @@ SCENA 10  [dawniej: blok P3]  [CZAS: ok. 5 min]
 INT. KORYTARZ WYDZIAŁU / GABINET / MIESZKANIE -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 49 LAT)
 
-  Napis dyskretny w rogu: "WARSZAWA. 15 LAT WCZEŚNIEJ."
+  Napis dyskretny w rogu (po angielsku, ECHO-152): "WARSAW. 15 YEARS AGO"
   Vera w pełni siebie -- doświadczona, pewna, u szczytu kariery.
   Ale coś w jej twarzy czytamy inaczej niż wtedy.
 
@@ -1377,7 +1378,7 @@ SCENA 13  [dawniej: blok P4]  [CZAS: ok. 3,5 min]
 INT. GABINET W OSLO / MIESZKANIE W OSLO -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 52 LATA)
 
-  Napis dyskretny w rogu: "OSLO. 12 LAT WCZEŚNIEJ."
+  Napis dyskretny w rogu (po angielsku, ECHO-152): "OSLO. 12 YEARS AGO"
   Vera w Norwegii -- wróciła do swojego języka, swojego miasta.
   Ale nie do siebie.
 
