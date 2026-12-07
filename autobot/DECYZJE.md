@@ -660,3 +660,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Potwierdza odczyt z ECHO-193: Q31 = A (uśmiech zostaje), scena 6 v4 zaakceptowana (brak sprostowania).
 - Następny temat w kolejności: jedno przejście kontrolne przez gotowe sceny 0–6 i T−10 (poziomy muzyki, tła, głośność
   całościowa) — najpierw pomiar i propozycja, zmiany dopiero po pokazaniu właścicielowi. Koszt 0.
+
+## ECHO-197 (2026-12-07) — E01 w dwóch częściach; Q33 = A (sceny 1–4 z muzyką)
+
+- Polecenie właściciela: „Teraz wszystko zbierz i potnij na dwa odcinki. Mniej więcej równe czasowo”, po rozpisce:
+  „Idealny podział, a zrób wersję A.”
+- Podział: część 1 = czołówka, sceny 1, 2, 3, wstawka T−10 (ok. 4:06); część 2 = sceny 4, 5, 6 (ok. 4:14). Cięcia proste,
+  na granicy scen, bez skracania scen.
+- E01-MONTAZ-012-Q33 = A: sceny 1–4 w najnowszych wersjach z muzyką (podglądy), dotąd bez osobnej akceptacji — ocena
+  w całości. Scena 5 = podgląd v8, scena 6 = v4, T−10 = v7.
+- Decyzja techniczna orkiestratora: w scenie 3 nadmiar audio (0,36 s ponad obraz) przycinany do długości obrazu.
+- Poziomy bez zmian w tej wersji; wyrównanie po pomiarze (MIKS-011) i pokazaniu właścicielowi. Koszt 0.
