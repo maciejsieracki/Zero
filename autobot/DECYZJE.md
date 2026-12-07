@@ -731,3 +731,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   pytań: S06-006 z „Z Piotrem też.” (ECHO-111) oraz kwestie z pomiarowo potwierdzonym ucięciem końcówki (S06-003, P2-012,
   P2-008, P2-005, S06-001; P2-016 tylko jeśli nie zależy od decyzji o wariancie norweskim). Limit twardy 600 kredytów
   (szacunek ok. 200–350). Bez kwestii Q25 i zależnych od decyzji o małej Adze / Dąbrowskim.
+
+## ECHO-204 (2026-12-07) — Zasada stała: brakujące audio dogrywać od razu, bez pytania
+
+- Słowa właściciela: „Jeżeli czegoś brakuje, to trzeba od razu to dograć, nawet mnie nie pytaj.”
+- Zasada: brakujące lub wadliwe nagrania kwestii (brak pliku, brak słów względem scenariusza, ucięta końcówka, zły głos
+  postaci) orkiestrator zleca do nagrania od razu, bez pytania właściciela; informuje po fakcie z kosztem.
+- ODCZYT ORKIESTRATORA: obejmuje też 9 kwestii nagranych złymi głosami (Q25) — „brakuje” właściwego głosu. Do sprostowania
+  jednym zdaniem, jeśli intencja była inna. Nie obejmuje kwestii, których treść zależy od otwartej decyzji kanonicznej
+  (mała Aga: język/głos; wariant norweski) — te po decyzji.
+- Limit bezpieczeństwa na jedną sesję dograń: 3000 kredytów (ponad to — informacja do właściciela przed dalszym ciągiem).
+  Wideo i grafika nadal wstrzymane (ECHO-202).
