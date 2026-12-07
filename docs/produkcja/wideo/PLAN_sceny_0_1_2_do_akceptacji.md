@@ -1,6 +1,6 @@
 # ZERO E01 — Sceny 0, 1 i 2 (styl anime, najniższa jakość) — plan do akceptacji
 
-> **Aktualizacja 2026-12-07 (ECHO-148):** plan historyczny. Scena 1 (Karolina i Michał) w filmie: v19 zaakceptowana, kandydat v21 z przytuleniem (ECHO-146) — scenariusz E01 i `regeneracja/REGENERACJA_sceny_1.md`, sekcje 7–8.
+> **Aktualizacja 2026-12-07 (ECHO-148):** plan historyczny. Scena 1 (Karolina i Michał) w filmie: v21 z przytuleniem (ECHO-146) w odcinku od ECHO-149; wcześniej v19 — scenariusz E01 i `regeneracja/REGENERACJA_sceny_1.md`, sekcje 7–8.
 
 Stan: PROPOZYCJA do akceptacji właściciela. Nic płatnego nie zostało uruchomione.
 Data: 2026-12-05. Ustawienia (zgodnie z ECHO-081): Seedance 2.5 **Flash**, **480p**, 16:9, 24 kl./s, styl japońskiego anime.

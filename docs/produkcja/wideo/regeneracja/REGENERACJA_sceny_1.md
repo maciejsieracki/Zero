@@ -9,7 +9,7 @@ Oznaczenia: **[W]** = uwaga lub decyzja właściciela (cytat); **[O]** = moja ob
 
 ## 0. Status
 
-> **Stan na 2026-12-07 (ECHO-148):** tabela niżej opisuje v17 (historycznie). Zaakceptowana wersja to **v19** (sekcja 7). Nowy **kandydat v21 z przytuleniem** (`media/scena1/SCENA1_wideo_audio_v21_audio_v10.mp4`, 81,0 s) czeka na akceptację właściciela — sekcja 8.
+> **Stan na 2026-12-07 (ECHO-148):** tabela niżej opisuje v17 (historycznie). Poprzednia zaakceptowana wersja to **v19** (sekcja 7). W odcinku od ECHO-149 jest **v21 z przytuleniem** (`media/scena1/SCENA1_wideo_audio_v21_audio_v10.mp4`, 81,0 s) — sekcja 8.
 
 | Pole | Wartość |
 |---|---|
@@ -207,9 +207,9 @@ Filtr telefonu: `highpass=350 Hz, lowpass=3200 Hz, +2 dB`. Tło: `media/elevenla
 - Skopiowana do `media/E01_ADAM_do_testow/E01_SCENA01_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4`; przebudowane złożenia 00–01 oraz `…kolejnosc_0-3-1-2-4.mp4`.
 - Tła, szyld i tramwaj (7A): zostają na później — nie poprawiamy teraz.
 
-## 8. Przeróbka: przytulenie i kwestie w naturalnym tempie — kandydat v21 (ECHO-146, ECHO-148)
+## 8. Przeróbka: przytulenie i kwestie w naturalnym tempie — v21 (ECHO-146, ECHO-148, ECHO-149)
 
-**Status:** KANDYDAT — czeka na akceptację właściciela. Do akceptacji w złożeniach jest v19 (sekcja 7).
+**Status:** v21 + audio v10 w pliku sceny 01 i w złożeniach 00–01 i 00–05 (ECHO-149, commit 702bb51); poziomy kwestii wyrównane w całej scenie (decyzja 4A); ostateczna ocena właściciela później.
 
 | Pole | Wartość |
 |---|---|

@@ -1,6 +1,6 @@
 # A02 — Przewodnik wizualny E01 ADAM (narzedzie docelowe: Seedance 2.5)
 
-> **Aktualizacja 2026-12-07 (ECHO-148):** opisy Sceny 1 (murek; w nowej numeracji sc. 2) i bloku P1 (sc. 5) w tym pliku to plan sprzed produkcji. Obowiązuje film i scenopis wg filmu w scenariuszu E01: scena z murkiem — kandydat v21 z przytuleniem (K02_v2, insert K03_v2: Karolina głaszcze sweter obok dinozaura, nie chwyta; K04_v2), 81,0 s, czeka na akceptację (`regeneracja/REGENERACJA_sceny_1.md`, sekcja 8); scena 5 — zamknięta, 134 s (`KARTY_UJEC_P1.md`, sekcja A).
+> **Aktualizacja 2026-12-07 (ECHO-148):** opisy Sceny 1 (murek; w nowej numeracji sc. 2) i bloku P1 (sc. 5) w tym pliku to plan sprzed produkcji. Obowiązuje film i scenopis wg filmu w scenariuszu E01: scena z murkiem — v21 z przytuleniem w odcinku od ECHO-149 (K02_v2, insert K03_v2: Karolina głaszcze sweter obok dinozaura, nie chwyta; K04_v2), 81,0 s (`regeneracja/REGENERACJA_sceny_1.md`, sekcja 8); scena 5 — zamknięta, 134 s (`KARTY_UJEC_P1.md`, sekcja A).
 
 | Pole | Wartosc |
 |---|---|

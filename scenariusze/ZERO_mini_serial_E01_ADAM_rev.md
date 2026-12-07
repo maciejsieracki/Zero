@@ -244,7 +244,7 @@ Jest pusta.
   Dźwięk: cisza (bez tła i wentylacji), szept, dwa szelesty karteczki.
 
 
-SCENA 2  [dawniej: SCENA 1]  [CZAS: 1:21,0 -- kandydat v21; zaakceptowana v19: 1:16,5]
+SCENA 2  [dawniej: SCENA 1]  [CZAS: 1:21,0 -- v21 w odcinku, ECHO-149; poprzednio v19: 1:16,5]
 EXT./INT. WARSZAWA -- RANEK, ZWYKŁY DZIEŃ
 
   Muzyka: ciepła, ambientowa, miejska. Żadnego niepokoju.
@@ -324,7 +324,7 @@ Nikt nie znika z kadru -- są widoczni do ostatniej klatki.
 
 
   SCENOPIS WG FILMU (KANDYDAT v21 -- ECHO-146, ECHO-148)
-  STATUS: kandydat czeka na akceptację właściciela. Film:
+  STATUS: v21 + audio v10 w odcinku (ECHO-149); ostateczna ocena właściciela później. Film:
   media/scena1/SCENA1_wideo_audio_v21_audio_v10.mp4 (81,0 s).
   Do czasu akceptacji w złożeniach jest zaakceptowana v19 (76,5 s,
   ECHO-110, bez przytulenia); jej scenopis: kopia scenariusza
@@ -383,7 +383,7 @@ Nikt nie znika z kadru -- są widoczni do ostatniej klatki.
   Dźwięk: tło ulicy z tramwajem, głos Marty z filtrem telefonu.
   Kwestie na ekranie ok. -26 LUFS, telefon ok. -28 LUFS, wibracja
   ok. -22 LUFS (audio v10).
-  Wersja filmu: v21 z audio v10 -- KANDYDAT (czeka na akceptację).
+  Wersja filmu: v21 z audio v10 -- w odcinku (ECHO-149).
 
 
 SCENA 3  [dawniej: SCENA 2]  [CZAS: 1:02,2]

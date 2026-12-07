@@ -1,6 +1,6 @@
 # E01 — realne czasy mowy wszystkich kwestii (ECHO-104)
 
-> **Aktualizacja 2026-12-07 (ECHO-148):** kwestia E01-P1-012 (Vera, UJ3-16) zmieniona w ECHO-147 na „Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.” — nagranie w filmie `media/elevenlabs_nowe/E01_P1_vera/E01-P1-012_VERA_tata_z_Polski_take2.mp3` (4,27 s; mowa w klipie UJ3-16 1,54–5,82 s). Wiersz E01-P1-012 niżej opisuje stare nagranie (`034_…`) i nie obowiązuje. Kwestie sceny z Karoliną i Michałem w filmie (kandydat v21, audio v10): `REGENERACJA_sceny_1.md`, sekcja 8.
+> **Aktualizacja 2026-12-07 (ECHO-148):** kwestia E01-P1-012 (Vera, UJ3-16) zmieniona w ECHO-147 na „Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.” — nagranie w filmie `media/elevenlabs_nowe/E01_P1_vera/E01-P1-012_VERA_tata_z_Polski_take2.mp3` (4,27 s; mowa w klipie UJ3-16 1,54–5,82 s). Wiersz E01-P1-012 niżej opisuje stare nagranie (`034_…`) i nie obowiązuje. Kwestie sceny z Karoliną i Michałem w filmie (v21, audio v10, w odcinku od ECHO-149): `REGENERACJA_sceny_1.md`, sekcja 8.
 
 Pomiar: `python3 narzedzia/czasy_realne_E01.py` (ffmpeg silencedetect -40 dB / 0,15 s). **Okno ust w pliku** = od-do mowy liczone od początku pliku MP3; przy układaniu ujęcia dodaj moment wejścia pliku na osi ujęcia (pre-roll 1 s, §12). Kwestie oznaczone „wiele” leżą w jednym pliku z innymi (nagranie dialogu) — okno dotyczy całego pliku.
 
