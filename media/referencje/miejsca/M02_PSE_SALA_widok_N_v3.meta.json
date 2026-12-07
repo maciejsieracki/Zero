@@ -1,0 +1,40 @@
+{
+ "id": "M02_PSE_SALA_widok_N_v3",
+ "kind": "obraz",
+ "temat": "ZERO-E01-REF-001-sala-pse-pelna",
+ "runda": 2,
+ "decyzja": [
+  "ECHO-175",
+  "ECHO-177"
+ ],
+ "metoda": "latka lokalna: wycinek -> edycja Seedream -> wklejenie (cale ROI, miekka krawedz 14 px), dopasowanie koloru; poza ROI piksele _v2",
+ "baza": "M02_PSE_SALA_widok_N_v2.jpg",
+ "wycinek_xywh": [
+  1280,
+  480,
+  1280,
+  960
+ ],
+ "roi_w_wycinku": [
+  360,
+  380,
+  980,
+  960
+ ],
+ "udzial_maski_w_wycinku": 0.2643,
+ "model": "dola-seedream-5-5-261028",
+ "prompt": "Edit this image minimally. Keep EVERYTHING else exactly the same: framing, perspective, light, colours, desks, monitors, chairs, floor, walls, windows and all the other people. The large empty black office chair at the bottom centre of the image, in front of the front desk with the dark monitor: seat a bald man in a sage-green sweater on it, seen from behind, his head and shoulders above the backrest. The person sits on the chair, facing the monitors, calmly working with hands on the keyboard or mouse. Nobody standing, no new objects, no bag or jacket, no text or letters. Same anime style, clean line art, soft cel shading.",
+ "proba": 1,
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 4800,
+  "total_tokens": 4800
+ },
+ "size": "2560x1440",
+ "file": "M02_PSE_SALA_widok_N_v3.jpg",
+ "bytes": 798207,
+ "sha256": "aa1d766dfb6272ba5edaab749f28699315082632728f90ea64b6b8e84e18bbd8",
+ "estimated_usd_max": 0.043,
+ "created_at": "2026-12-07T17:35:52Z"
+}

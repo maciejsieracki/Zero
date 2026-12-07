@@ -1,0 +1,40 @@
+{
+ "id": "M02_PSE_SALA_PL_widok_S_v3",
+ "kind": "obraz",
+ "temat": "ZERO-E01-REF-001-sala-pse-pelna",
+ "runda": 2,
+ "decyzja": [
+  "ECHO-175",
+  "ECHO-177"
+ ],
+ "metoda": "latka lokalna: wycinek -> edycja Seedream -> wklejenie (cale ROI, miekka krawedz 14 px), dopasowanie koloru; poza ROI piksele _v2",
+ "baza": "M02_PSE_SALA_PL_widok_S_v2.jpg",
+ "wycinek_xywh": [
+  1000,
+  480,
+  1280,
+  960
+ ],
+ "roi_w_wycinku": [
+  320,
+  170,
+  900,
+  760
+ ],
+ "udzial_maski_w_wycinku": 0.2417,
+ "model": "dola-seedream-5-5-261028",
+ "prompt": "Edit this image minimally. Keep EVERYTHING else exactly the same: framing, perspective, light, colours, desks, monitors, chairs, floor, walls, windows and all the other people. Two changes: 1) the empty black office chair at the desk with two monitors in the centre-right of the image: seat a man with short grey hair in a light grey sweater on it, facing the monitors. 2) In the row behind, between the blonde woman on the phone and the man with the headset, the empty chair there gets a seated woman with short red hair. The person sits on the chair, facing the monitors, calmly working with hands on the keyboard or mouse. Nobody standing, no new objects, no bag or jacket, no text or letters. Same anime style, clean line art, soft cel shading.",
+ "proba": 1,
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 4800,
+  "total_tokens": 4800
+ },
+ "size": "2560x1440",
+ "file": "M02_PSE_SALA_PL_widok_S_v3.jpg",
+ "bytes": 570146,
+ "sha256": "c22e16d6e145d9b741203194a773b5cfda2f2968540e5deb8e4fda9da5286b97",
+ "estimated_usd_max": 0.043,
+ "created_at": "2026-12-07T17:36:01Z"
+}
