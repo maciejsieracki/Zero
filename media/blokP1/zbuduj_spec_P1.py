@@ -232,8 +232,8 @@ clips = [
  {'id': 'UJ3-08_v2', 'duration_s': 12, 'speaks': True, 'first_frame': K + 'UJ3-08_start.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that corridor, door wall, the ONE narrow door frame, the '
   'office seen through it, the camera, the framing and the light for the whole clip. ' + STATIC + VERA + DAB +
-  'DOOR (very important): the office door is ALREADY OPEN INTO THE OFFICE and does NOT move in this clip: its single leaf '
-  'stays INSIDE the room against the inner wall, seen edge-on as a narrow strip, exactly as in the first frame. There is '
+  'DOOR (very important): the office door is ALREADY OPEN INTO THE OFFICE at 90 degrees and does NOT move in this clip: its '
+  'single leaf is hinged on the FAR jamb and stands INSIDE the room, perpendicular to the door wall, its inner face seen through the doorway behind Dabrowski, exactly as in the first frame. There is '
   'NO door leaf in the corridor, NO second door, NO second leaf, NO second door frame, NO cork board or notice board; the '
   'doorway never gets wider, never doubles, never moves; nobody touches the door. '
   'Dabrowski stands on the threshold turned to the LEFT, the white coffee mug in his LEFT hand, his RIGHT arm down. Vera '
