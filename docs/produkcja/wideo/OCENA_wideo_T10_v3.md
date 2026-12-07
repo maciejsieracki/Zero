@@ -54,3 +54,17 @@ Plik: `media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v5.mp4` (28,4
 | (6) Wybrzmienie | PASS | Plik v2a > −60 dBFS do 2,96 s. Stem w 3,0–5,1 s na poziomie szumu kodeka (−63…−71 dB). Pierwsze słowo 5,255 s. |
 
 Uwaga z v3/v4 o rampie jest załatwiona. Pozostaje tylko odsłuch właściciela (wymowa „wu-ha-o”, charakter dżingla).
+
+---
+
+## Dodatek 3: v6 (commit 0a50ae6, ECHO-194: pasek do cięcia na zbliżenie, koniec przed obrotem głowy) — **PASS-WITH-NOTES**
+
+Plik: `media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v6.mp4` (608 klatek, obraz 25,333 s, audio 25,344 s, 2,67 MB). Pomiar własny, koszt 0.
+
+| Punkt | Wynik | Pomiar |
+|---|---|---|
+| (1) Pasek | PASS | Klatki 0–401: pasek zgodny z wzorcem (odchyłka ≤ 2,7/255). Klatki 402–607: brak paska (odchyłka ≥ 76/255); przejście dokładnie 401 → 402. W zbliżeniu (402, 450, 560) i w UJ6-04 pod dawnym paskiem widać czysty obraz: szyja, włosy, biurko, bez cieni, ramek i duchów. Jakość przekodowanego odcinka 402–607 względem v5 (poza obszarem paska): PSNR 43,6 dB, ostrość identyczna (Laplacian 227/212/221 vs 228/212/220). |
+| (2) Koniec | PASS | W v5 obrót głowy w lewo zaczyna się ok. klatki 622–624 (przesunięcie twarzy, spadek dopasowania z 0,99 do 0,92). W v6 twarz stoi od 590 do 607 (przesunięcie ≤ 2 px), więc koniec wypada ok. 0,6 s przed obrotem. Kartka odłożona: ruch na blacie wygasa w klatce 605 (różnice 8,0 → 0,8 → 0,2), ostatnie 2 klatki nieruchome. Prezenterka patrzy prosto. |
+| (3) Wyciszenie końca | PASS-WITH-NOTES | Audio = v5 do ~24,9 s, potem wyciszenie do −78 dB na 25,32 s. Szczyt szelestu odłożenia (25,16 s) zachowany: −40,3 dB wobec −39,0 w v5, czyli −1,3 dB; wybrzmienie 25,20–25,24 s cichsze o 5–8 dB. Szelest nie jest ucięty w połowie, ale wyciszenie zaczyna się ok. 0,25 s przed nim. Do rozważenia start wyciszenia ok. 25,2 s (koszt 0). Nieblokujące. |
+| (4) Mowa, usta, dżingiel | PASS | Audio 0–24,9 s: v6−v5 = −62,8 dB względem sygnału, czyli identyczne (dżingiel v2a z rampą 20 ms i mowa jak v5). Obraz 0–401 i treść 402–607 jak w v5, więc synchronizacja ust bez zmian. |
+| (5) Klatki 0–401 | PASS | Średnia różnica v6−v5 0,05/255 (maks. 0,61), PSNR ~93 dB: praktycznie identyczne. |
