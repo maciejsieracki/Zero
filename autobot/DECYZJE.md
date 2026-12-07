@@ -711,3 +711,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Otwarte do decyzji: plansza referencyjna pełnej sali, Q24 (budżet), Q25 (9 kwestii złymi głosami).
 - Dopowiedzenie właściciela: „A tylko będziemy zlecać same filmy.” ODCZYT ORKIESTRATORA: zdjęcia (klatki startowe,
   referencje) robimy przez API GPT; płatnie zlecamy już tylko wideo (klipy z klatek), nadal za zgodą z podanym kosztem.
+
+## ECHO-202 (2026-12-07) — Zgoda na audio po listach 1 i 2; bez wideo i bez grafiki
+
+- Słowa właściciela: „Możemy zlecić wykonanie audio po dokończeniu listy numer jeden i dwa. Po audio jest taniej i tam
+  nie ma limitu, ale wideo na razie nie robimy. A nie grafika.”
+- Zgoda: generacja audio (głosy kwestii, efekty, muzyka — usługa głosowa w kredytach) po zakończeniu i ocenie tematów
+  PROCES-013 (rejestr błędów, checklisty) i UJECIA-014 (plany, analiza dwóch najbliższych sekwencji).
+- Bez generacji wideo i bez grafiki (zdjęć) do odwołania — grafika po odnowieniu limitu GPT (ECHO-201).
+- ODCZYT ORKIESTRATORA: zakres audio = kwestie dwóch najbliższych sekwencji w kolejności filmu (zgodnie z wymową
+  z rejestru błędów, np. WHO = „wu-ha-o”); przed startem orkiestrator podaje właścicielowi szacunek kredytów (informacyjnie),
+  zgoda obowiązuje. Ponowne nagranie 9 kwestii złymi głosami (Q25) — tylko po odpowiedzi na Q25.
