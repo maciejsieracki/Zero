@@ -387,3 +387,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Cytat: „Q14a”.
 - Decyzja: Q14 = A — plecak Marty leży na jej własnym (jedynym wolnym) krześle przez całą scenę 3; bez dodatkowego
   krzesła bez biurka. Referencje sali (ECHO-167) pozostają z pustym krzesłem — plecak dochodzi dopiero w klatkach sceny 3.
+
+## ECHO-169 (2026-12-07) — Muzyka tylko do scen wykonanych lub w wykonaniu
+
+- Cytat: „Halo, ale my na razie generujemy muzykę tylko do maksymalnie tych scen, które wykonaliśmy lub wykonujemy.
+  Nie jedziemy do przodu.”
+- Decyzja (zasada stała): muzykę generujemy wyłącznie do scen gotowych albo będących w produkcji. Teraz: sceny 2 i 5
+  (gotowe), 3 i 6 (w produkcji — wg opisu muzyki bez muzyki), wstawka T−10 (następna w kolejności, ECHO-157).
+- Skutek: pytanie Q18 (muzyka we wszystkich scenach) bezprzedmiotowe; Q16 (koniec sceny 16) odłożone do produkcji
+  sceny 16. Wersje robocze na zapas (sceny 7, 10, 13, 16, 18, dżingiel T−7) zostają w repo jako robocze, nie są
+  rozwijane ani miksowane do czasu produkcji tych scen.
+- Korekta orkiestratora: wcześniejsze zlecenia (ECHO-159, ECHO-166) wygenerowały muzykę na zapas — błąd kolejności
+  względem tej zasady; nowych utworów do przodu nie zlecam.
