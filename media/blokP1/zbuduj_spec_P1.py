@@ -311,6 +311,20 @@ clips = [
   'side and spreads them in the middle of the desk. 1.0-5.0 s Vera opens her notebook and starts writing with a pen. '
   'Quiet work, nobody speaks, all mouths closed. The door stays closed, the mug stays on the desk. ' + PHYS +
   'EXACTLY TWO people, each appears ONCE.'},
+ # ECHO-140: UJ3-16 - mapa zlozona w LEWEJ (dalszej) rece opuszczonej w dol, Vera nie czyta z kartki
+ {'id': 'UJ3-16_v3', 'duration_s': 9, 'speaks': True, 'first_frame': K + 'UJ3-16_start_v4.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that office, camera, framing, furniture, light and both '
+  'people in their places for the whole clip. ' + STATIC + ROOM + VERA + DAB +
+  'Vera STANDS on the LEFT in front of the desk next to the EMPTY wooden armchair with armrests (pushed in, it stays there '
+  'the whole clip), facing RIGHT, the backpack on her shoulders. The FOLDED map is in her LEFT hand - the arm on the FAR '
+  'side of her body - hanging relaxed DOWN at her thigh for the WHOLE clip; she never lifts it, never unfolds it, never '
+  'looks at it, never moves it to the other hand. Her RIGHT hand (nearest to the camera) is EMPTY and hangs relaxed down. '
+  'She looks at Dabrowski, NOT at any paper. Dabrowski SITS on the green chair behind the desk on the RIGHT, facing LEFT, '
+  'looking slightly UP at her; he does not stand up. Nobody walks. Second by second: 0-1.3 s they look at each other. '
+  'Speaking window 1.50 to 7.40: Vera, modest and quiet, slightly shy in front of the professor, looking at him and '
+  'lowering her eyes to the floor only briefly now and then, says in Polish {Uczyłam się rok przed przyjazdem. Słowniki, '
+  'kursy. Wiedziałam, że tu jadę.} softly, not firmly. Dabrowski listens, mouth closed, forearms on the desk. '
+  '7.5-9.0 s silence. ' + LIP + PHYS + 'EXACTLY TWO people, each appears ONCE.'},
  # ECHO-139: krzeslo goscia = drewniany fotelik z DWOMA podlokietnikami (jak w UJ3-18), Vera siada MIEDZY nimi
  {'id': 'UJ3-19_v2', 'duration_s': 6, 'first_frame': K + 'UJ3-19_start_v2.jpg', 'last_frame': K + 'UJ3-19_koniec_v2.jpg',
   'body': 'The first frame and the last frame are given as images: keep EXACTLY that office, camera, framing, furniture and '
