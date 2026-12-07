@@ -1,0 +1,597 @@
+{
+ "temat": "ZERO-E01-MONTAZ-012-dwie-czesci",
+ "decyzje": [
+  "ECHO-197 (podzial po T-10, Q33=A)",
+  "ECHO-199 (sceny z wyrownana mowa)",
+  "ECHO-200 (pelna jakosc, limit 25 MB uchylony)"
+ ],
+ "kolejnosc_filmu": "0, 1, 2, 3, wstawka T-10, | podzial | 4, 5, 6 (NUMERACJA_SCEN_E01.md, ECHO-111/157)",
+ "skrypt": "media/E01_ADAM_odcinki/montaz/zloz_czesci_v2.py",
+ "kontrola": "media/E01_ADAM_odcinki/montaz/kontrola_czesci_v2.py",
+ "format": {
+  "wideo": "H.264 High, 854x480, 24 kl/s CFR, yuv420p, CRF 8 preset slow (sceny 2 i 3: strefa crf=5), +faststart",
+  "audio": "AAC-LC 48 kHz stereo 256 kb/s (sceny 0, 2, 3 przeliczone z 44,1 kHz), bez limitera"
+ },
+ "zasady_skladu": [
+  "proste ciecie, bez przerw; kazda klatka obrazu dokladnie raz",
+  "audio kazdej sceny = dokladnie klatki*2000 probek 48 kHz (przyciete/dopelnione do dlugosci obrazu)",
+  "scena 3: audio przyciete do obrazu (decyzja orkiestratora): z glowy 0,023 s (obraz zrodla startuje 0,023031 s po audio - synchronizacja jak w zrodle), z konca 0,040 s"
+ ],
+ "roznica_dlugosci_czesci_s": 8.1667,
+ "czesci": {
+  "czesc1": {
+   "plik": "media/E01_ADAM_odcinki/E01_ADAM_czesc1_v2.mp4",
+   "rozmiar_B": 77130815,
+   "klatki_zmierzone": 5909,
+   "klatki_suma_scen": 5909,
+   "dlugosc_s": 246.2083,
+   "audio_probki_48k": 11817984,
+   "audio_minus_obraz_ms": -0.33,
+   "blackdetect_cale": [
+    [
+     0.0,
+     0.416667
+    ],
+    [
+     3.91667,
+     4.0
+    ],
+    [
+     29.5,
+     29.625
+    ],
+    [
+     34.875,
+     35.0
+    ]
+   ],
+   "silencedetect_cale_-60dB_0.1s": [
+    [
+     0.0,
+     1.99675
+    ],
+    [
+     29.4975,
+     36.1457
+    ],
+    [
+     78.9153,
+     79.0294
+    ],
+    [
+     79.0889,
+     79.6983
+    ],
+    [
+     160.286,
+     160.591
+    ],
+    [
+     222.456,
+     222.607
+    ]
+   ],
+   "zlacza": [
+    {
+     "t_s": 35.0,
+     "black_w_oknie_2s": [
+      [
+       34.875,
+       35.0
+      ]
+     ],
+     "cisza_w_oknie_2s": [
+      [
+       29.4975,
+       36.1457
+      ]
+     ]
+    },
+    {
+     "t_s": 79.5,
+     "black_w_oknie_2s": [],
+     "cisza_w_oknie_2s": [
+      [
+       78.9153,
+       79.0294
+      ],
+      [
+       79.0889,
+       79.6983
+      ]
+     ]
+    },
+    {
+     "t_s": 160.541667,
+     "black_w_oknie_2s": [],
+     "cisza_w_oknie_2s": [
+      [
+       160.286,
+       160.591
+      ]
+     ]
+    },
+    {
+     "t_s": 222.708333,
+     "black_w_oknie_2s": [],
+     "cisza_w_oknie_2s": [
+      [
+       222.456,
+       222.607
+      ]
+     ]
+    }
+   ],
+   "sceny": [
+    {
+     "nr": "0",
+     "tresc": "Czolowka",
+     "plik_zrodlowy": "media/E01_ADAM_sceny_finalne/E01_SCENA00_ADAM_Czolowka.mp4",
+     "crf": "8",
+     "start_klatka": 0,
+     "start_s": 0.0,
+     "klatki": 840,
+     "dlugosc_s": 35.0,
+     "audio_zrodla_Hz": 44100,
+     "audio_zrodla_ponad_obraz_s": 0.015692,
+     "kontrola": {
+      "zrodlo_black_krawedzie": [
+       [
+        0.0,
+        0.416667
+       ],
+       [
+        34.875,
+        34.9583
+       ]
+      ],
+      "zrodlo_cisza_krawedzie": [
+       [
+        0.0,
+        1.99721
+       ],
+       [
+        29.4975,
+        35.0157
+       ]
+      ],
+      "koniec_sceny_audio_przesuniecie_probek": -2400,
+      "korelacja": 0.0,
+      "koniec_sceny_obraz_przesuniecie_klatek": 0,
+      "obraz_psnr_dopasowania": 72.33,
+      "poczatek_sceny_obraz_przesuniecie_klatek": -2,
+      "ssim": 0.999236,
+      "psnr_dB": 59.077423,
+      "psnr_min_klatki_dB": 52.96,
+      "klatek_porownanych": 840,
+      "poziomy": {
+       "czesc": {
+        "I_LUFS": -30.9,
+        "TP_dBTP": -12.2,
+        "mowa_LUFS": null
+       },
+       "zrodlo_przyciete": {
+        "I_LUFS": -30.9,
+        "TP_dBTP": -12.2,
+        "mowa_LUFS": null
+       },
+       "TP_ponad_-1dBTP": false,
+       "mowa_w_celu_-20,5+-1": true
+      }
+     }
+    },
+    {
+     "nr": "1",
+     "tresc": "Oslo, BSL-4",
+     "plik_zrodlowy": "media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4",
+     "crf": "8",
+     "start_klatka": 840,
+     "start_s": 35.0,
+     "klatki": 1068,
+     "dlugosc_s": 44.5,
+     "audio_zrodla_Hz": 48000,
+     "audio_zrodla_ponad_obraz_s": 0.001333,
+     "kontrola": {
+      "zrodlo_black_krawedzie": [],
+      "zrodlo_cisza_krawedzie": [
+       [
+        0.0,
+        1.14571
+       ],
+       [
+        43.9153,
+        44.0294
+       ],
+       [
+        44.0889,
+        44.5013
+       ]
+      ],
+      "koniec_sceny_audio_przesuniecie_probek": 0,
+      "korelacja": 1.0,
+      "koniec_sceny_obraz_przesuniecie_klatek": -2,
+      "obraz_psnr_dopasowania": 57.14,
+      "poczatek_sceny_obraz_przesuniecie_klatek": 0,
+      "ssim": 0.999162,
+      "psnr_dB": 57.952741,
+      "psnr_min_klatki_dB": 54.54,
+      "klatek_porownanych": 1067,
+      "poziomy": {
+       "czesc": {
+        "I_LUFS": -22.3,
+        "TP_dBTP": -7.1,
+        "mowa_LUFS": -20.52
+       },
+       "zrodlo_przyciete": {
+        "I_LUFS": -22.3,
+        "TP_dBTP": -7.1,
+        "mowa_LUFS": -20.52
+       },
+       "TP_ponad_-1dBTP": false,
+       "mowa_w_celu_-20,5+-1": true
+      }
+     }
+    },
+    {
+     "nr": "2",
+     "tresc": "Nowy Swiat, Michal i Karolina",
+     "plik_zrodlowy": "media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4",
+     "crf": "5",
+     "start_klatka": 1908,
+     "start_s": 79.5,
+     "klatki": 1945,
+     "dlugosc_s": 81.041667,
+     "audio_zrodla_Hz": 44100,
+     "audio_zrodla_ponad_obraz_s": 0.019195,
+     "kontrola": {
+      "zrodlo_black_krawedzie": [],
+      "zrodlo_cisza_krawedzie": [
+       [
+        0.0,
+        0.198322
+       ],
+       [
+        80.7866,
+        81.0609
+       ]
+      ],
+      "koniec_sceny_audio_przesuniecie_probek": 0,
+      "korelacja": 0.9991,
+      "koniec_sceny_obraz_przesuniecie_klatek": 0,
+      "obraz_psnr_dopasowania": 54.82,
+      "poczatek_sceny_obraz_przesuniecie_klatek": 0,
+      "ssim": 0.999266,
+      "psnr_dB": 58.436584,
+      "psnr_min_klatki_dB": 52.93,
+      "klatek_porownanych": 1944,
+      "poziomy": {
+       "czesc": {
+        "I_LUFS": -22.6,
+        "TP_dBTP": -1.9,
+        "mowa_LUFS": -20.61
+       },
+       "zrodlo_przyciete": {
+        "I_LUFS": -22.6,
+        "TP_dBTP": -1.9,
+        "mowa_LUFS": -20.6
+       },
+       "TP_ponad_-1dBTP": false,
+       "mowa_w_celu_-20,5+-1": true
+      }
+     }
+    },
+    {
+     "nr": "3",
+     "tresc": "Centrum PSE, Normalna sroda",
+     "plik_zrodlowy": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4",
+     "crf": "5",
+     "start_klatka": 3853,
+     "start_s": 160.541667,
+     "klatki": 1492,
+     "dlugosc_s": 62.166667,
+     "audio_zrodla_Hz": 44100,
+     "audio_zrodla_ponad_obraz_s": 0.039781,
+     "kontrola": {
+      "zrodlo_black_krawedzie": [],
+      "zrodlo_cisza_krawedzie": [
+       [
+        61.9378,
+        62.088
+       ],
+       [
+        62.1054,
+        62.2295
+       ]
+      ],
+      "koniec_sceny_audio_przesuniecie_probek": -1,
+      "korelacja": 1.0,
+      "koniec_sceny_obraz_przesuniecie_klatek": 0,
+      "obraz_psnr_dopasowania": 56.3,
+      "poczatek_sceny_obraz_przesuniecie_klatek": 0,
+      "ssim": 0.999124,
+      "psnr_dB": 57.544518,
+      "psnr_min_klatki_dB": 52.77,
+      "klatek_porownanych": 1491,
+      "poziomy": {
+       "czesc": {
+        "I_LUFS": -23.1,
+        "TP_dBTP": -3.0,
+        "mowa_LUFS": -20.36
+       },
+       "zrodlo_przyciete": {
+        "I_LUFS": -23.1,
+        "TP_dBTP": -3.0,
+        "mowa_LUFS": -20.37
+       },
+       "TP_ponad_-1dBTP": false,
+       "mowa_w_celu_-20,5+-1": true
+      }
+     }
+    },
+    {
+     "nr": "T-10",
+     "tresc": "wstawka T-10, serwis TV",
+     "plik_zrodlowy": "media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v8.mp4",
+     "crf": "8",
+     "start_klatka": 5345,
+     "start_s": 222.708333,
+     "klatki": 564,
+     "dlugosc_s": 23.5,
+     "audio_zrodla_Hz": 48000,
+     "audio_zrodla_ponad_obraz_s": 0.009333,
+     "kontrola": {
+      "zrodlo_black_krawedzie": [],
+      "zrodlo_cisza_krawedzie": [],
+      "koniec_sceny_audio_przesuniecie_probek": 0,
+      "korelacja": 1.0,
+      "koniec_sceny_obraz_przesuniecie_klatek": 0,
+      "obraz_psnr_dopasowania": 54.74,
+      "poczatek_sceny_obraz_przesuniecie_klatek": 0,
+      "ssim": 0.999257,
+      "psnr_dB": 58.968915,
+      "psnr_min_klatki_dB": 54.81,
+      "klatek_porownanych": 564,
+      "poziomy": {
+       "czesc": {
+        "I_LUFS": -21.1,
+        "TP_dBTP": -4.7,
+        "mowa_LUFS": -20.73
+       },
+       "zrodlo_przyciete": {
+        "I_LUFS": -21.1,
+        "TP_dBTP": -4.7,
+        "mowa_LUFS": -20.72
+       },
+       "TP_ponad_-1dBTP": false,
+       "mowa_w_celu_-20,5+-1": true
+      }
+     }
+    }
+   ]
+  },
+  "czesc2": {
+   "plik": "media/E01_ADAM_odcinki/E01_ADAM_czesc2_v2.mp4",
+   "rozmiar_B": 55376745,
+   "klatki_zmierzone": 6105,
+   "klatki_suma_scen": 6105,
+   "dlugosc_s": 254.375,
+   "audio_probki_48k": 12210176,
+   "audio_minus_obraz_ms": 3.67,
+   "blackdetect_cale": [],
+   "silencedetect_cale_-60dB_0.1s": [
+    [
+     72.4963,
+     72.6153
+    ],
+    [
+     181.331,
+     181.71
+    ],
+    [
+     181.717,
+     181.934
+    ],
+    [
+     181.955,
+     182.228
+    ],
+    [
+     254.227,
+     254.344
+    ]
+   ],
+   "zlacza": [
+    {
+     "t_s": 72.5,
+     "black_w_oknie_2s": [],
+     "cisza_w_oknie_2s": [
+      [
+       72.4963,
+       72.6153
+      ]
+     ]
+    },
+    {
+     "t_s": 181.333333,
+     "black_w_oknie_2s": [],
+     "cisza_w_oknie_2s": [
+      [
+       181.331,
+       181.71
+      ],
+      [
+       181.717,
+       181.934
+      ],
+      [
+       181.955,
+       182.228
+      ]
+     ]
+    }
+   ],
+   "sceny": [
+    {
+     "nr": "4",
+     "tresc": "Szpital, Aga",
+     "plik_zrodlowy": "media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga_v2.mp4",
+     "crf": "8",
+     "start_klatka": 0,
+     "start_s": 0.0,
+     "klatki": 1740,
+     "dlugosc_s": 72.5,
+     "audio_zrodla_Hz": 48000,
+     "audio_zrodla_ponad_obraz_s": 0.012,
+     "kontrola": {
+      "zrodlo_black_krawedzie": [],
+      "zrodlo_cisza_krawedzie": [],
+      "koniec_sceny_audio_przesuniecie_probek": 0,
+      "korelacja": 1.0,
+      "koniec_sceny_obraz_przesuniecie_klatek": 0,
+      "obraz_psnr_dopasowania": 57.49,
+      "poczatek_sceny_obraz_przesuniecie_klatek": 0,
+      "ssim": 0.999235,
+      "psnr_dB": 58.62409,
+      "psnr_min_klatki_dB": 51.75,
+      "klatek_porownanych": 1740,
+      "poziomy": {
+       "czesc": {
+        "I_LUFS": -21.2,
+        "TP_dBTP": -3.2,
+        "mowa_LUFS": -20.52
+       },
+       "zrodlo_przyciete": {
+        "I_LUFS": -21.2,
+        "TP_dBTP": -3.2,
+        "mowa_LUFS": -20.51
+       },
+       "TP_ponad_-1dBTP": false,
+       "mowa_w_celu_-20,5+-1": true
+      }
+     }
+    },
+    {
+     "nr": "5",
+     "tresc": "UW, Vera i Dabrowski",
+     "plik_zrodlowy": "media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v8.mp4",
+     "crf": "8",
+     "start_klatka": 1740,
+     "start_s": 72.5,
+     "klatki": 2612,
+     "dlugosc_s": 108.833333,
+     "audio_zrodla_Hz": 48000,
+     "audio_zrodla_ponad_obraz_s": 0.009333,
+     "kontrola": {
+      "zrodlo_black_krawedzie": [],
+      "zrodlo_cisza_krawedzie": [
+       [
+        0.0,
+        0.115271
+       ]
+      ],
+      "koniec_sceny_audio_przesuniecie_probek": 0,
+      "korelacja": 1.0,
+      "koniec_sceny_obraz_przesuniecie_klatek": 1,
+      "obraz_psnr_dopasowania": 59.27,
+      "poczatek_sceny_obraz_przesuniecie_klatek": 0,
+      "ssim": 0.999165,
+      "psnr_dB": 58.180519,
+      "psnr_min_klatki_dB": 52.09,
+      "klatek_porownanych": 2610,
+      "poziomy": {
+       "czesc": {
+        "I_LUFS": -22.1,
+        "TP_dBTP": -2.9,
+        "mowa_LUFS": -20.62
+       },
+       "zrodlo_przyciete": {
+        "I_LUFS": -22.0,
+        "TP_dBTP": -2.8,
+        "mowa_LUFS": -20.6
+       },
+       "TP_ponad_-1dBTP": false,
+       "mowa_w_celu_-20,5+-1": true
+      }
+     }
+    },
+    {
+     "nr": "6",
+     "tresc": "PSE popoludnie, Marta i Karolina",
+     "plik_zrodlowy": "media/E01_ADAM_sceny_finalne/E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v5.mp4",
+     "crf": "8",
+     "start_klatka": 4352,
+     "start_s": 181.333333,
+     "klatki": 1753,
+     "dlugosc_s": 73.041667,
+     "audio_zrodla_Hz": 48000,
+     "audio_zrodla_ponad_obraz_s": 0.003667,
+     "kontrola": {
+      "zrodlo_black_krawedzie": [],
+      "zrodlo_cisza_krawedzie": [
+       [
+        0.0,
+        0.376188
+       ],
+       [
+        0.383229,
+        0.601021
+       ],
+       [
+        0.621312,
+        0.895125
+       ],
+       [
+        72.8935,
+        73.0102
+       ]
+      ],
+      "koniec_sceny_audio_przesuniecie_probek": 0,
+      "korelacja": 1.0,
+      "koniec_sceny_obraz_przesuniecie_klatek": 0,
+      "obraz_psnr_dopasowania": 49.34,
+      "poczatek_sceny_obraz_przesuniecie_klatek": 0,
+      "ssim": 0.99903,
+      "psnr_dB": 57.345448,
+      "psnr_min_klatki_dB": 51.84,
+      "klatek_porownanych": 1753,
+      "poziomy": {
+       "czesc": {
+        "I_LUFS": -22.0,
+        "TP_dBTP": -1.1,
+        "mowa_LUFS": -20.63
+       },
+       "zrodlo_przyciete": {
+        "I_LUFS": -22.0,
+        "TP_dBTP": -1.1,
+        "mowa_LUFS": -20.62
+       },
+       "TP_ponad_-1dBTP": false,
+       "mowa_w_celu_-20,5+-1": true
+      }
+     }
+    }
+   ]
+  }
+ },
+ "alternatywy_podzialu": {
+  "po scenie 3": {
+   "cz1_s": 222.708,
+   "cz2_s": 277.875,
+   "roznica_s": 55.167
+  },
+  "po T-10 (wybrany)": {
+   "cz1_s": 246.208,
+   "cz2_s": 254.375,
+   "roznica_s": 8.167
+  },
+  "po scenie 4": {
+   "cz1_s": 318.708,
+   "cz2_s": 181.875,
+   "roznica_s": 136.833
+  }
+ },
+ "stream_copy": {
+  "mozliwy": false,
+  "powod": "wszystkie sceny: H.264 High, poziom 3.0, 854x480, yuv420p, 24/1, timebase 1/12288, refs 1, B-klatki 2 - zgodne; ale SPS/PPS (avcC) maja 5 roznych wariantow MD5: PPS rozni sie pic_init_qp_minus26 (-10/-8/-6), num_ref_idx_l0_default_active_minus1 (0/2), chroma_qp_index_offset (0/-2); sc. 3 ma dodatkowo start obrazu 0,023031 s i nieregularne znaczniki. Jeden plik MP4 = jeden avcC -> kodowanie (ECHO-200 wariant 2)"
+ }
+}
