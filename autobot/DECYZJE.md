@@ -368,3 +368,16 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
     ryzyk; przed publikacją odcinka obowiązkowy powrót do tematu.
 - ODCZYT ORKIESTRATORA: Q09 B i Q11 B = zgoda na wygenerowanie wersji roboczych (scena 16 smyczki, 2 dżingle) z
   kredytów planu ElevenLabs, limit 3 000 kredytów. Do sprostowania jednym zdaniem.
+
+## ECHO-167 (2026-12-07) — Q13: najpierw referencje sali, każde krzesło zajęte poza jednym
+
+- Cytat: „Q13 - najpierw poprawiam wszystkie zdjęcia tak, żeby na każdym był człowiek, co za ustaliliśmy jednym
+  krzesłem. Przecież chyba jest w stanie wygenerować, dając mu konieczność wstawienia osoby na każdym krześle. To są
+  referencyjne, więc to jest od tego trzeba zacząć.”
+- Decyzja: kolejność prac — najpierw obrazy referencyjne sali PSE (M02_PSE_SALA_*, M02_PSE_SALA_PL_*), potem klatki
+  startowe sceny 3. Na każdym obrazie przy każdym biurku siedzi pracujący operator; wolne jest wyłącznie jedno krzesło
+  (miejsce Marty). Nikt nie stoi, nikt nie przypomina Marty ani Tomka.
+- ODCZYT ORKIESTRATORA: odpowiedź = zgoda na płatną edycję referencji: ok. 17 obrazów × ok. 0,04 USD ≈ 0,70 USD,
+  twardy limit 1,20 USD (z poprawkami). Nowe wersje jako _v2, stare do odrzucone/. Klatki sceny 3 (wcześniejszy
+  szacunek ok. 5,21 USD) dopiero po referencjach, po odpowiedzi o plecak (Q14) i po podaniu kosztu. Do sprostowania
+  jednym zdaniem.
