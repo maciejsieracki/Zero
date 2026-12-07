@@ -1,0 +1,175 @@
+{
+ "zasada": "ECHO-173: 50% (-6,0 dB) do pierwszej kwestii, 30% (-10,5 dB) od poczatku pierwszej do konca ostatniej, 50% po ostatniej (wzgledem pelnej glosnosci sceny z ECHO-165)",
+ "scena": "media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga.mp4",
+ "muzyka": "media/muzyka/E01/E01_M_scena04_montaz_korytarz_sala_v2.mp3",
+ "podglad": "media/muzyka/E01/podglad/E01_SCENA04_z_muzyka_podglad_v2.mp4",
+ "czestotliwosc_Hz": 48000,
+ "dlugosc_s": 72.512,
+ "kwestie": {
+  "pierwsza_start_s": 6.52,
+  "ostatnia_koniec_s": 66.45,
+  "zrodlo": "jak podglad v1 (media/muzyka/E01/podglad/E01_SCENA04_z_muzyka_podglad_v1.json): PAWEL E01-S04-001 6,52 s; AGA E01-S04-011 koniec 66,45 s"
+ },
+ "obwiednia": {
+  "pelna_dB_wzgledem_pliku_muzyki": 0.0,
+  "poziomy_dB_wzgledem_pelnej": {
+   "przed": -6.0,
+   "srodek": -10.5,
+   "po": -6.0
+  },
+  "przed_dB": -6.0,
+  "srodek_dB": -10.5,
+  "po_dB": -6.0,
+  "fade_in_s": [
+   0,
+   2.0
+  ],
+  "rampa_w_dol_s": [
+   6.02,
+   6.52
+  ],
+  "rampa_w_gore_s": [
+   66.45,
+   66.95
+  ],
+  "fade_out_s": [
+   70.512,
+   72.512
+  ],
+  "doklejka": null
+ },
+ "poziomy_muzyki_krotkoterminowe": {
+  "przed_pierwsza": {
+   "okno_s": [
+    2.0,
+    6.02
+   ],
+   "muzyka_S_LUFS_mediana": -37.9,
+   "okien_3s": 10
+  },
+  "srodek": {
+   "okno_s": [
+    6.52,
+    66.45
+   ],
+   "muzyka_S_LUFS_mediana": -45.0,
+   "okien_3s": 569,
+   "ta_sama_muzyka_przy_100proc_S_LUFS_mediana": -34.5,
+   "roznica_pelna_vs_srodek_dB": 10.5
+  },
+  "po_ostatniej": {
+   "okno_s": [
+    66.95,
+    70.512
+   ],
+   "muzyka_S_LUFS_mediana": -41.4,
+   "okien_3s": 6
+  }
+ },
+ "wzmocnienie_muzyki_odczytane_z_podgladu_dB": {
+  "przed_pierwsza": -6.01,
+  "srodek": -10.52,
+  "po_ostatniej": -6.02
+ },
+ "roznica_odczytana_dB": {
+  "przed_minus_srodek": 4.51,
+  "po_minus_srodek": 4.5
+ },
+ "dialog_wzgledem_pliku_sceny": {
+  "przesuniecie_probek": 0,
+  "przesuniecie_ms": 0.0,
+  "korelacja": 0.9907,
+  "okno_s": [
+   6.52,
+   66.45
+  ]
+ },
+ "calosc": {
+  "zintegrowana_LUFS": -24.5,
+  "true_peak_dBTP": -3.5,
+  "rozmiar_MB": 6.96
+ },
+ "wzmocnienie_odczytane_wzgledem_pelnej_dB": {
+  "przed_pierwsza": -6.01,
+  "srodek": -10.52,
+  "po_ostatniej": -6.02
+ },
+ "odchylka_od_celu_dB": {
+  "przed_pierwsza": -0.01,
+  "srodek": -0.02,
+  "po_ostatniej": -0.02
+ },
+ "ECHO": "ECHO-178 (sala pacjenta: muzyka szpitalna z istniejacego materialu, 0 kredytow)",
+ "ciecie_na_sale": {
+  "klatka": 688,
+  "czas_s": 28.6667,
+  "wykrycie": "ffmpeg select=gt(scene,0.25) (ciecia 4,0/18,04/22,67/28,67/35,67/66,5 s); klatka 687 = drzwi od korytarza, 688 = ogolny sali; zgodne ze scenopisem 28,7 s"
+ },
+ "muzyka_czesci": {
+  "korytarz_0_do_ciecia": "TM-01 E01_M_scena04_TM01_szpital_Aga_v1.mp3, pelna -13,6 dB wzgl. pliku (jak v1), wygaszenie cos2 27,417-28,667 s, po cieciu zero",
+  "sala_od_ciecia_do_konca": "TM-03 E01_M_scena16_TM03_smyczki_OIT_v1.mp3 (petla 25-42 s + 31,5-62,35 s zrodla, przenikanie 4 s w 41,67-45,67 s sceny), wejscie sin2 1 s od ciecia, pelna -14,6 dB wzgl. pliku = 6 dB ciszej (S-LUFS) niz korytarz przy 100%",
+  "uwaga": "pelna_dB_wzgledem_pliku_muzyki = 0, bo plik montazowy v2 zawiera juz pelne poziomy obu czesci (patrz E01_M_scena04_montaz_korytarz_sala_v2.json)"
+ },
+ "kontrola_czesci_z_gotowego_pliku": {
+  "poziomy_czesci": {
+   "korytarz_przed": {
+    "okno_s": [
+     2.0,
+     6.02
+    ],
+    "wzmocnienie_dB_wzgl_pliku_zrodla": -19.61,
+    "wzgl_pelnej_dB": -6.01,
+    "cel_dB": -6.0,
+    "odchylka_dB": -0.01,
+    "wsp_dialogu": 0.9954
+   },
+   "korytarz_srodek": {
+    "okno_s": [
+     6.52,
+     27.417
+    ],
+    "wzmocnienie_dB_wzgl_pliku_zrodla": -24.12,
+    "wzgl_pelnej_dB": -10.52,
+    "cel_dB": -10.5,
+    "odchylka_dB": -0.02,
+    "wsp_dialogu": 0.998
+   },
+   "sala_srodek": {
+    "okno_s": [
+     29.667,
+     66.45
+    ],
+    "wzmocnienie_dB_wzgl_pliku_zrodla": -25.14,
+    "wzgl_pelnej_dB": -10.54,
+    "cel_dB": -10.5,
+    "odchylka_dB": -0.04,
+    "wsp_dialogu": 0.9985
+   },
+   "sala_po": {
+    "okno_s": [
+     66.95,
+     70.512
+    ],
+    "wzmocnienie_dB_wzgl_pliku_zrodla": -20.62,
+    "wzgl_pelnej_dB": -6.02,
+    "cel_dB": -6.0,
+    "odchylka_dB": -0.02,
+    "wsp_dialogu": 0.9968
+   }
+  },
+  "TM01_po_cieciu": {
+   "energia_TM01_przed_dB": -42.7,
+   "okno_przed_s": [
+    25.917,
+    27.417
+   ],
+   "energia_TM01_0_0.1s_po_cieciu_dB": -123.4,
+   "roznica_dB": 80.7,
+   "TM01_bez_wygaszenia_w_0_0.1s_dB": -40.2,
+   "residuum_0_0.1s_dB(miks-scena-sala, z kodekiem AAC)": -98.6,
+   "korelacja_residuum_z_TM01": -0.058,
+   "wsp_TM01_po_cieciu": -4.311372788561544e-06
+  }
+ },
+ "tlo_sali_bez_dialogu_S_LUFS": "ok. -45..-50 (sciezka sceny 29-36 s); muzyka sali pod dialogiem ok. -46 S-LUFS (100% -35,9 minus 10,5), dialog ok. -25"
+}

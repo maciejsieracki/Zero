@@ -1,0 +1,61 @@
+{
+ "plik": "E01_M_scena04_montaz_korytarz_sala_v2.mp3",
+ "decyzja": "ECHO-178 + doprecyzowanie wlasciciela (istniejacy material, 0 kredytow)",
+ "scena": "media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga.mp4",
+ "dlugosc_s": 72.512,
+ "czestotliwosc_Hz": 48000,
+ "kredyty": 0,
+ "ciecie_na_sale": {
+  "klatka": 688,
+  "czas_s": 28.6667,
+  "probka_48k": 1376000,
+  "wykrycie": "ffmpeg select=gt(scene,0.25): ciecia 4,0/18,04/22,67/28,67/35,67/66,5 s; klatka 687 = drzwi od korytarza (UJ 22,7-28,7), klatka 688 = ogolny sali (Aga, lozko, pacjent, Joanna)"
+ },
+ "korytarz": {
+  "zrodlo": "media/muzyka/E01/E01_M_scena04_TM01_szpital_Aga_v1.mp3",
+  "pelna_dB_wzgl_pliku": -13.6,
+  "wygaszenie_cos2_s": [
+   27.4167,
+   28.6667
+  ],
+  "po_cieciu": "zero (twarde)"
+ },
+ "sala": {
+  "zrodlo": "media/muzyka/E01/E01_M_scena16_TM03_smyczki_OIT_v1.mp3",
+  "pelna_dB_wzgl_pliku": -14.6,
+  "wejscie_sin2_s": [
+   28.6667,
+   29.6667
+  ],
+  "petla_zrodla_s": {
+   "A": [
+    25.0,
+    42.0
+   ],
+   "B_od": 31.5,
+   "B_do": 62.35,
+   "przenikanie_rownej_mocy_s": 4.0,
+   "przenikanie_w_scenie_s": [
+    41.67,
+    45.67
+   ]
+  },
+  "zasada_poziomu": "S-LUFS sali przy 100% = korytarz przy 100% - 6.0 dB",
+  "S_LUFS_przy_100proc_mediana": {
+   "korytarz_6.52_do_wygaszenia": -29.9,
+   "sala_po_wejsciu_do_konca-2s": -35.9
+  }
+ },
+ "kontrola_pliku_mp3": {
+  "przesuniecie_probek_wzgl_miksu_float": 0,
+  "S_LUFS_mediana_korytarz": -29.9,
+  "S_LUFS_mediana_sala": -35.9
+ },
+ "uzycie": "miks_muzyka_pod_scene.py --muzyka ten_plik --pelna-db 0 (obwiednia ECHO-173 i fade sceny w miksie)",
+ "wybor_materialu": {
+  "TM-03_smyczki_OIT": "chroma plateau 12-63 s: G 0,52 / C 0,24 / E 0,20 = trwajacy akord C-dur (Krumhansl C-dur 0,74), bez melodii i pulsu; tonacja inna niz TM-01 (D-dur, chroma A 0,37 / D 0,36, Krumhansl 0,89), ale nie brzmia jednoczesnie: TM-01 konczy sie na cieciu, TM-03 zaczyna od ciecia -> brak zderzenia harmonicznego, zmiana koloru na cieciu jest zamierzona (nowe miejsce)",
+  "TM-02_odrzucony": "E01_M_scena05_TM02w1_przeszlosc_v1_amoll.mp3: Krumhansl C-dur 0,96 / a-moll 0,62, fortepian z melodia = motyw przeszlosci (retrospekcje) - uzycie w sali myliloby znaczenie motywu",
+  "powtorzenie_w_petli": "zrodlo 31,5-42 s gra dwa razy (minimum ok. 10,4 s, bo plateau 25-63 s = 38 s < 43,85 s potrzebnych); faktura bez zdarzen, pod dialogiem",
+  "szew": "RMS 0,5 s petli w przenikaniu miesci sie miedzy obiema kontynuacjami (np. 42,17 s: petla -29,2, A -32,0, B -25,9 dB) - brak dolka/garbu; korelacja A/B 0,28"
+ }
+}
