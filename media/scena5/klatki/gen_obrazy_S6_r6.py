@@ -74,6 +74,9 @@ DRUGA = {'S6-stanowisko_ref_v4': 'S6-stanowisko_ref_v3', 'UJ7-01_start_v4': 'UJ7
 for n, s in DRUGA.items(): J[n] = J[s]
 KLATKA = {i: (DRUGA.get(i, i)) for i in J}
 
+def _P(p):   # bazy przeniesione po ocenie r7 do odrzucone/
+    return p if os.path.exists(p) else os.path.join(os.path.dirname(p), 'odrzucone', os.path.basename(p))
+
 def wydane():
     try: return json.load(open(LOG))
     except Exception: return []
@@ -87,7 +90,7 @@ def gen(i, dopisek=''):
     if os.path.exists(K + i + '.jpg'): print(i, 'ODMOWA: plik istnieje'); return
     ins, prompt = J[i]
     prompt = prompt + dopisek
-    imgs = ['data:image/jpeg;base64,' + base64.b64encode(open(p, 'rb').read()).decode() for p in ins]
+    imgs = ['data:image/jpeg;base64,' + base64.b64encode(open(_P(p), 'rb').read()).decode() for p in ins]
     body = {'model': MODEL, 'prompt': prompt, 'size': '1708x960', 'response_format': 'b64_json', 'watermark': False,
             'image': imgs}
     req = urllib.request.Request(BASE, data=json.dumps(body).encode(), headers={'Content-Type': 'application/json',

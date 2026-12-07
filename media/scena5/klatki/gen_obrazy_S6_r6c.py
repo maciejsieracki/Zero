@@ -64,6 +64,17 @@ L['UJ7-08-krawedz'] = ('UJ7-08_start_v3.jpg', (1540, 380, 1708, 800),
    'On the right there is an empty office chair in front of a monitor. Put a seated man on it: about 50, short dark-grey '
    'hair, glasses, a light beige sweater, facing the monitor on the right, typing, softly out of focus like the background.' + STYL)
 
+# --- runda 4 (ocena r7): puste krzeslo za szklanymi drzwiami w UJ7-01 (baza 01_v4) ---
+L['UJ7-01-szyba'] = ('UJ7-01_start_v4.jpg', (1540, 470, 1708, 910), [[(1630, 598), (1708, 598), (1708, 836), (1630, 828)]],
+   (1630, 520, 1708, 600),
+   'On the right, behind the closed glass door pane, there is an empty black office chair (bottom right, behind the glass). '
+   'Put a seated person on that chair: a man with short dark hair in a grey shirt, seen from behind, his head and shoulders '
+   'above the chair back, working at the desk behind the glass. He is seen THROUGH the glass: slightly darker, hazier and '
+   'softer than the room. The glass door stays closed; the door frame, handle and everything left of the glass unchanged.' + STYL)
+
+def _P(p):   # bazy przeniesione po ocenie r7 do odrzucone/
+    return p if os.path.exists(p) else os.path.join(os.path.dirname(p), 'odrzucone', os.path.basename(p))
+
 def wydane():
     try: return json.load(open(LOG))
     except Exception: return []
@@ -72,7 +83,7 @@ def gen(i):
     log = wydane()
     if (len(log) + 1) * USD_ZA_OBRAZ > LIMIT_USD + 1e-9: print('ODMOWA: limit tematu', LIMIT_USD); return
     baza, wc, _, _, prompt = L[i]
-    c = Image.open(K + baza).convert('RGB').crop(wc)
+    c = Image.open(_P(K + baza)).convert('RGB').crop(wc)
     s = 1280 / max(c.size); c = c.resize((round(c.size[0] * s), round(c.size[1] * s)), Image.LANCZOS)
     w, h = c.size
     if w * h < 921600:   # minimalna powierzchnia wyjscia
@@ -132,7 +143,7 @@ def latka(R, i, wynik, feather=5):
 
 def sklej(wyj, pary, baza=None):
     baza = baza or L[pary[0][0]][0]
-    B = Image.open(K + baza); fmt = B.format; R = B.convert('RGB'); meta = []
+    B = Image.open(_P(K + baza)); fmt = B.format; R = B.convert('RGB'); meta = []
     for i, w in pary:
         R, m = latka(R, i, w); meta.append(m)
     R.save(K + wyj + '.jpg', format=fmt)          # format bazy (PNG z rozszerzeniem .jpg jak pozostale klatki)

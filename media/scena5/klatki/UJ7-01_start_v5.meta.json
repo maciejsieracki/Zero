@@ -1,0 +1,46 @@
+{
+ "baza": "UJ7-01_start_v4.jpg",
+ "format": "PNG",
+ "latki": [
+  {
+   "latka": "UJ7-01-szyba",
+   "wynik": "UJ7-01-szyba_p1.png",
+   "wycinek": [
+    1540,
+    470,
+    1708,
+    910
+   ],
+   "maski": [
+    [
+     [
+      1630,
+      598
+     ],
+     [
+      1708,
+      598
+     ],
+     [
+      1708,
+      836
+     ],
+     [
+      1630,
+      828
+     ]
+    ]
+   ],
+   "sasiedztwo": [
+    1630,
+    520,
+    1708,
+    600
+   ],
+   "rozmycie_px": 0,
+   "prompt": "On the right, behind the closed glass door pane, there is an empty black office chair (bottom right, behind the glass). Put a seated person on that chair: a man with short dark hair in a grey shirt, seen from behind, his head and shoulders above the chair back, working at the desk behind the glass. He is seen THROUGH the glass: slightly darker, hazier and softer than the room. The glass door stays closed; the door frame, handle and everything left of the glass unchanged. Keep everything else in this image exactly the same: the same soft out-of-focus blur, colours, warm afternoon light, composition and anime style. Nobody standing. No readable text."
+  }
+ ],
+ "poza_maska_max_roznica": 0,
+ "w_masce_px_zmienione_gt8": 7594
+}

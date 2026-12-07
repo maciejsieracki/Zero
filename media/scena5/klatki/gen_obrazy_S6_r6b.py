@@ -25,6 +25,9 @@ J = {  # klatka: (baza, wycinek x0,y0,x1,y1, maska x0,y0,x1,y1, prompt)
    'monitors, working at the keyboard, softly out of focus like the rest of the background.' + STYL),
 }
 
+def _P(p):   # bazy przeniesione po ocenie r7 do odrzucone/
+    return p if os.path.exists(p) else os.path.join(os.path.dirname(p), 'odrzucone', os.path.basename(p))
+
 def wydane():
     try: return json.load(open(LOG))
     except Exception: return []
@@ -34,7 +37,7 @@ def gen(i):
     if (len(log) + 1) * USD_ZA_OBRAZ > LIMIT_USD + 1e-9: print('ODMOWA: limit'); return
     if sum(1 for e in log if e.get('klatka') == i + '-wycinek') >= MAKS: print('ODMOWA: wyczerpane proby'); return
     baza, wc, _, prompt = J[i]
-    c = Image.open(K + baza).convert('RGB').crop(wc)
+    c = Image.open(_P(K + baza)).convert('RGB').crop(wc)
     s = 1280 / max(c.size); c = c.resize((round(c.size[0] * s), round(c.size[1] * s)), Image.LANCZOS)
     buf = io.BytesIO(); c.save(buf, 'JPEG', quality=95)
     body = {'model': MODEL, 'prompt': prompt, 'size': f'{c.size[0]}x{c.size[1]}', 'response_format': 'b64_json',
@@ -60,7 +63,7 @@ def maska(size, box, feather):
 
 def sklej(i, wynik, wyj, latki=(), rozmycie=1.2, feather=6):
     baza, wc, mb, prompt = J[i]
-    B = Image.open(K + baza).convert('RGB')
+    B = Image.open(_P(K + baza)).convert('RGB')
     E = Image.open(wynik).convert('RGB').resize((wc[2] - wc[0], wc[3] - wc[1]), Image.LANCZOS)
     o = np.asarray(B.crop(wc), float); e = np.asarray(E, float)
     # dopasowanie koloru: srednia i odchylenie kanalow w pasie wokol maski (tlo niezmienione)
@@ -74,7 +77,7 @@ def sklej(i, wynik, wyj, latki=(), rozmycie=1.2, feather=6):
     M = maska(B.size, mb, feather)
     R = Image.composite(full, B, M)
     for (src, box, f) in latki:     # dodatkowe latki tla z innego pliku (np. rudowlosa z v4)
-        R = Image.composite(Image.open(K + src).convert('RGB'), R, maska(B.size, box, f))
+        R = Image.composite(Image.open(_P(K + src)).convert('RGB'), R, maska(B.size, box, f))
     R.save(K + wyj + '.jpg', quality=100, subsampling=0)
     json.dump({'technika': 'edycja wycinka tla + wklejenie z miekka maska i dopasowaniem koloru', 'baza': baza,
                'wycinek': wc, 'maska': mb, 'latki': latki, 'prompt': prompt, 'wynik_wycinka': os.path.basename(wynik)},

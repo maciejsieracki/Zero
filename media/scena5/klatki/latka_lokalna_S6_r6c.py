@@ -22,7 +22,7 @@ def zapisz(B, R, poly, wyj, opis):
     print(wyj, 'poza maska max', int(d[~M].max()))
 
 if sys.argv[1] == '0910':
-    B = Image.open('UJ7-09-10_start_v7.jpg'); R = B.convert('RGB'); a = np.asarray(R).copy()
+    B = Image.open('odrzucone/UJ7-09-10_start_v7.jpg'); R = B.convert('RGB'); a = np.asarray(R).copy()
     y0 = 872; h = 960 - y0
     src = a[y0 - h:y0][::-1]                        # odbicie lustrzane pasa nad oparciem
     f = Image.fromarray(a.copy()); fa = np.asarray(f).copy(); fa[y0:960] = src
@@ -31,7 +31,7 @@ if sys.argv[1] == '0910':
     R2 = Image.composite(F, R, maska(B.size, poly, 8))
     zapisz(B, R2, poly, 'UJ7-09-10_start_v8', 'oparcie krzesla u dolnej krawedzi (x 165-500) zastapione rozmytym tlem')
 elif sys.argv[1] == 'ref':
-    B = Image.open('S6-stanowisko_ref_v5.jpg'); R = B.convert('RGB')
+    B = Image.open('odrzucone/S6-stanowisko_ref_v5.jpg'); R = B.convert('RGB')
     poly = [(1262, 322), (1380, 322), (1380, 404), (1262, 404)]   # glowa i ramiona nad monitorami
     F = R.filter(ImageFilter.GaussianBlur(2.2))
     R2 = Image.composite(F, R, maska(B.size, poly, 6))
