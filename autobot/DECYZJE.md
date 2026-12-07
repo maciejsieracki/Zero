@@ -420,3 +420,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   Teraz więc: sceny 3 i 6 (w produkcji) — generuję muzykę, limit 3 000 kredytów ElevenLabs. Cisza Marty w scenie 6
   (CS-05) leży wewnątrz dialogu, więc wg ECHO-165 muzyka trwa tam na 50%. Pozostałe sceny — dopiero przy ich
   produkcji. Do sprostowania jednym zdaniem.
+
+## ECHO-172 (2026-12-07) — Pauzy w dialogu Very i Dąbrowskiego (scena 5) do skrócenia
+
+- Cytat: „przy odpowiedziach i przy pytaniach w rozmowie Wery z Dąbrowskim są bardzo duże pauzy. Generalnie
+  ustaliliśmy, że odpowiedzi powinny być do sekundy po zadaniu pytania. Oczywiście mogą być przerwy, kiedy […] coś
+  robią […]. Ale kiedy jest dyskusja, to trzeba to skrócić. Przygotuj sobie plan skrócenia i popraw.”
+- Zasada (cały serial): w wymianie dialogowej odpowiedź zaczyna się ≤ 1,0 s po końcu poprzedniej kwestii. Dłuższa
+  przerwa tylko, gdy scenariusz przewiduje akcję/ciszę (siadanie, czynność, zapisana cisza CS-xx, „Chwila ciszy.”).
+- Zlecenie: plan skrócenia pauz w scenie 5 + wykonanie przez ponowny montaż (bez płatnego generowania; jeśli
+  potrzebne nowe klipy — STOP i koszt do właściciela). Po zmianie osi: ponowny miks muzyki sceny 5 (100/50/100).
+- Q18 B dotyczy też sceny 4 (gotowa, szpital) — muzyka do sceny 4 dołączona do bieżącego zlecenia muzycznego;
+  limit kredytów tego zlecenia podniesiony z 3 000 do 4 500 (sceny 3, 4, 6). ODCZYT ORKIESTRATORA, do sprostowania.
