@@ -317,3 +317,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   numeru.
 - Zasada: każde pytanie ma numer (1, 2, 3…), a warianty litery A/B/C; odpowiedź w formie „1A 2B”. Pojedyncze pytanie
   też ma numer 1. Numeracja zaczyna się od 1 w każdej wiadomości.
+
+## ECHO-162 (2026-12-07) — Zasada: orkiestrator nie pracuje operacyjnie
+
+- Cytat: „Wszystkie prace zlecasz do subagenta, a sam jesteś orkiestratorem. Nie pracujesz operacyjnie sam.”
+- Zasada: każda praca wykonawcza (edycje kart, scenariusza, plansz, obrazów, audio, montażu, kontrole) idzie do
+  subagenta (Operator / Evaluator / Final Control). Orkiestrator: rozmowa z właścicielem i pytania z numerami, zapis
+  ECHO i rejestrów, zlecenia z allowlistą, sprawdzenie stanu repo przed raportem.
+- Samokorekta: w tej sesji orkiestrator sam poprawił opisy mikrofonu i telefonu stacjonarnego w kartach i scenariuszu
+  oraz zbudował dwie plansze z werdyktami — od teraz takie prace są zlecane.
