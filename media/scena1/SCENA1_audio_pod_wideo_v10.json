@@ -1,0 +1,126 @@
+{
+ "opis": "Pelne audio sceny: tlo + dialogi + efekty (ECHO-084/085)",
+ "lacznie_s": 81.083,
+ "tlo": "S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3",
+ "zdarzenia": [
+  {
+   "rodzaj": "dialog",
+   "plik": "006_1795776627_h6uSY32MKrd5P85fTpQ9.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 19695,
+   "koniec_ms": 22542
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "E01-S1_MICHAL_mama_kupila_cz1.mp3",
+   "postac": "MICHAL",
+   "start_ms": 22695,
+   "koniec_ms": 25333
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "E01-S1_MICHAL_powiedzialem_ze_ladny_cz2.mp3",
+   "postac": "MICHAL",
+   "start_ms": 26705,
+   "koniec_ms": 28429
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "012_1795776632_LrUTUEbi8N7FwhOMGcjV.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 28745,
+   "koniec_ms": 32611
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "016_1795776641_D03U3BkY6v54l1XHgQHO.mp3",
+   "postac": "MICHAL",
+   "start_ms": 33045,
+   "koniec_ms": 37172
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S1_smiech_Karolina_krotki_delikatny.mp3",
+   "postac": "",
+   "start_ms": 37780,
+   "koniec_ms": 39818
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "Michal_smiech_delikatny_takeA.mp3",
+   "postac": "",
+   "start_ms": 38300,
+   "koniec_ms": 40338
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S1_telefon_wibracja.mp3",
+   "postac": "",
+   "start_ms": 41150,
+   "koniec_ms": 43188
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "007_1795776627_pxJnqOJjPzwWZMByfo2i.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 45383,
+   "koniec_ms": 46729
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "Michal_no_wez_odbierz_takeB.mp3",
+   "postac": "MICHAL",
+   "start_ms": 47043,
+   "koniec_ms": 48666
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "011_1795776630_QMrqxTmFUcVhGHuLLdLM.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 50293,
+   "koniec_ms": 53123
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "018_1795776654_n0h8hQtK0DVba7FOuVjY.mp3",
+   "postac": "MARTA",
+   "start_ms": 52883,
+   "koniec_ms": 54550
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "013_1795776636_BtgOkFBQNxHqzus9YleK.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 54783,
+   "koniec_ms": 57186
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "010_1795776630_G8VH2Edqq6oo8mLiUZ1Z.mp3",
+   "postac": "MARTA",
+   "start_ms": 58383,
+   "koniec_ms": 61701
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "009_1795776629_mdzJ1FXGd1dORR1F1Ydd.mp3",
+   "postac": "MICHAL",
+   "start_ms": 65663,
+   "koniec_ms": 68014
+  },
+  {
+   "rodzaj": "dialog",
+   "plik": "017_1795776643_A1DIASp1P9SlePkouq3C.mp3",
+   "postac": "KAROLINA",
+   "start_ms": 69263,
+   "koniec_ms": 70830
+  },
+  {
+   "rodzaj": "efekt",
+   "plik": "S1_smiech_Karolina_krotki_delikatny.mp3",
+   "postac": "",
+   "start_ms": 73483,
+   "koniec_ms": 75521
+  }
+ ]
+}
