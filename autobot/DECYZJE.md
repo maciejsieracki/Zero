@@ -183,3 +183,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 ## ECHO-144 (2026-12-07) — Scena 5 zamknięta, pełne złożenie 00–05
 - Właściciel: „Super, zamykamy. Połącz to ze wszystkimi pozostałymi, poprzednimi częściami…”. Pióro w UJ3-20 zostaje na 3% pierwotnej głośności.
 - `media/E01_ADAM_do_testow/E01_SCENA00-05_ADAM_calosc_kolejnosc_0-3-1-2-4-5.mp4`, 424,7 s, 44 MB, kolejność 0-3-1-2-4-5 (ECHO-108). Kontrola co 5 s: maks. 0,037 s (scena 2), reszta 0,000 s. Koszt 0.
+
+## ECHO-146 (2026-12-07) — Scena z Karoliną i Michałem: przytulenie i kwestie w naturalnym tempie
+- Właściciel: K02 i dialog K04 (do wibracji telefonu) mają być z przytuleniem (Michał obejmuje Karolinę, ona wtulona, dłoń na jego piersi); K03 (dinozaur) bez zmian; kwestie Michała nie mogą być przyspieszone; Karolina przy telefonie odsuwa się, żeby pasowało do K05 (bez generowania K05).
+- Klatki: `media/scena1/klatki/S1-K02_start_v2.jpg`, `S1-K04_start_v2.jpg` (~0,08 USD). Klipy: S1-K02_v2 0,406 USD, S1-K04_v2 1,482 USD (spec `media/scena1/spec_scena1_v2_przytulenie.json`).
+- Seedance skrócił okna mowy (np. „Mama kupiła…” 1,5 s zamiast 2,1 s). Głosu NIE przyspieszamy: obraz K04 spowolniony tylko w oknach mowy (`narzedzia/k04_v2_naturalne_tempo.py`, ×1,07–1,34; K04 24,58 s). Wszystkie kwestie K04 w tempie 1,0 (audio v9).
+- Wynik: `media/scena1/SCENA1_wideo_audio_v20.mp4` (81,1 s) — do oceny właściciela.
