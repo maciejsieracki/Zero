@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "project": "ZERO-E01-SCENA1-v2",
+ "comment": "Poprawka przytulenia (ECHO-146): K02_v2, K04_v2. Okna mowy K04_v2 = zmierzona mowa nagran ElevenLabs bez przyspieszania (006 2,29 s, 008 4,22 s z pauza 0,9 s, 012 3,40 s, 016 3,64 s). Dzwiek Seedance usuwany w montazu.",
+ "clips": [
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "S1-K02_v2",
+   "scene": "Scena z Karolina i Michalem, K02_v2 (9-15 s), przytulenie (ECHO-146)",
+   "duration_s": 6,
+   "generate_audio": false,
+   "first_frame": "klatki/S1-K02_start_v2.jpg",
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning in Warsaw. The first frame is given as an image: keep EXACTLY that street, wall, camera, framing, light and both people for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt. Michal (22) on the LEFT: brown hair, pale yellow cable-knit sweater with the green cartoon dinosaur patch wearing round glasses on the chest (always fully visible), dark brown trousers. Karolina (19) on the RIGHT: long dark brown hair, olive-green jacket over a white top, light trousers, bare hands without rings. They sit on the low stone wall in a warm hug: Michal's LEFT arm around Karolina's shoulders, Karolina snuggled against his side, her head close to his shoulder, her RIGHT hand resting flat on his chest NEXT TO the dinosaur patch. Second by second: 0-6 s they stay in the hug, calm and still, look at each other warmly with gentle smiles; small natural breathing, Karolina's fingers rest on his chest; at about 4 s Michal tilts his head a little closer to her. Nobody speaks, both mouths closed. Nobody points at anything. No background music, no on-screen text, no logos. Every person has exactly ONE head, two arms and two legs. EXACTLY TWO people, each appears ONCE. No cut inside the clip."
+   }
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "S1-K04_v2",
+   "scene": "Scena z Karolina i Michalem, K04_v2 (19-41 s), przytulenie, mowa w naturalnym tempie (ECHO-146)",
+   "duration_s": 22,
+   "generate_audio": true,
+   "first_frame": "klatki/S1-K04_start_v2.jpg",
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning in Warsaw. The first frame is given as an image: keep EXACTLY that street, wall, camera, framing, light and both people for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt. Michal (22) on the LEFT: brown hair, pale yellow cable-knit sweater with the green cartoon dinosaur patch wearing round glasses on the chest (always fully visible), dark brown trousers. Karolina (19) on the RIGHT: long dark brown hair, olive-green jacket over a white top, light trousers, bare hands without rings. They sit on the low stone wall in a warm hug: Michal's LEFT arm around Karolina's shoulders, Karolina snuggled against his side, her head close to his shoulder, her RIGHT hand resting flat on his chest NEXT TO the dinosaur patch. The phone lies on the stone wall to the RIGHT of Karolina. Timeline in seconds from the clip start (speaking windows measured from the real voice recordings, natural speed, NOT faster): 0-0.5 Karolina looks down at his sweater with a teasing smile. Speaking window 0.50 to 2.80: Karolina, amused and teasing, says {Skąd ty w ogóle masz takie rzeczy.} Speaking window 3.30 to 5.40: Michal, proudly with a grin, a little sheepish, shrugs once with his free right shoulder, says {Mama kupiła na świętego Mikołaja.} 5.40-6.30 he pauses with mouth closed, smiling. Speaking window 6.30 to 7.55: Michal says {Powiedziałem, że ładny.} Speaking window 8.00 to 11.40: Karolina, dry and deadpan, barely holding back a laugh, says {Mikołaj przynosi dzieciom do szóstego roku życia.} Speaking window 11.90 to 15.55: Michal, playful and cheeky, says {A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.} 16.0-17.8 Karolina laughs softly through a smile, snuggled against him, without words. 17.3-18.8 Michal laughs quietly too, a little after her, and at about 18.0 takes her right hand from his chest into his right hand. 18.8-20.2 calm, both smiling, mouths closed. At 20.2 the phone screen lights up and the phone vibrates on the wall. 20.4-22.0 Karolina lifts her head from his shoulder, gently slides out of his arm and moves a little away from him along the wall, so they sit side by side with a small gap, and reaches with her RIGHT hand towards the phone on the wall; Michal lowers his arm to his knee. LIP-SYNC RULE: a mouth moves ONLY inside that person's speaking window, at a calm natural speaking pace that fills the whole window; outside the windows both mouths are closed and still; the listener keeps the mouth closed. Dialogue in Polish. Every person has exactly ONE head, two arms and two legs, hands anatomically correct. EXACTLY TWO people, each appears ONCE. No cut inside the clip, no transition. No background music, no on-screen text, no logos."
+   }
+  }
+ ]
+}
