@@ -557,3 +557,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Scena 6 (ZERO-E01-S6-WIDEO-007, runda 2, poprawki montażowe, koszt 0): skrócenie dwóch pauz w rozmowie do ≤1 s
   (ECHO-172/176), wyrównanie muzyki do wzorca sceny 5, wejście muzyki rampą 0,5 s, napis „Karolina” na ekranie
   telefonu w UJ7-04 — wymagany przez scenariusz i kartę ujęcia (Q27 rozstrzygnięte przez kanon, wariant A).
+
+## ECHO-185 (2026-12-07) — Scena 6: tło i klawiatura o połowę ciszej
+
+- Uwaga właściciela do sceny 6 v2: „Ogólnie jest super, ale […] jeżeli można byłoby przyciszyć o połowę dźwięki
+  klawiatury i tła, bo trochę są za głośne. Powinny być szumem tła, a nie głównym elementem.”
+- Zakres: scena 6 — ścieżka tła sali (ambient) i dźwięki klawiatury −6 dB („o połowę”, jak w ECHO-173: 50% = −6 dB).
+  Dialog, efekty zdarzeń (wibracja, krzesło, kurtka, odkładanie) i muzyka bez zmian. Przy okazji drobne poprawki
+  z oceny v2: rampa wejścia muzyki na faktycznym początku dźwięku, napis „Karolina” obrócony zgodnie z osią telefonu.
+  Wynik jako v3, koszt 0.
+- ODCZYT ORKIESTRATORA: zasada „tło ma być szumem tła” zostanie sprawdzona w przeglądzie końcowym scen 0–6
+  (porównanie poziomu tła do sceny 6 v3); zmiany w innych scenach pokażę właścicielowi przed zastosowaniem.
