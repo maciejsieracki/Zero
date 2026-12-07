@@ -326,3 +326,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   ECHO i rejestrów, zlecenia z allowlistą, sprawdzenie stanu repo przed raportem.
 - Samokorekta: w tej sesji orkiestrator sam poprawił opisy mikrofonu i telefonu stacjonarnego w kartach i scenariuszu
   oraz zbudował dwie plansze z werdyktami — od teraz takie prace są zlecane.
+
+## ECHO-163 (2026-12-07) — Format numeru pytania: Q01, Q02…
+
+- Cytat: „Pytanie powinno mieć formę Q0X. td” — uzupełnia ECHO-161: pytania numerowane Q01, Q02, Q03…, warianty A/B/C;
+  odpowiedź np. „Q01A Q02B”.
