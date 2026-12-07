@@ -465,3 +465,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
      krzesła mają być zajęte (zero wolnych).
   3. Statyści: jeden zestaw dla kamery glowny (wzór: PL_mapa_czerwona_v2) — do ujęć A→L sceny 3.
 - Runda 2 poprawek wymaga zgody na koszt (pytanie Q20) — poprzednia zgoda (1,20 USD) wyczerpana w ok. 86%.
+
+## ECHO-176 (2026-12-07) — Skracamy tylko pauzy między pytaniem a odpowiedzią; akcja bez dialogu zostaje 1:1
+
+- Cytat: „Ale nie miałeś skracać scen, których nie ma dialogów, na przykład przejście. One mają być tej samej
+  długości. Jedynie co, to pomiędzy dialogami odpowiedzi, żeby wyglądały bardziej naturalnie. Widzę na przykład w
+  składaniu mapy uciąłeś, kiedy ona jeszcze odchodziła, a po rozmowie z tą dziewczyną.”
+- Doprecyzowanie ECHO-172: skracamy WYŁĄCZNIE ciszę między kwestią a odpowiedzią w wymianie zdań. Fragmenty bez
+  dialogu (przejścia, chodzenie, pukanie, wejście, składanie mapy, odejście, kiwnięcie głową) mają długość jak w v1.
+- Błąd wykonania v2: skrócone L3, L6, L12 i ucięte odejście Very po rozmowie ze studentką (składanie mapy). v2
+  odrzucona; poprawka jako v3 (ten sam temat, runda 2). Ocena v2 przerwana.
