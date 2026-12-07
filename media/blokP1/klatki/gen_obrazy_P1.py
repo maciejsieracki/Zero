@@ -158,6 +158,13 @@ J = {
    'single leaf stays OPEN INTO THE OFFICE, inside the room behind the left jamb, seen edge-on as a narrow strip. Through '
    'the narrow doorway only a narrow view of the office (window light, a green desk chair). It must NOT look like a double '
    'door: NO second leaf, NO wide opening, NO cork board. EXACTLY TWO people. ' + ANIME),
+    'UJ3-18_start_v3': (['klatki/'], ['klatki/odrzucone/UJ3-18_start_v2_drzwi_z_prawej.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY the same office, camera, framing, light, desk, window, blackboard, bookshelves, the empty '
+   'wooden guest chair, Vera standing seen from behind with the backpack and map, and Dabrowski standing behind the desk. '
+   'The ONLY change is the office door (the camera stands just inside the door): REMOVE the door leaf at the RIGHT edge of '
+   'the picture - on the right edge there is only the bookshelf and plain wall, NO door, NO handle. Instead, at the LEFT '
+   'edge of the picture, in the foreground, the single door leaf is hinged on the LEFT and stands OPEN into the room, '
+   'turned against the left wall, seen at an angle, its handle on its free edge. ONE door only. EXACTLY TWO people. ' + ANIME),
     'UJ3-13_start': (['klatki/'], ['klatki/UJ3-13_klatka0_stara.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY the same office, camera, framing, window, desk, papers and light, and Dabrowski SITTING '
    'behind the desk on the green chair, forearms on the desk. The ONLY change: his head is lifted and his eyes look to the '

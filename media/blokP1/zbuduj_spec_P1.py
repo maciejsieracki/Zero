@@ -273,7 +273,7 @@ clips = [
   'background - behind him ONLY the window, out of focus, no bookshelves - for the whole clip. ' + STATIC + DAB + 'VERA STANDS for the whole conversation in front of the desk (she sits down only later, in UJ3-19); Dabrowski SITS behind the desk, so he looks at her SLIGHTLY UPWARDS, never down at the desk. ' +
   'Second by second: 0-1.5 s he looks to the LEFT and slightly upwards. 1.5-2.5 s he nods once, slowly. 2.5-4.0 s interest in his '
   'face, not judgement. His mouth stays closed for the whole clip; nobody speaks. ' + PHYS + 'EXACTLY ONE person: Dabrowski.'},
- {'id': 'UJ3-18_v2', 'duration_s': 6, 'speaks': True, 'first_frame': K + 'UJ3-18_start_v2.jpg',
+ {'id': 'UJ3-18_v2', 'duration_s': 6, 'speaks': True, 'first_frame': K + 'UJ3-18_start_v3.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that office, camera, framing, furniture and light for the '
   'whole clip. ' + STATIC + DAB +
   'THE WOODEN GUEST CHAIR (very important): it stands EMPTY at the near side of the desk for the whole clip, complete and '
