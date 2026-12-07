@@ -157,7 +157,7 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 
 ## ECHO-140 (2026-12-07) — Scena 5, UJ3-16: mapa w lewej ręce w dół
 - Vera w UJ3-16 nie czyta z mapy: złożona mapa w LEWEJ (dalszej od kamery) ręce, opuszczona przy udzie, jak w UJ3-18; prawa ręka pusta; patrzy na Dąbrowskiego.
-- Zatwierdzona klatka: UJ3-16_start_v4 (v3 odrzucona — mapa w prawej ręce). Klip UJ3-16_v3 (~0,61 USD) czeka na odblokowanie uprawnienia.
+- Zatwierdzona klatka: UJ3-16_start_v4 (v3 odrzucona — mapa w prawej ręce). Klip UJ3-16_v3 wygenerowany (0,608 USD), OFF 0 (usta 1,5–6,25 s), wstawiony do podglądu sceny 5.
 
 ## ECHO-141 (2026-12-07) — Przyszłe zdjęcia referencyjne w OpenAI (GPT Image)
 - Klucz API OpenAI dodany jako sekret środowiska dla api.openai.com (działa, /v1/models HTTP 200).
