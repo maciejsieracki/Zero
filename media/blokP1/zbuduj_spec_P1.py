@@ -229,6 +229,20 @@ clips = [
   'Jeszcze nie profesorem. Wejdź.}; at the word "Wejdź" a small nod towards the inside of the office. 5.6-7.0 s he '
   'takes one small step back and to the right, making way, and stays in the frame, mouth closed. ' + LIP + PHYS +
   'EXACTLY ONE person: Dabrowski.'},
+ {'id': 'UJ3-08_v2', 'duration_s': 12, 'speaks': True, 'first_frame': K + 'UJ3-08_start.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that corridor, door wall, the ONE narrow door frame, the '
+  'office seen through it, the camera, the framing and the light for the whole clip. ' + STATIC + VERA + DAB +
+  'DOOR (very important): the office door is ALREADY OPEN INTO THE OFFICE and does NOT move in this clip: its single leaf '
+  'stays INSIDE the room against the inner wall, seen edge-on as a narrow strip, exactly as in the first frame. There is '
+  'NO door leaf in the corridor, NO second door, NO second leaf, NO second door frame, NO cork board or notice board; the '
+  'doorway never gets wider, never doubles, never moves; nobody touches the door. '
+  'Dabrowski stands on the threshold turned to the LEFT, the white coffee mug in his LEFT hand, his RIGHT arm down. Vera '
+  'stands in the corridor in the LEFT half of the frame facing RIGHT, the folded map in her lowered LEFT hand. Second by '
+  'second: 0-1.3 s they look at each other. Speaking window 1.50 to 10.21: Vera, stiff and formal, arms along her body, '
+  'says in Polish {Tak. Przyjechałam na... stypendium doktoranckie. Departament wirusologii. Pan profesor... pan jest '
+  'opiekunem naukowym?} with one small gesture of her RIGHT hand at the words "Departament wirusologii"; natural short '
+  'pauses inside. Dabrowski listens, mouth closed. 10.3-12.0 s Vera finishes and waits; he looks at her. Vera does not '
+  'enter the office; he does not drink. ' + LIP + PHYS + 'EXACTLY TWO people, each appears ONCE, nobody close to the camera.'},
  {'id': 'UJ3-18', 'duration_s': 6, 'speaks': True,
   'images': [P + 'DABROWSKI_P1_30_3_4_lewo.jpg', R + 'M04_gabinet_K1_od_drzwi.jpg'],
   'body': 'Medium wide shot of DABROWSKI ALONE behind his desk (camera K1 from the door side, wider than before so the '
