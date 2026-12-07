@@ -453,3 +453,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   scena 0 ma już muzykę czołówki. Teraz generujemy: scena 4 i scena 1, limit 2 000 kredytów łącznie; miks wg
   ECHO-173 (50/30/50). Wyjątki dla scen 18 (druga połowa) i 19 — do rozstrzygnięcia przy ich produkcji. Do
   sprostowania jednym zdaniem (np. jeśli scena 1 ma zostać w ciszy).
+
+## ECHO-175 (2026-12-07) — Decyzje techniczne orkiestratora po ocenie referencji sali (runda 1: FAIL)
+
+- Podstawa: docs/produkcja/wideo/OCENA_referencji_sali_pelnej_runda1.md (6 NIEUDANYCH, 10 z uwagą, 1 OK).
+- DECYZJA ORKIESTRATORA (techniczna, informacyjnie; do sprostowania przez właściciela):
+  1. Warianty zero_day (PL_zero_day, PL_zero_day_v1_mapa_pomaranczowa) wyłączone z ECHO-167 — kanon sceny 18
+     wymaga pustej sali (ok. 80% pustych stanowisk, przewrócone krzesło). Ich _v2 do odrzucone/, oryginały zostają.
+  2. Kanoniczne wolne miejsce Marty = krzesło z kamery „glowny” (prawe przy przednim centralnym biurku; spójne we
+     wszystkich wariantach tej kamery). W widokach N/E/S/W, z których to miejsce nie jest rozpoznawalne, wszystkie
+     krzesła mają być zajęte (zero wolnych).
+  3. Statyści: jeden zestaw dla kamery glowny (wzór: PL_mapa_czerwona_v2) — do ujęć A→L sceny 3.
+- Runda 2 poprawek wymaga zgody na koszt (pytanie Q20) — poprzednia zgoda (1,20 USD) wyczerpana w ok. 86%.
