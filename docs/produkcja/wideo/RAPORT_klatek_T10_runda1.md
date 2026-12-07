@@ -100,3 +100,26 @@ niezależnej weryfikacji Evaluatora wg ECHO-181).
 
 Niezależna ocena Evaluatora (ECHO-181) planszy `T10_klatki_FINAL_do_akceptacji.jpg` i plików pełnej rozdzielczości;
 potem akceptacja właściciela i osobna zgoda na 4 klipy wideo (ok. 1,90 USD).
+
+## 8. Runda 2 (FAIL Evaluatora dla T10-04_start_v2)
+
+Błąd wskazany przez Evaluatora: rozmyta szara smuga po przedniej krawędzi usuniętej klawiatury, x ok. 600–745,
+y ok. 693–716 (to była „bardzo słaba linia cienia” z sek. 3; moja ocena w rundzie 1 była błędna).
+
+Poprawka bez generowania (0 USD), `media/wstawkaT10/klatki/latka_lokalna_T10_r2.py`: pas zamalowany gradientem blatu
+z pikseli tuż nad nim (y 680–690, średnia kolumnowa wygładzona w poziomie) + szum σ 1,13 zmierzony w tym pasie;
+maska omija kartki i dłonie; poza maską piksele identyczne z v2 (maks. różnica 0); zapis bezstratny.
+Wynik: `T10-04_start_v3.jpg` (+ meta). v2 → `odrzucone/`. Plansza przebudowana (4. = v3); poprzednia jako
+`odrzucone/T10_klatki_FINAL_do_akceptacji_v1.jpg`.
+
+Profil jasności (L), kolumny co 20 px, spadek = średnia y 680–690 minus minimum w pasie y 690–(krawędź kartki):
+
+| x | 600 | 620 | 640 | 660 | 680 | 700 | 720 | 740 |
+|---|---|---|---|---|---|---|---|---|
+| v2 spadek | 2 | 74 | 47 | 44 | 35 | 27 | 33 | 6 |
+| v3 spadek | 2 | 4 | 2 | 2 | 2 | 2 | 3 | 2 |
+
+Kontrola gęsta (każda kolumna 600–747): spadki > 5 występują tylko w wierszu tuż nad konturem kartek (y 711/717,
+antyaliasing krawędzi kartki) i przy lewym rogu małej kartki (x 688–691, y 702) — to kontury kartek, nie smuga.
+Obejrzane 1:1 i 3×: smugi brak, kartki i dłonie bez zmian. T10-04_start_v3: K1–K12 = PRAWDA (do weryfikacji Evaluatora).
+Koszt rundy 2: 0 USD; suma tematu 0,04 USD.

@@ -1,0 +1,56 @@
+{
+ "temat": "ZERO-E01-T10-KLATKI-009",
+ "runda": 2,
+ "baza": "odrzucone/T10-04_start_v2.jpg",
+ "format": "PNG",
+ "metoda": "latka lokalna bez generowania: gradient blatu z y 680-690 + szum",
+ "maska": [
+  [
+   600,
+   699
+  ],
+  [
+   746,
+   689
+  ],
+  [
+   749,
+   704
+  ],
+  [
+   704,
+   708
+  ],
+  [
+   696,
+   706
+  ],
+  [
+   689,
+   703
+  ],
+  [
+   680,
+   711
+  ],
+  [
+   640,
+   716
+  ],
+  [
+   624,
+   718
+  ],
+  [
+   602,
+   719
+  ],
+  [
+   598,
+   716
+  ]
+ ],
+ "szum_sd": 1.13,
+ "poza_maska_max_roznica": 0,
+ "w_masce_px_zmienione_gt8": 963
+}

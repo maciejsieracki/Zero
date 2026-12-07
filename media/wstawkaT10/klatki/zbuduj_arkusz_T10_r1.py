@@ -8,7 +8,7 @@ K = 'klatki/'
 L = [('T10-01_start', 'UJ6-01 plan szeroki', 'v1 - bez zmian'),
      ('T10-02_start', 'UJ6-02 plan średni', 'v1 - bez zmian'),
      ('T10-03_start', 'UJ6-03 zbliżenie', 'v1 - bez zmian'),
-     ('T10-04_start_v2', 'UJ6-04 druga kamera', 'v2 - ZMIENIONA: bez monitora i laptopa')]
+     ('T10-04_start_v3', 'UJ6-04 druga kamera', 'v3 - ZMIENIONA: bez monitora, laptopa i smugi')]
 fp = (glob.glob('/usr/share/fonts/**/DejaVuSans-Bold.ttf', recursive=True) +
       glob.glob('/usr/share/fonts/**/LiberationSans-Bold.ttf', recursive=True))[0]
 F, F2 = ImageFont.truetype(fp, 40), ImageFont.truetype(fp, 34)
