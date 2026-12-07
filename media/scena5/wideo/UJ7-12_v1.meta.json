@@ -1,0 +1,60 @@
+{
+  "id": "UJ7-12",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 9,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "2f2135ac54e73b16b511327e170d3d619ce098a3c9c16449ae25fcb27df820e3",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, furniture, people and props for the whole clip; continue from it naturally. Close-up from the shoulders, three-quarter view looking LEFT, level. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta (38) as in the first frame: dark brown hair pinned low in a loose bun with a few loose strands, loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it. The black smartphone is in her RIGHT hand at her RIGHT ear (the far side from the camera, exactly as in the first frame) until 6.5 s; it never changes hand; her hand never covers her mouth. Second by second: 0-1.4 s she looks ahead, small breath in at 1.1 s; speaking window 1.50 to 5.48: quietly, warmly, closing the conversation, small lip movements, she says into the phone in Polish {Tak. Idź oglądać wystawę. Dobranoc kochanie.} - \"Tak.\" 1.50-2.04, lips closed 2.04-2.44, \"Idź oglądać wystawę.\" 2.44-3.69 with a light reassuring smile, lips closed in the pause 3.69-4.44 (the smile weakens), \"Dobranoc kochanie\" 4.44-5.48 slower, her eyelids lower a little on the last word; 5.5-6.5 s lips closed, the mask drops, the smile fades; 6.5-7.3 s with her RIGHT hand she lowers the phone from her ear to chest height, screen towards her; 7.3-8.0 s her right thumb touches the screen (ends the call); 8.0-9.0 s she holds the phone at her chest, empty face, eyes ahead. She does NOT lower the phone before 6.5 s. LIP-SYNC RULE: her mouth moves ONLY inside the speaking window; before and after it, and in the pauses named above, her lips are closed and still; the line fills exactly its window. Dialogue in Polish. No tears, no trembling lips, no melodramatic gestures. In the background the room stays exactly as in the first frame: ONE large video wall with a CALM GREEN map of POLAND (it stays green, no orange or red points), the row of large windows, rows of console desks with two monitors each, every operator in the background stays SEATED at his or her desk and works calmly; NOBODY stands up, walks, enters or leaves; the glass door stays CLOSED. EXACTLY ONE person in the foreground (Marta), she appears ONCE; nobody close to the camera, no shoulder or head in the foreground. PHYSICAL RULE: the chair, desk, keyboard and phones are solid, her hands never pass through them. Every person has exactly ONE head, two arms and two legs, five fingers on each hand.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones or the video wall, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2867547 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 9,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena5/klatki/UJ7-12_start_v4.jpg",
+      "sha256": "bee6d57db753d7dcecb193305ab614f8bc617eddb0c39860c78e9cb724e3e72a",
+      "bytes": 2150642
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.632772,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T18:04:04Z",
+  "task_id": "cgt-20261208020406-69xfs",
+  "api_created_at": 1796666647,
+  "api_updated_at": 1796666685,
+  "api_seed": 78910,
+  "api_duration": 9,
+  "api_fps": 24,
+  "video_file": "UJ7-12_v1.mp4",
+  "video_sha256": "79889a8ce674b9f0cfd9a242139114c2087092490ce1a582d69877cc16b6ba79",
+  "completion_tokens": 86867,
+  "actual_usd": 0.608069,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T18:04:54Z"
+}

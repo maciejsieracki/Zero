@@ -1,0 +1,60 @@
+{
+  "id": "UJ7-03",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 9,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "668e61c04b62a1eb8f828638e95d10e08ae829a37ff064373487d64bb9b43ec3",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, furniture, people and props for the whole clip; continue from it naturally. Medium close-up from chest up, slightly from below. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta (38) as in the first frame: dark brown hair pinned low in a loose bun with a few loose strands, loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it. She wears the black headset exactly as in the first frame; the microphone boom stays where it is in the first frame, next to the corner of her mouth, and never covers her mouth. Second by second: 0-1.3 s she looks at the right monitor, still, lips closed; 1.3 s she raises her eyes straight ahead. Speaking window 1.50 to 4.32: firmly and matter-of-factly she says into the headset microphone in Polish {Daj mi pół godziny. Sprawdzę obciążenie na odcinku.} - eyebrows slightly up on the first sentence, a short pause with closed lips from 2.37 to 3.08, from 3.08 her eyes go to the monitor. 4.4-5.5 s a short breath out through the nose, lips closed. 5.5-6.0 s with her RIGHT hand she presses a button on the headset; 6.0-7.5 s with BOTH hands she takes the headset off her head (bun and hair unchanged); 7.5-8.3 s she lowers it and lays it on the desk to the left in front of the keyboard, it touches the desk at 8.3 s; 8.3-9.0 s hands on the desk, she looks at the monitor. Her hands do not move to the headset before 5.5 s. LIP-SYNC RULE: her mouth moves ONLY inside the speaking window; before and after it, and in the pauses named above, her lips are closed and still; the line fills exactly its window. Dialogue in Polish. In the background the room stays exactly as in the first frame: ONE large video wall with a CALM GREEN map of POLAND (it stays green, no orange or red points), the row of large windows, rows of console desks with two monitors each, every operator in the background stays SEATED at his or her desk and works calmly; NOBODY stands up, walks, enters or leaves; the glass door stays CLOSED. EXACTLY ONE person in the foreground (Marta), she appears ONCE; nobody close to the camera, no shoulder or head in the foreground. PHYSICAL RULE: the chair, desk, keyboard and phones are solid, her hands never pass through them. Every person has exactly ONE head, two arms and two legs, five fingers on each hand.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones or the video wall, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2863135 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 9,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena5/klatki/UJ7-03_start_v3.jpg",
+      "sha256": "8a0b59942fd80ae255b6dcb835c1ab26a95cd8c45061eba8f4eda64ca88a3626",
+      "bytes": 2147332
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.632772,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T17:57:24Z",
+  "task_id": "cgt-20261208015726-mnsor",
+  "api_created_at": 1796666248,
+  "api_updated_at": 1796666286,
+  "api_seed": 53521,
+  "api_duration": 9,
+  "api_fps": 24,
+  "video_file": "UJ7-03_v1.mp4",
+  "video_sha256": "6e06832f870e5426e273a1efaeceb20dc7adf97e5f7e7331bf647f391b4023cd",
+  "completion_tokens": 86867,
+  "actual_usd": 0.608069,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T17:58:13Z"
+}

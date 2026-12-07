@@ -1,0 +1,60 @@
+{
+  "id": "UJ7-04",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 4,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "81b72aa4c70ff8b8133f7f6d229394a65301d8a1084d4a9bda83986b95ecf131",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, furniture, people and props for the whole clip; continue from it naturally. Top-down detail of the desk, nearly vertical. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. On the desk exactly as in the first frame: the headset lying on the left, the black smartphone in the middle, the beige phone face down in the upper left corner, the mouse on the right. Second by second: 0-0.2 s the black smartphone screen is dark; at 0.2 s its screen lights up with an incoming call screen (plain light background and one round icon, NO letters) and it starts to vibrate; 0.2-2.2 s it vibrates IN PLACE, it does not slide across the desk; 2.2-3.0 s ONE RIGHT hand enters from the lower right edge and picks up the phone (thumb on the screen); 3.0-4.0 s the hand lifts the phone up and out of the frame. The headset and the beige phone never move and never light up. Only ONE hand ever appears. No face, no body. PHYSICAL RULE: the chair, desk, keyboard and phones are solid, her hands never pass through them. Every person has exactly ONE head, two arms and two legs, five fingers on each hand.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones or the video wall, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2632559 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 4,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena5/klatki/UJ7-04_start_v3.jpg",
+      "sha256": "ef76db637a64cc40dc4d579484511c8048f4e0c2230476d474e598dfad82acf5",
+      "bytes": 1974402
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.281232,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T17:58:13Z",
+  "task_id": "cgt-20261208015815-jnqds",
+  "api_created_at": 1796666296,
+  "api_updated_at": 1796666334,
+  "api_seed": 95323,
+  "api_duration": 4,
+  "api_fps": 24,
+  "video_file": "UJ7-04_v1.mp4",
+  "video_sha256": "ad63bd3b97aafbf3be64d72a6a6b1dff75954b63c581970ece99496afd4e37b5",
+  "completion_tokens": 38830,
+  "actual_usd": 0.27181,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T17:59:00Z"
+}

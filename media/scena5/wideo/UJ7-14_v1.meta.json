@@ -1,0 +1,60 @@
+{
+  "id": "UJ7-14",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "3e6c6a1a08a9015d947d267f0fc25c98a6e1bd706b8f13907b0d839785dd65be",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, furniture, people and props for the whole clip; continue from it naturally. Top-down detail of the desk, nearly vertical, the same desk as in the first frame. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Second by second: 0-1.0 s ONE RIGHT hand enters from the lower right edge holding the black smartphone and lays it SCREEN DOWN on the empty spot in the middle of the desk, touching the desk at 0.8 s; 1.0-1.6 s the same hand picks up the beige phone from the upper left corner and turns it screen up, lifting it above the desk; 1.6-2.2 s the LEFT hand enters from below, the beige phone is held with both hands above the desk, a thumb unlocks it; 2.2-4.2 s both thumbs type a short message calmly, a short hesitation of the thumbs at about 3.8 s; 4.2-4.5 s a thumb taps send; 4.5-5.0 s the phone is held still in both hands. The phone screen is blurred and unreadable. The headset lies still on the left. Only Marta's two hands, no face. Exactly TWO smartphones in the whole clip. PHYSICAL RULE: the chair, desk, keyboard and phones are solid, her hands never pass through them. Every person has exactly ONE head, two arms and two legs, five fingers on each hand.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones or the video wall, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2594647 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena5/klatki/UJ7-14_start_v3.jpg",
+      "sha256": "e4e6ea014eb2626efbfb55ffc990cab7e7d30824a8f96e1234a6c8c0e719316d",
+      "bytes": 1945966
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.35154,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T18:05:42Z",
+  "task_id": "cgt-20261208020544-y9jmz",
+  "api_created_at": 1796666745,
+  "api_updated_at": 1796666779,
+  "api_seed": 84486,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ7-14_v1.mp4",
+  "video_sha256": "56e9200eb68b2780ef69124bff4b54daa492bfc942ba08ce2a8348ce2127c276",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T18:06:30Z"
+}

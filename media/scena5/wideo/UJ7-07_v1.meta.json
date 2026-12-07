@@ -1,0 +1,60 @@
+{
+  "id": "UJ7-07",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "9c28d39130dfdbafeb79d64e2725529ffac54d3d4c72de5141886cf3cbdea75d",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, furniture, people and props for the whole clip; continue from it naturally. Close-up of the face almost frontal, slightly from below. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta (38) as in the first frame: dark brown hair pinned low in a loose bun with a few loose strands, loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it. The black smartphone stays in her RIGHT hand pressed to her RIGHT ear (the far side of her head from the camera, exactly as in the first frame), screen towards her cheek; it never changes hand or ear; her hand never covers her mouth. Second by second: 0-1.2 s she listens, lips closed; 1.2 s her eyebrows go up, head slightly tilted; speaking window 1.50 to 2.66: briefly, with curiosity, she says in Polish {Tej w Zachęcie?}; 2.66-5.0 she listens with a half-smile, lips closed. LIP-SYNC RULE: her mouth moves ONLY inside the speaking window; before and after it, and in the pauses named above, her lips are closed and still; the line fills exactly its window. Dialogue in Polish. No tears, no trembling lips, no melodramatic gestures. In the background the room stays exactly as in the first frame: ONE large video wall with a CALM GREEN map of POLAND (it stays green, no orange or red points), the row of large windows, rows of console desks with two monitors each, every operator in the background stays SEATED at his or her desk and works calmly; NOBODY stands up, walks, enters or leaves; the glass door stays CLOSED. EXACTLY ONE person in the foreground (Marta), she appears ONCE; nobody close to the camera, no shoulder or head in the foreground. PHYSICAL RULE: the chair, desk, keyboard and phones are solid, her hands never pass through them. Every person has exactly ONE head, two arms and two legs, five fingers on each hand.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones or the video wall, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2523219 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena5/klatki/UJ7-07_start_v4.jpg",
+      "sha256": "1ac5df0f779e90938d917abc01ea827098fb93a71006917e4b34171d4553966c",
+      "bytes": 1892396
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.35154,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T18:00:37Z",
+  "task_id": "cgt-20261208020039-cda7f",
+  "api_created_at": 1796666441,
+  "api_updated_at": 1796666480,
+  "api_seed": 3779,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ7-07_v1.mp4",
+  "video_sha256": "e966a385068a839848cb418780cb91cf65c547de94fbe7b912b5e67d827abf2c",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T18:01:25Z"
+}

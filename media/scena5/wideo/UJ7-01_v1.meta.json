@@ -1,0 +1,60 @@
+{
+  "id": "UJ7-01",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 4,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "526640937aa22377456a23342380e2efffd0d24ba080b4c5ab3d77f562d41eba",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, furniture, people and props for the whole clip; continue from it naturally. Wide shot of the control room from the side of the glass door. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta sits at her desk seen from behind in three-quarter view, black headset on her head, her RIGHT hand on the mouse. The room is almost full: operators sit at nearly every desk, all SEATED, working calmly. Second by second: 0-1.5 s everyone works calmly; Marta looks at her LEFT monitor. 1.5-3.0 s she slowly moves her gaze to the RIGHT monitor with a slight turn of her head. 3.55-4.0 s her head lifts very slightly as if she hears something in her headphones; her right hand stops on the mouse. Nobody speaks, no visible mouths move. The glass door on the right stays CLOSED, nobody passes the door. In the background the room stays exactly as in the first frame: ONE large video wall with a CALM GREEN map of POLAND (it stays green, no orange or red points), the row of large windows, rows of console desks with two monitors each, every operator in the background stays SEATED at his or her desk and works calmly; NOBODY stands up, walks, enters or leaves; the glass door stays CLOSED.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones or the video wall, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2588351 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 4,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena5/klatki/UJ7-01_start_v5.jpg",
+      "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+      "bytes": 1941244
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.281232,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T17:55:39Z",
+  "task_id": "cgt-20261208015542-82605",
+  "api_created_at": 1796666143,
+  "api_updated_at": 1796666181,
+  "api_seed": 77701,
+  "api_duration": 4,
+  "api_fps": 24,
+  "video_file": "UJ7-01_v1.mp4",
+  "video_sha256": "e5fc94595b0de0db8ab4784675a78def615bbe0cc5b19ba04a52ffa69c314352",
+  "completion_tokens": 38830,
+  "actual_usd": 0.27181,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T17:56:31Z"
+}

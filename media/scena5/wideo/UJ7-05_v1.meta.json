@@ -1,0 +1,60 @@
+{
+  "id": "UJ7-05",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "3a10a0a6f8ee99093b721b6a18dfb8e79be6204e31d735bccbb894e2f82e0a1d",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, furniture, people and props for the whole clip; continue from it naturally. Close-up from the shoulders, three-quarter view, she looks LEFT. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta (38) as in the first frame: dark brown hair pinned low in a loose bun with a few loose strands, loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it. The black smartphone stays in her RIGHT hand pressed to her RIGHT ear (the far side of her head from the camera, exactly as in the first frame), screen towards her cheek; it never changes hand or ear; her hand never covers her mouth. No headset on her head. Second by second: 0-0.5 s still, lips closed; 0.5-1.3 s a smile starts in her eyes and in the corners of her mouth, her shoulders relax slightly; speaking window 1.50 to 3.19: softly and warmly, quieter than at work, she says into the phone in Polish {Hej. Co tam?} - \"Hej\" drawn out from 1.50 to 2.18, lips closed in the pause 2.18-2.70, \"Co tam?\" 2.70-3.19 with eyebrows slightly up, small soft mouth movements; 3.19-5.0 she listens with a warm half-smile, lips closed, head tilted slightly towards the phone. LIP-SYNC RULE: her mouth moves ONLY inside the speaking window; before and after it, and in the pauses named above, her lips are closed and still; the line fills exactly its window. Dialogue in Polish. No tears, no trembling lips, no melodramatic gestures. In the background the room stays exactly as in the first frame: ONE large video wall with a CALM GREEN map of POLAND (it stays green, no orange or red points), the row of large windows, rows of console desks with two monitors each, every operator in the background stays SEATED at his or her desk and works calmly; NOBODY stands up, walks, enters or leaves; the glass door stays CLOSED. EXACTLY ONE person in the foreground (Marta), she appears ONCE; nobody close to the camera, no shoulder or head in the foreground. PHYSICAL RULE: the chair, desk, keyboard and phones are solid, her hands never pass through them. Every person has exactly ONE head, two arms and two legs, five fingers on each hand.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones or the video wall, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2895399 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena5/klatki/UJ7-05_start_v4.jpg",
+      "sha256": "d9a953a844cfa5111cbb8e5806b41a36b25d16eaee4659c81a7750273cfa6826",
+      "bytes": 2171530
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.35154,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T17:59:00Z",
+  "task_id": "cgt-20261208015900-5u3gl",
+  "api_created_at": 1796666342,
+  "api_updated_at": 1796666380,
+  "api_seed": 89762,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ7-05_v1.mp4",
+  "video_sha256": "097a474a82148caa708d48943a7f72520e77da993a54ad7482a13f58db968875",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T17:59:47Z"
+}

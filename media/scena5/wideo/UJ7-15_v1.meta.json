@@ -1,0 +1,60 @@
+{
+  "id": "UJ7-15",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "8f737340e070dd98a4279385a2aac50a86a7fe1a48ba9ce8fe3f6a3272d2cfff",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, furniture, people and props for the whole clip; continue from it naturally. Wider medium shot from the side-front: the chair and the desk with the monitors are visible. The camera may pull back VERY slowly, without changing the framing type. Marta (38) as in the first frame: dark brown hair pinned low in a loose bun with a few loose strands, loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it. She sits turned away from the monitors holding the beige phone in both hands at chest height; the headset and the black smartphone lie on the desk and stay there. Second by second: 0-1.0 s she looks down at the phone; 1.0-2.0 s with her RIGHT hand she slides the beige phone into the right pocket of her jacket (the phone stays in the pocket, it does not vanish), her left hand drops to the desk; 2.0-3.2 s she swivels on her chair back to face the monitors (to the left of the frame), the chair turns IN PLACE; 3.2 s both hands on the keyboard, she straightens her back; from 3.5 s she types calmly; her eyes regain professional focus. She does NOT put the headset back on. MOUTH RULE: Marta does NOT speak in this clip; her lips stay closed and still for the WHOLE clip (she only listens). In the background the room stays exactly as in the first frame: ONE large video wall with a CALM GREEN map of POLAND (it stays green, no orange or red points), the row of large windows, rows of console desks with two monitors each, every operator in the background stays SEATED at his or her desk and works calmly; NOBODY stands up, walks, enters or leaves; the glass door stays CLOSED. EXACTLY ONE person in the foreground (Marta), she appears ONCE; nobody close to the camera, no shoulder or head in the foreground. PHYSICAL RULE: the chair, desk, keyboard and phones are solid, her hands never pass through them. Every person has exactly ONE head, two arms and two legs, five fingers on each hand.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones or the video wall, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2951571 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena5/klatki/UJ7-15_start_v3.jpg",
+      "sha256": "d8c2fc98b5f47daa6a3cdd45ecea3af70d37c97e3f8754abff0fa7b790ead3c1",
+      "bytes": 2213661
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.35154,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T18:06:30Z",
+  "task_id": "cgt-20261208020632-2nyys",
+  "api_created_at": 1796666793,
+  "api_updated_at": 1796666834,
+  "api_seed": 57047,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ7-15_v1.mp4",
+  "video_sha256": "4127c755b072ac45fea70a8e10e2eb07824719b72b60be9022d38a6ef1660675",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T18:07:17Z"
+}

@@ -1,0 +1,160 @@
+{
+ "limit_usd": 7.0,
+ "pozycje": [
+  {
+   "id": "UJ7-01",
+   "plik": "UJ7-01_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208015542-82605",
+   "duration_s": 4,
+   "estimated_usd": 0.281232,
+   "actual_usd": 0.27181,
+   "finished_at": "2026-12-07T17:56:31Z"
+  },
+  {
+   "id": "UJ7-02",
+   "plik": "UJ7-02_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208015635-r13x1",
+   "duration_s": 12,
+   "estimated_usd": 0.843696,
+   "actual_usd": 0.80983,
+   "finished_at": "2026-12-07T17:57:23Z"
+  },
+  {
+   "id": "UJ7-03",
+   "plik": "UJ7-03_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208015726-mnsor",
+   "duration_s": 9,
+   "estimated_usd": 0.632772,
+   "actual_usd": 0.608069,
+   "finished_at": "2026-12-07T17:58:13Z"
+  },
+  {
+   "id": "UJ7-04",
+   "plik": "UJ7-04_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208015815-jnqds",
+   "duration_s": 4,
+   "estimated_usd": 0.281232,
+   "actual_usd": 0.27181,
+   "finished_at": "2026-12-07T17:59:00Z"
+  },
+  {
+   "id": "UJ7-05",
+   "plik": "UJ7-05_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208015900-5u3gl",
+   "duration_s": 5,
+   "estimated_usd": 0.35154,
+   "actual_usd": 0.339059,
+   "finished_at": "2026-12-07T17:59:47Z"
+  },
+  {
+   "id": "UJ7-06",
+   "plik": "UJ7-06_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208015951-y1wn4",
+   "duration_s": 7,
+   "estimated_usd": 0.492156,
+   "actual_usd": 0.473564,
+   "finished_at": "2026-12-07T18:00:37Z"
+  },
+  {
+   "id": "UJ7-07",
+   "plik": "UJ7-07_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208020039-cda7f",
+   "duration_s": 5,
+   "estimated_usd": 0.35154,
+   "actual_usd": 0.339059,
+   "finished_at": "2026-12-07T18:01:25Z"
+  },
+  {
+   "id": "UJ7-08",
+   "plik": "UJ7-08_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208020127-t3ads",
+   "duration_s": 10,
+   "estimated_usd": 0.70308,
+   "actual_usd": 0.675325,
+   "finished_at": "2026-12-07T18:02:23Z"
+  },
+  {
+   "id": "UJ7-09-10",
+   "plik": "UJ7-09-10_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208020225-14p08",
+   "duration_s": 8,
+   "estimated_usd": 0.562464,
+   "actual_usd": 0.54082,
+   "finished_at": "2026-12-07T18:03:12Z"
+  },
+  {
+   "id": "UJ7-11",
+   "plik": "UJ7-11_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208020314-j6or2",
+   "duration_s": 9,
+   "estimated_usd": 0.632772,
+   "actual_usd": 0.608069,
+   "finished_at": "2026-12-07T18:04:00Z"
+  },
+  {
+   "id": "UJ7-12",
+   "plik": "UJ7-12_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208020406-69xfs",
+   "duration_s": 9,
+   "estimated_usd": 0.632772,
+   "actual_usd": 0.608069,
+   "finished_at": "2026-12-07T18:04:54Z"
+  },
+  {
+   "id": "UJ7-13",
+   "plik": "UJ7-13_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208020456-sx4yz",
+   "duration_s": 4,
+   "estimated_usd": 0.281232,
+   "actual_usd": 0.27181,
+   "finished_at": "2026-12-07T18:05:42Z"
+  },
+  {
+   "id": "UJ7-14",
+   "plik": "UJ7-14_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208020544-y9jmz",
+   "duration_s": 5,
+   "estimated_usd": 0.35154,
+   "actual_usd": 0.339059,
+   "finished_at": "2026-12-07T18:06:30Z"
+  },
+  {
+   "id": "UJ7-15",
+   "plik": "UJ7-15_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208020632-2nyys",
+   "duration_s": 5,
+   "estimated_usd": 0.35154,
+   "actual_usd": 0.339059,
+   "finished_at": "2026-12-07T18:07:17Z"
+  }
+ ],
+ "wydano_usd": 6.495412
+}

@@ -1,0 +1,60 @@
+{
+  "id": "UJ7-09-10",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 8,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "dba3aa78c2945dfe8eb3d2abf3735e06d06bcd2fe05559a280e6d21aebcede03",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, furniture, people and props for the whole clip; continue from it naturally. Big close-up of the face, frontal, background fully out of focus. CAMERA LOCKED: no movement, no push-in, no zoom. Marta (38) as in the first frame: dark brown hair pinned low in a loose bun with a few loose strands, loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it. The black smartphone stays in her RIGHT hand pressed to her RIGHT ear (the far side of her head from the camera, exactly as in the first frame), screen towards her cheek; it never changes hand or ear; her hand never covers her mouth. Second by second: 0-4.0 s silence: she does not move, breath held, eyes fixed on one point, eyebrows relaxed, lips closed; ONE slow blink at about 2.5 s; 4.0-4.4 s a slow quiet breath in, her gaze comes back from far away, inner ends of the eyebrows slightly up; speaking window 4.50 to 6.16: quietly, lower and closer, with SMALL lip movements, she says into the phone in Polish {I co? Przypomina?} - \"I co?\" 4.50-4.91, lips closed in the pause 4.91-5.48, \"Przypomina?\" 5.48-6.16 with a barely visible sad (not happy) half-smile; 6.16-8.0 she waits, lips closed. LIP-SYNC RULE: her mouth moves ONLY inside the speaking window; before and after it, and in the pauses named above, her lips are closed and still; the line fills exactly its window. Dialogue in Polish. No tears, no trembling lips, no melodramatic gestures. EXACTLY ONE person in the foreground (Marta), she appears ONCE; nobody close to the camera, no shoulder or head in the foreground. PHYSICAL RULE: the chair, desk, keyboard and phones are solid, her hands never pass through them. Every person has exactly ONE head, two arms and two legs, five fingers on each hand.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones or the video wall, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2386347 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 8,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena5/klatki/UJ7-09-10_start_v8.jpg",
+      "sha256": "a7fabc416af6235a72dda561b1103af6bbde4a0649b475ae454cdf78af6b78c2",
+      "bytes": 1789741
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.562464,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T18:02:23Z",
+  "task_id": "cgt-20261208020225-14p08",
+  "api_created_at": 1796666547,
+  "api_updated_at": 1796666586,
+  "api_seed": 62804,
+  "api_duration": 8,
+  "api_fps": 24,
+  "video_file": "UJ7-09-10_v1.mp4",
+  "video_sha256": "78d76e5215185f8efa41d58b20d0196fb6bd81943e9affecc47b42052f1971ef",
+  "completion_tokens": 77260,
+  "actual_usd": 0.54082,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T18:03:12Z"
+}

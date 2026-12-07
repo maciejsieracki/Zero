@@ -1,0 +1,60 @@
+{
+  "id": "UJ7-08",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 10,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "0823913e8e01f9a4e3655d7259e0831156086529de0a86cd4db03282f4e043cd",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, furniture, people and props for the whole clip; continue from it naturally. Medium close-up from chest up, three-quarter view looking LEFT, slightly higher. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta (38) as in the first frame: dark brown hair pinned low in a loose bun with a few loose strands, loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it. The black smartphone stays in her RIGHT hand pressed to her RIGHT ear (the far side of her head from the camera, exactly as in the first frame), screen towards her cheek; it never changes hand or ear; her hand never covers her mouth. She LISTENS to her daughter on the phone; small but alive reactions. Second by second: at about 1.7 s a barely visible nod; 3.5-4.9 s her eyes narrow slightly, as if she pictures a painting; 5.4-6.5 s calm, a half-smile; 6.56-7.0 s the half-smile slowly fades; 7.0-7.4 s her eyes stop moving, breath held; 7.4-10.0 s she freezes: eyes fixed on one point, face still. MOUTH RULE: Marta does NOT speak in this clip; her lips stay closed and still for the WHOLE clip (she only listens). No tears, no trembling lips, no melodramatic gestures. In the background the room stays exactly as in the first frame: ONE large video wall with a CALM GREEN map of POLAND (it stays green, no orange or red points), the row of large windows, rows of console desks with two monitors each, every operator in the background stays SEATED at his or her desk and works calmly; NOBODY stands up, walks, enters or leaves; the glass door stays CLOSED. EXACTLY ONE person in the foreground (Marta), she appears ONCE; nobody close to the camera, no shoulder or head in the foreground. PHYSICAL RULE: the chair, desk, keyboard and phones are solid, her hands never pass through them. Every person has exactly ONE head, two arms and two legs, five fingers on each hand.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones or the video wall, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2446447 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 10,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena5/klatki/UJ7-08_start_v6.jpg",
+      "sha256": "c39cd30d5321d55c4926cec61fbda15ba536b13b839e23738045bab3f6a815b6",
+      "bytes": 1834817
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.70308,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T18:01:25Z",
+  "task_id": "cgt-20261208020127-t3ads",
+  "api_created_at": 1796666488,
+  "api_updated_at": 1796666537,
+  "api_seed": 41697,
+  "api_duration": 10,
+  "api_fps": 24,
+  "video_file": "UJ7-08_v1.mp4",
+  "video_sha256": "5dd4a7f4bda3a769d41ec03d43ab886fc935d4cf95e42922ba8a708643459389",
+  "completion_tokens": 96475,
+  "actual_usd": 0.675325,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T18:02:23Z"
+}
