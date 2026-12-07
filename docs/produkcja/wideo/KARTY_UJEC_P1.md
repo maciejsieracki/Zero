@@ -7,6 +7,38 @@ Podstawa: plan `docs/produkcja/ujecia/UJ03_blok_p1.md` (kwestie, kolejność, ź
 `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md`, rejestr błędów `INSTRUKCJA_unikanie_bledow_generowania_wideo.md`
 (§12 i dodatki ECHO-103 aż do S2-L v3), wzór `KARTY_UJEC_sceny_2.md`. Ten plik niczego nie generuje i nic nie kosztuje.
 
+## A. Stan filmu — scena 5 zamknięta (ECHO-138…147, zapis ECHO-148, 2026-12-07)
+
+**Ta sekcja ma pierwszeństwo przed resztą pliku.** Karty niżej to plan sprzed generowania; tam, gdzie się różnią, obowiązuje
+film i decyzje poniżej. Film: `media/blokP1/montaz/SCENA5_podglad_wideo_audio.mp4` (134 s), w złożeniu
+`media/E01_ADAM_do_testow/E01_SCENA00-05_ADAM_calosc_kolejnosc_0-3-1-2-4-5.mp4` od 4:50,7 (ECHO-144). Scenopis wg filmu:
+scenariusz E01, scena 5, blok „SCENOPIS WG FILMU”. Montaż: `media/blokP1/montaz/zloz_wideo_S5_podglad.sh`, audio:
+`media/blokP1/montaz/zloz_audio_S5_podglad.py`.
+
+**Klipy w filmie:** UJ3-01_v2, UJ3-02_v3, UJ3-03, UJ3-04_v2, UJ3-05_v2, UJ3-06-07_v3, UJ3-08_v2, UJ3-09_v2, UJ3-10, UJ3-11,
+UJ3-12, UJ3-13_v2, UJ3-14, UJ3-15_v2, UJ3-16_v3, UJ3-17_v3, UJ3-18_v2, UJ3-19_v2, UJ3-20_v2 (długości jak w sek. 6, razem 134 s).
+
+| Temat | Decyzja (obowiązuje) | ECHO |
+|---|---|---|
+| Drzwi gabinetu | jedno skrzydło, zawiasy po LEWEJ, klamka po PRAWEJ (widok z korytarza), otwierane DO ŚRODKA; Dąbrowski otwiera od środka PRAWĄ ręką, kubek w LEWEJ (UJ3-06/07, 08, 09); w UJ3-08 skrzydło stoi pod kątem 90° w pokoju przy dalszej ościeżnicy, bez drugich drzwi i bez tablicy korkowej | 138 |
+| Drzwi na korytarzu | wszystkie jednakowe (UJ3-01, 04, 05, 06/07): ciemne drewno, mała matowa szybka u góry, zawiasy po lewej, klamka-dźwignia po prawej; bez tablicy korkowej, kartek, naklejek; fragment ściany z 4 drzwiami, Vera puka w pierwsze z prawej; klamka nigdy nie zmienia się w gałkę | 142 |
+| Kto stoi, kto siedzi | Vera STOI w każdym ujęciu aż do UJ3-19 (tam pierwszy raz siada). Dąbrowski stoi w UJ3-11, SIEDZI w UJ3-13, -15, -16, -17 i patrzy na Verę LEKKO W GÓRĘ; w UJ3-18 stoi („on wstał, niech już tak będzie”), mówi „zaczynamy” i siada | 138 |
+| UJ3-18 | Vera stoi przy pustym krześle gościa; krzesło nie znika | 138 |
+| Krzesło gościa | drewniany fotelik z DWOMA podłokietnikami — w każdym ujęciu | 139 |
+| UJ3-19 | Vera płynnie odsuwa fotelik, siada MIĘDZY podłokietnikami, potem siedząc dosuwa go do biurka; bez teleportacji, nic nie przenika przez oparcia. Klatki UJ3-19_start_v2, UJ3-19_koniec_v2 | 139 |
+| UJ3-16 | Vera nie czyta z mapy: złożona mapa w LEWEJ (dalszej od kamery) ręce, opuszczona przy udzie, prawa ręka pusta, patrzy na Dąbrowskiego. Klatka UJ3-16_start_v4, klip UJ3-16_v3 | 140 |
+| Kwestia Very w UJ3-16 | „Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.” (zamiast „…rok przed przyjazdem. Słowniki, kursy. Wiedziałam, że tu jadę.”). Nagranie `media/elevenlabs_nowe/E01_P1_vera/E01-P1-012_VERA_tata_z_Polski_take2.mp3` (4,27 s); mowa w klipie 1,54–5,82 s, w oknie ust 1,5–6,25 s — wideo bez zmian. Kanon: ojciec Very pochodzi z Polski | 147 |
+| UJ3-02 | Vera pokazuje studentce mapę (odwraca ją zadrukiem), studentka zerka na nią, żeby odczytać numer | 136 |
+| Dźwięki końca sceny | stare efekty (krzesło S2, syntetyczne plecak/notatnik/długopis) usunięte; nowe z `media/elevenlabs_nowe/efekty_S5/`: UJ3-18 fotel na kółkach — odsunięcie 4,0 s, siadanie 4,6 s, przysunięcie 5,4 s; UJ3-19 plecak 1,3 s, szuranie drewnianego fotelika 1,65–2,9 s, siadanie 3,05 s, dosunięcie 3,6 s, zeszyt na blat 5,5 s; UJ3-20 kartki 1,25 s, pisanie piórem od 3,0 s do końca na 3% pierwotnej głośności (0,0105 i 0,009) | 143, 144 |
+| Przesunięcia kwestii (OFF, s) | UJ3-03 0,5; UJ3-04 0,25; UJ3-06/07 1,75; UJ3-08 1,0; UJ3-11 0,5; UJ3-12 0,5; UJ3-14 1,5; UJ3-15 0,25; UJ3-16 0 | 142, 147 |
+
+**Uwagi do regeneracji (z przeglądu poleceń przyjętych klipów):**
+- Polecenie klipu UJ3-16_v3 zawiera jeszcze starą kwestię („Uczyłam się rok przed przyjazdem…”) — przy ponownym generowaniu
+  wpisać kwestię z ECHO-147; dziś głos jest podmieniony, a ruch ust mieści się w oknie.
+- W poleceniach klipów sceny 5 jest „Flashback: University of Warsaw, about 15 years ago”, a scenariusz mówi „40 lat wcześniej”
+  — DO_DECYZJI: przy regeneracji ujednolicić (tekst poleceń) czy zostawić.
+- Napis „WARSZAWA. 40 LAT WCZEŚNIEJ.” nie jest dodany w montażu — DO_DECYZJI (scenariusz, scena 5).
+
 ## 0. Co zmieniam względem planu UJ03 (i dlaczego — z rejestru błędów)
 
 | Plan UJ03 | Zmiana | Błąd z rejestru, który to wymusza |
@@ -26,12 +58,13 @@ Podstawa: plan `docs/produkcja/ujecia/UJ03_blok_p1.md` (kwestie, kolejność, ź
 **Korytarz wydziału (M03).** Długi korytarz: OKNA na całej lewej ścianie (patrząc na północ, widok `glowny`/`widok_N`),
 pod oknami kaloryfery; DRZWI gabinetów na prawej ścianie (widok `widok_E` = ściana z drzwiami na wprost); na końcu
 północnym drzwi w ścianie szczytowej, na końcu południowym schody (widok `widok_S`). Podłoga wolna — w korytarzu nie ma
-mebli, więc ruch kamery za idącą postacią jest tu bezpieczny. Drzwi gabinetów: drewniane, klamka przy LEWEJ krawędzi
-(widok od korytarza), zawiasy po prawej, otwierają się DO ŚRODKA gabinetu.
+mebli, więc ruch kamery za idącą postacią jest tu bezpieczny. Drzwi gabinetów (ECHO-138, ECHO-142): jednakowe, ciemne
+drewno, mała matowa szybka u góry, zawiasy po LEWEJ, klamka-dźwignia po PRAWEJ (widok od korytarza), otwierają się DO
+ŚRODKA gabinetu; bez tablic korkowych i kartek. (Plan pierwotny: klamka z lewej, zawiasy z prawej — nieaktualny.)
 
 **Gabinet Dąbrowskiego (M04).** Drzwi w ścianie południowej (widok `widok_S`). Patrząc od drzwi (`glowny`): na wprost
 okno, przed nim biurko w poprzek pokoju; za biurkiem (od strony okna) zielone krzesło Dąbrowskiego; przed biurkiem
-(od strony drzwi, z lewej) drewniane krzesło dla gościa; lewa ściana — tablica z równaniami; prawa ściana — regały z
+(od strony drzwi, z lewej) drewniany fotelik dla gościa z dwoma podłokietnikami (ECHO-139); lewa ściana — tablica z równaniami; prawa ściana — regały z
 książkami. Na podłodze stosy książek i papierów. **Wolna droga** (do przygotowania na referencji, sek. 5): od drzwi
 wzdłuż regałów do prawego końca biurka i za biurko; oraz od drzwi do krzesła gościa przed biurkiem.
 
@@ -66,13 +99,13 @@ w lewo (gdy są z Verą w jednym kadrze albo gdy w zbliżeniu patrzą na nią). 
 | Rekwizyt | UJ3-01–04 | UJ3-05 | UJ3-06/07–09 | UJ3-10 | UJ3-11–18 | UJ3-19 | UJ3-20 |
 |---|---|---|---|---|---|---|---|
 | Plecak Very | na obu ramionach | na obu ramionach | na obu ramionach | na obu ramionach | na obu ramionach | 0–1,5 s zdejmuje, stawia na podłodze z lewej strony krzesła | na podłodze obok krzesła |
-| Mapa kampusu | rozłożona w obu rękach; na końcu UJ3-04 składa ją na pół | złożona w LEWEJ ręce | złożona w lewej ręce, ręka opuszczona | w lewej ręce | w lewej ręce, ręka opuszczona | kładzie mapę na plecaku (przy zdejmowaniu) | nie ma jej w kadrze |
-| Kubek kawy Dąbrowskiego | — | — | w PRAWEJ ręce na wysokości piersi | 3,0–3,5 s stawia na biurku (prawy róg) | stoi na biurku (prawy róg), nikt go nie bierze | stoi | stoi |
+| Mapa kampusu | rozłożona w obu rękach; w UJ3-02 odwrócona zadrukiem do studentki; na końcu UJ3-04 składa ją na pół | złożona w LEWEJ ręce | złożona w lewej ręce, ręka opuszczona | w lewej ręce | w lewej ręce, ręka opuszczona przy udzie (UJ3-16: nie czyta z niej, ECHO-140) | kładzie mapę na plecaku (przy zdejmowaniu) | nie ma jej w kadrze |
+| Kubek kawy Dąbrowskiego | — | — | w LEWEJ ręce na wysokości piersi (ECHO-138) | 3,0–3,5 s stawia na biurku (prawy róg) | stoi na biurku (prawy róg), nikt go nie bierze | stoi | stoi |
 | Papiery i segregatory na biurku | — | — | — | bałagan na całym blacie | UJ3-11: zsuwa je obiema rękami na prawą stronę blatu; potem lewa połowa blatu wolna | lewa połowa wolna | rozkłada kilka kartek na środku |
 | Notatnik Very | — | — | — | — | — | 4,0–5,5 s wyjmuje z górnej kieszeni plecaka, kładzie na biurku | otwarty przed nią, pisze długopisem |
 | Drzwi gabinetu | — | zamknięte | otwierają się do środka (06/07), szerzej (09) | Vera zamyka je za sobą 1,5–2,5 s | zamknięte | zamknięte | zamknięte |
-| Krzesło Dąbrowskiego | — | — | — | wsunięte za biurkiem | wsunięte (stoi przy nim) | UJ3-18: odsuwa i siada | siedzi |
-| Krzesło gościa | — | — | — | przed biurkiem z lewej, wsunięte | wsunięte | odsuwa prawą ręką i siada | siedzi |
+| Fotel Dąbrowskiego (zielony, na kółkach) | — | — | — | wsunięty za biurkiem | UJ3-11 stoi przy nim; UJ3-13, -15, -16, -17 siedzi; UJ3-18 stoi, odsuwa i siada (ECHO-138) | siedzi | siedzi |
+| Fotelik gościa (drewniany, dwa podłokietniki) | — | — | — | przed biurkiem z lewej, wsunięty | wsunięty, pusty; Vera stoi obok (UJ3-18) | płynnie odsuwa, siada między podłokietnikami, siedząc dosuwa (ECHO-139) | siedzi |
 
 ## 4. Karty ujęć
 
@@ -147,6 +180,9 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 ### UJ3-06/07 — drzwi otwiera Dąbrowski; „Vera Strand?” (okno Dąbrowskiego) — 10 s (jeden klip zamiast dwóch)
 - **Kadr:** od strony Very (POV), na wprost drzwi, plan zbliżony (drzwi i postać od pasa w górę po otwarciu). Kamera
   STATYCZNA, bez najazdu. Very NIE ma w kadrze (bez ramienia na pierwszym planie).
+- **Stan w filmie (UJ3-06-07_v3, ECHO-138/142):** zawiasy po LEWEJ, klamka-dźwignia po PRAWEJ; Dąbrowski od środka ciągnie
+  klamkę PRAWĄ ręką, w LEWEJ biały kubek; skrzydło obraca się na lewej krawędzi do środka (klamka 1,0–1,3 s, obrót 1,3–2,4 s,
+  ok. 85° w 2,4 s). Opis „klamka po lewej / kubek w prawej” niżej jest planem pierwotnym — nieaktualny.
 - **Start:** drzwi zamknięte, klamka po LEWEJ stronie drzwi.
 - **Sekunda po sekundzie:** 0–1,0 drzwi zamknięte, nic się nie dzieje; 1,0–1,3 klamka opuszcza się; 1,3–2,2 drzwi
   otwierają się DO ŚRODKA gabinetu, skrzydło odchodzi od kamery w prawo (zawiasy po prawej); w progu staje Dąbrowski:
@@ -164,6 +200,8 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 - **Kadr:** plan średni, dwójka z boku: kamera w korytarzu, prostopadle do ściany z drzwiami; Vera LEWA (na korytarzu,
   twarzą w prawo), Dąbrowski PRAWA (w progu, twarzą w lewo). Kamera statyczna. „EXACTLY TWO people, each appears ONCE,
   nobody close to the camera”.
+- **Stan w filmie (UJ3-08_v2, ECHO-138):** skrzydło otwarte 90° w pokoju przy lewej (dalszej) ościeżnicy, widać jego wewnętrzną
+  stronę; Dąbrowski w progu, kubek w LEWEJ ręce, prawa opuszczona; bez drugich drzwi i tablicy korkowej.
 - **Start:** jak koniec UJ3-06/07; Vera wyprostowana, mapa w lewej ręce opuszczonej, plecak na ramionach.
 - **Sekunda po sekundzie:** 0–1,3 stoją, patrzą na siebie; 1,50–10,21 **Vera mówi** sztywno, wyprostowana, ręce wzdłuż
   ciała (mała gestykulacja prawą dłonią przy „Departament wirusologii”); Dąbrowski słucha, kubek w LEWEJ ręce, prawa
@@ -175,6 +213,7 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 ### UJ3-09 — „Doktorem. Jeszcze nie profesorem. Wejdź.” (okno Dąbrowskiego) — 7 s
 - **Kadr:** zbliżenie Dąbrowskiego (od piersi), 3/4, patrzy w LEWO; w tle wnętrze gabinetu za nim (regał), nieostre.
   Kamera statyczna. Very nie ma w kadrze.
+- **Stan w filmie (UJ3-09_v2, ECHO-138):** kubek w LEWEJ ręce przez cały klip (bez przekładania); skrzydło drzwi nie wchodzi w kadr.
 - **Start:** stoi w progu, kubek w prawej ręce, lewa na klamce.
 - **Sekunda po sekundzie:** 0–2,0 patrzy na nią w milczeniu (ocenia); 0,5–1,5 przekłada kubek z LEWEJ ręki do PRAWEJ (ciągłość z UJ3-10); 2,00–5,55 **mówi**; przy „Wejdź” ruch głową w
   stronę wnętrza; 5,6–6,4 LEWĄ ręką pcha drzwi szerzej do środka; 6,4–7,0 robi krok w tył i w prawo, zwalniając przejście
@@ -228,6 +267,8 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 - **Sekunda po sekundzie:** 0–1,3 opiera dłonie o blat; 1,50–11,06 **mówi** bezpośrednio, rzeczowo, jeden spokojny
   gest prawą dłonią przy „konserwatywni”; 11,1–12,0 milczy, patrzy w lewo.
 - **Okno ust:** Dąbrowski 1,50–11,06 (E01-P1-009, mowa 9,56 s).
+- **Stan w filmie (UJ3-13_v2, ECHO-138):** Dąbrowski SIEDZI za biurkiem, przedramiona na blacie, patrzy na Verę w lewo i lekko w górę;
+  Vera stoi. Zakaz siadania z planu niżej jest nieaktualny.
 - **Koniec:** stoi za biurkiem, dłonie na blacie.
 - **NIGDY:** nie siada (siada dopiero w UJ3-18); nie bierze kubka.
 
@@ -242,8 +283,14 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 - **Sekunda po sekundzie:** 0–2,0 patrzy na nią uważnie (SCEN „patrzy na nią”); 2,00–4,80 **mówi**; 4,9–7,0 patrzy,
   lekki cień uśmiechu, usta zamknięte.
 - **Okno ust:** Dąbrowski 2,00–4,80 (E01-P1-011, mowa 2,80 s).
+- **Stan w filmie (UJ3-15_v2, ECHO-138):** siedzi, patrzy w lewo i lekko w górę.
 
-### UJ3-16 — „Uczyłam się rok przed przyjazdem…” (okno Very) — 9 s
+### UJ3-16 — „Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.” (okno Very) — 9 s
+- **Stan w filmie (UJ3-16_v3, ECHO-138/140/147):** Vera STOI przed biurkiem obok pustego fotelika z podłokietnikami, złożona mapa
+  w LEWEJ ręce opuszczonej przy udzie, prawa ręka pusta, patrzy na Dąbrowskiego (nie na mapę); Dąbrowski SIEDZI za biurkiem i patrzy
+  lekko w górę. Kwestia: „Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.” — nagranie
+  `media/elevenlabs_nowe/E01_P1_vera/E01-P1-012_VERA_tata_z_Polski_take2.mp3` (4,27 s), mowa w klipie 1,54–5,82 s (STT zgodne).
+  Opis niżej (stara kwestia, Dąbrowski stoi, take3) jest planem pierwotnym — nieaktualny.
 - **Kadr:** plan średni, DWÓJKA Z BOKU przez biurko: Vera LEWA (stoi przed biurkiem, twarzą w prawo), Dąbrowski PRAWA
   (stoi za biurkiem, twarzą w lewo); biurko między nimi w poprzek kadru; kamera statyczna z boku (od tablicy). Pokazuje
   układ pokoju po serii zbliżeń. „EXACTLY TWO people, each appears ONCE”.
@@ -254,6 +301,7 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 
 ### UJ3-17 — Dąbrowski kiwa głową (bez mowy) — 4 s
 - **Kadr:** zbliżenie Dąbrowskiego, prawie en face, patrzy lekko w lewo.
+- **Stan w filmie (UJ3-17_v3, ECHO-138):** siedzi, patrzy w lewo i lekko w górę.
 - **Sekunda po sekundzie:** 0–1,5 patrzy; 1,5–2,5 kiwa głową raz, powoli; 2,5–4,0 w twarzy zainteresowanie, nie ocena;
   usta zamknięte cały klip.
 
@@ -263,7 +311,11 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 - **Sekunda po sekundzie:** 0–1,3 stoi; 1,50–3,47 **mówi**; 3,6–4,4 PRAWĄ ręką odsuwa krzesło od biurka; 4,4–5,4 siada
   na nim; 5,4–6,0 przysuwa się do biurka.
 - **Okno ust:** Dąbrowski 1,50–3,47 (E01-P1-013 take2 — spokojnie, jak profesor do doktorantki, mowa 1,66 s; ECHO-119).
-- **Dźwięk:** krzesło przy siadaniu (moment z klatek).
+- **Stan w filmie (UJ3-18_v2, ECHO-138/143):** Dąbrowski stoi za biurkiem (wstał), mówi z gestem otwartej dłoni ku fotelikowi
+  gościa, odsuwa zielony fotel PRAWĄ ręką, siada, przysuwa się. Vera STOI przy pustym foteliku (widziana od tyłu), plecak na
+  ramionach, mapa w lewej; fotelik nie znika.
+- **Dźwięk:** krzesło przy siadaniu (moment z klatek). W filmie (ECHO-143): fotel na kółkach — odsunięcie 4,0 s, siadanie 4,6 s,
+  przysunięcie 5,4 s (`media/elevenlabs_nowe/efekty_S5/S5_fotel_*_v2.mp3`).
 - **Koniec:** siedzi za biurkiem.
 - **NIGDY:** nie siada przed mową; nie przechodzi przez krzesło; krzesło nie znika.
 
@@ -277,7 +329,12 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
   złożoną mapę kładzie na plecaku; 1,5–2,5 PRAWĄ ręką odsuwa krzesło gościa od biurka; 2,5–3,5 siada; 3,5–5,0 pochyla
   się w lewo, wyjmuje z górnej kieszeni plecaka notatnik; 5,0–6,0 kładzie notatnik na blacie przed sobą; Dąbrowski
   siedzi cały czas, patrzy na nią, usta zamknięte.
-- **Dźwięk:** plecak o podłogę (ok. 1,3 s), krzesło (ok. 2,0 i 3,0 s), notatnik na blacie (ok. 5,5 s) — z klatek.
+- **Stan w filmie (UJ3-19_v2, ECHO-139):** fotelik gościa to drewniany fotelik z DWOMA podłokietnikami; 1,5–2,5 Vera PRAWĄ ręką
+  za oparcie płynnie odsuwa go od biurka; 2,5–3,5 siada MIĘDZY podłokietnikami; 3,5–4,3 siedząc dosuwa fotelik do biurka małymi
+  ruchami; potem przechyla się nad lewym podłokietnikiem po zeszyt z górnej kieszeni plecaka. Klatki UJ3-19_start_v2 / _koniec_v2.
+- **Dźwięk:** plecak o podłogę (ok. 1,3 s), krzesło (ok. 2,0 i 3,0 s), notatnik na blacie (ok. 5,5 s) — z klatek. W filmie
+  (ECHO-143): plecak 1,3 s; delikatne szuranie drewnianego fotelika 1,65–2,9 s; siadanie 3,05 s; dosunięcie 3,6 s; zeszyt na
+  blat 5,5 s (`media/elevenlabs_nowe/efekty_S5/`).
 - **Koniec:** oboje siedzą naprzeciw siebie, notatnik przed Verą.
 - **NIGDY:** Vera nie siada z plecakiem na plecach; nie siada obok krzesła; krzesło nie przenika przez biurko.
 
@@ -287,7 +344,8 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
 - **Start:** = koniec UJ3-19 (pierwsza klatka może być ostatnią klatką UJ3-19).
 - **Sekunda po sekundzie:** 0–2,0 Dąbrowski bierze kilka kartek ze stosu po prawej i rozkłada je na środku blatu;
   1,0–5,0 Vera otwiera notatnik i zaczyna pisać długopisem; 2,0–5,0 cisza robocza, nikt nie mówi.
-- **Dźwięk:** cichy szelest kartek, długopis; brak muzyki w klipie.
+- **Dźwięk:** cichy szelest kartek, długopis; brak muzyki w klipie. W filmie (ECHO-143/144): kartki 1,25 s; pisanie piórem od
+  3,0 s do końca ujęcia na 3% pierwotnej głośności (0,0105 i 0,009) — tak zostaje.
 - **Koniec:** oboje pracują przy biurku; drzwi zamknięte; kubek na prawym rogu.
 
 ## 5. Przygotowanie przed generowaniem (tanie kroki, do zgody właściciela)

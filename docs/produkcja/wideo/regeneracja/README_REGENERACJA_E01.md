@@ -7,14 +7,15 @@ pracę”.
 
 ## 1. Spis dokumentów
 
-| Scena | Opis: montaż, poprawki, zasady, dźwięk | Dosłowne polecenia przyjętych klipów |
+| Scena (dawne numery, patrz `../../NUMERACJA_SCEN_E01.md`) | Opis: montaż, poprawki, zasady, dźwięk | Dosłowne polecenia przyjętych klipów |
 |---|---|---|
 | 0 — Czołówka | `REGENERACJA_sceny_0.md` | `PROMPTY_sceny_0.md` |
-| 1 — Nowy Świat, Michał i Karolina | `REGENERACJA_sceny_1.md` | `PROMPTY_sceny_1.md` |
+| 1 — Nowy Świat, Michał i Karolina (kandydat v21 z przytuleniem — sekcja 8; polecenia K02_v2/K03_v2/K04_v2: `media/scena1/spec_scena1_v2_przytulenie.json`) | `REGENERACJA_sceny_1.md` | `PROMPTY_sceny_1.md` (bez K0x_v2) |
 | 2 — Centrum PSE, normalna środa | `REGENERACJA_sceny_2.md` | `PROMPTY_sceny_2.md` |
 | 3 — Oslo, BSL-4 | `REGENERACJA_sceny_3.md` | `PROMPTY_sceny_3.md` |
 | 4 — Szpital, Aga | `REGENERACJA_sceny_4.md` | `PROMPTY_sceny_4.md` |
 | 5 — PSE, Marta i telefon (jeszcze nie generowana) | `../PLAN_scena5_szczegolowy.md` | — |
+| blok P1 = nowa scena 5 — UW, Vera i Dąbrowski (zamknięta, ECHO-144) | `../KARTY_UJEC_P1.md` (sekcja A: stan filmu, ECHO-138…147) | pliki `media/blokP1/wideo/*.meta.json` |
 
 Pliki `PROMPTY_*` tworzy skrypt `narzedzia/regeneracja/zrzut_promptow.py`. Dla scen 0–3 źródłem jest specyfikacja sceny
 (ostatnia wersja w pliku). Dla sceny 4 źródłem są pliki `wideo/*.meta.json`, czyli dokładnie to, co wysłano do

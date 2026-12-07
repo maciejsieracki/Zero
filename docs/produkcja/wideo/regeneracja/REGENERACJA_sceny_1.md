@@ -9,6 +9,8 @@ Oznaczenia: **[W]** = uwaga lub decyzja właściciela (cytat); **[O]** = moja ob
 
 ## 0. Status
 
+> **Stan na 2026-12-07 (ECHO-148):** tabela niżej opisuje v17 (historycznie). Zaakceptowana wersja to **v19** (sekcja 7). Nowy **kandydat v21 z przytuleniem** (`media/scena1/SCENA1_wideo_audio_v21_audio_v10.mp4`, 81,0 s) czeka na akceptację właściciela — sekcja 8.
+
 | Pole | Wartość |
 |---|---|
 | Plik końcowy (roboczy) | `media/scena1/SCENA1_wideo_audio_v17.mp4` |
@@ -204,3 +206,74 @@ Filtr telefonu: `highpass=350 Hz, lowpass=3200 Hz, +2 dB`. Tło: `media/elevenla
 - Zaakceptowana wersja sceny 1: `media/scena1/SCENA1_wideo_audio_v19.mp4` (76,5 s; kwestie przesunięte pod zmierzony ruch ust, audio v8). Zastępuje v17.
 - Skopiowana do `media/E01_ADAM_do_testow/E01_SCENA01_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4`; przebudowane złożenia 00–01 oraz `…kolejnosc_0-3-1-2-4.mp4`.
 - Tła, szyld i tramwaj (7A): zostają na później — nie poprawiamy teraz.
+
+## 8. Przeróbka: przytulenie i kwestie w naturalnym tempie — kandydat v21 (ECHO-146, ECHO-148)
+
+**Status:** KANDYDAT — czeka na akceptację właściciela. Do akceptacji w złożeniach jest v19 (sekcja 7).
+
+| Pole | Wartość |
+|---|---|
+| Plik | `media/scena1/SCENA1_wideo_audio_v21_audio_v10.mp4` (81,04 s) |
+| Poprzednie kroki | `SCENA1_wideo_audio_v20.mp4` (K02_v2 + K04_v2, audio v9), `SCENA1_wideo_audio_v20_audio_v10.mp4`, `SCENA1_wideo_audio_v21.mp4` (+ K03_v2, audio v9) |
+| Specyfikacja | `media/scena1/spec_scena1_v2_przytulenie.json` (K02_v2, K03_v2, K04_v2; dosłowne polecenia także w `media/scena1/wideo/S1-K0*_v2.meta.json`) |
+| Audio | `media/scena1/SCENA1_audio_pod_wideo_v10.mp3` (+ `.json`), skrypt `narzedzia/zloz_audio_scena1_pod_wideo_v10.py` (poprzednio v9: `…_v9.py`) |
+| Tempo K04 | `narzedzia/k04_v2_naturalne_tempo.py` → `media/scena1/wideo/S1-K04_v2_tempo_naturalne.mp4` (24,58 s) |
+| Podglądy klatek | `media/scena1/klatki/S1_v20_9-43s_co_1s.jpg`, `S1_v21_9-44s_co_1s.jpg`, `media/scena1/wideo/S1-K03_v2_co_0_1s.jpg` |
+
+### 8a. Polecenie właściciela (ECHO-146)
+K02 i dialog K04 (do wibracji telefonu) mają być w przytuleniu: Michał obejmuje Karolinę, ona wtulona, dłoń na jego piersi. Kwestie Michała nie mogą być przyspieszone. Przy telefonie Karolina odsuwa się, żeby pasowało do K05 (K05 bez generowania). Insert K03 przerobiony później na głaskanie swetra (K03_v2) — osobnego wpisu ECHO z cytatem właściciela brak; patrz ECHO-148.
+
+### 8b. Nowa oś czasu sceny (v21)
+
+| Czas w scenie (s) | Ujęcie | Plik | Co się dzieje |
+|---|---|---|---|
+| 0–9 | K01 | `wideo/S1-K01.mp4` | bez zmian |
+| 9–15 | **K02_v2** | `wideo/S1-K02_v2.mp4` (6 s) | dwójka na murku, statyczna: Michał (LEWA) obejmuje Karolinę lewym ramieniem, ona wtulona w jego bok, głowa przy jego ramieniu, prawa dłoń płasko na jego piersi obok dinozaura; patrzą na siebie; nikt nie mówi |
+| 15–19 | **K03_v2** | `wideo/S1-K03_v2.mp4` (4 s) | zbliżenie piersi Michała (twarz poza kadrem), nadal przytuleni, jego dłoń na jej ramieniu; opuszki palców LEWEJ dłoni Karoliny delikatnie GŁASZCZĄ sweter obok dinozaura (nie szczypie, nie chwyta, dzianina nie ciągnięta); dinozaur cały czas widoczny; bardzo wolny najazd |
+| 19–43,58 | **K04_v2** | `wideo/S1-K04_v2_tempo_naturalne.mp4` (24,58 s) | dialog w przytuleniu (kwestie niżej); śmiech Karoliny 37,8; cichy śmiech Michała 38,3; Michał bierze jej dłoń ok. 38,9–39,6; wibracja telefonu 41,15 (rozświetlenie ekranu; telefon na murku z prawej Karoliny); od ok. 42,1 Karolina wysuwa się z objęcia i sięga po telefon (pasuje do pierwszej klatki K05) |
+| 43,58–65,58 | K05 | `wideo/S1-K05.mp4` | bez zmian względem v19, przesunięte o +4,583 s |
+| 65,58–71,08 | K06 | `wideo/S1-K06.mp4` (0–5,5 s) | bez zmian, +4,583 s |
+| 71,08–81,08 | K0708 | `wideo/S1-K0708.mp4` | bez zmian, +4,583 s (plik kończy się na 81,04 s) |
+
+Kwestie K04 (czas = pierwsza klatka z otwartymi ustami, pomiar obrazu v20 co 1/8 s, tempo głosu 1,0):
+
+| Start mowy (s) | Kto | Tekst |
+|---|---|---|
+| 19,875 | Karolina | „Skąd ty w ogóle masz takie rzeczy.” |
+| 22,875 | Michał | „Mama kupiła na świętego Mikołaja.” |
+| 26,875 | Michał | „Powiedziałem, że ładny.” |
+| 28,875 | Karolina | „Mikołaj przynosi dzieciom do szóstego roku życia.” |
+| 33,125 | Michał | „A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.” |
+
+Kwestie K05–K07 (start pliku głosu, tempo jak w v19): „Moja mama.” 45,38; „No weź, odbierz.” 47,04; „Mamo, tak, już wychodziłam…” 50,29; Marta 52,88; „Mamo, mam zajęcia za osiem minut.” 54,78; Marta 58,38; „No to co, kawa po wykładzie?” 65,66; „Kawa po wykładzie.” 69,26; śmiech Karoliny 73,48. Uwaga: te kwestie mają nadal tempo 1,2–1,4 z v19 (nie były przerabiane).
+
+Nagrania Michała do K04: `media/elevenlabs_nowe/E01_S1_przytulenie/E01-S1_MICHAL_mama_kupila_cz1.mp3` i `…_powiedzialem_ze_ladny_cz2.mp3` (kwestia 008 podzielona na dwie części z pauzą); pozostałe z `media/elevenlabs_historia/` (006, 012, 016).
+
+### 8c. Metoda: naturalne tempo mowy bez przyspieszania głosu
+1. Okna mowy w poleceniu K04_v2 = zmierzona mowa nagrań ElevenLabs w tempie 1,0 (006 2,29 s; 008 4,22 s z pauzą 0,9 s; 012 3,40 s; 016 3,64 s).
+2. Seedance i tak skrócił okna mowy (np. „Mama kupiła…” ok. 1,5 s zamiast 2,1 s). Głosu NIE przyspieszamy — zamiast tego obraz K04_v2 jest spowolniony tylko w oknach mowy (kamera statyczna, więc niewidoczne): mnożniki ×1,07–1,34, poza oknami ×1,0; klip 22,05 s → 24,58 s. Mapa odcinków w `narzedzia/k04_v2_naturalne_tempo.py`.
+3. Audio v9: kwestie K04 w tempie 1,0 pod spowolniony obraz (v20).
+4. Audio v10 (pod obraz v20/v21): start każdej kwestii K04 = pierwsza klatka z otwartymi ustami minus początek mowy w pliku (v9 zaczynało 4 z 5 kwestii 0,1–0,33 s za późno); śmiechy i wibracja wg obrazu (37,8 / 38,3 / 41,15 — pomiar jasności ekranu telefonu); głośność wyrównana: dialogi na ekranie ok. −26 LUFS, Marta przez telefon ok. −28 LUFS, wibracja z ok. −14 do ok. −22 LUFS. K05–K0708 bez zmian względem v9/v8 (względem klipu).
+5. Dźwięk Seedance z K04_v2 usunięty w montażu (służył tylko do pomiaru).
+
+### 8d. Klatki startowe i koszty (wszystko za zgodą właściciela z kwotą)
+
+| Pozycja | Plik | Koszt (USD) |
+|---|---|---|
+| Klatka startowa K02_v2 (Seedream) | `klatki/S1-K02_start_v2.jpg` | ok. 0,04 |
+| Klatka startowa K04_v2 (Seedream) | `klatki/S1-K04_start_v2.jpg` | ok. 0,04 |
+| Klatka K03_v2 (zbliżenie w przytuleniu, dłoń szczypie — zastąpiona) | `klatki/S1-K03_start_v2.jpg` | kwota nie zapisana w meta; stawka Seedream ok. 0,04 |
+| Klatka K03_v3 (głaskanie, pierwsza klatka K03_v2) | `klatki/S1-K03_start_v3.jpg` | kwota nie zapisana w meta; stawka Seedream ok. 0,04 |
+| Klip S1-K02_v2 (6 s, tryb pierwszej klatki) | `wideo/S1-K02_v2.mp4` | **0,406** |
+| Klip S1-K04_v2 (22 s, tryb pierwszej klatki, dźwięk do pomiaru) | `wideo/S1-K04_v2.mp4` | **1,482** |
+| Klip S1-K03_v2 (4 s, tryb pierwszej klatki) | `wideo/S1-K03_v2.mp4` | **0,272** |
+| **Razem klipy** | | **2,160** (+ klatki ok. 0,16) |
+
+### 8e. Co MUSI zostać przy regeneracji (po akceptacji v21)
+- K02 i K04 do wibracji telefonu: przytulenie (lewe ramię Michała na jej barkach, Karolina wtulona, jej dłoń na jego piersi obok dinozaura — dinozaur zawsze cały widoczny).
+- K03: głaskanie opuszkami LEWEJ dłoni, „does NOT pinch, does NOT grab, the fabric is NOT pulled”; tylko jedna dłoń Karoliny w kadrze, pięć palców.
+- K04: po wibracji Karolina wysuwa się z objęcia i odsuwa wzdłuż murku, tak by koniec K04 zgadzał się z pierwszą klatką K05; Michał opuszcza ramię.
+- Kwestie zawsze w tempie 1,0. Jeśli generator skróci okna mowy — zwalniać obraz w oknach mowy (statyczna kamera), nigdy nie przyspieszać głosu.
+- Start kwestii = pierwsza klatka z otwartymi ustami (pomiar na zbliżeniu ust co 1/8 s lub gęściej).
+- Głośność: dialogi ok. −26 LUFS, telefon ok. −28 LUFS, wibracja ok. −22 LUFS.
+- `PROMPTY_sceny_1.md` (zrzut skryptem) nie zawiera jeszcze poleceń K02_v2/K03_v2/K04_v2 — źródłem są specyfikacja i pliki meta wyżej.

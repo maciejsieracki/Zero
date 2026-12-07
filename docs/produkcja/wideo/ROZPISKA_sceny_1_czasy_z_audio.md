@@ -1,5 +1,7 @@
 # Scena 1 — rozpiska ujęć z czasami z audio (do akceptacji)
 
+> **Aktualizacja 2026-12-07 (ECHO-148):** rozpiska historyczna (plan 79 s sprzed generowania). Aktualny stan sceny: zaakceptowana v19 (76,5 s) i kandydat v21 z przytuleniem (81,0 s, czeka na akceptację) — scenariusz E01 (SCENOPIS WG FILMU sceny 2, dawnej 1) i `regeneracja/REGENERACJA_sceny_1.md`, sekcje 7–8.
+
 Źródło czasów: `media/scena1/SCENA1_audio_FINAL.json` (79 s, zaakceptowane). Specyfikacja klipów: `media/scena1/spec_scena1_flash480.json` (Seedance 2.5 Flash 480p, styl anime, dry-run wykonany, nic nie wysłano). Czasy lokalne = od początku klipu.
 
 | Klip | Czas w scenie | Czas lokalny i zdarzenia | Kwota |

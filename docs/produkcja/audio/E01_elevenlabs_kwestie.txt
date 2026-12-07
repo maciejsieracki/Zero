@@ -1660,7 +1660,7 @@ KONTEKST (ECHO-068):
   Scena, miejsce i moment T: INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO — PRZESZŁOŚĆ (SC L182); napis w rogu: „WARSZAWA. 40 LAT WCZEŚNIEJ.” (SC L186); Vera ma 24 lata (SC L183)
   Kto słyszy i z jakiej odległości: korytarz: Vera i studentka stoją blisko, ok. 1 m (PROPOZYCJA REZYSERSKA); gabinet: Vera i Dąbrowski przy biurku, ok. 1-1,5 m (SC L253 „Siada przy biurku. Vera siada naprzeciwko.”)
   Kwestia poprzednia: E01-P1-010 (VERA): „Rozumiem.”
-  Kwestia następna: E01-P1-012 (VERA): „Uczyłam się rok przed przyjazdem. Słowniki, kursy. Wiedziałam, że tu jadę.”
+  Kwestia następna: E01-P1-012 (VERA): „Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.”
   Relacja rozmówców: doktorantka i przyszły promotor; pierwsze spotkanie (SC L209)
   Rola i funkcja postaci: 30 lat, młody doktor, promotor Very (SC L204)
   Co postać wie i czego nie wie: czytał jej propozycję (SC L226); jej nie zna osobiście; nie wie, jak wygląda jej polski ani plan pracy; kontekst sceny: Vera jest w nowym kraju, dopiero zaczyna; Dąbrowski zna jej propozycję doktorską z dokumentów (SC L225)
@@ -1691,9 +1691,9 @@ LINIA SCENARIUSZA: L244-L245 (etykieta mówcy w L243; scenariusz ZERO_mini_seria
 POSTAĆ: VERA
 GŁOS (symbol z instrukcji .md): G-VERA-P1 (arkusz GL-05 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
-Uczyłam się rok przed przyjazdem. Słowniki, kursy. Wiedziałam, że tu jadę.
+Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.
 TEKST DO WKLEJENIA (ElevenLabs v4; znaczniki w nawiasach kwadratowych są PROPOZYCJĄ, tekst bez nawiasów = tekst dosłowny):
-[quiet determination, careful Polish, Norwegian accent] Uczyłam się rok przed przyjazdem. Słowniki, kursy. Wiedziałam, że tu jadę.
+[modest, quiet, slightly shy, careful Polish, Norwegian accent] Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
@@ -1715,17 +1715,17 @@ KONTEKST (ECHO-068):
   Środowisko akustyczne i kanał: korytarz wydziału: pogłos kroków i głosów, drzwi, odległy gwar studentów; gabinet: ciszej, szelest papierów (PROPOZYCJA REZYSERSKA; A07 nie opisuje P1 szczegółowo — BRAK DANYCH); rozmowa bezpośrednia
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
-  Tempo i pauzy: 2,0-2,4 sł/s; trzy człony: „Uczyłam się rok przed przyjazdem. / Słowniki, kursy. / Wiedziałam, że tu jadę.”
+  Tempo i pauzy: 2,0-2,4 sł/s; dwa człony: „Uczyłam się przed wyjazdem. / Poza tym mój tata pochodzi z Polski.”
   Akcent: norweski akcent w polskim; siła SPRZECZNA w SC (L190-L191 "lekki akcent" vs L193 "silnym akcentem"; A04 RG-13): nie rozstrzygać, test wariantów
   Tembr: jasny, lekki, średnio-wysoki (A04 4.5, kolumna P1)
-  Emocja i podtekst: zdecydowanie; podtekst: „to był plan od początku”
+  Emocja i podtekst: skromnie, cicho, trochę onieśmielona (scenariusz sc. 5 po ECHO-147); podtekst: wyjaśnia, skąd zna polski
   Sytuacja: pierwszy dzień Very na wydziale: pytanie o drogę, pierwsza rozmowa z promotorem
-CZAS DOCELOWY (ms): 4400
+CZAS DOCELOWY (ms): 4400 (nowa kwestia w filmie: nagranie 4,27 s, mowa 4,28 s w oknie ust UJ3-16 1,5-6,25 s; ECHO-147)
   Źródło: docs/produkcja/ujecia/UJ03_blok_p1.md, tabela czasów kwestii, wiersz 265 (K12): 11 słów PL, czas PL 4,4 s
   okno w sekwencji (ms): 73500-77900 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 73,5-77,9)
   okno w sekwencji (klatki 24 fps): 1764-1870 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: bez zmian
+ZMIANA KANONICZNA: ECHO-147 (2026-12-07) — kwestia zmieniona przez właściciela (było: „Uczyłam się rok przed przyjazdem. Słowniki, kursy. Wiedziałam, że tu jadę.”); nowy fakt kanonu: ojciec Very pochodzi z Polski. Nagranie w filmie: media/elevenlabs_nowe/E01_P1_vera/E01-P1-012_VERA_tata_z_Polski_take2.mp3 (4,27 s; ECHO-148)
 PLIK WYJŚCIOWY: E01-P1-012_VERA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -1747,7 +1747,7 @@ USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I
 KONTEKST (ECHO-068):
   Scena, miejsce i moment T: INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO — PRZESZŁOŚĆ (SC L182); napis w rogu: „WARSZAWA. 40 LAT WCZEŚNIEJ.” (SC L186); Vera ma 24 lata (SC L183)
   Kto słyszy i z jakiej odległości: korytarz: Vera i studentka stoją blisko, ok. 1 m (PROPOZYCJA REZYSERSKA); gabinet: Vera i Dąbrowski przy biurku, ok. 1-1,5 m (SC L253 „Siada przy biurku. Vera siada naprzeciwko.”)
-  Kwestia poprzednia: E01-P1-012 (VERA): „Uczyłam się rok przed przyjazdem. Słowniki, kursy. Wiedziałam, że tu jadę.”
+  Kwestia poprzednia: E01-P1-012 (VERA): „Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.”
   Kwestia następna: BRAK (ostatnia kwestia sekwencji)
   Relacja rozmówców: doktorantka i przyszły promotor; pierwsze spotkanie (SC L209)
   Rola i funkcja postaci: 30 lat, młody doktor, promotor Very (SC L204)

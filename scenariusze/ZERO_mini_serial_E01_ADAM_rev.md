@@ -242,7 +242,7 @@ Jest pusta.
   Dźwięk: cisza (bez tła i wentylacji), szept, dwa szelesty karteczki.
 
 
-SCENA 2  [dawniej: SCENA 1]  [CZAS: 1:16,5]
+SCENA 2  [dawniej: SCENA 1]  [CZAS: 1:21,0 -- kandydat v21; zaakceptowana v19: 1:16,5]
 EXT./INT. WARSZAWA -- RANEK, ZWYKŁY DZIEŃ
 
   Muzyka: ciepła, ambientowa, miejska. Żadnego niepokoju.
@@ -256,9 +256,13 @@ na wynos, rowery, psy na smyczach, mężczyźni i kobiety razem,
 KAROLINA i MICHAŁ siedzą na murku przed budynkiem uczelni.
 On ma sweter -- jasnożółty, z naszywką dinozaura w okularach z przodu i taką samą
 na plecach (w każdym ujęciu).
-Siedzą spokojnie i patrzą na siebie. Nikt nic nie pokazuje palcem.
-Zbliżenie: Karolina chwyta w palce jego sweter obok dinozaura
-(dinozaur cały czas widoczny). Dopiero potem pada pytanie.
+Siedzą przytuleni: Michał obejmuje Karolinę ramieniem, ona wtula się
+w jego bok, głowa przy jego ramieniu, dłoń na jego piersi. Patrzą na
+siebie. Nikt nic nie pokazuje palcem. (ECHO-146)
+Zbliżenie: wciąż przytuleni; opuszki palców lewej dłoni Karoliny
+delikatnie gładzą sweter tuż obok dinozaura -- głaszcze, nie szczypie
+i nie chwyta (dinozaur cały czas widoczny). Dopiero potem pada pytanie.
+Cała rozmowa toczy się w objęciu, w naturalnym tempie mowy.
 
   KAROLINA
   Skąd ty w ogóle masz takie rzeczy.
@@ -275,7 +279,8 @@ Zbliżenie: Karolina chwyta w palce jego sweter obok dinozaura
 Karolina śmieje się cicho, przez uśmiech. Michał też, ciszej, chwilę po niej. Bierze jej rękę.
 Zwykła, młoda, prosta chwila. Nic się nie zapowiada.
 
-Telefon Karoliny wibruje.
+Telefon Karoliny wibruje. Karolina wysuwa się z objęcia i sięga
+po telefon.
 
   KAROLINA (patrzy na ekran)
   Moja mama.
@@ -316,44 +321,67 @@ Nikt nie znika z kadru -- są widoczni do ostatniej klatki.
 
 
 
-  SCENOPIS WG FILMU (WIĄŻĄCY -- ECHO-112)
-  Tak wygląda zaakceptowany film. Każda kolejna wersja (inny styl,
-  wyższa jakość) ma powtórzyć te same ujęcia, kadry, kierunki,
-  akcje i czasy. Czas = sekundy w scenie. Szczegóły (obrazy wejściowe,
-  polecenia): docs/produkcja/wideo/regeneracja/REGENERACJA_sceny_1.md
+  SCENOPIS WG FILMU (KANDYDAT v21 -- ECHO-146, ECHO-148)
+  STATUS: kandydat czeka na akceptację właściciela. Film:
+  media/scena1/SCENA1_wideo_audio_v21_audio_v10.mp4 (81,0 s).
+  Do czasu akceptacji w złożeniach jest zaakceptowana v19 (76,5 s,
+  ECHO-110, bez przytulenia); jej scenopis: kopia scenariusza
+  w scenariusze/_kopie_przed_ECHO-148/.
+  Po akceptacji ten blok staje się wiążący (ECHO-112): każda kolejna
+  wersja (inny styl, wyższa jakość) ma powtórzyć te same ujęcia,
+  kadry, kierunki, akcje i czasy. Czas = sekundy w scenie.
+  Szczegóły (obrazy wejściowe, polecenia, koszty):
+  docs/produkcja/wideo/regeneracja/REGENERACJA_sceny_1.md
 
   0-9        Wysoki plan ogólny Nowego Światu, tramwaj jedzie po torach;
              od ok. 7 s kamera zjeżdża do poziomu ulicy. Bez murka.
-  9-15       Plan średni, dwójka na murku: Karolina i Michał patrzą
-             na siebie. Statyczna.
-  15-19      Insert: pierś Michała (twarz poza kadrem), dłoń Karoliny
-             chwyta sweter obok dinozaura; bardzo wolny najazd.
-  19-39      Plan średni, dwójka, statyczna, jedno ujęcie:
-             19,04 KAROLINA "Skąd ty w ogóle masz takie rzeczy."
-             21,38 MICHAŁ "Mama kupiła na świętego Mikołaja.
-                   Powiedziałem, że ładny."
-             25,49 KAROLINA "Mikołaj przynosi dzieciom do szóstego
+  9-15       Plan średni, dwójka na murku, statyczna (K02_v2):
+             przytulenie -- Michał (LEWA) obejmuje Karolinę lewym
+             ramieniem, Karolina (PRAWA) wtulona w jego bok, głowa przy
+             jego ramieniu, prawa dłoń płasko na jego piersi obok
+             dinozaura. Patrzą na siebie ciepło. Nikt nie mówi.
+  15-19      Insert, zbliżenie piersi Michała, twarz poza kadrem
+             (K03_v2): nadal przytuleni, jego dłoń na jej ramieniu;
+             opuszki palców LEWEJ dłoni Karoliny delikatnie GŁASZCZĄ
+             sweter tuż obok dinozaura (nie szczypie, nie chwyta,
+             dzianina nie jest ciągnięta); dinozaur cały czas widoczny;
+             bardzo wolny najazd.
+  19-43,6    Plan średni, dwójka w przytuleniu, statyczna, jedno ujęcie
+             (K04_v2). Kwestie w naturalnym tempie (głosów nie
+             przyspieszamy; obraz zwolniony tylko w oknach mowy).
+             Czas = pierwsza klatka z otwartymi ustami:
+             19,88 KAROLINA "Skąd ty w ogóle masz takie rzeczy."
+             22,88 MICHAŁ "Mama kupiła na świętego Mikołaja."
+             26,88 MICHAŁ "Powiedziałem, że ładny."
+             28,88 KAROLINA "Mikołaj przynosi dzieciom do szóstego
                    roku życia."
-             29,06 MICHAŁ "A mi przynosi do teraz, bo mama mówi,
+             33,13 MICHAŁ "A mi przynosi do teraz, bo mama mówi,
                    że jestem grzeczny."
-             33,30 śmiech Karoliny, 34,70 cichy śmiech Michała;
-             37,80 wibruje telefon.
-  39-61      Ten sam kadr:
-             40,80 KAROLINA "Moja mama."
-             42,46 MICHAŁ "No weź, odbierz." (troskliwie, spokojnie)
-             45,71 KAROLINA "Mamo, tak, już wychodziłam, wiem, że..."
-             48,30 MARTA (telefon, urwane "bo --")
-             50,20 KAROLINA "Mamo, mam zajęcia za osiem minut."
-             53,80 MARTA (telefon)
+             37,80 śmiech Karoliny (przymyka oczy, pochyla głowę);
+             38,30 cichy śmiech Michała; ok. 38,9-39,6 Michał bierze
+             ją za rękę; 41,15 wibruje telefon (rozświetla się ekran;
+             telefon leży na murku po prawej stronie Karoliny);
+             od ok. 42,1 Karolina wysuwa się z objęcia i sięga
+             po telefon.
+  43,6-65,6  Ten sam kadr (K05 bez zmian względem v19, przesunięty
+             o +4,58 s; czas = start nagrania kwestii):
+             45,38 KAROLINA "Moja mama."
+             47,04 MICHAŁ "No weź, odbierz." (troskliwie, spokojnie)
+             50,29 KAROLINA "Mamo, tak, już wychodziłam, wiem, że..."
+             52,88 MARTA (telefon, urwane "bo --")
+             54,78 KAROLINA "Mamo, mam zajęcia za osiem minut."
+             58,38 MARTA (telefon)
              Pod koniec Michał wstaje.
-  61-66,5    Ten sam kadr (Michał stoi):
-             61,08 MICHAŁ "No to co, kawa po wykładzie?"
-             64,68 KAROLINA "Kawa po wykładzie." -- wstają.
-  66,5-76,5  Szeroki, statyczny, od tyłu 3/4 (widok na południe):
-             idą, stają przy torach, przejeżdża tramwaj, przechodzą
-             przez tory; 68,90 śmiech Karoliny (odwraca się).
+  65,6-71,1  Ten sam kadr (Michał stoi; K06 bez zmian):
+             65,66 MICHAŁ "No to co, kawa po wykładzie?"
+             69,26 KAROLINA "Kawa po wykładzie." -- wstają.
+  71,1-81,0  Szeroki, statyczny, od tyłu 3/4 (widok na południe; K0708
+             bez zmian): idą, stają przy torach, przejeżdża tramwaj,
+             przechodzą przez tory; 73,48 śmiech Karoliny (odwraca się).
   Dźwięk: tło ulicy z tramwajem, głos Marty z filtrem telefonu.
-  Wersja filmu: v19 (kwestie pod zmierzony ruch ust).
+  Kwestie na ekranie ok. -26 LUFS, telefon ok. -28 LUFS, wibracja
+  ok. -22 LUFS (audio v10).
+  Wersja filmu: v21 z audio v10 -- KANDYDAT (czeka na akceptację).
 
 
 SCENA 3  [dawniej: SCENA 2]  [CZAS: 1:02,2]
@@ -625,7 +653,7 @@ BLOK PRZESZŁOŚCI (1) -- WARSZAWA, 40 LAT WCZEŚNIEJ
 ---
 
 
-SCENA 5  [dawniej: blok P1]  [CZAS: ok. 4 min]
+SCENA 5  [dawniej: blok P1]  [CZAS: 2:14 -- film zamknięty, ECHO-144]
 INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO -- PRZESZŁOŚĆ
 (VERA MA 24 LATA)
 
@@ -698,6 +726,96 @@ Bardziej: zainteresowanie.
 
 Siada przy biurku. Vera siada naprzeciwko. Wyjmuje notatnik.
 Zaczynają.
+
+Uwaga do sceny wg filmu (ECHO-138..147): Vera stoi aż do chwili, gdy
+siada (UJ3-19); Dąbrowski słucha Very siedząc za biurkiem i patrzy
+na nią lekko w górę, na "zaczynamy" stoi i siada. Krzesło gościa to
+drewniany fotelik z dwoma podłokietnikami. Ojciec Very pochodzi
+z Polski (kanon od ECHO-147).
+
+
+
+  SCENOPIS WG FILMU (WIĄŻĄCY -- ECHO-144, ECHO-148)
+  Tak wygląda zamknięty film sceny 5 (ECHO-144). Każda kolejna wersja
+  ma powtórzyć te same ujęcia, kadry, kierunki, akcje i czasy.
+  Czas = sekundy w scenie (w złożeniu 00-05 scena zaczyna się
+  w 4:50,7). Film: media/blokP1/montaz/SCENA5_podglad_wideo_audio.mp4
+  (134 s). Szczegóły (karty ujęć UJ3-01..20 z folderu media/blokP1,
+  klatki, polecenia): docs/produkcja/wideo/KARTY_UJEC_P1.md
+
+  Stałe: korytarz -- okna po lewej, po prawej rząd jednakowych drzwi
+  gabinetów (ciemne drewno, mała matowa szybka u góry, zawiasy po
+  LEWEJ, klamka-dźwignia po PRAWEJ, bez tabliczek i kartek; klamka
+  nigdy nie jest gałką). Drzwi gabinetu: jedno skrzydło otwierane DO
+  ŚRODKA. Gabinet: biurko przed oknem, za nim zielony fotel
+  Dąbrowskiego na kółkach (za fotelem zawsze okno), przed biurkiem
+  drewniany fotelik gościa z DWOMA podłokietnikami, tablica z lewej,
+  regały z prawej. Vera zawsze z LEWEJ kadru, rozmówca z PRAWEJ.
+  Vera STOI w każdym ujęciu aż do UJ3-19.
+
+  0-4        Korytarz, Vera wchodzi od lewej, plecami do kamery, idzie
+             środkiem z rozłożoną mapą w obu rękach, rozgląda się.
+  4-13       Vera zatrzymuje studentkę, odwraca mapę zadrukiem do niej;
+             6,00 VERA "Przepraszam... gabinet profesora Dąbrowskiego?
+                   Numer..." -- przy "Numer" wskazuje palcem miejsce
+             na mapie; studentka pochyla się i zerka na mapę (ECHO-136).
+  13-19      Studentka: 15,00 "Drugie piętro, w lewo, ostatnie drzwi."
+             -- pokazuje drogę ręką.
+  19-26      Vera: 20,75 "Dziękuję bardzo." (neutralnie, uprzejmie);
+             składa mapę na pół, trzyma ją w LEWEJ ręce.
+  26-31      Ściana z czterema jednakowymi drzwiami: Vera idzie wzdłuż
+             ściany, staje przed skrajnymi drzwiami z prawej, puka
+             trzy razy PRAWĄ dłonią (29,6 / 29,9 / 30,2).
+  31-41      Drzwi na wprost od korytarza: ok. 32,0 klamka w dół,
+             skrzydło obraca się do środka; w progu Dąbrowski, otwiera
+             PRAWĄ, kubek w LEWEJ; sekunda zaskoczenia;
+             36,75 DĄBROWSKI "Vera Strand?" (raz).
+  41-53      Dwójka z boku: Vera na korytarzu (LEWA), Dąbrowski w progu
+             (PRAWA), skrzydło otwarte w pokoju; mapa w lewej ręce;
+             43,50 VERA "Tak. Przyjechałam na -- stypendium
+                   doktoranckie. Departament wirusologii. Pan
+                   profesor... pan jest opiekunem naukowym?"
+  53-60      Zbliżenie Dąbrowskiego: 55,00 "Doktorem. Jeszcze nie
+             profesorem. Wejdź." -- robi krok w tył, zwalnia przejście.
+  60-66      Gabinet: Vera wchodzi, PRAWĄ ręką zamyka drzwi (62,4),
+             mapa w lewej; Dąbrowski obchodzi biurko, stawia kubek
+             (63,3); Vera rozgląda się.
+  66-74      Dąbrowski (stoi za biurkiem) zsuwa papiery na bok;
+             69,00 "Czytałem propozycję. Ciekawe podejście."
+  74-79      Vera (stoi): 76,00 "Dziękuję."
+  79-91      Dąbrowski SIEDZI, patrzy na Verę lekko w górę:
+             80,50 "Mówię "ciekawe", bo jest niekonwencjonalne, nie
+                   dlatego, że jest łatwe do obrony. W Polsce recenzenci
+                   są konserwatywni. Będziesz musiała uzasadniać każdy
+                   krok."
+  91-97      Vera (stoi): 94,00 "Rozumiem."
+  97-104     Dąbrowski siedzi: 99,25 "Po polsku mówisz dobrze jak na
+             pierwsze tygodnie."
+  104-113    Dwójka z boku przez biurko: Vera stoi przed biurkiem,
+             złożona mapa w LEWEJ ręce opuszczonej przy udzie, prawa
+             ręka pusta, patrzy na Dąbrowskiego; on siedzi za biurkiem;
+             105,54 VERA (skromnie, cicho) "Uczyłam się przed wyjazdem.
+                   Poza tym mój tata pochodzi z Polski." (mowa do
+                   ok. 109,8; ECHO-147)
+  113-117    Dąbrowski siedzi, kiwa raz głową. Usta zamknięte.
+  117-123    Dąbrowski stoi za biurkiem; 118,50 "W takim razie --
+             zaczynamy." z gestem ku fotelikowi gościa; odsuwa zielony
+             fotel (121,0), siada (121,6), przysuwa się (122,4). Vera
+             stoi przy pustym foteliku (fotelik nie znika).
+  123-129    Vera zdejmuje plecak i stawia go z lewej strony fotelika
+             (124,3), mapę kładzie na plecaku; płynnie odsuwa fotelik
+             (od 124,65), siada MIĘDZY podłokietnikami (126,05),
+             siedząc dosuwa fotelik do biurka (126,6); wyjmuje zeszyt
+             z górnej kieszeni plecaka i kładzie na blacie (128,5).
+  129-134    Z góry, z rogu przy regałach: Dąbrowski rozkłada kartki
+             (130,25), Vera otwiera zeszyt i pisze piórem (od 132,0).
+  Dźwięk: tło korytarza do 60 s, potem cicha akustyka gabinetu;
+  puknięcia, klamka i drzwi, zamknięcie drzwi, kubek, papiery; koniec
+  sceny (ECHO-143): fotel na kółkach, plecak, szuranie drewnianego
+  fotelika, siadanie, dosunięcie, zeszyt, kartki, pióro na 3%
+  pierwotnej głośności.
+  DO_DECYZJI: napis "WARSZAWA. 40 LAT WCZEŚNIEJ." nie jest dodany
+  w montażu sceny 5 ani w złożeniu 00-05 -- dodać czy pominąć?
 
 
 SCENA 6  [dawniej: SCENA 5]  [CZAS: ok. 2 min]

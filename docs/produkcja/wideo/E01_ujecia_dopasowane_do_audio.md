@@ -1,5 +1,7 @@
 # E01 — długości ujęć i okna ust dopasowane do realnego audio (ECHO-104)
 
+> **Aktualizacja 2026-12-07 (ECHO-148):** scena 5 (dawny P1) jest zamknięta (ECHO-144) — rzeczywiste długości ujęć (134 s) i okna ust: `KARTY_UJEC_P1.md`, sekcja A, oraz scenariusz (SCENOPIS WG FILMU sceny 5). UJ3-16: nowa kwestia Very (ECHO-147), mowa 1,54–5,82 s w klipie. Scena z Karoliną i Michałem: kandydat v21 (81,0 s) — `regeneracja/REGENERACJA_sceny_1.md`, sekcja 8.
+
 Generuje `python3 narzedzia/dopasuj_ujecia_do_audio_E01.py`. Plan: `docs/produkcja/ujecia/UJnn`; audio: `docs/produkcja/audio/E01_czasy_realne.md`. **Okno ust** liczone od początku klipu DO GENEROWANIA (z pre-rollem 1 s, §12) — to wartości do wpisania w prompt („mouth moves only between X and Y s”). Wejście pliku MP3 na oś klipu = początek okna ust minus „mowa od” z pliku (E01_czasy_realne.md). Ujęć nie skracam, gdy kwestia jest krótsza od planu (zostaje cisza z zamkniętymi ustami). Kwestia „ciąg dalej” kończy się w następnym ujęciu. Sceny 1 i 2: już dopasowane (SCENA1 v17, KARTY_UJEC_sceny_2.md).
 
 ## UJ03_blok_p1

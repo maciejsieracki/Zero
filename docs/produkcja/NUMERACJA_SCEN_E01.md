@@ -13,7 +13,7 @@ Wstawki medialne (T−10, T−7, T−5, T−1) nie mają numeru. W rozmowie z w�
 | 3 | 2 | Centrum PSE, „Normalna środa” | T−14 | `media/scena2` | `KARTY_UJEC_sceny_2.md` | `S2-…` | `E01_SCENA02_…` |
 | — | wstawka T−10 | wiadomości | T−10 | — | `KARTY_UJEC_wstawka_T10.md` | `UJ6-…` | — |
 | 4 | 4 | szpital, Aga | T−9 | `media/scena4` | `KARTY_UJEC_scena4.md` | `UJ5-…` | `E01_SCENA04_…` |
-| **5** | **blok P1** | Vera, uczelnia, Dąbrowski | przeszłość | `media/blokP1` | `KARTY_UJEC_P1.md` | `UJ3-…` ⚠ | — |
+| **5** | **blok P1** | Vera, uczelnia, Dąbrowski | przeszłość | `media/blokP1` | `KARTY_UJEC_P1.md` | `UJ3-…` ⚠ | `E01_SCENA05_…` (zamknięta, ECHO-144) |
 | 6 | 5 | PSE popołudnie, Marta, Karolina | T−9 | `media/scena5` | `KARTY_UJEC_scena5.md` | `UJ7-…` | — |
 | 7 | blok P2 | przeszłość („Mamma!”) | przeszłość | — | `KARTY_UJEC_P2.md` | `UJ8-…` | — |
 | 8 | 6 | | T−9 | — | `KARTY_UJEC_scena6.md` | `UJ9-…` | — |

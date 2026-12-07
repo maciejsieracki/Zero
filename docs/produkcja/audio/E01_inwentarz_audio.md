@@ -1,5 +1,7 @@
 # E01 — inwentarz audio (kwestie vs nagrania ElevenLabs)
 
+> **Aktualizacja 2026-12-07 (ECHO-148):** E01-P1-012 (Vera) ma nowy tekst i nagranie (ECHO-147): „Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.” → `media/elevenlabs_nowe/E01_P1_vera/E01-P1-012_VERA_tata_z_Polski_take2.mp3`. Wiersz niżej (stary tekst, plik `034_…`) jest historyczny. Michał w K04 sceny z murkiem (kandydat v21) mówi z nagrań `media/elevenlabs_nowe/E01_S1_przytulenie/` (kwestia 008 w dwóch częściach).
+
 Źródło kwestii: `docs/produkcja/audio/E01_elevenlabs_kwestie.txt` (150). Nagrania: `media/elevenlabs_historia/` (104). Dopasowanie po tekście (≥0,80). „Wiele” = plik zawiera więcej niż tę jedną kwestię (dialog w jednym pliku — trzeba pociąć). Wygenerowano skryptem `narzedzia/inwentarz_audio_E01.py`.
 
 | Sekwencja | Kwestii | Z nagraniem | Brak | Suma celu (s) | Suma nagrań (s) |

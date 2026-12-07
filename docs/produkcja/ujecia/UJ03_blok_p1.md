@@ -1,5 +1,7 @@
 # ZERO — E01 ADAM — SCENA P1 / BLOK PRZESZLOSCI P1 — podzial na ujecia (UJ03)
 
+> **Aktualizacja 2026-12-07 (ECHO-148):** plan historyczny. Scena 5 (dawny P1) jest zamknięta (ECHO-144); obowiązuje film, `docs/produkcja/wideo/KARTY_UJEC_P1.md` (sekcja A) i scenopis w scenariuszu. Kwestia UJ3-16 zmieniona (ECHO-147): „Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.” — wpisy niżej ze starą kwestią („Słowniki, kursy…”) nie obowiązują. Drzwi: zawiasy po lewej, klamka-dźwignia po prawej (ECHO-138/142); krzesło gościa = drewniany fotelik z dwoma podłokietnikami (ECHO-139); Dąbrowski siedzi w UJ3-13/15/16/17 (ECHO-138).
+
 Temat: ZERO-UJECIA-002-blok-p1 (ECHO-044). Rola: Operator, runda 1 z 3 (model Sonnet 5.5, ECHO-042). Data: 2026-11-28; zrodla i hashe sprawdzone ponownie 2026-12-03.
 Status: plan podzialu na ujecia w sekundach (ms zostaja na pozniej, ECHO-044 pkt 4). Niczego nie wygenerowano, nie wywolano API ani MCP, nie zalozono kont ani kluczy. Brak rankingu i wyboru narzedzia (ECHO-027).
 
@@ -97,7 +99,7 @@ Podstawa kontroli pelnosci. Kolumna "Ujecie" wskazuje, gdzie pozycja trafia w se
 | K09 | 231-234 | DĄBROWSKI: "Mówię "ciekawe", bo jest niekonwencjonalne, nie dlatego, / że jest łatwe do obrony. W Polsce recenzenci są / konserwatywni. Będziesz musiała uzasadniać każdy krok." | UJ3-13 |
 | K10 | 236-237 | VERA (spokojnie): "Rozumiem." | UJ3-14 |
 | K11 | 239-241 | DĄBROWSKI (patrzy na nią): "Po polsku mówisz dobrze jak na pierwsze tygodnie." | UJ3-15 |
-| K12 | 243-245 | VERA: "Uczyłam się rok przed przyjazdem. Słowniki, kursy. / Wiedziałam, że tu jadę." | UJ3-16 |
+| K12 | 243-245 | VERA: "Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski." (ECHO-147; dawniej: "Uczyłam się rok przed przyjazdem. Słowniki, kursy. / Wiedziałam, że tu jadę.") | UJ3-16 |
 | Z13 | 247-248 | "Dąbrowski kiwa głową. Coś w jego twarzy -- nie ocena. / Bardziej: zainteresowanie." | UJ3-17 |
 | K13 | 250-251 | DĄBROWSKI: "W takim razie -- zaczynamy." | UJ3-18 |
 | Z14 | 253 | "Siada przy biurku." (Dabrowski) | UJ3-18 |
@@ -161,7 +163,7 @@ Kwestie: mowca; PL = kanon doslownie; EN = PROPOZYCJA (z [BEAT], rzad 4, G2). Dz
 | UJ3-13 | [SCEN] Dabrowski tlumaczy, ze "ciekawe" znaczy niekonwencjonalne, nie latwe do obrony, i ostrzega przed recenzentami; [BEAT] 11 bezposrednio, bez owijania; Vera slucha stojac | DĄBROWSKI PL: "Mówię "ciekawe", bo jest niekonwencjonalne, nie dlatego, / że jest łatwe do obrony. W Polsce recenzenci są / konserwatywni. Będziesz musiała uzasadniać każdy krok." / EN: "I say 'interesting' because it's unconventional — not because it's easy to defend. Polish reviewers are conservative. You'll have to justify every step." | szum wentylacji; glos Dabrowskiego; SFX: brak; muzyka: brak; cisza: brak |
 | UJ3-14 | [SCEN] Vera odpowiada spokojnie; [BEAT] 12 bez defensywnosci, krotko, pewnie | VERA (spokojnie) PL: "Rozumiem." / EN: "I understand." | szum wentylacji; glos Very; SFX: brak; muzyka: brak; cisza: brak |
 | UJ3-15 | [SCEN] Dabrowski patrzy na nia i ocenia polski Very; [BEAT] 13 patrzy uwaznie; Vera stoi, neutralna twarz | DĄBROWSKI (patrzy na nią) PL: "Po polsku mówisz dobrze jak na pierwsze tygodnie." / EN: "Your Polish is good for your first few weeks here." | szum wentylacji; glos Dabrowskiego; SFX: brak; muzyka: brak; cisza: ok. 1 s bez mowy przed kwestia (SCEN L240 "patrzy na nią") |
-| UJ3-16 | [SCEN] Vera mowi o przygotowaniu do przyjazdu; [BEAT] 14 prosto, bez falszywej skromnosci; Dabrowski slucha | VERA PL: "Uczyłam się rok przed przyjazdem. Słowniki, kursy. / Wiedziałam, że tu jadę." / EN: "I studied for a year before coming. Dictionaries, courses. I knew I was coming here." | szum wentylacji; glos Very; SFX: brak; muzyka: brak; cisza: brak |
+| UJ3-16 | [SCEN] Vera mowi o przygotowaniu do przyjazdu; [BEAT] 14 prosto, bez falszywej skromnosci; Dabrowski slucha | VERA PL: "Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski." (ECHO-147) / EN: "I studied before I left. Besides, my dad is from Poland." | szum wentylacji; glos Very; SFX: brak; muzyka: brak; cisza: brak |
 | UJ3-17 | [SCEN] Dabrowski kiwa glowa; w jego twarzy nie ocena, zainteresowanie; [ROZP] U5 26-30 to samo | brak (nikt nie mowi) | szum wentylacji; SFX: brak; muzyka: brak; cisza: 4 s bez mowy (pauza aktorska, SCEN L247) |
 | UJ3-18 | [SCEN] Dabrowski zamyka rozmowe wstepna i siada przy biurku; [BEAT] 15 kiwa glowa, siada | DĄBROWSKI PL: "W takim razie -- zaczynamy." / EN: "In that case — let's begin." | szum wentylacji; glos Dabrowskiego; SFX: krzeslo przy siadaniu (ZALOZENIE); muzyka: brak; cisza: brak |
 | UJ3-19 | [SCEN] Vera siada naprzeciwko i wyjmuje notatnik | brak | szum wentylacji; SFX: krzeslo, szelest notatnika (ZALOZENIE); muzyka: brak; cisza: bez mowy |
