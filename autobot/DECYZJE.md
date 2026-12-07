@@ -432,3 +432,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   potrzebne nowe klipy — STOP i koszt do właściciela). Po zmianie osi: ponowny miks muzyki sceny 5 (100/50/100).
 - Q18 B dotyczy też sceny 4 (gotowa, szpital) — muzyka do sceny 4 dołączona do bieżącego zlecenia muzycznego;
   limit kredytów tego zlecenia podniesiony z 3 000 do 4 500 (sceny 3, 4, 6). ODCZYT ORKIESTRATORA, do sprostowania.
+
+## ECHO-173 (2026-12-07) — Nowa zasada głośności muzyki: 50% → 30% pod dialogiem → 50%
+
+- Cytat: „Zmieńmy zasady i przyciszajmy do trzydziestu procent. Muzyka jest zbyt rozpraszająca. A startujemy z
+  głośnością pięćdziesiąt. Zasada ta będzie dotyczyć wszystkich scen.”
+- Zasada (cały serial, zastępuje poziomy z ECHO-165; kształt i rampy 0,5 s bez zmian): od początku sceny do startu
+  pierwszej kwestii muzyka 50%; od pierwszej do końca ostatniej kwestii 30%; po ostatniej kwestii znów 50%.
+- ODCZYT ORKIESTRATORA: procenty liczone od dotychczasowej „pełnej” głośności muzyki danej sceny (ECHO-165) jako
+  amplituda: 50% = −6,0 dB, 30% = −10,5 dB. Względem dotychczasowych podglądów muzyka jest więc wszędzie o 6 dB
+  ciszej przed i po dialogu oraz o 4,5 dB ciszej pod dialogiem. Do sprostowania jednym zdaniem.
+- Wykonanie: ponowny miks podglądów scen 2, 3, 5 (po skróceniu pauz) i 6 — bez kosztów.
