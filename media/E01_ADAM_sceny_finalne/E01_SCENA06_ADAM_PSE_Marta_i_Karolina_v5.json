@@ -1,0 +1,225 @@
+{
+ "plik": "E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v5.mp4",
+ "temat": "ZERO-E01-MIKS-011 runda 2",
+ "decyzja": "ECHO-199 (Q34 = A)",
+ "wersja_z_muzyka": true,
+ "baza_z_muzyka": "media/E01_ADAM_sceny_finalne/E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v4.mp4",
+ "baza_bez_muzyki": "media/scena5/montaz/SCENA6_v4_bez_muzyki.mp4",
+ "skrypt": "media/miks_kontrola/korekta_mowy_runda2.py",
+ "metoda": "miks obowiazujacy + (G-1) x skladowe kwestii odtworzone z plikow zrodlowych (H(f) + wzmocnienie ramkowe); muzyka i reszta bez zmian",
+ "cel_mowy_LUFS": -20.5,
+ "G_mowy_dB": 7.2,
+ "tlo_dB": 0.0,
+ "dopasowanie_tla": null,
+ "iteracje": [
+  {
+   "G_dB": 7.2,
+   "mowa_LUFS": -20.6,
+   "TP": -1.1
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "E01-S05-001/0",
+   "plik": "media/elevenlabs_historia/085_1795800180_QBrx0BLJ7UoB64g0G1Pe.mp3",
+   "start_z_osi_s": 5.4,
+   "start_znaleziony_s": 5.4,
+   "korelacja": 0.487,
+   "poziom_skladowej_RMS_dBFS": -31.8,
+   "wyjasniona_energia_L": 0.881,
+   "wyjasniona_energia_P": 0.872
+  },
+  {
+   "id": "E01-S05-002/0",
+   "plik": "media/elevenlabs_historia/094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3",
+   "start_z_osi_s": 13.14,
+   "start_znaleziony_s": 13.14,
+   "korelacja": 0.953,
+   "poziom_skladowej_RMS_dBFS": -28.4,
+   "wyjasniona_energia_L": 0.965,
+   "wyjasniona_energia_P": 0.965
+  },
+  {
+   "id": "E01-S05-002/1",
+   "plik": "media/elevenlabs_historia/094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3",
+   "start_z_osi_s": 14.073,
+   "start_znaleziony_s": 14.073,
+   "korelacja": 0.89,
+   "poziom_skladowej_RMS_dBFS": -32.6,
+   "wyjasniona_energia_L": 0.853,
+   "wyjasniona_energia_P": 0.882
+  },
+  {
+   "id": "E01-S05-003/0",
+   "plik": "media/elevenlabs_historia/089_1795800187_ALav1qmrEMc9xwPdiETi.mp3",
+   "start_z_osi_s": 25.58,
+   "start_znaleziony_s": 25.58,
+   "korelacja": 0.914,
+   "poziom_skladowej_RMS_dBFS": -29.8,
+   "wyjasniona_energia_L": 0.895,
+   "wyjasniona_energia_P": 0.868
+  },
+  {
+   "id": "E01-S05-003/1",
+   "plik": "media/elevenlabs_historia/089_1795800187_ALav1qmrEMc9xwPdiETi.mp3",
+   "start_z_osi_s": 26.99,
+   "start_znaleziony_s": 26.99,
+   "korelacja": 0.922,
+   "poziom_skladowej_RMS_dBFS": -31.4,
+   "wyjasniona_energia_L": 0.943,
+   "wyjasniona_energia_P": 0.939
+  },
+  {
+   "id": "E01-S05-004/0",
+   "plik": "media/elevenlabs_historia/091_1795800193_B6YCwMNVFJy3ntNMuodw.mp3",
+   "start_z_osi_s": 28.38,
+   "start_znaleziony_s": 28.38,
+   "korelacja": 0.669,
+   "poziom_skladowej_RMS_dBFS": -32.1,
+   "wyjasniona_energia_L": 0.879,
+   "wyjasniona_energia_P": 0.905
+  },
+  {
+   "id": "E01-S05-005/0",
+   "plik": "media/elevenlabs_historia/079_1795800169_DUj0AFdoXlBRDl2S1HU8.mp3",
+   "start_z_osi_s": 32.49,
+   "start_znaleziony_s": 32.49,
+   "korelacja": 0.894,
+   "poziom_skladowej_RMS_dBFS": -31.0,
+   "wyjasniona_energia_L": 0.891,
+   "wyjasniona_energia_P": 0.888
+  },
+  {
+   "id": "E01-S05-006/0",
+   "plik": "media/elevenlabs_historia/081_1795800170_sxfHPfG3njPSF8gdpicQ.mp3",
+   "start_z_osi_s": 34.61,
+   "start_znaleziony_s": 34.61,
+   "korelacja": 0.437,
+   "poziom_skladowej_RMS_dBFS": -31.6,
+   "wyjasniona_energia_L": 0.872,
+   "wyjasniona_energia_P": 0.874
+  },
+  {
+   "id": "E01-S05-007/0",
+   "plik": "media/elevenlabs_historia/093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3",
+   "start_z_osi_s": 44.57,
+   "start_znaleziony_s": 44.57,
+   "korelacja": 0.92,
+   "poziom_skladowej_RMS_dBFS": -32.2,
+   "wyjasniona_energia_L": 0.941,
+   "wyjasniona_energia_P": 0.932
+  },
+  {
+   "id": "E01-S05-007/1",
+   "plik": "media/elevenlabs_historia/093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3",
+   "start_z_osi_s": 45.75,
+   "start_znaleziony_s": 45.75,
+   "korelacja": 0.874,
+   "poziom_skladowej_RMS_dBFS": -31.1,
+   "wyjasniona_energia_L": 0.818,
+   "wyjasniona_energia_P": 0.851
+  },
+  {
+   "id": "E01-S05-008/0",
+   "plik": "media/elevenlabs_historia/092_1795800193_u4glfqDuN9gkcoGVnWwf.mp3",
+   "start_z_osi_s": 47.35,
+   "start_znaleziony_s": 47.35,
+   "korelacja": 0.319,
+   "poziom_skladowej_RMS_dBFS": -32.8,
+   "wyjasniona_energia_L": 0.832,
+   "wyjasniona_energia_P": 0.839
+  },
+  {
+   "id": "E01-S05-009/0",
+   "plik": "media/elevenlabs_historia/084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3",
+   "start_z_osi_s": 52.49,
+   "start_znaleziony_s": 52.49,
+   "korelacja": 0.846,
+   "poziom_skladowej_RMS_dBFS": -30.6,
+   "wyjasniona_energia_L": 0.767,
+   "wyjasniona_energia_P": 0.829
+  },
+  {
+   "id": "E01-S05-009/1",
+   "plik": "media/elevenlabs_historia/084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3",
+   "start_z_osi_s": 53.457,
+   "start_znaleziony_s": 53.457,
+   "korelacja": 0.904,
+   "poziom_skladowej_RMS_dBFS": -30.0,
+   "wyjasniona_energia_L": 0.914,
+   "wyjasniona_energia_P": 0.898
+  },
+  {
+   "id": "E01-S05-009/2",
+   "plik": "media/elevenlabs_historia/084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3",
+   "start_z_osi_s": 55.495,
+   "start_znaleziony_s": 55.495,
+   "korelacja": 0.854,
+   "poziom_skladowej_RMS_dBFS": -30.5,
+   "wyjasniona_energia_L": 0.808,
+   "wyjasniona_energia_P": 0.846
+  }
+ ],
+ "dlugosc_obrazu_s": 73.0417,
+ "dlugosc_audio_s": 73.0417,
+ "czestotliwosc_Hz": 48000,
+ "md5_obrazu": {
+  "zrodlo": "MD5=4040d8eb3a110340f1f18c63bfb7c820",
+  "wynik": "MD5=4040d8eb3a110340f1f18c63bfb7c820",
+  "zgodne": true
+ },
+ "przed": {
+  "calosc_I_LUFS": -29.3,
+  "true_peak_dBTP": -8.2,
+  "mowa_LUFS": -27.7,
+  "tlo": {
+   "RMS_mediana_dBFS": -64.7,
+   "M_mediana_LUFS": -61.8
+  },
+  "muzyka_dB_wzgl_pliku": {
+   "przed_pierwsza": [
+    -18.85
+   ],
+   "pod_dialogiem": [
+    -23.21
+   ],
+   "po_ostatniej": [
+    -18.74
+   ]
+  }
+ },
+ "po": {
+  "calosc_I_LUFS": -22.0,
+  "true_peak_dBTP": -1.1,
+  "mowa_LUFS": -20.6,
+  "mowa_LUFS_wersja_bez_muzyki": -20.7,
+  "blokow_mowy": 316,
+  "tlo": {
+   "blokow": 98,
+   "RMS_mediana_dBFS": -64.8,
+   "M_mediana_LUFS": -61.8
+  },
+  "tlo_te_same_bloki": {
+   "blokow": 93,
+   "RMS_mediana_przed_dBFS": -64.7,
+   "RMS_mediana_po_dBFS": -64.7,
+   "roznica_mediana_dB": 0.0
+  },
+  "muzyka_dB_wzgl_pliku": {
+   "przed_pierwsza": [
+    -18.86
+   ],
+   "pod_dialogiem": [
+    -23.23
+   ],
+   "po_ostatniej": [
+    -18.75
+   ]
+  },
+  "muzyka_R2": {
+   "przed_pierwsza": 0.9997,
+   "pod_dialogiem": 0.9834,
+   "po_ostatniej": 0.9966
+  }
+ }
+}

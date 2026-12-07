@@ -1,0 +1,47 @@
+{
+ "dlugosc_s": 35.0,
+ "regresja": {
+  "L": {
+   "muzyka_dB": -0.46,
+   "tlo_dB": -0.48,
+   "R2": 0.9993
+  },
+  "P": {
+   "muzyka_dB": -0.46,
+   "tlo_dB": -0.48,
+   "R2": 0.9989
+  }
+ },
+ "muzyka_LUFS": -28.3,
+ "muzyka_TP_dBTP": -12.0,
+ "tlo_LUFS": -43.8,
+ "calosc_LUFS_final": -31.0,
+ "calosc_TP_final": -12.2,
+ "wzorzec_sc5_muzyka_bez_dialogu_LUFS": -32.6,
+ "wzorzec_sc5_okna_s": [
+  [
+   2.1,
+   5.41
+  ],
+  [
+   96.07,
+   106.64
+  ]
+ ],
+ "piki_plikow_nut_dBFS": {
+  "S0_pianino_A4": -16.2,
+  "S0_pianino_Bb4": -2.4,
+  "S0_pad_Amoll": -48.2
+ },
+ "wzmocnienie_nut_wzgl_pliku_dB": {
+  "A4 (cel szczytu -14/-16/-18/-12)": [
+   2.2,
+   0.2,
+   -1.8,
+   4.2
+  ],
+  "Bb4 (cel -14)": -11.6,
+  "pad (cel -30)": 18.2
+ },
+ "tmp": "/tmp/s0_r2_h2trapaq"
+}

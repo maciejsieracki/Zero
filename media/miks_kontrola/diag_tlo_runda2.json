@@ -1,0 +1,16 @@
+{
+ "2": {
+  "blokow": 68,
+  "stara_bez_muzyki_RMS_dBFS": -45.0,
+  "skladowa_tla_RMS_dBFS": -45.2,
+  "skladowa_kwestii_RMS_dBFS": -200.0,
+  "reszta_po_odjeciu_tla_i_kwestii_RMS_dBFS": -63.9
+ },
+ "T10": {
+  "blokow": 18,
+  "stara_bez_muzyki_RMS_dBFS": -43.6,
+  "skladowa_tla_RMS_dBFS": -44.1,
+  "skladowa_kwestii_RMS_dBFS": -83.1,
+  "reszta_po_odjeciu_tla_i_kwestii_RMS_dBFS": -58.3
+ }
+}

@@ -16,6 +16,10 @@ obok scen **nie** były przepisywane; użyte z nich są tylko czasy (pierwsza/os
 
 ## 1. Pliki zmierzone
 
+> **Sprostowanie (runda 2, uwaga Evaluatora 1, ECHO-197 Q33 = A):** dla scen 1–4 obowiązującą wersją jest **podgląd z muzyką**
+> (kolumna „Wersja z muzyką”), nie plik bez muzyki z `sceny_finalne`. Głośność całości i true peak scen 1–4 należy czytać
+> z kolumny „Wersja z muzyką” w tabeli 3.1 (sc 1: −25,5 / −9,4; sc 2: −28,2 / −7,8; sc 3: −31,0 / −9,6; sc 4: −24,5 / −3,5).
+
 | Poz. | Plik obowiązujący (zmierzony jako „całość”) | Wersja z muzyką | Wersja bez muzyki (do mowy, tła, regresji) | Plik muzyki |
 |---|---|---|---|---|
 | 0 | `E01_ADAM_sceny_finalne/E01_SCENA00_ADAM_Czolowka.mp4` | ten sam (muzyka wpleciona) | **brak** | brak osobnego (fortepian + pad w miksie) |
@@ -120,9 +124,9 @@ sc 2 +3,4, sc 3 +4,5, T−10 +0,5, sc 4 +0,6, sc 5 −2,4, sc 6 +5,0 (tło tą s
   (dla 5 obowiązuje podgląd v8). Żadna z 8 pozycji nie jest całkiem bez muzyki.
 
 **Korekty wymagające materiałów źródłowych:**
-- **Scena 0 — brak stemów do korekty rozdzielnej.** Plik 35 s jest cięciem gotowego miksu 62 s
-  (`media/scena0/montaz/skroc_scene0_35s.sh`); składniki istnieją (`SCENA0_audio_FINAL.json`, `media/scena0/tlo/`),
-  ale skryptu składającego miks 62 s nie odnaleziono. Korekta całości (jeden gain) — możliwa bez stemów.
+- ~~Scena 0 — brak stemów do korekty rozdzielnej~~ — **BŁĄD rundy 1 (uwaga Evaluatora 3).** Miks 62 s składa
+  `narzedzia/zloz_audio_scen.py` (gałąź `'0'`), cięcie 35 s: `media/scena0/montaz/skroc_scene0_35s.sh`. Osobne ścieżki
+  muzyki i tła da się odtworzyć (sprawdzone w rundzie 2, sek. 8.4: regresja pliku finalnego R² ≥ 0,9989).
 - Sceny 1–6 i T−10: osobna korekta mowy / tła wymaga ponownego złożenia audio skryptem montażu (nie gainu na gotowym
   pliku). Skrypty i pliki tła istnieją: sc 2 `narzedzia/zloz_audio_scena1_pod_wideo_v10.py`, sc 3
   `media/scena2/miks_podglad_scena2.py`, sc 4 `media/scena4/montaz/naloz_glos.py`, sc 5 `media/blokP1/montaz/zloz_S5_v7.py`,
@@ -134,3 +138,78 @@ sc 2 +3,4, sc 3 +4,5, T−10 +0,5, sc 4 +0,6, sc 5 −2,4, sc 6 +5,0 (tło tą s
 
 Dla każdej z 8 pozycji raport zawiera całość (LUFS + szczyt), mowę, muzykę, tło — pomiar albo „brak pomiaru + powód” —
 oraz propozycję korekty: **PRAWDA**.
+
+---
+
+## 8. Runda 2 — wykonanie (ECHO-199, Q34 = A): mowa do poziomu sceny 5
+
+Zakres: sceny 1, 2, 3, T−10, 4, 6 — podniesiona **tylko ścieżka mowy** (cel −20,5 LUFS na odcinkach mowy). Tło: sc 2 i T−10
+−6 dB, reszta bez zmian. Muzyka względem pliku bez zmian (sc 1 zostaje cicha, sala sc 4 jak ECHO-178). Scena 5 bez zmian.
+Obraz bez zmian (strumień wideo skopiowany). Bez limitera i normalizacji. Koszt 0.
+
+### 8.1 Metoda (`media/miks_kontrola/korekta_mowy_runda2.py`)
+
+1. Lista kwestii z narzędzi montażu: sc 1 `zloz_scene3.sh` (szept), sc 2 `narzedzia/zloz_audio_scena1_pod_wideo_v10.py` (`ev`),
+   sc 3 `media/scena2/miks_podglad_scena2.py` (tabela `U`), T−10 `T10_os_v7.json` (`glos.kawalki`), sc 4 `naloz_glos.py` (`Q`),
+   sc 6 `S6_os_v4.json` (kwestie z wycinkami plików).
+2. Każda kwestia odtworzona z **pliku źródłowego** (wycinek i tempo jak w montażu), położenie w gotowym miksie z korelacji
+   (sc 4: szukane w całej scenie), filtry/EQ/pasmo telefonu i radia oraz głośność z montażu odtworzone pomiarem
+   (funkcja przenoszenia H(f) + wzmocnienie ramkowe 23 ms, osobno L/P). Kwestie dopasowywane kolejno na reszcie.
+3. Nowy miks = miks obowiązujący **z muzyką** + (G − 1) × suma składowych kwestii (+ dla sc 2 i T−10: (10^(−6/20) − 1) ×
+   składowa tła, odtworzona z pliku tła z montażu: pętla `aloop`, przesunięcie zmierzone — T−10: 5,0 ms).
+   Muzyka i reszta miksu nie są ruszane.
+4. Audio przycięte do długości obrazu (sc 3: 62,531 → 62,210 s); AAC 192k; `-c:v copy`.
+5. Pomiar po: metoda z rundy 1 na **gotowym pliku** (mowa); tło i muzyka na nowej wersji bez muzyki (stara wersja bez muzyki +
+   ta sama korekta); tło porównywane na **tych samych blokach ciszy** co w rundzie 1. G dobrane w 1–2 przebiegach
+   (`iteracje` w JSON), TP mierzone na gotowym pliku AAC.
+
+Jakość dopasowania kwestii (energia wyjaśniona w odcinku kwestii, L/P): sc 1 0,99; sc 2 0,52–0,94 (najniżej ostatnia kwestia
+017 i Marta przez telefon); sc 3 0,70–0,96; T−10 0,92–0,98; sc 4 0,83–0,99; sc 6 0,77–0,97. Pozycje wszystkich kwestii
+znalezione w ±0,3 s od osi (sc 3: przesunięcie narastające do +0,30 s — skrypt cięcia klipów, nie błąd); szczegóły w `kwestie` w JSON.
+
+### 8.2 Pliki wynikowe (`media/E01_ADAM_sceny_finalne/`, nic nie nadpisano)
+
+| Poz. | Nowy plik | Baza (obowiązująca) | G mowy | Tło |
+|---|---|---|---|---|
+| 1 | `E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4` (+ .json, **wersja z muzyką**) | podgląd z muzyką v1 | +2,3 dB | brak tła (cyfrowa cisza) |
+| 2 | `E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4` (+ .json, **z muzyką**) | podgląd z muzyką v3 | +6,4 dB | −6 dB |
+| 3 | `E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4` (+ .json, **z muzyką**) | podgląd z muzyką v2 | +6,8 dB | 0 |
+| T−10 | `E01_WSTAWKA_T10_ADAM_serwis_TV_v8.mp4` (+ .json) | v7 | +3,0 dB | −6 dB |
+| 4 | `E01_SCENA04_ADAM_Szpital_Aga_v2.mp4` (+ .json, **z muzyką**) | podgląd z muzyką v2 | +3,1 dB | 0 |
+| 6 | `E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v5.mp4` (+ .json) | v4 | +7,2 dB | 0 |
+
+### 8.3 Przed / po (wszystko zmierzone; „przed” = pomiary rundy 1 na wersji obowiązującej z muzyką)
+
+| Poz. | Mowa LUFS przed → po (cel −20,5 ±1,0) | Muzyka dB wzgl. pliku przed → po (przed / pod / po) | Tło RMS dBFS, te same bloki, przed → po | Całość LUFS przed → po | TP dBTP po (≤ −1,0) | MD5 obrazu = źródło | Kryterium |
+|---|---|---|---|---|---|---|---|
+| 1 | −23,1 → **−20,5** | −35,51/−40,09/−35,51 → −35,51/−40,21/−35,51 ¹ | brak bloków (cyfrowa cisza), bez zmian | −25,5 → −22,3 | −7,1 | TAK | **PRAWDA** |
+| 2 | −26,1 → **−20,6** | −18,72/−23,23/−18,72 → −18,73/−23,27/−18,75 | −44,6 → −50,3 (**−5,9**) | −28,2 → −22,6 | −1,9 | TAK | **PRAWDA** |
+| 3 | −27,8 → **−20,4** | −20,81/−25,33/−20,81 → −20,82/−25,35/−20,82 | −58,9 → −58,9 (0,0) | −31,0 → −23,1 | −3,0 | TAK | **PRAWDA** |
+| T−10 | −23,5 → **−20,7** | dżingiel −18,90 → −19,0 | −41,9 → −46,4 (**−5,3**) ² | −23,9 → −21,1 | −4,7 | TAK | **PRAWDA** |
+| 4 | −23,6 → **−20,5** | wzgl. pliku montażowego −6,01/−10,53/−6,02 → −6,01/−10,54/−6,04 (korytarz −10,53, sala −10,57) | −51,8 → −51,8 (0,0) | −24,5 → −21,2 | −3,2 | TAK | **PRAWDA** |
+| 5 | −20,6 (bez zmian, wzorzec) | bez zmian | bez zmian | −22,0 | −2,8 | — | nie dotyczy |
+| 6 | −27,7 → **−20,6** | −18,85/−23,21/−18,74 → −18,86/−23,23/−18,75 | −64,7 → −64,7 (0,0) | −29,3 → −22,0 | **−1,1** ³ | TAK | **PRAWDA** |
+
+¹ Okno „pod dialogiem” sceny 1 ma 0,76 s i leży w szepcie (R² 0,64) — różnica 0,12 dB mieści się w niepewności tego okna.
+² Diagnostyka (`diag_tlo_runda2.py` → `.json`): w czystych przerwach składowa tła = −0,05…−0,2 dB całego sygnału, spadek
+  −5,4…−5,9 dB; mediana −5,3 dB, bo część bloków ciszy zawiera też szelest kartki i wybrzmienia kwestii (nie są tłem).
+³ Szczyt z pełnym podniesieniem (+7,2 dB) zmierzony na gotowym pliku AAC: −1,1 dBTP — zapas tylko 0,1 dB (uwaga Evaluatora 2).
+  W scenie 4 szczyt nie leży w mowie (TP −3,5 → −3,2), więc podniesienie pełne.
+
+Długość audio = długość obrazu we wszystkich plikach (różnica ≤ 1 ms, ffprobe). Strumień wideo nowych plików ma MD5 równy
+wersji obowiązującej i plikowi w `sceny_finalne` (sc 1–4: podgląd i plik bez muzyki mają ten sam obraz).
+
+### 8.4 Scena 0 (czołówka) — nowa wersja NIE powstała (sprzeczność celów, do decyzji)
+
+Pomiar (`media/miks_kontrola/scena0_skladowe_runda2.py` → `.json`): osobne ścieżki odtworzone z `narzedzia/zloz_audio_scen.py`
+(gałąź `'0'`, ta sama lista zdarzeń, wynik PCM), przycięte jak w `skroc_scene0_35s.sh`. Regresja pliku finalnego względem
+[muzyka, tło]: muzyka −0,46 dB, tło −0,48 dB, R² 0,9993 / 0,9989 → plik finalny **to ta wersja** (nie v3 z nutami pod cięciami).
+
+- „Muzyka względem pliku” **nie da się sensownie wyznaczyć**: każda nuta to osobny plik ustawiany na szczyt (A4 szczyt −16,2 dBFS,
+  B♭4 −2,4, pad −48,2), więc wzmocnienia względem pliku wynoszą A4 +2,2/+0,2/−1,8/+4,2 dB, B♭4 −11,6 dB, pad +18,2 dB —
+  liczby bez związku z wzorcem −18,8 dB (który dotyczy całego utworu muzycznego).
+- Odpowiednik słuchowy: muzyka czołówki −28,3 LUFS (składowa, przed −0,46 dB w pliku), wzorzec — muzyka sceny 5 bez dialogu
+  (okna przed/po) **−32,6 LUFS**. Muzyka czołówki już jest ok. 3–4 dB **głośniejsza** od wzorca; całość −31,0 LUFS wynika z braku mowy.
+- Wniosek: podniesienie całości „do reszty” (ok. −21…−23 LUFS) dałoby muzykę ok. 8–10 dB głośniejszą niż we wzorcu (wbrew ECHO-173/184);
+  ściszenie do wzorca muzyki oddaliłoby czołówkę od reszty. Cele się wykluczają → **bez zmian, decyzja właściciela**:
+  (A) zostawić −31,0 LUFS; (B) całość +X dB (muzyka i tło razem, charakter bez zmian) — narzędzie gotowe, koszt 0.

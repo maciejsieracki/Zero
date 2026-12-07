@@ -1,0 +1,126 @@
+{
+ "plik": "E01_WSTAWKA_T10_ADAM_serwis_TV_v8.mp4",
+ "temat": "ZERO-E01-MIKS-011 runda 2",
+ "decyzja": "ECHO-199 (Q34 = A)",
+ "wersja_z_muzyka": true,
+ "baza_z_muzyka": "media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v7.mp4",
+ "baza_bez_muzyki": "media/wstawkaT10/montaz/T10_v7_bez_muzyki.mp4",
+ "skrypt": "media/miks_kontrola/korekta_mowy_runda2.py",
+ "metoda": "miks obowiazujacy + (G-1) x skladowe kwestii odtworzone z plikow zrodlowych (H(f) + wzmocnienie ramkowe); muzyka i reszta bez zmian",
+ "cel_mowy_LUFS": -20.5,
+ "G_mowy_dB": 3.0,
+ "tlo_dB": -6.0,
+ "dopasowanie_tla": {
+  "wyjasniona_energia_L": 0.35,
+  "wyjasniona_energia_P": 0.284,
+  "przesuniecie_tla_ms": 4.98,
+  "korelacja_odcinka": 0.998
+ },
+ "iteracje": [
+  {
+   "G_dB": 3.0,
+   "mowa_LUFS": -20.7,
+   "TP": -4.7
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "104_179646 0.0-4.58",
+   "plik": "media/elevenlabs_historia/104_1796462217_PQw4j7YWyRPYDj4mf6uC.mp3",
+   "start_z_osi_s": 3.367,
+   "start_znaleziony_s": 3.372,
+   "korelacja": 0.996,
+   "poziom_skladowej_RMS_dBFS": -25.5,
+   "wyjasniona_energia_L": 0.979,
+   "wyjasniona_energia_P": 0.977
+  },
+  {
+   "id": "104_179646 4.58-5.45",
+   "plik": "media/elevenlabs_historia/104_1796462217_PQw4j7YWyRPYDj4mf6uC.mp3",
+   "start_z_osi_s": 8.357,
+   "start_znaleziony_s": 8.362,
+   "korelacja": 0.973,
+   "poziom_skladowej_RMS_dBFS": -33.4,
+   "wyjasniona_energia_L": 0.925,
+   "wyjasniona_energia_P": 0.921
+  },
+  {
+   "id": "104_179646 5.55-9.28",
+   "plik": "media/elevenlabs_historia/104_1796462217_PQw4j7YWyRPYDj4mf6uC.mp3",
+   "start_z_osi_s": 9.247,
+   "start_znaleziony_s": 9.252,
+   "korelacja": 0.994,
+   "poziom_skladowej_RMS_dBFS": -26.2,
+   "wyjasniona_energia_L": 0.97,
+   "wyjasniona_energia_P": 0.971
+  },
+  {
+   "id": "104_179646 9.45-11.2",
+   "plik": "media/elevenlabs_historia/104_1796462217_PQw4j7YWyRPYDj4mf6uC.mp3",
+   "start_z_osi_s": 13.012,
+   "start_znaleziony_s": 13.017,
+   "korelacja": 0.982,
+   "poziom_skladowej_RMS_dBFS": -31.1,
+   "wyjasniona_energia_L": 0.946,
+   "wyjasniona_energia_P": 0.948
+  },
+  {
+   "id": "WHO_T10_pr 0.0-6.16",
+   "plik": "media/wstawkaT10/audio/WHO_T10_proba1.mp3",
+   "start_z_osi_s": 15.297,
+   "start_znaleziony_s": 15.302,
+   "korelacja": 0.993,
+   "poziom_skladowej_RMS_dBFS": -27.1,
+   "wyjasniona_energia_L": 0.973,
+   "wyjasniona_energia_P": 0.973
+  }
+ ],
+ "dlugosc_obrazu_s": 23.5,
+ "dlugosc_audio_s": 23.5,
+ "czestotliwosc_Hz": 48000,
+ "md5_obrazu": {
+  "zrodlo": "MD5=830e8972ff04ee93e6570e21950120aa",
+  "wynik": "MD5=830e8972ff04ee93e6570e21950120aa",
+  "zgodne": true
+ },
+ "przed": {
+  "calosc_I_LUFS": -23.9,
+  "true_peak_dBTP": -7.4,
+  "mowa_LUFS": -23.5,
+  "tlo": {
+   "RMS_mediana_dBFS": -41.9,
+   "M_mediana_LUFS": -41.2
+  },
+  "muzyka_dB_wzgl_pliku": {
+   "dzingiel_przed_mowa": [
+    -18.9
+   ]
+  }
+ },
+ "po": {
+  "calosc_I_LUFS": -21.1,
+  "true_peak_dBTP": -4.7,
+  "mowa_LUFS": -20.7,
+  "mowa_LUFS_wersja_bez_muzyki": -20.7,
+  "blokow_mowy": 158,
+  "tlo": {
+   "blokow": 9,
+   "RMS_mediana_dBFS": -46.5,
+   "M_mediana_LUFS": -45.6
+  },
+  "tlo_te_same_bloki": {
+   "blokow": 18,
+   "RMS_mediana_przed_dBFS": -41.9,
+   "RMS_mediana_po_dBFS": -46.4,
+   "roznica_mediana_dB": -5.33
+  },
+  "muzyka_dB_wzgl_pliku": {
+   "dzingiel_przed_mowa": [
+    -19.0
+   ]
+  },
+  "muzyka_R2": {
+   "dzingiel_przed_mowa": 0.9929
+  }
+ }
+}

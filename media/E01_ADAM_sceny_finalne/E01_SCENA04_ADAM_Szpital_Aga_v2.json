@@ -1,0 +1,220 @@
+{
+ "plik": "E01_SCENA04_ADAM_Szpital_Aga_v2.mp4",
+ "temat": "ZERO-E01-MIKS-011 runda 2",
+ "decyzja": "ECHO-199 (Q34 = A)",
+ "wersja_z_muzyka": true,
+ "baza_z_muzyka": "media/muzyka/E01/podglad/E01_SCENA04_z_muzyka_podglad_v2.mp4",
+ "baza_bez_muzyki": "media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga.mp4",
+ "skrypt": "media/miks_kontrola/korekta_mowy_runda2.py",
+ "metoda": "miks obowiazujacy + (G-1) x skladowe kwestii odtworzone z plikow zrodlowych (H(f) + wzmocnienie ramkowe); muzyka i reszta bez zmian",
+ "cel_mowy_LUFS": -20.5,
+ "G_mowy_dB": 3.1,
+ "tlo_dB": 0.0,
+ "dopasowanie_tla": null,
+ "iteracje": [
+  {
+   "G_dB": 3.1,
+   "mowa_LUFS": -20.5,
+   "TP": -3.2
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "001",
+   "plik": "media/elevenlabs_historia/068_1795799784_w3CzYHQd8aJa0ramd5r3.mp3",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 6.5,
+   "korelacja": 0.995,
+   "poziom_skladowej_RMS_dBFS": -22.2,
+   "wyjasniona_energia_L": 0.985,
+   "wyjasniona_energia_P": 0.987
+  },
+  {
+   "id": "002",
+   "plik": "media/elevenlabs_historia/067_1795799784_8eKq3DHhQyYtkQZcFyfd.mp3",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 10.3,
+   "korelacja": 0.988,
+   "poziom_skladowej_RMS_dBFS": -26.6,
+   "wyjasniona_energia_L": 0.954,
+   "wyjasniona_energia_P": 0.965
+  },
+  {
+   "id": "003",
+   "plik": "media/elevenlabs_historia/066_1795799783_yas3gTw5ptBMT7qemrEr.mp3",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 13.167,
+   "korelacja": 0.992,
+   "poziom_skladowej_RMS_dBFS": -25.8,
+   "wyjasniona_energia_L": 0.97,
+   "wyjasniona_energia_P": 0.974
+  },
+  {
+   "id": "004",
+   "plik": "media/scena4/audio/dialogi/E01-S04-004_Ty_tez.wav",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 16.557,
+   "korelacja": 0.989,
+   "poziom_skladowej_RMS_dBFS": -27.6,
+   "wyjasniona_energia_L": 0.954,
+   "wyjasniona_energia_P": 0.966
+  },
+  {
+   "id": "005",
+   "plik": "media/elevenlabs_historia/078_1795799813_esa3NF3b35qHQJfwfZLB.mp3",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 35.967,
+   "korelacja": 0.995,
+   "poziom_skladowej_RMS_dBFS": -28.0,
+   "wyjasniona_energia_L": 0.988,
+   "wyjasniona_energia_P": 0.981
+  },
+  {
+   "id": "006",
+   "plik": "media/elevenlabs_historia/072_1795799798_A8cODRyvp7oSukyLVM7G.mp3",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 38.267,
+   "korelacja": 0.991,
+   "poziom_skladowej_RMS_dBFS": -29.7,
+   "wyjasniona_energia_L": 0.978,
+   "wyjasniona_energia_P": 0.961
+  },
+  {
+   "id": "007",
+   "plik": "media/elevenlabs_historia/074_1795799807_F38ejXwvpt311fFKJkg1.mp3",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 45.767,
+   "korelacja": 0.996,
+   "poziom_skladowej_RMS_dBFS": -24.5,
+   "wyjasniona_energia_L": 0.98,
+   "wyjasniona_energia_P": 0.971
+  },
+  {
+   "id": "008",
+   "plik": "media/elevenlabs_historia/071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 47.217,
+   "korelacja": 0.936,
+   "poziom_skladowej_RMS_dBFS": -39.1,
+   "wyjasniona_energia_L": 0.896,
+   "wyjasniona_energia_P": 0.831
+  },
+  {
+   "id": "009",
+   "plik": "media/elevenlabs_historia/073_1795799801_bRxC2HOJyKNTA93fDD5B.mp3",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 53.217,
+   "korelacja": 0.996,
+   "poziom_skladowej_RMS_dBFS": -26.0,
+   "wyjasniona_energia_L": 0.986,
+   "wyjasniona_energia_P": 0.98
+  },
+  {
+   "id": "010a",
+   "plik": "media/scena4/audio/dialogi/E01-S04-010a_Juz_zlecilam.wav",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 58.283,
+   "korelacja": 0.974,
+   "poziom_skladowej_RMS_dBFS": -31.6,
+   "wyjasniona_energia_L": 0.954,
+   "wyjasniona_energia_P": 0.912
+  },
+  {
+   "id": "010b",
+   "plik": "media/scena4/audio/dialogi/E01-S04-010b_Pani_doktor.wav",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 60.533,
+   "korelacja": 0.986,
+   "poziom_skladowej_RMS_dBFS": -34.0,
+   "wyjasniona_energia_L": 0.963,
+   "wyjasniona_energia_P": 0.936
+  },
+  {
+   "id": "011",
+   "plik": "media/elevenlabs_historia/076_1795799808_YUblRv8sNgSODdEgEIR6.mp3",
+   "start_z_osi_s": null,
+   "start_znaleziony_s": 63.57,
+   "korelacja": 0.99,
+   "poziom_skladowej_RMS_dBFS": -31.6,
+   "wyjasniona_energia_L": 0.969,
+   "wyjasniona_energia_P": 0.939
+  }
+ ],
+ "dlugosc_obrazu_s": 72.5,
+ "dlugosc_audio_s": 72.5,
+ "czestotliwosc_Hz": 48000,
+ "md5_obrazu": {
+  "zrodlo": "MD5=6ebbbe196fd7bae0c173d1e1e2deea97",
+  "wynik": "MD5=6ebbbe196fd7bae0c173d1e1e2deea97",
+  "zgodne": true
+ },
+ "przed": {
+  "calosc_I_LUFS": -24.5,
+  "true_peak_dBTP": -3.5,
+  "mowa_LUFS": -23.6,
+  "tlo": {
+   "RMS_mediana_dBFS": -51.8,
+   "M_mediana_LUFS": -49.7
+  },
+  "muzyka_dB_wzgl_pliku": {
+   "przed_pierwsza": [
+    -6.01
+   ],
+   "pod_dialogiem": [
+    -10.53
+   ],
+   "po_ostatniej": [
+    -6.02
+   ],
+   "pod_dialogiem_korytarz": [
+    -10.52
+   ],
+   "pod_dialogiem_sala": [
+    -10.55
+   ]
+  }
+ },
+ "po": {
+  "calosc_I_LUFS": -21.2,
+  "true_peak_dBTP": -3.2,
+  "mowa_LUFS": -20.5,
+  "mowa_LUFS_wersja_bez_muzyki": -20.5,
+  "blokow_mowy": 306,
+  "tlo": {
+   "blokow": 204,
+   "RMS_mediana_dBFS": -51.8,
+   "M_mediana_LUFS": -49.7
+  },
+  "tlo_te_same_bloki": {
+   "blokow": 192,
+   "RMS_mediana_przed_dBFS": -51.8,
+   "RMS_mediana_po_dBFS": -51.8,
+   "roznica_mediana_dB": 0.0
+  },
+  "muzyka_dB_wzgl_pliku": {
+   "przed_pierwsza": [
+    -6.01
+   ],
+   "pod_dialogiem": [
+    -10.54
+   ],
+   "po_ostatniej": [
+    -6.04
+   ],
+   "pod_dialogiem_korytarz": [
+    -10.53
+   ],
+   "pod_dialogiem_sala": [
+    -10.57
+   ]
+  },
+  "muzyka_R2": {
+   "przed_pierwsza": 0.9998,
+   "pod_dialogiem": 0.9592,
+   "po_ostatniej": 0.9831,
+   "pod_dialogiem_korytarz": 0.9742,
+   "pod_dialogiem_sala": 0.9154
+  }
+ },
+ "uwaga": "wersja Z MUZYKA (ECHO-197 Q33 = A): baza = podglad z muzyka; zastepuje podglad i plik bez muzyki w sceny_finalne"
+}

@@ -1,0 +1,89 @@
+{
+ "plik": "E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4",
+ "temat": "ZERO-E01-MIKS-011 runda 2",
+ "decyzja": "ECHO-199 (Q34 = A)",
+ "wersja_z_muzyka": true,
+ "baza_z_muzyka": "media/muzyka/E01/podglad/E01_SCENA01_z_muzyka_podglad_v1.mp4",
+ "baza_bez_muzyki": "media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4.mp4",
+ "skrypt": "media/miks_kontrola/korekta_mowy_runda2.py",
+ "metoda": "miks obowiazujacy + (G-1) x skladowe kwestii odtworzone z plikow zrodlowych (H(f) + wzmocnienie ramkowe); muzyka i reszta bez zmian",
+ "cel_mowy_LUFS": -20.5,
+ "G_mowy_dB": 2.3,
+ "tlo_dB": 0.0,
+ "dopasowanie_tla": null,
+ "iteracje": [
+  {
+   "G_dB": 2.6,
+   "mowa_LUFS": -20.2,
+   "TP": -6.8
+  },
+  {
+   "G_dB": 2.3,
+   "mowa_LUFS": -20.5,
+   "TP": -7.1
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "VERA szept",
+   "plik": "media/elevenlabs_nowe/E01_S03_vera_norweski/E01-S03-001_VERA_NO_szept.mp3",
+   "start_z_osi_s": 33.69,
+   "start_znaleziony_s": 33.69,
+   "korelacja": 1.0,
+   "poziom_skladowej_RMS_dBFS": -24.9,
+   "wyjasniona_energia_L": 0.99,
+   "wyjasniona_energia_P": 0.989
+  }
+ ],
+ "dlugosc_obrazu_s": 44.5,
+ "dlugosc_audio_s": 44.5,
+ "czestotliwosc_Hz": 48000,
+ "md5_obrazu": {
+  "zrodlo": "MD5=f5bf021889a22bf3e84db294c4f5200d",
+  "wynik": "MD5=f5bf021889a22bf3e84db294c4f5200d",
+  "zgodne": true
+ },
+ "przed": {
+  "calosc_I_LUFS": -25.5,
+  "true_peak_dBTP": -9.4,
+  "mowa_LUFS": -23.1,
+  "tlo": null,
+  "muzyka_dB_wzgl_pliku": {
+   "przed_pierwsza": [
+    -35.51
+   ],
+   "pod_dialogiem": [
+    -40.09
+   ],
+   "po_ostatniej": [
+    -35.51
+   ]
+  }
+ },
+ "po": {
+  "calosc_I_LUFS": -22.3,
+  "true_peak_dBTP": -7.1,
+  "mowa_LUFS": -20.5,
+  "mowa_LUFS_wersja_bez_muzyki": -20.5,
+  "blokow_mowy": 14,
+  "tlo": null,
+  "tlo_te_same_bloki": null,
+  "muzyka_dB_wzgl_pliku": {
+   "przed_pierwsza": [
+    -35.51
+   ],
+   "pod_dialogiem": [
+    -40.21
+   ],
+   "po_ostatniej": [
+    -35.51
+   ]
+  },
+  "muzyka_R2": {
+   "przed_pierwsza": 0.9995,
+   "pod_dialogiem": 0.6351,
+   "po_ostatniej": 0.9999
+  }
+ },
+ "uwaga": "wersja Z MUZYKA (ECHO-197 Q33 = A): baza = podglad z muzyka; zastepuje podglad i plik bez muzyki w sceny_finalne"
+}

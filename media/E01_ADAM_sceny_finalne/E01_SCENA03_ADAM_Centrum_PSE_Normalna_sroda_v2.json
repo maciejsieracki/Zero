@@ -1,0 +1,171 @@
+{
+ "plik": "E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4",
+ "temat": "ZERO-E01-MIKS-011 runda 2",
+ "decyzja": "ECHO-199 (Q34 = A)",
+ "wersja_z_muzyka": true,
+ "baza_z_muzyka": "media/muzyka/E01/podglad/E01_SCENA03_z_muzyka_podglad_v2.mp4",
+ "baza_bez_muzyki": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda.mp4",
+ "skrypt": "media/miks_kontrola/korekta_mowy_runda2.py",
+ "metoda": "miks obowiazujacy + (G-1) x skladowe kwestii odtworzone z plikow zrodlowych (H(f) + wzmocnienie ramkowe); muzyka i reszta bez zmian",
+ "cel_mowy_LUFS": -20.5,
+ "G_mowy_dB": 6.8,
+ "tlo_dB": 0.0,
+ "dopasowanie_tla": null,
+ "iteracje": [
+  {
+   "G_dB": 7.3,
+   "mowa_LUFS": -20.0,
+   "TP": -2.4
+  },
+  {
+   "G_dB": 6.8,
+   "mowa_LUFS": -20.4,
+   "TP": -3.0
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "B 022_1795776945_T9V",
+   "plik": "media/elevenlabs_historia/022_1795776945_T9VMZBk9HnTVi7GigAYv.mp3",
+   "start_z_osi_s": 11.819999999999999,
+   "start_znaleziony_s": 11.881,
+   "korelacja": 0.936,
+   "poziom_skladowej_RMS_dBFS": -29.4,
+   "wyjasniona_energia_L": 0.916,
+   "wyjasniona_energia_P": 0.963
+  },
+  {
+   "id": "C S2_MARTA_C_wiem.mp",
+   "plik": "media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/S2_MARTA_C_wiem.mp3",
+   "start_z_osi_s": 16.325,
+   "start_znaleziony_s": 16.409,
+   "korelacja": 0.917,
+   "poziom_skladowej_RMS_dBFS": -31.1,
+   "wyjasniona_energia_L": 0.885,
+   "wyjasniona_energia_P": 0.944
+  },
+  {
+   "id": "D 021_1795776943_WxO",
+   "plik": "media/elevenlabs_historia/021_1795776943_WxOSkn8rclTHofDX38aS.mp3",
+   "start_z_osi_s": 20.295,
+   "start_znaleziony_s": 20.418,
+   "korelacja": 0.907,
+   "poziom_skladowej_RMS_dBFS": -33.3,
+   "wyjasniona_energia_L": 0.868,
+   "wyjasniona_energia_P": 0.934
+  },
+  {
+   "id": "E S2_MARTA_E_raport.",
+   "plik": "media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/S2_MARTA_E_raport.mp3",
+   "start_z_osi_s": 25.225,
+   "start_znaleziony_s": 25.363,
+   "korelacja": 0.936,
+   "poziom_skladowej_RMS_dBFS": -29.7,
+   "wyjasniona_energia_L": 0.917,
+   "wyjasniona_energia_P": 0.961
+  },
+  {
+   "id": "F 030_1795776968_tPc",
+   "plik": "media/elevenlabs_historia/030_1795776968_tPchUh1XZ1VlSF13Xutz.mp3",
+   "start_z_osi_s": 28.375,
+   "start_znaleziony_s": 28.555,
+   "korelacja": 0.921,
+   "poziom_skladowej_RMS_dBFS": -32.0,
+   "wyjasniona_energia_L": 0.846,
+   "wyjasniona_energia_P": 0.96
+  },
+  {
+   "id": "I S2_MARTA_I_aga.mp3",
+   "plik": "media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/S2_MARTA_I_aga.mp3",
+   "start_z_osi_s": 43.495000000000005,
+   "start_znaleziony_s": 43.78,
+   "korelacja": 0.832,
+   "poziom_skladowej_RMS_dBFS": -35.2,
+   "wyjasniona_energia_L": 0.704,
+   "wyjasniona_energia_P": 0.826
+  },
+  {
+   "id": "J 031_1795776973_f0U",
+   "plik": "media/elevenlabs_historia/031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+   "start_z_osi_s": 46.900000000000006,
+   "start_znaleziony_s": 47.197,
+   "korelacja": 0.873,
+   "poziom_skladowej_RMS_dBFS": -33.2,
+   "wyjasniona_energia_L": 0.818,
+   "wyjasniona_energia_P": 0.868
+  },
+  {
+   "id": "J S2_MARTA_J_niewazn",
+   "plik": "media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/S2_MARTA_J_niewazne.mp3",
+   "start_z_osi_s": 48.6,
+   "start_znaleziony_s": 48.897,
+   "korelacja": 0.893,
+   "poziom_skladowej_RMS_dBFS": -30.9,
+   "wyjasniona_energia_L": 0.84,
+   "wyjasniona_energia_P": 0.934
+  }
+ ],
+ "dlugosc_obrazu_s": 62.21,
+ "dlugosc_audio_s": 62.21,
+ "czestotliwosc_Hz": 44100,
+ "md5_obrazu": {
+  "zrodlo": "MD5=fd4288ec6e3e921b34301b20770766a7",
+  "wynik": "MD5=fd4288ec6e3e921b34301b20770766a7",
+  "zgodne": true
+ },
+ "przed": {
+  "calosc_I_LUFS": -31.0,
+  "true_peak_dBTP": -9.6,
+  "mowa_LUFS": -27.8,
+  "tlo": {
+   "RMS_mediana_dBFS": -58.9,
+   "M_mediana_LUFS": -54.4
+  },
+  "muzyka_dB_wzgl_pliku": {
+   "przed_pierwsza": [
+    -20.81
+   ],
+   "pod_dialogiem": [
+    -25.33
+   ],
+   "po_ostatniej": [
+    -20.81
+   ]
+  }
+ },
+ "po": {
+  "calosc_I_LUFS": -23.1,
+  "true_peak_dBTP": -3.0,
+  "mowa_LUFS": -20.4,
+  "mowa_LUFS_wersja_bez_muzyki": -20.5,
+  "blokow_mowy": 166,
+  "tlo": {
+   "blokow": 134,
+   "RMS_mediana_dBFS": -57.1,
+   "M_mediana_LUFS": -52.3
+  },
+  "tlo_te_same_bloki": {
+   "blokow": 85,
+   "RMS_mediana_przed_dBFS": -58.9,
+   "RMS_mediana_po_dBFS": -58.9,
+   "roznica_mediana_dB": 0.0
+  },
+  "muzyka_dB_wzgl_pliku": {
+   "przed_pierwsza": [
+    -20.82
+   ],
+   "pod_dialogiem": [
+    -25.35
+   ],
+   "po_ostatniej": [
+    -20.82
+   ]
+  },
+  "muzyka_R2": {
+   "przed_pierwsza": 0.9983,
+   "pod_dialogiem": 0.9835,
+   "po_ostatniej": 0.9997
+  }
+ },
+ "uwaga": "wersja Z MUZYKA (ECHO-197 Q33 = A): baza = podglad z muzyka; zastepuje podglad i plik bez muzyki w sceny_finalne"
+}

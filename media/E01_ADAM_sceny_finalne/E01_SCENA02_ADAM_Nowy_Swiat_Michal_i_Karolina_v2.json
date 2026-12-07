@@ -1,0 +1,226 @@
+{
+ "plik": "E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4",
+ "temat": "ZERO-E01-MIKS-011 runda 2",
+ "decyzja": "ECHO-199 (Q34 = A)",
+ "wersja_z_muzyka": true,
+ "baza_z_muzyka": "media/muzyka/E01/podglad/E01_SCENA02_z_muzyka_podglad_v3.mp4",
+ "baza_bez_muzyki": "media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina.mp4",
+ "skrypt": "media/miks_kontrola/korekta_mowy_runda2.py",
+ "metoda": "miks obowiazujacy + (G-1) x skladowe kwestii odtworzone z plikow zrodlowych (H(f) + wzmocnienie ramkowe); muzyka i reszta bez zmian",
+ "cel_mowy_LUFS": -20.5,
+ "G_mowy_dB": 6.4,
+ "tlo_dB": -6.0,
+ "dopasowanie_tla": {
+  "wyjasniona_energia_L": 0.301,
+  "wyjasniona_energia_P": 0.399,
+  "przesuniecie_tla_ms": 0.0,
+  "korelacja_odcinka": 0.942
+ },
+ "iteracje": [
+  {
+   "G_dB": 5.6,
+   "mowa_LUFS": -21.3,
+   "TP": -2.5
+  },
+  {
+   "G_dB": 6.4,
+   "mowa_LUFS": -20.6,
+   "TP": -1.9
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "KAROLINA 006_17957766",
+   "plik": "media/elevenlabs_historia/006_1795776627_h6uSY32MKrd5P85fTpQ9.mp3",
+   "start_z_osi_s": 19.695,
+   "start_znaleziony_s": 19.695,
+   "korelacja": 0.952,
+   "poziom_skladowej_RMS_dBFS": -30.4,
+   "wyjasniona_energia_L": 0.883,
+   "wyjasniona_energia_P": 0.892
+  },
+  {
+   "id": "MICHAL E01-S1_MICHA",
+   "plik": "media/elevenlabs_nowe/E01_S1_przytulenie/E01-S1_MICHAL_mama_kupila_cz1.mp3",
+   "start_z_osi_s": 22.695,
+   "start_znaleziony_s": 22.695,
+   "korelacja": 0.973,
+   "poziom_skladowej_RMS_dBFS": -30.0,
+   "wyjasniona_energia_L": 0.926,
+   "wyjasniona_energia_P": 0.935
+  },
+  {
+   "id": "MICHAL E01-S1_MICHA",
+   "plik": "media/elevenlabs_nowe/E01_S1_przytulenie/E01-S1_MICHAL_powiedzialem_ze_ladny_cz2.mp3",
+   "start_z_osi_s": 26.705,
+   "start_znaleziony_s": 26.705,
+   "korelacja": 0.923,
+   "poziom_skladowej_RMS_dBFS": -30.3,
+   "wyjasniona_energia_L": 0.852,
+   "wyjasniona_energia_P": 0.819
+  },
+  {
+   "id": "KAROLINA 012_17957766",
+   "plik": "media/elevenlabs_historia/012_1795776632_LrUTUEbi8N7FwhOMGcjV.mp3",
+   "start_z_osi_s": 28.745,
+   "start_znaleziony_s": 28.745,
+   "korelacja": 0.945,
+   "poziom_skladowej_RMS_dBFS": -30.4,
+   "wyjasniona_energia_L": 0.863,
+   "wyjasniona_energia_P": 0.882
+  },
+  {
+   "id": "MICHAL 016_17957766",
+   "plik": "media/elevenlabs_historia/016_1795776641_D03U3BkY6v54l1XHgQHO.mp3",
+   "start_z_osi_s": 33.045,
+   "start_znaleziony_s": 33.045,
+   "korelacja": 0.914,
+   "poziom_skladowej_RMS_dBFS": -30.1,
+   "wyjasniona_energia_L": 0.819,
+   "wyjasniona_energia_P": 0.737
+  },
+  {
+   "id": "KAROLINA 007_17957766",
+   "plik": "media/elevenlabs_historia/007_1795776627_pxJnqOJjPzwWZMByfo2i.mp3",
+   "start_z_osi_s": 45.382999999999996,
+   "start_znaleziony_s": 45.383,
+   "korelacja": 0.947,
+   "poziom_skladowej_RMS_dBFS": -29.9,
+   "wyjasniona_energia_L": 0.877,
+   "wyjasniona_energia_P": 0.852
+  },
+  {
+   "id": "MICHAL Michal_no_we",
+   "plik": "media/elevenlabs_nowe/Michal_no_wez_odbierz_takeB.mp3",
+   "start_z_osi_s": 47.043,
+   "start_znaleziony_s": 47.043,
+   "korelacja": 0.95,
+   "poziom_skladowej_RMS_dBFS": -29.2,
+   "wyjasniona_energia_L": 0.877,
+   "wyjasniona_energia_P": 0.865
+  },
+  {
+   "id": "KAROLINA 011_17957766",
+   "plik": "media/elevenlabs_historia/011_1795776630_QMrqxTmFUcVhGHuLLdLM.mp3",
+   "start_z_osi_s": 50.293,
+   "start_znaleziony_s": 50.293,
+   "korelacja": 0.904,
+   "poziom_skladowej_RMS_dBFS": -29.7,
+   "wyjasniona_energia_L": 0.791,
+   "wyjasniona_energia_P": 0.793
+  },
+  {
+   "id": "MARTA 018_17957766",
+   "plik": "media/elevenlabs_historia/018_1795776654_n0h8hQtK0DVba7FOuVjY.mp3",
+   "start_z_osi_s": 52.882999999999996,
+   "start_znaleziony_s": 52.884,
+   "korelacja": 0.372,
+   "poziom_skladowej_RMS_dBFS": -33.9,
+   "wyjasniona_energia_L": 0.585,
+   "wyjasniona_energia_P": 0.601
+  },
+  {
+   "id": "KAROLINA 013_17957766",
+   "plik": "media/elevenlabs_historia/013_1795776636_BtgOkFBQNxHqzus9YleK.mp3",
+   "start_z_osi_s": 54.783,
+   "start_znaleziony_s": 54.783,
+   "korelacja": 0.94,
+   "poziom_skladowej_RMS_dBFS": -30.7,
+   "wyjasniona_energia_L": 0.854,
+   "wyjasniona_energia_P": 0.855
+  },
+  {
+   "id": "MARTA 010_17957766",
+   "plik": "media/elevenlabs_historia/010_1795776630_G8VH2Edqq6oo8mLiUZ1Z.mp3",
+   "start_z_osi_s": 58.382999999999996,
+   "start_znaleziony_s": 58.376,
+   "korelacja": 0.379,
+   "poziom_skladowej_RMS_dBFS": -33.2,
+   "wyjasniona_energia_L": 0.809,
+   "wyjasniona_energia_P": 0.818
+  },
+  {
+   "id": "MICHAL 009_17957766",
+   "plik": "media/elevenlabs_historia/009_1795776629_mdzJ1FXGd1dORR1F1Ydd.mp3",
+   "start_z_osi_s": 65.663,
+   "start_znaleziony_s": 65.663,
+   "korelacja": 0.879,
+   "poziom_skladowej_RMS_dBFS": -30.0,
+   "wyjasniona_energia_L": 0.776,
+   "wyjasniona_energia_P": 0.655
+  },
+  {
+   "id": "KAROLINA 017_17957766",
+   "plik": "media/elevenlabs_historia/017_1795776643_A1DIASp1P9SlePkouq3C.mp3",
+   "start_z_osi_s": 69.263,
+   "start_znaleziony_s": 69.263,
+   "korelacja": 0.812,
+   "poziom_skladowej_RMS_dBFS": -31.1,
+   "wyjasniona_energia_L": 0.64,
+   "wyjasniona_energia_P": 0.517
+  }
+ ],
+ "dlugosc_obrazu_s": 81.0417,
+ "dlugosc_audio_s": 81.0417,
+ "czestotliwosc_Hz": 44100,
+ "md5_obrazu": {
+  "zrodlo": "MD5=bd27b9329534e2ca45ff28f260ea6346",
+  "wynik": "MD5=bd27b9329534e2ca45ff28f260ea6346",
+  "zgodne": true
+ },
+ "przed": {
+  "calosc_I_LUFS": -28.2,
+  "true_peak_dBTP": -7.8,
+  "mowa_LUFS": -26.1,
+  "tlo": {
+   "RMS_mediana_dBFS": -44.6,
+   "M_mediana_LUFS": -42.8
+  },
+  "muzyka_dB_wzgl_pliku": {
+   "przed_pierwsza": [
+    -18.72
+   ],
+   "pod_dialogiem": [
+    -23.23
+   ],
+   "po_ostatniej": [
+    -18.72
+   ]
+  }
+ },
+ "po": {
+  "calosc_I_LUFS": -22.6,
+  "true_peak_dBTP": -1.9,
+  "mowa_LUFS": -20.6,
+  "mowa_LUFS_wersja_bez_muzyki": -20.9,
+  "blokow_mowy": 303,
+  "tlo": {
+   "blokow": 58,
+   "RMS_mediana_dBFS": -48.1,
+   "M_mediana_LUFS": -45.8
+  },
+  "tlo_te_same_bloki": {
+   "blokow": 68,
+   "RMS_mediana_przed_dBFS": -44.6,
+   "RMS_mediana_po_dBFS": -50.3,
+   "roznica_mediana_dB": -5.9
+  },
+  "muzyka_dB_wzgl_pliku": {
+   "przed_pierwsza": [
+    -18.73
+   ],
+   "pod_dialogiem": [
+    -23.27
+   ],
+   "po_ostatniej": [
+    -18.75
+   ]
+  },
+  "muzyka_R2": {
+   "przed_pierwsza": 0.997,
+   "pod_dialogiem": 0.9809,
+   "po_ostatniej": 0.9977
+  }
+ },
+ "uwaga": "wersja Z MUZYKA (ECHO-197 Q33 = A): baza = podglad z muzyka; zastepuje podglad i plik bez muzyki w sceny_finalne"
+}
