@@ -179,3 +179,7 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - Dąbrowski (UJ3-18): fotel na kółkach — odsunięcie 4.0 s, siadanie 4.6 s, lekkie przysunięcie 5.4 s.
   - Vera (UJ3-19): plecak 1.3 s, delikatne szuranie drewnianego krzesła 1.65–2.9 s, siadanie 3.05 s, dosunięcie 3.6 s, zeszyt na blat 5.5 s.
   - UJ3-20: kartki 1.25 s, pisanie piórem 3.0 s do końca ujęcia; głośność pióra obniżona do 3% pierwotnej (0,0105 i 0,009) na prośbę właściciela.
+
+## ECHO-144 (2026-12-07) — Scena 5 zamknięta, pełne złożenie 00–05
+- Właściciel: „Super, zamykamy. Połącz to ze wszystkimi pozostałymi, poprzednimi częściami…”. Pióro w UJ3-20 zostaje na 3% pierwotnej głośności.
+- `media/E01_ADAM_do_testow/E01_SCENA00-05_ADAM_calosc_kolejnosc_0-3-1-2-4-5.mp4`, 424,7 s, 44 MB, kolejność 0-3-1-2-4-5 (ECHO-108). Kontrola co 5 s: maks. 0,037 s (scena 2), reszta 0,000 s. Koszt 0.
