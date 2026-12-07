@@ -48,8 +48,8 @@ EF=[('pukniecie 1',K+'pukniecie.wav',0.0,'UJ3-05',3.6,0.5),('pukniecie 2',K+'puk
     ('krzeslo drewniane dosuwanie',F+'S5_krzeslo_drewniane_dosuwanie_v1.mp3',0.05,'UJ3-19',3.6,0.35),
     ('zeszyt na blat',F+'S5_zeszyt_na_blat_v2.mp3',0.05,'UJ3-19',5.5,0.5),
     ('kartki na blacie',E2+'S2_teczka_papiery.mp3',0.77,'UJ3-20',1.25,0.25),
-    ('pioro pisanie',F+'S5_pioro_pisanie_v2.mp3',0.05,'UJ3-20',3.0,0.0525),
-    ('pioro pisanie cd',F+'S5_pioro_pisanie_v1.mp3',0.05,'UJ3-20',4.3,0.045)]
+    ('pioro pisanie',F+'S5_pioro_pisanie_v2.mp3',0.05,'UJ3-20',3.0,0.0105),
+    ('pioro pisanie cd',F+'S5_pioro_pisanie_v1.mp3',0.05,'UJ3-20',4.3,0.009)]
 TLA=[('media/elevenlabs_projekt/tla/S3_tlo_korytarz_uczelni_2026-11-27T12-35-42.mp3',0,START['UJ3-10'],0.6),
      ('media/elevenlabs_projekt/tla/S3_tlo_gabinet_2026-11-27T12-35-42.mp3',START['UJ3-10'],TOTAL,0.35)]
 
