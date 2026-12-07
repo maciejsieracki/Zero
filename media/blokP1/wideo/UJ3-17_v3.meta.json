@@ -1,0 +1,60 @@
+{
+  "id": "UJ3-17_v3",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 4,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "988015a822ca047538f9e1189d33a2dc35470c654b29800e97ab88fc0f3eb786",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. The first frame is given as an image: keep EXACTLY that close-up, the camera, the framing, the light and the background - behind him ONLY the window, out of focus, no bookshelves - for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Dabrowski (30) exactly as in his reference: short messy dark brown hair, a few days of stubble, an oversized brown sweatshirt, dark trousers. VERA STANDS for the whole conversation in front of the desk (she sits down only later, in UJ3-19); Dabrowski SITS behind the desk, so he looks at her SLIGHTLY UPWARDS, never down at the desk. Second by second: 0-1.5 s he looks to the LEFT and slightly upwards. 1.5-2.5 s he nods once, slowly. 2.5-4.0 s interest in his face, not judgement. His mouth stays closed for the whole clip; nobody speaks. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY ONE person: Dabrowski. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2783947 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 4,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/blokP1/klatki/UJ3-15_start_v2.jpg",
+      "sha256": "243218813a699fe94cdb62abf256ade027544934650d9449baf9b875eb0f9dd8",
+      "bytes": 2087943
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.281232,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T10:07:27Z",
+  "task_id": "cgt-20261207180728-fecp2",
+  "api_created_at": 1796638049,
+  "api_updated_at": 1796638086,
+  "api_seed": 23477,
+  "api_duration": 4,
+  "api_fps": 24,
+  "video_file": "UJ3-17_v3.mp4",
+  "video_sha256": "44d012d783bb102ca3606c267660b7349de9fc77873e7771ccba681bb18ae6bc",
+  "completion_tokens": 38830,
+  "actual_usd": 0.27181,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T10:08:13Z"
+}

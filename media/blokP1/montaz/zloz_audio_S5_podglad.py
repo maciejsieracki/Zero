@@ -7,10 +7,11 @@ import json, subprocess, os
 H='media/elevenlabs_historia/'; N='media/elevenlabs_nowe/'; OUT='media/blokP1/montaz/'
 # PODGLAD sceny 5 (ECHO-135): dlugosci = przyciete klipy z montazu; UJ3-06/07 do 8,25 s (picie od 8,5 s),
 # UJ3-09 do 5,3 s (blad drzwi od 5,4 s). OFF = przesuniecie kwestii do zmierzonego ruchu ust (co 0,25 s).
-UJ=[('UJ3-01',4),('UJ3-02',9),('UJ3-03',6),('UJ3-04',7),('UJ3-05',5),('UJ3-06/07',8.25),('UJ3-08',12),('UJ3-09',5.3),
+UJ=[('UJ3-01',4),('UJ3-02',9),('UJ3-03',6),('UJ3-04',7),('UJ3-05',5),('UJ3-06/07',10),('UJ3-08',12),('UJ3-09',7),
     ('UJ3-10',6),('UJ3-11',8),('UJ3-12',5),('UJ3-13',12),('UJ3-14',6),('UJ3-15',7),('UJ3-16',9),('UJ3-17',4),
     ('UJ3-18',6),('UJ3-19',6),('UJ3-20',5)]
-OFF={'UJ3-03':0.5,'UJ3-04':0.5,'UJ3-06/07':0.5,'UJ3-08':0.5,'UJ3-11':0.5,'UJ3-12':0.5,'UJ3-14':1.5,'UJ3-15':0.5}
+# ECHO-138: nowe klipy 06/07_v2, 08_v2, 09_v2, 13_v2, 15_v2, 16_v2 - OFF z pomiaru ust co 0,25 s
+OFF={'UJ3-03':0.5,'UJ3-04':0.5,'UJ3-06/07':2.0,'UJ3-08':1.0,'UJ3-11':0.5,'UJ3-12':0.5,'UJ3-14':1.5,'UJ3-15':0.25,'UJ3-16':0.5}
 START={}; t=0
 for u,d in UJ: START[u]=t; t+=d
 TOTAL=t

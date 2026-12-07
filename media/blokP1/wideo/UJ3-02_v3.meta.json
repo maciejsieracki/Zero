@@ -1,0 +1,60 @@
+{
+  "id": "UJ3-02_v3",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 9,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "6d03ac3220e7cea1b467255c322051d676e8271705aa98a2bd42bb572ea11af6",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. The first frame is given as an image: keep EXACTLY that corridor, camera, framing, light and Vera (backpack on both shoulders, unfolded paper map in both hands) for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University faculty corridor exactly as in the corridor reference: a long corridor with WINDOWS along the whole LEFT wall and radiators under them, wooden office doors along the RIGHT wall, free floor without any furniture. Vera (24) exactly as in her reference: long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes; a LARGE dark backpack on BOTH shoulders. The student (about 20) exactly as in her reference: brown hair in a ponytail with a fringe, light grey sweater with a white collar, blue jeans; a folder and notebooks under her RIGHT arm. Second by second: 0-1.2 s the student walks along the corridor from the RIGHT edge towards the middle, in three-quarter view facing left. At 1.2 s Vera lifts her eyes and her RIGHT hand slightly (excuse me) and the student slows down. At 1.5 s the student stops about one metre from Vera, facing her, on the RIGHT. 1.5-2.0 s Vera TURNS THE MAP AROUND so that its printed side faces the student and holds it out towards her with both hands at chest height. Speaking window 2.00 to 6.09: Vera, shy and polite, with a foreign accent, says in Polish {Przepraszam... gabinet profesora Dąbrowskiego? Numer...}; she looks at the student; at the word \"Numer\" she points with her RIGHT index finger at a spot on the map that faces the student. The student listens, mouth closed. 6.1-9.0 s the student LEANS slightly towards the map and looks down at the spot under Vera's finger for about two seconds, reading it, then raises her eyes to Vera with a small nod of understanding; mouths closed. The student never speaks. Nobody else in the foreground. Vera never leaves the frame. LIP-SYNC RULE: the mouth moves ONLY inside the speaking window; before and after it the mouth is closed and still; the line fills exactly its window. Dialogue in Polish. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY TWO people: Vera and the student, each appears ONCE. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2986995 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 9,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/blokP1/klatki/UJ3-02_start_v2.jpg",
+      "sha256": "94813e9050dc718dca4a00a56afb3739b5d3a120052773952a534ef270d24580",
+      "bytes": 2240229
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.632772,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T10:08:26Z",
+  "task_id": "cgt-20261207180828-xcqm5",
+  "api_created_at": 1796638109,
+  "api_updated_at": 1796638159,
+  "api_seed": 14507,
+  "api_duration": 9,
+  "api_fps": 24,
+  "video_file": "UJ3-02_v3.mp4",
+  "video_sha256": "160108a611555c3238ff17aa39254f19e2da2a03acbd4240783988f3a7daf740",
+  "completion_tokens": 86867,
+  "actual_usd": 0.608069,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T10:09:24Z"
+}
