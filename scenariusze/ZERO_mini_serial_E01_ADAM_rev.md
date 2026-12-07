@@ -826,7 +826,7 @@ z Polski (kanon od ECHO-147).
   pierwotnej głośności.
 
 
-SCENA 6  [dawniej: SCENA 5]  [CZAS: ok. 2 min]
+SCENA 6  [dawniej: SCENA 5]  [CZAS: 1:14 wg zmierzonego audio (73,7 s) -- ECHO-156]
 INT. CENTRUM PSE -- POPOŁUDNIE
 T−9
 
@@ -878,100 +878,366 @@ drugi telefon, prywatny. Pisze krótką wiadomość:
 o złej porze. M."
 Chowa telefon. Wraca do monitorów.
 
-  ===== SCENOPIS WG AUDIO -- WSTĘPNY (ECHO-153/154, 2026-12-07) =====
-  STATUS: przygotowany PRZED złożeniem audio sceny, z kart ujęć
-  (docs/produkcja/wideo/KARTY_UJEC_scena5.md, ujęcia UJ7-…) i z długości
-  istniejących nagrań (mowa netto z E01_czasy_realne.md). Po złożeniu
-  i pomiarze audio czasy zostaną poprawione co do 0,01 s. Wideo
-  generujemy dopiero z wersji POMIERZONEJ.
-  Czas sceny ok. 95 s (UJ7-09/10: pierwsza sekunda klipu wycięta).
-  Zasady: głosy w tempie naturalnym (nigdy nie przyspieszamy); usta Marty
-  ruszają się TYLKO w oknach jej kwestii; Marcin (radio) i Karolina
-  (telefon) są poza kadrem -- Marta ma wtedy usta zamknięte; efekty
-  zawsze ciszej niż mowa.
+  ===== SCENOPIS WG AUDIO -- ZMIERZONY (ECHO-156, 2026-12-07) =====
+  STATUS: WIĄŻĄCY DLA WIDEO. Zastępuje wstępny blok ECHO-154 (kopia
+  przed zmianą: scenariusze/_kopie_przed_ECHO-156/). Źródło każdego
+  czasu: media/scena5/montaz/S6_audio_podglad.json i S6_audio_os_czasu.md
+  (podgląd audio S6_audio_podglad.mp3, 73,7 s; czasów audio nie
+  zmieniamy). Momenty słów: STT (os czasu sek. 3) i obwiednia nagrań
+  (próg szczyt −20 dB, ramka 20 ms) -- „ok.” = pomiar obwiedni ±0,05 s.
+  Karty ujęć: docs/produkcja/wideo/KARTY_UJEC_scena5.md (sek. 4).
+  Czas sceny 73,70 s = suma 14 wycinków (4,0 + 8,9 + 8,0 + 4,0 + 3,4 +
+  4,4 + 2,2 + 6,9 + 5,8 + 5,2 + 7,9 + 3,0 + 5,0 + 5,0). Długość sceny
+  do potwierdzenia przez właściciela (os czasu sek. 8, P1).
 
-  GŁOSY I SPOSÓB MÓWIENIA
+  ZASADY (ECHO-153): głosy w tempie 1,0 (nigdy nie przyspieszamy);
+  dźwięk kwestii zaczyna się DOKŁADNIE w klatce otwarcia ust; usta Marty
+  ruszają się TYLKO w jej oknach (UJ7-03, -05, -07, -09/10, -12).
+  Marcin (radio) i Karolina (telefon) są poza kadrem -- Marta wtedy
+  SŁUCHA: usta zamknięte, reaguje oczami, brwiami, oddechem (nie
+  manekin, bez przesady). Do generatora nie podajemy nagrań Marcina ani
+  Karoliny. W poleceniu wideo czasy zaokrąglone do 0,1 s, w CZASIE KLIPU
+  (klip generowany w pełnej długości z karty; montaż = „wycinek”).
+  Efekty zawsze ciszej niż mowa.
+
+  TON NAGRAŃ (pomiar źródeł, EBU R128, bez płatnego STT) -> MIMIKA:
+  Marta w pracy (002 „Daj mi…”, 005 „Tej w Zachęcie?”) ok. −25 LUFS,
+  głos pełny -> twarz rzeczowa, normalna artykulacja. Do córki „Hej. Co
+  tam?” (003) −31 LUFS, „Hej” przeciągnięte 0,68 s -> miękko, mniejsze
+  otwarcie ust, uśmiech w oczach. „I co? Przypomina?” (007) i „Tak. Idź…
+  Dobranoc kochanie.” (009) −35 LUFS (ok. 10 LU ciszej niż w pracy), 007
+  niżej (mediana tonu ok. 170 Hz wobec ok. 190-200 Hz w pozostałych) ->
+  „innym głosem”: cicho, blisko, małe ruchy ust, bez szerokiej
+  artykulacji. W miksie wszystkie kwestie Marty wyrównane do −26 LUFS --
+  barwa (cichy, bliski głos) zostaje i ma się zgadzać z twarzą.
+
+  GEOGRAFIA I ZABEZPIECZENIA WSPÓLNE (checklisty E01: K-, G-, W-, A-):
+  Sala PSE z mapą Polski (tylko referencje M02_PSE_SALA_PL_*): JEDNE
+  szklane drzwi w ścianie od strony kamery planu ogólnego, ZAMKNIĘTE
+  przez całą scenę, nikt ich nie dotyka (G-02, G-05); okna w rzędzie po
+  PRAWEJ stronie sali patrząc od drzwi na telebim, ciepłe smugi
+  popołudnia (G-08); JEDEN telebim na ścianie czołowej z zieloną,
+  spokojną mapą Polski, szara szafa z jego lewej (K-12, G-14); biurka-
+  konsole rzędami przodem do telebimu, na każdym dwa monitory,
+  klawiatura, jeden telefon stacjonarny (G-09); Marta na czarnym
+  krześle OBROTOWYM na kółkach, krzesło obraca się w miejscu, nie
+  jeździ (W-04, W-09). Oś: Marta zawsze w PRAWEJ połowie kadru, przy
+  pracy patrzy w LEWO kadru; kamera zawsze od przodu-lewej strony Marty
+  (G-13, W-19). Kąt telefonu: telefon służbowy w PRAWEJ ręce przy
+  PRAWYM uchu (dalszym od kamery), ekranem do policzka, NIE na
+  zewnątrz; dłoń nie zasłania ust (K-07, K-17, W-13).
+  >>> DO DECYZJI WŁAŚCICIELA: prawe vs lewe ucho. Zostaje PRAWE (karta,
+  usta odsłonięte od strony kamery), ale generator obrazu systematycznie
+  myli stronę -- każda klatka i klip sprawdzane osobno (W-10, W-13). <<<
+  Stan rekwizytów na start i koniec ujęć = tabela sek. 3 kart (K-07,
+  K-08, W-10). ZAKAZY w każdym ujęciu: czytelny tekst (monitory, ekran
+  telefonu, mapa, kartki) i litery na klawiszach klawiatury (K-13);
+  drugi telebim lub druga mapa (K-12); drugi telefon stacjonarny, trzeci
+  smartfon (W-10); druga osoba podobna do Marty -- kok, grafitowa
+  kurtka (K-03, K-04, W-02); łzy, drżenie ust, melodramatyczne gesty
+  (W-24); ruch ust Marty poza jej oknem (W-20); kamera robi co innego niż
+  karta (W-16); cięcie wygląda jak urwana klatka (W-18).
+
+  GŁOSY
   MARCIN (radio, poza kadrem) -- rzeczowo, technicznie, spokojnie;
-    pasmo radiowe, lekki szum i trzaski na początku i końcu.
-  MARTA (w kadrze) -- w pracy zdecydowana i rzeczowa; do córki miękko,
-    ciepło, ciszej; po słowach o tacie -- „innym głosem”, cieplej
-    i bardziej skupiona naraz, z małą pauzą po „I co?”.
-  KAROLINA (telefon, poza kadrem) -- cicho, jakby z knajpy; pasmo
-    telefoniczne, pod głosem bardzo cichy gwar lokalu (tylko pod nią).
+    pasmo radiowe, cichy szum pod głosem, trzask na wejściu i wyjściu.
+  MARTA (w kadrze) -- w pracy zdecydowana; do córki miękko i ciszej; po
+    słowach o tacie „innym głosem” (cicho, niżej, skupiona), pauza 0,60 s
+    po „I co?”; na koniec „Tak.” krótko, „Dobranoc kochanie” wolniej.
+  KAROLINA (telefon, poza kadrem) -- cicho, pasmo telefonu; gwar lokalu
+    pod nią -- brak w podglądzie (os czasu sek. 8, P5).
 
-  OŚ CZASU (czas sceny w s | ujęcie i czas w ujęciu | co widać | co słychać)
-  0,00-4,00   UJ7-01 0-4  Sala PSE, plan ogólny, Marta z tyłu w 3/4,
-              słuchawki, patrzy z lewego na prawy monitor.
-              | tło sali (cichy gwar, wentylatory, pojedyncze klawisze);
-              ok. 3,0-4,0 cichy szum otwierającego się radia.
-  4,00-16,00  UJ7-02 0-12 Plan średni, Marta słucha, kiwa głową ok. 2,8,
-              pisze 3,0-5,5, wstrzymuje oddech ok. 7,5, patrzy na wykres.
-              Usta ZAMKNIĘTE.
-              | 5,50-12,45 MARCIN: „Izolacja wygląda na R-17 jak
-              myśleliśmy. Mogę naprawić, ale potrzebuję zgody na
-              odłączenie czasowe.” (6,95 s); klawisze 7,0-9,5.
-  16,00-25,00 UJ7-03 0-9  Plan zbliżony, słuchawki na głowie.
-              | 17,50-20,77 MARTA (usta 1,50-4,77 w ujęciu): „Daj mi pół
-              godziny. Sprawdzę obciążenie na odcinku.” (3,27 s);
-              21,5-22,0 klik przycisku na słuchawkach; 22,0-24,5 zdejmuje
-              słuchawki; ok. 24,3 ciche stuknięcie słuchawek o blat.
-  25,00-29,00 UJ7-04 0-4  Detal blatu z góry: ekran telefonu rozświetla
-              się 0,2 s, dłoń bierze telefon 2,2-3,0.
-              | 25,20-27,20 wibracja telefonu o blat (start RAZEM
-              z rozświetleniem ekranu); 27,3 ciche „klik” odebrania.
-              Napis „Karolina” na ekranie -- nakładka w montażu 25,3-27,2.
-  29,00-34,00 UJ7-05 0-5  Zbliżenie, telefon przy PRAWYM uchu, uśmiech.
-              | 30,50-32,36 MARTA (usta 1,50-3,36): „Hej. Co tam?”
-              (1,86 s, miękko, „Hej” lekko przeciągnięte).
-  34,00-41,00 UJ7-06 0-7  Słucha, półuśmiech, obraca się krzesłem o ok.
-              30° (3,5-5,0). Usta ZAMKNIĘTE.
-              | 35,50-38,97 KAROLINA: „Mamo, byliśmy z Michałem na tej
-              wystawie, o której mówiłam.” (3,47 s); ok. 37,5-39,0 cichy
-              skrzyp obracanego krzesła.
-  41,00-46,00 UJ7-07 0-5  Zbliżenie prawie en face, brwi w górę 1,2.
-              | 42,50-43,78 MARTA (usta 1,50-2,78): „Tej w Zachęcie?”
-              (1,28 s, z zaciekawieniem).
-  46,00-56,00 UJ7-08 0-10 Słucha nieruchomo; 7,0-7,5 oczy nieruchomieją,
-              7,5-10,0 zastyga. Usta ZAMKNIĘTE.
-              | 47,50-53,52 KAROLINA: „Tak. I jest jeden obraz, ten
-              wielki z wodospadem, i Michał powiedział, że mu przypomina
-              tatę.” (6,02 s).
-  56,00-63,00 UJ7-09/10 1-8 Duże zbliżenie, kamera nieruchoma.
-              | 56,00-59,00 CISZA (3 s): tylko tło sali, usta zamknięte;
-              ok. 59,0 cichy wdech (do zgody właściciela);
-              59,50-61,30 MARTA (usta 4,50-6,30 w klipie): „I co?
-              Przypomina?” (1,80 s, innym głosem, pauza po „I co?”).
-  63,00-72,00 UJ7-11 0-9  Słucha, brwi ściągają się ok. 4,5, wzrok w dół
-              4,8-5,8. Usta ZAMKNIĘTE.
-              | 64,50-69,27 KAROLINA: „Nie wiem. Może trochę. Mamo --
-              wszystko dobrze?” (4,77 s).
-  72,00-81,00 UJ7-12 0-9  Zbliżenie; mówi, potem opuszcza telefon
-              6,5-7,3 i rozłącza kciukiem 7,3-8,0.
-              | 73,50-77,54 MARTA (usta 1,50-5,54): „Tak. Idź oglądać
-              wystawę. Dobranoc, kochanie.” (4,04 s; „Tak.” krótko,
-              „Dobranoc kochanie” wolniej); dźwięku rozłączenia brak
-              (plan).
-  81,00-85,00 UJ7-13 0-4  Plan średni, kamera zablokowana, Marta
-              nieruchomo, przełyka ok. 2,0.
-              | tylko tło sali, bez głosów i efektów („chwila, która
-              została”).
-  85,00-90,00 UJ7-14 0-5  Detal blatu: odkłada służbowy telefon ekranem
-              w dół 0,0-1,0, bierze prywatny (beżowe etui), odblokowuje,
-              pisze 2,2-4,2, wysyła 4,2-4,5. Treść SMS-a nieczytelna.
-              | ok. 85,80 telefon na blat (cicho); 87,20-89,20 bardzo ciche
-              stuknięcia kciuków; ok. 89,30 wysłanie (bez dźwięku
-              systemowego).
-  90,00-95,00 UJ7-15 0-5  Plan średni szeroki: chowa telefon do prawej
-              kieszeni 1,0-2,0, obraca się do monitorów 2,0-3,2, dłonie
-              na klawiaturze 3,2.
-              | ok. 91,5 szelest kurtki; 92,0-93,2 cichy skrzyp krzesła;
-              od ok. 93,5 klawisze; koniec sceny 95,00 (bez muzyki).
+  OŚ CZASU WG UJĘĆ
+  (S = czas sceny w s; K = czas w generowanym klipie w s; mimika:
+  START -> ZMIANA (moment K) -> KONIEC)
+
+  UJ7-01  S 0,00-4,00 | klip 4 s, wycinek K 0,0-4,0 | bez mowy
+    Kadr: plan ogólny sali od strony szklanych drzwi, kamera statyczna;
+    Marta z tyłu w 3/4, drugi rząd, prawa połowa kadru, słuchawki na
+    głowie, prawa dłoń na myszy; sala prawie pełna, statyści daleko.
+    Usta: niewidoczne (tył), mowy brak.
+    Akcja: K 0,0-1,5 patrzy w lewy monitor; K 1,5-3,0 przenosi wzrok na
+    prawy monitor; K 3,55 (S 3,55) trzask radia -> K 3,55-4,0 głowa
+    minimalnie się unosi, dłoń zatrzymuje się na myszy (reakcja ≤ 0,5 s).
+    Dźwięk: tło sali −45 LUFS od 0,00 do 73,70; trzask radia S 3,55-3,90.
+    Mimika (zarys policzka): START skupiona praca -> ZMIANA K 3,55
+    nasłuchuje -> KONIEC nieruchoma, słucha.
+    Zabezpieczenia: drzwi jedne, zamknięte, na prawym pierwszym planie
+    (G-02, G-05); okna z prawej (G-08); jeden zielony telebim, szara
+    szafa z lewej (K-12, G-14); sala prawie pełna, nikt nie stoi i nie
+    chodzi (G-16, W-12); statysta niepodobny do Marty (K-04); krzesło
+    przodem do monitorów; nikt blisko obiektywu (K-03).
+
+  UJ7-02  S 4,00-12,90 | klip 12 s, wycinek K 0,0-8,9 | MARCIN (radio)
+    Kadr: plan średni (od pasa), z przodu-lewej, Marta 3/4 profil w lewo,
+    słuchawki, mikrofon po PRAWEJ stronie twarzy; kamera statyczna.
+    Kwestia: MARCIN E01-S05-001 S 5,50-12,36 = K 1,50-8,36: „Izolacja
+    wygląda na R-17 jak myśleliśmy. Mogę naprawić ale potrzebuję zgody
+    na odłączenie czasowe.” „jak myśleliśmy” K 3,74-4,50; „zgody na
+    odłączenie” K 6,86-7,88.
+    Usta Marty: ZAMKNIĘTE cały klip (słucha).
+    Akcja: K 0,0-1,5 patrzy w prawy monitor; K 3,0-5,5 obie dłonie na
+    klawiaturze, wpisuje notatkę (wzrok na lewym monitorze); KIWNIĘCIE
+    głową ok. K 4,5 (S 8,5) -- na końcu „jak myśleliśmy” (było 2,8);
+    ok. K 7,5 (S 11,5) wstrzymuje oddech na pół sekundy („zgody na
+    odłączenie”); K 8,4-8,9 (S 12,4-12,9) po końcu kwestii przenosi wzrok
+    na prawy monitor (wykres obciążenia). K 8,9-12,0 poza montażem.
+    Dźwięk: szum radia S 5,25-12,65; klawisze S 7,0-9,5 (K 3,0-5,5);
+    trzask końca radia S 12,55-12,80 (K 8,55).
+    Mimika: START skupiona, neutralna (jak koniec UJ7-01) -> K 1,5-3,0
+    słucha, brwi minimalnie ściągnięte -> K 4,5 potwierdzające kiwnięcie
+    (domysł się sprawdził) -> K 6,9-7,9 szczęka zwarta, wstrzymany oddech
+    (odłączenie to ryzyko) -> KONIEC rzeczowa ocena, wzrok na wykresie.
+    Zabezpieczenia: usta zamknięte, mikrofon nie zasłania ust (K-17,
+    W-20); brak liter na klawiszach i monitorach (K-13); tło zgodne
+    z widok_E: okna i fragment telebimu z lewej, nieostre (G-08, W-19);
+    słuchawki na głowie (K-07); krzesło przodem do monitorów.
+
+  UJ7-03  S 12,90-20,90 | klip 9 s, wycinek K 1,0-9,0 | MARTA
+    Kadr: plan zbliżony (od piersi), bardziej z przodu, lekko z dołu;
+    słuchawki na głowie, mikrofon przy kąciku ust po prawej (nie zasłania).
+    Kwestia: MARTA E01-S05-002 S 13,40-16,36 = K 1,50-4,46: „Daj mi pół
+    godziny. Sprawdzę obciążenie na odcinku.” „pół godziny” K 1,96-2,58;
+    pauza ok. K 2,58-2,98; „Sprawdzę…” od K 2,98.
+    Usta Marty: RUSZAJĄ SIĘ K 1,50-4,46 (normalna artykulacja), poza tym
+    zamknięte.
+    Akcja: K 1,3 podnosi wzrok przed siebie; przy „Sprawdzę” wzrok na
+    monitor; K 4,5-5,5 krótki wydech nosem, usta zamknięte; K 5,5-6,0
+    PRAWĄ ręką naciska przycisk na prawej muszli; K 6,0-7,5 oboma rękami
+    zdejmuje słuchawki (kok bez zmian); K 7,5-8,5 kładzie je na blat z
+    lewej przed klawiaturą, kontakt z blatem K 8,30 (S 20,20); K 8,5-9,0
+    dłonie na blacie, patrzy w monitor. Żadnego ruchu rąk do słuchawek
+    przed K 4,46.
+    Dźwięk: słuchawki na blat S 20,20 (zastępczo stuknięcie zeszytu).
+    Mimika: START skupiona, wzrok w prawym monitorze (koniec UJ7-02) ->
+    K 1,96-2,58 brwi lekko w górę przy „pół godziny” (decyzja) -> K 2,98
+    wzrok na monitor, rzeczowo -> K 4,5 wydech = koniec sprawy ->
+    KONIEC spokojna, zawodowa.
+    Zabezpieczenia: okno ust tylko 1,50-4,46 (W-20, W-21, A-10);
+    słuchawki schodzą do blatu, nie znikają w powietrzu (W-10, K-07);
+    dłonie pięć palców, nie przenikają przez blat (K-05, W-04); nie
+    dotyka telefonu; plan i kąt inne niż UJ7-02 (K-15, K-16).
+
+  UJ7-04  S 20,90-24,90 | klip 4 s, wycinek K 0,0-4,0 | bez mowy
+    Kadr: detal blatu z góry; dolny brzeg klawiatury u góry, czarny
+    smartfon na środku-prawo, słuchawki z lewej, beżowy telefon ekranem w
+    dół w lewym górnym rogu; bez telefonu stacjonarnego, bez twarzy.
+    Akcja: K 0,0-0,2 ekran ciemny; K 0,2 (S 21,10) ekran rozświetla się
+    (połączenie przychodzące, bez czytelnych liter) i RAZEM z nim
+    wibracja; telefon drga w miejscu, nie jedzie po blacie; K 2,2-3,0
+    (S 23,1-23,9) PRAWA dłoń wchodzi od prawej dolnej krawędzi i bierze
+    telefon; K 3,0-4,0 (S 23,9-24,9) wynosi go z kadru w górę.
+    Dźwięk: wibracja S 21,10-23,10 (K 0,20-2,20); odebranie bez dźwięku.
+    Napis „Karolina”: nakładka w montażu na ekran K 0,3-2,2 (S 21,2-23,1).
+    Mimika: brak twarzy w kadrze.
+    Zabezpieczenia: telefon nie świeci i nie wibruje przed K 0,2 (A-11);
+    nie dzwoni stacjonarny ani prywatny; jedna dłoń, prawa (W-13, K-05);
+    beżowy telefon i słuchawki nieruchome (W-10); brak tekstu (K-13).
+
+  UJ7-05  S 24,90-28,30 | klip 5 s, wycinek K 0,5-3,9 | MARTA
+    Kadr: zbliżenie (od ramion), 3/4 w lewo; telefon w PRAWEJ ręce przy
+    PRAWYM uchu; bez słuchawek na głowie; krzesło jeszcze przodem do
+    monitorów.
+    Kwestia: MARTA E01-S05-003 S 25,90-27,64 = K 1,50-3,24: „Hej. Co tam?”
+    „Hej” K 1,50-2,18 (przeciągnięte), pauza ok. K 2,18-2,70, „Co tam?”
+    ok. K 2,70-3,24 (pytająco w górę).
+    Usta Marty: RUSZAJĄ SIĘ K 1,50-3,24, małe, miękkie otwarcie (cichy
+    głos); poza tym zamknięte.
+    Akcja: K 0,5-1,3 ramiona lekko opadają (rozluźnienie); K 3,24-3,9
+    słucha, głowa lekko pochylona ku telefonowi.
+    Mimika: START zawodowa, jeszcze rzeczowa (jak koniec UJ7-03) ->
+    K 0,5-1,3 CIEPŁO: uśmiech zaczyna się w oczach, potem w kącikach ust
+    (wie, kto dzwoni) -> K 1,50-2,18 „Hej” z uśmiechem w ustach -> K 2,70
+    przy „Co tam?” brwi lekko w górę -> KONIEC ciepły półuśmiech, oczy
+    miękkie, usta zamknięte.
+    Zabezpieczenia: telefon przy prawym uchu, ekranem do policzka, dłoń
+    nie zasłania ust (K-17, W-13); jeden telebim w tle, nieostry (K-12;
+    runda 1 klatek: dwa telebimy = błąd); słuchawki nie wracają na głowę
+    (K-07); twarz zgodna z ciepłym tonem (W-27, A-07).
+
+  UJ7-06  S 28,30-32,70 | klip 7 s, wycinek K 1,1-5,5 | KAROLINA (tel.)
+    Kadr: plan zbliżony (od piersi), z boku-przodu, wyżej niż UJ7-05; na
+    początku 3/4 w lewo, na końcu prawie en face.
+    Kwestia: KAROLINA E01-S05-004 S 28,70-31,90 = K 1,50-4,70: „Mamo,
+    byliśmy z Michałem na tej wystawie o której mówiłam.” Fraza 1 ok.
+    K 1,50-3,42, fraza 2 („na tej wystawie…”) ok. K 3,54-4,70.
+    Usta Marty: ZAMKNIĘTE cały klip (słucha).
+    Akcja: K 3,5-5,0 (S 30,7-32,2) powoli obraca się na krześle o ok. 30°
+    od monitorów, ku kamerze (obraca się w miejscu, telefon zostaje przy
+    prawym uchu, lewa dłoń opada na kolano); K 5,0-5,5 nieruchomo.
+    Dźwięk: brak skrzypu krzesła w podglądzie (A-13: do decyzji -- efekt
+    albo zapis „bez”).
+    Mimika: START ciepły półuśmiech (koniec UJ7-05) -> K 1,5 przy „Mamo”
+    oczy jeszcze bardziej miękną -> K 2,0-3,4 półuśmiech, minimalne
+    kiwnięcie (słucha z przyjemnością) -> K 3,54-4,70 brwi lekko w górę,
+    jakby przypominała sobie, o której wystawie mowa -> KONIEC
+    zaciekawienie, półuśmiech, wzrok przed siebie tuż obok obiektywu.
+    Zabezpieczenia: obrót spójny -- start przodem do monitorów jak UJ7-05,
+    koniec obrócona ok. 30° jak start UJ7-07 (K-09, W-09, W-15); krzesło
+    nie odjeżdża (W-04); słucha, nie manekin (W-23); usta zamknięte (W-20).
+
+  UJ7-07  S 32,70-34,90 | klip 5 s, wycinek K 1,1-3,3 | MARTA
+    Kadr: zbliżenie twarzy prawie en face, lekko z dołu (inny kąt niż
+    UJ7-06 i UJ7-05); obrócona ok. 30° od monitorów; telefon przy prawym
+    uchu.
+    Kwestia: MARTA E01-S05-005 S 33,10-34,28 = K 1,50-2,68: „Tej w
+    Zachęcie?”
+    Usta Marty: RUSZAJĄ SIĘ K 1,50-2,68 (normalna artykulacja,
+    zaciekawienie); poza tym zamknięte.
+    Mimika: START zaciekawienie, półuśmiech (koniec UJ7-06) -> K 1,2 brwi
+    w górę, głowa lekko przechylona -> K 1,50-2,68 mówi z zaciekawieniem
+    -> KONIEC K 2,68-3,3 półuśmiech, czeka na odpowiedź.
+    Zabezpieczenia: plan i kąt inne niż UJ7-05 i UJ7-06 (K-15, K-16;
+    runda 1 klatek: za podobne do UJ7-05); jeden telebim (K-12); telefon
+    przy prawym uchu ekranem do policzka (K-07).
+
+  UJ7-08  S 34,90-41,80 | klip 10 s, wycinek K 1,1-8,0 | KAROLINA (tel.)
+    Kadr: plan zbliżony (od piersi), 3/4 w lewo, z lekko wyższej pozycji.
+    Kwestia: KAROLINA E01-S05-006 S 35,30-41,24 = K 1,50-7,44: „Tak. I
+    jest jeden obraz, ten wielki z wodospadem, i Michał powiedział, że mu
+    przypomina tatę.” „Tak.” ok. K 1,50-2,16; „ten wielki z wodospadem”
+    ok. K 3,48-5,02; pauza ok. K 5,02-5,40; „i Michał powiedział…” od ok.
+    K 5,40; „przypomina tatę” K 6,56-7,44.
+    Usta Marty: ZAMKNIĘTE cały klip (słucha).
+    Mimika: START półuśmiech, czeka (koniec UJ7-07) -> ok. K 1,7 przy
+    „Tak.” ledwie widoczne kiwnięcie -> K 3,5-5,0 oczy lekko się zwężają,
+    jakby widziała obraz -> K 5,4-6,5 spokojna, półuśmiech jeszcze jest ->
+    K 6,56-7,0 przy „przypomina” półuśmiech powoli gaśnie (kąciki ust
+    opadają) -> K 7,0-7,44 przy „tatę” ZAMARCIE: oczy przestają się
+    poruszać, oddech zatrzymany -> KONIEC K 7,44-8,0 twarz nieruchoma,
+    wzrok w jednym punkcie, usta zamknięte. Bez reakcji „z góry” przed
+    słowem „tatę”.
+    Zabezpieczenia: reaguje do K 7,0, potem zastyga (W-23 -- karta każe
+    zastygnąć dopiero od „tatę”); łzy, drżenie ust, gest = FAIL (W-24);
+    jeden telefon stacjonarny na biurku (W-10; runda 1 klatek: dwa);
+    plan inny niż UJ7-07 (K-15).
+
+  UJ7-09/10  S 41,80-47,60 | klip 8 s, wycinek K 1,0-6,8 | MARTA
+    Kadr: duże zbliżenie twarzy en face, kamera ZABLOKOWANA, bez najazdu;
+    krawędź telefonu i palce za policzkiem z prawej; tło nieostre.
+    CISZA po stronie Marty: S 41,24-45,30 = 4,06 s (0,56 s końcówki
+    UJ7-08 + K 1,0-4,5 tego ujęcia); tylko tło sali.
+    Kwestia: MARTA E01-S05-007 S 45,30-47,02 = K 4,50-6,22: „I co?
+    Przypomina?” „I co?” K 4,50-4,86; pauza K 4,86-5,46; „Przypomina?”
+    K 5,46-6,12 (wybrzmienie do 6,22).
+    Usta Marty: ZAMKNIĘTE K 1,0-4,50; RUSZAJĄ SIĘ K 4,50-6,22 -- małe
+    ruchy, cichy głos; w pauzie K 4,86-5,46 zamknięte.
+    Mimika: START zamarcie (koniec UJ7-08) -> K 1,0-4,0 nieruchoma,
+    wzrok w jednym punkcie, brwi rozluźnione, oddech wstrzymany;
+    dopuszczalne JEDNO wolne mrugnięcie ok. K 2,5 (żeby nie było
+    stopklatki) -> K 4,0-4,4 cichy wdech, spojrzenie wraca z daleka,
+    wewnętrzne końce brwi lekko w górę -> K 4,50-4,86 „I co?” INNYM
+    GŁOSEM: ciszej, ciepło i skupiona naraz -> K 4,86-5,46 usta zamknięte,
+    oczy nieruchome -> K 5,46-6,12 „Przypomina?” z ledwie widocznym,
+    smutnym (nie radosnym) półuśmiechem w kącikach -> KONIEC K 6,22-6,8
+    czeka na odpowiedź, usta zamknięte.
+    Dźwięk: wdech przed kwestią -- brak w podglądzie (P4).
+    Zabezpieczenia: kamera nieruchoma (W-16); ruch ust w ciszy = FAIL
+    (W-20); łzy = FAIL (W-24); plan inny niż UJ7-08 i UJ7-11 (K-16);
+    telefon przy prawym uchu (K-07).
+
+  UJ7-11  S 47,60-52,80 | klip 9 s, wycinek K 1,1-6,3 | KAROLINA (tel.)
+    Kadr: plan zbliżony (od piersi), 3/4 w lewo, poziomo.
+    Kwestia: KAROLINA E01-S05-008 S 48,00-52,26 = K 1,50-5,76 (plik od
+    0,46 s -- „Mhm.” wycięte): „Nie wiem. Może trochę. Mamo -- wszystko
+    dobrze?” „Nie wiem.” ok. K 1,50-2,14; „Może trochę.” ok. K 2,58-3,54;
+    pauza Karoliny ok. K 3,54-4,34; „Mamo” ok. K 4,34-4,78; „wszystko
+    dobrze?” K 4,98-5,72.
+    Usta Marty: ZAMKNIĘTE cały klip (słucha).
+    Mimika: START czeka, ledwie półuśmiech (koniec UJ7-09/10) -> K 1,5-
+    3,5 słucha skupiona, półuśmiech znika; ok. K 3,0 ledwie widoczne
+    przełknięcie -> K 4,34 przy „Mamo” oczy wracają do „tu i teraz” ->
+    ok. K 5,0 (S 51,5) przy „wszystko dobrze?” wewnętrzne końce brwi
+    minimalnie w górę i ku sobie -- przyłapana (było 4,5) -> K 5,3-5,8
+    wzrok na pół sekundy w dół, K 5,8-6,3 wraca przed siebie, szczęka się
+    zwiera (postanawia nie mówić); palce prawej dłoni minimalnie
+    zaciskają się na telefonie -> KONIEC opanowana, usta zamknięte.
+    K 6,3-9,0 poza montażem (po wycięciu „Mhm.”).
+    Zabezpieczenia: beżowy telefon leży na blacie z lewej, jeśli blat w
+    kadrze (K-07; runda 1 klatek: brak = błąd); plan inny niż UJ7-09/10
+    (K-16); reakcja w ≤ 0,5 s od słowa (W-12, W-22).
+
+  UJ7-12  S 52,80-60,70 | klip 9 s, wycinek K 1,1-9,0 | MARTA
+    Kadr: zbliżenie (od ramion), 3/4 w lewo, poziomo; obrócona od
+    monitorów; telebim w głębi z LEWEJ, okna za Martą (oś jak UJ7-11 i
+    UJ7-13).
+    Kwestia: MARTA E01-S05-009 S 53,20-57,20 = K 1,50-5,50: „Tak. Idź
+    oglądać wystawę. Dobranoc kochanie.” „Tak.” od K 1,50 (krótko); „Idź
+    oglądać wystawę.” ok. K 2,44-3,66; pauza ok. K 3,66-4,50; „Dobranoc
+    kochanie” K 4,50-5,48.
+    Usta Marty: RUSZAJĄ SIĘ K 1,50-5,50 (cicho, małe ruchy), w pauzach
+    domknięte.
+    Akcja: K 1,1-1,4 mały wdech; K 6,5-7,3 (S 58,2-59,0) PRAWĄ ręką
+    opuszcza telefon od ucha na wysokość piersi, ekranem ku sobie;
+    K 7,3-8,0 (S 59,0-59,7) kciuk prawej dłoni rozłącza (bez dźwięku);
+    K 8,0-9,0 trzyma telefon przy piersi. Żadnego ruchu telefonu przed
+    K 5,50.
+    Mimika: START opanowana, szczęka zwarta (koniec UJ7-11) -> K 1,50
+    „Tak.” krótko, spokojnie (maska) -> K 2,44-3,66 lekki uspokajający
+    uśmiech przy „Idź oglądać wystawę” -> K 3,66-4,50 uśmiech słabnie ->
+    K 4,50-5,48 „Dobranoc kochanie” ciepło i ZAMKNIĘCIE: powieki opadają
+    o ułamek na „kochanie” (ok. K 5,0-5,4) -> K 5,5-6,5 maska schodzi,
+    uśmiech gaśnie -> KONIEC K 8,0-9,0 twarz pusta, neutralna, wzrok
+    przed siebie.
+    Zabezpieczenia: geografia jak UJ7-11 i UJ7-13 -- okna NIE po lewej,
+    telebim NIE za głową z prawej (G-08, G-13; runda 1 klatek: lustro =
+    błąd); telefon nie przechodzi do lewej ręki (W-13); rozłączenie bez
+    dźwięku = zapisana decyzja (A-13).
+
+  UJ7-13  S 60,70-63,70 | klip 4 s, wycinek K 1,0-4,0 | bez mowy
+    Kadr: plan średni (od pasa), prawie en face, z lekko wyższej pozycji,
+    kamera ZABLOKOWANA; telefon w prawej dłoni przy piersi, lewa dłoń na
+    kolanie.
+    CHWILA PO ROZŁĄCZENIU: S 57,20-64,50 = 7,30 s samego tła (od końca
+    „kochanie” w UJ7-12 do odłożenia telefonu w UJ7-14).
+    Usta Marty: zamknięte (mogą być lekko rozchylone, nieruchome).
+    Mimika: START twarz pusta (koniec UJ7-12) -> K 1,0-2,0 wzrok w jeden
+    punkt -> ok. K 2,0 (S 61,7) przełknięcie -> K 2,5-3,8 (S 62,2-63,5)
+    powolny wdech i wydech, ramiona unoszą się i opadają -> KONIEC
+    nieruchoma, oczy suche.
+    Zabezpieczenia: łzy, gest, ruch kamery, ruch ust = FAIL (W-24, W-16,
+    W-20); obrócona od monitorów jak w UJ7-12 (K-09, W-09).
+
+  UJ7-14  S 63,70-68,70 | klip 5 s, wycinek K 0,0-5,0 | bez mowy
+    Kadr: ten sam detal blatu z góry co UJ7-04; puste miejsce po
+    służbowym telefonie; twarzy nie widać.
+    Akcja: K 0,0-1,0 PRAWA dłoń kładzie służbowy telefon ekranem w dół na
+    dawne miejsce, kontakt z blatem K 0,80 (S 64,50); K 1,0-1,6 sięga po
+    beżowy telefon i odwraca go; K 1,6-2,2 lewa dłoń dochodzi, kciuk
+    odblokowuje; K 2,2-4,2 (S 65,9-67,9) oba kciuki piszą, bez pośpiechu,
+    ok. K 3,8 krótka pauza przed ostatnim słowem; K 4,2-4,5 wysłanie;
+    K 4,5-5,0 telefon nieruchomo w obu dłoniach.
+    Dźwięk: telefon na blat S 64,50; kciuki S 65,9-67,9.
+    Mimika: brak twarzy; wahanie pokazują kciuki (pauza ok. K 3,8).
+    Zabezpieczenia: ekran nieczytelny (K-13); trzeci telefon, telefon
+    stacjonarny w kadrze = FAIL (W-10); dłonie nie przenikają przez
+    telefony i blat (W-04, K-05); układ blatu jak w UJ7-04 (K-14).
+
+  UJ7-15  S 68,70-73,70 | klip 5 s, wycinek K 0,0-5,0 | bez mowy
+    Kadr: plan średni szeroki z boku-przodu (widać krzesło, biurko,
+    monitory); telebim w głębi z lewej; dozwolony bardzo wolny odjazd.
+    Akcja: K 0,0-1,0 patrzy w dół na telefon; K 1,0-2,0 (S 69,7-70,7)
+    PRAWĄ ręką wsuwa telefon do prawej kieszeni kurtki; K 2,0-3,2
+    (S 70,7-71,9) obraca się na krześle z powrotem przodem do monitorów;
+    K 3,2 (S 71,9) dłonie na klawiaturze; od K 3,5 (S 72,2) pisze.
+    Dźwięk: klawisze S 72,2-73,7; wyciszenie tła S 71,7-73,7 (pod
+    przejście do sceny 7, Q-03); szelest kurtki i skrzyp krzesła -- brak
+    w podglądzie (A-13: do decyzji).
+    Mimika: START zamyślona, zmęczona, wzrok na telefonie -> K 2,0-3,2
+    podczas obrotu wzrok nabiera zawodowej ostrości -> KONIEC K 4,0-5,0
+    pracuje, brwi minimalnie ściągnięte, usta zamknięte.
+    Zabezpieczenia: obrót krzesła odwrotny do UJ7-06, w miejscu (W-09,
+    W-04); słuchawki zostają na blacie (K-07); telefon nie znika poza
+    kieszenią (W-10); szklane drzwi zamknięte, nikt nie wchodzi (G-05);
+    jeden zielony telebim (K-12).
+
   Nagrania: E01-S05-001…009 = media/elevenlabs_historia/085, 094, 089,
-  091, 079, 081, 093, 092, 084 (historia ElevenLabs, 2026-12-05).
-  Do sprawdzenia po złożeniu audio: tekst słowo w słowo (zamiana mowy na
-  tekst), forma żeńska/męska, czy któraś kwestia nie jest dłuższa od
-  okna, głośności.
-  ===== KONIEC SCENOPISU WG AUDIO (WSTĘPNEGO) =====
+  091, 079, 081, 093, 092 (od 0,46 s), 084. Przerwy między kwestiami:
+  1,04 / akcja / 1,06 / 1,20 / 1,02 / 4,06 (cisza) / 0,98 / 0,94 s.
+  Otwarte (os czasu sek. 8): P1 długość sceny, P2 cisza 4,06 s, P3
+  „Mhm.”, P4 wdech, P5 gwar lokalu, P6 tło pod mową, P7 rozłączenie,
+  P8 efekty tymczasowe; strona ucha z telefonem.
+  ===== KONIEC SCENOPISU WG AUDIO (ZMIERZONEGO) =====
 
 
 ---
