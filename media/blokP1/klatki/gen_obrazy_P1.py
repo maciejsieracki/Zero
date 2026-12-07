@@ -126,6 +126,14 @@ J = {
    'Changes for Vera only: she now SITS on the wooden guest chair, pulled out a little from the desk, facing RIGHT towards '
    'Dabrowski; she no longer wears the backpack - the dark navy backpack stands on the floor to the LEFT of her chair with the '
    'folded map lying on top of it; a closed notebook lies on the desk in front of her. EXACTLY TWO people, each once. ' + ANIME),
+    # ECHO-140: UJ3-16 - mapa zlozona w LEWEJ rece opuszczonej w dol (jak w UJ3-18), Vera patrzy na Dabrowskiego
+    'UJ3-16_start_v3': (['klatki/'], ['klatki/UJ3-16_start_v2.jpg', 'klatki/UJ3-18_start_v4.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY that office, camera, framing, light, furniture, the wooden armchair with armrests, '
+   'Dabrowski sitting behind the desk, and Vera standing on the LEFT with the backpack on her shoulders. ONE change only: '
+   'Vera no longer holds the map up in front of her and does not look at it. The map is FOLDED and she holds it in her LEFT '
+   'hand, her left arm hanging relaxed DOWN along her body, the folded map at the height of her thigh (like in the second '
+   'image); her right arm also hangs relaxed down. She looks at Dabrowski, her head turned RIGHT towards him. EXACTLY TWO '
+   'people, each once. ' + ANIME),
     # ECHO-139: krzeslo goscia = drewniany fotelik Z PODLOKIETNIKAMI jak w UJ3-18
     'UJ3-19_start_v2': (['klatki/'], ['klatki/UJ3-19_start.jpg', 'klatki/UJ3-18_start_v4.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY that office, camera, framing, light, desk, Dabrowski sitting behind the desk and Vera '
