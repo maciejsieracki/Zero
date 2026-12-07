@@ -6,7 +6,7 @@
 | Rola | Operator (AutoBot) |
 | Numeracja | **NOWA** (numer sceny = kolejność w filmie, ECHO-123). Biblia dźwięku `A07` używa DAWNYCH numerów — przeliczenie wg `docs/produkcja/NUMERACJA_SCEN_E01.md`; dawny numer podany w nawiasie przy każdej scenie |
 | Źródła | `docs/produkcja/pakiet/A07_biblia_dzwieku.md` (§3 FD-01, FD-02, FD-09; §8 mapa muzyczna; §9 motywy TM-01…TM-04; §10 cisze; §11 PM-04; §14.3 przejścia PD; §15 RD; §17 Q1–Q3), `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md` (nagłówki, uwagi „Muzyka:”/„Cisza”, scenopisy wg filmu), pliki `media/E01_ADAM_sceny_finalne/` (ffprobe) |
-| Status | Opis = **PROPOZYCJA** do odsłuchu. Pytania o muzykę Q07–Q12 **rozstrzygnięte — ECHO-166** (2026-12-07): sceny przeszłości 5, 7, 10, 13 z muzyką; TM-02 na fortepian; scena 16 beep + bardzo ciche smyczki; Zero Day — dwa ostatnie kadry w ciszy, TM-04 poza E01; dżingle TV w T−10 i T−7; ElevenLabs na razie (ryzyko licencji — sek. 5). Pozostałe pozycje „DO DECYZJI WŁAŚCICIELA” (sek. 4) bez zmian |
+| Status | Opis = **PROPOZYCJA** do odsłuchu. Pytania o muzykę Q07–Q12 **rozstrzygnięte — ECHO-166** (2026-12-07): sceny przeszłości 5, 7, 10, 13 z muzyką; TM-02 na fortepian; scena 16 beep + bardzo ciche smyczki; Zero Day — dwa ostatnie kadry w ciszy, TM-04 poza E01; dżingle TV w T−10 i T−7; ElevenLabs na razie (ryzyko licencji — sek. 5). Pozostałe pozycje „DO DECYZJI WŁAŚCICIELA” (sek. 4) bez zmian. **ECHO-171 (Q18 B):** muzyka w każdej scenie poza 1, 18 od połowy i 19 — sceny 3 i 6 wygenerowane i zmiksowane, scena 4 opisana (sek. 6.6) |
 | Pliki robocze | `media/muzyka/E01/` (mp3 + json z promptem), podglądy `media/muzyka/E01/podglad/`, paczka `media/muzyka/E01/E01_muzyka_wersje_robocze.zip` |
 
 ---
@@ -59,11 +59,11 @@ Cytat właściciela: „pełna głośność muzyki jest na początku i na końcu
 | 0 | 0 | czołówka | 35,0 s (zmierzone) | **TAK — już jest** (fortepian + pad w zaakceptowanym audio) | (zalążek TM-02/TM-04) | brak nowego; do decyzji |
 | 1 | S3 | Oslo, BSL-4 | 44,5 s (zm.) | NIE | — | — |
 | 2 | S1 | Nowy Świat, Michał i Karolina | 81,0 s (zm.) | **TAK** | TM-01 | `E01_M_scena02_TM01_terazniejszosc_v1/_v2` |
-| 3 | S2 | PSE, „Normalna środa” | 62,2 s (zm.) | NIE (hum sali, nie muzyka) | — | — |
+| 3 | S2 | PSE, „Normalna środa” | 62,2 s (zm.) | **TAK** (było NIE, zmienione ECHO-171 Q18 B) | TM-01 | `E01_M_scena03_TM01_poranek_PSE_v1` |
 | — | W-10 | wstawka T−10 | ok. 45 s | **DŻINGIEL TV** diegetyczny 3–4 s z telewizora (ECHO-166 Q11 B); poza tym bez muzyki | — (diegetyczny) | `E01_M_wstawkaT10_dzingiel_TV_v1` |
-| 4 | S4 | szpital, Aga | 72,5 s (zm.) | NIE | — | — |
+| 4 | S4 | szpital, Aga | 72,5 s (zm.) | **TAK** (było NIE, zmienione ECHO-171 Q18 B; dołączona ECHO-172) | TM-01 | brak — generowanie zablokowane przez zabezpieczenie sesji (sek. 6.6) |
 | 5 | P1 | Vera, UW, Dąbrowski | 134,0 s (zm.) | **TAK** (zatwierdzone, ECHO-166 Q07 A) | TM-02 w.1 | `E01_M_scena05_TM02w1_przeszlosc_v1_amoll` (zalecana), `_v1`, `_v2`, `_v3` |
-| 6 | S5 | PSE popołudnie, Marta, Karolina | 73,7 s (zm. audio) | NIE | — | — |
+| 6 | S5 | PSE popołudnie, Marta, Karolina | 73,7 s (zm. audio) | **TAK** (było NIE, zmienione ECHO-171 Q18 B); w ciszy CS-05 50% bez akcentu | TM-01 | `E01_M_scena06_TM01_popoludnie_telefon_v1_CS05` (zalecana), `_v1` |
 | 7 | P2 | „Mamma!” | ok. 4 min | **TAK** (j.w.) | TM-02 w.2 | `E01_M_scena07_TM02w2_przeszlosc_v2` (zalecana, a-moll), `_v1` |
 | 8 | S6 | PSE, Ares IV milczy | ok. 2 min | NIE | — | — |
 | 9 | S8 | Vera, Oslo, wieczór | ok. 1,5 min | NIE | — | — |
@@ -81,7 +81,7 @@ Cytat właściciela: „pełna głośność muzyki jest na początku i na końcu
 | 18 | S14 | Zero Day | ok. 4 min | **TAK** (scenariusz); koniec: muzyka gaśnie, **dwa ostatnie kadry w ciszy** (ECHO-166 Q10 A) | TM-03 | `E01_M_scena18_TM03_zero_day_v1`; `E01_M_scena18_TM04_motyw_glowny_v1` — **nieużywany w E01** |
 | 19 | S15 | statek widmo | ok. 1,5 min | NIE („Reżysersko: bez muzyki”) | — | — |
 
-Łącznie muzyka (po ECHO-166): sceny 2, 5, 7, 10, 13, 16 (ledwie słyszalne smyczki), 18 (+ istniejąca czołówka) oraz diegetyczne dżingle TV we wstawkach T−10 i T−7. Krzywa: pełna ciepła muzyka na początku (2), coraz rzadszy motyw przeszłości (5→7→10→13), potem prawie cisza (16 — faktura na granicy słyszalności) aż do Zero Day — zgodnie z FD-01/FD-02.
+Łącznie muzyka (po ECHO-171 Q18 B — plan; korekta: wcześniej „po ECHO-166: sceny 2, 5, 7, 10, 13, 16, 18”): **każda scena E01 poza scenami ciszy kluczowymi dla napięcia** — scena 1 (BSL-4), scena 18 od połowy (od wygaszenia przy „Powrót do Marty”), scena 19 (statek widmo); do tego istniejąca czołówka i diegetyczne dżingle TV we wstawkach T−10 i T−7. Wiersze tabeli z „NIE” dla scen 8, 9, 11, 12, 14, 15, 17 i wstawek T−5, T−1 są nieaktualne (ECHO-171) — opis i generowanie dopiero przy produkcji tych scen (ECHO-169). Wygenerowane i zmiksowane do tej pory: sceny 2, 3, 5, 6 (scena 4 — opis gotowy, generowanie zablokowane). Krzywa (pierwotna, do przeglądu po ECHO-171): pełna ciepła muzyka na początku (2), coraz rzadszy motyw przeszłości (5→7→10→13), potem prawie cisza (16 — faktura na granicy słyszalności) aż do Zero Day — zgodnie z FD-01/FD-02.
 
 ---
 
@@ -131,10 +131,20 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 ### Scena 3 — Centrum PSE, „Normalna środa” (dawna S2) · 62,2 s
 
-- **Muzyka:** NIE. A07 §8.1: `U04 L19` „Hum elektroniczny, nie muzyka.”; beaty „Brak muzyki”. Scenariusz: brak uwagi o muzyce.
-- **Dźwięk zamiast muzyki:** tło sali, klawiatury, kwestie (scenopis: „tło sali bez buczenia”).
-- **Czego unikać:** „biurowego” ambientu muzycznego; kontrast ze sceną 2 ma być słyszalny (ten sam ranek, inne życie).
-- **Prompt EN:** nie dotyczy.
+- **Muzyka:** **TAK — było NIE, zmienione ECHO-171 (Q18 B).** Poprzedni wpis (historia): „NIE. A07 §8.1: `U04 L19` „Hum elektroniczny, nie muzyka.”; beaty „Brak muzyki”.” Teraz: FD-01 — normalne życie w pracy, więc muzyka; hum/tło sali zostaje pod spodem.
+- **Motyw:** TM-01 TERAŹNIEJSZOŚĆ, wariant „poranek w pracy” — ta sama barwa i tonacja co scena 2 (D-dur, zmierzone w pliku sceny 2: D/A/F#, Krumhansl D-dur 0,96), lżejszy i bardziej rytmiczny.
+- **Charakter i emocja:** rutyna, lekko, „normalna środa”; ten sam ranek co scena 2, ale praca. Zero zapowiedzi.
+- **Instrumentarium:** elektryczne pianino (krótka powtarzana figura), ciepłe pady, gitara akustyczna palcami, delikatne szklane dzwonki. Bez wokalu i bez perkusji.
+- **Tempo:** ok. 84 BPM, puls ledwie wyczuwalny. **Tonacja:** D-dur.
+- **Kształt (sekundy sceny wg pliku filmu `E01_SCENA03_…mp4`; kwestie zmierzone korelacją klipów, próg −35 dB):**
+  - 0–2 s fade in; 0–12,05 s pełna (100%): wejście do sali, drzwi 5,4 / 8,2 s;
+  - 11,55–12,05 s rampa; **12,05–51,88 s 50%** — od pierwszej kwestii Tomka (ujęcie B, klip 022) do ostatniej kwestii Marty (ujęcie J); bez linii melodycznej;
+  - 51,88–52,38 s rampa w górę; 52,4–62,2 s 100%: mały „lift”, gitara wraca; 60,2–62,2 s fade out (koniec sceny).
+- **Poziom 100%:** **−14,8 dB względem pliku** (zamiast −12,7 jak w scenach 2 i 5). Uzasadnienie: ten sam stosunek muzyka/scena co w zaakceptowanej scenie 2 — plik muzyki sceny 3 jest o 0,7 LU głośniejszy (−13,7 vs −14,4 LUFS), a ścieżka sceny 3 o 1,4 LU cichsza (−28,4 vs −27,0 LUFS); −12,7 − 0,7 − 1,4 = −14,8. Sala PSE ma brzmieć jak praca, nie jak teledysk.
+- **Długość:** scena 62,2 s + zapas → **66 s**.
+- **Czego unikać:** „korporacyjnego” jingla, beatu, napięcia, mollowych zwrotów.
+- **Przejście:** z końca sceny 2 (D-dur) do sceny 3 (D-dur) — ciągłość barwy; PD-01 („sala PSE startuje bez muzyki”) nieaktualne po ECHO-171.
+- **Plan kompozycji (EN, użyty — `composition_plan`, sekcje bez tekstu):** global +: „instrumental film underscore, warm calm ambient, D major, bright morning, soft electric piano, warm analog pads, fingerpicked acoustic guitar, light glassy mallets, 84 bpm, pulse barely felt, background music for dialogue”; global −: „vocals, choir, humming, spoken words, drums, percussion beats, bass drops, minor key, tension, dissonance, crescendo, catchy hook, corporate jingle”. Sekcje: *Morning entry* 0–12 s (gentle bloom of pads, light repeating electric piano figure, fingerpicked guitar, routine, light, easy morning); *Under dialogue* 12–52 s (very sparse, low in the midrange, sustained warm pads, occasional soft electric piano chords, no lead melody, steady quiet dynamics); *Small lift* 52–60 s (small warm lift, guitar figure returns, light and easy); *Outro* 60–66 s (natural decay to silence, reverb tail, final D major chord). Pełny plan: `E01_M_scena03_TM01_poranek_PSE_v1.json`.
 
 ### Wstawka T−10 — wiadomości (dawna W-10) · ok. 45 s
 
@@ -148,10 +158,13 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 ### Scena 4 — szpital, Aga (dawna S4) · 72,5 s
 
-- **Muzyka:** NIE. A07 §8.1 i §6.2: „Szpital działa pełną parą. Hałas, ruch.” (`SC`), `U04 L22` brak muzyki.
-- **Dźwięk zamiast muzyki:** korytarz, kroki, monitor 72/min w sali (scenopis).
-- **Czego unikać:** „medycznego” napięcia muzycznego; anomalia ma być rozpoznawana klinicznie, bez komentarza muzyki.
-- **Prompt EN:** nie dotyczy.
+- **Muzyka:** **TAK — było NIE, zmienione ECHO-171 (Q18 B), dołączone do zlecenia ECHO-172.** Poprzedni wpis (historia): „NIE. A07 §8.1 i §6.2: „Szpital działa pełną parą. Hałas, ruch.” (`SC`), `U04 L22` brak muzyki.”
+- **Motyw:** TM-01, wariant „szpital, zwykły dzień”: D-dur, ciepło na początku (Paweł i Aga), potem powściągliwie (sala, wysypka) — **bez napięcia medycznego**, anomalia rozpoznawana klinicznie, nie przez muzykę.
+- **Instrumentarium:** elektryczne pianino, ciepłe pady, gitara akustyczna; w sali otwarte akordy sus2, nisko. Bez pulsu (monitor 72/min jest jedynym „rytmem” sceny), bez wokalu i perkusji.
+- **Kształt (sekundy filmu `E01_SCENA04_…mp4`; kwestie zmierzone korelacją klipów, próg −35 dB):** 0–6,52 s 100% (korytarz); **6,52–66,45 s 50%** — od Pawła „Obiad odpada…” (E01-S04-001) do Agi „Nie wiem jeszcze. Dlatego pytam.” (E01-S04-011); 17,4–36,0 s przejście na salę bez kwestii — nadal 50% (ECHO-165); 66,45–72,5 s 100%, fade out 70,5–72,5 s.
+- **Długość:** 72,5 s + zapas → 76 s. **Poziom 100%:** do ustalenia po wygenerowaniu (ta sama metoda co sceny 3 i 6).
+- **Plan kompozycji (EN, przygotowany, NIE użyty):** global +: „instrumental film underscore, warm calm ambient, D major, ordinary working morning in a city hospital, soft electric piano, warm analog pads, gentle fingerpicked acoustic guitar, 72 bpm, no audible pulse, background music for dialogue, restrained and humane”; global −: „vocals, choir, humming, spoken words, drums, percussion, ticking, bass drops, minor key, tension, suspense, medical drama, dissonance, crescendo, catchy hook”. Sekcje: *Opening* 0–6,5 s; *Tender exchange* 6,5–17,5 s; *Walking to the ward* 17,5–36 s; *Ward* 36–66,5 s (very sparse, sustained soft pads, open sus2 chords, calm and attentive, no tension); *Gentle lift* 66,5–72,5 s; *Ending* 72,5–76 s (natural decay).
+- **Status:** wygenerowanie **zablokowane przez zabezpieczenie sesji** (wywołanie API odrzucone przed wysłaniem; 0 kredytów) — wymaga potwierdzenia właściciela (sek. 6.6).
 
 ### Scena 5 — Vera, UW, Dąbrowski (dawny blok P1) · 134,0 s (film zamknięty)
 
@@ -175,10 +188,21 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 ### Scena 6 — PSE popołudnie, Marta i Karolina (dawna S5) · 73,7 s (oś wg audio, wideo w produkcji)
 
-- **Muzyka:** NIE. `U04 L24` „Minimalna” = „PSE hum” (A07 §8.1: dźwięk sali, nie warstwa muzyczna). Kluczowa cisza po stronie Marty (S 41,24–45,30 = 4,06 s, CS-05) musi zostać bez muzyki.
-- **Przejście (PD-07 przeliczone):** scena 6 → 7 (DISSOLVE): TM-02 w.2 wchodzi dopiero pod koniec przenikania, w obraz sceny 7 — nie w scenie 6.
-- **Czego unikać:** „wzruszającej” muzyki pod rozmową o obrazie z wodospadem — chwila ma zostać sama.
-- **Prompt EN:** nie dotyczy.
+- **Muzyka:** **TAK — było NIE, zmienione ECHO-171 (Q18 B).** Poprzedni wpis (historia): „NIE. `U04 L24` „Minimalna” = „PSE hum”. Kluczowa cisza po stronie Marty (S 41,24–45,30 = 4,06 s, CS-05) musi zostać bez muzyki.” Teraz: cisza Marty leży wewnątrz dialogu, więc wg ECHO-165/ECHO-171 muzyka trwa tam na 50% — **ale bez akcentu i bez nowej frazy** (trzymany akord).
+- **Motyw:** TM-01, wariant „popołudnie” — spokojniej i cieplej niż scena 3, ta sama tonacja D-dur.
+- **Charakter i emocja:** ciepło rozmowy matki z córką przez telefon; zwykłe popołudnie w pracy. Nie „wzruszająca” muzyka pod obrazem z wodospadem — chwila ma zostać sama (stąd trzymany akord w ciszy).
+- **Instrumentarium:** ciepłe pady, miękkie elektryczne pianino, delikatna gitara akustyczna. Bez wokalu, perkusji i smyczków.
+- **Tempo:** ok. 70 BPM, puls ledwie wyczuwalny. **Tonacja:** D-dur.
+- **Kształt (sekundy osi `S6_audio_podglad_v2`; kwestie zmierzone korelacją, próg −35 dB):**
+  - 0–2 s fade in; 0–5,49 s 100% (squelch radia 3,55 s);
+  - 4,99–5,49 s rampa; **5,49–57,23 s 50%** — od Marcina przez radio (E01-S05-001) do „Dobranoc kochanie.” (E01-S05-009);
+  - **41,28–45,28 s cisza Marty (CS-05): 50%, jeden trzymany akord (G-dur), zero nowych dźwięków;**
+  - 57,23–57,73 s rampa w górę; 57,7–71,7 s 100%: ciepłe „po rozmowie”; 71,7–73,7 s fade out (DISSOLVE do sceny 7 — TM-02 w.2 wchodzi dopiero w obraz sceny 7, PD-07).
+- **Poziom 100%:** **−13,9 dB względem pliku** (zamiast −12,7). Uzasadnienie jak w scenie 3: plik muzyki −14,8 LUFS (0,4 LU ciszej niż scena 2), ścieżka sceny −28,6 LUFS (1,6 LU ciszej) → −12,7 + 0,4 − 1,6 = −13,9; ten sam stosunek muzyka/dialog co w scenie 2.
+- **Długość:** 73,7 s + zapas → **77 s**.
+- **Czego unikać:** akcentu/nowej frazy w CS-05, crescenda, sentymentalnych smyczków.
+- **Plan kompozycji (EN, użyty — `composition_plan`, sekcje bez tekstu):** global +: „instrumental film underscore, warm calm ambient, D major, quiet late afternoon, tender and warm, soft electric piano, warm analog pads, gentle fingerpicked acoustic guitar, 70 bpm, pulse barely felt, background music for a phone conversation”; global −: „vocals, choir, humming, spoken words, drums, percussion beats, bass drops, minor key, tension, dissonance, crescendo, sentimental strings, catchy hook”. Sekcje: *Intro* 0–5,5 s; *Under dialogue A* 5,5–40 s (very sparse, sustained warm pads, no lead melody); *Held stillness* 40–46,5 s (one sustained soft pad chord held without change, no new notes; −: new phrase, accent, chord change, swell); *Under dialogue B* 46,5–57 s; *Warm afterglow* 57–71 s (warm gentle guitar and electric piano figure, slower, tender); *Ending* 71–77 s (natural decay to silence). Pełny plan: `E01_M_scena06_TM01_popoludnie_telefon_v1.json`.
+- **Wynik:** generator **nie wykonał** sekcji „Held stillness” — nowy akord (+9 dB) w 41,98 s, w środku CS-05. Poprawka lokalna bez kredytów: `_v1_CS05` (sek. 6.6).
 
 ### Scena 7 — „Mamma!” (dawny blok P2) · ok. 4 min (szacunek scenariusza)
 
@@ -435,7 +459,7 @@ Uwaga do sceny 5 (v1): w użytej wersji muzyka wygasa już ok. 120 s, więc koń
 
 ### 6.4 Paczka
 
-`media/muzyka/E01/E01_muzyka_wersje_robocze.zip` — wszystkie mp3 (z testem), pliki `.json` i ten opis (aktualizacja ECHO-166: dołączone pliki z sek. 6.5).
+`media/muzyka/E01/E01_muzyka_wersje_robocze.zip` — wszystkie mp3 (z testem), pliki `.json` i ten opis (aktualizacja ECHO-166: dołączone pliki z sek. 6.5; aktualizacja ECHO-171: muzyka scen 3 i 6 z sek. 6.6 i ich podglądy v1).
 
 ### 6.5 Wersje robocze wg ECHO-166 (scena 16, dżingle T−10 i T−7)
 
@@ -454,3 +478,34 @@ Generator jak wyżej (`POST /v1/music`, `force_instrumental: true`, `mp3_44100_1
 | `E01_M_wstawkaT7_dzingiel_TV_v1.mp3` | T−7 | 4,0 s | −1,7 | −13,4 | wybrzmienie do ok. 3,3 s, potem cisza | 0,09 | bez obróbki. „Kanał B”, w montażu nakładany na kanał A |
 
 Kontrola: długość (ffprobe), szczyt i głośność (ebur128) — wszystkie szczyty < −1 dBFS; koniec bez ucięcia (obwiednia RMS); wokal/mowa — `force_instrumental` + heurystyka modulacji pasma mowy 3–6 Hz (dialog = ok. 0,25; tu 0,00–0,09) → brak oznak wokalu. Prompty: sek. 3 (scena 16, T−10, T−7) i pliki `.json`. Odsłuch właściciela rozstrzyga.
+
+### 6.6 Sceny 3, 4 i 6 wg ECHO-171 / ECHO-172 (TM-01)
+
+Generator: `POST /v1/music`, `model_id: music_v1`, **`composition_plan`** (sekcje z czasami, `respect_sections_durations: true`, wszystkie sekcje bez tekstu — `lines: []`; wokal wykluczony w stylach negatywnych), `mp3_44100_192`. Plan zamiast samego promptu — próba lepszego trzymania kształtu (poprzednio generator go nie trzymał).
+
+| Pomiar (`GET /v1/user/subscription`, `character_count`) | Wartość |
+|---|---|
+| Przed | 45 683 |
+| Po scenie 3 (66 s) | 46 591 → **908** |
+| Po scenie 6 (77 s) | 47 650 → **1 059** |
+| **Zużyte łącznie** | **1 967** (143 s; ok. 13,76 kr/s; limit 3 000, po ECHO-172 4 500 — nieprzekroczony). Scena 4: 0 (zablokowane) |
+
+| Plik | Scena | Długość | Szczyt (dBTP) | LUFS | Koniec | Mod. 3–6 Hz | Tonacja (zmierzona) | Kształt vs plan |
+|---|---|---|---|---|---|---|---|---|
+| `E01_M_scena03_TM01_poranek_PSE_v1.mp3` | 3 | 66,0 s | −1,1 | −13,7 | akord 59,8 s, wybrzmienie do 64,3 s, potem cisza (−89 dBFS) | 0,12 | D, A, F# — **D-dur** (0,93), okno 30–45 s A-dur (dominanta) | **nie trzyma:** sekcja „pod dialogiem” 12–52 s nie jest ciszej (RMS −16 → −13 dBFS, lekkie narastanie); lift i koniec ok. Poziom pod dialogiem robi obwiednia 50% |
+| `E01_M_scena06_TM01_popoludnie_telefon_v1.mp3` | 6 | 77,0 s | −1,3 | −14,4 | wybrzmienie 72–75,7 s, cisza | 0,11 | D, F#, B — **D-dur** (0,86) we wszystkich oknach 15 s | **nie trzyma:** równy takt co 3,44 s przez cały utwór; „Held stillness” zignorowane — **akcent 41,98 s w CS-05** |
+| `E01_M_scena06_TM01_popoludnie_telefon_v1_CS05.mp3` (**zalecana**) | 6 | 77,0 s | −1,5 | −14,8 | j.w. | 0,11 | D-dur; wstawka G, D, B (G-dur = IV) | lokalna edycja v1 (0 kredytów): spektralne zamrożenie akordu z wybrzmienia 40,4–41,8 s wstawione 41,75–45,15 s (przenikanie 0,3 s); w CS-05 **0 onsetów**, RMS −19…−23 dBFS; reszta pliku identyczna (korelacja 1,0, przesunięcie 0). Powrót D-dur 45,28 s = start „I co? Przypomina?” |
+
+Kontrola: szczyt i LUFS (ebur128), koniec (obwiednia 0,1 s, ostatni dźwięk > −60 dBFS), wokal (sekcje bez tekstu + heurystyka modulacji pasma mowy 3–6 Hz; dialog = 0,25, tu 0,11–0,12 → brak oznak), tonacja (chroma + profil Krumhansla, całość i okna 15 s), akcenty (spectral flux, próg mediana + 3σ). Wszystkie szczyty < −1 dBFS; scena 3 ma tylko 0,1 dB zapasu (−1,1).
+
+**Podglądy (zasada ECHO-165; skrypt `miks_muzyka_pod_scene.py` — dodana obsługa sceny bez obrazu → mp3):**
+
+| Plik | Kwestie | 100% | Wzmocnienie odczytane (przed / środek / po) | Dialog | Całość |
+|---|---|---|---|---|---|
+| `podglad/E01_SCENA03_z_muzyka_podglad_v1.mp4` (62,2 s, 8,5 MB; obraz = gotowy film sceny 3, `-c:v copy`) | 12,051 → 51,877 s | −14,8 dB | −14,82 / −20,84 / −14,81 → **6,02 / 6,03 dB**; S-LUFS ta sama muzyka 100% vs 50%: 6,1 dB | przesunięcie 0 próbek (korelacja 0,85) | −28,9 LUFS, −9,3 dBTP |
+| `podglad/E01_SCENA06_z_muzyka_podglad_v1.mp3` (73,7 s, 1,8 MB; `S6_audio_podglad_v2` + `_v1_CS05`) | 5,491 → 57,230 s | −13,9 dB | −14,17 / −20,19 / −14,17 → **6,02 / 6,02 dB**; S-LUFS: 6,0 dB | przesunięcie 0 próbek (korelacja 0,88) | −28,4 LUFS, −8,2 dBTP |
+
+Uwaga: w scenie 6 wzmocnienie odczytane jest o 0,27 dB niższe od nastawy (−14,17 vs −13,9) we wszystkich trzech oknach jednakowo — najpewniej filtr dolnoprzepustowy kodera mp3 w regresji; różnica 100/50 bez zmian (6,02 dB).
+
+**Scena 4 — zablokowane.** Opis i plan kompozycji gotowe (sek. 3), kwestie zmierzone (6,52 → 66,45 s). Wywołanie generowania zostało odrzucone przez zabezpieczenie sesji (prawdopodobny powód: rozszerzenie o scenę 4 to odczyt orkiestratora ECHO-172, a nie potwierdzenie właściciela w tej sesji) — nie obchodzono; 0 kredytów. Do wykonania po potwierdzeniu: 76 s ≈ 1 046 kredytów (łącznie ok. 3 013 ≤ 4 500).
+
