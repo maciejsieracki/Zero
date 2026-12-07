@@ -651,3 +651,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   nadal znika na cięciu do UJ6-03. Wyjątek od ECHO-176 (nie skracać ujęć bez dialogu) — na wyraźne polecenie właściciela.
 - Przy okazji (decyzja techniczna orkiestratora, uwaga Evaluatora do v6): wyciszenie tła na końcu zaczyna się ok. 25,2 s
   osi v6 (po przesunięciu odpowiednio wcześniej), żeby szelest odłożenia kartki grał w pełni. Wynik v7, koszt 0.
+
+## ECHO-196 (2026-12-07) — T−10 v7 zaakceptowana; temat zamknięty
+
+- Słowa właściciela: „Okej, super, mamy to.” (po odsłuchu fragmentu „wu-ha-o” i obejrzeniu v7).
+- Wstawka T−10 v7 (`E01_WSTAWKA_T10_ADAM_serwis_TV_v7.mp4`, 23,5 s) zaakceptowana — wymowa „wu-ha-o”, dżingiel v2a,
+  pasek WHO do zbliżenia, krótsze pierwsze ujęcie, koniec przed obrotem głowy. Ocena: PASS (Dodatek 4, OCENA_wideo_T10_v3.md).
+- Potwierdza odczyt z ECHO-193: Q31 = A (uśmiech zostaje), scena 6 v4 zaakceptowana (brak sprostowania).
+- Następny temat w kolejności: jedno przejście kontrolne przez gotowe sceny 0–6 i T−10 (poziomy muzyki, tła, głośność
+  całościowa) — najpierw pomiar i propozycja, zmiany dopiero po pokazaniu właścicielowi. Koszt 0.
