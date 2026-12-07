@@ -408,3 +408,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   ustalone miejsce (biurko obok Marty, nieobecna koleżanka — ECHO-160); nikt nie stoi; geografia wg rund 1–5.
   Zgoda na edycję: ok. 0,04 USD/obraz, twardy limit 1,00 USD. Wideo (ok. 6,50 USD) dopiero po akceptacji nowego
   arkusza. Do sprostowania jednym zdaniem.
+
+## ECHO-171 (2026-12-07) — Q17 i Q18: poziom muzyki pod dialogiem, sceny z muzyką
+
+- Cytat: „Q17a, Q18b”.
+- Q17 = A: pod dialogiem muzyka 50% (−6 dB), jak w podglądach v2 — ECHO-165 bez zmian.
+- Q18 = B: muzyka w każdej scenie E01 poza scenami ciszy kluczowymi dla napięcia: scena 1 (BSL-4), scena 18 od
+  połowy (od wygaszenia przy „Powrót do Marty”), scena 19 (statek widmo). Zastępuje wcześniejsze „NIE” w opisie
+  muzyki dla scen 3, 4, 6, 8, 9, 11, 12, 14, 15, 17 i wstawek T−5, T−1.
+- ODCZYT ORKIESTRATORA: Q18 B to decyzja planu; generowanie dalej wg ECHO-169 (tylko sceny gotowe lub w produkcji).
+  Teraz więc: sceny 3 i 6 (w produkcji) — generuję muzykę, limit 3 000 kredytów ElevenLabs. Cisza Marty w scenie 6
+  (CS-05) leży wewnątrz dialogu, więc wg ECHO-165 muzyka trwa tam na 50%. Pozostałe sceny — dopiero przy ich
+  produkcji. Do sprostowania jednym zdaniem.
