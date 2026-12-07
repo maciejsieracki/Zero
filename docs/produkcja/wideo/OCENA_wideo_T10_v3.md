@@ -20,3 +20,20 @@ Uśmiech w UJ6-02 — bez oceny (decyzja właściciela).
 ## Uwagi (nieblokujące, koszt 0)
 1. Dżingiel: zdjąć rampę wejścia albo skrócić ją do ~20 ms, żeby nie gasić pierwszego uderzenia.
 2. Wymowę „wu-ha-o” i charakter dżingla potwierdzić odsłuchem właściciela. Pomiar wskazuje poprawę, nie zastępuje ucha.
+
+---
+
+## Dodatek: v4 (commit d271639, ECHO-192, dżingiel v2a) — **PASS**
+
+Plik: `media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v4.mp4` (28,47 s, 2,89 MB). Pomiar własny, koszt 0.
+
+| Punkt | Wynik | Pomiar |
+|---|---|---|
+| (1) Obraz = v3 | PASS | 683/683 klatek identycznych bit w bit po dekodowaniu (różnica 0,0). Oceny obrazu, ust, paska i szelestu z v3 obowiązują bez zmian. |
+| (2) Mowa = v3 | PASS | Od 5,2 s różnica v4−v3 = −34,6 dB względem sygnału. Ścieżka bez muzyki to szum kodeka: v4 minus `T10_v3_bez_muzyki` daje −59,9 dB (w v3 −58,9 dB). |
+| (3) Poziom v2a | PASS | Stem zgodny z plikiem v2a (0,95). Wzmocnienie w korpusie 0,5–3,0 s: od −18,79 do −19,00 dB (±0,5 od −18,8). Szczyt stemu −16,02 dBFS przy oczekiwanym liniowo −16,04, więc **bez limitera**. Rampa wejścia 0,5 s jak w v3: pierwsze 0,25 s ok. −11 dB pod korpusem. |
+| (4) Brak nachodzenia | PASS | Wybrzmienie v2a (>−60 dBFS) kończy się na 2,96 s, pierwsze słowo na 5,255 s; odstęp 2,3 s. |
+
+Uwagi:
+- Sam plik `E01_M_wstawkaT10_dzingiel_TV_v2a.mp3` po dekodowaniu ma szczyt +2,76 dBFS (zbyt gorący zapis źródła, możliwe przesterowanie w samym pliku). W miksie po −18,8 dB nie powoduje przesterowania.
+- Uwaga o rampie wejścia (z v3) dotyczy też v4.
