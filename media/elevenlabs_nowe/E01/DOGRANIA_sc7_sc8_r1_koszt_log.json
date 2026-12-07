@@ -1,0 +1,2126 @@
+{
+ "temat": "ZERO-E01-AUDIO-015 runda 1",
+ "limit_kredytow_sesji": 3000,
+ "limit_zakresu_pierwotnego": 600,
+ "endpoint": "POST /v1/text-to-speech/{voice_id}?output_format=mp3_44100_128",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "language_code": "pl",
+ "wywolania": [
+  {
+   "typ": "tts",
+   "id": "E01-S06-006",
+   "proba": 1,
+   "plik": "E01-S06-006_v2_proba1.mp3",
+   "tekst": "[quiet, controlled, factual] Ares cztery milczy od czterdziestu ośmiu godzin. Esa nie ma kontaktu. Z Piotrem też.",
+   "znaki": 113,
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "previous_text": "Co?",
+   "next_text": "Pewnie zakłócenia. Zdarzało się.",
+   "licznik_przed": 49569,
+   "licznik_po": 49569,
+   "koszt_naglowek": 50,
+   "kredyty": 50,
+   "request_id": "AAd2gBaUxJ3G6PSv7SLB"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-006",
+   "plik": "E01-S06-006_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Ares 4 milczy od 48 godzin. ESA nie ma kontaktu. Z Piotrem też.",
+   "slowa": [
+    [
+     "Ares",
+     0.12,
+     0.42
+    ],
+    [
+     "4",
+     0.52,
+     1.0
+    ],
+    [
+     "milczy",
+     1.22,
+     1.54
+    ],
+    [
+     "od",
+     1.6,
+     1.7
+    ],
+    [
+     "48",
+     1.78,
+     2.7
+    ],
+    [
+     "godzin.",
+     2.76,
+     3.14
+    ],
+    [
+     "ESA",
+     3.72,
+     3.96
+    ],
+    [
+     "nie",
+     4.0,
+     4.08
+    ],
+    [
+     "ma",
+     4.12,
+     4.22
+    ],
+    [
+     "kontaktu.",
+     4.26,
+     4.8
+    ],
+    [
+     "Z",
+     5.2,
+     5.22
+    ],
+    [
+     "Piotrem",
+     5.28,
+     5.6
+    ],
+    [
+     "też.",
+     5.7,
+     5.96
+    ]
+   ],
+   "licznik_przed": 49569,
+   "licznik_po": 49569,
+   "koszt_naglowek": 2,
+   "kredyty": 2
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S06-003",
+   "proba": 1,
+   "plik": "E01-S06-003_v2_proba1.mp3",
+   "tekst": "[alert, short, listening] Kiedy?",
+   "znaki": 32,
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "previous_text": "Kowalska, słucham.",
+   "next_text": "Rozumiem. Przekażę dalej.",
+   "licznik_przed": 49621,
+   "licznik_po": 49621,
+   "koszt_naglowek": 14,
+   "kredyty": 14,
+   "request_id": "Fbpt3cGP0x2Wt6UAeG4l"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-003",
+   "plik": "E01-S06-003_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Kiedy?",
+   "slowa": [
+    [
+     "Kiedy?",
+     0.1,
+     0.44
+    ]
+   ],
+   "licznik_przed": 49621,
+   "licznik_po": 49621,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S06-001",
+   "proba": 1,
+   "plik": "E01-S06-001_v2_proba1.mp3",
+   "tekst": "[raised voice across a large room, businesslike, urgent but not alarmed] Marta -- masz pilny na wewnętrznym. Numer trzy.",
+   "znaki": 120,
+   "voice_id": "F4S1QHSHuBfGEaPzx8aN",
+   "previous_text": "Jutro park. Obiecuję.",
+   "next_text": "Kowalska, słucham.",
+   "licznik_przed": 49621,
+   "licznik_po": 49621,
+   "koszt_naglowek": 53,
+   "kredyty": 53,
+   "request_id": "c6FaNEjZtWhMcPYFU1AS"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-001",
+   "plik": "E01-S06-001_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": null,
+   "uwaga": "wywolanie wykonane, wynik utracony: HTTP 429 przy odczycie licznika po wywolaniu; koszt szacowany gornie 2 (jak STT 6,5 s), uzgodnienie z licznikiem konta na koniec sesji",
+   "kredyty": 2
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-001",
+   "plik": "E01-S06-001_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilne na wewnętrznym. Numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.18,
+     0.58
+    ],
+    [
+     "masz",
+     0.9,
+     1.06
+    ],
+    [
+     "pilne",
+     1.14,
+     1.42
+    ],
+    [
+     "na",
+     1.46,
+     1.54
+    ],
+    [
+     "wewnętrznym.",
+     1.56,
+     2.22
+    ],
+    [
+     "Numer",
+     2.98,
+     3.24
+    ],
+    [
+     "trzy.",
+     3.36,
+     3.62
+    ]
+   ],
+   "licznik_przed": 49621,
+   "licznik_po": 49691,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-001-stary",
+   "plik": "E01-S06-001.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilny na wewnętrznym. Numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.18,
+     0.56
+    ],
+    [
+     "masz",
+     0.94,
+     1.14
+    ],
+    [
+     "pilny",
+     1.22,
+     1.52
+    ],
+    [
+     "na",
+     1.56,
+     1.64
+    ],
+    [
+     "wewnętrznym.",
+     1.68,
+     2.3
+    ],
+    [
+     "Numer",
+     2.98,
+     3.24
+    ],
+    [
+     "trzy.",
+     3.36,
+     3.56
+    ]
+   ],
+   "licznik_przed": 49691,
+   "licznik_po": 49691,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S06-001",
+   "proba": 2,
+   "plik": "E01-S06-001_v2_proba2.mp3",
+   "tekst": "[raised voice across a large room, businesslike, urgent but not alarmed] Marta -- masz pilny na wewnętrznym. Numer trzy.",
+   "znaki": 120,
+   "voice_id": "F4S1QHSHuBfGEaPzx8aN",
+   "previous_text": "Jutro park. Obiecuję.",
+   "next_text": "Kowalska, słucham.",
+   "licznik_przed": 49691,
+   "licznik_po": 49691,
+   "koszt_naglowek": 53,
+   "kredyty": 53,
+   "request_id": "nIz77Pm6HveimbIzbTdY"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-001",
+   "plik": "E01-S06-001_v2_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilny na wewnętrznym. Numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.08,
+     0.48
+    ],
+    [
+     "masz",
+     0.82,
+     1.02
+    ],
+    [
+     "pilny",
+     1.12,
+     1.42
+    ],
+    [
+     "na",
+     1.46,
+     1.54
+    ],
+    [
+     "wewnętrznym.",
+     1.56,
+     2.2
+    ],
+    [
+     "Numer",
+     3.06,
+     3.34
+    ],
+    [
+     "trzy.",
+     3.46,
+     3.7
+    ]
+   ],
+   "licznik_przed": 49691,
+   "licznik_po": 49691,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S06-002",
+   "proba": 1,
+   "plik": "E01-S06-002_v2_proba1.mp3",
+   "tekst": "[crisp, professional, picking up the phone] Kowalska, słucham.",
+   "znaki": 62,
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "previous_text": "Marta -- masz pilny na wewnętrznym. Numer trzy.",
+   "next_text": "Kiedy?",
+   "licznik_przed": 49691,
+   "licznik_po": 49691,
+   "koszt_naglowek": 27,
+   "kredyty": 27,
+   "request_id": "VSb1lMmUi13vpaWtU6Sa"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-002",
+   "plik": "E01-S06-002_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Kowalska, słucham.",
+   "slowa": [
+    [
+     "Kowalska,",
+     0.1,
+     0.64
+    ],
+    [
+     "słucham.",
+     0.9,
+     1.3
+    ]
+   ],
+   "licznik_przed": 49691,
+   "licznik_po": 49691,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-012",
+   "proba": 1,
+   "plik": "E01-P2-012_v2_proba1.mp3",
+   "tekst": "[absent-minded, domestic, casual] Vera -- gdzie jest wydruk z serii trzeciej?",
+   "znaki": 77,
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "previous_text": "Wiem. Idę.",
+   "next_text": "Na twoim biurku, pod czerwonym segregatorem.",
+   "licznik_przed": 49691,
+   "licznik_po": 49691,
+   "koszt_naglowek": 34,
+   "kredyty": 34,
+   "request_id": "qONM5VuR8b2weu55kAAY"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-012",
+   "plik": "E01-P2-012_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wera, gdzie jest wydruk z serii trzeciej?",
+   "slowa": [
+    [
+     "Wera,",
+     0.42,
+     0.74
+    ],
+    [
+     "gdzie",
+     1.38,
+     1.58
+    ],
+    [
+     "jest",
+     1.62,
+     1.82
+    ],
+    [
+     "wydruk",
+     1.88,
+     2.22
+    ],
+    [
+     "z",
+     2.28,
+     2.32
+    ],
+    [
+     "serii",
+     2.38,
+     2.6
+    ],
+    [
+     "trzeciej?",
+     2.66,
+     3.06
+    ]
+   ],
+   "licznik_przed": 49808,
+   "licznik_po": 49808,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008",
+   "proba": 1,
+   "plik": "E01-P2-008_v2_proba1.mp3",
+   "tekst": "[quiet, tired pride, understated] Pracowałam nad tym od wielu lat.",
+   "znaki": 66,
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "previous_text": "Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja nie widziałem.",
+   "next_text": "Wiem. Dlatego mówię.",
+   "licznik_przed": 49808,
+   "licznik_po": 49808,
+   "koszt_naglowek": 29,
+   "kredyty": 29,
+   "request_id": "xAQbRTXJpAajVib1Iops"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-008",
+   "plik": "E01-P2-008_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.1,
+     0.7
+    ],
+    [
+     "nad",
+     0.76,
+     0.9
+    ],
+    [
+     "tym",
+     1.0,
+     1.16
+    ],
+    [
+     "od",
+     1.2,
+     1.32
+    ],
+    [
+     "wielu",
+     1.38,
+     1.62
+    ],
+    [
+     "lat.",
+     1.68,
+     1.94
+    ]
+   ],
+   "licznik_przed": 49808,
+   "licznik_po": 49808,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-005",
+   "proba": 1,
+   "plik": "E01-P2-005_v2_proba1.mp3",
+   "tekst": "[thoughtful, warm, building up to something] Wiesz, co jest w tym niezwykłe?",
+   "znaki": 76,
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "previous_text": "-- wbudować drugi filtr. Tak.",
+   "next_text": "Co?",
+   "licznik_przed": 49808,
+   "licznik_po": 49808,
+   "koszt_naglowek": 33,
+   "kredyty": 33,
+   "request_id": "szZWPb2YDfuteFzVceZK"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-005",
+   "plik": "E01-P2-005_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wiesz, co jest w tym niezwykłe?",
+   "slowa": [
+    [
+     "Wiesz,",
+     0.22,
+     0.52
+    ],
+    [
+     "co",
+     0.76,
+     0.86
+    ],
+    [
+     "jest",
+     0.9,
+     1.06
+    ],
+    [
+     "w",
+     1.1,
+     1.12
+    ],
+    [
+     "tym",
+     1.16,
+     1.3
+    ],
+    [
+     "niezwykłe?",
+     1.32,
+     1.92
+    ]
+   ],
+   "licznik_przed": 49872,
+   "licznik_po": 49872,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-013",
+   "proba": 1,
+   "plik": "E01-P2-013_v2_proba1.mp3",
+   "tekst": "[calm, domestic, slightly amused] Na twoim biurku, pod czerwonym segregatorem.",
+   "znaki": 78,
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "previous_text": "Vera -- gdzie jest wydruk z serii trzeciej?",
+   "next_text": "Pod czerwonym. (wstaje, idzie) Już widzę.",
+   "licznik_przed": 49872,
+   "licznik_po": 49872,
+   "koszt_naglowek": 34,
+   "kredyty": 34,
+   "request_id": "HffHf0TZf51e5lPxl5y7"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-013",
+   "plik": "E01-P2-013_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Na twoim biurku, pod czerwonym segregatorem.",
+   "slowa": [
+    [
+     "Na",
+     0.18,
+     0.26
+    ],
+    [
+     "twoim",
+     0.32,
+     0.62
+    ],
+    [
+     "biurku,",
+     0.7,
+     1.12
+    ],
+    [
+     "pod",
+     1.46,
+     1.6
+    ],
+    [
+     "czerwonym",
+     1.66,
+     2.1
+    ],
+    [
+     "segregatorem.",
+     2.18,
+     2.86
+    ]
+   ],
+   "licznik_przed": 49872,
+   "licznik_po": 49872,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-012",
+   "proba": 2,
+   "plik": "E01-P2-012_v2_proba2.mp3",
+   "tekst": "[absent-minded, domestic, casual] Vera -- gdzie jest wydruk z serii trzeciej?",
+   "znaki": 77,
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "previous_text": "Wiem. Idę.",
+   "next_text": "Na twoim biurku, pod czerwonym segregatorem.",
+   "licznik_przed": 49872,
+   "licznik_po": 49872,
+   "koszt_naglowek": 34,
+   "kredyty": 34,
+   "request_id": "VU0hAy9UijA2c9t9stvY"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008",
+   "proba": 2,
+   "plik": "E01-P2-008_v2_proba2.mp3",
+   "tekst": "[quiet, tired pride, understated] Pracowałam nad tym od wielu lat.",
+   "znaki": 66,
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "previous_text": "Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja nie widziałem.",
+   "next_text": "Wiem. Dlatego mówię.",
+   "licznik_przed": 49872,
+   "licznik_po": 49872,
+   "koszt_naglowek": 29,
+   "kredyty": 29,
+   "request_id": "zgJeuBxCLi3eoXimQgJI"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008",
+   "proba": 3,
+   "plik": "E01-P2-008_v2_proba3.mp3",
+   "tekst": "[quiet, tired pride, understated] Pracowałam nad tym od wielu lat.",
+   "znaki": 66,
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 49971,
+   "licznik_po": 49971,
+   "koszt_naglowek": 29,
+   "kredyty": 29,
+   "request_id": "ezKLoybsD6OdnqffWA8g",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-008",
+   "plik": "E01-P2-008_v2_proba3.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.12,
+     0.76
+    ],
+    [
+     "nad",
+     0.82,
+     1.0
+    ],
+    [
+     "tym",
+     1.08,
+     1.34
+    ],
+    [
+     "od",
+     1.64,
+     1.8
+    ],
+    [
+     "wielu",
+     1.84,
+     2.12
+    ],
+    [
+     "lat.",
+     2.16,
+     2.48
+    ]
+   ],
+   "licznik_przed": 49971,
+   "licznik_po": 49971,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-012",
+   "proba": 3,
+   "plik": "E01-P2-012_v2_proba3.mp3",
+   "tekst": "[absent-minded, domestic, casual] Vera -- gdzie jest wydruk z serii trzeciej?",
+   "znaki": 77,
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 49971,
+   "licznik_po": 49971,
+   "koszt_naglowek": 34,
+   "kredyty": 34,
+   "request_id": "nB4yGaZPlrVRDlZ9nIJq",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-012",
+   "plik": "E01-P2-012_v2_proba3.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wiera, gdzie jest wydruk z serii trzeciej?",
+   "slowa": [
+    [
+     "Wiera,",
+     0.26,
+     0.66
+    ],
+    [
+     "gdzie",
+     1.22,
+     1.42
+    ],
+    [
+     "jest",
+     1.46,
+     1.64
+    ],
+    [
+     "wydruk",
+     1.72,
+     2.08
+    ],
+    [
+     "z",
+     2.14,
+     2.18
+    ],
+    [
+     "serii",
+     2.24,
+     2.48
+    ],
+    [
+     "trzeciej?",
+     2.52,
+     2.92
+    ]
+   ],
+   "licznik_przed": 49971,
+   "licznik_po": 50036,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-013",
+   "proba": 2,
+   "plik": "E01-P2-013_v2_proba2.mp3",
+   "tekst": "[calm, domestic, slightly amused] Na twoim biurku, pod czerwonym segregatorem.",
+   "znaki": 78,
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50036,
+   "licznik_po": 50036,
+   "koszt_naglowek": 34,
+   "kredyty": 34,
+   "request_id": "GrVMgMZqqvOt6TQq6GKh",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-013",
+   "plik": "E01-P2-013_v2_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Na twoim biurku, pod czerwonym segregatorem.",
+   "slowa": [
+    [
+     "Na",
+     0.1,
+     0.18
+    ],
+    [
+     "twoim",
+     0.24,
+     0.54
+    ],
+    [
+     "biurku,",
+     0.58,
+     1.04
+    ],
+    [
+     "pod",
+     1.38,
+     1.56
+    ],
+    [
+     "czerwonym",
+     1.6,
+     2.04
+    ],
+    [
+     "segregatorem.",
+     2.12,
+     2.82
+    ]
+   ],
+   "licznik_przed": 50036,
+   "licznik_po": 50036,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-006",
+   "proba": 1,
+   "plik": "E01-P2-006_v2_proba1.mp3",
+   "tekst": "[curious, short] Co?",
+   "znaki": 20,
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "previous_text": "Wiesz, co jest w tym niezwykłe?",
+   "next_text": "Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja nie widziałem.",
+   "licznik_przed": 50036,
+   "licznik_po": 50036,
+   "koszt_naglowek": 9,
+   "kredyty": 9,
+   "request_id": "p0ahfJOc4IrWHb1soacv",
+   "kontekst_prev_next": true
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-006",
+   "plik": "E01-P2-006_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Co?",
+   "slowa": [
+    [
+     "Co?",
+     0.1,
+     0.34
+    ]
+   ],
+   "licznik_przed": 50036,
+   "licznik_po": 50036,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P3-003",
+   "proba": 1,
+   "plik": "E01-P3-003_v2_proba1.mp3",
+   "tekst": "[gentle, perceptive, concerned] Wszystko dobrze?",
+   "znaki": 48,
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "previous_text": "Zupa w garnku. Podgrzej.",
+   "next_text": "Tak.",
+   "licznik_przed": 50036,
+   "licznik_po": 50036,
+   "koszt_naglowek": 21,
+   "kredyty": 21,
+   "request_id": "XHGsMqELHCZuhIAKUhAW",
+   "kontekst_prev_next": true
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P3-003",
+   "plik": "E01-P3-003_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wszystko dobrze?",
+   "slowa": [
+    [
+     "Wszystko",
+     0.12,
+     0.52
+    ],
+    [
+     "dobrze?",
+     0.58,
+     0.96
+    ]
+   ],
+   "licznik_przed": 50036,
+   "licznik_po": 50036,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P3-004",
+   "proba": 1,
+   "plik": "E01-P3-004_v2_proba1.mp3",
+   "tekst": "[flat, guarded, brief] Tak.",
+   "znaki": 27,
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "previous_text": "Wszystko dobrze?",
+   "next_text": "Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.",
+   "licznik_przed": 50036,
+   "licznik_po": 50103,
+   "koszt_naglowek": 12,
+   "kredyty": 12,
+   "request_id": "cMspIqYatYA0NlPjQxcx",
+   "kontekst_prev_next": true
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P3-004",
+   "plik": "E01-P3-004_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Tak.",
+   "slowa": [
+    [
+     "Tak.",
+     0.08,
+     0.38
+    ]
+   ],
+   "licznik_przed": 50103,
+   "licznik_po": 50103,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-006",
+   "proba": 2,
+   "plik": "E01-P2-006_v2_proba2.mp3",
+   "tekst": "[curious, short] Co?",
+   "znaki": 20,
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50103,
+   "licznik_po": 50103,
+   "koszt_naglowek": 9,
+   "kredyty": 9,
+   "request_id": "8QOHh0e5wEXT8gYV85h8",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-006",
+   "plik": "E01-P2-006_v2_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Co? Co?",
+   "slowa": [
+    [
+     "Co?",
+     0.22,
+     0.42
+    ],
+    [
+     "Co?",
+     0.94,
+     1.14
+    ]
+   ],
+   "licznik_przed": 50103,
+   "licznik_po": 50103,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P3-003",
+   "proba": 2,
+   "plik": "E01-P3-003_v2_proba2.mp3",
+   "tekst": "[gentle, perceptive, concerned] Wszystko dobrze?",
+   "znaki": 48,
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50103,
+   "licznik_po": 50103,
+   "koszt_naglowek": 21,
+   "kredyty": 21,
+   "request_id": "GK8FV4bMbUOOt4iKCNSs",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P3-003",
+   "plik": "E01-P3-003_v2_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wszystko dobrze?",
+   "slowa": [
+    [
+     "Wszystko",
+     0.18,
+     0.58
+    ],
+    [
+     "dobrze?",
+     0.64,
+     1.04
+    ]
+   ],
+   "licznik_przed": 50147,
+   "licznik_po": 50147,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P3-004",
+   "proba": 2,
+   "plik": "E01-P3-004_v2_proba2.mp3",
+   "tekst": "[flat, guarded, brief] Tak.",
+   "znaki": 27,
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50147,
+   "licznik_po": 50147,
+   "koszt_naglowek": 12,
+   "kredyty": 12,
+   "request_id": "p0ma6XsBZNDBUisZGHEK",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P3-004",
+   "plik": "E01-P3-004_v2_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Tak.",
+   "slowa": [
+    [
+     "Tak.",
+     0.12,
+     0.4
+    ]
+   ],
+   "licznik_przed": 50147,
+   "licznik_po": 50147,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-006",
+   "proba": 3,
+   "plik": "E01-P2-006_v2_proba3.mp3",
+   "tekst": "[curious, short] Co?",
+   "znaki": 20,
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50147,
+   "licznik_po": 50147,
+   "koszt_naglowek": 9,
+   "kredyty": 9,
+   "request_id": "qsd7bjnH6Bt0JeG8qVBD",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-006",
+   "plik": "E01-P2-006_v2_proba3.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Co?",
+   "slowa": [
+    [
+     "Co?",
+     0.24,
+     0.46
+    ]
+   ],
+   "licznik_przed": 50147,
+   "licznik_po": 50171,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S07-002",
+   "proba": 1,
+   "plik": "E01-S07-002_v2_proba1.mp3",
+   "tekst": "[tense, focused, quiet] Mechanizm?",
+   "znaki": 34,
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50171,
+   "licznik_po": 50171,
+   "koszt_naglowek": 15,
+   "kredyty": 15,
+   "request_id": "v9hg4cjcHlfbiI08CSpX",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S07-002",
+   "plik": "E01-S07-002_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Mechanizm?",
+   "slowa": [
+    [
+     "Mechanizm?",
+     0.3,
+     1.18
+    ]
+   ],
+   "licznik_przed": 50171,
+   "licznik_po": 50171,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S09-005",
+   "proba": 1,
+   "plik": "E01-S09-005_v2_proba1.mp3",
+   "tekst": "[low, honest, steady, no comfort] Nie wiem jeszcze.",
+   "znaki": 51,
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50171,
+   "licznik_po": 50171,
+   "koszt_naglowek": 22,
+   "kredyty": 22,
+   "request_id": "kbBmZ5Xs40UoMoShdJoO",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S09-005",
+   "plik": "E01-S09-005_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Nie wiem jeszcze.",
+   "slowa": [
+    [
+     "Nie",
+     0.32,
+     0.48
+    ],
+    [
+     "wiem",
+     0.54,
+     0.72
+    ],
+    [
+     "jeszcze.",
+     0.78,
+     1.24
+    ]
+   ],
+   "licznik_przed": 50171,
+   "licznik_po": 50171,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S09-008",
+   "proba": 1,
+   "plik": "E01-S09-008_v2_proba1.mp3",
+   "tekst": "[small, startled, short] Co?",
+   "znaki": 28,
+   "voice_id": "AwWFxYalAvioLDuxV9WV",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50171,
+   "licznik_po": 50171,
+   "koszt_naglowek": 12,
+   "kredyty": 12,
+   "request_id": "12OWsGxEMskrzYxBptsH",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S09-008",
+   "plik": "E01-S09-008_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Co?",
+   "slowa": [
+    [
+     "Co?",
+     0.5,
+     0.7
+    ]
+   ],
+   "licznik_przed": 50171,
+   "licznik_po": 50171,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S12-005",
+   "proba": 1,
+   "plik": "E01-S12-005_v2_proba1.mp3",
+   "tekst": "[hoarse, weak, short] Co?",
+   "znaki": 25,
+   "voice_id": "ihTsqWCgsTDbANOCuZD2",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50171,
+   "licznik_po": 50234,
+   "koszt_naglowek": 11,
+   "kredyty": 11,
+   "request_id": "d9h8PWKJmBYQxLT2Num6",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S12-005",
+   "plik": "E01-S12-005_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Co? Co?",
+   "slowa": [
+    [
+     "Co?",
+     0.62,
+     0.84
+    ],
+    [
+     "Co?",
+     1.52,
+     1.78
+    ]
+   ],
+   "licznik_przed": 50234,
+   "licznik_po": 50234,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S07-005",
+   "proba": 1,
+   "plik": "E01-S07-005_v2_proba1.mp3",
+   "tekst": "[official, measured, conclusive, over a video link] Mechanizm wyklucza ewolucję naturalną. wu-ha-o i Interpol prowadzą śledztwo.",
+   "znaki": 128,
+   "voice_id": "4uhvFPkbY1bS6SM5NREF",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50234,
+   "licznik_po": 50234,
+   "koszt_naglowek": 56,
+   "kredyty": 56,
+   "request_id": "3j5eZeX0FhRbag1Q8k5g",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S07-005",
+   "plik": "E01-S07-005_v2_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.",
+   "slowa": [
+    [
+     "Mechanizm",
+     0.16,
+     0.76
+    ],
+    [
+     "wyklucza",
+     0.88,
+     1.4
+    ],
+    [
+     "ewolucję",
+     1.48,
+     1.94
+    ],
+    [
+     "naturalną.",
+     1.98,
+     2.6
+    ],
+    [
+     "WHO",
+     3.1,
+     3.7
+    ],
+    [
+     "i",
+     3.76,
+     3.82
+    ],
+    [
+     "Interpol",
+     3.98,
+     4.5
+    ],
+    [
+     "prowadzą",
+     4.6,
+     4.98
+    ],
+    [
+     "śledztwo.",
+     5.04,
+     5.54
+    ]
+   ],
+   "licznik_przed": 50234,
+   "licznik_po": 50234,
+   "koszt_naglowek": 2,
+   "kredyty": 2
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S12-005",
+   "proba": 2,
+   "plik": "E01-S12-005_v2_proba2.mp3",
+   "tekst": "[hoarse, weak, short] Co?",
+   "znaki": 25,
+   "voice_id": "ihTsqWCgsTDbANOCuZD2",
+   "previous_text": null,
+   "next_text": null,
+   "licznik_przed": 50293,
+   "licznik_po": 50293,
+   "koszt_naglowek": 11,
+   "kredyty": 11,
+   "request_id": "jfO3raseQjJcvDRMx6Wm",
+   "kontekst_prev_next": false
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S12-005",
+   "plik": "E01-S12-005_v2_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Co? Co?",
+   "slowa": [
+    [
+     "Co?",
+     0.32,
+     0.52
+    ],
+    [
+     "Co?",
+     1.24,
+     1.48
+    ]
+   ],
+   "licznik_przed": 50293,
+   "licznik_po": 50293,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S12-005",
+   "proba": 3,
+   "plik": "E01-S12-005_v2_proba3.mp3",
+   "tekst": "[hoarse, weak, short] Co?",
+   "znaki": 25,
+   "voice_id": "ihTsqWCgsTDbANOCuZD2",
+   "previous_text": "Paweł.",
+   "next_text": "Nie rób podsumowania.",
+   "licznik_przed": 50293,
+   "licznik_po": 50293,
+   "koszt_naglowek": 11,
+   "kredyty": 11,
+   "request_id": "Weo5Xb9tjDCZzeM2tb1U",
+   "kontekst_prev_next": true
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S12-005",
+   "plik": "E01-S12-005_v2_proba3.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Co?",
+   "slowa": [
+    [
+     "Co?",
+     0.28,
+     0.52
+    ]
+   ],
+   "licznik_przed": 50293,
+   "licznik_po": 50293,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-006-GOTOWY",
+   "plik": "E01-S06-006_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Ares 4 milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.",
+   "slowa": [
+    [
+     "Ares",
+     0.12,
+     0.42
+    ],
+    [
+     "4",
+     0.52,
+     0.98
+    ],
+    [
+     "milczy",
+     1.24,
+     1.54
+    ],
+    [
+     "od",
+     1.6,
+     1.72
+    ],
+    [
+     "czterdziestu",
+     1.78,
+     2.36
+    ],
+    [
+     "ośmiu",
+     2.42,
+     2.7
+    ],
+    [
+     "godzin.",
+     2.76,
+     3.14
+    ],
+    [
+     "ESA",
+     3.72,
+     3.96
+    ],
+    [
+     "nie",
+     4.0,
+     4.1
+    ],
+    [
+     "ma",
+     4.12,
+     4.22
+    ],
+    [
+     "kontaktu.",
+     4.26,
+     4.8
+    ],
+    [
+     "Z",
+     5.2,
+     5.22
+    ],
+    [
+     "Piotrem",
+     5.28,
+     5.6
+    ],
+    [
+     "też.",
+     5.7,
+     5.96
+    ]
+   ],
+   "licznik_przed": 50317,
+   "licznik_po": 50317,
+   "koszt_naglowek": 2,
+   "kredyty": 2
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-003-GOTOWY",
+   "plik": "E01-S06-003_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Kiedy?",
+   "slowa": [
+    [
+     "Kiedy?",
+     0.1,
+     0.44
+    ]
+   ],
+   "licznik_przed": 50317,
+   "licznik_po": 50317,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-001-GOTOWY",
+   "plik": "E01-S06-001_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilne na wewnętrznym. Numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.08,
+     0.48
+    ],
+    [
+     "masz",
+     0.82,
+     1.02
+    ],
+    [
+     "pilne",
+     1.12,
+     1.42
+    ],
+    [
+     "na",
+     1.46,
+     1.54
+    ],
+    [
+     "wewnętrznym.",
+     1.56,
+     2.2
+    ],
+    [
+     "Numer",
+     3.06,
+     3.34
+    ],
+    [
+     "trzy.",
+     3.46,
+     3.7
+    ]
+   ],
+   "licznik_przed": 50317,
+   "licznik_po": 50317,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-002-GOTOWY",
+   "plik": "E01-S06-002_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Kowalska, słucham.",
+   "slowa": [
+    [
+     "Kowalska,",
+     0.1,
+     0.64
+    ],
+    [
+     "słucham.",
+     0.9,
+     1.3
+    ]
+   ],
+   "licznik_przed": 50317,
+   "licznik_po": 50317,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-005-GOTOWY",
+   "plik": "E01-P2-005_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wiesz, co jest w tym niezwykłe?",
+   "slowa": [
+    [
+     "Wiesz,",
+     0.22,
+     0.52
+    ],
+    [
+     "co",
+     0.76,
+     0.86
+    ],
+    [
+     "jest",
+     0.9,
+     1.06
+    ],
+    [
+     "w",
+     1.1,
+     1.12
+    ],
+    [
+     "tym",
+     1.16,
+     1.3
+    ],
+    [
+     "niezwykłe?",
+     1.32,
+     1.92
+    ]
+   ],
+   "licznik_przed": 50317,
+   "licznik_po": 50317,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-008-GOTOWY",
+   "plik": "E01-P2-008_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.12,
+     0.76
+    ],
+    [
+     "nad",
+     0.82,
+     1.0
+    ],
+    [
+     "tym",
+     1.08,
+     1.34
+    ],
+    [
+     "od",
+     1.64,
+     1.8
+    ],
+    [
+     "wielu",
+     1.84,
+     2.12
+    ],
+    [
+     "lat.",
+     2.16,
+     2.48
+    ]
+   ],
+   "licznik_przed": 50317,
+   "licznik_po": 50317,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-012-GOTOWY",
+   "plik": "E01-P2-012_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wiera, gdzie jest wydruk z serii trzeciej?",
+   "slowa": [
+    [
+     "Wiera,",
+     0.26,
+     0.66
+    ],
+    [
+     "gdzie",
+     1.22,
+     1.42
+    ],
+    [
+     "jest",
+     1.46,
+     1.64
+    ],
+    [
+     "wydruk",
+     1.72,
+     2.08
+    ],
+    [
+     "z",
+     2.14,
+     2.18
+    ],
+    [
+     "serii",
+     2.24,
+     2.48
+    ],
+    [
+     "trzeciej?",
+     2.52,
+     2.92
+    ]
+   ],
+   "licznik_przed": 50317,
+   "licznik_po": 50324,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-013-GOTOWY",
+   "plik": "E01-P2-013_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Na twoim biurku, pod czerwonym segregatorem.",
+   "slowa": [
+    [
+     "Na",
+     0.1,
+     0.18
+    ],
+    [
+     "twoim",
+     0.24,
+     0.54
+    ],
+    [
+     "biurku,",
+     0.58,
+     1.04
+    ],
+    [
+     "pod",
+     1.38,
+     1.56
+    ],
+    [
+     "czerwonym",
+     1.6,
+     2.04
+    ],
+    [
+     "segregatorem.",
+     2.12,
+     2.82
+    ]
+   ],
+   "licznik_przed": 50324,
+   "licznik_po": 50324,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S06-001",
+   "proba": 3,
+   "plik": "E01-S06-001_v2_proba3.mp3",
+   "tekst": "[raised voice across a large room, businesslike, urgent but not alarmed] Marta -- masz pilny na wewnętrznym. Numer trzy.",
+   "znaki": 120,
+   "voice_id": "F4S1QHSHuBfGEaPzx8aN",
+   "previous_text": "Jutro park. Obiecuję.",
+   "next_text": "Kowalska, słucham.",
+   "licznik_przed": 50324,
+   "licznik_po": 50324,
+   "koszt_naglowek": 53,
+   "kredyty": 53,
+   "request_id": "a7Gh88mY3WpERaqi1mMR",
+   "kontekst_prev_next": true
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-001",
+   "plik": "E01-S06-001_v2_proba3.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilny na wewnętrznym. Numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.08,
+     0.46
+    ],
+    [
+     "masz",
+     0.82,
+     1.0
+    ],
+    [
+     "pilny",
+     1.08,
+     1.36
+    ],
+    [
+     "na",
+     1.42,
+     1.48
+    ],
+    [
+     "wewnętrznym.",
+     1.52,
+     2.14
+    ],
+    [
+     "Numer",
+     3.14,
+     3.38
+    ],
+    [
+     "trzy.",
+     3.52,
+     3.74
+    ]
+   ],
+   "licznik_przed": 50324,
+   "licznik_po": 50324,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-001",
+   "plik": "E01-S06-001_v2_proba3.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilne na wewnętrznym. Numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.08,
+     0.46
+    ],
+    [
+     "masz",
+     0.82,
+     1.0
+    ],
+    [
+     "pilne",
+     1.08,
+     1.36
+    ],
+    [
+     "na",
+     1.42,
+     1.48
+    ],
+    [
+     "wewnętrznym.",
+     1.52,
+     2.14
+    ],
+    [
+     "Numer",
+     3.14,
+     3.38
+    ],
+    [
+     "trzy.",
+     3.52,
+     3.74
+    ]
+   ],
+   "licznik_przed": 50324,
+   "licznik_po": 50381,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-001-stary",
+   "plik": "E01-S06-001.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilny na wewnętrznym. Numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.18,
+     0.56
+    ],
+    [
+     "masz",
+     0.94,
+     1.14
+    ],
+    [
+     "pilny",
+     1.22,
+     1.52
+    ],
+    [
+     "na",
+     1.56,
+     1.64
+    ],
+    [
+     "wewnętrznym.",
+     1.68,
+     2.3
+    ],
+    [
+     "Numer",
+     2.98,
+     3.24
+    ],
+    [
+     "trzy.",
+     3.36,
+     3.56
+    ]
+   ],
+   "licznik_przed": 50381,
+   "licznik_po": 50381,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-006-GOTOWY",
+   "plik": "E01-P2-006_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Co?",
+   "slowa": [
+    [
+     "Co?",
+     0.24,
+     0.46
+    ]
+   ],
+   "licznik_przed": 50381,
+   "licznik_po": 50381,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P3-003-GOTOWY",
+   "plik": "E01-P3-003_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wszystko dobrze?",
+   "slowa": [
+    [
+     "Wszystko",
+     0.18,
+     0.58
+    ],
+    [
+     "dobrze?",
+     0.64,
+     1.04
+    ]
+   ],
+   "licznik_przed": 50381,
+   "licznik_po": 50381,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P3-004-GOTOWY",
+   "plik": "E01-P3-004_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Tak.",
+   "slowa": [
+    [
+     "Tak.",
+     0.12,
+     0.4
+    ]
+   ],
+   "licznik_przed": 50381,
+   "licznik_po": 50381,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S07-002-GOTOWY",
+   "plik": "E01-S07-002_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Mechanizm?",
+   "slowa": [
+    [
+     "Mechanizm?",
+     0.3,
+     1.18
+    ]
+   ],
+   "licznik_przed": 50381,
+   "licznik_po": 50381,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S09-005-GOTOWY",
+   "plik": "E01-S09-005_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Nie wiem jeszcze.",
+   "slowa": [
+    [
+     "Nie",
+     0.32,
+     0.48
+    ],
+    [
+     "wiem",
+     0.54,
+     0.72
+    ],
+    [
+     "jeszcze.",
+     0.78,
+     1.24
+    ]
+   ],
+   "licznik_przed": 50381,
+   "licznik_po": 50381,
+   "koszt_naglowek": 1,
+   "kredyty": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S09-008-GOTOWY",
+   "plik": "E01-S09-008_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Co?",
+   "slowa": [
+    [
+     "Co?",
+     0.5,
+     0.7
+    ]
+   ],
+   "licznik_przed": 50387,
+   "licznik_po": 50387,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S12-005-GOTOWY",
+   "plik": "E01-S12-005_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Co?",
+   "slowa": [
+    [
+     "Co?",
+     0.32,
+     0.54
+    ]
+   ],
+   "licznik_przed": 50387,
+   "licznik_po": 50387,
+   "koszt_naglowek": 0,
+   "kredyty": 0
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S07-005-GOTOWY",
+   "plik": "E01-S07-005_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.",
+   "slowa": [
+    [
+     "Mechanizm",
+     0.16,
+     0.76
+    ],
+    [
+     "wyklucza",
+     0.88,
+     1.4
+    ],
+    [
+     "ewolucję",
+     1.48,
+     1.94
+    ],
+    [
+     "naturalną.",
+     1.98,
+     2.6
+    ],
+    [
+     "WHO",
+     3.1,
+     3.7
+    ],
+    [
+     "i",
+     3.76,
+     3.82
+    ],
+    [
+     "Interpol",
+     3.98,
+     4.5
+    ],
+    [
+     "prowadzą",
+     4.6,
+     4.98
+    ],
+    [
+     "śledztwo.",
+     5.04,
+     5.54
+    ]
+   ],
+   "licznik_przed": 50387,
+   "licznik_po": 50387,
+   "koszt_naglowek": 2,
+   "kredyty": 2
+  }
+ ],
+ "razem_kredytow": 803,
+ "uzgodnienie_licznika": {
+  "licznik_konta_start": 49569,
+  "licznik_konta_koniec": 50387,
+  "roznica_licznika": 818,
+  "suma_naglowkow_character_cost": 803,
+  "uwaga": "licznik konta aktualizuje sie z opoznieniem; koszt pojedynczych wywolan = naglowek character-cost; jedno STT (E01-S06-001 proba1) bez naglowka (HTTP 429 przy odczycie licznika) wpisane jako 2. Koszt sesji przyjety = wieksza wartosc: 818 kredytow."
+ },
+ "kredyty_sesji_przyjete": 818,
+ "kredyty_zakres_pierwotny_ECHO203": 466,
+ "wybor": {
+  "E01-S06-006": "proba1",
+  "E01-S06-003": "proba1",
+  "E01-S06-001": "proba2",
+  "E01-S06-002": "proba1",
+  "E01-P2-005": "proba1",
+  "E01-P2-008": "proba3 (bez previous/next_text)",
+  "E01-P2-012": "proba3 (bez previous/next_text)",
+  "E01-P2-013": "proba2 (bez previous/next_text)",
+  "E01-P2-006": "proba3 (bez kontekstu)",
+  "E01-P3-003": "proba2 (bez kontekstu)",
+  "E01-P3-004": "proba2 (bez kontekstu)",
+  "E01-S07-002": "proba1 (bez kontekstu)",
+  "E01-S09-005": "proba1 (bez kontekstu)",
+  "E01-S09-008": "proba1 (bez kontekstu)",
+  "E01-S07-005": "proba1 (bez kontekstu)",
+  "E01-S12-005": "z proby2 (bez kontekstu): proba2 = \"Co? Co?\", przycieta do 1,00 s w ciszy miedzy slowami (pierwsze \"Co?\" wybrzmiewa do -80 dBFS przy 0,87 s), zanik 20 ms na ciszy, MP3 128k"
+ }
+}
