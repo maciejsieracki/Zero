@@ -95,7 +95,7 @@ Tekst audiobooka **odtwarza scenariusz bez rozstrzygania**. Ponizsze miejsca sa 
 11. **Statek widmo, osiem dni po zerze (E01-29).** Ludzie na pokladzie nie zyja od co najmniej osmiu dni, a opis mowi "jakby przysnal".
 12. **Stan wyjatkowy (E01-28).** Kwestia premiera "Oglaszam stan wyjatkowy" zostaje bez zmian; podstawa prawna nie byla weryfikowana.
 13. **Zakonczenie odcinka (E01-04, N-03).** Odcinek nie konczy sie na dniu zero: po montazu jest jeszcze scena pietnasta (osiem dni po zerze). W samym montazu dwa razy pada "Czarny ekran", co w odbiorze dzwiekowym brzmi jak dwa konce.
-14. **Rok akcji (E01-26).** Scenariusz nie podaje roku; napisy przeszlosci sa liczone wzgledem teraźniejszosci ("czterdziesci lat wczesniej", "okolo jedenastu lat po przyjezdzie").
+14. **Rok akcji (E01-26).** Scenariusz nie podaje roku; napisy przeszlosci sa liczone wzgledem teraźniejszosci ("czterdziesci lat wczesniej", "okolo jedenastu lat po przyjezdzie"). (ECHO-150, 2026-12-07: napis "czterdziesci lat wczesniej" usuniety — blok przeszlosci pierwszy zaczyna sie bez napisu.)
 
 ## 5. Uwagi techniczne
 

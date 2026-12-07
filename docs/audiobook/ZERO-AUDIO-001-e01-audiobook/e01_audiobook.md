@@ -6,7 +6,9 @@ Zero. Serial. Odcinek pierwszy: Adam. Autor koncepcji: Maciej Sieracki.
 
 Warszawa z zewnątrz. Słońce stoi jeszcze nisko i kładzie na kamienicach gęste, złote światło. Tramwaj sunie Nowym Światem, zgrzyta na łuku i jedzie dalej. Ludzie idą z kawami na wynos. Przejeżdżają rowery. Psy ciągną na smyczach swoich ludzi. Mężczyźni i kobiety idą razem. Przy stolikach ktoś się śmieje. Zwykły ranek. Świat, który działa.
 
-Przed budynkiem uczelni, na niskim murku, siedzą Karolina i Michał. On ma na sobie sweter, jasnożółty, z nadrukiem dinozaura w okularach. Karolina patrzy na ten sweter dłuższą chwilę.
+Przed budynkiem uczelni, na niskim murku, siedzą Karolina i Michał. Siedzą przytuleni. Michał obejmuje ją ramieniem, a ona wtula się w jego bok, głowę opiera o jego ramię, dłoń kładzie mu płasko na piersi. On ma na sobie sweter, jasnożółty, z naszywką dinozaura w okularach. Patrzą na siebie ciepło.
+
+Wciąż w objęciu, Karolina opuszkami palców delikatnie gładzi sweter tuż obok dinozaura. Powoli, czule, jakby sprawdzała, czy ten dinozaur naprawdę istnieje. Dopiero potem pyta. Cała rozmowa toczy się w objęciu, spokojnie, bez pośpiechu.
 
 — Skąd ty w ogóle masz takie rzeczy.
 
@@ -18,9 +20,9 @@ Michał wzrusza ramionami. Bez wstydu, bez tłumaczenia się.
 
 — A mi przynosi do teraz, bo mama mówi, że jestem grzeczny.
 
-Karolina śmieje się głośno. Michał śmieje się razem z nią i bierze jej rękę. Zwykła, młoda, prosta chwila. Nic się nie zapowiada.
+Karolina śmieje się cicho, przez uśmiech, przymyka oczy. Michał też, ciszej, chwilę po niej, i bierze ją za rękę. Zwykła, młoda, prosta chwila. Nic się nie zapowiada.
 
-Telefon Karoliny wibruje. Patrzy na ekran.
+Na murku, tuż obok Karoliny, wibruje telefon. Ekran się rozświetla. Karolina wysuwa się z objęcia, sięga po telefon i patrzy na ekran.
 
 — Moja mama.
 
@@ -38,7 +40,7 @@ W słuchawce głos Marty. Słychać, że jest w pośpiechu.
 
 — Tak, tak, dobrze, to do wieczora.
 
-Rozłączenie. Karolina chowa telefon. Michał wstaje i podaje jej rękę.
+Rozłączenie. Karolina chowa telefon. Michał wstaje z murka i podaje jej rękę.
 
 — No to co, kawa po wykładzie?
 
@@ -46,7 +48,7 @@ Rozłączenie. Karolina chowa telefon. Michał wstaje i podaje jej rękę.
 
 Idą razem w stronę budynku. Karolina odwraca się jeszcze raz, patrzy na jego sweter i znowu się śmieje. On rozkłada ręce.
 
-Murek zostaje pusty. Światło na nim trwa, ciepłe i spokojne. Świat trwa.
+Przy torach zatrzymują się, bo jedzie tramwaj. Stoją obok siebie, trzymają się za ręce i czekają. Gdy tylko tył tramwaju ich minie, ruszają i przechodzą przez tory na drugą stronę ulicy. Światło trwa, ciepłe i spokojne. Świat trwa.
 
 ## Scena druga. Centrum dyspozytorskie Polskich Sieci Elektroenergetycznych w Warszawie, to samo rano.
 
@@ -86,7 +88,7 @@ Normalna środa. Marta wraca do swoich monitorów.
 
 ## Blok przeszłości pierwszy. Warszawa, lata wcześniej. Scena pe jeden. Wydział biologii Uniwersytetu Warszawskiego. Vera ma dwadzieścia cztery lata.
 
-Barwa się zmienia. Jest chłodniejsza niż dzisiejsza Warszawa. W rogu obrazu pojawia się dyskretny napis: Warszawa, czterdzieści lat wcześniej.
+Barwa się zmienia. Jest chłodniejsza niż dzisiejsza Warszawa. Żadnego napisu, żadnej daty. Nie wiadomo jeszcze, gdzie i kiedy jesteśmy.
 
 Korytarz wydziału. Vera ma dwadzieścia cztery lata. Jasna, z nieśmiałą pewnością siebie kogoś, kto jest mądry i o tym wie, ale jest w nowym miejscu. Na plecach duży plecak, w ręce mapa kampusu. Zatrzymuje przechodzącą studentkę i pyta po polsku, z silnym akcentem.
 
@@ -128,7 +130,7 @@ Dąbrowski patrzy na nią.
 
 — Po polsku mówisz dobrze jak na pierwsze tygodnie.
 
-— Uczyłam się rok przed przyjazdem. Słowniki, kursy. Wiedziałam, że tu jadę.
+— Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.
 
 Dąbrowski kiwa głową. W jego twarzy nie ma oceny. Jest raczej zainteresowanie.
 

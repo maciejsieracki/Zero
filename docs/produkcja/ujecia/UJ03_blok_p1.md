@@ -79,7 +79,7 @@ Podstawa kontroli pelnosci. Kolumna "Ujecie" wskazuje, gdzie pozycja trafia w se
 | Z01 | 181-182 | Naglowek: `SCENA P1  [CZAS: ok. 4 min]` / `INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO -- PRZESZŁOŚĆ` (miejsce i pora: przeszlosc) | UJ3-01 |
 | Z02 | 183 | `(VERA MA 24 LATA)` | UJ3-01 |
 | Z03 | 185 | "Barwa cieplejsza niż Oslo Very, chłodniejsza niż dzisiejsza Warszawa." | UJ3-01 (wskazowka barwy dla calej sekwencji) |
-| Z04 | 186 | "Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."" | UJ3-01 |
+| Z04 | 186 | "Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."" [ECHO-150: napis usunięty, w filmie brak] | UJ3-01 |
 | Z05 | 188 | "Korytarz wydziału." | UJ3-01 |
 | Z06 | 188-189 | "Vera -- 24 lata, jasna, nieśmiała pewność siebie / kogoś, kto jest mądry i wie o tym, ale jest w nowym miejscu." | UJ3-01, UJ3-02 |
 | Z07 | 190 | "Duży plecak, mapa kampusu w ręce" | UJ3-01 |
@@ -377,7 +377,7 @@ Zapis w UJ03: wejscie wg kolejnosci SCEN (Scena 2 -> P1) = BRAK W ZRODLACH. PROP
 
 Zapis w UJ03: wyjscie UJ3-20 wg kolejnosci SCEN (P1 -> Scena 3) = BRAK W ZRODLACH. PROPOZYCJE (wybor: Q-04): PTO-A SMASH CUT na Scene 3 (jak PRZ L24-L27; kontrast ciepla i chlodu z SCEN L261-L262); PTO-B CUT TO (jak PRZ L39-L42); PTO-C DISSOLVE (jak PRZ L31-L35, w kierunku od mlodej Very do laboratorium w Oslo). Czas: 0 s dla CUT i SMASH CUT; dla DISSOLVE czas BRAK DANYCH (liczony w pliku Sceny 3). PROPOZYCJA dzwieku: szum wentylacji gabinetu urywa sie na ostatniej klatce UJ3-20, a szum wentylacji laboratorium wchodzi od pierwszej klatki Sceny 3 (SCEN L263), bez mostu muzycznego; ewentualny temat przeszlosci wg Q-07 gasnie przed ciecieciem. Gdy obowiazuje kolejnosc PRZ (P1 -> Scena 4), wyjscie = CUT TO z PRZ L39-L42.
 
-### 5.3 Napis "WARSZAWA. 40 LAT WCZEŚNIEJ."
+### 5.3 Napis "WARSZAWA. 40 LAT WCZEŚNIEJ." [ECHO-150: napis usunięty, w filmie brak]
 
 | zrodlo | co mowi |
 |---|---|
@@ -454,7 +454,7 @@ Przy kazdej: dwa cytaty z lokalizacja i skutek dla podzialu. W tabeli sek. 3 uzy
 - **Q-02 (kolejnosc na poczatku odcinka).** A) obowiazuje scenariusz: Scena 2 -> P1 -> Scena 3; B) obowiazuje PRZ i NOTA: Scena 2 -> Scena 3 -> P1 (zmiana kanonu kolejnosci); C) inna kolejnosc wskazana przez wlasciciela (AN3 Q9).
 - **Q-03 (przejscie wejsciowe, jesli A w Q-02; RZ-17).** A) PTW-A CUT twardy; B) PTW-B DISSOLVE jak PRZ L31-L35; C) PTW-C CUT z wyraznym przesunieciem temperatury barwnej.
 - **Q-04 (przejscie wyjsciowe, jesli A w Q-02).** A) PTO-A SMASH CUT na Scene 3; B) PTO-B CUT TO jak PRZ L39-L42; C) PTO-C DISSOLVE.
-- **Q-05 (napis "WARSZAWA. 40 LAT WCZEŚNIEJ.").** A) w montazu, po polsku, zgodnie z SCEN L186; B) w klipie, po polsku; C) w klipie, po angielsku jak BEAT L3 (AN3 Q14).
+- **Q-05 (napis "WARSZAWA. 40 LAT WCZEŚNIEJ." [ECHO-150: napis usunięty, w filmie brak]).** A) w montazu, po polsku, zgodnie z SCEN L186; B) w klipie, po polsku; C) w klipie, po angielsku jak BEAT L3 (AN3 Q14).
 - **Q-06 (akcent Very, RZ-03).** A) silny (SCEN L193, L52); B) lekki (SCEN L190); C) inny stopien podany przez wlasciciela.
 - **Q-07 (muzyka w P1, RZ-06).** A) brak muzyki w klipach, a delikatny temat przeszlosci (piano lub smyczki, DZW L21) dolozony w montazu; B) brak muzyki w calej sekwencji (BEAT L16); C) inna regula wlasciciela.
 - **Q-08 (kamera, RZ-07).** A) reczna, spokojna (OPIS L46); B) statyczna z lekkimi przesunieciami (ROZP); C) stabilna w UJ3-01 i UJ3-20, reczna w dialogu.

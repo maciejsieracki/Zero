@@ -283,7 +283,7 @@ Rachunek: teraźniejszość 3,5 + 1,5 + 2,5 + 3 + 2 + 2 + 3 + 1,5 + 3 + 2,5 + 3,
 
 | Blok | Tytuł bloku (SC) | Napis ekranowy (SC) | Wiek Very (SC) | Czas (min) |
 |---|---|---|---|---|
-| P1 | `SC L177` `BLOK PRZESZŁOŚCI (1) -- WARSZAWA, LATA WCZEŚNIEJ` | `SC L186` `Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."` | `SC L183` `(VERA MA 24 LATA)` | 4 |
+| P1 | `SC L177` `BLOK PRZESZŁOŚCI (1) -- WARSZAWA, LATA WCZEŚNIEJ` | `SC L186` `Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."` [ECHO-150: napis usunięty, w filmie brak] | `SC L183` `(VERA MA 24 LATA)` | 4 |
 | P2 | `SC L423` `BLOK PRZESZŁOŚCI (2) -- WARSZAWA, KILKA LAT PO PRZYJEŹDZIE` | `SC L431` `Napis: "WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE."` | `SC L429` `(VERA MA OKOŁO 35 LAT)` | 4 |
 | P3 | `SC L607` `BLOK PRZESZŁOŚCI (3) -- WARSZAWA, ZDRADA` | `SC L615` `Napis: "WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE."` | `SC L613` `(VERA MA OKOŁO 49 LAT)` | 5 |
 | P4 | `SC L861` `BLOK PRZESZŁOŚCI (4) -- KRADZIEŻ BADAŃ` | `SC L869` `Napis: "OSLO. DWA LATA PO WYJEŹDZIE Z WARSZAWY."` | `SC L867` `(VERA MA OKOŁO 52 LATA)` | 3,5 |
@@ -343,7 +343,7 @@ W kolumnie „Kolejność w pliku” podano numer segmentu z 3.1; różnica wzgl
 
 | Blok | Vera (SC) | Dąbrowski (SC / wyliczenie) | Aga (SC) | Napis (SC) | Zdarzenia kanoniczne (SC) | Co poprzedza blok w pliku SC | Wyzwalacz wg noty produkcyjnej (rz.4) |
 |---|---|---|---|---|---|---|---|
-| P1 | `SC L183` `(VERA MA 24 LATA)` | `SC L204` `Otwiera MAREK DĄBROWSKI -- 30 lat, nieogolony, w za dużej bluzie,` | nie występuje (BRAK DANYCH w SC) | `SC L186` `Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."` | przyjazd na stypendium doktoranckie (`SC L212`); `SC L218` `Doktorem. Jeszcze nie profesorem. Wejdź.`; projekt: `SC L225` `Twój projekt doktorski -- chromosom Y, mechanizmy` | S2 (po `SC L173` `Normalna środa. Marta wraca do swoich monitorów.`) | `ARCH-01 L37` `- P1 (Vera 24 lata) — wywołany przez scenę 3: widzimy Oslo Verę w laboratorium → cofamy się do początku` — kolejność inna niż w SC (RK-05) |
+| P1 | `SC L183` `(VERA MA 24 LATA)` | `SC L204` `Otwiera MAREK DĄBROWSKI -- 30 lat, nieogolony, w za dużej bluzie,` | nie występuje (BRAK DANYCH w SC) | `SC L186` `Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."` [ECHO-150: napis usunięty, w filmie brak] | przyjazd na stypendium doktoranckie (`SC L212`); `SC L218` `Doktorem. Jeszcze nie profesorem. Wejdź.`; projekt: `SC L225` `Twój projekt doktorski -- chromosom Y, mechanizmy` | S2 (po `SC L173` `Normalna środa. Marta wraca do swoich monitorów.`) | `ARCH-01 L37` `- P1 (Vera 24 lata) — wywołany przez scenę 3: widzimy Oslo Verę w laboratorium → cofamy się do początku` — kolejność inna niż w SC (RK-05) |
 | P2 | `SC L429` `(VERA MA OKOŁO 35 LAT)` | wiek: BRAK DANYCH w SC (z różnicy 40 lat ok. 41 wg beatów — `AN3 R-06`, materiał rz.4) | `SC L511` `Z pokoju: AGA (mała, może 4-5 lat) wybiega do kuchni.` | `SC L431` `Napis: "WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE."` | wspólna praca przy tablicy; `SC L447` `Masz rację. Diabeł tkwi w wariancie rs1799945.`; kuchnia, dziecko: `SC L514` `Mamma! Pappa powiedział, że możemy jutro do parku!` | S5 | `ARCH-01 L38` `- P2 (Vera 28 lat) — wywołany przez scenę 5: Marta mówi o Piotrze → scena o Verze i Marku razem` (stary wiek; SC: ok. 35) |
 | P3 | `SC L613` `(VERA MA OKOŁO 49 LAT)` | wiek: BRAK DANYCH w SC (ok. 55 wg beatów — `AN3 R-06`) | `SC L636` `Vera siedzi przy stole. Aga (19 lat) właśnie wróciła --` | `SC L615` `Napis: "WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE."` | Vera widzi Marka z doktorantką (`SC L622`); `SC L676` `Wiem o Kaśce.`; wyjazd: `SC L721` `Jest projekt w Oslo. Dostałam finansowanie.` | W-7 | `ARCH-01 L39` `- P3 (Vera 46 lat) — wywołany przez scenę 8: Vera patrzy na publikację Marka → cofamy się do odkrycia zdrady` (stary wiek; wyzwalacz S8 leży **po** P3 w SC — `AN3 R-58`) |
 | P4 | `SC L867` `(VERA MA OKOŁO 52 LATA)` | w kadrze nie występuje; autor artykułu: `SC L879` `Autor: prof. Marek Dąbrowski, Uniwersytet Warszawski.` | nie występuje (BRAK DANYCH w SC) | `SC L869` `Napis: "OSLO. DWA LATA PO WYJEŹDZIE Z WARSZAWY."` | przypis: `SC L889` `"Dane wstępne: V. Strand (materiały niepublikowane)."`; `SC L901` `Moje.`; tablica: `SC L919` `Jedno słowo: "Adam."` | W-5 | `ARCH-01 L40` `- P4 (Vera 52 lata) — wywołany przez scenę 8: Vera chowa wydruk → cofamy się do momentu kradzieży i narodzin "Adama"` |
@@ -353,7 +353,7 @@ W kolumnie „Kolejność w pliku” podano numer segmentu z 3.1; różnica wzgl
 | Pozycja | Wartość | Skąd |
 |---|---|---|
 | Vera dziś (T-14) | 64 lata | `SC L37` `64 lata. Norweska wirusolog. Mówi po polsku z akcentem.` |
-| Vera w P1 | 24 lata = 64 − 40 | `SC L186` `40 LAT WCZEŚNIEJ` (zgodne) |
+| Vera w P1 | 24 lata = 64 − 40 | `SC L186` `40 LAT WCZEŚNIEJ` [ECHO-150: napis usunięty, w filmie brak] (zgodne) |
 | Vera w P2 | ok. 35 lat = 24 + 11 | `SC L431` `OK. 11 LAT PO PRZYJEŹDZIE` (zgodne) |
 | Vera w P3 | ok. 49 lat = 24 + 25 | `SC L615` `OK. 25 LAT PO PRZYJEŹDZIE` (zgodne) |
 | Vera w P4 | ok. 52 lata; 2 lata po wyjeździe z Warszawy | `SC L869` (zgodne z wyjazdem ok. 49–50 lat: `SC L704` `Cięcie. Kilka tygodni później.` w P3) |
@@ -495,7 +495,7 @@ Szczegóły napisów T i P i ich realizacji: `A02_przewodnik_wizualny.md` (rytm 
 
 | ID | Tekst (dosłownie z SC) | Segment | Typ | Źródło |
 |---|---|---|---|---|
-| TE-01 | `"WARSZAWA. 40 LAT WCZEŚNIEJ."` | P1 | napis w rogu | `SC L186` `Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."` |
+| TE-01 | `"WARSZAWA. 40 LAT WCZEŚNIEJ."` [ECHO-150: napis usunięty, w filmie brak] | P1 | napis w rogu | `SC L186` `Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."` |
 | TE-02 | `T MINUS 14 DNI` | S3 | napis | `SC L289` `Napis: T MINUS 14 DNI` |
 | TE-03 | `"WHO -- POSIEDZENIE KRYZYSOWE."` | W-10 | pasek TV | `SC L364` `Pasek na dole: "WHO -- POSIEDZENIE KRYZYSOWE."` |
 | TE-04 | `"Karolina"` | S5 | wyświetlacz telefonu | `SC L383` `Telefon na biurku. Wyświetlacz: "Karolina"` |

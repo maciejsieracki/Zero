@@ -104,8 +104,10 @@ wstawka T−5 -> SCENA 13 przeszłość (dawniej blok P4) -> SCENA 14 (T−5;
 dawniej 10) -> SCENA 15 (T−4; dawniej 11) -> SCENA 16 (T−1; dawniej 12) ->
 wstawka T−1 -> SCENA 17 (T0; dawniej 13) -> SCENA 18 Zero Day (T0; dawniej
 14) -> SCENA 19 statek widmo (T+8; dawniej 15).
-Bloki przeszłości: napisy liczone od teraźniejszości
-(40, 29, 15 i 12 lat wcześniej).
+Bloki przeszłości: napisy liczone od teraźniejszości (29, 15 i 12 lat
+wcześniej). Blok 1 (scena 5, ok. 40 lat przed teraźniejszością) -- BEZ
+napisu na ekranie: scena zaczyna się tajemniczo, bez informacji o czasie
+i miejscu (właściciel 2026-12-07, ECHO-150).
 Foldery robocze, karty i oznaczenia ujęć (UJ…) mają DAWNE numery --
 przejście nowy <-> dawny numer: docs/produkcja/NUMERACJA_SCEN_E01.md (ECHO-123).
 ZASADA (właściciel 2026-12-06, ECHO-111): przy rozbieżności prawdą jest
@@ -649,7 +651,8 @@ ECHO-110 -- obowiązuje od najbliższego generowania.)
 
 
 ---
-BLOK PRZESZŁOŚCI (1) -- WARSZAWA, 40 LAT WCZEŚNIEJ
+BLOK PRZESZŁOŚCI (1) -- WARSZAWA, ok. 40 lat przed teraźniejszością
+(bez napisu na ekranie -- ECHO-150)
 ---
 
 
@@ -658,7 +661,7 @@ INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO -- PRZESZŁOŚĆ
 (VERA MA 24 LATA)
 
   Barwa cieplejsza niż Oslo Very, chłodniejsza niż dzisiejsza Warszawa.
-  Napis dyskretny w rogu: "WARSZAWA. 40 LAT WCZEŚNIEJ."
+  Bez napisu czasu i miejsca (ECHO-150).
 
 Korytarz wydziału. Vera -- 24 lata, jasna, nieśmiała pewność siebie
 kogoś, kto jest mądry i wie o tym, ale jest w nowym miejscu.
@@ -814,8 +817,6 @@ z Polski (kanon od ECHO-147).
   sceny (ECHO-143): fotel na kółkach, plecak, szuranie drewnianego
   fotelika, siadanie, dosunięcie, zeszyt, kartki, pióro na 3%
   pierwotnej głośności.
-  DO_DECYZJI: napis "WARSZAWA. 40 LAT WCZEŚNIEJ." nie jest dodany
-  w montażu sceny 5 ani w złożeniu 00-05 -- dodać czy pominąć?
 
 
 SCENA 6  [dawniej: SCENA 5]  [CZAS: ok. 2 min]
