@@ -3,10 +3,12 @@
 na czarnym pasku). Uzycie (z katalogu media/scena5): python3 klatki/zbuduj_arkusz_S6.py [v2]
 (v2: aktualne wersje - _v2 gdy istnieje, dopisek v2 w podpisie; zapis S6_klatki_do_akceptacji_v2.jpg)
 (v3: najnowsza wersja - _v3, potem _v2, potem bez dopisku; zapis S6_klatki_do_akceptacji_v3.jpg; ECHO-158)
-(v4: najnowsza wersja do _v4, numer wersji w kazdym podpisie, v1 = bez dopisku; zapis S6_klatki_do_akceptacji_v4.jpg; ECHO-160)"""
+(v4: najnowsza wersja do _v4, numer wersji w kazdym podpisie, v1 = bez dopisku; zapis S6_klatki_do_akceptacji_v4.jpg; ECHO-160)
+(v5: jak v4, zapis S6_klatki_do_akceptacji_v5.jpg; ECHO-164 Q01)"""
 from PIL import Image, ImageDraw, ImageFont
 import os, sys
-V4 = 'v4' in sys.argv[1:]
+V5 = 'v5' in sys.argv[1:]
+V4 = 'v4' in sys.argv[1:] or V5
 V3 = 'v3' in sys.argv[1:]
 V2 = 'v2' in sys.argv[1:] or V3
 K = 'klatki/'
@@ -47,6 +49,6 @@ for n, (f, t) in enumerate(L):
         s.paste(Image.open(p).convert('RGB').resize((W, H), Image.LANCZOS), (x, y + BAR))
     d.rectangle([x, y, x + W, y + BAR], fill='black')
     d.text((x + 14, y + 12), t, font=FONT, fill='white')
-OUT = K + ('S6_klatki_do_akceptacji_v4.jpg' if V4 else 'S6_klatki_do_akceptacji_v3.jpg' if V3 else 'S6_klatki_do_akceptacji_v2.jpg' if V2 else 'S6_klatki_do_akceptacji.jpg')
+OUT = K + ('S6_klatki_do_akceptacji_v5.jpg' if V5 else 'S6_klatki_do_akceptacji_v4.jpg' if V4 else 'S6_klatki_do_akceptacji_v3.jpg' if V3 else 'S6_klatki_do_akceptacji_v2.jpg' if V2 else 'S6_klatki_do_akceptacji.jpg')
 s.save(OUT, quality=88)
 print('zapisano', OUT, s.size)

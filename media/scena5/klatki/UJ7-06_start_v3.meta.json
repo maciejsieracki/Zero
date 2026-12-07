@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: remove the STANDING man in the light shirt behind the monitors to the left of Marta (his head and torso above the row of monitors); in his place show the blurred window light and one operator SEATED at a desk, head at the same height as the other seated operators nearby. Any other person in the background whose head is higher than the seated operators is also SEATED at a desk. Nobody stands or walks. Everything else pixel-identical: Marta, her pose, face, expression, hand and the phone at her ear, the chair, the desk, the monitors, the single desk landline telephone, the single big wall screen at the far left, the framing and the light. No readable text. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-06_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

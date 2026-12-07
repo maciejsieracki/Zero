@@ -10,7 +10,9 @@ MODEL = 'dola-seedream-5-5-261028'
 # runda 1: limit 1,00 USD (wydano 0,60); runda poprawek v2 (ECHO-155): limit 0,60 USD -> lacznie 1,20 USD
 # runda v3 (ECHO-158): 3 klatki (UJ7-04, UJ7-14, UJ7-12) x 0,04 = 0,12 USD; wydano 1,08 -> limit lacznie 1,20 USD (ECHO-158)
 # runda v4 pelna sala (ECHO-160): 13 klatek x 0,04 = 0,52 USD; wydano 1,20 -> limit lacznie 1,72 USD (ECHO-160)
-USD_ZA_OBRAZ, LIMIT_USD = 0.04, 1.72
+# ECHO-164 Q01: ponowne wygenerowanie 3 NIEUDANYCH klatek pelnej sali (UJ7-05, UJ7-06, UJ7-09-10) x 0,04 = 0,12 USD;
+# wydano 1,72; zgoda maks. 0,16 -> limit lacznie 1,88 USD (ECHO-164 Q01)
+USD_ZA_OBRAZ, LIMIT_USD = 0.04, 1.88
 LOG = 'klatki/S6_koszt_log.json'
 P, M, K = '../referencje/postacie/', '../referencje/miejsca/', 'klatki/'
 SALA_POP = M + 'M02_PSE_SALA_PL_popoludnie.jpg'
@@ -340,6 +342,36 @@ J.update({
  'UJ7-13_start_v3': _bg('UJ7-13_start_v2.jpg', 'The smartphone in her hand and her hands stay exactly as they are. '),
  'UJ7-15_start_v3': _bg('UJ7-15_start_v2.jpg', 'The beige phone in her hands, the headset and black phone on the desk stay '
    'exactly as they are. '),
+})
+
+# ===== RUNDA ECHO-164 Q01: OCENA_klatek_S6_runda4_pelna_sala.md - tylko 3 NIEUDANE =====
+J.update({
+ 'UJ7-05_start_v4': ([_st('UJ7-05_start_v2.jpg'), GEST], '1708x960',
+   'Edit ONLY the background of the FIRST image: every desk visible in the room behind her is occupied by ' + OPER + ', all '
+   'seated, facing their monitors, calmly working, softly out of focus (shallow depth of field); no empty chairs at visible '
+   'desks in the background. Use the SECOND input image only as a reference for how full the room is (density of people), '
+   'not for the composition. Keep EXACTLY the same as in the FIRST image: the CLOSE-UP framing from the shoulders up (her head '
+   'and shoulders fill the right half of the frame, the top of her head near the top edge), the camera angle and distance, '
+   'her face, hair with the low loose bun clearly visible at the back of her head, her dark graphite jacket, the light. She '
+   'holds the black smartphone in her RIGHT hand against her RIGHT ear, the SCREEN faces her cheek, only her fingers and the '
+   'back of the phone are visible; her mouth and the near cheek are fully visible. Expression: warm and calm, a faint gentle '
+   'closed-mouth half-smile beginning in her eyes, mouth closed. Exactly ONE monitor of hers in the bottom-left foreground (as '
+   'in the first image); at most ONE desk landline telephone, only right next to that monitor if it is in frame; NO second '
+   'telephone, NO other device in the bottom-left corner. ' + ZAK + 'EXACTLY ONE person in the foreground. ' + ANIME),
+ 'UJ7-06_start_v3': ([_st('UJ7-06_start_v2.jpg')], '1708x960',
+   'Edit the image: remove the STANDING man in the light shirt behind the monitors to the left of Marta (his head and torso '
+   'above the row of monitors); in his place show the blurred window light and one operator SEATED at a desk, head at the '
+   'same height as the other seated operators nearby. Any other person in the background whose head is higher than the seated '
+   'operators is also SEATED at a desk. Nobody stands or walks. Everything else pixel-identical: Marta, her pose, face, '
+   'expression, hand and the phone at her ear, the chair, the desk, the monitors, the single desk landline telephone, the '
+   'single big wall screen at the far left, the framing and the light. No readable text. ' + ANIME),
+ 'UJ7-09-10_start_v4': ([_st('UJ7-09-10_start_v2.jpg'), GEST], '1708x960',
+   'Edit ONLY the background of the FIRST image: keep Marta, her face, expression, eyes, hair, jacket, her hand, fingers and '
+   'the phone at her ear pixel-identical, the same extreme close-up framing, front view, the same light. The background stays '
+   'COMPLETELY OUT OF FOCUS with very strong bokeh: only soft blurred silhouettes of several SEATED people at blurred desks and '
+   'monitors (the room is full, use the SECOND image only as a reference for how many people) and the soft warm light of the '
+   'large windows. No recognisable faces, no headsets, no sharp edges in the background. NO green map, NO map shape, NO wall '
+   'screen visible at all, no readable screen. Nobody standing or walking. Mouth closed. No readable text. ' + ANIME),
 })
 
 def wydane():

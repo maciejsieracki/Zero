@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit ONLY the background of the FIRST image: every desk visible in the room behind her is occupied by a different seated control-room operator working at the monitors (wearing a headset or holding a desk phone receiver; varied men and women of different ages, short or light-coloured hair or grey hair, muted office clothes: light shirts, pale blouses, grey or beige sweaters, NOT a dark graphite zip-up jacket, NO dark low bun), all seated, facing their monitors, calmly working, softly out of focus (shallow depth of field); no empty chairs at visible desks in the background. Use the SECOND input image only as a reference for how full the room is (density of people), not for the composition. Keep EXACTLY the same as in the FIRST image: the CLOSE-UP framing from the shoulders up (her head and shoulders fill the right half of the frame, the top of her head near the top edge), the camera angle and distance, her face, hair with the low loose bun clearly visible at the back of her head, her dark graphite jacket, the light. She holds the black smartphone in her RIGHT hand against her RIGHT ear, the SCREEN faces her cheek, only her fingers and the back of the phone are visible; her mouth and the near cheek are fully visible. Expression: warm and calm, a faint gentle closed-mouth half-smile beginning in her eyes, mouth closed. Exactly ONE monitor of hers in the bottom-left foreground (as in the first image); at most ONE desk landline telephone, only right next to that monitor if it is in frame; NO second telephone, NO other device in the bottom-left corner. Nobody standing or walking, nobody close to the camera, nobody in front of Marta or overlapping her; no one in the background resembles her. Exactly ONE big wall screen with the green map of Poland, only at the far LEFT of the frame (if visible); any glass door stays CLOSED with nobody in the doorway; exactly ONE desk landline telephone on her desk, next to the right monitor (if her desk is visible). No readable text, letters or numbers anywhere. EXACTLY ONE person in the foreground. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/odrzucone/UJ7-05_start_v2.jpg",
+  "klatki/UJ7-01_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
