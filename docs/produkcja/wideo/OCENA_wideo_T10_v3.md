@@ -68,3 +68,20 @@ Plik: `media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v6.mp4` (608 
 | (3) Wyciszenie końca | PASS-WITH-NOTES | Audio = v5 do ~24,9 s, potem wyciszenie do −78 dB na 25,32 s. Szczyt szelestu odłożenia (25,16 s) zachowany: −40,3 dB wobec −39,0 w v5, czyli −1,3 dB; wybrzmienie 25,20–25,24 s cichsze o 5–8 dB. Szelest nie jest ucięty w połowie, ale wyciszenie zaczyna się ok. 0,25 s przed nim. Do rozważenia start wyciszenia ok. 25,2 s (koszt 0). Nieblokujące. |
 | (4) Mowa, usta, dżingiel | PASS | Audio 0–24,9 s: v6−v5 = −62,8 dB względem sygnału, czyli identyczne (dżingiel v2a z rampą 20 ms i mowa jak v5). Obraz 0–401 i treść 402–607 jak w v5, więc synchronizacja ust bez zmian. |
 | (5) Klatki 0–401 | PASS | Średnia różnica v6−v5 0,05/255 (maks. 0,61), PSNR ~93 dB: praktycznie identyczne. |
+
+---
+
+## Dodatek 4: v7 (commit ecdaff5, ECHO-195: krótsze UJ6-01, oś −44 klatki) — **PASS**
+
+Plik: `media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v7.mp4` (564 klatki, 23,500 s, 2,57 MB). Pomiar własny, koszt 0.
+
+| Punkt | Wynik | Pomiar |
+|---|---|---|
+| (1) Przesunięcie | PASS | Obraz: v7[i] = v6[i+44] dla i ≥ 70. Średnia różnica 0,61/255 przy przesunięciu 44 klatek; przy 43 i 45 klatkach różnica wyraźnie większa (1,63 i 3,05). Klatki 0–69 = v6 (maks. 0,75). Cięcia: 70 (2,917 s), 358 (14,917 s), 519 (21,625 s); w v6 były na 114, 402 i 563, czyli −44. Mowa: każda z 4 fraz dokładnie −1,8330 s względem v6 (zgodność 0,97–0,99). Tło studia nie jest przesunięte, tylko leci ciągle od 0 s; dlatego v7−v6 po przesunięciu daje −1 dB. Nieistotne, bo to jednorodny szum. |
+| (2) Cięcie UJ6-01→02 | PASS | Ostatnie 12 klatek UJ6-01 praktycznie nieruchome (różnice 0,01–0,02/255): brak ruchu wstecz, mrugnięć i ruchu włosów. Cięcie czyste, bez klatki pośredniej i zacięcia. |
+| (3) Dżingiel | PASS | 0–2,75 s audio identyczne z v6 (dżingiel v2a −18,8 dB, rampa 20 ms). Wyciszenie 2,80–2,90 s przypada tam, gdzie dżingiel w miksie ma już −74…−78 dBFS, ok. 30 dB pod tłem (−45 dB): nie ucina słyszalnego ogona. Poziom miksu 2,6–3,2 s = v6. Nie nachodzi na mowę. |
+| (4) Pierwsze słowo, usta | PASS | Mowa od 3,422 s, czyli 0,505 s po cięciu. Usta otwierają się 3,4 s (Δ ≈ −0,02 s). Obraz i mowa przesunięte o tę samą wartość, więc pozostałe Δ jak w v3–v6. |
+| (5) Pasek WHO | PASS | Ostatnia klatka z paskiem 357, pierwsza bez paska 358, czyli dokładnie na cięciu do UJ6-03. |
+| (6) Szelest końcowy | PASS | Podniesienie kartki 22,12–22,55 s i odłożenie (szczyt 23,325 s) mają ten sam poziom w paśmie >3 kHz co v6. Wyciszenie 23,37–23,50 s zaczyna się po szczycie odłożenia; ogon zachowany lepiej niż w v6. Koniec pliku bez trzasku: ostatnie próbki ~1e-6, maks. skok w ostatnich 0,2 s 0,012. |
+
+Uwaga z Dodatku 3 (wyciszenie tła przed szelestem) jest załatwiona.
