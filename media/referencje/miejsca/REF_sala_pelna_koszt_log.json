@@ -100,5 +100,29 @@
   "proba": 1,
   "czas": "2026-12-07 17:06:40",
   "usd": 0.043
+ },
+ {
+  "id": "M02_PSE_SALA_widok_N",
+  "proba": 1,
+  "czas": "2026-12-07 17:07:25",
+  "usd": 0.043
+ },
+ {
+  "id": "M02_PSE_SALA_widok_E",
+  "proba": 1,
+  "czas": "2026-12-07 17:07:54",
+  "usd": 0.043
+ },
+ {
+  "id": "M02_PSE_SALA_widok_S",
+  "proba": 1,
+  "czas": "2026-12-07 17:08:17",
+  "usd": 0.043
+ },
+ {
+  "id": "M02_PSE_SALA_widok_W",
+  "proba": 1,
+  "czas": "2026-12-07 17:08:44",
+  "usd": 0.043
  }
 ]
