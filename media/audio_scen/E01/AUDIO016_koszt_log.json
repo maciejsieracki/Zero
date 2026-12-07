@@ -1266,6 +1266,8 @@
   }
  ],
  "razem_naglowki": 1061,
- "licznik_konta_ostatni": 51445,
- "razem_z_licznika": 1054
+ "licznik_konta_ostatni": 51452,
+ "razem_z_licznika": 1061,
+ "licznik_konta_koniec_rundy1": 51452,
+ "uwaga_runda2": "P8 audytu: dopisany koncowy odczyt licznika rundy 1 (51452, odczyt po ostatnim STT; licznik aktualizuje sie z opoznieniem). Razem runda 1: 1061 z licznika = 1061 z naglowkow. Runda 2: osobny log AUDIO016_r2_koszt_log.json."
 }

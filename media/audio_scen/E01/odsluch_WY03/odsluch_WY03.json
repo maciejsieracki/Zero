@@ -1,0 +1,40 @@
+{
+ "cel": "WY-03: odsluch fragmentow ze skrotami przez wlasciciela (audyt P10)",
+ "fragmenty": [
+  {
+   "plik": "E01-P2-001_XY_XX_stare_v1.mp3",
+   "zrodlo": "media/elevenlabs_nowe/E01/E01-P2-001.mp3",
+   "od_s": 5.7,
+   "do_s": 8.6,
+   "opis": "stare nagranie (tekst literami XY/XX) - uzyte w v1"
+  },
+  {
+   "plik": "E01-P2-001_XY_XX_nowe_v3.mp3",
+   "zrodlo": "media/audio_scen/E01/nagrania/E01-P2-001_v3.mp3",
+   "od_s": 5.5,
+   "do_s": 8.4,
+   "opis": "nowe: zapis fonetyczny \"iks igrek\", \"iks iks\" - uzyte w v2"
+  },
+  {
+   "plik": "E01-S06-006_ESA_stare_v2.mp3",
+   "zrodlo": "media/elevenlabs_nowe/E01/E01-S06-006_v2.mp3",
+   "od_s": 3.0,
+   "do_s": 4.9,
+   "opis": "v2 (zapis \"Esa\") - uzyte w v1"
+  },
+  {
+   "plik": "E01-S06-006_ESA_nowe_v3.mp3",
+   "zrodlo": "media/audio_scen/E01/nagrania/E01-S06-006_v3.mp3",
+   "od_s": 2.9,
+   "do_s": 4.9,
+   "opis": "v3 (zapis \"Esa\") - uzyte w v2"
+  },
+  {
+   "plik": "E01-S06-006_ESA_wariant_literowany.mp3",
+   "zrodlo": "media/audio_scen/E01/nagrania/E01-S06-006_v3lit_proba1.mp3",
+   "od_s": 3.1,
+   "do_s": 5.0,
+   "opis": "wariant do decyzji WY-02: \"E-es-a\" (nie w miksie)"
+  }
+ ]
+}

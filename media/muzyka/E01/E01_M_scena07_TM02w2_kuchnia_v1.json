@@ -1,0 +1,27 @@
+{
+ "plik": "E01_M_scena07_TM02w2_kuchnia_v1.mp3",
+ "prompt": "Key: A minor, strictly in A minor throughout, tonic A, no modulation, no transposition. Instrumental chamber underscore, 52 seconds. Solo acoustic piano, close and fairly dry, short natural room reverb, the same piano sound as before. The same simple five-note motif in A minor (A, C, E, D, C), a little warmer and lighter: an ordinary evening at home, tender everyday domestic warmth with a faint shadow. Tempo about 60 BPM, rubato, lots of space. Structure: 0-3 s soft entry with a single low A; the motif is heard twice, each time followed by long pauses with only a soft sustained low chord, very sparse and quiet, leaving space for dialogue; 44-52 s a single note decaying into silence. Pianissimo, no crescendo, no strings, no orchestra, no percussion, no synths. No vocals, no humming, no spoken words.",
+ "endpoint": "POST /v1/music",
+ "zadana_dlugosc_ms": 52000,
+ "parametry": {
+  "force_instrumental": true,
+  "output_format": "mp3_44100_192",
+  "model": "domyslny API (bez parametru)"
+ },
+ "temat": "ZERO-E01-AUDIO-016 runda 2",
+ "decyzja": "ECHO-202/205 + audyt P6 (decyzja 9 analizy sc. 7: kuchnia)",
+ "licznik_przed": 51951,
+ "koszt_naglowek": null,
+ "status": "TYMCZASOWA (do decyzji 9)",
+ "licznik_po_odczyt_opozniony": 51951,
+ "kredyty_z_licznika": 715,
+ "kredyty_pomiar": "licznik konta 51951 (po TTS/STT rundy 2) -> 52666 (pierwszy odczyt po generacji, bez innych wywolan pomiedzy)",
+ "kontrola": {
+  "dlugosc_s": 52.06,
+  "LUFS": -15.1,
+  "true_peak_dBTP": -1.3,
+  "ostatni_dzwiek_powyzej_-60dBFS_s": 49.91,
+  "klasy_wysokosci_top4": "E:0.35 B:0.23 C:0.17 A:0.14 (a-moll, jak v2 laboratorium: E, C, A)",
+  "uzycie": "scena 7 wariant A: od ciecia laboratorium->kuchnia (95,917 s sceny) 0-51,88 s pliku; poziom jak reszta (-23,3 / -18,8 dB)"
+ }
+}

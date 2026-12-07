@@ -1,0 +1,886 @@
+{
+ "temat": "ZERO-E01-AUDIO-016 runda 2 (poprawki po audycie FAIL)",
+ "limit_kredytow": 1500,
+ "licznik_konta_start": 51452,
+ "wywolania": [
+  {
+   "typ": "tts",
+   "id": "E01-P2-001",
+   "proba": 1,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-001_v3_proba1.mp3",
+   "tekst": "[focused, confident, thinking aloud] Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny -- zadziała na iks igrek, ale też na część iks iks z anomalią chromosomową.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 51452,
+   "licznik_po": 51452,
+   "koszt_naglowek": 83,
+   "request_id": "3uHl9OX7SMQ6HRpHLt0Q"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-001",
+   "proba": 2,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-001_v3_proba2.mp3",
+   "tekst": "[focused, confident, thinking aloud] Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny -- zadziała na iks igrek, ale też na część iks iks z anomalią chromosomową.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 51452,
+   "licznik_po": 51452,
+   "koszt_naglowek": 83,
+   "request_id": "I0538DRhSKG3GvUahInu"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-001",
+   "proba": 3,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-001_v3_proba3.mp3",
+   "tekst": "[focused, confident, thinking aloud] Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny -- zadziała na iks igrek, ale też na część iks iks z anomalią chromosomową.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 51452,
+   "licznik_po": 51452,
+   "koszt_naglowek": 83,
+   "request_id": "7gucbd1d5Nzer47L1O3u"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S06-006",
+   "proba": 1,
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-006_v3_proba1.mp3",
+   "tekst": "[quiet, controlled, factual] Ares cztery milczy od czterdziestu ośmiu godzin. Esa nie ma kontaktu. Z Piotrem też.",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "model": "eleven_v4",
+   "licznik_przed": 51452,
+   "licznik_po": 51701,
+   "koszt_naglowek": 50,
+   "request_id": "f7xch52JPBOoIH4wmPRO"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S06-006",
+   "proba": 2,
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-006_v3_proba2.mp3",
+   "tekst": "[quiet, controlled, factual] Ares cztery milczy od czterdziestu ośmiu godzin. Esa nie ma kontaktu. Z Piotrem też.",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "model": "eleven_v4",
+   "licznik_przed": 51701,
+   "licznik_po": 51701,
+   "koszt_naglowek": 50,
+   "request_id": "k6jZEUfhaH5l0Rs4uBIl"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S06-006x",
+   "proba": 1,
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-006_v3lit_proba1.mp3",
+   "tekst": "[quiet, controlled, factual] Ares cztery milczy od czterdziestu ośmiu godzin. E-es-a nie ma kontaktu. Z Piotrem też.",
+   "voice_id": "ldzFbnOs5w23MLcNBXQx",
+   "model": "eleven_v4",
+   "licznik_przed": 51701,
+   "licznik_po": 51701,
+   "koszt_naglowek": 51,
+   "request_id": "VaxWxSMSkr0rDuYmp0EC"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008",
+   "proba": 1,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v4_proba1.mp3",
+   "tekst": "[calm, sincere, soft-spoken] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 51701,
+   "licznik_po": 51701,
+   "koszt_naglowek": 27,
+   "request_id": "3gvkAU9k3qgUyK5lkhuU"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008",
+   "proba": 2,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v4_proba2.mp3",
+   "tekst": "[calm, sincere, soft-spoken] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 51701,
+   "licznik_po": 51701,
+   "koszt_naglowek": 27,
+   "request_id": "ud7ysNkjRXovorEoO3Se"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008",
+   "proba": 3,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v4_proba3.mp3",
+   "tekst": "[calm, sincere, soft-spoken] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 51701,
+   "licznik_po": 51701,
+   "koszt_naglowek": 27,
+   "request_id": "fj3ON1TqEntVhIp1sM2z"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-001",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-001_v3_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny. Zadziała na XY, ale też na część XX z anomalią chromosomową.",
+   "slowa": [
+    [
+     "Tu",
+     0.12,
+     0.22
+    ],
+    [
+     "jest",
+     0.26,
+     0.46
+    ],
+    [
+     "problem.",
+     0.52,
+     0.92
+    ],
+    [
+     "Wektor",
+     1.48,
+     1.76
+    ],
+    [
+     "przy",
+     1.84,
+     1.96
+    ],
+    [
+     "tej",
+     2.0,
+     2.1
+    ],
+    [
+     "sekwencji",
+     2.16,
+     2.68
+    ],
+    [
+     "nie",
+     2.82,
+     2.94
+    ],
+    [
+     "jest",
+     2.98,
+     3.16
+    ],
+    [
+     "wystarczająco",
+     3.18,
+     3.88
+    ],
+    [
+     "selektywny.",
+     3.96,
+     4.58
+    ],
+    [
+     "Zadziała",
+     5.02,
+     5.36
+    ],
+    [
+     "na",
+     5.4,
+     5.52
+    ],
+    [
+     "XY,",
+     5.74,
+     6.28
+    ],
+    [
+     "ale",
+     6.48,
+     6.62
+    ],
+    [
+     "też",
+     6.66,
+     6.8
+    ],
+    [
+     "na",
+     6.84,
+     6.9
+    ],
+    [
+     "część",
+     6.96,
+     7.36
+    ],
+    [
+     "XX",
+     7.42,
+     8.06
+    ],
+    [
+     "z",
+     8.16,
+     8.22
+    ],
+    [
+     "anomalią",
+     8.3,
+     8.78
+    ],
+    [
+     "chromosomową.",
+     8.8,
+     9.54
+    ]
+   ],
+   "licznik_przed": 51933,
+   "licznik_po": 51933,
+   "koszt_naglowek": 3
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-001",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-001_v3_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny. Zadziała na XY, ale też na część XX z anomalią chromosomową.",
+   "slowa": [
+    [
+     "Tu",
+     0.06,
+     0.18
+    ],
+    [
+     "jest",
+     0.22,
+     0.44
+    ],
+    [
+     "problem.",
+     0.52,
+     0.94
+    ],
+    [
+     "Wektor",
+     1.48,
+     1.78
+    ],
+    [
+     "przy",
+     1.84,
+     1.96
+    ],
+    [
+     "tej",
+     2.0,
+     2.1
+    ],
+    [
+     "sekwencji",
+     2.16,
+     2.68
+    ],
+    [
+     "nie",
+     2.8,
+     2.94
+    ],
+    [
+     "jest",
+     2.98,
+     3.16
+    ],
+    [
+     "wystarczająco",
+     3.2,
+     3.88
+    ],
+    [
+     "selektywny.",
+     3.94,
+     4.6
+    ],
+    [
+     "Zadziała",
+     5.06,
+     5.38
+    ],
+    [
+     "na",
+     5.42,
+     5.54
+    ],
+    [
+     "XY,",
+     5.76,
+     6.34
+    ],
+    [
+     "ale",
+     6.56,
+     6.68
+    ],
+    [
+     "też",
+     6.74,
+     6.88
+    ],
+    [
+     "na",
+     6.92,
+     6.98
+    ],
+    [
+     "część",
+     7.04,
+     7.44
+    ],
+    [
+     "XX",
+     7.5,
+     8.14
+    ],
+    [
+     "z",
+     8.24,
+     8.3
+    ],
+    [
+     "anomalią",
+     8.36,
+     8.82
+    ],
+    [
+     "chromosomową.",
+     8.86,
+     9.64
+    ]
+   ],
+   "licznik_przed": 51933,
+   "licznik_po": 51933,
+   "koszt_naglowek": 3
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-001",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-001_v3_proba3.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny. Zadziała na XY, ale też na część XX z anomalią chromosomową.",
+   "slowa": [
+    [
+     "Tu",
+     0.1,
+     0.2
+    ],
+    [
+     "jest",
+     0.26,
+     0.48
+    ],
+    [
+     "problem.",
+     0.54,
+     0.96
+    ],
+    [
+     "Wektor",
+     1.46,
+     1.78
+    ],
+    [
+     "przy",
+     1.86,
+     1.96
+    ],
+    [
+     "tej",
+     2.0,
+     2.1
+    ],
+    [
+     "sekwencji",
+     2.14,
+     2.66
+    ],
+    [
+     "nie",
+     2.78,
+     2.92
+    ],
+    [
+     "jest",
+     2.96,
+     3.14
+    ],
+    [
+     "wystarczająco",
+     3.18,
+     3.84
+    ],
+    [
+     "selektywny.",
+     3.92,
+     4.56
+    ],
+    [
+     "Zadziała",
+     5.02,
+     5.36
+    ],
+    [
+     "na",
+     5.4,
+     5.52
+    ],
+    [
+     "XY,",
+     5.74,
+     6.3
+    ],
+    [
+     "ale",
+     6.5,
+     6.64
+    ],
+    [
+     "też",
+     6.68,
+     6.82
+    ],
+    [
+     "na",
+     6.86,
+     6.94
+    ],
+    [
+     "część",
+     7.0,
+     7.38
+    ],
+    [
+     "XX",
+     7.44,
+     8.12
+    ],
+    [
+     "z",
+     8.18,
+     8.24
+    ],
+    [
+     "anomalią",
+     8.3,
+     8.76
+    ],
+    [
+     "chromosomową.",
+     8.8,
+     9.54
+    ]
+   ],
+   "licznik_przed": 51933,
+   "licznik_po": 51933,
+   "koszt_naglowek": 3
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-006",
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-006_v3_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Ares 4 milczy od 48 godzin. ESA nie ma kontaktu. Z Piotrem też.",
+   "slowa": [
+    [
+     "Ares",
+     0.1,
+     0.38
+    ],
+    [
+     "4",
+     0.5,
+     0.98
+    ],
+    [
+     "milczy",
+     1.32,
+     1.66
+    ],
+    [
+     "od",
+     1.7,
+     1.82
+    ],
+    [
+     "48",
+     1.9,
+     2.82
+    ],
+    [
+     "godzin.",
+     2.88,
+     3.26
+    ],
+    [
+     "ESA",
+     3.94,
+     4.18
+    ],
+    [
+     "nie",
+     4.22,
+     4.32
+    ],
+    [
+     "ma",
+     4.36,
+     4.44
+    ],
+    [
+     "kontaktu.",
+     4.48,
+     5.06
+    ],
+    [
+     "Z",
+     5.46,
+     5.48
+    ],
+    [
+     "Piotrem",
+     5.54,
+     5.86
+    ],
+    [
+     "też.",
+     5.94,
+     6.22
+    ]
+   ],
+   "licznik_przed": 51933,
+   "licznik_po": 51933,
+   "koszt_naglowek": 2
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-006",
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-006_v3_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Ares 4 milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.",
+   "slowa": [
+    [
+     "Ares",
+     0.1,
+     0.38
+    ],
+    [
+     "4",
+     0.5,
+     0.98
+    ],
+    [
+     "milczy",
+     1.16,
+     1.5
+    ],
+    [
+     "od",
+     1.56,
+     1.68
+    ],
+    [
+     "czterdziestu",
+     1.74,
+     2.3
+    ],
+    [
+     "ośmiu",
+     2.38,
+     2.64
+    ],
+    [
+     "godzin.",
+     2.7,
+     3.1
+    ],
+    [
+     "ESA",
+     3.64,
+     3.94
+    ],
+    [
+     "nie",
+     3.98,
+     4.08
+    ],
+    [
+     "ma",
+     4.12,
+     4.22
+    ],
+    [
+     "kontaktu.",
+     4.26,
+     4.8
+    ],
+    [
+     "Z",
+     5.2,
+     5.24
+    ],
+    [
+     "Piotrem",
+     5.3,
+     5.62
+    ],
+    [
+     "też.",
+     5.68,
+     5.96
+    ]
+   ],
+   "licznik_przed": 51933,
+   "licznik_po": 51933,
+   "koszt_naglowek": 2
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-006",
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-006_v3lit_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Ares cztery milczy od czterdziestu ośmiu godzin. E-esa nie ma kontaktu. Z Piotrem też.",
+   "slowa": [
+    [
+     "Ares",
+     0.1,
+     0.4
+    ],
+    [
+     "cztery",
+     0.5,
+     0.96
+    ],
+    [
+     "milczy",
+     1.3,
+     1.64
+    ],
+    [
+     "od",
+     1.68,
+     1.8
+    ],
+    [
+     "czterdziestu",
+     1.88,
+     2.42
+    ],
+    [
+     "ośmiu",
+     2.5,
+     2.76
+    ],
+    [
+     "godzin.",
+     2.8,
+     3.18
+    ],
+    [
+     "E-esa",
+     3.9,
+     4.1
+    ],
+    [
+     "nie",
+     4.14,
+     4.22
+    ],
+    [
+     "ma",
+     4.26,
+     4.34
+    ],
+    [
+     "kontaktu.",
+     4.38,
+     4.9
+    ],
+    [
+     "Z",
+     5.36,
+     5.4
+    ],
+    [
+     "Piotrem",
+     5.46,
+     5.78
+    ],
+    [
+     "też.",
+     5.84,
+     6.12
+    ]
+   ],
+   "licznik_przed": 51933,
+   "licznik_po": 51933,
+   "koszt_naglowek": 2
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-008",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v4_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.1,
+     0.7
+    ],
+    [
+     "nad",
+     0.76,
+     0.94
+    ],
+    [
+     "tym",
+     1.02,
+     1.26
+    ],
+    [
+     "od",
+     1.64,
+     1.8
+    ],
+    [
+     "wielu",
+     1.84,
+     2.12
+    ],
+    [
+     "lat.",
+     2.18,
+     2.48
+    ]
+   ],
+   "licznik_przed": 51933,
+   "licznik_po": 51949,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-008",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v4_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.1,
+     0.7
+    ],
+    [
+     "nad",
+     0.76,
+     0.94
+    ],
+    [
+     "tym",
+     1.02,
+     1.26
+    ],
+    [
+     "od",
+     1.44,
+     1.58
+    ],
+    [
+     "wielu",
+     1.64,
+     1.92
+    ],
+    [
+     "lat.",
+     1.96,
+     2.26
+    ]
+   ],
+   "licznik_przed": 51949,
+   "licznik_po": 51949,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-008",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v4_proba3.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.12,
+     0.74
+    ],
+    [
+     "nad",
+     0.78,
+     0.96
+    ],
+    [
+     "tym",
+     1.04,
+     1.28
+    ],
+    [
+     "od",
+     1.52,
+     1.66
+    ],
+    [
+     "wielu",
+     1.72,
+     1.98
+    ],
+    [
+     "lat.",
+     2.04,
+     2.34
+    ]
+   ],
+   "licznik_przed": 51949,
+   "licznik_po": 51949,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "music",
+   "plik": "E01_M_scena07_TM02w2_kuchnia_v1.mp3",
+   "prompt": "Key: A minor, strictly in A minor throughout, tonic A, no modulation, no transposition. Instrumental chamber underscore, 52 seconds. Solo acoustic piano, close and fairly dry, short natural room reverb, the same piano sound as before. The same simple five-note motif in A minor (A, C, E, D, C), a little warmer and lighter: an ordinary evening at home, tender everyday domestic warmth with a faint shadow. Tempo about 60 BPM, rubato, lots of space. Structure: 0-3 s soft entry with a single low A; the motif is heard twice, each time followed by long pauses with only a soft sustained low chord, very sparse and quiet, leaving space for dialogue; 44-52 s a single note decaying into silence. Pianissimo, no crescendo, no strings, no orchestra, no percussion, no synths. No vocals, no humming, no spoken words.",
+   "endpoint": "POST /v1/music",
+   "zadana_dlugosc_ms": 52000,
+   "parametry": {
+    "force_instrumental": true,
+    "output_format": "mp3_44100_192",
+    "model": "domyslny API (bez parametru)"
+   },
+   "temat": "ZERO-E01-AUDIO-016 runda 2",
+   "decyzja": "ECHO-202/205 + audyt P6 (decyzja 9 analizy sc. 7: kuchnia)",
+   "licznik_przed": 51951,
+   "licznik_po": 51951,
+   "koszt_naglowek": null,
+   "status": "TYMCZASOWA (do decyzji 9)"
+  }
+ ],
+ "razem_naglowki": 499,
+ "licznik_konta_ostatni": 52666,
+ "razem_z_licznika": 1214,
+ "licznik_konta_koniec_rundy2": 52666,
+ "uwaga": "Muzyka (E01_M_scena07_TM02w2_kuchnia_v1) bez naglowka kosztu: 715 kredytow z licznika (51951 -> 52666). Runda 2 razem 1214 <= 1500; runda 1 + 2 = 1061 + 1214 = 2275 <= 3000.",
+ "wybor_prob": {
+  "E01-P2-001": "proba 1 -> nagrania/E01-P2-001_v3.mp3 (STT 3/3 zgodne; najkrotsza mowa 9,41 s)",
+  "E01-S06-006": "proba 2 -> nagrania/E01-S06-006_v3.mp3 (STT \"czterdziestu osmiu\" slownie; 5,93 s jak v2; bez oddechu na koncu)",
+  "E01-S06-006 literowany": "proba 1 (E-es-a) - tylko do decyzji WY-02, nie w miksie",
+  "E01-P2-008": "proby v4 1-3: ramki F0 < 130 Hz 19,1 / 19,4 / 35,9 % (v3: 15,1 %) - zadna <= 10 %; zostaje _v3, do odsluchu"
+ }
+}
