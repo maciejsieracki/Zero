@@ -1,0 +1,22 @@
+{
+ "opis": "zmiekczenie ostrosci dodanego operatora za monitorami (rozmycie 2,2 px)",
+ "maska": [
+  [
+   1262,
+   322
+  ],
+  [
+   1380,
+   322
+  ],
+  [
+   1380,
+   404
+  ],
+  [
+   1262,
+   404
+  ]
+ ],
+ "poza_maska_max_roznica": 0
+}

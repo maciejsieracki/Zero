@@ -1,0 +1,118 @@
+{
+ "baza": "UJ7-01_start_v2.jpg",
+ "format": "PNG",
+ "latki": [
+  {
+   "latka": "UJ7-01-rzad3",
+   "wynik": "UJ7-01-rzad3_p2.png",
+   "wycinek": [
+    712,
+    470,
+    892,
+    570
+   ],
+   "maski": [
+    [
+     760,
+     480,
+     836,
+     537
+    ]
+   ],
+   "sasiedztwo": [
+    700,
+    480,
+    900,
+    540
+   ],
+   "rozmycie_px": 1,
+   "prompt": "In the CENTRE of this image there is an empty dark office chair back with nobody on it, between two seated men in grey shirts. Put a seated person on that chair: a woman with short grey hair in a light grey blouse, seen from behind, her head and shoulders clearly visible ABOVE the chair back, facing the monitors in front of her, working. Same soft drawing and colours as the two men beside her. Keep everything else in this image exactly the same: the same soft out-of-focus blur, colours, warm afternoon light, composition and anime style. Nobody standing. No readable text."
+  },
+  {
+   "latka": "UJ7-01-lewy",
+   "wynik": "UJ7-01-lewy_p1.png",
+   "wycinek": [
+    0,
+    520,
+    420,
+    960
+   ],
+   "maski": [
+    [
+     [
+      0,
+      640
+     ],
+     [
+      250,
+      640
+     ],
+     [
+      250,
+      960
+     ],
+     [
+      0,
+      960
+     ]
+    ]
+   ],
+   "sasiedztwo": [
+    0,
+    560,
+    330,
+    700
+   ],
+   "rozmycie_px": 0,
+   "prompt": "The black office chair in the bottom-left corner, at the desk with the coffee mug and papers, is empty. Seat a varied ordinary office worker (NOT a young man with light-brown hair in a light-blue shirt, NOT a woman with a dark low bun, NOT a dark zip-up jacket) on it: a middle-aged woman with short grey hair in a grey cardigan, seen from behind and slightly from the side, reading the papers on the desk, seated. Keep everything else in this image exactly the same: the same soft out-of-focus blur, colours, warm afternoon light, composition and anime style. Nobody standing. No readable text."
+  },
+  {
+   "latka": "UJ7-01-prawy",
+   "wynik": "UJ7-01-prawy_p2.png",
+   "wycinek": [
+    1100,
+    540,
+    1500,
+    960
+   ],
+   "maski": [
+    [
+     [
+      1194,
+      590
+     ],
+     [
+      1480,
+      590
+     ],
+     [
+      1480,
+      960
+     ],
+     [
+      1128,
+      960
+     ],
+     [
+      1128,
+      885
+     ],
+     [
+      1194,
+      850
+     ]
+    ]
+   ],
+   "sasiedztwo": [
+    1250,
+    570,
+    1480,
+    700
+   ],
+   "rozmycie_px": 0,
+   "prompt": "The big black office chair in the bottom-centre foreground, in front of the desk with papers on the right, is empty. Seat a man on it, sitting upright: short dark-grey hair, white shirt, seen from behind; his head, neck and BOTH shoulders are clearly visible ABOVE the top of the chair back, his right arm reaching to the papers on the desk. Do not change the woman in the dark jacket on the left or her chair. Keep everything else in this image exactly the same: the same soft out-of-focus blur, colours, warm afternoon light, composition and anime style. Nobody standing. No readable text."
+  }
+ ],
+ "poza_maska_max_roznica": 0,
+ "w_masce_px_zmienione_gt8": 60730
+}

@@ -1,0 +1,22 @@
+{
+ "opis": "oparcie krzesla u dolnej krawedzi (x 165-500) zastapione rozmytym tlem",
+ "maska": [
+  [
+   120,
+   868
+  ],
+  [
+   566,
+   868
+  ],
+  [
+   532,
+   960
+  ],
+  [
+   120,
+   960
+  ]
+ ],
+ "poza_maska_max_roznica": 0
+}

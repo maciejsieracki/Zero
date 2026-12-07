@@ -1,0 +1,84 @@
+{
+ "baza": "UJ7-08_start_v3.jpg",
+ "format": "PNG",
+ "latki": [
+  {
+   "latka": "UJ7-08-srodek",
+   "wynik": "UJ7-08-srodek_p1.png",
+   "wycinek": [
+    1330,
+    400,
+    1530,
+    530
+   ],
+   "maski": [
+    [
+     1368,
+     425,
+     1490,
+     507
+    ]
+   ],
+   "sasiedztwo": [
+    1300,
+    340,
+    1600,
+    500
+   ],
+   "rozmycie_px": 1,
+   "prompt": "In the CENTRE of this image there is an empty dark office chair back with nobody on it. Put a seated person on that chair: a man with short grey hair in a light grey shirt, seen from behind, his head and shoulders clearly visible ABOVE the chair back, facing the monitors, working. Same soft blur and colours as the people beside him. Keep everything else in this image exactly the same: the same soft out-of-focus blur, colours, warm afternoon light, composition and anime style. Nobody standing. No readable text."
+  },
+  {
+   "latka": "UJ7-08-krawedz",
+   "wynik": "UJ7-08-krawedz_p1.png",
+   "wycinek": [
+    1540,
+    380,
+    1708,
+    800
+   ],
+   "maski": [
+    [
+     [
+      1590,
+      400
+     ],
+     [
+      1708,
+      400
+     ],
+     [
+      1708,
+      800
+     ],
+     [
+      1632,
+      800
+     ],
+     [
+      1632,
+      548
+     ],
+     [
+      1606,
+      522
+     ],
+     [
+      1590,
+      515
+     ]
+    ]
+   ],
+   "sasiedztwo": [
+    1480,
+    380,
+    1600,
+    500
+   ],
+   "rozmycie_px": 1,
+   "prompt": "On the right there is an empty office chair in front of a monitor. Put a seated man on it: about 50, short dark-grey hair, glasses, a light beige sweater, facing the monitor on the right, typing, softly out of focus like the background. Keep everything else in this image exactly the same: the same soft out-of-focus blur, colours, warm afternoon light, composition and anime style. Nobody standing. No readable text."
+  }
+ ],
+ "poza_maska_max_roznica": 0,
+ "w_masce_px_zmienione_gt8": 36519
+}

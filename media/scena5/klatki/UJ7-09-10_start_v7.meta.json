@@ -1,0 +1,62 @@
+{
+ "baza": "UJ7-09-10_start_v4.jpg",
+ "format": "PNG",
+ "latki": [
+  {
+   "latka": "UJ7-09-10-lewa",
+   "wynik": "UJ7-09-10-lewa_p1.png",
+   "wycinek": [
+    0,
+    330,
+    700,
+    960
+   ],
+   "maski": [
+    [
+     [
+      0,
+      340
+     ],
+     [
+      662,
+      340
+     ],
+     [
+      662,
+      820
+     ],
+     [
+      612,
+      850
+     ],
+     [
+      572,
+      885
+     ],
+     [
+      540,
+      920
+     ],
+     [
+      526,
+      960
+     ],
+     [
+      0,
+      960
+     ]
+    ]
+   ],
+   "sasiedztwo": [
+    100,
+    400,
+    600,
+    600
+   ],
+   "rozmycie_px": 1,
+   "prompt": "The background is completely out of focus. The dark empty office chair on the left edge is now occupied by a seated person working at the desk (only a soft blurred silhouette, no face details). The rounded dark shape at the bottom edge becomes the blurred edge of a desk. Very strong bokeh, nothing sharp, NO wall screen, NO map, NO green shape. Keep everything else in this image exactly the same: the same soft out-of-focus blur, colours, warm afternoon light, composition and anime style. Nobody standing. No readable text."
+  }
+ ],
+ "poza_maska_max_roznica": 0,
+ "w_masce_px_zmienione_gt8": 128253
+}

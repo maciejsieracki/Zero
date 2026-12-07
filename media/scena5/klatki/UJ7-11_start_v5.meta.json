@@ -1,0 +1,58 @@
+{
+ "baza": "UJ7-11_start_v3.jpg",
+ "format": "PNG",
+ "latki": [
+  {
+   "latka": "UJ7-11-prawa",
+   "wynik": "UJ7-11-prawa_p1.png",
+   "wycinek": [
+    1380,
+    330,
+    1708,
+    800
+   ],
+   "maski": [
+    [
+     [
+      1570,
+      400
+     ],
+     [
+      1708,
+      400
+     ],
+     [
+      1708,
+      800
+     ],
+     [
+      1610,
+      800
+     ],
+     [
+      1610,
+      562
+     ],
+     [
+      1594,
+      530
+     ],
+     [
+      1570,
+      512
+     ]
+    ]
+   ],
+   "sasiedztwo": [
+    1400,
+    380,
+    1600,
+    500
+   ],
+   "rozmycie_px": 1,
+   "prompt": "On the right edge there is an empty office chair in front of a monitor. Seat a varied ordinary office worker (NOT a young man with light-brown hair in a light-blue shirt, NOT a woman with a dark low bun, NOT a dark zip-up jacket) on it: a woman with short grey-blond hair in a pale blouse, seated, facing LEFT towards her monitor, working, softly out of focus. Keep everything else in this image exactly the same: the same soft out-of-focus blur, colours, warm afternoon light, composition and anime style. Nobody standing. No readable text."
+  }
+ ],
+ "poza_maska_max_roznica": 0,
+ "w_masce_px_zmienione_gt8": 31343
+}
