@@ -1,0 +1,280 @@
+{
+ "plik": "E01_M_scena04_TM01_szpital_Aga_v1.mp3",
+ "motyw": "TM-01 wariant 'szpital, zwykly dzien'",
+ "scena_nowy_numer": 4,
+ "scena_dawna": "S4",
+ "decyzja": "ECHO-171 Q18 B (bylo NIE), ECHO-172, generowanie ECHO-174",
+ "zadana_dlugosc_ms": 76000,
+ "composition_plan": {
+  "positive_global_styles": [
+   "instrumental film underscore",
+   "warm calm ambient",
+   "D major",
+   "ordinary working morning in a city hospital",
+   "soft electric piano",
+   "warm analog pads",
+   "gentle fingerpicked acoustic guitar",
+   "72 bpm, no audible pulse",
+   "background music for dialogue",
+   "restrained and humane"
+  ],
+  "negative_global_styles": [
+   "vocals",
+   "choir",
+   "humming",
+   "spoken words",
+   "whispers",
+   "drums",
+   "percussion",
+   "ticking",
+   "bass drops",
+   "minor key",
+   "tension",
+   "suspense",
+   "medical drama",
+   "dissonance",
+   "crescendo",
+   "catchy hook"
+  ],
+  "sections": [
+   {
+    "section_name": "Opening",
+    "positive_local_styles": [
+     "gentle bloom of warm pads",
+     "soft electric piano chords",
+     "warm and friendly"
+    ],
+    "negative_local_styles": [
+     "loud",
+     "drums"
+    ],
+    "duration_ms": 6500,
+    "lines": []
+   },
+   {
+    "section_name": "Tender exchange",
+    "positive_local_styles": [
+     "very soft",
+     "sustained warm pads",
+     "sparse fingerpicked guitar",
+     "affectionate, light"
+    ],
+    "negative_local_styles": [
+     "melody in front",
+     "accents",
+     "drums"
+    ],
+    "duration_ms": 11000,
+    "lines": []
+   },
+   {
+    "section_name": "Walking to the ward",
+    "positive_local_styles": [
+     "calm forward motion",
+     "soft electric piano",
+     "sustained pads",
+     "steady quiet dynamics"
+    ],
+    "negative_local_styles": [
+     "crescendo",
+     "drums",
+     "accents"
+    ],
+    "duration_ms": 18500,
+    "lines": []
+   },
+   {
+    "section_name": "Ward",
+    "positive_local_styles": [
+     "very sparse",
+     "sustained soft pads",
+     "open sus2 chords low in the midrange",
+     "calm and attentive",
+     "no tension"
+    ],
+    "negative_local_styles": [
+     "melody",
+     "new themes",
+     "accents",
+     "suspense",
+     "drums"
+    ],
+    "duration_ms": 30500,
+    "lines": []
+   },
+   {
+    "section_name": "Gentle lift",
+    "positive_local_styles": [
+     "small warm lift",
+     "guitar figure returns",
+     "light and humane"
+    ],
+    "negative_local_styles": [
+     "crescendo",
+     "drums"
+    ],
+    "duration_ms": 6000,
+    "lines": []
+   },
+   {
+    "section_name": "Ending",
+    "positive_local_styles": [
+     "natural decay to silence",
+     "reverb tail",
+     "final D major chord"
+    ],
+    "negative_local_styles": [
+     "abrupt ending",
+     "new notes"
+    ],
+    "duration_ms": 3500,
+    "lines": []
+   }
+  ]
+ },
+ "parametry": {
+  "output_format": "mp3_44100_192",
+  "model_id": "music_v1",
+  "respect_sections_durations": true,
+  "endpoint": "POST /v1/music",
+  "force_instrumental": "nie dotyczy (composition_plan; wszystkie sekcje lines=[], wokal wykluczony w negative_global_styles)"
+ },
+ "wersja": 1,
+ "data": "2026-12-07",
+ "kredyty_zmierzone": 1045,
+ "kredyty_pomiar": "character_count 47650 -> 48695 (pomiar po obu zadaniach 49355; razem z scena 1: 1705)",
+ "kontrola": {
+  "dlugosc_s": 76.02,
+  "LUFS": -14.8,
+  "true_peak_dBTP": -1.3,
+  "pierwszy_dzwiek_powyzej_-60dBFS_s": 0.4,
+  "ostatni_dzwiek_powyzej_-60dBFS_s": 75.2,
+  "rms_ostatnie_250ms_dBFS": -89.1,
+  "klasy_wysokosci_top4": "A:0.37 D:0.35 G:0.11 F#:0.08",
+  "tonacja_Krumhansl_top3": [
+   [
+    "D dur",
+    0.88
+   ],
+   [
+    "D moll",
+    0.63
+   ],
+   [
+    "A dur",
+    0.59
+   ]
+  ],
+  "tonacja_okna_15s": [
+   [
+    0,
+    "D dur"
+   ],
+   [
+    15,
+    "D dur"
+   ],
+   [
+    30,
+    "D dur"
+   ],
+   [
+    45,
+    "D dur"
+   ],
+   [
+    60,
+    "D dur"
+   ],
+   [
+    75,
+    "D dur"
+   ]
+  ],
+  "modulacja_sylabowa_3_6Hz": 0.241,
+  "rms_na_sekunde_dBFS": [
+   -48,
+   -22,
+   -19,
+   -20,
+   -20,
+   -17,
+   -17,
+   -20,
+   -18,
+   -18,
+   -17,
+   -16,
+   -16,
+   -18,
+   -20,
+   -17,
+   -17,
+   -18,
+   -16,
+   -15,
+   -18,
+   -18,
+   -16,
+   -16,
+   -16,
+   -15,
+   -15,
+   -18,
+   -16,
+   -14,
+   -15,
+   -14,
+   -14,
+   -14,
+   -17,
+   -13,
+   -14,
+   -16,
+   -14,
+   -14,
+   -18,
+   -16,
+   -14,
+   -15,
+   -16,
+   -13,
+   -14,
+   -18,
+   -15,
+   -15,
+   -14,
+   -14,
+   -14,
+   -15,
+   -17,
+   -13,
+   -14,
+   -16,
+   -14,
+   -13,
+   -15,
+   -15,
+   -13,
+   -14,
+   -15,
+   -13,
+   -15,
+   -17,
+   -14,
+   -14,
+   -15,
+   -14,
+   -15,
+   -20,
+   -37,
+   -61
+  ],
+  "onsety_w_oknach_ciszy": {},
+  "onsety_flux_s_liczba": 47,
+  "onsety_uwagi": "regularne co ok. 0,84 / 2,5 s (szarpniecia gitary i akordy pianina) przez caly utwor; w scenie 4 nie ma zapisanych cisz CS",
+  "wokal_mowa": "brak oznak: sekcje bez tekstu; modulacja pasma mowy 3-6 Hz 0,241 - podwyzszona wzgledem scen 3/6 (0,11-0,12), blisko dialogu (0,25): gesta faktura szarpanej gitary/pianina; test drgania wysokosci (okna 0,35 s o stalej wysokosci z odchyleniem > 8 centow) 0,04 jak w instrumentalnych scenach 3 i 6 (0,03), klip mowy E01-S04-001: 0 okien stalej wysokosci. Odsluch wlasciciela rozstrzyga.",
+  "zgodnosc_z_planem": "D-dur we wszystkich oknach 15 s (calosc 0,88; klasy A, D, G, F#). Poziom rowny (RMS -13...-20 dBFS) - sekcja Ward nie jest wyraznie rzadsza (jak w scenach 3 i 6 generator nie trzyma dynamiki sekcji); poziom pod dialogiem robi obwiednia 30%. Wejscie 0,4 s, akord koncowy i wybrzmienie do 75,2 s, potem cisza (-89 dBFS) - bez uciecia."
+ },
+ "zalecana": true
+}

@@ -1,0 +1,104 @@
+{
+ "zasada": "ECHO-173: 50% (-6,0 dB) do pierwszej kwestii, 30% (-10,5 dB) od poczatku pierwszej do konca ostatniej, 50% po ostatniej (wzgledem pelnej glosnosci sceny z ECHO-165)",
+ "scena": "media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4.mp4",
+ "muzyka": "media/muzyka/E01/E01_M_scena01_TM03_BSL4_v1_CS04.mp3",
+ "podglad": "media/muzyka/E01/podglad/E01_SCENA01_z_muzyka_podglad_v1.mp4",
+ "czestotliwosc_Hz": 48000,
+ "dlugosc_s": 44.501,
+ "kwestie": {
+  "pierwsza_start_s": 33.7,
+  "ostatnia_koniec_s": 34.86,
+  "zrodlo": "jedyna kwestia: szept Very 'Nå er alt over.' - obwiednia RMS 10 ms pliku sceny (scena poza szeptem i szelestami karteczki 22,50-23,72 s to cyfrowa cisza), prog -35 dB wzgledem maksimum szeptu: 33,70-34,86 s"
+ },
+ "obwiednia": {
+  "pelna_dB_wzgledem_pliku_muzyki": -29.5,
+  "poziomy_dB_wzgledem_pelnej": {
+   "przed": -6.0,
+   "srodek": -10.5,
+   "po": -6.0
+  },
+  "przed_dB": -35.5,
+  "srodek_dB": -40.0,
+  "po_dB": -35.5,
+  "fade_in_s": [
+   0,
+   2.0
+  ],
+  "rampa_w_dol_s": [
+   33.2,
+   33.7
+  ],
+  "rampa_w_gore_s": [
+   34.86,
+   35.36
+  ],
+  "fade_out_s": [
+   42.501,
+   44.501
+  ],
+  "doklejka": null
+ },
+ "poziomy_muzyki_krotkoterminowe": {
+  "przed_pierwsza": {
+   "okno_s": [
+    2.0,
+    33.2
+   ],
+   "muzyka_S_LUFS_mediana": -52.1,
+   "okien_3s": 282
+  },
+  "srodek": {
+   "okno_s": [
+    33.7,
+    34.86
+   ],
+   "muzyka_S_LUFS_mediana": -53.9,
+   "okien_3s": -12,
+   "ta_sama_muzyka_przy_100proc_S_LUFS_mediana": -46.0,
+   "roznica_pelna_vs_srodek_dB": 7.9
+  },
+  "po_ostatniej": {
+   "okno_s": [
+    35.36,
+    42.501
+   ],
+   "muzyka_S_LUFS_mediana": -51.6,
+   "okien_3s": 42
+  }
+ },
+ "wzmocnienie_muzyki_odczytane_z_podgladu_dB": {
+  "przed_pierwsza": -35.51,
+  "srodek": -40.07,
+  "po_ostatniej": -35.51
+ },
+ "roznica_odczytana_dB": {
+  "przed_minus_srodek": 4.56,
+  "po_minus_srodek": 4.56
+ },
+ "dialog_wzgledem_pliku_sceny": {
+  "przesuniecie_probek": 0,
+  "przesuniecie_ms": 0.0,
+  "korelacja": 0.9998,
+  "okno_s": [
+   33.7,
+   34.86
+  ]
+ },
+ "calosc": {
+  "zintegrowana_LUFS": -25.5,
+  "true_peak_dBTP": -9.4,
+  "rozmiar_MB": 5.09
+ },
+ "wzmocnienie_odczytane_wzgledem_pelnej_dB": {
+  "przed_pierwsza": -6.01,
+  "srodek": -10.57,
+  "po_ostatniej": -6.01
+ },
+ "odchylka_od_celu_dB": {
+  "przed_pierwsza": -0.01,
+  "srodek": -0.07,
+  "po_ostatniej": -0.01
+ },
+ "pelna_metoda": "pelna -29,5 dB = muzyka przy 100% ok. -46 LUFS (ok. 18 dB ciszej niz sceny 2-6; scena 16 - ok. 16 dB): laboratorium jest cyfrowa cisza, faktura nie moze przykryc szelestow karteczki (22,50-23,72 s) - powyzej 500 Hz szelest 22-26 dB nad muzyka",
+ "uwaga_pomiar": "miks przez nakladke miks_krotka_kwestia.py: kwestia (szept) 1,16 s jest krotsza niz okno 3 s S-LUFS - srodek S-LUFS z okien 3 s o srodku w oknie kwestii (okien_3s ujemne = okna srodkowe; wynik orientacyjny, obejmuje rampy). Wiazace: wzmocnienie odczytane regresja dokladnie w 33,70-34,86 s."
+}

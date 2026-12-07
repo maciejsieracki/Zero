@@ -1,0 +1,103 @@
+{
+ "zasada": "ECHO-173: 50% (-6,0 dB) do pierwszej kwestii, 30% (-10,5 dB) od poczatku pierwszej do konca ostatniej, 50% po ostatniej (wzgledem pelnej glosnosci sceny z ECHO-165)",
+ "scena": "media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga.mp4",
+ "muzyka": "media/muzyka/E01/E01_M_scena04_TM01_szpital_Aga_v1.mp3",
+ "podglad": "media/muzyka/E01/podglad/E01_SCENA04_z_muzyka_podglad_v1.mp4",
+ "czestotliwosc_Hz": 48000,
+ "dlugosc_s": 72.512,
+ "kwestie": {
+  "pierwsza_start_s": 6.52,
+  "ostatnia_koniec_s": 66.45,
+  "zrodlo": "media/scena4/montaz/naloz_glos.py (klipy kwestii); klipy zlokalizowane korelacja w sciezce pliku sceny (rho 0,998 i 0,988); poczatek/koniec mowy = obwiednia RMS 10 ms, prog -35 dB wzgledem maksimum klipu. Pierwsza: PAWEL E01-S04-001 'Obiad odpada...' 6,52 s; ostatnia: AGA E01-S04-011 'Nie wiem jeszcze. Dlatego pytam.' 66,45 s."
+ },
+ "obwiednia": {
+  "pelna_dB_wzgledem_pliku_muzyki": -13.6,
+  "poziomy_dB_wzgledem_pelnej": {
+   "przed": -6.0,
+   "srodek": -10.5,
+   "po": -6.0
+  },
+  "przed_dB": -19.6,
+  "srodek_dB": -24.1,
+  "po_dB": -19.6,
+  "fade_in_s": [
+   0,
+   2.0
+  ],
+  "rampa_w_dol_s": [
+   6.02,
+   6.52
+  ],
+  "rampa_w_gore_s": [
+   66.45,
+   66.95
+  ],
+  "fade_out_s": [
+   70.512,
+   72.512
+  ],
+  "doklejka": null
+ },
+ "poziomy_muzyki_krotkoterminowe": {
+  "przed_pierwsza": {
+   "okno_s": [
+    2.0,
+    6.02
+   ],
+   "muzyka_S_LUFS_mediana": -37.9,
+   "okien_3s": 10
+  },
+  "srodek": {
+   "okno_s": [
+    6.52,
+    66.45
+   ],
+   "muzyka_S_LUFS_mediana": -38.5,
+   "okien_3s": 569,
+   "ta_sama_muzyka_przy_100proc_S_LUFS_mediana": -28.0,
+   "roznica_pelna_vs_srodek_dB": 10.5
+  },
+  "po_ostatniej": {
+   "okno_s": [
+    66.95,
+    70.512
+   ],
+   "muzyka_S_LUFS_mediana": -33.7,
+   "okien_3s": 6
+  }
+ },
+ "wzmocnienie_muzyki_odczytane_z_podgladu_dB": {
+  "przed_pierwsza": -19.61,
+  "srodek": -24.12,
+  "po_ostatniej": -19.62
+ },
+ "roznica_odczytana_dB": {
+  "przed_minus_srodek": 4.51,
+  "po_minus_srodek": 4.5
+ },
+ "dialog_wzgledem_pliku_sceny": {
+  "przesuniecie_probek": 0,
+  "przesuniecie_ms": 0.0,
+  "korelacja": 0.9739,
+  "okno_s": [
+   6.52,
+   66.45
+  ]
+ },
+ "calosc": {
+  "zintegrowana_LUFS": -25.4,
+  "true_peak_dBTP": -3.5,
+  "rozmiar_MB": 6.96
+ },
+ "wzmocnienie_odczytane_wzgledem_pelnej_dB": {
+  "przed_pierwsza": -6.01,
+  "srodek": -10.52,
+  "po_ostatniej": -6.02
+ },
+ "odchylka_od_celu_dB": {
+  "przed_pierwsza": -0.01,
+  "srodek": -0.02,
+  "po_ostatniej": -0.02
+ },
+ "pelna_metoda": "pelna -13,6 dB = muzyka przy 100% ok. -28,4 LUFS jak w scenach 3 i 6 (-14,8 LUFS pliku -13,6)"
+}

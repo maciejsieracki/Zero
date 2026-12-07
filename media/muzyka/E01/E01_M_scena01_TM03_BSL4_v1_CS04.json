@@ -1,0 +1,107 @@
+{
+ "plik": "E01_M_scena01_TM03_BSL4_v1_CS04.mp3",
+ "zrodlo": "E01_M_scena01_TM03_BSL4_v1.mp3",
+ "kredyty": 0,
+ "edycja": "(1) 0-32,0 s oryginal bez zmian; (2) od 32,0 s spektralne zamrozenie faktury z 30,8-33,2 s (usrednione widmo amplitudowe FFT 8192, faza losowa, overlap-add, RMS dopasowany do okna zrodlowego), przenikanie rownomocowe 32,0-33,0 s - przed szeptem 33,70 s; zastepuje spadek 36-41 s, nowy material z akcentami 40-47,5 s i uciety koniec; (3) wygaszenie kosinusowe 43,0-47,0 s, cisza do 48,0 s; (4) transpozycja +2 poltony (ffmpeg rubberband, jakosc pitchq) G -> A dla ciaglosci TM-03 (scena 18 = A); (5) -1,5 dB (po transpozycji szczyt -0,4 dBTP). Skrypt edycji: media/muzyka/E01/edycja_scena01_CS04.py.",
+ "kontrola": {
+  "dlugosc_s": 48.0,
+  "LUFS": -16.5,
+  "true_peak_dBTP": -1.9,
+  "pierwszy_dzwiek_powyzej_-60dBFS_s": 0.4,
+  "ostatni_dzwiek_powyzej_-60dBFS_s": 46.8,
+  "rms_ostatnie_250ms_dBFS": -240.0,
+  "klasy_wysokosci_top4": "A:0.75 E:0.07 C:0.05 G#:0.05",
+  "tonacja_Krumhansl_top3": [
+   [
+    "A moll",
+    0.74
+   ],
+   [
+    "A dur",
+    0.69
+   ],
+   [
+    "F# moll",
+    0.4
+   ]
+  ],
+  "tonacja_okna_15s": [
+   [
+    0,
+    "A dur"
+   ],
+   [
+    15,
+    "A moll"
+   ],
+   [
+    30,
+    "A moll"
+   ],
+   [
+    45,
+    "A moll"
+   ]
+  ],
+  "modulacja_sylabowa_3_6Hz": 0.18,
+  "rms_na_sekunde_dBFS": [
+   -35,
+   -21,
+   -18,
+   -18,
+   -18,
+   -17,
+   -17,
+   -16,
+   -18,
+   -19,
+   -18,
+   -18,
+   -18,
+   -18,
+   -17,
+   -19,
+   -19,
+   -17,
+   -19,
+   -18,
+   -19,
+   -19,
+   -17,
+   -18,
+   -19,
+   -18,
+   -18,
+   -19,
+   -19,
+   -18,
+   -19,
+   -19,
+   -17,
+   -17,
+   -19,
+   -19,
+   -18,
+   -18,
+   -20,
+   -17,
+   -16,
+   -16,
+   -17,
+   -20,
+   -23,
+   -28,
+   -41,
+   -145
+  ],
+  "onsety_flux_s": [],
+  "onsety_w_oknach_ciszy": {
+   "22.3-24.0": [],
+   "31.5-37.5": [],
+   "41.5-44.5": []
+  },
+  "zgodnosc": "A (kwinta A-E, potem C i F nad A; od 33 s zamrozona faktura A z bliskimi alikwotami) - ta sama klasa co TM-03 w scenie 18 (A 91%). 0 onsetow w calym pliku (spectral flux, mediana + 3 sigma), w tym w oknach 22,3-24,0 (szelesty, CS-02), 31,5-37,5 (szept i CS-03), 41,5-44,5 (CS-04). RMS 0,25 s w 30-38 s miedzy -15,7 a -22,3 dBFS (bez skoku na przenikaniu). Wejscie 0,4 s, wygaszenie 43-47 s, cisza cyfrowa 47-48 s - bez uciecia.",
+  "wokal_mowa": "brak oznak: sekcje bez tekstu; modulacja 3-6 Hz 0,18 (dialog 0,25); faktura bez melodii"
+ },
+ "zalecana": true
+}

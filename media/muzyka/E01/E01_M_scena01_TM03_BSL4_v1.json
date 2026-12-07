@@ -1,0 +1,236 @@
+{
+ "plik": "E01_M_scena01_TM03_BSL4_v1.mp3",
+ "motyw": "TM-03 jako faktura (zalazek Zero Day)",
+ "scena_nowy_numer": 1,
+ "scena_dawna": "S3",
+ "decyzja": "bylo NIE (Q18 B: wyjatek dla sceny 1), zmienione ECHO-174",
+ "zadana_dlugosc_ms": 48000,
+ "composition_plan": {
+  "positive_global_styles": [
+   "instrumental film underscore",
+   "cold sterile ambient texture",
+   "muted violas and cellos",
+   "soft string harmonics",
+   "one long held open fifth on A",
+   "no melody",
+   "no rhythm, no pulse",
+   "extremely quiet and still",
+   "sealed high-containment laboratory",
+   "held breath"
+  ],
+  "negative_global_styles": [
+   "vocals",
+   "choir",
+   "humming",
+   "spoken words",
+   "whispers",
+   "drums",
+   "percussion",
+   "ticking",
+   "melody",
+   "piano",
+   "synth arpeggio",
+   "bass drops",
+   "swells",
+   "crescendo",
+   "accents",
+   "stingers",
+   "horror effects",
+   "heartbeat",
+   "warm",
+   "major key brightness"
+  ],
+  "sections": [
+   {
+    "section_name": "Entry from silence",
+    "positive_local_styles": [
+     "very slow entry from silence",
+     "single held tone"
+    ],
+    "negative_local_styles": [
+     "attack",
+     "accent"
+    ],
+    "duration_ms": 4000,
+    "lines": []
+   },
+   {
+    "section_name": "Held stillness",
+    "positive_local_styles": [
+     "the same soft held texture, unchanging",
+     "only slow natural bow changes",
+     "cold and still"
+    ],
+    "negative_local_styles": [
+     "new notes",
+     "swells",
+     "accents",
+     "melody"
+    ],
+    "duration_ms": 29000,
+    "lines": []
+   },
+   {
+    "section_name": "Thinner",
+    "positive_local_styles": [
+     "even thinner",
+     "the same held tone, quieter",
+     "almost nothing"
+    ],
+    "negative_local_styles": [
+     "new notes",
+     "accents",
+     "swells"
+    ],
+    "duration_ms": 11500,
+    "lines": []
+   },
+   {
+    "section_name": "Ending",
+    "positive_local_styles": [
+     "slow even fade to complete silence"
+    ],
+    "negative_local_styles": [
+     "abrupt ending",
+     "new notes",
+     "final chord"
+    ],
+    "duration_ms": 3500,
+    "lines": []
+   }
+  ]
+ },
+ "parametry": {
+  "output_format": "mp3_44100_192",
+  "model_id": "music_v1",
+  "respect_sections_durations": true,
+  "endpoint": "POST /v1/music",
+  "force_instrumental": "nie dotyczy (composition_plan; wszystkie sekcje lines=[], wokal wykluczony w negative_global_styles)"
+ },
+ "wersja": 1,
+ "data": "2026-12-07",
+ "kredyty_zmierzone": 660,
+ "kredyty_pomiar": "character_count 48695 -> 49355",
+ "kontrola": {
+  "dlugosc_s": 48.01,
+  "LUFS": -13.6,
+  "true_peak_dBTP": -3.1,
+  "pierwszy_dzwiek_powyzej_-60dBFS_s": 0.4,
+  "ostatni_dzwiek_powyzej_-60dBFS_s": 48.0,
+  "rms_ostatnie_250ms_dBFS": -19.0,
+  "klasy_wysokosci_top4": "G:0.53 G#:0.15 D:0.11 A#:0.10",
+  "tonacja_Krumhansl_top3": [
+   [
+    "G moll",
+    0.74
+   ],
+   [
+    "G dur",
+    0.62
+   ],
+   [
+    "D# dur",
+    0.3
+   ]
+  ],
+  "tonacja_okna_15s": [
+   [
+    0,
+    "G dur"
+   ],
+   [
+    15,
+    "G moll"
+   ],
+   [
+    30,
+    "G moll"
+   ],
+   [
+    45,
+    "A moll"
+   ]
+  ],
+  "modulacja_sylabowa_3_6Hz": 0.263,
+  "rms_na_sekunde_dBFS": [
+   -33,
+   -18,
+   -14,
+   -14,
+   -14,
+   -13,
+   -13,
+   -13,
+   -15,
+   -16,
+   -14,
+   -14,
+   -14,
+   -14,
+   -14,
+   -15,
+   -13,
+   -14,
+   -16,
+   -15,
+   -15,
+   -14,
+   -14,
+   -15,
+   -14,
+   -13,
+   -13,
+   -14,
+   -15,
+   -13,
+   -13,
+   -13,
+   -12,
+   -14,
+   -15,
+   -18,
+   -22,
+   -27,
+   -38,
+   -47,
+   -28,
+   -57,
+   -20,
+   -19,
+   -19,
+   -20,
+   -20,
+   -19
+  ],
+  "onsety_w_oknach_ciszy": {
+   "22.3-24.0": [],
+   "33.5-37.5": [],
+   "41.5-44.5": [
+    41.98,
+    42.21,
+    42.72,
+    42.86,
+    43.14,
+    43.37,
+    43.56
+   ]
+  },
+  "onsety_flux_s": [
+   40.22,
+   41.98,
+   42.21,
+   42.72,
+   42.86,
+   43.14,
+   43.37,
+   43.56,
+   45.33,
+   46.49,
+   47.51
+  ],
+  "zgodnosc_z_planem": "NIE w calosci: 0-18 s kwinta G-D (zamiast A-E), 18-30 s dochodzi B (g-moll), 30-36 s Es nad G; bez onsetow i bez melodii do 39 s. Sekcja Thinner: spadek 36-41 s (do -57 dBFS), potem od ok. 40 s NOWY material z akcentami 40,2-47,5 s (w oknie CS-04 41,5-44,5 s) i UCIETY KONIEC (ostatnie 250 ms -19 dBFS). Plik niezalecany - zalecana lokalna edycja _CS04.",
+  "wokal_mowa": "brak oznak: sekcje bez tekstu; modulacja 3-6 Hz 0,263 liczona z calosci - podbita przez nowy material i dziury 36-48 s; w wersji _CS04 0,18"
+ },
+ "zalecana": false,
+ "powod": "uciety koniec i akcenty w CS-04; druga generacja nie miesci sie w limicie 2 000 (1 705 + ok. 660) - zamiast niej lokalna edycja _CS04"
+}
