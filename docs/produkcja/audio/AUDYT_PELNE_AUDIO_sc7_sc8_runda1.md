@@ -177,3 +177,65 @@ Ten sam pomiar na downmixie mono daje −21,16 / −21,19 — dokładnie liczby 
 
 Po poprawkach 1–7: nowy miks `_v2`, ponowny pomiar własnym narzędziem Evaluatora (te same funkcje co tutaj), dopiero potem
 odsłuch właściciela (ECHO-205).
+
+---
+
+# Runda 2 — audyt plików `_v2` (commit `060def2`, raport `PELNE_AUDIO_sc7_sc8_runda2.md`)
+
+Data: 2026-12-07. To samo własne narzędzie co w rundzie 1. Skryptów Operatora nie uruchamiano, płatnych wywołań brak.
+Sprawdzone pliki: sc. 7 wariant A (`E01_SCENA07_audio_v2`), wariant B (`_v2_wariantB`) i sc. 8 (`E01_SCENA08_audio_v2`).
+
+## WERDYKT RUNDY 2: **PASS-WITH-NOTES** — gotowe do odsłuchu właściciela
+
+Pliki do odsłuchu:
+- `E01_SCENA07_audio_v2.mp3` (wariant A) i `E01_SCENA07_audio_v2_wariantB.mp3` (wariant B) — dwa warianty do decyzji 9;
+- `E01_SCENA08_audio_v2.mp3`;
+- `odsluch_WY03/`.
+
+Do pakietu dołączyć otwarte punkty z listy uwag niżej (U1–U5).
+
+## Wyniki punktów 1–11 z rundy 1
+
+| Pkt | Wynik v2 (mój pomiar) | Ocena |
+|---|---|---|
+| 1 mowa stereo | W tym samym przebiegu: **sc. 5 v7 = −20,57 LUFS**. Gotowy miks: sc. 7 A **−20,82**, B **−20,74**, sc. 8 **−20,78**. Bez muzyki: −20,53 / −20,64. | OK (±1) |
+| 2 kwestie na GOTOWYM MIKSIE | Mierzone stereo, BS.1770, okno mowy z osi. Sc. 7: kwestie ≥ 1 s od −19,42 do −20,62 (**rozrzut 1,2 LU**); P2-008 („cicho”) −21,65. Sc. 8: kwestie ≥ 1 s od −19,66 do −21,01 (**rozrzut 1,35 LU**). Wartość na miksie = wartość na stemie ±0,2 LU. Wyjątki: patrz U1. | OK |
+| 3 tło i efekty | Mediana M bloków ciszy bez muzyki: sc. 7 −60,8, sc. 8 −61,2; **sc. 6 v4 tą samą funkcją −61,1**. Szczyt całości (TP): sc. 7 −1,26 (MP3 −1,52), wariant B −1,29 (MP3 −1,55), sc. 8 −2,48 (MP3 −2,75). Próbki obcięte: 0. Suma stemów = miks (reszta < −129 dB). | OK |
+| 4 UJ8-16 | Ujęcie 1:1 (nie ma go na liście przyciętych). Czynność „stuka stosem” (78,58 s) i „bierze w obie ręce” (79,48 s) jest w osi. Przerwa 010→011 = **2,89 s** — patrz U2. Pozostałe pary dialogowe ≤ 0,93 s; sc. 8: 0,82 / 0,72 s. Okna ust mieszczą się w klipach. | OK z uwagą |
+| 5 łyżka | Efekty > −45 dBFS w ramkach mowy: sc. 7 tylko 2 ramki przy 129,9 s (−33 dBFS, „wydruk położony na stole” pod P2-017 — zdarzenie z karty UJ8-27, to nie łyżka); sc. 8: 0. Szczyt stemu efektów −18 / −31 dBFS, bez trzasków. | OK |
+| 6 muzyka sc. 7 | Szczegóły pod tabelą. | OK |
+| 7 tło < 200 Hz | Podział FFT pasm: laboratorium 22,0 dB, kuchnia 21,6 dB, PSE 28,7 dB (próg ≥ 15). Filtr Butterwortha 4. rzędu daje 14,7 / 8,3 dB, bo przepuszcza zbocze 120–250 Hz — to ograniczenie metody, nie tła. W kuchni zostaje garb ok. 200–250 Hz (powyżej progu). | OK z uwagą (odsłuch) |
+| 8 kredyty | Runda 1: 1061 (log uzupełniony o odczyt 51 452). Runda 2: nagłówki 499 + muzyka 715 z licznika = **1214** (51 452 → 52 666). Razem **2275 ≤ 3000**. | OK |
+| 9 pomiar | `pomiar_v2.json` podaje stereo i mono oraz kontrolę sc. 5 w tym samym przebiegu. | OK |
+| 10 WY | Tekst wysłany do generatora: P2-001 „iks igrek”, „iks iks” (Luiza `C8ZVS…`, ten sam głos co dotąd; F0 246 Hz, wcześniej 241). S06-006: „Ares cztery”, „Esa”, „czterdziestu ośmiu” — pełna kwestia z „Z Piotrem też.” (STT); Alicja `ldzFb…`, F0 182 Hz, wcześniej 175. Na końcu plików cisza 0,14 / 0,20 s. Fragmenty do odsłuchu w `odsluch_WY03/`; wariant „E-es-a” tylko do decyzji, nie ma go w miksie. | OK — WY-03 do właściciela |
+| 11 drobne | P2-008: zostaje `_v3` (F0 193 Hz, 19 % ramek < 130 Hz; nowe próby v4 nie lepsze, np. 21 %). P2-016: zanik 80 ms do −54 dB, potem cisza. Krzesło obrotowe i łyżka mają szczyty ≤ −30 dBFS. | OK — chrypa P2-008 do odsłuchu |
+
+Muzyka sc. 7 (pkt 6), mapa stemu na plik źródłowy (korelacja okien 0,5 s):
+- Laboratorium: 0–48,07 s = źródło 0–48,07; 48,07–89,92 s = frazy 2–9 drugi raz; potem zakończenie. Każdy odcinek źródła
+  pojawia się **najwyżej 2×**.
+- Zanik do −115 dBFS dokładnie przed cięciem **95,917 s**. Od cięcia: wariant A = plik kuchni (korelacja 0,999), wariant B =
+  cisza.
+- Poziomy względem pliku: przed −18,80, pod dialogiem w laboratorium −23,30, pod dialogiem w kuchni −23,32, po −18,82 dB.
+- Szwy przy 48,07 i 89,92 s wypadają w dolinach ok. −70 dBFS; maks. |Δpróbki| −60,5 / −55,1 dB, poniżej P99,99 = −51,4 dB.
+  Brak trzasków.
+- Muzyka kuchni `E01_M_scena07_TM02w2_kuchnia_v1.mp3`: 52,06 s, solo fortepian. Dominujące klasy wysokości E-B-C-A, czyli
+  a-moll (TM-02 v2: E-C-A). Środek ciężkości widma 269 Hz (TM-02 v2: 297 Hz) — ta sama barwa i rejestr. I −15,1 LUFS,
+  TP −1,3, 0 próbek obciętych. Na końcu gładkie wybrzmienie do −93 dB, bez skoków (maks. |Δ| −31,6 dB, TM-02: −29,6).
+  Stylem pasuje do TM-02. Artefaktów pomiarem nie widać; zgodność motywu z TM-02 trzeba potwierdzić uchem.
+
+Czystość: commit `060def2` ma 43 pliki dodane i 1 zmieniony — `AUDIO016_koszt_log.json`, dopisany odczyt licznika zgodnie
+z pkt 8, co jest zamierzone. Pliki rundy 1 zostały bez zmian. Największy plik 11,6 MB. Brak sekretów (`KEY = 'proxy-injected'`).
+
+## Uwagi (nie blokują odsłuchu; do pakietu dla właściciela)
+
+- **U1. Najkrótsze słowa w pomiarze na miksie** (okno < 0,5 s). P2-006 „Co?” −17,74 (+2,8 LU), S06-005 „Co?” −18,07
+  (+2,4), S06-003 „Kiedy?” −19,49 (cel „cicho” −22,0), S06-008 −23,48 (cel −22,0; pauza w środku). Maksimum głośności
+  chwilowej M (blok 400 ms) dla tych słów mieści się w zakresie pozostałych kwestii (−16,5…−19,5), więc odchyłka wynika
+  głównie z metody, nie z miksu. Odsłuch: sc. 7 44,5 s; sc. 8 34,5 s, 56,5 s, 69,3 s.
+- **U2. UJ8-16 1:1.** Przerwa „Jest późno…” → „Wiem. Idę.” wynosi 2,89 s, czyli powyżej T-01 (1 s). Usprawiedliwia ją
+  czynność z karty, której nie ma w scenariuszu. Właściciel powinien wiedzieć o tym wyjątku przy odsłuchu (sc. 7 ok. 80,9–83,8 s).
+- **U3.** Decyzja 9 (wariant A albo B), WY-03 („XY/XX”, „ESA”, „Esa” albo „E-es-a”) i chrypa P2-008 (sc. 7 57,7–60,2 s)
+  zostają otwarte — rozstrzyga je odsłuch właściciela.
+- **U4.** W tle kuchni zostaje garb ok. 200–250 Hz (garnek). Pomiarowo mieści się w progu, ale przy odsłuchu sprawdzić, czy
+  nie brzmi jak buczenie.
+- **U5.** Kwestie i efekty TYMCZASOWE (decyzje 4, 7, 8) — bez zmian względem rundy 1, oznaczone w osi.
