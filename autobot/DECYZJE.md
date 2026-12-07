@@ -178,4 +178,4 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Nowe efekty ElevenLabs w `media/elevenlabs_nowe/efekty_S5/` (po 2 warianty, w każdym brak kliknięć):
   - Dąbrowski (UJ3-18): fotel na kółkach — odsunięcie 4.0 s, siadanie 4.6 s, lekkie przysunięcie 5.4 s.
   - Vera (UJ3-19): plecak 1.3 s, delikatne szuranie drewnianego krzesła 1.65–2.9 s, siadanie 3.05 s, dosunięcie 3.6 s, zeszyt na blat 5.5 s.
-  - UJ3-20: kartki 1.25 s, pisanie piórem 3.0 s do końca ujęcia; głośność pióra obniżona do 30% (0,105 i 0,09) na prośbę właściciela.
+  - UJ3-20: kartki 1.25 s, pisanie piórem 3.0 s do końca ujęcia; głośność pióra obniżona do 15% pierwotnej (0,0525 i 0,045) na prośbę właściciela.
