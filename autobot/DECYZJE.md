@@ -282,3 +282,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - 3A: generujemy skrzypnięcie krzesła (UJ7-06, UJ7-15) i szelest kurtki, ok. 0,10 USD.
 - ODCZYT ORKIESTRATORA: 3A było opisane jako „dołożyć do efektów z punktu 2”, a 2 = B; odczytuję to jako zgodę na
   wygenerowanie WYŁĄCZNIE krzesła i kurtki (ok. 0,10 USD). Do sprostowania jednym zdaniem, jeśli intencja była inna.
+
+## ECHO-159 (2026-12-07) — Muzyka E01: opis dla każdej sceny i przygotowanie wersji roboczych
+
+- Polecenie właściciela: „Okej, opisz dokładnie muzykę do każdej sceny i zleć jej przygotowanie. Daj mi tutaj do
+  pobrania, potem zobaczymy jak to wyjdzie.”
+- Zakres: opis muzyki dla każdej sceny 0–19 i wstawek (także „bez muzyki” z uzasadnieniem), na bazie biblii dźwięku
+  (A07 §8–9: TM-01 teraźniejszość, TM-02 przeszłość w 4 wariantach, TM-03 Zero Day, TM-04 motyw główny) i scenariusza;
+  generowanie wersji roboczych przez ElevenLabs (to samo konto, kredyty z planu).
+- ODCZYT ORKIESTRATORA: „zleć przygotowanie” = zgoda na wygenerowanie wersji roboczych muzyki z kredytów planu
+  ElevenLabs; limit orkiestratora 25 000 kredytów (koszt mierzony przed/po; przy przekroczeniu stop i pytanie).
+  Licencja komercyjna do sprawdzenia w dokumentacji dostawcy przed użyciem w odcinku. Do sprostowania jednym zdaniem.
+- Otwarte (bez odpowiedzi właściciela): wolne miejsce na sali PSE w scenie 6 (A/B/C) i zgoda na 0,52 USD poprawki tła.
