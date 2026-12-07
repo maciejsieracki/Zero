@@ -1,0 +1,42 @@
+{
+ "plik": "E01_WSTAWKA_T10_ADAM_serwis_TV_v7.mp4",
+ "temat": "ZERO-E01-T10-WIDEO-010",
+ "wersja": "v7",
+ "decyzja": "ECHO-195",
+ "os": "media/wstawkaT10/montaz/T10_os_v7.json",
+ "bez_muzyki": "media/wstawkaT10/montaz/T10_v7_bez_muzyki.mp4",
+ "skrypt": "media/wstawkaT10/montaz/zloz_T10_v7.py",
+ "dlugosc_s": 23.5,
+ "pasek": {
+  "tekst": "WHO — POSIEDZENIE KRYZYSOWE",
+  "od_s": 0.0,
+  "do_s": 14.917,
+  "y_px": [
+   384,
+   446
+  ],
+  "font": "DejaVu Sans Bold 33 px",
+  "do_klatki": 358
+ },
+ "dzingiel": {
+  "plik": "media/muzyka/E01/E01_M_wstawkaT10_dzingiel_TV_v2a.mp3",
+  "od_s": 0.0,
+  "do_s": 2.9,
+  "poziom_dB_wzgledem_pliku": -18.8,
+  "filtr": "brak",
+  "limiter": "brak",
+  "rampa_wejscia_s": 0.02,
+  "wygaszenie_s": [
+   2.8,
+   2.9
+  ]
+ },
+ "tlo": {
+  "plik": "media/elevenlabs_projekt/tla/S6_tlo_studio_TV_2026-12-05T09-01-58.mp3",
+  "wzmocnienie": 1.5,
+  "wyciszenie_do_konca_s": [
+   23.37,
+   23.5
+  ]
+ }
+}

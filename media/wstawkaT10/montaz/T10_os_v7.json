@@ -1,0 +1,187 @@
+{
+ "opis": "Wstawka T-10 v7: os montazu (ZERO-E01-T10-WIDEO-010 runda 7, ECHO-195)",
+ "dlugosc_s": 23.5,
+ "fps": 24,
+ "ujecia": [
+  {
+   "ujecie": "UJ6-01",
+   "plik": "UJ6-01_v1.mp4",
+   "wycinek_klipu_s": [
+    2.75,
+    4.0
+   ],
+   "tryb": "tam i z powrotem (bez uklonu 0,25-2,4 s)",
+   "od_s": 0.0,
+   "do_s": 2.917,
+   "klatek": 70,
+   "uwaga": "ciecie po klatce 69 (mikro-zatrzymanie 67-69)"
+  },
+  {
+   "ujecie": "UJ6-02",
+   "plik": "UJ6-02_v1.mp4",
+   "zwolnienie": 1.0,
+   "wycinek_po_zwolnieniu_s": [
+    0.0,
+    12.0
+   ],
+   "wycinek_klipu_s": [
+    0.0,
+    12.0
+   ],
+   "od_s": 2.917,
+   "do_s": 14.917
+  },
+  {
+   "ujecie": "UJ6-03",
+   "plik": "UJ6-03_v1.mp4",
+   "zwolnienie": 1.15,
+   "wycinek_po_zwolnieniu_s": [
+    0.41,
+    7.13
+   ],
+   "wycinek_klipu_s": [
+    0.357,
+    6.2
+   ],
+   "od_s": 14.917,
+   "do_s": 21.637
+  },
+  {
+   "ujecie": "UJ6-04",
+   "plik": "UJ6-04_v1.mp4",
+   "zwolnienie": 1.0,
+   "wycinek_po_zwolnieniu_s": [
+    0.0,
+    5.0
+   ],
+   "wycinek_klipu_s": [
+    0.0,
+    1.875
+   ],
+   "od_s": 21.637,
+   "do_s": 23.5,
+   "uwaga": "ciecie przed obrotem glowy (klatka 45 klipu)"
+  }
+ ],
+ "glos": {
+  "kawalki": [
+   {
+    "plik": "media/elevenlabs_historia/104_1796462217_PQw4j7YWyRPYDj4mf6uC.mp3",
+    "plik_od_s": 0.0,
+    "plik_do_s": 4.58,
+    "start_s": 3.367,
+    "wzmocnienie": 0.85
+   },
+   {
+    "plik": "media/elevenlabs_historia/104_1796462217_PQw4j7YWyRPYDj4mf6uC.mp3",
+    "plik_od_s": 4.58,
+    "plik_do_s": 5.45,
+    "start_s": 8.357,
+    "wzmocnienie": 0.85
+   },
+   {
+    "plik": "media/elevenlabs_historia/104_1796462217_PQw4j7YWyRPYDj4mf6uC.mp3",
+    "plik_od_s": 5.55,
+    "plik_do_s": 9.28,
+    "start_s": 9.247,
+    "wzmocnienie": 0.85
+   },
+   {
+    "plik": "media/elevenlabs_historia/104_1796462217_PQw4j7YWyRPYDj4mf6uC.mp3",
+    "plik_od_s": 9.45,
+    "plik_do_s": 11.2,
+    "start_s": 13.012,
+    "wzmocnienie": 0.85
+   },
+   {
+    "plik": "media/wstawkaT10/audio/WHO_T10_proba1.mp3",
+    "plik_od_s": 0.0,
+    "plik_do_s": 6.16,
+    "start_s": 15.297,
+    "wzmocnienie": 0.7318
+   }
+  ]
+ },
+ "frazy_mowy_s": [
+  [
+   3.427,
+   7.677,
+   "Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne posiedzenie w Genewie."
+  ],
+  [
+   8.627,
+   9.017,
+   "Temat:"
+  ],
+  [
+   9.637,
+   12.977,
+   "niezidentyfikowane zachorowania wśród mężczyzn w Niemczech, Francji"
+  ],
+  [
+   13.092,
+   14.352,
+   "i Skandynawii."
+  ],
+  [
+   15.417,
+   21.027,
+   "Rzecznik WHO (wu-ha-o) zapewnił, że sytuacja jest monitorowana i nie ma podstaw do niepokoju."
+  ]
+ ],
+ "pasek": {
+  "tekst": "WHO — POSIEDZENIE KRYZYSOWE",
+  "od_s": 0.0,
+  "do_s": 14.917,
+  "y_px": [
+   384,
+   446
+  ],
+  "font": "DejaVu Sans Bold 33 px",
+  "do_klatki": 358
+ },
+ "dzingiel": {
+  "plik": "media/muzyka/E01/E01_M_wstawkaT10_dzingiel_TV_v2a.mp3",
+  "od_s": 0.0,
+  "do_s": 2.9,
+  "poziom_dB_wzgledem_pliku": -18.8,
+  "filtr": "brak",
+  "limiter": "brak",
+  "rampa_wejscia_s": 0.02,
+  "wygaszenie_s": [
+   2.8,
+   2.9
+  ]
+ },
+ "tlo": {
+  "plik": "media/elevenlabs_projekt/tla/S6_tlo_studio_TV_2026-12-05T09-01-58.mp3",
+  "wzmocnienie": 1.5,
+  "wyciszenie_do_konca_s": [
+   23.37,
+   23.5
+  ]
+ },
+ "szelest": [
+  {
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "wycinek_s": [
+    0.6,
+    1.1
+   ],
+   "od_s": 22.087,
+   "wzmocnienie": 0.2
+  },
+  {
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "wycinek_s": [
+    1.05,
+    1.36
+   ],
+   "od_s": 23.187,
+   "wzmocnienie": 0.12,
+   "koniec_s": 23.497
+  }
+ ],
+ "klatek": 564,
+ "przesuniecie_wzgledem_v6_s": -1.8333
+}

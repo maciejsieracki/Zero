@@ -1,0 +1,130 @@
+{
+ "cel_dB": -18.8,
+ "opoznienie_probki": 0,
+ "dzingiel": {
+  "korpus": {
+   "okno_s": [
+    0.75,
+    2.0
+   ],
+   "wzmocnienie_dB": -18.87,
+   "resztka": 0.059,
+   "roznica_dB": -0.07
+  },
+  "ogon": {
+   "okno_s": [
+    2.0,
+    2.8
+   ],
+   "wzmocnienie_dB": -18.85,
+   "resztka": 0.161,
+   "roznica_dB": -0.05
+  },
+  "srednio": {
+   "okno_s": [
+    0.6,
+    2.8
+   ],
+   "wzmocnienie_dB": -18.87,
+   "resztka": 0.059,
+   "roznica_dB": -0.07
+  },
+  "poczatek": {
+   "okno_s": [
+    0.0,
+    0.25
+   ],
+   "wzmocnienie_dB": -19.0,
+   "resztka": 0.081,
+   "roznica_dB": -0.2,
+   "wzgledem_korpusu_dB": -0.13
+  },
+  "trzask_start": {
+   "max_skok_0_50ms": 0.0199,
+   "max_skok_50ms_1s": 0.0442,
+   "trzask": false
+  },
+  "szczyt_miksu_0_3s_dBFS": -18.03,
+  "resztka_2_9s_do_pierwszego_slowa_dBFS": -67.6,
+  "resztka_od_2_9s_do_konca_dBFS": -58.7
+ },
+ "pierwsze_slowo": {
+  "ciecie_UJ601_UJ602_s": 2.917,
+  "tlo_1_2_8s_dBFS": -45.6,
+  "prog_dBFS": -33.6,
+  "poczatek_s": 3.44,
+  "po_cieciu_s": 0.52,
+  "obwiednia_3_30_3_50_co_10ms": [
+   -45.6,
+   -44.9,
+   -41.1,
+   -43.3,
+   -47.1,
+   -43.2,
+   -44.1,
+   -48.8,
+   -42.4,
+   -44.0,
+   -46.6,
+   -42.3,
+   -38.2,
+   -33.7,
+   -31.0,
+   -30.8,
+   -27.7,
+   -27.2,
+   -22.4,
+   -25.9
+  ]
+ },
+ "obraz": {
+  "klatek": 564,
+  "psnr_v7_0_69_vs_v6_0_69_min_dB": 48.1,
+  "psnr_v7_70_563_vs_v6_114_607_min_dB": 45.6,
+  "psnr_kontrola_przesuniecie_o_43_min_dB": 10.9,
+  "ciecie_UJ601_ruch_v7_69_70": 50.5,
+  "pasek_klatek": 358,
+  "pasek_ostatnia_klatka": 357,
+  "pasek_ciagle_od_0_do": 357
+ },
+ "dzwiek_vs_v6": {
+  "okno_v7_s": [
+   2.917,
+   23.37
+  ],
+  "uwaga": "tlo studia ciagle od 0 s (nie przesuwane), wiec porownanie obwiedni mowy 10 ms",
+  "przesuniecie_najlepszej_korelacji_ms": 0,
+  "korelacja_obwiedni": 0.9851,
+  "mediana_roznicy_obwiedni_w_mowie_dB": 0.28
+ },
+ "koniec": {
+  "dlugosc_audio_s": 23.509,
+  "obwiednia_v7_23_0_23_5_co_50ms": [
+   -42.7,
+   -41.5,
+   -42.4,
+   -41.3,
+   -42.6,
+   -44.3,
+   -40.6,
+   -41.8,
+   -44.5,
+   -56.2
+  ],
+  "obwiednia_v6_odpowiednik_24_83_25_33": [
+   -43.0,
+   -43.9,
+   -45.0,
+   -44.8,
+   -45.9,
+   -47.8,
+   -42.4,
+   -45.1,
+   -48.8,
+   -64.3
+  ],
+  "ostatnie_10ms_v7_dBFS": -85.0,
+  "ostatnia_probka_abs": 4e-06,
+  "max_skok_ostatnie_20ms": 0.00017
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "opis": "Kontrola synchronizacji ust w GOTOWYM pliku wstawki T-10 v7 (ZERO-E01-T10-WIDEO-010). Bez kosztu.",
+ "film": "media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v7.mp4",
+ "ujecia": [
+  {
+   "ujecie": "UJ6-01",
+   "od_s": 0.0,
+   "do_s": 2.917,
+   "otwarcie_tlo": 0.177,
+   "otwarcie_maks": 0.19,
+   "rodzaj": "bez mowy: usta zamkniete",
+   "otwarcie_mediana": 0.183,
+   "otwarcie_p95": 0.19
+  },
+  {
+   "ujecie": "UJ6-02",
+   "od_s": 2.917,
+   "do_s": 14.917,
+   "otwarcie_tlo": 0.006,
+   "otwarcie_maks": 0.178,
+   "rodzaj": "mowa w kadrze",
+   "frazy": [
+    {
+     "mowa_s": [
+      3.417,
+      7.583
+     ],
+     "usta_s": [
+      3.4166666666666665,
+      7.458
+     ],
+     "delta_poczatek_s": 0.0,
+     "delta_koniec_s": -0.125
+    },
+    {
+     "mowa_s": [
+      8.667,
+      8.833
+     ],
+     "usta_s": [
+      8.625,
+      9.0
+     ],
+     "delta_poczatek_s": -0.042,
+     "delta_koniec_s": 0.167
+    },
+    {
+     "mowa_s": [
+      9.625,
+      14.25
+     ],
+     "usta_s": [
+      9.75,
+      14.542
+     ],
+     "delta_poczatek_s": 0.125,
+     "delta_koniec_s": 0.292
+    }
+   ],
+   "max_delta_poczatku_s": 0.125,
+   "najdluzsza_mowa_przy_zamknietych_ustach_s": 0.167,
+   "najdluzszy_ruch_ust_w_ciszy_s": 0.167,
+   "wynik": "OK"
+  },
+  {
+   "ujecie": "UJ6-03",
+   "od_s": 14.917,
+   "do_s": 21.637,
+   "otwarcie_tlo": 0.011,
+   "otwarcie_maks": 0.244,
+   "rodzaj": "mowa w kadrze",
+   "frazy": [
+    {
+     "mowa_s": [
+      15.417,
+      21.042
+     ],
+     "usta_s": [
+      15.416666666666666,
+      21.0
+     ],
+     "delta_poczatek_s": 0.0,
+     "delta_koniec_s": -0.042
+    }
+   ],
+   "max_delta_poczatku_s": 0.0,
+   "najdluzsza_mowa_przy_zamknietych_ustach_s": 0.125,
+   "najdluzszy_ruch_ust_w_ciszy_s": 0.0,
+   "wynik": "OK"
+  },
+  {
+   "ujecie": "UJ6-04",
+   "od_s": 21.637,
+   "do_s": 23.5,
+   "otwarcie_tlo": 0.079,
+   "otwarcie_maks": 0.128,
+   "rodzaj": "bez mowy: usta zamkniete",
+   "otwarcie_mediana": 0.092,
+   "otwarcie_p95": 0.128
+  }
+ ]
+}
