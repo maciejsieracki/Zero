@@ -1,0 +1,35 @@
+{
+ "technika": "edycja wycinka tla + wklejenie z miekka maska i dopasowaniem koloru",
+ "baza": "UJ7-02_start_v3.jpg",
+ "wycinek": [
+  780,
+  300,
+  1100,
+  620
+ ],
+ "maska": [
+  [
+   932,
+   355
+  ],
+  [
+   990,
+   355
+  ],
+  [
+   990,
+   430
+  ],
+  [
+   938,
+   560
+  ],
+  [
+   932,
+   560
+  ]
+ ],
+ "latki": [],
+ "prompt": "The dark office chair right of the centre of this image (in the blurred background, behind the man in the light-blue shirt) is now occupied: a woman with short light-brown hair in a beige sweater sits on it, facing left towards the monitors, working at the keyboard, softly out of focus like the rest of the background. Keep everything else in the image exactly the same: the same soft out-of-focus blur, colours, warm light, composition and anime style. Nobody standing. No readable text.",
+ "wynik_wycinka": "UJ7-02_wycinek_p1.png"
+}

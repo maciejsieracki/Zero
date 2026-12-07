@@ -64,5 +64,17 @@
   "klatka": "UJ7-09-10_start_v5",
   "czas": "2026-12-07 17:12:34",
   "usd": 0.04
+ },
+ {
+  "id": "S6-ref_wycinek_p1",
+  "klatka": "S6-ref-wycinek",
+  "czas": "2026-12-07 17:15:39",
+  "usd": 0.04
+ },
+ {
+  "id": "UJ7-02_wycinek_p1",
+  "klatka": "UJ7-02-wycinek",
+  "czas": "2026-12-07 17:15:53",
+  "usd": 0.04
  }
 ]

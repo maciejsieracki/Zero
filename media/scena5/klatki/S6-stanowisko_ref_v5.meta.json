@@ -1,0 +1,30 @@
+{
+ "technika": "edycja wycinka tla + wklejenie z miekka maska i dopasowaniem koloru",
+ "baza": "S6-stanowisko_ref_v2.jpg",
+ "wycinek": [
+  1100,
+  250,
+  1500,
+  560
+ ],
+ "maska": [
+  1250,
+  285,
+  1440,
+  452
+ ],
+ "latki": [
+  [
+   "S6-stanowisko_ref_v4.jpg",
+   [
+    1545,
+    330,
+    1708,
+    690
+   ],
+   8
+  ]
+ ],
+ "prompt": "Behind the two dark computer monitors in the centre of this image an office worker now sits at that desk, facing the monitors, working: a man with short grey hair and a light shirt, wearing a headset, his head and shoulders clearly visible above and between the two monitors, softly out of focus like the other people in the background. Keep everything else in the image exactly the same: the same soft out-of-focus blur, colours, warm light, composition and anime style. Nobody standing. No readable text.",
+ "wynik_wycinka": "S6-ref_wycinek_p1.png"
+}

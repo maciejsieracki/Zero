@@ -3,7 +3,7 @@
 from PIL import Image, ImageDraw, ImageFont
 import glob
 K = 'klatki/'
-L = [('S6-stanowisko_ref_v2', 'bez zmian - NIEZGODNA'), ('UJ7-01_start_v3', 'ZMIENIONA'), ('UJ7-02_start_v3', 'bez zmian - NIEZGODNA'),
+L = [('S6-stanowisko_ref_v5', 'ZMIENIONA'), ('UJ7-01_start_v3', 'ZMIENIONA'), ('UJ7-02_start_v6', 'ZMIENIONA'),
      ('UJ7-03_start_v4', 'ZMIENIONA'), ('UJ7-04_start_v3', 'bez zmian'), ('UJ7-05_start_v4', 'bez zmian'),
      ('UJ7-06_start_v3', 'bez zmian'), ('UJ7-07_start_v3', 'bez zmian'), ('UJ7-08_start_v5', 'ZMIENIONA'),
      ('UJ7-09-10_start_v6', 'ZMIENIONA'), ('UJ7-11_start_v4', 'ZMIENIONA'), ('UJ7-12_start_v4', 'bez zmian'),
