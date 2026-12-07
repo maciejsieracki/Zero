@@ -671,3 +671,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   w całości. Scena 5 = podgląd v8, scena 6 = v4, T−10 = v7.
 - Decyzja techniczna orkiestratora: w scenie 3 nadmiar audio (0,36 s ponad obraz) przycinany do długości obrazu.
 - Poziomy bez zmian w tej wersji; wyrównanie po pomiarze (MIKS-011) i pokazaniu właścicielowi. Koszt 0.
+
+## ECHO-198 (2026-12-07) — Zasada stała: materiał do recenzji w częściach ok. 4 min
+
+- Słowa właściciela: „Będziemy ciąć te wszystkie sceny po około cztery minuty, odcinki małe, bo łatwiej to wysyłać.
+  Muszę to przesyłać przez WhatsApp i Messenger do recenzji”.
+- Zasada: kolejny gotowy materiał składany w części ok. 4 min, cięte na granicy scen (bez skracania scen).
+- Decyzja techniczna orkiestratora: plik części ≤ 25 MB (limit załącznika Messengera wg wiedzy ogólnej — niepotwierdzony
+  w źródle rzędu 1), format MP4 H.264 + AAC odtwarzany na telefonach; jeśli 25 MB wymaga widocznej utraty jakości — zgłosić.
