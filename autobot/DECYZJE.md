@@ -641,3 +641,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Zmienia ECHO-186 (pasek WHO przez całą wstawkę): pasek WHO znika na cięciu do ujęcia zbliżenia (~16,75 s).
 - Koniec wstawki ucięty po odłożeniu kartki, przed początkiem obrotu głowy w lewo. Bez nowych nagrań, koszt 0. Wynik v6 (z v5).
 - ODCZYT ORKIESTRATORA: „koń” = „koniec”.
+
+## ECHO-195 (2026-12-07) — T−10: skrócić pierwsze ujęcie do ok. 3 s
+
+- Słowa właściciela: „Od trzeciej sekundy de facto możesz zrobić już scenę z przybliżeniem i dialogiem, czyli możesz
+  odciąć końcówkę tego pierwszego ujęcia, bo za długo [...] po dżinglu trwa, kiedy ona zaczyna coś mówić. Tak normalnie
+  w telewizji nie jest.”
+- UJ6-01 kończy się ok. 3,0 s (było 4,75 s); cała dalsza oś przesuwa się o ok. −1,75 s bez innych zmian. Pasek WHO
+  nadal znika na cięciu do UJ6-03. Wyjątek od ECHO-176 (nie skracać ujęć bez dialogu) — na wyraźne polecenie właściciela.
+- Przy okazji (decyzja techniczna orkiestratora, uwaga Evaluatora do v6): wyciszenie tła na końcu zaczyna się ok. 25,2 s
+  osi v6 (po przesunięciu odpowiednio wcześniej), żeby szelest odłożenia kartki grał w pełni. Wynik v7, koszt 0.
