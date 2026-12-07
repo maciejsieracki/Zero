@@ -23,5 +23,6 @@
   "modulacja_sylabowa_3_6Hz": 0.01,
   "dominujace_klasy_wysokosci": "C:0.51 A:0.27 E:0.21",
   "wokal_mowa": "brak (force_instrumental=true gwarantuje instrumental wg dokumentacji; heurystyka: modulacja sylabowa 3-6 Hz ponizej wartosci 0,25 zmierzonej dla dialogu sceny 2)"
- }
+ },
+ "status_E01": "NIEUZYWANY W E01 (ECHO-166 Q10 A: koniec Zero Day - muzyka gasnie, dwa ostatnie kadry w ciszy; TM-04 poza E01). Szkic zostaje na pozniejsze odcinki."
 }

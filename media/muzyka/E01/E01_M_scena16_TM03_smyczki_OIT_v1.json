@@ -1,0 +1,28 @@
+{
+ "plik": "E01_M_scena16_TM03_smyczki_OIT_v1.mp3",
+ "motyw": "TM-03 faktura (smyczki, bez melodii i pulsu)",
+ "scena_nowy_numer": 16,
+ "decyzja": "ECHO-166 Q09 B",
+ "zadana_dlugosc_ms": 90000,
+ "prompt": "Instrumental, 90 seconds. Extremely quiet sustained string texture, violas and cellos only, one long held chord in a narrow low-middle range, played very softly with mutes, no melody, no rhythm, no pulse, no swells, no crescendo, cold and still, like a held breath in a hospital room at night. Structure: 0-4 s very slow entry from silence; 4-80 s the same soft held texture, unchanging, with only slow natural bow changes; 80-86 s even fade out to complete silence; 86-90 s silence. No percussion, no piano, no synths, no choir, no vocals, no humming, no spoken words.",
+ "data": "2026-12-07 16:50:42",
+ "kredyty_szacunek": 1238,
+ "obrobka": "wyciete 0-9,0 s ciszy z poczatku (wygenerowany plik zaczynal sie 10 s cisza) i ogon ciszy po 81 s; plik = 9,0-81,0 s oryginalu; ponowne kodowanie MP3 192 kb/s; bez zmiany glosnosci",
+ "kontrola": {
+  "dlugosc_s": 72.05,
+  "loudness_LUFS": -22.1,
+  "szczyt_dBFS": -6.5,
+  "ksztalt": "0-2 s cisza; 2-12 s powolne wejscie; ok. 12-63 s plateau (lekki stopien ok. +8 dB okolo 24 s); 63-67 s wygaszenie; 67-72 s cisza (-86..-89 dBFS) - koniec bez uciecia",
+  "dzwiek_slyszalny_s": "ok. 2-67 (ok. 65 s)",
+  "modulacja_sylabowa_3_6Hz": 0.05,
+  "wokal_mowa": "brak (force_instrumental=true; heurystyka modulacji ponizej 0,25 dialogu sceny 2)"
+ },
+ "parametry": {
+  "force_instrumental": true,
+  "output_format": "mp3_44100_192",
+  "model": "domyslny API (bez parametru)"
+ },
+ "wersja": 1,
+ "kredyty_pomiar": "pomiar konta lacznie dla 3 plikow: 44 335 -> 45 683 = 1 348 kredytow (98 s audio, ok. 13,76 kr/s); wartosc per plik = dlugosc zadana x 13,76",
+ "licencja": "plan Creator: Media Rights wylaczaja film/TV - RYZYKO LICENCJI, do rozwiazania przed publikacja (ECHO-166 Q12)"
+}

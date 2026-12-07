@@ -6,7 +6,7 @@
 | Rola | Operator (AutoBot) |
 | Numeracja | **NOWA** (numer sceny = kolejność w filmie, ECHO-123). Biblia dźwięku `A07` używa DAWNYCH numerów — przeliczenie wg `docs/produkcja/NUMERACJA_SCEN_E01.md`; dawny numer podany w nawiasie przy każdej scenie |
 | Źródła | `docs/produkcja/pakiet/A07_biblia_dzwieku.md` (§3 FD-01, FD-02, FD-09; §8 mapa muzyczna; §9 motywy TM-01…TM-04; §10 cisze; §11 PM-04; §14.3 przejścia PD; §15 RD; §17 Q1–Q3), `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md` (nagłówki, uwagi „Muzyka:”/„Cisza”, scenopisy wg filmu), pliki `media/E01_ADAM_sceny_finalne/` (ffprobe) |
-| Status | Opis = **PROPOZYCJA** do odsłuchu. Kanonu nie rozstrzyga: pytania A07 Q1–Q3 i rozbieżności są oznaczone „DO DECYZJI WŁAŚCICIELA” z propozycją domyślną |
+| Status | Opis = **PROPOZYCJA** do odsłuchu. Pytania o muzykę Q07–Q12 **rozstrzygnięte — ECHO-166** (2026-12-07): sceny przeszłości 5, 7, 10, 13 z muzyką; TM-02 na fortepian; scena 16 beep + bardzo ciche smyczki; Zero Day — dwa ostatnie kadry w ciszy, TM-04 poza E01; dżingle TV w T−10 i T−7; ElevenLabs na razie (ryzyko licencji — sek. 5). Pozostałe pozycje „DO DECYZJI WŁAŚCICIELA” (sek. 4) bez zmian |
 | Pliki robocze | `media/muzyka/E01/` (mp3 + json z promptem), podglądy `media/muzyka/E01/podglad/`, paczka `media/muzyka/E01/E01_muzyka_wersje_robocze.zip` |
 
 ---
@@ -41,7 +41,7 @@ Cytat właściciela: „pełna głośność muzyki jest na początku i na końcu
 
 **Poziomy w tym dokumencie (interpretacja do potwierdzenia; nieaktualne od ECHO-165 — zostawione jako historia v1).** „−24 dB / −14 dB” czytam jako **szczyt muzyki względem pełnej skali** (dBFS) w danym oknie. Dialog w gotowych scenach ma ok. −26 LUFS (scena 2, audio v10), więc muzyka o głośności −24 LUFS byłaby głośniejsza od mowy; szczyt −24 dBFS daje muzykę ok. 7–10 LU pod dialogiem. Tak zrobione są podglądy (sek. 6).
 
-**Motyw TM-02 — jedna fraza, cztery warianty (propozycja).** Fraza pięciu nut fortepianu w a-moll: **A – C – E – D – C**, niedomknięta. Fortepian (a nie skrzypce), bo czołówka już ma pojedyncze nuty fortepianu A4/B♭4 i pad a-moll — motyw przeszłości „wyrasta” z czołówki. Wybór instrumentu: DO DECYZJI WŁAŚCICIELA (A07 §9: „piano albo skrzypce solo, jedno z dwóch na cały odcinek”).
+**Motyw TM-02 — jedna fraza, cztery warianty.** Fraza pięciu nut fortepianu w a-moll: **A – C – E – D – C**, niedomknięta. **Instrument: fortepian solo na cały odcinek — zatwierdzone (ECHO-166 Q08 A).** Czołówka już ma pojedyncze nuty fortepianu A4/B♭4 i pad a-moll — motyw przeszłości „wyrasta” z czołówki. Wariant skrzypcowy (A07 §9) nie jest już rozważany. Muzyka w scenach przeszłości 5, 7, 10, 13 — **zatwierdzone (ECHO-166 Q07 A)**.
 
 | Wariant | Scena | Tempo | Ile razy fraza | Kształt |
 |---|---|---|---|---|
@@ -60,14 +60,14 @@ Cytat właściciela: „pełna głośność muzyki jest na początku i na końcu
 | 1 | S3 | Oslo, BSL-4 | 44,5 s (zm.) | NIE | — | — |
 | 2 | S1 | Nowy Świat, Michał i Karolina | 81,0 s (zm.) | **TAK** | TM-01 | `E01_M_scena02_TM01_terazniejszosc_v1/_v2` |
 | 3 | S2 | PSE, „Normalna środa” | 62,2 s (zm.) | NIE (hum sali, nie muzyka) | — | — |
-| — | W-10 | wstawka T−10 | ok. 45 s | NIE; ewent. dżingiel diegetyczny — do decyzji | — | — |
+| — | W-10 | wstawka T−10 | ok. 45 s | **DŻINGIEL TV** diegetyczny 3–4 s z telewizora (ECHO-166 Q11 B); poza tym bez muzyki | — (diegetyczny) | `E01_M_wstawkaT10_dzingiel_TV_v1` |
 | 4 | S4 | szpital, Aga | 72,5 s (zm.) | NIE | — | — |
-| 5 | P1 | Vera, UW, Dąbrowski | 134,0 s (zm.) | **TAK** (do decyzji Q1/RD-05; domyślnie tak) | TM-02 w.1 | `E01_M_scena05_TM02w1_przeszlosc_v1_amoll` (zalecana), `_v1`, `_v2`, `_v3` |
+| 5 | P1 | Vera, UW, Dąbrowski | 134,0 s (zm.) | **TAK** (zatwierdzone, ECHO-166 Q07 A) | TM-02 w.1 | `E01_M_scena05_TM02w1_przeszlosc_v1_amoll` (zalecana), `_v1`, `_v2`, `_v3` |
 | 6 | S5 | PSE popołudnie, Marta, Karolina | 73,7 s (zm. audio) | NIE | — | — |
 | 7 | P2 | „Mamma!” | ok. 4 min | **TAK** (j.w.) | TM-02 w.2 | `E01_M_scena07_TM02w2_przeszlosc_v2` (zalecana, a-moll), `_v1` |
 | 8 | S6 | PSE, Ares IV milczy | ok. 2 min | NIE | — | — |
 | 9 | S8 | Vera, Oslo, wieczór | ok. 1,5 min | NIE | — | — |
-| — | W-7 | wstawka T−7 | ok. 1 min | NIE; ewent. nakładające się dżingle kanałów — do decyzji | — | — |
+| — | W-7 | wstawka T−7 | ok. 1 min | **DŻINGIEL TV** diegetyczny 3–4 s z telewizora (ECHO-166 Q11 B), nakładany na dżingiel z T−10 (kilka kanałów naraz) | — (diegetyczny) | `E01_M_wstawkaT7_dzingiel_TV_v1` (+ `E01_M_wstawkaT10_dzingiel_TV_v1`) |
 | 10 | P3 | zdrada | ok. 5 min | **TAK** (j.w.), gaśnie w chwili odkrycia | TM-02 w.3 | `E01_M_scena10_TM02w3_przeszlosc_v1` |
 | 11 | S7 | wideokonferencja | ok. 3 min | NIE | — | — |
 | 12 | S9 | salon Marty | ok. 3 min | NIE (telewizor diegetyczny) | — | — |
@@ -75,13 +75,13 @@ Cytat właściciela: „pełna głośność muzyki jest na początku i na końcu
 | 13 | P4 | kradzież badań | ok. 3,5 min | **TAK** (j.w.), ledwie słyszalna | TM-02 w.4 | `E01_M_scena13_TM02w4_przeszlosc_v1` |
 | 14 | S10 | pokój Karoliny | ok. 2,5 min | NIE („Cisza. Bez muzyki.” w scenariuszu) | — | — |
 | 15 | S11 | PSE, puste krzesła | ok. 3,5 min | NIE | — | — |
-| 16 | S12 | OIT, Paweł | ok. 5 min | **DO DECYZJI (Q2)**; domyślnie NIE (sam beep) | (TM-03 faktura) | nie generowano |
+| 16 | S12 | OIT, Paweł | ok. 5 min | **TAK — beep + bardzo ciche smyczki** (ECHO-166 Q09 B), wygasają zanim scena się kończy | TM-03 faktura | `E01_M_scena16_TM03_smyczki_OIT_v1` |
 | — | W-1 | wstawka T−1 | ok. 45 s | NIE | — | — |
 | 17 | S13 | korytarz, świt | ok. 2 min | NIE | — | — |
-| 18 | S14 | Zero Day | ok. 4 min | **TAK** (scenariusz); koniec **DO DECYZJI (Q3)** | TM-03 (+ TM-04 wg Q3) | `E01_M_scena18_TM03_zero_day_v1`, `E01_M_scena18_TM04_motyw_glowny_v1` |
+| 18 | S14 | Zero Day | ok. 4 min | **TAK** (scenariusz); koniec: muzyka gaśnie, **dwa ostatnie kadry w ciszy** (ECHO-166 Q10 A) | TM-03 | `E01_M_scena18_TM03_zero_day_v1`; `E01_M_scena18_TM04_motyw_glowny_v1` — **nieużywany w E01** |
 | 19 | S15 | statek widmo | ok. 1,5 min | NIE („Reżysersko: bez muzyki”) | — | — |
 
-Łącznie muzyka (propozycja domyślna): sceny 2, 5, 7, 10, 13, 18 (+ istniejąca czołówka). Krzywa: pełna ciepła muzyka na początku (2), coraz rzadszy motyw przeszłości (5→7→10→13), potem cisza aż do Zero Day — zgodnie z FD-01/FD-02.
+Łącznie muzyka (po ECHO-166): sceny 2, 5, 7, 10, 13, 16 (ledwie słyszalne smyczki), 18 (+ istniejąca czołówka) oraz diegetyczne dżingle TV we wstawkach T−10 i T−7. Krzywa: pełna ciepła muzyka na początku (2), coraz rzadszy motyw przeszłości (5→7→10→13), potem prawie cisza (16 — faktura na granicy słyszalności) aż do Zero Day — zgodnie z FD-01/FD-02.
 
 ---
 
@@ -138,10 +138,13 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 ### Wstawka T−10 — wiadomości (dawna W-10) · ok. 45 s
 
-- **Muzyka:** NIE jako muzyka filmowa. **DO DECYZJI WŁAŚCICIELA (Q1, RD-02):** `U04 L23` „Diegetic — muzyka studia TV. Jingle newsowy. Normalny.”, beat `BW10` „cicha muzyczka wejściowa serwisu” vs zakaz muzyki w klipie. **Propozycja domyślna:** krótki dżingiel diegetyczny (2–4 s, z „telewizora”, wąskie pasmo) na wejściu programu, dokładany w montażu; potem tylko studio. Ton: profesjonalny, „normalny”.
+- **Muzyka:** NIE jako muzyka filmowa; **TAK — krótki dżingiel telewizyjny, diegetyczny (rozstrzygnięte, ECHO-166 Q11 B).** Źródła: `U04 L23` „Diegetic — muzyka studia TV. Jingle newsowy. Normalny.”, beat `BW10` „cicha muzyczka wejściowa serwisu”.
+- **Opis dżingla:** 3–4 s, dźwięk **z telewizora** (nie z głośników filmu): neutralny serwis informacyjny, kilka czystych jasnych akordów i miękki ton wznoszący, czyste zakończenie. **Bez melodii przypominającej znane dżingle** (żadnych stacji istniejących). Ton: profesjonalny, „normalny”, uspokajający.
+- **Montaż:** na wejściu programu, przed pierwszym słowem prezentera (MU-01 — nie na słowie); filtr „telewizor” (pasmo ok. 200–6000 Hz, lekki pogłos pokoju); poziom jak dźwięk studia z telewizora. Dalej tylko studio. Dżingiel to dźwięk diegetyczny — zasada ECHO-165 (100%/50%) go nie dotyczy, bo kończy się przed pierwszą kwestią.
+- **Plik:** `media/muzyka/E01/E01_M_wstawkaT10_dzingiel_TV_v1.mp3` (4,0 s) — „kanał A”, ten sam plik wraca w T−7 jako jeden z nakładających się kanałów.
 - **Czego unikać:** dramatycznego newsowego „alarmu” — tu jeszcze „zarządzany niepokój”.
-- **Prompt EN (gdyby właściciel wybrał dżingiel; nie generowano):**
-  > Short TV news ident, 3 seconds, neutral and professional, bright synth stabs and a soft rising tone, ends cleanly, no vocals, no voice-over.
+- **Prompt EN (użyty):**
+  > Short diegetic TV news channel ident, 4 seconds, heard from a television set in a living room. Neutral, calm, professional information-service sting: a few clean bright synth chords and a soft rising tone, then a short clean ending with a little natural decay. Original and generic, not resembling any famous news theme. Ordinary and reassuring, no drama, no alarm, no drums, no vocals, no voice-over, no spoken words.
 
 ### Scena 4 — szpital, Aga (dawna S4) · 72,5 s
 
@@ -152,7 +155,7 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 ### Scena 5 — Vera, UW, Dąbrowski (dawny blok P1) · 134,0 s (film zamknięty)
 
-- **Muzyka:** TAK — **DO DECYZJI WŁAŚCICIELA (Q1, RD-05)**: `U04 L21` „Delikatna — temat przeszłości. Piano lub smyczki.” vs beat `BP1 L16` „Brak muzyki.” (beat opisuje klip — zgodne przy dwóch warstwach). **Propozycja domyślna:** tak, TM-02 w.1 w montażu.
+- **Muzyka:** TAK — **zatwierdzone (ECHO-166 Q07 A)**: TM-02 w.1 w montażu, fortepian (Q08 A). Źródła: `U04 L21` „Delikatna — temat przeszłości. Piano lub smyczki.” vs beat `BP1 L16` „Brak muzyki.” (beat opisuje klip — zgodne przy dwóch warstwach).
 - **Motyw:** TM-02 PRZESZŁOŚĆ, wariant 1 (najpełniejszy).
 - **Charakter i emocja:** kameralnie, ciepło, lekka nostalgia; początek historii Very — nieśmiała pewność siebie, nowe miejsce, zainteresowanie Dąbrowskiego. Bez zapowiedzi zdrady.
 - **Instrumentarium:** fortepian solo, blisko, dość sucho, krótki naturalny pogłos. Bez smyczków (zostają dla Zero Day).
@@ -179,7 +182,7 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 ### Scena 7 — „Mamma!” (dawny blok P2) · ok. 4 min (szacunek scenariusza)
 
-- **Muzyka:** TAK — DO DECYZJI WŁAŚCICIELA (Q1, RD-05): `U04 L25` „Delikatna — ten sam temat przeszłości. Ciągłość z P1 — widz rozpoznaje motyw.” vs `BP2 L22` „Brak muzyki.” **Propozycja domyślna:** tak.
+- **Muzyka:** TAK — **zatwierdzone (ECHO-166 Q07 A)**, fortepian (Q08 A). Źródła: `U04 L25` „Delikatna — ten sam temat przeszłości. Ciągłość z P1 — widz rozpoznaje motyw.” vs `BP2 L22` „Brak muzyki.”
 - **Motyw:** TM-02 w.2.
 - **Charakter i emocja:** codzienność, która się zrosła; bliskość przy tablicy, potem kuchnia i dziecko. Czułość z cieniem.
 - **Instrumentarium:** ten sam fortepian solo.
@@ -206,12 +209,17 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 ### Wstawka T−7 — wiadomości (dawna W-7) · ok. 1 min
 
-- **Muzyka:** NIE jako muzyka filmowa. `U04 L27` „Diegetic — kilka kanałów naraz, dźwięki się nakładają, chaos.”; `BW7` „brak muzyki scenariuszowej”. **DO DECYZJI (Q1):** propozycja domyślna — tylko nakładające się dźwięki kanałów (mowa, ewentualnie urywki dżingli z telewizorów) w montażu, bez tematu.
-- **Prompt EN:** nie dotyczy (urywki dżingli — jak przy T−10, jeśli decyzja „tak”).
+- **Muzyka:** NIE jako muzyka filmowa; **TAK — krótki dżingiel telewizyjny, diegetyczny (rozstrzygnięte, ECHO-166 Q11 B).** Źródła: `U04 L27` „Diegetic — kilka kanałów naraz, dźwięki się nakładają, chaos.”; `BW7` „brak muzyki scenariuszowej”.
+- **Opis dżingla:** 3–4 s, z telewizora, neutralny serwis informacyjny **innego nadawcy** („kanał B”: miękkie elektryczne pianino, trzy nuty syntezatora, pad), **bez melodii przypominającej znane dżingle**.
+- **Dlaczego osobny plik, a nie ten sam co w T−10:** T−7 to „kilka kanałów naraz”. Dwa różne dżingle (kanał A z T−10 i kanał B) nałożone z przesunięciem ok. 1–1,5 s i różną barwą „telewizora” dają słyszalnie dwa źródła; ten sam motyw dwa razy brzmiałby jak echo jednego kanału. Kanał A wraca rozpoznawalnie z T−10 (ciągłość: „ten sam serwis, ale już nie sam”).
+- **Montaż:** oba dżingle pod nakładającą się mową kanałów, każdy z innym filtrem telewizora; bez tematu filmowego.
+- **Plik:** `media/muzyka/E01/E01_M_wstawkaT7_dzingiel_TV_v1.mp3` (4,0 s) + `E01_M_wstawkaT10_dzingiel_TV_v1.mp3`.
+- **Prompt EN (użyty):**
+  > Short diegetic TV news channel ident, 4 seconds, heard from a television set. A different channel from another broadcaster: neutral information-service sting with soft electric piano and a light synth pluck figure of three notes, a gentle pad underneath, ending cleanly with short decay. Original and generic, not resembling any famous news theme. Professional, slightly brisk, no drama, no alarm, no drums, no vocals, no voice-over, no spoken words.
 
 ### Scena 10 — zdrada (dawny blok P3) · ok. 5 min
 
-- **Muzyka:** TAK — DO DECYZJI (Q1, RD-05): `U04 L28` „Vera odkrywa zdradę: muzyka wygasa w momencie odkrycia. Cisza po cięciu do mieszkania.” **Propozycja domyślna:** tak, tylko na korytarzu.
+- **Muzyka:** TAK — **zatwierdzone (ECHO-166 Q07 A)**, fortepian (Q08 A), tylko na korytarzu. Źródło: `U04 L28` „Vera odkrywa zdradę: muzyka wygasa w momencie odkrycia. Cisza po cięciu do mieszkania.”
 - **Motyw:** TM-02 w.3.
 - **Charakter i emocja:** pewność kobiety u szczytu kariery, potem kamienna twarz; motyw zaczyna się, łamie i gaśnie.
 - **Instrumentarium:** fortepian solo.
@@ -242,7 +250,7 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 ### Scena 13 — kradzież badań (dawny blok P4) · ok. 3,5 min
 
-- **Muzyka:** TAK — DO DECYZJI (Q1, RD-05): `U04 L32` „muzyka wchodzi gdy rozumie co widzi, wygasa gdy zamyka laptopa”; `U04 L49` „prawie nie istnieje”. **Propozycja domyślna:** tak, ledwie słyszalna.
+- **Muzyka:** TAK — **zatwierdzone (ECHO-166 Q07 A)**, fortepian (Q08 A), ledwie słyszalna. Źródła: `U04 L32` „muzyka wchodzi gdy rozumie co widzi, wygasa gdy zamyka laptopa”; `U04 L49` „prawie nie istnieje”.
 - **Motyw:** TM-02 w.4.
 - **Charakter i emocja:** odrętwienie. „Jej twarz — nic. Absolutnie nic.”
 - **Instrumentarium:** fortepian, pojedyncze nuty, pedał.
@@ -268,10 +276,20 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 ### Scena 16 — OIT, Paweł (dawna S12) · ok. 5 min
 
-- **Muzyka:** **DO DECYZJI WŁAŚCICIELA (A07 Q2, RD-03).** (A) `U04 L36` „Bardzo cicha — smyczki na tle … Muzyka wygasa zanim scena się kończy.”; (B) `BS12 L17` „Brak muzyki.”, `ARCH-01 L14` „bez muzyki która łączy”. **Propozycja domyślna (A07 §8.1):** B — sam beep monitora jako metrum, bez smyczków. Dlatego **nie generowano** wersji roboczej.
-- **Gdyby A:** faktura TM-03 bez pulsu (MU-05), dźwięki długie, bardzo ciche (−30 dBFS), wygaszona przed „Monitor bije. Bije. Bije.”; beep zostaje nienaruszony.
-- **Prompt EN (gotowy, niewygenerowany):**
-  > Instrumental, 60 seconds. Extremely quiet sustained string texture, violas and cellos only, one long held chord in a narrow range, no melody, no rhythm, no pulse, no swells, cold and still, fading out completely by 55 s. No percussion, no synths, no vocals.
+- **Muzyka:** TAK — **beep monitora + bardzo ciche smyczki (rozstrzygnięte, ECHO-166 Q09 B)**. Źródło: `U04 L36` „Bardzo cicha — smyczki na tle … Muzyka wygasa zanim scena się kończy.” (beat `BS12 L17` „Brak muzyki.” opisuje klip — muzyka tylko w montażu, FD-09).
+- **Motyw:** TM-03 jako faktura (MU-05): bez melodii, bez pulsu, bez narastania. Beep monitora pozostaje metrum sceny i jest nienaruszony.
+- **Charakter i emocja:** wstrzymany oddech w sali nocą; „Obie wiedzą.” Muzyka nie komentuje, jest na granicy słyszalności.
+- **Instrumentarium:** altówki i wiolonczele z tłumikami, jeden długi akord w wąskim, nisko-średnim zakresie.
+- **Poziom:** pełna głośność tej sceny (100%) = szczyt **ok. −30 dBFS** (ok. 16 dB ciszej niż „pełna” w scenach 2 i 5); pod dialogiem wg ECHO-165 stale 50% (−6 dB) = szczyt ok. −36 dBFS. Ma być ciszej niż beep monitora.
+- **Kształt (oś sceny jeszcze nie istnieje — scenariusz: ok. 5 min):**
+  - wejście z ciszy na pierwszym kadrze (Paweł, monitor; bez dialogu) — 100%; rampa do 50% kończy się na starcie „Przepraszam, że zawsze mówiłem…”;
+  - pod całym dialogiem stale 50% (także w pauzie „Cisza. Monitor bije.” i „po dłuższej chwili”);
+  - po ostatniej kwestii („Jestem tu. Nigdzie nie idę.”) powrót do 100% (rampa 0,5 s, ECHO-165), potem **wygaszenie zanim scena się kończy**: smyczki znikają całkowicie co najmniej 5–8 s przed cięciem; „Aga ściska jego rękę… Monitor bije. Bije. Bije.” — **sam beep**, bez muzyki, aż do cięcia na wstawkę T−1 (tam cisza, CS-15).
+  - Wersja robocza ma ok. 65 s brzmienia; scena jest dłuższa — w montażu faktura przedłużona pętlą odcinka plateau (ok. 12–63 s pliku) z przenikaniem 4 s (brak melodii i pulsu, więc szew niesłyszalny), dopasowana do zmierzonej osi sceny.
+- **Długość pliku:** 72,0 s (brzmienie ok. 2–67 s, potem cisza).
+- **Czego unikać:** melodii, crescenda, „wzruszających” zwrotów, wysokich skrzypiec; muzyka nie może zagłuszyć ani zastąpić beepu; nic pod ostatnim „Bije.”
+- **Prompt EN (użyty; zamówione 90 s, wycięta cisza z początku i końca):**
+  > Instrumental, 90 seconds. Extremely quiet sustained string texture, violas and cellos only, one long held chord in a narrow low-middle range, played very softly with mutes, no melody, no rhythm, no pulse, no swells, no crescendo, cold and still, like a held breath in a hospital room at night. Structure: 0-4 s very slow entry from silence; 4-80 s the same soft held texture, unchanging, with only slow natural bow changes; 80-86 s even fade out to complete silence; 86-90 s silence. No percussion, no piano, no synths, no choir, no vocals, no humming, no spoken words.
 
 ### Wstawka T−1 — premier (dawna W-1) · ok. 45 s
 
@@ -285,19 +303,19 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 ### Scena 18 — Zero Day (dawna S14) · ok. 4 min
 
-- **Muzyka:** TAK wg scenariusza (rząd 1): „Muzyka: narasta od zera. Smyczki, cisza, smyczki.” **Rozbieżności (DO DECYZJI WŁAŚCICIELA):** RD-06 (`U04 L8` „Zero Day to cisza z sygnałami alarmowymi” vs scenariusz) i **Q3 — zakończenie** (RD-04): (A) motyw główny 4–5 s przed czernią (`U04 L54`), (B) ostatni smyczek urywa się (`BZD L136`), (C) muzyka wygasa po pierwszym z trzech ostatnich kadrów, dwa ostatnie w ciszy (`U03 L113`). **Propozycja domyślna:** TM-03 wg scenariusza (dwa wejścia smyczków z ciszą pomiędzy), zakończenie **C** (najbliższe FD-02 i ciszy Karoliny/Very z `U04 L39`); TM-04 wygenerowany do porównania wariantu A.
-- **Motyw:** TM-03 ZERO DAY (faktura bez melodii); TM-04 wg Q3.
+- **Muzyka:** TAK wg scenariusza (rząd 1): „Muzyka: narasta od zera. Smyczki, cisza, smyczki.” **Zakończenie rozstrzygnięte (ECHO-166 Q10 A, A07 Q3 / RD-04):** muzyka gaśnie, **dwa ostatnie kadry w ciszy** (`U03 L113`: wygasa po pierwszym z trzech ostatnich kadrów). **TM-04 (motyw główny) poza E01** — nie wchodzi przed czernią. Rozbieżność RD-06 (`U04 L8` „Zero Day to cisza z sygnałami alarmowymi” vs scenariusz) — bez zmian, obowiązuje scenariusz (rząd 1): TM-03, dwa wejścia smyczków z ciszą pomiędzy.
+- **Motyw:** TM-03 ZERO DAY (faktura bez melodii). TM-04 — nieużywany w E01 (ECHO-166 Q10 A).
 - **Charakter i emocja:** nie komentuje, towarzyszy; mechanicznie, zimno.
 - **Instrumentarium:** sekcja smyczkowa, długie równe dźwięki w wąskim ambitusie; bez perkusji, syntezatorów, chóru.
 - **Tempo:** brak pulsu.
 - **Tonacja / barwa:** ciemna, klaster bez funkcji harmonicznej.
-- **Kształt (punkty źródłowe; osi sceny w ms jeszcze nie ma, BD-04):** start „od zera” przy mapie świata razem z pierwszym sygnałem syreny (PD-21); narastanie liniowe ok. 40 s (`U04 L39`) z jedną przerwą ciszy (scenariusz: „smyczki, cisza, smyczki”; w wersji roboczej 16–19 s); wygaszenie mechaniczne przy „Powrót do Marty” (`U04 L39`); „Sala bez pytań. Cisza zamiast pytań.” (CS-16) — muzyka już nie gra; koniec wg Q3; czerń ≥ 3 s ciszy (CS-17).
+- **Kształt (punkty źródłowe; osi sceny w ms jeszcze nie ma, BD-04):** start „od zera” przy mapie świata razem z pierwszym sygnałem syreny (PD-21); narastanie liniowe ok. 40 s (`U04 L39`) z jedną przerwą ciszy (scenariusz: „smyczki, cisza, smyczki”; w wersji roboczej 16–19 s); wygaszenie mechaniczne przy „Powrót do Marty” (`U04 L39`); „Sala bez pytań. Cisza zamiast pytań.” (CS-16) — muzyka już nie gra; koniec: wygaszenie najpóźniej na pierwszym z trzech ostatnich kadrów, dwa ostatnie kadry w ciszy (ECHO-166 Q10 A); czerń ≥ 3 s ciszy (CS-17).
 - **Poziom:** bez dialogu, ale pod syrenami: od 0 do −16 dBFS szczyt na plateau; pod kwestią rzecznika WHO muzyki już nie ma.
-- **Długość:** TM-03 **55 s** (narastanie ok. 40 s + wygaszenie); TM-04 **8 s** (4–5 s motywu + ogon ok. 3 s).
+- **Długość:** TM-03 **55 s** (narastanie ok. 40 s + wygaszenie). (TM-04 8 s — wygenerowany wcześniej do porównania, **nieużywany w E01**.)
 - **Czego unikać:** melodii, pulsu perkusyjnego, „epickiego” crescenda, chóru; w TM-04 — rozwinięcia tematu.
 - **Prompt EN TM-03 (użyty):**
   > Instrumental string texture for a montage of a global catastrophe, 55 seconds. String section only (violins, violas, cellos, double basses), long sustained bowed notes in a narrow pitch range, no melody, no chord changes, no rhythm, no pulse. Cold, mechanical, neutral: it accompanies and does not comment. Structure: 0-16 s starts from complete silence with a very slow, even, linear swell of one sustained string cluster; 16-19 s the strings stop, near silence; 19-42 s the strings re-enter from nothing and grow linearly and mechanically, adding lower octaves, to a dense but not loud plateau; 42-55 s an even, mechanical fade to silence, no final chord, no resolution. No percussion, no synths, no choir, no vocals, no spoken words.
-- **Prompt EN TM-04 (użyty):**
+- **Prompt EN TM-04 (użyty; plik `E01_M_scena18_TM04_motyw_glowny_v1` — NIEUŻYWANY W E01, ECHO-166 Q10 A; zostaje jako szkic na później):**
   > Instrumental main title motif, 8 seconds. Solo acoustic piano with a very soft, high sustained string note underneath. A short phrase of about four to five seconds in A minor that only hints at a theme (A, C, E, then rising to G, left open): a promise, not a development. Then about three seconds of natural decay into silence. Calm, cold, unresolved. No drums, no percussion, no vocals, no spoken words.
 - **Uwaga:** TM-04 nie ma opisu w źródłach (BD-08) — fraza A–C–E–G to **propozycja** wyprowadzona z TM-02 (ta sama tonacja, początek tej samej frazy, ale „otwarta” w górę).
 
@@ -313,15 +331,15 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 
 | Nr | Pytanie | Warianty | Propozycja domyślna (użyta w wersjach roboczych) |
 |---|---|---|---|
-| A07-Q1 | Reguła audio: muzyka tylko w montażu? Diegetyczna (kawiarnia w scenie 2, dżingle T−10/T−7)? | A dwie warstwy bez muzyki diegetycznej; B jak A + diegetyczna; C muzyka z modelu wideo | A + dżingle diegetyczne dokładane w montażu tylko po Twojej zgodzie; kawiarnia w scenie 2 — nie (TM-01 wystarcza) |
-| A07-Q1 / RD-05 | Bloki przeszłości (sceny 5, 7, 10, 13): `U04` „delikatna” vs beaty „Brak muzyki” | tak (TM-02 w montażu) / nie | tak, TM-02 w 4 wariantach |
-| A07-Q2 / RD-03 | Scena 16 (OIT): smyczki bardzo cicho czy sam beep | A smyczki / B sam beep / C inne | B — sam beep (nie generowano; prompt gotowy) |
-| A07-Q3 / RD-04 | Koniec muzyki w Zero Day (scena 18) | A motyw główny 4–5 s / B urwany smyczek / C dwa ostatnie kadry w ciszy | C; TM-04 wygenerowany do porównania |
+| A07-Q1 | Reguła audio: muzyka tylko w montażu? Diegetyczna (kawiarnia w scenie 2, dżingle T−10/T−7)? | A dwie warstwy bez muzyki diegetycznej; B jak A + diegetyczna; C muzyka z modelu wideo | A + dżingle diegetyczne. **Dżingle T−10/T−7: ROZSTRZYGNIĘTE — ECHO-166 Q11 B** (dokładane w montażu, z telewizora). Kawiarnia w scenie 2 — nie (TM-01 wystarcza) |
+| A07-Q1 / RD-05 | Bloki przeszłości (sceny 5, 7, 10, 13): `U04` „delikatna” vs beaty „Brak muzyki” | tak (TM-02 w montażu) / nie | **ROZSTRZYGNIĘTE — ECHO-166 Q07 A:** tak, TM-02 w 4 wariantach |
+| A07-Q2 / RD-03 | Scena 16 (OIT): smyczki bardzo cicho czy sam beep | A smyczki / B sam beep / C inne | **ROZSTRZYGNIĘTE — ECHO-166 Q09 B:** beep + bardzo ciche smyczki (wersja robocza `E01_M_scena16_TM03_smyczki_OIT_v1`) |
+| A07-Q3 / RD-04 | Koniec muzyki w Zero Day (scena 18) | A motyw główny 4–5 s / B urwany smyczek / C dwa ostatnie kadry w ciszy | **ROZSTRZYGNIĘTE — ECHO-166 Q10 A:** muzyka gaśnie, dwa ostatnie kadry w ciszy; TM-04 poza E01 (plik nieużywany) |
 | RD-06 | Zero Day: muzyka czy „cisza z sygnałami” | scenariusz (smyczki) / `U04 L8` (cisza) | scenariusz (rząd 1) |
-| M-1 | Instrument TM-02 | fortepian / skrzypce solo | fortepian (ciągłość z czołówką) |
+| M-1 | Instrument TM-02 | fortepian / skrzypce solo | **ROZSTRZYGNIĘTE — ECHO-166 Q08 A:** fortepian |
 | M-2 | Czołówka (scena 0) | bez zmian / TM-04 / nuta pod ADAM | bez zmian |
 | M-3 | Interpretacja poziomów −24/−14 dB | szczyt dBFS (tu) / względem dialogu (A07 PM-01) | szczyt dBFS |
-| M-4 | **Licencja: plan Creator wyklucza film i TV** (sek. 5) | zmiana planu na Enterprise / inne źródło muzyki (Q8: biblioteka, kompozytor) / używać wersji tylko jako szkiców referencyjnych | **szkice referencyjne** do czasu decyzji |
+| M-4 | **Licencja: plan Creator wyklucza film i TV** (sek. 5) | zmiana planu na Enterprise / inne źródło muzyki (Q8: biblioteka, kompozytor) / używać wersji tylko jako szkiców referencyjnych | **ECHO-166 Q12: na razie ElevenLabs**; licencja **do rozwiązania przed publikacją** — sek. 5.1 |
 
 ---
 
@@ -343,6 +361,17 @@ Pola: muzyka (tak/nie/do decyzji + źródło), motyw, charakter i emocja, instru
 - §2.2: „you retain any and all rights in and to your Input and Output”.
 
 **Wniosek (do decyzji, nie rozstrzygam):** odcinek anime ZERO to najpewniej „film” lub „TV” w rozumieniu Exhibit A — **na planie Creator użycie tej muzyki w odcinku jest wyłączone.** Wersje robocze nadają się jako szkic/referencja dla kompozytora lub biblioteki (A07 Q8). Czy publikacja wyłącznie online (np. serwis wideo) jest „film/TV” — warunki tego nie definiują (§4.8 nie definiuje „film”, „TV”) — **niepotwierdzone**; wymaga pytania do dostawcy lub prawnika (`C04_prawa_i_licencje.md`).
+
+### 5.1 RYZYKO LICENCJI — do rozwiązania przed publikacją (ECHO-166 Q12)
+
+| Pole | Treść |
+|---|---|
+| Decyzja | ECHO-166 Q12, cytat właściciela: „na razie używamy ElevenLabs, później będziemy się tym martwić.” |
+| Ryzyko | Muzyka E01 (wszystkie pliki `media/muzyka/E01/`, także dżingle TV i smyczki sceny 16) pochodzi z ElevenLabs Music na planie **Creator**. Warunki (https://elevenlabs.io/music-terms, „Last updated: 09 October 2026”), Exhibit A, plan Creator, Media Rights: **„All online and offline commercial use permitted, except film, TV, radio, and Studio Games”**. §4.8(d): Media Rights obejmują „the right to synchronize Output in timed relation to audiovisual content”. §4.1: „You may use Output in accordance with the Media Rights for your plan”. Enterprise: „All online and offline commercial use permitted”. |
+| Skutek | Odcinek anime to najpewniej „film” lub „TV” → na planie Creator synchronizacja tej muzyki z odcinkiem jest wyłączona. Czy publikacja wyłącznie online jest „film/TV” — warunki nie definiują (**niepotwierdzone**). |
+| Status | **OTWARTE.** Do czasu rozwiązania pliki są wersjami roboczymi do montażu i odsłuchu wewnętrznego. **Przed publikacją odcinka obowiązkowy powrót do tematu** (ECHO-166). |
+| Możliwe rozwiązania (do decyzji wtedy) | A zmiana planu na Enterprise (przed publikacją; sprawdzić, czy obejmuje wcześniej wygenerowane pliki); B zastąpienie muzyki kompozycją/biblioteką z licencją na synchronizację (wersje robocze jako referencja); C pisemne potwierdzenie dostawcy, że publikacja online nie jest „film/TV” |
+| Rejestr ryzyk | Osobny rejestr ryzyk/budżetu projektu **nie istnieje** (szukano w `autobot/` i `docs/produkcja/`: „ryzyk”, „licencj”; `C04_prawa_i_licencje.md` i plik budżetu nie zostały utworzone) — ryzyko zapisane tutaj; przy założeniu rejestru przenieść ten wpis. |
 
 ---
 
@@ -379,7 +408,7 @@ Kontrola: długość (ffprobe), głośność i szczyt prawdziwy (ebur128), konie
 | `E01_M_scena10_TM02w3_przeszlosc_v1.mp3` | 10 | 40,1 s | −2,2 | do 38,1 s | 0,14 | A, E, C (a-moll) | od ok. 27 s cichnie (−37 → −57 dBFS) — „gaśnie w chwili odkrycia”; obniżona o 1 dB (oryginał −0,9 dBTP) |
 | `E01_M_scena13_TM02w4_przeszlosc_v1.mp3` | 13 | 35,1 s | −1,3 | do 33,7 s | 0,08 | E, A, G (a-moll) | rzadkie dźwięki, zgodnie z „prawie nie istnieje” |
 | `E01_M_scena18_TM03_zero_day_v1.mp3` | 18 | 55,0 s | −1,3 | do 51,3 s | 0,24 | A (91%) | **nie trzyma kształtu z promptu:** 0–6 s cisza, od ok. 8 s stałe plateau (bez liniowego narastania i bez przerwy 16–19 s), wygaszenie 48–51 s. Propozycja: narastanie 40 s i przerwę „smyczki, cisza, smyczki” zrobić automatyką głośności w montażu (to i tak „mechaniczne”, MU-03) |
-| `E01_M_scena18_TM04_motyw_glowny_v1.mp3` | 18 | 8,1 s | −1,3 | do 5,7 s, potem cisza | 0,01 | C, A, E (a-moll) | 4–5 s motywu + ogon; wariant A z Q3 |
+| `E01_M_scena18_TM04_motyw_glowny_v1.mp3` | 18 | 8,1 s | −1,3 | do 5,7 s, potem cisza | 0,01 | C, A, E (a-moll) | 4–5 s motywu + ogon; wariant A z Q3 — **NIEUŻYWANY W E01** (ECHO-166 Q10 A) |
 | `test/E01_M_test_10s.mp3` | — | 10,1 s | −2,7 | do ok. 9,3 s | 0,14 | — | test kosztu; nie do filmu |
 
 Wszystkie pliki: szczyt < −1 dBFS; koniec bez ucięcia (wybrzmienie i cisza); żadnych oznak mowy/wokalu w heurystyce (najwyżej TM-03 — 0,24, efekt powolnych „oddechów” smyczków, nie sylab). Odsłuch właściciela rozstrzyga.
@@ -406,4 +435,22 @@ Uwaga do sceny 5 (v1): w użytej wersji muzyka wygasa już ok. 120 s, więc koń
 
 ### 6.4 Paczka
 
-`media/muzyka/E01/E01_muzyka_wersje_robocze.zip` — wszystkie mp3 (z testem), pliki `.json` i ten opis.
+`media/muzyka/E01/E01_muzyka_wersje_robocze.zip` — wszystkie mp3 (z testem), pliki `.json` i ten opis (aktualizacja ECHO-166: dołączone pliki z sek. 6.5).
+
+### 6.5 Wersje robocze wg ECHO-166 (scena 16, dżingle T−10 i T−7)
+
+Generator jak wyżej (`POST /v1/music`, `force_instrumental: true`, `mp3_44100_192`). Limit zlecenia: 3 000 kredytów.
+
+| Pomiar (`GET /v1/user/subscription`, `character_count`) | Wartość |
+|---|---|
+| Przed | 44 335 |
+| Po (pomiar po kilku minutach, bez zmian) | 45 683 |
+| **Zużyte** | **1 348** (98 s zamówionego audio: 90 + 4 + 4; ok. 13,76 kr/s; limit 3 000 — nieprzekroczony) |
+
+| Plik | Scena | Długość | Szczyt (dBFS) | LUFS | Koniec | Modulacja 3–6 Hz | Uwagi |
+|---|---|---|---|---|---|---|---|
+| `E01_M_scena16_TM03_smyczki_OIT_v1.mp3` | 16 | 72,0 s | −6,5 | −22,1 | brzmienie ok. 2–67 s, wygaszenie 63–67 s, potem cisza (−86…−89 dBFS) | 0,05 | zamówione 90 s; generator dał 10 s ciszy na początku i ciszę po ok. 76 s — wycięto 0–9 s i ogon po 81 s (bez zmiany poziomu). Bez melodii i pulsu; lekki stopień głośności ok. 24 s (ok. +8 dB) zamiast idealnie równego plateau — do wyrównania automatyką w montażu. Poziom w miksie: ok. −30 dBFS szczytu (sek. 3, scena 16) |
+| `E01_M_wstawkaT10_dzingiel_TV_v1.mp3` | T−10 | 4,0 s | −1,5 | −10,0 | wybrzmienie 2,7–4,0 s, wygaszenie 3,6–4,0 s | 0,00 | generator dał 6,1 s (słyszalne do ok. 4,5 s) — przycięte do 4,0 s z wygaszeniem 0,4 s w miejscu ok. −40 dBFS. „Kanał A” |
+| `E01_M_wstawkaT7_dzingiel_TV_v1.mp3` | T−7 | 4,0 s | −1,7 | −13,4 | wybrzmienie do ok. 3,3 s, potem cisza | 0,09 | bez obróbki. „Kanał B”, w montażu nakładany na kanał A |
+
+Kontrola: długość (ffprobe), szczyt i głośność (ebur128) — wszystkie szczyty < −1 dBFS; koniec bez ucięcia (obwiednia RMS); wokal/mowa — `force_instrumental` + heurystyka modulacji pasma mowy 3–6 Hz (dialog = ok. 0,25; tu 0,00–0,09) → brak oznak wokalu. Prompty: sek. 3 (scena 16, T−10, T−7) i pliki `.json`. Odsłuch właściciela rozstrzyga.

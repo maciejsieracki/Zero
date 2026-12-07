@@ -1,0 +1,27 @@
+{
+ "plik": "E01_M_wstawkaT10_dzingiel_TV_v1.mp3",
+ "motyw": "dzingiel diegetyczny TV - kanal A (serwis informacyjny)",
+ "scena_nowy_numer": "wstawka T-10",
+ "decyzja": "ECHO-166 Q11 B",
+ "zadana_dlugosc_ms": 4000,
+ "prompt": "Short diegetic TV news channel ident, 4 seconds, heard from a television set in a living room. Neutral, calm, professional information-service sting: a few clean bright synth chords and a soft rising tone, then a short clean ending with a little natural decay. Original and generic, not resembling any famous news theme. Ordinary and reassuring, no drama, no alarm, no drums, no vocals, no voice-over, no spoken words.",
+ "data": "2026-12-07 16:50:52",
+ "kredyty_szacunek": 55,
+ "obrobka": "generator oddal 6,09 s (wybrzmienie do ok. 4,5 s, potem cisza); przyciete do 4,0 s z wygaszeniem 3,6-4,0 s (poziom w tym miejscu ok. -40 dBFS, wybrzmienie naturalne); ponowne kodowanie MP3 192 kb/s",
+ "kontrola": {
+  "dlugosc_s": 4.05,
+  "loudness_LUFS": -10.0,
+  "szczyt_dBFS": -1.5,
+  "ksztalt": "narastanie 0,2-2,0 s, szczyt 2,0-2,5 s, wybrzmienie 2,7-4,0 s",
+  "modulacja_sylabowa_3_6Hz": 0.0,
+  "wokal_mowa": "brak"
+ },
+ "parametry": {
+  "force_instrumental": true,
+  "output_format": "mp3_44100_192",
+  "model": "domyslny API (bez parametru)"
+ },
+ "wersja": 1,
+ "kredyty_pomiar": "pomiar konta lacznie dla 3 plikow: 44 335 -> 45 683 = 1 348 kredytow (98 s audio, ok. 13,76 kr/s); wartosc per plik = dlugosc zadana x 13,76",
+ "licencja": "plan Creator: Media Rights wylaczaja film/TV - RYZYKO LICENCJI, do rozwiazania przed publikacja (ECHO-166 Q12)"
+}

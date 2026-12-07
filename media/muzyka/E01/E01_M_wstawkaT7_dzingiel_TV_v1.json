@@ -1,0 +1,27 @@
+{
+ "plik": "E01_M_wstawkaT7_dzingiel_TV_v1.mp3",
+ "motyw": "dzingiel diegetyczny TV - kanal B (inny nadawca)",
+ "scena_nowy_numer": "wstawka T-7",
+ "decyzja": "ECHO-166 Q11 B",
+ "zadana_dlugosc_ms": 4000,
+ "prompt": "Short diegetic TV news channel ident, 4 seconds, heard from a television set. A different channel from another broadcaster: neutral information-service sting with soft electric piano and a light synth pluck figure of three notes, a gentle pad underneath, ending cleanly with short decay. Original and generic, not resembling any famous news theme. Professional, slightly brisk, no drama, no alarm, no drums, no vocals, no voice-over, no spoken words.",
+ "data": "2026-12-07 16:50:55",
+ "kredyty_szacunek": 55,
+ "obrobka": "brak (plik jak z generatora)",
+ "kontrola": {
+  "dlugosc_s": 4.02,
+  "loudness_LUFS": -13.4,
+  "szczyt_dBFS": -1.7,
+  "ksztalt": "atak od 0 s, wybrzmienie do ok. 3,3 s, potem cisza (-89 dBFS) - koniec bez uciecia",
+  "modulacja_sylabowa_3_6Hz": 0.09,
+  "wokal_mowa": "brak"
+ },
+ "parametry": {
+  "force_instrumental": true,
+  "output_format": "mp3_44100_192",
+  "model": "domyslny API (bez parametru)"
+ },
+ "wersja": 1,
+ "kredyty_pomiar": "pomiar konta lacznie dla 3 plikow: 44 335 -> 45 683 = 1 348 kredytow (98 s audio, ok. 13,76 kr/s); wartosc per plik = dlugosc zadana x 13,76",
+ "licencja": "plan Creator: Media Rights wylaczaja film/TV - RYZYKO LICENCJI, do rozwiazania przed publikacja (ECHO-166 Q12)"
+}
