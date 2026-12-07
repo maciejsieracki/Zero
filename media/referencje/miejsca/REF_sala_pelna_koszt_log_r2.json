@@ -130,5 +130,41 @@
    "output_tokens": 4800,
    "total_tokens": 4800
   }
+ },
+ {
+  "id": "glowny_deska_r4",
+  "proba": 1,
+  "czas": "2026-12-07 17:55:50",
+  "usd": 0.043,
+  "usage": {
+   "input_images": 1,
+   "generated_images": 1,
+   "output_tokens": 4800,
+   "total_tokens": 4800
+  }
+ },
+ {
+  "id": "glowny_deska_r4",
+  "proba": 2,
+  "czas": "2026-12-07 17:56:17",
+  "usd": 0.043,
+  "usage": {
+   "input_images": 1,
+   "generated_images": 1,
+   "output_tokens": 4800,
+   "total_tokens": 4800
+  }
+ },
+ {
+  "id": "M02_PSE_SALA_PL_widok_S_r4",
+  "proba": 1,
+  "czas": "2026-12-07 17:58:48",
+  "usd": 0.043,
+  "usage": {
+   "input_images": 1,
+   "generated_images": 1,
+   "output_tokens": 4800,
+   "total_tokens": 4800
+  }
  }
 ]

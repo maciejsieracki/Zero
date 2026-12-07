@@ -1,0 +1,15 @@
+{
+ "id": "M02_PSE_SALA_PL_mapa_czerwona_v5",
+ "baza": "M02_PSE_SALA_PL_mapa_czerwona_v4.jpg",
+ "edycja": "glowny_deska_r4_p1.jpg",
+ "model": "dola-seedream-5-5-261028",
+ "prompt": "Edit this image minimally, keep everything else exactly the same (framing, light, people, chairs, monitors, the glass door). Only change: the grey desk with papers in the bottom-right foreground, in front of the grey-haired man in the white shirt, is much NARROWER - it is a small desk only as wide as the man himself; its left edge is directly below his hands, nothing of the desk is left of his hands. In the freed space on the left you see the light floor tiles, the legs and the chair base of the blonde woman with the headset, and the empty black office chair in the middle. The blonde woman: her left arm and sleeve have a clean sharp outline. Same anime style.",
+ "metoda": "v4 + poligon OBSZAR z edycji (twarda maska, piorko 2 px); krzeslo Marty z v4",
+ "kind": "obraz",
+ "temat": "ZERO-E01-REF-001-sala-pse-pelna",
+ "runda": 4,
+ "file": "M02_PSE_SALA_PL_mapa_czerwona_v5.jpg",
+ "bytes": 686447,
+ "sha256": "cd135ee6d0c584d1b18f1c29d37615b50b5990723e4768aebdf8c9dff0e3461b",
+ "created_at": "2026-12-07T17:56:44Z"
+}
