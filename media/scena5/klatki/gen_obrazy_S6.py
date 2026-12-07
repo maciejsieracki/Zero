@@ -9,7 +9,8 @@ BASE = 'https://ark.ap-southeast.bytepluses.com/api/v3/images/generations'
 MODEL = 'dola-seedream-5-5-261028'
 # runda 1: limit 1,00 USD (wydano 0,60); runda poprawek v2 (ECHO-155): limit 0,60 USD -> lacznie 1,20 USD
 # runda v3 (ECHO-158): 3 klatki (UJ7-04, UJ7-14, UJ7-12) x 0,04 = 0,12 USD; wydano 1,08 -> limit lacznie 1,20 USD (ECHO-158)
-USD_ZA_OBRAZ, LIMIT_USD = 0.04, 1.20
+# runda v4 pelna sala (ECHO-160): 13 klatek x 0,04 = 0,52 USD; wydano 1,20 -> limit lacznie 1,72 USD (ECHO-160)
+USD_ZA_OBRAZ, LIMIT_USD = 0.04, 1.72
 LOG = 'klatki/S6_koszt_log.json'
 P, M, K = '../referencje/postacie/', '../referencje/miejsca/', 'klatki/'
 SALA_POP = M + 'M02_PSE_SALA_PL_popoludnie.jpg'
@@ -287,6 +288,58 @@ J.update({
    'RIGHT, blurred desks. The desk and monitors are out of frame (if a bit of desk shows at the bottom-left corner, a light '
    'beige smartphone lies face down on it). Expression: warm, calm and tender, a faint gentle closed-mouth half-smile, relaxed '
    'brows with no crease between them, soft eyes, dry eyes. ' + NIE + ANIME),
+})
+
+# ===== RUNDA PELNA SALA (ECHO-160): zmiana WYLACZNIE tla - kazde biurko zajete, jedno wolne tylko w UJ7-01 =====
+def _st(f):   # baza: obecna wersja (po rundzie przeniesiona do odrzucone/)
+    return K + 'odrzucone/' + f if os.path.exists(K + 'odrzucone/' + f) else K + f
+GEST = K + 'UJ7-01_start_v2.jpg'   # wzor gestosci sali
+OPER = ('a different seated control-room operator working at the monitors (wearing a headset or holding a desk phone '
+        'receiver; varied men and women of different ages, short or light-coloured hair or grey hair, muted office clothes: '
+        'light shirts, pale blouses, grey or beige sweaters, NOT a dark graphite zip-up jacket, NO dark low bun)')
+TLO_PELNE = ('Edit ONLY the background: every desk visible in the room behind her is occupied by ' + OPER + ', all seated, '
+             'facing their monitors, calmly working; no empty chairs at visible desks in the background. Use the SECOND input '
+             'image only as a reference for how full the room is (density of people), not for the composition. ')
+ZOST = ('Keep the woman in the foreground (Marta), her desk, all props on it, her pose, hands, face, expression, hair, '
+        'clothes, the camera angle, framing and lighting EXACTLY the same as in the FIRST image. ')
+ZAK = ('Nobody standing or walking, nobody close to the camera, nobody in front of Marta or overlapping her; no one in the '
+       'background resembles her. Exactly ONE big wall screen with the green map of Poland, only at the far LEFT of the frame '
+       '(if visible); any glass door stays CLOSED with nobody in the doorway; exactly ONE desk landline telephone on her desk, '
+       'next to the right monitor (if her desk is visible). No readable text, letters or numbers anywhere. ')
+def _bg(base, extra=''):
+    return ([_st(base), GEST], '1708x960', TLO_PELNE + ZOST + extra + ZAK + ANIME)
+J.update({
+ 'UJ7-01_start_v2': ([_st('UJ7-01_start.jpg')], '1708x960',
+   'Edit ONLY the people in the room: keep the room, camera position, lens, framing, light, the big wall screen with the '
+   'green map in the middle of the far wall, the windows on the right, every desk and chair, and Marta (the woman with the '
+   'headset seated in the middle distance in the right half of the frame, her pose, clothes, hair, desk and monitors) EXACTLY '
+   'the same. Make the room FULL: every desk in the room is occupied by ' + OPER + ', each seated at their own desk facing '
+   'the monitors, small and softly out of focus in the depth. This includes the desk right next to Marta on her left (the '
+   'two monitors with the empty chair) and the desk on the right edge of the frame. EXACTLY ONE desk stays free: the desk in '
+   'the left foreground with the coffee mug and papers - its chair is empty and pushed back. Nobody standing or walking, '
+   'nobody in the doorway, the glass door at the right edge stays CLOSED. No one resembles Marta: she is the only person '
+   'with a dark graphite zip-up jacket and a dark low bun. Exactly one big wall screen. No readable text. ' + ANIME),
+ 'S6-stanowisko_ref_v2': ([_st('S6-stanowisko_ref.jpg'), GEST], '1708x960',
+   'Edit ONLY the background: every desk visible in the background of the room is occupied by ' + OPER + ', all seated, '
+   'calmly working, small and softly out of focus. Use the SECOND input image only as a reference for how full the room is. '
+   'Keep the foreground workstation EXACTLY the same: the desk, both monitors, keyboard, mouse, both smartphones, the desk '
+   'landline, and the black swivel chair in front of it stays EMPTY (this is Marta\'s seat - nobody sits on it, nobody near '
+   'it). Same camera angle, framing and light. Nobody standing or walking, nobody close to the camera. Exactly ONE big wall '
+   'screen with the green map at the far LEFT. No readable text. ' + ANIME),
+ 'UJ7-02_start_v3': _bg('UJ7-02_start_v2.jpg', 'The headset and its microphone boom stay exactly as they are. '),
+ 'UJ7-03_start_v3': _bg('UJ7-03_start_v2.jpg', 'The headset and its microphone boom stay exactly as they are. '),
+ 'UJ7-05_start_v3': _bg('UJ7-05_start_v2.jpg', 'The phone at her ear and her hand stay exactly as they are. '),
+ 'UJ7-06_start_v2': _bg('UJ7-06_start.jpg', 'The phone at her ear and her hand stay exactly as they are. '),
+ 'UJ7-07_start_v3': _bg('UJ7-07_start_v2.jpg', 'The phone at her ear, her hand and her faint half-smile stay exactly as they are. '),
+ 'UJ7-08_start_v3': _bg('UJ7-08_start_v2.jpg', 'The phone at her ear and her hand stay exactly as they are. '),
+ 'UJ7-09-10_start_v3': _bg('UJ7-09-10_start_v2.jpg', 'Extreme close-up: the background stays completely OUT OF FOCUS - only '
+   'soft blurred silhouettes of seated people at the blurred desks, no sharp faces. The phone at her ear and her fingers stay '
+   'exactly as they are. '),
+ 'UJ7-11_start_v3': _bg('UJ7-11_start_v2.jpg', 'The phone at her ear and her hand stay exactly as they are. '),
+ 'UJ7-12_start_v4': _bg('UJ7-12_start_v3.jpg', 'The phone at her ear, her hand and her gentle expression stay exactly as they are. '),
+ 'UJ7-13_start_v3': _bg('UJ7-13_start_v2.jpg', 'The smartphone in her hand and her hands stay exactly as they are. '),
+ 'UJ7-15_start_v3': _bg('UJ7-15_start_v2.jpg', 'The beige phone in her hands, the headset and black phone on the desk stay '
+   'exactly as they are. '),
 })
 
 def wydane():

@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit ONLY the background: every desk visible in the room behind her is occupied by a different seated control-room operator working at the monitors (wearing a headset or holding a desk phone receiver; varied men and women of different ages, short or light-coloured hair or grey hair, muted office clothes: light shirts, pale blouses, grey or beige sweaters, NOT a dark graphite zip-up jacket, NO dark low bun), all seated, facing their monitors, calmly working; no empty chairs at visible desks in the background. Use the SECOND input image only as a reference for how full the room is (density of people), not for the composition. Keep the woman in the foreground (Marta), her desk, all props on it, her pose, hands, face, expression, hair, clothes, the camera angle, framing and lighting EXACTLY the same as in the FIRST image. The phone at her ear, her hand and her gentle expression stay exactly as they are. Nobody standing or walking, nobody close to the camera, nobody in front of Marta or overlapping her; no one in the background resembles her. Exactly ONE big wall screen with the green map of Poland, only at the far LEFT of the frame (if visible); any glass door stays CLOSED with nobody in the doorway; exactly ONE desk landline telephone on her desk, next to the right monitor (if her desk is visible). No readable text, letters or numbers anywhere. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-12_start_v3.jpg",
+  "klatki/UJ7-01_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

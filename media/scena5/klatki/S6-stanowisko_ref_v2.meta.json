@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit ONLY the background: every desk visible in the background of the room is occupied by a different seated control-room operator working at the monitors (wearing a headset or holding a desk phone receiver; varied men and women of different ages, short or light-coloured hair or grey hair, muted office clothes: light shirts, pale blouses, grey or beige sweaters, NOT a dark graphite zip-up jacket, NO dark low bun), all seated, calmly working, small and softly out of focus. Use the SECOND input image only as a reference for how full the room is. Keep the foreground workstation EXACTLY the same: the desk, both monitors, keyboard, mouse, both smartphones, the desk landline, and the black swivel chair in front of it stays EMPTY (this is Marta's seat - nobody sits on it, nobody near it). Same camera angle, framing and light. Nobody standing or walking, nobody close to the camera. Exactly ONE big wall screen with the green map at the far LEFT. No readable text. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/S6-stanowisko_ref.jpg",
+  "klatki/UJ7-01_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

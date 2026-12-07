@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit ONLY the people in the room: keep the room, camera position, lens, framing, light, the big wall screen with the green map in the middle of the far wall, the windows on the right, every desk and chair, and Marta (the woman with the headset seated in the middle distance in the right half of the frame, her pose, clothes, hair, desk and monitors) EXACTLY the same. Make the room FULL: every desk in the room is occupied by a different seated control-room operator working at the monitors (wearing a headset or holding a desk phone receiver; varied men and women of different ages, short or light-coloured hair or grey hair, muted office clothes: light shirts, pale blouses, grey or beige sweaters, NOT a dark graphite zip-up jacket, NO dark low bun), each seated at their own desk facing the monitors, small and softly out of focus in the depth. This includes the desk right next to Marta on her left (the two monitors with the empty chair) and the desk on the right edge of the frame. EXACTLY ONE desk stays free: the desk in the left foreground with the coffee mug and papers - its chair is empty and pushed back. Nobody standing or walking, nobody in the doorway, the glass door at the right edge stays CLOSED. No one resembles Marta: she is the only person with a dark graphite zip-up jacket and a dark low bun. Exactly one big wall screen. No readable text. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-01_start.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
