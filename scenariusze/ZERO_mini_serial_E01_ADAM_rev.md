@@ -687,8 +687,8 @@ artykuły jednocześnie.
   Po polsku mówisz dobrze jak na pierwsze tygodnie.
 
   VERA (skromnie, cicho, trochę onieśmielona -- także końcówka)
-  Uczyłam się rok przed przyjazdem. Słowniki, kursy.
-  Wiedziałam, że tu jadę.
+  Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi
+  z Polski.
 
 Dąbrowski kiwa głową. Coś w jego twarzy -- nie ocena.
 Bardziej: zainteresowanie.

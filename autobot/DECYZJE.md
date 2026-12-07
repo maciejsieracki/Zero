@@ -189,3 +189,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Klatki: `media/scena1/klatki/S1-K02_start_v2.jpg`, `S1-K04_start_v2.jpg` (~0,08 USD). Klipy: S1-K02_v2 0,406 USD, S1-K04_v2 1,482 USD (spec `media/scena1/spec_scena1_v2_przytulenie.json`).
 - Seedance skrócił okna mowy (np. „Mama kupiła…” 1,5 s zamiast 2,1 s). Głosu NIE przyspieszamy: obraz K04 spowolniony tylko w oknach mowy (`narzedzia/k04_v2_naturalne_tempo.py`, ×1,07–1,34; K04 24,58 s). Wszystkie kwestie K04 w tempie 1,0 (audio v9).
 - Wynik: `media/scena1/SCENA1_wideo_audio_v20.mp4` (81,1 s) — do oceny właściciela.
+
+## ECHO-147 (2026-12-07) — Vera: „mój tata pochodzi z Polski” (nowy fakt kanonu)
+- Właściciel: zamiast „Słowniki, kursy” — „Uczyłam się przed wyjazdem, poza tym mój tata pochodzi z Polski”; ma lepiej tłumaczyć dobry polski Very. Polecenie: „Zobacz, czy dźwięk się zmieści w dotychczasowej mowie. Jeżeli tak, to nagraj i podmień.”
+- Kanon: ojciec Very pochodzi z Polski (do dopisania w biblii postaci A03 przy najbliższej aktualizacji).
+- Scenariusz E01 sc. 5 (P1): kwestia Very „Uczyłam się przed wyjazdem. Poza tym mój tata pochodzi z Polski.” (kopia `scenariusze/_kopie_przed_ECHO-147/`, MANIFEST zaktualizowany).
+- Nagranie: 3 próby (Luiza, eleven_v4, akcent norweski, skromnie); take1 odrzucony („Uczyłem”), wybrany take2 (4,27 s). Mieści się w oknie ust UJ3-16 (1,5–6,25 s) — wideo bez zmian. STT w gotowej scenie: tekst zgodny, mowa 1,54–5,82 s.
+- Podmienione: `zloz_audio_S5_podglad.py`, `zloz_audio_P1.py`, podgląd sceny 5 i złożenie 00–05.

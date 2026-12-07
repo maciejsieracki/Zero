@@ -23,7 +23,7 @@ KW=[('E01-P1-001','VERA',H+'037_1795782942_SqYxswpn1mk9xEOsveEG.mp3',0.17,'UJ3-0
     ('E01-P1-009','DABROWSKI',H+'049_1795782979_Zw1zmrYntr3J3HLQtCJW.mp3',0.04,'UJ3-13',1.50),
     ('E01-P1-010','VERA',H+'046_1795782959_V4s1JwppYkpxWFTjffjw.mp3',0.10,'UJ3-14',1.50),
     ('E01-P1-011','DABROWSKI',H+'045_1795782956_t8AwcpfIeDRE0LQS2UTy.mp3',0.10,'UJ3-15',2.00),
-    ('E01-P1-012','VERA',N+'E01_P1_vera/E01-P1-012_VERA_uczylam_sie_skromnie_take3.mp3',0.10,'UJ3-16',1.50),  # ECHO-117: skromnie, take3 wybrany przez wlasciciela
+    ('E01-P1-012','VERA',N+'E01_P1_vera/E01-P1-012_VERA_tata_z_Polski_take2.mp3',0.04,'UJ3-16',1.50),  # ECHO-147: 'Uczylam sie przed wyjazdem. Poza tym moj tata pochodzi z Polski.' (4,27 s, okno ust 1,5-6,25)
     ('E01-P1-013','DABROWSKI',N+'E01_P1_dabrowski/E01-P1-013_DABROWSKI_zaczynamy_spokojnie_take2.mp3',0.10,'UJ3-18',1.50)]  # ECHO-118: spokojnie, take2 wybrany przez wlasciciela
 E2=N+'efekty/'; D='media/dzwieki_dodatkowe/'; K=OUT+'efekty_syntetyczne/'
 # (opis, plik, moment zdarzenia w pliku [s], ujecie, moment w klipie [s], glosnosc)
