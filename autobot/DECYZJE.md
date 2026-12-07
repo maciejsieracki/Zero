@@ -583,3 +583,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   za nową zgodą. Temat ZERO-E01-T10-WIDEO-010: kontrola czasów względem audio (ECHO-180), 4 klipy, montaż z dialogiem,
   paskiem WHO przez całą wstawkę (ECHO-186), dżinglem TV (Q11 = B), tłem studia jako cichym szumem (ECHO-185),
   pomiar ust; potem niezależny Evaluator.
+
+## ECHO-188 (2026-12-07) — Scena 6: klawiatura jeszcze o połowę ciszej
+
+- Polecenie właściciela po obejrzeniu sceny 6 v3: „Obniż dźwięk klawiatury jeszcze o połowę.”
+- Zakres: scena 6, dźwięki klawiatury −6 dB względem v3 (łącznie −12 dB względem v2). ODCZYT ORKIESTRATORA: jeśli
+  klawiatura jest nierozdzielnie wpleciona w pętlę tła, obniżamy całe tło o kolejne 6 dB. Reszta bez zmian. Wynik v4, koszt 0.
