@@ -17,7 +17,8 @@ R3 = len(sys.argv) > 1 and sys.argv[1] == 'r3'
 # wersje finalne po rundzie 4 (ocena r3 + _v5)
 FINAL = {'M02_PSE_SALA_widok_N': '_v3', 'M02_PSE_SALA_PL_widok_N': '_v3', 'M02_PSE_SALA_widok_E': '_v3',
          'M02_PSE_SALA_PL_widok_E': '_v3', 'M02_PSE_SALA_widok_S': '_v4', 'M02_PSE_SALA_widok_W': '_v4',
-         'M02_PSE_SALA_PL_widok_W': '_v4', 'M02_PSE_SALA_PL_widok_S': '_v5'}
+         'M02_PSE_SALA_PL_widok_W': '_v4', 'M02_PSE_SALA_PL_widok_S': '_v5', 'M02_PSE_SALA_PL_mapa_czerwona': '_v5'}
+# runda 5: pozostale 6 wariantow kamery glowny -> _v6 (domyslnie)
 def sciezka(f): return f if os.path.exists(f) or not os.path.exists(os.path.join('odrzucone', f)) else os.path.join('odrzucone', f)
 def jest(f): return os.path.exists(sciezka(f))
 R2 = len(sys.argv) > 1 and sys.argv[1] in ('r2', 'r3', 'final')
@@ -36,7 +37,7 @@ for i, n in enumerate(NAZWY):
     y = GORA + i * (PAS + H + ODST)
     krotko = n.replace('M02_PSE_SALA_', '')
     sx = next((v for v in (['_v4'] if R3 else []) + (['_v3'] if R2 else []) if jest(n + v + '.jpg')), '_v2')
-    if FIN: sx = FINAL.get(n, '_v5')
+    if FIN: sx = FINAL.get(n, '_v6')
     for j, (plik, podpis) in enumerate([(n + '.jpg', ('ORYGINAL  ' if FIN else 'PRZED  ') + krotko), (sciezka(n + sx + '.jpg'), ('FINAL  ' if FIN else 'PO  ') + krotko + sx)]):
         x = j * (W + ODST)
         d.text((x + 16, y + 12), podpis, fill='white', font=FONT)

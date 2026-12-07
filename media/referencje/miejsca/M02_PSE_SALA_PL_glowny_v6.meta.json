@@ -1,0 +1,28 @@
+{
+ "id": "M02_PSE_SALA_PL_glowny_v6",
+ "kind": "obraz",
+ "temat": "ZERO-E01-REF-001-sala-pse-pelna",
+ "runda": 5,
+ "baza": "M02_PSE_SALA_PL_glowny_v5.jpg",
+ "wzor": "M02_PSE_SALA_PL_mapa_czerwona_v5.jpg",
+ "obszary_xyxy": [
+  [
+   1800,
+   950,
+   2300,
+   1440
+  ],
+  [
+   40,
+   780,
+   160,
+   860
+  ]
+ ],
+ "przesuniecie_px": 0,
+ "metoda": "w obszarach piksele wzoru _v5 z pelnym kryciem (twarda maska, piorko 2 px), korekta swiatla: rozmyty (r 25) oryginal wariantu / oryginal wzoru; krzeslo Marty i reszta kadru = _v5; bez API",
+ "file": "M02_PSE_SALA_PL_glowny_v6.jpg",
+ "bytes": 1174980,
+ "sha256": "d2cb714d2bd78dfcaa974004e5f22d1d6b66c0ca15b9d11a25ca4475f8b562c5",
+ "created_at": "2026-12-07T18:04:27Z"
+}
