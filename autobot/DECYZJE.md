@@ -722,3 +722,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - ODCZYT ORKIESTRATORA: zakres audio = kwestie dwóch najbliższych sekwencji w kolejności filmu (zgodnie z wymową
   z rejestru błędów, np. WHO = „wu-ha-o”); przed startem orkiestrator podaje właścicielowi szacunek kredytów (informacyjnie),
   zgoda obowiązuje. Ponowne nagranie 9 kwestii złymi głosami (Q25) — tylko po odpowiedzi na Q25.
+
+## ECHO-203 (2026-12-07) — Listy 1 i 2 zamknięte; start sesji dograń audio (w ramach ECHO-202)
+
+- PROCES-013 (rejestr błędów, checklisty): PASS w rundzie 2 (OCENA_PROCES-013_rejestr_bledow.md).
+- UJECIA-014 (plany, analizy gotowości sc. 7 i 8): PASS w rundzie 2 (OCENA_UJECIA-014_przeglad_planow.md).
+- Decyzja orkiestratora w ramach zgody ECHO-202: sesja dograń teraz obejmuje tylko kwestie niezależne od otwartych
+  pytań: S06-006 z „Z Piotrem też.” (ECHO-111) oraz kwestie z pomiarowo potwierdzonym ucięciem końcówki (S06-003, P2-012,
+  P2-008, P2-005, S06-001; P2-016 tylko jeśli nie zależy od decyzji o wariancie norweskim). Limit twardy 600 kredytów
+  (szacunek ok. 200–350). Bez kwestii Q25 i zależnych od decyzji o małej Adze / Dąbrowskim.
