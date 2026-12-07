@@ -1,0 +1,15 @@
+{
+ "prompt": "Keep EXACTLY the room, camera position, lens, framing and light of Image 1 (wide shot of the dispatch room from the height of a standing person, from the glass doors; the big wall screen in the middle of the far wall, the windows on the right, the CLOSED glass door at the right edge of the foreground). Add people: the room is almost full - operators sit at nearly every desk, small and softly out of focus in the depth, all of them with short hair or light shirts, none of them in a dark jacket, none with a bun, all calmly working, nobody standing or walking. Marta sits at a desk in the middle distance in the RIGHT half of the frame, seen from behind in three-quarter view (like Image 2), facing her two monitors and the wall screen, her right hand on the mouse, looking at her LEFT monitor; the desks right next to her are empty. Marta (38, the same woman as in the Marta input images, same face): dark brown hair pinned up in a low loose bun with a few loose strands framing the face, brown eyes, a dark graphite loose zip-up jacket with a stand-up collar over a dark T-shirt, dark straight trousers. Her mouth is CLOSED, lips together. She wears a black over-ear headset (seen from behind: the headband over her hair, the ear cups on both ears). The big wall screen far in the background shows a calm GREEN map of Poland with thin white grid lines (no red, no orange). Only ONE Marta; the glass door stays closed; nobody near the camera. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "../referencje/miejsca/M02_PSE_SALA_PL_popoludnie.jpg",
+  "../referencje/postacie/MARTA_38_tyl.jpg",
+  "../referencje/postacie/MARTA_38_glowny.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

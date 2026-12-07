@@ -1,0 +1,15 @@
+{
+ "prompt": "Extreme close-up of Marta's face (from the chin to the forehead with a little margin), frontal (en face), camera locked, static. Her face is in the RIGHT half of the frame; the left half is the completely out-of-focus room (soft warm and cool blurred light, no people). Marta (38, the same woman as in the Marta input images, same face): dark brown hair pinned up in a low loose bun with a few loose strands framing the face, brown eyes, a dark graphite loose zip-up jacket with a stand-up collar over a dark T-shirt, dark straight trousers. Her mouth is CLOSED, lips together. She does NOT wear a headset now (it lies on the desk, out of frame). A black smartphone is held to her RIGHT ear: only the edge of the phone and two fingertips are visible behind her cheek at the frame edge; her mouth fully visible. Still face, eyes fixed on one point just left of the lens, relaxed eyebrows, holding her breath, mouth closed, no tears. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "../referencje/miejsca/M02_PSE_SALA_PL_widok_E.jpg",
+  "../referencje/postacie/MARTA_38_glowny.jpg",
+  "klatki/S6_ref_sc3_marta_zblizenie.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

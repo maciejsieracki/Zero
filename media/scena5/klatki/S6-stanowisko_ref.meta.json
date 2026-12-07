@@ -1,0 +1,15 @@
+{
+ "prompt": "An empty operator workstation in the same power-grid dispatch control room as Image 1 and Image 2, seen from the front-left side at seated eye height, close view, the same kind of desk and camera angle as Image 3 but WITHOUT any person. The desk stands in the RIGHT half of the frame, its long side running from the left edge towards the right. On the desk: two monitors on the left part of the desk, their screens angled towards the operator seat on the right (left monitor: soft abstract overview shapes; right monitor: one abstract load curve, no labels, no numbers); a black keyboard in front of the seat, a black mouse to the right of the keyboard; a black smartphone lying SCREEN-UP (dark screen) on the desk to the RIGHT of the keyboard; a smartphone in a LIGHT BEIGE case lying SCREEN-DOWN to the LEFT of the keyboard; a black desk landline telephone standing in the back-left corner of the desk. An empty black swivel office chair on wheels in front of the desk, pushed slightly back, nobody on it. Behind, out of focus: the large windows with warm afternoon sunlight, more desk rows, and at the far LEFT the big wall screen. The big wall screen far in the background shows a calm GREEN map of Poland with thin white grid lines (no red, no orange). NO people anywhere in the image. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "../referencje/miejsca/M02_PSE_SALA_PL_widok_E.jpg",
+  "../referencje/miejsca/M02_PSE_SALA_PL_popoludnie.jpg",
+  "klatki/S6_ref_sc3_marta_przy_biurku.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

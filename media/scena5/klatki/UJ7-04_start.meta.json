@@ -1,0 +1,13 @@
+{
+ "prompt": "Top-down detail shot of the desk surface of the workstation in the input image, camera almost vertical, looking straight down, static. In the frame: the lower edge of the black keyboard along the TOP edge of the frame; a black smartphone lying SCREEN-UP in the centre-right of the frame, its screen completely dark black (switched off); a black over-ear headset with a thin boom microphone lying on the desk on the LEFT; the smartphone in the light beige case lying SCREEN-DOWN in the top-left corner. Matte dark grey desk surface with a soft warm streak of afternoon sunlight. NO desk landline telephone, NO hands, NO people, nothing else on the desk. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/S6-stanowisko_ref.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

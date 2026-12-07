@@ -1,0 +1,20 @@
+{
+ "opis": "Pierwsze przejscie klatek startowych SCENY 6 (bez regeneracji, polecenie wlasciciela). Koszt: 15 obrazow x 0,04 = 0,60 USD.",
+ "uwagi": {
+  "S6-stanowisko_ref": "OK; odstepstwo: telefon stacjonarny w tylnym PRAWYM rogu (karta: lewy); 2 telefony komorkowe zgodnie z karta",
+  "UJ7-01_start": "Marta w prawej polowie, sluchawki, prawa dlon na myszy; widziana raczej z boku niz z tylu 3/4; sala pelna; drzwi zamkniete; mapa zielona; ryzyko: w glebi jedna ciemnowlosa operatorka",
+  "UJ7-02_start": "Dobra; mikrofon po stronie BLIZSZEJ kamerze (lewej Marty), nie zaslania ust; telefony na wlasciwych miejscach",
+  "UJ7-03_start": "Dobra; mikrofon po blizszej stronie (lewej); drugi telebim z mapa za nia z prawej (niezgodne z geografia)",
+  "UJ7-04_start": "Czytelne litery na klawiszach (Z X C V B N M); u dolu dwa monitory (geometria blatu); jasny prostokat w prawym gornym rogu; telefon ciemny, beżowy ekranem w dol",
+  "UJ7-05_start": "Telefon w LEWEJ rece przy LEWYM (blizszym) uchu - BLAD wzgledem karty; usta zamkniete i odsloniete; drugi telebim z prawej",
+  "UJ7-06_start": "Telefon w LEWEJ rece przy LEWYM uchu - BLAD; druga dlon na klawiaturze; przodem do monitorow (OK dla startu)",
+  "UJ7-07_start": "Dobra: prawa reka przy prawym uchu, obrocona do kamery, polusmiech; drugi telebim z prawej",
+  "UJ7-08_start": "Telefon w LEWEJ rece przy LEWYM uchu - BLAD; NIE obrocona o 30 st. (profil do monitorow) - BLAD ciaglosci z UJ7-07",
+  "UJ7-09-10_start": "Dobra: en face, prawa polowa, telefon przy prawym uchu; widoczny jeden palec, ksztalt czubka palca nienaturalny",
+  "UJ7-11_start": "Telefon w LEWEJ rece przy LEWYM uchu - BLAD; nie obrocona do kamery - BLAD",
+  "UJ7-12_start": "Dobra: prawa reka przy prawym uchu; drugi telebim z prawej",
+  "UJ7-13_start": "Prawa reka z telefonem przy piersi, lewa na kolanie - OK; DWA telefony stacjonarne na biurku; brak sluchawek i bezowego telefonu na blacie (bialy prostokat zamiast)",
+  "UJ7-14_start": "Wierna edycja UJ7-04 bez czarnego telefonu; dziedziczy czytelne litery klawiatury i geometrie",
+  "UJ7-15_start": "Dobra: bezowy telefon w obu dloniach, sluchawki i czarny telefon na blacie, telebim z lewej; obrot do kamery slabo widoczny"
+ }
+}

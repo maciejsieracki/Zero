@@ -1,0 +1,17 @@
+{
+ "prompt": "Medium close-up (from the chest up) of Marta at her workstation, camera more frontal than a side view and slightly LOW, looking a little up at her, static. Marta is in the RIGHT half of the frame, her face in three-quarter view turned to the LEFT of the frame, eyes on her right-hand monitor (only the edge of a monitor visible at the left of the frame). Marta (38, the same woman as in the Marta input images, same face): dark brown hair pinned up in a low loose bun with a few loose strands framing the face, brown eyes, a dark graphite loose zip-up jacket with a stand-up collar over a dark T-shirt, dark straight trousers. Her mouth is CLOSED, lips together. She wears a black over-ear headset with a thin black boom microphone on her RIGHT side (the side of her face farther from the camera); the microphone tip ends near the right corner of her mouth and does NOT cover her lips. Both hands rest on the keyboard at the bottom edge of the frame. Calm, still, focused. Background, softly out of focus: the same dispatch room as the room input image (view towards the large windows with warm afternoon sun, rows of operator desks with monitors, ceiling cable trays), the edge of the big wall screen with the green map of Poland at the far LEFT. Nobody else in the background near her. EXACTLY ONE person in the image (Marta), she appears only once; nobody close to the camera, no shoulder or head in the foreground. Her hands are anatomically correct with five fingers. The chair, desk, keyboard and phones are solid. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "../referencje/miejsca/M02_PSE_SALA_PL_widok_E.jpg",
+  "../referencje/postacie/MARTA_38_glowny.jpg",
+  "../referencje/postacie/MARTA_38_3_4_lewo.jpg",
+  "klatki/S6_ref_sc3_marta_zblizenie.jpg",
+  "klatki/S6-stanowisko_ref.jpg"
+ ],
+ "usage": {
+  "input_images": 5,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

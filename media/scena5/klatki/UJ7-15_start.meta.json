@@ -1,0 +1,17 @@
+{
+ "prompt": "Medium-wide shot from Marta's front-side (like a wider version of a side medium shot): we see her whole swivel chair, the desk with the two monitors, keyboard and desk landline; camera at seated eye level, static. Marta sits in the RIGHT half of the frame; the monitors are at the left part of the frame and the big wall screen far in the depth at the LEFT. She sits turned about 30 degrees away from the monitors, towards the camera, and looks DOWN at a smartphone in a LIGHT BEIGE case that she holds in BOTH hands at chest height (screen towards her, nothing readable). Marta (38, the same woman as in the Marta input images, same face): dark brown hair pinned up in a low loose bun with a few loose strands framing the face, brown eyes, a dark graphite loose zip-up jacket with a stand-up collar over a dark T-shirt, dark straight trousers. Her mouth is CLOSED, lips together. She does NOT wear a headset: the black headset lies on the desk left of the keyboard; the black smartphone lies SCREEN-DOWN on the desk right of the keyboard; the black landline stands in the back-left corner of the desk. The big wall screen far in the background shows a calm GREEN map of Poland with thin white grid lines (no red, no orange). Background, softly out of focus: the same dispatch room as the room input image (view towards the large windows with warm afternoon sun, rows of operator desks with monitors, ceiling cable trays), the edge of the big wall screen with the green map of Poland at the far LEFT. Nobody else in the background near her. EXACTLY ONE person in the image (Marta), she appears only once; nobody close to the camera, no shoulder or head in the foreground. Her hands are anatomically correct with five fingers. The chair, desk, keyboard and phones are solid. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "../referencje/miejsca/M02_PSE_SALA_PL_widok_E.jpg",
+  "../referencje/postacie/MARTA_38_glowny.jpg",
+  "../referencje/postacie/MARTA_38_3_4_lewo.jpg",
+  "klatki/S6_ref_sc3_marta_przy_biurku.jpg",
+  "klatki/S6-stanowisko_ref.jpg"
+ ],
+ "usage": {
+  "input_images": 5,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
