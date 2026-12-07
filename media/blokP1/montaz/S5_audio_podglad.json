@@ -274,43 +274,57 @@
   },
   {
    "rodzaj": "efekt",
-   "opis": "krzeslo Dabrowskiego",
-   "plik": "media/dzwieki_dodatkowe/S2_krzeslo.mp3",
+   "opis": "fotel na kolkach odsuniecie",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_fotel_kolka_odsuniecie_v2.mp3",
    "ujecie": "UJ3-18",
-   "zdarzenie_s": 121.4
+   "zdarzenie_s": 121.0
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "fotel siadanie",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_fotel_siadanie_v2.mp3",
+   "ujecie": "UJ3-18",
+   "zdarzenie_s": 121.6
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "fotel na kolkach przysuniecie",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_fotel_kolka_przysuniecie_v2.mp3",
+   "ujecie": "UJ3-18",
+   "zdarzenie_s": 122.4
   },
   {
    "rodzaj": "efekt",
    "opis": "plecak o podloge",
-   "plik": "media/blokP1/audio/efekty_syntetyczne/plecak.wav",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_plecak_podloga_v1.mp3",
    "ujecie": "UJ3-19",
    "zdarzenie_s": 124.3
   },
   {
    "rodzaj": "efekt",
-   "opis": "krzeslo goscia odsuwane",
-   "plik": "media/dzwieki_dodatkowe/S2_krzeslo.mp3",
+   "opis": "krzeslo drewniane szuranie",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_krzeslo_drewniane_szuranie_v2.mp3",
    "ujecie": "UJ3-19",
-   "zdarzenie_s": 124.7
+   "zdarzenie_s": 124.65
   },
   {
    "rodzaj": "efekt",
-   "opis": "krzeslo goscia siadanie",
-   "plik": "media/dzwieki_dodatkowe/S2_krzeslo.mp3",
+   "opis": "krzeslo drewniane siadanie",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_krzeslo_drewniane_siadanie_v1.mp3",
    "ujecie": "UJ3-19",
-   "zdarzenie_s": 126.3
+   "zdarzenie_s": 126.05
   },
   {
    "rodzaj": "efekt",
-   "opis": "krzeslo goscia dosuwanie",
-   "plik": "media/dzwieki_dodatkowe/S2_krzeslo.mp3",
+   "opis": "krzeslo drewniane dosuwanie",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_krzeslo_drewniane_dosuwanie_v1.mp3",
    "ujecie": "UJ3-19",
-   "zdarzenie_s": 126.9
+   "zdarzenie_s": 126.6
   },
   {
    "rodzaj": "efekt",
-   "opis": "notatnik na blacie",
-   "plik": "media/blokP1/audio/efekty_syntetyczne/notatnik.wav",
+   "opis": "zeszyt na blat",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_zeszyt_na_blat_v2.mp3",
    "ujecie": "UJ3-19",
    "zdarzenie_s": 128.5
   },
@@ -319,14 +333,21 @@
    "opis": "kartki na blacie",
    "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
    "ujecie": "UJ3-20",
-   "zdarzenie_s": 129.5
+   "zdarzenie_s": 130.25
   },
   {
    "rodzaj": "efekt",
-   "opis": "dlugopis",
-   "plik": "media/blokP1/audio/efekty_syntetyczne/dlugopis.wav",
+   "opis": "pioro pisanie",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_pioro_pisanie_v2.mp3",
    "ujecie": "UJ3-20",
-   "zdarzenie_s": 130.5
+   "zdarzenie_s": 132.0
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "pioro pisanie cd",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_pioro_pisanie_v1.mp3",
+   "ujecie": "UJ3-20",
+   "zdarzenie_s": 133.3
   }
  ]
 }
