@@ -37,3 +37,20 @@ Plik: `media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v4.mp4` (28,4
 Uwagi:
 - Sam plik `E01_M_wstawkaT10_dzingiel_TV_v2a.mp3` po dekodowaniu ma szczyt +2,76 dBFS (zbyt gorący zapis źródła, możliwe przesterowanie w samym pliku). W miksie po −18,8 dB nie powoduje przesterowania.
 - Uwaga o rampie wejścia (z v3) dotyczy też v4.
+
+---
+
+## Dodatek 2: v5 (commit 3ca028f, ECHO-193, rampa dżingla ~20 ms) — **PASS**
+
+Plik: `media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v5.mp4` (28,47 s, 2,89 MB). Pomiar własny, koszt 0.
+
+| Punkt | Wynik | Pomiar |
+|---|---|---|
+| (1) Obraz = v4 | PASS | 683/683 klatek identycznych po dekodowaniu (różnica 0,0). |
+| (2) Mowa = v4 | PASS | Od 5,2 s różnica v5−v4 = −34,4 dB względem sygnału, tyle samo co v4−v3 (szum kodeka). v5 minus `T10_v3_bez_muzyki` daje −58,6 dB. |
+| (3) Korpus | PASS | Wzmocnienie w oknach 0,5 s (0,5–3,0 s): od −18,85 do −18,89 dB; średnio −18,90 dB. Bez limitera: na 200 najwyższych próbkach pliku stosunek −19,0 dB, na szczycie −19,1 dB, czyli ≤ 0,2 dB od korpusu (kodek). |
+| (4) Pierwsze 0,25 s | PASS | −19,00 dB, czyli 0,1 dB pod korpusem. Rampa: 0–20 ms −20,8 dB, od 20 ms −19,0 dB. |
+| (5) Trzask / klip | PASS | Pierwsze próbki ~1e-5. Narastanie energii stemu ciągłe: 0,00 s −90 dB, 0,02 s −62 dB, 0,04 s −29 dB. Maksymalny skok próbka-próbka w pierwszych 0,1 s 0,026, jak w dalszej części (0,024). Szczyt miksu −7,2 dBFS, 0 próbek ≥ 0,999. |
+| (6) Wybrzmienie | PASS | Plik v2a > −60 dBFS do 2,96 s. Stem w 3,0–5,1 s na poziomie szumu kodeka (−63…−71 dB). Pierwsze słowo 5,255 s. |
+
+Uwaga z v3/v4 o rampie jest załatwiona. Pozostaje tylko odsłuch właściciela (wymowa „wu-ha-o”, charakter dżingla).
