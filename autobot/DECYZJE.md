@@ -598,3 +598,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Zgoda na ponowne nagranie kwestii prezenterki ze skrótem WHO w T−10 tym samym głosem i ustawieniami
   (koszt: kilkadziesiąt–kilkaset kredytów głosowych), potem ponowny montaż z dopasowaniem do ust (koszt 0).
   Pozostałe kwestie E01 ze skrótem WHO — wypisać; nagrywane w kolejności filmu przy swoich scenach.
+
+## ECHO-190 (2026-12-07) — T−10: bez ukłonu prezenterki; dżingiel typowo telewizyjny
+
+- Uwagi właściciela: „kobieta nie powinna się kłaniać w pierwszej scenie, bo to nie jest Azja, tylko Polska.”
+  oraz „A jingle można było dodać taki typowo telewizyjny pppp pppp coś”.
+- ODCZYT ORKIESTRATORA: „pierwsza scena” = pierwsze ujęcie wstawki T−10 (prezenterka). Zasada ogólna: postacie
+  w Polsce nie kłaniają się po azjatycku — dotyczy wszystkich scen. Ukłon usuwany montażem (koszt 0); ponowienie
+  klipu tylko za nową zgodą z kosztem.
+- Dżingiel: wyraźny, typowo telewizyjny sygnał serwisu informacyjnego (krótkie, rytmiczne „pip/ta-dam”, fanfara
+  newsowa). Najpierw biblioteka (ECHO-179); jeśli nic nie pasuje — generacja do 3 propozycji, limit 500 kredytów
+  (ok. 0,10 USD), bez nazw i motywów realnych stacji.
