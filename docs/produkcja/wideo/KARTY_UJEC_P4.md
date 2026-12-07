@@ -13,6 +13,35 @@ Ten plik niczego nie generuje i nic nie kosztuje.
 
 Sekwencja ma 18 ujęć i JEDNĄ kwestię (K01 „Moje.”, UJ15-12). Jedyna postać w kadrze: Vera (ok. 52 lata). Nikt inny.
 
+## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
+
+**Sekwencja w filmie:** **scena 13** (dawny blok P4, UJ15) (`docs/produkcja/NUMERACJA_SCEN_E01.md`).
+
+Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi różni. Każdy punkt ma źródło (ECHO z `autobot/DECYZJE.md` albo plik oceny). Treść scenariusza i dialogów bez zmian. Zestawienie wszystkich kart: `docs/produkcja/wideo/PRZEGLAD_planow_po_scenach_0-6.md`. Koszt 0, nic nie generowano.
+
+### A0.1 Zasady ogólne z produkcji scen 0–6 i T−10
+
+- **Klatki i referencje:** od wznowienia prac obrazy (klatki startowe, ostatnie klatki, poprawki referencji) robimy przez API GPT; Seedream tylko jako zapas. Płatnie zlecamy wyłącznie wideo, zawsze za zgodą z kwotą. Wszędzie, gdzie ta karta podaje „Seedream, ok. 0,04 USD”, czytaj „GPT (opłacone z góry), test na jednym obrazie przed pierwszą serią” [ECHO-141, ECHO-201].
+- **Kolejność pracy:** audio sceny → pomiar → oś czasu w scenariuszu i karcie → klatki (Operator → niezależny Evaluator → Final Control wg checklisty, jedna automatyczna runda poprawek) → plansza z dużymi białymi podpisami I werdyktami Evaluatora → „tak” właściciela → wideo po jednym ujęciu [ECHO-153, ECHO-155, ECHO-164 Q02, ECHO-187; `FINAL_CONTROL_S6_klatki_i_scenopis.md` pkt 4; B-158, B-169].
+- **Czasy mowy:** okna ust liczone z pomiaru pliku (próg −35 dBFS, ramki 10 ms), nie z szacunku; rozbieżność > 40 ms względem karty poprawiamy PRZED generowaniem; dźwięk kwestii startuje w klatce otwarcia ust; w razie rozjazdu zwalniamy obraz (≤ ok. 30 %) tylko w oknie mowy, głosu nigdy nie przyspieszamy [ECHO-153, ECHO-180; `AUDYT_czasow_dialogow_E01.md`; B-131].
+- **Tempo dialogu:** odpowiedź zaczyna się ≤ 1,0 s po końcu poprzedniej kwestii; dłużej tylko przy akcji lub ciszy zapisanej w scenariuszu. Fragmentów bez dialogu (przejścia, chodzenie, drzwi, gesty) NIE skracamy bez polecenia właściciela [ECHO-172, ECHO-176; B-133, B-134].
+- **Rekwizyty:** liczba i stan każdego rekwizytu identyczne we wszystkich klatkach i klipach; w poleceniu podajemy liczbę wprost („exactly two sheets of paper”); Evaluator liczy je na każdej klatce [ECHO-182].
+- **Strony w poleceniach:** w układzie kadru („frame-left / frame-right”), strona anatomiczna tylko dodatkowo; telefon przy uchu ekranem do policzka [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 3–4].
+- **Zachowanie postaci:** akcja dzieje się w Polsce/Europie — nikt się nie kłania (w poleceniu „no bowing”), ukłon w klipie = cięcie albo odrzucenie [ECHO-190].
+- **Dźwięk:** mowa ok. −20,5 LUFS na odcinkach mowy, szczyt ≤ −1 dBTP, bez limitera na mowie; tło jako cichy szum pod dialogiem (wzorzec sceny 6 v4: tło −6 dB, klawiatura łącznie −12 dB względem pierwszych podglądów); efekty na zmierzone klatki zdarzeń, najpierw z biblioteki [ECHO-179, ECHO-185, ECHO-188, ECHO-199; `docs/produkcja/audio/POMIAR_poziomow_E01_sc0-6.md`].
+- **Muzyka:** w miksie każdej sceny (zapisy „bez muzyki” w tej karcie dotyczą tylko poleceń dla generatora wideo — klip bez muzyki); kształt 50 % do pierwszej kwestii → 30 % pod dialogiem → 50 % po ostatniej, rampy 0,5 s; poziom względem pliku muzyki ok. −18,8 dB poza dialogiem i −23,2 dB pod dialogiem; najpierw przegląd `media/muzyka/E01/`, generowanie dopiero, gdy scena jest w produkcji [ECHO-169, ECHO-171 Q18, ECHO-173, ECHO-174, ECHO-179, ECHO-184]. Opis muzyki w `docs/produkcja/audio/MUZYKA_E01_opis_scen.md` jest starszy niż Q18 B — przy sprzeczności obowiązuje ECHO.
+- **Skróty w nagraniach:** czytane fonetycznie po polsku (WHO = „wu-ha-o”); w tekście dla generatora głosu zapis fonetyczny, na ekranie zapis literowy [ECHO-189].
+- **Napis czasu:** na ekranie po angielsku „OSLO. 12 YEARS AGO” — lewy dolny róg, 0,5–4,5 s sceny, wejście i zanik 0,4 s, `#F2F2F2` z cieniem, dodawany w montażu `narzedzia/napis_czasu.sh` (bez kosztu); poprzednie brzmienia napisu w tej karcie nieaktualne [ECHO-151, ECHO-152; B-152].
+- **Epoka w poleceniach:** scena dzieje się ok. 12 lat przed teraźniejszością (Vera ok. 52 lat); żadnych innych określeń czasu w poleceniach („about 15 years ago” itp. = błąd) [ECHO-150 pkt 2; B-180].
+- **Muzyka przeszłości:** motyw TM-02 na fortepian, poziomy jak w zaakceptowanej scenie 5 (wzorzec) [ECHO-166 Q07 A, Q08 A, ECHO-184].
+
+### A0.2 Zmiany i ryzyka właściwe tej karcie
+
+- **Napis** — zamiast „OSLO. DWA LATA PO WYJEŹDZIE Z WARSZAWY.” (sek. 4, UJ15-01) obowiązuje „OSLO. 12 YEARS AGO”, 0,5–4,5 s, lewy dolny róg [ECHO-152].
+- **Okna mowy:** 1 kwestia (E01-P4-001) z rozbieżnością > 40 ms (próg) — poprawić wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 13” [ECHO-180].
+- **„Moje.” — język** (scenariusz: po norwesku z polskim napisem; nagranie po polsku) — otwarte [`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2; analogia ECHO-109: szept Very po norwesku bez napisu].
+- **Muzyka:** wersja robocza `media/muzyka/E01/E01_M_scena13_TM02w4_przeszlosc_v1.mp3` — sprawdzić przy produkcji [ECHO-169, ECHO-179].
+
 ## 0. Co zmieniam względem planu UJ15 (i dlaczego — z rejestru błędów)
 
 | Plan UJ15 | Zmiana | Błąd z rejestru, który to wymusza |
@@ -117,7 +146,7 @@ no desktop monitor, the door in the background is CLOSED”.
 - **Sekunda po sekundzie:** 0–2,0 patrzy w ekran, nieruchoma, oddycha spokojnie; 2,0–2,5 palec wskazujący PRAWEJ dłoni stuka
   raz w touchpad (otwiera link); 2,5–3,0 lekko unosi brodę, wzrok przesuwa się ku górze ekranu (strona się ładuje);
   3,0–4,0 brwi zsuwają się o ułamek, zaczyna czytać.
-- **Napis** „OSLO. DWA LATA PO WYJEŹDZIE Z WARSZAWY.” tylko w montażu, od 0 s, ok. 3 s (plan sek. 5.3).
+- **Napis** „OSLO. 12 YEARS AGO” tylko w montażu, 0,5–4,5 s, lewy dolny róg, `narzedzia/napis_czasu.sh` (dawniej „OSLO. DWA LATA PO WYJEŹDZIE Z WARSZAWY.”, od 0 s, ok. 3 s) [ECHO-151, ECHO-152].
 - **Dźwięk:** klik touchpada na zmierzoną klatkę stuknięcia (ok. 2,2 s); tło: cisza pokoju + bardzo cichy deszcz za szybą,
   bez buczenia (kontrola pasma < 200 Hz); muzyki brak.
 - **Koniec:** siedzi, prawa dłoń na touchpadzie, patrzy w ekran.

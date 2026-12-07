@@ -17,7 +17,38 @@ postacie `RZECZNICZKA_WHO_50_*`, `MARTA_38_*`, `AGA_dzis34_*`, `KAROLINA_19_*`, 
 
 **Cecha sekwencji:** montaż 17 ujęć w 9 miejscach, prawie bez dialogu: jedna kwestia rzeczniczki WHO (UJ22-09) i szept Agi
 (UJ22-15). Kamera chłodna, stabilna, statyczna (NOTA L14) — wyjątki tylko w UJ22-05 (z ręki, wolny korytarz) i UJ22-11
-(minimalny najazd, nikt nie chodzi). Dwa czarne ekrany (UJ22-13, UJ22-17) są elementami montażu, NIE klipami.
+(minimalny najazd, nikt nie chodzi). Czarny ekran (UJ22-17) jest elementem montażu, NIE klipem; UJ22-13 to zwykłe cięcie bez czerni [ECHO-111 9A; dawniej: dwa czarne ekrany UJ22-13, UJ22-17].
+
+## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
+
+**Sekwencja w filmie:** **scena 18 — Zero Day** (dawna scena 14, UJ22, T0) (`docs/produkcja/NUMERACJA_SCEN_E01.md`).
+
+Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi różni. Każdy punkt ma źródło (ECHO z `autobot/DECYZJE.md` albo plik oceny). Treść scenariusza i dialogów bez zmian. Zestawienie wszystkich kart: `docs/produkcja/wideo/PRZEGLAD_planow_po_scenach_0-6.md`. Koszt 0, nic nie generowano.
+
+### A0.1 Zasady ogólne z produkcji scen 0–6 i T−10
+
+- **Klatki i referencje:** od wznowienia prac obrazy (klatki startowe, ostatnie klatki, poprawki referencji) robimy przez API GPT; Seedream tylko jako zapas. Płatnie zlecamy wyłącznie wideo, zawsze za zgodą z kwotą. Wszędzie, gdzie ta karta podaje „Seedream, ok. 0,04 USD”, czytaj „GPT (opłacone z góry), test na jednym obrazie przed pierwszą serią” [ECHO-141, ECHO-201].
+- **Kolejność pracy:** audio sceny → pomiar → oś czasu w scenariuszu i karcie → klatki (Operator → niezależny Evaluator → Final Control wg checklisty, jedna automatyczna runda poprawek) → plansza z dużymi białymi podpisami I werdyktami Evaluatora → „tak” właściciela → wideo po jednym ujęciu [ECHO-153, ECHO-155, ECHO-164 Q02, ECHO-187; `FINAL_CONTROL_S6_klatki_i_scenopis.md` pkt 4; B-158, B-169].
+- **Czasy mowy:** okna ust liczone z pomiaru pliku (próg −35 dBFS, ramki 10 ms), nie z szacunku; rozbieżność > 40 ms względem karty poprawiamy PRZED generowaniem; dźwięk kwestii startuje w klatce otwarcia ust; w razie rozjazdu zwalniamy obraz (≤ ok. 30 %) tylko w oknie mowy, głosu nigdy nie przyspieszamy [ECHO-153, ECHO-180; `AUDYT_czasow_dialogow_E01.md`; B-131].
+- **Tempo dialogu:** odpowiedź zaczyna się ≤ 1,0 s po końcu poprzedniej kwestii; dłużej tylko przy akcji lub ciszy zapisanej w scenariuszu. Fragmentów bez dialogu (przejścia, chodzenie, drzwi, gesty) NIE skracamy bez polecenia właściciela [ECHO-172, ECHO-176; B-133, B-134].
+- **Rekwizyty:** liczba i stan każdego rekwizytu identyczne we wszystkich klatkach i klipach; w poleceniu podajemy liczbę wprost („exactly two sheets of paper”); Evaluator liczy je na każdej klatce [ECHO-182].
+- **Strony w poleceniach:** w układzie kadru („frame-left / frame-right”), strona anatomiczna tylko dodatkowo; telefon przy uchu ekranem do policzka [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 3–4].
+- **Zachowanie postaci:** akcja dzieje się w Polsce/Europie — nikt się nie kłania (w poleceniu „no bowing”), ukłon w klipie = cięcie albo odrzucenie [ECHO-190].
+- **Dźwięk:** mowa ok. −20,5 LUFS na odcinkach mowy, szczyt ≤ −1 dBTP, bez limitera na mowie; tło jako cichy szum pod dialogiem (wzorzec sceny 6 v4: tło −6 dB, klawiatura łącznie −12 dB względem pierwszych podglądów); efekty na zmierzone klatki zdarzeń, najpierw z biblioteki [ECHO-179, ECHO-185, ECHO-188, ECHO-199; `docs/produkcja/audio/POMIAR_poziomow_E01_sc0-6.md`].
+- **Muzyka:** w miksie każdej sceny (zapisy „bez muzyki” w tej karcie dotyczą tylko poleceń dla generatora wideo — klip bez muzyki); kształt 50 % do pierwszej kwestii → 30 % pod dialogiem → 50 % po ostatniej, rampy 0,5 s; poziom względem pliku muzyki ok. −18,8 dB poza dialogiem i −23,2 dB pod dialogiem; najpierw przegląd `media/muzyka/E01/`, generowanie dopiero, gdy scena jest w produkcji [ECHO-169, ECHO-171 Q18, ECHO-173, ECHO-174, ECHO-179, ECHO-184]. Opis muzyki w `docs/produkcja/audio/MUZYKA_E01_opis_scen.md` jest starszy niż Q18 B — przy sprzeczności obowiązuje ECHO.
+- **Skróty w nagraniach:** czytane fonetycznie po polsku (WHO = „wu-ha-o”); w tekście dla generatora głosu zapis fonetyczny, na ekranie zapis literowy [ECHO-189].
+- **Serwis TV:** pasek/belka widoczna tylko tak długo, jak trzeba — znika na cięciu do zbliżenia lub do innego ujęcia [ECHO-194, zmienia ECHO-186]; ujęcie wstępne przed pierwszym słowem w studiu ≤ ok. 3 s w montażu (generujemy dłużej, tniemy) [ECHO-195]; koniec ujęcia tniemy przed niechcianym ruchem (obrót głowy, wstawanie) [ECHO-194]; dżingiel typowo telewizyjny, wejście bez rampy 0,5 s (ok. 20 ms), wybrzmiewa przed pierwszym słowem [ECHO-190, ECHO-192, ECHO-193].
+
+### A0.2 Zmiany i ryzyka właściwe tej karcie
+
+- **UJ22-13 — czerń usunięta:** scenariusz po ECHO-111 (9A) ma w tym miejscu „Cięcie.” (zamiast „Czarny ekran.”) — po UJ22-12 zwykłe cięcie na UJ22-14, bez 2 s czerni. Jedyny czarny ekran sceny = UJ22-17 na końcu [ECHO-111 9A; scenariusz E01 sc. 18].
+- **Sala PSE w Zero Day — wyjątek od pełnej sali:** ok. 80 % pustych stanowisk, przewrócone krzesło (kanon sceny 18); reguła „każde biurko zajęte” NIE dotyczy tej sceny [ECHO-175 pkt 1].
+- **Rzeczniczka WHO:** bez ukłonu [ECHO-190]; kartka A4 = dokładnie jedna przez UJ22-02 i UJ22-09 [ECHO-182]; skrót „HYV-1” w nagraniu fonetycznie („ha-igrek-fał-jeden” — tak jest w specyfikacji) [ECHO-189]; język wypowiedzi (scenariusz: po angielsku z napisami, nagranie po polsku) — otwarte [`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2].
+- **Napis „ARES IV — SIGNAL INTERRUPTED.”** tylko w montażu i tylko na czas UJ22-08 [ECHO-194]; termin milknięcia Ares IV czeka na decyzję z E03 [ECHO-111 6C].
+- **Muzyka:** koniec — muzyka gaśnie, dwa ostatnie kadry w ciszy (Q10 A); druga połowa sceny (od „Powrót do Marty”) — wyjątek do rozstrzygnięcia przy produkcji; wersje robocze `E01_M_scena18_TM03_zero_day_v1.mp3`, `E01_M_scena18_TM04_motyw_glowny_v1.mp3` [ECHO-166 Q10 A, ECHO-171, ECHO-174].
+- **Czas sceny:** bez 2 s czerni UJ22-13 montaż sceny krótszy o 2 s; koszt wideo bez zmian (czerń nie była generowana) [ECHO-111 9A].
+- **Napis czasu:** scenariusz ma nagłówek „MONTAŻ -- T0”; scena 17 (poprzednia) też jest w T0 — czy powtarzać napis „T0”, PYTANIE w `PRZEGLAD_planow_po_scenach_0-6.md` [nota produkcyjna scenariusza, ECHO-107].
+- **Okna mowy:** S14-001 i S14-002 z rozbieżnością > 40 ms (próg) — wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 18” [ECHO-180].
 
 ## 0. Co zmieniam względem planu UJ22 (i dlaczego — z rejestru błędów)
 
@@ -316,11 +347,11 @@ Mówiąca osoba = Image 1 i „(voice of Audio 1)”.
   na wysokości kamery, w pustkę), telefon nadal w obu dłoniach (Q-06 A). Do akceptacji.
 - **Sekunda po sekundzie:** 0–4,0 patrzy przed siebie, nie mruga, brwi i usta bez zmian, oddech niewidoczny.
 - **Dźwięk:** cisza z cichym tłem mieszkania; brak muzyki.
-- **Koniec:** jak start. Po klipie natychmiastowe cięcie w czerń (montaż).
+- **Koniec:** jak start. Po klipie twarde cięcie na UJ22-14 (bez czerni) [ECHO-111 9A; było: cięcie w czerń].
 - **NIGDY:** jak UJ22-06.
 
-### UJ22-13 — czarny ekran — 2 s (MONTAŻ, bez generowania)
-- Natychmiastowe cięcie w czerń po UJ22-12, 2 s ciszy, twarde cięcie na UJ22-14 (Q-04 A, Q-05 A).
+### UJ22-13 — ~~czarny ekran — 2 s~~ ZWYKŁE CIĘCIE (MONTAŻ, bez generowania) [ECHO-111 9A]
+- **[ECHO-111 9A]** Scenariusz: „Cięcie.” — po UJ22-12 twarde cięcie wprost na UJ22-14, bez czerni i bez 2 s ciszy. Dawny zapis (nieaktualny): natychmiastowe cięcie w czerń po UJ22-12, 2 s ciszy, twarde cięcie na UJ22-14 (Q-04 A, Q-05 A).
 
 ### UJ22-14 — Aga porównuje dwie sekwencje (bez mowy) — 6 s
 - **Kadr:** plan średni-zbliżony, kamera statyczna (`M23…widok_E`): Aga na turkusowym taborecie, twarz z LEWEJ w 3/4 w prawo
@@ -403,7 +434,7 @@ Razem obrazy: 7 (ok. 0,28 USD).
 | UJ22-10 | 4 | 4 | 0,27 |
 | UJ22-11 | 10 | 10 | 0,68 |
 | UJ22-12 | 4 | 4 | 0,27 |
-| UJ22-13 | 2 | 0 (montaż) | 0,00 |
+| UJ22-13 | 0 (cięcie, było 2 s czerni) [ECHO-111 9A] | 0 (montaż) | 0,00 |
 | UJ22-14 | 6 | 6 | 0,41 |
 | UJ22-15 | 4 | 5 | 0,34 |
 | UJ22-16 | 6 | 6 | 0,41 |

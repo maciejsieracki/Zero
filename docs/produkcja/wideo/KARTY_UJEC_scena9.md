@@ -10,12 +10,41 @@ z realnego audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md` (sekcj
 `/tmp/claude-0/plansze/UJ16_scena9_*.jpg` (salon, detale salonu, drzwi, Marta, Karolina, widoki 3/4). Ten plik niczego nie
 generuje i nic nie kosztuje.
 
+## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
+
+**Sekwencja w filmie:** **scena 12** (dawna scena 9, UJ16, salon Marty, T−6) (`docs/produkcja/NUMERACJA_SCEN_E01.md`).
+
+Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi różni. Każdy punkt ma źródło (ECHO z `autobot/DECYZJE.md` albo plik oceny). Treść scenariusza i dialogów bez zmian. Zestawienie wszystkich kart: `docs/produkcja/wideo/PRZEGLAD_planow_po_scenach_0-6.md`. Koszt 0, nic nie generowano.
+
+### A0.1 Zasady ogólne z produkcji scen 0–6 i T−10
+
+- **Klatki i referencje:** od wznowienia prac obrazy (klatki startowe, ostatnie klatki, poprawki referencji) robimy przez API GPT; Seedream tylko jako zapas. Płatnie zlecamy wyłącznie wideo, zawsze za zgodą z kwotą. Wszędzie, gdzie ta karta podaje „Seedream, ok. 0,04 USD”, czytaj „GPT (opłacone z góry), test na jednym obrazie przed pierwszą serią” [ECHO-141, ECHO-201].
+- **Kolejność pracy:** audio sceny → pomiar → oś czasu w scenariuszu i karcie → klatki (Operator → niezależny Evaluator → Final Control wg checklisty, jedna automatyczna runda poprawek) → plansza z dużymi białymi podpisami I werdyktami Evaluatora → „tak” właściciela → wideo po jednym ujęciu [ECHO-153, ECHO-155, ECHO-164 Q02, ECHO-187; `FINAL_CONTROL_S6_klatki_i_scenopis.md` pkt 4; B-158, B-169].
+- **Czasy mowy:** okna ust liczone z pomiaru pliku (próg −35 dBFS, ramki 10 ms), nie z szacunku; rozbieżność > 40 ms względem karty poprawiamy PRZED generowaniem; dźwięk kwestii startuje w klatce otwarcia ust; w razie rozjazdu zwalniamy obraz (≤ ok. 30 %) tylko w oknie mowy, głosu nigdy nie przyspieszamy [ECHO-153, ECHO-180; `AUDYT_czasow_dialogow_E01.md`; B-131].
+- **Tempo dialogu:** odpowiedź zaczyna się ≤ 1,0 s po końcu poprzedniej kwestii; dłużej tylko przy akcji lub ciszy zapisanej w scenariuszu. Fragmentów bez dialogu (przejścia, chodzenie, drzwi, gesty) NIE skracamy bez polecenia właściciela [ECHO-172, ECHO-176; B-133, B-134].
+- **Rekwizyty:** liczba i stan każdego rekwizytu identyczne we wszystkich klatkach i klipach; w poleceniu podajemy liczbę wprost („exactly two sheets of paper”); Evaluator liczy je na każdej klatce [ECHO-182].
+- **Strony w poleceniach:** w układzie kadru („frame-left / frame-right”), strona anatomiczna tylko dodatkowo; telefon przy uchu ekranem do policzka [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 3–4].
+- **Zachowanie postaci:** akcja dzieje się w Polsce/Europie — nikt się nie kłania (w poleceniu „no bowing”), ukłon w klipie = cięcie albo odrzucenie [ECHO-190].
+- **Dźwięk:** mowa ok. −20,5 LUFS na odcinkach mowy, szczyt ≤ −1 dBTP, bez limitera na mowie; tło jako cichy szum pod dialogiem (wzorzec sceny 6 v4: tło −6 dB, klawiatura łącznie −12 dB względem pierwszych podglądów); efekty na zmierzone klatki zdarzeń, najpierw z biblioteki [ECHO-179, ECHO-185, ECHO-188, ECHO-199; `docs/produkcja/audio/POMIAR_poziomow_E01_sc0-6.md`].
+- **Muzyka:** w miksie każdej sceny (zapisy „bez muzyki” w tej karcie dotyczą tylko poleceń dla generatora wideo — klip bez muzyki); kształt 50 % do pierwszej kwestii → 30 % pod dialogiem → 50 % po ostatniej, rampy 0,5 s; poziom względem pliku muzyki ok. −18,8 dB poza dialogiem i −23,2 dB pod dialogiem; najpierw przegląd `media/muzyka/E01/`, generowanie dopiero, gdy scena jest w produkcji [ECHO-169, ECHO-171 Q18, ECHO-173, ECHO-174, ECHO-179, ECHO-184]. Opis muzyki w `docs/produkcja/audio/MUZYKA_E01_opis_scen.md` jest starszy niż Q18 B — przy sprzeczności obowiązuje ECHO.
+- **Skróty w nagraniach:** czytane fonetycznie po polsku (WHO = „wu-ha-o”); w tekście dla generatora głosu zapis fonetyczny, na ekranie zapis literowy [ECHO-189].
+- **Serwis TV:** pasek/belka widoczna tylko tak długo, jak trzeba — znika na cięciu do zbliżenia lub do innego ujęcia [ECHO-194, zmienia ECHO-186]; ujęcie wstępne przed pierwszym słowem w studiu ≤ ok. 3 s w montażu (generujemy dłużej, tniemy) [ECHO-195]; koniec ujęcia tniemy przed niechcianym ruchem (obrót głowy, wstawanie) [ECHO-194]; dżingiel typowo telewizyjny, wejście bez rampy 0,5 s (ok. 20 ms), wybrzmiewa przed pierwszym słowem [ECHO-190, ECHO-192, ECHO-193].
+- **Napis czasu:** jeśli scena ma napis, to w formacie „T−6” (litera T, znak minus U+2212, liczba; bez „dni”, bez „minus”), na początku sceny, w montażu [decyzja właściciela 2026-12-06 w `DECYZJE_karty_ujec.md`; scenariusz E01 L89–90; B-151]. Scenariusz ma ten nagłówek na początku sceny, więc napis jest częścią kanonu (nota produkcyjna scenariusza, ECHO-107).
+
+### A0.2 Zmiany i ryzyka właściwe tej karcie
+
+- **Pasek TE01 — nowy tekst ze scenariusza:** „WIRUS Y (HYV-1): WHO -- ŚMIERTELNOŚĆ U MĘŻCZYZN BARDZO WYSOKA.” (było „WHO POTWIERDZA -- ŚMIERTELNOŚĆ 100% U MĘŻCZYZN.”, plan UJ16 Z03/TE01) — grafika w montażu tylko w ujęciach, w których widać TV (UJ16-01, -14) [ECHO-111 7A, ECHO-194].
+- **BRAK AUDIO (Q25):** E01-S09-005 Marta „Nie wiem jeszcze.” (plik 076 = Kinga/Aga) i E01-S09-008 Karolina „Co?” (plik 031 = Maciej/Tomek) — nagrać głosami Alicji i Natalii przed generowaniem UJ16-07 i UJ16-10 [`AUDYT_czasow_dialogow_E01.md` sek. 3].
+- **Okna mowy:** 7 z 9 kwestii z rozbieżnością > 40 ms, największa UJ16-05 (+0,54 s startu) — poprawić wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 12” [ECHO-180].
+- **Dialog matki i córki:** odpowiedzi ≤ 1,0 s („Mamo.” → „Słyszę.”, „Czy to jest…” → „Nie wiem jeszcze.”, „Co?” → „Jedz.”); „Marta nic nie mówi.” i „Michał pisał. Teraz nie pisze.” to zapisane pauzy [ECHO-172, ECHO-176].
+- **Talerz i widelec:** jeden talerz, jeden widelec, stała ilość jedzenia (nietknięte) w każdym ujęciu [ECHO-182].
+
 ## 0. Co zmieniam względem planu UJ16 (i dlaczego — z rejestru błędów)
 
 | Plan UJ16 | Zmiana | Błąd z rejestru, który to wymusza |
 |---|---|---|
 | Wygląd: Marta „ciemne włosy, sweter, spodnie”, Karolina „jasne włosy, bluza” (sek. 3G, ZAŁOŻENIE wg BEAT) | strój i włosy przepisane z obrazów referencyjnych (sek. 2): Karolina ma CIEMNOBRĄZOWE długie włosy i oliwkową kurtkę koszulową; Marta ciemnografitową bluzę na zamek | dodatki sc. 02: „opis stroju niezgodny z obrazem referencyjnym”. Rozstrzyga to w praktyce Q-09 i RZ-08 — **do potwierdzenia przez właściciela** |
-| UJ16-01, -14: pasek TE01 „WIRUS Y (HYV-1)…” czytelny w obrazie TV | TV w obrazie pokazuje tylko nieostrego prezentera i ciemny pasek BEZ liter; tekst TE01 wstawiany w montażu jako grafika na pasek (prompt: zero tekstu w kadrze). Tak samo „T−6” (jeśli to napis — LK-12) | AN3 R-45, KARTY_UJEC_P1 sek. 0: generator psuje napisy, polskie znaki (LK-09) |
+| UJ16-01, -14: pasek TE01 „WIRUS Y (HYV-1): WHO -- ŚMIERTELNOŚĆ U MĘŻCZYZN BARDZO WYSOKA.” [ECHO-111 7A] czytelny w obrazie TV | TV w obrazie pokazuje tylko nieostrego prezentera i ciemny pasek BEZ liter; tekst TE01 wstawiany w montażu jako grafika na pasek (prompt: zero tekstu w kadrze). Tak samo „T−6” (jeśli to napis — LK-12) | AN3 R-45, KARTY_UJEC_P1 sek. 0: generator psuje napisy, polskie znaki (LK-09) |
 | Układ salonu „ZAŁOŻENIE” (sek. 3.1): kanapa L, fotel P blisko kamery, TV w rogu z prawej | układ wzięty z JEDNEGO widoku referencji `M15_SALON_MARTY_widok_E` (kanapa z lewej na pierwszym planie, fotel z prawej w głębi, stolik z talerzem między nimi, TV w głębi pośrodku). Fotel NIE jest blisko kamery | S2-I: postać blisko kamery = zdublowana postać; S2-L: geografia z referencji, nie z opisu. Widoki M15 nie są ze sobą spójne (sek. 1) — dlatego jeden widok + wycinki |
 | UJ16-03: ten sam plan szeroki co UJ16-01 zaraz po jednym zbliżeniu | UJ16-03 = plan średni dwójki (ciaśniej, niżej, ten sam bok osi); plan szeroki tylko w UJ16-01 i UJ16-14 (klamra) | §3 i §11: ten sam punkt widzenia po cięciu wygląda jak urwana klatka; różnicować plany |
 | Zbliżenia Karoliny (02, 04, 06, 08, 10) i Marty (05, 07, 09, 11) „jak UJ16-02 / jak UJ16-05” — ten sam kadr 5 i 4 razy | różne wielkości planu na zmianę (plan średni zbliżony / zbliżenie / zbliżenie bliższe / plan średni z telefonem) przy tym samym boku osi | §11: nie więcej niż dwa ujęcia z tego samego planu i kąta; urozmaicenie |

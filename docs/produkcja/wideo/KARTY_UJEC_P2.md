@@ -10,6 +10,68 @@ realnego audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md` (sekcja 
 `/tmp/claude-0/plansze/UJ08_blok_p2_*.jpg` (M09, M10, M10 w lustrze, VERA_P2_35, DABROWSKI_P2_41, kierunki 3/4, AGA starsze).
 Ten plik niczego nie generuje i nic nie kosztuje.
 
+## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
+
+**Sekwencja w filmie:** **scena 7** (dawny blok P2, UJ8) — pierwsza niegotowa sekwencja po scenie 6; szczegółowa analiza: `ANALIZA_gotowosci_scena7_P2.md` (`docs/produkcja/NUMERACJA_SCEN_E01.md`).
+
+Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi różni. Każdy punkt ma źródło (ECHO z `autobot/DECYZJE.md` albo plik oceny). Treść scenariusza i dialogów bez zmian. Zestawienie wszystkich kart: `docs/produkcja/wideo/PRZEGLAD_planow_po_scenach_0-6.md`. Koszt 0, nic nie generowano.
+
+### A0.1 Zasady ogólne z produkcji scen 0–6 i T−10
+
+- **Klatki i referencje:** od wznowienia prac obrazy (klatki startowe, ostatnie klatki, poprawki referencji) robimy przez API GPT; Seedream tylko jako zapas. Płatnie zlecamy wyłącznie wideo, zawsze za zgodą z kwotą. Wszędzie, gdzie ta karta podaje „Seedream, ok. 0,04 USD”, czytaj „GPT (opłacone z góry), test na jednym obrazie przed pierwszą serią” [ECHO-141, ECHO-201].
+- **Kolejność pracy:** audio sceny → pomiar → oś czasu w scenariuszu i karcie → klatki (Operator → niezależny Evaluator → Final Control wg checklisty, jedna automatyczna runda poprawek) → plansza z dużymi białymi podpisami I werdyktami Evaluatora → „tak” właściciela → wideo po jednym ujęciu [ECHO-153, ECHO-155, ECHO-164 Q02, ECHO-187; `FINAL_CONTROL_S6_klatki_i_scenopis.md` pkt 4; B-158, B-169].
+- **Czasy mowy:** okna ust liczone z pomiaru pliku (próg −35 dBFS, ramki 10 ms), nie z szacunku; rozbieżność > 40 ms względem karty poprawiamy PRZED generowaniem; dźwięk kwestii startuje w klatce otwarcia ust; w razie rozjazdu zwalniamy obraz (≤ ok. 30 %) tylko w oknie mowy, głosu nigdy nie przyspieszamy [ECHO-153, ECHO-180; `AUDYT_czasow_dialogow_E01.md`; B-131].
+- **Tempo dialogu:** odpowiedź zaczyna się ≤ 1,0 s po końcu poprzedniej kwestii; dłużej tylko przy akcji lub ciszy zapisanej w scenariuszu. Fragmentów bez dialogu (przejścia, chodzenie, drzwi, gesty) NIE skracamy bez polecenia właściciela [ECHO-172, ECHO-176; B-133, B-134].
+- **Rekwizyty:** liczba i stan każdego rekwizytu identyczne we wszystkich klatkach i klipach; w poleceniu podajemy liczbę wprost („exactly two sheets of paper”); Evaluator liczy je na każdej klatce [ECHO-182].
+- **Strony w poleceniach:** w układzie kadru („frame-left / frame-right”), strona anatomiczna tylko dodatkowo; telefon przy uchu ekranem do policzka [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 3–4].
+- **Zachowanie postaci:** akcja dzieje się w Polsce/Europie — nikt się nie kłania (w poleceniu „no bowing”), ukłon w klipie = cięcie albo odrzucenie [ECHO-190].
+- **Dźwięk:** mowa ok. −20,5 LUFS na odcinkach mowy, szczyt ≤ −1 dBTP, bez limitera na mowie; tło jako cichy szum pod dialogiem (wzorzec sceny 6 v4: tło −6 dB, klawiatura łącznie −12 dB względem pierwszych podglądów); efekty na zmierzone klatki zdarzeń, najpierw z biblioteki [ECHO-179, ECHO-185, ECHO-188, ECHO-199; `docs/produkcja/audio/POMIAR_poziomow_E01_sc0-6.md`].
+- **Muzyka:** w miksie każdej sceny (zapisy „bez muzyki” w tej karcie dotyczą tylko poleceń dla generatora wideo — klip bez muzyki); kształt 50 % do pierwszej kwestii → 30 % pod dialogiem → 50 % po ostatniej, rampy 0,5 s; poziom względem pliku muzyki ok. −18,8 dB poza dialogiem i −23,2 dB pod dialogiem; najpierw przegląd `media/muzyka/E01/`, generowanie dopiero, gdy scena jest w produkcji [ECHO-169, ECHO-171 Q18, ECHO-173, ECHO-174, ECHO-179, ECHO-184]. Opis muzyki w `docs/produkcja/audio/MUZYKA_E01_opis_scen.md` jest starszy niż Q18 B — przy sprzeczności obowiązuje ECHO.
+- **Skróty w nagraniach:** czytane fonetycznie po polsku (WHO = „wu-ha-o”); w tekście dla generatora głosu zapis fonetyczny, na ekranie zapis literowy [ECHO-189].
+- **Napis czasu:** na ekranie po angielsku „WARSAW. 29 YEARS AGO” — lewy dolny róg, 0,5–4,5 s sceny, wejście i zanik 0,4 s, `#F2F2F2` z cieniem, dodawany w montażu `narzedzia/napis_czasu.sh` (bez kosztu); poprzednie brzmienia napisu w tej karcie nieaktualne [ECHO-151, ECHO-152; B-152].
+- **Epoka w poleceniach:** scena dzieje się ok. 29 lat przed teraźniejszością (Vera ok. 35 lat); żadnych innych określeń czasu w poleceniach („about 15 years ago” itp. = błąd) [ECHO-150 pkt 2; B-180].
+- **Muzyka przeszłości:** motyw TM-02 na fortepian, poziomy jak w zaakceptowanej scenie 5 (wzorzec) [ECHO-166 Q07 A, Q08 A, ECHO-184].
+
+### A0.2 Zmiany i ryzyka właściwe tej karcie
+
+- **Napis w UJ8-01** — zamiast „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.” (sek. 0) obowiązuje „WARSAW. 29 YEARS AGO”, 0,5–4,5 s sceny, montaż [ECHO-152]. Tytuł karty („ok. 11 lat po przyjeździe”) to tylko opis epoki — zgodny (Vera przyjechała 40 lat temu).
+- **Okna mowy poprawione wg pomiaru plików** (tabela A0.3) — start okna = otwarcie ust zostaje jak w karcie, koniec = start + zmierzona długość mowy; różnice do −0,58 s (UJ8-03) [ECHO-180; `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 7”]. Przy rozbieżności z sek. 4 obowiązuje tabela A0.3.
+- **UJ8-09 „Co?” (E01-P2-006) — BRAK AUDIO:** przypisany plik `031_…` to głos Tomka (Maciej), nie Very. Nie generować UJ8-09 przed nowym nagraniem głosem Luizy; okno 1,30–2,02 z karty jest liczone z cudzego pliku [`AUDYT_czasow_dialogow_E01.md` sek. 3; ECHO-201: Q25].
+- **UJ8-23 „Pod czerwonym. … Już widzę.”** — zmierzona pauza między frazami w pliku 1,24–1,51 s (0,27 s) — za krótka na odłożenie kartek i wstanie. Do czasu decyzji właściciela obowiązuje wariant z karty „wstaje dopiero po kwestii” (Q-12 C, sek. 4 UJ8-23); okna fraz w klipie: 1,50–2,71 i 2,98–3,57 [ECHO-153, ECHO-176].
+- **Mała Aga — głos i język:** E01-P2-015 i -017 nagrano dorosłym głosem Kingi (głos dorosłej Agi); scenariusz: Aga i Vera mówią „po norwesku — napisy polskie” (P2-015, -016), nagrania są po polsku. Bez decyzji właściciela nie generować UJ8-25…27 z tym dźwiękiem [`AUDYT_czasow_dialogow_E01.md` sek. 3 „Inne uwagi”; karta sek. 5 pkt 6; `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2].
+- **Ucięte końcówki:** w plikach E01-P2-005, -008, -012, -013, -016 mowa trwa do samego końca pliku (po mowie 0,00–0,01 s) — odsłuch ostatniego słowa przed generowaniem [B-128].
+- **Tempo dialogu (montaż):** odstęp ≤ 1,0 s w parach UJ8-08→09, 09→10, 12→13, 16→17, 21→22, 22→23, 25→26; dłuższa przerwa dozwolona tylko tam, gdzie scenariusz zapisał akcję: UJ8-03→04 („patrzy, milczy przez chwilę”), UJ8-13→14 („Chwila ciszy. On odwraca się.”), UJ8-27→28 (podnosi Agę przed „Jutro park”) [ECHO-172, ECHO-176].
+- **Ciągłość postaci między scenami:** Vera (35) i Marek (41) to te same osoby co w zaakceptowanej scenie 5 (Vera 24: długie jasne blond włosy; Dąbrowski 30: ciemnobrązowe włosy) — Evaluator porównuje twarze klatek z klatkami sceny 5, nie tylko z referencjami P2 [`INSTRUKCJA_generowania_i_weryfikacji_klatek.md`, ECHO-155].
+- **Głos Dąbrowskiego:** nagrania P2 są głosem „Matt – Deep & Calm” (profil Dąbrowskiego P2 wg A04 GL-06, starszy o 11 lat); przed montażem odsłuch porównawczy ze sceną 5, żeby widz rozpoznał tę samą osobę (propozycja w analizie gotowości) [spec `media/elevenlabs_nowe/spec_tts_E01_brakujace.json`].
+- **Muzyka:** w bibliotece są wersje robocze TM-02 w.2 `media/muzyka/E01/E01_M_scena07_TM02w2_przeszlosc_v1.mp3` i `_v2.mp3` (po 60 s, a-moll); scena trwa ok. 3–3,5 min, więc kształt 50/30/50 na całą scenę wymaga decyzji (przedłużenie / pętla / kuchnia bez muzyki jak w starym opisie) — PYTANIE w analizie gotowości [ECHO-169, ECHO-173, ECHO-179].
+- **Przejście na końcu:** „CUT do Sceny 6” w UJ8-30 oznacza dawną numerację — w filmie to cięcie do **sceny 8** (PSE, T−9) [`NUMERACJA_SCEN_E01.md`].
+- **Koszt bez zmian:** 29 klipów, 172 s ≈ 11,61 USD (0,0675 USD/s); z zapasem na powtórki 20–30 % ≈ 13,9–15,1 USD; obrazy przez GPT (opłacone z góry) [`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 1; ECHO-201].
+
+### A0.3 Okna mowy wg pomiaru plików (próg −35 dBFS, ramki 10 ms; zastępują okna z sek. 4)
+
+| Ujęcie | Kwestia (plik `media/elevenlabs_nowe/E01/`) | Mowa w pliku [s] | Okno w karcie [s klipu] | **Okno po poprawce** [s klipu] | Plik wchodzi na oś klipu w [s] |
+|---|---|---|---|---|---|
+| UJ8-03 | E01-P2-001 | 0,08–9,95 (9,87) | 1,50–11,95 | **1,50–11,37** | 1,42 |
+| UJ8-04 | E01-P2-002 | 0,12–6,53 (6,41; pauza 1,02–1,47) | 2,00–8,55 | **2,00–8,41** | 1,88 |
+| UJ8-05/06 | E01-P2-003 (Vera) | 0,00–1,71 (1,71) | 1,50–3,21 | **1,50–3,21** | 1,50 |
+| UJ8-05/06 | E01-P2-004 (Marek) | 0,02–1,86 (1,84) | 3,30–5,49 | **3,30–5,14** | 3,28 |
+| UJ8-08 | E01-P2-005 | 0,12–1,92 (1,80) | 1,50–3,46 | **1,50–3,30** | 1,38 |
+| UJ8-09 | E01-P2-006 | **brak audio** (plik 031 = głos Tomka) | 1,30–2,02 | do przeliczenia po nagraniu | — |
+| UJ8-10 | E01-P2-007 | 0,02–5,25 (5,23) | 1,50–6,76 | **1,50–6,73** | 1,48 |
+| UJ8-12 | E01-P2-008 | 0,09–2,08 (1,99) | 1,50–3,62 | **1,50–3,49** | 1,41 |
+| UJ8-13 | E01-P2-009 | 0,01–1,84 (1,83) | 1,50–3,35 | **1,50–3,33** | 1,49 |
+| UJ8-16 | E01-P2-010 | 0,11–3,32 (3,21; pauza 0,96–1,43) | 1,30–4,64 | **1,30–4,51** | 1,19 |
+| UJ8-17 | E01-P2-011 | 0,01–1,36 (1,35) | 1,50–2,86 | **1,50–2,85** | 1,49 |
+| UJ8-21 | E01-P2-012 | 0,19–3,04 (2,85) | 1,30–4,19 | **1,30–4,15** | 1,11 |
+| UJ8-22 | E01-P2-013 | 0,10–2,79 (2,69) | 1,50–4,35 | **1,50–4,19** | 1,40 |
+| UJ8-23 | E01-P2-014 | 0,03–2,10 (2,07; pauza 1,24–1,51) | 1,50–3,77 | **1,50–2,71 i 2,98–3,57** | 1,47 |
+| UJ8-25 | E01-P2-015 | 0,03–3,29 (3,26) | 1,50–4,79 | **1,50–4,76** | 1,47 |
+| UJ8-26 | E01-P2-016 | 0,06–2,32 (2,26; pauza 0,73–0,97) | 1,30–3,65 | **1,30–3,56** | 1,24 |
+| UJ8-27 | E01-P2-017 | 0,03–2,48 (2,45; pauzy 0,23–0,41, 1,27–1,65) | 1,50–4,00 | **1,50–3,95** | 1,47 |
+| UJ8-28 | E01-P2-018 | 0,03–1,86 (1,83; pauza 0,87–1,23) | 2,30–4,17 | **2,30–4,13** | 2,27 |
+
+Pomiar: `ffmpeg` → mono 48 kHz, szczyt w ramkach 10 ms, mowa = ≥ 3 kolejne ramki > −35 dBFS (ta sama metoda co `AUDYT_czasow_dialogow_E01.md`; wyniki zgodne z audytem). Długości klipów z sek. 6 bez zmian — każda kwestia mieści się w klipie z zapasem ≥ 1,8 s.
+
 ## 0. Co zmieniam względem planu UJ08 (i dlaczego — z rejestru błędów)
 
 | Plan UJ08 | Zmiana | Błąd z rejestru, który to wymusza |
@@ -25,7 +87,7 @@ Ten plik niczego nie generuje i nic nie kosztuje.
 | UJ8-25 „Aga chwyta fartuch mamy” (tylko BEAT 20) | bez fartucha i bez chwytania: Vera nie ma fartucha na referencji; Aga staje obok i patrzy w górę | strój z referencji, nie ze scenariusza/beatów (dodatki sc. 02) |
 | UJ8-28 bierze Agę na ręce, okno 1,30–3,17 | najpierw podnosi (0,3–1,8 s), potem mówi: okno przesunięte o +1,00 s → 2,30–4,17; klip 7 s | S2-C: akcja fizyczna kończy się PRZED oknem mowy |
 | UJ8-23 „(wstaje, idzie)” w środku kwestii | „Pod czerwonym.” na siedząco, wstaje w pauzie wewnątrz nagrania, „Już widzę.” na stojąco, potem wychodzi; 7 s; TRYB KLATEK; miejsce pauzy z odsłuchu (sek. 5) | S2-C; S2-L |
-| Napis „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.” w UJ8-01 | tylko w montażu (prompt: zero tekstu w kadrze); równania na tablicy jako schemat bez liter i cyfr | AN3 R-45; generator psuje napisy |
+| Napis „WARSAW. 29 YEARS AGO” w UJ8-01 (dawniej „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.”) [ECHO-152] | tylko w montażu (prompt: zero tekstu w kadrze); równania na tablicy jako schemat bez liter i cyfr | AN3 R-45; generator psuje napisy |
 | Kuchnia: Vera przy kuchence L, Marek P (PROPOZYCJA), a referencja `M10…glowny` ma kuchenkę po PRAWEJ | referencja kuchni odbita w lustrze (bez kosztu): kuchenka z lewej, stół z prawej — oś planu zachowana | oś akcji; referencja zgodna z inscenizacją (§12 pkt 3) |
 | Tło dźwiękowe laboratorium „szum wentylacji” (BEAT L20) | „cicha sala, odległa cisza budynku” — BEZ szumu wentylacji i bez buczenia (kontrola pasma < 200 Hz) | dodatki sc. 02: tło z buczeniem / „szum” |
 | Okna mowy | z mowy netto (realne audio), +1 s zapasu; ruch fizyczny kończy się PRZED oknem albo okno przesunięte | S2-B, S2-C, S2-D |

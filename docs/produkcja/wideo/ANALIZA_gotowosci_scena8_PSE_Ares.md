@@ -1,0 +1,187 @@
+# E01 — Analiza gotowości: scena 8 (dawna scena 6, PSE, „Ares IV milczy”, T−9), UJ9
+
+Temat: ZERO-E01-UJECIA-014 (runda 1), 2026-12-07. Wyzwalacz: polecenie właściciela w pauzie ECHO-201. Koszt 0, nic nie
+generowano. Obowiązuje karta `docs/produkcja/wideo/KARTY_UJEC_scena6.md`: najpierw sek. A0, potem sek. 1–7. Plan
+`docs/produkcja/ujecia/UJ09_scena6.md` jest podrzędny.
+
+## 1. Dlaczego ta sekwencja jest druga
+
+- Po scenie 7 (dawny P2, `ANALIZA_gotowosci_scena7_P2.md`) w filmie stoi **scena 8 = dawna scena 6** (scenariusz
+  L1354: „SCENA 8 [dawniej: SCENA 6]”, nagłówek T−9).
+- Między scenami 7 i 8 nie ma wstawki. Wstawka T−7 jest dopiero po scenie 9 (`NUMERACJA_SCEN_E01.md`, ECHO-157).
+- Scena 8 dzieje się tego samego popołudnia T−9 i w tej samej sali co zaakceptowana scena 6. Ciągłość z nią jest
+  najważniejszym kryterium.
+
+## 2. Stan gotowości w skrócie
+
+| Element | Stan | Źródło |
+|---|---|---|
+| Karta ujęć (16 klipów) | jest; sek. A0 dodana w tym temacie | `KARTY_UJEC_scena6.md` |
+| Audio | 8 nagrań. **S06-006 bez „Z Piotrem też.”** (kanon po ECHO-111 8A) — brak audio pełnej kwestii | `media/elevenlabs_nowe/E01/`; scenariusz L1385–1386 |
+| Głosy | Marta (Alicja), Tomek (Maciej, plik 031 z historii dla „Co?”), dyżurna (Ania). Zgodne ze specyfikacją | `spec_tts_E01_brakujace.json` |
+| Referencje sali | pełna sala `M02_PSE_SALA_PL_*_v6` (PASS runda 5). **Plansza czeka na akceptację** | `OCENA_referencji_sali_pelnej_runda5.md`; ECHO-201 |
+| Telefon ścienny | **nie ma go na żadnej referencji**; do dodania przez GPT na pełnej sali | karta sek. 1, 5 pkt 1–2 |
+| Stanowisko Marty | kanon ze sceny 6: `media/scena5/klatki/S6-stanowisko_ref_v6.jpg`, tło `UJ7-11_start_v5.jpg` | `DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` |
+| Postacie | `MARTA_38_*`, `TOMEK_35_*`, `DYZURNA_30_*` — komplet | karta sek. 2 |
+| Tło dźwiękowe | stem tła sceny 6 v4 (wzorzec) | `POMIAR_poziomow_E01_sc0-6.md` |
+| Muzyka | brak pliku dla sceny 8; w bibliotece TM-01 sceny 6 | `MUZYKA_E01_opis_scen.md` (tam stare „NIE”) |
+
+Wniosek:
+- **14 z 16 ujęć można zacząć od klatek** po akceptacji planszy pełnej sali i obrazu z telefonem ściennym.
+- UJ9-10 czeka na nowe nagranie z „Z Piotrem też.”.
+- UJ9-13 jest gotowe, ale jego start zależy od końca UJ9-10 tylko w montażu.
+
+## 3. Lista ujęć (16 klipów, 98 s generowania)
+
+| Ujęcie | Treść | Plan | Tryb | Klip [s] | Kwestia | Gotowe do klatek? |
+|---|---|---|---|---|---|---|
+| UJ9-01 | sala, Marta przy konsoli, Tomek przy mapie (gestem, usta zamknięte) | ogólny od szklanych drzwi | S | 4 | — | po akceptacji pełnej sali |
+| UJ9-02 | dyżurna woła przez salę | średni, dyżurna sama | S | 8 | S06-001 | tak |
+| UJ9-03 | Marta odkłada długopis, wstaje, idzie do telefonu | średni szeroki | K | 7 | — | tak |
+| UJ9-04 | „Kowalska, słucham.” | średni przy telefonie ściennym | S | 5 | S06-002 | po obrazie z telefonem |
+| UJ9-05 | słucha, „coś w niej zatrzymuje się” | zbliżenie | S | 9 | — | po obrazie z telefonem |
+| UJ9-06 | „Kiedy?” i słucha | duże zbliżenie z dołu | S | 11 | S06-003 | tak |
+| UJ9-07 | „Rozumiem. Przekażę dalej.”, odkłada słuchawkę | zbliżony z boku | S | 6 | S06-004 | po obrazie z telefonem |
+| UJ9-08 | stoi; Tomek podchodzi od telebimu | średni szeroki, dwójka z boku | K | 5 | — | po obrazie z telefonem |
+| UJ9-09 | Tomek: „Co?” | zbliżenie dwójki | S | 4 | S06-005 | tak |
+| UJ9-10 | „Ares IV milczy… ESA nie ma kontaktu. Z Piotrem też.” | zbliżenie Marty | S | 8 (do przeliczenia) | S06-006 | **nie: brak audio pełnej kwestii** |
+| UJ9-11/12 | Tomek patrzy; „Pewnie zakłócenia. Zdarzało się.” | zbliżenie Tomka | S | 7 | S06-007 | tak |
+| UJ9-13 | „Tak. Pewnie zakłócenia.”, odwraca się | zbliżony | S | 6 | S06-008 | tak |
+| UJ9-14 | wraca do konsoli i siada; 3 s ciszy | jak UJ9-03 | K | 6 | — | tak |
+| UJ9-15 | praca; oczy idą ku szafie | zbliżenie przy monitorze | S | 4 | — | tak |
+| UJ9-16 | insert: zamknięta szafa (w montażu 1 s) | zbliżony | S | 4 | — | tak (referencja: klatka 3,5 s z S2-H) |
+| UJ9-17 | wraca do pracy | jak UJ9-15 | S | 4 | — | tak |
+
+Ujęć nie dodaję i nie usuwam.
+
+## 4. Klatki startowe: opis do polecenia GPT
+
+Zasady wspólne:
+- GPT na bazie pełnej sali `M02_PSE_SALA_PL_popoludnie_v6` [ECHO-141, ECHO-167, ECHO-201];
+- strony w układzie kadru [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 3];
+- „no text, letters or numbers on screens, walls or papers”;
+- „no bowing” [ECHO-190];
+- „present day Warsaw, late afternoon, cool working light with warm sun streaks from the windows”.
+
+Kanon sali:
+- **jeden** telebim z ZIELONĄ mapą Polski, z lewej kadru, w głębi; okna w głębi i z prawej
+  [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 5, 7];
+- szklane drzwi zamknięte [tamże, pkt 9];
+- przy każdym biurku w kadrze pracujący operator. Wolne są tylko: biurko obok Marty, krzesło Marty od UJ9-03 do UJ9-14
+  i krzesło dyżurnej, gdy ona stoi [ECHO-160, ECHO-167, ECHO-170];
+- nikt w tle nie wygląda jak Marta (kok, grafitowa kurtka), Tomek (jasnoniebieska koszula) ani dyżurna (wysoki kucyk,
+  kremowa koszula).
+
+Postacie:
+- **Marta (38):** „dark-brown hair in a low loose bun, a few loose strands; dark-graphite loose zip jacket with a stand-up
+  collar, dark T-shirt underneath; dark straight trousers, dark shoes”. Wygląd identyczny jak w zaakceptowanej scenie 6.
+  Prywatny telefon w beżowym etui w PRAWEJ kieszeni kurtki, niewidoczny.
+- **Tomek (35):** „short slightly tousled brown hair; light-blue collared shirt, sleeves rolled to the elbows, top button
+  open; navy trousers; brown shoes; empty hands”.
+- **Dyżurna (ok. 30):** „long dark-brown hair in a HIGH ponytail; cream-white collared blouse; dark high-waisted trousers;
+  black flats”.
+
+Rekwizyty, liczby stałe:
+- **na biurku Marty:** 2 monitory, 1 klawiatura, 1 mysz, JEDEN czarny telefon stacjonarny przy PRAWYM monitorze, 1 zestaw
+  słuchawek nausznych z mikrofonem, 1 czarny smartfon służbowy, 1 czarny długopis (od UJ9-03 leży na blacie z prawej od
+  klawiatury);
+- **na ścianie czołowej:** 1 telefon ścienny, jasnoszary, słuchawka na spiralnym przewodzie, widełki z prawej;
+- **szafa:** 1, szara, dwudrzwiowa, z lewej od telebimu, zamknięta.
+
+| Ujęcie | Klatka startowa: rdzeń opisu pod GPT (EN) | Osoby w pierwszym planie | Ciągłość, na co patrzy Evaluator |
+|---|---|---|---|
+| UJ9-01 | wide shot of the full dispatch room from the glass doors toward the front wall: ONE large screen with a calm green map of Poland frame-left in the back; Marta seen from behind 3/4 at her desk in the second row, frame-right, pen in her right hand; Tomek standing on the free strip in front of the screen frame-left, gesturing at it; every other desk occupied by a working operator; the desk next to Marta empty | 2 + operatorzy | jeden telebim; jedno wolne biurko obok Marty; usta zamknięte |
+| UJ9-02 | medium (waist-up) of the duty officer alone at her desk in the last row, standing next to her empty chair, 3/4 looking frame-left across the room; long interior window behind; glass doors NOT in frame | 1 + operatorzy w tle | kucyk, kremowa koszula |
+| UJ9-03 (K) | first: Marta seated at her desk (as `S6-stanowisko_ref_v6`), head turned frame-right over her shoulder, pen in right hand; last: her chair pushed back 0.5 m, empty, pen on the desk right of the keyboard, Marta out of frame right | 1 → 0 | telefon stacjonarny przy PRAWYM monitorze; słuchawki i smartfon na biurku |
+| UJ9-04 | medium of Marta alone facing the light-grey wall phone 0.5 m from the wall, handset hanging on the RIGHT-side hook, hands at her sides; camera at the front wall to the left of the phone; windows behind | 1 | jeden telefon ścienny |
+| UJ9-05 | close (shoulders) of Marta, 3/4 frame-left, handset at her RIGHT ear held in her RIGHT hand, earpiece to the ear and mouthpiece toward the mouth | 1 | prawe ucho; nie widać „dwóch słuchawek” |
+| UJ9-06 | big close-up, slightly low angle, almost frontal, handset at the right ear | 1 | jak UJ9-05 |
+| UJ9-07 | close (chest) from the side near the wall, wall phone in frame, empty hook, handset at the right ear | 1 | widełki puste |
+| UJ9-08 (K) | first: Marta standing at the wall phone (handset on the hook), Tomek at the screen frame-left; last: Tomek standing 1 m frame-left of Marta, facing frame-right | 2 | Tomek startuje tam, gdzie był w UJ9-01 |
+| UJ9-09 | tight two-shot from the side: Tomek frame-left facing right, Marta frame-right facing left | 2 | — |
+| UJ9-10 | close of Marta alone, 3/4 frame-left (toward Tomek off-frame), windows with warm light behind, hands at her sides | 1 | — |
+| UJ9-11/12 | close of Tomek alone, 3/4 frame-right, green screen softly behind | 1 | telebim zielony |
+| UJ9-13 | close (chest) of Marta, shoulders tense, hands visible, 3/4 frame-left | 1 | = koniec UJ9-10 |
+| UJ9-14 (K) | first: same set-up as UJ9-03, her chair pushed back and empty, pen on the desk; last: Marta seated and pulled in, hands at the keyboard | 0 → 1 | długopis leży, nikt go nie bierze |
+| UJ9-15 | close of Marta's face at the monitors, frame-right, 3/4 frame-left, eyes on the screen | 1 | — |
+| UJ9-16 | insert: grey metal two-door cabinet, both doors closed, two vertical handles; no folder visible | 0 | jak S2-H (klatka 3,5 s) |
+| UJ9-17 | as UJ9-15, eyes still up-left at the start | 1 | — |
+
+## 5. Dialogi i czasy z audio (pomiar 2026-12-07)
+
+Metoda jak w `ANALIZA_gotowosci_scena7_P2.md` sek. 5 (−35 dBFS, ramki 10 ms; zgodna z `AUDYT_czasow_dialogow_E01.md`).
+
+| Ujęcie | Kwestia (postać, głos) | Tekst (scenariusz) | Plik [s] | Mowa w pliku [s] | Pauzy w środku [s] | Okno w klipie [s] |
+|---|---|---|---|---|---|---|
+| UJ9-02 | S06-001 dyżurna (Ania) | „Marta -- masz pilny na wewnętrznym. Numer trzy.” | 3,60 | 0,13–3,60 (3,47), **do końca pliku** | 0,67–0,90; 2,31–2,94 | 1,50–4,97 |
+| UJ9-04 | S06-002 Marta (Alicja) | „Kowalska, słucham.” | 1,36 | 0,12–1,35 (1,23), **do końca pliku** | — | 1,50–2,73 |
+| UJ9-06 | S06-003 Marta | „Kiedy?” | 0,48 | 0,09–0,48 (0,39), **do końca pliku** | — | 1,50–1,89 |
+| UJ9-07 | S06-004 Marta | „Rozumiem. Przekażę dalej.” | 2,32 | 0,14–2,09 (1,95) | 0,79–1,24 | 1,50–3,45 |
+| UJ9-09 | S06-005 Tomek (Maciej, plik `media/elevenlabs_historia/031_…`) | „Co?” | 0,96 | 0,12–0,62 (0,50) | — | 1,50–2,00 |
+| UJ9-10 | S06-006 Marta | „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.” | obecny 5,12 | obecny 0,09–4,42 (4,33) **bez „Z Piotrem też.”** | 3,01–3,60 | **brak audio pełnej kwestii** |
+| UJ9-11/12 | S06-007 Tomek | „Pewnie zakłócenia. Zdarzało się.” | 2,80 | 0,20–2,41 (2,21) | 1,28–1,63 | 3,00–5,21 (2 s spojrzenia przed) |
+| UJ9-13 | S06-008 Marta | „Tak. Pewnie zakłócenia.” | 2,08 | 0,07–1,98 (1,91) | 0,52–1,00 | 1,50–3,41, potem odwrót od 3,5 s |
+
+Mowa łącznie: 15,99 s, a po dograniu „Z Piotrem też.” ok. 17 s. Szacunek nowego S06-006: ok. 5,3–5,6 s mowy (+1,0–1,3 s).
+UJ9-10 przy starcie 1,50 s kończy mowę ok. 6,8–7,1 s; klip 8 s mieści to z zapasem ok. 0,9 s. To szacunek, bo brak audio.
+Okno liczy się z pomiaru po nagraniu.
+
+**Q25:** w tej scenie nie ma kwestii złym głosem.
+- Tomek „Co?” (031) to właściwy głos (Maciej = Tomek). Jest to jednak to samo wykonanie co w scenie 3 (zdziwienie), a tu
+  scena wymaga niepokoju (karta sek. 5 pkt 6). Do odsłuchu.
+- Wymowa w nowym nagraniu S06-006: „Ares cztery”, „Esa” — zapis fonetyczny w tekście dla generatora głosu [ECHO-189].
+
+**Tempo (ECHO-172/176):**
+- „Co?” → „Ares IV…” ≤ 1,0 s.
+- „Pewnie zakłócenia. Zdarzało się.” → „Tak. Pewnie zakłócenia.” ≤ 1,0 s.
+- Zapisane pauzy zostają:
+  - po odłożeniu słuchawki („Stoi przez chwilę. Tomek podchodzi.”, UJ9-08);
+  - „Tomek patrzy na nią.” — 2 s w UJ9-11/12;
+  - 3 s ciszy po usiadnięciu (UJ9-14).
+- Chodzenia i siadania nie skracamy.
+
+## 6. Ryzyka
+
+| Nr | Ryzyko | Skutek | Zapobieganie | Źródło |
+|---|---|---|---|---|
+| R1 | S06-006 bez „Z Piotrem też.” | scena niezgodna z kanonem; puenta dla wątku Piotra znika | nowe nagranie (Alicja) przed UJ9-10; przeliczenie okna | ECHO-111 8A |
+| R2 | Plansza pełnej sali jeszcze niezaakceptowana | klatki z sali czekają | najpierw akceptacja `REF_sala_pelna_FINAL_do_akceptacji.jpg` | ECHO-164 Q02, ECHO-187, ECHO-201 |
+| R3 | Telefon ścienny dodany do kanonicznej sali może zmienić ścianę czołową, którą widz zna ze scen 3 i 6 | skok geografii | edycja tylko w jednym miejscu (między panelem z prawej od telebimu a pierwszym oknem); reszta obrazu bez zmian; porównanie z `UJ7-11_start_v5.jpg` | karta sek. 1, 5 pkt 1–2; DECYZJE_ORK pkt 5 |
+| R4 | Znane błędy generatora w tej sali: dwa telebimy, dwa telefony na biurku, sala w lustrze (telebim z prawej), telefon ekranem na zewnątrz, mikrofon słuchawek po złej stronie, ostry statysta przy krawędzi | odrzucenie klatek | jawne zakazy w poleceniu; Evaluator sprawdza każdy punkt | `OCENA_klatek_S6_runda1.md` |
+| R5 | Sala za pusta (stare zapisy „2–3 operatorów”) | niezgodność ze scenami 3 i 6 | pełna sala, wolne tylko 3 miejsca (sek. 4) | ECHO-160, ECHO-167, ECHO-170 |
+| R6 | Strój lub fryzura Marty inne niż w scenie 6 (to samo popołudnie) | błąd ciągłości | porównanie z klatkami sceny 6 | `KARTY_UJEC_scena5.md` sek. 3; ECHO-155 |
+| R7 | Słuchawka przy złym uchu lub odwrócona | zasłonięte usta, pomiar niemożliwy | PRAWA ręka i PRAWE ucho, mikrofon przy ustach | karta sek. 0; DECYZJE_ORK pkt 4 |
+| R8 | Dyżurna i Marta mają ciemne włosy (pomyłka postaci) | „druga Marta” | „high ponytail, cream-white blouse” wobec „low bun, graphite zip jacket” w każdym poleceniu | karta sek. 2 |
+| R9 | Cztery ujęcia z rzędu przy telefonie (UJ9-04…07) | „urwana klatka” | cztery różne plany i kąty jak w karcie | INSTRUKCJA_unikanie §11 |
+| R10 | Chodzenie (UJ9-03, -08, -14) między biurkami pełnej sali | przenikanie przez biurka | wolne przejście przy oknach i wolny pas przed telebimem; tryb klatek; kamera statyczna | B-051, B-076 |
+| R11 | Trzy nagrania kończą się mową w ostatniej ramce (S06-001, -002, -003) | ucięte ostatnie słowo | odsłuch, ewentualnie ponowne nagranie | B-128 |
+| R12 | Rozmowa Marty i Tomka w UJ9-01 z ruchem ust bez nagrania | usta bez dźwięku | tylko gest, usta zamknięte | karta sek. 0 |
+| R13 | Muzyka: brak pliku dla sceny 8; stary opis „NIE” | scena bez muzyki wbrew Q18 B albo zły nastrój muzyki | decyzja 5 | ECHO-171, ECHO-173 |
+| R14 | Szafa z teczką: teczka nie może być widoczna | zdradzenie fabuły | szafa zamknięta, „no folder visible” | karta UJ9-16 (RZ-09) |
+
+## 7. Koszt
+
+| Pozycja | Ilość | Koszt |
+|---|---|---|
+| Wideo, 16 klipów | 98 s × 0,0675 USD | **ok. 6,62 USD** |
+| Zapas na powtórki 20–30 % | — | razem ok. 7,9–8,6 USD |
+| Ewentualne wydłużenie UJ9-10 po nowym nagraniu | 0–1 s | 0–0,07 USD (szacunek; brak audio) |
+| Obrazy: telefon ścienny (2), stanowisko (0–1, jest kanon ze sceny 6), klatki trybu K (5–6), tło dyżurnej (0–1) | 7–10 | GPT, opłacone z góry (wg karty 0,28–0,40 USD przy Seedream) |
+| Nagranie S06-006 (pełna kwestia) | 1 | kredyty ElevenLabs |
+| Muzyka | wg decyzji 5 | 0 (biblioteka) albo kredyty ElevenLabs przy produkcji |
+
+## 8. Decyzje do właściciela (propozycje)
+
+1. Akceptacja planszy pełnej sali. Bez niej nie ruszają klatki z salą: UJ9-01, -02, -03, -08, -14 i kadry z biurkami w tle.
+2. Dodanie telefonu ściennego do pełnej sali `_v6` przez GPT: jedno miejsce na ścianie czołowej, reszta obrazu bez zmian,
+   plansza „przed / po” do akceptacji. Alternatywa: Marta odbiera na telefonie stacjonarnym przy pustym biurku obok.
+   Wtedy jednak „Marta idzie do telefonu” traci sens.
+3. Nowe nagranie S06-006 z „Z Piotrem też.” głosem Alicji, z wymową „Ares cztery”, „Esa”. Do tego czasu UJ9-10 się nie
+   generuje.
+4. Tomek „Co?”: zostaje plik 031 (ten sam co w scenie 3) albo nowe wykonanie z niepokojem, głosem Macieja.
+5. Muzyka (Q18 B: TAK). Propozycja A: TM-01 ze sceny 6 `E01_M_scena06_TM01_popoludnie_telefon_v1_CS05.mp3` (to samo
+   popołudnie, koszt 0) do „Ares IV…”, potem wygaszenie do 30 % pod dialogiem. Propozycja B: nowy wariant TM-01 z ciemniejszym
+   zakończeniem przy produkcji, bo plik sceny 6 jest ciepły, w D-dur.
+6. Napis „T−9” na początku sceny 8. Scenariusz ma ten nagłówek. To trzeci napis „T−9” w odcinku (sceny 4, 6, 8):
+   potwierdzić albo pominąć po retrospekcji.
+7. Odsłuch trzech nagrań z mową do końca pliku (S06-001, -002, -003). Ucięte nagrać ponownie.

@@ -1,5 +1,7 @@
 # ZERO — E01 ADAM — WSTAWKA MEDIALNA 2 (T-7) — podzial na ujecia (UJ10)
 
+> **Nota (ZERO-E01-UJECIA-014, 2026-12-07):** w filmie: wstawka T−7. Obowiązuje karta `docs/produkcja/wideo/KARTY_UJEC_wstawka_T7.md`, sek. A0 (przegląd po scenach 0–6 i T−10: GPT do obrazów, pełna sala, rekwizyty, czasy mowy z pomiaru, muzyka Q18 B, ECHO-111) — przy sprzeczności z tym planem rozstrzyga karta [`DECYZJE_karty_ujec.md`; ECHO-141, ECHO-171, ECHO-180, ECHO-182, ECHO-201].
+
 Temat: ZERO-UJECIA-009-wstawka-t7 (ECHO-044). Rola: Operator, runda 1 z 3 (model Sonnet 5.5, ECHO-042). Data: 2026-11-28 (data zlecenia; zrodla i liczby sprawdzone ponownie 2026-12-03).
 Status: plan podzialu na ujecia w sekundach (ms zostaja na pozniej, ECHO-044 pkt 4) z warstwa wykonania (ECHO-047). Niczego nie wygenerowano, nie wywolano API ani MCP, nie zalozono kont ani kluczy. Brak rankingu i wyboru narzedzia (ECHO-027); plan jest niezalezny od narzedzia (ECHO-046 pkt 4, ECHO-048).
 

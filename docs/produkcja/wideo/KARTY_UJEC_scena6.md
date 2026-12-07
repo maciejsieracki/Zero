@@ -1,4 +1,4 @@
-# E01 — Scena 6 (Centrum PSE, popołudnie, T minus 9 dni): karty ujęć z rozpisaniem sekunda po sekundzie
+# E01 — Scena 6 [w filmie: scena 8] (Centrum PSE, popołudnie, T−9 [decyzja 2026-12-06; było: T minus 9 dni]): karty ujęć z rozpisaniem sekunda po sekundzie
 
 Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
 sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
@@ -10,6 +10,59 @@ audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md` (TYLKO sekcja „
 i `KARTY_UJEC_scena5.md`. Obrazy referencyjne obejrzane na planszach `/tmp/claude-0/plansze/UJ09_scena6_sala1.jpg`,
 `_sala2.jpg`, `_marta.jpg`, `_tomek_dyzurna.jpg`, `_szafa.jpg` (ta ostatnia: wycinek szafy z `M02_PSE_SALA_PL_glowny` i klatki
 z gotowych klipów S2-H 2,0 s / 3,5 s i S2-L). Ten plik niczego nie generuje i nic nie kosztuje.
+
+## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
+
+**Sekwencja w filmie:** **scena 8** (dawna scena 6, UJ9) — druga niegotowa sekwencja po scenie 6; szczegółowa analiza: `ANALIZA_gotowosci_scena8_PSE_Ares.md` (`docs/produkcja/NUMERACJA_SCEN_E01.md`).
+
+Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi różni. Każdy punkt ma źródło (ECHO z `autobot/DECYZJE.md` albo plik oceny). Treść scenariusza i dialogów bez zmian. Zestawienie wszystkich kart: `docs/produkcja/wideo/PRZEGLAD_planow_po_scenach_0-6.md`. Koszt 0, nic nie generowano.
+
+### A0.1 Zasady ogólne z produkcji scen 0–6 i T−10
+
+- **Klatki i referencje:** od wznowienia prac obrazy (klatki startowe, ostatnie klatki, poprawki referencji) robimy przez API GPT; Seedream tylko jako zapas. Płatnie zlecamy wyłącznie wideo, zawsze za zgodą z kwotą. Wszędzie, gdzie ta karta podaje „Seedream, ok. 0,04 USD”, czytaj „GPT (opłacone z góry), test na jednym obrazie przed pierwszą serią” [ECHO-141, ECHO-201].
+- **Kolejność pracy:** audio sceny → pomiar → oś czasu w scenariuszu i karcie → klatki (Operator → niezależny Evaluator → Final Control wg checklisty, jedna automatyczna runda poprawek) → plansza z dużymi białymi podpisami I werdyktami Evaluatora → „tak” właściciela → wideo po jednym ujęciu [ECHO-153, ECHO-155, ECHO-164 Q02, ECHO-187; `FINAL_CONTROL_S6_klatki_i_scenopis.md` pkt 4; B-158, B-169].
+- **Czasy mowy:** okna ust liczone z pomiaru pliku (próg −35 dBFS, ramki 10 ms), nie z szacunku; rozbieżność > 40 ms względem karty poprawiamy PRZED generowaniem; dźwięk kwestii startuje w klatce otwarcia ust; w razie rozjazdu zwalniamy obraz (≤ ok. 30 %) tylko w oknie mowy, głosu nigdy nie przyspieszamy [ECHO-153, ECHO-180; `AUDYT_czasow_dialogow_E01.md`; B-131].
+- **Tempo dialogu:** odpowiedź zaczyna się ≤ 1,0 s po końcu poprzedniej kwestii; dłużej tylko przy akcji lub ciszy zapisanej w scenariuszu. Fragmentów bez dialogu (przejścia, chodzenie, drzwi, gesty) NIE skracamy bez polecenia właściciela [ECHO-172, ECHO-176; B-133, B-134].
+- **Rekwizyty:** liczba i stan każdego rekwizytu identyczne we wszystkich klatkach i klipach; w poleceniu podajemy liczbę wprost („exactly two sheets of paper”); Evaluator liczy je na każdej klatce [ECHO-182].
+- **Strony w poleceniach:** w układzie kadru („frame-left / frame-right”), strona anatomiczna tylko dodatkowo; telefon przy uchu ekranem do policzka [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 3–4].
+- **Zachowanie postaci:** akcja dzieje się w Polsce/Europie — nikt się nie kłania (w poleceniu „no bowing”), ukłon w klipie = cięcie albo odrzucenie [ECHO-190].
+- **Dźwięk:** mowa ok. −20,5 LUFS na odcinkach mowy, szczyt ≤ −1 dBTP, bez limitera na mowie; tło jako cichy szum pod dialogiem (wzorzec sceny 6 v4: tło −6 dB, klawiatura łącznie −12 dB względem pierwszych podglądów); efekty na zmierzone klatki zdarzeń, najpierw z biblioteki [ECHO-179, ECHO-185, ECHO-188, ECHO-199; `docs/produkcja/audio/POMIAR_poziomow_E01_sc0-6.md`].
+- **Muzyka:** w miksie każdej sceny (zapisy „bez muzyki” w tej karcie dotyczą tylko poleceń dla generatora wideo — klip bez muzyki); kształt 50 % do pierwszej kwestii → 30 % pod dialogiem → 50 % po ostatniej, rampy 0,5 s; poziom względem pliku muzyki ok. −18,8 dB poza dialogiem i −23,2 dB pod dialogiem; najpierw przegląd `media/muzyka/E01/`, generowanie dopiero, gdy scena jest w produkcji [ECHO-169, ECHO-171 Q18, ECHO-173, ECHO-174, ECHO-179, ECHO-184]. Opis muzyki w `docs/produkcja/audio/MUZYKA_E01_opis_scen.md` jest starszy niż Q18 B — przy sprzeczności obowiązuje ECHO.
+- **Skróty w nagraniach:** czytane fonetycznie po polsku (WHO = „wu-ha-o”); w tekście dla generatora głosu zapis fonetyczny, na ekranie zapis literowy [ECHO-189].
+- **Pełna sala PSE:** przy każdym biurku w kadrze siedzi pracujący operator; wolne są wyłącznie miejsca ustalone dla tej sceny (niżej); nikt z tła nie stoi i nikt nie przypomina Marty ani Tomka; gęstość ludzi zgodna z planem ogólnym sceny. Zapisy „2–3 operatorów daleko w głębi” w tej karcie są nieaktualne [ECHO-160, ECHO-167, ECHO-170].
+- **Referencje sali:** pełna sala `media/referencje/miejsca/M02_PSE_SALA_PL_*_v6` (i _v3–_v5 wg `OCENA_referencji_sali_pelnej_runda5.md`, PASS) — plansza `REF_sala_pelna_FINAL_do_akceptacji.jpg` CZEKA na akceptację właściciela [ECHO-201]; tylko warianty „PL” (bez „PL” na telebimie jest mapa Japonii) [B-058].
+- **Stanowisko i stałe błędy generatora w tej sali:** jeden telebim (nigdy dwa), jeden telefon stacjonarny na biurku Marty przy PRAWYM monitorze, geografia jak kanon tła `media/scena5/klatki/UJ7-11_start_v5.jpg` (telebim z lewej kadru, okna w głębi i z prawej), sala nie może wyjść w lustrze; drzwi sali SZKLANE, zamknięte [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 2, 5, 7, 9; `OCENA_klatek_S6_runda1.md`].
+- **Napis czasu:** jeśli scena ma napis, to w formacie „T−9” (litera T, znak minus U+2212, liczba; bez „dni”, bez „minus”), na początku sceny, w montażu [decyzja właściciela 2026-12-06 w `DECYZJE_karty_ujec.md`; scenariusz E01 L89–90; B-151]. Scenariusz ma ten nagłówek na początku sceny, więc napis jest częścią kanonu (nota produkcyjna scenariusza, ECHO-107).
+
+### A0.2 Zmiany i ryzyka właściwe tej karcie
+
+- **Kwestia UJ9-10 niezgodna z kanonem:** scenariusz (ECHO-111, 8A) — „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. **Z Piotrem też.**”; plik E01-S06-006 kończy się na „…nie ma kontaktu.” (mowa 0,09–4,42 s). Przed wideo potrzebne nowe nagranie (głos Alicji) z pełnym tekstem; okno UJ9-10 i długość klipu do przeliczenia po nagraniu (dla nowej wersji: brak audio). Wymowa wg pola „Wymowa”: „Ares cztery”, „Esa” — zapis fonetyczny w tekście dla generatora głosu [ECHO-111 8A, ECHO-189; `E01_elevenlabs_kwestie.txt` E01-S06-006]. Termin milknięcia Ares IV (T−9 czy T0) czeka na decyzję z E03 — tekst bez zmian [ECHO-111 6C].
+- **Ciągłość ze sceną 6 (to samo popołudnie T−9, ta sama sala):** Marta w tym samym stroju (ciemnografitowa kurtka na zamek ze stójką, ciemna koszulka, kok nisko); prywatny telefon w beżowym etui w PRAWEJ kieszeni kurtki (schowany w UJ7-15); słuchawki nauszne z mikrofonem i czarny smartfon służbowy leżą na jej biurku; JEDEN telefon stacjonarny przy prawym monitorze (zapis sek. 1 „telefon biurkowy w lewym tylnym rogu” — nieaktualny); stanowisko jak `media/scena5/klatki/S6-stanowisko_ref_v6.jpg` i kanon tła `UJ7-11_start_v5.jpg`; zielony telebim [`KARTY_UJEC_scena5.md` sek. 3; `DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 2, 6, 7; ECHO-184].
+- **Wolne miejsca w tej scenie:** biurko obok Marty (nieobecna koleżanka, jak w scenie 6) przez całą scenę; krzesło Marty od UJ9-03 do UJ9-14; krzesło dyżurnej, gdy ona stoi (UJ9-02). Wszystkie inne biurka w kadrze zajęte — dotyczy UJ9-01, -02, -03, -08, -14 i każdego kadru z biurkami w tle. Wiersz „Statyści (tylko UJ9-01, -02, -14 w głębi) 2–3 operatorów” w sek. 2 — nieaktualny [ECHO-160, ECHO-167, ECHO-170].
+- **Telefon ścienny:** nadal nie ma go na żadnej referencji; pkt 1–2 sek. 5 wykonujemy przez GPT na bazie PEŁNEJ sali `M02_PSE_SALA_PL_popoludnie_v6.jpg` (nie na starych obrazach z pustymi biurkami) — dopiero po akceptacji planszy pełnej sali [ECHO-167, ECHO-201].
+- **Okna mowy poprawione wg pomiaru plików** (tabela A0.3) — start okna = otwarcie ust bez zmian, koniec = start + zmierzona długość; różnice do −0,37 s [ECHO-180; `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 8”].
+- **Ucięte końcówki:** E01-S06-001, -002, -003 — mowa do samego końca pliku (po mowie 0,00–0,01 s); odsłuch ostatniego słowa przed generowaniem; przy ucięciu — ponowne nagranie [B-128; karta sek. 5 pkt 6].
+- **Tempo dialogu (montaż):** „Co?” (UJ9-09) → „Ares IV…” (UJ9-10) ≤ 1,0 s; „Pewnie zakłócenia. Zdarzało się.” → „Tak. Pewnie zakłócenia.” ≤ 1,0 s; przerwa przed kwestią Tomka zostaje, bo scenariusz zapisuje akcję („Tomek patrzy na nią.” — 2 s spojrzenia w UJ9-11/12); „Stoi przez chwilę. Tomek podchodzi.” (UJ9-08) i 3 s ciszy po siadaniu (UJ9-14) — bez skracania [ECHO-172, ECHO-176].
+- **Słuchawka przy uchu:** zostaje PRAWA ręka / PRAWE ucho (dalsze od kamery, gdy Marta patrzy w lewo kadru) — w scenie 6 generator dał to poprawnie, spór Operatora rozstrzygnięty na korzyść karty; Evaluator sprawdza wg tej reguły [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` (weryfikacja sporu o ucho); ECHO-156].
+- **Błędy generatora znane z tej sali (kontrola klatek):** dwa telebimy, dwa telefony stacjonarne, sala w lustrze (telebim z prawej), telefon ekranem na zewnątrz, mikrofon słuchawek po złej stronie, ostry statysta przy krawędzi kadru — każdy = POPRAWKA [`OCENA_klatek_S6_runda1.md` wiersze UJ7-01…UJ7-09-10].
+- **Tło i muzyka:** tło sali = stem tła sceny 6 v4 (tło −6 dB, klawiatura łącznie −12 dB) [ECHO-185, ECHO-188]. Muzyka: TAK (Q18 B; stary opis muzyki „NIE” nieaktualny); najpierw biblioteka — kandydat `media/muzyka/E01/E01_M_scena06_TM01_popoludnie_telefon_v1.mp3` (to samo popołudnie), decyzja w analizie gotowości [ECHO-171, ECHO-179]. Wejście: muzyka sceny 7 urywa się na cięciu (UJ9-01, bez zmian).
+- **Nagłówek karty** „T minus 9 dni” = **T−9** [decyzja właściciela 2026-12-06, `DECYZJE_karty_ujec.md`]. Scenariusz ma nagłówek „T−9” na początku sceny 8 (jak w scenach 4 i 6) → napis „T−9” na początku sceny, w montażu [nota produkcyjna scenariusza, ECHO-107].
+- **Koszt bez zmian:** 16 klipów, 98 s ≈ 6,62 USD (0,0675 USD/s); UJ9-10 może się wydłużyć po nowym nagraniu (brak audio — nie szacuję); z zapasem 20–30 % ≈ 7,9–8,6 USD; obrazy przez GPT [`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 1; ECHO-201].
+
+### A0.3 Okna mowy wg pomiaru plików (próg −35 dBFS, ramki 10 ms; zastępują okna z sek. 4)
+
+| Ujęcie | Kwestia (plik) | Mowa w pliku [s] | Okno w karcie [s klipu] | **Okno po poprawce** [s klipu] | Plik wchodzi na oś klipu w [s] |
+|---|---|---|---|---|---|
+| UJ9-02 | E01-S06-001 dyżurna (`media/elevenlabs_nowe/E01/`) | 0,13–3,60 (3,47; pauzy 0,67–0,90, 2,31–2,94) | 1,50–5,13 | **1,50–4,97** | 1,37 |
+| UJ9-04 | E01-S06-002 Marta | 0,12–1,35 (1,23) | 1,50–2,91 | **1,50–2,73** | 1,38 |
+| UJ9-06 | E01-S06-003 Marta | 0,09–0,48 (0,39) | 1,50–2,02 | **1,50–1,89** | 1,41 |
+| UJ9-07 | E01-S06-004 Marta | 0,14–2,09 (1,95; pauza 0,79–1,24) | 1,50–3,59 | **1,50–3,45** | 1,36 |
+| UJ9-09 | E01-S06-005 Tomek (`media/elevenlabs_historia/031_…mp3`) | 0,12–0,62 (0,50) | 1,50–2,22 | **1,50–2,00** | 1,38 |
+| UJ9-10 | E01-S06-006 Marta — obecny plik BEZ „Z Piotrem też.” | 0,09–4,42 (4,33; pauza 3,01–3,60) | 1,50–6,20 | **brak audio pełnej kwestii** — do przeliczenia po nagraniu | — |
+| UJ9-11/12 | E01-S06-007 Tomek | 0,20–2,41 (2,21; pauza 1,28–1,63) | 3,00–5,26 | **3,00–5,21** | 2,80 |
+| UJ9-13 | E01-S06-008 Marta | 0,07–1,98 (1,91; pauza 0,52–1,00) | 1,50–3,62 | **1,50–3,41** (odwraca się od 3,5 s) | 1,43 |
+
+Pomiar jak w `AUDYT_czasow_dialogow_E01.md` (wyniki zgodne). Ruchy przypięte do końca mowy (UJ9-07 odkładanie słuchawki od 3,7 s, UJ9-13 odwrót) zostają po nowym końcu okna.
 
 ## 0. Co zmieniam względem planu UJ09 (i dlaczego — z rejestru błędów)
 
@@ -50,7 +103,7 @@ przycisków linii bez czytelnych cyfr i napisów. Słuchawka wisi na widełkach 
 ręką). Przed telefonem wolna podłoga (wolny pas przy ścianie czołowej + przejście przy oknach).
 
 **Stanowisko Marty (jak w sc. 5).** Biurko w drugim rzędzie, w prawej połowie sali, przodem do telebimu; dwa monitory bez
-czytelnego tekstu, klawiatura, mysz po prawej; czarny telefon biurkowy w lewym tylnym rogu (w tej scenie nie dzwoni i nikt
+czytelnego tekstu, klawiatura, mysz po prawej; JEDEN czarny telefon stacjonarny przy PRAWYM monitorze [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 2; było: „w lewym tylnym rogu”] (w tej scenie nie dzwoni i nikt
 go nie dotyka). Prawy koniec jej rzędu wychodzi na wolne przejście przy oknach. Krzesło Marty: czarne, obrotowe.
 
 **Stanowisko dyżurnej („z drugiego końca sali”, SCEN L540).** Ostatni rząd biurek przy tylnej ścianie (od strony szklanych
@@ -74,7 +127,7 @@ Tomek przychodzi od LEWEJ (od telebimu).
 | Marta (38) | `MARTA_38_glowny`, `_3_4_lewo` (patrzy w lewo — większość ujęć), `_3_4_prawo` (UJ9-03: odwraca głowę w prawo), `_profil_prawo`, `_tyl` (UJ9-13 koniec, UJ9-14 start) | ciemnobrązowe włosy upięte nisko w luźny kok, kilka luźnych pasm przy twarzy; ciemnografitowa, luźna kurtka na zamek ze stójką, ciemna koszulka pod spodem; ciemne proste spodnie, ciemne buty. Rekwizyty spoza referencji (opisywać w każdym prompcie, w którym są): czarny długopis (UJ9-01, -03); słuchawka telefonu ściennego (UJ9-04…07) |
 | Tomek (35) | `TOMEK_35_glowny`, `_3_4_prawo` (patrzy w prawo — wszystkie jego ujęcia), `_sylwetka` (UJ9-01, -08) | krótkie, lekko potargane brązowe włosy; jasnoniebieska koszula z kołnierzykiem, rękawy podwinięte do łokci, rozpięty górny guzik; granatowe spodnie; brązowe buty. Bez rekwizytów (puste ręce) |
 | Dyżurna (ok. 30) | `DYZURNA_30_glowny`, `_3_4_lewo` (patrzy w lewo), `_sylwetka` | długie ciemnobrązowe włosy w wysoki kucyk, kilka pasm przy twarzy; kremowobiała koszula z kołnierzykiem; ciemne spodnie z wysokim stanem; czarne płaskie buty. Bez rekwizytów. UWAGA: ma ciemne włosy jak Marta — w prompcie zawsze „high ponytail, cream-white blouse” (Marta: „low bun, graphite zip jacket”) |
-| Statyści (tylko UJ9-01, -02, -14 w głębi) | bez referencji | 2–3 operatorów daleko przy biurkach, siedzą, nieostrzy; NIKT nie ma koka i grafitowej kurtki, jasnoniebieskiej koszuli ani kremowej koszuli z kucykiem (żeby nie powstała druga Marta, drugi Tomek, druga dyżurna) |
+| Statyści (każdy kadr z biurkami) | pełna sala `M02_PSE_SALA_PL_*_v6` | **[ECHO-160, ECHO-167] przy każdym biurku w kadrze operator, wolne tylko miejsca z A0.2; zapis „2–3 operatorów” nieaktualny** — dawniej: 2–3 operatorów daleko przy biurkach, siedzą, nieostrzy; NIKT nie ma koka i grafitowej kurtki, jasnoniebieskiej koszuli ani kremowej koszuli z kucykiem (żeby nie powstała druga Marta, drugi Tomek, druga dyżurna) |
 | Rozmówca przez telefon | — | nie pojawia się i nie jest słyszany (plan LK-08) |
 
 Głosy do generatora: w każdym ujęciu tylko głos osoby mówiącej, jawnie „X (voice of Audio 1)”, osoba mówiąca = Image 1.
@@ -239,6 +292,8 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
 - **NIGDY:** Marta mówi; trzecia osoba.
 
 ### UJ9-10 — „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu.” (okno Marty) — 8 s
+
+> **[ECHO-111 8A]** Scenariusz: kwestia kończy się „Z Piotrem też.” — obecny plik jej nie ma. Okno, długość klipu i ruchy po kwestii do przeliczenia po nowym nagraniu (A0.2, A0.3). Opis poniżej dotyczy starego pliku.
 - **Kadr:** zbliżenie (od ramion) MARTY samej, 3/4 w LEWO (ku Tomkowi poza kadrem z lewej), poziomo; tło: okna z ciepłym
   światłem, nieostre. Kamera statyczna. Bez ramienia Tomka na pierwszym planie.
 - **Start:** stoi zwrócona w lewo, ręce wzdłuż ciała.

@@ -10,6 +10,36 @@ długości z realnego audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio
 §11, §12, §14 i dodatki ECHO-103 aż do S2-L v3), wzór `KARTY_UJEC_P1.md`, ustalenia sali PSE ze sceny 2 (`KARTY_UJEC_sceny_2.md`).
 Obejrzane referencje: plansze `/tmp/claude-0/plansze/UJ18_scena11_*.jpg`. Ten plik niczego nie generuje i nic nie kosztuje.
 
+## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
+
+**Sekwencja w filmie:** **scena 15** (dawna scena 11, UJ18, PSE, T−4) (`docs/produkcja/NUMERACJA_SCEN_E01.md`).
+
+Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi różni. Każdy punkt ma źródło (ECHO z `autobot/DECYZJE.md` albo plik oceny). Treść scenariusza i dialogów bez zmian. Zestawienie wszystkich kart: `docs/produkcja/wideo/PRZEGLAD_planow_po_scenach_0-6.md`. Koszt 0, nic nie generowano.
+
+### A0.1 Zasady ogólne z produkcji scen 0–6 i T−10
+
+- **Klatki i referencje:** od wznowienia prac obrazy (klatki startowe, ostatnie klatki, poprawki referencji) robimy przez API GPT; Seedream tylko jako zapas. Płatnie zlecamy wyłącznie wideo, zawsze za zgodą z kwotą. Wszędzie, gdzie ta karta podaje „Seedream, ok. 0,04 USD”, czytaj „GPT (opłacone z góry), test na jednym obrazie przed pierwszą serią” [ECHO-141, ECHO-201].
+- **Kolejność pracy:** audio sceny → pomiar → oś czasu w scenariuszu i karcie → klatki (Operator → niezależny Evaluator → Final Control wg checklisty, jedna automatyczna runda poprawek) → plansza z dużymi białymi podpisami I werdyktami Evaluatora → „tak” właściciela → wideo po jednym ujęciu [ECHO-153, ECHO-155, ECHO-164 Q02, ECHO-187; `FINAL_CONTROL_S6_klatki_i_scenopis.md` pkt 4; B-158, B-169].
+- **Czasy mowy:** okna ust liczone z pomiaru pliku (próg −35 dBFS, ramki 10 ms), nie z szacunku; rozbieżność > 40 ms względem karty poprawiamy PRZED generowaniem; dźwięk kwestii startuje w klatce otwarcia ust; w razie rozjazdu zwalniamy obraz (≤ ok. 30 %) tylko w oknie mowy, głosu nigdy nie przyspieszamy [ECHO-153, ECHO-180; `AUDYT_czasow_dialogow_E01.md`; B-131].
+- **Tempo dialogu:** odpowiedź zaczyna się ≤ 1,0 s po końcu poprzedniej kwestii; dłużej tylko przy akcji lub ciszy zapisanej w scenariuszu. Fragmentów bez dialogu (przejścia, chodzenie, drzwi, gesty) NIE skracamy bez polecenia właściciela [ECHO-172, ECHO-176; B-133, B-134].
+- **Rekwizyty:** liczba i stan każdego rekwizytu identyczne we wszystkich klatkach i klipach; w poleceniu podajemy liczbę wprost („exactly two sheets of paper”); Evaluator liczy je na każdej klatce [ECHO-182].
+- **Strony w poleceniach:** w układzie kadru („frame-left / frame-right”), strona anatomiczna tylko dodatkowo; telefon przy uchu ekranem do policzka [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 3–4].
+- **Zachowanie postaci:** akcja dzieje się w Polsce/Europie — nikt się nie kłania (w poleceniu „no bowing”), ukłon w klipie = cięcie albo odrzucenie [ECHO-190].
+- **Dźwięk:** mowa ok. −20,5 LUFS na odcinkach mowy, szczyt ≤ −1 dBTP, bez limitera na mowie; tło jako cichy szum pod dialogiem (wzorzec sceny 6 v4: tło −6 dB, klawiatura łącznie −12 dB względem pierwszych podglądów); efekty na zmierzone klatki zdarzeń, najpierw z biblioteki [ECHO-179, ECHO-185, ECHO-188, ECHO-199; `docs/produkcja/audio/POMIAR_poziomow_E01_sc0-6.md`].
+- **Muzyka:** w miksie każdej sceny (zapisy „bez muzyki” w tej karcie dotyczą tylko poleceń dla generatora wideo — klip bez muzyki); kształt 50 % do pierwszej kwestii → 30 % pod dialogiem → 50 % po ostatniej, rampy 0,5 s; poziom względem pliku muzyki ok. −18,8 dB poza dialogiem i −23,2 dB pod dialogiem; najpierw przegląd `media/muzyka/E01/`, generowanie dopiero, gdy scena jest w produkcji [ECHO-169, ECHO-171 Q18, ECHO-173, ECHO-174, ECHO-179, ECHO-184]. Opis muzyki w `docs/produkcja/audio/MUZYKA_E01_opis_scen.md` jest starszy niż Q18 B — przy sprzeczności obowiązuje ECHO.
+- **Skróty w nagraniach:** czytane fonetycznie po polsku (WHO = „wu-ha-o”); w tekście dla generatora głosu zapis fonetyczny, na ekranie zapis literowy [ECHO-189].
+- **Pełna sala PSE:** przy każdym biurku w kadrze siedzi pracujący operator; wolne są wyłącznie miejsca ustalone dla tej sceny (niżej); nikt z tła nie stoi i nikt nie przypomina Marty ani Tomka; gęstość ludzi zgodna z planem ogólnym sceny. Zapisy „2–3 operatorów daleko w głębi” w tej karcie są nieaktualne [ECHO-160, ECHO-167, ECHO-170].
+- **Referencje sali:** pełna sala `media/referencje/miejsca/M02_PSE_SALA_PL_*_v6` (i _v3–_v5 wg `OCENA_referencji_sali_pelnej_runda5.md`, PASS) — plansza `REF_sala_pelna_FINAL_do_akceptacji.jpg` CZEKA na akceptację właściciela [ECHO-201]; tylko warianty „PL” (bez „PL” na telebimie jest mapa Japonii) [B-058].
+- **Stanowisko i stałe błędy generatora w tej sali:** jeden telebim (nigdy dwa), jeden telefon stacjonarny na biurku Marty przy PRAWYM monitorze, geografia jak kanon tła `media/scena5/klatki/UJ7-11_start_v5.jpg` (telebim z lewej kadru, okna w głębi i z prawej), sala nie może wyjść w lustrze; drzwi sali SZKLANE, zamknięte [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 2, 5, 7, 9; `OCENA_klatek_S6_runda1.md`].
+- **Napis czasu:** jeśli scena ma napis, to w formacie „T−4” (litera T, znak minus U+2212, liczba; bez „dni”, bez „minus”), na początku sceny, w montażu [decyzja właściciela 2026-12-06 w `DECYZJE_karty_ujec.md`; scenariusz E01 L89–90; B-151]. Scenariusz ma ten nagłówek na początku sceny, więc napis jest częścią kanonu (nota produkcyjna scenariusza, ECHO-107).
+
+### A0.2 Zmiany i ryzyka właściwe tej karcie
+
+- **Wolne miejsca:** scenariusz: „Sala normalnie wyglądająca -- ale dwa miejsca są puste.” → w UJ18-01 i każdym kadrze z biurkami zajęte są wszystkie biurka poza DWOMA ustalonymi w sek. 1 karty (stanowisko Tomka + sąsiednia konsola, krzesło wsunięte, monitor ciemny); od UJ18-09 Marta siedzi przy konsoli Tomka. Stanowiska R-19 i R-22 dla Agnieszki i Eli („wolnych stanowisk”) — jeśli to inne biurka niż dwa puste, nie mogą być widoczne w UJ18-01 (inaczej sala ma więcej niż dwa wolne miejsca) — PYTANIE w `PRZEGLAD_planow_po_scenach_0-6.md`. Wiersz „Statyści (UJ18-01) 2–3 operatorów daleko w głębi” nieaktualny [ECHO-160, ECHO-167; scenariusz E01 sc. 15].
+- **Okna mowy:** 4 z 5 kwestii z rozbieżnością > 40 ms — poprawić wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 15” [ECHO-180].
+- **Tempo dialogu:** „Gdzie jest Tomek?” → odpowiedź Beaty ≤ 1,0 s; „Beata urywa. Patrzą na siebie.” to zapisana pauza [ECHO-172, ECHO-176].
+- **Drzwi przy wejściu Agnieszki i Eli:** pokazane na wprost, ręka wg strony klamki, drzwi nie zamykają się same; efekt dźwiękowy tylko na widoczne otwarcie/zamknięcie [scenariusz E01 L91–93; B-143].
+
 ## 0. Co zmieniam względem planu UJ18 (i dlaczego — z rejestru błędów)
 
 | Plan UJ18 | Zmiana | Błąd z rejestru, który to wymusza |
@@ -68,7 +98,7 @@ patches”, a w przygotowaniu (sek. 5) chłodniejsze widoki — każdy prompt.
 | Agnieszka (30–35) | `AGNIESZKA_30_35_glowny`, `_3_4_prawo`, `_tyl` | długie jasnobrązowe włosy związane nisko w kucyk, luźne kosmyki przy twarzy (`glowny` pokazuje włosy rozpuszczone, `_tyl` kucyk — przyjmuję kucyk; sek. 5 pkt 7); niebieska koszula dżinsowa (chambray) z podwiniętymi rękawami, granatowe spodnie. LAPTOP (spoza referencji): zamknięty srebrny laptop pod LEWĄ pachą |
 | Ela (30–35) | `ELA_30_35_glowny`, `_3_4_prawo`, `_tyl` | czarne włosy do brody z grzywką (bob); ciemnooliwkowy sweter z okrągłym dekoltem, czarne spodnie z paskiem. LAPTOP (spoza referencji): zamknięty ciemnoszary laptop pod LEWĄ pachą |
 | Tomek | — (nie występuje w kadrze; puste stanowisko) | — |
-| Statyści (UJ18-01) | bez referencji | 2–3 operatorów daleko w głębi, tyłem, nieostrzy; NIKT nie ma jasnego bobu (Beata), ciemnego koka z czarną kurtką (Marta), czarnego bobu (Ela) ani długiego kucyka (Agnieszka) |
+| Statyści (każdy kadr z biurkami) | pełna sala `M02_PSE_SALA_PL_*_v6` | **[ECHO-160, ECHO-167] przy każdym biurku w kadrze operator poza DWOMA pustymi (A0.2); zapis „2–3 operatorów” nieaktualny** — dawniej: 2–3 operatorów daleko w głębi, tyłem, nieostrzy; NIKT nie ma jasnego bobu (Beata), ciemnego koka z czarną kurtką (Marta), czarnego bobu (Ela) ani długiego kucyka (Agnieszka) |
 
 Głosy: Marta = pliki E01-S11-001/003/005/006, Beata = E01-S11-002/004 (`media/elevenlabs_nowe/E01/`); w każdym prompcie
 „Marta (voice of Audio 1)” itd., osoba mówiąca w ujęciu = Image 1.
@@ -103,7 +133,7 @@ dosłownie; tam, gdzie je zmieniam, jest to zapisane.
 - **Kadr:** plan ogólny sali z tyłu, ku telebimowi (`M02_PSE_SALA_PL_mapa_pomaranczowa` po poprawie światła, sek. 5);
   powolna panorama z prawej do lewej (dozwolona: nikt nie chodzi).
 - **Start:** kadr na środek sali: rzędy konsol z pracującymi monitorami, telebim z mapą Polski z pomarańczowymi punktami
-  w głębi; 2–3 operatorów daleko w głębi siedzi tyłem przy konsolach (nieruchomo, piszą).
+  w głębi; przy KAŻDEJ konsoli w kadrze poza dwoma pustymi siedzi operator tyłem (nieruchomo, piszą) [ECHO-160, ECHO-167; było: 2–3 operatorów daleko w głębi].
 - **Sekunda po sekundzie:** 0–2,5 kamera sunie powoli w lewo nad rzędami; 2,5–4,0 zatrzymuje się na pierwszym rzędzie z
   lewej: stanowisko Tomka — kubek i kartki na blacie, krzesło odsunięte i lekko obrócone; obok drugie puste stanowisko
   (krzesło wsunięte, ciemny monitor). Nikt nie wchodzi w kadr.
