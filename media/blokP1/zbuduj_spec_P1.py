@@ -52,6 +52,19 @@ clips = [
   '6.1-9.0 s both stand still facing each other; the student tilts her head, thinking, mouth closed; Vera mouth closed. '
   'The student never speaks. Nobody else in the foreground. Vera never leaves the frame. ' + LIP + PHYS +
   'EXACTLY TWO people: Vera and the student, each appears ONCE.'},
+ {'id': 'UJ3-02_v3', 'duration_s': 9, 'speaks': True, 'first_frame': K + 'UJ3-02_start.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that corridor, camera, framing, light and Vera (backpack on '
+  'both shoulders, unfolded paper map in both hands) for the whole clip. ' + STATIC + CORR + VERA + STUD +
+  'Second by second: 0-1.2 s the student walks along the corridor from the RIGHT edge towards the middle, in three-quarter '
+  'view facing left. At 1.2 s Vera lifts her eyes and her RIGHT hand slightly (excuse me) and the student slows down. At '
+  '1.5 s the student stops about one metre from Vera, facing her, on the RIGHT. 1.5-2.0 s Vera TURNS THE MAP AROUND so '
+  'that its printed side faces the student and holds it out towards her with both hands at chest height. Speaking window '
+  '2.00 to 6.09: Vera, shy and polite, with a foreign accent, says in Polish {Przepraszam... gabinet profesora '
+  'Dąbrowskiego? Numer...}; she looks at the student; at the word "Numer" she points with her RIGHT index finger at a '
+  'spot on the map that faces the student. The student listens, mouth closed. 6.1-9.0 s the student LEANS slightly '
+  'towards the map and looks down at the spot under Vera\'s finger for about two seconds, reading it, then raises her '
+  'eyes to Vera with a small nod of understanding; mouths closed. The student never speaks. Nobody else in the '
+  'foreground. Vera never leaves the frame. ' + LIP + PHYS + 'EXACTLY TWO people: Vera and the student, each appears ONCE.'},
  {'id': 'UJ3-03', 'duration_s': 6, 'speaks': True,
   'images': [P + 'STUDENTKA_P1_20_3_4_lewo.jpg', P + 'STUDENTKA_P1_20_glowny.jpg', M + 'M03_UW_KORYTARZ_WYDZIALU_widok_W.jpg'],
   'body': 'Medium close shot of the STUDENT ALONE, front three-quarter view, she looks to the LEFT of the frame (at Vera, who '

@@ -103,6 +103,9 @@ sek. 2, oś akcji, „EXACTLY N people … each appears ONCE”, „No cut insid
   studentka zwalnia; 1,5 studentka staje ok. 1 m od Very, twarzą do niej; 2,00–6,09 **Vera mówi** (okno ust), patrzy raz
   na studentkę, raz na mapę, wskazuje palcem na mapę przy „Numer…”; studentka słucha, usta zamknięte; 6,1–9,0 obie stoją,
   studentka przechyla głowę, myśli (usta zamknięte).
+- **Poprawka właściciela (ECHO-136):** numer nie pada, więc Vera MUSI pokazać mapę: 1,5–2,0 odwraca mapę zadrukiem do
+  studentki i trzyma ją przed sobą; przy „Numer…” wskazuje palcem miejsce na mapie od strony studentki; 6,1–9,0 studentka
+  pochyla się i przez ok. 2 s czyta miejsce pod palcem Very, potem podnosi wzrok i lekko kiwa głową (zamiast „przechyla głowę, myśli”).
 - **Okno ust:** Vera 2,00–6,09 (E01-P1-001, mowa 4,09 s). Studentka: usta zamknięte cały klip.
 - **Koniec:** obie stoją naprzeciw siebie, Vera z lewej z mapą, studentka z prawej.
 - **NIGDY:** studentka nie mówi; nikt trzeci na pierwszym planie; Vera nie wychodzi z kadru.
