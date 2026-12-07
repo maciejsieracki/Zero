@@ -136,16 +136,20 @@ J = {
    'REMOVE the door leaf and the door handles at the RIGHT edge of the picture - there is NO door leaf, NO handle anywhere '
    'in the frame; at the right edge only the bookshelf and the plain wall. (2) The white coffee mug is in his LEFT hand (the '
    'hand on the RIGHT side of the picture), at lower chest height. EXACTLY ONE person. ' + ANIME),
-    'UJ3-13_start': (['klatki/'], ['klatki/UJ3-11_koniec_stary.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
-   'Edit the first image: keep EXACTLY the same office, camera, framing, window, desk, papers, mug and light. Dabrowski '
-   'STANDS UPRIGHT behind the desk (he does NOT sit, the green chair stays pushed in behind him), both palms resting flat '
-   'on the desk top, leaning forward only a little; head turned in three-quarter to the LEFT of the frame, his eyes look '
-   'to the LEFT at his OWN eye height (at a standing person), NOT down at the desk. EXACTLY ONE person. ' + ANIME),
+    'UJ3-13_start': (['klatki/'], ['klatki/UJ3-13_klatka0_stara.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY the same office, camera, framing, window, desk, papers and light, and Dabrowski SITTING '
+   'behind the desk on the green chair, forearms on the desk. The ONLY change: his head is lifted and his eyes look to the '
+   'LEFT and SLIGHTLY UPWARDS (at a woman STANDING in front of the desk), NOT down at the desk. EXACTLY ONE person. ' + ANIME),
  'UJ3-15_start_v2': (['klatki/'], ['klatki/UJ3-15_klatka0_stara.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY the same close shot, camera, framing, window background and light, and the same man. '
-   'The ONLY change: his head is upright (not tilted down) and his eyes look to the LEFT of the frame at his OWN eye height, '
-   'as at a standing person of his height in front of him - NOT downwards. Attentive, calm face, mouth closed. EXACTLY ONE '
+   'The ONLY change: his head is lifted a little and his eyes look to the LEFT and SLIGHTLY UPWARDS, as a man SITTING at '
+   'his desk looks at a woman STANDING in front of it - NOT downwards. Attentive, calm face, mouth closed. EXACTLY ONE '
    'person, no bookshelves behind him. ' + ANIME),
+ 'UJ3-16_start_v2': (['klatki/'], ['klatki/UJ3-16_klatka0_stara.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY the same office, camera, framing, light, furniture, and Vera STANDING on the LEFT in '
+   'front of the desk next to the wooden guest chair (chair pushed in, empty), with the backpack and the map. The ONLY change '
+   'for Dabrowski: he now SITS on the green chair BEHIND the desk on the RIGHT (the chair pulled up to the desk), forearms on '
+   'the desk top, facing LEFT and looking SLIGHTLY UPWARDS at standing Vera. EXACTLY TWO people, each once. ' + ANIME),
  'UJ3-18_start_v2': (['klatki/'], ['klatki/UJ3-18_klatka0_stara.jpg', 'referencje/VERA_P1_24_plecak.jpg', 'referencje/M04_gabinet_K1_od_drzwi.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY the same office, camera, framing, light, furniture and Dabrowski standing behind the '
    'desk in front of the window. Add in front of the desk on the near (camera) side, LEFT of centre, the wooden guest chair '

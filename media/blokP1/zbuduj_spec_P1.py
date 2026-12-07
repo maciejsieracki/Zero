@@ -243,25 +243,35 @@ clips = [
   'opiekunem naukowym?} with one small gesture of her RIGHT hand at the words "Departament wirusologii"; natural short '
   'pauses inside. Dabrowski listens, mouth closed. 10.3-12.0 s Vera finishes and waits; he looks at her. Vera does not '
   'enter the office; he does not drink. ' + LIP + PHYS + 'EXACTLY TWO people, each appears ONCE, nobody close to the camera.'},
+ {'id': 'UJ3-16_v2', 'duration_s': 9, 'speaks': True, 'first_frame': K + 'UJ3-16_start_v2.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that office, camera, framing, furniture, light and both '
+  'people in their places for the whole clip. ' + STATIC + ROOM + VERA + DAB +
+  'Vera STANDS on the LEFT in front of the desk next to the EMPTY wooden guest chair (pushed in, it stays there the whole '
+  'clip), facing RIGHT, the backpack on her shoulders, the folded map in her LEFT hand. Dabrowski SITS on the green chair '
+  'behind the desk on the RIGHT, facing LEFT, looking slightly UP at her; he does not stand up. Nobody walks. Second by '
+  'second: 0-1.3 s they look at each other. Speaking window 1.50 to 7.40: Vera, modest and quiet, slightly shy in front of '
+  'the professor, eyes lowered now and then, says in Polish {Uczyłam się rok przed przyjazdem. Słowniki, kursy. '
+  'Wiedziałam, że tu jadę.} softly, not firmly. Dabrowski listens, mouth closed, forearms on the desk. 7.5-9.0 s silence. '
+  + LIP + PHYS + 'EXACTLY TWO people, each appears ONCE.'},
  {'id': 'UJ3-13_v2', 'duration_s': 12, 'speaks': True, 'first_frame': K + 'UJ3-13_start.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that office, camera, framing, window and light for the whole '
-  'clip. ' + STATIC + DAB + 'VERA STANDS for the whole conversation (she sits down only later, in UJ3-19); he talks to a STANDING woman of almost his height, so his eyes are at his own eye height, never looking down. ' +
-  'Dabrowski STANDS behind the desk the whole clip, both palms on the desk top, he does NOT sit down; the green chair stays '
-  'pushed in. Second by second: 0-1.3 s he looks to the LEFT at Vera. Speaking window 1.50 to 11.06: direct and '
+  'clip. ' + STATIC + DAB + 'VERA STANDS for the whole conversation in front of the desk (she sits down only later, in UJ3-19); Dabrowski SITS behind the desk, so he looks at her SLIGHTLY UPWARDS, never down at the desk. ' +
+  'Dabrowski SITS on the green chair behind the desk the whole clip, forearms on the desk top; he does NOT stand up. '
+  'Second by second: 0-1.3 s he looks to the LEFT and slightly up at Vera. Speaking window 1.50 to 11.06: direct and '
   'matter-of-fact he says in Polish {Mówię „ciekawe”, bo jest niekonwencjonalne, nie dlatego, że jest łatwe do obrony. W '
   'Polsce recenzenci są konserwatywni. Będziesz musiała uzasadniać każdy krok.} with one calm gesture of his RIGHT hand at '
-  'the word "konserwatywni". 11.1-12.0 s silent, looking left. He does not take the mug. ' + LIP + PHYS +
+  'the word "konserwatywni". 11.1-12.0 s silent, looking left and slightly up. He does not take the mug. ' + LIP + PHYS +
   'EXACTLY ONE person: Dabrowski.'},
  {'id': 'UJ3-15_v2', 'duration_s': 7, 'speaks': True, 'first_frame': K + 'UJ3-15_start_v2.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that close shot, camera, framing, window background and '
-  'light, no bookshelves, for the whole clip. ' + STATIC + DAB + 'VERA STANDS for the whole conversation (she sits down only later, in UJ3-19); he talks to a STANDING woman of almost his height, so his eyes are at his own eye height, never looking down. ' +
-  'Second by second: 0-2.0 s he looks at her attentively, to the LEFT at eye height. Speaking window 2.00 to 4.80: he '
+  'light, no bookshelves, for the whole clip. ' + STATIC + DAB + 'VERA STANDS for the whole conversation in front of the desk (she sits down only later, in UJ3-19); Dabrowski SITS behind the desk, so he looks at her SLIGHTLY UPWARDS, never down at the desk. ' +
+  'Second by second: 0-2.0 s he looks at her attentively, to the LEFT and slightly upwards. Speaking window 2.00 to 4.80: he '
   'says in Polish {Po polsku mówisz dobrze jak na pierwsze tygodnie.} 4.9-7.0 s he looks at her with a faint shadow of a '
   'smile, mouth closed. ' + LIP + PHYS + 'EXACTLY ONE person: Dabrowski.'},
  {'id': 'UJ3-17_v3', 'duration_s': 4, 'first_frame': K + 'UJ3-15_start_v2.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that close-up, the camera, the framing, the light and the '
-  'background - behind him ONLY the window, out of focus, no bookshelves - for the whole clip. ' + STATIC + DAB + 'VERA STANDS for the whole conversation (she sits down only later, in UJ3-19); he talks to a STANDING woman of almost his height, so his eyes are at his own eye height, never looking down. ' +
-  'Second by second: 0-1.5 s he looks to the LEFT at eye height. 1.5-2.5 s he nods once, slowly. 2.5-4.0 s interest in his '
+  'background - behind him ONLY the window, out of focus, no bookshelves - for the whole clip. ' + STATIC + DAB + 'VERA STANDS for the whole conversation in front of the desk (she sits down only later, in UJ3-19); Dabrowski SITS behind the desk, so he looks at her SLIGHTLY UPWARDS, never down at the desk. ' +
+  'Second by second: 0-1.5 s he looks to the LEFT and slightly upwards. 1.5-2.5 s he nods once, slowly. 2.5-4.0 s interest in his '
   'face, not judgement. His mouth stays closed for the whole clip; nobody speaks. ' + PHYS + 'EXACTLY ONE person: Dabrowski.'},
  {'id': 'UJ3-18_v2', 'duration_s': 6, 'speaks': True, 'first_frame': K + 'UJ3-18_start_v2.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that office, camera, framing, furniture and light for the '
