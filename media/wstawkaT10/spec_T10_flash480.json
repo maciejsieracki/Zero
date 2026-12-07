@@ -1,0 +1,71 @@
+{
+ "version": 1,
+ "project": "ZERO",
+ "comment": "Wstawka T-10 (studio informacyjne): zbuduj_spec_T10.py, po kontroli czasow ETAP 0 (ECHO-180)",
+ "clips": [
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ6-01",
+   "scene": "Wstawka T-10, ujecie UJ6-01 (KARTY_UJEC_wstawka_T10.md po kontroli E0)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Television news studio, present day: dark studio with black walls and a lighting truss, cool professional studio lighting, a large blue abstract video wall of triangles and thin white lines behind the white-topped navy blue anchor desk. The first frame is given as an image: keep EXACTLY that studio, camera position, framing, light, furniture, person and props for the whole clip; continue from it naturally. Wide shot of the news studio, straight on at the anchor desk. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The news presenter (35-40) exactly as in the first frame: shoulder-length layered auburn brown hair, green-brown eyes, dark chocolate-brown blouse with a V-neck collar; no jacket, no jewelry, no microphone, no earpiece. On the white desk in front of her lie EXACTLY TWO white sheets of paper, exactly as in the first frame; their print is blank and unreadable; there are always exactly two sheets, never one, never three. Both her hands rest on the two sheets. Second by second: 0-1.5 s she glances down at the sheets, still, a slight breath; 1.5-2.5 s she lifts her eyes and looks straight into the camera, straightening her back a little; 2.5-4.0 s she sits still, polite neutral expression, ready to read the news. MOUTH RULE: she does NOT speak in this clip; her lips stay closed and still for the WHOLE clip. EXACTLY ONE person in the whole studio (the presenter), she appears ONCE; nobody else, no camera operator, nobody enters or leaves. She stays SEATED the whole clip and never stands up. PHYSICAL RULE: the desk and the sheets are solid, her hands never pass through them. She has exactly ONE head, two arms, five fingers on each hand.  No cut inside the clip, no transition. No background music. No on-screen text, no letters, no numbers, no logos, no captions, no subtitles, no news ticker, no lower third, no channel bug anywhere; the video wall shows only the abstract blue triangles and never changes."
+   },
+   "first_frame": "klatki/T10-01_start.jpg"
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ6-02",
+   "scene": "Wstawka T-10, ujecie UJ6-02 (KARTY_UJEC_wstawka_T10.md po kontroli E0)",
+   "duration_s": 12,
+   "generate_audio": true,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Television news studio, present day: dark studio with black walls and a lighting truss, cool professional studio lighting, a large blue abstract video wall of triangles and thin white lines behind the white-topped navy blue anchor desk. The first frame is given as an image: keep EXACTLY that studio, camera position, framing, light, furniture, person and props for the whole clip; continue from it naturally. Medium shot from the waist up, straight on, she looks into the lens. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The news presenter (35-40) exactly as in the first frame: shoulder-length layered auburn brown hair, green-brown eyes, dark chocolate-brown blouse with a V-neck collar; no jacket, no jewelry, no microphone, no earpiece. On the white desk in front of her lie EXACTLY TWO white sheets of paper, exactly as in the first frame; their print is blank and unreadable; there are always exactly two sheets, never one, never three. Her hands lie flat on the sheets the whole clip, without gestures, she never moves the sheets. Second by second: 0-0.45 s she looks into the lens, lips closed. Speaking window 0.50 to 11.25: she reads the news into the camera in Polish, calmly, like any other report: {Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne posiedzenie w Genewie.} 0.50-4.75; lips closed in the pause 4.75-5.29; {Temat:} 5.29-5.68; lips closed in the pause 5.68-6.38; {niezidentyfikowane zachorowania wśród mężczyzn w Niemczech, Francji} 6.38-9.72; a tiny pause 9.72-9.97; {i Skandynawii.} 9.97-11.25; 11.25-12.0 lips closed, she keeps looking into the lens. Calm, professional, controlled news-reading tone: no smile, no fear, no frown; head almost still, no gestures, no touching her face or hair. LIP-SYNC RULE: her mouth moves ONLY inside the speaking window; before and after it, and in the pauses named above, her lips are closed and still; the line fills exactly its window. Dialogue in Polish. EXACTLY ONE person in the whole studio (the presenter), she appears ONCE; nobody else, no camera operator, nobody enters or leaves. She stays SEATED the whole clip and never stands up. PHYSICAL RULE: the desk and the sheets are solid, her hands never pass through them. She has exactly ONE head, two arms, five fingers on each hand.  No cut inside the clip, no transition. No background music. No on-screen text, no letters, no numbers, no logos, no captions, no subtitles, no news ticker, no lower third, no channel bug anywhere; the video wall shows only the abstract blue triangles and never changes."
+   },
+   "first_frame": "klatki/T10-02_start_v2.jpg"
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ6-03",
+   "scene": "Wstawka T-10, ujecie UJ6-03 (KARTY_UJEC_wstawka_T10.md po kontroli E0)",
+   "duration_s": 8,
+   "generate_audio": true,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Television news studio, present day: dark studio with black walls and a lighting truss, cool professional studio lighting, a large blue abstract video wall of triangles and thin white lines behind the white-topped navy blue anchor desk. The first frame is given as an image: keep EXACTLY that studio, camera position, framing, light, furniture, person and props for the whole clip; continue from it naturally. Close-up of the face and shoulders, straight on, background: the out-of-focus blue video wall. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The news presenter (35-40) exactly as in the first frame: shoulder-length layered auburn brown hair, green-brown eyes, dark chocolate-brown blouse with a V-neck collar; no jacket, no jewelry, no microphone, no earpiece. Hands and desk stay out of frame. Second by second: 0-0.95 s she looks into the lens, lips closed, expression unchanged. Speaking window 1.00 to 6.55: she continues in the same calm tone, in Polish: {Rzecznik Wu Ha O zapewnił, że sytuacja jest monitorowana i nie ma podstaw do niepokoju.} 6.6-7.4 s ONE slight, slow nod (end of the report), lips closed; 7.4-8.0 s she looks into the lens, still, lips closed. Calm, professional, controlled news-reading tone: no smile, no fear, no frown; head almost still, no gestures, no touching her face or hair. LIP-SYNC RULE: her mouth moves ONLY inside the speaking window; before and after it, and in the pauses named above, her lips are closed and still; the line fills exactly its window. Dialogue in Polish. EXACTLY ONE person in the whole studio (the presenter), she appears ONCE; nobody else, no camera operator, nobody enters or leaves. She stays SEATED the whole clip and never stands up.  No cut inside the clip, no transition. No background music. No on-screen text, no letters, no numbers, no logos, no captions, no subtitles, no news ticker, no lower third, no channel bug anywhere; the video wall shows only the abstract blue triangles and never changes."
+   },
+   "first_frame": "klatki/T10-03_start.jpg"
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ6-04",
+   "scene": "Wstawka T-10, ujecie UJ6-04 (KARTY_UJEC_wstawka_T10.md po kontroli E0)",
+   "duration_s": 5,
+   "generate_audio": false,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Television news studio, present day: dark studio with black walls and a lighting truss, cool professional studio lighting, a large blue abstract video wall of triangles and thin white lines behind the white-topped navy blue anchor desk. The first frame is given as an image: keep EXACTLY that studio, camera position, framing, light, furniture, person and props for the whole clip; continue from it naturally. Medium shot from the second studio camera, front-left of the desk, she is seen in three-quarter view. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The news presenter (35-40) exactly as in the first frame: shoulder-length layered auburn brown hair, green-brown eyes, dark chocolate-brown blouse with a V-neck collar; no jacket, no jewelry, no microphone, no earpiece. On the white desk in front of her lie EXACTLY TWO white sheets of paper, exactly as in the first frame; their print is blank and unreadable; there are always exactly two sheets, never one, never three. She moves on to the next topic. Second by second: 0-1.0 s she sits still, looking ahead exactly as in the first frame, hands on the sheets; 1.0-2.2 s with one hand she turns over the top sheet and lays it face down on the desk right next to the other one - there are still EXACTLY TWO sheets; 2.2-2.4 s the hand rests on the desk; 2.4-3.4 s she calmly turns her head towards this camera until she looks straight into the lens; 3.4-5.0 s she looks into the lens, calm, composed, an ordinary everyday expression. She never turns the sheet and her head at the same time, she never lifts the sheets up. MOUTH RULE: she does NOT speak in this clip; her lips stay closed and still for the WHOLE clip. EXACTLY ONE person in the whole studio (the presenter), she appears ONCE; nobody else, no camera operator, nobody enters or leaves. She stays SEATED the whole clip and never stands up. PHYSICAL RULE: the desk and the sheets are solid, her hands never pass through them. She has exactly ONE head, two arms, five fingers on each hand.  No cut inside the clip, no transition. No background music. No on-screen text, no letters, no numbers, no logos, no captions, no subtitles, no news ticker, no lower third, no channel bug anywhere; the video wall shows only the abstract blue triangles and never changes."
+   },
+   "first_frame": "klatki/T10-04_start_v4.jpg"
+  }
+ ]
+}

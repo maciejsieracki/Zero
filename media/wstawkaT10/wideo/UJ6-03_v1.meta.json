@@ -1,0 +1,60 @@
+{
+  "id": "UJ6-03",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 8,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "3a9f552fb8ee850ea8877f4644b6b8528e628b0f699690b97ea32abc3408d5a1",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Television news studio, present day: dark studio with black walls and a lighting truss, cool professional studio lighting, a large blue abstract video wall of triangles and thin white lines behind the white-topped navy blue anchor desk. The first frame is given as an image: keep EXACTLY that studio, camera position, framing, light, furniture, person and props for the whole clip; continue from it naturally. Close-up of the face and shoulders, straight on, background: the out-of-focus blue video wall. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The news presenter (35-40) exactly as in the first frame: shoulder-length layered auburn brown hair, green-brown eyes, dark chocolate-brown blouse with a V-neck collar; no jacket, no jewelry, no microphone, no earpiece. Hands and desk stay out of frame. Second by second: 0-0.95 s she looks into the lens, lips closed, expression unchanged. Speaking window 1.00 to 6.55: she continues in the same calm tone, in Polish: {Rzecznik Wu Ha O zapewnił, że sytuacja jest monitorowana i nie ma podstaw do niepokoju.} 6.6-7.4 s ONE slight, slow nod (end of the report), lips closed; 7.4-8.0 s she looks into the lens, still, lips closed. Calm, professional, controlled news-reading tone: no smile, no fear, no frown; head almost still, no gestures, no touching her face or hair. LIP-SYNC RULE: her mouth moves ONLY inside the speaking window; before and after it, and in the pauses named above, her lips are closed and still; the line fills exactly its window. Dialogue in Polish. EXACTLY ONE person in the whole studio (the presenter), she appears ONCE; nobody else, no camera operator, nobody enters or leaves. She stays SEATED the whole clip and never stands up.  No cut inside the clip, no transition. No background music. No on-screen text, no letters, no numbers, no logos, no captions, no subtitles, no news ticker, no lower third, no channel bug anywhere; the video wall shows only the abstract blue triangles and never changes."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2863219 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 8,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/wstawkaT10/klatki/T10-03_start.jpg",
+      "sha256": "76733b22ced5bc29a07f55ce2267bbecfa622de35e6cf5e210da9cc4b5f5966a",
+      "bytes": 2147396
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.562464,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T19:03:27Z",
+  "task_id": "cgt-20261208030329-f2ksm",
+  "api_created_at": 1796670210,
+  "api_updated_at": 1796670248,
+  "api_seed": 34591,
+  "api_duration": 8,
+  "api_fps": 24,
+  "video_file": "UJ6-03_v1.mp4",
+  "video_sha256": "9c7ad37a254592508a1b531ee1f092392ad5f6fe8e340a5583e3297a3d37e35e",
+  "completion_tokens": 77260,
+  "actual_usd": 0.54082,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T19:04:16Z"
+}

@@ -1,0 +1,157 @@
+{
+ "opis": "Wstawka T-10 v1: os montazu (ZERO-E01-T10-WIDEO-010)",
+ "dlugosc_s": 28.5,
+ "fps": 24,
+ "ujecia": [
+  {
+   "ujecie": "UJ6-01",
+   "plik": "UJ6-01_v1.mp4",
+   "zwolnienie": 1.0,
+   "wycinek_po_zwolnieniu_s": [
+    0.0,
+    4.0
+   ],
+   "wycinek_klipu_s": [
+    0.0,
+    4.0
+   ],
+   "od_s": 0.0,
+   "do_s": 4.0
+  },
+  {
+   "ujecie": "UJ6-02",
+   "plik": "UJ6-02_v1.mp4",
+   "zwolnienie": 1.0,
+   "wycinek_po_zwolnieniu_s": [
+    0.0,
+    12.0
+   ],
+   "wycinek_klipu_s": [
+    0.0,
+    12.0
+   ],
+   "od_s": 4.0,
+   "do_s": 16.0
+  },
+  {
+   "ujecie": "UJ6-03",
+   "plik": "UJ6-03_v1.mp4",
+   "zwolnienie": 1.135,
+   "wycinek_po_zwolnieniu_s": [
+    0.4,
+    7.9
+   ],
+   "wycinek_klipu_s": [
+    0.352,
+    6.96
+   ],
+   "od_s": 16.0,
+   "do_s": 23.5
+  },
+  {
+   "ujecie": "UJ6-04",
+   "plik": "UJ6-04_v1.mp4",
+   "zwolnienie": 1.0,
+   "wycinek_po_zwolnieniu_s": [
+    0.0,
+    5.0
+   ],
+   "wycinek_klipu_s": [
+    0.0,
+    5.0
+   ],
+   "od_s": 23.5,
+   "do_s": 28.5
+  }
+ ],
+ "glos": {
+  "plik": "media/elevenlabs_historia/104_1796462217_PQw4j7YWyRPYDj4mf6uC.mp3",
+  "wzmocnienie": 0.85,
+  "kawalki": [
+   {
+    "plik_od_s": 0.0,
+    "plik_do_s": 4.58,
+    "start_s": 4.45
+   },
+   {
+    "plik_od_s": 4.58,
+    "plik_do_s": 5.45,
+    "start_s": 9.44
+   },
+   {
+    "plik_od_s": 5.55,
+    "plik_do_s": 9.28,
+    "start_s": 10.33
+   },
+   {
+    "plik_od_s": 9.45,
+    "plik_do_s": 11.2,
+    "start_s": 14.095
+   },
+   {
+    "plik_od_s": 11.2,
+    "plik_do_s": 17.2,
+    "start_s": 16.287
+   }
+  ]
+ },
+ "frazy_mowy_s": [
+  [
+   4.51,
+   8.76,
+   "Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne posiedzenie w Genewie."
+  ],
+  [
+   9.71,
+   10.1,
+   "Temat:"
+  ],
+  [
+   10.72,
+   14.06,
+   "niezidentyfikowane zachorowania wśród mężczyzn w Niemczech, Francji"
+  ],
+  [
+   14.175,
+   15.435,
+   "i Skandynawii."
+  ],
+  [
+   16.497,
+   22.037,
+   "Rzecznik WHO zapewnił, że sytuacja jest monitorowana i nie ma podstaw do niepokoju."
+  ]
+ ],
+ "pasek": {
+  "tekst": "WHO — POSIEDZENIE KRYZYSOWE",
+  "od_s": 0.0,
+  "do_s": 28.5,
+  "y_px": [
+   384,
+   446
+  ],
+  "font": "DejaVu Sans Bold 33 px"
+ },
+ "dzingiel": {
+  "plik": "media/muzyka/E01/E01_M_wstawkaT10_dzingiel_TV_v1.mp3",
+  "od_s": 0.0,
+  "do_s": 4.0,
+  "poziom_dB_wzgledem_pliku_po_filtrze": -18.84,
+  "filtr": "highpass 200 Hz, lowpass 6000 Hz",
+  "rampa_wejscia_s": 0.5
+ },
+ "tlo": {
+  "plik": "media/elevenlabs_projekt/tla/S6_tlo_studio_TV_2026-12-05T09-01-58.mp3",
+  "wzmocnienie": 1.5,
+  "uwaga": "T10_audio x3,0; ECHO-185 o polowe ciszej"
+ },
+ "szelest": {
+  "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+  "od_s": 23.95,
+  "wzmocnienie": 0.2,
+  "ruch_kartki_w_obrazie_s": [
+   23.9,
+   25.3
+  ]
+ }
+}

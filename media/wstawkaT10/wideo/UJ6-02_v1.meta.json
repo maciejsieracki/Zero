@@ -1,0 +1,60 @@
+{
+  "id": "UJ6-02",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 12,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "d42b72962daad9550e58a768dc2ac7ab799340fafb35a110df1d5f9168a48260",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Television news studio, present day: dark studio with black walls and a lighting truss, cool professional studio lighting, a large blue abstract video wall of triangles and thin white lines behind the white-topped navy blue anchor desk. The first frame is given as an image: keep EXACTLY that studio, camera position, framing, light, furniture, person and props for the whole clip; continue from it naturally. Medium shot from the waist up, straight on, she looks into the lens. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The news presenter (35-40) exactly as in the first frame: shoulder-length layered auburn brown hair, green-brown eyes, dark chocolate-brown blouse with a V-neck collar; no jacket, no jewelry, no microphone, no earpiece. On the white desk in front of her lie EXACTLY TWO white sheets of paper, exactly as in the first frame; their print is blank and unreadable; there are always exactly two sheets, never one, never three. Her hands lie flat on the sheets the whole clip, without gestures, she never moves the sheets. Second by second: 0-0.45 s she looks into the lens, lips closed. Speaking window 0.50 to 11.25: she reads the news into the camera in Polish, calmly, like any other report: {Światowa Organizacja Zdrowia zwołała dziś nadzwyczajne posiedzenie w Genewie.} 0.50-4.75; lips closed in the pause 4.75-5.29; {Temat:} 5.29-5.68; lips closed in the pause 5.68-6.38; {niezidentyfikowane zachorowania wśród mężczyzn w Niemczech, Francji} 6.38-9.72; a tiny pause 9.72-9.97; {i Skandynawii.} 9.97-11.25; 11.25-12.0 lips closed, she keeps looking into the lens. Calm, professional, controlled news-reading tone: no smile, no fear, no frown; head almost still, no gestures, no touching her face or hair. LIP-SYNC RULE: her mouth moves ONLY inside the speaking window; before and after it, and in the pauses named above, her lips are closed and still; the line fills exactly its window. Dialogue in Polish. EXACTLY ONE person in the whole studio (the presenter), she appears ONCE; nobody else, no camera operator, nobody enters or leaves. She stays SEATED the whole clip and never stands up. PHYSICAL RULE: the desk and the sheets are solid, her hands never pass through them. She has exactly ONE head, two arms, five fingers on each hand.  No cut inside the clip, no transition. No background music. No on-screen text, no letters, no numbers, no logos, no captions, no subtitles, no news ticker, no lower third, no channel bug anywhere; the video wall shows only the abstract blue triangles and never changes."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2231211 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 12,
+    "generate_audio": true,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/wstawkaT10/klatki/T10-02_start_v2.jpg",
+      "sha256": "2f2223ae32f92041345a2bea254df70a436227c3da786b2e2eed4bcd418ffaec",
+      "bytes": 1673389
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.843696,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T19:02:39Z",
+  "task_id": "cgt-20261208030241-g9ctx",
+  "api_created_at": 1796670162,
+  "api_updated_at": 1796670204,
+  "api_seed": 5173,
+  "api_duration": 12,
+  "api_fps": 24,
+  "video_file": "UJ6-02_v1.mp4",
+  "video_sha256": "bdc8ad90835d00831ee94b2af063e49f80b576a47a33608b9f8d3f200d6872bb",
+  "completion_tokens": 115690,
+  "actual_usd": 0.80983,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T19:03:27Z"
+}

@@ -1,0 +1,50 @@
+{
+ "limit_usd": 2.3,
+ "pozycje": [
+  {
+   "id": "UJ6-01",
+   "plik": "UJ6-01_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208030146-roqbs",
+   "duration_s": 4,
+   "estimated_usd": 0.281232,
+   "actual_usd": 0.27181,
+   "finished_at": "2026-12-07T19:02:32Z"
+  },
+  {
+   "id": "UJ6-02",
+   "plik": "UJ6-02_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208030241-g9ctx",
+   "duration_s": 12,
+   "estimated_usd": 0.843696,
+   "actual_usd": 0.80983,
+   "finished_at": "2026-12-07T19:03:27Z"
+  },
+  {
+   "id": "UJ6-03",
+   "plik": "UJ6-03_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208030329-f2ksm",
+   "duration_s": 8,
+   "estimated_usd": 0.562464,
+   "actual_usd": 0.54082,
+   "finished_at": "2026-12-07T19:04:16Z"
+  },
+  {
+   "id": "UJ6-04",
+   "plik": "UJ6-04_v1.mp4",
+   "kod_wyjscia": 0,
+   "status": "succeeded",
+   "task_id": "cgt-20261208030418-bdkni",
+   "duration_s": 5,
+   "estimated_usd": 0.35154,
+   "actual_usd": 0.339059,
+   "finished_at": "2026-12-07T19:05:02Z"
+  }
+ ],
+ "wydano_usd": 1.961519
+}

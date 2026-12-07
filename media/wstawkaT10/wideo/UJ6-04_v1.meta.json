@@ -1,0 +1,60 @@
+{
+  "id": "UJ6-04",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "9d4b453c0d9fc1ec0e3f36d5b8a7f244a1917c3cff14a66cf5efe84faa4ce8fe",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Television news studio, present day: dark studio with black walls and a lighting truss, cool professional studio lighting, a large blue abstract video wall of triangles and thin white lines behind the white-topped navy blue anchor desk. The first frame is given as an image: keep EXACTLY that studio, camera position, framing, light, furniture, person and props for the whole clip; continue from it naturally. Medium shot from the second studio camera, front-left of the desk, she is seen in three-quarter view. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The news presenter (35-40) exactly as in the first frame: shoulder-length layered auburn brown hair, green-brown eyes, dark chocolate-brown blouse with a V-neck collar; no jacket, no jewelry, no microphone, no earpiece. On the white desk in front of her lie EXACTLY TWO white sheets of paper, exactly as in the first frame; their print is blank and unreadable; there are always exactly two sheets, never one, never three. She moves on to the next topic. Second by second: 0-1.0 s she sits still, looking ahead exactly as in the first frame, hands on the sheets; 1.0-2.2 s with one hand she turns over the top sheet and lays it face down on the desk right next to the other one - there are still EXACTLY TWO sheets; 2.2-2.4 s the hand rests on the desk; 2.4-3.4 s she calmly turns her head towards this camera until she looks straight into the lens; 3.4-5.0 s she looks into the lens, calm, composed, an ordinary everyday expression. She never turns the sheet and her head at the same time, she never lifts the sheets up. MOUTH RULE: she does NOT speak in this clip; her lips stay closed and still for the WHOLE clip. EXACTLY ONE person in the whole studio (the presenter), she appears ONCE; nobody else, no camera operator, nobody enters or leaves. She stays SEATED the whole clip and never stands up. PHYSICAL RULE: the desk and the sheets are solid, her hands never pass through them. She has exactly ONE head, two arms, five fingers on each hand.  No cut inside the clip, no transition. No background music. No on-screen text, no letters, no numbers, no logos, no captions, no subtitles, no news ticker, no lower third, no channel bug anywhere; the video wall shows only the abstract blue triangles and never changes."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2280159 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/wstawkaT10/klatki/T10-04_start_v4.jpg",
+      "sha256": "2b0b128150f3f7fbc7048c0939985ca299245651739bfe251ca45fa4685a4803",
+      "bytes": 1710102
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.35154,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T19:04:16Z",
+  "task_id": "cgt-20261208030418-bdkni",
+  "api_created_at": 1796670259,
+  "api_updated_at": 1796670298,
+  "api_seed": 37270,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ6-04_v1.mp4",
+  "video_sha256": "d7189b0bb489d0879ea090b57548034053795dae7a8d417c650981a1cd87fdf0",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T19:05:02Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "UJ6-01",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 4,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "69e7264d123075d7b6cd60ede4138a5cbe96604e88ce35fa4393e5d0370f51bd",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Television news studio, present day: dark studio with black walls and a lighting truss, cool professional studio lighting, a large blue abstract video wall of triangles and thin white lines behind the white-topped navy blue anchor desk. The first frame is given as an image: keep EXACTLY that studio, camera position, framing, light, furniture, person and props for the whole clip; continue from it naturally. Wide shot of the news studio, straight on at the anchor desk. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The news presenter (35-40) exactly as in the first frame: shoulder-length layered auburn brown hair, green-brown eyes, dark chocolate-brown blouse with a V-neck collar; no jacket, no jewelry, no microphone, no earpiece. On the white desk in front of her lie EXACTLY TWO white sheets of paper, exactly as in the first frame; their print is blank and unreadable; there are always exactly two sheets, never one, never three. Both her hands rest on the two sheets. Second by second: 0-1.5 s she glances down at the sheets, still, a slight breath; 1.5-2.5 s she lifts her eyes and looks straight into the camera, straightening her back a little; 2.5-4.0 s she sits still, polite neutral expression, ready to read the news. MOUTH RULE: she does NOT speak in this clip; her lips stay closed and still for the WHOLE clip. EXACTLY ONE person in the whole studio (the presenter), she appears ONCE; nobody else, no camera operator, nobody enters or leaves. She stays SEATED the whole clip and never stands up. PHYSICAL RULE: the desk and the sheets are solid, her hands never pass through them. She has exactly ONE head, two arms, five fingers on each hand.  No cut inside the clip, no transition. No background music. No on-screen text, no letters, no numbers, no logos, no captions, no subtitles, no news ticker, no lower third, no channel bug anywhere; the video wall shows only the abstract blue triangles and never changes."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2596947 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 4,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/wstawkaT10/klatki/T10-01_start.jpg",
+      "sha256": "bc37617ee94836d894535c7715df74fb22fbcdb6c836a7d03de05967c6e208d8",
+      "bytes": 1947692
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.281232,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T19:01:43Z",
+  "task_id": "cgt-20261208030146-roqbs",
+  "api_created_at": 1796670107,
+  "api_updated_at": 1796670143,
+  "api_seed": 75894,
+  "api_duration": 4,
+  "api_fps": 24,
+  "video_file": "UJ6-01_v1.mp4",
+  "video_sha256": "d4257abf7c681a1570156c5bae202c5af21bfb45d422216336c21433fda71ca8",
+  "completion_tokens": 38830,
+  "actual_usd": 0.27181,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T19:02:32Z"
+}

@@ -102,6 +102,8 @@ Ujecia sa ponumerowane w kolejnosci scenariusza (UJ6-01...). Tabela jest podziel
 | UJ6-03 | z postaciami | 15-24 | 9 | Zblizenie (close-up) twarzy Prezenterki, kamera statyczna, bez zmiany wyrazu twarzy ([BEAT] 2) | Prezenterka centralnie, patrzy w kamere wiodaca (ZALOZENIE) |
 | UJ6-04 | z postaciami | 24-29 | 5 | Plan sredni Prezenterki; odwraca strone i patrzy w inna kamere studia ([BEAT] 3; [ROZP] U2 0-5); czy to ujecie z drugiej kamery: BRAK DANYCH (ZALOZENIE: tak) | Prezenterka centralnie, wzrok w PRAWO kadru (PROPOZYCJA; kierunek: BRAK DANYCH) |
 
+**[E0]** czasy ujec po kontroli audio (ECHO-180): UJ6-01 0-4, UJ6-02 4-16, UJ6-03 16-23,5, UJ6-04 23,5-28,5 s (sek. 4.3, `KONTROLA_czasow_T10.md`).
+
 ### 3B. Akcja, kwestie, dzwiek
 
 Kwestie: mowca; PL = kanon doslownie; EN = PROPOZYCJA (z [BEAT] L30 i L35, rzad 4, G2). Dzwiek wspolny dla wszystkich ujec: ambient studia informacyjnego ("stukot klawiatury w tle, wentylacja", [BEAT] L14; "Brak dramatycznej muzyki", [BEAT] L14). Muzyka: SCEN milczy; [BEAT] L14 "cicha muzyczka wejściowa serwisu" i [DZW] L23 "Jingle newsowy. Normalny." sa przeciwstawione zasadzie PROD2 Z8 "bez muzyki w klipie" (RZ-06, Q-04); w tabeli jingle jest wpisany jako warstwa montazu, nie jako dzwiek klipu. SFX zdarzen = ZALOZENIE, SCEN milczy. Cisza: brak wskazan (BRAK DANYCH). Pasek "WHO -- POSIEDZENIE KRYZYSOWE." jest tu wpisany w UJ6-04, czyli w miejscu, w ktorym podaje go SCEN (po kwestii); wg [BEAT] L46 ma byc widoczny przez cala wstawke (RZ-03, Q-03).
@@ -190,6 +192,8 @@ Ujecie dialogowe: wejscie + mowa (dluzsza z PL/EN) + reakcja; wynik zaokraglony 
 | UJ6-03 | 15 | 24 | 9 |
 | UJ6-04 | 24 | 29 | 5 |
 | **SUMA (4 ujecia)** | 0 | 29 | **29 s = 0 min 29 s** |
+
+**[E0] 2026-12-07 (ZERO-E01-T10-WIDEO-010, ECHO-180) — os wg realnego audio (plik 104, prog -35 dBFS), obowiazuje w montazu:** UJ6-01 0-4 (4 s) | UJ6-02 4-16 (12 s; mowa 4,51-8,76 / "Temat:" 9,71-10,10 / 10,72-14,06 / 14,18-15,44) | UJ6-03 16-23,5 (7,5 s; mowa 16,50-22,04) | UJ6-04 23,5-28,5 (5 s, bez mowy) = **28,5 s**. Szczegoly: `docs/produkcja/wideo/KONTROLA_czasow_T10.md`.
 
 Rozbicie: ujecia z mowa UJ6-02 i UJ6-03 = 11 + 9 = 20 s; ujecia bez mowy UJ6-01 i UJ6-04 = 4 + 5 = 9 s. Mowa PL (12,8 s) zajmuje ok. 44% wstawki; reszta to ujecie otwierajace, wejscia, reakcje i przejscie do nastepnego tematu. Wariant liczony wg samej mowy PL (kanon): UJ6-02 = 0,5 + 7,6 + 0,5 = 8,6 -> 9 s; UJ6-03 = 0,5 + 5,2 + 1,0 = 6,7 -> 7 s; razem z UJ6-01 i UJ6-04 = 25 s (niezalezny od EN; nie jest przyjety w tabeli).
 

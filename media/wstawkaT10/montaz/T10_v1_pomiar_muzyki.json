@@ -1,0 +1,19 @@
+{
+ "dzingiel": {
+  "okno_s": [
+   0.6,
+   3.9
+  ],
+  "opoznienie_probki": -239,
+  "wzmocnienie_dB": -18.94,
+  "wzorzec_przed_dB": -18.84,
+  "roznica_dB": -0.1,
+  "ok_0_5dB": true,
+  "resztka_regresji": 0.044,
+  "pod_dialogiem": "brak muzyki (dzingiel konczy sie 4,0 s, mowa od 4,51 s)"
+ },
+ "mowa_RMS_dBFS": -22.9,
+ "tlo_studia_bez_mowy_RMS_dBFS": -43.6,
+ "tlo_wzgledem_mowy_dB": -20.8,
+ "glosnosc_calosci_LUFS": -23.8
+}
