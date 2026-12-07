@@ -1,0 +1,60 @@
+{
+  "id": "S1-K02_v2",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 6,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "59886c5394c201ab2cfb5ee2b7d8767f83139bffecd7f6ba768722d56eb110a0",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warm golden ordinary morning in Warsaw. The first frame is given as an image: keep EXACTLY that street, wall, camera, framing, light and both people for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt. Michal (22) on the LEFT: brown hair, pale yellow cable-knit sweater with the green cartoon dinosaur patch wearing round glasses on the chest (always fully visible), dark brown trousers. Karolina (19) on the RIGHT: long dark brown hair, olive-green jacket over a white top, light trousers, bare hands without rings. They sit on the low stone wall in a warm hug: Michal's LEFT arm around Karolina's shoulders, Karolina snuggled against his side, her head close to his shoulder, her RIGHT hand resting flat on his chest NEXT TO the dinosaur patch. Second by second: 0-6 s they stay in the hug, calm and still, look at each other warmly with gentle smiles; small natural breathing, Karolina's fingers rest on his chest; at about 4 s Michal tilts his head a little closer to her. Nobody speaks, both mouths closed. Nobody points at anything. No background music, no on-screen text, no logos. Every person has exactly ONE head, two arms and two legs. EXACTLY TWO people, each appears ONCE. No cut inside the clip."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<3373275 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 6,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/scena1/klatki/S1-K02_start_v2.jpg",
+      "sha256": "57d04a7a1193900811ab684d112bee18dca81323557b5d47cfdbe42fca3aed61",
+      "bytes": 2529939
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.421848,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T13:05:00Z",
+  "task_id": "cgt-20261207210503-r21ar",
+  "api_created_at": 1796648704,
+  "api_updated_at": 1796648746,
+  "api_seed": 63756,
+  "api_duration": 6,
+  "api_fps": 24,
+  "video_file": "S1-K02_v2.mp4",
+  "video_sha256": "2dc54e301aa86d217b5e334458326f574599a372a16e8e5c4c3960d1124fa12e",
+  "completion_tokens": 58045,
+  "actual_usd": 0.406315,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T13:05:59Z"
+}
