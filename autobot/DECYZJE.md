@@ -491,3 +491,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Decyzja: scena 4 ma dwie części muzyczne — korytarz (spotkanie z mężem) zostaje z ciepłym TM-01; od pierwszego
   ujęcia z wnętrza sali pacjenta nowa, stonowana muzyka szpitalna (bez wesołego charakteru), przejście na cięciu.
 - Zgoda na generowanie wynikająca z polecenia: limit 1 200 kredytów ElevenLabs. Miks 50/30/50 (ECHO-173).
+
+## ECHO-179 (2026-12-07) — Najpierw istniejąca muzyka, dopiero potem generowanie
+
+- Cytaty: „Możesz wykorzystać już jeden z tych typów muzyki, który masz.” / „Ogólnie zawsze jak masz jakąś muzykę
+  przygotować, to najpierw sprawdź, czy któraś z tych dostępnych, które już mamy, nie będzie pasować.”
+- Zasada stała: przed każdym generowaniem muzyki obowiązkowy przegląd biblioteki media/muzyka/E01/ (charakter,
+  tonacja, długość); generowanie tylko, gdy żaden istniejący utwór nie pasuje — z uzasadnieniem w opisie muzyki.
+- Zastosowanie: ECHO-178 (scena 4, sala pacjenta) realizowane z istniejącego materiału (faktura smyczków TM-03
+  z OIT jako pierwszy wybór), 0 kredytów; limit 1 200 kredytów z ECHO-178 nieużywany.
