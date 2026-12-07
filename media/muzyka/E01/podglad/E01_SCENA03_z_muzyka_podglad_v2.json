@@ -1,0 +1,102 @@
+{
+ "zasada": "ECHO-173: 50% (-6,0 dB) do pierwszej kwestii, 30% (-10,5 dB) od poczatku pierwszej do konca ostatniej, 50% po ostatniej (wzgledem pelnej glosnosci sceny z ECHO-165)",
+ "scena": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda.mp4",
+ "muzyka": "media/muzyka/E01/E01_M_scena03_TM01_poranek_PSE_v1.mp3",
+ "podglad": "media/muzyka/E01/podglad/E01_SCENA03_z_muzyka_podglad_v2.mp4",
+ "czestotliwosc_Hz": 44100,
+ "dlugosc_s": 62.531,
+ "kwestie": {
+  "pierwsza_start_s": 12.051,
+  "ostatnia_koniec_s": 51.877,
+  "zrodlo": "media/scena2/miks_podglad_scena2.py (klipy kwestii); klipy zlokalizowane korelacja w sciezce pliku sceny (rho 0,93-0,96); poczatek/koniec mowy = obwiednia RMS 10 ms, prog -35 dB wzgledem maksimum klipu. Pierwsza: TOMEK 022 (ujecie B) 12,051 s; ostatnia: MARTA S2_MARTA_J_niewazne (ujecie J) 51,877 s."
+ },
+ "obwiednia": {
+  "pelna_dB_wzgledem_pliku_muzyki": -14.8,
+  "poziomy_dB_wzgledem_pelnej": {
+   "przed": -6.0,
+   "srodek": -10.5,
+   "po": -6.0
+  },
+  "przed_dB": -20.8,
+  "srodek_dB": -25.3,
+  "po_dB": -20.8,
+  "fade_in_s": [
+   0,
+   2.0
+  ],
+  "rampa_w_dol_s": [
+   11.551,
+   12.051
+  ],
+  "rampa_w_gore_s": [
+   51.877,
+   52.377
+  ],
+  "fade_out_s": [
+   60.531,
+   62.531
+  ],
+  "doklejka": null
+ },
+ "poziomy_muzyki_krotkoterminowe": {
+  "przed_pierwsza": {
+   "okno_s": [
+    2.0,
+    11.551
+   ],
+   "muzyka_S_LUFS_mediana": -36.4,
+   "okien_3s": 65
+  },
+  "srodek": {
+   "okno_s": [
+    12.051,
+    51.877
+   ],
+   "muzyka_S_LUFS_mediana": -39.5,
+   "okien_3s": 368,
+   "ta_sama_muzyka_przy_100proc_S_LUFS_mediana": -29.0,
+   "roznica_pelna_vs_srodek_dB": 10.5
+  },
+  "po_ostatniej": {
+   "okno_s": [
+    52.377,
+    60.531
+   ],
+   "muzyka_S_LUFS_mediana": -32.4,
+   "okien_3s": 52
+  }
+ },
+ "wzmocnienie_muzyki_odczytane_z_podgladu_dB": {
+  "przed_pierwsza": -20.81,
+  "srodek": -25.33,
+  "po_ostatniej": -20.81
+ },
+ "roznica_odczytana_dB": {
+  "przed_minus_srodek": 4.52,
+  "po_minus_srodek": 4.52
+ },
+ "dialog_wzgledem_pliku_sceny": {
+  "przesuniecie_probek": 0,
+  "przesuniecie_ms": 0.0,
+  "korelacja": 0.937,
+  "okno_s": [
+   12.051,
+   51.877
+  ]
+ },
+ "calosc": {
+  "zintegrowana_LUFS": -31.0,
+  "true_peak_dBTP": -9.6,
+  "rozmiar_MB": 8.54
+ },
+ "wzmocnienie_odczytane_wzgledem_pelnej_dB": {
+  "przed_pierwsza": -6.01,
+  "srodek": -10.53,
+  "po_ostatniej": -6.01
+ },
+ "odchylka_od_celu_dB": {
+  "przed_pierwsza": -0.01,
+  "srodek": -0.03,
+  "po_ostatniej": -0.01
+ }
+}

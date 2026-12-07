@@ -415,6 +415,15 @@ fade-out na koncu sceny bez zmian; true peak < −1 dBFS. Dzwieki tla i efekty (
 nie sa kwestia. Narzedzie i pomiary: `media/muzyka/E01/podglad/miks_muzyka_pod_scene.py`,
 `docs/produkcja/audio/MUZYKA_E01_opis_scen.md` sek. 1 i 6.3.
 
+**Zmiana wlasciciela ECHO-173 (2026-12-07; caly serial) — ECHO-165 100/50/100 zastapione ECHO-173 50/30/50.**
+Cytat: „Zmieńmy zasady i przyciszajmy do trzydziestu procent. Muzyka jest zbyt rozpraszająca. A startujemy z
+głośnością pięćdziesiąt. Zasada ta będzie dotyczyć wszystkich scen.”
+Zasada: od poczatku sceny do startu pierwszej kwestii muzyka 50%; od pierwszej do konca ostatniej kwestii 30%; po
+ostatniej kwestii znow 50%. Procenty liczone od dotychczasowej „pelnej” glosnosci muzyki danej sceny (ECHO-165) jako
+amplituda: 50% = −6,0 dB, 30% = −10,5 dB (odczyt orkiestratora, do sprostowania). Ksztalt, rampy 0,5 s, fade-in/out
+2 s i definicja kwestii — bez zmian (jak ECHO-165 wyzej). Narzedzie (`miks_muzyka_pod_scene.py`) ma domyslnie
+poziomy ECHO-173 (`--przed-db −6 --srodek-db −10.5 --po-db −6`); podglady i pomiary: `MUZYKA_E01_opis_scen.md` sek. 6.3.
+
 ---
 
 ## 12. Kontrola dzwieku po klipie (uzupelnienie procedury `P002 sek. 6`)
