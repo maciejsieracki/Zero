@@ -260,3 +260,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Poprawione momenty gestów: kiwnięcie UJ7-02 2,8 → 4,5 s klipu; brwi UJ7-11 4,5 → 5,0; okno Karoliny UJ7-11 1,50–5,76; UJ7-01 reakcja na trzask radia 3,55 (było nieruchomienie od 3,0, przed dźwiękiem); UJ7-02 przeniesienie wzroku na wykres 8,4–8,9 (było 8,5–10,0, poza montażem); UJ7-03 wydech 4,5 (mowa kończy się 4,46, nie 4,77); UJ7-12 zakaz opuszczania telefonu przed 5,50; akcje poza wycinkiem oznaczone „poza montażem”.
 - Mimika (pomiar tonu źródeł EBU R128 i pauz, bez płatnego STT): ciepło przy „Hej. Co tam?” od 0,5 s klipu; UJ7-08 Marta reaguje (kiwnięcie, wyobraża obraz), półuśmiech gaśnie od „przypomina” 6,56, zamarcie przy „tatę” 7,0; cisza 4,06 s z jednym dopuszczalnym mrugnięciem, wdech 4,0–4,4, „I co? Przypomina?” cicho, niżej, małe ruchy ust, smutny półuśmiech; UJ7-11 przyłapana przy „wszystko dobrze?”, wzrok w dół 5,3–5,8; UJ7-12 maska → zamknięcie na „kochanie” → maska schodzi 5,5–6,5; chwila po rozłączeniu 7,3 s (UJ7-13 oddech, przełknięcie, oczy suche).
 - OTWARTE (do decyzji właściciela): strona ucha z telefonem (zostaje PRAWE ucho/PRAWA ręka wg karty; generator obrazu systematycznie myli stronę); efekty bez decyzji w podglądzie (skrzyp krzesła UJ7-06 i UJ7-15, szelest kurtki); pytania P1–P8 z `S6_audio_os_czasu.md` sek. 8 (m.in. długość sceny 73,7 s).
+
+## ECHO-157 (2026-12-07) — Kolejność prac: najpierw kończymy scenę 6, potem wstawka T−10
+
+- Pytanie właściciela: „Sprawdź czy na pewno to było następne, jeżeli chodzi o scenę, czy czasem nie było czegoś innego”.
+  Ustalenie: w filmie między sceną 3 a sceną 4 jest wstawka T−10 (ECHO-111), niedokończona (4 klatki i audio są,
+  brak 4 klipów wideo ok. 1,90 USD; otwarte pytania: pauza po „Temat:”, głos UJ6-04, poprawka klatki monitor/laptop,
+  zakres paska WHO). Przyczyna przeoczenia: wstawki nie mają numeru sceny (ECHO-123), więc „następna scena” = 6.
+- Odpowiedź właściciela: „b” — kończymy scenę 6, wstawka T−10 zaraz po niej. Miejsce wstawki w filmie bez zmian
+  (przed sceną 4, ECHO-111).
+- Zasada na przyszłość: „następna” = następna pozycja w filmie, łącznie ze wstawkami bez numeru; przed startem nowej
+  sceny sprawdzić tabelę `docs/produkcja/NUMERACJA_SCEN_E01.md` pod kątem niedokończonych wstawek.
