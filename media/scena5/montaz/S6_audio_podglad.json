@@ -1,0 +1,472 @@
+{
+ "opis": "PODGLAD audio sceny 6 (dawniej 5) pod KARTY_UJEC_scena5.md; wideo bedzie generowane pod to audio",
+ "dlugosc_s": 73.7,
+ "tlo": {
+  "plik": "S2_tlo_biuro_bez_buczenia.mp3",
+  "lufs": -45.0,
+  "petla": "0-21 s, przenikanie 1 s"
+ },
+ "miks": {
+  "lufs_calosc": -28.4,
+  "true_peak_dbfs": -8.4,
+  "szczyt_dbfs": -8.4
+ },
+ "ujecia": [
+  {
+   "ujecie": "UJ7-01",
+   "dlugosc_klipu_karta_s": 4,
+   "wejscie_w_klipie_s": 0.0,
+   "wyjscie_w_klipie_s": 4.0,
+   "start_s": 0.0,
+   "koniec_s": 4.0
+  },
+  {
+   "ujecie": "UJ7-02",
+   "dlugosc_klipu_karta_s": 12,
+   "wejscie_w_klipie_s": 0.0,
+   "wyjscie_w_klipie_s": 8.9,
+   "start_s": 4.0,
+   "koniec_s": 12.9
+  },
+  {
+   "ujecie": "UJ7-03",
+   "dlugosc_klipu_karta_s": 9,
+   "wejscie_w_klipie_s": 1.0,
+   "wyjscie_w_klipie_s": 9.0,
+   "start_s": 12.9,
+   "koniec_s": 20.9
+  },
+  {
+   "ujecie": "UJ7-04",
+   "dlugosc_klipu_karta_s": 4,
+   "wejscie_w_klipie_s": 0.0,
+   "wyjscie_w_klipie_s": 4.0,
+   "start_s": 20.9,
+   "koniec_s": 24.9
+  },
+  {
+   "ujecie": "UJ7-05",
+   "dlugosc_klipu_karta_s": 5,
+   "wejscie_w_klipie_s": 0.5,
+   "wyjscie_w_klipie_s": 3.9,
+   "start_s": 24.9,
+   "koniec_s": 28.3
+  },
+  {
+   "ujecie": "UJ7-06",
+   "dlugosc_klipu_karta_s": 7,
+   "wejscie_w_klipie_s": 1.1,
+   "wyjscie_w_klipie_s": 5.5,
+   "start_s": 28.3,
+   "koniec_s": 32.7
+  },
+  {
+   "ujecie": "UJ7-07",
+   "dlugosc_klipu_karta_s": 5,
+   "wejscie_w_klipie_s": 1.1,
+   "wyjscie_w_klipie_s": 3.3,
+   "start_s": 32.7,
+   "koniec_s": 34.9
+  },
+  {
+   "ujecie": "UJ7-08",
+   "dlugosc_klipu_karta_s": 10,
+   "wejscie_w_klipie_s": 1.1,
+   "wyjscie_w_klipie_s": 8.0,
+   "start_s": 34.9,
+   "koniec_s": 41.8
+  },
+  {
+   "ujecie": "UJ7-09/10",
+   "dlugosc_klipu_karta_s": 8,
+   "wejscie_w_klipie_s": 1.0,
+   "wyjscie_w_klipie_s": 6.8,
+   "start_s": 41.8,
+   "koniec_s": 47.6
+  },
+  {
+   "ujecie": "UJ7-11",
+   "dlugosc_klipu_karta_s": 9,
+   "wejscie_w_klipie_s": 1.1,
+   "wyjscie_w_klipie_s": 6.3,
+   "start_s": 47.6,
+   "koniec_s": 52.8
+  },
+  {
+   "ujecie": "UJ7-12",
+   "dlugosc_klipu_karta_s": 9,
+   "wejscie_w_klipie_s": 1.1,
+   "wyjscie_w_klipie_s": 9.0,
+   "start_s": 52.8,
+   "koniec_s": 60.7
+  },
+  {
+   "ujecie": "UJ7-13",
+   "dlugosc_klipu_karta_s": 4,
+   "wejscie_w_klipie_s": 1.0,
+   "wyjscie_w_klipie_s": 4.0,
+   "start_s": 60.7,
+   "koniec_s": 63.7
+  },
+  {
+   "ujecie": "UJ7-14",
+   "dlugosc_klipu_karta_s": 5,
+   "wejscie_w_klipie_s": 0.0,
+   "wyjscie_w_klipie_s": 5.0,
+   "start_s": 63.7,
+   "koniec_s": 68.7
+  },
+  {
+   "ujecie": "UJ7-15",
+   "dlugosc_klipu_karta_s": 5,
+   "wejscie_w_klipie_s": 0.0,
+   "wyjscie_w_klipie_s": 5.0,
+   "start_s": 68.7,
+   "koniec_s": 73.7
+  }
+ ],
+ "zdarzenia": [
+  {
+   "rodzaj": "efekt",
+   "opis": "szum radia - wejscie (squelch)",
+   "plik": "syn:squelch (lokalnie, ffmpeg)",
+   "ujecie": "UJ7-01",
+   "moment_w_klipie_s": 3.55,
+   "start_s": 3.55,
+   "koniec_s": 3.9,
+   "lufs": null,
+   "szczyt_dbfs": -40.0
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "szum radia pod glosem Marcina",
+   "plik": "syn:radio (lokalnie, ffmpeg)",
+   "ujecie": "UJ7-02",
+   "moment_w_klipie_s": 1.25,
+   "start_s": 5.25,
+   "koniec_s": 12.65,
+   "lufs": -50.0,
+   "szczyt_dbfs": -40.3
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-001",
+   "postac": "MARCIN",
+   "sposob": "przez radio",
+   "tekst_scenariusza": "Izolacja wygląda na R-17 jak myśleliśmy. Mogę naprawić ale potrzebuję zgody na odłączenie czasowe.",
+   "plik": "085_1795800180_QBrx0BLJ7UoB64g0G1Pe.mp3",
+   "wyciecie_poczatku_s": 0.0,
+   "tempo": 1.0,
+   "ujecie": "UJ7-02",
+   "start_pliku_s": 5.4,
+   "mowa_od_s": 5.5,
+   "mowa_do_s": 12.36,
+   "mowa_netto_s": 6.86,
+   "poczatek_mowy_w_pliku_po_wycieciu_s": 0.1,
+   "okno_karty_w_klipie": [
+    1.5,
+    8.45
+   ],
+   "okno_karty_w_scenie": [
+    5.5,
+    12.45
+   ],
+   "roznica_konca_s": -0.09,
+   "lufs": -28.0,
+   "szczyt_dbfs": -12.8
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "Marta pisze na klawiaturze (notatka)",
+   "plik": "S2_tlo_biuro_bez_buczenia.mp3",
+   "ujecie": "UJ7-02",
+   "moment_w_klipie_s": 3.0,
+   "start_s": 7.0,
+   "koniec_s": 9.5,
+   "lufs": -47.4,
+   "szczyt_dbfs": -23.7
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "szum radia - koniec (squelch)",
+   "plik": "syn:squelch (lokalnie, ffmpeg)",
+   "ujecie": "UJ7-02",
+   "moment_w_klipie_s": 8.55,
+   "start_s": 12.55,
+   "koniec_s": 12.8,
+   "lufs": null,
+   "szczyt_dbfs": -42.0
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-002",
+   "postac": "MARTA",
+   "sposob": "w kadrze",
+   "tekst_scenariusza": "Daj mi pół godziny. Sprawdzę obciążenie na odcinku.",
+   "plik": "094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3",
+   "wyciecie_poczatku_s": 0.0,
+   "tempo": 1.0,
+   "ujecie": "UJ7-03",
+   "start_pliku_s": 13.34,
+   "mowa_od_s": 13.4,
+   "mowa_do_s": 16.36,
+   "mowa_netto_s": 2.96,
+   "poczatek_mowy_w_pliku_po_wycieciu_s": 0.06,
+   "okno_karty_w_klipie": [
+    1.5,
+    4.77
+   ],
+   "okno_karty_w_scenie": [
+    13.4,
+    16.67
+   ],
+   "roznica_konca_s": -0.31,
+   "lufs": -26.0,
+   "szczyt_dbfs": -7.9
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "sluchawki odlozone na blat",
+   "plik": "S5_zeszyt_na_blat_v2.mp3",
+   "ujecie": "UJ7-03",
+   "moment_w_klipie_s": 8.3,
+   "start_s": 20.2,
+   "koniec_s": 20.82,
+   "lufs": -58.2,
+   "szczyt_dbfs": -34.0
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "wibracja telefonu (ekran sie rozswietla)",
+   "plik": "S1_telefon_wibracja.mp3",
+   "ujecie": "UJ7-04",
+   "moment_w_klipie_s": 0.2,
+   "start_s": 21.1,
+   "koniec_s": 23.1,
+   "lufs": -36.0,
+   "szczyt_dbfs": -33.9
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-003",
+   "postac": "MARTA",
+   "sposob": "w kadrze",
+   "tekst_scenariusza": "Hej. Co tam?",
+   "plik": "089_1795800187_ALav1qmrEMc9xwPdiETi.mp3",
+   "wyciecie_poczatku_s": 0.0,
+   "tempo": 1.0,
+   "ujecie": "UJ7-05",
+   "start_pliku_s": 25.78,
+   "mowa_od_s": 25.9,
+   "mowa_do_s": 27.64,
+   "mowa_netto_s": 1.74,
+   "poczatek_mowy_w_pliku_po_wycieciu_s": 0.12,
+   "okno_karty_w_klipie": [
+    1.5,
+    3.36
+   ],
+   "okno_karty_w_scenie": [
+    25.9,
+    27.76
+   ],
+   "roznica_konca_s": -0.12,
+   "lufs": -26.0,
+   "szczyt_dbfs": -12.2
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-004",
+   "postac": "KAROLINA",
+   "sposob": "przez telefon",
+   "tekst_scenariusza": "Mamo, byliśmy z Michałem na tej wystawie o której mówiłam.",
+   "plik": "091_1795800193_B6YCwMNVFJy3ntNMuodw.mp3",
+   "wyciecie_poczatku_s": 0.0,
+   "tempo": 1.0,
+   "ujecie": "UJ7-06",
+   "start_pliku_s": 28.58,
+   "mowa_od_s": 28.7,
+   "mowa_do_s": 31.9,
+   "mowa_netto_s": 3.2,
+   "poczatek_mowy_w_pliku_po_wycieciu_s": 0.12,
+   "okno_karty_w_klipie": [
+    1.5,
+    4.97
+   ],
+   "okno_karty_w_scenie": [
+    28.7,
+    32.17
+   ],
+   "roznica_konca_s": -0.27,
+   "lufs": -28.0,
+   "szczyt_dbfs": -14.0
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-005",
+   "postac": "MARTA",
+   "sposob": "w kadrze",
+   "tekst_scenariusza": "Tej w Zachęcie?",
+   "plik": "079_1795800169_DUj0AFdoXlBRDl2S1HU8.mp3",
+   "wyciecie_poczatku_s": 0.0,
+   "tempo": 1.0,
+   "ujecie": "UJ7-07",
+   "start_pliku_s": 33.04,
+   "mowa_od_s": 33.1,
+   "mowa_do_s": 34.28,
+   "mowa_netto_s": 1.18,
+   "poczatek_mowy_w_pliku_po_wycieciu_s": 0.06,
+   "okno_karty_w_klipie": [
+    1.5,
+    2.78
+   ],
+   "okno_karty_w_scenie": [
+    33.1,
+    34.38
+   ],
+   "roznica_konca_s": -0.1,
+   "lufs": -26.0,
+   "szczyt_dbfs": -10.5
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-006",
+   "postac": "KAROLINA",
+   "sposob": "przez telefon",
+   "tekst_scenariusza": "Tak. I jest jeden obraz, ten wielki z wodospadem, i Michał powiedział, że mu przypomina tatę.",
+   "plik": "081_1795800170_sxfHPfG3njPSF8gdpicQ.mp3",
+   "wyciecie_poczatku_s": 0.0,
+   "tempo": 1.0,
+   "ujecie": "UJ7-08",
+   "start_pliku_s": 35.26,
+   "mowa_od_s": 35.3,
+   "mowa_do_s": 41.24,
+   "mowa_netto_s": 5.94,
+   "poczatek_mowy_w_pliku_po_wycieciu_s": 0.04,
+   "okno_karty_w_klipie": [
+    1.5,
+    7.52
+   ],
+   "okno_karty_w_scenie": [
+    35.3,
+    41.32
+   ],
+   "roznica_konca_s": -0.08,
+   "lufs": -28.0,
+   "szczyt_dbfs": -11.7
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-007",
+   "postac": "MARTA",
+   "sposob": "w kadrze",
+   "tekst_scenariusza": "I co? Przypomina?",
+   "plik": "093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3",
+   "wyciecie_poczatku_s": 0.0,
+   "tempo": 1.0,
+   "ujecie": "UJ7-09/10",
+   "start_pliku_s": 45.22,
+   "mowa_od_s": 45.3,
+   "mowa_do_s": 47.02,
+   "mowa_netto_s": 1.72,
+   "poczatek_mowy_w_pliku_po_wycieciu_s": 0.08,
+   "okno_karty_w_klipie": [
+    4.5,
+    6.3
+   ],
+   "okno_karty_w_scenie": [
+    45.3,
+    47.1
+   ],
+   "roznica_konca_s": -0.08,
+   "lufs": -26.0,
+   "szczyt_dbfs": -12.8
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-008",
+   "postac": "KAROLINA",
+   "sposob": "przez telefon",
+   "tekst_scenariusza": "Nie wiem. Może trochę. Mamo -- wszystko dobrze?",
+   "plik": "092_1795800193_u4glfqDuN9gkcoGVnWwf.mp3",
+   "wyciecie_poczatku_s": 0.46,
+   "tempo": 1.0,
+   "ujecie": "UJ7-11",
+   "start_pliku_s": 48.0,
+   "mowa_od_s": 48.0,
+   "mowa_do_s": 52.26,
+   "mowa_netto_s": 4.26,
+   "poczatek_mowy_w_pliku_po_wycieciu_s": 0.0,
+   "okno_karty_w_klipie": [
+    1.5,
+    6.27
+   ],
+   "okno_karty_w_scenie": [
+    48.0,
+    52.77
+   ],
+   "roznica_konca_s": -0.51,
+   "lufs": -28.0,
+   "szczyt_dbfs": -10.6
+  },
+  {
+   "rodzaj": "kwestia",
+   "id": "E01-S05-009",
+   "postac": "MARTA",
+   "sposob": "w kadrze",
+   "tekst_scenariusza": "Tak. Idź oglądać wystawę. Dobranoc kochanie.",
+   "plik": "084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3",
+   "wyciecie_poczatku_s": 0.0,
+   "tempo": 1.0,
+   "ujecie": "UJ7-12",
+   "start_pliku_s": 53.14,
+   "mowa_od_s": 53.2,
+   "mowa_do_s": 57.2,
+   "mowa_netto_s": 4.0,
+   "poczatek_mowy_w_pliku_po_wycieciu_s": 0.06,
+   "okno_karty_w_klipie": [
+    1.5,
+    5.54
+   ],
+   "okno_karty_w_scenie": [
+    53.2,
+    57.24
+   ],
+   "roznica_konca_s": -0.04,
+   "lufs": -26.0,
+   "szczyt_dbfs": -12.8
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "sluzbowy telefon odlozony na blat",
+   "plik": "S5_zeszyt_na_blat_v2.mp3",
+   "ujecie": "UJ7-14",
+   "moment_w_klipie_s": 0.8,
+   "start_s": 64.5,
+   "koniec_s": 65.12,
+   "lufs": -62.2,
+   "szczyt_dbfs": -38.0
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "stukniecia kciukow (SMS do Agi)",
+   "plik": "syn:kciuki (lokalnie, ffmpeg)",
+   "ujecie": "UJ7-14",
+   "moment_w_klipie_s": 2.2,
+   "start_s": 65.9,
+   "koniec_s": 67.9,
+   "lufs": -66.3,
+   "szczyt_dbfs": -40.0
+  },
+  {
+   "rodzaj": "efekt",
+   "opis": "klawisze - powrot do pracy",
+   "plik": "S2_tlo_biuro_bez_buczenia.mp3",
+   "ujecie": "UJ7-15",
+   "moment_w_klipie_s": 3.5,
+   "start_s": 72.2,
+   "koniec_s": 73.7,
+   "lufs": -47.1,
+   "szczyt_dbfs": -23.9
+  }
+ ]
+}
