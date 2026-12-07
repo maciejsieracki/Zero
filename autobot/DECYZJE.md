@@ -355,3 +355,16 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   ostatniej (rampa 0,5 s). Pełna głośność = poziom muzyki bez dialogu z dotychczasowego miksu. Do sprostowania jednym
   zdaniem (np. jeśli „połowa” ma znaczyć „o połowę ciszej na ucho”, czyli ok. −10 dB).
 - Wykonanie: poprawione podglądy scen 2 i 5, opis muzyki i biblia zasad miksu — przez subagenta.
+
+## ECHO-166 (2026-12-07) — Odpowiedzi o muzykę Q07–Q12
+
+- Cytat: „Q07a, Q08a, Q09b, Q10a, Q11b, Q12 - na razie używamy ElevenLabs, później będziemy się tym martwić.”
+  - Q07 = A: muzyka w scenach przeszłości 5, 7, 10, 13 (TM-02).
+  - Q08 = A: motyw przeszłości na fortepian.
+  - Q09 = B: scena 16 — beep monitora + bardzo ciche smyczki (TM-03, faktura).
+  - Q10 = A: koniec Zero Day — muzyka gaśnie, dwa ostatnie kadry w ciszy (TM-04 poza E01).
+  - Q11 = B: krótki dżingiel telewizyjny we wstawkach T−10 i T−7.
+  - Q12: na razie ElevenLabs; licencja (plan Creator wyklucza film/TV) do rozwiązania później — wpis w rejestrze
+    ryzyk; przed publikacją odcinka obowiązkowy powrót do tematu.
+- ODCZYT ORKIESTRATORA: Q09 B i Q11 B = zgoda na wygenerowanie wersji roboczych (scena 16 smyczki, 2 dżingle) z
+  kredytów planu ElevenLabs, limit 3 000 kredytów. Do sprostowania jednym zdaniem.
