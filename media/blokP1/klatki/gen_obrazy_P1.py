@@ -78,7 +78,7 @@ J = {
    'office of the third image out of focus (window straight ahead, bookshelves on the right). ' + DAB + 'He stands in the '
    'middle of the doorway facing the camera, seen from the waist up, eyebrows slightly raised, a white coffee mug in his '
    'LEFT hand at chest height, his RIGHT arm relaxed down. EXACTLY ONE person. Nobody in the corridor. ' + ANIME),
- 'UJ3-08_start': (['klatki/'], ['klatki/UJ3-06-07_koniec_v2.jpg', 'referencje/VERA_P1_24_plecak.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg', M + 'M03_UW_KORYTARZ_WYDZIALU_widok_E.jpg'], '1708x960',
+ 'UJ3-08_start': (['klatki/'], ['klatki/UJ3-06-07_koniec_v3.jpg', 'referencje/VERA_P1_24_plecak.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg', M + 'M03_UW_KORYTARZ_WYDZIALU_widok_E.jpg'], '1708x960',
    'Medium two-shot from the side in the university corridor of the fourth image, camera at chest height, static. The '
    'door wall runs along the RIGHT part of the frame, seen at about 45 degrees; the corridor windows with daylight are on '
    'the LEFT side behind Vera. In the door wall there is ONE narrow single door frame (one door wide, about 90 cm, the same '
@@ -87,7 +87,7 @@ J = {
    'leaf in the corridor, NO second door, NO second leaf, NO second door frame, NO cork board, NO notice board, NO other '
    'door anywhere near: around the door frame only a plain painted corridor wall. Through the narrow doorway: the bright '
    'office interior out of focus (bookshelves, window light). ' + DAB + 'He stands ON the threshold, inside the door frame, '
-   'turned three-quarter to the LEFT towards Vera, a white coffee mug in his LEFT hand at chest height, his RIGHT arm relaxed '
+   'turned three-quarter to the LEFT towards Vera, a white coffee mug in his RIGHT hand at chest height, his LEFT arm relaxed '
    'down, not touching the door. Vera (second image: tall slim young woman, long straight platinum-blonde hair, grey-olive '
    'sweater, dark trousers, a LARGE dark backpack on BOTH shoulders) stands in the corridor in the LEFT half of the frame, '
    'about 1.2 m from him, facing RIGHT, upright, a folded paper map in her lowered LEFT hand. Both seen from the knees up, '
