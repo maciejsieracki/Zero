@@ -243,6 +243,31 @@ clips = [
   'opiekunem naukowym?} with one small gesture of her RIGHT hand at the words "Departament wirusologii"; natural short '
   'pauses inside. Dabrowski listens, mouth closed. 10.3-12.0 s Vera finishes and waits; he looks at her. Vera does not '
   'enter the office; he does not drink. ' + LIP + PHYS + 'EXACTLY TWO people, each appears ONCE, nobody close to the camera.'},
+ {'id': 'UJ3-16_v2', 'duration_s': 9, 'speaks': True, 'first_frame': K + 'UJ3-16_start_v2.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that office, camera, framing, furniture, light and both '
+  'people in their places for the whole clip. ' + STATIC + ROOM + VERA_NB + DAB + 'THE WOODEN GUEST CHAIR (very important): Vera sits on it for the WHOLE clip; the chair stays in the frame, complete and in the same place, it never disappears, never moves by itself, never passes through the desk. Vera never stands up. ' +
+  'Vera SITS on the wooden guest chair on the LEFT, facing RIGHT, the backpack on the floor beside her; Dabrowski STANDS '
+  'on the RIGHT behind the desk, facing LEFT. Nobody walks. Second by second: 0-1.3 s they look at each other. Speaking '
+  'window 1.50 to 7.40: Vera, sitting, modest and quiet, slightly shy in front of the professor, eyes lowered now and then, '
+  'says in Polish {Uczyłam się rok przed przyjazdem. Słowniki, kursy. Wiedziałam, że tu jadę.} softly, not firmly. '
+  'Dabrowski listens, mouth closed, he puts his hands on the desk top. 7.5-9.0 s silence. ' + LIP + PHYS +
+  'EXACTLY TWO people, each appears ONCE.'},
+ {'id': 'UJ3-18_v2', 'duration_s': 6, 'speaks': True, 'first_frame': K + 'UJ3-18_start_v2.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that office, camera, framing, furniture and light for the '
+  'whole clip. ' + STATIC + DAB + 'THE WOODEN GUEST CHAIR (very important): Vera sits on it for the WHOLE clip; the chair stays in the frame, complete and in the same place, it never disappears, never moves by itself, never passes through the desk. Vera never stands up. ' +
+  'In the foreground Vera sits on the guest chair seen from behind, still, listening; the backpack stays on the floor. '
+  'Dabrowski stands behind the desk in front of the window. Second by second: 0-1.3 s he stands. Speaking window 1.50 to '
+  '3.47: calm and decided, like a professor to his PhD student, he says in Polish {W takim razie — zaczynamy.} 3.6-4.4 s '
+  'with his RIGHT hand he pulls the green chair out from the desk. 4.4-5.4 s he sits down on it. 5.4-6.0 s he pulls '
+  'himself closer to the desk. Vera does not speak. The green chair never passes through the desk. ' + LIP + PHYS +
+  'EXACTLY TWO people, each appears ONCE.'},
+ {'id': 'UJ3-19_v2', 'duration_s': 6, 'first_frame': K + 'UJ3-19_start_v2.jpg', 'last_frame': K + 'UJ3-19_koniec.jpg',
+  'body': 'The first frame and the last frame are given as images: keep EXACTLY that office, camera, framing, furniture and '
+  'light; the clip must end exactly on the last frame. ' + STATIC + ROOM + VERA_NB + DAB + 'THE WOODEN GUEST CHAIR (very important): Vera sits on it for the WHOLE clip; the chair stays in the frame, complete and in the same place, it never disappears, never moves by itself, never passes through the desk. Vera never stands up. ' +
+  'Both are ALREADY sitting: Vera on the guest chair on the LEFT, Dabrowski on the green chair on the RIGHT; he looks at '
+  'her, mouth closed. Second by second: 0-1.0 s stillness. 1.0-3.5 s Vera, still sitting, leans to the left and takes a '
+  'notebook out of the top pocket of the backpack on the floor. 3.5-4.5 s she straightens up and puts the notebook on the '
+  'desk in front of her. 4.5-6.0 s she looks at Dabrowski. Nobody speaks. ' + PHYS + 'EXACTLY TWO people, each appears ONCE.'},
  {'id': 'UJ3-18', 'duration_s': 6, 'speaks': True,
   'images': [P + 'DABROWSKI_P1_30_3_4_lewo.jpg', R + 'M04_gabinet_K1_od_drzwi.jpg'],
   'body': 'Medium wide shot of DABROWSKI ALONE behind his desk (camera K1 from the door side, wider than before so the '
