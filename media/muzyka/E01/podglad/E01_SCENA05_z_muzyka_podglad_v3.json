@@ -1,0 +1,95 @@
+{
+ "zasada": "ECHO-173: 50% (-6,02 dB wzgl. dotychczasowej pelnej -12,7 dB) do pierwszej kwestii, 30% (-10,46 dB) od poczatku pierwszej do konca ostatniej, 50% po ostatniej; rampy 0,5 s",
+ "scena": "media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v2.mp4",
+ "muzyka": "media/muzyka/E01/E01_M_scena05_TM02w1_przeszlosc_v1_amoll.mp3",
+ "podglad": "media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v3.mp4",
+ "czestotliwosc_Hz": 48000,
+ "dlugosc_s": 98.304,
+ "kwestie": {
+  "pierwsza_start_s": 6.005,
+  "ostatnia_koniec_s": 84.517,
+  "zrodlo": "media/blokP1/montaz/S5_v2_kontrola.json: pliki kwestii zlokalizowane korelacja w sciezce v2, mowa = obwiednia RMS 10 ms, prog -35 dB. Pierwsza VERA E01-P1-001, ostatnia DABROWSKI E01-P1-013. Doklejka frazy jak w v2 (0,275 s po koncu ostatniej kwestii)."
+ },
+ "obwiednia": {
+  "pelna_dB_wzgledem_pliku_muzyki": null,
+  "srodek_dB": -23.16,
+  "fade_in_s": [
+   0,
+   2.0
+  ],
+  "rampa_w_dol_s": [
+   5.505,
+   6.005
+  ],
+  "rampa_w_gore_s": [
+   84.517,
+   85.017
+  ],
+  "fade_out_s": [
+   96.304,
+   98.304
+  ],
+  "doklejka": {
+   "zrodlo_od_s": 1.0,
+   "scena_od_s": 84.792,
+   "dlugosc_s": 13.51,
+   "opis": "fragment tego samego utworu sumowany z wybrzmieniem oryginalu; zaczyna sie od ciszy przed fraza"
+  },
+  "poziom_50proc_dB_wzgledem_pliku_muzyki": -18.72
+ },
+ "poziomy_muzyki_krotkoterminowe": {
+  "przed_pierwsza": {
+   "okno_s": [
+    2.0,
+    5.505
+   ],
+   "muzyka_S_LUFS_mediana": -34.1,
+   "okien_3s": 5
+  },
+  "srodek": {
+   "okno_s": [
+    6.005,
+    84.517
+   ],
+   "muzyka_S_LUFS_mediana": -40.3,
+   "okien_3s": 755,
+   "ta_sama_muzyka_przy_50proc_S_LUFS_mediana": -35.9,
+   "roznica_50_vs_30_dB": 4.4
+  },
+  "po_ostatniej": {
+   "okno_s": [
+    85.017,
+    96.304
+   ],
+   "muzyka_S_LUFS_mediana": -32.8,
+   "okien_3s": 83
+  }
+ },
+ "wzmocnienie_muzyki_odczytane_z_podgladu_dB": {
+  "przed_pierwsza": -18.85,
+  "srodek": -23.19,
+  "po_ostatniej": -18.73
+ },
+ "roznica_odczytana_dB": {
+  "przed_minus_srodek": 4.34,
+  "po_minus_srodek": 4.46
+ },
+ "dialog_wzgledem_pliku_sceny": {
+  "przesuniecie_probek": 0,
+  "przesuniecie_ms": 0.0,
+  "korelacja": 0.9909,
+  "okno_s": [
+   6.005,
+   84.517
+  ]
+ },
+ "calosc": {
+  "zintegrowana_LUFS": -21.9,
+  "true_peak_dBTP": -2.8,
+  "rozmiar_MB": 10.54
+ },
+ "oczekiwane": {
+  "roznica_50_vs_30_dB": 4.44,
+  "tolerancja_dB": 0.2
+ }
+}

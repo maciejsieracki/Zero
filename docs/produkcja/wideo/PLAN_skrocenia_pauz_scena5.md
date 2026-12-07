@@ -68,8 +68,10 @@ Długość sceny: 134,0 s → ok. 98,3 s (19 tych samych klipów, inne punkty in
   rozłożony ciągle na nowej osi — bez dziur w miejscach cięć. Efekty wypadające poza nowy zakres klipu: brak
   (wszystkie zostają w przyciętych klipach; zamknięcie drzwi 2,4 s i kubek 3,3 s w UJ3-10 mieszczą się w 0–5,0 s).
 - Napis „WARSAW. 40 YEARS AGO” 0,5–4,5 s bez zmian (`narzedzia/napis_czasu.sh`).
-- Muzyka: ponowny miks 100/50/100 (ECHO-165, `miks_muzyka_pod_scene.py`) do nowych czasów pierwszej i ostatniej
-  kwestii, doklejka frazy tak jak w v2 (ok. 0,28 s po końcu ostatniej kwestii).
+- Muzyka: ponowny miks do nowych czasów pierwszej i ostatniej kwestii, doklejka frazy tak jak w v2 (0,275 s po końcu
+  ostatniej kwestii). Poziomy wg ECHO-173 (zmiana w trakcie tematu, zastępuje 100/50/100 z ECHO-165): 50% / 30% / 50%
+  dotychczasowej pełnej głośności (−18,72 / −23,16 / −18,72 dB wzgl. pliku muzyki); nakładka
+  `media/blokP1/montaz/miks_muzyka_S5_v3.py` na `miks_muzyka_pod_scene.py` (pomiar i kontrola bez zmian).
 
 ## 4. Wyniki (wersje nowe; stare pliki bez zmian)
 
@@ -86,3 +88,30 @@ Długość sceny: 134,0 s → ok. 98,3 s (19 tych samych klipów, inne punkty in
 - **L3, wnętrze UJ3-06/07.** Po otwarciu drzwi Dąbrowski stoi ok. 3,3 s w milczeniu (scenariusz: „Przez sekundę”).
   Skrócenie wymagałoby cięcia w środku statycznego ujęcia (przeskok obrazu) albo nowego klipu (10 s ≈ 0,68 USD).
   Nie jest to luka między pytaniem a odpowiedzią — zostawiam; do decyzji właściciela.
+
+## 6. Wykonanie i pomiar na gotowym pliku v2 (2026-12-07)
+
+Pomiar w audio pliku `E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v2.mp4` (98,29 s), szczegóły: `media/blokP1/montaz/S5_v2_kontrola.json`.
+
+| Luka | v1 [s] | v2 [s] | Wynik |
+|---|---|---|---|
+| L1 Vera → Studentka | 4,91 | 1,243 | > 1 s, cytat (sek. 2) |
+| L2 Studentka → Vera | 3,13 | 0,797 | OK |
+| L3 Vera → Dąbrowski (drzwi) | 14,94 | 14,440 | cytat |
+| L4 Dąbrowski → Vera | 5,79 | 0,832 | OK |
+| L5 Vera → Dąbrowski | 2,82 | 0,903 | OK |
+| L6 wejście do gabinetu | 10,57 | 8,987 | cytat |
+| L7 Dąbrowski → Vera | 4,15 | 0,775 | OK |
+| L8 Vera → Dąbrowski | 3,49 | 0,781 | OK |
+| L9 Dąbrowski → Vera | 4,03 | 0,780 | OK |
+| L10 Vera → Dąbrowski | 4,17 | 0,837 | OK |
+| L11 Dąbrowski → Vera | 3,52 | 0,770 | OK |
+| L12 Vera → Dąbrowski (kiwnięcie) | 8,66 | 3,327 | cytat |
+
+- Kwestie: długość mowy każdej z 13 kwestii w v2 = v1 (co do 10 ms) — żadna nie ucięta.
+- Synchronizacja: sekwencja klatek każdej kwestii v2 vs v1 — najlepsze dopasowanie 0 klatek dla 13/13; położenie
+  dźwięku względem v1 ±0,4 ms; łączny błąd maks. 0,73 ms (próg 40 ms) — PASS.
+- Tło: v1 miał dziurę na granicy korytarz/gabinet (−90 dBFS w 60,0 s, dwa wyciszenia stykały się); w v2 przenikanie
+  1 s — minimum RMS (50 ms) w całej scenie −58,8 dBFS.
+- Muzyka v3 (50/30/50): odczytane z pliku wzmocnienia −18,85 / −23,19 / −18,73 dB; różnica 50→30: 4,4 dB (LUFS
+  krótkoterminowe), 4,34 / 4,46 dB (regresja) — oczekiwane 4,4 ± 0,2; dialog względem pliku sceny przesunięcie 0 próbek.
