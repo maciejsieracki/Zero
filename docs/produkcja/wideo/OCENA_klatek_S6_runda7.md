@@ -31,3 +31,11 @@ ref_v6, **01_v4 (do łatki)**, 02_v6, 03_v3, 04_v3, 05_v4, 06_v3, 07_v4, 08_v6, 
 ## Do `odrzucone/`
 
 ref_v2–v5, 01_v2, 01_v3, 02_v3–v5, 03_v4, 07_v3, 08_v3–v5, 09-10_v4–v7, 11_v3, 11_v4.
+
+## Dopełnienie: 01_v5
+
+Porównałem `UJ7-01_start_v5` z `odrzucone/UJ7-01_start_v4`. Jedyna zmiana to obszar x 1630–1707, y 619–821; poza nim różnica wynosi 0/255. Na krześle za szklanymi drzwiami siedzi teraz ciemnowłosy operator w szarym swetrze, widziany od tyłu. Jest przyciemniony i zmiękczony jak sąsiedni mężczyzna z telefonem za tą samą szybą. Nie widać szwu, skala zgadza się z odległością i nie przypomina on Tomka ani Marty. Na klatce wolne jest tylko ustalone biurko obok Marty. **Werdykt: 01_v5 OK.**
+
+W `media/scena5/klatki/` (poza `odrzucone/`) leży dokładnie 15 plików jpg finalnego zestawu, z 01_v5 w miejsce 01_v4. Arkusz `S6_klatki_FINAL_v2_do_akceptacji.jpg` pokazuje te same wersje i na kafelku 2 widać operatora za szybą.
+
+**Werdykt końcowy zestawu:** GOAL jest spełniony na 15 z 15 klatek: 11 OK i 3 OK-Z-UWAGĄ (03, 11, 15) bez wpływu na GOAL; 04 i 14 to detale blatu. Zestaw jest gotowy do akceptacji właściciela.
