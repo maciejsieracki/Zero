@@ -475,3 +475,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   dialogu (przejścia, chodzenie, pukanie, wejście, składanie mapy, odejście, kiwnięcie głową) mają długość jak w v1.
 - Błąd wykonania v2: skrócone L3, L6, L12 i ucięte odejście Very po rozmowie ze studentką (składanie mapy). v2
   odrzucona; poprawka jako v3 (ten sam temat, runda 2). Ocena v2 przerwana.
+
+## ECHO-177 (2026-12-07) — Q20 i Q21
+
+- Cytat: „Q20a, Q21a”.
+- Q20 = A: druga runda poprawek referencji sali PSE (4 nieudane + zapełnienie widoków N/E/S/W wg ECHO-175),
+  nowy limit 1,00 USD.
+- Q21 = A: dwie dłuższe przerwy w scenie 5 (pierwsza odpowiedź studentki, milczenie po otwarciu drzwi) zostają
+  jak w oryginale — zgodne z ECHO-176.
