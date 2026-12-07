@@ -126,6 +126,20 @@ J = {
    'Changes for Vera only: she now SITS on the wooden guest chair, pulled out a little from the desk, facing RIGHT towards '
    'Dabrowski; she no longer wears the backpack - the dark navy backpack stands on the floor to the LEFT of her chair with the '
    'folded map lying on top of it; a closed notebook lies on the desk in front of her. EXACTLY TWO people, each once. ' + ANIME),
+    # ECHO-139: krzeslo goscia = drewniany fotelik Z PODLOKIETNIKAMI jak w UJ3-18
+    'UJ3-19_start_v2': (['klatki/'], ['klatki/UJ3-19_start.jpg', 'klatki/UJ3-18_start_v4.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY that office, camera, framing, light, desk, Dabrowski sitting behind the desk and Vera '
+   'standing with the backpack and the map. ONE change only: replace the wooden guest chair next to Vera with the SAME wooden '
+   'armchair as in the second image - a small wooden chair with a slatted back and TWO wooden ARMRESTS (one on each side), the '
+   'same colour and shape; it stands at the same place on the LEFT front side of the desk, pushed in close to the desk, empty. '
+   'Both armrests clearly visible. EXACTLY TWO people, each once. ' + ANIME),
+    'UJ3-19_koniec_v2': (['klatki/'], ['klatki/UJ3-19_koniec.jpg', 'klatki/UJ3-19_start_v2.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY that office, camera, framing, light, desk, Dabrowski sitting behind the desk, the backpack '
+   'on the floor with the folded map on top and the notebook on the desk. ONE change only: Vera\'s chair must be the SAME wooden '
+   'armchair as in the second image - wooden slatted back and TWO wooden ARMRESTS. The armchair is pulled out a little from the '
+   'desk; Vera SITS IN it, BETWEEN the two armrests, her hips on the seat, the left armrest at her left side and the right '
+   'armrest at her right side, both armrests clearly visible and whole, nothing passes through them; she faces RIGHT towards '
+   'Dabrowski. EXACTLY TWO people, each once. ' + ANIME),
     'UJ3-06-07_koniec_v4': (['klatki/'], ['klatki/UJ3-06-07_koniec_v3.jpg', P + 'DABROWSKI_P1_30_glowny.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY everything - camera, framing, corridor wall, the SAME door frame, the open door leaf '
    'seen edge-on at the LEFT side of the doorway, the office behind, the light, the man, his face and pose. The ONLY change: '

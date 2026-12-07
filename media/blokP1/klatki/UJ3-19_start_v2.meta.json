@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY that office, camera, framing, light, desk, Dabrowski sitting behind the desk and Vera standing with the backpack and the map. ONE change only: replace the wooden guest chair next to Vera with the SAME wooden armchair as in the second image - a small wooden chair with a slatted back and TWO wooden ARMRESTS (one on each side), the same colour and shape; it stands at the same place on the LEFT front side of the desk, pushed in close to the desk, empty. Both armrests clearly visible. EXACTLY TWO people, each once. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-19_start.jpg",
+  "klatki/UJ3-18_start_v4.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
