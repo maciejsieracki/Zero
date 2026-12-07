@@ -4,8 +4,9 @@ Data: 2026-12-07. Oceniono 15 obrazów z `media/scena5/klatki/` (S6-stanowisko_r
 Podstawa: `CHECKLISTA_klatek_scena6.md` (A, B, C, D), `INSTRUKCJA_generowania_i_weryfikacji_klatek.md` (§3, §4, §8, §9),
 `INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (§2, §3, §15, §17), `KARTY_UJEC_scena5.md` (§1, §2, §3, §4),
 referencje `MARTA_38_*`, `M02_PSE_SALA_PL_popoludnie`, `M02_PSE_SALA_PL_widok_E`, `S6_ref_sc3_marta_*`.
-`docs/produkcja/CHECKLISTY_KONTROLI_E01.md` nie istnieje — pominięta; mimikę oceniam według kart („Start”, „Sekunda po
-sekundzie” 0–1 s). Nie czytałem plików meta, logu kosztów, kontroli pierwszego przejścia ani raportu Operatora.
+Dodatkowo `docs/produkcja/CHECKLISTY_KONTROLI_E01.md` (commit 38907e2): sekcja 1 „Klatki” (K-01…K-22, w tym MIMIKA
+K-20…K-22) i sekcja GEOGRAFIA MIEJSCA (G-01…G-16) — wyniki z numerami punktów w sekcji „Odwołania do CHECKLISTY_KONTROLI_E01”
+na końcu pliku. Mimikę oceniam według kart („Start”, „Sekunda po sekundzie” 0–1 s). Nie czytałem plików meta, logu kosztów, kontroli pierwszego przejścia ani raportu Operatora.
 Każda klatka oglądana w całości i w wycinkach 1,4–3× (twarz/usta, obie dłonie, telefony, mikrofon, monitory, klawiatura,
 telebim, okna, drzwi, blat). Współrzędne w pikselach klatki 1708×960 (x od lewej, y od góry).
 
@@ -105,3 +106,44 @@ Kolejność rundy: najpierw 04 → 14; potem zbliżenia z tłem (03, 05, 07, 09-
 9. **Drzwi w prawej ścianie w 08, 13, 15.** Strona zgodna z geografią (ściana wejścia przy kamerze patrzącej na okna),
    ale drzwi wyglądają na nieprzezroczyste szare, a nie szklane z czytnikiem. Czy wymagać poprawki rodzaju drzwi w tych
    ujęciach (tło nieostre), czy wystarczy, że są zamknięte i jest ich jedne?
+
+## Odwołania do CHECKLISTY_KONTROLI_E01 (sekcje K, G, mimika)
+
+Zasada tej checklisty: każdy punkt OK albo FAIL. Poniżej FAIL dla każdej klatki z numerem punktu (opis miejsca w kadrze —
+w tabeli werdyktów wyżej). Punkty niewymienione przy klatce = OK albo nie dotyczą (np. G-05…G-07, G-10, G-12 — nikt nie
+otwiera drzwi, nikt nie chodzi; K-10 — brak drzwi do otwarcia; K-21 — jedna postać).
+
+| Klatka | FAIL (K / G / mimika) | Uwagi do punktów |
+|---|---|---|
+| S6-stanowisko_ref | K-08 (czarny smartfon bez przycisku home — w 05–12 model z przyciskiem), G-09 (telefon stacjonarny przy prawym monitorze, karta: lewy tylny róg — „Do decyzji” pkt 2) | K-13: pseudo-cyfry pod osią wykresu nieczytelne — OK z uwagą; G-15 OK |
+| UJ7-01 | K-03 (statyści ostrzy blisko lewej i prawej krawędzi), K-07 (mikrofon po stronie kamery — wg karty po prawej; zależne od „Do decyzji” pkt 1), K-15 (Marta z boku, nie „z tyłu w 3/4”) | K-04 OK (statystka za Martą bez koka i kurtki), K-12 OK (zielona mapa Polski), G-02/G-04 OK (jedne szklane drzwi, pochwyt pionowy, czytnik, zamknięte), G-08 OK (okna z prawej), G-16 OK (sala prawie pełna) |
+| UJ7-02 | K-07 (mikrofon po stronie kamery; czarny smartfon po lewej Marty przy przedniej krawędzi), G-14 (zielona płaszczyzna w szklanej ścianie z referencji `widok_E` — element, który czyta się jak drugi ekran) | K-05 OK (dwie dłonie, po 5 palców), K-17 OK, K-20 OK (spokojne słuchanie, szczęka zwarta) |
+| UJ7-03 | K-07 (mikrofon), K-12 (drugi ekran z mapą), G-08 (za Martą mapa zamiast okien), G-09/G-14 (dwa telebimy) | K-17 OK — mikrofon nie zasłania warg; K-20 OK (rzeczowa, zdecydowana przed „Daj mi pół godziny”) |
+| UJ7-04 | K-13 (litery, cyfry, logo Windows na klawiszach), K-06/K-15 (monitory między kamerą a klawiaturą — niemożliwa perspektywa, kadr niezgodny z kartą), K-07 (nieznany jasnoszary przedmiot w prawym górnym rogu) | K-14 OK (pełne 16:9), K-03 OK (brak dłoni i osoby) |
+| UJ7-05 | K-12 (druga mapa za głową), G-08 (za Martą mapa zamiast okien), G-09 (dwa telebimy), K-08 (telefon szybą na zewnątrz — UWAGA) | K-05 OK, K-07 OK (PRAWA ręka, PRAWE ucho), K-17 OK (usta odsłonięte, zamknięte), K-20 OK (ciepły półuśmiech pod „Hej. Co tam?” — miękko/ciepło), K-22 OK |
+| UJ7-06 | K-20 (brwi ściągnięte — troska zamiast zaciekawienia z karty; UWAGA, nie blokuje) | K-07 OK, K-15/K-16 OK (inny plan niż 05), G-08 OK, G-09 OK |
+| UJ7-07 | K-12, G-08, G-09 (drugi telebim), K-15 (3/4 zamiast prawie en face), K-16 (prawie ten sam kadr co UJ7-05), K-09 (brak obrotu krzesła o ok. 30° z tabeli §3) | K-07 OK, K-17 OK, K-20 OK (półuśmiech, zaciekawienie pod „Tej w Zachęcie?”) |
+| UJ7-08 | G-09 / K-07 (dwa telefony stacjonarne na biurku), K-15 (plan średni zamiast zbliżonego), K-09 (tułów z powrotem bokiem do monitorów), G-04 (drzwi w prawej ścianie nieprzezroczyste — UWAGA, „Do decyzji” pkt 9) | K-20 OK (spokojna twarz, bez reakcji „z góry”), brak łez |
+| UJ7-09-10 | G-08 / G-13 (mapa po prawej, okna po lewej — lustrzana sala), K-15 (zbliżenie 3/4 zamiast dużego zbliżenia en face), K-05 (dłoń z telefonem: widoczny jeden opuszek bez reszty palców — UWAGA) | K-17 OK, K-20 OK z uwagą (nieruchoma twarz, lekki cień troski; brak łez — oczy w powiększeniu ×2 suche), K-22 OK |
+| UJ7-11 | K-07 (brak beżowego telefonu; podejrzany drugi ciemny telefon za myszą), K-08 (telefon szybą na zewnątrz — UWAGA) | G-08 OK, G-09 OK (1 telefon stacjonarny), K-20 OK (oczy skupione) |
+| UJ7-12 | G-08 / G-13 (lustrzana sala: okna po lewej, telebim po prawej), K-14 (tło inne niż w sąsiednich klatkach z tej strony osi) | K-07 OK, K-17 OK, K-20 OK (ciepło, spokojnie przed „Dobranoc kochanie”) |
+| UJ7-13 | G-09 / K-07 (dwa telefony stacjonarne), K-07/K-08 (biały prostokąt zamiast beżowego telefonu), K-07 (czarny telefon na wysokości ramienia zamiast przy piersi — UWAGA) | K-05 OK (prawa z telefonem, lewa na kolanie, po 5 palców), K-09 OK (obrócona od monitorów), K-20 OK (neutralna, bez łez), G-02 OK (jedne drzwi, zamknięte) |
+| UJ7-14 | K-13, K-06/K-15 (jak UJ7-04), K-07 (jasnoszary przedmiot) | K-14 OK — piksele identyczne z UJ7-04 poza miejscem po telefonie (różnica tylko x 870–1152, y 247–605) |
+| UJ7-15 | K-07 (czarny telefon ekranem do góry zamiast w dół), K-08 (słuchawki bez mikrofonu — w 04/14 z mikrofonem), G-04 (drzwi nieprzezroczyste — UWAGA) | K-05 OK, G-08 OK, G-09 OK (1 telefon stacjonarny), K-20 OK (zamyślona, bez łez) |
+
+Punkty dotyczące całej sceny (nie pojedynczej klatki):
+
+| ID | Wynik | Uzasadnienie |
+|---|---|---|
+| K-01 | OK | Strój z referencji (grafitowa kurtka ze stójką, ciemna koszulka) we wszystkich klatkach; zgodny z `MARTA_38_*` i sceną 3. |
+| K-02 | OK | Brak elementów kanonu stroju wymagających widoczności z każdej strony (kok widoczny we wszystkich ujęciach). |
+| K-16 | FAIL | 05, 07, 09-10 i 12 to prawie ten sam kadr (zbliżenie 3/4 w lewo) — po poprawkach 07 (en face) i 09-10 (duże zbliżenie) ustąpi. |
+| K-18 | nie oceniono | Pochodzenie klatek i polecenia są w plikach meta, których Evaluator nie czyta przed werdyktem (reguła przeciw samooszukiwaniu). Wszystkie klatki wyglądają na czyste obrazy (bez szumu łańcucha §17). |
+| K-19 | nie oceniono | j.w. — poleceń generatora nie czytałem; do sprawdzenia przez Final Control. |
+| K-20 (zgodność karty ze scenariuszem i nagraniem) | nie oceniono w pełni | Oceniałem mimikę klatek względem kart; scenariusza i nagrań nie odsłuchiwałem (poza zakresem zlecenia). |
+| K-22 | OK | Rozmówczyni zza kadru; wzrok w lewo kadru / tuż obok obiektywu z lewej — zgodnie z kartami. |
+| G-01 | FAIL (proces) | Karty §1 opisują geografię słownie; brak planu z góry z wymiarami i pozycjami kamer. Właśnie ten brak tłumaczy błędy 03, 05, 07, 09-10, 12 (tło za Martą). |
+| G-02, G-03, G-04 | OK / UWAGA | Jedne drzwi; w 01 szklane, pochwyt pionowy przy lewej krawędzi skrzydła, czytnik, zamknięte. W 08, 13, 15 drzwi w ścianie wejścia (strona zgodna) wyglądają na nieprzezroczyste — G-04 UWAGA. |
+| G-11 | OK | Skala biurek i krzeseł względem Marty stała w klatkach z sali. |
+| G-15 | OK | Sala zgodna z `M02_PSE_SALA_PL_*` (sufit z kasetonami i korytami, rzędy konsol, szara szafa w 01). |
+| G-16 | OK | UJ7-01: zajęta większość stanowisk; wolne tylko przy Marcie. |
