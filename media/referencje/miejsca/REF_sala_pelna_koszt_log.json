@@ -124,5 +124,23 @@
   "proba": 1,
   "czas": "2026-12-07 17:08:44",
   "usd": 0.043
+ },
+ {
+  "id": "M02_PSE_SALA_PL_mapa_czerwona_v1_mapa_pomaranczowa",
+  "proba": 2,
+  "czas": "2026-12-07 17:09:41",
+  "usd": 0.043
+ },
+ {
+  "id": "M02_PSE_SALA_PL_mapa_pomaranczowa",
+  "proba": 2,
+  "czas": "2026-12-07 17:10:10",
+  "usd": 0.043
+ },
+ {
+  "id": "M02_PSE_SALA_glowny",
+  "proba": 2,
+  "czas": "2026-12-07 17:10:40",
+  "usd": 0.043
  }
 ]
