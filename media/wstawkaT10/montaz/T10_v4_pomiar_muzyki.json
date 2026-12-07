@@ -1,0 +1,42 @@
+{
+ "cel_dB": -18.8,
+ "opoznienie_probki": 0,
+ "dzingiel": {
+  "korpus": {
+   "okno_s": [
+    0.75,
+    2.0
+   ],
+   "wzmocnienie_dB": -18.88,
+   "resztka": 0.06,
+   "roznica_dB": -0.08,
+   "ok_0_5dB": true
+  },
+  "ogon": {
+   "okno_s": [
+    2.0,
+    3.6
+   ],
+   "wzmocnienie_dB": -18.92,
+   "resztka": 0.219,
+   "roznica_dB": -0.12,
+   "ok_0_5dB": true
+  },
+  "srednio": {
+   "okno_s": [
+    0.6,
+    3.6
+   ],
+   "wzmocnienie_dB": -18.88,
+   "resztka": 0.06,
+   "roznica_dB": -0.08,
+   "ok_0_5dB": true
+  }
+ },
+ "koniec_dzingla_ponad_minus60dBFS_s": 2.512,
+ "roznica_RMS_4_05_4_51_dBFS": -69.8,
+ "pierwsze_slowo_s": 5.26,
+ "mowa_RMS_dBFS": -23.1,
+ "tlo_wzgledem_mowy_dB": -20.7,
+ "glosnosc_calosci_LUFS": -23.9
+}
