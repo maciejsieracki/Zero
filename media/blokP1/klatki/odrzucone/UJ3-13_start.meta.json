@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY the same office, camera, framing, window, desk, papers and light, and Dabrowski SITTING behind the desk on the green chair, forearms on the desk. The ONLY change: his head is lifted and his eyes look to the LEFT and SLIGHTLY UPWARDS (at a woman STANDING in front of the desk), NOT down at the desk. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-13_klatka0_stara.jpg",
+  "../referencje/postacie/DABROWSKI_P1_30_3_4_lewo.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

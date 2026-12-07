@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY the same close shot, camera, framing, man, face, office background and light. Changes: (1) REMOVE the door leaf and the door handles at the RIGHT edge of the picture - there is NO door leaf, NO handle anywhere in the frame; at the right edge only the bookshelf and the plain wall. (2) The white coffee mug is in his LEFT hand (the hand on the RIGHT side of the picture), at lower chest height. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-09_start.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY the same close shot, camera, framing, window background and light, and the same man. The ONLY change: his head is lifted a little and his eyes look to the LEFT and SLIGHTLY UPWARDS, as a man SITTING at his desk looks at a woman STANDING in front of it - NOT downwards. Attentive, calm face, mouth closed. EXACTLY ONE person, no bookshelves behind him. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-15_klatka0_stara.jpg",
+  "../referencje/postacie/DABROWSKI_P1_30_3_4_lewo.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

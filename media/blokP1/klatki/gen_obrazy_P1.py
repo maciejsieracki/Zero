@@ -139,7 +139,9 @@ J = {
     'UJ3-13_start': (['klatki/'], ['klatki/UJ3-13_klatka0_stara.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY the same office, camera, framing, window, desk, papers and light, and Dabrowski SITTING '
    'behind the desk on the green chair, forearms on the desk. The ONLY change: his head is lifted and his eyes look to the '
-   'LEFT and SLIGHTLY UPWARDS (at a woman STANDING in front of the desk), NOT down at the desk. EXACTLY ONE person. ' + ANIME),
+   'LEFT and SLIGHTLY UPWARDS (at a woman STANDING in front of the desk, who is OFF-SCREEN), NOT down at the desk. '
+   'EXACTLY ONE person in the whole picture: Dabrowski. NOBODY else - no woman, no shoulder, no hair, no figure in the '
+   'foreground or at the edges of the frame. Keep the same camera distance as the first image. ' + ANIME),
  'UJ3-15_start_v2': (['klatki/'], ['klatki/UJ3-15_klatka0_stara.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY the same close shot, camera, framing, window background and light, and the same man. '
    'The ONLY change: his head is lifted a little and his eyes look to the LEFT and SLIGHTLY UPWARDS, as a man SITTING at '

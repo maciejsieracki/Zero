@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY the same office, camera, framing, light, furniture, and Vera STANDING on the LEFT in front of the desk next to the wooden guest chair (chair pushed in, empty), with the backpack and the map. The ONLY change for Dabrowski: he now SITS on the green chair BEHIND the desk on the RIGHT (the chair pulled up to the desk), forearms on the desk top, facing LEFT and looking SLIGHTLY UPWARDS at standing Vera. EXACTLY TWO people, each once. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-16_klatka0_stara.jpg",
+  "../referencje/postacie/DABROWSKI_P1_30_3_4_lewo.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

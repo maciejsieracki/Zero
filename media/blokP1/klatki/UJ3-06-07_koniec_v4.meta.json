@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY everything - camera, framing, corridor wall, the SAME door frame, the open door leaf seen edge-on at the LEFT side of the doorway, the office behind, the light, the man, his face and pose. The ONLY change: the white coffee mug is now in his LEFT hand (the hand on the RIGHT side of the picture) at chest height, and his RIGHT arm (on the LEFT side of the picture) hangs relaxed down, empty hand. NO second door, NO second leaf. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-06-07_koniec_v3.jpg",
+  "../referencje/postacie/DABROWSKI_P1_30_glowny.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

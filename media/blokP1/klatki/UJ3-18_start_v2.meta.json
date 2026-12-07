@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY the same office, camera, framing, light, furniture and Dabrowski standing behind the desk in front of the window. Add in front of the desk on the near (camera) side, LEFT of centre, the wooden guest chair (as in the third image) pushed in to the desk front, EMPTY. Next to the chair, on its LEFT side, Vera STANDS, seen from behind three-quarter, her back and the back of her head to the camera, facing Dabrowski: long straight platinum-blonde hair, grey-olive sweater, dark trousers, a LARGE dark navy backpack on BOTH shoulders, a folded paper map in her LEFT hand (as in the second image). She covers only the lower-left part of the desk front; Dabrowski stays fully visible. EXACTLY TWO people, each once. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-18_klatka0_stara.jpg",
+  "referencje/VERA_P1_24_plecak.jpg",
+  "referencje/M04_gabinet_K1_od_drzwi.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

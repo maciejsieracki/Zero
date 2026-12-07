@@ -1,0 +1,16 @@
+{
+ "prompt": "The same office door as in the first image, now seen from the side. GEOMETRY (very important): the camera stands in the corridor about 3 m to the side of the door, on the HANDLE side of the door, at chest height, looking ALONG the corridor towards the hinge side; static. The door wall runs along the RIGHT side of the frame and recedes into the depth; the corridor windows with daylight are on the LEFT behind Vera. The doorway is ONE narrow single door frame (about 90 cm), seen at an angle on the right. The door is hinged on the FAR jamb of the doorway (the jamb farther from the camera) and is OPEN INTO THE OFFICE at 90 degrees: the single leaf stands INSIDE the room, perpendicular to the door wall, attached to the far jamb; we look at its INNER FACE through the doorway - a dark wooden panel standing behind Dabrowski on the far side of the opening, with ONE lever handle near its free edge deep inside the room. Between the near jamb and the leaf a strip of the bright office (bookshelf, window light) is visible. FORBIDDEN: NO door leaf in the corridor, NO second door, NO second leaf, NO second door frame, NO cork board, NO notice board; around the door frame only a plain painted wall. Dabrowski (30, the same man as in his input image, same face): short tousled dark brown hair, a few days of stubble, an oversized brown sweatshirt, dark trousers. He stands ON the threshold inside the door frame, facing LEFT towards Vera (his LEFT side towards the camera), a white coffee mug in his LEFT hand at chest height, his RIGHT arm relaxed down, not touching the door. Vera (second image: tall slim young woman, long straight platinum-blonde hair, grey-olive sweater, dark trousers, a LARGE dark backpack on BOTH shoulders) stands in the corridor in the LEFT half of the frame, about 1.2 m in front of him, facing RIGHT, upright, a folded paper map in her lowered LEFT hand. Both seen from the knees up, nobody close to the camera. EXACTLY TWO people. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-06-07_koniec_v4.jpg",
+  "referencje/VERA_P1_24_plecak.jpg",
+  "../referencje/postacie/DABROWSKI_P1_30_3_4_lewo.jpg",
+  "../referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_widok_E.jpg"
+ ],
+ "usage": {
+  "input_images": 4,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
