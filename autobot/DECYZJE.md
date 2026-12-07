@@ -632,3 +632,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Ocena v3: PASS z uwagami, v4: PASS (obraz i mowa = v3, dżingiel v2a na −18,8 dB, bez limitera).
 - Decyzja techniczna orkiestratora (koszt 0): rampa wejścia dżingla skrócona z 0,5 s do ok. 20 ms (wynik v5),
   bo obecna przycisza pierwsze uderzenie o ok. 11 dB, a właściciel wybrał v2a po odsłuchu pełnego pliku.
+
+## ECHO-194 (2026-12-07) — T−10: pasek WHO do cięcia na zbliżenie; koniec przed obrotem głowy
+
+- Słowa właściciela: „w siedemnastej sekundzie kiedy zmienia się klatka na przybliżenie, ten pasek who posiedzenie
+  kryzysowe powinno zniknąć” oraz „na końcu [...] powinien skończyć się przed tym jak zaczyna obracać głowę w lewo.
+  Chcemy żeby zostało jak odkłada kartkę i patrzy cały czas prosto. Ale nie będziemy nic nagrywać, tylko odetniemy koniec.”
+- Zmienia ECHO-186 (pasek WHO przez całą wstawkę): pasek WHO znika na cięciu do ujęcia zbliżenia (~16,75 s).
+- Koniec wstawki ucięty po odłożeniu kartki, przed początkiem obrotu głowy w lewo. Bez nowych nagrań, koszt 0. Wynik v6 (z v5).
+- ODCZYT ORKIESTRATORA: „koń” = „koniec”.
