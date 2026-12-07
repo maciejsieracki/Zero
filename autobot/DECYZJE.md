@@ -709,3 +709,5 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Po wznowieniu: dostęp do API GPT przez bezpieczny formularz klucza (bez wklejania w czat), test na jednym obrazie,
   potem plan. Koszt/limity nowego dostawcy do potwierdzenia przed pierwszą serią (zasada zgody na generację bez zmian).
 - Otwarte do decyzji: plansza referencyjna pełnej sali, Q24 (budżet), Q25 (9 kwestii złymi głosami).
+- Dopowiedzenie właściciela: „A tylko będziemy zlecać same filmy.” ODCZYT ORKIESTRATORA: zdjęcia (klatki startowe,
+  referencje) robimy przez API GPT; płatnie zlecamy już tylko wideo (klipy z klatek), nadal za zgodą z podanym kosztem.
