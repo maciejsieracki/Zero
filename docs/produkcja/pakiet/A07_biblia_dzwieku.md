@@ -403,6 +403,18 @@ Wszystkie poziomy to **cele miksu w montazie** (nie parametry dla modelu, GD-16)
 | PM-13 | Polski glos zastepujacy angielski: poziom 0 dB, okna z tabeli kwestii `P002 sek. 4.2`; poziomy ambientu pod nim jak pod angielskim | 0 dB | [PROP]; zalezy od Q7 |
 | PM-14 | Cisza nie jest zastepowana cyfrowym zerem w srodku sceny (szwy by to ujawnily); cyfrowa cisza tylko po cieciu w czern (C3) | nie dotyczy (zasada opisowa) | [PROP]; CS-17, CS-19 |
 
+**Zmiana wlasciciela ECHO-165 (2026-12-07; zastepuje PM-04 w czesci poziomu muzyki pod dialogiem; caly serial).**
+Cytat: „pełna głośność muzyki jest na początku i na końcu sceny […] do momentu pierwszego dialogu, kiedy obniża się
+jej głośność o połowę i wznawia się pełna głośność w momencie zakończenia ostatniego dialogu. Od pierwszego dialogu
+do ostatniego głośność jest cały czas pięćdziesiąt procent. Popraw.”
+Zasada: muzyka 100% od poczatku sceny do pierwszej kwestii; od poczatku pierwszej do konca ostatniej kwestii stale 50%
+(polowa amplitudy = −6 dB wzgledem pelnej; odczyt orkiestratora, do sprostowania); po ostatniej kwestii 100% do konca
+sceny. Rampa 0,5 s konczy sie dokladnie na starcie pierwszej kwestii; powrot: rampa 0,5 s zaczyna sie dokladnie na
+koncu ostatniej. Pelna glosnosc = poziom muzyki bez dialogu z dotychczasowego miksu. Krotki fade-in na poczatku i
+fade-out na koncu sceny bez zmian; true peak < −1 dBFS. Dzwieki tla i efekty (kroki, tramwaj, smiech, telefon)
+nie sa kwestia. Narzedzie i pomiary: `media/muzyka/E01/podglad/miks_muzyka_pod_scene.py`,
+`docs/produkcja/audio/MUZYKA_E01_opis_scen.md` sek. 1 i 6.3.
+
 ---
 
 ## 12. Kontrola dzwieku po klipie (uzupelnienie procedury `P002 sek. 6`)

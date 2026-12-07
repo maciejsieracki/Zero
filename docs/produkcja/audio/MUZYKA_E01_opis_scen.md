@@ -24,7 +24,22 @@
 | PM-04 | Pod dialogiem −24 dB, bez dialogu do −14 dB; wejścia/wyjścia 1,5–3 s | A07 §11 (PROPOZYCJA) |
 | TM-02 | Jeden motyw przeszłości w 4 wariantach: każdy wolniejszy, rzadszy, smutniejszy; w ostatnim „prawie nie istnieje” | A07 §9 (`U04 L25`, `L49`) |
 
-**Poziomy w tym dokumencie (interpretacja do potwierdzenia).** „−24 dB / −14 dB” czytam jako **szczyt muzyki względem pełnej skali** (dBFS) w danym oknie. Dialog w gotowych scenach ma ok. −26 LUFS (scena 2, audio v10), więc muzyka o głośności −24 LUFS byłaby głośniejsza od mowy; szczyt −24 dBFS daje muzykę ok. 7–10 LU pod dialogiem. Tak zrobione są podglądy (sek. 6).
+**ZASADA GŁOŚNOŚCI MUZYKI W SCENIE — ECHO-165 (2026-12-07, cały serial; zastępuje PM-04 i poziomy „−24 / −14” poniżej).**
+Cytat właściciela: „pełna głośność muzyki jest na początku i na końcu sceny […] do momentu pierwszego dialogu, kiedy obniża się jej głośność o połowę i wznawia się pełna głośność w momencie zakończenia ostatniego dialogu. Od pierwszego dialogu do ostatniego głośność jest cały czas pięćdziesiąt procent. Popraw.”
+
+| Odcinek sceny | Głośność muzyki |
+|---|---|
+| od początku sceny do pierwszej kwestii | 100% (pełna = poziom muzyki bez dialogu z dotychczasowego miksu: −12,7 dB względem pliku muzyki, szczyt ok. −14 dBFS) |
+| od początku pierwszej do końca ostatniej kwestii | stale 50% = połowa amplitudy, −6,02 dB względem pełnej (odczyt orkiestratora; jeśli „połowa” ma znaczyć „o połowę ciszej na ucho”, to ok. −10 dB — do sprostowania) |
+| po ostatniej kwestii do końca sceny | 100% |
+
+- Rampa w dół 0,5 s **kończy się dokładnie** na starcie pierwszej kwestii; rampa w górę 0,5 s **zaczyna się dokładnie** na końcu ostatniej. Między nimi żadnych podniesień w pauzach.
+- Krótki fade-in na początku i fade-out na końcu sceny (2 s) bez zmian; true peak całości < −1 dBFS.
+- Kwestia = mowa postaci (także głos z telefonu). Dźwięki tła i efekty (kroki, tramwaj, śmiech, wibracja telefonu, fotel, pióro) nie są kwestią.
+- Czasy kwestii: ze zmierzonych źródeł audio sceny (JSON/skrypt montażu), potwierdzone korelacją klipu kwestii ze ścieżką pliku sceny; początek/koniec mowy = obwiednia RMS 10 ms, próg −35 dB względem maksimum klipu.
+- Narzędzie: `media/muzyka/E01/podglad/miks_muzyka_pod_scene.py` (przyjmuje `--pierwsza`, `--ostatnia`, opcjonalnie `--doklejka`); zapisuje JSON z pomiarami obok podglądu.
+
+**Poziomy w tym dokumencie (interpretacja do potwierdzenia; nieaktualne od ECHO-165 — zostawione jako historia v1).** „−24 dB / −14 dB” czytam jako **szczyt muzyki względem pełnej skali** (dBFS) w danym oknie. Dialog w gotowych scenach ma ok. −26 LUFS (scena 2, audio v10), więc muzyka o głośności −24 LUFS byłaby głośniejsza od mowy; szczyt −24 dBFS daje muzykę ok. 7–10 LU pod dialogiem. Tak zrobione są podglądy (sek. 6).
 
 **Motyw TM-02 — jedna fraza, cztery warianty (propozycja).** Fraza pięciu nut fortepianu w a-moll: **A – C – E – D – C**, niedomknięta. Fortepian (a nie skrzypce), bo czołówka już ma pojedyncze nuty fortepianu A4/B♭4 i pad a-moll — motyw przeszłości „wyrasta” z czołówki. Wybór instrumentu: DO DECYZJI WŁAŚCICIELA (A07 §9: „piano albo skrzypce solo, jedno z dwóch na cały odcinek”).
 
@@ -378,7 +393,16 @@ Wszystkie pliki: szczyt < −1 dBFS; koniec bez ucięcia (wybrzmienie i cisza); 
 | `media/muzyka/E01/podglad/E01_SCENA02_z_muzyka_podglad.mp4` (81,0 s, 9,2 MB) | TM-01 v1, przycięta do 81,04 s | szczyt muzyki −14 dBFS w 0–17,5 s i od 73,1 s; −24 dBFS w 19,5–71,1 s (rampy 2 s); fade in 2 s, fade out 79,0–81,0 s | muzyka pod dialogiem −36,7 LUFS (dialog sceny −27,0 LUFS); całość −27,6 LUFS, szczyt −7,8 dBTP |
 | `media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad.mp4` (134,0 s, 14,0 MB) | TM-02 w.1 `_v1_amoll` | −14 dBFS w 0–3,5 s i od 124 s; −24 dBFS w 5,5–122 s; fade in 2 s, fade out 132–134 s | muzyka pod dialogiem −38,1 LUFS (scena −20,9 LUFS); całość −22,2 LUFS, szczyt −2,8 dBTP |
 
-Uwaga do sceny 5: w użytej wersji muzyka wygasa już ok. 120 s, więc końcówka sceny (Vera siada, 123–134 s) jest prawie bez muzyki — przy decyzji „tak” lepiej dołożyć jedną frazę pod 123–134 s albo wybrać inną wersję. Pliki scen finalnych nie były zmieniane.
+**Podglądy v2 — zasada ECHO-165** (v1 zostają do porównania; skrypt `miks_muzyka_pod_scene.py`, pomiary w `…_podglad_v2.json` obok plików):
+
+| Plik | Kwestie (pierwsza start → ostatnia koniec) | Obwiednia muzyki | Pomiar wyniku |
+|---|---|---|---|
+| `media/muzyka/E01/podglad/E01_SCENA02_z_muzyka_podglad_v2.mp4` (81,0 s, 9,2 MB), TM-01 v1 | 19,785 s (Karolina „Skąd ty…”) → 70,641 s (Karolina „Kawa po wykładzie.”); źródło: `narzedzia/zloz_audio_scena1_pod_wideo_v10.py` + JSON v10, korelacja klipów (z atempo/filtrem jak w v10) w pliku sceny | fade in 0–2 s; 100% do 19,285; rampa 19,285–19,785; 50% do 70,641; rampa 70,641–71,141; 100%; fade out 79,04–81,04 | wzmocnienie odczytane z pliku: −12,72 / −18,75 / −12,72 dB (różnica 6,03 dB); muzyka S-LUFS (mediana): przed −28,9, środek −32,5 (ta sama przy 100%: −26,5 → 6,0 dB), po −32,8 (utwór od ok. 75,5 s sam wybrzmiewa); dialog przesunięcie 0 próbek; całość −27,0 LUFS, −7,5 dBTP |
+| `media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v2.mp4` (134,0 s, 14,0 MB), TM-02 w.1 `_v1_amoll` | 6,005 s (Vera, E01-P1-001) → 120,225 s (Dąbrowski „zaczynamy spokojnie”, E01-P1-013); źródło: `media/blokP1/montaz/S5_audio_podglad.json`, korelacja w pliku sceny (+5 ms względem JSON) | fade in 0–2 s; 100% do 5,505; rampa 5,505–6,005; 50% do 120,225; rampa 120,225–120,725; 100%; fade out 132,0–134,0; **doklejka:** fraza otwierająca tego samego utworu (od 1,0 s pliku, start z ciszy, nuta 1,25 s) wstawiona od 120,5 s sceny — fraza wchodzi 120,75 s, sumowana z wybrzmieniem oryginału (bez szwu, bez kredytów) | wzmocnienie: −12,78 / −18,74 / −12,71 dB (różnice 5,96 i 6,03 dB); S-LUFS: przed −28,1 (tylko 3,5 s), środek −36,0 (przy 100%: −29,9 → 6,1 dB), po −30,5; dialog przesunięcie 0 próbek (korelacja 0,97); całość −23,1 LUFS, −2,3 dBTP |
+
+Uwagi v2: (1) v1 miały ścieżkę przesuniętą o ok. +5 ms (219/239 próbek) względem pliku sceny — v2 są na zero. (2) Różnica „przed/środek/po” w S-LUFS zależy też od treści utworu; dokładną różnicę 6 dB potwierdza porównanie tej samej muzyki przy 100% i 50% oraz regresja (podgląd − ścieżka sceny vs plik muzyki). (3) Zintegrowana głośność sceny 5 z muzyką (−23,1) jest niższa niż bez (−21,1) przez bramkowanie względne EBU R128 (muzyka „podnosi” ciche bloki); RMS rośnie (−28,3 → −27,6 dBFS). (4) Śmiech Karoliny 73,48 s (scena 2) leży w części 100% — to efekt, nie kwestia.
+
+Uwaga do sceny 5 (v1): w użytej wersji muzyka wygasa już ok. 120 s, więc końcówka sceny (Vera siada, 123–134 s) jest prawie bez muzyki — przy decyzji „tak” lepiej dołożyć jedną frazę pod 123–134 s albo wybrać inną wersję. Pliki scen finalnych nie były zmieniane.
 
 ### 6.4 Paczka
 
