@@ -30,7 +30,7 @@ zamknięte przez cały klip.
 | UJ7-04: na ekranie telefonu napis „Karolina” (SCEN L383) | ekran podświetlony, układ połączenia przychodzącego BEZ czytelnego tekstu; imię „Karolina” nakładane w montażu na ekran (telefon nieruchomy 0–2,2 s, żeby nakładka trzymała się ekranu) — **decyzja właściciela** | AN3 R-45 / P1: generator psuje napisy; tekst tylko w montażu |
 | UJ7-14: „odblokowuje drugi telefon” — skąd się bierze, BRAK DANYCH (LK-07) | prywatny telefon leży na biurku od pierwszego ujęcia (ekranem w dół, jasne beżowe etui — PROPOZYCJA, „wyraźnie inny” wg BEAT L94); w UJ7-15 chowa go do prawej kieszeni kurtki | ECHO-103: rekwizyt bez ustalonego miejsca = pojawia się znikąd |
 | UJ7-02 „notuje” (czym: BRAK DANYCH) | wpisuje kilka słów na klawiaturze (bez nowego rekwizytu) | ECHO-103: każdy nowy rekwizyt to ryzyko ciągłości |
-| Słuchawki (SCEN L374) — nie ma ich na referencji postaci | opisane w każdym prompcie UJ7-01…03; mikrofon na pałąku po PRAWEJ stronie twarzy (z dala od kamery), żeby nie zasłaniał ust | P1/ECHO-103: rekwizyt spoza referencji opisywać w każdym prompcie; §1: pomiar ust tylko na widocznych ustach |
+| Słuchawki (SCEN L374) — nie ma ich na referencji postaci | opisane w każdym prompcie UJ7-01…03; mikrofon na pałąku po LEWEJ stronie twarzy (od strony kamery), koniec przy kąciku ust, nie zasłania ust (rozstrzygnięcie orkiestratora, runda 1 klatek) | P1/ECHO-103: rekwizyt spoza referencji opisywać w każdym prompcie; §1: pomiar ust tylko na widocznych ustach |
 | Telefon „ucho zwrócone ku kamerze” (sek. 3.1, ZAŁOŻENIE) | telefon w PRAWEJ ręce przy PRAWYM uchu, czyli po stronie dalszej od kamery — usta i policzek bliższy kamerze odsłonięte | §1 i §9: pomiar ust na zbliżeniu; dłoń z telefonem nie może zasłaniać ust |
 | Wygląd Marty wg BEAT L10 („marynarka”, sek. 3G) | strój przepisany z referencji `MARTA_38_*`: ciemnografitowa kurtka na zamek ze stójką (jak w sc. 2) | ECHO-103: strój z obrazu referencyjnego, nie ze scenariusza (RZ-10, Q-09) |
 | Dźwięk „PSE hum”, „hum serwerów i klimatyzacji” (sek. 3B) | tło sali jak w sc. 2 po poprawce: cichy gwar, wentylatory komputerów, klawiatury — BEZ buczenia; „cisza” = samo tło, bez głosów | dodatki ECHO-103: tło bez buczenia (pasmo < 200 Hz); właściciel o `S6_tlo_PSE`: „brzmiał jak transformator” |
@@ -54,7 +54,7 @@ chodzi: Marta siedzi cały czas (obrót krzesłem w UJ7-06 i UJ7-15), więc ryzy
 **Stanowisko Marty (PROPOZYCJA na podstawie sek. 3.1 planu).** Biurko w drugim rzędzie, w prawej połowie sali, przodem do
 telebimu. Patrząc z jej miejsca: przed nią dwa monitory (lewy — ogólny, prawy — wykres obciążenia bez czytelnych opisów),
 klawiatura, mysz po prawej. Na blacie po PRAWEJ od klawiatury: czarny smartfon służbowy ekranem do góry; po LEWEJ od
-klawiatury: prywatny smartfon w jasnym beżowym etui, ekranem w dół. Telefon stacjonarny stoi w lewym tylnym rogu biurka
+klawiatury: prywatny smartfon w jasnym beżowym etui, ekranem w dół. Telefon stacjonarny (jeden) stoi przy prawym monitorze, w tylnej części biurka (jak na referencji; runda 1 klatek)
 i w tej scenie NIE dzwoni i nikt go nie dotyka. Obok miejsca Marty nikt nie siedzi.
 
 **Oś akcji:** Marta zawsze w PRAWEJ połowie kadru. Przy pracy patrzy w LEWO kadru (na monitory i telebim w głębi z lewej).
@@ -146,7 +146,7 @@ melodramatyczne gesty (W-24); ruch ust poza oknem (W-20); kamera inna niż w kar
 - **Kadr:** plan średni Marty (od pasa), z przodu-lewej strony, poziomo; Marta w PRAWEJ połowie kadru, w 3/4 profilu
   patrzy w LEWO na monitory (`MARTA_38_profil_lewo` + `_3_4_lewo`); tło: okna z popołudniowym światłem i fragment
   telebimu z lewej, nieostre (`M02_PSE_SALA_PL_widok_E`). Kamera statyczna.
-- **Start:** jak koniec UJ7-01 (inny kąt); słuchawki na głowie, mikrofon po prawej stronie twarzy; prawa dłoń na myszy,
+- **Start:** jak koniec UJ7-01 (inny kąt); słuchawki na głowie, mikrofon po lewej stronie twarzy (od strony kamery), nie zasłania ust; prawa dłoń na myszy,
   lewa na blacie; wzrok na prawym monitorze.
 - **Sekunda po sekundzie:** 0–1,5 patrzy w prawy monitor; 1,5–3,0 słucha, brwi minimalnie ściągnięte; 3,0–5,5 obie dłonie
   na klawiaturze, wpisuje kilka słów (notatka), wzrok na lewym monitorze; **ok. 4,5 jedno małe kiwnięcie głową** na końcu
@@ -167,7 +167,7 @@ melodramatyczne gesty (W-24); ruch ust poza oknem (W-20); kamera inna niż w kar
 ### UJ7-03 — „Daj mi pół godziny…” i zdejmuje słuchawki (okno Marty) — klip 9 s; wycinek K 1,0–9,0 = S 12,90–20,90
 - **Kadr:** plan zbliżony (od piersi), bardziej z przodu niż UJ7-02, lekko z dołu; Marta w PRAWEJ połowie kadru, 3/4 w
   lewo (`MARTA_38_3_4_lewo`); tło: sala za nią, nieostra (`widok_E`). Kamera statyczna.
-- **Start:** słuchawki na głowie, mikrofon na pałąku po prawej stronie, przy kąciku ust (NIE zasłania ust); dłonie na
+- **Start:** słuchawki na głowie, mikrofon na pałąku po lewej stronie (od kamery), przy kąciku ust (NIE zasłania ust); dłonie na
   klawiaturze (dół kadru); wzrok na prawym monitorze.
 - **Sekunda po sekundzie:** 0–1,3 patrzy w prawy monitor, nieruchomo (0–1,0 poza montażem); 1,3 podnosi wzrok prosto przed
   siebie; **1,50–4,46 mówi** zdecydowanie, rzeczowo (brwi lekko w górę przy „pół godziny” K 1,96–2,58; pauza ok. 2,58–2,98;
@@ -393,12 +393,12 @@ melodramatyczne gesty (W-24); ruch ust poza oknem (W-20); kamera inna niż w kar
    i telebim z prawej) — w tej scenie używamy tylko `popoludnie` (UJ7-01) i `widok_E` (pozostałe), żeby nie odwrócić osi.
 2. **Stanowisko Marty z boku** (Seedream na bazie `M02_PSE_SALA_PL_widok_E` + `popoludnie`, ok. 0,04 USD): jedno biurko z
    bliska z dwoma monitorami bez czytelnego tekstu, klawiaturą, czarnym smartfonem po prawej, beżowym telefonem ekranem w dół
-   po lewej, telefonem stacjonarnym w lewym tylnym rogu, puste krzesło obrotowe; popołudniowe światło. Tło dla UJ7-02, -03,
+   po lewej, jednym telefonem stacjonarnym przy prawym monitorze, puste krzesło obrotowe; popołudniowe światło. Tło dla UJ7-02, -03,
    -05…-13, -15.
 3. **Detal blatu z góry** (Seedream, ok. 0,04 USD): klawiatura u góry, czarny smartfon (ekran ciemny), słuchawki z lewej,
    beżowy telefon ekranem w dół w lewym górnym rogu, bez telefonu stacjonarnego — pierwsza klatka UJ7-04; wariant bez
    czarnego smartfona (ok. 0,04 USD) — pierwsza klatka UJ7-14. Oba do akceptacji.
-4. **Opcjonalnie: Marta ze słuchawkami** (Seedream na bazie `MARTA_38_3_4_lewo`, ok. 0,04 USD) — mikrofon po prawej
+4. **Opcjonalnie: Marta ze słuchawkami** (Seedream na bazie `MARTA_38_3_4_lewo`, ok. 0,04 USD) — mikrofon po lewej (od kamery)
    stronie twarzy, usta odsłonięte; dla UJ7-01…03, gdyby opis słowny nie wystarczył.
 5. **Odsłuchy przed generowaniem — WYKONANE (ECHO-156, `S6_audio_os_czasu.md` sek. 3–4):** E01-S05-008 miał dodatkowe
    „Mhm.” na początku — wycięte (plik od 0,46 s, mowa netto 4,26 s); E01-S05-009 pauzy 0,60 i 0,84 s — bez pośpiechu, zgodne;

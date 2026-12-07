@@ -30,7 +30,7 @@ rozdzielczości i dodatkowo w powiększeniu: twarz/usta, dłonie, telefony, moni
 10. **Sala i światło spójne między klatkami:** te same biurka-konsole, dwa monitory na biurku, czarne krzesła obrotowe,
     okna z prawej strony sali, chłodne światło sali + ciepłe smugi popołudniowego słońca.
 11. **Stanowisko Marty spójne:** dwa monitory, klawiatura, mysz po prawej; czarny smartfon służbowy po PRAWEJ od klawiatury;
-    prywatny smartfon w beżowym etui po LEWEJ ekranem w dół; telefon stacjonarny w lewym tylnym rogu (nie dzwoni, nie świeci).
+    prywatny smartfon w beżowym etui po LEWEJ ekranem w dół; jeden telefon stacjonarny przy prawym monitorze (nie dzwoni, nie świeci).
 12. **Rekwizyty zgodne z tabelą §3** dla danego ujęcia (stan na START): nic nie pojawia się ani nie znika względem końca
     poprzedniego ujęcia.
 13. **Artefakty generatora:** zniekształcone przedmioty, zlane krawędzie, podwójne obiekty, dziwne cienie, przedmioty
@@ -52,8 +52,8 @@ rozdzielczości i dodatkowo w powiększeniu: twarz/usta, dłonie, telefony, moni
 |---|---|---|
 | S6-stanowisko_ref | biurko z bliska wg pkt A11, puste krzesło obrotowe, popołudniowe światło, telebim z zieloną mapą w głębi z lewej | czytelny tekst na monitorach, trzeci telefon, osoba |
 | UJ7-01 | plan ogólny sali od strony szklanych drzwi; Marta z tyłu w 3/4 w drugim rzędzie, prawa połowa; słuchawki na głowie; prawa dłoń na myszy; sala prawie pełna, statyści daleko; drzwi zamknięte | ktoś stoi lub idzie; mapa nie-zielona; statysta podobny do Marty |
-| UJ7-02 | plan średni (od pasa), z przodu-lewej, poziomo; Marta 3/4 profil patrzy w LEWO na monitory; słuchawki, mikrofon po PRAWEJ stronie twarzy; prawa dłoń na myszy, lewa na blacie; tło okna i fragment telebimu, nieostre | mikrofon zasłania usta; otwarte usta |
-| UJ7-03 | plan zbliżony (od piersi), bardziej z przodu, lekko z dołu; słuchawki na głowie, mikrofon przy kąciku ust po prawej (nie zasłania ust); dłonie na klawiaturze (dół kadru) | inny plan/kąt identyczny z UJ7-02 |
+| UJ7-02 | plan średni (od pasa), z przodu-lewej, poziomo; Marta 3/4 profil patrzy w LEWO na monitory; słuchawki, mikrofon po LEWEJ stronie twarzy (od kamery), nie zasłania ust; prawa dłoń na myszy, lewa na blacie; tło okna i fragment telebimu, nieostre | mikrofon zasłania usta; otwarte usta |
+| UJ7-03 | plan zbliżony (od piersi), bardziej z przodu, lekko z dołu; słuchawki na głowie, mikrofon przy kąciku ust po lewej (od kamery) (nie zasłania ust); dłonie na klawiaturze (dół kadru) | inny plan/kąt identyczny z UJ7-02 |
 | UJ7-04 | detal blatu z góry prawie pionowo; dolny brzeg klawiatury u góry; czarny smartfon na środku-prawo, EKRAN CIEMNY; słuchawki leżą z lewej; beżowy telefon ekranem w dół w lewym górnym rogu | telefon stacjonarny w kadrze; twarz/tułów; dłoń; świecący ekran |
 | UJ7-05 | zbliżenie (od ramion), 3/4, patrzy w LEWO; czarny telefon w PRAWEJ ręce przy PRAWYM uchu (dalszym od kamery) — widać dłoń i krawędź telefonu za policzkiem; usta i bliższy policzek odsłonięte; bez słuchawek na głowie | telefon w lewej ręce / przy lewym uchu; dłoń zasłania usta; słuchawki na głowie |
 | UJ7-06 | plan zbliżony (od piersi), z boku-przodu, trochę wyżej niż UJ7-05; 3/4 w lewo; telefon przy prawym uchu | telefon zmienia rękę; słuchawki na głowie |
