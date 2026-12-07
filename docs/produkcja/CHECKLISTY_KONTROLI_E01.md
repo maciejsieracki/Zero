@@ -128,7 +128,7 @@ Przed pierwszą klatką sceny wypełnij **mapę miejsca** (plan z góry) z polam
 | | **Tła i poziomy** | | | |
 | A-14 | Sprawdź, czy tło brzmi jak to miejsce (biuro, nie transformator; cichy oddział; laboratorium bez ulicy) i nie ma ciągłego buczenia. | volumedetect lowpass=200 vs highpass=200 (niskie ≥ 15 dB ciszej); silencedetect −65 dB (tło ma przerwy); odsłuch. | B-139, B-140, B-141 | ☐ OK ☐ FAIL |
 | A-15 | Sprawdź, czy przewidziane tła z inwentarza audio zostały użyte albo jest zapisana decyzja. | Inwentarz audio vs lista ścieżek w miksie. | B-146 | ☐ OK ☐ FAIL |
-| A-16 | [Próg tła ZASTĄPIONY przez A-21 / B-202 (ECHO-185/188/199): tło ≥ 27 LU pod mową; część o efektach i rozrzucie kwestii obowiązuje] Sprawdź, czy tło jest ≥ 15–20 dB poniżej kwestii, drobne efekty ≥ 20 dB poniżej mowy, a kwestie są wyrównane (rozrzut ≤ 2 LU). | ebur128/volumedetect: kwestie, tło w oknach bez mowy, efekty osobno. | B-135, B-136, B-137 | ☐ OK ☐ FAIL |
+| A-16 | [Próg tła ZASTĄPIONY przez A-21 / B-202 (ECHO-185/188/199): tło ≥ 27 LU pod mową; część o efektach i rozrzucie kwestii obowiązuje; odsyłacz: B-202] Sprawdź, czy tło jest ≥ 15–20 dB poniżej kwestii, drobne efekty ≥ 20 dB poniżej mowy, a kwestie są wyrównane (rozrzut ≤ 2 LU). | ebur128/volumedetect: kwestie, tło w oknach bez mowy, efekty osobno. | B-135, B-136, B-137, B-202 | ☐ OK ☐ FAIL |
 | A-17 | Sprawdź, czy plik ma strumień audio i dźwięk w każdym ujęciu (> −60 dB). | ffprobe + volumedetect w oknie każdego ujęcia. | B-138 | ☐ OK ☐ FAIL |
 
 ## 4. Montaż i plik dla właściciela (oraz proces)
@@ -193,7 +193,7 @@ Dopisane 2026-12-07 (ZERO-E01-PROCES-013). Obowiązują RAZEM z sekcjami 1–4 (
 | ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
 |---|---|---|---|---|
 | A-18 | Sprawdź, czy każdy plik kwestii ma głos postaci z tabeli głosów i tekst kwestii (nie cudzy plik, nie inna kwestia, dziecko nie dorosłym głosem). | `media/elevenlabs_historia/indeks.json`: voice_name i text dla każdej kwestii; 100% zgodności. | B-199 | ☐ OK ☐ FAIL |
-| A-19 | Sprawdź, czy muzyka (i dżingiel) ma względem pliku muzyki ok. −18,8 dB przed pierwszą i po ostatniej kwestii oraz ok. −23,2 dB pod dialogiem (±0,5 dB), z rampami 0,5 s na starcie 1. i końcu ostatniej kwestii. | Stem = miks − wersja bez muzyki; regresja względem pliku muzyki w oknach 0,25–0,5 s; różnica przed−pod 4,3–4,6 dB. | B-200 | ☐ OK ☐ FAIL |
+| A-19 | Sprawdź, czy muzyka (i dżingiel) ma względem pliku muzyki ok. −18,8 dB przed pierwszą i po ostatniej kwestii oraz ok. −23,2 dB pod dialogiem (±0,5 dB), z rampami 0,5 s na starcie 1. i końcu ostatniej kwestii. Wyjątki: patrz A-27. | Stem = miks − wersja bez muzyki; regresja względem pliku muzyki w oknach 0,25–0,5 s; różnica przed−pod 4,3–4,6 dB. | B-200 | ☐ OK ☐ FAIL |
 | A-20 | Sprawdź, czy rampa wejścia jest liczona od faktycznego początku dźwięku (pierwsza próbka > −60 dBFS): 0,5 s dla muzyki tła, ok. 20 ms dla dżingla z uderzeniem, bez skoku i bez trzasku. | Pierwsze 0,25 s stemu dżingla ≤ 1 dB pod korpusem; muzyka bez skoku > 6 dB w 50 ms; pierwsze próbki ~0. | B-201 | ☐ OK ☐ FAIL |
 | A-21 | Sprawdź, czy tło (ambient, klawiatura, gwar) jest cichym szumem: mowa − tło ≥ 27 LU (wyjątek tylko zapisany w karcie/ECHO), a efekty zdarzeń zostały bez zmian. **Zastępuje próg tła z A-16.** | ebur128/RMS tła w oknach ≥ 0,5 s od mowy vs mowa; przy zmianie: regresja tło −6,0 ±0,1 dB, dialog ±0,1 dB. | B-202, B-135 | ☐ OK ☐ FAIL |
 | A-22 | Sprawdź, czy mowa sceny ma −20,5 LUFS ±1,0 LU na odcinkach mowy (wzorzec sc. 5), podniesiona przy złożeniu skryptem sceny, bez dublowania. | ebur128 na odcinkach mowy (detektor −35 dBFS); korelacja różnicy nowa−stara z maksimum na 0 próbek, cepstrum bez grzebienia. | B-203 | ☐ OK ☐ FAIL |
@@ -201,6 +201,7 @@ Dopisane 2026-12-07 (ZERO-E01-PROCES-013). Obowiązują RAZEM z sekcjami 1–4 (
 | A-24 | Sprawdź, czy charakter muzyki pasuje do każdej części sceny (miejsce, nastrój), a zmiana utworu wypada na cięciu. | Tabela części sceny vs utwór; przejście ±0,1 s od cięcia; odsłuch. | B-205 | ☐ OK ☐ FAIL |
 | A-25 | Sprawdź, czy dżingiel/sygnał ma charakter z decyzji (np. serwis TV: rytmiczne sygnały 3–4 s, bez motywów realnych stacji), wybór właściciela jest zapisany, a plik źródłowy nie przesterowuje miksu. | Opis charakteru w raporcie + ECHO z wyborem; szczyt źródła po dekodowaniu; 0 próbek ≥ 0,999 w miksie. | B-206 | ☐ OK ☐ FAIL |
 | A-26 | Sprawdź, czy w miksie nie ma limitera ani normalizacji (poziomy ustawione stałym wzmocnieniem). | Szczyt stemu = szczyt pliku + wzmocnienie (±0,2 dB); log skryptu miksu bez `alimiter`/`loudnorm`/`dynaudnorm`. | B-200, B-203, B-204 | ☐ OK ☐ FAIL |
+| A-27 | Sprawdź, czy wyjątki od wzorca muzyki są zastosowane i NIE zgłoszone jako FAIL: scena 1 — muzyka celowo cicha pod szeptem (ok. −29,5 dB wzgl. pliku, ECHO-199); scena 0 (czołówka) — bez zmian, wzorca wzgl. pliku nie stosuje się (ECHO-199). Nowy wyjątek tylko z ECHO. | Lista wyjątków z ECHO obok wyników A-19; scena z wyjątkiem mierzona względem swojego zaakceptowanego poziomu (±0,5 dB). | B-200 | ☐ OK ☐ FAIL |
 
 ### 5d. Montaż i timing
 
@@ -232,6 +233,7 @@ Dopisane 2026-12-07 (ZERO-E01-PROCES-013). Obowiązują RAZEM z sekcjami 1–4 (
 | KK-01 | Sprawdź, czy nikt nie kłania się po azjatycku (Polska — powitanie bez ukłonu), także prezenterzy i rozmówcy; w poleceniu „no bow, no head bow”. | Klatki co 0,1 s pierwszych i ostatnich 2 s każdego ujęcia z postacią zwróconą do kamery/rozmówcy: pochylenie i powrót > ok. 5% wysokości twarzy = FAIL. | B-193 | ☐ OK ☐ FAIL |
 | KK-02 | Sprawdź, czy napisy czasu retrospekcji są po angielsku („WARSAW. 40 YEARS AGO”, „WARSAW. 29 YEARS AGO”, „WARSAW. 15 YEARS AGO”, „OSLO. 12 YEARS AGO”), a polecenia dla generatora podają właściwą epokę (scena 5: ok. 40 lat przed teraźniejszością, nie „about 15 years ago”). | Klatki 0,5–4,5 s sceny (tekst znak po znaku); grep „years ago” w poleceniach. | B-152, B-180 | ☐ OK ☐ FAIL |
 | KK-03 | Sprawdź przed edycją hurtową, czy każdy plik ma przypisaną scenę i kanon, a reguła nie łamie kanonu innej sceny (np. sala Zero Day ma być pusta). | Tabela plik → scena → kanon w raporcie; liczba plików z kanonem sprzecznym z regułą = 0. | B-192 | ☐ OK ☐ FAIL |
+| KK-04 | Sprawdź, czy wyjątki zaakceptowane przez właściciela NIE są zgłaszane jako błąd ani poprawiane: uśmiech prezenterki w T−10 UJ6-02 zostaje (Q31 = A, ECHO-193/196). | Lista wyjątków z ECHO w raporcie Evaluatora; zgłoszenie wyjątku jako FAIL lub zlecenie poprawki = FAIL raportu. | B-193 | ☐ OK ☐ FAIL |
 
 ### 5g. Dostarczenie
 
@@ -252,11 +254,12 @@ Dopisane 2026-12-07 (ZERO-E01-PROCES-013). Obowiązują RAZEM z sekcjami 1–4 (
 | PR-03 | Sprawdź przed startem tematu, czy wszystkie wcześniejsze pozycje filmu (także wstawki bez numeru) są gotowe albo świadomie odłożone. | `NUMERACJA_SCEN_E01.md` + status każdej pozycji w raporcie startu. | B-220 | ☐ OK ☐ FAIL |
 | PR-04 | Sprawdź, czy płatne materiały (muzyka, głos, obraz, wideo) są tylko dla scen gotowych/w produkcji, a przed generowaniem muzyki przejrzano bibliotekę `media/muzyka/E01/`. | Lista scen zlecenia vs numeracja; lista sprawdzonych plików biblioteki w raporcie. | B-218, B-219 | ☐ OK ☐ FAIL |
 | PR-05 | Sprawdź, czy każda blokada „brak materiału/skryptu” ma w raporcie polecenie wyszukiwania i wynik (Evaluator je powtarza). | Powtórzenie wyszukiwania; znalezienie = FAIL raportu. | B-223 | ☐ OK ☐ FAIL |
+| PR-06 | Sprawdź zakres płatnych generacji: zdjęcia (klatki, referencje) tylko przez API GPT po odnowieniu limitu (ECHO-201); płatnie zlecane wyłącznie wideo, za zgodą z kosztem; od ECHO-202: audio (głosy, efekty, muzyka) dozwolone po zakończeniu i ocenie tematów PROCES-013 i UJECIA-014, a wideo i grafika wstrzymane do odwołania. Płatna generacja obrazu u innego dostawcy albo wideo/grafika przed odwołaniem = FAIL. | Log kosztów i zlecenie vs ECHO-201/202; nazwa dostawcy przy każdym obrazie. | B-218, B-219 | ☐ OK ☐ FAIL |
 
 
 ## Tabela pokrycia: pozycja rejestru → punkty checklist
 
-Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (sprawdzone skryptem: 226/226 pozycji pokrytych; B-182…B-226 dopisane w PROCES-013).
+Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (trzecia kolumna = kolumna „Punkty checklist” rejestru; zgodność obu stron, istnienie punktów i pokrycie 226/226 sprawdzone skryptem spójności w PROCES-013 runda 2; B-182…B-226 dopisane w PROCES-013).
 
 | Rejestr | Kategoria | Punkty checklist |
 |---|---|---|
@@ -441,29 +444,29 @@ Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (sprawdzone skrypte
 | B-179 | PROCES i komunikacja | M-15 |
 | B-180 | PROCES i komunikacja | K-19, KK-02 |
 | B-181 | PROCES i komunikacja | M-11 |
-| B-182 | PROCES-013: ZDJĘCIA | K-23, K-24 |
-| B-183 | PROCES-013: ZDJĘCIA | K-25 |
+| B-182 | PROCES-013: ZDJĘCIA | K-23, K-24, K-34 |
+| B-183 | PROCES-013: ZDJĘCIA | K-25, K-34 |
 | B-184 | PROCES-013: ZDJĘCIA | K-26 |
-| B-185 | PROCES-013: ZDJĘCIA | K-27 |
-| B-186 | PROCES-013: ZDJĘCIA | K-28 |
-| B-187 | PROCES-013: ZDJĘCIA | K-29 |
+| B-185 | PROCES-013: ZDJĘCIA | K-27, K-34 |
+| B-186 | PROCES-013: ZDJĘCIA | K-28, K-34 |
+| B-187 | PROCES-013: ZDJĘCIA | K-29, K-34, K-35 |
 | B-188 | PROCES-013: ZDJĘCIA | K-30 |
-| B-189 | PROCES-013: ZDJĘCIA | K-31 |
-| B-190 | PROCES-013: ZDJĘCIA | K-32 |
+| B-189 | PROCES-013: ZDJĘCIA | K-31, K-33 |
+| B-190 | PROCES-013: ZDJĘCIA | K-32, K-33 |
 | B-191 | PROCES-013: ZDJĘCIA | K-31 |
 | B-192 | PROCES-013: KULTURA-KANON | KK-03 |
-| B-193 | PROCES-013: KULTURA-KANON | KK-01 |
+| B-193 | PROCES-013: KULTURA-KANON | KK-01, KK-04 |
 | B-194 | PROCES-013: WIDEO | W-29 |
 | B-195 | PROCES-013: WIDEO | W-30 |
-| B-196 | PROCES-013: WIDEO | ECHO-183, 184; `OCENA_usta_scena5_v5.md`, `OCENA_usta_scena5_v6.md` |
-| B-197 | PROCES-013: WIDEO | ECHO-153, 180; `AUDYT_czasow_dialogow_E01.md` (sek. 0, 3, 6); `KONTROLA_czasow_T10.md`; `KONTROLA_czasow_scena6.md` |
+| B-196 | PROCES-013: WIDEO | W-31 |
+| B-197 | PROCES-013: WIDEO | W-32, T-06 |
 | B-198 | PROCES-013: WIDEO | W-33, T-06 |
 | B-199 | PROCES-013: AUDIO | A-18 |
-| B-200 | PROCES-013: AUDIO | A-19, A-26 |
+| B-200 | PROCES-013: AUDIO | A-19, A-26, A-27 |
 | B-201 | PROCES-013: AUDIO | A-20 |
-| B-202 | PROCES-013: AUDIO | A-21 |
-| B-203 | PROCES-013: AUDIO | A-22 |
-| B-204 | PROCES-013: AUDIO | ECHO-199; `OCENA_pomiaru_poziomow_E01.md` (Uwaga 2, R2.2); `OCENA_czesci_E01_v2.md` (2) |
+| B-202 | PROCES-013: AUDIO | A-21, A-16 |
+| B-203 | PROCES-013: AUDIO | A-22, A-26 |
+| B-204 | PROCES-013: AUDIO | A-23, A-26 |
 | B-205 | PROCES-013: AUDIO | A-24 |
 | B-206 | PROCES-013: AUDIO | A-25 |
 | B-207 | PROCES-013: WYMOWA | WY-01, WY-02, WY-03 |
@@ -474,11 +477,11 @@ Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (sprawdzone skrypte
 | B-212 | PROCES-013: MONTAŻ | T-05 |
 | B-213 | PROCES-013: MONTAŻ | T-07 |
 | B-214 | PROCES-013: MONTAŻ | T-08, T-10 |
-| B-215 | PROCES-013: MONTAŻ | ECHO-197; `OCENA_czesci_E01_v2.md` (4); `OCENA_wideo_T10_v3.md` (6); `OCENA_pomiaru_poziomow_E01.md` (R2.1) |
-| B-216 | PROCES-013: MONTAŻ | T-09 |
+| B-215 | PROCES-013: MONTAŻ | T-08 |
+| B-216 | PROCES-013: MONTAŻ | T-09, K-35 |
 | B-217 | PROCES-013: MONTAŻ | T-06 |
-| B-218 | PROCES-013: PROCES | PR-04 |
-| B-219 | PROCES-013: PROCES | PR-04 |
+| B-218 | PROCES-013: PROCES | PR-04, PR-06 |
+| B-219 | PROCES-013: PROCES | PR-04, PR-06 |
 | B-220 | PROCES-013: PROCES | PR-03 |
 | B-221 | PROCES-013: PROCES | PR-01 |
 | B-222 | PROCES-013: PROCES | PR-02 |

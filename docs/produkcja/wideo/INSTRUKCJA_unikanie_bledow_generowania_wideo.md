@@ -244,3 +244,5 @@ Pełne wpisy: `docs/produkcja/REJESTR_BLEDOW_E01.md` B-194…B-226; punkty kontr
 - **Wymowa:** skróty zapisane fonetycznie w polu do wklejenia (WHO = „wu-ha-o”), lista skrótów E01 w checkliście WY-02, odsłuch fragmentu przez właściciela (B-207).
 - **Montaż:** odpowiedź ≤ 1 s; NIE skracamy ujęć bez dialogu bez polecenia; cięcie przed niechcianym ruchem; pasek tylko gdzie decyzja; wyciszenie końca po ostatnim efekcie; audio = obraz ±1 ms; ciągłe pts źródeł; napisy ekranów z listy scenariusza (B-208…B-217).
 - **Dostarczenie:** części ok. 4 min na granicy scen, pełna jakość (bez limitu 25 MB; SSIM ≥ 0,999), ≤ 90 MB, nowe pliki i plansze jako `_vN`, wersje obowiązujące wg ostatniego ECHO (B-224…B-226).
+- **Wyjątki (runda 2 PROCES-013, nie zgłaszać jako błąd):** muzyka sceny 1 celowo cicha pod szeptem, czołówka sc. 0 bez zmian (ECHO-199; A-27); uśmiech prezenterki T−10 UJ6-02 zostaje (Q31 = A, ECHO-193/196; KK-04).
+- **Zakres płatnych generacji (ECHO-201, 202; PR-06):** zdjęcia tylko przez API GPT po odnowieniu limitu; audio dozwolone po zakończeniu tematów PROCES-013 i UJECIA-014; wideo i grafika wstrzymane do odwołania.

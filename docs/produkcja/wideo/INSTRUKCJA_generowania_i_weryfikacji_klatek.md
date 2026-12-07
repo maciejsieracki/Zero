@@ -166,3 +166,5 @@ Operator — przed poleceniem:
 Evaluator — dodatkowo: liczenie krzeseł/osób/rekwizytów na pełnej klatce, tabela lewo/prawo, liczba ekranów z mapą, różnica pikseli z poprzednią wersją (poza obszarem ≤ 0,5/255, przesunięcie 0 ±2 px), profile jasności łatek.
 
 Generowanie przez API GPT (ECHO-201): test na jednym obrazie i potwierdzony koszt/limit przed pierwszą serią; wejście = referencja postaci + klatka kanoniczna sceny; „generowanie do skutku” (ECHO-155) nie zwalnia z oceny — każda wersja `_vN` przechodzi Evaluatora wg sekcji 5a; nic nie nadpisujemy (stare do `odrzucone/`).
+
+Uzupełnienie (runda 2 PROCES-013): zdjęcia (klatki, referencje) wyłącznie przez API GPT; płatna generacja obrazu u innego dostawcy = FAIL; od ECHO-202 grafika i wideo wstrzymane do odwołania (punkt PR-06). Wyjątek zaakceptowany: uśmiech prezenterki T−10 UJ6-02 (Q31 = A, ECHO-193/196; KK-04) — nie zgłaszać.
