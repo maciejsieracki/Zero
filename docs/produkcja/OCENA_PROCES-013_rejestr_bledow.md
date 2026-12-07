@@ -102,3 +102,32 @@ Sekcje 5a–5h i „10 najczęstszych błędów E01” mają treść wprost: pro
 - **N6 (ECHO-201):** dopisać do K-33 lub PR-04: „zdjęcia (klatki, referencje) tylko przez API GPT; płatnie zlecane wyłącznie
   wideo, za zgodą z podanym kosztem; płatna generacja obrazu u innego dostawcy = FAIL”. ECHO-202 (audio) powstało
   po commicie, więc go nie wymagam.
+
+---
+
+## Runda 2 (commit `1881b44`) — werdykt: **PASS**
+
+Sprawdziłem poprawki własnym skryptem spójności, tym samym co w rundzie 1, oraz grepem.
+Nie opierałem się na wyniku skryptu Operatora.
+
+- **Liczby:** rejestr ma 226 wpisów B-001…B-226, bez luk i bez duplikatów. Checklista ma 154 punkty. Tabela pokrycia ma 226 wierszy.
+- **Niezgodności: 0.** Każdy punkt checklisty, który wskazuje B, ma ten punkt w kolumnie „Punkty checklist” rejestru,
+  i odwrotnie. Tabela pokrycia jest równa tej kolumnie wiersz po wierszu.
+- **N1 — poprawione.** W tabeli pokrycia są teraz punkty: B-196 → W-31, B-197 → W-32 i T-06, B-204 → A-23 i A-26, B-215 → T-08.
+- **N2 — poprawione.** Brakujące odsyłacze są dopisane w rejestrze:
+  - K-34 przy B-182, 183, 185, 186 i 187;
+  - K-35 przy B-187 i B-216;
+  - K-33 przy B-189 i B-190;
+  - A-26 przy B-203 i B-204;
+  - KK-02 przy B-152 i B-180;
+  - D-05 przy B-155.
+- **N3 — poprawione.** Dodano A-27 z wyjątkami: scena 1 ok. −29,5 dB pod szeptem, scena 0 bez wzorca. A-19 odsyła do A-27.
+  Status B-200 to teraz „sc. 2–6, T−10” z opisem wyjątków. Ten sam dopisek jest w §20.
+- **N4 — poprawione.** A-16 wymienia B-202 jawnie, a B-202 odsyła do A-16.
+- **N5 — poprawione.** Dodano KK-04: uśmiech prezenterki w T−10 UJ6-02 zostaje (Q31 = A, ECHO-193/196). Przy B-193 jest nota „Nie błąd”.
+  Ten sam dopisek jest w §10 i §20.
+- **N6 — poprawione.** Dodano PR-06: zdjęcia tylko przez API GPT, płatnie tylko wideo za zgodą (ECHO-201). Uwzględnia też ECHO-202:
+  audio dozwolone po PROCES-013 i UJECIA-014, wideo i grafika wstrzymane. Przy B-218 i B-219 dopisano PR-06.
+- **Zakres zmian w rejestrze:** porównałem wiersze kolumna po kolumnie. Zmieniły się tylko kolumny „Punkty checklist” i „Status”
+  (B-193, B-200) oraz „Źródło” (B-219). Żaden wpis nie został usunięty.
+- **Allowlista:** commit zmienia dokładnie 4 pliki z allowlisty. Nie ma sekretów. Niezacommitowanych kart UJ* nie ruszałem.
