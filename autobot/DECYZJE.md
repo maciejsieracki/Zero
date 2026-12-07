@@ -342,3 +342,16 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - Q04 = A: pytania o wstawkę T−10 po scenie 6.
   - Q05 = B: audiobook bez zmian do końca prac nad odcinkiem.
   - Q06: bez litery — dopytać. Q07–Q12 (muzyka) bez odpowiedzi.
+
+## ECHO-165 (2026-12-07) — Zasada głośności muzyki w scenie
+
+- Cytat: „pełna głośność muzyki jest na początku i na końcu sceny […] do momentu pierwszego dialogu, kiedy obniża się
+  jej głośność o połowę i wznawia się pełna głośność w momencie zakończenia ostatniego dialogu. Od pierwszego dialogu
+  do ostatniego głośność jest cały czas pięćdziesiąt procent. Popraw.”
+- Zasada (cały serial): muzyka 100% od początku sceny do pierwszej kwestii; od początku pierwszej do końca ostatniej
+  kwestii stale 50%; po ostatniej kwestii znów 100% do końca sceny.
+- ODCZYT ORKIESTRATORA: 50% = połowa amplitudy (−6 dB względem pełnej głośności muzyki w tej scenie). Ściszenie
+  kończy się dokładnie na starcie pierwszej kwestii (rampa 0,5 s przed nią), powrót zaczyna się dokładnie na końcu
+  ostatniej (rampa 0,5 s). Pełna głośność = poziom muzyki bez dialogu z dotychczasowego miksu. Do sprostowania jednym
+  zdaniem (np. jeśli „połowa” ma znaczyć „o połowę ciszej na ucho”, czyli ok. −10 dB).
+- Wykonanie: poprawione podglądy scen 2 i 5, opis muzyki i biblia zasad miksu — przez subagenta.
