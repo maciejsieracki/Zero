@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit ONLY the background people: at the unoccupied desk with two dark monitors and a desk telephone just behind the top of the empty black chair, right of the frame centre, seat a different seated control-room operator working at the monitors (headset or desk phone receiver; varied men and women of different ages, short or light-coloured or grey hair, light shirts, pale blouses, grey or beige sweaters; NOT a dark graphite zip-up jacket, NOT a dark low bun), facing those monitors, softly out of focus, his or her head and shoulders visible above the chair back. Every other chair at a desk in the background is occupied, all seated. Use the SECOND input image only as a reference for how full the room is (every chair occupied), not for composition. Keep the foreground workstation EXACTLY the same: desk, both monitors, keyboard, mouse, both smartphones, the desk landline, and the black swivel chair in front of the desk stays EMPTY (nobody on it, nobody near it). Same camera angle, framing and light. Nobody standing or walking, nobody in front of Marta or overlapping her; no one else resembles Marta. Exactly ONE big wall screen with the green map of Poland, only at the far LEFT of the frame (if visible); any glass door stays CLOSED; exactly ONE desk landline telephone on her desk next to the right monitor (if her desk is visible). No readable text, letters or numbers anywhere. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, warm late-afternoon light, the same style and colours as the FIRST image.",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/S6-stanowisko_ref_v2.jpg",
+  "../referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

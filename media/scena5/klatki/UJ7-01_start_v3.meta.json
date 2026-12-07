@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit ONLY the people. Seat a different seated control-room operator working at the monitors (headset or desk phone receiver; varied men and women of different ages, short or light-coloured or grey hair, light shirts, pale blouses, grey or beige sweaters; NOT a dark graphite zip-up jacket, NOT a dark low bun) on the EMPTY chair in the LEFT foreground (the desk with the coffee mug and papers, bottom-left corner): seen from behind, reading papers, like the grey-haired man in the bottom-left of the SECOND image. Seat another, different operator on the EMPTY chair in the RIGHT foreground (bottom right, in front of the desk with papers, left of the glass door): seen from behind, reading a paper, like the man in the bottom-right of the SECOND image. Every chair at the desks in the depth of the room is occupied, seated people only. EXACTLY ONE chair stays EMPTY: the black chair directly LEFT of Marta, in front of the two monitors and the desk telephone at her console (the absent colleague) - keep it empty and unchanged. Keep EXACTLY the same: Marta (the woman with headset and dark low bun in the middle right), the grey-haired man right of her, the room, camera, framing, the big wall screen with the green map, the windows, every desk, the glass door CLOSED. Nobody standing or walking. No one resembles Marta. No readable text. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, warm late-afternoon light, the same style and colours as the FIRST image.",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-01_start_v2.jpg",
+  "../referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

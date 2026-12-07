@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit ONLY the background people: on the EMPTY black office chair in the blurred background, just right of the man in the light-blue shirt talking on the headset (right of the frame centre, at the desk under the windows), seat a different seated control-room operator working at the monitors (headset or desk phone receiver; varied men and women of different ages, short or light-coloured or grey hair, light shirts, pale blouses, grey or beige sweaters; NOT a dark graphite zip-up jacket, NOT a dark low bun), softly out of focus. The headset and its microphone boom on Marta stay exactly as they are. Every other chair at a desk in the background is also occupied by a different seated control-room operator working at the monitors (headset or desk phone receiver; varied men and women of different ages, short or light-coloured or grey hair, light shirts, pale blouses, grey or beige sweaters; NOT a dark graphite zip-up jacket, NOT a dark low bun), seated, calmly working. Use the SECOND input image only as a reference for how full the room is (every chair occupied), not for composition. Keep EXACTLY the same as in the FIRST image: the woman in the foreground (Marta) - her face, expression, hair, clothes, pose, hands and everything she holds; her desk and every prop on it; the camera angle, framing, lens, depth of field and light. Areas that are out of focus stay equally out of focus. Nobody standing or walking, nobody in front of Marta or overlapping her; no one else resembles Marta. Exactly ONE big wall screen with the green map of Poland, only at the far LEFT of the frame (if visible); any glass door stays CLOSED; exactly ONE desk landline telephone on her desk next to the right monitor (if her desk is visible). No readable text, letters or numbers anywhere. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, warm late-afternoon light, the same style and colours as the FIRST image.",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-02_start_v3.jpg",
+  "../referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
