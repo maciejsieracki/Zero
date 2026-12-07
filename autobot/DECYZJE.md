@@ -443,3 +443,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   amplituda: 50% = −6,0 dB, 30% = −10,5 dB. Względem dotychczasowych podglądów muzyka jest więc wszędzie o 6 dB
   ciszej przed i po dialogu oraz o 4,5 dB ciszej pod dialogiem. Do sprostowania jednym zdaniem.
 - Wykonanie: ponowny miks podglądów scen 2, 3, 5 (po skróceniu pauz) i 6 — bez kosztów.
+
+## ECHO-174 (2026-12-07) — Q19: muzyka do wszystkich scen
+
+- Cytat: „Robimy muzykę do wszystkich scen.”
+- Q19 = A: generujemy muzykę do sceny 4 (szpital, Aga), ok. 1 050 kredytów ElevenLabs.
+- ODCZYT ORKIESTRATORA: „wszystkie” = każda scena, także dotąd wyłączona scena 1 (BSL-4, cisza) — zastępuje
+  wyjątek dla sceny 1 z Q18 B. Kolejność wg ECHO-169 bez zmian: teraz tylko sceny gotowe lub w produkcji (0–6);
+  scena 0 ma już muzykę czołówki. Teraz generujemy: scena 4 i scena 1, limit 2 000 kredytów łącznie; miks wg
+  ECHO-173 (50/30/50). Wyjątki dla scen 18 (druga połowa) i 19 — do rozstrzygnięcia przy ich produkcji. Do
+  sprostowania jednym zdaniem (np. jeśli scena 1 ma zostać w ciszy).
