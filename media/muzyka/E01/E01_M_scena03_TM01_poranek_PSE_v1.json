@@ -1,0 +1,226 @@
+{
+ "plik": "E01_M_scena03_TM01_poranek_PSE_v1.mp3",
+ "motyw": "TM-01",
+ "scena_nowy_numer": 3,
+ "scena_dawna": "S2",
+ "decyzja": "ECHO-171 Q18 B (bylo NIE)",
+ "zadana_dlugosc_ms": 66000,
+ "composition_plan": {
+  "positive_global_styles": [
+   "instrumental film underscore",
+   "warm calm ambient",
+   "D major",
+   "bright morning",
+   "soft electric piano",
+   "warm analog pads",
+   "fingerpicked acoustic guitar",
+   "light glassy mallets",
+   "84 bpm, pulse barely felt",
+   "background music for dialogue"
+  ],
+  "negative_global_styles": [
+   "vocals",
+   "choir",
+   "humming",
+   "spoken words",
+   "drums",
+   "percussion beats",
+   "bass drops",
+   "minor key",
+   "tension",
+   "dissonance",
+   "crescendo",
+   "catchy hook",
+   "corporate jingle"
+  ],
+  "sections": [
+   {
+    "section_name": "Morning entry",
+    "positive_local_styles": [
+     "gentle bloom of pads",
+     "light repeating electric piano figure",
+     "fingerpicked guitar",
+     "routine, light, easy morning"
+    ],
+    "negative_local_styles": [
+     "loud",
+     "drums"
+    ],
+    "duration_ms": 12000,
+    "lines": []
+   },
+   {
+    "section_name": "Under dialogue",
+    "positive_local_styles": [
+     "very sparse",
+     "low in the midrange",
+     "sustained warm pads",
+     "occasional soft electric piano chords",
+     "no lead melody",
+     "steady quiet dynamics"
+    ],
+    "negative_local_styles": [
+     "melody",
+     "new themes",
+     "accents",
+     "drums"
+    ],
+    "duration_ms": 40000,
+    "lines": []
+   },
+   {
+    "section_name": "Small lift",
+    "positive_local_styles": [
+     "small warm lift",
+     "guitar figure returns",
+     "light and easy"
+    ],
+    "negative_local_styles": [
+     "crescendo",
+     "drums"
+    ],
+    "duration_ms": 8000,
+    "lines": []
+   },
+   {
+    "section_name": "Outro",
+    "positive_local_styles": [
+     "natural decay to silence",
+     "reverb tail",
+     "final D major chord"
+    ],
+    "negative_local_styles": [
+     "abrupt ending",
+     "new notes"
+    ],
+    "duration_ms": 6000,
+    "lines": []
+   }
+  ]
+ },
+ "parametry": {
+  "force_instrumental": "nie dotyczy (composition_plan; wszystkie sekcje lines=[], wokal wykluczony w negative_global_styles)",
+  "output_format": "mp3_44100_192",
+  "model_id": "music_v1",
+  "respect_sections_durations": true,
+  "endpoint": "POST /v1/music"
+ },
+ "wersja": 1,
+ "data": "2026-12-07",
+ "kredyty_zmierzone": 908,
+ "kredyty_pomiar": "character_count 45683 -> 46591",
+ "kontrola": {
+  "dlugosc_s": 65.99,
+  "LUFS": -13.7,
+  "true_peak_dBTP": -1.1,
+  "ostatni_dzwiek_powyzej_-60dBFS_s": 64.28,
+  "rms_ostatnie_250ms_dBFS": -88.7,
+  "klasy_wysokosci_top4": "D:0.26 A:0.25 F#:0.19 C#:0.10",
+  "tonacja_Krumhansl_top3": [
+   [
+    "D dur",
+    0.93
+   ],
+   [
+    "F# moll",
+    0.72
+   ],
+   [
+    "A dur",
+    0.63
+   ]
+  ],
+  "modulacja_sylabowa_3_6Hz": 0.117,
+  "rms_na_sekunde_dBFS": [
+   -22,
+   -20,
+   -18,
+   -18,
+   -17,
+   -16,
+   -16,
+   -17,
+   -15,
+   -16,
+   -16,
+   -15,
+   -15,
+   -16,
+   -16,
+   -17,
+   -17,
+   -15,
+   -16,
+   -15,
+   -16,
+   -16,
+   -15,
+   -16,
+   -16,
+   -14,
+   -16,
+   -16,
+   -14,
+   -15,
+   -15,
+   -14,
+   -14,
+   -14,
+   -14,
+   -13,
+   -13,
+   -12,
+   -13,
+   -14,
+   -13,
+   -15,
+   -15,
+   -14,
+   -14,
+   -13,
+   -11,
+   -13,
+   -12,
+   -14,
+   -13,
+   -12,
+   -14,
+   -12,
+   -12,
+   -13,
+   -12,
+   -11,
+   -10,
+   -9,
+   -19,
+   -33,
+   -43,
+   -56,
+   -69
+  ],
+  "tonacja_okna_15s": [
+   [
+    0,
+    "D dur"
+   ],
+   [
+    15,
+    "D dur"
+   ],
+   [
+    30,
+    "A dur"
+   ],
+   [
+    45,
+    "D dur"
+   ],
+   [
+    60,
+    "F# moll"
+   ]
+  ],
+  "wokal_mowa": "brak oznak: sekcje bez tekstu; heurystyka modulacji pasma mowy 3-6 Hz 0.117 (dialog sceny 2 = 0,25; poprzednie utwory 0,08-0,19)",
+  "zgodnosc_z_planem": "tonacja D-dur w calosci (okno 30-45 s A-dur = dominanta, koncowka 60-66 s fis-moll w wybrzmieniu; calosc D-dur 0,93) - zgodna ze scena 2. Ksztalt NIE zgodny: sekcja pod dialogiem 12-52 s nie jest ciszej (RMS -16 -> -13 dBFS, lekkie narastanie); lift 52-60 s jest; akord koncowy 59,8 s, potem naturalne wybrzmienie do 64,3 s (bez uciecia). Poziom pod dialogiem robi obwiednia 50% w miksie."
+ }
+}

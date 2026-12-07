@@ -1,0 +1,85 @@
+{
+ "zasada": "ECHO-165: 100% do pierwszej kwestii, 50% (-6,02 dB) od poczatku pierwszej do konca ostatniej, 100% po ostatniej",
+ "scena": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda.mp4",
+ "muzyka": "media/muzyka/E01/E01_M_scena03_TM01_poranek_PSE_v1.mp3",
+ "podglad": "media/muzyka/E01/podglad/E01_SCENA03_z_muzyka_podglad_v1.mp4",
+ "czestotliwosc_Hz": 44100,
+ "dlugosc_s": 62.531,
+ "kwestie": {
+  "pierwsza_start_s": 12.051,
+  "ostatnia_koniec_s": 51.877,
+  "zrodlo": "media/scena2/miks_podglad_scena2.py (klipy kwestii); klipy zlokalizowane korelacja w sciezce pliku sceny (rho 0,93-0,96); poczatek/koniec mowy = obwiednia RMS 10 ms, prog -35 dB wzgledem maksimum klipu. Pierwsza: TOMEK 022 (ujecie B) 12,051 s; ostatnia: MARTA S2_MARTA_J_niewazne (ujecie J) 51,877 s."
+ },
+ "obwiednia": {
+  "pelna_dB_wzgledem_pliku_muzyki": -14.8,
+  "srodek_dB": -20.82,
+  "fade_in_s": [
+   0,
+   2.0
+  ],
+  "rampa_w_dol_s": [
+   11.551,
+   12.051
+  ],
+  "rampa_w_gore_s": [
+   51.877,
+   52.377
+  ],
+  "fade_out_s": [
+   60.531,
+   62.531
+  ],
+  "doklejka": null
+ },
+ "poziomy_muzyki_krotkoterminowe": {
+  "przed_pierwsza": {
+   "okno_s": [
+    2.0,
+    11.551
+   ],
+   "muzyka_S_LUFS_mediana": -30.4,
+   "okien_3s": 65
+  },
+  "srodek": {
+   "okno_s": [
+    12.051,
+    51.877
+   ],
+   "muzyka_S_LUFS_mediana": -35.1,
+   "okien_3s": 368,
+   "ta_sama_muzyka_przy_100proc_S_LUFS_mediana": -29.0,
+   "roznica_100_vs_50_dB": 6.1
+  },
+  "po_ostatniej": {
+   "okno_s": [
+    52.377,
+    60.531
+   ],
+   "muzyka_S_LUFS_mediana": -26.4,
+   "okien_3s": 52
+  }
+ },
+ "wzmocnienie_muzyki_odczytane_z_podgladu_dB": {
+  "przed_pierwsza": -14.82,
+  "srodek": -20.84,
+  "po_ostatniej": -14.81
+ },
+ "roznica_odczytana_dB": {
+  "przed_minus_srodek": 6.02,
+  "po_minus_srodek": 6.03
+ },
+ "dialog_wzgledem_pliku_sceny": {
+  "przesuniecie_probek": 0,
+  "przesuniecie_ms": 0.0,
+  "korelacja": 0.8483,
+  "okno_s": [
+   12.051,
+   51.877
+  ]
+ },
+ "calosc": {
+  "zintegrowana_LUFS": -28.9,
+  "true_peak_dBTP": -9.3,
+  "rozmiar_MB": 8.54
+ }
+}

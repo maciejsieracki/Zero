@@ -9,6 +9,7 @@ Pelna glosnosc = wzmocnienie muzyki bez dialogu z podgladow v1 (-12,7 dB wzglede
 regresja: podglad v1 - sciezka sceny vs plik muzyki; to szczyt muzyki ok. -14 dBFS).
 
 Obraz bez zmian (-c:v copy); sciezka sceny bez zmian (tylko dodana muzyka); AAC 192k.
+Gdy --scena nie ma obrazu (sam plik audio), wynik to mp3 192k (np. podglad sceny 6 przed wideo).
 Dodatkowo mierzy wynik i zapisuje JSON obok podgladu (poziomy krotkoterminowe LUFS, roznica 100%/50%,
 wzmocnienia odczytane z gotowego pliku, przesuniecie dialogu wzgledem pliku sceny, true peak).
 
@@ -35,6 +36,11 @@ def info(path):
     out = subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'a:0', '-show_entries',
                                    'stream=sample_rate', '-of', 'csv=p=0', path]).decode().strip()
     return int(out)
+
+
+def ma_obraz(path):
+    return bool(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries',
+                                         'stream=index', '-of', 'csv=p=0', path]).decode().strip())
 
 
 def zapisz_wav(path, x, sr):
@@ -124,8 +130,12 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         w_mix, w_stem, w_full = (os.path.join(tmp, x) for x in ('mix.wav', 'stem.wav', 'full.wav'))
         zapisz_wav(w_mix, mix, sr); zapisz_wav(w_stem, stem, sr); zapisz_wav(w_full, stem_bez_duck, sr)
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', a.scena, '-i', w_mix, '-map', '0:v:0', '-map', '1:a:0',
-                        '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', a.wyjscie], check=True)
+        if ma_obraz(a.scena):
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', a.scena, '-i', w_mix, '-map', '0:v:0', '-map', '1:a:0',
+                            '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', a.wyjscie], check=True)
+        else:  # scena tylko audio (np. podglad audio przed wideo) -> mp3 192k
+            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', w_mix, '-c:a', 'libmp3lame', '-b:a', '192k', a.wyjscie],
+                           check=True)
         S_stem = krotkoterminowe(w_stem); S_full = krotkoterminowe(w_full)
 
     p, o, r = a.pierwsza, a.ostatnia, a.rampa

@@ -1,0 +1,85 @@
+{
+ "zasada": "ECHO-165: 100% do pierwszej kwestii, 50% (-6,02 dB) od poczatku pierwszej do konca ostatniej, 100% po ostatniej",
+ "scena": "media/scena5/montaz/S6_audio_podglad_v2.mp3",
+ "muzyka": "media/muzyka/E01/E01_M_scena06_TM01_popoludnie_telefon_v1_CS05.mp3",
+ "podglad": "media/muzyka/E01/podglad/E01_SCENA06_z_muzyka_podglad_v1.mp3",
+ "czestotliwosc_Hz": 48000,
+ "dlugosc_s": 73.7,
+ "kwestie": {
+  "pierwsza_start_s": 5.491,
+  "ostatnia_koniec_s": 57.23,
+  "zrodlo": "media/scena5/montaz/S6_audio_podglad_v2.json (pliki kwestii); klipy zlokalizowane korelacja w pliku podgladu audio (offsety = start_pliku_s z JSON co do 1 ms); poczatek/koniec mowy = obwiednia RMS 10 ms, prog -35 dB. Pierwsza: MARCIN przez radio E01-S05-001 5,491 s; ostatnia: MARTA E01-S05-009 'Dobranoc kochanie.' 57,230 s. Cisza Marty CS-05 41,28-45,28 s wewnatrz dialogu -> 50%."
+ },
+ "obwiednia": {
+  "pelna_dB_wzgledem_pliku_muzyki": -13.9,
+  "srodek_dB": -19.92,
+  "fade_in_s": [
+   0,
+   2.0
+  ],
+  "rampa_w_dol_s": [
+   4.991,
+   5.491
+  ],
+  "rampa_w_gore_s": [
+   57.23,
+   57.73
+  ],
+  "fade_out_s": [
+   71.7,
+   73.7
+  ],
+  "doklejka": null
+ },
+ "poziomy_muzyki_krotkoterminowe": {
+  "przed_pierwsza": {
+   "okno_s": [
+    2.0,
+    4.991
+   ],
+   "muzyka_S_LUFS_mediana": null,
+   "okien_3s": 0
+  },
+  "srodek": {
+   "okno_s": [
+    5.491,
+    57.23
+   ],
+   "muzyka_S_LUFS_mediana": -35.1,
+   "okien_3s": 488,
+   "ta_sama_muzyka_przy_100proc_S_LUFS_mediana": -29.1,
+   "roznica_100_vs_50_dB": 6.0
+  },
+  "po_ostatniej": {
+   "okno_s": [
+    57.73,
+    71.7
+   ],
+   "muzyka_S_LUFS_mediana": -27.0,
+   "okien_3s": 110
+  }
+ },
+ "wzmocnienie_muzyki_odczytane_z_podgladu_dB": {
+  "przed_pierwsza": -14.17,
+  "srodek": -20.19,
+  "po_ostatniej": -14.17
+ },
+ "roznica_odczytana_dB": {
+  "przed_minus_srodek": 6.02,
+  "po_minus_srodek": 6.02
+ },
+ "dialog_wzgledem_pliku_sceny": {
+  "przesuniecie_probek": 0,
+  "przesuniecie_ms": 0.0,
+  "korelacja": 0.8802,
+  "okno_s": [
+   5.491,
+   57.23
+  ]
+ },
+ "calosc": {
+  "zintegrowana_LUFS": -28.4,
+  "true_peak_dBTP": -8.2,
+  "rozmiar_MB": 1.77
+ }
+}
