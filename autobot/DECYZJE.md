@@ -575,3 +575,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Pasek „WHO — POSIEDZENIE KRYZYSOWE” widoczny przez całą wstawkę T−10 (UJ6-01…UJ6-04), dokładany w montażu;
   klatki startowe bez zmian. Zmiana nagłówków w UJ6-04 (gospodarka, wybory w Austrii) — nie dotyczy (wariant C odrzucony).
 - Akceptacja samych klatek (plansza FINAL v2) i zgoda na wideo T−10 (ok. 2,30 USD) — jeszcze niepotwierdzone.
+
+## ECHO-187 (2026-12-07) — Wstawka T−10: klatki zaakceptowane, zgoda na wideo (Q30 = A)
+
+- Odpowiedź właściciela: „Q30a”. Klatki T−10 (plansza `T10_klatki_FINAL_v2_do_akceptacji.jpg`) zaakceptowane.
+- Zgoda na nagranie 4 klipów wideo wstawki T−10, koszt ok. 2,30 USD; limit twardy 2,30 USD — przekroczenie tylko
+  za nową zgodą. Temat ZERO-E01-T10-WIDEO-010: kontrola czasów względem audio (ECHO-180), 4 klipy, montaż z dialogiem,
+  paskiem WHO przez całą wstawkę (ECHO-186), dżinglem TV (Q11 = B), tłem studia jako cichym szumem (ECHO-185),
+  pomiar ust; potem niezależny Evaluator.
