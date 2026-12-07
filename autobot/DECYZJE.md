@@ -699,3 +699,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   ponownego kodowania, jeśli parametry scen na to pozwalają; jeśli nie, kodowanie wizualnie bezstratne. Audio w wysokiej
   jakości. Podział na części ok. 4 min zostaje. Limit 90 MB na plik w repozytorium zostaje.
 - Części v1 (600 kb/s) zostają w repozytorium jako historia, do recenzji nie idą.
+
+## ECHO-201 (2026-12-07) — Pauza ok. 2 dni; potem generacja obrazów przez API GPT
+
+- Słowa właściciela: „Teraz poczekamy dwa dni, nie będziemy nic robić, aż odnowi się limit GPT. Wtedy, jak będziesz mieć
+  już API, to będziesz mógł robić za darmo wszystkie zdjęcia, ujęcia.”
+- Stan na pauzę: E01 część 1 v3 i część 2 v2 gotowe do recenzji (ocena PASS). Żadnych nowych zleceń ani generacji do
+  wznowienia przez właściciela.
+- Po wznowieniu: dostęp do API GPT przez bezpieczny formularz klucza (bez wklejania w czat), test na jednym obrazie,
+  potem plan. Koszt/limity nowego dostawcy do potwierdzenia przed pierwszą serią (zasada zgody na generację bez zmian).
+- Otwarte do decyzji: plansza referencyjna pełnej sali, Q24 (budżet), Q25 (9 kwestii złymi głosami).
