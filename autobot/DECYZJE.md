@@ -331,3 +331,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 
 - Cytat: „Pytanie powinno mieć formę Q0X. td” — uzupełnia ECHO-161: pytania numerowane Q01, Q02, Q03…, warianty A/B/C;
   odpowiedź np. „Q01A Q02B”.
+
+## ECHO-164 (2026-12-07) — Odpowiedzi Q01–Q05
+
+- Cytat: „Q01b, Q02b, Q03a, Q04a, Q05b, Q06”.
+  - Q01 = B: wadliwe klatki „pełnej sali” (scena 6) generowane ponownie, maks. 0,16 USD (4 × 0,04); które — wg oceny
+    niezależnej (runda 4).
+  - Q02 = B: wideo sceny 6 dopiero po pokazaniu gotowej planszy i „tak” właściciela.
+  - Q03 = A: pełna sala w scenie 3 poprawiana teraz — najpierw analiza zakresu i koszt, generowanie po zgodzie.
+  - Q04 = A: pytania o wstawkę T−10 po scenie 6.
+  - Q05 = B: audiobook bez zmian do końca prac nad odcinkiem.
+  - Q06: bez litery — dopytać. Q07–Q12 (muzyka) bez odpowiedzi.
