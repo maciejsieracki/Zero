@@ -589,3 +589,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Polecenie właściciela po obejrzeniu sceny 6 v3: „Obniż dźwięk klawiatury jeszcze o połowę.”
 - Zakres: scena 6, dźwięki klawiatury −6 dB względem v3 (łącznie −12 dB względem v2). ODCZYT ORKIESTRATORA: jeśli
   klawiatura jest nierozdzielnie wpleciona w pętlę tła, obniżamy całe tło o kolejne 6 dB. Reszta bez zmian. Wynik v4, koszt 0.
+
+## ECHO-189 (2026-12-07) — Wymowa „WHO” = „wu-ha-o”; ponowne nagranie kwestii T−10
+
+- Uwaga właściciela do wstawki T−10 v2: „nie łu ha o tylko wu ha o trzeba nagrac ponownie fonetycznie”.
+- Zasada: skrót WHO czytany po polsku literami „wu-ha-o”. W tekście dla generatora głosu zapis fonetyczny
+  (np. „wu-ha-o”), w napisach i na pasku nadal „WHO”.
+- Zgoda na ponowne nagranie kwestii prezenterki ze skrótem WHO w T−10 tym samym głosem i ustawieniami
+  (koszt: kilkadziesiąt–kilkaset kredytów głosowych), potem ponowny montaż z dopasowaniem do ust (koszt 0).
+  Pozostałe kwestie E01 ze skrótem WHO — wypisać; nagrywane w kolejności filmu przy swoich scenach.
