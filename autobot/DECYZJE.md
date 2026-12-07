@@ -679,3 +679,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Zasada: kolejny gotowy materiał składany w części ok. 4 min, cięte na granicy scen (bez skracania scen).
 - Decyzja techniczna orkiestratora: plik części ≤ 25 MB (limit załącznika Messengera wg wiedzy ogólnej — niepotwierdzony
   w źródle rzędu 1), format MP4 H.264 + AAC odtwarzany na telefonach; jeśli 25 MB wymaga widocznej utraty jakości — zgłosić.
+
+## ECHO-199 (2026-12-07) — E01-MIKS-011-Q34 = A: mowa wyrównana do poziomu sceny 5
+
+- Odpowiedź właściciela: „Q34 a”.
+- Mowa we wszystkich gotowych scenach (1, 2, 3, T−10, 4, 6) podniesiona do poziomu mowy zaakceptowanej sceny 5
+  (ok. −20,5 LUFS na odcinkach mowy); scena 5 bez zmian. Szczyt ≤ −1 dBTP po renderze — w scenach 4 i 6 zapas mały,
+  jeśli nie wychodzi, podnieść mniej i zgłosić (bez limitera na mowie).
+- Decyzje techniczne orkiestratora (podane właścicielowi): tło w scenie 2 i T−10 −6 dB (jak ECHO-185); scena 1 muzyka
+  zostaje cicha (szept); sala w scenie 4 jak w ECHO-178; czołówka (sc. 0) — głośność całości dopasowana do reszty
+  z osobnych ścieżek (narzedzia/zloz_audio_scen.py), muzyka bez zmian charakteru. Muzyka względem pliku bez zmian (ECHO-184).
+- Nowe wersje scen jako _vN (bez nadpisywania), potem ponowne złożenie części (v2). Koszt 0.
