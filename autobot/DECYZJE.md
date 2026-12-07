@@ -742,3 +742,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   (mała Aga: język/głos; wariant norweski) — te po decyzji.
 - Limit bezpieczeństwa na jedną sesję dograń: 3000 kredytów (ponad to — informacja do właściciela przed dalszym ciągiem).
   Wideo i grafika nadal wstrzymane (ECHO-202).
+
+## ECHO-205 (2026-12-07) — Pełne audio scen 7 i 8 (bez obrazu); do właściciela dopiero po audycie i poprawkach
+
+- Słowa właściciela: „wykonaj pełne dwa audio do dwóch następnych scen i zweryfikuję je dokładnie po przeanalizowaniu
+  i po zrobieniu audytu, nanieś poprawki, po poprawkach dopiero i po pełnym po sprawdzeniu daj mi to do słuchu.”
+- Zakres: kompletna ścieżka dźwiękowa scen 7 i 8 (mowa w czasie wg kart ujęć, tło, efekty, muzyka) jako plik audio,
+  bez wideo i grafiki (ECHO-202). Audyt niezależny → poprawki → ponowne sprawdzenie → dopiero wtedy do odsłuchu.
+- Generacja audio (głosy, efekty, muzyka) dozwolona wg ECHO-202/204, limit 3000 kredytów na sesję.
+- Kwestie zależne od otwartych decyzji (mała Aga, wariant norweski, głos Dąbrowskiego): w tej wersji istniejące nagrania,
+  oznaczone w raporcie jako tymczasowe.
