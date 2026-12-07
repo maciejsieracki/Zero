@@ -132,6 +132,8 @@ i rekwizytów, §3 kamera i „urwana klatka”, §12 rejestr błędów scen 0�
 - ten sam kadr w dwóch kolejnych ujęciach („urwana klatka”), przeskok osi kamery.
 Każdy nowy błąd znaleziony przez Evaluatora lub właściciela dopisuje orkiestrator do rejestru błędów i do tej listy.
 
+**Pełny rejestr błędów E01:** `docs/produkcja/REJESTR_BLEDOW_E01.md`; **checklisty kontroli (klatki, wideo, audio, montaż, geografia miejsca, mimika):** `docs/produkcja/CHECKLISTY_KONTROLI_E01.md` — lektura obowiązkowa dla Operatora i Evaluatora przed każdą serią.
+
 ## 7. Raport do orkiestratora (każda rola, ≤ 400 słów)
 
 ```
