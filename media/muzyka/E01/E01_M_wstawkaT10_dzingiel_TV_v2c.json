@@ -1,0 +1,14 @@
+{
+ "plik": "E01_M_wstawkaT10_dzingiel_TV_v2c.mp3",
+ "motyw": "dzingiel diegetyczny TV - serwis informacyjny T-10, propozycja c",
+ "decyzja": "ECHO-190, ECHO-191 (Q32 A)",
+ "prompt": "Classic television news headline sting, 4 seconds: punchy short digital beeps in a steady rhythm (beep beep beep beep, beep beep beep beep), a timpani hit and a bright brass and synth chord on the last beat, then a short reverb tail. Original generic news jingle, not any real station. No voice, no vocals, no spoken words.",
+ "endpoint": "sound-generation",
+ "duration_seconds": 4.0,
+ "prompt_influence": 0.5,
+ "data": "2026-12-07 19:40:51",
+ "kredyty_licznik": 0,
+ "kredyty_szacunek": 100,
+ "licencja": "plan Creator - ryzyko licencji jak v1 (ECHO-166 Q12)",
+ "kredyty_razem_3_pliki_licznik": 132
+}

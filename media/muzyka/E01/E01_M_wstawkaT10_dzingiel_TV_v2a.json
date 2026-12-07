@@ -1,0 +1,14 @@
+{
+ "plik": "E01_M_wstawkaT10_dzingiel_TV_v2a.mp3",
+ "motyw": "dzingiel diegetyczny TV - serwis informacyjny T-10, propozycja a",
+ "decyzja": "ECHO-190, ECHO-191 (Q32 A)",
+ "prompt": "Short TV news intro jingle, 4 seconds: a crisp rhythmic pattern of bright electronic synth beeps, pip-pip-pip-pip then pip-pip-pip-pip, ending on a bright brass stab chord with a short clean decay. Broadcast evening news ident, confident and urgent but not alarming. Original, generic, not resembling any real TV station theme. No voice, no vocals.",
+ "endpoint": "sound-generation",
+ "duration_seconds": 4.0,
+ "prompt_influence": 0.5,
+ "data": "2026-12-07 19:40:36",
+ "kredyty_licznik": 0,
+ "kredyty_szacunek": 100,
+ "licencja": "plan Creator - ryzyko licencji jak v1 (ECHO-166 Q12)",
+ "kredyty_razem_3_pliki_licznik": 132
+}

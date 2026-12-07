@@ -1,0 +1,29 @@
+{
+ "limit_kredytow": 500,
+ "pozycje": [
+  {
+   "plik": "E01_M_wstawkaT10_dzingiel_TV_v2a.mp3",
+   "kredyty_licznik": 0,
+   "kredyty_szacunek": 100,
+   "data": "2026-12-07 19:40:36"
+  },
+  {
+   "plik": "E01_M_wstawkaT10_dzingiel_TV_v2b.mp3",
+   "kredyty_licznik": 0,
+   "kredyty_szacunek": 100,
+   "data": "2026-12-07 19:40:43"
+  },
+  {
+   "plik": "E01_M_wstawkaT10_dzingiel_TV_v2c.mp3",
+   "kredyty_licznik": 0,
+   "kredyty_szacunek": 100,
+   "data": "2026-12-07 19:40:51"
+  }
+ ],
+ "licznik_konta": [
+  49437,
+  49569
+ ],
+ "razem_kredytow_licznik": 132,
+ "wybor": "v2c do T-10 v3: najwyrazniejszy rytm krotkich pipniec (modulacja obwiedni co ok. 0,25 s przez caly plik) + akord; v2a - pip co ok. 0,45 s, wybrzmienie do ok. 2,5 s; v2b - malo rytmiczny (rowna obwiednia). Wybor na podstawie obwiedni, nie odsluchu - do odsluchu wlasciciela."
+}

@@ -1,0 +1,23 @@
+{
+ "limit_kredytow": 1500,
+ "proby": [
+  {
+   "proba": 1,
+   "plik": "WHO_T10_proba1.mp3",
+   "tekst": "[professional, steady, composed news anchor tone, concern held under control] Rzecznik wu-ha-o zapewnił, że sytuacja jest monitorowana i nie ma podstaw do niepokoju.",
+   "zapis_WHO": "wu-ha-o",
+   "kredyty": 82,
+   "znaki": 165,
+   "licznik_przed": 49355,
+   "licznik_po": 49355,
+   "glos": "ITNQJp1lNjWbRXyrydj4",
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "endpoint": "text-to-dialogue"
+  }
+ ],
+ "razem_kredytow": 82,
+ "licznik_konta_koncowy": 49569,
+ "uwaga_licznik": "licznik konta (character_count) aktualizuje sie z opoznieniem: 49355 przed proba 1 -> 49437 przed dzinglami (proba 1 + 3 krotkie STT kontrolne) -> 49569 po 3 dzinglach. Proba 1 = ok. 82 kredyty (<= 165 znakow). Limit 1500 zachowany.",
+ "kontrola_wymowy": "STT (scribe, pol) normalizuje do \"WHO\" w obu nagraniach - nie rozroznia. Analiza akustyczna (analiza_wymowy_WHO.py, energia ramek 10 ms): w take 104 po \"k\" w \"Rzecznik\" dzwiek przechodzi plynnie w samogloske (11,93-12,13 s, 20-30 dB, bez przewezenia) = polsamogloska /w/ (\"lu\"); w probie 1 po \"k\" jest przewezenie 0,61-0,65 s (spadek do ok. 15 dB, slaby szum 3-8 kHz) przed samogloska = spolgloska /v/ (\"wu\"), podobnie jak \"w Genewie\" w take 104 (3,84-3,94 s). Wniosek: proba 1 czyta \"wu-ha-o\"; ostateczna ocena - odsluch wlasciciela. Kolejnych prob nie robiono."
+}
