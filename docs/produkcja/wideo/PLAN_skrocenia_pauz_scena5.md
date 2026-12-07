@@ -115,3 +115,56 @@ Pomiar w audio pliku `E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v2.mp4` (98,29 s), sz
   1 s — minimum RMS (50 ms) w całej scenie −58,8 dBFS.
 - Muzyka v3 (50/30/50): odczytane z pliku wzmocnienia −18,85 / −23,19 / −18,73 dB; różnica 50→30: 4,4 dB (LUFS
   krótkoterminowe), 4,34 / 4,46 dB (regresja) — oczekiwane 4,4 ± 0,2; dialog względem pliku sceny przesunięcie 0 próbek.
+
+## Runda 2 (ECHO-176) — v3: skrócona wyłącznie cisza między kwestią a odpowiedzią
+
+Właściciel odrzucił v2: „nie miałeś skracać scen, których nie ma dialogów, na przykład przejście. One mają być tej samej
+długości.” W v2 skrócone były L3 (początek UJ3-06/07), L6 (koniec UJ3-09, koniec UJ3-10), L12 (koniec UJ3-16, UJ3-17,
+początek UJ3-18) i koniec UJ3-02 (studentka zerka na mapę). Koniec UJ3-04 (składanie mapy) był w v2 pełny jak w v1
+(klatki do 168) — skrócony był tylko początek UJ3-04 i koniec UJ3-03 (cisza w wymianie L2), co zostaje.
+
+Zasada v3: cięcia tylko w ujęciach rozmowy, na ciszy między końcem kwestii a początkiem odpowiedzi; wszystkie ujęcia
+i fragmenty bez dialogu 1:1 jak w v1. Skrypt `media/blokP1/montaz/zloz_S5_v3.py`, oś `S5_os_v3.json`, kontrola
+`S5_v3_kontrola.json`; film `media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v3.mp4` (107,58 s);
+muzyka 50/30/50: `media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v4.mp4` (+ `.json`). v2 bez zmian.
+
+Luki (zmierzone w audio v3):
+
+| Luka | Kto → kto | v1 [s] | v3 [s] | Rodzaj |
+|---|---|---|---|---|
+| L1 | VERA -> STUDENTKA | 4,910 | 3,118 | akcja (koniec UJ3-02, 1:1) + skrocona cisza na poczatku UJ3-03 |
+| L2 | STUDENTKA -> VERA | 3,130 | 0,797 | wymiana zdan - skrocona cisza |
+| L3 | VERA -> DABROWSKI | 14,940 | 14,940 | akcja - 1:1 jak v1 |
+| L4 | DABROWSKI -> VERA | 5,790 | 0,832 | wymiana zdan - skrocona cisza |
+| L5 | VERA -> DABROWSKI | 2,820 | 0,903 | wymiana zdan - skrocona cisza |
+| L6 | DABROWSKI -> DABROWSKI | 10,570 | 10,570 | akcja - 1:1 jak v1 |
+| L7 | DABROWSKI -> VERA | 4,150 | 0,775 | wymiana zdan - skrocona cisza |
+| L8 | VERA -> DABROWSKI | 3,490 | 0,782 | wymiana zdan - skrocona cisza |
+| L9 | DABROWSKI -> VERA | 4,030 | 0,780 | wymiana zdan - skrocona cisza |
+| L10 | VERA -> DABROWSKI | 4,170 | 0,836 | wymiana zdan - skrocona cisza |
+| L11 | DABROWSKI -> VERA | 3,520 | 0,770 | wymiana zdan - skrocona cisza |
+| L12 | VERA -> DABROWSKI | 8,660 | 8,660 | akcja - 1:1 jak v1 |
+
+Fragmenty bez dialogu — długość v1 vs v3 (zmierzone: granice = koniec/początek mowy w audio i cięcia ujęć; obraz
+porównany klatka po klatce z v1, maks. MSE na klatkę; przesunięcie o 1 klatkę daje MSE rzędu 5–160):
+
+| Fragment | v1 [s] | v3 [s] | Różnica [ms] | Obraz (maks. MSE) | Równe ±1 klatka |
+|---|---|---|---|---|---|
+| poczatek sceny do 001 (UJ3-01, poczatek UJ3-02) | 6,005 | 6,005 | 0,0 | 0,0 | tak |
+| L1 czesc akcji: po 001 do konca UJ3-02 (studentka zerka na mape) | 2,905 | 2,905 | 0,0 | 0,56 | tak |
+| L3: po 003 do 004 (skladanie mapy, przejscie, pukanie, drzwi) | 14,940 | 14,940 | 0,0 | 1,01 | tak |
+| w tym: po 003 do konca UJ3-04 (skladanie mapy) | 4,195 | 4,195 | 0,0 | 1,01 | tak |
+| w tym: UJ3-05 (przejscie, pukanie) | 5,000 | 5,000 | 0,0 | 0,0 | tak |
+| w tym: UJ3-06/07 do 004 (drzwi, sekunda zaskoczenia) | 5,745 | 5,745 | 0,0 | 0,28 | tak |
+| koniec UJ3-09 po 006 (krok w tyl) | 1,565 | 1,565 | 0,0 | 0,74 | tak |
+| UJ3-10 (wejscie, drzwi, kubek) | 6,000 | 6,000 | 0,0 | 0,0 | tak |
+| L6 calosc: po 006 do 007 (z zagarnianiem papierow) | 10,570 | 10,570 | 0,0 | 0,74 | tak |
+| L12: po 012 do 013 (UJ3-16 po kwestii, kiwniecie UJ3-17) | 8,660 | 8,660 | 0,0 | 0,52 | tak |
+| po 013 do konca sceny (fotel, siadanie, zeszyt, pioro) | 13,775 | 13,775 | 0,3 | 0,0 | tak |
+
+- L1 = 3,118 s: część akcji (koniec UJ3-02, 2,905 s) 1:1; skrócona tylko cisza na początku UJ3-03 (studentka stoi,
+  usta zamknięte) z 2,005 do 0,213 s. Cytat: SCENOPIS „studentka pochyla się i zerka na mapę (ECHO-136)”.
+- Kwestie nieucięte (długość mowy v3 = v1): tak. Synchronizacja vs v1: maks. 0,73 ms (0 klatek, 13/13) — PASS.
+- Tło: przenikanie korytarz/gabinet 1 s jak w v2 (w v1 dziura −90 dBFS); min. RMS 50 ms w scenie −59,1 dBFS.
+- Muzyka v4: wzmocnienia odczytane z pliku −18,85 / −23,19 / −18,73 dB, różnica 50→30 4,5 dB (LUFS), 4,34/4,46 dB
+  (regresja); dialog względem pliku sceny przesunięty o 0 próbek.

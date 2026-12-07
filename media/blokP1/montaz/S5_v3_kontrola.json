@@ -1,0 +1,285 @@
+{
+ "opis": "Kontrola sceny 5 v3 (ECHO-172 + ECHO-176), pomiar na pliku media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v3.mp4",
+ "metoda_mowy": "plik kwestii odnaleziony korelacja w audio v3; mowa = obwiednia RMS 10 ms > -35 dB wzgl. maksimum kwestii",
+ "dlugosc_s": {
+  "v1": 134.0,
+  "v3": 107.583
+ },
+ "luki": [
+  {
+   "luka": "L1",
+   "kto": "VERA -> STUDENTKA",
+   "v1_s": 4.91,
+   "v3_s": 3.118,
+   "rodzaj": "akcja (koniec UJ3-02, 1:1) + skrocona cisza na poczatku UJ3-03"
+  },
+  {
+   "luka": "L2",
+   "kto": "STUDENTKA -> VERA",
+   "v1_s": 3.13,
+   "v3_s": 0.797,
+   "rodzaj": "wymiana zdan - skrocona cisza"
+  },
+  {
+   "luka": "L3",
+   "kto": "VERA -> DABROWSKI",
+   "v1_s": 14.94,
+   "v3_s": 14.94,
+   "rodzaj": "akcja - 1:1 jak v1"
+  },
+  {
+   "luka": "L4",
+   "kto": "DABROWSKI -> VERA",
+   "v1_s": 5.79,
+   "v3_s": 0.832,
+   "rodzaj": "wymiana zdan - skrocona cisza"
+  },
+  {
+   "luka": "L5",
+   "kto": "VERA -> DABROWSKI",
+   "v1_s": 2.82,
+   "v3_s": 0.903,
+   "rodzaj": "wymiana zdan - skrocona cisza"
+  },
+  {
+   "luka": "L6",
+   "kto": "DABROWSKI -> DABROWSKI",
+   "v1_s": 10.57,
+   "v3_s": 10.57,
+   "rodzaj": "akcja - 1:1 jak v1"
+  },
+  {
+   "luka": "L7",
+   "kto": "DABROWSKI -> VERA",
+   "v1_s": 4.15,
+   "v3_s": 0.775,
+   "rodzaj": "wymiana zdan - skrocona cisza"
+  },
+  {
+   "luka": "L8",
+   "kto": "VERA -> DABROWSKI",
+   "v1_s": 3.49,
+   "v3_s": 0.782,
+   "rodzaj": "wymiana zdan - skrocona cisza"
+  },
+  {
+   "luka": "L9",
+   "kto": "DABROWSKI -> VERA",
+   "v1_s": 4.03,
+   "v3_s": 0.78,
+   "rodzaj": "wymiana zdan - skrocona cisza"
+  },
+  {
+   "luka": "L10",
+   "kto": "VERA -> DABROWSKI",
+   "v1_s": 4.17,
+   "v3_s": 0.836,
+   "rodzaj": "wymiana zdan - skrocona cisza"
+  },
+  {
+   "luka": "L11",
+   "kto": "DABROWSKI -> VERA",
+   "v1_s": 3.52,
+   "v3_s": 0.77,
+   "rodzaj": "wymiana zdan - skrocona cisza"
+  },
+  {
+   "luka": "L12",
+   "kto": "VERA -> DABROWSKI",
+   "v1_s": 8.66,
+   "v3_s": 8.66,
+   "rodzaj": "akcja - 1:1 jak v1"
+  }
+ ],
+ "fragmenty_bez_dialogu_v1_vs_v3": [
+  {
+   "fragment": "poczatek sceny do 001 (UJ3-01, poczatek UJ3-02)",
+   "v1_s": 6.005,
+   "v3_s": 6.005,
+   "roznica_ms": 0.0,
+   "obraz_max_mse_klatki": 0.0,
+   "rowne_1_klatka": true
+  },
+  {
+   "fragment": "L1 czesc akcji: po 001 do konca UJ3-02 (studentka zerka na mape)",
+   "v1_s": 2.905,
+   "v3_s": 2.905,
+   "roznica_ms": 0.0,
+   "obraz_max_mse_klatki": 0.56,
+   "rowne_1_klatka": true
+  },
+  {
+   "fragment": "L3: po 003 do 004 (skladanie mapy, przejscie, pukanie, drzwi)",
+   "v1_s": 14.94,
+   "v3_s": 14.94,
+   "roznica_ms": 0.0,
+   "obraz_max_mse_klatki": 1.01,
+   "rowne_1_klatka": true
+  },
+  {
+   "fragment": "  w tym: po 003 do konca UJ3-04 (skladanie mapy)",
+   "v1_s": 4.195,
+   "v3_s": 4.195,
+   "roznica_ms": 0.0,
+   "obraz_max_mse_klatki": 1.01,
+   "rowne_1_klatka": true
+  },
+  {
+   "fragment": "  w tym: UJ3-05 (przejscie, pukanie)",
+   "v1_s": 5,
+   "v3_s": 5.0,
+   "roznica_ms": 0.0,
+   "obraz_max_mse_klatki": 0.0,
+   "rowne_1_klatka": true
+  },
+  {
+   "fragment": "  w tym: UJ3-06/07 do 004 (drzwi, sekunda zaskoczenia)",
+   "v1_s": 5.745,
+   "v3_s": 5.745,
+   "roznica_ms": 0.0,
+   "obraz_max_mse_klatki": 0.28,
+   "rowne_1_klatka": true
+  },
+  {
+   "fragment": "koniec UJ3-09 po 006 (krok w tyl)",
+   "v1_s": 1.565,
+   "v3_s": 1.565,
+   "roznica_ms": 0.0,
+   "obraz_max_mse_klatki": 0.74,
+   "rowne_1_klatka": true
+  },
+  {
+   "fragment": "UJ3-10 (wejscie, drzwi, kubek)",
+   "v1_s": 6,
+   "v3_s": 6.0,
+   "roznica_ms": 0.0,
+   "obraz_max_mse_klatki": 0.0,
+   "rowne_1_klatka": true
+  },
+  {
+   "fragment": "L6 calosc: po 006 do 007 (z zagarnianiem papierow)",
+   "v1_s": 10.57,
+   "v3_s": 10.57,
+   "roznica_ms": 0.0,
+   "obraz_max_mse_klatki": 0.74,
+   "rowne_1_klatka": true
+  },
+  {
+   "fragment": "L12: po 012 do 013 (UJ3-16 po kwestii, kiwniecie UJ3-17)",
+   "v1_s": 8.66,
+   "v3_s": 8.66,
+   "roznica_ms": 0.0,
+   "obraz_max_mse_klatki": 0.52,
+   "rowne_1_klatka": true
+  },
+  {
+   "fragment": "po 013 do konca sceny (fotel, siadanie, zeszyt, pioro)",
+   "v1_s": 13.775,
+   "v3_s": 13.775,
+   "roznica_ms": 0.3,
+   "obraz_max_mse_klatki": 0.0,
+   "rowne_1_klatka": true
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "E01-P1-001",
+   "v3_mowa_od_s": 6.005,
+   "v3_mowa_do_s": 10.095,
+   "dlugosc_v1_s": 4.09,
+   "dlugosc_v3_s": 4.09
+  },
+  {
+   "id": "E01-P1-002",
+   "v3_mowa_od_s": 13.213,
+   "v3_mowa_do_s": 15.823,
+   "dlugosc_v1_s": 2.61,
+   "dlugosc_v3_s": 2.61
+  },
+  {
+   "id": "E01-P1-003",
+   "v3_mowa_od_s": 16.62,
+   "v3_mowa_do_s": 17.68,
+   "dlugosc_v1_s": 1.06,
+   "dlugosc_v3_s": 1.06
+  },
+  {
+   "id": "E01-P1-004",
+   "v3_mowa_od_s": 32.62,
+   "v3_mowa_do_s": 33.59,
+   "dlugosc_v1_s": 0.97,
+   "dlugosc_v3_s": 0.97
+  },
+  {
+   "id": "E01-P1-005",
+   "v3_mowa_od_s": 34.422,
+   "v3_mowa_do_s": 43.072,
+   "dlugosc_v1_s": 8.65,
+   "dlugosc_v3_s": 8.65
+  },
+  {
+   "id": "E01-P1-006",
+   "v3_mowa_od_s": 43.975,
+   "v3_mowa_do_s": 47.435,
+   "dlugosc_v1_s": 3.46,
+   "dlugosc_v3_s": 3.46
+  },
+  {
+   "id": "E01-P1-007",
+   "v3_mowa_od_s": 58.005,
+   "v3_mowa_do_s": 60.775,
+   "dlugosc_v1_s": 2.77,
+   "dlugosc_v3_s": 2.77
+  },
+  {
+   "id": "E01-P1-008",
+   "v3_mowa_od_s": 61.55,
+   "v3_mowa_do_s": 62.64,
+   "dlugosc_v1_s": 1.09,
+   "dlugosc_v3_s": 1.09
+  },
+  {
+   "id": "E01-P1-009",
+   "v3_mowa_od_s": 63.422,
+   "v3_mowa_do_s": 72.792,
+   "dlugosc_v1_s": 9.37,
+   "dlugosc_v3_s": 9.37
+  },
+  {
+   "id": "E01-P1-010",
+   "v3_mowa_od_s": 73.572,
+   "v3_mowa_do_s": 74.692,
+   "dlugosc_v1_s": 1.12,
+   "dlugosc_v3_s": 1.12
+  },
+  {
+   "id": "E01-P1-011",
+   "v3_mowa_od_s": 75.528,
+   "v3_mowa_do_s": 78.308,
+   "dlugosc_v1_s": 2.78,
+   "dlugosc_v3_s": 2.78
+  },
+  {
+   "id": "E01-P1-012",
+   "v3_mowa_od_s": 79.078,
+   "v3_mowa_do_s": 83.398,
+   "dlugosc_v1_s": 4.32,
+   "dlugosc_v3_s": 4.32
+  },
+  {
+   "id": "E01-P1-013",
+   "v3_mowa_od_s": 92.058,
+   "v3_mowa_do_s": 93.808,
+   "dlugosc_v1_s": 1.75,
+   "dlugosc_v3_s": 1.75
+  }
+ ],
+ "kwestie_nieuciete": true,
+ "synchronizacja": {
+  "metoda": "sekwencja klatek calej kwestii v1 vs v2 (MSE, 427x240, przesuniecia -3..+3 kl.) + polozenie pliku kwestii w audio (korelacja)",
+  "max_blad_ms": 0.73,
+  "prog_ms": 40,
+  "wynik": "PASS"
+ },
+ "tlo_min_RMS_50ms_dBFS": -59.1
+}
