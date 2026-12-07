@@ -172,3 +172,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Na korytarzu jest fragment ściany z 4 drzwiami (jak referencja widok_E); Vera puka w pierwsze z prawej.
 - Klamka nigdy nie zmienia się w okrągłą gałkę (koniec_v4 → koniec_v5).
 - Klatki: UJ3-01_start_v3, UJ3-04_start_v4, UJ3-05_start_v2/koniec_v2, UJ3-06-07_start_v3/koniec_v5. Klipy: UJ3-01_v2 0,272, UJ3-04_v2 0,474, UJ3-05_v2 0,339, UJ3-06-07_v3 0,675 USD (razem 1,760). OFF: UJ3-04 0,25; UJ3-06/07 1,75.
+
+## ECHO-143 — S5: dźwięki końca sceny (UJ3-18/19/20)
+- Usunięte stare efekty (S2_krzeslo, syntetyczne plecak/notatnik/długopis) — dawały „dziwne pstrykania”.
+- Nowe efekty ElevenLabs w `media/elevenlabs_nowe/efekty_S5/` (po 2 warianty, w każdym brak kliknięć):
+  - Dąbrowski (UJ3-18): fotel na kółkach — odsunięcie 4.0 s, siadanie 4.6 s, lekkie przysunięcie 5.4 s.
+  - Vera (UJ3-19): plecak 1.3 s, delikatne szuranie drewnianego krzesła 1.65–2.9 s, siadanie 3.05 s, dosunięcie 3.6 s, zeszyt na blat 5.5 s.
+  - UJ3-20: kartki 1.25 s, pisanie piórem 3.0 s do końca ujęcia.

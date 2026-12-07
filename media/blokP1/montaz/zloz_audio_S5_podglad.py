@@ -29,7 +29,7 @@ KW=[('E01-P1-001','VERA',H+'037_1795782942_SqYxswpn1mk9xEOsveEG.mp3',0.17,'UJ3-0
     ('E01-P1-011','DABROWSKI',H+'045_1795782956_t8AwcpfIeDRE0LQS2UTy.mp3',0.10,'UJ3-15',2.00),
     ('E01-P1-012','VERA',N+'E01_P1_vera/E01-P1-012_VERA_uczylam_sie_skromnie_take3.mp3',0.10,'UJ3-16',1.50),  # ECHO-117: skromnie, take3 wybrany przez wlasciciela
     ('E01-P1-013','DABROWSKI',N+'E01_P1_dabrowski/E01-P1-013_DABROWSKI_zaczynamy_spokojnie_take2.mp3',0.10,'UJ3-18',1.50)]  # ECHO-118: spokojnie, take2 wybrany przez wlasciciela
-E2=N+'efekty/'; D='media/dzwieki_dodatkowe/'; K='media/blokP1/audio/efekty_syntetyczne/'
+E2=N+'efekty/'; D='media/dzwieki_dodatkowe/'; K='media/blokP1/audio/efekty_syntetyczne/'; F='media/elevenlabs_nowe/efekty_S5/'
 # (opis, plik, moment zdarzenia w pliku [s], ujecie, moment w klipie [s], glosnosc)
 EF=[('pukniecie 1',K+'pukniecie.wav',0.0,'UJ3-05',3.6,0.5),('pukniecie 2',K+'pukniecie.wav',0.0,'UJ3-05',3.9,0.5),
     ('pukniecie 3',K+'pukniecie.wav',0.0,'UJ3-05',4.2,0.5),
@@ -38,14 +38,18 @@ EF=[('pukniecie 1',K+'pukniecie.wav',0.0,'UJ3-05',3.6,0.5),('pukniecie 2',K+'puk
     ('kubek na blacie',K+'kubek.wav',0.0,'UJ3-10',3.3,0.35),
     ('szelest papierow',E2+'S2_teczka_papiery.mp3',0.77,'UJ3-11',0.5,0.35),
     ('szelest papierow 2',E2+'S2_teczka_papiery.mp3',0.77,'UJ3-11',1.4,0.3),
-    ('krzeslo Dabrowskiego',D+'S2_krzeslo.mp3',0.45,'UJ3-18',4.4,0.5),
-    ('plecak o podloge',K+'plecak.wav',0.0,'UJ3-19',1.3,0.45),
-    ('krzeslo goscia odsuwane',D+'S2_krzeslo.mp3',0.45,'UJ3-19',1.7,0.45),  # ECHO-139: UJ3-19_v2 przesuwa fotelik 1.6-2.9 s
-    ('krzeslo goscia siadanie',D+'S2_krzeslo.mp3',0.45,'UJ3-19',3.3,0.45),
-    ('krzeslo goscia dosuwanie',D+'S2_krzeslo.mp3',0.45,'UJ3-19',3.9,0.3),
-    ('notatnik na blacie',K+'notatnik.wav',0.0,'UJ3-19',5.5,0.4),
-    ('kartki na blacie',E2+'S2_teczka_papiery.mp3',0.77,'UJ3-20',0.5,0.25),
-    ('dlugopis',K+'dlugopis.wav',0.0,'UJ3-20',1.5,0.25)]
+    # ECHO-143: nowe efekty ElevenLabs (bez pstrykniec), timing z klatek co 0.1-0.25 s
+    ('fotel na kolkach odsuniecie',F+'S5_fotel_kolka_odsuniecie_v2.mp3',0.05,'UJ3-18',4.0,0.45),
+    ('fotel siadanie',F+'S5_fotel_siadanie_v2.mp3',0.05,'UJ3-18',4.6,0.5),
+    ('fotel na kolkach przysuniecie',F+'S5_fotel_kolka_przysuniecie_v2.mp3',0.05,'UJ3-18',5.4,0.5),
+    ('plecak o podloge',F+'S5_plecak_podloga_v1.mp3',0.05,'UJ3-19',1.3,0.4),
+    ('krzeslo drewniane szuranie',F+'S5_krzeslo_drewniane_szuranie_v2.mp3',0.05,'UJ3-19',1.65,0.35),
+    ('krzeslo drewniane siadanie',F+'S5_krzeslo_drewniane_siadanie_v1.mp3',0.05,'UJ3-19',3.05,0.5),
+    ('krzeslo drewniane dosuwanie',F+'S5_krzeslo_drewniane_dosuwanie_v1.mp3',0.05,'UJ3-19',3.6,0.35),
+    ('zeszyt na blat',F+'S5_zeszyt_na_blat_v2.mp3',0.05,'UJ3-19',5.5,0.5),
+    ('kartki na blacie',E2+'S2_teczka_papiery.mp3',0.77,'UJ3-20',1.25,0.25),
+    ('pioro pisanie',F+'S5_pioro_pisanie_v2.mp3',0.05,'UJ3-20',3.0,0.35),
+    ('pioro pisanie cd',F+'S5_pioro_pisanie_v1.mp3',0.05,'UJ3-20',4.3,0.3)]
 TLA=[('media/elevenlabs_projekt/tla/S3_tlo_korytarz_uczelni_2026-11-27T12-35-42.mp3',0,START['UJ3-10'],0.6),
      ('media/elevenlabs_projekt/tla/S3_tlo_gabinet_2026-11-27T12-35-42.mp3',START['UJ3-10'],TOTAL,0.35)]
 
