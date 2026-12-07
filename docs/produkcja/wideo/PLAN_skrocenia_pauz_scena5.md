@@ -168,3 +168,49 @@ porównany klatka po klatce z v1, maks. MSE na klatkę; przesunięcie o 1 klatk�
 - Tło: przenikanie korytarz/gabinet 1 s jak w v2 (w v1 dziura −90 dBFS); min. RMS 50 ms w scenie −59,1 dBFS.
 - Muzyka v4: wzmocnienia odczytane z pliku −18,85 / −23,19 / −18,73 dB, różnica 50→30 4,5 dB (LUFS), 4,34/4,46 dB
   (regresja); dialog względem pliku sceny przesunięty o 0 próbek.
+
+## Runda 3 (ECHO-177, ocena v3: FAIL) — v4
+
+Poprawki: (1) Q21 A — L1 w całości jak v1: UJ3-03 od klatki 0 (przywrócone v1 13,00–14,79 s: studentka stoi i milczy
+przed odpowiedzią); (2) dwie luki graniczne z oceny (v3 ok. 62,4 s = L8 po „Dziękuję.”, ok. 74,5 s = L10 po „Rozumiem.”)
+skrócone tak, by przy pomiarze do końca wybrzmienia (−45 dB) były wyraźnie < 0,9 s: L8 — UJ3-12 out 3,333 → 3,167 s
+(usta zamknięte od 2,84; wybrzmienie do 3,085), UJ3-13 in 1,042 → 1,167 s (usta od 1,52); L10 — UJ3-15 in 1,667 → 1,917 s
+(usta od 2,21). Wybrzmienie nie jest ucinane (dźwięk kwestii biegnie niezależnie od cięcia obrazu; luka −45 dB > 0).
+(3) Pozostałe cięcia jak v3; milczenie po otwarciu drzwi jak v1. Skrypt `media/blokP1/montaz/zloz_S5_v4.py`, oś
+`S5_os_v4.json`, kontrola `S5_v4_kontrola.json`; film `E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v4.mp4` (108,83 s);
+muzyka 50/30/50 `media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v5.mp4` (+ `.json`). v2 i v3 bez zmian.
+
+| Luka | Kto → kto | v1 [s] | v4 [s] (−35 dB) | v4 [s] do końca wybrzmienia (−45 dB) | Wynik |
+|---|---|---|---|---|---|
+| L1 | VERA -> STUDENTKA | 4,910 | 4,910 | 4,880 | OK =v1 |
+| L2 | STUDENTKA -> VERA | 3,130 | 0,797 | 0,707 | OK <=0,9 s (-45 dB) |
+| L3 | VERA -> DABROWSKI | 14,940 | 14,940 | 14,830 | OK =v1 |
+| L4 | DABROWSKI -> VERA | 5,790 | 0,831 | 0,771 | OK <=0,9 s (-45 dB) |
+| L5 | VERA -> DABROWSKI | 2,820 | 0,904 | 0,784 | OK <=0,9 s (-45 dB) |
+| L6 | DABROWSKI -> DABROWSKI | 10,570 | 10,570 | 10,480 | OK =v1 |
+| L7 | DABROWSKI -> VERA | 4,150 | 0,775 | 0,725 | OK <=0,9 s (-45 dB) |
+| L8 | VERA -> DABROWSKI | 3,490 | 0,490 | 0,410 | OK <=0,9 s (-45 dB) |
+| L9 | DABROWSKI -> VERA | 4,030 | 0,780 | 0,670 | OK <=0,9 s (-45 dB) |
+| L10 | VERA -> DABROWSKI | 4,170 | 0,586 | 0,346 | OK <=0,9 s (-45 dB) |
+| L11 | DABROWSKI -> VERA | 3,520 | 0,770 | 0,620 | OK <=0,9 s (-45 dB) |
+| L12 | VERA -> DABROWSKI | 8,660 | 8,660 | 8,570 | OK =v1 |
+
+| Fragment bez dialogu | v1 [s] | v4 [s] | Różnica [ms] | Obraz (maks. MSE) | Równe ±1 klatka |
+|---|---|---|---|---|---|
+| poczatek sceny do 001 (UJ3-01, poczatek UJ3-02) | 6,005 | 6,005 | 0,0 | 0,0 | tak |
+| L1 calosc: po 001 do 002 (zerkanie na mape, studentka milczy przed odpowiedzia) | 4,910 | 4,910 | 0,0 | 0,02 | tak |
+| L1 czesc akcji: po 001 do konca UJ3-02 (studentka zerka na mape) | 2,905 | 2,905 | 0,0 | 0,0 | tak |
+| L3: po 003 do 004 (skladanie mapy, przejscie, pukanie, drzwi) | 14,940 | 14,940 | 0,0 | 1,01 | tak |
+| w tym: po 003 do konca UJ3-04 (skladanie mapy) | 4,195 | 4,195 | -0,3 | 1,01 | tak |
+| w tym: UJ3-05 (przejscie, pukanie) | 5,000 | 5,000 | 0,0 | 0,0 | tak |
+| w tym: UJ3-06/07 do 004 (drzwi, sekunda zaskoczenia) | 5,745 | 5,745 | 0,3 | 0,28 | tak |
+| koniec UJ3-09 po 006 (krok w tyl) | 1,565 | 1,565 | -0,3 | 0,74 | tak |
+| UJ3-10 (wejscie, drzwi, kubek) | 6,000 | 6,000 | 0,0 | 0,0 | tak |
+| L6 calosc: po 006 do 007 (z zagarnianiem papierow) | 10,570 | 10,570 | 0,0 | 0,74 | tak |
+| L12: po 012 do 013 (UJ3-16 po kwestii, kiwniecie UJ3-17) | 8,660 | 8,660 | 0,0 | 0,52 | tak |
+| po 013 do konca sceny (fotel, siadanie, zeszyt, pioro) | 13,775 | 13,775 | 0,3 | 0,0 | tak |
+
+- Kwestie nieucięte: tak. Synchronizacja vs v1: 0 klatek dla 13/13, maks. 0,73 ms — PASS.
+- Tło: min. RMS 50 ms w scenie −58,7 dBFS (bez dziur).
+- Muzyka v5: ustawione −18,72 / −23,16 / −18,72 dB wzgl. pliku (różnica 4,44 dB); odczyt z pliku regresją −18,85 / −23,19 /
+  −18,73 dB (4,34 / 4,46 dB), krótkoterminowe LUFS 4,4 dB; dialog przesunięty o 0 próbek.
