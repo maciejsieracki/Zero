@@ -100,3 +100,66 @@ W skryptach nie ma wywołań API. Koszt 0 potwierdzony.
 1. Sekcja 6 raportu: usunąć blokadę sceny 0 i wskazać `narzedzia/zloz_audio_scen.py` jako źródło miksu.
 2. Dla scen 1–4 jako plik obowiązujący wskazać podgląd z muzyką (ECHO-197) i od niego liczyć TP.
 3. Przy scenach 4 i 6 dopisać, że zapas TP jest mały i trzeba go sprawdzić po renderze.
+
+---
+
+# Runda 2 (ECHO-199, Q34 = A) — ocena wykonania, commit 3ac3d08
+
+**Werdykt ogólny: PASS-WITH-NOTES.** Wszystkie liczby z mojego pomiaru: ffmpeg `ebur128`, `md5`, `showspectrumpic` + numpy.
+Skryptów Operatora nie uruchamiałem.
+
+Wersje porównywane: „stara” = sc 1–4 podglądy z muzyką (v1/v3/v2/v2), T−10 v7, sc 6 v4; „nowa” = `_v2` / v8 / v5.
+
+## R2.1 Wyniki per scena
+
+| Poz. | Mowa nowa [LUFS] (stara) | Wzmocnienie mowy na kwestię, pasmo 300–3400 Hz [dB] | Muzyka w przerwach [dB] | Tło [dB] | I / TP [LUFS / dBTP] | MD5 obrazu = źródło | Audio = obraz [s] | Ocena |
+|---|---|---|---|---|---|---|---|---|
+| 1 | −20,5 (−22,8), detektor | +2,0 (1 kwestia) | 0,00 | cyfrowa cisza | −22,3 / −7,1 | tak | 44,500 = 44,500 | **PASS** |
+| 2 | −20,6 (−26,5), oś v10 | +4,1…+6,3 (13 kwestii) | −0,03 / −0,03 / −0,04 | przed 1. kwestią **−5,9**; przerwy −1,3, po ostatniej −3,0 ¹ | −22,6 / −1,9 | tak | 81,041 ≈ 81,042 | **PASS-WITH-NOTES** |
+| 3 | −19,9 (−26,4), detektor ścisły ² | +6,4…+6,8 (14 kwestii) | −0,02 | −0,14 | −23,1 / −3,0 | tak | 62,210 = 62,210 (przycięte) | **PASS** |
+| T−10 | −20,6 (−23,5), oś v7 | +2,9…+3,0 (5 fraz) | dżingiel −0,12 | przed **−5,9**, po −5,6 | −21,1 / −4,7 | tak (= v7) | 23,500 = 23,500 | **PASS** |
+| 4 | −20,5 (−23,5), detektor | +2,6…+3,1 (15 kwestii) | 0,00 / −0,01 | −0,01 | −21,2 / −3,2 | tak | 72,500 = 72,500 | **PASS** |
+| 5 (wzorzec) | −20,5, oś v7 | — | — | — | −22,0 / −2,8 | — | — | odniesienie |
+| 6 | −20,6 (−27,6), oś v4 | +6,1…+7,1 (14 kwestii) | −0,01 / −0,01 / −0,01 | −0,06 / −0,01 / −0,10 | −22,0 / **−1,1** | tak (= v4) | 73,041 ≈ 73,042 | **PASS-WITH-NOTES** |
+
+Muzyka i tło liczone regresją nowego pliku na [składowa muzyki = stara z muzyką − stara bez muzyki; stara bez muzyki]
+w oknach bez mowy (≥ 0,5 s od kwestii), R² ≥ 0,95. W oknach z mową regresja muzyki jest zaburzona przez mowę, więc jej nie oceniam.
+Mowa we wszystkich scenach mieści się w −20,5 ±1,0 LUFS i odpowiada scenie 5 (−20,5).
+
+¹ Sc 2: przed pierwszą kwestią czyste tło spadło o −5,9 dB, R² 0,996. W przerwach i po ostatniej kwestii są też efekty
+  (śmiech, kroki), których nie ściszano, dlatego spadek jest mniejszy. Na ucho trzeba sprawdzić, czy efekty nie wybijają się teraz ponad tło.
+² Sc 3: luźny detektor (P15 + 15 dB) wziął 16 odcinków bez mowy (korelacja dodatku ≈ 0) i dał −21,9, bo bramka objęła muzykę.
+  Na samych odcinkach mowy jest −19,9. Stara mowa z rundy 1 (−27,5 ±0,7) plus zmierzone +6,4…+6,8 dB daje −20,7…−21,1.
+  Wynik mieści się w tolerancji każdą metodą opartą tylko na mowie.
+
+## R2.2 True peak i przester (pkt 4)
+
+Szczyt w próbkach i mój szczyt po nadpróbkowaniu ×8 (FFT) zgadzają się z TP z `ebur128` co do 0,01 dB. Żadna scena nie ma
+próbek |x| ≥ 0,999. **Scena 6: −1,09 dBTP**, bez klipów i bez przesteru między próbkami. Zapas wynosi jednak tylko 0,09 dB, a każde
+ponowne kodowanie AAC (np. składanie części, ECHO-200) może go przekroczyć. Po złożeniu części trzeba zmierzyć TP sceny 6 jeszcze raz.
+
+## R2.3 Dublowanie / fazowanie mowy (pkt 7)
+
+Dla każdej kwestii zrobiłem 3 testy:
+- **Opóźnienie:** liczyłem korelację wzajemną D = nowy − stary ze starym miksem. Maksimum zawsze wypada na 0 próbek, korelacja 0,87–0,99
+  (sc 2 kwestie 52,9 s i 69,3 s: 0,77 / 0,66, bo w starym miksie jest tam głośna ulica i muzyka). Nie ma echa ani przesunięcia.
+- **Grzebień:** liczyłem cepstrum stosunku widm nowy/stary w paśmie 200–8000 Hz. Indeks grzebienia (pik / mediana) w kwestiach wynosi
+  2,7–58,6. Syntetyczne dublowanie tej samej kwestii (kopia opóźniona o 0,7 ms, to samo G) daje 200–8350, czyli 1–2 rzędy
+  wielkości więcej. Nie ma struktury grzebieniowej.
+- **Spektrogram:** porównałem stary i nowy fragment (sc 2 69,0–71,2 s, najsłabsze dopasowanie; sc 6 47,2–52,2 s, najwyższy indeks).
+  Struktura formantów i harmonicznych jest ta sama, tylko jaśniejsza. Nie widać rozmycia, podwójnych przejść ani wycięć.
+- Ograniczenie: nie słuchałem nagrań uchem. Rozrzut wzmocnienia kwestii w sc 2 (+4,1…+6,3) zgadza się z niskim dopasowaniem
+  części kwestii (Marta przez telefon, 017). Te kwestie są ok. 1–2 dB poniżej reszty, ale mowa całej sceny osiąga cel.
+
+## R2.4 T−10 v8 (pkt 8)
+
+- Obraz: MD5 strumienia wideo jest równy v7.
+- Dżingiel: przed pierwszą frazą muzyka wynosi −0,12 dB względem v7, a tło −5,9 dB.
+- Fraza „wu-ha-o” (15,4–21,0 s): dodatek D jest skorelowany ze starą frazą w 0,965 przy opóźnieniu 0, wzmocnienie +3,0 dB,
+  indeks grzebienia 23 (syntetyczne dublowanie: 6335). To to samo nagranie, tylko głośniej.
+
+## R2.5 Allowlista (pkt 5–6)
+
+Commit 3ac3d08 dodaje nowe wersje obok starych, niczego nie nadpisuje. Zmienia tylko raport, a skrypty i JSON dodaje
+w `media/miks_kontrola/`. `media/E01_ADAM_odcinki/` nie jest ruszany. Scena 0 jest bez zmian. Pomiarów sceny 0 z rundy 2
+nie weryfikowałem, to decyzja orkiestratora.
