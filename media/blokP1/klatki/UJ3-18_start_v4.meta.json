@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY the same office, camera, light, desk, window, blackboard, bookshelves, the empty wooden guest chair, Vera standing seen from behind with the backpack and map, and Dabrowski standing behind the desk. The ONLY change: REMOVE the door completely - NO door leaf, NO door frame, NO jamb, NO handle anywhere in the picture. At the LEFT edge there is only the plain painted wall continuing the blackboard wall (and the stacks of books on the floor); at the RIGHT edge only the bookshelves. Crop the view slightly tighter if needed so that no door is visible. EXACTLY TWO people. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/odrzucone/UJ3-18_start_v3_perspektywa_drzwi.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

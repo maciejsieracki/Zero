@@ -165,6 +165,13 @@ J = {
    'the picture - on the right edge there is only the bookshelf and plain wall, NO door, NO handle. Instead, at the LEFT '
    'edge of the picture, in the foreground, the single door leaf is hinged on the LEFT and stands OPEN into the room, '
    'turned against the left wall, seen at an angle, its handle on its free edge. ONE door only. EXACTLY TWO people. ' + ANIME),
+    'UJ3-18_start_v4': (['klatki/'], ['klatki/odrzucone/UJ3-18_start_v3_perspektywa_drzwi.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY the same office, camera, light, desk, window, blackboard, bookshelves, the empty wooden '
+   'guest chair, Vera standing seen from behind with the backpack and map, and Dabrowski standing behind the desk. The ONLY '
+   'change: REMOVE the door completely - NO door leaf, NO door frame, NO jamb, NO handle anywhere in the picture. At the '
+   'LEFT edge there is only the plain painted wall continuing the blackboard wall (and the stacks of books on the floor); '
+   'at the RIGHT edge only the bookshelves. Crop the view slightly tighter if needed so that no door is visible. EXACTLY '
+   'TWO people. ' + ANIME),
     'UJ3-13_start': (['klatki/'], ['klatki/UJ3-13_klatka0_stara.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY the same office, camera, framing, window, desk, papers and light, and Dabrowski SITTING '
    'behind the desk on the green chair, forearms on the desk. The ONLY change: his head is lifted and his eyes look to the '
