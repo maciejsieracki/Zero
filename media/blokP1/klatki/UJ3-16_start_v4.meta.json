@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY everything - office, camera, framing, light, furniture, Dabrowski, Vera's pose, face, backpack and clothes. ONE change only - which hand holds the map. Vera faces RIGHT, so her RIGHT arm is the arm NEAREST to the camera and her LEFT arm is on the FAR side of her body. Her near (RIGHT) hand must now be EMPTY, hanging relaxed down along her thigh. The folded map is held in her FAR (LEFT) hand, the left arm also hanging down, the folded map partly visible just in front of her far thigh, partly hidden behind her body. Only ONE map. EXACTLY TWO people, each once. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-16_start_v3.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

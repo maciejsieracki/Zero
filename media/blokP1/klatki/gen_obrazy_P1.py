@@ -134,6 +134,12 @@ J = {
    'hand, her left arm hanging relaxed DOWN along her body, the folded map at the height of her thigh (like in the second '
    'image); her right arm also hangs relaxed down. She looks at Dabrowski, her head turned RIGHT towards him. EXACTLY TWO '
    'people, each once. ' + ANIME),
+    'UJ3-16_start_v4': (['klatki/'], ['klatki/UJ3-16_start_v3.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY everything - office, camera, framing, light, furniture, Dabrowski, Vera\'s pose, face, '
+   'backpack and clothes. ONE change only - which hand holds the map. Vera faces RIGHT, so her RIGHT arm is the arm NEAREST to '
+   'the camera and her LEFT arm is on the FAR side of her body. Her near (RIGHT) hand must now be EMPTY, hanging relaxed down '
+   'along her thigh. The folded map is held in her FAR (LEFT) hand, the left arm also hanging down, the folded map partly '
+   'visible just in front of her far thigh, partly hidden behind her body. Only ONE map. EXACTLY TWO people, each once. ' + ANIME),
     # ECHO-139: krzeslo goscia = drewniany fotelik Z PODLOKIETNIKAMI jak w UJ3-18
     'UJ3-19_start_v2': (['klatki/'], ['klatki/UJ3-19_start.jpg', 'klatki/UJ3-18_start_v4.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY that office, camera, framing, light, desk, Dabrowski sitting behind the desk and Vera '
