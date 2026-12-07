@@ -157,6 +157,29 @@ J = {
    'its hinges on the LEFT and the lever handle on the RIGHT. ONE change only: add ONE small rectangular FROSTED GLASS '
    'window in the UPPER part of the door leaf, the same as on the doors in the second image (matte, translucent, light '
    'grey, no text, nothing visible through it). No board, no papers, no stickers. ' + ANIME),
+    'UJ3-01_start_v2': (['klatki/'], ['klatki/UJ3-01_klatka0_stara.jpg', 'klatki/UJ3-05_start_v2.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY that corridor, camera, perspective, windows, radiators, ceiling lamps, floor, light '
+   'and the doors in the same places; nobody in the corridor. Change ONLY the office doors on the RIGHT wall: each must be '
+   'the same plain dark brown wooden door as in the second image, with ONE small FROSTED GLASS window in the UPPER part. '
+   'On every door on the right wall the lever handle is on the edge NEAREST to the camera (the right edge of the door as '
+   'seen in this picture) and the hinges on the far edge. REMOVE the cork board and ALL papers, stickers, signs and name '
+   'plates. The door at the far end of the corridor stays as it is. EXACTLY ZERO people. ' + ANIME),
+    'UJ3-04_start_v3': (['klatki/'], ['klatki/UJ3-04_start_v2.jpg', 'klatki/UJ3-05_start_v2.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY everything - Vera, her face, hair, sweater, backpack, the unfolded map, the camera, '
+   'framing, light, and the doors with frosted glass windows behind her. ONE change only: on EVERY door in the background '
+   'the lever handle must be on the RIGHT edge of the door (as in the second image), not on the left; hinges on the left '
+   'edge. No boards, no papers, no stickers. EXACTLY ONE person. ' + ANIME),
+    'UJ3-01_start_v3': (['klatki/'], ['klatki/odrzucone/UJ3-01_start_v2.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY everything - corridor, perspective, windows, lamps, floor, light, the doors with frosted '
+   'glass windows. ONE change only - the side of the handles and hinges on the doors of the RIGHT wall. On EVERY door of '
+   'the right wall MOVE the lever handle to the vertical edge of the door that is CLOSER to the camera (on the big nearest '
+   'door: its RIGHT edge in this picture, next to the bottom-right corner of the frame) and put the hinges on the edge that '
+   'is FARTHER from the camera (towards the end of the corridor). No other change. EXACTLY ZERO people. ' + ANIME),
+    'UJ3-04_start_v4': (['klatki/'], ['klatki/odrzucone/UJ3-04_start_v3.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY everything - Vera, face, hair, sweater, backpack, map, camera, framing, light, the doors '
+   'with frosted glass windows behind her. ONE change only: on the narrow door in the middle of the background, MOVE the '
+   'lever handle from its LEFT edge to its RIGHT edge, at the same height; every door in the picture has the handle on its '
+   'RIGHT edge. No other change. EXACTLY ONE person. ' + ANIME),
     'UJ3-04_start_v2': (['klatki/'], ['klatki/UJ3-04_klatka0_stara.jpg', 'klatki/UJ3-05_start_v2.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY Vera, her face, hair, sweater, backpack, the unfolded map in her hands, the camera, '
    'framing and light. Change ONLY the doors in the background behind her: they must look like the doors in the second '

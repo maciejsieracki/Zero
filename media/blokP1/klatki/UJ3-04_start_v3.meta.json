@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY everything - Vera, her face, hair, sweater, backpack, the unfolded map, the camera, framing, light, and the doors with frosted glass windows behind her. ONE change only: on EVERY door in the background the lever handle must be on the RIGHT edge of the door (as in the second image), not on the left; hinges on the left edge. No boards, no papers, no stickers. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-04_start_v2.jpg",
+  "klatki/UJ3-05_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY that corridor, camera, perspective, windows, radiators, ceiling lamps, floor, light and the doors in the same places; nobody in the corridor. Change ONLY the office doors on the RIGHT wall: each must be the same plain dark brown wooden door as in the second image, with ONE small FROSTED GLASS window in the UPPER part. On every door on the right wall the lever handle is on the edge NEAREST to the camera (the right edge of the door as seen in this picture) and the hinges on the far edge. REMOVE the cork board and ALL papers, stickers, signs and name plates. The door at the far end of the corridor stays as it is. EXACTLY ZERO people. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-01_klatka0_stara.jpg",
+  "klatki/UJ3-05_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

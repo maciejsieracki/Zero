@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY everything - Vera, face, hair, sweater, backpack, map, camera, framing, light, the doors with frosted glass windows behind her. ONE change only: on the narrow door in the middle of the background, MOVE the lever handle from its LEFT edge to its RIGHT edge, at the same height; every door in the picture has the handle on its RIGHT edge. No other change. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/odrzucone/UJ3-04_start_v3.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

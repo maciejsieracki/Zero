@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: keep EXACTLY everything - corridor, perspective, windows, lamps, floor, light, the doors with frosted glass windows. ONE change only - the side of the handles and hinges on the doors of the RIGHT wall. On EVERY door of the right wall MOVE the lever handle to the vertical edge of the door that is CLOSER to the camera (on the big nearest door: its RIGHT edge in this picture, next to the bottom-right corner of the frame) and put the hinges on the edge that is FARTHER from the camera (towards the end of the corridor). No other change. EXACTLY ZERO people. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/odrzucone/UJ3-01_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
