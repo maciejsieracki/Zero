@@ -145,3 +145,24 @@ TESTY:  <checklista: liczba PASS/FAIL/UWAGA; lista FAIL z miejscem w kadrze>
 KOSZT:  <USD>
 NASTĘPNY KROK: <runda poprawek / Final Control / właściciel>
 ```
+
+## 10. Dopisek PROCES-013 (2026-12-07) — nowe błędy klatek i generowanie przez API GPT
+
+Ślad zmian: dopisek tematu ZERO-E01-PROCES-013 (polecenie właściciela w pauzie ECHO-201); wcześniejsze sekcje bez zmian.
+Błędy zaobserwowane w klatkach sceny 6, wstawki T−10 i referencji sali PSE — pełne wpisy w `docs/produkcja/REJESTR_BLEDOW_E01.md`
+(B-182…B-193), punkty kontrolne w `docs/produkcja/CHECKLISTY_KONTROLI_E01.md` sekcja 5a (K-23…K-35) i 5f (KK-01, KK-03).
+
+Operator — przed poleceniem:
+1. Tabela rekwizytów z LICZBĄ sztuk, modelem i orientacją na każde ujęcie (2 kartki, 1 telefon stacjonarny, smartfon ekranem w dół…); w poleceniu „exactly N …, no other …” (B-183, B-184).
+2. Pełna sala = każde krzesło zajęte, nikt nie stoi, statyści niepodobni do bohaterów; wolne tylko miejsce ustalone w ECHO (B-182).
+3. Strony w układzie KADRU („frame-left/right”, „strona bliższa kamerze”), anatomiczne tylko dodatkowo (B-185).
+4. Tło zbliżeń z klatki kanonicznej sceny, nie z referencji z dwuznacznym elementem („the ONLY map screen is …”) (B-186).
+5. „Blank keys, no letters, no digits, no logos”; teksty do czytania tylko w montażu (B-187, K-35).
+6. Kadr detalu: gdzie stoi kamera, co przy której krawędzi, czego nie ma w kadrze (B-188).
+7. Poprawka = edycja lokalna (albo bezpłatne przycięcie/retusz); po edycji porównanie z poprzednią wersją i z oryginałem w miejscu łatki (B-189, B-190, B-191).
+8. Edycja hurtowa: tabela plik → scena → kanon; pliki z innym kanonem wyłączone (B-192).
+9. W poleceniu postaci zwróconej do kamery/rozmówcy: „no bow, no head bow” (B-193).
+
+Evaluator — dodatkowo: liczenie krzeseł/osób/rekwizytów na pełnej klatce, tabela lewo/prawo, liczba ekranów z mapą, różnica pikseli z poprzednią wersją (poza obszarem ≤ 0,5/255, przesunięcie 0 ±2 px), profile jasności łatek.
+
+Generowanie przez API GPT (ECHO-201): test na jednym obrazie i potwierdzony koszt/limit przed pierwszą serią; wejście = referencja postaci + klatka kanoniczna sceny; „generowanie do skutku” (ECHO-155) nie zwalnia z oceny — każda wersja `_vN` przechodzi Evaluatora wg sekcji 5a; nic nie nadpisujemy (stare do `odrzucone/`).

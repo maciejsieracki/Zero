@@ -128,7 +128,7 @@ Przed pierwszą klatką sceny wypełnij **mapę miejsca** (plan z góry) z polam
 | | **Tła i poziomy** | | | |
 | A-14 | Sprawdź, czy tło brzmi jak to miejsce (biuro, nie transformator; cichy oddział; laboratorium bez ulicy) i nie ma ciągłego buczenia. | volumedetect lowpass=200 vs highpass=200 (niskie ≥ 15 dB ciszej); silencedetect −65 dB (tło ma przerwy); odsłuch. | B-139, B-140, B-141 | ☐ OK ☐ FAIL |
 | A-15 | Sprawdź, czy przewidziane tła z inwentarza audio zostały użyte albo jest zapisana decyzja. | Inwentarz audio vs lista ścieżek w miksie. | B-146 | ☐ OK ☐ FAIL |
-| A-16 | Sprawdź, czy tło jest ≥ 15–20 dB poniżej kwestii, drobne efekty ≥ 20 dB poniżej mowy, a kwestie są wyrównane (rozrzut ≤ 2 LU). | ebur128/volumedetect: kwestie, tło w oknach bez mowy, efekty osobno. | B-135, B-136, B-137 | ☐ OK ☐ FAIL |
+| A-16 | [Próg tła ZASTĄPIONY przez A-21 / B-202 (ECHO-185/188/199): tło ≥ 27 LU pod mową; część o efektach i rozrzucie kwestii obowiązuje] Sprawdź, czy tło jest ≥ 15–20 dB poniżej kwestii, drobne efekty ≥ 20 dB poniżej mowy, a kwestie są wyrównane (rozrzut ≤ 2 LU). | ebur128/volumedetect: kwestie, tło w oknach bez mowy, efekty osobno. | B-135, B-136, B-137 | ☐ OK ☐ FAIL |
 | A-17 | Sprawdź, czy plik ma strumień audio i dźwięk w każdym ujęciu (> −60 dB). | ffprobe + volumedetect w oknie każdego ujęcia. | B-138 | ☐ OK ☐ FAIL |
 
 ## 4. Montaż i plik dla właściciela (oraz proces)
@@ -155,9 +155,108 @@ Przed pierwszą klatką sceny wypełnij **mapę miejsca** (plan z góry) z polam
 | M-14 | Sprawdź, czy dokumentacja (scenopis wg filmu, karty, REGENERACJA) odpowiada temu, co jest w filmie, a nowe błędy są dopisane do rejestru. | Scenopis vs złożona scena (czasy, ujęcia, akcje); nowe uwagi → pozycje B-nnn. | B-176, B-177 | ☐ OK ☐ FAIL |
 | M-15 | Sprawdź, czy wynik skryptów pomocniczych (dopasowanie kwestii do ujęć) przypisuje każdą kwestię do dokładnie jednego ujęcia. | Lista kwestii sceny vs wynik skryptu. | B-179 | ☐ OK ☐ FAIL |
 
+## 5. Checklisty tematyczne — uzupełnienie PROCES-013 (ECHO-150…201, sceny 5–6, T−10, miks, części)
+
+Dopisane 2026-12-07 (ZERO-E01-PROCES-013). Obowiązują RAZEM z sekcjami 1–4 (nie zamiast nich). Każdy punkt: wynik **OK** albo **FAIL**, odsyła do pozycji B-nnn w `REJESTR_BLEDOW_E01.md`. Wzorce liczbowe: mowa −20,5 LUFS (odcinki mowy), muzyka względem pliku −18,8 / −23,2 / −18,8 dB, tło ≥ 27 LU pod mową, TP ≤ −1 dBTP, bez limitera.
+
+### 5a. Generowanie i weryfikacja klatek / zdjęć (także przyszłe generowanie przez API GPT)
+
+| ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
+|---|---|---|---|---|
+| K-23 | Sprawdź, czy każde widoczne krzesło przy biurku jest zajęte przez siedzącego, pracującego człowieka, a wolne jest tylko jedno ustalone miejsce (w planie ogólnym) — w zbliżeniach zero wolnych. | Pełna klatka + wycinek ×3–5 każdego krzesła; liczba wolnych: 1 (plan ogólny) / 0 (reszta); krzesło nierozstrzygalne = FAIL do wyjaśnienia. | B-182 | ☐ OK ☐ FAIL |
+| K-24 | Sprawdź, czy nikt w tle nie stoi i nikt nie przypomina bohaterów (kok, kolor włosów, telefon przy uchu, strój). | Głowa wyżej niż linia głów siedzących na tej samej głębokości = stoi; wycinek ×2 każdej osoby obok referencji bohaterów. | B-182 | ☐ OK ☐ FAIL |
+| K-25 | Sprawdź, czy liczba sztuk każdego rekwizytu (kartki, telefony, monitory, kubki) jest równa liczbie z tabeli rekwizytów — w każdym ujęciu, w którym miejsce jest w kadrze. | Tabela rekwizytów z liczbą sztuk; policz na pełnej klatce + wycinek ×3 blatu; każda różnica = FAIL. | B-183 | ☐ OK ☐ FAIL |
+| K-26 | Sprawdź, czy rekwizyt ma ten sam model, orientację i elementy we wszystkich ujęciach (ekranem w dół/do góry, telefon ekranem do policzka, słuchawki z mikrofonem, przycisk home). | Wycinki ×3 rekwizytu ze wszystkich ujęć w jednym rzędzie, porównane z tabelą rekwizytów. | B-184 | ☐ OK ☐ FAIL |
+| K-27 | Sprawdź, czy strony (ręka, ucho, mikrofon, położenie na blacie) zgadzają się z kartą po przeliczeniu z układu kadru na układ postaci, a polecenie opisuje strony w układzie kadru. | Wycinek twarzy ×2: które ucho widać (bliższe kamerze), skąd wchodzi ramię; tabela lewo/prawo w raporcie; w poleceniu słowa „frame-left/right”. | B-185 | ☐ OK ☐ FAIL |
+| K-28 | Sprawdź, czy w kadrze jest dokładnie tyle ekranów/telebimów z mapą, ile w mapie miejsca, po właściwej stronie, a tło zbliżenia pochodzi z klatki kanonicznej sceny (w dużym zbliżeniu tło nieostre, bez czytelnej mapy). | Policz ekrany z mapą (np. = 1); strona telebimu i okien vs mapa miejsca dla tej kamery; plik tła w poleceniu = klatka kanoniczna. | B-186 | ☐ OK ☐ FAIL |
+| K-29 | Sprawdź, czy na klawiaturach, ekranach i kartkach nie ma czytelnych znaków, cyfr ani logo marek. | Wycinek ×3 każdej klawiatury i ekranu; resztki 1–5 px niewidoczne w 480p = UWAGA; w poleceniu „blank keys, no letters, no digits, no logos”. | B-187 | ☐ OK ☐ FAIL |
+| K-30 | Sprawdź, czy kolejność planów od kamery jest fizycznie możliwa (nic, co stoi „za”, nie leży bliżej kamery) i czy opis kadru detalu mówi, co jest przy której krawędzi. | Plan ułożenia blatu/sali obok klatki; kolejność warstw od kamery. | B-188 | ☐ OK ☐ FAIL |
+| K-31 | Sprawdź, czy poprawka zmieniła tylko poprawiany obszar: kadr nieprzesunięty, postać nieprzerysowana, elementy „OK” z poprzedniej oceny nadal OK, a sąsiednie ujęcia nadal różnią się planem. | Różnica pikseli z poprzednią wersją: poza obszarem ≤ 0,5/255; przesunięcie górnej części kadru 0,0 (±2 px); różnica jasności sąsiednich ujęć (427×240) ≤ ok. 20 = ten sam kadr = FAIL. | B-189, B-191 | ☐ OK ☐ FAIL |
+| K-32 | Sprawdź, czy po edycji nie ma śladów łatki: przezroczystych postaci/mebli, „duchów” usuniętych przedmiotów, smug, obcych odcieni. | Mapa różnic + wycinki ×3–6 z autokontrastem; profil jasności w poprzek łatki (spadek > ok. 20 = smuga); R−G blatu/podłogi ±2 od oryginału. | B-190 | ☐ OK ☐ FAIL |
+| | **Generowanie przez API GPT (od ECHO-201)** | | | |
+| K-33 | Sprawdź, czy pierwsza seria nowym narzędziem zaczęła się od testu na jednym obrazie, a koszt/limit dostawcy był potwierdzony przed serią i każda wersja (także przy generowaniu „do skutku”, ECHO-155) przeszła Evaluatora. | Raport: plik testowy, potwierdzenie kosztu, raport Evaluatora dla każdej wersji `_vN`. | B-189, B-190 | ☐ OK ☐ FAIL |
+| K-34 | Sprawdź, czy polecenie dla generatora obrazu zawiera: referencję postaci i klatkę kanoniczną sceny jako wejście, liczbę osób i liczbę sztuk rekwizytów („exactly N”), strony w układzie kadru, zakaz tekstów/logo, zakaz stojących statystów i sobowtórów — i nie zawiera starych, sprzecznych zdań. | Polecenie obok karty i tabeli rekwizytów, pozycja po pozycji (jak K-19). | B-182, B-183, B-185, B-186, B-187 | ☐ OK ☐ FAIL |
+| K-35 | Sprawdź, czy teksty, które mają być czytelne (napis czasu, pasek, nazwa na wyświetlaczu), NIE są generowane w obrazie, tylko dodawane w montażu. | Lista napisów sceny: każdy oznaczony „montaż”; obraz bez czytelnego tekstu (K-29). | B-187, B-216 | ☐ OK ☐ FAIL |
+
+### 5b. Wideo z klatek
+
+| ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
+|---|---|---|---|---|
+| W-29 | Sprawdź, czy zwolnienie obrazu (≤ ok. 30%, tylko w oknie mowy) jest zrobione interpolacją ruchu, a nie powtarzaniem klatek. | numpy: różnice kolejnych klatek — brak zer co N klatek poza statyką; ruch głowy i mrugnięcie klatka po klatce bez zdublowanych konturów. | B-194 | ☐ OK ☐ FAIL |
+| W-30 | Sprawdź, czy na końcu i na początku ujęcia nie ma ust otwartych lub ruchomych bez dźwięku. | Wycinek ust co 0,1 s; odcinek bez dźwięku przy otwartych/ruchomych ustach ≥ 0,4 s = FAIL. | B-195 | ☐ OK ☐ FAIL |
+| W-31 | Sprawdź, czy ruch ust w każdej kwestii pokrywa nagranie: \|Δ start\| ≤ 0,15 s i brak odcinka niezgodności ≥ 0,4 s (wyjątek: kwestia z decyzją o równym rozkładzie nadwyżki). | Arkusz wycinków ust co 0,1 s vs obwiednia mowy w miksie. | B-196 | ☐ OK ☐ FAIL |
+| W-32 | Sprawdź PRZED generowaniem, czy okna ust w karcie i specyfikacji są policzone z pliku audio, który faktycznie wchodzi do miksu (próg −35 dBFS, ≥ 3 ramki 10 ms) i różnią się od pomiaru o ≤ 40 ms. | Skrypt Δ start/Δ koniec dla każdej kwestii; nazwa pliku w karcie = plik w skrypcie miksu. | B-197 | ☐ OK ☐ FAIL |
+| W-33 | Sprawdź PRZED generowaniem, czy długość klipu ≥ wycinek z mową + 1 s zapasu. | Tabela ujęć: długość_generowana − wycinek ≥ 1,0 s. | B-198 | ☐ OK ☐ FAIL |
+
+### 5c. Audio i miks
+
+| ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
+|---|---|---|---|---|
+| A-18 | Sprawdź, czy każdy plik kwestii ma głos postaci z tabeli głosów i tekst kwestii (nie cudzy plik, nie inna kwestia, dziecko nie dorosłym głosem). | `media/elevenlabs_historia/indeks.json`: voice_name i text dla każdej kwestii; 100% zgodności. | B-199 | ☐ OK ☐ FAIL |
+| A-19 | Sprawdź, czy muzyka (i dżingiel) ma względem pliku muzyki ok. −18,8 dB przed pierwszą i po ostatniej kwestii oraz ok. −23,2 dB pod dialogiem (±0,5 dB), z rampami 0,5 s na starcie 1. i końcu ostatniej kwestii. | Stem = miks − wersja bez muzyki; regresja względem pliku muzyki w oknach 0,25–0,5 s; różnica przed−pod 4,3–4,6 dB. | B-200 | ☐ OK ☐ FAIL |
+| A-20 | Sprawdź, czy rampa wejścia jest liczona od faktycznego początku dźwięku (pierwsza próbka > −60 dBFS): 0,5 s dla muzyki tła, ok. 20 ms dla dżingla z uderzeniem, bez skoku i bez trzasku. | Pierwsze 0,25 s stemu dżingla ≤ 1 dB pod korpusem; muzyka bez skoku > 6 dB w 50 ms; pierwsze próbki ~0. | B-201 | ☐ OK ☐ FAIL |
+| A-21 | Sprawdź, czy tło (ambient, klawiatura, gwar) jest cichym szumem: mowa − tło ≥ 27 LU (wyjątek tylko zapisany w karcie/ECHO), a efekty zdarzeń zostały bez zmian. **Zastępuje próg tła z A-16.** | ebur128/RMS tła w oknach ≥ 0,5 s od mowy vs mowa; przy zmianie: regresja tło −6,0 ±0,1 dB, dialog ±0,1 dB. | B-202, B-135 | ☐ OK ☐ FAIL |
+| A-22 | Sprawdź, czy mowa sceny ma −20,5 LUFS ±1,0 LU na odcinkach mowy (wzorzec sc. 5), podniesiona przy złożeniu skryptem sceny, bez dublowania. | ebur128 na odcinkach mowy (detektor −35 dBFS); korelacja różnicy nowa−stara z maksimum na 0 próbek, cepstrum bez grzebienia. | B-203 | ☐ OK ☐ FAIL |
+| A-23 | Sprawdź, czy szczyt po KAŻDYM renderze/kodowaniu (scena i część) jest ≤ −1 dBTP i żadna próbka nie jest obcięta. | ebur128 TP + nadpróbkowanie ×8; 0 próbek \|x\| ≥ 0,999. | B-204 | ☐ OK ☐ FAIL |
+| A-24 | Sprawdź, czy charakter muzyki pasuje do każdej części sceny (miejsce, nastrój), a zmiana utworu wypada na cięciu. | Tabela części sceny vs utwór; przejście ±0,1 s od cięcia; odsłuch. | B-205 | ☐ OK ☐ FAIL |
+| A-25 | Sprawdź, czy dżingiel/sygnał ma charakter z decyzji (np. serwis TV: rytmiczne sygnały 3–4 s, bez motywów realnych stacji), wybór właściciela jest zapisany, a plik źródłowy nie przesterowuje miksu. | Opis charakteru w raporcie + ECHO z wyborem; szczyt źródła po dekodowaniu; 0 próbek ≥ 0,999 w miksie. | B-206 | ☐ OK ☐ FAIL |
+| A-26 | Sprawdź, czy w miksie nie ma limitera ani normalizacji (poziomy ustawione stałym wzmocnieniem). | Szczyt stemu = szczyt pliku + wzmocnienie (±0,2 dB); log skryptu miksu bez `alimiter`/`loudnorm`/`dynaudnorm`. | B-200, B-203, B-204 | ☐ OK ☐ FAIL |
+
+### 5d. Montaż i timing
+
+| ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
+|---|---|---|---|---|
+| T-01 | Sprawdź, czy każda odpowiedź w dialogu zaczyna się ≤ 1,0 s po końcu poprzedniej kwestii (dłużej tylko przy akcji/ciszy zapisanej w scenariuszu). | Obwiednia RMS 10 ms: luka przy progu −35 dB i do końca wybrzmienia; > 1,0 s bez zapisu = FAIL; 0,95–1,0 s = UWAGA. | B-209 | ☐ OK ☐ FAIL |
+| T-02 | Sprawdź, czy NIE skrócono żadnego fragmentu bez dialogu (przejście, chodzenie, czynność, odejście, zapisana dłuższa przerwa) bez wyraźnego polecenia właściciela. | Dopasowanie klatek nowa ↔ poprzednia (MSE + DP): wycięcia tylko między kwestią a odpowiedzią; odcinki bez dialogu = poprzednia ±1 klatka. | B-208 | ☐ OK ☐ FAIL |
+| T-03 | Sprawdź, czy wstawka/scena w stylu TV nie ma za długiego ujęcia przed pierwszym słowem (pierwsze słowo ≤ ok. 3,5 s od startu; ok. 0,5 s po cięciu na mówiącą) — skrócenie istniejącego ujęcia tylko na polecenie. | Obwiednia −35 dB: czas do pierwszej sylaby; obraz i mowa przesunięte o tę samą liczbę klatek. | B-211 | ☐ OK ☐ FAIL |
+| T-04 | Sprawdź, czy paski i napisy informacyjne są tylko tam, gdzie decyzja (np. pasek WHO znika na cięciu do zbliżenia), a obraz pod zdjętym paskiem jest czysty. | Odchyłka od wzorca paska klatka po klatce: ostatnia klatka z paskiem = ostatnia przed cięciem. | B-210 | ☐ OK ☐ FAIL |
+| T-05 | Sprawdź, czy ujęcie kończy się przed pierwszym ruchem niezapisanym w karcie (obrót głowy, spojrzenie w bok, wyjście z pozy). | Ostatnie 2 s co 0,1 s: przesunięcie twarzy ≤ 2 px w ostatnich 0,5 s; spadek dopasowania twarzy = początek ruchu. | B-212 | ☐ OK ☐ FAIL |
+| T-06 | Sprawdź PRZED generowaniem, czy karta ujęć ma okna mowy, długości klipów i momenty gestów policzone ze zmierzonego audio (gest ≥ moment wywołującego dźwięku, akcje poza wycinkiem oznaczone), a suma wycinków = długość sceny. | Skrypt kontroli czasów (jak `KONTROLA_czasow_scena6.md`): Δ ≤ 40 ms, zapas ≥ 1 s, suma wycinków. | B-197, B-198, B-217 | ☐ OK ☐ FAIL |
+| T-07 | Sprawdź, czy wyciszenie końca zaczyna się po szczycie ostatniego efektu zdarzenia, a każde zdarzenie w kadrze ma dźwięk. | Szczyt efektu (pasmo > 3 kHz) = poprzednia wersja ±0,5 dB; start wyciszenia > czas szczytu; ostatnie próbki ~0. | B-213 | ☐ OK ☐ FAIL |
+| T-08 | Sprawdź, czy synchronizacja A/V jest co do klatki: audio = obraz (±1 ms) w każdej scenie, a w złożeniu przesunięcie audio względem źródła = 0 próbek na początku i końcu każdej sceny. | ffprobe długości; korelacja audio część ↔ źródło; SSIM klatka do klatki przy przesunięciu 0 i ±1. | B-214, B-215 | ☐ OK ☐ FAIL |
+| T-09 | Sprawdź, czy każdy tekst ekranu wymagany przez scenariusz (wyświetlacz, pasek, napis czasu) jest w filmie, czytelny, w granicach ekranu, obrócony zgodnie z urządzeniem i znika przed zasłonięciem. | Lista napisów scenariusza vs klatki co 0,2 s; kąt ±2°. | B-216 | ☐ OK ☐ FAIL |
+| T-10 | Sprawdź, czy źródła (sceny) mają ciągłe znaczniki czasu: każda klatka co 1/24 s, bez zdublowanych/wydłużonych klatek, przed złożeniem. | ffprobe `pts_time` klatka po klatce: liczba odstępów ≠ 1/24 s = 0; luki wyrównane `fps=24`. | B-214 | ☐ OK ☐ FAIL |
+
+### 5e. Wymowa
+
+| ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
+|---|---|---|---|---|
+| WY-01 | Sprawdź, czy „WHO” w każdej kwestii jest w polu „TEKST DO WKLEJENIA” zapisane fonetycznie „wu-ha-o”, a na pasku/w napisach zostaje „WHO”. | grep pola do wklejenia; T−10 zrobione (v3), **E01-S07-005** („WHO i Interpol…”) — do nagrania tak samo. | B-207 | ☐ OK ☐ FAIL |
+| WY-02 | Sprawdź przed nagraniem każdy skrót, symbol i liczbę z listy E01 (zapis fonetyczny w polu do wklejenia; wariant „do testu” = decyzja przed nagraniem): **R-17** (E01-S05-001, „er siedemnaście”; sc. 6 już nagrana — sprawdzić odsłuchem), **Y** („igrek”: E01-P1-007, S07-003, W05-001), **XY / XX** („iks-igrek”, „iks-iks”: E01-P2-001), **rs1799945** (słownie: E01-P2-002), **Ares IV** („Ares cztery”) i **ESA** („Esa” albo „E-S-A” — do decyzji: E01-S06-006), **HYV-1** (E01-S14-001; wariant EN literowany „H-Y-V-one”, wariant PL — do decyzji). | Lista z `docs/produkcja/audio/E01_elevenlabs_kwestie.txt` (pola „Wymowa:”) odhaczona kwestia po kwestii. | B-207 | ☐ OK ☐ FAIL |
+| WY-03 | Sprawdź po nagraniu każdą kwestię ze skrótem: odsłuch samego fragmentu przez właściciela przed zamknięciem tematu + pomiar spółgłoski (np. „w” = przewężenie ok. 20–25 dB i szum 2,5–8 kHz; brak = „ł” = FAIL). | Fragment audio wysłany osobno; widmo/obwiednia w paśmie 2,5–8 kHz vs < 1 kHz. | B-207 | ☐ OK ☐ FAIL |
+
+### 5f. Kultura i kanon
+
+| ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
+|---|---|---|---|---|
+| KK-01 | Sprawdź, czy nikt nie kłania się po azjatycku (Polska — powitanie bez ukłonu), także prezenterzy i rozmówcy; w poleceniu „no bow, no head bow”. | Klatki co 0,1 s pierwszych i ostatnich 2 s każdego ujęcia z postacią zwróconą do kamery/rozmówcy: pochylenie i powrót > ok. 5% wysokości twarzy = FAIL. | B-193 | ☐ OK ☐ FAIL |
+| KK-02 | Sprawdź, czy napisy czasu retrospekcji są po angielsku („WARSAW. 40 YEARS AGO”, „WARSAW. 29 YEARS AGO”, „WARSAW. 15 YEARS AGO”, „OSLO. 12 YEARS AGO”), a polecenia dla generatora podają właściwą epokę (scena 5: ok. 40 lat przed teraźniejszością, nie „about 15 years ago”). | Klatki 0,5–4,5 s sceny (tekst znak po znaku); grep „years ago” w poleceniach. | B-152, B-180 | ☐ OK ☐ FAIL |
+| KK-03 | Sprawdź przed edycją hurtową, czy każdy plik ma przypisaną scenę i kanon, a reguła nie łamie kanonu innej sceny (np. sala Zero Day ma być pusta). | Tabela plik → scena → kanon w raporcie; liczba plików z kanonem sprzecznym z regułą = 0. | B-192 | ☐ OK ☐ FAIL |
+
+### 5g. Dostarczenie
+
+| ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
+|---|---|---|---|---|
+| D-01 | Sprawdź, czy plik do recenzji ma pełną jakość (bez limitu 25 MB): stream copy przy identycznych SPS/PPS, inaczej kodowanie wizualnie bezstratne; audio AAC wysokiej jakości. | SSIM część ↔ źródło klatka do klatki: średnio ≥ 0,999, min. ≥ 0,996; ffprobe parametrów. | B-226 | ☐ OK ☐ FAIL |
+| D-02 | Sprawdź, czy części mają ok. 4 min, są cięte na granicy scen, a żadna scena nie jest skrócona. | Liczba klatek części = suma klatek scen; każda scena raz, w kolejności filmu. | B-226 | ☐ OK ☐ FAIL |
+| D-03 | Sprawdź, czy nic nie zostało nadpisane: każda nowa wersja pliku i planszy ma nową nazwę `_vN`, stara zostaje (lub `git mv` do `odrzucone/`), a plansza pokazuje status z oceny. | `git log --follow` każdego zmienionego pliku: jedna treść na nazwę; `git show --name-status` bez „M” na plikach mediów. | B-225 | ☐ OK ☐ FAIL |
+| D-04 | Sprawdź, czy mierzono i składano wersje obowiązujące wg ostatniego ECHO (tabela scena → plik → ECHO). | Tabela w raporcie vs `autobot/DECYZJE.md`. | B-224 | ☐ OK ☐ FAIL |
+| D-05 | Sprawdź, czy każdy plik w repo ma ≤ 90 MB, `moov` przed `mdat` (faststart) i dekoduje się w całości bez błędów. | `kontrola_rozmiaru.sh`; ffprobe kolejności atomów; `ffmpeg -v error -i plik -f null -`. | B-226, B-155 | ☐ OK ☐ FAIL |
+
+### 5h. Proces (orkiestrator i subagenci)
+
+| ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
+|---|---|---|---|---|
+| PR-01 | Sprawdź, czy każde pytanie do właściciela ma numer Qnn i warianty A/B/C. | Przegląd wiadomości przed wysłaniem. | B-221 | ☐ OK ☐ FAIL |
+| PR-02 | Sprawdź, czy prace wykonawcze robi subagent (Operator/Evaluator/Final Control), a orkiestrator tylko zleca, zapisuje ECHO i kontroluje repo. | Commity plików wykonawczych z tematów subagentów. | B-222 | ☐ OK ☐ FAIL |
+| PR-03 | Sprawdź przed startem tematu, czy wszystkie wcześniejsze pozycje filmu (także wstawki bez numeru) są gotowe albo świadomie odłożone. | `NUMERACJA_SCEN_E01.md` + status każdej pozycji w raporcie startu. | B-220 | ☐ OK ☐ FAIL |
+| PR-04 | Sprawdź, czy płatne materiały (muzyka, głos, obraz, wideo) są tylko dla scen gotowych/w produkcji, a przed generowaniem muzyki przejrzano bibliotekę `media/muzyka/E01/`. | Lista scen zlecenia vs numeracja; lista sprawdzonych plików biblioteki w raporcie. | B-218, B-219 | ☐ OK ☐ FAIL |
+| PR-05 | Sprawdź, czy każda blokada „brak materiału/skryptu” ma w raporcie polecenie wyszukiwania i wynik (Evaluator je powtarza). | Powtórzenie wyszukiwania; znalezienie = FAIL raportu. | B-223 | ☐ OK ☐ FAIL |
+
+
 ## Tabela pokrycia: pozycja rejestru → punkty checklist
 
-Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (sprawdzone skryptem: 181/181 pozycji pokrytych).
+Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (sprawdzone skryptem: 226/226 pozycji pokrytych; B-182…B-226 dopisane w PROCES-013).
 
 | Rejestr | Kategoria | Punkty checklist |
 |---|---|---|
@@ -295,7 +394,7 @@ Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (sprawdzone skrypte
 | B-132 | AUDIO-tempo | W-21, A-08 |
 | B-133 | AUDIO-tempo | A-09 |
 | B-134 | AUDIO-tempo | A-09 |
-| B-135 | AUDIO-poziomy | A-16 |
+| B-135 | AUDIO-poziomy | A-16, A-21 |
 | B-136 | AUDIO-poziomy | A-16 |
 | B-137 | AUDIO-poziomy | A-16 |
 | B-138 | AUDIO-poziomy | A-17 |
@@ -312,10 +411,10 @@ Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (sprawdzone skrypte
 | B-149 | MONTAŻ | M-04 |
 | B-150 | MONTAŻ | M-05 |
 | B-151 | MONTAŻ | M-05 |
-| B-152 | MONTAŻ | M-05 |
+| B-152 | MONTAŻ | M-05, KK-02 |
 | B-153 | MONTAŻ | M-01 |
 | B-154 | MONTAŻ | M-03 |
-| B-155 | MONTAŻ | M-08 |
+| B-155 | MONTAŻ | M-08, D-05 |
 | B-156 | MONTAŻ | M-02 |
 | B-157 | MONTAŻ | M-01 |
 | B-158 | NAPISY i etykiety dla właściciela | M-07 |
@@ -340,5 +439,65 @@ Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (sprawdzone skrypte
 | B-177 | PROCES i komunikacja | M-14 |
 | B-178 | PROCES i komunikacja | K-19 |
 | B-179 | PROCES i komunikacja | M-15 |
-| B-180 | PROCES i komunikacja | K-19 |
+| B-180 | PROCES i komunikacja | K-19, KK-02 |
 | B-181 | PROCES i komunikacja | M-11 |
+| B-182 | PROCES-013: ZDJĘCIA | K-23, K-24 |
+| B-183 | PROCES-013: ZDJĘCIA | K-25 |
+| B-184 | PROCES-013: ZDJĘCIA | K-26 |
+| B-185 | PROCES-013: ZDJĘCIA | K-27 |
+| B-186 | PROCES-013: ZDJĘCIA | K-28 |
+| B-187 | PROCES-013: ZDJĘCIA | K-29 |
+| B-188 | PROCES-013: ZDJĘCIA | K-30 |
+| B-189 | PROCES-013: ZDJĘCIA | K-31 |
+| B-190 | PROCES-013: ZDJĘCIA | K-32 |
+| B-191 | PROCES-013: ZDJĘCIA | K-31 |
+| B-192 | PROCES-013: KULTURA-KANON | KK-03 |
+| B-193 | PROCES-013: KULTURA-KANON | KK-01 |
+| B-194 | PROCES-013: WIDEO | W-29 |
+| B-195 | PROCES-013: WIDEO | W-30 |
+| B-196 | PROCES-013: WIDEO | ECHO-183, 184; `OCENA_usta_scena5_v5.md`, `OCENA_usta_scena5_v6.md` |
+| B-197 | PROCES-013: WIDEO | ECHO-153, 180; `AUDYT_czasow_dialogow_E01.md` (sek. 0, 3, 6); `KONTROLA_czasow_T10.md`; `KONTROLA_czasow_scena6.md` |
+| B-198 | PROCES-013: WIDEO | W-33, T-06 |
+| B-199 | PROCES-013: AUDIO | A-18 |
+| B-200 | PROCES-013: AUDIO | A-19, A-26 |
+| B-201 | PROCES-013: AUDIO | A-20 |
+| B-202 | PROCES-013: AUDIO | A-21 |
+| B-203 | PROCES-013: AUDIO | A-22 |
+| B-204 | PROCES-013: AUDIO | ECHO-199; `OCENA_pomiaru_poziomow_E01.md` (Uwaga 2, R2.2); `OCENA_czesci_E01_v2.md` (2) |
+| B-205 | PROCES-013: AUDIO | A-24 |
+| B-206 | PROCES-013: AUDIO | A-25 |
+| B-207 | PROCES-013: WYMOWA | WY-01, WY-02, WY-03 |
+| B-208 | PROCES-013: MONTAŻ | T-02 |
+| B-209 | PROCES-013: MONTAŻ | T-01 |
+| B-210 | PROCES-013: MONTAŻ | T-04 |
+| B-211 | PROCES-013: MONTAŻ | T-03 |
+| B-212 | PROCES-013: MONTAŻ | T-05 |
+| B-213 | PROCES-013: MONTAŻ | T-07 |
+| B-214 | PROCES-013: MONTAŻ | T-08, T-10 |
+| B-215 | PROCES-013: MONTAŻ | ECHO-197; `OCENA_czesci_E01_v2.md` (4); `OCENA_wideo_T10_v3.md` (6); `OCENA_pomiaru_poziomow_E01.md` (R2.1) |
+| B-216 | PROCES-013: MONTAŻ | T-09 |
+| B-217 | PROCES-013: MONTAŻ | T-06 |
+| B-218 | PROCES-013: PROCES | PR-04 |
+| B-219 | PROCES-013: PROCES | PR-04 |
+| B-220 | PROCES-013: PROCES | PR-03 |
+| B-221 | PROCES-013: PROCES | PR-01 |
+| B-222 | PROCES-013: PROCES | PR-02 |
+| B-223 | PROCES-013: PROCES | PR-05 |
+| B-224 | PROCES-013: PROCES | D-04 |
+| B-225 | PROCES-013: DOSTARCZENIE | D-03 |
+| B-226 | PROCES-013: DOSTARCZENIE | D-01, D-02, D-05 |
+
+## Dla nowego agenta — 10 najczęstszych błędów E01
+
+Przeczytaj, zanim cokolwiek wygenerujesz lub zmontujesz. Każdy punkt odsyła do rejestru i do punktów kontrolnych.
+
+1. **Geografia miejsca i drzwi** — liczba drzwi, strona zawiasów i klamki, okna, meble zmieniają się między ujęciami. Najpierw mapa miejsca z góry. (B-034…B-049; G-01…G-16)
+2. **Usta a mowa** — okna ust liczone z innego pliku lub progiem −40 dB, usta krótsze od nagrania, otwarte bez dźwięku. Prawdą jest plik audio, który wchodzi do miksu. (B-106…B-110, B-195, B-196, B-197; W-20, W-21, W-30…W-32, A-10)
+3. **Liczba ludzi i przedmiotów** — dubel osoby, puste krzesła w pełnej sali, 3 kartki zamiast 2, dwa telefony zamiast jednego. Licz wszystko na pełnej klatce. (B-007, B-011, B-182, B-183; K-03, K-23, K-25)
+4. **Rekwizyt zmienia miejsce, stan lub model** — plecak, kubek, telefon ekranem do góry, słuchawki bez mikrofonu. Tabela rekwizytów z liczbą, orientacją i modelem. (B-019…B-030, B-184; K-07, K-08, K-26, W-10)
+5. **Lewo/prawo i tło lustrzane** — generator czyta strony w układzie kadru; drugi telebim, odwrócona sala w zbliżeniach. Strony w poleceniu w układzie kadru, tło z klatki kanonicznej. (B-050, B-185, B-186; K-27, K-28, G-13)
+6. **Poprawka psuje to, co było dobre** — przerysowany kadr, przesunięcie, „duchy” i smugi po łatce, fałszywe „naprawione”. Porównuj z poprzednią wersją piksel do piksela i powtarzaj całą checklistę. (B-154, B-162, B-163, B-189, B-190, B-191, B-223; K-31, K-32, M-03, M-09, PR-05)
+7. **Poziomy dźwięku** — muzyka za głośna pod dialogiem, tło/klawiatura jako główny element, mowa nierówna o 7 dB, rampa gasząca uderzenie, szczyt przy −1 dBTP. Wzorzec: mowa −20,5 LUFS; muzyka −18,8 / −23,2 / −18,8 dB względem pliku; tło ≥ 27 LU pod mową; TP ≤ −1 dBTP; bez limitera. (B-200…B-204, B-135; A-19…A-23, A-26)
+8. **Timing montażu** — odpowiedź > 1 s po pytaniu, a z drugiej strony skracanie ujęć bez dialogu (przejścia, odejścia) bez polecenia; audio dłuższe od obrazu; zdublowana klatka w źródle. (B-133, B-134, B-208, B-209, B-214, B-215; T-01, T-02, T-08, T-10)
+9. **Niechciany ruch i kultura** — ukłon „azjatycki”, obrót głowy na końcu ujęcia, gesty spoza karty, za długie ujęcie przed mową, pasek dłużej niż trzeba. Tnij przed ruchem; w Polsce bez ukłonów. (B-068, B-193, B-210, B-211, B-212; KK-01, T-03, T-04, T-05, W-13)
+10. **Tekst i wymowa** — WHO czytane „łu-ha-o” (ma być „wu-ha-o”), kwestia cudzym głosem, powtórzone słowa, zły język; czytelne litery/logo w obrazie. Lista skrótów z WY-02 przed każdym nagraniem, odsłuch fragmentu przez właściciela. (B-120…B-123, B-187, B-199, B-207; A-01, A-18, K-29, WY-01…WY-03)

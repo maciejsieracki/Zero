@@ -232,3 +232,15 @@ Każdy prompt z otwieraniem lub zamykaniem drzwi zawiera blok z `drzwi_blok()` (
 6. **ZAKAZY (zawsze w całości):** nie przesuwa się na bok (nie przesuwne), nie składa się, nie dzieli na dwa skrzydła; brak drugich drzwi, drugiego skrzydła, drugiej klamki ani drugiej ościeżnicy gdziekolwiek w kadrze; otwór nie poszerza się i nie podwaja; ościeżnica i ściana się nie ruszają; skrzydło nie przenika przez ścianę, ościeżnicę ani osobę, nie jest przezroczyste, nie znika i nie pojawia się; zawias nie zmienia strony; klamka nie zmienia strony ani nie przeskakuje; kadr nie rozszerza się.
 7. **Klatka końcowa (Seedream):** skrzydło otwarte ok. 80–90°, widziane prawie bokiem jako WĄSKI pas przy ościeżnicy po stronie zawiasów — nie szeroki panel w świetle drzwi (to wygląda jak drugie drzwi).
 8. **Kontrola po generacji:** cały ruch drzwi co 0,1 s; szerokość otworu zmierzona na pierwszej i ostatniej klatce (musi być ta sama).
+
+## §20. Dopisek PROCES-013 (2026-12-07) — błędy scen 5–6, wstawki T−10, miksu i części
+
+Ślad zmian: dopisek tematu ZERO-E01-PROCES-013 (polecenie właściciela w pauzie ECHO-201); wcześniejsze sekcje bez zmian.
+Pełne wpisy: `docs/produkcja/REJESTR_BLEDOW_E01.md` B-194…B-226; punkty kontrolne: `docs/produkcja/CHECKLISTY_KONTROLI_E01.md` sekcje 5b–5h.
+
+- **Przed nagraniem wideo:** okna ust, długości klipów i momenty gestów z pliku audio, który faktycznie wchodzi do miksu (−35 dBFS, ≥ 3 ramki 10 ms), |Δ| ≤ 40 ms; klip ≥ wycinek + 1 s; plik kwestii z właściwym głosem (indeks.json) (B-197, B-198, B-199, B-217).
+- **Wideo:** zwolnienie obrazu tylko interpolacją; brak ust otwartych bez dźwięku ≥ 0,4 s; |Δ start| ≤ 0,15 s; brak ukłonów (Polska) (B-193…B-196).
+- **Audio:** mowa −20,5 LUFS ±1 na odcinkach mowy; muzyka względem pliku −18,8 / −23,2 / −18,8 dB (±0,5), rampy 0,5 s od faktycznego początku dźwięku, dla dżingla ok. 20 ms; tło (z klawiaturą) ≥ 27 LU pod mową; TP ≤ −1 dBTP po każdym kodowaniu; bez limitera; najpierw biblioteka muzyki (B-200…B-206, B-218).
+- **Wymowa:** skróty zapisane fonetycznie w polu do wklejenia (WHO = „wu-ha-o”), lista skrótów E01 w checkliście WY-02, odsłuch fragmentu przez właściciela (B-207).
+- **Montaż:** odpowiedź ≤ 1 s; NIE skracamy ujęć bez dialogu bez polecenia; cięcie przed niechcianym ruchem; pasek tylko gdzie decyzja; wyciszenie końca po ostatnim efekcie; audio = obraz ±1 ms; ciągłe pts źródeł; napisy ekranów z listy scenariusza (B-208…B-217).
+- **Dostarczenie:** części ok. 4 min na granicy scen, pełna jakość (bez limitu 25 MB; SSIM ≥ 0,999), ≤ 90 MB, nowe pliki i plansze jako `_vN`, wersje obowiązujące wg ostatniego ECHO (B-224…B-226).
