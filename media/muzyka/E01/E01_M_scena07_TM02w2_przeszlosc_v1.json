@@ -1,0 +1,27 @@
+{
+ "plik": "E01_M_scena07_TM02w2_przeszlosc_v1.mp3",
+ "motyw": "TM-02 wariant 2",
+ "scena_nowy_numer": 7,
+ "zadana_dlugosc_ms": 60000,
+ "prompt": "Instrumental chamber underscore, 60 seconds. Solo acoustic piano, close and fairly dry, short natural room reverb. The same simple five-note motif in A minor (A, C, E, D, C), now a little slower and a little more tired: tender everyday domestic warmth with a faint shadow. Tempo about 60 BPM, rubato, more space than before. Structure: 0-5 s soft entry; the motif is heard three times, each followed by long pauses with only a soft sustained low chord; 54-60 s a single note decaying into silence. Pianissimo, no crescendo, no strings, no orchestra, no percussion, no synths. No vocals, no humming, no spoken words.",
+ "parametry": {
+  "force_instrumental": true,
+  "output_format": "mp3_44100_192",
+  "model": "domyslny API (bez parametru)"
+ },
+ "wersja": 1,
+ "data": "2026-12-07 16:33:44",
+ "kredyty_szacunek": 825,
+ "kontrola": {
+  "dlugosc_s": 60.03,
+  "loudness_LUFS": -15.4,
+  "true_peak_dBFS": -1.3,
+  "rms_calosc_dBFS": -18.6,
+  "rms_ostatnie_250ms_dBFS": -91.0,
+  "rms_ostatnie_50ms_dBFS": -91.7,
+  "udzial_pasma_mowy_300_3400Hz": 0.32,
+  "modulacja_sylabowa_3_6Hz": 0.11,
+  "dominujace_klasy_wysokosci": "A:0.25 D:0.20 E:0.17",
+  "wokal_mowa": "brak (force_instrumental=true gwarantuje instrumental wg dokumentacji; heurystyka: modulacja sylabowa 3-6 Hz ponizej wartosci 0,25 zmierzonej dla dialogu sceny 2)"
+ }
+}

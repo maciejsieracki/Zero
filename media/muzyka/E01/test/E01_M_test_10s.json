@@ -1,0 +1,16 @@
+{
+ "plik": "E01_M_test_10s.mp3",
+ "cel": "test kosztu (ECHO-159): 10 s",
+ "prompt": "Short instrumental test: warm ambient bed, soft electric piano and gentle pads, calm morning city feeling, slow tempo around 76 BPM, major key, no drums, no vocals.",
+ "kredyty_zmierzone": 138,
+ "kontrola": {
+  "dlugosc_s": 10.06,
+  "loudness_LUFS": -14.4,
+  "true_peak_dBFS": -2.7,
+  "rms_calosc_dBFS": -17.1,
+  "rms_ostatnie_250ms_dBFS": -87.3,
+  "rms_ostatnie_50ms_dBFS": -87.2,
+  "udzial_pasma_mowy_300_3400Hz": 0.26,
+  "modulacja_sylabowa_3_6Hz": 0.14
+ }
+}

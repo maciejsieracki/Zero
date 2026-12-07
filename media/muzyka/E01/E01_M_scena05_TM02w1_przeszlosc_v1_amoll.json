@@ -1,0 +1,20 @@
+{
+ "plik": "E01_M_scena05_TM02w1_przeszlosc_v1_amoll.mp3",
+ "motyw": "TM-02 wariant 1",
+ "scena_nowy_numer": 5,
+ "zrodlo": "E01_M_scena05_TM02w1_przeszlosc_v1.mp3 transponowane o +2 poltony (rubberband, ffmpeg) i -0,5 dB, bez nowego generowania",
+ "powod": "v1 wyszla w okolicach B-dur/g-moll zamiast a-moll; transpozycja daje C-dur/a-moll jak warianty 2-4 (ciaglosc TM-02)",
+ "kredyty": 0,
+ "kontrola": {
+  "dlugosc_s": 134.09,
+  "loudness_LUFS": -15.5,
+  "true_peak_dBFS": -1.3,
+  "rms_calosc_dBFS": -18.1,
+  "rms_ostatnie_250ms_dBFS": -92.2,
+  "rms_ostatnie_50ms_dBFS": -93.5,
+  "udzial_pasma_mowy_300_3400Hz": 0.45,
+  "modulacja_sylabowa_3_6Hz": 0.14,
+  "dominujace_klasy_wysokosci": "C:0.34 G:0.19 E:0.14",
+  "wokal_mowa": "brak (force_instrumental=true gwarantuje instrumental wg dokumentacji; heurystyka: modulacja sylabowa 3-6 Hz ponizej wartosci 0,25 zmierzonej dla dialogu sceny 2)"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "plik": "E01_M_scena05_TM02w1_przeszlosc_v2.mp3",
+ "motyw": "TM-02 wariant 1",
+ "scena_nowy_numer": 5,
+ "zadana_dlugosc_ms": 134000,
+ "prompt": "Instrumental chamber underscore, 134 seconds. Intimate solo acoustic piano, recorded close and fairly dry with a short natural room reverb; warm, slightly nostalgic, a memory of youth many years ago. Main motif: a simple, recognizable five-note piano phrase in A minor (A, C, E, D, C), played gently and left unresolved, with soft open left-hand chords. Slow tempo, about 66 BPM, gentle rubato. Structure: 0-4 s soft entry with the motif; 4-60 s sparse, the motif returns every 15 to 20 seconds with long pauses between phrases, quiet, staying under dialogue; 60-110 s even sparser, low-register sustained chords only, lots of space; 110-130 s the motif returns once more, a little warmer and fuller, a quiet hope; 130-134 s a single final note decaying into silence. Pianissimo to piano dynamics, no crescendo, no strings, no orchestra, no percussion, no synths. No vocals, no humming, no spoken words.",
+ "parametry": {
+  "force_instrumental": true,
+  "output_format": "mp3_44100_192",
+  "model": "domyslny API (bez parametru)"
+ },
+ "wersja": 2,
+ "data": "2026-12-07 16:33:35",
+ "kredyty_szacunek": 1843,
+ "kontrola": {
+  "dlugosc_s": 134.06,
+  "loudness_LUFS": -14.8,
+  "true_peak_dBFS": -1.3,
+  "rms_calosc_dBFS": -17.2,
+  "rms_ostatnie_250ms_dBFS": -89.1,
+  "rms_ostatnie_50ms_dBFS": -89.0,
+  "udzial_pasma_mowy_300_3400Hz": 0.47,
+  "modulacja_sylabowa_3_6Hz": 0.13,
+  "dominujace_klasy_wysokosci": "A#:0.31 F:0.23 G:0.12",
+  "wokal_mowa": "brak (force_instrumental=true gwarantuje instrumental wg dokumentacji; heurystyka: modulacja sylabowa 3-6 Hz ponizej wartosci 0,25 zmierzonej dla dialogu sceny 2)"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "plik": "E01_M_scena02_TM01_terazniejszosc_v2.mp3",
+ "motyw": "TM-01",
+ "scena_nowy_numer": 2,
+ "zadana_dlugosc_ms": 84000,
+ "prompt": "Instrumental underscore for a film scene, 84 seconds. Warm, calm ambient music for an ordinary sunny morning in a European city: soft electric piano, warm analog pads, light airy synth textures, a gentle fingerpicked acoustic guitar figure, subtle glassy mallet notes. Major key (D major), bright and golden, no tension, no dissonance, no minor-key turns. Tempo about 80 BPM, pulse barely felt, no drums, no percussion beats, no bass drops. Structure: 0-9 s gentle bloom of pads and guitar; 9-19 s softer and intimate; 19-71 s very sparse and low in the midrange, leaving space for dialogue, no lead melody, only sustained pads and occasional soft piano chords; 71-81 s a small warm lift with the guitar figure returning; 81-84 s natural decay to silence with a reverb tail. Steady dynamics, no crescendo, no catchy hook. Background music under a conversation. No vocals, no choir, no humming, no spoken words.",
+ "parametry": {
+  "force_instrumental": true,
+  "output_format": "mp3_44100_192",
+  "model": "domyslny API (bez parametru)"
+ },
+ "wersja": 2,
+ "data": "2026-12-07 16:33:06",
+ "kredyty_szacunek": 1156,
+ "kontrola": {
+  "dlugosc_s": 84.04,
+  "loudness_LUFS": -14.0,
+  "true_peak_dBFS": -1.3,
+  "rms_calosc_dBFS": -15.2,
+  "rms_ostatnie_250ms_dBFS": -90.5,
+  "rms_ostatnie_50ms_dBFS": -90.5,
+  "udzial_pasma_mowy_300_3400Hz": 0.44,
+  "modulacja_sylabowa_3_6Hz": 0.19,
+  "dominujace_klasy_wysokosci": "A#:0.33 F:0.22 D:0.12",
+  "wokal_mowa": "brak (force_instrumental=true gwarantuje instrumental wg dokumentacji; heurystyka: modulacja sylabowa 3-6 Hz ponizej wartosci 0,25 zmierzonej dla dialogu sceny 2)"
+ }
+}

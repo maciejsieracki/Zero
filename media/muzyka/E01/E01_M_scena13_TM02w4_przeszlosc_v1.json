@@ -1,0 +1,27 @@
+{
+ "plik": "E01_M_scena13_TM02w4_przeszlosc_v1.mp3",
+ "motyw": "TM-02 wariant 4",
+ "scena_nowy_numer": 13,
+ "zadana_dlugosc_ms": 35000,
+ "prompt": "Instrumental underscore, 35 seconds, almost nonexistent. Solo acoustic piano, very quiet, soft sustain pedal, close and dry. Isolated single notes taken from the same five-note motif in A minor (A ... C ... E ... D), very far apart, about 48 BPM, with long silences between them; the last note of the motif never comes. Cold, numb, barely audible. The final note fades to silence by 32 s, then silence. No chords, no strings, no orchestra, no percussion, no synths. No vocals, no humming, no spoken words.",
+ "parametry": {
+  "force_instrumental": true,
+  "output_format": "mp3_44100_192",
+  "model": "domyslny API (bez parametru)"
+ },
+ "wersja": 1,
+ "data": "2026-12-07 16:34:02",
+ "kredyty_szacunek": 482,
+ "kontrola": {
+  "dlugosc_s": 35.06,
+  "loudness_LUFS": -17.1,
+  "true_peak_dBFS": -1.3,
+  "rms_calosc_dBFS": -21.2,
+  "rms_ostatnie_250ms_dBFS": -89.0,
+  "rms_ostatnie_50ms_dBFS": -90.6,
+  "udzial_pasma_mowy_300_3400Hz": 0.65,
+  "modulacja_sylabowa_3_6Hz": 0.08,
+  "dominujace_klasy_wysokosci": "E:0.42 A:0.37 G:0.17",
+  "wokal_mowa": "brak (force_instrumental=true gwarantuje instrumental wg dokumentacji; heurystyka: modulacja sylabowa 3-6 Hz ponizej wartosci 0,25 zmierzonej dla dialogu sceny 2)"
+ }
+}

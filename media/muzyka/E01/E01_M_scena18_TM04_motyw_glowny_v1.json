@@ -1,0 +1,27 @@
+{
+ "plik": "E01_M_scena18_TM04_motyw_glowny_v1.mp3",
+ "motyw": "TM-04",
+ "scena_nowy_numer": 18,
+ "zadana_dlugosc_ms": 8000,
+ "prompt": "Instrumental main title motif, 8 seconds. Solo acoustic piano with a very soft, high sustained string note underneath. A short phrase of about four to five seconds in A minor that only hints at a theme (A, C, E, then rising to G, left open): a promise, not a development. Then about three seconds of natural decay into silence. Calm, cold, unresolved. No drums, no percussion, no vocals, no spoken words.",
+ "parametry": {
+  "force_instrumental": true,
+  "output_format": "mp3_44100_192",
+  "model": "domyslny API (bez parametru)"
+ },
+ "wersja": 1,
+ "data": "2026-12-07 16:35:53",
+ "kredyty_szacunek": 111,
+ "kontrola": {
+  "dlugosc_s": 8.07,
+  "loudness_LUFS": -16.5,
+  "true_peak_dBFS": -1.3,
+  "rms_calosc_dBFS": -22.4,
+  "rms_ostatnie_250ms_dBFS": -91.6,
+  "rms_ostatnie_50ms_dBFS": -92.0,
+  "udzial_pasma_mowy_300_3400Hz": 0.54,
+  "modulacja_sylabowa_3_6Hz": 0.01,
+  "dominujace_klasy_wysokosci": "C:0.51 A:0.27 E:0.21",
+  "wokal_mowa": "brak (force_instrumental=true gwarantuje instrumental wg dokumentacji; heurystyka: modulacja sylabowa 3-6 Hz ponizej wartosci 0,25 zmierzonej dla dialogu sceny 2)"
+ }
+}
