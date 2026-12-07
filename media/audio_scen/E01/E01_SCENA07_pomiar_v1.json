@@ -1,0 +1,688 @@
+{
+ "scena": 7,
+ "plik": "media/audio_scen/E01/E01_SCENA07_audio_v1.flac",
+ "dlugosc_s": 146.25,
+ "calosc": {
+  "I_LUFS": -18.8,
+  "TP_dBTP": -1.3
+ },
+ "reszta_mix_minus_stemy_dBFS": -128.9,
+ "odsluch_mp3": {
+  "I_LUFS": -19.1,
+  "TP_dBTP": -1.6
+ },
+ "mowa": {
+  "gotowy_plik": {
+   "lufs": -21.16,
+   "bloki": 735,
+   "prog_M": -38.2
+  },
+  "bez_muzyki": {
+   "lufs": -21.13,
+   "bloki": 581,
+   "prog_M": -38.5
+  }
+ },
+ "muzyka": {
+  "przed": {
+   "dB_wzgl_pliku": -18.799999237060547,
+   "R2": 1.0,
+   "okno_s": [
+    2.2,
+    8.9
+   ]
+  },
+  "pod": {
+   "dB_wzgl_pliku": -23.299999237060547,
+   "R2": 1.0,
+   "okno_s": [
+    10.1,
+    134.77
+   ]
+  },
+  "po": {
+   "dB_wzgl_pliku": -18.799999237060547,
+   "R2": 1.0,
+   "okno_s": [
+    135.97,
+    142.25
+   ]
+  }
+ },
+ "tlo": {
+  "rms_mediana_dBFS": -60.1,
+  "rms_P10": -62.4,
+  "rms_P90": -45.7,
+  "M_mediana_LUFS": -60.8,
+  "bloki": 552,
+  "mowa_minus_tlo_LU": 39.7,
+  "stem_tla_M_mediana_LUFS": -61.7
+ },
+ "przerwy": [
+  {
+   "z": "E01-P2-001",
+   "do": "E01-P2-002",
+   "przerwa_s": 3.22,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 19.37,
+   "poczatek_B_s": 22.59
+  },
+  {
+   "z": "E01-P2-002",
+   "do": "E01-P2-003",
+   "przerwa_s": 0.87,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 29.0,
+   "poczatek_B_s": 29.87
+  },
+  {
+   "z": "E01-P2-003",
+   "do": "E01-P2-004",
+   "przerwa_s": 0.1,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 31.58,
+   "poczatek_B_s": 31.68
+  },
+  {
+   "z": "E01-P2-004",
+   "do": "E01-P2-005",
+   "przerwa_s": 8.25,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 33.62,
+   "poczatek_B_s": 41.87
+  },
+  {
+   "z": "E01-P2-005",
+   "do": "E01-P2-006",
+   "przerwa_s": 0.76,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 43.72,
+   "poczatek_B_s": 44.48
+  },
+  {
+   "z": "E01-P2-006",
+   "do": "E01-P2-007",
+   "przerwa_s": 0.72,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 44.98,
+   "poczatek_B_s": 45.7
+  },
+  {
+   "z": "E01-P2-007",
+   "do": "E01-P2-008",
+   "przerwa_s": 6.77,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 50.94,
+   "poczatek_B_s": 57.71
+  },
+  {
+   "z": "E01-P2-008",
+   "do": "E01-P2-009",
+   "przerwa_s": 0.79,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 60.17,
+   "poczatek_B_s": 60.96
+  },
+  {
+   "z": "E01-P2-009",
+   "do": "E01-P2-010",
+   "przerwa_s": 12.96,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 62.8,
+   "poczatek_B_s": 75.76
+  },
+  {
+   "z": "E01-P2-010",
+   "do": "E01-P2-011",
+   "przerwa_s": 0.88,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 78.99,
+   "poczatek_B_s": 79.87
+  },
+  {
+   "z": "E01-P2-011",
+   "do": "E01-P2-012",
+   "przerwa_s": 18.45,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 81.23,
+   "poczatek_B_s": 99.68
+  },
+  {
+   "z": "E01-P2-012",
+   "do": "E01-P2-013",
+   "przerwa_s": 0.89,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 102.9,
+   "poczatek_B_s": 103.79
+  },
+  {
+   "z": "E01-P2-013",
+   "do": "E01-P2-014",
+   "przerwa_s": 0.93,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 106.57,
+   "poczatek_B_s": 107.5
+  },
+  {
+   "z": "E01-P2-014",
+   "do": "E01-P2-015",
+   "przerwa_s": 8.91,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 109.59,
+   "poczatek_B_s": 118.5
+  },
+  {
+   "z": "E01-P2-015",
+   "do": "E01-P2-016",
+   "przerwa_s": 0.79,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 121.76,
+   "poczatek_B_s": 122.55
+  },
+  {
+   "z": "E01-P2-016",
+   "do": "E01-P2-017",
+   "przerwa_s": 2.94,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 124.81,
+   "poczatek_B_s": 127.75
+  },
+  {
+   "z": "E01-P2-017",
+   "do": "E01-P2-018",
+   "przerwa_s": 3.37,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 130.18,
+   "poczatek_B_s": 133.55
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "E01-P2-001",
+   "postac": "VERA",
+   "ujecie": "UJ8-03",
+   "start_s": 9.5,
+   "koniec_s": 19.37,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-001.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.5,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-002",
+   "postac": "DABROWSKI",
+   "ujecie": "UJ8-04",
+   "start_s": 22.583,
+   "koniec_s": 28.993,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-002.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -22.0,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-003",
+   "postac": "VERA",
+   "ujecie": "UJ8-05/06",
+   "start_s": 29.875,
+   "koniec_s": 31.585,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-003.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.5,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-004",
+   "postac": "DABROWSKI",
+   "ujecie": "UJ8-05/06",
+   "start_s": 31.675,
+   "koniec_s": 33.515,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-004.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -21.2,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-005",
+   "postac": "DABROWSKI",
+   "ujecie": "UJ8-08",
+   "start_s": 41.875,
+   "koniec_s": 43.715,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-005_v2.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -21.8,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-006",
+   "postac": "VERA",
+   "ujecie": "UJ8-09",
+   "start_s": 44.508,
+   "koniec_s": 44.878,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-006_v2.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.5,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-007",
+   "postac": "DABROWSKI",
+   "ujecie": "UJ8-10",
+   "start_s": 45.708,
+   "koniec_s": 50.938,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-007.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -22.7,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-008",
+   "postac": "VERA",
+   "ujecie": "UJ8-12",
+   "start_s": 57.708,
+   "koniec_s": 60.148,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -22.0,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-009",
+   "postac": "DABROWSKI",
+   "ujecie": "UJ8-13",
+   "start_s": 60.958,
+   "koniec_s": 62.788,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-009.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -21.2,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-010",
+   "postac": "DABROWSKI",
+   "ujecie": "UJ8-16",
+   "start_s": 75.758,
+   "koniec_s": 78.968,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-010.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.5,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-011",
+   "postac": "VERA",
+   "ujecie": "UJ8-17",
+   "start_s": 79.875,
+   "koniec_s": 81.225,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-011.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.5,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-012",
+   "postac": "DABROWSKI",
+   "ujecie": "UJ8-21",
+   "start_s": 99.675,
+   "koniec_s": 102.895,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-012_v3.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -23.7,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-013",
+   "postac": "VERA",
+   "ujecie": "UJ8-22",
+   "start_s": 103.792,
+   "koniec_s": 106.572,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-013_v2.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.3,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-014",
+   "postac": "DABROWSKI",
+   "ujecie": "UJ8-23",
+   "start_s": 107.5,
+   "koniec_s": 109.57,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-014.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -22.3,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-015",
+   "postac": "AGA",
+   "ujecie": "UJ8-25",
+   "start_s": 118.5,
+   "koniec_s": 121.76,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-015.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.6,
+   "status": "TYMCZASOWA: mala Aga - glos dorosly (Kinga) i jezyk PL zamiast NO (decyzja 7)"
+  },
+  {
+   "id": "E01-P2-016",
+   "postac": "VERA",
+   "ujecie": "UJ8-26",
+   "start_s": 122.55,
+   "koniec_s": 124.81,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-016.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.7,
+   "status": "TYMCZASOWA: wariant norweski (scenariusz: po norwesku) - decyzja 7"
+  },
+  {
+   "id": "E01-P2-017",
+   "postac": "AGA",
+   "ujecie": "UJ8-27",
+   "start_s": 127.75,
+   "koniec_s": 130.2,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.5,
+   "status": "TYMCZASOWA: mala Aga - glos dorosly (Kinga) (decyzja 7)"
+  },
+  {
+   "id": "E01-P2-018",
+   "postac": "DABROWSKI",
+   "ujecie": "UJ8-28",
+   "start_s": 133.55,
+   "koniec_s": 135.37,
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-018.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.3,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  }
+ ],
+ "tp_stemow": {
+  "mowa": -1.5,
+  "tlo": -39.1,
+  "efekty": -14.4,
+  "muzyka": -20.8
+ },
+ "rozmiary_MB": {
+  "E01_SCENA07_audio_v1.flac": 11.65,
+  "E01_SCENA07_audio_v1.mp3": 3.51,
+  "E01_SCENA07_stem_mowa_v1.flac": 5.2,
+  "E01_SCENA07_stem_tlo_v1.flac": 8.99,
+  "E01_SCENA07_stem_efekty_v1.flac": 2.43,
+  "E01_SCENA07_stem_muzyka_v1.flac": 8.8
+ },
+ "szwy_muzyki": [
+  {
+   "czas_s": 6.22,
+   "fraza_od_s": 6.22,
+   "rms_przed_atakiem_dB": -40.1,
+   "zrodlo_przed_atakiem_dB": -40.1,
+   "max_skok_ramka_dB": 2.7,
+   "zrodlo_max_skok_ramka_dB": 2.7
+  },
+  {
+   "czas_s": 12.26,
+   "fraza_od_s": 12.26,
+   "rms_przed_atakiem_dB": -34.9,
+   "zrodlo_przed_atakiem_dB": -34.9,
+   "max_skok_ramka_dB": 2.1,
+   "zrodlo_max_skok_ramka_dB": 2.1
+  },
+  {
+   "czas_s": 18.23,
+   "fraza_od_s": 18.23,
+   "rms_przed_atakiem_dB": -36.9,
+   "zrodlo_przed_atakiem_dB": -36.9,
+   "max_skok_ramka_dB": 1.6,
+   "zrodlo_max_skok_ramka_dB": 1.6
+  },
+  {
+   "czas_s": 24.2,
+   "fraza_od_s": 24.2,
+   "rms_przed_atakiem_dB": -44.4,
+   "zrodlo_przed_atakiem_dB": -44.4,
+   "max_skok_ramka_dB": 1.8,
+   "zrodlo_max_skok_ramka_dB": 1.8
+  },
+  {
+   "czas_s": 30.09,
+   "fraza_od_s": 30.09,
+   "rms_przed_atakiem_dB": -33.5,
+   "zrodlo_przed_atakiem_dB": -33.5,
+   "max_skok_ramka_dB": 1.9,
+   "zrodlo_max_skok_ramka_dB": 1.9
+  },
+  {
+   "czas_s": 36.02,
+   "fraza_od_s": 36.02,
+   "rms_przed_atakiem_dB": -29.8,
+   "zrodlo_przed_atakiem_dB": -29.8,
+   "max_skok_ramka_dB": 1.6,
+   "zrodlo_max_skok_ramka_dB": 1.6
+  },
+  {
+   "czas_s": 41.83,
+   "fraza_od_s": 41.83,
+   "rms_przed_atakiem_dB": -37.5,
+   "zrodlo_przed_atakiem_dB": -37.5,
+   "max_skok_ramka_dB": 1.3,
+   "zrodlo_max_skok_ramka_dB": 1.3
+  },
+  {
+   "czas_s": 45.63,
+   "fraza_od_s": 45.63,
+   "rms_przed_atakiem_dB": -28.5,
+   "zrodlo_przed_atakiem_dB": -28.5,
+   "max_skok_ramka_dB": 2.2,
+   "zrodlo_max_skok_ramka_dB": 2.2
+  },
+  {
+   "czas_s": 48.07,
+   "fraza_od_s": 6.22,
+   "rms_przed_atakiem_dB": -45.6,
+   "zrodlo_przed_atakiem_dB": -40.1,
+   "max_skok_ramka_dB": 3.3,
+   "zrodlo_max_skok_ramka_dB": 2.7
+  },
+  {
+   "czas_s": 54.11,
+   "fraza_od_s": 12.26,
+   "rms_przed_atakiem_dB": -34.9,
+   "zrodlo_przed_atakiem_dB": -34.9,
+   "max_skok_ramka_dB": 2.1,
+   "zrodlo_max_skok_ramka_dB": 2.1
+  },
+  {
+   "czas_s": 60.08,
+   "fraza_od_s": 18.23,
+   "rms_przed_atakiem_dB": -36.9,
+   "zrodlo_przed_atakiem_dB": -36.9,
+   "max_skok_ramka_dB": 1.6,
+   "zrodlo_max_skok_ramka_dB": 1.6
+  },
+  {
+   "czas_s": 66.05,
+   "fraza_od_s": 24.2,
+   "rms_przed_atakiem_dB": -44.4,
+   "zrodlo_przed_atakiem_dB": -44.4,
+   "max_skok_ramka_dB": 1.8,
+   "zrodlo_max_skok_ramka_dB": 1.8
+  },
+  {
+   "czas_s": 71.94,
+   "fraza_od_s": 30.09,
+   "rms_przed_atakiem_dB": -33.5,
+   "zrodlo_przed_atakiem_dB": -33.5,
+   "max_skok_ramka_dB": 1.9,
+   "zrodlo_max_skok_ramka_dB": 1.9
+  },
+  {
+   "czas_s": 77.87,
+   "fraza_od_s": 36.02,
+   "rms_przed_atakiem_dB": -29.8,
+   "zrodlo_przed_atakiem_dB": -29.8,
+   "max_skok_ramka_dB": 1.6,
+   "zrodlo_max_skok_ramka_dB": 1.6
+  },
+  {
+   "czas_s": 83.68,
+   "fraza_od_s": 41.83,
+   "rms_przed_atakiem_dB": -37.5,
+   "zrodlo_przed_atakiem_dB": -37.5,
+   "max_skok_ramka_dB": 1.3,
+   "zrodlo_max_skok_ramka_dB": 1.3
+  },
+  {
+   "czas_s": 87.48,
+   "fraza_od_s": 45.63,
+   "rms_przed_atakiem_dB": -28.5,
+   "zrodlo_przed_atakiem_dB": -28.5,
+   "max_skok_ramka_dB": 2.2,
+   "zrodlo_max_skok_ramka_dB": 2.2
+  },
+  {
+   "czas_s": 89.92,
+   "fraza_od_s": 6.22,
+   "rms_przed_atakiem_dB": -45.6,
+   "zrodlo_przed_atakiem_dB": -40.1,
+   "max_skok_ramka_dB": 3.3,
+   "zrodlo_max_skok_ramka_dB": 2.7
+  },
+  {
+   "czas_s": 95.96,
+   "fraza_od_s": 12.26,
+   "rms_przed_atakiem_dB": -34.9,
+   "zrodlo_przed_atakiem_dB": -34.9,
+   "max_skok_ramka_dB": 2.1,
+   "zrodlo_max_skok_ramka_dB": 2.1
+  },
+  {
+   "czas_s": 101.93,
+   "fraza_od_s": 18.23,
+   "rms_przed_atakiem_dB": -36.9,
+   "zrodlo_przed_atakiem_dB": -36.9,
+   "max_skok_ramka_dB": 1.6,
+   "zrodlo_max_skok_ramka_dB": 1.6
+  },
+  {
+   "czas_s": 107.9,
+   "fraza_od_s": 24.2,
+   "rms_przed_atakiem_dB": -44.4,
+   "zrodlo_przed_atakiem_dB": -44.4,
+   "max_skok_ramka_dB": 1.8,
+   "zrodlo_max_skok_ramka_dB": 1.8
+  },
+  {
+   "czas_s": 113.79,
+   "fraza_od_s": 30.09,
+   "rms_przed_atakiem_dB": -33.5,
+   "zrodlo_przed_atakiem_dB": -33.5,
+   "max_skok_ramka_dB": 1.9,
+   "zrodlo_max_skok_ramka_dB": 1.9
+  },
+  {
+   "czas_s": 119.72,
+   "fraza_od_s": 36.02,
+   "rms_przed_atakiem_dB": -29.8,
+   "zrodlo_przed_atakiem_dB": -29.8,
+   "max_skok_ramka_dB": 1.6,
+   "zrodlo_max_skok_ramka_dB": 1.6
+  },
+  {
+   "czas_s": 125.53,
+   "fraza_od_s": 41.83,
+   "rms_przed_atakiem_dB": -37.5,
+   "zrodlo_przed_atakiem_dB": -37.5,
+   "max_skok_ramka_dB": 1.3,
+   "zrodlo_max_skok_ramka_dB": 1.3
+  },
+  {
+   "czas_s": 129.33,
+   "fraza_od_s": 45.63,
+   "rms_przed_atakiem_dB": -28.5,
+   "zrodlo_przed_atakiem_dB": -28.5,
+   "max_skok_ramka_dB": 2.2,
+   "zrodlo_max_skok_ramka_dB": 2.2
+  },
+  {
+   "czas_s": 131.77,
+   "fraza_od_s": 41.83,
+   "rms_przed_atakiem_dB": -45.6,
+   "zrodlo_przed_atakiem_dB": -37.5,
+   "max_skok_ramka_dB": 3.3,
+   "zrodlo_max_skok_ramka_dB": 1.3
+  },
+  {
+   "czas_s": 135.57,
+   "fraza_od_s": 48.07,
+   "rms_przed_atakiem_dB": -28.5,
+   "zrodlo_przed_atakiem_dB": -45.6,
+   "max_skok_ramka_dB": 2.2,
+   "zrodlo_max_skok_ramka_dB": 3.3
+  }
+ ],
+ "kryteria": {
+  "mowa_w_progu": true,
+  "muzyka_przed_po": true,
+  "muzyka_pod": 1.0,
+  "tp": true,
+  "tp_mp3": true,
+  "tlo_cichy_szum": true,
+  "przerwy": true,
+  "kwestie": true,
+  "rozmiar": true
+ },
+ "wszystko": true
+}

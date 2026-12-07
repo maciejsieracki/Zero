@@ -1,0 +1,12 @@
+{
+ "plik": "P2_lyzka_drewniana_garnek_v1.mp3",
+ "prompt": "A wooden spoon slowly stirring soup in a metal pot on a stove, gentle soft scraping, calm domestic. No voices, no music.",
+ "endpoint": "sound-generation",
+ "duration_seconds": 6.0,
+ "prompt_influence": 0.5,
+ "temat": "ZERO-E01-AUDIO-016",
+ "decyzja": "ECHO-204/205 (brakujace efekty)",
+ "licznik_przed": 51263,
+ "licznik_po": 51263,
+ "koszt_naglowek": 66
+}

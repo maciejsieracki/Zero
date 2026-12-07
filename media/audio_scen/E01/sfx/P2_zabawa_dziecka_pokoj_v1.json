@@ -1,0 +1,12 @@
+{
+ "plik": "P2_zabawa_dziecka_pokoj_v1.mp3",
+ "prompt": "A small child playing alone in another room of the apartment, heard through an open doorway: soft toy clatter, a wooden block tumbling, quiet happy humming without words, muffled and distant. No intelligible words, no music.",
+ "endpoint": "sound-generation",
+ "duration_seconds": 12.0,
+ "prompt_influence": 0.5,
+ "temat": "ZERO-E01-AUDIO-016",
+ "decyzja": "ECHO-204/205 (brakujace efekty)",
+ "licznik_przed": 50844,
+ "licznik_po": 50844,
+ "koszt_naglowek": 132
+}

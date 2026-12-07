@@ -1,0 +1,12 @@
+{
+ "plik": "P2_kreda_pisanie_tablica_v1.mp3",
+ "prompt": "Chalk writing on a green school chalkboard in a quiet room: two short strokes drawing an arrow, then a short pause, then a small tick mark. Close, dry, natural. No voices, no music.",
+ "endpoint": "sound-generation",
+ "duration_seconds": 3.0,
+ "prompt_influence": 0.5,
+ "temat": "ZERO-E01-AUDIO-016",
+ "decyzja": "ECHO-204/205 (brakujace efekty)",
+ "licznik_przed": 50844,
+ "licznik_po": 50844,
+ "koszt_naglowek": 33
+}

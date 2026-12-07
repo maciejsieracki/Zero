@@ -1,0 +1,12 @@
+{
+ "plik": "P2_bieg_dziecka_v1.mp3",
+ "prompt": "A small barefoot child running a few quick light steps across a wooden kitchen floor and stopping. No voices, no music.",
+ "endpoint": "sound-generation",
+ "duration_seconds": 2.5,
+ "prompt_influence": 0.5,
+ "temat": "ZERO-E01-AUDIO-016",
+ "decyzja": "ECHO-204/205 (brakujace efekty)",
+ "licznik_przed": 51263,
+ "licznik_po": 51263,
+ "koszt_naglowek": 28
+}

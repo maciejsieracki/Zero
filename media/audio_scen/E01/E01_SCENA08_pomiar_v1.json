@@ -1,0 +1,270 @@
+{
+ "scena": 8,
+ "plik": "media/audio_scen/E01/E01_SCENA08_audio_v1.flac",
+ "dlugosc_s": 88.833,
+ "calosc": {
+  "I_LUFS": -21.8,
+  "TP_dBTP": -1.4
+ },
+ "reszta_mix_minus_stemy_dBFS": -132.5,
+ "odsluch_mp3": {
+  "I_LUFS": -22.0,
+  "TP_dBTP": -1.7
+ },
+ "mowa": {
+  "gotowy_plik": {
+   "lufs": -21.18,
+   "bloki": 201,
+   "prog_M": -35.8
+  },
+  "bez_muzyki": {
+   "lufs": -21.11,
+   "bloki": 187,
+   "prog_M": -39.1
+  }
+ },
+ "muzyka": {
+  "przed": {
+   "dB_wzgl_pliku": -18.799999237060547,
+   "R2": 1.0,
+   "okno_s": [
+    2.2,
+    4.9
+   ]
+  },
+  "pod": {
+   "dB_wzgl_pliku": -23.30299949645996,
+   "R2": 1.0,
+   "okno_s": [
+    6.1,
+    70.64
+   ]
+  },
+  "po": {
+   "dB_wzgl_pliku": -18.805999755859375,
+   "R2": 0.999,
+   "okno_s": [
+    71.84,
+    86.53
+   ]
+  }
+ },
+ "tlo": {
+  "rms_mediana_dBFS": -64.3,
+  "rms_P10": -75.0,
+  "rms_P90": -55.6,
+  "M_mediana_LUFS": -61.7,
+  "bloki": 402,
+  "mowa_minus_tlo_LU": 40.6,
+  "stem_tla_M_mediana_LUFS": -61.8
+ },
+ "przerwy": [
+  {
+   "z": "E01-S06-001",
+   "do": "E01-S06-002",
+   "przerwa_s": 11.49,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 9.0,
+   "poczatek_B_s": 20.49
+  },
+  {
+   "z": "E01-S06-002",
+   "do": "E01-S06-003",
+   "przerwa_s": 12.79,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 21.71,
+   "poczatek_B_s": 34.5
+  },
+  {
+   "z": "E01-S06-003",
+   "do": "E01-S06-004",
+   "przerwa_s": 10.56,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 34.94,
+   "poczatek_B_s": 45.5
+  },
+  {
+   "z": "E01-S06-004",
+   "do": "E01-S06-005",
+   "przerwa_s": 9.02,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 47.46,
+   "poczatek_B_s": 56.48
+  },
+  {
+   "z": "E01-S06-005",
+   "do": "E01-S06-006",
+   "przerwa_s": 0.73,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 57.09,
+   "poczatek_B_s": 57.82
+  },
+  {
+   "z": "E01-S06-006",
+   "do": "E01-S06-007",
+   "przerwa_s": 2.59,
+   "wymog_max_1s": false,
+   "ok": null,
+   "koniec_A_s": 63.74,
+   "poczatek_B_s": 66.33
+  },
+  {
+   "z": "E01-S06-007",
+   "do": "E01-S06-008",
+   "przerwa_s": 0.7,
+   "wymog_max_1s": true,
+   "ok": true,
+   "koniec_A_s": 68.6,
+   "poczatek_B_s": 69.3
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "E01-S06-001",
+   "postac": "DYZURNA",
+   "ujecie": "UJ9-02",
+   "start_s": 5.5,
+   "koniec_s": 9.0,
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-001_v3.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.5,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-S06-002",
+   "postac": "MARTA",
+   "ujecie": "UJ9-04",
+   "start_s": 20.5,
+   "koniec_s": 21.71,
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-002_v2.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -21.5,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-S06-003",
+   "postac": "MARTA",
+   "ujecie": "UJ9-06",
+   "start_s": 34.5,
+   "koniec_s": 34.91,
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-003_v2.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -22.0,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-S06-004",
+   "postac": "MARTA",
+   "ujecie": "UJ9-07",
+   "start_s": 45.5,
+   "koniec_s": 47.41,
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-004.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.8,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-S06-005",
+   "postac": "TOMEK",
+   "ujecie": "UJ9-09",
+   "start_s": 56.5,
+   "koniec_s": 57.0,
+   "plik": "media/elevenlabs_historia/031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -21.1,
+   "status": "TYMCZASOWA: plik 031 (to samo wykonanie co w sc. 3) - decyzja 4"
+  },
+  {
+   "id": "E01-S06-006",
+   "postac": "MARTA",
+   "ujecie": "UJ9-10",
+   "start_s": 57.833,
+   "koniec_s": 63.713,
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-006_v2.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -20.7,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-S06-007",
+   "postac": "TOMEK",
+   "ujecie": "UJ9-11/12",
+   "start_s": 66.333,
+   "koniec_s": 68.533,
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-007.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -21.6,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-S06-008",
+   "postac": "MARTA",
+   "ujecie": "UJ9-13",
+   "start_s": 69.333,
+   "koniec_s": 71.243,
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-008.mp3",
+   "razy_w_osi": 1,
+   "tekst_w_scenariuszu": true,
+   "mowa_w_stemie": true,
+   "lufs_kwestii": -24.2,
+   "status": "gotowa"
+  }
+ ],
+ "tp_stemow": {
+  "mowa": -1.5,
+  "tlo": -27.0,
+  "efekty": -14.8,
+  "muzyka": -18.1
+ },
+ "rozmiary_MB": {
+  "E01_SCENA08_audio_v1.flac": 6.22,
+  "E01_SCENA08_audio_v1.mp3": 2.13,
+  "E01_SCENA08_stem_mowa_v1.flac": 1.72,
+  "E01_SCENA08_stem_tlo_v1.flac": 5.05,
+  "E01_SCENA08_stem_efekty_v1.flac": 0.36,
+  "E01_SCENA08_stem_muzyka_v1.flac": 5.06
+ },
+ "szwy_muzyki": [
+  {
+   "czas_s": 48.25,
+   "na_s": 36.4,
+   "przenikanie_s": [
+    46.75,
+    49.75
+   ],
+   "max_ponizej_cichszego_zrodla_dB": 3.4,
+   "max_powyzej_glosniejszego_zrodla_dB": 0.4
+  }
+ ],
+ "kryteria": {
+  "mowa_w_progu": true,
+  "muzyka_przed_po": true,
+  "muzyka_pod": 1.0,
+  "tp": true,
+  "tp_mp3": true,
+  "tlo_cichy_szum": true,
+  "przerwy": true,
+  "kwestie": true,
+  "rozmiar": true
+ },
+ "wszystko": true
+}

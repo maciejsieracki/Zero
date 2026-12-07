@@ -1,0 +1,1271 @@
+{
+ "temat": "ZERO-E01-AUDIO-016 runda 1",
+ "limit_kredytow": 1500,
+ "licznik_konta_start": 50391,
+ "wywolania": [
+  {
+   "typ": "tts",
+   "id": "E01-P2-012",
+   "proba": 1,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-012_v3_proba1.mp3",
+   "tekst": "[absent-minded, domestic, casual] Wera -- gdzie jest wydruk z serii trzeciej?",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "model": "eleven_v4",
+   "licznik_przed": 50391,
+   "licznik_po": 50391,
+   "koszt_naglowek": 34,
+   "request_id": "bRZ7xUGYszOtlqwwT0Ht"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-012",
+   "proba": 2,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-012_v3_proba2.mp3",
+   "tekst": "[absent-minded, domestic, casual] Wera -- gdzie jest wydruk z serii trzeciej?",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "model": "eleven_v4",
+   "licznik_przed": 50391,
+   "licznik_po": 50391,
+   "koszt_naglowek": 34,
+   "request_id": "MPNOI5h8IKSMfuIcPwJx"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S06-001",
+   "proba": 1,
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-001_v3_proba1.mp3",
+   "tekst": "[raised voice across a large room, businesslike, urgent but not alarmed] Marta -- masz pilny, na wewnętrznym. Numer trzy.",
+   "voice_id": "F4S1QHSHuBfGEaPzx8aN",
+   "model": "eleven_v4",
+   "licznik_przed": 50391,
+   "licznik_po": 50391,
+   "koszt_naglowek": 53,
+   "request_id": "BvPzPa0N9I69gDaVgiBf"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-S06-001",
+   "proba": 2,
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-001_v3_proba2.mp3",
+   "tekst": "[raised voice across a large room, businesslike, urgent but not alarmed] Marta -- masz pilny, na wewnętrznym. Numer trzy.",
+   "voice_id": "F4S1QHSHuBfGEaPzx8aN",
+   "model": "eleven_v4",
+   "licznik_przed": 50391,
+   "licznik_po": 50391,
+   "koszt_naglowek": 53,
+   "request_id": "ChfuWQ6ULCjyh2myvVXr"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008",
+   "proba": 1,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba1.mp3",
+   "tekst": "[quiet, tired pride, understated] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 50391,
+   "licznik_po": 50391,
+   "koszt_naglowek": 29,
+   "request_id": "d5Pb4fudDsxZ8bhncO8Y"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008",
+   "proba": 2,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba2.mp3",
+   "tekst": "[quiet, tired pride, understated] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 50391,
+   "licznik_po": 50391,
+   "koszt_naglowek": 29,
+   "request_id": "uwH06xt3ZeEiGGXZOEVT"
+  },
+  {
+   "typ": "stt",
+   "id": "x",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-012_v3_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wera, gdzie jest wydruk z serii trzeciej?",
+   "slowa": [
+    [
+     "Wera,",
+     0.22,
+     0.62
+    ],
+    [
+     "gdzie",
+     1.02,
+     1.26
+    ],
+    [
+     "jest",
+     1.28,
+     1.46
+    ],
+    [
+     "wydruk",
+     1.58,
+     1.9
+    ],
+    [
+     "z",
+     1.94,
+     2.0
+    ],
+    [
+     "serii",
+     2.06,
+     2.28
+    ],
+    [
+     "trzeciej?",
+     2.34,
+     2.74
+    ]
+   ],
+   "licznik_przed": 50623,
+   "licznik_po": 50623,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "x",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-012_v3_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wera, gdzie jest wydruk z serii trzeciej?",
+   "slowa": [
+    [
+     "Wera,",
+     0.28,
+     0.66
+    ],
+    [
+     "gdzie",
+     1.22,
+     1.42
+    ],
+    [
+     "jest",
+     1.48,
+     1.68
+    ],
+    [
+     "wydruk",
+     1.72,
+     2.06
+    ],
+    [
+     "z",
+     2.12,
+     2.16
+    ],
+    [
+     "serii",
+     2.24,
+     2.48
+    ],
+    [
+     "trzeciej?",
+     2.52,
+     2.92
+    ]
+   ],
+   "licznik_przed": 50623,
+   "licznik_po": 50623,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "x",
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-001_v3_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilny na wewnętrznym. Numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.1,
+     0.48
+    ],
+    [
+     "masz",
+     0.9,
+     1.12
+    ],
+    [
+     "pilny",
+     1.16,
+     1.5
+    ],
+    [
+     "na",
+     1.72,
+     1.78
+    ],
+    [
+     "wewnętrznym.",
+     1.82,
+     2.46
+    ],
+    [
+     "Numer",
+     2.96,
+     3.18
+    ],
+    [
+     "trzy.",
+     3.3,
+     3.52
+    ]
+   ],
+   "licznik_przed": 50623,
+   "licznik_po": 50626,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "x",
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-001_v3_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilny na wewnętrznym. Numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.1,
+     0.48
+    ],
+    [
+     "masz",
+     0.9,
+     1.08
+    ],
+    [
+     "pilny",
+     1.16,
+     1.5
+    ],
+    [
+     "na",
+     1.72,
+     1.78
+    ],
+    [
+     "wewnętrznym.",
+     1.82,
+     2.44
+    ],
+    [
+     "Numer",
+     3.0,
+     3.24
+    ],
+    [
+     "trzy.",
+     3.36,
+     3.6
+    ]
+   ],
+   "licznik_przed": 50626,
+   "licznik_po": 50626,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "x",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałem nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałem",
+     0.1,
+     0.74
+    ],
+    [
+     "nad",
+     0.78,
+     0.96
+    ],
+    [
+     "tym",
+     1.04,
+     1.26
+    ],
+    [
+     "od",
+     1.46,
+     1.62
+    ],
+    [
+     "wielu",
+     1.66,
+     1.94
+    ],
+    [
+     "lat.",
+     1.98,
+     2.28
+    ]
+   ],
+   "licznik_przed": 50626,
+   "licznik_po": 50626,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "x",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałem nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałem",
+     0.12,
+     0.74
+    ],
+    [
+     "nad",
+     0.78,
+     0.96
+    ],
+    [
+     "tym",
+     1.06,
+     1.28
+    ],
+    [
+     "od",
+     1.4,
+     1.56
+    ],
+    [
+     "wielu",
+     1.62,
+     1.92
+    ],
+    [
+     "lat.",
+     1.96,
+     2.28
+    ]
+   ],
+   "licznik_przed": 50626,
+   "licznik_po": 50626,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008",
+   "proba": 3,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba3.mp3",
+   "tekst": "[quiet, tired pride, understated] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 50626,
+   "licznik_po": 50626,
+   "koszt_naglowek": 29,
+   "request_id": "gzHiBaphlWxQttR9Xsq0"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-008",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba3.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowała nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowała",
+     0.1,
+     0.66
+    ],
+    [
+     "nad",
+     0.78,
+     0.98
+    ],
+    [
+     "tym",
+     1.04,
+     1.26
+    ],
+    [
+     "od",
+     1.34,
+     1.48
+    ],
+    [
+     "wielu",
+     1.52,
+     1.8
+    ],
+    [
+     "lat.",
+     1.84,
+     2.14
+    ]
+   ],
+   "licznik_przed": 50626,
+   "licznik_po": 50626,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008",
+   "proba": 4,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba4.mp3",
+   "tekst": "[quiet, tired pride, understated] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 50626,
+   "licznik_po": 50626,
+   "koszt_naglowek": 29,
+   "request_id": "IP9hhNlOq8m8U6nQQkES"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-008",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba4.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.1,
+     0.74
+    ],
+    [
+     "nad",
+     0.8,
+     0.96
+    ],
+    [
+     "tym",
+     1.04,
+     1.24
+    ],
+    [
+     "od",
+     1.3,
+     1.48
+    ],
+    [
+     "wielu",
+     1.52,
+     1.8
+    ],
+    [
+     "lat.",
+     1.86,
+     2.18
+    ]
+   ],
+   "licznik_przed": 50626,
+   "licznik_po": 50626,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008b",
+   "proba": 5,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba5.mp3",
+   "tekst": "[quiet, warm, understated pride] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 50689,
+   "licznik_po": 50689,
+   "koszt_naglowek": 29,
+   "request_id": "8W0Miyaj6m5iO1yAHth2"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008b",
+   "proba": 6,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba6.mp3",
+   "tekst": "[quiet, warm, understated pride] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 50689,
+   "licznik_po": 50689,
+   "koszt_naglowek": 29,
+   "request_id": "CidRbtHr0KLJX1tw0BNM"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-012b",
+   "proba": 3,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-012_v3_proba3.mp3",
+   "tekst": "[absent-minded, domestic, casual] ... Wera -- gdzie jest wydruk z serii trzeciej?",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "model": "eleven_v4",
+   "licznik_przed": 50689,
+   "licznik_po": 50689,
+   "koszt_naglowek": 36,
+   "request_id": "3WyNO8B0ugPd90c905Fw"
+  },
+  {
+   "typ": "stt",
+   "id": "x",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba5.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.12,
+     0.76
+    ],
+    [
+     "nad",
+     0.8,
+     1.0
+    ],
+    [
+     "tym",
+     1.08,
+     1.34
+    ],
+    [
+     "od",
+     1.64,
+     1.8
+    ],
+    [
+     "wielu",
+     1.84,
+     2.12
+    ],
+    [
+     "lat.",
+     2.16,
+     2.48
+    ]
+   ],
+   "licznik_przed": 50689,
+   "licznik_po": 50689,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "x",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba6.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.1,
+     0.74
+    ],
+    [
+     "nad",
+     0.78,
+     0.96
+    ],
+    [
+     "tym",
+     1.06,
+     1.3
+    ],
+    [
+     "od",
+     1.42,
+     1.58
+    ],
+    [
+     "wielu",
+     1.64,
+     1.92
+    ],
+    [
+     "lat.",
+     1.98,
+     2.32
+    ]
+   ],
+   "licznik_przed": 50689,
+   "licznik_po": 50689,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "x",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-012_v3_proba3.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Wera, gdzie jest wydruk z serii trzeciej?",
+   "slowa": [
+    [
+     "Wera,",
+     0.46,
+     0.88
+    ],
+    [
+     "gdzie",
+     1.62,
+     1.82
+    ],
+    [
+     "jest",
+     1.86,
+     2.06
+    ],
+    [
+     "wydruk",
+     2.1,
+     2.4
+    ],
+    [
+     "z",
+     2.48,
+     2.52
+    ],
+    [
+     "serii",
+     2.58,
+     2.82
+    ],
+    [
+     "trzeciej?",
+     2.86,
+     3.26
+    ]
+   ],
+   "licznik_przed": 50689,
+   "licznik_po": 50786,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008bb",
+   "proba": 7,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba7.mp3",
+   "tekst": "[calm, sincere, soft-spoken] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 50786,
+   "licznik_po": 50786,
+   "koszt_naglowek": 27,
+   "request_id": "vsEtBOGhEZkO7vvtKhDk"
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-008bb",
+   "proba": 8,
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba8.mp3",
+   "tekst": "[calm, sincere, soft-spoken] Pracowałam nad tym od wielu lat.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "licznik_przed": 50786,
+   "licznik_po": 50786,
+   "koszt_naglowek": 27,
+   "request_id": "MwqoVS3fhe57dzCgRKCR"
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-008",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba7.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.1,
+     0.7
+    ],
+    [
+     "nad",
+     0.76,
+     0.92
+    ],
+    [
+     "tym",
+     1.0,
+     1.3
+    ],
+    [
+     "od",
+     1.64,
+     1.8
+    ],
+    [
+     "wielu",
+     1.84,
+     2.12
+    ],
+    [
+     "lat.",
+     2.16,
+     2.48
+    ]
+   ],
+   "licznik_przed": 50786,
+   "licznik_po": 50786,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-008",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3_proba8.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Pracowałam nad tym od wielu lat.",
+   "slowa": [
+    [
+     "Pracowałam",
+     0.1,
+     0.7
+    ],
+    [
+     "nad",
+     0.74,
+     0.92
+    ],
+    [
+     "tym",
+     1.02,
+     1.24
+    ],
+    [
+     "od",
+     1.4,
+     1.56
+    ],
+    [
+     "wielu",
+     1.6,
+     1.88
+    ],
+    [
+     "lat.",
+     1.92,
+     2.22
+    ]
+   ],
+   "licznik_przed": 50786,
+   "licznik_po": 50786,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-001",
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-001_v3_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilny na wewnętrznym, numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.1,
+     0.48
+    ],
+    [
+     "masz",
+     0.9,
+     1.12
+    ],
+    [
+     "pilny",
+     1.16,
+     1.5
+    ],
+    [
+     "na",
+     1.7,
+     1.78
+    ],
+    [
+     "wewnętrznym,",
+     1.82,
+     2.44
+    ],
+    [
+     "numer",
+     2.96,
+     3.2
+    ],
+    [
+     "trzy.",
+     3.3,
+     3.52
+    ]
+   ],
+   "licznik_przed": 50786,
+   "licznik_po": 50843,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "E01-S06-001",
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-001_v3_proba1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Marta, masz pilny na wewnętrznym. Numer trzy.",
+   "slowa": [
+    [
+     "Marta,",
+     0.1,
+     0.48
+    ],
+    [
+     "masz",
+     0.9,
+     1.12
+    ],
+    [
+     "pilny",
+     1.16,
+     1.5
+    ],
+    [
+     "na",
+     1.72,
+     1.78
+    ],
+    [
+     "wewnętrznym.",
+     1.82,
+     2.46
+    ],
+    [
+     "Numer",
+     2.96,
+     3.18
+    ],
+    [
+     "trzy.",
+     3.3,
+     3.52
+    ]
+   ],
+   "licznik_przed": 50843,
+   "licznik_po": 50843,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "sfx",
+   "plik": "P2_kreda_pisanie_tablica_v1.mp3",
+   "prompt": "Chalk writing on a green school chalkboard in a quiet room: two short strokes drawing an arrow, then a short pause, then a small tick mark. Close, dry, natural. No voices, no music.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 3.0,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 50844,
+   "licznik_po": 50844,
+   "koszt_naglowek": 33
+  },
+  {
+   "typ": "sfx",
+   "plik": "P2_kreda_odlozenie_polka_v1.mp3",
+   "prompt": "Two pieces of chalk set down one after another on the wooden ledge of a chalkboard, soft small clicks, quiet room. No voices, no music.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 50844,
+   "licznik_po": 50844,
+   "koszt_naglowek": 17
+  },
+  {
+   "typ": "sfx",
+   "plik": "P2_kartki_stos_stukniecie_v1.mp3",
+   "prompt": "A stack of paper sheets tapped twice on a wooden lab counter to square the edges, soft paper thud and rustle. No voices, no music.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 50844,
+   "licznik_po": 50844,
+   "koszt_naglowek": 17
+  },
+  {
+   "typ": "sfx",
+   "plik": "P2_kuchnia_tlo_garnek_v1.mp3",
+   "prompt": "Quiet small apartment kitchen ambience, daytime: a pot gently simmering on a stove, very soft room tone, distant faint street hum through a closed window. Steady and even, no events, no voices, no music, no fridge hum.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 20.0,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 50844,
+   "licznik_po": 50844,
+   "koszt_naglowek": 220
+  },
+  {
+   "typ": "sfx",
+   "plik": "P2_zabawa_dziecka_pokoj_v1.mp3",
+   "prompt": "A small child playing alone in another room of the apartment, heard through an open doorway: soft toy clatter, a wooden block tumbling, quiet happy humming without words, muffled and distant. No intelligible words, no music.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 12.0,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 50844,
+   "licznik_po": 50844,
+   "koszt_naglowek": 132
+  },
+  {
+   "typ": "sfx",
+   "plik": "P2_lyzka_drewniana_garnek_v1.mp3",
+   "prompt": "A wooden spoon slowly stirring soup in a metal pot on a stove, gentle soft scraping, calm domestic. No voices, no music.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 6.0,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 51263,
+   "licznik_po": 51263,
+   "koszt_naglowek": 66
+  },
+  {
+   "typ": "sfx",
+   "plik": "P2_bieg_dziecka_v1.mp3",
+   "prompt": "A small barefoot child running a few quick light steps across a wooden kitchen floor and stopping. No voices, no music.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 2.5,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 51263,
+   "licznik_po": 51263,
+   "koszt_naglowek": 28
+  },
+  {
+   "typ": "sfx",
+   "plik": "P2_smiech_dziewczynki_v1.mp3",
+   "prompt": "A little girl about four years old laughing happily while being lifted up by her father, short delighted giggles, close, no words. No music.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 4.0,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 51263,
+   "licznik_po": 51263,
+   "koszt_naglowek": 44
+  },
+  {
+   "typ": "sfx",
+   "plik": "S8_sluchawka_podniesienie_v1.mp3",
+   "prompt": "A plastic handset lifted off the hook of a wall-mounted office telephone: a single soft click of the hook switch and plastic handling. No ringing, no voices, no music.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 51263,
+   "licznik_po": 51263,
+   "koszt_naglowek": 11
+  },
+  {
+   "typ": "sfx",
+   "plik": "S8_sluchawka_odlozenie_v1.mp3",
+   "prompt": "A plastic handset placed back onto the hook of a wall-mounted office telephone: a soft plastic clunk and click of the hook switch. No ringing, no voices, no music.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 51263,
+   "licznik_po": 51263,
+   "koszt_naglowek": 11
+  },
+  {
+   "typ": "sfx",
+   "plik": "S8_dlugopis_na_blat_v1.mp3",
+   "prompt": "A ballpoint pen set down on an office desk next to a keyboard, one small soft plastic tap. No voices, no music.",
+   "endpoint": "sound-generation",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "temat": "ZERO-E01-AUDIO-016",
+   "decyzja": "ECHO-204/205 (brakujace efekty)",
+   "licznik_przed": 51263,
+   "licznik_po": 51263,
+   "koszt_naglowek": 11
+  },
+  {
+   "typ": "stt",
+   "id": "sfx-kontrola",
+   "plik": "media/audio_scen/E01/sfx/P2_zabawa_dziecka_pokoj_v1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "",
+   "slowa": [],
+   "licznik_przed": 51263,
+   "licznik_po": 51263,
+   "koszt_naglowek": 4
+  },
+  {
+   "typ": "stt",
+   "id": "sfx-kontrola",
+   "plik": "media/audio_scen/E01/sfx/P2_smiech_dziewczynki_v1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "",
+   "slowa": [],
+   "licznik_przed": 51263,
+   "licznik_po": 51439,
+   "koszt_naglowek": 1
+  },
+  {
+   "typ": "stt",
+   "id": "sfx-kontrola",
+   "plik": "media/audio_scen/E01/sfx/P2_kuchnia_tlo_garnek_v1.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "",
+   "slowa": [],
+   "licznik_przed": 51439,
+   "licznik_po": 51439,
+   "koszt_naglowek": 6
+  },
+  {
+   "typ": "stt",
+   "id": "WY-kontrola",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-001.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny. Zadziała na XY, ale też na część XX z anomalią chromosomową.",
+   "slowa": [
+    [
+     "Tu",
+     0.1,
+     0.2
+    ],
+    [
+     "jest",
+     0.26,
+     0.46
+    ],
+    [
+     "problem.",
+     0.56,
+     1.02
+    ],
+    [
+     "Wektor",
+     1.48,
+     1.82
+    ],
+    [
+     "przy",
+     1.88,
+     2.0
+    ],
+    [
+     "tej",
+     2.04,
+     2.16
+    ],
+    [
+     "sekwencji",
+     2.22,
+     2.7
+    ],
+    [
+     "nie",
+     2.84,
+     2.98
+    ],
+    [
+     "jest",
+     3.02,
+     3.2
+    ],
+    [
+     "wystarczająco",
+     3.24,
+     3.92
+    ],
+    [
+     "selektywny.",
+     4.0,
+     4.7
+    ],
+    [
+     "Zadziała",
+     5.18,
+     5.52
+    ],
+    [
+     "na",
+     5.58,
+     5.76
+    ],
+    [
+     "XY,",
+     5.82,
+     6.64
+    ],
+    [
+     "ale",
+     6.88,
+     7.02
+    ],
+    [
+     "też",
+     7.06,
+     7.2
+    ],
+    [
+     "na",
+     7.24,
+     7.32
+    ],
+    [
+     "część",
+     7.36,
+     7.78
+    ],
+    [
+     "XX",
+     7.84,
+     8.54
+    ],
+    [
+     "z",
+     8.58,
+     8.64
+    ],
+    [
+     "anomalią",
+     8.7,
+     9.14
+    ],
+    [
+     "chromosomową.",
+     9.18,
+     9.94
+    ]
+   ],
+   "licznik_przed": 51445,
+   "licznik_po": 51445,
+   "koszt_naglowek": 3
+  },
+  {
+   "typ": "stt",
+   "id": "WY-kontrola",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-002.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Masz rację. Diabeł tkwi w wariancie RS1799945.",
+   "slowa": [
+    [
+     "Masz",
+     0.18,
+     0.4
+    ],
+    [
+     "rację.",
+     0.48,
+     0.98
+    ],
+    [
+     "Diabeł",
+     1.6,
+     2.04
+    ],
+    [
+     "tkwi",
+     2.1,
+     2.38
+    ],
+    [
+     "w",
+     2.42,
+     2.48
+    ],
+    [
+     "wariancie",
+     2.54,
+     3.02
+    ],
+    [
+     "RS1799945.",
+     3.3,
+     6.54
+    ]
+   ],
+   "licznik_przed": 51445,
+   "licznik_po": 51445,
+   "koszt_naglowek": 2
+  },
+  {
+   "typ": "stt",
+   "id": "WY-kontrola",
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-006_v2.mp3",
+   "model": "scribe_v1",
+   "tekst_stt": "Ares cztery milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.",
+   "slowa": [
+    [
+     "Ares",
+     0.12,
+     0.42
+    ],
+    [
+     "cztery",
+     0.5,
+     0.98
+    ],
+    [
+     "milczy",
+     1.2,
+     1.54
+    ],
+    [
+     "od",
+     1.6,
+     1.72
+    ],
+    [
+     "czterdziestu",
+     1.78,
+     2.36
+    ],
+    [
+     "ośmiu",
+     2.42,
+     2.7
+    ],
+    [
+     "godzin.",
+     2.76,
+     3.14
+    ],
+    [
+     "ESA",
+     3.72,
+     3.96
+    ],
+    [
+     "nie",
+     4.0,
+     4.08
+    ],
+    [
+     "ma",
+     4.12,
+     4.22
+    ],
+    [
+     "kontaktu.",
+     4.26,
+     4.8
+    ],
+    [
+     "Z",
+     5.2,
+     5.22
+    ],
+    [
+     "Piotrem",
+     5.28,
+     5.6
+    ],
+    [
+     "też.",
+     5.7,
+     5.96
+    ]
+   ],
+   "licznik_przed": 51445,
+   "licznik_po": 51445,
+   "koszt_naglowek": 2
+  }
+ ],
+ "razem_naglowki": 1061,
+ "licznik_konta_ostatni": 51445,
+ "razem_z_licznika": 1054
+}

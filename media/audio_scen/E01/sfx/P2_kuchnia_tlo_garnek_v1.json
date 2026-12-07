@@ -1,0 +1,12 @@
+{
+ "plik": "P2_kuchnia_tlo_garnek_v1.mp3",
+ "prompt": "Quiet small apartment kitchen ambience, daytime: a pot gently simmering on a stove, very soft room tone, distant faint street hum through a closed window. Steady and even, no events, no voices, no music, no fridge hum.",
+ "endpoint": "sound-generation",
+ "duration_seconds": 20.0,
+ "prompt_influence": 0.5,
+ "temat": "ZERO-E01-AUDIO-016",
+ "decyzja": "ECHO-204/205 (brakujace efekty)",
+ "licznik_przed": 50844,
+ "licznik_po": 50844,
+ "koszt_naglowek": 220
+}
