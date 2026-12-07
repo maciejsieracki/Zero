@@ -294,3 +294,19 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   ElevenLabs; limit orkiestratora 25 000 kredytów (koszt mierzony przed/po; przy przekroczeniu stop i pytanie).
   Licencja komercyjna do sprawdzenia w dokumentacji dostawcy przed użyciem w odcinku. Do sprostowania jednym zdaniem.
 - Otwarte (bez odpowiedzi właściciela): wolne miejsce na sali PSE w scenie 6 (A/B/C) i zgoda na 0,52 USD poprawki tła.
+
+## ECHO-160 (2026-12-07) — Scena 6: pełna sala, jedno wolne biurko; poprawka tła 13 klatek
+
+- Uwaga właściciela: „na wszystkich scenach nie odpowiada to ilości osób pracujących […] drugie ujęcie powinno być
+  referencyjne […] najlepiej […] żeby każde biurko było zajęte przez jakąś postać […] Popraw.” Odpowiedź na pytanie
+  o wolne miejsce: „a”.
+- Ustalenie: każde biurko w sali zajęte przez dyspozytora przy pracy, JEDNO wolne (nieobecna koleżanka). Wzorem liczby
+  ludzi jest plan ogólny UJ7-01 (nowa wersja); wolne biurko widać tylko w planie ogólnym, w pozostałych kadrach
+  wszystkie widoczne biurka w tle są zajęte. Nikt w tle nie przypomina Marty.
+- Zakres: UJ7-01 najpierw, potem tło: S6-stanowisko_ref, UJ7-02, 03, 05, 06, 07, 08, 09-10, 11, 12, 13, 15
+  (13 obrazów × 0,04 = ok. 0,52 USD; łączny limit sceny 1,72 USD). UJ7-04 i 14 bez zmian (sam blat).
+- ODCZYT ORKIESTRATORA: „Popraw” + „a” = zgoda na tę poprawkę z podanym kosztem 0,52 USD. Do sprostowania jednym
+  zdaniem. Scena 3 (już w odcinku) — pełna sala pozostaje poprawką na następną wersję (ECHO-114), chyba że właściciel
+  zdecyduje inaczej.
+- Nowy punkt kontrolny (do checklist): „Sprawdź, czy każde biurko w kadrze jest zajęte (poza jednym wolnym w planie
+  ogólnym) i czy gęstość ludzi zgadza się z planem ogólnym sceny”.
