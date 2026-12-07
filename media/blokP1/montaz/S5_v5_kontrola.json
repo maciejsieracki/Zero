@@ -1,0 +1,535 @@
+{
+ "opis": "Runda 4: synchronizacja kwestii z ruchem ust (punkt odniesienia: obraz, nie v1). Pomiar na plikach v4 i v5.",
+ "metoda": {
+  "usta": "ROI ust w klipie (stale; w UJ3-02 dwa polozenia: do 3,4 s i po), otwarcie = ulamek pikseli ciemniejszych niz 0,62 x mediana jasnosci skory (wnetrze ust); start/koniec ruchu = 30% zakresu otwarcia; dla 001 koniec potwierdzony na klatkach (7,08 s klipu)",
+  "mowa": "kazda kwestia (i kazda fraza 001) odnaleziona korelacja w audio pliku; start/koniec = obwiednia RMS 10 ms > -35 dB wzgl. maksimum",
+  "korelacja": "Pearson: otwarcie ust vs obwiednia RMS audio pliku (klatki 24/s), okno mowa +-1 s; najlepsze przesuniecie dzwieku w +-0,83 s (dodatnie = dzwiek pozniej niz usta)"
+ },
+ "zmiany": {
+  "E01-P1-001": "podzial na pauzie oddechowej po \"Przepraszam...\" (1,00 s pliku); \"gabinet profesora Dabrowskiego? Numer...\" +1,083 s (26 klatek); tempo bez zmian",
+  "E01-P1-002": "-0,083 s",
+  "E01-P1-003": "+0,083 s",
+  "E01-P1-008": "+0,083 s",
+  "pozostale": "bez zmian (start zgodny z ustami w 0,05 s albo pomiar niewiarygodny)"
+ },
+ "obraz": "identyczny z v4 (md5 klatek 0554df8bc69281d5d635425c9def5915)",
+ "kwestie": [
+  {
+   "przed_v4": {
+    "id": "001",
+    "ujecie": "UJ3-02",
+    "mowa_od_scena": 6.005,
+    "mowa_do_scena": 10.095,
+    "mowa_od_klip": 2.005,
+    "mowa_do_klip": 6.095,
+    "usta_od_klip": 1.958,
+    "usta_do_klip": 7.083,
+    "start_mowa_minus_usta_s": 0.047,
+    "koniec_mowa_minus_usta_s": -0.988,
+    "korelacja_0": 0.02,
+    "najlepsze_przesuniecie_dzwieku_s": -0.292,
+    "korelacja_max": 0.169,
+    "uwaga": ""
+   },
+   "po_v5": {
+    "id": "001",
+    "ujecie": "UJ3-02",
+    "mowa_od_scena": 6.005,
+    "mowa_do_scena": 11.178,
+    "mowa_od_klip": 2.005,
+    "mowa_do_klip": 7.178,
+    "usta_od_klip": 1.958,
+    "usta_do_klip": 8.208,
+    "start_mowa_minus_usta_s": 0.047,
+    "koniec_mowa_minus_usta_s": -1.03,
+    "korelacja_0": 0.582,
+    "najlepsze_przesuniecie_dzwieku_s": 0.0,
+    "korelacja_max": 0.582,
+    "uwaga": ""
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "002",
+    "ujecie": "UJ3-03",
+    "mowa_od_scena": 15.005,
+    "mowa_do_scena": 17.615,
+    "mowa_od_klip": 2.005,
+    "mowa_do_klip": 4.615,
+    "usta_od_klip": 1.875,
+    "usta_do_klip": 4.292,
+    "start_mowa_minus_usta_s": 0.13,
+    "koniec_mowa_minus_usta_s": 0.323,
+    "korelacja_0": 0.248,
+    "najlepsze_przesuniecie_dzwieku_s": 0.125,
+    "korelacja_max": 0.367,
+    "uwaga": ""
+   },
+   "po_v5": {
+    "id": "002",
+    "ujecie": "UJ3-03",
+    "mowa_od_scena": 14.922,
+    "mowa_do_scena": 17.532,
+    "mowa_od_klip": 1.922,
+    "mowa_do_klip": 4.532,
+    "usta_od_klip": 1.875,
+    "usta_do_klip": 4.292,
+    "start_mowa_minus_usta_s": 0.047,
+    "koniec_mowa_minus_usta_s": 0.24,
+    "korelacja_0": 0.335,
+    "najlepsze_przesuniecie_dzwieku_s": 0.042,
+    "korelacja_max": 0.381,
+    "uwaga": ""
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "003",
+    "ujecie": "UJ3-04",
+    "mowa_od_scena": 18.412,
+    "mowa_do_scena": 19.472,
+    "mowa_od_klip": 1.745,
+    "mowa_do_klip": 2.805,
+    "usta_od_klip": 1.917,
+    "usta_do_klip": 2.792,
+    "start_mowa_minus_usta_s": -0.172,
+    "koniec_mowa_minus_usta_s": 0.013,
+    "korelacja_0": 0.577,
+    "najlepsze_przesuniecie_dzwieku_s": -0.042,
+    "korelacja_max": 0.736,
+    "uwaga": ""
+   },
+   "po_v5": {
+    "id": "003",
+    "ujecie": "UJ3-04",
+    "mowa_od_scena": 18.495,
+    "mowa_do_scena": 19.555,
+    "mowa_od_klip": 1.828,
+    "mowa_do_klip": 2.888,
+    "usta_od_klip": 1.917,
+    "usta_do_klip": 2.792,
+    "start_mowa_minus_usta_s": -0.088,
+    "koniec_mowa_minus_usta_s": 0.097,
+    "korelacja_0": 0.721,
+    "najlepsze_przesuniecie_dzwieku_s": 0.042,
+    "korelacja_max": 0.74,
+    "uwaga": ""
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "004",
+    "ujecie": "UJ3-06/07",
+    "mowa_od_scena": 34.412,
+    "mowa_do_scena": 35.382,
+    "mowa_od_klip": 5.745,
+    "mowa_do_klip": 6.715,
+    "usta_od_klip": 5.792,
+    "usta_do_klip": 6.667,
+    "start_mowa_minus_usta_s": -0.047,
+    "koniec_mowa_minus_usta_s": 0.048,
+    "korelacja_0": 0.745,
+    "najlepsze_przesuniecie_dzwieku_s": 0.083,
+    "korelacja_max": 0.746,
+    "uwaga": ""
+   },
+   "po_v5": {
+    "id": "004",
+    "ujecie": "UJ3-06/07",
+    "mowa_od_scena": 34.412,
+    "mowa_do_scena": 35.382,
+    "mowa_od_klip": 5.745,
+    "mowa_do_klip": 6.715,
+    "usta_od_klip": 5.792,
+    "usta_do_klip": 6.667,
+    "start_mowa_minus_usta_s": -0.047,
+    "koniec_mowa_minus_usta_s": 0.048,
+    "korelacja_0": 0.745,
+    "najlepsze_przesuniecie_dzwieku_s": 0.083,
+    "korelacja_max": 0.745,
+    "uwaga": ""
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "005",
+    "ujecie": "UJ3-08",
+    "mowa_od_scena": 36.213,
+    "mowa_do_scena": 44.863,
+    "mowa_od_klip": 2.505,
+    "mowa_do_klip": 11.155,
+    "usta_od_klip": 2.083,
+    "usta_do_klip": 9.417,
+    "start_mowa_minus_usta_s": 0.422,
+    "koniec_mowa_minus_usta_s": 1.738,
+    "korelacja_0": -0.178,
+    "najlepsze_przesuniecie_dzwieku_s": 0.417,
+    "korelacja_max": 0.196,
+    "uwaga": "profil, usta ok. 18 px - pomiar ust niewiarygodny"
+   },
+   "po_v5": {
+    "id": "005",
+    "ujecie": "UJ3-08",
+    "mowa_od_scena": 36.213,
+    "mowa_do_scena": 44.863,
+    "mowa_od_klip": 2.505,
+    "mowa_do_klip": 11.155,
+    "usta_od_klip": 2.083,
+    "usta_do_klip": 9.417,
+    "start_mowa_minus_usta_s": 0.422,
+    "koniec_mowa_minus_usta_s": 1.738,
+    "korelacja_0": -0.178,
+    "najlepsze_przesuniecie_dzwieku_s": 0.417,
+    "korelacja_max": 0.196,
+    "uwaga": "profil, usta ok. 18 px - pomiar ust niewiarygodny"
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "006",
+    "ujecie": "UJ3-09",
+    "mowa_od_scena": 45.767,
+    "mowa_do_scena": 49.227,
+    "mowa_od_klip": 1.975,
+    "mowa_do_klip": 5.435,
+    "usta_od_klip": 2.0,
+    "usta_do_klip": 4.25,
+    "start_mowa_minus_usta_s": -0.025,
+    "koniec_mowa_minus_usta_s": 1.185,
+    "korelacja_0": 0.385,
+    "najlepsze_przesuniecie_dzwieku_s": 0.208,
+    "korelacja_max": 0.679,
+    "uwaga": ""
+   },
+   "po_v5": {
+    "id": "006",
+    "ujecie": "UJ3-09",
+    "mowa_od_scena": 45.767,
+    "mowa_do_scena": 49.227,
+    "mowa_od_klip": 1.975,
+    "mowa_do_klip": 5.435,
+    "usta_od_klip": 2.0,
+    "usta_do_klip": 4.25,
+    "start_mowa_minus_usta_s": -0.025,
+    "koniec_mowa_minus_usta_s": 1.185,
+    "korelacja_0": 0.385,
+    "najlepsze_przesuniecie_dzwieku_s": 0.208,
+    "korelacja_max": 0.679,
+    "uwaga": ""
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "007",
+    "ujecie": "UJ3-11",
+    "mowa_od_scena": 59.797,
+    "mowa_do_scena": 62.567,
+    "mowa_od_klip": 3.005,
+    "mowa_do_klip": 5.775,
+    "usta_od_klip": 2.0,
+    "usta_do_klip": 5.542,
+    "start_mowa_minus_usta_s": 1.005,
+    "koniec_mowa_minus_usta_s": 0.233,
+    "korelacja_0": -0.123,
+    "najlepsze_przesuniecie_dzwieku_s": 0.833,
+    "korelacja_max": 0.248,
+    "uwaga": "glowa w ruchu nad biurkiem - ROI czesciowo, korelacja niewiarygodna; poczatek/koniec fraz sprawdzone na klatkach"
+   },
+   "po_v5": {
+    "id": "007",
+    "ujecie": "UJ3-11",
+    "mowa_od_scena": 59.797,
+    "mowa_do_scena": 62.567,
+    "mowa_od_klip": 3.005,
+    "mowa_do_klip": 5.775,
+    "usta_od_klip": 2.0,
+    "usta_do_klip": 5.542,
+    "start_mowa_minus_usta_s": 1.005,
+    "koniec_mowa_minus_usta_s": 0.233,
+    "korelacja_0": -0.123,
+    "najlepsze_przesuniecie_dzwieku_s": 0.833,
+    "korelacja_max": 0.248,
+    "uwaga": "glowa w ruchu nad biurkiem - ROI czesciowo, korelacja niewiarygodna; poczatek/koniec fraz sprawdzone na klatkach"
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "008",
+    "ujecie": "UJ3-12",
+    "mowa_od_scena": 63.342,
+    "mowa_do_scena": 64.432,
+    "mowa_od_klip": 1.925,
+    "mowa_do_klip": 3.015,
+    "usta_od_klip": 2.083,
+    "usta_do_klip": 2.75,
+    "start_mowa_minus_usta_s": -0.158,
+    "koniec_mowa_minus_usta_s": 0.265,
+    "korelacja_0": 0.73,
+    "najlepsze_przesuniecie_dzwieku_s": -0.042,
+    "korelacja_max": 0.821,
+    "uwaga": ""
+   },
+   "po_v5": {
+    "id": "008",
+    "ujecie": "UJ3-12",
+    "mowa_od_scena": 63.425,
+    "mowa_do_scena": 64.515,
+    "mowa_od_klip": 2.008,
+    "mowa_do_klip": 3.098,
+    "usta_od_klip": 2.083,
+    "usta_do_klip": 2.75,
+    "start_mowa_minus_usta_s": -0.075,
+    "koniec_mowa_minus_usta_s": 0.348,
+    "korelacja_0": 0.813,
+    "najlepsze_przesuniecie_dzwieku_s": 0.042,
+    "korelacja_max": 0.821,
+    "uwaga": ""
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "009",
+    "ujecie": "UJ3-13",
+    "mowa_od_scena": 64.922,
+    "mowa_do_scena": 74.292,
+    "mowa_od_klip": 1.505,
+    "mowa_do_klip": 10.875,
+    "usta_od_klip": 1.583,
+    "usta_do_klip": 10.958,
+    "start_mowa_minus_usta_s": -0.078,
+    "koniec_mowa_minus_usta_s": -0.083,
+    "korelacja_0": 0.108,
+    "najlepsze_przesuniecie_dzwieku_s": -0.167,
+    "korelacja_max": 0.195,
+    "uwaga": ""
+   },
+   "po_v5": {
+    "id": "009",
+    "ujecie": "UJ3-13",
+    "mowa_od_scena": 64.922,
+    "mowa_do_scena": 74.292,
+    "mowa_od_klip": 1.505,
+    "mowa_do_klip": 10.875,
+    "usta_od_klip": 1.583,
+    "usta_do_klip": 10.958,
+    "start_mowa_minus_usta_s": -0.078,
+    "koniec_mowa_minus_usta_s": -0.083,
+    "korelacja_0": 0.107,
+    "najlepsze_przesuniecie_dzwieku_s": -0.167,
+    "korelacja_max": 0.195,
+    "uwaga": ""
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "010",
+    "ujecie": "UJ3-14",
+    "mowa_od_scena": 75.072,
+    "mowa_do_scena": 76.192,
+    "mowa_od_klip": 2.905,
+    "mowa_do_klip": 4.025,
+    "usta_od_klip": 2.917,
+    "usta_do_klip": 3.625,
+    "start_mowa_minus_usta_s": -0.012,
+    "koniec_mowa_minus_usta_s": 0.4,
+    "korelacja_0": 0.687,
+    "najlepsze_przesuniecie_dzwieku_s": 0.167,
+    "korelacja_max": 0.719,
+    "uwaga": ""
+   },
+   "po_v5": {
+    "id": "010",
+    "ujecie": "UJ3-14",
+    "mowa_od_scena": 75.072,
+    "mowa_do_scena": 76.192,
+    "mowa_od_klip": 2.905,
+    "mowa_do_klip": 4.025,
+    "usta_od_klip": 2.917,
+    "usta_do_klip": 3.625,
+    "start_mowa_minus_usta_s": -0.012,
+    "koniec_mowa_minus_usta_s": 0.4,
+    "korelacja_0": 0.686,
+    "najlepsze_przesuniecie_dzwieku_s": 0.167,
+    "korelacja_max": 0.719,
+    "uwaga": ""
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "011",
+    "ujecie": "UJ3-15",
+    "mowa_od_scena": 76.778,
+    "mowa_do_scena": 79.558,
+    "mowa_od_klip": 2.195,
+    "mowa_do_klip": 4.975,
+    "usta_od_klip": 2.208,
+    "usta_do_klip": 4.667,
+    "start_mowa_minus_usta_s": -0.013,
+    "koniec_mowa_minus_usta_s": 0.308,
+    "korelacja_0": 0.278,
+    "najlepsze_przesuniecie_dzwieku_s": -0.083,
+    "korelacja_max": 0.437,
+    "uwaga": ""
+   },
+   "po_v5": {
+    "id": "011",
+    "ujecie": "UJ3-15",
+    "mowa_od_scena": 76.778,
+    "mowa_do_scena": 79.558,
+    "mowa_od_klip": 2.195,
+    "mowa_do_klip": 4.975,
+    "usta_od_klip": 2.208,
+    "usta_do_klip": 4.667,
+    "start_mowa_minus_usta_s": -0.013,
+    "koniec_mowa_minus_usta_s": 0.308,
+    "korelacja_0": 0.277,
+    "najlepsze_przesuniecie_dzwieku_s": -0.083,
+    "korelacja_max": 0.437,
+    "uwaga": ""
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "012",
+    "ujecie": "UJ3-16",
+    "mowa_od_scena": 80.328,
+    "mowa_do_scena": 84.648,
+    "mowa_od_klip": 1.495,
+    "mowa_do_klip": 5.815,
+    "usta_od_klip": 1.5,
+    "usta_do_klip": 6.417,
+    "start_mowa_minus_usta_s": -0.005,
+    "koniec_mowa_minus_usta_s": -0.602,
+    "korelacja_0": 0.406,
+    "najlepsze_przesuniecie_dzwieku_s": -0.083,
+    "korelacja_max": 0.475,
+    "uwaga": "plan ogolny, twarz ok. 14 px - wynik orientacyjny"
+   },
+   "po_v5": {
+    "id": "012",
+    "ujecie": "UJ3-16",
+    "mowa_od_scena": 80.328,
+    "mowa_do_scena": 84.648,
+    "mowa_od_klip": 1.495,
+    "mowa_do_klip": 5.815,
+    "usta_od_klip": 1.5,
+    "usta_do_klip": 6.417,
+    "start_mowa_minus_usta_s": -0.005,
+    "koniec_mowa_minus_usta_s": -0.602,
+    "korelacja_0": 0.407,
+    "najlepsze_przesuniecie_dzwieku_s": -0.083,
+    "korelacja_max": 0.475,
+    "uwaga": "plan ogolny, twarz ok. 14 px - wynik orientacyjny"
+   }
+  },
+  {
+   "przed_v4": {
+    "id": "013",
+    "ujecie": "UJ3-18",
+    "mowa_od_scena": 93.308,
+    "mowa_do_scena": 95.058,
+    "mowa_od_klip": 1.475,
+    "mowa_do_klip": 3.225,
+    "usta_od_klip": 3.792,
+    "usta_do_klip": 4.25,
+    "start_mowa_minus_usta_s": -2.317,
+    "koniec_mowa_minus_usta_s": -1.025,
+    "korelacja_0": 0.032,
+    "najlepsze_przesuniecie_dzwieku_s": 0.125,
+    "korelacja_max": 0.046,
+    "uwaga": "plan ogolny, usta ok. 15 px - pomiar ust niewiarygodny"
+   },
+   "po_v5": {
+    "id": "013",
+    "ujecie": "UJ3-18",
+    "mowa_od_scena": 93.308,
+    "mowa_do_scena": 95.058,
+    "mowa_od_klip": 1.475,
+    "mowa_do_klip": 3.225,
+    "usta_od_klip": 3.792,
+    "usta_do_klip": 4.25,
+    "start_mowa_minus_usta_s": -2.317,
+    "koniec_mowa_minus_usta_s": -1.025,
+    "korelacja_0": 0.032,
+    "najlepsze_przesuniecie_dzwieku_s": 0.125,
+    "korelacja_max": 0.046,
+    "uwaga": "plan ogolny, usta ok. 15 px - pomiar ust niewiarygodny"
+   }
+  }
+ ],
+ "luki_v5": [
+  {
+   "luka": "L1",
+   "v5_s_prog35": 3.744,
+   "v5_s_prog45": 3.714,
+   "dialogowa": false
+  },
+  {
+   "luka": "L2",
+   "v5_s_prog35": 0.963,
+   "v5_s_prog45": 0.873,
+   "dialogowa": true
+  },
+  {
+   "luka": "L3",
+   "v5_s_prog35": 14.857,
+   "v5_s_prog45": 14.747,
+   "dialogowa": false
+  },
+  {
+   "luka": "L4",
+   "v5_s_prog35": 0.831,
+   "v5_s_prog45": 0.771,
+   "dialogowa": true
+  },
+  {
+   "luka": "L5",
+   "v5_s_prog35": 0.904,
+   "v5_s_prog45": 0.784,
+   "dialogowa": true
+  },
+  {
+   "luka": "L6",
+   "v5_s_prog35": 10.57,
+   "v5_s_prog45": 10.48,
+   "dialogowa": false
+  },
+  {
+   "luka": "L7",
+   "v5_s_prog35": 0.858,
+   "v5_s_prog45": 0.808,
+   "dialogowa": true
+  },
+  {
+   "luka": "L8",
+   "v5_s_prog35": 0.407,
+   "v5_s_prog45": 0.327,
+   "dialogowa": true
+  },
+  {
+   "luka": "L9",
+   "v5_s_prog35": 0.78,
+   "v5_s_prog45": 0.67,
+   "dialogowa": true
+  },
+  {
+   "luka": "L10",
+   "v5_s_prog35": 0.586,
+   "v5_s_prog45": 0.346,
+   "dialogowa": true
+  },
+  {
+   "luka": "L11",
+   "v5_s_prog35": 0.77,
+   "v5_s_prog45": 0.62,
+   "dialogowa": true
+  },
+  {
+   "luka": "L12",
+   "v5_s_prog35": 8.66,
+   "v5_s_prog45": 8.57,
+   "dialogowa": false
+  }
+ ],
+ "koniec_ust_001_klatki_s": 7.083
+}

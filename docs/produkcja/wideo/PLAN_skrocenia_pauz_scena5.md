@@ -214,3 +214,57 @@ muzyka 50/30/50 `media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v5.mp4` (
 - Tło: min. RMS 50 ms w scenie −58,7 dBFS (bez dziur).
 - Muzyka v5: ustawione −18,72 / −23,16 / −18,72 dB wzgl. pliku (różnica 4,44 dB); odczyt z pliku regresją −18,85 / −23,19 /
   −18,73 dB (4,34 / 4,46 dB), krótkoterminowe LUFS 4,4 dB; dialog przesunięty o 0 próbek.
+
+## Runda 4 — synchronizacja kwestii z ruchem ust (v5)
+
+Uwaga właściciela: „na początku sceny piątej trzeba by jeszcze pomierzyć dokładnie, kiedy otwiera usta Vera […] trochę to,
+co mówi, nie pokrywa się z tym, co widać”. Punkt odniesienia: ruch ust w obrazie (nie v1). Metoda w
+`media/blokP1/montaz/S5_v5_kontrola.json` (ROI ust, otwarcie = ciemne wnętrze ust; mowa zlokalizowana w audio pliku).
+
+**Przyczyna (001, UJ3-02):** usta Very: „Przepraszam…” 1,92–2,83 s klipu, potem usta zamknięte 2,9–3,95 s, dalej mowa
+4,0–7,08 s. W audio v4 „gabinet profesora Dąbrowskiego? Numer…” szło od razu po „Przepraszam…” (2,93–6,04 s) — ok. 1,07 s
+przed ruchem ust, a usta ruszały się bez dźwięku do 7,08 s. Poprawka: podział kwestii na pauzie oddechowej po
+„Przepraszam…” (1,00 s pliku, cisza), druga fraza +1,083 s (26 klatek) → 4,01–7,18 s; tempo i kolejność słów bez zmian.
+
+| Kwestia | Ujęcie | Start mowy − start ust v4 → v5 [s] | Korelacja usta↔mowa v4 → v5 | Najlepsze przesunięcie dźwięku v4 → v5 [s] | Zmiana | Uwaga |
+|---|---|---|---|---|---|---|
+| 001 | UJ3-02 | +0,047 → +0,047 | 0,02 → 0,58 | -0,292 → +0,000 | fraza 2: +1,083 s |  |
+| 002 | UJ3-03 | +0,130 → +0,047 | 0,25 → 0,34 | +0,125 → +0,042 | −0,083 s |  |
+| 003 | UJ3-04 | -0,172 → -0,088 | 0,58 → 0,72 | -0,042 → +0,042 | +0,083 s |  |
+| 004 | UJ3-06/07 | -0,047 → -0,047 | 0,74 → 0,74 | +0,083 → +0,083 | — |  |
+| 005 | UJ3-08 | +0,422 → +0,422 | -0,18 → -0,18 | +0,417 → +0,417 | — | profil, usta ok. 18 px - pomiar ust niewiarygodny |
+| 006 | UJ3-09 | -0,025 → -0,025 | 0,39 → 0,39 | +0,208 → +0,208 | — |  |
+| 007 | UJ3-11 | +1,005 → +1,005 | -0,12 → -0,12 | +0,833 → +0,833 | — | glowa w ruchu nad biurkiem - ROI czesciowo, korelacja niewiarygodna; poczatek/koniec fraz sprawdzone na klatkach |
+| 008 | UJ3-12 | -0,158 → -0,075 | 0,73 → 0,81 | -0,042 → +0,042 | +0,083 s |  |
+| 009 | UJ3-13 | -0,078 → -0,078 | 0,11 → 0,11 | -0,167 → -0,167 | — |  |
+| 010 | UJ3-14 | -0,012 → -0,012 | 0,69 → 0,69 | +0,167 → +0,167 | — |  |
+| 011 | UJ3-15 | -0,013 → -0,013 | 0,28 → 0,28 | -0,083 → -0,083 | — |  |
+| 012 | UJ3-16 | -0,005 → -0,005 | 0,41 → 0,41 | -0,083 → -0,083 | — | plan ogolny, twarz ok. 14 px - wynik orientacyjny |
+| 013 | UJ3-18 | -2,317 → -2,317 | 0,03 → 0,03 | +0,125 → +0,125 | — | plan ogolny, usta ok. 15 px - pomiar ust niewiarygodny |
+
+- 001: koniec mowy 7,18 s vs zamknięcie ust 7,08 s (klatki) — w v4 usta ruszały się 1,0 s bez dźwięku.
+- 006, 010, 011: start zgodny (≤ 0,03 s); usta zamykają się 0,3–1,2 s przed końcem dźwięku (cecha klipu, nie przesunięcie) — bez zmian.
+- 005, 007, 013: ruchu ust nie da się wiarygodnie zmierzyć (profil 18 px, ruch głowy nad biurkiem, plan ogólny 15 px). 012: twarz 14 px — wynik orientacyjny.
+
+Luki w v5 (zmierzone; −35 dB / −45 dB do końca wybrzmienia):
+
+| Luka | −35 dB [s] | −45 dB [s] |
+|---|---|---|
+| L1 | 3,744 | 3,714 |
+| L2 (dialog) | 0,963 | 0,873 |
+| L3 | 14,857 | 14,747 |
+| L4 (dialog) | 0,831 | 0,771 |
+| L5 (dialog) | 0,904 | 0,784 |
+| L6 | 10,570 | 10,480 |
+| L7 (dialog) | 0,858 | 0,808 |
+| L8 (dialog) | 0,407 | 0,327 |
+| L9 (dialog) | 0,780 | 0,670 |
+| L10 (dialog) | 0,586 | 0,346 |
+| L11 (dialog) | 0,770 | 0,620 |
+| L12 | 8,660 | 8,570 |
+
+- Obraz v5 = v4 (md5 klatek identyczne) — akcja bez dialogu nadal 1:1 jak v1. L1 i L3 krótsze w audio, bo kwestie 001/003
+  dopasowano do ust; długość obrazu bez zmian. Luki dialogowe ≤ 1,0 s (−35 dB) i ≤ 0,9 s (−45 dB).
+- Pliki: `E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v5.mp4` (108,83 s), `media/blokP1/montaz/zloz_S5_v5.py`, `S5_os_v5.json`,
+  `S5_v5_kontrola.json`, `S5_v5_usta_porownanie.mp4` (przed/po: 001, 003, 008); muzyka 50/30/50
+  `media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v6.mp4` (różnica 50→30: 4,4 dB LUFS; 4,34/4,45 dB regresja; dialog 0 próbek).
