@@ -7,7 +7,8 @@ wszystkie rzeczy w planach i w scenopisach, tak żeby następne wersje gładko p
 ## 1. Kolejność i dwie najbliższe sekwencje
 
 - Film (`NUMERACJA_SCEN_E01.md`, `E01_ADAM_czesci_v3.json`): 0, 1, 2, 3, T−10, 4, 5, 6. Wszystkie gotowe.
-- Następne pozycje w filmie (ECHO-157: wstawki i bloki przeszłości liczą się jak sceny):
+- Następne pozycje w filmie (bloki przeszłości liczą się jako sceny — ECHO-123; „następna” = następna pozycja w filmie,
+  łącznie ze wstawkami — ECHO-157) [N5 oceny]:
   - **scena 7 (dawny P2)** — analiza `ANALIZA_gotowosci_scena7_P2.md`;
   - **scena 8 (dawna 6, PSE, T−9)** — analiza `ANALIZA_gotowosci_scena8_PSE_Ares.md`.
 - Między 6, 7 i 8 nie ma wstawki. Wstawka T−7 stoi po scenie 9.
@@ -58,7 +59,7 @@ notę „obowiązuje karta…, sek. A0”.
 | `KARTY_UJEC_scena9` (12) | pasek TE01 „…BARDZO WYSOKA.” (także w tabeli sek. 0); S09-005 i S09-008 Q25; okna; tempo; talerz i widelec | ECHO-111 7A, -194, -180, -172, -182; Q25 |
 | `KARTY_UJEC_wstawka_T5` | W05-001 „stuprocentowej” → nagrać „bardzo wysoka” (nota w UJ14-02; okna i cięcie do przeliczenia); UJ14-01 ≤ 3 s; bez ukłonu; telefon Karoliny; muzyka | ECHO-111 7A, -195, -190, -182, -171 |
 | `KARTY_UJEC_P4` (13) | napis „OSLO. 12 YEARS AGO” (także w UJ15-01); okna; język „Moje.”; TM-02 w.4 | ECHO-151, -152, -180 |
-| `KARTY_UJEC_scena10` (14) | okno S10-001; telefon Karoliny; muzyka TAK wbrew „Cisza. Bez muzyki.” (pytanie) | ECHO-180, -182, -171 |
+| `KARTY_UJEC_scena10` (14) | okno S10-001; telefon Karoliny; muzyka TAK wbrew „Cisza. Bez muzyki.” (rozstrzygnięte Q18 B, sek. 6) | ECHO-180, -182, -171 |
 | `KARTY_UJEC_scena11` (15) | sala: zajęte wszystkie biurka poza dwoma (poprawki w sek. 2 i UJ18-01); okna; tempo; drzwi | ECHO-160, -167, -180, -172; B-143 |
 | `KARTY_UJEC_scena12` (16) | napis **T−1** zamiast T−2 (tabela sek. 0); S12-005 Q25; okna; muzyka TM-03 OIT | ECHO-111 2A, -166 Q09, -180; Q25 |
 | `KARTY_UJEC_wstawka_T1` | prezenterka jak w T−10; liczba kartek (kartka premiera = 1); UJ21-01 ok. 3 s (propozycja); bez ukłonów; muzyka | ECHO-187, -182, -195, -190, -171 |
@@ -87,18 +88,37 @@ odnośnik do scenariusza.
    `ANALIZA_gotowosci_scena7_P2.md` sek. 8.
 2. Scena 8: akceptacja planszy pełnej sali i dodanie telefonu ściennego przez GPT. Szczegóły:
    `ANALIZA_gotowosci_scena8_PSE_Ares.md` sek. 8.
-3. Jedna sesja dograń (kredyty ElevenLabs, bez USD) dla kwestii, których dziś brakuje:
-   - P2-006;
-   - S06-006 z „Z Piotrem też.”;
-   - W05-001 „bardzo wysoka”;
-   - S07-005 „wu-ha-o”;
-   - P3-003, P3-004, P3-015, P3-022;
-   - S07-002;
-   - S09-005, S09-008;
-   - S12-005.
+3. (Przeniesione do sek. 6 — nie są pytaniami, N3 oceny.)
 4. Napisy czasu: scenariusz ma nagłówek T−N w każdej scenie teraźniejszości. Potwierdzić powtarzanie tego samego napisu
    w kolejnych scenach: „T−9” w scenach 4, 6 i 8 oraz „T0” w scenach 17 i 18.
-5. Scena 14: scenariusz mówi „Cisza. Bez muzyki.”, a Q18 B daje muzykę. Która wersja obowiązuje?
+5. (Przeniesione do sek. 6 — rozstrzygnięte przez Q18 B.)
 6. Scena 15: biurka R-19 i R-22, które zajmują Agnieszka i Ela, są albo tymi samymi co „dwa puste miejsca”, albo innymi.
    W drugim przypadku nie mogą być widoczne w UJ18-01.
 7. Scena 3: ponowienie pełnej sali po akceptacji planszy, z klipami S2-B i S2-J po 7 s.
+
+## 6. Rzeczy już rozstrzygnięte (informacyjnie, nie pytania) [N3 oceny `OCENA_UJECIA-014_przeglad_planow.md`]
+
+- **Audio dwóch najbliższych sekwencji (sceny 7 i 8):** zgoda ECHO-202 — audio tak, wideo i grafika (zdjęcia) wstrzymane
+  do odwołania (grafika po odnowieniu limitu GPT, ECHO-201). Obejmuje S06-006 z „Z Piotrem też.” (ECHO-111 8A) i
+  ewentualne powtórki ucięć. Listy nagrań z szacunkiem kredytów: `ANALIZA_gotowosci_scena7_P2.md` sek. 9 (B ok. 178 kr.,
+  B + C ok. 616 kr.) i `ANALIZA_gotowosci_scena8_PSE_Ares.md` sek. 9 (A ok. 56 kr., A + B + C ok. 174 kr.); 1 próba,
+  przelicznik ok. 0,5 kredytu/znak z `media/wstawkaT10/audio/WHO_T10_koszt_log.json`.
+- **Kwestie złymi głosami (P2-006, P3-003, P3-004, P3-015, P3-022, S07-002, S09-005, S09-008, S12-005):** sprawa Q25 —
+  nagranie dopiero po odpowiedzi na Q25 (ECHO-201, ECHO-202). Nie jest to nowe pytanie.
+- **S07-005 „wu-ha-o” (scena 11):** wymowa rozstrzygnięta w ECHO-189; ponowne nagranie przy produkcji sceny 11.
+- **W05-001 „bardzo wysoka” (wstawka T−5):** tekst rozstrzygnięty w ECHO-111 7A; nagranie przy produkcji wstawki T−5.
+- **Muzyka w scenie 14:** Q18 B (ECHO-171) wprost wymienia scenę 14 wśród scen z muzyką, ECHO-174 to potwierdza —
+  muzyka TAK; jeśli ma zostać „Cisza. Bez muzyki.” ze scenariusza, wystarczy sprostowanie jednym zdaniem.
+
+## 7. Runda 2 (poprawki wg `OCENA_UJECIA-014_przeglad_planow.md`, PASS-WITH-NOTES)
+
+- N1: „Epoka w poleceniach” w P2, P3, P4 — bez sprzeczności (błędne przykłady z innych epok).
+- N2: muzyka sceny 8 — jeden plik `E01_M_scena06_TM01_popoludnie_telefon_v1_CS05.mp3` w karcie i analizie; 30 % od S06-001 (ECHO-173).
+- N3: pytania rozstrzygnięte przeniesione do sek. 6; ECHO-202 dopisane w kartach P2, scena6 i w obu analizach.
+- N4: stare zapisy czerni UJ22-13 w `KARTY_UJEC_scena14` oznaczone jako nieaktualne [ECHO-111 9A].
+- N5: źródło numeracji (ECHO-123) i „następnej” pozycji (ECHO-157) rozdzielone.
+- N6: pauza S06-006 2,94–3,60 s, kryterium pauzy dopisane w analizie sceny 8.
+- N7: format „T0” i „T+8” bez znaku minus (scena13, scena15).
+- N8: A0.1 „Muzyka” w scena14 i scena15 z dopiskiem o wyjątku z A0.2.
+- N9: „dwie dłonie” przy telefonie Karoliny (T−7) oznaczone jako propozycja.
+- Dodano sek. 9 obu analiz: lista nagrań do sesji dograń z szacunkiem kredytów.

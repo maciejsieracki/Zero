@@ -219,8 +219,10 @@ Generowanie odbywa się po jednym ujęciu, tylko po „tak” na planszę i po z
 ## 8. Decyzje do właściciela (propozycje)
 
 1. Zgoda na start produkcji klatek sceny 7 od laboratorium (UJ8-01…19 bez UJ8-09) i kuchni bez Agi (UJ8-20…23, -30)
-   przez GPT. Plansza z werdyktami Evaluatora trafia do akceptacji przed wideo.
-2. Nagranie P2-006 „Co?” głosem Very (Luiza), koszt w kredytach ElevenLabs. Propozycja: razem z innymi kwestiami Q25.
+   przez GPT — po odnowieniu limitu GPT (grafika i wideo wstrzymane do odwołania, ECHO-201, ECHO-202). Plansza z werdyktami
+   Evaluatora trafia do akceptacji przed wideo.
+2. (Nie jest nowym pytaniem.) P2-006 „Co?” Very to kwestia Q25 — nagranie głosem Luizy po odpowiedzi na Q25
+   (ECHO-201, ECHO-202). [N3 oceny `OCENA_UJECIA-014_przeglad_planow.md`]
 3. UJ8-23: zostaje wariant „Marek wstaje dopiero po „Już widzę.”” (pauza w nagraniu 0,27 s). Alternatywa: rozsunąć frazy
    w montażu o ok. 1 s, co zmienia rytm nagrania. Propozycja: wariant pierwszy.
 4. Rekwizyty liczone (ECHO-182). Kreda: 1 biała i 1 żółta. Krzesła w laboratorium: 2. Stos kartek na blacie: 1.
@@ -235,4 +237,40 @@ Generowanie odbywa się po jednym ujęciu, tylko po „tak” na planszę i po z
    sceny 5.
 9. Muzyka: plik v2 (a-moll, zalecany) ma 60 s. Propozycja: laboratorium z TM-02 w.2, a w kuchni ten sam motyw wydłużony
    przy produkcji. Alternatywa: kuchnia z samymi dźwiękami kuchni.
-10. Odsłuch pięciu nagrań kończących się mową w ostatniej ramce (R4). Ucięte nagrać ponownie.
+10. (Informacyjnie, bez pytania.) Odsłuch pięciu nagrań kończących się mową w ostatniej ramce (R4); ucięte nagrywamy
+    ponownie w ramach zgody na audio ECHO-202 (sek. 9, grupa B).
+
+## 9. Lista nagrań audio do sesji dograń (scena 7)
+
+Przelicznik kredytów: **ok. 0,5 kredytu na znak** tekstu wysłanego do generatora (ze znacznikami w nawiasach) — z logu `media/wstawkaT10/audio/WHO_T10_koszt_log.json`: 82 kredyty za 165 znaków, model `eleven_v4`, endpoint text-to-dialogue (82/165 = 0,497). Liczba znaków policzona dla tekstów jak w `media/elevenlabs_nowe/spec_tts_E01_brakujace.json` (znaczniki = propozycja z `docs/produkcja/audio/E01_elevenlabs_kwestie.txt`). Szacunek dla 1 próby; przy 3 próbach na kwestię ×3. Zakres: zgoda ECHO-202 (audio dwóch najbliższych sekwencji — tak; wideo i grafika wstrzymane). **Bez kwestii Q25** (czekają na odpowiedź na Q25, ECHO-202).
+
+Głosy wg arkuszy `docs/produkcja/pakiet/A04_arkusze_glosow.md` i specyfikacji TTS: Vera = G-VERA-P2 (GL-05), „Luiza –
+Crisp, Rich and Expressive”; Dąbrowski = G-DABROWSKI-P2 (GL-06), „Matt – Deep & Calm”; mała Aga = obecnie „Kinga – Warm &
+Energetic” (głos dorosłej Agi).
+
+**Grupa A — obowiązkowe:** brak. Wszystkie kwestie sceny 7 poza P2-006 (Q25) mają nagranie.
+
+**Grupa B — warunkowe, tylko jeśli odsłuch potwierdzi ucięcie ostatniego słowa (B-128):**
+
+| ID | Postać, głos | Tekst wg scenariusza | Tekst dla generatora (spec) | Wymowa | Znaki | Kredyty (1 próba) |
+|---|---|---|---|---|---|---|
+| E01-P2-005 | Dąbrowski, Matt | „Wiesz, co jest w tym niezwykłe?” | [thoughtful, warm, building up to something] Wiesz, co jest w tym niezwykłe? | bez trudności | 76 | ok. 38 |
+| E01-P2-008 | Vera, Luiza | „Pracowałam nad tym od wielu lat.” | [quiet, tired pride, understated] Pracowałam nad tym od wielu lat. | bez trudności | 66 | ok. 33 |
+| E01-P2-012 | Dąbrowski, Matt | „Vera -- gdzie jest wydruk z serii trzeciej?” | [absent-minded, domestic, casual] Vera -- gdzie jest wydruk z serii trzeciej? | „Wera” | 77 | ok. 38 |
+| E01-P2-013 | Vera, Luiza | „Na twoim biurku, pod czerwonym segregatorem.” | [calm, domestic, slightly amused] Na twoim biurku, pod czerwonym segregatorem. | bez trudności | 78 | ok. 39 |
+| E01-P2-016 | Vera, Luiza | „Powiedział? To znaczy, że idziemy.” | [warm, automatic, amused] Powiedział? To znaczy, że idziemy. | wariant PL; język = decyzja 7 | 60 | ok. 30 |
+| **Razem B** | | | | | **357** | **ok. 178** |
+
+**Grupa C — tylko po decyzji właściciela (sek. 8):**
+
+| ID | Postać, głos | Tekst wg scenariusza | Tekst dla generatora | Uwagi | Znaki | Kredyty |
+|---|---|---|---|---|---|---|
+| E01-P2-015 | mała Aga, głos do decyzji 7 | „Mamma! Pappa powiedział, że możemy jutro do parku!” | [child, excited, breathless] Mamma! Pappa powiedział, że możemy jutro do parku! | „Mamma”, „Pappa” po norwesku; reszta wg decyzji 7 | 79 | ok. 39 |
+| E01-P2-017 | mała Aga | „Pappaaaaa. Jutro park?” | [child, excited, drawn-out “Pappaaaa”] Pappaaaaa. Jutro park? | j.w. | 61 | ok. 30 |
+| E01-P2-016 (NO) | Vera, Luiza | „Powiedział? To znaczy, że idziemy.” (napis PL) | [warm, automatic, amused] Sa han det? Da går vi. | tłumaczenie = propozycja do weryfikacji | 48 | ok. 24 |
+| E01-P2-002…018 (wszystkie Dąbrowskiego, 9 kwestii) | Dąbrowski, głos ze sceny 5 | bez zmian | jak w spec | tylko jeśli odsłuch (decyzja 8) wykaże inny głos niż w sc. 5; P2-002: „er-es jeden siedem dziewięć dziewięć dziewięć cztery pięć” (zapis ze spec) | 695 | ok. 345 |
+| **Razem C** | | | | | **883** | **ok. 438** |
+
+Wyłączone: E01-P2-006 „Co?” (Vera) — Q25.
+
+**Suma scena 7 (1 próba):** B ok. 178 kredytów; B + C ok. 616 kredytów. Przy 3 próbach: ok. 535 / ok. 1 850.

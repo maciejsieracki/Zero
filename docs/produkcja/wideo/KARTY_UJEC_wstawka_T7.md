@@ -37,7 +37,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 - **Pasek T02 — nowy tekst ze scenariusza:** „WIRUS Y -- ŚMIERTELNOŚĆ BARDZO WYSOKA U HOSPITALIZOWANYCH MĘŻCZYZN” (66 znaków; było „BLISKA 100%”, 64 znaki) — czytanie 0,5–4,90 s ujęcia (15 zn./s), mieści się w 6 s; plan UJ10 i sek. 4 tej karty mają stare brzmienie [ECHO-111 7A; scenariusz E01, wstawka T−7].
 - **Każdy pasek tylko na swoim ujęciu** (T01 na UJ10-01, T02 na UJ10-02, T03 na UJ10-03) — znika na cięciu, nie przechodzi na następne ujęcie [ECHO-194].
 - **Dżingiel:** w bibliotece jest wersja robocza `media/muzyka/E01/E01_M_wstawkaT7_dzingiel_TV_v1.mp3` (inny nadawca niż T−10) — najpierw odsłuch właściciela, generowanie nowych tylko po odrzuceniu [ECHO-166 Q11 B, ECHO-169, ECHO-179]; wejście bez rampy 0,5 s [ECHO-193].
-- **Telefon Karoliny:** ten sam model i to samo etui we wstawkach T−7, T−5 i w scenach 12 i 14; liczba widocznych dłoni = 2 [ECHO-182].
+- **Telefon Karoliny:** ten sam model i to samo etui we wstawkach T−7, T−5 i w scenach 12 i 14; PROPOZYCJA (nie decyzja): liczba widocznych dłoni = 2 i stała w ujęciu — rozwinięcie zasady stałej liczby rekwizytów [ECHO-182 dotyczy kartek; N9 oceny].
 - Pozostałe ujęcia (kolejki, apteka) — przejrzano, bez zmian poza A0.1.
 
 ## 0. Co zmieniam względem planu UJ10 (i dlaczego — z rejestru błędów)

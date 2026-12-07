@@ -110,6 +110,8 @@ Rekwizyty, liczby stałe:
 ## 5. Dialogi i czasy z audio (pomiar 2026-12-07)
 
 Metoda jak w `ANALIZA_gotowosci_scena7_P2.md` sek. 5 (−35 dBFS, ramki 10 ms; zgodna z `AUDYT_czasow_dialogow_E01.md`).
+Pauza = przerwa między odcinkami mowy (mowa = ≥ 3 kolejne ramki > −35 dBFS), więc pojedyncze ramki ponad progiem nie
+przerywają pauzy; stąd S06-006: 2,94–3,60 s, zgodnie z oceną Evaluatora [N6 oceny].
 
 | Ujęcie | Kwestia (postać, głos) | Tekst (scenariusz) | Plik [s] | Mowa w pliku [s] | Pauzy w środku [s] | Okno w klipie [s] |
 |---|---|---|---|---|---|---|
@@ -118,7 +120,7 @@ Metoda jak w `ANALIZA_gotowosci_scena7_P2.md` sek. 5 (−35 dBFS, ramki 10 ms; z
 | UJ9-06 | S06-003 Marta | „Kiedy?” | 0,48 | 0,09–0,48 (0,39), **do końca pliku** | — | 1,50–1,89 |
 | UJ9-07 | S06-004 Marta | „Rozumiem. Przekażę dalej.” | 2,32 | 0,14–2,09 (1,95) | 0,79–1,24 | 1,50–3,45 |
 | UJ9-09 | S06-005 Tomek (Maciej, plik `media/elevenlabs_historia/031_…`) | „Co?” | 0,96 | 0,12–0,62 (0,50) | — | 1,50–2,00 |
-| UJ9-10 | S06-006 Marta | „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.” | obecny 5,12 | obecny 0,09–4,42 (4,33) **bez „Z Piotrem też.”** | 3,01–3,60 | **brak audio pełnej kwestii** |
+| UJ9-10 | S06-006 Marta | „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.” | obecny 5,12 | obecny 0,09–4,42 (4,33) **bez „Z Piotrem też.”** | 2,94–3,60 | **brak audio pełnej kwestii** |
 | UJ9-11/12 | S06-007 Tomek | „Pewnie zakłócenia. Zdarzało się.” | 2,80 | 0,20–2,41 (2,21) | 1,28–1,63 | 3,00–5,21 (2 s spojrzenia przed) |
 | UJ9-13 | S06-008 Marta | „Tak. Pewnie zakłócenia.” | 2,08 | 0,07–1,98 (1,91) | 0,52–1,00 | 1,50–3,41, potem odwrót od 3,5 s |
 
@@ -173,15 +175,49 @@ Okno liczy się z pomiaru po nagraniu.
 ## 8. Decyzje do właściciela (propozycje)
 
 1. Akceptacja planszy pełnej sali. Bez niej nie ruszają klatki z salą: UJ9-01, -02, -03, -08, -14 i kadry z biurkami w tle.
-2. Dodanie telefonu ściennego do pełnej sali `_v6` przez GPT: jedno miejsce na ścianie czołowej, reszta obrazu bez zmian,
+2. Dodanie telefonu ściennego do pełnej sali `_v6` przez GPT (po odnowieniu limitu GPT; grafika wstrzymana, ECHO-201, ECHO-202): jedno miejsce na ścianie czołowej, reszta obrazu bez zmian,
    plansza „przed / po” do akceptacji. Alternatywa: Marta odbiera na telefonie stacjonarnym przy pustym biurku obok.
    Wtedy jednak „Marta idzie do telefonu” traci sens.
-3. Nowe nagranie S06-006 z „Z Piotrem też.” głosem Alicji, z wymową „Ares cztery”, „Esa”. Do tego czasu UJ9-10 się nie
-   generuje.
+3. (Nie jest pytaniem — rozstrzygnięte.) Nowe nagranie S06-006 z „Z Piotrem też.” głosem Alicji, z wymową „Ares cztery”,
+   „Esa”, jest objęte zgodą ECHO-202 (audio tak; wideo i grafika wstrzymane). Lista nagrań: sek. 9. [N3 oceny `OCENA_UJECIA-014_przeglad_planow.md`]
 4. Tomek „Co?”: zostaje plik 031 (ten sam co w scenie 3) albo nowe wykonanie z niepokojem, głosem Macieja.
-5. Muzyka (Q18 B: TAK). Propozycja A: TM-01 ze sceny 6 `E01_M_scena06_TM01_popoludnie_telefon_v1_CS05.mp3` (to samo
-   popołudnie, koszt 0) do „Ares IV…”, potem wygaszenie do 30 % pod dialogiem. Propozycja B: nowy wariant TM-01 z ciemniejszym
+5. Muzyka (Q18 B: TAK; kształt wg ECHO-173: 50 % do pierwszej kwestii S06-001 w UJ9-02, 30 % od S06-001 do końca S06-008,
+   potem 50 %). Propozycja A: TM-01 ze sceny 6 `E01_M_scena06_TM01_popoludnie_telefon_v1_CS05.mp3` (ten sam plik co w
+   karcie A0.2; to samo popołudnie, koszt 0) [N2 oceny]. Propozycja B: nowy wariant TM-01 z ciemniejszym
    zakończeniem przy produkcji, bo plik sceny 6 jest ciepły, w D-dur.
 6. Napis „T−9” na początku sceny 8. Scenariusz ma ten nagłówek. To trzeci napis „T−9” w odcinku (sceny 4, 6, 8):
    potwierdzić albo pominąć po retrospekcji.
-7. Odsłuch trzech nagrań z mową do końca pliku (S06-001, -002, -003). Ucięte nagrać ponownie.
+7. (Informacyjnie, bez pytania.) Odsłuch trzech nagrań z mową do końca pliku (S06-001, -002, -003); ucięte nagrywamy
+   ponownie w ramach ECHO-202 (sek. 9, grupa B).
+
+## 9. Lista nagrań audio do sesji dograń (scena 8)
+
+Przelicznik kredytów: **ok. 0,5 kredytu na znak** tekstu wysłanego do generatora (ze znacznikami w nawiasach) — z logu `media/wstawkaT10/audio/WHO_T10_koszt_log.json`: 82 kredyty za 165 znaków, model `eleven_v4`, endpoint text-to-dialogue (82/165 = 0,497). Liczba znaków policzona dla tekstów jak w `media/elevenlabs_nowe/spec_tts_E01_brakujace.json` (znaczniki = propozycja z `docs/produkcja/audio/E01_elevenlabs_kwestie.txt`). Szacunek dla 1 próby; przy 3 próbach na kwestię ×3. Zakres: zgoda ECHO-202 (audio dwóch najbliższych sekwencji — tak; wideo i grafika wstrzymane). **Bez kwestii Q25** (czekają na odpowiedź na Q25, ECHO-202).
+
+Głosy wg arkuszy `A04_arkusze_glosow.md` i specyfikacji TTS: Marta = G-MARTA (GL-03), „Alicja”; Tomek = G-TOMEK (GL-04),
+„Maciej – Calm and Natural”; dyżurna = G-DYZURNA (DR-03), „Ania”.
+
+**Grupa A — obowiązkowe (ECHO-111 8A, zgoda ECHO-202):**
+
+| ID | Postać, głos | Tekst wg scenariusza | Tekst dla generatora | Wymowa | Znaki | Kredyty (1 próba) |
+|---|---|---|---|---|---|---|
+| E01-S06-006 | Marta, Alicja | „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.” | [quiet, controlled, factual] Ares cztery milczy od czterdziestu ośmiu godzin. Esa nie ma kontaktu. Z Piotrem też. | „Ares cztery”, „Esa” (wariant do testu: „E-S-A”) [ECHO-189; pole „Wymowa” w `E01_elevenlabs_kwestie.txt`]; ton jak obecny plik, by pasował do S06-002…008 | 113 | ok. 56 |
+
+**Grupa B — warunkowe, tylko jeśli odsłuch potwierdzi ucięcie (B-128):**
+
+| ID | Postać, głos | Tekst wg scenariusza | Tekst dla generatora (spec) | Wymowa | Znaki | Kredyty |
+|---|---|---|---|---|---|---|
+| E01-S06-001 | dyżurna, Ania | „Marta -- masz pilny na wewnętrznym. Numer trzy.” | [raised voice across a large room, businesslike, urgent but not alarmed] Marta -- masz pilny na wewnętrznym. Numer trzy. | bez trudności | 120 | ok. 60 |
+| E01-S06-002 | Marta, Alicja | „Kowalska, słucham.” | [crisp, professional, picking up the phone] Kowalska, słucham. | bez trudności | 62 | ok. 31 |
+| E01-S06-003 | Marta, Alicja | „Kiedy?” | [alert, short, listening] Kiedy? | bez trudności | 32 | ok. 16 |
+| **Razem B** | | | | | **214** | **ok. 106** |
+
+**Grupa C — tylko po decyzji właściciela (decyzja 4):**
+
+| ID | Postać, głos | Tekst wg scenariusza | Tekst dla generatora | Uwagi | Znaki | Kredyty |
+|---|---|---|---|---|---|---|
+| E01-S06-005 | Tomek, Maciej | „Co?” | [uneasy, low, short] Co? (znaczniki = propozycja) | nowe wykonanie z niepokojem zamiast pliku 031 ze sceny 3 | 24 | ok. 12 |
+
+Bez zmian (nagrania dobre, pomiar w sek. 5): S06-004, S06-007, S06-008. Kwestii Q25 w tej scenie nie ma.
+
+**Suma scena 8 (1 próba):** A ok. 56 kredytów; A + B ok. 162; A + B + C ok. 174. Przy 3 próbach: ok. 169 / 486 / 522.

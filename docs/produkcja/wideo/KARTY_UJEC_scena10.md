@@ -37,7 +37,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 - **Okna mowy:** E01-S10-001 (głos z telefonu) — koniec mowy −0,48 s względem karty; poprawić wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 14” [ECHO-180].
 - **Telefon Karoliny** — ten sam co we wstawkach T−7 i T−5 [ECHO-182].
-- **Muzyka:** scenariusz ma „Cisza. Bez muzyki.”, ale właściciel w Q18 B wprost zastąpił „NIE” dla sceny 14 → muzyka TAK (50/30/50); jeśli cisza ma zostać — sprostowanie jednym zdaniem (PYTANIE w `PRZEGLAD_planow_po_scenach_0-6.md`) [ECHO-171 Q18 B, ECHO-174].
+- **Muzyka:** scenariusz ma „Cisza. Bez muzyki.”, ale właściciel w Q18 B wprost zastąpił „NIE” dla sceny 14 → muzyka TAK (50/30/50); decyzja podjęta; informacyjnie: jeśli cisza ma zostać, wystarczy sprostowanie jednym zdaniem [ECHO-171 Q18 B, ECHO-174; N3 oceny].
 - Przejrzano pozostałe sekcje — bez zmian poza A0.1.
 
 ## 0. Co zmieniam względem planu UJ17 (i dlaczego — z rejestru błędów)
