@@ -180,6 +180,18 @@ J = {
    'with frosted glass windows behind her. ONE change only: on the narrow door in the middle of the background, MOVE the '
    'lever handle from its LEFT edge to its RIGHT edge, at the same height; every door in the picture has the handle on its '
    'RIGHT edge. No other change. EXACTLY ONE person. ' + ANIME),
+    'UJ3-05_koniec_v3': (['klatki/'], ['klatki/UJ3-05_koniec_v2.jpg', 'klatki/UJ3-05_start_v2.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY everything - corridor, camera, framing, light, the four doors, Vera, her pose, '
+   'backpack and the folded map in her left hand. ONE change only: on the door Vera stands in front of (the fourth, '
+   'rightmost door) the lever handle must be on the RIGHT edge of the door, exactly like on the same door in the second '
+   'image, and NOT on the left edge; remove the handle from the left edge. Vera\'s RIGHT hand is raised at face height '
+   'with the knuckles towards the door, as if knocking, in the middle of the door - not on the handle. EXACTLY ONE person. ' + ANIME),
+    'UJ3-06-07_koniec_v5': (['klatki/'], ['klatki/UJ3-06-07_koniec_v4.jpg', 'klatki/UJ3-06-07_start_v3.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY everything - camera, framing, corridor wall, door frame, the open door leaf seen '
+   'almost edge-on on the LEFT inside the room, Dabrowski, his face, sweatshirt, the white mug, the office behind him, the '
+   'light. ONE change only: the handle on the open door leaf is a dark metal LEVER handle - a straight horizontal bar '
+   'with a small rectangular back plate, exactly the same lever as on the closed door in the second image - and NOT a '
+   'round knob. Seen from this angle the lever sticks out of the leaf as a short horizontal bar. EXACTLY ONE person. ' + ANIME),
     'UJ3-04_start_v2': (['klatki/'], ['klatki/UJ3-04_klatka0_stara.jpg', 'klatki/UJ3-05_start_v2.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY Vera, her face, hair, sweater, backpack, the unfolded map in her hands, the camera, '
    'framing and light. Change ONLY the doors in the background behind her: they must look like the doors in the second '

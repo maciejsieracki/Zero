@@ -370,7 +370,7 @@ _klon('UJ3-05', 'UJ3-05_v2', first_frame=K + 'UJ3-05_start_v2.jpg', last_frame=K
       dopisek='The first and the last frame are given as images: keep EXACTLY that corridor, the FOUR identical doors and the '
       'light; the clip ends exactly on the last frame. ' + DRZWI_KORYTARZ + 'Vera knocks on the FIRST door from the RIGHT '
       '(the fourth, last door) - she walks past the other three doors. In her LEFT hand the FOLDED map hangs down. ' + KLAMKA)
-_klon('UJ3-06-07_v2', 'UJ3-06-07_v3', first_frame=K + 'UJ3-06-07_start_v3.jpg',
+_klon('UJ3-06-07_v2', 'UJ3-06-07_v3', first_frame=K + 'UJ3-06-07_start_v3.jpg', last_frame=K + 'UJ3-06-07_koniec_v5.jpg',
       dopisek='The door leaf has ONE small frosted glass window in its upper part, which moves together with the leaf. ' + KLAMKA)
 
 out = []

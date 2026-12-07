@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY everything - corridor, camera, framing, light, the four doors, Vera, her pose, backpack and the folded map in her left hand. ONE change only: on the door Vera stands in front of (the fourth, rightmost door) the lever handle must be on the RIGHT edge of the door, exactly like on the same door in the second image, and NOT on the left edge; remove the handle from the left edge. Vera's RIGHT hand is raised at face height with the knuckles towards the door, as if knocking, in the middle of the door - not on the handle. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-05_koniec_v2.jpg",
+  "klatki/UJ3-05_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
