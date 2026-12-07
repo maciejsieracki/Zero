@@ -1,0 +1,145 @@
+# Instrukcja: generowanie i weryfikacja klatek (obrazów startowych i referencyjnych) — proces AutoBot (ECHO-155)
+
+Dotyczy każdej sceny E01 i kolejnych odcinków. Polecenie właściciela (2026-12-07): „przygotuj instrukcję weryfikacji bardzo
+szczegółową dla subagentów, jak będą generować zdjęcia, żeby wiedzieli, jak je mają generować i jak je mają weryfikować.
+Poza tym dobrze było zastosować metodę AutoBot do weryfikacji. […] zaoszczędzi mi to mnóstwo pracy i opisywania, co jest nie tak”.
+
+Do każdej sceny powstaje osobna **checklista sceny** (np. `CHECKLISTA_klatek_scena6.md`) z częścią B „konkretne ujęcia”.
+Ta instrukcja jest wspólna; checklista sceny ją uzupełnia, nie zastępuje.
+
+## 1. Role (AutoBot)
+
+```
+Orkiestrator (zlecenie + checklista) → OPERATOR (generuje) → EVALUATOR (niezależna kontrola wg checklisty)
+→ jedna runda poprawek (Operator, tylko klatki z FAIL) → EVALUATOR (ponownie, tylko poprawione + sąsiedzi)
+→ FINAL CONTROL (dowody, pliki, koszt, plansza) → Orkiestrator pokazuje właścicielowi
+```
+
+| Rola | Kto | Robi | Nie robi |
+|---|---|---|---|
+| Orkiestrator | sesja główna | zlecenie z budżetem i zgodą właściciela, checklista sceny, rozmowa z właścicielem, ECHO | nie generuje, nie ocenia sam swojego zlecenia |
+| Operator | subagent 1 | generuje klatki według kart ujęć, planszę, commit | **nie ocenia własnych klatek jako dowodu**, nie poprawia na własną rękę poza rundą poprawek |
+| Evaluator | subagent 2 (inny niż Operator) | ogląda każdą klatkę od zera, w pełnej rozdzielczości i powiększeniach, wypełnia checklistę, werdykt per klatka | **nie czyta raportu Operatora przed oceną** (dostaje tylko pliki, karty i checklistę) |
+| Final Control | subagent 3 (inny niż oba) | sprawdza, że werdykty opierają się na obrazach (wycinki/opisy miejsc), że na planszy są najnowsze wersje, koszt, pliki, odrzucone w `odrzucone/` | nie wystawia „gotowe” — to robi orkiestrator |
+
+**Limit rund (ECHO-155): jedna automatyczna runda poprawek na całą serię.** Klatki, które po niej nadal mają FAIL, opisuję
+właścicielowi; kolejne rundy tylko za jego zgodą (z kosztem). Gdy będzie dostęp do generatora GPT Image — decyzja właściciela:
+generujemy do skutku (osobne ECHO przy włączeniu).
+
+## 2. Operator — jak generować
+
+1. **Przed generowaniem przeczytaj:** karty ujęć sceny (geografia, postacie, tabela ciągłości rekwizytów, „Kadr” i „Start”
+   każdego ujęcia), scenopis wg audio sceny w scenariuszu, checklistę sceny i tę instrukcję. Obejrzyj referencje postaci i miejsc
+   oraz klatki z już zaakceptowanych scen z tymi samymi postaciami/miejscem.
+2. **Wejścia do generatora (tryb edycji, lista obrazów + polecenie, 1708×960, styl serialu):** zawsze referencja postaci
+   (właściwa poza: 3/4 lewo, profil, tył…), referencja miejsca dopuszczona w karcie (NIGDY wariantów z błędną mapą itd.),
+   a dla ujęć z tego samego miejsca — wcześniej wygenerowany obraz stanowiska/pomieszczenia jako wzór ciągłości.
+3. **Polecenie (po angielsku) zawiera zawsze:**
+   - plan i kąt kamery, wysokość, w której połowie kadru jest postać i w którą stronę patrzy;
+   - wygląd postaci z referencji (fryzura, strój) i **wszystkie rekwizyty spoza referencji** (np. słuchawki, telefon, w której
+     ręce, przy którym uchu, mikrofon po której stronie);
+   - stan rekwizytów dokładnie wg tabeli ciągłości na START ujęcia;
+   - „EXACTLY ONE person in the foreground … appears ONCE … nobody close to the camera”;
+   - „mouth closed”; „five fingers on each hand”; „no readable text, letters or numbers anywhere”; „no logos”;
+   - elementy, które NIE mogą wystąpić (z kolumny „NIGDY”/„Nie może być” checklisty);
+   - światło i pora dnia sceny.
+4. **Jeden obraz na klatkę w pierwszym przebiegu.** Nie regeneruj sam. Zapisz meta (polecenie, wejścia, koszt).
+5. **Plansza do akceptacji:** wszystkie klatki w kolejności ujęć, **duży biały podpis na czarnym pasku** (właściciel nie widzi
+   małych ani żółtych napisów), np. „UJ7-05 Hej. Co tam?”.
+6. **Nazwy:** `<ujęcie>_start.jpg`, poprawki `_v2`, `_v3`; nigdy nie nadpisuj; odrzucone do `klatki/odrzucone/`.
+7. **Koszt:** licz każde wywołanie; zatrzymaj się przed przekroczeniem budżetu ze zlecenia.
+
+## 3. Evaluator — jak weryfikować
+
+1. Dostajesz: ścieżki klatek, karty ujęć, checklistę sceny, referencje. **Nie czytasz raportu ani meta Operatora przed
+   werdyktem** (polecenie generatora to nie dowód, że obraz go spełnia).
+2. Każdą klatkę oglądaj: całość w pełnej rozdzielczości + powiększenia (wycinki 2–3×) twarzy/ust, każdej dłoni, każdego
+   telefonu/rekwizytu, ekranów i telebimu, krawędzi kadru i tła. Wycinki zapisuj w katalogu roboczym (nie w repo).
+3. Wypełnij checklistę A (ogólne), B (to ujęcie), C (seria) — każda pozycja OK / FAIL / UWAGA, przy FAIL **gdzie** w kadrze
+   (np. „lewa dłoń, dolna prawa ćwiartka, 6 palców”).
+4. **Porównuj klatki ze sobą:** ta sama postać (twarz, fryzura, strój), to samo stanowisko i rekwizyty, ta sama pora dnia,
+   kamera po tej samej stronie osi; stan rekwizytów na starcie ujęcia N zgodny z końcem ujęcia N−1 wg tabeli ciągłości.
+5. Werdykt per klatka: **PASS** (wszystko OK), **FAIL** (choć jeden punkt krytyczny), **PASS-WITH-NOTES** (tylko drobne,
+   nieistotne dla wideo). Przy FAIL podaj gotową treść poprawki do polecenia (co dodać, czego zabronić, jaki wejściowy obraz).
+6. **Krytyczne zawsze (FAIL):** druga/zdublowana postać; zła liczba palców lub zlane dłonie; rekwizyt w złej ręce/uchu/
+   miejscu; rekwizyt, którego nie powinno być, lub brak wymaganego; czytelny tekst; otwarte usta w klatce startowej;
+   postać w złej połowie kadru lub zły kierunek patrzenia; zły plan/kąt względem karty; niezgodna mapa/ekran; otwarte drzwi,
+   które mają być zamknięte; wygląd postaci niezgodny z referencją; artefakt rzucający się w oczy (przenikanie, podwójny obiekt).
+
+## 4. Reguły przeciw samooszukiwaniu (z błędów tego projektu)
+
+| Zakaz | Skąd (zaobserwowany błąd) |
+|---|---|
+| Uznawać klatkę za dobrą, bo „polecenie to opisywało” | generator wielokrotnie ignorował polecenia (szczypanie zamiast głaskania, zła ręka) |
+| Oceniać miniaturę bez powiększeń dłoni i rekwizytów | lewa/prawa dłoń zamienione; dodatkowe palce; przedmiot w dłoni zmieniający się |
+| Sprawdzać tylko jedną klatkę bez porównania z sąsiednimi | laptop/monitor zmieniający się między ujęciami (wstawka T−10, UJ6-04); mapa zasłaniająca kadr (UJ3-01) |
+| Przepuszczać „drobne” różnice mebli i drzwi | drzwi przesuwne zamiast skrzydłowych z klamką; fotel bez podłokietników; drzwi różne na korytarzu |
+| Przepuszczać tekst „bo nieczytelny w miniaturze” | generator psuje napisy; w powiększeniu pojawiają się pseudo-litery |
+| Akceptować mapę/ekran o innym kolorze lub kształcie | w referencjach sali istnieją warianty z mapą Japonii i pomarańczową |
+| Liczyć postacie tylko na pierwszym planie | statyści podobni do głównej postaci tworzą „drugą Martę” |
+| Przyjąć, że rekwizyt „gdzieś jest” | rekwizyty pojawiały się znikąd lub znikały (słuchawki, telefon) |
+| Zgłaszać właścicielowi bez własnej, pełnej kontroli | właściciel prosił, by nie musiał sam wyszukiwać i opisywać błędów |
+
+## 5. Runda poprawek (jedna na serię)
+
+1. Orkiestrator przekazuje Operatorowi **tylko** klatki z FAIL i gotowe poprawki od Evaluatora.
+2. Operator generuje każdą raz (`_v2`), wejściem może być dotychczasowa klatka (edycja) lub referencje od nowa — wybiera
+   wariant opisany przez Evaluatora; stara wersja do `odrzucone/`.
+3. Evaluator ocenia ponownie poprawione klatki **oraz ich sąsiadów** (ciągłość).
+4. Co nadal ma FAIL — opis dla właściciela: co jest źle, czy da się to obejść w wideo (np. kadrowanie, insert), propozycja
+   i koszt kolejnej próby. Dalsze generowanie tylko za zgodą.
+
+## 6. Final Control — co sprawdza
+
+1. Każdy werdykt Evaluatora wskazuje konkretne miejsce w obrazie (nie ogólnik).
+2. Na planszy są właściwe (najnowsze) wersje, podpisy duże, białe na czarnym pasku, kolejność ujęć.
+3. Pliki istnieją, nic nie zostało nadpisane, odrzucone są w `odrzucone/`, meta zapisane.
+4. Koszt łączny ≤ budżet ze zlecenia; zgadza się z sumą wywołań.
+5. Lista klatek z FAIL po poprawce jest kompletna i opisana zrozumiale dla właściciela.
+
+## 8. Geografia miejsca — sprawdzana ZAWSZE (polecenie właściciela, ECHO-155)
+
+Właściciel: „ilości drzwi w danych scenach, rozstawienie mebli, położenie okna, gdzie są klamki, jak wchodzą. To wszystko jest
+mega ważne. […] zwróć uwagę na wszystkie błędy, które do tej pory mieliśmy, i to trzeba zawsze weryfikować.”
+
+Przed generowaniem Operator, a przed oceną Evaluator, spisują z kart ujęć i referencji **mapę miejsca** (tabela w raporcie):
+
+| Element | Co zapisać i sprawdzić w każdej klatce |
+|---|---|
+| Drzwi | ile ich jest w pomieszczeniu/korytarzu i na której ścianie; rodzaj (skrzydłowe na zawiasach / przesuwne / szklane); po której stronie zawiasy i klamka; rodzaj klamki (dźwignia / pochwyt pionowy / gałka); czytnik kart; czy otwarte czy zamknięte w danym ujęciu; czy wszystkie jednakowe, jeśli mają być jednakowe |
+| Okna | na której ścianie, po której stronie kadru przy danym kącie kamery; kierunek światła słonecznego |
+| Meble | układ (rzędy biurek, gdzie stoi biurko postaci, krzesła — z podłokietnikami czy bez, na kółkach czy nie); liczba monitorów; co stoi na blacie i gdzie |
+| Ekrany / telebim / mapy | co pokazują, kolor, położenie w pomieszczeniu |
+| Wejście postaci | skąd postać wchodzi/wychodzi (które drzwi, z której strony kadru) — spójne z poprzednim i następnym ujęciem |
+| Oś kamery | po której stronie osi akcji jest kamera; nie przeskakuje między ujęciami |
+
+Każda klatka: zgodność z tą mapą przy danym kącie kamery (np. okna z prawej sali → przy kamerze od strony telebimu okna wypadają
+po stronie wynikającej z planu, nie losowo). Liczba drzwi, ich strona i klamki muszą się zgadzać **co do sztuki**.
+
+## 9. Rejestr dotychczasowych błędów — czytać przed każdą serią
+
+Operator i Evaluator czytają w całości `INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (zwłaszcza §2 ciągłość postaci
+i rekwizytów, §3 kamera i „urwana klatka”, §12 rejestr błędów scen 0–1, dodatki ECHO-103, §15 zdublowane części ciała,
+§17 łańcuch klatek, §18–19 drzwi) i sprawdzają każdy opisany tam błąd w nowych klatkach. Najczęstsze dotąd:
+
+- zdublowane postacie lub części ciała (druga osoba podobna do bohatera, trzecia dłoń);
+- zamiana lewej/prawej ręki lub ucha; rekwizyt pojawiający się znikąd lub znikający;
+- drzwi: przesuwne zamiast na zawiasach, klamka po złej stronie, różne drzwi tam, gdzie mają być jednakowe, otwarte zamiast zamkniętych, przechodzenie przez drzwi/ścianę;
+- meble: krzesło bez podłokietników zamiast z dwoma, fotel bez kółek, przedmioty przenikające przez blat;
+- ekrany: monitor zamieniający się w laptopa, pseudo-napisy, mapa w złym kolorze lub złego kraju;
+- przedmiot w kadrze zasłaniający pół obrazu (mapa w UJ3-01);
+- usta otwarte lub mówiące poza oknem mowy; mikrofon/dłoń zasłaniające usta;
+- ten sam kadr w dwóch kolejnych ujęciach („urwana klatka”), przeskok osi kamery.
+Każdy nowy błąd znaleziony przez Evaluatora lub właściciela dopisuje orkiestrator do rejestru błędów i do tej listy.
+
+## 7. Raport do orkiestratora (każda rola, ≤ 400 słów)
+
+```
+STATUS: PASS | PASS-WITH-NOTES | FAIL
+TEMAT:  <np. E01-KLATKI-S6>
+GOAL:   <jedno zdanie>
+ZMIANY: <pliki>
+TESTY:  <checklista: liczba PASS/FAIL/UWAGA; lista FAIL z miejscem w kadrze>
+KOSZT:  <USD>
+NASTĘPNY KROK: <runda poprawek / Final Control / właściciel>
+```
