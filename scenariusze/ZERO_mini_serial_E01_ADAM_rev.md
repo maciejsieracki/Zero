@@ -878,6 +878,101 @@ drugi telefon, prywatny. Pisze krótką wiadomość:
 o złej porze. M."
 Chowa telefon. Wraca do monitorów.
 
+  ===== SCENOPIS WG AUDIO -- WSTĘPNY (ECHO-153/154, 2026-12-07) =====
+  STATUS: przygotowany PRZED złożeniem audio sceny, z kart ujęć
+  (docs/produkcja/wideo/KARTY_UJEC_scena5.md, ujęcia UJ7-…) i z długości
+  istniejących nagrań (mowa netto z E01_czasy_realne.md). Po złożeniu
+  i pomiarze audio czasy zostaną poprawione co do 0,01 s. Wideo
+  generujemy dopiero z wersji POMIERZONEJ.
+  Czas sceny ok. 95 s (UJ7-09/10: pierwsza sekunda klipu wycięta).
+  Zasady: głosy w tempie naturalnym (nigdy nie przyspieszamy); usta Marty
+  ruszają się TYLKO w oknach jej kwestii; Marcin (radio) i Karolina
+  (telefon) są poza kadrem -- Marta ma wtedy usta zamknięte; efekty
+  zawsze ciszej niż mowa.
+
+  GŁOSY I SPOSÓB MÓWIENIA
+  MARCIN (radio, poza kadrem) -- rzeczowo, technicznie, spokojnie;
+    pasmo radiowe, lekki szum i trzaski na początku i końcu.
+  MARTA (w kadrze) -- w pracy zdecydowana i rzeczowa; do córki miękko,
+    ciepło, ciszej; po słowach o tacie -- „innym głosem”, cieplej
+    i bardziej skupiona naraz, z małą pauzą po „I co?”.
+  KAROLINA (telefon, poza kadrem) -- cicho, jakby z knajpy; pasmo
+    telefoniczne, pod głosem bardzo cichy gwar lokalu (tylko pod nią).
+
+  OŚ CZASU (czas sceny w s | ujęcie i czas w ujęciu | co widać | co słychać)
+  0,00-4,00   UJ7-01 0-4  Sala PSE, plan ogólny, Marta z tyłu w 3/4,
+              słuchawki, patrzy z lewego na prawy monitor.
+              | tło sali (cichy gwar, wentylatory, pojedyncze klawisze);
+              ok. 3,0-4,0 cichy szum otwierającego się radia.
+  4,00-16,00  UJ7-02 0-12 Plan średni, Marta słucha, kiwa głową ok. 2,8,
+              pisze 3,0-5,5, wstrzymuje oddech ok. 7,5, patrzy na wykres.
+              Usta ZAMKNIĘTE.
+              | 5,50-12,45 MARCIN: „Izolacja wygląda na R-17 jak
+              myśleliśmy. Mogę naprawić, ale potrzebuję zgody na
+              odłączenie czasowe.” (6,95 s); klawisze 7,0-9,5.
+  16,00-25,00 UJ7-03 0-9  Plan zbliżony, słuchawki na głowie.
+              | 17,50-20,77 MARTA (usta 1,50-4,77 w ujęciu): „Daj mi pół
+              godziny. Sprawdzę obciążenie na odcinku.” (3,27 s);
+              21,5-22,0 klik przycisku na słuchawkach; 22,0-24,5 zdejmuje
+              słuchawki; ok. 24,3 ciche stuknięcie słuchawek o blat.
+  25,00-29,00 UJ7-04 0-4  Detal blatu z góry: ekran telefonu rozświetla
+              się 0,2 s, dłoń bierze telefon 2,2-3,0.
+              | 25,20-27,20 wibracja telefonu o blat (start RAZEM
+              z rozświetleniem ekranu); 27,3 ciche „klik” odebrania.
+              Napis „Karolina” na ekranie -- nakładka w montażu 25,3-27,2.
+  29,00-34,00 UJ7-05 0-5  Zbliżenie, telefon przy PRAWYM uchu, uśmiech.
+              | 30,50-32,36 MARTA (usta 1,50-3,36): „Hej. Co tam?”
+              (1,86 s, miękko, „Hej” lekko przeciągnięte).
+  34,00-41,00 UJ7-06 0-7  Słucha, półuśmiech, obraca się krzesłem o ok.
+              30° (3,5-5,0). Usta ZAMKNIĘTE.
+              | 35,50-38,97 KAROLINA: „Mamo, byliśmy z Michałem na tej
+              wystawie, o której mówiłam.” (3,47 s); ok. 37,5-39,0 cichy
+              skrzyp obracanego krzesła.
+  41,00-46,00 UJ7-07 0-5  Zbliżenie prawie en face, brwi w górę 1,2.
+              | 42,50-43,78 MARTA (usta 1,50-2,78): „Tej w Zachęcie?”
+              (1,28 s, z zaciekawieniem).
+  46,00-56,00 UJ7-08 0-10 Słucha nieruchomo; 7,0-7,5 oczy nieruchomieją,
+              7,5-10,0 zastyga. Usta ZAMKNIĘTE.
+              | 47,50-53,52 KAROLINA: „Tak. I jest jeden obraz, ten
+              wielki z wodospadem, i Michał powiedział, że mu przypomina
+              tatę.” (6,02 s).
+  56,00-63,00 UJ7-09/10 1-8 Duże zbliżenie, kamera nieruchoma.
+              | 56,00-59,00 CISZA (3 s): tylko tło sali, usta zamknięte;
+              ok. 59,0 cichy wdech (do zgody właściciela);
+              59,50-61,30 MARTA (usta 4,50-6,30 w klipie): „I co?
+              Przypomina?” (1,80 s, innym głosem, pauza po „I co?”).
+  63,00-72,00 UJ7-11 0-9  Słucha, brwi ściągają się ok. 4,5, wzrok w dół
+              4,8-5,8. Usta ZAMKNIĘTE.
+              | 64,50-69,27 KAROLINA: „Nie wiem. Może trochę. Mamo --
+              wszystko dobrze?” (4,77 s).
+  72,00-81,00 UJ7-12 0-9  Zbliżenie; mówi, potem opuszcza telefon
+              6,5-7,3 i rozłącza kciukiem 7,3-8,0.
+              | 73,50-77,54 MARTA (usta 1,50-5,54): „Tak. Idź oglądać
+              wystawę. Dobranoc, kochanie.” (4,04 s; „Tak.” krótko,
+              „Dobranoc kochanie” wolniej); dźwięku rozłączenia brak
+              (plan).
+  81,00-85,00 UJ7-13 0-4  Plan średni, kamera zablokowana, Marta
+              nieruchomo, przełyka ok. 2,0.
+              | tylko tło sali, bez głosów i efektów („chwila, która
+              została”).
+  85,00-90,00 UJ7-14 0-5  Detal blatu: odkłada służbowy telefon ekranem
+              w dół 0,0-1,0, bierze prywatny (beżowe etui), odblokowuje,
+              pisze 2,2-4,2, wysyła 4,2-4,5. Treść SMS-a nieczytelna.
+              | ok. 85,80 telefon na blat (cicho); 87,20-89,20 bardzo ciche
+              stuknięcia kciuków; ok. 89,30 wysłanie (bez dźwięku
+              systemowego).
+  90,00-95,00 UJ7-15 0-5  Plan średni szeroki: chowa telefon do prawej
+              kieszeni 1,0-2,0, obraca się do monitorów 2,0-3,2, dłonie
+              na klawiaturze 3,2.
+              | ok. 91,5 szelest kurtki; 92,0-93,2 cichy skrzyp krzesła;
+              od ok. 93,5 klawisze; koniec sceny 95,00 (bez muzyki).
+  Nagrania: E01-S05-001…009 = media/elevenlabs_historia/085, 094, 089,
+  091, 079, 081, 093, 092, 084 (historia ElevenLabs, 2026-12-05).
+  Do sprawdzenia po złożeniu audio: tekst słowo w słowo (zamiana mowy na
+  tekst), forma żeńska/męska, czy któraś kwestia nie jest dłuższa od
+  okna, głośności.
+  ===== KONIEC SCENOPISU WG AUDIO (WSTĘPNEGO) =====
+
 
 ---
 BLOK PRZESZŁOŚCI (2) -- WARSZAWA, 29 LAT WCZEŚNIEJ

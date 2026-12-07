@@ -241,3 +241,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   4. Polecenia wideo dostają te czasy (w ujęciu, zaokrąglone do 0,1 s — generator nie trzyma się milisekund).
   5. Po wygenerowaniu pomiar ust co 0,1 s; dopasowanie bez kosztów: zwolnienie obrazu tylko w oknie mowy (do ok. 30%), start dźwięku w klatce otwarcia ust; głosu nigdy nie przyspieszamy.
 - Koszt dźwięku w Seedance: według rachunków K02 (bez dźwięku) i K04 (z dźwiękiem) ten sam, ok. 0,067–0,068 USD/s.
+
+## ECHO-154 (2026-12-07) — Scena 6 (PSE, Marta): wstępny scenopis wg audio w scenariuszu
+
+- Właściciel: „przygotuj najlepiej jak potrafisz przed wygenerowaniem audio, a poprawki naniesiemy po wykonaniu audio”.
+- Do scenariusza E01 (scena 6, dawna 5) dopisany blok „SCENOPIS WG AUDIO — WSTĘPNY”: głosy i sposób mówienia, oś czasu sceny ok. 95 s (15 ujęć UJ7-01…UJ7-15, UJ7-09/10 jako jedno), okna mowy w czasie sceny i ujęcia, momenty efektów (radio, wibracja z rozświetleniem ekranu, słuchawki, krzesło, SMS, kieszeń, klawisze), cisza 3 s przed „I co? Przypomina?”. Źródło: karty `KARTY_UJEC_scena5.md` i mowa netto nagrań E01-S05-001…009 (`media/elevenlabs_historia/085, 094, 089, 091, 079, 081, 093, 092, 084`). Kopia `scenariusze/_kopie_przed_ECHO-154/`, `MANIFEST.sha256` zaktualizowany. Po złożeniu i pomiarze audio czasy zostaną poprawione; wideo dopiero z wersji pomierzonej.
