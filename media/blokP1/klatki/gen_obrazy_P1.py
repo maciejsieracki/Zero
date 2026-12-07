@@ -136,6 +136,19 @@ J = {
    'REMOVE the door leaf and the door handles at the RIGHT edge of the picture - there is NO door leaf, NO handle anywhere '
    'in the frame; at the right edge only the bookshelf and the plain wall. (2) The white coffee mug is in his LEFT hand (the '
    'hand on the RIGHT side of the picture), at lower chest height. EXACTLY ONE person. ' + ANIME),
+    'UJ3-08_start_v2': (['klatki/'], ['klatki/odrzucone/UJ3-08_start_v1_skrzydlo_w_druga_strone.jpg', 'klatki/UJ3-06-07_koniec_v4.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY the same corridor, camera, framing, light, Vera (backpack, map) and Dabrowski (pose, '
+   'mug in his LEFT hand). The ONLY change is the door: the hinges must be on the LEFT jamb of the doorway (the jamb nearer '
+   'to Vera), exactly like in the second image. The single door leaf stands OPEN INTO THE OFFICE at about 90 degrees, '
+   'INSIDE the room behind the LEFT jamb, seen almost edge-on as a narrow dark-wood strip just behind the left side of the '
+   'door frame. The RIGHT jamb and the right part of the doorway are FREE: NO door leaf, NO handle on the right side; '
+   'through the doorway the office with bookshelves and window light. NO second door, NO second leaf, NO cork board. The '
+   'door frame keeps the same width and position. EXACTLY TWO people. ' + ANIME),
+ 'UJ3-02_start_v2': (['klatki/'], ['klatki/odrzucone/UJ3-02_start_v1_podwojne_drzwi.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY the same corridor, camera, framing, light, windows, radiator and Vera with the map. The ONLY '
+   'change: the DOUBLE door on the RIGHT side of the back wall becomes ONE SINGLE wooden door identical to the door on the '
+   'left (one leaf, one door frame, one handle), and the cork notice board is REMOVED - only plain painted wall there. All '
+   'doors in the corridor are SINGLE doors. ' + ANIME),
     'UJ3-13_start': (['klatki/'], ['klatki/UJ3-13_klatka0_stara.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY the same office, camera, framing, window, desk, papers and light, and Dabrowski SITTING '
    'behind the desk on the green chair, forearms on the desk. The ONLY change: his head is lifted and his eyes look to the '

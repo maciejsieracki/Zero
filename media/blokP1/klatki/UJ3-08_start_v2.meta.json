@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY the same corridor, camera, framing, light, Vera (backpack, map) and Dabrowski (pose, mug in his LEFT hand). The ONLY change is the door: the hinges must be on the LEFT jamb of the doorway (the jamb nearer to Vera), exactly like in the second image. The single door leaf stands OPEN INTO THE OFFICE at about 90 degrees, INSIDE the room behind the LEFT jamb, seen almost edge-on as a narrow dark-wood strip just behind the left side of the door frame. The RIGHT jamb and the right part of the doorway are FREE: NO door leaf, NO handle on the right side; through the doorway the office with bookshelves and window light. NO second door, NO second leaf, NO cork board. The door frame keeps the same width and position. EXACTLY TWO people. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/odrzucone/UJ3-08_start_v1_skrzydlo_w_druga_strone.jpg",
+  "klatki/UJ3-06-07_koniec_v4.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

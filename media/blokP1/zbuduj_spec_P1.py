@@ -67,7 +67,7 @@ clips = [
   '6.1-9.0 s both stand still facing each other; the student tilts her head, thinking, mouth closed; Vera mouth closed. '
   'The student never speaks. Nobody else in the foreground. Vera never leaves the frame. ' + LIP + PHYS +
   'EXACTLY TWO people: Vera and the student, each appears ONCE.'},
- {'id': 'UJ3-02_v3', 'duration_s': 9, 'speaks': True, 'first_frame': K + 'UJ3-02_start.jpg',
+ {'id': 'UJ3-02_v3', 'duration_s': 9, 'speaks': True, 'first_frame': K + 'UJ3-02_start_v2.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that corridor, camera, framing, light and Vera (backpack on '
   'both shoulders, unfolded paper map in both hands) for the whole clip. ' + STATIC + CORR + VERA + STUD +
   'Second by second: 0-1.2 s the student walks along the corridor from the RIGHT edge towards the middle, in three-quarter '
@@ -229,11 +229,11 @@ clips = [
   'Jeszcze nie profesorem. Wejdź.}; at the word "Wejdź" a small nod towards the inside of the office. 5.6-7.0 s he '
   'takes one small step back and to the right, making way, and stays in the frame, mouth closed. ' + LIP + PHYS +
   'EXACTLY ONE person: Dabrowski.'},
- {'id': 'UJ3-08_v2', 'duration_s': 12, 'speaks': True, 'first_frame': K + 'UJ3-08_start.jpg',
+ {'id': 'UJ3-08_v2', 'duration_s': 12, 'speaks': True, 'first_frame': K + 'UJ3-08_start_v2.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that corridor, door wall, the ONE narrow door frame, the '
   'office seen through it, the camera, the framing and the light for the whole clip. ' + STATIC + VERA + DAB +
   'DOOR (very important): the office door is ALREADY OPEN INTO THE OFFICE at 90 degrees and does NOT move in this clip: its '
-  'single leaf is hinged on the FAR jamb and stands INSIDE the room, perpendicular to the door wall, its inner face seen through the doorway behind Dabrowski, exactly as in the first frame. There is '
+  'single leaf is hinged on the LEFT jamb and stands INSIDE the room behind the left jamb, seen edge-on as a narrow strip; the right side of the doorway is free, exactly as in the first frame. There is '
   'NO door leaf in the corridor, NO second door, NO second leaf, NO second door frame, NO cork board or notice board; the '
   'doorway never gets wider, never doubles, never moves; nobody touches the door. '
   'Dabrowski stands on the threshold turned to the LEFT, the white coffee mug in his LEFT hand, his RIGHT arm down. Vera '
