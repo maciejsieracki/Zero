@@ -545,3 +545,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Dla 005 próg „≤0,4 s niezgodności” nie obowiązuje; obowiązuje równy rozkład. Pozostałe reguły (pauzy ≤1 s,
   brak nakładania na poprzednią kwestię, muzyka 50/30/50) bez zmian.
 - Po tej poprawce i kontroli scena 5 jest zamykana (koniec poprawek).
+
+## ECHO-184 (2026-12-07) — Scena 5 zaakceptowana (v7); start poprawek sceny 6
+
+- Odpowiedź właściciela: „Scena 5 zaakceptowana, wyszło super.” (po obejrzeniu podglądu v8 = scena 5 v7).
+  ODCZYT ORKIESTRATORA: Q29 = A (zostaje jak w v7). Wersja obowiązująca:
+  `media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4`, podgląd z muzyką
+  `E01_SCENA05_z_muzyka_podglad_v8.mp4`. Temat ZERO-E01-MONTAZ-005 zamknięty.
+- Wzorzec głośności muzyki dla wszystkich scen: poziomy zaakceptowanej sceny 5 (względem pliku muzyki:
+  ok. −18,8 dB przed/po dialogu, −23,2 dB pod dialogiem). Scena 6 i przegląd scen 0–6 wyrównują do tego wzorca.
+- Scena 6 (ZERO-E01-S6-WIDEO-007, runda 2, poprawki montażowe, koszt 0): skrócenie dwóch pauz w rozmowie do ≤1 s
+  (ECHO-172/176), wyrównanie muzyki do wzorca sceny 5, wejście muzyki rampą 0,5 s, napis „Karolina” na ekranie
+  telefonu w UJ7-04 — wymagany przez scenariusz i kartę ujęcia (Q27 rozstrzygnięte przez kanon, wariant A).
