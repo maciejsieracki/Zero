@@ -525,3 +525,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Koszt: obraz ok. 0,04 USD; limit twardy tematu 0,60 USD. Temat ZERO-E01-T10-KLATKI-009.
 - Decyzje produktowe (pauza po „Temat:”, głos UJ6-04, zakres paska WHO) — Operator zgłasza jako DECISION_REQUIRED,
   nie rozstrzyga sam.
+
+## ECHO-182 (2026-12-07) — Wstawka T−10: wszędzie dwie kartki na biurku prezenterki
+
+- Uwaga właściciela do planszy klatek T−10: „Na jednym ujęciu ma dwie kartki, na innym trzy. Trzeba zrobić tak,
+  żeby wszędzie były dwie.”
+- Zasada ciągłości: na biurku prezenterki dokładnie 2 kartki we wszystkich ujęciach, w których blat jest w kadrze
+  (T10-01..04). Poprawka w ramach tematu ZERO-E01-T10-KLATKI-009 (runda 3), w limicie ECHO-181 (0,60 USD;
+  wydano 0,04). Potem niezależny Evaluator.
