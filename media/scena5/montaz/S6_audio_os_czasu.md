@@ -1,8 +1,11 @@
 # SCENA 6 (dawniej scena 5) — Centrum PSE, popołudnie, T−9: oś czasu audio (PODGLĄD do odsłuchu)
 
-Plik do odsłuchu: `media/scena5/montaz/S6_audio_podglad.mp3` (73,7 s). Oś czasu dla maszyny: `S6_audio_podglad.json`.
-Skrypt: `media/scena5/montaz/zloz_audio_S6_podglad.py` (biblioteka `narzedzia/zloz_audio_scen.py`). Nic nie zostało wygenerowane
-płatnie; jedyne płatne wywołania to kontrolne STT (ElevenLabs speech-to-text) nagrań i gotowego miksu.
+**Aktualna wersja: v2** — `media/scena5/montaz/S6_audio_podglad_v2.mp3` (73,7 s), oś czasu `S6_audio_podglad_v2.json`.
+v2 = v1 + trzy efekty z ElevenLabs Sound Effects (ECHO-158): skrzyp krzesła obrotowego (UJ7-06, UJ7-15) i szelest kurtki
+(UJ7-15); szczegóły w sek. 10. Odsłuch tylko nowych miejsc: `S6_odsluch_krzeslo_kurtka.mp3` (v2 27–34 s + 0,5 s ciszy + 67–73,7 s).
+Poprzednia wersja v1 (`S6_audio_podglad.mp3/.json`) bez zmian.
+Skrypt: `media/scena5/montaz/zloz_audio_S6_podglad.py` (buduje v2; `--v1` = bez nowych efektów; biblioteka
+`narzedzia/zloz_audio_scen.py`). Płatne w v1: tylko kontrolne STT (ElevenLabs speech-to-text); w v2: 4 próbki efektów (sek. 10).
 
 Wideo jeszcze nie istnieje: **to audio jest wzorcem**. Usta Marty mają się zacząć dokładnie w chwili „mowa od” (kolumna
 „W klipie” = sekunda w generowanym klipie wg karty). Wszystkie kwestie w tempie 1,0 (żadnego przyspieszania).
@@ -45,6 +48,7 @@ Poziomy: Marta w kadrze −26 LUFS; Marcin (radio) i Karolina (telefon) −28 LU
 | **21,10–23,10** | UJ7-04 | **0,20–2,20** | wibracja telefonu — start = rozświetlenie ekranu z karty | `dzwieki_dodatkowe/S1_telefon_wibracja.mp3` | −36 LUFS |
 | **25,90–27,64** | UJ7-05 | **1,50–3,24** | MARTA (odbiera, miękko): „Hej. Co tam?” | `089_…ALav1qmrEMc9xwPdiETi.mp3` | −26 LUFS |
 | **28,70–31,90** | UJ7-06 | **1,50–4,70** | KAROLINA (telefon): „Mamo, byliśmy z Michałem na tej wystawie o której mówiłam.” | `091_…B6YCwMNVFJy3ntNMuodw.mp3` | −28 LUFS |
+| 31,90–32,45 | UJ7-06 | 4,70–5,25 | **(v2)** skrzyp krzesła obrotowego — koniec obrotu o ok. 30° od monitorów; akcent 32,00–32,25, **po** ostatnim słowie Karoliny (bez nakładania na mowę) | `sfx/S6_krzeslo_obrotowe_skrzyp_v1.mp3` 0,50–1,05 s | −40 LUFS |
 | **33,10–34,28** | UJ7-07 | **1,50–2,68** | MARTA: „Tej w Zachęcie?” | `079_…DUj0AFdoXlBRDl2S1HU8.mp3` | −26 LUFS |
 | **35,30–41,24** | UJ7-08 | **1,50–7,44** | KAROLINA (telefon): „Tak. I jest jeden obraz, ten wielki z wodospadem, i Michał powiedział, że mu przypomina tatę.” | `081_…sxfHPfG3njPSF8gdpicQ.mp3` | −28 LUFS |
 | 41,24–45,30 | UJ7-08 → 09/10 | 7,44 → 4,50 | **cisza po stronie Marty: 4,06 s** (0,56 s końcówki UJ7-08 + 3,0 s ciszy + 0,5 s na wdech); samo tło | — | tło −45 LUFS |
@@ -55,6 +59,8 @@ Poziomy: Marta w kadrze −26 LUFS; Marcin (radio) i Karolina (telefon) −28 LU
 | 57,2–64,5 | UJ7-12 → 14 | — | chwila po rozłączeniu: 7,3 s samego tła | — | tło −45 LUFS |
 | 64,50 | UJ7-14 | 0,80 | służbowy telefon kładziony na blat (zastępczo: stuknięcie zeszytu) | `efekty_S5/S5_zeszyt_na_blat_v2.mp3` | szczyt −38 dBFS |
 | 65,9–67,9 | UJ7-14 | 2,2–4,2 | stuknięcia kciuków (SMS do Agi), pauza przed ostatnim (tymczasowe, syntetyczne) | lokalnie (ffmpeg) | szczyt −40 dBFS |
+| 69,55–70,70 | UJ7-15 | 0,85–2,00 | **(v2)** szelest kurtki — telefon wsuwany do prawej kieszeni (ruch K 1,0–2,0) | `sfx/S6_kurtka_szelest_v1.mp3` 0–1,15 s | −40 LUFS |
+| 70,70–71,90 | UJ7-15 | 2,00–3,20 | **(v2)** skrzyp krzesła obrotowego — obrót z powrotem do monitorów | `sfx/S6_krzeslo_obrotowe_skrzyp_v1.mp3` 0–1,2 s | −39 LUFS |
 | 72,2–73,7 | UJ7-15 | 3,5–5,0 | klawisze — powrót do pracy | wycinek tła `S2_tlo_biuro…` 9,0–10,5 s | −47 LUFS |
 | 71,7–73,7 | UJ7-15 | 3,0–5,0 | wyciszenie tła 2 s (pod DISSOLVE/CUT do P2, Q-03) | — | — |
 
@@ -111,7 +117,8 @@ UJ7-11 „wszystko dobrze?” 4,98–5,72 (karta: brwi ok. 4,5 → przesunąć n
 | wibracja telefonu | −35,6 | −33,8 (10 dB ciszej niż mowa) |
 | słuchawki na blat / telefon na blat / kciuki | −48,5 / −53,5 / −50,5 | ≤ −46,7 |
 | klawisze Marty (UJ7-02 / UJ7-15) | ok. −47 | ≤ −44,4 |
-| **cały miks** | **−28,4** | true peak **−8,4 dBFS** (przesteru brak) |
+| (v2) skrzyp UJ7-06 / kurtka / skrzyp UJ7-15 (z tłem) | −40 / −40 / −39 (sam efekt) | −40,5 / −39,2 / −36,8 |
+| **cały miks** | **v1 −28,4; v2 −28,6** | true peak **−8,4 dBFS** w obu (przesteru brak) |
 
 Pasmo < 200 Hz w samym tle: −70 LUFS (brak buczenia). Krawędzie każdego pliku: fade 10–30 ms (bez trzasków; jedyne ostre
 impulsy w miksie to zamierzone stuknięcia kciuków 65,9–67,9 s).
@@ -125,13 +132,14 @@ impulsy w miksie to zamierzone stuknięcia kciuków 65,9–67,9 s).
 4. Reakcje w obrazie do przesunięcia (sek. 3): kiwnięcie w UJ7-02 z ok. 2,8 na ok. 4,5 s; brwi w UJ7-11 z ok. 4,5 na ok. 5,0 s.
 5. Żadne ujęcie nie zostało wydłużone, żadna kwestia nie jest przyspieszona ani zwolniona.
 
-## 7. Braki (niczego nie generowałem)
+## 7. Braki (v1: niczego nie generowałem; v2: tylko krzesło i kurtka — pakiet pozostałych efektów NIE, ECHO-158 2B)
 
 | Brak | Opis do ewentualnego wygenerowania | Szacunkowy koszt |
 |---|---|---|
 | gwar lokalu pod Karoliną („cicho, jakby z knajpy”) | „quiet café interior, soft murmur of a few people, cups, no music, no intelligible words”, 10 s, pętla | efekt ElevenLabs — cena za sekundę efektu nie jest w dokumentacji projektu (do odczytania w aplikacji przed generowaniem); obecnie brak w miksie |
 | gwar rozmów sali (uwaga właściciela B24: „normalny biurowy harmider”) | „busy control room, muffled unintelligible chatter of many operators, keyboards, no phones ringing, no hum”, 20–30 s | jw.; obecne tło ma tylko klawiatury |
 | oddech Marty przed „I co? Przypomina?” (karta: „tylko jeśli właściciel zaakceptuje”) | cichy wdech kobiety, 0,4 s | jw. (albo bez kosztu: wycinek oddechu z istniejących nagrań Marty — do odsłuchu) |
+| ~~skrzyp krzesła, szelest kurtki~~ | **wygenerowane w v2 (ECHO-158), sek. 10** | — |
 | słuchawki odkładane na blat; telefon kładziony na blat | „headset placed on an office desk, soft plastic tap”; „smartphone placed face down on a desk” | jw.; obecnie zastępczo stuknięcie zeszytu |
 | stuknięcia kciuków w ekran; szum/trzask radia | „thumbs tapping on a phone glass screen, slow”; „two-way radio squelch and soft static” | jw.; obecnie tymczasowe syntetyczne (ffmpeg, bez kosztu) |
 | (opcjonalnie) nowa wersja 008 bez „Mhm.” | „Nie wiem. Może trochę. [pause] Mamo, wszystko dobrze?” (głos Karoliny, Natalia) | TTS 1 kredyt/znak: ok. 50 znaków + tagi ≈ 100 kredytów — niepotrzebne, jeśli wycięcie wystarczy |
@@ -165,3 +173,29 @@ impulsy w miksie to zamierzone stuknięcia kciuków 65,9–67,9 s).
   sama korekcja co w sc. 2 (−4 dB 400 Hz, +2 dB 3,5 kHz), bez izolatora głosu (płatny).
 - Plan sek. 7 i karty różnią się długościami klipów (UJ7-02 10/12 s, -06 6/7, -08 9/10, -11 8/9, -14 6/5) i czasami
   (ekran telefonu 0,3/0,2 s; kciuki 2,6–4,8/2,2–4,2 s) — przyjęte karty (nowsze).
+
+## 10. v2 — skrzyp krzesła i szelest kurtki (ECHO-158)
+
+Zgoda właściciela: ECHO-158 3A (wyłącznie krzesło i kurtka, ok. 0,10 USD). ElevenLabs Sound Effects, 2 próbki każdego efektu:
+
+| Plik (`media/scena5/montaz/sfx/`) | Polecenie | Długość | Analiza | Wybór |
+|---|---|---|---|---|
+| `S6_krzeslo_obrotowe_skrzyp_v1.mp3` | „subtle creak of an office swivel chair rotating slowly, quiet indoor, no voices” | 1,5 s | jeden ciągły skrzyp narastający 0–0,85 s, potem cisza; −34,7 LUFS, szczyt −11,5 dBFS | **wybrany** (płynny jak powolny obrót) |
+| `S6_krzeslo_obrotowe_skrzyp_v2.mp3` | jw. | 1,5 s | poszarpany (4 osobne trzaski z przerwami do −71 dB), −39,2 LUFS | odrzucony |
+| `S6_kurtka_szelest_v1.mp3` | „soft fabric rustle of a nylon jacket as a phone slides into a pocket, close, quiet, no voices” | 1,2 s | równy szelest 0,2–0,9 s (jak wsuwanie), −39,9 LUFS, szczyt −27,2 dBFS | **wybrany** |
+| `S6_kurtka_szelest_v2.mp3` | jw. | 1,2 s | szelest gaśnie po 0,5 s (krótszy niż ruch 1 s), −42,6 LUFS | odrzucony |
+
+Kontrola wszystkich czterech: brak głosów (autokorelacja 80–400 Hz: kurtka ≤ 0,22; skrzyp do 0,58 — to ton skrzypu, nie
+mowa), brak buczenia (pasmo < 200 Hz ≤ 1% widma), brak szumu tła poza zdarzeniem.
+
+Umieszczenie: UJ7-06 — wariant z narostem od 31,35 s nakładał się na końcówkę „mówiłam” (stosunek mowa/efekt tylko 5,6 dB),
+więc narost wycięto, efekt startuje 31,90 s (koniec mowy), akcent 32,00–32,25 s (koniec obrotu S 30,7–32,2). UJ7-15 — kurtka
+69,55–70,70, skrzyp 70,70–71,90 (obrót K 2,0–3,2), przed klawiszami 72,2. Fade na brzegach 5–30 ms, filtr górnoprzepustowy 120 Hz.
+
+Kontrola v2 względem v1: długość 73,7 s (identyczna); 9 kwestii w tych samych czasach (oś czasu identyczna, korelacja w oknach
+mowy: przesunięcie 0 próbek; r = 1,000, wyjątek 001: r = 0,995 — losowy syntetyczny szum radia, generowany przy każdym
+złożeniu); Karolina 004 (28,70–31,90): poziom v1 −28,71 dB = v2 −28,71 dB, efekt w tym oknie < −96 dB (brak nakładania);
+cały miks −28,4 → −28,6 LUFS (bramkowanie R128: ciche bloki z efektami przechodzą bramkę względną), true peak −8,4 dBFS.
+
+Kredyty ElevenLabs (odczyt `GET /v1/user/subscription`): przed 32 754 / po 32 814 → **60 kredytów** za 4 próbki
+(ok. 0,01–0,02 USD przy planie Creator; mieści się w zgodzie 0,10 USD).

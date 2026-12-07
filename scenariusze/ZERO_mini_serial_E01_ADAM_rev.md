@@ -1065,8 +1065,9 @@ Chowa telefon. Wraca do monitorów.
     Akcja: K 3,5-5,0 (S 30,7-32,2) powoli obraca się na krześle o ok. 30°
     od monitorów, ku kamerze (obraca się w miejscu, telefon zostaje przy
     prawym uchu, lewa dłoń opada na kolano); K 5,0-5,5 nieruchomo.
-    Dźwięk: brak skrzypu krzesła w podglądzie (A-13: do decyzji -- efekt
-    albo zapis „bez”).
+    Dźwięk: skrzyp krzesła obrotowego S 31,90-32,45 (K 4,70-5,25), akcent
+    S 32,00-32,25 = koniec obrotu, PO ostatnim słowie Karoliny (mowa do
+    S 31,90), -40 LUFS (ECHO-158; audio v2).
     Mimika: START ciepły półuśmiech (koniec UJ7-05) -> K 1,5 przy „Mamo”
     oczy jeszcze bardziej miękną -> K 2,0-3,4 półuśmiech, minimalne
     kiwnięcie (słucha z przyjemnością) -> K 3,54-4,70 brwi lekko w górę,
@@ -1221,8 +1222,9 @@ Chowa telefon. Wraca do monitorów.
     (S 70,7-71,9) obraca się na krześle z powrotem przodem do monitorów;
     K 3,2 (S 71,9) dłonie na klawiaturze; od K 3,5 (S 72,2) pisze.
     Dźwięk: klawisze S 72,2-73,7; wyciszenie tła S 71,7-73,7 (pod
-    przejście do sceny 7, Q-03); szelest kurtki i skrzyp krzesła -- brak
-    w podglądzie (A-13: do decyzji).
+    przejście do sceny 7, Q-03); szelest kurtki S 69,55-70,70 (K 0,85-2,00,
+    telefon do kieszeni), -40 LUFS; skrzyp krzesła S 70,70-71,90
+    (K 2,00-3,20, obrót do monitorów), -39 LUFS (ECHO-158; audio v2).
     Mimika: START zamyślona, zmęczona, wzrok na telefonie -> K 2,0-3,2
     podczas obrotu wzrok nabiera zawodowej ostrości -> KONIEC K 4,0-5,0
     pracuje, brwi minimalnie ściągnięte, usta zamknięte.

@@ -12,16 +12,20 @@ Zasady (lekcje z bledow):
 - plik kwestii wstawiany tak, ze POCZATEK MOWY (obwiednia RMS, pierwsza ramka 20 ms >= szczyt-20 dB) = poczatek okna z karty;
 - glosnosc: Marta (w kadrze) -26 LUFS, Marcin (radio) i Karolina (telefon) -28 LUFS po filtrze pasmowym;
 - efekty ciche (zawsze ponizej mowy), tlo ciagle, szczyt < -1 dBFS, krotkie fade na krawedziach kazdego pliku.
-Nic nie jest generowane platnie. Efekty syntetyczne (szum radia, stukniecia kciukow) - lokalnie w ffmpeg, bez kosztu, TYMCZASOWE.
+Efekty syntetyczne (szum radia, stukniecia kciukow) - lokalnie w ffmpeg, bez kosztu, TYMCZASOWE.
+v2 (ECHO-158): dochodza 3 efekty wygenerowane w ElevenLabs Sound Effects (zgoda wlasciciela, ok. 0,10 USD):
+skrzyp krzesla obrotowego (UJ7-06, UJ7-15) i szelest kurtki (UJ7-15); pliki w media/scena5/montaz/sfx/.
 
-Uzycie (z katalogu repozytorium): python3 media/scena5/montaz/zloz_audio_S6_podglad.py
-Wynik: media/scena5/montaz/S6_audio_podglad.mp3 + .json (os czasu)."""
+Uzycie (z katalogu repozytorium): python3 media/scena5/montaz/zloz_audio_S6_podglad.py [--v1]
+Wynik: media/scena5/montaz/S6_audio_podglad_v2.mp3 + .json (os czasu); z --v1 odtwarza v1 (bez nowych efektow)
+do S6_audio_podglad.mp3 - v1 jest zachowany w repozytorium, nie trzeba go przebudowywac."""
 import json, os, re, subprocess, sys, tempfile
 sys.path.insert(0, 'narzedzia')
 import zloz_audio_scen as Z
 
 H = 'media/elevenlabs_historia/'
-OUT = 'media/scena5/montaz/S6_audio_podglad.mp3'
+V1 = '--v1' in sys.argv
+OUT = 'media/scena5/montaz/S6_audio_podglad.mp3' if V1 else 'media/scena5/montaz/S6_audio_podglad_v2.mp3'
 TMP = tempfile.mkdtemp(prefix='s6_audio_')
 
 # --- Montaz: (ujecie, dlugosc klipu z karty [s], wejscie [s], wyjscie [s]) --------------------------------------------
@@ -84,6 +88,18 @@ EF = [
     ('stukniecia kciukow (SMS do Agi)', 'syn:kciuki', 0, 2.0, 'UJ7-14', 2.2, None, -40),
     ('klawisze - powrot do pracy', BG, 9.0, 10.5, 'UJ7-15', 3.5, -47, None),
 ]
+# --- v2 (ECHO-158): efekty ElevenLabs Sound Effects (wybrane wersje v1 z dwoch; analiza w S6_audio_os_czasu.md sek. 10)
+SFX = 'media/scena5/montaz/sfx/'
+EF_V2 = [
+    # UJ7-06: obrot o ok. 30 st. (K 3,5-5,0 = S 30,7-32,2) pod koncem kwestii Karoliny (mowa do S 31,90):
+    # wariant z narostem od S 31,35 nakladal sie na koncowke "mowilam" (mowa/efekt tylko 5,6 dB) -> wyciety narost:
+    # plik 0,50-1,05 s od S 31,90 (koniec mowy), akcent skrzypu (0,60-0,85 s pliku) = S 32,00-32,25; bez nakladania na slowa.
+    ('skrzyp krzesla obrotowego - obrot od monitorow (ElevenLabs)', SFX + 'S6_krzeslo_obrotowe_skrzyp_v1.mp3', 0.5, 1.05, 'UJ7-06', 4.70, -40, None),
+    # UJ7-15: telefon do kieszeni kurtki K 1,0-2,0 (S 69,7-70,7), obrot do monitorow K 2,0-3,2 (S 70,7-71,9)
+    ('szelest kurtki - telefon do kieszeni (ElevenLabs)', SFX + 'S6_kurtka_szelest_v1.mp3', 0, 1.15, 'UJ7-15', 0.85, -40, None),
+    ('skrzyp krzesla obrotowego - powrot do monitorow (ElevenLabs)', SFX + 'S6_krzeslo_obrotowe_skrzyp_v1.mp3', 0, 1.2, 'UJ7-15', 2.0, -39, None),
+]
+if not V1: EF = EF + EF_V2
 
 def run(c): subprocess.run(c, check=True)
 def lufs(p):
@@ -176,7 +192,8 @@ def main():
     o = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', OUT, '-af', 'ebur128=peak=true', '-f', 'null', '-'],
                        capture_output=True, text=True).stderr
     tp = float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', o)[-1])
-    info = dict(opis='PODGLAD audio sceny 6 (dawniej 5) pod KARTY_UJEC_scena5.md; wideo bedzie generowane pod to audio',
+    info = dict(opis='PODGLAD audio sceny 6 (dawniej 5) pod KARTY_UJEC_scena5.md; wideo bedzie generowane pod to audio'
+                + ('' if V1 else '; v2 (ECHO-158): + skrzyp krzesla (UJ7-06, UJ7-15) i szelest kurtki (UJ7-15) z ElevenLabs'),
                 dlugosc_s=TOTAL, tlo=dict(plik=os.path.basename(BG), lufs=bgl, petla='0-21 s, przenikanie 1 s'),
                 miks=dict(lufs_calosc=round(lufs(OUT), 1), true_peak_dbfs=tp, szczyt_dbfs=round(peak(OUT), 1)),
                 ujecia=[dict(ujecie=u, dlugosc_klipu_karta_s=L, wejscie_w_klipie_s=a, wyjscie_w_klipie_s=b,
