@@ -310,3 +310,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   zdecyduje inaczej.
 - Nowy punkt kontrolny (do checklist): „Sprawdź, czy każde biurko w kadrze jest zajęte (poza jednym wolnym w planie
   ogólnym) i czy gęstość ludzi zgadza się z planem ogólnym sceny”.
+
+## ECHO-161 (2026-12-07) — Zasada: każde pytanie do właściciela ma numer
+
+- Cytat: „To cholera, numeruj dokładnie pytania”. Kontekst: właściciel odpowiedział „1”, a ostatnie pytanie nie miało
+  numeru.
+- Zasada: każde pytanie ma numer (1, 2, 3…), a warianty litery A/B/C; odpowiedź w formie „1A 2B”. Pojedyncze pytanie
+  też ma numer 1. Numeracja zaczyna się od 1 w każdej wiadomości.
