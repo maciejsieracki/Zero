@@ -212,19 +212,19 @@ clips = [
   'background - behind him ONLY the window, out of focus, no bookshelves - for the whole clip. ' + STATIC + DAB +
   'Second by second: 0-1.5 s he looks slightly to the LEFT. 1.5-2.5 s he nods once, slowly. 2.5-4.0 s interest in his '
   'face, not judgement. His mouth stays closed for the whole clip; nobody speaks. ' + PHYS + 'EXACTLY ONE person: Dabrowski.'},
- {'id': 'UJ3-06-07_v2', 'duration_s': 10, 'speaks': True, 'first_frame': K + 'UJ3-06-07_start_v2.jpg', 'last_frame': K + 'UJ3-06-07_koniec_v3.jpg',
+ {'id': 'UJ3-06-07_v2', 'duration_s': 10, 'speaks': True, 'first_frame': K + 'UJ3-06-07_start_v2.jpg', 'last_frame': K + 'UJ3-06-07_koniec_v4.jpg',
   'body': 'The first frame and the last frame are given as images: keep EXACTLY that corridor wall, door frame, camera, '
   'framing and light; the clip must end exactly on the last frame. ' + STATIC + DAB +
-  drzwi_blok('LEFT', 'RIGHT', 'INTO the office, AWAY from the camera', 'from inside the office Dabrowski pulls the inner lever down with his LEFT hand and pulls the door towards himself into the room, his RIGHT hand holds a white coffee mug at chest height', 'handle down 1.0-1.3 s, rotation 1.3-2.4 s, stopped at 2.4 s', 'at 2.4 s the leaf stands open at about 85 degrees, seen almost edge-on as a NARROW strip just inside the room behind the LEFT side of the door frame, exactly as in the last frame') +
-  'Second by second: 0-1.0 s the door is closed, nothing happens. 1.0-2.4 s the door opens as described. At 2.4 s Dabrowski stands in the middle of the doorway facing the camera, seen from the waist up, the mug in his RIGHT hand, his LEFT hand lowered. '
+  drzwi_blok('LEFT', 'RIGHT', 'INTO the office, AWAY from the camera', 'from inside the office Dabrowski pulls the inner lever down with his RIGHT hand and pulls the door towards himself into the room, his LEFT hand holds a white coffee mug at chest height', 'handle down 1.0-1.3 s, rotation 1.3-2.4 s, stopped at 2.4 s', 'at 2.4 s the leaf stands open at about 85 degrees, seen almost edge-on as a NARROW strip just inside the room behind the LEFT side of the door frame, exactly as in the last frame') +
+  'Second by second: 0-1.0 s the door is closed, nothing happens. 1.0-2.4 s the door opens as described. At 2.4 s Dabrowski stands in the middle of the doorway facing the camera, seen from the waist up, the mug in his LEFT hand, his RIGHT hand lowered. '
   '2.4-3.3 s he looks straight into the camera, eyebrows up, as if he forgot somebody was coming - one still second. '
   '3.3-4.0 s his face becomes polite and neutral. Speaking window 4.00 to 4.80: he says once in Polish {Vera Strand?} '
   '4.8-10.0 s he waits, mouth closed, eyebrows slightly raised, exactly as in the last frame. He does not drink, does not '
   'step into the corridor. ' + LIP + PHYS + 'EXACTLY ONE person: Dabrowski.'},
- {'id': 'UJ3-09_v2', 'duration_s': 7, 'speaks': True, 'first_frame': K + 'UJ3-09_start.jpg',
+ {'id': 'UJ3-09_v2', 'duration_s': 7, 'speaks': True, 'first_frame': K + 'UJ3-09_start_v2.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that close shot, the camera, the framing, the light and the '
   'office background for the whole clip. ' + STATIC + DAB + 'NO door leaf enters the frame at any time; nothing appears '
-  'at the edges of the frame. He holds the white coffee mug in his RIGHT hand the whole clip. Second by second: 0-2.0 s he '
+  'at the edges of the frame. He holds the white coffee mug in his LEFT hand the whole clip. Second by second: 0-2.0 s he '
   'looks at her in silence, assessing. Speaking window 2.00 to 5.55: dry, slightly amused, he says in Polish {Doktorem. '
   'Jeszcze nie profesorem. Wejdź.}; at the word "Wejdź" a small nod towards the inside of the office. 5.6-7.0 s he '
   'takes one small step back and to the right, making way, and stays in the frame, mouth closed. ' + LIP + PHYS +
@@ -236,7 +236,7 @@ clips = [
   'stays INSIDE the room against the inner wall, seen edge-on as a narrow strip, exactly as in the first frame. There is '
   'NO door leaf in the corridor, NO second door, NO second leaf, NO second door frame, NO cork board or notice board; the '
   'doorway never gets wider, never doubles, never moves; nobody touches the door. '
-  'Dabrowski stands on the threshold turned to the LEFT, the white coffee mug in his RIGHT hand, his LEFT arm down. Vera '
+  'Dabrowski stands on the threshold turned to the LEFT, the white coffee mug in his LEFT hand, his RIGHT arm down. Vera '
   'stands in the corridor in the LEFT half of the frame facing RIGHT, the folded map in her lowered LEFT hand. Second by '
   'second: 0-1.3 s they look at each other. Speaking window 1.50 to 10.21: Vera, stiff and formal, arms along her body, '
   'says in Polish {Tak. Przyjechałam na... stypendium doktoranckie. Departament wirusologii. Pan profesor... pan jest '

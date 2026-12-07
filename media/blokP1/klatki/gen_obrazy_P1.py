@@ -78,7 +78,7 @@ J = {
    'office of the third image out of focus (window straight ahead, bookshelves on the right). ' + DAB + 'He stands in the '
    'middle of the doorway facing the camera, seen from the waist up, eyebrows slightly raised, a white coffee mug in his '
    'LEFT hand at chest height, his RIGHT arm relaxed down. EXACTLY ONE person. Nobody in the corridor. ' + ANIME),
- 'UJ3-08_start': (['klatki/'], ['klatki/UJ3-06-07_koniec_v3.jpg', 'referencje/VERA_P1_24_plecak.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg', M + 'M03_UW_KORYTARZ_WYDZIALU_widok_E.jpg'], '1708x960',
+ 'UJ3-08_start': (['klatki/'], ['klatki/UJ3-06-07_koniec_v4.jpg', 'referencje/VERA_P1_24_plecak.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg', M + 'M03_UW_KORYTARZ_WYDZIALU_widok_E.jpg'], '1708x960',
    'Medium two-shot from the side in the university corridor of the fourth image, camera at chest height, static. The '
    'door wall runs along the RIGHT part of the frame, seen at about 45 degrees; the corridor windows with daylight are on '
    'the LEFT side behind Vera. In the door wall there is ONE narrow single door frame (one door wide, about 90 cm, the same '
@@ -87,7 +87,7 @@ J = {
    'leaf in the corridor, NO second door, NO second leaf, NO second door frame, NO cork board, NO notice board, NO other '
    'door anywhere near: around the door frame only a plain painted corridor wall. Through the narrow doorway: the bright '
    'office interior out of focus (bookshelves, window light). ' + DAB + 'He stands ON the threshold, inside the door frame, '
-   'turned three-quarter to the LEFT towards Vera, a white coffee mug in his RIGHT hand at chest height, his LEFT arm relaxed '
+   'turned three-quarter to the LEFT towards Vera, a white coffee mug in his LEFT hand at chest height, his RIGHT arm relaxed '
    'down, not touching the door. Vera (second image: tall slim young woman, long straight platinum-blonde hair, grey-olive '
    'sweater, dark trousers, a LARGE dark backpack on BOTH shoulders) stands in the corridor in the LEFT half of the frame, '
    'about 1.2 m from him, facing RIGHT, upright, a folded paper map in her lowered LEFT hand. Both seen from the knees up, '
@@ -124,6 +124,16 @@ J = {
    'Changes for Vera only: she now SITS on the wooden guest chair, pulled out a little from the desk, facing RIGHT towards '
    'Dabrowski; she no longer wears the backpack - the dark navy backpack stands on the floor to the LEFT of her chair with the '
    'folded map lying on top of it; a closed notebook lies on the desk in front of her. EXACTLY TWO people, each once. ' + ANIME),
+    'UJ3-06-07_koniec_v4': (['klatki/'], ['klatki/UJ3-06-07_koniec_v3.jpg', P + 'DABROWSKI_P1_30_glowny.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY everything - camera, framing, corridor wall, the SAME door frame, the open door leaf '
+   'seen edge-on at the LEFT side of the doorway, the office behind, the light, the man, his face and pose. The ONLY change: '
+   'the white coffee mug is now in his LEFT hand (the hand on the RIGHT side of the picture) at chest height, and his RIGHT '
+   'arm (on the LEFT side of the picture) hangs relaxed down, empty hand. NO second door, NO second leaf. EXACTLY ONE person. ' + ANIME),
+ 'UJ3-09_start_v2': (['klatki/'], ['klatki/UJ3-09_start.jpg'], '1708x960',
+   'Edit the image: keep EXACTLY the same close shot, camera, framing, man, face, office background and light. Changes: (1) '
+   'REMOVE the door leaf and the door handles at the RIGHT edge of the picture - there is NO door leaf, NO handle anywhere '
+   'in the frame; at the right edge only the bookshelf and the plain wall. (2) The white coffee mug is in his LEFT hand (the '
+   'hand on the RIGHT side of the picture), at lower chest height. EXACTLY ONE person. ' + ANIME),
     'UJ3-13_start': (['klatki/'], ['klatki/UJ3-11_koniec_stary.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY the same office, camera, framing, window, desk, papers, mug and light. Dabrowski '
    'STANDS UPRIGHT behind the desk (he does NOT sit, the green chair stays pushed in behind him), both palms resting flat '
