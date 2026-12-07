@@ -381,3 +381,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   twardy limit 1,20 USD (z poprawkami). Nowe wersje jako _v2, stare do odrzucone/. Klatki sceny 3 (wcześniejszy
   szacunek ok. 5,21 USD) dopiero po referencjach, po odpowiedzi o plecak (Q14) i po podaniu kosztu. Do sprostowania
   jednym zdaniem.
+
+## ECHO-168 (2026-12-07) — Q14: plecak Marty w scenie 3
+
+- Cytat: „Q14a”.
+- Decyzja: Q14 = A — plecak Marty leży na jej własnym (jedynym wolnym) krześle przez całą scenę 3; bez dodatkowego
+  krzesła bez biurka. Referencje sali (ECHO-167) pozostają z pustym krzesłem — plecak dochodzi dopiero w klatkach sceny 3.
