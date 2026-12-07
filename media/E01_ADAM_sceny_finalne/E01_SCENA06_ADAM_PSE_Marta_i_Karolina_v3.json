@@ -1,0 +1,102 @@
+{
+ "zasada": "poziomy wg parametrow: przed -18.84 / srodek -23.19 / po -18.73 dB wzgledem pelnej",
+ "scena": "media/scena5/montaz/SCENA6_v3_bez_muzyki.mp4",
+ "muzyka": "media/muzyka/E01/E01_M_scena06_TM01_popoludnie_telefon_v1_CS05.mp3",
+ "podglad": "media/E01_ADAM_sceny_finalne/E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v3.mp4",
+ "czestotliwosc_Hz": 48000,
+ "dlugosc_s": 73.067,
+ "kwestie": {
+  "pierwsza_start_s": 5.51,
+  "ostatnia_koniec_s": 56.905,
+  "zrodlo": "S6_os_v3.json (czasy jak v2)"
+ },
+ "obwiednia": {
+  "pelna_dB_wzgledem_pliku_muzyki": 0.0,
+  "poziomy_dB_wzgledem_pelnej": {
+   "przed": -18.84,
+   "srodek": -23.19,
+   "po": -18.73
+  },
+  "przed_dB": -18.84,
+  "srodek_dB": -23.19,
+  "po_dB": -18.73,
+  "fade_in_s": [
+   0,
+   1.37
+  ],
+  "rampa_w_dol_s": [
+   5.01,
+   5.51
+  ],
+  "rampa_w_gore_s": [
+   56.905,
+   57.405
+  ],
+  "fade_out_s": [
+   71.067,
+   73.067
+  ],
+  "doklejka": null
+ },
+ "poziomy_muzyki_krotkoterminowe": {
+  "przed_pierwsza": {
+   "okno_s": [
+    1.37,
+    5.01
+   ],
+   "muzyka_S_LUFS_mediana": -36.4,
+   "okien_3s": 7
+  },
+  "srodek": {
+   "okno_s": [
+    5.51,
+    56.905
+   ],
+   "muzyka_S_LUFS_mediana": -38.4,
+   "okien_3s": 484,
+   "ta_sama_muzyka_przy_100proc_S_LUFS_mediana": -15.2,
+   "roznica_pelna_vs_srodek_dB": 23.2
+  },
+  "po_ostatniej": {
+   "okno_s": [
+    57.405,
+    71.067
+   ],
+   "muzyka_S_LUFS_mediana": -32.0,
+   "okien_3s": 106
+  }
+ },
+ "wzmocnienie_muzyki_odczytane_z_podgladu_dB": {
+  "przed_pierwsza": -18.85,
+  "srodek": -23.21,
+  "po_ostatniej": -18.75
+ },
+ "roznica_odczytana_dB": {
+  "przed_minus_srodek": 4.36,
+  "po_minus_srodek": 4.46
+ },
+ "dialog_wzgledem_pliku_sceny": {
+  "przesuniecie_probek": 0,
+  "przesuniecie_ms": 0.0,
+  "korelacja": 0.9368,
+  "okno_s": [
+   5.51,
+   56.905
+  ]
+ },
+ "calosc": {
+  "zintegrowana_LUFS": -29.4,
+  "true_peak_dBTP": -8.2,
+  "rozmiar_MB": 12.22
+ },
+ "wzmocnienie_odczytane_wzgledem_pelnej_dB": {
+  "przed_pierwsza": -18.85,
+  "srodek": -23.21,
+  "po_ostatniej": -18.75
+ },
+ "odchylka_od_celu_dB": {
+  "przed_pierwsza": -0.01,
+  "srodek": -0.02,
+  "po_ostatniej": -0.02
+ }
+}
