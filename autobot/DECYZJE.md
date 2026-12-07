@@ -609,3 +609,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Dżingiel: wyraźny, typowo telewizyjny sygnał serwisu informacyjnego (krótkie, rytmiczne „pip/ta-dam”, fanfara
   newsowa). Najpierw biblioteka (ECHO-179); jeśli nic nie pasuje — generacja do 3 propozycji, limit 500 kredytów
   (ok. 0,10 USD), bez nazw i motywów realnych stacji.
+
+## ECHO-191 (2026-12-07) — Zgoda na nowy dżingiel telewizyjny (Q32 = A)
+
+- Odpowiedź właściciela: „Q32 a”.
+- Zgoda na wygenerowanie do 3 propozycji dżingla serwisu informacyjnego do wstawki T−10 (typowo telewizyjny,
+  krótkie rytmiczne sygnały / fanfara newsowa, ok. 3–4 s, bez naśladowania realnych stacji). Limit twardy 500 kredytów
+  (ok. 0,10 USD). Najlepszą propozycję operator wstawia do T−10 v3, pozostałe zostają do odsłuchu właściciela.
