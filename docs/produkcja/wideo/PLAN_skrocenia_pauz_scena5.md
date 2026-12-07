@@ -268,3 +268,83 @@ Luki w v5 (zmierzone; −35 dB / −45 dB do końca wybrzmienia):
 - Pliki: `E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v5.mp4` (108,83 s), `media/blokP1/montaz/zloz_S5_v5.py`, `S5_os_v5.json`,
   `S5_v5_kontrola.json`, `S5_v5_usta_porownanie.mp4` (przed/po: 001, 003, 008); muzyka 50/30/50
   `media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v6.mp4` (różnica 50→30: 4,4 dB LUFS; 4,34/4,45 dB regresja; dialog 0 próbek).
+
+## Runda 5 — usta klatka po klatce (v6)
+
+Uwaga Ewaluatora (FAIL v5, R5): korelacja nie wystarcza — wymagany odczyt klatka po klatce (24 kl/s, co 0,0417 s)
+i najdłuższa rozbieżność usta↔mowa < 0,4 s, start |Δ| ≤ 0,15 s. Obraz v6 = v5 = v4 (md5 klatek
+`0554df8bc69281d5d635425c9def5915`). Mowa: oś z `S5_os_v6.json` (kawałki pliku), próg −35 dB, położenie potwierdzone
+korelacją w ścieżce v6. Usta 001 i 013: odczyt każdej klatki z arkuszy powiększenia ×3–×4; 005 (profil): liczba ciemnych
+pikseli w ustach, próg sprawdzony na arkuszach ×4. Pełne tabele: `media/blokP1/montaz/S5_v6_kontrola.json`.
+
+| Kwestia | Zmiana v6 (cięcia tylko w ciszy pliku) | Start mowy / ust [s] | Najdłuższa rozbieżność v5 → v6 [s] |
+|---|---|---|---|
+| 001 | „gabinet” −2 kl.; „profesora Dąbrowskiego?” +5 kl. (cięcie 1,78 s pliku, cisza < −48 dB); „Numer…” bez zmian (cięcie 3,36 s, cisza) | 7,92 / 7,96; 8,93 / 8,96 | 0,250 → 0,125 |
+| 005 | cała kwestia −10 kl. (−0,417 s); ostatnia fraza (od 7,00 s pliku) na miejscu z v5, żeby L5 ≤ 1,0 s | 35,79 / 35,79 | przy zmianie (35,6–37,3): 0,333 → 0,333; cała kwestia: 1,25 → 1,25 |
+| 013 | +10 kl. (+0,417 s) | 93,75 / 93,78 | 0,542 → 0,250 |
+
+- 001: usta zamknięte 8,44–8,90 s; „…net” kończy się 8,58 s (rozbieżność 0,125 s), „profesora” od 8,93 s.
+- 013: pozostała rozbieżność 94,58–94,83 s to pauza między „W takim razie” a „zaczynamy” przy otwartych ustach (0,25 s).
+- 005 — **nie spełnia kryterium w całej kwestii** (przy zmianie spełnia): 0,333 s = oddech po „Tak.” przy zamkniętych
+  ustach; dalej 40,38–40,88 s (0,50 s, „Departament wirusologii” przy zamkniętych ustach — tak samo w v5), 42,67–43,17 s
+  (0,50 s usta bez mowy; v5 0,25 s) i ostatnia fraza 43,25–44,88 s przy ustach zamkniętych do cięcia (tak samo w v5/v1).
+  Ruch ust UJ3-08 (3,9 s + przerwa 0,4 s + 2,3 s, potem zamknięte 2,1 s) nie pasuje do fraz pliku (2,7/1,4/0,7/1,6 s).
+  Przeszukanie przesunięć kawałków (cisze 0,81/2,39/3,82/5,67/7,00 s pliku) nie daje < 0,4 s bez pauz > 1 s w środku
+  kwestii; ostatniej frazy nie da się dać wcześniej (L5 > 1,0 s) ani zmienić obrazu. Do decyzji: inne ujęcie/klip UJ3-08
+  albo inna wersja nagrania 005.
+
+Luki v6 (ten sam pomiar co v5): bez zmian poza L4 (004→005) 0,831 → 0,414 s i L12 (akcja, obraz 1:1) +0,417 s
+w audio. Pozostałe luki dialogowe ≤ 1,0 s (−35 dB) i ≤ 0,9 s (−45 dB) jak w v5.
+
+Tabele klatek przy zmianach:
+
+001 (8.29–9.05 s; o = usta otwarte / mowa, · = zamknięte / cisza, ! = rozbieżność w v6):
+
+| t [s] | usta | v5 | v6 | t [s] | usta | v5 | v6 |
+|---|---|---|---|---|---|---|---|
+| 8.292 | o | o | o | 8.708 | · | o | · |
+| 8.333 | o | o | o | 8.750 | · | o | · |
+| 8.375 | o | o | o | 8.792 | · | o | · |
+| 8.417 | o | o | o | 8.833 | · | o | · |
+| 8.458 | · | o | o ! | 8.875 | · | o | · |
+| 8.500 | · | o | o ! | 8.917 | · | o | o ! |
+| 8.542 | · | o | o ! | 8.958 | o | o | o |
+| 8.583 | · | o | · | 9.000 | o | o | o |
+| 8.625 | · | o | · | 9.042 | o | o | o |
+| 8.667 | · | · | · |  |  |  |  |
+
+005 (35.66–36.71 s; o = usta otwarte / mowa, · = zamknięte / cisza, ! = rozbieżność w v6):
+
+| t [s] | usta | v5 | v6 | t [s] | usta | v5 | v6 |
+|---|---|---|---|---|---|---|---|
+| 35.667 | · | · | · | 36.208 | · | o | o ! |
+| 35.708 | · | · | · | 36.250 | · | o | o ! |
+| 35.750 | · | · | · | 36.292 | · | o | o ! |
+| 35.792 | o | · | o | 36.333 | · | o | o ! |
+| 35.833 | o | · | o | 36.375 | · | o | o ! |
+| 35.875 | o | · | o | 36.417 | · | · | o ! |
+| 35.917 | o | · | o | 36.458 | · | · | · |
+| 35.958 | o | · | o | 36.500 | o | o | · ! |
+| 36.000 | o | · | · ! | 36.542 | o | o | · ! |
+| 36.042 | o | · | · ! | 36.583 | o | o | o |
+| 36.083 | o | · | o | 36.625 | o | o | o |
+| 36.125 | · | · | o ! | 36.667 | o | o | o |
+| 36.167 | · | o | o ! | 36.708 | o | o | o |
+
+013 (93.24–93.86 s; o = usta otwarte / mowa, · = zamknięte / cisza, ! = rozbieżność w v6):
+
+| t [s] | usta | v5 | v6 | t [s] | usta | v5 | v6 |
+|---|---|---|---|---|---|---|---|
+| 93.250 | · | · | · | 93.583 | · | o | · |
+| 93.292 | · | o | · | 93.625 | · | o | · |
+| 93.333 | · | o | · | 93.667 | · | o | · |
+| 93.375 | · | o | · | 93.708 | · | o | · |
+| 93.417 | · | o | · | 93.750 | · | o | o ! |
+| 93.458 | · | o | · | 93.792 | o | o | o |
+| 93.500 | · | o | · | 93.833 | o | o | o |
+| 93.542 | · | o | · |  |  |  |  |
+
+- Pliki: `E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v6.mp4` (108,83 s), `media/blokP1/montaz/zloz_S5_v6.py`, `S5_os_v6.json`,
+  `S5_v6_kontrola.json`, `S5_v6_usta_porownanie.mp4` (001, 005, 013: v5, potem v6; wstawka ust w powiększeniu);
+  muzyka 50/30/50 `media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v7.mp4` (rampa w górę od końca 013: 95,475 s;
+  doklejka od 95,75 s; różnica 50→30: 4,4 dB LUFS, 4,34/4,46 dB odczyt; dialog 0 próbek przesunięcia).
