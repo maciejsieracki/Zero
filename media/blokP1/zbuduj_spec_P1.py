@@ -229,7 +229,7 @@ clips = [
   'Jeszcze nie profesorem. Wejdź.}; at the word "Wejdź" a small nod towards the inside of the office. 5.6-7.0 s he '
   'takes one small step back and to the right, making way, and stays in the frame, mouth closed. ' + LIP + PHYS +
   'EXACTLY ONE person: Dabrowski.'},
- {'id': 'UJ3-08_v2', 'duration_s': 12, 'speaks': True, 'first_frame': K + 'UJ3-08_start_v2.jpg',
+ {'id': 'UJ3-08_v2', 'duration_s': 12, 'speaks': True, 'first_frame': K + 'UJ3-08_start_v3.jpg',
   'body': 'The first frame is given as an image: keep EXACTLY that corridor, door wall, the ONE narrow door frame, the '
   'office seen through it, the camera, the framing and the light for the whole clip. ' + STATIC + VERA + DAB +
   'DOOR (very important): the office door is ALREADY OPEN INTO THE OFFICE at 90 degrees and does NOT move in this clip: its '

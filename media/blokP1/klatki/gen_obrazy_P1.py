@@ -149,6 +149,15 @@ J = {
    'change: the DOUBLE door on the RIGHT side of the back wall becomes ONE SINGLE wooden door identical to the door on the '
    'left (one leaf, one door frame, one handle), and the cork notice board is REMOVED - only plain painted wall there. All '
    'doors in the corridor are SINGLE doors. ' + ANIME),
+    'UJ3-08_start_v3': (['klatki/'], ['klatki/odrzucone/UJ3-08_start_v2_za_szerokie.jpg', 'klatki/UJ3-06-07_koniec_v4.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY the same corridor, camera, light, Vera (backpack, map, pose) and Dabrowski (pose, face, '
+   'mug in his LEFT hand). The ONLY change: the office doorway is MUCH NARROWER - a normal single-door frame about 90 cm '
+   'wide, the same proportions as the door in the second image: the inner opening is only about 1.5 times as wide as '
+   'Dabrowski\'s shoulders and about 2.3 times taller than wide. The RIGHT jamb moves to the left, close to Dabrowski\'s '
+   'side; to the right of the door frame there is only plain painted corridor wall. The LEFT jamb keeps the hinges and the '
+   'single leaf stays OPEN INTO THE OFFICE, inside the room behind the left jamb, seen edge-on as a narrow strip. Through '
+   'the narrow doorway only a narrow view of the office (window light, a green desk chair). It must NOT look like a double '
+   'door: NO second leaf, NO wide opening, NO cork board. EXACTLY TWO people. ' + ANIME),
     'UJ3-13_start': (['klatki/'], ['klatki/UJ3-13_klatka0_stara.jpg', P + 'DABROWSKI_P1_30_3_4_lewo.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY the same office, camera, framing, window, desk, papers and light, and Dabrowski SITTING '
    'behind the desk on the green chair, forearms on the desk. The ONLY change: his head is lifted and his eyes look to the '

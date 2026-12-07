@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY the same corridor, camera, light, Vera (backpack, map, pose) and Dabrowski (pose, face, mug in his LEFT hand). The ONLY change: the office doorway is MUCH NARROWER - a normal single-door frame about 90 cm wide, the same proportions as the door in the second image: the inner opening is only about 1.5 times as wide as Dabrowski's shoulders and about 2.3 times taller than wide. The RIGHT jamb moves to the left, close to Dabrowski's side; to the right of the door frame there is only plain painted corridor wall. The LEFT jamb keeps the hinges and the single leaf stays OPEN INTO THE OFFICE, inside the room behind the left jamb, seen edge-on as a narrow strip. Through the narrow doorway only a narrow view of the office (window light, a green desk chair). It must NOT look like a double door: NO second leaf, NO wide opening, NO cork board. EXACTLY TWO people. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/odrzucone/UJ3-08_start_v2_za_szerokie.jpg",
+  "klatki/UJ3-06-07_koniec_v4.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
