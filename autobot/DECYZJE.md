@@ -568,3 +568,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   Wynik jako v3, koszt 0.
 - ODCZYT ORKIESTRATORA: zasada „tło ma być szumem tła” zostanie sprawdzona w przeglądzie końcowym scen 0–6
   (porównanie poziomu tła do sceny 6 v3); zmiany w innych scenach pokażę właścicielowi przed zastosowaniem.
+
+## ECHO-186 (2026-12-07) — Wstawka T−10: pasek WHO przez całą wstawkę (Q26 = B)
+
+- Odpowiedź właściciela: „Q26b”.
+- Pasek „WHO — POSIEDZENIE KRYZYSOWE” widoczny przez całą wstawkę T−10 (UJ6-01…UJ6-04), dokładany w montażu;
+  klatki startowe bez zmian. Zmiana nagłówków w UJ6-04 (gospodarka, wybory w Austrii) — nie dotyczy (wariant C odrzucony).
+- Akceptacja samych klatek (plansza FINAL v2) i zgoda na wideo T−10 (ok. 2,30 USD) — jeszcze niepotwierdzone.
