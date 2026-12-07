@@ -1,0 +1,88 @@
+{
+ "temat": "ZERO-E01-T10-KLATKI-009",
+ "baza": "odrzucone/T10-04_start.jpg",
+ "format": "PNG",
+ "metoda": "latka lokalna",
+ "latki": [
+  {
+   "latka": "T10-04-biurko",
+   "wynik": "T10-04-biurko_p1.png",
+   "wycinek": [
+    150,
+    330,
+    1000,
+    800
+   ],
+   "maski": [
+    [
+     [
+      262,
+      438
+     ],
+     [
+      482,
+      438
+     ],
+     [
+      482,
+      578
+     ],
+     [
+      752,
+      578
+     ],
+     [
+      755,
+      702
+     ],
+     [
+      690,
+      706
+     ],
+     [
+      610,
+      710
+     ],
+     [
+      604,
+      722
+     ],
+     [
+      448,
+      726
+     ],
+     [
+      300,
+      690
+     ],
+     [
+      262,
+      672
+     ],
+     [
+      220,
+      652
+     ],
+     [
+      218,
+      600
+     ],
+     [
+      262,
+      600
+     ]
+    ]
+   ],
+   "sasiedztwo": [
+    60,
+    440,
+    270,
+    640
+   ],
+   "rozmycie_px": 0.5,
+   "prompt": "Remove the computer monitor on its stand and the black laptop-tablet with its keyboard from the white news desk. Where they stood, the white desk top is completely EMPTY and clean, with the same smooth white surface and soft reflections as the rest of the desk; behind the desk only the dark studio background with the dark metal truss and the dark wall panels, continuing naturally. Do not add any object. Keep the sheets of paper and the woman's hands exactly the same. Keep everything else in this image exactly the same: the same anime style, clean line art, soft cel shading, colours, cool studio light and composition. No text, letters, numbers, logos or brand marks anywhere."
+  }
+ ],
+ "poza_maska_max_roznica": 0,
+ "w_masce_px_zmienione_gt8": 46436
+}

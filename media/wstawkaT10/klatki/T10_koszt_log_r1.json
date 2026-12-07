@@ -1,0 +1,14 @@
+{
+ "temat": "ZERO-E01-T10-KLATKI-009",
+ "limit_usd": 0.6,
+ "wywolania": [
+  {
+   "id": "T10-04-biurko_p1",
+   "latka": "T10-04-biurko",
+   "baza": "T10-04_start.jpg",
+   "czas": "2026-12-07 17:58:11",
+   "usd": 0.04
+  }
+ ],
+ "suma_usd": 0.04
+}
