@@ -311,6 +311,33 @@ clips = [
   'side and spreads them in the middle of the desk. 1.0-5.0 s Vera opens her notebook and starts writing with a pen. '
   'Quiet work, nobody speaks, all mouths closed. The door stays closed, the mug stays on the desk. ' + PHYS +
   'EXACTLY TWO people, each appears ONCE.'},
+ # ECHO-139: krzeslo goscia = drewniany fotelik z DWOMA podlokietnikami (jak w UJ3-18), Vera siada MIEDZY nimi
+ {'id': 'UJ3-19_v2', 'duration_s': 6, 'first_frame': K + 'UJ3-19_start_v2.jpg', 'last_frame': K + 'UJ3-19_koniec_v2.jpg',
+  'body': 'The first frame and the last frame are given as images: keep EXACTLY that office, camera, framing, furniture and '
+  'light; the clip must end exactly on the last frame. ' + STATIC + ROOM + VERA_NB + DAB +
+  'The guest chair is a small wooden ARMCHAIR with a slatted back and TWO solid wooden ARMRESTS, one on each side; the '
+  'armrests are part of the chair for the WHOLE clip - they never disappear, never change shape, never bend, and nothing '
+  'passes through them. Dabrowski sits behind the desk on the green chair the whole clip, looks at Vera, mouth closed. '
+  'Second by second: 0-1.5 s Vera slides the backpack off her shoulders and puts it on the floor on the LEFT side of the '
+  'armchair, and puts the folded map on top of the backpack. 1.5-2.5 s with her RIGHT hand she takes the armchair by its '
+  'back and SLIDES it along the floor - a slow, continuous, visible movement - turning it to face the desk and moving it '
+  'AWAY from the desk to make room in front of the seat. 2.5-3.5 s she steps in front of the seat and sits down on the seat '
+  'BETWEEN the two armrests - her hips go down between the armrests, the left armrest stays at her left side and the '
+  'right armrest at her right side. 3.5-4.3 s sitting, she holds both armrests and SCOOTS the armchair CLOSER to the desk '
+  'in small visible steps - a continuous slide along the floor, the chair legs stay on the floor. 4.3-5.3 s she leans OVER '
+  'the left armrest and takes a notebook out of the top pocket of the backpack. 5.3-6.0 s she puts the notebook on the '
+  'desk in front of her. The armchair moves ONLY when her hands push or pull it, and ONLY by continuous sliding: it never '
+  'jumps, never teleports, never changes place between two frames. Nobody speaks. She never sits with the backpack on; '
+  'her body, the backpack and the map never pass through the armrests; the chair never passes through the desk. ' + PHYS + 'EXACTLY TWO people, each appears ONCE.'},
+ {'id': 'UJ3-20_v2', 'duration_s': 5, 'first_frame': K + 'UJ3-19_koniec_v2.jpg',
+  'body': 'The first frame is given as an image: keep EXACTLY that office, camera, framing, furniture, light and both '
+  'people sitting in their places for the whole clip. ' + STATIC + ROOM + VERA_NB + DAB +
+  'Vera sits on the wooden ARMCHAIR on the LEFT, between its TWO armrests; both armrests stay visible and whole for the '
+  'whole clip, never disappear and nothing passes through them. Dabrowski sits on the green chair on the RIGHT, the desk '
+  'between them; the backpack with the map on top stays on the floor. Second by second: 0-2.0 s Dabrowski takes a few '
+  'sheets of paper from the pile on his side and spreads them in the middle of the desk. 1.0-5.0 s Vera opens her '
+  'notebook and starts writing with a pen. Quiet work, nobody speaks, all mouths closed. The door stays closed, the mug '
+  'stays on the desk. ' + PHYS + 'EXACTLY TWO people, each appears ONCE.'},
 ]
 out = []
 for c in clips:
