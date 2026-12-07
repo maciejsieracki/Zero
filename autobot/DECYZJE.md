@@ -166,3 +166,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Cennik (stan 2026-12-07, wg dokumentacji OpenAI): rozliczanie tokenami — wejście obrazu 8 USD/1M, wyjście obrazu 30 USD/1M, tryb Batch o połowę taniej; cen za sztukę dla 2.5/2.6 OpenAI nie publikuje. Orientacyjnie (gpt-image-2, 1536x1024): low 0,005, medium 0,041, high 0,165 USD za obraz. Przed pierwszym użyciem: obraz testowy i odczyt faktycznego zużycia tokenów.
 - Sunburst — precyzja edycji (dla poprawek klatek); Flare — szybkie generowanie.
 - Uzupełnienie ECHO-141 (właściciel): przy pracy w GPT nie porównujemy kosztów — właściciel traktuje je jako opłacone z góry. Kolejność: najpierw GPT Image (gdy limit właściciela jest dostępny), Seedream jako zapas, gdy limit GPT się skończy. Pozostaje zasada: nic nie generuję bez zgody właściciela.
+
+## ECHO-142 (2026-12-07) — Scena 5: jednakowe drzwi na korytarzu i klamka-dźwignia
+- Wszystkie drzwi gabinetów na korytarzu (UJ3-01, 04, 05, 06/07): ciemne drewno, mała matowa szybka w górnej części (jak od środka gabinetu), zawiasy po lewej, klamka-dźwignia po prawej; bez tablicy korkowej, kartek, naklejek.
+- Na korytarzu jest fragment ściany z 4 drzwiami (jak referencja widok_E); Vera puka w pierwsze z prawej.
+- Klamka nigdy nie zmienia się w okrągłą gałkę (koniec_v4 → koniec_v5).
+- Klatki: UJ3-01_start_v3, UJ3-04_start_v4, UJ3-05_start_v2/koniec_v2, UJ3-06-07_start_v3/koniec_v5. Klipy: UJ3-01_v2 0,272, UJ3-04_v2 0,474, UJ3-05_v2 0,339, UJ3-06-07_v3 0,675 USD (razem 1,760). OFF: UJ3-04 0,25; UJ3-06/07 1,75.

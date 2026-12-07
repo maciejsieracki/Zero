@@ -1,0 +1,73 @@
+{
+  "id": "UJ3-05_v2",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 5,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_last_frame",
+  "spec_hash": "3cce78a5ac39f72c626161d7d2593cfbd865ea1f4636e80376e64d38c2783f76",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. Wide shot of the corridor wall with the wooden office doors, seen straight on as in the corridor reference; the LAST door on the RIGHT is the office. All doors stay CLOSED for the whole clip. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Vera (24) exactly as in her reference: long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes; a LARGE dark backpack on BOTH shoulders. Second by second: 0-0.5 s Vera enters the frame from the LEFT edge and walks calmly along the door wall on the free floor about one metre from the wall, the folded map in her LEFT hand. 0.5-2.8 s she passes the first doors and stops in front of the LAST door on the right. 2.8-3.3 s she turns to face the door (her back partly to the camera) and takes a breath. 3.5-4.3 s she knocks three times with the knuckles of her RIGHT hand on the door at face height (at about 3.6, 3.9 and 4.2 s). 4.3-5.0 s she lowers her hand and waits; the door stays closed. Nobody speaks. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs. EXACTLY ONE person: Vera. Nobody else in the corridor. The first and the last frame are given as images: keep EXACTLY that corridor, the FOUR identical doors and the light; the clip ends exactly on the last frame. All office doors in the corridor are the SAME plain dark brown wooden doors with ONE small frosted glass window in the upper part, hinges on the LEFT edge and a dark metal LEVER handle (a horizontal bar) on the RIGHT edge; NO cork board, NO papers, NO stickers, NO signs on any door. Vera knocks on the FIRST door from the RIGHT (the fourth, last door) - she walks past the other three doors. In her LEFT hand the FOLDED map hangs down. The door handle is a dark metal LEVER handle (a straight horizontal bar) on BOTH sides of the door for the WHOLE clip; it NEVER turns into a round knob, never changes shape, size or colour, and stays on the same edge of the leaf.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2804055 znakow>"
+        },
+        "role": "first_frame"
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<2785031 znakow>"
+        },
+        "role": "last_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 5,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/blokP1/klatki/UJ3-05_start_v2.jpg",
+      "sha256": "207823a23e4e33e2e482c678757dad574c3d84c3a0065836c3e6c7ad5eeb68cb",
+      "bytes": 2103024
+    },
+    {
+      "role": "last_frame",
+      "path": "/home/user/Zero/media/blokP1/klatki/UJ3-05_koniec_v2.jpg",
+      "sha256": "abe7afb05a644f7470b9dee66fe82ac26446eea0d2341d44c659bea0cb266b91",
+      "bytes": 2088754
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.35154,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T12:16:12Z",
+  "task_id": "cgt-20261207201615-r7y9z",
+  "api_created_at": 1796645777,
+  "api_updated_at": 1796645818,
+  "api_seed": 84364,
+  "api_duration": 5,
+  "api_fps": 24,
+  "video_file": "UJ3-05_v2.mp4",
+  "video_sha256": "b02af45b586a8f3451111cd41ed6e613f3e2def140b961ed7cbe093210ba3ceb",
+  "completion_tokens": 48437,
+  "actual_usd": 0.339059,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T12:17:01Z"
+}

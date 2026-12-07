@@ -1,0 +1,60 @@
+{
+  "id": "UJ3-01_v2",
+  "kind": "klip",
+  "tool_version": "1.1.0",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "seed": null,
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 4,
+  "quality": "draft",
+  "style": "ANIME",
+  "mode": "first_frame",
+  "spec_hash": "69f2bd419ead82763e1f459fec98c0e57060b6909315d41edcc32e4e260f76ed",
+  "params": {
+    "model": "dreamina-seedance-2-5-flash-261115",
+    "content": [
+      {
+        "type": "text",
+        "text": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Flashback: University of Warsaw, about 15 years ago, daytime; colour slightly warmer than Oslo and cooler than present-day Warsaw, gently faded like a memory. Wide shot of the corridor, camera low at eye height, looking along the corridor; the camera slowly travels forward behind Vera (gentle follow, no shake). University faculty corridor exactly as in the corridor reference: a long corridor with WINDOWS along the whole LEFT wall and radiators under them, wooden office doors along the RIGHT wall, free floor without any furniture. Vera (24) exactly as in her reference: long straight light blonde hair worn loose, olive-grey knitted sweater, dark trousers, flat dark shoes; a LARGE dark backpack on BOTH shoulders. Far in the background two or three students walk in both directions along the RIGHT half of the corridor, small and out of focus; NONE of them has light blonde hair, so there is only ONE Vera. Second by second: 0-1.0 s the middle of the corridor is empty, then Vera enters the frame from the LOWER LEFT edge with her back to the camera and walks calmly (she does not run) along the middle of the corridor. 1.0-3.0 s she keeps walking, holding an unfolded paper city map with BOTH hands in front of her; she raises her eyes and looks around once to the left (windows) and once to the right (doors). 3.0-4.0 s she slows down, seen from the waist up from behind and in three-quarter view, standing in the LEFT half of the frame, the map in both hands, the backpack on both shoulders. Nobody speaks. PHYSICAL RULE: walls, doors and radiators are solid; nobody passes through a wall, a door or another person; feet always on the floor. Every person has exactly ONE head, two arms and two legs.  The first frame is given as an image: keep EXACTLY that corridor, its doors, windows and light. All office doors in the corridor are the SAME plain dark brown wooden doors with ONE small frosted glass window in the upper part, hinges on the LEFT edge and a dark metal LEVER handle (a horizontal bar) on the RIGHT edge; NO cork board, NO papers, NO stickers, NO signs on any door.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers on doors, signs or the map, no logos."
+      },
+      {
+        "type": "image_url",
+        "image_url": {
+          "url": "data:image/jpeg;base64,iVBORw0KGgoAAAANSUhEUgAABqwAAAPACAIAA...<3043611 znakow>"
+        },
+        "role": "first_frame"
+      }
+    ],
+    "resolution": "480p",
+    "ratio": "adaptive",
+    "duration": 4,
+    "generate_audio": false,
+    "watermark": false
+  },
+  "refs": [
+    {
+      "role": "first_frame",
+      "path": "/home/user/Zero/media/blokP1/klatki/UJ3-01_start_v3.jpg",
+      "sha256": "d1a5b0abf259abed92d3205b3b3d7a420a075d6bae487d4ff12ddd2a069627af",
+      "bytes": 2282691
+    }
+  ],
+  "input_video_s": 0.0,
+  "output_format": null,
+  "estimated_usd": 0.281232,
+  "status": "succeeded",
+  "submitted_at": "2026-12-07T12:16:12Z",
+  "task_id": "cgt-20261207201614-pqozc",
+  "api_created_at": 1796645775,
+  "api_updated_at": 1796645816,
+  "api_seed": 76285,
+  "api_duration": 4,
+  "api_fps": 24,
+  "video_file": "UJ3-01_v2.mp4",
+  "video_sha256": "5e4215ab67b2c959c64300ac8864ab184cac4567f72f1e41fc124f500abb03bb",
+  "completion_tokens": 38830,
+  "actual_usd": 0.27181,
+  "actual_usd_note": "completion_tokens x stawka cennika",
+  "finished_at": "2026-12-07T12:17:09Z"
+}
