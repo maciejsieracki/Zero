@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image, top-down view of the front part of the desk, same light. Keep the black smartphone (screen up, dark), the black headset with its thin microphone boom on the LEFT and the beige-case phone lying face down in the top-left corner exactly where and how they are. 1) Remove BOTH monitors at the bottom of the frame: the plain matte grey desk surface continues down to the bottom edge; no monitors anywhere in the frame. 2) At the TOP of the frame only the lower strip of the black keyboard, and every keycap is completely BLANK: no letters, no numbers, no arrows, no symbols, no logos. 3) Replace the pale grey slab in the top-right corner with a black computer mouse on the bare desk. No hands, no people, no desk telephone, no text. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-04_start.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the FIRST image: keep Marta, her hands, the beige phone in her hands, the room and the light identical. 1) Turn the black smartphone lying on the desk FACE DOWN: the camera sees its plain black back with the camera lenses, same place. 2) Give the headset lying on the desk the same thin microphone boom as the headset in the second image. 3) Remove the dark tilted panel to the left of the left monitor. 4) The door in the wall on the right is a closed GLASS door. Mouth closed, lips together, five fingers on each visible hand, no tears, no readable text anywhere. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-15_start.jpg",
+  "klatki/UJ7-04_start.jpg",
+  "klatki/UJ7-11_start.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

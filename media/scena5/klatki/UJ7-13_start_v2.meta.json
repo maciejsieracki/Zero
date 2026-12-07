@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the FIRST image: keep Marta, face, pose, both hands, chair and the room identical. 1) Remove the desk telephone at the LEFT edge of the frame: exactly ONE desk telephone stays, the one next to the right monitor. 2) Replace the plain white rectangle on the desk with the private smartphone in a LIGHT BEIGE case lying face down, camera lenses visible (as in the second image). 3) Add the black over-ear headset with a thin microphone boom lying on the desk to the left of the keyboard. 4) Lower the black phone in her hand slightly to the middle of her chest, screen toward her. 5) The door in the wall on the right is a closed GLASS door. Mouth closed, lips together, five fingers on each visible hand, no tears, no readable text anywhere. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-13_start.jpg",
+  "klatki/UJ7-08_start.jpg",
+  "klatki/UJ7-11_start.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

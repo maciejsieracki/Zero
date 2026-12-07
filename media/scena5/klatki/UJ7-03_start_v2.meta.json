@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the FIRST image: keep Marta, her face, headset (microphone boom stays exactly as it is, on the side facing the camera, not covering the lips), both hands, keyboard, desk telephone and light identical. Replace the big map screen behind her (the RIGHT half of the background) with a row of large bright windows with warm afternoon light and blurred rows of desks, like the room in the last input image. The ONLY map screen is the one partly visible at the far LEFT edge. Mouth closed, lips together, five fingers on each visible hand, no tears, no readable text anywhere. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-03_start.jpg",
+  "../referencje/postacie/MARTA_38_glowny.jpg",
+  "klatki/UJ7-11_start.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

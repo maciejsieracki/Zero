@@ -1,0 +1,13 @@
+{
+ "prompt": "Edit the image: remove ONLY the black smartphone; the desk surface where it lay is empty and clean. Everything else identical: blank keycaps without any letters, no monitors, the mouse in the top-right corner, the headset with microphone on the left, the beige phone face down in the top-left corner. No hands, no people, no text. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-04_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 1,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

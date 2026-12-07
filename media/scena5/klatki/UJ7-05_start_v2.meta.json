@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the FIRST image: keep Marta, her face and warm soft expression, her hand and the phone position identical, close-up, she is in the RIGHT half of the frame looking to the LEFT. Replace the map screen behind her head on the RIGHT of the background with blurred bright windows and blurred desks; the ONLY map screen is at the far LEFT edge. Keep the black phone exactly where it is: in her hand pressed to her ear on the LEFT side of her face in the frame (her right ear, the far side). Turn the phone so its SCREEN faces her cheek: the camera sees only the plain black back and edge of the phone, no screen, no home button. The room background must match the LAST input image (UJ7-11): exactly ONE big wall screen with the green map of Poland, only at the far LEFT of the frame; behind Marta in the centre and on the RIGHT of the frame a row of large bright windows with warm afternoon light and blurred rows of desks; NO second map screen, no green glowing panel. No headset on her head. Mouth closed, lips together, five fingers on each visible hand, no tears, no readable text anywhere. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-05_start.jpg",
+  "../referencje/postacie/MARTA_38_glowny.jpg",
+  "klatki/UJ7-11_start.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

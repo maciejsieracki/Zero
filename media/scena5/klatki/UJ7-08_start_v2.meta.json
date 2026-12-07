@@ -1,0 +1,15 @@
+{
+ "prompt": "Using the FIRST image (keep Marta, the phone in her hand at her ear on the LEFT side of her face in the frame, the desk, monitors, beige-case phone face down, light): reframe to a medium close-up from the CHEST up, camera slightly ABOVE her eye line, three-quarter view; her chair and torso are now turned about 30 degrees away from the monitors toward the camera, she looks ahead just past the lens on the left. Marta in the RIGHT half of the frame, monitors at the LEFT. On her desk exactly ONE desk telephone, next to the right monitor; no desk telephone at the left edge. Any door in the wall on the right is a closed GLASS door. Phone SCREEN toward her cheek (camera sees the black back). Calm still face with a faint half-smile. The room background must match the LAST input image (UJ7-11): exactly ONE big wall screen with the green map of Poland, only at the far LEFT of the frame; behind Marta in the centre and on the RIGHT of the frame a row of large bright windows with warm afternoon light and blurred rows of desks; NO second map screen, no green glowing panel. Mouth closed, lips together, five fingers on each visible hand, no tears, no readable text anywhere. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-08_start.jpg",
+  "../referencje/postacie/MARTA_38_glowny.jpg",
+  "klatki/UJ7-11_start.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

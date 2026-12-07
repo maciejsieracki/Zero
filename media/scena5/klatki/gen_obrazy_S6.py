@@ -7,7 +7,8 @@ klatki/S6_koszt_log.json (ok. 0,04 USD za obraz). Limit wlasciciela: 1,00 USD la
 import base64, json, os, sys, time, urllib.request, urllib.error
 BASE = 'https://ark.ap-southeast.bytepluses.com/api/v3/images/generations'
 MODEL = 'dola-seedream-5-5-261028'
-USD_ZA_OBRAZ, LIMIT_USD = 0.04, 1.00
+# runda 1: limit 1,00 USD (wydano 0,60); runda poprawek v2 (ECHO-155): limit 0,60 USD -> lacznie 1,20 USD
+USD_ZA_OBRAZ, LIMIT_USD = 0.04, 1.20
 LOG = 'klatki/S6_koszt_log.json'
 P, M, K = '../referencje/postacie/', '../referencje/miejsca/', 'klatki/'
 SALA_POP = M + 'M02_PSE_SALA_PL_popoludnie.jpg'
@@ -147,7 +148,7 @@ J = {
    'monitors at the left of the frame. ' + TLO_E + ZASADY + ANIME),
 
  # ---- UJ7-14: ten sam detal blatu, bez czarnego telefonu ----
- 'UJ7-14_start': ([K + 'UJ7-04_start.jpg'], '1708x960',
+ 'UJ7-14_start': ([K + 'odrzucone/UJ7-04_start.jpg'], '1708x960',
    'Edit the image: keep EXACTLY the same top-down desk detail, camera, light, keyboard edge, headset on the left and the '
    'beige-case smartphone lying screen-down in the top-left corner. The ONLY change: the black smartphone in the centre-right '
    'is REMOVED - that place on the desk is now empty bare desk surface. No hands, no people, no new objects, no text. ' + ANIME),
@@ -162,6 +163,96 @@ J = {
    'headset: the black headset lies on the desk left of the keyboard; the black smartphone lies SCREEN-DOWN on the desk right of '
    'the keyboard; the black landline stands in the back-left corner of the desk. ' + MAPA + TLO_E + ZASADY + ANIME),
 }
+
+# ===== RUNDA POPRAWEK v2 (ECHO-155): OCENA_klatek_S6_runda1.md + DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md =====
+# Rozstrzygniecia: mikrofon zostaje od strony KAMERY; jeden telefon stacjonarny przy PRAWYM monitorze; telefon przy uchu
+# ekranem do policzka; kanon tla = UJ7-11 (jeden telebim z LEWEJ kadru, okna w glebi/z prawej); bez calego widok_E;
+# strony opisywane w ukladzie KADRU. Telefon w PRAWEJ rece przy PRAWYM (dalszym) uchu jest POPRAWNY - nie zmieniac.
+KAN = K + 'odrzucone/UJ7-11_start.jpg'   # oryginal przeniesiony do odrzucone/ po rundzie v2
+TLO_KAN = ('The room background must match the LAST input image (UJ7-11): exactly ONE big wall screen with the green map of '
+           'Poland, only at the far LEFT of the frame; behind Marta in the centre and on the RIGHT of the frame a row of large '
+           'bright windows with warm afternoon light and blurred rows of desks; NO second map screen, no green glowing panel. ')
+TEL_V2 = ('Keep the black phone exactly where it is: in her hand pressed to her ear on the LEFT side of her face in the frame '
+          '(her right ear, the far side). Turn the phone so its SCREEN faces her cheek: the camera sees only the plain black back '
+          'and edge of the phone, no screen, no home button. ')
+NIE = 'Mouth closed, lips together, five fingers on each visible hand, no tears, no readable text anywhere. EXACTLY ONE person. '
+J.update({
+ 'UJ7-02_start_v2': ([K + 'odrzucone/UJ7-02_start.jpg', GL, KAN], '1708x960',
+   'Edit the FIRST image: keep Marta, her pose, face, headset (with the microphone boom exactly as it is, on the side facing '
+   'the camera, ending beside the corner of her mouth, not covering the lips), hands, monitors, keyboard, desk telephone and '
+   'light identical. 1) Move the black smartphone from the front edge of the desk to the far side of the keyboard, right '
+   'next to the mouse (further into the desk, away from the camera), lying screen up, screen dark. The beige-case phone stays '
+   'exactly where it is, face down. 2) Remove the glowing green panel in the glass wall at the right edge of the frame: only '
+   'plain glass with blurred desks behind it. ' + NIE + ANIME),
+ 'UJ7-03_start_v2': ([K + 'odrzucone/UJ7-03_start.jpg', GL, KAN], '1708x960',
+   'Edit the FIRST image: keep Marta, her face, headset (microphone boom stays exactly as it is, on the side facing the camera, '
+   'not covering the lips), both hands, keyboard, desk telephone and light identical. Replace the big map screen behind her '
+   '(the RIGHT half of the background) with a row of large bright windows with warm afternoon light and blurred rows of desks, '
+   'like the room in the last input image. The ONLY map screen is the one partly visible at the far LEFT edge. ' + NIE + ANIME),
+ 'UJ7-04_start_v2': ([K + 'odrzucone/UJ7-04_start.jpg'], '1708x960',
+   'Edit the image, top-down view of the front part of the desk, same light. Keep the black smartphone (screen up, dark), the '
+   'black headset with its thin microphone boom on the LEFT and the beige-case phone lying face down in the top-left corner '
+   'exactly where and how they are. 1) Remove BOTH monitors at the bottom of the frame: the plain matte grey desk surface '
+   'continues down to the bottom edge; no monitors anywhere in the frame. 2) At the TOP of the frame only the lower strip of '
+   'the black keyboard, and every keycap is completely BLANK: no letters, no numbers, no arrows, no symbols, no logos. 3) '
+   'Replace the pale grey slab in the top-right corner with a black computer mouse on the bare desk. No hands, no people, no '
+   'desk telephone, no text. ' + ANIME),
+ 'UJ7-05_start_v2': ([K + 'odrzucone/UJ7-05_start.jpg', GL, KAN], '1708x960',
+   'Edit the FIRST image: keep Marta, her face and warm soft expression, her hand and the phone position identical, close-up, '
+   'she is in the RIGHT half of the frame looking to the LEFT. Replace the map screen behind her head on the RIGHT of the '
+   'background with blurred bright windows and blurred desks; the ONLY map screen is at the far LEFT edge. ' + TEL_V2 + TLO_KAN +
+   'No headset on her head. ' + NIE + ANIME),
+ 'UJ7-07_start_v2': ([K + 'odrzucone/UJ7-07_start.jpg', GL, KAN], '1708x960',
+   'Using the FIRST image (same Marta, same phone side and hand) and the second image for the frontal face: close-up of her '
+   'face and shoulders, ALMOST EN FACE, camera slightly to the left and slightly BELOW her eye line; she has turned her chair '
+   'about 30 degrees away from the monitors toward the camera and looks just past the lens on the left. Her face is in the '
+   'RIGHT half of the frame. The black phone in her hand pressed to her ear on the LEFT side of her face in the frame (her '
+   'right ear), the SCREEN toward her cheek: the camera sees the plain black back of the phone, her fingers behind it, her '
+   'mouth fully visible. Gentle half-smile, mouth closed. Background softly out of focus: bright windows and desks behind '
+   'her; at most a soft green blur at the far LEFT edge, NO map screen behind her. No headset. ' + NIE + ANIME),
+ 'UJ7-08_start_v2': ([K + 'odrzucone/UJ7-08_start.jpg', GL, KAN], '1708x960',
+   'Using the FIRST image (keep Marta, the phone in her hand at her ear on the LEFT side of her face in the frame, the desk, '
+   'monitors, beige-case phone face down, light): reframe to a medium close-up from the CHEST up, camera slightly ABOVE her '
+   'eye line, three-quarter view; her chair and torso are now turned about 30 degrees away from the monitors toward the '
+   'camera, she looks ahead just past the lens on the left. Marta in the RIGHT half of the frame, monitors at the LEFT. On her '
+   'desk exactly ONE desk telephone, next to the right monitor; no desk telephone at the left edge. Any door in the wall on '
+   'the right is a closed GLASS door. Phone SCREEN toward her cheek (camera sees the black back). Calm still face with a '
+   'faint half-smile. ' + TLO_KAN + NIE + ANIME),
+ 'UJ7-09-10_start_v2': ([K + 'odrzucone/UJ7-09-10_start.jpg', GL, KAN], '1708x960',
+   'Using the FIRST image (same face, phone at the same side): extreme close-up of her face, EN FACE, from the chin to just '
+   'above the forehead, camera locked at eye level, the face in the RIGHT half of the frame. The black phone at her ear on the '
+   'LEFT side of her face in the frame (her right ear): only the black back and edge of the phone and two or three fingertips '
+   'of her hand visible beside the left edge of her face, never in front of the mouth. The LEFT half of the frame is a '
+   'completely out-of-focus background: soft warm window light and grey blur only, NO green map, no recognisable screens. Still '
+   'face, relaxed brows, gaze fixed on one point just left of the lens. ' + NIE + ANIME),
+ 'UJ7-11_start_v2': ([K + 'odrzucone/UJ7-11_start.jpg', K + 'odrzucone/UJ7-08_start.jpg'], '1708x960',
+   'Edit the FIRST image: keep Marta, her face, hand, the phone at her ear and the whole room identical. 1) Add the private '
+   'smartphone in a LIGHT BEIGE case lying FACE DOWN (back side up, camera lenses visible) on the desk to the LEFT of the '
+   'keyboard near the front edge of the desk, the same phone and place as in the second image. 2) Remove the thin dark object '
+   'lying behind and to the right of the mouse; the desk there is empty. 3) Turn the phone at her ear so its SCREEN faces her '
+   'cheek: the camera sees the plain black back and edge, no home button. ' + NIE + ANIME),
+ 'UJ7-12_start_v2': ([K + 'odrzucone/UJ7-12_start.jpg', GL, KAN], '1708x960',
+   'Edit the FIRST image: keep Marta, her face, her hand and the phone at her ear exactly (on the LEFT side of her face in the '
+   'frame). Change the background so the room matches the LAST input image: the single green map screen of Poland only in the '
+   'far LEFT part of the background, the row of large bright windows with warm afternoon light behind her in the centre and on '
+   'the RIGHT; on the right edge only blurred desks, no map. ' + TEL_V2 + NIE + ANIME),
+ 'UJ7-13_start_v2': ([K + 'odrzucone/UJ7-13_start.jpg', K + 'odrzucone/UJ7-08_start.jpg', KAN], '1708x960',
+   'Edit the FIRST image: keep Marta, face, pose, both hands, chair and the room identical. 1) Remove the desk telephone at '
+   'the LEFT edge of the frame: exactly ONE desk telephone stays, the one next to the right monitor. 2) Replace the plain white '
+   'rectangle on the desk with the private smartphone in a LIGHT BEIGE case lying face down, camera lenses visible (as in the '
+   'second image). 3) Add the black over-ear headset with a thin microphone boom lying on the desk to the left of the keyboard. '
+   '4) Lower the black phone in her hand slightly to the middle of her chest, screen toward her. 5) The door in the wall on the '
+   'right is a closed GLASS door. ' + NIE + ANIME),
+ 'UJ7-14_start_v2': ([K + 'UJ7-04_start_v2.jpg'], '1708x960',
+   'Edit the image: remove ONLY the black smartphone; the desk surface where it lay is empty and clean. Everything else '
+   'identical: blank keycaps without any letters, no monitors, the mouse in the top-right corner, the headset with microphone '
+   'on the left, the beige phone face down in the top-left corner. No hands, no people, no text. ' + ANIME),
+ 'UJ7-15_start_v2': ([K + 'odrzucone/UJ7-15_start.jpg', K + 'odrzucone/UJ7-04_start.jpg', KAN], '1708x960',
+   'Edit the FIRST image: keep Marta, her hands, the beige phone in her hands, the room and the light identical. 1) Turn the '
+   'black smartphone lying on the desk FACE DOWN: the camera sees its plain black back with the camera lenses, same place. '
+   '2) Give the headset lying on the desk the same thin microphone boom as the headset in the second image. 3) Remove the dark '
+   'tilted panel to the left of the left monitor. 4) The door in the wall on the right is a closed GLASS door. ' + NIE + ANIME),
+})
 
 def wydane():
     try: return json.load(open(LOG))

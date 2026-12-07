@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Arkusz akceptacji klatek startowych SCENY 6: klatki/S6_klatki_do_akceptacji.jpg (kolejnosc ujec, duze biale podpisy
-na czarnym pasku). Uzycie (z katalogu media/scena5): python3 klatki/zbuduj_arkusz_S6.py"""
+na czarnym pasku). Uzycie (z katalogu media/scena5): python3 klatki/zbuduj_arkusz_S6.py [v2]
+(v2: aktualne wersje - _v2 gdy istnieje, dopisek v2 w podpisie; zapis S6_klatki_do_akceptacji_v2.jpg)"""
 from PIL import Image, ImageDraw, ImageFont
-import os
+import os, sys
+V2 = 'v2' in sys.argv[1:]
 K = 'klatki/'
 L = [('S6-stanowisko_ref', 'REF stanowisko Marty'),
      ('UJ7-01_start', 'UJ7-01 Sala PSE, plan ogólny'),
@@ -27,9 +29,14 @@ d = ImageDraw.Draw(s)
 for n, (f, t) in enumerate(L):
     x, y = (n % COLS) * W, (n // COLS) * (H + BAR)
     p = K + f + '.jpg'
+    if V2 and os.path.exists(K + f + '_v2.jpg'):
+        p, t = K + f + '_v2.jpg', t.replace(' ', ' v2 ', 1)
+    elif V2 and not os.path.exists(p):
+        p = K + 'odrzucone/' + f + '.jpg'
     if os.path.exists(p):
         s.paste(Image.open(p).convert('RGB').resize((W, H), Image.LANCZOS), (x, y + BAR))
     d.rectangle([x, y, x + W, y + BAR], fill='black')
     d.text((x + 14, y + 12), t, font=FONT, fill='white')
-s.save(K + 'S6_klatki_do_akceptacji.jpg', quality=88)
-print('zapisano', K + 'S6_klatki_do_akceptacji.jpg', s.size)
+OUT = K + ('S6_klatki_do_akceptacji_v2.jpg' if V2 else 'S6_klatki_do_akceptacji.jpg')
+s.save(OUT, quality=88)
+print('zapisano', OUT, s.size)

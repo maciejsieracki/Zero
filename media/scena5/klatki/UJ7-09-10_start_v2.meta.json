@@ -1,0 +1,15 @@
+{
+ "prompt": "Using the FIRST image (same face, phone at the same side): extreme close-up of her face, EN FACE, from the chin to just above the forehead, camera locked at eye level, the face in the RIGHT half of the frame. The black phone at her ear on the LEFT side of her face in the frame (her right ear): only the black back and edge of the phone and two or three fingertips of her hand visible beside the left edge of her face, never in front of the mouth. The LEFT half of the frame is a completely out-of-focus background: soft warm window light and grey blur only, NO green map, no recognisable screens. Still face, relaxed brows, gaze fixed on one point just left of the lens. Mouth closed, lips together, five fingers on each visible hand, no tears, no readable text anywhere. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-09-10_start.jpg",
+  "../referencje/postacie/MARTA_38_glowny.jpg",
+  "klatki/UJ7-11_start.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

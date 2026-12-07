@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the FIRST image: keep Marta, her face, hand, the phone at her ear and the whole room identical. 1) Add the private smartphone in a LIGHT BEIGE case lying FACE DOWN (back side up, camera lenses visible) on the desk to the LEFT of the keyboard near the front edge of the desk, the same phone and place as in the second image. 2) Remove the thin dark object lying behind and to the right of the mouse; the desk there is empty. 3) Turn the phone at her ear so its SCREEN faces her cheek: the camera sees the plain black back and edge, no home button. Mouth closed, lips together, five fingers on each visible hand, no tears, no readable text anywhere. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-11_start.jpg",
+  "klatki/UJ7-08_start.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

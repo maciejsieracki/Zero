@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the FIRST image: keep Marta, her pose, face, headset (with the microphone boom exactly as it is, on the side facing the camera, ending beside the corner of her mouth, not covering the lips), hands, monitors, keyboard, desk telephone and light identical. 1) Move the black smartphone from the front edge of the desk to the far side of the keyboard, right next to the mouse (further into the desk, away from the camera), lying screen up, screen dark. The beige-case phone stays exactly where it is, face down. 2) Remove the glowing green panel in the glass wall at the right edge of the frame: only plain glass with blurred desks behind it. Mouth closed, lips together, five fingers on each visible hand, no tears, no readable text anywhere. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-02_start.jpg",
+  "../referencje/postacie/MARTA_38_glowny.jpg",
+  "klatki/UJ7-11_start.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
