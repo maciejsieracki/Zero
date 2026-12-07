@@ -23,6 +23,16 @@ J = {
    'Edit the first image: keep EXACTLY the same background (the light building wall with windows), light, camera, lens and '
    'framing (medium two-shot, static, both seen from the knees up on the stone wall). The ONLY change is their pose: ' + HUG +
    'Karolina looks down at his sweater with a curious, teasing little smile. ' + ANIME),
+
+ 'S1-K03_start_v2': (['klatki/S1-K03_klatka0_stara.jpg', 'klatki/S1-K04_start_v2.jpg', P + 'KAROLINA_19_glowny.jpg'], '1708x960',
+   'Close-up insert, the same camera distance, light, soft blurred street background and style as the first image: Michal\'s chest '
+   'in the pale yellow cable-knit sweater with the green cartoon dinosaur wearing round glasses, his chin at the top edge, face '
+   'out of frame. BUT now they sit in the same warm hug as in the second image: Karolina is snuggled against his chest from the '
+   'RIGHT side of the frame - her long dark brown hair and the side of her head rest against his chest and shoulder at the '
+   'upper RIGHT of the frame, her olive-green jacket sleeve visible; Michal\'s arm around her. Karolina\'s LEFT hand (green '
+   'jacket cuff) rests close to the dinosaur, her fingers about to gently pinch the knitted sweater right next to the dinosaur, '
+   'the whole dinosaur clearly visible, not covered. NOT an arm reaching in from far away: she is right there, leaning on him. '
+   'EXACTLY TWO people, only these parts visible, one hand of Karolina in frame, anatomically correct. ' + ANIME),
 }
 def gen(i):
     ins, size, prompt = J[i]

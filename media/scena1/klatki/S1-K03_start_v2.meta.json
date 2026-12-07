@@ -1,0 +1,15 @@
+{
+ "prompt": "Close-up insert, the same camera distance, light, soft blurred street background and style as the first image: Michal's chest in the pale yellow cable-knit sweater with the green cartoon dinosaur wearing round glasses, his chin at the top edge, face out of frame. BUT now they sit in the same warm hug as in the second image: Karolina is snuggled against his chest from the RIGHT side of the frame - her long dark brown hair and the side of her head rest against his chest and shoulder at the upper RIGHT of the frame, her olive-green jacket sleeve visible; Michal's arm around her. Karolina's LEFT hand (green jacket cuff) rests close to the dinosaur, her fingers about to gently pinch the knitted sweater right next to the dinosaur, the whole dinosaur clearly visible, not covered. NOT an arm reaching in from far away: she is right there, leaning on him. EXACTLY TWO people, only these parts visible, one hand of Karolina in frame, anatomically correct. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the first input image. Warm golden morning light. No text, letters or logos. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/S1-K03_klatka0_stara.jpg",
+  "klatki/S1-K04_start_v2.jpg",
+  "../referencje/postacie/KAROLINA_19_glowny.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
