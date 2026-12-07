@@ -1,0 +1,88 @@
+# Scena 5 (Vera, UW, Dąbrowski) — plan skrócenia pauz w dialogu (ECHO-172)
+
+Temat: ZERO-E01-MONTAZ-005-pauzy-scena5. Zasada (ECHO-172, B-133/B-134, checklista A-09): w wymianie dialogowej
+odpowiedź zaczyna się ≤ 1,0 s po końcu poprzedniej kwestii; dłuższa przerwa tylko tam, gdzie scenariusz zapisuje
+czynność lub ciszę (cytat w tabeli). Wykonanie wyłącznie ponownym montażem istniejących klipów (koszt 0).
+
+## 1. Pomiar stanu obecnego (film `media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski.mp4`, 134,0 s)
+
+Metoda (jak w `media/muzyka/E01/podglad/miks_muzyka_pod_scene.py`): każdy plik kwestii odnaleziony korelacją w ścieżce
+gotowego filmu (r = 0,81–0,96; wszystkie +5 ms względem `media/blokP1/montaz/S5_audio_podglad.json` — stałe opóźnienie
+kodera AAC); początek/koniec mowy = obwiednia RMS 10 ms, próg −35 dB względem maksimum pliku kwestii.
+
+| # | Kwestia | Kto | Mowa od–do [s sceny] | Ujęcie (klip) | Mowa w klipie [s] |
+|---|---|---|---|---|---|
+| 001 | „Przepraszam… gabinet profesora Dąbrowskiego? Numer…” | Vera | 6,005–10,095 | UJ3-02 (UJ3-02_v3) | 2,005–6,095 |
+| 002 | „Drugie piętro, w lewo, ostatnie drzwi.” | Studentka | 15,005–17,615 | UJ3-03 | 2,005–4,615 |
+| 003 | „Dziękuję bardzo.” | Vera | 20,745–21,805 | UJ3-04 (_v2) | 1,745–2,805 |
+| 004 | „Vera Strand?” | Dąbrowski | 36,745–37,715 | UJ3-06/07 (_v3) | 5,745–6,715 |
+| 005 | „Tak. Przyjechałam na — stypendium…” | Vera | 43,505–52,155 | UJ3-08 (_v2) | 2,505–11,155 |
+| 006 | „Doktorem. Jeszcze nie profesorem. Wejdź.” | Dąbrowski | 54,975–58,435 | UJ3-09 (_v2) | 1,975–5,435 |
+| 007 | „Czytałem propozycję. Ciekawe podejście.” | Dąbrowski | 69,005–71,775 | UJ3-11 | 3,005–5,775 |
+| 008 | „Dziękuję.” | Vera | 75,925–77,015 | UJ3-12 | 1,925–3,015 |
+| 009 | „Mówię »ciekawe«… każdy krok.” | Dąbrowski | 80,505–89,875 | UJ3-13 (_v2) | 1,505–10,875 |
+| 010 | „Rozumiem.” | Vera | 93,905–95,025 | UJ3-14 | 2,905–4,025 |
+| 011 | „Po polsku mówisz dobrze…” | Dąbrowski | 99,195–101,975 | UJ3-15 (_v2) | 2,195–4,975 |
+| 012 | „Uczyłam się przed wyjazdem… z Polski.” | Vera | 105,495–109,815 | UJ3-16 (_v3) | 1,495–5,815 |
+| 013 | „W takim razie — zaczynamy.” | Dąbrowski | 118,475–120,225 | UJ3-18 (_v2) | 1,475–3,225 |
+
+Przyczyna pauz: każdy klip ma zapas przed oknem ust (1,5–2,9 s) i po nim (1–3 s), a montaż (`zloz_wideo_S5_podglad.sh`)
+bierze klipy od klatki 0 do pełnej długości karty. Skrócenie = przesunięcie punktu wejścia (in) i wyjścia (out) klipów.
+
+## 2. Luki i plan
+
+Ruch ust sprawdzony klatka po klatce (24 kl/s, wycinki twarzy) przy każdym planowanym cięciu; punkt cięcia = pełna
+klatka. „Ogon” = out − koniec mowy w klipie, „głowa” = początek mowy − in.
+
+| Luka | Kto → kto | Teraz [s] | Uzasadnienie w scenariuszu (cytat) | Cięcie (klip: in → out) | Plan [s] |
+|---|---|---|---|---|---|
+| L1 001→002 | Vera → Studentka | 4,91 | „Przepraszam… gabinet profesora Dąbrowskiego? Numer…” — urwane zdanie; SCENOPIS WG FILMU: „przy "Numer" wskazuje palcem miejsce na mapie; studentka pochyla się i zerka na mapę (ECHO-136)” | UJ3-02 out 7,125 (usta Very w klipie ruszają się do 7,09 s mimo końca dźwięku 6,10 s — cięcie wcześniej ucięłoby ruch ust); UJ3-03 in 1,792 (usta studentki od 1,92) | ≈ 1,24 |
+| L2 002→003 | Studentka → Vera | 3,13 | brak — dyskusja | UJ3-03 out 4,958 (usta zamknięte od 4,4); UJ3-04 in 1,292 (usta od 1,91) | ≈ 0,80 |
+| L3 003→004 | Vera → Dąbrowski | 14,94 | „Idzie. Zatrzymuje się przed drzwiami. Puka.” / „Otwiera MAREK DĄBROWSKI […] Przez sekundę wygląda, jakby zapomniał, że ktoś miał przyjść.” | UJ3-04 do końca (składanie mapy — SCENOPIS: „składa mapę na pół”), UJ3-05 bez zmian, UJ3-06/07 in 0,5 (0–1 s: zamknięte drzwi, „nic się nie dzieje”) | ≈ 14,44 |
+| L4 004→005 | Dąbrowski → Vera | 5,79 | brak — pytanie i odpowiedź | UJ3-06/07 out 7,042 (usta zamknięte od 6,67); UJ3-08 in 2,0 (usta Very w obrazie od 2,07) | ≈ 0,83 |
+| L5 005→006 | Vera → Dąbrowski | 2,82 | „(patrzy na nią przez chwilę)” — mimo to ≤ 1 s | UJ3-08 out 11,5 (usta zamknięte od 10,9); UJ3-09 in 1,417 (usta od 1,99) | ≈ 0,90 |
+| L6 006→007 | Dąbrowski → Dąbrowski | 10,57 | „Wchodzi. Gabinet: książki wszędzie […]” / „DĄBROWSKI (zagarniając ze stołu miejsce)”; SCENOPIS: „Vera wchodzi, PRAWĄ ręką zamyka drzwi (62,4) […] Dąbrowski obchodzi biurko, stawia kubek (63,3)”, „zsuwa papiery na bok” | UJ3-09 out 6,417 (krok w tył zrobiony do 6,2); UJ3-10 out 5,0 (kubek odstawiony do 4,25); UJ3-11 in 0 (papiery 0,3–2,3) | ≈ 8,99 |
+| L7 007→008 | Dąbrowski → Vera | 4,15 | brak | UJ3-11 out 6,083 (usta zamknięte od 5,54); UJ3-12 in 1,458 (usta od 2,09) | ≈ 0,78 |
+| L8 008→009 | Vera → Dąbrowski | 3,49 | brak | UJ3-12 out 3,333 (usta zamknięte od 2,84); UJ3-13 in 1,042 (usta od 1,52) | ≈ 0,78 |
+| L9 009→010 | Dąbrowski → Vera | 4,03 | brak | UJ3-13 out 11,208 (usta zamknięte od 11,06); UJ3-14 in 2,458 (usta od 2,93) | ≈ 0,78 |
+| L10 010→011 | Vera → Dąbrowski | 4,17 | „(patrzy na nią)” — mimo to ≤ 1 s | UJ3-14 out 4,333 (usta zamknięte od 3,84); UJ3-15 in 1,667 (usta od 2,21) | ≈ 0,84 |
+| L11 011→012 | Dąbrowski → Vera | 3,52 | brak | UJ3-15 out 5,292 (usta zamknięte od 4,7); UJ3-16 in 1,042 (usta od 1,44) | ≈ 0,77 |
+| L12 012→013 | Vera → Dąbrowski | 8,66 | „Dąbrowski kiwa głową. Coś w jego twarzy -- nie ocena. Bardziej: zainteresowanie.” | UJ3-16 out 6,542 (usta Very w obrazie do ok. 6,43); UJ3-17 1,167 → 3,5 (kiwnięcie ok. 1,8–2,9); UJ3-18 in 1,208 | ≈ 3,33 |
+
+Po cięciu w dialogu (L2, L4, L5, L7–L11) luki 0,77–0,90 s. Dłuższe zostają tylko z cytatem: L1 ≈ 1,24 (urwane „Numer…”
+i zerknięcie na mapę; ograniczenie: ruch ust w klipie), L3 (chodzenie, pukanie, drzwi), L6 (wejście do gabinetu),
+L12 (kiwnięcie głową). Bez zmian: UJ3-01, UJ3-05, UJ3-19, UJ3-20; początek UJ3-02 (przed pierwszą kwestią).
+
+Długość sceny: 134,0 s → ok. 98,3 s (19 tych samych klipów, inne punkty in/out).
+
+## 3. Lip sync i dźwięk
+
+- Każda kwestia i każdy efekt jest przypięty do swojego klipu: nowy czas = nowy start klipu + (czas w klipie − in).
+  Przesunięcie dźwięku względem obrazu klipu zostaje dokładnie takie, jak w filmie przyjętym przez właściciela
+  (ECHO-144) — zmienia się tylko położenie klipu na osi. Cięcia na pełnych klatkach (1/24 s).
+- Kontrola po montażu (na pliku v2): (a) każdy plik kwestii odnaleziony korelacją w nowym audio, porównany z czasem
+  oczekiwanym; (b) obraz: klatka v2 w środku każdej kwestii porównana z klatkami v1 w oknie ±3 klatek — najlepsze
+  dopasowanie musi wypaść w przesunięciu 0; łączny błąd > 40 ms = FAIL; (c) początek i koniec każdej kwestii zmierzone
+  w audio v2 (próg −35 dB) — długość mowy jak w v1 (żadna sylaba nie ucięta).
+- Tło: ten sam pogłos/atmosfera sceny (`S3_tlo_korytarz_uczelni…` do początku UJ3-10, potem `S3_tlo_gabinet…`)
+  rozłożony ciągle na nowej osi — bez dziur w miejscach cięć. Efekty wypadające poza nowy zakres klipu: brak
+  (wszystkie zostają w przyciętych klipach; zamknięcie drzwi 2,4 s i kubek 3,3 s w UJ3-10 mieszczą się w 0–5,0 s).
+- Napis „WARSAW. 40 YEARS AGO” 0,5–4,5 s bez zmian (`narzedzia/napis_czasu.sh`).
+- Muzyka: ponowny miks 100/50/100 (ECHO-165, `miks_muzyka_pod_scene.py`) do nowych czasów pierwszej i ostatniej
+  kwestii, doklejka frazy tak jak w v2 (ok. 0,28 s po końcu ostatniej kwestii).
+
+## 4. Wyniki (wersje nowe; stare pliki bez zmian)
+
+- Wideo: `media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v2.mp4`, oś: `media/blokP1/montaz/S5_os_v2.json`,
+  skrypt: `media/blokP1/montaz/zloz_S5_v2.py`.
+- Podgląd z muzyką: `media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v3.mp4` (+ `.json`).
+
+## 5. Miejsca do decyzji (bez kosztów nic nie generuję)
+
+- **L1 (≈ 1,24 s, cytat jest).** Jeśli ma być ≤ 1,0 s: wariant B — cięcie UJ3-02 na 6,45 s, gdy usta Very jeszcze się
+  ruszają bez dźwięku (dziś ruszają się tak przez ok. 1 s po końcu kwestii) — koszt 0, ryzyko „uciętego w pół słowa”
+  obrazu; wariant C — nowy klip UJ3-02 (9 s × ok. 0,0675 USD/s ≈ 0,61 USD) z oknem ust kończącym się z dźwiękiem.
+  Domyślnie wykonuję wariant A (cięcie po zamknięciu ust). DECISION_REQUIRED tylko, jeśli właściciel chce ≤ 1 s także tu.
+- **L3, wnętrze UJ3-06/07.** Po otwarciu drzwi Dąbrowski stoi ok. 3,3 s w milczeniu (scenariusz: „Przez sekundę”).
+  Skrócenie wymagałoby cięcia w środku statycznego ujęcia (przeskok obrazu) albo nowego klipu (10 s ≈ 0,68 USD).
+  Nie jest to luka między pytaniem a odpowiedzią — zostawiam; do decyzji właściciela.
