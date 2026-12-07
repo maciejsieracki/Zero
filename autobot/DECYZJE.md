@@ -533,3 +533,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Zasada ciągłości: na biurku prezenterki dokładnie 2 kartki we wszystkich ujęciach, w których blat jest w kadrze
   (T10-01..04). Poprawka w ramach tematu ZERO-E01-T10-KLATKI-009 (runda 3), w limicie ECHO-181 (0,60 USD;
   wydano 0,04). Potem niezależny Evaluator.
+
+## ECHO-183 (2026-12-07) — Scena 5, kwestia 005 Very: wyśrodkować względem ruchu ust; ostatnia poprawka sceny 5
+
+- Odpowiedź właściciela na Q28: „Przesunięcie popraw w ten sposób, że postaraj się, żeby mniej więcej równo, troszkę
+  zaczynało się wcześniej niż ruch ust i trochę jeszcze kończyło później, niż się kończy. Wtedy będzie najmniej to
+  widoczne […] I na tym byśmy poprawki zakończyli.”
+- Zakres: tylko kwestia 005 (UJ3-08). Nadwyżkę nagrania (~1,2 s) rozłożyć mniej więcej po równo: mowa startuje
+  ok. 0,6 s przed ruchem ust i kończy się ok. 0,6 s po jego końcu; frazy wewnątrz rozłożone proporcjonalnie do
+  odcinków ruchu ust. Bez nowego klipu, bez nowego nagrania, bez zmiany obrazu, koszt 0.
+- Dla 005 próg „≤0,4 s niezgodności” nie obowiązuje; obowiązuje równy rozkład. Pozostałe reguły (pauzy ≤1 s,
+  brak nakładania na poprzednią kwestię, muzyka 50/30/50) bez zmian.
+- Po tej poprawce i kontroli scena 5 jest zamykana (koniec poprawek).
