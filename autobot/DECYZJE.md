@@ -616,3 +616,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Zgoda na wygenerowanie do 3 propozycji dżingla serwisu informacyjnego do wstawki T−10 (typowo telewizyjny,
   krótkie rytmiczne sygnały / fanfara newsowa, ok. 3–4 s, bez naśladowania realnych stacji). Limit twardy 500 kredytów
   (ok. 0,10 USD). Najlepszą propozycję operator wstawia do T−10 v3, pozostałe zostają do odsłuchu właściciela.
+
+## ECHO-192 (2026-12-07) — T−10: dżingiel v2a
+
+- Odpowiedź właściciela: „E01_M_wstawkaT10_dzingiel_TV_v2a.mp3 a wstawka będzie lepsza.”
+- Do wstawki T−10 idzie dżingiel `E01_M_wstawkaT10_dzingiel_TV_v2a.mp3` (zamiast v2c). Wynik v4, koszt 0,
+  ten sam poziom (−18,8 dB względem pliku), wybrzmienie przed pierwszym słowem; reszta jak v3.
