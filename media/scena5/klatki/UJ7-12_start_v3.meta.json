@@ -1,0 +1,15 @@
+{
+ "prompt": "Using the FIRST image (same room, same light, same Marta, same phone hand and ear) and the second and third images for her face: reframe to a CLOSE-UP from the shoulders up - her head and shoulders fill the frame (the top of her bun near the top edge, the frame cuts just below her shoulders), camera at her eye level, horizontal, static, three-quarter view, she looks to the LEFT of the frame, just past the camera. Her face is in the RIGHT half of the frame. Marta (38, the same woman as in the Marta input images, same face): dark brown hair pinned up in a low loose bun with a few loose strands framing the face, brown eyes, a dark graphite loose zip-up jacket with a stand-up collar over a dark T-shirt, dark straight trousers. Her mouth is CLOSED, lips together. She holds the black smartphone in her RIGHT hand against her RIGHT ear, which is on the LEFT side of her face in the frame (the far side from the camera); the SCREEN faces her cheek: the camera sees only the plain black back and edge of the phone and her fingers, no screen, no home button; her mouth and the near cheek are fully visible. No headset. Background strongly out of focus (shallow depth of field): the single big wall screen with the green map of Poland only at the far LEFT of the frame, a row of large bright windows with warm afternoon light behind her in the centre and on the RIGHT, blurred desks. The desk and monitors are out of frame (if a bit of desk shows at the bottom-left corner, a light beige smartphone lies face down on it). Expression: warm, calm and tender, a faint gentle closed-mouth half-smile, relaxed brows with no crease between them, soft eyes, dry eyes. Mouth closed, lips together, five fingers on each visible hand, no tears, no readable text anywhere. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, the same style as the input images. Present day, afternoon: cool working light of the control room plus warm streaks of afternoon sunlight from the large windows, exactly like the room input image. No text, letters, numbers, logos or captions anywhere: monitors show only soft abstract blurred shapes and curves, phone screens show nothing readable. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ7-12_start_v2.jpg",
+  "../referencje/postacie/MARTA_38_glowny.jpg",
+  "../referencje/postacie/MARTA_38_3_4_lewo.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

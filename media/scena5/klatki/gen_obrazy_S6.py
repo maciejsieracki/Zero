@@ -8,6 +8,7 @@ import base64, json, os, sys, time, urllib.request, urllib.error
 BASE = 'https://ark.ap-southeast.bytepluses.com/api/v3/images/generations'
 MODEL = 'dola-seedream-5-5-261028'
 # runda 1: limit 1,00 USD (wydano 0,60); runda poprawek v2 (ECHO-155): limit 0,60 USD -> lacznie 1,20 USD
+# runda v3 (ECHO-158): 3 klatki (UJ7-04, UJ7-14, UJ7-12) x 0,04 = 0,12 USD; wydano 1,08 -> limit lacznie 1,20 USD (ECHO-158)
 USD_ZA_OBRAZ, LIMIT_USD = 0.04, 1.20
 LOG = 'klatki/S6_koszt_log.json'
 P, M, K = '../referencje/postacie/', '../referencje/miejsca/', 'klatki/'
@@ -252,6 +253,40 @@ J.update({
    'black smartphone lying on the desk FACE DOWN: the camera sees its plain black back with the camera lenses, same place. '
    '2) Give the headset lying on the desk the same thin microphone boom as the headset in the second image. 3) Remove the dark '
    'tilted panel to the left of the left monitor. 4) The door in the wall on the right is a closed GLASS door. ' + NIE + ANIME),
+})
+
+# ===== RUNDA v3 (ECHO-158): OCENA_klatek_S6_runda2.md - tylko UJ7-04, UJ7-14 (z UJ7-04_v3), UJ7-12 =====
+def _v2(f):   # baza v2: po rundzie v3 przeniesiona do odrzucone/
+    return K + 'odrzucone/' + f if os.path.exists(K + 'odrzucone/' + f) else K + f
+J.update({
+ 'UJ7-04_start_v3': ([_v2('UJ7-04_start_v2.jpg')], '1708x960',
+   'Edit the image: top-down view of the front part of the desk, same camera, same light, same warm streak of sunlight. Keep '
+   'EXACTLY as they are: the black smartphone in the centre-right (screen up, screen completely dark), the black headset with '
+   'its thin microphone boom on the LEFT, the light beige smartphone lying face down in the top-left corner, the black mouse '
+   'on the right. Changes: 1) Move the keyboard up so it is almost entirely OUT OF FRAME above the top edge: only a thin strip '
+   'of its plain black plastic casing (the lower rim of the keyboard body) is visible along the TOP edge of the frame; no keys '
+   'are visible at all. If any keycap remains visible it is completely BLANK plain dark grey: blank keycaps, no letters, no '
+   'numbers, no symbols, no logos, no arrows, no printed marks of any kind. 2) Remove the pale grey slab in the top-right '
+   'corner: that corner is now the bare matte grey desk surface, the same as the rest of the desk. No monitors, no hands, no '
+   'people, no desk telephone, no new objects, no text anywhere. ' + ANIME),
+ 'UJ7-14_start_v3': ([K + 'UJ7-04_start_v3.jpg'], '1708x960',
+   'Edit the image: remove ONLY the black smartphone in the centre-right; the desk surface where it lay is now empty, clean '
+   'bare matte grey desk with the same light. Everything else pixel-identical: the keyboard edge at the top, the headset with '
+   'microphone on the left, the beige phone face down in the top-left corner, the mouse, the empty top-right corner. No hands, '
+   'no people, no new objects, no text, no letters. ' + ANIME),
+ 'UJ7-12_start_v3': ([_v2('UJ7-12_start_v2.jpg'), GL, L34], '1708x960',
+   'Using the FIRST image (same room, same light, same Marta, same phone hand and ear) and the second and third images for her '
+   'face: reframe to a CLOSE-UP from the shoulders up - her head and shoulders fill the frame (the top of her bun near the top '
+   'edge, the frame cuts just below her shoulders), camera at her eye level, horizontal, static, three-quarter view, she '
+   'looks to the LEFT of the frame, just past the camera. Her face is in the RIGHT half of the frame. ' + MARTA +
+   'She holds the black smartphone in her RIGHT hand against her RIGHT ear, which is on the LEFT side of her face in the '
+   'frame (the far side from the camera); the SCREEN faces her cheek: the camera sees only the plain black back and edge of '
+   'the phone and her fingers, no screen, no home button; her mouth and the near cheek are fully visible. No headset. '
+   'Background strongly out of focus (shallow depth of field): the single big wall screen with the green map of Poland only at '
+   'the far LEFT of the frame, a row of large bright windows with warm afternoon light behind her in the centre and on the '
+   'RIGHT, blurred desks. The desk and monitors are out of frame (if a bit of desk shows at the bottom-left corner, a light '
+   'beige smartphone lies face down on it). Expression: warm, calm and tender, a faint gentle closed-mouth half-smile, relaxed '
+   'brows with no crease between them, soft eyes, dry eyes. ' + NIE + ANIME),
 })
 
 def wydane():
