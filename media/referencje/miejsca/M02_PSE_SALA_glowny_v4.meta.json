@@ -1,0 +1,20 @@
+{
+ "id": "M02_PSE_SALA_glowny_v4",
+ "kind": "obraz",
+ "temat": "ZERO-E01-REF-001-sala-pse-pelna",
+ "runda": 3,
+ "metoda": "oryginal celu + maska_ludzi * (wzor_v4 - oryginal wzoru); krzeslo Marty z oryginalu celu (pelne krycie); w ROI (suma prostokatow ROI_PROST) piksele wzoru x stosunek swiatla celu (blur 25) do oryginalu wzoru; wzor_v4 = PL_mapa_czerwona_v2 z krzeslami z oryginalu + jedna latka Seedream (siwy mezczyzna na oryginalnym przednim krzesle)",
+ "baza": "M02_PSE_SALA_glowny.jpg",
+ "wzor": [
+  "M02_PSE_SALA_PL_mapa_czerwona.jpg",
+  "M02_PSE_SALA_PL_mapa_czerwona_v2.jpg"
+ ],
+ "edycja": "glowny_wzor_r3_p1.jpg",
+ "prompt_edycji": "Edit this image minimally, keep everything else exactly the same (framing, light, desks, monitors, the glass door, all people). 1) On the LARGE black office chair in the bottom-right foreground, closest to the camera, in front of the desk with papers: a man with short grey hair in a white shirt SITS in this chair, seen from behind, his head and shoulders above its backrest, his hands on the papers on that desk. He stays on that chair, to the right of the empty chair in the middle. 2) The woman with the headset at the desk on the right: she sits on her own chair, her back, hips and legs are complete. 3) The black office chair in the middle of the image (in front of the two monitors of the central desk) stays COMPLETELY EMPTY and fully visible, nobody near it. Nobody standing, no new objects, no text. Same anime style.",
+ "przesuniecie_px": 1,
+ "size": "2560x1440",
+ "file": "M02_PSE_SALA_glowny_v4.jpg",
+ "bytes": 769411,
+ "sha256": "0584d2f8f3010a041796c5460f6be55428c47f0c8271b8cb33523b0acfd42b17",
+ "created_at": "2026-12-07T17:49:46Z"
+}

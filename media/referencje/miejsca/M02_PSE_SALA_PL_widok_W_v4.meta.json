@@ -1,0 +1,30 @@
+{
+ "id": "M02_PSE_SALA_PL_widok_W_v4",
+ "kind": "obraz",
+ "temat": "ZERO-E01-REF-001-sala-pse-pelna",
+ "runda": 3,
+ "metoda": "latka lokalna: cale ROI z edycji (miekka krawedz, bez erozji na krawedzi kadru), dopasowanie koloru; poza ROI piksele bazy",
+ "baza": "M02_PSE_SALA_PL_widok_W_v2.jpg",
+ "edycja": "M02_PSE_SALA_PL_widok_W_latka_p1.jpg",
+ "wycinek_xywh": [
+  1180,
+  480,
+  1280,
+  960
+ ],
+ "roi_w_wycinku": [
+  160,
+  260,
+  1000,
+  960
+ ],
+ "udzial_maski_w_wycinku": 0.4427,
+ "model": "dola-seedream-5-5-261028",
+ "prompt": null,
+ "usage": null,
+ "size": "2560x1440",
+ "file": "M02_PSE_SALA_PL_widok_W_v4.jpg",
+ "bytes": 772879,
+ "sha256": "48e2c2fd3dba696665131fd048f64e207c17df63a23241bdc69fe626bfeb89f6",
+ "created_at": "2026-12-07T17:43:44Z"
+}
