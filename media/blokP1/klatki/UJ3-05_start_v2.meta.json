@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY that corridor, camera, framing, light, ceiling lamps, floor and the FOUR doors in the same places; nobody in the corridor. Every office door in the corridor is the SAME simple single wooden door: dark brown wood, ONE small rectangular FROSTED GLASS window in the UPPER part of the leaf (like the office door seen from inside in the third image), hinges on the LEFT edge, a dark metal lever handle on the RIGHT edge at hip height. NO cork board, NO notice board, NO papers, NO stickers, NO signs, NO name plates on any door or on the wall next to the doors. The second image shows the wood colour and the handle; the third image shows the frosted glass window as seen from inside. EXACTLY ZERO people. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-05_klatka0_stara.jpg",
+  "klatki/UJ3-06-07_start_v2.jpg",
+  "klatki/UJ3-19_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

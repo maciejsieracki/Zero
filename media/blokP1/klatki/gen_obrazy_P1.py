@@ -140,6 +140,28 @@ J = {
    'the camera and her LEFT arm is on the FAR side of her body. Her near (RIGHT) hand must now be EMPTY, hanging relaxed down '
    'along her thigh. The folded map is held in her FAR (LEFT) hand, the left arm also hanging down, the folded map partly '
    'visible just in front of her far thigh, partly hidden behind her body. Only ONE map. EXACTLY TWO people, each once. ' + ANIME),
+    # ECHO-142: drzwi na korytarzu = drzwi z matowa szybka (jak od srodka), bez tablicy korkowej i naklejek, klamka po prawej
+    'UJ3-05_start_v2': (['klatki/'], ['klatki/UJ3-05_klatka0_stara.jpg', 'klatki/UJ3-06-07_start_v2.jpg', 'klatki/UJ3-19_start_v2.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY that corridor, camera, framing, light, ceiling lamps, floor and the FOUR doors in the '
+   'same places; nobody in the corridor. ' + 'Every office door in the corridor is the SAME simple single wooden door: dark brown wood, ONE small rectangular FROSTED GLASS window in the UPPER part of the leaf (like the office door seen from inside in the third image), hinges on the LEFT edge, a dark metal lever handle on the RIGHT edge at hip height. NO cork board, NO notice board, NO papers, NO stickers, NO signs, NO name plates on any door or on the wall next to the doors. ' + 'The second image shows the wood colour and the handle; the third image '
+   'shows the frosted glass window as seen from inside. EXACTLY ZERO people. ' + ANIME),
+    'UJ3-05_koniec_v2': (['klatki/'], ['klatki/UJ3-05_start_v2.jpg', 'klatki/UJ3-05_koniec_stary.jpg', 'referencje/VERA_P1_24_plecak.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY that corridor, camera, framing, light and the FOUR identical doors with frosted glass '
+   'windows, handles on the RIGHT, no boards, no papers, no stickers. Add ONE person: Vera, dressed exactly as in the second '
+   'and third image (long light blonde hair, olive-grey sweater, dark trousers, flat dark shoes, LARGE dark navy backpack on '
+   'both shoulders). She stands with her BACK to the camera directly in front of the LAST door on the RIGHT (the fourth '
+   'door), close to it, her feet on the floor; she has just knocked: her RIGHT hand is lowered, her LEFT hand holds the '
+   'FOLDED paper map hanging down at her thigh. The door is closed. EXACTLY ONE person. ' + ANIME),
+    'UJ3-06-07_start_v3': (['klatki/'], ['klatki/UJ3-06-07_start_v2.jpg', 'klatki/UJ3-05_start_v2.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY everything - camera, framing, wall, light, door frame, the closed wooden door leaf, '
+   'its hinges on the LEFT and the lever handle on the RIGHT. ONE change only: add ONE small rectangular FROSTED GLASS '
+   'window in the UPPER part of the door leaf, the same as on the doors in the second image (matte, translucent, light '
+   'grey, no text, nothing visible through it). No board, no papers, no stickers. ' + ANIME),
+    'UJ3-04_start_v2': (['klatki/'], ['klatki/UJ3-04_klatka0_stara.jpg', 'klatki/UJ3-05_start_v2.jpg'], '1708x960',
+   'Edit the first image: keep EXACTLY Vera, her face, hair, sweater, backpack, the unfolded map in her hands, the camera, '
+   'framing and light. Change ONLY the doors in the background behind her: they must look like the doors in the second '
+   'image - plain dark brown wooden doors, each with ONE small frosted glass window in the upper part and the lever handle '
+   'on the RIGHT edge. REMOVE the cork board and all papers and stickers from the door. EXACTLY ONE person. ' + ANIME),
     # ECHO-139: krzeslo goscia = drewniany fotelik Z PODLOKIETNIKAMI jak w UJ3-18
     'UJ3-19_start_v2': (['klatki/'], ['klatki/UJ3-19_start.jpg', 'klatki/UJ3-18_start_v4.jpg'], '1708x960',
    'Edit the first image: keep EXACTLY that office, camera, framing, light, desk, Dabrowski sitting behind the desk and Vera '

@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY that corridor, camera, framing, light and the FOUR identical doors with frosted glass windows, handles on the RIGHT, no boards, no papers, no stickers. Add ONE person: Vera, dressed exactly as in the second and third image (long light blonde hair, olive-grey sweater, dark trousers, flat dark shoes, LARGE dark navy backpack on both shoulders). She stands with her BACK to the camera directly in front of the LAST door on the RIGHT (the fourth door), close to it, her feet on the floor; she has just knocked: her RIGHT hand is lowered, her LEFT hand holds the FOLDED paper map hanging down at her thigh. The door is closed. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-05_start_v2.jpg",
+  "klatki/UJ3-05_koniec_stary.jpg",
+  "referencje/VERA_P1_24_plecak.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

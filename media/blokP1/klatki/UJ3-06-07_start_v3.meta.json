@@ -1,0 +1,14 @@
+{
+ "prompt": "Edit the first image: keep EXACTLY everything - camera, framing, wall, light, door frame, the closed wooden door leaf, its hinges on the LEFT and the lever handle on the RIGHT. ONE change only: add ONE small rectangular FROSTED GLASS window in the UPPER part of the door leaf, the same as on the doors in the second image (matte, translucent, light grey, no text, nothing visible through it). No board, no papers, no stickers. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-06-07_start_v2.jpg",
+  "klatki/UJ3-05_start_v2.jpg"
+ ],
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
