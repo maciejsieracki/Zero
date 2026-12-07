@@ -1,0 +1,534 @@
+{
+ "opis": "Kontrola czasow kwestii sceny 6 (ETAP 0, ECHO-180); prog -35 dBFS RMS 10 ms na kwestii przetworzonej jak w miksie; polozenie z korelacji z S6_audio_podglad_v2.mp3",
+ "prog_dbfs": -35.0,
+ "ramka_s": 0.01,
+ "kwestie": [
+  {
+   "id": "E01-S05-001",
+   "postac": "MARCIN",
+   "ujecie": "UJ7-02",
+   "tekst": "Izolacja wygląda na R-17 jak myśleliśmy. Mogę naprawić ale potrzebuję zgody na odłączenie czasowe.",
+   "plik": "085_1795800180_QBrx0BLJ7UoB64g0G1Pe.mp3",
+   "wyciecie_s": 0.0,
+   "start_pliku_w_miksie_zmierzony_s": 5.4,
+   "start_pliku_json_s": 5.4,
+   "korelacja": 0.992,
+   "mowa_w_pliku_s": [
+    0.11,
+    6.88
+   ],
+   "szczyt_dbfs": -19.4,
+   "mowa_S_zmierzona": [
+    5.51,
+    12.28
+   ],
+   "mowa_K_zmierzona": [
+    1.51,
+    8.28
+   ],
+   "okno_karty_K": [
+    1.5,
+    8.36
+   ],
+   "okno_karty_S": [
+    5.5,
+    12.36
+   ],
+   "json_mowa_S": [
+    5.5,
+    12.36
+   ],
+   "roznica_start_ms": 10,
+   "roznica_koniec_ms": -80,
+   "segmenty_K": [
+    [
+     1.51,
+     3.5
+    ],
+    [
+     3.7,
+     4.26
+    ],
+    [
+     4.98,
+     8.28
+    ]
+   ],
+   "wycinek_K": [
+    0.0,
+    8.9
+   ],
+   "dlugosc_klipu_s": 12,
+   "ok_40ms": false,
+   "mowa_w_wycinku": true
+  },
+  {
+   "id": "E01-S05-002",
+   "postac": "MARTA",
+   "ujecie": "UJ7-03",
+   "tekst": "Daj mi pół godziny. Sprawdzę obciążenie na odcinku.",
+   "plik": "094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3",
+   "wyciecie_s": 0.0,
+   "start_pliku_w_miksie_zmierzony_s": 13.34,
+   "start_pliku_json_s": 13.34,
+   "korelacja": 0.998,
+   "mowa_w_pliku_s": [
+    0.06,
+    2.88
+   ],
+   "szczyt_dbfs": -14.2,
+   "mowa_S_zmierzona": [
+    13.4,
+    16.22
+   ],
+   "mowa_K_zmierzona": [
+    1.5,
+    4.32
+   ],
+   "okno_karty_K": [
+    1.5,
+    4.46
+   ],
+   "okno_karty_S": [
+    13.4,
+    16.36
+   ],
+   "json_mowa_S": [
+    13.4,
+    16.36
+   ],
+   "roznica_start_ms": 0,
+   "roznica_koniec_ms": -140,
+   "segmenty_K": [
+    [
+     1.5,
+     2.37
+    ],
+    [
+     3.08,
+     4.1
+    ],
+    [
+     4.28,
+     4.32
+    ]
+   ],
+   "wycinek_K": [
+    1.0,
+    9.0
+   ],
+   "dlugosc_klipu_s": 9,
+   "ok_40ms": false,
+   "mowa_w_wycinku": true
+  },
+  {
+   "id": "E01-S05-003",
+   "postac": "MARTA",
+   "ujecie": "UJ7-05",
+   "tekst": "Hej. Co tam?",
+   "plik": "089_1795800187_ALav1qmrEMc9xwPdiETi.mp3",
+   "wyciecie_s": 0.0,
+   "start_pliku_w_miksie_zmierzony_s": 25.78,
+   "start_pliku_json_s": 25.78,
+   "korelacja": 0.999,
+   "mowa_w_pliku_s": [
+    0.12,
+    1.81
+   ],
+   "szczyt_dbfs": -15.8,
+   "mowa_S_zmierzona": [
+    25.9,
+    27.59
+   ],
+   "mowa_K_zmierzona": [
+    1.5,
+    3.19
+   ],
+   "okno_karty_K": [
+    1.5,
+    3.24
+   ],
+   "okno_karty_S": [
+    25.9,
+    27.64
+   ],
+   "json_mowa_S": [
+    25.9,
+    27.64
+   ],
+   "roznica_start_ms": 0,
+   "roznica_koniec_ms": -50,
+   "segmenty_K": [
+    [
+     1.5,
+     2.18
+    ],
+    [
+     2.7,
+     3.19
+    ]
+   ],
+   "wycinek_K": [
+    0.5,
+    3.9
+   ],
+   "dlugosc_klipu_s": 5,
+   "ok_40ms": false,
+   "mowa_w_wycinku": true
+  },
+  {
+   "id": "E01-S05-004",
+   "postac": "KAROLINA",
+   "ujecie": "UJ7-06",
+   "tekst": "Mamo, byliśmy z Michałem na tej wystawie o której mówiłam.",
+   "plik": "091_1795800193_B6YCwMNVFJy3ntNMuodw.mp3",
+   "wyciecie_s": 0.0,
+   "start_pliku_w_miksie_zmierzony_s": 28.58,
+   "start_pliku_json_s": 28.58,
+   "korelacja": 0.991,
+   "mowa_w_pliku_s": [
+    0.19,
+    3.16
+   ],
+   "szczyt_dbfs": -19.0,
+   "mowa_S_zmierzona": [
+    28.77,
+    31.74
+   ],
+   "mowa_K_zmierzona": [
+    1.57,
+    4.54
+   ],
+   "okno_karty_K": [
+    1.5,
+    4.7
+   ],
+   "okno_karty_S": [
+    28.7,
+    31.9
+   ],
+   "json_mowa_S": [
+    28.7,
+    31.9
+   ],
+   "roznica_start_ms": 70,
+   "roznica_koniec_ms": -160,
+   "segmenty_K": [
+    [
+     1.57,
+     2.02
+    ],
+    [
+     2.21,
+     3.37
+    ],
+    [
+     3.54,
+     4.11
+    ],
+    [
+     4.46,
+     4.54
+    ]
+   ],
+   "wycinek_K": [
+    1.1,
+    5.5
+   ],
+   "dlugosc_klipu_s": 7,
+   "ok_40ms": false,
+   "mowa_w_wycinku": true
+  },
+  {
+   "id": "E01-S05-005",
+   "postac": "MARTA",
+   "ujecie": "UJ7-07",
+   "tekst": "Tej w Zachęcie?",
+   "plik": "079_1795800169_DUj0AFdoXlBRDl2S1HU8.mp3",
+   "wyciecie_s": 0.0,
+   "start_pliku_w_miksie_zmierzony_s": 33.04,
+   "start_pliku_json_s": 33.04,
+   "korelacja": 0.999,
+   "mowa_w_pliku_s": [
+    0.07,
+    1.22
+   ],
+   "szczyt_dbfs": -17.7,
+   "mowa_S_zmierzona": [
+    33.11,
+    34.26
+   ],
+   "mowa_K_zmierzona": [
+    1.51,
+    2.66
+   ],
+   "okno_karty_K": [
+    1.5,
+    2.68
+   ],
+   "okno_karty_S": [
+    33.1,
+    34.28
+   ],
+   "json_mowa_S": [
+    33.1,
+    34.28
+   ],
+   "roznica_start_ms": 10,
+   "roznica_koniec_ms": -20,
+   "segmenty_K": [
+    [
+     1.51,
+     2.66
+    ]
+   ],
+   "wycinek_K": [
+    1.1,
+    3.3
+   ],
+   "dlugosc_klipu_s": 5,
+   "ok_40ms": true,
+   "mowa_w_wycinku": true
+  },
+  {
+   "id": "E01-S05-006",
+   "postac": "KAROLINA",
+   "ujecie": "UJ7-08",
+   "tekst": "Tak. I jest jeden obraz, ten wielki z wodospadem, i Michał powiedział, że mu przypomina tatę.",
+   "plik": "081_1795800170_sxfHPfG3njPSF8gdpicQ.mp3",
+   "wyciecie_s": 0.0,
+   "start_pliku_w_miksie_zmierzony_s": 35.26,
+   "start_pliku_json_s": 35.26,
+   "korelacja": 0.998,
+   "mowa_w_pliku_s": [
+    0.04,
+    5.92
+   ],
+   "szczyt_dbfs": -14.2,
+   "mowa_S_zmierzona": [
+    35.3,
+    41.18
+   ],
+   "mowa_K_zmierzona": [
+    1.5,
+    7.38
+   ],
+   "okno_karty_K": [
+    1.5,
+    7.44
+   ],
+   "okno_karty_S": [
+    35.3,
+    41.24
+   ],
+   "json_mowa_S": [
+    35.3,
+    41.24
+   ],
+   "roznica_start_ms": 0,
+   "roznica_koniec_ms": -60,
+   "segmenty_K": [
+    [
+     1.5,
+     2.06
+    ],
+    [
+     2.29,
+     3.26
+    ],
+    [
+     3.52,
+     4.94
+    ],
+    [
+     5.41,
+     7.38
+    ]
+   ],
+   "wycinek_K": [
+    1.1,
+    8.0
+   ],
+   "dlugosc_klipu_s": 10,
+   "ok_40ms": false,
+   "mowa_w_wycinku": true
+  },
+  {
+   "id": "E01-S05-007",
+   "postac": "MARTA",
+   "ujecie": "UJ7-09/10",
+   "tekst": "I co? Przypomina?",
+   "plik": "093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3",
+   "wyciecie_s": 0.0,
+   "start_pliku_w_miksie_zmierzony_s": 45.22,
+   "start_pliku_json_s": 45.22,
+   "korelacja": 0.997,
+   "mowa_w_pliku_s": [
+    0.08,
+    1.74
+   ],
+   "szczyt_dbfs": -16.2,
+   "mowa_S_zmierzona": [
+    45.3,
+    46.96
+   ],
+   "mowa_K_zmierzona": [
+    4.5,
+    6.16
+   ],
+   "okno_karty_K": [
+    4.5,
+    6.22
+   ],
+   "okno_karty_S": [
+    45.3,
+    47.02
+   ],
+   "json_mowa_S": [
+    45.3,
+    47.02
+   ],
+   "roznica_start_ms": 0,
+   "roznica_koniec_ms": -60,
+   "segmenty_K": [
+    [
+     4.5,
+     4.91
+    ],
+    [
+     5.48,
+     6.16
+    ]
+   ],
+   "wycinek_K": [
+    1.0,
+    6.8
+   ],
+   "dlugosc_klipu_s": 8,
+   "ok_40ms": false,
+   "mowa_w_wycinku": true
+  },
+  {
+   "id": "E01-S05-008",
+   "postac": "KAROLINA",
+   "ujecie": "UJ7-11",
+   "tekst": "Nie wiem. Może trochę. Mamo -- wszystko dobrze?",
+   "plik": "092_1795800193_u4glfqDuN9gkcoGVnWwf.mp3",
+   "wyciecie_s": 0.46,
+   "start_pliku_w_miksie_zmierzony_s": 48.0,
+   "start_pliku_json_s": 48.0,
+   "korelacja": 0.992,
+   "mowa_w_pliku_s": [
+    0.01,
+    4.24
+   ],
+   "szczyt_dbfs": -15.8,
+   "mowa_S_zmierzona": [
+    48.01,
+    52.24
+   ],
+   "mowa_K_zmierzona": [
+    1.51,
+    5.74
+   ],
+   "okno_karty_K": [
+    1.5,
+    5.76
+   ],
+   "okno_karty_S": [
+    48.0,
+    52.26
+   ],
+   "json_mowa_S": [
+    48.0,
+    52.26
+   ],
+   "roznica_start_ms": 10,
+   "roznica_koniec_ms": -20,
+   "segmenty_K": [
+    [
+     1.51,
+     1.98
+    ],
+    [
+     2.59,
+     3.5
+    ],
+    [
+     4.35,
+     4.77
+    ],
+    [
+     5.03,
+     5.74
+    ]
+   ],
+   "wycinek_K": [
+    1.1,
+    6.3
+   ],
+   "dlugosc_klipu_s": 9,
+   "ok_40ms": true,
+   "mowa_w_wycinku": true
+  },
+  {
+   "id": "E01-S05-009",
+   "postac": "MARTA",
+   "ujecie": "UJ7-12",
+   "tekst": "Tak. Idź oglądać wystawę. Dobranoc kochanie.",
+   "plik": "084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3",
+   "wyciecie_s": 0.0,
+   "start_pliku_w_miksie_zmierzony_s": 53.14,
+   "start_pliku_json_s": 53.14,
+   "korelacja": 0.998,
+   "mowa_w_pliku_s": [
+    0.07,
+    4.04
+   ],
+   "szczyt_dbfs": -14.5,
+   "mowa_S_zmierzona": [
+    53.21,
+    57.18
+   ],
+   "mowa_K_zmierzona": [
+    1.51,
+    5.48
+   ],
+   "okno_karty_K": [
+    1.5,
+    5.5
+   ],
+   "okno_karty_S": [
+    53.2,
+    57.2
+   ],
+   "json_mowa_S": [
+    53.2,
+    57.2
+   ],
+   "roznica_start_ms": 10,
+   "roznica_koniec_ms": -20,
+   "segmenty_K": [
+    [
+     1.51,
+     2.04
+    ],
+    [
+     2.44,
+     3.69
+    ],
+    [
+     4.44,
+     5.48
+    ]
+   ],
+   "wycinek_K": [
+    1.1,
+    9.0
+   ],
+   "dlugosc_klipu_s": 9,
+   "ok_40ms": true,
+   "mowa_w_wycinku": true
+  }
+ ]
+}
