@@ -1,0 +1,30 @@
+{
+ "id": "M02_PSE_SALA_wariant_swiatla_v3",
+ "kind": "obraz",
+ "temat": "ZERO-E01-REF-001-sala-pse-pelna",
+ "runda": 2,
+ "decyzja": [
+  "ECHO-175",
+  "ECHO-177"
+ ],
+ "metoda": "kompozycja lokalna bez API: osoby z wzoru PL_mapa_czerwona_v2 (maska roznicy v2-oryginal), swiatlo z oryginalu docelowego, poza maska oryginal",
+ "wzor": [
+  "M02_PSE_SALA_PL_mapa_czerwona.jpg",
+  "M02_PSE_SALA_PL_mapa_czerwona_v2.jpg"
+ ],
+ "baza": "M02_PSE_SALA_wariant_swiatla.jpg",
+ "parametry": {
+  "przesuniecie_px": 0,
+  "Y0": 740,
+  "prog": 22,
+  "poszerzenie": 31,
+  "miekkosc": 9,
+  "swiatlo_blur": 40
+ },
+ "size": "2560x1440",
+ "file": "M02_PSE_SALA_wariant_swiatla_v3.jpg",
+ "bytes": 704060,
+ "sha256": "5c118006dd5e5c7b9c2e41c2da2dc096006490cf2a8159d20b2946cb688e49f5",
+ "usd": 0.0,
+ "created_at": "2026-12-07T17:30:44Z"
+}

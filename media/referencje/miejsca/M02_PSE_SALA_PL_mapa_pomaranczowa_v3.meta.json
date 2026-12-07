@@ -1,0 +1,30 @@
+{
+ "id": "M02_PSE_SALA_PL_mapa_pomaranczowa_v3",
+ "kind": "obraz",
+ "temat": "ZERO-E01-REF-001-sala-pse-pelna",
+ "runda": 2,
+ "decyzja": [
+  "ECHO-175",
+  "ECHO-177"
+ ],
+ "metoda": "kompozycja lokalna bez API: osoby z wzoru PL_mapa_czerwona_v2 (maska roznicy v2-oryginal), swiatlo z oryginalu docelowego, poza maska oryginal",
+ "wzor": [
+  "M02_PSE_SALA_PL_mapa_czerwona.jpg",
+  "M02_PSE_SALA_PL_mapa_czerwona_v2.jpg"
+ ],
+ "baza": "M02_PSE_SALA_PL_mapa_pomaranczowa.jpg",
+ "parametry": {
+  "przesuniecie_px": 0,
+  "Y0": 740,
+  "prog": 22,
+  "poszerzenie": 31,
+  "miekkosc": 9,
+  "swiatlo_blur": 40
+ },
+ "size": "2560x1440",
+ "file": "M02_PSE_SALA_PL_mapa_pomaranczowa_v3.jpg",
+ "bytes": 711747,
+ "sha256": "da2463bbe811b27796d7498215fb5e9a30a3857265f86e140a13e1a623026b59",
+ "usd": 0.0,
+ "created_at": "2026-12-07T17:30:43Z"
+}

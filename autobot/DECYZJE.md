@@ -483,3 +483,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   nowy limit 1,00 USD.
 - Q21 = A: dwie dłuższe przerwy w scenie 5 (pierwsza odpowiedź studentki, milczenie po otwarciu drzwi) zostają
   jak w oryginale — zgodne z ECHO-176.
+
+## ECHO-178 (2026-12-07) — Scena 4: od ujęcia w sali pacjenta muzyka szpitalna
+
+- Cytat: „po wejściu Agi do pomieszczenia […] jest ujęcie z wewnątrz pokoju pacjenta, musimy zmienić muzykę na
+  bardziej dostosowaną do szpitalnych warunków. A nie taką wesołą jak spotkanie na korytarzu z mężem.”
+- Decyzja: scena 4 ma dwie części muzyczne — korytarz (spotkanie z mężem) zostaje z ciepłym TM-01; od pierwszego
+  ujęcia z wnętrza sali pacjenta nowa, stonowana muzyka szpitalna (bez wesołego charakteru), przejście na cięciu.
+- Zgoda na generowanie wynikająca z polecenia: limit 1 200 kredytów ElevenLabs. Miks 50/30/50 (ECHO-173).
