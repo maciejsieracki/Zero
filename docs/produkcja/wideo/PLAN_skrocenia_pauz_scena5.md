@@ -348,3 +348,25 @@ Tabele klatek przy zmianach:
   `S5_v6_kontrola.json`, `S5_v6_usta_porownanie.mp4` (001, 005, 013: v5, potem v6; wstawka ust w powiększeniu);
   muzyka 50/30/50 `media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v7.mp4` (rampa w górę od końca 013: 95,475 s;
   doklejka od 95,75 s; różnica 50→30: 4,4 dB LUFS, 4,34/4,46 dB odczyt; dialog 0 próbek przesunięcia).
+
+## Runda 6 — 005 rozłożona względem ruchu ust (v7, ECHO-183)
+
+Zmieniona tylko kwestia 005. Obraz i pozostałe kwestie są jak w v6. Ruch ust Very w UJ3-08: 35,79–36,13 / 36,50–40,38 /
+40,87–43,13 s. Cięcia pliku są tylko w ciszy (0,83 / 5,67 / 7,00 s), bez time-stretchu.
+
+| Fraza | Odcinek ust | Mowa [s] | Δ startu [s] | Δ końca [s] |
+|---|---|---|---|---|
+| Tak. | 35,79–36,13 | 35,50–35,72 | −0,29 | −0,40 |
+| Przyjechałam na — stypendium doktoranckie. | 36,50–40,38 | 36,29–39,01 | −0,21 | — |
+| Departament wirusologii. | 36,50–40,38 | 39,44–40,87 | — | +0,49 |
+| fraza 4 | 40,87–43,13 | 41,64–42,37 | +0,77 | — |
+| fraza 5 | 40,87–43,13 | 43,28–44,85 | — | +1,72 |
+| **całość** | 35,79–43,13 | 35,50–44,85 | **−0,29** | **+1,72** |
+
+- Równego podziału (−0,6 / +0,6 s) nie da się zrobić:
+  - Początek: 004 kończy się 35,38 s (−45 dB), więc 005 nie może zacząć się wcześniej niż 35,49 s (0,11 s ciszy).
+  - Koniec: ostatnia fraza została tam, gdzie w v5/v6. Wcześniejszy koniec wydłużyłby L5 ponad 1,0 s (R1).
+- 005 kończy się przed cięciem UJ3-08 (45,21 s), więc głos Very nie przechodzi na następne ujęcie.
+- Luki: L4 0,18 s (−35 dB) / 0,12 s (−45 dB); L5 bez zmian względem v6.
+- Pliki: `E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4`, `zloz_S5_v7.py`, `S5_os_v7.json`, `S5_v7_kontrola.json`.
+- Muzyka 50/30/50: `E01_SCENA05_z_muzyka_podglad_v8.mp4`. Różnica wynosi 4,34 i 4,46 dB, dialog bez przesunięcia.

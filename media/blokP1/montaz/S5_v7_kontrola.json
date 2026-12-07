@@ -1,0 +1,128 @@
+{
+ "opis": "Scena 5 v7 (runda 6, ECHO-183): zmieniona tylko 005; obraz = v4/v5/v6 (md5 klatek 0554df8bc69281d5d635425c9def5915); pozostale zdarzenia osi identyczne z v6",
+ "usta_005_odcinki_s": {
+  "A": [
+   35.79,
+   36.125
+  ],
+  "B": [
+   36.5,
+   40.375
+  ],
+  "C": [
+   40.875,
+   43.125
+  ]
+ },
+ "usta_metoda": "jak S5_v6_kontrola.json (005: ciemne piksele >= 13, sprawdzone na arkuszach x4)",
+ "mowa_005": {
+  "start_s": 35.5,
+  "koniec_s": 44.848,
+  "prog_dB": -35
+ },
+ "nadmiar_005_s": {
+  "start_mowy_minus_start_ust": -0.29,
+  "koniec_mowy_minus_koniec_ust": 1.723
+ },
+ "frazy": [
+  {
+   "fraza": "Tak.",
+   "odcinek_ust": "A",
+   "od_s": 35.5,
+   "do_s": 35.72,
+   "delta_startu_s": -0.29,
+   "delta_konca_s": -0.405
+  },
+  {
+   "fraza": "Przyjechalam na -- stypendium doktoranckie.",
+   "odcinek_ust": "B",
+   "od_s": 36.288,
+   "do_s": 39.008,
+   "delta_startu_s": -0.212,
+   "delta_konca_s": -1.367
+  },
+  {
+   "fraza": "Departament wirusologii.",
+   "odcinek_ust": "B",
+   "od_s": 39.438,
+   "do_s": 40.868,
+   "delta_startu_s": 2.938,
+   "delta_konca_s": 0.493
+  },
+  {
+   "fraza": "fraza 4",
+   "odcinek_ust": "C",
+   "od_s": 41.643,
+   "do_s": 42.373,
+   "delta_startu_s": 0.768,
+   "delta_konca_s": -0.752
+  },
+  {
+   "fraza": "fraza 5 (ostatnia)",
+   "odcinek_ust": "C",
+   "od_s": 43.278,
+   "do_s": 44.848,
+   "delta_startu_s": 2.403,
+   "delta_konca_s": 1.723
+  }
+ ],
+ "ograniczenia": {
+  "start": "004 konczy sie 35,377 s (-45 dB); 005 od 35,49 s (-45 dB) = 0,11 s ciszy; wczesniej nie mozna",
+  "koniec": "ostatnia fraza na miejscu z v5/v6: wczesniejszy koniec wydluzylby L5 ponad 1,0 s (006 od 45,74 s przy -45 dB / 45,87 s przy -35 dB); 005 konczy sie przed cieciem UJ3-08 (45,21 s), wiec nie przechodzi na UJ3-09",
+  "oddech": "Przyjechalam... nie moze zaczac sie wczesniej niz 0,12 s po oddechu po Tak. (36,17 s)"
+ },
+ "luki": {
+  "L4_004_005": {
+   "m35": 0.183,
+   "m45": 0.123
+  },
+  "L5_005_006": {
+   "m35": 1.024,
+   "m45": 0.884,
+   "uwaga": "bez zmian wzgledem v5/v6 (w planie, pomiar korelacja: 0,904 s)"
+  }
+ },
+ "muzyka": {
+  "plik": "media/muzyka/E01/podglad/E01_SCENA05_z_muzyka_podglad_v8.mp4",
+  "obwiednia": {
+   "pelna_dB_wzgledem_pliku_muzyki": null,
+   "srodek_dB": -23.16,
+   "fade_in_s": [
+    0,
+    2.0
+   ],
+   "rampa_w_dol_s": [
+    5.505,
+    6.005
+   ],
+   "rampa_w_gore_s": [
+    95.475,
+    95.975
+   ],
+   "fade_out_s": [
+    106.843,
+    108.843
+   ],
+   "doklejka": {
+    "zrodlo_od_s": 1.0,
+    "scena_od_s": 95.75,
+    "dlugosc_s": 13.09,
+    "opis": "fragment tego samego utworu sumowany z wybrzmieniem oryginalu; zaczyna sie od ciszy przed fraza"
+   },
+   "poziom_50proc_dB_wzgledem_pliku_muzyki": -18.72
+  },
+  "roznica_odczytana_dB": {
+   "przed_minus_srodek": 4.34,
+   "po_minus_srodek": 4.46
+  },
+  "dialog": {
+   "przesuniecie_probek": 0,
+   "przesuniecie_ms": 0.0,
+   "korelacja": 0.9896,
+   "okno_s": [
+    6.005,
+    95.475
+   ]
+  }
+ }
+}
