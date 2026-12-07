@@ -1,0 +1,15 @@
+{
+ "prompt": "Medium shot (from the waist up) of a TV news anchor at her desk, camera straight on, eye level, static, like a broadcast news frame; she is centred in the frame with free space above her head. The news anchor (35-40, the same woman as in the anchor input images, same face): shoulder-length layered auburn brown hair, green-brown eyes, a dark chocolate-brown blouse, small earrings, light natural make-up, calm professional face, mouth closed. She sits behind the desk, forearms on the desk top, hands resting on a few sheets of paper, looking straight into the camera. Behind her the blue abstract video wall of the studio, slightly out of focus. The same TV news studio as in the studio input images: large blue abstract video wall behind, a white-topped navy blue anchor desk, dark studio floor, soft light from studio lamps above. EXACTLY ONE person. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Present day, cool professional studio light. No text, letters, numbers, logos or captions anywhere, the background wall shows only abstract blue shapes. ",
+ "size": "1708x960",
+ "inputs": [
+  "../referencje/postacie/PREZENTERKA_35_40_glowny.jpg",
+  "../referencje/postacie/PREZENTERKA_35_40_3_4_prawo.jpg",
+  "../referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_N.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}
