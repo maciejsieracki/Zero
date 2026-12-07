@@ -69,6 +69,15 @@ J = {
    'of focus. ' + DAB + 'He stands IN the doorway facing the camera, seen from the waist up, eyebrows slightly raised; his '
    'RIGHT hand rests on the inner handle of the open door leaf (on the right), his LEFT hand holds a white coffee mug at chest '
    'height. EXACTLY ONE person. Nobody in the corridor. ' + ANIME),
+ 'UJ3-06-07_koniec_v2': (['klatki/'], ['klatki/UJ3-06-07_start.jpg', P + 'DABROWSKI_P1_30_glowny.jpg', 'referencje/M04_gabinet_K1_od_drzwi.jpg'], '1708x960',
+   'Edit the FIRST image: keep EXACTLY the same camera, framing, corridor wall and the SAME door frame with EXACTLY the same '
+   'width and position. Change: the single wooden door (hinges on its RIGHT edge) is now OPEN INTO the office at about 85 '
+   'degrees: the leaf is seen almost EDGE-ON as a NARROW dark-wood strip just inside the room behind the RIGHT side of the '
+   'door frame, close to the inner wall. NO wide door panel inside the doorway, NO second door, NO second leaf, NO second '
+   'handle, NO second door frame anywhere; the doorway is NOT wider than in the first image. Through the open doorway: the '
+   'office of the third image out of focus (window straight ahead, bookshelves on the right). ' + DAB + 'He stands in the '
+   'middle of the doorway facing the camera, seen from the waist up, eyebrows slightly raised, a white coffee mug in his '
+   'LEFT hand at chest height, his RIGHT arm relaxed down. EXACTLY ONE person. Nobody in the corridor. ' + ANIME),
  'M04_gabinet_z_boku': (['referencje/'], ['referencje/M04_gabinet_wolna_droga.jpg', M + 'M04_UW_GABINET_DABROWSKIEGO_widok_W.jpg'], '1708x960',
    'The SAME office as in the input images, a new camera position: the camera stands at the bookshelf wall and looks across the '
    'room towards the blackboard wall, at chest height, static. The wooden desk stands in the middle of the frame seen from its '

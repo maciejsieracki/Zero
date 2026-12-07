@@ -28,6 +28,21 @@ VERA_NB = VERA.replace('a LARGE dark backpack on BOTH shoulders. ', '')
 ROOM = ('The office: window on the far wall, the desk in front of it, the green swivel chair behind the desk with ONLY '
         'the window behind it, the small wooden guest chair at the front of the desk on the door side, blackboard and '
         'bookshelves on the side walls; the door stays where it is. ')
+
+def drzwi_blok(zawias, klamka, kierunek, kto_reka, czas, koniec):
+    """ECHO-137 / INSTRUKCJA §19: pelny opis otwierania drzwi + lista zakazow."""
+    return (f'DOOR RULES (very important): there is exactly ONE single swing door in ONE door frame, with ONE leaf and ONE '
+            f'lever handle. The hinges are on the {zawias} edge of the door, the handle on the {klamka} edge. The door opens '
+            f'{kierunek}. The doorway keeps EXACTLY the same width, height and position for the whole clip and the camera '
+            f'does not move. HOW IT OPENS: {kto_reka}; the rigid leaf ROTATES on its hinges around the vertical line of its '
+            f'{zawias} edge like a real swing door: first a narrow gap appears on the {klamka} side, the gap grows, and the '
+            f'visible width of the leaf gets NARROWER as it turns (perspective), until {koniec}. Timing: {czas}. '
+            'FORBIDDEN: the door does NOT slide sideways (it is not a sliding door), does not fold, does not split into two '
+            'leaves; there is NO second door, NO second leaf, NO second handle and NO second door frame anywhere in the frame '
+            'or in the room behind; the doorway does NOT get wider and does NOT become a double door; the door frame and the '
+            'wall do not move; the leaf never passes through the wall, the frame or a person, is never transparent, never '
+            'disappears and never appears from nowhere; the hinges never change side; the handle never changes side or jumps; '
+            'the framing never widens. ')
 clips = [
  {'id': 'UJ3-01', 'duration_s': 4, 'images': [P + 'VERA_P1_24_tyl.jpg', M + 'M03_UW_KORYTARZ_WYDZIALU_glowny.jpg'],
   'body': 'Wide shot of the corridor, camera low at eye height, looking along the corridor; the camera slowly travels '
@@ -197,14 +212,11 @@ clips = [
   'background - behind him ONLY the window, out of focus, no bookshelves - for the whole clip. ' + STATIC + DAB +
   'Second by second: 0-1.5 s he looks slightly to the LEFT. 1.5-2.5 s he nods once, slowly. 2.5-4.0 s interest in his '
   'face, not judgement. His mouth stays closed for the whole clip; nobody speaks. ' + PHYS + 'EXACTLY ONE person: Dabrowski.'},
- {'id': 'UJ3-06-07_v2', 'duration_s': 10, 'speaks': True, 'first_frame': K + 'UJ3-06-07_start.jpg', 'last_frame': K + 'UJ3-06-07_koniec.jpg',
+ {'id': 'UJ3-06-07_v2', 'duration_s': 10, 'speaks': True, 'first_frame': K + 'UJ3-06-07_start.jpg', 'last_frame': K + 'UJ3-06-07_koniec_v2.jpg',
   'body': 'The first frame and the last frame are given as images: keep EXACTLY that corridor wall, door frame, camera, '
   'framing and light; the clip must end exactly on the last frame. ' + STATIC + DAB +
-  'There is only ONE door leaf and ONE handle for the whole clip; the door is HINGED on the RIGHT side of the frame and '
-  'swings INTO the office, away from the camera, rotating on its hinges (it never slides sideways). Second by second: '
-  '0-1.0 s the door is closed, nothing happens. 1.0-1.3 s the handle goes down. 1.3-2.4 s the door leaf rotates on its '
-  'right hinges into the office and stops at a steep angle inside the room, as in the last frame; Dabrowski appears in the '
-  'doorway facing the camera, a white coffee mug in his RIGHT hand at chest height, his LEFT hand on the inner handle. '
+  drzwi_blok('RIGHT', 'LEFT', 'INTO the office, AWAY from the camera', 'from inside the office Dabrowski pulls the inner lever down with his RIGHT hand and pulls the door towards himself into the room, his LEFT hand holds a white coffee mug at chest height', 'handle down 1.0-1.3 s, rotation 1.3-2.4 s, stopped at 2.4 s', 'at 2.4 s the leaf stands open at about 85 degrees, seen almost edge-on as a NARROW strip just inside the room behind the RIGHT side of the door frame, exactly as in the last frame') +
+  'Second by second: 0-1.0 s the door is closed, nothing happens. 1.0-2.4 s the door opens as described. At 2.4 s Dabrowski stands in the middle of the doorway facing the camera, seen from the waist up, the mug in his LEFT hand, his RIGHT hand lowered. '
   '2.4-3.3 s he looks straight into the camera, eyebrows up, as if he forgot somebody was coming - one still second. '
   '3.3-4.0 s his face becomes polite and neutral. Speaking window 4.00 to 4.80: he says once in Polish {Vera Strand?} '
   '4.8-10.0 s he waits, mouth closed, eyebrows slightly raised, exactly as in the last frame. He does not drink, does not '

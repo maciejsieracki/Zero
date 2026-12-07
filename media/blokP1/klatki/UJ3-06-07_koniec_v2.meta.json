@@ -1,0 +1,15 @@
+{
+ "prompt": "Edit the FIRST image: keep EXACTLY the same camera, framing, corridor wall and the SAME door frame with EXACTLY the same width and position. Change: the single wooden door (hinges on its RIGHT edge) is now OPEN INTO the office at about 85 degrees: the leaf is seen almost EDGE-ON as a NARROW dark-wood strip just inside the room behind the RIGHT side of the door frame, close to the inner wall. NO wide door panel inside the doorway, NO second door, NO second leaf, NO second handle, NO second door frame anywhere; the doorway is NOT wider than in the first image. Through the open doorway: the office of the third image out of focus (window straight ahead, bookshelves on the right). Dabrowski (30, the same man as in his input image, same face): short tousled dark brown hair, a few days of stubble, an oversized brown sweatshirt, dark trousers. He stands in the middle of the doorway facing the camera, seen from the waist up, eyebrows slightly raised, a white coffee mug in his LEFT hand at chest height, his RIGHT arm relaxed down. EXACTLY ONE person. Nobody in the corridor. Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background, same style as the input images. Flashback colour: slightly warm, gently faded. No text, letters, numbers or logos anywhere. ",
+ "size": "1708x960",
+ "inputs": [
+  "klatki/UJ3-06-07_start.jpg",
+  "../referencje/postacie/DABROWSKI_P1_30_glowny.jpg",
+  "referencje/M04_gabinet_K1_od_drzwi.jpg"
+ ],
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 6405,
+  "total_tokens": 6405
+ }
+}

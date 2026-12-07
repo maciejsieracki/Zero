@@ -218,3 +218,17 @@ Uzupełnienie §18 (uwagi właściciela do UJ5-16 v2, pozostawione bez poprawki)
 - chwyt klamki: dłoń obejmuje dźwignię od góry, palce na dźwigni, kciuk po stronie drzwi; nie „podpieramy” klamki od spodu ani bokiem dłoni;
 - przy zamykaniu za sobą postać jest już po drugiej stronie drzwi i trzyma klamkę ZEWNĘTRZNĄ (od strony korytarza); klamki wewnętrznej (od strony kamery) wtedy nie dotyka. W opisie: "from the corridor side she grips the OUTER lever (on the corridor face of the door); her hand never touches the room-side lever".
 - ręka do otwierania i zamykania zgodna z ruchem: klamka po prawej, otwiera lewą, po przejściu odwraca się i zamyka prawą.
+
+## §19. Otwieranie drzwi — pełny opis i lista zakazów (polecenie właściciela, ECHO-137)
+
+Zgłoszenie właściciela do UJ3-06/07: drzwi „przenikają się, bardzo dziwacznie się otwierają”, „są kolejne drzwi z tyłu otwarte do środka”, „po otwarciu kadr i szerokość drzwi się rozsuwają … jakby podwójne drzwi”. Polecenie: przy KAŻDYM otwieraniu drzwi wypisać WSZYSTKO — kierunek, zawias, rękę, sposób obrotu, wygląd w każdej fazie — i DOPISAĆ ZAKAZY.
+
+Każdy prompt z otwieraniem lub zamykaniem drzwi zawiera blok z `drzwi_blok()` (`media/blokP1/zbuduj_spec_P1.py`):
+1. **Geometria (stała przez cały klip):** jedno skrzydło, jedna klamka, jedna ościeżnica; zawiasy po stronie X kadru, klamka po stronie Y; otwór drzwiowy ma STAŁĄ szerokość i położenie; kamera nie rusza się.
+2. **Kierunek:** do środka pokoju (od kamery) albo do kamery — jedno, zapisane słowami.
+3. **Ruch:** sztywne skrzydło OBRACA SIĘ wokół pionowej osi na krawędzi z zawiasami; najpierw od strony klamki otwiera się wąska szczelina, która rośnie; widoczna szerokość skrzydła MALEJE (skrót perspektywiczny), aż skrzydło jest prawie bokiem przy ścianie po stronie zawiasów.
+4. **Ręka:** która ręka, na której klamce (wewnętrznej/zewnętrznej), chwyt od góry; druga ręka — co trzyma.
+5. **Czas:** klamka w dół X–Y s, obrót Y–Z s, zatrzymanie w Z s.
+6. **ZAKAZY (zawsze w całości):** nie przesuwa się na bok (nie przesuwne), nie składa się, nie dzieli na dwa skrzydła; brak drugich drzwi, drugiego skrzydła, drugiej klamki ani drugiej ościeżnicy gdziekolwiek w kadrze; otwór nie poszerza się i nie podwaja; ościeżnica i ściana się nie ruszają; skrzydło nie przenika przez ścianę, ościeżnicę ani osobę, nie jest przezroczyste, nie znika i nie pojawia się; zawias nie zmienia strony; klamka nie zmienia strony ani nie przeskakuje; kadr nie rozszerza się.
+7. **Klatka końcowa (Seedream):** skrzydło otwarte ok. 80–90°, widziane prawie bokiem jako WĄSKI pas przy ościeżnicy po stronie zawiasów — nie szeroki panel w świetle drzwi (to wygląda jak drugie drzwi).
+8. **Kontrola po generacji:** cały ruch drzwi co 0,1 s; szerokość otworu zmierzona na pierwszej i ostatniej klatce (musi być ta sama).
