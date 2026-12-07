@@ -88,7 +88,10 @@ OCC = {'glowny': O_GLOWNY, 'N': O_N, 'E': O_E, 'S': O_S, 'W': O_W}
 
 def P(where, extra=''):
     v = {F_GLOWNY: 'glowny', F_N: 'N', F_E: 'E', F_S: 'S', F_W: 'W'}[where]
-    return KEEP + FULL + OCC[v] + extra + free(where) + RULES
+    return ('MOST IMPORTANT RULE: ' + free(where) + 'Nobody sits on the reserved chair, nobody leans on it, nobody stands near '
+            'it; its monitors simply glow with nobody in front of them. ' + KEEP + 'Do NOT add, extend, enlarge or move any desk; '
+            'people only sit on the chairs that already exist. ' + FULL + OCC[v] + extra + 'Again: exactly ONE empty chair - the '
+            'reserved one described above. ' + RULES)
 
 J = {
  'M02_PSE_SALA_glowny': P(F_GLOWNY),
