@@ -514,3 +514,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - ODCZYT ORKIESTRATORA: „wszystkie sceny” = zgoda na nagrywanie kolejnych scen w kolejności filmu (ECHO-157,
   ECHO-169). Koszt pozostałych scen nie był podany — przed ich generowaniem podaję koszt łączny (pytanie Q24);
   teraz startuje tylko scena 6 (koszt znany) i bezpłatny audyt czasów wszystkich dialogów + wycena reszty.
+
+## ECHO-181 (2026-12-07) — Wstawka T−10: poprawa klatek startowych przez Operatora + niezależnego Evaluatora
+
+- Polecenie właściciela: „Możesz też zlecić zdjęcia do sceny z telewizji, zlecić je tak samo jak teraz do subagentów
+  i do weryfikacji poprawności.”
+- Zakres: przegląd i poprawki 4 klatek startowych T10-01..04 (`media/wstawkaT10/klatki/`), nowe wersje `_vN`,
+  odrzucone do `odrzucone/`, plansza do akceptacji z dużymi białymi podpisami. Bez wideo (4 klipy ok. 1,90 USD —
+  osobna zgoda po akceptacji klatek).
+- Koszt: obraz ok. 0,04 USD; limit twardy tematu 0,60 USD. Temat ZERO-E01-T10-KLATKI-009.
+- Decyzje produktowe (pauza po „Temat:”, głos UJ6-04, zakres paska WHO) — Operator zgłasza jako DECISION_REQUIRED,
+  nie rozstrzyga sam.
