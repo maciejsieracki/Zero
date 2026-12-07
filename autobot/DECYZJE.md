@@ -271,3 +271,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   (przed sceną 4, ECHO-111).
 - Zasada na przyszłość: „następna” = następna pozycja w filmie, łącznie ze wstawkami bez numeru; przed startem nowej
   sceny sprawdzić tabelę `docs/produkcja/NUMERACJA_SCEN_E01.md` pod kątem niedokończonych wstawek.
+
+## ECHO-158 (2026-12-07) — Scena 6: druga runda dla 3 klatek, bez pakietu efektów, tylko krzesło i kurtka
+
+- Odpowiedź właściciela: „1b 2b 3a”.
+  - 1B: ponowne generowanie 3 nieudanych klatek (UJ7-04, UJ7-14 z UJ7-04_v3, UJ7-12) jako `_v3`, ok. 0,12 USD (3 × 0,04).
+    Poprzednie v2 do `odrzucone/`. Ocena niezależna jak w ECHO-155. Kolejna runda tylko za zgodą.
+  - 2B: pakiet efektów (kawiarnia, gwar sali, oddech, słuchawki, kciuki, radio, rozłączenie) NIE jest generowany;
+    zostaje obecne audio.
+  - 3A: generujemy skrzypnięcie krzesła (UJ7-06, UJ7-15) i szelest kurtki, ok. 0,10 USD.
+- ODCZYT ORKIESTRATORA: 3A było opisane jako „dołożyć do efektów z punktu 2”, a 2 = B; odczytuję to jako zgodę na
+  wygenerowanie WYŁĄCZNIE krzesła i kurtki (ok. 0,10 USD). Do sprostowania jednym zdaniem, jeśli intencja była inna.
