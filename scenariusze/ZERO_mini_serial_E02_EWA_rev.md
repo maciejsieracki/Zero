@@ -836,7 +836,7 @@ Cisza po drugiej stronie.
   Szukamy. Inżynier sieci bez mężczyzn...
 
   MARTA (kończy za nią)
-  Wiem. Szukałam sama.
+  Szukałam sama.
   Trzy nazwiska w całej Polsce -- wszystkie zajęte.
 
   WOLSKA
@@ -1066,7 +1066,7 @@ Prawie cała czerwona. Jeden zielony punkt -- Warszawa.
   To nie jest odpowiedź.
 
   MARTA
-  Wiem. Idź teraz.
+  Idź teraz.
 
   KAROLINA
   Wróć do domu.
@@ -1377,8 +1377,7 @@ Marta patrzy na auto. Na pustą ulicę przed PSE.
   MARTA
   Pani Premier. Mam córkę.
 
-  WOLSKA
-  Wiem.
+Cisza w słuchawce. Wolska czeka.
 
   MARTA
   I ciotkę. Na farmie pod Łowiczem.
@@ -1498,7 +1497,7 @@ Na Martę. Chwila ciszy.
   Przez te dni nie odebrałaś.
 
   MARTA
-  Wiem. Przepraszam.
+  Przepraszam.
 
   KAROLINA (cicho)
   Czy tata...
@@ -1892,7 +1891,7 @@ Vera patrzy na nią. Długa chwila.
   Wiesz co robisz?
 
   AGA
-  Wiem.
+  Tak.
 
   VERA
   (po chwili)
@@ -1930,14 +1929,13 @@ Siada. Patrzy w ogień.
   AGA (do Marty, cicho)
   Jutro rano może będę musiała jechać.
 
-  MARTA (tak samo cicho)
-  Wiem.
+Marta kiwa głową, nie odrywając wzroku od ognia.
 
   AGA
   Nie mogę powiedzieć dokąd.
 
-  MARTA
-  Wiem.
+  MARTA (tak samo cicho)
+  Nie musisz.
 
 Aga kiwa głową.
 

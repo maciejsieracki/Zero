@@ -1296,7 +1296,7 @@ Vera patrzy na niego. On patrzy na tablicę.
   Pracowałam nad tym od wielu lat.
 
   DĄBROWSKI
-  Wiem. Dlatego mówię.
+  Dlatego mówię.
 
 Chwila ciszy. On odwraca się. Ich twarze blisko.
 
@@ -1309,7 +1309,7 @@ Marek wstaje. Zbiera papiery.
   Jest późno. Jutro o ósmej mamy radę wydziału.
 
   VERA
-  Wiem. Idę.
+  Będę na ósmą. Dobranoc.
 
 Wychodzi. On patrzy za nią przez chwilę.
 Potem patrzy na tablicę. Na dwa kolory pisma.

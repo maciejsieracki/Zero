@@ -80,9 +80,7 @@ Cisza. Elena podchodzi, kładzie rękę na jego ramieniu.
 ELENA
 Jutro Ford robi zebranie. Decyzja.
 
-PIOTR
-(ściąga słuchawki)
-Wiem.
+Piotr ściąga słuchawki. Kiwa głową.
 
 Przez okienko: czerwonawy pył unoszący się przy podłożu.
 Widzowie nie wiedzą jeszcze, co widzą.
@@ -1182,7 +1180,7 @@ Ford przez chwilę siedzi bez słowa.
 
 FORD
 (cicho)
-Wiem.
+Dobrze.
 
 Piotr kiwa głową. Wstaje.
 
@@ -1449,7 +1447,7 @@ Vera patrzy na córkę. Potem kiwa głową. Powoli. To cięższe
 niż cokolwiek, co powiedziała wcześniej.
 
 VERA
-Wiem.
+Dokończę ją.
 
 Aga siedzi nieruchomo przez długą chwilę.
 Na jej twarzy: coś, co nie jest przebaczeniem.
@@ -1470,7 +1468,7 @@ I dlatego, że jestem dobrym biologiem.
 Vera kiwa głową. Oczy jej się szklanią -- ale nie płacze.
 
 VERA
-Wiem.
+Jesteś.
 
 ---
 
@@ -1613,9 +1611,7 @@ PIOTR
 (cicho)
 Wróciłem.
 
-MARTA
-(przy jego ramieniu, nie odrywając się)
-Wiem.
+Marta nie odpowiada. Przy jego ramieniu, nie odrywając się, trzyma mocniej.
 
 Chwila.
 
@@ -1845,7 +1841,7 @@ PIOTR
 Byłem na Marsie.
 
 MARTA
-Wiem. Już mi mówiłeś.
+Już mi mówiłeś.
 
 Zofia na ganku -- śmieje się cicho, nie przerywając herbaty.
 

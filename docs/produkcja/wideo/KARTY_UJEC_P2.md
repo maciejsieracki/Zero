@@ -291,7 +291,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   po „tym”; 3,7–6,0 trzyma spojrzenie, usta zamknięte.
 - **Okno ust:** Vera 1,50–3,62 (E01-P2-008, mowa 2,12 s).
 
-### UJ8-13 — „Wiem. Dlatego mówię.” i odwraca się (okno Dąbrowskiego) — 6 s
+### UJ8-13 — „Dlatego mówię.” (ECHO-209, P2-009: „Wiem.” wycięte) i odwraca się (okno Dąbrowskiego) — 6 s
 - **Kadr:** K2, zbliżenie Marka, patrzy na tablicę; Vera poza kadrem. Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,3 patrzy na tablicę; 1,50–3,35 **mówi** cicho, ciepło; 3,4–3,8 cisza; 3,8–5,2 powoli
   odwraca twarz w LEWO, ku Verze (odwrócenie PO kwestii — SCEN L478, Q-11 A); 5,2–6,0 patrzy na nią, usta zamknięte.
@@ -325,7 +325,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Okno ust:** Dąbrowski 1,30–4,64 (E01-P2-010, mowa 3,34 s).
 - **Koniec:** Marek stoi przy blacie ze stosem kartek w obu rękach.
 
-### UJ8-17 — „Wiem. Idę.” — Vera wstaje i odchodzi ku drzwiom (okno Very) — 7 s (zamiast 6) — TRYB KLATEK
+### UJ8-17 — „Będę na ósmą. Dobranoc.” (ECHO-209, P2-011: do nagrania) — Vera wstaje i odchodzi ku drzwiom (okno Very) — 7 s (zamiast 6) — TRYB KLATEK
 - **Kadr:** K1, plan średni Very (nie zbliżenie), siedzi na wschodnim krześle; w głębi z prawej Marek przy blacie (mały,
   nieostry, plecami), w głębi na środku ściana z DRZWIAMI ZAMKNIĘTYMI. Kamera STATYCZNA. „EXACTLY TWO people”.
 - **Metoda:** pierwsza klatka: Vera siedzi, Marek w tle przy blacie; ostatnia klatka: Vera plecami do kamery ok. 1,5 m przed

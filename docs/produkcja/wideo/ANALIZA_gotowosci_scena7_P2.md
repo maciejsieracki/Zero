@@ -49,11 +49,11 @@ akceptacji na planszy.
 | UJ8-10 | Marek: „Że zaczęłaś ten projekt…” | K2 zbliżenie | S | 11 | P2-007 | tak |
 | UJ8-11 | patrzą: ona na niego, on na tablicę | K4 dwójka | S | 4 | — | tak |
 | UJ8-12 | Vera: „Pracowałam nad tym od wielu lat.” | K1 zbliżenie | S | 6 | P2-008 | tak (odsłuch końcówki) |
-| UJ8-13 | Marek: „Wiem. Dlatego mówię.” | K2 zbliżenie | S | 6 | P2-009 | tak |
+| UJ8-13 | Marek: „Dlatego mówię.” (ECHO-209: „Wiem.” wycięte) | K2 zbliżenie | S | 6 | P2-009 | tak |
 | UJ8-14 | cisza, twarze blisko | K4 dwójka | S | 4 | — | tak |
 | UJ8-15 | Marek wstaje i idzie do blatu | K4 średni | K | 5 | — | tak |
 | UJ8-16 | Marek: „Jest późno. Jutro o ósmej…” | K2 średni | S | 7 | P2-010 | tak |
-| UJ8-17 | Vera: „Wiem. Idę.”, wstaje, idzie ku drzwiom | K1 średni | K | 7 | P2-011 | tak |
+| UJ8-17 | Vera: „Będę na ósmą. Dobranoc.” (ECHO-209; do nagrania), wstaje, idzie ku drzwiom | K1 średni | K | 7 | P2-011 | tak |
 | UJ8-18 | Marek patrzy, Vera wychodzi przez drzwi | K2 średni | S | 5 | — | tak |
 | UJ8-19 | insert tablicy (stan B) | K3 | S | 4 | — | tak |
 | UJ8-20 | kuchnia, inny dzień | KA ogólny | S | 4 | — | tak |
@@ -156,9 +156,9 @@ Metoda pomiaru:
 | UJ8-09 | P2-006 Vera | „Co?” | — | **brak audio** (plik 031 to głos Tomka, Q25) | — | po nagraniu |
 | UJ8-10 | P2-007 Dąbrowski | „Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja nie widziałem.” | 5,60 | 0,02–5,25 (5,23) | — | 1,50–6,73 |
 | UJ8-12 | P2-008 Vera | „Pracowałam nad tym od wielu lat.” | 2,08 | 0,09–2,08 (1,99), **do końca pliku** | — | 1,50–3,49 |
-| UJ8-13 | P2-009 Dąbrowski | „Wiem. Dlatego mówię.” | 2,24 | 0,01–1,84 (1,83) | — | 1,50–3,33 |
+| UJ8-13 | P2-009 Dąbrowski | „Dlatego mówię.” (ECHO-209; czasy z nagrania sprzed wycięcia „Wiem.”) | 2,24 | 0,01–1,84 (1,83) | — | 1,50–3,33 |
 | UJ8-16 | P2-010 Dąbrowski | „Jest późno. Jutro o ósmej mamy radę wydziału.” | 3,60 | 0,11–3,32 (3,21) | 0,96–1,43 | 1,30–4,51 |
-| UJ8-17 | P2-011 Vera | „Wiem. Idę.” | 1,84 | 0,01–1,36 (1,35) | — | 1,50–2,85 |
+| UJ8-17 | P2-011 Vera | „Będę na ósmą. Dobranoc.” (ECHO-209; czasy ze starego nagrania „Wiem. Idę.”, do ponownego pomiaru) | 1,84 | 0,01–1,36 (1,35) | — | 1,50–2,85 |
 | UJ8-21 | P2-012 Dąbrowski | „Vera -- gdzie jest wydruk z serii trzeciej?” | 3,04 | 0,19–3,04 (2,85), **do końca pliku** | — | 1,30–4,15 |
 | UJ8-22 | P2-013 Vera | „Na twoim biurku, pod czerwonym segregatorem.” | 2,80 | 0,10–2,79 (2,69), **do końca pliku** | — | 1,50–4,19 |
 | UJ8-23 | P2-014 Dąbrowski | „Pod czerwonym. … Już widzę.” | 2,24 | 0,03–2,10 (2,07) | **1,24–1,51 (0,27)** | 1,50–2,71 i 2,98–3,57 |
