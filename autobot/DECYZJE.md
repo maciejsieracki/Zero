@@ -800,3 +800,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Właściciel wskazał plik „E01-P2-015_v4.mp3” (głos C z próbek ECHO-207; w raporcie rundy 3 opisany jako „Piku”).
 - Obowiązuje ten głos dla wszystkich kwestii małej Agi. P2-015 = _v4; P2-017 nagrać na nowo tym głosem (ECHO-204).
   Głosy A i B oraz dorosłe nagrania P2-015/P2-017 do `odrzucone/` po akceptacji sceny.
+
+## ECHO-212 (2026-12-08) — Głos małej Agi: jednak wariant A (P2-015_v2); zastępuje ECHO-211
+
+- Właściciel: „jedna[k] to jest lepsze E01-P2-015_v2.mp3”.
+- Obowiązuje głos A (w raporcie rundy 3 „Mithi”, MIl0Flub6Sc9KSkX2A42). P2-015 = _v2; P2-017 nagrać tym głosem.
+- ODCZYT ORKIESTRATORA: „jedna” = „jednak”, czyli zmiana zdania względem ECHO-211. Do sprostowania jednym zdaniem.
