@@ -752,3 +752,19 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Generacja audio (głosy, efekty, muzyka) dozwolona wg ECHO-202/204, limit 3000 kredytów na sesję.
 - Kwestie zależne od otwartych decyzji (mała Aga, wariant norweski, głos Dąbrowskiego): w tej wersji istniejące nagrania,
   oznaczone w raporcie jako tymczasowe.
+
+## ECHO-206 (2026-12-08) — AUDIO sc. 7: Q35 = A (muzyka na całej długości sceny)
+
+- Słowa właściciela: „zostawiamy wersję z muzyką na całej długości.”
+- Obowiązuje wariant A: muzyka także pod rozmową w kuchni (od cięcia 95,917 s do końca sceny), poziomy wg ECHO-173/184
+  (30% pod dialogiem). Wariant B do `odrzucone/`.
+- ODCZYT ORKIESTRATORA: bez wyjątku od zasady 30% — właściciel nie prosił o głośniejszą muzykę. Do sprostowania jednym
+  zdaniem, jeśli intencja była inna.
+
+## ECHO-207 (2026-12-08) — Głos małej Agi: głos dziecka
+
+- Słowa właściciela: „głos tego dziecka jest jak dorosłej osoby, to trzeba poprawić na głos dziecka.”
+- Kwestie małej Agi (P2-015, P2-017 i każda inna kwestia dziecka w sc. 7–8) nagrać na nowo głosem brzmiącym jak dziecko
+  (ok. 5–7 lat, dziewczynka), w ramach ECHO-204 (bez pytania, limit 3000 kredytów). Stare nagrania do `odrzucone/`
+  po akceptacji nowych. Język kwestii bez zmian względem obecnych nagrań (decyzja językowa nadal otwarta).
+- Q36 („Esa” / „E-es-a”) nadal otwarte — w v3 bez zmian w tej kwestii.
