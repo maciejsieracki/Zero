@@ -1,0 +1,152 @@
+{
+ "temat": "AUDIO sc. 7-8 runda 3 (ECHO-206/207/208)",
+ "limit_kredytow": 3000,
+ "licznik_konta_start": 52666,
+ "wywolania": [
+  {
+   "typ": "projekt_glosu",
+   "endpoint": "POST /v1/text-to-voice/design (i create-previews)",
+   "wynik": "403 blocked_generation: \"this prompt potentially doesn't follow our safety guidelines\" - zatrzymano, bez przeformulowan",
+   "opis": "A little girl, about 6 years old, high childlike voice, Polish",
+   "licznik_przed": 52666,
+   "licznik_po": 52666
+  },
+  {
+   "typ": "dodanie_glosu_z_biblioteki",
+   "voice_id_biblioteki": "MIl0Flub6Sc9KSkX2A42",
+   "nazwa": "Aga_kand_Mithi",
+   "voice_id": "MIl0Flub6Sc9KSkX2A42",
+   "licznik_przed": 52726,
+   "licznik_po": 52726
+  },
+  {
+   "typ": "dodanie_glosu_z_biblioteki",
+   "voice_id_biblioteki": "VOGEEZj2Kly5dP9LrQy8",
+   "nazwa": "Aga_kand_Munni",
+   "voice_id": "VOGEEZj2Kly5dP9LrQy8",
+   "licznik_przed": 52726,
+   "licznik_po": 52726
+  },
+  {
+   "typ": "dodanie_glosu_z_biblioteki",
+   "voice_id_biblioteki": "EeQEodFZVtBkjtgK3HBc",
+   "nazwa": "Aga_kand_Piku",
+   "voice_id": "EeQEodFZVtBkjtgK3HBc",
+   "licznik_przed": 52726,
+   "licznik_po": 52726
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-015",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-015_v2.mp3",
+   "tekst": "[excited, breathless] Mamma! Pappa powiedział, że możemy jutro do parku!",
+   "voice_id": "MIl0Flub6Sc9KSkX2A42",
+   "licznik_przed": 52726,
+   "licznik_po": 52726
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-015",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-015_v3.mp3",
+   "tekst": "[excited, breathless] Mamma! Pappa powiedział, że możemy jutro do parku!",
+   "voice_id": "VOGEEZj2Kly5dP9LrQy8",
+   "licznik_przed": 52726,
+   "licznik_po": 52726
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-015",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-015_v4.mp3",
+   "tekst": "[excited, breathless] Mamma! Pappa powiedział, że możemy jutro do parku!",
+   "voice_id": "EeQEodFZVtBkjtgK3HBc",
+   "licznik_przed": 52726,
+   "licznik_po": 52726
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-015",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-015_v2.mp3",
+   "tekst_stt": "Mama! Papa powiedział, że możemy jutro do parku!",
+   "licznik_przed": 52726,
+   "licznik_po": 52823
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-015",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-015_v3.mp3",
+   "tekst_stt": "Mama! Papa powiedział, że możemy jutro do parku!",
+   "licznik_przed": 52823,
+   "licznik_po": 52823
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-015",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-015_v4.mp3",
+   "tekst_stt": "Mama! Papa powiedział, że możemy jutro do parku.",
+   "licznik_przed": 52823,
+   "licznik_po": 52823
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v2.mp3",
+   "tekst": "[excited, drawn-out] Pappaaaaa. Jutro park?",
+   "voice_id": "VOGEEZj2Kly5dP9LrQy8",
+   "licznik_przed": 52823,
+   "licznik_po": 52823
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v2.mp3",
+   "tekst_stt": "Pa, pa. Jutro park?",
+   "licznik_przed": 52823,
+   "licznik_po": 52823
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v3.mp3",
+   "tekst": "[excited, drawn-out] Pappaaaaa. Jutro park?",
+   "voice_id": "VOGEEZj2Kly5dP9LrQy8",
+   "licznik_przed": 52823,
+   "licznik_po": 52864
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v3.mp3",
+   "tekst_stt": "Papa! Jutro park?",
+   "licznik_przed": 52864,
+   "licznik_po": 52864
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v4.mp3",
+   "tekst": "[excited, drawn-out] Pappaaaaa. Jutro park?",
+   "voice_id": "VOGEEZj2Kly5dP9LrQy8",
+   "licznik_przed": 52864,
+   "licznik_po": 52864
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v4.mp3",
+   "tekst_stt": "Papa! Jutro park?",
+   "licznik_przed": 52864,
+   "licznik_po": 52864
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-017_stare_v1",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017.mp3",
+   "tekst_stt": "Pa, pa. Jutro park?",
+   "licznik_przed": 52864,
+   "licznik_po": 52864
+  }
+ ],
+ "licznik_konta_ostatni": 52886,
+ "razem_z_licznika": 220,
+ "uwaga": "odczyt koncowy licznika konta po wszystkich wywolaniach (licznik dochodzi z opoznieniem)"
+}
