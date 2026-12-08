@@ -1,0 +1,52 @@
+{
+ "temat": "AUDIO sc. 7-8 runda 4 (ECHO-206/209)",
+ "limit_kredytow": 3000,
+ "licznik_konta_start": 52886,
+ "wywolania": [
+  {
+   "typ": "tts",
+   "id": "E01-P2-011",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-011_v2.mp3",
+   "tekst": "[tired, warm, matter-of-fact] Będę na ósmą. Dobranoc.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "licznik_przed": 52886,
+   "licznik_po": 52886
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-011",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-011_v2.mp3",
+   "tekst_stt": "Będę na ósmą. Dobranoc.",
+   "licznik_przed": 52886,
+   "licznik_po": 52886
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-011",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-011_v3.mp3",
+   "tekst": "[tired, warm, matter-of-fact] Będę na ósmą. Dobranoc.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "licznik_przed": 52886,
+   "licznik_po": 52886
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-011",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-011_v3.mp3",
+   "tekst_stt": "Będę na ósmą. Dobranoc.",
+   "licznik_przed": 52886,
+   "licznik_po": 52886
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-009_wyciecie",
+   "plik": "/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/v3/P2-009_wyciete_v4.mp3",
+   "tekst_stt": "Dlatego mówię.",
+   "licznik_przed": 52934,
+   "licznik_po": 52934
+  }
+ ],
+ "licznik_konta_ostatni": 52935,
+ "razem_z_licznika": 49,
+ "uwaga": "odczyt koncowy licznika po wszystkich wywolaniach"
+}
