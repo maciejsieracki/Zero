@@ -775,3 +775,16 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Obowiązuje wymowa literowana „E-es-a” (zgodnie z ECHO-189: skróty fonetycznie). Kwestia S06-006 w scenach 7–8 v3
   z tym nagraniem (lub nowym, jeśli wariant ma wadę techniczną); wersja „Esa” do `odrzucone/` po akceptacji v3.
   Ta sama wymowa we wszystkich przyszłych kwestiach ze skrótem ESA.
+
+## ECHO-209 (2026-12-08) — Mniej „Wiem.” w dialogach; odsłuch XY i chrypy zaakceptowany
+
+- Słowa właściciela: „W scenariuszu wielokrotnie używane »wiem« to nie jest naturalne. Zamieniałbym po prostu je konkretną
+  odpowiedzią w zależności od sytuacji. […] wystarczy powiedzieć »dlatego mówię« […] nie robiłbym specjalnego ujęcia,
+  tylko wyciął to »wiem«. Poza tym jest okej.”
+- Sc. 7: P2-009 „Wiem. Dlatego mówię.” → „Dlatego mówię.” (wycięcie w istniejącym nagraniu, bez nowego nagrania).
+  P2-011 „Wiem. Idę.” → konkretna odpowiedź (propozycja orkiestratora: „Będę na ósmą. Dobranoc.”), nagranie wg ECHO-204.
+- Scenariusze: twierdzące „Wiem.” jako odpowiedź zastąpić konkretną odpowiedzią albo usunąć. Nie dotyczy „Nie wiem”
+  ani zdań, gdzie „wiem” niesie treść („Wiem o Kaśce”, „Wiem, jak liczyć”).
+- ODCZYT ORKIESTRATORA: sceny E01 0–6 (gotowy obraz, ruch ust) bez zmian; motyw E03 „POWIEDZIAŁA: WIEM.” i kwestia,
+  do której się odnosi, zostają (celowy punkt kulminacyjny). Do sprostowania jednym zdaniem.
+- WY-03: „iks igrek / iks iks” i chrypa P2-008 v3 — zaakceptowane („Poza tym jest okej.”).
