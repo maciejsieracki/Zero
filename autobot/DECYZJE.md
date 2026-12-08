@@ -788,3 +788,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - ODCZYT ORKIESTRATORA: sceny E01 0–6 (gotowy obraz, ruch ust) bez zmian; motyw E03 „POWIEDZIAŁA: WIEM.” i kwestia,
   do której się odnosi, zostają (celowy punkt kulminacyjny). Do sprostowania jednym zdaniem.
 - WY-03: „iks igrek / iks iks” i chrypa P2-008 v3 — zaakceptowane („Poza tym jest okej.”).
+
+## ECHO-210 (2026-12-08) — KANON-wiem-Q37 = B: drugie „Wiem.” Very w E03 zamienione na gest
+
+- Właściciel: „Q37b”.
+- E03, VERA „Wiem.” na „Mamo. Wiesz, co zrobiłaś.” → bez słów: Vera milczy i patrzy córce w oczy (didaskalia).
+  Jedynym słownym „Wiem.” Very zostaje kwestia, do której odnosi się napis „POWIEDZIAŁA: WIEM.”.
