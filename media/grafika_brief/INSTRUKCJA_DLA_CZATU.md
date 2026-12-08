@@ -1,0 +1,160 @@
+# Instructions for the image chat: E01 scenes 7 and 8 (step by step)
+
+Everything you need is in the GitHub repository `maciejsieracki/Zero`, branch `claude/friendly-franklin-mn4e88`. The owner will NOT download or attach any file by hand: fetch every file yourself from the raw URLs below.
+
+**Path to URL rule:** any path written in the brief (for example `media/referencje/postacie/VERA_P2_35_glowny.jpg`) becomes a raw URL by putting this prefix in front of it:
+
+`https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/`
+
+Example: `https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg`
+
+## Step 1. Download the 12 STYL frames and look at them
+
+Use them ONLY as the reference for drawing style, light and colour (line art, shading, palette). Do NOT take faces or ages from them: in them Vera is 24 and Dabrowski is 30, while scene 7 needs Vera at about 35 and Marek at about 41. Open mouths and props in these frames (for example Marta's smartphone at her ear) are not a pattern to copy.
+
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
+
+## Step 2. Download the brief and the index, then read the brief
+
+- Brief: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md (page view: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md)
+- Index of reference files (which file goes with which block): https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/INDEKS.txt
+
+Read sections 1–7 of the brief. Section 1 holds the base instruction: follow its English block as if the owner had pasted it. Sections 2–4 describe style, characters and locations, section 5 holds the blocks, section 6 the open decisions and section 7 the file names.
+
+## Step 3. Reference images and what to use each one for
+
+Download each image when a block's „Dołącz” field names it. You may also download all of them now.
+
+**Character references.** Use them for the face, age, hair, body and clothing of each person:
+
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DABROWSKI_P2_41_tyl.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DYZURNA_30_3_4_lewo.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DYZURNA_30_glowny.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/MARTA_38_3_4_lewo.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/MARTA_38_3_4_prawo.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/MARTA_38_glowny.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/MARTA_38_tyl.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/TOMEK_35_3_4_prawo.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/TOMEK_35_glowny.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/TOMEK_35_sylwetka.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_tyl.jpg
+
+**Location references.** Use them for the room layout, furniture, props, windows and light:
+
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v6.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M02_PSE_SALA_PL_widok_S_v5.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg
+
+**Accepted frames from earlier scenes.** Use them for the continuity of the desk, camera position, room background and cabinet:
+
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena2/wideo/S2-H_klatka_3.5s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena5/klatki/S6-stanowisko_ref_v6.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena5/klatki/UJ7-02_start_v6.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena5/klatki/UJ7-11_start_v5.jpg
+
+## Step 4. Order of work
+
+1. STYL frames (step 1).
+2. Brief sections 1–7 (step 2).
+3. Section 5, base blocks **B1, B2, B3, B4** in this order. Their results (`E01_SC07_BAZA_*.png`, `E01_SC08_BAZA_*.png`) are images YOU make. Later blocks attach them as „wynik bloku …”: use your own earlier result, not a repository file.
+4. Section 5, **blocks 1–45** in order. For each block:
+   - download every repository path in its „Dołącz” field, using the prefix rule;
+   - use the prompt and the negative prompt exactly as written;
+   - in blocks marked TRYB KLATEK (start + koniec), make the start frame and the end frame as two separate images, each in its own message.
+5. **Skip** blocks marked **WSTRZYMANE** (small Aga, decision D2). In block 23 make only the start frame; its end frame is held.
+6. **Skip** blocks marked **ZALEŻNE OD D6** (the wall phone), including B3 and B4, until the owner writes that D6 is decided. In practice that means scene 8 blocks 30 and 33–41.
+
+## Step 5. Rules for every image (they override everything else)
+
+- 16:9 landscape, about 1920x1080, no black bars and no frames.
+- No text, letters, numbers, logos or captions anywhere.
+- Exactly the number of people the block states; no extra people.
+- Mouths closed in start frames.
+- No bowing.
+- Left and right are always from the viewer's point of view (frame-left, frame-right).
+
+## Step 6. What to return after each image
+
+- Exactly **one image per message**, PNG.
+- Under the image:
+  - the file name from the block's „Plik wyniku” line (pattern `E01_SC07_UJ8-03_start.png`, `E01_SC07_UJ8-07_koniec.png`; in merged shots the slash becomes a hyphen: `E01_SC07_UJ8-05-06_start.png`);
+  - one line on anything that differs from the prompt.
+- Then **wait for the word "dalej"** before the next block. If the owner writes what to fix, change only that.
+- The owner uploads the finished images to `media/grafika_wyniki/E01_sc7_sc8/` in the repository.
+
+## Step 7. If a file cannot be downloaded
+
+Stop. Write the exact path or URL that failed and the error you got, then wait for the owner's answer. Do NOT guess what the file shows, do NOT replace it with another file and do NOT draw the block without it.
+
+## Other material in the repository you may look at
+
+These files are for understanding the style and continuity only. The brief and its „Dołącz” fields always win. **Not a pattern:** any folder named `odrzucone/` (rejected), and every older version of a file (`_v1`, `_v2` … when a higher or CURRENT version is listed here). The videos show some characters at other ages (Vera at 24, Dabrowski at 30, Aga as an adult in scene 4). Do NOT take faces or ages from them: for scenes 7–8, faces and ages come only from the character references named in the brief.
+
+Large files (the videos are several to tens of MB) may not open through the raw URL. If so, use the github.com page link; if that does not work either, write which file failed and wait (step 7).
+
+**Finished scenes 0–6.** Only these versions are CURRENT; every other version in the folder is old. Use them to see the style, light and continuity:
+
+- CURRENT: scene 0, opening titles. https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA00_ADAM_Czolowka.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA00_ADAM_Czolowka.mp4)
+- CURRENT: scene 1, Oslo BSL-4 laboratory. https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4)
+- CURRENT: scene 2, Nowy Swiat street, Michal and Karolina. https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4)
+- CURRENT: scene 3, dispatch room: the same room as scene 8, with the same grey cabinet. https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4)
+- CURRENT: T-10 TV news insert (picture accepted as v7; v8 has only the speech level changed). https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v8.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v8.mp4)
+- CURRENT: scene 4, hospital, Aga as an adult. https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga_v2.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga_v2.mp4)
+- CURRENT: scene 5, Vera (24) and Dabrowski (30) at the university: the source of STYL_sc05_*. https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4)
+- CURRENT: scene 6, dispatch room in the afternoon, Marta: the direct predecessor of scene 8 and the source of STYL_sc06_*. https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v5.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v5.mp4)
+- Folder: https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/ (unlisted versions there are old)
+
+**Episode E01 assembled in two parts.** Use them to watch the episode as a whole:
+
+- part 1 v3, CURRENT (scenes 0–3 + T-10), about 74 MB: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_odcinki/E01_ADAM_czesc1_v3.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_odcinki/E01_ADAM_czesc1_v3.mp4)
+- part 2 v2, CURRENT (scenes 4–6), about 53 MB: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_odcinki/E01_ADAM_czesc2_v2.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_odcinki/E01_ADAM_czesc2_v2.mp4)
+- `_v1` and part 1 `_v2` are old.
+
+**Frames from accepted scenes (start frames of the shots).** Use them for camera framing, room details and how a calm start frame looks. Where a shot has several versions, the frames named in the brief are the valid ones; `odrzucone/` is rejected:
+
+- scene 6 (dispatch room, Marta), shots UJ7-…: closest to scene 8: https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/scena5/klatki/
+- scene 5 (Vera, university), shots UJ3-…: https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/blokP1/klatki/
+- scene 4 (hospital): https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/scena4/klatki/
+- scene 3 (dispatch room in the morning), shots S2-…: https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/scena2/klatki/
+- scene 1 (Oslo): https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/scena3/klatki/
+- scene 2 (Nowy Swiat): https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/scena1/klatki/
+- T-10 insert: https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/wstawkaT10/klatki/
+
+**All character and location references.** The folder also holds other characters, ages and episodes; for scenes 7–8 use only the files named in the brief:
+
+- Characters (face, age, hair, clothing): https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/referencje/postacie/
+- Locations (layout, furniture, light): https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/referencje/miejsca/
+- Preview boards: https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/referencje/podglad/
+
+**Style and production documents (text, in Polish).**
+
+- R01, character style spec: anime look, face and costume of each character: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/referencje/R01_postacie_E01_anime_spec.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/referencje/R01_postacie_E01_anime_spec.md)
+- R02, location style spec for scenes 1–10: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/referencje/R02_miejsca_E01_sc1-10_anime_spec.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/referencje/R02_miejsca_E01_sc1-10_anime_spec.md)
+- A02, visual guide: format, palette, light, framing: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/A02_przewodnik_wizualny.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/A02_przewodnik_wizualny.md)
+- A01, series bible: story and tone: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/A01_biblia_serialu.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/A01_biblia_serialu.md)
+- A03, character bible: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/A03_biblia_postaci.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/A03_biblia_postaci.md)
+- A05, location bible: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/A05_biblia_lokacji.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/A05_biblia_lokacji.md)
+- A06, props and continuity bible: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/A06_biblia_rekwizytow_i_ciaglosci.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/A06_biblia_rekwizytow_i_ciaglosci.md)
+- E01 canonical decisions: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/E01_rejestr_decyzji_kanonicznych.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/pakiet/E01_rejestr_decyzji_kanonicznych.md)
+- shot cards for scene 7 (UJ8-…): the source of blocks 1–29: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/wideo/KARTY_UJEC_P2.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/wideo/KARTY_UJEC_P2.md)
+- shot cards for scene 8 (UJ9-…): the source of blocks 30–45: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/wideo/KARTY_UJEC_scena6.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/wideo/KARTY_UJEC_scena6.md)
+- scene numbering: film number versus old number and folder: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/NUMERACJA_SCEN_E01.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/NUMERACJA_SCEN_E01.md)
+- error register: mistakes already made, which must not be repeated: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/REJESTR_BLEDOW_E01.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/REJESTR_BLEDOW_E01.md)
+- checklists the finished images are checked against: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/CHECKLISTY_KONTROLI_E01.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/CHECKLISTY_KONTROLI_E01.md)

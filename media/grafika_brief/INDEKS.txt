@@ -1,0 +1,138 @@
+INDEX - reference package for the E01 scenes 7-8 image brief
+(docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md)
+
+Order of use: 1) attach the 12 STYL/ images first as the style reference, in two messages of 6
+(first the 6 STYL_sc05_* files, then the 6 STYL_sc06_* files), each with the note 'style reference, wait';
+2) paste the 'WKLEJ NAJPIERW' block
+with the files marked FIRST MESSAGE; 3) paste the numbered blocks one by one, attaching the files listed for
+each block (paths below are the same as in the brief). Results of earlier blocks (E01_SC07_BAZA_*.png etc.)
+are produced by the chat and are not in this package.
+
+STYL frames are a reference ONLY for the drawing style, light and colour. They are NOT a reference for faces
+or age (in them Vera is 24 and Dabrowski is 30); faces and ages come only from the character references
+(media/referencje/postacie/). Open mouths and props seen in the STYL frames (e.g. Marta's smartphone at the
+ear) are not a pattern to copy.
+
+STYL/STYL_sc05_t010.5s.png
+    what: STYLE REFERENCE: scene 5 (Warsaw, about 40 years ago): Vera at 24 (blond, backpack, map) and a student in a sunny university corridor; medium two-shot
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 1 of 2
+STYL/STYL_sc05_t040.0s.png
+    what: STYLE REFERENCE: scene 5: Vera (24) and Dabrowski (30) at his office door; wide shot, door geometry, warm daylight
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 1 of 2
+STYL/STYL_sc05_t050.0s.png
+    what: STYLE REFERENCE: scene 5: Dabrowski (30) medium shot in his office with a blackboard and bookshelves, mouth closed
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 1 of 2
+STYL/STYL_sc05_t076.0s.png
+    what: STYLE REFERENCE: scene 5: Dabrowski (30) close-up; drawing style of a close-up (not his face or age for scene 7)
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 1 of 2
+STYL/STYL_sc05_t084.0s.png
+    what: STYLE REFERENCE: scene 5: wide shot of the office, Vera standing, Dabrowski seated at the desk; blackboard, warm light
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 1 of 2
+STYL/STYL_sc05_t100.0s.png
+    what: STYLE REFERENCE: scene 5: wide shot of the office, Vera and Dabrowski at the desk
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 1 of 2
+STYL/STYL_sc06_t001.5s.png
+    what: STYLE REFERENCE: scene 6 (present-day dispatch room, afternoon): wide shot of the full room, ONE wall screen with the green map of Poland, windows
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 2 of 2
+STYL/STYL_sc06_t006.0s.png
+    what: STYLE REFERENCE: scene 6: Marta (38) at her desk with headset, medium shot; desk layout, full room behind
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 2 of 2
+STYL/STYL_sc06_t012.0s.png
+    what: STYLE REFERENCE: scene 6: Marta (38) closer medium shot at her desk
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 2 of 2
+STYL/STYL_sc06_t040.0s.png
+    what: STYLE REFERENCE: scene 6: Marta (38) on the phone at her desk, phone at the ear far from the camera, mouth visible
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 2 of 2
+STYL/STYL_sc06_t057.0s.png
+    what: STYLE REFERENCE: scene 6: Marta (38) medium close shot, calm face, room and map behind
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 2 of 2
+STYL/STYL_sc06_t069.0s.png
+    what: STYLE REFERENCE: scene 6: Marta (38) seated at her desk, wider shot, chair and desk continuity
+    attach to: FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message 2 of 2
+media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg
+    what: dispatch room main view; shows the grey two-door cabinet (UJ9-16)
+    attach to: block 44 (UJ9-16)
+media/referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v6.jpg
+    what: full dispatch room, afternoon (scene 8); base for block B3
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block B3, block 30 (UJ9-01)
+media/referencje/miejsca/M02_PSE_SALA_PL_widok_S_v5.jpg
+    what: dispatch room back wall (duty officer background, UJ9-02); do not show the glass doors
+    attach to: block 31 (UJ9-02)
+media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg
+    what: university laboratory with the green blackboard (scene 7, lab); base for block B1
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block B1, block 1 (UJ8-01), block 2 (UJ8-02), block 3 (UJ8-03), block 4 (UJ8-04), block 5 (UJ8-05/06), block 6 (UJ8-07), block 7 (UJ8-08), block 8 (UJ8-09), block 9 (UJ8-10), block 10 (UJ8-11), block 11 (UJ8-12), block 12 (UJ8-13), block 13 (UJ8-14), block 14 (UJ8-15), block 15 (UJ8-16), block 16 (UJ8-17), block 17 (UJ8-18), block 18 (UJ8-19)
+media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg
+    what: family kitchen (scene 7); must be MIRRORED in block B2 before use
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block B2
+media/referencje/postacie/AGA_dzis34_glowny.jpg
+    what: character reference: AGA_dzis34_glowny
+    attach to: optional: named in sections 3-4 of the brief (characters / locations), not tied to one block
+media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg
+    what: character reference: DABROWSKI_P2_41_3_4_lewo
+    attach to: block 4 (UJ8-04), block 7 (UJ8-08), block 9 (UJ8-10), block 12 (UJ8-13), block 20 (UJ8-21)
+media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg
+    what: character reference: DABROWSKI_P2_41_glowny
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block 2 (UJ8-02), block 4 (UJ8-04), block 5 (UJ8-05/06), block 6 (UJ8-07), block 7 (UJ8-08), block 9 (UJ8-10), block 10 (UJ8-11), block 12 (UJ8-13), block 13 (UJ8-14), block 14 (UJ8-15), block 15 (UJ8-16), block 16 (UJ8-17), block 17 (UJ8-18), block 19 (UJ8-20), block 20 (UJ8-21), block 22 (UJ8-23), block 26 (UJ8-27), block 27 (UJ8-28), block 28 (UJ8-29)
+media/referencje/postacie/DABROWSKI_P2_41_profil_lewo.jpg
+    what: character reference: DABROWSKI_P2_41_profil_lewo
+    attach to: optional: named in sections 3-4 of the brief (characters / locations), not tied to one block
+media/referencje/postacie/DABROWSKI_P2_41_tyl.jpg
+    what: character reference: DABROWSKI_P2_41_tyl
+    attach to: block 16 (UJ8-17)
+media/referencje/postacie/DYZURNA_30_3_4_lewo.jpg
+    what: character reference: DYZURNA_30_3_4_lewo
+    attach to: block 31 (UJ9-02)
+media/referencje/postacie/DYZURNA_30_glowny.jpg
+    what: character reference: DYZURNA_30_glowny
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block 31 (UJ9-02)
+media/referencje/postacie/DYZURNA_30_sylwetka.jpg
+    what: character reference: DYZURNA_30_sylwetka
+    attach to: optional: named in sections 3-4 of the brief (characters / locations), not tied to one block
+media/referencje/postacie/MARTA_38_3_4_lewo.jpg
+    what: character reference: MARTA_38_3_4_lewo
+    attach to: block 33 (UJ9-04), block 34 (UJ9-05), block 36 (UJ9-07), block 39 (UJ9-10), block 41 (UJ9-13), block 43 (UJ9-15)
+media/referencje/postacie/MARTA_38_3_4_prawo.jpg
+    what: character reference: MARTA_38_3_4_prawo
+    attach to: block 32 (UJ9-03)
+media/referencje/postacie/MARTA_38_glowny.jpg
+    what: character reference: MARTA_38_glowny
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block 32 (UJ9-03), block 33 (UJ9-04), block 34 (UJ9-05), block 35 (UJ9-06), block 36 (UJ9-07), block 37 (UJ9-08), block 38 (UJ9-09), block 39 (UJ9-10), block 41 (UJ9-13), block 42 (UJ9-14), block 43 (UJ9-15), block 45 (UJ9-17)
+media/referencje/postacie/MARTA_38_profil_prawo.jpg
+    what: character reference: MARTA_38_profil_prawo
+    attach to: optional: named in sections 3-4 of the brief (characters / locations), not tied to one block
+media/referencje/postacie/MARTA_38_tyl.jpg
+    what: character reference: MARTA_38_tyl
+    attach to: block 30 (UJ9-01), block 41 (UJ9-13), block 42 (UJ9-14)
+media/referencje/postacie/TOMEK_35_3_4_prawo.jpg
+    what: character reference: TOMEK_35_3_4_prawo
+    attach to: block 38 (UJ9-09), block 40 (UJ9-11/12)
+media/referencje/postacie/TOMEK_35_glowny.jpg
+    what: character reference: TOMEK_35_glowny
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block 30 (UJ9-01), block 37 (UJ9-08), block 38 (UJ9-09), block 40 (UJ9-11/12)
+media/referencje/postacie/TOMEK_35_sylwetka.jpg
+    what: character reference: TOMEK_35_sylwetka
+    attach to: block 30 (UJ9-01), block 37 (UJ9-08)
+media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg
+    what: character reference: VERA_P2_35_3_4_prawo
+    attach to: block 3 (UJ8-03), block 8 (UJ8-09), block 11 (UJ8-12), block 21 (UJ8-22), block 25 (UJ8-26), block 29 (UJ8-30)
+media/referencje/postacie/VERA_P2_35_glowny.jpg
+    what: character reference: VERA_P2_35_glowny
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block 2 (UJ8-02), block 3 (UJ8-03), block 5 (UJ8-05/06), block 6 (UJ8-07), block 7 (UJ8-08), block 8 (UJ8-09), block 10 (UJ8-11), block 11 (UJ8-12), block 13 (UJ8-14), block 14 (UJ8-15), block 15 (UJ8-16), block 16 (UJ8-17), block 17 (UJ8-18), block 19 (UJ8-20), block 21 (UJ8-22), block 22 (UJ8-23), block 23 (UJ8-24), block 24 (UJ8-25), block 25 (UJ8-26), block 26 (UJ8-27), block 28 (UJ8-29), block 29 (UJ8-30)
+media/referencje/postacie/VERA_P2_35_profil_prawo.jpg
+    what: character reference: VERA_P2_35_profil_prawo
+    attach to: optional: named in sections 3-4 of the brief (characters / locations), not tied to one block
+media/referencje/postacie/VERA_P2_35_tyl.jpg
+    what: character reference: VERA_P2_35_tyl
+    attach to: block 16 (UJ8-17), block 17 (UJ8-18)
+media/scena2/wideo/S2-H_klatka_3.5s.png
+    what: frame from scene 3: the same grey two-door cabinet, closed (UJ9-16)
+    attach to: block 44 (UJ9-16)
+media/scena5/klatki/S6-stanowisko_ref_v6.jpg
+    what: Marta's desk, canon from scene 6
+    attach to: block 32 (UJ9-03), block 42 (UJ9-14), block 43 (UJ9-15)
+media/scena5/klatki/UJ7-02_start_v6.jpg
+    what: accepted scene 6 frame; the card derives the UJ9-03 framing from it
+    attach to: block 32 (UJ9-03)
+media/scena5/klatki/UJ7-11_start_v5.jpg
+    what: accepted scene 6 frame; canon of the room background
+    attach to: optional: named in sections 3-4 of the brief (characters / locations), not tied to one block

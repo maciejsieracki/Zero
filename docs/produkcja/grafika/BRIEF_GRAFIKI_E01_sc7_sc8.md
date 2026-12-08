@@ -19,6 +19,8 @@ Plik dla zewnętrznego systemu generowania obrazów (czat, bez dostępu do repoz
 
 **Paczka plików:** `media/grafika_brief/E01_sc7_sc8_referencje.zip` — folder `STYL/` (klatki z gotowych scen 5 i 6), wszystkie referencje postaci i miejsc pod tymi samymi ścieżkami co w briefie oraz `INDEKS.txt` (który plik do którego bloku).
 
+**Wariant bez ręcznego dołączania (czat sam pobiera z GitHuba):** instrukcja krok po kroku z pełnymi adresami plików — `media/grafika_brief/INSTRUKCJA_DLA_CZATU.md`.
+
 Najpierw załącz 12 obrazów z folderu `STYL/` z paczki jako wzorzec stylu, w dwóch wiadomościach po 6 obrazów (pierwsza: 6 plików `STYL_sc05_*`, druga: 6 plików `STYL_sc06_*`), każda z dopiskiem „style reference, wait”. Klatki STYL są wzorem wyłącznie stylu rysunku, światła i koloru, NIE twarzy ani wieku (Vera ma na nich 24 lata, Dąbrowski 30); twarze i wiek bierze się tylko z referencji postaci. Otwarte usta i rekwizyty widoczne na klatkach STYL (np. smartfon przy uchu Marty) nie są wzorem. Potem wklej blok poniżej.
 
 Dołącz do tej wiadomości (jako obrazy): `media/referencje/postacie/VERA_P2_35_glowny.jpg`, `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`, `media/referencje/postacie/MARTA_38_glowny.jpg`, `media/referencje/postacie/TOMEK_35_glowny.jpg`, `media/referencje/postacie/DYZURNA_30_glowny.jpg`, `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`, `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg`, `media/referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v6.jpg`. Jeśli czat przyjmuje mniej obrazów w jednej wiadomości, dołącz je w kilku wiadomościach z dopiskiem „reference, wait”.
