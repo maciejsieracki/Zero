@@ -768,3 +768,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   (ok. 5–7 lat, dziewczynka), w ramach ECHO-204 (bez pytania, limit 3000 kredytów). Stare nagrania do `odrzucone/`
   po akceptacji nowych. Język kwestii bez zmian względem obecnych nagrań (decyzja językowa nadal otwarta).
 - Q36 („Esa” / „E-es-a”) nadal otwarte — w v3 bez zmian w tej kwestii.
+
+## ECHO-208 (2026-12-08) — Q36 = B: „ESA” czytane literowo „E-es-a”
+
+- Właściciel po odsłuchu pliku odsluch_WY03/E01-S06-006_ESA_wariant_literowany.mp3: „To jest lepsze.”
+- Obowiązuje wymowa literowana „E-es-a” (zgodnie z ECHO-189: skróty fonetycznie). Kwestia S06-006 w scenach 7–8 v3
+  z tym nagraniem (lub nowym, jeśli wariant ma wadę techniczną); wersja „Esa” do `odrzucone/` po akceptacji v3.
+  Ta sama wymowa we wszystkich przyszłych kwestiach ze skrótem ESA.
