@@ -806,3 +806,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Właściciel: „jedna[k] to jest lepsze E01-P2-015_v2.mp3”.
 - Obowiązuje głos A (w raporcie rundy 3 „Mithi”, MIl0Flub6Sc9KSkX2A42). P2-015 = _v2; P2-017 nagrać tym głosem.
 - ODCZYT ORKIESTRATORA: „jedna” = „jednak”, czyli zmiana zdania względem ECHO-211. Do sprostowania jednym zdaniem.
+
+## ECHO-213 (2026-12-08) — Karty ujęć sc. 7 i 8 z dokładnymi oknami ust, mierzonymi z finalnego audio
+
+- Słowa właściciela: „Jak policzysz dokładnie dźwięk w audio po poprawkach wszystkich, to rozpisz dokładnie też scenariusz
+  do filmu, żeby [nie] trzeba było poprawiać ust. Główne parametry, czyli usta, muszą być dokładnie zmierzone i oznaczone
+  w czasie. W sensie mowa.”
+- ODCZYT ORKIESTRATORA: „żeby trzeba było” = „żeby nie trzeba było”. Do sprostowania jednym zdaniem.
+- Po zaakceptowanym audio sc. 7 (v5) i sc. 8 (v3): dla każdego ujęcia zmierzyć z finalnego stemu mowy kto mówi, start
+  i koniec mowy (czas sceny i czas klipu, dokładność do 0,01 s), granice słów i pauzy > 0,2 s; oznaczyć, czy postać
+  mówiąca jest w kadrze (usta widoczne) czy poza kadrem. Wpisać do kart ujęć jako obowiązujące okna ust dla wideo.
