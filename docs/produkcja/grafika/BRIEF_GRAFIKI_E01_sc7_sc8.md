@@ -17,9 +17,15 @@ Plik dla zewnętrznego systemu generowania obrazów (czat, bez dostępu do repoz
 
 ## 1. WKLEJ NAJPIERW (instrukcja dla czatu)
 
+**Paczka plików:** `media/grafika_brief/E01_sc7_sc8_referencje.zip` — folder `STYL/` (klatki z gotowych scen 5 i 6), wszystkie referencje postaci i miejsc pod tymi samymi ścieżkami co w briefie oraz `INDEKS.txt` (który plik do którego bloku).
+
+Najpierw załącz obrazy z folderu `STYL/` z paczki jako wzorzec stylu (jedna wiadomość, dopisek „style reference, wait”). Potem wklej blok poniżej.
+
 Dołącz do tej wiadomości (jako obrazy): `media/referencje/postacie/VERA_P2_35_glowny.jpg`, `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`, `media/referencje/postacie/MARTA_38_glowny.jpg`, `media/referencje/postacie/TOMEK_35_glowny.jpg`, `media/referencje/postacie/DYZURNA_30_glowny.jpg`, `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`, `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg`, `media/referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v6.jpg`. Jeśli czat przyjmuje mniej obrazów w jednej wiadomości, dołącz je w kilku wiadomościach z dopiskiem „reference, wait”.
 
 ```text
+First I attach the images from the STYL folder: they are frames from finished scenes of this series and they are the
+style reference for every image you make (line art, shading, colours, light, faces).
 You are helping me produce START FRAMES (single still images) for an animated mini-series. Each frame is the first
 frame of a short video clip that will be animated later by a separate video generator, so every image must be a clean,
 calm, consistent film frame.
