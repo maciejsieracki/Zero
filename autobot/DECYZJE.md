@@ -816,3 +816,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Po zaakceptowanym audio sc. 7 (v5) i sc. 8 (v3): dla każdego ujęcia zmierzyć z finalnego stemu mowy kto mówi, start
   i koniec mowy (czas sceny i czas klipu, dokładność do 0,01 s), granice słów i pauzy > 0,2 s; oznaczyć, czy postać
   mówiąca jest w kadrze (usta widoczne) czy poza kadrem. Wpisać do kart ujęć jako obowiązujące okna ust dla wideo.
+
+## ECHO-214 (2026-12-08) — Odsłuch sc. 7: akcent Agi, szew muzyki, „Dobranoc” pod krzesłem — bez zmian
+
+- Właściciel: „Jeden, dwa i trzy, o które pytasz, jest ok, nic nie zmieniamy.”
+- Zaakceptowane: (1) wymowa głosu A małej Agi, (2) szew pętli muzyki kuchni ok. 127,2 s, (3) nakładka krzesła na
+  „Dobranoc” (P2-011). Runda 6 (luka muzyki 92–95,9 s, ECHO-206) trwa dalej.
