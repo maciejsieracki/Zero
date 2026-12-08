@@ -1,0 +1,78 @@
+{
+ "temat": "AUDIO sc. 7-8 runda 5 (ECHO-211)",
+ "limit_kredytow": 3000,
+ "licznik_konta_start": 52935,
+ "wywolania": [
+  {
+   "typ": "tts",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v5.mp3",
+   "tekst": "[excited, drawn-out] Pappaaaaa. Jutro park?",
+   "voice_id": "EeQEodFZVtBkjtgK3HBc",
+   "licznik_przed": 52935,
+   "licznik_po": 52935
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v5.mp3",
+   "tekst_stt": "Papa. Jutro park?",
+   "licznik_przed": 52935,
+   "licznik_po": 52935
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v6.mp3",
+   "tekst": "[excited, drawn-out] Pappaaaaa. Jutro park?",
+   "voice_id": "EeQEodFZVtBkjtgK3HBc",
+   "licznik_przed": 52935,
+   "licznik_po": 52935
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v6.mp3",
+   "tekst_stt": "Papaaa. Jutro park?",
+   "licznik_przed": 52935,
+   "licznik_po": 52935
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v7.mp3",
+   "tekst": "[excited, drawn-out] Pappaaaaa. Jutro park?",
+   "voice_id": "MIl0Flub6Sc9KSkX2A42",
+   "licznik_przed": 52935,
+   "licznik_po": 52935
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v7.mp3",
+   "tekst_stt": "Papa! Jutro park?",
+   "licznik_przed": 52935,
+   "licznik_po": 52935
+  },
+  {
+   "typ": "tts",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v8.mp3",
+   "tekst": "[excited, drawn-out] Pappaaaaa. Jutro park?",
+   "voice_id": "MIl0Flub6Sc9KSkX2A42",
+   "licznik_przed": 52935,
+   "licznik_po": 52935
+  },
+  {
+   "typ": "stt",
+   "id": "E01-P2-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v8.mp3",
+   "tekst_stt": "Papa! Jutro park?",
+   "licznik_przed": 52935,
+   "licznik_po": 52935
+  }
+ ],
+ "licznik_konta_ostatni": 53015,
+ "razem_z_licznika": 80,
+ "uwaga": "odczyt koncowy licznika; v5/v6 = glos C (Piku) nagrane przed ECHO-212, nieuzyte; v7/v8 = glos A (Mithi)"
+}

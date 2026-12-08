@@ -1,0 +1,1349 @@
+{
+ "opis": "Scena 7: pelne audio (bez obrazu), runda 5 (ECHO-206/209/212); os montazu przyszlego wideo",
+ "skrypt": "media/audio_scen/E01/zloz_audio_sc7_sc8_v5.py",
+ "fps": 24,
+ "dlugosc_s": 147.7917,
+ "sr": 48000,
+ "pliki": {
+  "mix": "media/audio_scen/E01/E01_SCENA07_audio_v5.flac",
+  "odsluch": "media/audio_scen/E01/E01_SCENA07_audio_v5.mp3",
+  "stemy": {
+   "mowa": "media/audio_scen/E01/E01_SCENA07_stem_mowa_v5.flac",
+   "tlo": "media/audio_scen/E01/E01_SCENA07_stem_tlo_v5.flac",
+   "efekty": "media/audio_scen/E01/E01_SCENA07_stem_efekty_v5.flac",
+   "muzyka": "media/audio_scen/E01/E01_SCENA07_stem_muzyka_v5.flac"
+  }
+ },
+ "zasady": {
+  "mowa_lufs_stereo": -20.5,
+  "mowa_lufs_kwestii_mono": -23.51,
+  "pomiar_kwestii": "odcinek mowy (bez ciszy)",
+  "tp_kwestii_max_dBTP": -1.2,
+  "efekty_dB": -3.01,
+  "tlo_mediana_M_stereo": -61.8,
+  "muzyka_dB_wzgl_pliku": {
+   "przed_po": -18.8,
+   "pod_dialogiem": -23.3,
+   "rampa_s": 0.5
+  },
+  "limiter": false,
+  "normalizacja_miksu": false
+ },
+ "dialog_od_s": 9.5,
+ "dialog_do_s": 136.912,
+ "pary_max_1s": [
+  [
+   "E01-P2-002",
+   "E01-P2-003"
+  ],
+  [
+   "E01-P2-003",
+   "E01-P2-004"
+  ],
+  [
+   "E01-P2-005",
+   "E01-P2-006"
+  ],
+  [
+   "E01-P2-006",
+   "E01-P2-007"
+  ],
+  [
+   "E01-P2-008",
+   "E01-P2-009"
+  ],
+  [
+   "E01-P2-010",
+   "E01-P2-011"
+  ],
+  [
+   "E01-P2-012",
+   "E01-P2-013"
+  ],
+  [
+   "E01-P2-013",
+   "E01-P2-014"
+  ],
+  [
+   "E01-P2-015",
+   "E01-P2-016"
+  ]
+ ],
+ "wyjatki_przerw_akcja": [
+  {
+   "z": "E01-P2-010",
+   "do": "E01-P2-011",
+   "powod": "UJ8-16 1:1 (4,7-7,0 s: stuka stosem o blat i bierze go w obie rece) - akcja, ECHO-176"
+  }
+ ],
+ "ujecia": [
+  {
+   "ujecie": "UJ8-01",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 0.0,
+   "koniec_s": 4.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-02",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 4.0,
+   "koniec_s": 8.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-03",
+   "dlugosc_klipu_karta_s": 14,
+   "in_s": 0.0,
+   "out_s": 12.125,
+   "in_klatka": 0,
+   "out_klatka": 291,
+   "start_s": 8.0,
+   "koniec_s": 20.125,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-04",
+   "dlugosc_klipu_karta_s": 10,
+   "in_s": 0.0,
+   "out_s": 8.7917,
+   "in_klatka": 0,
+   "out_klatka": 211,
+   "start_s": 20.125,
+   "koniec_s": 28.9167,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-05/06",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 1.0,
+   "out_s": 7.0,
+   "in_klatka": 24,
+   "out_klatka": 168,
+   "start_s": 28.9167,
+   "koniec_s": 34.9167,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-07",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "in_klatka": 0,
+   "out_klatka": 120,
+   "start_s": 34.9167,
+   "koniec_s": 39.9167,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-08",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 3.75,
+   "in_klatka": 0,
+   "out_klatka": 90,
+   "start_s": 39.9167,
+   "koniec_s": 43.6667,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-09",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.9167,
+   "out_s": 2.0833,
+   "in_klatka": 22,
+   "out_klatka": 50,
+   "start_s": 43.6667,
+   "koniec_s": 44.8333,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-10",
+   "dlugosc_klipu_karta_s": 11,
+   "in_s": 1.0833,
+   "out_s": 8.0,
+   "in_klatka": 26,
+   "out_klatka": 192,
+   "start_s": 44.8333,
+   "koniec_s": 51.75,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-11",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 51.75,
+   "koniec_s": 55.75,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-12",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 4.3333,
+   "in_klatka": 0,
+   "out_klatka": 104,
+   "start_s": 55.75,
+   "koniec_s": 60.0833,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-13",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 1.0833,
+   "out_s": 6.0,
+   "in_klatka": 26,
+   "out_klatka": 144,
+   "start_s": 60.0833,
+   "koniec_s": 65.0,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-14",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 65.0,
+   "koniec_s": 69.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-15",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "in_klatka": 0,
+   "out_klatka": 120,
+   "start_s": 69.0,
+   "koniec_s": 74.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-16",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.0,
+   "out_s": 7.0,
+   "in_klatka": 0,
+   "out_klatka": 168,
+   "start_s": 74.0,
+   "koniec_s": 81.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-17",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 1.0833,
+   "out_s": 7.0,
+   "in_klatka": 26,
+   "out_klatka": 168,
+   "start_s": 81.0,
+   "koniec_s": 86.9167,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-18",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "in_klatka": 0,
+   "out_klatka": 120,
+   "start_s": 86.9167,
+   "koniec_s": 91.9167,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-19",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 91.9167,
+   "koniec_s": 95.9167,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-20",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 95.9167,
+   "koniec_s": 99.9167,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-21",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 4.9167,
+   "in_klatka": 0,
+   "out_klatka": 118,
+   "start_s": 99.9167,
+   "koniec_s": 104.8333,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-22",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 1.0,
+   "out_s": 4.7083,
+   "in_klatka": 24,
+   "out_klatka": 113,
+   "start_s": 104.8333,
+   "koniec_s": 108.5417,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-23",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 1.0,
+   "out_s": 7.0,
+   "in_klatka": 24,
+   "out_klatka": 168,
+   "start_s": 108.5417,
+   "koniec_s": 114.5417,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-24",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 114.5417,
+   "koniec_s": 118.5417,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-25",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.0,
+   "out_s": 5.1667,
+   "in_klatka": 0,
+   "out_klatka": 124,
+   "start_s": 118.5417,
+   "koniec_s": 123.7083,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-26",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.9167,
+   "out_s": 5.0,
+   "in_klatka": 22,
+   "out_klatka": 120,
+   "start_s": 123.7083,
+   "koniec_s": 127.7917,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ8-27",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "in_klatka": 0,
+   "out_klatka": 120,
+   "start_s": 127.7917,
+   "koniec_s": 132.7917,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-28",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.0,
+   "out_s": 7.0,
+   "in_klatka": 0,
+   "out_klatka": 168,
+   "start_s": 132.7917,
+   "koniec_s": 139.7917,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-29",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 139.7917,
+   "koniec_s": 143.7917,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ8-30",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 143.7917,
+   "koniec_s": 147.7917,
+   "przyciete": false
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "E01-P2-001",
+   "postac": "VERA",
+   "tekst_scenariusza": "Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny -- zadziała na XY, ale też na część XX z anomalią chromosomową.",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-001_v3.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-03",
+   "start_pliku_s": 9.39,
+   "koniec_pliku_s": 19.07,
+   "mowa_od_s": 9.5,
+   "mowa_do_s": 18.91,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    10.91
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -21.0,
+   "wzmocnienie_dB": -2.51,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -5.2,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-002",
+   "postac": "DABROWSKI",
+   "tekst_scenariusza": "Masz rację. Diabeł tkwi w wariancie rs1799945.",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-002.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-04",
+   "start_pliku_s": 22.005,
+   "koniec_pliku_s": 29.045,
+   "mowa_od_s": 22.125,
+   "mowa_do_s": 28.535,
+   "okno_ust_w_klipie_s": [
+    2.0,
+    8.41
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -24.9,
+   "wzmocnienie_dB": 1.39,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -3.0,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-003",
+   "postac": "VERA",
+   "tekst_scenariusza": "Właśnie. Więc musimy --",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-003.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-05/06",
+   "start_pliku_s": 29.417,
+   "koniec_pliku_s": 31.337,
+   "mowa_od_s": 29.417,
+   "mowa_do_s": 31.127,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    3.21
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -17.1,
+   "wzmocnienie_dB": -6.41,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -8.3,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-004",
+   "postac": "DABROWSKI",
+   "tekst_scenariusza": "-- wbudować drugi filtr. Tak.",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-004.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-05/06",
+   "start_pliku_s": 31.197,
+   "koniec_pliku_s": 33.597,
+   "mowa_od_s": 31.217,
+   "mowa_do_s": 33.057,
+   "okno_ust_w_klipie_s": [
+    3.3,
+    5.14
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -22.1,
+   "wzmocnienie_dB": -1.41,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -3.8,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-005",
+   "postac": "DABROWSKI",
+   "tekst_scenariusza": "Wiesz, co jest w tym niezwykłe?",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-005_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-08",
+   "start_pliku_s": 41.297,
+   "koniec_pliku_s": 43.377,
+   "mowa_od_s": 41.417,
+   "mowa_do_s": 43.257,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    3.34
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -26.0,
+   "wzmocnienie_dB": 2.49,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -3.2,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-006",
+   "postac": "VERA",
+   "tekst_scenariusza": "Co?",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-006_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-09",
+   "start_pliku_s": 43.92,
+   "koniec_pliku_s": 44.8,
+   "mowa_od_s": 44.05,
+   "mowa_do_s": 44.42,
+   "okno_ust_w_klipie_s": [
+    1.3,
+    1.67
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -26.4,
+   "wzmocnienie_dB": 2.89,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -6.3,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-007",
+   "postac": "DABROWSKI",
+   "tekst_scenariusza": "Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja nie widziałem.",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-007.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-10",
+   "start_pliku_s": 45.23,
+   "koniec_pliku_s": 50.83,
+   "mowa_od_s": 45.25,
+   "mowa_do_s": 50.48,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    6.73
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -23.3,
+   "wzmocnienie_dB": -0.21,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -2.3,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-008",
+   "postac": "VERA",
+   "tekst_scenariusza": "Pracowałam nad tym od wielu lat.",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-008_v3.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-12",
+   "start_pliku_s": 57.16,
+   "koniec_pliku_s": 60.04,
+   "mowa_od_s": 57.25,
+   "mowa_do_s": 59.69,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    3.94
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -24.3,
+   "wzmocnienie_dB": -0.71,
+   "korekta_zamierzona_dB": -1.5,
+   "cel_stereo_LUFS": -22.0,
+   "tp_kwestii_dBTP": -7.7,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-009",
+   "postac": "DABROWSKI",
+   "tekst_scenariusza": "Dlatego mówię.",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-009.mp3",
+   "wyciecie_pliku_s": [
+    0.88,
+    2.24
+   ],
+   "ujecie": "UJ8-13",
+   "start_pliku_s": 60.42,
+   "koniec_pliku_s": 61.78,
+   "mowa_od_s": 60.5,
+   "mowa_do_s": 61.38,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.38
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -25.3,
+   "wzmocnienie_dB": 1.79,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -7.7,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-010",
+   "postac": "DABROWSKI",
+   "tekst_scenariusza": "Jest późno. Jutro o ósmej mamy radę wydziału.",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-010.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-16",
+   "start_pliku_s": 75.19,
+   "koniec_pliku_s": 78.79,
+   "mowa_od_s": 75.3,
+   "mowa_do_s": 78.51,
+   "okno_ust_w_klipie_s": [
+    1.3,
+    4.51
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -27.0,
+   "wzmocnienie_dB": 3.49,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -5.5,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-011",
+   "postac": "VERA",
+   "tekst_scenariusza": "Będę na ósmą. Dobranoc.",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-011_v3.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-17",
+   "start_pliku_s": 81.377,
+   "koniec_pliku_s": 83.937,
+   "mowa_od_s": 81.417,
+   "mowa_do_s": 83.627,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    3.71
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -21.7,
+   "wzmocnienie_dB": -1.81,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -5.9,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-012",
+   "postac": "DABROWSKI",
+   "tekst_scenariusza": "Vera -- gdzie jest wydruk z serii trzeciej?",
+   "plik": "media/audio_scen/E01/nagrania/E01-P2-012_v3.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-21",
+   "start_pliku_s": 101.137,
+   "koniec_pliku_s": 104.737,
+   "mowa_od_s": 101.217,
+   "mowa_do_s": 104.437,
+   "okno_ust_w_klipie_s": [
+    1.3,
+    4.52
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -27.2,
+   "wzmocnienie_dB": 3.69,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -1.3,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-013",
+   "postac": "VERA",
+   "tekst_scenariusza": "Na twoim biurku, pod czerwonym segregatorem.",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-013_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-22",
+   "start_pliku_s": 105.263,
+   "koniec_pliku_s": 108.383,
+   "mowa_od_s": 105.333,
+   "mowa_do_s": 108.113,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    4.28
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -22.3,
+   "wzmocnienie_dB": -1.21,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -7.3,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-014",
+   "postac": "DABROWSKI",
+   "tekst_scenariusza": "Pod czerwonym. (wstaje, idzie) Już widzę.",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-014.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-23",
+   "start_pliku_s": 109.012,
+   "koniec_pliku_s": 111.252,
+   "mowa_od_s": 109.042,
+   "mowa_do_s": 111.112,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    3.57
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -25.5,
+   "wzmocnienie_dB": 1.99,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -2.7,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  },
+  {
+   "id": "E01-P2-015",
+   "postac": "AGA",
+   "tekst_scenariusza": "Mamma! Pappa powiedział, że możemy jutro do parku!",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-015_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-25",
+   "start_pliku_s": 119.962,
+   "koniec_pliku_s": 123.962,
+   "mowa_od_s": 120.042,
+   "mowa_do_s": 123.692,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    5.15
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -21.8,
+   "wzmocnienie_dB": -1.71,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -9.0,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA (jezyk): glos dziecka wg ECHO-207; jezyk PL zamiast NO - decyzja 7 otwarta"
+  },
+  {
+   "id": "E01-P2-016",
+   "postac": "VERA",
+   "tekst_scenariusza": "Powiedział? To znaczy, że idziemy.",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-016.mp3",
+   "wyciecie_pliku_s": "zanik",
+   "ujecie": "UJ8-26",
+   "start_pliku_s": 124.032,
+   "koniec_pliku_s": 126.352,
+   "mowa_od_s": 124.092,
+   "mowa_do_s": 126.332,
+   "okno_ust_w_klipie_s": [
+    1.3,
+    3.54
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -19.0,
+   "wzmocnienie_dB": -4.51,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -6.6,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA: wariant norweski (scenariusz: po norwesku) - decyzja 7"
+  },
+  {
+   "id": "E01-P2-017",
+   "postac": "AGA",
+   "tekst_scenariusza": "Pappaaaaa. Jutro park?",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-017_v7.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-27",
+   "start_pliku_s": 129.202,
+   "koniec_pliku_s": 132.242,
+   "mowa_od_s": 129.292,
+   "mowa_do_s": 131.912,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    4.12
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -21.3,
+   "wzmocnienie_dB": -2.21,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -5.3,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa"
+  },
+  {
+   "id": "E01-P2-018",
+   "postac": "DABROWSKI",
+   "tekst_scenariusza": "Jutro park. Obiecuję.",
+   "plik": "media/elevenlabs_nowe/E01/E01-P2-018.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-28",
+   "start_pliku_s": 135.062,
+   "koniec_pliku_s": 137.302,
+   "mowa_od_s": 135.092,
+   "mowa_do_s": 136.912,
+   "okno_ust_w_klipie_s": [
+    2.3,
+    4.12
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -25.1,
+   "wzmocnienie_dB": 1.59,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -5.2,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "TYMCZASOWA: glos Dabrowskiego P2 (Matt) - decyzja 8 (odsluch porownawczy ze sc. 5)"
+  }
+ ],
+ "efekty": [
+  {
+   "opis": "kreda: strzalka Marka",
+   "plik": "media/audio_scen/E01/sfx/P2_kreda_pisanie_tablica_v1.mp3",
+   "wyciecie_pliku_s": [
+    0.0,
+    0.9
+   ],
+   "ujecie": "UJ8-02",
+   "moment_w_klipie_s": 0.3,
+   "start_s": 4.3,
+   "koniec_s": 5.2,
+   "cel": "lufs -38, potem -3.01 dB",
+   "szczyt_dBFS": -28.8,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "kreda: znak poprawki Very",
+   "plik": "media/audio_scen/E01/sfx/P2_kreda_pisanie_tablica_v1.mp3",
+   "wyciecie_pliku_s": [
+    0.0,
+    0.9
+   ],
+   "ujecie": "UJ8-02",
+   "moment_w_klipie_s": 1.85,
+   "start_s": 5.85,
+   "koniec_s": 6.75,
+   "cel": "lufs -40, potem -3.01 dB",
+   "szczyt_dBFS": -30.8,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "kreda: krotkie stukniecie",
+   "plik": "media/audio_scen/E01/sfx/P2_kreda_pisanie_tablica_v1.mp3",
+   "wyciecie_pliku_s": [
+    2.0,
+    2.4
+   ],
+   "ujecie": "UJ8-02",
+   "moment_w_klipie_s": 2.6,
+   "start_s": 6.44,
+   "koniec_s": 6.84,
+   "cel": "peak -30, potem -3.01 dB",
+   "szczyt_dBFS": -33.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "kreda odlozona na polke (2x)",
+   "plik": "media/audio_scen/E01/sfx/P2_kreda_odlozenie_polka_v1.mp3",
+   "wyciecie_pliku_s": [
+    0.0,
+    0.62
+   ],
+   "ujecie": "UJ8-07",
+   "moment_w_klipie_s": 0.2,
+   "start_s": 35.117,
+   "koniec_s": 35.737,
+   "cel": "peak -30, potem -3.01 dB",
+   "szczyt_dBFS": -33.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "krzeslo drewniane: Vera siada",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_krzeslo_drewniane_siadanie_v1.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-07",
+   "moment_w_klipie_s": 1.3,
+   "start_s": 36.217,
+   "koniec_s": 36.817,
+   "cel": "peak -28, potem -3.01 dB",
+   "szczyt_dBFS": -31.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "krzeslo drewniane: Marek siada",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_krzeslo_drewniane_siadanie_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-07",
+   "moment_w_klipie_s": 2.4,
+   "start_s": 37.317,
+   "koniec_s": 37.917,
+   "cel": "peak -29, potem -3.01 dB",
+   "szczyt_dBFS": -32.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "krzeslo drewniane: Marek wstaje",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_krzeslo_drewniane_szuranie_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-15",
+   "moment_w_klipie_s": 0.9,
+   "start_s": 69.9,
+   "koniec_s": 71.26,
+   "cel": "peak -30, potem -3.01 dB",
+   "szczyt_dBFS": -33.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "kartki zgarniane z blatu",
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "wyciecie_pliku_s": [
+    0.6,
+    2.2
+   ],
+   "ujecie": "UJ8-15",
+   "moment_w_klipie_s": 3.6,
+   "start_s": 72.46,
+   "koniec_s": 74.06,
+   "cel": "peak -32, potem -3.01 dB",
+   "szczyt_dBFS": -35.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "kartki skladane w stos",
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "wyciecie_pliku_s": [
+    0.6,
+    1.6
+   ],
+   "ujecie": "UJ8-16",
+   "moment_w_klipie_s": 0.1,
+   "start_s": 73.96,
+   "koniec_s": 74.96,
+   "cel": "peak -36, potem -3.01 dB",
+   "szczyt_dBFS": -39.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "stos kartek stukniety o blat",
+   "plik": "media/audio_scen/E01/sfx/P2_kartki_stos_stukniecie_v1.mp3",
+   "wyciecie_pliku_s": [
+    0.0,
+    0.45
+   ],
+   "ujecie": "UJ8-16",
+   "moment_w_klipie_s": 4.7,
+   "start_s": 78.58,
+   "koniec_s": 79.03,
+   "cel": "peak -28, potem -3.01 dB",
+   "szczyt_dBFS": -31.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "stos kartek brany w obie rece (P4: UJ8-16 1:1)",
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "wyciecie_pliku_s": [
+    0.6,
+    1.3
+   ],
+   "ujecie": "UJ8-16",
+   "moment_w_klipie_s": 5.6,
+   "start_s": 79.48,
+   "koniec_s": 80.18,
+   "cel": "peak -38, potem -3.01 dB",
+   "szczyt_dBFS": -41.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "krzeslo drewniane: Vera wstaje",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_krzeslo_drewniane_szuranie_v1.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-17",
+   "moment_w_klipie_s": 3.5,
+   "start_s": 83.417,
+   "koniec_s": 84.777,
+   "cel": "peak -31, potem -3.01 dB",
+   "szczyt_dBFS": -34.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "klamka i otwarcie drzwi",
+   "plik": "media/elevenlabs_nowe/efekty/S2_drzwi_otwarcie.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-18",
+   "moment_w_klipie_s": 0.8,
+   "start_s": 87.407,
+   "koniec_s": 89.407,
+   "cel": "peak -28, potem -3.01 dB",
+   "szczyt_dBFS": -31.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "zamkniecie drzwi",
+   "plik": "media/elevenlabs_nowe/efekty/S2_drzwi_zamkniecie.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-18",
+   "moment_w_klipie_s": 2.7,
+   "start_s": 89.547,
+   "koniec_s": 91.027,
+   "cel": "peak -25, potem -3.01 dB",
+   "szczyt_dBFS": -28.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "lyzka drewniana w garnku",
+   "plik": "media/audio_scen/E01/sfx/P2_lyzka_drewniana_garnek_v1.mp3",
+   "wyciecie_pliku_s": [
+    0.0,
+    4.2
+   ],
+   "ujecie": "UJ8-20",
+   "moment_w_klipie_s": 0.0,
+   "start_s": 95.847,
+   "koniec_s": 100.047,
+   "cel": "lufs -42 (szczyt <= -27), potem -3.01 dB",
+   "szczyt_dBFS": -30.0,
+   "filtr": null,
+   "maska_mowy": true,
+   "status": "gotowy"
+  },
+  {
+   "opis": "kartka przewrocona",
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "wyciecie_pliku_s": [
+    0.6,
+    1.3
+   ],
+   "ujecie": "UJ8-20",
+   "moment_w_klipie_s": 2.5,
+   "start_s": 98.297,
+   "koniec_s": 98.997,
+   "cel": "peak -36, potem -3.01 dB",
+   "szczyt_dBFS": -39.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "lyzka w garnku (tylko w pauzach P2-012/013/014)",
+   "plik": "media/audio_scen/E01/sfx/P2_lyzka_drewniana_garnek_v1.mp3",
+   "wyciecie_pliku_s": [
+    1.0,
+    4.9
+   ],
+   "ujecie": "UJ8-22",
+   "moment_w_klipie_s": 1.0,
+   "start_s": 104.803,
+   "koniec_s": 108.703,
+   "cel": "lufs -48 (szczyt <= -30), potem -3.01 dB",
+   "szczyt_dBFS": -43.0,
+   "filtr": null,
+   "maska_mowy": true,
+   "status": "gotowy"
+  },
+  {
+   "opis": "lyzka w garnku (tlo, tylko w pauzach)",
+   "plik": "media/audio_scen/E01/sfx/P2_lyzka_drewniana_garnek_v1.mp3",
+   "wyciecie_pliku_s": [
+    1.5,
+    5.5
+   ],
+   "ujecie": "UJ8-23",
+   "moment_w_klipie_s": 2.9,
+   "start_s": 110.422,
+   "koniec_s": 114.422,
+   "cel": "lufs -48 (szczyt <= -30), potem -3.01 dB",
+   "szczyt_dBFS": -33.0,
+   "filtr": null,
+   "maska_mowy": true,
+   "status": "gotowy"
+  },
+  {
+   "opis": "kartki odlozone na stol",
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "wyciecie_pliku_s": [
+    0.6,
+    1.4
+   ],
+   "ujecie": "UJ8-23",
+   "moment_w_klipie_s": 3.6,
+   "start_s": 111.002,
+   "koniec_s": 111.802,
+   "cel": "peak -34, potem -3.01 dB",
+   "szczyt_dBFS": -37.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "krzeslo odsuniete (wstaje)",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_krzeslo_drewniane_szuranie_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-23",
+   "moment_w_klipie_s": 3.9,
+   "start_s": 111.442,
+   "koniec_s": 112.802,
+   "cel": "peak -30, potem -3.01 dB",
+   "szczyt_dBFS": -33.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "bieg dziecka do kuchni",
+   "plik": "media/audio_scen/E01/sfx/P2_bieg_dziecka_v1.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-24",
+   "moment_w_klipie_s": 0.4,
+   "start_s": 114.762,
+   "koniec_s": 117.242,
+   "cel": "peak -30, potem -3.01 dB",
+   "szczyt_dBFS": -33.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "TYMCZASOWY: mala Aga (decyzja 6-7)"
+  },
+  {
+   "opis": "bieg dziecka do taty",
+   "plik": "media/audio_scen/E01/sfx/P2_bieg_dziecka_v1.mp3",
+   "wyciecie_pliku_s": [
+    0.0,
+    1.2
+   ],
+   "ujecie": "UJ8-27",
+   "moment_w_klipie_s": 0.3,
+   "start_s": 127.922,
+   "koniec_s": 129.122,
+   "cel": "peak -32, potem -3.01 dB",
+   "szczyt_dBFS": -35.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "TYMCZASOWY: mala Aga (decyzja 6-7)"
+  },
+  {
+   "opis": "wydruk polozony na stole",
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_zeszyt_na_blat_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-27",
+   "moment_w_klipie_s": 2.1,
+   "start_s": 129.842,
+   "koniec_s": 130.442,
+   "cel": "peak -30, potem -3.01 dB",
+   "szczyt_dBFS": -33.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "szelest ubran: podnosi Age",
+   "plik": "media/scena5/montaz/sfx/S6_kurtka_szelest_v1.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ8-28",
+   "moment_w_klipie_s": 0.4,
+   "start_s": 133.092,
+   "koniec_s": 134.292,
+   "cel": "lufs -44, potem -3.01 dB",
+   "szczyt_dBFS": -32.3,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "gotowy"
+  },
+  {
+   "opis": "smiech Agi",
+   "plik": "media/audio_scen/E01/sfx/P2_smiech_dziewczynki_v1.mp3",
+   "wyciecie_pliku_s": [
+    0.0,
+    2.8
+   ],
+   "ujecie": "UJ8-28",
+   "moment_w_klipie_s": 4.25,
+   "start_s": 137.042,
+   "koniec_s": 139.842,
+   "cel": "lufs -30, potem -3.01 dB",
+   "szczyt_dBFS": -18.0,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "TYMCZASOWY: glos malej Agi (decyzja 7)"
+  },
+  {
+   "opis": "smiech Agi cichnie",
+   "plik": "media/audio_scen/E01/sfx/P2_smiech_dziewczynki_v1.mp3",
+   "wyciecie_pliku_s": [
+    2.5,
+    4.0
+   ],
+   "ujecie": "UJ8-29",
+   "moment_w_klipie_s": 0.0,
+   "start_s": 139.792,
+   "koniec_s": 141.292,
+   "cel": "lufs -36, potem -3.01 dB",
+   "szczyt_dBFS": -26.5,
+   "filtr": null,
+   "maska_mowy": false,
+   "status": "TYMCZASOWY: glos malej Agi (decyzja 7)"
+  }
+ ],
+ "tla": [
+  {
+   "opis": "laboratorium UW (cicha sala, wentylacja; ta sama uczelnia co gabinet sc. 5)",
+   "plik": "media/elevenlabs_projekt/tla/S3_tlo_gabinet_2026-11-27T12-35-42.mp3",
+   "odcinek_petli_s": [
+    0.5,
+    29.0
+   ],
+   "od_s": 0.0,
+   "do_s": 95.917,
+   "poziom": "mediana M -61.8 LUFS stereo (-64.81 mono)",
+   "lufs_zintegrowana_mono": -64.8,
+   "filtr": "hp250o6"
+  },
+  {
+   "opis": "kuchnia (garnek na kuchence, cisza mieszkania)",
+   "plik": "media/audio_scen/E01/sfx/P2_kuchnia_tlo_garnek_v1.mp3",
+   "odcinek_petli_s": [
+    0.5,
+    19.5
+   ],
+   "od_s": 95.917,
+   "do_s": 147.792,
+   "poziom": "mediana M -61.8 LUFS stereo (-64.81 mono)",
+   "lufs_zintegrowana_mono": -64.7,
+   "filtr": "hp300o6"
+  },
+  {
+   "opis": "zabawa dziecka w pokoju (za sciana)",
+   "plik": "media/audio_scen/E01/sfx/P2_zabawa_dziecka_pokoj_v1.mp3",
+   "odcinek_petli_s": [
+    0.0,
+    11.5
+   ],
+   "od_s": 95.917,
+   "do_s": 115.142,
+   "poziom": "-52.0 LUFS mono -3.01 dB",
+   "lufs_zintegrowana_mono": -54.6,
+   "filtr": "hp250o6+lp3k"
+  }
+ ],
+ "muzyka": {
+  "status": "wariant A (ECHO-206, Q35 = A): muzyka na calej dlugosci sceny, kuchnia od ciecia; wariant B odrzucony",
+  "wariant": "A",
+  "ciecie_lab_kuchnia_s": 95.91666666666667,
+  "laboratorium": {
+   "plik": "media/muzyka/E01/E01_M_scena07_TM02w2_przeszlosc_v2.mp3",
+   "odcinki_zrodla_s": [
+    [
+     0.0,
+     48.07
+    ],
+    [
+     6.22,
+     48.07
+    ],
+    [
+     48.07,
+     60.03
+    ]
+   ],
+   "start_w_scenie_s": [
+    0.0,
+    48.07,
+    89.92
+   ],
+   "zanik_przed_cieciem_s": 0.5,
+   "zrodlo_w_cieciu_s": 54.07
+  },
+  "kuchnia": {
+   "plik": "media/muzyka/E01/E01_M_scena07_TM02w2_kuchnia_v1.mp3",
+   "od_s": 95.917,
+   "metoda": "jedno powtorzenie odcinka (skok wstecz w dolinie frazy), przenikanie mocy 2 s; zanik 1,0 s na koncu sceny",
+   "odcinki_zrodla_s": [
+    [
+     0.0,
+     31.25
+    ],
+    [
+     13.75,
+     34.38
+    ]
+   ],
+   "skok_z_s": 31.25,
+   "na_s": 13.75,
+   "podobienstwo_widma": 0.892,
+   "roznica_rms_dB": -0.9300000071525574,
+   "doliny_s": [
+    4.25,
+    8.75,
+    13.75,
+    17.75,
+    26.75,
+    31.25,
+    35.25
+   ]
+  }
+ }
+}
