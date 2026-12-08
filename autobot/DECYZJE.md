@@ -794,3 +794,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Właściciel: „Q37b”.
 - E03, VERA „Wiem.” na „Mamo. Wiesz, co zrobiłaś.” → bez słów: Vera milczy i patrzy córce w oczy (didaskalia).
   Jedynym słownym „Wiem.” Very zostaje kwestia, do której odnosi się napis „POWIEDZIAŁA: WIEM.”.
+
+## ECHO-211 (2026-12-08) — Głos małej Agi: wariant C (P2-015_v4)
+
+- Właściciel wskazał plik „E01-P2-015_v4.mp3” (głos C z próbek ECHO-207; w raporcie rundy 3 opisany jako „Piku”).
+- Obowiązuje ten głos dla wszystkich kwestii małej Agi. P2-015 = _v4; P2-017 nagrać na nowo tym głosem (ECHO-204).
+  Głosy A i B oraz dorosłe nagrania P2-015/P2-017 do `odrzucone/` po akceptacji sceny.
