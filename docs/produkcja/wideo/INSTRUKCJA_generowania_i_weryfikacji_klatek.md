@@ -1,4 +1,4 @@
-# Instrukcja: generowanie i weryfikacja klatek (obrazów startowych i referencyjnych) — proces AutoBot (ECHO-155)
+# Instrukcja: generowanie i weryfikacja klatek (obrazów startowych i referencyjnych) — proces AutoBot (ECHO-155 i ECHO-215)
 
 Dotyczy każdej sceny E01 i kolejnych odcinków. Polecenie właściciela (2026-12-07): „przygotuj instrukcję weryfikacji bardzo
 szczegółową dla subagentów, jak będą generować zdjęcia, żeby wiedzieli, jak je mają generować i jak je mają weryfikować.
@@ -10,21 +10,20 @@ Ta instrukcja jest wspólna; checklista sceny ją uzupełnia, nie zastępuje.
 ## 1. Role (AutoBot)
 
 ```
-Orkiestrator (zlecenie + checklista) → OPERATOR (generuje) → EVALUATOR (niezależna kontrola wg checklisty)
-→ jedna runda poprawek (Operator, tylko klatki z FAIL) → EVALUATOR (ponownie, tylko poprawione + sąsiedzi)
-→ FINAL CONTROL (dowody, pliki, koszt, plansza) → Orkiestrator pokazuje właścicielowi
+Orkiestrator (zlecenie + checklista) → OPERATOR (tworzy) → EVALUATOR (niezależna ocena)
+FAIL → ten sam OPERATOR jako OBRONA poprawia wskazane błędy → niezależny EVALUATOR ocenia ponownie
+CLEAR → odrębny FINAL CONTROL sprawdza dokładnie tę samą wersję → Orkiestrator przedstawia właścicielowi
 ```
 
 | Rola | Kto | Robi | Nie robi |
 |---|---|---|---|
 | Orkiestrator | sesja główna | zlecenie z budżetem i zgodą właściciela, checklista sceny, rozmowa z właścicielem, ECHO | nie generuje, nie ocenia sam swojego zlecenia |
 | Operator | subagent 1 | generuje klatki według kart ujęć, planszę, commit | **nie ocenia własnych klatek jako dowodu**, nie poprawia na własną rękę poza rundą poprawek |
+| Obrona | ten sam subagent co Operator | odpowiada dowodem na każdy zarzut; poprawia wskazane miejsca i przekazuje nową wersję | nie zamyka sam zarzutów i nie zmienia kanonu |
 | Evaluator | subagent 2 (inny niż Operator) | ogląda każdą klatkę od zera, w pełnej rozdzielczości i powiększeniach, wypełnia checklistę, werdykt per klatka | **nie czyta raportu Operatora przed oceną** (dostaje tylko pliki, karty i checklistę) |
-| Final Control | subagent 3 (inny niż oba) | sprawdza, że werdykty opierają się na obrazach (wycinki/opisy miejsc), że na planszy są najnowsze wersje, koszt, pliki, odrzucone w `odrzucone/` | nie wystawia „gotowe” — to robi orkiestrator |
+| Final Control | subagent 3 (inny niż oba) | sprawdza, że werdykty opierają się na obrazach (wycinki/pomiary z identyfikacją pliku i werdykty per zarzut), że na planszy są najnowsze wersje, koszt, pliki, odrzucone w `odrzucone/` | nie wystawia „gotowe” — to robi orkiestrator |
 
-**Limit rund (ECHO-155): jedna automatyczna runda poprawek na całą serię.** Klatki, które po niej nadal mają FAIL, opisuję
-właścicielowi; kolejne rundy tylko za jego zgodą (z kosztem). Gdy będzie dostęp do generatora GPT Image — decyzja właściciela:
-generujemy do skutku (osobne ECHO przy włączeniu).
+**Limit dla klatek (ECHO-215): pięć ocenionych przebiegów na klatkę bez dodatkowej zgody właściciela, w granicach zatwierdzonego zlecenia i budżetu.** Pierwsza ocena wariantu to przebieg 1. Numeruj dalej bez resetu; powtórzenie wadliwego raportu bez nowej wersji, brak artefaktu lub awaria nie są nowym przebiegiem. To zastępuje wcześniejszy limit jednej poprawki z ECHO-155 tylko dla klatek, nie dla innych tematów. „Do skutku” nie znosi tej granicy: po wyczerpaniu każdej autoryzowanej puli (domyślnie po pięciu przebiegach), jeżeli klatka nadal nie przechodzi kontroli, wykonaj §5 pkt 5.
 
 ## 2. Operator — jak generować
 
@@ -60,7 +59,7 @@ generujemy do skutku (osobne ECHO przy włączeniu).
 4. **Porównuj klatki ze sobą:** ta sama postać (twarz, fryzura, strój), to samo stanowisko i rekwizyty, ta sama pora dnia,
    kamera po tej samej stronie osi; stan rekwizytów na starcie ujęcia N zgodny z końcem ujęcia N−1 wg tabeli ciągłości.
 5. Werdykt per klatka: **PASS** (wszystko OK), **FAIL** (choć jeden punkt krytyczny), **PASS-WITH-NOTES** (tylko drobne,
-   nieistotne dla wideo). Przy FAIL podaj gotową treść poprawki do polecenia (co dodać, czego zabronić, jaki wejściowy obraz).
+   nieistotne dla wideo). Do Final Control przekazuj klatkę wyłącznie ze statusem CLEAR: wszystkie obowiązkowe kontrole zakończone, brak otwartych zarzutów. Uwaga może pozostać informacją, jeżeli nie dotyczy niespełnionego wymagania. Przy FAIL podaj polecenie poprawki i dowód.
 6. **Krytyczne zawsze (FAIL):** druga/zdublowana postać; zła liczba palców lub zlane dłonie; rekwizyt w złej ręce/uchu/
    miejscu; rekwizyt, którego nie powinno być, lub brak wymaganego; czytelny tekst; otwarte usta w klatce startowej;
    postać w złej połowie kadru lub zły kierunek patrzenia; zły plan/kąt względem karty; niezgodna mapa/ekran; otwarte drzwi,
@@ -80,14 +79,13 @@ generujemy do skutku (osobne ECHO przy włączeniu).
 | Przyjąć, że rekwizyt „gdzieś jest” | rekwizyty pojawiały się znikąd lub znikały (słuchawki, telefon) |
 | Zgłaszać właścicielowi bez własnej, pełnej kontroli | właściciel prosił, by nie musiał sam wyszukiwać i opisywać błędów |
 
-## 5. Runda poprawek (jedna na serię)
+## 5. Obrona i ponowna ocena klatki
 
-1. Orkiestrator przekazuje Operatorowi **tylko** klatki z FAIL i gotowe poprawki od Evaluatora.
-2. Operator generuje każdą raz (`_v2`), wejściem może być dotychczasowa klatka (edycja) lub referencje od nowa — wybiera
-   wariant opisany przez Evaluatora; stara wersja do `odrzucone/`.
-3. Evaluator ocenia ponownie poprawione klatki **oraz ich sąsiadów** (ciągłość).
-4. Co nadal ma FAIL — opis dla właściciela: co jest źle, czy da się to obejść w wideo (np. kadrowanie, insert), propozycja
-   i koszt kolejnej próby. Dalsze generowanie tylko za zgodą.
+1. Evaluator działa jak adwokat diabła: szuka sprzeczności z kartą i nowych regresji, nadaje zarzutom stałe ID i wskazuje dowód. Brak dowodu wykonania obowiązkowego sprawdzenia nie jest CLEAR.
+2. Orkiestrator przekazuje FAIL temu samemu Operatorowi w roli Obrony. Obrona odpowiada per zarzut, poprawia uzasadnione miejsca, zachowuje poprawne elementy i przekazuje nową wersję z dowodami według §5a checklisty. Akceptowane klatki nie wracają do generowania.
+3. Niezależny Evaluator ponownie ocenia poprawioną klatkę i właściwych sąsiadów pod kątem ciągłości. Każdy nadal otwarty zarzut wraca do Obrony, póki jest dostępny przebieg; nowy błąd otrzymuje własne ID.
+4. Dopiero po CLEAR osobny Final Control sprawdza dokładnie te same pliki po hashach. Jeżeli wykryje błąd, klatka wraca do Obrony i ponownej niezależnej oceny, o ile został przebieg.
+5. Jeżeli po wyczerpaniu aktualnie autoryzowanej puli klatka nadal nie przechodzi kontroli, ustaw BLOCK i przekaż właścicielowi w punktach: wcześniejsze błędy i co poprawiono, wynik kolejnych przebiegów oraz ostatni otwarty bloker z dowodem. Nie pokazuj klatki jako gotowej. Każda dodatkowa pula (maks. pięć przebiegów dla wskazanej klatki) wymaga osobno zarejestrowanej, jawnej zgody właściciela ze wskazaniem klatki i zakresu; licznik zachowuje ciągłość. Taka zgoda nie odwołuje ogólnie ECHO-202, nie odblokowuje D2/D6 ani nie zmienia budżetu, dostawców lub zasad wideo.
 
 ## 6. Final Control — co sprawdza
 
@@ -95,7 +93,7 @@ generujemy do skutku (osobne ECHO przy włączeniu).
 2. Na planszy są właściwe (najnowsze) wersje, podpisy duże, białe na czarnym pasku, kolejność ujęć.
 3. Pliki istnieją, nic nie zostało nadpisane, odrzucone są w `odrzucone/`, meta zapisane.
 4. Koszt łączny ≤ budżet ze zlecenia; zgadza się z sumą wywołań.
-5. Lista klatek z FAIL po poprawce jest kompletna i opisana zrozumiale dla właściciela.
+5. Każda klatka na planszy ma CLEAR na dokładnie tej wersji i SHA-256. Klatki zatrzymane na BLOCK zgodnie z §5 wymień osobno, nie pokazuj ich jako gotowych.
 
 ## 8. Geografia miejsca — sprawdzana ZAWSZE (polecenie właściciela, ECHO-155)
 
@@ -132,16 +130,17 @@ i rekwizytów, §3 kamera i „urwana klatka”, §12 rejestr błędów scen 0�
 - ten sam kadr w dwóch kolejnych ujęciach („urwana klatka”), przeskok osi kamery.
 Każdy nowy błąd znaleziony przez Evaluatora lub właściciela dopisuje orkiestrator do rejestru błędów i do tej listy.
 
-**Pełny rejestr błędów E01:** `docs/produkcja/REJESTR_BLEDOW_E01.md`; **checklisty kontroli (klatki, wideo, audio, montaż, geografia miejsca, mimika):** `docs/produkcja/CHECKLISTY_KONTROLI_E01.md` — lektura obowiązkowa dla Operatora i Evaluatora przed każdą serią.
+**Pełny rejestr błędów E01:** `docs/produkcja/REJESTR_BLEDOW_E01.md`; **[checklisty kontroli E01](../CHECKLISTY_KONTROLI_E01.md)** (klatki, wideo, audio, montaż, geografia miejsca, mimika) — lektura obowiązkowa dla Operatora i Evaluatora przed każdą serią.
 
 ## 7. Raport do orkiestratora (każda rola, ≤ 400 słów)
 
 ```
-STATUS: PASS | PASS-WITH-NOTES | FAIL
+STATUS: PASS | PASS-WITH-NOTES | FAIL | CLEAR | BLOCK
+PRZEBIEG: <numer ciągły>; WERSJA: <plik i SHA-256>
 TEMAT:  <np. E01-KLATKI-S6>
 GOAL:   <jedno zdanie>
 ZMIANY: <pliki>
-TESTY:  <checklista: liczba PASS/FAIL/UWAGA; lista FAIL z miejscem w kadrze>
+TESTY:  <checklista, ID zarzutu, oczekiwane → zaobserwowane → dowód → werdykt>
 KOSZT:  <USD>
 NASTĘPNY KROK: <runda poprawek / Final Control / właściciel>
 ```
@@ -163,8 +162,8 @@ Operator — przed poleceniem:
 8. Edycja hurtowa: tabela plik → scena → kanon; pliki z innym kanonem wyłączone (B-192).
 9. W poleceniu postaci zwróconej do kamery/rozmówcy: „no bow, no head bow” (B-193).
 
-Evaluator — dodatkowo: liczenie krzeseł/osób/rekwizytów na pełnej klatce, tabela lewo/prawo, liczba ekranów z mapą, różnica pikseli z poprzednią wersją (poza obszarem ≤ 0,5/255, przesunięcie 0 ±2 px), profile jasności łatek.
+Evaluator — dodatkowo: liczenie krzeseł/osób/rekwizytów na pełnej klatce, tabela lewo/prawo, liczba ekranów z mapą, dwa porównania w natywnej rozdzielczości według K-31 w §5a [checklisty E01](../CHECKLISTY_KONTROLI_E01.md) (tam obowiązujące progi), profile jasności łatek.
 
-Generowanie przez API GPT (ECHO-201): test na jednym obrazie i potwierdzony koszt/limit przed pierwszą serią; wejście = referencja postaci + klatka kanoniczna sceny; „generowanie do skutku” (ECHO-155) nie zwalnia z oceny — każda wersja `_vN` przechodzi Evaluatora wg sekcji 5a; nic nie nadpisujemy (stare do `odrzucone/`).
+Generowanie przez API GPT (ECHO-201): test na jednym obrazie i potwierdzony koszt/limit przed pierwszą serią; wejście = referencja postaci + klatka kanoniczna sceny; pętla poprawek z limitem z §1 nie zwalnia z oceny — każda wersja `_vN` przechodzi Evaluatora wg sekcji 5a; nic nie nadpisujemy (stare do `odrzucone/`).
 
 Uzupełnienie (runda 2 PROCES-013): zdjęcia (klatki, referencje) wyłącznie przez API GPT; płatna generacja obrazu u innego dostawcy = FAIL; od ECHO-202 grafika i wideo wstrzymane do odwołania (punkt PR-06). Wyjątek zaakceptowany: uśmiech prezenterki T−10 UJ6-02 (Q31 = A, ECHO-193/196; KK-04) — nie zgłaszać.

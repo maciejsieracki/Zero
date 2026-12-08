@@ -822,3 +822,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Właściciel: „Jeden, dwa i trzy, o które pytasz, jest ok, nic nie zmieniamy.”
 - Zaakceptowane: (1) wymowa głosu A małej Agi, (2) szew pętli muzyki kuchni ok. 127,2 s, (3) nakładka krzesła na
   „Dobranoc” (P2-011). Runda 6 (luka muzyki 92–95,9 s, ECHO-206) trwa dalej.
+
+## ECHO-215 (2026-12-08) — Weryfikacja klatek ZERO i limit przebiegów
+
+- Decyzja właściciela: Operator tworzy klatkę, niezależny Evaluator szuka błędów; przy FAIL ten sam Operator działa jako Obrona i oddaje poprawioną wersję do ponownej niezależnej oceny. Po CLEAR odrębny Final Control sprawdza dokładnie zatwierdzony wariant.
+- Dla klatek do pięciu ocenionych przebiegów bez dodatkowej akceptacji w granicach przyjętego zlecenia i budżetu; zastępuje wcześniejszy limit jednej poprawki z ECHO-155 tylko w tym zakresie. Po wyczerpaniu każdej autoryzowanej puli (domyślnie pięć przebiegów) przy braku pozytywnej kontroli obowiązuje BLOCK: wcześniejsze błędy i wprowadzone poprawki, osobno ostatni bloker z dowodem. Każda kolejna pula maksymalnie pięciu przebiegów wymaga odrębnie zapisanej, jawnej zgody właściciela dla wskazanej klatki i zakresu; licznik zachowuje ciągłość. Taka zgoda nie odwołuje ogólnie ECHO-202, nie odblokowuje D2/D6 ani nie zmienia budżetu, dostawców lub zasad wideo.
+- Dowody doprecyzowano po ocenie UJ9-03: natywna baza i rzeczywisty eksport, porównanie maski z kanonem i poprzednią wersją, pełna kompozycja i mikroregresje. Nie zmieniono decyzji o kanonie, budżecie, dostawcach, wstrzymanych kadrach, wideo ani innych projektach.

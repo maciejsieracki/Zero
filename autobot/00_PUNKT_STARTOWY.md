@@ -17,6 +17,8 @@ Data zalozenia: 2026-11-27. Orkiestrator: glowny agent sesji. Wlasciciel: Maciej
 6. `autobot/SCENARIUSZE.md`
 7. specyfikacja biezacego etapu: `PLAN_WDROZENIA_ZERO.md` (plan ogolny) i zlecenia w `autobot/zlecenia/`
 
+8. Przy zadaniu dotyczącym klatek ZERO: [instrukcja generowania i weryfikacji klatek (obieg AutoBot i limit przebiegów)](../docs/produkcja/wideo/INSTRUKCJA_generowania_i_weryfikacji_klatek.md), w tym wskazana w niej checklista E01.
+
 Nie zaczynaj od starego czatu ani od notatek agentow. Notatki to historia rozwazan, nie routing.
 
 ## Hierarchia zrodel faktow (rzad 1 rozstrzyga)
