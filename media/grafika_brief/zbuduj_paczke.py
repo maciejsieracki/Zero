@@ -17,7 +17,7 @@ STYL = [  # (plik, czas [s], opis EN)
     (SC5, 10.5, "scene 5 (Warsaw, about 40 years ago): Vera at 24 (blond, backpack, map) and a student in a sunny university corridor; medium two-shot"),
     (SC5, 40.0, "scene 5: Vera (24) and Dabrowski (30) at his office door; wide shot, door geometry, warm daylight"),
     (SC5, 50.0, "scene 5: Dabrowski (30) medium shot in his office with a blackboard and bookshelves, mouth closed"),
-    (SC5, 76.0, "scene 5: Dabrowski (30) close-up, face style reference"),
+    (SC5, 76.0, "scene 5: Dabrowski (30) close-up; drawing style of a close-up (not his face or age for scene 7)"),
     (SC5, 84.0, "scene 5: wide shot of the office, Vera standing, Dabrowski seated at the desk; blackboard, warm light"),
     (SC5, 100.0, "scene 5: wide shot of the office, Vera and Dabrowski at the desk"),
     (SC6, 1.5, "scene 6 (present-day dispatch room, afternoon): wide shot of the full room, ONE wall screen with the green map of Poland, windows"),
@@ -87,10 +87,16 @@ def main():
 
     lines = ["INDEX - reference package for the E01 scenes 7-8 image brief",
              "(docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md)", "",
-             "Order of use: 1) attach all STYL/ images first as the style reference; 2) paste the 'WKLEJ NAJPIERW' block",
+             "Order of use: 1) attach the 12 STYL/ images first as the style reference, in two messages of 6",
+             "(first the 6 STYL_sc05_* files, then the 6 STYL_sc06_* files), each with the note 'style reference, wait';",
+             "2) paste the 'WKLEJ NAJPIERW' block",
              "with the files marked FIRST MESSAGE; 3) paste the numbered blocks one by one, attaching the files listed for",
              "each block (paths below are the same as in the brief). Results of earlier blocks (E01_SC07_BAZA_*.png etc.)",
-             "are produced by the chat and are not in this package.", ""]
+             "are produced by the chat and are not in this package.", "",
+             "STYL frames are a reference ONLY for the drawing style, light and colour. They are NOT a reference for faces",
+             "or age (in them Vera is 24 and Dabrowski is 30); faces and ages come only from the character references",
+             "(media/referencje/postacie/). Open mouths and props seen in the STYL frames (e.g. Marta's smartphone at the",
+             "ear) are not a pattern to copy.", ""]
     for f in sorted(files):
         base = os.path.basename(f)
         opis = files[f] or OPIS.get(base, "")
@@ -99,7 +105,7 @@ def main():
                 opis = "character reference: " + base.rsplit(".", 1)[0]
         uzycie = []
         if f.startswith("STYL/"):
-            uzycie.append("FIRST: style reference, attach before everything else")
+            uzycie.append("FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message %s of 2" % ("1" if "sc05" in f else "2"))
         if base in wklej:
             uzycie.append("FIRST MESSAGE (WKLEJ NAJPIERW)")
         if f in bloki:

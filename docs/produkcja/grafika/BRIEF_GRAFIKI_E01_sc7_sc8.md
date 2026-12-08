@@ -19,13 +19,16 @@ Plik dla zewnętrznego systemu generowania obrazów (czat, bez dostępu do repoz
 
 **Paczka plików:** `media/grafika_brief/E01_sc7_sc8_referencje.zip` — folder `STYL/` (klatki z gotowych scen 5 i 6), wszystkie referencje postaci i miejsc pod tymi samymi ścieżkami co w briefie oraz `INDEKS.txt` (który plik do którego bloku).
 
-Najpierw załącz obrazy z folderu `STYL/` z paczki jako wzorzec stylu (jedna wiadomość, dopisek „style reference, wait”). Potem wklej blok poniżej.
+Najpierw załącz 12 obrazów z folderu `STYL/` z paczki jako wzorzec stylu, w dwóch wiadomościach po 6 obrazów (pierwsza: 6 plików `STYL_sc05_*`, druga: 6 plików `STYL_sc06_*`), każda z dopiskiem „style reference, wait”. Klatki STYL są wzorem wyłącznie stylu rysunku, światła i koloru, NIE twarzy ani wieku (Vera ma na nich 24 lata, Dąbrowski 30); twarze i wiek bierze się tylko z referencji postaci. Otwarte usta i rekwizyty widoczne na klatkach STYL (np. smartfon przy uchu Marty) nie są wzorem. Potem wklej blok poniżej.
 
 Dołącz do tej wiadomości (jako obrazy): `media/referencje/postacie/VERA_P2_35_glowny.jpg`, `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`, `media/referencje/postacie/MARTA_38_glowny.jpg`, `media/referencje/postacie/TOMEK_35_glowny.jpg`, `media/referencje/postacie/DYZURNA_30_glowny.jpg`, `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`, `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg`, `media/referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v6.jpg`. Jeśli czat przyjmuje mniej obrazów w jednej wiadomości, dołącz je w kilku wiadomościach z dopiskiem „reference, wait”.
 
 ```text
 First I attach the images from the STYL folder: they are frames from finished scenes of this series and they are the
-style reference for every image you make (line art, shading, colours, light, faces).
+style reference for every image you make, ONLY for the drawing style, light and colour (line art, shading, palette).
+They are NOT a reference for faces or age: in them Vera is 24 and Dabrowski is 30. Faces and ages come only from the
+character reference images. Open mouths and props seen in the STYL frames (for example a smartphone at the ear) are not
+a pattern to copy.
 You are helping me produce START FRAMES (single still images) for an animated mini-series. Each frame is the first
 frame of a short video clip that will be animated later by a separate video generator, so every image must be a clean,
 calm, consistent film frame.
@@ -1331,7 +1334,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | — |
 | Czy mówi w tym ujęciu | nie |
 | Ciągłość | ta sama szafa co w scenie 3 (S2-H); oba skrzydła domknięte; teczki NIE widać |
-| Dołącz (obrazy z repo) | `media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg` (szafa) + klatka z 3,5 s pliku `media/scena2/wideo/S2-H.mp4` (tę samą szafę trzeba najpierw zapisać jako obraz) |
+| Dołącz (obrazy z repo) | `media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg` (szafa) + `media/scena2/wideo/S2-H_klatka_3.5s.png` (gotowa klatka z 3,5 s ujęcia S2-H z paczki: ta sama zamknięta szafa) |
 | Plik wyniku | `E01_SC08_UJ9-16_start.png` |
 
 Prompt — klatka startowa:
