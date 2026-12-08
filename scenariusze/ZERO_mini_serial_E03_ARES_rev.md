@@ -1385,8 +1385,7 @@ AGA
 (spokojnie, nie krzycząc)
 Mamo. Wiesz, co zrobiłaś.
 
-VERA
-Wiem.
+Vera nie odpowiada. Patrzy córce prosto w oczy. Nie odwraca wzroku.
 
 AGA
 (po długiej chwili)
@@ -1447,7 +1446,7 @@ Vera patrzy na córkę. Potem kiwa głową. Powoli. To cięższe
 niż cokolwiek, co powiedziała wcześniej.
 
 VERA
-Dokończę ją.
+Dokończę antidotum.
 
 Aga siedzi nieruchomo przez długą chwilę.
 Na jej twarzy: coś, co nie jest przebaczeniem.

@@ -912,7 +912,8 @@
   "id": "E01-P2-009",
   "scena": "SCENA P2",
   "postac": "DĄBROWSKI",
-  "tekst": "Wiem. Dlatego mówię.",
+  "tekst": "Dlatego mówię.",
+  "uwaga_tekst": "tekst wg ECHO-209; czasy ze starego tekstu",
   "cel_ms": 1200,
   "okno_ms": [
    58500,
@@ -942,7 +943,8 @@
   "id": "E01-P2-011",
   "scena": "SCENA P2",
   "postac": "VERA",
-  "tekst": "Wiem. Idę.",
+  "tekst": "Będę na ósmą. Dobranoc.",
+  "uwaga_tekst": "tekst wg ECHO-209; czasy ze starego tekstu",
   "cel_ms": 800,
   "okno_ms": [
    74500,

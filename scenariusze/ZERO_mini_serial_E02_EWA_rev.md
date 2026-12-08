@@ -835,7 +835,7 @@ Cisza po drugiej stronie.
   WOLSKA
   Szukamy. Inżynier sieci bez mężczyzn...
 
-  MARTA (kończy za nią)
+  MARTA (wchodzi jej w słowo)
   Szukałam sama.
   Trzy nazwiska w całej Polsce -- wszystkie zajęte.
 

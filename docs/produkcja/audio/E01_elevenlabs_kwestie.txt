@@ -3092,7 +3092,7 @@ KONTEKST (ECHO-068):
   Scena, miejsce i moment T: INT. LABORATORIUM UW / MIESZKANIE — PRZESZŁOŚĆ (SC L428); napis „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.” (SC L431); Vera ok. 35 lat (SC L429); rok: BRAK DANYCH
   Kto słyszy i z jakiej odległości: laboratorium: Vera i Marek przy tej samej tablicy, ok. 1 m (SC L434-L436); mieszkanie: Vera przy kuchence, Marek z papierami, mała Aga wbiega z pokoju (SC L511-L523)
   Kwestia poprzednia: E01-P2-007 (DĄBROWSKI): „Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja ni...”
-  Kwestia następna: E01-P2-009 (DĄBROWSKI): „Wiem. Dlatego mówię.”
+  Kwestia następna: E01-P2-009 (DĄBROWSKI): „Dlatego mówię.” (tekst wg ECHO-209)
   Relacja rozmówców: współpracownicy w pracy i w domu; „Kończą zdania wzajemnie” (SC L455); status małżeński: BRAK DANYCH
   Rola i funkcja postaci: ok. 35 lat, współpracowniczka Dąbrowskiego przy jednej tablicy, matka małej Agi (SC L429, L511-L517)
   Co postać wie i czego nie wie: zna projekt i wariant; w SC nic nie wskazuje, że w P2 wie o niewierności Dąbrowskiego (to dopiero P3, SC L676); kontekst sceny: Vera i Marek są zgrani w pracy i w domu; nie wiedzą, co będzie dalej (blok jest przeszłością widza, nie ich)
@@ -3123,9 +3123,9 @@ LINIA SCENARIUSZA: L476 (etykieta mówcy w L475; scenariusz ZERO_mini_serial_E01
 POSTAĆ: DĄBROWSKI
 GŁOS (symbol z instrukcji .md): G-DABROWSKI-P2 (arkusz GL-06 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
-Wiem. Dlatego mówię.
+Dlatego mówię.
 TEKST DO WKLEJENIA (ElevenLabs v4; znaczniki w nawiasach kwadratowych są PROPOZYCJĄ, tekst bez nawiasów = tekst dosłowny):
-[warm, gentle] Wiem. Dlatego mówię.
+[warm, gentle] Dlatego mówię.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
@@ -3147,7 +3147,7 @@ KONTEKST (ECHO-068):
   Środowisko akustyczne i kanał: laboratorium w późny wieczór: cisza, szum aparatury, kreda/marker (PROPOZYCJA REZYSERSKA); mieszkanie: kuchnia, ciepła lampa, gotowanie, w tle zabawa dziecka z innego pokoju (SC L498-L499)
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
-  Tempo i pauzy: 2,8 sł/s; krótko; pauza po „Wiem.”
+  Tempo i pauzy: 2,8 sł/s; krótko (ECHO-209: „Wiem.” wycięte, bez pauzy na początku)
   Akcent: polski standardowy; akcent w SC i materiałach: BRAK DANYCH (A04, szukano: SZ-AK); PROPOZYCJA: neutralna polszczyzna warszawska
   Tembr: stabilny, koleżeński baryton (A04 4.6, P2)
   Emocja i podtekst: ciepła szczerość; podtekst: „widzę to”
@@ -3157,7 +3157,7 @@ CZAS DOCELOWY (ms): 1200
   okno w sekwencji (ms): 58500-61300 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 58,5-61,3)
   okno w sekwencji (klatki 24 fps): 1404-1471 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: bez zmian
+ZMIANA KANONICZNA: tekst wg ECHO-209 (poprzednio z „Wiem.” na początku); czas docelowy ze starego tekstu
 PLIK WYJŚCIOWY: E01-P2-009_DABROWSKI_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -3179,8 +3179,8 @@ USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I
 KONTEKST (ECHO-068):
   Scena, miejsce i moment T: INT. LABORATORIUM UW / MIESZKANIE — PRZESZŁOŚĆ (SC L428); napis „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.” (SC L431); Vera ok. 35 lat (SC L429); rok: BRAK DANYCH
   Kto słyszy i z jakiej odległości: laboratorium: Vera i Marek przy tej samej tablicy, ok. 1 m (SC L434-L436); mieszkanie: Vera przy kuchence, Marek z papierami, mała Aga wbiega z pokoju (SC L511-L523)
-  Kwestia poprzednia: E01-P2-009 (DĄBROWSKI): „Wiem. Dlatego mówię.”
-  Kwestia następna: E01-P2-011 (VERA): „Wiem. Idę.”
+  Kwestia poprzednia: E01-P2-009 (DĄBROWSKI): „Dlatego mówię.” (tekst wg ECHO-209)
+  Kwestia następna: E01-P2-011 (VERA): „Będę na ósmą. Dobranoc.” (tekst wg ECHO-209)
   Relacja rozmówców: współpracownicy w pracy i w domu; „Kończą zdania wzajemnie” (SC L455); status małżeński: BRAK DANYCH
   Rola i funkcja postaci: ok. 41 lat (WYLICZENIE 30+11, SC L431; wiek w SC: BRAK DANYCH), współpracownik Very przy jednej tablicy i w jednym domu, ojciec Agi (SC L434-L436, L514, L522); status małżeński: BRAK DANYCH (decyzja właściciela otwarta)
   Co postać wie i czego nie wie: zna projekt wspólnie z Verą; „nie widział” tego, co ona wyjaśnia (SC L467-L468); kontekst sceny: Vera i Marek są zgrani w pracy i w domu; nie wiedzą, co będzie dalej (blok jest przeszłością widza, nie ich)
@@ -3211,9 +3211,9 @@ LINIA SCENARIUSZA: L489 (etykieta mówcy w L488; scenariusz ZERO_mini_serial_E01
 POSTAĆ: VERA
 GŁOS (symbol z instrukcji .md): G-VERA-P2 (arkusz GL-05 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
-Wiem. Idę.
+Będę na ósmą. Dobranoc.
 TEKST DO WKLEJENIA (ElevenLabs v4; znaczniki w nawiasach kwadratowych są PROPOZYCJĄ, tekst bez nawiasów = tekst dosłowny):
-[tired, warm, brief] Wiem. Idę.
+[tired, warm, brief] Będę na ósmą. Dobranoc.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
@@ -3235,7 +3235,7 @@ KONTEKST (ECHO-068):
   Środowisko akustyczne i kanał: laboratorium w późny wieczór: cisza, szum aparatury, kreda/marker (PROPOZYCJA REZYSERSKA); mieszkanie: kuchnia, ciepła lampa, gotowanie, w tle zabawa dziecka z innego pokoju (SC L498-L499)
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
-  Tempo i pauzy: krótko, 2 słowa; pauza po „Wiem.”
+  Tempo i pauzy: krótko, 5 słów (ECHO-209: nowy tekst)
   Akcent: polski „prawie bez akcentu” (SC L432); do córki norweski (SC L513-L517)
   Tembr: niższy, rozluźniony, pewny (A04 4.5, kolumna P2)
   Emocja i podtekst: zmęczenie i ciepło; podtekst: „zaraz wracam do ciebie”
@@ -3245,7 +3245,7 @@ CZAS DOCELOWY (ms): 800
   okno w sekwencji (ms): 74500-76100 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 74,5-76,1)
   okno w sekwencji (klatki 24 fps): 1788-1826 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: bez zmian
+ZMIANA KANONICZNA: tekst wg ECHO-209 (poprzednio „Wiem.” + „Idę.”); czas docelowy ze starego tekstu
 PLIK WYJŚCIOWY: E01-P2-011_VERA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -3268,7 +3268,7 @@ USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I
 KONTEKST (ECHO-068):
   Scena, miejsce i moment T: INT. LABORATORIUM UW / MIESZKANIE — PRZESZŁOŚĆ (SC L428); napis „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.” (SC L431); Vera ok. 35 lat (SC L429); rok: BRAK DANYCH
   Kto słyszy i z jakiej odległości: laboratorium: Vera i Marek przy tej samej tablicy, ok. 1 m (SC L434-L436); mieszkanie: Vera przy kuchence, Marek z papierami, mała Aga wbiega z pokoju (SC L511-L523)
-  Kwestia poprzednia: E01-P2-011 (VERA): „Wiem. Idę.”
+  Kwestia poprzednia: E01-P2-011 (VERA): „Będę na ósmą. Dobranoc.” (tekst wg ECHO-209)
   Kwestia następna: E01-P2-013 (VERA): „Na twoim biurku, pod czerwonym segregatorem.”
   Relacja rozmówców: współpracownicy w pracy i w domu; „Kończą zdania wzajemnie” (SC L455); status małżeński: BRAK DANYCH
   Rola i funkcja postaci: ok. 41 lat (WYLICZENIE 30+11, SC L431; wiek w SC: BRAK DANYCH), współpracownik Very przy jednej tablicy i w jednym domu, ojciec Agi (SC L434-L436, L514, L522); status małżeński: BRAK DANYCH (decyzja właściciela otwarta)

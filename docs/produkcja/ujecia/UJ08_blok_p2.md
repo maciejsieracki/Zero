@@ -94,12 +94,12 @@ Podstawa kontroli pelnosci. Kolumna "Ujecie" wskazuje, gdzie pozycja trafia w se
 | K07 | 466-468 | DĄBROWSKI: "Że zaczęłaś ten projekt jako doktorantka i teraz / ty wyjaśniasz mi rzeczy, których ja nie widziałem." | UJ8-10 |
 | Z10 | 470 | "Vera patrzy na niego. On patrzy na tablicę." | UJ8-11 |
 | K08 | 472-473 | VERA (cicho): "Pracowałam nad tym od wielu lat." | UJ8-12 |
-| K09 | 475-476 | DĄBROWSKI: "Wiem. Dlatego mówię." | UJ8-13 |
+| K09 | 475-476 | DĄBROWSKI: "Dlatego mówię." (tekst wg ECHO-209) | UJ8-13 |
 | Z11 | 478 | "Chwila ciszy. On odwraca się. Ich twarze blisko." | UJ8-13 (patrz RZ-13), UJ8-14 |
 | Z12 | 480-481 | "Coś jest w tej ciszy -- nie po raz pierwszy, widz to czuje. / Ale ani jedno, ani drugie nie robi nic." | UJ8-14 |
 | Z13 | 483 | "Marek wstaje. Zbiera papiery." | UJ8-15, UJ8-16 |
 | K10 | 485-486 | DĄBROWSKI: "Jest późno. Jutro o ósmej mamy radę wydziału." | UJ8-16 |
-| K11 | 488-489 | VERA: "Wiem. Idę." | UJ8-17 |
+| K11 | 488-489 | VERA: "Będę na ósmą. Dobranoc." (tekst wg ECHO-209) | UJ8-17 |
 | Z14 | 491 | "Wychodzi. On patrzy za nią przez chwilę." | UJ8-17 (wyjscie), UJ8-18 |
 | Z15 | 492 | "Potem patrzy na tablicę. Na dwa kolory pisma." | UJ8-19 |
 | Z16 | 495 | "Cięcie. Mieszkanie. Inny dzień." | przejscie UJ8-19 -> UJ8-20 (sek. 5) |
@@ -180,11 +180,11 @@ Kwestie: mowca; PL = kanon doslownie; EN = PROPOZYCJA (z [BEAT], rzad 4, G2). Dz
 | UJ8-10 | [SCEN] Dabrowski mowi, ze zaczela projekt jako doktorantka, a teraz ona tlumaczy jemu (L466-L468); [BEAT] 8 patrzy na tablice, nie na Vere | DĄBROWSKI PL: "Że zaczęłaś ten projekt jako doktorantka i teraz / ty wyjaśniasz mi rzeczy, których ja nie widziałem." / EN: "That you started this project as a doctoral student, and now you're explaining things to me that I didn't see." | szum wentylacji; glos Dabrowskiego; SFX: brak; muzyka: brak; cisza: brak |
 | UJ8-11 | [SCEN] "Vera patrzy na niego. On patrzy na tablicę." (L470) | brak (nikt nie mowi) | szum wentylacji; SFX: brak; muzyka: brak; cisza: 3 s bez mowy (cala dl. ujecia) |
 | UJ8-12 | [SCEN] Vera odpowiada cicho (L472-L473); [BEAT] 9 "Cicho, poważnie"; Dabrowski patrzy na tablice | VERA (cicho) PL: "Pracowałam nad tym od wielu lat." / EN: "I've been working on this for many years." | szum wentylacji; glos Very (cicho); SFX: brak; muzyka: brak; cisza: brak |
-| UJ8-13 | [SCEN] Dabrowski odpowiada (L475-L476); [SCEN] "On odwraca się." (L478) po kwestii (RZ-13) | DĄBROWSKI PL: "Wiem. Dlatego mówię." / EN: "I know. That's why I'm saying it." | szum wentylacji; glos Dabrowskiego; SFX: brak; muzyka: brak; cisza: brak |
+| UJ8-13 | [SCEN] Dabrowski odpowiada (L475-L476); [SCEN] "On odwraca się." (L478) po kwestii (RZ-13) | DĄBROWSKI PL: "Dlatego mówię." (tekst wg ECHO-209) / EN: "That's why I'm saying it." | szum wentylacji; glos Dabrowskiego; SFX: brak; muzyka: brak; cisza: brak |
 | UJ8-14 | [SCEN] "Chwila ciszy. On odwraca się. Ich twarze blisko." (L478); "Coś jest w tej ciszy -- nie po raz pierwszy, widz to czuje. Ale ani jedno, ani drugie nie robi nic." (L480-L481) | brak (nikt nie mowi) | szum wentylacji; SFX: brak; muzyka: brak (DZW L25: temat w montazu, Q-07); cisza: 4 s bez mowy, "nie rozegrać dramatycznie" ([BEAT] L155) |
 | UJ8-15 | [SCEN] "Marek wstaje. Zbiera papiery." (L483); [ROZP] U4 11-14 | brak (nikt nie mowi) | szum wentylacji; SFX: krzeslo odsuwane, szelest papierow (ZALOZENIE); muzyka: brak; cisza: bez mowy |
 | UJ8-16 | [SCEN] Dabrowski konczy wieczor, przypomina o radzie wydzialu (L485-L486); [BEAT] 12 zbiera papiery, odwrocony; Vera przy tablicy | DĄBROWSKI PL: "Jest późno. Jutro o ósmej mamy radę wydziału." / EN: "It's late. Tomorrow at eight we have the faculty council." | szum wentylacji; glos Dabrowskiego; SFX: szelest papierow (ZALOZENIE); muzyka: brak; cisza: brak |
-| UJ8-17 | [SCEN] Vera odpowiada i wychodzi (L488-L489, L491); [BEAT] 13 spokojnie, wstaje | VERA PL: "Wiem. Idę." / EN: "I know. I'm going." | szum wentylacji; glos Very; SFX: krzeslo, kroki, drzwi (ZALOZENIE; ROZP U4 L536 "z 2s ciszą po wyjściu Very"); muzyka: brak; cisza: brak |
+| UJ8-17 | [SCEN] Vera odpowiada i wychodzi (L488-L489, L491); [BEAT] 13 spokojnie, wstaje | VERA PL: "Będę na ósmą. Dobranoc." (tekst wg ECHO-209) / EN: "I'll be there at eight. Good night." | szum wentylacji; glos Very; SFX: krzeslo, kroki, drzwi (ZALOZENIE; ROZP U4 L536 "z 2s ciszą po wyjściu Very"); muzyka: brak; cisza: brak |
 | UJ8-18 | [SCEN] "On patrzy za nią przez chwilę." (L491); [ROZP] U4 L534; cisza po wyjsciu | brak (nikt nie mowi) | szum wentylacji; SFX: brak; muzyka: brak; cisza: 3 s bez mowy (w tym ok. 2 s ciszy po wyjsciu, ROZP L536) |
 | UJ8-19 | [SCEN] "Potem patrzy na tablicę. Na dwa kolory pisma." (L492) | brak (nikt nie mowi) | szum wentylacji (cichnie na koncu laboratorium: ZALOZENIE); SFX: brak; muzyka: brak (RZ-16); cisza: bez mowy |
 | UJ8-20 | [SCEN] "Cięcie. Mieszkanie. Inny dzień." (L495); "Mała kuchnia. Vera przy kuchence, Marek czyta przy stole." (L497); krzesełko dziecięce puste przy ścianie, słychać zabawę (L498-L499); [BEAT] 15 | brak (nikt nie mowi) | dzwieki kuchni (kuchenka, lyzka o garnek: ZALOZENIE), dzieciece odglosy zabawy z pokoju w tle ([BEAT] L21; SCEN L499); muzyka: brak w klipie; cisza: brak |
@@ -544,7 +544,7 @@ Kazda pozycja ma dwa cytaty i zapis w tym podziale. Hierarchia: SCEN (rzad 1) > 
 | RZ-10 | wiek Agi | SCEN L511 "AGA (mała, może 4-5 lat)" | ROZP L560 "UJĘCIE 7 — Aga (5 lat)" vs ROZP L486 "Aga ok. 4–5 lat" | "4-5 lat" wg SCEN; Q-05 |
 | RZ-11 | wiedza widza o Verze i Adze | ECHO-020: "Widz wie od E01, ze Vera jest matka Agi; Aga jeszcze nie." | BEAT L154 "Dla widza to niespodzianka"; AN3 R-48 | plan wykonania nie ukrywa relacji (K15 "Mamma!" SCEN L514); zapis w SCEN dopiero osobnym tematem (ECHO-020) |
 | RZ-12 | stan relacji pary w czesci laboratoryjnej | SCEN L435 "Para, która przez kilkanaście lat nauczyła się myśleć razem."; L457-L458 "Blisko -- ale to jest normalne" | SCEN L480-L481 "Coś jest w tej ciszy -- nie po raz pierwszy ... ani jedno, ani drugie nie robi nic"; AN1 E01-03 i D-04 | w UJ8-14 aktorzy nie dostaja instrukcji ponad tekst SCEN; Q-10 |
-| RZ-13 | moment odwrocenia Dabrowskiego | SCEN L475-L478 K09 "Wiem. Dlatego mówię." potem "Chwila ciszy. On odwraca się."; ROZP U4 4-11 tak samo | BEAT 10 (L79) "Odwraca się — ich twarze blisko:" razem z kwestia | w UJ8-13 odwrocenie po kwestii (SCEN); Q-11 |
+| RZ-13 | moment odwrocenia Dabrowskiego | SCEN L475-L478 K09 "Dlatego mówię." (tekst wg ECHO-209) potem "Chwila ciszy. On odwraca się."; ROZP U4 4-11 tak samo | BEAT 10 (L79) "Odwraca się — ich twarze blisko:" razem z kwestia | w UJ8-13 odwrocenie po kwestii (SCEN); Q-11 |
 | RZ-14 | kiedy wstaje Dabrowski | SCEN L509 "Pod czerwonym. (wstaje, idzie) Już widzę."; ROZP U6 10-14 po kwestii | BEAT 17 (L112-L115) "Dąbrowski wstaje, idzie" przy kwestii Very | w UJ8-23 wg SCEN; Q-12 |
 | RZ-15 | plan i kamera | ROZP U1 "Plan średni, kamera z ręki"; U3 "Plan zbliżony"; U5 "Plan średni, kamera statyczna" | BEAT 0 "Wide shot laboratorium"; BEAT 5 "Medium shot"; BEAT 15 "Wide shot małej kuchni" | w 3A podany plan z BEAT (opis szczegolowy per beat) z oznaczeniem ROZP; plan nie zmienia kanonu |
 | RZ-16 | muzyka | DZW L25 "✓ Delikatna — ten sam temat przeszłości"; DZW L49 "piano lub skrzypce solo" | BEAT L22 "Brak muzyki."; SCEN dla P2 milczy | w klipach brak muzyki; temat w montazu: Q-07 |

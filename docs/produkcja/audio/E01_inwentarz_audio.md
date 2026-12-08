@@ -96,9 +96,9 @@
 | E01-P2-006 | VERA | Co? | 400 | 031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3 | 993 |  |
 | E01-P2-007 | DĄBROWSKI | Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzec | 6400 | **BRAK** |  |  |
 | E01-P2-008 | VERA | Pracowałam nad tym od wielu lat. | 2400 | **BRAK** |  |  |
-| E01-P2-009 | DĄBROWSKI | Wiem. Dlatego mówię. | 1200 | **BRAK** |  |  |
+| E01-P2-009 | DĄBROWSKI | Dlatego mówię. (tekst wg ECHO-209) | 1200 | **BRAK** |  |  |
 | E01-P2-010 | DĄBROWSKI | Jest późno. Jutro o ósmej mamy radę wydziału. | 3200 | **BRAK** |  |  |
-| E01-P2-011 | VERA | Wiem. Idę. | 800 | **BRAK** |  |  |
+| E01-P2-011 | VERA | Będę na ósmą. Dobranoc. (tekst wg ECHO-209) | 800 | **BRAK** |  |  |
 | E01-P2-012 | DĄBROWSKI | Vera -- gdzie jest wydruk z serii trzeciej? | 2300 | **BRAK** |  |  |
 | E01-P2-013 | VERA | Na twoim biurku, pod czerwonym segregatorem. | 2000 | **BRAK** |  |  |
 | E01-P2-014 | DĄBROWSKI | Pod czerwonym. (wstaje, idzie) Już widzę. | 1300 | **BRAK** |  |  |

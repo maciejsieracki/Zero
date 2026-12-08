@@ -131,9 +131,9 @@ Pomiar: `python3 narzedzia/czasy_realne_E01.py` (ffmpeg silencedetect -40 dB / 0
 | E01-P2-006 | VERA | Co? | 0.4 | 0.99 | 0.00–0.72 | 0.72 | +0.32 | historia wlasciciela |
 | E01-P2-007 | DĄBROWSKI | Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśnia | 6.4 | 5.64 | 0.00–5.26 | 5.26 | -1.14 | nowe (ECHO-104) |
 | E01-P2-008 | VERA | Pracowałam nad tym od wielu lat. | 2.4 | 2.12 | 0.00–2.12 | 2.12 | -0.28 | nowe (ECHO-104) |
-| E01-P2-009 | DĄBROWSKI | Wiem. Dlatego mówię. | 1.2 | 2.27 | 0.00–1.85 | 1.85 | +0.65 | nowe (ECHO-104) |
+| E01-P2-009 | DĄBROWSKI | Dlatego mówię. (tekst wg ECHO-209; czasy ze starego nagrania) | 1.2 | 2.27 | 0.00–1.85 | 1.85 | +0.65 | nowe (ECHO-104) |
 | E01-P2-010 | DĄBROWSKI | Jest późno. Jutro o ósmej mamy radę wydziału. | 3.2 | 3.63 | 0.00–3.34 | 3.34 | +0.14 | nowe (ECHO-104) |
-| E01-P2-011 | VERA | Wiem. Idę. | 0.8 | 1.88 | 0.00–1.36 | 1.36 | +0.56 | nowe (ECHO-104) |
+| E01-P2-011 | VERA | Będę na ósmą. Dobranoc. (tekst wg ECHO-209; czasy ze starego nagrania) | 0.8 | 1.88 | 0.00–1.36 | 1.36 | +0.56 | nowe (ECHO-104) |
 | E01-P2-012 | DĄBROWSKI | Vera -- gdzie jest wydruk z serii trzeciej? | 2.3 | 3.08 | 0.19–3.08 | 2.89 | +0.59 | nowe (ECHO-104) |
 | E01-P2-013 | VERA | Na twoim biurku, pod czerwonym segregatorem. | 2.0 | 2.85 | 0.00–2.85 | 2.85 | +0.85 | nowe (ECHO-104) |
 | E01-P2-014 | DĄBROWSKI | Pod czerwonym. (wstaje, idzie) Już widzę. | 1.3 | 2.27 | 0.00–2.27 | 2.27 | +0.97 | nowe (ECHO-104) |
