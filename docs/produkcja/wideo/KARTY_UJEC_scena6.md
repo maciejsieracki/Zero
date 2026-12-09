@@ -185,18 +185,18 @@ briefu, z kolumną Status i dziedziczeniem statusów (BG-05); zasady w briefie s
 |---|---|---|---|---|
 | B1 | baza laboratorium (sc. 7) | — | — | gotowy |
 | B2 | baza kuchnia (sc. 7) | — | — | gotowy |
-| 1 | UJ8-01 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.1 — prompt tylko tam, nie z tego bloku |
+| 1 | UJ8-01 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.1, prompt tylko tam |
 | 2 | UJ8-02 | B1 | B1 | gotowy |
 | 3 | UJ8-03 | B1 | B1 | gotowy |
-| 4 | UJ8-04 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.2 — prompt tylko tam, nie z tego bloku |
+| 4 | UJ8-04 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.2, prompt tylko tam |
 | 5 | UJ8-05/06 | B1 | B1 | gotowy |
 | 6 start | UJ8-07 | B1 | B1 | gotowy |
 | 6 koniec | UJ8-07 | B1, 6 start | B1, 6 start | gotowy |
 | 7 | UJ8-08 | B1 | B1 | gotowy |
 | 8 | UJ8-09 | B1 | B1 | gotowy |
 | 9 | UJ8-10 | B1 | B1 | gotowy |
-| 10 | UJ8-11 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.3 — prompt tylko tam, nie z tego bloku |
-| 11 | UJ8-12 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.4 — prompt tylko tam, nie z tego bloku |
+| 10 | UJ8-11 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.3, prompt tylko tam |
+| 11 | UJ8-12 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.4, prompt tylko tam |
 | 12 | UJ8-13 | B1 | B1 | gotowy |
 | 13 | UJ8-14 | B1 | B1 | gotowy |
 | 14 start | UJ8-15 | B1 | B1 | gotowy |
@@ -205,14 +205,14 @@ briefu, z kolumną Status i dziedziczeniem statusów (BG-05); zasady w briefie s
 | 16 start | UJ8-17 | B1 | B1 | gotowy |
 | 16 koniec | UJ8-17 | B1, 16 start | B1, 16 start | gotowy |
 | 17 | UJ8-18 | B1 | B1 | gotowy |
-| 18 | UJ8-19 | B1, 1 | B1, 1 | WSTRZYMANY — czeka na: przyjęcie UJ8-01 v3 z paczki poprawek 01, sekcja 3.1 |
-| 19 | UJ8-20 | B2 | B2 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.5 — prompt tylko tam, nie z tego bloku |
+| 18 | UJ8-19 | B1, 1 | B1, 1 | WSTRZYMANY — czeka na: przyjęcie `E01_SC07_UJ8-01_start_v3.png` z paczki poprawek 01, sekcja 3.1 |
+| 19 | UJ8-20 | B2 | B2 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.5, prompt tylko tam |
 | 20 | UJ8-21 | B2 | B2 | gotowy |
 | 21 | UJ8-22 | B2 | B2 | gotowy |
-| 22 start | UJ8-23 | B2 | B2 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.6 dla startu i 3.7 dla końca — prompt tylko tam, nie z tego bloku |
-| 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.6 dla startu i 3.7 dla końca — prompt tylko tam, nie z tego bloku |
-| 23 start | UJ8-24 | B2 | B2 | WSTRZYMANY — czeka na: start — przyjęcie klatki z paczki poprawek 01, sekcja 3.8 — prompt tylko tam, nie z tego bloku; koniec — zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: start — przyjęcie klatki z paczki poprawek 01, sekcja 3.8 — prompt tylko tam, nie z tego bloku; koniec — zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 22 start | UJ8-23 | B2 | B2 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
+| 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
+| 23 start | UJ8-24 | B2 | B2 | WSTRZYMANY — czeka na: start — W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam; koniec — czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: start — W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam; koniec — czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 25 | UJ8-26 | B2 | B2 | gotowy |
 | 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
@@ -221,7 +221,7 @@ briefu, z kolumną Status i dziedziczeniem statusów (BG-05); zasady w briefie s
 | 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 29 | UJ8-30 | B2 | B2 | gotowy |
 | 30 | UJ9-01 | — | — | gotowy |
-| 31 | UJ9-02 | — | — | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.9 — prompt tylko tam, nie z tego bloku |
+| 31 | UJ9-02 | — | — | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.9, prompt tylko tam |
 | 32 start | UJ9-03 | — | — | gotowy |
 | 32 koniec | UJ9-03 | 32 start | 32 start | gotowy |
 | 33 | UJ9-04 | 32 koniec | 32 start, 32 koniec | gotowy |
@@ -237,7 +237,7 @@ briefu, z kolumną Status i dziedziczeniem statusów (BG-05); zasady w briefie s
 | 42 start | UJ9-14 | 32 start, 32 koniec | 32 start, 32 koniec | gotowy |
 | 42 koniec | UJ9-14 | 32 start, 32 koniec, 42 start | 32 start, 32 koniec, 42 start | gotowy |
 | 43 | UJ9-15 | — | — | gotowy |
-| 44 | UJ9-16 | — | — | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.10 — prompt tylko tam, nie z tego bloku |
+| 44 | UJ9-16 | — | — | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.10, prompt tylko tam |
 | 45 | UJ9-17 | 43 | 43 | gotowy |
 
 

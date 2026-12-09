@@ -152,18 +152,18 @@ Ta sama tabela jest w karcie sc. 8 (`KARTY_UJEC_scena6.md`, A0.5) i w `media/gra
 |---|---|---|---|---|
 | B1 | baza laboratorium (sc. 7) | — | — | gotowy |
 | B2 | baza kuchnia (sc. 7) | — | — | gotowy |
-| 1 | UJ8-01 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.1 — prompt tylko tam, nie z tego bloku |
+| 1 | UJ8-01 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.1, prompt tylko tam |
 | 2 | UJ8-02 | B1 | B1 | gotowy |
 | 3 | UJ8-03 | B1 | B1 | gotowy |
-| 4 | UJ8-04 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.2 — prompt tylko tam, nie z tego bloku |
+| 4 | UJ8-04 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.2, prompt tylko tam |
 | 5 | UJ8-05/06 | B1 | B1 | gotowy |
 | 6 start | UJ8-07 | B1 | B1 | gotowy |
 | 6 koniec | UJ8-07 | B1, 6 start | B1, 6 start | gotowy |
 | 7 | UJ8-08 | B1 | B1 | gotowy |
 | 8 | UJ8-09 | B1 | B1 | gotowy |
 | 9 | UJ8-10 | B1 | B1 | gotowy |
-| 10 | UJ8-11 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.3 — prompt tylko tam, nie z tego bloku |
-| 11 | UJ8-12 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.4 — prompt tylko tam, nie z tego bloku |
+| 10 | UJ8-11 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.3, prompt tylko tam |
+| 11 | UJ8-12 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.4, prompt tylko tam |
 | 12 | UJ8-13 | B1 | B1 | gotowy |
 | 13 | UJ8-14 | B1 | B1 | gotowy |
 | 14 start | UJ8-15 | B1 | B1 | gotowy |
@@ -172,14 +172,14 @@ Ta sama tabela jest w karcie sc. 8 (`KARTY_UJEC_scena6.md`, A0.5) i w `media/gra
 | 16 start | UJ8-17 | B1 | B1 | gotowy |
 | 16 koniec | UJ8-17 | B1, 16 start | B1, 16 start | gotowy |
 | 17 | UJ8-18 | B1 | B1 | gotowy |
-| 18 | UJ8-19 | B1, 1 | B1, 1 | WSTRZYMANY — czeka na: przyjęcie UJ8-01 v3 z paczki poprawek 01, sekcja 3.1 |
-| 19 | UJ8-20 | B2 | B2 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.5 — prompt tylko tam, nie z tego bloku |
+| 18 | UJ8-19 | B1, 1 | B1, 1 | WSTRZYMANY — czeka na: przyjęcie `E01_SC07_UJ8-01_start_v3.png` z paczki poprawek 01, sekcja 3.1 |
+| 19 | UJ8-20 | B2 | B2 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.5, prompt tylko tam |
 | 20 | UJ8-21 | B2 | B2 | gotowy |
 | 21 | UJ8-22 | B2 | B2 | gotowy |
-| 22 start | UJ8-23 | B2 | B2 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.6 dla startu i 3.7 dla końca — prompt tylko tam, nie z tego bloku |
-| 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.6 dla startu i 3.7 dla końca — prompt tylko tam, nie z tego bloku |
-| 23 start | UJ8-24 | B2 | B2 | WSTRZYMANY — czeka na: start — przyjęcie klatki z paczki poprawek 01, sekcja 3.8 — prompt tylko tam, nie z tego bloku; koniec — zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: start — przyjęcie klatki z paczki poprawek 01, sekcja 3.8 — prompt tylko tam, nie z tego bloku; koniec — zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 22 start | UJ8-23 | B2 | B2 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
+| 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
+| 23 start | UJ8-24 | B2 | B2 | WSTRZYMANY — czeka na: start — W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam; koniec — czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: start — W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam; koniec — czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 25 | UJ8-26 | B2 | B2 | gotowy |
 | 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
@@ -188,7 +188,7 @@ Ta sama tabela jest w karcie sc. 8 (`KARTY_UJEC_scena6.md`, A0.5) i w `media/gra
 | 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 29 | UJ8-30 | B2 | B2 | gotowy |
 | 30 | UJ9-01 | — | — | gotowy |
-| 31 | UJ9-02 | — | — | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.9 — prompt tylko tam, nie z tego bloku |
+| 31 | UJ9-02 | — | — | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.9, prompt tylko tam |
 | 32 start | UJ9-03 | — | — | gotowy |
 | 32 koniec | UJ9-03 | 32 start | 32 start | gotowy |
 | 33 | UJ9-04 | 32 koniec | 32 start, 32 koniec | gotowy |
@@ -204,7 +204,7 @@ Ta sama tabela jest w karcie sc. 8 (`KARTY_UJEC_scena6.md`, A0.5) i w `media/gra
 | 42 start | UJ9-14 | 32 start, 32 koniec | 32 start, 32 koniec | gotowy |
 | 42 koniec | UJ9-14 | 32 start, 32 koniec, 42 start | 32 start, 32 koniec, 42 start | gotowy |
 | 43 | UJ9-15 | — | — | gotowy |
-| 44 | UJ9-16 | — | — | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.10 — prompt tylko tam, nie z tego bloku |
+| 44 | UJ9-16 | — | — | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.10, prompt tylko tam |
 | 45 | UJ9-17 | 43 | 43 | gotowy |
 
 ### Krok 0 — obrazy bazowe miejsc (wymagane przez karty ujęć przed klatkami)
@@ -249,7 +249,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 ### Scena 7 — laboratorium (UJ8-01…19) i kuchnia (UJ8-20…30)
 
-#### Blok 1 — Scena 7, UJ8-01 — **WSTRZYMANE (czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.1 — prompt tylko tam, nie z tego bloku)**
+#### Blok 1 — Scena 7, UJ8-01 — **WSTRZYMANE (W PACZCE POPRAWEK 01 — sekcja 3.1, prompt tylko tam)**
 
 | Pole | Wartość |
 |---|---|
@@ -261,7 +261,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Czy mówi w tym ujęciu | nie (bez mowy) |
 | Ciągłość | stan A tablicy (bez strzałki i znaku z UJ8-02); obie kredy na półce |
 | Dołącz (obrazy z repo) | `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` (albo wynik bloku B1, jeśli powstał) |
-| Plik wyniku | `E01_SC07_UJ8-01_start.png` |
+| Plik wyniku | `E01_SC07_UJ8-01_start.png`; poprawiona wersja z paczki poprawek 01, sekcja 3.1: `E01_SC07_UJ8-01_start_v3.png` |
 
 Prompt — klatka startowa:
 ```text
@@ -321,7 +321,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, second person, writing on the board
 ```
 
-#### Blok 4 — Scena 7, UJ8-04 — **WSTRZYMANE (czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.2 — prompt tylko tam, nie z tego bloku)**
+#### Blok 4 — Scena 7, UJ8-04 — **WSTRZYMANE (W PACZCE POPRAWEK 01 — sekcja 3.2, prompt tylko tam)**
 
 | Pole | Wartość |
 |---|---|
@@ -475,7 +475,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, second person
 ```
 
-#### Blok 10 — Scena 7, UJ8-11 — **WSTRZYMANE (czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.3 — prompt tylko tam, nie z tego bloku)**
+#### Blok 10 — Scena 7, UJ8-11 — **WSTRZYMANE (W PACZCE POPRAWEK 01 — sekcja 3.3, prompt tylko tam)**
 
 | Pole | Wartość |
 |---|---|
@@ -499,7 +499,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, open door, smiling
 ```
 
-#### Blok 11 — Scena 7, UJ8-12 — **WSTRZYMANE (czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.4 — prompt tylko tam, nie z tego bloku)**
+#### Blok 11 — Scena 7, UJ8-12 — **WSTRZYMANE (W PACZCE POPRAWEK 01 — sekcja 3.4, prompt tylko tam)**
 
 | Pole | Wartość |
 |---|---|
@@ -687,7 +687,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, open door, Vera close to camera, no bow, no head bow, no nodding greeting
 ```
 
-#### Blok 18 — Scena 7, UJ8-19 — **WSTRZYMANE (czeka na: przyjęcie UJ8-01 v3 z paczki poprawek 01, sekcja 3.1)**
+#### Blok 18 — Scena 7, UJ8-19 — **WSTRZYMANE (czeka na: przyjęcie `E01_SC07_UJ8-01_start_v3.png` z paczki poprawek 01, sekcja 3.1)**
 
 | Pole | Wartość |
 |---|---|
@@ -698,7 +698,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | — |
 | Czy mówi w tym ujęciu | nie |
 | Ciągłość | stan B tablicy (= koniec UJ8-02); kreda na półce |
-| Dołącz (obrazy z repo) | `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` (albo wynik bloku B1, jeśli powstał); wynik bloku UJ8-01 `E01_SC07_UJ8-01_start.png` (ten sam kadr) |
+| Dołącz (obrazy z repo) | `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` (albo wynik bloku B1, jeśli powstał); wynik bloku UJ8-01 `E01_SC07_UJ8-01_start_v3.png` (ten sam kadr; przyjęta wersja z paczki poprawek 01, sekcja 3.1) |
 | Plik wyniku | `E01_SC07_UJ8-19_start.png` |
 
 Prompt — klatka startowa:
@@ -711,7 +711,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, people, hands, shadows of people, letters on the board
 ```
 
-#### Blok 19 — Scena 7, UJ8-20 — **WSTRZYMANE (czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.5 — prompt tylko tam, nie z tego bloku)**
+#### Blok 19 — Scena 7, UJ8-20 — **WSTRZYMANE (W PACZCE POPRAWEK 01 — sekcja 3.5, prompt tylko tam)**
 
 | Pole | Wartość |
 |---|---|
@@ -783,7 +783,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, second person
 ```
 
-#### Blok 22 — Scena 7, UJ8-23 — TRYB KLATEK (start + koniec) — **WSTRZYMANE (czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.6 dla startu i 3.7 dla końca — prompt tylko tam, nie z tego bloku)**
+#### Blok 22 — Scena 7, UJ8-23 — TRYB KLATEK (start + koniec) — **WSTRZYMANE (W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam)**
 
 | Pole | Wartość |
 |---|---|
@@ -795,7 +795,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Czy mówi w tym ujęciu | TAK — Marek, okna 1,50–2,71 s i 2,98–3,57 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–3,59 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | koniec: kartki na stole, krzesło odsunięte ku kredensowi, przejście puste |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_glowny.jpg` |
-| Plik wyniku | `E01_SC07_UJ8-23_start.png` oraz `E01_SC07_UJ8-23_koniec.png` |
+| Plik wyniku | `E01_SC07_UJ8-23_start.png` oraz `E01_SC07_UJ8-23_koniec.png`; poprawiony start z paczki poprawek 01, sekcja 3.6: `E01_SC07_UJ8-23_start_v2.png` |
 
 Prompt — klatka startowa:
 ```text
@@ -807,7 +807,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, person passing through the table, open hallway door
 ```
 
-Prompt — klatka końcowa (wklej jako osobną wiadomość po akceptacji startu; dołącz wynik `E01_SC07_UJ8-23_start.png` oraz te same pliki):
+Prompt — klatka końcowa (wklej jako osobną wiadomość po akceptacji startu; dołącz wynik `E01_SC07_UJ8-23_start_v2.png` oraz te same pliki):
 ```text
 STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, no photographic look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame, no black bars, no borders, no panel frames, no speech bubbles. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette (warm yellow-beige, wooden furniture, slightly faded). No modern devices. THE KITCHEN (small, lived-in apartment kitchen; layout fixed for the whole scene): at the LEFT an electric stove with exactly ONE pot (its lid lies on the counter next to the stove) and a kettle, next to it a counter with drawers; further back on the left a refrigerator; on the back wall, from left to right: exactly ONE empty wooden child's high chair with a green seat standing against the wall, then an open doorway WITHOUT a door leading into a small hallway (the door at the far end of the hallway is CLOSED), then a dresser to the right of the doorway; on the right wall a window with a net curtain and a sink; a rug in the middle of the floor; at the RIGHT a round table with exactly THREE chairs (one on the doorway side, one at the back in front of the dresser, one at the front right). CAMERA KA: wide view of the whole kitchen as described, the stove fully in frame at the left, nobody close to the camera. CHARACTERS: Marek, a man of about 41 (the same man as in the attached Marek images, same face): angular face with a strong brow, dark-brown eyes, straight dark eyebrows, expressive mouth, clean-shaven; short dark-brown slightly tousled hair; a grey-olive collared shirt with a chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses, no jewellery. Vera, a woman of about 35 (the same woman as in the attached Vera images, same face): tall, strong-boned, angular face, high cheekbones, straight nose, pale blue-grey eyes, thin straight eyebrows, firm thin mouth, fair skin, no make-up; shoulder-length light-blond hair loosely pinned back with a few loose strands at the face; a navy, almost black long-sleeve top with a round neckline, sleeves slightly pushed up; dark-graphite straight trousers; black flats; no apron, no jewellery. SHOT (END FRAME, same camera, framing and light): Marek is gone; the doorway is EMPTY; his back chair is pushed back toward the dresser and stays there; the THREE sheets lie on the table; Vera still stands frame-LEFT at the stove stirring with the spoon in her RIGHT hand. RULES: EXACTLY ONE person in the whole frame, each appears ONCE; nobody close to the camera, no shoulder or head in the foreground. All mouths CLOSED, lips together (unless this prompt says otherwise). Five fingers on each visible hand, no extra hands or limbs. Nobody bows. Sides are given as frame-left / frame-right (the viewer's left and right). Furniture is solid, nobody passes through it. No text, letters, numbers, logos, watermarks or captions anywhere (papers and screens unreadable). Static camera.
 ```
@@ -817,7 +817,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, person passing through the table, open hallway door
 ```
 
-#### Blok 23 — Scena 7, UJ8-24 — TRYB KLATEK (start + koniec) — **WSTRZYMANE (czeka na: start — przyjęcie klatki z paczki poprawek 01, sekcja 3.8 — prompt tylko tam, nie z tego bloku; koniec — zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)**
+#### Blok 23 — Scena 7, UJ8-24 — TRYB KLATEK (start + koniec) — **WSTRZYMANE (start — W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam; koniec — czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)**
 
 > **Ślad (KARTY-sc8-D6B r2, uzupełnienie):** nagłówek — było „(mała Aga, decyzja D2)” → jest „(czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)”.
 
@@ -831,7 +831,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Czy mówi w tym ujęciu | nie |
 | Ciągłość | kartki na stole, krzesło Marka odsunięte; krzesełko puste, Aga go nie dotyka |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
-| Plik wyniku | `E01_SC07_UJ8-24_start.png` oraz `E01_SC07_UJ8-24_koniec.png` |
+| Plik wyniku | `E01_SC07_UJ8-24_start.png` oraz `E01_SC07_UJ8-24_koniec.png`; poprawiony start z paczki poprawek 01, sekcja 3.8: `E01_SC07_UJ8-24_start_v2.png` |
 
 Prompt — klatka startowa:
 ```text
@@ -843,7 +843,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, child touching the stove, child climbing the high chair
 ```
 
-Prompt — klatka końcowa (wklej jako osobną wiadomość po akceptacji startu; dołącz wynik `E01_SC07_UJ8-24_start.png` oraz te same pliki):
+Prompt — klatka końcowa (wklej jako osobną wiadomość po akceptacji startu; dołącz wynik `E01_SC07_UJ8-24_start_v2.png` oraz te same pliki):
 ```text
 STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, no photographic look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame, no black bars, no borders, no panel frames, no speech bubbles. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette (warm yellow-beige, wooden furniture, slightly faded). No modern devices. THE KITCHEN (small, lived-in apartment kitchen; layout fixed for the whole scene): at the LEFT an electric stove with exactly ONE pot (its lid lies on the counter next to the stove) and a kettle, next to it a counter with drawers; further back on the left a refrigerator; on the back wall, from left to right: exactly ONE empty wooden child's high chair with a green seat standing against the wall, then an open doorway WITHOUT a door leading into a small hallway (the door at the far end of the hallway is CLOSED), then a dresser to the right of the doorway; on the right wall a window with a net curtain and a sink; a rug in the middle of the floor; at the RIGHT a round table with exactly THREE chairs (one on the doorway side, one at the back in front of the dresser, one at the front right). CAMERA KA: wide view of the whole kitchen as described, the stove fully in frame at the left, nobody close to the camera. CHARACTERS: Vera, a woman of about 35 (the same woman as in the attached Vera images, same face): tall, strong-boned, angular face, high cheekbones, straight nose, pale blue-grey eyes, thin straight eyebrows, firm thin mouth, fair skin, no make-up; shoulder-length light-blond hair loosely pinned back with a few loose strands at the face; a navy, almost black long-sleeve top with a round neckline, sleeves slightly pushed up; dark-graphite straight trousers; black flats; no apron, no jewellery. SHOT (END FRAME, same camera, framing and light): the small girl Aga (described at the end of this prompt) now stands on Vera's frame-RIGHT side, half a step from the stove, looking up at her; Vera holds the wooden spoon in her RIGHT hand above the pot and looks down at Aga with a gentle smile. The child's high chair is still EMPTY and untouched; Marek's chair pushed back and empty; the sheets on the table. Mouths closed. Aga, a small girl of about 4 to 5 years old (a child's proportions): short dark-brown hair, large dark-brown eyes, straight dark eyebrows, a small straight nose, fair skin; a plain pastel sweater and simple trousers without any text or logos; no toys, no jewellery. RULES: EXACTLY TWO people in the whole frame, each appears ONCE; nobody close to the camera, no shoulder or head in the foreground. All mouths CLOSED, lips together (unless this prompt says otherwise). Five fingers on each visible hand, no extra hands or limbs. Nobody bows. Sides are given as frame-left / frame-right (the viewer's left and right). Furniture is solid, nobody passes through it. No text, letters, numbers, logos, watermarks or captions anywhere (papers and screens unreadable). Static camera.
 ```
@@ -1045,7 +1045,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, wall telephone, wall-mounted phone, phone on the wall, telephone on the front wall, two wall screens, mirrored room, map of Japan, red or orange map, standing extras, open glass door
 ```
 
-#### Blok 31 — Scena 8, UJ9-02 — [ECHO-224: telefon biurkowy na pustym stanowisku obok] — **WSTRZYMANE (czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.9 — prompt tylko tam, nie z tego bloku)**
+#### Blok 31 — Scena 8, UJ9-02 — [ECHO-224: telefon biurkowy na pustym stanowisku obok] — **WSTRZYMANE (W PACZCE POPRAWEK 01 — sekcja 3.9, prompt tylko tam)**
 
 > **Ślad (ECHO-224):** było — opis sali w prompcie z aparatem na ścianie czołowej; inscenizacja bez zmian → jest — inscenizacja z telefonem biurkowym na pustym stanowisku obok Marty (karta sc. 8, A0.5); prompt pozytywny bez negacji, „wall telephone, wall-mounted phone” tylko w negative prompt. Poprzednia wersja bloku: commit `9e6e671`.
 
@@ -1059,7 +1059,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Czy mówi w tym ujęciu | TAK — dyżurna, okno 1,50–4,97 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,50–5,03 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | szklanych drzwi NIE ma w kadrze |
 | Dołącz (obrazy z repo) | `media/referencje/miejsca/M02_PSE_SALA_PL_widok_S_v5.jpg` (tylna ściana; szklanych drzwi NIE pokazywać); `media/referencje/postacie/DYZURNA_30_glowny.jpg`; `media/referencje/postacie/DYZURNA_30_3_4_lewo.jpg` |
-| Zależność (macierz sek. 5.0) | dołącza: —; dziedziczy: —; status: WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.9 — prompt tylko tam, nie z tego bloku |
+| Zależność (macierz sek. 5.0) | dołącza: —; dziedziczy: —; status: WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.9, prompt tylko tam |
 | Plik wyniku | `E01_SC08_UJ9-02_start.png` |
 
 Prompt — klatka startowa:
@@ -1430,7 +1430,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, wall telephone, wall-mounted phone, phone on the wall, telephone on the front wall, two wall screens, mirrored room, map of Japan, red or orange map, standing extras, open glass door, tears, readable screen
 ```
 
-#### Blok 44 — Scena 8, UJ9-16 — [ECHO-224: telefon biurkowy na pustym stanowisku obok] — **WSTRZYMANE (czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.10 — prompt tylko tam, nie z tego bloku)**
+#### Blok 44 — Scena 8, UJ9-16 — [ECHO-224: telefon biurkowy na pustym stanowisku obok] — **WSTRZYMANE (W PACZCE POPRAWEK 01 — sekcja 3.10, prompt tylko tam)**
 
 > **Ślad (ECHO-224):** było — opis sali w prompcie z aparatem na ścianie czołowej; inscenizacja bez zmian → jest — inscenizacja z telefonem biurkowym na pustym stanowisku obok Marty (karta sc. 8, A0.5); prompt pozytywny bez negacji, „wall telephone, wall-mounted phone” tylko w negative prompt. Poprzednia wersja bloku: commit `9e6e671`.
 
@@ -1444,7 +1444,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Czy mówi w tym ujęciu | nie |
 | Ciągłość | ta sama szafa co w scenie 3 (S2-H); oba skrzydła domknięte; teczki NIE widać |
 | Dołącz (obrazy z repo) | `media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg` (szafa) + `media/scena2/wideo/S2-H_klatka_3.5s.png` (gotowa klatka z 3,5 s ujęcia S2-H z paczki: ta sama zamknięta szafa) |
-| Zależność (macierz sek. 5.0) | dołącza: —; dziedziczy: —; status: WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.10 — prompt tylko tam, nie z tego bloku |
+| Zależność (macierz sek. 5.0) | dołącza: —; dziedziczy: —; status: WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.10, prompt tylko tam |
 | Plik wyniku | `E01_SC08_UJ9-16_start.png` |
 
 Prompt — klatka startowa:
