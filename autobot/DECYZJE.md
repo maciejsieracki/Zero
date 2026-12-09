@@ -885,3 +885,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Skutek (po odblokowaniu): generowanie klatek wg briefów przechodzi do tej sesji; nadal obowiązuje pętla Operator →
   Evaluator → Final Control i ECHO-219 (akceptuje tylko kontrola wewnętrzna). Klucz dostępu przez bezpieczny formularz
   środowiska, nigdy w czacie ani w repo. Koszt generowania obrazów do potwierdzenia przy pierwszym użyciu.
+
+## ECHO-221 (2026-12-09) — Audio scen 9–12 (+T−7, T−5): na razie tylko dialogi; efekty z Seedance
+
+- Właściciel: „Nowe audio musisz nagrać dla tych scen, bo nie mieliśmy ich zrobionych.” → „Ale robimy tylko dialogi na
+  razie.” → „Spróbujemy wykorzystać efekty specjalne Seedance.”
+- Skutek: dla sc. 9, T−7, 10, 11, 12, T−5 nagrywamy brakujące/nieaktualne kwestie (ECHO-204) i składamy same ścieżki
+  dialogowe w czasie wg kart (mowa −20,5 LUFS, TP ≤ −1 dBTP). Efekty dźwiękowe — natywne z Seedance (rozwija test ECHO-218);
+  muzyka na razie poza zakresem. Słabe efekty Seedance można później przykryć własną nakładką (ECHO-218 uzupełnienie).
