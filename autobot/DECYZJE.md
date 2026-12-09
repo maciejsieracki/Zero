@@ -953,3 +953,5 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   postaraj się wykorzystać do poprawienia procesu.” → Stała zasada: po każdej paczce/scenie błędy z oceny i FC trafiają do
   rejestru błędów i do bramki gotowości/checklist PRZED przygotowaniem wytycznych do kolejnej sceny (przegląd „lekcje
   z poprzedniej sceny” jako punkt bramki).
+- Sprostowanie orkiestratora (2026-12-09): w ECHO-227 „6 klatek sc. 8 do wyrzucenia” → poprawnie 5 klatek wstrzymanych przez D6
+  (UJ9-04, -05, -06, -07, -10; FC P01-d); UJ9-03 nie było w paczce 01. Skutek dla decyzji: brak.
