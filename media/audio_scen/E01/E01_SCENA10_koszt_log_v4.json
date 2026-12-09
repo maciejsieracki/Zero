@@ -1,0 +1,330 @@
+{
+ "temat": "AUDIO-sc10-v4-ECHO231",
+ "limit": 150,
+ "wywolania": [
+  {
+   "id": "E01-P3-015",
+   "proba": 1,
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-015_v2_proba1.mp3",
+   "tekst": "[brief, level, packing] Tak.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "kontekst_prev_next": false,
+   "stt": "Tak, tak, tak.",
+   "zgodne_slowo_po_slowie": false,
+   "ostatnie_10ms_dBFS": -81.3,
+   "dlugosc_pliku_s": 2.32,
+   "mowa_w_pliku_s": [
+    0.1,
+    2.03
+   ],
+   "odcinki_35": [
+    [
+     0.1,
+     0.25
+    ],
+    [
+     0.35,
+     0.53
+    ],
+    [
+     0.9,
+     1.02
+    ],
+    [
+     1.13,
+     1.24
+    ],
+    [
+     1.69,
+     1.85
+    ],
+    [
+     1.92,
+     2.03
+    ]
+   ],
+   "odcinki_40": [
+    [
+     0.1,
+     0.26
+    ],
+    [
+     0.34,
+     0.58
+    ],
+    [
+     0.9,
+     1.04
+    ],
+    [
+     1.13,
+     1.3
+    ],
+    [
+     1.68,
+     1.85
+    ],
+    [
+     1.92,
+     2.07
+    ]
+   ],
+   "koszt_tts": 0,
+   "koszt_stt": 0,
+   "licznik_po": 53402
+  },
+  {
+   "id": "E01-P3-022",
+   "proba": 1,
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-022_v2_proba1.mp3",
+   "tekst": "[short, challenging] Co?",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "kontekst_prev_next": false,
+   "stt": "Co?",
+   "zgodne_slowo_po_slowie": true,
+   "ostatnie_10ms_dBFS": -23.9,
+   "dlugosc_pliku_s": 0.72,
+   "mowa_w_pliku_s": [
+    0.04,
+    0.41
+   ],
+   "odcinki_35": [
+    [
+     0.04,
+     0.41
+    ]
+   ],
+   "odcinki_40": [
+    [
+     0.01,
+     0.47
+    ]
+   ],
+   "koszt_tts": 0,
+   "koszt_stt": 25,
+   "licznik_po": 53427
+  },
+  {
+   "id": "E01-P3-015",
+   "proba": 2,
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-015_v2_proba2.mp3",
+   "tekst": "[brief, level, packing] Tak.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "kontekst_prev_next": false,
+   "stt": "Tak, tak, tak.",
+   "zgodne_slowo_po_slowie": false,
+   "ostatnie_10ms_dBFS": -67.9,
+   "dlugosc_pliku_s": 2.16,
+   "mowa_w_pliku_s": [
+    0.11,
+    2.02
+   ],
+   "odcinki_35": [
+    [
+     0.11,
+     0.26
+    ],
+    [
+     0.34,
+     0.47
+    ],
+    [
+     0.92,
+     1.07
+    ],
+    [
+     1.15,
+     1.28
+    ],
+    [
+     1.69,
+     1.82
+    ],
+    [
+     1.91,
+     2.02
+    ]
+   ],
+   "odcinki_40": [
+    [
+     0.11,
+     0.27
+    ],
+    [
+     0.34,
+     0.52
+    ],
+    [
+     0.92,
+     1.07
+    ],
+    [
+     1.15,
+     1.3
+    ],
+    [
+     1.68,
+     1.83
+    ],
+    [
+     1.91,
+     2.04
+    ]
+   ],
+   "koszt_tts": 0,
+   "koszt_stt": 0,
+   "licznik_po": 53427
+  },
+  {
+   "id": "E01-P3-022",
+   "proba": 2,
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-022_v2_proba2.mp3",
+   "tekst": "[short, challenging] Co?",
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "kontekst_prev_next": false,
+   "stt": "Co?",
+   "zgodne_slowo_po_slowie": true,
+   "ostatnie_10ms_dBFS": -46.7,
+   "dlugosc_pliku_s": 0.8,
+   "mowa_w_pliku_s": [
+    0.07,
+    0.46
+   ],
+   "odcinki_35": [
+    [
+     0.07,
+     0.46
+    ]
+   ],
+   "odcinki_40": [
+    [
+     0.04,
+     0.47
+    ]
+   ],
+   "koszt_tts": 0,
+   "koszt_stt": 0,
+   "licznik_po": 53427
+  },
+  {
+   "id": "E01-P3-015",
+   "proba": 3,
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-015_v2_proba3.mp3",
+   "tekst": "[flat, level, brief] Tak.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "kontekst_prev_next": false,
+   "stt": "Tak, tak.",
+   "zgodne_slowo_po_slowie": false,
+   "ostatnie_10ms_dBFS": -78.3,
+   "dlugosc_pliku_s": 1.92,
+   "mowa_w_pliku_s": [
+    0.07,
+    1.59
+   ],
+   "odcinki_35": [
+    [
+     0.07,
+     0.24
+    ],
+    [
+     0.33,
+     0.49
+    ],
+    [
+     1.19,
+     1.33
+    ],
+    [
+     1.41,
+     1.59
+    ]
+   ],
+   "odcinki_40": [
+    [
+     0.07,
+     0.25
+    ],
+    [
+     0.32,
+     0.55
+    ],
+    [
+     1.19,
+     1.33
+    ],
+    [
+     1.41,
+     1.65
+    ]
+   ],
+   "koszt_tts": 0,
+   "koszt_stt": 37,
+   "licznik_po": 53464
+  },
+  {
+   "id": "E01-P3-015",
+   "proba": 4,
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-015_v2_proba4.mp3",
+   "tekst": "[flat, guarded, brief] Tak.",
+   "voice_id": "C8ZVSJxcymeT86xT429O",
+   "model": "eleven_v4",
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "kontekst_prev_next": false,
+   "stt": "Tak.",
+   "zgodne_slowo_po_slowie": true,
+   "ostatnie_10ms_dBFS": -39.6,
+   "dlugosc_pliku_s": 0.8,
+   "mowa_w_pliku_s": [
+    0.06,
+    0.53
+   ],
+   "odcinki_35": [
+    [
+     0.06,
+     0.23
+    ],
+    [
+     0.31,
+     0.53
+    ]
+   ],
+   "odcinki_40": [
+    [
+     0.06,
+     0.24
+    ],
+    [
+     0.31,
+     0.57
+    ]
+   ],
+   "koszt_tts": 0,
+   "koszt_stt": 0,
+   "licznik_po": 53464
+  }
+ ],
+ "licznik_start": 53402,
+ "razem": 75,
+ "licznik_koncowy": 53477,
+ "uwaga": "licznik konta opoznia sie wzgledem wywolan; razem = licznik koncowy (po wszystkich wywolaniach) - licznik_start",
+ "wybrane": {
+  "E01-P3-015": "E01-P3-015_v2.mp3 = proba 4",
+  "E01-P3-022": "E01-P3-022_v2.mp3 = proba 2"
+ }
+}
