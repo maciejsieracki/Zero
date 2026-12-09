@@ -172,7 +172,7 @@ Ta sama tabela jest w karcie sc. 8 (`KARTY_UJEC_scena6.md`, A0.5) i w `media/gra
 | 16 start | UJ8-17 | B1 | B1 | gotowy |
 | 16 koniec | UJ8-17 | B1, 16 start | B1, 16 start | gotowy |
 | 17 | UJ8-18 | B1 | B1 | gotowy |
-| 18 | UJ8-19 | B1, 1 | B1, 1 | gotowy |
+| 18 | UJ8-19 | B1, 1 | B1, 1 | WSTRZYMANY — czeka na: przyjęcie UJ8-01 v3 z paczki poprawek 01 |
 | 19 | UJ8-20 | B2 | B2 | gotowy |
 | 20 | UJ8-21 | B2 | B2 | gotowy |
 | 21 | UJ8-22 | B2 | B2 | gotowy |
@@ -687,7 +687,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, open door, Vera close to camera, no bow, no head bow, no nodding greeting
 ```
 
-#### Blok 18 — Scena 7, UJ8-19
+#### Blok 18 — Scena 7, UJ8-19 — **WSTRZYMANE (czeka na: przyjęcie UJ8-01 v3 z paczki poprawek 01)**
 
 | Pole | Wartość |
 |---|---|

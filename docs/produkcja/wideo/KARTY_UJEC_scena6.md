@@ -205,7 +205,7 @@ briefu, z kolumną Status i dziedziczeniem statusów (BG-05); zasady w briefie s
 | 16 start | UJ8-17 | B1 | B1 | gotowy |
 | 16 koniec | UJ8-17 | B1, 16 start | B1, 16 start | gotowy |
 | 17 | UJ8-18 | B1 | B1 | gotowy |
-| 18 | UJ8-19 | B1, 1 | B1, 1 | gotowy |
+| 18 | UJ8-19 | B1, 1 | B1, 1 | WSTRZYMANY — czeka na: przyjęcie UJ8-01 v3 z paczki poprawek 01 |
 | 19 | UJ8-20 | B2 | B2 | gotowy |
 | 20 | UJ8-21 | B2 | B2 | gotowy |
 | 21 | UJ8-22 | B2 | B2 | gotowy |
