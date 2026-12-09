@@ -185,6 +185,24 @@ Dopisane 2026-12-07 (ZERO-E01-PROCES-013). Obowiązują RAZEM z sekcjami 1–4 (
 3. **Mikroregresje i cała kompozycja.** Obejrzyj w 100% oraz w wycinkach ×3–6 obszar poprawki, jego brzeg i sąsiedztwo. Sprawdź ciągłość cienkich przewodów, ich punkty mocowania i zasłonięcia, dłonie/chwyt i styk z rekwizytem oraz szwy, obwódki i przenikanie warstw. Następnie osobno obejrzyj cały eksport, także brzegi po kadrowaniu: porównaj z kartą ujęcia, mapą miejsca, klatką kanoniczną i właściwymi sąsiadami. Sprawdź plan, kąt, postacie, scenografię, rekwizyty i światło; zgodność maski nie zastępuje zgodności kompozycji.
 4. **Raport per zarzut.** Dla każdego stałego ID zapisz: oczekiwane → zaobserwowane → dowód (plik/wersja/SHA-256 sprawdzanej klatki, położenie/wycinek albo pomiar) → werdykt. Do kolejnej roli przekazuj dokładnie sprawdzony wariant. Nowe bajty wymagają nowego hasha i ponownej kontroli, nie odziedziczonego CLEAR.
 
+#### Uzupełnienie 2026-12-09: wykryte błędy ZERO sc. 7–8
+
+Stosuj razem z K-31/K-32 i dowodem natywnej klatki. Dla istniejącego miejsca obowiązują prawdziwe sąsiednie ujęcia; decyzja o prowizorycznej wersji nie zmienia kanonu.
+
+| ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
+|---|---|---|---|---|
+| K-36 | Porównaj co najmniej dwie widoczne niekolinearne kotwice i relację planów. Ustaw właściwą stronę, wysokość i skalę; w tego samego miejsca użyj wcześniejszych lub późniejszych prawidłowych ujęć, a nie nowej scenografii. | Porównanie pełnych PNG: horyzont i kierunki zbiegu, pozycje kotwic względem osób i obiekty ucięte przez kadr. Sama zmiana skali postaci nie dowodzi zmiany osi. | B-227, V-55 | ☐ OK ☐ FAIL |
+| K-37 | Zachowaj jeden rzut pomieszczenia, kotwice widoczne w M09/B1, mapę kamer i orientację drzwi/okien. Dla znanej sali odtwórz brakujący kąt z rzeczywistych sąsiednich klatek; projekt od zera tylko dla niewystępującego miejsca. | Na rzucie i parze klatek zaznacz N/E/S/W, wzajemne położenie drzwi, tablicy, blatu i otworów, rzeczywiście widoczne kotwice oraz niewiadome. Brak rozpoznawalnych dowodów geometrii = WAIT, nie PASS. | B-228, V-56 | ☐ OK ☐ FAIL |
+| K-38 | Zapisz w tabeli sztukę, położenie i anatomiczną dłoń właściciela. W D3 dokładnie trzy puste luźne kartki w lewej dłoni Marka; prawa na stole, łyżka Very w prawej. | Wycinek w natywnej rozdzielczości/×2: trzy dające się prześledzić krawędzie, ręka połączona przez nadgarstek do właściwego ramienia. Niejednoznaczność = nie zaliczaj. | B-229, V-57 | ☐ OK ☐ FAIL |
+| K-39 | Zamroź dokładny START, wpisz dozwolone zmiany pozy/rekwizytów i obszary odsłonięcia. Dalsza klatka może użyć dokładnego szkicu do produkcji roboczej, lecz weryfikacja ciągłości wymaga przyjętego poprzednika. | Zestaw START/END na tej samej siatce, checklistę ruchów i tabelę pozostałych kotwic/rekwizytów. Brak poprzednika = WAIT; rzeczywiście usunięty lub przesunięty obiekt poza opisanym ruchem = FAIL. | B-230, V-58 | ☐ OK ☐ FAIL |
+| K-40 | Spisz widoczne miejsca i ich obsadę; tylko wyraźnie dozwolone w karcie krzesło jest puste. Przy usunięciu oparcia pokaż odsłonięty istniejący ekran lub neutralną geometrię, nie domalowany tablet. | W każdym miejscu pokaż siedzącą pracującą postać albo uzasadniony wyjątek, zarys oparcia/podstawy, monitor z ramką i relację do biurka w natywnej skali. Ujęcie z jedną osobą z przodu nie oznacza pustej sali. | B-231, V-59 | ☐ OK ☐ FAIL |
+| K-41 | Sprawdź jedną ścianę czołową, zweryfikowaną kolejność ściana–panel–telefon–okno, cechy aparatu i stan widełek; brakujący fragment może pozostać poza kadrem, jeśli karta to dopuszcza. Pięć przycisków jest cechą obecnej prowizorki, nie decyzją D6. | Porównaj powiększenia faktycznego modelu, liczbę widocznych przycisków, tę samą stronę i stan słuchawki oraz przebieg przewodu. Nie używaj innego roboczego donora jako kanonu; D6 oceniaj oddzielnie. | B-232, V-60 | ☐ OK ☐ FAIL |
+| K-42 | Tam, gdzie karta wymaga tylko krawędzi, cofnij obudowę za policzek do dalszego prawego ucha i trzymaj prawą dłonią. Nie przenoś automatycznie wymogu B35 na inne plany. Zachowaj bliższe ucho, usta i pojedynczy ciągły przewód. | Wycinek anatomii i całego przewodu: dłoń od ramienia, punkt styku, widoczna część słuchawki zgodna z danym blokiem, ostre i ciągłe granice dłoni/ubrania lub naturalne zasłonięcie. | B-233, V-61 | ☐ OK ☐ FAIL |
+| K-43 | Przed generacją wskaż kółkiem/obrysem pełny ślad, w tym cień, odbicie i odsłonięte tło aż do brzegu. Mała maska to najwęższy obszar obejmujący CAŁY problem, nie jego fragment. Przy powtórce z tym samym śladem zaplanuj inną geometrię maski, zamiast przesuwać prostą granicę. | Oceń przy normalnej skali i w 1:1 oraz wycinku ×2–3. Sprawdź ciągłość fug/światła/włókien, kontrolny profil po obu stronach granicy i naturalny mechanizm odsłonięcia; same liczby lub 0 zmian poza maską nie zaliczają treści. | B-234, V-62 | ☐ OK ☐ FAIL |
+| K-44 | Wybieraj osobne zaznaczenie pomocnicze (nie do wyjścia) i zamrożony oryginał. O ile donor daje się wyrównać, przenieś tylko zatwierdzone piksele przez maskę; nigdy nie przeskalowuj zamrożonej bazy. Uzgodnij rzeczywistą alpha i definicję zera w jej natywnej głębi. | Zapisz SHA PNG bazowego/donora/maski/wyniku, siatkę i kanały, obwiednię/obszar zmienionych RGB poza i wewnątrz, a także 0 zmian w istotnych polach wyłączonych (np. usta, oczy, ręka, schemat, kreda). Rozbieżna siatka nie dowodzi V04; obrys nie trafia do wyniku. | B-235, V-63 | ☐ OK ☐ FAIL |
+| K-45 | Rozmywaj spójnie dwa istniejące tylne okna/parapety według głębi; miękka granica po stronie tła, oddzielona od włosów, karku i ramienia. Nie przestawiaj geometrii ani nie dodawaj niewidocznych elementów. | Zobacz pełną klatkę i crop ×2 przy głowie, parapecie i skraju szprosów: bez skoku ostrości w tej samej płaszczyźnie. Zgodne tło pozostaje miękkie, a twarz i sylwetka są ostre bez nowego halo. | B-236, V-64 | ☐ OK ☐ FAIL |
+| K-46 | Przed wywołaniem potwierdź obsługiwany tor pełnego zapisu/odczytu. Chroń zachowany wynik; nie powtarzaj bez nowej zdolności zapisu i braku istniejącego pliku. Zapisuj role/etapy i ponowną zgodę osobno; 5 ocenionych korekt w puli, suma nie zeruje się. | Dowód START to realne wywołanie, dowód pliku to pełny, dekodowalny PNG z SHA po odczycie, dowód rundy to nowy oceniony obraz. Eksport ma odrębny SHA/transformację; szkic D2/D6 i jego kontrola nigdy nie są kanonem, Final Control ani zgodą do Git. | B-237, V-65 | ☐ OK ☐ FAIL |
+
 ### 5b. Wideo z klatek
 
 | ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
@@ -496,6 +514,18 @@ Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (trzecia kolumna = 
 | B-224 | PROCES-013: PROCES | D-04 |
 | B-225 | PROCES-013: DOSTARCZENIE | D-03 |
 | B-226 | PROCES-013: DOSTARCZENIE | D-01, D-02, D-05 |
+
+| B-227 | ZERO sc. 7–8: WIDEO-kamera i kadrowanie | K-36 |
+| B-228 | ZERO sc. 7–8: OBRAZ-geografia | K-37 |
+| B-229 | ZERO sc. 7–8: OBRAZ-rekwizyty i dłonie | K-38 |
+| B-230 | ZERO sc. 7–8: OBRAZ-ciągłość START → END | K-39 |
+| B-231 | ZERO sc. 7–8: OBRAZ-obsada i rozpoznawanie obiektów | K-40 |
+| B-232 | ZERO sc. 7–8: OBRAZ-rekwizyt między ujęciami | K-41 |
+| B-233 | ZERO sc. 7–8: OBRAZ-anatomia / ułożenie rekwizytu | K-42 |
+| B-234 | ZERO sc. 7–8: OBRAZ-maskowanie: ślady i łata | K-43 |
+| B-235 | ZERO sc. 7–8: OBRAZ-maskowanie: zamrożenie siatki | K-44 |
+| B-236 | ZERO sc. 7–8: OBRAZ-kamera: nieciągła głębia ostrości | K-45 |
+| B-237 | ZERO sc. 7–8: PROCES: zapis, liczenie prób i status | K-46 |
 
 ## Dla nowego agenta — 10 najczęstszych błędów E01
 

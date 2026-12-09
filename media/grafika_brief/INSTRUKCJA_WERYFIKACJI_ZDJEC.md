@@ -56,7 +56,7 @@ Do the steps in this order. Do not skip a step because the image "looks fine".
 
 **Step 5. Look at the whole image at full resolution**, then at crops enlarged 2–3× of: every face and mouth, every hand, every prop, every door and handle, every window, every screen, the blackboard, the four edges of the frame and the background (frame workflow §3.2; checklists, rules: "powiększenia ×2/×3").
 
-**Step 6. Go through the checklist (§3) in the given order**, group A to J. Write TRUE/FALSE for every point; points that do not apply to this image are written `N/A` with a reason (for example "no door in frame").
+**Step 6. Go through the checklist (§3) in the given order**, groups A to K. Write TRUE/FALSE for every point; points that do not apply to this image are written `N/A` with a reason (for example "no door in frame").
 
 **Step 7. Compare with neighbours**: use the actual preceding end state required by the block and the accepted START when judging an END. If the continuity rule names a specific endpoint, compare with that approved END or an identified frame from the accepted preceding clip at its actual endpoint, not an earlier START, a similar angle or a simulated substitute. Record the neighbour's shot ID, START/END (or clip time) and exact version. If that required endpoint is missing, record any isolated checks separately and leave continuity on WAIT, not CLEAR (frame workflow §3.4; K-07, K-18).
 
@@ -176,7 +176,27 @@ All sides are **frame-left / frame-right from the viewer's point of view** (brie
 | V-53 | C | The block is not HELD: not WSTRZYMANE (D2, small Aga: UJ8-24 end frame, UJ8-25, -27, -28, -29) and not ZALEŻNE OD D6 (B3, B4, blocks 30, 33–41) — or the owner has written that the decision is made. If FALSE: status `HELD`, no PASS. | Block header; owner's message. | brief §0 pt 5, §6 (D2, D6), `INSTRUKCJA_DLA_CZATU.md` step 4 pts 5–6 |
 | V-54 | C | An end frame (TRYB KLATEK) is judged only after its start frame has PASS; it keeps the start frame's camera, framing, light and background and changes only what the end-frame prompt describes; no error of the start frame is carried over. | Start and end frame side by side; difference only in the described action. | K-18, B-100, brief §5 (end frame "after acceptance of the start") |
 
+### K. Additional controls derived from E01 scene 7–8 failures (2026-12-09)
+
+Each applicable critical check is separately evidenced. A successful scoped visual correction does not clear a canon or sequence hold.
+
+| ID | C | Statement / required control (PL) | Test (PL) | Source |
+|---|---|---|---|---|
+| V-55 | C | Porównaj co najmniej dwie widoczne niekolinearne kotwice i relację planów. Ustaw właściwą stronę, wysokość i skalę; w tego samego miejsca użyj wcześniejszych lub późniejszych prawidłowych ujęć, a nie nowej scenografii. | Porównanie pełnych PNG: horyzont i kierunki zbiegu, pozycje kotwic względem osób i obiekty ucięte przez kadr. Sama zmiana skali postaci nie dowodzi zmiany osi. | B-227, K-36 |
+| V-56 | C | Zachowaj jeden rzut pomieszczenia, kotwice widoczne w M09/B1, mapę kamer i orientację drzwi/okien. Dla znanej sali odtwórz brakujący kąt z rzeczywistych sąsiednich klatek; projekt od zera tylko dla niewystępującego miejsca. | Na rzucie i parze klatek zaznacz N/E/S/W, wzajemne położenie drzwi, tablicy, blatu i otworów, rzeczywiście widoczne kotwice oraz niewiadome. Brak rozpoznawalnych dowodów geometrii = WAIT, nie PASS. | B-228, K-37 |
+| V-57 | C | Zapisz w tabeli sztukę, położenie i anatomiczną dłoń właściciela. W D3 dokładnie trzy puste luźne kartki w lewej dłoni Marka; prawa na stole, łyżka Very w prawej. | Wycinek w natywnej rozdzielczości/×2: trzy dające się prześledzić krawędzie, ręka połączona przez nadgarstek do właściwego ramienia. Niejednoznaczność = nie zaliczaj. | B-229, K-38 |
+| V-58 | C | Zamroź dokładny START, wpisz dozwolone zmiany pozy/rekwizytów i obszary odsłonięcia. Dalsza klatka może użyć dokładnego szkicu do produkcji roboczej, lecz weryfikacja ciągłości wymaga przyjętego poprzednika. | Zestaw START/END na tej samej siatce, checklistę ruchów i tabelę pozostałych kotwic/rekwizytów. Brak poprzednika = WAIT; rzeczywiście usunięty lub przesunięty obiekt poza opisanym ruchem = FAIL. | B-230, K-39 |
+| V-59 | C | Spisz widoczne miejsca i ich obsadę; tylko wyraźnie dozwolone w karcie krzesło jest puste. Przy usunięciu oparcia pokaż odsłonięty istniejący ekran lub neutralną geometrię, nie domalowany tablet. | W każdym miejscu pokaż siedzącą pracującą postać albo uzasadniony wyjątek, zarys oparcia/podstawy, monitor z ramką i relację do biurka w natywnej skali. Ujęcie z jedną osobą z przodu nie oznacza pustej sali. | B-231, K-40 |
+| V-60 | C | Sprawdź jedną ścianę czołową, zweryfikowaną kolejność ściana–panel–telefon–okno, cechy aparatu i stan widełek; brakujący fragment może pozostać poza kadrem, jeśli karta to dopuszcza. Pięć przycisków jest cechą obecnej prowizorki, nie decyzją D6. | Porównaj powiększenia faktycznego modelu, liczbę widocznych przycisków, tę samą stronę i stan słuchawki oraz przebieg przewodu. Nie używaj innego roboczego donora jako kanonu; D6 oceniaj oddzielnie. | B-232, K-41 |
+| V-61 | C | Tam, gdzie karta wymaga tylko krawędzi, cofnij obudowę za policzek do dalszego prawego ucha i trzymaj prawą dłonią. Nie przenoś automatycznie wymogu B35 na inne plany. Zachowaj bliższe ucho, usta i pojedynczy ciągły przewód. | Wycinek anatomii i całego przewodu: dłoń od ramienia, punkt styku, widoczna część słuchawki zgodna z danym blokiem, ostre i ciągłe granice dłoni/ubrania lub naturalne zasłonięcie. | B-233, K-42 |
+| V-62 | C | Przed generacją wskaż kółkiem/obrysem pełny ślad, w tym cień, odbicie i odsłonięte tło aż do brzegu. Mała maska to najwęższy obszar obejmujący CAŁY problem, nie jego fragment. Przy powtórce z tym samym śladem zaplanuj inną geometrię maski, zamiast przesuwać prostą granicę. | Oceń przy normalnej skali i w 1:1 oraz wycinku ×2–3. Sprawdź ciągłość fug/światła/włókien, kontrolny profil po obu stronach granicy i naturalny mechanizm odsłonięcia; same liczby lub 0 zmian poza maską nie zaliczają treści. | B-234, K-43 |
+| V-63 | C | Wybieraj osobne zaznaczenie pomocnicze (nie do wyjścia) i zamrożony oryginał. O ile donor daje się wyrównać, przenieś tylko zatwierdzone piksele przez maskę; nigdy nie przeskalowuj zamrożonej bazy. Uzgodnij rzeczywistą alpha i definicję zera w jej natywnej głębi. | Zapisz SHA PNG bazowego/donora/maski/wyniku, siatkę i kanały, obwiednię/obszar zmienionych RGB poza i wewnątrz, a także 0 zmian w istotnych polach wyłączonych (np. usta, oczy, ręka, schemat, kreda). Rozbieżna siatka nie dowodzi V04; obrys nie trafia do wyniku. | B-235, K-44 |
+| V-64 | C | Rozmywaj spójnie dwa istniejące tylne okna/parapety według głębi; miękka granica po stronie tła, oddzielona od włosów, karku i ramienia. Nie przestawiaj geometrii ani nie dodawaj niewidocznych elementów. | Zobacz pełną klatkę i crop ×2 przy głowie, parapecie i skraju szprosów: bez skoku ostrości w tej samej płaszczyźnie. Zgodne tło pozostaje miękkie, a twarz i sylwetka są ostre bez nowego halo. | B-236, K-45 |
+| V-65 | C | Przed wywołaniem potwierdź obsługiwany tor pełnego zapisu/odczytu. Chroń zachowany wynik; nie powtarzaj bez nowej zdolności zapisu i braku istniejącego pliku. Zapisuj role/etapy i ponowną zgodę osobno; 5 ocenionych korekt w puli, suma nie zeruje się. | Dowód START to realne wywołanie, dowód pliku to pełny, dekodowalny PNG z SHA po odczycie, dowód rundy to nowy oceniony obraz. Eksport ma odrębny SHA/transformację; szkic D2/D6 i jego kontrola nigdy nie są kanonem, Final Control ani zgodą do Git. | B-237, K-46 |
+
 ---
+
+> **Draft vs release:** where the owner explicitly requests a complete provisional R1 set before review, rough placeholders and rough START anchors may be used for **production only**, identified as such. V-53 and V-54 still prevent production acceptance, and the absence of an approved reference is HOLD if material to delivery. A failed transfer or 0-byte file is neither R1 coverage nor a judged correction. After the limit, document previous and last failed points; start another pool only after explicit, shot-scoped approval and keep the lifetime count.
 
 ## 4. Location maps and character anchors (from brief §3–§4; summary)
 
@@ -329,7 +349,7 @@ Final Control result: PASS / FAIL with the list of failing FC points and the wea
 
 ## Appendix A. Source coverage
 
-**Scope used:** (a) register items about image, frames, photos, culture and canon: all of OBRAZ-postać, OBRAZ-anatomia, OBRAZ-rekwizyty i ciągłość, OBRAZ-geografia, OBRAZ-ekrany i napisy (B-001…B-064 = 64); items with stage "klatka" in other sections (B-065, B-070, B-072, B-077, B-095, B-100, B-102, B-103, B-104, B-105, B-112, B-113, B-178, B-179, B-180 = 15) plus B-074 (no tears/melodrama, cited by brief §2.4) = 16; area ZDJĘCIA (B-182…B-191 = 10); area KULTURA-KANON (B-192, B-193 = 2); DOSTARCZENIE item about image boards (B-225 = 1). Total **93**. (b) Checklist points: section 1 (K-01…K-22 = 22), GEOGRAFIA MIEJSCA (G-01…G-16 = 16), 5a (K-23…K-35 = 13), 5f (KK-01…KK-04 = 4). Total **55**.
+**Scope used:** (a) register items about image, frames, photos, culture and canon: all of OBRAZ-postać, OBRAZ-anatomia, OBRAZ-rekwizyty i ciągłość, OBRAZ-geografia, OBRAZ-ekrany i napisy (B-001…B-064 = 64); items with stage "klatka" in other sections (B-065, B-070, B-072, B-077, B-095, B-100, B-102, B-103, B-104, B-105, B-112, B-113, B-178, B-179, B-180 = 15) plus B-074 (no tears/melodrama, cited by brief §2.4) = 16; area ZDJĘCIA (B-182…B-191 = 10); area KULTURA-KANON (B-192, B-193 = 2); DOSTARCZENIE item about image boards (B-225 = 1). Original total **93**, plus **11** supplementary still-image/process entries B-227…B-237 = **104**. (b) Checklist points: section 1 (K-01…K-22 = 22), GEOGRAFIA MIEJSCA (G-01…G-16 = 16), 5a (K-23…K-35 = 13), 5f (KK-01…KK-04 = 4). Original total **55**, plus **11** supplementary controls K-36…K-46 = **66**.
 
 **Register → points in this file**
 
@@ -360,7 +380,9 @@ Final Control result: PASS / FAIL with the list of failing FC points and the wea
 | 023 | V-36 | 047 | V-05, V-38 | 100 | V-54 | | |
 | 024 | V-22, V-25 | 048 | V-37 | | | | |
 
-Covered: **93 of 93**. Items found in video (for example B-001 patch appearing, B-015 two heads, B-031 map covering half the frame, B-034 handle jumping during a clip) are covered as their still-image equivalent (the same defect visible in a single frame or between consecutive frames); their motion part is out of scope for still images.
+Additional 2026-12-09 coverage: B-227 → V-55; B-228 → V-56; B-229 → V-57; B-230 → V-58; B-231 → V-59; B-232 → V-60; B-233 → V-61; B-234 → V-62; B-235 → V-63; B-236 → V-64; B-237 → V-65.
+
+Covered: **104 of 104** (93 original + 11 supplementary). Items found in video (for example B-001 patch appearing, B-015 two heads, B-031 map covering half the frame, B-034 handle jumping during a clip) are covered as their still-image equivalent (the same defect visible in a single frame or between consecutive frames); their motion part is out of scope for still images.
 
 **Checklists → points in this file**
 
@@ -387,7 +409,9 @@ Covered: **93 of 93**. Items found in video (for example B-001 patch appearing, 
 | K-19 | V-51, V-52 | | | KK-03 | V-42, FC-10 |
 | | | | | KK-04 | V-48, FC-10 |
 
-Covered: **55 of 55**, three of them partly, with the reason:
+Additional 2026-12-09 coverage: K-36 → V-55; K-37 → V-56; K-38 → V-57; K-39 → V-58; K-40 → V-59; K-41 → V-60; K-42 → V-61; K-43 → V-62; K-44 → V-63; K-45 → V-64; K-46 → V-65.
+
+Covered: **66 of 66** (55 original + 11 supplementary), three original items partly, with the reason:
 - **K-18**: the part "the frame passed this checklist before any video was ordered" and "continuation chain of at most 2–3 links" concerns video ordering; for stills only "end frame after start PASS, no inherited error" applies (V-54).
 - **K-33**: "test on one image and confirmed cost before the series" is the owner's tool and budget decision (ECHO-201), not visible in an image; the part "every version passes the Evaluator" applies (§7).
 - **K-34**: what the generator prompt contains is the brief authors' responsibility; the verifier checks the image against the block and flags contradictions in the block (V-52).
