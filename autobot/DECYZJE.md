@@ -1099,3 +1099,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   (2) zgoda dotyczy tylko rund naprawczych w zakresie GOAL tematu; decyzje treściowe, koszty, płatne generowanie i odstępstwa od Twoich ustaleń nadal idą do Ciebie jako pytania ABC;
   (3) jeśli ten sam zarzut wraca 2 razy z rzędu, orkiestrator zmienia wykonawcę albo podejście, zamiast powtarzać to samo;
   (4) bezpieczniki zostają: blokada bezpieczeństwa lub klasyfikatora = STOP i raport.
+
+### NOTA ORKIESTRATORA (2026-12-09) — INSTRUKCJA-sc8-SPOJNOSC r5 (ECHO-240), zakres zapisany PRZED dispatchem
+- Wyzwalacz: Evaluator r4 FAIL (a228d79). Pkt 3 instrukcji nie przepisuje kroków 1–4 z §0.6 paczki 01: brak sprawdzenia, że kuchenka jest z lewej (ochrona przed podwójnym odbiciem), „no crop/resize/colour”, „never the original” i SHA-256.
+- Zakres r5:
+  (a) pkt 3 instrukcji: wkleić dosłownie kroki 1–4 z §0.6 paczki 01;
+  (b) brief §4.2: każde odwołanie do „obraz B2” jako bazy kuchni zmienić na M10_mirrored według §0.6. Ten sam GOAL: jedna baza kuchni.
+  Nic poza tym. Licznik: runda 5 (3 + ECHO-239 + ECHO-240).
