@@ -99,9 +99,9 @@ PROJECT: an anime mini-series, episode E01, scene 10: Warsaw, about 15 years ago
   (Vera and Marek). It is the SAME kitchen as in scene 7: the M10 kitchen image mirrored left-to-right, three chairs.
   I attach it as M10_mirrored.png: it is already mirrored, use it as is;
 - Vera's university office a few weeks later (only the four base images BV1-BV4 for now).
-The character images I attach: Vera at 49, Aga as a young adult in this scene, Marek at 55, the doctoral student at 27.
-The series also has these people at other ages (Vera 24, 35, 52 and 64; Aga as a small child and as an adult in the
-present day; Marek at 30 and 41): use only the scene-10 images I attach.
+The character images I attach: Vera in middle age, Aga as a young adult in this scene, Marek, grey-haired, and a young
+doctoral student. The series also has younger and older versions of Vera and Marek from other scenes, and Aga as a
+small child and as an adult in the present day: use only the scene-10 images I attach.
 
 STYLE (always): modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime
 background art like a feature-film anime, natural semi-realistic proportions, muted natural colours, painted look.
@@ -1278,7 +1278,7 @@ W macierzy (sek. 6, nagłówki bloków, karta A0.6 pkt 10, instrukcja krok 5) Q4
 
 ## 13. Bramka gotowości BG-01…BG-07 (stan tej wersji, 2026-12-09)
 
-Wynik bramki: **NIE PRZESZŁA** — nie generować niczego (także bloków GOTOWY), dopóki BG-01…BG-07 nie mają TAK z dowodem oraz ocen Evaluatora i Final Control (B-238, ECHO-227). Sprawdzenia mechaniczne tej wersji: macierz wypisana skryptem z 4 miejsc (nagłówki bloków, sek. 6, karta A0.6, instrukcja krok 5) — po 52 wiersze, diff = 0; 45 unikalnych adresów https w briefie, karcie i instrukcji — `curl -sI` = 200 dla każdego; 34 prompty pozytywne bez zaprzeczeń i bez wieku liczbą żadnej postaci (Vera, Aga, Marek, doktorantka — słowami: „a middle-aged woman”, „a grey-haired middle-aged man”, „a young woman”; także blok WKLEJ NAJPIERW i tabela postaci w instrukcji; ECHO-223), sprawdzone grep `about [0-9]{2}|aged [0-9]|[0-9]{1,2} ?years?` = 0 trafień poza określeniem epoki „about 15 years ago” (ECHO-150); bloki ON HOLD (27–45) — 0 promptów.
+Wynik bramki: **NIE PRZESZŁA** — nie generować niczego (także bloków GOTOWY), dopóki BG-01…BG-07 nie mają TAK z dowodem oraz ocen Evaluatora i Final Control (B-238, ECHO-227). Sprawdzenia mechaniczne tej wersji: macierz wypisana skryptem z 4 miejsc (nagłówki bloków, sek. 6, karta A0.6, instrukcja krok 5) — po 52 wiersze, diff = 0; 45 unikalnych adresów https w briefie, karcie i instrukcji — `curl -sI` = 200 dla każdego; 34 prompty pozytywne bez zaprzeczeń i bez wieku liczbą żadnej postaci (Vera, Aga, Marek, doktorantka — słowami: „a middle-aged woman”, „a grey-haired middle-aged man”, „a young woman”; także blok WKLEJ NAJPIERW i tabela postaci w instrukcji; ECHO-223), sprawdzone szerokim skanem (runda 4, ECHO-238): każda samodzielna liczba 1–2-cyfrowa w briefie, karcie i instrukcji (wyrażenie `(?<![0-9A-Za-z_])[0-9]{1,2}(?![0-9A-Za-z_])`, bez adresów URL i nazw plików), każde trafienie sklasyfikowane (czas, zakres okna, numer bloku/ujęcia/sekcji, identyfikator ECHO/Q/B, liczba osób lub rekwizytów, cm/m/px/dB/%, koszt, data, wiek) i przejrzane ręcznie. Wynik: w blokach kodu (34 prompty + negative, WKLEJ NAJPIERW) i w całej instrukcji wiek liczbą = 0; jedyna liczba lat w promptach to epoka „about 15 years ago” (ECHO-150). Wiek liczbą zostaje tylko w polskim tekście roboczym (nie w promptach): brief sek. 4 (ok. 49, ok. 55, ok. 27) i sek. 1.3 (ok. 35), karta A0.6 pkt 7, „Epoka w poleceniach” i sek. 2 — odczyt ECHO-223 jak w ocenie r2; bloki ON HOLD (27–45) — 0 promptów.
 
 | Punkt | Wymóg (CHECKLISTY sek. 0) | Dowód w tej wersji | Wynik |
 |---|---|---|---|
