@@ -1090,3 +1090,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   (d) grep całej instrukcji i briefu sc7: żaden inny blok kuchni nie dołącza B2. Jeśli dołącza, dostaje to samo przepięcie, w ramach (c).
   Potem Evaluator i FC. Licznik zachowany, ID bez zmian.
 - Poza zakresem (osobny temat, wariant B Q94 odrzucony): dołączanie przyjętych wzorców UJ8-22/-26/-30 do klatek kuchni.
+
+## ECHO-240 (2026-12-09) — stała zgoda na dodatkowe rundy „aż do skutku”
+- Cytat: „Słuchaj, nie pytaj mnie za każdym razem czy robimy dodatkowe rundy. Po prostu pracuj tak, że aż do skutku, aż wypchniesz prawidłową wersję.”
+- Skutek: limit 3 rund dla każdego tematu przestaje wymagać zgody właściciela na kolejną rundę. Po FAIL albo FC ODRZUCONA orkiestrator od razu zleca następną rundę z tym samym ID, aż FC przyjmie temat.
+- ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem, jeśli intencja była inna):
+  (1) licznik rund nadal jest jawny i nie resetuje się; każda runda ponad 3 ma notę orkiestratora z zakresem, zapisaną PRZED dispatchem;
+  (2) zgoda dotyczy tylko rund naprawczych w zakresie GOAL tematu; decyzje treściowe, koszty, płatne generowanie i odstępstwa od Twoich ustaleń nadal idą do Ciebie jako pytania ABC;
+  (3) jeśli ten sam zarzut wraca 2 razy z rzędu, orkiestrator zmienia wykonawcę albo podejście, zamiast powtarzać to samo;
+  (4) bezpieczniki zostają: blokada bezpieczeństwa lub klasyfikatora = STOP i raport.
