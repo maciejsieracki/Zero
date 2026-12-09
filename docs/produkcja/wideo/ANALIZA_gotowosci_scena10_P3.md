@@ -74,7 +74,7 @@ Tryb: **S** — jedna klatka startowa; **K** — klatka startowa i końcowa (obi
 | UJ11-08b | przenosi garnek, siada | K | 7 | — | 2 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11, P3-D13) |
 | UJ11-09 | „Wszystko dobrze?” | S | 4 | P3-003_v2 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D11) |
 | UJ11-10 | „Tak.” | S | 5 | P3-004_v2 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
-| UJ11-11 | „Tata dzwonił…” | S | 7 | P3-005 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D11) |
+| UJ11-11 | „Tata dzwonił…” | S | 7 | P3-005 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D11, P3-D13) |
 | UJ11-12 | „Idź, jeśli chcesz.” | S | 6 | P3-006 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
 | UJ11-13 | „Mamo.” | S | 5 | P3-007 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D11) |
 | UJ11-14 | „Aga. Zjedz zupę.” | S | 5 | P3-008 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
@@ -184,7 +184,7 @@ P3-D1 — nie generować; P3-D2 — czekać; pozostałe — wariant domyślny, p
 | BV1–BV4 | P3-D1, P3-D12 |
 | 1, 3, 4 (UJ11-01, -03, -04) | P3-D3, P3-D5 |
 | 2 (UJ11-02) | P3-D4, P3-D6 |
-| 5–26 (UJ11-05…25) | P3-D2, P3-D11; dodatkowo P3-D5: 5, 6, 7, 9, 11, 13, 15, 16, 17, 18, 20, 23, 24; P3-D6: 17, 19, 21, 22, 25; P3-D13: 9, 16 |
+| 5–26 (UJ11-05…25) | P3-D2, P3-D11; dodatkowo P3-D5: 5, 6, 7, 9, 11, 13, 15, 16, 17, 18, 20, 23, 24; P3-D6: 17, 19, 21, 22, 25; P3-D13: 9, 12, 16 |
 | 27–45 (UJ11-26…44) | P3-D1, P3-D12; dodatkowo P3-D5: 27, 28, 31, 33, 35, 36, 38, 40, 41, 43, 44, 45; P3-D14: 28 |
 
 1. **P3-D1 — gabinet Very:** zgoda na wygenerowanie referencji lokacji BV1–BV4 wg układu karty (tylna ściana bez okna —

@@ -99,7 +99,7 @@ P3-D8, P3-D9 and P3-D10 are not used (a gap in the numbering).
 | BV1–BV4 | P3-D1, P3-D12 |
 | 1, 3, 4 | P3-D3, P3-D5 |
 | 2 | P3-D4, P3-D6 |
-| 5–26 | P3-D2, P3-D11; also P3-D5: 5, 6, 7, 9, 11, 13, 15, 16, 17, 18, 20, 23, 24; P3-D6: 17, 19, 21, 22, 25; P3-D13: 9, 16 |
+| 5–26 | P3-D2, P3-D11; also P3-D5: 5, 6, 7, 9, 11, 13, 15, 16, 17, 18, 20, 23, 24; P3-D6: 17, 19, 21, 22, 25; P3-D13: 9, 12, 16 |
 | 27–45 | P3-D1, P3-D12; also P3-D5: 27, 28, 31, 33, 35, 36, 38, 40, 41, 43, 44, 45; P3-D14: 28 |
 
 No block is free of open decisions. **Rule:** without a decision, generate the default variant described in the block and add `_DOMYSLNY` to the file name before `.png` (for example `E01_SC10_UJ11-01_start_DOMYSLNY.png`). Exceptions: P3-D1 = never generate; P3-D2 = wait.
