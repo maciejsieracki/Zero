@@ -1,0 +1,82 @@
+{
+ "temat": "AUDIO-sc9-T7-sc10 runda 1",
+ "limit": 1300,
+ "wywolania": [
+  {
+   "id": "E01-P3-012",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-012_v2.mp3",
+   "tekst": "[helpless, honest, flat] Nie wiem.",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "stt": "Nie wiem, nie wiem.",
+   "zgodne_slowo_po_slowie": false,
+   "ostatnie_10ms_dBFS": -68.5,
+   "mowa_w_pliku_s": [
+    0.11,
+    2.15
+   ],
+   "odcinki": [
+    [
+     0.11,
+     0.83
+    ],
+    [
+     0.84,
+     0.87
+    ],
+    [
+     1.46,
+     2.15
+    ]
+   ],
+   "koszt_tts": 0,
+   "koszt_stt": 0,
+   "licznik_po": 53260
+  },
+  {
+   "id": "E01-P3-012",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-012_v3.mp3",
+   "tekst": "[quietly, resigned] Nie wiem.",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "stt": "Nie wiem.",
+   "zgodne_slowo_po_slowie": true,
+   "ostatnie_10ms_dBFS": -39.6,
+   "mowa_w_pliku_s": [
+    0.19,
+    0.77
+   ],
+   "odcinki": [
+    [
+     0.19,
+     0.77
+    ]
+   ],
+   "koszt_tts": 0,
+   "koszt_stt": 0,
+   "licznik_po": 53260
+  },
+  {
+   "id": "E01-P3-012",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-012_v4.mp3",
+   "tekst": "[quietly, resigned] Nie wiem.",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "stt": "Nie wiem.",
+   "zgodne_slowo_po_slowie": true,
+   "ostatnie_10ms_dBFS": -48.1,
+   "mowa_w_pliku_s": [
+    0.24,
+    0.84
+   ],
+   "odcinki": [
+    [
+     0.24,
+     0.84
+    ]
+   ],
+   "koszt_tts": 0,
+   "koszt_stt": 0,
+   "licznik_po": 53314
+  }
+ ],
+ "licznik_start": 53260,
+ "razem": 54
+}

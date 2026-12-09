@@ -1,0 +1,181 @@
+{
+ "opis": "Kontrola STT kwestii sc. 10 (blok P3), scribe_v1 pol; porownanie slow po normalizacji (male litery, bez interpunkcji)",
+ "licznik_konta_przed": 53260,
+ "licznik_konta_po": 53260,
+ "koszt_kredytow": 0,
+ "kwestie": [
+  {
+   "id": "E01-P3-001",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-001.mp3",
+   "tekst_scenariusza": "Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.",
+   "stt": "Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-002",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-002.mp3",
+   "tekst_scenariusza": "Zupa w garnku. Podgrzej.",
+   "stt": "Zupa w garnku. Podgrzej.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-003",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-003_v2.mp3",
+   "tekst_scenariusza": "Wszystko dobrze?",
+   "stt": "Wszystko dobrze?",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-004",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-004_v2.mp3",
+   "tekst_scenariusza": "Tak.",
+   "stt": "Tak.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-005",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-005.mp3",
+   "tekst_scenariusza": "Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.",
+   "stt": "Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-006",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-006.mp3",
+   "tekst_scenariusza": "Idź, jeśli chcesz.",
+   "stt": "Idź, jeśli chcesz.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-007",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-007.mp3",
+   "tekst_scenariusza": "Mamo.",
+   "stt": "Mamo.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-008",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-008.mp3",
+   "tekst_scenariusza": "Aga. Zjedz zupę.",
+   "stt": "Aga, zjedz zupę.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-009",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-009.mp3",
+   "tekst_scenariusza": "Wiem o Kaśce.",
+   "stt": "Wiem o Kaśce.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-010",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-010.mp3",
+   "tekst_scenariusza": "Vera --",
+   "stt": "Wera.",
+   "zgodne_slowo_po_slowie": false
+  },
+  {
+   "id": "E01-P3-011",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-011.mp3",
+   "tekst_scenariusza": "Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.",
+   "stt": "Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-012",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-012.mp3",
+   "tekst_scenariusza": "Nie wiem.",
+   "stt": "Nie wiem, nie wiem.",
+   "zgodne_slowo_po_slowie": false
+  },
+  {
+   "id": "E01-P3-013",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-013.mp3",
+   "tekst_scenariusza": "To ja wiem.",
+   "stt": "To ja wiem.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-014",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-014.mp3",
+   "tekst_scenariusza": "Naprawdę wyjeżdżasz.",
+   "stt": "Naprawdę wyjeżdżasz?",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-015",
+   "plik": null,
+   "tekst_scenariusza": "Tak.",
+   "stan": "BLOKADA (Q-05)"
+  },
+  {
+   "id": "E01-P3-016",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-016.mp3",
+   "tekst_scenariusza": "Do Norwegii.",
+   "stt": "Do Norwegii.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-017",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-017.mp3",
+   "tekst_scenariusza": "Jest projekt w Oslo. Dostałam finansowanie.",
+   "stt": "Jest projekt w Oslo. Dostałam finansowanie.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-018",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-018.mp3",
+   "tekst_scenariusza": "To nie dlatego.",
+   "stt": "To nie dlatego.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-019",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-019.mp3",
+   "tekst_scenariusza": "Nie tylko dlatego.",
+   "stt": "Nie tylko dlatego.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-020",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-020.mp3",
+   "tekst_scenariusza": "Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść.",
+   "stt": "Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-021",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-021.mp3",
+   "tekst_scenariusza": "Aga.",
+   "stt": "Aga.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-022",
+   "plik": null,
+   "tekst_scenariusza": "Co?",
+   "stan": "BLOKADA (Q-05)"
+  },
+  {
+   "id": "E01-P3-023",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-023.mp3",
+   "tekst_scenariusza": "Muszę wyjechać. To było moje. Ten projekt, ta praca. Muszę to zrobić sama, bez -- bez tego wszystkiego.",
+   "stt": "Muszę wyjechać. To było moje. Ten projekt, ta praca. Muszę to zrobić sama, bez, bez tego wszystkiego.",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-024",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-024.mp3",
+   "tekst_scenariusza": "Wrócisz?",
+   "stt": "Wrócisz?",
+   "zgodne_slowo_po_slowie": true
+  },
+  {
+   "id": "E01-P3-025",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-025.mp3",
+   "tekst_scenariusza": "Zadzwonię, kiedy dojadę.",
+   "stt": "Zadzwonię, kiedy dojadę.",
+   "zgodne_slowo_po_slowie": true
+  }
+ ]
+}
