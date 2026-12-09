@@ -12,7 +12,7 @@ Plik dla zewnętrznego systemu generowania obrazów (czat, bez dostępu do repoz
 2. Potem wklejaj **bloki z sekcji 5 po kolei** (B1, B2, potem ujęcia od 1 do 45; [było: „B1, B2, B3, B4” — B3/B4 usunięte, ECHO-224]). Kolejność i to, który blok dołącza wynik którego, podaje macierz w sek. 5.0. Przy każdym bloku dołącz pliki z listy „Dołącz”. Do jednej wiadomości wklej jeden blok (prompt + negative prompt).
 3. Po każdym obrazie oceń go (lista kontrolna w sekcji 2.4). Jeśli jest dobry — zapisz pod nazwą podaną w bloku i napisz „dalej”. Jeśli nie — napisz, co poprawić (czat ma poprawić tylko to miejsce).
 4. **Proporcje kadru trzeba podać czatowi wprost:** każdy prompt zawiera „landscape 16:9 widescreen (target 1920x1080)”. Jeśli czat odda obraz w innych proporcjach (np. kwadrat albo 3:2), poproś o 16:9 jeszcze raz; nie przyjmuj obrazu z czarnymi pasami ani ramką (B-103, K-14).
-5. Ujęcia oznaczone **WSTRZYMANE (mała Aga)** generuj dopiero po decyzji D2 (sekcja 6).
+5. Ujęcia oznaczone **WSTRZYMANE** generuj dopiero po akceptacji obrazu wzorcowego małej Agi (ECHO-223; D2 rozstrzygnięte; sekcja 6) [D6B r2, uzupełnienie: było „Ujęcia oznaczone **WSTRZYMANE (mała Aga)** generuj dopiero po decyzji D2 (sekcja 6).”].
 6. Na koniec odeślij pliki zgodnie z sekcją 7 i wklej odpowiedź czatu (lista plików) do rozmowy z orkiestratorem.
 
 ## 1. WKLEJ NAJPIERW (instrukcja dla czatu)
@@ -135,7 +135,7 @@ Reply now only with: "Ready. Waiting for block B1."
 ### 4.3 Sala dyspozytorska PSE, popołudnie T−9 (sc. 8, UJ9-01…17)
 - **Referencje:** pełna sala `media/referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v6.jpg` (plansza `media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg` — **przyjęta jako baza sc. 8, ECHO-225 = Q40 A**; było: „czeka na akceptację — D7”); puste stanowisko obok Marty z telefonem biurkowym `media/scena5/klatki/UJ7-01_start_v5.jpg` (ECHO-224); tylko warianty `_PL_` (bez „PL” jest mapa Japonii); stanowisko Marty `media/scena5/klatki/S6-stanowisko_ref_v6.jpg`; kanon tła `media/scena5/klatki/UJ7-11_start_v5.jpg`; tylna ściana `M02_PSE_SALA_PL_widok_S_v5.jpg` (na nim szklane drzwi stoją po innej stronie — w UJ9-02 kadr bez drzwi).
 - **Układ:** ściana czołowa — jeden telebim z zieloną mapą Polski; z lewej od telebimu szara metalowa szafa dwudrzwiowa z dwoma pionowymi uchwytami (ta sama co w sc. 3, S2-H) i roślina; z prawej czarny panel głośnika [było: „potem telefon ścienny (do dodania — D6)” → jest (ECHO-224): ściana czołowa bez zmian, jak w sc. 3 i 6]; przejście środkowe z kanałami kablowymi od drzwi do telebimu (`UJ7-01_start_v5`); prawa ściana — rząd dużych okien; rzędy biurek przodem do telebimu (2 monitory, klawiatura, czarny telefon); wolny pas podłogi przed ścianą czołową; wolne przejście przy oknach; szklane drzwi zamknięte.
-- **Stanowisko Marty:** drugi rząd, prawa połowa sali; 2 monitory, klawiatura, mysz z prawej, JEDEN czarny telefon stacjonarny przy PRAWYM monitorze, słuchawki nauszne z mikrofonem i czarny smartfon służbowy na blacie; czarne krzesło obrotowe; biurko obok puste (nieobecna koleżanka) — **bezpośrednio po LEWEJ Marty, w tej samej konsoli** (`UJ7-01_start_v5`), krzesło wsunięte; na jego LEWYM końcu przy lewym monitorze czarny telefon biurkowy (ten sam model co na każdym biurku: niska skośna obudowa, słuchawka na widełkach wzdłuż lewego boku, czarny spiralny przewód, klawiatura i mały szary wyświetlacz bez czytelnych znaków, zielona lampka linii) — ten telefon Marta odbiera (ECHO-224 = Q39 B; karta A0.5).
+- **Stanowisko Marty:** 4. rząd od telebimu (przed konsolą 3 rzędy zajętych biurek, za nią 5. rząd — wg `UJ7-01_start_v5`), prawa połowa sali [D6B r2, uzupełnienie: było „drugi rząd”]; 2 monitory, klawiatura, mysz z prawej, JEDEN czarny telefon stacjonarny przy PRAWYM monitorze, słuchawki nauszne z mikrofonem i czarny smartfon służbowy na blacie; czarne krzesło obrotowe; biurko obok puste (nieobecna koleżanka) — **bezpośrednio po LEWEJ Marty, w tej samej konsoli** (`UJ7-01_start_v5`), puste krzesło odsunięte ok. 0,5 m od blatu, przodem do biurka [D6B r2, uzupełnienie: było „krzesło wsunięte”]; na jego LEWYM końcu przy lewym monitorze czarny telefon biurkowy (ten sam model co na każdym biurku: niska skośna obudowa, słuchawka na widełkach wzdłuż lewego boku, czarny spiralny przewód, klawiatura i mały szary wyświetlacz bez czytelnych znaków, zielona lampka linii) — ten telefon Marta odbiera (ECHO-224 = Q39 B; karta A0.5).
 - **Ciągłość:** długopis w prawej ręce Marty w UJ9-01, od UJ9-03 na blacie z prawej od klawiatury; krzesło Marty odsunięte od UJ9-03 do UJ9-14; słuchawka telefonu biurkowego pustego stanowiska przy PRAWYM uchu w UJ9-04…07, potem na widełkach (odłożona 4,80 s UJ9-07); Marta: UJ9-03 dwa kroki w lewo, UJ9-14 dwa kroki w prawo; Tomek schodzi przejściem środkowym (UJ9-08) i zostaje tam po UJ9-13 [ECHO-224; było: „słuchawka telefonu ściennego”, „Tomek zostaje przy telefonie”]; szafa zawsze zamknięta, teczki nie widać.
 
 ## 5. Bloki do wklejania po kolei
@@ -179,13 +179,13 @@ Ta sama tabela jest w karcie sc. 8 (`KARTY_UJEC_scena6.md`, A0.5) i w `media/gra
 | 22 start | UJ8-23 | B2 | B2 | gotowy |
 | 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | gotowy |
 | 23 start | UJ8-24 | B2 | B2 | gotowy |
-| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 25 | UJ8-26 | B2 | B2 | gotowy |
-| 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 26 koniec | UJ8-27 | B2, 26 start | B2, 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 27 | UJ8-28 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 26 koniec | UJ8-27 | B2, 26 start | B2, 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 27 | UJ8-28 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 29 | UJ8-30 | B2 | B2 | gotowy |
 | 30 | UJ9-01 | — | — | gotowy |
 | 31 | UJ9-02 | — | — | gotowy |
@@ -817,7 +817,9 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, person passing through the table, open hallway door
 ```
 
-#### Blok 23 — Scena 7, UJ8-24 — TRYB KLATEK (start + koniec) — **klatka końcowa WSTRZYMANA (mała Aga, decyzja D2)**; start bez Agi można robić
+#### Blok 23 — Scena 7, UJ8-24 — TRYB KLATEK (start + koniec) — **klatka końcowa WSTRZYMANA (czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)**; start bez Agi można robić
+
+> **Ślad (KARTY-sc8-D6B r2, uzupełnienie):** nagłówek — było „(mała Aga, decyzja D2)” → jest „(czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)”.
 
 | Pole | Wartość |
 |---|---|
@@ -851,7 +853,9 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, child touching the stove, child climbing the high chair
 ```
 
-#### Blok 24 — Scena 7, UJ8-25 — **WSTRZYMANE (mała Aga, decyzja D2)**
+#### Blok 24 — Scena 7, UJ8-25 — **WSTRZYMANE (czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)**
+
+> **Ślad (KARTY-sc8-D6B r2, uzupełnienie):** nagłówek — było „(mała Aga, decyzja D2)” → jest „(czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)”.
 
 | Pole | Wartość |
 |---|---|
@@ -899,7 +903,9 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, second person
 ```
 
-#### Blok 26 — Scena 7, UJ8-27 — TRYB KLATEK (start + koniec) — **WSTRZYMANE (mała Aga, decyzja D2)**
+#### Blok 26 — Scena 7, UJ8-27 — TRYB KLATEK (start + koniec) — **WSTRZYMANE (czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)**
+
+> **Ślad (KARTY-sc8-D6B r2, uzupełnienie):** nagłówek — było „(mała Aga, decyzja D2)” → jest „(czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)”.
 
 | Pole | Wartość |
 |---|---|
@@ -933,7 +939,9 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, person passing through the table, readable printout, no bow, no head bow, no nodding greeting
 ```
 
-#### Blok 27 — Scena 7, UJ8-28 — **WSTRZYMANE (mała Aga, decyzja D2)**
+#### Blok 27 — Scena 7, UJ8-28 — **WSTRZYMANE (czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)**
+
+> **Ślad (KARTY-sc8-D6B r2, uzupełnienie):** nagłówek — było „(mała Aga, decyzja D2)” → jest „(czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)”.
 
 | Pole | Wartość |
 |---|---|
@@ -957,7 +965,9 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, child floating in the air
 ```
 
-#### Blok 28 — Scena 7, UJ8-29 — **WSTRZYMANE (mała Aga, decyzja D2)**
+#### Blok 28 — Scena 7, UJ8-29 — **WSTRZYMANE (czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)**
+
+> **Ślad (KARTY-sc8-D6B r2, uzupełnienie):** nagłówek — było „(mała Aga, decyzja D2)” → jest „(czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte)”.
 
 | Pole | Wartość |
 |---|---|
@@ -1480,7 +1490,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Nr | Decyzja | Co mówią źródła | Wariant domyślny w promptach | Ujęcia |
 |---|---|---|---|---|
 | D1 | Start klatek sc. 7 bez Agi | analiza sc. 7, decyzja 1: najpierw laboratorium (bez UJ8-09 — brak audio) i kuchnia bez Agi; grafika wstrzymana do wznowienia (ECHO-201, ECHO-202) | prompty są dla wszystkich ujęć; ujęcia z Agą oznaczone WSTRZYMANE | UJ8-24…29 |
-| D2 | **Mała Aga: zgoda na wizerunek dziecka i wygląd** | brak referencji (`AGA_P2_mala_*` zablokowane: zgoda na wizerunek dziecka); wiek: scenariusz „może 4–5 lat”, R01 4–5 lat, głos zatwierdzony jako dziecko ok. 5–7 lat (ECHO-207) — **sprzeczność do rozstrzygnięcia**; włosy i ubiór tylko PROPOZYCJA R01 | opis z R01: ok. 4–5 lat, krótkie ciemnobrązowe włosy, ciemnobrązowe oczy, pastelowy sweterek; alternatywa z analizy: inscenizacja bez twarzy dziecka | UJ8-24 (koniec), 25, 27, 28, 29 |
+| D2 | **Mała Aga: zgoda na wizerunek dziecka i wygląd — rozstrzygnięte ECHO-223** (Q38 B) [D6B r2, uzupełnienie: było — decyzja otwarta, ujęcia wstrzymane „do decyzji D2” → jest — ujęcia czekają na zaakceptowany obraz wzorcowy małej Agi (ECHO-223; D2 rozstrzygnięte)] | brak referencji (`AGA_P2_mala_*` zablokowane: zgoda na wizerunek dziecka); wiek: scenariusz „może 4–5 lat”, R01 4–5 lat, głos zatwierdzony jako dziecko ok. 5–7 lat (ECHO-207) — **sprzeczność do rozstrzygnięcia**; włosy i ubiór tylko PROPOZYCJA R01 | opis z R01: ok. 4–5 lat, krótkie ciemnobrązowe włosy, ciemnobrązowe oczy, pastelowy sweterek; alternatywa z analizy: inscenizacja bez twarzy dziecka | UJ8-24 (koniec), 25, 27, 28, 29 |
 | D3 | Liczba kartek Marka w kuchni | karta: „kilka”; ECHO-182 wymaga liczby; analiza sc. 7, decyzja 5: propozycja „dokładnie trzy” | exactly THREE sheets | UJ8-20…27 |
 | D4 | Kolory kredy | scenariusz: „dwa kolory pisma — jej i jego”; biała = Marek, żółta = Vera to PROPOZYCJA (LK-10, analiza decyzja 4) | biała Marek, żółta Vera | UJ8-01…19 |
 | D5 | Kuchnia w lustrze | referencja M10 ma kuchenkę po prawej; karta: odbicie w lustrze, żeby Vera była z lewej (decyzja inscenizacyjna do akceptacji, sek. 5 pkt 7) | obraz B2 = M10 odbity i poszerzony | UJ8-20…30 |

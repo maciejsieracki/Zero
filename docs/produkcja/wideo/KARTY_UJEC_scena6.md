@@ -212,13 +212,13 @@ briefu, z kolumną Status i dziedziczeniem statusów (BG-05); zasady w briefie s
 | 22 start | UJ8-23 | B2 | B2 | gotowy |
 | 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | gotowy |
 | 23 start | UJ8-24 | B2 | B2 | gotowy |
-| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 25 | UJ8-26 | B2 | B2 | gotowy |
-| 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 26 koniec | UJ8-27 | B2, 26 start | B2, 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 27 | UJ8-28 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 26 koniec | UJ8-27 | B2, 26 start | B2, 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 27 | UJ8-28 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 29 | UJ8-30 | B2 | B2 | gotowy |
 | 30 | UJ9-01 | — | — | gotowy |
 | 31 | UJ9-02 | — | — | gotowy |
@@ -369,11 +369,11 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
 - **Kadr:** plan średni szeroki z tyłu-z prawej: kamera w przejściu między 4. rzędem (Marty) a 5. rzędem [D6B r2: było „między drugim a trzecim
   rzędem”], ok. 2,5 m za krzesłem Marty,
   na wysokości oczu stojącego człowieka; Marta przy swoim biurku w PRAWEJ połowie kadru, widziana w 3/4 z tyłu (`MARTA_38_tyl`);
-  puste stanowisko sąsiednie (ta sama konsola, po LEWEJ Marty, puste krzesło odsunięte ok. 0,5 m od blatu, przodem do biurka [D6B r2: było „krzesło
-  wsunięte”]) w środkowo-lewej części kadru, czarny telefon
+  puste stanowisko sąsiednie (ta sama konsola, po LEWEJ Marty, puste krzesło odsunięte ok. 0,5 m od blatu, przodem do biurka [D6B r2: było „krzesło wsunięte”]
+  ) w środkowo-lewej części kadru, czarny telefon
   biurkowy na jego LEWYM końcu przy lewym monitorze; w głębi z lewej u góry telebim z zieloną mapą, z prawej okna. Rząd za
   kamerą poza kadrem. Kamera STATYCZNA. Geografia jak `UJ7-01_start_v5.jpg` (kanon sc. 6), tylko bliżej.
-- **Metoda:** pierwsza klatka: Marta siedzi przodem do monitorów, długopis w prawej ręce, krzesło wsunięte; ostatnia klatka:
+- **Metoda:** pierwsza klatka: Marta siedzi przodem do monitorów, długopis w prawej ręce, jej krzesło przysunięte do biurka [D6B r2: było „krzesło wsunięte” — chodzi o krzesło Marty]; ostatnia klatka:
   krzesło Marty odsunięte ok. 0,5 m i puste, długopis na blacie z prawej od klawiatury, Marta STOI przed pustym stanowiskiem
   obok, z LEWEJ strony jego odsuniętego krzesła, przodem do jego telefonu, prawa dłoń ok. 10 cm nad słuchawką (słuchawka na widełkach). Obie do akceptacji właściciela.
 - **Sekunda po sekundzie (czasy efektów ze stemu v3, A0.5):** 0–1,0 patrzy w monitor (zapas); 1,0–2,0 odwraca głowę przez
@@ -524,7 +524,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
   (stoi w przejściu środkowym poza lewą krawędzią). Każde inne biurko w kadrze zajęte (A0.1).
 - **Metoda:** pierwsza klatka = ostatnia klatka UJ9-03 (Marta stoi przy pustym stanowisku, krzesło odsunięte, długopis na
   blacie), ale Marta odwrócona już w PRAWO, ku swojemu krzesłu, prawa dłoń opuszczona; ostatnia klatka = pierwsza klatka UJ9-03
-  (siedzi przodem do monitorów, krzesło wsunięte) z długopisem leżącym na blacie, dłonie na klawiaturze. Do akceptacji.
+  (siedzi przodem do monitorów, jej krzesło przysunięte do biurka [D6B r2: było „krzesło wsunięte” — krzesło Marty]) z długopisem leżącym na blacie, dłonie na klawiaturze. Do akceptacji.
 - **Sekunda po sekundzie (stem v3):** 0–1,0 stoi przy pustym stanowisku, patrzy na swoje krzesło; 1,0–2,3 dwa spokojne kroki w
   PRAWO kadru wzdłuż konsoli, za oparciem odsuniętego pustego krzesła sąsiadki (nie dotyka go) [D6B r2]; 2,3–2,9 staje przy odsuniętym krześle (po jego lewej stronie), lewą ręką przytrzymuje oparcie;
   **3,00–3,93 siada — krzesło ugina się i przyjmuje ciężar (skrzyp 3,00–3,93, szczyt 3,75)**; 3,9–4,6 przysuwa się z krzesłem do
@@ -639,7 +639,7 @@ Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne
    na telebimie zielona, mapa Polski.
 5. Usta: pomiar na wycinku ust co 0,1 s; słuchawka nie zasłania ust; w ujęciach bez mowy usta zamknięte cały klip; plik audio
    przesuwany do ruchu ust (bez ponownego generowania).
-6. Rekwizyty zgodne z tabelą w sek. 3 na początku i na końcu klipu (długopis, krzesło odsunięte/wsunięte, słuchawka w prawej
+6. Rekwizyty zgodne z tabelą w sek. 3 na początku i na końcu klipu (długopis, krzesło Marty odsunięte/przysunięte [D6B r2: było „krzesło odsunięte/wsunięte”], krzesło pustego stanowiska odsunięte, słuchawka w prawej
    ręce, na widełkach po UJ9-07).
 7. Brak czytelnego tekstu w obrazie (monitory, mapa, aparat telefonu, szafa).
 8. Po miksie: strumień audio i poziom > -60 dB; tło bez buczenia (pasmo < 200 Hz); efekty (słuchawka, krzesło) nałożone na

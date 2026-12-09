@@ -143,12 +143,12 @@ Download each image when a block's „Dołącz” field names it. You may also d
 <!-- MACIERZ-WSTRZYMANE -->
 | Blok | Ujęcie | Dołącza wynik bloku | Dziedziczy decyzje z | Status |
 |---|---|---|---|---|
-| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 26 koniec | UJ8-27 | B2, 26 start | B2, 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 27 | UJ8-28 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
-| 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 26 koniec | UJ8-27 | B2, 26 start | B2, 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 27 | UJ8-28 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 
 6. Scene 8 blocks 30–45: **D6 is decided (ECHO-224 = Q39 B)** — make them in order. Earlier text: „Skip blocks marked ZALEŻNE OD D6 (the wall phone), including B3 and B4 …” — no longer valid. In scene 8 Marta answers the black DESK telephone on the empty desk directly to her LEFT (as in `UJ7-01_start_v5.jpg`); the room stays exactly as in scenes 3 and 6. Use each prompt and negative prompt exactly as written.
 
