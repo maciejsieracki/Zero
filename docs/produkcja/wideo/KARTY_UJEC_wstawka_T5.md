@@ -222,6 +222,7 @@ door stays closed”.
   (poza kadrem, w prawo kadru), głowa prawie nieruchoma, brwi proste; 3,0–4,0 jeden krótki wdech nosem (ramiona unoszą się
   minimalnie), szczęka lekko napięta, usta zamknięte.
 - **Okno ust:** brak (usta zamknięte cały klip).
+- **Nota (aktualizacja ECHO-213 r2, data 2026-12-09):** w pierwszych 4 s ścieżki `E01_T5_dialog_v2.flac` jest cyfrowa cisza (brak mowy); w montażu obrazu ujęcie przycinamy do ≤ 3 s (ECHO-195, A0.2) — oś audio przesunie się wtedy o tę samą wartość, okna w klipach bez zmian.
 - **Dźwięk:** tło studia: cisza pomieszczenia z odległym, rzadkim szmerem (BEZ wentylacji, szumu i buczenia — kontrola pasma
   < 200 Hz); cichy wdech ok. 3,5 s (z klatek). Brak muzyki i jingla (DZW L31). Wejście ze Sceny 8: CUT (PT-1 planu); cisza
   Sceny 8 przechodzi w tło studia od pierwszej klatki.

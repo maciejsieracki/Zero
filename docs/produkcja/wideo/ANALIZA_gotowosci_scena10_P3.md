@@ -130,7 +130,7 @@ ECHO-207/212 dotyczą wyłącznie małej Agi), **Dąbrowski = Matt** („Deep & 
 | P3-009 | Vera | „Wiem o Kaśce.” | `E01-P3-009.mp3` | 0,99 | jest; do końca pliku (B-128); zostaje mimo ECHO-209 (treść) |
 | P3-010 | Dąbrowski | „Vera --” | `E01-P3-010.mp3` | 0,70 | jest; wymowa „Wera” do odsłuchu (por. P2-012 STT „Wiera”) |
 | P3-011 | Vera | „Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.” | `E01-P3-011.mp3` | 3,52 | jest |
-| P3-012 | Dąbrowski | „Nie wiem.” | było `E01-P3-012.mp3` → jest `E01-P3-012_v4.mp3` (aktualizacja ECHO-213, data 2026-12-09) | było 1,99 → jest 0,60 (okno UJ11-21 2,50–3,10, `E01_SCENA10_dialog_os_v3.json`) | jest; było: pauza 0,73 s między słowami — odsłuch → `_v4` zastępuje stary plik |
+| P3-012 | Dąbrowski | „Nie wiem.” | było `E01-P3-012.mp3` → jest `E01-P3-012_v4.mp3` (aktualizacja ECHO-213, data 2026-12-09) | było 1,99 → jest 0,60 (okno UJ11-21 było 2,50–3,10 → jest 2,50–3,30 wg sygnału ścieżki v3, aktualizacja ECHO-213 r2) | jest; było: pauza 0,73 s między słowami — odsłuch → `_v4` zastępuje stary plik |
 | P3-013 | Vera | „To ja wiem.” | `E01-P3-013.mp3` | 0,64 | jest; zostaje (odpowiedź z treścią na „Nie wiem.”) |
 | P3-014 | Aga | „Naprawdę wyjeżdżasz.” | `E01-P3-014.mp3` | 1,33 | jest po polsku; scenariusz: po norwesku (Q-05) |
 | P3-015 | Vera | „Tak.” | — | — | **BRAK** (Q-05, język) |

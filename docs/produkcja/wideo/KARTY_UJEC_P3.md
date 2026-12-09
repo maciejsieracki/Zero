@@ -39,7 +39,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 - **Okna mowy:** 16 z 25 kwestii ma rozbieżność > 40 ms (głównie próg −40/−35 dB) — poprawić mechanicznie wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 10” przed generowaniem [ECHO-180].
 - **Język K14–K25** (scenariusz: po norwesku; nagrania po polsku) — nadal otwarte [B-123; `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2].
 - **Muzyka:** wersja robocza `media/muzyka/E01/E01_M_scena10_TM02w3_przeszlosc_v1.mp3` — do sprawdzenia przy produkcji [ECHO-169, ECHO-179].
-- **P3-012 „Nie wiem.” (aktualizacja ECHO-213, data 2026-12-09):** było — `E01-P3-012.mp3` „do odsłuchu” (pauza 0,73 s w dwóch słowach) → jest — obowiązuje `E01-P3-012_v4.mp3`, który zastępuje stary plik (powtórzone „Nie wiem” usunięte); okno UJ11-21 **2,50–3,10** (A0.5). Zaakceptowana ścieżka sceny: `media/audio_scen/E01/E01_SCENA10_dialog_v3.flac` (Final Control runda 3 PASS, `docs/produkcja/audio/FC_AUDIO_sc9_T7_sc10.md`).
+- **P3-012 „Nie wiem.” (aktualizacja ECHO-213, data 2026-12-09):** było — `E01-P3-012.mp3` „do odsłuchu” (pauza 0,73 s w dwóch słowach) → jest — obowiązuje `E01-P3-012_v4.mp3`, który zastępuje stary plik (powtórzone „Nie wiem” usunięte); okno UJ11-21 było 2,50–3,10 → jest **2,50–3,30** (r2, pomiar sygnału; A0.5). Zaakceptowana ścieżka sceny: `media/audio_scen/E01/E01_SCENA10_dialog_v3.flac` (Final Control runda 3 PASS, `docs/produkcja/audio/FC_AUDIO_sc9_T7_sc10.md`).
 - **Aktualizacja audio (PRZYGOTOWANIE-sc10-P3, 2026-12-09):** P3-003 i P3-004 są już nagrane właściwymi głosami (`E01-P3-003_v2.mp3` Kinga, `E01-P3-004_v2.mp3` Luiza; dogrania runda 1, ocena OK) — UJ11-09 i UJ11-10 nie są już zablokowane. Nadal BRAK AUDIO: P3-015 Vera „Tak.” i P3-022 Aga „Co?” (gabinet, w scenariuszu „po norwesku”; czekają na decyzję językową Q-05) — UJ11-30 i UJ11-38 bez wideo do nagrania; klatki startowe można robić (usta zamknięte) [`docs/produkcja/audio/DOGRANIA_sc7_sc8_runda1.md` sek. 2 i 4; ECHO-204; B-199].
 
 ### A0.3 Okna mowy wg pomiaru plików (próg −35 dBFS, ramki 10 ms; zastępują okna z sek. 4)
@@ -82,7 +82,7 @@ Każda kwestia mieści się w klipie z sek. 6 z zapasem ≥ 1,3 s. Tempo (ECHO-1
 
 ### A0.5 Okna ust i montaż wg zaakceptowanej ścieżki sceny 10 (aktualizacja ECHO-213, data 2026-12-09)
 
-Źródło: `media/audio_scen/E01/E01_SCENA10_dialog_os_v3.json` (oś montażu ścieżki `E01_SCENA10_dialog_v3.flac`, ffprobe 201,625 s; Final Control runda 3 PASS). Okno = mowa z JSON (`mowa_od_s`–`mowa_do_s`, sekundy ścieżki) przeliczona na sekundy klipu: okno = mowa − `start_s` ujęcia + `in_s`. Okna zastępują A0.3 i sek. 4. „Montaż in–out” = fragment wygenerowanego klipu, który wchodzi do montażu (reszta to zapas wycinany). Okna UJ11-30 i UJ11-38 są zarezerwowane (BLOKADA Q-05, brak audio — w ścieżce cisza).
+Źródło: `media/audio_scen/E01/E01_SCENA10_dialog_os_v3.json` (oś montażu ścieżki `E01_SCENA10_dialog_v3.flac`, ffprobe 201,625 s; Final Control runda 3 PASS). Okno = mowa z JSON (`mowa_od_s`–`mowa_do_s`, sekundy ścieżki) przeliczona na sekundy klipu: okno = mowa − `start_s` ujęcia + `in_s`. Okna zastępują A0.3 i sek. 4. „Montaż in–out” = fragment wygenerowanego klipu, który wchodzi do montażu (reszta to zapas wycinany). **Reguła pomiaru (aktualizacja ECHO-213 r2, data 2026-12-09):** koniec okna mierzony na sygnale ścieżki `E01_SCENA10_dialog_v3.flac` (silencedetect −35 i −40 dB, d = 0,2 s; obowiązuje późniejszy koniec), bo `mowa_do_s` w JSON jest liczone przed wzmocnieniem kwestii; start okna = otwarcie ust z JSON. Okna UJ11-30 i UJ11-38 są zarezerwowane (BLOKADA Q-05, brak audio — w ścieżce cisza).
 
 | Ujęcie | Kwestia (plik w ścieżce) | Okno ust — było [s klipu] | **Okno ust — jest (JSON)** [s klipu] | Montaż in–out [s klipu] | W montażu [s] | Generować [s] |
 |---|---|---|---|---|---|---|
@@ -96,38 +96,38 @@ Każda kwestia mieści się w klipie z sek. 6 z zapasem ≥ 1,3 s. Tempo (ECHO-1
 | UJ11-08a | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
 | UJ11-08b | — (bez mowy) | — | — | 0,000–7,000 | 7,000 | 7 |
 | UJ11-09 | E01-P3-003 (`E01-P3-003_v2.mp3`) | 1,00–1,99 | **1,00–1,93** | 0,000–2,333 | 2,333 | 4 |
-| UJ11-10 | E01-P3-004 (`E01-P3-004_v2.mp3`) | 1,00–1,49 | **1,00–1,45** | 0,708–1,833 | 1,125 | 5 |
+| UJ11-10 | E01-P3-004 (`E01-P3-004_v2.mp3`) | 1,00–1,49 | 1,00–1,45 (JSON) → **1,00–1,58** (sygnał, r2) | 0,708–1,833 | 1,125 | 5 |
 | UJ11-11 | E01-P3-005 (`E01-P3-005.mp3`) | 2,00–5,13 | **2,00–5,13** | 0,000–7,000 | 7,000 | 7 |
-| UJ11-12 | E01-P3-006 (`E01-P3-006.mp3`) | 1,50–2,97 | **1,50–2,97** | 0,000–3,375 | 3,375 | 6 |
+| UJ11-12 | E01-P3-006 (`E01-P3-006.mp3`) | 1,50–2,97 | 1,50–2,97 (JSON) → **1,50–3,06** (sygnał, r2) | 0,000–3,375 | 3,375 | 6 |
 | UJ11-13 | E01-P3-007 (`E01-P3-007.mp3`) | 1,00–1,51 | **1,00–1,48** | 0,708–1,875 | 1,167 | 5 |
 | UJ11-14 | E01-P3-008 (`E01-P3-008.mp3`) | 1,00–2,74 | **1,00–2,72** | 0,708–5,000 | 4,292 | 5 |
 | UJ11-15 | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
 | UJ11-16 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
 | UJ11-17 | E01-P3-009 (`E01-P3-009.mp3`) | 1,00–1,99 | **1,00–1,96** | 0,000–2,375 | 2,375 | 5 |
-| UJ11-18 | E01-P3-010 (`E01-P3-010.mp3`) | 3,00–3,70 | **3,00–3,70** | 1,000–3,917 | 2,917 | 7 |
+| UJ11-18 | E01-P3-010 (`E01-P3-010.mp3`) | 3,00–3,70 | 3,00–3,70 (JSON) → **3,00–3,79** (sygnał, r2) | 1,000–3,917 | 2,917 | 7 |
 | UJ11-19 | E01-P3-011 (`E01-P3-011.mp3`) | 1,00–4,52 | **1,00–4,51** | 0,917–8,000 | 7,083 | 8 |
 | UJ11-20 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
-| UJ11-21 | E01-P3-012 (`E01-P3-012_v4.mp3`) | 2,50–4,49 (stary plik) | **2,50–3,10** | 0,000–7,000 | 7,000 | 7 |
+| UJ11-21 | E01-P3-012 (`E01-P3-012_v4.mp3`) | 2,50–4,49 (stary plik) | 2,50–3,10 (JSON) → **2,50–3,30** (sygnał, r2) | 0,000–7,000 | 7,000 | 7 |
 | UJ11-22 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
-| UJ11-23 | E01-P3-013 (`E01-P3-013.mp3`) | 1,00–1,64 | **1,00–1,64** | 0,000–7,000 | 7,000 | 7 |
+| UJ11-23 | E01-P3-013 (`E01-P3-013.mp3`) | 1,00–1,64 | 1,00–1,64 (JSON) → **1,00–1,82** (sygnał, r2) | 0,000–7,000 | 7,000 | 7 |
 | UJ11-24 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
 | UJ11-25 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
 | UJ11-26 | — (bez mowy) | — | — | 0,000–5,000 | 5,000 | 5 |
 | UJ11-27 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
 | UJ11-28 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
-| UJ11-29 | E01-P3-014 (`E01-P3-014.mp3`) | 1,00–2,33 | **1,00–2,34** | 0,000–2,750 | 2,750 | 6 |
+| UJ11-29 | E01-P3-014 (`E01-P3-014.mp3`) | 1,00–2,33 | 1,00–2,34 (JSON) → **1,00–2,44** (sygnał, r2) | 0,000–2,750 | 2,750 | 6 |
 | UJ11-30 | E01-P3-015 (brak audio — BLOKADA Q-05, okno zarezerwowane, w ścieżce cisza) | po nagraniu (sek. 4: 1,00–1,60) | **1,00–1,60** | 0,708–2,000 | 1,292 | 5 |
-| UJ11-31 | E01-P3-016 (`E01-P3-016.mp3`) | 1,00–1,89 | **1,00–1,89** | 0,708–2,292 | 1,583 | 5 |
+| UJ11-31 | E01-P3-016 (`E01-P3-016.mp3`) | 1,00–1,89 | 1,00–1,89 (JSON) → **1,00–1,96** (sygnał, r2) | 0,708–2,292 | 1,583 | 5 |
 | UJ11-32 | E01-P3-017 (`E01-P3-017.mp3`) | 1,00–3,92 | **1,00–3,92** | 0,708–7,000 | 6,292 | 7 |
 | UJ11-33 | E01-P3-018 (`E01-P3-018.mp3`) | 1,50–2,41 | **1,50–2,41** | 0,000–5,000 | 5,000 | 5 |
-| UJ11-34 | E01-P3-019 (`E01-P3-019.mp3`) | 1,80–2,93 | **1,80–2,93** | 0,000–5,000 | 5,000 | 5 |
+| UJ11-34 | E01-P3-019 (`E01-P3-019.mp3`) | 1,80–2,93 | 1,80–2,93 (JSON) → **1,80–3,01** (sygnał, r2) | 0,000–5,000 | 5,000 | 5 |
 | UJ11-35 | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
 | UJ11-36 | E01-P3-020 (`E01-P3-020.mp3`) | 1,00–5,22 | **1,00–5,22** | 0,000–5,625 | 5,625 | 12 |
 | UJ11-37 | E01-P3-021 (`E01-P3-021.mp3`) | 1,00–1,51 | **1,00–1,50** | 0,708–1,917 | 1,208 | 5 |
 | UJ11-38 | E01-P3-022 (brak audio — BLOKADA Q-05, okno zarezerwowane, w ścieżce cisza) | po nagraniu (sek. 4: 1,00–1,72) | **1,00–1,72** | 0,708–2,125 | 1,417 | 5 |
 | UJ11-39 | E01-P3-023 (`E01-P3-023.mp3`) | 1,00–8,47 | **1,00–8,47** | 0,708–10,000 | 9,292 | 10 |
 | UJ11-40 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
-| UJ11-41 | E01-P3-024 (`E01-P3-024.mp3`) | 1,00–1,70 | **1,00–1,70** | 0,000–2,083 | 2,083 | 6 |
+| UJ11-41 | E01-P3-024 (`E01-P3-024.mp3`) | 1,00–1,70 | 1,00–1,70 (JSON) → **1,00–1,82** (sygnał, r2) | 0,000–2,083 | 2,083 | 6 |
 | UJ11-42 | E01-P3-025 (`E01-P3-025.mp3`) | 3,00–4,65 | **3,00–4,62** | 1,000–7,000 | 6,000 | 7 |
 | UJ11-43 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
 | UJ11-44 | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
@@ -429,6 +429,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
   ok. 3,5 s.
 - **Okno ust:** Vera 1,00–1,60 (E01-P3-004, mowa 0,60 s; plik zaczyna mowę w 0,17 s — wejście pliku 0,83 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,49 → jest **1,00–1,45** (`E01-P3-004_v2.mp3`; montaż klipu 0,708–1,833 s; A0.5).
+- **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 1,52, −40 dB: 1,58; późniejszy) — było 1,00–1,45 (JSON) → jest **1,00–1,58** (A0.5).
 
 ### UJ11-11 — „Tata dzwonił…” (okno Agi) — 7 s
 - **Kadr:** plan średni Agi samej przy stole (od pasa, widać garnek i talerz), z boku, patrzy w dół i w lewo; tło:
@@ -448,6 +449,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
   wydech nosem ok. 3,5 s.
 - **Okno ust:** Vera 1,50–3,15 (E01-P3-006, mowa 1,65 s; oryginał 1,00–2,65 — przesunięte o 0,5 s na „(krótka cisza)”).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,97 → jest **1,50–2,97** (`E01-P3-006.mp3`; montaż klipu 0,000–3,375 s; A0.5).
+- **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 2,98, −40 dB: 3,06; późniejszy) — było 1,50–2,97 (JSON) → jest **1,50–3,06** (A0.5).
 
 ### UJ11-13 — „Mamo.” (okno Agi) — 5 s
 - **Kadr:** plan zbliżony Agi (od pasa, łyżka w dłoni), z niższego kąta, patrzy w LEWO; sama w kadrze.
@@ -495,6 +497,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 - **Okno ust:** Marek 3,00–4,15 (E01-P3-010, mowa 1,15 s; oryginał 1,00–2,15 — przesunięte o 2 s na „nie odwraca się od
   razu”). 1,15 s na dwie sylaby — do odsłuchu (sek. 5).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 3,00–3,70 → jest **3,00–3,70** (`E01-P3-010.mp3`; montaż klipu 1,000–3,917 s; A0.5).
+- **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 3,74, −40 dB: 3,79; późniejszy) — było 3,00–3,70 (JSON) → jest **3,00–3,79** (A0.5).
 - **NIGDY:** nie odwraca się w tym klipie; kran zakręcony.
 
 ### UJ11-19 — „Nie chcę wyjaśnień…” (okno Very) — 8 s
@@ -519,6 +522,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
   2,35 s na dwa słowa (cel 0,8 s) — **do odsłuchu** (czy w pliku nie ma pauzy/oddechu; jeśli plik przycięty, okno
   skrócić do realnej mowy).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 2,50–4,49 (stary plik) → jest **2,50–3,10** (`E01-P3-012_v4.mp3`; montaż klipu 0,000–7,000 s; A0.5).
+- **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 3,23, −40 dB: 3,30; późniejszy) — było 2,50–3,10 (JSON) → jest **2,50–3,30** (A0.5).
 
 ### UJ11-22 — Vera kiwa głową (bez mowy) — 4 s
 - **Kadr:** zbliżenie Very siedzącej, prawie en face, patrzy lekko w PRAWO; inny kąt niż UJ11-17 (bliżej, wyżej).
@@ -534,6 +538,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
   wolnej podłodze w lewo i wychodzi z kadru lewą krawędzią (do przejścia — poza kadrem).
 - **Okno ust:** Vera 1,00–1,87 (E01-P3-013, mowa 0,87 s, „mouth moves only about 0.9 s”).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,64 → jest **1,00–1,64** (`E01-P3-013.mp3`; montaż klipu 0,000–7,000 s; A0.5).
+- **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 1,67, −40 dB: 1,82; późniejszy) — było 1,00–1,64 (JSON) → jest **1,00–1,82** (A0.5).
 - **Dźwięk:** krzesło po podłodze (ok. 3,0 s, z klatek); bez kroków.
 - **Koniec:** puste krzesło odsunięte od stołu, Very nie ma.
 - **NIGDY:** nie przechodzi przez krzesło ani stół; żadne drzwi się nie otwierają.
@@ -581,6 +586,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 - **Okno ust:** Aga 1,00–2,38 (E01-P3-014, mowa 1,38 s; plik od 0,21 s). Język: SCEN „po norwesku — napisy polskie”,
   nagranie po polsku (Q-05/RZ-05 planu) — decyzja właściciela.
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–2,33 → jest **1,00–2,34** (`E01-P3-014.mp3`; montaż klipu 0,000–2,750 s; A0.5).
+- **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 2,38, −40 dB: 2,44; późniejszy) — było 1,00–2,34 (JSON) → jest **1,00–2,44** (A0.5).
 
 ### UJ11-30 — „Tak.” (okno Very) — 5 s
 - **Kadr:** zbliżenie Very z boku, patrzy w DÓŁ do pudła (BEAT 21); dłonie z książką na dole kadru; sama.
@@ -596,6 +602,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 - **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–2,05 **mówi**; 2,1–5,0 czeka.
 - **Okno ust:** Aga 1,00–2,05 (E01-P3-016, mowa 1,05 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,89 → jest **1,00–1,89** (`E01-P3-016.mp3`; montaż klipu 0,708–2,292 s; A0.5).
+- **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 1,89, −40 dB: 1,96; późniejszy) — było 1,00–1,89 (JSON) → jest **1,00–1,96** (A0.5).
 
 ### UJ11-32 — „Jest projekt w Oslo…” (okno Very) — 7 s
 - **Kadr:** plan średni Very przy biurku z wyższego kąta (widać pudło A), patrzy w pudło; książka w PRAWEJ ręce. Sama.
@@ -619,6 +626,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 - **Okno ust:** Vera 1,80–2,99 (E01-P3-019, mowa 1,19 s; oryginał 1,00–2,19 — przesunięte o 0,8 s, bo zatrzymanie i
   podniesienie wzroku musi się skończyć przed mową; plik od 0,15 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,80–2,93 → jest **1,80–2,93** (`E01-P3-019.mp3`; montaż klipu 0,000–5,000 s; A0.5).
+- **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 2,96, −40 dB: 3,01; późniejszy) — było 1,80–2,93 (JSON) → jest **1,80–3,01** (A0.5).
 
 ### UJ11-35 — Aga podchodzi i siada przy biurku (bez mowy) — 6 s (zamiast 4) — TRYB KLATEK
 - **Kadr:** plan ogólny gabinetu, kamera STATYCZNA (widok „z boku na biurko”, sek. 5): Vera LEWA przy pudle A, drzwi
@@ -672,6 +680,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 - **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–1,81 **mówi** cicho; 1,9–6,0 czeka na odpowiedź, nie spuszcza wzroku.
 - **Okno ust:** Aga 1,00–1,81 (E01-P3-024, mowa 0,81 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,70 → jest **1,00–1,70** (`E01-P3-024.mp3`; montaż klipu 0,000–2,083 s; A0.5).
+- **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 1,76, −40 dB: 1,82; późniejszy) — było 1,00–1,70 (JSON) → jest **1,00–1,82** (A0.5).
 
 ### UJ11-42 — „Zadzwonię, kiedy dojadę.” (okno Very) — 7 s
 - **Kadr:** zbliżenie Very, 3/4; sama. Kamera statyczna.
