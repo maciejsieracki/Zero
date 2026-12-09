@@ -1126,3 +1126,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - każdy plik, do którego te pliki odsyłają jako „przeczytaj” albo „dołącz”.
 - Zakres r7: w całym zestawie usunąć każde polecenie dołączenia oryginału M10, zrobienia lub dołączenia B2 albo BAZA_kuchnia. Dodać wpis M10_mirrored (pierwsza wiadomość, bloki 19–29) według §0.6. ZIP przebudować skryptem, a nie ręcznie. Paczki poprawek 01 nie zmieniam.
 - Kryterium: skrypt skanu całego zestawu (także rozpakowanego ZIP) daje 0 poleceń dołączenia oryginału M10 i 0 poleceń B2/BAZA_kuchnia poza śladami i statusem ZASTĄPIONY.
+
+### NOTA ORKIESTRATORA (2026-12-09) — INSTRUKCJA-sc8-SPOJNOSC: FC r7 PRZYJĘTA (5b522b7), temat zamknięty
+- Najsłabszy element: KARTY_UJEC_P2 l. 182 i 427 („glowny_lustro, poszerzony”) to materiał pomocniczy. Trafia do kolejki porządkowej po sc7–8 razem z drobiazgami paczki 01 (l. 42, l. 135) i wzorcami UJ8-22/-26/-30 w „Dołącz”.
+- Lekcja procesowa: pliki dla wykonawcy zewnętrznego sprawdza się jako CAŁY zestaw (rekurencyjnie, razem z ZIP). Narzędzie: narzedzia/skan_zestawu.py. Odtąd jest to obowiązkowy punkt Evaluatora i FC przy każdej paczce dla agenta graficznego.
+- Komplet sc7–8 dla agenta graficznego jest gotowy do wydania właścicielowi: paczka poprawek 01 (FC 34945d0), INSTRUKCJA_DLA_CZATU (FC 5b522b7), ZIP i INDEKS oraz REF małej Agi (FC b778714).
