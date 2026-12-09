@@ -8,7 +8,7 @@ kolejność, źródła), okna ust i długości z realnego audio `docs/produkcja/
 sekcja „## UJ14_wstawka_t5”), mowa netto `docs/produkcja/audio/E01_czasy_realne.json` (E01-W05-001), rejestr błędów
 `INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (§0, §3, §9, §11, §12, §14, dodatki ECHO-103), wzór `KARTY_UJEC_P1.md`,
 sąsiednia karta tego samego studia `KARTY_UJEC_wstawka_T10.md` (spójność geografii M08). Referencje obejrzane na planszach
-`/tmp/claude-0/plansze/UJ14_wstawka_t5_studio.jpg`, `…_epidemiolog.jpg`, `…_epi34.jpg`, `…_pokoj.jpg`, `…_karolina.jpg`.
+roboczych (studio, Epidemiolog, Epidemiolog 3/4, pokój, Karolina; obrazy źródłowe w `media/referencje/`).
 Pauzy w pliku audio zmierzone lokalnie (`ffmpeg silencedetect`, -40 dB i -35 dB; bez kosztu). Ten plik niczego nie generuje
 i nic nie kosztuje.
 
@@ -39,6 +39,68 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 - **Epidemiolog:** bez ukłonu na początku i końcu wypowiedzi [ECHO-190]; jeśli na biurku są kartki — liczba stała we wszystkich ujęciach [ECHO-182].
 - **Telefon Karoliny** (UJ14-05…07) — ten sam co w T−7 i scenach 12, 14 [ECHO-182].
 - **Muzyka:** Q18 B zastąpiło „NIE” dla T−5 — rodzaj (dżingiel serwisu / faktura pod telefonem) do decyzji przy produkcji [ECHO-171, ECHO-169].
+
+### A0.3 Aktualizacja przed klatkami (PRZYGOTOWANIE-sc12-T5, 2026-12-09)
+
+Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z nimi różni. Fabuła, akcja i dialog bez zmian. Każdy punkt ma ID (błąd z `docs/produkcja/REJESTR_BLEDOW_E01.md`, punkt z `docs/produkcja/CHECKLISTY_KONTROLI_E01.md`, ECHO z `autobot/DECYZJE.md` albo uwaga z oceny). Brief klatek: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc12_T5.md`; instrukcja dla czatu: `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc12_T5.md`; analiza: `docs/produkcja/wideo/ANALIZA_gotowosci_scena12_i_T5.md`. Kopia karty sprzed zmian: `docs/produkcja/wideo/_kopie_przed_PRZYGOTOWANIE-sc12-T5/KARTY_UJEC_wstawka_T5.md`. Miejsce w filmie: po scenie 12 (T−6), przed sceną 13 (`docs/produkcja/NUMERACJA_SCEN_E01.md`).
+
+**1. Zgodność ze scenariuszem** (`scenariusze/ZERO_mini_serial_E01_ADAM_rev.md`, WSTAWKA MEDIALNA T−5, L1712–L1733). Treść kwestii wg scenariusza: „Śmiertelność u mężczyzn — we wszystkich udokumentowanych przypadkach — jest **bardzo wysoka**. Wirus rozpoznaje sekwencję chromosomu Y. Nie mamy leczenia przyczynowego. Pracujemy.” [ECHO-111 7A]; nagłówki kart UJ14-02 („…bliska stuprocentowej”) opisują stare nagranie — tekst dialogu się nie zmienia, zmienia się tylko nagranie (pkt 8). Wiadomość na telefonie: „Jestem w szpitalu, to pewnie nic. Przyjdź dzisiaj?”, 09:47 — wyłącznie w montażu. Sprzeczność z planu bez zmiany treści: SCENA 14 (T−5, popołudnie) mówi, że ostatnia wiadomość od Michała była „wczoraj, wieczór”, a ta wstawka pokazuje wiadomość z 09:47 tego samego dnia (RZ-06, Q-06) — do decyzji właściciela przy scenie 14, klatek tej wstawki nie zmienia. ECHO-209/210 i ECHO-212 tej wstawki nie dotyczą (brak „Wiem.” i głosu małej Agi).
+
+**2. Geografia i osie kamery** [S2-L; G-09, G-14; ECHO-103].
+   - Studio M08 = ta sama geografia co w T−10 (sek. 1). **Krzesło:** na referencjach M08 go nie ma; w przyjętej klatce T−10 `media/wstawkaT10/klatki/T10-04_start_v4.jpg` stoi ciemne krzesło biurowe z oparciem — obrazy bazowe BT1 (widok `glowny`) i BT2 (widok `widok_N`, oś kamery 1) dodają to samo krzesło za środkiem biurka; z obrazu T−10 bierze się TYLKO wygląd krzesła (prezenterka i kartki z T−10 nie przechodzą do T−5) [B-022; G-09]. Ten sam krok co karta T−10 sek. 5 krok 1 — obraz T−10 istnieje, więc to edycja, nie nowe studio.
+   - Osie: UJ14-01 i UJ14-04 z kierunku `glowny` (z przodu z lewej), Epidemiolog w 3/4, patrzy w prawo kadru na kamerę 1; UJ14-02 i UJ14-03 z osi kamery 1 (`widok_N`), en face, mówi do obiektywu (decyzja T5-D3). Studio nie ma drzwi w żadnym widoku [ECHO-138/142 bez zastosowania w kadrze].
+   - Pokój Karoliny (M16, decyzja T5-D4): wszystkie widoki M16 mają na pierwszym planie otwarte drzwi albo framugę — w klatkach z tej wstawki kamera stoi W POKOJU, pierwszy plan wolny, drzwi zamknięte i za kamerą; framuga i skrzydło drzwi tylko w negative [G-05; ECHO-138/142]. Karolina siedzi na brzegu łóżka, profil w lewo kadru (UJ14-06/07); w UJ14-05 tylko jej prawa dłoń.
+
+**3. Ciągłość z poprzednimi scenami** [B-004, K-01; ECHO-111 „film = prawda”; ECHO-182].
+   - Epidemiolog: strój z referencji `EPIDEMIOLOG_50_*` (sek. 2), bez mikrofonu i słuchawki; postać nie występowała wcześniej w filmie.
+   - Karolina: jak w gotowym filmie sceny 2 i w scenie 12 (T−6, poprzedni wieczór) — ciemnobrązowe długie włosy, oliwkowa kurtka koszulowa, kremowa koszulka, kremowe spodnie. **Rękawy: do połowy przedramienia** (jak na referencji i w scenie 12) — zastępuje „do łokci” z sek. 2 [K-01; B-004].
+   - Telefon Karoliny: wygląd wg wspólnej decyzji **D-T7-7** (karta T−7 A0.3 pkt 2; wariant domyślny jak w filmie sceny 2: tył jasnoniebieski, rama różowo-miedziana, ciemny ekran, bez oznaczeń). Zastępuje „gładkie ciemne etui” z sek. 2 i sek. 5 pkt 3 do czasu decyzji. Ten sam telefon w T−7, sc. 12, T−5 i sc. 14 [B-030, B-184; K-08, K-26].
+   - Pora dnia i światło: studio — zimne światło studyjne jak w T−10; pokój — dzień (wiadomość 09:47), ciepłe światło dzienne z okna, jak na referencjach M16 (sek. 1).
+
+**4. Liczba osób na KLATCE STARTOWEJ** („EXACTLY N people in the whole frame”) [B-006, B-008; K-03; `docs/produkcja/grafika/OCENA_BRIEF_GRAFIKI_sc7_sc8_r1.md` U3]: UJ14-01, -02, -03, -04 — 1 (Epidemiolog; bez operatora kamery, bez prowadzącego); UJ14-05 — 1 (tylko prawa dłoń Karoliny); UJ14-06/07 — 1 (Karolina). Na obrazach bazowych BT1 i BT2 — 0 osób, krzesło wolne (to plansza miejsca, nie kadr filmu). W kadrach z osobą: wolne krzesło i druga kopia postaci zakazane [`docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_r1.md` F2 V-42, F2 V-15].
+
+**5. Rekwizyty — liczby wprost** [ECHO-182; K-25, K-26]: studio — biurko 1, krzesło 1, kamera na statywie 1 (UJ14-01, -04, bez operatora), blat pusty (0 kartek, 0 szklanek — tak jak w planie; kartki z T−10 nie przechodzą); pokój — telefon 1, w PRAWEJ dłoni przez całą sekwencję.
+
+**6. Usta na klatce startowej:** zamknięte (wargi złączone) w każdej klatce, także w UJ14-02 i UJ14-03 — mowa zaczyna się dopiero w oknie z pkt 8 [B-113; K-17].
+
+**7. Zakazy i grafika TV** [ECHO-190; B-193; KK-01; B-060, B-062; K-13, K-35; AN3 R-45].
+   - Epidemiolog bez ukłonu i skinienia głową na początku i końcu wypowiedzi („bowing, head bow” tylko w negative).
+   - **Grafika TV bez czytelnych liter:** ściana wideo M08 — niebieskie trójkąty z cienkimi liniami, bez tekstu, logo i map (jak w T−10). Pasek, podpis rozmówcy, logo stacji i napis „T−5” — wyłącznie w montażu, wg ustaleń T−10 i T−7 [ECHO-194, ECHO-195]. Scenariusz T−5 nie podaje tekstu paska ani podpisu — **nie wymyślamy go**; czy w T−5 w ogóle jest pasek, rozstrzyga T5-D6 (pkt 10).
+   - Ekran telefonu: układ czatu z pustych, szarych kształtów; nadawca „Michał”, godzina 09:47, tekst T01 i stan łączenia — tylko nakładka w montażu.
+   - Słowa zakazane wyłącznie w negative prompt, nigdy jako przeczenie w części pozytywnej [`docs/produkcja/grafika/OCENA_PRZYGOTOWANIE_sc10_P3_r2.md` U1].
+
+**8. Okna mowy wg pomiaru pliku** (`media/elevenlabs_nowe/E01/E01-W05-001.mp3`, 12,51 s; ffprobe + szczyt w ramkach 10 ms, mowa = co najmniej 3 ramki powyżej −35 dBFS, metoda `docs/produkcja/wideo/AUDYT_czasow_dialogow_E01.md`; kontrolnie `silencedetect −35 dB, d = 0,2 s`). Mowa w pliku 0,02–11,96 s; pauzy ≥ 0,2 s: 4,03–4,27 (myślnik), 5,77–6,35 (koniec zdania 1), 8,89–9,44, 11,07–11,51; krótki myślnik 1,67–1,78 (< 0,2 s, tylko z odsłuchu) [ECHO-153, ECHO-180]. `media/audio_scen/E01/` nie ma stemu tej wstawki [ECHO-213].
+
+| Ujęcie | Fragment pliku [s] | Okno w sek. 4 (wariant B) | **Okno po pomiarze** | Plik wchodzi | Zamknięte usta wewnątrz okna [s klipu] |
+|---|---|---|---|---|---|
+| UJ14-02 | 0,02–5,77 (5,75) | 1,50–7,28 | **1,50–7,25** | plik 0,00 s w 1,48 s klipu | 5,53–5,77 |
+| UJ14-03 | 6,35–11,96 (5,61) | 1,00–6,71 | **1,00–6,61** | plik 6,35 s w 1,00 s klipu | 3,54–4,09; 5,72–6,16 |
+
+**BRAKUJĄCE NAGRANIE:** nowe E01-W05-001 z „…jest bardzo wysoka.” (scenariusz po ECHO-111 7A). Obecny plik ma „…jest bliska stuprocentowej.” — okna powyżej dotyczą starego nagrania; UJ14-02 trzeba zmierzyć ponownie po nowym nagraniu (zdanie 1 będzie krótsze), UJ14-03 przesunie się tylko o różnicę początku zdania 2. **Na klatki startowe nie ma to wpływu** (usta zamknięte na starcie), wideo UJ14-02/03 — dopiero po nowym nagraniu.
+
+**9. Klatki do zrobienia:** 6 ujęć = 6 klatek startowych (bloki 15–20 briefu), klatek końcowych 0 (karta sek. 5 pkt 4 opisuje klatkę końcową UJ14-06/07 jako opcjonalną — nie robimy jej, dopóki wideo nie pokaże potrzeby), obrazy bazowe 2 (BT1, BT2 = sek. 5 krok 1). Klatka UJ14-01 i UJ14-04 — osobne bloki (inny wyraz twarzy i kierunek wzroku na starcie; sek. 5 pkt 2 „jedna klatka na oba” zastąpiony).
+
+**10. Decyzje otwarte i macierz blok × decyzja** (macierz policzona skryptem z treści promptów briefu; to samo oznaczenie stoi w nagłówku bloku, w briefie sek. 6, w analizie sek. 6 i w kroku 5 instrukcji czatu). Reguła bez decyzji: BLOKADA — żaden blok; czekać — żaden blok; każda otwarta decyzja → wariant domyślny i plik z dopiskiem `_DOMYSLNY`. **TERAZ można generować wszystkie bloki tej wstawki** (bloki „NIEZALEŻNE” bez dopisku). Mapowanie na decyzje z sek. 6 karty: T5-D1 = D1, T5-D2 = D2, T5-D3 = D3, T5-D4 = D4, T5-D5 = D5.
+   - **T5-D1 — podział kwestii między UJ14-02 i UJ14-03.** A: okna z pliku dopasowania; B (zalecany): cięcie w pauzie po zdaniu 1. Nie zmienia klatek startowych.
+   - **T5-D2 — UJ14-06 i UJ14-07 jako jeden klip 11 s** (zalecany) czy dwa klipy. Klatki: przy dwóch klipach potrzebna dodatkowa klatka startowa UJ14-07 (telefon opuszczony) — dziś nie generujemy.
+   - **T5-D3 — UJ14-02 → UJ14-03 z tej samej osi kamery 1.** A (domyślny): ta sama oś, wyraźna zmiana planu (od pasa → głowa i barki), jak w T−10; B: inny kąt. Blok: 17.
+   - **T5-D4 — miejsce Karoliny.** A (domyślny): jej pokój M16, brzeg łóżka, dzień; B: neutralne, nieostre tło bez wskazania miejsca (jak D-T7-5 w T−7). Bloki: 19, 20.
+   - **T5-D5 — insert telefonu.** A (domyślny): generowany (ekran bez liter + nakładka); B: grafika montażowa (0 USD) — wtedy blok 19 zbędny. Blok: 19.
+   - **D-T7-7 — wygląd telefonu Karoliny** (decyzja wspólna z T−7, pkt 3). Bloki: 19, 20.
+   - Nie zmienia klatek: **T5-D6** — czy T−5 ma pasek lub logo stacji (montaż); scenariusz nie podaje tekstu, więc bez decyzji: brak paska. Napis „T−5” — tylko montaż.
+
+| Blok briefu | Ujęcie | Oznaczenie (nagłówek bloku) | Plik dziś |
+|---|---|---|---|
+| BT1 | obraz bazowy | NIEZALEŻNE | `E01_T05_BAZA_studio_glowny_krzeslo.png` |
+| BT2 | obraz bazowy | NIEZALEŻNE | `E01_T05_BAZA_studio_widok_N_krzeslo.png` |
+| 15 | UJ14-01 | NIEZALEŻNE | `E01_T05_UJ14-01_start.png` |
+| 16 | UJ14-02 | NIEZALEŻNE | `E01_T05_UJ14-02_start.png` |
+| 17 | UJ14-03 | ZALEŻNE OD T5-D3 | `E01_T05_UJ14-03_start_DOMYSLNY.png` |
+| 18 | UJ14-04 | NIEZALEŻNE | `E01_T05_UJ14-04_start.png` |
+| 19 | UJ14-05 | ZALEŻNE OD T5-D4, T5-D5, D-T7-7 | `E01_T05_UJ14-05_start_DOMYSLNY.png` |
+| 20 | UJ14-06/07 | ZALEŻNE OD T5-D4, D-T7-7 | `E01_T05_UJ14-06-07_start_DOMYSLNY.png` |
+
+**11. Ślad roboczy:** z nagłówka karty usunięto ścieżki do plansz w katalogu tymczasowym (uwaga N4 z `docs/produkcja/grafika/OCENA_PRZYGOTOWANIE_sc9_T7_r1.md`).
 
 ## 0. Co zmieniam względem planu UJ14 (i dlaczego — z rejestru błędów)
 

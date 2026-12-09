@@ -7,7 +7,7 @@ Podstawa: plan `docs/produkcja/ujecia/UJ16_scena9.md` (kwestie, kolejność, akc
 z realnego audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md` (sekcja „## UJ16_scena9”), mowa netto
 `docs/produkcja/audio/E01_czasy_realne.json` (E01-S09-001…009), rejestr błędów `INSTRUKCJA_unikanie_bledow_generowania_wideo.md`
 (§0, §3, §9, §11, §12, §14 i dodatki po scenie 02), wzór `KARTY_UJEC_P1.md`. Referencje obejrzane na planszach
-`/tmp/claude-0/plansze/UJ16_scena9_*.jpg` (salon, detale salonu, drzwi, Marta, Karolina, widoki 3/4). Ten plik niczego nie
+roboczych (salon, detale salonu, drzwi, Marta, Karolina, widoki 3/4; obrazy źródłowe w `media/referencje/`). Ten plik niczego nie
 generuje i nic nie kosztuje.
 
 ## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
@@ -38,6 +38,71 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 - **Okna mowy:** 7 z 9 kwestii z rozbieżnością > 40 ms, największa UJ16-05 (+0,54 s startu) — poprawić wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 12” [ECHO-180].
 - **Dialog matki i córki:** odpowiedzi ≤ 1,0 s („Mamo.” → „Słyszę.”, „Czy to jest…” → „Nie wiem jeszcze.”, „Co?” → „Jedz.”); „Marta nic nie mówi.” i „Michał pisał. Teraz nie pisze.” to zapisane pauzy [ECHO-172, ECHO-176].
 - **Talerz i widelec:** jeden talerz, jeden widelec, stała ilość jedzenia (nietknięte) w każdym ujęciu [ECHO-182].
+
+### A0.3 Aktualizacja przed klatkami (PRZYGOTOWANIE-sc12-T5, 2026-12-09)
+
+Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z nimi różni. Fabuła, akcja i dialog bez zmian. Każdy punkt ma ID (błąd z `docs/produkcja/REJESTR_BLEDOW_E01.md`, punkt checklisty z `docs/produkcja/CHECKLISTY_KONTROLI_E01.md`, ECHO z `autobot/DECYZJE.md` albo uwaga z oceny). Brief klatek: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc12_T5.md`; instrukcja dla czatu: `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc12_T5.md`; analiza: `docs/produkcja/wideo/ANALIZA_gotowosci_scena12_i_T5.md`. Kopia karty sprzed zmian: `docs/produkcja/wideo/_kopie_przed_PRZYGOTOWANIE-sc12-T5/KARTY_UJEC_scena9.md`.
+
+**1. Zgodność ze scenariuszem** (`scenariusze/ZERO_mini_serial_E01_ADAM_rev.md`, SCENA 12 [dawniej: SCENA 9], L1663–L1709). 9 kwestii karty = 9 kwestii scenariusza, w tej samej kolejności; pasek TE01 = L1668 [ECHO-111 7A]. ECHO-209/210: „Nie wiem jeszcze.” to „Nie wiem”, który ECHO-209 wprost wyłącza; innych „Wiem.” w scenie nie ma. ECHO-212 (głos małej Agi) tej sceny nie dotyczy. Uwaga fabularna bez zmiany treści: SCENA 14 (T−5) mówi „Ostatnia wiadomość od Michała … wczoraj, wieczór”, a wstawka T−5 pokazuje wiadomość z 09:47 — sprzeczność z planu (RZ-06, Q-06), tylko do odnotowania; klatek sc. 12 nie dotyczy.
+
+**2. Geografia i osie kamery** [S2-L; G-09, G-14]. Jedyny master miejsca: `M15_SALON_MARTY_widok_E` po poprawce (obraz bazowy B1 w briefie); pozostałe widoki M15 mają inny układ mebli i nie są wzorem (sek. 1). Plan podłogi (sprawdzony geometrycznie na `widok_E`): Marta na końcu kanapy bliżej środka kadru (lewy pierwszy plan), Karolina w fotelu z prawej w głębi, TV w głębi pośrodku, stolik między nimi. Kamera zawsze po stronie kamery `widok_E` względem linii Marta–Karolina; TV leży po przeciwnej stronie tej linii, więc żaden kadr nie patrzy „od telewizora”. Zbliżenia Marty (3/4 w prawo kadru) — kamera przed stolikiem po jej prawej, tło: lampa, zasłona, okno (lewa ściana); zbliżenia Karoliny (3/4 w lewo kadru) — tło: jasna ściana z listwami i puste przejście. Drzwi salonu (`widok_S`: zawiasy po lewej, klamka po prawej, do środka) są za kamerą, ZAMKNIĘTE, w żadnym kadrze niewidoczne; reguła drzwi z ECHO-138/142 nie ma tu zastosowania w kadrze.
+
+**3. Ciągłość z poprzednimi scenami** [B-004, K-01; ECHO-111 „film = prawda”; ECHO-182].
+   - Stroje: Marta — ciemnografitowa bluza na zamek ze stójką, niski luźny kok (tak samo w gotowym filmie sceny 6, `media/E01_ADAM_sceny_finalne/E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v5.mp4`); Karolina — ciemnobrązowe długie włosy, oliwkowa kurtka koszulowa z rękawami do połowy przedramienia, kremowa koszulka, kremowe spodnie (tak samo w filmie sceny 2). Wygląd z referencji jest więc zgodny z filmem; rozbieżność z planem UJ16 („jasne włosy, bluza”, sek. 0, Q-09/RZ-08) rozstrzyga ECHO-111 — nie jest już otwarta.
+   - Telefon Karoliny: wygląd wg wspólnej decyzji **D-T7-7** (karta T−7 A0.3 pkt 2; wariant domyślny jak w filmie sceny 2: tył jasnoniebieski, rama różowo-miedziana, ciemny ekran, bez oznaczeń). Zastępuje „ciemne etui” z sek. 2 do czasu decyzji. Ten sam telefon w T−7, sc. 12, T−5 i sc. 14 [B-030, B-184; K-08, K-26].
+   - Pora dnia i światło: wieczór, za oknem noc; ciepła lampa przy oknie (główne światło) + zimne migotanie TV na ścianach i twarzach (sek. 1). Poprzednia scena z tymi postaciami w tym miejscu nie istnieje — salon pojawia się w E01 pierwszy raz.
+
+**4. Liczba osób na KLATCE STARTOWEJ** („EXACTLY N people in the whole frame”) [B-006…B-008; K-03; `docs/produkcja/grafika/OCENA_BRIEF_GRAFIKI_sc7_sc8_r1.md` U3]: UJ16-01, -03, -14 — 2 (prezenter tylko jako rozmyty obraz na ekranie TV); UJ16-02, -04, -06, -08, -10 — 1 (Karolina); UJ16-05, -07, -09, -11 — 1 (Marta); UJ16-12 — 0; UJ16-13 — 0 na starcie (prawa dłoń Karoliny wchodzi w klipie od 0 s, sek. 4). Krzesło lub siedzisko bez osoby, sugerujące brakującą postać, i druga kopia postaci — zakazane [`docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_r1.md` F2 V-42 (oparcia krzeseł bez osoby), F2 V-15 (druga kopia postaci); B-006].
+
+**5. Rekwizyty — liczby wprost** [ECHO-182; K-25, K-26]: talerz 1 (pełny, nietknięty, wystygły — przez całą scenę), widelec 1 (obok talerza z prawej; od UJ16-13 w PRAWEJ dłoni Karoliny), książka 1 (ciemna, na stoliku, nieruszana), telefon Karoliny 1 (w obu dłoniach do UJ16-10, w LEWEJ od UJ16-13), TV 1 (włączony), lampa 1 (włączona). Rodzaj potrawy — **S12-D2**.
+
+**6. Usta na klatce startowej:** w każdej klatce startowej usta zamknięte (wargi złączone), także w ujęciach z mową — mowa zaczyna się dopiero w oknie z pkt 8 [B-113; K-17].
+
+**7. Zakazy w każdym poleceniu:** bez ukłonów, także skinienia głową na powitanie (słowo „bowing / head bow” tylko w negative) [ECHO-190; B-193; KK-01]; zero liter, cyfr i logo w kadrze — pasek TE01 i napis „T−6” wyłącznie w montażu, ekran TV i telefonu nieczytelny [B-060, B-062; K-13, K-35; AN3 R-45]; drzwi zamknięte, przejście puste, nikt nie wstaje ani nie wchodzi [S2-A; G-05]. Słowa zakazane występują w poleceniach obrazów wyłącznie w negative prompt, nigdy jako przeczenie w części pozytywnej [`docs/produkcja/grafika/OCENA_PRZYGOTOWANIE_sc10_P3_r2.md` U1].
+
+**8. Okna mowy wg pomiaru plików** (`media/elevenlabs_nowe/E01/`; ffprobe + szczyt w ramkach 10 ms, mowa = co najmniej 3 ramki powyżej −35 dBFS, metoda `AUDYT_czasow_dialogow_E01.md`; kontrolnie `silencedetect −35 dB, d = 0,2 s` — brak pauz > 0,2 s wewnątrz mowy żadnej kwestii). Start okna jak w sek. 4 (otwarcie ust 1,50 s, w UJ16-08 4,50 s); koniec = start + zmierzona mowa; „plik wchodzi” = start okna − początek mowy w pliku [ECHO-153, ECHO-180]. Okna zastępują sek. 4; czasy akcji po końcu mowy w sek. 4 przesuwają się o tę samą różnicę (akcja bez zmian). `media/audio_scen/E01/` nie ma jeszcze stemu sceny 12 — po zmontowaniu audio okna mierzy się ponownie ze stemu mowy [ECHO-213].
+
+| Ujęcie | Kwestia (plik) | Mowa w pliku [s] | Okno w sek. 4 [s klipu] | **Okno po poprawce** | Plik wchodzi w [s] | Uwagi |
+|---|---|---|---|---|---|---|
+| UJ16-02 | E01-S09-001 | 0,12–3,45 (3,33) | 1,50–5,13 | **1,50–4,83** | 1,38 | |
+| UJ16-04 | E01-S09-002 | 0,11–0,64 (0,53) | 1,50–2,41 | **1,50–2,03** | 1,39 | |
+| UJ16-05 | E01-S09-003 | 0,54–1,10 (0,56) | 1,50–2,69 | **1,50–2,06** | 0,96 | 0,54 s ciszy na początku pliku |
+| UJ16-06 | E01-S09-004 | 0,09–1,28 (1,19) | 1,50–2,81 | **1,50–2,69** | 1,41 | urwanie: usta lekko otwarte od 2,69 do 3,4 s |
+| UJ16-07 | E01-S09-005_v2 | 0,21–1,25 (1,04) | 1,50–3,00 | **1,50–2,54** | 1,29 | nowy plik głosem Marty (Q25); klip zostaje 4 s — decyzja „4 czy 5 s” z sek. 4 zamknięta pomiarem; odsłuch wg `docs/produkcja/audio/OCENA_DOGRANIA_sc7_sc8_runda1.md` (PASS-WITH-NOTES) |
+| UJ16-08 | E01-S09-006 | 0,12–3,70 (3,58) | 4,50–8,37 | **4,50–8,08** | 4,38 | pauzy po „zdrowy” < 0,2 s — z odsłuchu |
+| UJ16-09 | E01-S09-007 | 0,09–0,70 (0,61) | 1,50–2,41 | **1,50–2,11** | 1,41 | |
+| UJ16-10 | E01-S09-008_v2 | 0,08–0,93 (0,85) | 1,50–2,22 | **1,50–2,35** | 1,42 | nowy plik głosem Karoliny (Q25); 0,08–0,27 s wdech — jeśli odsłuch go wytnie, „Co?” ok. 0,50–0,93 s pliku i okno 1,50–1,93 |
+| UJ16-11 | E01-S09-009 | 0,16–0,88 (0,72) | 1,50–2,41 | **1,50–2,22** | 1,34 | |
+
+Brakujących nagrań w sc. 12 nie ma (9/9); `E01-S09-005_v2` i `E01-S09-008_v2` czekają na odsłuch właściciela (PASS-WITH-NOTES). Każda kwestia mieści się w klipie z sek. 6 z zapasem ≥ 1,4 s. Tempo ≤ 1,0 s w parach 04→05, 06→07, 09→10→11 [ECHO-172, ECHO-176].
+
+**9. Klatki do zrobienia:** 14 ujęć = 14 klatek startowych (bloki 1–14 briefu), klatek końcowych 0 (karta nie przewiduje trybu klatek), obraz bazowy 1 (B1 = sek. 5 pkt 1; pkt 2 i 3 to bloki 1 i 14; wycinki z pkt 4 zastępuje dołączanie B1 jako tła).
+
+**10. Decyzje otwarte i macierz blok × decyzja** (macierz policzona skryptem z treści promptów briefu; to samo oznaczenie stoi w nagłówku bloku, w briefie sek. 6, w analizie sek. 6 i w kroku 5 instrukcji czatu). Reguła bez decyzji: BLOKADA — żaden blok; czekać — żaden blok; każda otwarta decyzja → wariant domyślny i plik z dopiskiem `_DOMYSLNY`. **TERAZ można generować wszystkie bloki tej sceny** (bloki „NIEZALEŻNE” bez dopisku).
+   - **S12-D1 — obraz na ekranie TV w salonie.** A (domyślny, karta sek. 1 i 5 pkt 1): mały, rozmyty obraz prezentera przy biurku i gładki ciemny pas u dołu (miejsce na TE01 w montażu); B: rozmyte studio M08 jak w T−10/T−5 (ta sama stacja); C: sama zimna poświata, ekran pod kątem. Bloki: B1, 1, 3, 14.
+   - **S12-D2 — co leży na talerzu.** Scenariusz i karta: „pełny, nietknięty, wystygły”; rodzaj potrawy — BRAK DANYCH. A (domyślny): „domowy obiad” bez wskazania potrawy, a wygląd z B1 obowiązuje dalej (ciągłość); B: potrawa wskazana przez właściciela. Bloki: B1, 1, 3, 12, 13, 14.
+   - **D-T7-7 — wygląd telefonu Karoliny** (decyzja wspólna z T−7, pkt 3). Bloki: 1, 2, 3, 8, 14.
+   - Nie zmienia klatek: **S12-D3** — pasek TE01 i napis „T−6” tylko w montażu (sek. 5 pkt 5; praktyka T−10 i T−7 [ECHO-194, B-060]).
+
+| Blok briefu | Ujęcie | Oznaczenie (nagłówek bloku) | Plik dziś |
+|---|---|---|---|
+| B1 | obraz bazowy | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_BAZA_salon_widok_E_DOMYSLNY.png` |
+| 1 | UJ16-01 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-01_start_DOMYSLNY.png` |
+| 2 | UJ16-02 | ZALEŻNE OD D-T7-7 | `E01_SC12_UJ16-02_start_DOMYSLNY.png` |
+| 3 | UJ16-03 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-03_start_DOMYSLNY.png` |
+| 4 | UJ16-04 | NIEZALEŻNE | `E01_SC12_UJ16-04_start.png` |
+| 5 | UJ16-05 | NIEZALEŻNE | `E01_SC12_UJ16-05_start.png` |
+| 6 | UJ16-06 | NIEZALEŻNE | `E01_SC12_UJ16-06_start.png` |
+| 7 | UJ16-07 | NIEZALEŻNE | `E01_SC12_UJ16-07_start.png` |
+| 8 | UJ16-08 | ZALEŻNE OD D-T7-7 | `E01_SC12_UJ16-08_start_DOMYSLNY.png` |
+| 9 | UJ16-09 | NIEZALEŻNE | `E01_SC12_UJ16-09_start.png` |
+| 10 | UJ16-10 | NIEZALEŻNE | `E01_SC12_UJ16-10_start.png` |
+| 11 | UJ16-11 | NIEZALEŻNE | `E01_SC12_UJ16-11_start.png` |
+| 12 | UJ16-12 | ZALEŻNE OD S12-D2 | `E01_SC12_UJ16-12_start_DOMYSLNY.png` |
+| 13 | UJ16-13 | ZALEŻNE OD S12-D2 | `E01_SC12_UJ16-13_start_DOMYSLNY.png` |
+| 14 | UJ16-14 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-14_start_DOMYSLNY.png` |
+
+**11. Ślad roboczy:** z nagłówka karty usunięto ścieżkę do plansz w katalogu tymczasowym (uwaga N4 z `docs/produkcja/grafika/OCENA_PRZYGOTOWANIE_sc9_T7_r1.md`).
 
 ## 0. Co zmieniam względem planu UJ16 (i dlaczego — z rejestru błędów)
 
