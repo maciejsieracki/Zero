@@ -113,6 +113,7 @@ Reply now only with: "Ready. Waiting for block B1."
 | **Dyżurna** (sc. 8) | ok. 30 | miła, uważna twarz, mały nos, ciemne oczy, miękkie brwi | długie ciemnobrązowe, WYSOKI kucyk, kilka pasm przy twarzy | kremowobiała koszula z kołnierzykiem; ciemne spodnie z wysokim stanem; czarne płaskie buty | brak (bez słuchawki) | ma ciemne włosy jak Marta — zawsze „high ponytail, cream-white blouse” | `DYZURNA_30_glowny`, `_3_4_lewo`, `_sylwetka` | karta sc. 6 sek. 2; R01 6.17 |
 | **Operatorzy w tle** (sc. 8) | — | — | — | — | — | siedzą i pracują, nieostrzy; nikt nie stoi; nikt nie wygląda jak Marta, Tomek ani dyżurna | pełna sala `M02_PSE_SALA_PL_popoludnie_v6.jpg` | ECHO-160, ECHO-167, ECHO-170 |
 
+**Mała Aga — obraz wzorcowy (ECHO-223, D2 rozstrzygnięte):** zlecenie `media/grafika_brief/REF_MALA_AGA_sc7.md` (4 obrazy `AGA_P2_mala_*` do akceptacji właściciela); do akceptacji UJ8-24 (koniec), -25, -27, -28, -29 pozostają ON HOLD bez promptów.
 ## 4. Karty lokacji
 
 ### 4.1 Laboratorium UW, wieczór (sc. 7, UJ8-01…19)
