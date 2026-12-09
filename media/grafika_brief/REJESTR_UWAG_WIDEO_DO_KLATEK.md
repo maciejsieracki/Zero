@@ -12,7 +12,13 @@ To wspólny rejestr zespołów Wideo i Grafiki. Nie zastępuje briefu, kanonu an
 
 ## Zgłoszenia
 
-Brak zgłoszeń.
+### WIDEO-E01-K2-001 — UJ8-04 START — DO DIAGNOZY
+
+- **Klatka / klip:** brak wersji do przekazania; jest to problem referencji przed generowaniem, nie zgłoszenie z gotowego klipu.
+- **Zbadane źródła:** [karty ujęć sceny 7, topologia](../../docs/produkcja/wideo/KARTY_UJEC_P2.md#L95-L119), [kierunek K2](../../docs/produkcja/wideo/KARTY_UJEC_P2.md#L460-L467) i [M09 główny](../referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg). Karty opisują układ i kierunek NW→SE. M09 potwierdza tablicę, blat, wnęki okienne i parapet, ale nie pokazuje południowej ściany z drzwiami.
+- **Czego brakuje:** pomiaru lub wiarygodnego rzutu/kadru kotwiczącego położenie drzwi względem obu okien i kamery K2. Nie używać odrzuconych alternatywnych zdjęć M09 jako wzorca geometrii.
+- **Warunek zaliczenia:** szeroki pusty K2 zachowuje jedną tablicę po lewej, dwoje wschodnich okien i jedne zamknięte południowe drzwi, z uzgodnionym położeniem. Oznaczyć na rzucie, które relacje są kanonem, a które estymacją.
+- **Priorytet / następny krok:** blokuje wykonanie; Wideo i Grafika ustalają brakującą geometrię na podstawie materiału lub uzgodnionego rzutu. Potem niezależna ocena szerokiej bazy. Nie ma nowego PNG ani kolejnej ocenionej próby.
 
 ### Szablon (skopiuj pod spodem)
 
