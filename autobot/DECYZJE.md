@@ -851,3 +851,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - KOREKTA (2026-12-09): wiadomość o rejestrze była wklejoną przez właściciela relacją zewnętrznego agenta (czat GPT),
   nie słowami właściciela. Rejestr stosujemy (właściciel przekazał go bez zastrzeżeń), ale twierdzenia z tamtej relacji
   (np. „Martę START zaakceptowałeś wcześniej”) nie są decyzją ani akceptacją — w tej sesji żadna klatka sc. 7–8 nie była oceniana.
+
+## ECHO-218 (2026-12-09) — Q41: test dźwięku natywnego Seedance
+
+- Pytanie Q41: kto robi efekty dźwiękowe (A Seedance, B hybryda — rekomendacja, C tylko ElevenLabs).
+- Odpowiedź właściciela: „Możemy zrobić testowo, jak to wygląda: sam film bez dialogów i efektów dźwiękowych w ElevenLabs,
+  tylko to, co zrobi Seedance. Zobaczymy, czy da radę, ale jeszcze czekamy na zdjęcia.”
+- Ustalenie: TEST, nie wybór wariantu. Pierwsze klipy wideo (po weryfikacji klatek sc. 7–8, ECHO-216) generujemy z
+  generate_audio=true i oddajemy właścicielowi wersję z samym dźwiękiem Seedance (bez mowy i efektów ElevenLabs).
+  Decyzja A/B/C po odsłuchu.
+- ODCZYT ORKIESTRATORA: w prompcie testu nie zakazujemy mowy ani muzyki — właściciel chce zobaczyć, co Seedance zrobi
+  sam (w tym ewentualną mowę). Do sprostowania jednym zdaniem, jeśli intencja była „tylko efekty, bez mowy”.
+- Bez zmian: płatne wideo dopiero po zgodzie z podanym kosztem (ECHO-201); koszt klipu z dźwiękiem = bez dźwięku.
