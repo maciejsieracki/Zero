@@ -79,7 +79,13 @@ Warnings: `M17_…_widok_W` is the master of Vera's room (but its door is ajar �
 ## Step 5. Held and dependent blocks
 
 - **Skip blocks 7 and 9 (UJ13-07, UJ13-09) — WSTRZYMANE.** BLOCKADE: there is no reference for the two small girls in the photo and the decision on showing the children (D-S9-1) is open. Do not generate these images, do not invent the girls.
-- Blocks 18 and 19 (UJ10-06, UJ10-07) are **ZALEŻNE OD D-T7-7** (look of Karolina's phone): make them in the default look written in the prompts (light-blue back, dark screen, no logo); if the owner decides otherwise, only the phone colour will be fixed.
+- Blocks marked **ZALEŻNE OD D-…** depend on an open decision. Make them now, in the default variant already written in the prompts (brief section 6). If the owner decides otherwise, only the blocks of that decision will be redone:
+  - D-S9-2 (white tower outside the window): B1, B2, blocks 1, 6, 10, 11 (UJ13-01, -06, -10, -11).
+  - D-S9-3 (number of printouts on the desk): B1, B2, blocks 1, 4, 5, 6, 10 (UJ13-01, -04, -05, -06, -10).
+  - D-T7-3 (empty studio on the TV screens): BT1, BT2, blocks 13, 14, 15 (UJ10-01, -02, -03).
+  - D-T7-4 (no pharmacy cross, no hospital sign) and D-T7-6 (daytime queues): BT3, blocks 16, 17 (UJ10-04, -05).
+  - D-T7-5 (dark blurred room around Karolina) and D-T7-7 (look of Karolina's phone: rose-copper frame, light-blue back, dark screen, no logo): blocks 18, 19 (UJ10-06, -07).
+- Marked "(nie zmienia klatki)" = the decision does not change the image (D-S9-4, D-S9-5, D-S9-6, D-T7-1): blocks 2, 4, 7, 12, 13, 14, 15, 18. Nothing to do for it.
 
 ## Step 6. Rules for every image (they override everything else)
 
@@ -107,7 +113,7 @@ Stop. Write the exact path or URL that failed and the error you got, then wait f
 Large videos may not open through the raw URL; then use the github.com page link; if that fails too, write which file failed and wait (step 8). Not a pattern: any folder `odrzucone/` and older versions of files.
 
 - CURRENT scene 1, Oslo BSL-4 laboratory (cold Oslo look; Vera's face in the hood at about 32 s): https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4)
-- CURRENT scene 2, Nowy Swiat (Karolina's phone: light-blue back in her hand at about 47 s — decision D-T7-7): https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4)
+- CURRENT scene 2, Nowy Swiat (Karolina's phone: rose-copper frame at about 40 s, light-blue back in her hand at about 47 s — decision D-T7-7): https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4)
 - CURRENT T-10 TV news insert (how a TV studio looks in this film; the presenter and the bar are NOT for T-7): https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v8.mp4 (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v8.mp4)
 - All character references (other ages too — use only the files named above): https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/referencje/postacie/
 - All location references: https://github.com/maciejsieracki/Zero/tree/claude/friendly-franklin-mn4e88/media/referencje/miejsca/

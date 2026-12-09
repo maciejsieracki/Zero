@@ -12,7 +12,7 @@ Plik dla zewnętrznego systemu generowania obrazów (czat). Ten plik nic nie gen
 2. Ręcznie: nowy czat → klatki STYL (sek. 1) → blok „WKLEJ NAJPIERW” z obrazami pod nim → bloki z sek. 5 po kolei (B1, B2, bloki 1–12, BT1–BT3, bloki 13–19). Do każdej wiadomości jeden blok i pliki z pola „Dołącz”.
 3. Po każdym obrazie: kontrola wg `media/grafika_brief/INSTRUKCJA_WERYFIKACJI_ZDJEC.md` (procedura) i sek. 2.4 tego briefu; dobry → zapisz pod nazwą z bloku i napisz „dalej”; zły → napisz, co poprawić (tylko to miejsce).
 4. Proporcje: każdy prompt mówi „landscape 16:9 widescreen (target 1920x1080)”; obraz z pasami lub w innych proporcjach odrzuć (B-103, K-14).
-5. **Pomiń** bloki oznaczone **WSTRZYMANE** (UJ13-07, UJ13-09 — decyzja D-S9-1). Bloki **ZALEŻNE OD D-T7-7** (UJ10-06, -07) rób w wariancie domyślnym; po innej decyzji właściciela — poprawka koloru telefonu.
+5. **Pomiń** bloki oznaczone **WSTRZYMANE** (UJ13-07, UJ13-09 — decyzja D-S9-1). Bloki oznaczone **ZALEŻNE OD D-…** rób w wariancie domyślnym z sek. 6: D-S9-2 (B1, B2, UJ13-01, -06, -10, -11), D-S9-3 (B1, B2, UJ13-01, -04, -05, -06, -10), D-T7-3 (BT1, BT2, UJ10-01…03), D-T7-4 i D-T7-6 (BT3, UJ10-04, -05), D-T7-5 i D-T7-7 (UJ10-06, -07). Dopisek „(nie zmienia klatki)” przy D-S9-4, -5, -6 i D-T7-1 — nic nie zmieniaj. Po innej decyzji właściciela poprawia się tylko bloki od niej zależne.
 6. Gotowe pliki: `media/grafika_wyniki/E01_sc9_T7/` (sek. 7).
 
 ## 1. WKLEJ NAJPIERW (instrukcja dla czatu)
@@ -128,14 +128,14 @@ Reply now only with: "Ready. Waiting for block B1."
 - **Układ:** witryna w ciemnej ramie, pusty beżowy fryz bez napisu, drzwi szklane na prawo od witryny (uchwyt przy LEWEJ krawędzi, jeden stopień), szara skrzynka elektryczna, z lewej drewniana płyta i rynna. Drzwi ZAMKNIĘTE.
 
 ### 4.5 Telefon Karoliny (T−7, UJ10-06…07)
-- **Brak referencji miejsca i rekwizytu.** Tło ciemne, nieostre, daleka ciepła lampka (D-T7-5). Telefon wg D-T7-7: ciemny ekran z cienką ramką, tył jasnoniebieski (jak w zaakceptowanej sc. 2, ok. 47 s), bez logo. Wynik UJ10-06 = referencja telefonu dla UJ10-07.
+- **Brak referencji miejsca i rekwizytu.** Tło ciemne, nieostre, daleka ciepła lampka (D-T7-5). Telefon wg D-T7-7: ciemny ekran z cienką ramką, różowo-miedziana rama boczna (sc. 2, ok. 40 s), tył jasnoniebieski (sc. 2, ok. 47 s), bez logo. Wynik UJ10-06 = referencja telefonu dla UJ10-07.
 
 ## 5. Bloki do wklejania po kolei
 Każdy blok jest samodzielny: zawiera styl, format, światło, miejsce, opis postaci i zasady. Nazwa pliku wyniku jest w polu „Plik wyniku”. Ścieżki w „Dołącz” to pliki repozytorium (URL raw: prefiks z `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc9_T7.md`); „wynik bloku …” to obraz zrobiony wcześniej przez czat.
 
 ### Krok 0 — obrazy bazowe sceny 9 (wymagane przez kartę przed klatkami)
 
-#### Blok B1 — sc. 9: pokój Very od strony drzwi, drzwi zamknięte, wolny pas przy oknie (karta sc. 9 sek. 5 pkt 1, A0.3 pkt 2 i 4)
+#### Blok B1 — sc. 9: pokój Very od strony drzwi, drzwi zamknięte, wolny pas przy oknie (karta sc. 9 sek. 5 pkt 1, A0.3 pkt 2 i 4) — **ZALEŻNE OD D-S9-2, D-S9-3**
 
 - **Plik wyniku:** `E01_SC09_BAZA_widok_od_drzwi.png`
 - **Dołącz:** `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg`; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg` (tylko dla zgodności widoku za oknem)
@@ -149,7 +149,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, reflection of a person in the window, second woman, open door, light from a corridor, readable screen, people, plant table next to the desk, extra stacks of paper, second phone
 ```
 
-#### Blok B2 — sc. 9: widok z narożnika przy regale (zastępuje `widok_S`; karta sc. 9 A0.3 pkt 2)
+#### Blok B2 — sc. 9: widok z narożnika przy regale (zastępuje `widok_S`; karta sc. 9 A0.3 pkt 2) — **ZALEŻNE OD D-S9-2, D-S9-3**
 
 - **Plik wyniku:** `E01_SC09_BAZA_widok_z_naroznika.png`
 - **Dołącz:** wynik bloku B1 `E01_SC09_BAZA_widok_od_drzwi.png` (master miejsca); `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_S.jpg` (TYLKO wskazówka kąta kamery — nie kopiować ramy okna, szyby, parapetu ani regału za szybą)
@@ -165,7 +165,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 ### Scena 9 — mieszkanie Very w Oslo, T−8 (UJ13-01…12)
 
-#### Blok 1 — Scena 9, UJ13-01
+#### Blok 1 — Scena 9, UJ13-01 — **ZALEŻNE OD D-S9-2, D-S9-3**
 
 | Pole | Wartość |
 |---|---|
@@ -189,7 +189,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, reflection of a person in the window, second woman, open door, light from a corridor, readable screen, open mouth, standing, phone in hand
 ```
 
-#### Blok 2 — Scena 9, UJ13-02
+#### Blok 2 — Scena 9, UJ13-02 — ZALEŻNE OD D-S9-4, D-S9-6 (nie zmienia klatki)
 
 | Pole | Wartość |
 |---|---|
@@ -237,7 +237,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, reflection of a person in the window, second woman, open door, light from a corridor, readable screen, open mouth, tears, fear, hand at the face
 ```
 
-#### Blok 4 — Scena 9, UJ13-04
+#### Blok 4 — Scena 9, UJ13-04 — **ZALEŻNE OD D-S9-3**; ZALEŻNE OD D-S9-4 (nie zmienia klatki)
 
 | Pole | Wartość |
 |---|---|
@@ -261,7 +261,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, people, hands, readable title, journal name, letters, numbers, logo
 ```
 
-#### Blok 5 — Scena 9, UJ13-05
+#### Blok 5 — Scena 9, UJ13-05 — **ZALEŻNE OD D-S9-3**
 
 | Pole | Wartość |
 |---|---|
@@ -285,7 +285,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, people, hands, fingers, readable text, extra papers
 ```
 
-#### Blok 6 — Scena 9, UJ13-06
+#### Blok 6 — Scena 9, UJ13-06 — **ZALEŻNE OD D-S9-2, D-S9-3**
 
 | Pole | Wartość |
 |---|---|
@@ -309,7 +309,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, reflection of a person in the window, second woman, open door, light from a corridor, readable screen, open mouth, phone in hand, phone at the ear, glowing phone screen
 ```
 
-#### Blok 7 — Scena 9, UJ13-07 — **WSTRZYMANE (wizerunek dziewczynek, decyzja D-S9-1)**
+#### Blok 7 — Scena 9, UJ13-07 — **WSTRZYMANE (wizerunek dziewczynek, D-S9-1)**; ZALEŻNE OD D-S9-4, D-S9-6 (nie zmienia klatki)
 
 | Pole | Wartość |
 |---|---|
@@ -357,7 +357,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, reflection of a person in the window, second woman, open door, light from a corridor, readable screen, open mouth, tears, smile, phone in frame, hand at the face
 ```
 
-#### Blok 9 — Scena 9, UJ13-09 — **WSTRZYMANE (zdjęcie z dziewczynkami na ekranie, decyzja D-S9-1)**
+#### Blok 9 — Scena 9, UJ13-09 — **WSTRZYMANE (wizerunek dziewczynek, D-S9-1)**
 
 | Pole | Wartość |
 |---|---|
@@ -381,7 +381,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, thumb touching the screen, call screen, readable name, icons, second hand, phone lying on the desk
 ```
 
-#### Blok 10 — Scena 9, UJ13-10 — TRYB KLATEK (start + koniec)
+#### Blok 10 — Scena 9, UJ13-10 — TRYB KLATEK (start + koniec) — **ZALEŻNE OD D-S9-2, D-S9-3**
 
 | Pole | Wartość |
 |---|---|
@@ -415,7 +415,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, reflection of a person in the window, second woman, open door, light from a corridor, readable screen, phone screen up, person behind the curtain, person passing through furniture, open window, chair missing
 ```
 
-#### Blok 11 — Scena 9, UJ13-11
+#### Blok 11 — Scena 9, UJ13-11 — **ZALEŻNE OD D-S9-2**
 
 | Pole | Wartość |
 |---|---|
@@ -439,7 +439,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, people, reflection of a face, silhouette in the glass, neon signs, letters, rain
 ```
 
-#### Blok 12 — Scena 9, UJ13-12
+#### Blok 12 — Scena 9, UJ13-12 — ZALEŻNE OD D-S9-5 (nie zmienia klatki)
 
 | Pole | Wartość |
 |---|---|
@@ -465,7 +465,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 ### Krok 0 T−7 — obrazy bazowe wstawki (karta T−7 sek. 5)
 
-#### Blok BT1 — T−7: studio stacji 2 (wariant ciemnoczerwono-grafitowy; karta T−7 sek. 5 pkt 1)
+#### Blok BT1 — T−7: studio stacji 2 (wariant ciemnoczerwono-grafitowy; karta T−7 sek. 5 pkt 1) — **ZALEŻNE OD D-T7-3**
 
 - **Plik wyniku:** `E01_T07_BAZA_stacja2.png`
 - **Dołącz:** `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_N.jpg`
@@ -479,7 +479,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, people, presenter, text on the video wall, map, flag, logo, lower-third bar, ticker
 ```
 
-#### Blok BT2 — T−7: studio stacji 3 (wariant ciemnoszaro-biały; karta T−7 sek. 5 pkt 1)
+#### Blok BT2 — T−7: studio stacji 3 (wariant ciemnoszaro-biały; karta T−7 sek. 5 pkt 1) — **ZALEŻNE OD D-T7-3**
 
 - **Plik wyniku:** `E01_T07_BAZA_stacja3.png`
 - **Dołącz:** `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_W.jpg`
@@ -493,7 +493,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, people, presenter, text on the video wall, map, flag, logo, lower-third bar, ticker
 ```
 
-#### Blok BT3 — T−7: apteka z pustym stojakiem za szybą (karta T−7 sek. 5 pkt 2)
+#### Blok BT3 — T−7: apteka z pustym stojakiem za szybą (karta T−7 sek. 5 pkt 2) — **ZALEŻNE OD D-T7-4, D-T7-6**
 
 - **Plik wyniku:** `E01_T07_BAZA_apteka_stojak.png`
 - **Dołącz:** `media/referencje/miejsca/M12_APTEKA_KOLEJKA_glowny.jpg`
@@ -509,7 +509,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 ### Wstawka T−7 — ekrany, kolejki, telefon Karoliny (UJ10-01…07)
 
-#### Blok 13 — Wstawka T−7, UJ10-01
+#### Blok 13 — Wstawka T−7, UJ10-01 — **ZALEŻNE OD D-T7-3**; ZALEŻNE OD D-T7-1 (nie zmienia klatki)
 
 | Pole | Wartość |
 |---|---|
@@ -533,7 +533,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, presenter, person, silhouette, lower-third bar, ticker, channel logo, map, flag
 ```
 
-#### Blok 14 — Wstawka T−7, UJ10-02
+#### Blok 14 — Wstawka T−7, UJ10-02 — **ZALEŻNE OD D-T7-3**; ZALEŻNE OD D-T7-1 (nie zmienia klatki)
 
 | Pole | Wartość |
 |---|---|
@@ -557,7 +557,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, presenter, person, room, viewers, lower-third bar, ticker, channel logo, brand logo on the TV, map, flag
 ```
 
-#### Blok 15 — Wstawka T−7, UJ10-03
+#### Blok 15 — Wstawka T−7, UJ10-03 — **ZALEŻNE OD D-T7-3**; ZALEŻNE OD D-T7-1 (nie zmienia klatki)
 
 | Pole | Wartość |
 |---|---|
@@ -581,7 +581,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, presenter, person, lower-third bar, ticker, English text, channel logo, map, flag
 ```
 
-#### Blok 16 — Wstawka T−7, UJ10-04
+#### Blok 16 — Wstawka T−7, UJ10-04 — **ZALEŻNE OD D-T7-4, D-T7-6**
 
 | Pole | Wartość |
 |---|---|
@@ -605,7 +605,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open door, people entering, people on the steps, ambulance, cars, face masks, hospital sign, red cross, olive jacket, yellow sweater, person near the camera, low wall in the foreground
 ```
 
-#### Blok 17 — Wstawka T−7, UJ10-05
+#### Blok 17 — Wstawka T−7, UJ10-05 — **ZALEŻNE OD D-T7-4, D-T7-6**
 
 | Pole | Wartość |
 |---|---|
@@ -629,7 +629,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open door, people entering, masks on the stand, boxes, pharmacy sign, green cross, letters on the frieze, face masks, olive jacket, yellow sweater, person near the camera
 ```
 
-#### Blok 18 — Wstawka T−7, UJ10-06 — **ZALEŻNE OD D-T7-7 (wygląd telefonu)**
+#### Blok 18 — Wstawka T−7, UJ10-06 — **ZALEŻNE OD D-T7-5, D-T7-7**; ZALEŻNE OD D-T7-1 (nie zmienia klatki)
 
 | Pole | Wartość |
 |---|---|
@@ -645,7 +645,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 Prompt — klatka startowa:
 ```text
-STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, no photographic look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame, no black bars, no borders, no panel frames, no speech bubbles. TIME AND LIGHT: present day, evening (18:23): dark surroundings; the only strong light is the glow of the phone screen; far in the blurred background a small warm lamp. KAROLINA'S PHONE (the same phone in every image): a plain smartphone without any logo, dark screen with a thin bezel, light-blue back (as in scene 2 of the series), slim, no stickers. SHOT (START FRAME): detail straight from above, perpendicular to the screen: the phone lies SCREEN UP, upright (portrait), in the middle of a dark matte surface, taking about 70% of the frame height; no other objects. The screen is ON: a simple chat layout WITHOUT any letters: at the top an empty status bar and an empty name bar, on the left ONE grey received-message bubble about one third of the screen high, EMPTY (no letters, no emoji), below it an empty text-field bar; no keyboard, no notifications. RULES: NO people, no hands, no shadows of people, no reflection of a person in any glass or screen. No text, letters, numbers, logos, watermarks or captions anywhere. Sides are FRAME-left / FRAME-right. Static camera, no motion blur.
+STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, no photographic look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame, no black bars, no borders, no panel frames, no speech bubbles. TIME AND LIGHT: present day, evening (18:23): dark surroundings; the only strong light is the glow of the phone screen; far in the blurred background a small warm lamp. KAROLINA'S PHONE (the same phone in every image): a plain smartphone without any logo, dark screen with a thin bezel, rose-copper (pinkish-copper) metal frame around the edges, light-blue back (as in scene 2 of the series), slim, no stickers. SHOT (START FRAME): detail straight from above, perpendicular to the screen: the phone lies SCREEN UP, upright (portrait), in the middle of a dark matte surface, taking about 70% of the frame height; no other objects. The screen is ON: a simple chat layout WITHOUT any letters: at the top an empty status bar and an empty name bar, on the left ONE grey received-message bubble about one third of the screen high, EMPTY (no letters, no emoji), below it an empty text-field bar; no keyboard, no notifications. RULES: NO people, no hands, no shadows of people, no reflection of a person in any glass or screen. No text, letters, numbers, logos, watermarks or captions anywhere. Sides are FRAME-left / FRAME-right. Static camera, no motion blur.
 ```
 
 Negative prompt:
@@ -653,7 +653,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, hands, fingers, letters, numbers, clock, emoji, keyboard, notifications, logo, brand, case with pattern
 ```
 
-#### Blok 19 — Wstawka T−7, UJ10-07 — **ZALEŻNE OD D-T7-7 (wygląd telefonu)**
+#### Blok 19 — Wstawka T−7, UJ10-07 — **ZALEŻNE OD D-T7-5, D-T7-7**
 
 | Pole | Wartość |
 |---|---|
@@ -669,7 +669,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 Prompt — klatka startowa:
 ```text
-STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, no photographic look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame, no black bars, no borders, no panel frames, no speech bubbles. TIME AND LIGHT: present day, evening (18:23): dark surroundings; the only strong light is the glow of the phone screen; far in the blurred background a small warm lamp. KAROLINA'S PHONE (the same phone in every image): a plain smartphone without any logo, dark screen with a thin bezel, light-blue back (as in scene 2 of the series), slim, no stickers. HANDS: Karolina, 19 (skin and sleeves as in the attached Karolina images): fair skin, slim fingers, short natural nails without polish, no rings, no bracelets; at the bottom edge of the frame the rolled-up sleeves of her olive-green shirt-jacket. Her face and hair are NOT in the frame. SHOT (START FRAME): close shot of two hands from the side and slightly from below (from Karolina's front-right): the phone held upright in BOTH hands at lap height; its screen is turned away from the camera at a steep angle so that only its bright glow on the thumbs and fingers is visible, NOT its content; the LEFT hand holds the left side and back of the phone, the RIGHT hand the right side; both thumbs raised just above the lower part of the screen. Focus on the thumbs; the background dark and blurred with one distant warm lamp. RULES: EXACTLY ONE person, only her two hands visible, ten fingers in total, no third hand; no face, no hair in the frame. No text, letters, numbers, logos or captions anywhere; the screen content is not visible. Nobody bows. Sides are FRAME-left / FRAME-right. Static camera, no motion blur.
+STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, no photographic look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame, no black bars, no borders, no panel frames, no speech bubbles. TIME AND LIGHT: present day, evening (18:23): dark surroundings; the only strong light is the glow of the phone screen; far in the blurred background a small warm lamp. KAROLINA'S PHONE (the same phone in every image): a plain smartphone without any logo, dark screen with a thin bezel, rose-copper (pinkish-copper) metal frame around the edges, light-blue back (as in scene 2 of the series), slim, no stickers. HANDS: Karolina, 19 (skin and sleeves as in the attached Karolina images): fair skin, slim fingers, short natural nails without polish, no rings, no bracelets; at the bottom edge of the frame the rolled-up sleeves of her olive-green shirt-jacket. Her face and hair are NOT in the frame. SHOT (START FRAME): close shot of two hands from the side and slightly from below (from Karolina's front-right): the phone held upright in BOTH hands at lap height; its screen is turned away from the camera at a steep angle so that only its bright glow on the thumbs and fingers is visible, NOT its content; the LEFT hand holds the left side and back of the phone, the RIGHT hand the right side; both thumbs raised just above the lower part of the screen. Focus on the thumbs; the background dark and blurred with one distant warm lamp. RULES: EXACTLY ONE person, only her two hands visible, ten fingers in total, no third hand; no face, no hair in the frame. No text, letters, numbers, logos or captions anywhere; the screen content is not visible. Nobody bows. Sides are FRAME-left / FRAME-right. Static camera, no motion blur.
 ```
 
 Negative prompt:
@@ -679,22 +679,22 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 ## 6. Otwarte decyzje wpływające na obraz (z wariantem domyślnym użytym w promptach)
 
-Lista zależności jest ta sama w kartach (A0.3), w analizie (sek. 6) i w nagłówkach bloków.
+Ta sama lista zależności jest w nagłówkach bloków, w A0.3 obu kart i w analizie (sek. 6). Dopisek „(nie zmienia klatki)” w nagłówku = decyzja dotyczy montażu lub dźwięku, klatka bez zmian.
 
 | Nr | Decyzja | Co mówią źródła | Wariant domyślny w promptach | Ujęcia (bloki) |
 |---|---|---|---|---|
 | D-S9-1 | **Wizerunek dwóch dziewczynek na zdjęciu profilowym** | brak referencji; wygląd i wiek BRAK DANYCH (LK-05); zgoda na wizerunek dzieci otwarta (`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1) | **WSTRZYMANE** | UJ13-07 (blok 7), UJ13-09 (blok 9) |
-| D-S9-2 | Biała wieża za oknem | jest na wszystkich M17; plan 3G: bez rozpoznawalnych budynków (karta sek. 5 pkt 3) | zostaje (fikcyjna, ciągłość z referencjami) | wszystkie z oknem: B1, B2, UJ13-01, -06, -10, -11 |
+| D-S9-2 | Biała wieża za oknem | jest na wszystkich M17; plan 3G: bez rozpoznawalnych budynków (karta sek. 5 pkt 3) | zostaje (fikcyjna, ciągłość z referencjami) | B1, B2, UJ13-01, -06, -10, -11 |
 | D-S9-3 | Liczba wydruków na biurku | ECHO-182 wymaga liczby; karta: „np. exactly three printouts” | 3 stosy + 1 zszyty wydruk + 1 plik B + 1 telefon (z `widok_W`) | B1, B2, UJ13-01, -04, -05, -06, -10 |
-| D-S9-4 | Język nakładek TE01–TE04 (Q-04) | tekst zawsze w montażu | nie wpływa na klatki (miejsca na tekst puste) | UJ13-02, -04, -07 |
-| D-S9-5 | KP1 (opcjonalna kwestia, Q-02) | nie kanon | bez mowy | UJ13-12 |
-| D-S9-6 | UJ13-02 / UJ13-07 wideo czy stopklatka | karta sek. 6 | klatka i tak potrzebna | UJ13-02, -07 |
-| D-T7-1 | Wariant A/B (stopklatki ekranów i telefonu) | karta D1 | klatka i tak potrzebna | UJ10-01…03, -06 |
-| D-T7-3 | Puste studio na ekranach | karta D3 | puste studio | UJ10-01…03, BT1, BT2 |
-| D-T7-4 | Krzyż apteczny / znak szpitala bez tekstu | karta D4 | bez symboli | UJ10-04, -05, BT3 |
+| D-S9-4 | Język nakładek TE01–TE04 (Q-04) | tekst zawsze w montażu | nie zmienia klatki (miejsca na tekst puste) | UJ13-02, -04, -07 |
+| D-S9-5 | KP1 (opcjonalna kwestia, Q-02) | nie kanon | bez mowy (nie zmienia klatki) | UJ13-12 |
+| D-S9-6 | UJ13-02 / UJ13-07 wideo czy stopklatka | karta sek. 6 | klatka i tak potrzebna (nie zmienia klatki) | UJ13-02, -07 |
+| D-T7-1 | Wariant A/B (stopklatki ekranów i telefonu) | karta D1 | klatka i tak potrzebna (nie zmienia klatki) | UJ10-01…03, -06 |
+| D-T7-3 | Puste studio na ekranach | karta D3 | puste studio | BT1, BT2, UJ10-01…03 |
+| D-T7-4 | Krzyż apteczny / znak szpitala bez tekstu | karta D4 | bez symboli | BT3, UJ10-04, -05 |
 | D-T7-5 | Gdzie jest Karolina o 18:23 | scenariusz milczy (karta D5) | ciemne nieostre tło, daleka ciepła lampka | UJ10-06, -07 |
-| D-T7-6 | Pora dnia kolejek | karta D6 | dzień jak na M11/M12 | UJ10-04, -05 |
-| D-T7-7 | **Wygląd telefonu Karoliny** | karta T−7 sek. 2: czarny bez etui; T−5/sc. 14: ciemne etui; film sc. 2: tył jasnoniebieski (ok. 47 s) | jak w filmie sc. 2 (ECHO-111) | UJ10-06 (blok 18), UJ10-07 (blok 19) |
+| D-T7-6 | Pora dnia kolejek | karta D6 | dzień jak na M11/M12 | BT3, UJ10-04, -05 |
+| D-T7-7 | **Wygląd telefonu Karoliny** | karta T−7 sek. 2: czarny bez etui; T−5/sc. 14: ciemne etui; film sc. 2: rama różowo-miedziana (ok. 40 s), tył jasnoniebieski (ok. 47 s) | jak w filmie sc. 2 (ECHO-111): ciemny ekran, różowo-miedziana rama, jasnoniebieski tył, bez logo | UJ10-06 (blok 18), UJ10-07 (blok 19) |
 | D-T7-8 | Napis „T−7” na ekranie | nagłówek wstawki; w filmie T−10 napisu T−N nie widać | montaż — nie wpływa na klatki | — |
 
 ## 7. Nazwy plików i co odesłać
@@ -702,7 +702,7 @@ Lista zależności jest ta sama w kartach (A0.3), w analizie (sek. 6) i w nagł�
 - **Wzór:** `E01_SC09_<ujęcie>_<start|koniec>.png` dla sceny 9 (np. `E01_SC09_UJ13-01_start.png`, `E01_SC09_UJ13-10_koniec.png`); `E01_T07_<ujęcie>_start.png` dla wstawki (np. `E01_T07_UJ10-01_start.png`). Obrazy bazowe: `E01_SC09_BAZA_widok_od_drzwi.png`, `E01_SC09_BAZA_widok_z_naroznika.png`, `E01_T07_BAZA_stacja2.png`, `E01_T07_BAZA_stacja3.png`, `E01_T07_BAZA_apteka_stojak.png`.
 - Numer sceny w nazwie = numer w filmie (09); wstawka = `T07`; oznaczenie ujęcia = dawne (`UJ13-…`, `UJ10-…`), bo tak działają karty i montaż.
 - **Format:** PNG, 16:9, bez pasów i ramek.
-- **Gdzie:** `media/grafika_wyniki/E01_sc9_T7/`. Razem: 5 bazowych + 19 startowych + 1 końcowa = 25, minus wstrzymane (UJ13-07, UJ13-09). Do listy: nazwa → uwaga czatu → uwaga weryfikatora. Pliki idą do wewnętrznej kontroli (ECHO-215, ECHO-216); uwagi do `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md` (ECHO-217).
+- **Gdzie:** `media/grafika_wyniki/E01_sc9_T7/` (folderu jeszcze nie ma — powstanie przy pierwszym wgraniu pliku; link w instrukcji prowadzi do folderu nadrzędnego `media/grafika_wyniki/`). Razem: 5 bazowych + 19 startowych + 1 końcowa = 25, minus wstrzymane (UJ13-07, UJ13-09). Do listy: nazwa → uwaga czatu → uwaga weryfikatora. Pliki idą do wewnętrznej kontroli (ECHO-215, ECHO-216); uwagi do `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md` (ECHO-217).
 
 ## 8. Źródła tego briefu
 

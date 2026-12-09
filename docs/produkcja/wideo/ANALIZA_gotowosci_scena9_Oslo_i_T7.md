@@ -59,7 +59,7 @@ Obowiązujące karty: `docs/produkcja/wideo/KARTY_UJEC_scena8.md` (scena 9 w fil
 | Czytelny tekst (laptop, wydruk, telefon, ekrany TV, szyby, fryz) | B-060, B-062, B-187; K-13, K-29, K-35 | wszystkie | w obrazie zero liter; wszystkie teksty w montażu |
 | Wygląd Very w sc. 1 | B-004; K-01 | sc. 9 | W sc. 1 Vera jest w kombinezonie BSL-4; twarz widać ok. 32 s filmu sc. 1 (w kapturze). Porównanie twarzy: `VERA_dzis64_*` + ten moment; stroju ze sc. 1 nie przenosimy |
 | Referencje innego wieku | B-180, ocena r2 N1 | sc. 9, T−7 | nie używać `VERA_P1_24`, `VERA_P2_35`, `VERA_P3_49`, `VERA_P4_52`, `AGA_P3_19` (19 lat — myląca przy dłoniach Karoliny), STYL tylko styl |
-| Telefon Karoliny — wygląd sprzeczny między dokumentami a filmem | B-030, B-184; K-08 | UJ10-06, -07 | karta T−7 sek. 2: „bez etui, czarny” (PROPOZYCJA); A0.2 i karty T−5/sc. 14: „to samo / ciemne etui”; **film sc. 2 (zaakceptowany): w dłoni jasnoniebieski tył (ok. 47 s), na murku ciemny front z jasną ramką (ok. 40 s)** → D-T7-7 |
+| Telefon Karoliny — wygląd sprzeczny między dokumentami a filmem | B-030, B-184; K-08 | UJ10-06, -07 | karta T−7 sek. 2: „bez etui, czarny” (PROPOZYCJA); A0.2 i karty T−5/sc. 14: „to samo / ciemne etui”; **film sc. 2 (zaakceptowany): w dłoni jasnoniebieski tył (ok. 47 s), na murku ciemny front, rama różowo-miedziana (ok. 40 s)** → D-T7-7 |
 | Statyści jak bohaterowie | B-009; K-04, K-24 | UJ10-04, -05 | nikt w oliwkowej kurtce, nikt w żółtym swetrze z naszywką |
 | Statyści mówią / maseczki | B-113; Q-07 A | UJ10-04, -05 | usta zamknięte; bez maseczek |
 | Plan ten sam trzy razy | B-096, B-104; K-16 | UJ10-01…03 | 01 pełny ekran `widok_N`, 02 odbiornik pod kątem, 03 `widok_W` w innej barwie |
@@ -81,20 +81,22 @@ Obowiązujące karty: `docs/produkcja/wideo/KARTY_UJEC_scena8.md` (scena 9 w fil
 
 ## 6. Otwarte decyzje (DO DECYZJI, z wariantem domyślnym użytym w briefie)
 
+Ta sama lista zależności jest w nagłówkach bloków briefu, w A0.3 obu kart i w briefie (sek. 6).
+
 | Nr | Decyzja | Wariant domyślny | Ujęcia zależne |
 |---|---|---|---|
 | D-S9-1 | Wizerunek dwóch dziewczynek na zdjęciu (brak referencji, zgoda na wizerunek dzieci) | **WSTRZYMANE** do decyzji; alternatywa: stopklatka w montażu | UJ13-07, UJ13-09 |
-| D-S9-2 | Biała podświetlona wieża za oknem (jest na wszystkich M17; plan 3G: bez rozpoznawalnych budynków) | zostaje (ciągłość z referencjami, fikcyjna wieża) | B1, B2, UJ13-01, -06, -10, -11 (wszędzie, gdzie okno w kadrze) |
+| D-S9-2 | Biała podświetlona wieża za oknem (jest na wszystkich M17; plan 3G: bez rozpoznawalnych budynków) | zostaje (ciągłość z referencjami, fikcyjna wieża) | B1, B2, UJ13-01, -06, -10, -11 |
 | D-S9-3 | Liczba wydruków na biurku | z `widok_W`: 3 stosy (lewy, stos A przy laptopie, prawy za lampką) + 1 zszyty wydruk na stosie A + 1 płaski plik B + 1 telefon; innych luźnych kartek brak | B1, B2, UJ13-01, -04, -05, -06, -10 |
-| D-S9-4 | Język nakładek TE01–TE04 (Q-04) | montaż; nie wpływa na klatki | UJ13-02, -04, -07 |
-| D-S9-5 | KP1 (opcjonalna kwestia, Q-02) | bez mowy (wariant A) | UJ13-12 |
-| D-S9-6 | UJ13-02 / UJ13-07 jako wideo czy stopklatka | klatka startowa i tak potrzebna | UJ13-02, -07 |
-| D-T7-1 | Wariant A/B (stopklatki ekranów i telefonu) | klatki startowe i tak potrzebne | UJ10-01…03, -06 |
-| D-T7-3 | Puste studio na ekranach (bez prezenterki) | puste studio | UJ10-01…03 |
-| D-T7-4 | Symbol szpitala / zielony krzyż apteki (bez tekstu) | bez symboli (jak referencje) | UJ10-04, -05 |
+| D-S9-4 | Język nakładek TE01–TE04 (Q-04) | montaż (nie zmienia klatki) | UJ13-02, -04, -07 |
+| D-S9-5 | KP1 (opcjonalna kwestia, Q-02) | bez mowy, wariant A (nie zmienia klatki) | UJ13-12 |
+| D-S9-6 | UJ13-02 / UJ13-07 jako wideo czy stopklatka | klatka startowa i tak potrzebna (nie zmienia klatki) | UJ13-02, -07 |
+| D-T7-1 | Wariant A/B (stopklatki ekranów i telefonu) | klatki startowe i tak potrzebne (nie zmienia klatki) | UJ10-01…03, -06 |
+| D-T7-3 | Puste studio na ekranach (bez prezenterki) | puste studio | BT1, BT2, UJ10-01…03 |
+| D-T7-4 | Symbol szpitala / zielony krzyż apteki (bez tekstu) | bez symboli (jak referencje) | BT3, UJ10-04, -05 |
 | D-T7-5 | Gdzie jest Karolina o 18:23 | tło nieostre, ciemne, ciepła odległa lampka | UJ10-06, -07 |
-| D-T7-6 | Pora dnia kolejek | dzień (jak referencje M11, M12) | UJ10-04, -05 |
-| D-T7-7 | **Wygląd telefonu Karoliny** (karta: czarny bez etui; karty T−5/sc. 14: ciemne etui; film sc. 2: jasnoniebieski tył) | **jak w zaakceptowanym filmie sc. 2** (ECHO-111: film = prawda): ciemny front z cienką ramką, tył jasnoniebieski, bez logo; ten sam w T−5 i sc. 12, 14 | UJ10-06, -07 |
+| D-T7-6 | Pora dnia kolejek | dzień (jak referencje M11, M12) | BT3, UJ10-04, -05 |
+| D-T7-7 | **Wygląd telefonu Karoliny** (karta: czarny bez etui; karty T−5/sc. 14: ciemne etui; film sc. 2: różowo-miedziana rama, jasnoniebieski tył) | **jak w zaakceptowanym filmie sc. 2** (ECHO-111: film = prawda): ciemny ekran z cienką ramką, rama boczna różowo-miedziana (ok. 40 s), tył jasnoniebieski (ok. 47 s), bez logo; ten sam w T−5 i sc. 12, 14 | UJ10-06, -07 |
 | D-T7-8 | Napis „T−7” na ekranie (scenariusz: nagłówek wstawki; w filmie T−10 napisu T−N nie widać) | montaż — nie wpływa na klatki | — |
 
 Pozostałe pytania z planów (sc. 9: Q-01, Q-03, Q-05, Q-07; T−7: D2, Q-01, Q-04…Q-06, Q-08…Q-11) — bez zmian, nie wpływają na klatki.

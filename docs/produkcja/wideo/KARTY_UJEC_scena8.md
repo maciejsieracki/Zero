@@ -5,7 +5,7 @@ sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przec
 
 Podstawa: plan `docs/produkcja/ujecia/UJ13_scena8.md` (sek. 2, 3A–3G, 4, 5, 6, 7 — kolejność, akcje, czasy), rejestr błędów
 `INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (§0, §3, §9, §11, §12, §14 i dodatki ECHO-103 do S2-L v3), wzór
-`KARTY_UJEC_P1.md`. Referencje obejrzane na planszach `/tmp/claude-0/plansze/UJ13_scena8_*.jpg`:
+`KARTY_UJEC_P1.md`. Referencje obejrzane (zestawione na roboczych planszach poza repo):
 `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_{glowny,widok_N,widok_E,widok_S,widok_W}.jpg`,
 `media/referencje/postacie/VERA_dzis64_*.jpg`, `AGA_dzis34_glowny.jpg`.
 **Audio:** sekwencja nie ma żadnej kwestii (plan sek. 2.3). W `docs/produkcja/audio/E01_czasy_realne.json` nie ma ani jednej
@@ -89,9 +89,13 @@ i tym momentem; strój wyłącznie z `VERA_dzis64_*`. Nie używać referencji Ve
 odbicia postaci w szybie i w ekranie [B-012]; bez ukłonu (ogólnie, scena nie ma powitań) [ECHO-190]; 16:9 bez pasów [B-103,
 K-14]; strony w układzie kadru [K-27]; kamera statyczna (karty sek. 4).
 
-**8. Decyzje otwarte wpływające na klatki.** D-S9-1 — wizerunek dwóch dziewczynek: **UJ13-07 i UJ13-09 WSTRZYMANE** (brak
-referencji, LK-05; `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1). D-S9-2 — wieża za oknem: domyślnie zostaje (sek. 5 pkt 3;
-w poleceniach bez „no recognisable landmarks”). D-S9-3 — liczby rekwizytów (pkt 4).
+**8. Decyzje otwarte i zależne ujęcia** (ta sama lista w nagłówkach bloków briefu, w briefie sek. 6 i w analizie sek. 6):
+- D-S9-1 — wizerunek dwóch dziewczynek: **UJ13-07, UJ13-09 WSTRZYMANE** (brak referencji, LK-05;
+  `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1).
+- D-S9-2 — wieża za oknem, domyślnie zostaje (sek. 5 pkt 3; bez „no recognisable landmarks”): B1, B2, UJ13-01, -06, -10, -11.
+- D-S9-3 — liczby rekwizytów (pkt 4): B1, B2, UJ13-01, -04, -05, -06, -10.
+- Nie zmieniają klatki: D-S9-4 (język nakładek) — UJ13-02, -04, -07; D-S9-5 (KP1) — UJ13-12; D-S9-6 (wideo czy stopklatka) —
+  UJ13-02, -07.
 
 **9. Klatki do zrobienia.** 12 ujęć = 12 klatek startowych (UJ13-01…12) + klatka końcowa UJ13-10 (tryb klatek) + bazowe B1, B2.
 

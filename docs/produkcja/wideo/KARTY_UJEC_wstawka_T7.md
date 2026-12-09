@@ -8,8 +8,8 @@ Podstawa: plan `docs/produkcja/ujecia/UJ10_wstawka_t7.md` (sek. 2, 3A–3G, 4, 5
 wzór `KARTY_UJEC_P1.md`. **Audio:** w `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md` NIE MA sekcji
 „## UJ10_wstawka_t7”, a w `docs/produkcja/audio/E01_czasy_realne.json` nie ma żadnego wpisu „WSTAWKA MEDIALNA T-7”
 (są tylko T-10, T-5, T-1) — zgodnie z planem (SCEN L588–L603: nikt nie mówi). W całej sekwencji **nie ma okien ust**.
-Referencje obejrzane na planszach `/tmp/claude-0/plansze/UJ10_wstawka_t7_M11_szpital.jpg`, `…_M12_apteka.jpg`,
-`…_M08_ekrany.jpg`, `…_M16_pokoj.jpg`, `…_KAROLINA.jpg` oraz wycinkach drzwi `…_M11N_drzwi.jpg`, `…_M12_drzwi.jpg`.
+Referencje obejrzane (zestawione na roboczych planszach poza repo): `media/referencje/miejsca/M11_*`, `M12_*`, `M08_*`, `M16_*`,
+`media/referencje/postacie/KAROLINA_19_*` oraz wycinki drzwi z `M11…widok_N` i `M12…glowny`.
 Ten plik niczego nie generuje i nic nie kosztuje.
 
 ## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
@@ -53,8 +53,9 @@ montażu, klatek nie dotyczy. „WHO” na pasku literowo; zapis fonetyczny tylk
 **2. Telefon Karoliny — sprzeczność źródeł (DO DECYZJI D-T7-7) [B-030, B-184; K-08, K-26].** Sek. 2 tej karty: „czarny
 smartfon bez etui” (PROPOZYCJA); A0.2 i karty T−5 / sc. 14: „to samo / ciemne etui”; A06 RW-05a: jeden telefon we wszystkich
 scenach. Zaakceptowany film sceny 2 (`media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4`):
-w dłoni telefon z **jasnoniebieskim tyłem** (ok. 47 s), na murku ciemny front z jasną ramką (ok. 40 s). Wariant domyślny wg
-zasady „film = prawda” (ECHO-111): ciemny ekran z cienką ramką, tył jasnoniebieski, bez logo; ten sam w T−5 i sc. 12, 14.
+w dłoni telefon z **jasnoniebieskim tyłem** (ok. 47 s), na murku ciemny front z **różowo-miedzianą ramą** (ok. 40 s). Wariant
+domyślny wg zasady „film = prawda” (ECHO-111): ciemny ekran z cienką ramką, różowo-miedziana rama boczna, tył jasnoniebieski,
+bez logo; ten sam w T−5 i sc. 12, 14.
 Zastępuje opis z sek. 2 do czasu decyzji.
 
 **3. Liczba osób — „whole frame” [B-006, B-007; K-03; ocena briefu sc. 7–8 r1 U3].** UJ10-01…03: zero osób (w studiu i przed
@@ -76,6 +77,14 @@ maseczek (Q-07 A); nikt w oliwkowej kurtce ani w żółtym swetrze z naszywką [
 **7. Klatki do zrobienia.** 7 ujęć = 7 klatek startowych (UJ10-01…07), trybu klatek brak; obrazy bazowe: stacja 2 (z
 `M08_…_widok_N`), stacja 3 (z `M08_…_widok_W`), apteka ze stojakiem (z `M12_…_glowny`) — sek. 5 pkt 1–2. Pierwsza klatka
 UJ10-06 pełni rolę referencji telefonu (sek. 5 pkt 4) dla UJ10-07.
+
+**8. Decyzje otwarte i zależne ujęcia** (ta sama lista w nagłówkach bloków briefu, w briefie sek. 6 i w analizie sek. 6):
+- D-T7-3 — puste studio na ekranach: BT1, BT2, UJ10-01…03.
+- D-T7-4 — bez krzyża aptecznego i znaku szpitala: BT3, UJ10-04, -05.
+- D-T7-5 — otoczenie Karoliny o 18:23 (ciemne nieostre tło, daleka ciepła lampka): UJ10-06, -07.
+- D-T7-6 — pora dnia kolejek (dzień jak M11/M12): BT3, UJ10-04, -05.
+- D-T7-7 — wygląd telefonu (pkt 2): UJ10-06, -07.
+- Nie zmieniają klatki: D-T7-1 (wariant A/B) — UJ10-01…03, -06; D-T7-8 (napis „T−7”, montaż) — żadne.
 
 ## 0. Co zmieniam względem planu UJ10 (i dlaczego — z rejestru błędów)
 
