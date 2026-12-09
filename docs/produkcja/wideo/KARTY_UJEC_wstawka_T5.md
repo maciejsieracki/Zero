@@ -51,7 +51,7 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z ni
    - Osie: UJ14-01 i UJ14-04 z kierunku `glowny` (z przodu z lewej), Epidemiolog w 3/4, patrzy w prawo kadru na kamerę 1; UJ14-02 i UJ14-03 z osi kamery 1 (`widok_N`), en face, mówi do obiektywu (decyzja T5-D3). Studio nie ma drzwi w żadnym widoku [ECHO-138/142 bez zastosowania w kadrze].
    - Pokój Karoliny (M16, decyzja T5-D4): wszystkie widoki M16 mają na pierwszym planie otwarte drzwi albo framugę — w klatkach z tej wstawki kamera stoi W POKOJU, pierwszy plan wolny, drzwi zamknięte i za kamerą; framuga i skrzydło drzwi tylko w negative [G-05; ECHO-138/142]. Karolina siedzi na brzegu łóżka, profil w lewo kadru (UJ14-06/07); w UJ14-05 tylko jej dłoń.
    - **Ręka z telefonem i geometria UJ14-06/07 [F1 r2; B-030, K-26; G-13].** Karta sprzed zmian łączyła trzy rzeczy, które się wykluczają: twarz w LEWO kadru, telefon przy PRAWYM uchu „bliższym kamery” i kamerę „z jej prawej strony” (przy profilu w lewo kamera widzi lewe ucho). Wybrana geometria: profil w lewo kadru wg istniejącej referencji `KAROLINA_19_profil_lewo.jpg` (ściana, w którą patrzy, zostaje po lewej — jak w sek. 1), kamera z jej LEWEJ strony, telefon w **LEWEJ** dłoni przy **LEWYM** uchu (bliższym kamery, więc tył i rama telefonu są widoczne), po poczcie głosowej opuszczony na lewe udo. Dla ciągłości ręki ta sama LEWA dłoń trzyma telefon już w UJ14-05 (insert) — telefon nie zmienia ręki między ujęciami; to też ciągłość ze sceną 12, gdzie od UJ16-13 telefon jest w lewej dłoni (prawa trzyma widelec). Zmiana ręki to szczegół wykonania, nie akcji: akcja (czyta, wybiera numer, czeka, odkłada, patrzy w ścianę) bez zmian. Poprawione wiersze sek. 0, 1, 2, 3, 4 (UJ14-05, UJ14-06/07), 5 i 7 mają dopisek [F1 r2].
-   - **Wyposażenie pokoju w kadrze [N2 r2; V-42].** M16 ma zielony fotel i czarne krzesło obrotowe przy biurku — oba wolne. Zostają w tle jako wyposażenie pokoju Karoliny (karta sek. 1 je wymienia), nieostre; to NIE narusza V-42 — tamta uwaga dotyczy wolnych stanowisk sugerujących brakujące osoby w scenie z wieloma ludźmi; tu Karolina jest w pokoju sama (scenariusz) i wolny fotel nie sugeruje nikogo. Prompty bloków 19–20 mówią to wprost („furniture of her own room and stand free”).
+   - **Wyposażenie pokoju w kadrze [N2 r2; V-42].** M16 ma zielony fotel i czarne krzesło obrotowe przy biurku — oba wolne. Zostają w tle jako wyposażenie pokoju Karoliny (karta sek. 1 je wymienia), nieostre; to NIE narusza V-42 — tamta uwaga dotyczy wolnych stanowisk sugerujących brakujące osoby w scenie z wieloma ludźmi; tu Karolina jest w pokoju sama (scenariusz) i wolny fotel nie sugeruje nikogo. Wyjątek dotyczy wyłącznie kanonu lokacji M16 (stałe wyposażenie pokoju Karoliny z referencji) i nie rozszerza się na inne miejsca ani dodatkowe siedziska [N6 r3]. Prompty bloków 19–20 mówią to wprost („furniture of her own room and stand free”).
 
 **3. Ciągłość z poprzednimi scenami** [B-004, K-01; ECHO-111 „film = prawda”; ECHO-182].
    - Epidemiolog: strój z referencji `EPIDEMIOLOG_50_*` (sek. 2), bez mikrofonu i słuchawki; postać nie występowała wcześniej w filmie.
@@ -165,7 +165,7 @@ właściwa barwa. Format „kadru telewizyjnego” (pasek, kompresja) tylko w mo
 | Michał | — | tylko jako nadawca wiadomości (tekst w montażu) i jako ten, do kogo Karolina dzwoni; NIE pojawia się w kadrze |
 | Prowadzący, dziennikarz, ekipa | — | nikogo (RZ-02, Q-03 A); „EXACTLY ONE person in the whole studio, no camera operator” |
 
-Głos: Audio 1 = `media/elevenlabs_nowe/E01/E01-W05-001.mp3` (E01-W05-001), „the epidemiologist (voice of Audio 1)”; tylko w
+Głos: Audio 1 = `media/elevenlabs_nowe/E01/E01-W05-001_v2.mp3` (E01-W05-001, wersja „bardzo wysoka”; N5 r3, A0.3 pkt 8), „the epidemiologist (voice of Audio 1)”; tylko w
 UJ14-02 i UJ14-03. W ujęciach z Karoliną nikt nie mówi.
 
 ## 3. Ciągłość rekwizytów (stan na początku i końcu każdego ujęcia)
@@ -325,7 +325,7 @@ door stays closed”.
 5. **Brakujące referencje:** lokacje (M08, M16) i postacie (EPIDEMIOLOG_50, KAROLINA_19) są. Brak: krzesła w studiu (krok 1),
    telefonu Karoliny (opisywany w promptach; po kroku 3/4 klatka staje się wzorem telefonu także dla Sceny 10 i T-7).
    Widoki M16 są niespójne (okno na każdym) — dlatego jedna klatka startowa zamiast składania z widoków.
-6. **Odsłuch E01-W05-001** (12,51 s pliku, mowa netto 0,00–12,06): 20 słów w 12,06 s = 1,66 słowa/s przy celu 8,0 s
+6. **Odsłuch E01-W05-001** [N5 r3: dotyczy STAREGO pliku; obowiązuje `E01-W05-001_v2.mp3`, 11,39 s — pomiar i pauzy w A0.3 pkt 8] (12,51 s pliku, mowa netto 0,00–12,06): 20 słów w 12,06 s = 1,66 słowa/s przy celu 8,0 s
    (+4,06 s) — wolno, ale zgodnie z „zmęczona” (plan zakładał 2,5 sł/s); nagranie nie jest podejrzane treściowo (długość
    pasuje do 4 zdań z pauzami). Do potwierdzenia uchem granice z pomiaru lokalnego: myślniki 1,67–1,78 i 4,02–4,27 s; pauza
    po „stuprocentowej.” 5,78–6,35 s; po „chromosomu Y.” 8,89–9,44 s; po „przyczynowego.” 11,09–11,51 s; koniec mowy 12,06 s.

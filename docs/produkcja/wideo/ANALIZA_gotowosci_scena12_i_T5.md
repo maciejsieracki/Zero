@@ -47,24 +47,24 @@ Obowiązujące karty: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (scena 12 w fi
 
 ## 5. Okna mowy i audio (pomiar; nic nie nagrywam)
 
-Metoda: ffprobe + szczyt w ramkach 10 ms (mowa = co najmniej 3 ramki powyżej −35 dBFS), jak `docs/produkcja/wideo/AUDYT_czasow_dialogow_E01.md`; kontrolnie `silencedetect −35 dB, d = 0,2 s`. Pliki: `media/elevenlabs_nowe/E01/`. `media/audio_scen/E01/` nie ma stemów sc. 12 ani T−5 — po montażu audio okna mierzy się ponownie (ECHO-213).
+Metoda: ffprobe + szczyt w ramkach 10 ms (mowa = co najmniej 3 ramki powyżej −35 dBFS; koniec mowy — późniejszy z progów −35 i −40 dBFS, N7 r3), jak `docs/produkcja/wideo/AUDYT_czasow_dialogow_E01.md`; kontrolnie `silencedetect −35 dB, d = 0,2 s`. Pliki: `media/elevenlabs_nowe/E01/`. `media/audio_scen/E01/` nie ma stemów sc. 12 ani T−5 — po montażu audio okna mierzy się ponownie (ECHO-213).
 
 | Ujęcie | Plik | Mowa w pliku [s] | Okno po poprawce [s klipu] | Plik wchodzi w [s] |
 |---|---|---|---|---|
-| UJ16-02 | E01-S09-001 | 0,12–3,45 | 1,50–4,83 | 1,38 |
-| UJ16-04 | E01-S09-002 | 0,11–0,64 | 1,50–2,03 | 1,39 |
-| UJ16-05 | E01-S09-003 | 0,54–1,10 (przed mową cichy wdech ok. 0,14–0,24) | 1,50–2,06 | 0,96 |
+| UJ16-02 | E01-S09-001 | 0,12–3,49 | 1,50–4,87 | 1,38 |
+| UJ16-04 | E01-S09-002 | 0,11–0,70 | 1,50–2,09 | 1,39 |
+| UJ16-05 | E01-S09-003 | 0,54–1,19 (przed mową cichy wdech ok. 0,14–0,24) | 1,50–2,15 | 0,96 |
 | UJ16-06 | E01-S09-004 | 0,09–1,28 | 1,50–2,69 | 1,41 |
-| UJ16-07 | E01-S09-005_v2 | 0,21–1,25 | 1,50–2,54 | 1,29 |
-| UJ16-08 | E01-S09-006 | 0,12–3,70 | 4,50–8,08 | 4,38 |
-| UJ16-09 | E01-S09-007 | 0,09–0,70 | 1,50–2,11 | 1,41 |
-| UJ16-10 | E01-S09-008_v2 | 0,08–0,93 (0,08–0,27 wdech) | 1,50–2,35 | 1,42 |
+| UJ16-07 | E01-S09-005_v2 | 0,21–1,31 | 1,50–2,60 | 1,29 |
+| UJ16-08 | E01-S09-006 | 0,12–3,72 | 4,50–8,10 | 4,38 |
+| UJ16-09 | E01-S09-007 | 0,09–0,75 | 1,50–2,16 | 1,41 |
+| UJ16-10 | E01-S09-008_v2 | 0,08–0,97 (0,08–0,27 wdech) | 1,50–2,39 | 1,42 |
 | UJ16-11 | E01-S09-009 | 0,16–0,88 | 1,50–2,22 | 1,34 |
 | UJ14-02 | E01-W05-001_v2 | 0,05–5,50 | 1,50–6,95 | 1,45 |
 | UJ14-03 | E01-W05-001_v2 | 5,80–11,18 (pauzy 8,32–8,65, 10,23–10,59) | 1,00–6,38 | plik 5,80 s w 1,00 s |
 
 - **W05 (runda 2):** `E01-W05-001_v2.mp3` (11,39 s, „…jest bardzo wysoka.”, STT 20/20). Pomiar własny przy −35 i −40 dB, przyjęte późniejsze końce: mowa 0,05–11,18 s, koniec zdania 1 = 5,50 s, cięcie UJ14-02 → UJ14-03 w pauzie 5,50–5,80. Długości klipów (8 + 8 s) bez zmian, więc koszt bez zmian. Brakujących nagrań w obu sekwencjach: 0.
-- **Do odsłuchu właściciela:** `E01-S09-005_v2` i `E01-S09-008_v2` (nowe pliki Q25, ocena `docs/produkcja/audio/OCENA_DOGRANIA_sc7_sc8_runda1.md`: PASS-WITH-NOTES); w 008_v2 wdech 0,08–0,27 s, „Co?” od ok. 0,37 s — jeśli wdech zostanie wycięty, okno UJ16-10 = 1,50–2,06 (plik wchodzi w 1,13 s).
+- **Do odsłuchu właściciela:** `E01-S09-005_v2` i `E01-S09-008_v2` (nowe pliki Q25, ocena `docs/produkcja/audio/OCENA_DOGRANIA_sc7_sc8_runda1.md`: PASS-WITH-NOTES); w 008_v2 wdech 0,08–0,27 s, „Co?” od ok. 0,37 s — jeśli wdech zostanie wycięty, okno UJ16-10 = 1,50–2,10 (plik wchodzi w 1,13 s).
 - Tempo odpowiedzi ≤ 1,0 s w parach 04→05, 06→07, 09→10→11 (ECHO-172, ECHO-176) — do ustawienia w montażu.
 
 ## 6. Otwarte decyzje i macierz blok × decyzja

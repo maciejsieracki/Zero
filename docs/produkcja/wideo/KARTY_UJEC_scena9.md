@@ -60,18 +60,18 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z ni
 
 **7. Zakazy w każdym poleceniu:** bez ukłonów, także skinienia głową na powitanie (słowo „bowing / head bow” tylko w negative) [ECHO-190; B-193; KK-01]; zero liter, cyfr i logo w kadrze — pasek TE01 i napis „T−6” wyłącznie w montażu, ekran TV i telefonu nieczytelny [B-060, B-062; K-13, K-35; AN3 R-45]; drzwi zamknięte, przejście puste, nikt nie wstaje ani nie wchodzi [S2-A; G-05]. Słowa zakazane występują w poleceniach obrazów wyłącznie w negative prompt, nigdy jako przeczenie w części pozytywnej [`docs/produkcja/grafika/OCENA_PRZYGOTOWANIE_sc10_P3_r2.md` U1].
 
-**8. Okna mowy wg pomiaru plików** (`media/elevenlabs_nowe/E01/`; ffprobe + szczyt w ramkach 10 ms, mowa = co najmniej 3 ramki powyżej −35 dBFS, metoda `AUDYT_czasow_dialogow_E01.md`; kontrolnie `silencedetect −35 dB, d = 0,2 s` — brak pauz > 0,2 s wewnątrz mowy żadnej kwestii). Start okna jak w sek. 4 (otwarcie ust 1,50 s, w UJ16-08 4,50 s); koniec = start + zmierzona mowa; „plik wchodzi” = start okna − początek mowy w pliku [ECHO-153, ECHO-180]. Okna zastępują sek. 4; czasy akcji po końcu mowy w sek. 4 przesuwają się o tę samą różnicę (akcja bez zmian). `media/audio_scen/E01/` nie ma jeszcze stemu sceny 12 — po zmontowaniu audio okna mierzy się ponownie ze stemu mowy [ECHO-213].
+**8. Okna mowy wg pomiaru plików** (`media/elevenlabs_nowe/E01/`; ffprobe + szczyt w ramkach 10 ms, mowa = co najmniej 3 ramki powyżej −35 dBFS, metoda `AUDYT_czasow_dialogow_E01.md`; kontrolnie `silencedetect −35 dB, d = 0,2 s` — brak pauz > 0,2 s wewnątrz mowy żadnej kwestii). Początek mowy z progu −35 dBFS, koniec — późniejszy z progów −35 i −40 dBFS (zasada późniejszych końców; N7 r3: koniec przy −40 dB późniejszy w 002, 003, 005_v2, 006, 007, 008_v2, 001; równy w 004 i 009). Start okna jak w sek. 4 (otwarcie ust 1,50 s, w UJ16-08 4,50 s); koniec = start + zmierzona mowa; „plik wchodzi” = start okna − początek mowy w pliku [ECHO-153, ECHO-180]. Okna zastępują sek. 4; czasy akcji po końcu mowy w sek. 4 przesuwają się o tę samą różnicę (akcja bez zmian). `media/audio_scen/E01/` nie ma jeszcze stemu sceny 12 — po zmontowaniu audio okna mierzy się ponownie ze stemu mowy [ECHO-213].
 
 | Ujęcie | Kwestia (plik) | Mowa w pliku [s] | Okno w sek. 4 [s klipu] | **Okno po poprawce** | Plik wchodzi w [s] | Uwagi |
 |---|---|---|---|---|---|---|
-| UJ16-02 | E01-S09-001 | 0,12–3,45 (3,33) | 1,50–5,13 | **1,50–4,83** | 1,38 | |
-| UJ16-04 | E01-S09-002 | 0,11–0,64 (0,53) | 1,50–2,41 | **1,50–2,03** | 1,39 | |
-| UJ16-05 | E01-S09-003 | 0,54–1,10 (0,56) | 1,50–2,69 | **1,50–2,06** | 0,96 | przed mową cichy wdech ok. 0,14–0,24 s pliku (ok. −33 dBFS; przy progu −40 dB 0,09–0,27) — poniżej progu mowy, w montażu zostaje albo jest wycinany z odsłuchu [N1 r2] |
+| UJ16-02 | E01-S09-001 | 0,12–3,49 (3,37) | 1,50–5,13 | **1,50–4,87** | 1,38 | |
+| UJ16-04 | E01-S09-002 | 0,11–0,70 (0,59) | 1,50–2,41 | **1,50–2,09** | 1,39 | |
+| UJ16-05 | E01-S09-003 | 0,54–1,19 (0,65) | 1,50–2,69 | **1,50–2,15** | 0,96 | przed mową cichy wdech ok. 0,14–0,24 s pliku (ok. −33 dBFS; przy progu −40 dB 0,09–0,27) — poniżej progu mowy, w montażu zostaje albo jest wycinany z odsłuchu [N1 r2] |
 | UJ16-06 | E01-S09-004 | 0,09–1,28 (1,19) | 1,50–2,81 | **1,50–2,69** | 1,41 | urwanie: usta lekko otwarte od 2,69 do 3,4 s |
-| UJ16-07 | E01-S09-005_v2 | 0,21–1,25 (1,04) | 1,50–3,00 | **1,50–2,54** | 1,29 | nowy plik głosem Marty (Q25); klip zostaje 4 s — decyzja „4 czy 5 s” z sek. 4 zamknięta pomiarem; odsłuch wg `docs/produkcja/audio/OCENA_DOGRANIA_sc7_sc8_runda1.md` (PASS-WITH-NOTES) |
-| UJ16-08 | E01-S09-006 | 0,12–3,70 (3,58) | 4,50–8,37 | **4,50–8,08** | 4,38 | pauzy po „zdrowy” < 0,2 s — z odsłuchu |
-| UJ16-09 | E01-S09-007 | 0,09–0,70 (0,61) | 1,50–2,41 | **1,50–2,11** | 1,41 | |
-| UJ16-10 | E01-S09-008_v2 | 0,08–0,93 (0,85) | 1,50–2,22 | **1,50–2,35** | 1,42 | nowy plik głosem Karoliny (Q25); 0,08–0,27 s wdech — jeśli odsłuch go wytnie, „Co?” ok. 0,37–0,93 s pliku, okno 1,50–2,06, plik wchodzi w 1,13 s [N1 r2] |
+| UJ16-07 | E01-S09-005_v2 | 0,21–1,31 (1,10) | 1,50–3,00 | **1,50–2,60** | 1,29 | nowy plik głosem Marty (Q25); klip zostaje 4 s — decyzja „4 czy 5 s” z sek. 4 zamknięta pomiarem; odsłuch wg `docs/produkcja/audio/OCENA_DOGRANIA_sc7_sc8_runda1.md` (PASS-WITH-NOTES) |
+| UJ16-08 | E01-S09-006 | 0,12–3,72 (3,60) | 4,50–8,37 | **4,50–8,10** | 4,38 | pauzy po „zdrowy” < 0,2 s — z odsłuchu |
+| UJ16-09 | E01-S09-007 | 0,09–0,75 (0,66) | 1,50–2,41 | **1,50–2,16** | 1,41 | |
+| UJ16-10 | E01-S09-008_v2 | 0,08–0,97 (0,89) | 1,50–2,22 | **1,50–2,39** | 1,42 | nowy plik głosem Karoliny (Q25); 0,08–0,27 s wdech — jeśli odsłuch go wytnie, „Co?” ok. 0,37–0,97 s pliku, okno 1,50–2,10, plik wchodzi w 1,13 s [N1 r2, N7 r3] |
 | UJ16-11 | E01-S09-009 | 0,16–0,88 (0,72) | 1,50–2,41 | **1,50–2,22** | 1,34 | |
 
 Brakujących nagrań w sc. 12 nie ma (9/9); `E01-S09-005_v2` i `E01-S09-008_v2` czekają na odsłuch właściciela (PASS-WITH-NOTES). Każda kwestia mieści się w klipie z sek. 6 z zapasem ≥ 1,4 s. Tempo ≤ 1,0 s w parach 04→05, 06→07, 09→10→11 [ECHO-172, ECHO-176].
