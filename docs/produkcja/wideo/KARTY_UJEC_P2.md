@@ -49,6 +49,8 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 ### A0.3 Okna mowy wg pomiaru plików (próg −35 dBFS, ramki 10 ms; zastępują okna z sek. 4)
 
+> **Aktualizacja ECHO-213, 2026-12-09:** kolumna „Okno po poprawce” jest nieaktualna — obowiązuje **A0.4** (okna z sygnału finalnego audio). Tabela zostaje jako ślad.
+
 | Ujęcie | Kwestia (plik `media/elevenlabs_nowe/E01/`) | Mowa w pliku [s] | Okno w karcie [s klipu] | **Okno po poprawce** [s klipu] | Plik wchodzi na oś klipu w [s] |
 |---|---|---|---|---|---|
 | UJ8-03 | E01-P2-001 | 0,08–9,95 (9,87) | 1,50–11,95 | **1,50–11,37** | 1,42 |
@@ -71,6 +73,61 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 | UJ8-28 | E01-P2-018 | 0,03–1,86 (1,83; pauza 0,87–1,23) | 2,30–4,17 | **2,30–4,13** | 2,27 |
 
 Pomiar: `ffmpeg` → mono 48 kHz, szczyt w ramkach 10 ms, mowa = ≥ 3 kolejne ramki > −35 dBFS (ta sama metoda co `AUDYT_czasow_dialogow_E01.md`; wyniki zgodne z audytem). Długości klipów z sek. 6 bez zmian — każda kwestia mieści się w klipie z zapasem ≥ 1,8 s.
+
+### A0.4 Okna ust i montaż wg finalnego audio sceny 7 (aktualizacja ECHO-213, 2026-12-09)
+
+Źródło: stem mowy `media/audio_scen/E01/E01_SCENA07_stem_mowa_v6.flac` ścieżki `E01_SCENA07_audio_v6.flac` (ffprobe 147,792 s;
+Final Control PASS `docs/produkcja/audio/FC_AUDIO_sc7_sc8.md`; stem mowy v6 = v5 bitowo). Oś montażu: `E01_SCENA07_os_v6.json`.
+**Okna liczone z sygnału:** start = początek mowy przy −40 dB (wdechu nie wykryto); koniec = późniejszy koniec z
+`silencedetect` −35 i −40 dB (d = 0,2 s); czas klipu = czas sceny − początek ujęcia na osi + in. Pauzy > 0,2 s przy −40 dB,
+„tylko −35” = ciche wybrzmienie (domknięcie ust opcjonalne). Granice słów/fraz, metoda i 6 przykładów obliczenia:
+`docs/produkcja/audio/OKNA_UST_sc7_sc8.md`. Tabela zastępuje okna z A0.3 i sek. 4 (tamte zostają jako ślad). „Montaż in–out” =
+fragment wygenerowanego klipu, który wchodzi do montażu (reszta to zapas wycinany).
+
+| Ujęcie | Kwestia | Kto mówi / kadr | Okno ust — było [s klipu] | **Okno ust — jest (sygnał)** [s klipu] | Okno [s sceny] | Pauzy > 0,2 s [s klipu] | Montaż in–out [s klipu] | Na osi sceny [s] | W montażu [s] | Generować [s] |
+|---|---|---|---|---|---|---|---|---|---|---|
+| UJ8-01 | — (bez mowy) | — | — | — | — | — | 0,000–4,000 | 0,000–4,000 | 4,000 | 4 |
+| UJ8-02 | — (bez mowy) | — | — | — | — | — | 0,000–4,000 | 4,000–8,000 | 4,000 | 4 |
+| UJ8-03 | E01-P2-001 Vera (`E01-P2-001_v3.mp3`) | Vera — w kadrze (plan średni, sama) | 1,50–11,37 | **1,50–10,93** | 9,50–18,93 | — | 0,000–12,125 | 8,000–20,125 | 12,125 | 14 |
+| UJ8-04 | E01-P2-002 Marek (`E01-P2-002.mp3`) | Marek — w kadrze (zbliżenie, sam) | 2,00–8,41 | **2,00–8,43** | 22,12–28,56 | 2,90–3,35 | 0,000–8,792 | 20,125–28,917 | 8,792 | 10 |
+| UJ8-05/06 | E01-P2-003 Vera (`E01-P2-003.mp3`) | w kadrze oboje (zbliżona dwójka) | 1,50–3,21 | **1,50–3,21** | 29,42–31,13 | 2,12–2,35 (tylko −35) | 1,000–7,000 | 28,917–34,917 | 6,000 | 7 |
+| UJ8-05/06 | E01-P2-004 Marek (`E01-P2-004.mp3`) | w kadrze oboje (zbliżona dwójka) | 3,30–5,14 | **3,30–5,25** | 31,22–33,17 | 4,59–4,92 | 1,000–7,000 | 28,917–34,917 | 6,000 | 7 |
+| UJ8-07 | — (bez mowy) | — | — | — | — | — | 0,000–5,000 | 34,917–39,917 | 5,000 | 5 |
+| UJ8-08 | E01-P2-005 Marek (`E01-P2-005_v2.mp3`) | Marek — w kadrze (plan średni); Vera nieostra przy krawędzi albo poza kadrem | 1,50–3,30 | **1,49–3,37** | 41,41–43,28 | — | 0,000–3,750 | 39,917–43,667 | 3,750 | 5 |
+| UJ8-09 | E01-P2-006 Vera (`E01-P2-006_v2.mp3`) | Vera — w kadrze (zbliżenie) | brak audio (1,30–2,02 z cudzego pliku) | **1,28–1,83** | 44,03–44,58 | — | 0,917–2,083 | 43,667–44,833 | 1,167 | 5 |
+| UJ8-10 | E01-P2-007 Marek (`E01-P2-007.mp3`) | Marek — w kadrze (zbliżenie) | 1,50–6,73 | **1,50–6,74** | 45,25–50,49 | — | 1,083–8,000 | 44,833–51,750 | 6,917 | 11 |
+| UJ8-11 | — (bez mowy) | — | — | — | — | — | 0,000–4,000 | 51,750–55,750 | 4,000 | 4 |
+| UJ8-12 | E01-P2-008 Vera (`E01-P2-008_v3.mp3`) | Vera — w kadrze (zbliżenie) | 1,50–3,49 | **1,51–4,02** | 57,26–59,77 | — | 0,000–4,333 | 55,750–60,083 | 4,333 | 6 |
+| UJ8-13 | E01-P2-009 Marek (`E01-P2-009.mp3`) | Marek — w kadrze (zbliżenie) | 1,50–3,33 | **1,50–2,39** | 60,50–61,39 | — | 1,083–6,000 | 60,083–65,000 | 4,917 | 6 |
+| UJ8-14 | — (bez mowy) | — | — | — | — | — | 0,000–4,000 | 65,000–69,000 | 4,000 | 4 |
+| UJ8-15 | — (bez mowy) | — | — | — | — | — | 0,000–5,000 | 69,000–74,000 | 5,000 | 5 |
+| UJ8-16 | E01-P2-010 Marek (`E01-P2-010.mp3`) | Marek — w kadrze (plan średni, twarz 3/4, wzrok w dół) | 1,30–4,51 | **1,30–4,53** | 75,30–78,53 | 2,30–2,63 | 0,000–7,000 | 74,000–81,000 | 7,000 | 7 |
+| UJ8-17 | E01-P2-011 Vera (`E01-P2-011_v3.mp3`) | Vera — w kadrze (plan średni) | 1,50–2,85 (stare nagranie) | **1,51–3,75** | 81,42–83,67 | — | 1,083–7,000 | 81,000–86,917 | 5,917 | 7 |
+| UJ8-18 | — (bez mowy) | — | — | — | — | — | 0,000–5,000 | 86,917–91,917 | 5,000 | 5 |
+| UJ8-19 | — (bez mowy) | — | — | — | — | — | 0,000–4,000 | 91,917–95,917 | 4,000 | 4 |
+| UJ8-20 | — (bez mowy) | — | — | — | — | — | 0,000–4,000 | 95,917–99,917 | 4,000 | 4 |
+| UJ8-21 | E01-P2-012 Marek (`E01-P2-012_v3.mp3`) | Marek — w kadrze (plan średni) | 1,30–4,15 | **1,27–4,56** | 101,19–104,48 | 2,25–2,53 (tylko −35) | 0,000–4,917 | 99,917–104,833 | 4,917 | 6 |
+| UJ8-22 | E01-P2-013 Vera (`E01-P2-013_v2.mp3`) | Vera — w kadrze (plan średni) | 1,50–4,19 | **1,50–4,28** | 105,33–108,11 | — | 1,000–4,708 | 104,833–108,542 | 3,708 | 6 |
+| UJ8-23 | E01-P2-014 Marek (`E01-P2-014.mp3`) | Marek — w kadrze (plan średni-ogólny, usta małe) | 1,50–2,71 i 2,98–3,57 | **1,51–3,59** | 109,05–111,13 | 2,72–2,98 (tylko −35) | 1,000–7,000 | 108,542–114,542 | 6,000 | 7 |
+| UJ8-24 | — (bez mowy) | — | — | — | — | — | 0,000–4,000 | 114,542–118,542 | 4,000 | 4 |
+| UJ8-25 | E01-P2-015 Aga (`E01-P2-015_v2.mp3`) | Aga — w kadrze (zbliżona dwójka z Verą) | 1,50–4,76 | **1,51–5,15** | 120,05–123,69 | — | 0,000–5,167 | 118,542–123,708 | 5,167 | 7 |
+| UJ8-26 | E01-P2-016 Vera (`E01-P2-016.mp3`) | Vera — w kadrze (zbliżenie) | 1,30–3,56 | **1,31–3,54** | 124,10–126,34 | 1,97–2,21 | 0,917–5,000 | 123,708–127,792 | 4,083 | 5 |
+| UJ8-27 | E01-P2-017 Aga (`E01-P2-017_v7.mp3`) | Aga — w kadrze (profil, trzy osoby) | 1,50–3,95 | **1,51–4,17** | 129,30–131,96 | 1,67–1,88; 2,77–3,11 | 0,000–5,000 | 127,792–132,792 | 5,000 | 5 |
+| UJ8-28 | E01-P2-018 Marek (`E01-P2-018.mp3`) | Marek — w kadrze (zbliżona dwójka z Agą) | 2,30–4,13 | **2,31–4,15** | 135,10–136,94 | 3,17–3,43 | 0,000–7,000 | 132,792–139,792 | 7,000 | 7 |
+| UJ8-29 | — (bez mowy) | — | — | — | — | — | 0,000–4,000 | 139,792–143,792 | 4,000 | 4 |
+| UJ8-30 | — (bez mowy) | — | — | — | — | — | 0,000–4,000 | 143,792–147,792 | 4,000 | 4 |
+| **Razem** | | | | | | | | | **147,792** | **172** |
+
+Długość montażu: było — brak (karta podawała tylko generowanie 172 s, sek. 6) → jest **147,792 s** = ffprobe
+`E01_SCENA07_audio_v6.flac` (147,791688 s; suma osi JSON 147,7917, suma zaokrąglonych wierszy 147,793); generowanie bez zmian **172 s**. Mówiący jest w kadrze we wszystkich 17 ujęciach z mową.
+
+Uwagi do A0.2 (ślad, nie kasuję): UJ8-09 „Co?” — było „BRAK AUDIO” → jest `E01-P2-006_v2.mp3`, okno 1,28–1,83; UJ8-17 — było
+okno ze starego nagrania „Wiem. Idę.” → jest `E01-P2-011_v3.mp3` „Będę na ósmą. Dobranoc.”, 1,51–3,75; UJ8-23 — było
+1,50–2,71 i 2,98–3,57 → jest 1,51–3,59 z pauzą 2,72–2,98 (tylko −35; wstaje dopiero po kwestii, jak w A0.2).
+**Zgłoszenia (audio bez zmian):** UJ8-25 — mowa kończy się 0,02 s przed cięciem (123,69 / 123,708 s): nie przycinać out
+5,167 s. Para pytanie → odpowiedź P2-017 → P2-018 = 3,14 s (> 1 s, ECHO-172/176) — w karcie akcja (podnosi Agę 0,3–1,8 s);
+P2-010 → P2-011 = 2,89 s (wyjątek akcji w osi JSON); P2-001 → P2-002 = 3,19 s („patrzy, milczy”).
+
 
 ## 0. Co zmieniam względem planu UJ08 (i dlaczego — z rejestru błędów)
 
@@ -215,6 +272,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   Marka (w prawo poza kadr) i z powrotem; ok. połowy kwestii przesuwa kredę do drugiego prostokąta (bez pisania); krótki
   oddech w środku zdania; 12,0–14,0 opuszcza rękę, patrzy w prawo na Marka, czeka, usta zamknięte.
 - **Okno ust:** Vera 1,50–11,95 (E01-P2-001, mowa netto 10,45 s).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-001: było 1,50–11,37 → jest **1,50–10,93** (s sceny 9,50–18,93; pauzy w klipie: —).
 - **Koniec:** Vera stoi, ręka z kredą opuszczona, patrzy w prawo.
 - **NIGDY:** nie pisze; nie wychodzi z kadru; brak drugiej osoby w kadrze.
 
@@ -227,6 +285,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   identyfikator czyta spokojnie; 8,6–10,0 cichy wydech, wzrok dalej na tablicy, usta zamknięte.
 - **Okno ust:** Dąbrowski 2,00–8,55 (E01-P2-002, mowa netto 6,55 s). UWAGA: plan zakładał ok. 2,8 s; 6,55 s na 7 słów —
   **odsłuch przed generowaniem** (sek. 5): czy identyfikator jest czytany cyfra po cyfrze, czy w pliku są długie pauzy.
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-002: było 2,00–8,41 → jest **2,00–8,43** (s sceny 22,12–28,56; pauzy w klipie: 2,90–3,35).
 - **Koniec:** jak start.
 
 ### UJ8-05/06 — „Właśnie. Więc musimy —” / „— wbudować drugi filtr. Tak.” (okna Very i Dąbrowskiego) — 7 s (jeden klip zamiast dwóch)
@@ -240,6 +299,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Okna ust:** Vera 1,50–3,21 (E01-P2-003, mowa 1,71 s; w osobnym klipie było też 1,50–3,21); Marek 3,30–5,49 (E01-P2-004,
   mowa 2,19 s; w osobnym klipie było 1,20–3,39 — przesunięte o +2,10 s, bo łączę klipy). Do potwierdzenia przez właściciela
   (sek. 5).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** Vera E01-P2-003: było 1,50–3,21 → jest **1,50–3,21** (s sceny 29,42–31,13; pauzy w klipie: 2,12–2,35 (tylko −35)); Marek E01-P2-004: było 3,30–5,14 → jest **3,30–5,25** (s sceny 31,22–33,17; pauzy w klipie: 4,59–4,92).
 - **Koniec:** jak start.
 - **NIGDY:** nikt nie mówi poza swoim oknem; nie odwracają się do siebie.
 
@@ -263,6 +323,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Sekunda po sekundzie:** 0–1,3 patrzy na schemat; 1,50–3,46 **mówi** z namysłem, brwi lekko uniesione przy „niezwykłe”;
   3,5–5,0 dalej patrzy na tablicę, usta zamknięte.
 - **Okno ust:** Dąbrowski 1,50–3,46 (E01-P2-005, mowa 1,96 s). Vera: usta zamknięte.
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-005: było 1,50–3,30 → jest **1,49–3,37** (s sceny 41,41–43,28; pauzy w klipie: —).
 - **NIGDY:** Vera nie na pierwszym planie; Marek nie odwraca się do niej.
 
 ### UJ8-09 — „Co?” (okno Very) — 5 s
@@ -270,6 +331,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Sekunda po sekundzie:** 0–1,1 przenosi wzrok z tablicy na Marka (w prawo); 1,30–2,02 **mówi** jedno słowo, spokojnie;
   2,1–5,0 czeka, usta zamknięte, krótko wstrzymany oddech.
 - **Okno ust:** Vera 1,30–2,02 (E01-P2-006, mowa 0,72 s; „one short word, mouth moves only about 0.7 s”).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-006: było brak audio (1,30–2,02 z cudzego pliku) → jest **1,28–1,83** (s sceny 44,03–44,58; pauzy w klipie: —).
 
 ### UJ8-10 — „Że zaczęłaś ten projekt jako doktorantka…” (okno Dąbrowskiego) — 11 s
 - **Kadr:** K2, zbliżenie Marka (od piersi), inny kadr niż UJ8-08 (ciaśniejszy, niżej), patrzy w LEWO-w górę na tablicę, nie na
@@ -277,6 +339,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Sekunda po sekundzie:** 0–1,3 patrzy na tablicę; 1,50–6,76 **mówi** cicho i szczerze, krótka pauza po „doktorantka”,
   cień ciepła w kąciku ust przy „ty wyjaśniasz”; 6,8–11,0 wydech, milknie, dalej patrzy na tablicę, usta zamknięte.
 - **Okno ust:** Dąbrowski 1,50–6,76 (E01-P2-007, mowa 5,26 s).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-007: było 1,50–6,73 → jest **1,50–6,74** (s sceny 45,25–50,49; pauzy w klipie: —).
 
 ### UJ8-11 — „Vera patrzy na niego. On patrzy na tablicę.” (bez mowy) — 4 s
 - **Kadr:** K4, plan zbliżony na dwójkę siedzącą, na wprost: Vera LEWA, Marek PRAWY; tło: ściana południowa, drzwi ZAMKNIĘTE.
@@ -290,12 +353,14 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Sekunda po sekundzie:** 0–1,3 wdech, patrzy na niego; 1,50–3,62 **mówi** cicho i poważnie (SCEN „cicho”), mikropauza
   po „tym”; 3,7–6,0 trzyma spojrzenie, usta zamknięte.
 - **Okno ust:** Vera 1,50–3,62 (E01-P2-008, mowa 2,12 s).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-008: było 1,50–3,49 → jest **1,51–4,02** (s sceny 57,26–59,77; pauzy w klipie: —).
 
 ### UJ8-13 — „Dlatego mówię.” (ECHO-209, P2-009: „Wiem.” wycięte) i odwraca się (okno Dąbrowskiego) — 6 s
 - **Kadr:** K2, zbliżenie Marka, patrzy na tablicę; Vera poza kadrem. Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,3 patrzy na tablicę; 1,50–3,35 **mówi** cicho, ciepło; 3,4–3,8 cisza; 3,8–5,2 powoli
   odwraca twarz w LEWO, ku Verze (odwrócenie PO kwestii — SCEN L478, Q-11 A); 5,2–6,0 patrzy na nią, usta zamknięte.
 - **Okno ust:** Dąbrowski 1,50–3,35 (E01-P2-009, mowa 1,85 s).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-009: było 1,50–3,33 → jest **1,50–2,39** (s sceny 60,50–61,39; pauzy w klipie: —).
 - **Koniec:** Marek zwrócony w lewo, ku Verze.
 
 ### UJ8-14 — cisza, twarze blisko (bez mowy) — 4 s
@@ -323,6 +388,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Sekunda po sekundzie:** 0–1,1 składa kartki w stos obiema rękami; 1,30–4,64 **mówi** rzeczowo, nie patrząc na Verę, ręce
   tylko lekko wyrównują stos (bez chodzenia); 4,7–7,0 stuka stosem o blat i bierze go w obie ręce; Vera usta zamknięte.
 - **Okno ust:** Dąbrowski 1,30–4,64 (E01-P2-010, mowa 3,34 s).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-010: było 1,30–4,51 → jest **1,30–4,53** (s sceny 75,30–78,53; pauzy w klipie: 2,30–2,63).
 - **Koniec:** Marek stoi przy blacie ze stosem kartek w obu rękach.
 
 ### UJ8-17 — „Będę na ósmą. Dobranoc.” (ECHO-209, P2-011: do nagrania) — Vera wstaje i odchodzi ku drzwiom (okno Very) — 7 s (zamiast 6) — TRYB KLATEK
@@ -334,6 +400,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   patrzy w dół; 3,3–4,3 wstaje (krzesło zostaje), robi krok w bok od krzesła; 4,3–7,0 spokojnie (nie biegnie) idzie w głąb,
   plecami do kamery, prosto ku drzwiom po wolnej podłodze między krzesłami a stolikiem przy oknie; do drzwi NIE dochodzi.
 - **Okno ust:** Vera 1,50–2,86 (E01-P2-011, mowa 1,36 s).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-011: było 1,50–2,85 (stare nagranie) → jest **1,51–3,75** (s sceny 81,42–83,67; pauzy w klipie: —).
 - **Koniec:** = ostatnia klatka; drzwi zamknięte.
 - **NIGDY:** drzwi nie otwierają się w tym klipie; Vera nie przechodzi przez stolik ani krzesło; kroków nie dodajemy.
 
@@ -372,12 +439,14 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Sekunda po sekundzie:** 0–1,1 czyta; 1,30–4,19 **mówi** mimochodem, krótka pauza po „Vera”, wzrok na kartce; 4,2–6,0 czeka
   na odpowiedź, dalej czyta, usta zamknięte.
 - **Okno ust:** Dąbrowski 1,30–4,19 (E01-P2-012, mowa netto 2,89 s; w pliku mowa od 0,19 s — plik wchodzi na oś w 1,11 s).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-012: było 1,30–4,15 → jest **1,27–4,56** (s sceny 101,19–104,48; pauzy w klipie: 2,25–2,53 (tylko −35)).
 
 ### UJ8-22 — „Na twoim biurku, pod czerwonym segregatorem.” (okno Very) — 6 s
 - **Kadr:** KC, plan średni Very przy kuchence, 3/4, wzrok w dół na garnek; nie odwraca się. Marek poza kadrem. Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,3 miesza; 1,50–4,35 **mówi** od razu, z pamięci, cień ciepła w kąciku ust, dalej miesza
   (ręka tylko krąży łyżką); 4,4–6,0 miesza, usta zamknięte.
 - **Okno ust:** Vera 1,50–4,35 (E01-P2-013, mowa 2,85 s).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-013: było 1,50–4,19 → jest **1,50–4,28** (s sceny 105,33–108,11; pauzy w klipie: —).
 - **Dźwięk:** łyżka o garnek (cicho, nie na słowach).
 
 ### UJ8-23 — „Pod czerwonym. (wstaje, idzie) Już widzę.” (okno Dąbrowskiego) — 7 s (zamiast 6) — TRYB KLATEK
@@ -390,6 +459,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   skręca w lewo w korytarzyku, znika; 6,6–7,0 puste przejście. Vera cały czas miesza w tle.
 - **Okno ust:** Dąbrowski 1,50–3,77 (E01-P2-014, mowa 2,27 s). Podział okna na dwie frazy i moment wstania — z odsłuchu
   (sek. 5); jeśli w pliku nie ma pauzy, wstaje dopiero po 3,77 (Q-12 C).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-014: było 1,50–2,71 i 2,98–3,57 → jest **1,51–3,59** (s sceny 109,05–111,13; pauzy w klipie: 2,72–2,98 (tylko −35)).
 - **Koniec:** = ostatnia klatka.
 - **NIGDY:** nie przechodzi przez stół, krzesło ani krzesełko dziecięce; drzwi w głębi korytarzyka się nie otwierają.
 
@@ -412,6 +482,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   brwi w górę (bez chwytania fartucha — brak fartucha); Vera patrzy w dół na nią, półuśmiech, usta zamknięte; 4,8–7,0 Aga czeka,
   przestępuje z nogi na nogę.
 - **Okno ust:** Aga 1,50–4,79 (E01-P2-015, mowa 3,29 s). Vera: usta zamknięte.
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-015: było 1,50–4,76 → jest **1,51–5,15** (s sceny 120,05–123,69; pauzy w klipie: —).
 - **NIGDY:** Aga nie dotyka kuchenki ani garnka.
 
 ### UJ8-26 — „Powiedział? To znaczy, że idziemy.” (okno Very) — 5 s
@@ -419,6 +490,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Sekunda po sekundzie:** 0–1,1 patrzy na Agę; 1,30–3,65 **mówi** od razu, bez zastanowienia (SCEN L516), brwi lekko w górę
   przy „Powiedział?”; 3,7–5,0 wzrok idzie w prawo-w górę, za Agą, która odwraca się ku przejściu (taty jeszcze nie widać).
 - **Okno ust:** Vera 1,30–3,65 (E01-P2-016, mowa 2,35 s).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-016: było 1,30–3,56 → jest **1,31–3,54** (s sceny 124,10–126,34; pauzy w klipie: 1,97–2,21).
 
 ### UJ8-27 — Marek wraca z wydrukiem; „Pappaaaaa. Jutro park?” (okno Agi) — 5 s — TRYB KLATEK
 - **Kadr:** KA, plan średni-ogólny na środek kuchni i przejście; Vera z lewej w tle przy kuchence. Kamera STATYCZNA.
@@ -430,6 +502,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   zwrócona do taty); 2,0–2,8 Marek PRAWĄ ręką kładzie wydruk na brzegu stołu obok przejścia; 2,8–5,0 uśmiecha się szerzej i
   pochyla ku niej; Vera w tle z łyżką, patrzy.
 - **Okno ust:** Aga 1,50–4,00 (E01-P2-017, mowa 2,50 s). Marek i Vera: usta zamknięte.
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-017: było 1,50–3,95 → jest **1,51–4,17** (s sceny 129,30–131,96; pauzy w klipie: 1,67–1,88; 2,77–3,11).
 - **NIGDY:** Marek nie przechodzi przez stół; drzwi w głębi zamknięte; wydruk bez tekstu.
 
 ### UJ8-28 — bierze Agę na ręce; „Jutro park. Obiecuję.” (okno Dąbrowskiego) — 7 s (zamiast 6)
@@ -440,6 +513,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   4,2–7,0 Aga śmieje się, mruży oczy, głowa lekko w tył (SCEN L525); Marek usta zamknięte, uśmiecha się.
 - **Okno ust:** Dąbrowski 2,30–4,17 (E01-P2-018, mowa 1,87 s; w tabeli audio 1,30–3,17 — przesunięte o +1,00 s, bo podnoszenie
   musi się skończyć przed mową). Aga: usta zamknięte do 4,2 s, potem śmiech (osobny dźwięk — sek. 5).
+- **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-018: było 2,30–4,13 → jest **2,31–4,15** (s sceny 135,10–136,94; pauzy w klipie: 3,17–3,43).
 - **NIGDY:** dziecko nie wisi w powietrzu bez podparcia; nie przenika przez jego ręce.
 
 ### UJ8-29 — troje w jednym kadrze (bez mowy) — 4 s

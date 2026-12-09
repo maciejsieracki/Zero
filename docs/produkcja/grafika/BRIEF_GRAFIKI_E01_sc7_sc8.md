@@ -4,7 +4,7 @@ Plik dla zewnętrznego systemu generowania obrazów (czat, bez dostępu do repoz
 
 - **Sceny (numery w filmie):** scena 7 = dawny blok P2 (oznaczenia ujęć `UJ8-…`, karta `KARTY_UJEC_P2.md`); scena 8 = dawna scena 6 (oznaczenia `UJ9-…`, karta `KARTY_UJEC_scena6.md`) — wg `docs/produkcja/NUMERACJA_SCEN_E01.md`.
 - **Liczba ujęć w kartach:** scena 7 — 29 (UJ8-01…30, z czego UJ8-05/06 to jeden klip), scena 8 — 16 (UJ9-01…17, z czego UJ9-11/12 to jeden klip); razem **45**. Każde ujęcie ma tu jeden prompt klatki startowej (45 promptów). Ujęcia w trybie klatek (start + koniec) mają dodatkowo prompt klatki końcowej (9). Przed nimi 4 obrazy bazowe miejsc (B1–B4), których wymagają karty ujęć.
-- **Stan źródeł:** karty ujęć sc. 7 i 8 (sek. A0 nadrzędna), analizy gotowości obu scen, scenariusz E01 po ECHO-209, decyzje do ECHO-214. Okna ust podane przy ujęciach pochodzą z tabel A0.3 kart (pomiar 2026-12-07); dokładne okna z finalnego audio dojdą do kart wg ECHO-213 — klatek startowych to nie zmienia, bo każda klatka startowa ma usta zamknięte (rejestr B-113, checklista K-17).
+- **Stan źródeł:** karty ujęć sc. 7 i 8 (sek. A0 nadrzędna), analizy gotowości obu scen, scenariusz E01 po ECHO-209, decyzje do ECHO-214. Okna ust podane przy ujęciach pochodzą z tabel A0.3 kart (pomiar 2026-12-07); dokładne okna z finalnego audio dojdą do kart wg ECHO-213 — klatek startowych to nie zmienia, bo każda klatka startowa ma usta zamknięte (rejestr B-113, checklista K-17). **Aktualizacja ECHO-213, 2026-12-09:** dokładne okna z finalnego audio (sc. 7 v6, sc. 8 v3, pomiar sygnału) są w kartach (A0.4) i w `docs/produkcja/audio/OKNA_UST_sc7_sc8.md`; przy ujęciach poniżej dopisane jako „→ jest”.
 
 ## 0. Instrukcja dla właściciela (jak tego użyć)
 
@@ -258,7 +258,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | K1, statyczna |
 | Kto w kadrze i co robi | Vera sama; Marek poza kadrem z prawej |
 | Emocja | spokojna, precyzyjna, skupiona |
-| Czy mówi w tym ujęciu | TAK — Vera, okno 1,50–11,37 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Vera, okno 1,50–11,37 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,50–10,93 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | = koniec UJ8-02: żółta kreda w prawej ręce, opuszczona; tablica w stanie B |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
 | Plik wyniku | `E01_SC07_UJ8-03_start.png` |
@@ -282,7 +282,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | K2, statyczna |
 | Kto w kadrze i co robi | Marek sam; Vera poza kadrem z lewej |
 | Emocja | namysł, lekko ściągnięte brwi (milczy przed kwestią) |
-| Czy mówi w tym ujęciu | TAK — Marek, okno 2,00–8,41 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marek, okno 2,00–8,41 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 2,00–8,43 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | biała kreda w prawej ręce, opuszczona poza dolną krawędź kadru |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg` (kierunek sprawdzić jak wyżej) |
 | Plik wyniku | `E01_SC07_UJ8-04_start.png` |
@@ -306,7 +306,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | K1, statyczna |
 | Kto w kadrze i co robi | Vera (lewa, bliżej) i Marek (prawa, dalej), ramię w ramię przed tablicą |
 | Emocja | żywo, kończą sobie zdania; nie patrzą na siebie |
-| Czy mówi w tym ujęciu | TAK — Vera 1,50–3,21 s, Marek 3,30–5,14 s; klatka startowa: usta obojga zamknięte |
+| Czy mówi w tym ujęciu | TAK — Vera 1,50–3,21 s, Marek 3,30–5,14 s; klatka startowa: usta obojga zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest Vera 1,50–3,21; Marek 3,30–5,25 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | jak UJ8-02: kreda w prawych rękach; tablica stan B |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg` |
 | Plik wyniku | `E01_SC07_UJ8-05-06_start.png` |
@@ -364,7 +364,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | K2, statyczna |
 | Kto w kadrze i co robi | Marek siedzi (pierwszy plan); Vera dalej przy lewej krawędzi, nieostra |
 | Emocja | namysł, brwi lekko uniesione |
-| Czy mówi w tym ujęciu | TAK — Marek, okno 1,50–3,30 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marek, okno 1,50–3,30 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,49–3,37 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | oboje siedzą; kreda na półce |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg` (kierunek sprawdzić jak wyżej); `media/referencje/postacie/VERA_P2_35_glowny.jpg` |
 | Plik wyniku | `E01_SC07_UJ8-08_start.png` |
@@ -388,7 +388,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | K1, statyczna |
 | Kto w kadrze i co robi | Vera siedzi, sama; Marek poza kadrem z prawej |
 | Emocja | zaciekawienie, spokój |
-| Czy mówi w tym ujęciu | TAK — Vera, „Co?” (okno do przeliczenia po nagraniu); klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Vera, „Co?” (okno do przeliczenia po nagraniu); klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,28–1,83 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | siedzi; kreda na półce |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
 | Plik wyniku | `E01_SC07_UJ8-09_start.png` |
@@ -412,7 +412,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | K2, statyczna |
 | Kto w kadrze i co robi | Marek sam; Vera poza kadrem |
 | Emocja | cicho, szczerze, cień ciepła |
-| Czy mówi w tym ujęciu | TAK — Marek, okno 1,50–6,73 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marek, okno 1,50–6,73 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,50–6,74 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | siedzi |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg` (kierunek sprawdzić jak wyżej) |
 | Plik wyniku | `E01_SC07_UJ8-10_start.png` |
@@ -460,7 +460,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | K1, statyczna |
 | Kto w kadrze i co robi | Vera sama |
 | Emocja | cicho, poważnie, zmęczona duma |
-| Czy mówi w tym ujęciu | TAK — Vera, okno 1,50–3,49 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Vera, okno 1,50–3,49 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–4,02 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | siedzi |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
 | Plik wyniku | `E01_SC07_UJ8-12_start.png` |
@@ -484,7 +484,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | K2, statyczna |
 | Kto w kadrze i co robi | Marek sam; po kwestii odwraca twarz ku Verze |
 | Emocja | cicho, ciepło |
-| Czy mówi w tym ujęciu | TAK — Marek, okno 1,50–3,33 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marek, okno 1,50–3,33 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,50–2,39 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | siedzi; na starcie patrzy na tablicę |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg` (kierunek sprawdzić jak wyżej) |
 | Plik wyniku | `E01_SC07_UJ8-13_start.png` |
@@ -566,7 +566,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | K2, statyczna |
 | Kto w kadrze i co robi | Marek przy blacie (pierwszy plan); Vera dalej przy lewej krawędzi, siedzi, nieostra |
 | Emocja | rzeczowo, nie patrzy na Verę |
-| Czy mówi w tym ujęciu | TAK — Marek, okno 1,30–4,51 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marek, okno 1,30–4,51 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,30–4,53 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | Marek składa kartki obiema rękami; Vera siedzi |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_glowny.jpg` |
 | Plik wyniku | `E01_SC07_UJ8-16_start.png` |
@@ -590,7 +590,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | K1, STATYCZNA — TRYB KLATEK |
 | Kto w kadrze i co robi | Vera siedzi; w tle Marek przy blacie plecami; za chwilę Vera wstaje i idzie ku drzwiom |
 | Emocja | spokojnie, pożegnanie bez ukłonu |
-| Czy mówi w tym ujęciu | TAK — Vera, „Będę na ósmą. Dobranoc.” (okno 1,50–2,85 s ze starego nagrania, do ponownego pomiaru); klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Vera, „Będę na ósmą. Dobranoc.” (okno 1,50–2,85 s ze starego nagrania, do ponownego pomiaru); klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–3,75 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | drzwi ZAMKNIĘTE przez cały klip; krzesło zostaje w miejscu |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_tyl.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_tyl.jpg` |
 | Plik wyniku | `E01_SC07_UJ8-17_start.png` oraz `E01_SC07_UJ8-17_koniec.png` |
@@ -696,7 +696,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | KB, statyczna |
 | Kto w kadrze i co robi | Marek przy stole; Vera poza kadrem z lewej |
 | Emocja | mimochodem, nie podnosi wzroku |
-| Czy mówi w tym ujęciu | TAK — Marek, okno 1,30–4,15 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marek, okno 1,30–4,15 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,27–4,56 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | kartki w LEWEJ ręce |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg` (kierunek sprawdzić jak wyżej) |
 | Plik wyniku | `E01_SC07_UJ8-21_start.png` |
@@ -720,7 +720,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | KC, statyczna |
 | Kto w kadrze i co robi | Vera przy kuchence; Marek poza kadrem |
 | Emocja | spokojnie, z pamięci, cień ciepła w kąciku ust |
-| Czy mówi w tym ujęciu | TAK — Vera, okno 1,50–4,19 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Vera, okno 1,50–4,19 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,50–4,28 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | łyżka w PRAWEJ ręce, miesza |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
 | Plik wyniku | `E01_SC07_UJ8-22_start.png` |
@@ -744,7 +744,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | KA, STATYCZNA — TRYB KLATEK |
 | Kto w kadrze i co robi | Marek siedzi z kartkami; Vera w tle miesza; potem Marek wychodzi przejściem |
 | Emocja | codziennie, bez pośpiechu |
-| Czy mówi w tym ujęciu | TAK — Marek, okna 1,50–2,71 s i 2,98–3,57 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marek, okna 1,50–2,71 s i 2,98–3,57 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–3,59 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | koniec: kartki na stole, krzesło odsunięte ku kredensowi, przejście puste |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_glowny.jpg` |
 | Plik wyniku | `E01_SC07_UJ8-23_start.png` oraz `E01_SC07_UJ8-23_koniec.png` |
@@ -812,7 +812,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | KC, statyczna |
 | Kto w kadrze i co robi | Vera (lewa) z łyżką; Aga (prawa) patrzy w górę na mamę |
 | Emocja | Aga: przejęcie, oczy szeroko; Vera: półuśmiech |
-| Czy mówi w tym ujęciu | TAK — Aga, okno 1,50–4,76 s; klatka startowa: usta obu zamknięte |
+| Czy mówi w tym ujęciu | TAK — Aga, okno 1,50–4,76 s; klatka startowa: usta obu zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–5,15 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | łyżka w PRAWEJ ręce, uniesiona nad garnkiem |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
 | Plik wyniku | `E01_SC07_UJ8-25_start.png` |
@@ -836,7 +836,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | KC, statyczna |
 | Kto w kadrze i co robi | Vera sama; Aga poza kadrem w dole z prawej |
 | Emocja | ciepło, automatycznie, bez zastanowienia |
-| Czy mówi w tym ujęciu | TAK — Vera, okno 1,30–3,56 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Vera, okno 1,30–3,56 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,31–3,54 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | łyżka w prawej ręce |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
 | Plik wyniku | `E01_SC07_UJ8-26_start.png` |
@@ -860,7 +860,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | KA, STATYCZNA — TRYB KLATEK |
 | Kto w kadrze i co robi | start: Aga przy Verze, przejście puste; koniec: Marek w przejściu pochylony ku Adze |
 | Emocja | radość dziecka; Marek uśmiechnięty |
-| Czy mówi w tym ujęciu | TAK — Aga, okno 1,50–3,95 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Aga, okno 1,50–3,95 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–4,17 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | wydruk serii 3 dopiero od tego ujęcia; koniec: wydruk na brzegu stołu |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
 | Plik wyniku | `E01_SC07_UJ8-27_start.png` oraz `E01_SC07_UJ8-27_koniec.png` |
@@ -894,7 +894,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | KB (od okna), statyczna |
 | Kto w kadrze i co robi | Marek i Aga; Vera poza kadrem |
 | Emocja | Marek ciepło; Aga szczęśliwa |
-| Czy mówi w tym ujęciu | TAK — Marek, okno 2,30–4,13 s (podnosi Agę wcześniej, 0,3–1,8 s); klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marek, okno 2,30–4,13 s (podnosi Agę wcześniej, 0,3–1,8 s); klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 2,31–4,15 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | = koniec UJ8-27 (Marek pochylony, Aga przed nim); wydruk na stole |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
 | Plik wyniku | `E01_SC07_UJ8-28_start.png` |
@@ -992,7 +992,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | przy ostatnim rzędzie, statyczna |
 | Kto w kadrze i co robi | dyżurna sama przy swoim biurku, stoi obok pustego krzesła |
 | Emocja | rzeczowo, woła przez salę (bez krzyku) |
-| Czy mówi w tym ujęciu | TAK — dyżurna, okno 1,50–4,97 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — dyżurna, okno 1,50–4,97 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,50–5,03 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | szklanych drzwi NIE ma w kadrze |
 | Dołącz (obrazy z repo) | `media/referencje/miejsca/M02_PSE_SALA_PL_widok_S_v5.jpg` (tylna ściana; szklanych drzwi NIE pokazywać); `media/referencje/postacie/DYZURNA_30_glowny.jpg`; `media/referencje/postacie/DYZURNA_30_3_4_lewo.jpg` |
 | Plik wyniku | `E01_SC08_UJ9-02_start.png` |
@@ -1050,7 +1050,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | przy ścianie czołowej z lewej strony telefonu, wzdłuż ściany ku oknom; statyczna |
 | Kto w kadrze i co robi | Marta sama przed telefonem ściennym |
 | Emocja | zawodowo, równo |
-| Czy mówi w tym ujęciu | TAK — Marta, okno 1,50–2,73 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marta, okno 1,50–2,73 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,49–2,72 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | słuchawka NA WIDEŁKACH z prawej strony aparatu; ręce wzdłuż ciała |
 | Dołącz (obrazy z repo) | wynik bloku B4 `E01_SC08_BAZA_sciana_z_telefonem.png`; `media/referencje/postacie/MARTA_38_glowny.jpg`; `media/referencje/postacie/MARTA_38_3_4_lewo.jpg` |
 | Plik wyniku | `E01_SC08_UJ9-04_start.png` |
@@ -1098,7 +1098,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | statyczna |
 | Kto w kadrze i co robi | Marta sama, słucha |
 | Emocja | wstrzymany oddech, wzrok utkwiony |
-| Czy mówi w tym ujęciu | TAK — Marta, „Kiedy?”, okno 1,50–1,89 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marta, „Kiedy?”, okno 1,50–1,89 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–1,94 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | słuchawka przy prawym uchu |
 | Dołącz (obrazy z repo) | wynik bloku B4 `E01_SC08_BAZA_sciana_z_telefonem.png`; `media/referencje/postacie/MARTA_38_glowny.jpg` |
 | Plik wyniku | `E01_SC08_UJ9-06_start.png` |
@@ -1122,7 +1122,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | bliżej ściany, bardziej z profilu niż UJ9-04; statyczna |
 | Kto w kadrze i co robi | Marta sama przy telefonie |
 | Emocja | spokojnie, zawodowo |
-| Czy mówi w tym ujęciu | TAK — Marta, okno 1,50–3,45 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marta, okno 1,50–3,45 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–3,48 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | słuchawka przy prawym uchu, widełki aparatu PUSTE |
 | Dołącz (obrazy z repo) | wynik bloku B4 `E01_SC08_BAZA_sciana_z_telefonem.png`; `media/referencje/postacie/MARTA_38_glowny.jpg`; `media/referencje/postacie/MARTA_38_3_4_lewo.jpg` |
 | Plik wyniku | `E01_SC08_UJ9-07_start.png` |
@@ -1180,7 +1180,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | statyczna |
 | Kto w kadrze i co robi | Tomek (lewa) i Marta (prawa) |
 | Emocja | Tomek: niepokój, brwi w górę; Marta: neutralnie |
-| Czy mówi w tym ujęciu | TAK — Tomek, „Co?”, okno 1,50–2,00 s; klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Tomek, „Co?”, okno 1,50–2,00 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,47–2,10 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | = koniec UJ9-08, bliżej |
 | Dołącz (obrazy z repo) | wynik bloku B3 `E01_SC08_BAZA_telefon_scienny.png`; `media/referencje/postacie/MARTA_38_glowny.jpg`; `media/referencje/postacie/TOMEK_35_glowny.jpg`; `media/referencje/postacie/TOMEK_35_3_4_prawo.jpg` |
 | Plik wyniku | `E01_SC08_UJ9-09_start.png` |
@@ -1204,7 +1204,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | statyczna |
 | Kto w kadrze i co robi | Marta sama; Tomek poza kadrem z lewej |
 | Emocja | bardzo spokojnie, jak komunikat |
-| Czy mówi w tym ujęciu | TAK — Marta, „Ares IV milczy… ESA nie ma kontaktu. Z Piotrem też.” (okno do przeliczenia po nagraniu); klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marta, „Ares IV milczy… ESA nie ma kontaktu. Z Piotrem też.” (okno do przeliczenia po nagraniu); klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,50–7,65 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | ręce wzdłuż ciała |
 | Dołącz (obrazy z repo) | wynik bloku B4 `E01_SC08_BAZA_sciana_z_telefonem.png`; `media/referencje/postacie/MARTA_38_glowny.jpg`; `media/referencje/postacie/MARTA_38_3_4_lewo.jpg` |
 | Plik wyniku | `E01_SC08_UJ9-10_start.png` |
@@ -1228,7 +1228,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | statyczna |
 | Kto w kadrze i co robi | Tomek sam; Marta poza kadrem z prawej |
 | Emocja | patrzy, szuka jej reakcji; potem łagodnie pociesza |
-| Czy mówi w tym ujęciu | TAK — Tomek, okno 3,00–5,21 s (wcześniej 2 s samego spojrzenia); klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Tomek, okno 3,00–5,21 s (wcześniej 2 s samego spojrzenia); klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 3,00–5,26 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | ręce luźno |
 | Dołącz (obrazy z repo) | wynik bloku B3 `E01_SC08_BAZA_telefon_scienny.png`; `media/referencje/postacie/TOMEK_35_glowny.jpg`; `media/referencje/postacie/TOMEK_35_3_4_prawo.jpg` |
 | Plik wyniku | `E01_SC08_UJ9-11-12_start.png` |
@@ -1252,7 +1252,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kamera / kąt | statyczna |
 | Kto w kadrze i co robi | Marta sama |
 | Emocja | „zbyt spokojnie”: napięte ramiona, zaciśnięte palce |
-| Czy mówi w tym ujęciu | TAK — Marta, okno 1,50–3,41 s (odwraca się od 3,5 s); klatka startowa: usta zamknięte |
+| Czy mówi w tym ujęciu | TAK — Marta, okno 1,50–3,41 s (odwraca się od 3,5 s); klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,47–3,50 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | = koniec UJ9-10: patrzy w lewo na Tomka |
 | Dołącz (obrazy z repo) | wynik bloku B4 `E01_SC08_BAZA_sciana_z_telefonem.png`; `media/referencje/postacie/MARTA_38_glowny.jpg`; `media/referencje/postacie/MARTA_38_3_4_lewo.jpg`; `media/referencje/postacie/MARTA_38_tyl.jpg` |
 | Plik wyniku | `E01_SC08_UJ9-13_start.png` |

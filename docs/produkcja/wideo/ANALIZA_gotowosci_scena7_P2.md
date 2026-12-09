@@ -146,26 +146,28 @@ Metoda pomiaru:
 - okno w klipie = start z karty + zmierzona długość mowy. Plik wchodzi na oś klipu w chwili „start okna − początek mowy
   w pliku” (ECHO-153: dźwięk startuje w klatce otwarcia ust).
 
+> **Aktualizacja ECHO-213, 2026-12-09:** okna z finalnego audio (stem mowy, silencedetect −35/−40 dB) dopisane w ostatniej kolumnie jako „→ jest”; pełna tabela: `docs/produkcja/audio/OKNA_UST_sc7_sc8.md`.
+
 | Ujęcie | Kwestia (postać, głos) | Tekst | Plik [s] | Mowa w pliku [s] | Pauzy w środku [s] | Okno w klipie [s] |
 |---|---|---|---|---|---|---|
-| UJ8-03 | P2-001 Vera (Luiza) | „Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny -- zadziała na XY, ale też na część XX z anomalią chromosomową.” | 10,40 | 0,08–9,95 (9,87) | — | 1,50–11,37 |
-| UJ8-04 | P2-002 Dąbrowski (Matt) | „Masz rację. Diabeł tkwi w wariancie rs1799945.” | 7,04 | 0,12–6,53 (6,41) | 1,02–1,47 | 2,00–8,41 |
-| UJ8-05/06 | P2-003 Vera | „Właśnie. Więc musimy --” | 1,92 | 0,00–1,71 (1,71) | — | 1,50–3,21 |
-| UJ8-05/06 | P2-004 Dąbrowski | „-- wbudować drugi filtr. Tak.” | 2,40 | 0,02–1,86 (1,84) | — | 3,30–5,14 |
-| UJ8-08 | P2-005 Dąbrowski | „Wiesz, co jest w tym niezwykłe?” | 1,92 | 0,12–1,92 (1,80), **do końca pliku** | — | 1,50–3,30 |
-| UJ8-09 | P2-006 Vera | „Co?” | — | **brak audio** (plik 031 to głos Tomka, Q25) | — | po nagraniu |
-| UJ8-10 | P2-007 Dąbrowski | „Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja nie widziałem.” | 5,60 | 0,02–5,25 (5,23) | — | 1,50–6,73 |
-| UJ8-12 | P2-008 Vera | „Pracowałam nad tym od wielu lat.” | 2,08 | 0,09–2,08 (1,99), **do końca pliku** | — | 1,50–3,49 |
-| UJ8-13 | P2-009 Dąbrowski | „Dlatego mówię.” (ECHO-209; czasy z nagrania sprzed wycięcia „Wiem.”) | 2,24 | 0,01–1,84 (1,83) | — | 1,50–3,33 |
-| UJ8-16 | P2-010 Dąbrowski | „Jest późno. Jutro o ósmej mamy radę wydziału.” | 3,60 | 0,11–3,32 (3,21) | 0,96–1,43 | 1,30–4,51 |
-| UJ8-17 | P2-011 Vera | „Będę na ósmą. Dobranoc.” (ECHO-209; czasy ze starego nagrania „Wiem. Idę.”, do ponownego pomiaru) | 1,84 | 0,01–1,36 (1,35) | — | 1,50–2,85 |
-| UJ8-21 | P2-012 Dąbrowski | „Vera -- gdzie jest wydruk z serii trzeciej?” | 3,04 | 0,19–3,04 (2,85), **do końca pliku** | — | 1,30–4,15 |
-| UJ8-22 | P2-013 Vera | „Na twoim biurku, pod czerwonym segregatorem.” | 2,80 | 0,10–2,79 (2,69), **do końca pliku** | — | 1,50–4,19 |
-| UJ8-23 | P2-014 Dąbrowski | „Pod czerwonym. … Już widzę.” | 2,24 | 0,03–2,10 (2,07) | **1,24–1,51 (0,27)** | 1,50–2,71 i 2,98–3,57 |
-| UJ8-25 | P2-015 Aga (Kinga, głos dorosły) | „Mamma! Pappa powiedział, że możemy jutro do parku!” | 3,60 | 0,03–3,29 (3,26) | — | 1,50–4,76 |
-| UJ8-26 | P2-016 Vera | „Powiedział? To znaczy, że idziemy.” | 2,32 | 0,06–2,32 (2,26), **do końca pliku** | 0,73–0,97 | 1,30–3,56 |
-| UJ8-27 | P2-017 Aga (Kinga) | „Pappaaaaa. Jutro park?” | 2,80 | 0,03–2,48 (2,45) | 0,23–0,41; 1,27–1,65 | 1,50–3,95 |
-| UJ8-28 | P2-018 Dąbrowski | „Jutro park. Obiecuję.” | 2,24 | 0,03–1,86 (1,83) | 0,87–1,23 | 2,30–4,13 |
+| UJ8-03 | P2-001 Vera (Luiza) | „Tu jest problem. Wektor przy tej sekwencji nie jest wystarczająco selektywny -- zadziała na XY, ale też na część XX z anomalią chromosomową.” | 10,40 | 0,08–9,95 (9,87) | — | 1,50–11,37 → **1,50–10,93** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-04 | P2-002 Dąbrowski (Matt) | „Masz rację. Diabeł tkwi w wariancie rs1799945.” | 7,04 | 0,12–6,53 (6,41) | 1,02–1,47 | 2,00–8,41 → **2,00–8,43** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-05/06 | P2-003 Vera | „Właśnie. Więc musimy --” | 1,92 | 0,00–1,71 (1,71) | — | 1,50–3,21 → **1,50–3,21** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-05/06 | P2-004 Dąbrowski | „-- wbudować drugi filtr. Tak.” | 2,40 | 0,02–1,86 (1,84) | — | 3,30–5,14 → **3,30–5,25** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-08 | P2-005 Dąbrowski | „Wiesz, co jest w tym niezwykłe?” | 1,92 | 0,12–1,92 (1,80), **do końca pliku** | — | 1,50–3,30 → **1,49–3,37** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-09 | P2-006 Vera | „Co?” | — | **brak audio** (plik 031 to głos Tomka, Q25) | — | po nagraniu → **1,28–1,83** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-10 | P2-007 Dąbrowski | „Że zaczęłaś ten projekt jako doktorantka i teraz ty wyjaśniasz mi rzeczy, których ja nie widziałem.” | 5,60 | 0,02–5,25 (5,23) | — | 1,50–6,73 → **1,50–6,74** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-12 | P2-008 Vera | „Pracowałam nad tym od wielu lat.” | 2,08 | 0,09–2,08 (1,99), **do końca pliku** | — | 1,50–3,49 → **1,51–4,02** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-13 | P2-009 Dąbrowski | „Dlatego mówię.” (ECHO-209; czasy z nagrania sprzed wycięcia „Wiem.”) | 2,24 | 0,01–1,84 (1,83) | — | 1,50–3,33 → **1,50–2,39** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-16 | P2-010 Dąbrowski | „Jest późno. Jutro o ósmej mamy radę wydziału.” | 3,60 | 0,11–3,32 (3,21) | 0,96–1,43 | 1,30–4,51 → **1,30–4,53** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-17 | P2-011 Vera | „Będę na ósmą. Dobranoc.” (ECHO-209; czasy ze starego nagrania „Wiem. Idę.”, do ponownego pomiaru) | 1,84 | 0,01–1,36 (1,35) | — | 1,50–2,85 → **1,51–3,75** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-21 | P2-012 Dąbrowski | „Vera -- gdzie jest wydruk z serii trzeciej?” | 3,04 | 0,19–3,04 (2,85), **do końca pliku** | — | 1,30–4,15 → **1,27–4,56** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-22 | P2-013 Vera | „Na twoim biurku, pod czerwonym segregatorem.” | 2,80 | 0,10–2,79 (2,69), **do końca pliku** | — | 1,50–4,19 → **1,50–4,28** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-23 | P2-014 Dąbrowski | „Pod czerwonym. … Już widzę.” | 2,24 | 0,03–2,10 (2,07) | **1,24–1,51 (0,27)** | 1,50–2,71 i 2,98–3,57 → **1,51–3,59** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-25 | P2-015 Aga (Kinga, głos dorosły) | „Mamma! Pappa powiedział, że możemy jutro do parku!” | 3,60 | 0,03–3,29 (3,26) | — | 1,50–4,76 → **1,51–5,15** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-26 | P2-016 Vera | „Powiedział? To znaczy, że idziemy.” | 2,32 | 0,06–2,32 (2,26), **do końca pliku** | 0,73–0,97 | 1,30–3,56 → **1,31–3,54** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-27 | P2-017 Aga (Kinga) | „Pappaaaaa. Jutro park?” | 2,80 | 0,03–2,48 (2,45) | 0,23–0,41; 1,27–1,65 | 1,50–3,95 → **1,51–4,17** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ8-28 | P2-018 Dąbrowski | „Jutro park. Obiecuję.” | 2,24 | 0,03–1,86 (1,83) | 0,87–1,23 | 2,30–4,13 → **2,31–4,15** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
 
 Mowa łącznie: 17 nagrań, 52,7 s. Dochodzi P2-006, ok. 0,5 s.
 

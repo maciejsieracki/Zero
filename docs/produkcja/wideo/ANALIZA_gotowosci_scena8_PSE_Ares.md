@@ -113,16 +113,18 @@ Metoda jak w `ANALIZA_gotowosci_scena7_P2.md` sek. 5 (−35 dBFS, ramki 10 ms; z
 Pauza = przerwa między odcinkami mowy (mowa = ≥ 3 kolejne ramki > −35 dBFS), więc pojedyncze ramki ponad progiem nie
 przerywają pauzy; stąd S06-006: 2,94–3,60 s, zgodnie z oceną Evaluatora [N6 oceny].
 
+> **Aktualizacja ECHO-213, 2026-12-09:** okna z finalnego audio (stem mowy, silencedetect −35/−40 dB) dopisane w ostatniej kolumnie jako „→ jest”; pełna tabela: `docs/produkcja/audio/OKNA_UST_sc7_sc8.md`.
+
 | Ujęcie | Kwestia (postać, głos) | Tekst (scenariusz) | Plik [s] | Mowa w pliku [s] | Pauzy w środku [s] | Okno w klipie [s] |
 |---|---|---|---|---|---|---|
-| UJ9-02 | S06-001 dyżurna (Ania) | „Marta -- masz pilny na wewnętrznym. Numer trzy.” | 3,60 | 0,13–3,60 (3,47), **do końca pliku** | 0,67–0,90; 2,31–2,94 | 1,50–4,97 |
-| UJ9-04 | S06-002 Marta (Alicja) | „Kowalska, słucham.” | 1,36 | 0,12–1,35 (1,23), **do końca pliku** | — | 1,50–2,73 |
-| UJ9-06 | S06-003 Marta | „Kiedy?” | 0,48 | 0,09–0,48 (0,39), **do końca pliku** | — | 1,50–1,89 |
-| UJ9-07 | S06-004 Marta | „Rozumiem. Przekażę dalej.” | 2,32 | 0,14–2,09 (1,95) | 0,79–1,24 | 1,50–3,45 |
-| UJ9-09 | S06-005 Tomek (Maciej, plik `media/elevenlabs_historia/031_…`) | „Co?” | 0,96 | 0,12–0,62 (0,50) | — | 1,50–2,00 |
-| UJ9-10 | S06-006 Marta | „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.” | obecny 5,12 | obecny 0,09–4,42 (4,33) **bez „Z Piotrem też.”** | 2,94–3,60 | **brak audio pełnej kwestii** |
-| UJ9-11/12 | S06-007 Tomek | „Pewnie zakłócenia. Zdarzało się.” | 2,80 | 0,20–2,41 (2,21) | 1,28–1,63 | 3,00–5,21 (2 s spojrzenia przed) |
-| UJ9-13 | S06-008 Marta | „Tak. Pewnie zakłócenia.” | 2,08 | 0,07–1,98 (1,91) | 0,52–1,00 | 1,50–3,41, potem odwrót od 3,5 s |
+| UJ9-02 | S06-001 dyżurna (Ania) | „Marta -- masz pilny na wewnętrznym. Numer trzy.” | 3,60 | 0,13–3,60 (3,47), **do końca pliku** | 0,67–0,90; 2,31–2,94 | 1,50–4,97 → **1,50–5,03** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ9-04 | S06-002 Marta (Alicja) | „Kowalska, słucham.” | 1,36 | 0,12–1,35 (1,23), **do końca pliku** | — | 1,50–2,73 → **1,49–2,72** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ9-06 | S06-003 Marta | „Kiedy?” | 0,48 | 0,09–0,48 (0,39), **do końca pliku** | — | 1,50–1,89 → **1,51–1,94** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ9-07 | S06-004 Marta | „Rozumiem. Przekażę dalej.” | 2,32 | 0,14–2,09 (1,95) | 0,79–1,24 | 1,50–3,45 → **1,51–3,48** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ9-09 | S06-005 Tomek (Maciej, plik `media/elevenlabs_historia/031_…`) | „Co?” | 0,96 | 0,12–0,62 (0,50) | — | 1,50–2,00 → **1,47–2,10** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ9-10 | S06-006 Marta | „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.” | obecny 5,12 | obecny 0,09–4,42 (4,33) **bez „Z Piotrem też.”** | 2,94–3,60 | **brak audio pełnej kwestii** → **1,50–7,65** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ9-11/12 | S06-007 Tomek | „Pewnie zakłócenia. Zdarzało się.” | 2,80 | 0,20–2,41 (2,21) | 1,28–1,63 | 3,00–5,21 (2 s spojrzenia przed) → **3,00–5,26** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ9-13 | S06-008 Marta | „Tak. Pewnie zakłócenia.” | 2,08 | 0,07–1,98 (1,91) | 0,52–1,00 | 1,50–3,41, potem odwrót od 3,5 s → **1,47–3,50** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
 
 Mowa łącznie: 15,99 s, a po dograniu „Z Piotrem też.” ok. 17 s. Szacunek nowego S06-006: ok. 5,3–5,6 s mowy (+1,0–1,3 s).
 UJ9-10 przy starcie 1,50 s kończy mowę ok. 6,8–7,1 s; klip 8 s mieści to z zapasem ok. 0,9 s. To szacunek, bo brak audio.
