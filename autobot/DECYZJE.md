@@ -949,3 +949,7 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   4. Bramka przechodzi niezależną kontrolę (Evaluator + Final Control) przed przekazaniem instrukcji na zewnątrz lub przed
      własnym generowaniem; wynik zapisany w rejestrze.
 - Zapis błędu w rejestrze błędów E01 i punkt bramki w checklistach — temat PROCES (osobny, z oceną).
+- Uzupełnienie (właściciel, 2026-12-09): „Jak będziesz robił kolejne sceny, to błędy z przygotowania wytycznych do tej sceny
+  postaraj się wykorzystać do poprawienia procesu.” → Stała zasada: po każdej paczce/scenie błędy z oceny i FC trafiają do
+  rejestru błędów i do bramki gotowości/checklist PRZED przygotowaniem wytycznych do kolejnej sceny (przegląd „lekcje
+  z poprzedniej sceny” jako punkt bramki).
