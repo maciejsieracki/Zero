@@ -1,6 +1,6 @@
 # FC PRZYGOTOWANIE-sc11 (Final Control, AutoBot)
 
-Wytwór: c945598, 8fcb36a, 5e6a3d1. Oceny r1–r3. Sprawdzałem własnymi poleceniami.
+Wytwór: c945598, 8fcb36a, 5e6a3d1. Oceny r1–r3.
 
 **Werdykt FC: PASS**
 
@@ -19,7 +19,7 @@ Instrukcja jest wykonalna. Mówi, co pobrać, i podaje kolejność 2→BZ1→BZ2
 „Żadna decyzja nie blokuje” uznaję za bezpieczne. D3 dotyczy tylko bloku 9, a domyślny wariant wynika z mapy karty. D2 ma tło opisane w karcie (bez akcji), a czat GPT jest opłacony z góry, więc zła decyzja kosztuje tylko czas.
 
 ## 5. Decyzje
-Każda decyzja ma warianty A/B (D2 także C), domyślny wariant, źródła i bloki. Orkiestrator może je zadać właścicielowi bez zmian.
+Każda decyzja ma warianty A/B (D2 także C), domyślny wariant, źródła i bloki. Gotowe do zadania właścicielowi.
 
 ## Uwagi (nie blokują)
 - **F1:** wybór D2=B wymusza kaskadę blok 2 → BZ1 → BZ2 → bloki z BZ1/BZ2. Analiza tego nie wylicza. Przy D1=B do poprawy jest 14/16 obrazów.
