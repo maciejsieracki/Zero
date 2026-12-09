@@ -12,3 +12,14 @@ Wytwór: `media/grafika_brief/REF_MALA_AGA_sc7.md` @ 486c8a9.
 5. **Allowlista/sekrety.** Commity tematu: 591d31d (ten plik + 1 linia w BRIEF sek. 3), 486c8a9 (tylko ten plik). Brak sekretów i identyfikatorów modeli asystenta w wytworze. OK.
 
 Po poprawce zdania BG-01 (r3) FC może przyjąć pakiet bez innych zmian. BG-06 pozostaje ☐.
+
+## Runda 3 (faf6e36, ocena r3 efb0af1) — rundy 3/3
+
+**Werdykt: ODRZUCONA.**
+
+1. **BG-01.** Moje zdanie zastępcze jest w BG-01 dosłownie i oddziela decyzję właściciela (wygląd, twarz) od odczytu orkiestratora (zgoda na wygenerowanie). Operator dopisał jeszcze: „Generation waits for the owner's explicit confirmation”. Zmienił też wynik na ☐. Zmiany są spójne i ostrożniejsze. OK.
+2. **Diff.** Jest 1 linia, tylko wiersz BG-01 w `REF_MALA_AGA_sc7.md`. OK.
+3. **§4.0 „READY”: blokuje.** Tabela statusów to część wykonawcza zlecenia. Obraz A ma w niej status READY, a BG-01 ☐ (czeka na właściciela) i BG-06 ☐ stoją dopiero na końcu pliku, w §7. Generator albo osoba wysyłająca czyta §4.0 jako „można robić A”. To ten sam mechanizm co L1/B-238: status w briefie pozwolił generować mimo blokady. Dziś te same zmiany w BG-01 sprawiły, że A nie jest gotowe, więc to nie jest kosmetyka.
+   **Poprawka (§4.0, wiersz A, kolumna Status):** „READY — owner checks A first” → „WAITS — BG-01 (owner's confirmation) and BG-06; then owner checks A first”.
+
+Licznik rund jest wyczerpany (3/3), więc temat wymaga eskalacji do właściciela albo decyzji orkiestratora o rundzie dodatkowej.
