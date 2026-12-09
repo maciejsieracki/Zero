@@ -6,7 +6,7 @@ Evaluator, 2026-12-09. Wytwór: commit `149373e` (4 pliki). Moja metoda pomiaru:
 
 ## Punkty
 
-1. **Wszystkie 23 okna sc. 10 zgadzają się z moim pomiarem w ±0,1 s.** Karta A0.5 przechodzi automatyczne porównanie. Dziewięć poprawionych okien (pomiar → karta):
+1. **Wszystkie 23 okna sc. 10 zgadzają się z moim pomiarem w ±0,1 s.** Dziewięć poprawionych okien (pomiar → karta):
 
 | Ujęcie | Mój pomiar | Karta |
 |---|---|---|
@@ -36,8 +36,8 @@ Przebieg w klipie, w oknach po 20 ms:
 | 2,50 | −24 dB | 1750/s |
 | 2,52 | −16 dB | 500/s |
 
-Do ok. 2,48 s sygnał jest cichy i szumowy: wysoka liczba przejść przez zero oznacza przydech lub wdech, a nie głos. Dźwięczna mowa („Nie”) zaczyna się ok. 2,49–2,50 s, czyli tam, gdzie zaczyna się okno 2,50. **Uwaga:** to wdech przed słowem, a nie mowa, więc startu okna nie trzeba przesuwać. Usta mogą się lekko rozchylić od ok. 2,45 s.
+Do ok. 2,48 s sygnał jest cichy i szumowy: wysoka liczba przejść przez zero oznacza przydech lub wdech, a nie głos. Dźwięczna mowa („Nie”) zaczyna się ok. 2,49–2,50 s, czyli tam, gdzie zaczyna się okno 2,50. **Uwaga:** to wdech przed słowem, a nie mowa, więc startu okna nie trzeba przesuwać.
 
 ## T−5
 
-Nota przy UJ14-01 jest zgodna z sygnałem: w ścieżce 0–4 s jest cyfrowa cisza (−inf). Przycięcie do ≤ 3 s dotyczy tylko montażu obrazu.
+Nota przy UJ14-01 jest zgodna z sygnałem: w ścieżce 0–4 s jest cyfrowa cisza (−inf).
