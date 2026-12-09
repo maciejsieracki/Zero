@@ -991,3 +991,35 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Skutek: zmiany przyjmuję do zakresu tematu PO FAKCIE i zapisuję to jawnie jako odstępstwo procesu (brak nie jest uzupełniany
   wstecz w zleceniu). Lekcja do bramki: przy przepisaniu wariantu inscenizacji allowlista obejmuje wszystkie sekcje briefu,
   które ten wariant wymieniają (sprawdzić grepem nazwy wariantu przed dispatchem).
+
+## ECHO-232 (2026-12-09) — Q88 = B: klatka UJ9-02 (widok sali sc. 8) w paczce poprawek 01 — opis poprawiony pod nowy układ sali
+
+- Właściciel: „Q88b”.
+- Kontekst: GRAF-POPRAWKI-PACZKA01-sc7-sc8 wyczerpał 3 rundy (r3 FAIL: prompt UJ9-02 pokazuje rząd Marty w pełni obsadzony,
+  sprzecznie z ECHO-224 — puste stanowisko z telefonem). Przeróbka sc. 8 (KARTY-sc8-D6B) przyjęta przez FC.
+- Skutek: zgoda na JEDNĄ dodatkową rundę (r4) wyłącznie na przepisanie promptu UJ9-02 zgodnie z przyjętą kartą sc. 8
+  (4. rząd Marty, puste stanowisko obok, liczba operatorów wg karty); UJ9-02 zostaje na białej liście. Potem Evaluator i FC.
+  Licznik zachowany, ID bez zmian.
+
+## ECHO-233 (2026-12-09) — Q89 = A: porządki w karcie sc. 7 — przywrócić czas kartek UJ8-15 wg ECHO-222
+
+- Właściciel: „Q89a”.
+- Kontekst: PORZADKI-sc7-sc8-kosmetyka wyczerpał 3 rundy (r3 FAIL: operator zmienił UJ8-15 na 3,46–5,06, poza out 5,0,
+  sprzecznie z ECHO-222).
+- Skutek: zgoda na JEDNĄ dodatkową rundę (r4) wyłącznie na przywrócenie 3,46–4,22 w karcie i spójny wiersz w sek. 6 OKNA_UST.
+  Potem Evaluator i FC. Licznik zachowany, ID bez zmian.
+
+## ECHO-234 (2026-12-09) — Q90 = A: generujemy obraz wzorcowy małej Agi do akceptacji właściciela
+
+- Właściciel: „Q90a”.
+- Skutek: zgoda na wygenerowanie 4 obrazów wzorcowych małej Agi (A: twarz, B: sylwetka, C: ¾, D: ekspresja UJ8-25) wg
+  REF_MALA_AGA_sc7.md; wieku nie podajemy liczbą (ECHO-223). Obraz A najpierw, B–D po akceptacji A. Ujęcia D2 sc. 7
+  (UJ8-24 koniec, -25, -27, -28, -29) czekają na akceptację. Koszt generowania przez API podam przed pierwszym użyciem
+  (ECHO-220). Zamyka blokadę Q-10 / RF-Z6 (BG-01 pliku REF).
+
+## ECHO-235 (2026-12-09) — Q91 = A: status obrazu A w pliku małej Agi — dodatkowa runda na korektę
+
+- Właściciel: „Q91a”.
+- Kontekst: GRAF-sc7-REF-MALA-AGA-ECHO223 wyczerpał 3 rundy (FC r3: §4.0 „READY” przy otwartych BG-01/BG-06).
+- Skutek: zgoda na JEDNĄ dodatkową rundę (r4) wyłącznie na: §4.0 status zgodny z bramką oraz BG-01 = zamknięte przez ECHO-234.
+  Potem Evaluator i FC. Licznik zachowany, ID bez zmian.
