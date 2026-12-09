@@ -39,7 +39,9 @@ SZAFA_SRC, SZAFA_T, SZAFA_OUT = "media/scena2/wideo/S2-H.mp4", 3.5, "media/scena
 OPIS = {
     "M09_UW_LABORATORIUM_TABLICA_glowny.jpg": "university laboratory with the green blackboard (scene 7, lab); base for block B1",
     "M10_KUCHNIA_VERA_MAREK_glowny.jpg": "family kitchen (scene 7); must be MIRRORED in block B2 before use",
-    "M02_PSE_SALA_PL_popoludnie_v6.jpg": "full dispatch room, afternoon (scene 8); base for block B3",
+    "M02_PSE_SALA_PL_popoludnie_v6.jpg": "full dispatch room, afternoon (scene 8); scene 8 room base together with REF_sala_pelna_FINAL_do_akceptacji.jpg (ECHO-225); room exactly as in scenes 3 and 6, no wall telephone (ECHO-224)",
+    "REF_sala_pelna_FINAL_do_akceptacji.jpg": "full dispatch room board, accepted as the scene 8 room base (ECHO-225)",
+    "UJ7-01_start_v5.jpg": "accepted scene 6 frame: empty desk directly to Marta's LEFT with the desk telephone (ECHO-224)",
     "M02_PSE_SALA_PL_glowny_v6.jpg": "dispatch room main view; shows the grey two-door cabinet (UJ9-16)",
     "M02_PSE_SALA_PL_widok_S_v5.jpg": "dispatch room back wall (duty officer background, UJ9-02); do not show the glass doors",
     "S6-stanowisko_ref_v6.jpg": "Marta's desk, canon from scene 6",

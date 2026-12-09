@@ -120,8 +120,8 @@ mierzyłem ramki 10 ms w odległości do 20 dB od szczytu, a wynik podaję w sek
 | UJ8-16 | składa 0–1,1; stuk 4,7; bierze stos 4,7–7,0 | 0,10–0,67; 4,70; 5,60–6,15 | tak |
 | UJ8-17 | wstaje 3,5–4,9 (było 4,0–5,0 w r2) | krzesło 3,50–4,13 (JSON 3,50–4,86) | poprawione |
 | UJ8-18 | klamka 0,8; drzwi zamknięte 2,7 | 0,80; 2,70 | tak |
-| UJ8-20 | przewraca kartkę ok. 2,4 (r4: było 2,3; pierwotnie 2,5) | szelest 2,27–3,21, pierwszy szczyt 2,28, środek energii 2,75 | poprawione |
-| UJ8-23 | kartki 3,6–4,3; wstaje 3,9–5,3 (było „w pauzie”) | kartki 3,64–4,36; krzesło 3,90–5,30 | poprawione |
+| UJ8-20 | przewraca kartkę ok. 2,4 (r4: było 2,3; pierwotnie 2,5) | kartka 2,38–3,08, szczyt 2,52 [było: szelest 2,27–3,21, pierwszy szczyt 2,28, środek energii 2,75 (2,28 = łyżka w garnku) → jest (PORZADKI-sc7-sc8, zgodnie z os_v6.json i FC)] | poprawione |
+| UJ8-23 | kartki 3,6–4,3; wstaje 3,9–5,3 (było „w pauzie”) | kartki 3,46–4,26; krzesło 3,90–5,26 [było: kartki 3,64–4,36; krzesło 3,90–5,30 (końce 4,36 i 5,30 to nakładające się krzesło i łyżka w garnku 2,88–6,88; krzesło w osi kończy się w 5,26) → jest (PORZADKI-sc7-sc8, zgodnie z os_v6.json i FC)] | poprawione |
 | UJ8-24 | bieg 0,5–2,6 | 0,40–2,52 | tak |
 | UJ8-27 | bieg Agi 0,3–1,3; wydruk 2,0–2,8 | 0,30–1,21; 2,10 | tak |
 | UJ8-28 | podnosi 0,3–1,8; śmiech od 4,2 | 0,40–1,35; 4,25 | tak |
