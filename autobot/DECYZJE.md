@@ -955,3 +955,27 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   z poprzedniej sceny” jako punkt bramki).
 - Sprostowanie orkiestratora (2026-12-09): w ECHO-227 „6 klatek sc. 8 do wyrzucenia” → poprawnie 5 klatek wstrzymanych przez D6
   (UJ9-04, -05, -06, -07, -10; FC P01-d); UJ9-03 nie było w paczce 01. Skutek dla decyzji: brak.
+
+## ECHO-228 (2026-12-09) — Q43 = B: gabinet Very (sc. 10) — obrazy wzorcowe generujemy według karty, do akceptacji
+
+- Właściciel: „Q43 B”.
+- Skutek: 4 obrazy wzorcowe gabinetu (BV1–BV4) według opisu z karty P3 (tylna ściana bez okna); do akceptacji właściciela
+  PRZED klatkami bloków 27–45. P3-D1 rozstrzygnięte; klatki gabinetu czekają na akceptację referencji (bramka BG-01/BG-04).
+
+## ECHO-229 (2026-12-09) — Q44 = B: kuchnia w sc. 10 taka jak w sc. 7 (odbita, 3 krzesła)
+
+- Właściciel: „Q44 B”.
+- Skutek: karta sc. 10 (P3), brief i instrukcja przepisane pod kuchnię ze sc. 7 (M10 w lustrze, 3 krzesła, ten sam układ);
+  przyjęte klatki kuchni sc. 7 (UJ8-22, -26, -30) są wzorcem ciągłości. P3-D2 rozstrzygnięte.
+
+## ECHO-230 (2026-12-09) — Q45 = B: zdjęcie w telefonie (sc. 9) — generujemy według karty, wygląd do akceptacji przed wideo
+
+- Właściciel: „Q45 B”.
+- Skutek: zdjęcie profilowe „Aga z dwiema małymi dziewczynkami w słonecznym parku” generowane według karty; wygląd do
+  akceptacji przed wideo. Wieku dziewczynek nie podajemy liczbą (jak ECHO-223). D-S9-1 rozstrzygnięte.
+
+## ECHO-231 (2026-12-09) — Q46 = A: rozmowa w gabinecie Very po polsku
+
+- Właściciel: „Q46 A”.
+- Skutek: zostają obecne polskie nagrania; dogrywamy tylko P3-015 i P3-022 (po polsku) i składamy ścieżkę dialogową sc. 10 v4.
+  P3-D7 / Q-05 rozstrzygnięte. Docelowa jednolita decyzja językowa dla odcinka — osobno, jeśli będzie potrzebna.
