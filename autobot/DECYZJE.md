@@ -1055,3 +1055,7 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - l. 42: „blocks 30–45 … from the brief” nie wyłącza bloków 31 i 44;
   - l. 135: blok 18 przypisany do „table A”, a jest w B.
   Wiążąca dla agenta graficznego jest kolejność i statusy z INSTRUKCJA_DLA_CZATU, czyli z tematu INSTRUKCJA-sc8-SPOJNOSC.
+
+### NOTA ORKIESTRATORA (2026-12-09) — INSTRUKCJA-sc8-SPOJNOSC r2 (1b8c5f3): odstępstwa zapisane PO FAKCIE
+- Pole „Plik wyniku” bloków 1, 22 i 23 w briefie dostało `_v3`/`_v2`. To poza allowlistą (miała obejmować tylko statusy). Przyjmuję po fakcie jako odstępstwo procesu, bez antydatowania. Powód: nazwy muszą być spójne z wynikami paczki poprawek 01 i z polem „Dołącz” bloku 18 oraz klatek końcowych 22 i 23.
+- Etykieta statusu ma postać „WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.x”, bo skrypt sam dokleja przedrostek. Przyjmuję ją warunkowo. Evaluator r2 ocenia, czy agent graficzny odczyta ją jednoznacznie razem z krokiem 4 i pkt 5. Jeśli nie, poprawka skryptu idzie osobnym tematem.
