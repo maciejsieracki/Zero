@@ -120,7 +120,7 @@ Each frame has at most **5 evaluated passes**. The counter started with the firs
 ### 0.6 Dependencies
 
 - Each block keeps the input matrix of its source block in the brief (field „Dołącz”). Where this file adds an input, it says why.
-- **A block that attaches the result of another block inherits that block's decisions and statuses.** If the input is HELD (D2, D6) or WAIT, the frame that uses it is HELD or WAIT too.
+- **A block that attaches the result of another block inherits that block's decisions and statuses.** If the input is HELD (D2) or WAIT, the frame that uses it is HELD or WAIT too.
 - **Kitchen base — one rule (replaces the brief's B2).** The brief's base image B2 is not in the repository and is not used here; your own earlier B2 result is not used either (it was never evaluated, ECHO-219). For every kitchen frame:
   1. download https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg;
   2. flip it horizontally (left-right) **once**, with no other change (no crop, no resize, no colour change), and save it as **`M10_mirrored.png`**;
