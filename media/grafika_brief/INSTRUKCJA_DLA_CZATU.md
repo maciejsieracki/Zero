@@ -98,6 +98,7 @@ Download each image when a block's „Dołącz” field names it. You may also d
   - one line on anything that differs from the prompt.
 - Then **wait for the word "dalej"** before the next block. If the owner writes what to fix, change only that.
 - The owner uploads the finished images to `media/grafika_wyniki/E01_sc7_sc8/` in the repository.
+- After each image, apply `media/grafika_brief/INSTRUKCJA_WERYFIKACJI_ZDJEC.md` (verification checklist): https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/INSTRUKCJA_WERYFIKACJI_ZDJEC.md
 
 ## Step 7. If a file cannot be downloaded
 
