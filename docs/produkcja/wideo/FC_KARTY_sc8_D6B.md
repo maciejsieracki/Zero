@@ -9,3 +9,11 @@ Final Control, 2026-12-09. Wytwór: 8c3754e, c54609d, cacf422, f576db8. **Werdyk
 5. **Allowlista — NIE.** Plikowo zgodne. Brak sekretów i identyfikatorów modeli. Skrypt używa tylko `re` i `sys`, bez sieci. Ale 8c3754e zmienia w briefie sekcje spoza przekazanej allowlisty i spoza rozszerzenia r2: sek. 0 (l. 6, pkt 2), sek. 1 (lista „Dołącz”), sek. 3 (wiersze Marta i Tomek), bloki B3/B4 (usunięte), sek. 7 i sek. 8. Zmiany są minimalne, ze śladami, wynikają z ECHO-224 i mieszczą się w GOAL, ale nie obejmuje ich żadna decyzja. Oceny sprawdzały tylko listę plików.
 
 **Poprawka (bez zmian w plikach):** orkiestrator zapisuje w rejestrze rozszerzenie allowlisty na sekcje z pkt 5. Wtedy FC przyjmuje temat bez nowej rundy (licznik 3/3).
+
+## Ponowna kontrola (nota orkiestratora f9cf85b)
+
+**Werdykt: ODRZUCONA** (nota jest niepełna; treść bez zarzutów).
+
+- **Pokrycie.** Porównałem `git show 8c3754e` z notą. Nota obejmuje sek. 0, 1, 3, 7, 8 i B3/B4. Nie obejmuje trzech miejsc, które 8c3754e też zmienił. Moja lista w pkt 5 ich nie miała, to mój błąd. Brakuje: (1) nagłówka pliku, l. 6 (liczba obrazów bazowych, przed sek. 0); (2) sek. 4.3 poza geometrią sali (referencje, układ, ciągłość), bo rozszerzenie r2 dotyczyło tylko geometrii; (3) sek. 6, wierszy D6, D7 i D9, bo rozszerzenie r2 dotyczyło tylko powodu wstrzymania (D2).
+- **GOAL.** Wszystkie zmiany to wykonanie ECHO-224 i ECHO-225. Jedyny wyjątek to dopisane w sek. 8 „-223”, wpis na liście źródeł bez zmiany treści. Nic nie wykracza poza GOAL.
+- **Poprawka.** Dopisać do noty (1)–(3). Po tym wpisie FC przyjmuje temat.
