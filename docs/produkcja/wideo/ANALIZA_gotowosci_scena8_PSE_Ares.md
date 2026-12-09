@@ -19,15 +19,15 @@ generowano. Obowiązuje karta `docs/produkcja/wideo/KARTY_UJEC_scena6.md`: najpi
 | Karta ujęć (16 klipów) | jest; sek. A0 dodana w tym temacie | `KARTY_UJEC_scena6.md` |
 | Audio | 8 nagrań. **S06-006 bez „Z Piotrem też.”** (kanon po ECHO-111 8A) — brak audio pełnej kwestii | `media/elevenlabs_nowe/E01/`; scenariusz L1385–1386 |
 | Głosy | Marta (Alicja), Tomek (Maciej, plik 031 z historii dla „Co?”), dyżurna (Ania). Zgodne ze specyfikacją | `spec_tts_E01_brakujace.json` |
-| Referencje sali | pełna sala `M02_PSE_SALA_PL_*_v6` (PASS runda 5). **Plansza czeka na akceptację** | `OCENA_referencji_sali_pelnej_runda5.md`; ECHO-201 |
-| Telefon ścienny | **nie ma go na żadnej referencji**; do dodania przez GPT na pełnej sali | karta sek. 1, 5 pkt 1–2 |
+| Referencje sali | pełna sala `M02_PSE_SALA_PL_*_v6` (PASS runda 5). [było: „Plansza czeka na akceptację”] **Plansza `REF_sala_pelna_FINAL_do_akceptacji.jpg` przyjęta jako baza sc. 8 (ECHO-225 = Q40 A)** | `OCENA_referencji_sali_pelnej_runda5.md`; ECHO-201 |
+| Telefon (ECHO-224 = Q39 B) | było: „Telefon ścienny — nie ma go na żadnej referencji; do dodania przez GPT na pełnej sali” → jest: **telefon biurkowy na pustym stanowisku bezpośrednio po LEWEJ Marty** — jest już na referencji `media/scena5/klatki/UJ7-01_start_v5.jpg`; sala bez zmian jak w sc. 3 i 6 | karta A0.5; ECHO-224 |
 | Stanowisko Marty | kanon ze sceny 6: `media/scena5/klatki/S6-stanowisko_ref_v6.jpg`, tło `UJ7-11_start_v5.jpg` | `DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` |
 | Postacie | `MARTA_38_*`, `TOMEK_35_*`, `DYZURNA_30_*` — komplet | karta sek. 2 |
 | Tło dźwiękowe | stem tła sceny 6 v4 (wzorzec) | `POMIAR_poziomow_E01_sc0-6.md` |
 | Muzyka | brak pliku dla sceny 8; w bibliotece TM-01 sceny 6 | `MUZYKA_E01_opis_scen.md` (tam stare „NIE”) |
 
 Wniosek:
-- **14 z 16 ujęć można zacząć od klatek** po akceptacji planszy pełnej sali i obrazu z telefonem ściennym.
+- **14 z 16 ujęć można zacząć od klatek** [było: „po akceptacji planszy pełnej sali i obrazu z telefonem ściennym” → jest (ECHO-224, ECHO-225): plansza przyjęta, obraz z telefonem niepotrzebny; kolejność wg macierzy zależności w karcie A0.5].
 - UJ9-10 czeka na nowe nagranie z „Z Piotrem też.”.
 - UJ9-13 jest gotowe, ale jego start zależy od końca UJ9-10 tylko w montażu.
 
@@ -37,12 +37,12 @@ Wniosek:
 |---|---|---|---|---|---|---|
 | UJ9-01 | sala, Marta przy konsoli, Tomek przy mapie (gestem, usta zamknięte) | ogólny od szklanych drzwi | S | 4 | — | po akceptacji pełnej sali |
 | UJ9-02 | dyżurna woła przez salę | średni, dyżurna sama | S | 8 | S06-001 | tak |
-| UJ9-03 | Marta odkłada długopis, wstaje, idzie do telefonu | średni szeroki | K | 7 | — | tak |
-| UJ9-04 | „Kowalska, słucham.” | średni przy telefonie ściennym | S | 5 | S06-002 | po obrazie z telefonem |
-| UJ9-05 | słucha, „coś w niej zatrzymuje się” | zbliżenie | S | 9 | — | po obrazie z telefonem |
+| UJ9-03 | Marta odkłada długopis, wstaje, dwa kroki do telefonu biurkowego na pustym stanowisku obok [ECHO-224; było: „idzie” przez salę] | średni szeroki z tyłu-z prawej | K | 7 | — | tak |
+| UJ9-04 | „Kowalska, słucham.” | średni przy telefonie biurkowym pustego stanowiska [ECHO-224; było: „przy telefonie ściennym”] | S | 5 | S06-002 | tak, po klatce końcowej UJ9-03 [było: „po obrazie z telefonem”] |
+| UJ9-05 | słucha, „coś w niej zatrzymuje się” | zbliżenie | S | 9 | — | tak, po klatce UJ9-04 [ECHO-224; było: „po obrazie z telefonem”] |
 | UJ9-06 | „Kiedy?” i słucha | duże zbliżenie z dołu | S | 11 | S06-003 | tak |
-| UJ9-07 | „Rozumiem. Przekażę dalej.”, odkłada słuchawkę | zbliżony z boku | S | 6 | S06-004 | po obrazie z telefonem |
-| UJ9-08 | stoi; Tomek podchodzi od telebimu | średni szeroki, dwójka z boku | K | 5 | — | po obrazie z telefonem |
+| UJ9-07 | „Rozumiem. Przekażę dalej.”, odkłada słuchawkę | zbliżony z boku | S | 6 | S06-004 | tak, po klatce UJ9-04 [ECHO-224; było: „po obrazie z telefonem”] |
+| UJ9-08 | stoi; Tomek podchodzi od telebimu przejściem środkowym | średni szeroki, dwójka z przejścia środkowego | K | 5 | — | tak, po klatce końcowej UJ9-03 i UJ9-01 [ECHO-224; było: „po obrazie z telefonem”] |
 | UJ9-09 | Tomek: „Co?” | zbliżenie dwójki | S | 4 | S06-005 | tak |
 | UJ9-10 | „Ares IV milczy… ESA nie ma kontaktu. Z Piotrem też.” | zbliżenie Marty | S | 8 (do przeliczenia) | S06-006 | **nie: brak audio pełnej kwestii** |
 | UJ9-11/12 | Tomek patrzy; „Pewnie zakłócenia. Zdarzało się.” | zbliżenie Tomka | S | 7 | S06-007 | tak |
@@ -85,19 +85,19 @@ Rekwizyty, liczby stałe:
 - **na biurku Marty:** 2 monitory, 1 klawiatura, 1 mysz, JEDEN czarny telefon stacjonarny przy PRAWYM monitorze, 1 zestaw
   słuchawek nausznych z mikrofonem, 1 czarny smartfon służbowy, 1 czarny długopis (od UJ9-03 leży na blacie z prawej od
   klawiatury);
-- **na ścianie czołowej:** 1 telefon ścienny, jasnoszary, słuchawka na spiralnym przewodzie, widełki z prawej;
+- **na pustym stanowisku obok Marty (po jej LEWEJ):** 1 czarny telefon biurkowy (ten sam model co na każdym biurku), na lewym końcu blatu przy lewym monitorze, słuchawka na widełkach wzdłuż lewego boku, czarny spiralny przewód, zielona lampka linii; krzesło wsunięte [ECHO-224; było: „na ścianie czołowej: 1 telefon ścienny, jasnoszary …”];
 - **szafa:** 1, szara, dwudrzwiowa, z lewej od telebimu, zamknięta.
 
 | Ujęcie | Klatka startowa: rdzeń opisu pod GPT (EN) | Osoby w pierwszym planie | Ciągłość, na co patrzy Evaluator |
 |---|---|---|---|
 | UJ9-01 | wide shot of the full dispatch room from the glass doors toward the front wall: ONE large screen with a calm green map of Poland frame-left in the back; Marta seen from behind 3/4 at her desk in the second row, frame-right, pen in her right hand; Tomek standing on the free strip in front of the screen frame-left, gesturing at it; every other desk occupied by a working operator; the desk next to Marta empty | 2 + operatorzy | jeden telebim; jedno wolne biurko obok Marty; usta zamknięte |
 | UJ9-02 | medium (waist-up) of the duty officer alone at her desk in the last row, standing next to her empty chair, 3/4 looking frame-left across the room; long interior window behind; glass doors NOT in frame | 1 + operatorzy w tle | kucyk, kremowa koszula |
-| UJ9-03 (K) | first: Marta seated at her desk (as `S6-stanowisko_ref_v6`), head turned frame-right over her shoulder, pen in right hand; last: her chair pushed back 0.5 m, empty, pen on the desk right of the keyboard, Marta out of frame right | 1 → 0 | telefon stacjonarny przy PRAWYM monitorze; słuchawki i smartfon na biurku |
-| UJ9-04 | medium of Marta alone facing the light-grey wall phone 0.5 m from the wall, handset hanging on the RIGHT-side hook, hands at her sides; camera at the front wall to the left of the phone; windows behind | 1 | jeden telefon ścienny |
+| UJ9-03 (K) | [ECHO-224] first: from behind-right, Marta seated at her desk frame-right, pen in right hand, the empty neighbouring desk with its black desk phone centre-left; last: her chair pushed back 0.5 m, empty, pen on the desk right of the keyboard, Marta standing at the neighbour's desk facing its phone, right hand above the handset [było: „Marta out of frame right”] | 1 → 1 | telefon przy PRAWYM monitorze Marty nietknięty; telefon sąsiedniego stanowiska na lewym końcu blatu |
+| UJ9-04 | [ECHO-224] medium of Marta alone standing at the empty neighbouring desk, facing its black desk phone, right hand just above the handset on the hook; camera in the central aisle at the left end of the console; windows far behind [było: opis przy aparacie na ścianie] | 1 | jeden telefon na stanowisku |
 | UJ9-05 | close (shoulders) of Marta, 3/4 frame-left, handset at her RIGHT ear held in her RIGHT hand, earpiece to the ear and mouthpiece toward the mouth | 1 | prawe ucho; nie widać „dwóch słuchawek” |
 | UJ9-06 | big close-up, slightly low angle, almost frontal, handset at the right ear | 1 | jak UJ9-05 |
-| UJ9-07 | close (chest) from the side near the wall, wall phone in frame, empty hook, handset at the right ear | 1 | widełki puste |
-| UJ9-08 (K) | first: Marta standing at the wall phone (handset on the hook), Tomek at the screen frame-left; last: Tomek standing 1 m frame-left of Marta, facing frame-right | 2 | Tomek startuje tam, gdzie był w UJ9-01 |
+| UJ9-07 | [ECHO-224] close (chest) from the side, desk phone on the desk at the lower frame-left with the hook empty, handset at the right ear, coiled cord down to the base [było: kadr przy ścianie z aparatem] | 1 | widełki puste; odłożenie 4,80 s |
+| UJ9-08 (K) | [ECHO-224] first: from the central aisle toward the front wall, Marta standing at the neighbour's desk frame-right (handset on the hook), Tomek far back in front of the screen; last: Tomek in the central aisle 1 m frame-left of Marta, facing frame-right [było: „Marta standing at the wall phone”] | 2 | Tomek startuje tam, gdzie był w UJ9-01 |
 | UJ9-09 | tight two-shot from the side: Tomek frame-left facing right, Marta frame-right facing left | 2 | — |
 | UJ9-10 | close of Marta alone, 3/4 frame-left (toward Tomek off-frame), windows with warm light behind, hands at her sides | 1 | — |
 | UJ9-11/12 | close of Tomek alone, 3/4 frame-right, green screen softly behind | 1 | telebim zielony |
@@ -149,8 +149,8 @@ Okno liczy się z pomiaru po nagraniu.
 | Nr | Ryzyko | Skutek | Zapobieganie | Źródło |
 |---|---|---|---|---|
 | R1 | S06-006 bez „Z Piotrem też.” | scena niezgodna z kanonem; puenta dla wątku Piotra znika | nowe nagranie (Alicja) przed UJ9-10; przeliczenie okna | ECHO-111 8A |
-| R2 | Plansza pełnej sali jeszcze niezaakceptowana | klatki z sali czekają | najpierw akceptacja `REF_sala_pelna_FINAL_do_akceptacji.jpg` | ECHO-164 Q02, ECHO-187, ECHO-201 |
-| R3 | Telefon ścienny dodany do kanonicznej sali może zmienić ścianę czołową, którą widz zna ze scen 3 i 6 | skok geografii | edycja tylko w jednym miejscu (między panelem z prawej od telebimu a pierwszym oknem); reszta obrazu bez zmian; porównanie z `UJ7-11_start_v5.jpg` | karta sek. 1, 5 pkt 1–2; DECYZJE_ORK pkt 5 |
+| R2 | [ZAMKNIĘTE ECHO-225 = Q40 A] było: plansza pełnej sali jeszcze niezaakceptowana | klatki z sali czekają | najpierw akceptacja `REF_sala_pelna_FINAL_do_akceptacji.jpg` | ECHO-164 Q02, ECHO-187, ECHO-201 |
+| R3 | [ZAMKNIĘTE ECHO-224] było: „Telefon ścienny dodany do kanonicznej sali może zmienić ścianę czołową” → jest: telefonu na ścianie nie dodajemy; sala jak w sc. 3 i 6. Nowe ryzyko: generator dorysuje drugi telefon na stanowisku albo posadzi Martę na krześle sąsiadki | dwa telefony na jednym biurku; zła strona stanowiska | strona i telefon z `UJ7-01_start_v5`; „wall telephone, wall-mounted phone” w negative prompt; Evaluator liczy telefony na stanowisku | karta A0.5; brief 5.0 |
 | R4 | Znane błędy generatora w tej sali: dwa telebimy, dwa telefony na biurku, sala w lustrze (telebim z prawej), telefon ekranem na zewnątrz, mikrofon słuchawek po złej stronie, ostry statysta przy krawędzi | odrzucenie klatek | jawne zakazy w poleceniu; Evaluator sprawdza każdy punkt | `OCENA_klatek_S6_runda1.md` |
 | R5 | Sala za pusta (stare zapisy „2–3 operatorów”) | niezgodność ze scenami 3 i 6 | pełna sala, wolne tylko 3 miejsca (sek. 4) | ECHO-160, ECHO-167, ECHO-170 |
 | R6 | Strój lub fryzura Marty inne niż w scenie 6 (to samo popołudnie) | błąd ciągłości | porównanie z klatkami sceny 6 | `KARTY_UJEC_scena5.md` sek. 3; ECHO-155 |
@@ -170,14 +170,14 @@ Okno liczy się z pomiaru po nagraniu.
 | Wideo, 16 klipów | 98 s × 0,0675 USD | **ok. 6,62 USD** |
 | Zapas na powtórki 20–30 % | — | razem ok. 7,9–8,6 USD |
 | Ewentualne wydłużenie UJ9-10 po nowym nagraniu | 0–1 s | 0–0,07 USD (szacunek; brak audio) |
-| Obrazy: telefon ścienny (2), stanowisko (0–1, jest kanon ze sceny 6), klatki trybu K (5–6), tło dyżurnej (0–1) | 7–10 | GPT, opłacone z góry (wg karty 0,28–0,40 USD przy Seedream) |
+| Obrazy: [ECHO-224: było „telefon ścienny (2)” — skreślone] stanowisko (0–1, jest kanon ze sceny 6), klatki trybu K (5–6), tło dyżurnej (0–1) | 5–8 | GPT, opłacone z góry (wg karty 0,20–0,32 USD przy Seedream) |
 | Nagranie S06-006 (pełna kwestia) | 1 | kredyty ElevenLabs |
 | Muzyka | wg decyzji 5 | 0 (biblioteka) albo kredyty ElevenLabs przy produkcji |
 
 ## 8. Decyzje do właściciela (propozycje)
 
-1. Akceptacja planszy pełnej sali. Bez niej nie ruszają klatki z salą: UJ9-01, -02, -03, -08, -14 i kadry z biurkami w tle.
-2. Dodanie telefonu ściennego do pełnej sali `_v6` przez GPT (po odnowieniu limitu GPT; grafika wstrzymana, ECHO-201, ECHO-202): jedno miejsce na ścianie czołowej, reszta obrazu bez zmian,
+1. [Rozstrzygnięte ECHO-225 = Q40 A: plansza przyjęta.] Akceptacja planszy pełnej sali. Bez niej nie ruszają klatki z salą: UJ9-01, -02, -03, -08, -14 i kadry z biurkami w tle.
+2. [Rozstrzygnięte ECHO-224 = Q39 B — było: propozycja A poniżej; jest: Marta odbiera telefon biurkowy na pustym stanowisku obok, karta A0.5.] Było: dodanie telefonu ściennego do pełnej sali `_v6` przez GPT (po odnowieniu limitu GPT; grafika wstrzymana, ECHO-201, ECHO-202): jedno miejsce na ścianie czołowej, reszta obrazu bez zmian,
    plansza „przed / po” do akceptacji. Alternatywa: Marta odbiera na telefonie stacjonarnym przy pustym biurku obok.
    Wtedy jednak „Marta idzie do telefonu” traci sens.
 3. (Nie jest pytaniem — rozstrzygnięte.) Nowe nagranie S06-006 z „Z Piotrem też.” głosem Alicji, z wymową „Ares cztery”,

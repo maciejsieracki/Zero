@@ -58,6 +58,7 @@ Download each image when a block's „Dołącz” field names it. You may also d
 
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v6.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg (board of the full dispatch room: the accepted base of every scene 8 shot with desks, ECHO-225; the right column „FINAL” is the canon)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M02_PSE_SALA_PL_widok_S_v5.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg
@@ -66,6 +67,7 @@ Download each image when a block's „Dołącz” field names it. You may also d
 
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena2/wideo/S2-H_klatka_3.5s.png
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena5/klatki/S6-stanowisko_ref_v6.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena5/klatki/UJ7-01_start_v5.jpg (scene 6: the empty desk directly to Marta's LEFT in her console, with its black desk telephone: in scene 8 Marta answers THIS phone, ECHO-224)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena5/klatki/UJ7-02_start_v6.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena5/klatki/UJ7-11_start_v5.jpg
 
@@ -73,13 +75,45 @@ Download each image when a block's „Dołącz” field names it. You may also d
 
 1. STYL frames (step 1).
 2. Brief sections 1–7 (step 2).
-3. Section 5, base blocks **B1, B2, B3, B4** in this order. Their results (`E01_SC07_BAZA_*.png`, `E01_SC08_BAZA_*.png`) are images YOU make. Later blocks attach them as „wynik bloku …”: use your own earlier result, not a repository file.
+3. Section 5, base blocks **B1, B2** in this order (ECHO-224: blocks B3 and B4 were removed; earlier text said „B1, B2, B3, B4”). Their results (`E01_SC07_BAZA_*.png`) are images YOU make. Later blocks attach them as „wynik bloku …”: use your own earlier result, not a repository file.
 4. Section 5, **blocks 1–45** in order. For each block:
    - download every repository path in its „Dołącz” field, using the prefix rule;
    - use the prompt and the negative prompt exactly as written;
    - in blocks marked TRYB KLATEK (start + koniec), make the start frame and the end frame as two separate images, each in its own message.
+   - **Dependency matrix** (identical to brief section 5.0 and to the scene 8 shot card, A0.5). „Dołącza wynik bloku” = attach YOUR result of that block; a block that attaches another block's result inherits its decisions (phone, desk, sides, props). An end frame always attaches the start frame of the same block. Make a block only after every block it attaches is done:
+
+| Blok | Ujęcie | Dołącza wynik bloku | Dziedziczy decyzje z |
+|---|---|---|---|
+| B1 | baza laboratorium (sc. 7) | — | — |
+| B2 | baza kuchnia (sc. 7) | — | — |
+| ~~B3~~, ~~B4~~ | ~~bazy z telefonem ściennym (sc. 8)~~ — usunięte (ECHO-224) | — | — |
+| 1 | UJ8-01 | — | — |
+| 2–17 | UJ8-02…UJ8-18 | B1 | B1 |
+| 18 | UJ8-19 | 1 (`E01_SC07_UJ8-01_start.png`) | 1 |
+| 19–29 | UJ8-20…UJ8-30 | B2 | B2 |
+| 6, 14, 16, 22, 23, 26 — klatka końcowa | UJ8-07, -15, -17, -23, -24, -27 | klatka startowa tego samego bloku | klatka startowa tego bloku |
+| 30 | UJ9-01 | — | — |
+| 31 | UJ9-02 | — | — |
+| 32 start | UJ9-03 | — | — |
+| 32 koniec | UJ9-03 | 32 start | 32 start |
+| 33 | UJ9-04 | 32 koniec | 32 |
+| 34 | UJ9-05 | 33 | 33 → 32 |
+| 35 | UJ9-06 | 33 | 33 → 32 |
+| 36 | UJ9-07 | 33 | 33 → 32 |
+| 37 start | UJ9-08 | 32 koniec; 30 | 32, 30 |
+| 37 koniec | UJ9-08 | 37 start | 37 start → 32, 30 |
+| 38 | UJ9-09 | 37 koniec | 37 → 32, 30 |
+| 39 | UJ9-10 | 33 | 33 → 32 |
+| 40 | UJ9-11/12 | 37 koniec | 37 → 32, 30 |
+| 41 | UJ9-13 | 39 | 39 → 33 → 32 |
+| 42 start | UJ9-14 | 32 koniec; 32 start | 32 |
+| 42 koniec | UJ9-14 | 42 start; 32 start | 42 start → 32 |
+| 43 | UJ9-15 | — | — |
+| 44 | UJ9-16 | — | — |
+| 45 | UJ9-17 | 43 | 43 |
+
 5. **Skip** blocks marked **WSTRZYMANE** (small Aga, decision D2). In block 23 make only the start frame; its end frame is held.
-6. **Skip** blocks marked **ZALEŻNE OD D6** (the wall phone), including B3 and B4, until the owner writes that D6 is decided. In practice that means scene 8 blocks 30 and 33–41.
+6. Scene 8 blocks 30–45: **D6 is decided (ECHO-224 = Q39 B)** — make them in order. Earlier text: „Skip blocks marked ZALEŻNE OD D6 (the wall phone), including B3 and B4 …” — no longer valid. In scene 8 Marta answers the black DESK telephone on the empty desk directly to her LEFT (as in `UJ7-01_start_v5.jpg`); the room stays exactly as in scenes 3 and 6. Use each prompt and negative prompt exactly as written.
 
 ## Step 5. Rules for every image (they override everything else)
 
