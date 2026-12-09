@@ -28,7 +28,7 @@ Licznik rund jest wyczerpany (3/3), więc temat wymaga eskalacji do właściciel
 
 **Werdykt: PRZYJĘTA.**
 
-1. **§4.0.** Poprawka z r3 jest wprowadzona i dostosowana do zamkniętego BG-01: A ma status „WAITS — BG-06 …”, a B–D czekają na akceptację A. W pliku nie ma już słowa „READY”. Diff obejmuje tylko §4.0 i BG-01, zgodnie z ECHO-235.
+1. **§4.0.** Poprawka z r3 jest wprowadzona i dostosowana do zamkniętego BG-01: A ma status „WAITS — BG-06 …”, a B–D czekają na akceptację A. W pliku nie ma już słowa „READY”. Diff: tylko §4.0 i BG-01 (ECHO-235).
 2. **BG-01.** Q-10 zamyka decyzja właściciela ECHO-234 („Q90a”; skutek: „Zamyka blokadę Q-10 / RF-Z6”). Odczyt z r3 został jako historia. OK.
 3. **Uwagi r4 nie stwarzają ryzyka wysłania za wcześnie.** Wysyłkę blokują BG-06 ☐ i zdanie „not sent before that”. „Check” w §4.1/L5 i „acceptance” w §4.0 to kosmetyka: oba słowa oznaczają, że B–D powstają dopiero po ocenie A przez właściciela. Koszt API to obowiązek procesu z ECHO-234/ECHO-220, a nie treść zlecenia. Warunek przed pierwszym generowaniem: podać właścicielowi koszt.
 4. Licznik rund: 4 (3 + 1 za zgodą ECHO-235).
