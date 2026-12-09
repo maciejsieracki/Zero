@@ -10,6 +10,22 @@ Stan: 2026-12-07. Podstawa: `docs/produkcja/REJESTR_BLEDOW_E01.md` (pozycje B-nn
 - Evaluator dołącza dowody (wycinki, liczby z pomiarów) do każdego FAIL i do punktów geografii.
 - Sekcja GEOGRAFIA MIEJSCA jest obowiązkowa przy klatkach ORAZ przy wideo każdego ujęcia, w którym widać pomieszczenie.
 
+## 0. BRAMKA GOTOWOŚCI przed generowaniem (ECHO-227) — obowiązkowa
+
+Obowiązuje przed KAŻDĄ sceną/paczką, zanim powstanie pierwszy obraz, wideo lub audio i zanim instrukcja trafi do czatu lub generatora. Rejestr: B-238. Nowy agent nie może jej pominąć ani zastąpić oznaczeniem „wstrzymane” czy wariantem domyślnym.
+
+**Zasada:** każdy punkt ma wynik **TAK** albo **NIE** i wskazany dowód (plik w repo albo wynik polecenia). Punkt bez dowodu = **NIE**. Bramka **NIE przechodzi**, jeśli którykolwiek punkt ma NIE — wtedy nie wolno generować ani wysyłać instrukcji. Wypełniona tabela (z linkami do dowodów) jest zapisywana w repo przed pierwszym promptem paczki.
+
+| ID | Sprawdź | Dowód (gdzie) | Rejestr | TAK/NIE |
+|---|---|---|---|---|
+| BG-01 | (a) Jest lista decyzji właściciela blokujących scenę i każda jest rozstrzygnięta z numerem ECHO; pytania zadane osobno i od razu, nie w zbiorczej liście. | Tabela „decyzja → ECHO-nnn” w briefie sceny; każdy numer istnieje w `autobot/DECYZJE.md` (`grep -n "## ECHO-nnn"`). Decyzja bez ECHO = NIE. | B-238 | ☐ TAK ☐ NIE |
+| BG-02 | (b) Karty ujęć są ostateczne: okna ust i ruchy zgodne z zaakceptowanym audio (plik, który wchodzi do miksu), inscenizacja zgodna z decyzjami. | Plik karty (`KARTY_UJEC_*`) z nazwą i sha256 audio + odsyłacz do zapisanej oceny FC kart wobec tego audio (plik `FC_*` z werdyktem PASS). | B-238 | ☐ TAK ☐ NIE |
+| BG-03 | (c) Wszystkie referencje wymienione w briefie istnieją w repo i odpowiadają raw URL z kodem 200. | Lista referencji z wynikiem `curl -s -o /dev/null -w "%{http_code}"` dla każdego raw URL (same 200), wklejona do tabeli bramki. | B-238 | ☐ TAK ☐ NIE |
+| BG-04 | (d) Brief i instrukcja dla czatu zawierają wyłącznie ujęcia gotowe; ujęć czekających na decyzję lub referencję NIE ma w instrukcji (ani jako „wstrzymane”, ani z wariantem domyślnym). | `grep -n -i "wstrzym\|HOLD\|HELD\|domyśln\|czeka"` na briefie i instrukcji = 0 wierszy dotyczących ujęć do generowania; lista ujęć instrukcji = lista ujęć z BG-01/BG-02 ze statusem gotowe. | B-238 | ☐ TAK ☐ NIE |
+| BG-05 | (e) Macierz zależności bloków jest spójna: każdy blok dziedziczy statusy bloków, które dołącza (blok zależny od wstrzymanego = wstrzymany). | Macierz „blok → dołączane bloki → status” w briefie; sprawdzenie, że żaden blok „gotowy” nie zależy od bloku niegotowego (wynik kontroli wpisany w ocenie Evaluatora bramki). | B-238 | ☐ TAK ☐ NIE |
+| BG-06 | (f) Bramka ma niezależną ocenę Evaluatora i Final Control przed przekazaniem instrukcji na zewnątrz lub przed własnym generowaniem; wynik zapisany w rejestrze. | Pliki oceny Evaluatora i FC bramki w repo (werdykt PASS), z commitem wcześniejszym niż pierwszy prompt/obraz paczki (`git log` obu plików). | B-238 | ☐ TAK ☐ NIE |
+| BG-07 | (g) Lekcje z poprzedniej sceny: błędy z ocen i FC poprzedniej paczki są wpisane do rejestru błędów i do checklist, a nowe wytyczne pokazują, jak każdy z nich uwzględniono. | Tabela „błąd poprzedniej paczki (B-nnn / plik FC) → zapis w nowym briefie lub prompcie (blok/linia)” w briefie sceny; każdy błąd z plików `OCENA_*`/`FC_*` poprzedniej paczki ma wiersz i numer B-nnn w `REJESTR_BLEDOW_E01.md`. | B-238 | ☐ TAK ☐ NIE |
+
 ## 1. Klatki startowe, końcowe i referencyjne (przed jakimkolwiek wideo)
 
 | ID | Sprawdź | Jak sprawdzić | Rejestr | OK/FAIL |
@@ -526,10 +542,13 @@ Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (trzecia kolumna = 
 | B-235 | ZERO sc. 7–8: OBRAZ-maskowanie: zamrożenie siatki | K-44 |
 | B-236 | ZERO sc. 7–8: OBRAZ-kamera: nieciągła głębia ostrości | K-45 |
 | B-237 | ZERO sc. 7–8: PROCES: zapis, liczenie prób i status | K-46 |
+| B-238 | PROCES: generowanie przed bramką gotowości | sekcja 0: BG-01…BG-07 |
 
 ## Dla nowego agenta — 10 najczęstszych błędów E01
 
 Przeczytaj, zanim cokolwiek wygenerujesz lub zmontujesz. Każdy punkt odsyła do rejestru i do punktów kontrolnych.
+
+**Najpierw bramka:** nie generuj niczego, dopóki sekcja 0 „BRAMKA GOTOWOŚCI” (BG-01…BG-07) nie ma TAK z dowodem w każdym punkcie oraz oceny Evaluatora i FC. (B-238, ECHO-227)
 
 1. **Geografia miejsca i drzwi** — liczba drzwi, strona zawiasów i klamki, okna, meble zmieniają się między ujęciami. Najpierw mapa miejsca z góry. (B-034…B-049; G-01…G-16)
 2. **Usta a mowa** — okna ust liczone z innego pliku lub progiem −40 dB, usta krótsze od nagrania, otwarte bez dźwięku. Prawdą jest plik audio, który wchodzi do miksu. (B-106…B-110, B-195, B-196, B-197; W-20, W-21, W-30…W-32, A-10)
