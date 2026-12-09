@@ -17,9 +17,11 @@ Temat: PRZYGOTOWANIE-sc11, 2026-12-09. Wyzwalacz (właściciel, 2026-12-09): „
 | Audio kwestii | **5/5 nagrane** (w tym `S07-002_v2` Kinga i `S07-005_v2` „wu-ha-o”); okna przeliczone z plików; odsłuch WY-03 „wu-ha-o” otwarty (S11-D6) | sek. 5 |
 | Efekty i muzyka | brak (klik touchpada, krzesło, dłoń o szybę, ton łącza; muzyka sceny 11 — w `media/muzyka/E01/` brak pliku) | ECHO-174, ECHO-179 |
 | Referencje postaci | **komplet w tym wieku:** `AGA_dzis34_*`, `LEKARZ_BERLIN_45_*`, `PAWEL_38_*`, `REZYDENTKA_28_*` (po 7 widoków); ostrzeżenie: `AGA_P3_19_*`, `LEKARZ_…_v1_bez_fartucha` | `media/referencje/postacie/` |
-| Referencje miejsc | M13 `glowny` i `widok_E` — są (drzwi uchylone, ekrany z „niebem”, drzwi na `widok_E` sprzeczne z mapą → BZ1–BZ3 i S11-D3); **gabinet lekarza w Berlinie — brak** (S11-D2, tło opisowe); korytarz wieczorem — z `widok_E` (BZ3) | karta sek. 1, 5 |
+| Referencje miejsc | M13 `glowny` i `widok_E` — są (drzwi uchylone, ekrany z „niebem”, drzwi na `widok_E` sprzeczne z mapą → BZ1–BZ3 i S11-D3); **gabinet lekarza w Berlinie — brak** (S11-D2, tło opisowe); korytarz wieczorem — z `widok_E` (BZ3). Geometria `widok_E` sprzeczna z `glowny` (stół W–E, drzwi na ścianie ekranów) — używany tylko jako referencja materiałów i światła w BZ3 | karta sek. 1, 5 |
 | Brief, instrukcja czatu | są; 12 bloków ujęć = 12 ujęć karty, 1 klatka końcowa, 3 obrazy bazowe | brief sek. 5 |
 | Plansza klatek | nie istnieje | ECHO-164 Q02, ECHO-187 |
+
+S11-D2 nie jest BLOKADĄ jak P3-D1 w scenie 10: tam brakowało miejsca akcji dla 19 ujęć, a tu chodzi tylko o rozmyte tło kamerki lekarza, opisane w karcie sek. 1 (ciemna ściana, lampka), bez żadnej akcji w tym miejscu.
 
 **Wniosek (z macierzy w sek. 7):** żadna decyzja tej sceny nie blokuje obrazów i żadna nie każe czekać. **TERAZ można generować wszystkie bloki: BZ1–BZ3 i 1–12 (z końcem bloku 9), każdy w wariancie domyślnym z dopiskiem `_DOMYSLNY`.** Żaden blok nie jest wolny od decyzji.
 
@@ -64,17 +66,17 @@ Liczba ujęć: 12 (= karta sek. 4 i 6). Prompty klatek startowych w briefie: 12;
 
 ## 5. Audio — kwestie i okna (pomiar 2026-12-09, nic nie nagrywano)
 
-Pomiar: ffprobe (długość), dekodowanie mono 48 kHz, szczyt w ramkach 10 ms, mowa = ≥ 3 ramki > −35 dBFS, przerwy < 0,2 s scalone; kontrolnie `silencedetect` −35 i −40 dB, d = 0,2 s (granice pauz zgodne do ±0,1 s). Głosy: lekarz = Liam, Aga = Kinga (`DOGRANIA_sc7_sc8_runda1.md` sek. 1).
+Pomiar: ffprobe (długość), dekodowanie mono 48 kHz, szczyt w ramkach 10 ms, mowa = ≥ 3 ramki > −35 dBFS, przerwy < 0,2 s scalone; kontrolnie `silencedetect` −35 i −40 dB, d = 0,2 s (granice pauz zgodne do ±0,1 s). Koniec mowy = późniejszy z dwóch pomiarów (runda 2, ocena r1 U3): w S07-001 i S07-003 `silencedetect` −35 dB wykrywa wybrzmienie do 6,97 i 12,40 s (−40 dB: 6,98 i 12,42), więc okna kończą się przy 8,41 i 13,80 s. Głosy: lekarz = Liam, Aga = Kinga (`DOGRANIA_sc7_sc8_runda1.md` sek. 1).
 
 | ID | Postać | Tekst (= scenariusz) | Plik | Mowa w pliku [s] | Okno ust w klipie | Stan |
 |---|---|---|---|---|---|---|
-| S07-001 | Lekarz | „Śmiertelność wynosi już kilkadziesiąt procent wśród hospitalizowanych. Samo leczenie objawowe nie daje efektów.” | `E01-S07-001.mp3` | 0,06–6,76 (6,70) | 1,50–8,20 | jest |
+| S07-001 | Lekarz | „Śmiertelność wynosi już kilkadziesiąt procent wśród hospitalizowanych. Samo leczenie objawowe nie daje efektów.” | `E01-S07-001.mp3` | 0,06–6,97 (6,91) | 1,50–8,41 | jest |
 | S07-002 | Aga | „Mechanizm?” | `E01-S07-002_v2.mp3` | 0,19–1,24 (1,05) | 1,50–2,55 | jest (Q25 załatwione); dłuższe niż cel 0,40 s — Aga czeka od 2,55 s |
-| S07-003 | Lekarz | „Chromosom Y. … Nikt nie ewoluuje z taką precyzją.” | `E01-S07-003.mp3` | 0,10–12,28 (12,18) | 1,50–13,68 | jest |
+| S07-003 | Lekarz | „Chromosom Y. … Nikt nie ewoluuje z taką precyzją.” | `E01-S07-003.mp3` | 0,10–12,40 (12,30) | 1,50–13,80 | jest |
 | S07-004 | Aga | „Ktoś to zaprojektował.” | `E01-S07-004.mp3` | 0,18–1,57 (1,39) | 1,50–2,89 | jest |
 | S07-005 | Lekarz | „Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.” | `E01-S07-005_v2.mp3` | 0,11–5,52 (5,41) | 1,50–6,91 | jest; **odsłuch „wu-ha-o” (WY-03) — S11-D6** |
 
-**Brakujące nagrania kwestii: brak.** Nie używać: `E01-S07-005.mp3` (WHO literowo, ECHO-189), plik 047 (głos Dąbrowskiego, B-199), pliki `_proba1`. Brakujące dźwięki nie-mowy: klik touchpada (UJ12-09 ok. 1,4 s), krzesło na kółkach (UJ12-10 0,8–1,8 s), dotyk dłoni o szkło (UJ12-12 ok. 2,8 s), ton łącza, tło oddziału; muzyka sceny 11 — brak pliku (najpierw przegląd `media/muzyka/E01/`, ECHO-174). Każda kwestia mieści się w klipie z zapasem ≥ 1,3 s. Tempo (ECHO-172/176): odpowiedzi ≤ 1,0 s po poprzedniej kwestii w montażu; „Cisza na połączeniu” (UJ12-06) i fragmenty bez dialogu (UJ12-09…13) zapisane w scenariuszu — nie skracamy.
+**Brakujące nagrania kwestii: brak.** Nie używać: `E01-S07-005.mp3` (WHO literowo, ECHO-189), plik 047 (głos Dąbrowskiego, B-199), pliki `_proba1`. Brakujące dźwięki nie-mowy: klik touchpada (UJ12-09 ok. 1,4 s), krzesło na kółkach (UJ12-10 0,8–1,8 s), dotyk dłoni o szkło (UJ12-12 ok. 2,8 s), ton łącza, tło oddziału; muzyka sceny 11 — brak pliku (najpierw przegląd `media/muzyka/E01/`, ECHO-174). Każda kwestia mieści się w klipie z zapasem ≥ 1,2 s (najmniej UJ12-04/05: 1,20 s). Tempo (ECHO-172/176): odpowiedzi ≤ 1,0 s po poprzedniej kwestii w montażu; „Cisza na połączeniu” (UJ12-06) i fragmenty bez dialogu (UJ12-09…13) zapisane w scenariuszu — nie skracamy.
 
 ## 6. Ryzyka
 
