@@ -1,0 +1,74 @@
+{
+ "plik": "media/audio_scen/E01/E01_T5_dialog_v1.flac",
+ "mp3": "media/audio_scen/E01/E01_T5_dialog_v1.mp3",
+ "dlugosc_s": 44.0,
+ "suma_odcinkow_klipow_s": 44.0,
+ "suma_klipow_generowanych_s": 44,
+ "mowa_plik_LUFS_stereo": -20.5,
+ "tp_flac_dBTP": -4.0,
+ "tp_mp3_dBTP": -4.3,
+ "rozmiar_B": [
+  957121,
+  1057581
+ ],
+ "kwestie": [
+  {
+   "id": "E01-W05-001",
+   "postac": "EPIDEMIOLOG",
+   "ujecie": "UJ14-02",
+   "tekst": "Śmiertelność u mężczyzn -- we wszystkich udokumentowanych przypadkach -- jest bardzo wysoka.",
+   "mowa_od_s": 5.5,
+   "mowa_do_s": 10.73,
+   "lufs_stereo": -20.6,
+   "cel": -20.5,
+   "tp_dBTP": -4.7,
+   "status": "aktualna"
+  },
+  {
+   "id": "E01-W05-001",
+   "postac": "EPIDEMIOLOG",
+   "ujecie": "UJ14-03",
+   "tekst": "Wirus rozpoznaje sekwencję chromosomu Y. Nie mamy leczenia przyczynowego. Pracujemy.",
+   "mowa_od_s": 13.0,
+   "mowa_do_s": 18.38,
+   "lufs_stereo": -20.6,
+   "cel": -20.5,
+   "tp_dBTP": -4.0,
+   "status": "aktualna"
+  }
+ ],
+ "pary": [],
+ "przerwy_kolejne": [
+  {
+   "z": "E01-W05-001",
+   "do": "E01-W05-001",
+   "przerwa_s": 2.27
+  }
+ ],
+ "granice_wklejek": [
+  {
+   "id": "E01-W05-001",
+   "ujecie": "UJ14-02",
+   "pierwsze_10ms_dBFS": -98.2,
+   "ostatnie_10ms_dBFS": -60.8,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-W05-001",
+   "ujecie": "UJ14-03",
+   "pierwsze_10ms_dBFS": -61.1,
+   "ostatnie_10ms_dBFS": -107.6,
+   "urwanie_w_pliku": false
+  }
+ ],
+ "kryteria": {
+  "mowa_plik_lufs_w_tolerancji": true,
+  "kwestie_na_celu_0_2LU": true,
+  "tp_flac_le_minus1": true,
+  "tp_mp3_le_minus1": true,
+  "dlugosc_rowna_sumie_odcinkow_klipow": true,
+  "pary_le_1s": true,
+  "granice_wklejek_ponizej_minus50_poza_urwaniem": true,
+  "rozmiar_ponizej_90MB": true
+ }
+}

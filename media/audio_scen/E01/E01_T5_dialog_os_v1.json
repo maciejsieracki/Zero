@@ -1,0 +1,151 @@
+{
+ "opis": "E01_T5: sama sciezka dialogowa (ECHO-221), runda 1; os montazu przyszlego wideo",
+ "skrypt": "media/audio_scen/E01/zloz_dialog_sc11_sc12_T5_v1.py",
+ "karta": "docs/produkcja/wideo/KARTY_UJEC_wstawka_T5.md",
+ "fps": 24,
+ "sr": 48000,
+ "dlugosc_s": 44.0,
+ "suma_klipow_generowanych_s": 44,
+ "pliki": {
+  "mix": "media/audio_scen/E01/E01_T5_dialog_v1.flac",
+  "odsluch": "media/audio_scen/E01/E01_T5_dialog_v1.mp3"
+ },
+ "zasady": {
+  "mowa_lufs_stereo": -20.5,
+  "mowa_lufs_kwestii_mono": -23.51,
+  "tp_kwestii_max_dBTP": -1.2,
+  "limiter": false,
+  "normalizacja_miksu": false,
+  "ogon_pytania_s": 0.3
+ },
+ "pary_max_1s": [],
+ "bez_skracania": {
+  "E01-W05-001 (UJ14-02 -> UJ14-03)": "jedna kwestia, okna z karty A0.3 pkt 8; dlugosci klipow 8/8 jak w karcie sek. 6"
+ },
+ "ujecia": [
+  {
+   "ujecie": "UJ14-01",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 0.0,
+   "koniec_s": 4.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ14-02",
+   "dlugosc_klipu_karta_s": 8,
+   "in_s": 0.0,
+   "out_s": 8.0,
+   "in_klatka": 0,
+   "out_klatka": 192,
+   "start_s": 4.0,
+   "koniec_s": 12.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ14-03",
+   "dlugosc_klipu_karta_s": 8,
+   "in_s": 0.0,
+   "out_s": 8.0,
+   "in_klatka": 0,
+   "out_klatka": 192,
+   "start_s": 12.0,
+   "koniec_s": 20.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ14-04",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "in_klatka": 0,
+   "out_klatka": 120,
+   "start_s": 20.0,
+   "koniec_s": 25.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ14-05",
+   "dlugosc_klipu_karta_s": 8,
+   "in_s": 0.0,
+   "out_s": 8.0,
+   "in_klatka": 0,
+   "out_klatka": 192,
+   "start_s": 25.0,
+   "koniec_s": 33.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ14-06/07",
+   "dlugosc_klipu_karta_s": 11,
+   "in_s": 0.0,
+   "out_s": 11.0,
+   "in_klatka": 0,
+   "out_klatka": 264,
+   "start_s": 33.0,
+   "koniec_s": 44.0,
+   "przyciete": false
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "E01-W05-001",
+   "postac": "EPIDEMIOLOG",
+   "tekst_scenariusza": "Śmiertelność u mężczyzn -- we wszystkich udokumentowanych przypadkach -- jest bardzo wysoka.",
+   "plik": "media/elevenlabs_nowe/E01/E01-W05-001_v2.mp3",
+   "wyciecie_pliku_s": [
+    0.0,
+    5.65
+   ],
+   "ujecie": "UJ14-02",
+   "start_pliku_s": 5.45,
+   "koniec_pliku_s": 11.1,
+   "mowa_od_s": 5.5,
+   "mowa_do_s": 10.73,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    6.73
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -27.7,
+   "wzmocnienie_dB": 4.19,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.04,
+   "zanik_wyjscie_s": 0.1
+  },
+  {
+   "id": "E01-W05-001",
+   "postac": "EPIDEMIOLOG",
+   "tekst_scenariusza": "Wirus rozpoznaje sekwencję chromosomu Y. Nie mamy leczenia przyczynowego. Pracujemy.",
+   "plik": "media/elevenlabs_nowe/E01/E01-W05-001_v2.mp3",
+   "wyciecie_pliku_s": [
+    5.65,
+    11.39
+   ],
+   "ujecie": "UJ14-03",
+   "start_pliku_s": 12.85,
+   "koniec_pliku_s": 18.56,
+   "mowa_od_s": 13.0,
+   "mowa_do_s": 18.38,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    6.38
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -27.7,
+   "wzmocnienie_dB": 4.19,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.1,
+   "zanik_wyjscie_s": 0.1
+  }
+ ]
+}

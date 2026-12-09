@@ -1,0 +1,440 @@
+{
+ "opis": "E01_SCENA12: sama sciezka dialogowa (ECHO-221), runda 1; os montazu przyszlego wideo",
+ "skrypt": "media/audio_scen/E01/zloz_dialog_sc11_sc12_T5_v1.py",
+ "karta": "docs/produkcja/wideo/KARTY_UJEC_scena9.md",
+ "fps": 24,
+ "sr": 48000,
+ "dlugosc_s": 53.0833,
+ "suma_klipow_generowanych_s": 73,
+ "pliki": {
+  "mix": "media/audio_scen/E01/E01_SCENA12_dialog_v1.flac",
+  "odsluch": "media/audio_scen/E01/E01_SCENA12_dialog_v1.mp3"
+ },
+ "zasady": {
+  "mowa_lufs_stereo": -20.5,
+  "mowa_lufs_kwestii_mono": -23.51,
+  "tp_kwestii_max_dBTP": -1.2,
+  "limiter": false,
+  "normalizacja_miksu": false,
+  "ogon_pytania_s": 0.3
+ },
+ "pary_max_1s": [
+  [
+   "E01-S09-002",
+   "E01-S09-003"
+  ],
+  [
+   "E01-S09-003",
+   "E01-S09-004"
+  ],
+  [
+   "E01-S09-004",
+   "E01-S09-005"
+  ],
+  [
+   "E01-S09-006",
+   "E01-S09-007"
+  ],
+  [
+   "E01-S09-007",
+   "E01-S09-008"
+  ],
+  [
+   "E01-S09-008",
+   "E01-S09-009"
+  ]
+ ],
+ "bez_skracania": {
+  "E01-S09-001 -> E01-S09-002": "UJ16-03 \"Marta nic nie mowi.\" (scenariusz) - 1:1, ECHO-176",
+  "E01-S09-005 -> E01-S09-006": "UJ16-08 0-4,5 s: Karolina patrzy na telefon, \"Michal pisal. Teraz nie pisze.\" - akcja 1:1"
+ },
+ "ujecia": [
+  {
+   "ujecie": "UJ16-01",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "in_klatka": 0,
+   "out_klatka": 120,
+   "start_s": 0.0,
+   "koniec_s": 5.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ16-02",
+   "dlugosc_klipu_karta_s": 8,
+   "in_s": 0.0,
+   "out_s": 8.0,
+   "in_klatka": 0,
+   "out_klatka": 192,
+   "start_s": 5.0,
+   "koniec_s": 13.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ16-03",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 13.0,
+   "koniec_s": 17.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ16-04",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 2.5417,
+   "in_klatka": 0,
+   "out_klatka": 61,
+   "start_s": 17.0,
+   "koniec_s": 19.5417,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ16-05",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 1.0417,
+   "out_s": 2.5417,
+   "in_klatka": 25,
+   "out_klatka": 61,
+   "start_s": 19.5417,
+   "koniec_s": 21.0417,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ16-06",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 1.0417,
+   "out_s": 3.0,
+   "in_klatka": 25,
+   "out_klatka": 72,
+   "start_s": 21.0417,
+   "koniec_s": 23.0,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ16-07",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 1.0417,
+   "out_s": 4.0,
+   "in_klatka": 25,
+   "out_klatka": 96,
+   "start_s": 23.0,
+   "koniec_s": 25.9583,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ16-08",
+   "dlugosc_klipu_karta_s": 11,
+   "in_s": 0.0,
+   "out_s": 8.4167,
+   "in_klatka": 0,
+   "out_klatka": 202,
+   "start_s": 25.9583,
+   "koniec_s": 34.375,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ16-09",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 1.0417,
+   "out_s": 2.4583,
+   "in_klatka": 25,
+   "out_klatka": 59,
+   "start_s": 34.375,
+   "koniec_s": 35.7917,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ16-10",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 1.0417,
+   "out_s": 2.375,
+   "in_klatka": 25,
+   "out_klatka": 57,
+   "start_s": 35.7917,
+   "koniec_s": 37.125,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ16-11",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 1.0417,
+   "out_s": 5.0,
+   "in_klatka": 25,
+   "out_klatka": 120,
+   "start_s": 37.125,
+   "koniec_s": 41.0833,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ16-12",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 41.0833,
+   "koniec_s": 45.0833,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ16-13",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 45.0833,
+   "koniec_s": 49.0833,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ16-14",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 49.0833,
+   "koniec_s": 53.0833,
+   "przyciete": false
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "E01-S09-001",
+   "postac": "KAROLINA",
+   "tekst_scenariusza": "Michał mówi, że jego tata jest w szpitalu od wczoraj.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S09-001.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ16-02",
+   "start_pliku_s": 6.38,
+   "koniec_pliku_s": 9.98,
+   "mowa_od_s": 6.5,
+   "mowa_do_s": 9.85,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    4.85
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -25.9,
+   "wzmocnienie_dB": 2.39,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.1,
+   "zanik_wyjscie_s": 0.1
+  },
+  {
+   "id": "E01-S09-002",
+   "postac": "KAROLINA",
+   "tekst_scenariusza": "Mamo.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S09-002.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ16-04",
+   "start_pliku_s": 18.42,
+   "koniec_pliku_s": 19.3,
+   "mowa_od_s": 18.5,
+   "mowa_do_s": 19.21,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.21
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -32.4,
+   "wzmocnienie_dB": 8.89,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.07,
+   "zanik_wyjscie_s": 0.09
+  },
+  {
+   "id": "E01-S09-003",
+   "postac": "MARTA",
+   "tekst_scenariusza": "Słyszę.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S09-003.mp3",
+   "wyciecie_pliku_s": [
+    0.38,
+    1.44
+   ],
+   "ujecie": "UJ16-05",
+   "start_pliku_s": 19.87,
+   "koniec_pliku_s": 20.93,
+   "mowa_od_s": 20.0,
+   "mowa_do_s": 20.73,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.23
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -35.5,
+   "wzmocnienie_dB": 11.99,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.1,
+   "zanik_wyjscie_s": 0.1
+  },
+  {
+   "id": "E01-S09-004",
+   "postac": "KAROLINA",
+   "tekst_scenariusza": "Czy to jest...",
+   "plik": "media/elevenlabs_nowe/E01/E01-S09-004.mp3",
+   "wyciecie_pliku_s": "zanik",
+   "ujecie": "UJ16-06",
+   "start_pliku_s": 21.41,
+   "koniec_pliku_s": 22.69,
+   "mowa_od_s": 21.5,
+   "mowa_do_s": 22.69,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.69
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -26.5,
+   "wzmocnienie_dB": 2.99,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.08,
+   "zanik_wyjscie_s": 0.03
+  },
+  {
+   "id": "E01-S09-005",
+   "postac": "MARTA",
+   "tekst_scenariusza": "Nie wiem jeszcze.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S09-005_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ16-07",
+   "start_pliku_s": 23.258,
+   "koniec_pliku_s": 24.938,
+   "mowa_od_s": 23.458,
+   "mowa_do_s": 24.568,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.61
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "czeka na odsluch wlasciciela (Q25, glos Marty)",
+   "lufs_mowy_pliku_mono": -31.1,
+   "wzmocnienie_dB": 7.59,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.1,
+   "zanik_wyjscie_s": 0.1
+  },
+  {
+   "id": "E01-S09-006",
+   "postac": "KAROLINA",
+   "tekst_scenariusza": "On jest zdrowy. Ma gorączkę, ale powiedzieli, że to nie...",
+   "plik": "media/elevenlabs_nowe/E01/E01-S09-006.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ16-08",
+   "start_pliku_s": 30.348,
+   "koniec_pliku_s": 34.188,
+   "mowa_od_s": 30.458,
+   "mowa_do_s": 34.068,
+   "okno_ust_w_klipie_s": [
+    4.5,
+    8.11
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -22.0,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -27.3,
+   "wzmocnienie_dB": 2.29,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": -1.5,
+   "zanik_wejscie_s": 0.1,
+   "zanik_wyjscie_s": 0.1
+  },
+  {
+   "id": "E01-S09-007",
+   "postac": "MARTA",
+   "tekst_scenariusza": "Karolina.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S09-007.mp3",
+   "wyciecie_pliku_s": "zanik",
+   "ujecie": "UJ16-09",
+   "start_pliku_s": 34.743,
+   "koniec_pliku_s": 35.623,
+   "mowa_od_s": 34.833,
+   "mowa_do_s": 35.483,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.15
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -24.6,
+   "wzmocnienie_dB": 1.09,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.08,
+   "zanik_wyjscie_s": 0.03
+  },
+  {
+   "id": "E01-S09-008",
+   "postac": "KAROLINA",
+   "tekst_scenariusza": "Co?",
+   "plik": "media/elevenlabs_nowe/E01/E01-S09-008_v2.mp3",
+   "wyciecie_pliku_s": [
+    0.32,
+    1.12
+   ],
+   "ujecie": "UJ16-10",
+   "start_pliku_s": 36.2,
+   "koniec_pliku_s": 37.0,
+   "mowa_od_s": 36.25,
+   "mowa_do_s": 36.79,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.04
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "czeka na odsluch wlasciciela (Q25; poczatek 0,08-0,27 s wyciety - STT slyszal w nim drugie \"Co?\")",
+   "lufs_mowy_pliku_mono": -23.1,
+   "wzmocnienie_dB": -0.41,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.04,
+   "zanik_wyjscie_s": 0.1
+  },
+  {
+   "id": "E01-S09-009",
+   "postac": "MARTA",
+   "tekst_scenariusza": "Jedz.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S09-009_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ16-11",
+   "start_pliku_s": 37.393,
+   "koniec_pliku_s": 38.513,
+   "mowa_od_s": 37.583,
+   "mowa_do_s": 38.213,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.13
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "nowe nagranie (stary plik: STT \"Jest.\") - czeka na odsluch wlasciciela",
+   "lufs_mowy_pliku_mono": -27.9,
+   "wzmocnienie_dB": 4.39,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.1,
+   "zanik_wyjscie_s": 0.1
+  }
+ ]
+}
