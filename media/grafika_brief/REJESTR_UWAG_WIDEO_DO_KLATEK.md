@@ -21,6 +21,7 @@ To wspólny rejestr zespołów Wideo i Grafiki. Nie zastępuje briefu, kanonu an
 - **Priorytet / następny krok:** blokuje wykonanie; Wideo i Grafika ustalają brakującą geometrię na podstawie materiału lub uzgodnionego rzutu. Potem niezależna ocena szerokiej bazy. Nie ma nowego PNG ani kolejnej ocenionej próby.
 
 - **Minimalny materiał do diagnozy (po niezależnej kontroli źródeł):** jeden uzgodniony szkic B1 z góry z osią kamery NW→SE i względnym położeniem ościeża względem narożnika południowo-wschodniego (wystarczy wielokrotność szerokości drzwi), albo autentyczna klatka tej samej sali pokazująca razem narożnik S/E, drzwi i znany wschodni filar okienny. M09 potwierdza w pikselach tablicę N, blat W i dwie wnęki E, lecz nie wygląd ściany S. Dokładne proporcje południa i wygląd ościeża pozostają niewiadomą. To podstawa ewentualnego późniejszego pustego K2, nie zatwierdzona geometria klatki.
+- **Dopis (Operator, POPRAWKI_PACZKA_01 r2, 2026-12-09):** wpis dotyczy szerokiego pustego K2 (położenie drzwi S względem okien E). W UJ8-04 START drzwi są poza kadrem, a proporcję filara wyznacza przyjęta klatka K2 UJ8-10 — K2-001 nie wstrzymuje lokalnej poprawki filara UJ8-04 (K-004; `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md`, sekcja 3.2). Wpis zostaje otwarty (DO DIAGNOZY) dla szerokiego K2.
 
 ### Szablon (skopiuj pod spodem)
 

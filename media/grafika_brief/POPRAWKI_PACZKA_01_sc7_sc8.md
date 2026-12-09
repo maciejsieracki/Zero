@@ -1,6 +1,21 @@
 # Fixes for package 01: E01 scenes 7–8 (21 frames) + UJ9-03
 
-**Dla właściciela (PL):** to plik dla zewnętrznego agenta graficznego. Agent sam pobiera wszystkie pliki z GitHuba (raw URL). Zawiera wszystkie błędy z Final Control czterech węzłów paczki 01 (P01-a…d), gotowe prompty i listy kontrolne. Decyzje z 2026-12-09: D2 (ECHO-223) — klatki z małą Agą czekają już tylko na zatwierdzony obraz wzorcowy dziecka; D6 (ECHO-224) — telefonu ściennego nie ma, Marta odbiera telefon biurkowy przy pustym stanowisku obok, więc klatki sc. 8 zależne od D6 (i UJ9-03) czekają na nową kartę i nowe prompty; D7 (ECHO-225) — plansza `REF_sala_pelna_FINAL_do_akceptacji.jpg` jest bazą sc. 8. Klatki ON HOLD są opisane (błędy niezależne od inscenizacji), ale nie wolno ich generować, dopóki orkiestrator ich nie zwolni.
+**Dla właściciela (PL):** to plik dla zewnętrznego agenta graficznego. Agent sam pobiera wszystkie pliki z GitHuba (raw URL). Zawiera wszystkie błędy z Final Control czterech węzłów paczki 01 (P01-a…d), gotowe prompty i listy kontrolne. Decyzje z 2026-12-09: D2 (ECHO-223) — klatki z małą Agą czekają już tylko na zatwierdzony obraz wzorcowy dziecka; D6 (ECHO-224) — telefonu ściennego nie ma, Marta odbiera telefon biurkowy przy pustym stanowisku obok, więc klatki sc. 8 zależne od D6 (i UJ9-03) czekają na nową kartę i nowe prompty; D7 (ECHO-225) — plansza `REF_sala_pelna_FINAL_do_akceptacji.jpg` jest bazą sc. 8. Zgodnie z ECHO-227 pkt 3 ujęcia ON HOLD **nie mają w tym pliku promptów** — tylko tabela „ON HOLD — nie generować, czeka na: …” (sekcja 4); prompty dla nich powstaną dopiero po zwolnieniu przez orkiestratora. Wersja r2 tego pliku poprawia błędy z oceny `docs/produkcja/grafika/OCENA_POPRAWKI_PACZKA_01_r1.md` (tabela niżej).
+
+
+## Lessons from package 01 → what this file changes (ECHO-227, readiness gate)
+
+| # | Lesson from package 01 and from the r1 review of this file | What changed in this file |
+|---|---|---|
+| L1 | Frames were generated before the blocking decisions (D2, D6, D7) were closed; a „HOLD” label next to a ready prompt was not enough (ECHO-227 point 3). | Section 4 is now only the table „ON HOLD — nie generować, czeka na: …”. No frame that waits for a decision or a reference has a prompt here. |
+| L2 | The kitchen base was ambiguous: two alternatives (a B2 result kept by the agent, or M10 mirrored), and prompts said „M10 mirrored” after a file that might already be mirrored (risk of a double mirror and of two kitchen bases). | One rule (0.6): you mirror M10 once yourself, save it as `M10_mirrored.png` and attach that file; every kitchen prompt says „the attached M10_mirrored image (already mirrored — use as is)”. The brief's B2 is not used. |
+| L3 | Prompts asked for the attached STYL images, but no attach list named them. | Every attach list (f) whose prompt names them lists the 12 STYL raw URLs. |
+| L4 | A held frame (UJ8-29) attached a rejected frame (UJ8-24 of package 01) as its pattern. | Inputs are only repository files that are accepted references, or your own results that this file names; a frame that attaches a result inherits its status (0.6). UJ8-29 waits for the accepted UJ8-24 START v2 (section 4). |
+| L5 | A register entry (WIDEO-E01-K2-001, „blokuje wykonanie”) was not addressed. | 3.2 states what K2-001 means for UJ8-04 and what you do. |
+| L6 | FC wrote „windows unchanged” while the mask covered the inner halves of the windows. | 3.2 says exactly which window parts are in the mask, what changes there and what stays. |
+| L7 | A check referred to another frame (UJ9-15) without a file. | 3.10 names the source to compare with (the UJ9-15 shot card; no UJ9-15 frame exists yet). |
+| L8 | Output names did not follow 0.2 (an export named `_v2`). | Exports always end in `_1920x1080`; new versions in `_v2` / `_v3` (0.2, section 4). |
+| L9 | Masked patches left traces (grey strips, ghost leg, stripes); frames came at 1672×941. | Unchanged from r1: new mask geometry or full regeneration (0.4); single Lanczos export to 1920×1080 (0.3). |
 
 ---
 
@@ -65,7 +80,7 @@ Each frame has at most **5 evaluated passes**. The counter started with the firs
 
 - Every delivered frame is a **PNG, 1920×1080, 16:9, 8-bit RGB without alpha**, full frame, no bars.
 - Frames that exist at 1672×941 (and UJ8-10 at 1671×941) are **rescaled, never regenerated**: one resize to exactly 1920×1080 with a Lanczos filter, lossless PNG, no crop, no sharpening, no denoise, no colour change. Record the source SHA-256 and the transformation in the report and in `export_transform`. The aspect change is below 0.1 % and is accepted.
-- This applies to the 4 ACCEPTED frames (section 2) and, once released, to UJ9-10 (FC asks for the export only; the new scene-8 card may replace it by a new frame, section 4).
+- This applies to the 4 ACCEPTED frames (section 2). UJ9-10 is ON HOLD (section 4); if the orchestrator releases it as an export, its name is `E01_SC08_UJ9-10_start_1920x1080.png` (0.2).
 - For a **local edit**, work on the native package-01 file at its own size (1672×941), with the frozen original as base, then export the finished edit once to 1920×1080. Never upscale the base before editing (V-63).
 - For a **full regeneration**, generate natively at 16:9; if the tool returns another 16:9 size, apply the same single resize step and record it.
 
@@ -86,12 +101,18 @@ Each frame has at most **5 evaluated passes**. The counter started with the firs
 
 - Each block keeps the input matrix of its source block in the brief (field „Dołącz”). Where this file adds an input, it says why.
 - **A block that attaches the result of another block inherits that block's decisions and statuses.** If the input is HELD (D2, D6) or WAIT, the frame that uses it is HELD or WAIT too.
-- The brief's base image **B2** (kitchen, mirrored M10) is **not in the repository**. Kitchen blocks: attach your own B2 result `E01_SC07_BAZA_kuchnia.png` if you still have it, otherwise the M10 image and mirror it left-to-right before use (brief §4.2, D5).
+- **Kitchen base — one rule (replaces the brief's B2).** The brief's base image B2 is not in the repository and is not used here; your own earlier B2 result is not used either (it was never evaluated, ECHO-219). For every kitchen frame:
+  1. download https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg;
+  2. flip it horizontally (left-right) **once**, with no other change (no crop, no resize, no colour change), and save it as **`M10_mirrored.png`**;
+  3. check `M10_mirrored.png`: the stove with the kettle and the refrigerator stand at the frame-LEFT, the round table and the window with the sink at the frame-RIGHT. If the stove is at the frame-right, you have the original: start again from step 1;
+  4. attach `M10_mirrored.png` (never the original M10 file) wherever an attach list (f) names it; write its SHA-256 in the report.
+  
+  Every kitchen prompt says „the attached M10_mirrored image (already mirrored — use as is)”: the attached file is used exactly as it is, it is never flipped again.
 - **Owner decisions of 2026-12-09 (they override the brief where they differ):**
-  - **D2 decided (ECHO-223):** small Aga looks like a young child whose look fits her approved voice; her face is visible. Her age is **never written as a number** in prompts or any text: prompts say „young child”. UJ8-25 and UJ8-29 wait only for the **approved child reference image**.
-  - **D6 decided (ECHO-224):** **there is no wall telephone** in the dispatch room. Marta answers the **desk telephone at the empty neighbouring workstation**. The room looks as in scenes 3 and 6. The scene-8 staging (about 10 shots UJ9-…) will be rewritten in the card; base images **B3 and B4 (wall phone) are cancelled**. Every scene-8 negative prompt in this file carries „wall telephone, wall-mounted phone”.
+  - **D2 decided (ECHO-223):** small Aga looks like a young child whose look fits her approved voice; her face is visible. Her age is **never written as a number** in prompts or any text: prompts say „young child”. UJ8-24 END, UJ8-25, UJ8-27, UJ8-28 and UJ8-29 wait for the **approved child reference image**; UJ8-29 also waits for the accepted UJ8-24 START v2 (section 4).
+  - **D6 decided (ECHO-224):** **there is no wall telephone** in the dispatch room. Marta answers the **desk telephone at the empty neighbouring workstation**. The room looks as in scenes 3 and 6. The scene-8 staging of the held shots (section 4) follows the new card; base images **B3 and B4 (wall phone) are cancelled**. Every scene-8 negative prompt in this file carries „wall telephone, wall-mounted phone”.
   - **D7 decided (ECHO-225):** the full-room board https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg is the **base of every scene-8 shot with desks**; it is attached to every scene-8 frame in this file.
-- Chains in this file: UJ8-23 START v2 → UJ8-23 KONIEC v2 → UJ8-24 START v2 (chair position); UJ8-01 v3 → block 18 (UJ8-19, same K3 framing); UJ9-03 START v2 → UJ9-03 KONIEC → UJ9-14. A later frame may be produced from the exact bytes of the earlier one; its continuity check waits until the earlier one is accepted (K-39, B-230).
+- Chains in this file: UJ8-23 START v2 → UJ8-23 KONIEC v2 → UJ8-24 START v2 (chair position); UJ8-01 v3 → block 18 (UJ8-19, same K3 framing). Held chains (section 4, no prompts here): UJ8-24 START v2 → UJ8-29; UJ9-03 START v2 → UJ9-03 KONIEC → UJ9-14. A later frame may be produced from the exact bytes of the earlier one; its continuity check waits until the earlier one is accepted (K-39, B-230).
 
 ### 0.7 Checks that apply to every frame (add them to each self-check list)
 
@@ -106,7 +127,7 @@ Each frame has at most **5 evaluated passes**. The counter started with the firs
 
 ## 1. Summary of the 21 frames (+ UJ9-03)
 
-Fix types: **local edit** · **full regeneration** · **export 1920×1080 only** · **ON HOLD** (D2: waiting for the approved child reference image; D6: staging changes, new card and prompts will follow).
+Fix types: **local edit** · **full regeneration** · **export 1920×1080 only** · **ON HOLD** (section 4: no prompt in this file; do not generate).
 
 | # | Frame | FC verdict (node) | Fix type | Can be done now? | Pass | Output file |
 |---|---|---|---|---|---|---|
@@ -120,20 +141,20 @@ Fix types: **local edit** · **full regeneration** · **export 1920×1080 only**
 | 8 | UJ8-23 START | REJECTED (b) | full regeneration | **yes** (camera per FC P01-b; K-17 threshold ≈ 29 px, ECHO-226) | 2/5 | `E01_SC07_UJ8-23_start_v2.png` |
 | 9 | UJ8-23 KONIEC | REJECTED (b) | full regeneration as derivative of the new START | **yes, after #8** | 2/5 | `E01_SC07_UJ8-23_koniec_v2.png` |
 | 10 | UJ8-24 START | REJECTED (b) | local edit | **yes, after #9** | 2/5 | `E01_SC07_UJ8-24_start_v2.png` |
-| 11 | UJ8-25 START | REJECTED (c) | **ON HOLD: waiting for the approved child reference image** (D2 decided), then local edit | **no — ON HOLD** | 2/5 | `E01_SC07_UJ8-25_start_v2.png` |
+| 11 | UJ8-25 START | REJECTED (c) | **ON HOLD — section 4** (no prompt in this file) | **no — ON HOLD** | 2/5 on release | see section 4 |
 | 12 | UJ8-26 START | **ACCEPTED** (c) | export 1920×1080 only | **yes** | — | `E01_SC07_UJ8-26_start_1920x1080.png` |
-| 13 | UJ8-29 START | REJECTED (c) | **ON HOLD: waiting for the approved child reference image** (D2 decided), then local edit | **no — ON HOLD** | 2/5 | `E01_SC07_UJ8-29_start_v2.png` |
+| 13 | UJ8-29 START | REJECTED (c) | **ON HOLD — section 4** (no prompt in this file) | **no — ON HOLD** | 2/5 on release | see section 4 |
 | 14 | UJ8-30 START | **ACCEPTED** (c) | export 1920×1080 only | **yes** | — | `E01_SC07_UJ8-30_start_1920x1080.png` |
 | 15 | UJ9-02 START | REJECTED (d) | full regeneration | **yes** (not a phone shot; D6 does not apply) | 3/5 | `E01_SC08_UJ9-02_start_v3.png` |
-| 16 | UJ9-04 START | REJECTED (d) | **HOLD — staging changes** (desk phone at the empty neighbouring workstation, no wall phone); new card and prompts will follow | **no — ON HOLD** | 2/5 | `E01_SC08_UJ9-04_start_v2.png` |
-| 17 | UJ9-05 START | REJECTED (d) | **HOLD — staging changes** (desk phone at the empty neighbouring workstation, no wall phone); new card and prompts will follow | **no — ON HOLD** | 2/5 | `E01_SC08_UJ9-05_start_v2.png` |
-| 18 | UJ9-06 START | REJECTED (d) | **HOLD — staging changes** (desk phone at the empty neighbouring workstation, no wall phone); new card and prompts will follow | **no — ON HOLD** | 2/5 | `E01_SC08_UJ9-06_start_v2.png` |
-| 19 | UJ9-07 START | REJECTED (d) | **HOLD — staging changes** (desk phone at the empty neighbouring workstation, no wall phone); new card and prompts will follow | **no — ON HOLD** | 2/5 | `E01_SC08_UJ9-07_start_v2.png` |
-| 20 | UJ9-10 START | REJECTED (d) | **HOLD — staging changes** (desk phone at the empty neighbouring workstation, no wall phone); new card and prompts will follow | **no — ON HOLD** | 2/5 | `E01_SC08_UJ9-10_start_v2.png` |
+| 16 | UJ9-04 START | REJECTED (d) | **ON HOLD — section 4** (no prompt in this file) | **no — ON HOLD** | 2/5 on release | see section 4 |
+| 17 | UJ9-05 START | REJECTED (d) | **ON HOLD — section 4** (no prompt in this file) | **no — ON HOLD** | 2/5 on release | see section 4 |
+| 18 | UJ9-06 START | REJECTED (d) | **ON HOLD — section 4** (no prompt in this file) | **no — ON HOLD** | 2/5 on release | see section 4 |
+| 19 | UJ9-07 START | REJECTED (d) | **ON HOLD — section 4** (no prompt in this file) | **no — ON HOLD** | 2/5 on release | see section 4 |
+| 20 | UJ9-10 START | REJECTED (d) | **ON HOLD — section 4** (no prompt in this file) | **no — ON HOLD** | export or 2/5 | see section 4 |
 | 21 | UJ9-16 START | REJECTED (d) | full regeneration | **yes** (not a phone shot; D6 does not apply) | 2/5 | `E01_SC08_UJ9-16_start_v2.png` |
-| + | UJ9-03 START (not in package 01) | REJECTED r1 (WIDEO-E01-K-003) | **HOLD — staging changes** (her walk to the phone now goes to the empty neighbouring workstation), then full regeneration | **no — ON HOLD** (section 5) | 2/5 | `E01_SC08_UJ9-03_start_v2.png` |
+| + | UJ9-03 START (not in package 01) | REJECTED r1 (WIDEO-E01-K-003) | **ON HOLD — section 4** (no prompt in this file) | **no — ON HOLD** | 2/5 on release | see section 4 |
 
-**Order of work now:** (1) the four exports of section 2; (2) UJ8-01; (3) UJ8-04, UJ8-11, UJ8-12; (4) UJ8-20; (5) UJ8-23 START → UJ8-23 KONIEC → UJ8-24 START; (6) UJ9-02; (7) UJ9-16. **Do not touch the ON HOLD frames** (section 4: UJ8-25, UJ8-29, UJ9-04, -05, -06, -07, -10; section 5: UJ9-03) until the orchestrator releases them.
+**Order of work now:** (1) the four exports of section 2; (2) UJ8-01; (3) UJ8-04, UJ8-11, UJ8-12; (4) UJ8-20; (5) UJ8-23 START → UJ8-23 KONIEC → UJ8-24 START; (6) UJ9-02; (7) UJ9-16. **Do not touch the ON HOLD frames** (section 4: UJ8-24 END, UJ8-25, UJ8-27, UJ8-28, UJ8-29, UJ9-03, UJ9-04, -05, -06, -07, -10) until the orchestrator releases them with new prompts.
 
 ---
 
@@ -195,6 +216,19 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg (wall colour, plaster, wood, light)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-01_start.png (base of the edit; board drawing, wall and chalk are TRUE; ledge strip and frame outline are the errors)
+- the 12 STYL frames (drawing style, light and colour only; faces and ages come from the character images):
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
 - Dependency: block 18 (UJ8-19, same K3 framing, board state B) must attach `E01_SC07_UJ8-01_start_v3.png` once it is accepted, and inherits its status.
 
 **(g) Self-check before handing over**
@@ -226,19 +260,20 @@ TRUE, keep: Marek's face, hair, shirt and chest pocket on his left (`DABROWSKI_P
 
 **(b) Exact fix**
 
-- E1: narrow the pillar to about **one third of a window's width**: at y = 20 the pillar is ≈ 150–200 px wide (ratio 0.27–0.36 against the ≈ 550 px window), centred where it is now (centre x ≈ 910, i.e. about x 820–1000 at y = 20). Both window openings extend toward it with the same sash bars, the same night-city pattern and the same soft focus.
-- Windows' outer frames, sill, Marek and everything else unchanged. Then export (0.3).
+- E1: narrow the pillar to about **one third of a window's width**: at y = 20 the pillar is **≈ 200 px wide, about x 810–1010** (centred where it is now, centre x ≈ 910). Each window opening widens toward the pillar into the freed wall, so after the edit each window is ≈ 600–700 px wide and the ratio pillar / window width is **0.27–0.36** (measured against the window width after the edit).
+- **What „windows unchanged” (FC P01-a) means here.** The mask contains the **inner half of each window** (the half next to the pillar), because the windows widen into the freed wall. Inside the mask the windows keep their look: the same frame colour and profile, the same sash pattern (one vertical centre bar per window, horizontal bars at the same heights as in the outer half), the same dark night sky, the same soft warm city lights, the same depth blur. What changes inside the mask, and only this: (1) the pillar becomes narrower; (2) the inner jamb of each window moves to the new pillar edge; (3) the vertical centre bar of each window moves to the middle of the widened window, so both pane columns of a window are equally wide; (4) the glass of the widened part continues the night view of the same window. Outside the mask the **outer half of each window, its outer frame, the sill**, Marek and everything else stay byte-identical. Then export (0.3).
+- **Register entry WIDEO-E01-K2-001 („UJ8-04 START — DO DIAGNOZY”, „blokuje wykonanie”).** It concerns the geometry of a **wide, empty K2 view**: where the south door stands relative to the two east windows. In UJ8-04 the door is outside the frame (the background shows only the two windows, the pillar and the sill), and the pillar proportion is fixed by the accepted K2 frame UJ8-10 (ratio ≈ 0.27). Ruling for this file: **K2-001 does not hold the UJ8-04 local edit.** What you do: make UJ8-04 exactly as written here, keep the door outside the frame, make no wide K2 base and no K2 floor plan, and write nothing in the register entry K2-001 (it stays open for Wideo and Grafika as a wide-view problem). If a future wide K2 frame is ordered, it waits for K2-001.
 
 **(c) Method — local edit**
 
-- Mask: the background band of the pillar and the inner halves of both windows, x ≈ 640–1180, from the top edge down to the sill line, with its border on the background side about 4–6 px away from Marek's hair and shoulder outline (K-45).
-- Protected: Marek (hair, face, ear, shirt), the sill, the outer window frames, the blackboard edge.
+- Mask: the background only, x ≈ 400–1400 (inner half of the left window ≈ x 400–650, the pillar ≈ x 650–1150, inner half of the right window ≈ x 1150–1400), from the top edge down to the sill line, with its border on the background side about 4–6 px away from Marek's hair and shoulder outline (K-45).
+- Protected (0 changed pixels): Marek (hair, face, ear, shirt), the sill, the outer half of each window with its outer frame (x < 400 and x > 1400), the blackboard edge.
 - Blur in the mask must match the existing depth blur of the windows (V-64, B-236).
 
 **(d) Positive prompt**
 
 ```text
-EDIT SCOPE: work on the attached image E01_SC07_UJ8-04_start.png from package 01; repaint only the wall pillar between the two background windows and the inner parts of the two windows next to it, and keep Marek and every other pixel identical. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached STYL frames and the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 29 years ago, late evening in an old university laboratory: warm desk lamps are the only light, the ceiling lights are switched off; the tall windows are dark with distant night city lights; colour grade slightly warm-desaturated, a faded warm-neutral palette of beige, faded gold, olive and matte brown; period furniture and objects of that time. THE LABORATORY (fixed layout, as in the attached M09 image): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, made purely of shapes and lines; on the east wall two tall windows standing close together, separated by a narrow wall pillar about one third of one window's width, with a window sill; along the west wall a long laboratory bench with brown wooden drawers. CAMERA K2: in the corner by the laboratory benches next to the LEFT end of the blackboard, looking diagonally back into the room; the blackboard runs along the LEFT edge of the frame; in the background the two tall dark windows with night city lights. CHARACTER: Marek, a man of about 41 (the same man as in the attached Marek images, same face): angular face with a strong brow, dark-brown eyes, straight dark eyebrows, expressive mouth, clean-shaven; short dark-brown slightly tousled hair; a grey-olive collared shirt with a chest pocket on his left side, sleeves rolled to the elbows; black trousers. SHOT: close-up of Marek alone from the chest up, three-quarter view, looking frame-LEFT and slightly up at the blackboard; eyebrows slightly drawn together; mouth closed, lips together, the whole mouth clearly visible; his right hand with the white chalk lowered below the bottom edge of the frame. BACKGROUND DETAIL: behind him the two tall night windows stand close together; the wall pillar between them is narrow, about one third of one window's width (at the top edge of the frame about 180 px of pillar against window openings about 550 px wide), the same proportion as in the attached accepted frame UJ8-10 and in M09; both windows, the pillar and the sill are softly and evenly out of focus with one continuous depth blur. RULES: EXACTLY ONE person in the whole frame, appearing ONCE; the space near the camera is clear; five fingers on each visible hand; upright posture; sides given as frame-left / frame-right; static camera.
+EDIT SCOPE: work on the attached image E01_SC07_UJ8-04_start.png from package 01; repaint only the wall pillar between the two background windows and the inner parts of the two windows next to it, and keep Marek and every other pixel identical. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached STYL frames and the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 29 years ago, late evening in an old university laboratory: warm desk lamps are the only light, the ceiling lights are switched off; the tall windows are dark with distant night city lights; colour grade slightly warm-desaturated, a faded warm-neutral palette of beige, faded gold, olive and matte brown; period furniture and objects of that time. THE LABORATORY (fixed layout, as in the attached M09 image): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, made purely of shapes and lines; on the east wall two tall windows standing close together, separated by a narrow wall pillar about one third of one window's width, with a window sill; along the west wall a long laboratory bench with brown wooden drawers. CAMERA K2: in the corner by the laboratory benches next to the LEFT end of the blackboard, looking diagonally back into the room; the blackboard runs along the LEFT edge of the frame; in the background the two tall dark windows with night city lights. CHARACTER: Marek, a man of about 41 (the same man as in the attached Marek images, same face): angular face with a strong brow, dark-brown eyes, straight dark eyebrows, expressive mouth, clean-shaven; short dark-brown slightly tousled hair; a grey-olive collared shirt with a chest pocket on his left side, sleeves rolled to the elbows; black trousers. SHOT: close-up of Marek alone from the chest up, three-quarter view, looking frame-LEFT and slightly up at the blackboard; eyebrows slightly drawn together; mouth closed, lips together, the whole mouth clearly visible; his right hand with the white chalk lowered below the bottom edge of the frame. BACKGROUND DETAIL: behind him the two tall night windows stand close together; the wall pillar between them is narrow, about one third of one window's width (at the top edge of the frame about 200 px of pillar against window openings about 600 to 700 px wide), the same proportion as in the attached accepted frame UJ8-10 and in M09; both windows, the pillar and the sill are softly and evenly out of focus with one continuous depth blur. RULES: EXACTLY ONE person in the whole frame, appearing ONCE; the space near the camera is clear; five fingers on each visible hand; upright posture; sides given as frame-left / frame-right; static camera.
 ```
 
 **(e) Negative prompt**
@@ -254,10 +289,24 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-04_start.png (base; Marek is TRUE, the pillar is the error)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-10_start.png (ACCEPTED; pillar-to-window ratio ≈ 0.27)
+- the 12 STYL frames (drawing style, light and colour only; faces and ages come from the character images):
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
 
 **(g) Self-check before handing over**
 
-- [ ] Measure at y = 20: pillar width / window width between 0.27 and 0.36; write both values in the report.
+- [ ] Measure at y = 20: pillar width (≈ 200 px) / width of each window after the edit, both ratios between 0.27 and 0.36; write all values in the report.
+- [ ] Windows: still exactly two; outer halves and outer frames identical to package 01; in each window both pane columns equally wide, horizontal bars continuous across the whole window (zoom ×2).
 - [ ] Compare with UJ8-10 side by side: same kind of wall, same pillar proportion, same window pattern.
 - [ ] Zoom ×2 at hair, ear and shoulder: no halo, no sharp island in the background, one continuous blur (V-64).
 - [ ] Diff against the package-01 file: 0 changed pixels outside the mask; 0 on Marek (V-63).
@@ -314,6 +363,19 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-11_start.png (base)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-12_start.png (door width only)
+- the 12 STYL frames (drawing style, light and colour only; faces and ages come from the character images):
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
 
 **(g) Self-check before handing over**
 
@@ -372,6 +434,19 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-12_start.png (base)
+- the 12 STYL frames (drawing style, light and colour only; faces and ages come from the character images):
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
 
 **(g) Self-check before handing over**
 
@@ -412,7 +487,7 @@ TRUE, keep: exactly 3 sheets in Marek's left hand, right hand on the table (V-57
 **(d) Positive prompt**
 
 ```text
-EDIT SCOPE: work on the attached image E01_SC07_UJ8-20_start.png from package 01; repaint only Marek's head and eyes; keep every other pixel identical. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached STYL frames and the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette (warm yellow-beige, wooden furniture, slightly faded); period household objects of that time. THE KITCHEN (small, lived-in apartment kitchen, the attached M10 image mirrored left-to-right; layout fixed for the whole scene): at the LEFT an electric stove with exactly ONE pot (its lid lies on the counter next to the stove) and a kettle, next to it a counter with drawers; further back on the left a refrigerator; on the back wall, from left to right: exactly ONE empty wooden child's high chair with a green seat, then an empty open doorway into a small hallway whose far door is CLOSED, a light switch beside the doorway, then a dresser; on the right wall a window with a net curtain and a sink; a rug in the middle of the floor; at the RIGHT a round table with exactly THREE chairs. CAMERA KA: wide view of the whole kitchen, the stove fully in frame at the left, the space near the camera clear. CHARACTERS: Vera, a woman of about 35 (the same woman as in the attached Vera images, same face): angular face, pale blue-grey eyes, shoulder-length light-blond hair loosely pinned back, a navy, almost black long-sleeve top, dark-graphite trousers, black flats. Marek, a man of about 41 (the same man as in the attached Marek images, same face): angular face with a strong brow, dark-brown eyes, short dark-brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket, sleeves rolled to the elbows, black trousers. SHOT: wide shot of the kitchen. Vera stands frame-LEFT at the stove, side-on, stirring the pot with exactly ONE wooden spoon in her RIGHT hand. Marek sits frame-RIGHT on the back chair of the round table, in front of the dresser, body toward the camera, reading: his head tilts slightly down and turns toward frame-RIGHT, his eyes look down at the exactly THREE loose blank sheets held in his LEFT hand at the frame-right side of his body; his right hand rests flat on the table. The child's high chair against the back wall is EMPTY. RULES: EXACTLY TWO people in the whole frame, each appearing ONCE; mouths closed, lips together; five fingers on each visible hand; upright posture; sides given as frame-left / frame-right; solid furniture; papers show plain unmarked texture; static camera.
+EDIT SCOPE: work on the attached image E01_SC07_UJ8-20_start.png from package 01; repaint only Marek's head and eyes; keep every other pixel identical. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached STYL frames and the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette (warm yellow-beige, wooden furniture, slightly faded); period household objects of that time. THE KITCHEN (small, lived-in apartment kitchen, the attached M10_mirrored image (already mirrored — use as is); layout fixed for the whole scene): at the LEFT an electric stove with exactly ONE pot (its lid lies on the counter next to the stove) and a kettle, next to it a counter with drawers; further back on the left a refrigerator; on the back wall, from left to right: exactly ONE empty wooden child's high chair with a green seat, then an empty open doorway into a small hallway whose far door is CLOSED, a light switch beside the doorway, then a dresser; on the right wall a window with a net curtain and a sink; a rug in the middle of the floor; at the RIGHT a round table with exactly THREE chairs. CAMERA KA: wide view of the whole kitchen, the stove fully in frame at the left, the space near the camera clear. CHARACTERS: Vera, a woman of about 35 (the same woman as in the attached Vera images, same face): angular face, pale blue-grey eyes, shoulder-length light-blond hair loosely pinned back, a navy, almost black long-sleeve top, dark-graphite trousers, black flats. Marek, a man of about 41 (the same man as in the attached Marek images, same face): angular face with a strong brow, dark-brown eyes, short dark-brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket, sleeves rolled to the elbows, black trousers. SHOT: wide shot of the kitchen. Vera stands frame-LEFT at the stove, side-on, stirring the pot with exactly ONE wooden spoon in her RIGHT hand. Marek sits frame-RIGHT on the back chair of the round table, in front of the dresser, body toward the camera, reading: his head tilts slightly down and turns toward frame-RIGHT, his eyes look down at the exactly THREE loose blank sheets held in his LEFT hand at the frame-right side of his body; his right hand rests flat on the table. The child's high chair against the back wall is EMPTY. RULES: EXACTLY TWO people in the whole frame, each appearing ONCE; mouths closed, lips together; five fingers on each visible hand; upright posture; sides given as frame-left / frame-right; solid furniture; papers show plain unmarked texture; static camera.
 ```
 
 **(e) Negative prompt**
@@ -421,12 +496,25 @@ EDIT SCOPE: work on the attached image E01_SC07_UJ8-20_start.png from package 01
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, closed eyes, eyes looking at the table, head turned to the left, looking at Vera, looking at the camera, child, toys, readable text on papers, fourth sheet, visible mask edge, halo around the head
 ```
 
-**(f) Attach (raw URLs)** — source matrix of block 19: B2 result (not in the repository; attach your own B2 or the M10 image mirrored) + Vera + Marek. Added: the package-01 file (base).
+**(f) Attach (raw URLs)** — source matrix of block 19: `M10_mirrored.png` (rule 0.6; replaces B2) + Vera + Marek. Added: the package-01 file (base).
 
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg (mirror left-to-right; B2 substitute)
+- **M10_mirrored.png** — your own left-right mirror of https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg made once by the rule in 0.6 (attach M10_mirrored.png, already mirrored — use as is; this replaces the brief's B2)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-20_start.png (base)
+- the 12 STYL frames (drawing style, light and colour only; faces and ages come from the character images):
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
 
 **(g) Self-check before handing over**
 
@@ -466,7 +554,7 @@ TRUE, keep: Marek with 3 sheets in his LEFT hand, right hand on the table, eyes 
 **(d) Positive prompt**
 
 ```text
-STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached STYL frames and the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette (warm yellow-beige, wooden furniture, slightly faded); period household objects of that time. THE KITCHEN (small, lived-in apartment kitchen, the attached M10 image mirrored left-to-right; the same kitchen as in the attached frames UJ8-20 and UJ8-24): at the LEFT an electric stove with exactly ONE pot (its lid lies on the counter next to the stove) and a kettle; further back on the left a refrigerator; on the back wall, from left to right: exactly ONE empty wooden child's high chair with a green seat, then an empty open doorway into a small hallway whose far door is CLOSED, a light switch beside the doorway, then a dresser; at the RIGHT a round table with exactly THREE chairs; on the table a plate on a placemat and a mug with cutlery, as in the attached frame UJ8-24. CAMERA KA, CLOSER: the same direction and height as the wide KA view of the attached frame UJ8-20, moved forward into the kitchen, so that the picture shows exactly the area x 140 to 1440 and y 110 to 841 of the attached frame UJ8-23 of package 01: a medium-wide shot of the round table, the back chair, the doorway and the dresser, with Vera at the stove at the LEFT edge of the frame; the ceiling lamp and the front edge of the rug lie outside the frame. People and furniture appear about one and a half times larger than in UJ8-20. CHARACTERS: Marek, a man of about 41 (the same man as in the attached Marek images, same face): angular face with a strong brow, dark-brown eyes, straight dark eyebrows, expressive mouth, clean-shaven; short dark-brown slightly tousled hair; a grey-olive collared shirt with a chest pocket on his left side, sleeves rolled to the elbows; black trousers; dark-grey shoes. Vera, a woman of about 35 (the same woman as in the attached Vera images, same face): angular face, high cheekbones, pale blue-grey eyes, shoulder-length light-blond hair loosely pinned back with a few loose strands at the face; a navy, almost black long-sleeve top with a round neckline; dark-graphite straight trousers; black flats. SHOT (START FRAME): Marek sits on the back chair of the table, in front of the dresser, body toward the camera, reading exactly THREE loose blank sheets held in his LEFT hand, his right hand resting flat on the table, his eyes on the sheets; his face is turned toward the camera so that his whole mouth is clearly visible and as large as this framing allows; mouth closed, lips together. The back chair under him is complete: seat, backrest and four legs on the floor. Vera stands at the stove at the frame-LEFT edge, side-on, stirring with exactly ONE wooden spoon in her RIGHT hand, mouth closed. The doorway is empty and the far hallway door is closed; the child's high chair, where it appears in the frame, is empty. RULES: EXACTLY TWO people in the whole frame, each appearing ONCE; the space near the camera is clear; five fingers on each visible hand; upright posture; sides given as frame-left / frame-right; solid furniture; papers show plain unmarked texture; static camera.
+STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached STYL frames and the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette (warm yellow-beige, wooden furniture, slightly faded); period household objects of that time. THE KITCHEN (small, lived-in apartment kitchen, the attached M10_mirrored image (already mirrored — use as is); the same kitchen as in the attached frames UJ8-20 and UJ8-24): at the LEFT an electric stove with exactly ONE pot (its lid lies on the counter next to the stove) and a kettle; further back on the left a refrigerator; on the back wall, from left to right: exactly ONE empty wooden child's high chair with a green seat, then an empty open doorway into a small hallway whose far door is CLOSED, a light switch beside the doorway, then a dresser; at the RIGHT a round table with exactly THREE chairs; on the table a plate on a placemat and a mug with cutlery, as in the attached frame UJ8-24. CAMERA KA, CLOSER: the same direction and height as the wide KA view of the attached frame UJ8-20, moved forward into the kitchen, so that the picture shows exactly the area x 140 to 1440 and y 110 to 841 of the attached frame UJ8-23 of package 01: a medium-wide shot of the round table, the back chair, the doorway and the dresser, with Vera at the stove at the LEFT edge of the frame; the ceiling lamp and the front edge of the rug lie outside the frame. People and furniture appear about one and a half times larger than in UJ8-20. CHARACTERS: Marek, a man of about 41 (the same man as in the attached Marek images, same face): angular face with a strong brow, dark-brown eyes, straight dark eyebrows, expressive mouth, clean-shaven; short dark-brown slightly tousled hair; a grey-olive collared shirt with a chest pocket on his left side, sleeves rolled to the elbows; black trousers; dark-grey shoes. Vera, a woman of about 35 (the same woman as in the attached Vera images, same face): angular face, high cheekbones, pale blue-grey eyes, shoulder-length light-blond hair loosely pinned back with a few loose strands at the face; a navy, almost black long-sleeve top with a round neckline; dark-graphite straight trousers; black flats. SHOT (START FRAME): Marek sits on the back chair of the table, in front of the dresser, body toward the camera, reading exactly THREE loose blank sheets held in his LEFT hand, his right hand resting flat on the table, his eyes on the sheets; his face is turned toward the camera so that his whole mouth is clearly visible and as large as this framing allows; mouth closed, lips together. The back chair under him is complete: seat, backrest and four legs on the floor. Vera stands at the stove at the frame-LEFT edge, side-on, stirring with exactly ONE wooden spoon in her RIGHT hand, mouth closed. The doorway is empty and the far hallway door is closed; the child's high chair, where it appears in the frame, is empty. RULES: EXACTLY TWO people in the whole frame, each appearing ONCE; the space near the camera is clear; five fingers on each visible hand; upright posture; sides given as frame-left / frame-right; solid furniture; papers show plain unmarked texture; static camera.
 ```
 
 **(e) Negative prompt**
@@ -475,14 +563,27 @@ STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, 
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, wide shot, whole kitchen, ceiling lamp in frame, full rug, same framing as UJ8-20, over-the-shoulder shot, shoulder in foreground, mouth hidden by the sheets, face turned away, fourth sheet, sheets in the right hand, person passing through the table, open hallway door, child, upscaled image, blurry upscale
 ```
 
-**(f) Attach (raw URLs)** — source matrix of block 22: B2 result (not in the repository; your own B2 or the M10 image mirrored) + Marek + Vera. Added: package-01 UJ8-23 START (framing guide and TRUE poses only), UJ8-20 (KA camera direction and anchors; its Marek gaze is the error of that frame), UJ8-24 (table props).
+**(f) Attach (raw URLs)** — source matrix of block 22: `M10_mirrored.png` (rule 0.6; replaces B2) + Marek + Vera. Added: package-01 UJ8-23 START (framing guide and TRUE poses only), UJ8-20 (KA camera direction and anchors; its Marek gaze is the error of that frame), UJ8-24 (table props).
 
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg (mirror left-to-right; B2 substitute)
+- **M10_mirrored.png** — your own left-right mirror of https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg made once by the rule in 0.6 (attach M10_mirrored.png, already mirrored — use as is; this replaces the brief's B2)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-23_start.png (framing guide x 140–1440, y 110–841; poses)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-20_start.png (KA anchors)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-24_start.png (plate, placemat, mug with cutlery)
+- the 12 STYL frames (drawing style, light and colour only; faces and ages come from the character images):
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
 
 **(g) Self-check before handing over**
 
@@ -528,7 +629,7 @@ TRUE, keep: Marek gone, doorway empty, 3 sheets on the table, Vera unchanged.
 **(d) Positive prompt**
 
 ```text
-EDIT SCOPE: work on your new image E01_SC07_UJ8-23_start_v2.png; keep the camera, framing, light and every pixel outside the area of Marek, the back chair and the floor under the table identical, and repaint that area. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached START frame. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: the same warm homely light and daylight as in the attached START frame. THE KITCHEN: the same kitchen, camera and framing as in the attached START frame: the stove with its pot at the frame-LEFT edge, the empty open doorway with the closed far hallway door, the dresser, the round table with a plate on a placemat and a mug with cutlery. CHARACTER: Vera, the same woman as in the attached START frame, in the same pose: standing at the stove at the frame-LEFT edge, side-on, stirring with exactly ONE wooden spoon in her RIGHT hand, mouth closed. SHOT (END FRAME): Marek has left the kitchen. Exactly THREE loose blank sheets lie on the table next to the plate. The back chair of the table stands complete, sharp and empty, with its seat, backrest and four legs standing on the floor, pushed back from the table toward the dresser by about half a seat width. Under the table the floor shows clean wooden boards, the four table legs and the soft shadow of the table top. The doorway is empty. RULES: EXACTLY ONE person in the whole frame, appearing ONCE; solid furniture with crisp outlines; papers show plain unmarked texture; static camera.
+EDIT SCOPE: work on your new image E01_SC07_UJ8-23_start_v2.png; keep the camera, framing, light and every pixel outside the area of Marek, the back chair and the floor under the table identical, and repaint that area. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached START frame. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: the same warm homely light and daylight as in the attached START frame. THE KITCHEN: the same kitchen as in the attached M10_mirrored image (already mirrored — use as is), with the camera and framing of the attached START frame: the stove with its pot at the frame-LEFT edge, the empty open doorway with the closed far hallway door, the dresser, the round table with a plate on a placemat and a mug with cutlery. CHARACTER: Vera, the same woman as in the attached START frame, in the same pose: standing at the stove at the frame-LEFT edge, side-on, stirring with exactly ONE wooden spoon in her RIGHT hand, mouth closed. SHOT (END FRAME): Marek has left the kitchen. Exactly THREE loose blank sheets lie on the table next to the plate. The back chair of the table stands complete, sharp and empty, with its seat, backrest and four legs standing on the floor, pushed back from the table toward the dresser by about half a seat width. Under the table the floor shows clean wooden boards, the four table legs and the soft shadow of the table top. The doorway is empty. RULES: EXACTLY ONE person in the whole frame, appearing ONCE; solid furniture with crisp outlines; papers show plain unmarked texture; static camera.
 ```
 
 **(e) Negative prompt**
@@ -537,10 +638,10 @@ EDIT SCOPE: work on your new image E01_SC07_UJ8-23_start_v2.png; keep the camera
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, Marek, man, legs under the table, trouser remnant, ghost leg, semi-transparent leg, translucent furniture, blurred smear, smudge on the floor, chair missing its seat, chair with three legs, chair pushed in, chair floating, person in the doorway, open hallway door, child, visible mask edge, patch seam, halo
 ```
 
-**(f) Attach (raw URLs)** — source matrix of block 22 (END): the START result + B2 + Marek + Vera. The START result is your own `E01_SC07_UJ8-23_start_v2.png`; this frame inherits its status (WAIT until START v2 is accepted).
+**(f) Attach (raw URLs)** — source matrix of block 22 (END): the START result + `M10_mirrored.png` (rule 0.6; replaces B2) + Marek + Vera. The START result is your own `E01_SC07_UJ8-23_start_v2.png`; this frame inherits its status (WAIT until START v2 is accepted).
 
 - your `E01_SC07_UJ8-23_start_v2.png` (base; once committed: `media/grafika_wyniki/E01_sc7_sc8/paczka_02_do_weryfikacji/E01_SC07_UJ8-23_start_v2.png` with the prefix rule)
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg (mirror; B2 substitute)
+- **M10_mirrored.png** — your own left-right mirror of https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg made once by the rule in 0.6 (attach M10_mirrored.png, already mirrored — use as is; this replaces the brief's B2)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg (block matrix; used only to check that Marek is absent)
 
@@ -559,7 +660,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 ### 3.8 UJ8-24 START — block 23 start frame, camera KA wide — REJECTED (FC P01-b) — pass 2 of 5
 
-Checked file: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-24_start.png (1672×941, SHA-256 `c1a80f4fcf1ac4bf713e5761f1c110271f2f51ce7be7bd38e6e03d5d14d6dd99`). Register: WIDEO-E01-K-010. The END frame of UJ8-24 (with Aga) stays ON HOLD (D2: approved child reference image).
+Checked file: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-24_start.png (1672×941, SHA-256 `c1a80f4fcf1ac4bf713e5761f1c110271f2f51ce7be7bd38e6e03d5d14d6dd99`). Register: WIDEO-E01-K-010. The END frame of UJ8-24 (with Aga) stays ON HOLD (section 4: approved child reference image and the accepted START v2).
 
 **(a) What is wrong**
 
@@ -585,7 +686,7 @@ TRUE, keep: Vera with the spoon in her right hand, doorway empty, hallway door c
 **(d) Positive prompt**
 
 ```text
-EDIT SCOPE: work on the attached image E01_SC07_UJ8-24_start.png from package 01; repaint only the back chair of the round table and the floor around it; keep every other pixel identical. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached STYL frames and the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette. THE KITCHEN (the attached M10 image mirrored left-to-right; the same kitchen as in the attached package-01 image): the stove with exactly ONE pot and a kettle at the LEFT, the lid on the counter; the refrigerator; on the back wall the empty child's high chair with a green seat, the empty open doorway with the closed far hallway door and a light switch beside it, the dresser; the window with a net curtain and the sink on the right wall; the rug; at the RIGHT the round table with exactly THREE chairs. CAMERA KA: wide view of the whole kitchen, the stove fully in frame at the left, the space near the camera clear. CHARACTER: Vera, a woman of about 35 (the same woman as in the attached Vera image, same face), light-blond hair loosely pinned back, a navy, almost black long-sleeve top, dark-graphite trousers, black flats. SHOT (START FRAME): wide shot of the kitchen: Vera stands frame-LEFT at the stove stirring with exactly ONE wooden spoon in her RIGHT hand, mouth closed. The back chair of the round table, in front of the dresser, stands complete and empty, with its backrest, seat and four legs standing on the floor, pushed back from the table toward the dresser by about half a seat width, in the same room position as in the corrected UJ8-23 END frame; its seat and front legs show below the table edge. On the table exactly THREE loose blank sheets, a plate on a placemat and a mug with cutlery. The doorway is empty; the child's high chair is empty; Vera is the only person in the kitchen. RULES: EXACTLY ONE person in the whole frame, appearing ONCE; five fingers on each visible hand; solid furniture with crisp outlines; papers show plain unmarked texture; static camera.
+EDIT SCOPE: work on the attached image E01_SC07_UJ8-24_start.png from package 01; repaint only the back chair of the round table and the floor around it; keep every other pixel identical. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached STYL frames and the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette. THE KITCHEN (the attached M10_mirrored image (already mirrored — use as is); the same kitchen as in the attached package-01 image): the stove with exactly ONE pot and a kettle at the LEFT, the lid on the counter; the refrigerator; on the back wall the empty child's high chair with a green seat, the empty open doorway with the closed far hallway door and a light switch beside it, the dresser; the window with a net curtain and the sink on the right wall; the rug; at the RIGHT the round table with exactly THREE chairs. CAMERA KA: wide view of the whole kitchen, the stove fully in frame at the left, the space near the camera clear. CHARACTER: Vera, a woman of about 35 (the same woman as in the attached Vera image, same face), light-blond hair loosely pinned back, a navy, almost black long-sleeve top, dark-graphite trousers, black flats. SHOT (START FRAME): wide shot of the kitchen: Vera stands frame-LEFT at the stove stirring with exactly ONE wooden spoon in her RIGHT hand, mouth closed. The back chair of the round table, in front of the dresser, stands complete and empty, with its backrest, seat and four legs standing on the floor, pushed back from the table toward the dresser by about half a seat width, in the same room position as in the corrected UJ8-23 END frame; its seat and front legs show below the table edge. On the table exactly THREE loose blank sheets, a plate on a placemat and a mug with cutlery. The doorway is empty; the child's high chair is empty; Vera is the only person in the kitchen. RULES: EXACTLY ONE person in the whole frame, appearing ONCE; five fingers on each visible hand; solid furniture with crisp outlines; papers show plain unmarked texture; static camera.
 ```
 
 **(e) Negative prompt**
@@ -594,12 +695,25 @@ EDIT SCOPE: work on the attached image E01_SC07_UJ8-24_start.png from package 01
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, chair missing its seat, floating backrest, chair without legs, chair pushed in, translucent chair, ghost leg, child, child touching the stove, child climbing the high chair, visible mask edge, patch seam
 ```
 
-**(f) Attach (raw URLs)** — source matrix of block 23 (start): B2 result (not in the repository; your own B2 or M10 mirrored) + Vera. Added: the package-01 file (base) and your UJ8-23 KONIEC v2 (chair position).
+**(f) Attach (raw URLs)** — source matrix of block 23 (start): `M10_mirrored.png` (rule 0.6; replaces B2) + Vera. Added: the package-01 file (base) and your UJ8-23 KONIEC v2 (chair position).
 
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg (mirror; B2 substitute)
+- **M10_mirrored.png** — your own left-right mirror of https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg made once by the rule in 0.6 (attach M10_mirrored.png, already mirrored — use as is; this replaces the brief's B2)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-24_start.png (base)
 - your `E01_SC07_UJ8-23_koniec_v2.png` (chair position; this frame inherits its status)
+- the 12 STYL frames (drawing style, light and colour only; faces and ages come from the character images):
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
 
 **(g) Self-check before handing over**
 
@@ -659,6 +773,19 @@ text, letters, numbers, logo, brand name on monitors, watermark, caption, speech
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DYZURNA_30_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DYZURNA_30_3_4_lewo.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-02_start.png (face, expression, back-wall window ONLY)
+- the 12 STYL frames (drawing style, light and colour only; faces and ages come from the character images):
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
 
 **(g) Self-check before handing over**
 
@@ -712,12 +839,25 @@ text, letters, numbers, logo, label, sticker, warning sign, watermark, caption, 
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena2/wideo/S2-H_klatka_3.5s.png
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg (position of the cabinet in the room; ECHO-225)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-16_start.png (handles, box, plate ONLY; its camera side is the error)
+- the 12 STYL frames (drawing style, light and colour only; faces and ages come from the character images):
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+  - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
 
 **(g) Self-check before handing over**
 
 - [ ] Right side panel: a narrow strip visible; left side panel: hidden.
 - [ ] Top edge: the left end is lower than the right end (write both y values); gentle slope.
-- [ ] K-36 anchors: cabinet top corners, handle pair, map edge consistent with a camera at the front-right; plant left, map right; compare with Marta's gaze direction in UJ9-15 (left and up).
+- [ ] K-36 anchors: cabinet top corners, handle pair, map edge consistent with a camera at the front-right; plant left, map right; compare with Marta's gaze direction in UJ9-15. **There is no UJ9-15 frame yet** (block 43 has not been delivered; there is no `E01_SC08_UJ9-15_start.png` in the repository), so compare with the **UJ9-15 shot card**: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/docs/produkcja/wideo/KARTY_UJEC_scena6.md#L494-L502 (raw file: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/wideo/KARTY_UJEC_scena6.md, heading „### UJ9-15”): Marta sits in the right half of the room, her face in the RIGHT half of the frame, three-quarter view turned frame-LEFT, and her eyes go **to the frame-LEFT and slightly up**, over the monitors, toward the cabinet. The cabinet seen in UJ9-16 must therefore be seen from its front-RIGHT (the side Marta looks from).
 - [ ] Two handles, box on top, plain plate, both doors closed and flush (zoom ×3 on the door gap); same model as S2-H.
 - [ ] No people, no text (zoom ×3 on the plate and the box).
 - [ ] 1920×1080 RGB.
@@ -726,234 +866,23 @@ text, letters, numbers, logo, label, sticker, warning sign, watermark, caption, 
 
 ---
 
-## 4. ON HOLD — do not generate until the orchestrator releases them
-
-**Do not generate, edit or export these frames now. The orchestrator will release them.** Their errors are described here so that the fix is ready the moment they are released. The owner decided D2 and D6 on 2026-12-09:
-
-- **D2 (ECHO-223) — UJ8-25, UJ8-29: waiting for the approved child reference image; the orchestrator will release them.** Small Aga looks like a young child whose look fits her approved voice; her face is visible; her age is never written as a number. The prompts below are ready; when released, attach the approved reference image of small Aga (its look overrides the hair and clothing in the prompt).
-- **D6 (ECHO-224) — UJ9-04, UJ9-05, UJ9-06, UJ9-07, UJ9-10: HOLD — staging changes (desk phone at the empty neighbouring workstation, no wall phone); new card and prompts will follow.** Below are only the image errors that do not depend on the staging; each one says whether it stays valid. Already now every scene-8 negative prompt carries „wall telephone, wall-mounted phone”, and the base of every scene-8 shot with desks is the full-room board (ECHO-225): https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg
-- FC P01-d also confirms: UJ9-02 and UJ9-16 are **not** D6 frames (blocks 31 and 44); they are in section 3 and can be done now.
-
-### 4.1 UJ8-25 START — block 24, camera KC, close two-shot Vera + Aga — REJECTED (FC P01-c) — ON HOLD (D2: waiting for the approved child reference image) — pass 2 of 5 when released
-
-Checked file: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-25_start.png (1672×941, SHA-256 `32922d534d13928dbb830c0dab76c65142db61c8074b8e6706c80fef085b5c08`). Register: WIDEO-E01-K-011. Aga speaks in this shot (mouth window 1.51–5.15 s).
-
-**(a) What is wrong**
-
-| ID | Error | Evidence (area, measurement) | Compared with | Register |
-|---|---|---|---|---|
-| H | Block 24 was HELD (D2); Aga's look was a working draft. | brief block 24 „WSTRZYMANE (mała Aga, decyzja D2)”. | V-53; now D2 decided, waiting for the approved child reference image. | V-53 |
-| E1 | Aga's face shows a calm, closed-mouth smile, eyes at normal size, eyebrows at rest. | Aga x ≈ 1110–1360 (FC); Evaluator crop `25_aga_face` x ≈ 1120–1380, y ≈ 320–560. | Card „Emocja”: „Aga: przejęcie, oczy szeroko” (eager, eyes wide); block prompt „eyes wide, eyebrows raised”. | V-18, V-51 |
-| V-01 | Size 1672×941. | file header | V-01 | B-235 |
-
-TRUE, keep: Vera's spoon in her right hand above the pot (5 fingers), Vera as her reference, Aga's hands, mouths closed, 2 people, hallway door closed. Non-blocking FC note N1: the pot lid lies by the container here, by the refrigerator in UJ8-22/UJ8-30 — unify with UJ8-22/UJ8-30 only if the released fix touches the counter.
-
-**(b) Exact fix (after release):** change **only Aga's face**: eyes wide open, eyebrows raised, a light breathless inhale, mouth closed with lips together, the whole mouth visible; her face matches the approved child reference image. Everything else unchanged; then export.
-
-**(c) Method — local edit (after release):** mask Aga's face and hairline, about x 1110–1380, y 320–560; protected: Vera, Aga's hands and body, the stove and the pot.
-
-**(d) Positive prompt (ready; use after release)**
-
-```text
-EDIT SCOPE: work on the attached image E01_SC07_UJ8-25_start.png from package 01; repaint only the small girl's face; keep every other pixel identical. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached STYL frames and the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette. THE KITCHEN (the attached M10 image mirrored left-to-right): the electric stove with exactly ONE pot and a kettle, the lid on the counter, the refrigerator, a shelf and the kitchen wall in the background, the same anchors as in the attached accepted frame UJ8-22. CAMERA KC: from the table side looking toward the stove. CHARACTERS: Vera, a woman of about 35 (the same woman as in the attached Vera images, same face): pale blue-grey eyes, light-blond hair loosely pinned back with a few loose strands, a navy, almost black long-sleeve top. Aga, a young child with a child's proportions, the same girl as in the attached approved child reference image, same face: large dark eyes, straight dark eyebrows, a small straight nose, fair skin, short dark-brown hair, a plain pastel sweater. SHOT: close two-shot: Vera frame-LEFT at the stove, holding exactly ONE wooden spoon raised above the pot in her RIGHT hand, looking down at Aga with a half-smile, mouth closed; Aga frame-RIGHT, much shorter, standing next to her and looking up at her, eager and catching her breath: eyes wide open, eyebrows raised high, a light quick inhale, mouth closed with lips together, the whole mouth clearly visible, her face fully visible. Aga's hands stay by her body, away from the stove and the pot. RULES: EXACTLY TWO people in the whole frame, each appearing ONCE; the space near the camera is clear; five fingers on each visible hand; upright posture; sides given as frame-left / frame-right; solid furniture; static camera.
-```
-
-**(e) Negative prompt**
-
-```text
-text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, nodding greeting, open mouth, calm smile, half-closed eyes, relaxed eyebrows, sleepy face, apron, child touching the stove, child touching the pot, child holding her mother's clothes, toys, jewellery, teenager, older girl, visible mask edge, halo around the face
-```
-
-**(f) Attach (raw URLs, after release)** — source matrix of block 24: B2 result (not in the repository; your own B2 or M10 mirrored) + Vera + the approved child reference image (named by the orchestrator on release). Added: the package-01 file (base) and the accepted UJ8-26 / UJ8-22 (KC continuity of Vera and the kitchen).
-
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg (mirror; B2 substitute)
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg
-- the approved reference image of small Aga — **not in the repository yet**; the orchestrator gives its path on release
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-25_start.png (base)
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-26_start.png (ACCEPTED; Vera in KC, spoon raised)
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-22_start.png (ACCEPTED; KC anchors)
-
-**(g) Self-check (after release)**
-
-- [ ] Aga's face matches the approved child reference image; eyes wide, eyebrows raised (zoom ×3); mouth closed.
-- [ ] K-17: Aga speaks; this two-shot card does not foresee a small mouth, so the threshold is **≈ 40 px** at 1920×1080 (write the value; if lower, report it).
-- [ ] Diff: 0 changed pixels outside the face mask; Vera and the spoon unchanged.
-- [ ] K-36 anchors: refrigerator edge, shelf, stove front at the same positions as in package 01, consistent with UJ8-22 / UJ8-26.
-- [ ] Export 1920×1080 RGB.
-
-**(h) Output:** `E01_SC07_UJ8-25_start_v2.png` + `.md` (RUN: 2 of 5).
-
----
-
-### 4.2 UJ8-29 START — block 28, camera KA, key frame of the kitchen — REJECTED (FC P01-c; weakest frame of node c) — ON HOLD (D2: waiting for the approved child reference image) — pass 2 of 5 when released
-
-Checked file: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-29_start.png (1672×941, SHA-256 `84599290f2abaff8d9577b0406e77a5751311a5bda3204a91eeed2b94700aaef`). Register: WIDEO-E01-K-012.
-
-**(a) What is wrong**
-
-| ID | Error | Evidence (area, measurement) | Compared with | Register |
-|---|---|---|---|---|
-| H | Block 28 was HELD (D2). | brief block 28. | V-53; now waiting for the approved child reference image. | V-53 |
-| E1 | The table holds only the thick printout; the 3 sheets, the plate on its placemat and the mug with cutlery have vanished. | FC/Evaluator crops `29_table`, `29_chairs` (table x ≈ 1015–1340, y ≈ 550–630). In UJ8-24 START these props lie at x ≈ 1100–1310, y ≈ 530–615. | Card §3, column UJ8-29–30: „Kartki Marka: na stole”; UJ8-23 KONIEC and UJ8-24 START. | V-25, B-030, B-230 |
-| E2 | Vera stirs the pot with the spoon in her right hand. | FC crop `29_vera` (found by FC, missed by the Evaluator). | Card §3 (UJ8-29–30): spoon „w prawej, opuszczona przy biodrze”; card §4: „Vera nieruchomo”; accepted UJ8-30 has the spoon at the hip (`30_hand`), so the spoon would jump at the cut 29 → 30. | V-25, V-58 |
-| V-01 | Size 1672×941. | file header | V-01 | B-235 |
-
-TRUE, keep: Aga sits on Marek's LEFT forearm, his right hand on her back, correct finger count (`29_marek`), consistent with UJ8-28; Aga's laugh is the allowed open mouth; 3 people; empty high chair; hallway door closed; anchor order refrigerator → wall hanging → picture → high chair as in UJ8-24 and UJ8-30. Notes (non-blocking, FC): the light switch beside the doorway (UJ8-24: x ≈ 755, y ≈ 398) is probably hidden by Aga's legs and Marek's arm — acceptable; the pot lid position should match UJ8-30.
-
-**(b) Exact fix (after release, one edit):** lower Vera's right arm with the spoon along her hip, as in UJ8-30, and she stands still; on the table add exactly 3 empty loose sheets, the plate on its placemat and the mug with cutlery as in UJ8-24; the printout stays on the table edge on the doorway side; nothing else changes. If the approved child reference differs from the draft Aga, Aga's face and hair follow the reference (the orchestrator says on release whether that is part of the edit).
-
-**(c) Method — local edit (after release):** mask M1 = Vera's right arm, hand and spoon plus the pot area where the spoon was; mask M2 = the table top x ≈ 1015–1340, y ≈ 530–630 with the props' shadows. Protected: Marek, Aga, Vera's face, the printout.
-
-**(d) Positive prompt (ready; use after release)**
-
-```text
-EDIT SCOPE: work on the attached image E01_SC07_UJ8-29_start.png from package 01; repaint only Vera's right arm with the spoon and the table top; keep every other pixel identical. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached STYL frames and the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette. THE KITCHEN (the attached M10 image mirrored left-to-right, the same kitchen as in the attached frame UJ8-24): the stove with exactly ONE pot and a kettle at the LEFT, the lid on the counter; the refrigerator; on the back wall the EMPTY child's high chair with a green seat, the empty open doorway with the closed far hallway door, the dresser; the round table with exactly THREE chairs at the RIGHT. CAMERA KA: wide view of the whole kitchen, the stove fully in frame at the left. CHARACTERS: Vera, a woman of about 35 (the same woman as in the attached Vera images, same face): light-blond hair loosely pinned back, a navy, almost black long-sleeve top, dark-graphite trousers. Marek, a man of about 41 (the same man as in the attached Marek images, same face): short dark-brown hair, a grey-olive collared shirt with rolled sleeves, black trousers. Aga, a young child with a child's proportions, the same girl as in the attached approved child reference image, same face, her face visible. SHOT: wide shot of the kitchen. Vera stands still at the stove at frame-LEFT, her RIGHT arm lowered along her hip, holding exactly ONE wooden spoon in her RIGHT hand with the spoon pointing down beside her thigh, exactly as in the attached accepted frame UJ8-30; her left hand free; a calm half-smile, mouth closed. In the back, between the table and the EMPTY child's high chair, in front of the doorway, Marek holds Aga: she sits on his LEFT forearm, his right hand on her back, her arms around his neck; Aga laughs happily with squinted eyes and an open laughing mouth; Marek smiles with his mouth closed. ON THE TABLE: exactly THREE loose blank sheets, a plate on a placemat and a mug with cutlery, in the same places as in the attached frame UJ8-24, and the one thick printout on the table edge on the doorway side. RULES: EXACTLY THREE people in the whole frame, each appearing ONCE; Aga's laughing mouth is the one open mouth, every other mouth closed; five fingers on each visible hand; sides given as frame-left / frame-right; solid furniture; papers show plain unmarked texture; static camera.
-```
-
-**(e) Negative prompt**
-
-```text
-text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, duplicated child, child floating, extra person, bowing, spoon in the pot, stirring, raised spoon, Vera's arm over the stove, empty table, missing plate, missing mug, fourth sheet, second printout, open hallway door, readable printout, visible mask edge, patch seam, teenager, older girl
-```
-
-**(f) Attach (raw URLs, after release)** — source matrix of block 28: B2 result (not in the repository; your own B2 or M10 mirrored) + Vera + Marek + the approved child reference image. Added: the package-01 file (base), UJ8-24 (table props) and the accepted UJ8-30 (spoon at the hip).
-
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg (mirror; B2 substitute)
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg
-- the approved reference image of small Aga — **not in the repository yet**; the orchestrator gives its path on release
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-29_start.png (base)
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-24_start.png (table props)
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-30_start.png (ACCEPTED; spoon at the hip)
-
-**(g) Self-check (after release)**
-
-- [ ] Vera: spoon in the RIGHT hand at the hip, pointing down, as in UJ8-30 (side by side); left hand free; 5 fingers.
-- [ ] Table: exactly 3 sheets (3 separate edges at ×2), plate on placemat, mug with cutlery at the UJ8-24 places; printout on the doorway-side edge.
-- [ ] Aga on Marek's LEFT forearm, his right hand on her back; Aga's face matches the approved reference.
-- [ ] K-17: nobody speaks (Aga's laugh is a separate sound; the open laughing mouth is the allowed exception).
-- [ ] Diff: 0 changed pixels outside M1 + M2. K-36 anchors: doorway, dresser, refrigerator at the UJ8-24 positions.
-- [ ] Export 1920×1080 RGB.
-
-**(h) Output:** `E01_SC07_UJ8-29_start_v2.png` + `.md` (RUN: 2 of 5).
-
----
-
-### 4.3 Scene 8, D6 frames — HOLD — staging changes (desk phone at the empty neighbouring workstation, no wall phone); new card and prompts will follow
-
-For each frame: the FC errors, whether they stay valid under the new staging, the output name, and the self-check points that will carry over. **(d) positive prompts, (c) methods and (f) inputs come with the new card.** Inputs that will be used in every case: the room board https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg (ECHO-225), https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/MARTA_38_glowny.jpg and https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/MARTA_38_3_4_lewo.jpg, the desk canon https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena5/klatki/S6-stanowisko_ref_v6.jpg. The brief's B3/B4 (wall phone) are cancelled.
-
-**(e) Negative prompt — fixed part for all five frames (the new card adds to it):**
-
-```text
-text, letters, numbers, logo, brand name on monitors, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, extra fingers, extra hands, extra limbs, detached fingertips, floating fingers, duplicated person, extra person, bowing, open mouth, tears, wall telephone, wall-mounted phone, phone on the wall, second telephone, empty chair in the background, operators facing the windows, desks under the windows, red map, orange map, recognisable landmark tower in the window, visible mask edge, patch seam
-```
-
-**Self-check points that carry over to every D6 frame:** K-40 seat census (every visible seat occupied except the cards' empty workstation); rows of desks face the wall screen; free aisle along the windows; monitor frames and keys without logos (zoom ×3); hand joined to the forearm and 5 fingers (K-42); one continuous handset cord; K-17 at about 40 px (single-person shots); K-36 anchors against the room board; 1920×1080 RGB.
-
-#### UJ9-04 START (block 33) — REJECTED (FC P01-d) — HOLD (D6 staging) — pass 2 of 5 when released
-
-File: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-04_start.png (1672×941, SHA-256 `98a05252f3135ba09d43e2a427fba4a43633cfb48e9f5cb9c13daa5518677eb7`). Register: WIDEO-E01-K-013.
-
-| ID | Error (FC P01-d, details from the Evaluator) | Evidence | Status under the new staging | Register |
-|---|---|---|---|---|
-| H | HELD by D6. | block 33 „ZALEŻNE OD D6”. | D6 decided: no wall phone; the shot is re-staged at the desk phone of the empty neighbouring workstation. | V-53 |
-| E1 | Background operators sit facing the windows instead of the wall screen; desks stand under the windows; no free aisle by the windows. | Evaluator crop `bg` ×2. | **Stays valid** (room geometry): rows face the wall screen, free aisle along the windows. | V-36, G-09 |
-| E2 | Readable „LG” on a monitor frame. | x ≈ 1575, y ≈ 663 (FC crop `c04_logo` ×4). | **Stays valid**: monitor frames plain. | V-45, B-187 |
-| V-01 | Size 1672×941. | file header | **Stays valid**: deliver 1920×1080. | B-235 |
-| N | (non-blocking, FC) A recognisable Palace of Culture tower in the window (also UJ9-05, UJ9-10). | FC note „V-45?”, to be decided. | Open; keep the city view generic and soft until the orchestrator decides. | V-45 |
-
-Superseded by D6: the TRUE finding „wall phone with 5 buttons and the handset on the right” no longer applies — there is no wall phone. **Output:** `E01_SC08_UJ9-04_start_v2.png` (expected method: full regeneration on the new staging).
-
-#### UJ9-05 START (block 34) — REJECTED (FC P01-d) — HOLD (D6 staging) — pass 2 of 5 when released
-
-File: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-05_start.png (1672×941, SHA-256 `39933eb6c668cb4a2d78b1e49c1e0f6b2c0702a91702554f99b6584e2618922e`). Register: WIDEO-E01-K-014.
-
-| ID | Error | Evidence | Status under the new staging | Register |
-|---|---|---|---|---|
-| H | HELD by D6. | block 34. | D6 decided; re-staged at the desk phone. | V-53 |
-| E1 | Three detached fingertips at the handset, with no hand and no forearm joined to the right arm. | x ≈ 680–720, y ≈ 450–550 (FC crop `c05_hand` ×3). | **Stays valid** (anatomy): the fingers belong to a hand joined through the wrist to her raised right forearm, which shows next to the hand; only the edge of the handset behind the cheek; mouth and near cheek visible. | V-16, V-61, B-233 |
-| V-01 | Size 1672×941. | file header | **Stays valid**. | B-235 |
-| N | Palace of Culture tower in the window (see UJ9-04). | FC note | Open. | V-45 |
-
-Method on release: **full regeneration** (masked patches on this frame left traces in R3–R5, B-234). **Output:** `E01_SC08_UJ9-05_start_v2.png`.
-
-#### UJ9-06 START (block 35) — REJECTED (FC P01-d; weakest frame of node d) — HOLD (D6 staging) — pass 2 of 5 when released
-
-File: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-06_start.png (1672×941, SHA-256 `5ccc2d904d1cbea2e33bd3bb9c4aaa3b185f556825f4c860dab464e0442df148`). Register: WIDEO-E01-K-015.
-
-| ID | Error | Evidence | Status under the new staging | Register |
-|---|---|---|---|---|
-| H | HELD by D6. | block 35. | D6 decided; re-staged. | V-53 |
-| E1 | The background shows a readable map of Poland; the card wants the background completely out of focus. | Evaluator crop `bg`, FC crop `c06_bg` ×4. | **Stays valid** unless the new card changes the background: big close-up, background one even blur. | V-43, V-51 |
-| E2 | A second telephone with a handset hangs on the wall behind her (x ≈ 600–646, y ≈ 420–490) while she holds a handset; the wall screen behind her contradicts her facing the phone. | FC crop `c06_bg` ×4. | **Stays valid and stricter**: no wall phone exists at all (D6). | V-23, V-25, V-35 |
-| E3 | Empty chairs in the background, no operators. | Evaluator, FC. | **Stays valid**: every visible seat occupied (K-40). | V-42, B-231 |
-| E4 | The whole hand and the whole handset are visible; the card wants only the edge behind the cheek. | Evaluator crop `hand`. | **Depends on the new card** (the hand/handset rule will be restated there). | V-61, B-233 |
-| V-01 | Size 1672×941. | file header | **Stays valid**. | B-235 |
-
-Method on release: **full regeneration**. **Output:** `E01_SC08_UJ9-06_start_v2.png`.
-
-#### UJ9-07 START (block 36) — REJECTED (FC P01-d) — HOLD (D6 staging) — pass 2 of 5 when released
-
-File: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-07_start.png (1672×941, SHA-256 `32eb9ab903e777b7601f2b98ae97e2e708b43bb4c5191fa4f8860912ee84dae3`). Register: WIDEO-E01-K-016.
-
-| ID | Error | Evidence | Status under the new staging | Register |
-|---|---|---|---|---|
-| H | HELD by D6. | block 36. | D6 decided; re-staged. | V-53 |
-| E1 (F3) | The phone base is a different model than in UJ9-04: a hook on top instead of a recess with the handset on the right; the cord leaves at the lower left; the handset is angular and darker. | FC finding F3; Evaluator note V-24. | **Superseded in its object** (the wall phone is gone), **the rule stays valid**: the desk phone that Marta uses must be one and the same model, colour, cradle side and cord exit in every scene-8 shot (B-232, K-41). | V-24, V-60, B-232 |
-| V-01 | Size 1672×941. | file header | **Stays valid**. | B-235 |
-
-TRUE in package 01 (carry over): the hand joined to the forearm, mouth free and visible (`c07_hand` ×2). **Output:** `E01_SC08_UJ9-07_start_v2.png`.
-
-#### UJ9-10 START (block 39) — REJECTED (FC P01-d) — HOLD (D6 staging) — pass 2 of 5 when released
-
-File: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-10_start.png (1672×941, SHA-256 `60f473e59d3b9532f86d541de5e34584d9774fdd090119a618803c86f982a462`). Register: WIDEO-E01-K-017.
-
-| ID | Error | Evidence | Status under the new staging | Register |
-|---|---|---|---|---|
-| H | HELD by D6. | block 39. | D6 decided; re-staged — the background (front wall by the wall phone) may change. | V-53 |
-| V-01 | Size 1672×941; FC asks only for the export. | file header | **Stays valid**: export 1920×1080 (0.3), unless the new card asks for a new frame. | B-235 |
-| N | Palace of Culture tower in the window (see UJ9-04). | FC note | Open. | V-45 |
-
-FC found no other image error: face and clothes match `MARTA_38_3_4_lewo`. The Evaluator's note (head at ≈ 0.52 of the width, „move Marta slightly right”) was **not** confirmed by FC and is **not** a fix. **Output:** `E01_SC08_UJ9-10_start_v2.png` (export of the package-01 file, or a new frame if the new card says so).
-
----
-
-## 5. UJ9-03 START (Marta, block 32) — not in package 01 — HOLD — staging changes (desk phone at the empty neighbouring workstation, no wall phone); new card and prompts will follow
-
-Rejected file (internal r1): https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/E01_SC08_UJ9-03_start.png (commit `b902682`, SHA-256 `8b9ce657f6193f30a99412d041994809d1883a279e216e90fc6489f83a176569`). Register: WIDEO-E01-K-003. Earlier fix prompt: section „FRAME 3” of https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc7_sc8_poprawki.md — **do not use it as it stands.**
-
-**Does D6 concern UJ9-03? Yes.** Block 32 was not marked „ZALEŻNE OD D6”, but in this clip Marta puts the pen down, stands up and walks off toward the phone. With D6 = desk phone at the empty neighbouring workstation (ECHO-224), her destination and probably her exit direction change, and the card will be rewritten. The START frame must show where she goes, so it waits for the new card. Pass counter: next delivery = **pass 2 of 5**; output `E01_SC08_UJ9-03_start_v2.png`.
-
-**(a) Errors of r1 and the earlier fixes — which stay valid with the desk-phone staging**
-
-| ID | Error (r1, K-003) | Evidence | Status with the desk-phone staging | Register |
-|---|---|---|---|---|
-| F1 | Framing 1:1 with UJ7-02, not wider; at the right edge (x 1450–1920) a row of desks with two seated operators; the windows in the depth; the END frame would walk Marta through occupied desks. | K-003 point 1. | **Depends on the new card.** The earlier fix (wider frame, free aisle on the RIGHT) assumed the walk to a wall phone to the right. Valid in any case: the frame is wider than UJ7-02 and shows a free path from her chair to her destination; her destination (the empty neighbouring workstation) is in frame or on the side she exits. | V-49, V-51, V-39 |
-| F2 | A background operator (x ≈ 870–1000, y ≈ 380–640) in a light-blue collared shirt with short brown hair looks like Tomek. | K-003 point 2. | **Stays valid**: nobody in the background resembles Tomek, Marta or the duty officer. | V-15, B-182 |
-| F3 | Front wall visible top-left; after the speaker panel (x ≈ 195–255) an empty wall (x ≈ 255–330) where the brief put the wall phone. | K-003 point 3. | **Changed by D6**: there is no wall phone anywhere; if the front wall is in frame it shows the speaker panel and plain wall only. The earlier choice „front wall out of frame” may stay. | V-52, V-60 |
-| P1 | Marta's look and desk props (TRUE in r1): face `MARTA_38_glowny`, low loose bun, graphite zip jacket, dark T-shirt; pen in her RIGHT hand; 2 monitors, blank keyboard, 1 mouse, exactly ONE black desk phone at the RIGHT monitor, headset with microphone, black work smartphone; chair pulled in; no beige private phone. | K-003 „kept”. | **Stays valid.** | V-11…V-14, V-23 |
-| P2 | Empty neighbouring workstation. The earlier prompt put it on the frame-LEFT of Marta's desk, chair pushed in. | earlier fix file, FRAME 3. | **Now part of the staging**: it holds the desk phone Marta will answer; its side and its phone come from the new card. | ECHO-224 |
-| New (package-01 findings for scene 8, apply here too) | Rows of desks face the wall screen; free aisle along the windows (UJ9-04 E1); monitor frames without logos (UJ9-04 E2, B-187); every visible seat occupied (UJ9-02 E1/E4, B-231); generic soft city view in the windows (FC note V-45). | FC P01-d. | **Stay valid.** | G-09, V-45, B-187, B-231 |
-
-**(b)–(d) Fix and prompt:** will follow with the new card. **(e) Negative prompt — fixed part already now:**
-
-```text
-text, letters, numbers, logo, brand name on monitors, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, wall telephone, wall-mounted phone, phone on the wall, two desk phones at Marta's desk, chair fallen over, person passing through a chair, light-blue shirt, man with short brown hair in a light-blue collared shirt, second Tomek, background woman with a low bun, background woman with a high ponytail, cream blouse in the background, graphite jacket in the background, operators facing the windows, empty chair in the background, standing person in the background, mirrored room, same framing as UJ7-02, beige phone case, phone in hand, pen in left hand, masculine face on Marta, Tomek's face on Marta, recognisable landmark tower in the window
-```
-
-**(f) Inputs that stay in any case:** the source matrix of block 32 plus the room board (ECHO-225):
-
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena5/klatki/S6-stanowisko_ref_v6.jpg
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/scena5/klatki/UJ7-02_start_v6.jpg
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/MARTA_38_glowny.jpg
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/MARTA_38_3_4_prawo.jpg
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg
-- for the self-check only (never attach it to the generator): https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/TOMEK_35_glowny.jpg
-
-**(g) Self-check points that carry over:** wider than UJ7-02 (overlay); free floor path from her chair to her destination; K-40 seat census; Marta vs Tomek face check at ×2; props P1 counted; K-17: Marta does not speak in UJ9-03 (mouth closed); K-36 anchors against S6-stanowisko_ref_v6 and the room board; room not mirrored; 1920×1080 RGB. The END frame `E01_SC08_UJ9-03_koniec.png` is made only after START v2 is accepted.
-
-**(h) Output:** `E01_SC08_UJ9-03_start_v2.png` + `.md` (RUN: 2 of 5).
+## 4. ON HOLD — nie generować, czeka na: … (do not generate; each frame waits for the item named)
+
+ECHO-227 point 3: this file holds **no prompt** for a frame that waits for a decision, a reference image or a new shot card. **Do not generate, edit or export any frame in this table.** When the orchestrator releases a frame, it publishes a new prompt, method and attach list for it; until then nothing here is an instruction to draw. The errors already found in these frames stay in the register (column „Register”, full list: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md) and in the FC files named in section 0.
+
+| Frame | Block | ON HOLD — nie generować, czeka na: | Register / FC | Pass on release | Output name on release |
+|---|---|---|---|---|---|
+| UJ8-24 KONIEC (END, with Aga) | 23 end | D2 (ECHO-223): the approved reference image of small Aga; and the accepted UJ8-24 START v2 (3.8), whose status it inherits | — (not in package 01) | 1 of 5 | `E01_SC07_UJ8-24_koniec.png` |
+| UJ8-25 START | 24 | D2 (ECHO-223): the approved reference image of small Aga | WIDEO-E01-K-011; FC P01-c | 2 of 5 | `E01_SC07_UJ8-25_start_v2.png` |
+| UJ8-27 START + KONIEC | 26 | D2 (ECHO-223): the approved reference image of small Aga | — (not in package 01) | 1 of 5 | `E01_SC07_UJ8-27_start.png`, `E01_SC07_UJ8-27_koniec.png` |
+| UJ8-28 START | 27 | D2 (ECHO-223): the approved reference image of small Aga | — (not in package 01) | 1 of 5 | `E01_SC07_UJ8-28_start.png` |
+| UJ8-29 START | 28 | D2 (ECHO-223): the approved reference image of small Aga; and the **accepted UJ8-24 START v2** (3.8: table props, chair pushed back), whose status it inherits — the rejected package-01 UJ8-24 is never its pattern | WIDEO-E01-K-012; FC P01-c | 2 of 5 | `E01_SC07_UJ8-29_start_v2.png` |
+| UJ9-03 START | 32 | D6 (ECHO-224): the new scene-8 card and new prompts (her walk now goes to the desk phone of the empty neighbouring workstation) | WIDEO-E01-K-003 | 2 of 5 | `E01_SC08_UJ9-03_start_v2.png`; END `E01_SC08_UJ9-03_koniec.png` only after START v2 is accepted |
+| UJ9-04 START | 33 | D6 (ECHO-224): the new scene-8 card and new prompts | WIDEO-E01-K-013; FC P01-d | 2 of 5 | `E01_SC08_UJ9-04_start_v2.png` |
+| UJ9-05 START | 34 | D6 (ECHO-224): the new scene-8 card and new prompts | WIDEO-E01-K-014; FC P01-d | 2 of 5 | `E01_SC08_UJ9-05_start_v2.png` |
+| UJ9-06 START | 35 | D6 (ECHO-224): the new scene-8 card and new prompts | WIDEO-E01-K-015; FC P01-d | 2 of 5 | `E01_SC08_UJ9-06_start_v2.png` |
+| UJ9-07 START | 36 | D6 (ECHO-224): the new scene-8 card and new prompts | WIDEO-E01-K-016; FC P01-d | 2 of 5 | `E01_SC08_UJ9-07_start_v2.png` |
+| UJ9-10 START | 39 | D6 (ECHO-224): the new scene-8 card; it says whether the package-01 frame is only exported or replaced by a new frame | WIDEO-E01-K-017; FC P01-d | export: no pass; new frame: 2 of 5 | export: `E01_SC08_UJ9-10_start_1920x1080.png` (0.2); new frame: `E01_SC08_UJ9-10_start_v2.png` |
 
 ---
 
@@ -962,13 +891,13 @@ text, letters, numbers, logo, brand name on monitors, watermark, caption, speech
 | Decision | What it changes here |
 |---|---|
 | **ECHO-226 (Q87 = A)** — replaces the earlier open question on UJ8-23 | FC P01-b found that K-17's ≈ 40 px mouth is geometrically unreachable in the UJ8-23 two-shot (≈ 29 px after export with the FC camera). The owner decided: in **two-person shots where the card foresees a small mouth, the K-17 threshold is ≈ 29 px** after export to 1920×1080; single-person shots and close-ups keep ≈ 40 px. **UJ8-23 START** keeps the closer camera of FC P01-b (crop x 140–1440, y 110–841) with the 29 px threshold (3.6). In scenes 7–8 only UJ8-23 has „usta małe” in the card; the other speaking two-shot, UJ8-25 (Aga), stays at ≈ 40 px. |
-| **ECHO-223 (D2)** | Small Aga: a young child whose look fits her approved voice, face visible, age never written as a number. UJ8-25 and UJ8-29 wait only for the approved child reference image (4.1, 4.2). The UJ8-24 END frame waits for the same image. |
-| **ECHO-224 (D6)** | No wall telephone; Marta answers the desk phone at the empty neighbouring workstation; room as in scenes 3 and 6. UJ9-04, -05, -06, -07, -10 and UJ9-03: HOLD until the new card (4.3, 5). „wall telephone, wall-mounted phone” in every scene-8 negative prompt. B3/B4 cancelled. |
-| **ECHO-225 (D7)** | `REF_sala_pelna_FINAL_do_akceptacji.jpg` is the base of every scene-8 shot with desks; attached in 3.9, 3.10, 4.3, 5. |
+| **ECHO-223 (D2)** | Small Aga: a young child whose look fits her approved voice, face visible, age never written as a number. UJ8-24 END, UJ8-25, UJ8-27, UJ8-28 and UJ8-29 wait for the approved child reference image; UJ8-29 also for the accepted UJ8-24 START v2 (section 4, no prompts). |
+| **ECHO-224 (D6)** | No wall telephone; Marta answers the desk phone at the empty neighbouring workstation; room as in scenes 3 and 6. UJ9-04, -05, -06, -07, -10 and UJ9-03: HOLD until the new card (section 4, no prompts). „wall telephone, wall-mounted phone” in every scene-8 negative prompt. B3/B4 cancelled. |
+| **ECHO-225 (D7)** | `REF_sala_pelna_FINAL_do_akceptacji.jpg` is the base of every scene-8 shot with desks; attached in 3.9 and 3.10; the held scene-8 frames get it with their new prompts. |
 
 ---
 
-## 7. Coverage: every FC error → this file
+## 7. Coverage: every FC error → this file (held frames: error details in the register, prompts on release)
 
 | Frame | FC verdict | Errors in FC (image errors + V-01 export) | Covered here | IDs |
 |---|---|---|---|---|
@@ -982,16 +911,16 @@ text, letters, numbers, logo, brand name on monitors, watermark, caption, speech
 | UJ8-23 START | REJ | 2 + 1 | 3 | E1, E2, V-01 (3.6) |
 | UJ8-23 KONIEC | REJ | 4 + 1 | 5 | E1, E2, E3, E4, V-01 (3.7) |
 | UJ8-24 START | REJ | 2 + 1 | 3 | E1, E2, V-01 (3.8) |
-| UJ8-25 | REJ | 2 (hold D2, face) + 1 | 3 | H, E1, V-01 (4.1) |
+| UJ8-25 | REJ | 2 (hold D2, face) + 1 | 3 | H, E1, V-01 (section 4; register K-011) |
 | UJ8-26 | ACC | 0 + 1 | 1 | export (2) |
-| UJ8-29 | REJ | 3 (hold D2, table props, spoon F1) + 1 | 4 | H, E1, E2, V-01 (4.2) |
+| UJ8-29 | REJ | 3 (hold D2, table props, spoon F1) + 1 | 4 | H, E1, E2, V-01 (section 4; register K-012) |
 | UJ8-30 | ACC | 0 + 1 | 1 | export (2) |
 | UJ9-02 | REJ | 4 + 1 | 5 | E1, E2, E3 (F1), E4 (F2), V-01 (3.9) |
-| UJ9-04 | REJ | 3 (hold D6, operators/aisle, LG) + 1 | 4 | H, E1, E2, V-01 (4.3) |
-| UJ9-05 | REJ | 2 (hold D6, fingertips) + 1 | 3 | H, E1, V-01 (4.3) |
-| UJ9-06 | REJ | 5 (hold D6 + 4 errors) + 1 | 6 | H, E1–E4, V-01 (4.3) |
-| UJ9-07 | REJ | 2 (hold D6, phone model F3) + 1 | 3 | H, E1, V-01 (4.3) |
-| UJ9-10 | REJ | 1 (hold D6) + 1 | 2 | H, V-01 (4.3) |
+| UJ9-04 | REJ | 3 (hold D6, operators/aisle, LG) + 1 | 4 | H, E1, E2, V-01 (section 4; register K-013) |
+| UJ9-05 | REJ | 2 (hold D6, fingertips) + 1 | 3 | H, E1, V-01 (section 4; register K-014) |
+| UJ9-06 | REJ | 5 (hold D6 + 4 errors) + 1 | 6 | H, E1–E4, V-01 (section 4; register K-015) |
+| UJ9-07 | REJ | 2 (hold D6, phone model F3) + 1 | 3 | H, E1, V-01 (section 4; register K-016) |
+| UJ9-10 | REJ | 1 (hold D6) + 1 | 2 | H, V-01 (section 4; register K-017) |
 | UJ9-16 | REJ | 1 (F4) + 0 (already 1920×1080) | 1 | E1 (3.10) |
 
 Non-blocking FC notes are listed too but not counted: UJ8-10 lamp-table geometry WAIT; UJ8-22 continuity with UJ8-21 open; UJ8-25/29/30 pot-lid position; UJ8-29 light switch; UJ8-30 fridge labels; UJ9-04/05/10 Palace of Culture (V-45?); UJ8-04/10 Marek looks younger than 41 (consistent with his reference, not blocking).
