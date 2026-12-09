@@ -1072,3 +1072,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 ### NOTA ORKIESTRATORA (2026-12-09) — INSTRUKCJA-sc8-SPOJNOSC r3 (f47e4db): „Plik wyniku” bloków 9/21/25/29
 - Moje zlecenie r3 dopuściło zmianę „Plik wyniku” w briefie, ale noty d7e2f35 i b156d65 tego nie obejmowały. Zapisuję to po fakcie, przed FC, bez antydatowania. Zmiana: bloki 9, 21, 25 i 29 podają przyjęty plik i nazwę eksportu, zgodnie z paczką poprawek 01 §2. Powód: te klatki są przyjęte i mają być tylko wyeksportowane, nie generowane od nowa.
 - Ryzyko zgłoszone przez Evaluatora r3 do rozstrzygnięcia w FC: instrukcja zaczyna się od „B1, B2”, a paczka poprawek 01 każe dla kuchni zamiast B2 brać `M10_mirrored`. Wychodzą dwie bazy kuchni.
+
+### NOTA ORKIESTRATORA (2026-12-09) — GRAF-sc10-KUCHNIA-ECHO229: FC r4 PRZYJĘTA (c99b0b8)
+- Temat zamknięty: kuchnia sc10 to kuchnia sc7, a karta, brief i instrukcja są spójne. Bramka BG sc10 nadal NIE, bo czeka na 9 decyzji bez ECHO (Q47, Q49, Q50, Q58, Q62, Q64, Q68, Q69, Q83). Zapytam o nie po powrocie do sc10.
+- Najsłabszy element według FC, przeniesiony na powrót do sc10 jako kosmetyka:
+  - instrukcja nie mówi wprost, że do modelu wkleja się wyłącznie bloki kodu (polski tekst roboczy ma wiek liczbą);
+  - BG-06 mówi „runda 1”.
+- Lekcja procesowa: sprawdzenie „brak X” robi się szerokim skanem z ręcznym przeglądem trafień, nie jednym wąskim wyrażeniem.
