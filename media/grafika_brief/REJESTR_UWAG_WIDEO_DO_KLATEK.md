@@ -58,9 +58,10 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Sąsiednie ujęcie / dowód / referencja:** `M02_PSE_SALA_PL_widok_S_v5.jpg`, `DYZURNA_30_3_4_lewo.jpg`; UJ9-03. Dowody w `OCENA_KLATEK_sc7_sc8_r1.md` §2.
 - **Priorytet:** blokuje montaż
 - **Stan, wykonawca, następny krok:** NOWA. Grafika (Obrona): ACCEPT/REJECT per punkt; jeśli ciaśniejszy kadr ma zostać, potrzebna jawna zgoda właściciela. Potem niezależna ocena r2.
+- **ROZSTRZYGNIĘCIE ORKIESTRATORA (2026-12-09, ECHO-219):** kadr wg karty i briefu (widoczne puste krzesło i biurko Dyżurnej); ciaśniejszy kadr odrzucony. Puste krzesła w tle usunąć.
 - **Wynik Grafiki / oceny / testu Wideo:** ocena r1 = BLOCK (FAIL)
 
-### WIDEO-E01-K-003 — UJ9-03 START — NOWA (DECISION_REQUIRED)
+### WIDEO-E01-K-003 — UJ9-03 START — NOWA
 
 - **ID:** WIDEO-E01-K-003 | **Ujęcie:** UJ9-03 (blok 32, TRYB KLATEK) | **START/END:** START (blokuje też END)
 - **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/E01_SC08_UJ9-03_start.png`, commit `b902682`, SHA-256 `8b9ce657f6193f30a99412d041994809d1883a279e216e90fc6489f83a176569`
@@ -71,3 +72,4 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Priorytet:** blokuje montaż
 - **Stan, wykonawca, następny krok:** NOWA. Najpierw decyzja właściciela (D6 i kierunek wyjścia), potem Grafika. Autor deklaruje przebieg 4 z 5 (ECHO-215); do potwierdzenia, czy przebiegi zewnętrzne wliczają się do limitu.
 - **Wynik Grafiki / oceny / testu Wideo:** ocena r1 = BLOCK (FAIL) + DECISION_REQUIRED
+- **ROZSTRZYGNIĘCIE ORKIESTRATORA (2026-12-09, ECHO-219):** decyzja właściciela nie jest potrzebna — obowiązuje karta i brief bez zmian (wariant A): nowy, szerszy kadr z wolnym pasem podłogi przy oknach po PRAWEJ, bez zajętych biurek przy prawej krawędzi; telefon ścienny zgodnie z briefem (ściana czołowa, na prawo od panelu głośnika) albo ta część ściany poza kadrem; poprawić sobowtóra Tomka. Wpis w .md klatki o „przyjęciu v4” był wstępny i nie zastępuje tej kontroli. Licznik przebiegów: liczy się od tej oceny (ocena Claude r1 = przebieg 1 z 5 kontroli wewnętrznej); przebiegi czatu przed oceną to kontrola wstępna.

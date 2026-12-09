@@ -866,3 +866,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - UZUPEŁNIENIE (2026-12-09, właściciel): „Jeżeli jakieś efekty będą słabe lub problematyczne, zawsze możemy nałożyć naszą
   nakładkę. Możemy też sprawdzić testowo, jak generuje muzykę.” → test bez zakazu muzyki w prompcie; potwierdza ODCZYT
   ORKIESTRATORA powyżej. Docelowo słabe efekty przykrywamy własną ścieżką (kierunek wariantu B).
+
+## ECHO-219 (2026-12-09) — Klatki na Git są wstępne; akceptuje wyłącznie kontrola Claude
+
+- Właściciel: „To, co jest wysłane na Git, nie jest w pełni zaakceptowane. Jest tylko zweryfikowane wstępnie. Ty musisz
+  przeprowadzić swoją weryfikację i albo zaakceptować, albo odrzucić.”
+- Skutek: wpisy typu „właściciel przyjął wersję …” w plikach .md czatu GPT traktujemy jako kontrolę wstępną, nie akceptację.
+  Akceptację (CLEAR) albo odrzucenie (BLOCK → wpis w REJESTR_UWAG_WIDEO_DO_KLATEK.md) wystawia wewnętrzna weryfikacja
+  (Evaluator + Final Control wg INSTRUKCJA_WERYFIKACJI_ZDJEC.md). Gdzie karta i brief są jednoznaczne, orkiestrator
+  rozstrzyga sam wg karty — bez pytania właściciela.
+- Zastosowanie: Q42 (kadr UJ9-03) WYCOFANE — obowiązuje karta (szerszy kadr, wyjście w prawo); UJ9-02 — kadr wg karty.
+  Licznik 5 przebiegów (ECHO-215) liczy się od pierwszej oceny wewnętrznej (r1 = 2026-12-09).
