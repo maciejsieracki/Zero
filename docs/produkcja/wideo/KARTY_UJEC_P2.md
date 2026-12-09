@@ -271,7 +271,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   (nie pisze) — gest kończy się przed mową; 1,50–10,93 [ECHO-213 r2: było 1,50–11,95] **mówi** spokojnie i precyzyjnie, wzrok przechodzi ze schematu na
   Marka (w prawo poza kadr) i z powrotem; ok. połowy kwestii przesuwa kredę do drugiego prostokąta (bez pisania); krótki
   oddech w środku zdania; 12,0–14,0 opuszcza rękę, patrzy w prawo na Marka, czeka, usta zamknięte.
-- **Okno ust:** Vera 1,50–11,95 (E01-P2-001, mowa netto 10,45 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Vera 1,50–11,95 (E01-P2-001, mowa netto 10,45 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-001: było 1,50–11,37 → jest **1,50–10,93** (s sceny 9,50–18,93; pauzy w klipie: —).
 - **Koniec:** Vera stoi, ręka z kredą opuszczona, patrzy w prawo.
 - **NIGDY:** nie pisze; nie wychodzi z kadru; brak drugiej osoby w kadrze.
@@ -283,7 +283,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Sekunda po sekundzie:** 0–1,9 milczy, oczy wodzą po schemacie, brwi lekko ściągnięte (SCEN „patrzy, milczy przez
   chwilę”); 2,00–8,43 [ECHO-213 r2: było 2,00–8,55] **mówi** — przyznaje rację bez ironii, brwi unoszą się przy „Masz rację”, kącik ust łagodnieje;
   identyfikator czyta spokojnie; 8,6–10,0 cichy wydech, wzrok dalej na tablicy, usta zamknięte.
-- **Okno ust:** Dąbrowski 2,00–8,55 (E01-P2-002, mowa netto 6,55 s). UWAGA: plan zakładał ok. 2,8 s; 6,55 s na 7 słów —
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Dąbrowski 2,00–8,55 (E01-P2-002, mowa netto 6,55 s). UWAGA: plan zakładał ok. 2,8 s; 6,55 s na 7 słów —
   **odsłuch przed generowaniem** (sek. 5): czy identyfikator jest czytany cyfra po cyfrze, czy w pliku są długie pauzy.
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-002: było 2,00–8,41 → jest **2,00–8,43** (s sceny 22,12–28,56; pauzy w klipie: 2,90–3,35).
 - **Koniec:** jak start.
@@ -296,7 +296,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   w pół słowa; Marek ma usta zamknięte; 3,30–5,25 [ECHO-213 r2: było 3,30–5,49] **Marek mówi** od razu, bez pauzy, wzrok na tablicy, przy „filtr” wskazuje
   kredą miejsce na schemacie (bez pisania); Vera usta zamknięte, kiwa głową; 5,5–7,0 oboje patrzą na tablicę, nie patrzą na
   siebie (SCEN L455), usta zamknięte.
-- **Okna ust:** Vera 1,50–3,21 (E01-P2-003, mowa 1,71 s; w osobnym klipie było też 1,50–3,21); Marek 3,30–5,49 (E01-P2-004,
+- **Okna ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Vera 1,50–3,21 (E01-P2-003, mowa 1,71 s; w osobnym klipie było też 1,50–3,21); Marek 3,30–5,49 (E01-P2-004,
   mowa 2,19 s; w osobnym klipie było 1,20–3,39 — przesunięte o +2,10 s, bo łączę klipy). Do potwierdzenia przez właściciela
   (sek. 5).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** Vera E01-P2-003: było 1,50–3,21 → jest **1,50–3,21** (s sceny 29,42–31,13; pauzy w klipie: 2,12–2,35 (tylko −35)); Marek E01-P2-004: było 3,30–5,14 → jest **3,30–5,25** (s sceny 31,22–33,17; pauzy w klipie: 4,59–4,92).
@@ -322,7 +322,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   lewej krawędzi, nieostra, patrzy na niego — albo poza kadrem (ciaśniejszy kadr). Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,3 patrzy na schemat; 1,49–3,37 [ECHO-213 r2: było 1,50–3,46] **mówi** z namysłem, brwi lekko uniesione przy „niezwykłe”;
   3,5–5,0 dalej patrzy na tablicę, usta zamknięte.
-- **Okno ust:** Dąbrowski 1,50–3,46 (E01-P2-005, mowa 1,96 s). Vera: usta zamknięte.
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Dąbrowski 1,50–3,46 (E01-P2-005, mowa 1,96 s). Vera: usta zamknięte.
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-005: było 1,50–3,30 → jest **1,49–3,37** (s sceny 41,41–43,28; pauzy w klipie: —).
 - **NIGDY:** Vera nie na pierwszym planie; Marek nie odwraca się do niej.
 
@@ -330,7 +330,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Kadr:** K1, zbliżenie Very (od piersi), siedzi, 3/4, patrzy w PRAWO na Marka (poza kadrem). Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,1 przenosi wzrok z tablicy na Marka (w prawo); 1,28–1,83 [ECHO-213 r2: było 1,30–2,02] **mówi** jedno słowo, spokojnie;
   2,1–5,0 czeka, usta zamknięte, krótko wstrzymany oddech.
-- **Okno ust:** Vera 1,30–2,02 (E01-P2-006, mowa 0,72 s; „one short word, mouth moves only about 0.6 s” [ECHO-213 r2: było „about 0.7 s”]).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Vera 1,30–2,02 (E01-P2-006, mowa 0,72 s; „one short word, mouth moves only about 0.6 s” [ECHO-213 r2: było „about 0.7 s”]).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-006: było brak audio (1,30–2,02 z cudzego pliku) → jest **1,28–1,83** (s sceny 44,03–44,58; pauzy w klipie: —).
 
 ### UJ8-10 — „Że zaczęłaś ten projekt jako doktorantka…” (okno Dąbrowskiego) — 11 s
@@ -338,7 +338,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   Verę. Vera poza kadrem. Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,3 patrzy na tablicę; 1,50–6,74 [ECHO-213 r2: było 1,50–6,76] **mówi** cicho i szczerze, krótka pauza po „doktorantka”,
   cień ciepła w kąciku ust przy „ty wyjaśniasz”; 6,8–11,0 wydech, milknie, dalej patrzy na tablicę, usta zamknięte.
-- **Okno ust:** Dąbrowski 1,50–6,76 (E01-P2-007, mowa 5,26 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Dąbrowski 1,50–6,76 (E01-P2-007, mowa 5,26 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-007: było 1,50–6,73 → jest **1,50–6,74** (s sceny 45,25–50,49; pauzy w klipie: —).
 
 ### UJ8-11 — „Vera patrzy na niego. On patrzy na tablicę.” (bez mowy) — 4 s
@@ -352,14 +352,14 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Kadr:** K1, zbliżenie Very, bliżej niż UJ8-09 (inna wielkość planu), patrzy w PRAWO na Marka.
 - **Sekunda po sekundzie:** 0–1,3 wdech, patrzy na niego; 1,51–4,02 [ECHO-213 r2: było 1,50–3,62] **mówi** cicho i poważnie (SCEN „cicho”), mikropauza
   po „tym”; 4,1–6,0 [ECHO-213 r2: było 3,7–6,0] trzyma spojrzenie, usta zamknięte.
-- **Okno ust:** Vera 1,50–3,62 (E01-P2-008, mowa 2,12 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Vera 1,50–3,62 (E01-P2-008, mowa 2,12 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-008: było 1,50–3,49 → jest **1,51–4,02** (s sceny 57,26–59,77; pauzy w klipie: —).
 
 ### UJ8-13 — „Dlatego mówię.” (ECHO-209, P2-009: „Wiem.” wycięte) i odwraca się (okno Dąbrowskiego) — 6 s
 - **Kadr:** K2, zbliżenie Marka, patrzy na tablicę; Vera poza kadrem. Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,3 patrzy na tablicę; 1,50–2,39 [ECHO-213 r2: było 1,50–3,35] **mówi** cicho, ciepło; 2,4–3,8 [ECHO-213 r2: było 3,4–3,8] cisza, usta zamknięte; 3,8–5,2 powoli
   odwraca twarz w LEWO, ku Verze (odwrócenie PO kwestii — SCEN L478, Q-11 A); 5,2–6,0 patrzy na nią, usta zamknięte.
-- **Okno ust:** Dąbrowski 1,50–3,35 (E01-P2-009, mowa 1,85 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Dąbrowski 1,50–3,35 (E01-P2-009, mowa 1,85 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-009: było 1,50–3,33 → jest **1,50–2,39** (s sceny 60,50–61,39; pauzy w klipie: —).
 - **Koniec:** Marek zwrócony w lewo, ku Verze.
 
@@ -387,7 +387,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   dalej, przy lewej krawędzi, siedzi, nieostra, patrzy na niego. Kamera statyczna. „EXACTLY TWO people, nobody close to the camera”.
 - **Sekunda po sekundzie:** 0–1,1 składa kartki w stos obiema rękami; 1,30–4,53 [ECHO-213 r2: było 1,30–4,64] **mówi** rzeczowo, nie patrząc na Verę, ręce
   tylko lekko wyrównują stos (bez chodzenia); 4,7–7,0 stuka stosem o blat i bierze go w obie ręce; Vera usta zamknięte.
-- **Okno ust:** Dąbrowski 1,30–4,64 (E01-P2-010, mowa 3,34 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Dąbrowski 1,30–4,64 (E01-P2-010, mowa 3,34 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-010: było 1,30–4,51 → jest **1,30–4,53** (s sceny 75,30–78,53; pauzy w klipie: 2,30–2,63).
 - **Koniec:** Marek stoi przy blacie ze stosem kartek w obu rękach.
 
@@ -396,10 +396,10 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   nieostry, plecami), w głębi na środku ściana z DRZWIAMI ZAMKNIĘTYMI. Kamera STATYCZNA. „EXACTLY TWO people”.
 - **Metoda:** pierwsza klatka: Vera siedzi, Marek w tle przy blacie; ostatnia klatka: Vera plecami do kamery ok. 1,5 m przed
   zamkniętymi drzwiami, jej krzesło puste w miejscu. Obie do akceptacji.
-- **Sekunda po sekundzie:** 0–1,3 patrzy w prawo na Marka; 1,51–3,75 [ECHO-213 r2: było 1,50–2,86] **mówi** spokojnie, „Dobranoc.” [ECHO-213 r2: było „Idę.”, tekst wg ECHO-209 i nagrania P2-011_v3] ciszej; 3,8–4,0 [ECHO-213 r2: było 2,9–3,3] krótko
-  patrzy w dół; 4,0–5,0 [ECHO-213 r2: było 3,3–4,3] wstaje (krzesło zostaje), robi krok w bok od krzesła; 5,0–7,0 [ECHO-213 r2: było 4,3–7,0] spokojnie (nie biegnie) idzie w głąb,
+- **Sekunda po sekundzie:** 0–1,3 patrzy w prawo na Marka; 1,51–3,75 [ECHO-213 r2: było 1,50–2,86] **mówi** spokojnie, „Dobranoc.” [ECHO-213 r2: było „Idę.”, tekst wg ECHO-209 i nagrania P2-011_v3] ciszej; 3,3–3,5 [ECHO-213 r3: było 3,8–4,0 (r2), 2,9–3,3 (pierwotnie)] krótko
+  patrzy w dół (jeszcze mówi); 3,5–4,9 [ECHO-213 r3: było 4,0–5,0 (r2), 3,3–4,3 (pierwotnie)] wstaje (krzesło zostaje; dźwięk krzesła w audio 3,50–4,86), kończąc „Dobranoc.” (usta do 3,75), robi krok w bok od krzesła; 4,9–7,0 [ECHO-213 r3: było 5,0–7,0 (r2), 4,3–7,0 (pierwotnie)] spokojnie (nie biegnie) idzie w głąb,
   plecami do kamery, prosto ku drzwiom po wolnej podłodze między krzesłami a stolikiem przy oknie; do drzwi NIE dochodzi.
-- **Okno ust:** Vera 1,50–2,86 (E01-P2-011, mowa 1,36 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Vera 1,50–2,86 (E01-P2-011, mowa 1,36 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-011: było 1,50–2,85 (stare nagranie) → jest **1,51–3,75** (s sceny 81,42–83,67; pauzy w klipie: —).
 - **Koniec:** = ostatnia klatka; drzwi zamknięte.
 - **NIGDY:** drzwi nie otwierają się w tym klipie; Vera nie przechodzi przez stolik ani krzesło; kroków nie dodajemy.
@@ -427,7 +427,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Kadr:** KA, plan ogólny (`M10…glowny_lustro`, poszerzony — sek. 5), kamera statyczna. Vera LEWA przy kuchence, Marek PRAWY
   na tylnym krześle przy stole (przed kredensem), twarzą do kamery. „EXACTLY TWO people”. Krzesełko dziecięce PUSTE przy ścianie.
 - **Sekunda po sekundzie:** 0–4,0 Vera stoi przy kuchence bokiem, prawą ręką miesza drewnianą łyżką w garnku (pokrywka leży
-  na blacie); Marek czyta kilka luźnych kartek trzymanych w LEWEJ ręce, prawa na stole, ok. 2,5 s przewraca kartkę; nikt nie
+  na blacie); Marek czyta kilka luźnych kartek trzymanych w LEWEJ ręce, prawa na stole, ok. 2,3 s [ECHO-213 r3: było ok. 2,5 s; dźwięk kartki 2,28 s] przewraca kartkę; nikt nie
   mówi.
 - **Dźwięk:** łyżka o garnek (cicho), z pokoju poza kadrem zabawa dziecka (SCEN L499); bez buczenia lodówki.
 - **Koniec:** jak start.
@@ -438,14 +438,14 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   przejście. Vera poza kadrem z lewej. Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,1 czyta; 1,27–4,56 [ECHO-213 r2: było 1,30–4,19] **mówi** mimochodem, krótka pauza po „Vera”, wzrok na kartce; 4,6–6,0 [ECHO-213 r2: było 4,2–6,0] czeka
   na odpowiedź, dalej czyta, usta zamknięte.
-- **Okno ust:** Dąbrowski 1,30–4,19 (E01-P2-012, mowa netto 2,89 s; w pliku mowa od 0,19 s — plik wchodzi na oś w 1,11 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Dąbrowski 1,30–4,19 (E01-P2-012, mowa netto 2,89 s; w pliku mowa od 0,19 s — plik wchodzi na oś w 1,11 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-012: było 1,30–4,15 → jest **1,27–4,56** (s sceny 101,19–104,48; pauzy w klipie: 2,25–2,53 (tylko −35)).
 
 ### UJ8-22 — „Na twoim biurku, pod czerwonym segregatorem.” (okno Very) — 6 s
 - **Kadr:** KC, plan średni Very przy kuchence, 3/4, wzrok w dół na garnek; nie odwraca się. Marek poza kadrem. Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,3 miesza; 1,50–4,28 [ECHO-213 r2: było 1,50–4,35] **mówi** od razu, z pamięci, cień ciepła w kąciku ust, dalej miesza
   (ręka tylko krąży łyżką); 4,4–6,0 miesza, usta zamknięte.
-- **Okno ust:** Vera 1,50–4,35 (E01-P2-013, mowa 2,85 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Vera 1,50–4,35 (E01-P2-013, mowa 2,85 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-013: było 1,50–4,19 → jest **1,50–4,28** (s sceny 105,33–108,11; pauzy w klipie: —).
 - **Dźwięk:** łyżka o garnek (cicho, nie na słowach).
 
@@ -453,11 +453,10 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Kadr:** KA, plan średni-ogólny (ciaśniejszy niż UJ8-20): stół, tylne krzesło, przejście; Vera z lewej przy kuchence (w tle,
   miesza). Kamera STATYCZNA (bez ujęcia przez ramię). „EXACTLY TWO people”.
 - **Metoda:** pierwsza klatka = Marek siedzi z kartkami; ostatnia klatka: puste przejście, krzesło odsunięte, kartki na stole.
-- **Sekunda po sekundzie:** 0–1,3 czyta; 1,51–2,72 [ECHO-213 r2: było 1,50–~2,3] **mówi „Pod czerwonym.”** na siedząco; w pauzie nagrania odkłada kartki
-  LEWĄ ręką na stół i wstaje, odsuwając krzesło do tyłu (ku kredensowi); 2,98–3,59 [ECHO-213 r2: było ~2,8–3,77] **mówi „Już widzę.”** (zmierzona pauza 2,72–2,98 = 0,26 s, tylko przy −35 dB — por. A0.2) na stojąco;
-  3,8–6,0 obchodzi lewe krzesło od tyłu i idzie spokojnie (nie biegnie) do przejścia; 6,0–6,6 przechodzi przez przejście i
-  skręca w lewo w korytarzyku, znika; 6,6–7,0 puste przejście. Vera cały czas miesza w tle.
-- **Okno ust:** Dąbrowski 1,50–3,77 (E01-P2-014, mowa 2,27 s). Podział okna na dwie frazy i moment wstania — z odsłuchu
+- **Sekunda po sekundzie:** 0–1,3 czyta; 1,51–2,72 [ECHO-213 r2: było 1,50–~2,3] **mówi „Pod czerwonym.”** na siedząco; 2,72–2,98 krótka pauza (0,26 s), siedzi, usta zamknięte [ECHO-213 r3: było „w pauzie nagrania odkłada kartki LEWĄ ręką na stół i wstaje” — wariant A0.2 „wstaje po kwestii”, decyzja orkiestratora r3]; 2,98–3,59 [ECHO-213 r2: było ~2,8–3,77] **mówi „Już widzę.”** na siedząco [ECHO-213 r3: było „na stojąco”];
+  3,6–4,3 LEWĄ ręką odkłada kartki na stół (dźwięk kartek 3,46–4,36); 3,9–5,3 wstaje, odsuwając krzesło do tyłu (ku kredensowi; dźwięk krzesła 3,90–5,30) [ECHO-213 r3: było brak osobnego odcinka — w pauzie]; 5,3–6,3 [ECHO-213 r3: było 3,8–6,0] obchodzi lewe krzesło od tyłu i idzie spokojnie (nie biegnie) do przejścia; 6,3–6,8 [ECHO-213 r3: było 6,0–6,6] przechodzi przez przejście i
+  skręca w lewo w korytarzyku, znika; 6,8–7,0 [ECHO-213 r3: było 6,6–7,0] puste przejście. Vera cały czas miesza w tle.
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Dąbrowski 1,50–3,77 (E01-P2-014, mowa 2,27 s). Podział okna na dwie frazy i moment wstania — z odsłuchu
   (sek. 5); jeśli w pliku nie ma pauzy, wstaje dopiero po 3,59 [ECHO-213 r2: było 3,77] (Q-12 C).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-014: było 1,50–2,71 i 2,98–3,57 → jest **1,51–3,59** (s sceny 109,05–111,13; pauzy w klipie: 2,72–2,98 (tylko −35)).
 - **Koniec:** = ostatnia klatka.
@@ -481,7 +480,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Sekunda po sekundzie:** 0–1,3 Aga stoi, łapie oddech, patrzy w górę; 1,51–5,15 [ECHO-213 r2: było 1,50–4,79] **Aga mówi** z przejęciem, oczy szeroko,
   brwi w górę (bez chwytania fartucha — brak fartucha); Vera patrzy w dół na nią, półuśmiech, usta zamknięte; 5,2–7,0 [ECHO-213 r2: było 4,8–7,0] Aga czeka,
   przestępuje z nogi na nogę.
-- **Okno ust:** Aga 1,50–4,79 (E01-P2-015, mowa 3,29 s). Vera: usta zamknięte.
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Aga 1,50–4,79 (E01-P2-015, mowa 3,29 s). Vera: usta zamknięte.
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-015: było 1,50–4,76 → jest **1,51–5,15** (s sceny 120,05–123,69; pauzy w klipie: —).
 - **NIGDY:** Aga nie dotyka kuchenki ani garnka.
 
@@ -489,7 +488,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Kadr:** KC, zbliżenie Very, patrzy w PRAWO-w dół (na Agę poza kadrem poniżej prawej krawędzi). Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,1 patrzy na Agę; 1,31–3,54 [ECHO-213 r2: było 1,30–3,65] **mówi** od razu, bez zastanowienia (SCEN L516), brwi lekko w górę
   przy „Powiedział?”; 3,7–5,0 wzrok idzie w prawo-w górę, za Agą, która odwraca się ku przejściu (taty jeszcze nie widać).
-- **Okno ust:** Vera 1,30–3,65 (E01-P2-016, mowa 2,35 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Vera 1,30–3,65 (E01-P2-016, mowa 2,35 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-016: było 1,30–3,56 → jest **1,31–3,54** (s sceny 124,10–126,34; pauzy w klipie: 1,97–2,21).
 
 ### UJ8-27 — Marek wraca z wydrukiem; „Pappaaaaa. Jutro park?” (okno Agi) — 5 s — TRYB KLATEK
@@ -501,7 +500,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   ręce; 0,3–1,3 Aga biegnie od Very do niego po dywaniku i staje przed nim; 1,51–4,17 [ECHO-213 r2: było 1,50–4,00] **Aga woła i pyta** (twarz z profilu,
   zwrócona do taty); 2,0–2,8 Marek PRAWĄ ręką kładzie wydruk na brzegu stołu obok przejścia; 2,8–5,0 uśmiecha się szerzej i
   pochyla ku niej; Vera w tle z łyżką, patrzy.
-- **Okno ust:** Aga 1,50–4,00 (E01-P2-017, mowa 2,50 s). Marek i Vera: usta zamknięte.
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Aga 1,50–4,00 (E01-P2-017, mowa 2,50 s). Marek i Vera: usta zamknięte.
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-017: było 1,50–3,95 → jest **1,51–4,17** (s sceny 129,30–131,96; pauzy w klipie: 1,67–1,88; 2,77–3,11).
 - **NIGDY:** Marek nie przechodzi przez stół; drzwi w głębi zamknięte; wydruk bez tekstu.
 
@@ -511,7 +510,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Sekunda po sekundzie:** 0,3–1,8 Marek bierze Agę pod pachy obiema rękami i podnosi; sadza ją na LEWYM przedramieniu,
   prawa dłoń na jej plecach; Aga obejmuje go za szyję; 1,8–2,2 spokój; 2,31–4,15 [ECHO-213 r2: było 2,30–4,17] **mówi** ciepło, patrzy na nią;
   4,2–7,0 Aga śmieje się, mruży oczy, głowa lekko w tył (SCEN L525); Marek usta zamknięte, uśmiecha się.
-- **Okno ust:** Dąbrowski 2,30–4,17 (E01-P2-018, mowa 1,87 s; w tabeli audio 1,30–3,17 — przesunięte o +1,00 s, bo podnoszenie
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Dąbrowski 2,30–4,17 (E01-P2-018, mowa 1,87 s; w tabeli audio 1,30–3,17 — przesunięte o +1,00 s, bo podnoszenie
   musi się skończyć przed mową). Aga: usta zamknięte do 4,2 s, potem śmiech (osobny dźwięk — sek. 5).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-018: było 2,30–4,13 → jest **2,31–4,15** (s sceny 135,10–136,94; pauzy w klipie: 3,17–3,43).
 - **NIGDY:** dziecko nie wisi w powietrzu bez podparcia; nie przenika przez jego ręce.

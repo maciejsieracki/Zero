@@ -64,7 +64,7 @@ Operator (AutoBot), 2026-12-09, temat KARTY-ECHO213-sc7-sc8. Wyzwalacz: ECHO-213
 | 7 | UJ8-23 | E01-P2-014 (`E01-P2-014.mp3`) | Marek — w kadrze (plan średni-ogólny, usta małe) | 109,047 / 109,047 | 111,111 / 111,132 | **109,05–111,13** | 108,542; 1,000–7,000 | **1,51–3,59** | 2,72–2,98 (tylko −35) [„Pod czerwonym.” / „Już widzę.” (tylko −35)] | 1,51–1,73; 1,79–3,59 |
 | 7 | UJ8-25 | E01-P2-015 (`E01-P2-015_v2.mp3`) | Aga — w kadrze (zbliżona dwójka z Verą) | 120,047 / 120,049 | 123,686 / 123,690 | **120,05–123,69** | 118,542; 0,000–5,167 | **1,51–5,15** | — | 1,51–2,04; 2,11–2,33; 2,45–4,46; 4,54–4,80; 4,86–5,15 |
 | 7 | UJ8-26 | E01-P2-016 (`E01-P2-016.mp3`) | Vera — w kadrze (zbliżenie) | 124,099 / 124,099 | 126,321 / 126,336 | **124,10–126,34** | 123,708; 0,917–5,000 | **1,31–3,54** | 1,97–2,21 [„Powiedział?” / „To znaczy…”] | 1,31–1,98; 2,21–3,54 |
-| 7 | UJ8-27 | E01-P2-017 (`E01-P2-017_v7.mp3`) | Aga — w kadrze (plan średni-ogólny KA, twarz z profilu ku tacie; trzy osoby) | 129,301 / 129,301 | 131,908 / 131,961 | **129,30–131,96** | 127,792; 0,000–5,000 | **1,51–4,17** | 1,67–1,88; 2,77–3,11 [wewnątrz „Pap-paaaa” (zwarcie p, odczyt z tekstu) / „Pappaaaaa.” / „Jutro park?”] | 1,51–1,68; 1,87–2,77; 3,10–3,57; 3,66–4,00; 4,08–4,17 |
+| 7 | UJ8-27 | E01-P2-017 (`E01-P2-017_v7.mp3`) | Aga — w kadrze (plan średni-ogólny KA, twarz z profilu ku tacie; trzy osoby) [ECHO-213 r2: było „profil, trzy osoby”] | 129,301 / 129,301 | 131,908 / 131,961 | **129,30–131,96** | 127,792; 0,000–5,000 | **1,51–4,17** | 1,67–1,88; 2,77–3,11 [wewnątrz „Pap-paaaa” (zwarcie p, odczyt z tekstu) / „Pappaaaaa.” / „Jutro park?”] | 1,51–1,68; 1,87–2,77; 3,10–3,57; 3,66–4,00; 4,08–4,17 |
 | 7 | UJ8-28 | E01-P2-018 (`E01-P2-018.mp3`) | Marek — w kadrze (zbliżona dwójka z Agą) | 135,097 / 135,100 | 136,923 / 136,940 | **135,10–136,94** | 132,792; 0,000–7,000 | **2,31–4,15** | 3,17–3,43 [„Jutro park.” / „Obiecuję.”] | 2,31–2,99; 3,06–3,18; 3,49–4,15 |
 | 8 | UJ9-02 | E01-S06-001 (`E01-S06-001_v3.mp3`) | dyżurna — w kadrze (plan średni, sama) | 5,500 / 5,501 | 8,984 / 9,032 | **5,50–9,03** | 4,000; 0,000–8,000 | **1,50–5,03** | 3,92–4,38 [„…na wewnętrznym.” / „Numer trzy.”] | 1,50–2,13; 2,30–3,05; 3,12–3,93; 4,38–5,00 |
 | 8 | UJ9-04 | E01-S06-002 (`E01-S06-002_v2.mp3`) | Marta — w kadrze (plan średni, sama) | 20,492 / 20,496 | 21,705 / 21,724 | **20,49–21,72** | 19,000; 0,000–5,000 | **1,49–2,72** | — | 1,49–2,72 |
@@ -106,3 +106,27 @@ UJ8-05/06 oboje mówiący. Kwestii spoza kadru brak. UJ8-23: plan średni-ogóln
   -008_v3, -011_v3, -012_v3, -013_v2, -015_v2, -017_v7, S06-001_v3, -002_v2, -003_v2, -006_v4) oraz z reguły „późniejszy
   koniec z −35/−40”. Największe: UJ8-03 11,37 → 10,93; UJ8-12 3,49 → 4,02; UJ8-27 3,95 → 4,17. UJ8-09 i UJ9-10 dostały okna
   po raz pierwszy (wcześniej „brak audio”).
+
+## 6. Ruch ciała a efekty w zaakceptowanym audio (ECHO-213 r3, 2026-12-09)
+
+Sygnał: stemy efektów `E01_SCENA07_stem_efekty_v6.flac` i `E01_SCENA08_stem_efekty_v3.flac`. Dla każdego efektu z osi JSON
+mierzyłem ramki 10 ms w odległości do 20 dB od szczytu, a wynik podaję w sekundach klipu. Efektów kroków w audio nie ma.
+
+| Ujęcie | Akcja w opisie karty | Dźwięk (sygnał) [s klipu] | Zgodne |
+|---|---|---|---|
+| UJ8-02 | strzałka 0–1,5; znak Very 1,5–3,0 | kreda 0,30–1,15; 1,85–2,70 | tak |
+| UJ8-07 | Vera siada 0,8–1,8; Marek 1,5–3,0 | krzesło 1,30–1,44; 2,40–2,60 | tak |
+| UJ8-15 | wstaje 0,6–1,8; zgarnia kartki 3,5–5,0 | krzesło 0,90–1,96; kartki 3,60–5,16 | tak |
+| UJ8-16 | składa 0–1,1; stuk 4,7; bierze stos 4,7–7,0 | 0,10–0,67; 4,70; 5,60–6,15 | tak |
+| UJ8-17 | wstaje 3,5–4,9 (było 4,0–5,0 w r2) | krzesło 3,50–4,13 (JSON 3,50–4,86) | poprawione |
+| UJ8-18 | klamka 0,8; drzwi zamknięte 2,7 | 0,80; 2,70 | tak |
+| UJ8-20 | przewraca kartkę ok. 2,3 (było 2,5) | 2,28 | poprawione |
+| UJ8-23 | kartki 3,6–4,3; wstaje 3,9–5,3 (było „w pauzie”) | kartki 3,64–4,36; krzesło 3,90–5,30 | poprawione |
+| UJ8-24 | bieg 0,5–2,6 | 0,40–2,52 | tak |
+| UJ8-27 | bieg Agi 0,3–1,3; wydruk 2,0–2,8 | 0,30–1,21; 2,10 | tak |
+| UJ8-28 | podnosi 0,3–1,8; śmiech od 4,2 | 0,40–1,35; 4,25 | tak |
+| UJ9-03 | długopis 2,5–3,3; wstaje 3,3–4,3 | 3,00–3,22; krzesło 3,80–4,61 | tak |
+| UJ9-04 | zdejmuje słuchawkę 0,3–1,2 | 0,45 | tak |
+| UJ9-07 | odwiesza 4,5–5,0 | 4,80 | tak |
+| UJ9-14 | siada 2,6–3,6, przysuwa 3,6–4,4 | krzesło 3,00–3,81 | tak |
+| UJ9-17 | zaczyna pisać 2,0–3,0 | klawisze 2,50–3,49 | tak |

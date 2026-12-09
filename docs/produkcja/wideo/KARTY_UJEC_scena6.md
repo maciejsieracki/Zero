@@ -36,7 +36,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 ### A0.2 Zmiany i ryzyka właściwe tej karcie
 
-- **Kwestia UJ9-10 niezgodna z kanonem:** scenariusz (ECHO-111, 8A) — „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. **Z Piotrem też.**”; plik E01-S06-006 kończy się na „…nie ma kontaktu.” (mowa 0,09–4,42 s). Nowe nagranie (głos Alicji) z pełnym tekstem jest objęte zgodą ECHO-202 (audio dwóch najbliższych sekwencji — tak; wideo i grafika wstrzymane), lista nagrań: `ANALIZA_gotowosci_scena8_PSE_Ares.md` sek. 9; okno UJ9-10 i długość klipu do przeliczenia po nagraniu (dla nowej wersji: brak audio). Wymowa wg pola „Wymowa”: „Ares cztery”, „Esa” — zapis fonetyczny w tekście dla generatora głosu [ECHO-111 8A, ECHO-189; `E01_elevenlabs_kwestie.txt` E01-S06-006]. Termin milknięcia Ares IV (T−9 czy T0) czeka na decyzję z E03 — tekst bez zmian [ECHO-111 6C].
+- **Kwestia UJ9-10 niezgodna z kanonem** [ECHO-213 r3: było — opis stanu sprzed nagrania; jest — `E01-S06-006_v4.mp3` z „Z Piotrem też.” w zaakceptowanym audio v3, okno 1,50–7,65, A0.4]**:** scenariusz (ECHO-111, 8A) — „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. **Z Piotrem też.**”; plik E01-S06-006 kończy się na „…nie ma kontaktu.” (mowa 0,09–4,42 s). Nowe nagranie (głos Alicji) z pełnym tekstem jest objęte zgodą ECHO-202 (audio dwóch najbliższych sekwencji — tak; wideo i grafika wstrzymane), lista nagrań: `ANALIZA_gotowosci_scena8_PSE_Ares.md` sek. 9; okno UJ9-10 i długość klipu do przeliczenia po nagraniu (dla nowej wersji: brak audio). Wymowa wg pola „Wymowa”: „Ares cztery”, „Esa” — zapis fonetyczny w tekście dla generatora głosu [ECHO-111 8A, ECHO-189; `E01_elevenlabs_kwestie.txt` E01-S06-006]. Termin milknięcia Ares IV (T−9 czy T0) czeka na decyzję z E03 — tekst bez zmian [ECHO-111 6C].
 - **Ciągłość ze sceną 6 (to samo popołudnie T−9, ta sama sala):** Marta w tym samym stroju (ciemnografitowa kurtka na zamek ze stójką, ciemna koszulka, kok nisko); prywatny telefon w beżowym etui w PRAWEJ kieszeni kurtki (schowany w UJ7-15); słuchawki nauszne z mikrofonem i czarny smartfon służbowy leżą na jej biurku; JEDEN telefon stacjonarny przy prawym monitorze (zapis sek. 1 „telefon biurkowy w lewym tylnym rogu” — nieaktualny); stanowisko jak `media/scena5/klatki/S6-stanowisko_ref_v6.jpg` i kanon tła `UJ7-11_start_v5.jpg`; zielony telebim [`KARTY_UJEC_scena5.md` sek. 3; `DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 2, 6, 7; ECHO-184].
 - **Wolne miejsca w tej scenie:** biurko obok Marty (nieobecna koleżanka, jak w scenie 6) przez całą scenę; krzesło Marty od UJ9-03 do UJ9-14; krzesło dyżurnej, gdy ona stoi (UJ9-02). Wszystkie inne biurka w kadrze zajęte — dotyczy UJ9-01, -02, -03, -08, -14 i każdego kadru z biurkami w tle. Wiersz „Statyści (tylko UJ9-01, -02, -14 w głębi) 2–3 operatorów” w sek. 2 — nieaktualny [ECHO-160, ECHO-167, ECHO-170].
 - **Telefon ścienny:** nadal nie ma go na żadnej referencji; pkt 1–2 sek. 5 wykonujemy przez GPT na bazie PEŁNEJ sali `M02_PSE_SALA_PL_popoludnie_v6.jpg` (nie na starych obrazach z pustymi biurkami) — dopiero po akceptacji planszy pełnej sali [ECHO-167, ECHO-201].
@@ -221,7 +221,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
   dłoń zostaje uniesiona; 1,50–5,03 [ECHO-213 r2: było 1,50–5,13] **mówi** głośno i wyraźnie przez salę, bez krzyku: „Marta” z wołaniem, krótka pauza na
   myślniku; 5,2–6,0 opuszcza dłoń; 6,0–8,0 patrzy dalej w lewo, czeka, usta zamknięte, lekko kiwa głową, jakby Marta dała
   znak.
-- **Okno ust:** dyżurna S06-001 1,50–5,13 (mowa netto 3,63 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** dyżurna S06-001 1,50–5,13 (mowa netto 3,63 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-001: było 1,50–4,97 → jest **1,50–5,03** (s sceny 5,50–9,03; pauzy w klipie: 3,92–4,38).
 - **Koniec:** dyżurna stoi przy biurku, ręce opuszczone, patrzy w lewo.
 - **NIGDY:** dyżurna podnosi słuchawkę lub telefon (nie ma tego w planie); idzie; ktoś drugi na pierwszym planie; szklane
@@ -257,7 +257,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
 - **Sekunda po sekundzie:** 0–0,3 stoi; 0,3–1,2 PRAWĄ ręką zdejmuje słuchawkę z widełek i przykłada do PRAWEGO ucha (strona
   dalsza od kamery; widać dłoń i krawędź słuchawki za policzkiem, spiralny przewód zwisa do aparatu); 1,2–1,5 nieruchomo;
   1,49–2,72 [ECHO-213 r2: było 1,50–2,91] **mówi** zawodowo, równo, bez ciepła; 3,0–5,0 słucha, wzrok w jeden punkt na ścianie, lewa ręka wzdłuż ciała.
-- **Okno ust:** Marta S06-002 1,50–2,91 (mowa netto 1,41 s; „one short line, mouth moves only about 1.2 s” [ECHO-213 r2: było „about 1.4 s”]).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Marta S06-002 1,50–2,91 (mowa netto 1,41 s; „one short line, mouth moves only about 1.2 s” [ECHO-213 r2: było „about 1.4 s”]).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-002: było 1,50–2,73 → jest **1,49–2,72** (s sceny 20,49–21,72; pauzy w klipie: —).
 - **Dźwięk:** zdjęcie słuchawki z widełek (klik na zmierzonej klatce, ok. 0,4 s); brak sygnału wywołania (plan: BRAK DANYCH).
 - **Koniec:** słuchawka przy prawym uchu, prawa ręka; Marta stoi przodem do telefonu.
@@ -285,7 +285,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
 - **Sekunda po sekundzie:** 0–1,2 słucha (zapas); 1,2–1,5 krótkie wstrzymanie oddechu, brwi o ułamek w górę; 1,51–1,94 [ECHO-213 r2: było 1,50–2,02]
   **mówi** cicho, do słuchawki, jedno słowo; 2,1–5,0 słucha, wzrok utkwiony, oddech płytki i równy; ok. 6,5 jedno powolne
   mrugnięcie; 5,0–11,0 słucha dalej, twarz zawodowa, usta zamknięte.
-- **Okno ust:** Marta S06-003 1,50–2,02 (mowa netto 0,52 s; „one short word, mouth moves only about 0.4 s” [ECHO-213 r2: było „about 0.5 s”]).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Marta S06-003 1,50–2,02 (mowa netto 0,52 s; „one short word, mouth moves only about 0.4 s” [ECHO-213 r2: było „about 0.5 s”]).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-003: było 1,50–1,89 → jest **1,51–1,94** (s sceny 34,51–34,94; pauzy w klipie: —).
 - **Dźwięk:** po kwestii ok. 8 s samego tła sali, bez głosów.
 - **Koniec:** słucha, słuchawka przy prawym uchu.
@@ -299,7 +299,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
   kiwnięcie głową po „Rozumiem”; 3,6–3,7 krótki wydech nosem; 3,7–4,5 PRAWĄ ręką odsuwa słuchawkę od ucha i prowadzi ją do
   aparatu (przewód zwisa); 4,5–5,0 odwiesza słuchawkę na widełki, bez pośpiechu; 5,0–6,0 prawa dłoń jeszcze chwilę na
   słuchawce, wzrok opada na ułamek sekundy i wraca.
-- **Okno ust:** Marta S06-004 1,50–3,59 (mowa netto 2,09 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Marta S06-004 1,50–3,59 (mowa netto 2,09 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-004: było 1,50–3,45 → jest **1,51–3,48** (s sceny 45,51–47,48; pauzy w klipie: 2,20–2,60).
 - **Dźwięk:** słuchawka na widełkach — cichy stuk na zmierzonej klatce (ok. 4,8 s; PROPOZYCJA planu).
 - **Koniec:** słuchawka na widełkach, prawa dłoń na niej lub opuszczona, Marta stoi przodem do telefonu.
@@ -330,22 +330,22 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
 - **Sekunda po sekundzie:** 0–1,2 Tomek pochyla lekko tułów ku Marcie, brwi lekko w górę; Marta patrzy na niego; 1,47–2,10 [ECHO-213 r2: było 1,50–2,22]
   **Tomek mówi** cicho; 2,3–4,0 czeka na odpowiedź, wzrok szuka jej oczu; Marta patrzy na niego, twarz neutralna, usta
   zamknięte cały klip.
-- **Okno ust:** Tomek S06-005 1,50–2,22 (mowa netto 0,72 s; „one short word, mouth moves only about 0.6 s” [ECHO-213 r2: było „about 0.7 s”]). Marta: usta
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Tomek S06-005 1,50–2,22 (mowa netto 0,72 s; „one short word, mouth moves only about 0.6 s” [ECHO-213 r2: było „about 0.7 s”]). Marta: usta
   zamknięte.
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-005: było 1,50–2,00 → jest **1,47–2,10** (s sceny 56,47–57,10; pauzy w klipie: —).
 - **Koniec:** stoją blisko, Tomek z lewej, Marta z prawej.
 - **NIGDY:** Marta mówi; trzecia osoba.
 
-### UJ9-10 — „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu.” (okno Marty) — 8 s
+### UJ9-10 — „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.” [ECHO-213 r3: było bez „Z Piotrem też.”] (okno Marty) — 8 s
 
-> **[ECHO-111 8A]** Scenariusz: kwestia kończy się „Z Piotrem też.” — obecny plik jej nie ma. Okno, długość klipu i ruchy po kwestii do przeliczenia po nowym nagraniu (A0.2, A0.3). Opis poniżej dotyczy starego pliku.
+> **[ECHO-111 8A, aktualizacja ECHO-213 r3, 2026-12-09]** było: „obecny plik jej nie ma […] Opis poniżej dotyczy starego pliku.” → jest: zaakceptowane audio v3 używa `E01-S06-006_v4.mp3` z pełnym tekstem („…ESA nie ma kontaktu. Z Piotrem też.”); okno ust **1,50–7,65**, pauza 6,38–6,80 (tylko −35), ostatnia fraza „Z Piotrem też.” **6,80–7,65**; montaż 1,083–8,000 (A0.4). Opis poniżej dotyczy pliku v4.
 - **Kadr:** zbliżenie (od ramion) MARTY samej, 3/4 w LEWO (ku Tomkowi poza kadrem z lewej), poziomo; tło: okna z ciepłym
   światłem, nieostre. Kamera statyczna. Bez ramienia Tomka na pierwszym planie.
 - **Start:** stoi zwrócona w lewo, ręce wzdłuż ciała.
 - **Sekunda po sekundzie:** 0–1,2 patrzy na Tomka, nieruchomo; 1,2–1,5 cichy wdech; 1,50–7,65 [ECHO-213 r2: było 1,50–6,20] **mówi** bardzo spokojnie,
-  równym głosem, jak komunikat; pauza po „godzin.”; przy „nie ma kontaktu” kącik ust napina się na ułamek sekundy; prawa dłoń
-  przy boku zaciska się minimalnie; 7,7–8,0 [ECHO-213 r2: było 6,3–8,0] usta zamknięte, wzrok trzyma na Tomku.
-- **Okno ust:** Marta S06-006 1,50–6,20 (mowa netto 4,70 s).
+  równym głosem, jak komunikat; pauza po „godzin.” (4,73–5,00); przy „nie ma kontaktu” kącik ust napina się na ułamek sekundy; prawa dłoń
+  przy boku zaciska się minimalnie; krótka pauza 6,38–6,80, potem 6,80–7,65 „Z Piotrem też.” ciszej [ECHO-213 r3: było brak frazy w opisie]; 7,7–8,0 [ECHO-213 r2: było 6,3–8,0] usta zamknięte, wzrok trzyma na Tomku.
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Marta S06-006 1,50–6,20 (mowa netto 4,70 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-006: było brak audio pełnej kwestii → jest **1,50–7,65** (s sceny 57,84–63,98; pauzy w klipie: 4,73–5,00; 6,38–6,80 (tylko −35)).
 - **Koniec:** patrzy w lewo, usta zamknięte.
 - **NIGDY:** łzy, drżenie głosu i ust; ruch dłoni do twarzy; ruch kamery.
@@ -358,7 +358,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
   zamknięte (UJ9-11, 2 s); 2,8–3,0 krótki wdech; 3,00–5,26 **mówi** łagodnie, pocieszająco: brwi w górę na „Pewnie”, przy
   „Zdarzało się” półuśmiech gaśnie; ok. 4,0 PRAWA dłoń unosi się do pół gestu uspokajającego i opada (gest kończy się przed
   5,26); 5,3–7,0 czeka na jej reakcję, usta zamknięte.
-- **Okno ust:** Tomek S06-007 3,00–5,26 (mowa netto 2,26 s; = okno 1,50–3,76 z tabeli dla UJ9-12 przesunięte o 1,50 s, bo
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Tomek S06-007 3,00–5,26 (mowa netto 2,26 s; = okno 1,50–3,76 z tabeli dla UJ9-12 przesunięte o 1,50 s, bo
   przed nim jest 2 s spojrzenia UJ9-11 zamiast 0,5 s wejścia). UWAGA dla montażu: w pliku E01-S06-007 mowa zaczyna się od
   0,20 s (mowa_od_s), więc plik wchodzi na 2,80 s klipu.
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-007: było 3,00–5,21 → jest **3,00–5,26** (s sceny 66,34–68,60; pauzy w klipie: 4,09–4,43).
@@ -374,7 +374,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
   1,47–3,50 [ECHO-213 r2: było 1,50–3,62] **mówi** bardzo spokojnie, „zbyt spokojnie”, cicho, bez koloru; pauza po „Tak.”; usta ledwie się poruszają;
   3,7–4,2 oczy schodzą w bok; 4,2–6,0 spokojnie odwraca się w PRAWO (od Tomka, w stronę sali i swojego biurka), robi pierwszy
   krok; na końcu widać ją w 3/4 z tyłu (`MARTA_38_tyl`), nadal w kadrze przy prawej krawędzi.
-- **Okno ust:** Marta S06-008 1,50–3,62 (mowa netto 2,12 s).
+- **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Marta S06-008 1,50–3,62 (mowa netto 2,12 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-008: było 1,50–3,41 → jest **1,47–3,50** (s sceny 69,30–71,33; pauzy w klipie: 2,13–2,42).
 - **Koniec:** Marta odwrócona w prawo, w ruchu, przy prawej krawędzi kadru.
 - **NIGDY:** odwraca się przed końcem mowy (3,62); łzy; Tomek wchodzi w kadr.
