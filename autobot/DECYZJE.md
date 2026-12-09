@@ -828,3 +828,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Decyzja właściciela: Operator tworzy klatkę, niezależny Evaluator szuka błędów; przy FAIL ten sam Operator działa jako Obrona i oddaje poprawioną wersję do ponownej niezależnej oceny. Po CLEAR odrębny Final Control sprawdza dokładnie zatwierdzony wariant.
 - Dla klatek do pięciu ocenionych przebiegów bez dodatkowej akceptacji w granicach przyjętego zlecenia i budżetu; zastępuje wcześniejszy limit jednej poprawki z ECHO-155 tylko w tym zakresie. Po wyczerpaniu każdej autoryzowanej puli (domyślnie pięć przebiegów) przy braku pozytywnej kontroli obowiązuje BLOCK: wcześniejsze błędy i wprowadzone poprawki, osobno ostatni bloker z dowodem. Każda kolejna pula maksymalnie pięciu przebiegów wymaga odrębnie zapisanej, jawnej zgody właściciela dla wskazanej klatki i zakresu; licznik zachowuje ciągłość. Taka zgoda nie odwołuje ogólnie ECHO-202, nie odblokowuje D2/D6 ani nie zmienia budżetu, dostawców lub zasad wideo.
 - Dowody doprecyzowano po ocenie UJ9-03: natywna baza i rzeczywisty eksport, porównanie maski z kanonem i poprzednią wersją, pełna kompozycja i mikroregresje. Nie zmieniono decyzji o kanonie, budżecie, dostawcach, wstrzymanych kadrach, wideo ani innych projektach.
+
+## ECHO-216 (2026-12-09) — Klatki sc. 7–8 z zewnętrznego czatu: wewnętrzna weryfikacja, potem film albo poprawki na Git
+
+- Słowa właściciela: „GPT pracuje nad grafikami, które zleciłeś na Git. Jak będzie miał wszystkie sprawdzone, zweryfikowane,
+  dasz do swojej wewnętrznej weryfikacji. Jak będzie wszystko dobrze, to będziemy robić film. Jeżeli nie, to wyślesz na Git
+  informacje o poprawkach.”
+- Przebieg: gotowe klatki w media/grafika_wyniki/E01_sc7_sc8/ (+ raporty zewnętrznego weryfikatora) → wewnętrzny
+  niezależny Evaluator (INSTRUKCJA_WERYFIKACJI_ZDJEC.md, rejestr błędów, checklisty, ECHO-215) → Final Control.
+  PASS → przygotowanie wideo. FAIL → plik z poprawkami per klatka na Git (media/grafika_brief/POPRAWKI_*.md) dla czatu.
+- ODCZYT ORKIESTRATORA: „będziemy robić film” = start przygotowania wideo; samo płatne generowanie wideo nadal po
+  podaniu kosztu i zgodzie właściciela (ECHO-201/202). Ujęcia D2 (mała Aga) i D6 (telefon) nadal wstrzymane do decyzji.
+  Do sprostowania jednym zdaniem.
