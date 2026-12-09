@@ -1107,3 +1107,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   (b) brief §4.2: każde odwołanie do „obraz B2” jako bazy kuchni zmienić na M10_mirrored według §0.6. Ten sam GOAL: jedna baza kuchni.
   Nic poza tym. Licznik: runda 5 (3 + ECHO-239 + ECHO-240).
 - Uzupełnienie zakresu r5, przed oceną: (c) brief l. 12 każe robić ujęcia „po kolei 1–45”, co przeczy jednej regule z instrukcji. Odesłać do kolejności z instrukcji (krok 4). Ten sam GOAL.
+
+### NOTA ORKIESTRATORA (2026-12-09) — INSTRUKCJA-sc8-SPOJNOSC r6 (ECHO-240), zakres zapisany PRZED dispatchem
+- Wyzwalacz: uwagi Evaluatora r5 (17b66fb, PASS). Naprawiam je przed FC, bo dotyczą GOAL (jedna baza kuchni) i grożą powtórką błędu L2.
+- Zakres r6:
+  (a) Lista obrazów dołączanych na starcie (instrukcja l. ok. 64, brief l. ok. 26, WKLEJ NAJPIERW): oryginał M10 nie może iść jako załącznik do czatu. Ma być `M10_mirrored.png` przygotowany według §0.6, albo odesłanie do pkt 3.
+  (b) Brief §7 (lista plików wyników) i każde inne miejsce, które podaje `E01_SC07_BAZA_kuchnia.png` jako plik do zrobienia albo do dołączenia: oznaczyć jako ZASTĄPIONY przez M10_mirrored.
+  (c) W polach „Dołącz” bloków kuchni napis „`M10_mirrored.png` — URL oryginału” ma jasno mówić, że ten URL to źródło do przygotowania według pkt 3, a nie plik do dołączenia wprost.
