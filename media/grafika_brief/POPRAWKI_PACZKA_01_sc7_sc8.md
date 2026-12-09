@@ -16,10 +16,30 @@
 | L7 | A check referred to another frame (UJ9-15) without a file. | 3.10 names the source to compare with (the UJ9-15 shot card; no UJ9-15 frame exists yet). |
 | L8 | Output names did not follow 0.2 (an export named `_v2`). | Exports always end in `_1920x1080`; new versions in `_v2` / `_v3` (0.2, section 4). |
 | L9 | Masked patches left traces (grey strips, ghost leg, stripes); frames came at 1672×941. | Unchanged from r1: new mask geometry or full regeneration (0.4); single Lanczos export to 1920×1080 (0.3). |
+| L10 | A list of forbidden frames came out incomplete: it missed frames that attach the result of a held block (r2 review), and INSTRUKCJA_DLA_CZATU step 6 still said „make blocks 30–45 in order”. | Section 0 starts with a whitelist of the only 10 frames that may be generated; every other sc7–8 frame is ON HOLD. Section 4 lists every held frame with the block it inherits the hold from, checked by a script over all attach lists (transitive closure, difference 0). |
 
 ---
 
 ## 0. Read this first
+
+**WHITELIST — W tej paczce wolno wygenerować WYŁĄCZNIE te klatki (you may generate ONLY these frames in this package):**
+
+| # | Frame | Brief block | Section | Attaches the result of a held block? |
+|---|---|---|---|---|
+| 1 | UJ8-01 START → `E01_SC07_UJ8-01_start_v3.png` | 1 | 3.1 | no — attaches only M09, the package-01 file and the STYL frames |
+| 2 | UJ8-04 START → `E01_SC07_UJ8-04_start_v2.png` | 4 | 3.2 | no — M09, Marek references, package-01 UJ8-04 and accepted UJ8-10, STYL |
+| 3 | UJ8-11 START → `E01_SC07_UJ8-11_start_v2.png` | 10 | 3.3 | no — M09, Vera and Marek references, package-01 UJ8-11 and UJ8-12, STYL |
+| 4 | UJ8-12 START → `E01_SC07_UJ8-12_start_v2.png` | 11 | 3.4 | no — M09, Vera references, package-01 UJ8-12, STYL |
+| 5 | UJ8-20 START → `E01_SC07_UJ8-20_start_v2.png` | 19 | 3.5 | no — M10_mirrored, Vera and Marek references, package-01 UJ8-20, STYL |
+| 6 | UJ8-23 START → `E01_SC07_UJ8-23_start_v2.png` | 22 start | 3.6 | no — M10_mirrored, references, package-01 UJ8-20 / UJ8-23 / UJ8-24 START (UJ8-24 START is not held), STYL |
+| 7 | UJ8-23 KONIEC → `E01_SC07_UJ8-23_koniec_v2.png` | 22 end | 3.7 | no — your UJ8-23 START v2 (whitelist #6), M10_mirrored, references |
+| 8 | UJ8-24 START → `E01_SC07_UJ8-24_start_v2.png` | 23 start | 3.8 | no — M10_mirrored, Vera, package-01 UJ8-24 START, your UJ8-23 KONIEC v2 (whitelist #7), STYL |
+| 9 | UJ9-02 START → `E01_SC08_UJ9-02_start_v3.png` | 31 | 3.9 | no — widok_S_v5, room board, duty-officer references, package-01 UJ9-02, STYL |
+| 10 | UJ9-16 START → `E01_SC08_UJ9-16_start_v2.png` | 44 | 3.10 | no — M02 main v6, S2-H frame, room board, package-01 UJ9-16, STYL |
+
+The four lossless exports of section 2 (UJ8-10, -22, -26, -30 → `_1920x1080`) are exports, not generations; they are allowed too.
+
+Every other sc7–8 frame is ON HOLD. Do not run INSTRUKCJA_DLA_CZATU step 4–6 blocks 30–45 until a new sc8 instruction is published (the sc8 desk-phone rewrite is still under review).
 
 **What happened.** The 21 frames of `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/` went through the internal verification in four nodes (P01-a, P01-b, P01-c, P01-d). Each node had an independent Evaluator and a separate Final Control (FC). **4 frames are ACCEPTED** (UJ8-10, UJ8-22, UJ8-26, UJ8-30). **17 frames are REJECTED.** This file lists every error found by Final Control, with evidence, and tells you exactly how to fix each frame.
 
@@ -154,7 +174,7 @@ Fix types: **local edit** · **full regeneration** · **export 1920×1080 only**
 | 21 | UJ9-16 START | REJECTED (d) | full regeneration | **yes** (not a phone shot; D6 does not apply) | 2/5 | `E01_SC08_UJ9-16_start_v2.png` |
 | + | UJ9-03 START (not in package 01) | REJECTED r1 (WIDEO-E01-K-003) | **ON HOLD — section 4** (no prompt in this file) | **no — ON HOLD** | 2/5 on release | see section 4 |
 
-**Order of work now:** (1) the four exports of section 2; (2) UJ8-01; (3) UJ8-04, UJ8-11, UJ8-12; (4) UJ8-20; (5) UJ8-23 START → UJ8-23 KONIEC → UJ8-24 START; (6) UJ9-02; (7) UJ9-16. **Do not touch the ON HOLD frames** (section 4: UJ8-24 END, UJ8-25, UJ8-27, UJ8-28, UJ8-29, UJ9-03, UJ9-04, -05, -06, -07, -10) until the orchestrator releases them with new prompts.
+**Order of work now:** (1) the four exports of section 2; (2) UJ8-01; (3) UJ8-04, UJ8-11, UJ8-12; (4) UJ8-20; (5) UJ8-23 START → UJ8-23 KONIEC → UJ8-24 START; (6) UJ9-02; (7) UJ9-16. **Do not touch the ON HOLD frames** (section 4: UJ8-24 END, UJ8-25, UJ8-27, UJ8-28, UJ8-29 — D2; UJ9-01, UJ9-03 START, UJ9-04, -05, -06, -07, -10 — D6; UJ9-03 KONIEC ← block 32; UJ9-08 START + KONIEC ← blocks 32 KONIEC and 30; UJ9-09 ← block 37; UJ9-11/12 ← block 37; UJ9-13 ← block 39; UJ9-14 START + KONIEC ← block 32; also UJ9-15 and UJ9-17 — new sc8 instruction) until the orchestrator releases them with new prompts. Only the whitelist in section 0 may be generated.
 
 ---
 
@@ -266,7 +286,7 @@ TRUE, keep: Marek's face, hair, shirt and chest pocket on his left (`DABROWSKI_P
 
 **(c) Method — local edit**
 
-- Mask: the background only, x ≈ 400–1400 (inner half of the left window ≈ x 400–650, the pillar ≈ x 650–1150, inner half of the right window ≈ x 1150–1400), from the top edge down to the sill line, with its border on the background side about 4–6 px away from Marek's hair and shoulder outline (K-45).
+- Mask: the background only, x ≈ 400–1400 (inner half of the left window ≈ x 400–650, the pillar band ≈ x 650–1150, which covers the pillar x 689–1130 named in E1 with a margin of about 20–40 px on each side, inner half of the right window ≈ x 1150–1400), from the top edge down to the sill line, with its border on the background side about 4–6 px away from Marek's hair and shoulder outline (K-45).
 - Protected (0 changed pixels): Marek (hair, face, ear, shirt), the sill, the outer half of each window with its outer frame (x < 400 and x > 1400), the blackboard edge.
 - Blur in the mask must match the existing depth blur of the windows (V-64, B-236).
 
@@ -870,23 +890,32 @@ text, letters, numbers, logo, label, sticker, warning sign, watermark, caption, 
 
 ECHO-227 point 3: this file holds **no prompt** for a frame that waits for a decision, a reference image or a new shot card. **Do not generate, edit or export any frame in this table.** When the orchestrator releases a frame, it publishes a new prompt, method and attach list for it; until then nothing here is an instruction to draw. The errors already found in these frames stay in the register (column „Register”, full list: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md) and in the FC files named in section 0.
 
-| Frame | Block | ON HOLD — nie generować, czeka na: | Register / FC | Pass on release | Output name on release |
-|---|---|---|---|---|---|
-| UJ8-24 KONIEC (END, with Aga) | 23 end | D2 (ECHO-223): the approved reference image of small Aga; and the accepted UJ8-24 START v2 (3.8), whose status it inherits | — (not in package 01) | 1 of 5 | `E01_SC07_UJ8-24_koniec.png` |
-| UJ8-25 START | 24 | D2 (ECHO-223): the approved reference image of small Aga | WIDEO-E01-K-011; FC P01-c | 2 of 5 | `E01_SC07_UJ8-25_start_v2.png` |
-| UJ8-27 START + KONIEC | 26 | D2 (ECHO-223): the approved reference image of small Aga | — (not in package 01) | 1 of 5 | `E01_SC07_UJ8-27_start.png`, `E01_SC07_UJ8-27_koniec.png` |
-| UJ8-28 START | 27 | D2 (ECHO-223): the approved reference image of small Aga | — (not in package 01) | 1 of 5 | `E01_SC07_UJ8-28_start.png` |
-| UJ8-29 START | 28 | D2 (ECHO-223): the approved reference image of small Aga; and the **accepted UJ8-24 START v2** (3.8: table props, chair pushed back), whose status it inherits — the rejected package-01 UJ8-24 is never its pattern | WIDEO-E01-K-012; FC P01-c | 2 of 5 | `E01_SC07_UJ8-29_start_v2.png` |
-| UJ9-03 START | 32 | D6 (ECHO-224): the new scene-8 card and new prompts (her walk now goes to the desk phone of the empty neighbouring workstation) | WIDEO-E01-K-003 | 2 of 5 | `E01_SC08_UJ9-03_start_v2.png`; END `E01_SC08_UJ9-03_koniec.png` only after START v2 is accepted |
-| UJ9-04 START | 33 | D6 (ECHO-224): the new scene-8 card and new prompts | WIDEO-E01-K-013; FC P01-d | 2 of 5 | `E01_SC08_UJ9-04_start_v2.png` |
-| UJ9-05 START | 34 | D6 (ECHO-224): the new scene-8 card and new prompts | WIDEO-E01-K-014; FC P01-d | 2 of 5 | `E01_SC08_UJ9-05_start_v2.png` |
-| UJ9-06 START | 35 | D6 (ECHO-224): the new scene-8 card and new prompts | WIDEO-E01-K-015; FC P01-d | 2 of 5 | `E01_SC08_UJ9-06_start_v2.png` |
-| UJ9-07 START | 36 | D6 (ECHO-224): the new scene-8 card and new prompts | WIDEO-E01-K-016; FC P01-d | 2 of 5 | `E01_SC08_UJ9-07_start_v2.png` |
-| UJ9-10 START | 39 | D6 (ECHO-224): the new scene-8 card; it says whether the package-01 frame is only exported or replaced by a new frame | WIDEO-E01-K-017; FC P01-d | export: no pass; new frame: 2 of 5 | export: `E01_SC08_UJ9-10_start_1920x1080.png` (0.2); new frame: `E01_SC08_UJ9-10_start_v2.png` |
+| Frame | Block | ON HOLD — nie generować, czeka na: | Inherits HOLD from | Register / FC | Pass on release | Output name on release |
+|---|---|---|---|---|---|---|
+| UJ8-24 KONIEC (END, with Aga) | 23 end | D2 (ECHO-223): the approved reference image of small Aga; and the accepted UJ8-24 START v2 (3.8) | own decision D2 | — (not in package 01) | 1 of 5 | `E01_SC07_UJ8-24_koniec.png` |
+| UJ8-25 START | 24 | D2 (ECHO-223): the approved reference image of small Aga | own decision D2 | WIDEO-E01-K-011; FC P01-c | 2 of 5 | `E01_SC07_UJ8-25_start_v2.png` |
+| UJ8-27 START + KONIEC | 26 | D2 (ECHO-223): the approved reference image of small Aga | own decision D2 | — (not in package 01) | 1 of 5 | `E01_SC07_UJ8-27_start.png`, `E01_SC07_UJ8-27_koniec.png` |
+| UJ8-28 START | 27 | D2 (ECHO-223): the approved reference image of small Aga | own decision D2 | — (not in package 01) | 1 of 5 | `E01_SC07_UJ8-28_start.png` |
+| UJ8-29 START | 28 | D2 (ECHO-223): the approved reference image of small Aga; and the **accepted UJ8-24 START v2** (3.8: table props, chair pushed back) — the rejected package-01 UJ8-24 is never its pattern | own decision D2 | WIDEO-E01-K-012; FC P01-c | 2 of 5 | `E01_SC07_UJ8-29_start_v2.png` |
+| UJ9-01 START | 30 | D6 (ECHO-224): the new scene-8 instruction (the shot is rewritten for the desk-phone staging) | own decision D6 (rewritten shot) | — (not in package 01) | 1 of 5 | `E01_SC08_UJ9-01_start.png` |
+| UJ9-03 START | 32 | D6 (ECHO-224): the new scene-8 instruction (her walk now goes to the desk phone of the empty neighbouring workstation) | own decision D6 | WIDEO-E01-K-003 | 2 of 5 | `E01_SC08_UJ9-03_start_v2.png` |
+| UJ9-03 KONIEC | 32 end | D6: the new scene-8 instruction; and the accepted UJ9-03 START v2 | block 32 START (end frame attaches its start) | — | 1 of 5 | `E01_SC08_UJ9-03_koniec.png` |
+| UJ9-04 START | 33 | D6 (ECHO-224): the new scene-8 instruction | own decision D6 (also attaches block 32 KONIEC) | WIDEO-E01-K-013; FC P01-d | 2 of 5 | `E01_SC08_UJ9-04_start_v2.png` |
+| UJ9-05 START | 34 | D6 (ECHO-224): the new scene-8 instruction | own decision D6 (also attaches block 33) | WIDEO-E01-K-014; FC P01-d | 2 of 5 | `E01_SC08_UJ9-05_start_v2.png` |
+| UJ9-06 START | 35 | D6 (ECHO-224): the new scene-8 instruction | own decision D6 (also attaches block 33) | WIDEO-E01-K-015; FC P01-d | 2 of 5 | `E01_SC08_UJ9-06_start_v2.png` |
+| UJ9-07 START | 36 | D6 (ECHO-224): the new scene-8 instruction | own decision D6 (also attaches block 33) | WIDEO-E01-K-016; FC P01-d | 2 of 5 | `E01_SC08_UJ9-07_start_v2.png` |
+| UJ9-08 START + KONIEC | 37 | the new scene-8 instruction; and the accepted results of blocks 32 and 30 | block 32 KONIEC and block 30 (attached results) | — (not in package 01) | 1 of 5 | `E01_SC08_UJ9-08_start.png`, `E01_SC08_UJ9-08_koniec.png` |
+| UJ9-09 START | 38 | the new scene-8 instruction; and the accepted block 37 KONIEC | block 37 KONIEC | — (not in package 01) | 1 of 5 | `E01_SC08_UJ9-09_start.png` |
+| UJ9-10 START | 39 | D6 (ECHO-224): the new scene-8 instruction; it says whether the package-01 frame is only exported or replaced by a new frame (B-238: HELD D6) | own decision D6 (also attaches block 33) | WIDEO-E01-K-017; FC P01-d | export: no pass; new frame: 2 of 5 | annotation for later: export `E01_SC08_UJ9-10_start_1920x1080.png` (0.2); new frame `E01_SC08_UJ9-10_start_v2.png` |
+| UJ9-11/12 START | 40 | the new scene-8 instruction; and the accepted block 37 KONIEC | block 37 KONIEC | — (not in package 01) | 1 of 5 | `E01_SC08_UJ9-11-12_start.png` |
+| UJ9-13 START | 41 | the new scene-8 instruction; and the accepted block 39 (UJ9-10) | block 39 | — (not in package 01) | 1 of 5 | `E01_SC08_UJ9-13_start.png` |
+| UJ9-14 START + KONIEC | 42 | the new scene-8 instruction; and the accepted block 32 START and KONIEC | block 32 (START and KONIEC attached) | — (not in package 01) | 1 of 5 | `E01_SC08_UJ9-14_start.png`, `E01_SC08_UJ9-14_koniec.png` |
+
+Outside this inheritance chain, but also not in the whitelist of section 0: UJ9-15 (block 43) and UJ9-17 (block 45) wait for the new scene-8 instruction (the sc8 desk-phone rewrite is still under review). Every scene-7 block that is not in the whitelist is simply not part of this package.
 
 ---
 
-## 6. Owner decisions applied in this file (2026-12-09)
+## 5. Owner decisions applied in this file (2026-12-09)
 
 | Decision | What it changes here |
 |---|---|
@@ -897,7 +926,7 @@ ECHO-227 point 3: this file holds **no prompt** for a frame that waits for a dec
 
 ---
 
-## 7. Coverage: every FC error → this file (held frames: error details in the register, prompts on release)
+## 6. Coverage: every FC error → this file (held frames: error details in the register, prompts on release)
 
 | Frame | FC verdict | Errors in FC (image errors + V-01 export) | Covered here | IDs |
 |---|---|---|---|---|
