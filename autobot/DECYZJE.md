@@ -1037,3 +1037,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Operator r5 (a84bea3) zgłosił poza allowlistą l. 123: ogólna reguła dziedziczenia „HELD (D2, D6)”. D6 nie jest już wstrzymane (FC_KARTY_sc8_D6B).
 - Rozszerzam allowlistę r5 o l. 123, bo to zdanie wstrzymuje sc8, a o to chodziło w Q92 A. Zmiana zapisana PRZED poprawką, nie wstecz.
 - L. 252, 3.1(f): zależność bloku 18 od UJ8-01 v3 zostaje bez zmian w r5. Tabela A instrukcji sc8 podaje blok 18 jako „gotowy”, więc tę rozbieżność oraz kroki 4 i 6 rozstrzyga osobny temat INSTRUKCJA-sc8-SPOJNOSC, przed wydaniem linków.
+
+## ECHO-237 (2026-12-09) — droga generowania obrazu małej Agi i obrazów od jutra
+- Cytaty: „Agent graficzny niech zrobi, ale musisz mu dać dyspozycję.” oraz „Od jutra będziemy robić przez API.”
+- Skutek 1: obraz A małej Agi (REF_MALA_AGA_sc7.md, §4.2) robi dziś agent graficzny w czacie, bez kosztu API. Orkiestrator daje właścicielowi gotową dyspozycję do wklejenia. Obrazy B–D dopiero po akceptacji A.
+- Skutek 2: od 2026-12-10 generowanie obrazów idzie przez API (ECHO-220). Przed pierwszym użyciem orkiestrator podaje koszt, a klucz trafia wyłącznie przez bezpieczny formularz, nigdy przez czat.
+- ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem, jeśli intencja była inna): paczka poprawek 01 i bloki sc8 z tabeli A, które dziś jeszcze nie są gotowe do wydania, pójdą od jutra przez API, a nie przez agenta w czacie.
