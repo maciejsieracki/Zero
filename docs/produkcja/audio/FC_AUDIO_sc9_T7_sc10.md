@@ -43,3 +43,55 @@
 **DEPLOY:** nie dotyczy.
 
 **PUSH:** NIE WYKONANO.
+
+## Runda 3 (v3, commit ff31ea8; ocena r3 9cd4ad3/d1087b9)
+
+**STATUS:** PASS.
+
+**DOMAIN:** audio, dialogi E01.
+
+**TEMAT:** AUDIO-sc9-T7-sc10, runda 3 z 3 (r1 FAIL, r2 PASS-WITH-NOTES, FC FAIL, r3 PASS). Licznik nie był resetowany. Commit 1dae8c4 nie należy do tematu.
+
+**GOAL:** ten sam co w rundach 1 i 2. W rundzie 3 raport dodaje tylko listę blokad.
+
+**ZMIANY:** dopisałem tę sekcję. Runda 2 nie została skasowana.
+
+**TESTY** (pomiar własny: ebur128, loudnorm, numpy, ramki 10 ms):
+
+1. **004→005: OK.**
+   - Przerwa wynosi 2,41 s przy −35 dBFS i 2,28 s przy −45 dBFS, czyli mieści się w 2,0–2,6 s.
+   - UJ11-10 trwa teraz 0,7083–1,8333. Nalewanie w UJ11-11 zostało.
+2. **Stuk P3-010: usunięty.**
+   - W v2 fragment ok. 84,00 s osi v3 miał −40,1 dBFS (RMS w 10 ms). W v3 ma ok. −92 dBFS.
+   - v3 zgadza się z v2 próbka w próbkę do 83,933 s. Mowa P3-010 kończy się w 83,783 s, więc nie jest ucięta.
+3. **Różnice v3 względem v2: tylko te dwa miejsca.**
+   - v3 jest krótsza o 152 000 próbek (3,1667 s). Usunięty fragment to cyfrowe zero.
+   - Po przesunięciu osi różnice leżą tylko w 83,933–84,123 s (ogon P3-010).
+   - W JSON zmieniło się tylko `out_s` UJ11-10.
+4. **Pary ≤ 1 s: OK.**
+   - Pozostałe pary mają 0,67–0,74 s przy −35 dBFS.
+   - Przerwanie 010→011: 0,41 s przy −35 dBFS i 0,24 s przy −45 dBFS.
+   - Pauzy ze scenariusza: 09→10 trwa 2,44 s, 24→25 trwa 2,43 s.
+5. **Poziomy: OK.**
+   - Mowa na odcinkach: FLAC −20,03 LUFS, MP3 −20,29 LUFS.
+   - TP: −4,0 / −4,3 dBTP. Szczyty kwestii −4,0…−11,9 dBFS, więc nie ma limitera.
+   - Poza mową −53,3 dBFS, L=R.
+6. **JSON: OK.**
+   - Plik trwa 201,625 s, a 45 ujęć styka się bez luk.
+   - Kwestie leżą w swoich ujęciach. Okna P3-015 i P3-022 są cyfrowym zerem.
+7. **Higiena: OK.**
+   - Commity tematu nie kasują żadnej linii ani pliku.
+   - Od rundy 2 nikt nie zmieniał v1 ani v2.
+   - Klucz w kodzie: `proxy-injected`.
+
+**Najsłabsze ogniwo:** poziom mowy FLAC (−20,03 LUFS) leży tylko 0,03 dB od górnej granicy tolerancji. Przy każdym ponownym renderze trzeba go mierzyć od nowa.
+
+**BLOKADY:** Q-05 (P3-015, P3-022), Q-02, Q-11, bez zmian.
+
+**NASTĘPNY KROK:**
+- Aktualizacja karty P3 według ECHO-213 (UJ11-10 kończy się w 1,833 s, montaż 201,625 s).
+- Q-05 do decyzji właściciela.
+
+**DEPLOY:** nie dotyczy.
+
+**PUSH:** NIE WYKONANO.
