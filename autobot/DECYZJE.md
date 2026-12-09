@@ -924,3 +924,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 
 - Właściciel: „Q40a”.
 - Skutek: `REF_sala_pelna_FINAL_do_akceptacji` (wersja, która przeszła kontrolę) = baza wszystkich ujęć sc. 8 z biurkami (D7 rozstrzygnięte).
+
+## ECHO-226 (2026-12-09) — Q87 = A: w ujęciach dwuosobowych usta ok. 29 px dopuszczalne
+
+- Właściciel: „Q87a”.
+- Kontekst: checklista K-17 wymaga ust mówiącej postaci ok. 40 px; w kadrze kuchennym z Verą i Markiem (UJ8-23 i podobne
+  dwuosobowe) osiągalne ok. 29 px po eksporcie 1920×1080; karta mówi „usta małe”.
+- Skutek: w ujęciach dwuosobowych, gdzie karta przewiduje małe usta, próg K-17 = ok. 29 px (po eksporcie 1920×1080);
+  w ujęciach jednoosobowych i zbliżeniach K-17 bez zmian (ok. 40 px). UJ8-23 START: przybliżenie kamery wg FC węzła b.
