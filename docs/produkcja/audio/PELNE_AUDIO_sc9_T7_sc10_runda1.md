@@ -130,3 +130,100 @@ Pozostałe 27 klipów idą 1:1.
 4. **Do odsłuchu, bez blokady:**
    - P3-014 ma intonację pytającą (karta chce stwierdzenia);
    - P3-012_v4 trwa 0,60 s.
+
+## Runda 2 (po `OCENA_AUDIO_sc9_T7_sc10_r1.md`, FAIL ECHO-172)
+
+Skrypt `media/audio_scen/E01/zloz_dialog_sc9_T7_sc10_v2.py`. Wynik to `E01_SCENA10_dialog_v2.flac` / `.mp3` oraz
+`E01_SCENA10_dialog_os_v2.json` i `_pomiar_v2.json`. Pliki v1 zostały bez zmian. Sc. 9 i T−7 też bez zmian (v1).
+
+**Zmiany**
+
+1. **P3-006→007.** Para dostała zwykły zapas: UJ11-12 trwa teraz 0–3,375, a UJ11-13 0,708–1,875. Przerwa wynosi 0,70 s
+   (w pliku 0,62 s).
+2. **P3-010→011, „przerywa mu”** (karta sek. 4, UJ11-19). Dałem krótszy zapas: 0,2 s po mowie i 0,1 s przed oknem.
+   UJ11-18 trwa 1,0–3,917, a UJ11-19 0,917–8. Przerwa wynosi 0,30 s (w pliku 0,14 s). Uzasadnienie: Marek urywa „Vera —”,
+   a Vera mu przerywa, więc przy 0,7 s brzmiałoby to jak cisza, a nie wejście w słowo. Wybrałem 4,0 s
+   zamiast 4,10 z oceny.
+
+**Wyniki**
+
+- **Długość montażu:** 204,792 s (v1: 212,125 s; suma klipów 255 s).
+- **Poziomy (pomiar na v2):**
+
+| Plik | I [LUFS] | Odcinki mowy [LUFS] | TP [dBTP] | Poza mową [dBFS] |
+|---|---|---|---|---|
+| FLAC | −20,6 | −20,0 | −4,0 | −53,3 |
+| MP3 | −20,8 | −20,2 | −4,3 | −53,5 |
+
+- **Pary pytanie→odpowiedź, zmierzone na pliku (−35 dBFS, 10 ms):**
+  - wszystkie mieszczą się w 0,14–0,70 s;
+  - pauzy ze scenariusza zostają: 09→10 2,40 s, 24→25 2,30 s.
+- **Pozostałe przerwy dłuższe niż 1 s** to akcje lub cisza zapisane w scenariuszu albo w karcie:
+  - 002→003, 005→006, 008→009, 011→012, 012→013, 013→014, 017→018, 018→019, 019→020, 023→024;
+  - przerwy 014→016 i 021→023 wynikają z pustych okien P3-015 i P3-022.
+  - Do oceny zostaje **004→005 (5,42 s)**. To nie jest para pytanie→odpowiedź. Scenariusz nie zapisuje tu akcji, ale karta
+    przewiduje w tym miejscu „milczy” w UJ11-10 i nalewanie w UJ11-11.
+- **Okno P3-012_v4:** 2,50–3,10.
+- **P3-003** zaczyna się w pliku ok. 60 ms przed oknem karty (koniec okna 1,93 zamiast 1,99). W v2 jest tak samo w
+  P3-011: początek w pliku ok. 0,09 s przed 1,00 s klipu.
+
+**Mapa v2** (sekundy pliku, mowa od–do):
+
+| Kwestia | Mowa od–do [s] |
+|---|---|
+| 001 | 26,000–29,710 |
+| 002 | 30,417–32,387 |
+| 003 | 50,417–51,347 |
+| 004 | 52,042–52,492 |
+| 005 | 58,042–61,172 |
+| 006 | 64,542–66,012 |
+| 007 | 66,708–67,188 |
+| 008 | 67,875–69,595 |
+| 009 | 82,875–83,835 |
+| 010 | 86,250–86,950 |
+| 011 | 87,250–90,760 |
+| 012 | 100,750–101,350 |
+| 013 | 110,250–110,890 |
+| 014 | 138,250–139,590 |
+| 015 | 140,292–140,892 (BLOKADA) |
+| 016 | 141,583–142,473 |
+| 017 | 143,167–146,087 |
+| 018 | 150,667–151,577 |
+| 019 | 155,967–157,097 |
+| 020 | 166,167–170,387 |
+| 021 | 171,083–171,583 |
+| 022 | 172,292–173,012 (BLOKADA) |
+| 023 | 173,708–181,178 |
+| 024 | 187,708–188,408 |
+| 025 | 190,792–192,412 |
+
+**Przycięcia v2** (in–out, s):
+- 06: 0–5,125
+- 07: 0,708–7
+- 09: 0–2,333
+- 10: 0,708–5
+- 12: 0–3,375
+- 13: 0,708–1,875
+- 14: 0,708–5
+- 17: 0–2,375
+- 18: 1–3,917
+- 19: 0,917–8
+- 29: 0–2,75
+- 30: 0,708–2
+- 31: 0,708–2,292
+- 32: 0,708–7
+- 36: 0–5,625
+- 37: 0,708–1,917
+- 38: 0,708–2,125
+- 39: 0,708–10
+- 41: 0–2,083
+- 42: 1–7
+
+**Co zmienić w karcie P3 (temat ECHO-213, tu nic nie zmieniam)**
+
+1. A0.3: dopisać pary 06→07 („Idź…” → „Mamo.”, w karcie UJ11-12→13) i 10→11 (przerwanie, UJ11-18→19).
+2. A0.3: okno UJ11-21 zmienić na **2,50–3,10** (P3-012_v4, mowa 0,60 s; plik wchodzi w 2,26 s).
+3. A0.3: okna wpisać według `E01_SCENA10_dialog_os_v2.json` („okno_ust_w_klipie_s”). Dotyczy to też P3-003 (1,00–1,93)
+   i początku P3-011 (ok. 0,91 s).
+4. Sek. 6 / analiza: dopisać długość montażu 204,792 s przy generowaniu 255 s oraz listę in–out powyżej.
+5. A0.2: zamiast „P3-012 do odsłuchu” wpisać, że plik `_v4` zastępuje stary (powtórzone „Nie wiem”).

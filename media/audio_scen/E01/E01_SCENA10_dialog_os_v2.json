@@ -1,0 +1,961 @@
+{
+ "opis": "Sc. 10 (blok P3): sciezka dialogowa (ECHO-221), runda 2 (pary 006->007, 010->011), os montazu przyszlego wideo",
+ "skrypt": "media/audio_scen/E01/zloz_dialog_sc9_T7_sc10_v2.py",
+ "fps": 24,
+ "sr": 48000,
+ "dlugosc_s": 204.7917,
+ "suma_klipow_karty_s": 255,
+ "pliki": {
+  "scena10": "media/audio_scen/E01/E01_SCENA10_dialog_v2.flac",
+  "scena9": "media/audio_scen/E01/E01_SCENA09_dialog_v1.flac",
+  "t7": "media/audio_scen/E01/E01_T7_dialog_v1.flac"
+ },
+ "zasady": {
+  "mowa_lufs_stereo": -20.5,
+  "mowa_lufs_kwestii_mono": -23.51,
+  "tp_kwestii_max_dBTP": -1.2,
+  "zapas_przed_s": 0.3,
+  "zapas_po_s": 0.4,
+  "przerwanie_po_s": 0.2,
+  "przerwanie_przed_s": 0.1,
+  "limiter": false,
+  "normalizacja_miksu": false
+ },
+ "przerwy_w_parach": [
+  {
+   "z": "E01-P3-001",
+   "do": "E01-P3-002",
+   "przerwa_s": 0.707,
+   "typ": "zapas",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-003",
+   "do": "E01-P3-004",
+   "przerwa_s": 0.695,
+   "typ": "zapas",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-007",
+   "do": "E01-P3-008",
+   "przerwa_s": 0.687,
+   "typ": "zapas",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-006",
+   "do": "E01-P3-007",
+   "przerwa_s": 0.696,
+   "typ": "zapas",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-009",
+   "do": "E01-P3-010",
+   "przerwa_s": 2.415,
+   "typ": "pauza",
+   "ok_1s": "wyjatek: pauza w scenariuszu"
+  },
+  {
+   "z": "E01-P3-010",
+   "do": "E01-P3-011",
+   "przerwa_s": 0.3,
+   "typ": "przerwanie",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-014",
+   "do": "E01-P3-015",
+   "przerwa_s": 0.702,
+   "typ": "zapas",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-015",
+   "do": "E01-P3-016",
+   "przerwa_s": 0.691,
+   "typ": "zapas",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-016",
+   "do": "E01-P3-017",
+   "przerwa_s": 0.694,
+   "typ": "zapas",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-020",
+   "do": "E01-P3-021",
+   "przerwa_s": 0.696,
+   "typ": "zapas",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-021",
+   "do": "E01-P3-022",
+   "przerwa_s": 0.709,
+   "typ": "zapas",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-022",
+   "do": "E01-P3-023",
+   "przerwa_s": 0.696,
+   "typ": "zapas",
+   "ok_1s": true
+  },
+  {
+   "z": "E01-P3-024",
+   "do": "E01-P3-025",
+   "przerwa_s": 2.384,
+   "typ": "pauza",
+   "ok_1s": "wyjatek: pauza w scenariuszu"
+  }
+ ],
+ "ujecia": [
+  {
+   "ujecie": "UJ11-01",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "start_s": 0.0,
+   "koniec_s": 5.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-02",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "start_s": 5.0,
+   "koniec_s": 10.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-03",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "start_s": 10.0,
+   "koniec_s": 15.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-04",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "start_s": 15.0,
+   "koniec_s": 19.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-05",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 6.0,
+   "start_s": 19.0,
+   "koniec_s": 25.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-06",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.0,
+   "out_s": 5.125,
+   "start_s": 25.0,
+   "koniec_s": 30.125,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-07",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.7083,
+   "out_s": 7.0,
+   "start_s": 30.125,
+   "koniec_s": 36.4167,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-08a",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 6.0,
+   "start_s": 36.4167,
+   "koniec_s": 42.4167,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-08b",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.0,
+   "out_s": 7.0,
+   "start_s": 42.4167,
+   "koniec_s": 49.4167,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-09",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 2.3333,
+   "start_s": 49.4167,
+   "koniec_s": 51.75,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-10",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.7083,
+   "out_s": 5.0,
+   "start_s": 51.75,
+   "koniec_s": 56.0417,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-11",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.0,
+   "out_s": 7.0,
+   "start_s": 56.0417,
+   "koniec_s": 63.0417,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-12",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 3.375,
+   "start_s": 63.0417,
+   "koniec_s": 66.4167,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-13",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.7083,
+   "out_s": 1.875,
+   "start_s": 66.4167,
+   "koniec_s": 67.5833,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-14",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.7083,
+   "out_s": 5.0,
+   "start_s": 67.5833,
+   "koniec_s": 71.875,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-15",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 6.0,
+   "start_s": 71.875,
+   "koniec_s": 77.875,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-16",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "start_s": 77.875,
+   "koniec_s": 81.875,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-17",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 2.375,
+   "start_s": 81.875,
+   "koniec_s": 84.25,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-18",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 1.0,
+   "out_s": 3.9167,
+   "start_s": 84.25,
+   "koniec_s": 87.1667,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-19",
+   "dlugosc_klipu_karta_s": 8,
+   "in_s": 0.9167,
+   "out_s": 8.0,
+   "start_s": 87.1667,
+   "koniec_s": 94.25,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-20",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "start_s": 94.25,
+   "koniec_s": 98.25,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-21",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.0,
+   "out_s": 7.0,
+   "start_s": 98.25,
+   "koniec_s": 105.25,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-22",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "start_s": 105.25,
+   "koniec_s": 109.25,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-23",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.0,
+   "out_s": 7.0,
+   "start_s": 109.25,
+   "koniec_s": 116.25,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-24",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "start_s": 116.25,
+   "koniec_s": 120.25,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-25",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "start_s": 120.25,
+   "koniec_s": 124.25,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-26",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "start_s": 124.25,
+   "koniec_s": 129.25,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-27",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "start_s": 129.25,
+   "koniec_s": 133.25,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-28",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "start_s": 133.25,
+   "koniec_s": 137.25,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-29",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 2.75,
+   "start_s": 137.25,
+   "koniec_s": 140.0,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-30",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.7083,
+   "out_s": 2.0,
+   "start_s": 140.0,
+   "koniec_s": 141.2917,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-31",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.7083,
+   "out_s": 2.2917,
+   "start_s": 141.2917,
+   "koniec_s": 142.875,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-32",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.7083,
+   "out_s": 7.0,
+   "start_s": 142.875,
+   "koniec_s": 149.1667,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-33",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "start_s": 149.1667,
+   "koniec_s": 154.1667,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-34",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "start_s": 154.1667,
+   "koniec_s": 159.1667,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-35",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 6.0,
+   "start_s": 159.1667,
+   "koniec_s": 165.1667,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-36",
+   "dlugosc_klipu_karta_s": 12,
+   "in_s": 0.0,
+   "out_s": 5.625,
+   "start_s": 165.1667,
+   "koniec_s": 170.7917,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-37",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.7083,
+   "out_s": 1.9167,
+   "start_s": 170.7917,
+   "koniec_s": 172.0,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-38",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.7083,
+   "out_s": 2.125,
+   "start_s": 172.0,
+   "koniec_s": 173.4167,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-39",
+   "dlugosc_klipu_karta_s": 10,
+   "in_s": 0.7083,
+   "out_s": 10.0,
+   "start_s": 173.4167,
+   "koniec_s": 182.7083,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-40",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "start_s": 182.7083,
+   "koniec_s": 186.7083,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-41",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 2.0833,
+   "start_s": 186.7083,
+   "koniec_s": 188.7917,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-42",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 1.0,
+   "out_s": 7.0,
+   "start_s": 188.7917,
+   "koniec_s": 194.7917,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ11-43",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "start_s": 194.7917,
+   "koniec_s": 198.7917,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ11-44",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 6.0,
+   "start_s": 198.7917,
+   "koniec_s": 204.7917,
+   "przyciete": false
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "E01-P3-001",
+   "postac": "AGA",
+   "tekst": "Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.",
+   "ujecie": "UJ11-06",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-001.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 26.0,
+   "mowa_do_s": 29.71,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    4.71
+   ],
+   "lufs_mowy_pliku_mono": -22.9,
+   "wzmocnienie_dB": -0.61,
+   "tp_kwestii_dBTP": -9.0
+  },
+  {
+   "id": "E01-P3-002",
+   "postac": "VERA",
+   "tekst": "Zupa w garnku. Podgrzej.",
+   "ujecie": "UJ11-07",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-002.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 30.417,
+   "mowa_do_s": 32.387,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    2.97
+   ],
+   "lufs_mowy_pliku_mono": -23.3,
+   "wzmocnienie_dB": -0.21,
+   "tp_kwestii_dBTP": -6.4
+  },
+  {
+   "id": "E01-P3-003",
+   "postac": "AGA",
+   "tekst": "Wszystko dobrze?",
+   "ujecie": "UJ11-09",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-003_v2.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 50.417,
+   "mowa_do_s": 51.347,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    1.93
+   ],
+   "lufs_mowy_pliku_mono": -25.5,
+   "wzmocnienie_dB": 1.99,
+   "tp_kwestii_dBTP": -8.5
+  },
+  {
+   "id": "E01-P3-004",
+   "postac": "VERA",
+   "tekst": "Tak.",
+   "ujecie": "UJ11-10",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-004_v2.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 52.042,
+   "mowa_do_s": 52.492,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    1.45
+   ],
+   "lufs_mowy_pliku_mono": -29.1,
+   "wzmocnienie_dB": 5.59,
+   "tp_kwestii_dBTP": -4.9
+  },
+  {
+   "id": "E01-P3-005",
+   "postac": "AGA",
+   "tekst": "Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.",
+   "ujecie": "UJ11-11",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-005.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 58.042,
+   "mowa_do_s": 61.172,
+   "okno_ust_w_klipie_s": [
+    2.0,
+    5.13
+   ],
+   "lufs_mowy_pliku_mono": -24.2,
+   "wzmocnienie_dB": 0.69,
+   "tp_kwestii_dBTP": -7.0
+  },
+  {
+   "id": "E01-P3-006",
+   "postac": "VERA",
+   "tekst": "Idź, jeśli chcesz.",
+   "ujecie": "UJ11-12",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-006.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 64.542,
+   "mowa_do_s": 66.012,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.97
+   ],
+   "lufs_mowy_pliku_mono": -23.5,
+   "wzmocnienie_dB": -0.01,
+   "tp_kwestii_dBTP": -6.6
+  },
+  {
+   "id": "E01-P3-007",
+   "postac": "AGA",
+   "tekst": "Mamo.",
+   "ujecie": "UJ11-13",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-007.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 66.708,
+   "mowa_do_s": 67.188,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    1.48
+   ],
+   "lufs_mowy_pliku_mono": -29.3,
+   "wzmocnienie_dB": 5.79,
+   "tp_kwestii_dBTP": -11.9
+  },
+  {
+   "id": "E01-P3-008",
+   "postac": "VERA",
+   "tekst": "Aga. Zjedz zupę.",
+   "ujecie": "UJ11-14",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-008.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 67.875,
+   "mowa_do_s": 69.595,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    2.72
+   ],
+   "lufs_mowy_pliku_mono": -23.5,
+   "wzmocnienie_dB": -0.01,
+   "tp_kwestii_dBTP": -6.3
+  },
+  {
+   "id": "E01-P3-009",
+   "postac": "VERA",
+   "tekst": "Wiem o Kaśce.",
+   "ujecie": "UJ11-17",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-009.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 82.875,
+   "mowa_do_s": 83.835,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    1.96
+   ],
+   "lufs_mowy_pliku_mono": -23.1,
+   "wzmocnienie_dB": -0.41,
+   "tp_kwestii_dBTP": -6.4
+  },
+  {
+   "id": "E01-P3-010",
+   "postac": "DABROWSKI",
+   "tekst": "Vera --",
+   "ujecie": "UJ11-18",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-010.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 86.25,
+   "mowa_do_s": 86.95,
+   "okno_ust_w_klipie_s": [
+    3.0,
+    3.7
+   ],
+   "lufs_mowy_pliku_mono": -27.3,
+   "wzmocnienie_dB": 3.79,
+   "tp_kwestii_dBTP": -4.3
+  },
+  {
+   "id": "E01-P3-011",
+   "postac": "VERA",
+   "tekst": "Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.",
+   "ujecie": "UJ11-19",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-011.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 87.25,
+   "mowa_do_s": 90.76,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    4.51
+   ],
+   "lufs_mowy_pliku_mono": -21.2,
+   "wzmocnienie_dB": -2.31,
+   "tp_kwestii_dBTP": -4.0
+  },
+  {
+   "id": "E01-P3-012",
+   "postac": "DABROWSKI",
+   "tekst": "Nie wiem.",
+   "ujecie": "UJ11-21",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-012_v4.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 100.75,
+   "mowa_do_s": 101.35,
+   "okno_ust_w_klipie_s": [
+    2.5,
+    3.1
+   ],
+   "lufs_mowy_pliku_mono": -33.6,
+   "wzmocnienie_dB": 10.09,
+   "tp_kwestii_dBTP": -7.4
+  },
+  {
+   "id": "E01-P3-013",
+   "postac": "VERA",
+   "tekst": "To ja wiem.",
+   "ujecie": "UJ11-23",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-013.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 110.25,
+   "mowa_do_s": 110.89,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    1.64
+   ],
+   "lufs_mowy_pliku_mono": -25.5,
+   "wzmocnienie_dB": 1.99,
+   "tp_kwestii_dBTP": -8.3
+  },
+  {
+   "id": "E01-P3-014",
+   "postac": "AGA",
+   "tekst": "Naprawdę wyjeżdżasz.",
+   "ujecie": "UJ11-29",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-014.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 138.25,
+   "mowa_do_s": 139.59,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    2.34
+   ],
+   "lufs_mowy_pliku_mono": -30.1,
+   "wzmocnienie_dB": 6.59,
+   "tp_kwestii_dBTP": -6.0
+  },
+  {
+   "id": "E01-P3-015",
+   "postac": "VERA",
+   "tekst": "Tak.",
+   "ujecie": "UJ11-30",
+   "plik": null,
+   "stan": "BLOKADA Q-05 (cisza, okno zarezerwowane wg karty)",
+   "mowa_od_s": 140.292,
+   "mowa_do_s": 140.892,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    1.6
+   ],
+   "lufs_mowy_pliku_mono": null,
+   "wzmocnienie_dB": null,
+   "tp_kwestii_dBTP": null
+  },
+  {
+   "id": "E01-P3-016",
+   "postac": "AGA",
+   "tekst": "Do Norwegii.",
+   "ujecie": "UJ11-31",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-016.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 141.583,
+   "mowa_do_s": 142.473,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    1.89
+   ],
+   "lufs_mowy_pliku_mono": -27.3,
+   "wzmocnienie_dB": 3.79,
+   "tp_kwestii_dBTP": -11.3
+  },
+  {
+   "id": "E01-P3-017",
+   "postac": "VERA",
+   "tekst": "Jest projekt w Oslo. Dostałam finansowanie.",
+   "ujecie": "UJ11-32",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-017.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 143.167,
+   "mowa_do_s": 146.087,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    3.92
+   ],
+   "lufs_mowy_pliku_mono": -21.2,
+   "wzmocnienie_dB": -2.31,
+   "tp_kwestii_dBTP": -6.2
+  },
+  {
+   "id": "E01-P3-018",
+   "postac": "AGA",
+   "tekst": "To nie dlatego.",
+   "ujecie": "UJ11-33",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-018.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 150.667,
+   "mowa_do_s": 151.577,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.41
+   ],
+   "lufs_mowy_pliku_mono": -27.4,
+   "wzmocnienie_dB": 3.89,
+   "tp_kwestii_dBTP": -7.4
+  },
+  {
+   "id": "E01-P3-019",
+   "postac": "VERA",
+   "tekst": "Nie tylko dlatego.",
+   "ujecie": "UJ11-34",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-019.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 155.967,
+   "mowa_do_s": 157.097,
+   "okno_ust_w_klipie_s": [
+    1.8,
+    2.93
+   ],
+   "lufs_mowy_pliku_mono": -28.6,
+   "wzmocnienie_dB": 5.09,
+   "tp_kwestii_dBTP": -5.6
+  },
+  {
+   "id": "E01-P3-020",
+   "postac": "AGA",
+   "tekst": "Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść.",
+   "ujecie": "UJ11-36",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-020.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 166.167,
+   "mowa_do_s": 170.387,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    5.22
+   ],
+   "lufs_mowy_pliku_mono": -21.7,
+   "wzmocnienie_dB": -1.81,
+   "tp_kwestii_dBTP": -5.3
+  },
+  {
+   "id": "E01-P3-021",
+   "postac": "VERA",
+   "tekst": "Aga.",
+   "ujecie": "UJ11-37",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-021.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 171.083,
+   "mowa_do_s": 171.583,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    1.5
+   ],
+   "lufs_mowy_pliku_mono": -25.7,
+   "wzmocnienie_dB": 2.19,
+   "tp_kwestii_dBTP": -6.5
+  },
+  {
+   "id": "E01-P3-022",
+   "postac": "AGA",
+   "tekst": "Co?",
+   "ujecie": "UJ11-38",
+   "plik": null,
+   "stan": "BLOKADA Q-05 (cisza, okno zarezerwowane wg karty)",
+   "mowa_od_s": 172.292,
+   "mowa_do_s": 173.012,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    1.72
+   ],
+   "lufs_mowy_pliku_mono": null,
+   "wzmocnienie_dB": null,
+   "tp_kwestii_dBTP": null
+  },
+  {
+   "id": "E01-P3-023",
+   "postac": "VERA",
+   "tekst": "Muszę wyjechać. To było moje. Ten projekt, ta praca. Muszę to zrobić sama, bez -- bez tego wszystkiego.",
+   "ujecie": "UJ11-39",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-023.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 173.708,
+   "mowa_do_s": 181.178,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    8.47
+   ],
+   "lufs_mowy_pliku_mono": -24.5,
+   "wzmocnienie_dB": 0.99,
+   "tp_kwestii_dBTP": -5.3
+  },
+  {
+   "id": "E01-P3-024",
+   "postac": "AGA",
+   "tekst": "Wrócisz?",
+   "ujecie": "UJ11-41",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-024.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 187.708,
+   "mowa_do_s": 188.408,
+   "okno_ust_w_klipie_s": [
+    1.0,
+    1.7
+   ],
+   "lufs_mowy_pliku_mono": -30.8,
+   "wzmocnienie_dB": 7.29,
+   "tp_kwestii_dBTP": -11.4
+  },
+  {
+   "id": "E01-P3-025",
+   "postac": "VERA",
+   "tekst": "Zadzwonię, kiedy dojadę.",
+   "ujecie": "UJ11-42",
+   "plik": "media/elevenlabs_nowe/E01/E01-P3-025.mp3",
+   "stan": "w sciezce",
+   "mowa_od_s": 190.792,
+   "mowa_do_s": 192.412,
+   "okno_ust_w_klipie_s": [
+    3.0,
+    4.62
+   ],
+   "lufs_mowy_pliku_mono": -23.8,
+   "wzmocnienie_dB": 0.29,
+   "tp_kwestii_dBTP": -9.6
+  }
+ ],
+ "sc9": {
+  "dlugosc_s": 57.0,
+  "kwestie": 0,
+  "uwaga": "cisza cyfrowa; KP1 tylko przy Q-02 B/C"
+ },
+ "t7": {
+  "dlugosc_s": 38.0,
+  "kwestie": 0,
+  "uwaga": "cisza cyfrowa; T04-V (glos Michala) tylko przy Q-11"
+ }
+}
