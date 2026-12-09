@@ -227,3 +227,84 @@ Skrypt `media/audio_scen/E01/zloz_dialog_sc9_T7_sc10_v2.py`. Wynik to `E01_SCENA
    i początku P3-011 (ok. 0,91 s).
 4. Sek. 6 / analiza: dopisać długość montażu 204,792 s przy generowaniu 255 s oraz listę in–out powyżej.
 5. A0.2: zamiast „P3-012 do odsłuchu” wpisać, że plik `_v4` zastępuje stary (powtórzone „Nie wiem”).
+
+## Runda 3 (ostatnia; Final Control FAIL: P3-004→005 5,4 s ciszy)
+
+**GOAL:** pełne ścieżki dialogowe sc. 9, T−7 i sc. 10 według ECHO-221: wszystkie kwestie aktualne, mowa −20,5 LUFS
+stereo, TP ≤ −1 dBTP, odpowiedzi ≤ 1 s (ECHO-172/176), lista blokad dla właściciela.
+
+**Pliki:** skrypt `zloz_dialog_sc9_T7_sc10_v3.py`, wynik `E01_SCENA10_dialog_v3.flac` / `.mp3`, `_os_v3.json`,
+`_pomiar_v3.json`. Pliki v1 i v2 bez zmian, sc. 9 i T−7 bez zmian (v1). Kredyty: 0.
+
+**Zmiany**
+
+1. **UJ11-10 skrócone** (decyzja orkiestratora, scenariusz L1507–1511 nie ma tu pauzy): klip trwa teraz 0,708–1,833,
+   czyli kończy się 0,4 s po końcu mowy P3-004. Wcześniej trwał 0,708–5,0. Nalewanie w UJ11-11 zostaje (okno 2,00–5,13).
+   Przerwa P3-004→005 wynosi **2,26 s przy progu −35 dBFS i 2,16 s przy progu −45 dBFS**.
+2. **Stuk w ogonie P3-010.** To krótki trzask z końca pliku `E01-P3-010.mp3` w 0,98–1,00 s (szczyt −34 dBFS), który
+   pojawia się po zaniku mowy do −45 dBFS. Mowa trwa 0,08–0,78 s. Plik ucięty w dolinie 0,96 s z zanikiem 30 ms.
+   Teraz po −45 dBFS jest od razu cisza (≤ −74 dBFS), a mowa i jej położenie się nie zmieniły. Przy okazji wypadł też
+   wznoszący się koniec pliku (1,11 s, −33 dBFS).
+
+**Wyniki**
+
+- **Długość montażu:** 201,625 s (v2: 204,792 s; generowanie bez zmian, 255 s).
+- **Poziomy:** FLAC I −20,5 LUFS (odcinki mowy −20,0), TP −4,0 dBTP; MP3 −20,8 LUFS, TP −4,3 dBTP. Poza mową poziom
+  ≤ −53,3 dBFS. Bez limitera.
+- **Ciągłość mapy JSON:** każdy `koniec_s` ujęcia równa się `start_s` następnego, pierwsze ujęcie zaczyna się w 0,
+  a ostatnie kończy w 201,625 s. Bez luk.
+
+**Pozostałe pary względem v2:** przerwy nominalne w JSON są identyczne (różnice ≤ 1 ms z zaokrągleń). In/out zmieniło się
+tylko w UJ11-10. Przerwy zmierzone na v3 (próg −35 / −45 dBFS):
+
+| Para | −35 dBFS | −45 dBFS |
+|---|---|---|
+| 001→002 | 0,69 | 0,68 |
+| 003→004 | 0,65 | 0,53 |
+| 006→007 | 0,63 | 0,38 |
+| 007→008 | 0,67 | 0,62 |
+| 010→011 (przerwanie) | 0,23 | 0,11 |
+| 016→017 | 0,66 | 0,56 |
+| 020→021 | 0,70 | 0,69 |
+| 09→10, pauza w scenariuszu | 2,41 | 2,39 |
+| 24→25, pauza w scenariuszu | 2,31 | 2,18 |
+
+**Okna ust w klipach:** bez zmian względem v2. Zmienił się tylko koniec klipu UJ11-10 (1,833). Wszystkie kwestie od P3-005
+są o 3,167 s wcześniej.
+
+**Mapa v3** (sekundy pliku, mowa od–do):
+
+| Kwestia | Mowa od–do [s] |
+|---|---|
+| 001 | 26,000–29,710 |
+| 002 | 30,417–32,387 |
+| 003 | 50,417–51,347 |
+| 004 | 52,042–52,492 |
+| 005 | 54,875–58,005 |
+| 006 | 61,375–62,845 |
+| 007 | 63,542–64,022 |
+| 008 | 64,708–66,428 |
+| 009 | 79,708–80,668 |
+| 010 | 83,083–83,783 |
+| 011 | 84,083–87,593 |
+| 012 | 97,583–98,183 |
+| 013 | 107,083–107,723 |
+| 014 | 135,083–136,423 |
+| 015 | 137,125–137,725 (BLOKADA) |
+| 016 | 138,417–139,307 |
+| 017 | 140,000–142,920 |
+| 018 | 147,500–148,410 |
+| 019 | 152,800–153,930 |
+| 020 | 163,000–167,220 |
+| 021 | 167,917–168,417 |
+| 022 | 169,125–169,845 (BLOKADA) |
+| 023 | 170,542–178,012 |
+| 024 | 184,542–185,242 |
+| 025 | 187,625–189,245 |
+
+**Dla ECHO-213 (dodatkowo do listy z rundy 2):**
+- karta UJ11-10: w „1,6–5,0 milczy” zostawić tylko ok. 0,4 s, montaż do 1,833 s klipu (generowanie może zostać 5 s
+  albo spaść do 4 s);
+- długość montażu: 201,625 s.
+
+**Blokady bez zmian:** Q-05 (P3-015, P3-022 oraz język gabinetu P3-014…025), Q-02 (KP1), Q-11 (T04-V).
