@@ -377,7 +377,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   kadru), bokiem, dłonie na kartkach; Vera siedzi; jego krzesło puste w miejscu.
 - **Sekunda po sekundzie:** 0–0,6 Marek odrywa wzrok od Very, patrzy w dół; 0,6–1,8 wstaje (dłonie na kolanach), krzesło
   zostaje; 1,8–3,5 dwa spokojne kroki w PRAWO kadru po wolnej podłodze, obok swojego krzesła, do blatu; 3,5–5,0 staje przy
-  blacie bokiem do kamery i zaczyna zgarniać kartki obiema rękami (szelest kartek w stemie efektów 3,46–4,22 s, potem dłonie nieruchomo na kartkach) [ECHO-213 r4: było bez czasu szelestu; w OKNA_UST r3 błędnie 3,60–5,16 — do 5,16 doliczono stos z UJ8-16]; Vera siedzi, patrzy w dół, usta zamknięte.
+  blacie bokiem do kamery i zaczyna zgarniać kartki obiema rękami (szelest kartek w osi efektów 3,46–5,06 s, słyszalny do ok. 4,2 [PORZADKI-sc7-sc8 r3: było 3,46–4,22 (koniec z sygnału) → jest wg os_v6.json], potem dłonie nieruchomo na kartkach) [ECHO-213 r4: było bez czasu szelestu; w OKNA_UST r3 błędnie 3,60–5,16 — do 5,16 doliczono stos z UJ8-16]; Vera siedzi, patrzy w dół, usta zamknięte.
 - **Dźwięk:** krzesło przy wstawaniu, szelest kartek (z klatek); kroków nie dodajemy.
 - **Koniec:** = ostatnia klatka; drzwi w tle zamknięte.
 - **NIGDY:** Marek nie przechodzi przez krzesło; Vera nie wstaje.
@@ -454,7 +454,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   miesza). Kamera STATYCZNA (bez ujęcia przez ramię). „EXACTLY TWO people”.
 - **Metoda:** pierwsza klatka = Marek siedzi z kartkami; ostatnia klatka: puste przejście, krzesło odsunięte, kartki na stole.
 - **Sekunda po sekundzie:** 0–1,3 czyta; 1,51–2,72 [ECHO-213 r2: było 1,50–~2,3] **mówi „Pod czerwonym.”** na siedząco; 2,72–2,98 krótka pauza (0,26 s), siedzi, usta zamknięte [ECHO-213 r3: było „w pauzie nagrania odkłada kartki LEWĄ ręką na stół i wstaje” — wariant A0.2 „wstaje po kwestii”, decyzja orkiestratora r3]; 2,98–3,59 [ECHO-213 r2: było ~2,8–3,77] **mówi „Już widzę.”** na siedząco [ECHO-213 r3: było „na stojąco”];
-  3,6–4,3 LEWĄ ręką odkłada kartki na stół (dźwięk kartek 3,46–4,26 [PORZADKI-sc7-sc8: było 3,46–4,36; od 3,90 nakłada się krzesło]); 3,9–5,3 wstaje, odsuwając krzesło do tyłu (ku kredensowi; dźwięk krzesła 3,90–5,30) [ECHO-213 r3: było brak osobnego odcinka — w pauzie]; 5,3–6,3 [ECHO-213 r3: było 3,8–6,0] obchodzi lewe krzesło od tyłu i idzie spokojnie (nie biegnie) do przejścia; 6,3–6,8 [ECHO-213 r3: było 6,0–6,6] przechodzi przez przejście i
+  3,6–4,3 LEWĄ ręką odkłada kartki na stół (dźwięk kartek 3,46–4,26 [PORZADKI-sc7-sc8: było 3,46–4,36; od 3,90 nakłada się krzesło]); 3,9–5,3 wstaje, odsuwając krzesło do tyłu (ku kredensowi; dźwięk krzesła 3,90–5,26 [PORZADKI-sc7-sc8 r3: było 3,90–5,30 → jest wg os_v6.json]) [ECHO-213 r3: było brak osobnego odcinka — w pauzie]; 5,3–6,3 [ECHO-213 r3: było 3,8–6,0] obchodzi lewe krzesło od tyłu i idzie spokojnie (nie biegnie) do przejścia; 6,3–6,8 [ECHO-213 r3: było 6,0–6,6] przechodzi przez przejście i
   skręca w lewo w korytarzyku, znika; 6,8–7,0 [ECHO-213 r3: było 6,6–7,0] puste przejście. Vera cały czas miesza w tle.
 - **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Dąbrowski 1,50–3,77 (E01-P2-014, mowa 2,27 s). Podział okna na dwie frazy i moment wstania — z odsłuchu
   (sek. 5); jeśli w pliku nie ma pauzy, wstaje dopiero po 3,59 [ECHO-213 r2: było 3,77] (Q-12 C).

@@ -109,24 +109,26 @@ UJ8-05/06 oboje mówiący. Kwestii spoza kadru brak. UJ8-23: plan średni-ogóln
 
 ## 6. Ruch ciała a efekty w zaakceptowanym audio (ECHO-213 r3, 2026-12-09)
 
-Sygnał: stemy efektów `E01_SCENA07_stem_efekty_v6.flac` i `E01_SCENA08_stem_efekty_v3.flac`. Dla każdego efektu z osi JSON
-mierzyłem ramki 10 ms w odległości do 20 dB od szczytu, a wynik podaję w sekundach klipu. Efektów kroków w audio nie ma.
+**Źródło liczb (PORZADKI-sc7-sc8 r3):** kolumna „Dźwięk wg osi JSON” to `start_s`–`koniec_s` każdego efektu z `E01_SCENA07_os_v6.json` / `E01_SCENA08_os_v3.json`, przeliczone na sekundy klipu (− `start_s` ujęcia + `in_s`); kolumna „Kontrola” to tylko kontrola: plik źródłowy efektu (wycinek z JSON), ramki 10 ms do 20 dB od szczytu, położony na tej samej osi. Efektów kroków w audio nie ma.
+[było: „Sygnał: stemy efektów `E01_SCENA07_stem_efekty_v6.flac` i `E01_SCENA08_stem_efekty_v3.flac`. Dla każdego efektu z osi JSON mierzyłem ramki 10 ms w odległości do 20 dB od szczytu, a wynik podaję w sekundach klipu.” — metody w kolumnie były pomieszane (stem / JSON), FC_PORZADKI_sc7_sc8 pkt 4]
 
-| Ujęcie | Akcja w opisie karty | Dźwięk (sygnał) [s klipu] | Zgodne |
-|---|---|---|---|
-| UJ8-02 | strzałka 0–1,5; znak Very 1,5–3,0 | kreda 0,30–1,15; 1,85–2,70 | tak |
-| UJ8-07 | Vera siada 0,8–1,8; Marek 1,5–3,0 | krzesło 1,30–1,44; 2,40–2,60 | tak |
-| UJ8-15 | wstaje 0,6–1,8; zgarnia kartki od 3,5, szelest do ok. 4,2 | krzesło 0,90–1,96; kartki 3,46–4,22 [r4: było 3,60–5,16 — okno pomiaru obejmowało stos kartek z UJ8-16 od 4,96] | tak |
-| UJ8-16 | składa 0–1,1; stuk 4,7; bierze stos 4,7–7,0 | 0,10–0,67; 4,70; 5,60–6,15 | tak |
-| UJ8-17 | wstaje 3,5–4,9 (było 4,0–5,0 w r2) | krzesło 3,50–4,13 (JSON 3,50–4,86) | poprawione |
-| UJ8-18 | klamka 0,8; drzwi zamknięte 2,7 | 0,80; 2,70 | tak |
-| UJ8-20 | przewraca kartkę ok. 2,4 (r4: było 2,3; pierwotnie 2,5) | kartka 2,38–3,08, szczyt 2,52 [było: szelest 2,27–3,21, pierwszy szczyt 2,28, środek energii 2,75 (2,28 = łyżka w garnku) → jest (PORZADKI-sc7-sc8, zgodnie z os_v6.json i FC)] | poprawione |
-| UJ8-23 | kartki 3,6–4,3; wstaje 3,9–5,3 (było „w pauzie”) | kartki 3,46–4,26; krzesło 3,90–5,26 [było: kartki 3,64–4,36; krzesło 3,90–5,30 (końce 4,36 i 5,30 to nakładające się krzesło i łyżka w garnku 2,88–6,88; krzesło w osi kończy się w 5,26) → jest (PORZADKI-sc7-sc8, zgodnie z os_v6.json i FC)] | poprawione |
-| UJ8-24 | bieg 0,5–2,6 | 0,40–2,52 | tak |
-| UJ8-27 | bieg Agi 0,3–1,3; wydruk 2,0–2,8 | 0,30–1,21; 2,10 | tak |
-| UJ8-28 | podnosi 0,3–1,8; śmiech od 4,2 | 0,40–1,35; 4,25 | tak |
-| UJ9-03 | długopis 2,5–3,3; wstaje 3,3–4,3 | 3,00–3,22; krzesło 3,80–4,61 | tak |
-| UJ9-04 | zdejmuje słuchawkę 0,3–1,2 | 0,45 | tak |
-| UJ9-07 | odwiesza 4,5–5,0 | 4,80 | tak |
-| UJ9-14 | siada 2,6–3,6, przysuwa 3,6–4,4 | krzesło 3,00–3,81 | tak |
-| UJ9-17 | zaczyna pisać 2,0–3,0 | klawisze 2,50–3,49 | tak |
+| Ujęcie | Akcja w opisie karty | **Dźwięk wg osi JSON** [s klipu] | Kontrola (sygnał źródła, −20 dB) [s klipu] | Zgodne |
+|---|---|---|---|---|
+| UJ8-02 | strzałka 0–1,5; znak Very 1,5–3,0 | kreda: strzalka Marka 0,30–1,20; kreda: znak poprawki Very 1,85–2,75; kreda: krotkie stukniecie 2,44–2,84 | 0,30–1,16; 1,85–2,71; 2,60–2,65 | tak |
+| UJ8-07 | Vera siada 0,8–1,8; Marek 1,5–3,0 | kreda odlozona na polke (2x) 0,20–0,82; krzeslo drewniane: Vera siada 1,30–1,90; krzeslo drewniane: Marek siada 2,40–3,00 | 0,20–0,76; 1,30–1,44; 2,40–2,83 | tak |
+| UJ8-15 | wstaje 0,6–1,8; zgarnia kartki od 3,5, szelest do ok. 4,2 | krzeslo drewniane: Marek wstaje 0,90–2,26; kartki zgarniane z blatu 3,46–5,06 | 0,90–1,96; 3,60–4,17 | tak |
+| UJ8-16 | składa 0–1,1; stuk 4,7; bierze stos 4,7–7,0 | kartki skladane w stos −0,04–0,96; stos kartek stukniety o blat 4,58–5,03; stos kartek brany w obie rece (P4: UJ8-16 1:1) 5,48–6,18 | 0,10–0,67; 4,70–4,76; 5,62–6,18 | tak |
+| UJ8-17 | wstaje 3,5–4,9 (było 4,0–5,0 w r2) | krzeslo drewniane: Vera wstaje 3,50–4,86 | 3,50–4,13 | poprawione |
+| UJ8-18 | klamka 0,8; drzwi zamknięte 2,7 | klamka i otwarcie drzwi 0,49–2,49; zamkniecie drzwi 2,63–4,11 | 0,80–1,44; 2,70–3,04 | tak |
+| UJ8-20 | przewraca kartkę ok. 2,4 (r4: było 2,3; pierwotnie 2,5) | lyzka drewniana w garnku −0,07–4,13; kartka przewrocona 2,38–3,08 | 0,00–4,13; 2,52–3,08 | poprawione |
+| UJ8-23 | kartki 3,6–4,3; wstaje 3,9–5,3 (było „w pauzie”) | lyzka w garnku (tlo, tylko w pauzach) 2,88–6,88; kartki odlozone na stol 3,46–4,26; krzeslo odsuniete (wstaje) 3,90–5,26 | 2,90–6,86; 3,60–4,17; 3,90–4,96 | poprawione |
+| UJ8-24 | bieg 0,5–2,6 | bieg dziecka do kuchni 0,22–2,70 | 0,40–2,54 | tak |
+| UJ8-27 | bieg Agi 0,3–1,3; wydruk 2,0–2,8 | bieg dziecka do taty 0,13–1,33; wydruk polozony na stole 2,05–2,65 | 0,31–1,22; 2,10–2,17 | tak |
+| UJ8-28 | podnosi 0,3–1,8; śmiech od 4,2 | szelest ubran: podnosi Age 0,30–1,50; smiech Agi 4,25–7,05 | 0,40–1,35; 4,25–7,05 | tak |
+| UJ9-03 | długopis 2,5–3,3; wstaje 3,3–4,3 | dlugopis odlozony na blat 2,89–3,34; krzeslo obrotowe: Marta wstaje 3,79–4,99 | 3,00–3,23; 3,80–4,58 | tak |
+| UJ9-04 | zdejmuje słuchawkę 0,3–1,2 | sluchawka zdjeta z widelek 0,04–1,04 | 0,45–0,71 | tak |
+| UJ9-07 | odwiesza 4,5–5,0 | sluchawka odlozona na widelki 4,20–5,20 | 4,80–4,86 | tak |
+| UJ9-14 | siada 2,6–3,6, przysuwa 3,6–4,4 | krzeslo obrotowe: Marta siada 2,99–4,19 | 3,00–3,78 | tak |
+| UJ9-17 | zaczyna pisać 2,0–3,0 | klawisze - powrot do pracy (jak sc. 6) 2,17–3,67 | 2,50–3,66 | tak |
+
+**Ślad „było → jest” (PORZADKI-sc7-sc8):** dawna kolumna „Dźwięk (sygnał)” (pomiar na stemie) → kolumny oś + kontrola powyżej. Było m.in.: UJ8-02 kreda 0,30–1,15; 1,85–2,70; UJ8-07 krzesło 1,30–1,44; 2,40–2,60; UJ8-15 krzesło 0,90–1,96, kartki 3,46–4,22 [r4: było 3,60–5,16]; UJ8-16 0,10–0,67; 4,70; 5,60–6,15; UJ8-17 krzesło 3,50–4,13 (JSON 3,50–4,86); UJ8-18 0,80; 2,70; UJ8-20 szelest 2,27–3,21, pierwszy szczyt 2,28 (= łyżka), środek energii 2,75 → r2: kartka 2,38–3,08, szczyt 2,52; UJ8-23 kartki 3,64–4,36, krzesło 3,90–5,30 → r2: 3,46–4,26 i 3,90–5,26; UJ8-24 0,40–2,52; UJ8-27 0,30–1,21; 2,10; UJ8-28 0,40–1,35; 4,25; UJ9-03 3,00–3,22, krzesło 3,80–4,61; UJ9-04 0,45; UJ9-07 4,80; UJ9-14 krzesło 3,00–3,81; UJ9-17 klawisze 2,50–3,49.

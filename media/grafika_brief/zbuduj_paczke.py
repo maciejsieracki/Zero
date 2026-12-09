@@ -45,7 +45,6 @@ OPIS = {
     "M02_PSE_SALA_PL_glowny_v6.jpg": "dispatch room main view; shows the grey two-door cabinet (UJ9-16)",
     "M02_PSE_SALA_PL_widok_S_v5.jpg": "dispatch room back wall (duty officer background, UJ9-02); do not show the glass doors",
     "S6-stanowisko_ref_v6.jpg": "Marta's desk, canon from scene 6",
-    "UJ7-02_start_v6.jpg": "accepted scene 6 frame; the card derives the UJ9-03 framing from it",
     "UJ7-11_start_v5.jpg": "accepted scene 6 frame; canon of the room background",
     "S2-H_klatka_3.5s.png": "frame from scene 3: the same grey two-door cabinet, closed (UJ9-16)",
 }
