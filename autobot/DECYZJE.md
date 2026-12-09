@@ -1068,3 +1068,7 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   (b) sprawdzenie, które łapie każdą liczbę wieku (także „at NN”, „NN-year”, gołe liczby przy imionach), i prawdziwy wynik w sek. 13.
   Potem Evaluator i FC (FC r4 robi wykonawca, który nie brał udziału wcześniej). Licznik zachowany, ID bez zmian.
 - ODCZYT ORKIESTRATORA: zasada „bez wieku liczbą” wynika z ECHO-223 tylko dla małej Agi i dziewczynek ze zdjęcia. Dla dorosłych w sc10 stosujemy ją, bo właściciel wybrał A (usunięcie), a nie B. Nie rozszerzam tej zasady na inne sceny bez decyzji.
+
+### NOTA ORKIESTRATORA (2026-12-09) — INSTRUKCJA-sc8-SPOJNOSC r3 (f47e4db): „Plik wyniku” bloków 9/21/25/29
+- Moje zlecenie r3 dopuściło zmianę „Plik wyniku” w briefie, ale noty d7e2f35 i b156d65 tego nie obejmowały. Zapisuję to po fakcie, przed FC, bez antydatowania. Zmiana: bloki 9, 21, 25 i 29 podają przyjęty plik i nazwę eksportu, zgodnie z paczką poprawek 01 §2. Powód: te klatki są przyjęte i mają być tylko wyeksportowane, nie generowane od nowa.
+- Ryzyko zgłoszone przez Evaluatora r3 do rozstrzygnięcia w FC: instrukcja zaczyna się od „B1, B2”, a paczka poprawek 01 każe dla kuchni zamiast B2 brać `M10_mirrored`. Wychodzą dwie bazy kuchni.
