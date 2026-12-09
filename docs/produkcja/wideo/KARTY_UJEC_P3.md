@@ -18,9 +18,9 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 ### A0.6 Kuchnia jak w scenie 7 i gabinet Very ON HOLD (GRAF-sc10-KUCHNIA-ECHO229, 2026-12-09) — NADRZĘDNA
 
-Ta podsekcja jest nadrzędna wobec A0.1–A0.5 i sek. 0–7 tam, gdzie się różnią. Źródła: ECHO-228 (Q43 B), ECHO-229 (Q44 B), ECHO-231 (`autobot/DECYZJE.md`); układ kuchni = karta sceny 7 `docs/produkcja/wideo/KARTY_UJEC_P2.md` sek. 1 „Kuchnia (M10)”. Czasy akcji, okna ust, czasy dźwięków i montaż in–out bez zmian (zgodne ze ścieżką `media/audio_scen/E01/E01_SCENA10_dialog_v3.flac`, sha256 `f865200063d0a6c56f25f3c46b4fd2a95336fc41542997b900703d6124b4b8af`; ocena kart wobec tego audio: `docs/produkcja/wideo/FC_KARTY_ECHO213_sc10_sc12_T5.md`, PASS); zmienia się tylko geografia, strony i to, czym się porusza.
+Ta podsekcja jest nadrzędna wobec A0.1–A0.5 i sek. 0–7 tam, gdzie się różnią. Źródła: ECHO-228 (Q43 B), ECHO-229 (Q44 B), ECHO-231 (`autobot/DECYZJE.md`); układ kuchni = karta sceny 7 `docs/produkcja/wideo/KARTY_UJEC_P2.md` sek. 1 „Kuchnia (M10)”. Czasy akcji, okna ust i montaż in–out bez zmian (zgodne ze ścieżką `media/audio_scen/E01/E01_SCENA10_dialog_v3.flac`, sha256 `f865200063d0a6c56f25f3c46b4fd2a95336fc41542997b900703d6124b4b8af`; ocena kart wobec tego audio: `docs/produkcja/wideo/FC_KARTY_ECHO213_sc10_sc12_T5.md`, PASS); czasy dźwięków bez zmian (efekty z Seedance, ECHO-221); zmienia się tylko geografia, strony i to, czym się porusza.
 
-**1. Decyzje.** P3-D1 → ECHO-228: gabinet Very powstaje jako 4 obrazy wzorcowe BV1–BV4 według tej karty (tylna ściana gładka, bez okna); bloki ujęć gabinetu czekają na akceptację BV1–BV4 przez właściciela. P3-D2 → ECHO-229: kuchnia sc. 10 = kuchnia sc. 7 (obraz M10 odbity lewo-prawo, 3 krzesła, ten sam układ). P3-D11 → wynika z ECHO-229: kuchenka **elektryczna** jak w sc. 7 (płyty grzejne, pokrętła na tylnym panelu); w całej karcie „gaz”, „płomień”, „zapalenie gazu” = „kuchenka włączona/wyłączona”, „kliknięcie pokrętła”. P3-D7 → ECHO-231 (audio, żaden blok obrazu). Pozostałe P3-D3, -D4, -D5, -D6, -D12, -D13, -D14 — nieblokujące, wariant A arkusza `docs/produkcja/DECYZJE_DO_WLASCICIELA_sc9-12.md`, plik z dopiskiem `_DOMYSLNY`, dopóki nie ma wpisu ECHO.
+**1. Decyzje.** P3-D1 → ECHO-228: gabinet Very powstaje jako 4 obrazy wzorcowe BV1–BV4 według tej karty (tylna ściana gładka, bez okna); bloki ujęć gabinetu czekają na akceptację BV1–BV4 przez właściciela. P3-D2 → ECHO-229: kuchnia sc. 10 = kuchnia sc. 7 (obraz M10 odbity lewo-prawo, 3 krzesła, ten sam układ). P3-D11 → wynika z ECHO-229: kuchenka **elektryczna** jak w sc. 7 (płyty grzejne, pokrętła na tylnym panelu); w całej karcie „gaz”, „płomień”, „zapalenie gazu” = „kuchenka włączona/wyłączona”, „kliknięcie pokrętła”. P3-D7 → ECHO-231 (audio, żaden blok obrazu). Pozostałe P3-D3, -D4, -D5, -D6, -D12, -D13, -D14 oraz P3-STR (Q49, strój Very i Agi w kuchni i w gabinecie; wariant A: ten sam strój) i UJ11-36 (Q83, 12 s czy 8 s; wariant A: 12 s) — nieblokujące, bez ECHO, wariant A arkusza `docs/produkcja/DECYZJE_DO_WLASCICIELA_sc9-12.md`, plik z dopiskiem `_DOMYSLNY`, dopóki nie ma wpisu ECHO.
 
 **2. Obraz kuchni — jedna reguła.** Wykonawca sam pobiera `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg`, odbija go raz lewo-prawo i dołącza jako `M10_mirrored.png`; polecenia mówią „already mirrored — use as is”. Innych widoków M10 się nie używa.
 
@@ -799,8 +799,8 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
    okna skrócić do realnej mowy.
 6. **Poprawka skryptu dopasowania** (bez kosztów): `narzedzia/dopasuj_ujecia_do_audio_E01.py` przypisuje E01-P3-023 do
    UJ11-01/02 zamiast UJ11-39 — poprawić i przeliczyć sekcję „## UJ11_blok_p3” (tego pliku nie zmieniałem).
-7. **Decyzje właściciela:** język K14–K25 (SCEN: po norwesku, nagrania po polsku — Q-05); strój Very i Agi w domu i po
-   kilku tygodniach (jedne referencje — opcjonalnie nowe warianty po 0,04 USD); UJ11-36: 12 s czy 8 s.
+7. **Decyzje właściciela:** język K14–K25 — rozstrzygnięte: po polsku (ECHO-231; dawne Q-05); strój Very i Agi w domu i po
+   kilku tygodniach (Q49, bez ECHO; jedne referencje — opcjonalnie nowe warianty po 0,04 USD); UJ11-36: 12 s czy 8 s (Q83, bez ECHO).
 
 Razem obrazy: 13 × ok. 0,04 USD ≈ **0,52 USD**.
 
