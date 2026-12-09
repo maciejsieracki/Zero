@@ -3,16 +3,16 @@
 Evaluator AutoBot, własne polecenia. **Werdykt: PASS-WITH-NOTES.**
 
 ## F1 — zamknięte
-Na `KAROLINA_19_profil_lewo.jpg` twarz jest zwrócona w lewo kadru, a widoczne są lewe ucho i lewa ręka. Bloki 19–20 (prompt i negatywy), karta T−5 (sek. 0–5, 7, w. 272–323), A0.3 pkt 2, brief 3 i 4.3, instrukcja w. 43 oraz analiza w. 116 mówią to samo: kamera z jej lewej, telefon w LEWEJ dłoni przy lewym uchu, potem na lewym udzie. Grep „RIGHT hand / prawa dłoń / prawym uchu” znajduje tylko negatywy i widelec z sc. 12. Ciągłość ręki: w sc. 12 (karta `scena9`, w. 118 i 344) od UJ16-13 telefon jest w lewej dłoni, a widelec w prawej. W T−7 (UJ10-07, brief sc9_T7 blok 19) telefon jest w obu dłoniach, więc sprzeczności nie ma. Scenariusz (L1727–1733) nie określa ręki, czyli akcja się nie zmienia.
+`KAROLINA_19_profil_lewo.jpg`: twarz w lewo kadru, widać lewe ucho i lewą rękę. Bloki 19–20, karta T−5, A0.3 pkt 2, brief 3 i 4.3, instrukcja i analiza są spójne: kamera z jej lewej, telefon w LEWEJ dłoni przy lewym uchu, potem na lewym udzie. „RIGHT hand” zostaje tylko w negatywach. Sc. 12 (UJ16-13): telefon w lewej, widelec w prawej. T−7 (UJ10-07): obie dłonie, bez konfliktu. Scenariusz ręki nie określa, więc akcja bez zmian.
 
 ## PASS
-- N1: S09-003 przy −35 dB ma wdech 0,14–0,24, a mowę 0,55–1,11. W 008_v2 jest wdech do 0,26, a „Co?” trwa 0,37–0,92. Okno 1,50–2,06 jest policzone poprawnie.
-- N3: zdanie jest w analizie, w. 72.
-- N4: moja macierz z dziedziczeniem (8←2, 10←4, 11←5, 3/14←1, 13←12, 17←16) zgadza się z 23 nagłówkami, sek. 6, A0.3, analizą i instrukcją. Bez dopisku jest 5 plików, z `_DOMYSLNY` 18.
-- W05 `_v2`: plik ma 11,39 s, mowa trwa ok. 0,03–11,18, a pauzy przypadają na 5,27–5,80, 8,25/8,31–8,65 i 10,20–10,61. Okna 1,50–6,95 i 1,00–6,38 oraz pauzy w klipie 3,52–3,85 i 5,43–5,79 przeliczyłem z offsetów i się zgadzają. Zapas wynosi 1,05 s i 1,62 s. Blokada jest zdjęta spójnie w karcie, analizie i briefie. Koszt 117 s × 0,0675 = 7,90 USD.
-- Commit Operatora zmienia 5 plików z allowlisty; pozostałe zmiany to commity AUDIO i FC. Dialog i scenariusz bez zmian. W 24 pozytywnych promptach nie ma przeczeń. 6 URL zwraca 200. W plikach nie ma ścieżek /tmp ani /home ani sekretów.
+- N1 (−35 dB): S09-003 ma wdech 0,14–0,24, a mowę 0,55–1,11. W 008_v2 „Co?” trwa 0,37–0,92, okno 1,50–2,06 jest poprawne.
+- N3: zdanie jest w analizie (w. 72).
+- N4: moja macierz z dziedziczeniem (8←2, 10←4, 11←5, 3/14←1, 13←12) zgadza się z 23 nagłówkami i wszystkimi miejscami. Plików bez dopisku jest 5, z `_DOMYSLNY` 18.
+- W05 `_v2`: plik ma 11,39 s, mowa trwa 0,03–11,18, pauzy 5,27–5,80, 8,3–8,65 i 10,2–10,6. Okna 1,50–6,95 i 1,00–6,38 przeliczone z offsetów się zgadzają. Zapas 1,05 i 1,62 s. Blokada zdjęta spójnie. Koszt 7,90 USD.
+- Commit Operatora zmienia 5 plików z allowlisty. Dialog bez zmian. W pozytywnych promptach nie ma przeczeń. 6 URL zwraca 200. Brak /tmp, /home i sekretów.
 
 ## Uwagi
-- N5: karta T−5, w. 168: „Audio 1 = `E01-W05-001.mp3`” wskazuje stary plik bez odsyłacza do A0.3 pkt 8. Trzeba wpisać `_v2`.
-- N6 (N2): sformułowanie o V-42 jest węższe niż sama reguła („kanon lokacji”). Furtki nie otwiera, bo dotyczy tylko M16, ale lepiej cytować kanon lokacji.
-- N7 (stan sprzed rundy): S09-003 przy −40 dB kończy się na 1,19, a nie na 1,10. Według zasady późniejszych końców okno to 1,50–2,15.
+- N5: karta T−5, w. 168: „Audio 1 = `E01-W05-001.mp3`” wskazuje stary plik. Trzeba wpisać `_v2`.
+- N6: zapis o V-42 jest węższy niż reguła („kanon lokacji”). Furtki nie otwiera, bo dotyczy tylko M16.
+- N7 (sprzed rundy): S09-003 przy −40 dB kończy się na 1,19. Według zasady późniejszych końców okno to 1,50–2,15.
