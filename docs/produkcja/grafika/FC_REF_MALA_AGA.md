@@ -33,4 +33,4 @@ Licznik rund jest wyczerpany (3/3), więc temat wymaga eskalacji do właściciel
 3. **Uwagi r4 nie stwarzają ryzyka wysłania za wcześnie.** Wysyłkę blokują BG-06 ☐ i zdanie „not sent before that”. „Check” w §4.1/L5 i „acceptance” w §4.0 to kosmetyka: oba słowa oznaczają, że B–D powstają dopiero po ocenie A przez właściciela. Koszt API to obowiązek procesu z ECHO-234/ECHO-220, a nie treść zlecenia. Warunek przed pierwszym generowaniem: podać właścicielowi koszt.
 4. Licznik rund: 4 (3 + 1 za zgodą ECHO-235).
 
-Ta FC wraz z oceną r4 wypełnia BG-06. Operator zaznacza BG-06 przed wysłaniem.
+FC i ocena r4 wypełniają BG-06. Operator zaznacza BG-06 przed wysłaniem.
