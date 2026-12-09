@@ -57,9 +57,9 @@ Use them for room layout, furniture, doors, windows and light. The brief's maps 
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/blokP1/klatki/UJ3-01_start_v3.jpg (accepted frame from scene 5: the correct look of the corridor doors — frosted glass pane, hinges left, lever handle right; the person in it is Vera at 24: do not copy her)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M04_UW_GABINET_DABROWSKIEGO_glowny.jpg (Marek's office seen from the door)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M04_UW_GABINET_DABROWSKIEGO_widok_N.jpg (office window wall)
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/blokP1/klatki/UJ3-10_start.jpg (accepted frame from scene 5: the same office; the people in it are 40 years younger: do not copy them)
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/blokP1/klatki/UJ3-10_start.jpg (accepted frame from scene 5: the same office; the people in it are 25 years younger (scene 5 → scene 10 = 25 years): do not copy them)
 
-**Kitchen (base blocks K1–K3, shot blocks 5–26) — WAIT for the owner's word that decision P3-D2 is made:**
+**Kitchen (base blocks K1–K3, shot blocks 5–26) — WAIT for the owner's word that decision P3-D2 is made.** The stove is ELECTRIC (round hotplates, as in the main kitchen image; decision P3-D11, default variant): the east view shows gas burners — replace them, never draw a flame.
 
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_widok_E.jpg (evening wide shots; base of K1)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_widok_N.jpg (window wall; base of K2)
@@ -71,12 +71,45 @@ The child's high chair in all kitchen images must NOT appear (Aga is 19).
 
 **Vera's office (base blocks BV1–BV4, shot blocks 27–45) — BLOCKED (BLOKADA):** there is no reference image of this room in the repository (decision P3-D1). Do NOT generate BV1–BV4 or blocks 27–45, and do NOT invent the room, until the owner writes that P3-D1 is decided.
 
-## Step 5. Order of work
+## Step 5. Open decisions, which blocks they touch, and the order of work
+
+Every block header in the brief lists ALL the open decisions its prompt depends on ("Decyzje: ..."). The full list (brief section 6):
+
+| Decision | What it is | Default variant written in the prompts | What you do while it is open |
+|---|---|---|---|
+| P3-D1 | a reference image for Vera's office (none exists) | — | **BLOKADA: do not generate** |
+| P3-D2 | kitchen continuity with scene 7 (mirror, number of chairs) | the scene-10 card: not mirrored, 4 chairs | **wait for the owner's word** |
+| P3-D3 | which corridor door is Marek's office | the second door on the right | default variant, file `_DOMYSLNY` |
+| P3-D4 | Marek's office unchanged after 25 years | unchanged | default variant, file `_DOMYSLNY` |
+| P3-D5 | Vera's hair colour at 49 | as in `VERA_P3_49_*` | default variant, file `_DOMYSLNY` |
+| P3-D6 | Marek's clothes at 55 | as in `DABROWSKI_P3_55_*` (navy V-neck sweater) | default variant, file `_DOMYSLNY` |
+| P3-D7 | language of the office dialogue | audio only, no image block | — |
+| P3-D11 | gas or electric stove | **electric** (as in the scene 7–8 kitchen); no flame anywhere | default variant, file `_DOMYSLNY` |
+| P3-D12 | number of frames on the wall of Vera's office | UJ11-26: 3 frames; from UJ11-28: 1 frame + 2 lighter rectangles | default variant, file `_DOMYSLNY` |
+| P3-D13 | where the dish towel lies after the pot is carried | folded on the table next to the pot | default variant, file `_DOMYSLNY` |
+| P3-D14 | UJ11-27: how the photograph is "turned away" | camera along the wall, only edge and back of the frame | default variant, file `_DOMYSLNY` |
+
+P3-D8, P3-D9 and P3-D10 are not used (a gap in the numbering).
+
+**Block × decision matrix** (the same in the brief, the shot cards and the readiness analysis):
+
+| Blocks | Decisions |
+|---|---|
+| K1–K3 | P3-D2, P3-D11 |
+| BV1–BV4 | P3-D1, P3-D12 |
+| 1, 3, 4 | P3-D3, P3-D5 |
+| 2 | P3-D4, P3-D6 |
+| 5–26 | P3-D2, P3-D11; also P3-D5: 5, 6, 7, 9, 11, 13, 15, 16, 17, 18, 20, 23, 24; P3-D6: 17, 19, 21, 22, 25; P3-D13: 9, 16 |
+| 27–45 | P3-D1, P3-D12; also P3-D5: 27, 28, 31, 33, 35, 36, 38, 40, 41, 43, 44, 45; P3-D14: 28 |
+
+No block is free of open decisions. **Rule:** without a decision, generate the default variant described in the block and add `_DOMYSLNY` to the file name before `.png` (for example `E01_SC10_UJ11-01_start_DOMYSLNY.png`). Exceptions: P3-D1 = never generate; P3-D2 = wait.
+
+Order of work:
 
 1. STYL frames (step 1), brief sections 1–7 (step 2), characters (step 3).
-2. Section 5, **blocks 1–4** in order (corridor, door gap). For each block: download every repository path in its „Dołącz” field (prefix rule), use the prompt and the negative prompt exactly as written.
-3. Only after the owner writes that **P3-D2** is decided: **K1, K2, K3**, then **blocks 5–26**. Results of K1–K3 (`E01_SC10_BAZA_*.png`) are images YOU make; later blocks attach them as „wynik bloku …”: use your own earlier result, not a repository file.
-4. Only after the owner writes that **P3-D1** is decided: **BV1–BV4**, then **blocks 27–45**.
+2. Section 5, **blocks 1–4** in order (corridor, door gap), default variant, files `_DOMYSLNY`. For each block: download every repository path in its „Dołącz” field (prefix rule), use the prompt and the negative prompt exactly as written.
+3. Only after the owner writes that **P3-D2** is decided: **K1, K2, K3**, then **blocks 5–26** (other open decisions: default variant, `_DOMYSLNY`). Results of K1–K3 (`E01_SC10_BAZA_*.png`) are images YOU make; later blocks attach them as „wynik bloku …”: use your own earlier result, not a repository file.
+4. Only after the owner writes that **P3-D1** is decided: **BV1–BV4**, then **blocks 27–45** (other open decisions: default variant, `_DOMYSLNY`).
 5. Blocks marked TRYB KLATEK (start + koniec) — blocks 9 (UJ11-08b) and 36 (UJ11-35): start frame and end frame as two separate images, each in its own message.
 
 ## Step 6. Rules for every image (they override everything else)
@@ -98,7 +131,7 @@ It was written for scenes 7–8; for scene 10 use its procedure and checklist A�
 ## Step 8. What to return after each image
 
 - Exactly **one image per message**, PNG.
-- Under the image: the file name from the block's „Plik wyniku” line (pattern `E01_SC10_UJ11-03_start.png`, `E01_SC10_UJ11-08b_koniec.png`), one line on anything that differs from the prompt, and the verification result.
+- Under the image: the file name from the block's „Plik wyniku” line (pattern `E01_SC10_UJ11-03_start.png`, `E01_SC10_UJ11-08b_koniec.png`; while a decision of the block is open: `E01_SC10_UJ11-03_start_DOMYSLNY.png`, see step 5), one line on anything that differs from the prompt, and the verification result.
 - Then **wait for the word "dalej"** before the next block. If the owner writes what to fix, change only that.
 - The owner uploads the finished images and their verification reports to `media/grafika_wyniki/E01_sc10/` (same pattern as `media/grafika_wyniki/E01_sc7_sc8/`).
 - Remarks from the video team about frames go to ONE shared register, one entry per problem: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md (page: https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md). Do not create a second file.
@@ -116,6 +149,6 @@ Stop. Write the exact path or URL that failed and the error you got, then wait f
 - checklists the finished images are checked against: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/CHECKLISTY_KONTROLI_E01.md
 - character style spec R01: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/referencje/R01_postacie_E01_anime_spec.md
 - location style spec R02: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/docs/produkcja/referencje/R02_miejsca_E01_sc1-10_anime_spec.md
-- finished scene 5 (the same corridor and office 40 years earlier; style and door continuity only): https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4
+- finished scene 5 (the same corridor and office 25 years earlier; style and door continuity only): https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4
 
 **Not a pattern:** any folder named `odrzucone/`, older versions of files, and every reference of another age listed in step 3.

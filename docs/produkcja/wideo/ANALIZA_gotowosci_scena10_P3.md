@@ -33,9 +33,11 @@ i Dąbrowskiego z P1 (30) — pole `reference_ids` w `.meta.json` — więc toż
 sceny** (R01 6.7.2: „19 l. (Blok P3)”). Decyzja D2 (wiek małej Agi w scenie 7) tej sceny nie blokuje: przy 4–5 latach w scenie 7
 (29 lat temu) Aga ma tu 18–19 lat, zgodnie ze scenariuszem; gdyby D2 przyjęła 6–7 lat, wyszłoby 20–21 — wtedy do sprawdzenia.
 
-**Wniosek:** gotowe do klatek od razu — **bloki 1–4** (UJ11-01…04: korytarz, szpara). **Kuchnia** (UJ11-05…25, 22 ujęcia) —
-prompty gotowe, czekają na decyzję P3-D2 (ciągłość kuchni ze sceną 7). **Gabinet Very** (UJ11-26…44, 19 ujęć) — **BLOKADA**:
-brak referencji lokacji (P3-D1).
+**Wniosek (runda 2, z macierzy blok × decyzja w sek. 8):** żaden blok nie jest wolny od decyzji. **Bloki 1–4** (UJ11-01…04:
+korytarz, szpara) zależą od P3-D3, P3-D4, P3-D5, P3-D6 — bez decyzji czat robi wariant domyślny i oznacza plik `_DOMYSLNY`.
+**Kuchnia** (K1–K3, UJ11-05…25, 22 ujęcia) — prompty gotowe, czekają na decyzję P3-D2 (ciągłość kuchni ze sceną 7); zależą też
+od P3-D11 (wszystkie), P3-D5, P3-D6, P3-D13. **Gabinet Very** (BV1–BV4, UJ11-26…44, 19 ujęć) — **BLOKADA**: brak referencji
+lokacji (P3-D1); zależą też od P3-D12 (wszystkie), P3-D5, P3-D14.
 
 ## 3. Zgodność karty z rejestrem błędów i checklistami — znalezione i poprawione
 
@@ -48,7 +50,7 @@ brak referencji lokacji (P3-D1).
 | Z5 | brak zapisu stanu ust na klatkach | ryzyko otwartych ust (UJ11-02 szept, UJ11-21) | usta zamknięte na każdej klatce | B-113, K-17 |
 | Z6 | rekwizyty bez liczb (ścierka, podstawka, ramki „kilka”) | ECHO-182 | liczby wprost; ramki — P3-D12; ścierka po UJ11-08b — P3-D13 | ECHO-182; K-25 |
 | Z7 | lodówka na `widok_W` na ścianie W | łamie mapę sek. 1 | w ujęciach nocnych od wschodu lodówki nie ma w kadrze | G-09, G-14 |
-| Z8 | kuchnia sc. 7 (brief: lustro, 3 krzesła, kuchenka elektryczna) vs sc. 10 (karta: bez lustra, 4 krzesła, gaz) | ta sama kuchnia w dwóch scenach | do decyzji P3-D2 i P3-D11 | brief sc. 7–8 D5; G-09 |
+| Z8 | kuchnia sc. 7 (brief: lustro, 3 krzesła, kuchenka elektryczna) vs sc. 10 (karta: bez lustra, 4 krzesła, gaz) | ta sama kuchnia w dwóch scenach | do decyzji P3-D2 i P3-D11 (runda 2: domyślnie kuchenka elektryczna jak w sc. 7–8) | brief sc. 7–8 D5; G-09 |
 | Z9 | okna ust z sek. 4 (16 z 25 rozbieżności > 40 ms) i stare pliki Q25 | ECHO-180 | tabela A0.3 z pomiaru plików, w tym `_v2` | `AUDYT_czasow_dialogow_E01.md` sek. 4; B-197, B-199 |
 | Z10 | ukłony | ECHO-190 | „no head bow” przy wejściach/wyjściach (UJ11-05, -23, -28, -35, -42) | B-193, KK-01; ocena sc. 7–8 r1 U2 |
 | Z11 | referencje innego wieku | ryzyko zmiany twarzy | lista zakazanych referencji w A0.4 pkt 7 i w briefie sek. 3 | ECHO-155; ocena sc. 7–8 r2 N1 |
@@ -61,51 +63,51 @@ Tryb: **S** — jedna klatka startowa; **K** — klatka startowa i końcowa (obi
 
 | Ujęcie | Treść | Tryb | Klip [s] | Kwestia | Osoby | Gotowe do klatek? |
 |---|---|---|---|---|---|---|
-| UJ11-01 | korytarz, Vera idzie z teczką | S | 5 | — | 1 | tak (P3-D3 domyślnie) |
-| UJ11-02 | przez szparę: Marek i doktorantka | S | 5 | — | 2 | tak (P3-D4 domyślnie) |
-| UJ11-03 | twarz Very | S | 5 | — | 1 | tak |
-| UJ11-04 | Vera idzie dalej | S | 4 | — | 1 | tak |
-| UJ11-05 | Aga wraca (wieczór) | S | 6 | — | 1 | po P3-D2 |
-| UJ11-06 | „Mamo, jest coś do jedzenia?…” | S | 7 | P3-001 | 2 | po P3-D2 |
-| UJ11-07 | „Zupa w garnku. Podgrzej.” | S | 7 | P3-002 | 1 | po P3-D2 |
-| UJ11-08a | Aga podgrzewa zupę | S | 6 | — | 1 | po P3-D2 |
-| UJ11-08b | przenosi garnek, siada | K | 7 | — | 2 | po P3-D2 |
-| UJ11-09 | „Wszystko dobrze?” | S | 4 | P3-003_v2 | 1 | po P3-D2 |
-| UJ11-10 | „Tak.” | S | 5 | P3-004_v2 | 1 | po P3-D2 |
-| UJ11-11 | „Tata dzwonił…” | S | 7 | P3-005 | 1 | po P3-D2 |
-| UJ11-12 | „Idź, jeśli chcesz.” | S | 6 | P3-006 | 1 | po P3-D2 |
-| UJ11-13 | „Mamo.” | S | 5 | P3-007 | 1 | po P3-D2 |
-| UJ11-14 | „Aga. Zjedz zupę.” | S | 5 | P3-008 | 1 | po P3-D2 |
-| UJ11-15 | Aga je, Vera nie pije | S | 6 | — | 2 | po P3-D2 |
-| UJ11-16 | kuchnia nocą, cisza | S | 4 | — | 2 | po P3-D2 |
-| UJ11-17 | „Wiem o Kaśce.” | S | 5 | P3-009 | 1 | po P3-D2 |
-| UJ11-18 | „Vera —” | S | 7 | P3-010 | 1 | po P3-D2 |
-| UJ11-19 | „Nie chcę wyjaśnień…” | S | 8 | P3-011 | 1 | po P3-D2 |
-| UJ11-20 | Marek odwraca się | S | 4 | — | 1 | po P3-D2 |
-| UJ11-21 | „Nie wiem.” | S | 7 | P3-012 | 1 | po P3-D2 |
-| UJ11-22 | Vera kiwa głową | S | 4 | — | 1 | po P3-D2 |
-| UJ11-23 | „To ja wiem.”, wychodzi | S | 7 | P3-013 | 1 | po P3-D2 |
-| UJ11-24 | Marek przy zlewie | S | 4 | — | 1 | po P3-D2 |
-| UJ11-25 | Warszawa za oknem | S | 4 | — | 0 | po P3-D2 |
-| UJ11-26 | gabinet Very, pakowanie | S | 5 | — | 1 | **BLOKADA P3-D1** |
-| UJ11-27 | dłonie: zdjęcie do pudła | S | 4 | — | 1 (dłonie) | **BLOKADA P3-D1** |
-| UJ11-28 | Aga w drzwiach | S | 4 | — | 1 | **BLOKADA P3-D1** |
-| UJ11-29 | „Naprawdę wyjeżdżasz.” | S | 6 | P3-014 | 1 | **BLOKADA P3-D1** |
-| UJ11-30 | „Tak.” | S | 5 | P3-015 **brak** | 1 | **BLOKADA P3-D1** |
-| UJ11-31 | „Do Norwegii.” | S | 5 | P3-016 | 1 | **BLOKADA P3-D1** |
-| UJ11-32 | „Jest projekt w Oslo…” | S | 7 | P3-017 | 1 | **BLOKADA P3-D1** |
-| UJ11-33 | „To nie dlatego.” | S | 5 | P3-018 | 1 | **BLOKADA P3-D1** |
-| UJ11-34 | „Nie tylko dlatego.” | S | 5 | P3-019 | 1 | **BLOKADA P3-D1** |
-| UJ11-35 | Aga podchodzi i siada | K | 6 | — | 2 | **BLOKADA P3-D1** |
-| UJ11-36 | „Nie musisz uciekać…” | S | 12 | P3-020 | 1 | **BLOKADA P3-D1** |
-| UJ11-37 | „Aga.” | S | 5 | P3-021 | 1 | **BLOKADA P3-D1** |
-| UJ11-38 | „Co?” | S | 5 | P3-022 **brak** | 1 | **BLOKADA P3-D1** |
-| UJ11-39 | „Muszę wyjechać…” | S | 10 | P3-023 | 1 | **BLOKADA P3-D1** |
-| UJ11-40 | Aga patrzy na matkę | S | 4 | — | 2 | **BLOKADA P3-D1** |
-| UJ11-41 | „Wrócisz?” | S | 6 | P3-024 | 1 | **BLOKADA P3-D1** |
-| UJ11-42 | „Zadzwonię, kiedy dojadę.” | S | 7 | P3-025 | 1 | **BLOKADA P3-D1** |
-| UJ11-43 | cisza | S | 4 | — | 2 | **BLOKADA P3-D1** |
-| UJ11-44 | Vera pakuje, Aga patrzy | S | 6 | — | 2 | **BLOKADA P3-D1** |
+| UJ11-01 | korytarz, Vera idzie z teczką | S | 5 | — | 1 | wariant domyślny, plik `_DOMYSLNY` (decyzje: P3-D3, P3-D5) |
+| UJ11-02 | przez szparę: Marek i doktorantka | S | 5 | — | 2 | wariant domyślny, plik `_DOMYSLNY` (decyzje: P3-D4, P3-D6) |
+| UJ11-03 | twarz Very | S | 5 | — | 1 | wariant domyślny, plik `_DOMYSLNY` (decyzje: P3-D3, P3-D5) |
+| UJ11-04 | Vera idzie dalej | S | 4 | — | 1 | wariant domyślny, plik `_DOMYSLNY` (decyzje: P3-D3, P3-D5) |
+| UJ11-05 | Aga wraca (wieczór) | S | 6 | — | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
+| UJ11-06 | „Mamo, jest coś do jedzenia?…” | S | 7 | P3-001 | 2 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
+| UJ11-07 | „Zupa w garnku. Podgrzej.” | S | 7 | P3-002 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
+| UJ11-08a | Aga podgrzewa zupę | S | 6 | — | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D11) |
+| UJ11-08b | przenosi garnek, siada | K | 7 | — | 2 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11, P3-D13) |
+| UJ11-09 | „Wszystko dobrze?” | S | 4 | P3-003_v2 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D11) |
+| UJ11-10 | „Tak.” | S | 5 | P3-004_v2 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
+| UJ11-11 | „Tata dzwonił…” | S | 7 | P3-005 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D11) |
+| UJ11-12 | „Idź, jeśli chcesz.” | S | 6 | P3-006 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
+| UJ11-13 | „Mamo.” | S | 5 | P3-007 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D11) |
+| UJ11-14 | „Aga. Zjedz zupę.” | S | 5 | P3-008 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
+| UJ11-15 | Aga je, Vera nie pije | S | 6 | — | 2 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11, P3-D13) |
+| UJ11-16 | kuchnia nocą, cisza | S | 4 | — | 2 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D6, P3-D11) |
+| UJ11-17 | „Wiem o Kaśce.” | S | 5 | P3-009 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
+| UJ11-18 | „Vera —” | S | 7 | P3-010 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D6, P3-D11) |
+| UJ11-19 | „Nie chcę wyjaśnień…” | S | 8 | P3-011 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
+| UJ11-20 | Marek odwraca się | S | 4 | — | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D6, P3-D11) |
+| UJ11-21 | „Nie wiem.” | S | 7 | P3-012 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D6, P3-D11) |
+| UJ11-22 | Vera kiwa głową | S | 4 | — | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
+| UJ11-23 | „To ja wiem.”, wychodzi | S | 7 | P3-013 | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D5, P3-D11) |
+| UJ11-24 | Marek przy zlewie | S | 4 | — | 1 | czeka na P3-D2 (decyzje: P3-D2, P3-D6, P3-D11) |
+| UJ11-25 | Warszawa za oknem | S | 4 | — | 0 | czeka na P3-D2 (decyzje: P3-D2, P3-D11) |
+| UJ11-26 | gabinet Very, pakowanie | S | 5 | — | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
+| UJ11-27 | dłonie: zdjęcie do pudła | S | 4 | — | 1 (dłonie) | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12, P3-D14) |
+| UJ11-28 | Aga w drzwiach | S | 4 | — | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D12) |
+| UJ11-29 | „Naprawdę wyjeżdżasz.” | S | 6 | P3-014 | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D12) |
+| UJ11-30 | „Tak.” | S | 5 | P3-015 **brak** | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
+| UJ11-31 | „Do Norwegii.” | S | 5 | P3-016 | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D12) |
+| UJ11-32 | „Jest projekt w Oslo…” | S | 7 | P3-017 | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
+| UJ11-33 | „To nie dlatego.” | S | 5 | P3-018 | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D12) |
+| UJ11-34 | „Nie tylko dlatego.” | S | 5 | P3-019 | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
+| UJ11-35 | Aga podchodzi i siada | K | 6 | — | 2 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
+| UJ11-36 | „Nie musisz uciekać…” | S | 12 | P3-020 | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D12) |
+| UJ11-37 | „Aga.” | S | 5 | P3-021 | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
+| UJ11-38 | „Co?” | S | 5 | P3-022 **brak** | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D12) |
+| UJ11-39 | „Muszę wyjechać…” | S | 10 | P3-023 | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
+| UJ11-40 | Aga patrzy na matkę | S | 4 | — | 2 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
+| UJ11-41 | „Wrócisz?” | S | 6 | P3-024 | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D12) |
+| UJ11-42 | „Zadzwonię, kiedy dojadę.” | S | 7 | P3-025 | 1 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
+| UJ11-43 | cisza | S | 4 | — | 2 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
+| UJ11-44 | Vera pakuje, Aga patrzy | S | 6 | — | 2 | **BLOKADA P3-D1** (decyzje: P3-D1, P3-D5, P3-D12) |
 
 Liczba ujęć: 45 (identyczna z kartą sek. 4 i 6). Liczba promptów klatek startowych w briefie: 45; końcowych: 2.
 
@@ -170,7 +172,20 @@ znak, analiza sc. 7 sek. 9), po decyzji Q-05.
 
 ## 8. Decyzje do właściciela („DO DECYZJI”, z wariantem domyślnym)
 
-Te same numery, treść i listy ujęć co w briefie (sek. 6) i karcie (A0.4).
+Te same numery, warianty domyślne i ta sama macierz co w briefie (nagłówki bloków, sek. 6), karcie (A0.4 pkt 10) i instrukcji
+czatu (krok 5). **P3-D8…P3-D10 są nieużywane** (luka w numeracji); numery P3-D… są niezależne od D… briefu sc. 7–8. Bez decyzji:
+P3-D1 — nie generować; P3-D2 — czekać; pozostałe — wariant domyślny, plik `_DOMYSLNY`.
+
+**Macierz blok × decyzja (z treści promptów briefu):**
+
+| Bloki briefu (ujęcia) | Decyzje |
+|---|---|
+| K1–K3 | P3-D2, P3-D11 |
+| BV1–BV4 | P3-D1, P3-D12 |
+| 1, 3, 4 (UJ11-01, -03, -04) | P3-D3, P3-D5 |
+| 2 (UJ11-02) | P3-D4, P3-D6 |
+| 5–26 (UJ11-05…25) | P3-D2, P3-D11; dodatkowo P3-D5: 5, 6, 7, 9, 11, 13, 15, 16, 17, 18, 20, 23, 24; P3-D6: 17, 19, 21, 22, 25; P3-D13: 9, 16 |
+| 27–45 (UJ11-26…44) | P3-D1, P3-D12; dodatkowo P3-D5: 27, 28, 31, 33, 35, 36, 38, 40, 41, 43, 44, 45; P3-D14: 28 |
 
 1. **P3-D1 — gabinet Very:** zgoda na wygenerowanie referencji lokacji BV1–BV4 wg układu karty (tylna ściana bez okna —
    propozycja). Domyślnie: BLOKADA UJ11-26…44.
@@ -181,8 +196,8 @@ Te same numery, treść i listy ujęć co w briefie (sek. 6) i karcie (A0.4).
 5. **P3-D5 — włosy Very w P3** (RZ-10): domyślnie jak referencja.
 6. **P3-D6 — strój Dąbrowskiego w P3** (RZ-09): domyślnie jak referencja.
 7. **P3-D7 — język gabinetu (Q-05):** wpływa tylko na audio (P3-014…025) i nagranie P3-015, P3-022.
-8. **P3-D11 — kuchenka:** domyślnie gaz (karta P3).
-9. **P3-D12 — ramki na ścianie:** domyślnie 2 + 2 prostokąty, potem 1 + 3.
+8. **P3-D11 — kuchenka:** domyślnie **elektryczna** (ciągłość z briefem sc. 7–8 sek. 4.2 i M10 `glowny`; karta P3 sek. 4 zakładała gaz).
+9. **P3-D12 — ramki na ścianie:** domyślnie UJ11-26: 3 ramki, bez pustych miejsc; UJ11-27 zdejmuje jedną; od UJ11-28: 1 ramka + 2 jaśniejsze prostokąty (karta sek. 3, plan UJ11 PK8, A05 SL-UW-04).
 10. **P3-D13 — ścierka po UJ11-08b:** domyślnie na stole obok garnka.
 11. **P3-D14 — UJ11-27 zdjęcie „tyłem”:** domyślnie kamera z boku wzdłuż ściany.
 12. (Informacyjnie) UJ11-36: 12 s czy 8 s (karta sek. 4) — bez wpływu na klatkę.

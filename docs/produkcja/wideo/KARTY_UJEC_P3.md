@@ -7,7 +7,7 @@ Podstawa: plan `docs/produkcja/ujecia/UJ11_blok_p3.md` (sek. 2, 3A–3C, 3.4, 5,
 okna ust i długości z realnego audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md` (sekcja „## UJ11_blok_p3”),
 mowa netto `docs/produkcja/audio/E01_czasy_realne.json` (E01-P3-001…025), rejestr błędów
 `INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (§0, §3, §9, §11, §12, §14 i dodatki po scenie 02), wzór
-`KARTY_UJEC_P1.md`. Referencje obejrzane na planszach `/tmp/claude-0/plansze/UJ11_blok_p3_*.jpg` (M03, M04, M10, VERA_P3_49,
+`KARTY_UJEC_P1.md`. Referencje obejrzane na planszach roboczych (pliki tymczasowe poza repozytorium; M03, M04, M10, VERA_P3_49,
 AGA_P3_19, DABROWSKI_P3_55, DOKTORANTKA_P3_27). Ten plik niczego nie generuje i nic nie kosztuje.
 
 ## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
@@ -97,7 +97,7 @@ Ta podsekcja jest nadrzędna wobec sek. 0–7 tam, gdzie się różnią. Treść
 **4. Kuchnia M10 — warunki dla klatek:**
    - krzesełko dziecięce usunięte ze wszystkich obrazów (Aga ma 19 lat) — jak sek. 1 i 5;
    - **dokładnie 4 krzesła** przy okrągłym stole (sek. 1) — ale scena 7 tej samej kuchni ma 3 krzesła i obraz bazowy M10 odbity w lustrze (brief sc. 7–8, decyzja D5) — **DO DECYZJI P3-D2** (ciągłość kuchni sc. 7 → sc. 10); domyślnie geometria i liczby tej karty;
-   - kuchenka: sek. 4 UJ11-08a zakłada gaz (niebieski płomień), brief sc. 7 opisuje kuchenkę elektryczną z referencji `glowny` — **DO DECYZJI P3-D11**; domyślnie gaz (jak ta karta, `widok_E`);
+   - kuchenka: sek. 4 UJ11-08a zakłada gaz (niebieski płomień), `widok_E` ma palniki gazowe, a brief sc. 7–8 (sek. 4.2, z referencji `glowny` z płytami grzejnymi) opisuje kuchenkę elektryczną — **DO DECYZJI P3-D11**; domyślnie **elektryczna** (ciągłość z zaakceptowanym opisem tej samej kuchni w sc. 7–8); przy wariancie domyślnym „gaz włączony / wyłączony” i „płomień” w sek. 4 i 5 czytać jako „kuchenka włączona / wyłączona, bez płomienia” (pokrętło jak w sek. 4); kuchenka jest w opisie miejsca każdego promptu kuchni, więc P3-D11 obejmuje wszystkie ujęcia kuchni (UJ11-05…25) i obrazy bazowe K1–K3 [zmiana w rundzie 2: wcześniej domyślnie gaz];
    - w ujęciach nocnych od wschodu (`widok_W`) lodówki NIE ma w kadrze (wg mapy sek. 1 stoi na ścianie E, za kamerą) — `widok_W` pokazuje ją na ścianie W, co łamie mapę [G-09, G-14];
    - wieczór: jedyna droga Agi = otwarte przejście bez skrzydła w ścianie S, przy PRAWEJ krawędzi kadru `widok_E`; drewniane drzwi kuchni w tej samej ścianie dalej od kamery, ZAMKNIĘTE.
 
@@ -105,7 +105,7 @@ Ta podsekcja jest nadrzędna wobec sek. 0–7 tam, gdzie się różnią. Treść
    - korytarz: dokładnie 1 ciemna skórzana teczka (Vera, LEWA ręka);
    - gabinet Marka: dokładnie 1 kartka papieru na biurku przed nimi, na którą oboje patrzą (sek. 4 UJ11-02: „patrzą na papier”); reszta biurka (lampka, segregatory, stosy papierów) jak na referencji M04, nieczytelna;
    - kuchnia wieczorem: 1 biały kubek herbaty (Vera, obie dłonie), 1 garnek z zupą, 1 chochla (w garnku), 1 głęboki talerz i 1 łyżka (miejsce Agi), 1 drewniana podstawka (środek stołu), 1 ścierka (na blacie przy kuchence, do UJ11-08b), 1 ciemny plecak (od UJ11-05 na podłodze przy przejściu); stół nocą PUSTY;
-   - gabinet Very: 1 pudło A (otwarte, lewy koniec biurka), 1 pudło B (zaklejone) i 1 walizka (zamknięta, stojąca) pod lewą ścianą, 1 drewniane krzesło przy prawym końcu biurka; liczba ramek na ścianie — **DO DECYZJI P3-D12** (karta: „kilka”; ECHO-182 wymaga liczby; propozycja: dokładnie 3 w UJ11-26, 2 po UJ11-27).
+   - gabinet Very: 1 pudło A (otwarte, lewy koniec biurka), 1 pudło B (zaklejone) i 1 walizka (zamknięta, stojąca) pod lewą ścianą, 1 drewniane krzesło przy prawym końcu biurka; liczba ramek na ścianie — **DO DECYZJI P3-D12** (karta: „kilka”; ECHO-182 wymaga liczby); wariant domyślny, ten sam w briefie i analizie: UJ11-26 („przed”) dokładnie 3 ramki, bez pustych miejsc; UJ11-27 dłonie zdejmują jedną; od UJ11-28 („w trakcie”) 1 ramka + 2 jaśniejsze prostokąty („ściana prawie pusta”). Źródła: sek. 3 tej karty (tabela ciągłości), plan `docs/produkcja/ujecia/UJ11_blok_p3.md` PK8 („photographs still on the wall” przed pakowaniem), A05 SL-UW-04 („puste miejsca po zdjęciach”); briefy sc. 7–8 tego pokoju nie opisują [ujednolicone w rundzie 2].
 
 **6. Zakazy w każdym poleceniu** (B-045, B-152, B-193; K-13, KK-01): brak tekstu, liter, cyfr, logo (grzbiety książek, kartki, szyldy za oknem — nieczytelne); nikt się nie kłania — przy wejściu, wyjściu i pożegnaniu w negative także „head bow” (UJ11-05, -23, -28, -35, -42); kiwnięcie głową Very w UJ11-22 jest w scenariuszu i jest dozwolone; nikt nie patrzy w kamerę; bez łez (UJ11-03, -17, -39, -42 — scenariusz: „bez dramatyzmu”).
 
@@ -115,7 +115,18 @@ Ta podsekcja jest nadrzędna wobec sek. 0–7 tam, gdzie się różnią. Treść
 
 **9. Tryb klatek (start + koniec):** tylko UJ11-08b i UJ11-35 (sek. 4). Pozostałe 43 ujęcia — jedna klatka startowa. Liczba ujęć w karcie: **45** (UJ11-01…44, UJ11-08 podzielone na 08a i 08b).
 
-**10. Decyzje otwarte (lista wspólna):** P3-D1 gabinet Very (UJ11-26…44, BLOKADA), P3-D2 ciągłość kuchni sc. 7→10 (UJ11-05…25), P3-D3 które drzwi (UJ11-01, -04), P3-D4 gabinet Marka bez zmian (UJ11-02), P3-D5 włosy Very (wszystkie z Verą), P3-D6 strój Dąbrowskiego (UJ11-02, -16, -18, -20, -21, -24), P3-D7 język gabinetu (tylko audio UJ11-29…42), P3-D11 kuchenka gaz/elektryczna (UJ11-05, -06, -08a, -08b, -15), P3-D12 liczba ramek (gabinet Very), P3-D13 ścierka po UJ11-08b (UJ11-08b koniec, -15), P3-D14 UJ11-27 zdjęcie „tyłem do kamery” (interpretacja: kamera z boku wzdłuż ściany). Te same numery, warianty domyślne i listy ujęć: brief sek. 6, analiza sek. 8.
+**10. Decyzje otwarte (lista wspólna) i macierz blok × decyzja** [runda 2; macierz z treści promptów briefu — ta sama w nagłówkach bloków i sek. 6 briefu, w analizie sek. 8 i w instrukcji czatu krok 5]. Decyzje: P3-D1 gabinet Very (BLOKADA — nie generować), P3-D2 ciągłość kuchni sc. 7→10 (czekać na właściciela), P3-D3 które drzwi, P3-D4 gabinet Marka bez zmian, P3-D5 włosy Very, P3-D6 strój Dąbrowskiego, P3-D7 język gabinetu (tylko audio UJ11-29…42, żaden blok obrazu), P3-D11 kuchenka (domyślnie elektryczna), P3-D12 liczba ramek, P3-D13 ścierka po UJ11-08b, P3-D14 UJ11-27 zdjęcie „tyłem do kamery”. **P3-D8…P3-D10 są nieużywane** (luka w numeracji); numery P3-D… są niezależne od D… briefu sc. 7–8. Bez decyzji P3-D3…D6 i P3-D11…D14 czat generuje wariant domyślny i oznacza plik `_DOMYSLNY`.
+
+| Bloki briefu (ujęcia) | Decyzje |
+|---|---|
+| K1–K3 (obrazy bazowe kuchni) | P3-D2, P3-D11 |
+| BV1–BV4 (obrazy bazowe gabinetu Very) | P3-D1, P3-D12 |
+| 1, 3, 4 (UJ11-01, -03, -04) | P3-D3, P3-D5 |
+| 2 (UJ11-02) | P3-D4, P3-D6 |
+| 5–26 (UJ11-05…25) | P3-D2, P3-D11; dodatkowo P3-D5: 5, 6, 7, 9, 11, 13, 15, 16, 17, 18, 20, 23, 24; P3-D6: 17, 19, 21, 22, 25; P3-D13: 9, 16 |
+| 27–45 (UJ11-26…44) | P3-D1, P3-D12; dodatkowo P3-D5: 27, 28, 31, 33, 35, 36, 38, 40, 41, 43, 44, 45; P3-D14: 28 |
+
+Żaden blok nie jest wolny od decyzji; dziś (bez P3-D1 i P3-D2) można zrobić tylko bloki 1–4, w wariancie domyślnym (`_DOMYSLNY`).
 
 ## 0. Co zmieniam względem planu UJ11 (i dlaczego — z rejestru błędów)
 
@@ -153,7 +164,7 @@ regały. Decyzja do potwierdzenia: czy w P3 (25 lat po P1) to ten sam gabinet be
 **Mieszkanie: kuchnia (M10).** Referencje M10 nie są ze sobą w pełni spójne (lodówka na `widok_E` stoi na ścianie
 wschodniej, na `widok_W` — na zachodniej), więc przyjmuję jedną mapę i każde ujęcie dostaje widok, który jej nie łamie:
 - ściana N (`widok_N` na wprost): okno z zasłonami, pod oknem zlew w szafce; z prawej kredens;
-- ściana E (`widok_E` na wprost): zlew z lewej, kuchenka gazowa z garnkiem, wiszące szafki, LODÓWKA w prawym rogu
+- ściana E (`widok_E` na wprost): zlew z lewej, kuchenka gazowa z garnkiem (P3-D11: domyślnie elektryczna, zob. A0.4 pkt 4), wiszące szafki, LODÓWKA w prawym rogu
   (klamka przy LEWEJ krawędzi drzwi lodówki → drzwi otwierają się w PRAWO, w stronę przejścia);
 - ściana S (`widok_S`): drewniane drzwi (ZAMKNIĘTE przez całą sekwencję, nikt ich nie dotyka) oraz OTWARTE PRZEJŚCIE
   bez skrzydła do przedpokoju — jedyna droga wejścia i wyjścia (Aga wchodzi, Vera wychodzi);
