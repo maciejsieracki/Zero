@@ -57,7 +57,7 @@ ECHO-223: „wygląd małej Agi dopasowany do zatwierdzonego głosu … twarz wi
 
 | Image | Id / output file | Attach (inputs) | Status |
 |---|---|---|---|
-| A | `AGA_P2_mala_glowny.png` (front face, bust-up) | `AGA_dzis34_glowny.jpg` (only) | WAITS — BG-06 (Evaluator + FC of this file); then generate A and the owner checks A first |
+| A | `AGA_P2_mala_glowny.png` (front face, bust-up) | `AGA_dzis34_glowny.jpg` (only) | READY TO GENERATE — owner accepts A before B–D |
 | B | `AGA_P2_mala_sylwetka.png` (full body, scene-7 clothes) | result A + `AGA_dzis34_glowny.jpg` (the same set as A, nothing else) | waits for the owner's acceptance of A |
 | C | `AGA_P2_mala_3_4_lewo.png` (three-quarter, turned to frame-left, looking up) | result A + `AGA_dzis34_glowny.jpg` (the same set as A, nothing else) | waits for the owner's acceptance of A |
 | D | `AGA_P2_mala_ekspresja.png` (expression from UJ8-25; **required** — §6 needs it for UJ8-25 and UJ8-27) | result A + `AGA_dzis34_glowny.jpg` (the same set as A, nothing else) | waits for the owner's acceptance of A |
@@ -179,7 +179,7 @@ Scope: the four reference images of section 4 (the D2 shots are outside the scop
 | BG-03 | All references exist, raw URL = 200 | One attachment URL: `AGA_dzis34_glowny.jpg` → `curl -sI` HTTP 200 (operator r2). Images B–D add only result A of this file. | ☑ TAK |
 | BG-04 | Only ready items carry prompts | Prompts exist only for images A–D (section 4). D2 shots: table in section 6 only, zero prompts. | ☑ TAK |
 | BG-05 | Dependency matrix consistent | Section 4.0: B, C, D depend on A and inherit its status; D is required (§6 needs it for UJ8-25 and UJ8-27); section 6: every D2 shot depends on accepted A (and B/C/D), UJ8-29 also on UJ8-24 START v2. No ready item depends on a held one. | ☑ TAK |
-| BG-06 | Independent Evaluator + Final Control before sending | To be filled by the Evaluator and Final Control of topic GRAF-sc7-REF-MALA-AGA-ECHO223 (their files, PASS, committed before the first image). **This file is not sent before that.** | ☐ pending (Evaluator / FC) |
+| BG-06 | Independent Evaluator + Final Control before sending | To be filled by the Evaluator and Final Control of topic GRAF-sc7-REF-MALA-AGA-ECHO223 (their files, PASS, committed before the first image). **This file is not sent before that.** | ☑ TAK — Evaluator r4 PASS (OCENA_REF_MALA_AGA_r4.md) + FC r4 PRZYJĘTA (FC_REF_MALA_AGA.md) |
 | BG-07 | Lessons of the previous package applied | Section 1 (L1–L8), each with source (FC P01-b, FC P01-c, OCENA_POPRAWKI_PACZKA_01_r1) and register (B-238, B-237, K-17). | ☑ TAK |
 
 **Sources:** `autobot/DECYZJE.md` (ECHO-207, -219, -220, -223, -227); `docs/produkcja/wideo/KARTY_UJEC_P2.md` §1, §2, §3, §4; `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md` §3, §4.2, §6 D2; `docs/produkcja/referencje/R01_postacie_E01_anime_spec.md` §2, §3, §6.5.3, §6.6.2, §6.7, §6.7.3; `docs/produkcja/pakiet/A03_biblia_postaci.md` §4.7, §8.13; `docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_b.md`, `_c.md`; `docs/produkcja/grafika/OCENA_POPRAWKI_PACZKA_01_r1.md`; `docs/produkcja/CHECKLISTY_KONTROLI_E01.md` §0; `docs/produkcja/REJESTR_BLEDOW_E01.md` B-238.
