@@ -1106,3 +1106,4 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   (a) pkt 3 instrukcji: wkleić dosłownie kroki 1–4 z §0.6 paczki 01;
   (b) brief §4.2: każde odwołanie do „obraz B2” jako bazy kuchni zmienić na M10_mirrored według §0.6. Ten sam GOAL: jedna baza kuchni.
   Nic poza tym. Licznik: runda 5 (3 + ECHO-239 + ECHO-240).
+- Uzupełnienie zakresu r5, przed oceną: (c) brief l. 12 każe robić ujęcia „po kolei 1–45”, co przeczy jednej regule z instrukcji. Odesłać do kolejności z instrukcji (krok 4). Ten sam GOAL.
