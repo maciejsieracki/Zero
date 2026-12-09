@@ -840,3 +840,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - ODCZYT ORKIESTRATORA: „będziemy robić film” = start przygotowania wideo; samo płatne generowanie wideo nadal po
   podaniu kosztu i zgodzie właściciela (ECHO-201/202). Ujęcia D2 (mała Aga) i D6 (telefon) nadal wstrzymane do decyzji.
   Do sprostowania jednym zdaniem.
+
+## ECHO-217 (2026-12-09) — Jeden wspólny rejestr uwag Wideo → Grafika
+
+- Właściciel utworzył media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md: jedno zgłoszenie na błąd (ujęcie, START/END,
+  wersja klatki z Git, czas w klipie, co nie działa, jak sprawdzić); Grafika odpowiada w tym samym wpisie; Wideo zamyka.
+  „Nie trzeba zakładać drugiego pliku.”
+- Zmienia ECHO-216 w jednym punkcie: poprawki z wewnętrznej weryfikacji idą jako wpisy w tym rejestrze, nie w osobnym
+  pliku POPRAWKI_*.md.
