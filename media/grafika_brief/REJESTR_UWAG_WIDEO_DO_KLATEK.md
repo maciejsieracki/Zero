@@ -48,6 +48,9 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Stan, wykonawca, następny krok:** NOWA. Grafika (Operator/Obrona) poprawia tylko wskazane elementy, potem niezależna ocena r2.
 - **Wynik Grafiki / oceny / testu Wideo:** ocena r1 = BLOCK (FAIL)
 
+- **AKTUALIZACJA (2026-12-09, paczka 01 = przebieg 2 z 5):** sprawdzona wersja `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-01_start.png`, commit `2c4c8d9`, SHA-256 `c585a7244e1e773a4e27d808e2f597c17fbd585f0341321525a1aab2326a9e97`, 1920×1080. Ocena `docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_P01_a_r1.md` = BLOCK, Final Control `FC_KLATEK_sc7_sc8_P01_a.md` = **ODRZUCONA**. Z zarzutów (1)–(3): ściana ciepła ochra — usunięte (RGB 159/128/84 dół, 139/119/83 prawa krawędź); uchwyty — usunięte; **szare pasy — zostały**: E1 jasny pas pod obiema kredami (FC crop x 820–1100, y 930–990, pas y≈960–962; Evaluator x 867–948 i 978–1048, RGB ≈154–179/117–137/100–118 przy reszcie półki ≈205–235/133–151/83–92), E2 jasnoszary obrys lewej i górnej krawędzi ramy (linia y=81, obrys x≈1843–1847). V-03 C, B-234, B-235.
+- **Następny krok:** przebieg 3 z 5, plik `E01_SC07_UJ8-01_start_v3.png` w `paczka_02_do_weryfikacji/`; poprawka lokalna z nową, większą geometrią maski (cała półka + pełny obwód ramy, V-62), przy jakimkolwiek śladzie pełna regeneracja. Szczegóły i prompt: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.1. Stan: **W POPRAWIE**.
+
 ### WIDEO-E01-K-002 — UJ9-02 START — NOWA
 
 - **ID:** WIDEO-E01-K-002 | **Ujęcie:** UJ9-02 (blok 31, plan średni dyżurnej) | **START/END:** START
@@ -61,6 +64,9 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **ROZSTRZYGNIĘCIE ORKIESTRATORA (2026-12-09, ECHO-219):** kadr wg karty i briefu (widoczne puste krzesło i biurko Dyżurnej); ciaśniejszy kadr odrzucony. Puste krzesła w tle usunąć.
 - **Wynik Grafiki / oceny / testu Wideo:** ocena r1 = BLOCK (FAIL)
 
+- **AKTUALIZACJA (2026-12-09, paczka 01 = przebieg 2 z 5):** sprawdzona wersja `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-02_start.png`, commit `2c4c8d9`, SHA-256 `ad6d1a167fb4d5907561deea7892c917bfa4bfc5ae5e1279917f3507a24c985e`, 1672×941. Ocena P01-d = BLOCK, Final Control `FC_KLATEK_sc7_sc8_P01_d.md` = **ODRZUCONA**. Puste krzesło (x≈860–1220) i krawędź biurka są, ale: E1 puste oparcie x≈37–130, y≈607–637 (V-42/V-59, B-231); E2 ślad łaty — pasy w „monitorze” x≈640–745, y≈550–612 i schodkowy bark x≈720–745 (V-03, B-234); E3 (FC F1) operatorzy w dwóch kierunkach — trzech tyłem do kamery, z monitorami przy tylnej ścianie (V-36, G-09); E4 (FC F2) puste krzesło stoi przy stanowisku siwego operatora, własnego biurka dyżurnej nie widać (K-002, B-231); V-01 1672×941. Ujęcie nie zależy od D6 (FC P01-d).
+- **Następny krok:** przebieg 3 z 5, pełna regeneracja, plik `E01_SC08_UJ9-02_start_v3.png` w `paczka_02_do_weryfikacji/`, baza sali `REF_sala_pelna_FINAL_do_akceptacji.jpg` (ECHO-225). Szczegóły i prompt: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.9. Stan: **W POPRAWIE**.
+
 ### WIDEO-E01-K-003 — UJ9-03 START — NOWA
 
 - **ID:** WIDEO-E01-K-003 | **Ujęcie:** UJ9-03 (blok 32, TRYB KLATEK) | **START/END:** START (blokuje też END)
@@ -73,3 +79,185 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Stan, wykonawca, następny krok:** NOWA. Najpierw decyzja właściciela (D6 i kierunek wyjścia), potem Grafika. Autor deklaruje przebieg 4 z 5 (ECHO-215); do potwierdzenia, czy przebiegi zewnętrzne wliczają się do limitu.
 - **Wynik Grafiki / oceny / testu Wideo:** ocena r1 = BLOCK (FAIL) + DECISION_REQUIRED
 - **ROZSTRZYGNIĘCIE ORKIESTRATORA (2026-12-09, ECHO-219):** decyzja właściciela nie jest potrzebna — obowiązuje karta i brief bez zmian (wariant A): nowy, szerszy kadr z wolnym pasem podłogi przy oknach po PRAWEJ, bez zajętych biurek przy prawej krawędzi; telefon ścienny zgodnie z briefem (ściana czołowa, na prawo od panelu głośnika) albo ta część ściany poza kadrem; poprawić sobowtóra Tomka. Wpis w .md klatki o „przyjęciu v4” był wstępny i nie zastępuje tej kontroli. Licznik przebiegów: liczy się od tej oceny (ocena Claude r1 = przebieg 1 z 5 kontroli wewnętrznej); przebiegi czatu przed oceną to kontrola wstępna.
+
+- **AKTUALIZACJA (2026-12-09, ECHO-224):** D6 rozstrzygnięte — telefonu ściennego nie ma, Marta odbiera telefon biurkowy przy pustym stanowisku obok. Cel wyjścia Marty w tym klipie się zmienia, więc UJ9-03 START: **ON HOLD — zmiana inscenizacji; nowa karta i prompty w przygotowaniu**. Nadal ważne: sobowtór Tomka (2), brak telefonu ściennego w kadrze (3), Marta i rekwizyty biurka; zależne od nowej karty: kierunek i szerokość kadru (1). Szczegóły: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §5. Następna dostawa = przebieg 2 z 5, `E01_SC08_UJ9-03_start_v2.png`.
+
+### WIDEO-E01-K-004 — UJ8-04 START — NOWA
+
+- **ID:** WIDEO-E01-K-004 | **Ujęcie:** UJ8-04 (blok 4, K2, zbliżenie Marka) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-04_start.png`, commit `2c4c8d9`, SHA-256 `16dc0b42cae6b9e094468f267e2d2aebc20043a7fe2f2f7fcd646c8752e89b45`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_a_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_a.md`)
+- **Co widać i jaki jest wpływ:** (1) V-55/V-56 C, B-228: filar między oknami przy górnej krawędzi (y=20, crop `04top`) x 689–1130 ≈440 px przy oknie ≈550 px (≈0,8); w UJ8-10 (ta sama ściana K2) ≈128/477 px (≈0,27), w M09 ≈0,4–0,6. Evaluator dał CLEAR (filar zasłonięty włosami), FC odrzuca. (2) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji).
+- **Oczekiwany efekt i warunek zaliczenia:** filar zwężony do ok. 1/3 szerokości okna (0,27–0,36 przy y=20), okna, parapet i Marek bez zmian; usta Marka (mówi 2,00–8,43 s) zamknięte i ≥ ok. 40 px po eksporcie.
+- **Sąsiednie ujęcie / dowód / referencja:** UJ8-10 (PRZYJĘTA, wzorzec proporcji filara), M09.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): edycja lokalna tylko tła, plik `E01_SC07_UJ8-04_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.2.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-005 — UJ8-11 START — NOWA
+
+- **ID:** WIDEO-E01-K-005 | **Ujęcie:** UJ8-11 (blok 10, K4, bliska dwójka) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-11_start.png`, commit `2c4c8d9`, SHA-256 `c73b1d429072397b00e7a9b9ce5acd251a3806255f6b3af188f8cbb3c7a7c536`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_a_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_a.md`)
+- **Co widać i jaki jest wpływ:** (1) V-31/V-33 C, B-228: skrzydło drzwi x≈855–1565 (≈710 px), od góry do klamki ≈390 px, czyli ≈1,8 m; w UJ8-12 te same drzwi ≈0,9 m. (2) Lekki uśmiech Very (negatyw bloku: „smiling”). (3) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji).
+- **Oczekiwany efekt i warunek zaliczenia:** jedno skrzydło ≈355 px (≈0,9 m), ta sama wysokość, klamka przy x≈1490 bez zmian, krawędź zawiasowa przy x≈1210, pas x≈855–1210 gładka ściana; usta Very neutralne, wargi razem.
+- **Sąsiednie ujęcie / dowód / referencja:** UJ8-12 (szerokość drzwi), M09.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): edycja lokalna drzwi i ust Very, plik `E01_SC07_UJ8-11_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.3.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-006 — UJ8-12 START — NOWA
+
+- **ID:** WIDEO-E01-K-006 | **Ujęcie:** UJ8-12 (blok 11, K1, zbliżenie Very) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-12_start.png`, commit `2c4c8d9`, SHA-256 `7afe329a5005f489423f4e5983372ae04b530da538470fadd12c46494f849d49`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_a_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_a.md`)
+- **Co widać i jaki jest wpływ:** (1) V-41/V-36 C, B-228: szafki blatu zachodniego kremowobiałe (x 775–1490, y 600–941), w M09 brązowe, drewniane. (2) V-23/V-25 C: mikroskop x≈1230–1350, y≈400–615 spoza briefu §4.1 i M09. (3) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji).
+- **Oczekiwany efekt i warunek zaliczenia:** szafki brązowe, drewniane, z szufladami i jasnoszarym blatem jak w M09; bez mikroskopu, na blacie tylko lampka i jeden stos kartek; usta Very (mówi 1,51–4,02 s) ≥ ok. 40 px.
+- **Sąsiednie ujęcie / dowód / referencja:** M09.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): edycja lokalna, plik `E01_SC07_UJ8-12_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.4.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-007 — UJ8-20 START — NOWA
+
+- **ID:** WIDEO-E01-K-007 | **Ujęcie:** UJ8-20 (blok 19, KA, plan ogólny kuchni) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-20_start.png`, commit `2c4c8d9`, SHA-256 `bf0cdd7aca6b95a9fb298abdc9222e2a1bfd7fdd63dbc3aa75b2d415e1f24579`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_b_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_b.md`)
+- **Co widać i jaki jest wpływ:** (1) V-20/V-51 C: Marek nie czyta — głowa skręcona w lewo kadru, powieki opuszczone na blat (oczy x≈1245–1305, y≈395–415), kartki po prawej x≈1295–1370, y≈455–540. (2) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji).
+- **Oczekiwany efekt i warunek zaliczenia:** zmienione tylko głowa i oczy Marka: wzrok na 3 kartkach w lewej dłoni; reszta bez zmian.
+- **Sąsiednie ujęcie / dowód / referencja:** M10 w lustrze (B2 brak w repo), UJ8-24 (ta sama siatka).
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): edycja lokalna głowy, plik `E01_SC07_UJ8-20_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.5.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-008 — UJ8-23 START — NOWA
+
+- **ID:** WIDEO-E01-K-008 | **Ujęcie:** UJ8-23 (blok 22, KA, tryb klatek) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-23_start.png`, commit `2c4c8d9`, SHA-256 `20eb07c38c2fdb0d81f9de909844fdf34d9bd78c024d075e1f40b6b5c0ec0ab2`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_b_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_b.md`)
+- **Co widać i jaki jest wpływ:** (1) B-227, V-49/V-50: kadr tylko ≈1,15× ciaśniejszy niż UJ8-20 (Vera 695 wobec 602 px, przejście 230 wobec 187 px); cięcie do UJ8-24 prawie identyczne. Evaluator dał CLEAR, FC odrzuca. (2) K-17/V-17: usta mówiącego Marka ≈18 px (crop `c23_mouth`). (3) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji).
+- **Oczekiwany efekt i warunek zaliczenia:** nowa klatka (pełna regeneracja, bez skalowania starego PNG): kamera KA bliżej, kadr jak wycinek x140–1440, y110–841 obecnego pliku; usta Marka ≥ ok. 29 px po eksporcie (ECHO-226: dwójka z „usta małe” w karcie).
+- **Sąsiednie ujęcie / dowód / referencja:** UJ8-20 (kotwice KA), UJ8-24 (rekwizyty stołu), M10 w lustrze.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): pełna regeneracja, plik `E01_SC07_UJ8-23_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.6.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-009 — UJ8-23 KONIEC — NOWA
+
+- **ID:** WIDEO-E01-K-009 | **Ujęcie:** UJ8-23 (blok 22, KA, tryb klatek) | **START/END:** KONIEC
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-23_koniec.png`, commit `2c4c8d9`, SHA-256 `ad9dced1136c45edb5ec1eb5d4e1c2ff08329817432f5bfef823418112c2221d`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_b_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_b.md`)
+- **Co widać i jaki jest wpływ:** (1) V-03/V-62 C, B-190/B-234: ślady maski pod stołem — półprzezroczysta noga-duch x≈1160 (Evaluator x≈1160–1170, y≈675–755), resztka spodni x≈1160–1205, y≈660–675, rozmazana plama x≈1280–1325, y≈655–735. (2) Siedzisko tylnego krzesła niekompletne. (3) V-25 C: krzesło dosunięte (nogi x≈1205–1215 i 1305–1320 jak w START), karta: odsunięte ku kredensowi. (4) B-230/V-58: START odrzucony, więc KONIEC musi powstać od nowa jako pochodna nowego START. (5) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji).
+- **Oczekiwany efekt i warunek zaliczenia:** KONIEC jako kontrolowana pochodna START v2: bez Marka, 3 kartki na stole, tylne krzesło pełne, ostre, puste, odsunięte o ok. pół siedziska ku kredensowi, czysta podłoga; poza tym piksele START v2.
+- **Sąsiednie ujęcie / dowód / referencja:** UJ8-23 START v2, UJ8-24 START.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): po UJ8-23 START v2, plik `E01_SC07_UJ8-23_koniec_v2.png`; ocena ciągłości czeka na przyjęcie START v2 (K-39). Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.7.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-010 — UJ8-24 START — NOWA
+
+- **ID:** WIDEO-E01-K-010 | **Ujęcie:** UJ8-24 (blok 23, KA, tryb klatek) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-24_start.png`, commit `2c4c8d9`, SHA-256 `c1a80f4fcf1ac4bf713e5761f1c110271f2f51ce7be7bd38e6e03d5d14d6dd99`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_b_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_b.md`)
+- **Co widać i jaki jest wpływ:** (1) V-05/V-36 C: nad stołem oparcie tylnego krzesła (x≈1200–1276, y≈470–557), pod blatem brak siedziska i nóg. (2) V-25/V-58 C: krzesło dosunięte, karta: odsunięte, puste; niezgodne z UJ8-23 KONIEC. (3) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji). Klatka końcowa UJ8-24 (z Agą) nadal wstrzymana do zatwierdzonego obrazu wzorcowego małej Agi (ECHO-223).
+- **Oczekiwany efekt i warunek zaliczenia:** pełne puste krzesło (oparcie, siedzisko, 4 nogi na podłodze), odsunięte ku kredensowi jak w UJ8-23 KONIEC v2; reszta bez zmian.
+- **Sąsiednie ujęcie / dowód / referencja:** UJ8-23 KONIEC v2, UJ8-20.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): edycja lokalna krzesła po UJ8-23 KONIEC v2, plik `E01_SC07_UJ8-24_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.8.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-011 — UJ8-25 START — BLOKADA
+
+- **ID:** WIDEO-E01-K-011 | **Ujęcie:** UJ8-25 (blok 24, KC, bliska dwójka Very i Agi) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-25_start.png`, commit `2c4c8d9`, SHA-256 `32922d534d13928dbb830c0dab76c65142db61c8074b8e6706c80fef085b5c08`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_c_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_c.md`)
+- **Co widać i jaki jest wpływ:** (1) V-53: blok 24 wstrzymany (D2); wygląd Agi roboczy. (2) V-18/V-51: Aga (x≈1110–1360, crop `25_aga_face` x≈1120–1380, y≈320–560) ma spokojny uśmiech z zamkniętymi ustami, zwykłe oczy i brwi; karta: „przejęcie, oczy szeroko”, prompt: „eyes wide, eyebrows raised”. (3) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji).
+- **Oczekiwany efekt i warunek zaliczenia:** tylko twarz Agi: oczy szeroko, brwi w górę, lekki zadyszany wdech, usta zamknięte i widoczne (Aga mówi 1,51–5,15 s; próg K-17 ok. 40 px — karta nie przewiduje „małych ust”); twarz zgodna z zatwierdzonym obrazem wzorcowym.
+- **Sąsiednie ujęcie / dowód / referencja:** UJ8-26 i UJ8-22 (PRZYJĘTE, ciągłość KC), M10 w lustrze.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** ON HOLD — czeka na zatwierdzony obraz wzorcowy małej Agi (ECHO-223: D2 rozstrzygnięte, wiek bez liczby w promptach); zwalnia orkiestrator. Potem edycja lokalna, przebieg 2 z 5, plik `E01_SC07_UJ8-25_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §4.1.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-012 — UJ8-29 START — BLOKADA
+
+- **ID:** WIDEO-E01-K-012 | **Ujęcie:** UJ8-29 (blok 28, KA, kluczowy kadr kuchni) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-29_start.png`, commit `2c4c8d9`, SHA-256 `84599290f2abaff8d9577b0406e77a5751311a5bda3204a91eeed2b94700aaef`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_c_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_c.md`)
+- **Co widać i jaki jest wpływ:** (1) V-53: blok 28 wstrzymany (D2). (2) V-25 C, B-030, B-230: na stole tylko wydruk (stół x≈1015–1340, y≈550–630); brak 3 kartek, talerza na podkładce i kubka ze sztućcami, które są w UJ8-23 KONIEC i UJ8-24 (x≈1100–1310, y≈530–615). (3) FC F1: Vera miesza łyżką w garnku (crop `29_vera`); karta: łyżka w prawej, opuszczona przy biodrze, „Vera nieruchomo”; w UJ8-30 łyżka przy biodrze — skok na cięciu 29→30. (4) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji). Uwagi niebokujące: włącznik przy przejściu zasłonięty, położenie pokrywki.
+- **Oczekiwany efekt i warunek zaliczenia:** jedna edycja: prawa ręka Very z łyżką opuszczona wzdłuż biodra jak w UJ8-30; na stole 3 puste luźne kartki, talerz na podkładce i kubek ze sztućcami jak w UJ8-24; wydruk na brzegu stołu od strony przejścia; reszta bez zmian.
+- **Sąsiednie ujęcie / dowód / referencja:** UJ8-30 (PRZYJĘTA, wzorzec ciągłości), UJ8-24, UJ8-28.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** ON HOLD — czeka na zatwierdzony obraz wzorcowy małej Agi (ECHO-223); zwalnia orkiestrator. Potem edycja lokalna, przebieg 2 z 5, plik `E01_SC07_UJ8-29_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §4.2.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-013 — UJ9-04 START — BLOKADA
+
+- **ID:** WIDEO-E01-K-013 | **Ujęcie:** UJ9-04 (blok 33, Marta przy telefonie) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-04_start.png`, commit `2c4c8d9`, SHA-256 `98a05252f3135ba09d43e2a427fba4a43633cfb48e9f5cb9c13daa5518677eb7`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_d_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_d.md`)
+- **Co widać i jaki jest wpływ:** (1) V-53: wstrzymane (D6). (2) V-36, G-09: operatorzy w tle przodem do okien, nie do telebimu; biurka pod oknami, brak wolnego przejścia (crop `bg` ×2) — nadal ważne. (3) V-45, B-187: czytelne „LG” na ramce monitora x≈1575, y≈663 (crop `c04_logo` ×4) — nadal ważne. (4) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji). Uwaga: rozpoznawalny Pałac Kultury w oknie (V-45?, do decyzji). Ustalenie „telefon ścienny z 5 przyciskami” nieaktualne po D6.
+- **Oczekiwany efekt i warunek zaliczenia:** rzędy biurek przodem do telebimu, wolny pas przy oknach, ramki monitorów bez znaków; inscenizacja wg nowej karty.
+- **Sąsiednie ujęcie / dowód / referencja:** `REF_sala_pelna_FINAL_do_akceptacji.jpg` (ECHO-225), `MARTA_38_*`.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** ON HOLD — zmiana inscenizacji (ECHO-224: telefon biurkowy przy pustym stanowisku obok, bez telefonu ściennego); nowa karta i prompty w przygotowaniu, zwalnia orkiestrator. Przebieg 2 z 5, plik `E01_SC08_UJ9-04_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §4.3.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-014 — UJ9-05 START — BLOKADA
+
+- **ID:** WIDEO-E01-K-014 | **Ujęcie:** UJ9-05 (blok 34, Marta słucha) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-05_start.png`, commit `2c4c8d9`, SHA-256 `39933eb6c668cb4a2d78b1e49c1e0f6b2c0702a91702554f99b6584e2618922e`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_d_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_d.md`)
+- **Co widać i jaki jest wpływ:** (1) V-53: wstrzymane (D6). (2) V-16/V-61, B-233: przy słuchawce trzy oderwane opuszki x≈680–720, y≈450–550 bez dłoni i przedramienia (crop `c05_hand` ×3) — nadal ważne (anatomia). (3) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji). Uwaga: Pałac Kultury w oknie (do decyzji).
+- **Oczekiwany efekt i warunek zaliczenia:** palce połączone z dłonią i uniesionym prawym przedramieniem, ciągły przewód, usta i bliższy policzek widoczne; pełna regeneracja (maski w R3–R5 zostawiły ślady, B-234).
+- **Sąsiednie ujęcie / dowód / referencja:** `REF_sala_pelna_FINAL_do_akceptacji.jpg`, `MARTA_38_*`.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** ON HOLD — zmiana inscenizacji (ECHO-224: telefon biurkowy przy pustym stanowisku obok, bez telefonu ściennego); nowa karta i prompty w przygotowaniu, zwalnia orkiestrator. Przebieg 2 z 5, plik `E01_SC08_UJ9-05_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §4.3.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-015 — UJ9-06 START — BLOKADA
+
+- **ID:** WIDEO-E01-K-015 | **Ujęcie:** UJ9-06 (blok 35, duże zbliżenie Marty) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-06_start.png`, commit `2c4c8d9`, SHA-256 `5ccc2d904d1cbea2e33bd3bb9c4aaa3b185f556825f4c860dab464e0442df148`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_d_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_d.md`)
+- **Co widać i jaki jest wpływ:** (1) V-53: wstrzymane (D6). (2) V-43/V-51: w tle czytelna mapa Polski, karta: tło całkowicie nieostre. (3) V-23/V-25/V-35: drugi aparat ze słuchawką na ścianie za nią x≈600–646, y≈420–490 i telebim za plecami (crop `c06_bg` ×4) — po D6 telefonu ściennego nie ma wcale. (4) V-42: puste krzesła, brak operatorów. (5) V-61: widać całą dłoń i słuchawkę, karta: tylko krawędź za policzkiem (zależne od nowej karty). (6) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji). Najsłabsza klatka węzła d.
+- **Oczekiwany efekt i warunek zaliczenia:** duże zbliżenie twarzy, tło jednolicie rozmyte, bez telefonu ściennego i pustych krzeseł; ułożenie słuchawki wg nowej karty; pełna regeneracja.
+- **Sąsiednie ujęcie / dowód / referencja:** `REF_sala_pelna_FINAL_do_akceptacji.jpg`, `MARTA_38_glowny`.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** ON HOLD — zmiana inscenizacji (ECHO-224: telefon biurkowy przy pustym stanowisku obok, bez telefonu ściennego); nowa karta i prompty w przygotowaniu, zwalnia orkiestrator. Przebieg 2 z 5, plik `E01_SC08_UJ9-06_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §4.3.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-016 — UJ9-07 START — BLOKADA
+
+- **ID:** WIDEO-E01-K-016 | **Ujęcie:** UJ9-07 (blok 36, Marta przy aparacie z boku) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-07_start.png`, commit `2c4c8d9`, SHA-256 `32eb9ab903e777b7601f2b98ae97e2e708b43bb4c5191fa4f8860912ee84dae3`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_d_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_d.md`)
+- **Co widać i jaki jest wpływ:** (1) V-53: wstrzymane (D6). (2) FC F3, V-24/V-60, B-232: podstawa aparatu innego modelu niż w UJ9-04 (hak u góry zamiast wnęki ze słuchawką z prawej, przewód z lewego dołu, kanciasta ciemniejsza słuchawka) — obiekt nieaktualny po D6, ale reguła zostaje: jeden i ten sam model telefonu biurkowego we wszystkich ujęciach. (3) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji).
+- **Oczekiwany efekt i warunek zaliczenia:** telefon biurkowy jednego modelu, strona widełek i wyjście przewodu jak w pozostałych ujęciach nowej inscenizacji; dłoń połączona z przedramieniem, usta wolne (to było TRUE).
+- **Sąsiednie ujęcie / dowód / referencja:** `REF_sala_pelna_FINAL_do_akceptacji.jpg`, `S6-stanowisko_ref_v6.jpg`.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** ON HOLD — zmiana inscenizacji (ECHO-224: telefon biurkowy przy pustym stanowisku obok, bez telefonu ściennego); nowa karta i prompty w przygotowaniu, zwalnia orkiestrator. Przebieg 2 z 5, plik `E01_SC08_UJ9-07_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §4.3.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-017 — UJ9-10 START — BLOKADA
+
+- **ID:** WIDEO-E01-K-017 | **Ujęcie:** UJ9-10 (blok 39, Marta do Tomka) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-10_start.png`, commit `2c4c8d9`, SHA-256 `60f473e59d3b9532f86d541de5e34584d9774fdd090119a618803c86f982a462`, 1672×941
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_d_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_d.md`)
+- **Co widać i jaki jest wpływ:** (1) V-53: wstrzymane (D6). (2) V-01: 1672×941 zamiast 1920×1080 (eksport bezstratnym skalowaniem, bez nowej generacji). FC nie stwierdził innych błędów obrazu (twarz i strój jak `MARTA_38_3_4_lewo`); uwaga Evaluatora „Marta lekko w prawo” nie została potwierdzona przez FC i nie jest poprawką. Uwaga: Pałac Kultury w oknie (do decyzji).
+- **Oczekiwany efekt i warunek zaliczenia:** eksport 1920×1080 bez nowej generacji, chyba że nowa karta zmieni tło ujęcia.
+- **Sąsiednie ujęcie / dowód / referencja:** `MARTA_38_3_4_lewo`.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** ON HOLD — zmiana inscenizacji (ECHO-224: telefon biurkowy przy pustym stanowisku obok, bez telefonu ściennego); nowa karta i prompty w przygotowaniu, zwalnia orkiestrator. Przebieg 2 z 5, plik `E01_SC08_UJ9-10_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §4.3.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+### WIDEO-E01-K-018 — UJ9-16 START — NOWA
+
+- **ID:** WIDEO-E01-K-018 | **Ujęcie:** UJ9-16 (blok 44, insert zamkniętej szafy) | **START/END:** START
+- **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC08_UJ9-16_start.png`, commit `2c4c8d9`, SHA-256 `7fba9c5a811648f296dbe3a8bd885d0012bb8af8267e23502ea24b881b79e091`, 1920×1080
+- **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_d_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_d.md`)
+- **Co widać i jaki jest wpływ:** (1) FC F4, V-51/V-55, B-227: szafa widziana z LEWEJ — widać lewy bok (crop `c16_side` x≈330–460), brak prawego (`c16_topR`), górna krawędź opada w prawo od y≈45 przy x≈440 do y≈135 przy x≈1410; blok 44 wymaga kamery od strony biurka Marty (prawa połowa sali), a w UJ9-15 Marta patrzy w LEWO, więc linia wzroku 15→16 się odwraca. Evaluator dał CLEAR (sprawdził tylko kolejność roślina–szafa–telebim), FC odrzuca. Ujęcie nie zależy od D6.
+- **Oczekiwany efekt i warunek zaliczenia:** ta sama szafa z przodu-prawej, z wysokości siedzącej osoby, lekko z dołu: wąski pas prawego boku, lewy bok niewidoczny, górna krawędź lekko opada w lewo; roślina z lewej, nieostry skraj zielonej mapy przy prawej krawędzi; uchwyty, skrzynka, tabliczka, zamknięte skrzydła bez zmian.
+- **Sąsiednie ujęcie / dowód / referencja:** `S2-H_klatka_3.5s.png`, `M02_PSE_SALA_PL_glowny_v6.jpg`, `REF_sala_pelna_FINAL_do_akceptacji.jpg`, UJ9-15.
+- **Priorytet:** blokuje montaż
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): pełna regeneracja, plik `E01_SC08_UJ9-16_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.10.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
