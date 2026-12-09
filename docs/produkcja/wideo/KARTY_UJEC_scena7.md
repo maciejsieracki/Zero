@@ -8,7 +8,7 @@ długości z realnego audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio
 i pauzy `docs/produkcja/audio/E01_czasy_realne.json` (E01-S07-001…005) oraz pomiar pauz w plikach MP3 (`silencedetect`
 -40 dB / 0,2 s, lokalnie, bez kosztu), rejestr błędów `INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (§0, §3, §9, §11,
 §12, §14, dodatki ECHO-103 aż do S2-L v3), wzór `KARTY_UJEC_P1.md`. Obrazy referencyjne obejrzane na planszach
-`/tmp/claude-0/plansze/UJ12_scena7_*.jpg`. Ten plik niczego nie generuje i nic nie kosztuje.
+roboczych poza repozytorium (ścieżka lokalna usunięta: OCENA_PRZYGOTOWANIE_sc9_T7_r1 N4). Ten plik niczego nie generuje i nic nie kosztuje.
 
 ## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
 
@@ -36,6 +36,81 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 - **E01-S07-002 Aga „Mechanizm?” — BRAK AUDIO (Q25):** przypisany plik 047 to Dąbrowski z P1 („mechanizmy selekcji”), nie Aga; sek. 5 pkt 7 (wycięcie z pliku 047) nieaktualny — nagrać głosem Kingi [`AUDYT_czasow_dialogow_E01.md` sek. 3].
 - **Okna mowy:** 4 z 5 kwestii z rozbieżnością > 40 ms — poprawić wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 11” [ECHO-180].
 - **Lekarz na wideokonferencji:** bez ukłonu na powitanie/pożegnanie [ECHO-190]; logo WHO/Interpolu nigdy w obrazie (bez zmian).
+- **Stan po dograniach (PRZYGOTOWANIE-sc11):** punkty 1–3 tej listy są nieaktualne — „Mechanizm?” ma nagranie `E01-S07-002_v2.mp3` (Kinga), „wu-ha-o” ma nagranie `E01-S07-005_v2.mp3`; obowiązują okna z A0.3 pkt 7 [`DOGRANIA_sc7_sc8_runda1.md` sek. 2; B-199; ECHO-180].
+
+### A0.3 Uzupełnienia przed klatkami (PRZYGOTOWANIE-sc11, 2026-12-09)
+
+Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się różnią. Fabuła, akcja, kwestie i kolejność ujęć bez zmian (sprawdzone ze scenariuszem `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md`, SCENA 11: 5 kwestii karty = 5 kwestii scenariusza, słowo w słowo; „Wiem.” w scenie nie występuje, więc ECHO-209/210 jej nie dotyczą; głos dorosłej Agi = Kinga, ECHO-212 dotyczy tylko małej Agi). Każda zmiana akcji jest zapisana niżej jako otwarta decyzja S11-Dn, nie w tekście ujęć. Brief klatek: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc11.md`; instrukcja dla czatu: `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc11.md`; analiza: `docs/produkcja/wideo/ANALIZA_gotowosci_scena11.md`. Kopia karty sprzed zmian: `docs/produkcja/wideo/_kopie_przed_PRZYGOTOWANIE-sc11/KARTY_UJEC_scena7.md`.
+
+**1. Geografia i osie kamery (ujednolicone z referencjami M13)** [G-09, G-14; ECHO-138/142 — zasada jawnego stanu drzwi i klamki-dźwigni]:
+   - Sala M13: ściany ciemnogranatowe, sufit z płyt z małymi lampkami (jak `M13…glowny`); ściana N — dwa ekrany ścienne obok siebie, na prawo od nich okrągły zegar (tylko tarcza z kreskami); ściana E — długa szyba na jasny korytarz (kontuar pielęgniarski, drzwi sal), pod szybą w narożniku NE niska szafka z doniczką i kilkoma kartkami; ściana W — JEDYNE drzwi sali (skrzydło z wąskim pionowym okienkiem, klamka-dźwignia), w narożniku NW szafka z drukarką; stół z segmentów wzdłuż osi N–S, obrotowe krzesła po obu długich bokach.
+   - **Drzwi:** ZAMKNIĘTE w każdym kadrze, w którym są widoczne (UJ12-01, -06); nikt ich nie dotyka. `M13…widok_E` pokazuje dodatkowe drzwi na lewo od szyby, sprzeczne z `glowny` i mapą sek. 1 — **ZALEŻNE OD S11-D3** (UJ12-10); domyślnie jedne drzwi w ścianie W, w widoku na wschód poza kadrem (za kamerą). W sek. 3 zapis „zamknięte (lewa krawędź, jeśli w kadrze)” przy UJ12-10 czytać wg S11-D3.
+   - Osie: kamera w rogu SW na N (UJ12-01, -06; Aga w prawej połowie kadru, ekrany na wprost); kamera po zachodniej stronie stołu na E (UJ12-03, -07, -09, -10; Aga patrzy w LEWO kadru = na ekrany i laptop, za nią szyba); POV na E przez szybę (UJ12-11; Paweł z LEWEJ, rezydentka z PRAWEJ); kamera od S wzdłuż szyby (UJ12-12, -13; Aga patrzy w PRAWO kadru, ku szybie); lekarz en face w obiektyw kamerki (UJ12-02, -04/05, -08) — tylko on patrzy w obiektyw.
+
+**2. Ciągłość z poprzednimi scenami** [B-004, K-01; `KARTY_UJEC_scena4.md` sek. 2–3; film `E01_SCENA04_ADAM_Szpital_Aga_v2.mp4`, klatki 8 s, 18 s, 30 s, 55 s obejrzane]:
+   - Poprzednia scena filmu (10) to retrospekcja — brak ciągłości bezpośredniej. Ostatnie pojawienie się Agi i Pawła w teraźniejszości: scena 4 (T−9, ranek, ten sam szpital). Strój Agi jak w sc. 4 i na `AGA_dzis34_glowny`: długi biały fartuch do kolan, rozpięty; koszulka w kolorze przygaszonego różu; granatowe spodnie; czarne płaskie buty; stetoskop z granatowymi przewodami na szyi; pusty identyfikator na smyczy przy kieszonce; włosy — ciemnobrązowy bob do brody. Paweł jak w sc. 4 i na `PAWEL_38_glowny`: zielony (szałwiowy) strój chirurgiczny z krótkim rękawem, czarne buty.
+   - Pora i światło: wieczór T−7 (inny dzień niż sc. 4 — ranek, dzienne światło). Sala ciemnawa, ekrany głównym źródłem światła; korytarz za szybą jasny, chłodnobiały (jarzeniówki). Od UJ12-09 (1,4 s) ekrany ciemne, sala ciemniejsza. Barwa — **ZALEŻNE OD S11-D1** (domyślnie chłodna, jak referencje M13).
+   - Lekarz z Berlina, Paweł w tej sali i rezydentka pojawiają się w filmie pierwszy raz (lekarz i rezydentka) — wygląd wyłącznie z referencji.
+
+**3. Liczba osób na klatce startowej (fizycznie w kadrze; ekrany osobno)** [K-03; B-006…B-008]:
+   | Ujęcie | Osoby w kadrze | Na ekranach |
+   |---|---|---|
+   | UJ12-01, UJ12-06 | 1 (Aga) | lewy ekran: lekarz (1), prawy: 4 małe kafelki z milczącymi lekarzami; laptop: obraz rozmowy, nieczytelny |
+   | UJ12-02, -04/05, -08 | 1 (lekarz, pełny kadr kamerki) | — |
+   | UJ12-03, -07, -09 | 1 (Aga); korytarz za szybą pusty | ekrany poza kadrem (w UJ12-09 tylko tył pokrywy laptopa) |
+   | UJ12-10 start i koniec | 3 (Aga w sali + Paweł i rezydentka mali przy kontuarze za szybą) | ekrany ciemne |
+   | UJ12-11 | 2 (Paweł, rezydentka) | — |
+   | UJ12-12 | 0 (sama szyba; dłoń wchodzi dopiero w klipie od 1,5 s) | — |
+   | UJ12-13 | 1 (Aga, profil) | ekrany ciemne, nieostre |
+   Każda osoba raz; nikt przy obiektywie; żadnej twarzy ani sylwetki w odbiciu szyby; kafelki bez kogoś podobnego do Agi (ciemny bob + biały fartuch) ani do Pawła (zielony strój) [B-182 (statysta podobny do postaci); `OCENA_KLATEK_sc7_sc8_r1.md` F2 UJ9-03].
+
+**4. Rekwizyty — liczby wprost** [ECHO-182; K-25, K-26]: dokładnie 1 laptop (ciemnoszary, otwarty, ekranem do Agi; świeci do UJ12-09 1,4 s, potem ciemny, zostaje otwarty — Q-05 A); 2 ekrany ścienne; 1 zegar ścienny (tarcza bez cyfr); 1 stetoskop i 1 pusty identyfikator (Aga); krzesło Agi wsunięte do UJ12-10 0,8 s, potem odsunięte ok. 0,5 m w tył; pozostałe krzesła puste i dosunięte (w tej scenie w sali jest tylko Aga — puste krzesła są tu zgodne z kartą). Lekarz: okulary w ciemnych oprawkach, dłonie poza kadrem. Nic poza tym — żadnych kubków, notatek, telefonów w rękach (karta ich nie przewiduje).
+
+**5. Usta na klatce startowej i końcowej:** zamknięte (wargi złączone) w KAŻDEJ klatce, także u lekarza (mowa od 1,50 s) i u Pawła w UJ12-11 (mówi bezgłośnie dopiero w klipie) [B-113, K-17]. Mówiący ma usta widoczne, niezasłonięte [B-112].
+
+**6. Zakazy w każdym poleceniu obrazu i wideo:** nikt się nie kłania, także przy rozłączeniu i na ekranach (negative: „bowing, head bow”); kiwnięcie Agi w UJ12-09 (0–0,6 s) jest w karcie i jest dozwolone [ECHO-190, B-193, KK-01]. Brak napisów, liter, cyfr, logo, flag i interfejsu wideorozmowy w kadrze (ekrany, laptop, zegar, identyfikator, korytarz, tło lekarza); „T−7” tylko w montażu [K-13; sek. 0 wiersz „T−7”]. 16:9 bez pasów [B-103, K-14]. Słowa zakazane tylko w negative prompt; część pozytywna bez przeczeń (brief sek. 2.4). Lekcje z oceny klatek sc. 7–8 (`OCENA_KLATEK_sc7_sc8_r1.md`): kolor i światło ścian jak na referencji M13 (granat, nie szarość), bez resztek poprzedniej wersji, bez wymyślonych uchwytów i sprzętów, kadr nie ciaśniejszy niż w karcie, bez sobowtórów, bez kopiowania kadru z innego ujęcia (wyjątek z karty: UJ12-08 = ta sama klatka co UJ12-02).
+
+**7. Okna mowy z plików (pomiar 2026-12-09, ffprobe + szczyt w ramkach 10 ms, mowa = ≥ 3 ramki > −35 dBFS, scalenie przerw < 0,2 s; kontrolnie `silencedetect` −35/−40 dB, d = 0,2 s)** [ECHO-180, ECHO-213; B-197, B-199; `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 11”]. Mowa startuje w klipie przy 1,50 s (plik przesunięty o 1,50 − początek mowy). Obowiązuje zamiast okien w sek. 4:
+   | Ujęcie | Plik (`media/elevenlabs_nowe/E01/`) | ffprobe [s] | Mowa w pliku (netto) | Pauzy ≥ 0,2 s w pliku | **Okno ust w klipie** | Pauzy w klipie | Klip [s] / zapas po mowie | Było w sek. 4 |
+   |---|---|---|---|---|---|---|---|---|
+   | UJ12-02 | `E01-S07-001.mp3` | 7,31 | 0,06–6,76 (6,70) | 2,68–2,95; 3,90–4,57 (granica zdań) | **1,50–8,20** | 4,12–4,39; 5,34–6,01 | 11 / 2,80 | 1,50–8,48 |
+   | UJ12-03 | `E01-S07-002_v2.mp3` (Kinga) | 1,65 | 0,19–1,24 (1,05) | — | **1,50–2,55** | — | 4 / 1,45 | 1,50–1,90 (plik 047 = zły głos) |
+   | UJ12-04/05 | `E01-S07-003.mp3` | 12,83 | 0,10–12,28 (12,18) | 1,05–1,76; 5,12–5,37; 7,00–7,25; 7,71–8,42; 9,88–10,42; 10,62–10,82 | **1,50–13,68** | 2,45–3,16 (po „Chromosom Y.”); 6,52–6,77; 8,40–8,65; 9,11–9,82 (przed „To nie jest…”); 11,28–11,82 (przed „Nikt…”); 12,02–12,22 (po „Nikt”) | 15 / 1,32 | 1,50–13,92 |
+   | UJ12-07 | `E01-S07-004.mp3` | 1,65 | 0,18–1,57 (1,39) | — | **1,50–2,89** | — | 5 / 2,11 | 1,50–3,15 |
+   | UJ12-08 | `E01-S07-005_v2.mp3` („wu-ha-o”) | 5,72 | 0,11–5,52 (5,41) | 2,44–3,02 (granica zdań) | **1,50–6,91** | 3,83–4,41 | 10 / 3,09 | 1,50–6,94 (stary plik z „WHO” literowo) |
+   Skutki w sek. 4 (tylko czasy, akcja bez zmian): UJ12-03 — Aga czeka z zamkniętymi ustami od 2,55 s (było 1,9); UJ12-07 — wydech od 2,9 s; UJ12-02/-04/05/-08 — gesty mimiczne (brwi, mrugnięcie, pochylenie) przypadają w tych samych miejscach zdań, czasy przesunąć do pauz z tabeli. **Nie używać:** `E01-S07-005.mp3` (WHO literowo, ECHO-189), pliku 047 (głos Dąbrowskiego, B-199), plików `_proba1`. Brakujących nagrań kwestii: **brak** (5/5). Do odsłuchu: „wu-ha-o” w `E01-S07-005_v2.mp3` (WY-03, nierozstrzygnięty — **S11-D6**). Efekty (klik touchpada, krzesło na kółkach, dłoń o szybę, ton łącza) i muzyka sceny 11 — nie istnieją (w `media/muzyka/E01/` brak pliku sceny 11) [ECHO-174, ECHO-179].
+
+**8. ECHO-218 (test dźwięku natywnego Seedance):** pierwsze klipy tej sceny, jeśli trafią do testu, generujemy z dźwiękiem natywnym i BEZ zakazu muzyki i mowy w poleceniu; zapisy „bez muzyki” w sek. 4 dotyczą klipów docelowych po rozstrzygnięciu Q41. **ECHO-219:** wynik czatu GPT to tylko kontrola wstępna; klatkę akceptuje wewnętrzna weryfikacja Claude (Evaluator + Final Control).
+
+**9. Otwarte decyzje S11-Dn i macierz blok × decyzja** (ta sama w nagłówkach bloków i sek. 6 briefu, w analizie sek. 7 i w instrukcji czatu krok 5; policzona skryptem z treści promptów). Bez decyzji czat generuje wariant domyślny i oznacza plik `_DOMYSLNY`; żadna decyzja nie ma statusu BLOKADA ani „czekać”.
+   - **S11-D1 — barwa sceny (RZ-05, sek. 5 pkt 8f):** A chłodna, ekrany głównym źródłem światła (domyślnie; [BEAT] L17, A05 KL-04c, referencje M13); B ciepła, złocista „Warszawa teraźniejszość” ([NOTA] L24) — wtedy nowa wersja M13 i wszystkich klatek sali.
+   - **S11-D2 — tło gabinetu lekarza (brak referencji miejsca, sek. 5 pkt 8g):** A ciemne, nieostre wnętrze gabinetu wieczorem: gładka ściana i ciepła lampka biurkowa (domyślnie, sek. 1); B jasny szpitalny pokój lekarski; C inne wskazane przez właściciela.
+   - **S11-D3 — drzwi w widoku na wschód:** A jedne drzwi w ścianie W, w widoku E poza kadrem, w miejscu drzwi z `widok_E` gładka granatowa ściana (domyślnie; mapa sek. 1, `glowny`); B drzwi jak na `widok_E`, w ścianie E na lewo od szyby, zamknięte — zmiana geografii sek. 1 (dwie pary drzwi albo przeniesienie drzwi z UJ12-01/-06).
+   - **S11-D4 — Q-08, kadr UJ12-08:** A obraz kamerki lekarza (domyślnie; karta, BEAT 8); B twarz Agi słuchającej, lekarz z offu (ROZP L850) — zmiana kadru i akcji UJ12-08.
+   - **S11-D5 — Q-09 i Q-06:** A Paweł bez śmiechu, myśl „Chromosom Y…” niewypowiedziana (domyślnie, karta); B krótki śmiech Pawła / myśl szeptem z offu. Nie zmienia żadnej klatki (usta zamknięte) — tylko wideo i audio UJ12-11, -13.
+   - **S11-D6 — odsłuch „wu-ha-o” (WY-03) w `E01-S07-005_v2.mp3`:** A przyjąć; B nagrać ponownie (wtedy przeliczyć okno UJ12-08). Tylko audio.
+   - Przyjęte 2026-12-05 („Akceptuję poprawki”, `DECYZJE_karty_ujec.md`): sek. 0 tej karty, w tym pełny kadr kamerki lekarza (sek. 5 pkt 8a), rozmowa na ekranach ściennych + laptop (8b), Q-05 A (8c), głos bez pogłosu (8e).
+
+   | Blok briefu (ujęcie) | Zależność |
+   |---|---|
+   | BZ1 sala, rozmowa na ekranach | ZALEŻNE OD S11-D1, S11-D2 |
+   | BZ2 sala, ekrany ciemne | ZALEŻNE OD S11-D1 |
+   | BZ3 korytarz przez szybę (POV) | ZALEŻNE OD S11-D1 |
+   | 1 (UJ12-01) | ZALEŻNE OD S11-D1, S11-D2 |
+   | 2 (UJ12-02) | ZALEŻNE OD S11-D2 |
+   | 3 (UJ12-03) | ZALEŻNE OD S11-D1 |
+   | 4 (UJ12-04/05) | ZALEŻNE OD S11-D2 |
+   | 5 (UJ12-06) | ZALEŻNE OD S11-D1, S11-D2 |
+   | 6 (UJ12-07) | ZALEŻNE OD S11-D1 |
+   | 7 (UJ12-08) | ZALEŻNE OD S11-D2, S11-D4 |
+   | 8 (UJ12-09) | ZALEŻNE OD S11-D1 |
+   | 9 (UJ12-10, start i koniec) | ZALEŻNE OD S11-D1, S11-D3 |
+   | 10 (UJ12-11) | ZALEŻNE OD S11-D1 |
+   | 11 (UJ12-12) | ZALEŻNE OD S11-D1 |
+   | 12 (UJ12-13) | ZALEŻNE OD S11-D1 |
+   S11-D5 i S11-D6 nie dotyczą żadnego bloku obrazu. **TERAZ można generować wszystkie bloki (BZ1–BZ3, 1–12, w tym koniec bloku 9), każdy w wariancie domyślnym z dopiskiem `_DOMYSLNY`**; po decyzji zgodnej z domyślną dopisek się usuwa, po innej blok generuje się ponownie. Kolejność: blok 2 → BZ1 → BZ2 → BZ3 → bloki 1, 3–12 (brief sek. 0).
+
+**10. Liczba ujęć:** 12 klipów (UJ12-01…13, UJ12-04/05 jako jeden); tryb klatek (start + koniec) tylko UJ12-10. Klatki bazowe karty sek. 5: pkt 1 → BZ1, pkt 2 → BZ2, pkt 3 → blok 9, pkt 4 → blok 2 (ta sama klatka dla UJ12-02, -04/05, -08), pkt 5 → BZ3, pkt 6 → blok 3 (klatka startowa UJ12-03 jest bazą dla UJ12-07 i -09).
 
 ## 0. Co zmieniam względem planu UJ12 (i dlaczego — z rejestru błędów)
 
@@ -114,7 +189,7 @@ fragment z pliku S07-002 (sek. 5).
 
 | Rekwizyt | UJ12-01 | UJ12-02 | UJ12-03 | UJ12-04/05 | UJ12-06 | UJ12-07 | UJ12-08 | UJ12-09 | UJ12-10 | UJ12-11 | UJ12-12 | UJ12-13 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Drzwi sali | zamknięte | (poza kadrem) | (poza kadrem) | (poza kadrem) | zamknięte | (poza kadrem) | (poza kadrem) | (poza kadrem) | zamknięte (lewa krawędź, jeśli w kadrze) | — | — | zamknięte (jeśli w tle) |
+| Drzwi sali | zamknięte | (poza kadrem) | (poza kadrem) | (poza kadrem) | zamknięte | (poza kadrem) | (poza kadrem) | (poza kadrem) | zamknięte (lewa krawędź, jeśli w kadrze — ZALEŻNE OD S11-D3, A0.3 pkt 1) | — | — | zamknięte (jeśli w tle) |
 | Ekrany ścienne | rozmowa: lewy = lekarz duży, prawy = 4 kafelki | — | blask na twarzy z lewej | — | rozmowa, wszyscy milczą | blask z lewej | — | 1,4–1,9 s gasną | ciemne | — | — | ciemne (w tle, nieostre) |
 | Laptop | otwarty, ekranem do Agi, świeci | — | (poza kadrem) | — | otwarty, świeci | (poza kadrem) | — | widoczny w lewym dolnym rogu, tyłem pokrywy; 1,4 s ciemnieje; zostaje otwarty | otwarty, ciemny, na stole | — | — | — |
 | Dłonie Agi | złożone na stole | — | złożone (poza kadrem) | — | złożone na stole | złożone (poza kadrem) | — | 0,6–1,4 PRAWA do touchpada, do 2,2 wraca na stół | 0–0,8 obie na podłokietnikach, potem wzdłuż ciała | (Aga poza kadrem) | 1,5–3,0 PRAWA unosi się i kładzie płasko na szybie | prawa na szybie (poza kadrem, prawa dolna krawędź) |
@@ -154,7 +229,7 @@ closed” (gdy sala w kadrze), zakaz tekstu (identyfikator, zegar, ekrany bez na
   wynosi już kilkadziesiąt procent wśród hospitalizowanych.” (brwi lekko ściągnięte przy „kilkadziesiąt”); 5,50–6,07
   pauza, usta zamknięte; 6,07–8,48 **mówi** „Samo leczenie objawowe nie daje efektów.”; 8,5–11,0 milknie, trzyma wzrok w
   obiektywie, wydech nosem.
-- **Okno ust:** lekarz 1,50–8,48 (E01-S07-001, mowa netto 6,98 s; pauza w pliku 4,00–4,57 → w klipie 5,50–6,07).
+- **Okno ust:** [NIEAKTUALNE — obowiązuje A0.3 pkt 7, ECHO-180] lekarz 1,50–8,48 (E01-S07-001, mowa netto 6,98 s; pauza w pliku 4,00–4,57 → w klipie 5,50–6,07).
 - **Koniec:** patrzy w obiektyw, usta zamknięte.
 - **NIGDY:** brak ramienia/głowy kogokolwiek na pierwszym planie; brak napisów, nazwisk i paska interfejsu; nie zdejmuje
   okularów; dłonie poza kadrem.
@@ -167,7 +242,7 @@ closed” (gdy sala w kadrze), zakaz tekstu (identyfikator, zegar, ekrany bez na
 - **Start:** siedzi prosto, dłonie złożone na stole (poza kadrem), patrzy w lewo.
 - **Sekunda po sekundzie:** 0–1,3 patrzy na ekran, nieruchoma; 1,3–1,5 krótki wdech; 1,50–1,90 **mówi** „Mechanizm?”,
   brwi minimalnie w górę; 1,9–4,0 czeka, usta zaciśnięte, wzrok na ekranie.
-- **Okno ust:** Aga 1,50–1,90 (E01-S07-002; „plik wspólny: okno z planu” — 0,4 s; „one short word, mouth moves only about
+- **Okno ust:** [NIEAKTUALNE — obowiązuje A0.3 pkt 7, ECHO-180] Aga 1,50–1,90 (E01-S07-002; „plik wspólny: okno z planu” — 0,4 s; „one short word, mouth moves only about
   0.4 s”). UWAGA: plik ma 7,75 s mowy w trzech fragmentach (0–4,58 / 4,98–6,03 / 6,62–7,75 s) — **do odsłuchu i wycięcia
   przez właściciela przed generowaniem**; jeśli wycięte słowo trwa dłużej niż 0,4 s, okno wydłużyć do realnej mowy.
 - **Koniec:** jak start, usta zamknięte.
@@ -183,7 +258,7 @@ closed” (gdy sala w kadrze), zakaz tekstu (identyfikator, zegar, ekrany bez na
   9,32–9,92 pauza: minimalnie pochyla się ku obiektywowi, wzrok prosto w kamerę; 9,92–11,55 **mówi** „To nie jest mutacja
   naturalna.”; 11,55–11,92 pauza; 11,92–13,92 **mówi** „Nikt nie ewoluuje z taką precyzją.” (brwi ściągnięte na „Nikt”,
   ostatnie słowa ciszej); 13,92–15,0 cisza na łączu: usta zamknięte, szczęka napięta, wzrok nie schodzi z obiektywu.
-- **Okno ust:** lekarz 1,50–13,92 (E01-S07-003, mowa netto 12,42 s). Plik dopasowania podawał dla dwóch klipów: UJ12-04
+- **Okno ust:** [NIEAKTUALNE — obowiązuje A0.3 pkt 7, ECHO-180] lekarz 1,50–13,92 (E01-S07-003, mowa netto 12,42 s). Plik dopasowania podawał dla dwóch klipów: UJ12-04
   1,50–10,00 („ciąg dalej”) i UJ12-05 1,00–4,92 (razem 8,50 + 3,92 = 12,42 s) — po złączeniu jedno okno. Granica zdań
   (koniec K03a / początek K03b) zmierzona w pliku: pauza 7,82–8,42 s → w klipie 9,32–9,92 s.
 - **Koniec:** patrzy w obiektyw, milczy.
@@ -207,7 +282,7 @@ closed” (gdy sala w kadrze), zakaz tekstu (identyfikator, zegar, ekrany bez na
 - **Sekunda po sekundzie:** 0–1,2 nieruchomo, wzrok „przez” ekran; 1,2–1,5 cichy wdech; 1,50–3,15 **mówi** prawie
   szeptem, do siebie, usta ledwo się poruszają, brwi lekko ściągnięte; 3,2–5,0 cichy wydech, usta zamknięte, wzrok bez
   ruchu.
-- **Okno ust:** Aga 1,50–3,15 (E01-S07-004, mowa netto 1,65 s; „one short whispered line, mouth moves only about 1.65 s”).
+- **Okno ust:** [NIEAKTUALNE — obowiązuje A0.3 pkt 7, ECHO-180] Aga 1,50–3,15 (E01-S07-004, mowa netto 1,65 s; „one short whispered line, mouth moves only about 1.65 s”).
 - **Koniec:** nieruchoma, usta zamknięte.
 - **NIGDY:** łzy, drżenie ust, gest; nikt w odbiciu ani w tle.
 
@@ -218,7 +293,7 @@ closed” (gdy sala w kadrze), zakaz tekstu (identyfikator, zegar, ekrany bez na
 - **Sekunda po sekundzie:** 0–1,5 zatrzymanie, wzrok w obiektywie, nieruchomo; 1,50–4,12 **mówi** urzędowo „Mechanizm
   wyklucza ewolucję naturalną.”; 4,12–4,66 pauza; 4,66–6,94 **mówi** „WHO i Interpol prowadzą śledztwo.” (lekko przymyka
   powieki przy „Interpol”); 6,94–10,0 milknie, patrzy w obiektyw, raz mruga ok. 8,0.
-- **Okno ust:** lekarz 1,50–6,94 (E01-S07-005, mowa netto 5,44 s; pauza w pliku 2,62–3,16 → w klipie 4,12–4,66).
+- **Okno ust:** [NIEAKTUALNE — obowiązuje A0.3 pkt 7, ECHO-180] lekarz 1,50–6,94 (E01-S07-005, mowa netto 5,44 s; pauza w pliku 2,62–3,16 → w klipie 4,12–4,66).
 - **Koniec:** patrzy w obiektyw, milczy (koniec klipu przycinany w montażu na cięcie do UJ12-09).
 - **NIGDY:** napisy, logo WHO/Interpolu, flagi; nikt drugi w kadrze.
 
