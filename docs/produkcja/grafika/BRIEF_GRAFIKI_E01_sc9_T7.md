@@ -9,10 +9,10 @@ Plik dla zewnętrznego systemu generowania obrazów (czat). Ten plik nic nie gen
 ## 0. Instrukcja dla właściciela (jak tego użyć)
 
 1. Najprościej: daj czatowi plik `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc9_T7.md` (czat sam pobiera wszystko z GitHuba pełnymi adresami).
-2. Ręcznie: nowy czat → klatki STYL (sek. 1) → blok „WKLEJ NAJPIERW” z obrazami pod nim → bloki z sek. 5 po kolei (B1, B2, bloki 1–12, BT1–BT3, bloki 13–19). Do każdej wiadomości jeden blok i pliki z pola „Dołącz”.
+2. Ręcznie: nowy czat → klatki STYL (sek. 1) → blok „WKLEJ NAJPIERW” z obrazami pod nim → bloki z sek. 5 po kolei (B1, B2, bloki 1–12 bez ON HOLD), blok FA z sek. 4A (kwadrat 1:1, nie klatka), potem BT1–BT3, bloki 13–19. Do każdej wiadomości jeden blok i pliki z pola „Dołącz”.
 3. Po każdym obrazie: kontrola wg `media/grafika_brief/INSTRUKCJA_WERYFIKACJI_ZDJEC.md` (procedura) i sek. 2.4 tego briefu; dobry → zapisz pod nazwą z bloku i napisz „dalej”; zły → napisz, co poprawić (tylko to miejsce).
 4. Proporcje: każdy prompt mówi „landscape 16:9 widescreen (target 1920x1080)”; obraz z pasami lub w innych proporcjach odrzuć (B-103, K-14).
-5. **Pomiń** bloki oznaczone **WSTRZYMANE** (UJ13-07, UJ13-09 — decyzja D-S9-1). Bloki oznaczone **ZALEŻNE OD D-…** rób w wariancie domyślnym z sek. 6: D-S9-2 (B1, B2, UJ13-01, -06, -10, -11), D-S9-3 (B1, B2, UJ13-01, -04, -05, -06, -10), D-T7-3 (BT1, BT2, UJ10-01…03), D-T7-4 i D-T7-6 (BT3, UJ10-04, -05), D-T7-5 i D-T7-7 (UJ10-06, -07). Dopisek „(nie zmienia klatki)” przy D-S9-4, -5, -6 i D-T7-1 — nic nie zmieniaj. Po innej decyzji właściciela poprawia się tylko bloki od niej zależne.
+5. **Blok FA** (sek. 4A; po bloku 12, przed BT1): zdjęcie profilowe Agi z dziewczynkami — obraz do Twojej akceptacji PRZED wideo (ECHO-230). **Pomiń** bloki oznaczone **ON HOLD** (UJ13-07, UJ13-09): nie mają promptu, czekają na akceptację FA (D-S9-1 zamknięte przez ECHO-230). Bloki oznaczone **ZALEŻNE OD D-…** rób w wariancie domyślnym z sek. 6: D-S9-2 (B1, B2, UJ13-01, -06, -10, -11), D-S9-3 (B1, B2, UJ13-01, -04, -05, -06, -10), D-T7-3 (BT1, BT2, UJ10-01…03), D-T7-4 i D-T7-6 (BT3, UJ10-04, -05), D-T7-5 i D-T7-7 (UJ10-06, -07). Dopisek „(nie zmienia klatki)” przy D-S9-4, -5, -6 i D-T7-1 — nic nie zmieniaj. Po innej decyzji właściciela poprawia się tylko bloki od niej zależne.
 6. Gotowe pliki: `media/grafika_wyniki/E01_sc9_T7/` (sek. 7).
 
 ## 1. WKLEJ NAJPIERW (instrukcja dla czatu)
@@ -99,12 +99,12 @@ Reply now only with: "Ready. Waiting for block B1."
 | Postać | Wiek | Twarz | Włosy | Strój | Rekwizyty | Ciągłość | Referencje (dołączać) | Źródło |
 |---|---|---|---|---|---|---|---|---|
 | **Vera** (sc. 9) | 64 | szczupła twarz ze zmarszczkami, jasne szaroniebieskie oczy | krótkie, potargane, siwe z jasnoblond pasmami | ciemnografitowa luźna koszulka z dzianiny z krótkim rękawem na czarnej bluzce z długim rękawem; ciemne proste spodnie; płaskie czarne buty; bez biżuterii i okularów | telefon (PRAWA ręka); wydruk przesuwa PRAWA ręka | jedyna postać; w ujęciach z twarzą patrzy w LEWO kadru; twarz jak w sc. 1 (ok. 32 s, w kapturze BSL-4) | `VERA_dzis64_glowny`, `_3_4_lewo`, `_profil_lewo`, `_tyl`, `_sylwetka` (folder `media/referencje/postacie/`) | karta sc. 9 sek. 2, A0.3 pkt 6 |
-| **Aga** (tylko na zdjęciu w telefonie) | 34 | jak na referencji | ciemnobrązowe do ramion, z grzywką | zwykłe ubranie (BEZ białego fartucha z referencji) | — | tylko w okrągłym zdjęciu, UJ13-07/-09 (WSTRZYMANE) | `AGA_dzis34_glowny` (tylko twarz i włosy) | karta sc. 9 sek. 2 |
-| **Dwie małe dziewczynki** (tylko na zdjęciu) | BRAK DANYCH | BRAK DANYCH | BRAK DANYCH | BRAK DANYCH | — | **BLOKADA — brak referencji** (LK-05; D-S9-1) | brak | karta sc. 9 sek. 2, A0.3 pkt 8 |
+| **Aga** (tylko na zdjęciu w telefonie) | dorosła, jak na referencji (w promptach bez liczby) | jak na referencji | ciemnobrązowe proste, bob między brodą a ramionami, miękka grzywka na bok (wg obrazu referencji) | zwykłe ubranie (BEZ białego fartucha z referencji) | — | tylko w zdjęciu FA (sek. 4A); UJ13-07/-09 ON HOLD do akceptacji FA | `AGA_dzis34_glowny` (tylko twarz i włosy) | karta sc. 9 sek. 2 |
+| **Dwie małe dziewczynki** (tylko na zdjęciu) | „two little girls, young children” — bez liczby lat (ECHO-223, ECHO-230) | wybiera generator; do akceptacji właściciela | j.w. | j.w. | — | tylko w zdjęciu FA (sek. 4A); D-S9-1 **zamknięte przez ECHO-230** (wariant B) | brak — wzorcem po akceptacji jest obraz FA | karta sc. 9 sek. 2, A0.3 pkt 8; ECHO-230 |
 | **Karolina** (T−7, tylko dłonie) | 19 | — (poza kadrem) | — (poza kadrem) | podwinięte rękawy oliwkowozielonej kurtki koszulowej | telefon w obu dłoniach | jasna skóra, krótkie naturalne paznokcie, bez pierścionków | `KAROLINA_19_glowny`, `_3_4_prawo` | karta T−7 sek. 2 |
 | **Statyści** (T−7) | dorośli, różny wiek | nierozpoznawalni (tył, profil) | różne | stonowane kurtki i płaszcze; bez maseczek | 2 osoby (szpital: 4. i 9.) i 1 osoba (apteka: 6.) — telefon w PRAWEJ ręce, ekran ciemny | szpital 13 osób, apteka 6 (2. w szarym płaszczu) | brak (opis z karty) | karta T−7 sek. 2, UJ10-04/-05 |
 
-**Referencje myląco podobne — NIE używać:** `VERA_P1_24_*`, `VERA_P2_35_*`, `VERA_P3_49_*`, `VERA_P4_52_*` (Vera w innym wieku), `AGA_P3_19_*` (Aga w wieku 19 lat — nie Karolina), `AGA_dzis34_*` poza twarzą na zdjęciu, klatki STYL (Vera 24, Dąbrowski 30, Marta).
+**Referencje myląco podobne — NIE używać:** `VERA_P1_24_*`, `VERA_P2_35_*`, `VERA_P3_49_*`, `VERA_P4_52_*` (Vera w innym wieku), `AGA_P3_19_*` (Aga ze sceny 10 — nie Karolina), `AGA_dzis34_*` poza twarzą na zdjęciu, klatki STYL (Vera 24, Dąbrowski 30, Marta).
 
 ## 4. Karty lokacji
 
@@ -129,6 +129,83 @@ Reply now only with: "Ready. Waiting for block B1."
 
 ### 4.5 Telefon Karoliny (T−7, UJ10-06…07)
 - **Brak referencji miejsca i rekwizytu.** Tło ciemne, nieostre, daleka ciepła lampka (D-T7-5). Telefon wg D-T7-7: ciemny ekran z cienką ramką, różowo-miedziana rama boczna (sc. 2, ok. 40 s), tył jasnoniebieski (sc. 2, ok. 47 s), bez logo. Wynik UJ10-06 = referencja telefonu dla UJ10-07.
+
+## 4A. Zdjęcie profilowe w telefonie — obraz do akceptacji właściciela PRZED wideo (ECHO-230)
+
+**Lekcje z paczki 01 sc. 7–8 → co zmieniono tutaj** (ECHO-227 z uzupełnieniem; BG-07):
+
+| Lekcja z paczki 01 (źródło) | Co zmieniono w tym bloku |
+|---|---|
+| Klatki z małą Agą zrobione bez decyzji D2 i bez referencji; brief dawał wariant domyślny dla ujęć wstrzymanych (B-238; FC P01-b, P01-c) | D-S9-1 zamknięte przez ECHO-230 PRZED blokiem; obraz FA jest osobnym obrazem do akceptacji; UJ13-07 i UJ13-09 mają status ON HOLD i nie mają promptów (bez wariantu domyślnego) |
+| Blok HOLD dołączał odrzuconą klatkę i nie dziedziczył jej statusu (OCENA_POPRAWKI r1, poz. 2; FC P01-c UJ8-29) | Macierz zależności niżej: FA → blok 7 → blok 9; oba dziedziczą ON HOLD; żaden blok gotowy nie dołącza FA ani bloków 7/9 |
+| Prompty wymagały „attached STYL frames” bez wskazania plików (OCENA_POPRAWKI r1, poz. 1) | W polu „Dołącz” bloku FA jawnie 12 URL klatek STYL i URL referencji Agi |
+| Dwa możliwe źródła jednej bazy („your own B2 if you still have it”, niejednoznaczne odbicie M10) (OCENA_POPRAWKI r1, pkt 5) | Jedno źródło na rolę: twarz i włosy Agi tylko z `AGA_dzis34_glowny.jpg`; po akceptacji jedynym źródłem zdjęcia w UJ13-07/-09 jest zaakceptowany plik FA z repozytorium |
+| Liczba lat dziecka i negacje w promptach pozytywnych (ECHO-223; OCENA_POPRAWKI r1, pkt 3) | Dziewczynki: „two little girls, young children”, bez liczby lat; zakazy tylko w negative; grep wykonany (sek. 4A.4) |
+| Liczenie osób i obiektów zawodziło (B-231; FC P01-a, P01-d) | „Exactly three people in the picture” + lista kontrolna akceptacji z liczeniem postaci na powiększeniu |
+| Plik i status gubione między wersjami (B-237) | Stała nazwa pliku wyniku; akceptacja = zapis decyzji właściciela, dopiero potem prompty bloków 7 i 9 |
+
+### 4A.1 Status decyzji
+- **D-S9-1 — ZAMKNIĘTE przez ECHO-230** (Q45 = B, 2026-12-09): zdjęcie generujemy według karty (sc. 9 sek. 2, UJ13-07 „Metoda”), wygląd do akceptacji właściciela przed wideo. Wieku dziewczynek nie podajemy liczbą (ECHO-223).
+- Karta sceny 9 filmu = `docs/produkcja/wideo/KARTY_UJEC_scena8.md` (dawna numeracja, `NUMERACJA_SCEN_E01.md`): sek. 2 (Aga — tylko twarz i włosy z `AGA_dzis34_glowny`, bez fartucha; dziewczynki — małe, przy Adze, w słońcu), A0.3 pkt 8, UJ13-07 (Metoda: „Do akceptacji właściciela przed wideo”).
+- Włosy: karta mówi „do ramion z grzywką”; obraz referencji pokazuje prosty bob między brodą a ramionami z grzywką na bok — prompt idzie za obrazem referencji (B-004, K-01).
+
+### 4A.2 Blok FA — zdjęcie profilowe „Aga with two little girls in a sunny park” — OBRAZ DO AKCEPTACJI WŁAŚCICIELA PRZED WIDEO
+
+| Pole | Wartość |
+|---|---|
+| Co to jest | NIE klatka filmu: płaski obraz zdjęcia, który pojawi się w okrągłym polu kontaktu na ekranie telefonu Very |
+| Format | kwadrat 1:1 (cel 1024×1024); postacie w środkowym kole (kadrowanie do koła); wyjątek od reguły 16:9, bo to nie klatka |
+| Kto | Aga (dorosła, twarz i włosy z referencji, zwykłe ubranie) + dwie małe dziewczynki; dokładnie 3 osoby |
+| Dołącz (obrazy z repo) | 12 klatek STYL (URL niżej); `media/referencje/postacie/AGA_dzis34_glowny.jpg` (TYLKO twarz i włosy) |
+| Plik wyniku | `E01_SC09_FOTO_Aga_z_dziewczynkami.png` → `media/grafika_wyniki/E01_sc9_T7/` |
+| Status | GOTOWE do wykonania; wynik = do akceptacji właściciela |
+
+Klatki STYL (wzór wyłącznie kreski i cieniowania):
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t050.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t076.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t084.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t100.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t001.5s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t006.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t012.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t040.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t057.0s.png
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc06_t069.0s.png
+
+Referencja Agi: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/AGA_dzis34_glowny.jpg
+
+Prompt — obraz FA:
+```text
+STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours; the same drawing style as the attached STYL frames. FORMAT: one single still image, square 1:1 (target 1024x1024), full frame; the three figures sit inside the central circle of the square, with calm park background in the corners, so the picture can be cropped to a round profile photo. SUBJECT: a warm family snapshot used as a phone contact photo. Aga, an adult woman, the same woman as in the attached Aga image, same face: soft jaw, large dark-brown eyes under straight dark eyebrows, fair skin; dark-brown straight hair cut in a bob between chin and shoulders, a soft side-swept fringe, exactly as in the attached Aga image; ordinary casual everyday clothes in soft colours. She crouches between two little girls, young children, one on each side, her arms around their shoulders; the girls are clearly small young children beside her. All three look at the camera and smile gently with closed lips. PLACE AND LIGHT: a sunny city park on a summer afternoon: green grass, leafy trees, warm golden daylight, soft blue sky, a gentle blur in the background. COMPOSITION: medium shot of the three figures from the knees up, centred, faces in the upper middle of the square, eye-level camera. Exactly three people in the picture: Aga and the two girls; open grass and trees around them.
+```
+
+Negative prompt:
+```text
+text, letters, numbers, logo, watermark, caption, frame border, round mask drawn on the image, black bars, photorealistic, 3D render, white doctor's coat, stethoscope, ID badge, lanyard, extra person, fourth person, people in the background, duplicated person, extra fingers, extra hands, extra limbs, teenager, adult-looking girls, open mouth, bowing, night, winter, snow, rain, phone frame, phone interface, icons
+```
+
+### 4A.3 Akceptacja i ujęcia zależne (ON HOLD)
+- **Lista kontrolna akceptacji FA:** dokładnie 3 postacie (policzone na powiększeniu); twarz i włosy Agi zgodne z `AGA_dzis34_glowny`; bez fartucha, stetoskopu i identyfikatora; dziewczynki wyraźnie małe; słoneczny park, ciepłe dzienne kolory; zero tekstu; usta zamknięte; postacie mieszczą się w kole wpisanym w kwadrat.
+- Akceptacja = decyzja właściciela zapisana jako ECHO; zaakceptowany plik zostaje w `media/grafika_wyniki/E01_sc9_T7/E01_SC09_FOTO_Aga_z_dziewczynkami.png` i jest jedynym wzorem zdjęcia.
+- **Zdjęcie jest widoczne na ekranie telefonu w UJ13-07** (blok 7: ekran ok. 60% kadru, okrągłe zdjęcie kontaktu) **i w UJ13-09** (blok 9: ten sam kontakt, ekran lekko ku kamerze). W obu ujęciach **wkleja się zaakceptowany obraz FA**: dołączony do promptu klatki jako jedyne źródło treści zdjęcia, a okrągłe pole na ekranie wypełnia się w obróbce zaakceptowanym FA przyciętym do koła (identyczne w obu ujęciach; karta UJ13-07: zdjęcie się nie zmienia).
+- **UJ13-07 i UJ13-09 (klatki i wideo) = ON HOLD do akceptacji FA.** Prompty tych bloków zostaną dopisane po akceptacji, po bramce gotowości (BG-01…BG-07). UJ13-08 (telefon poza kadrem) nie zależy od FA.
+
+**Macierz zależności (identyczna w instrukcji dla czatu):**
+
+| Block | Attaches (results of other blocks) | Status |
+|---|---|---|
+| FA (profile photo) | none (repository files only: 12 STYL frames, `AGA_dzis34_glowny.jpg`) | READY: image for owner acceptance (ECHO-230) |
+| 6 (UJ13-06) | B2 | ready (FA independent) |
+| 7 (UJ13-07) | FA after owner acceptance; result of block 6 | ON HOLD until the owner accepts FA |
+| 8 (UJ13-08) | B2 | ready (phone outside the frame; FA independent) |
+| 9 (UJ13-09) | result of block 7; B1 | ON HOLD (inherits from block 7) |
+
+### 4A.4 Kontrola tej sekcji
+- `grep` cyfr obok słów lat/years/age/old w wierszach z Agą lub dziewczynkami w briefie i instrukcji: 0 trafień.
+- `grep -i "not\|no \|without\|don't"` w promptach pozytywnych sekcji 4A: 0 trafień.
+- Macierz zależności w briefie i instrukcji porównana skryptem: identyczna.
 
 ## 5. Bloki do wklejania po kolei
 Każdy blok jest samodzielny: zawiera styl, format, światło, miejsce, opis postaci i zasady. Nazwa pliku wyniku jest w polu „Plik wyniku”. Ścieżki w „Dołącz” to pliki repozytorium (URL raw: prefiks z `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc9_T7.md`); „wynik bloku …” to obraz zrobiony wcześniej przez czat.
@@ -309,7 +386,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, reflection of a person in the window, second woman, open door, light from a corridor, readable screen, open mouth, phone in hand, phone at the ear, glowing phone screen
 ```
 
-#### Blok 7 — Scena 9, UJ13-07 — **WSTRZYMANE (wizerunek dziewczynek, D-S9-1)**; ZALEŻNE OD D-S9-4, D-S9-6 (nie zmienia klatki)
+#### Blok 7 — Scena 9, UJ13-07 — **ON HOLD do akceptacji zdjęcia FA (sek. 4A; D-S9-1 zamknięte przez ECHO-230)**; ZALEŻNE OD D-S9-4, D-S9-6 (nie zmienia klatki)
 
 | Pole | Wartość |
 |---|---|
@@ -320,18 +397,10 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | — |
 | Czy mówi w tym ujęciu | nie |
 | Ciągłość | ten sam telefon co w UJ13-06; ekran świeci; imię „Aga” (TE04) tylko w montażu |
-| Dołącz (obrazy z repo) | wynik bloku 6 `E01_SC09_UJ13-06_start.png` (telefon, dłoń); `media/referencje/postacie/AGA_dzis34_glowny.jpg` (TYLKO twarz i włosy Agi; bez białego fartucha) |
+| Dołącz (obrazy z repo) | wynik bloku 6 `E01_SC09_UJ13-06_start.png` (telefon, dłoń); zaakceptowany obraz FA `media/grafika_wyniki/E01_sc9_T7/E01_SC09_FOTO_Aga_z_dziewczynkami.png` (treść okrągłego zdjęcia, wklejana) |
 | Plik wyniku | `E01_SC09_UJ13-07_start.png` |
 
-Prompt — klatka startowa:
-```text
-STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, no photographic look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame, no black bars, no borders, no panel frames, no speech bubbles. TIME AND LIGHT: present day, Oslo, late evening, night outside: the room is dark in cool, muted navy-grey tones; the ONLY warm light is the black desk lamp on its arm (a warm pool of light on the desk); the laptop screen gives a cool glow; outside the window small warm city lights over dark water and hills. Cold, quiet palette. SHOT (START FRAME): close-up of the black smartphone (no logo) held in Vera's RIGHT hand, the screen seen straight on and filling about 60% of the frame; her fingers on the edge of the phone, her thumb near the bottom edge of the screen. Behind: the blurred desk and the warm pool of the desk lamp. ON THE SCREEN (no letters at all): a contact page with ONE round profile photo: Aga (face and hair as in the attached Aga image: dark-brown shoulder-length hair with a fringe; NO white doctor's coat, ordinary clothes) with exactly TWO small girls, all in a sunny park, warm daylight colours, the three of them small inside the round photo; under the photo an EMPTY band (place for the name); at the bottom ONE round button with no icon and no label. Exactly three figures in the photo, nobody else in the photo. RULES: the only part of a person in the frame is Vera's RIGHT hand (one hand, five fingers, no second hand, no arm from another direction); no face; no reflection of a person. No text, letters, numbers, logos, watermarks or captions anywhere. Nobody bows. Sides are FRAME-left / FRAME-right. Static camera, no motion blur.
-```
-
-Negative prompt:
-```text
-text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, readable name, clock, icons, status bar numbers, logo, second hand, extra people in the photo, doctor's coat
-```
+**ON HOLD — brak promptu.** Zdjęcie w okrągłym polu = zaakceptowany obraz FA (sek. 4A.3). Prompt klatki startowej i wideo zostaną dopisane po akceptacji FA przez właściciela i po bramce gotowości. Nie generować.
 
 #### Blok 8 — Scena 9, UJ13-08
 
@@ -357,7 +426,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, reflection of a person in the window, second woman, open door, light from a corridor, readable screen, open mouth, tears, smile, phone in frame, hand at the face
 ```
 
-#### Blok 9 — Scena 9, UJ13-09 — **WSTRZYMANE (wizerunek dziewczynek, D-S9-1)**
+#### Blok 9 — Scena 9, UJ13-09 — **ON HOLD do akceptacji zdjęcia FA (sek. 4A; dziedziczy status bloku 7)**
 
 | Pole | Wartość |
 |---|---|
@@ -368,18 +437,10 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | — |
 | Czy mówi w tym ujęciu | nie |
 | Ciągłość | telefon w prawej dłoni ok. 15 cm nad blatem, ekran (ten sam kontakt) lekko ku kamerze; w klipie odłożony ekranem w dół |
-| Dołącz (obrazy z repo) | wynik bloku 7 `E01_SC09_UJ13-07_start.png` (ten sam ekran i telefon); wynik bloku B1 `E01_SC09_BAZA_widok_od_drzwi.png` (blat) |
+| Dołącz (obrazy z repo) | wynik bloku 7 `E01_SC09_UJ13-07_start.png` (ten sam ekran i telefon, ze zdjęciem FA); wynik bloku B1 `E01_SC09_BAZA_widok_od_drzwi.png` (blat) |
 | Plik wyniku | `E01_SC09_UJ13-09_start.png` |
 
-Prompt — klatka startowa:
-```text
-STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, no photographic look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame, no black bars, no borders, no panel frames, no speech bubbles. TIME AND LIGHT: present day, Oslo, late evening, night outside: the room is dark in cool, muted navy-grey tones; the ONLY warm light is the black desk lamp on its arm (a warm pool of light on the desk); the laptop screen gives a cool glow; outside the window small warm city lights over dark water and hills. Cold, quiet palette. SHOT (START FRAME): close shot from the side and slightly above: Vera's RIGHT hand holds the black smartphone (no logo) about 15 cm above the wooden desk; in ONE frame both the thumb above the screen and the bare desk surface under the phone are visible. The screen, turned slightly toward the camera, shows the SAME contact page as in the attached phone image (round photo, empty name band, round button without icon, no letters); the thumb rests at the bottom edge of the phone, NOT touching the screen. The elbow is out of frame. Warm lamp light, dark surroundings. RULES: the only part of a person in the frame is Vera's RIGHT hand (one hand, five fingers, no second hand, no arm from another direction); no face; no reflection of a person. No text, letters, numbers, logos, watermarks or captions anywhere. Nobody bows. Sides are FRAME-left / FRAME-right. Static camera, no motion blur.
-```
-
-Negative prompt:
-```text
-text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, thumb touching the screen, call screen, readable name, icons, second hand, phone lying on the desk
-```
+**ON HOLD — brak promptu.** Na ekranie ten sam kontakt co w UJ13-07, w okrągłym polu wklejony zaakceptowany obraz FA (sek. 4A.3). Prompt zostanie dopisany po akceptacji FA i po przyjęciu klatki UJ13-07. Nie generować.
 
 #### Blok 10 — Scena 9, UJ13-10 — TRYB KLATEK (start + koniec) — **ZALEŻNE OD D-S9-2, D-S9-3**
 
@@ -683,7 +744,7 @@ Ta sama lista zależności jest w nagłówkach bloków, w A0.3 obu kart i w anal
 
 | Nr | Decyzja | Co mówią źródła | Wariant domyślny w promptach | Ujęcia (bloki) |
 |---|---|---|---|---|
-| D-S9-1 | **Wizerunek dwóch dziewczynek na zdjęciu profilowym** | brak referencji; wygląd i wiek BRAK DANYCH (LK-05); zgoda na wizerunek dzieci otwarta (`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1) | **WSTRZYMANE** | UJ13-07 (blok 7), UJ13-09 (blok 9) |
+| D-S9-1 | Wizerunek dwóch dziewczynek na zdjęciu profilowym — **ZAMKNIĘTE przez ECHO-230** (Q45 = B) | generujemy według karty, wygląd do akceptacji właściciela przed wideo; wieku nie podajemy liczbą (ECHO-223) | blok FA (sek. 4A) do akceptacji; UJ13-07, UJ13-09 **ON HOLD** do akceptacji FA (bez promptów) | FA, UJ13-07 (blok 7), UJ13-09 (blok 9) |
 | D-S9-2 | Biała wieża za oknem | jest na wszystkich M17; plan 3G: bez rozpoznawalnych budynków (karta sek. 5 pkt 3) | zostaje (fikcyjna, ciągłość z referencjami) | B1, B2, UJ13-01, -06, -10, -11 |
 | D-S9-3 | Liczba wydruków na biurku | ECHO-182 wymaga liczby; karta: „np. exactly three printouts” | 3 stosy + 1 zszyty wydruk + 1 plik B + 1 telefon (z `widok_W`) | B1, B2, UJ13-01, -04, -05, -06, -10 |
 | D-S9-4 | Język nakładek TE01–TE04 (Q-04) | tekst zawsze w montażu | nie zmienia klatki (miejsca na tekst puste) | UJ13-02, -04, -07 |
@@ -702,14 +763,14 @@ Ta sama lista zależności jest w nagłówkach bloków, w A0.3 obu kart i w anal
 - **Wzór:** `E01_SC09_<ujęcie>_<start|koniec>.png` dla sceny 9 (np. `E01_SC09_UJ13-01_start.png`, `E01_SC09_UJ13-10_koniec.png`); `E01_T07_<ujęcie>_start.png` dla wstawki (np. `E01_T07_UJ10-01_start.png`). Obrazy bazowe: `E01_SC09_BAZA_widok_od_drzwi.png`, `E01_SC09_BAZA_widok_z_naroznika.png`, `E01_T07_BAZA_stacja2.png`, `E01_T07_BAZA_stacja3.png`, `E01_T07_BAZA_apteka_stojak.png`.
 - Numer sceny w nazwie = numer w filmie (09); wstawka = `T07`; oznaczenie ujęcia = dawne (`UJ13-…`, `UJ10-…`), bo tak działają karty i montaż.
 - **Format:** PNG, 16:9, bez pasów i ramek.
-- **Gdzie:** `media/grafika_wyniki/E01_sc9_T7/` (folderu jeszcze nie ma — powstanie przy pierwszym wgraniu pliku; link w instrukcji prowadzi do folderu nadrzędnego `media/grafika_wyniki/`). Razem: 5 bazowych + 19 startowych + 1 końcowa = 25, minus wstrzymane (UJ13-07, UJ13-09). Do listy: nazwa → uwaga czatu → uwaga weryfikatora. Pliki idą do wewnętrznej kontroli (ECHO-215, ECHO-216); uwagi do `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md` (ECHO-217).
+- **Gdzie:** `media/grafika_wyniki/E01_sc9_T7/` (folderu jeszcze nie ma — powstanie przy pierwszym wgraniu pliku; link w instrukcji prowadzi do folderu nadrzędnego `media/grafika_wyniki/`). Razem: 5 bazowych + 19 startowych + 1 końcowa = 25, minus ON HOLD (UJ13-07, UJ13-09), plus obraz FA `E01_SC09_FOTO_Aga_z_dziewczynkami.png` (do akceptacji właściciela, sek. 4A). Do listy: nazwa → uwaga czatu → uwaga weryfikatora. Pliki idą do wewnętrznej kontroli (ECHO-215, ECHO-216); uwagi do `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md` (ECHO-217).
 
 ## 8. Źródła tego briefu
 
 - `docs/produkcja/wideo/KARTY_UJEC_scena8.md` (A0 z A0.3, sek. 1–5), `docs/produkcja/wideo/KARTY_UJEC_wstawka_T7.md` (A0 z A0.3, sek. 1–5).
 - `docs/produkcja/wideo/ANALIZA_gotowosci_scena9_Oslo_i_T7.md`.
 - `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md` — SCENA 9 (L1414), WSTAWKA T−7 (L1445).
-- `docs/produkcja/NUMERACJA_SCEN_E01.md`; `autobot/DECYZJE.md` (ECHO-073…081, -111, -150…217, zwłaszcza -182, -189, -190, -194, -201, -202, -209, -210, -215…217).
+- `docs/produkcja/NUMERACJA_SCEN_E01.md`; `autobot/DECYZJE.md` (ECHO-073…081, -111, -150…217, -223, -227, -230, zwłaszcza -182, -189, -190, -194, -201, -202, -209, -210, -215…217).
 - `docs/produkcja/REJESTR_BLEDOW_E01.md`, `docs/produkcja/CHECKLISTY_KONTROLI_E01.md`.
 - `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md` i oceny `OCENA_BRIEF_GRAFIKI_sc7_sc8_r1.md`, `_r2.md` (wzór i błędy do niepowtarzania).
 - `docs/produkcja/referencje/R01_postacie_E01_anime_spec.md`, `docs/produkcja/referencje/R02_miejsca_E01_sc1-10_anime_spec.md`, `docs/produkcja/pakiet/A02_przewodnik_wizualny.md`, `docs/produkcja/pakiet/A06_biblia_rekwizytow_i_ciaglosci.md` (RW-05a).
