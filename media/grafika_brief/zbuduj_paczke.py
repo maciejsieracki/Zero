@@ -34,11 +34,12 @@ EXTRA_REFS = [  # wymienione w kartach postaci briefu (sek. 3), nie tylko w blok
     "media/referencje/postacie/DYZURNA_30_sylwetka.jpg",
     "media/referencje/postacie/AGA_dzis34_glowny.jpg",
 ]
+M10_ORIG = "M10_KUCHNIA_VERA_MAREK_glowny.jpg"  # r7: tylko źródło M10_mirrored.png (paczka 01 §0.6), nigdy załącznik
 SZAFA_SRC, SZAFA_T, SZAFA_OUT = "media/scena2/wideo/S2-H.mp4", 3.5, "media/scena2/wideo/S2-H_klatka_3.5s.png"
 
 OPIS = {
     "M09_UW_LABORATORIUM_TABLICA_glowny.jpg": "university laboratory with the green blackboard (scene 7, lab); base for block B1",
-    "M10_KUCHNIA_VERA_MAREK_glowny.jpg": "family kitchen (scene 7); must be MIRRORED in block B2 before use",
+    "M10_KUCHNIA_VERA_MAREK_glowny.jpg": "family kitchen (scene 7), ORIGINAL, not mirrored (stove at the frame-right): only the source for M10_mirrored.png (INSTRUKCJA_DLA_CZATU.md step 4 item 3 = fix package 01 section 0.6); never attach this original",
     "M02_PSE_SALA_PL_popoludnie_v6.jpg": "full dispatch room, afternoon (scene 8); scene 8 room base together with REF_sala_pelna_FINAL_do_akceptacji.jpg (ECHO-225); room exactly as in scenes 3 and 6, no wall telephone (ECHO-224)",
     "REF_sala_pelna_FINAL_do_akceptacji.jpg": "full dispatch room board, accepted as the scene 8 room base (ECHO-225)",
     "UJ7-01_start_v5.jpg": "accepted scene 6 frame: empty desk directly to Marta's LEFT with the desk telephone (ECHO-224)",
@@ -73,6 +74,7 @@ def main():
 
     # ktore bloki briefu dolaczaja dany plik
     bloki = {}
+    bloki_txt = []  # (etykieta, pole Dołącz)
     for m in re.finditer(r"^#### Blok (\S+) — ([^\n]*)\n(.*?)(?=^#### Blok |\Z)", brief, re.S | re.M):
         nr, head, body = m.group(1), m.group(2), m.group(3)
         idm = re.search(r"(UJ\d+-[\d/]+)", head)
@@ -80,6 +82,7 @@ def main():
         dol = re.search(r"\| Dołącz[^|]*\| ([^\n]*)", body) or re.search(r"\*\*Dołącz:\*\* ([^\n]*)", body)
         if not dol:
             continue
+        bloki_txt.append((label, dol.group(1)))
         for f in files:
             base = os.path.basename(f)
             if base in dol.group(1) or (base == "S2-H_klatka_3.5s.png" and "S2-H.mp4" in dol.group(1)):
@@ -91,9 +94,11 @@ def main():
              "Order of use: 1) attach the 12 STYL/ images first as the style reference, in two messages of 6",
              "(first the 6 STYL_sc05_* files, then the 6 STYL_sc06_* files), each with the note 'style reference, wait';",
              "2) paste the 'WKLEJ NAJPIERW' block",
-             "with the files marked FIRST MESSAGE; 3) paste the numbered blocks one by one, attaching the files listed for",
-             "each block (paths below are the same as in the brief). Results of earlier blocks (E01_SC07_BAZA_*.png etc.)",
-             "are produced by the chat and are not in this package.", "",
+             "with the files marked FIRST MESSAGE; 3) make the blocks ONLY in the order and from the list of",
+             "INSTRUKCJA_DLA_CZATU.md step 4 (table A; never the rows of table B), attaching the files listed for each block",
+             "(paths below are the same as in the brief). E01_SC07_BAZA_laboratorium.png (block B1) is produced by the chat;",
+             "M10_mirrored.png is prepared by the rule of INSTRUKCJA step 4 item 3 (= fix package 01 section 0.6). Neither is",
+             "in this package. Block B2 (E01_SC07_BAZA_kuchnia.png) is REPLACED by M10_mirrored.png and is not made.", "",
              "STYL frames are a reference ONLY for the drawing style, light and colour. They are NOT a reference for faces",
              "or age (in them Vera is 24 and Dabrowski is 30); faces and ages come only from the character references",
              "(media/referencje/postacie/). Open mouths and props seen in the STYL frames (e.g. Marta's smartphone at the",
@@ -105,6 +110,9 @@ def main():
             if "/postacie/" in f:
                 opis = "character reference: " + base.rsplit(".", 1)[0]
         uzycie = []
+        if base == M10_ORIG:
+            lines.append("%s\n    what: %s\n    attach to: NEVER (source for M10_mirrored.png only)" % (f, opis))
+            continue
         if f.startswith("STYL/"):
             uzycie.append("FIRST: style reference only (drawing style, light, colour; not faces, age, mouths or props), attach before everything else, message %s of 2" % ("1" if "sc05" in f else "2"))
         if base in wklej:
@@ -114,6 +122,11 @@ def main():
         if not uzycie:
             uzycie.append("optional: named in sections 3-4 of the brief (characters / locations), not tied to one block")
         lines.append("%s\n    what: %s\n    attach to: %s" % (f, opis, "; ".join(uzycie)))
+    m10b = [b for b, body in bloki_txt if "M10_mirrored.png" in body]
+    lines.append("M10_mirrored.png (NOT in this package: you make it once by INSTRUKCJA_DLA_CZATU.md step 4 item 3 = fix package 01 section 0.6)\n"
+                 "    what: M10_mirrored.png = the kitchen base of scene 7: the original M10 image flipped horizontally ONCE, no other change; stove and refrigerator\n"
+                 "          at the frame-LEFT; the attached M10_mirrored image (already mirrored - use as is); replaces block B2\n"
+                 "    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); %s" % ", ".join(m10b))
     open(os.path.join(tmp, "INDEKS.txt"), "w", encoding="utf-8").write("\n".join(lines) + "\n")
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

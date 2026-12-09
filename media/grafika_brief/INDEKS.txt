@@ -4,9 +4,11 @@ INDEX - reference package for the E01 scenes 7-8 image brief
 Order of use: 1) attach the 12 STYL/ images first as the style reference, in two messages of 6
 (first the 6 STYL_sc05_* files, then the 6 STYL_sc06_* files), each with the note 'style reference, wait';
 2) paste the 'WKLEJ NAJPIERW' block
-with the files marked FIRST MESSAGE; 3) paste the numbered blocks one by one, attaching the files listed for
-each block (paths below are the same as in the brief). Results of earlier blocks (E01_SC07_BAZA_*.png etc.)
-are produced by the chat and are not in this package.
+with the files marked FIRST MESSAGE; 3) make the blocks ONLY in the order and from the list of
+INSTRUKCJA_DLA_CZATU.md step 4 (table A; never the rows of table B), attaching the files listed for each block
+(paths below are the same as in the brief). E01_SC07_BAZA_laboratorium.png (block B1) is produced by the chat;
+M10_mirrored.png is prepared by the rule of INSTRUKCJA step 4 item 3 (= fix package 01 section 0.6). Neither is
+in this package. Block B2 (E01_SC07_BAZA_kuchnia.png) is REPLACED by M10_mirrored.png and is not made.
 
 STYL frames are a reference ONLY for the drawing style, light and colour. They are NOT a reference for faces
 or age (in them Vera is 24 and Dabrowski is 30); faces and ages come only from the character references
@@ -62,8 +64,8 @@ media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg
     what: university laboratory with the green blackboard (scene 7, lab); base for block B1
     attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block B1, block 1 (UJ8-01), block 2 (UJ8-02), block 3 (UJ8-03), block 4 (UJ8-04), block 5 (UJ8-05/06), block 6 (UJ8-07), block 7 (UJ8-08), block 8 (UJ8-09), block 9 (UJ8-10), block 10 (UJ8-11), block 11 (UJ8-12), block 12 (UJ8-13), block 13 (UJ8-14), block 14 (UJ8-15), block 15 (UJ8-16), block 16 (UJ8-17), block 17 (UJ8-18), block 18 (UJ8-19)
 media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg
-    what: family kitchen (scene 7); must be MIRRORED in block B2 before use
-    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block B2
+    what: family kitchen (scene 7), ORIGINAL, not mirrored (stove at the frame-right): only the source for M10_mirrored.png (INSTRUKCJA_DLA_CZATU.md step 4 item 3 = fix package 01 section 0.6); never attach this original
+    attach to: NEVER (source for M10_mirrored.png only)
 media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg
     what: full dispatch room board, accepted as the scene 8 room base (ECHO-225)
     attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block 30 (UJ9-01), block 32 (UJ9-03), block 37 (UJ9-08)
@@ -139,3 +141,7 @@ media/scena5/klatki/UJ7-01_start_v5.jpg
 media/scena5/klatki/UJ7-11_start_v5.jpg
     what: accepted scene 6 frame; canon of the room background
     attach to: optional: named in sections 3-4 of the brief (characters / locations), not tied to one block
+M10_mirrored.png (NOT in this package: you make it once by INSTRUKCJA_DLA_CZATU.md step 4 item 3 = fix package 01 section 0.6)
+    what: M10_mirrored.png = the kitchen base of scene 7: the original M10 image flipped horizontally ONCE, no other change; stove and refrigerator
+          at the frame-LEFT; the attached M10_mirrored image (already mirrored - use as is); replaces block B2
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block 19 (UJ8-20), block 20 (UJ8-21), block 21 (UJ8-22), block 22 (UJ8-23), block 23 (UJ8-24), block 24 (UJ8-25), block 25 (UJ8-26), block 26 (UJ8-27), block 27 (UJ8-28), block 28 (UJ8-29), block 29 (UJ8-30)
