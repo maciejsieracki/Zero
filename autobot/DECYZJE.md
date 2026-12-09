@@ -932,3 +932,20 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   dwuosobowe) osiągalne ok. 29 px po eksporcie 1920×1080; karta mówi „usta małe”.
 - Skutek: w ujęciach dwuosobowych, gdzie karta przewiduje małe usta, próg K-17 = ok. 29 px (po eksporcie 1920×1080);
   w ujęciach jednoosobowych i zbliżeniach K-17 bez zmian (ok. 40 px). UJ8-23 START: przybliżenie kamery wg FC węzła b.
+
+## ECHO-227 (2026-12-09) — Błąd procesu: generowanie klatek przed domknięciem decyzji i kart; bramka gotowości przed generowaniem
+
+- Właściciel: „Zapisz to jako błąd i w przyszłości, żeby się coś takiego już nie powtarzało. Dopracowujesz wszystkie rzeczy
+  w scenariuszu, które są potrzebne do wygenerowania zdjęć i potem wygenerowania filmów i audio, żeby nie powtarzać.”
+- Błąd (przyznany przez orkiestratora): paczka 01 sc. 7–8 powstała, zanim (1) rozstrzygnięto decyzje blokujące D2/D6/D7
+  (zadane dopiero w zbiorczej liście 46 pytań; brief podawał wariant domyślny, który właściciel potem odrzucił — 6 klatek
+  sc. 8 do wyrzucenia), (2) karty sc. 7–8 zgrano z finalnym audio (ECHO-213 robione po generowaniu), (3) instrukcja poprawek
+  K-001..003 powstała, gdy czat już poprawiał te klatki.
+- NOWA STAŁA ZASADA — BRAMKA GOTOWOŚCI (obowiązuje od teraz, dla każdej sceny/paczki, przed obrazami, wideo i audio):
+  1. Wszystkie decyzje właściciela blokujące daną scenę rozstrzygnięte (ECHO) — zadawane osobno i od razu, nie w zbiorczej liście.
+  2. Karty ujęć ostateczne: okna ust i ruchy zgodne z zaakceptowanym audio, inscenizacja zgodna z decyzjami, referencje obecne.
+  3. Brief i instrukcja dla czatu zawierają WYŁĄCZNIE ujęcia gotowe; ujęcia czekające na decyzję lub referencję nie są
+     wysyłane do generowania (nie wystarczy oznaczenie „wstrzymane” ani wariant domyślny).
+  4. Bramka przechodzi niezależną kontrolę (Evaluator + Final Control) przed przekazaniem instrukcji na zewnątrz lub przed
+     własnym generowaniem; wynik zapisany w rejestrze.
+- Zapis błędu w rejestrze błędów E01 i punkt bramki w checklistach — temat PROCES (osobny, z oceną).
