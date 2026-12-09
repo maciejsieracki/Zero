@@ -1,7 +1,7 @@
 # Final Control klatek sc. 7, paczka 01, węzeł P01-b
 
 - **Podstawa:** obrazy z `paczka_01_21_do_weryfikacji/` (commit `2c4c8d9`), nie raporty ani manifest. Ocena Evaluatora: `OCENA_KLATEK_sc7_sc8_P01_b_r1.md`.
-- **Pliki:** SHA-256 pięciu PNG zgodne z `SHA256SUMS.txt` (sprawdzone ponownie). 1672×941, 16:9, bez pasów; poniżej 1920×1080, więc eksport zostaje otwarty (V-01).
+- **Pliki:** SHA-256 pięciu PNG zgodne z `SHA256SUMS.txt`. 1672×941, 16:9, bez pasów; poniżej 1920×1080, więc eksport zostaje otwarty (V-01).
 - **Wzorce:** karta P2 (sek. 3, 4, A0.2, A0.3/A0.4 wiersz UJ8-23), brief §3, §4.2 i bloki 19, 21–23, instrukcja V-01…V-65, K-17, B-227…B-234, referencje Very i Marka P2.
 
 ## Werdykty
@@ -29,7 +29,7 @@ Na cropie `c20_eyes` głowa jest skręcona w lewo kadru, a powieki opuszczone na
 - **Błąd (B-227, V-49/V-50, K-17):** karta wymaga planu „średnio-ogólnego, ciaśniejszego niż UJ8-20”, a kadr jest ciaśniejszy tylko o ok. 1,15×. Wysokość Very to 695 wobec 602 px, a przejście ma 230 wobec 187 px.
 - B-227 wymienia dokładnie tę klatkę jako „zbyt szeroki plan”. Cięcie do UJ8-24 byłoby prawie identyczne (V-50).
 - Usta mówiącego Marka mają ok. 18 px (`c23_mouth`), a K-17/V-17 wymaga ok. 40 px.
-- **Poprawka:** wygenerować START od nowa, nie skalując obecnego PNG (V-63). Kamera KA bliżej, kadr jak wycinek x140–1440, y110–841 obecnego pliku (`mock23`): Vera przy lewej krawędzi, lampa i przód dywanu poza kadrem. Reszta bez zmian.
+- **Poprawka:** wygenerować START od nowa, nie skalując obecnego PNG (V-63). Kamera KA bliżej, kadr jak wycinek x140–1440, y110–841 obecnego pliku (`mock23`): Vera przy lewej krawędzi, lampa i przód dywanu poza kadrem.
 - **DECISION_REQUIRED:** przy tym układzie 40 px ust jest geometrycznie nieosiągalne (≈29 px po eksporcie). Orkiestrator musi rozstrzygnąć zapis „usta małe” z karty A0.3 wobec K-17.
 - **Sprawdzone TRUE:**
   - `c23_marek`: 3 kartki w lewej dłoni, prawa dłoń na stole, wzrok na kartkach, oczy brązowe (V-57/B-229, V-20);
