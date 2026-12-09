@@ -39,6 +39,83 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 - **Okna mowy:** 16 z 25 kwestii ma rozbieżność > 40 ms (głównie próg −40/−35 dB) — poprawić mechanicznie wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 10” przed generowaniem [ECHO-180].
 - **Język K14–K25** (scenariusz: po norwesku; nagrania po polsku) — nadal otwarte [B-123; `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2].
 - **Muzyka:** wersja robocza `media/muzyka/E01/E01_M_scena10_TM02w3_przeszlosc_v1.mp3` — do sprawdzenia przy produkcji [ECHO-169, ECHO-179].
+- **Aktualizacja audio (PRZYGOTOWANIE-sc10-P3, 2026-12-09):** P3-003 i P3-004 są już nagrane właściwymi głosami (`E01-P3-003_v2.mp3` Kinga, `E01-P3-004_v2.mp3` Luiza; dogrania runda 1, ocena OK) — UJ11-09 i UJ11-10 nie są już zablokowane. Nadal BRAK AUDIO: P3-015 Vera „Tak.” i P3-022 Aga „Co?” (gabinet, w scenariuszu „po norwesku”; czekają na decyzję językową Q-05) — UJ11-30 i UJ11-38 bez wideo do nagrania; klatki startowe można robić (usta zamknięte) [`docs/produkcja/audio/DOGRANIA_sc7_sc8_runda1.md` sek. 2 i 4; ECHO-204; B-199].
+
+### A0.3 Okna mowy wg pomiaru plików (próg −35 dBFS, ramki 10 ms; zastępują okna z sek. 4)
+
+Dodane w temacie PRZYGOTOWANIE-sc10-P3 (2026-12-09), wzór `KARTY_UJEC_P2.md` A0.3. Start okna = otwarcie ust jak w sek. 4 (tam, gdzie karta przesunęła okno na akcję lub pauzę, przesunięcie zostaje); koniec = start + zmierzona długość mowy. „Plik wchodzi” = start okna − początek mowy w pliku (ECHO-153: dźwięk startuje w klatce otwarcia ust). Metoda jak `AUDYT_czasow_dialogow_E01.md` (wyniki zgodne z jego sek. 4 „Scena 10”); dla `_v2` wartości z `docs/produkcja/audio/OCENA_DOGRANIA_sc7_sc8_runda1.md`. Obowiązujące okna z finalnego stemu mowy sceny dojdą wg ECHO-213, gdy powstanie pełne audio sceny 10 — klatek startowych to nie zmienia (usta zamknięte, B-113) [ECHO-180, ECHO-213].
+
+| Ujęcie | Kwestia (plik w `media/elevenlabs_nowe/E01/`) | Mowa w pliku [s] | Okno w sek. 4 [s klipu] | **Okno po poprawce** [s klipu] | Plik wchodzi w [s] | Uwagi |
+|---|---|---|---|---|---|---|
+| UJ11-06 | E01-P3-001 | 0,10–3,84 (3,74; pauza 2,11–2,32) | 1,00–4,87 | **1,00–4,74** | 0,90 | mowa do końca pliku — odsłuch (B-128) |
+| UJ11-07 | E01-P3-002 | 0,11–2,08 (1,97; pauza 1,18–1,53) | 1,00–3,27 | **1,00–2,97** | 0,89 | |
+| UJ11-09 | E01-P3-003_v2 | 0,09–1,08 (0,99) | 1,00–1,70 | **1,00–1,99** | 0,91 | nowy plik (Q25 załatwione) |
+| UJ11-10 | E01-P3-004_v2 | 0,10–0,59 (0,49) | 1,00–1,60 | **1,00–1,49** | 0,90 | nowy plik (Q25 załatwione) |
+| UJ11-11 | E01-P3-005 | 0,06–3,19 (3,13; pauza 0,86–1,24) | 2,00–5,20 | **2,00–5,13** | 1,94 | |
+| UJ11-12 | E01-P3-006 | 0,09–1,56 (1,47) | 1,50–3,15 | **1,50–2,97** | 1,41 | |
+| UJ11-13 | E01-P3-007 | 0,21–0,72 (0,51) | 1,00–1,56 | **1,00–1,51** | 0,79 | mowa do końca pliku (B-128) |
+| UJ11-14 | E01-P3-008 | 0,18–1,92 (1,74; pauza 0,64–1,02) | 1,00–2,80 | **1,00–2,74** | 0,82 | mowa do końca pliku (B-128) |
+| UJ11-17 | E01-P3-009 | 0,13–1,12 (0,99) | 1,00–2,15 | **1,00–1,99** | 0,87 | mowa do końca pliku (B-128) |
+| UJ11-18 | E01-P3-010 | 0,08–0,78 (0,70) | 3,00–4,15 | **3,00–3,70** | 2,92 | |
+| UJ11-19 | E01-P3-011 | 0,20–3,72 (3,52; pauza 1,33–1,78) | 1,00–4,51 | **1,00–4,52** | 0,80 | |
+| UJ11-21 | E01-P3-012 | 0,18–2,17 (1,99; **pauza 0,82–1,55** w „Nie wiem.”) | 2,50–4,85 | **2,50–4,49** | 2,32 | odsłuch: pauza 0,73 s w dwóch słowach |
+| UJ11-23 | E01-P3-013 | 0,13–0,77 (0,64) | 1,00–1,87 | **1,00–1,64** | 0,87 | wstanie dopiero od 2,5 s — bez zmian |
+| UJ11-29 | E01-P3-014 | 0,21–1,54 (1,33) | 1,00–2,38 | **1,00–2,33** | 0,79 | język: Q-05 |
+| UJ11-30 | E01-P3-015 | **brak audio** (Q-05) | 1,00–1,60 | po nagraniu | — | |
+| UJ11-31 | E01-P3-016 | 0,15–1,04 (0,89) | 1,00–2,05 | **1,00–1,89** | 0,85 | język: Q-05 |
+| UJ11-32 | E01-P3-017 | 0,13–3,05 (2,92; pauza 1,48–1,74) | 1,00–4,06 | **1,00–3,92** | 0,87 | |
+| UJ11-33 | E01-P3-018 | 0,10–1,01 (0,91) | 1,50–2,52 | **1,50–2,41** | 1,40 | |
+| UJ11-34 | E01-P3-019 | 0,19–1,32 (1,13) | 1,80–2,99 | **1,80–2,93** | 1,61 | |
+| UJ11-36 | E01-P3-020 | 0,12–4,34 (4,22; pauza 1,42–1,65) | 1,00–5,34 | **1,00–5,22** | 0,88 | |
+| UJ11-37 | E01-P3-021 | 0,13–0,64 (0,51) | 1,00–1,68 | **1,00–1,51** | 0,87 | mowa do końca pliku (B-128) |
+| UJ11-38 | E01-P3-022 | **brak audio** (Q-05) | 1,00–1,72 | po nagraniu | — | |
+| UJ11-39 | E01-P3-023 | 0,24–7,71 (7,47; pauzy 1,22–1,67, 2,45–2,79, 4,29–4,91, 6,38–6,74) | 1,00–8,50 | **1,00–8,47** | 0,76 | |
+| UJ11-41 | E01-P3-024 | 0,08–0,78 (0,70) | 1,00–1,81 | **1,00–1,70** | 0,92 | |
+| UJ11-42 | E01-P3-025 | 0,10–1,75 (1,65) | 3,00–4,80 | **3,00–4,65** | 2,90 | mowa do końca pliku (B-128) |
+
+Każda kwestia mieści się w klipie z sek. 6 z zapasem ≥ 1,3 s. Tempo (ECHO-172/176): odstęp ≤ 1,0 s w parach 06→07, 09→10, 13→14, 17→18 (pauza „nie odwraca się od razu” jest wpisana w sek. 4), 29→30→31→32, 36→37→38→39, 41→42 (pauza „milczy przez chwilę” w sek. 4); dłużej tylko tam, gdzie scenariusz zapisał akcję lub ciszę: 07→08a/08b (podgrzewa, siada), 11→12 „(krótka cisza)”, 19→20→21 (odwraca się, „długa chwila”), 32→33 „(po chwili)”, 34→35→36 (podchodzi, siada), 39→40→41 („przez długą chwilę”). Fragmentów bez dialogu nie skracamy.
+
+### A0.4 Uzupełnienia przed klatkami (PRZYGOTOWANIE-sc10-P3, 2026-12-09)
+
+Ta podsekcja jest nadrzędna wobec sek. 0–7 tam, gdzie się różnią. Treść scenariusza bez zmian (sprawdzone ze scenariuszem `scenariusze/ZERO_mini_serial_E01_ADAM_rev.md`, SCENA 10, po ECHO-209/210: kwestie kart = kwestie scenariusza; „Wiem o Kaśce.” i „To ja wiem.” niosą treść, więc ECHO-209 ich nie dotyczy). Brief klatek: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc10_P3.md`; analiza: `docs/produkcja/wideo/ANALIZA_gotowosci_scena10_P3.md`.
+
+**1. Drzwi korytarza i gabinetu Marka — poprawka geometrii (błąd w sek. 1).** Sek. 1 podawała „klamka przy LEWEJ krawędzi, zawiasy po prawej … zgodnie z zaakceptowaną kartą P1” i „tablica korkowa na jednych drzwiach”. Zaakceptowana scena 5 ma odwrotnie. Obowiązuje: wszystkie drzwi gabinetów jednakowe — ciemne drewno, mała matowa szybka w górnej części, **zawiasy po LEWEJ, klamka-dźwignia po PRAWEJ** (widok z korytarza), otwierają się DO ŚRODKA; **bez tablic korkowych, kartek i naklejek**; klamka nigdy nie jest gałką [ECHO-138, ECHO-142; `KARTY_UJEC_P1.md` sek. 1; G-03, G-04]. Skutki:
+   - UJ11-01, -04: drzwi Marka uchylone do środka ok. 25 cm; szpara jest po stronie KLAMKI, czyli po krawędzi bliższej Verze, która nadchodzi (zawiasy po dalszej stronie w kierunku marszu) [geometria z ECHO-138 + kierunek marszu z sek. 4 UJ11-01].
+   - UJ11-02 (POV przez szparę): **skrzydło drzwi zajmuje LEWE ok. 55 % kadru** (wewnętrzna strona skrzydła, ukośnie, nieostra), **widok przez szparę po PRAWEJ**, przy prawej krawędzi ościeżnica. W sek. 4 stało „prawe ok. 55 %” — to był skutek błędnej strony zawiasów. Układ postaci w szparze bez zmian (Marek w prawej części szpary, doktorantka w lewej części szpary, po jego prawej ręce).
+   - Które drzwi to gabinet Marka — **DO DECYZJI P3-D3** (sek. 1: „drugie drzwi po prawej”; karta P1: „ostatnie drzwi z prawej to gabinet”; ECHO-142: Vera puka w „pierwsze z prawej” na fragmencie ściany z 4 drzwiami; A05 SL-UW-02: „ostatnie drzwi”). Wariant domyślny w briefie: Vera mija najpierw jedne zamknięte drzwi, gabinet Marka to następne — jak sek. 4; wygląd drzwi taki jak w zaakceptowanych klatkach `media/blokP1/klatki/UJ3-01_start_v3.jpg`, `UJ3-05_start_v2.jpg`.
+   - Gabinet Marka w P3 = ten sam układ co w scenie 5 (okno na wprost od drzwi, biurko w poprzek przed oknem, zielony fotel za biurkiem plecami do okna, tablica na lewej ścianie, regały na prawej) [A05 SL-UW-02; `KARTY_UJEC_P1.md` sek. 1]. Czy wyposażenie się zmieniło po 25 latach — **DO DECYZJI P3-D4** (domyślnie: bez zmian).
+
+**2. Liczba osób w KLATCE STARTOWEJ (nie w całym klipie)** — w poleceniu „EXACTLY N people in the whole frame” liczymy osoby widoczne na klatce startowej; osoby wchodzące później do kadru opisuje tylko prompt wideo [K-03; B-006…B-008; ocena briefu sc. 7–8 r1 U3]. Różnice względem sek. 4:
+   - UJ11-05: start **1** osoba (Vera; Aga jeszcze za prawą krawędzią, wchodzi w 0–1,5 s); w klipie 2.
+   - UJ11-23: start 1 (Vera siedzi), koniec klipu 0 (wychodzi lewą krawędzią).
+   - UJ11-27: start 1 osoba, widoczne tylko dłonie Very (bez twarzy).
+   - UJ11-25: 0 osób.
+   - Pozostałe ujęcia: liczba jak w sek. 4 („Sama w kadrze” = 1; dwójki = 2; UJ11-02 = 2, Very nie ma).
+
+**3. Stan ust na klatce startowej:** w KAŻDEJ klatce startowej i końcowej usta zamknięte (wargi złączone), także w UJ11-02 (szept zaczyna się w 1,0 s), UJ11-21 i UJ11-36 [B-113, K-17]. Mówiący ma usta widoczne, niezasłonięte dłonią ani kubkiem [B-112].
+
+**4. Kuchnia M10 — warunki dla klatek:**
+   - krzesełko dziecięce usunięte ze wszystkich obrazów (Aga ma 19 lat) — jak sek. 1 i 5;
+   - **dokładnie 4 krzesła** przy okrągłym stole (sek. 1) — ale scena 7 tej samej kuchni ma 3 krzesła i obraz bazowy M10 odbity w lustrze (brief sc. 7–8, decyzja D5) — **DO DECYZJI P3-D2** (ciągłość kuchni sc. 7 → sc. 10); domyślnie geometria i liczby tej karty;
+   - kuchenka: sek. 4 UJ11-08a zakłada gaz (niebieski płomień), brief sc. 7 opisuje kuchenkę elektryczną z referencji `glowny` — **DO DECYZJI P3-D11**; domyślnie gaz (jak ta karta, `widok_E`);
+   - w ujęciach nocnych od wschodu (`widok_W`) lodówki NIE ma w kadrze (wg mapy sek. 1 stoi na ścianie E, za kamerą) — `widok_W` pokazuje ją na ścianie W, co łamie mapę [G-09, G-14];
+   - wieczór: jedyna droga Agi = otwarte przejście bez skrzydła w ścianie S, przy PRAWEJ krawędzi kadru `widok_E`; drewniane drzwi kuchni w tej samej ścianie dalej od kamery, ZAMKNIĘTE.
+
+**5. Rekwizyty — liczby wprost w każdym poleceniu** [ECHO-182; K-25, K-26]:
+   - korytarz: dokładnie 1 ciemna skórzana teczka (Vera, LEWA ręka);
+   - gabinet Marka: dokładnie 1 kartka papieru na biurku przed nimi, na którą oboje patrzą (sek. 4 UJ11-02: „patrzą na papier”); reszta biurka (lampka, segregatory, stosy papierów) jak na referencji M04, nieczytelna;
+   - kuchnia wieczorem: 1 biały kubek herbaty (Vera, obie dłonie), 1 garnek z zupą, 1 chochla (w garnku), 1 głęboki talerz i 1 łyżka (miejsce Agi), 1 drewniana podstawka (środek stołu), 1 ścierka (na blacie przy kuchence, do UJ11-08b), 1 ciemny plecak (od UJ11-05 na podłodze przy przejściu); stół nocą PUSTY;
+   - gabinet Very: 1 pudło A (otwarte, lewy koniec biurka), 1 pudło B (zaklejone) i 1 walizka (zamknięta, stojąca) pod lewą ścianą, 1 drewniane krzesło przy prawym końcu biurka; liczba ramek na ścianie — **DO DECYZJI P3-D12** (karta: „kilka”; ECHO-182 wymaga liczby; propozycja: dokładnie 3 w UJ11-26, 2 po UJ11-27).
+
+**6. Zakazy w każdym poleceniu** (B-045, B-152, B-193; K-13, KK-01): brak tekstu, liter, cyfr, logo (grzbiety książek, kartki, szyldy za oknem — nieczytelne); nikt się nie kłania — przy wejściu, wyjściu i pożegnaniu w negative także „head bow” (UJ11-05, -23, -28, -35, -42); kiwnięcie głową Very w UJ11-22 jest w scenariuszu i jest dozwolone; nikt nie patrzy w kamerę; bez łez (UJ11-03, -17, -39, -42 — scenariusz: „bez dramatyzmu”).
+
+**7. Postacie i referencje innego wieku** [ECHO-155; brief sc. 7–8 r2 N1]: twarze tylko z `VERA_P3_49_*`, `AGA_P3_19_*`, `DABROWSKI_P3_55_*`, `DOKTORANTKA_P3_27_*`. NIE używać jako wzoru twarzy ani wieku: `VERA_P1_24_*`, `VERA_P2_35_*`, `VERA_P4_52_*`, `VERA_dzis64_*`, `AGA_dzis34_*`, `DABROWSKI_P1_30_*`, `DABROWSKI_P2_41_*` ani klatek STYL. Referencje P3 powstały z tych twarzy (pola `reference_ids` w plikach `.meta.json`), więc tożsamość jest ciągła. Kolor włosów Very w P3 (RZ-10, Q-05) i strój Dąbrowskiego (RZ-09, Q-07) to robocze PROPOZYCJE R01 — **DO DECYZJI P3-D5, P3-D6**; domyślnie wygląd z referencji.
+
+**8. Gabinet Very — BLOKADA klatek UJ11-26…44 (19 ujęć)** do zgody właściciela na nową referencję lokacji (sek. 5 pkt 3; **DO DECYZJI P3-D1**). Brief zawiera gotowe polecenia obrazów bazowych BV1–BV4 i polecenia klatek, ale czat ich nie wykonuje przed decyzją.
+
+**9. Tryb klatek (start + koniec):** tylko UJ11-08b i UJ11-35 (sek. 4). Pozostałe 43 ujęcia — jedna klatka startowa. Liczba ujęć w karcie: **45** (UJ11-01…44, UJ11-08 podzielone na 08a i 08b).
+
+**10. Decyzje otwarte (lista wspólna):** P3-D1 gabinet Very (UJ11-26…44, BLOKADA), P3-D2 ciągłość kuchni sc. 7→10 (UJ11-05…25), P3-D3 które drzwi (UJ11-01, -04), P3-D4 gabinet Marka bez zmian (UJ11-02), P3-D5 włosy Very (wszystkie z Verą), P3-D6 strój Dąbrowskiego (UJ11-02, -16, -18, -20, -21, -24), P3-D7 język gabinetu (tylko audio UJ11-29…42), P3-D11 kuchenka gaz/elektryczna (UJ11-05, -06, -08a, -08b, -15), P3-D12 liczba ramek (gabinet Very), P3-D13 ścierka po UJ11-08b (UJ11-08b koniec, -15), P3-D14 UJ11-27 zdjęcie „tyłem do kamery” (interpretacja: kamera z boku wzdłuż ściany). Te same numery, warianty domyślne i listy ujęć: brief sek. 6, analiza sek. 8.
 
 ## 0. Co zmieniam względem planu UJ11 (i dlaczego — z rejestru błędów)
 
@@ -62,11 +139,12 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 **Korytarz wydziału (M03).** Jak w P1: patrząc wzdłuż korytarza (`glowny`/`widok_N`) — OKNA na całej lewej ścianie,
 pod nimi kaloryfery; DRZWI gabinetów na prawej ścianie (`widok_E` = ściana z drzwiami na wprost); w głębi drzwi w
-ścianie szczytowej. Podłoga z płytek, wolna, bez mebli — ruch kamery za idącą postacią bezpieczny. Drzwi: drewniane,
-klamka przy LEWEJ krawędzi (widok z korytarza), zawiasy po prawej, otwierają się DO ŚRODKA gabinetu (zgodnie z
-zaakceptowaną kartą P1). Na jednych drzwiach tablica korkowa z kartkami — kartki bez czytelnego tekstu.
-**Gabinet Marka = drugie drzwi po prawej**, UCHYLONE do środka na ok. 25 cm przez UJ11-01…04; szpara przy lewej
-(klamkowej) krawędzi skrzydła. Żadne inne drzwi w korytarzu nie są otwarte.
+ścianie szczytowej. Podłoga z płytek, wolna, bez mebli — ruch kamery za idącą postacią bezpieczny. Drzwi (POPRAWIONE
+w PRZYGOTOWANIE-sc10-P3 wg ECHO-138/142, zob. A0.4 pkt 1): jednakowe, ciemne drewno, mała matowa szybka u góry, zawiasy
+po LEWEJ, klamka-dźwignia po PRAWEJ (widok z korytarza), otwierają się DO ŚRODKA gabinetu; bez tablic korkowych i kartek.
+**Gabinet Marka = drugie drzwi po prawej** (do decyzji P3-D3, A0.4 pkt 1), UCHYLONE do środka na ok. 25 cm przez
+UJ11-01…04; szpara przy krawędzi KLAMKOWEJ (prawej z korytarza = bliższej nadchodzącej Verze). Żadne inne drzwi w
+korytarzu nie są otwarte.
 
 **Gabinet Marka (M04, widziany tylko przez szparę w UJ11-02).** Od drzwi (`glowny`/`widok_N`): na wprost okno, przed nim
 biurko w poprzek pokoju, za biurkiem zielone krzesło obrotowe, lampka, papiery, segregatory; z lewej tablica, z prawej
@@ -166,8 +244,9 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 - **NIGDY:** inne drzwi nie są otwarte; nikt nie wychodzi z gabinetu; żadnego napisu w kadrze (napis tylko w montażu).
 
 ### UJ11-02 — przez szparę: Marek i doktorantka (bez kwestii) — 5 s — pierwsza klatka z Seedream
-- **Kadr:** POV Very, plan zbliżony przez szparę. Kamera STATYCZNA (bez mikroruchu — prosty kadr). Prawe ok. 55% kadru:
-  ciemne skrzydło drzwi, nieostre (przedmiot, nie osoba); lewa część: przez szparę widać biurko i okno w tle
+- **Kadr:** POV Very, plan zbliżony przez szparę. Kamera STATYCZNA (bez mikroruchu — prosty kadr). LEWE ok. 55% kadru
+  (poprawka A0.4 pkt 1: zawiasy po lewej, ECHO-138/142): ciemne skrzydło drzwi, nieostre (przedmiot, nie osoba); prawa
+  część: przez szparę widać biurko i okno w tle
   (`M04…glowny`/`widok_N`). Very nie ma w kadrze. „EXACTLY TWO people”.
 - **Start:** Marek siedzi za biurkiem na zielonym krześle, twarzą do kamery w 3/4 (prawa część szpary); doktorantka stoi
   po jego PRAWEJ stronie (lewa część szpary), pochylona nad biurkiem, opiera lewą dłoń o blat, zbyt blisko niego.
@@ -203,7 +282,8 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 
 ### UJ11-05 — mieszkanie wieczorem: Aga wraca (bez mowy) — 6 s (zamiast 4)
 - **Kadr:** plan ogólny kuchni, kamera statyczna (`M10…widok_E` w wariancie wieczornym, sek. 5): stół na środku-lewo,
-  kuchenka z garnkiem, lodówka w prawym rogu, przy prawej krawędzi otwarte przejście. „EXACTLY TWO people”.
+  kuchenka z garnkiem, lodówka w prawym rogu, przy prawej krawędzi otwarte przejście. „EXACTLY TWO people” w klipie;
+  na klatce startowej „EXACTLY ONE person” (Aga jeszcze poza kadrem; A0.4 pkt 2).
 - **Start:** Vera siedzi po lewej stronie stołu, twarzą w prawo, obie dłonie na białym kubku; Aga poza kadrem za prawą
   krawędzią (w przejściu).
 - **Sekunda po sekundzie:** 0–1,5 Aga wchodzi przez przejście z prawej krawędzi, plecak na PRAWYM ramieniu; 1,5–2,0 zsuwa
