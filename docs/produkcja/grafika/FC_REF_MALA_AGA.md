@@ -23,3 +23,14 @@ Po poprawce zdania BG-01 (r3) FC może przyjąć pakiet bez innych zmian. BG-06 
    **Poprawka (§4.0, wiersz A, kolumna Status):** „READY — owner checks A first” → „WAITS — BG-01 (owner's confirmation) and BG-06; then owner checks A first”.
 
 Licznik rund jest wyczerpany (3/3), więc temat wymaga eskalacji do właściciela albo decyzji orkiestratora o rundzie dodatkowej.
+
+## Runda 4 (dodatkowa, ECHO-235; e2e90f5, ocena r4 d9b1cb0) — rundy 3+1
+
+**Werdykt: PRZYJĘTA.**
+
+1. **§4.0.** Poprawka z r3 jest wprowadzona i dostosowana do zamkniętego BG-01: A ma status „WAITS — BG-06 …”, a B–D czekają na akceptację A. W pliku nie ma już słowa „READY”. Diff obejmuje tylko §4.0 i BG-01, zgodnie z ECHO-235.
+2. **BG-01.** Q-10 zamyka decyzja właściciela ECHO-234 („Q90a”; skutek: „Zamyka blokadę Q-10 / RF-Z6”). Odczyt z r3 został jako historia. OK.
+3. **Uwagi r4 nie stwarzają ryzyka wysłania za wcześnie.** Wysyłkę blokują BG-06 ☐ i zdanie „not sent before that”. „Check” w §4.1/L5 i „acceptance” w §4.0 to kosmetyka: oba słowa oznaczają, że B–D powstają dopiero po ocenie A przez właściciela. Koszt API to obowiązek procesu z ECHO-234/ECHO-220, a nie treść zlecenia. Warunek przed pierwszym generowaniem: podać właścicielowi koszt.
+4. Licznik rund: 4 (3 + 1 za zgodą ECHO-235).
+
+Ta FC wraz z oceną r4 wypełnia BG-06. Operator zaznacza BG-06 przed wysłaniem.
