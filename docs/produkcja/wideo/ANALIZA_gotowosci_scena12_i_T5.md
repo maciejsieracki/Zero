@@ -15,12 +15,12 @@ Obowiązujące karty: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (scena 12 w fi
 |---|---|---|
 | Karta ujęć | jest; A0.1–A0.2 z 2026-12-07; **A0.3 dopisana teraz** | jest; A0.1–A0.2; **A0.3 dopisana teraz** |
 | Scenariusz | SCENA 12, L1663–L1709: 9 kwestii = 9 w karcie, ta sama kolejność; pasek TE01 po ECHO-111 7A | WSTAWKA T−5, L1712–L1733: kwestia Epidemiolog („…jest bardzo wysoka”), wiadomość 09:47 |
-| Audio kwestii | 9/9 plików (`E01-S09-001…009`, w tym `_v2` dla 005 i 008 — Q25); okna zmierzone | **brak nowego E01-W05-001** z „bardzo wysoka”; stary plik („bliska stuprocentowej”) zmierzony |
+| Audio kwestii | 9/9 plików (`E01-S09-001…009`, w tym `_v2` dla 005 i 008 — Q25); okna zmierzone | **jest `E01-W05-001_v2.mp3`** z „bardzo wysoka” (runda 2; raport `docs/produkcja/audio/NAGRANIE_W05-001.md`); okna zmierzone; stary plik zostaje, nieużywany |
 | Referencje postaci | `MARTA_38_*`, `KAROLINA_19_*` (zgodne z filmem sc. 6 i sc. 2) | `EPIDEMIOLOG_50_*`, `KAROLINA_19_*` |
 | Referencje miejsc | `M15_SALON_MARTY_widok_E` (master); talerz, widelec, obraz TV — obraz bazowy B1 | `M08_*` (bez krzesła → BT1, BT2 z krzesłem z przyjętej klatki T−10), `M16_*` (drzwi na pierwszym planie we wszystkich widokach) |
 | Klatki (brief) | 1 bazowa + 14 startowych, 0 końcowych | 2 bazowe + 6 startowych, 0 końcowych |
-| Co można generować TERAZ | wszystko (7 bloków bez dopisku, B1 i 7 bloków z `_DOMYSLNY`) | wszystko (BT1, BT2 i 3 bloki bez dopisku, 3 bloki z `_DOMYSLNY`) |
-| Wideo | po akceptacji klatek; 9/9 okien gotowych | UJ14-01, -04, -05, -06/07 po akceptacji klatek; **UJ14-02, -03 dopiero po nowym nagraniu W05** |
+| Co można generować TERAZ | wszystko (B1 i 14 bloków, wszystkie z `_DOMYSLNY` — każdy dołącza wynik B1) | wszystko (BT1, BT2 i 3 bloki bez dopisku, 3 bloki z `_DOMYSLNY`) |
+| Wideo | po akceptacji klatek; 9/9 okien gotowych | po akceptacji klatek; 2/2 okna gotowe z `_v2` (blokada „brak nagrania W05” zdjęta w rundzie 2) |
 
 ## 3. Zgodność kart ze scenariuszem i z decyzjami
 
@@ -53,28 +53,28 @@ Metoda: ffprobe + szczyt w ramkach 10 ms (mowa = co najmniej 3 ramki powyżej �
 |---|---|---|---|---|
 | UJ16-02 | E01-S09-001 | 0,12–3,45 | 1,50–4,83 | 1,38 |
 | UJ16-04 | E01-S09-002 | 0,11–0,64 | 1,50–2,03 | 1,39 |
-| UJ16-05 | E01-S09-003 | 0,54–1,10 | 1,50–2,06 | 0,96 |
+| UJ16-05 | E01-S09-003 | 0,54–1,10 (przed mową cichy wdech ok. 0,14–0,24) | 1,50–2,06 | 0,96 |
 | UJ16-06 | E01-S09-004 | 0,09–1,28 | 1,50–2,69 | 1,41 |
 | UJ16-07 | E01-S09-005_v2 | 0,21–1,25 | 1,50–2,54 | 1,29 |
 | UJ16-08 | E01-S09-006 | 0,12–3,70 | 4,50–8,08 | 4,38 |
 | UJ16-09 | E01-S09-007 | 0,09–0,70 | 1,50–2,11 | 1,41 |
 | UJ16-10 | E01-S09-008_v2 | 0,08–0,93 (0,08–0,27 wdech) | 1,50–2,35 | 1,42 |
 | UJ16-11 | E01-S09-009 | 0,16–0,88 | 1,50–2,22 | 1,34 |
-| UJ14-02 | E01-W05-001 (stare) | 0,02–5,77 | 1,50–7,25 | 1,48 |
-| UJ14-03 | E01-W05-001 (stare) | 6,35–11,96 | 1,00–6,61 | plik 6,35 s w 1,00 s |
+| UJ14-02 | E01-W05-001_v2 | 0,05–5,50 | 1,50–6,95 | 1,45 |
+| UJ14-03 | E01-W05-001_v2 | 5,80–11,18 (pauzy 8,32–8,65, 10,23–10,59) | 1,00–6,38 | plik 5,80 s w 1,00 s |
 
-- **BRAK:** nowe E01-W05-001 z „…jest bardzo wysoka.” (głos Epidemiolog z A0.2 karty T−5). Blokuje wideo UJ14-02 i UJ14-03, NIE blokuje klatek.
-- **Do odsłuchu właściciela:** `E01-S09-005_v2` i `E01-S09-008_v2` (nowe pliki Q25, ocena `docs/produkcja/audio/OCENA_DOGRANIA_sc7_sc8_runda1.md`: PASS-WITH-NOTES); w 008_v2 wdech 0,08–0,27 s — jeśli zostanie wycięty, okno UJ16-10 = 1,50–1,93.
+- **W05 (runda 2):** `E01-W05-001_v2.mp3` (11,39 s, „…jest bardzo wysoka.”, STT 20/20). Pomiar własny przy −35 i −40 dB, przyjęte późniejsze końce: mowa 0,05–11,18 s, koniec zdania 1 = 5,50 s, cięcie UJ14-02 → UJ14-03 w pauzie 5,50–5,80. Długości klipów (8 + 8 s) bez zmian, więc koszt bez zmian. Brakujących nagrań w obu sekwencjach: 0.
+- **Do odsłuchu właściciela:** `E01-S09-005_v2` i `E01-S09-008_v2` (nowe pliki Q25, ocena `docs/produkcja/audio/OCENA_DOGRANIA_sc7_sc8_runda1.md`: PASS-WITH-NOTES); w 008_v2 wdech 0,08–0,27 s, „Co?” od ok. 0,37 s — jeśli wdech zostanie wycięty, okno UJ16-10 = 1,50–2,06 (plik wchodzi w 1,13 s).
 - Tempo odpowiedzi ≤ 1,0 s w parach 04→05, 06→07, 09→10→11 (ECHO-172, ECHO-176) — do ustawienia w montażu.
 
 ## 6. Otwarte decyzje i macierz blok × decyzja
 
-Macierz policzona skryptem z treści promptów briefu; to samo oznaczenie stoi w nagłówkach bloków, w briefie (nagłówek i sek. 6), w kartach (A0.3 pkt 10) i w kroku 5 instrukcji czatu. **BLOKADA: żaden blok. Czekać: żaden blok. Każda decyzja → wariant domyślny, plik `_DOMYSLNY`. TERAZ: wszystkie 23 obrazy.**
+Macierz policzona skryptem z treści promptów briefu i z dołączanych wyników bloków (blok dołączający wynik B1 dziedziczy S12-D1 i S12-D2 — ocena r1 N4); to samo oznaczenie stoi w nagłówkach bloków, w briefie (nagłówek i sek. 6), w kartach (A0.3 pkt 10) i w kroku 5 instrukcji czatu. **BLOKADA: żaden blok. Czekać: żaden blok. Każda decyzja → wariant domyślny, plik `_DOMYSLNY`. TERAZ: wszystkie 23 obrazy.** **Dlaczego T5-D4 i S12-D1 nie są blokadą jak P3-D1 (ocena r1 N3):** P3-D1 blokuje gabinet Very, bo nie ma żadnej referencji tego miejsca i generator musiałby je wymyślić. Tu referencje istnieją: pokój Karoliny `M16_POKOJ_KAROLINY_*` (T5-D4), a ekran TV w salonie stoi w `M15_SALON_MARTY_widok_E` i jest celowo rozmyty, bez treści do wymyślenia (S12-D1); studio M08 jest w repo. Wariant domyślny da się więc narysować z istniejących obrazów, a ewentualna zmiana decyzji kosztuje tylko ponowne wygenerowanie bloków z macierzy.
 
 | Nr | Decyzja | Wariant domyślny | Inne warianty | Bloki |
 |---|---|---|---|---|
-| S12-D1 | obraz na ekranie TV w salonie | A: rozmyty prezenter przy biurku + gładki ciemny pas (karta) | B: rozmyte studio M08 jak T−10/T−5; C: sama poświata | B1, 1, 3, 14 |
-| S12-D2 | potrawa na talerzu | A: „domowy obiad” bez nazwy, wygląd z B1 obowiązuje dalej | B: potrawa wskazana przez właściciela | B1, 1, 3, 12, 13, 14 |
+| S12-D1 | obraz na ekranie TV w salonie | A: rozmyty prezenter przy biurku + gładki ciemny pas (karta) | B: rozmyte studio M08 jak T−10/T−5; C: sama poświata | B1, 1–14 (bezpośrednio B1, 1, 3, 14; reszta przez wynik B1) |
+| S12-D2 | potrawa na talerzu | A: „domowy obiad” bez nazwy, wygląd z B1 obowiązuje dalej | B: potrawa wskazana przez właściciela | B1, 1–14 (bezpośrednio B1, 1, 3, 12, 13, 14; reszta przez wynik B1) |
 | D-T7-7 | telefon Karoliny (wspólna z T−7) | jak film sc. 2: jasnoniebieski tył, różowo-miedziana rama | inny — wtedy też T−7 i sc. 14 | 1, 2, 3, 8, 14, 19, 20 |
 | T5-D3 | UJ14-03 z tej samej osi kamery 1 | A: ta sama oś, wyraźna zmiana planu (precedens T−10) | B: inny kąt | 17 |
 | T5-D4 | miejsce Karoliny w T−5 | A: pokój M16, brzeg łóżka, dzień | B: neutralne nieostre tło (jak D-T7-5) | 19, 20 |
@@ -84,18 +84,18 @@ Macierz policzona skryptem z treści promptów briefu; to samo oznaczenie stoi w
 |---|---|---|---|
 | B1 | obraz bazowy | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_BAZA_salon_widok_E_DOMYSLNY.png` |
 | 1 | UJ16-01 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-01_start_DOMYSLNY.png` |
-| 2 | UJ16-02 | ZALEŻNE OD D-T7-7 | `E01_SC12_UJ16-02_start_DOMYSLNY.png` |
+| 2 | UJ16-02 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-02_start_DOMYSLNY.png` |
 | 3 | UJ16-03 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-03_start_DOMYSLNY.png` |
-| 4 | UJ16-04 | NIEZALEŻNE | `E01_SC12_UJ16-04_start.png` |
-| 5 | UJ16-05 | NIEZALEŻNE | `E01_SC12_UJ16-05_start.png` |
-| 6 | UJ16-06 | NIEZALEŻNE | `E01_SC12_UJ16-06_start.png` |
-| 7 | UJ16-07 | NIEZALEŻNE | `E01_SC12_UJ16-07_start.png` |
-| 8 | UJ16-08 | ZALEŻNE OD D-T7-7 | `E01_SC12_UJ16-08_start_DOMYSLNY.png` |
-| 9 | UJ16-09 | NIEZALEŻNE | `E01_SC12_UJ16-09_start.png` |
-| 10 | UJ16-10 | NIEZALEŻNE | `E01_SC12_UJ16-10_start.png` |
-| 11 | UJ16-11 | NIEZALEŻNE | `E01_SC12_UJ16-11_start.png` |
-| 12 | UJ16-12 | ZALEŻNE OD S12-D2 | `E01_SC12_UJ16-12_start_DOMYSLNY.png` |
-| 13 | UJ16-13 | ZALEŻNE OD S12-D2 | `E01_SC12_UJ16-13_start_DOMYSLNY.png` |
+| 4 | UJ16-04 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-04_start_DOMYSLNY.png` |
+| 5 | UJ16-05 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-05_start_DOMYSLNY.png` |
+| 6 | UJ16-06 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-06_start_DOMYSLNY.png` |
+| 7 | UJ16-07 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-07_start_DOMYSLNY.png` |
+| 8 | UJ16-08 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-08_start_DOMYSLNY.png` |
+| 9 | UJ16-09 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-09_start_DOMYSLNY.png` |
+| 10 | UJ16-10 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-10_start_DOMYSLNY.png` |
+| 11 | UJ16-11 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-11_start_DOMYSLNY.png` |
+| 12 | UJ16-12 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-12_start_DOMYSLNY.png` |
+| 13 | UJ16-13 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-13_start_DOMYSLNY.png` |
 | 14 | UJ16-14 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-14_start_DOMYSLNY.png` |
 | BT1 | obraz bazowy | NIEZALEŻNE | `E01_T05_BAZA_studio_glowny_krzeslo.png` |
 | BT2 | obraz bazowy | NIEZALEŻNE | `E01_T05_BAZA_studio_widok_N_krzeslo.png` |
@@ -112,7 +112,9 @@ Decyzje bez wpływu na klatki: **S12-D3** (TE01 i „T−6” tylko w montażu),
 | Ryzyko | Skutek | Co robimy |
 |---|---|---|
 | Sprzeczność chronologii wiadomości (sc. 14 „wczoraj wieczór” vs T−5 09:47; RZ-06) | niespójna fabuła | zgłoszone; treść bez zmian do decyzji właściciela |
-| Nagranie W05 niezgodne ze scenariuszem | UJ14-02/03 nie do wideo | nowe nagranie przed wideo; klatki bez wpływu |
+| Nowe nagranie W05 (`_v2`) bez odsłuchu właściciela | intonacja UJ14-02/03 | STT 20/20; odsłuch przed wideo |
+| Geometria UJ14-06/07 (ocena r1 F1) | telefon przy niewidocznym uchu | profil w lewo wg `KAROLINA_19_profil_lewo`, kamera z lewej, telefon w LEWEJ dłoni przy lewym uchu; ta sama ręka w UJ14-05 (karta T−5 A0.3 pkt 2) |
+| Wolny fotel i krzesło obrotowe w M16 (V-42) | wrażenie brakującej osoby | wyposażenie jej pokoju, w pokoju jest sama; zapis w bloku i A0.3 pkt 2 (N2) |
 | Pliki `_v2` sc. 12 bez odsłuchu właściciela | ryzyko złej intonacji UJ16-07, -10 | odsłuch przed wideo |
 | Widoki M16 z drzwiami na pierwszym planie | generator wstawi framugę | kamera w pokoju, framuga i otwarte drzwi w negative; kontrola G-05 |
 | Klatka T10-04 z prezenterką i 2 kartkami jako wzór krzesła | przeniesienie osoby/kartek do T−5 | „TYLKO wygląd krzesła”; BT1/BT2 bez osób, blat pusty |
@@ -137,5 +139,5 @@ Seedance 2.5 Flash 480p, ok. 0,0675 USD/s, długości klipów wg kart (sek. 6):
 ## 9. Następny krok
 
 1. Po odblokowaniu GPT (ECHO-220): wygenerować 23 klatki wg briefu (kolejność B1 → 1–14 → BT1, BT2 → 15–20), każda przez Evaluator i Final Control (ECHO-219).
-2. Właściciel: decyzje S12-D1, S12-D2, D-T7-7, T5-D3, T5-D4, T5-D5 (domyślne już w briefie), RZ-06 przy sc. 14; odsłuch `_v2`; zlecenie nowego E01-W05-001.
-3. Po nowym nagraniu W05 — ponowny pomiar okien UJ14-02/03 i wpis do karty T−5.
+2. Właściciel: decyzje S12-D1, S12-D2, D-T7-7, T5-D3, T5-D4, T5-D5 (domyślne już w briefie), RZ-06 przy sc. 14; odsłuch `_v2` (S09-005, S09-008, W05-001).
+3. Po montażu audio — pomiar okien ze stemów (ECHO-213).

@@ -4,9 +4,9 @@ Plik dla zewnętrznego systemu generowania obrazów (czat). Ten plik nic nie gen
 
 - **Sekwencje (numer w filmie):** scena 12 = dawna scena 9 (ujęcia `UJ16-…`, karta `docs/produkcja/wideo/KARTY_UJEC_scena9.md`); wstawka T−5 = ujęcia `UJ14-…` (karta `docs/produkcja/wideo/KARTY_UJEC_wstawka_T5.md`), w filmie po scenie 12 i przed sceną 13 — wg `docs/produkcja/NUMERACJA_SCEN_E01.md`.
 - **Liczba ujęć w kartach: 20** (scena 12: 14 — UJ16-01…14; T−5: 6 — UJ14-01, -02, -03, -04, -05 i jeden klip UJ14-06/07, decyzja T5-D2). **Liczba promptów klatek startowych: 20** (bloki 1–14 i 15–20, po jednym na ujęcie). **Klatek końcowych: 0** (żadna karta nie przewiduje trybu klatek; klatka końcowa UJ14-06/07 w karcie T−5 sek. 5 pkt 4 jest opcjonalna i dziś jej nie robimy). **Obrazy bazowe: 3** — B1 (salon, karta sc. 12 sek. 5 pkt 1), BT1 i BT2 (studio z krzesłem, karta T−5 sek. 5 krok 1). Razem 23 obrazy.
-- **Stan źródeł:** obie karty z sekcją A0.3 (temat PRZYGOTOWANIE-sc12-T5, 2026-12-09: geografia, ciągłość, liczba osób, rekwizyty, okna mowy z plików, decyzje), analiza `docs/produkcja/wideo/ANALIZA_gotowosci_scena12_i_T5.md`, scenariusz E01 SCENA 12 i WSTAWKA T−5, decyzje do ECHO-220. Każda klatka startowa ma usta zamknięte (B-113, K-17), więc okna mowy i brakujące nowe nagranie E01-W05-001 nie zmieniają obrazów.
-- **Zasada dla decyzji (sek. 6):** każdy blok ma w nagłówku oznaczenie policzone z treści jego promptu: „NIEZALEŻNE” albo „ZALEŻNE OD <lista decyzji>”. **BLOKADA: żaden blok. Czekać: żaden blok.** Każda otwarta decyzja z listy → wariant domyślny opisany w bloku i plik z dopiskiem `_DOMYSLNY` (np. `E01_SC12_UJ16-01_start_DOMYSLNY.png`); po decyzji zgodnej z domyślnym dopisek się usuwa, po innej — tylko bloki tej decyzji generuje się ponownie. **TERAZ można generować wszystkie 23 obrazy:** 12 bez dopisku (bloki 4, 5, 6, 7, 9, 10, 11, BT1, BT2, 15, 16, 18; w tym 2 bazowe) i 11 z dopiskiem `_DOMYSLNY` (B1, bloki 1, 2, 3, 8, 12, 13, 14, 17, 19, 20).
-- **Macierz blok × decyzja (z treści promptów; ta sama w nagłówkach bloków, w sek. 6, w kartach A0.3 pkt 10, w analizie sek. 6 i w kroku 5 instrukcji czatu):** B1: S12-D1, S12-D2 · bloki 1, 3, 14: S12-D1, S12-D2, D-T7-7 · bloki 2, 8: D-T7-7 · bloki 12, 13: S12-D2 · bloki 4, 5, 6, 7, 9, 10, 11: NIEZALEŻNE · BT1, BT2: NIEZALEŻNE · bloki 15, 16, 18: NIEZALEŻNE · blok 17: T5-D3 · blok 19: T5-D4, T5-D5, D-T7-7 · blok 20: T5-D4, D-T7-7.
+- **Stan źródeł:** obie karty z sekcją A0.3 (temat PRZYGOTOWANIE-sc12-T5, 2026-12-09: geografia, ciągłość, liczba osób, rekwizyty, okna mowy z plików, decyzje), analiza `docs/produkcja/wideo/ANALIZA_gotowosci_scena12_i_T5.md`, scenariusz E01 SCENA 12 i WSTAWKA T−5, decyzje do ECHO-220. Każda klatka startowa ma usta zamknięte (B-113, K-17), więc okna mowy (w tym przeliczone z nowego nagrania `E01-W05-001_v2.mp3`, karta T−5 A0.3 pkt 8) nie zmieniają obrazów.
+- **Zasada dla decyzji (sek. 6):** każdy blok ma w nagłówku oznaczenie policzone z treści jego promptu: „NIEZALEŻNE” albo „ZALEŻNE OD <lista decyzji>”. **BLOKADA: żaden blok. Czekać: żaden blok.** Każda otwarta decyzja z listy → wariant domyślny opisany w bloku i plik z dopiskiem `_DOMYSLNY` (np. `E01_SC12_UJ16-01_start_DOMYSLNY.png`); po decyzji zgodnej z domyślnym dopisek się usuwa, po innej — tylko bloki tej decyzji generuje się ponownie. **TERAZ można generować wszystkie 23 obrazy:** 5 bez dopisku (BT1, BT2, bloki 15, 16, 18) i 18 z dopiskiem `_DOMYSLNY` (B1, bloki 1–14, 17, 19, 20). Blok, który dołącza wynik innego bloku (np. B1 jako tło), dziedziczy jego decyzje — dlatego wszystkie bloki sceny 12 zależą od S12-D1 i S12-D2 (ocena r1 N4).
+- **Macierz blok × decyzja (z treści promptów i dołączonych wyników bloków; ta sama w nagłówkach bloków, w sek. 6, w kartach A0.3 pkt 10, w analizie sek. 6 i w kroku 5 instrukcji czatu):** B1: S12-D1, S12-D2 · bloki 1, 2, 3, 8, 14: S12-D1, S12-D2, D-T7-7 · bloki 4, 5, 6, 7, 9, 10, 11, 12, 13: S12-D1, S12-D2 · BT1, BT2: NIEZALEŻNE · bloki 15, 16, 18: NIEZALEŻNE · blok 17: T5-D3 · blok 19: T5-D4, T5-D5, D-T7-7 · blok 20: T5-D4, D-T7-7.
 - **Gdy brief i karta się różnią, obowiązuje brief** (brief jest nowszy i zawiera poprawki A0.3 kart).
 
 ## 0. Instrukcja dla właściciela (jak tego użyć)
@@ -111,7 +111,7 @@ Każdy prompt wymaga wprost: barwa i światło jak na dołączonym obrazie miejs
 | Postać | Wiek | Twarz | Włosy | Strój | Rekwizyty | Stałe cechy ciągłości | Referencje (dołączać) | Źródło |
 |---|---|---|---|---|---|---|---|---|
 | **Marta** | 38 | twarz z referencji `MARTA_38_*` (ta sama co w filmie sceny 6) | ciemnobrązowe, niski luźny kok, kilka pasm przy twarzy | ciemnografitowa, prawie czarna luźna bluza na zamek ze stójką, zamek do połowy, granatowy T-shirt pod spodem; ciemne proste spodnie; bez biżuterii | brak (dłonie na kolanach) | sc. 12: zawsze na końcu kanapy, LEWA połowa kadru, patrzy w TV (w prawo kadru); zbliżenia 3/4 w prawo kadru | `media/referencje/postacie/MARTA_38_glowny.jpg` (główne), `_profil_prawo`, `_3_4_prawo` | karta sc. 12 sek. 2, A0.3 pkt 3; film sceny 6 |
-| **Karolina** | 19 | twarz z referencji `KAROLINA_19_*` (ta sama co w filmie sceny 2) | długie ciemnobrązowe, rozpuszczone za ramiona, grzywka na bok | oliwkowozielona rozpięta koszula-kurtka z dwiema kieszeniami, rękawy podwinięte do połowy przedramienia; kremowa koszulka w serek; jasnokremowe spodnie; jasnoszare tenisówki | 1 telefon (D-T7-7): sc. 12 w OBU dłoniach do UJ16-10, w LEWEJ od UJ16-13 (PRAWA trzyma widelec); T−5 w PRAWEJ dłoni | sc. 12: fotel, PRAWA część kadru, 3/4 w lewo kadru; T−5: brzeg łóżka, profil w lewo kadru | `media/referencje/postacie/KAROLINA_19_glowny.jpg` (główne), `_3_4_lewo`, `_profil_lewo` | karty sek. 2, A0.3 pkt 3; film sceny 2 |
+| **Karolina** | 19 | twarz z referencji `KAROLINA_19_*` (ta sama co w filmie sceny 2) | długie ciemnobrązowe, rozpuszczone za ramiona, grzywka na bok | oliwkowozielona rozpięta koszula-kurtka z dwiema kieszeniami, rękawy podwinięte do połowy przedramienia; kremowa koszulka w serek; jasnokremowe spodnie; jasnoszare tenisówki | 1 telefon (D-T7-7): sc. 12 w OBU dłoniach do UJ16-10, w LEWEJ od UJ16-13 (PRAWA trzyma widelec); T−5 w LEWEJ dłoni (UJ14-05 i UJ14-06/07, przy lewym uchu — karta T−5 A0.3 pkt 2, F1 r2) | sc. 12: fotel, PRAWA część kadru, 3/4 w lewo kadru; T−5: brzeg łóżka, profil w lewo kadru | `media/referencje/postacie/KAROLINA_19_glowny.jpg` (główne), `_3_4_lewo`, `_profil_lewo` | karty sek. 2, A0.3 pkt 3; film sceny 2 |
 | **Epidemiolog** | ok. 50 | zmęczona twarz z drobnymi zmarszczkami, bez makijażu, brązowe oczy | ciemnobrązowe do linii szczęki, cieniowane, lekko potargane, siwe pasmo przy skroni | granatowo-grafitowa rozpięta marynarka, szary T-shirt z okrągłym dekoltem, ciemnoszare spodnie, czarne płaskie buty (pod biurkiem); bez mikrofonu, słuchawki i biżuterii | brak (blat pusty) | siedzi za środkiem biurka na jedynym krześle; UJ14-01/-04 w 3/4 patrzy w prawo kadru; UJ14-02/-03 en face, w obiektyw | `media/referencje/postacie/EPIDEMIOLOG_50_glowny.jpg` (główne), `_3_4_prawo` | karta T−5 sek. 2 |
 | Prezenter w TV salonu | — | tylko mały, rozmyty obraz na ekranie TV (S12-D1) | — | — | — | nie jest osobą w kadrze; nie liczy się do liczby osób | brak (bez referencji — celowo nieczytelny) | karta sc. 12 sek. 1, 5 pkt 1 |
 | Michał | — | NIE pojawia się w kadrze (tylko nadawca wiadomości w montażu) | — | — | — | — | — | karta T−5 sek. 2 |
@@ -134,7 +134,8 @@ Każdy prompt wymaga wprost: barwa i światło jak na dołączonym obrazie miejs
 ### 4.3 Pokój Karoliny (M16) — wstawka T−5, UJ14-05, UJ14-06/07 (T5-D4)
 - **Referencje:** `media/referencje/miejsca/M16_POKOJ_KAROLINY_glowny.jpg`, `M16_POKOJ_KAROLINY_widok_E.jpg` (ściana, w którą patrzy Karolina). Uwaga: wszystkie widoki M16 mają na pierwszym planie otwarte drzwi lub framugę — kamera stoi W POKOJU, pierwszy plan wolny, drzwi zamknięte za kamerą. `M16_POKOJ_KAROLINY_zero_day.jpg` to inna pora i inny stan — nie dołączać.
 - **Układ:** okno z szerokim parapetem i kaloryferem, girlanda lampek nad oknem, regał przy oknie, zielony fotel w kwiatowy wzór z lampą stojącą, biurko z laptopem i czarnym krzesłem obrotowym, łóżko z białą pościelą, jasny dywan na drewnianej podłodze, małe obrazki z pejzażami.
-- **Rekwizyty:** 1 telefon (PRAWA dłoń Karoliny).
+- **Rekwizyty:** 1 telefon (LEWA dłoń Karoliny); zielony fotel i czarne krzesło obrotowe — wolne, wyposażenie jej pokoju, nieostre w tle; to nie jest V-42 (Karolina jest w pokoju sama wg scenariusza; karta T−5 A0.3 pkt 2, N2 r2).
+- **Geometria UJ14-06/07 (F1 r2):** profil w LEWO kadru jak `KAROLINA_19_profil_lewo.jpg`, kamera z jej LEWEJ strony, telefon w LEWEJ dłoni przy LEWYM uchu (bliższym kamery); ściana, w którą patrzy — poza kadrem z lewej; za nią (prawa część kadru) nieostry pokój.
 
 ## 5. Bloki do wklejania po kolei
 
@@ -183,7 +184,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, third person in the room, person in the doorway, open door, extra chair, open mouth, standing person, empty plate, half-eaten food, fork on the plate, steam, readable TV picture, eating, crying, phone at the ear
 ```
 
-#### Blok 2 — Scena 12, UJ16-02 — „Michał mówi, że jego tata jest w szpitalu od wczoraj.” (okno Karoliny) — **ZALEŻNE OD D-T7-7**
+#### Blok 2 — Scena 12, UJ16-02 — „Michał mówi, że jego tata jest w szpitalu od wczoraj.” (okno Karoliny) — **ZALEŻNE OD S12-D1, S12-D2, D-T7-7**
 
 | Pole | Wartość |
 |---|---|
@@ -233,7 +234,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, third person in the room, person in the doorway, open door, extra chair, open mouth, standing person, empty plate, half-eaten food, fork on the plate, steam, readable TV picture, eating, crying, phone at the ear
 ```
 
-#### Blok 4 — Scena 12, UJ16-04 — „Mamo.” (okno Karoliny) — **NIEZALEŻNE**
+#### Blok 4 — Scena 12, UJ16-04 — „Mamo.” (okno Karoliny) — **ZALEŻNE OD S12-D1, S12-D2**
 
 | Pole | Wartość |
 |---|---|
@@ -246,7 +247,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, pane
 | Czy mówi w tym ujęciu | tak, od 1,50 s — na klatce startowej usta zamknięte |
 | Ciągłość | telefon poza kadrem (w obu dłoniach) |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/KAROLINA_19_3_4_lewo.jpg`; `media/referencje/postacie/KAROLINA_19_glowny.jpg`; wynik bloku B1 `E01_SC12_BAZA_salon_widok_E*.png` (tło) |
-| Plik wyniku | `E01_SC12_UJ16-04_start.png` (teraz: `E01_SC12_UJ16-04_start.png`) |
+| Plik wyniku | `E01_SC12_UJ16-04_start.png` (teraz: `E01_SC12_UJ16-04_start_DOMYSLNY.png`) |
 
 Prompt — klatka startowa:
 ```text
@@ -258,7 +259,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, third person in the room, person in the doorway, open door, extra chair, open mouth, standing person, second woman, shoulder in the foreground, tears, looking at the camera
 ```
 
-#### Blok 5 — Scena 12, UJ16-05 — „Słyszę.” (okno Marty) — **NIEZALEŻNE**
+#### Blok 5 — Scena 12, UJ16-05 — „Słyszę.” (okno Marty) — **ZALEŻNE OD S12-D1, S12-D2**
 
 | Pole | Wartość |
 |---|---|
@@ -271,7 +272,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, pane
 | Czy mówi w tym ujęciu | tak, od 1,50 s — na klatce startowej usta zamknięte |
 | Ciągłość | zimne światło TV na twarzy, ciepłe od lampy z tyłu |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/MARTA_38_3_4_prawo.jpg`; `media/referencje/postacie/MARTA_38_glowny.jpg`; wynik bloku B1 `E01_SC12_BAZA_salon_widok_E*.png` (tło) |
-| Plik wyniku | `E01_SC12_UJ16-05_start.png` (teraz: `E01_SC12_UJ16-05_start.png`) |
+| Plik wyniku | `E01_SC12_UJ16-05_start.png` (teraz: `E01_SC12_UJ16-05_start_DOMYSLNY.png`) |
 
 Prompt — klatka startowa:
 ```text
@@ -283,7 +284,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, third person in the room, person in the doorway, open door, extra chair, open mouth, standing person, second woman, shoulder in the foreground, smile, tears, looking at the camera
 ```
 
-#### Blok 6 — Scena 12, UJ16-06 — „Czy to jest…” (okno Karoliny) — **NIEZALEŻNE**
+#### Blok 6 — Scena 12, UJ16-06 — „Czy to jest…” (okno Karoliny) — **ZALEŻNE OD S12-D1, S12-D2**
 
 | Pole | Wartość |
 |---|---|
@@ -296,7 +297,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, pane
 | Czy mówi w tym ujęciu | tak, od 1,50 s — na klatce startowej usta zamknięte |
 | Ciągłość | — |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/KAROLINA_19_3_4_lewo.jpg`; `media/referencje/postacie/KAROLINA_19_glowny.jpg`; wynik bloku B1 `E01_SC12_BAZA_salon_widok_E*.png` (tło) |
-| Plik wyniku | `E01_SC12_UJ16-06_start.png` (teraz: `E01_SC12_UJ16-06_start.png`) |
+| Plik wyniku | `E01_SC12_UJ16-06_start.png` (teraz: `E01_SC12_UJ16-06_start_DOMYSLNY.png`) |
 
 Prompt — klatka startowa:
 ```text
@@ -308,7 +309,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, third person in the room, person in the doorway, open door, extra chair, open mouth, standing person, second woman, shoulder in the foreground, tears, looking at the camera
 ```
 
-#### Blok 7 — Scena 12, UJ16-07 — „Nie wiem jeszcze.” (okno Marty) — **NIEZALEŻNE**
+#### Blok 7 — Scena 12, UJ16-07 — „Nie wiem jeszcze.” (okno Marty) — **ZALEŻNE OD S12-D1, S12-D2**
 
 | Pole | Wartość |
 |---|---|
@@ -321,7 +322,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, pane
 | Czy mówi w tym ujęciu | tak, od 1,50 s — na klatce startowej usta zamknięte |
 | Ciągłość | — |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/MARTA_38_3_4_prawo.jpg`; `media/referencje/postacie/MARTA_38_glowny.jpg`; wynik bloku B1 `E01_SC12_BAZA_salon_widok_E*.png` (tło) |
-| Plik wyniku | `E01_SC12_UJ16-07_start.png` (teraz: `E01_SC12_UJ16-07_start.png`) |
+| Plik wyniku | `E01_SC12_UJ16-07_start.png` (teraz: `E01_SC12_UJ16-07_start_DOMYSLNY.png`) |
 
 Prompt — klatka startowa:
 ```text
@@ -333,7 +334,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, third person in the room, person in the doorway, open door, extra chair, open mouth, standing person, second woman, shoulder in the foreground, smile, nodding, tears, looking at the camera
 ```
 
-#### Blok 8 — Scena 12, UJ16-08 — Michał przestał pisać; „On jest zdrowy…” (okno Karoliny) — **ZALEŻNE OD D-T7-7**
+#### Blok 8 — Scena 12, UJ16-08 — Michał przestał pisać; „On jest zdrowy…” (okno Karoliny) — **ZALEŻNE OD S12-D1, S12-D2, D-T7-7**
 
 | Pole | Wartość |
 |---|---|
@@ -358,7 +359,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, third person in the room, person in the doorway, open door, extra chair, open mouth, standing person, second woman, shoulder in the foreground, readable phone screen, faces on the screen, tears, looking at the camera, pointing
 ```
 
-#### Blok 9 — Scena 12, UJ16-09 — „Karolina.” (okno Marty) — **NIEZALEŻNE**
+#### Blok 9 — Scena 12, UJ16-09 — „Karolina.” (okno Marty) — **ZALEŻNE OD S12-D1, S12-D2**
 
 | Pole | Wartość |
 |---|---|
@@ -371,7 +372,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, pane
 | Czy mówi w tym ujęciu | tak, od 1,50 s — na klatce startowej usta zamknięte |
 | Ciągłość | — |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/MARTA_38_3_4_prawo.jpg`; `media/referencje/postacie/MARTA_38_glowny.jpg`; wynik bloku B1 `E01_SC12_BAZA_salon_widok_E*.png` (tło) |
-| Plik wyniku | `E01_SC12_UJ16-09_start.png` (teraz: `E01_SC12_UJ16-09_start.png`) |
+| Plik wyniku | `E01_SC12_UJ16-09_start.png` (teraz: `E01_SC12_UJ16-09_start_DOMYSLNY.png`) |
 
 Prompt — klatka startowa:
 ```text
@@ -383,7 +384,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, third person in the room, person in the doorway, open door, extra chair, open mouth, standing person, second woman, shoulder in the foreground, reaching hand, smile, looking at the camera
 ```
 
-#### Blok 10 — Scena 12, UJ16-10 — „Co?” (okno Karoliny) — **NIEZALEŻNE**
+#### Blok 10 — Scena 12, UJ16-10 — „Co?” (okno Karoliny) — **ZALEŻNE OD S12-D1, S12-D2**
 
 | Pole | Wartość |
 |---|---|
@@ -396,7 +397,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, pane
 | Czy mówi w tym ujęciu | tak, od 1,50 s — na klatce startowej usta zamknięte |
 | Ciągłość | telefon poza kadrem |
 | Dołącz (obrazy z repo) | wynik bloku 4 `E01_SC12_UJ16-04_start*.png` (ten sam kadr); `media/referencje/postacie/KAROLINA_19_3_4_lewo.jpg`; `media/referencje/postacie/KAROLINA_19_glowny.jpg` |
-| Plik wyniku | `E01_SC12_UJ16-10_start.png` (teraz: `E01_SC12_UJ16-10_start.png`) |
+| Plik wyniku | `E01_SC12_UJ16-10_start.png` (teraz: `E01_SC12_UJ16-10_start_DOMYSLNY.png`) |
 
 Prompt — klatka startowa:
 ```text
@@ -408,7 +409,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, third person in the room, person in the doorway, open door, extra chair, open mouth, standing person, second woman, shoulder in the foreground, tears, looking at the camera
 ```
 
-#### Blok 11 — Scena 12, UJ16-11 — „Jedz.” (okno Marty) — **NIEZALEŻNE**
+#### Blok 11 — Scena 12, UJ16-11 — „Jedz.” (okno Marty) — **ZALEŻNE OD S12-D1, S12-D2**
 
 | Pole | Wartość |
 |---|---|
@@ -421,7 +422,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, pane
 | Czy mówi w tym ujęciu | tak, od 1,50 s — na klatce startowej usta zamknięte |
 | Ciągłość | — |
 | Dołącz (obrazy z repo) | wynik bloku 5 `E01_SC12_UJ16-05_start*.png` (ten sam kadr); `media/referencje/postacie/MARTA_38_3_4_prawo.jpg`; `media/referencje/postacie/MARTA_38_glowny.jpg` |
-| Plik wyniku | `E01_SC12_UJ16-11_start.png` (teraz: `E01_SC12_UJ16-11_start.png`) |
+| Plik wyniku | `E01_SC12_UJ16-11_start.png` (teraz: `E01_SC12_UJ16-11_start_DOMYSLNY.png`) |
 
 Prompt — klatka startowa:
 ```text
@@ -433,7 +434,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, third person in the room, person in the doorway, open door, extra chair, open mouth, standing person, second woman, shoulder in the foreground, pointing finger, smile, looking at the camera
 ```
 
-#### Blok 12 — Scena 12, UJ16-12 — talerz nietknięty od pół godziny (insert) — **ZALEŻNE OD S12-D2**
+#### Blok 12 — Scena 12, UJ16-12 — talerz nietknięty od pół godziny (insert) — **ZALEŻNE OD S12-D1, S12-D2**
 
 | Pole | Wartość |
 |---|---|
@@ -458,7 +459,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, people, person, hands, fingers, empty plate, half-eaten food, leftovers, fork on the plate, steam
 ```
 
-#### Blok 13 — Scena 12, UJ16-13 — Karolina bierze widelec (insert) — **ZALEŻNE OD S12-D2**
+#### Blok 13 — Scena 12, UJ16-13 — Karolina bierze widelec (insert) — **ZALEŻNE OD S12-D1, S12-D2**
 
 | Pole | Wartość |
 |---|---|
@@ -647,22 +648,22 @@ text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, pane
 | Czas klipu | 8 s |
 | Plan | insert: ekran telefonu wypełnia większość kadru |
 | Kamera / kąt | statyczna, przed ekranem; pierwszy plan wolny |
-| Kto w kadrze i co robi | tylko PRAWA dłoń Karoliny (od nadgarstka) z telefonem |
-| Liczba osób na klatce startowej | 1 (tylko prawa dłoń) |
+| Kto w kadrze i co robi | tylko LEWA dłoń Karoliny (od nadgarstka) z telefonem (karta T−5 A0.3 pkt 2, F1 r1) |
+| Liczba osób na klatce startowej | 1 (tylko lewa dłoń) |
 | Emocja | — |
 | Czy mówi w tym ujęciu | nie |
-| Ciągłość | telefon w PRAWEJ dłoni, nieruchomy; ekran jasny z pustym układem czatu (tekst T01, „Michał”, 09:47 — montaż) |
+| Ciągłość | telefon w LEWEJ dłoni (jak od UJ16-13 w sc. 12), nieruchomy; ekran jasny z pustym układem czatu (tekst T01, „Michał”, 09:47 — montaż) |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/KAROLINA_19_glowny.jpg`; `media/referencje/postacie/KAROLINA_19_3_4_lewo.jpg`; `media/referencje/miejsca/M16_POKOJ_KAROLINY_glowny.jpg` |
 | Plik wyniku | `E01_T05_UJ14-05_start.png` (teraz: `E01_T05_UJ14-05_start_DOMYSLNY.png`) |
 
 Prompt — klatka startowa:
 ```text
-STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame edge to edge. TIME AND LIGHT: present day, Warsaw, daytime: warm, soft daylight from the side through the window, exactly as in the attached room images. KAROLINA'S ROOM (a small student room in Warsaw, as in the attached room images): a window with a wide sill and a radiator below it, a string of small fairy lights above the window, a bookshelf by the window, a green armchair with a floral pattern in the corner with a floor lamp, a desk with a laptop and a black swivel chair, a bed with white bedding along a wall, a light rug on a wooden floor, small landscape pictures on the walls. Karolina sits on the edge of the bed. The camera stands inside the room with a clear foreground; the room door is closed and behind the camera. KAROLINA'S PHONE (the same phone in every image of the series): a plain slim smartphone with a smooth unmarked light-blue back, a rose-copper (pinkish-copper) metal frame around the edges and a dark screen with a thin bezel. KAROLINA'S HAND (skin and sleeve as in the attached Karolina images): fair skin, slim fingers, short natural nails, bare fingers and wrist; the rolled-up sleeve of her olive-green shirt-jacket at mid-forearm. SHOT (START FRAME): insert: the phone screen fills most of the frame, static camera in front of the screen, the foreground clear. The phone is held upright and still in Karolina's RIGHT hand, seen from the wrist: four fingers behind and along the side of the phone, the thumb along the side of the screen; the rose-copper frame visible at the edges. The screen is bright and shows a chat layout: at the top a name bar, below it ONE received message bubble, at the bottom an input bar; every bar and bubble is a plain blank grey or light shape. Around the phone, out of focus, the light rug and the wooden floor of her room in warm daylight. RULES: EXACTLY ONE person, and only her RIGHT hand is in the frame (five fingers); the foreground is clear. Sides are FRAME-left / FRAME-right (the viewer's left and right). Static camera, sharp image. FIDELITY: colours and light exactly as in the attached location image (same warmth, same contrast, same direction of light); one clean version of the picture, every edge painted through; only what is described here; the framing exactly as described in SHOT, a framing of its own, different from the other images of this sequence unless SHOT says that it repeats one.
+STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame edge to edge. TIME AND LIGHT: present day, Warsaw, daytime: warm, soft daylight from the side through the window, exactly as in the attached room images. KAROLINA'S ROOM (a small student room in Warsaw, as in the attached room images): a window with a wide sill and a radiator below it, a string of small fairy lights above the window, a bookshelf by the window, a green armchair with a floral pattern in the corner with a floor lamp, a desk with a laptop and a black swivel chair, a bed with white bedding along a wall, a light rug on a wooden floor, small landscape pictures on the walls. The green armchair and the black swivel chair are furniture of her own room and stand free, exactly as in the attached room images. Karolina sits on the edge of the bed. The camera stands inside the room with a clear foreground; the room door is closed and behind the camera. KAROLINA'S PHONE (the same phone in every image of the series): a plain slim smartphone with a smooth unmarked light-blue back, a rose-copper (pinkish-copper) metal frame around the edges and a dark screen with a thin bezel. KAROLINA'S HAND (skin and sleeve as in the attached Karolina images): fair skin, slim fingers, short natural nails, bare fingers and wrist; the rolled-up sleeve of her olive-green shirt-jacket at mid-forearm. SHOT (START FRAME): insert: the phone screen fills most of the frame, static camera in front of the screen, the foreground clear. The phone is held upright and still in Karolina's LEFT hand, seen from the wrist: four fingers behind and along the side of the phone, the thumb along the side of the screen; the rose-copper frame visible at the edges. The screen is bright and shows a chat layout: at the top a name bar, below it ONE received message bubble, at the bottom an input bar; every bar and bubble is a plain blank grey or light shape. Around the phone, out of focus, the light rug and the wooden floor of her room in warm daylight. RULES: EXACTLY ONE person, and only her LEFT hand is in the frame (five fingers); the foreground is clear. Sides are FRAME-left / FRAME-right (the viewer's left and right). Static camera, sharp image. FIDELITY: colours and light exactly as in the attached location image (same warmth, same contrast, same direction of light); one clean version of the picture, every edge painted through; only what is described here; the framing exactly as described in SHOT, a framing of its own, different from the other images of this sequence unless SHOT says that it repeats one.
 ```
 
 Negative prompt:
 ```text
-text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, face, second hand, left hand, readable message, emoji, icons, clock, keyboard, brand, patterned case, shoulder in the foreground, head in the foreground, rings, nail polish, extra person
+text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, face, second hand, right hand, readable message, emoji, icons, clock, keyboard, brand, patterned case, shoulder in the foreground, head in the foreground, rings, nail polish, extra person
 ```
 
 #### Blok 20 — Wstawka T−5, UJ14-06/07 — sygnał, sygnał, poczta głosowa; odkłada telefon, patrzy w ścianę (jeden klip, T5-D2) — **ZALEŻNE OD T5-D4, D-T7-7**
@@ -671,35 +672,35 @@ text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, pane
 |---|---|
 | Czas klipu | 11 s |
 | Plan | zbliżenie Karoliny w profilu (od piersi), zapas u dołu na dłoń |
-| Kamera / kąt | statyczna, wysokość oczu, z jej prawej strony, prostopadle do spojrzenia |
-| Kto w kadrze i co robi | Karolina siedzi na brzegu łóżka, profil w lewo kadru, PRAWA dłoń trzyma telefon przy PRAWYM uchu |
+| Kamera / kąt | statyczna, wysokość oczu, z jej LEWEJ strony, prostopadle do spojrzenia (jak `KAROLINA_19_profil_lewo`) |
+| Kto w kadrze i co robi | Karolina siedzi na brzegu łóżka, profil w lewo kadru, LEWA dłoń trzyma telefon przy LEWYM uchu (bliższym kamery) |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | oczekiwanie, napięcie |
 | Czy mówi w tym ujęciu | nie (usta zamknięte cały klip) |
-| Ciągłość | telefon w PRAWEJ dłoni przy uchu, ekran do policzka, ciemny; drzwi pokoju zamknięte za kamerą |
+| Ciągłość | telefon w LEWEJ dłoni przy lewym uchu (jak w UJ14-05), ekran do policzka, ciemny; fotel i krzesło obrotowe pokoju wolne (wyposażenie, nie V-42); drzwi pokoju zamknięte za kamerą |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/KAROLINA_19_profil_lewo.jpg`; `media/referencje/postacie/KAROLINA_19_glowny.jpg`; `media/referencje/miejsca/M16_POKOJ_KAROLINY_glowny.jpg`; `media/referencje/miejsca/M16_POKOJ_KAROLINY_widok_E.jpg` |
 | Plik wyniku | `E01_T05_UJ14-06-07_start.png` (teraz: `E01_T05_UJ14-06-07_start_DOMYSLNY.png`) |
 
 Prompt — klatka startowa:
 ```text
-STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame edge to edge. TIME AND LIGHT: present day, Warsaw, daytime: warm, soft daylight from the side through the window, exactly as in the attached room images. KAROLINA'S ROOM (a small student room in Warsaw, as in the attached room images): a window with a wide sill and a radiator below it, a string of small fairy lights above the window, a bookshelf by the window, a green armchair with a floral pattern in the corner with a floor lamp, a desk with a laptop and a black swivel chair, a bed with white bedding along a wall, a light rug on a wooden floor, small landscape pictures on the walls. Karolina sits on the edge of the bed. The camera stands inside the room with a clear foreground; the room door is closed and behind the camera. KAROLINA, a young woman of 19 (the same young woman as in the attached Karolina images, same face): long dark-brown hair worn loose behind her shoulders with side-swept bangs; an olive-green open shirt-jacket with two chest pockets, sleeves rolled up to mid-forearm; a cream V-neck T-shirt; light-cream trousers; light-grey sneakers. KAROLINA'S PHONE (the same phone in every image of the series): a plain slim smartphone with a smooth unmarked light-blue back, a rose-copper (pinkish-copper) metal frame around the edges and a dark screen with a thin bezel. CAMERA: static, at her eye height, on her right side, perpendicular to the direction of her gaze. SHOT (START FRAME): close shot of Karolina in profile, her face turned to frame-LEFT, from the chest up, with some space at the bottom of the frame. She sits on the edge of the bed, her back straight and tense. Her RIGHT hand holds the phone at her RIGHT ear (the ear nearer the camera), the screen against her cheek and dark, so the light-blue back and the rose-copper frame are visible; her hand stays clear of her eyes. Her eyes look ahead to frame-left, brows slightly raised in waiting, mouth closed. Behind her, at frame-right, an out-of-focus part of her room in warm daylight from the window; at the left edge, out of focus, a plain light wall. RULES: EXACTLY ONE person in the whole frame, Karolina, she appears exactly once; the foreground is clear. She sits upright and still, mouth closed, lips together. Five fingers on each visible hand. Sides are FRAME-left / FRAME-right (the viewer's left and right). Static camera, sharp image. FIDELITY: colours and light exactly as in the attached location image (same warmth, same contrast, same direction of light); one clean version of the picture, every edge painted through; only what is described here; the framing exactly as described in SHOT, a framing of its own, different from the other images of this sequence unless SHOT says that it repeats one.
+STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame edge to edge. TIME AND LIGHT: present day, Warsaw, daytime: warm, soft daylight from the side through the window, exactly as in the attached room images. KAROLINA'S ROOM (a small student room in Warsaw, as in the attached room images): a window with a wide sill and a radiator below it, a string of small fairy lights above the window, a bookshelf by the window, a green armchair with a floral pattern in the corner with a floor lamp, a desk with a laptop and a black swivel chair, a bed with white bedding along a wall, a light rug on a wooden floor, small landscape pictures on the walls. The green armchair and the black swivel chair are furniture of her own room and stand free, exactly as in the attached room images. Karolina sits on the edge of the bed. The camera stands inside the room with a clear foreground; the room door is closed and behind the camera. KAROLINA, a young woman of 19 (the same young woman as in the attached Karolina images, same face): long dark-brown hair worn loose behind her shoulders with side-swept bangs; an olive-green open shirt-jacket with two chest pockets, sleeves rolled up to mid-forearm; a cream V-neck T-shirt; light-cream trousers; light-grey sneakers. KAROLINA'S PHONE (the same phone in every image of the series): a plain slim smartphone with a smooth unmarked light-blue back, a rose-copper (pinkish-copper) metal frame around the edges and a dark screen with a thin bezel. CAMERA: static, at her eye height, on her LEFT side, perpendicular to the direction of her gaze, as in the attached Karolina profile image. SHOT (START FRAME): close shot of Karolina in profile, her face turned to frame-LEFT, from the chest up, with some space at the bottom of the frame. She sits on the edge of the bed, her back straight and tense. Her LEFT hand holds the phone at her LEFT ear (the ear nearer the camera), the screen against her cheek and dark, so the light-blue back and the rose-copper frame are visible; her hand stays clear of her eyes. Her eyes look ahead to frame-left, brows slightly raised in waiting, mouth closed. Behind her, at frame-right, an out-of-focus part of her room in warm daylight from the window; at the left edge, out of focus, a plain light wall. RULES: EXACTLY ONE person in the whole frame, Karolina, she appears exactly once; the foreground is clear. She sits upright and still, mouth closed, lips together. Five fingers on each visible hand. Sides are FRAME-left / FRAME-right (the viewer's left and right). Static camera, sharp image. FIDELITY: colours and light exactly as in the attached location image (same warmth, same contrast, same direction of light); one clean version of the picture, every edge painted through; only what is described here; the framing exactly as described in SHOT, a framing of its own, different from the other images of this sequence unless SHOT says that it repeats one.
 ```
 
 Negative prompt:
 ```text
-text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, second person, tears, crying, standing, looking at the camera, glowing phone screen, door frame in the foreground, open door, phone in the left hand, open mouth
+text, letters, numbers, logo, watermark, caption, subtitles, speech bubble, panel border, black bars, letterbox, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, twin, bowing, head bow, reflection of a person, motion blur, mask leftovers, grey outline, extra person, second person, tears, crying, standing, looking at the camera, glowing phone screen, door frame in the foreground, open door, phone in the right hand, open mouth
 ```
 
 ## 6. Otwarte decyzje wpływające na obraz (z wariantem domyślnym użytym w promptach)
 
-Numeracja S12-D… dotyczy sceny 12, T5-D… wstawki T−5 (T5-D1…D5 = D1…D5 z sek. 6 karty T−5); D-T7-7 to decyzja wspólna z briefem sc. 9 / T−7. Kolumna „Bloki” to macierz policzona skryptem z treści promptów (frazy: `ON THE TV SCREEN:` → S12-D1, `untouched home-cooked dinner` → S12-D2, `KAROLINA'S PHONE` → D-T7-7, `on the axis of studio camera 1` → T5-D3, `KAROLINA'S ROOM` → T5-D4, `chat layout` → T5-D5). Ta sama macierz jest w nagłówkach bloków (sek. 5), w kartach (A0.3 pkt 10), w analizie (sek. 6) i w instrukcji czatu (krok 5).
+Numeracja S12-D… dotyczy sceny 12, T5-D… wstawki T−5 (T5-D1…D5 = D1…D5 z sek. 6 karty T−5); D-T7-7 to decyzja wspólna z briefem sc. 9 / T−7. Kolumna „Bloki” to macierz policzona skryptem z treści promptów (frazy: `ON THE TV SCREEN:` → S12-D1, `untouched home-cooked dinner` → S12-D2, `KAROLINA'S PHONE` → D-T7-7, `on the axis of studio camera 1` → T5-D3, `KAROLINA'S ROOM` → T5-D4, `chat layout` → T5-D5) plus decyzje dziedziczone z wyników bloków dołączanych w polu „Dołącz” (np. B1 jako tło — ocena r1 N4). Ta sama macierz jest w nagłówkach bloków (sek. 5), w kartach (A0.3 pkt 10), w analizie (sek. 6) i w instrukcji czatu (krok 5).
 
 **Co robić bez decyzji:** BLOKADA — żaden blok; czekać — żaden blok; każda decyzja z tabeli — generuj wariant domyślny z kolumny „Wariant domyślny” i oznacz plik `_DOMYSLNY`.
 
 | Nr | Decyzja | Co mówią źródła | Wariant domyślny w promptach | Warianty inne | Bloki / ujęcia |
 |---|---|---|---|---|---|
-| S12-D1 | Obraz na ekranie TV w salonie | karta sc. 12 sek. 1 i 5 pkt 1: „mały rozmyty obraz prezentera przy biurku + pasek”; scenariusz: pasek TE01 (tekst w montażu) | mały, miękki, rozmyty obraz prezentera przy biurku i gładki ciemny pas u dołu obrazu; nic czytelnego | B: rozmyte studio M08 jak w T−10/T−5 (ta sama stacja); C: sama zimna poświata, ekran pod kątem | B1; bloki 1, 3, 14 (UJ16-01, -03, -14) |
-| S12-D2 | Co leży na talerzu | scenariusz i karta: „pełny, nietknięty, wystygły”; rodzaj potrawy — BRAK DANYCH | „untouched home-cooked dinner, gone cold” bez nazwy potrawy; wygląd z B1 obowiązuje w blokach 1, 3, 12, 13, 14 (ciągłość) | B: potrawa wskazana przez właściciela | B1; bloki 1, 3, 12, 13, 14 (UJ16-01, -03, -12, -13, -14) |
+| S12-D1 | Obraz na ekranie TV w salonie | karta sc. 12 sek. 1 i 5 pkt 1: „mały rozmyty obraz prezentera przy biurku + pasek”; scenariusz: pasek TE01 (tekst w montażu) | mały, miękki, rozmyty obraz prezentera przy biurku i gładki ciemny pas u dołu obrazu; nic czytelnego | B: rozmyte studio M08 jak w T−10/T−5 (ta sama stacja); C: sama zimna poświata, ekran pod kątem | B1; bloki 1–14 (z treści promptu: B1, 1, 3, 14; reszta przez dołączony wynik B1) |
+| S12-D2 | Co leży na talerzu | scenariusz i karta: „pełny, nietknięty, wystygły”; rodzaj potrawy — BRAK DANYCH | „untouched home-cooked dinner, gone cold” bez nazwy potrawy; wygląd z B1 obowiązuje w blokach 1, 3, 12, 13, 14 (ciągłość) | B: potrawa wskazana przez właściciela | B1; bloki 1–14 (z treści promptu: B1, 1, 3, 12, 13, 14; reszta przez dołączony wynik B1) |
 | D-T7-7 | Wygląd telefonu Karoliny (wspólny z T−7) | karty: „ciemne etui” (T−5) / „czarny” (T−7); film sceny 2 (ECHO-111): jasnoniebieski tył, różowo-miedziana rama | jak w filmie sceny 2: gładki jasnoniebieski tył bez oznaczeń, różowo-miedziana rama, ciemny ekran | inny wygląd wskazany przez właściciela (wtedy także T−7 i sc. 14) | bloki 1, 2, 3, 8, 14 (UJ16-01, -02, -03, -08, -14); 19, 20 (UJ14-05, -06/07) |
 | T5-D3 (karta D3) | UJ14-02 → UJ14-03 z tej samej osi kamery 1 | karta T−5 sek. 0 i 4: zostaje oś kamery 1, wyraźna zmiana planu; precedens T−10 (D3) | ta sama oś kamery 1, en face, głowa i barki (UJ14-02: od pasa) | B: inny kąt (np. 3/4 z kamery 2) | blok 17 (UJ14-03) |
 | T5-D4 (karta D4) | Miejsce Karoliny w T−5 | karta T−5 sek. 1: PROPOZYCJA M16, brzeg łóżka, dzień (LK-02) | jej pokój M16, brzeg łóżka, ciepłe światło dzienne | B: neutralne, nieostre tło bez wskazania miejsca (jak D-T7-5 w T−7) | bloki 19, 20 (UJ14-05, -06/07) |
@@ -714,7 +715,7 @@ Numeracja S12-D… dotyczy sceny 12, T5-D… wstawki T−5 (T5-D1…D5 = D1…D5
 - Numer sceny w nazwie = numer w filmie (12; T05 dla wstawki); oznaczenie ujęcia = dawne (`UJ16-…`, `UJ14-…`), bo tak działają karty i montaż (`docs/produkcja/NUMERACJA_SCEN_E01.md`).
 - **Format:** PNG, 16:9, bez pasów i ramek.
 - **Gdzie:** `media/grafika_wyniki/E01_sc12_T5/` (folder powstaje przy pierwszym wgraniu) — obraz i obok raport weryfikacji tej samej nazwy `.md` (wzór: `media/grafika_wyniki/E01_sc7_sc8/`).
-- **Komplet:** 3 bazowe + 20 startowych + 0 końcowych = 23 obrazy; wszystkie można zrobić teraz (12 bez dopisku, 11 z `_DOMYSLNY`). Pliki przechodzą wewnętrzną kontrolę (Evaluator wg `docs/produkcja/CHECKLISTY_KONTROLI_E01.md`, potem Final Control) przed jakimkolwiek wideo (ECHO-155, ECHO-215, ECHO-216, ECHO-219); uwagi wracają przez `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md` (ECHO-217).
+- **Komplet:** 3 bazowe + 20 startowych + 0 końcowych = 23 obrazy; wszystkie można zrobić teraz (5 bez dopisku, 18 z `_DOMYSLNY`). Pliki przechodzą wewnętrzną kontrolę (Evaluator wg `docs/produkcja/CHECKLISTY_KONTROLI_E01.md`, potem Final Control) przed jakimkolwiek wideo (ECHO-155, ECHO-215, ECHO-216, ECHO-219); uwagi wracają przez `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md` (ECHO-217).
 - **Nie generować:** klatek końcowych, klatki UJ14-07 (T5-D2), żadnych napisów, pasków ani ekranów z tekstem, wideo ani audio.
 
 ## 8. Źródła tego briefu

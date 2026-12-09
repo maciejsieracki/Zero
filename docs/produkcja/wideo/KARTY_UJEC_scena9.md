@@ -66,21 +66,21 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z ni
 |---|---|---|---|---|---|---|
 | UJ16-02 | E01-S09-001 | 0,12–3,45 (3,33) | 1,50–5,13 | **1,50–4,83** | 1,38 | |
 | UJ16-04 | E01-S09-002 | 0,11–0,64 (0,53) | 1,50–2,41 | **1,50–2,03** | 1,39 | |
-| UJ16-05 | E01-S09-003 | 0,54–1,10 (0,56) | 1,50–2,69 | **1,50–2,06** | 0,96 | 0,54 s ciszy na początku pliku |
+| UJ16-05 | E01-S09-003 | 0,54–1,10 (0,56) | 1,50–2,69 | **1,50–2,06** | 0,96 | przed mową cichy wdech ok. 0,14–0,24 s pliku (ok. −33 dBFS; przy progu −40 dB 0,09–0,27) — poniżej progu mowy, w montażu zostaje albo jest wycinany z odsłuchu [N1 r2] |
 | UJ16-06 | E01-S09-004 | 0,09–1,28 (1,19) | 1,50–2,81 | **1,50–2,69** | 1,41 | urwanie: usta lekko otwarte od 2,69 do 3,4 s |
 | UJ16-07 | E01-S09-005_v2 | 0,21–1,25 (1,04) | 1,50–3,00 | **1,50–2,54** | 1,29 | nowy plik głosem Marty (Q25); klip zostaje 4 s — decyzja „4 czy 5 s” z sek. 4 zamknięta pomiarem; odsłuch wg `docs/produkcja/audio/OCENA_DOGRANIA_sc7_sc8_runda1.md` (PASS-WITH-NOTES) |
 | UJ16-08 | E01-S09-006 | 0,12–3,70 (3,58) | 4,50–8,37 | **4,50–8,08** | 4,38 | pauzy po „zdrowy” < 0,2 s — z odsłuchu |
 | UJ16-09 | E01-S09-007 | 0,09–0,70 (0,61) | 1,50–2,41 | **1,50–2,11** | 1,41 | |
-| UJ16-10 | E01-S09-008_v2 | 0,08–0,93 (0,85) | 1,50–2,22 | **1,50–2,35** | 1,42 | nowy plik głosem Karoliny (Q25); 0,08–0,27 s wdech — jeśli odsłuch go wytnie, „Co?” ok. 0,50–0,93 s pliku i okno 1,50–1,93 |
+| UJ16-10 | E01-S09-008_v2 | 0,08–0,93 (0,85) | 1,50–2,22 | **1,50–2,35** | 1,42 | nowy plik głosem Karoliny (Q25); 0,08–0,27 s wdech — jeśli odsłuch go wytnie, „Co?” ok. 0,37–0,93 s pliku, okno 1,50–2,06, plik wchodzi w 1,13 s [N1 r2] |
 | UJ16-11 | E01-S09-009 | 0,16–0,88 (0,72) | 1,50–2,41 | **1,50–2,22** | 1,34 | |
 
 Brakujących nagrań w sc. 12 nie ma (9/9); `E01-S09-005_v2` i `E01-S09-008_v2` czekają na odsłuch właściciela (PASS-WITH-NOTES). Każda kwestia mieści się w klipie z sek. 6 z zapasem ≥ 1,4 s. Tempo ≤ 1,0 s w parach 04→05, 06→07, 09→10→11 [ECHO-172, ECHO-176].
 
 **9. Klatki do zrobienia:** 14 ujęć = 14 klatek startowych (bloki 1–14 briefu), klatek końcowych 0 (karta nie przewiduje trybu klatek), obraz bazowy 1 (B1 = sek. 5 pkt 1; pkt 2 i 3 to bloki 1 i 14; wycinki z pkt 4 zastępuje dołączanie B1 jako tła).
 
-**10. Decyzje otwarte i macierz blok × decyzja** (macierz policzona skryptem z treści promptów briefu; to samo oznaczenie stoi w nagłówku bloku, w briefie sek. 6, w analizie sek. 6 i w kroku 5 instrukcji czatu). Reguła bez decyzji: BLOKADA — żaden blok; czekać — żaden blok; każda otwarta decyzja → wariant domyślny i plik z dopiskiem `_DOMYSLNY`. **TERAZ można generować wszystkie bloki tej sceny** (bloki „NIEZALEŻNE” bez dopisku).
-   - **S12-D1 — obraz na ekranie TV w salonie.** A (domyślny, karta sek. 1 i 5 pkt 1): mały, rozmyty obraz prezentera przy biurku i gładki ciemny pas u dołu (miejsce na TE01 w montażu); B: rozmyte studio M08 jak w T−10/T−5 (ta sama stacja); C: sama zimna poświata, ekran pod kątem. Bloki: B1, 1, 3, 14.
-   - **S12-D2 — co leży na talerzu.** Scenariusz i karta: „pełny, nietknięty, wystygły”; rodzaj potrawy — BRAK DANYCH. A (domyślny): „domowy obiad” bez wskazania potrawy, a wygląd z B1 obowiązuje dalej (ciągłość); B: potrawa wskazana przez właściciela. Bloki: B1, 1, 3, 12, 13, 14.
+**10. Decyzje otwarte i macierz blok × decyzja** (macierz policzona skryptem z treści promptów briefu; to samo oznaczenie stoi w nagłówku bloku, w briefie sek. 6, w analizie sek. 6 i w kroku 5 instrukcji czatu). Reguła bez decyzji: BLOKADA — żaden blok; czekać — żaden blok; każda otwarta decyzja → wariant domyślny i plik z dopiskiem `_DOMYSLNY`. **TERAZ można generować wszystkie bloki tej sceny** — wszystkie z dopiskiem `_DOMYSLNY`, bo każdy blok dołącza wynik B1 (bezpośrednio albo przez wynik wcześniejszego bloku) i dziedziczy jego decyzje S12-D1 i S12-D2 [N4 r2: macierz = decyzje z treści promptu + decyzje dołączonych wyników bloków].
+   - **S12-D1 — obraz na ekranie TV w salonie.** A (domyślny, karta sek. 1 i 5 pkt 1): mały, rozmyty obraz prezentera przy biurku i gładki ciemny pas u dołu (miejsce na TE01 w montażu); B: rozmyte studio M08 jak w T−10/T−5 (ta sama stacja); C: sama zimna poświata, ekran pod kątem. Bloki: B1, 1–14 (z treści promptu: B1, 1, 3, 14; pozostałe przez dołączony wynik B1).
+   - **S12-D2 — co leży na talerzu.** Scenariusz i karta: „pełny, nietknięty, wystygły”; rodzaj potrawy — BRAK DANYCH. A (domyślny): „domowy obiad” bez wskazania potrawy, a wygląd z B1 obowiązuje dalej (ciągłość); B: potrawa wskazana przez właściciela. Bloki: B1, 1–14 (z treści promptu: B1, 1, 3, 12, 13, 14; pozostałe przez dołączony wynik B1).
    - **D-T7-7 — wygląd telefonu Karoliny** (decyzja wspólna z T−7, pkt 3). Bloki: 1, 2, 3, 8, 14.
    - Nie zmienia klatek: **S12-D3** — pasek TE01 i napis „T−6” tylko w montażu (sek. 5 pkt 5; praktyka T−10 i T−7 [ECHO-194, B-060]).
 
@@ -88,18 +88,18 @@ Brakujących nagrań w sc. 12 nie ma (9/9); `E01-S09-005_v2` i `E01-S09-008_v2` 
 |---|---|---|---|
 | B1 | obraz bazowy | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_BAZA_salon_widok_E_DOMYSLNY.png` |
 | 1 | UJ16-01 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-01_start_DOMYSLNY.png` |
-| 2 | UJ16-02 | ZALEŻNE OD D-T7-7 | `E01_SC12_UJ16-02_start_DOMYSLNY.png` |
+| 2 | UJ16-02 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-02_start_DOMYSLNY.png` |
 | 3 | UJ16-03 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-03_start_DOMYSLNY.png` |
-| 4 | UJ16-04 | NIEZALEŻNE | `E01_SC12_UJ16-04_start.png` |
-| 5 | UJ16-05 | NIEZALEŻNE | `E01_SC12_UJ16-05_start.png` |
-| 6 | UJ16-06 | NIEZALEŻNE | `E01_SC12_UJ16-06_start.png` |
-| 7 | UJ16-07 | NIEZALEŻNE | `E01_SC12_UJ16-07_start.png` |
-| 8 | UJ16-08 | ZALEŻNE OD D-T7-7 | `E01_SC12_UJ16-08_start_DOMYSLNY.png` |
-| 9 | UJ16-09 | NIEZALEŻNE | `E01_SC12_UJ16-09_start.png` |
-| 10 | UJ16-10 | NIEZALEŻNE | `E01_SC12_UJ16-10_start.png` |
-| 11 | UJ16-11 | NIEZALEŻNE | `E01_SC12_UJ16-11_start.png` |
-| 12 | UJ16-12 | ZALEŻNE OD S12-D2 | `E01_SC12_UJ16-12_start_DOMYSLNY.png` |
-| 13 | UJ16-13 | ZALEŻNE OD S12-D2 | `E01_SC12_UJ16-13_start_DOMYSLNY.png` |
+| 4 | UJ16-04 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-04_start_DOMYSLNY.png` |
+| 5 | UJ16-05 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-05_start_DOMYSLNY.png` |
+| 6 | UJ16-06 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-06_start_DOMYSLNY.png` |
+| 7 | UJ16-07 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-07_start_DOMYSLNY.png` |
+| 8 | UJ16-08 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-08_start_DOMYSLNY.png` |
+| 9 | UJ16-09 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-09_start_DOMYSLNY.png` |
+| 10 | UJ16-10 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-10_start_DOMYSLNY.png` |
+| 11 | UJ16-11 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-11_start_DOMYSLNY.png` |
+| 12 | UJ16-12 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-12_start_DOMYSLNY.png` |
+| 13 | UJ16-13 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-13_start_DOMYSLNY.png` |
 | 14 | UJ16-14 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-14_start_DOMYSLNY.png` |
 
 **11. Ślad roboczy:** z nagłówka karty usunięto ścieżkę do plansz w katalogu tymczasowym (uwaga N4 z `docs/produkcja/grafika/OCENA_PRZYGOTOWANIE_sc9_T7_r1.md`).

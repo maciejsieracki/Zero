@@ -34,7 +34,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 ### A0.2 Zmiany i ryzyka właściwe tej karcie
 
-- **E01-W05-001 niezgodne ze scenariuszem:** nagranie „…jest bliska stuprocentowej.”, scenariusz (ECHO-111 7A) „…jest bardzo wysoka.”. Przed wideo nowe nagranie (głos Aleksandra AGK) — wszystkie okna UJ14-02/03 i miejsce cięcia „w pauzie po stuprocentowej.” (5,78–6,35 s pliku) do przeliczenia (brak audio nowej wersji); opisy w sek. 0 i 4 ze słowem „stuprocentowej” nieaktualne [ECHO-111 7A; scenariusz E01, wstawka T−5].
+- **E01-W05-001 niezgodne ze scenariuszem:** nagranie „…jest bliska stuprocentowej.”, scenariusz (ECHO-111 7A) „…jest bardzo wysoka.”. Przed wideo nowe nagranie (głos Aleksandra AGK) — wszystkie okna UJ14-02/03 i miejsce cięcia „w pauzie po stuprocentowej.” (5,78–6,35 s pliku) do przeliczenia (brak audio nowej wersji); opisy w sek. 0 i 4 ze słowem „stuprocentowej” nieaktualne [ECHO-111 7A; scenariusz E01, wstawka T−5]. **→ Rozwiązane (runda 2):** jest `E01-W05-001_v2.mp3` z „bardzo wysoka”; okna przeliczone w A0.3 pkt 8.
 - **UJ14-01 (4 s bez mowy przed pierwszym słowem):** w montażu ≤ ok. 3 s, jak w T−10 [ECHO-195].
 - **Epidemiolog:** bez ukłonu na początku i końcu wypowiedzi [ECHO-190]; jeśli na biurku są kartki — liczba stała we wszystkich ujęciach [ECHO-182].
 - **Telefon Karoliny** (UJ14-05…07) — ten sam co w T−7 i scenach 12, 14 [ECHO-182].
@@ -49,7 +49,9 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z ni
 **2. Geografia i osie kamery** [S2-L; G-09, G-14; ECHO-103].
    - Studio M08 = ta sama geografia co w T−10 (sek. 1). **Krzesło:** na referencjach M08 go nie ma; w przyjętej klatce T−10 `media/wstawkaT10/klatki/T10-04_start_v4.jpg` stoi ciemne krzesło biurowe z oparciem — obrazy bazowe BT1 (widok `glowny`) i BT2 (widok `widok_N`, oś kamery 1) dodają to samo krzesło za środkiem biurka; z obrazu T−10 bierze się TYLKO wygląd krzesła (prezenterka i kartki z T−10 nie przechodzą do T−5) [B-022; G-09]. Ten sam krok co karta T−10 sek. 5 krok 1 — obraz T−10 istnieje, więc to edycja, nie nowe studio.
    - Osie: UJ14-01 i UJ14-04 z kierunku `glowny` (z przodu z lewej), Epidemiolog w 3/4, patrzy w prawo kadru na kamerę 1; UJ14-02 i UJ14-03 z osi kamery 1 (`widok_N`), en face, mówi do obiektywu (decyzja T5-D3). Studio nie ma drzwi w żadnym widoku [ECHO-138/142 bez zastosowania w kadrze].
-   - Pokój Karoliny (M16, decyzja T5-D4): wszystkie widoki M16 mają na pierwszym planie otwarte drzwi albo framugę — w klatkach z tej wstawki kamera stoi W POKOJU, pierwszy plan wolny, drzwi zamknięte i za kamerą; framuga i skrzydło drzwi tylko w negative [G-05; ECHO-138/142]. Karolina siedzi na brzegu łóżka, profil w lewo kadru (UJ14-06/07); w UJ14-05 tylko jej prawa dłoń.
+   - Pokój Karoliny (M16, decyzja T5-D4): wszystkie widoki M16 mają na pierwszym planie otwarte drzwi albo framugę — w klatkach z tej wstawki kamera stoi W POKOJU, pierwszy plan wolny, drzwi zamknięte i za kamerą; framuga i skrzydło drzwi tylko w negative [G-05; ECHO-138/142]. Karolina siedzi na brzegu łóżka, profil w lewo kadru (UJ14-06/07); w UJ14-05 tylko jej dłoń.
+   - **Ręka z telefonem i geometria UJ14-06/07 [F1 r2; B-030, K-26; G-13].** Karta sprzed zmian łączyła trzy rzeczy, które się wykluczają: twarz w LEWO kadru, telefon przy PRAWYM uchu „bliższym kamery” i kamerę „z jej prawej strony” (przy profilu w lewo kamera widzi lewe ucho). Wybrana geometria: profil w lewo kadru wg istniejącej referencji `KAROLINA_19_profil_lewo.jpg` (ściana, w którą patrzy, zostaje po lewej — jak w sek. 1), kamera z jej LEWEJ strony, telefon w **LEWEJ** dłoni przy **LEWYM** uchu (bliższym kamery, więc tył i rama telefonu są widoczne), po poczcie głosowej opuszczony na lewe udo. Dla ciągłości ręki ta sama LEWA dłoń trzyma telefon już w UJ14-05 (insert) — telefon nie zmienia ręki między ujęciami; to też ciągłość ze sceną 12, gdzie od UJ16-13 telefon jest w lewej dłoni (prawa trzyma widelec). Zmiana ręki to szczegół wykonania, nie akcji: akcja (czyta, wybiera numer, czeka, odkłada, patrzy w ścianę) bez zmian. Poprawione wiersze sek. 0, 1, 2, 3, 4 (UJ14-05, UJ14-06/07), 5 i 7 mają dopisek [F1 r2].
+   - **Wyposażenie pokoju w kadrze [N2 r2; V-42].** M16 ma zielony fotel i czarne krzesło obrotowe przy biurku — oba wolne. Zostają w tle jako wyposażenie pokoju Karoliny (karta sek. 1 je wymienia), nieostre; to NIE narusza V-42 — tamta uwaga dotyczy wolnych stanowisk sugerujących brakujące osoby w scenie z wieloma ludźmi; tu Karolina jest w pokoju sama (scenariusz) i wolny fotel nie sugeruje nikogo. Prompty bloków 19–20 mówią to wprost („furniture of her own room and stand free”).
 
 **3. Ciągłość z poprzednimi scenami** [B-004, K-01; ECHO-111 „film = prawda”; ECHO-182].
    - Epidemiolog: strój z referencji `EPIDEMIOLOG_50_*` (sek. 2), bez mikrofonu i słuchawki; postać nie występowała wcześniej w filmie.
@@ -57,9 +59,9 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z ni
    - Telefon Karoliny: wygląd wg wspólnej decyzji **D-T7-7** (karta T−7 A0.3 pkt 2; wariant domyślny jak w filmie sceny 2: tył jasnoniebieski, rama różowo-miedziana, ciemny ekran, bez oznaczeń). Zastępuje „gładkie ciemne etui” z sek. 2 i sek. 5 pkt 3 do czasu decyzji. Ten sam telefon w T−7, sc. 12, T−5 i sc. 14 [B-030, B-184; K-08, K-26].
    - Pora dnia i światło: studio — zimne światło studyjne jak w T−10; pokój — dzień (wiadomość 09:47), ciepłe światło dzienne z okna, jak na referencjach M16 (sek. 1).
 
-**4. Liczba osób na KLATCE STARTOWEJ** („EXACTLY N people in the whole frame”) [B-006, B-008; K-03; `docs/produkcja/grafika/OCENA_BRIEF_GRAFIKI_sc7_sc8_r1.md` U3]: UJ14-01, -02, -03, -04 — 1 (Epidemiolog; bez operatora kamery, bez prowadzącego); UJ14-05 — 1 (tylko prawa dłoń Karoliny); UJ14-06/07 — 1 (Karolina). Na obrazach bazowych BT1 i BT2 — 0 osób, krzesło wolne (to plansza miejsca, nie kadr filmu). W kadrach z osobą: wolne krzesło i druga kopia postaci zakazane [`docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_r1.md` F2 V-42, F2 V-15].
+**4. Liczba osób na KLATCE STARTOWEJ** („EXACTLY N people in the whole frame”) [B-006, B-008; K-03; `docs/produkcja/grafika/OCENA_BRIEF_GRAFIKI_sc7_sc8_r1.md` U3]: UJ14-01, -02, -03, -04 — 1 (Epidemiolog; bez operatora kamery, bez prowadzącego); UJ14-05 — 1 (tylko lewa dłoń Karoliny [F1 r2]); UJ14-06/07 — 1 (Karolina). Na obrazach bazowych BT1 i BT2 — 0 osób, krzesło wolne (to plansza miejsca, nie kadr filmu). W kadrach z osobą: wolne krzesło i druga kopia postaci zakazane [`docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_r1.md` F2 V-42, F2 V-15].
 
-**5. Rekwizyty — liczby wprost** [ECHO-182; K-25, K-26]: studio — biurko 1, krzesło 1, kamera na statywie 1 (UJ14-01, -04, bez operatora), blat pusty (0 kartek, 0 szklanek — tak jak w planie; kartki z T−10 nie przechodzą); pokój — telefon 1, w PRAWEJ dłoni przez całą sekwencję.
+**5. Rekwizyty — liczby wprost** [ECHO-182; K-25, K-26]: studio — biurko 1, krzesło 1, kamera na statywie 1 (UJ14-01, -04, bez operatora), blat pusty (0 kartek, 0 szklanek — tak jak w planie; kartki z T−10 nie przechodzą); pokój — telefon 1, w LEWEJ dłoni przez całą sekwencję [F1 r2, pkt 2]; fotel 1 i krzesło obrotowe 1 — wolne, wyposażenie pokoju [N2 r2].
 
 **6. Usta na klatce startowej:** zamknięte (wargi złączone) w każdej klatce, także w UJ14-02 i UJ14-03 — mowa zaczyna się dopiero w oknie z pkt 8 [B-113; K-17].
 
@@ -69,14 +71,14 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z ni
    - Ekran telefonu: układ czatu z pustych, szarych kształtów; nadawca „Michał”, godzina 09:47, tekst T01 i stan łączenia — tylko nakładka w montażu.
    - Słowa zakazane wyłącznie w negative prompt, nigdy jako przeczenie w części pozytywnej [`docs/produkcja/grafika/OCENA_PRZYGOTOWANIE_sc10_P3_r2.md` U1].
 
-**8. Okna mowy wg pomiaru pliku** (`media/elevenlabs_nowe/E01/E01-W05-001.mp3`, 12,51 s; ffprobe + szczyt w ramkach 10 ms, mowa = co najmniej 3 ramki powyżej −35 dBFS, metoda `docs/produkcja/wideo/AUDYT_czasow_dialogow_E01.md`; kontrolnie `silencedetect −35 dB, d = 0,2 s`). Mowa w pliku 0,02–11,96 s; pauzy ≥ 0,2 s: 4,03–4,27 (myślnik), 5,77–6,35 (koniec zdania 1), 8,89–9,44, 11,07–11,51; krótki myślnik 1,67–1,78 (< 0,2 s, tylko z odsłuchu) [ECHO-153, ECHO-180]. `media/audio_scen/E01/` nie ma stemu tej wstawki [ECHO-213].
+**8. Okna mowy wg pomiaru pliku** — obowiązuje `media/elevenlabs_nowe/E01/E01-W05-001_v2.mp3` (11,39 s; tekst zgodny ze scenariuszem „…jest bardzo wysoka.”, STT 20/20, raport `docs/produkcja/audio/NAGRANIE_W05-001.md`); stary `E01-W05-001.mp3` zostaje w repo, nie jest używany [ECHO-111 7A]. Pomiar własny: ffprobe + szczyt w ramkach 10 ms (mowa = co najmniej 3 ramki powyżej progu) przy −35 i −40 dBFS oraz `silencedetect` −35 i −40 dB, d = 0,2 s; przyjęte późniejsze końce fragmentów mowy [ECHO-153, ECHO-180]. Mowa w pliku 0,05–11,18 s (−35 dB: 0,06–11,02/11,09; −40 dB: 0,05–11,18). Pauzy: koniec zdania 1 **5,50–5,80** (−35 dB: 5,27/5,28–5,80; −40 dB: 5,50/5,58–5,80) — tu cięcie UJ14-02 → UJ14-03 (T5-D1 wariant B); 8,32–8,65 (po „igrek”); 10,23–10,59 (po „przyczynowego”); w zdaniu 1 brak pauz ≥ 0,2 s (myślniki krótsze — tylko z odsłuchu). `media/audio_scen/E01/` nie ma stemu tej wstawki — po montażu audio pomiar ze stemu [ECHO-213].
 
-| Ujęcie | Fragment pliku [s] | Okno w sek. 4 (wariant B) | **Okno po pomiarze** | Plik wchodzi | Zamknięte usta wewnątrz okna [s klipu] |
+| Ujęcie | Fragment pliku `_v2` [s] | Okno w sek. 4 (stare nagranie, wariant B) | **Okno po pomiarze `_v2`** | Plik wchodzi | Zamknięte usta wewnątrz okna [s klipu] |
 |---|---|---|---|---|---|
-| UJ14-02 | 0,02–5,77 (5,75) | 1,50–7,28 | **1,50–7,25** | plik 0,00 s w 1,48 s klipu | 5,53–5,77 |
-| UJ14-03 | 6,35–11,96 (5,61) | 1,00–6,71 | **1,00–6,61** | plik 6,35 s w 1,00 s klipu | 3,54–4,09; 5,72–6,16 |
+| UJ14-02 | 0,05–5,50 (5,45) | 1,50–7,28 | **1,50–6,95** | plik 0,00 s w 1,45 s klipu | — |
+| UJ14-03 | 5,80–11,18 (5,38) | 1,00–6,71 | **1,00–6,38** | plik 5,80 s w 1,00 s klipu | 3,52–3,85; 5,43–5,79 |
 
-**BRAKUJĄCE NAGRANIE:** nowe E01-W05-001 z „…jest bardzo wysoka.” (scenariusz po ECHO-111 7A). Obecny plik ma „…jest bliska stuprocentowej.” — okna powyżej dotyczą starego nagrania; UJ14-02 trzeba zmierzyć ponownie po nowym nagraniu (zdanie 1 będzie krótsze), UJ14-03 przesunie się tylko o różnicę początku zdania 2. **Na klatki startowe nie ma to wpływu** (usta zamknięte na starcie), wideo UJ14-02/03 — dopiero po nowym nagraniu.
+Długości klipów bez zmian (UJ14-02: 8 s, zapas po mowie 1,05 s; UJ14-03: 8 s, zapas 1,62 s), więc koszt bez zmian. **Blokada „brak nowego nagrania W05” zdjęta** (runda 2). Opis ust w sek. 4 UJ14-02/03 (słowo „stuprocentowej”, czasy 7,28 i myślniki 3,17/5,52) jest nieaktualny — obowiązują okna z tej tabeli; ostatnie słowo zdania 1 to „wysoka”.
 
 **9. Klatki do zrobienia:** 6 ujęć = 6 klatek startowych (bloki 15–20 briefu), klatek końcowych 0 (karta sek. 5 pkt 4 opisuje klatkę końcową UJ14-06/07 jako opcjonalną — nie robimy jej, dopóki wideo nie pokaże potrzeby), obrazy bazowe 2 (BT1, BT2 = sek. 5 krok 1). Klatka UJ14-01 i UJ14-04 — osobne bloki (inny wyraz twarzy i kierunek wzroku na starcie; sek. 5 pkt 2 „jedna klatka na oba” zastąpiony).
 
@@ -113,7 +115,7 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z ni
 | Epidemiolog „siedzi za biurkiem”, a na referencjach M08 NIE MA krzesła | krzesło dodane najpierw na referencji (Seedream, sek. 5 — ten sam krok co w karcie T-10, jeśli już zrobiony, użyć tego obrazu); w żadnym klipie nie wstaje ani nie siada | ECHO-103: „rekwizyt z akcji nie ma go na widoku miejsca”; S2-L (krzesło „dopowiadane” przez generator) |
 | 3G: „dark blazer” (BEAT L12) bez reszty stroju; Karolina „bez koloru włosów” (RZ-16) | strój i włosy obu postaci przepisane z obrazów referencyjnych (sek. 2); Karolina: ciemnobrązowe włosy wg referencji (RZ-16 dalej otwarte w kanonie, ale wideo trzyma się referencji) | ECHO-103: opis stroju z obrazu referencyjnego, nie ze scenariusza |
 | Pomieszczenie Karoliny „nieustalone” (LK-02), pozycja ciała BRAK DANYCH | PROPOZYCJA: jej pokój `M16_POKOJ_KAROLINY` (ten sam dzień T-5 co Scena 10, która dzieje się w tym pokoju); siedzi na brzegu łóżka od pierwszej klatki, nie chodzi, nie wstaje; decyzja D4 | S2-L: postać bez ustalonego miejsca = generator wymyśla układ; ECHO-103: geografia przed generowaniem |
-| UJ14-05–07: telefon bez opisu, ręka nieustalona | telefon opisany w każdym prompcie; cały czas w PRAWEJ ręce (UJ14-05 trzyma i stuka prawym kciukiem, UJ14-06/07 przy prawym uchu, potem opuszczony prawą ręką); ekran ciemny od chwili przyłożenia do ucha | ECHO-103: rekwizyty znikają / zmieniają rękę |
+| UJ14-05–07: telefon bez opisu, ręka nieustalona | telefon opisany w każdym prompcie; cały czas w LEWEJ ręce (UJ14-05 trzyma i stuka lewym kciukiem, UJ14-06/07 przy lewym uchu, potem opuszczony lewą ręką) [F1 r2: lewa ręka — A0.3 pkt 2]; ekran ciemny od chwili przyłożenia do ucha | ECHO-103: rekwizyty znikają / zmieniają rękę |
 | UJ14-05: wiadomość, nazwa nadawcy, godzina 09:47, „Calling…” na ekranie | w obrazie ekran z układem czatu BEZ liter i cyfr; tekst T01, „Michał”, 09:47 i stan łączenia — tylko montaż (telefon nieruchomy, żeby nakładka trzymała się ekranu); alternatywa D5: cały insert jako grafika montażowa (0 USD) | AN3 R-45: generator psuje napisy; P1: napisy tylko w montażu |
 | 3B: ambient studia „niski, równy szum wentylacji” | tło studia: cisza pomieszczenia z odległym, rzadkim szmerem; BEZ wentylacji, szumu i buczenia (kontrola pasma < 200 Hz) | S2: tło z buczeniem; właściciel „szum” |
 | 3G: „slight broadcast compression”, „the shot softens at the end as if dissolving” w prompcie | kompresja/format TV i DISSOLVE do P4 tylko w montażu; z promptu usunięte | §10/AN3: efekt w generatorze = nieprzewidywalny; Q-07, PT-2 planu |
@@ -147,7 +149,7 @@ pusty pas ściany między lampą a regałem), poza kadrem z LEWEJ. Drzwi pokoju 
 
 **Oś akcji:** studio — jedna osoba, Epidemiolog zawsze na środku biurka (w UJ14-01/-04 biurko i ona w środkowej-prawej części
 kadru, ściana wideo za nią; w UJ14-02/-03 centralnie, en face). Pokój — jedna osoba, Karolina w profilu zwrócona w LEWO kadru
-(ściana po lewej) w UJ14-06/07; w UJ14-05 widać tylko jej prawą dłoń z telefonem.
+(ściana po lewej) w UJ14-06/07; w UJ14-05 widać tylko jej lewą dłoń z telefonem [F1 r2: lewa ręka — A0.3 pkt 2].
 
 **Barwa:** studio — zimne, twarde, profesjonalne światło, granat i błękit jak na referencji (BEAT L17); pokój — ciepłe
 światło dzienne z boku, miękkie (BEAT L17). Kontrast zimne → ciepłe na cięciu UJ14-04 → UJ14-05 — w każdym prompcie
@@ -159,7 +161,7 @@ właściwa barwa. Format „kadru telewizyjnego” (pasek, kompresja) tylko w mo
 |---|---|---|
 | Epidemiolog (ok. 50) | `EPIDEMIOLOG_50_glowny` (en face: UJ14-02, UJ14-03), `_3_4_prawo` (UJ14-01, UJ14-04: ciało zwrócone w prawo kadru), `_3_4_lewo` nie używać; `_sylwetka` tylko kontrolnie | kobieta ok. 50 lat, zmęczona twarz z drobnymi zmarszczkami, bez makijażu; ciemnobrązowe włosy do linii szczęki, cieniowane, lekko potargane, z wyraźnym siwym pasmem przy skroni; brązowe oczy; granatowo-grafitowa marynarka (rozpięta), pod nią szary T-shirt z okrągłym dekoltem; ciemnoszare spodnie, czarne płaskie buty (pod biurkiem, niewidoczne); bez biżuterii, bez mikrofonu i słuchawki (nie ma ich na referencji — nie dodawać) |
 | Karolina (19) | `KAROLINA_19_profil_lewo` (UJ14-06/07: patrzy w lewo kadru), `_3_4_lewo` (pomocniczo), `_glowny` (twarz); `_tyl` nie potrzebny | długie ciemnobrązowe włosy za ramiona, rozpuszczone, grzywka na bok; brązowe oczy; oliwkowozielona koszula-kurtka (overshirt) z dwiema kieszeniami na piersi, rozpięta, rękawy podwinięte do łokci; pod nią kremowa koszulka z dekoltem w szpic; jasnobeżowe spodnie do kostek; szaro-beżowe tenisówki |
-| Rekwizyty spoza referencji (w KAŻDYM prompcie) | — | studio: ciemne krzesło z oparciem za środkiem biurka (po przygotowaniu referencji); pokój: smartfon w gładkim ciemnym etui (PROPOZYCJA; nieopisany w SCEN — LK-02), w PRAWEJ ręce Karoliny |
+| Rekwizyty spoza referencji (w KAŻDYM prompcie) | — | studio: ciemne krzesło z oparciem za środkiem biurka (po przygotowaniu referencji); pokój: smartfon w gładkim ciemnym etui (PROPOZYCJA; nieopisany w SCEN — LK-02), w LEWEJ ręce Karoliny [F1 r2: lewa ręka — A0.3 pkt 2]; wygląd wg D-T7-7 (A0.3 pkt 3) |
 | Michał | — | tylko jako nadawca wiadomości (tekst w montażu) i jako ten, do kogo Karolina dzwoni; NIE pojawia się w kadrze |
 | Prowadzący, dziennikarz, ekipa | — | nikogo (RZ-02, Q-03 A); „EXACTLY ONE person in the whole studio, no camera operator” |
 
@@ -176,7 +178,7 @@ UJ14-02 i UJ14-03. W ujęciach z Karoliną nikt nie mówi.
 | Blat biurka | pusty | pusty | poza kadrem | pusty | — | — |
 | Kamera na statywie | w kadrze z lewej, nieruchoma, bez operatora | poza kadrem | poza kadrem | jak UJ14-01 | — | — |
 | Ściana wideo | niebieskie trójkąty, bez tekstu, obraz się nie zmienia | j.w. (nieostra) | j.w. (nieostra) | j.w. | — | — |
-| Telefon Karoliny | — | — | — | — | w PRAWEJ ręce na wysokości piersi, ekran do niej (do kamery), nieruchomy; ekran jasny, czat bez liter; 5,0–5,8 s prawy kciuk stuka; od 6,0 s stan łączenia | start: PRAWA ręka trzyma telefon przy PRAWYM uchu (strona bliższa kamerze), ekran ciemny; 6,0–7,5 s opuszcza go na udo; koniec: telefon w prawej dłoni na prawym udzie, ekran ciemny, u dolnej krawędzi kadru |
+| Telefon Karoliny | — | — | — | — | w LEWEJ ręce na wysokości piersi, ekran do niej (do kamery), nieruchomy; ekran jasny, czat bez liter; 5,0–5,8 s lewy kciuk stuka; od 6,0 s stan łączenia [F1 r2: lewa ręka — A0.3 pkt 2] | start: LEWA ręka trzyma telefon przy LEWYM uchu (strona bliższa kamerze), ekran ciemny; 6,0–7,5 s opuszcza go na udo; koniec: telefon w lewej dłoni na lewym udzie, ekran ciemny, u dolnej krawędzi kadru [F1 r2: lewa ręka — A0.3 pkt 2] |
 | Karolina — pozycja | — | — | — | — | poza kadrem (tylko dłoń); siedzi na brzegu łóżka | siedzi na brzegu łóżka, profil w lewo, cały klip; nie wstaje |
 | Drzwi | studio: brak w kadrze, nikt nie wchodzi | brak | brak | brak | pokój: zamknięte, poza kadrem | zamknięte, poza kadrem |
 | Napisy, pasek, „Michał”, 09:47, T01, „Calling…” | tylko montaż | tylko montaż | tylko montaż | tylko montaż | tylko montaż (nakładka na nieruchomy ekran) | — |
@@ -210,7 +212,7 @@ door stays closed”.
 
 ### UJ14-02 — „Śmiertelność u mężczyzn… jest bliska stuprocentowej.” (okno Epidemiolog) — 8 s
 
-> **[ECHO-111 7A]** Scenariusz: „…jest bardzo wysoka.” — opis ust, okno i cięcie poniżej dotyczą starego nagrania (brak audio nowej wersji); do przeliczenia po nowym nagraniu (A0.2).
+> **[ECHO-111 7A]** Scenariusz: „…jest bardzo wysoka.” — opis ust, okno i cięcie poniżej dotyczą starego nagrania (brak audio nowej wersji); do przeliczenia po nowym nagraniu (A0.2). **Runda 2:** nowe nagranie `E01-W05-001_v2.mp3` jest; okno 1,50–6,95, cięcie w pauzie 5,50–5,80 s pliku — A0.3 pkt 8 (nadrzędne).
 - **Kadr:** plan średni z kamery 1 (`M08…widok_N`), na wprost, Epidemiolog centralnie od pasa w górę (głowa, barki, górna
   część tułowia), krawędź blatu i dłonie u dolnej krawędzi kadru, ściana wideo za nią lekko nieostra. Kamera STATYCZNA, bez
   najazdu. Inny plan i kąt niż UJ14-01. Referencja postaci `_glowny`.
@@ -267,42 +269,42 @@ door stays closed”.
 - **Kadr:** insert: ekran telefonu wypełnia większość kadru (zbliżenie), kamera STATYCZNA, ciepłe światło dzienne z boku;
   tło wokół telefonu nieostre (jasny dywan / podłoga pokoju M16, bez kształtów postaci). Kamera z przodu ekranu — BEZ
   ramienia i głowy Karoliny na pierwszym planie. Klatka startowa z sek. 5 (krok 3).
-- **Start:** telefon w PRAWEJ dłoni Karoliny (widać dłoń od nadgarstka: cztery palce z tyłu i z boku obudowy, kciuk z boku
+- **Start:** telefon w LEWEJ dłoni Karoliny [F1 r2: lewa ręka — A0.3 pkt 2] (widać dłoń od nadgarstka: cztery palce z tyłu i z boku obudowy, kciuk z boku
   ekranu), trzymany pionowo i nieruchomo; ekran jasny: układ czatu — jeden dymek odebranej wiadomości, pasek z nazwą u góry,
   ale BEZ liter, cyfr i ikon z tekstem (puste szare/jasne pola). Rękaw: oliwkowa kurtka podwinięta przy nadgarstku.
 - **Sekunda po sekundzie:** 0–5,0 telefon nieruchomy, ekran bez zmian (w montażu: 0,5–4,2 s wiadomość T01, nazwa „Michał”,
-  09:47 — okno czytania z planu 0,5–4,17 s); 5,0–5,8 prawy kciuk spokojnie przesuwa się nad ekran i stuka w pole kontaktu u
+  09:47 — okno czytania z planu 0,5–4,17 s); 5,0–5,8 lewy kciuk spokojnie przesuwa się nad ekran i stuka w pole kontaktu u
   góry (bez pośpiechu, dłoń się nie trzęsie); 5,8–6,8 kciuk wraca na bok obudowy; 6,0 ekran zmienia się na stan łączenia
   (jednolity ciemniejszy ekran z okrągłym polem pośrodku, bez napisów); 6,8–8,0 telefon nieruchomy, stan łączenia.
 - **Okno ust:** n/d (brak twarzy).
 - **Dźwięk:** cisza pokoju (bez szumu); krótkie stuknięcie w ekran na zmierzoną klatkę dotyku (ok. 5,8 s); krótki dźwięk
   wybierania ok. 6,0–6,8 (BEAT L56, czasy z klatek); muzyki brak. Na cięciu z UJ14-04 tło studia → cisza pokoju.
-- **Koniec:** telefon w prawej dłoni, ekran w stanie łączenia, kciuk z boku obudowy.
+- **Koniec:** telefon w lewej dłoni, ekran w stanie łączenia, kciuk z boku obudowy.
 - **NIGDY:** nie widać twarzy, drugiej dłoni ani innej osoby; telefon nie zmienia ręki i nie wypada; na ekranie żadnych
   liter, cyfr, emotek i logo; ekran nie przechodzi w inną aplikację; dłoń ma pięć palców, kciuk nie przenika przez ekran.
 - **Kontrola:** czy ekran jest nieruchomy 0–5,0 s (nakładka tekstu w montażu); palce i kciuk co 0,1 s w 5,0–6,8 s.
 
 ### UJ14-06/07 — sygnał, sygnał, poczta głosowa; odkłada telefon, patrzy w ścianę (bez mowy) — 11 s (jeden klip zamiast dwóch)
 - **Kadr:** zbliżenie Karoliny w profilu (`KAROLINA_19_profil_lewo`, twarz zwrócona w LEWO kadru), od klatki piersiowej w
-  górę, z zapasem miejsca u dołu na dłoń z telefonem na udzie; kamera STATYCZNA na wysokości oczu, z jej prawej strony,
+  górę, z zapasem miejsca u dołu na dłoń z telefonem na udzie; kamera STATYCZNA na wysokości oczu, z jej LEWEJ strony (jak `KAROLINA_19_profil_lewo`) [F1 r2: lewa ręka — A0.3 pkt 2],
   prostopadle do kierunku spojrzenia. Tło za nią (prawa część kadru): nieostry fragment pokoju M16 z ciepłym światłem
   dziennym z okna; przy lewej krawędzi kadru, nieostro, jasna gładka ściana, w którą patrzy. Bez ramienia ani głowy na
   pierwszym planie. Pierwsza klatka z sek. 5 (krok 4); opcjonalnie ostatnia klatka (tryb klatek).
-- **Start:** siedzi na brzegu łóżka, plecy proste i spięte; PRAWA ręka trzyma telefon przy PRAWYM uchu (strona bliższa
-  kamerze; dłoń nie zasłania oczu), ekran ciemny; wzrok przed siebie w lewo kadru, brwi lekko uniesione w oczekiwaniu, usta
+- **Start:** siedzi na brzegu łóżka, plecy proste i spięte; LEWA ręka trzyma telefon przy LEWYM uchu (strona bliższa
+  kamerze [F1 r2: lewa ręka — A0.3 pkt 2]; dłoń nie zasłania oczu), ekran ciemny; wzrok przed siebie w lewo kadru, brwi lekko uniesione w oczekiwaniu, usta
   zamknięte.
 - **Sekunda po sekundzie:** 0–0,5 nieruchoma, czeka; 0,5–1,5 pierwszy sygnał — bez ruchu, oddech wstrzymany (ramiona
   nieruchome); 1,5–3,0 czeka, nadal wstrzymany oddech; 3,0–4,0 drugi sygnał — brwi ściągają się ku środkowi, jedno
   przełknięcie (ruch szyi, usta zamknięte); 4,5–5,0 sygnał urwany, krótki ton poczty głosowej — brwi opadają, usta zaciskają
-  się, szczęka napięta; 5,0–6,0 bez ruchu, płytki wydech nosem; 6,0–7,5 PRAWĄ ręką powoli opuszcza telefon od ucha w dół i
-  kładzie dłoń z telefonem na prawym udzie (telefon u dolnej krawędzi kadru, ekran ciemny), powieki opadają o ułamek;
+  się, szczęka napięta; 5,0–6,0 bez ruchu, płytki wydech nosem; 6,0–7,5 LEWĄ ręką powoli opuszcza telefon od ucha w dół i
+  kładzie dłoń z telefonem na lewym udzie (telefon u dolnej krawędzi kadru, ekran ciemny), powieki opadają o ułamek;
   7,5–9,0 patrzy w ścianę po lewej, brwi nieruchome, usta zamknięte; ok. 8,5 jedno powolne mrugnięcie; 9,0–10,0 minimalne
   zaciśnięcie ust i ruch żuchwy; 10,0–11,0 nieruchoma, płytki oddech (w montażu: DISSOLVE do P4 na tej sekundzie, PT-2).
 - **Okno ust:** brak — usta ZAMKNIĘTE cały klip (Karolina nie mówi; poczta głosowa bez słów, Q-09 A).
 - **Dźwięk (na zmierzone klatki / z planu):** sygnał 1 ok. 0,5–1,5; sygnał 2 ok. 3,0–4,0; urwanie i ton poczty głosowej ok.
   4,5–5,0 (dźwięk z głośnika telefonu, przytłumiony); cisza pokoju do końca; ciche stuknięcie/szelest, gdy dłoń z telefonem
   dotyka uda — na zmierzoną klatkę (ok. 7,5 s); bez westchnienia na głos, bez muzyki (muzyka P4 dopiero po dissolve, DZW L32).
-- **Koniec:** siedzi w profilu, patrzy w ścianę po lewej, telefon w prawej dłoni na udzie, ekran ciemny; drzwi zamknięte.
+- **Koniec:** siedzi w profilu, patrzy w ścianę po lewej, telefon w lewej dłoni na lewym udzie [F1 r2: lewa ręka — A0.3 pkt 2], ekran ciemny; drzwi zamknięte.
 - **NIGDY:** nie mówi, nie płacze, nie wstaje, nie odwraca się do kamery; telefon nie zmienia ręki, nie świeci po opuszczeniu,
   nie znika; nikt nie wchodzi, drzwi się nie otwierają; nikt drugi w kadrze; brak tekstu; kamera się nie rusza.
 - **Kontrola:** usta zamknięte co 0,1 s na wycinku ust (żadnego „mówienia” przy sygnałach); dłoń i telefon w 6,0–7,5 s co
@@ -315,10 +317,10 @@ door stays closed”.
    koszt 0 USD.
 2. **Klatka startowa studia** (Seedream, ok. 0,04 USD): Epidemiolog siedzi za biurkiem, kadr `glowny`, strój z sek. 2 — dla
    UJ14-01 i UJ14-04 (jedna klatka na oba). Opcjonalnie klatka planu średniego z kamery 1 dla UJ14-02 (ok. 0,04 USD).
-3. **Klatka startowa insertu** (Seedream, ok. 0,04 USD): prawa dłoń z telefonem w ciemnym etui, ekran z układem czatu bez
+3. **Klatka startowa insertu** (Seedream, ok. 0,04 USD): lewa dłoń z telefonem (wygląd wg D-T7-7) [F1 r2: lewa ręka — A0.3 pkt 2], ekran z układem czatu bez
    liter, ciepłe światło, tło M16 nieostre. Odpada przy D5 = B (insert jako grafika montażowa).
 4. **Pierwsza klatka UJ14-06/07** (Seedream na bazie `M16…glowny` + `M16…widok_E` + `KAROLINA_19_profil_lewo`, ok. 0,04 USD):
-   Karolina siedzi na brzegu łóżka w profilu w lewo, telefon przy prawym uchu; opcjonalnie ostatnia klatka (telefon na
+   Karolina siedzi na brzegu łóżka w profilu w lewo, telefon przy lewym uchu [F1 r2: lewa ręka — A0.3 pkt 2]; opcjonalnie ostatnia klatka (telefon na
    udzie, ekran ciemny), ok. 0,04 USD. Do akceptacji przed wideo.
 5. **Brakujące referencje:** lokacje (M08, M16) i postacie (EPIDEMIOLOG_50, KAROLINA_19) są. Brak: krzesła w studiu (krok 1),
    telefonu Karoliny (opisywany w promptach; po kroku 3/4 klatka staje się wzorem telefonu także dla Sceny 10 i T-7).
@@ -371,7 +373,7 @@ RZ-06 z Sceną 10), Q-07, Q-08 (PK1–PK3 nie wliczone), Q-09, Q-10, Q-11, Q-12.
 5. Usta: pomiar na wycinku ust co 0,1 s; plik audio przesuwany do ruchu ust (bez ponownego generowania); w UJ14-01, -04 i
    -06/07 usta zamknięte cały klip; stuknięcie, wybieranie, sygnały, ton poczty i stuknięcie telefonu o udo na zmierzonych
    klatkach.
-6. Rekwizyty zgodne z tabelą w sek. 3 na początku i na końcu klipu (pusty blat; telefon w prawej ręce; ekran ciemny po
+6. Rekwizyty zgodne z tabelą w sek. 3 na początku i na końcu klipu (pusty blat; telefon w lewej ręce [F1 r2: lewa ręka — A0.3 pkt 2]; ekran ciemny po
    przyłożeniu do ucha).
 7. Po miksie: strumień audio i poziom > -60 dB; tło studia i pokoju bez buczenia (pasmo < 200 Hz); muzyki brak; DISSOLVE do
    P4 tylko w montażu na ostatniej sekundzie UJ14-06/07.

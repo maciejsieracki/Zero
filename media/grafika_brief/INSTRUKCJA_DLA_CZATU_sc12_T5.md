@@ -40,7 +40,7 @@ Read sections 0–8 of the brief (in Polish; the prompts are in English). Sectio
 | Who | Where | MAIN reference (use first) | Other references to use | Warnings |
 |---|---|---|---|---|
 | **Marta**, 38, Karolina's mother | scene 12, blocks 1, 3, 5, 7, 9, 11, 14 | `MARTA_38_glowny.jpg` | `MARTA_38_profil_prawo.jpg`, `MARTA_38_3_4_prawo.jpg` (as each block lists) | Same face and clothes as in the finished scene 6 video (dark-graphite zip-up sweatshirt jacket, low loose bun). |
-| **Karolina**, 19 | scene 12, blocks 1–4, 6, 8, 10, 14 (block 13: the start frame shows only the table with the plate and the fork; her hand enters in the video); T-5 blocks 19 (right hand only) and 20 | `KAROLINA_19_glowny.jpg` | `KAROLINA_19_3_4_lewo.jpg`, `KAROLINA_19_profil_lewo.jpg` | Sleeves rolled up to mid-forearm. `AGA_P3_19_*` is another girl of the same age with dark hair: NOT Karolina, do not use. |
+| **Karolina**, 19 | scene 12, blocks 1–4, 6, 8, 10, 14 (block 13: the start frame shows only the table with the plate and the fork; her hand enters in the video); T-5 blocks 19 (LEFT hand only) and 20 (phone in her LEFT hand at her LEFT ear, profile to frame-left) | `KAROLINA_19_glowny.jpg` | `KAROLINA_19_3_4_lewo.jpg`, `KAROLINA_19_profil_lewo.jpg` | Sleeves rolled up to mid-forearm. `AGA_P3_19_*` is another girl of the same age with dark hair: NOT Karolina, do not use. |
 | **The epidemiologist**, a woman of about 50 | T-5 blocks 15–18 | `EPIDEMIOLOG_50_glowny.jpg` | `EPIDEMIOLOG_50_3_4_prawo.jpg` (blocks 15, 18) | `RZECZNICZKA_WHO_50_*` (WHO spokeswoman, same age) is NOT the epidemiologist. No microphone, no earpiece. |
 | **Presenter on the living-room TV** | blocks B1, 1, 3, 14 | none | — | Only a tiny blurred picture on the TV screen, not a person in the room. `PREZENTERKA_35_40_*` (the T-10 presenter) is NOT used. |
 | **Michal** | — | — | — | Never in the frame (he is only the sender of the message, added in editing). |
@@ -78,24 +78,24 @@ Warnings: `M15_…_widok_E` is the ONLY master of Marta's living room; the other
 
 ## Step 5. Dependent blocks (what you can make NOW)
 
-**Nothing in this brief is BLOKADA and nothing has to wait: you can make all 23 images now.** Each block header says either **NIEZALEŻNE** (independent: plain file name) or **ZALEŻNE OD …** (depends on open decisions: draw the default variant already written in the prompt and save the file with `_DOMYSLNY` before `.png`, exactly as the block's „Plik wyniku” line shows). If the owner decides otherwise, only the blocks of that decision will be redone. The matrix below is computed from the prompt text and is identical to the block headers:
+**Nothing in this brief is BLOKADA and nothing has to wait: you can make all 23 images now** (5 with a plain name: BT1, BT2, blocks 15, 16, 18; 18 with `_DOMYSLNY`: B1, blocks 1–14, 17, 19, 20). A block that attaches the result of another block (for example B1 as the background) inherits that block's decisions. Each block header says either **NIEZALEŻNE** (independent: plain file name) or **ZALEŻNE OD …** (depends on open decisions: draw the default variant already written in the prompt and save the file with `_DOMYSLNY` before `.png`, exactly as the block's „Plik wyniku” line shows). If the owner decides otherwise, only the blocks of that decision will be redone. The matrix below is computed from the prompt text and is identical to the block headers:
 
 | Block | Shot | Header marker | File name now |
 |---|---|---|---|
 | B1 | obraz bazowy | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_BAZA_salon_widok_E_DOMYSLNY.png` |
 | 1 | UJ16-01 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-01_start_DOMYSLNY.png` |
-| 2 | UJ16-02 | ZALEŻNE OD D-T7-7 | `E01_SC12_UJ16-02_start_DOMYSLNY.png` |
+| 2 | UJ16-02 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-02_start_DOMYSLNY.png` |
 | 3 | UJ16-03 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-03_start_DOMYSLNY.png` |
-| 4 | UJ16-04 | NIEZALEŻNE | `E01_SC12_UJ16-04_start.png` |
-| 5 | UJ16-05 | NIEZALEŻNE | `E01_SC12_UJ16-05_start.png` |
-| 6 | UJ16-06 | NIEZALEŻNE | `E01_SC12_UJ16-06_start.png` |
-| 7 | UJ16-07 | NIEZALEŻNE | `E01_SC12_UJ16-07_start.png` |
-| 8 | UJ16-08 | ZALEŻNE OD D-T7-7 | `E01_SC12_UJ16-08_start_DOMYSLNY.png` |
-| 9 | UJ16-09 | NIEZALEŻNE | `E01_SC12_UJ16-09_start.png` |
-| 10 | UJ16-10 | NIEZALEŻNE | `E01_SC12_UJ16-10_start.png` |
-| 11 | UJ16-11 | NIEZALEŻNE | `E01_SC12_UJ16-11_start.png` |
-| 12 | UJ16-12 | ZALEŻNE OD S12-D2 | `E01_SC12_UJ16-12_start_DOMYSLNY.png` |
-| 13 | UJ16-13 | ZALEŻNE OD S12-D2 | `E01_SC12_UJ16-13_start_DOMYSLNY.png` |
+| 4 | UJ16-04 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-04_start_DOMYSLNY.png` |
+| 5 | UJ16-05 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-05_start_DOMYSLNY.png` |
+| 6 | UJ16-06 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-06_start_DOMYSLNY.png` |
+| 7 | UJ16-07 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-07_start_DOMYSLNY.png` |
+| 8 | UJ16-08 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-08_start_DOMYSLNY.png` |
+| 9 | UJ16-09 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-09_start_DOMYSLNY.png` |
+| 10 | UJ16-10 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-10_start_DOMYSLNY.png` |
+| 11 | UJ16-11 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-11_start_DOMYSLNY.png` |
+| 12 | UJ16-12 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-12_start_DOMYSLNY.png` |
+| 13 | UJ16-13 | ZALEŻNE OD S12-D1, S12-D2 | `E01_SC12_UJ16-13_start_DOMYSLNY.png` |
 | 14 | UJ16-14 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-14_start_DOMYSLNY.png` |
 | BT1 | obraz bazowy | NIEZALEŻNE | `E01_T05_BAZA_studio_glowny_krzeslo.png` |
 | BT2 | obraz bazowy | NIEZALEŻNE | `E01_T05_BAZA_studio_widok_N_krzeslo.png` |
@@ -105,9 +105,10 @@ Warnings: `M15_…_widok_E` is the ONLY master of Marta's living room; the other
 | 18 | UJ14-04 | NIEZALEŻNE | `E01_T05_UJ14-04_start.png` |
 | 19 | UJ14-05 | ZALEŻNE OD T5-D4, T5-D5, D-T7-7 | `E01_T05_UJ14-05_start_DOMYSLNY.png` |
 | 20 | UJ14-06/07 | ZALEŻNE OD T5-D4, D-T7-7 | `E01_T05_UJ14-06-07_start_DOMYSLNY.png` |
+
 Decisions (default variant = what the prompts already say):
-- **S12-D1** (picture on the living-room TV: tiny blurred presenter at a desk with a plain dark band at the bottom): B1, blocks 1, 3, 14.
-- **S12-D2** (plate: untouched home-cooked dinner, gone cold, dish not named; the look from your B1 result stays the same in every later block): B1, blocks 1, 3, 12, 13, 14.
+- **S12-D1** (picture on the living-room TV: tiny blurred presenter at a desk with a plain dark band at the bottom): B1 and blocks 1–14 (blocks 2 and 4–13 through your attached B1 result).
+- **S12-D2** (plate: untouched home-cooked dinner, gone cold, dish not named; the look from your B1 result stays the same in every later block): B1 and blocks 1–14 (directly or through your attached B1 result).
 - **D-T7-7** (Karolina's phone: smooth unmarked light-blue back, rose-copper frame, dark screen — as in the finished scene 2 video): blocks 1, 2, 3, 8, 14, 19, 20.
 - **T5-D3** (UJ14-03 on the same camera-1 axis as UJ14-02, closer framing): block 17.
 - **T5-D4** (Karolina in her own room M16, on the edge of the bed, daylight): blocks 19, 20.
