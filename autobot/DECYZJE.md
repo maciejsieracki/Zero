@@ -1079,3 +1079,14 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - instrukcja nie mówi wprost, że do modelu wkleja się wyłącznie bloki kodu (polski tekst roboczy ma wiek liczbą);
   - BG-06 mówi „runda 1”.
 - Lekcja procesowa: sprawdzenie „brak X” robi się szerokim skanem z ręcznym przeglądem trafień, nie jednym wąskim wyrażeniem.
+
+## ECHO-239 (2026-12-09) — Q94 = A: INSTRUKCJA-sc8-SPOJNOSC, dodatkowa runda r4
+- Cytat: „Q94a”.
+- Kontekst: FC r3 ODRZUCONA (300fc5f). Pkt 3 instrukcji każe zrobić B2, a blok 20 (UJ8-21) go dołącza. Paczka poprawek 01 §0.6 zastępuje B2 obrazem `M10_mirrored`. Wychodzą dwie bazy kuchni (błąd L2).
+- Skutek: zgoda na JEDNĄ dodatkową rundę r4, wyłącznie na:
+  (a) pkt 3: baza = B1 i `M10_mirrored` (bez B2);
+  (b) B2 w tabeli B jako „ZASTĄPIONY przez M10_mirrored” w briefie, A0.5 i instrukcji (check DIFF 0);
+  (c) blok 20: pole „Dołącz” i prompt przepięte na `M10_mirrored`, zgodnie z regułą z §0.6 paczki;
+  (d) grep całej instrukcji i briefu sc7: żaden inny blok kuchni nie dołącza B2. Jeśli dołącza, dostaje to samo przepięcie, w ramach (c).
+  Potem Evaluator i FC. Licznik zachowany, ID bez zmian.
+- Poza zakresem (osobny temat, wariant B Q94 odrzucony): dołączanie przyjętych wzorców UJ8-22/-26/-30 do klatek kuchni.
