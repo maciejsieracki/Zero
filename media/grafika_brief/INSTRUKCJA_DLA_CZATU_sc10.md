@@ -96,49 +96,49 @@ Columns: block · shot · attaches (results of other blocks from this chat) · o
 | 2 | UJ11-02 | — | P3-D4, P3-D6 | GOTOWY |
 | 3 | UJ11-03 | — | P3-D3, P3-D5 | GOTOWY |
 | 4 | UJ11-04 | — | P3-D3, P3-D5 | GOTOWY |
-| 5 | UJ11-05 | K1 | P3-D5 | GOTOWY |
-| 6 | UJ11-06 | K1 | P3-D5 | GOTOWY |
-| 7 | UJ11-07 | K1 | P3-D5 | GOTOWY |
-| 8 | UJ11-08a | K2 | — | GOTOWY |
-| 9 | UJ11-08b | K1 | P3-D5, P3-D13 | GOTOWY |
-| 10 | UJ11-09 | K1 | — | GOTOWY |
-| 11 | UJ11-10 | K1 | P3-D5 | GOTOWY |
-| 12 | UJ11-11 | K1 | P3-D13 | GOTOWY |
-| 13 | UJ11-12 | K1 | P3-D5 | GOTOWY |
-| 14 | UJ11-13 | K1 | — | GOTOWY |
-| 15 | UJ11-14 | K1 | P3-D5 | GOTOWY |
-| 16 | UJ11-15 | K1 | P3-D5, P3-D13 | GOTOWY |
-| 17 | UJ11-16 | K3 | P3-D5, P3-D6 | GOTOWY |
-| 18 | UJ11-17 | K3 | P3-D5 | GOTOWY |
+| 5 | UJ11-05 | K1 | P3-D5, P3-STR | GOTOWY |
+| 6 | UJ11-06 | K1 | P3-D5, P3-STR | GOTOWY |
+| 7 | UJ11-07 | K1 | P3-D5, P3-STR | GOTOWY |
+| 8 | UJ11-08a | K2 | P3-STR | GOTOWY |
+| 9 | UJ11-08b | K1 | P3-D5, P3-D13, P3-STR | GOTOWY |
+| 10 | UJ11-09 | K1 | P3-STR | GOTOWY |
+| 11 | UJ11-10 | K1 | P3-D5, P3-STR | GOTOWY |
+| 12 | UJ11-11 | K1 | P3-D13, P3-STR | GOTOWY |
+| 13 | UJ11-12 | K1 | P3-D5, P3-STR | GOTOWY |
+| 14 | UJ11-13 | K1 | P3-STR | GOTOWY |
+| 15 | UJ11-14 | K1 | P3-D5, P3-STR | GOTOWY |
+| 16 | UJ11-15 | K1 | P3-D5, P3-D13, P3-STR | GOTOWY |
+| 17 | UJ11-16 | K3 | P3-D5, P3-D6, P3-STR | GOTOWY |
+| 18 | UJ11-17 | K3 | P3-D5, P3-STR | GOTOWY |
 | 19 | UJ11-18 | K3 | P3-D6 | GOTOWY |
-| 20 | UJ11-19 | K3 | P3-D5 | GOTOWY |
+| 20 | UJ11-19 | K3 | P3-D5, P3-STR | GOTOWY |
 | 21 | UJ11-20 | K3 | P3-D6 | GOTOWY |
 | 22 | UJ11-21 | K3 | P3-D6 | GOTOWY |
-| 23 | UJ11-22 | K3 | P3-D5 | GOTOWY |
-| 24 | UJ11-23 | K3 | P3-D5 | GOTOWY |
+| 23 | UJ11-22 | K3 | P3-D5, P3-STR | GOTOWY |
+| 24 | UJ11-23 | K3 | P3-D5, P3-STR | GOTOWY |
 | 25 | UJ11-24 | K3 | P3-D6 | GOTOWY |
 | 26 | UJ11-25 | K3 | — | GOTOWY |
-| 27 | UJ11-26 | BV1 | P3-D5, P3-D12 | ON HOLD |
-| 28 | UJ11-27 | BV1 | P3-D5, P3-D12, P3-D14 | ON HOLD |
-| 29 | UJ11-28 | BV3 | P3-D12 | ON HOLD |
-| 30 | UJ11-29 | BV3 | P3-D12 | ON HOLD |
-| 31 | UJ11-30 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 32 | UJ11-31 | BV3 | P3-D12 | ON HOLD |
-| 33 | UJ11-32 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 34 | UJ11-33 | BV3 | P3-D12 | ON HOLD |
-| 35 | UJ11-34 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 36 | UJ11-35 | BV4 | P3-D5, P3-D12 | ON HOLD |
-| 37 | UJ11-36 | BV4 | P3-D12 | ON HOLD |
-| 38 | UJ11-37 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 39 | UJ11-38 | BV3 | P3-D12 | ON HOLD |
-| 40 | UJ11-39 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 41 | UJ11-40 | BV4 | P3-D5, P3-D12 | ON HOLD |
-| 42 | UJ11-41 | BV3 | P3-D12 | ON HOLD |
-| 43 | UJ11-42 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 44 | UJ11-43 | BV4 | P3-D5, P3-D12 | ON HOLD |
-| 45 | UJ11-44 | BV2, BV4 | P3-D5, P3-D12 | ON HOLD |
+| 27 | UJ11-26 | BV1 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 28 | UJ11-27 | BV1 | P3-D5, P3-D12, P3-D14, P3-STR | ON HOLD |
+| 29 | UJ11-28 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 30 | UJ11-29 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 31 | UJ11-30 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 32 | UJ11-31 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 33 | UJ11-32 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 34 | UJ11-33 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 35 | UJ11-34 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 36 | UJ11-35 | BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 37 | UJ11-36 | BV4 | P3-D12, P3-STR, Q83 | ON HOLD |
+| 38 | UJ11-37 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 39 | UJ11-38 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 40 | UJ11-39 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 41 | UJ11-40 | BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 42 | UJ11-41 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 43 | UJ11-42 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 44 | UJ11-43 | BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 45 | UJ11-44 | BV2, BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
 
-Open decisions: the prompts already hold the default variant (variant A of the owner's decision sheet). While a decision listed for a block is open, add `_DOMYSLNY` to the file name before `.png` (for example `E01_SC10_UJ11-01_start_DOMYSLNY.png`).
+Open decisions: the prompts already hold the default variant (variant A of the owner's decision sheet). While a decision listed for a block is open, add `_DOMYSLNY` to the file name before `.png` (for example `E01_SC10_UJ11-01_start_DOMYSLNY.png`). Decision codes in the table: P3-D3 which door is Marek's office; P3-D4 Marek's office unchanged; P3-D5 Vera's hair colour; P3-D6 Marek's clothes; P3-D12 photo frames in Vera's office; P3-D13 the tea towel after the pot is moved; P3-D14 the photo in UJ11-27; P3-STR (Q49) Vera's and Aga's clothes, the same outfit in the kitchen and in the office (default); Q83 the length of UJ11-36, 12 s (default, affects only the clip).
 
 Order of work:
 

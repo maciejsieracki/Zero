@@ -20,7 +20,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 Ta podsekcja jest nadrzędna wobec A0.1–A0.5 i sek. 0–7 tam, gdzie się różnią. Źródła: ECHO-228 (Q43 B), ECHO-229 (Q44 B), ECHO-231 (`autobot/DECYZJE.md`); układ kuchni = karta sceny 7 `docs/produkcja/wideo/KARTY_UJEC_P2.md` sek. 1 „Kuchnia (M10)”. Czasy akcji, okna ust i montaż in–out bez zmian (zgodne ze ścieżką `media/audio_scen/E01/E01_SCENA10_dialog_v3.flac`, sha256 `f865200063d0a6c56f25f3c46b4fd2a95336fc41542997b900703d6124b4b8af`; ocena kart wobec tego audio: `docs/produkcja/wideo/FC_KARTY_ECHO213_sc10_sc12_T5.md`, PASS); czasy dźwięków bez zmian (efekty z Seedance, ECHO-221); zmienia się tylko geografia, strony i to, czym się porusza.
 
-**1. Decyzje.** P3-D1 → ECHO-228: gabinet Very powstaje jako 4 obrazy wzorcowe BV1–BV4 według tej karty (tylna ściana gładka, bez okna); bloki ujęć gabinetu czekają na akceptację BV1–BV4 przez właściciela. P3-D2 → ECHO-229: kuchnia sc. 10 = kuchnia sc. 7 (obraz M10 odbity lewo-prawo, 3 krzesła, ten sam układ). P3-D11 → wynika z ECHO-229: kuchenka **elektryczna** jak w sc. 7 (płyty grzejne, pokrętła na tylnym panelu); w całej karcie „gaz”, „płomień”, „zapalenie gazu” = „kuchenka włączona/wyłączona”, „kliknięcie pokrętła”. P3-D7 → ECHO-231 (audio, żaden blok obrazu). Pozostałe P3-D3, -D4, -D5, -D6, -D12, -D13, -D14 oraz P3-STR (Q49, strój Very i Agi w kuchni i w gabinecie; wariant A: ten sam strój) i UJ11-36 (Q83, 12 s czy 8 s; wariant A: 12 s) — nieblokujące, bez ECHO, wariant A arkusza `docs/produkcja/DECYZJE_DO_WLASCICIELA_sc9-12.md`, plik z dopiskiem `_DOMYSLNY`, dopóki nie ma wpisu ECHO.
+**1. Decyzje.** P3-D1 → ECHO-228: gabinet Very powstaje jako 4 obrazy wzorcowe BV1–BV4 według tej karty (tylna ściana gładka, bez okna); bloki ujęć gabinetu czekają na akceptację BV1–BV4 przez właściciela. P3-D2 → ECHO-229: kuchnia sc. 10 = kuchnia sc. 7 (obraz M10 odbity lewo-prawo, 3 krzesła, ten sam układ). P3-D11 → wynika z ECHO-229: kuchenka **elektryczna** jak w sc. 7 (płyty grzejne, pokrętła na tylnym panelu); w całej karcie „gaz”, „płomień”, „zapalenie gazu” = „kuchenka włączona/wyłączona”, „kliknięcie pokrętła”. P3-D7 → ECHO-231 (audio, żaden blok obrazu). Pozostałe P3-D3, -D4, -D5, -D6, -D12, -D13, -D14 oraz P3-STR (Q49, strój Very i Agi w kuchni i w gabinecie; wariant A: ten sam strój) i UJ11-36 (Q83, 12 s czy 8 s; wariant A: 12 s; w macierzy pkt 10 kody `P3-STR` i `Q83`) — nieblokujące, bez ECHO, wariant A arkusza `docs/produkcja/DECYZJE_DO_WLASCICIELA_sc9-12.md`, plik z dopiskiem `_DOMYSLNY`, dopóki nie ma wpisu ECHO.
 
 **2. Obraz kuchni — jedna reguła.** Wykonawca sam pobiera `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg`, odbija go raz lewo-prawo i dołącza jako `M10_mirrored.png`; polecenia mówią „already mirrored — use as is”. Innych widoków M10 się nie używa.
 
@@ -59,47 +59,47 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.5 i sek. 0–7 tam, gdzie się ró�
 | 2 | UJ11-02 | — | P3-D4, P3-D6 | GOTOWY |
 | 3 | UJ11-03 | — | P3-D3, P3-D5 | GOTOWY |
 | 4 | UJ11-04 | — | P3-D3, P3-D5 | GOTOWY |
-| 5 | UJ11-05 | K1 | P3-D5 | GOTOWY |
-| 6 | UJ11-06 | K1 | P3-D5 | GOTOWY |
-| 7 | UJ11-07 | K1 | P3-D5 | GOTOWY |
-| 8 | UJ11-08a | K2 | — | GOTOWY |
-| 9 | UJ11-08b | K1 | P3-D5, P3-D13 | GOTOWY |
-| 10 | UJ11-09 | K1 | — | GOTOWY |
-| 11 | UJ11-10 | K1 | P3-D5 | GOTOWY |
-| 12 | UJ11-11 | K1 | P3-D13 | GOTOWY |
-| 13 | UJ11-12 | K1 | P3-D5 | GOTOWY |
-| 14 | UJ11-13 | K1 | — | GOTOWY |
-| 15 | UJ11-14 | K1 | P3-D5 | GOTOWY |
-| 16 | UJ11-15 | K1 | P3-D5, P3-D13 | GOTOWY |
-| 17 | UJ11-16 | K3 | P3-D5, P3-D6 | GOTOWY |
-| 18 | UJ11-17 | K3 | P3-D5 | GOTOWY |
+| 5 | UJ11-05 | K1 | P3-D5, P3-STR | GOTOWY |
+| 6 | UJ11-06 | K1 | P3-D5, P3-STR | GOTOWY |
+| 7 | UJ11-07 | K1 | P3-D5, P3-STR | GOTOWY |
+| 8 | UJ11-08a | K2 | P3-STR | GOTOWY |
+| 9 | UJ11-08b | K1 | P3-D5, P3-D13, P3-STR | GOTOWY |
+| 10 | UJ11-09 | K1 | P3-STR | GOTOWY |
+| 11 | UJ11-10 | K1 | P3-D5, P3-STR | GOTOWY |
+| 12 | UJ11-11 | K1 | P3-D13, P3-STR | GOTOWY |
+| 13 | UJ11-12 | K1 | P3-D5, P3-STR | GOTOWY |
+| 14 | UJ11-13 | K1 | P3-STR | GOTOWY |
+| 15 | UJ11-14 | K1 | P3-D5, P3-STR | GOTOWY |
+| 16 | UJ11-15 | K1 | P3-D5, P3-D13, P3-STR | GOTOWY |
+| 17 | UJ11-16 | K3 | P3-D5, P3-D6, P3-STR | GOTOWY |
+| 18 | UJ11-17 | K3 | P3-D5, P3-STR | GOTOWY |
 | 19 | UJ11-18 | K3 | P3-D6 | GOTOWY |
-| 20 | UJ11-19 | K3 | P3-D5 | GOTOWY |
+| 20 | UJ11-19 | K3 | P3-D5, P3-STR | GOTOWY |
 | 21 | UJ11-20 | K3 | P3-D6 | GOTOWY |
 | 22 | UJ11-21 | K3 | P3-D6 | GOTOWY |
-| 23 | UJ11-22 | K3 | P3-D5 | GOTOWY |
-| 24 | UJ11-23 | K3 | P3-D5 | GOTOWY |
+| 23 | UJ11-22 | K3 | P3-D5, P3-STR | GOTOWY |
+| 24 | UJ11-23 | K3 | P3-D5, P3-STR | GOTOWY |
 | 25 | UJ11-24 | K3 | P3-D6 | GOTOWY |
 | 26 | UJ11-25 | K3 | — | GOTOWY |
-| 27 | UJ11-26 | BV1 | P3-D5, P3-D12 | ON HOLD |
-| 28 | UJ11-27 | BV1 | P3-D5, P3-D12, P3-D14 | ON HOLD |
-| 29 | UJ11-28 | BV3 | P3-D12 | ON HOLD |
-| 30 | UJ11-29 | BV3 | P3-D12 | ON HOLD |
-| 31 | UJ11-30 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 32 | UJ11-31 | BV3 | P3-D12 | ON HOLD |
-| 33 | UJ11-32 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 34 | UJ11-33 | BV3 | P3-D12 | ON HOLD |
-| 35 | UJ11-34 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 36 | UJ11-35 | BV4 | P3-D5, P3-D12 | ON HOLD |
-| 37 | UJ11-36 | BV4 | P3-D12 | ON HOLD |
-| 38 | UJ11-37 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 39 | UJ11-38 | BV3 | P3-D12 | ON HOLD |
-| 40 | UJ11-39 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 41 | UJ11-40 | BV4 | P3-D5, P3-D12 | ON HOLD |
-| 42 | UJ11-41 | BV3 | P3-D12 | ON HOLD |
-| 43 | UJ11-42 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 44 | UJ11-43 | BV4 | P3-D5, P3-D12 | ON HOLD |
-| 45 | UJ11-44 | BV2, BV4 | P3-D5, P3-D12 | ON HOLD |
+| 27 | UJ11-26 | BV1 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 28 | UJ11-27 | BV1 | P3-D5, P3-D12, P3-D14, P3-STR | ON HOLD |
+| 29 | UJ11-28 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 30 | UJ11-29 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 31 | UJ11-30 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 32 | UJ11-31 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 33 | UJ11-32 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 34 | UJ11-33 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 35 | UJ11-34 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 36 | UJ11-35 | BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 37 | UJ11-36 | BV4 | P3-D12, P3-STR, Q83 | ON HOLD |
+| 38 | UJ11-37 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 39 | UJ11-38 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 40 | UJ11-39 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 41 | UJ11-40 | BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 42 | UJ11-41 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 43 | UJ11-42 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 44 | UJ11-43 | BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 45 | UJ11-44 | BV2, BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
 
 ### A0.1 Zasady ogólne z produkcji scen 0–6 i T−10
 
@@ -255,7 +255,7 @@ Ta podsekcja jest nadrzędna wobec sek. 0–7 tam, gdzie się różnią. Treść
 
 **9. Tryb klatek (start + koniec):** tylko UJ11-08b i UJ11-35 (sek. 4). Pozostałe 43 ujęcia — jedna klatka startowa. Liczba ujęć w karcie: **45** (UJ11-01…44, UJ11-08 podzielone na 08a i 08b).
 
-**10. Decyzje i macierz zależności bloków** (zastąpione przez A0.6 pkt 1 i 10): rozstrzygnięte P3-D1 (ECHO-228), P3-D2 (ECHO-229), P3-D7 (ECHO-231), P3-D11 (wynika z ECHO-229). Otwarte, nieblokujące: P3-D3 które drzwi, P3-D4 gabinet Marka bez zmian, P3-D5 włosy Very, P3-D6 strój Dąbrowskiego, P3-D12 liczba ramek, P3-D13 ścierka po UJ11-08b, P3-D14 UJ11-27 zdjęcie „tyłem do kamery” — wariant domyślny, plik `_DOMYSLNY`. **P3-D8…P3-D10 są nieużywane** (luka w numeracji). Jedyna obowiązująca macierz: A0.6 pkt 10.
+**10. Decyzje i macierz zależności bloków** (zastąpione przez A0.6 pkt 1 i 10): rozstrzygnięte P3-D1 (ECHO-228), P3-D2 (ECHO-229), P3-D7 (ECHO-231), P3-D11 (wynika z ECHO-229). Otwarte, nieblokujące: P3-D3 które drzwi, P3-D4 gabinet Marka bez zmian, P3-D5 włosy Very, P3-D6 strój Dąbrowskiego, P3-D12 liczba ramek, P3-D13 ścierka po UJ11-08b, P3-D14 UJ11-27 zdjęcie „tyłem do kamery”, P3-STR (Q49) strój Very i Agi, Q83 długość UJ11-36 — wariant domyślny, plik `_DOMYSLNY`. **P3-D8…P3-D10 są nieużywane** (luka w numeracji). Jedyna obowiązująca macierz: A0.6 pkt 10.
 
 ## 0. Co zmieniam względem planu UJ11 (i dlaczego — z rejestru błędów)
 

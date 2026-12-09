@@ -202,47 +202,47 @@ Kolumny: blok · ujęcie · dołącza (wyniki innych bloków z tego czatu) · de
 | 2 | UJ11-02 | — | P3-D4, P3-D6 | GOTOWY |
 | 3 | UJ11-03 | — | P3-D3, P3-D5 | GOTOWY |
 | 4 | UJ11-04 | — | P3-D3, P3-D5 | GOTOWY |
-| 5 | UJ11-05 | K1 | P3-D5 | GOTOWY |
-| 6 | UJ11-06 | K1 | P3-D5 | GOTOWY |
-| 7 | UJ11-07 | K1 | P3-D5 | GOTOWY |
-| 8 | UJ11-08a | K2 | — | GOTOWY |
-| 9 | UJ11-08b | K1 | P3-D5, P3-D13 | GOTOWY |
-| 10 | UJ11-09 | K1 | — | GOTOWY |
-| 11 | UJ11-10 | K1 | P3-D5 | GOTOWY |
-| 12 | UJ11-11 | K1 | P3-D13 | GOTOWY |
-| 13 | UJ11-12 | K1 | P3-D5 | GOTOWY |
-| 14 | UJ11-13 | K1 | — | GOTOWY |
-| 15 | UJ11-14 | K1 | P3-D5 | GOTOWY |
-| 16 | UJ11-15 | K1 | P3-D5, P3-D13 | GOTOWY |
-| 17 | UJ11-16 | K3 | P3-D5, P3-D6 | GOTOWY |
-| 18 | UJ11-17 | K3 | P3-D5 | GOTOWY |
+| 5 | UJ11-05 | K1 | P3-D5, P3-STR | GOTOWY |
+| 6 | UJ11-06 | K1 | P3-D5, P3-STR | GOTOWY |
+| 7 | UJ11-07 | K1 | P3-D5, P3-STR | GOTOWY |
+| 8 | UJ11-08a | K2 | P3-STR | GOTOWY |
+| 9 | UJ11-08b | K1 | P3-D5, P3-D13, P3-STR | GOTOWY |
+| 10 | UJ11-09 | K1 | P3-STR | GOTOWY |
+| 11 | UJ11-10 | K1 | P3-D5, P3-STR | GOTOWY |
+| 12 | UJ11-11 | K1 | P3-D13, P3-STR | GOTOWY |
+| 13 | UJ11-12 | K1 | P3-D5, P3-STR | GOTOWY |
+| 14 | UJ11-13 | K1 | P3-STR | GOTOWY |
+| 15 | UJ11-14 | K1 | P3-D5, P3-STR | GOTOWY |
+| 16 | UJ11-15 | K1 | P3-D5, P3-D13, P3-STR | GOTOWY |
+| 17 | UJ11-16 | K3 | P3-D5, P3-D6, P3-STR | GOTOWY |
+| 18 | UJ11-17 | K3 | P3-D5, P3-STR | GOTOWY |
 | 19 | UJ11-18 | K3 | P3-D6 | GOTOWY |
-| 20 | UJ11-19 | K3 | P3-D5 | GOTOWY |
+| 20 | UJ11-19 | K3 | P3-D5, P3-STR | GOTOWY |
 | 21 | UJ11-20 | K3 | P3-D6 | GOTOWY |
 | 22 | UJ11-21 | K3 | P3-D6 | GOTOWY |
-| 23 | UJ11-22 | K3 | P3-D5 | GOTOWY |
-| 24 | UJ11-23 | K3 | P3-D5 | GOTOWY |
+| 23 | UJ11-22 | K3 | P3-D5, P3-STR | GOTOWY |
+| 24 | UJ11-23 | K3 | P3-D5, P3-STR | GOTOWY |
 | 25 | UJ11-24 | K3 | P3-D6 | GOTOWY |
 | 26 | UJ11-25 | K3 | — | GOTOWY |
-| 27 | UJ11-26 | BV1 | P3-D5, P3-D12 | ON HOLD |
-| 28 | UJ11-27 | BV1 | P3-D5, P3-D12, P3-D14 | ON HOLD |
-| 29 | UJ11-28 | BV3 | P3-D12 | ON HOLD |
-| 30 | UJ11-29 | BV3 | P3-D12 | ON HOLD |
-| 31 | UJ11-30 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 32 | UJ11-31 | BV3 | P3-D12 | ON HOLD |
-| 33 | UJ11-32 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 34 | UJ11-33 | BV3 | P3-D12 | ON HOLD |
-| 35 | UJ11-34 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 36 | UJ11-35 | BV4 | P3-D5, P3-D12 | ON HOLD |
-| 37 | UJ11-36 | BV4 | P3-D12 | ON HOLD |
-| 38 | UJ11-37 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 39 | UJ11-38 | BV3 | P3-D12 | ON HOLD |
-| 40 | UJ11-39 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 41 | UJ11-40 | BV4 | P3-D5, P3-D12 | ON HOLD |
-| 42 | UJ11-41 | BV3 | P3-D12 | ON HOLD |
-| 43 | UJ11-42 | BV2 | P3-D5, P3-D12 | ON HOLD |
-| 44 | UJ11-43 | BV4 | P3-D5, P3-D12 | ON HOLD |
-| 45 | UJ11-44 | BV2, BV4 | P3-D5, P3-D12 | ON HOLD |
+| 27 | UJ11-26 | BV1 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 28 | UJ11-27 | BV1 | P3-D5, P3-D12, P3-D14, P3-STR | ON HOLD |
+| 29 | UJ11-28 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 30 | UJ11-29 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 31 | UJ11-30 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 32 | UJ11-31 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 33 | UJ11-32 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 34 | UJ11-33 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 35 | UJ11-34 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 36 | UJ11-35 | BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 37 | UJ11-36 | BV4 | P3-D12, P3-STR, Q83 | ON HOLD |
+| 38 | UJ11-37 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 39 | UJ11-38 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 40 | UJ11-39 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 41 | UJ11-40 | BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 42 | UJ11-41 | BV3 | P3-D12, P3-STR | ON HOLD |
+| 43 | UJ11-42 | BV2 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 44 | UJ11-43 | BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
+| 45 | UJ11-44 | BV2, BV4 | P3-D5, P3-D12, P3-STR | ON HOLD |
 
 ## 7. Bloki gotowe do wklejania (status GOTOWY)
 
@@ -429,7 +429,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 5 — UJ11-05 — mieszkanie wieczorem: Aga wraca
 
-**Zależności:** blok: 5 · ujęcie: UJ11-05 · dołącza: K1 · decyzje: P3-D5 · status: GOTOWY
+**Zależności:** blok: 5 · ujęcie: UJ11-05 · dołącza: K1 · decyzje: P3-D5, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -455,7 +455,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 6 — UJ11-06 — „Mamo, jest coś do jedzenia?…”
 
-**Zależności:** blok: 6 · ujęcie: UJ11-06 · dołącza: K1 · decyzje: P3-D5 · status: GOTOWY
+**Zależności:** blok: 6 · ujęcie: UJ11-06 · dołącza: K1 · decyzje: P3-D5, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -481,7 +481,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 7 — UJ11-07 — „Zupa w garnku. Podgrzej.”
 
-**Zależności:** blok: 7 · ujęcie: UJ11-07 · dołącza: K1 · decyzje: P3-D5 · status: GOTOWY
+**Zależności:** blok: 7 · ujęcie: UJ11-07 · dołącza: K1 · decyzje: P3-D5, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -507,7 +507,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 8 — UJ11-08a — Aga podgrzewa zupę
 
-**Zależności:** blok: 8 · ujęcie: UJ11-08a · dołącza: K2 · decyzje: — · status: GOTOWY
+**Zależności:** blok: 8 · ujęcie: UJ11-08a · dołącza: K2 · decyzje: P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -533,7 +533,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 9 — UJ11-08b — przenosi garnek, siada przy stole
 
-**Zależności:** blok: 9 · ujęcie: UJ11-08b · dołącza: K1 · decyzje: P3-D5, P3-D13 · status: GOTOWY
+**Zależności:** blok: 9 · ujęcie: UJ11-08b · dołącza: K1 · decyzje: P3-D5, P3-D13, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -569,7 +569,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 10 — UJ11-09 — „Wszystko dobrze?”
 
-**Zależności:** blok: 10 · ujęcie: UJ11-09 · dołącza: K1 · decyzje: — · status: GOTOWY
+**Zależności:** blok: 10 · ujęcie: UJ11-09 · dołącza: K1 · decyzje: P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -595,7 +595,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 11 — UJ11-10 — „Tak.”
 
-**Zależności:** blok: 11 · ujęcie: UJ11-10 · dołącza: K1 · decyzje: P3-D5 · status: GOTOWY
+**Zależności:** blok: 11 · ujęcie: UJ11-10 · dołącza: K1 · decyzje: P3-D5, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -621,7 +621,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 12 — UJ11-11 — „Tata dzwonił…”
 
-**Zależności:** blok: 12 · ujęcie: UJ11-11 · dołącza: K1 · decyzje: P3-D13 · status: GOTOWY
+**Zależności:** blok: 12 · ujęcie: UJ11-11 · dołącza: K1 · decyzje: P3-D13, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -647,7 +647,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 13 — UJ11-12 — „Idź, jeśli chcesz.”
 
-**Zależności:** blok: 13 · ujęcie: UJ11-12 · dołącza: K1 · decyzje: P3-D5 · status: GOTOWY
+**Zależności:** blok: 13 · ujęcie: UJ11-12 · dołącza: K1 · decyzje: P3-D5, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -673,7 +673,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 14 — UJ11-13 — „Mamo.”
 
-**Zależności:** blok: 14 · ujęcie: UJ11-13 · dołącza: K1 · decyzje: — · status: GOTOWY
+**Zależności:** blok: 14 · ujęcie: UJ11-13 · dołącza: K1 · decyzje: P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -699,7 +699,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 15 — UJ11-14 — „Aga. Zjedz zupę.”
 
-**Zależności:** blok: 15 · ujęcie: UJ11-14 · dołącza: K1 · decyzje: P3-D5 · status: GOTOWY
+**Zależności:** blok: 15 · ujęcie: UJ11-14 · dołącza: K1 · decyzje: P3-D5, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -725,7 +725,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 16 — UJ11-15 — Aga zaczyna jeść, Vera nie pije
 
-**Zależności:** blok: 16 · ujęcie: UJ11-15 · dołącza: K1 · decyzje: P3-D5, P3-D13 · status: GOTOWY
+**Zależności:** blok: 16 · ujęcie: UJ11-15 · dołącza: K1 · decyzje: P3-D5, P3-D13, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -751,7 +751,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 17 — UJ11-16 — kuchnia nocą: cisza
 
-**Zależności:** blok: 17 · ujęcie: UJ11-16 · dołącza: K3 · decyzje: P3-D5, P3-D6 · status: GOTOWY
+**Zależności:** blok: 17 · ujęcie: UJ11-16 · dołącza: K3 · decyzje: P3-D5, P3-D6, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -777,7 +777,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 18 — UJ11-17 — „Wiem o Kaśce.”
 
-**Zależności:** blok: 18 · ujęcie: UJ11-17 · dołącza: K3 · decyzje: P3-D5 · status: GOTOWY
+**Zależności:** blok: 18 · ujęcie: UJ11-17 · dołącza: K3 · decyzje: P3-D5, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -829,7 +829,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 20 — UJ11-19 — „Nie chcę wyjaśnień…”
 
-**Zależności:** blok: 20 · ujęcie: UJ11-19 · dołącza: K3 · decyzje: P3-D5 · status: GOTOWY
+**Zależności:** blok: 20 · ujęcie: UJ11-19 · dołącza: K3 · decyzje: P3-D5, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -907,7 +907,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 23 — UJ11-22 — Vera kiwa głową
 
-**Zależności:** blok: 23 · ujęcie: UJ11-22 · dołącza: K3 · decyzje: P3-D5 · status: GOTOWY
+**Zależności:** blok: 23 · ujęcie: UJ11-22 · dołącza: K3 · decyzje: P3-D5, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -933,7 +933,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 24 — UJ11-23 — „To ja wiem.”, wstaje i wychodzi
 
-**Zależności:** blok: 24 · ujęcie: UJ11-23 · dołącza: K3 · decyzje: P3-D5 · status: GOTOWY
+**Zależności:** blok: 24 · ujęcie: UJ11-23 · dołącza: K3 · decyzje: P3-D5, P3-STR · status: GOTOWY
 
 | Pole | Wartość |
 |---|---|
@@ -1111,35 +1111,35 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 27 — UJ11-26 — gabinet Very, pakowanie
 
-**Zależności:** blok: 27 · ujęcie: UJ11-26 · dołącza: BV1 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 27 · ujęcie: UJ11-26 · dołącza: BV1 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-26; liczba osób na klatce startowej: 1.
 
 #### Blok 28 — UJ11-27 — dłonie: zdjęcie ze ściany do pudła (insert)
 
-**Zależności:** blok: 28 · ujęcie: UJ11-27 · dołącza: BV1 · decyzje: P3-D5, P3-D12, P3-D14 · status: ON HOLD
+**Zależności:** blok: 28 · ujęcie: UJ11-27 · dołącza: BV1 · decyzje: P3-D5, P3-D12, P3-D14, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-27; liczba osób na klatce startowej: 1.
 
 #### Blok 29 — UJ11-28 — Aga stoi w drzwiach
 
-**Zależności:** blok: 29 · ujęcie: UJ11-28 · dołącza: BV3 · decyzje: P3-D12 · status: ON HOLD
+**Zależności:** blok: 29 · ujęcie: UJ11-28 · dołącza: BV3 · decyzje: P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-28; liczba osób na klatce startowej: 1.
 
 #### Blok 30 — UJ11-29 — „Naprawdę wyjeżdżasz.”
 
-**Zależności:** blok: 30 · ujęcie: UJ11-29 · dołącza: BV3 · decyzje: P3-D12 · status: ON HOLD
+**Zależności:** blok: 30 · ujęcie: UJ11-29 · dołącza: BV3 · decyzje: P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-29; liczba osób na klatce startowej: 1.
 
 #### Blok 31 — UJ11-30 — „Tak.”
 
-**Zależności:** blok: 31 · ujęcie: UJ11-30 · dołącza: BV2 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 31 · ujęcie: UJ11-30 · dołącza: BV2 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - **Audio:** okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231); do tego czasu ON HOLD także z tego powodu.
@@ -1147,56 +1147,56 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 32 — UJ11-31 — „Do Norwegii.”
 
-**Zależności:** blok: 32 · ujęcie: UJ11-31 · dołącza: BV3 · decyzje: P3-D12 · status: ON HOLD
+**Zależności:** blok: 32 · ujęcie: UJ11-31 · dołącza: BV3 · decyzje: P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-31; liczba osób na klatce startowej: 1.
 
 #### Blok 33 — UJ11-32 — „Jest projekt w Oslo…”
 
-**Zależności:** blok: 33 · ujęcie: UJ11-32 · dołącza: BV2 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 33 · ujęcie: UJ11-32 · dołącza: BV2 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-32; liczba osób na klatce startowej: 1.
 
 #### Blok 34 — UJ11-33 — „To nie dlatego.”
 
-**Zależności:** blok: 34 · ujęcie: UJ11-33 · dołącza: BV3 · decyzje: P3-D12 · status: ON HOLD
+**Zależności:** blok: 34 · ujęcie: UJ11-33 · dołącza: BV3 · decyzje: P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-33; liczba osób na klatce startowej: 1.
 
 #### Blok 35 — UJ11-34 — „Nie tylko dlatego.”
 
-**Zależności:** blok: 35 · ujęcie: UJ11-34 · dołącza: BV2 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 35 · ujęcie: UJ11-34 · dołącza: BV2 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-34; liczba osób na klatce startowej: 1.
 
 #### Blok 36 — UJ11-35 — Aga podchodzi i siada przy biurku — TRYB KLATEK (start + koniec)
 
-**Zależności:** blok: 36 · ujęcie: UJ11-35 · dołącza: BV4 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 36 · ujęcie: UJ11-35 · dołącza: BV4 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-35; liczba osób na klatce startowej: 2.
 
 #### Blok 37 — UJ11-36 — „Nie musisz uciekać…”
 
-**Zależności:** blok: 37 · ujęcie: UJ11-36 · dołącza: BV4 · decyzje: P3-D12 · status: ON HOLD
+**Zależności:** blok: 37 · ujęcie: UJ11-36 · dołącza: BV4 · decyzje: P3-D12, P3-STR, Q83 · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-36; liczba osób na klatce startowej: 1.
 
 #### Blok 38 — UJ11-37 — „Aga.”
 
-**Zależności:** blok: 38 · ujęcie: UJ11-37 · dołącza: BV2 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 38 · ujęcie: UJ11-37 · dołącza: BV2 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-37; liczba osób na klatce startowej: 1.
 
 #### Blok 39 — UJ11-38 — „Co?”
 
-**Zależności:** blok: 39 · ujęcie: UJ11-38 · dołącza: BV3 · decyzje: P3-D12 · status: ON HOLD
+**Zależności:** blok: 39 · ujęcie: UJ11-38 · dołącza: BV3 · decyzje: P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - **Audio:** okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231); do tego czasu ON HOLD także z tego powodu.
@@ -1204,42 +1204,42 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok 40 — UJ11-39 — „Muszę wyjechać…”
 
-**Zależności:** blok: 40 · ujęcie: UJ11-39 · dołącza: BV2 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 40 · ujęcie: UJ11-39 · dołącza: BV2 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-39; liczba osób na klatce startowej: 1.
 
 #### Blok 41 — UJ11-40 — Aga patrzy na matkę
 
-**Zależności:** blok: 41 · ujęcie: UJ11-40 · dołącza: BV4 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 41 · ujęcie: UJ11-40 · dołącza: BV4 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-40; liczba osób na klatce startowej: 2.
 
 #### Blok 42 — UJ11-41 — „Wrócisz?”
 
-**Zależności:** blok: 42 · ujęcie: UJ11-41 · dołącza: BV3 · decyzje: P3-D12 · status: ON HOLD
+**Zależności:** blok: 42 · ujęcie: UJ11-41 · dołącza: BV3 · decyzje: P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-41; liczba osób na klatce startowej: 1.
 
 #### Blok 43 — UJ11-42 — „Zadzwonię, kiedy dojadę.”
 
-**Zależności:** blok: 43 · ujęcie: UJ11-42 · dołącza: BV2 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 43 · ujęcie: UJ11-42 · dołącza: BV2 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-42; liczba osób na klatce startowej: 1.
 
 #### Blok 44 — UJ11-43 — cisza: to nie jest odpowiedź
 
-**Zależności:** blok: 44 · ujęcie: UJ11-43 · dołącza: BV4 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 44 · ujęcie: UJ11-43 · dołącza: BV4 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-43; liczba osób na klatce startowej: 2.
 
 #### Blok 45 — UJ11-44 — Vera wraca do pakowania, Aga patrzy
 
-**Zależności:** blok: 45 · ujęcie: UJ11-44 · dołącza: BV2, BV4 · decyzje: P3-D5, P3-D12 · status: ON HOLD
+**Zależności:** blok: 45 · ujęcie: UJ11-44 · dołącza: BV2, BV4 · decyzje: P3-D5, P3-D12, P3-STR · status: ON HOLD
 
 - **ON HOLD:** czeka na akceptację BV1–BV4 przez właściciela (ECHO-228).
 - Inscenizacja: karta sek. 4 UJ11-44; liczba osób na klatce startowej: 2.
@@ -1257,10 +1257,10 @@ Numeracja P3-D… dotyczy tylko sceny 10. P3-D8…P3-D10 nieużywane. Rozstrzygn
 | P3-D12 (Q50) | ramki w gabinecie Very | BV1: 3; od BV2: 1 + 2 jaśniejsze prostokąty | BV1–BV4; ON HOLD: 27–45 |
 | P3-D13 (Q64) | ścierka po przeniesieniu garnka | złożona na stole obok garnka | 9, 12, 16 |
 | P3-D14 (Q69) | UJ11-27: zdjęcie „tyłem do kamery” | kamera z boku wzdłuż ściany | ON HOLD: 28 |
-| P3-STR (Q49) | strój Very i Agi w kuchni i w gabinecie „kilka tygodni później” | ten sam strój we wszystkich częściach sceny 10 (Vera: czarny żakiet, kremowa bluzka; Aga: szarobrązowy sweter, dżinsy) | kuchnia: 5–16, 17, 18, 20, 23, 24; ON HOLD: 27–45 |
-| UJ11-36 (Q83) | długość ujęcia „Nie musisz uciekać…”: 12 s czy 8 s | 12 s (wpływa na klip, nie na obraz) | ON HOLD: 37 |
+| P3-STR (Q49) | strój Very i Agi w kuchni i w gabinecie „kilka tygodni później” | ten sam strój we wszystkich częściach sceny 10 (Vera: czarny żakiet, kremowa bluzka; Aga: szarobrązowy sweter, dżinsy) | kuchnia (Vera lub Aga w kadrze): 5–18, 20, 23, 24; ON HOLD: 27–45 |
+| Q83 (UJ11-36) | długość ujęcia „Nie musisz uciekać…”: 12 s czy 8 s | 12 s (wpływa na klip, nie na obraz) | ON HOLD: 37 |
 
-Q49 i Q83 nie mają jeszcze wpisu w kolumnie „decyzje” macierzy (sek. 6, karta A0.6 pkt 10, instrukcja krok 5) — macierz w tej rundzie bez zmian. Do czasu ECHO obowiązuje wariant A, a bramka BG-01 = NIE, więc nic nie jest generowane; po rozstrzygnięciu macierz zostanie uzupełniona we wszystkich 4 miejscach.
+W macierzy (sek. 6, nagłówki bloków, karta A0.6 pkt 10, instrukcja krok 5) Q49 ma kod `P3-STR`, a Q83 kod `Q83`, tak jak pozostałe decyzje domyślne: bloki z `P3-STR` (36 bloków: 5–18, 20, 23, 24, 27–45) i blok 37 z `Q83` dostają `_DOMYSLNY`, dopóki nie ma wpisu ECHO. Statusy bez zmian (bloki 5–24 GOTOWY, 27–45 ON HOLD). Żaden blok nie dołącza wyniku bloków 5–45, więc domknięcie przechodnie nie dodaje innych bloków (sprawdzone skryptem: 0 naruszeń).
 
 ## 11. Nazwy plików i co odesłać
 
