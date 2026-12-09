@@ -18,7 +18,7 @@ opracowuje osobny temat. Nic nie generowano, koszt 0 (grafika i wideo wstrzymane
 
 | Element | Stan | Źródło |
 |---|---|---|
-| Karta ujęć (45 klipów, 255 s) | jest; A0 uzupełniona o A0.3 (okna z plików) i A0.4 (drzwi, liczby osób, usta, rekwizyty, zakazy); kopia sprzed zmian w `docs/produkcja/wideo/_kopie_przed_PRZYGOTOWANIE-sc10-P3/` | `KARTY_UJEC_P3.md` |
+| Karta ujęć (45 klipów, 255 s) | jest; **aktualizacja ECHO-213, data 2026-12-09:** okna ust i montaż wg zaakceptowanej ścieżki — karta A0.5 (montaż 201,625 s); A0 uzupełniona o A0.3 (okna z plików) i A0.4 (drzwi, liczby osób, usta, rekwizyty, zakazy); kopia sprzed zmian w `docs/produkcja/wideo/_kopie_przed_PRZYGOTOWANIE-sc10-P3/` | `KARTY_UJEC_P3.md` |
 | Zgodność kart ze scenariuszem po ECHO-209/210 | **zgodne** — 25 kwestii kart = 25 kwestii scenariusza; „Wiem o Kaśce.” i „To ja wiem.” niosą treść (ECHO-209 wymienia „Wiem o Kaśce” jako wyjątek); ECHO-210 dotyczy E03 | scenariusz SCENA 10; ECHO-209, -210 |
 | Audio kwestii | 23 z 25. P3-003 i P3-004 nagrane ponownie właściwymi głosami (`_v2`). **Brak P3-015 „Tak.” i P3-022 „Co?”** (język, Q-05) | `media/elevenlabs_nowe/E01/`; `DOGRANIA_sc7_sc8_runda1.md` |
 | Referencje postaci | **są w tym wieku:** `VERA_P3_49_*`, `AGA_P3_19_*`, `DABROWSKI_P3_55_*`, `DOKTORANTKA_P3_27_*` (po 7 widoków) | `media/referencje/postacie/`; R01 6.5.4, 6.7.2, 6.21.1 |
@@ -130,7 +130,7 @@ ECHO-207/212 dotyczą wyłącznie małej Agi), **Dąbrowski = Matt** („Deep & 
 | P3-009 | Vera | „Wiem o Kaśce.” | `E01-P3-009.mp3` | 0,99 | jest; do końca pliku (B-128); zostaje mimo ECHO-209 (treść) |
 | P3-010 | Dąbrowski | „Vera --” | `E01-P3-010.mp3` | 0,70 | jest; wymowa „Wera” do odsłuchu (por. P2-012 STT „Wiera”) |
 | P3-011 | Vera | „Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.” | `E01-P3-011.mp3` | 3,52 | jest |
-| P3-012 | Dąbrowski | „Nie wiem.” | `E01-P3-012.mp3` | 1,99 | jest; **pauza 0,73 s między słowami** — odsłuch |
+| P3-012 | Dąbrowski | „Nie wiem.” | było `E01-P3-012.mp3` → jest `E01-P3-012_v4.mp3` (aktualizacja ECHO-213, data 2026-12-09) | było 1,99 → jest 0,60 (okno UJ11-21 2,50–3,10, `E01_SCENA10_dialog_os_v3.json`) | jest; było: pauza 0,73 s między słowami — odsłuch → `_v4` zastępuje stary plik |
 | P3-013 | Vera | „To ja wiem.” | `E01-P3-013.mp3` | 0,64 | jest; zostaje (odpowiedź z treścią na „Nie wiem.”) |
 | P3-014 | Aga | „Naprawdę wyjeżdżasz.” | `E01-P3-014.mp3` | 1,33 | jest po polsku; scenariusz: po norwesku (Q-05) |
 | P3-015 | Vera | „Tak.” | — | — | **BRAK** (Q-05, język) |
@@ -147,7 +147,7 @@ ECHO-207/212 dotyczą wyłącznie małej Agi), **Dąbrowski = Matt** („Deep & 
 
 Teksty plików zgodne z aktualnym scenariuszem (porównanie z polem `text` spec). Skrótów w tej scenie nie ma (ECHO-189 nie dotyczy).
 Do nagrania po decyzji Q-05: P3-015 (Luiza), P3-022 (Kinga); przy wariancie norweskim — także P3-014…025 (12 kwestii obecnych).
-Odsłuch (bez kosztu): P3-001, -007, -008, -009, -021, -025 (mowa do końca pliku), P3-010 (wymowa imienia), P3-012 (pauza).
+Odsłuch (bez kosztu): P3-001, -007, -008, -009, -021, -025 (mowa do końca pliku), P3-010 (wymowa imienia), P3-012 (pauza; aktualizacja ECHO-213, data 2026-12-09: zastąpione plikiem `E01-P3-012_v4.mp3`).
 
 ## 6. Ryzyka
 
@@ -167,7 +167,7 @@ Odsłuch (bez kosztu): P3-001, -007, -008, -009, -021, -025 (mowa do końca plik
 ## 7. Koszt (bez zmian względem karty)
 
 Wideo: 45 klipów, 255 s × 0,0675 USD ≈ **17,21 USD** (z zapasem 20–30 % ≈ 20,7–22,4 USD) — tylko za zgodą z kwotą. Obrazy przez
-zewnętrzny czat (opłacone z góry, ECHO-141/201). Audio: P3-015 i P3-022 ok. 2 × 15–20 kredytów (przelicznik ok. 0,5 kredytu na
+zewnętrzny czat (opłacone z góry, ECHO-141/201). **Aktualizacja ECHO-213, data 2026-12-09:** długość montażu wg zaakceptowanej ścieżki `E01_SCENA10_dialog_v3.flac` = **201,625 s** (generowanie bez zmian 255 s; in–out klipów w karcie A0.5). Audio: P3-015 i P3-022 ok. 2 × 15–20 kredytów (przelicznik ok. 0,5 kredytu na
 znak, analiza sc. 7 sek. 9), po decyzji Q-05.
 
 ## 8. Decyzje do właściciela („DO DECYZJI”, z wariantem domyślnym)

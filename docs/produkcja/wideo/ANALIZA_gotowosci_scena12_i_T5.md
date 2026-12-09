@@ -49,19 +49,21 @@ Obowiązujące karty: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (scena 12 w fi
 
 Metoda: ffprobe + szczyt w ramkach 10 ms (mowa = co najmniej 3 ramki powyżej −35 dBFS; koniec mowy — późniejszy z progów −35 i −40 dBFS, N7 r3), jak `docs/produkcja/wideo/AUDYT_czasow_dialogow_E01.md`; kontrolnie `silencedetect −35 dB, d = 0,2 s`. Pliki: `media/elevenlabs_nowe/E01/`. `media/audio_scen/E01/` nie ma stemów sc. 12 ani T−5 — po montażu audio okna mierzy się ponownie (ECHO-213).
 
+**Aktualizacja ECHO-213, data 2026-12-09:** okna „było → jest” wg zaakceptowanych ścieżek `media/audio_scen/E01/E01_SCENA12_dialog_os_v1.json` i `E01_T5_dialog_os_v2.json` (karty: `KARTY_UJEC_scena9.md` A0.4, `KARTY_UJEC_wstawka_T5.md` A0.4).
+
 | Ujęcie | Plik | Mowa w pliku [s] | Okno po poprawce [s klipu] | Plik wchodzi w [s] |
 |---|---|---|---|---|
-| UJ16-02 | E01-S09-001 | 0,12–3,49 | 1,50–4,87 | 1,38 |
-| UJ16-04 | E01-S09-002 | 0,11–0,70 | 1,50–2,09 | 1,39 |
-| UJ16-05 | E01-S09-003 | 0,54–1,19 (przed mową cichy wdech ok. 0,14–0,24) | 1,50–2,15 | 0,96 |
-| UJ16-06 | E01-S09-004 | 0,09–1,28 | 1,50–2,69 | 1,41 |
-| UJ16-07 | E01-S09-005_v2 | 0,21–1,31 | 1,50–2,60 | 1,29 |
-| UJ16-08 | E01-S09-006 | 0,12–3,72 | 4,50–8,10 | 4,38 |
-| UJ16-09 | E01-S09-007 | 0,09–0,75 | 1,50–2,16 | 1,41 |
-| UJ16-10 | E01-S09-008_v2 | 0,08–0,97 (0,08–0,27 wdech) | 1,50–2,39 | 1,42 |
-| UJ16-11 | E01-S09-009 | 0,16–0,88 | 1,50–2,22 | 1,34 |
-| UJ14-02 | E01-W05-001_v2 | 0,05–5,50 | 1,50–6,95 | 1,45 |
-| UJ14-03 | E01-W05-001_v2 | 5,80–11,18 (pauzy 8,32–8,65, 10,23–10,59) | 1,00–6,38 | plik 5,80 s w 1,00 s |
+| UJ16-02 | E01-S09-001 | 0,12–3,49 | 1,50–4,87 → **1,50–4,85** | 1,38 |
+| UJ16-04 | E01-S09-002 | 0,11–0,70 | 1,50–2,09 → **1,50–2,21** | 1,39 |
+| UJ16-05 | E01-S09-003 | 0,54–1,19 (przed mową cichy wdech ok. 0,14–0,24) | 1,50–2,15 → **1,50–2,23** | 0,96 |
+| UJ16-06 | E01-S09-004 | 0,09–1,28 | 1,50–2,69 (bez zmian) | 1,41 |
+| UJ16-07 | E01-S09-005_v2 | 0,21–1,31 | 1,50–2,60 → **1,50–2,61** | 1,29 |
+| UJ16-08 | E01-S09-006 | 0,12–3,72 | 4,50–8,10 → **4,50–8,11** | 4,38 |
+| UJ16-09 | E01-S09-007 | 0,09–0,75 | 1,50–2,16 → **1,50–2,15** | 1,41 |
+| UJ16-10 | E01-S09-008_v2 | 0,08–0,97 (0,08–0,27 wdech) | 1,50–2,39 → **1,50–2,04** (początek pliku wycięty) | 1,42 |
+| UJ16-11 | było E01-S09-009 → jest E01-S09-009_v2 | 0,16–0,88 (stary plik) | 1,50–2,22 → **1,50–2,13** | 1,34 (stary plik) |
+| UJ14-02 | E01-W05-001_v2 | 0,05–5,50 | 1,50–6,95 → **1,50–7,21** (do cięcia; 6,95–7,21 pauza zdaniowa) | 1,45 |
+| UJ14-03 | E01-W05-001_v2 | 5,80–11,18 (pauzy 8,32–8,65, 10,23–10,59) | 1,00–6,38 (bez zmian; in klipu 0,958) | plik 5,80 s w 1,00 s |
 
 - **W05 (runda 2):** `E01-W05-001_v2.mp3` (11,39 s, „…jest bardzo wysoka.”, STT 20/20). Pomiar własny przy −35 i −40 dB, przyjęte późniejsze końce: mowa 0,05–11,18 s, koniec zdania 1 = 5,50 s, cięcie UJ14-02 → UJ14-03 w pauzie 5,50–5,80. Długości klipów (8 + 8 s) bez zmian, więc koszt bez zmian. Brakujących nagrań w obu sekwencjach: 0.
 - **Do odsłuchu właściciela:** `E01-S09-005_v2` i `E01-S09-008_v2` (nowe pliki Q25, ocena `docs/produkcja/audio/OCENA_DOGRANIA_sc7_sc8_runda1.md`: PASS-WITH-NOTES); w 008_v2 wdech 0,08–0,27 s, „Co?” od ok. 0,37 s — jeśli wdech zostanie wycięty, okno UJ16-10 = 1,50–2,10 (plik wchodzi w 1,13 s).
@@ -128,8 +130,8 @@ Seedance 2.5 Flash 480p, ok. 0,0675 USD/s, długości klipów wg kart (sek. 6):
 
 | Sekwencja | Suma długości klipów | Koszt |
 |---|---|---|
-| Sc. 12 (14 klipów: 5+8+4+5+5+4+4+11+5+5+5+4+4+4) | 73 s | ok. 4,93 USD |
-| T−5 (6 klipów: 4+8+8+5+8+11) | 44 s | ok. 2,97 USD |
+| Sc. 12 (14 klipów: 5+8+4+5+5+4+4+11+5+5+5+4+4+4) | 73 s (montaż 53,083 s — aktualizacja ECHO-213, data 2026-12-09) | ok. 4,93 USD |
+| T−5 (6 klipów: 4+8+8+5+8+11) | 44 s (montaż 42,250 s — aktualizacja ECHO-213, data 2026-12-09) | ok. 2,97 USD |
 | **Razem** | **117 s** | **ok. 7,90 USD** |
 | Wariant T5-D5 = B (bez UJ14-05) | 109 s | ok. 7,36 USD |
 

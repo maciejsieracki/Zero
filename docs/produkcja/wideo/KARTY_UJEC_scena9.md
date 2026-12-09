@@ -62,6 +62,8 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z ni
 
 **8. Okna mowy wg pomiaru plików** (`media/elevenlabs_nowe/E01/`; ffprobe + szczyt w ramkach 10 ms, mowa = co najmniej 3 ramki powyżej −35 dBFS, metoda `AUDYT_czasow_dialogow_E01.md`; kontrolnie `silencedetect −35 dB, d = 0,2 s` — brak pauz > 0,2 s wewnątrz mowy żadnej kwestii). Początek mowy z progu −35 dBFS, koniec — późniejszy z progów −35 i −40 dBFS (zasada późniejszych końców; N7 r3: koniec przy −40 dB późniejszy w 002, 003, 005_v2, 006, 007, 008_v2, 001; równy w 004 i 009). Start okna jak w sek. 4 (otwarcie ust 1,50 s, w UJ16-08 4,50 s); koniec = start + zmierzona mowa; „plik wchodzi” = start okna − początek mowy w pliku [ECHO-153, ECHO-180]. Okna zastępują sek. 4; czasy akcji po końcu mowy w sek. 4 przesuwają się o tę samą różnicę (akcja bez zmian). `media/audio_scen/E01/` nie ma jeszcze stemu sceny 12 — po zmontowaniu audio okna mierzy się ponownie ze stemu mowy [ECHO-213].
 
+> **Aktualizacja ECHO-213, data 2026-12-09:** kolumna „Okno po poprawce” jest nieaktualna — obowiązuje **A0.4** (okna z zaakceptowanej ścieżki `E01_SCENA12_dialog_os_v1.json`). UJ16-11: było `E01-S09-009.mp3` (STT „Jest.”) → jest `E01-S09-009_v2.mp3` („Jedz.”). Tabela zostaje jako ślad.
+
 | Ujęcie | Kwestia (plik) | Mowa w pliku [s] | Okno w sek. 4 [s klipu] | **Okno po poprawce** | Plik wchodzi w [s] | Uwagi |
 |---|---|---|---|---|---|---|
 | UJ16-02 | E01-S09-001 | 0,12–3,49 (3,37) | 1,50–5,13 | **1,50–4,87** | 1,38 | |
@@ -103,6 +105,30 @@ Brakujących nagrań w sc. 12 nie ma (9/9); `E01-S09-005_v2` i `E01-S09-008_v2` 
 | 14 | UJ16-14 | ZALEŻNE OD S12-D1, S12-D2, D-T7-7 | `E01_SC12_UJ16-14_start_DOMYSLNY.png` |
 
 **11. Ślad roboczy:** z nagłówka karty usunięto ścieżkę do plansz w katalogu tymczasowym (uwaga N4 z `docs/produkcja/grafika/OCENA_PRZYGOTOWANIE_sc9_T7_r1.md`).
+
+### A0.4 Okna ust i montaż wg zaakceptowanej ścieżki sceny 12 (aktualizacja ECHO-213, data 2026-12-09)
+
+Źródło: `media/audio_scen/E01/E01_SCENA12_dialog_os_v1.json` (oś montażu ścieżki `E01_SCENA12_dialog_v1.flac`, ffprobe 53,083 s; Final Control PASS, `docs/produkcja/audio/FC_AUDIO_sc11_sc12_T5.md`). Okno = mowa z JSON (`mowa_od_s`–`mowa_do_s`, sekundy ścieżki) przeliczona na sekundy klipu: okno = mowa − `start_s` ujęcia + `in_s`. Okna zastępują okna z A0.3 i z sek. 4 (tamte zostają jako ślad). „Montaż in–out” = fragment wygenerowanego klipu, który wchodzi do montażu.
+
+| Ujęcie | Kwestia (plik w ścieżce) | Okno ust — było [s klipu] | **Okno ust — jest (JSON)** [s klipu] | Montaż in–out [s klipu] | W montażu [s] | Generować [s] |
+|---|---|---|---|---|---|---|
+| UJ16-01 | — (bez mowy) | — | — | 0,000–5,000 | 5,000 | 5 |
+| UJ16-02 | E01-S09-001 (`E01-S09-001.mp3`) | 1,50–4,87 | **1,50–4,85** | 0,000–8,000 | 8,000 | 8 |
+| UJ16-03 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
+| UJ16-04 | E01-S09-002 (`E01-S09-002.mp3`) | 1,50–2,09 | **1,50–2,21** | 0,000–2,542 | 2,542 | 5 |
+| UJ16-05 | E01-S09-003 (`E01-S09-003.mp3`) | 1,50–2,15 | **1,50–2,23** | 1,042–2,542 | 1,500 | 5 |
+| UJ16-06 | E01-S09-004 (`E01-S09-004.mp3`) | 1,50–2,69 | **1,50–2,69** | 1,042–3,000 | 1,958 | 4 |
+| UJ16-07 | E01-S09-005 (`E01-S09-005_v2.mp3`) | 1,50–2,60 | **1,50–2,61** | 1,042–4,000 | 2,958 | 4 |
+| UJ16-08 | E01-S09-006 (`E01-S09-006.mp3`) | 4,50–8,10 | **4,50–8,11** | 0,000–8,417 | 8,417 | 11 |
+| UJ16-09 | E01-S09-007 (`E01-S09-007.mp3`) | 1,50–2,16 | **1,50–2,15** | 1,042–2,458 | 1,417 | 5 |
+| UJ16-10 | E01-S09-008 (`E01-S09-008_v2.mp3`) | 1,50–2,39 | **1,50–2,04** | 1,042–2,375 | 1,333 | 5 |
+| UJ16-11 | E01-S09-009 (`E01-S09-009_v2.mp3`) | 1,50–2,22 (stary plik `E01-S09-009.mp3`) | **1,50–2,13** | 1,042–5,000 | 3,958 | 5 |
+| UJ16-12 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
+| UJ16-13 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
+| UJ16-14 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
+| **Razem** | | | | | **53,083** (suma 53,083) | **73** |
+
+Długość montażu: było — 57,1 s (sek. 6, plik dopasowania) → jest **53,083 s** (≈ 53,1 s) = długość `E01_SCENA12_dialog_v1.flac`; generowanie bez zmian **73 s**. UJ16-03, -12, -13, -14 wchodzą do montażu w całości po **4 s** (było 3,0 s; ECHO-176). Wycięcia w plikach (z JSON): S09-003 fragment 0,38–1,44 s pliku (wdech wycięty), S09-008_v2 fragment 0,32–1,12 s (początek 0,08–0,27 s wycięty). Do odsłuchu właściciela: S09-005_v2, S09-008_v2, S09-009_v2. Pary ≤ 1 s wg JSON: S09-002→003→004→005, 006→007→008→009; bez skracania UJ16-03 i akcja UJ16-08 0–4,5 s.
 
 ## 0. Co zmieniam względem planu UJ16 (i dlaczego — z rejestru błędów)
 
@@ -214,6 +240,7 @@ zakaz muzyki i logo. Głos prezentera, ambient i efekty — tylko w montażu (ni
   telefonu (ani razu nie patrzy w lewo); 5,2–5,6 milknie, mały przełyk; 5,6–8,0 dalej patrzy w telefon, kciuk prawej dłoni
   przesuwa się raz po ekranie (ok. 6,5), usta zamknięte.
 - **Okno ust:** Karolina 1,50–5,13 (E01-S09-001, mowa 3,63 s).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–4,87 → jest **1,50–4,85** (`E01-S09-001.mp3`; montaż klipu 0,000–8,000 s; A0.4).
 - **Koniec:** jak start; telefon w obu dłoniach.
 - **NIGDY:** nie patrzy na Martę; nikt drugi w kadrze; tekst na ekranie telefonu nieczytelny; nie płacze.
 
@@ -236,6 +263,7 @@ zakaz muzyki i logo. Głos prezentera, ambient i efekty — tylko w montażu (ni
   przy unoszeniu — ruch skończony przed oknem; 1,50–2,41 **mówi „Mamo.”** płasko, nie pytająco, brwi minimalnie w górę;
   2,5–5,0 czeka: usta lekko zaciśnięte, wzrok trzyma Martę, oddech wstrzymany ok. 1 s.
 - **Okno ust:** Karolina 1,50–2,41 (E01-S09-002, mowa 0,91 s; „one short word, mouth moves only about 0.9 s”).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,09 → jest **1,50–2,21** (`E01-S09-002.mp3`; montaż klipu 0,000–2,542 s; A0.4).
 - **Koniec:** głowa uniesiona, patrzy w lewo.
 - **NIGDY:** nie mówi nic więcej; nie odwraca wzroku od matki po kwestii.
 
@@ -247,6 +275,7 @@ zakaz muzyki i logo. Głos prezentera, ambient i efekty — tylko w montażu (ni
   — ruch skończony przed oknem; 1,50–2,69 **mówi „Słyszę.”** miękko, bez dramatu, brwi bez ruchu; 2,7–5,0 patrzy na córkę,
   usta zamknięte, wdech nosem.
 - **Okno ust:** Marta 1,50–2,69 (E01-S09-003, mowa 1,19 s; „one short word, mouth moves only about 1.2 s”).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,15 → jest **1,50–2,23** (`E01-S09-003.mp3`; montaż klipu 1,042–2,542 s; A0.4).
 - **Koniec:** patrzy w prawo.
 - **NIGDY:** nie uśmiecha się, nie dodaje słów; nikt w kadrze poza nią.
 
@@ -258,6 +287,7 @@ zakaz muzyki i logo. Głos prezentera, ambient i efekty — tylko w montażu (ni
   zdanie się URYWA; 2,81–3,4 usta zostają lekko otwarte, oddech wstrzymany; 3,4–4,0 usta zamykają się, wzrok nie schodzi z
   matki; bez łez.
 - **Okno ust:** Karolina 1,50–2,81 (E01-S09-004, mowa 1,31 s).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,69 → jest **1,50–2,69** (`E01-S09-004.mp3`; montaż klipu 1,042–3,000 s; A0.4).
 - **Koniec:** patrzy w lewo, usta zamknięte.
 - **NIGDY:** nie kończy zdania (po 2,81 s usta się nie ruszają); nie płacze.
 
@@ -271,6 +301,7 @@ zakaz muzyki i logo. Głos prezentera, ambient i efekty — tylko w montażu (ni
   z historii właściciela zawiera kilka kwestii (`wiele_kwestii: true`), mowa netto wg JSON 2,68 s (0,18–2,86 s pliku) — dużo
   jak na trzy słowa. Jeśli po wycięciu sama kwestia trwa ~2,7 s: okno 1,50–4,18 i klip 5 s (+0,07 USD); jeśli ~1,5 s —
   zostaje 1,50–3,00 / 4 s. Decyzja właściciela.
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,60 → jest **1,50–2,61** (`E01-S09-005_v2.mp3`; montaż klipu 1,042–4,000 s; A0.4).
 - **Koniec:** patrzy w prawo.
 - **NIGDY:** nie odwraca wzroku; nie kiwa uspokajająco głową; nie uśmiecha się.
 
@@ -284,6 +315,7 @@ zakaz muzyki i logo. Głos prezentera, ambient i efekty — tylko w montażu (ni
   otwarte; 8,4–9,0 oddech wstrzymany; 9,0–11,0 cichy wydech, oczy nieruchome na ekranie, usta zamknięte, ramiona
   odrobinę podniesione.
 - **Okno ust:** Karolina 4,50–8,37 (E01-S09-006, mowa 3,87 s; pauza po „zdrowy” i miejsce urwania — z odsłuchu, sek. 5).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 4,50–8,10 → jest **4,50–8,11** (`E01-S09-006.mp3`; montaż klipu 0,000–8,417 s; A0.4).
 - **Koniec:** patrzy w telefon, kciuk nad ekranem.
 - **NIGDY:** nie patrzy na Martę; żadnego gestu wskazującego, kim jest „on” (RZ-04); na ekranie brak czytelnych liter i
   twarzy; nie płacze.
@@ -295,6 +327,7 @@ zakaz muzyki i logo. Głos prezentera, ambient i efekty — tylko w montażu (ni
 - **Sekunda po sekundzie:** 0–1,3 patrzy, wdech; 1,50–2,41 **mówi „Karolina.”** spokojnie, definitywnie, nie pytająco, wzrok
   pewny; 2,5–5,0 czeka, usta zamknięte i minimalnie zaciśnięte, oddech równy, dłonie nieruchome.
 - **Okno ust:** Marta 1,50–2,41 (E01-S09-007, mowa 0,91 s; „one word, mouth moves only about 0.9 s”).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,16 → jest **1,50–2,15** (`E01-S09-007.mp3`; montaż klipu 1,042–2,458 s; A0.4).
 - **Koniec:** patrzy w prawo, dłonie na kolanach.
 - **NIGDY:** nie podnosi głosu, nie wstaje, nie sięga ręką w stronę córki.
 
@@ -305,6 +338,7 @@ zakaz muzyki i logo. Głos prezentera, ambient i efekty — tylko w montażu (ni
 - **Sekunda po sekundzie:** 0–0,4 patrzy w dół; 0,4–1,2 unosi wzrok i głowę w LEWO na matkę; 1,50–2,22 **mówi „Co?”** prawie
   bez dźwięku, brwi o ułamek w górę; 2,3–5,0 czeka, wzrok na matce, krótki oddech, usta zamknięte.
 - **Okno ust:** Karolina 1,50–2,22 (E01-S09-008, mowa 0,72 s; „one tiny word, mouth moves only about 0.7 s”).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,39 → jest **1,50–2,04** (`E01-S09-008_v2.mp3`; montaż klipu 1,042–2,375 s; A0.4).
 - **Koniec:** patrzy w lewo.
 - **NIGDY:** nie mówi więcej; nie odkłada telefonu w kadrze.
 
@@ -315,6 +349,7 @@ zakaz muzyki i logo. Głos prezentera, ambient i efekty — tylko w montażu (ni
   podbródka w tę stronę — skończony przed oknem; 1,50–2,41 **mówi „Jedz.”** krótko, cicho, stanowczo, wzrok na talerzu;
   2,5–5,0 trzyma wzrok na talerzu, odrobina zmiękczenia wokół oczu, usta zamknięte.
 - **Okno ust:** Marta 1,50–2,41 (E01-S09-009, mowa 0,91 s; „one short word, mouth moves only about 0.9 s”).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,22 (stary plik `E01-S09-009.mp3`) → jest **1,50–2,13** (`E01-S09-009_v2.mp3`; montaż klipu 1,042–5,000 s; A0.4).
 - **Koniec:** patrzy w prawo-w dół.
 - **NIGDY:** nie wskazuje palcem; nie pochyla się do stolika.
 
@@ -383,22 +418,24 @@ rozwiązanie: jeden widok + pkt 1–4); brak referencji rekwizytów (telefon, ta
 
 | Ujęcie | Generować (s) | W montażu (s) | Koszt (USD) |
 |---|---|---|---|
-| UJ16-01 | 5 | 5,0 | 0,34 |
-| UJ16-02 | 8 | 7,0 | 0,54 |
-| UJ16-03 | 4 | 3,0 | 0,27 |
-| UJ16-04 | 5 | 3,4 | 0,34 |
-| UJ16-05 | 5 | 3,7 | 0,34 |
-| UJ16-06 | 4 | 3,0 | 0,27 |
-| UJ16-07 | 4 (5, jeśli okno 1,50–4,18 po odsłuchu) | 3,0 | 0,27 (0,34) |
-| UJ16-08 | 11 | 10,0 | 0,74 |
-| UJ16-09 | 5 | 3,4 | 0,34 |
-| UJ16-10 | 5 | 3,2 | 0,34 |
-| UJ16-11 | 5 | 3,4 | 0,34 |
-| UJ16-12 | 4 | 3,0 | 0,27 |
-| UJ16-13 | 4 | 3,0 | 0,27 |
-| UJ16-14 | 4 | 3,0 | 0,27 |
-| **Razem wideo** | **73 s** | **57,1 s** | **ok. 4,93 USD** (73 × 0,0675; suma zaokrągleń 4,94) |
+| UJ16-01 | 5 | 5,0 → **5,00** | 0,34 |
+| UJ16-02 | 8 | 7,0 → **8,00** | 0,54 |
+| UJ16-03 | 4 | 3,0 → **4,00** | 0,27 |
+| UJ16-04 | 5 | 3,4 → **2,54** | 0,34 |
+| UJ16-05 | 5 | 3,7 → **1,50** | 0,34 |
+| UJ16-06 | 4 | 3,0 → **1,96** | 0,27 |
+| UJ16-07 | 4 (5, jeśli okno 1,50–4,18 po odsłuchu) | 3,0 → **2,96** | 0,27 (0,34) |
+| UJ16-08 | 11 | 10,0 → **8,42** | 0,74 |
+| UJ16-09 | 5 | 3,4 → **1,42** | 0,34 |
+| UJ16-10 | 5 | 3,2 → **1,33** | 0,34 |
+| UJ16-11 | 5 | 3,4 → **3,96** | 0,34 |
+| UJ16-12 | 4 | 3,0 → **4,00** | 0,27 |
+| UJ16-13 | 4 | 3,0 → **4,00** | 0,27 |
+| UJ16-14 | 4 | 3,0 → **4,00** | 0,27 |
+| **Razem wideo** | **73 s** | **57,1 s → 53,083 s** | **ok. 4,93 USD** (73 × 0,0675; suma zaokrągleń 4,94) |
 | Obrazy przygotowawcze (sek. 5, pkt 1–3) | 3 obrazy | — | ok. 0,12 USD |
+
+**Aktualizacja ECHO-213, data 2026-12-09:** kolumna „W montażu” — było (plik dopasowania) → jest (zaakceptowana ścieżka `E01_SCENA12_dialog_os_v1.json`, in–out w A0.4); razem 53,083 s = długość `E01_SCENA12_dialog_v1.flac`. Generowanie i koszt bez zmian.
 
 Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne polecenie z kwotą.
 

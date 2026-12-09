@@ -235,7 +235,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, user interface, spe
 | Plan / kamera | pełny kadr kamerki wideorozmowy, od piersi, en face (kamera statyczna) |
 | Liczba osób na klatce startowej | 1 (lekarz) |
 | Czy mówi w tym ujęciu | tak — lekarz |
-| Okno ust w klipie | 1,50–8,41 (A0.3 pkt 7); na klatce usta zamknięte |
+| Okno ust w klipie | 1,50–8,45 (aktualizacja ECHO-213, data 2026-12-09: było 1,50–8,41 wg A0.3 pkt 7 → jest wg karty A0.4); na klatce usta zamknięte |
 | Ciągłość | okulary na nosie; dłonie poza kadrem; patrzy w obiektyw (konwencja kamerki — jedyny wyjątek od zasady „nikt nie patrzy w kamerę”) |
 | Dołącz | `media/referencje/postacie/LEKARZ_BERLIN_45_glowny.jpg`; `media/referencje/postacie/LEKARZ_BERLIN_45_3_4_lewo.jpg` |
 | Plik wyniku | `E01_SC11_UJ12-02_start_DOMYSLNY.png` |
@@ -259,7 +259,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, user interface, spe
 | Plan / kamera | zbliżenie od piersi, 3/4, przez stół z zachodu (kamera statyczna) |
 | Liczba osób na klatce startowej | 1 (Aga); korytarz pusty |
 | Czy mówi w tym ujęciu | tak — Aga |
-| Okno ust w klipie | 1,50–2,55 (A0.3 pkt 7); na klatce usta zamknięte |
+| Okno ust w klipie | 1,50–2,64 (aktualizacja ECHO-213, data 2026-12-09: było 1,50–2,55 wg A0.3 pkt 7 → jest wg karty A0.4); na klatce usta zamknięte |
 | Ciągłość | ekrany WŁĄCZONE (zimny blask od lewej kadru); dłonie złożone na stole poza kadrem; za nią szyba i rozmyty jasny korytarz |
 | Dołącz | `media/referencje/postacie/AGA_dzis34_3_4_lewo.jpg`; `media/referencje/postacie/AGA_dzis34_glowny.jpg`; wynik bloku BZ3 (Twój obraz; wygląd korytarza); `media/referencje/miejsca/M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny.jpg` |
 | Plik wyniku | `E01_SC11_UJ12-03_start_DOMYSLNY.png` |
@@ -283,7 +283,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, user interface, spe
 | Plan / kamera | zbliżenie od ramion (ciaśniej niż blok 2 — wymóg karty) (kamera statyczna) |
 | Liczba osób na klatce startowej | 1 (lekarz) |
 | Czy mówi w tym ujęciu | tak — lekarz |
-| Okno ust w klipie | 1,50–13,80 (A0.3 pkt 7); na klatce usta zamknięte |
+| Okno ust w klipie | 1,50–13,92 (aktualizacja ECHO-213, data 2026-12-09: było 1,50–13,80 wg A0.3 pkt 7 → jest wg karty A0.4); na klatce usta zamknięte |
 | Ciągłość | ta sama twarz, okulary, tło i światło co blok 2; tylko ciaśniejszy kadr |
 | Dołącz | wynik bloku 2 (Twój obraz); `media/referencje/postacie/LEKARZ_BERLIN_45_glowny.jpg` |
 | Plik wyniku | `E01_SC11_UJ12-04-05_start_DOMYSLNY.png` |
@@ -331,7 +331,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, user interface, spe
 | Plan / kamera | zbliżenie twarzy (od podbródka do czoła) (kamera statyczna) |
 | Liczba osób na klatce startowej | 1 (Aga) |
 | Czy mówi w tym ujęciu | tak — Aga (prawie szeptem) |
-| Okno ust w klipie | 1,50–2,89 (A0.3 pkt 7); na klatce usta zamknięte |
+| Okno ust w klipie | 1,50–3,03 (aktualizacja ECHO-213, data 2026-12-09: było 1,50–2,89 wg A0.3 pkt 7 → jest wg karty A0.4); na klatce usta zamknięte |
 | Ciągłość | kierunek i światło jak blok 3; ekrany włączone |
 | Dołącz | wynik bloku 3 (Twój obraz); `media/referencje/postacie/AGA_dzis34_3_4_lewo.jpg` |
 | Plik wyniku | `E01_SC11_UJ12-07_start_DOMYSLNY.png` |
@@ -355,7 +355,7 @@ text, letters, numbers, logo, watermark, caption, subtitles, user interface, spe
 | Plan / kamera | jak blok 2 (od piersi; szerszy niż blok 4) (kamera statyczna) |
 | Liczba osób na klatce startowej | 1 (lekarz) |
 | Czy mówi w tym ujęciu | tak — lekarz |
-| Okno ust w klipie | 1,50–6,91 (A0.3 pkt 7); na klatce usta zamknięte |
+| Okno ust w klipie | 1,50–6,92 (aktualizacja ECHO-213, data 2026-12-09: było 1,50–6,91 wg A0.3 pkt 7 → jest wg karty A0.4); na klatce usta zamknięte |
 | Ciągłość | karta: „ta sama pierwsza klatka” co UJ12-02 — to JEDYNY blok, w którym kopia kadru innego ujęcia jest zamierzona |
 | Dołącz | wynik bloku 2 (Twój obraz) |
 | Plik wyniku | `E01_SC11_UJ12-08_start_DOMYSLNY.png` |

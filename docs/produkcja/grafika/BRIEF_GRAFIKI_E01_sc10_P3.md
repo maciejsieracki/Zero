@@ -376,7 +376,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Vera przy stole, Aga przy otwartej lodówce |
 | Liczba osób na klatce startowej | 2 |
 | Emocja | zmęczona codzienność |
-| Czy mówi w tym ujęciu | tak — Aga 1,00–4,74 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Aga 1,00–4,71 (aktualizacja ECHO-213, data 2026-12-09; było 1,00–4,74) (start: usta zamknięte) |
 | Ciągłość | plecak na podłodze przy przejściu; lodówka otwarta |
 | Dołącz (obrazy z repo) | wynik bloku K1 `E01_SC10_BAZA_kuchnia_wieczor_E.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_prawo.jpg` |
 | Plik wyniku | `E01_SC10_UJ11-06_start.png` |
@@ -486,7 +486,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Aga patrzy w lewo na matkę |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | uważna troska |
-| Czy mówi w tym ujęciu | tak — Aga 1,00–1,99 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Aga 1,00–1,93 (aktualizacja ECHO-213, data 2026-12-09; było 1,00–1,99) (start: usta zamknięte) |
 | Ciągłość | siedzi przy stole |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg`; `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_widok_S.jpg`; wynik bloku K1 `E01_SC10_BAZA_kuchnia_wieczor_E.png` |
 | Plik wyniku | `E01_SC10_UJ11-09_start.png` |
@@ -511,7 +511,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Vera, na starcie wzrok w kubku |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | zamknięta |
-| Czy mówi w tym ujęciu | tak — Vera 1,00–1,49 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Vera 1,00–1,45 (aktualizacja ECHO-213, data 2026-12-09; było 1,00–1,49) (start: usta zamknięte) |
 | Ciągłość | obie dłonie na kubku |
 | Dołącz (obrazy z repo) | wynik bloku K2 `E01_SC10_BAZA_kuchnia_wieczor_N.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` |
 | Plik wyniku | `E01_SC10_UJ11-10_start.png` |
@@ -586,7 +586,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Aga, łyżka w dłoni, patrzy w lewo |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | troska |
-| Czy mówi w tym ujęciu | tak — Aga 1,00–1,51 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Aga 1,00–1,48 (aktualizacja ECHO-213, data 2026-12-09; było 1,00–1,51) (start: usta zamknięte) |
 | Ciągłość | talerz pełny; łyżka w PRAWEJ ręce, nieruchoma |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg`; `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_widok_S.jpg`; wynik bloku K1 `E01_SC10_BAZA_kuchnia_wieczor_E.png` |
 | Plik wyniku | `E01_SC10_UJ11-13_start.png` |
@@ -611,7 +611,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Vera, wzrok w dół, nie podnosi głowy |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | spokojnie, definitywnie |
-| Czy mówi w tym ujęciu | tak — Vera 1,00–2,74 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Vera 1,00–2,72 (aktualizacja ECHO-213, data 2026-12-09; było 1,00–2,74) (start: usta zamknięte) |
 | Ciągłość | — |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg`; wynik bloku K2 `E01_SC10_BAZA_kuchnia_wieczor_N.png` |
 | Plik wyniku | `E01_SC10_UJ11-14_start.png` |
@@ -686,7 +686,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Vera siedzi, patrzy w prawo na plecy Marka |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | bez dramatyzmu, bez łez |
-| Czy mówi w tym ujęciu | tak — Vera 1,00–1,99 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Vera 1,00–1,96 (aktualizacja ECHO-213, data 2026-12-09; było 1,00–1,99) (start: usta zamknięte) |
 | Ciągłość | — |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg`; `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_widok_S.jpg`; wynik bloku K3 `E01_SC10_BAZA_kuchnia_noc_W.png` |
 | Plik wyniku | `E01_SC10_UJ11-17_start.png` |
@@ -736,7 +736,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Vera siedzi, dłonie na blacie, patrzy w prawo |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | spokojnie, stanowczo |
-| Czy mówi w tym ujęciu | tak — Vera 1,00–4,52 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Vera 1,00–4,51 (aktualizacja ECHO-213, data 2026-12-09; było 1,00–4,52) (start: usta zamknięte) |
 | Ciągłość | dłonie nieruchome na pustym stole |
 | Dołącz (obrazy z repo) | wynik bloku K3 `E01_SC10_BAZA_kuchnia_noc_W.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` |
 | Plik wyniku | `E01_SC10_UJ11-19_start.png` |
@@ -786,7 +786,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Marek oparty plecami o zlew, patrzy w lewo |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | bezradny, uczciwy |
-| Czy mówi w tym ujęciu | tak — Marek 2,50–4,49 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Marek 2,50–3,10 (aktualizacja ECHO-213, data 2026-12-09; było 2,50–4,49) (start: usta zamknięte) |
 | Ciągłość | — |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_3_4_lewo.jpg`; wynik bloku K3 `E01_SC10_BAZA_kuchnia_noc_W.png` |
 | Plik wyniku | `E01_SC10_UJ11-21_start.png` |
@@ -986,7 +986,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Aga w progu, patrzy w lewo |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | zraniona, stwierdzenie |
-| Czy mówi w tym ujęciu | tak — Aga 1,00–2,33 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Aga 1,00–2,34 (aktualizacja ECHO-213, data 2026-12-09; było 1,00–2,33) (start: usta zamknięte) |
 | Ciągłość | — |
 | Dołącz (obrazy z repo) | wynik bloku BV3 `E01_SC10_BAZA_gabinet_Very_drzwi.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` |
 | Plik wyniku | `E01_SC10_UJ11-29_start.png` |
@@ -1196,7 +1196,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Vera stoi, patrzy w prawo w dół |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | łagodnie powstrzymuje |
-| Czy mówi w tym ujęciu | tak — Vera 1,00–1,51 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Vera 1,00–1,50 (aktualizacja ECHO-213, data 2026-12-09; było 1,00–1,51) (start: usta zamknięte) |
 | Ciągłość | — |
 | Dołącz (obrazy z repo) | wynik bloku BV2 `E01_SC10_BAZA_gabinet_Very_w_trakcie.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` |
 | Plik wyniku | `E01_SC10_UJ11-37_start.png` |
@@ -1321,7 +1321,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Kto w kadrze i co robi | Vera patrzy w prawo na córkę, potem odwraca się do pudła |
 | Liczba osób na klatce startowej | 1 |
 | Emocja | wymijająco |
-| Czy mówi w tym ujęciu | tak — Vera 3,00–4,65 (start: usta zamknięte) |
+| Czy mówi w tym ujęciu | tak — Vera 3,00–4,62 (aktualizacja ECHO-213, data 2026-12-09; było 3,00–4,65) (start: usta zamknięte) |
 | Ciągłość | — |
 | Dołącz (obrazy z repo) | `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` |
 | Plik wyniku | `E01_SC10_UJ11-42_start.png` |

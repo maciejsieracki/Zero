@@ -73,6 +73,8 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się z ni
 
 **8. Okna mowy wg pomiaru pliku** — obowiązuje `media/elevenlabs_nowe/E01/E01-W05-001_v2.mp3` (11,39 s; tekst zgodny ze scenariuszem „…jest bardzo wysoka.”, STT 20/20, raport `docs/produkcja/audio/NAGRANIE_W05-001.md`); stary `E01-W05-001.mp3` zostaje w repo, nie jest używany [ECHO-111 7A]. Pomiar własny: ffprobe + szczyt w ramkach 10 ms (mowa = co najmniej 3 ramki powyżej progu) przy −35 i −40 dBFS oraz `silencedetect` −35 i −40 dB, d = 0,2 s; przyjęte późniejsze końce fragmentów mowy [ECHO-153, ECHO-180]. Mowa w pliku 0,05–11,18 s (−35 dB: 0,06–11,02/11,09; −40 dB: 0,05–11,18). Pauzy: koniec zdania 1 **5,50–5,80** (−35 dB: 5,27/5,28–5,80; −40 dB: 5,50/5,58–5,80) — tu cięcie UJ14-02 → UJ14-03 (T5-D1 wariant B); 8,32–8,65 (po „igrek”); 10,23–10,59 (po „przyczynowego”); w zdaniu 1 brak pauz ≥ 0,2 s (myślniki krótsze — tylko z odsłuchu). `media/audio_scen/E01/` nie ma stemu tej wstawki — po montażu audio pomiar ze stemu [ECHO-213].
 
+> **Aktualizacja ECHO-213, data 2026-12-09:** obowiązuje **A0.4** (okna i montaż z zaakceptowanej ścieżki `E01_T5_dialog_os_v2.json`). Tabela zostaje jako ślad.
+
 | Ujęcie | Fragment pliku `_v2` [s] | Okno w sek. 4 (stare nagranie, wariant B) | **Okno po pomiarze `_v2`** | Plik wchodzi | Zamknięte usta wewnątrz okna [s klipu] |
 |---|---|---|---|---|---|
 | UJ14-02 | 0,05–5,50 (5,45) | 1,50–7,28 | **1,50–6,95** | plik 0,00 s w 1,45 s klipu | — |
@@ -103,6 +105,24 @@ Długości klipów bez zmian (UJ14-02: 8 s, zapas po mowie 1,05 s; UJ14-03: 8 s,
 | 20 | UJ14-06/07 | ZALEŻNE OD T5-D4, D-T7-7 | `E01_T05_UJ14-06-07_start_DOMYSLNY.png` |
 
 **11. Ślad roboczy:** z nagłówka karty usunięto ścieżki do plansz w katalogu tymczasowym (uwaga N4 z `docs/produkcja/grafika/OCENA_PRZYGOTOWANIE_sc9_T7_r1.md`).
+
+### A0.4 Okna ust i montaż wg zaakceptowanej ścieżki wstawki T−5 (aktualizacja ECHO-213, data 2026-12-09)
+
+Źródło: `media/audio_scen/E01/E01_T5_dialog_os_v2.json` (oś montażu ścieżki `E01_T5_dialog_v2.flac`, ffprobe 42,250 s; Final Control PASS, `docs/produkcja/audio/FC_AUDIO_sc11_sc12_T5.md`). Okno = mowa z JSON (`mowa_od_s`–`mowa_do_s`, sekundy ścieżki) przeliczona na sekundy klipu: okno = mowa − `start_s` ujęcia + `in_s`. Okna zastępują okna z A0.3 i z sek. 4 (tamte zostają jako ślad). „Montaż in–out” = fragment wygenerowanego klipu, który wchodzi do montażu.
+
+| Ujęcie | Kwestia (plik w ścieżce) | Okno ust — było [s klipu] | **Okno ust — jest (JSON)** [s klipu] | Montaż in–out [s klipu] | W montażu [s] | Generować [s] |
+|---|---|---|---|---|---|---|
+| UJ14-01 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
+| UJ14-02 | E01-W05-001 (`E01-W05-001_v2.mp3`) | 1,50–6,95 | **1,50–7,21** | 0,000–7,208 | 7,208 | 8 |
+| UJ14-03 | E01-W05-001 (`E01-W05-001_v2.mp3`) | 1,00–6,38 | **1,00–6,38** | 0,958–8,000 | 7,042 | 8 |
+| UJ14-04 | — (bez mowy) | — | — | 0,000–5,000 | 5,000 | 5 |
+| UJ14-05 | — (bez mowy) | — | — | 0,000–8,000 | 8,000 | 8 |
+| UJ14-06/07 | — (bez mowy) | — | — | 0,000–11,000 | 11,000 | 11 |
+| **Razem** | | | | | **42,250** (suma 42,250) | **44** |
+
+Jak liczone T−5: JSON ma jedną kwestię `E01-W05-001_v2.mp3` ciągłą przez cięcie (mowa 5,50–16,63 s ścieżki, okno względem UJ14-02 1,50–12,63). Część w UJ14-02: 5,50 − 4,000 + 0,000 = 1,50 do końca klipu w montażu 7,208 → **1,50–7,21**; w tym 6,95–7,21 to pauza zdaniowa nagrania (plik 5,50–5,80 s, A0.3 pkt 8; plik zaczyna się w 5,45 s ścieżki) — usta mogą się zamknąć od 6,95. Część w UJ14-03: początek mowy = plik 5,80 s → 5,45 + 5,80 − 11,208 + 0,958 = 1,00; koniec 16,63 − 11,208 + 0,958 = 6,38 → **1,00–6,38** (in klipu 0,958, cięcie w pauzie).
+
+Długość montażu: było — 44 s (sek. 6, „Karta”) / „ok. 45–47 s” → jest **42,250 s** = długość `E01_T5_dialog_v2.flac`; generowanie bez zmian **44 s**. UJ14-02 w montażu było 0–8 → jest 0–7,208; UJ14-03 było 0–8 → jest 0,958–8,000; pozostałe 1:1. Uwaga: oś audio trzyma UJ14-01 w całości (4,0 s), a A0.2 mówi „w montażu ≤ ok. 3 s” (ECHO-195) — rozbieżność do decyzji przy montażu obrazu (skrócenie UJ14-01 przesunie całą oś o tę samą wartość, okna w klipach się nie zmienią).
 
 ## 0. Co zmieniam względem planu UJ14 (i dlaczego — z rejestru błędów)
 
@@ -226,6 +246,7 @@ door stays closed”.
   — klip kończyłby się na pierwszej sylabie drugiego zdania.
 - **Okno ust (wariant B, zalecany, D1):** 1.50–7.28 (= plik 0,00–5,78: K01a+K01b+K01c, mowa 5,78 s); 7,28–8,00 usta
   zamknięte. Cięcie do UJ14-03 w pauzie zdaniowej (plik 5,78–6,35 s; plan 3C: „CUT w pauzie po stuprocentowej”).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–6,95 → jest **1,50–7,21** (`E01-W05-001_v2.mp3`; montaż klipu 0,000–7,208 s; A0.4).
 - **Dźwięk:** głos (Audio 1), tło jak UJ14-01; brak SFX; wydech nosem po „stuprocentowej” jest w nagraniu (nie dokładać).
 - **Koniec:** siedzi centralnie, patrzy w obiektyw, dłonie na blacie (A: usta w ruchu; B: usta zamknięte).
 - **NIGDY:** nie gestykuluje, nie dotyka twarzy ani włosów, nie kiwa głową; nikt drugi w kadrze; brak paska i napisów.
@@ -245,6 +266,7 @@ door stays closed”.
   start w środku słowa „Wirus”); pauzy przesunięte o -0,15 s względem wariantu B (3,39–3,94 i 5,59–6,01).
 - **Okno ust (wariant B, zalecany, D1):** 1.00–6.71 (= plik 6,35–12,06; mowa 5,71 s; pauzy 3,54–4,09 i 5,74–6,16).
   Granice pauz z pomiaru lokalnego — potwierdzić odsłuchem (sek. 5, krok 6).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–6,38 → jest **1,00–6,38** (`E01-W05-001_v2.mp3`; montaż klipu 0,958–8,000 s; A0.4).
 - **Dźwięk:** głos (Audio 1, dalszy ciąg tego samego pliku — bez nowego startu linii); po „Pracujemy.” tylko tło studia
   (początek ciszy Z04).
 - **Koniec:** zbliżenie, patrzy w obiektyw, usta zamknięte, twarz nieruchoma.
@@ -343,9 +365,11 @@ Razem obrazy: 5–7 × ok. 0,04 = ok. 0,20–0,28 USD (2–4 obrazy = ok. 0,08�
 | UJ14-04 | 5 | 5 | 0,34 |
 | UJ14-05 | 8 | 8 | 0,54 |
 | UJ14-06/07 | 6 + 5 = 11 | 11 | 0,74 |
-| **Razem wideo** | **50 s (ok. 3,38 USD)** | **44 s** | **ok. 2,97 USD** |
+| **Razem wideo** | **50 s (ok. 3,38 USD)** | **44 s** (w montażu: 44 → **42,25 s**, ECHO-213) | **ok. 2,97 USD** |
 | Wariant D5 = B (UJ14-05 jako grafika montażowa) | | 36 s | ok. 2,43 USD |
 | Obrazy przygotowawcze (sek. 5) | | 5–7 obrazów | ok. 0,20–0,28 USD |
+
+**Długość montażu (aktualizacja ECHO-213, data 2026-12-09):** było — „ok. 45–47 s” (niżej) → jest **42,250 s** wg `E01_T5_dialog_os_v2.json` = długość `E01_T5_dialog_v2.flac` (UJ14-01 4,000; -02 7,208; -03 7,042; -04 5,000; -05 8,000; -06/07 11,000). Generowanie (44 s) i koszt bez zmian; in–out w A0.4.
 
 Wariant A/B okien (D1) nie zmienia długości klipów. Po montażu (wycięte zapasy) wstawka ma ok. 45–47 s (plik dopasowania:
 47,1 s); deklarowane 60 s (Q-01) — bez zmian, nie dopisuję treści.

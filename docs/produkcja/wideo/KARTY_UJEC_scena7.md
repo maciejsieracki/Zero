@@ -72,6 +72,8 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się ró�
 **6. Zakazy w każdym poleceniu obrazu i wideo:** nikt się nie kłania, także przy rozłączeniu i na ekranach (negative: „bowing, head bow”); kiwnięcie Agi w UJ12-09 (0–0,6 s) jest w karcie i jest dozwolone [ECHO-190, B-193, KK-01]. Brak napisów, liter, cyfr, logo, flag i interfejsu wideorozmowy w kadrze (ekrany, laptop, zegar, identyfikator, korytarz, tło lekarza); „T−7” tylko w montażu [K-13; sek. 0 wiersz „T−7”]. 16:9 bez pasów [B-103, K-14]. Słowa zakazane tylko w negative prompt; część pozytywna bez przeczeń (brief sek. 2.4). Lekcje z oceny klatek sc. 7–8 (`OCENA_KLATEK_sc7_sc8_r1.md`): kolor i światło ścian jak na referencji M13 (granat, nie szarość), bez resztek poprzedniej wersji, bez wymyślonych uchwytów i sprzętów, kadr nie ciaśniejszy niż w karcie, bez sobowtórów, bez kopiowania kadru z innego ujęcia (wyjątek z karty: UJ12-08 = ta sama klatka co UJ12-02).
 
 **7. Okna mowy z plików (pomiar 2026-12-09, ffprobe + szczyt w ramkach 10 ms, mowa = ≥ 3 ramki > −35 dBFS, scalenie przerw < 0,2 s; kontrolnie `silencedetect` −35/−40 dB, d = 0,2 s; **koniec mowy = późniejszy z dwóch pomiarów: ramki szczytowe albo początek końcowej ciszy w `silencedetect` −35 dB** — runda 2, ocena r1 U3: dla S07-001 i S07-003 silencedetect daje 6,97 i 12,40 s (−40 dB: 6,98 i 12,42), czyli ciche wybrzmienie ostatniej sylaby, które ramki szczytowe ucinały przy 6,76 i 12,28; usta zamykamy po wybrzmieniu; początek pauzy wewnątrz kwestii = późniejszy z dwóch pomiarów (runda 3, ocena r2 N5: S07-003 9,88 → 10,01 s wg `silencedetect` −35 dB, −40 dB: 10,05; tą samą regułą 1,05 → 1,17, 7,71 → 7,79, S07-001 3,90 → 4,00, S07-005_v2 2,44 → 2,56; pauzy widoczne tylko w ramkach szczytowych — 2,68–2,95, 7,00–7,25, 10,62–10,82 — bez zmian))** [ECHO-180, ECHO-213; B-197, B-199; `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 11”]. Mowa startuje w klipie przy 1,50 s (plik przesunięty o 1,50 − początek mowy). Obowiązuje zamiast okien w sek. 4:
+   > **Aktualizacja ECHO-213, data 2026-12-09:** kolumna „Okno ust w klipie” jest nieaktualna — obowiązuje **A0.4** (okna z zaakceptowanej ścieżki `E01_SCENA11_dialog_os_v2.json`, końce mowy mierzone po wzmocnieniu, odchyłka do +0,14 s). Tabela zostaje jako ślad.
+
    | Ujęcie | Plik (`media/elevenlabs_nowe/E01/`) | ffprobe [s] | Mowa w pliku (netto) | Pauzy ≥ 0,2 s w pliku | **Okno ust w klipie** | Pauzy w klipie | Klip [s] / zapas po mowie | Było w sek. 4 |
    |---|---|---|---|---|---|---|---|---|
    | UJ12-02 | `E01-S07-001.mp3` | 7,31 | 0,06–6,97 (6,91) | 2,68–2,95; 4,00–4,57 (granica zdań) | **1,50–8,41** | 4,12–4,39; 5,44–6,01 | 11 / 2,59 | 1,50–8,48 |
@@ -112,6 +114,28 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się ró�
    S11-D5 i S11-D6 nie dotyczą żadnego bloku obrazu. **TERAZ można generować wszystkie bloki (BZ1–BZ3, 1–12, w tym koniec bloku 9), każdy w wariancie domyślnym z dopiskiem `_DOMYSLNY`**; po decyzji zgodnej z domyślną dopisek się usuwa, po innej blok generuje się ponownie. Kolejność: blok 2 → BZ1 → BZ2 → BZ3 → bloki 1, 3–12 (brief sek. 0).
 
 **10. Liczba ujęć:** 12 klipów (UJ12-01…13, UJ12-04/05 jako jeden); tryb klatek (start + koniec) tylko UJ12-10. Klatki bazowe karty sek. 5: pkt 1 → BZ1, pkt 2 → BZ2, pkt 3 → blok 9, pkt 4 → blok 2 (ta sama klatka dla UJ12-02, -04/05, -08), pkt 5 → BZ3, pkt 6 → blok 3 (klatka startowa UJ12-03 jest bazą dla UJ12-07 i -09).
+
+### A0.4 Okna ust i montaż wg zaakceptowanej ścieżki sceny 11 (aktualizacja ECHO-213, data 2026-12-09)
+
+Źródło: `media/audio_scen/E01/E01_SCENA11_dialog_os_v2.json` (oś montażu ścieżki `E01_SCENA11_dialog_v2.flac`, ffprobe 71,125 s; Final Control PASS, `docs/produkcja/audio/FC_AUDIO_sc11_sc12_T5.md`). Okno = mowa z JSON (`mowa_od_s`–`mowa_do_s`, sekundy ścieżki) przeliczona na sekundy klipu: okno = mowa − `start_s` ujęcia + `in_s`. Okna zastępują okna z A0.3 i z sek. 4 (tamte zostają jako ślad). „Montaż in–out” = fragment wygenerowanego klipu, który wchodzi do montażu.
+
+| Ujęcie | Kwestia (plik w ścieżce) | Okno ust — było [s klipu] | **Okno ust — jest (JSON)** [s klipu] | Montaż in–out [s klipu] | W montażu [s] | Generować [s] |
+|---|---|---|---|---|---|---|
+| UJ12-01 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
+| UJ12-02 | E01-S07-001 (`E01-S07-001.mp3`) | 1,50–8,41 | **1,50–8,45** | 0,000–8,750 | 8,750 | 11 |
+| UJ12-03 | E01-S07-002 (`E01-S07-002_v2.mp3`) | 1,50–2,55 | **1,50–2,64** | 1,042–2,958 | 1,917 | 4 |
+| UJ12-04/05 | E01-S07-003 (`E01-S07-003.mp3`) | 1,50–13,80 | **1,50–13,92** | 1,042–15,000 | 13,958 | 15 |
+| UJ12-06 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
+| UJ12-07 | E01-S07-004 (`E01-S07-004.mp3`) | 1,50–2,89 | **1,50–3,03** | 0,000–3,333 | 3,333 | 5 |
+| UJ12-08 | E01-S07-005 (`E01-S07-005_v2.mp3`) | 1,50–6,91 | **1,50–6,92** | 0,833–10,000 | 9,167 | 10 |
+| UJ12-09 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
+| UJ12-10 | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
+| UJ12-11 | — (bez mowy) | — | — | 0,000–5,000 | 5,000 | 5 |
+| UJ12-12 | — (bez mowy) | — | — | 0,000–5,000 | 5,000 | 5 |
+| UJ12-13 | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
+| **Razem** | | | | | **71,125** (suma 71,125) | **79** |
+
+Długość montażu: było — brak (karta podawała tylko generowanie 79 s) → jest **71,125 s** = długość `E01_SCENA11_dialog_v2.flac`; generowanie bez zmian **79 s**. Pliki kwestii bez zmian względem A0.3 pkt 7 (`E01-S07-002_v2`, `E01-S07-005_v2` — nadal czekają na odsłuch właściciela, S11-D6). Pary ≤ 1 s wg JSON: S07-001→002, 002→003, 004→005; bez skracania UJ12-06 „Cisza na połączeniu”.
 
 ## 0. Co zmieniam względem planu UJ12 (i dlaczego — z rejestru błędów)
 
@@ -231,6 +255,7 @@ closed” (gdy sala w kadrze), zakaz tekstu (identyfikator, zegar, ekrany bez na
   pauza, usta zamknięte; 6,07–8,48 **mówi** „Samo leczenie objawowe nie daje efektów.”; 8,5–11,0 milknie, trzyma wzrok w
   obiektywie, wydech nosem.
 - **Okno ust:** [NIEAKTUALNE — obowiązuje A0.3 pkt 7, ECHO-180] lekarz 1,50–8,48 (E01-S07-001, mowa netto 6,98 s; pauza w pliku 4,00–4,57 → w klipie 5,50–6,07).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–8,41 → jest **1,50–8,45** (`E01-S07-001.mp3`; montaż klipu 0,000–8,750 s; A0.4).
 - **Koniec:** patrzy w obiektyw, usta zamknięte.
 - **NIGDY:** brak ramienia/głowy kogokolwiek na pierwszym planie; brak napisów, nazwisk i paska interfejsu; nie zdejmuje
   okularów; dłonie poza kadrem.
@@ -246,6 +271,7 @@ closed” (gdy sala w kadrze), zakaz tekstu (identyfikator, zegar, ekrany bez na
 - **Okno ust:** [NIEAKTUALNE — obowiązuje A0.3 pkt 7, ECHO-180] Aga 1,50–1,90 (E01-S07-002; „plik wspólny: okno z planu” — 0,4 s; „one short word, mouth moves only about
   0.4 s”). UWAGA: plik ma 7,75 s mowy w trzech fragmentach (0–4,58 / 4,98–6,03 / 6,62–7,75 s) — **do odsłuchu i wycięcia
   przez właściciela przed generowaniem**; jeśli wycięte słowo trwa dłużej niż 0,4 s, okno wydłużyć do realnej mowy.
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,55 → jest **1,50–2,64** (`E01-S07-002_v2.mp3`; montaż klipu 1,042–2,958 s; A0.4).
 - **Koniec:** jak start, usta zamknięte.
 - **NIGDY:** nikt inny w kadrze, także w odbiciu szyby i w rozmytym korytarzu; nie wstaje; nie gestykuluje.
 
@@ -262,6 +288,7 @@ closed” (gdy sala w kadrze), zakaz tekstu (identyfikator, zegar, ekrany bez na
 - **Okno ust:** [NIEAKTUALNE — obowiązuje A0.3 pkt 7, ECHO-180] lekarz 1,50–13,92 (E01-S07-003, mowa netto 12,42 s). Plik dopasowania podawał dla dwóch klipów: UJ12-04
   1,50–10,00 („ciąg dalej”) i UJ12-05 1,00–4,92 (razem 8,50 + 3,92 = 12,42 s) — po złączeniu jedno okno. Granica zdań
   (koniec K03a / początek K03b) zmierzona w pliku: pauza 7,82–8,42 s → w klipie 9,32–9,92 s.
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–13,80 → jest **1,50–13,92** (`E01-S07-003.mp3`; montaż klipu 1,042–15,000 s; A0.4).
 - **Koniec:** patrzy w obiektyw, milczy.
 - **NIGDY:** cięcie w środku; zmiana planu lub najazd; dłonie w kadrze; tekst/interfejs.
 
@@ -284,6 +311,7 @@ closed” (gdy sala w kadrze), zakaz tekstu (identyfikator, zegar, ekrany bez na
   szeptem, do siebie, usta ledwo się poruszają, brwi lekko ściągnięte; 3,2–5,0 cichy wydech, usta zamknięte, wzrok bez
   ruchu.
 - **Okno ust:** [NIEAKTUALNE — obowiązuje A0.3 pkt 7, ECHO-180] Aga 1,50–3,15 (E01-S07-004, mowa netto 1,65 s; „one short whispered line, mouth moves only about 1.65 s”).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,89 → jest **1,50–3,03** (`E01-S07-004.mp3`; montaż klipu 0,000–3,333 s; A0.4).
 - **Koniec:** nieruchoma, usta zamknięte.
 - **NIGDY:** łzy, drżenie ust, gest; nikt w odbiciu ani w tle.
 
@@ -295,6 +323,7 @@ closed” (gdy sala w kadrze), zakaz tekstu (identyfikator, zegar, ekrany bez na
   wyklucza ewolucję naturalną.”; 4,12–4,66 pauza; 4,66–6,94 **mówi** „WHO i Interpol prowadzą śledztwo.” (lekko przymyka
   powieki przy „Interpol”); 6,94–10,0 milknie, patrzy w obiektyw, raz mruga ok. 8,0.
 - **Okno ust:** [NIEAKTUALNE — obowiązuje A0.3 pkt 7, ECHO-180] lekarz 1,50–6,94 (E01-S07-005, mowa netto 5,44 s; pauza w pliku 2,62–3,16 → w klipie 4,12–4,66).
+- **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–6,91 → jest **1,50–6,92** (`E01-S07-005_v2.mp3`; montaż klipu 0,833–10,000 s; A0.4).
 - **Koniec:** patrzy w obiektyw, milczy (koniec klipu przycinany w montażu na cięcie do UJ12-09).
 - **NIGDY:** napisy, logo WHO/Interpolu, flagi; nikt drugi w kadrze.
 
@@ -420,6 +449,8 @@ Referencje postaci komplet: Aga, lekarz, Paweł, rezydentka.
 | UJ12-13 | 6 | 0,41 |
 | **Razem wideo** | **79 s** | **ok. 5,33 USD** (79 × 0,0675; suma zaokrągleń wierszy 5,35) |
 | Obrazy przygotowawcze (sek. 5) | 6–7 obrazów | ok. 0,24–0,28 USD |
+
+**Długość montażu (aktualizacja ECHO-213, data 2026-12-09):** było — nie podana → jest **71,125 s** (≈ 71,1 s) wg `E01_SCENA11_dialog_os_v2.json` = długość `E01_SCENA11_dialog_v2.flac`; generowanie bez zmian 79 s. In–out każdego klipu: A0.4.
 
 Dla porównania plik dopasowania: UJ12-04 (10 s) + UJ12-05 (9 s) = 19 s; złączenie oszczędza 4 s (ok. 0,27 USD). UJ12-10
 wydłużone z 4 do 6 s (+0,14 USD). Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne polecenie
