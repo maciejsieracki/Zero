@@ -19,7 +19,7 @@ Na cropie `c20_eyes` głowa jest skręcona w lewo kadru, a powieki opuszczone na
 
 ## UJ8-22 START: PRZYJĘTA
 - `c22_face`: twarz, wiek, blond upięty i szare oczy jak w `VERA_P2_35_glowny` (V-11…V-13), usta zamknięte (V-17).
-- `c22_hands`: łyżka w dalszej dłoni, czyli prawej anatomicznie, bo Vera stoi zwrócona w lewo kadru (V-22). Bliższa lewa dłoń jest opuszczona, palce bez anomalii (V-16).
+- `c22_hands`: łyżka w dalszej dłoni, czyli prawej anatomicznie, bo Vera stoi zwrócona w lewo kadru (V-22). Bliższa lewa dłoń jest opuszczona (V-16).
 - Jest 1 garnek, pokrywka leży na blacie (V-23).
 - `c22_fridge`: plakietki na lodówce bez znaków (V-44). Pojemnik na lodówce: też w UJ8-23/24 (`fridgetops`).
 - Kolejność lodówka → makatka → obraz → krzesełko zgadza się z KA (V-35/V-41).
