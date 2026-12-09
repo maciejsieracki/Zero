@@ -17,3 +17,9 @@ Final Control, 2026-12-09. Wytwór: 8c3754e, c54609d, cacf422, f576db8. **Werdyk
 - **Pokrycie.** Porównałem `git show 8c3754e` z notą. Nota obejmuje sek. 0, 1, 3, 7, 8 i B3/B4. Nie obejmuje trzech miejsc, które 8c3754e też zmienił. Moja lista w pkt 5 ich nie miała, to mój błąd. Brakuje: (1) nagłówka pliku, l. 6 (liczba obrazów bazowych, przed sek. 0); (2) sek. 4.3 poza geometrią sali (referencje, układ, ciągłość), bo rozszerzenie r2 dotyczyło tylko geometrii; (3) sek. 6, wierszy D6, D7 i D9, bo rozszerzenie r2 dotyczyło tylko powodu wstrzymania (D2).
 - **GOAL.** Wszystkie zmiany to wykonanie ECHO-224 i ECHO-225. Jedyny wyjątek to dopisane w sek. 8 „-223”, wpis na liście źródeł bez zmiany treści. Nic nie wykracza poza GOAL.
 - **Poprawka.** Dopisać do noty (1)–(3). Po tym wpisie FC przyjmuje temat.
+
+## Ponowna kontrola 2 (nota 81a5a91)
+
+**Werdykt: PRZYJĘTA.**
+
+Sprawdziłem skryptem: `git diff -U0 8c3754e~1 8c3754e` briefu, każdą zmienioną linię przypisałem do nagłówka sekcji, potem odjąłem bloki 30–45 i wstawkę 5.0. Zostały: nagłówek l. 6; sek. 0 (l. 12); sek. 1 (l. 26); sek. 3 (l. 111–112); sek. 4.3 (l. 135–138); B3 i B4; sek. 6 (l. 1385–1388 = D6, D7, D9); sek. 7 (l. 1394, 1397); sek. 8 (l. 1405). Nota z f9cf85b i 81a5a91 obejmuje każdą z tych pozycji. Nie ma zmian, których nota nie obejmuje. Treść mieści się w ECHO-224 i ECHO-225. Wyjątkiem jest „-223” na liście źródeł, ujęte w nocie. Temat przyjęty.
