@@ -161,7 +161,7 @@ Ta sama tabela jest w karcie sc. 8 (`KARTY_UJEC_scena6.md`, A0.5) i w `media/gra
 | 6 koniec | UJ8-07 | B1, 6 start | B1, 6 start | gotowy |
 | 7 | UJ8-08 | B1 | B1 | gotowy |
 | 8 | UJ8-09 | B1 | B1 | gotowy |
-| 9 | UJ8-10 | B1 | B1 | gotowy |
+| 9 | UJ8-10 | B1 | B1 | WSTRZYMANY — czeka na: PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-10_start_1920x1080.png` |
 | 10 | UJ8-11 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.3, prompt tylko tam |
 | 11 | UJ8-12 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.4, prompt tylko tam |
 | 12 | UJ8-13 | B1 | B1 | gotowy |
@@ -175,18 +175,18 @@ Ta sama tabela jest w karcie sc. 8 (`KARTY_UJEC_scena6.md`, A0.5) i w `media/gra
 | 18 | UJ8-19 | B1, 1 | B1, 1 | WSTRZYMANY — czeka na: przyjęcie `E01_SC07_UJ8-01_start_v3.png` z paczki poprawek 01, sekcja 3.1 |
 | 19 | UJ8-20 | B2 | B2 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.5, prompt tylko tam |
 | 20 | UJ8-21 | B2 | B2 | gotowy |
-| 21 | UJ8-22 | B2 | B2 | gotowy |
+| 21 | UJ8-22 | B2 | B2 | WSTRZYMANY — czeka na: PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-22_start_1920x1080.png` |
 | 22 start | UJ8-23 | B2 | B2 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
 | 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
 | 23 start | UJ8-24 | B2 | B2 | WSTRZYMANY — czeka na: start — W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam; koniec — czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: start — W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam; koniec — czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 25 | UJ8-26 | B2 | B2 | gotowy |
+| 25 | UJ8-26 | B2 | B2 | WSTRZYMANY — czeka na: PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-26_start_1920x1080.png` |
 | 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 26 koniec | UJ8-27 | B2, 26 start | B2, 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 27 | UJ8-28 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 29 | UJ8-30 | B2 | B2 | gotowy |
+| 29 | UJ8-30 | B2 | B2 | WSTRZYMANY — czeka na: PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-30_start_1920x1080.png` |
 | 30 | UJ9-01 | — | — | gotowy |
 | 31 | UJ9-02 | — | — | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.9, prompt tylko tam |
 | 32 start | UJ9-03 | — | — | gotowy |
@@ -451,7 +451,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, second person
 ```
 
-#### Blok 9 — Scena 7, UJ8-10
+#### Blok 9 — Scena 7, UJ8-10 — **WSTRZYMANE (PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-10_start_1920x1080.png`)**
 
 | Pole | Wartość |
 |---|---|
@@ -463,7 +463,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Czy mówi w tym ujęciu | TAK — Marek, okno 1,50–6,73 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,50–6,74 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | siedzi |
 | Dołącz (obrazy z repo) | wynik bloku B1 `E01_SC07_BAZA_laboratorium.png` (jeśli powstał; inaczej `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`); `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg` (kierunek sprawdzić jak wyżej) |
-| Plik wyniku | `E01_SC07_UJ8-10_start.png` |
+| Plik wyniku | `E01_SC07_UJ8-10_start.png` — PRZYJĘTY w paczce 01 (§2, `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/`); jedyne zadanie: eksport `E01_SC07_UJ8-10_start_1920x1080.png` |
 
 Prompt — klatka startowa:
 ```text
@@ -759,7 +759,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, second person
 ```
 
-#### Blok 21 — Scena 7, UJ8-22
+#### Blok 21 — Scena 7, UJ8-22 — **WSTRZYMANE (PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-22_start_1920x1080.png`)**
 
 | Pole | Wartość |
 |---|---|
@@ -771,7 +771,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Czy mówi w tym ujęciu | TAK — Vera, okno 1,50–4,19 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,50–4,28 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | łyżka w PRAWEJ ręce, miesza |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
-| Plik wyniku | `E01_SC07_UJ8-22_start.png` |
+| Plik wyniku | `E01_SC07_UJ8-22_start.png` — PRZYJĘTY w paczce 01 (§2, `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/`); jedyne zadanie: eksport `E01_SC07_UJ8-22_start_1920x1080.png` |
 
 Prompt — klatka startowa:
 ```text
@@ -879,7 +879,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, apron, child touching the stove, no bow, no head bow, no nodding greeting
 ```
 
-#### Blok 25 — Scena 7, UJ8-26
+#### Blok 25 — Scena 7, UJ8-26 — **WSTRZYMANE (PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-26_start_1920x1080.png`)**
 
 | Pole | Wartość |
 |---|---|
@@ -891,7 +891,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Czy mówi w tym ujęciu | TAK — Vera, okno 1,30–3,56 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,31–3,54 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | łyżka w prawej ręce |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
-| Plik wyniku | `E01_SC07_UJ8-26_start.png` |
+| Plik wyniku | `E01_SC07_UJ8-26_start.png` — PRZYJĘTY w paczce 01 (§2, `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/`); jedyne zadanie: eksport `E01_SC07_UJ8-26_start_1920x1080.png` |
 
 Prompt — klatka startowa:
 ```text
@@ -991,7 +991,7 @@ Negative prompt:
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, duplicated child, child floating
 ```
 
-#### Blok 29 — Scena 7, UJ8-30
+#### Blok 29 — Scena 7, UJ8-30 — **WSTRZYMANE (PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-30_start_1920x1080.png`)**
 
 | Pole | Wartość |
 |---|---|
@@ -1003,7 +1003,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Czy mówi w tym ujęciu | nie |
 | Ciągłość | łyżka w prawej ręce opuszczona przy biodrze; ostatni kadr sceny 7 |
 | Dołącz (obrazy z repo) | wynik bloku B2 `E01_SC07_BAZA_kuchnia.png` (kuchnia w lustrze; bez niego układ będzie odwrócony); `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
-| Plik wyniku | `E01_SC07_UJ8-30_start.png` |
+| Plik wyniku | `E01_SC07_UJ8-30_start.png` — PRZYJĘTY w paczce 01 (§2, `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/`); jedyne zadanie: eksport `E01_SC07_UJ8-30_start_1920x1080.png` |
 
 Prompt — klatka startowa:
 ```text
