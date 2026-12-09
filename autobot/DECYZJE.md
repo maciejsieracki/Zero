@@ -863,3 +863,6 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - ODCZYT ORKIESTRATORA: w prompcie testu nie zakazujemy mowy ani muzyki — właściciel chce zobaczyć, co Seedance zrobi
   sam (w tym ewentualną mowę). Do sprostowania jednym zdaniem, jeśli intencja była „tylko efekty, bez mowy”.
 - Bez zmian: płatne wideo dopiero po zgodzie z podanym kosztem (ECHO-201); koszt klipu z dźwiękiem = bez dźwięku.
+- UZUPEŁNIENIE (2026-12-09, właściciel): „Jeżeli jakieś efekty będą słabe lub problematyczne, zawsze możemy nałożyć naszą
+  nakładkę. Możemy też sprawdzić testowo, jak generuje muzykę.” → test bez zakazu muzyki w prompcie; potwierdza ODCZYT
+  ORKIESTRATORA powyżej. Docelowo słabe efekty przykrywamy własną ścieżką (kierunek wariantu B).
