@@ -1,54 +1,47 @@
-# FC — AUDIO-sc11-sc12-T5 (po r2)
+# FC — AUDIO-sc11-sc12-T5
 
 **STATUS:** PASS
 
-**DOMAIN:** audio, same ścieżki dialogowe (ECHO-221)
+**DOMAIN:** audio, ścieżki dialogowe (ECHO-221)
 
-**TEMAT:** AUDIO-sc11-sc12-T5, rundy 2 z 3 (r1 PASS-WITH-NOTES, r2 PASS). ID się nie zmieniło, licznik nie był resetowany.
+**TEMAT:** AUDIO-sc11-sc12-T5. Runda 2 z 3, ID bez zmian, bez resetu.
 
-**GOAL:** dialogi sc. 11, sc. 12 i T−5. Przerwy w parach ≤ 1 s (ECHO-172/176), mowa −20,5 ±0,5 LUFS w stereo (ECHO-199), TP ≤ −1 dBTP bez limitera, mapa JSON zgodna z plikiem, v1 nienadpisane. Zakres w r1 i r2 się nie zmienił.
+**GOAL:** pary ≤1 s, mowa −20,5±0,5 LUFS stereo, TP ≤−1 dBTP bez limitera, mapa zgodna z plikiem, v1 nienadpisane. W r1 i r2 bez zmian.
 
-**ZMIANY:** dodałem tylko ten plik.
+**ZMIANY:** tylko ten plik.
 
-**TESTY** (pomiary własne: ffmpeg ebur128/silencedetect, numpy na ramkach 10 ms, STT scribe):
-1. **Poziom i szczyt, flac / mp3.**
-   - sc11 v2: −20,7 / −20,9 LUFS, TP −2,8 / −3,1 dBTP.
-   - sc12 v1: −20,8 / −21,0 LUFS, TP −4,7 / −5,0 dBTP.
-   - T5 v2: −20,5 / −20,8 LUFS, TP −4,0 / −4,3 dBTP.
-   - Ścieżki są stereo 48 kHz, dual mono. W skrypcie nie ma limitera, loudnorm ani kompresora.
-   - S07-004 ma −22,8 LUFS. Względem v1 (−21,3) to dokładnie −1,5 dB.
-2. **Pary, próg −40 / −35 dBFS.**
-   - sc11: 0,76; 0,82/0,86; 0,98.
-   - sc12: 0,90/0,99; 0,81; 0,78; 0,77; 0,78; 0,86.
-   - Wszystkie ≤ 1 s. Evaluator podał dla sc12 002→003 wartość 0,79, ja mierzę 0,90–0,99, czyli zapas jest mały.
-3. **Pauza W05-001.** Zmierzyłem 0,52 s (10,73–11,25 przy −40), w środku jest oddech od −44 do −50 dBFS. W surowym pliku pauza ma tę samą długość, 0,52 s.
-   - Prawdziwa jest wartość Evaluatora. „0,20 s przy −35” z raportu Operatora się nie odtwarza: od 10,74 s nic nie przekracza −35.
-   - Rozbieżność nic nie zmienia. Pauza jest naturalna, mieści się w 0,3–0,6 s i nie ma w niej dodanej ciszy.
-4. **Sklejki.**
-   - sc11: v2 różni się od v1 tylko w przedziale 34,075–35,675 s. Na granicach jest −113 i −73 dBFS, a największy skok próbki wynosi 9e-5, więc trzasków brak.
-   - T5 v2: nie ma żadnego skoku z ciszy.
-   - Jedyny skok w sc11 (22,296 s) to zgłoska wewnątrz ciągłego S07-003, nie sklejka. Korelacja ze źródłem wynosi 0,88.
-5. **Teksty.**
-   - Wszystkie 15 kwestii w osiach JSON występuje dosłownie w scenariuszu.
-   - STT całego W05-001 z T5 v2 jest zgodne słowo w słowo. STT końca sc12 daje „Co? Jedz.”.
-6. **Mapa.** Suma odcinków zgadza się z długością pliku: 71,125 / 53,083 / 42,25 s. Mowa mieści się w oknach kwestii z odchyłką ≤ 0,14 s.
-7. **Higiena.**
-   - Pliki v1, S09-009_v2 i W05-001_v2 są bez zmian od 8a7db2b. W05-001_v2 pochodzi sprzed tematu (c801e23).
-   - Usunięć nie ma: raport Operatora dostał same dopisania, a Evaluator skrócił tylko własną ocenę.
-   - Kluczy nie ma.
+**TESTY** (moje pomiary: ffmpeg, numpy, STT)
+- LUFS (flac/mp3):
+  - sc11 v2: −20,7/−20,9, TP −2,8/−3,1;
+  - sc12 v1: −20,8/−21,0, TP −4,7/−5,0;
+  - T5 v2: −20,5/−20,8, TP −4,0/−4,3.
+- Limiter: brak w skrypcie. S07-004: −22,8 LUFS, v2−v1 = −1,5 dB.
+- Pary (próg −40/−35 dBFS):
+  - sc11: 0,76; 0,82/0,86; 0,98;
+  - sc12: 0,90/0,99; 0,81; 0,78; 0,77; 0,78; 0,86.
+  - Evaluator dla sc12 002→003 podał 0,79. Moje 0,90–0,99 mieści się w limicie, ale zapas jest mały.
+- Pauza W05-001: 0,52 s, z oddechem; tyle samo w surowym pliku.
+  - Rację ma Evaluator. Wartość 0,20 s Operatora się nie odtwarza.
+  - Werdyktu to nie zmienia, bo pauza jest naturalna i bez dodanej ciszy.
+- Sklejki:
+  - sc11 v2 różni się od v1 tylko w 34,075–35,675 s. Granice −113/−73 dBFS, skok ≤9e-5, bez trzasków.
+  - T5 v2 bez trzasków.
+- Teksty: 15/15 kwestii zgodnych ze scenariuszem. STT W05-001 i „Co? Jedz.” zgodne.
+- Mapa: suma odcinków = plik (71,125/53,083/42,25 s), mowa w oknach ±0,14 s.
+- Higiena: v1 i nowe take'i bez zmian od 8a7db2b. Brak usunięć i kluczy.
 
-**Uwagi z r1 (U1–U4):**
-- U2 (pauza T−5) i „bardzo cicho” zamknięte w wytworze.
-- U1 (karty) przekazane do osobnego tematu (ECHO-213).
-- U3/U4 (odsłuch) zostają u właściciela.
-- Uwagi dotyczące GOAL lub dowodu nie zostały otwarte.
+**Uwagi r1:**
+- Zamknięte w wytworze: U2 (pauza T−5) i „bardzo cicho”.
+- U1 (karty) przeniesiona do ECHO-213.
+- Odsłuch zostaje u właściciela.
+- Uwag dotyczących GOAL ani dowodu nie było.
 
-**Najsłabsze ogniwo:** raport Operatora r2 podaje niepowtarzalny pomiar pauzy (0,20 s), a Evaluator zaniża przerwę sc12 002→003, więc margines ECHO-172 trzeba sprawdzać na pliku, nie w raportach.
+**Najsłabsze ogniwo:** w raporcie r2 Operatora jest niepowtarzalny pomiar pauzy (0,20 s). Evaluator zaniżył przerwę w sc12 002→003. Margines ECHO-172 trzeba więc mierzyć na pliku.
 
-**BLOKADY:** brak. Odsłuch właściciela: S07-004 (−3 dB), oddech w pauzie T−5 oraz pliki _v2 z listy r1.
+**BLOKADY:** brak. Do odsłuchu: S07-004 i oddech w T−5.
 
-**NASTĘPNY KROK:** aktualizacja kart wg ECHO-213 (montaż 71,1 / 53,1 / 42,25 s, okna ust).
+**NASTĘPNY KROK:** karty wg ECHO-213.
 
 **DEPLOY:** nie dotyczy.
 
-**PUSH:** NIE WYKONANO (wykonuje FC po commicie tego pliku).
+**PUSH:** NIE WYKONANO
