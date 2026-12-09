@@ -903,3 +903,24 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   kartka „ok. 2,4” zamiast „ok. 2,3”, (3) UJ8-15 koniec kartek wg sygnału (ok. 4,2 s, w obrębie out 5,0). Potem Evaluator
   i Final Control. Licznik zachowany (r4 = runda dodatkowa), ID bez zmian.
 - Sprostowanie do ECHO-213: finalne audio sc. 7 to v6 (stem mowy identyczny z v5, sha256 zgodne).
+
+## ECHO-223 (2026-12-09) — Q38 = B: mała Aga wygląda na 5–7 lat, twarz widoczna; wieku NIGDZIE nie podajemy
+
+- Właściciel: „Q38b - ale wieku nie podajemy, bo potem się może nie zgadzać z latami w scenariuszu.”
+- Skutek: wygląd małej Agi dopasowany do zatwierdzonego głosu (dziecko ok. 5–7 lat), twarz widoczna (D2 rozstrzygnięte).
+  Liczby lat nie pojawiają się w żadnym tekście ekranowym, napisie, dialogu ani w opisach przeznaczonych do obrazu;
+  w promptach opis „young child” bez liczby lat. Wiek w scenie 10 / scenariuszu zostaje bez zmian.
+- ODCZYT ORKIESTRATORA: „wieku nie podajemy” = wiek nie jest podany widzowi ani wpisany liczbą do promptów; w dokumentach
+  roboczych zostaje informacja „wygląd zgodny z głosem 5–7”. Do sprostowania jednym zdaniem, jeśli intencja była inna.
+- Następny krok: obraz wzorcowy małej Agi (do akceptacji), potem odblokowanie UJ8-24 (koniec), 25, 27, 28, 29.
+
+## ECHO-224 (2026-12-09) — Q39 = B: w sc. 8 Marta odbiera telefon biurkowy przy pustym stanowisku obok
+
+- Właściciel: „Q39b”.
+- Skutek: bez telefonu ściennego; sala jak w scenach 3 i 6 (D6 rozstrzygnięte). Inscenizacja sc. 8 (ok. 10 ujęć UJ9)
+  do przepisania w karcie, briefie i instrukcjach dla czatu; klatki sc. 8 z paczki 01 zależne od D6 czekają na nową kartę.
+
+## ECHO-225 (2026-12-09) — Q40 = A: plansza pełnej sali PSE przyjęta jako baza sc. 8
+
+- Właściciel: „Q40a”.
+- Skutek: `REF_sala_pelna_FINAL_do_akceptacji` (wersja, która przeszła kontrolę) = baza wszystkich ujęć sc. 8 z biurkami (D7 rozstrzygnięte).
