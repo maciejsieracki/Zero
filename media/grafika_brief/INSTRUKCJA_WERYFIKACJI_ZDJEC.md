@@ -1,6 +1,6 @@
 # Image verification instructions: E01 scenes 7 and 8 (AutoBot method)
 
-**Dla właściciela (PL):** ten plik czyta zewnętrzny czat-weryfikator. Po każdym wygenerowanym obrazie scen 7–8 wklej mu ten plik (albo link raw) i obraz; czat sprawdza obraz od zera wobec bloku z briefu i referencji, tak jak nasi Evaluatorzy, i zwraca werdykt PASS / PASS-WITH-NOTES / FAIL z gotową poprawką do wklejenia generatorowi. Sam niczego nie poprawia. Każdy punkt listy ma źródło w repozytorium (ID z rejestru błędów `B-nnn`, z checklist `K-/G-/KK-`, decyzje `ECHO-nnn`). Pozycje bez źródła są oznaczone „(proposal, no source)”. Tabela pokrycia źródeł jest w Dodatku A.
+**Dla właściciela (PL):** ten plik czyta zewnętrzny czat-weryfikator. Po każdym wygenerowanym obrazie scen 7–8 wklej mu ten plik (albo link raw) i obraz; czat sprawdza obraz od zera wobec bloku z briefu i referencji, tak jak nasi Evaluatorzy, i zwraca werdykt PASS / PASS-WITH-NOTES / FAIL z gotową poprawką do wklejenia generatorowi. Sam niczego nie poprawia. Limit: 5 ocenionych przebiegów na klatkę, potem BLOCK i pytanie do właściciela (ECHO-215). Każdy punkt listy ma źródło w repozytorium (ID z rejestru błędów `B-nnn`, z checklist `K-/G-/KK-`, decyzje `ECHO-nnn`). Pozycje bez źródła są oznaczone „(proposal, no source)”. Tabela pokrycia źródeł jest w Dodatku A.
 
 ---
 
@@ -74,10 +74,10 @@ ID column = this file's point. "Source" = IDs in the repository. "C" = critical:
 
 | ID | C | Statement (TRUE if…) | How to check | Source |
 |---|---|---|---|---|
-| V-01 | C | The image is landscape 16:9 full frame (target 1920×1080; accepted scene 6 frames are 1708×960), with no black bars, borders, panel frames or speech bubbles. | Read the pixel size, compute width/height (16:9 = 1.78); inspect all four edges for bars or frames. | K-14, B-103, brief §2.2 |
+| V-01 | C | The image is landscape 16:9 full frame (target and export 1920×1080 for scenes 7–8; accepted scene 6 frames are 1708×960), with no black bars, borders, panel frames or speech bubbles; if the delivered file was cropped or scaled to reach 16:9, it is not stretched and the format is not hidden by a frame. | Read the pixel size, compute width/height (16:9 = 1.78); inspect all four edges for bars or frames; check circles and faces for stretching. | K-14, B-103, brief §2.2, ECHO-215 (checklists 5a, "Dowód dla klatki" pt 1) |
 | V-02 | | It is one single still image (not a collage or several panels) with a static camera and no motion blur. | Whole image. | brief §1 rule 8, §2.2 |
 | V-03 | C | On an edited image (fix version, base images B1/B2 which are edits of a reference) there are no edit traces: no transparent people or furniture, no "ghost" of a removed object, no smear, no foreign tint. | Crops 3–6× of the edited area with raised contrast; compare colour of floor/desk with the original. | K-32, B-190 |
-| V-04 | C | A fix changed only the requested area: framing not shifted, people not redrawn, everything that was TRUE in the previous version is still TRUE; an end frame keeps the start frame's camera, framing and background. | Previous version and new version side by side (or overlaid): ceiling line, blackboard/telebim edges, window frames at the same pixels; re-run the whole checklist, not only the fixed point. | K-31, K-14, B-189, B-191, B-105 |
+| V-04 | C | A fix changed only the requested area: framing not shifted, people not redrawn, everything that was TRUE in the previous version is still TRUE; no micro-regression at the edge of the fixed area (thin lines, hands and grip, seams, outlines); an end frame keeps the start frame's camera, framing and background. | Compare with the previous version AND with the first accepted (canonical) version of the shot: side by side or overlaid, ceiling line, blackboard/telebim edges, window frames at the same pixels; crops 3–6× of the fixed area, its edge and surroundings; then the whole image again. A visible new regression is FALSE even if the rest matches. | K-31, K-14, B-189, B-191, B-105, ECHO-215 (checklists 5a, "Dowód dla klatki" pts 2–3) |
 | V-05 | C | Everything is physically solid and to scale: nobody passes through furniture or walls, nobody "comes out of a wall", people stand on the floor; proportions to people are realistic (chair seat at knee height, single door leaf about 90 cm wide, desk height). | Measure in pixels a standing person vs. chair, door, desk; check contact of feet and chairs with the floor and of people with walls. | K-06, B-016, B-038, B-047, B-077, brief §1 rule 4 |
 
 ### B. Style
@@ -237,13 +237,14 @@ Check these before the rest of the list. They come from "10 najczęstszych błę
 
 **Verdict per image** (frame workflow §3.5–§3.6; AutoBot statuses):
 
-- **PASS** — every point TRUE or N/A with a reason.
+- **PASS** — every point TRUE or N/A with a reason. In the frame workflow this is called **CLEAR**: all mandatory checks done, no open finding; only a CLEAR image goes to Final Control (ECHO-215).
 - **PASS-WITH-NOTES** — only cosmetic deviations that do not matter for the video and do not touch any critical (C) point, the block's action, the brief's goal or continuity. A note about any of those is FAIL, not a note (AutoBot: "PASS-WITH-NOTES does not end the process if notes concern GOAL, evidence, scope").
 - **FAIL** — at least one critical point FALSE, or any non-cosmetic FALSE.
 - **HELD (D2/D6)** — block not released (V-53); not evaluated as ready.
 - **DECISION_REQUIRED** — the brief contradicts itself or an open decision blocks the judgement (V-52).
+- **BLOCK** — the run limit below is used up and the image still fails; it is never shown as ready (ECHO-215).
 
-**Fix on FAIL.** Write one ready-to-paste message for the generator chat. It names only what must change and repeats that everything else stays identical (brief §1 WORKFLOW: "If I ask for a fix, change only what I point out and keep everything else identical"; frame workflow §3.5: "give the ready fix text", including what to add, what to forbid, which input image). Use frame sides and exact counts. Template:
+**Fix on FAIL.** Write one ready-to-paste message for the generator chat. It names only what must change and repeats that everything else stays identical (brief §1 WORKFLOW: "If I ask for a fix, change only what I point out and keep everything else identical"; frame workflow §3.5: on FAIL give the fix instruction and the evidence; say what to add, what to forbid and which input image). Use frame sides and exact counts. Template:
 
 ```text
 FIX for <file name>: change ONLY the following and keep everything else exactly identical (framing, camera, people, faces, clothes, light, background, all other props):
@@ -253,7 +254,7 @@ Do NOT: <the new error to avoid, e.g. "do not move the camera", "no text on the 
 Input images: <the previous version of this image> + <reference that shows the correct state>.
 ```
 
-**Limit: at most 3 fixes per shot** (AutoBot round limit, default 3; the round counter is never reset quietly, and a renamed file is the same shot). Every new version is checked again with the **whole** checklist plus its neighbours (ECHO-155; K-31, K-33; frame workflow §5.3). After the third failed fix, stop and report to the owner: what was tried, what still fails, whether it can be avoided in the video (tighter framing, an insert), and the options as a numbered question with variants A/B/C (frame workflow §5.4; PR-01, B-221).
+**Run limit: at most 5 evaluated runs per frame** (ECHO-215, which for frames replaces the one-fix limit of ECHO-155 and the AutoBot default of 3 rounds). The first evaluation of a frame is run 1; every new version is the next run. The counter is never reset; a renamed file is the same frame; repeating a report without a new version, a missing image or a tool failure is not a new run. Every new version is checked again with the **whole** checklist plus its neighbours (K-31, K-33; frame workflow §5.3). Each finding keeps a stable ID across runs; a new error gets its own new ID (frame workflow §5.1, §5.3). If the frame still fails after run 5: status **BLOCK** and a report to the owner with (1) earlier errors and what was fixed, (2) the result of each run, (3) the last open blocker with evidence, (4) whether it can be avoided in the video (tighter framing, an insert), as a numbered question with variants A/B/C (frame workflow §5 pt 5; PR-01, B-221). Each further pool of at most 5 runs needs the owner's explicit consent for that frame; the counter continues. Such consent does not release D2/D6.
 
 ---
 
@@ -266,19 +267,20 @@ FILE: E01_SC07_UJ8-07_start.png
 SHOT: block 6, UJ8-07, start frame (camera K2)
 VERDICT: PASS | PASS-WITH-NOTES | FAIL | HELD (D2/D6) | DECISION_REQUIRED
 COUNTS: people = 2; hands checked = 4 (5 fingers each); chairs = 2; chalk = 1 white + 1 yellow
-FALSE POINTS:
-- V-22 (K-27, B-185): yellow chalk in Vera's LEFT hand (frame-left figure, lower-left quarter); block says RIGHT hand.
-- V-44 (K-29, B-187): pseudo-letters on the board, upper-right rectangle (crop 3x).
+VERSION CHECKED: <file name, pixel size, SHA-256 if you can compute it> (ECHO-215: a new file needs a new check; a verdict is never inherited)
+FINDINGS (stable ID: expected -> observed -> evidence -> verdict):
+- F1 V-22 (K-27, B-185): chalk in Vera's RIGHT hand -> yellow chalk in her LEFT hand (frame-left figure, lower-left quarter) -> crop 3x of the hands -> FALSE.
+- F2 V-44 (K-29, B-187): board without letters -> pseudo-letters in the upper-right rectangle -> crop 3x -> FALSE.
 NOTES (cosmetic only): ...
 N/A: V-29…V-34 (no door in frame)
 FIX (paste to generator): <text from the §7 template>
-FIX ROUND: 1 of 3
+RUN: 1 of 5 (counter never reset)
 AUTHOR'S COMMENT MISSED: <what the author did not mention, or "nothing">
 ```
 
 **Collective report** (one row per expected file; brief §7 lists 58 files: 4 base + 45 start + 9 end):
 
-| # | File | Block | Verdict | FALSE IDs | Fix round | Note |
+| # | File | Block | Verdict | FALSE IDs | Run (of 5) | Note |
 |---|---|---|---|---|---|---|
 | 1 | E01_SC07_BAZA_laboratorium.png | B1 | | | | |
 | 2 | E01_SC07_BAZA_kuchnia.png | B2 | | | | |
@@ -296,14 +298,14 @@ Done after all single-image reports, preferably in a fresh chat or by someone ot
 
 | ID | Statement (TRUE if…) | Source |
 |---|---|---|
-| FC-01 | Every delivered image has its own per-image report; no image passed without a report, and every report's FALSE points name a place in the image. | frame workflow §6.1; AutoBot Final Control pt 3 |
+| FC-01 | Every delivered image has its own per-image report on exactly the version delivered (same file, same size, same SHA-256 where given); no image passed without a report, and every report's FALSE points name a place in the image. | frame workflow §6.1 and §6.5; AutoBot Final Control pt 3; ECHO-215 |
 | FC-02 | The file list is complete against brief §7 (58 names), names follow the pattern exactly (`E01_SC07_…`, slash → hyphen in merged shots), and HELD blocks are marked as HELD, not missing. | brief §7; B-159 |
 | FC-03 | Nothing was overwritten: every fix is a new version of the file with its own report, the old one is kept, and the collective table shows the verdict of the newest version only. | D-03, B-225, B-161 |
 | FC-04 | Each character looks the same in all images (face, age, hair, clothes) — check all images of Vera side by side, then Marek, Marta, Tomek, duty officer. | K-01, K-02, frame workflow §3.4 |
 | FC-05 | Continuity across the whole sequence: props, door states, chair positions, blackboard state, light and time of day follow brief §4 shot after shot (check end of N−1 vs start of N for every pair). | K-07, K-09, G-12, brief §4 |
 | FC-06 | Left/right of characters and the camera side of the action axis do not jump between shots. | G-13, B-050 |
 | FC-07 | No two consecutive shots are near-identical, and no three consecutive shots share the same shot size and angle. | K-16, B-096, B-104 |
-| FC-08 | Fix round counters per shot are correct (≤ 3, never reset); shots that hit the limit are reported to the owner with A/B/C options. | AutoBot round limit; PR-01 |
+| FC-08 | Run counters per frame are correct (≤ 5 per authorised pool, never reset); frames on BLOCK are listed separately, not shown as ready, and reported to the owner with A/B/C options. | ECHO-215; frame workflow §5 pt 5, §6.5; PR-01 |
 | FC-09 | No PASS-WITH-NOTES hides a note about the block's action, a critical point or continuity. | AutoBot Final Control pt 4 |
 | FC-10 | No accepted exception was reported as an error and no rule from one location was applied to another (full-room rule only in PSE). | KK-03, KK-04 |
 
