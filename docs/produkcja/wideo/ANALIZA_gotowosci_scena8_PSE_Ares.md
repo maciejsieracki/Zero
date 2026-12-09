@@ -17,7 +17,7 @@ generowano. Obowiązuje karta `docs/produkcja/wideo/KARTY_UJEC_scena6.md`: najpi
 | Element | Stan | Źródło |
 |---|---|---|
 | Karta ujęć (16 klipów) | jest; sek. A0 dodana w tym temacie | `KARTY_UJEC_scena6.md` |
-| Audio | 8 nagrań. **S06-006 bez „Z Piotrem też.”** (kanon po ECHO-111 8A) — brak audio pełnej kwestii | `media/elevenlabs_nowe/E01/`; scenariusz L1385–1386 |
+| Audio | [D6B r2: było „8 nagrań. **S06-006 bez „Z Piotrem też.”** (kanon po ECHO-111 8A) — brak audio pełnej kwestii”] → jest: 8 nagrań w zaakceptowanym audio `media/audio_scen/E01/E01_SCENA08_audio_v3` (Final Control: PASS); S06-006 = `E01-S06-006_v4.mp3` **z „Z Piotrem też.”** (STT: „… nie ma kontaktu. Z Piotrem też.”), okno ust 1,50–7,65 (karta A0.4) | `docs/produkcja/audio/FC_AUDIO_sc7_sc8.md` (PASS, punkt odniesienia `E01_SCENA08_audio_v3`); `OCENA_AUDIO_sc7_sc8_r3_r4.md` pkt 6 (korelacja z `E01-S06-006_v4.mp3` 0,936); `PELNE_AUDIO_sc7_sc8_runda3.md`; oś `E01_SCENA08_os_v3.json` |
 | Głosy | Marta (Alicja), Tomek (Maciej, plik 031 z historii dla „Co?”), dyżurna (Ania). Zgodne ze specyfikacją | `spec_tts_E01_brakujace.json` |
 | Referencje sali | pełna sala `M02_PSE_SALA_PL_*_v6` (PASS runda 5). [było: „Plansza czeka na akceptację”] **Plansza `REF_sala_pelna_FINAL_do_akceptacji.jpg` przyjęta jako baza sc. 8 (ECHO-225 = Q40 A)** | `OCENA_referencji_sali_pelnej_runda5.md`; ECHO-201 |
 | Telefon (ECHO-224 = Q39 B) | było: „Telefon ścienny — nie ma go na żadnej referencji; do dodania przez GPT na pełnej sali” → jest: **telefon biurkowy na pustym stanowisku bezpośrednio po LEWEJ Marty** — jest już na referencji `media/scena5/klatki/UJ7-01_start_v5.jpg`; sala bez zmian jak w sc. 3 i 6 | karta A0.5; ECHO-224 |
@@ -28,7 +28,8 @@ generowano. Obowiązuje karta `docs/produkcja/wideo/KARTY_UJEC_scena6.md`: najpi
 
 Wniosek:
 - **14 z 16 ujęć można zacząć od klatek** [było: „po akceptacji planszy pełnej sali i obrazu z telefonem ściennym” → jest (ECHO-224, ECHO-225): plansza przyjęta, obraz z telefonem niepotrzebny; kolejność wg macierzy zależności w karcie A0.5].
-- UJ9-10 czeka na nowe nagranie z „Z Piotrem też.”.
+- [D6B r2: było „UJ9-10 czeka na nowe nagranie z „Z Piotrem też.””] → jest: UJ9-10 gotowe do klatek — pełna kwestia jest w audio v3
+  (`E01-S06-006_v4.mp3`, FC audio PASS), okno 1,50–7,65, klip 8 s, montaż 1,083–8,000 (karta A0.4).
 - UJ9-13 jest gotowe, ale jego start zależy od końca UJ9-10 tylko w montażu.
 
 ## 3. Lista ujęć (16 klipów, 98 s generowania)
@@ -42,9 +43,9 @@ Wniosek:
 | UJ9-05 | słucha, „coś w niej zatrzymuje się” | zbliżenie | S | 9 | — | tak, po klatce UJ9-04 [ECHO-224; było: „po obrazie z telefonem”] |
 | UJ9-06 | „Kiedy?” i słucha | duże zbliżenie z dołu | S | 11 | S06-003 | tak |
 | UJ9-07 | „Rozumiem. Przekażę dalej.”, odkłada słuchawkę | zbliżony z boku | S | 6 | S06-004 | tak, po klatce UJ9-04 [ECHO-224; było: „po obrazie z telefonem”] |
-| UJ9-08 | stoi; Tomek podchodzi od telebimu przejściem środkowym | średni szeroki, dwójka z przejścia środkowego | K | 5 | — | tak, po klatce końcowej UJ9-03 i UJ9-01 [ECHO-224; było: „po obrazie z telefonem”] |
+| UJ9-08 | stoi; Tomek podchodzi przejściem środkowym od lewego końca 3. rzędu, ok. 3 m [D6B r2: było „od telebimu” — 8–10 m w 2,8 s; Marta siedzi w 4. rzędzie wg `UJ7-01_start_v5`] | średni szeroki, dwójka z przejścia środkowego | K | 5 | — | tak, po klatce końcowej UJ9-03 i UJ9-01 [ECHO-224; było: „po obrazie z telefonem”] |
 | UJ9-09 | Tomek: „Co?” | zbliżenie dwójki | S | 4 | S06-005 | tak |
-| UJ9-10 | „Ares IV milczy… ESA nie ma kontaktu. Z Piotrem też.” | zbliżenie Marty | S | 8 (do przeliczenia) | S06-006 | **nie: brak audio pełnej kwestii** |
+| UJ9-10 | „Ares IV milczy… ESA nie ma kontaktu. Z Piotrem też.” | zbliżenie Marty | S | 8 [było: „8 (do przeliczenia)”] | S06-006 (`_v4`, audio v3) | **tak** [D6B r2: było „nie: brak audio pełnej kwestii” → jest: nagranie w audio v3, FC audio PASS; okno 1,50–7,65] |
 | UJ9-11/12 | Tomek patrzy; „Pewnie zakłócenia. Zdarzało się.” | zbliżenie Tomka | S | 7 | S06-007 | tak |
 | UJ9-13 | „Tak. Pewnie zakłócenia.”, odwraca się | zbliżony | S | 6 | S06-008 | tak |
 | UJ9-14 | wraca do konsoli i siada; 3 s ciszy | jak UJ9-03 | K | 6 | — | tak |
@@ -122,13 +123,13 @@ przerywają pauzy; stąd S06-006: 2,94–3,60 s, zgodnie z oceną Evaluatora [N6
 | UJ9-06 | S06-003 Marta | „Kiedy?” | 0,48 | 0,09–0,48 (0,39), **do końca pliku** | — | 1,50–1,89 → **1,51–1,94** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
 | UJ9-07 | S06-004 Marta | „Rozumiem. Przekażę dalej.” | 2,32 | 0,14–2,09 (1,95) | 0,79–1,24 | 1,50–3,45 → **1,51–3,48** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
 | UJ9-09 | S06-005 Tomek (Maciej, plik `media/elevenlabs_historia/031_…`) | „Co?” | 0,96 | 0,12–0,62 (0,50) | — | 1,50–2,00 → **1,47–2,10** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
-| UJ9-10 | S06-006 Marta | „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.” | obecny 5,12 | obecny 0,09–4,42 (4,33) **bez „Z Piotrem też.”** | 2,94–3,60 | **brak audio pełnej kwestii** → **1,50–7,65** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
+| UJ9-10 | S06-006 Marta | „Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.” | [D6B r2: było „obecny 5,12” — plik sprzed nagrania] → jest `E01-S06-006_v4.mp3` 6,35 (ffprobe) | [D6B r2: było „obecny 0,09–4,42 (4,33) bez „Z Piotrem też.”” → jest: pełna kwestia w audio v3; okno w klipie w ostatniej kolumnie] | 2,94–3,60 | **brak audio pełnej kwestii** → **1,50–7,65** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
 | UJ9-11/12 | S06-007 Tomek | „Pewnie zakłócenia. Zdarzało się.” | 2,80 | 0,20–2,41 (2,21) | 1,28–1,63 | 3,00–5,21 (2 s spojrzenia przed) → **3,00–5,26** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
 | UJ9-13 | S06-008 Marta | „Tak. Pewnie zakłócenia.” | 2,08 | 0,07–1,98 (1,91) | 0,52–1,00 | 1,50–3,41, potem odwrót od 3,5 s → **1,47–3,50** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
 
 Mowa łącznie: 15,99 s, a po dograniu „Z Piotrem też.” ok. 17 s. Szacunek nowego S06-006: ok. 5,3–5,6 s mowy (+1,0–1,3 s).
 UJ9-10 przy starcie 1,50 s kończy mowę ok. 6,8–7,1 s; klip 8 s mieści to z zapasem ok. 0,9 s. To szacunek, bo brak audio. **ECHO-213 r2 (2026-12-09): było szacunek 6,8–7,1 → jest pomiar 7,65 s** (`E01-S06-006_v4.mp3`, okno 1,50–7,65, zapas do końca montażu 0,35 s; karta A0.4).
-Okno liczy się z pomiaru po nagraniu.
+Okno liczy się z pomiaru po nagraniu. [D6B r2: pomiar jest — powyżej i karta A0.4; szacunek „ok. 17 s” i „brak audio” w tym akapicie nieaktualne.]
 
 **Q25:** w tej scenie nie ma kwestii złym głosem.
 - Tomek „Co?” (031) to właściwy głos (Maciej = Tomek). Jest to jednak to samo wykonanie co w scenie 3 (zdziwienie), a tu
@@ -148,7 +149,7 @@ Okno liczy się z pomiaru po nagraniu.
 
 | Nr | Ryzyko | Skutek | Zapobieganie | Źródło |
 |---|---|---|---|---|
-| R1 | S06-006 bez „Z Piotrem też.” | scena niezgodna z kanonem; puenta dla wątku Piotra znika | nowe nagranie (Alicja) przed UJ9-10; przeliczenie okna | ECHO-111 8A |
+| R1 | [ZAMKNIĘTE, D6B r2: nagranie `E01-S06-006_v4.mp3` w audio v3, FC audio PASS; okno przeliczone 1,50–7,65] było: S06-006 bez „Z Piotrem też.” | scena niezgodna z kanonem; puenta dla wątku Piotra znika | nowe nagranie (Alicja) przed UJ9-10; przeliczenie okna | ECHO-111 8A |
 | R2 | [ZAMKNIĘTE ECHO-225 = Q40 A] było: plansza pełnej sali jeszcze niezaakceptowana | klatki z sali czekają | najpierw akceptacja `REF_sala_pelna_FINAL_do_akceptacji.jpg` | ECHO-164 Q02, ECHO-187, ECHO-201 |
 | R3 | [ZAMKNIĘTE ECHO-224] było: „Telefon ścienny dodany do kanonicznej sali może zmienić ścianę czołową” → jest: telefonu na ścianie nie dodajemy; sala jak w sc. 3 i 6. Nowe ryzyko: generator dorysuje drugi telefon na stanowisku albo posadzi Martę na krześle sąsiadki | dwa telefony na jednym biurku; zła strona stanowiska | strona i telefon z `UJ7-01_start_v5`; „wall telephone, wall-mounted phone” w negative prompt; Evaluator liczy telefony na stanowisku | karta A0.5; brief 5.0 |
 | R4 | Znane błędy generatora w tej sali: dwa telebimy, dwa telefony na biurku, sala w lustrze (telebim z prawej), telefon ekranem na zewnątrz, mikrofon słuchawek po złej stronie, ostry statysta przy krawędzi | odrzucenie klatek | jawne zakazy w poleceniu; Evaluator sprawdza każdy punkt | `OCENA_klatek_S6_runda1.md` |
@@ -169,9 +170,9 @@ Okno liczy się z pomiaru po nagraniu.
 |---|---|---|
 | Wideo, 16 klipów | 98 s × 0,0675 USD | **ok. 6,62 USD** |
 | Zapas na powtórki 20–30 % | — | razem ok. 7,9–8,6 USD |
-| Ewentualne wydłużenie UJ9-10 po nowym nagraniu | 0–1 s | 0–0,07 USD (szacunek; brak audio) |
+| [D6B r2: było „Ewentualne wydłużenie UJ9-10 po nowym nagraniu / 0–1 s / 0–0,07 USD (szacunek; brak audio)”] → jest: wydłużenie UJ9-10 | 0 s (mowa kończy się 7,65 s, klip 8 s) | 0 USD |
 | Obrazy: [ECHO-224: było „telefon ścienny (2)” — skreślone] stanowisko (0–1, jest kanon ze sceny 6), klatki trybu K (5–6), tło dyżurnej (0–1) | 5–8 | GPT, opłacone z góry (wg karty 0,20–0,32 USD przy Seedream) |
-| Nagranie S06-006 (pełna kwestia) | 1 | kredyty ElevenLabs |
+| Nagranie S06-006 (pełna kwestia) [D6B r2: zrobione — `E01-S06-006_v4.mp3` w audio v3] | 1 | kredyty ElevenLabs (wydane) |
 | Muzyka | wg decyzji 5 | 0 (biblioteka) albo kredyty ElevenLabs przy produkcji |
 
 ## 8. Decyzje do właściciela (propozycje)

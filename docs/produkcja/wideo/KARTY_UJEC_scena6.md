@@ -123,17 +123,27 @@ stronie Marty”). Sąsiad po PRAWEJ Marty (siwy operator) siedzi — tamtej str
 **przejścia środkowego** (pas z kanałami kablowymi biegnący od strony drzwi do telebimu, widoczny na `UJ7-01_start_v5`).
 Okna ust i strony postaci w kadrze bez zmian: Marta zawsze w PRAWEJ połowie kadru, patrzy w LEWO; Tomek z LEWEJ.
 
+**Rzędy (własny ogląd `UJ7-01_start_v5` i `M02_PSE_SALA_PL_popoludnie_v6`, D6B r2):** między konsolą Marty a telebimem
+stoją **3 rzędy** zajętych biurek, za jej konsolą jeszcze **1 rząd** (bliżej szklanych drzwi: operator w białej koszuli z
+prawej, operator z papierami z lewej przejścia środkowego). Konsola Marty = **4. rząd licząc od telebimu** [było: „drugi
+rząd” — sek. 1, UJ9-01, brief]; ujęcia z tyłu (UJ9-03, -14): kamera **między 4. rzędem (Marty) a 5. rzędem**, 5. rząd za
+kamerą [było: „między 2. a 3. rzędem”]. Przejście środkowe biegnie wzdłuż lewych końców rzędów 1–5; od telebimu do lewego
+końca konsoli Marty to ok. 8–10 m, od lewego końca 3. rzędu ok. 2,5–3 m (UJ9-08).
+
 **Telefon biurkowy (wygląd z referencji — na każdym biurku sali stoi taki sam):** czarny / ciemnografitowy aparat biurowy z
 niską, skośną obudową; słuchawka leży wzdłuż LEWEGO boku obudowy na widełkach; po prawej klawiatura numeryczna i mały szary
 wyświetlacz w górnym rogu (bez czytelnych cyfr i liter); słuchawka połączona z obudową czarnym **spiralnym przewodem**; mała
 zielona lampka linii (wywołanie „numer trzy” — lampka miga, telefon nie dzwoni, bo w audio nie ma dzwonka). Położenie: na
 LEWYM końcu pustego stanowiska, przy jego lewym monitorze, ok. 20 cm od przedniej krawędzi blatu (jak na `UJ7-01_start_v5`).
 Telefon Marty przy jej PRAWYM monitorze zostaje nietknięty (JEDEN telefon na każdym stanowisku — kontrola „dwa telefony na
-jednym biurku” bez zmian). Krzesło pustego stanowiska wsunięte przez całą scenę; Marta przy nim stoi, nie siada.
+jednym biurku” bez zmian). Krzesło pustego stanowiska [D6B r2: było „wsunięte przez całą scenę” → jest wg `UJ7-01_start_v5`]: **odsunięte ok. 0,5 m od
+blatu, przodem do biurka, przed jego monitorami (na prawo od telefonu)** — tak stoi przez całą scenę i nikt go nie rusza;
+Marta mija je od strony kamery (za oparciem), staje z jego LEWEJ, przed telefonem, i nie siada.
 
 **Trasa:** UJ9-03 — Marta wstaje (krzesło odjeżdża), robi DWA kroki w lewo wzdłuż krawędzi swojej konsoli (ok. 1,5 m) i staje
-przed telefonem pustego stanowiska; UJ9-04…07 rozmowa na stojąco; UJ9-08 Tomek schodzi od telebimu przejściem środkowym i
-staje ok. 1 m z lewej od niej; UJ9-13 Marta odwraca się w prawo; UJ9-14 wraca dwa kroki i siada. Tomek zostaje w przejściu
+przed telefonem pustego stanowiska; UJ9-04…07 rozmowa na stojąco; UJ9-08 Tomek rusza z przejścia środkowego przy lewym końcu 3. rzędu (ok. 3 m przed Martą; od
+telebimu zszedł tam poza kadrem w czasie UJ9-04…07) i staje ok. 1 m z lewej od niej [D6B r2: było „schodzi od telebimu
+przejściem środkowym” — ok. 8–10 m w 2,8 s, niewykonalne krokiem]; UJ9-13 Marta odwraca się w prawo; UJ9-14 wraca dwa kroki i siada. Tomek zostaje w przejściu
 środkowym (było: „przy telefonie”, LK-05).
 
 **Pomiar efektów — własny, na stemie `media/audio_scen/E01/E01_SCENA08_stem_efekty_v3.flac`** (ffmpeg → mono 48 kHz, ramki
@@ -167,37 +177,68 @@ Q39 wymieniało 10 ujęć (UJ9-01, -04…-07, -08, -09, -10, -11/12, -13); dosz�
 oraz UJ9-05/-06 tylko w opisie tła.
 
 **Macierz zależności bloków (identyczna w briefie sek. 5.0, tu i w `INSTRUKCJA_DLA_CZATU.md` krok 4; blok, który dołącza
-wynik innego, dziedziczy jego decyzje — telefon, stanowisko, strony, rekwizyty):**
+wynik innego, dziedziczy jego decyzje — telefon, stanowisko, strony, rekwizyty):** [D6B r2: było — tabela 4-kolumnowa bez
+statusu, bloki 1 i 18 bez B1, klatki końcowe 37 i 42 bez 32 koniec i 30 → jest — tabela wygenerowana skryptem z pól „Dołącz”
+briefu, z kolumną Status i dziedziczeniem statusów (BG-05); zasady w briefie sek. 5.0]
 
-| Blok | Ujęcie | Dołącza wynik bloku | Dziedziczy decyzje z |
-|---|---|---|---|
-| B1 | baza laboratorium (sc. 7) | — | — |
-| B2 | baza kuchnia (sc. 7) | — | — |
-| ~~B3~~, ~~B4~~ | ~~bazy z telefonem ściennym (sc. 8)~~ — usunięte (ECHO-224) | — | — |
-| 1 | UJ8-01 | — | — |
-| 2–17 | UJ8-02…UJ8-18 | B1 | B1 |
-| 18 | UJ8-19 | 1 (`E01_SC07_UJ8-01_start.png`) | 1 |
-| 19–29 | UJ8-20…UJ8-30 | B2 | B2 |
-| 6, 14, 16, 22, 23, 26 — klatka końcowa | UJ8-07, -15, -17, -23, -24, -27 | klatka startowa tego samego bloku | klatka startowa tego bloku |
-| 30 | UJ9-01 | — | — |
-| 31 | UJ9-02 | — | — |
-| 32 start | UJ9-03 | — | — |
-| 32 koniec | UJ9-03 | 32 start | 32 start |
-| 33 | UJ9-04 | 32 koniec | 32 |
-| 34 | UJ9-05 | 33 | 33 → 32 |
-| 35 | UJ9-06 | 33 | 33 → 32 |
-| 36 | UJ9-07 | 33 | 33 → 32 |
-| 37 start | UJ9-08 | 32 koniec; 30 | 32, 30 |
-| 37 koniec | UJ9-08 | 37 start | 37 start → 32, 30 |
-| 38 | UJ9-09 | 37 koniec | 37 → 32, 30 |
-| 39 | UJ9-10 | 33 | 33 → 32 |
-| 40 | UJ9-11/12 | 37 koniec | 37 → 32, 30 |
-| 41 | UJ9-13 | 39 | 39 → 33 → 32 |
-| 42 start | UJ9-14 | 32 koniec; 32 start | 32 |
-| 42 koniec | UJ9-14 | 42 start; 32 start | 42 start → 32 |
-| 43 | UJ9-15 | — | — |
-| 44 | UJ9-16 | — | — |
-| 45 | UJ9-17 | 43 | 43 |
+| Blok | Ujęcie | Dołącza wynik bloku | Dziedziczy decyzje z | Status |
+|---|---|---|---|---|
+| B1 | baza laboratorium (sc. 7) | — | — | gotowy |
+| B2 | baza kuchnia (sc. 7) | — | — | gotowy |
+| 1 | UJ8-01 | B1 | B1 | gotowy |
+| 2 | UJ8-02 | B1 | B1 | gotowy |
+| 3 | UJ8-03 | B1 | B1 | gotowy |
+| 4 | UJ8-04 | B1 | B1 | gotowy |
+| 5 | UJ8-05/06 | B1 | B1 | gotowy |
+| 6 start | UJ8-07 | B1 | B1 | gotowy |
+| 6 koniec | UJ8-07 | B1, 6 start | B1, 6 start | gotowy |
+| 7 | UJ8-08 | B1 | B1 | gotowy |
+| 8 | UJ8-09 | B1 | B1 | gotowy |
+| 9 | UJ8-10 | B1 | B1 | gotowy |
+| 10 | UJ8-11 | B1 | B1 | gotowy |
+| 11 | UJ8-12 | B1 | B1 | gotowy |
+| 12 | UJ8-13 | B1 | B1 | gotowy |
+| 13 | UJ8-14 | B1 | B1 | gotowy |
+| 14 start | UJ8-15 | B1 | B1 | gotowy |
+| 14 koniec | UJ8-15 | B1, 14 start | B1, 14 start | gotowy |
+| 15 | UJ8-16 | B1 | B1 | gotowy |
+| 16 start | UJ8-17 | B1 | B1 | gotowy |
+| 16 koniec | UJ8-17 | B1, 16 start | B1, 16 start | gotowy |
+| 17 | UJ8-18 | B1 | B1 | gotowy |
+| 18 | UJ8-19 | B1, 1 | B1, 1 | gotowy |
+| 19 | UJ8-20 | B2 | B2 | gotowy |
+| 20 | UJ8-21 | B2 | B2 | gotowy |
+| 21 | UJ8-22 | B2 | B2 | gotowy |
+| 22 start | UJ8-23 | B2 | B2 | gotowy |
+| 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | gotowy |
+| 23 start | UJ8-24 | B2 | B2 | gotowy |
+| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 25 | UJ8-26 | B2 | B2 | gotowy |
+| 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 26 koniec | UJ8-27 | B2, 26 start | B2, 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 27 | UJ8-28 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 29 | UJ8-30 | B2 | B2 | gotowy |
+| 30 | UJ9-01 | — | — | gotowy |
+| 31 | UJ9-02 | — | — | gotowy |
+| 32 start | UJ9-03 | — | — | gotowy |
+| 32 koniec | UJ9-03 | 32 start | 32 start | gotowy |
+| 33 | UJ9-04 | 32 koniec | 32 start, 32 koniec | gotowy |
+| 34 | UJ9-05 | 33 | 32 start, 32 koniec, 33 | gotowy |
+| 35 | UJ9-06 | 33 | 32 start, 32 koniec, 33 | gotowy |
+| 36 | UJ9-07 | 33 | 32 start, 32 koniec, 33 | gotowy |
+| 37 start | UJ9-08 | 30, 32 koniec | 30, 32 start, 32 koniec | gotowy |
+| 37 koniec | UJ9-08 | 30, 32 koniec, 37 start | 30, 32 start, 32 koniec, 37 start | gotowy |
+| 38 | UJ9-09 | 37 koniec | 30, 32 start, 32 koniec, 37 start, 37 koniec | gotowy |
+| 39 | UJ9-10 | 33 | 32 start, 32 koniec, 33 | gotowy |
+| 40 | UJ9-11/12 | 37 koniec | 30, 32 start, 32 koniec, 37 start, 37 koniec | gotowy |
+| 41 | UJ9-13 | 39 | 32 start, 32 koniec, 33, 39 | gotowy |
+| 42 start | UJ9-14 | 32 start, 32 koniec | 32 start, 32 koniec | gotowy |
+| 42 koniec | UJ9-14 | 32 start, 32 koniec, 42 start | 32 start, 32 koniec, 42 start | gotowy |
+| 43 | UJ9-15 | — | — | gotowy |
+| 44 | UJ9-16 | — | — | gotowy |
+| 45 | UJ9-17 | 43 | 43 | gotowy |
 
 
 ## 0. Co zmieniam względem planu UJ09 (i dlaczego — z rejestru błędów)
@@ -209,7 +250,7 @@ wynik innego, dziedziczy jego decyzje — telefon, stanowisko, strony, rekwizyty
 | UJ9-04…UJ9-07: cztery „zbliżenia Marty” z rzędu przy telefonie | cztery różne plany/kąty: plan średni (04) → zbliżenie (05) → duże zbliżenie z dołu (06) → plan zbliżony z boku (07) | §11: nie więcej niż dwa razy ten sam plan i kąt; rejestr scen 0–1: ten sam punkt widzenia = „urwana klatka” |
 | UJ9-11 (Tomek patrzy, 2 s) i UJ9-12 (Tomek mówi, 3 s) — ten sam kadr po sobie | jeden klip „UJ9-11/12” (7 s): spojrzenie 2 s, potem kwestia; okno przesunięte o 1,50 s | §3, §10: dwa klipy z jednym cięciem w tym samym kadrze → jedno ujęcie |
 | UJ9-14 3 s: wraca do konsoli i siada | 6 s, tryb klatek, kamera statyczna; krzesło stoi odsunięte od UJ9-03, siada, potem przysuwa się do biurka | S2-L: siadanie i droga między meblami; S2-C |
-| UJ9-08: Tomek „wchodzi w kadr od L i podchodzi” | 5 s (zamiast 3/4), kamera statyczna, droga po WOLNYM pasie podłogi wzdłuż ściany czołowej (od telebimu do telefonu), tryb klatek [było; jest ECHO-224: Tomek schodzi od telebimu przejściem środkowym do lewego końca konsoli Marty, A0.5] | S2-L v2 pkt (1)–(2): początek ruchu = miejsce z poprzedniego ujęcia (Tomek był przy telebimie w UJ9-01) |
+| UJ9-08: Tomek „wchodzi w kadr od L i podchodzi” | 5 s (zamiast 3/4), kamera statyczna, droga po WOLNYM pasie podłogi wzdłuż ściany czołowej (od telebimu do telefonu), tryb klatek [było; jest ECHO-224: Tomek schodzi od telebimu przejściem środkowym do lewego końca konsoli Marty, A0.5] | S2-L v2 pkt (1)–(2): początek ruchu = miejsce z poprzedniego ujęcia (Tomek był przy telebimie w UJ9-01) [D6B r2: było jak obok → jest: start przy lewym końcu 3. rzędu; między UJ9-01 a UJ9-08 mija 46 s i Tomka nie ma w kadrze (UJ9-02…07), więc zszedł poza kadrem; z telebimu byłoby 8–10 m w 2,8 s] |
 | Telefon wewnętrzny „na ścianie po P” (ZAŁOŻENIE wg BEAT L38) — na żadnym obrazie `M02_PSE_SALA_PL_*` go nie ma | było: aparat dodany do referencji na ścianie czołowej (wariant A) → **jest (ECHO-224 = Q39 B): telefon BIURKOWY na pustym stanowisku bezpośrednio obok Marty (po jej LEWEJ, `UJ7-01_start_v5`), sala bez zmian jak w sc. 3 i 6 (A0.5)** | §12 pkt 3 i ECHO-103: rekwizyt musi być na widoku miejsca — telefon biurkowy JEST na referencjach |
 | Szafa „przy ścianie po P”, spojrzenie w UJ9-15 „ku P” | szafa tam, gdzie jest na referencji i w gotowym S2-H: szara, metalowa, DWUDRZWIOWA, przy ścianie czołowej z LEWEJ od telebimu. Spojrzenie Marty w UJ9-15 idzie w LEWO i lekko w górę, ponad monitorami | ECHO-103: rekwizyt musi być tam, gdzie na widoku miejsca; ciągłość ze sc. 2 (S2-H) |
 | Słuchawka „w lewej ręce przy lewym uchu (ucho od strony kamery)” | słuchawka w PRAWEJ ręce przy PRAWYM uchu (strona dalsza od kamery), jak smartfon w sc. 5 — usta i bliższy policzek odsłonięte | §1, §9: pomiar ust tylko na widocznych ustach; ciągłość ze sc. 5 |
@@ -228,14 +269,14 @@ na ŚCIANIE CZOŁOWEJ duży telebim z ZIELONĄ, spokojną mapą Polski i białym
 chowała do niej żółtą teczkę) i roślina w doniczce; na prawo od telebimu czarny panel głośnika, dalej PRAWA ściana sali = rząd
 dużych okien z popołudniowym słońcem (ciepłe smugi na podłodze). Biurka-konsole stoją rzędami przodem do telebimu; na każdym
 dwa monitory, klawiatura, czarny telefon biurkowy; czarne krzesła obrotowe na kółkach. Podłoga jasna, techniczna. Między
-ścianą czołową a pierwszym rzędem biurek jest **wolny pas podłogi** (na `popoludnie` widoczny pod telebimem) — to jedyna droga
-Tomka w UJ9-08. Wzdłuż ściany z oknami biegnie **wolne przejście** na końcach rzędów (`widok_E`: szerokie przejście w stronę
+ścianą czołową a pierwszym rzędem biurek jest **wolny pas podłogi** (na `popoludnie` widoczny pod telebimem) — [D6B r2: było „to jedyna droga
+Tomka w UJ9-08” → jest: w UJ9-08 Tomek idzie przejściem środkowym od lewego końca 3. rzędu, A0.5]. Wzdłuż ściany z oknami biegnie **wolne przejście** na końcach rzędów (`widok_E`: szerokie przejście w stronę
 okien) — [było: droga Marty do telefonu i z powrotem; jest (ECHO-224): Marta tamtędy nie chodzi, A0.5]. Lewy koniec konsoli Marty przylega do **przejścia środkowego** (pas z kanałami kablowymi od drzwi do telebimu, `UJ7-01_start_v5`) — droga Tomka w UJ9-08. **Szklane drzwi** sali (prawy pierwszy plan na `glowny`, klamka-pochwyt
 pionowy) — ZAMKNIĘTE przez całą sekwencję, nikt ich nie dotyka i nie ma ich w kadrze poza UJ9-01.
 
 **Telefon w scenie (ECHO-224, A0.5).** Było — „Telefon ścienny (do dodania na referencji, sek. 5 pkt 1)” na ścianie czołowej między panelem a pierwszym oknem (pełny opis: commit `9e6e671`). Jest — ściana czołowa bez zmian (telebim, szafa, roślina, panel głośnika); Marta odbiera czarny telefon biurkowy (ten sam model co na każdym biurku: skośna obudowa, słuchawka na widełkach wzdłuż lewego boku, spiralny przewód, klawiatura i mały wyświetlacz bez czytelnych znaków, zielona lampka linii) stojący na LEWYM końcu pustego stanowiska bezpośrednio po LEWEJ Marty, przy jego lewym monitorze.
 
-**Stanowisko Marty (jak w sc. 5).** Biurko w drugim rzędzie, w prawej połowie sali, przodem do telebimu; dwa monitory bez
+**Stanowisko Marty (jak w sc. 5).** Biurko w **4. rzędzie od telebimu** [D6B r2: było „w drugim rzędzie”; wg `UJ7-01_start_v5` przed konsolą 3 rzędy, za nią 5. rząd — A0.5], w prawej połowie sali, przodem do telebimu; dwa monitory bez
 czytelnego tekstu, klawiatura, mysz po prawej; JEDEN czarny telefon stacjonarny przy PRAWYM monitorze [`DECYZJE_ORKIESTRATORA_klatki_S6_runda1.md` pkt 2; było: „w lewym tylnym rogu”] (w tej scenie nie dzwoni i nikt
 go nie dotyka). Prawy koniec jej rzędu wychodzi na wolne przejście przy oknach. Krzesło Marty: czarne, obrotowe.
 
@@ -248,7 +289,7 @@ ustawiony tak, żeby drzwi NIE były widoczne.
 Przy telefonie i w rozmowie z Tomkiem: Marta z PRAWEJ, twarzą w LEWO; Tomek z LEWEJ, twarzą w PRAWO (stała zasada ze sc. 2).
 Dyżurna (sama w kadrze) patrzy w LEWO kadru, w stronę przodu sali; Marta odpowiada spojrzeniem w PRAWO-w głąb (przez prawe
 ramię) — zgodne linie wzroku. Kierunek drogi Marty: było — do telefonu w PRAWO kadru (UJ9-03), z powrotem od PRAWEJ (UJ9-14) → jest (ECHO-224) — dwa kroki w LEWO kadru do pustego stanowiska (UJ9-03, kamera z tyłu), powrót dwa kroki w PRAWO (UJ9-14).
-Tomek przychodzi od LEWEJ (od telebimu; jest [ECHO-224]: przejściem środkowym).
+Tomek przychodzi od LEWEJ (od telebimu; jest [ECHO-224]: przejściem środkowym; D6B r2: w UJ9-08 od lewego końca 3. rzędu).
 
 **Barwa:** chłodne, robocze światło sali + ciepłe smugi popołudniowego słońca z okien, jak na `M02_PSE_SALA_PL_popoludnie`
 (to samo, co w sc. 5; RZ-18 planu) — każdy prompt.
@@ -272,9 +313,10 @@ Marta = E01-S06-002/003/004/006/008 (głos „Alicja”), Tomek = E01-S06-005/00
 |---|---|---|---|---|---|---|---|---|---|---|
 | Długopis (czarny) | w PRAWEJ ręce Marty | (poza kadrem, w ręce) | 2,5–3,3 s kładzie go prawą ręką na blacie z prawej od klawiatury | leży na jej biurku (poza kadrem) | leży | leży | leży | leży | leży na blacie z prawej, nikt go nie bierze | leży (jeśli w kadrze) |
 | Krzesło Marty [ECHO-224; było: 3,3–4,3 odsuwa; UJ9-14 2,6–3,6 siada] | wsunięte, Marta siedzi | — | 3,80–4,73 odjeżdża do tyłu przy wstawaniu (skrzyp); zostaje ODSUNIĘTE ok. 0,5 m | odsunięte (w tle) | odsunięte | odsunięte | odsunięte | odsunięte | 3,00–3,93 siada (skrzyp); 3,9–4,6 przysuwa się | wsunięte, siedzi |
+| Krzesło pustego stanowiska obok [D6B r2: było „wsunięte”] | odsunięte ok. 0,5 m od blatu, przodem do biurka (jak `UJ7-01_start_v5`) | — | odsunięte; Marta mija je od strony kamery | odsunięte (w tle) | odsunięte | odsunięte | odsunięte | odsunięte (jeśli w kadrze) | odsunięte; Marta mija je od strony kamery | — |
 | Słuchawka telefonu biurkowego na pustym stanowisku obok [ECHO-224; było: „telefonu ściennego”, 0,3–1,2 podnosi, 3,7–5,0 odwiesza] | na widełkach | na widełkach | na widełkach; zielona lampka miga | 0,09 dłoń na słuchawce; 0,43 schodzi z widełek; 0,5–1,2 PRAWA ręka do PRAWEGO ucha | przy prawym uchu, prawa ręka | do 3,7 s przy uchu; 3,7–4,8 odkłada; 4,80 na widełkach | na widełkach | na widełkach (w tle lub poza kadrem) | na widełkach | — |
 | Marta — miejsce [ECHO-224; było: „od 4,3 s idzie w prawo, wychodzi z kadru”, „stoi przed telefonem ściennym”, „wchodzi od prawej”] | siedzi przy swoim biurku | — | 3,80–4,73 wstaje; 4,8–6,2 dwa kroki w lewo; od 6,2 stoi przed pustym stanowiskiem | stoi przy pustym stanowisku | stoi | stoi | stoi przy pustym stanowisku | stoi; UJ9-13 od 4,2 s odwraca się w prawo i rusza | 1,0–2,3 dwa kroki w prawo; 3,00–3,93 siada | siedzi |
-| Tomek — miejsce [ECHO-224; było: „UJ9-08 idzie od telebimu wzdłuż ściany”, „zostaje przy telefonie”] | stoi na wolnym pasie przed telebimem, lewa połowa kadru | — | — | — | — | — | UJ9-08 schodzi od telebimu przejściem środkowym, staje ok. 1 m z lewej od Marty | stoi z lewej od Marty | poza kadrem (zostaje w przejściu środkowym, LK-05) | poza kadrem |
+| Tomek — miejsce [ECHO-224; było: „UJ9-08 idzie od telebimu wzdłuż ściany”, „zostaje przy telefonie”] | stoi na wolnym pasie przed telebimem, lewa połowa kadru | — | — | — | — | — | UJ9-08 [D6B r2: było „schodzi od telebimu”] idzie przejściem środkowym od lewego końca 3. rzędu (ok. 3 m), staje ok. 1 m z lewej od Marty | stoi z lewej od Marty | poza kadrem (zostaje w przejściu środkowym, LK-05) | poza kadrem |
 | Szafa (szara, dwudrzwiowa) | zamknięta, w tle z lewej od telebimu | — | — | — | — | — | — | — | zamknięta, jeśli w kadrze | UJ9-16: zamknięta, oba skrzydła domknięte, nikt jej nie dotyka |
 | Szklane drzwi sali | zamknięte (prawy pierwszy plan) | poza kadrem | poza kadrem | — | — | — | — | — | poza kadrem | poza kadrem |
 | Telebim (mapa Polski) | zielona, spokojna | — | w tle, zielona | — | — | — | z lewej, zielona | w tle Tomka zielona | zielona | zielona (nieostra) |
@@ -291,11 +333,11 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
 ### UJ9-01 — sala PSE, zwykłe popołudnie: Marta przy konsoli, Tomek przy mapie (bez mowy) — 4 s
 - **Kadr:** plan ogólny sali z wysokości stojącego człowieka, od strony szklanych drzwi na ścianę czołową
   (`M02_PSE_SALA_PL_popoludnie`); bardzo wolny najazd o kilka procent (dozwolony: nikt nie chodzi; bez zmiany planu).
-- **Start:** Marta siedzi przy biurku w drugim rzędzie, PRAWA połowa kadru, widziana z tyłu w 3/4 (`MARTA_38_tyl`), przodem
+- **Start:** Marta siedzi przy biurku w 4. rzędzie od telebimu [D6B r2: było „w drugim rzędzie”], PRAWA połowa kadru, widziana z tyłu w 3/4 (`MARTA_38_tyl`), przodem
   do monitorów, czarny długopis w PRAWEJ ręce nad kartką/klawiaturą. Tomek stoi na wolnym pasie podłogi przed telebimem,
   LEWA połowa kadru, bokiem do telebimu, twarzą w prawo (ku Marcie), puste ręce. Szafa z lewej od telebimu zamknięta.
   W głębi 2–3 nieostrych operatorów siedzi [nieaktualne — A0.1: pełna sala]. Bezpośrednio z LEWEJ Marty, w jej konsoli, puste
-  stanowisko z wsuniętym krzesłem i czarnym telefonem biurkowym (słuchawka na widełkach) na jego lewym końcu, jak na
+  stanowisko z pustym krzesłem odsuniętym ok. 0,5 m od blatu [D6B r2: było „z wsuniętym krzesłem”] i czarnym telefonem biurkowym (słuchawka na widełkach) na jego lewym końcu, jak na
   `UJ7-01_start_v5` [ECHO-224, A0.5]. Szklane drzwi (prawy pierwszy plan) ZAMKNIĘTE.
 - **Sekunda po sekundzie:** 0–1,2 Marta patrzy w lewy monitor, lekko stuka długopisem w blat (oblicza coś); 1,2–2,2 Tomek
   unosi PRAWĄ dłoń i spokojnie wskazuje fragment mapy na telebimie; Marta podnosi wzrok na telebim; 2,2–3,0 Marta kiwa raz
@@ -324,20 +366,22 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
 
 ### UJ9-03 — Marta reaguje, odkłada długopis, wstaje i robi dwa kroki do telefonu biurkowego na pustym stanowisku obok (bez mowy) — 7 s — TRYB KLATEK [ECHO-224]
 > **Ślad (ECHO-224):** było — kadr z przodu-lewej, Marta wstaje, obchodzi krzesło i wychodzi z kadru w prawo wolnym przejściem przy oknach w stronę telefonu ściennego (pełny tekst: commit `9e6e671`, ten plik) → jest — kamera z tyłu, Marta zostaje w kadrze, dwa kroki w LEWO kadru do pustego stanowiska sąsiedniego (A0.5).
-- **Kadr:** plan średni szeroki z tyłu-z prawej: kamera w przejściu między drugim a trzecim rzędem, ok. 2,5 m za krzesłem Marty,
+- **Kadr:** plan średni szeroki z tyłu-z prawej: kamera w przejściu między 4. rzędem (Marty) a 5. rzędem [D6B r2: było „między drugim a trzecim
+  rzędem”], ok. 2,5 m za krzesłem Marty,
   na wysokości oczu stojącego człowieka; Marta przy swoim biurku w PRAWEJ połowie kadru, widziana w 3/4 z tyłu (`MARTA_38_tyl`);
-  puste stanowisko sąsiednie (ta sama konsola, po LEWEJ Marty, krzesło wsunięte) w środkowo-lewej części kadru, czarny telefon
+  puste stanowisko sąsiednie (ta sama konsola, po LEWEJ Marty, puste krzesło odsunięte ok. 0,5 m od blatu, przodem do biurka [D6B r2: było „krzesło
+  wsunięte”]) w środkowo-lewej części kadru, czarny telefon
   biurkowy na jego LEWYM końcu przy lewym monitorze; w głębi z lewej u góry telebim z zieloną mapą, z prawej okna. Rząd za
   kamerą poza kadrem. Kamera STATYCZNA. Geografia jak `UJ7-01_start_v5.jpg` (kanon sc. 6), tylko bliżej.
 - **Metoda:** pierwsza klatka: Marta siedzi przodem do monitorów, długopis w prawej ręce, krzesło wsunięte; ostatnia klatka:
   krzesło Marty odsunięte ok. 0,5 m i puste, długopis na blacie z prawej od klawiatury, Marta STOI przed pustym stanowiskiem
-  obok, przodem do jego telefonu, prawa dłoń ok. 10 cm nad słuchawką (słuchawka na widełkach). Obie do akceptacji właściciela.
+  obok, z LEWEJ strony jego odsuniętego krzesła, przodem do jego telefonu, prawa dłoń ok. 10 cm nad słuchawką (słuchawka na widełkach). Obie do akceptacji właściciela.
 - **Sekunda po sekundzie (czasy efektów ze stemu v3, A0.5):** 0–1,0 patrzy w monitor (zapas); 1,0–2,0 odwraca głowę przez
   PRAWE ramię w prawo-w głąb sali (ku dyżurnej), brwi lekko w górę — twarz w profilu ku kamerze; 2,0–2,5 jedno krótkie
   kiwnięcie; 2,5–3,0 PRAWA ręka z długopisem schodzi do blatu; **3,00 długopis dotyka blatu z prawej od klawiatury (stuk
   3,00–3,23)**; 3,3–3,8 obie dłonie na krawędzi blatu, ciężar do przodu; **3,80–4,73 wstaje — krzesło odjeżdża do tyłu od
   nacisku łydek ok. 0,5 m (skrzyp 3,80–4,73)**, zostaje ODSUNIĘTE, nie przewraca się; 4,73–4,8 stoi wyprostowana; 4,8–6,2 robi
-  DWA spokojne kroki w LEWO kadru wzdłuż krawędzi konsoli (między blatem a odsuniętym krzesłem) do pustego stanowiska obok;
+  DWA spokojne kroki w LEWO kadru wzdłuż krawędzi konsoli (między blatem a odsuniętym krzesłem) do pustego stanowiska obok, puste krzesło sąsiadki mija od strony kamery (za oparciem), nie dotyka go [D6B r2];
   6,2–7,0 staje przodem do jego telefonu, patrzy na migającą zieloną lampkę linii, PRAWA dłoń unosi się nad słuchawkę.
 - **Dźwięk:** długopis 3,00–3,23; krzesło przy wstawaniu 3,80–4,73 (oba w audio v3, bez zmian); kroków nie ma w audio i nie
   dodajemy; telefon nie dzwoni (w audio nie ma dzwonka — wywołanie zapowiada dyżurna, „Numer trzy”).
@@ -406,18 +450,19 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
   stuk słuchawki poza 4,60–5,00.
 
 ### UJ9-08 — Marta stoi przez chwilę; Tomek podchodzi przejściem środkowym (bez mowy) — 5 s — TRYB KLATEK [ECHO-224]
-> **Ślad (ECHO-224):** było — kamera na ścianę czołową z telefonem ściennym, Tomek idzie wolnym pasem wzdłuż ściany czołowej (baza B3) → jest — Tomek schodzi od telebimu przejściem środkowym do lewego końca konsoli Marty (A0.5).
+> **Ślad (ECHO-224):** było — kamera na ścianę czołową z telefonem ściennym, Tomek idzie wolnym pasem wzdłuż ściany czołowej (baza B3) → jest — Tomek schodzi od telebimu przejściem środkowym do lewego końca konsoli Marty (A0.5). **D6B r2:** było — start przed telebimem (ok. 8–10 m w 2,8 s) → jest — start w przejściu przy lewym końcu 3. rzędu (ok. 2,5–3 m, zwykły krok); audio i montaż bez zmian.
 - **Kadr:** plan średni szeroki, DWÓJKA: kamera w przejściu środkowym (to z kanałami kablowymi, widoczne na `UJ7-01_start_v5`),
   ok. 4 m za konsolą Marty, na wysokości oczu, patrzy na ścianę czołową; w głębi telebim z zieloną mapą; Marta przy PRAWEJ
   połowie kadru, stoi przy pustym stanowisku (lewy koniec konsoli przylega do przejścia), widziana z boku w 3/4 z tyłu;
-  Tomek na początku na wolnym pasie przed telebimem, środkowo-lewa część kadru, w głębi. Kamera STATYCZNA. „EXACTLY TWO
+  Tomek na początku w przejściu środkowym przy lewym końcu 3. rzędu (ok. 3 m przed Martą), środkowo-lewa część kadru, w
+  głębi [D6B r2: było „na wolnym pasie przed telebimem”]. Kamera STATYCZNA. „EXACTLY TWO
   people in the foreground”.
-- **Metoda:** pierwsza klatka: Marta stoi przy pustym stanowisku (słuchawka na widełkach), Tomek w głębi przed telebimem
-  (tam, gdzie był w UJ9-01); ostatnia klatka: Tomek stoi w przejściu ok. 1 m z LEWEJ od Marty, oboje twarzami do siebie
+- **Metoda:** pierwsza klatka: Marta stoi przy pustym stanowisku (słuchawka na widełkach), Tomek w głębi w przejściu środkowym
+  przy lewym końcu 3. rzędu [D6B r2: było „przed telebimem (tam, gdzie był w UJ9-01)”; od UJ9-01 zszedł tu poza kadrem]; ostatnia klatka: Tomek stoi w przejściu ok. 1 m z LEWEJ od Marty, oboje twarzami do siebie
   (Tomek w prawo, Marta w lewo). Obie do akceptacji.
-- **Sekunda po sekundzie:** 0–1,0 Marta stoi nieruchomo przodem do telefonu, oczy w jednym punkcie, oddech płytki; Tomek przed
-  telebimem patrzy na nią, brwi minimalnie ściągnięte; 1,0–3,8 Tomek idzie spokojnie przejściem środkowym w stronę kamery,
-  wzdłuż lewego końca pierwszego rzędu; 3,8–4,3 skręca ku Marcie i staje ok. 1 m z lewej od niej; 4,0–4,5 Marta odwraca
+- **Sekunda po sekundzie:** 0–1,0 Marta stoi nieruchomo przodem do telefonu, oczy w jednym punkcie, oddech płytki; Tomek przy
+  lewym końcu 3. rzędu patrzy na nią [D6B r2: było „przed telebimem”], brwi minimalnie ściągnięte; 1,0–3,8 Tomek idzie spokojnie przejściem środkowym w stronę kamery,
+  ok. 2,5–3 m, 4 zwykłe kroki (ok. 1 m/s) [D6B r2: było „wzdłuż lewego końca pierwszego rzędu” — 8–10 m w 2,8 s]; 3,8–4,3 skręca ku Marcie i staje ok. 1 m z lewej od niej; 4,0–4,5 Marta odwraca
   głowę i ramiona w lewo, ku niemu; 4,5–5,0 stoją, patrzą na siebie, usta zamknięte. W audio v3 nie ma tu efektów.
 - **Koniec:** = ostatnia klatka.
 - **NIGDY:** Tomek przechodzi przez biurko lub krzesło; ktoś mówi; Marta dotyka telefonu; kamera się rusza.
@@ -481,7 +526,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
   blacie), ale Marta odwrócona już w PRAWO, ku swojemu krzesłu, prawa dłoń opuszczona; ostatnia klatka = pierwsza klatka UJ9-03
   (siedzi przodem do monitorów, krzesło wsunięte) z długopisem leżącym na blacie, dłonie na klawiaturze. Do akceptacji.
 - **Sekunda po sekundzie (stem v3):** 0–1,0 stoi przy pustym stanowisku, patrzy na swoje krzesło; 1,0–2,3 dwa spokojne kroki w
-  PRAWO kadru wzdłuż konsoli; 2,3–2,9 staje przy odsuniętym krześle (po jego lewej stronie), lewą ręką przytrzymuje oparcie;
+  PRAWO kadru wzdłuż konsoli, za oparciem odsuniętego pustego krzesła sąsiadki (nie dotyka go) [D6B r2]; 2,3–2,9 staje przy odsuniętym krześle (po jego lewej stronie), lewą ręką przytrzymuje oparcie;
   **3,00–3,93 siada — krzesło ugina się i przyjmuje ciężar (skrzyp 3,00–3,93, szczyt 3,75)**; 3,9–4,6 przysuwa się z krzesłem do
   biurka (stopami), dłonie kładzie na klawiaturze; 4,6–6,0 patrzy w monitor, twarz neutralna, plecy proste, dłonie nieruchomo.
 - **Dźwięk:** krzesło 3,00–3,93 (w audio v3); od siadania samo tło (DZW L62); klawiszy w tym ujęciu nie ma (wracają w UJ9-17

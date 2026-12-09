@@ -76,43 +76,80 @@ Download each image when a block's „Dołącz” field names it. You may also d
 1. STYL frames (step 1).
 2. Brief sections 1–7 (step 2).
 3. Section 5, base blocks **B1, B2** in this order (ECHO-224: blocks B3 and B4 were removed; earlier text said „B1, B2, B3, B4”). Their results (`E01_SC07_BAZA_*.png`) are images YOU make. Later blocks attach them as „wynik bloku …”: use your own earlier result, not a repository file.
-4. Section 5, **blocks 1–45** in order. For each block:
+4. Section 5: make **only the blocks and frames listed in table A** below (status „gotowy”), in the order of the table [D6B r2: było „Section 5, **blocks 1–45** in order” → jest: only table A; the frames of table B are not for generation now, BG-04]. For each block:
    - download every repository path in its „Dołącz” field, using the prefix rule;
    - use the prompt and the negative prompt exactly as written;
    - in blocks marked TRYB KLATEK (start + koniec), make the start frame and the end frame as two separate images, each in its own message.
-   - **Dependency matrix** (identical to brief section 5.0 and to the scene 8 shot card, A0.5). „Dołącza wynik bloku” = attach YOUR result of that block; a block that attaches another block's result inherits its decisions (phone, desk, sides, props). An end frame always attaches the start frame of the same block. Make a block only after every block it attaches is done:
+   - **Dependency matrix** (the same rows as brief section 5.0 and the scene 8 shot card, A0.5; generated from the „Dołącz” fields of the brief, one row per frame). „Dołącza wynik bloku” = attach YOUR result of that block or frame; „Dziedziczy decyzje z” = every block it depends on, directly or through another block (phone, desk, sides, props). An end frame always attaches the start frame of the same block and the same files. „B1” in blocks 1 and 18 = your B1 result if you made it (otherwise the M09 image named in the block). Make a frame only after every frame it attaches is done.
 
-| Blok | Ujęcie | Dołącza wynik bloku | Dziedziczy decyzje z |
-|---|---|---|---|
-| B1 | baza laboratorium (sc. 7) | — | — |
-| B2 | baza kuchnia (sc. 7) | — | — |
-| ~~B3~~, ~~B4~~ | ~~bazy z telefonem ściennym (sc. 8)~~ — usunięte (ECHO-224) | — | — |
-| 1 | UJ8-01 | — | — |
-| 2–17 | UJ8-02…UJ8-18 | B1 | B1 |
-| 18 | UJ8-19 | 1 (`E01_SC07_UJ8-01_start.png`) | 1 |
-| 19–29 | UJ8-20…UJ8-30 | B2 | B2 |
-| 6, 14, 16, 22, 23, 26 — klatka końcowa | UJ8-07, -15, -17, -23, -24, -27 | klatka startowa tego samego bloku | klatka startowa tego bloku |
-| 30 | UJ9-01 | — | — |
-| 31 | UJ9-02 | — | — |
-| 32 start | UJ9-03 | — | — |
-| 32 koniec | UJ9-03 | 32 start | 32 start |
-| 33 | UJ9-04 | 32 koniec | 32 |
-| 34 | UJ9-05 | 33 | 33 → 32 |
-| 35 | UJ9-06 | 33 | 33 → 32 |
-| 36 | UJ9-07 | 33 | 33 → 32 |
-| 37 start | UJ9-08 | 32 koniec; 30 | 32, 30 |
-| 37 koniec | UJ9-08 | 37 start | 37 start → 32, 30 |
-| 38 | UJ9-09 | 37 koniec | 37 → 32, 30 |
-| 39 | UJ9-10 | 33 | 33 → 32 |
-| 40 | UJ9-11/12 | 37 koniec | 37 → 32, 30 |
-| 41 | UJ9-13 | 39 | 39 → 33 → 32 |
-| 42 start | UJ9-14 | 32 koniec; 32 start | 32 |
-| 42 koniec | UJ9-14 | 42 start; 32 start | 42 start → 32 |
-| 43 | UJ9-15 | — | — |
-| 44 | UJ9-16 | — | — |
-| 45 | UJ9-17 | 43 | 43 |
+**Table A — frames to make (status „gotowy”):**
 
-5. **Skip** blocks marked **WSTRZYMANE** (small Aga, decision D2). In block 23 make only the start frame; its end frame is held.
+<!-- MACIERZ-GOTOWE -->
+| Blok | Ujęcie | Dołącza wynik bloku | Dziedziczy decyzje z | Status |
+|---|---|---|---|---|
+| B1 | baza laboratorium (sc. 7) | — | — | gotowy |
+| B2 | baza kuchnia (sc. 7) | — | — | gotowy |
+| 1 | UJ8-01 | B1 | B1 | gotowy |
+| 2 | UJ8-02 | B1 | B1 | gotowy |
+| 3 | UJ8-03 | B1 | B1 | gotowy |
+| 4 | UJ8-04 | B1 | B1 | gotowy |
+| 5 | UJ8-05/06 | B1 | B1 | gotowy |
+| 6 start | UJ8-07 | B1 | B1 | gotowy |
+| 6 koniec | UJ8-07 | B1, 6 start | B1, 6 start | gotowy |
+| 7 | UJ8-08 | B1 | B1 | gotowy |
+| 8 | UJ8-09 | B1 | B1 | gotowy |
+| 9 | UJ8-10 | B1 | B1 | gotowy |
+| 10 | UJ8-11 | B1 | B1 | gotowy |
+| 11 | UJ8-12 | B1 | B1 | gotowy |
+| 12 | UJ8-13 | B1 | B1 | gotowy |
+| 13 | UJ8-14 | B1 | B1 | gotowy |
+| 14 start | UJ8-15 | B1 | B1 | gotowy |
+| 14 koniec | UJ8-15 | B1, 14 start | B1, 14 start | gotowy |
+| 15 | UJ8-16 | B1 | B1 | gotowy |
+| 16 start | UJ8-17 | B1 | B1 | gotowy |
+| 16 koniec | UJ8-17 | B1, 16 start | B1, 16 start | gotowy |
+| 17 | UJ8-18 | B1 | B1 | gotowy |
+| 18 | UJ8-19 | B1, 1 | B1, 1 | gotowy |
+| 19 | UJ8-20 | B2 | B2 | gotowy |
+| 20 | UJ8-21 | B2 | B2 | gotowy |
+| 21 | UJ8-22 | B2 | B2 | gotowy |
+| 22 start | UJ8-23 | B2 | B2 | gotowy |
+| 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | gotowy |
+| 23 start | UJ8-24 | B2 | B2 | gotowy |
+| 25 | UJ8-26 | B2 | B2 | gotowy |
+| 29 | UJ8-30 | B2 | B2 | gotowy |
+| 30 | UJ9-01 | — | — | gotowy |
+| 31 | UJ9-02 | — | — | gotowy |
+| 32 start | UJ9-03 | — | — | gotowy |
+| 32 koniec | UJ9-03 | 32 start | 32 start | gotowy |
+| 33 | UJ9-04 | 32 koniec | 32 start, 32 koniec | gotowy |
+| 34 | UJ9-05 | 33 | 32 start, 32 koniec, 33 | gotowy |
+| 35 | UJ9-06 | 33 | 32 start, 32 koniec, 33 | gotowy |
+| 36 | UJ9-07 | 33 | 32 start, 32 koniec, 33 | gotowy |
+| 37 start | UJ9-08 | 30, 32 koniec | 30, 32 start, 32 koniec | gotowy |
+| 37 koniec | UJ9-08 | 30, 32 koniec, 37 start | 30, 32 start, 32 koniec, 37 start | gotowy |
+| 38 | UJ9-09 | 37 koniec | 30, 32 start, 32 koniec, 37 start, 37 koniec | gotowy |
+| 39 | UJ9-10 | 33 | 32 start, 32 koniec, 33 | gotowy |
+| 40 | UJ9-11/12 | 37 koniec | 30, 32 start, 32 koniec, 37 start, 37 koniec | gotowy |
+| 41 | UJ9-13 | 39 | 32 start, 32 koniec, 33, 39 | gotowy |
+| 42 start | UJ9-14 | 32 start, 32 koniec | 32 start, 32 koniec | gotowy |
+| 42 koniec | UJ9-14 | 32 start, 32 koniec, 42 start | 32 start, 32 koniec, 42 start | gotowy |
+| 43 | UJ9-15 | — | — | gotowy |
+| 44 | UJ9-16 | — | — | gotowy |
+| 45 | UJ9-17 | 43 | 43 | gotowy |
+
+5. **Table B — wstrzymane — czeka na: …** Do NOT make these frames and do NOT use their prompts, even though the brief still contains them; the owner will send a new instruction when a frame is released. A frame that attaches a held frame is held too (column Status). [D6B r2: było „**Skip** blocks marked **WSTRZYMANE** (small Aga, decision D2). In block 23 make only the start frame; its end frame is held.” → jest: table B, generated from the brief headers with inherited statuses, BG-04/BG-05.]
+
+<!-- MACIERZ-WSTRZYMANE -->
+| Blok | Ujęcie | Dołącza wynik bloku | Dziedziczy decyzje z | Status |
+|---|---|---|---|---|
+| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 26 koniec | UJ8-27 | B2, 26 start | B2, 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 27 | UJ8-28 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+| 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi (D2 rozstrzygnięte w ECHO-223; obraz wzorcowy jeszcze nie przyjęty) |
+
 6. Scene 8 blocks 30–45: **D6 is decided (ECHO-224 = Q39 B)** — make them in order. Earlier text: „Skip blocks marked ZALEŻNE OD D6 (the wall phone), including B3 and B4 …” — no longer valid. In scene 8 Marta answers the black DESK telephone on the empty desk directly to her LEFT (as in `UJ7-01_start_v5.jpg`); the room stays exactly as in scenes 3 and 6. Use each prompt and negative prompt exactly as written.
 
 ## Step 5. Rules for every image (they override everything else)
