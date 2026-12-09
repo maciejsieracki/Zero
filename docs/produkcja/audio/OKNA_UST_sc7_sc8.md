@@ -116,11 +116,11 @@ mierzyłem ramki 10 ms w odległości do 20 dB od szczytu, a wynik podaję w sek
 |---|---|---|---|
 | UJ8-02 | strzałka 0–1,5; znak Very 1,5–3,0 | kreda 0,30–1,15; 1,85–2,70 | tak |
 | UJ8-07 | Vera siada 0,8–1,8; Marek 1,5–3,0 | krzesło 1,30–1,44; 2,40–2,60 | tak |
-| UJ8-15 | wstaje 0,6–1,8; zgarnia kartki 3,5–5,0 | krzesło 0,90–1,96; kartki 3,60–5,16 | tak |
+| UJ8-15 | wstaje 0,6–1,8; zgarnia kartki od 3,5, szelest do ok. 4,2 | krzesło 0,90–1,96; kartki 3,46–4,22 [r4: było 3,60–5,16 — okno pomiaru obejmowało stos kartek z UJ8-16 od 4,96] | tak |
 | UJ8-16 | składa 0–1,1; stuk 4,7; bierze stos 4,7–7,0 | 0,10–0,67; 4,70; 5,60–6,15 | tak |
 | UJ8-17 | wstaje 3,5–4,9 (było 4,0–5,0 w r2) | krzesło 3,50–4,13 (JSON 3,50–4,86) | poprawione |
 | UJ8-18 | klamka 0,8; drzwi zamknięte 2,7 | 0,80; 2,70 | tak |
-| UJ8-20 | przewraca kartkę ok. 2,3 (było 2,5) | 2,28 | poprawione |
+| UJ8-20 | przewraca kartkę ok. 2,4 (r4: było 2,3; pierwotnie 2,5) | szelest 2,27–3,21, pierwszy szczyt 2,28, środek energii 2,75 | poprawione |
 | UJ8-23 | kartki 3,6–4,3; wstaje 3,9–5,3 (było „w pauzie”) | kartki 3,64–4,36; krzesło 3,90–5,30 | poprawione |
 | UJ8-24 | bieg 0,5–2,6 | 0,40–2,52 | tak |
 | UJ8-27 | bieg Agi 0,3–1,3; wydruk 2,0–2,8 | 0,30–1,21; 2,10 | tak |

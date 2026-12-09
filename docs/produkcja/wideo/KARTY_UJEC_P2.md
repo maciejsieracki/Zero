@@ -143,7 +143,7 @@ P2-010 → P2-011 = 2,89 s (wyjątek akcji w osi JSON); P2-001 → P2-002 = 3,19
 | UJ8-24 „kamera podążająca za dzieckiem” | kamera STATYCZNA, droga Agi po wolnej podłodze (dywanik na środku) opisana; TRYB KLATEK | S2-L v2: ruch postaci między meblami + ruchoma kamera = przechodzenie przez meble |
 | UJ8-25 „Aga chwyta fartuch mamy” (tylko BEAT 20) | bez fartucha i bez chwytania: Vera nie ma fartucha na referencji; Aga staje obok i patrzy w górę | strój z referencji, nie ze scenariusza/beatów (dodatki sc. 02) |
 | UJ8-28 bierze Agę na ręce, okno 1,30–3,17 | najpierw podnosi (0,3–1,8 s), potem mówi: okno przesunięte o +1,00 s → 2,30–4,17; klip 7 s | S2-C: akcja fizyczna kończy się PRZED oknem mowy |
-| UJ8-23 „(wstaje, idzie)” w środku kwestii | „Pod czerwonym.” na siedząco, wstaje w pauzie wewnątrz nagrania, „Już widzę.” na stojąco, potem wychodzi; 7 s; TRYB KLATEK; miejsce pauzy z odsłuchu (sek. 5) | S2-C; S2-L |
+| UJ8-23 „(wstaje, idzie)” w środku kwestii | „Pod czerwonym.” na siedząco, wstaje w pauzie wewnątrz nagrania, „Już widzę.” na stojąco, potem wychodzi [ECHO-213 r4: nieaktualne — obowiązuje wariant A0.2: obie frazy na siedząco, wstaje 3,9–5,3 s klipu]; 7 s; TRYB KLATEK; miejsce pauzy z odsłuchu (sek. 5) | S2-C; S2-L |
 | Napis „WARSAW. 29 YEARS AGO” w UJ8-01 (dawniej „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.”) [ECHO-152] | tylko w montażu (prompt: zero tekstu w kadrze); równania na tablicy jako schemat bez liter i cyfr | AN3 R-45; generator psuje napisy |
 | Kuchnia: Vera przy kuchence L, Marek P (PROPOZYCJA), a referencja `M10…glowny` ma kuchenkę po PRAWEJ | referencja kuchni odbita w lustrze (bez kosztu): kuchenka z lewej, stół z prawej — oś planu zachowana | oś akcji; referencja zgodna z inscenizacją (§12 pkt 3) |
 | Tło dźwiękowe laboratorium „szum wentylacji” (BEAT L20) | „cicha sala, odległa cisza budynku” — BEZ szumu wentylacji i bez buczenia (kontrola pasma < 200 Hz) | dodatki sc. 02: tło z buczeniem / „szum” |
@@ -377,7 +377,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   kadru), bokiem, dłonie na kartkach; Vera siedzi; jego krzesło puste w miejscu.
 - **Sekunda po sekundzie:** 0–0,6 Marek odrywa wzrok od Very, patrzy w dół; 0,6–1,8 wstaje (dłonie na kolanach), krzesło
   zostaje; 1,8–3,5 dwa spokojne kroki w PRAWO kadru po wolnej podłodze, obok swojego krzesła, do blatu; 3,5–5,0 staje przy
-  blacie bokiem do kamery i zaczyna zgarniać kartki obiema rękami; Vera siedzi, patrzy w dół, usta zamknięte.
+  blacie bokiem do kamery i zaczyna zgarniać kartki obiema rękami (szelest kartek w stemie efektów 3,46–4,22 s, potem dłonie nieruchomo na kartkach) [ECHO-213 r4: było bez czasu szelestu; w OKNA_UST r3 błędnie 3,60–5,16 — do 5,16 doliczono stos z UJ8-16]; Vera siedzi, patrzy w dół, usta zamknięte.
 - **Dźwięk:** krzesło przy wstawaniu, szelest kartek (z klatek); kroków nie dodajemy.
 - **Koniec:** = ostatnia klatka; drzwi w tle zamknięte.
 - **NIGDY:** Marek nie przechodzi przez krzesło; Vera nie wstaje.
@@ -427,7 +427,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Kadr:** KA, plan ogólny (`M10…glowny_lustro`, poszerzony — sek. 5), kamera statyczna. Vera LEWA przy kuchence, Marek PRAWY
   na tylnym krześle przy stole (przed kredensem), twarzą do kamery. „EXACTLY TWO people”. Krzesełko dziecięce PUSTE przy ścianie.
 - **Sekunda po sekundzie:** 0–4,0 Vera stoi przy kuchence bokiem, prawą ręką miesza drewnianą łyżką w garnku (pokrywka leży
-  na blacie); Marek czyta kilka luźnych kartek trzymanych w LEWEJ ręce, prawa na stole, ok. 2,3 s [ECHO-213 r3: było ok. 2,5 s; dźwięk kartki 2,28 s] przewraca kartkę; nikt nie
+  na blacie); Marek czyta kilka luźnych kartek trzymanych w LEWEJ ręce, prawa na stole, ok. 2,4 s [ECHO-213 r4: było ok. 2,3 s (r3), ok. 2,5 s (pierwotnie); szelest kartki w stemie efektów 2,27–3,21 s, pierwszy szczyt 2,28, 10 % energii 2,29, środek energii 2,75; ECHO-222] przewraca kartkę; nikt nie
   mówi.
 - **Dźwięk:** łyżka o garnek (cicho), z pokoju poza kadrem zabawa dziecka (SCEN L499); bez buczenia lodówki.
 - **Koniec:** jak start.
@@ -449,7 +449,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-013: było 1,50–4,19 → jest **1,50–4,28** (s sceny 105,33–108,11; pauzy w klipie: —).
 - **Dźwięk:** łyżka o garnek (cicho, nie na słowach).
 
-### UJ8-23 — „Pod czerwonym. (wstaje, idzie) Już widzę.” (okno Dąbrowskiego) — 7 s (zamiast 6) — TRYB KLATEK
+### UJ8-23 — „Pod czerwonym. (wstaje, idzie) Już widzę.” [ECHO-213 r4: nieaktualne — obowiązuje wariant A0.2: obie frazy na siedząco, wstaje 3,9–5,3 s klipu] (okno Dąbrowskiego) — 7 s (zamiast 6) — TRYB KLATEK
 - **Kadr:** KA, plan średni-ogólny (ciaśniejszy niż UJ8-20): stół, tylne krzesło, przejście; Vera z lewej przy kuchence (w tle,
   miesza). Kamera STATYCZNA (bez ujęcia przez ramię). „EXACTLY TWO people”.
 - **Metoda:** pierwsza klatka = Marek siedzi z kartkami; ostatnia klatka: puste przejście, krzesło odsunięte, kartki na stole.
@@ -547,7 +547,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
    - E01-P2-002 „Masz rację. Diabeł tkwi w wariancie rs1799945.” — 6,55 s mowy na 7 słów (plan: ok. 2,8 s): jak czytany
      identyfikator, czy nie ma długich pauz.
    - E01-P2-014 „Pod czerwonym. (wstaje, idzie) Już widzę.” — sprawdzić, czy didaskalium „wstaje, idzie” NIE zostało
-     przeczytane; gdzie jest pauza między frazami (moment wstania w UJ8-23).
+     przeczytane; gdzie jest pauza między frazami (moment wstania w UJ8-23) [ECHO-213 r4: nieaktualne — obowiązuje wariant A0.2: obie frazy na siedząco, wstaje 3,9–5,3 s klipu].
    - E01-P2-001 — 10,45 s (plan 8,8 s); tylko potwierdzić tempo.
    - E01-P2-015, -016 — tekst nagrany po polsku, a SCEN mówi „po norwesku — napisy polskie” (Q-06 planu); decyzja, czy zostaje.
    - Śmiech Agi (UJ8-28, -29) i zabawa dziecka w tle — nie ma ich w audio; osobny dźwięk do przygotowania (płatny, nie robię).
