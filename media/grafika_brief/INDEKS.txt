@@ -53,8 +53,8 @@ media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg
     what: dispatch room main view; shows the grey two-door cabinet (UJ9-16)
     attach to: block 44 (UJ9-16)
 media/referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v6.jpg
-    what: full dispatch room, afternoon (scene 8); base for block B3
-    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block B3, block 30 (UJ9-01)
+    what: full dispatch room, afternoon (scene 8); scene 8 room base together with REF_sala_pelna_FINAL_do_akceptacji.jpg (ECHO-225); room exactly as in scenes 3 and 6, no wall telephone (ECHO-224)
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block 30 (UJ9-01), block 32 (UJ9-03), block 37 (UJ9-08)
 media/referencje/miejsca/M02_PSE_SALA_PL_widok_S_v5.jpg
     what: dispatch room back wall (duty officer background, UJ9-02); do not show the glass doors
     attach to: block 31 (UJ9-02)
@@ -64,6 +64,9 @@ media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg
 media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg
     what: family kitchen (scene 7); must be MIRRORED in block B2 before use
     attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block B2
+media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg
+    what: full dispatch room board, accepted as the scene 8 room base (ECHO-225)
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block 30 (UJ9-01), block 32 (UJ9-03), block 37 (UJ9-08)
 media/referencje/postacie/AGA_dzis34_glowny.jpg
     what: character reference: AGA_dzis34_glowny
     attach to: optional: named in sections 3-4 of the brief (characters / locations), not tied to one block
@@ -102,7 +105,7 @@ media/referencje/postacie/MARTA_38_profil_prawo.jpg
     attach to: optional: named in sections 3-4 of the brief (characters / locations), not tied to one block
 media/referencje/postacie/MARTA_38_tyl.jpg
     what: character reference: MARTA_38_tyl
-    attach to: block 30 (UJ9-01), block 41 (UJ9-13), block 42 (UJ9-14)
+    attach to: block 30 (UJ9-01), block 32 (UJ9-03), block 41 (UJ9-13), block 42 (UJ9-14)
 media/referencje/postacie/TOMEK_35_3_4_prawo.jpg
     what: character reference: TOMEK_35_3_4_prawo
     attach to: block 38 (UJ9-09), block 40 (UJ9-11/12)
@@ -129,10 +132,10 @@ media/scena2/wideo/S2-H_klatka_3.5s.png
     attach to: block 44 (UJ9-16)
 media/scena5/klatki/S6-stanowisko_ref_v6.jpg
     what: Marta's desk, canon from scene 6
-    attach to: block 32 (UJ9-03), block 42 (UJ9-14), block 43 (UJ9-15)
-media/scena5/klatki/UJ7-02_start_v6.jpg
-    what: accepted scene 6 frame; the card derives the UJ9-03 framing from it
-    attach to: block 32 (UJ9-03)
+    attach to: block 32 (UJ9-03), block 33 (UJ9-04), block 36 (UJ9-07), block 42 (UJ9-14), block 43 (UJ9-15)
+media/scena5/klatki/UJ7-01_start_v5.jpg
+    what: accepted scene 6 frame: empty desk directly to Marta's LEFT with the desk telephone (ECHO-224)
+    attach to: FIRST MESSAGE (WKLEJ NAJPIERW); block 30 (UJ9-01), block 32 (UJ9-03), block 33 (UJ9-04), block 37 (UJ9-08)
 media/scena5/klatki/UJ7-11_start_v5.jpg
     what: accepted scene 6 frame; canon of the room background
     attach to: optional: named in sections 3-4 of the brief (characters / locations), not tied to one block

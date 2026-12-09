@@ -391,7 +391,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-010: było 1,30–4,51 → jest **1,30–4,53** (s sceny 75,30–78,53; pauzy w klipie: 2,30–2,63).
 - **Koniec:** Marek stoi przy blacie ze stosem kartek w obu rękach.
 
-### UJ8-17 — „Będę na ósmą. Dobranoc.” (ECHO-209, P2-011: do nagrania) — Vera wstaje i odchodzi ku drzwiom (okno Very) — 7 s (zamiast 6) — TRYB KLATEK
+### UJ8-17 — „Będę na ósmą. Dobranoc.” (ECHO-209, P2-011: nagrane — `E01-P2-011_v3.mp3` w audio sc. 7 v6, okno 1,51–3,75 wg A0.4 / OKNA_UST [PORZADKI-sc7-sc8: było „P2-011: do nagrania”]) — Vera wstaje i odchodzi ku drzwiom (okno Very) — 7 s (zamiast 6) — TRYB KLATEK
 - **Kadr:** K1, plan średni Very (nie zbliżenie), siedzi na wschodnim krześle; w głębi z prawej Marek przy blacie (mały,
   nieostry, plecami), w głębi na środku ściana z DRZWIAMI ZAMKNIĘTYMI. Kamera STATYCZNA. „EXACTLY TWO people”.
 - **Metoda:** pierwsza klatka: Vera siedzi, Marek w tle przy blacie; ostatnia klatka: Vera plecami do kamery ok. 1,5 m przed
@@ -427,7 +427,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Kadr:** KA, plan ogólny (`M10…glowny_lustro`, poszerzony — sek. 5), kamera statyczna. Vera LEWA przy kuchence, Marek PRAWY
   na tylnym krześle przy stole (przed kredensem), twarzą do kamery. „EXACTLY TWO people”. Krzesełko dziecięce PUSTE przy ścianie.
 - **Sekunda po sekundzie:** 0–4,0 Vera stoi przy kuchence bokiem, prawą ręką miesza drewnianą łyżką w garnku (pokrywka leży
-  na blacie); Marek czyta kilka luźnych kartek trzymanych w LEWEJ ręce, prawa na stole, ok. 2,4 s [ECHO-213 r4: było ok. 2,3 s (r3), ok. 2,5 s (pierwotnie); szelest kartki w stemie efektów 2,27–3,21 s, pierwszy szczyt 2,28, 10 % energii 2,29, środek energii 2,75; ECHO-222] przewraca kartkę; nikt nie
+  na blacie); Marek czyta kilka luźnych kartek trzymanych w LEWEJ ręce, prawa na stole, ok. 2,4 s [ECHO-213 r4: było ok. 2,3 s (r3), ok. 2,5 s (pierwotnie); kartka w stemie efektów 2,38–3,08 s, szczyt 2,52 [PORZADKI-sc7-sc8: było „szelest kartki 2,27–3,21 s, pierwszy szczyt 2,28, 10 % energii 2,29, środek energii 2,75” — 2,28 to łyżka w garnku; jest wg osi `os_v6.json` i FC_KARTY_ECHO213]; ECHO-222] przewraca kartkę; nikt nie
   mówi.
 - **Dźwięk:** łyżka o garnek (cicho), z pokoju poza kadrem zabawa dziecka (SCEN L499); bez buczenia lodówki.
 - **Koniec:** jak start.
@@ -454,7 +454,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   miesza). Kamera STATYCZNA (bez ujęcia przez ramię). „EXACTLY TWO people”.
 - **Metoda:** pierwsza klatka = Marek siedzi z kartkami; ostatnia klatka: puste przejście, krzesło odsunięte, kartki na stole.
 - **Sekunda po sekundzie:** 0–1,3 czyta; 1,51–2,72 [ECHO-213 r2: było 1,50–~2,3] **mówi „Pod czerwonym.”** na siedząco; 2,72–2,98 krótka pauza (0,26 s), siedzi, usta zamknięte [ECHO-213 r3: było „w pauzie nagrania odkłada kartki LEWĄ ręką na stół i wstaje” — wariant A0.2 „wstaje po kwestii”, decyzja orkiestratora r3]; 2,98–3,59 [ECHO-213 r2: było ~2,8–3,77] **mówi „Już widzę.”** na siedząco [ECHO-213 r3: było „na stojąco”];
-  3,6–4,3 LEWĄ ręką odkłada kartki na stół (dźwięk kartek 3,46–4,36); 3,9–5,3 wstaje, odsuwając krzesło do tyłu (ku kredensowi; dźwięk krzesła 3,90–5,30) [ECHO-213 r3: było brak osobnego odcinka — w pauzie]; 5,3–6,3 [ECHO-213 r3: było 3,8–6,0] obchodzi lewe krzesło od tyłu i idzie spokojnie (nie biegnie) do przejścia; 6,3–6,8 [ECHO-213 r3: było 6,0–6,6] przechodzi przez przejście i
+  3,6–4,3 LEWĄ ręką odkłada kartki na stół (dźwięk kartek 3,46–4,26 [PORZADKI-sc7-sc8: było 3,46–4,36; od 3,90 nakłada się krzesło]); 3,9–5,3 wstaje, odsuwając krzesło do tyłu (ku kredensowi; dźwięk krzesła 3,90–5,30) [ECHO-213 r3: było brak osobnego odcinka — w pauzie]; 5,3–6,3 [ECHO-213 r3: było 3,8–6,0] obchodzi lewe krzesło od tyłu i idzie spokojnie (nie biegnie) do przejścia; 6,3–6,8 [ECHO-213 r3: było 6,0–6,6] przechodzi przez przejście i
   skręca w lewo w korytarzyku, znika; 6,8–7,0 [ECHO-213 r3: było 6,6–7,0] puste przejście. Vera cały czas miesza w tle.
 - **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Dąbrowski 1,50–3,77 (E01-P2-014, mowa 2,27 s). Podział okna na dwie frazy i moment wstania — z odsłuchu
   (sek. 5); jeśli w pliku nie ma pauzy, wstaje dopiero po 3,59 [ECHO-213 r2: było 3,77] (Q-12 C).
