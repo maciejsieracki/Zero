@@ -979,3 +979,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Właściciel: „Q46 A”.
 - Skutek: zostają obecne polskie nagrania; dogrywamy tylko P3-015 i P3-022 (po polsku) i składamy ścieżkę dialogową sc. 10 v4.
   P3-D7 / Q-05 rozstrzygnięte. Docelowa jednolita decyzja językowa dla odcinka — osobno, jeśli będzie potrzebna.
+
+## NOTA ORKIESTRATORA (2026-12-09) — KARTY-sc8-D6B: zakres zmian w briefie w rundzie 1 (nie jest to decyzja właściciela)
+
+- Stan faktyczny: commit r1 (8c3754e) zmienił w BRIEF_GRAFIKI_E01_sc7_sc8.md także sek. 0, 1, 3, 7, 8 i usunął bloki B3/B4.
+  Zlecenie r1 obejmowało tylko bloki sc8 30–45 i sek. 5.0, a rozszerzenie z r2 objęło tylko sek. 4.3, 0 pkt 5, 6 i nagłówki 23–28.
+- Ocena orkiestratora: zmiany są bezpośrednim wykonaniem ECHO-224 (bez telefonu ściennego → usunięcie B3/B4, D6 rozstrzygnięte)
+  i ECHO-225 (baza sali sc8) i mieszczą się w GOAL tematu. Allowlista r1 była za wąska względem GOAL — to błąd zlecenia.
+- Skutek: zmiany przyjmuję do zakresu tematu PO FAKCIE i zapisuję to jawnie jako odstępstwo procesu (brak nie jest uzupełniany
+  wstecz w zleceniu). Lekcja do bramki: przy przepisaniu wariantu inscenizacji allowlista obejmuje wszystkie sekcje briefu,
+  które ten wariant wymieniają (sprawdzić grepem nazwy wariantu przed dispatchem).
