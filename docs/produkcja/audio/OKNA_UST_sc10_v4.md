@@ -1,6 +1,6 @@
 # Okna ust sc. 10 v4 (ECHO-231)
 
-Operator (AutoBot), 2026-12-09, temat AUDIO-sc10-v4-ECHO231, runda 1. Wyzwalacz: ECHO-231 (Q46 A): rozmowa w gabinecie
+Operator (AutoBot), 2026-12-09, temat AUDIO-sc10-v4-ECHO231, runda 1, poprawka w rundzie 2 (OCENA_AUDIO_sc10_v4_r1.md: koniec P3-013). Wyzwalacz: ECHO-231 (Q46 A): rozmowa w gabinecie
 Very po polsku; dograne P3-015 i P3-022. Plik zawiera pomiar. Kart nie zmieniałem (aktualizacja kart — osobny temat).
 
 ## 1. Wersja i zmiana względem v3
@@ -32,7 +32,9 @@ Very po polsku; dograne P3-015 i P3-022. Plik zawiera pomiar. Kart nie zmieniał
 
 - Sygnał: kanał L pliku v4 (L = R). Odcinki mowy = ≥ 3 ramki 10 ms powyżej progu (−35 i −40 dBFS).
 - **Koniec:** `ffmpeg silencedetect` −35 i −40 dB, d = 0,2 s — początek ciszy po ostatnim odcinku kwestii; obowiązuje
-  **późniejszy** z dwóch. **Start:** początek pierwszego odcinka przy −40 dB (podany też −35).
+  **późniejszy** z dwóch. Bez górnej granicy czasu (r2): bierzemy pierwszy silence_start po ostatnim odcinku kwestii, ale przed
+  pierwszym odcinkiem następnej kwestii. Dopiero gdy silencedetect nie widzi tam ciszy (jest krótsza niż 0,2 s), koniec = koniec ostatniej
+  ramki powyżej progu. **Start:** początek pierwszego odcinka przy −40 dB (podany też −35).
 - Oddech: przed startem nowych kwestii brak odcinka > −40 dBFS (ramki przed mową −57…−84 dBFS). P3-022 zaczyna się
   afrykatą „C” (−36…−31 dBFS, ciągłe narastanie do samogłoski) — spółgłoska tekstu, usta się otwierają; to nie wdech.
 - Pozycje z JSON służą wyłącznie do przypisania odcinka sygnału do kwestii (granica = połowa odstępu do sąsiedniej).
@@ -54,7 +56,7 @@ Very po polsku; dograne P3-015 i P3-022. Plik zawiera pomiar. Kart nie zmieniał
 | UJ11-18 | E01-P3-010 | 83,080 / 83,090 | 83,825 / 83,875 | **83,080–83,875** | 81,083; 1,000–3,917 | **2,997–3,792** | 83,080–83,875 | 0 |
 | UJ11-19 | E01-P3-011 | 84,080 / 84,080 | 87,587 / 87,593 | **84,080–87,593** | 84,000; 0,917–8,000 | **0,997–4,510** | 84,080–87,593 | 0 |
 | UJ11-21 | E01-P3-012 | 97,450 / 97,520 | 98,309 / 98,382 | **97,450–98,382** | 95,083; 0,000–7,000 | **2,367–3,299** | 97,450–98,382 | 0 |
-| UJ11-23 | E01-P3-013 | 107,080 / 107,080 | 107,751 / 107,810 | **107,080–107,810** | 106,083; 0,000–7,000 | **0,997–1,727** | 107,080–107,810 | 0 |
+| UJ11-23 | E01-P3-013 | 107,080 / 107,080 | 107,751 / 107,905 | **107,080–107,905** | 106,083; 0,000–7,000 | **0,997–1,822** | 107,080–107,905 | 0 |
 | UJ11-29 | E01-P3-014 | 135,070 / 135,070 | 136,468 / 136,528 | **135,070–136,528** | 134,083; 0,000–2,750 | **0,987–2,445** | 135,070–136,528 | 0 |
 | UJ11-30 | **E01-P3-015** | 137,120 / 137,130 | 137,633 / 137,671 | **137,120–137,671** | 136,833; 0,708–1,875 | **0,995–1,546** | — | — (nowa) |
 | UJ11-31 | E01-P3-016 | 138,280 / 138,290 | 139,180 / 139,251 | **138,280–139,251** | 138,000; 0,708–2,292 | **0,988–1,959** | 138,410–139,376 | −0,125 |
@@ -91,3 +93,14 @@ Very po polsku; dograne P3-015 i P3-022. Plik zawiera pomiar. Kart nie zmieniał
   (009→010 2,43 s, 024→025 2,32 s).
 - Styki: przy wejściu i wyjściu każdej wklejonej kwestii próbka = 0,0 (cisza cyfrowa), skok ≤ 0,0057 (FLAC) —
   brak kliknięć. Maksymalny skok w całym pliku (0,37) leży wewnątrz mowy.
+
+## 7. Poprawka rundy 2
+
+- W r1 skrypt szukał silence_start tylko w przedziale e−0,02…e+0,05 s od końca ostatniego odcinka (ramki). W r2 ta granica
+  jest usunięta, a wszystkie 25 okien przeliczyłem skryptem (`zloz_dialog_sc10_v4.py okna`). Pliku audio nie zmieniałem.
+- Zmiana > 0,04 s tylko w jednym oknie: **P3-013 (UJ11-23)**. Koniec przy −40 dB: 107,810 → **107,905**. Okno w scenie:
+  **107,080–107,905**, w klipie: **0,997–1,822**. Pozostałe 24 okna są identyczne jak w r1.
+- Kontrola (3 kwestie losowane, seed 231: P3-001, P3-005, P3-013), surowy silence_start z ffmpeg (d = 0,2) na v4.flac:
+  - −35 dB: 29,709 / 58,0095 / 107,751;
+  - −40 dB: 29,7271 / 58,0109 / 107,905.
+  Wartości zgadzają się z tabelą.

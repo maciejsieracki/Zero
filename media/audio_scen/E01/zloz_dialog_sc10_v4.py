@@ -248,7 +248,7 @@ def sygnal_okna(path, o):
     """Okna mowy kwestii z sygnalu (kanal L; L=R). Odcinki mowy = >= 3 ramki 10 ms > prog (-35 / -40 dBFS); odcinek nalezy
     do kwestii, jesli jego srodek lezy miedzy granicami (polowa odstepu do sasiednich kwestii wg osi - pozycje z JSON sluza
     tylko do przypisania). Koniec = poczatek ciszy silencedetect (d=0,2) po ostatnim odcinku kwestii (gdy cisza krotsza niz
-    0,2 s i silencedetect jej nie widzi - koniec ostatniej ramki > progu); obowiazuje pozniejszy z -35/-40. Start = poczatek
+    0,2 s i silencedetect jej nie widzi przed nastepna kwestia - koniec ostatniej ramki > progu); obowiazuje pozniejszy z -35/-40. Start = poczatek
     pierwszego odcinka przy -40 (podany tez -35)."""
     x = W.load(path, mono=False)[:, 0]; res = []; ks = o['kwestie']
     sil = {thr: silences(path, thr) for thr in (-35, -40)}
@@ -260,7 +260,10 @@ def sygnal_okna(path, o):
         for thr in (-35, -40):
             mine = [g for g in seg[thr] if lo <= 0.5 * (g[0] + g[1]) < hi]
             if not mine: r[f'start_{-thr}'] = r[f'koniec_{-thr}'] = None; continue
-            e = mine[-1][1]; cand = [a_ for a_, b_ in sil[thr] if e - 0.02 <= a_ <= e + 0.05]
+            # r2 (OCENA r1, P3-013): bez gornej granicy e+0,05 - pierwszy silence_start po ostatnim odcinku kwestii; jedyne
+            # ograniczenie: przed pierwszym odcinkiem nastepnej kwestii (inaczej przy przerwie < 0,2 s wzialby cisze po niej)
+            nxt = [g[0] for g in seg[thr] if 0.5 * (g[0] + g[1]) >= hi]; lim = nxt[0] if nxt else len(x) / SR
+            e = mine[-1][1]; cand = [a_ for a_, b_ in sil[thr] if e - 0.02 <= a_ < lim]
             r[f'start_{-thr}'] = round(mine[0][0], 3); r[f'koniec_{-thr}'] = round(cand[0] if cand else e, 3)
             r[f'koniec_{-thr}_zrodlo'] = 'silencedetect' if cand else 'ramki (cisza < 0,2 s)'
         r['start'] = r['start_40']; r['koniec'] = max(r['koniec_35'], r['koniec_40']) if r['koniec_35'] is not None else None
