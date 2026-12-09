@@ -76,7 +76,7 @@ Download each image when a block's „Dołącz” field names it. You may also d
 1. STYL frames (step 1).
 2. Brief sections 1–7 (step 2).
 3. Section 5, base blocks **B1, B2** in this order (ECHO-224: blocks B3 and B4 were removed; earlier text said „B1, B2, B3, B4”). Their results (`E01_SC07_BAZA_*.png`) are images YOU make. Later blocks attach them as „wynik bloku …”: use your own earlier result, not a repository file.
-4. **The one rule of work:** in section 5, make **only the frames listed in table A** below (status „gotowy”), one by one, **in the order of table A**. Do not make any frame that is not in table A (table B, item 5), even if the brief holds its prompt. [D6B r2: było „Section 5, **blocks 1–45** in order” → jest: only table A; the frames of table B are not for generation now, BG-04. INSTRUKCJA-sc8-SPOJNOSC r1: było „in the order of the table” here and „make them in order” in item 6 → jest: one rule, only table A in the order of table A.] For each frame:
+4. **The one rule of work:** in section 5, make **only the frames listed in table A** below (status „gotowy”), one by one, **in the order of table A**. **Order of the two files:** first finish fix package 01 (`media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md`, its whitelist in its own order), then table A; no table A frame attaches a package-01 frame, and block 18 (table B) waits for the accepted UJ8-01 v3 from package 01, section 3.1 [INSTRUKCJA-sc8-SPOJNOSC r1, d7e2f35]. Do not make any frame that is not in table A (table B, item 5), even if the brief holds its prompt. [D6B r2: było „Section 5, **blocks 1–45** in order” → jest: only table A; the frames of table B are not for generation now, BG-04. INSTRUKCJA-sc8-SPOJNOSC r1: było „in the order of the table” here and „make them in order” in item 6 → jest: one rule, only table A in the order of table A.] For each frame:
    - download every repository path in its „Dołącz” field, using the prefix rule;
    - use the prompt and the negative prompt exactly as written;
    - in blocks marked TRYB KLATEK (start + koniec), make the start frame and the end frame as two separate images, each in its own message.
@@ -89,18 +89,14 @@ Download each image when a block's „Dołącz” field names it. You may also d
 |---|---|---|---|---|
 | B1 | baza laboratorium (sc. 7) | — | — | gotowy |
 | B2 | baza kuchnia (sc. 7) | — | — | gotowy |
-| 1 | UJ8-01 | B1 | B1 | gotowy |
 | 2 | UJ8-02 | B1 | B1 | gotowy |
 | 3 | UJ8-03 | B1 | B1 | gotowy |
-| 4 | UJ8-04 | B1 | B1 | gotowy |
 | 5 | UJ8-05/06 | B1 | B1 | gotowy |
 | 6 start | UJ8-07 | B1 | B1 | gotowy |
 | 6 koniec | UJ8-07 | B1, 6 start | B1, 6 start | gotowy |
 | 7 | UJ8-08 | B1 | B1 | gotowy |
 | 8 | UJ8-09 | B1 | B1 | gotowy |
 | 9 | UJ8-10 | B1 | B1 | gotowy |
-| 10 | UJ8-11 | B1 | B1 | gotowy |
-| 11 | UJ8-12 | B1 | B1 | gotowy |
 | 12 | UJ8-13 | B1 | B1 | gotowy |
 | 13 | UJ8-14 | B1 | B1 | gotowy |
 | 14 start | UJ8-15 | B1 | B1 | gotowy |
@@ -109,16 +105,11 @@ Download each image when a block's „Dołącz” field names it. You may also d
 | 16 start | UJ8-17 | B1 | B1 | gotowy |
 | 16 koniec | UJ8-17 | B1, 16 start | B1, 16 start | gotowy |
 | 17 | UJ8-18 | B1 | B1 | gotowy |
-| 19 | UJ8-20 | B2 | B2 | gotowy |
 | 20 | UJ8-21 | B2 | B2 | gotowy |
 | 21 | UJ8-22 | B2 | B2 | gotowy |
-| 22 start | UJ8-23 | B2 | B2 | gotowy |
-| 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | gotowy |
-| 23 start | UJ8-24 | B2 | B2 | gotowy |
 | 25 | UJ8-26 | B2 | B2 | gotowy |
 | 29 | UJ8-30 | B2 | B2 | gotowy |
 | 30 | UJ9-01 | — | — | gotowy |
-| 31 | UJ9-02 | — | — | gotowy |
 | 32 start | UJ9-03 | — | — | gotowy |
 | 32 koniec | UJ9-03 | 32 start | 32 start | gotowy |
 | 33 | UJ9-04 | 32 koniec | 32 start, 32 koniec | gotowy |
@@ -134,21 +125,30 @@ Download each image when a block's „Dołącz” field names it. You may also d
 | 42 start | UJ9-14 | 32 start, 32 koniec | 32 start, 32 koniec | gotowy |
 | 42 koniec | UJ9-14 | 32 start, 32 koniec, 42 start | 32 start, 32 koniec, 42 start | gotowy |
 | 43 | UJ9-15 | — | — | gotowy |
-| 44 | UJ9-16 | — | — | gotowy |
 | 45 | UJ9-17 | 43 | 43 | gotowy |
 
-5. **Table B — wstrzymane — czeka na: …** Do NOT make these frames (block 18 / UJ8-19 waits for the accepted `E01_SC07_UJ8-01_start_v3.png` from fix package 01, which it must attach; INSTRUKCJA-sc8-SPOJNOSC r1) and do NOT use their prompts, even though the brief still contains them; the owner will send a new instruction when a frame is released. A frame that attaches a held frame is held too (column Status). [D6B r2: było „**Skip** blocks marked **WSTRZYMANE** (small Aga, decision D2). In block 23 make only the start frame; its end frame is held.” → jest: table B, generated from the brief headers with inherited statuses, BG-04/BG-05.]
+5. **Table B — wstrzymane — czeka na: …** Do NOT make these frames (block 18 / UJ8-19 waits for the accepted `E01_SC07_UJ8-01_start_v3.png` from fix package 01, which it must attach; INSTRUKCJA-sc8-SPOJNOSC r1). **Rows whose status names „paczki poprawek 01, sekcja 3.x”** (blocks 1, 4, 10, 11, 19, 22 start and end, 23 start, 31, 44) are the frames of the fix-package-01 whitelist: make them ONLY from that section of `POPRAWKI_PACZKA_01_sc7_sc8.md`, never from the brief block or from this file [było: these rows were in table A with the brief prompt → jest: table B, the prompt is only in package 01, d7e2f35] and do NOT use their prompts, even though the brief still contains them; the owner will send a new instruction when a frame is released. A frame that attaches a held frame is held too (column Status). [D6B r2: było „**Skip** blocks marked **WSTRZYMANE** (small Aga, decision D2). In block 23 make only the start frame; its end frame is held.” → jest: table B, generated from the brief headers with inherited statuses, BG-04/BG-05.]
 
 <!-- MACIERZ-WSTRZYMANE -->
 | Blok | Ujęcie | Dołącza wynik bloku | Dziedziczy decyzje z | Status |
 |---|---|---|---|---|
-| 18 | UJ8-19 | B1, 1 | B1, 1 | WSTRZYMANY — czeka na: przyjęcie UJ8-01 v3 z paczki poprawek 01 |
-| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 1 | UJ8-01 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.1 — prompt tylko tam, nie z tego bloku |
+| 4 | UJ8-04 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.2 — prompt tylko tam, nie z tego bloku |
+| 10 | UJ8-11 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.3 — prompt tylko tam, nie z tego bloku |
+| 11 | UJ8-12 | B1 | B1 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.4 — prompt tylko tam, nie z tego bloku |
+| 18 | UJ8-19 | B1, 1 | B1, 1 | WSTRZYMANY — czeka na: przyjęcie UJ8-01 v3 z paczki poprawek 01, sekcja 3.1 |
+| 19 | UJ8-20 | B2 | B2 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.5 — prompt tylko tam, nie z tego bloku |
+| 22 start | UJ8-23 | B2 | B2 | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.6 dla startu i 3.7 dla końca — prompt tylko tam, nie z tego bloku |
+| 22 koniec | UJ8-23 | B2, 22 start | B2, 22 start | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.6 dla startu i 3.7 dla końca — prompt tylko tam, nie z tego bloku |
+| 23 start | UJ8-24 | B2 | B2 | WSTRZYMANY — czeka na: start — przyjęcie klatki z paczki poprawek 01, sekcja 3.8 — prompt tylko tam, nie z tego bloku; koniec — zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 23 koniec | UJ8-24 | B2, 23 start | B2, 23 start | WSTRZYMANY — czeka na: start — przyjęcie klatki z paczki poprawek 01, sekcja 3.8 — prompt tylko tam, nie z tego bloku; koniec — zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 24 | UJ8-25 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 26 start | UJ8-27 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 26 koniec | UJ8-27 | B2, 26 start | B2, 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 27 | UJ8-28 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 28 | UJ8-29 | B2 | B2 | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 31 | UJ9-02 | — | — | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.9 — prompt tylko tam, nie z tego bloku |
+| 44 | UJ9-16 | — | — | WSTRZYMANY — czeka na: przyjęcie klatki z paczki poprawek 01, sekcja 3.10 — prompt tylko tam, nie z tego bloku |
 
 6. Scene 8 blocks 30–45: **D6 is decided (ECHO-224 = Q39 B)**. Their frames are made by the rule of item 4: only the rows of table A, in the order of table A (no separate order here) [INSTRUKCJA-sc8-SPOJNOSC r1: było „make them in order” → jest: by item 4]. Earlier text: „Skip blocks marked ZALEŻNE OD D6 (the wall phone), including B3 and B4 …” — no longer valid. In scene 8 Marta answers the black DESK telephone on the empty desk directly to her LEFT (as in `UJ7-01_start_v5.jpg`); the room stays exactly as in scenes 3 and 6. Use each prompt and negative prompt exactly as written.
 
