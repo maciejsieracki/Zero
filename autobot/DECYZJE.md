@@ -1043,3 +1043,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Skutek 1: obraz A małej Agi (REF_MALA_AGA_sc7.md, §4.2) robi dziś agent graficzny w czacie, bez kosztu API. Orkiestrator daje właścicielowi gotową dyspozycję do wklejenia. Obrazy B–D dopiero po akceptacji A.
 - Skutek 2: od 2026-12-10 generowanie obrazów idzie przez API (ECHO-220). Przed pierwszym użyciem orkiestrator podaje koszt, a klucz trafia wyłącznie przez bezpieczny formularz, nigdy przez czat.
 - ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem, jeśli intencja była inna): paczka poprawek 01 i bloki sc8 z tabeli A, które dziś jeszcze nie są gotowe do wydania, pójdą od jutra przez API, a nie przez agenta w czacie.
+
+### NOTA ORKIESTRATORA (2026-12-09) — INSTRUKCJA-sc8-SPOJNOSC r1: allowlista
+- Odstępstwo, które zaakceptowałem po fakcie: allowlista r1 wskazywała KARTY_UJEC_P2.md, a tabela A0.5 leży w KARTY_UJEC_scena6.md. To błąd ścieżki w moim zleceniu. Operator zmienił tam tylko wiersz bloku 18 (d1c5887). Przyjmuję to jako odstępstwo procesu i zapisuję po fakcie, bez antydatowania.
+- Rozszerzenie zakresu r1, zapisane PRZED poprawką: każda klatka z białej listy paczki poprawek 01 (UJ8-01, -04, -11, -12, -20, -23 START/KONIEC, -24 START, UJ9-02, -16), która ma też blok w tabeli A instrukcji, ma w instrukcji odsyłać do paczki poprawek 01. Nie może mieć drugiego, starego promptu do wykonania. Dotyczy to instrukcji (tabele A i B, kroki), a w briefie i karcie A0.5 tylko statusów tych bloków.
+- Lekcja: zanim podam ścieżkę w allowliście, sprawdzam grepem, gdzie leży sekcja.
