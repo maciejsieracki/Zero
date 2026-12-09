@@ -377,7 +377,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   kadru), bokiem, dłonie na kartkach; Vera siedzi; jego krzesło puste w miejscu.
 - **Sekunda po sekundzie:** 0–0,6 Marek odrywa wzrok od Very, patrzy w dół; 0,6–1,8 wstaje (dłonie na kolanach), krzesło
   zostaje; 1,8–3,5 dwa spokojne kroki w PRAWO kadru po wolnej podłodze, obok swojego krzesła, do blatu; 3,5–5,0 staje przy
-  blacie bokiem do kamery i zaczyna zgarniać kartki obiema rękami (szelest kartek w osi efektów 3,46–5,06 s, słyszalny do ok. 4,2 [PORZADKI-sc7-sc8 r3: było 3,46–4,22 (koniec z sygnału) → jest wg os_v6.json], potem dłonie nieruchomo na kartkach) [ECHO-213 r4: było bez czasu szelestu; w OKNA_UST r3 błędnie 3,60–5,16 — do 5,16 doliczono stos z UJ8-16]; Vera siedzi, patrzy w dół, usta zamknięte.
+  blacie bokiem do kamery i zaczyna zgarniać kartki obiema rękami (szelest kartek 3,46–4,22 s [ECHO-233: było 3,46–5,06 (oś pliku efektu, PORZADKI r3) → jest 3,46–4,22 wg ECHO-222: koniec kartek wg sygnału, ok. 4,2 s, w obrębie out 5,0], potem dłonie nieruchomo na kartkach) [ECHO-213 r4: było bez czasu szelestu; w OKNA_UST r3 błędnie 3,60–5,16 — do 5,16 doliczono stos z UJ8-16]; Vera siedzi, patrzy w dół, usta zamknięte.
 - **Dźwięk:** krzesło przy wstawaniu, szelest kartek (z klatek); kroków nie dodajemy.
 - **Koniec:** = ostatnia klatka; drzwi w tle zamknięte.
 - **NIGDY:** Marek nie przechodzi przez krzesło; Vera nie wstaje.

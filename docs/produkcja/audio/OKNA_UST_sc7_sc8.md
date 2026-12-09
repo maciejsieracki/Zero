@@ -116,7 +116,7 @@ UJ8-05/06 oboje mówiący. Kwestii spoza kadru brak. UJ8-23: plan średni-ogóln
 |---|---|---|---|---|
 | UJ8-02 | strzałka 0–1,5; znak Very 1,5–3,0 | kreda: strzalka Marka 0,30–1,20; kreda: znak poprawki Very 1,85–2,75; kreda: krotkie stukniecie 2,44–2,84 | 0,30–1,16; 1,85–2,71; 2,60–2,65 | tak |
 | UJ8-07 | Vera siada 0,8–1,8; Marek 1,5–3,0 | kreda odlozona na polke (2x) 0,20–0,82; krzeslo drewniane: Vera siada 1,30–1,90; krzeslo drewniane: Marek siada 2,40–3,00 | 0,20–0,76; 1,30–1,44; 2,40–2,83 | tak |
-| UJ8-15 | wstaje 0,6–1,8; zgarnia kartki od 3,5, szelest do ok. 4,2 | krzeslo drewniane: Marek wstaje 0,90–2,26; kartki zgarniane z blatu 3,46–5,06 | 0,90–1,96; 3,60–4,17 | tak |
+| UJ8-15 | wstaje 0,6–1,8; zgarnia kartki od 3,5, szelest do ok. 4,2 | krzeslo drewniane: Marek wstaje 0,90–2,26; kartki zgarniane z blatu 3,46–4,22 (wg ECHO-222; oś pliku efektu sięga 5,06, ogon cichy i poza out 5,0, przycięty w montażu) [ECHO-233: było 3,46–5,06] | 0,90–1,96; 3,60–4,17 | tak |
 | UJ8-16 | składa 0–1,1; stuk 4,7; bierze stos 4,7–7,0 | kartki skladane w stos −0,04–0,96; stos kartek stukniety o blat 4,58–5,03; stos kartek brany w obie rece (P4: UJ8-16 1:1) 5,48–6,18 | 0,10–0,67; 4,70–4,76; 5,62–6,18 | tak |
 | UJ8-17 | wstaje 3,5–4,9 (było 4,0–5,0 w r2) | krzeslo drewniane: Vera wstaje 3,50–4,86 | 3,50–4,13 | poprawione |
 | UJ8-18 | klamka 0,8; drzwi zamknięte 2,7 | klamka i otwarcie drzwi 0,49–2,49; zamkniecie drzwi 2,63–4,11 | 0,80–1,44; 2,70–3,04 | tak |
