@@ -21,7 +21,7 @@ Plik dla zewnętrznego systemu generowania obrazów (czat GPT). Ten plik nic nie
 
 ## 1. WKLEJ NAJPIERW (instrukcja bazowa dla czatu)
 
-Dołącz (jako obrazy): `media/referencje/postacie/AGA_dzis34_glowny.jpg`, `media/referencje/postacie/LEKARZ_BERLIN_45_glowny.jpg`, `media/referencje/postacie/PAWEL_38_glowny.jpg`, `media/referencje/postacie/REZYDENTKA_28_glowny.jpg`, `media/referencje/miejsca/M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny.jpg`, `media/referencje/miejsca/M13_SZPITAL_SALA_WIDEOKONFERENCJI_widok_E.jpg`. Wcześniej, osobno: 12 klatek STYL (`media/grafika_brief/STYL/`) w dwóch wiadomościach po 6 z dopiskiem „style reference, wait”.
+Dołącz (jako obrazy): `media/referencje/postacie/AGA_dzis34_glowny.jpg`, `media/referencje/postacie/LEKARZ_BERLIN_45_glowny.jpg`, `media/referencje/postacie/PAWEL_38_glowny.jpg`, `media/referencje/postacie/REZYDENTKA_28_glowny.jpg`, `media/referencje/miejsca/M13_SZPITAL_SALA_WIDEOKONFERENCJI_glowny.jpg`. **Nie dołączaj tu `widok_E`**: idzie tylko z blokiem BZ3, jako wzór materiałów i korytarza, nie geometrii (sek. 4.1, ocena r2 N3). Wcześniej, osobno: 12 klatek STYL (`media/grafika_brief/STYL/`) w dwóch wiadomościach po 6 z dopiskiem „style reference, wait”.
 
 ```text
 First I attached the images from the STYL folder: they are frames from finished scenes of this series and they are the
@@ -62,8 +62,8 @@ RULES (always):
 9. Draw each image fresh and clean: no leftovers of an earlier version, no grey strips or outlines, no invented wall
    fixtures, brackets or handles.
 10. The room layout comes from the main room image (M13 glowny) and the block text. The east-view image
-   (M13 widok_E) is only for materials and for the corridor behind the glass: its table direction and its door
-   are wrong for this room.
+   (M13 widok_E) is not attached now: I attach it only with base block BZ3, only for materials and for the
+   corridor behind the glass. Its table direction and its door are wrong for this room.
 
 WORKFLOW: I send one numbered block at a time with the files to attach. Generate exactly ONE image per message. Under
 the image write the file name from the block (all files of this scene end with _DOMYSLNY, for example
