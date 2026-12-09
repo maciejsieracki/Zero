@@ -20,6 +20,8 @@ To wspólny rejestr zespołów Wideo i Grafiki. Nie zastępuje briefu, kanonu an
 - **Warunek zaliczenia:** szeroki pusty K2 zachowuje jedną tablicę po lewej, dwoje wschodnich okien i jedne zamknięte południowe drzwi, z uzgodnionym położeniem. Oznaczyć na rzucie, które relacje są kanonem, a które estymacją.
 - **Priorytet / następny krok:** blokuje wykonanie; Wideo i Grafika ustalają brakującą geometrię na podstawie materiału lub uzgodnionego rzutu. Potem niezależna ocena szerokiej bazy. Nie ma nowego PNG ani kolejnej ocenionej próby.
 
+- **Minimalny materiał do diagnozy (po niezależnej kontroli źródeł):** jeden uzgodniony szkic B1 z góry z osią kamery NW→SE i względnym położeniem ościeża względem narożnika południowo-wschodniego (wystarczy wielokrotność szerokości drzwi), albo autentyczna klatka tej samej sali pokazująca razem narożnik S/E, drzwi i znany wschodni filar okienny. M09 potwierdza w pikselach tablicę N, blat W i dwie wnęki E, lecz nie wygląd ściany S. Dokładne proporcje południa i wygląd ościeża pozostają niewiadomą. To podstawa ewentualnego późniejszego pustego K2, nie zatwierdzona geometria klatki.
+
 ### Szablon (skopiuj pod spodem)
 
 - **ID:** WIDEO-E01-… | **Ujęcie:** … | **START/END:** …
