@@ -23,7 +23,7 @@ Plik dla zewnętrznego systemu generowania obrazów (czat, bez dostępu do repoz
 
 Najpierw załącz 12 obrazów z folderu `STYL/` z paczki jako wzorzec stylu, w dwóch wiadomościach po 6 obrazów (pierwsza: 6 plików `STYL_sc05_*`, druga: 6 plików `STYL_sc06_*`), każda z dopiskiem „style reference, wait”. Klatki STYL są wzorem wyłącznie stylu rysunku, światła i koloru, NIE twarzy ani wieku (Vera ma na nich 24 lata, Dąbrowski 30); twarze i wiek bierze się tylko z referencji postaci. Otwarte usta i rekwizyty widoczne na klatkach STYL (np. smartfon przy uchu Marty) nie są wzorem. Potem wklej blok poniżej.
 
-Dołącz do tej wiadomości (jako obrazy): `media/referencje/postacie/VERA_P2_35_glowny.jpg`, `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`, `media/referencje/postacie/MARTA_38_glowny.jpg`, `media/referencje/postacie/TOMEK_35_glowny.jpg`, `media/referencje/postacie/DYZURNA_30_glowny.jpg`, `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`, `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg`, `media/referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v6.jpg`, `media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg` (plansza pełnej sali, przyjęta jako baza sc. 8 — ECHO-225), `media/scena5/klatki/UJ7-01_start_v5.jpg` (puste stanowisko obok Marty z telefonem biurkowym — ECHO-224). Jeśli czat przyjmuje mniej obrazów w jednej wiadomości, dołącz je w kilku wiadomościach z dopiskiem „reference, wait”.
+Dołącz do tej wiadomości (jako obrazy): `media/referencje/postacie/VERA_P2_35_glowny.jpg`, `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`, `media/referencje/postacie/MARTA_38_glowny.jpg`, `media/referencje/postacie/TOMEK_35_glowny.jpg`, `media/referencje/postacie/DYZURNA_30_glowny.jpg`, `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg`, `M10_mirrored.png` (przygotowany wg `INSTRUKCJA_DLA_CZATU.md`, krok 4 pkt 3 = paczka poprawek 01 §0.6; nie dołączaj oryginału M10) [r6: było `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg`], `media/referencje/miejsca/M02_PSE_SALA_PL_popoludnie_v6.jpg`, `media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg` (plansza pełnej sali, przyjęta jako baza sc. 8 — ECHO-225), `media/scena5/klatki/UJ7-01_start_v5.jpg` (puste stanowisko obok Marty z telefonem biurkowym — ECHO-224). Jeśli czat przyjmuje mniej obrazów w jednej wiadomości, dołącz je w kilku wiadomościach z dopiskiem „reference, wait”.
 
 ```text
 First I attach the images from the STYL folder: they are frames from finished scenes of this series and they are the
@@ -225,8 +225,8 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 #### Blok B2 — kuchnia odbita w lustrze i poszerzona (karta sc. 7, sek. 1 i 5 pkt 3) — **WSTRZYMANE (ZASTĄPIONY przez M10_mirrored — `M10_mirrored.png` wg paczki poprawek 01 §0.6; nie generować)**
 
-- **Plik wyniku:** `E01_SC07_BAZA_kuchnia.png`
-- **Dołącz:** `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg`
+- **Plik wyniku:** `E01_SC07_BAZA_kuchnia.png` — ZASTĄPIONY przez `M10_mirrored.png`, nie powstaje (ECHO-239)
+- **Dołącz:** `media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg` — blok ZASTĄPIONY: nie generować, nie dołączać
 
 ```text
 STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, no photographic look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame, no black bars, no borders, no panel frames, no speech bubbles. TIME AND LIGHT: Warsaw, about 29 years ago, a different day: warm homely light from the ceiling lamp, daylight in the window; colour grade slightly warm-desaturated, a faded warm-neutral palette (warm yellow-beige, wooden furniture, slightly faded). No modern devices. TASK: take the attached kitchen image, MIRROR it horizontally (left and right swapped) and show it from about 1.5 m farther back, so that after mirroring the stove is fully in frame at the LEFT and nobody and nothing is close to the camera. Keep the same kitchen: same furniture, materials, colours, light and drawing style; do not redesign it. THE KITCHEN (small, lived-in apartment kitchen; layout fixed for the whole scene): at the LEFT an electric stove with exactly ONE pot (its lid lies on the counter next to the stove) and a kettle, next to it a counter with drawers; further back on the left a refrigerator; on the back wall, from left to right: exactly ONE empty wooden child's high chair with a green seat standing against the wall, then an open doorway WITHOUT a door leading into a small hallway (the door at the far end of the hallway is CLOSED), then a dresser to the right of the doorway; on the right wall a window with a net curtain and a sink; a rug in the middle of the floor; at the RIGHT a round table with exactly THREE chairs (one on the doorway side, one at the back in front of the dresser, one at the front right). NO people, no child, no toys, no spoon, no printouts. No text, letters, numbers, logos or readable labels.
@@ -722,7 +722,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | zwykła codzienność, spokój |
 | Czy mówi w tym ujęciu | nie |
 | Ciągłość | krzesełko dziecięce PUSTE; brak dziecka; drzwi w głębi korytarzyka zamknięte |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg` |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg` |
 | Plik wyniku | `E01_SC07_UJ8-20_start.png` |
 
 Prompt — klatka startowa:
@@ -746,7 +746,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | mimochodem, nie podnosi wzroku |
 | Czy mówi w tym ujęciu | TAK — Marek, okno 1,30–4,15 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,27–4,56 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | kartki w LEWEJ ręce |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg` (kierunek sprawdzić jak wyżej) |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_3_4_lewo.jpg` (kierunek sprawdzić jak wyżej) |
 | Plik wyniku | `E01_SC07_UJ8-21_start.png` |
 
 Prompt — klatka startowa:
@@ -770,7 +770,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | spokojnie, z pamięci, cień ciepła w kąciku ust |
 | Czy mówi w tym ujęciu | TAK — Vera, okno 1,50–4,19 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,50–4,28 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | łyżka w PRAWEJ ręce, miesza |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
 | Plik wyniku | `E01_SC07_UJ8-22_start.png` — PRZYJĘTY w paczce 01 (§2, `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/`); jedyne zadanie: eksport `E01_SC07_UJ8-22_start_1920x1080.png` |
 
 Prompt — klatka startowa:
@@ -794,7 +794,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | codziennie, bez pośpiechu |
 | Czy mówi w tym ujęciu | TAK — Marek, okna 1,50–2,71 s i 2,98–3,57 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–3,59 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | koniec: kartki na stole, krzesło odsunięte ku kredensowi, przejście puste |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_glowny.jpg` |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_glowny.jpg` |
 | Plik wyniku | `E01_SC07_UJ8-23_start.png` oraz `E01_SC07_UJ8-23_koniec.png`; poprawiony start z paczki poprawek 01, sekcja 3.6: `E01_SC07_UJ8-23_start_v2.png` |
 
 Prompt — klatka startowa:
@@ -830,7 +830,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | Vera: łagodny uśmiech |
 | Czy mówi w tym ujęciu | nie |
 | Ciągłość | kartki na stole, krzesło Marka odsunięte; krzesełko puste, Aga go nie dotyka |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
 | Plik wyniku | `E01_SC07_UJ8-24_start.png` oraz `E01_SC07_UJ8-24_koniec.png`; poprawiony start z paczki poprawek 01, sekcja 3.8: `E01_SC07_UJ8-24_start_v2.png` |
 
 Prompt — klatka startowa:
@@ -866,7 +866,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | Aga: przejęcie, oczy szeroko; Vera: półuśmiech |
 | Czy mówi w tym ujęciu | TAK — Aga, okno 1,50–4,76 s; klatka startowa: usta obu zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–5,15 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | łyżka w PRAWEJ ręce, uniesiona nad garnkiem |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
 | Plik wyniku | `E01_SC07_UJ8-25_start.png` |
 
 Prompt — klatka startowa:
@@ -890,7 +890,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | ciepło, automatycznie, bez zastanowienia |
 | Czy mówi w tym ujęciu | TAK — Vera, okno 1,30–3,56 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,31–3,54 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | łyżka w prawej ręce |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
 | Plik wyniku | `E01_SC07_UJ8-26_start.png` — PRZYJĘTY w paczce 01 (§2, `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/`); jedyne zadanie: eksport `E01_SC07_UJ8-26_start_1920x1080.png` |
 
 Prompt — klatka startowa:
@@ -916,7 +916,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | radość dziecka; Marek uśmiechnięty |
 | Czy mówi w tym ujęciu | TAK — Aga, okno 1,50–3,95 s; klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 1,51–4,17 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | wydruk serii 3 dopiero od tego ujęcia; koniec: wydruk na brzegu stołu |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
 | Plik wyniku | `E01_SC07_UJ8-27_start.png` oraz `E01_SC07_UJ8-27_koniec.png` |
 
 Prompt — klatka startowa:
@@ -952,7 +952,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | Marek ciepło; Aga szczęśliwa |
 | Czy mówi w tym ujęciu | TAK — Marek, okno 2,30–4,13 s (podnosi Agę wcześniej, 0,3–1,8 s); klatka startowa: usta zamknięte; **aktualizacja ECHO-213, 2026-12-09: okno ust było jak wyżej → jest 2,31–4,15 s** (pomiar sygnału finalnego audio, karta A0.4; wcześniejsze okno zostaje jako ślad) |
 | Ciągłość | = koniec UJ8-27 (Marek pochylony, Aga przed nim); wydruk na stole |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
 | Plik wyniku | `E01_SC07_UJ8-28_start.png` |
 
 Prompt — klatka startowa:
@@ -978,7 +978,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | Aga śmieje się; Marek uśmiechnięty; Vera spokojny półuśmiech |
 | Czy mówi w tym ujęciu | nie (śmiech Agi to osobny dźwięk) |
 | Ciągłość | Aga na LEWYM przedramieniu Marka; wydruk na stole; krzesełko puste |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg`; **brak referencji małej Agi** (patrz decyzja D2); dołączyć zaakceptowany obraz Agi, jeśli powstanie |
 | Plik wyniku | `E01_SC07_UJ8-29_start.png` |
 
 Prompt — klatka startowa:
@@ -1002,7 +1002,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 | Emocja | miękkie oczy, półuśmiech gasnący do spokoju |
 | Czy mówi w tym ujęciu | nie |
 | Ciągłość | łyżka w prawej ręce opuszczona przy biodrze; ostatni kadr sceny 7 |
-| Dołącz (obrazy z repo) | `M10_mirrored.png` — https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg odbity raz w poziomie i zapisany wg paczki poprawek 01 §0.6 (already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
+| Dołącz (obrazy z repo) | `M10_mirrored.png` (prepared per `INSTRUKCJA_DLA_CZATU.md` step 4 item 3 = fix package 01 §0.6, from the source https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg; attach the mirrored file, never the original; already mirrored — use as is) [ECHO-239: było — baza kuchni z bloku B2 → jest — M10_mirrored, B2 zastąpiony]; `media/referencje/postacie/VERA_P2_35_glowny.jpg`; `media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg` (uwaga: karta sc. 7 każe sprawdzić kierunek twarzy na tym obrazie — kierunek w kadrze określa prompt) |
 | Plik wyniku | `E01_SC07_UJ8-30_start.png` — PRZYJĘTY w paczce 01 (§2, `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/`); jedyne zadanie: eksport `E01_SC07_UJ8-30_start_1920x1080.png` |
 
 Prompt — klatka startowa:
@@ -1503,7 +1503,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 ## 7. Nazwy plików i co odesłać
 
-- **Wzór nazwy:** `E01_SC<nr sceny w filmie, 2 cyfry>_<oznaczenie ujęcia>_<start|koniec>.png`, np. `E01_SC07_UJ8-03_start.png`, `E01_SC07_UJ8-07_koniec.png`, `E01_SC08_UJ9-01_start.png`. Ukośnik w ujęciach łączonych zamieniamy na myślnik: `E01_SC07_UJ8-05-06_start.png`, `E01_SC08_UJ9-11-12_start.png`. Obrazy bazowe: `E01_SC07_BAZA_laboratorium.png`, `E01_SC07_BAZA_kuchnia.png` [ECHO-224: było także `E01_SC08_BAZA_*` z bloków B3/B4 — usunięte].
+- **Wzór nazwy:** `E01_SC<nr sceny w filmie, 2 cyfry>_<oznaczenie ujęcia>_<start|koniec>.png`, np. `E01_SC07_UJ8-03_start.png`, `E01_SC07_UJ8-07_koniec.png`, `E01_SC08_UJ9-01_start.png`. Ukośnik w ujęciach łączonych zamieniamy na myślnik: `E01_SC07_UJ8-05-06_start.png`, `E01_SC08_UJ9-11-12_start.png`. Obrazy bazowe: `E01_SC07_BAZA_laboratorium.png`; `E01_SC07_BAZA_kuchnia.png` — ZASTĄPIONY przez `M10_mirrored.png`, nie powstaje (ECHO-239) [ECHO-224: było także `E01_SC08_BAZA_*` z bloków B3/B4 — usunięte].
 - Numer sceny w nazwie = numer w filmie (7, 8); oznaczenie ujęcia = dawne (`UJ8-…`, `UJ9-…`), bo tak działają karty i montaż (NUMERACJA_SCEN_E01).
 - **Format:** PNG, 16:9, bez pasów i ramek; jeśli czat oddał inny format — zapisz i zaznacz to w liście.
 - **Odesłać:** wszystkie pliki ([ECHO-224: było 4 bazowe → jest] 2 bazowe + 45 startowe + 9 końcowe = 56, minus wstrzymane z Agą, jeśli nie powstały) oraz listę: nazwa pliku → uwaga czatu o różnicach → Twoja uwaga (OK / do poprawki). Pliki trafią do niezależnej kontroli (Evaluator wg `CHECKLISTY_KONTROLI_E01.md`, sek. 1 i 5a) przed jakimkolwiek wideo (ECHO-155, ECHO-187).

@@ -61,7 +61,7 @@ Download each image when a block's „Dołącz” field names it. You may also d
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg (board of the full dispatch room: the accepted base of every scene 8 shot with desks, ECHO-225; the right column „FINAL” is the canon)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M02_PSE_SALA_PL_widok_S_v5.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg (original, kitchen NOT mirrored: only the source for `M10_mirrored.png` of step 4, item 3; never attach this original)
 
 **Accepted frames from earlier scenes.** Use them for the continuity of the desk, camera position, room background and cabinet:
 
