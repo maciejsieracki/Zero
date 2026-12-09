@@ -893,3 +893,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Skutek: dla sc. 9, T−7, 10, 11, 12, T−5 nagrywamy brakujące/nieaktualne kwestie (ECHO-204) i składamy same ścieżki
   dialogowe w czasie wg kart (mowa −20,5 LUFS, TP ≤ −1 dBTP). Efekty dźwiękowe — natywne z Seedance (rozwija test ECHO-218);
   muzyka na razie poza zakresem. Słabe efekty Seedance można później przykryć własną nakładką (ECHO-218 uzupełnienie).
+
+## ECHO-222 (2026-12-09) — KARTY-ECHO213-sc7-sc8: Q86 = A (jedna dodatkowa runda poza limitem)
+
+- Właściciel: „Q86a”.
+- Kontekst: temat KARTY-ECHO213-sc7-sc8 wyczerpał 3 rundy (r3 FAIL: UJ8-23 — nagłówek „(wstaje, idzie)” i wiersz sek. 0
+  przeczą obowiązującemu wariantowi „obie frazy na siedząco, wstaje po kwestii”).
+- Skutek: zgoda na JEDNĄ dodatkową rundę (r4) wyłącznie na: (1) ślad przy nagłówku UJ8-23 i wierszu sek. 0, (2) UJ8-20
+  kartka „ok. 2,4” zamiast „ok. 2,3”, (3) UJ8-15 koniec kartek wg sygnału (ok. 4,2 s, w obrębie out 5,0). Potem Evaluator
+  i Final Control. Licznik zachowany (r4 = runda dodatkowa), ID bez zmian.
+- Sprostowanie do ECHO-213: finalne audio sc. 7 to v6 (stem mowy identyczny z v5, sha256 zgodne).
