@@ -1,0 +1,29 @@
+# ZERO E01 — uwagi Wideo do klatek scen 7 i 8
+
+To wspólny rejestr zespołów Wideo i Grafiki. Nie zastępuje briefu, kanonu ani kontroli AutoBot. Dopisuj nowe uwagi osobnym commitem w tym pliku. Zawsze najpierw pobierz najnowszą wersję; nie nadpisuj dopisków drugiej strony.
+
+## Jak przekazać uwagę
+
+1. **Wideo** dodaje jedną pozycję na jeden problem. Podaje ID ujęcia i START/END, dokładną wersję klatki (ścieżka i commit Git, opcjonalnie SHA-256), wersję klipu i czas problemu. Opisuje, co widać, co klatka powinna pokazywać, i jak sprawdzić poprawkę. Jeśli dotyczy ciągłości, dodaje sąsiednie ujęcie oraz zgodny materiał referencyjny. Gdy nie wiadomo, czy przyczyną jest obraz, animacja lub prompt, oznacza „do diagnozy”.
+2. **Grafika** potwierdza odbiór w tej samej pozycji: wykonawca, następny krok i stan. Zmienia tylko to, co jest konieczne. Nie podmienia uzgodnionego pliku bez śladu; podaje ścieżkę nowej wersji, commit i wynik oceny.
+3. **Ewaluator / Final Control** sprawdzają dokładnie te same bajty zgodnie z checklistą AutoBot. Wideo potwierdza poprawkę po ponownym użyciu klatki w klipie. Jeśli błąd wróci, dopisz dowód do tego samego ID. Wpis nie jest zgodą na publikację ani zmianę kanonu lub zdjęcie blokady.
+
+**Stany:** NOWA → PRZYJĘTA → W POPRAWIE → DO TESTU WIDEO → ZAMKNIĘTA. Przy braku materiału: BLOKADA, z przyczyną i następnym krokiem.
+
+## Zgłoszenia
+
+Brak zgłoszeń.
+
+### Szablon (skopiuj pod spodem)
+
+- **ID:** WIDEO-E01-… | **Ujęcie:** … | **START/END:** …
+- **Klatka:** ścieżka w Git i commit …
+- **Klip i czas:** wersja/ścieżka …, od … do …
+- **Co widać i jaki jest wpływ:** …
+- **Oczekiwany efekt i warunek zaliczenia:** …
+- **Sąsiednie ujęcie / dowód / referencja:** …
+- **Priorytet:** blokuje montaż / ważne / kosmetyka
+- **Stan, wykonawca, następny krok:** NOWA …
+- **Wynik Grafiki / oceny / testu Wideo:** …
+
+Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klipów ani klatek.
