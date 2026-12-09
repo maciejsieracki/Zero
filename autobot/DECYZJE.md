@@ -1023,3 +1023,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Kontekst: GRAF-sc7-REF-MALA-AGA-ECHO223 wyczerpał 3 rundy (FC r3: §4.0 „READY” przy otwartych BG-01/BG-06).
 - Skutek: zgoda na JEDNĄ dodatkową rundę (r4) wyłącznie na: §4.0 status zgodny z bramką oraz BG-01 = zamknięte przez ECHO-234.
   Potem Evaluator i FC. Licznik zachowany, ID bez zmian.
+
+## ECHO-236 (2026-12-09) — Q92 = A: paczka poprawek 01 sc7–8 — runda r5
+- Cytat: „Q92a”.
+- Kontekst: GRAF-POPRAWKI-PACZKA01-sc7-sc8, dodatkowa runda r4 (ECHO-232) zakończona FAIL. Ocena r4: pkt 1–4, 6, 7 OK; pkt 5 NIE — trzy zdania nadal wstrzymują sc8.
+- Skutek: zgoda na JEDNĄ dodatkową rundę r5. Zakres:
+  (a) trzy zdania wskazane w OCENA_POPRAWKI_PACZKA_01_r4 (nota PL, L10, §5 ECHO-225), według gotowego tekstu z oceny;
+  (b) notka w §0.6 „UJ8-01 v3 → block 18”, odsyłająca do kadru spoza białej listy — ma być zgodna z białą listą.
+  Potem Evaluator i FC (FC: wykonawca spoza operatora i Evaluatora). Licznik zachowany, ID bez zmian.
+- Poza zakresem: niespójność w INSTRUKCJA_DLA_CZATU (krok 4 „only table A” i krok 6 „in order”) — osobny temat po sc7–8.
