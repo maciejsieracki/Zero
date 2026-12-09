@@ -1032,3 +1032,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   (b) notka w §0.6 „UJ8-01 v3 → block 18”, odsyłająca do kadru spoza białej listy — ma być zgodna z białą listą.
   Potem Evaluator i FC (FC: wykonawca spoza operatora i Evaluatora). Licznik zachowany, ID bez zmian.
 - Poza zakresem: niespójność w INSTRUKCJA_DLA_CZATU (krok 4 „only table A” i krok 6 „in order”) — osobny temat po sc7–8.
+
+### NOTA ORKIESTRATORA (2026-12-09) — ECHO-236, zakres r5 przed oceną
+- Operator r5 (a84bea3) zgłosił poza allowlistą l. 123: ogólna reguła dziedziczenia „HELD (D2, D6)”. D6 nie jest już wstrzymane (FC_KARTY_sc8_D6B).
+- Rozszerzam allowlistę r5 o l. 123, bo to zdanie wstrzymuje sc8, a o to chodziło w Q92 A. Zmiana zapisana PRZED poprawką, nie wstecz.
+- L. 252, 3.1(f): zależność bloku 18 od UJ8-01 v3 zostaje bez zmian w r5. Tabela A instrukcji sc8 podaje blok 18 jako „gotowy”, więc tę rozbieżność oraz kroki 4 i 6 rozstrzyga osobny temat INSTRUKCJA-sc8-SPOJNOSC, przed wydaniem linków.
