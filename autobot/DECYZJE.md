@@ -1059,3 +1059,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 ### NOTA ORKIESTRATORA (2026-12-09) — INSTRUKCJA-sc8-SPOJNOSC r2 (1b8c5f3): odstępstwa zapisane PO FAKCIE
 - Pole „Plik wyniku” bloków 1, 22 i 23 w briefie dostało `_v3`/`_v2`. To poza allowlistą (miała obejmować tylko statusy). Przyjmuję po fakcie jako odstępstwo procesu, bez antydatowania. Powód: nazwy muszą być spójne z wynikami paczki poprawek 01 i z polem „Dołącz” bloku 18 oraz klatek końcowych 22 i 23.
 - Etykieta statusu ma postać „WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.x”, bo skrypt sam dokleja przedrostek. Przyjmuję ją warunkowo. Evaluator r2 ocenia, czy agent graficzny odczyta ją jednoznacznie razem z krokiem 4 i pkt 5. Jeśli nie, poprawka skryptu idzie osobnym tematem.
+
+## ECHO-238 (2026-12-09) — Q93 = A: kuchnia sc10, dodatkowa runda r4
+- Cytat: „Q93a”.
+- Kontekst: GRAF-sc10-KUCHNIA-ECHO229. Wykorzystane 3 rundy. FC ODRZUCONA (4db464c): w bloku WKLEJ NAJPIERW briefu (l. 102–104) został wiek liczbą („Vera at 49”, „Marek at 55”, „doctoral student at 27”, „Vera 24, 35, 52 and 64”, „Marek at 30 and 41”). Sek. 13 i oceny twierdziły „0”, bo wyrażenie regularne nie łapało formy „at NN”.
+- Skutek: zgoda na JEDNĄ dodatkową rundę r4, wyłącznie na:
+  (a) usunięcie wieku liczbą z WKLEJ NAJPIERW, czyli opis słowami spójny z promptami;
+  (b) sprawdzenie, które łapie każdą liczbę wieku (także „at NN”, „NN-year”, gołe liczby przy imionach), i prawdziwy wynik w sek. 13.
+  Potem Evaluator i FC (FC r4 robi wykonawca, który nie brał udziału wcześniej). Licznik zachowany, ID bez zmian.
+- ODCZYT ORKIESTRATORA: zasada „bez wieku liczbą” wynika z ECHO-223 tylko dla małej Agi i dziewczynek ze zdjęcia. Dla dorosłych w sc10 stosujemy ją, bo właściciel wybrał A (usunięcie), a nie B. Nie rozszerzam tej zasady na inne sceny bez decyzji.
