@@ -199,7 +199,7 @@ mówi głosem Luizy. Trzeba nagrać nową kwestię. Pozostałe głosy są zgodne
 | R10 | Kreda i kartki „mnożą się” | zła liczba rekwizytów | liczby wprost w poleceniu; Evaluator liczy | ECHO-182 |
 | R11 | Napisy, cyfry lub litery na tablicy i kartkach (generator psuje tekst) | nieczytelne napisy w kadrze | „no text” w poleceniu; schemat z prostokątów i strzałek | AN3 R-45 |
 | R12 | Muzyka TM-02 w.2 ma 60 s, scena trwa ok. 3–3,5 min | muzyka urywa się w połowie | decyzja 9 (wydłużenie, pętla albo cisza w kuchni) | ECHO-173, ECHO-174 |
-| R13 | Ukłon przy powitaniu lub pożegnaniu (UJ8-17 „Idę.”) | odrzucenie klipu | „no bowing” w poleceniu | ECHO-190 |
+| R13 | Ukłon przy powitaniu lub pożegnaniu (UJ8-17 „Dobranoc.” [ECHO-213 r2: było „Idę.”]) | odrzucenie klipu | „no bowing” w poleceniu | ECHO-190 |
 | R14 | Zbyt wiele kolejnych zbliżeń w tym samym planie (UJ8-08…13) | „urwana klatka” | plany i kąty jak w karcie (różne wielkości) | INSTRUKCJA_unikanie §11 |
 
 ## 7. Koszt

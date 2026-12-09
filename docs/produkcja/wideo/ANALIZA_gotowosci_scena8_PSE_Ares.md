@@ -127,7 +127,7 @@ przerywają pauzy; stąd S06-006: 2,94–3,60 s, zgodnie z oceną Evaluatora [N6
 | UJ9-13 | S06-008 Marta | „Tak. Pewnie zakłócenia.” | 2,08 | 0,07–1,98 (1,91) | 0,52–1,00 | 1,50–3,41, potem odwrót od 3,5 s → **1,47–3,50** (ECHO-213, 2026-12-09, sygnał; karta A0.4) |
 
 Mowa łącznie: 15,99 s, a po dograniu „Z Piotrem też.” ok. 17 s. Szacunek nowego S06-006: ok. 5,3–5,6 s mowy (+1,0–1,3 s).
-UJ9-10 przy starcie 1,50 s kończy mowę ok. 6,8–7,1 s; klip 8 s mieści to z zapasem ok. 0,9 s. To szacunek, bo brak audio.
+UJ9-10 przy starcie 1,50 s kończy mowę ok. 6,8–7,1 s; klip 8 s mieści to z zapasem ok. 0,9 s. To szacunek, bo brak audio. **ECHO-213 r2 (2026-12-09): było szacunek 6,8–7,1 → jest pomiar 7,65 s** (`E01-S06-006_v4.mp3`, okno 1,50–7,65, zapas do końca montażu 0,35 s; karta A0.4).
 Okno liczy się z pomiaru po nagraniu.
 
 **Q25:** w tej scenie nie ma kwestii złym głosem.

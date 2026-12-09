@@ -218,7 +218,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
   (`M02_PSE_SALA_PL_widok_S`, BEZ szklanych drzwi w kadrze). Kamera statyczna. „EXACTLY ONE person in the foreground”.
 - **Start:** dyżurna stoi obok swojego krzesła, ręce wzdłuż ciała, patrzy w lewo, w głąb sali.
 - **Sekunda po sekundzie:** 0–1,0 stoi, bierze wdech; 1,0–1,4 unosi PRAWĄ dłoń na wysokość ramienia (gest „hej, do ciebie”),
-  dłoń zostaje uniesiona; 1,50–5,13 **mówi** głośno i wyraźnie przez salę, bez krzyku: „Marta” z wołaniem, krótka pauza na
+  dłoń zostaje uniesiona; 1,50–5,03 [ECHO-213 r2: było 1,50–5,13] **mówi** głośno i wyraźnie przez salę, bez krzyku: „Marta” z wołaniem, krótka pauza na
   myślniku; 5,2–6,0 opuszcza dłoń; 6,0–8,0 patrzy dalej w lewo, czeka, usta zamknięte, lekko kiwa głową, jakby Marta dała
   znak.
 - **Okno ust:** dyżurna S06-001 1,50–5,13 (mowa netto 3,63 s).
@@ -256,8 +256,8 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
   wzdłuż ciała.
 - **Sekunda po sekundzie:** 0–0,3 stoi; 0,3–1,2 PRAWĄ ręką zdejmuje słuchawkę z widełek i przykłada do PRAWEGO ucha (strona
   dalsza od kamery; widać dłoń i krawędź słuchawki za policzkiem, spiralny przewód zwisa do aparatu); 1,2–1,5 nieruchomo;
-  1,50–2,91 **mówi** zawodowo, równo, bez ciepła; 3,0–5,0 słucha, wzrok w jeden punkt na ścianie, lewa ręka wzdłuż ciała.
-- **Okno ust:** Marta S06-002 1,50–2,91 (mowa netto 1,41 s; „one short line, mouth moves only about 1.4 s”).
+  1,49–2,72 [ECHO-213 r2: było 1,50–2,91] **mówi** zawodowo, równo, bez ciepła; 3,0–5,0 słucha, wzrok w jeden punkt na ścianie, lewa ręka wzdłuż ciała.
+- **Okno ust:** Marta S06-002 1,50–2,91 (mowa netto 1,41 s; „one short line, mouth moves only about 1.2 s” [ECHO-213 r2: było „about 1.4 s”]).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-002: było 1,50–2,73 → jest **1,49–2,72** (s sceny 20,49–21,72; pauzy w klipie: —).
 - **Dźwięk:** zdjęcie słuchawki z widełek (klik na zmierzonej klatce, ok. 0,4 s); brak sygnału wywołania (plan: BRAK DANYCH).
 - **Koniec:** słuchawka przy prawym uchu, prawa ręka; Marta stoi przodem do telefonu.
@@ -282,10 +282,10 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
 - **Kadr:** duże zbliżenie twarzy (od brody do czoła z zapasem), z lekko niższej pozycji, prawie en face (lekko z lewej);
   PRAWA połowa kadru; tło całkowicie nieostre. Kamera statyczna. (Inny plan i kąt niż UJ9-05.)
 - **Start:** jak koniec UJ9-05: słuchawka przy prawym uchu.
-- **Sekunda po sekundzie:** 0–1,2 słucha (zapas); 1,2–1,5 krótkie wstrzymanie oddechu, brwi o ułamek w górę; 1,50–2,02
+- **Sekunda po sekundzie:** 0–1,2 słucha (zapas); 1,2–1,5 krótkie wstrzymanie oddechu, brwi o ułamek w górę; 1,51–1,94 [ECHO-213 r2: było 1,50–2,02]
   **mówi** cicho, do słuchawki, jedno słowo; 2,1–5,0 słucha, wzrok utkwiony, oddech płytki i równy; ok. 6,5 jedno powolne
   mrugnięcie; 5,0–11,0 słucha dalej, twarz zawodowa, usta zamknięte.
-- **Okno ust:** Marta S06-003 1,50–2,02 (mowa netto 0,52 s; „one short word, mouth moves only about 0.5 s”).
+- **Okno ust:** Marta S06-003 1,50–2,02 (mowa netto 0,52 s; „one short word, mouth moves only about 0.4 s” [ECHO-213 r2: było „about 0.5 s”]).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-003: było 1,50–1,89 → jest **1,51–1,94** (s sceny 34,51–34,94; pauzy w klipie: —).
 - **Dźwięk:** po kwestii ok. 8 s samego tła sali, bez głosów.
 - **Koniec:** słucha, słuchawka przy prawym uchu.
@@ -295,7 +295,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
 - **Kadr:** plan zbliżony (od piersi) z boku, z drugiej pozycji przy ścianie (kamera bliżej ściany, bardziej z profilu niż
   UJ9-04), tak żeby w kadrze był aparat telefonu przy LEWEJ krawędzi; Marta w PRAWEJ połowie, 3/4 w LEWO. Kamera statyczna.
 - **Start:** słuchawka przy prawym uchu, aparat na ścianie w kadrze, widełki puste.
-- **Sekunda po sekundzie:** 0–1,2 słucha (zapas); 1,2–1,5 krótki wdech; 1,50–3,59 **mówi** spokojnie, zawodowo; małe
+- **Sekunda po sekundzie:** 0–1,2 słucha (zapas); 1,2–1,5 krótki wdech; 1,51–3,48 [ECHO-213 r2: było 1,50–3,59] **mówi** spokojnie, zawodowo; małe
   kiwnięcie głową po „Rozumiem”; 3,6–3,7 krótki wydech nosem; 3,7–4,5 PRAWĄ ręką odsuwa słuchawkę od ucha i prowadzi ją do
   aparatu (przewód zwisa); 4,5–5,0 odwiesza słuchawkę na widełki, bez pośpiechu; 5,0–6,0 prawa dłoń jeszcze chwilę na
   słuchawce, wzrok opada na ułamek sekundy i wraca.
@@ -327,10 +327,10 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
   twarzą w lewo; tło: ściana czołowa (panel, telefon za Martą), nieostra. Kamera statyczna. „EXACTLY TWO people, each
   appears ONCE, no shoulder or head in the foreground”.
 - **Start:** = koniec UJ9-08, bliżej (inny plan).
-- **Sekunda po sekundzie:** 0–1,2 Tomek pochyla lekko tułów ku Marcie, brwi lekko w górę; Marta patrzy na niego; 1,50–2,22
+- **Sekunda po sekundzie:** 0–1,2 Tomek pochyla lekko tułów ku Marcie, brwi lekko w górę; Marta patrzy na niego; 1,47–2,10 [ECHO-213 r2: było 1,50–2,22]
   **Tomek mówi** cicho; 2,3–4,0 czeka na odpowiedź, wzrok szuka jej oczu; Marta patrzy na niego, twarz neutralna, usta
   zamknięte cały klip.
-- **Okno ust:** Tomek S06-005 1,50–2,22 (mowa netto 0,72 s; „one short word, mouth moves only about 0.7 s”). Marta: usta
+- **Okno ust:** Tomek S06-005 1,50–2,22 (mowa netto 0,72 s; „one short word, mouth moves only about 0.6 s” [ECHO-213 r2: było „about 0.7 s”]). Marta: usta
   zamknięte.
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-005: było 1,50–2,00 → jest **1,47–2,10** (s sceny 56,47–57,10; pauzy w klipie: —).
 - **Koniec:** stoją blisko, Tomek z lewej, Marta z prawej.
@@ -342,9 +342,9 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
 - **Kadr:** zbliżenie (od ramion) MARTY samej, 3/4 w LEWO (ku Tomkowi poza kadrem z lewej), poziomo; tło: okna z ciepłym
   światłem, nieostre. Kamera statyczna. Bez ramienia Tomka na pierwszym planie.
 - **Start:** stoi zwrócona w lewo, ręce wzdłuż ciała.
-- **Sekunda po sekundzie:** 0–1,2 patrzy na Tomka, nieruchomo; 1,2–1,5 cichy wdech; 1,50–6,20 **mówi** bardzo spokojnie,
+- **Sekunda po sekundzie:** 0–1,2 patrzy na Tomka, nieruchomo; 1,2–1,5 cichy wdech; 1,50–7,65 [ECHO-213 r2: było 1,50–6,20] **mówi** bardzo spokojnie,
   równym głosem, jak komunikat; pauza po „godzin.”; przy „nie ma kontaktu” kącik ust napina się na ułamek sekundy; prawa dłoń
-  przy boku zaciska się minimalnie; 6,3–8,0 usta zamknięte, wzrok trzyma na Tomku.
+  przy boku zaciska się minimalnie; 7,7–8,0 [ECHO-213 r2: było 6,3–8,0] usta zamknięte, wzrok trzyma na Tomku.
 - **Okno ust:** Marta S06-006 1,50–6,20 (mowa netto 4,70 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-S06-006: było brak audio pełnej kwestii → jest **1,50–7,65** (s sceny 57,84–63,98; pauzy w klipie: 4,73–5,00; 6,38–6,80 (tylko −35)).
 - **Koniec:** patrzy w lewo, usta zamknięte.
@@ -371,7 +371,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the wall phone are solid
   z lekko wyższej pozycji; PRAWA połowa kadru; tło: okna, nieostre. Kamera statyczna.
 - **Start:** jak koniec UJ9-10: patrzy w lewo na Tomka (poza kadrem).
 - **Sekunda po sekundzie:** 0–1,2 patrzy na Tomka, ramiona minimalnie uniesione, palce zaciśnięte; 1,2–1,5 wstrzymany oddech;
-  1,50–3,62 **mówi** bardzo spokojnie, „zbyt spokojnie”, cicho, bez koloru; pauza po „Tak.”; usta ledwie się poruszają;
+  1,47–3,50 [ECHO-213 r2: było 1,50–3,62] **mówi** bardzo spokojnie, „zbyt spokojnie”, cicho, bez koloru; pauza po „Tak.”; usta ledwie się poruszają;
   3,7–4,2 oczy schodzą w bok; 4,2–6,0 spokojnie odwraca się w PRAWO (od Tomka, w stronę sali i swojego biurka), robi pierwszy
   krok; na końcu widać ją w 3/4 z tyłu (`MARTA_38_tyl`), nadal w kadrze przy prawej krawędzi.
 - **Okno ust:** Marta S06-008 1,50–3,62 (mowa netto 2,12 s).
