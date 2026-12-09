@@ -1048,3 +1048,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Odstępstwo, które zaakceptowałem po fakcie: allowlista r1 wskazywała KARTY_UJEC_P2.md, a tabela A0.5 leży w KARTY_UJEC_scena6.md. To błąd ścieżki w moim zleceniu. Operator zmienił tam tylko wiersz bloku 18 (d1c5887). Przyjmuję to jako odstępstwo procesu i zapisuję po fakcie, bez antydatowania.
 - Rozszerzenie zakresu r1, zapisane PRZED poprawką: każda klatka z białej listy paczki poprawek 01 (UJ8-01, -04, -11, -12, -20, -23 START/KONIEC, -24 START, UJ9-02, -16), która ma też blok w tabeli A instrukcji, ma w instrukcji odsyłać do paczki poprawek 01. Nie może mieć drugiego, starego promptu do wykonania. Dotyczy to instrukcji (tabele A i B, kroki), a w briefie i karcie A0.5 tylko statusów tych bloków.
 - Lekcja: zanim podam ścieżkę w allowliście, sprawdzam grepem, gdzie leży sekcja.
+
+### NOTA ORKIESTRATORA (2026-12-09) — GRAF-POPRAWKI-PACZKA01-sc7-sc8: FC PRZYJĘTA (34945d0); odstępstwo r4 zapisane PO FAKCIE
+- Odstępstwo procesu, zapisane po fakcie i bez antydatowania: ECHO-232 (Q88 B) dopuszczało w r4 tylko przepisanie promptu UJ9-02. Moje zlecenie r4 dodało synchronizację §0, §1, §4, §5 i §6 (sc8 nie jest wstrzymana), a przed rundą nie zapisałem noty. Treść tych zmian ocenili Evaluator r4/r5 i FC, a ich cel potwierdza ECHO-236. Lekcja: każde poszerzenie zakresu rundy ponad ECHO zapisuję w DECYZJE przed dispatchem.
+- Znane drobiazgi w pliku poprawek, nieblokujące według FC, jako kosmetyka na następną edycję tego pliku:
+  - l. 42: „blocks 30–45 … from the brief” nie wyłącza bloków 31 i 44;
+  - l. 135: blok 18 przypisany do „table A”, a jest w B.
+  Wiążąca dla agenta graficznego jest kolejność i statusy z INSTRUKCJA_DLA_CZATU, czyli z tematu INSTRUKCJA-sc8-SPOJNOSC.
