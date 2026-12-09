@@ -877,3 +877,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   rozstrzyga sam wg karty — bez pytania właściciela.
 - Zastosowanie: Q42 (kadr UJ9-03) WYCOFANE — obowiązuje karta (szerszy kadr, wyjście w prawo); UJ9-02 — kadr wg karty.
   Licznik 5 przebiegów (ECHO-215) liczy się od pierwszej oceny wewnętrznej (r1 = 2026-12-09).
+
+## ECHO-220 (2026-12-09) — Od jutra Claude generuje i weryfikuje klatki sam (połączenie z GPT)
+
+- Właściciel: „Jutro odblokuje się połączenie z GPT, bo abonament jeszcze jest nieodnowiony, i będziesz mógł samodzielnie
+  generować sobie zdjęcia i je weryfikować.” Termin gotowości sc. 11 i 12+T−5: jutro.
+- Skutek (po odblokowaniu): generowanie klatek wg briefów przechodzi do tej sesji; nadal obowiązuje pętla Operator →
+  Evaluator → Final Control i ECHO-219 (akceptuje tylko kontrola wewnętrzna). Klucz dostępu przez bezpieczny formularz
+  środowiska, nigdy w czacie ani w repo. Koszt generowania obrazów do potwierdzenia przy pierwszym użyciu.
