@@ -40,6 +40,43 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 - **Telefon Karoliny:** ten sam model i to samo etui we wstawkach T−7, T−5 i w scenach 12 i 14; PROPOZYCJA (nie decyzja): liczba widocznych dłoni = 2 i stała w ujęciu — rozwinięcie zasady stałej liczby rekwizytów [ECHO-182 dotyczy kartek; N9 oceny].
 - Pozostałe ujęcia (kolejki, apteka) — przejrzano, bez zmian poza A0.1.
 
+### A0.3 Aktualizacja przed klatkami (PRZYGOTOWANIE-sc9-T7, 2026-12-09)
+
+Nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się różni. Treść wstawki bez zmian. Analiza:
+`docs/produkcja/wideo/ANALIZA_gotowosci_scena9_Oslo_i_T7.md`; brief klatek: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc9_T7.md`.
+Kopia karty sprzed zmian: `docs/produkcja/wideo/_kopie_przed_PRZYGOTOWANIE-sc9-T7/KARTY_UJEC_wstawka_T7.md`.
+
+**1. Zgodność ze scenariuszem (L1445–L1461).** Brak kwestii mówionych (ECHO-209/210 bez wpływu). T01 (65 zn.), T02 (66 zn.,
+ECHO-111 7A), T03 (31 zn.), T04 (118 zn.) zgodne. T04: przy 15 zn./s czytanie do ok. 8,37 s (karta: 8,70 s) — wyrównanie w
+montażu, klatek nie dotyczy. „WHO” na pasku literowo; zapis fonetyczny tylko w nagraniach (ECHO-189) — nagrań brak.
+
+**2. Telefon Karoliny — sprzeczność źródeł (DO DECYZJI D-T7-7) [B-030, B-184; K-08, K-26].** Sek. 2 tej karty: „czarny
+smartfon bez etui” (PROPOZYCJA); A0.2 i karty T−5 / sc. 14: „to samo / ciemne etui”; A06 RW-05a: jeden telefon we wszystkich
+scenach. Zaakceptowany film sceny 2 (`media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4`):
+w dłoni telefon z **jasnoniebieskim tyłem** (ok. 47 s), na murku ciemny front z jasną ramką (ok. 40 s). Wariant domyślny wg
+zasady „film = prawda” (ECHO-111): ciemny ekran z cienką ramką, tył jasnoniebieski, bez logo; ten sam w T−5 i sc. 12, 14.
+Zastępuje opis z sek. 2 do czasu decyzji.
+
+**3. Liczba osób — „whole frame” [B-006, B-007; K-03; ocena briefu sc. 7–8 r1 U3].** UJ10-01…03: zero osób (w studiu i przed
+ekranem). UJ10-04: „EXACTLY 13 people in the whole frame”. UJ10-05: „EXACTLY 6 people in the whole frame”. UJ10-06: zero osób,
+zero dłoni. UJ10-07: jedna osoba — tylko dwie dłonie Karoliny (dziesięć palców), bez twarzy i włosów.
+
+**4. Stan ust w klatkach startowych [B-113; K-17].** Statyści: usta zamknięte, nikt nie mówi widocznie, twarze daleko (tył,
+profil). Karolina: twarz poza kadrem.
+
+**5. Referencje — ostrzeżenia [ocena briefu sc. 7–8 r2 N1].** Dłonie Karoliny tylko z `KAROLINA_19_glowny` i `_3_4_prawo`;
+NIE `AGA_P3_19_*` (inna postać w tym samym wieku, podobne ciemne włosy). Ekrany: tylko `M08_…_widok_N` i `_widok_W`; klatki
+T−10 (prezenterka) nie są wzorem — studio na ekranach jest PUSTE (D3).
+
+**6. Zakazy w każdym poleceniu.** Zero liter, cyfr, logo, flag, pasków i znaczków stacji w obrazie (paski T01–T03, T04, 18:23
+tylko montaż) [B-060, B-062, K-13, K-35]; drzwi szpitala i apteki zamknięte [G-05]; kartki na drzwiach szpitala puste; bez
+maseczek (Q-07 A); nikt w oliwkowej kurtce ani w żółtym swetrze z naszywką [B-009; K-04]; bez ukłonu (ogólnie) [ECHO-190];
+16:9 bez pasów [K-14]; strony w układzie kadru [K-27].
+
+**7. Klatki do zrobienia.** 7 ujęć = 7 klatek startowych (UJ10-01…07), trybu klatek brak; obrazy bazowe: stacja 2 (z
+`M08_…_widok_N`), stacja 3 (z `M08_…_widok_W`), apteka ze stojakiem (z `M12_…_glowny`) — sek. 5 pkt 1–2. Pierwsza klatka
+UJ10-06 pełni rolę referencji telefonu (sek. 5 pkt 4) dla UJ10-07.
+
 ## 0. Co zmieniam względem planu UJ10 (i dlaczego — z rejestru błędów)
 
 | Plan UJ10 | Zmiana | Błąd z rejestru, który to wymusza |

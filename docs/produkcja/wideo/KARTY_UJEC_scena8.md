@@ -42,6 +42,59 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 - **Muzyka:** TAK — Q18 B wprost zastępuje dawne „NIE — brak muzyki ma być najgłośniejszą rzeczą” dla sceny 9; scena bez dialogu → 50 % przez całą scenę; w bibliotece nie ma pliku dla tej sceny — generowanie dopiero przy produkcji [ECHO-171 Q18 B, ECHO-173, ECHO-169].
 - Brak kwestii mówionych — sekcje czasów mowy nie dotyczą.
 
+### A0.3 Aktualizacja przed klatkami (PRZYGOTOWANIE-sc9-T7, 2026-12-09)
+
+Nadrzędna wobec A0.1–A0.2 i sek. 0–7 tam, gdzie się różni. Fabuła i kolejność akcji bez zmian. Analiza:
+`docs/produkcja/wideo/ANALIZA_gotowosci_scena9_Oslo_i_T7.md`; brief klatek: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc9_T7.md`.
+Kopia karty sprzed zmian: `docs/produkcja/wideo/_kopie_przed_PRZYGOTOWANIE-sc9-T7/KARTY_UJEC_scena8.md`.
+
+**1. Zgodność ze scenariuszem (L1414–L1443, po ECHO-209/210).** Scena nie ma kwestii mówionych ani „Wiem.” — bez zmian.
+Teksty ekranowe TE01–TE04 identyczne ze scenariuszem, wszystkie w montażu [K-35, B-060]. Audio: pliki `E01-S09-…` i wpisy
+„SCENA 9” w `E01_czasy_realne.json` to DAWNA scena 9 (nowa 12) — nie należą do tej sceny [B-160].
+
+**2. Geografia — poprawka do sek. 1 [B-055, B-056, B-105; G-08, G-14].** `widok_S` NIE jest spójny z `glowny`/`widok_W`: ma na
+pierwszym planie ramę okna z klamką, szybę i parapet (kamera „za szybą”), a regał stoi za tą szybą po prawej. Nie podajemy go
+generatorowi jako tła. Kolejność obrazów bazowych:
+- **B1 (widok od drzwi)** = `widok_W` poprawiony wg sek. 5 pkt 1 (drzwi zamknięte, stolik z roślinką i lampa stojąca ok. 1 m w
+  prawo do narożnika, wolny pas ok. 1 m przed prawą kwaterą okna, rekwizyty na biurku wg pkt 4). Tło UJ13-10.
+- **B2 (widok z narożnika przy regale)** = nowy widok zrobiony z B1 jako mastera; kąt jak opisany w sek. 1 dla `widok_S`
+  (okno po LEWEJ biegnie w głąb, biurko pod nim, krzesło, zamknięte drzwi w tle po PRAWEJ), BEZ ramy okna, szyby i parapetu
+  na pierwszym planie. Tło UJ13-01, -03, -06, -08 (zastępuje sek. 5 pkt 2).
+- Strony w układzie kadru w widoku B2: Vera siedzi przodem do okna, czyli twarzą w LEWO kadru; jej PRAWA dłoń jest dalej od
+  kamery; „na prawo od laptopa” z punktu widzenia Very = dalej od kamery [K-27; DECYZJE_ORKIESTRATORA_klatki_S6_runda1 pkt 3].
+
+**3. Liczba osób [B-012, B-006; K-03; ocena briefu sc. 7–8 r1 U3].** W poleceniach „EXACTLY ONE person in the whole frame”
+(UJ13-01, -03, -06, -08, -10, -12; łącznie z odbiciem w szybie i w ekranie laptopa — zero odbić postaci). UJ13-05, -07, -09:
+tylko PRAWA dłoń Very, jedna dłoń, bez drugiej. UJ13-02, -04, -11: zero osób. UJ13-07/-09: na zdjęciu w telefonie dokładnie
+trzy postacie (Aga i dwie małe dziewczynki) — to obraz na ekranie, nie osoby w pokoju.
+
+**4. Rekwizyty — liczby stałe [ECHO-182; B-183, B-030; K-25] (DO DECYZJI D-S9-3, wariant domyślny z `widok_W`).** Na biurku
+dokładnie: 1 czarny laptop (ekran włączony, treść nieczytelna), 1 czarna lampka na wysięgniku (włączona), **3 stosy wydruków A4**
+(jeden z lewej laptopa; **stos A** tuż z prawej laptopa; jeden z prawej lampki), **1 zszyty wydruk** ze stroną tytułową na
+wierzchu stosu A, **1 płaski plik luźnych kartek B** (kilkanaście kartek) między stosem A a podstawą lampki, **1 czarny
+smartfon** bez logo przed stosem A przy przedniej krawędzi; innych luźnych kartek, kubków i przedmiotów brak. Po UJ13-05: wydruk
+zsunięty przed dawne miejsce pliku B i przykryty plikiem B (stos A bez wydruku; miejsce między stosem A a lampką puste). Od
+UJ13-09: telefon ekranem w dół [B-184; K-26]. Od UJ13-10: krzesło odsunięte ok. 30 cm.
+
+**5. Stan ust i twarzy w klatkach startowych [B-113; K-17].** Usta zamknięte w każdej klatce (UJ13-01, -03, -06, -08, -10, -12),
+bez łez [B-074]. Wyraz: UJ13-01/-03 skupienie; UJ13-06 wzrok na laptopie (start, przed spojrzeniem na telefon); UJ13-08 wzrok w
+dół na telefon; UJ13-12 kamienna twarz, oczy otwarte.
+
+**6. Wygląd Very — poprawka do A0.2 [B-004; K-01].** W scenie 1 Vera jest w kombinezonie BSL-4; twarz widać tylko w kapturze
+(ok. 32 s pliku `media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4`). Evaluator porównuje TWARZ z `VERA_dzis64_*`
+i tym momentem; strój wyłącznie z `VERA_dzis64_*`. Nie używać referencji Very w innym wieku (`VERA_P1_24`, `VERA_P2_35`,
+`VERA_P3_49`, `VERA_P4_52`) ani klatek STYL jako wzoru twarzy [ocena briefu sc. 7–8 r2 N1–N2].
+
+**7. Zakazy w każdym poleceniu.** Bez tekstu i liter (ekran laptopa, wydruk, telefon) [K-13, K-29]; drzwi zamknięte [G-05]; bez
+odbicia postaci w szybie i w ekranie [B-012]; bez ukłonu (ogólnie, scena nie ma powitań) [ECHO-190]; 16:9 bez pasów [B-103,
+K-14]; strony w układzie kadru [K-27]; kamera statyczna (karty sek. 4).
+
+**8. Decyzje otwarte wpływające na klatki.** D-S9-1 — wizerunek dwóch dziewczynek: **UJ13-07 i UJ13-09 WSTRZYMANE** (brak
+referencji, LK-05; `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1). D-S9-2 — wieża za oknem: domyślnie zostaje (sek. 5 pkt 3;
+w poleceniach bez „no recognisable landmarks”). D-S9-3 — liczby rekwizytów (pkt 4).
+
+**9. Klatki do zrobienia.** 12 ujęć = 12 klatek startowych (UJ13-01…12) + klatka końcowa UJ13-10 (tryb klatek) + bazowe B1, B2.
+
 ## 0. Co zmieniam względem planu UJ13 (i dlaczego — z rejestru błędów)
 
 | Plan UJ13 | Zmiana | Błąd z rejestru, który to wymusza |
