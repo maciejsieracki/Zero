@@ -1114,3 +1114,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   (a) Lista obrazów dołączanych na starcie (instrukcja l. ok. 64, brief l. ok. 26, WKLEJ NAJPIERW): oryginał M10 nie może iść jako załącznik do czatu. Ma być `M10_mirrored.png` przygotowany według §0.6, albo odesłanie do pkt 3.
   (b) Brief §7 (lista plików wyników) i każde inne miejsce, które podaje `E01_SC07_BAZA_kuchnia.png` jako plik do zrobienia albo do dołączenia: oznaczyć jako ZASTĄPIONY przez M10_mirrored.
   (c) W polach „Dołącz” bloków kuchni napis „`M10_mirrored.png` — URL oryginału” ma jasno mówić, że ten URL to źródło do przygotowania według pkt 3, a nie plik do dołączenia wprost.
+
+### NOTA ORKIESTRATORA (2026-12-09) — INSTRUKCJA-sc8-SPOJNOSC r7 (ECHO-240), zakres zapisany PRZED dispatchem; ZMIANA PODEJŚCIA
+- Wyzwalacz: FC r6 ODRZUCONA (b02bdbd). media/grafika_brief/INDEKS.txt i ten sam plik w ZIP nadal każą dołączyć oryginał M10 w pierwszej wiadomości i zrobić B2.
+- Ten sam rodzaj błędu (dwie bazy kuchni) wraca drugi raz z rzędu, więc według ECHO-240 pkt 3 zmieniam podejście. Rezygnuję z poprawiania miejsce po miejscu. Zamiast tego idzie jeden przegląd całego zestawu, który dostaje agent graficzny:
+  - instrukcja;
+  - brief;
+  - INDEKS.txt;
+  - ZIP i zbuduj_paczke.py (OPIS);
+  - A0.5 w KARTY_UJEC_scena6.md;
+  - każdy plik, do którego te pliki odsyłają jako „przeczytaj” albo „dołącz”.
+- Zakres r7: w całym zestawie usunąć każde polecenie dołączenia oryginału M10, zrobienia lub dołączenia B2 albo BAZA_kuchnia. Dodać wpis M10_mirrored (pierwsza wiadomość, bloki 19–29) według §0.6. ZIP przebudować skryptem, a nie ręcznie. Paczki poprawek 01 nie zmieniam.
+- Kryterium: skrypt skanu całego zestawu (także rozpakowanego ZIP) daje 0 poleceń dołączenia oryginału M10 i 0 poleceń B2/BAZA_kuchnia poza śladami i statusem ZASTĄPIONY.
