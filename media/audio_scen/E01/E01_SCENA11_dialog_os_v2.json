@@ -1,0 +1,299 @@
+{
+ "opis": "E01_SCENA11: sama sciezka dialogowa (ECHO-221), runda 2; os montazu przyszlego wideo",
+ "skrypt": "media/audio_scen/E01/zloz_dialog_sc11_sc12_T5_v2.py",
+ "karta": "docs/produkcja/wideo/KARTY_UJEC_scena7.md",
+ "fps": 24,
+ "sr": 48000,
+ "dlugosc_s": 71.125,
+ "suma_klipow_generowanych_s": 79,
+ "pliki": {
+  "mix": "media/audio_scen/E01/E01_SCENA11_dialog_v2.flac",
+  "odsluch": "media/audio_scen/E01/E01_SCENA11_dialog_v2.mp3"
+ },
+ "zasady": {
+  "mowa_lufs_stereo": -20.5,
+  "mowa_lufs_kwestii_mono": -23.51,
+  "tp_kwestii_max_dBTP": -1.2,
+  "limiter": false,
+  "normalizacja_miksu": false,
+  "ogon_pytania_s": 0.3
+ },
+ "pary_max_1s": [
+  [
+   "E01-S07-001",
+   "E01-S07-002"
+  ],
+  [
+   "E01-S07-002",
+   "E01-S07-003"
+  ],
+  [
+   "E01-S07-004",
+   "E01-S07-005"
+  ]
+ ],
+ "bez_skracania": {
+  "E01-S07-003 -> E01-S07-004": "UJ12-06 \"Cisza na polaczeniu.\" (scenariusz) - 1:1, ECHO-176"
+ },
+ "ujecia": [
+  {
+   "ujecie": "UJ12-01",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 0.0,
+   "koniec_s": 4.0,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ12-02",
+   "dlugosc_klipu_karta_s": 11,
+   "in_s": 0.0,
+   "out_s": 8.75,
+   "in_klatka": 0,
+   "out_klatka": 210,
+   "start_s": 4.0,
+   "koniec_s": 12.75,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ12-03",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 1.0417,
+   "out_s": 2.9583,
+   "in_klatka": 25,
+   "out_klatka": 71,
+   "start_s": 12.75,
+   "koniec_s": 14.6667,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ12-04/05",
+   "dlugosc_klipu_karta_s": 15,
+   "in_s": 1.0417,
+   "out_s": 15.0,
+   "in_klatka": 25,
+   "out_klatka": 360,
+   "start_s": 14.6667,
+   "koniec_s": 28.625,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ12-06",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 28.625,
+   "koniec_s": 32.625,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ12-07",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 3.3333,
+   "in_klatka": 0,
+   "out_klatka": 80,
+   "start_s": 32.625,
+   "koniec_s": 35.9583,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ12-08",
+   "dlugosc_klipu_karta_s": 10,
+   "in_s": 0.8333,
+   "out_s": 10.0,
+   "in_klatka": 20,
+   "out_klatka": 240,
+   "start_s": 35.9583,
+   "koniec_s": 45.125,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ12-09",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 45.125,
+   "koniec_s": 49.125,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ12-10",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 6.0,
+   "in_klatka": 0,
+   "out_klatka": 144,
+   "start_s": 49.125,
+   "koniec_s": 55.125,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ12-11",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "in_klatka": 0,
+   "out_klatka": 120,
+   "start_s": 55.125,
+   "koniec_s": 60.125,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ12-12",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "in_klatka": 0,
+   "out_klatka": 120,
+   "start_s": 60.125,
+   "koniec_s": 65.125,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ12-13",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 6.0,
+   "in_klatka": 0,
+   "out_klatka": 144,
+   "start_s": 65.125,
+   "koniec_s": 71.125,
+   "przyciete": false
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "E01-S07-001",
+   "postac": "LEKARZ Z BERLINA",
+   "tekst_scenariusza": "Śmiertelność wynosi już kilkadziesiąt procent wśród hospitalizowanych. Samo leczenie objawowe nie daje efektów.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S07-001.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ12-02",
+   "start_pliku_s": 5.46,
+   "koniec_pliku_s": 12.74,
+   "mowa_od_s": 5.5,
+   "mowa_do_s": 12.45,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    8.45
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -35.0,
+   "wzmocnienie_dB": 11.49,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.03,
+   "zanik_wyjscie_s": 0.1
+  },
+  {
+   "id": "E01-S07-002",
+   "postac": "AGA",
+   "tekst_scenariusza": "Mechanizm?",
+   "plik": "media/elevenlabs_nowe/E01/E01-S07-002_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ12-03",
+   "start_pliku_s": 13.048,
+   "koniec_pliku_s": 14.648,
+   "mowa_od_s": 13.208,
+   "mowa_do_s": 14.348,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    2.64
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "czeka na odsluch wlasciciela (Q25, glos Kingi)",
+   "lufs_mowy_pliku_mono": -30.8,
+   "wzmocnienie_dB": 7.29,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.1,
+   "zanik_wyjscie_s": 0.1
+  },
+  {
+   "id": "E01-S07-003",
+   "postac": "LEKARZ Z BERLINA",
+   "tekst_scenariusza": "Chromosom Y. Wirus rozpoznaje specyficzną sekwencję na ramieniu krótkim i uruchamia kaskadę w komórkach odpornościowych. To nie jest mutacja naturalna. Nikt nie ewoluuje z taką precyzją.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S07-003.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ12-04/05",
+   "start_pliku_s": 15.045,
+   "koniec_pliku_s": 27.845,
+   "mowa_od_s": 15.125,
+   "mowa_do_s": 27.545,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    13.92
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -35.7,
+   "wzmocnienie_dB": 12.19,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.07,
+   "zanik_wyjscie_s": 0.1
+  },
+  {
+   "id": "E01-S07-004",
+   "postac": "AGA",
+   "tekst_scenariusza": "Ktoś to zaprojektował.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S07-004.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ12-07",
+   "start_pliku_s": 34.075,
+   "koniec_pliku_s": 35.675,
+   "mowa_od_s": 34.125,
+   "mowa_do_s": 35.655,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    3.03
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -23.5,
+   "status": "aktualna",
+   "lufs_mowy_pliku_mono": -34.8,
+   "wzmocnienie_dB": 8.29,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": -3.0,
+   "zanik_wejscie_s": 0.04,
+   "zanik_wyjscie_s": 0.03
+  },
+  {
+   "id": "E01-S07-005",
+   "postac": "LEKARZ Z BERLINA",
+   "tekst_scenariusza": "Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S07-005_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ12-08",
+   "start_pliku_s": 36.515,
+   "koniec_pliku_s": 42.195,
+   "mowa_od_s": 36.625,
+   "mowa_do_s": 42.045,
+   "okno_ust_w_klipie_s": [
+    1.5,
+    6.92
+   ],
+   "miesci_sie_w_klipie": true,
+   "cel_stereo_LUFS": -20.5,
+   "status": "czeka na odsluch wlasciciela (\"wu-ha-o\", WY-03 / S11-D6)",
+   "lufs_mowy_pliku_mono": -28.5,
+   "wzmocnienie_dB": 4.99,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "korekta_zamierzona_dB": 0,
+   "zanik_wejscie_s": 0.1,
+   "zanik_wyjscie_s": 0.1
+  }
+ ]
+}

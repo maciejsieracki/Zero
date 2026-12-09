@@ -1,0 +1,162 @@
+{
+ "plik": "media/audio_scen/E01/E01_SCENA11_dialog_v2.flac",
+ "mp3": "media/audio_scen/E01/E01_SCENA11_dialog_v2.mp3",
+ "dlugosc_s": 71.125,
+ "suma_odcinkow_klipow_s": 71.1249,
+ "suma_klipow_generowanych_s": 79,
+ "mowa_plik_LUFS_stereo": -20.7,
+ "tp_flac_dBTP": -2.8,
+ "tp_mp3_dBTP": -3.1,
+ "rozmiar_B": [
+  2337651,
+  1708461
+ ],
+ "kwestie": [
+  {
+   "id": "E01-S07-001",
+   "postac": "LEKARZ Z BERLINA",
+   "ujecie": "UJ12-02",
+   "tekst": "Śmiertelność wynosi już kilkadziesiąt procent wśród hospitalizowanych. Samo leczenie objawowe nie daje efektów.",
+   "mowa_od_s": 5.5,
+   "mowa_do_s": 12.45,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -2.8,
+   "status": "aktualna"
+  },
+  {
+   "id": "E01-S07-002",
+   "postac": "AGA",
+   "ujecie": "UJ12-03",
+   "tekst": "Mechanizm?",
+   "mowa_od_s": 13.208,
+   "mowa_do_s": 14.348,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -9.9,
+   "status": "czeka na odsluch wlasciciela (Q25, glos Kingi)"
+  },
+  {
+   "id": "E01-S07-003",
+   "postac": "LEKARZ Z BERLINA",
+   "ujecie": "UJ12-04/05",
+   "tekst": "Chromosom Y. Wirus rozpoznaje specyficzną sekwencję na ramieniu krótkim i uruchamia kaskadę w komórkach odpornościowych. To nie jest mutacja naturalna. Nikt nie ewoluuje z taką precyzją.",
+   "mowa_od_s": 15.125,
+   "mowa_do_s": 27.545,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -3.9,
+   "status": "aktualna"
+  },
+  {
+   "id": "E01-S07-004",
+   "postac": "AGA",
+   "ujecie": "UJ12-07",
+   "tekst": "Ktoś to zaprojektował.",
+   "mowa_od_s": 34.125,
+   "mowa_do_s": 35.655,
+   "lufs_stereo": -23.5,
+   "cel": -23.5,
+   "tp_dBTP": -12.4,
+   "status": "aktualna"
+  },
+  {
+   "id": "E01-S07-005",
+   "postac": "LEKARZ Z BERLINA",
+   "ujecie": "UJ12-08",
+   "tekst": "Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.",
+   "mowa_od_s": 36.625,
+   "mowa_do_s": 42.045,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -5.6,
+   "status": "czeka na odsluch wlasciciela (\"wu-ha-o\", WY-03 / S11-D6)"
+  }
+ ],
+ "pary": [
+  {
+   "z": "E01-S07-001",
+   "do": "E01-S07-002",
+   "przerwa_s": 0.758
+  },
+  {
+   "z": "E01-S07-002",
+   "do": "E01-S07-003",
+   "przerwa_s": 0.777
+  },
+  {
+   "z": "E01-S07-004",
+   "do": "E01-S07-005",
+   "przerwa_s": 0.97
+  }
+ ],
+ "przerwy_kolejne": [
+  {
+   "z": "E01-S07-001",
+   "do": "E01-S07-002",
+   "przerwa_s": 0.758
+  },
+  {
+   "z": "E01-S07-002",
+   "do": "E01-S07-003",
+   "przerwa_s": 0.777
+  },
+  {
+   "z": "E01-S07-003",
+   "do": "E01-S07-004",
+   "przerwa_s": 6.58
+  },
+  {
+   "z": "E01-S07-004",
+   "do": "E01-S07-005",
+   "przerwa_s": 0.97
+  }
+ ],
+ "granice_wklejek": [
+  {
+   "id": "E01-S07-001",
+   "ujecie": "UJ12-02",
+   "pierwsze_10ms_dBFS": -81.3,
+   "ostatnie_10ms_dBFS": -66.7,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-S07-002",
+   "ujecie": "UJ12-03",
+   "pierwsze_10ms_dBFS": -88.5,
+   "ostatnie_10ms_dBFS": -102.6,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-S07-003",
+   "ujecie": "UJ12-04/05",
+   "pierwsze_10ms_dBFS": -94.5,
+   "ostatnie_10ms_dBFS": -99.6,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-S07-004",
+   "ujecie": "UJ12-07",
+   "pierwsze_10ms_dBFS": -96.0,
+   "ostatnie_10ms_dBFS": -58.9,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-S07-005",
+   "ujecie": "UJ12-08",
+   "pierwsze_10ms_dBFS": -105.0,
+   "ostatnie_10ms_dBFS": -91.2,
+   "urwanie_w_pliku": false
+  }
+ ],
+ "kryteria": {
+  "mowa_plik_lufs_w_tolerancji": true,
+  "kwestie_na_celu_0_2LU": true,
+  "tp_flac_le_minus1": true,
+  "tp_mp3_le_minus1": true,
+  "dlugosc_rowna_sumie_odcinkow_klipow": true,
+  "pary_le_1s": true,
+  "granice_wklejek_ponizej_minus50_poza_urwaniem": true,
+  "rozmiar_ponizej_90MB": true
+ }
+}

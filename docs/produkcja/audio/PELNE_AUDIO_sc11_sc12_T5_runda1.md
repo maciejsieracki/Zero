@@ -88,3 +88,35 @@ Z nagłówków odpowiedzi zużyłem **94 kredyty** z limitu 1300 (TTS 13, reszta
 3. **Pary nieobjęte listą w karcie sc. 12 (A0.3 pkt 8):** 05→06 („Słyszę.” → „Czy to jest…”) i 08→09 (przerwanie „…to nie…” → „Karolina.”) skróciłem wg ogólnej zasady ECHO-172.
 4. **Odsłuch:** S07-002_v2, S07-005_v2 (S11-D6), S09-005_v2, S09-008_v2 (również wycięty początek) i nowe S09-009_v2.
 5. Blokad dostawcy nie było.
+
+## Runda 2 (ocena r1 PASS-WITH-NOTES, `OCENA_AUDIO_sc11_sc12_T5_r1.md`)
+
+Nowe pliki (v1 bez zmian): `E01_SCENA11_dialog_v2.*`, `E01_T5_dialog_v2.*`, `…_dialog_os_v2.json`, `…_dialog_pomiar_v2.json`, skrypty `zloz_dialog_sc11_sc12_T5_v2.py`, `pomiar_dialog_sc11_sc12_T5_v2.py`. Sc. 12 bez zmian (obowiązuje v1). Kredyty: 0.
+
+**1. T−5, pauza (U2).** Kwestia W05-001 leży teraz w ścieżce jako jeden ciągły plik, bez rozcinania i bez dodanej ciszy. Pauza na cięciu UJ14-02 → UJ14-03 jest więc dokładnie pauzą z nagrania. Klipy: UJ14-02 0–7,208 s (173 kl.), UJ14-03 0,958–8 s (in 23 kl.). Plik 5,80 s trafia w 1,00 s klipu UJ14-03, jak w karcie. Pozostałe klipy zostały 1:1. Długość pliku to **42,250 s** = suma odcinków.
+
+Pauza zmierzona w ścieżce:
+- ramki −35 dBFS: 11,05–11,25 s = **0,20 s**;
+- −40 dBFS: 0,05 s;
+- silencedetect −50 dB: brak ciszy ≥ 0,2 s.
+
+Ta sama pauza zmierzona na surowym pliku metodą karty daje 0,30 s (5,50–5,80) albo 0,52 s (−35, 5,28–5,80). W ścieżce wychodzi krócej, bo wzmocnienie o +4,2 dB podnosi wybrzmienie „wysoka” ponad próg. Słyszalnie to ta sama pauza, ale w pomiarze ścieżki przy −35 dBFS wynik jest poniżej widełek 0,3–0,6 s. Podniesienie go wymagałoby sztucznej ciszy, więc zostawiam do oceny.
+
+**2. „Bardzo cicho”.** W scenariuszu E01 „bardzo cicho” występuje dwa razy: S07-004 Aga (L1643, ten temat) i Vera w sc. 13 (L1775, poza zakresem). Sc. 7/8 mają tylko „(cicho)” i „bardzo spokojnie” z korektą −1,5 dB. Precedensu dla „bardzo cicho” nie ma. Daję **−3,0 dB**, czyli jeden stopień poniżej „cicho”, z mową −23,5 LUFS. To wyraźna różnica, a nadal jest zrozumiała. Zmienił się tylko plik sc. 11. Różnica v2 − v1 jest wyłącznie w 34,08–35,67 s, długość ta sama.
+
+**Pomiar (pliki końcowe v2):**
+
+| | sc. 11 v2 | T−5 v2 |
+|---|---|---|
+| Mowa, cały plik | −20,7 LUFS | −20,5 LUFS |
+| Kwestie | −20,5; S07-004 −23,5 (cel −23,5); S09: bez zmian | −20,5 |
+| TP flac / mp3 | −2,8 / −3,1 dBTP | −4,0 / −4,3 dBTP |
+| Przerwy | 0,76 / 0,78 / 0,97 s | pauza wewnątrz kwestii 0,20 s (−35 dBFS) |
+| Mapa | jak r1 | W05-001 5,50–16,63 s |
+
+**Zmiany w kartach do zrobienia (ECHO-213, osobny temat, kart nie ruszałem):**
+- sc. 9, sek. 6: montaż 53,1 s; UJ16-03/12/13/14 po 4 s zamiast 3 s (ECHO-176);
+- sc. 7, sek. 6: montaż 71,1 s;
+- UJ16-11: plik `E01-S09-009_v2`, okno 1,50–2,16;
+- okna ust przeliczyć ze ścieżek, odchyłka do +0,14 s (UJ12-07 do 3,03; UJ12-04/05 do 13,92);
+- T−5: UJ14-02 okno 1,50–7,20, montaż 0–7,21 s; UJ14-03 okno 1,00–6,40, montaż 0,96–8 s; montaż wstawki 42,25 s (koszt generowania bez zmian).
