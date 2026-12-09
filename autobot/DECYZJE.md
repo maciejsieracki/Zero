@@ -848,3 +848,6 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   „Nie trzeba zakładać drugiego pliku.”
 - Zmienia ECHO-216 w jednym punkcie: poprawki z wewnętrznej weryfikacji idą jako wpisy w tym rejestrze, nie w osobnym
   pliku POPRAWKI_*.md.
+- KOREKTA (2026-12-09): wiadomość o rejestrze była wklejoną przez właściciela relacją zewnętrznego agenta (czat GPT),
+  nie słowami właściciela. Rejestr stosujemy (właściciel przekazał go bez zastrzeżeń), ale twierdzenia z tamtej relacji
+  (np. „Martę START zaakceptowałeś wcześniej”) nie są decyzją ani akceptacją — w tej sesji żadna klatka sc. 7–8 nie była oceniana.
