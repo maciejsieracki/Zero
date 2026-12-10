@@ -157,4 +157,4 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | GRAF-API-013 reguły: B-243 (metoda niezgodna z paczką = FAIL), dopisy B-227, B-185, K-53..K-55, INSTRUKCJA §11 | zamknięty, scalony | FC r2 PRZYJĘTA c7f3d01. Najsłabszy: K-55(3) nie wykryje łaty na przebiegu pośrednim spoza repo |
 | BAZA-KUCHNI-SHA: M10_mirrored bez pliku i wzorcowego SHA-256 w repo (N2 z Eval PORZADKI-03) | w kolejce | — |
 | PRODUKCJA-sc7-sc8 generowanie klatek (druga sesja właściciela „Dot”, ECHO-248; przekazanie 21ffa34) | w toku poza AutoBot orkiestratora; weryfikacja w sesji graficznej | otwarte: kto prowadzi „nowy czat ZERO” — pytanie do właściciela |
-| PORZADKI-sc7-sc8-05 wyrównanie liczników i nazw (h) w paczce 01 §3.4–3.10 oraz tabel §0.1/§1 do STATUS_WERYFIKACJI (ryzyko nadpisania _vN; N2 z Eval -04; N4 wynik v2 w K-004) | w toku, runda 1 | — |
+| PORZADKI-sc7-sc8-05 wyrównanie liczników i nazw (h) w paczce 01 §3.4–3.10 oraz tabel §0.1/§1 do STATUS_WERYFIKACJI (ryzyko nadpisania _vN; N2 z Eval -04; N4 wynik v2 w K-004) | w toku, runda 2 (Operator 020c22c → EVAL) | — |
