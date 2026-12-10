@@ -22,7 +22,7 @@ Wszystkie współrzędne x/y w tym pliku i w blokach FIX plików FC dotyczą **e
 | Klatka | Wersja | Źródło |
 |---|---|---|
 | UJ8-25 START | v2 | `2026-12-10_weryfikacja_D2_eksporty/FC.md`. Przyjęta przez orkiestratora. Mała Aga zgodna z wzorcami A–D |
-| Eksporty HD UJ8-22, UJ8-26, UJ8-30 | ab355d7 | FC GRAF-API-012: CLEAR, manifest kompletny. **Brakuje eksportu UJ8-10** (paczka 01 §2 przewiduje 4 eksporty) |
+| Eksporty HD UJ8-22, UJ8-26, UJ8-30 | ab355d7 | FC GRAF-API-012: CLEAR, manifest kompletny. Eksport UJ8-10 v2 (16bddfd/c04f983): **BLOCK, plik w repo obcięty** (786 455 B, brak IEND, obraz kończy się na wierszu 479). Trzeba go wypchnąć ponownie i sprawdzić SHA po odczycie z Git, ma wyjść eed8e95e…b474 (GRAF-API-014 FC) |
 | UJ9-15 START | v2 (przebieg 2/5) | FC GRAF-API-012: CLEAR. Krawędź tła usunięta, eksport z pełnego kadru ×1,148. Uwaga formalna: skala tylko w `.md`, w manifeście jej brak |
 
 ## B. Obraz dobry, brakuje tylko danych w paczce (WAIT procesowy)
@@ -129,7 +129,7 @@ Wszystkie współrzędne x/y w tym pliku i w blokach FIX plików FC dotyczą **e
 
 ## D. Do poprawki: pozostałe klatki paczki 02 (FC_P02, jeszcze bez nowej wersji)
 
-UJ8-10: brak eksportu `E01_SC07_UJ8-10_start_1920x1080.png` (paczka 01 §2), do zrobienia tak jak eksporty 22/26/30.
+UJ8-10: eksport v2 trafił do repo uszkodzony. Patrz sekcja A i KOMUNIKACJA (ponowny push i kontrola SHA).
 
 Źródło wszystkich pozycji: `2026-12-10_weryfikacja_P02/FC_P02.md`, tabela. Wspólny układ laboratorium według kamery K1 opisano wyżej przy UJ8-02.
 
