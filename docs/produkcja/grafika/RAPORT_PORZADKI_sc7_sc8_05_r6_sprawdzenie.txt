@@ -1,0 +1,48 @@
+# PORZADKI-sc7-sc8-05 r6 — sprawdzenie wyjść przed commitem (2026-12-10T15:50:33Z, git fetch origin, gałęzie: origin/claude/friendly-franklin-mn4e88 origin/claude/grafika-api origin/review/asystent-zero-weryfikacja-klatek-20261209 )
+# kolumny: miejsce | linia | nazwa | istnieje na origin/w repo | kontekst
+§0 whitelist (output column) | 29 | E01_SC07_UJ8-01_start_v4.png | free | NEW OUTPUT
+§0 whitelist (output column) | 30 | E01_SC07_UJ8-04_start_v3.png | free | NEW OUTPUT
+§0 whitelist (output column) | 31 | E01_SC07_UJ8-11_start_v3.png | free | NEW OUTPUT
+§0 whitelist (output column) | 32 | E01_SC07_UJ8-12_start_v4.png | free | NEW OUTPUT
+§0 whitelist (output column) | 33 | E01_SC07_UJ8-20_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+§0 whitelist (output column) | 34 | E01_SC07_UJ8-23_start_v3.png | free | NEW OUTPUT
+§0 whitelist (output column) | 35 | E01_SC07_UJ8-23_koniec_v2.png | free | NEW OUTPUT
+§0 whitelist (output column) | 36 | E01_SC07_UJ8-24_start_v2.png | free | NEW OUTPUT
+§0 whitelist (output column) | 37 | E01_SC08_UJ9-02_start_v3.png | free | NEW OUTPUT
+§0 whitelist (output column) | 38 | E01_SC08_UJ9-16_start_v2.png | free | NEW OUTPUT
+§1 | 181 | E01_SC07_UJ8-01_start_v4.png | free | NEW OUTPUT
+§1 | 182 | E01_SC07_UJ8-04_start_v3.png | free | NEW OUTPUT
+§1 | 183 | E01_SC07_UJ8-10_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 184 | E01_SC07_UJ8-11_start_v3.png | free | NEW OUTPUT
+§1 | 185 | E01_SC07_UJ8-12_start_v4.png | free | NEW OUTPUT
+§1 | 186 | E01_SC07_UJ8-20_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 187 | E01_SC07_UJ8-22_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 188 | E01_SC07_UJ8-23_start_v3.png | free | NEW OUTPUT
+§1 | 189 | E01_SC07_UJ8-23_koniec_v2.png | free | not new (delivered/accepted/never overwrite)
+§1 | 190 | E01_SC07_UJ8-24_start_v2.png | free | NEW OUTPUT
+§1 | 191 | E01_SC07_UJ8-25_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 192 | E01_SC07_UJ8-26_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 194 | E01_SC07_UJ8-30_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 195 | E01_SC08_UJ9-02_start_v3.png | free | NEW OUTPUT
+§1 | 201 | E01_SC08_UJ9-16_start_v2.png | free | NEW OUTPUT
+§2 | 222 | E01_SC07_UJ8-10_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§2 | 223 | E01_SC07_UJ8-22_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§2 | 224 | E01_SC07_UJ8-26_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§2 | 225 | E01_SC07_UJ8-30_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 307 | E01_SC07_UJ8-01_start_v4.png | free | NEW OUTPUT
+(h) | 307 | E01_SC07_UJ8-01_start_v3.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 388 | E01_SC07_UJ8-04_start_v3.png | free | not new (delivered/accepted/never overwrite)
+(h) | 388 | E01_SC07_UJ8-04_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 469 | E01_SC07_UJ8-11_start_v3.png | free | not new (delivered/accepted/never overwrite)
+(h) | 469 | E01_SC07_UJ8-11_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 559 | E01_SC07_UJ8-12_start_v4.png | free | not new (delivered/accepted/never overwrite)
+(h) | 559 | E01_SC07_UJ8-12_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 559 | E01_SC07_UJ8-12_start_v3.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 631 | E01_SC07_UJ8-20_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 705 | E01_SC07_UJ8-23_start_v3.png | free | not new (delivered/accepted/never overwrite)
+(h) | 705 | E01_SC07_UJ8-23_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 772 | E01_SC07_UJ8-23_koniec_v2.png | free | NEW OUTPUT
+(h) | 842 | E01_SC07_UJ8-24_start_v2.png | free | NEW OUTPUT
+(h) | 917 | E01_SC08_UJ9-02_start_v3.png | free | NEW OUTPUT
+(h) | 980 | E01_SC08_UJ9-16_start_v2.png | free | NEW OUTPUT
+branches checked: 3 | bad (existing file named as new output): 0
