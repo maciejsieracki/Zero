@@ -2,7 +2,7 @@
 
 STATUS: WYKONANE DO OCENY (nie oceniam jako przyjęte; bez commita)
 TEMAT: GRAF-API-007-reguly-K51-miara-ust
-GOAL: miara ust K-17/K-51 = szerokość od kącika do kącika w eksporcie 1920×1080, ok. 40 px; ok. 29 px w ujęciach dwuosobowych z „usta małe” (ECHO-226); ślad „było → jest” z 48eb079.
+GOAL: jednoznaczna miara ust K-17/K-51 wg 48eb079, ze śladem „było → jest”.
 
 ## ZMIANY (nowe brzmienie we wszystkich miejscach: „szerokość ust od kącika do kącika ≥ ok. 40 px w eksporcie 1920×1080; ok. 29 px w ujęciach dwuosobowych, w których karta przewiduje „usta małe” (ECHO-226)”)
 - docs/produkcja/REJESTR_BLEDOW_E01.md:168 (B-112, „JAK SPRAWDZIĆ”): było „wycinek ≥ ok. 40 px wysokości” → jest nowe brzmienie; ślad w tej samej komórce.
@@ -14,11 +14,11 @@ GOAL: miara ust K-17/K-51 = szerokość od kącika do kącika w eksporcie 1920×
 Skutki bez zmian: mowa + poniżej progu = BLOCK (B-112); bez mowy tylko „zamknięte i nieruchome”.
 
 ## TESTY
-- grep całych plików (wysoko|K-17|K-51|B-112|usta|ust |px przy ustach|ECHO-226): miejsca z miarą ust = 5 powyżej + K-17:54 (bez „wysokości”).
+- grep całych plików (wysoko|K-17|K-51|B-112|usta|ust |px przy ustach|ECHO-226): miejsca z miarą ust = 5 powyżej + K-17:54.
 - `git diff --stat -- docs/`: 3 pliki, 6 linii; 6 dodanych linii z 48eb079.
 - 48eb079: każda zmieniona linia (REJESTR 2, CHECKLISTY 1, INSTRUKCJA 2).
 - Kolumny (split po `|` bez `\|`): B-112 10 = nagłówek 10; K-51 5 = 5; K-17 5 = 5.
-- „wysoko” przy ustach: tylko w śladach „było” (REJESTR:394 i CHECKLISTY:210 to „Ustaw… wysokość” kamery — poza tematem).
+- „wysoko” przy ustach: tylko w śladach „było”.
 
 ## BLOKADY
 Brak (pytanie o K-17 rozstrzygnięte: wariant A).
