@@ -1546,3 +1546,8 @@ N4 zostaje bez zmian.
 - Przy skracaniu raportu agent użył narzędzia Artifact. W efekcie raport EVAL_KARTY_sc9_A03_r1.md został opublikowany jako prywatna strona na koncie właściciela.
 - Strona jest domyślnie prywatna. Nie usuwam jej bez polecenia właściciela.
 - **Lekcja:** agentom zakazuję publikacji przez Artifact i jakichkolwiek publikacji zewnętrznych. Dopisuję ten zakaz do każdego zlecenia.
+
+### Zamknięcia 2026-12-10: PORZADKI-sc7-sc8-05, WIDEO-SHA-KLATEK, KARTY-sc9-A03
+- **PORZADKI-sc7-sc8-05:** FC d6d538c PRZYJĘTA po 7 rundach (EVAL r6 1c5c5fc, r7 cba1b8b). Paczka 01 jest na gałęzi projektu, więc zmiana jest włączona. READY_FOR_DEPLOY. Zwalniam UJ8-12 (przebieg 4/5) w kanale grafiki, z obszarami wg FC_FIX_UJ8-12_korekta.md (664c160). Uwagi FC idą do PORZADKI-sc7-sc8-06.
+- **WIDEO-SHA-KLATEK:** FC a12c146 PRZYJĘTA w 1 rundzie. Bramka jest włączona. READY_FOR_DEPLOY. Warunki FC przed płatnym generowaniem: pełne SHA odbioru UJ8-25 przed zdjęciem blokady UJ8-25…27; ręczny odsłuch końcówek nagrań przed pierwszym `--generuj` UJ8-22; do czasu BRAMKA-STATUS-FORMAT odbiór cofa się przez usunięcie wpisu z `ODBIORY`. Płatnego generowania nadal nie ma bez zgody właściciela z kwotą.
+- **KARTY-sc9-A03:** FC 2870ad9 PRZYJĘTA w 1 rundzie. READY_FOR_DEPLOY. DOKI-sc9-ECHO230 musi być zamknięte przed klatkami sc9.

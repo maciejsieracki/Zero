@@ -6,6 +6,12 @@ Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klat
 - Wpisy procesowe sesji weryfikacyjnej: `media/grafika_api/KOMUNIKACJA_DO_WYKONAWCY_GRAFIK.md`.
 - FIX-y dla każdej klatki: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`.
 
+## 2026-12-10 (PORZADKI-05 przyjęte, FC d6d538c): UJ8-12 ZWOLNIONA, przebieg 4/5
+- Paczka 01 przeszła kontrolę końcową. Możesz generować UJ8-12, przebieg 4/5, według §3.4 paczki 01.
+- Obszary edycji bierz z `media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md` (664c160), we współrzędnych natywnych 1672×941. Gdyby pole (h) w §3.4 wskazywało FIX z FC GRAF-API-008 §6, obowiązuje korekta.
+- Zasada nadrzędna §0: stan klatek wiąże STATUS_WERYFIKACJI. Nowy plik zawsze pod następnym wolnym `_vN`, po pushu odczyt zwrotny SHA z Git.
+- Wpis „PILNE, UJ8-12 wstrzymana” niżej jest nieaktualny.
+
 ## 2026-12-10 (GRAF-API-014): eksport UJ8-10 v2 jest OBCIĘTY i trzeba go wysłać ponownie
 - Plik w repo ma 786 455 B, nie ma znacznika końca IEND, a obraz urywa się na wierszu 479. Pełny plik ma 1 896 866 B, SHA eed8e95e…
 - Do zrobienia:
