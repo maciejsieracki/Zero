@@ -24,6 +24,8 @@ Wszystkie współrzędne x/y w tym pliku i w blokach FIX plików FC dotyczą **e
 | UJ8-25 START | v2 | `2026-12-10_weryfikacja_D2_eksporty/FC.md`. Przyjęta przez orkiestratora. Mała Aga zgodna z wzorcami A–D |
 | Eksporty HD UJ8-22, UJ8-26, UJ8-30 | ab355d7 | FC GRAF-API-012: CLEAR, manifest kompletny. Eksport UJ8-10 v2: **CLEAR (FC GRAF-API-014 r3)**. PNG z f2aa429/171aca7, SHA eed8e95e…b474, metadane poprawione |
 | UJ9-15 START | v2 (przebieg 2/5) | FC GRAF-API-012: CLEAR. Krawędź tła usunięta, eksport z pełnego kadru ×1,148. Uwaga formalna: skala tylko w `.md`, w manifeście jej brak |
+| UJ8-20 START | v3 | `2026-12-10_odbior_grafik_5/FC_ODBIOR_GRAFIK_5_r1.md` (FC a9c44f8): PRZYJĘTA. SHA-256 7d3b8421…4af8. Wersja v3 wg DT-UJ8-20-WERSJA |
+| UJ9-17 START | R4 | `2026-12-10_odbior_grafik_5/FC_ODBIOR_GRAFIK_5_r1.md` (FC a9c44f8): PRZYJĘTA. SHA-256 7858145e…ada0. Zastępuje R3 |
 
 ## B. Obraz dobry, brakuje tylko danych w paczce (WAIT procesowy)
 | Klatka | Co dostarczyć | Źródło |
