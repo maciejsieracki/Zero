@@ -158,3 +158,4 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | BAZA-KUCHNI-SHA: M10_mirrored bez pliku i wzorcowego SHA-256 w repo (N2 z Eval PORZADKI-03) | w kolejce | — |
 | PRODUKCJA-sc7-sc8 generowanie klatek (druga sesja właściciela „Dot”, ECHO-248; przekazanie 21ffa34) | w toku poza AutoBot orkiestratora; weryfikacja w sesji graficznej | otwarte: kto prowadzi „nowy czat ZERO” — pytanie do właściciela |
 | PORZADKI-sc7-sc8-05 wyrównanie liczników i nazw (h) w paczce 01 §3.4–3.10 oraz tabel §0.1/§1 do STATUS_WERYFIKACJI (ryzyko nadpisania _vN; N2 z Eval -04; N4 wynik v2 w K-004) | w toku, runda 3 (r2: Operator 020c22c, EVAL 1318ec8 PwN, FC b438e53 ODRZUCONA) | — |
+| WIDEO-sc7-sc8-PRZYG-01 | spec JSON + skrypty montażu sc7–8 (bez płatnych wywołań) | w toku, runda 1 (Operator) | zlecenie autobot/zlecenia/WIDEO-sc7-sc8-PRZYG-01.md |
