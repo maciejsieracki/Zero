@@ -104,3 +104,33 @@ Trafienia 1490 i 1210 poza śladami dotyczą szafek w UJ8-12 i sceny 6, a nie dr
 - Commit 7045501 zmienia tylko 3 pliki: paczkę 01 §3.3 (N2), wpis K-005 w REJESTR_UWAG i raport. Mieści się to w zakresie noty 62e8e2d.
 
 Otwarte uwagi z r1–r3: N1 jest zamknięta, N2 też jest zamknięta.
+
+---
+
+# Runda 5 (FC ODRZUCONA b5b9a8a, W1 i W2; nota 16a46ab; commit Operatora 899da76)
+
+**WERDYKT r5: PASS.** Nota 16a46ab (13:27:25) powstała PRZED commitem 899da76 (13:28:08). MERGE_HEAD nie było.
+
+**Samokrytyka.** W r1–r4 sprawdziłem treść promptów, ale nie sprawdziłem śladu „było” przy zastąpionym tekście promptu (W1). Nie oceniłem też zakresu wiersza §6 w. 923 względem noty 1300876 (W2). Zarzuty FC są słuszne. W2 rozstrzygnęła nota 16a46ab: zatwierdzenie po fakcie z adnotacją odchylenia.
+
+## 1. Ślady pod (d) i (e) (sprawdzone skryptem: difflib i porównanie podciągów)
+- Oba ślady r5 leżą poza blokami ```text```. Wewnątrz bloków promptów nie ma żadnego znacznika PORZADKI.
+- Ślad r2 pod (d) cytuje dosłownie trzy fragmenty. Każdy z nich jest podciągiem promptu z 17309b6 i nie występuje w obecnym prompcie:
+  - (1) zdanie EDIT SCOPE;
+  - (2) „looking into the room … the window at the LEFT side of the frame.”;
+  - (3) pełny opis „THE DOOR behind Marek …” z x 1490, x 1210 i pasem 855–1210.
+- Każde zdanie promptu z 17309b6, którego nie ma w wersji r2, ma pokrycie w śladzie: 8 z 8 segmentów.
+- Ślad pod (e) też się zgadza. Negatyw r2 to dokładnie negatyw z 17309b6 z frazą „door behind the man, door on the right side of the frame, door frame on the right half, ” wstawioną po „second door, ”. Ślad „added … (after „second door,”)” podaje to dosłownie.
+
+## 2. Bloki promptów bez zmian
+- Bloki (d) i (e) w 899da76 są identyczne znak po znaku z wersją z 208662d.
+- Commit 899da76 to same dopisy: paczka +4/−0, raport +17/−0. Reszta zakresu 208662d..899da76 to pliki orkiestratora i FC.
+
+## 3. Ślad „było” przy KAŻDYM zastąpionym tekście promptu w §3.3 (r2–r4)
+- **r2, (d):** pokryte w całości śladem r5 (pkt 1). Wstawki nowej treści, takie jak opis drzwi po lewej czy zdanie o framing guide, nie wymagają śladu „was”.
+- **r2, (e):** dopis oznaczony jako „added”.
+- **r4, (d):** skrypt potwierdził, że prompt r4 to prompt r2 z trzema zmienionymi liczbami (400→450, 820→860, 760→800) i jedną wstawką („with a clear strip of plain wall …”). Ślad r4 ma formę z wielokropkami. Wszystkie jego człony są podciągami promptu r2, a wielokropki pomijają wyłącznie tekst niezmieniony. Zapis „no wall strip named” opisuje wstawkę. To jest wystarczające.
+- **Proza §3.3:** TRUE, (b), (c), (f) oraz (g) mają ślady r2 i r4. Wiersz E3 ma znacznik „added”.
+
+## 4. Skrypty
+- Macierz: DIFF RAZEM = 0. Skan zestawu: polecenie (błąd) 0.
