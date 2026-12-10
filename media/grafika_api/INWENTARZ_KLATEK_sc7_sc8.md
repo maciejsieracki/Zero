@@ -5,7 +5,7 @@
 
 **Źródła werdyktów (skróty w tabeli):**
 - **STATUS** = `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md` (grafika-api).
-- **FC-xxx** = pliki FC w `media/grafika_api/2026-12-10_*/` (grafika-api): `zalegle_1434/FC.md` (GRAF-API-012), `UJ8-12v3_UJ8-02v2/FC.md` (GRAF-API-008 i następne), `UJ8-11v2_UJ9-01v2/FC.md` (GRAF-API-009), `UJ8-04v2_UJ8-27r8/FC.md` (GRAF-API-010), `UJ8-05-06v2/FC.md` (GRAF-API-011), `UJ8-10_eksport/FC_r2.md` (GRAF-API-014), `D2_eksporty/FC.md` (GRAF-API-006), `weryfikacja_P02/FC_P02.md` i `FC_P02_r2_UJ8-14.md`.
+- **FC-xxx** = pliki FC w `media/grafika_api/2026-12-10_*/` (grafika-api): `zalegle_1434/FC.md` (GRAF-API-012), `UJ8-12v3_UJ8-02v2/FC.md` (GRAF-API-008 i następne), `UJ8-11v2_UJ9-01v2/FC.md` (GRAF-API-009), `UJ8-04v2_UJ8-27r8/FC.md` (GRAF-API-010), `UJ8-05-06v2/FC.md` (GRAF-API-011), `UJ8-10_eksport/FC_r3.md` (GRAF-API-014 r3: CLEAR, w. 5; wcześniej FC_r2 WAIT) [popr. INWENTARZ-UJ8-10-SYNC: FC_r3 w. 5, bramka_klatek.py w. 37–40], `D2_eksporty/FC.md` (GRAF-API-006), `weryfikacja_P02/FC_P02.md` i `FC_P02_r2_UJ8-14.md`.
 - **FC P01-a…d** = `docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_{a,b,c,d}.md` (dawne przyjęcia i odrzucenia paczki 01).
 - **POPR01** = `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` (§0.1 liczniki, §1, §2, §4).
 - **REJ** = `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md` (WIDEO-E01-K-xxx i odbiory).
@@ -37,7 +37,7 @@ Wszystkie ścieżki zaczynają się od `media/grafika_wyniki/E01_sc7_sc8/`. Comm
 | UJ8-07 KONIEC | 6 koniec (tabela A) | brak | BRAK OBRAZU. Czeka na odbiór UJ8-07 START | 0/5 | OD_ORK, macierz 5.0 |
 | UJ8-08 START | 7 | `paczka_02_16_do_weryfikacji/E01_SC07_UJ8-08_start.png` @ `de4b822` | FAIL. Krzesła, tablica w stanie A, czółenka zamiast płaskich butów | 1/5 (nast. 2/5) | FC_P02, STATUS D |
 | UJ8-09 START | 8 | `paczka_02_16_do_weryfikacji/E01_SC07_UJ8-09_start_1920x1080.png` @ `de4b822` | FAIL. Puste krzesło Marka w kadrze (B-010) | 1/5 (nast. 2/5) | FC_P02, STATUS D |
-| UJ8-10 START | 9 (nagł. „PRZYJĘTY — tylko eksport”) | `eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png` @ `f2aa429` (metadane poprawione w `171aca7`, zgłoszone do r3 w `50ec9a4`) | WAIT procesowy. Klatka bazowa PRZYJĘTA (FC P01-a). Eksport HD: PNG poprawny (eed8e95e…b474), ale MANIFEST i `.md` w r2 fałszywie podawały PASS. EVAL_r3 i FC_r3 jeszcze nie wydane. Nie ma jej w BRAMKA | 1/5 (eksport nie jest przebiegiem) | FC UJ8-10_eksport/FC_r2 (GRAF-API-014), STATUS A, REJ (UJ8-10 HD), FC P01-a |
+| UJ8-10 START | 9 (nagł. „PRZYJĘTY — tylko eksport”) | `eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png` @ `f2aa429` (metadane poprawione w `171aca7`) | PRZYJĘTA. Klatka bazowa PRZYJĘTA (FC P01-a). Eksport HD v2: CLEAR w FC GRAF-API-014 r3 (EVAL_r3 CLEAR); PNG eed8e95e…b474, fałszywe PASS z MANIFEST i `.md` usunięte w `171aca7`. Jest w BRAMKA `ODBIORY` [popr. INWENTARZ-UJ8-10-SYNC: było WAIT procesowy wg FC_r2; źródło FC_r3 w. 5, STATUS sek. A w. 25, bramka_klatek.py w. 37–41] | 1/5 (eksport nie jest przebiegiem) | FC UJ8-10_eksport/FC_r3 (GRAF-API-014 r3), STATUS A, REJ (UJ8-10 HD), FC P01-a |
 | UJ8-11 START | 10 (nagł. „W PACZCE POPRAWEK 01 §3.3”) | `poprawki_paczka_01/uj8_11_v2/E01_SC07_UJ8-11_start_v2.png` @ `cd04f9a` | FAIL + WAIT procesowy. Łata ust zamiast pełnej regeneracji, położenie drzwi i klamki, brak promptu i parametrów R5 | 2/5 (nast. 3/5) | FC UJ8-11v2_UJ9-01v2 (GRAF-API-009), STATUS C |
 | UJ8-12 START | 11 (nagł. „W PACZCE POPRAWEK 01 §3.4”) | `poprawki_paczka_01/uj8_12_v3/E01_SC07_UJ8-12_start_v3.png` @ `5a730ce` | FAIL + WAIT procesowy (K-52). Blat, styk listwy, szew ściany. Zwolniona do przebiegu 4/5 (OD_ORK, FC d6d538c). STATUS nadal pisze „wstrzymana”, co jest nieaktualne | 3/5 (nast. 4/5) | FC UJ8-12v3_UJ8-02v2 + FC_FIX_UJ8-12_korekta, STATUS C, OD_ORK |
 | UJ8-13 START | 12 | `paczka_02_16_do_weryfikacji/E01_SC07_UJ8-13_start.png` @ `de4b822` | FAIL. Puste oparcie krzesła Very (B-010) | 1/5 (nast. 2/5) | FC_P02, STATUS D |
@@ -89,7 +89,7 @@ Wszystkie ścieżki zaczynają się od `media/grafika_wyniki/E01_sc7_sc8/`. Comm
 |---|---:|---|
 | PRZYJĘTA | 5 | UJ8-22, UJ8-25, UJ8-26, UJ8-30, UJ9-15 (zgodne z BRAMKA `ODBIORY`) |
 | FAIL | 20 | UJ8-01, -02, -03, -04, -05/06, -08, -09, -11, -12, -13, -15 S, -16, -17 S, -18, -21, -23 S, -27 S; UJ9-01, -03 S, -17 |
-| WAIT procesowy | 3 | UJ8-10 (eksport HD; klatka bazowa przyjęta), UJ8-14, UJ8-20 |
+| WAIT procesowy | 2 | UJ8-14, UJ8-20 [popr. INWENTARZ-UJ8-10-SYNC: UJ8-10 START przeszła do PRZYJĘTEJ (FC GRAF-API-014 r3 w. 5, STATUS sek. A w. 25, bramka_klatek.py w. 37); bilans jak w. 113] |
 | WSTRZYMANA | 3 | UJ8-19 (czeka na UJ8-01), UJ8-24 KONIEC i UJ8-29 (czekają na UJ8-24 START v2) |
 | OCENIONA DAWNIEJ | 9 | UJ8-23 KONIEC, UJ8-24 START, UJ9-02, -04, -05, -06, -07, -10, -16 (wszystkie ODRZUCONE w FC P01) |
 | BRAK OBRAZU | 14 | UJ8-07 S+K, UJ8-15 K, UJ8-17 K, UJ8-27 K, UJ8-28, UJ9-03 K, UJ9-08 S+K, UJ9-09, UJ9-11/12, UJ9-13, UJ9-14 S+K |
@@ -106,7 +106,7 @@ Przekrój dodatkowy:
 3. UJ8-29 ma obraz na Git (paczka 01), choć blok 28 jest WSTRZYMANY. Obraz ma odrzucenie FC P01-c.
 4. Licznik UJ9-03: STATUS liczy P02 jako 1/5 i pomija r1 (b902682). Dawny POPR01 liczył r1 jako 1. Przyjmuję licznik STATUS, tak jak robi to POPR01 (wiersz „+”).
 5. Nieaktualne zapisy w źródłach: STATUS C nadal podaje UJ8-12 jako „wstrzymaną”, a OD_ORK ją zwolnił (PORZADKI-05, FC d6d538c). REJ przy UJ8-14 nadal podaje WAIT geometryczny, który FC_P02_r2 zamknął (zostaje tylko WAIT procesowy).
-6. UJ8-10: klatka bazowa jest przyjęta od P01-a, ale eksport HD (wymagany produkt) ma WAIT procesowy GRAF-API-014 r2, a r3 metadanych (`171aca7`/`50ec9a4`) czeka na EVAL_r3 i FC_r3. Bramka jej nie przepuszcza, dlatego liczę ją jako WAIT procesowy, nie jako PRZYJĘTĄ.
+6. UJ8-10: klatka bazowa jest przyjęta od P01-a, a eksport HD (wymagany produkt) dostał CLEAR w GRAF-API-014 r3 (EVAL_r3 i FC_r3 wydane; metadane `171aca7`). Bramka ją przepuszcza (wpis w `ODBIORY`), dlatego liczę ją jako PRZYJĘTĄ [popr. INWENTARZ-UJ8-10-SYNC: było WAIT procesowy, r3 czekał na EVAL_r3/FC_r3; źródło FC_r3 w. 5, STATUS sek. A w. 25, bramka_klatek.py w. 37–41].
 
 
 ## Aktualizacja 2026-12-10 18:15
