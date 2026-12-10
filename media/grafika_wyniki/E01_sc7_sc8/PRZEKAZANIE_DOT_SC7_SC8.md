@@ -31,3 +31,5 @@ Nowy czat ZERO prowadzi produkcję i orkiestrację pozostałych klatek. Dot domy
 2. Przyjmij odebrane dokładne wyniki. Po porażce kieruj efekt do tego samego Operatora w Obronie, zachowując konkretną maskę i historię błędów; po zaliczeniu osobny Final Control. Limit obejmuje faktycznie ocenione poprawki, nie utracony transport czy nieużyty materiał pomocniczy.
 3. Nie zaczynaj UJ8-27 END bez formalnie przyjętego START i rozstrzygniętego kompletu referencji (7 nazwanych wejść przy generatorze obsługującym 5). Kluczowe następstwa: UJ8-24 po UJ8-23 KONIEC, UJ8-28 po właściwym UJ8-27 KONIEC, a część dyspozytorni czeka na UJ9-03 KONIEC. Odróżniaj zgodność statyczną od ciągłości klipu.
 4. Zachowuj historię P01/P02. Nowe kwalifikowane PNG (natywny i HD) plus raport, adekwatne źródło/dawca/maska, pełne dane K-52 i SHA umieszczaj w osobnych katalogach wersji. Odczytaj pliki po zapisie na tej samej gałęzi. Nie uruchamiaj płatnego API bez odrębnej pewnej zgody.
+
+[Obieg weryfikacji przez Git i odpowiedzi GRAF-API](../../grafika_brief/OBIEG_WERYFIKACJI_GIT.md)

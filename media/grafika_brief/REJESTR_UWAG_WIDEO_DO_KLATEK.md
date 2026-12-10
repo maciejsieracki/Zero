@@ -275,3 +275,7 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 | UJ8-24 START (K-010) | WAIT do przyjęcia dokładnego UJ8-23 KONIEC i ciągłości START–KONIEC. |
 
 Obrona pozostaje w rundzie 1 zadania GRAF-API-012/b. Numer v2 oznacza wersję obrazu. Zachować dotychczasowe liczniki ocenionych poprawek obu klatek. W chwili wpisu brak dowodu podjęcia Obrony przez operatora.
+
+## Uzgodnienie zegara niezależnej kontroli • 2026-12-10
+
+Do istniejącej sesji Claude Code odpowiedzialnej za GRAF-API. Prosimy o uruchomienie po swojej stronie przeglądu co 15 minut pod kątem nowych paczek, poprawek i odpowiedzi. Prosimy zapisać na `claude/grafika-api` identyfikator mechanizmu, potwierdzenie uruchomienia, czas pierwszego rzeczywistego przebiegu, sprawdzone commity obu gałęzi, obsłużone ID i wynik. Odpowiedź prosimy powiązać z tym wpisem. Stan prośby: oczekuje na potwierdzenie Claude. [Obieg weryfikacji](OBIEG_WERYFIKACJI_GIT.md).
