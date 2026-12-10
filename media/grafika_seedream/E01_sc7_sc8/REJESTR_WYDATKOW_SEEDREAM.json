@@ -1,5 +1,60 @@
 {
  "opis": "Wspolny rejestr wydatkow Seedream (5.5 i 5.0 Flash razem), limit laczny 7 USD (ECHO-254). Dopisuje go tylko sciezka --generuj.",
  "limit_usd": 7.0,
- "wpisy": []
+ "wpisy": [
+  {
+   "id": "UJ8-02_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": true,
+   "sha256": "8946edc8784f5b4f58315e86b7e0bac61902fd3c7b332b2c18b1eeeb8bbaeabb",
+   "czas": "2026-12-10 18:37:11",
+   "usd": 0.075,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/pilot/UJ8-02_START_5.5_v1.png"
+  },
+  {
+   "id": "UJ8-16_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": true,
+   "sha256": "08cb4c879410506db2ec2b836663aa351c4024f041988e3f3c0a4fce0b5402ab",
+   "czas": "2026-12-10 18:37:34",
+   "usd": 0.075,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/pilot/UJ8-16_START_5.5_v1.png"
+  },
+  {
+   "id": "UJ9-01_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": true,
+   "sha256": "e699322ad5875bac1476d7e042d3f46ef3c59aa3e23bcbb83660fdee75df5c83",
+   "czas": "2026-12-10 18:38:04",
+   "usd": 0.067,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/pilot/UJ9-01_START_5.5_v1.png"
+  },
+  {
+   "id": "UJ8-02_START",
+   "model": "dola-seedream-5-0-flash-260915",
+   "pilot": true,
+   "sha256": "b4b11e8cf87a49d0790c684ccf41b8084a96226d1f90492cb4f31464efd87104",
+   "czas": "2026-12-10 18:38:30",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/pilot/UJ8-02_START_5.0-flash_v1.png"
+  },
+  {
+   "id": "UJ8-16_START",
+   "model": "dola-seedream-5-0-flash-260915",
+   "pilot": true,
+   "sha256": "f4529367c2131e3ff2349ce75adeb7848d822a26b7c302f0838a6247e24ff722",
+   "czas": "2026-12-10 18:38:54",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/pilot/UJ8-16_START_5.0-flash_v1.png"
+  },
+  {
+   "id": "UJ9-01_START",
+   "model": "dola-seedream-5-0-flash-260915",
+   "pilot": true,
+   "sha256": "56c9995d0504b894841e03db4d4eacc070300e739f55a68cd265a3ca71ef1ae9",
+   "czas": "2026-12-10 18:39:31",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/pilot/UJ9-01_START_5.0-flash_v1.png"
+  }
+ ]
 }
