@@ -160,7 +160,7 @@ główny na lokację, a widoki z innych stron trzeba zrobić na jego bazie (sek.
 Ściana WSCHODNIA (prawa w `glowny`): dwa duże okna, za nimi noc i światła miasta, pod oknami parapet. Ściana ZACHODNIA (lewa):
 ciągły blat laboratoryjny z szufladami, na nim lampka i luźne kartki. Przed oknami (prawy pierwszy plan `glowny`) drewniany
 stolik z lampką i kartkami. Pod tablicą stoją dwa drewniane krzesła — do przestawienia (sek. 5). Światło: noc, ciepłe lampki
-biurkowe, bez górnych świetlówek. **Drzwi:** w ścianie POŁUDNIOWEJ, nieco na zachód od środka (`widok_S`): drewniane, gładkie,
+biurkowe, bez górnych świetlówek. **Drzwi:** w ścianie POŁUDNIOWEJ, nieco na wschód od środka (`widok_S`) [PORZADKI-sc7-sc8-02: było „nieco na zachód od środka”; kanon `widok_S`, w. 166 i 313, nota DECYZJE 2026-12-10]: drewniane, gładkie,
 klamka po PRAWEJ stronie skrzydła (patrząc od środka sali), zawiasy po lewej, otwierają się DO ŚRODKA sali (ustalenie dla
 inscenizacji — referencja nie pokazuje kierunku). **Wolna podłoga:** pas ok. 1,5 m między tablicą a krzesłami; od krzeseł do
 blatu zachodniego ok. 1,5 m; od krzesła Very do drzwi — prosto na południe, między krzesłami a stolikiem przy oknie.
