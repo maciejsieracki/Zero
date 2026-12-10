@@ -10,7 +10,8 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
   - POPRAWKI_PACZKA_01_sc7_sc8.md (FC 34945d0);
   - ZIP E01_sc7_sc8_referencje.zip (28 MB).
 - Nie używać starego `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc7_sc8_poprawki.md` (zastąpiony).
-- Tematy zamknięte ostatnio (FC PRZYJĘTA): GRAF-POPRAWKI-PACZKA01-sc7-sc8, INSTRUKCJA-sc8-SPOJNOSC (r7), GRAF-sc10-KUCHNIA-ECHO229 (r4).
+- Właściciel 2026-12-10 rano zmienił kolejność pracy agenta graficznego na niezależne ścieżki (5361a86, 4a22ccb, 1f0197d) i dodał skill `.agents/skills/zero-weryfikacja`.
+- Tematy zamknięte ostatnio (FC PRZYJĘTA): PORZADKI-sc7-sc8-01 (09ad2b3), GRAF-POPRAWKI-PACZKA01-sc7-sc8, INSTRUKCJA-sc8-SPOJNOSC (r7), GRAF-sc10-KUCHNIA-ECHO229 (r4).
 
 ## Na co czekamy
 
@@ -32,7 +33,7 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 
 ## Kolejka po sc7–8
 
-1. Porządki: KARTY_UJEC_P2 l. 182 i 427; POPRAWKI l. 42 i 135; wzorce UJ8-22/-26/-30 w „Dołącz”; etykieta „WSTRZYMANY” w skrypcie macierzy.
+1. Porządki: zrobione (PORZADKI-sc7-sc8-01, FC 09ad2b3). Zostało: KARTY_UJEC_P2 w. 192 (kadr KA szerszy niż baza; możliwe pytanie treściowe) i reguła dziedziczenia PRZYJĘTY w macierzy (bez skutku dziś).
 2. sc10: decyzje Q47, Q49, Q50, Q58, Q62, Q64, Q68, Q69, Q83 (zadać jako Q95+), drobiazgi FC r4.
 3. sc9: drobiazgi.
 4. Ciągłość „drugi rząd” w innych kartach; luka 11,46 s w sc8.

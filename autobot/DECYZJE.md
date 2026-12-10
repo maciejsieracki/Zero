@@ -1164,3 +1164,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Odczyt orkiestratora: właściciel celowo zmienił kolejność pracy na niezależne ścieżki (5361a86, 4a22ccb, 1f0197d) i tej zmiany NIE cofam. Utrata URL wygląda na przypadkową, bo sam commit mówi „This changes scheduling only”.
 - Zakres r2 (pozycja 5): w pkt 4 instrukcji, przy (a) i (b), przywrócić pełny URL raw do paczki poprawek 01. Treść pkt 4 zostaje słowo w słowo, poza dopisanym linkiem i śladem „było → jest”. Następnie ponownie uruchomić skan zestawu, który ma objąć paczkę (≥36 plików, 0 błędów). INDEKS/ZIP przebudować skryptem tylko wtedy, gdy wymaga tego zmiana.
 - Przy okazji: zmiany właściciela z rana nie zostały wyłapane przez twardy bit, bo bit zginął przy kompresji (ECHO-241). Bit jest odtworzony.
+
+### NOTA ORKIESTRATORA (2026-12-10) — PORZADKI-sc7-sc8-01: FC PRZYJĘTA (09ad2b3), temat zamknięty
+- Zmiany włączone (są w gałęzi roboczej): KARTY_UJEC_P2 (jedna baza M10_mirrored), POPRAWKI_PACZKA_01 (bloki 31/44, blok 18 w tabeli B), macierz (etykieta WSTRZYMANY), INSTRUKCJA pkt 4 (URL paczki 01). ZIP bez zmian (SHA f210ea23…).
+- Najsłabszy element (FC): KARTY_UJEC_P2 w. 192 opisuje kadr KA „kamera ok. 1,5 m dalej” niż baza, a zastąpiony blok B2 w briefie ma nagłówek „poszerzona”. To kolejna pozycja kolejki. Może wymagać pytania treściowego: czy UJ8-20 ma kadr szerszy niż jedyna baza.
+- Uchybienie orkiestratora, zgłoszone przez FC: wiersz rejestru nie był aktualizowany po r1 i r2. Uzupełniony teraz. Zasada ECHO-241: rejestr aktualizuję po każdym werdykcie.
+- Dla właściciela: agent graficzny powinien wziąć z Gita aktualną INSTRUKCJA_DLA_CZATU.md i POPRAWKI_PACZKA_01 (zmiany tekstowe), ZIP nie wymaga ponownego pobrania.

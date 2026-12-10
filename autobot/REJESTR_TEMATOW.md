@@ -134,5 +134,6 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | GRAF-sc10-KUCHNIA-ECHO229 | zamknięty | FC PRZYJĘTA c99b0b8 (r4) |
 | REF małej Agi sc7 (dokument) | zamknięty | FC b778714 |
 | Mała Aga, obraz A | czeka na wynik agenta graficznego | — |
-| Porządki po sc7–8, sc10 decyzje, sc9 drobiazgi | w kolejce | — |
-| PORZADKI-sc7-sc8-01 | w toku, runda 1 | — (zlecenie autobot/zlecenia/PORZADKI-sc7-sc8-01.md) |
+| Porządki po sc7–8 (4 pozycje + 1b + URL paczki) | zrobione w PORZADKI-sc7-sc8-01 | FC 09ad2b3 |
+| Pozostałe: P2 w. 192 kadr szerszy niż baza; reguła dziedziczenia PRZYJĘTY w macierzy; sc10 decyzje; sc9 drobiazgi | w kolejce | — |
+| PORZADKI-sc7-sc8-01 | zamknięty (rundy 2) | FC PRZYJĘTA 09ad2b3; Eval r1 PASS-WITH-NOTES 0a72264, r2 PASS ab829f3; najsłabszy element: KARTY_UJEC_P2 w. 192 (KA „kamera ok. 1,5 m dalej” niż baza) i nagłówek zastąpionego B2 w briefie |
