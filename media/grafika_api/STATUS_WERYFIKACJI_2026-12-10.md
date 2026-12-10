@@ -20,8 +20,8 @@ Licznik prób: liczą się tylko przebiegi ocenione, a nie próby wewnętrzne wy
 | UJ8-12 START | v3 = **3/5** | 1) Blat x 872–1705, y 610–700: jeden ciągły jasnoszary blat jak w M09, z ciepłą plamą światła lampy wokół jej podstawy. Bez niebieskoszarego odcienia, bez pomarańczowych wysp, bez krawędzi maski wokół lampy i kabla. 2) Styk ściany i blatu x 1565–1610, y 668–680: prosta, czysta krawędź, zapisana w masce. 3) Ściana x 1440–1560, y 485–510: wygładzić. Paczka: brak liczbowych parametrów retuszu | `2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC.md` §6 |
 | UJ8-02 START | v2 = **2/5** | 1) Vera w zasięgu ręki od tablicy, ok. 0,5 m (teraz ok. 1,05 m), naprzeciw przerwy między środkowymi prostokątami. Krzesła zostają za nią. 2) Geografia K1: drzwi w ścianie po LEWEJ kadru, naprzeciw tablicy. Blat z szufladami wzdłuż dalszej ściany, która styka się ze ścianą tablicy w narożniku. Teraz drzwi i blat są zamienione ścianami. Wzór układu ścian: UJ8-12 v3 | tamże, §6 |
 | UJ8-27 START | R4 (= przebieg **1/5**, następny 2/5) | Prompt i negatyw bloku 26 brać dosłownie. Kamera KA szeroka, cała kuchenka w kadrze po lewej, nikt blisko kamery, Vera przy kuchence w głębi, Aga po jej prawej. Nikt nie patrzy w obiektyw (B-068). Na stole 3 kartki, krzesło Marka odsunięte i puste. Paczka: baza, donor, maski, prompt i negatyw każdego wywołania, SHA. **Wersja r8 jest już w ocenie** | `2026-12-10_weryfikacja_D2_eksporty/FC.md` „FIX — UJ8-27” |
-| UJ8-11 START | v2: EVAL **BLOCK**, FC w toku | Wstępnie: pod łatą ust zostały resztki starej wargi (x≈587, y≈433; x≈575, y≈438), a §3.3(c) wyklucza łatanie maską. Paczka bez promptu, negatywu i parametrów R5. Klamka i krawędź drzwi poza tolerancją (≈812–888 / ≈907 zamiast ≈800 / ≈860). Drzwi po lewej są OK | `2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/EVAL_a.md`; FC w toku |
-| UJ9-01 START | v2: EVAL **BLOCK**, FC w toku | Wstępnie: urwany przewód z ciemną plamą po usuniętym telefonie (x≈1095–1140, y≈720–745). Długopis w LEWEJ ręce Marty (FC sprawdza, czy źródło określa rękę). Brakujący rząd i obsadzone biurka są już OK | `…/EVAL_b.md`; FC w toku |
+| UJ8-11 START | v2: **BLOCK (FC)** | Pełna regeneracja bez masek (§3.3(c): „No masks M1/M2”). Teraz pod łatą ust widać resztki starej wargi (x≈587, y≈433; x≈575, y≈438). Paczka: dodać prompt, negatyw i parametry. Drzwi po lewej są OK; położenie klamki to tylko UWAGA | `2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md` (blok FIX) |
+| UJ9-01 START | v2: **BLOCK (FC)** | Długopis Marty w PRAWEJ ręce (karta, blok 30, V-22); teraz w lewej. Usunąć urwany przewód i ciemną plamę po usuniętym telefonie (x≈1095–1140, y≈720–745). Paczka: parametry R8/R9. Brakujący rząd i obsadzone biurka są już OK | tamże (blok FIX) |
 | UJ8-04 START | v2: **w ocenie** | — | GRAF-API-010 (w toku) |
 
 ## Do poprawki: pozostałe klatki paczki 02 (FC_P02, nikt ich jeszcze nie poprawił)
@@ -44,7 +44,7 @@ Licznik prób: liczą się tylko przebiegi ocenione, a nie próby wewnętrzne wy
 Paczka każdej poprawki według DECYZJE 695da97: plik natywny, maski i łaty, prompt i negatyw dosłownie, parametry, skala eksportu, SHA-256. Brak któregokolwiek z tych elementów daje WAIT procesowy.
 
 ## W toku (wyniki zostaną dopisane)
-- GRAF-API-009 FC: UJ8-11 v2, UJ9-01 v2.
+- (GRAF-API-009 zakończony: oba BLOCK.)
 - GRAF-API-010 EVAL + FC: UJ8-04 v2, UJ8-27 r8.
 
 Plik aktualizuje sesja graficzna po każdym FC.
