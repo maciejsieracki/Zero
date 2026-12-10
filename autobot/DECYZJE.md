@@ -1697,3 +1697,10 @@ Decyzje techniczne (ECHO-245):
   3. Model to wyłącznie 5.5. Flash nie bierze udziału (FC 712f243).
   4. DU-3: drobne edycje maską zostają wstrzymane zgodnie z bezpiecznym zachowaniem domyślnym G. Wrócę do nich po pilocie.
 - **Nowy temat:** KLATKI-sc7-sc8-SEEDREAM-G (przebudowa generatora na G, tryb „od nowa”, pilot).
+
+### ECHO-259 (2026-12-10): najpierw referencje, potem klatki
+- **Właściciel (dosłownie):** „Najpierw powinniśmy stworzyć wzorcowe postacie, jeżeli ich nie mamy, i wzorcowe pomieszczenia, a potem dopiero generować wszystkie klatki.”
+- **Skutek:** przed jakąkolwiek płatną generacją klatek sc. 7–8 (także przed pilotem z ECHO-258) powstaje inwentarz wszystkich postaci i pomieszczeń potrzebnych w klatkach z sekcji G, ze stanem referencji: przyjęta / brak / nieprzyjęta. Brakujące robimy w Seedream 5.5 (ECHO-257: pierwsza generacja = 5.5). Wygląd zatwierdza właściciel (ECHO-245) po weryfikacji AutoBot.
+- Przygotowanie skryptu SEEDREAM-G (bez kosztów) trwa dalej. Generacja pilota czeka na zatwierdzenie kompletu referencji.
+- Koszt referencji podam właścicielowi z kwotą przed generacją.
+- **Nowy temat:** REF-sc7-sc8-INWENTARZ, a po nim REF-sc7-sc8-GENERACJA.
