@@ -4,7 +4,7 @@ Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klat
 
 ## Przydział UJ8-07 START — blok 6, scena 7
 
-Operator `operator_uj807` przejął sprawdzenie wejść i realizację wyłącznie START w sesji ZERO. Przygotowanie zlecone. Dokładny czas uruchomienia generatora i wynik podlegają odrębnemu potwierdzeniu. KONIEC czeka na formalny odbiór START. Pozostałe sesje pomijają ten przydział.
+Operator `operator_uj807` przejął sprawdzenie wejść i realizację wyłącznie START w sesji ZERO. Operator potwierdził wykonanie przygotowania na `7ce4c52f`. Potwierdził M09 jako dopuszczalny zastępnik B1 oraz dwa wzorce postaci. BLOCK przed renderem: brief wymaga wprowadzenia 12 klatek STYL w dwóch wiadomościach po sześć, a generator przyjmuje maksymalnie pięć obrazów i nie udostępnia osobnej operacji ładowania kontekstu. Na `ecb4e5ba` brak udokumentowanej zgody na inny sposób przekazania tych referencji. Wznowienie u tego samego operatora po rozstrzygnięciu sposobu przekazania kompletu. Generacje 0, ocenione próby 0. KONIEC czeka na formalny odbiór START. Pozostałe sesje pomijają ten przydział.
 
 ## Inne kanały
 - Wpisy procesowe sesji weryfikacyjnej: `media/grafika_api/KOMUNIKACJA_DO_WYKONAWCY_GRAFIK.md`.
