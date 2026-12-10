@@ -1,0 +1,10 @@
+{
+  "shot": "UJ9-15",
+  "phase": "START",
+  "status": "do ponownej weryfikacji Wideo",
+  "image": "E01_SC08_UJ9-15_start_v2.png",
+  "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e",
+  "native": "E01_SC08_UJ9-15_start_v2_native.png",
+  "native_sha256": "b50929eba49a2e1b6ba172a8dcd5d42aa833755b39f90c2686459507c2a80274",
+  "report": "E01_SC08_UJ9-15_start_v2.md"
+}
