@@ -21,7 +21,7 @@
 ## Uwagi
 - **N1.** `--fix-z F` przy braku sekcji F kończy się tracebackiem z kodem 1, nie 2. Dzieje się to przed siecią.
 - **N2.** Ścieżka F daje `tekst_en = <<BRAK PRZEKLADU>>`, a kontrola wtedy odmawia. Po sekcji F potrzebny przekład i EVAL.
-- **N3.** Identyfikator `dola-seedream-5-0-flash-260915` jest na docs.byteplus.com/en/docs/modelark/model-pricing (odczyt 2026-12-10) obok „$0.018” i „Free”. Endpoint niepotwierdzony; `potwierdzony=True` ustala orkiestrator. Dla 5.5: 2560×1440 = 3,69 MP mieści się w progu ≤ 2048²×1,05², więc cena 0,035 USD jest właściwa.
+- **N3.** Odmowa Flash była poprawna na dzień r2. Właściciel potwierdził identyfikator `dola-seedream-5-0-flash-260915` (DECYZJE w. 1662, „Seedream 5.0 Flash aktywowany”). Warunek przed generacją: `potwierdzony=True` z przypisem do tego wpisu. Cena 5.5 właściwa: 2560×1440 to próg 2K.
 - **N4.** Przekłady sprawdziłem w całości (28 zleceń). Liczby i strony się zgadzają. Zmiany sensu:
   - UJ8-21: „Zalecenie … (w klipie z mową)” stało się twardym wymogiem.
   - UJ8-03: „bo Marek trzyma swoją w UJ8-05/06” stało się „Marek holds his own”. Model może dorysować kredę.
