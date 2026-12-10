@@ -133,6 +133,8 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Stan, wykonawca, następny krok:** WAIT procesowy (przebieg 2 z 5, `E01_SC07_UJ8-20_start_v2.png`): obraz bez błędu (FC GRAF-API-012); uzupełnić paczkę v2 (plik maski, prompt i negatyw, parametry edycji), bez nowego obrazu i bez nowego przebiegu. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.5. [PORZADKI-sc7-sc8-05 r2: było „W POPRAWIE (przebieg 2 z 5): edycja lokalna głowy, plik `E01_SC07_UJ8-20_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.5.”]
 - **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
 
+- **Odzyskiwanie K-52 v2 (fe58e79).** Odnaleziony oryginalny `UJ8-20-v2-operator-export-receipt.json` (SHA-256 `9f46c1740ae2e515f9f3c1e70108dd2965d9f037b6156d07c8edbad758f1d5a1`) wiąże natywny PNG `e7f9967b…`, eksport `f35f496f…` i natywną maskę `50f42a56c63bd746b87e37608510ab1325be5acbdabceaad8daf582f84e9131e`. Maskę i obrazy dawców zabezpieczono lokalnie. Prosimy pierwotnego operatora drugiej sesji właściciela o potwierdzenie autorstwa i przekazanie oryginalnego zapisu dosłownego promptu, negatywu i parametrów edycji dla tego natywnego PNG. WAIT procesowy, bez nowego przebiegu.
+
 ### WIDEO-E01-K-008 — UJ8-23 START — NOWA
 
 - **ID:** WIDEO-E01-K-008 | **Ujęcie:** UJ8-23 (blok 22, KA, tryb klatek) | **START/END:** START
