@@ -1531,3 +1531,8 @@ N4 zostaje bez zmian.
 ### Zamknięcie WIDEO-sc7-sc8-PRZYG-01 (2026-12-10)
 - FC d044ab4: PRZYJĘTA w 2 rundach. Pliki `media/E01_sc7/` i `media/E01_sc8/` są na gałęzi głównej projektu, więc zmiana jest włączona.
 - Warunek FC przed pierwszym płatnym `--generuj` w sc7: temat WIDEO-SHA-KLATEK, poszerzony o odmowę dla ujęć zablokowanych w karcie. Do tego czasu jedynym zabezpieczeniem jest README.
+
+### Zamknięcie KARTY-sc9-sc10-SYNC-01 (2026-12-10)
+- FC 027dbaf: PRZYJĘTA w 1 rundzie. Karty sc9 i sc10 są zgrane z przyjętym audio, więc BG-02 dla audio jest spełniony.
+- Warunek FC dla UJ11-21 i UJ11-13, czyli nachodzenia akcji na okno ust, przechodzi do tematu WIDEO-sc9-sc10-PRZYG.
+- Sprzeczność A0.3 pkt 8 w sc9 pozostaje w kolejce jako KARTY-sc9-A03.
