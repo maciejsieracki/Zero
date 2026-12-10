@@ -17,7 +17,9 @@ Uzupełnienia właściciela przekazane w trakcie rundy (uwzględnione jako wymog
 
 ### Odpowiedź w jednym zdaniu
 
-**Na Twoim sprzęcie: TAK, pod warunkiem 12 GB VRAM, czyli tyle, ile ma Twoja RTX 5070.** Model FLUX 3 Image Klein¹ przyjmuje do 10 obrazów wzorcowych naraz (pokój, postacie, rekwizyty), a jego producent podaje, że wersja¹ᵃ dla ComfyUI² działa już na kartach 8 GB.
+**Na Twoim sprzęcie: TAK, pod warunkiem 12 GB VRAM (tyle ma Twoja RTX 5070) i pod warunkiem, że szczegółowy opis klatki („prompt”) pisze Claude według wzoru producenta.** Model FLUX 3 Image Klein¹ przyjmuje do 10 obrazów wzorcowych naraz (pokój, postacie, rekwizyty), a jego producent podaje, że wersja¹ᵃ dla ComfyUI² działa już na kartach 8 GB.
+
+*Zmiana w r2 (N1):* producent zastrzega, że model trzeba używać razem z drugim modelem, który rozpisuje krótkie polecenie na szczegółowy opis⁷. Ten drugi model jest duży (9 mld parametrów) i razem z pierwszym nie zmieści się w 12 GB. README producenta pozwala jednak, żeby ten opis napisał zewnętrzny model językowy według gotowych instrukcji producenta. Tę rolę może pełnić Claude, więc karta liczy tylko obraz. Druga droga: uruchomić model opisów osobno, przed obrazem, z odciążeniem do RAM 64 GB. Działa to wolniej i w 12 GB jest niepotwierdzone.
 
 Nie wiemy jeszcze, czy jakość będzie wystarczająca dla naszych klatek. To trzeba sprawdzić jedną bezpłatną próbą (opis na końcu tej części).
 
@@ -28,8 +30,8 @@ Prawie. Nie ma opłaty za obraz, ale koszt nie jest zerowy:
 | Co kosztuje | Ile (paczka 54 klatki × 3 podejścia = 162 obrazy) |
 |---|---|
 | Karta graficzna | 0 zł, już ją masz. Gdybyś jej nie miał, to byłby największy koszt (zakup karty). |
-| Prąd | ok. **2–4 zł** za całą paczkę (komputer pobiera ok. 0,4 kW przez 4–8 godzin, ok. 1,1 zł za kWh³). |
-| Czas pracy komputera | ok. **4–8 godzin** na paczkę. Komputer musi być włączony i podłączony do sesji. Szacunek, niepotwierdzony. |
+| Prąd | ok. **1–2 zł** za całą paczkę, gdy opis pisze Claude (ok. 0,4 kW przez 1,5–4 godziny, ok. 1,1 zł za kWh³). Do ok. **5 zł**, gdy model opisów działa na Twoim komputerze (do ok. 12 godzin). |
+| Czas pracy komputera | 162 klatki × 30–90 s = ok. **1,5–4 godziny** na paczkę, gdy opis pisze Claude. Z lokalnym modelem opisów dochodzi ok. 1–3 min na klatkę, razem ok. **4–12 godzin**. Komputer musi być włączony i podłączony do sesji. Wszystkie czasy to szacunek, niepotwierdzony. |
 | Przygotowanie | jednorazowo ok. **2–4 godziny**: instalacja programu, pobranie ok. 20–40 GB plików, pierwsza próba. Szacunek. |
 | Twój czas | ocena klatek zostaje taka sama jak dziś. |
 
@@ -37,9 +39,11 @@ Dla porównania: ta sama paczka w Seedream 5.5 kosztuje ok. **8–11 USD** (ok. 
 
 Pośrednia droga to wynajęta karta w chmurze, płatna za sekundę: ok. **1,34 USD za godzinę** karty RTX 4090⁴, czyli ok. 2–4 USD za paczkę. Wymaga jednak założenia konta i przygotowania serwera, więc jest to opcja dopiero na później.
 
-### Ranking najlepszych modeli do edycji (stan na 10 grudnia 2026)
+### Ranking najlepszych modeli do edycji (NIEPOTWIERDZONY, odczyt pośredni 2026-12-10)
 
 Źródło: tabela Artificial Analysis „Image Editing v2.1”⁵, jest to ranking z głosowań użytkowników. Wyższa liczba oznacza lepszy wynik.
+
+**Uwaga (N4):** strona rankingu była zablokowana w sieci sesji. Liczby pochodzą ze streszczeń wyszukiwarki i artykułów z 6.11–10.12.2026, więc ranking jest **niepotwierdzony**. Wyszukiwarka mogła zwrócić starszy stan tabeli.
 
 | Miejsce | Model | Wynik | U Ciebie na RTX 5070? |
 |---|---|---|---|
@@ -51,7 +55,7 @@ Pośrednia droga to wynajęta karta w chmurze, płatna za sekundę: ok. **1,34 U
 | 1 wśród otwartych | MiniMax H3-Image | 1131 | **ODPADA:** licencja wyklucza Unię Europejską, a model ma 33 mld parametrów. |
 | 2 wśród otwartych | Fibo 2.0 (Bria) | ok. 1089 | **ODPADA:** pobierane wagi mają licencję niekomercyjną. Wymaga też ok. 40 GB pamięci karty. |
 | 3 wśród otwartych | Qwen-Image-2.1 (Alibaba) | 1082 | **ODPADA lokalnie:** licencja tylko badawcza, bez użytku komercyjnego. Przez płatne API Alibaby jest dozwolony. |
-| ok. 4 wśród otwartych | **FLUX 3 Image Klein** (Black Forest Labs) | ok. 1070 | **DA SIĘ:** wersja 8-bitowa (int8, FP8) albo 4-bitowa (NVFP4, dla kart RTX 50); część modelu tekstowego odciążona do RAM 64 GB. Do 10 obrazów wzorcowych. |
+| ok. 4 wśród otwartych | **FLUX 3 Image Klein** (Black Forest Labs) | ok. 1070 | **DA SIĘ:** wersja 8-bitowa (int8, FP8) albo 4-bitowa (NVFP4, dla kart RTX 50); część modelu tekstowego odciążona do RAM 64 GB. Do 10 obrazów wzorcowych. Warunek (N1): szczegółowy opis klatki pisze Claude, bo model opisów 9 mld nie mieści się razem z modelem obrazu. |
 | niżej | Qwen-Image-Edit-2511 (Alibaba) | 992 | **DA SIĘ:** wersja GGUF Q4 z częściowym odciążeniem do RAM. Ograniczenie: tylko 3 obrazy wzorcowe naraz. |
 
 Wyniki otwartych modeli pochodzą z innych odczytów tej samej tabeli (z listopada i grudnia), więc mogą się różnić o kilka punktów⁵.
@@ -61,8 +65,8 @@ Wyniki otwartych modeli pochodzą z innych odczytów tej samej tabeli (z listopa
 **Najpierw bezpłatna próba z FLUX 3 Image Klein na Twoim komputerze, a Seedream 5.5 zostaje jako zapas dla klatek, które lokalnie nie wyjdą.**
 
 Za:
-1. Przyjmuje do 10 obrazów wzorcowych w jednym wywołaniu, tak jak Seedream. Mieści się w 12 GB VRAM.
-2. Licencja pozwala na użytek komercyjny obrazów dla twórców z przychodem poniżej 5 mln USD rocznie. Każda kolejna próba kosztuje tylko prąd.
+1. Przyjmuje do 10 obrazów wzorcowych w jednym wywołaniu, tak jak Seedream. Mieści się w 12 GB VRAM, gdy opis klatki pisze Claude (N1).
+2. Licencja według źródeł pośrednich pozwala na użytek komercyjny obrazów dla twórców z przychodem poniżej 5 mln USD rocznie (**niepotwierdzone, N2**: przed decyzją trzeba przeczytać plik LICENSE.md modelu). Każda kolejna próba kosztuje tylko prąd.
 
 Przeciw:
 1. W rankingu jest wyraźnie niżej niż najlepsze modele zamknięte (ok. 1070 wobec 1189–1217). Jakości w stylu anime i stałości pokoju nikt jeszcze dla nas nie sprawdził.
@@ -75,20 +79,22 @@ Co łatwo zmienić później:
 Co trudno zmienić później:
 - Własny model stylu (LoRA), gdy zainwestujemy w niego czas, jest przywiązany do jednego modelu.
 - Automatyzacja zbudowana wokół Twojego komputera.
-- Licencja FLUX: gdyby przychód przekroczył 5 mln USD rocznie, trzeba kupić licencję albo przejść na API.
+- Licencja FLUX: gdyby przychód przekroczył 5 mln USD rocznie, trzeba kupić licencję albo przejść na API. Próg jest niepotwierdzony, więc najpierw trzeba przeczytać LICENSE.md.
 
 Najtańsza droga bez instalacji: Seedream 5.0 Flash⁶ w tym samym koncie BytePlus kosztuje 0,018 USD za obraz, obrazy wzorcowe są darmowe, przyjmuje do 10. Jakości dla naszych klatek nie sprawdzono.
 
 ### Pierwszy test bez kosztów
 
+0. Przeczytaj plik LICENSE.md FLUX 3 Image Klein (N2). Jeśli warunki nie pasują, test nie ma sensu.
 1. Zainstaluj ComfyUI Desktop dla Windows². Pobierz pliki FLUX 3 Image Klein dla ComfyUI w wersji int8 albo NVFP4¹ᵃ.
 2. Otwórz gotowy szablon „image edit” dla FLUX 3 Image Klein.
+2a. Opis klatki (N1): Claude ogląda obrazy wzorcowe i pisze jedno szczegółowe polecenie edycji według instrukcji producenta dla edycji (`src/flux3/pup_prompts_external_vlm.json`, klucz `i2i`)⁷. To polecenie wklejasz do szablonu. Dla porównania jedno losowanie z krótkim poleceniem, bez rozpisania.
 3. Zrób jedną klatkę UJ8-01 (pokój K1). Obrazy wzorcowe:
    - zaakceptowane zdjęcie pokoju K1;
    - karty postaci z tej klatki;
    - opcjonalnie rekwizyt.
    Rozmiar 1920×1080, 3 losowania (seedy).
-4. Zapisz czas jednej klatki i zużycie pamięci karty.
+4. Zapisz czas jednej klatki oraz szczyt pamięci karty (VRAM) i RAM, np. z Menedżera zadań Windows.
 5. To samo dla Qwen-Image-Edit-2511 GGUF Q4_K_M z LoRA Lightning 4 kroki (sekcja 4).
 6. Sesja weryfikacyjna ocenia wynik według obecnych kryteriów FAIL:
    - geometria K1: ściany, krzesła, tablica, liczba okien;
@@ -117,7 +123,7 @@ Wymogi twarde:
 
 | Usługa (model) | Cena za obraz | Maks. obrazów wzorcowych (W1) | Edycja i wstawianie w stałe tło | Styl anime | Natywnie 16:9, 1920×1080 | Licencja komercyjna | API (W2): host, nagłówek klucza | Paczka 162 obrazów |
 |---|---|---|---|---|---|---|---|---|
-| **Seedream 5.5** (BytePlus, `dola-seedream-5-5-261028`) | 0,020 USD do 2,6 MP (1920×1080 = 2,07 MP); 0,035 USD do 4,6 MP (2K 16:9); 0,079 USD do 8,3 MP; **+0,008 USD za każdy obraz wejściowy** [B][S1] | **10** [B][S2] | tryb wielu referencji, edycja na bazie obrazu [B][S2] | BRAK DANYCH w dokumentacji; w praktyce projektu używany (niepotw.) | tak, presety 1K/1.5K/2K lub dowolne W×H od 1280×720, 16:9 do 3840×2160 [B][S3] | według regulaminu BytePlus (nie odczytano w tej rundzie: BRAK DANYCH) | TAK. `ark.ap-southeast.bytepluses.com`, `Authorization: Bearer` (już w użyciu w `narzedzia/zero_gen/seedream_client.py`) | 1920×1080 + 4 wejścia: 162 × 0,052 = **8,42 USD**; 2K + 4 wejścia: **10,85 USD** |
+| **Seedream 5.5** (BytePlus, `dola-seedream-5-5-261028`) | 0,020 USD do 2,6 MP (1920×1080 = 2,07 MP); 0,035 USD do 4,6 MP (2K 16:9); 0,079 USD do 8,3 MP; **+0,008 USD za każdy obraz wejściowy** [B][S1] | **10** [B][S2] | tryb wielu referencji, edycja na bazie obrazu [B][S2] | BRAK DANYCH w dokumentacji; w praktyce projektu używany (niepotw.) | tak, presety 1K/1.5K/2K lub dowolne W×H od 1280×720, 16:9 do 3840×2160 [B][S3] | r2 (N6), tylko odczyt pośredni, warunki BytePlus niedostępne bezpośrednio:<br>- warunki modeli wideo: BytePlus „does not claim ownership of the Output”, a za użycie wyniku odpowiada klient. NIEPOTW. (P) [S38]<br>- dla API obrazów nie znaleziono osobnych warunków.<br>- ogólne warunki usług AI: decyzję o komercjalizacji podejmuje klient. W innym dokumencie jest klauzula o „written permission” dla użytku komercyjnego; nie wiadomo, czy dotyczy ModelArk API. NIEPOTW. (P) [S38]<br>- AI Playground (konsola, nie API): tylko użytek prywatny i niekomercyjny [S38].<br>**Przed publikacją serialu trzeba przeczytać Service Specific Terms ModelArk** | TAK. `ark.ap-southeast.bytepluses.com`, `Authorization: Bearer` (już w użyciu w `narzedzia/zero_gen/seedream_client.py`) | 1920×1080 + 4 wejścia: 162 × 0,052 = **8,42 USD**; 2K + 4 wejścia: **10,85 USD** |
 | **Seedream 5.0 Flash** (BytePlus, `dola-seedream-5-0-flash-260915`) | **0,018 USD**, wejścia darmowe [B][S1] | **10** [B][S2] | jak wyżej [B][S2] | BRAK DANYCH | jak wyżej (niepotw. dla Flash) | jak wyżej | TAK, ten sam host i klucz | **2,92 USD** |
 | **FLUX 3 Image Klein przez API** (BFL) | 2K: 0,014 USD; 1K: 0,009 USD; opłata za referencje: BRAK DANYCH. NIEPOTW. (P) [S4] | **10** [B][S5] | edycja z referencjami, ramki (bounding boxes) [B][S5] | BRAK DANYCH | do 4K [B][S5]; BFL rozlicza w górę do pełnego MP (NIEPOTW. (P)) [S4] | API: według regulaminu BFL (BRAK DANYCH) | TAK. `api.bfl.ai`, nagłówek `x-key`, wynik przez `polling_url`, link ważny 1 h. NIEPOTW. (P) [S6] | ok. **2,27 USD** + referencje (BRAK DANYCH) |
 | **Nano Banana 3** (Google, `gemini-nano-banana-3`) | 1K 0,0336; **2K 0,0504**; 4K 0,113 USD; wejście 1,50 USD/1 mln tokenów; batch o połowę taniej [B][S7] | **14** NIEPOTW. (P) [S8] | edycja wieloobrazowa NIEPOTW. (P) [S8] | BRAK DANYCH | 16:9: 2K = 2720×1530 NIEPOTW. (P) [S8] | według warunków Gemini API (BRAK DANYCH) | TAK. `generativelanguage.googleapis.com`, nagłówek `x-goog-api-key` (niepotw. w tej rundzie) | 2K: ok. **8,2 USD** (batch ok. 4,1 USD) + wejścia |
@@ -150,10 +156,10 @@ Ograniczenie środowiska: nasza sesja to kontener w chmurze bez GPU. Model lokal
 
 | Model | Parametry całk./aktywne na krok | MoE | Maks. referencji (W1) | Licencja (weights / obrazy) | Min. VRAM | 12 GB + 64 GB RAM: kwantyzacja i odciążenie | Czas na klatkę 16:9 na RTX 5070 | Status |
 |---|---|---|---|---|---|---|---|---|
-| **FLUX 3 Image Klein** (distilled, 16 kroków) | 5,6 mld / 5,6 mld (gęsty) [B][S5]; enkoder tekstu Qwen3-VL 4B [B][S16] | nie | **10** [B][S5] | FLUX Kommunity License: obrazy komercyjnie dla przychodu < 5 mln USD/rok. NIEPOTW. (P) [S17]. Kod Apache 2.0 [B][S5] | int8: 8 GB (RTX 3070) [B][S5]; FP8 wagi 5,6 GB, NIEPOTW. (P) [S17] | int8 albo NVFP4 (Blackwell) w VRAM; enkoder tekstu odciążany do RAM przez dynamiczne VRAM i `--async-offload` ComfyUI [B][S18] | ok. 30–90 s, **NIEPOTW.** (szacunek; producent: H200, 1 MP, ok. 3 s [B][S5]) | **ZALECANY do testu** |
+| **FLUX 3 Image Klein** (distilled, 16 kroków) | 5,6 mld / 5,6 mld (gęsty) [B][S5]; enkoder tekstu Qwen3-VL 4B [B][S16]; **wymagany model opisów („prompt upsampler”): VLM 9 mld na bazie Qwen3.5-9B, Apache 2.0** [B][S5] | nie | **10** [B][S5] | FLUX Kommunity License: obrazy komercyjnie dla przychodu < 5 mln USD/rok. **NIEPOTW.** (P) [S17]; przed decyzją przeczytać LICENSE.md (N2). Kod Apache 2.0 [B][S5] | obraz w int8: 8 GB (RTX 3070) [B][S5]; FP8 wagi 5,6 GB, NIEPOTW. (P) [S17]. Kod referencyjny bez modelu opisów, B200, 1 MP: szczyt 25–31 GB [B][S5]; to bez zarządzania pamięcią ComfyUI, więc nie oznacza progu dla 12 GB | Model opisów i model obrazu razem się nie mieszczą. Producent dopuszcza dwie drogi [B][S5]:<br>**(1)** opis pisze zewnętrzny VLM według instrukcji producenta (`pup_prompts_external_vlm.json`, klucze t2i, i2i, t2i_bbox, i2i_bbox), a obraz dostaje gotowy opis (`--no-pup`). Tę rolę może pełnić Claude. VRAM: tylko obraz (int8/NVFP4) i enkoder 4B, odciążany do RAM ([B][S18]).<br>**(2)** model opisów uruchamiany osobno, przed obrazem, kolejno. 9B w bf16 to ok. 18 GB, więc w 12 GB potrzebne odciążenie do RAM 64 GB albo kwantyzacja; oficjalnej kwantyzacji nie znaleziono (BRAK DANYCH, niepotw.).<br>Węzła modelu opisów w rdzeniu ComfyUI nie znaleziono (`nodes_flux.py`, [B][S39]). | droga (1): ok. 30–90 s na obraz, plus ok. 10–30 s pracy Claude bez GPU. Droga (2): plus ok. 1–3 min na opis. **NIEPOTW.** (szacunek; producent: H200, 1 MP, ok. 3 s [B][S5]) | **ZALECANY do testu, drogą (1)** |
 | **Qwen-Image-Edit-2511** (GGUF) | ok. 20 mld / 20 mld (gęsty), NIEPOTW. [S19]; enkoder Qwen2.5-VL 7B [B][S16] | nie | **3** (węzeł ComfyUI `TextEncodeQwenImageEditPlus`: image1–3) [B][S20] | **Apache 2.0** [B][S21] | Q4_K_M plik 12,8 GB. NIEPOTW. (P) [S22] | Q4_K_M albo Q3; częściowe odciążenie warstw do RAM (ComfyUI-GGUF i dynamiczne VRAM) | ok. 60–150 s z Lightning 4 kroki, **NIEPOTW.** (rząd 4: ok. 88 s Q5 4 kroki na nieznanej karcie [S23]) | **ZAPASOWY.** W1 tylko częściowo (3 referencje). |
 | FLUX.2 [klein] 4B | 4 mld (gęsty) | nie | wielu, liczba: 4. NIEPOTW. (P) [S4] | **Apache 2.0** [B][S24] | ok. 8–13 GB (sprzeczne w źródłach producenta) [B][S24] | FP8 albo NVFP4 | BRAK DANYCH | starsza generacja niż FLUX 3 Klein; zastępowany |
-| FLUX.2 [klein] 9B / FLUX.2 [dev] | 9 mld / 32 mld | nie | wielu [B][S24] | **niekomercyjna** [B][S24] | dev: klasa H100 [B][S24] | nie dotyczy | nie dotyczy | **ODPADA** (licencja) |
+| FLUX.2 [klein] 9B / FLUX.2 [dev] | 9 mld / 32 mld | nie | wielu [B][S24] | **niekomercyjna** [B][S24]. Rozróżnienie (N3): obrazy wynikowe wolno według źródeł używać komercyjnie (NIEPOTW. (P) [S40]), ale sam model wolno uruchamiać tylko niekomercyjnie. Praca nad serialem jest użytkiem komercyjnym modelu, więc potrzebna byłaby licencja komercyjna. | dev: klasa H100 [B][S24] | nie dotyczy | nie dotyczy | **ODPADA** (licencja) |
 | Qwen-Image-2.1 | 7 mld + enkoder 8 mld [B][S13] | nie | 10 (ComfyUI do 16) [B][S13][S20] | **Qwen Research License, tylko niekomercyjnie** [B][S13] | GGUF Q4 ok. 10 GB, NIEPOTW. | nie dotyczy | nie dotyczy | **ODPADA** lokalnie (licencja) |
 | MiniMax H3-Image | 33,1 mld (gęsty), NIEPOTW. | nie | 16, NIEPOTW. | licencja wyłącza UE, NIEPOTW. [S25] | duża | nie dotyczy | nie dotyczy | **ODPADA** (UE) |
 | HunyuanImage 3.0 Instruct | 80 mld / **13 mld aktywnych** | **tak** (64 ekspertów), NIEPOTW. [S26] | 3, NIEPOTW. | Tencent Hunyuan Community: wyłącza UE, NIEPOTW. [S26] | kilka kart 80 GB, NIEPOTW. | nie dotyczy | nie dotyczy | **ODPADA** (UE, rozmiar) |
@@ -216,6 +222,41 @@ Modele MoE z małą liczbą aktywnych parametrów (W5):
 
 ---
 
+### 2.6 Alternatywy API dla Seedream (W8, ECHO-254)
+
+Warunek wejścia do tabeli: usługa chmurowa z publicznym REST API, która w jednym wywołaniu przyjmuje **co najmniej 4 obrazy wzorcowe**.
+
+Założenia:
+- „2K 16:9” oznacza ok. 2560×1440, czyli 3,7 MP;
+- BFL zaokrągla w górę do pełnego megapiksela, więc liczy 4 MP (NIEPOTW. (P) [S4]);
+- cena zakłada 4 obrazy wzorcowe.
+
+| Usługa (model) | Limit referencji | Cena: obraz 2K 16:9 / referencja | Licencja komercyjna na obrazy | Host API / nagłówek klucza | Stała geometria pomieszczenia |
+|---|---|---|---|---|---|
+| **Seedream 5.5** (punkt odniesienia) | 10 [B][S2] | 0,035 / 0,008 USD [B][S1]; razem ok. 0,067 USD | jak w 2.1 (N6): NIEPOTW. | `ark.ap-southeast.bytepluses.com` / `Authorization: Bearer` | niepotwierdzone; brak mechanizmu w dokumentacji |
+| **Seedream 5.0 Flash** | 10 [B][S2] | 0,018 / 0 USD [B][S1] | jak Seedream 5.5 | jak wyżej | niepotwierdzone |
+| **Nano Banana 3** (Google, Gemini API) | 14, NIEPOTW. (P) [S8] | 0,0504 USD [B][S7] / wejście 1,50 USD za 1 mln tokenów [B][S7] (kwota za obraz: BRAK DANYCH) | Google nie przypisuje sobie własności wyników; warunki wymagają użytku „professional or business”, nie konsumenckiego. NIEPOTW. (P) [S41]. Pytanie o pkt 5(e) Google APIs Terms nie ma oficjalnej odpowiedzi (rząd 4). | `generativelanguage.googleapis.com` / `x-goog-api-key` (niepotw.) | niepotwierdzone |
+| **FLUX 3 Image Klein** (BFL API albo fal.ai) | 10 [B][S5] | 0,014 USD; opłaty za referencje w fal brak, NIEPOTW. (P) [S4][S42] | BFL Developer Terms: BFL nie rości sobie praw do wyników, użytek komercyjny dozwolony. BFL może używać wejść i wyników do trenowania (opt-out możliwy). NIEPOTW. (P) [S40] | `api.bfl.ai` / `x-key` NIEPOTW. (P) [S6]; fal: host BRAK DANYCH, nagłówek `Authorization: Key …` (niepotw.) | mechanizm: ramki położenia obiektów (bounding boxes) [B][S5]; skutek niepotwierdzony |
+| **FLUX 3 Image** (pełny, BFL API albo fal.ai) | 10, NIEPOTW. (P) [S42] | BFL: 2K 0,100 USD; fal: 0,048 USD za 1 MP, referencje bez dopłaty. NIEPOTW. (P) [S4][S42] | jak wyżej | jak wyżej | niepotwierdzone |
+| **FLUX.2 [max] / [pro]** (BFL API) | [max] 8 przez API, [pro] 8. NIEPOTW. (P) [S4] | [max]: 0,07 USD za 1. MP + 0,03 USD za kolejne MP, referencja 0,03 USD za MP. Razem ok. 0,16 + 4 × 0,03 = **0,28 USD**. [pro]: edycja od 0,045 USD/MP. NIEPOTW. (P) [S4] | jak wyżej | `api.bfl.ai` / `x-key` | niepotwierdzone |
+| **Qwen-Image-2.1 Pro/Turbo** (Alibaba Model Studio) | 10 (open model [B][S13]; dla API niepotw.) | BRAK DANYCH (qwen-image-2.0: 0,035 USD, NIEPOTW. (P) [S12]) | API: BRAK DANYCH (wagi: tylko niekomercyjnie [B][S13]) | `dashscope-intl.aliyuncs.com` / `Authorization: Bearer` (niepotw.) | mechanizm: lokalne edycje przez kółka, adnotacje i maski [B][S13]; skutek niepotwierdzony |
+| **MAI-Image-2.7** (Microsoft Foundry) | 5, NIEPOTW. (rząd 4–5) [S11] | ok. 0,035 USD za 1 MP, NIEPOTW. [S11]; 2K: BRAK DANYCH | BRAK DANYCH | Azure Foundry / `api-key` (niepotw.) | niepotwierdzone |
+| **Ideogram 4.6** | 5, NIEPOTW. (P) [S15] | 4.5 high z referencją: 0,22 USD; 4.6 przy 2K: BRAK DANYCH [S15] | BRAK DANYCH | `api.ideogram.ai` / `Api-Key` (niepotw.) | niepotwierdzone |
+| Replicate (zbiorczy) | zależnie od modelu | BRAK DANYCH (nie odczytano) | według modelu | `api.replicate.com` / `Authorization: Bearer` (niepotw.) | nie dotyczy |
+
+Poza tabelą, bo mają mniej niż 4 referencje albo brak danych o limicie:
+- Runway Gen-4 Image: 3 referencje, niepotw.;
+- Qwen-Image-Edit (Plus) w Model Studio: 3 referencje według węzła 2509/2511 [S20];
+- GPT Image 2.6: limit referencji BRAK DANYCH.
+
+Ocena stałej geometrii pomieszczenia: żaden dostawca nie dokumentuje jej wprost. Opisują tylko mechanizmy sterowania (ramki, maski), a nie to, czy wynik zachowa geometrię. Rozstrzyga dopiero próba.
+
+**Rekomendacje do porównania z Seedream 5.5 na tej samej klatce** (UJ8-01, te same 4 obrazy wzorcowe, 3 losowania):
+1. **Nano Banana 3, 2K**: najwyżej w rankingu (niepotw.) wśród usług z co najmniej 4 referencjami i znaną ceną. Do 14 referencji, ok. 0,05 USD za obraz plus wejście.
+2. **FLUX 3 Image Klein przez API** (BFL albo fal.ai): ok. 0,014 USD za obraz. To ten sam model co w teście lokalnym, więc próba przez API pokazuje też jakość wariantu na Twoim komputerze, zanim cokolwiek zainstalujesz.
+
+Obie wymagają nowego konta i klucza (`request_credential`) oraz Twojej zgody na kwotę. Trzy klatki na model kosztują razem poniżej 0,25 USD.
+
 ## Część 3. Przypisy techniczne
 
 1. **FLUX 3 Image Klein**: otwarty model obrazowy Black Forest Labs (5,6 mld parametrów, wersja „distilled” 16 kroków). ¹ᵃ Pliki dla ComfyUI w precyzjach bf16, int8 i NVFP4 [S5].
@@ -224,6 +265,12 @@ Modele MoE z małą liczbą aktywnych parametrów (W5):
 4. Cena wynajmu: NIEPOTW. (P) [S4b].
 5. Ranking Artificial Analysis to rząd 3–4, odczyt pośredni (host zablokowany). Wartości dla otwartych modeli pochodzą z odczytów z 6.11 do 10.12.2026 [S37].
 6. Seedream 5.0 Flash: cennik [S1], limit 10 referencji [S2].
+7. Model opisów FLUX 3 Image Klein („prompt upsampler”, `black-forest-labs/flux-3-image-klein-pup`, 9 mld parametrów, Apache 2.0). README [S5]:
+   - „Do not use either model without the prompt upsampler”;
+   - „An external vision-language model can also write the caption in place of the upsampler: give it the system prompts and pass its answer with `--no-pup`”;
+   - „When the upsampler and the model do not fit on the GPU together, run the upsampler on its own first”.
+
+   Instrukcja `i2i` zakłada, że model opisów widzi obrazy wzorcowe w kolejności ref_image_0, ref_image_1 i dalej [B][S5]. Claude może je obejrzeć.
 
 Słowniczek:
 - **VRAM**: pamięć karty graficznej.
@@ -274,6 +321,12 @@ Słowniczek:
 | S35 | https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/ | 1 | P |
 | S36 | muratordom.pl, money.pl (taryfa URE 2026: 495,16 zł/MWh netto) | 4 | NIEPOTW. |
 | S37 | https://artificialanalysis.ai/image/leaderboard/editing i /open-weights; orcarouter.ai (odczyty 6.11 i 14.11) | 3–4 | P / NIEPOTW. |
+
+| S38 | https://docs.byteplus.com/en/docs/legal/docs-service-specific-terms, https://docs.byteplus.com/en/docs/ModelArk/Specific_Terms_for_the_BytePlus_Video_Generation_Model_Services, https://docs.byteplus.com/en/docs/legal/tos_modelark_playground | 1 | P (strony JS, treść tylko ze streszczeń) |
+| S39 | https://raw.githubusercontent.com/Comfy-Org/ComfyUI/master/comfy_extras/nodes_flux.py | 1 | [B] |
+| S40 | https://bfl.ai/legal/non-commercial-license-terms, https://bfl.ai/legal/developer-terms-of-service, https://bfl.ai/legal/flux-api-service-terms, https://help.bfl.ai/articles/4375863104 | 1 | P |
+| S41 | https://aistudio.google.com/docs/terms (Gemini API Additional Terms) | 1 | P |
+| S42 | https://fal.ai/models/blackforestlabs/flux-3/klein/edit-image, https://fal.ai/flux | 1–2 | P |
 
 Hosty zablokowane w sieci sesji, więc dane tylko z odczytu pośredniego:
 - docs.bfl.ai, bfl.ai;
