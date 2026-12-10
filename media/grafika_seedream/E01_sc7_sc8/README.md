@@ -99,3 +99,19 @@ Tryb pilotażowy używa FIX z C/D, czyli działa bez sekcji F. Warunki:
 - `--model` 5.5 albo 5.0-flash.
 
 Wyniki: `wyniki/pilot/<klatka>_<model>_v1.png`. Istniejący plik daje odmowę z kodem 2, a zapis używa trybu `x`. Po zapisie skrypt liczy SHA i dopisuje wpis do rejestru. Bez `--pilot` nadal obowiązuje wymóg sekcji F. Generacji nie uruchamiano.
+
+---
+
+# Zlecenia Seedream wg sekcji G (KLATKI-sc7-sc8-SEEDREAM-G, ECHO-258), runda 1
+
+Nowe pliki obok starych (stary skrypt, `ZLECENIA_sc7_sc8.json` i `wyniki/pilot/` bez zmian):
+- `zlecenia_seedream_G.py`: dry-run wszystkich 32 wierszy G (domyślnie), `--zapisz`, `--pilot --tylko ID,ID,ID` (dry-run pilota z kosztem i obrazami żądań), `--generuj --pilot --fix-z G --limit-usd 0.30 --tylko …` (płatne).
+- `ZLECENIA_G_sc7_sc8.json`: komórki wierszy G dosłownie, tryb, blokada, konflikty, podstawienia, poprawki z `fragment_zrodla`, referencje z rolą, prompt, obrazy żądania z SHA.
+- `PROMPTY_PILOT_G.md`: pełne prompty 3 klatek pilota.
+- `test_zlecenia_G.sh`: testy bez sieci (`unshare -rn bash …`), w tym atrapa API i test nienadpisywania na kopii w katalogu tymczasowym.
+
+Tryb `od_nowa` (19 klatek G): bez obrazu GPT tej klatki. Opis kadru = prompt bloku briefu albo paczki poprawek 01 (plik:linia), z jawnymi podstawieniami (piksele usunięte, odległości słownie, „black flat shoes”, nazwy plików i niedołączone obrazy usunięte) i poprawkami z wiersza G (każda z dosłownym fragmentem źródła). Referencje tylko z wiersza G, każda z rolą (tożsamość postaci / wygląd miejsca / model obiektu).
+
+Blokady w kodzie (kod 2): UJ8-03, 8 klatek DU-3, UJ8-23 KONIEC, UJ9-10 (DU-2), 4 klatki „NIE”, klatki z konfliktem źródeł (UJ8-01, UJ9-04, UJ9-07) oraz bramka ECHO-259 (generacja czeka na komplet referencji; `ECHO_259_KOMPLET_REFERENCJI`). D6 zdjęte dla UJ9-04…-07. `--generuj` tylko z `--pilot`, tylko model 5.5, najwyżej 3 klatki, limit pilota 0,30 USD i łączny 7 USD; pilot wymaga referencji z odbiorem. Wyniki: `wyniki/pilot_g/<klatka>_5.5_v1.png` (zapis `xb`, SHA i wpis w rejestrze). Nagłówek stały `Authorization: Bearer proxy-injected`.
+
+Pilot: UJ8-02 START, UJ8-16 START, UJ9-16 START; 3 × 0,059 = 0,177 USD.
