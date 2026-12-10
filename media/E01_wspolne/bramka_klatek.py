@@ -48,19 +48,24 @@ ODBIORY = {
 # Rola (DT-BRAMKA-ROLA): klucz ODBIORY (ID, rola) musi zgadzac sie z rola w nazwie pliku; gdy wiersz STATUS sek. A
 # podaje role jawnie ("ID START" / "ID KONIEC"), musi zgadzac sie takze z nia. MANIFEST dostawcy NIE jest zrodlem
 # odbioru (lekcja GRAF-API-014).
+# BRAMKA-ROLA-SHA: ODMOWA, gdy sha256 wpisu wystepuje w ODBIORY takze dla innej roli tego ID albo plik ma sha256
+# rowny plikowi innej roli tego ID; nazwa z obiema rolami = brak roli; rola jawna w STATUS tylko z granica z lewej.
 ROLE = ('start', 'koniec')
 
 
 def rola_z_nazwy(plik):
-    """'start' / 'koniec' z nazwy pliku (`_start` / `_koniec`, bez wielkosci liter) albo None (brak lub obie)."""
-    r = {m.lower() for m in re.findall(r'_(start|koniec)(?=[_.\-]|$)', os.path.splitext(os.path.basename(plik))[0] + '.',
-                                         re.I)}
+    """'start' / 'koniec' z nazwy pliku (`_start` / `_koniec`, bez wielkosci liter) albo None (brak lub obie).
+    Obie role w nazwie w dowolnym zapisie (`_start_koniec`, `_start-koniec`, `startkoniec`, ...) = None (BRAMKA-ROLA-SHA)."""
+    stem = os.path.splitext(os.path.basename(plik))[0]
+    if 'start' in stem.lower() and 'koniec' in stem.lower():
+        return None
+    r = {m.lower() for m in re.findall(r'_(start|koniec)(?=[_.\-]|$)', stem + '.', re.I)}
     return r.pop() if len(r) == 1 else None
 
 
 def role_jawne_status(uid, wiersze):
     """Role podane jawnie po ID w wierszach STATUS sek. A ("UJ8-25 START")."""
-    rx = re.escape(uid) + r'(?![0-9])\s+(START|KONIEC)\b'
+    rx = r'(?<![\w-])' + re.escape(uid) + r'(?![0-9])\s+(START|KONIEC)\b'
     return {m.lower() for ln in wiersze for m in re.findall(rx, ln, re.I)}
 
 
@@ -91,11 +96,6 @@ def status_sek_a_wiersze():
     sek = t.split('## A.', 1)[1].split('\n## ', 1)[0] if '## A.' in t else ''
     return [ln for ln in sek.splitlines()
             if ln.startswith('|') and not ln.startswith('|---') and not ln.startswith('| Klatka')]
-
-
-def status_sek_a():
-    """Pierwsze komorki wierszy sekcji A STATUS."""
-    return [ln.strip().strip('|').split('|')[0] for ln in status_sek_a_wiersze()]
 
 
 def odbior(uid, rola):
@@ -132,6 +132,14 @@ def odbior(uid, rola):
         return False, f'{uid} {rola}: SHA pliku {s} != SHA w odbiorze {w["sha"]} ({w["zrodlo"]})'
     if s != w.get('sha256'):
         return False, f'{uid} {rola}: SHA pliku {s} != pelny SHA odbioru {w.get("sha256")}'
+    for inna in ROLE:   # BRAMKA-ROLA-SHA: jedna klatka nie moze byc odebrana dla dwoch rol tego samego ID
+        w2 = ODBIORY.get((uid, inna))
+        if inna == rola or not w2:
+            continue
+        if w2.get('sha256') == w.get('sha256'):
+            return False, f'{uid} {rola}: ten sam sha256 w ODBIORY takze dla roli {inna} ({w2["plik"]})'
+        if os.path.isfile(os.path.join(REPO, w2['plik'])) and sha256(w2['plik']) == s:
+            return False, f'{uid} {rola}: plik ma sha256 rowny plikowi roli {inna} ({w2["plik"]})'
     return True, w
 
 
