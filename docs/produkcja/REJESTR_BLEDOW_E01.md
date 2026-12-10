@@ -442,6 +442,14 @@ Wpisy z tematu GRAF-API-013-reguly-metoda-reka-kadr (polecenie orkiestratora 202
 
 **Dopis 2026-12-10 do B-185 (GRAF-API-013):** pomylona ręka. Ramię wychodzące z barku od strony kamery wzięto za prawą rękę, choć postać jest zwrócona w lewo-w głąb kadru i od strony kamery jest jej LEWA strona. Wystąpienie: UJ9-01 START r7 i v2 (blok 30; karta sc. 6 UJ9-01 i V-22 (C) „Marta's pen RIGHT hand”): twarz z profilu w lewo kadru, widać lewe ucho, ramię z barku od strony kamery (v2: ≈1293/687), łokieć ≈1267/763, dłoń z długopisem ≈1250/747, czyli długopis w LEWEJ ręce. Błąd oceniającego: EVAL P02-d w. 17 wpisał „długopis w PRAWEJ (`01_marta` ×2)” (fałszywe TRUE V-22 C), a FC_P02 w. 27 potwierdził BLOCK z innych powodów i ręki nie sprawdził (przeoczenie). Źródło: GRAF-API-009 FC (4fc22ab) §3a i §5 (N-b1 = duplikat B-185, bez nowego numeru). Rób: w prompcie podaj rękę anatomicznie i w układzie kadru (np. „pen in her RIGHT hand, the hand on the far side from the camera”), gdy postać jest zwrócona tyłem lub profilem w głąb. Nie rób: nie oceniaj ręki po stronie kadru ani po tym, która ręka jest lepiej widoczna. Sprawdź: (1) która strona twarzy jest bliżej kamery (które ucho widać); (2) z którego barku wychodzi ramię z rekwizytem (bark od strony kamery = ta sama strona co widoczne ucho); (3) powiększenie ×3 ramię–łokieć–dłoń z współrzędnymi barku, łokcia i dłoni w raporcie; (4) wynik w tabeli „ucho widoczne → strona bliższa kamerze → bark → ręka anatomiczna → karta”. Niezgodność z kartą = FAIL K-54/K-27; ciągu bark–łokieć–dłoń nie da się prześledzić = WAIT, nie TRUE. FC sprawdza rękę niezależnie, także gdy klatka ma BLOCK z innego powodu. Punkt kontrolny: K-54.
 
+## UZUPEŁNIENIE — PROCES-sc-WIDEO-PRZYG: przygotowanie wideo i montażu sceny (2026-12-10; 1)
+
+Wpis z ECHO-251 (polecenie właściciela 2026-12-10: „Dorób to, co brakuje. I opisz w ogólne zasady, żeby potem pamiętać, że przy następnych scenach ma być to zrobione od razu.”). Punkt kontrolny: sekcja 0 `CHECKLISTY_KONTROLI_E01.md` (BG-08). Istniejące wiersze bez zmian.
+
+| ID | Kategoria | Gdzie wystąpił | Co było błędem | Przyczyna | Zasada | Test / dowód | Źródło | Stan | Punkt |
+|---|---|---|---|---|---|---|---|---|---|
+| B-244 | PROCES: brak specyfikacji wideo i skryptu montażu przed etapem filmu | sc. 7–8 (45 klipów), wykryte przy inwentarzu przed etapem filmu (2026-12-10) | Nie było specyfikacji ruchu dla generatora wideo (spec JSON i skryptu, który ją buduje) dla 45 klipów ani skryptu składania sceny z dźwiękiem; brak wyszedł dopiero przy inwentarzu przed etapem filmu. | Przygotowanie sceny kończyło się na kartach ujęć, audio i klatkach; bramka gotowości (BG-01…BG-07) nie wymagała plików wideo i montażu, więc ich brak nie zatrzymywał paczki. | ECHO-251 (stała zasada dla każdej sceny): razem z kartami ujęć i audio, a przed przyjęciem paczki klatek, powstają w `media/E01_scNN/`: (1) `zbuduj_spec_scNN.py` i wygenerowany przez niego `spec_scNN_*.json` — opis ruchu dla każdego klipu z kart, z długościami zgodnymi z osią audio; (2) `montaz/zloz_scNN.sh` z trybem `--dry-run`; (3) README z kosztem generacji wideo wyliczonym do zgody właściciela. Skrypty nie wykonują płatnych wywołań bez jawnej flagi (`--generuj`) i zgody z kwotą. | BG-08: liczba wpisów w spec = liczba ujęć w karcie; suma długości = oś audio (tolerancja 1 klatka); `--dry-run` skryptu montażu kończy się kodem 0; bez flagi `--generuj` skrypty nie wysyłają żądań; README z kwotą istnieje. Brak dowodu = NIE, paczka klatek sceny nie jest przyjmowana. | ECHO-251 (`autobot/DECYZJE.md`); zlecenie PROCES-sc-WIDEO-PRZYG (`autobot/zlecenia/PROCES-sc-WIDEO-PRZYG.md`) | zasada obowiązuje od 2026-12-10; uzupełnienie sc. 7–8: WIDEO-sc7-sc8-PRZYG-01 (w toku); BG-08 dla sc. 7–8 niezaznaczony | BG-08 (sekcja 0) |
+
 ## Podsumowanie
 
 ### Liczba pozycji wg kategorii
@@ -479,6 +487,8 @@ Wpisy z tematu GRAF-API-013-reguly-metoda-reka-kadr (polecenie orkiestratora 202
 | **Razem po dopisie 2026-12-10 (B-239…B-242)** | **242** |
 | UZUPEŁNIENIE GRAF-API-013: metoda z paczki (2026-12-10) | 1 |
 | **Razem po dopisie 2026-12-10 (2) (B-243)** | **243** |
+| UZUPEŁNIENIE PROCES-sc-WIDEO-PRZYG: przygotowanie wideo i montażu (2026-12-10) | 1 |
+| **Razem po dopisie 2026-12-10 (3) (B-244)** | **244** |
 
 ### Top 10 najczęstszych lub najdroższych typów błędów
 

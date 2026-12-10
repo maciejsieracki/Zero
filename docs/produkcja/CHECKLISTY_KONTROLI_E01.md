@@ -25,6 +25,7 @@ Obowiązuje przed KAŻDĄ sceną/paczką, zanim powstanie pierwszy obraz, wideo 
 | BG-05 | (e) Macierz zależności bloków jest spójna: każdy blok dziedziczy statusy bloków, które dołącza (blok zależny od wstrzymanego = wstrzymany). | Macierz „blok → dołączane bloki → status” w briefie; sprawdzenie, że żaden blok „gotowy” nie zależy od bloku niegotowego (wynik kontroli wpisany w ocenie Evaluatora bramki). | B-238 | ☐ TAK ☐ NIE |
 | BG-06 | (f) Bramka ma niezależną ocenę Evaluatora i Final Control przed przekazaniem instrukcji na zewnątrz lub przed własnym generowaniem; wynik zapisany w rejestrze. | Pliki oceny Evaluatora i FC bramki w repo (werdykt PASS), z commitem wcześniejszym niż pierwszy prompt/obraz paczki (`git log` obu plików). | B-238 | ☐ TAK ☐ NIE |
 | BG-07 | (g) Lekcje z poprzedniej sceny: błędy z ocen i FC poprzedniej paczki są wpisane do rejestru błędów i do checklist, a nowe wytyczne pokazują, jak każdy z nich uwzględniono. | Tabela „błąd poprzedniej paczki (B-nnn / plik FC) → zapis w nowym briefie lub prompcie (blok/linia)” w briefie sceny; każdy błąd z plików `OCENA_*`/`FC_*` poprzedniej paczki ma wiersz i numer B-nnn w `REJESTR_BLEDOW_E01.md`. | B-238 | ☐ TAK ☐ NIE |
+| BG-08 | (h) Przygotowanie wideo i montażu sceny (ECHO-251): w `media/E01_scNN/` istnieją (1) `zbuduj_spec_scNN.py` i wygenerowany przez niego `spec_scNN_*.json` z jednym wpisem na każde ujęcie z kart i sumą długości równą osi audio (tolerancja 1 klatka); (2) `montaz/zloz_scNN.sh` z trybem `--dry-run`; (3) README z kosztem generacji wideo do zgody właściciela. Kiedy: razem z kartami i audio, przed przyjęciem paczki klatek sceny. | (1) Liczba wpisów w spec = liczba ujęć w karcie (wynik zliczenia obu stron) oraz suma długości wpisów wobec długości osi audio (różnica ≤ 1 klatka); (2) wynik `bash montaz/zloz_scNN.sh --dry-run` z kodem wyjścia 0; (3) dowód, że skrypty nie wysyłają żądań bez flagi `--generuj` (wynik uruchomienia bez flagi lub wskazanie warunku w kodzie); (4) ścieżka README z kwotą. Brak któregokolwiek pliku lub dowodu = NIE. | B-244 | ☐ TAK ☐ NIE |
 
 ## 1. Klatki startowe, końcowe i referencyjne (przed jakimkolwiek wideo)
 
@@ -574,6 +575,7 @@ Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (trzecia kolumna = 
 | B-227 (dopis 2026-12-10, GRAF-API-013) | ZERO sc. 7–8: WIDEO-kamera i kadrowanie: kadr zbliżony lub przycięty pod próg ust | K-53 |
 | B-185 (dopis 2026-12-10, GRAF-API-013) | PROCES-013: ZDJĘCIA: pomylona ręka (ramię od strony kamery) | K-54, K-27 |
 | B-243 | GRAF-API-013 (2026-12-10): PROCES: metoda poprawki inna niż zapisana w paczce | K-55 |
+| B-244 | PROCES-sc-WIDEO-PRZYG (2026-12-10): PROCES: brak specyfikacji wideo i skryptu montażu przed etapem filmu | sekcja 0: BG-08 |
 
 ## Dla nowego agenta — 10 najczęstszych błędów E01
 
