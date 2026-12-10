@@ -1,10 +1,10 @@
 # EVAL REF P3 (Lab K4), runda 1
 
-Oceniane pliki: `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K4_v1/v2/v3.jpg` z raportu 24cad66. Każdy wariant obejrzany w całości, v3 także w wycinku.
+Pliki `M09_UW_LABORATORIUM_TABLICA_K4_v1/v2/v3.jpg` (raport 24cad66), obejrzane w całości, v3 także w wycinku.
 
 ## Integralność
 - SHA-256 trzech plików zgadza się z meta (7ab2535…, 81bfd19…, 7bc14ee…).
-- Wejścia to wyłącznie `M09_…_glowny` (ad7fd96…) i `M09_…_widok_S` (d99f0b5…). SHA zgadzają się z plikami. Oba obrazy są przyjęte w inwentarzu §2 (widok_S tylko jako wzór drzwi).
+- Wejścia: tylko `glowny` (ad7fd96…) i `widok_S` (d99f0b5…), SHA zgodne, oba przyjęte (inwentarz §2; widok_S tylko drzwi).
 
 ## Cechy ze źródeł
 Źródła: KP2 w. 158–177, DEC w. 1224–1231, BR w. 83, 85, 121–124, ST w. 309, 314–315.
@@ -23,21 +23,18 @@ Oceniane pliki: `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K4_v1/v2/v
 | 10 | Noc, ciepłe lampki, bez świetlówek, wyblakła ciepło-neutralna paleta | TAK | TAK | TAK |
 | 11 | Spójność z glowny (materiały, meble, styl) | TAK | TAK | TAK |
 
-Uwaga do cechy 8: we wszystkich wariantach krzesła stoją siedziskami do kamery, ale przy samej ścianie S, na prawo od drzwi. To jest tło, a nie środek kadru. Nie ma też wolnej podłogi między krzesłami a drzwiami, którą zakłada KP2 w. 166.
+Cecha 8: we wszystkich wariantach krzesła stoją przy ścianie S, na prawo od drzwi, a nie na pierwszym planie; brak wolnej podłogi do drzwi (KP2 w. 166).
 
 ## Artefakty
-- Tekst: brak. Kartki i tablica w v1 są puste.
-- Postacie i zwierzęta: brak.
-- Styl anime z cieniowaniem cel jest zgodny z glowny we wszystkich wariantach.
-- v1: druga tablica jest błędem kanonu, bo tablica jest tylko na ścianie N (KP2 w. 159), więc v1 odpada.
-- v1 i v2: zbędny blat na ścianie E.
-- v3: drobny pionowy pręt przy ścianie między stolikiem a drzwiami.
+- Tekstu, postaci i zwierząt brak; styl anime zgodny z glowny.
+- v1: druga tablica łamie kanon (KP2 w. 159).
+- v1, v2: zbędny blat na ścianie E. v3: drobny pręt przy ścianie za stolikiem.
 
 ## Werdykt P3: **PASS-WITH-NOTES**, najlepszy wariant: **v3** (TYMCZASOWA, ECHO-261)
 
-v3 jako jedyny ma poprawną architekturę: ściana S bez tablicy, drzwi po lewej, okna, stolik i blat bez dodatkowych obiektów. Zgadza się też z przyjętym UJ8-14 (G-08), w którym drzwi są po lewej, stolik przy oknach, a blat po prawej.
+Tylko v3 ma poprawną architekturę bez dodatkowych mebli; zgadza się z UJ8-14 (G-08): drzwi po lewej, stolik przy oknach, blat po prawej.
 
 Noty:
-1. Położenia krzeseł nie brać z v3. Obowiązują liczby z KP2 w. 166 i ST w. 309: krzesła 1,5 m od tablicy, czyli na pierwszym planie, środki siedzisk ok. 0,5 m od siebie, krzesło Very wprost na północ od drzwi. Glowny ma ten sam problem (BR w. 122).
-2. W v3 przy użyciu wycinkowym usunąć maską szary pręt przy ścianie za stolikiem albo go zignorować.
-3. v1 jest odrzucony, bo ma drugą tablicę. v2 może służyć jako zapasowy, ale bez lewego blatu.
+1. Położenia krzeseł nie brać z v3; obowiązują KP2 w. 166 i ST w. 309 (1,5 m od tablicy, 0,5 m między siedziskami, krzesło Very na północ od drzwi), jak przy glowny (BR w. 122).
+2. Pręt w v3 pominąć lub usunąć maską.
+3. v1 odrzucony; v2 tylko zapasowy (zbędny blat).
