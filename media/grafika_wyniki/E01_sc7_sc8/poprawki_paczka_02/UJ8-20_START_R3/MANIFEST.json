@@ -1,0 +1,59 @@
+{
+  "shot": "UJ8-20 START",
+  "version": "v3",
+  "status": "AutoBot EVAL PASS; separate AutoBot FC PASS; independent Wideo receipt pending",
+  "preceding_reviewed_version": "v2 / 2",
+  "literal_call": {
+    "tool": "image_gen.imagegen",
+    "prompt": "UJ8-20 START / new donor for the masked head correction. Image 1 is the fixed crop from the original shot. Image 2 shows the approved direction of Marek's head and gaze. Return the crop from image 1 with the same framing and painted anime style. Edit only Marek's head and the adjoining neck. He reads the three sheets in his hand. Turn his nose and both pupils toward the sheets at frame right and down. Keep his closed mouth, adult facial identity, brown hair and calm expression. Keep the shirt collar, shoulders, hand, papers, shelf and kitchen in their exact existing positions. Full crop, no labels.\nNegative prompt: front-facing gaze, eye contact with camera, open mouth, grin, changed identity, new objects, warped shelves, moved papers, changed camera, photorealistic texture, halo, visible seam, watermark, text.",
+    "references_in_order": [
+      "TARGET-CROP.png",
+      "DONOR-CROP-RAW.png"
+    ],
+    "transparent_background": false,
+    "seed": "not exposed"
+  },
+  "processing": {
+    "pillow": "13.0.0",
+    "donor_native_size": [
+      1672,
+      941
+    ],
+    "donor_transform": "Lanczos, resize to 384x216 and place at native crop [1056,294,1440,510)",
+    "alpha": "multiply original MASK by GaussianBlur(original MASK, radius=1), Pillow ImageChops.multiply",
+    "base_size": [
+      1672,
+      941
+    ],
+    "change_count": 8668,
+    "change_bbox_xyxy_exclusive": [
+      1215,
+      339,
+      1318,
+      451
+    ],
+    "changed_pixels_outside_mask": 0,
+    "export": "single full-frame RGB Lanczos resize to 1920x1080, no crop or padding",
+    "export_scale": [
+      1.1483253588516746,
+      1.1477151965993624
+    ]
+  },
+  "source_version": "v2 historical original donor used as a visual reference. New generation, prompt, negative and processing recorded here belong to v3.",
+  "sha256_files": {
+    "DONOR-CROP-RAW.png": "5cd0ea7601c6eb51f6d5ac4fdcca17db6abd096e506d62827aa5a66a77e955c7",
+    "DONOR_IMAGEGEN_NATIVE.png": "1814dfd7f2756cd973e54554a37f257db6bd8f6cd6a3b8f7589e36b319137054",
+    "E01_SC07_UJ8-20_start_v3.png": "7d3b8421760fc8d9f55ac47fd94fe9f62cbc59d77ff794311f14add132904af8",
+    "E01_SC07_UJ8-20_start_v3_native.png": "b51c8a7ec28880103ea366e859088bb861331ccdcdd2fdb6e07039100fe41754",
+    "EFFECTIVE_ALPHA.png": "507092eaac10dcce24ce97b8a1c371f8f77dfaa36f7955490b7d1edfeda9b5f0",
+    "MASK.png": "50f42a56c63bd746b87e37608510ab1325be5acbdabceaad8daf582f84e9131e",
+    "PROMPT.txt": "794b2c4f1d87353935d98e7547527a7688429dfe7982ff2ec6cdcdc7309000c7",
+    "TARGET-CROP.png": "c9872269b31b9a6059c628c1a935586c214477b43b550646f76723ade1783a1b",
+    "base.png": "bf0cdd7aca6b95a9fb298abdc9222e2a1bfd7fdd63dbc3aa75b2d415e1f24579",
+    "compose_v3.py": "3044befd8c5adaa503608ebbc76464e31706e0cb694d3979ae805ea86c3286bf"
+  },
+  "review_reports": {
+    "EVAL.md": "4d263879066dcaf25e19475451ed227be894fc7307130dd2ffce29b8cd180ad1",
+    "FC.md": "a748f74851af8545cc69d795e3f2c4d28072b0758e10d6f9557e354396eb24ef"
+  }
+}
