@@ -67,3 +67,42 @@ Maska kończy się na linii powieki zamiast obejmować cały ślad starej tęcz�
 
 - **UJ9-15 START v2: obraz CLEAR** — wszystkie punkty T lub n/d z powodem; zarzut B-236 usunięty, skala ×1,148. Status końcowy zależy od kompletności paczki (pkt 4).
 - **UJ9-17 START v2: BLOCK** — V-03/V-62 FALSE (B-234/B-190): resztki obrysu starej tęczówki na dolnej granicy maski w obu oczach. Ocena: przebieg kolejny tej klatki (licznik kontynuowany przez orkiestratora).
+
+## 4. Paczka (K-52) — czytane PO zapisaniu werdyktu obrazowego
+
+| Element | UJ9-15 | UJ9-17 |
+|---|---|---|
+| plik natywny | jest (1672×941) | jest |
+| maski/łaty | n/d („no masks or patches”) | jest maska (SHA ✔) |
+| prompt i negatyw dosłownie | jest (`_produkcja.md`) | **BRAK** (brak `_produkcja.md`; raport tylko opisuje zmianę) |
+| parametry | jest (imagegen, 1 wywołanie, referencje z SHA; seed niepodany przez narzędzie — zaznaczone) | **BRAK** (narzędzie, wywołanie, wejścia edycji) |
+| skala | jest w raporcie (×1,14833 / ×1,14772); manifest JSON bez pola skali | w raporcie „około ×1,148”; manifest bez skali |
+| SHA-256 | jest | jest |
+
+Raport UJ9-15 tłumaczy identyczny kadr z v1: stara klatka była wejściem „tylko do kompozycji”, nowa generacja natywna. Zgadza się to z moim pomiarem (natywny nie jest prostym powiększeniem: 0,947). Raporty nie zmieniają werdyktów obrazowych. „PASS” wykonawcy dla UJ9-17 nie odnosi się do resztek obrysu na granicy maski.
+
+## 5. Werdykty końcowe
+
+| Klatka | Werdykt | Powód |
+|---|---|---|
+| **UJ9-15 START v2** | **CLEAR** | Checklista T/n/d; B-236 usunięty; ×1,148 z natywnym; paczka kompletna. Uwaga formalna bez numeru rejestru: manifest JSON nie ma pola skali (skala jest w raporcie). |
+| **UJ9-17 START v2** | **BLOCK** + WAIT procesowy | V-03/V-62 FALSE (B-234/B-190): resztki dolnego obrysu starej tęczówki tuż za dolną granicą maski w obu oczach. Do tego K-52: brak promptu/negatywu i parametrów edycji. |
+
+## 6. Minimalny FIX
+
+```text
+FIX dla E01_SC08_UJ9-15_start_v2.png: brak zmian w obrazie. Formalnie dopisz do MANIFEST_UJ9-15.json pole "export_scale": [1.14833, 1.14772] i "crop": [0,0,1672,941].
+```
+
+```text
+FIX dla E01_SC08_UJ9-17_start_v2.png: zmień TYLKO poniższe, a wszystko inne zostaw identyczne (kadr, kamera, twarz, włosy, tło, siatka 1672×941, eksport ×1,148 Lanczos):
+1. Lewe oko (kadr-lewo): poszerz maskę o 2–3 px w dół pod dolną krawędzią szpary, natywnie x 1017–1030, y 431–435 (eksport ≈1168–1183 × 495–500). Zamaluj ciemny odcinek po starej tęczówce (L 40–93) kolorem i jasnością sąsiedniej linii dolnej powieki (L ok. 150–180), linia ciągła jak dalej w prawo.
+2. Prawe oko (kadr-prawo): to samo, natywnie x 1125–1133, y 425–428 (eksport ≈1292–1301 × 488–492); linia powieki jak w x 1117–1125 (L ok. 130–150).
+Nie: nie ruszaj tęczówek, białek, rzęs ani powiek poza tymi pasami; 0 zmian poza nową maską.
+Wejścia: UJ9-15_start_v2_native.png (baza, SHA b50929eb…) + obecny UJ9-17_start_v2_native.png + nowa maska.
+Paczka: dołącz E01_SC08_UJ9-17_start_v2_produkcja.md z narzędziem, wywołaniem, promptem i negatywem dosłownie, SHA nowej maski i wyniku; pole skali w manifeście.
+```
+
+Licznik przebiegów UJ9-17 prowadzi orkiestrator (bez zerowania). UJ9-17 dziedziczy z bloku 43, a UJ9-15 v2 jest CLEAR, więc poprawka dotyczy tylko oczu.
+
+DEPLOY/PUSH: NIE WYKONANO. Bez commita, bez płatnego API.
