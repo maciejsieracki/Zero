@@ -13,3 +13,6 @@ ROLE: Operator → Evaluator → FC (osobni subagenci). Limit 1 + 5.
 REGUŁY PRZECIW SAMOOSZUKIWANIU: zmiana tylko brzmienia miary, bez zmiany innych progów ani skutków (BLOCK przy mowie, „zamknięte i nieruchome” bez mowy zostają); ślad „było → jest” przy każdej zmianie; grep całych plików, nie tylko znanych miejsc.
 RUNDA: 1 z 6
 DEPLOY/PUSH: NIE WYKONANO
+
+## Ślad licznika
+Runda 1: FC ODRZUCONA (FC.md). Runda 2: EVAL PASS (EVAL_r2.md), FC PRZYJĘTA (FC_r2.md). Końcowy stan licznika: 2 z 6.
