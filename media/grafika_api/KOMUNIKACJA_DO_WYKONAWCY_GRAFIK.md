@@ -47,3 +47,6 @@ W wielu dostawach brakuje: masek, promptu z negatywem, parametrów (model, seed,
 
 ### 6. Liczniki
 Liczą się tylko przebiegi ocenione. Nazwy R4, R5 czy run5 w twoich plikach to próby wewnętrzne. Aktualny przebieg każdej klatki jest w STATUS. Limit wynosi 5.
+
+## 2026-12-10 19:50: lista FIX dla Seedream gotowa (GRAF-API-016, CLEAR r5)
+Obowiązuje sekcja G w `STATUS_WERYFIKACJI_2026-12-10.md` (z akapitem „Wartości ostateczne po r4/r5”). Wykonawca GPT nie dostaje z niej zleceń (ECHO-252).
