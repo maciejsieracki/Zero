@@ -1,0 +1,10 @@
+{
+  "shot": "UJ8-25",
+  "phase": "START",
+  "status": "do ponownej weryfikacji Wideo",
+  "image": "E01_SC07_UJ8-25_start_v2.png",
+  "sha256": "18ef01cd62324d4ea55da805c46d82853e8fc37f721f636f0f463345073e3149",
+  "native": "E01_SC07_UJ8-25_start_v2_native.png",
+  "native_sha256": "9a7b5c1cd7b487651e1399f715509fb845e56cc8e1d77bd5f50ad0a21a2670ec",
+  "report": "E01_SC07_UJ8-25_start_v2.md"
+}
