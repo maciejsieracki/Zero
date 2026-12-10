@@ -15,6 +15,9 @@
 
 ---
 
+## Układ współrzędnych (ważne)
+Wszystkie współrzędne x/y w tym pliku i w blokach FIX plików FC dotyczą **eksportu HD 1920×1080**, chyba że wprost napisano „natywne”. Przy pracy na pliku natywnym 1672×941 przelicz: x_nat = x_HD × 1672/1920 (≈0,8708), y_nat = y_HD × 941/1080 (≈0,8713).
+
 ## A. Przyjęte, gotowe
 | Klatka | Wersja | Źródło |
 |---|---|---|
@@ -37,6 +40,8 @@
   1. Blat x 872–1705, y 610–700, także wokół podstawy lampy, kabla i kartek oraz pas pod listwą przyścienną: jeden ciągły jasny ciepłoszary blat jak w M09, z ciepłą plamą światła wokół podstawy lampy. Bez niebieskoszarego odcienia, bez pomarańczowych wysp starego blatu, bez krawędzi maski.
   2. Styk listwy i blatu x 1565–1610, y 668–680: prosta, czysta krawędź. Ten obszar musi być w masce (dziś 169 px zmian poza maskami).
   3. Ściana x 1440–1560, y 485–510 i szew przy x≈1442: wygładzić do otaczającego gradientu.
+  - **Te same obszary w natywnym `start_v3_native` (1672×941):** blat x≈759–1485, y≈531–610; styk listwy i blatu x≈1363–1402, y≈582–592; ściana x≈1254–1358, y≈423–444, szew x≈1256. Przeliczenie sprawdzone przez sesję graficzną (zgłoszenie: EVAL_PORZADKI_sc7_sc8_05_r4, 3aefdca).
+  - **Status:** UJ8-12 jest wstrzymana przez orkiestratora do poprawy paczki 01 (PORZADKI-05 r5).
 - **Nie ruszać:** Very, lampy, kartek, drzwi, tablicy, kadru. Nie skalować ponownie bazy.
 - **Wejście:** `E01_SC07_UJ8-12_start_v3_native.png` + `M09_UW_LABORATORIUM_TABLICA_glowny.jpg`.
 - **Paczka:** maski każdego zmienionego obszaru (łącznie względem P01), parametry liczbowe albo skrypt, SHA-256.
