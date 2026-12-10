@@ -50,3 +50,8 @@ Klatka bez kompletnej paczki (DECYZJE 695da97: plik natywny, maski i łaty, prom
 - Werdykt przyjęcia (CLEAR po FC) oznacza, że produkcja może opublikować klatkę. Publikację w osobnym katalogu wersji, wpis do rejestru i odczyt zwrotny SHA robi strona produkcji. Odbiór Wideo to osobny wpis i osobny werdykt.
 - Zegar: heartbeat co 15 minut (przegląd Git obu gałęzi według sekcji „Uzgodnienie kolejek” w OBIEG).
 - **Współrzędne:** domyślnie HD 1920×1080. Jeśli FIX wskazuje jako wejście plik natywny (np. 1672×941), FC podaje współrzędne w obu układach: HD i natywnym (x × 1672/1920, y × 941/1080). Źródło: zgłoszenie EVAL_PORZADKI_sc7_sc8_05_r4 (3aefdca).
+
+## 8. Podział ról (polecenie właściciela 2026-12-10: „Rozdzielaj weryfikacje do subagentów. Ty nie robisz nic sam.”)
+- Sesja graficzna tylko orkiestruje: zapisuje zlecenia, uruchamia subagentów, robi commit i push, aktualizuje STATUS i KOMUNIKACJA, wysyła hashe.
+- Każde sprawdzenie zdjęć zlecam subagentom, w tym kontrolę integralności PNG, SHA i różnic pikseli. Dotyczy to też szybkich kontroli przy zgłoszeniach orkiestratora. Wykonują je Evaluator, a potem osobny FC.
+- Heartbeat wykrywa nowe commity bez zlecenia, czyli robi tylko listę. Każdy wykryty obraz przekazuje do weryfikacji subagentom.
