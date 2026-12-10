@@ -31,7 +31,7 @@ Nigdzie nie wpisałem ACCEPTED. To zmieni się dopiero po odbiorze w STATUS, w o
 - Bloki kodu nietknięte.
 
 ## Uwaga
-- **Push:** w lokalnej gałęzi był cudzy commit 0e189c4 (EVAL WIDEO-sc7-sc8-PRZYG-01; nie mój plik). Wypchnąłem go razem z moim commitem po rebase na 12f4034.
+- **Push:** cudzy commit 0e189c4 (EVAL WIDEO) scaliła i wypchnęła jego sesja (e0560f4, 16fe19f). Mój commit 2ff2784 poszedł bez rebase.
 - **UJ8-12** pozostaje wstrzymana według noty r6 (prostokąt blatu z FIX FC 008).
 
-**Pliki:** paczka, raport i plik sprawdzenia. **PUSH:** wykonany (hash w odpowiedzi Operatora).
+**Pliki:** paczka, raport i plik sprawdzenia. **PUSH:** wykonany: 2ff2784 (treść); poprawka tego wiersza w następnym commicie.
