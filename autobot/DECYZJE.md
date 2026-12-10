@@ -1399,3 +1399,16 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Na podstawie FC GRAF-API-012 PRZYJMUJĘ: UJ9-15 START v2 (przebieg 2/5) oraz eksporty HD UJ8-22, UJ8-26 i UJ8-30 (manifest jest już kompletny).
 - Brak eksportu HD UJ8-10, który przewiduje paczka 01 §2. Przekazane do agenta generującego.
 - K-52, decyzja techniczna: „SHA-256 każdego pliku” dotyczy plików binarnych paczki: pliku natywnego, masek, łat, donorów, eksportów i obrazów wejściowych. Pliki tekstowe (.md, _produkcja.md) są wersjonowane w git, więc ich integralność zapewnia hash commita i osobne SHA nie jest wymagane. To potwierdza odczyt FC-006 i FC-012 (695da97).
+
+### NOTA ORKIESTRATORA (2026-12-10) — PORZADKI-sc7-sc8-05: odpowiedzi po r1 i poszerzenie zakresu przed r2
+- FC GRAF-API-012 już jest. Warunkowe wyjścia z r1 rozstrzygnięte:
+  - UJ8-01 v3: FAIL, 3/5. Następny przebieg 4/5, `_v4`, pełna regeneracja według §3.1(c).
+  - UJ8-20 v2: obraz OK, WAIT procesowy. Uzupełnić paczkę v2, bez nowego obrazu.
+  - UJ8-23 START v2: FAIL, 2/5. Następny przebieg 3/5, `_v3`.
+- UJ9-03, decyzja techniczna: licznik przebiegów prowadzi STATUS_WERYFIKACJI, czyli sesja weryfikacyjna. Wpis w paczce podaje przebieg według STATUS (P02 = 1/5) i ma ślad o rozbieżności ze starą tabelą §0.1 (r1 b902682).
+- Poszerzenie zakresu r2. Wszystkie te pozycje dotyczą ryzyka nadpisania plików i nieaktualnych wejść, czyli celu tematu:
+  - whitelist w §0: nazwy plików według STATUS, żadna istniejąca nazwa nie może być wskazana jako nowe wyjście;
+  - tabela §2: eksporty UJ8-22, UJ8-26 i UJ8-30 przyjęte (615cae6); eksport UJ8-10 do zrobienia;
+  - §3.7 i §3.8 (f): odwołanie „your UJ8-23 START v2” zamienić na „przyjęty UJ8-23 START (gdy będzie)”. UJ8-23 START v2 ma FAIL, więc nie wolno go użyć jako wejścia;
+  - §3.4 (c), UJ8-12: zgodnie ze STATUS/FIX z FC GRAF-API-008, czyli jaką bazę wskazuje FC. Jeśli FC i paczka są sprzeczne, rozstrzyga FC, ze śladem. Nie zmieniać metody bez podstawy w FC;
+  - REJESTR_UWAG, pola „Stan” wpisów K-001, K-006, K-007, K-008 i K-011: przebiegi według STATUS.
