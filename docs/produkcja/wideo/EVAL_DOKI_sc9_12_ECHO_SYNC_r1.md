@@ -17,15 +17,15 @@ Arkusz nie upraszcza ODCZYTU ani warunków do innej treści.
 
 ## 2. Zakres diffu
 
-Zmiany obejmują tylko wiersze 6 pytań w tabeli, ich nagłówki i akapity „Rozstrzygnięcie”, l. 3 i sek. 6. Każda zmiana ma ślad „było …”. Q47+ nie są zmienione. Treść pytań i wariantów jest bez zmian. Wyjątek to Q43 C: „(stan obecny)” zastąpiono opisem „stan sprzed ECHO-228 …” ze śladem. To dopuszczalne, bo stara etykieta byłaby fałszywa, a zmiana powtarza przyjęty wzór Q45 C (ECHO-230).
+Zmienione tylko: 6 pytań (wiersz, nagłówek, „Rozstrzygnięcie”), l. 3, sek. 6; każda zmiana ze śladem „było …”. Q47+ i treść wariantów bez zmian. Q43 C: „(stan obecny)” → „stan sprzed ECHO-228 …” ze śladem — dopuszczalne (stara etykieta byłaby fałszywa; wzór Q45 C).
 
 ## 3. l. 3 i l. 5
 
-l. 3 jest prawdziwa. Drobna niezręczność: „Stan … po ECHO-221” obok naniesionego ECHO-231. l. 5 podaje tylko otwarte pytania: Q47, Q48 i Q51.
+l. 3 prawdziwa (niezręczne: „po ECHO-221” obok ECHO-231). l. 5: tylko otwarte Q47, Q48, Q51.
 
 ## 4. „w BLOKADZIE Q43” (Q50, Q69, koszty l. 362, 725, 995)
 
-Zapis jest nieaktualny, ale nie blokuje GOAL. Zlecenie zabrania zmiany innych Q. W praktyce klatki gabinetu i tak czekają na akceptację BV1–BV4, więc czytelnik nie podejmie przez to błędnej decyzji. Wystarczy osobny mały temat kosmetyczny.
+Nieaktualne, ale nie blokuje GOAL (zakaz zmiany innych Q); klatki gabinetu i tak czekają na akceptację BV1–BV4, więc nie prowadzi do błędnej decyzji. Wystarczy osobny temat kosmetyczny.
 
 ## 5. Kontrole
 
@@ -34,11 +34,10 @@ Zapis jest nieaktualny, ale nie blokuje GOAL. Zlecenie zabrania zmiany innych Q.
 
 ## 6. GOAL w raporcie
 
-Raport podaje GOAL w skrócie i pomija klauzulę o l. 3 i l. 5. Treść raportu tę klauzulę realizuje, więc sens nie jest zmieniony. Uwaga formalna: GOAL należy przepisywać ze zlecenia w całości.
+Skrócony (bez klauzuli o l. 3 i l. 5), ale treść raportu ją realizuje; sens niezmieniony. Formalnie GOAL przepisuje się w całości.
 
 ## Uwagi (nieblokujące)
 
-- N1: Q39 „do przepisania w karcie…” i Q38 „następny krok: obraz wzorcowy…” są przepisane wiernie z ECHO, ale dziennik pokazuje dalszy postęp: KARTY-sc8-D6B przyjęte przez FC (l. 999) i klatki D2 odblokowane (l. 1275). Te kroki warto opisać w temacie kosmetycznym razem z „BLOKADZIE Q43”.
-- N2: Q44 „do przepisania” odpowiada ECHO-229 „przepisane”, czytanemu jako polecenie. To akceptowalne.
-- N3: Nagłówek sek. 2 „Pytania — BLOKADY” zawiera teraz same rozstrzygnięte pytania. Tak samo było przy Q45, więc do tego samego tematu kosmetycznego.
-- N4: GOAL w raporcie skrócony (pkt 6).
+- N1: Q39 „do przepisania…” i Q38 „następny krok…” wiernie z ECHO, ale dziennik ma dalszy postęp (KARTY-sc8-D6B przyjęte, l. 999; klatki D2 odblokowane, l. 1275) — do tematu kosmetycznego.
+- N2: nagłówek sek. 2 „Pytania — BLOKADY” zawiera już same rozstrzygnięte (jak przy Q45) — do tego samego tematu.
+- N3: GOAL w raporcie skrócony (pkt 6).
