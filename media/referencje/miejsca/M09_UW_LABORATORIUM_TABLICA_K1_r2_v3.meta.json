@@ -1,0 +1,67 @@
+{
+  "id": "M09_UW_LABORATORIUM_TABLICA_K1_r2_v3",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "501b1d1d3fce2aa55fe034fc7007fb2b39aebc622f4e260ac4e005334f3c43a4",
+  "prompt_chars": 2471,
+  "reference_ids": [
+    "M09_UW_LABORATORIUM_TABLICA_glowny"
+  ],
+  "references": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    }
+  ],
+  "spec_hash": "536f3b473a6de95af56574d8a89ad26ac97f6c6cc58673f56e09c763c4102f79",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M09_UW_LABORATORIUM_TABLICA_K1_r2_v3.jpg",
+  "bytes": 323837,
+  "sha256": "5cd62761cd24ab4ef2e9d850acd2af132d19de0ae26b851ed9c994e8b0ae821b",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 21.274,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-10T20:45:49Z",
+  "temat": "REF-sc7-sc8-GENERACJA r2",
+  "pozycja": "P1 Lab K1",
+  "wariant": 3,
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. The input image is the master image of this laboratory. Take from it only the look: the dark-green blackboard with its wooden frame and chalk tray, the chalk diagram on the board, the ochre walls, the wooden laboratory counter with drawers, the desk lamp, the loose papers, the wooden chairs, the floor, the warm night lamp light, the colours and the drawing style. Do not copy its camera position, its framing or its furniture placement; the camera and the placement are given below and take precedence. Camera K1: eye height, standing in the corner of the room at the right end of the blackboard, looking diagonally into the room toward the far corner (two vanishing points). The windows of the room are behind the camera: no windows visible. Frame layout from left to right. Left third of the frame: the wall parallel to the blackboard, close to the camera and receding toward the far wall. In this wall is the only door of the room: a plain smooth wooden door, closed, placed in the part of this wall nearer to the camera, lever handle on the right side of the door leaf, hinges on the left side. Middle of the frame: the far wall. Along its whole length runs one continuous long wooden laboratory counter with drawers, with one desk lamp and loose papers on it; the counter reaches the far corner where the far wall meets the blackboard wall. Right edge of the frame: the blackboard wall, with the blackboard seen at a steep angle, receding toward that far corner. The blackboard keeps the master's white-and-yellow chalk diagram of rectangles and arrows, no letters. Two empty wooden chairs stand side by side on the floor about 1.5 m from the blackboard, seats facing the blackboard (backrests toward frame-left). Light: night, the warm desk lamp on the counter, no overhead fluorescent lights; faded warm-neutral palette as in the master image. The room is empty. Do NOT include: people, human figures, faces or silhouettes of people; animals; windows; a door on the far wall or on the blackboard wall; a second door; a counter on the wall with the door; more than two chairs; readable text, letters or numbers on signs, papers or posters; logos or watermarks; speech bubbles, panel borders or frames.",
+  "wejscia": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    }
+  ],
+  "zrodla_opisu": [
+    "KP2 = docs/produkcja/wideo/KARTY_UJEC_P2.md; ST = media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md",
+    "tablica, rama, polka, schemat prostokatow i strzalek biala i zolta kreda: KP2:158-159; stan A jak w glowny: KP2:220 (UJ8-01 stan A) i EVAL_REF_P1_K1_r1.md pkt 3",
+    "kamera w narozniku przy oknach, prawy koniec tablicy, ukosnie, dwa punkty zbiegu: KP2:169; ST:305 (UJ8-02, geometria K1) i ST:308 (UJ8-05-06)",
+    "tablica przy prawej krawedzi kadru: KP2:170",
+    "okna za kamera (sciana okien przy stanowisku K1): KP2:160 i KP2:169; stolik z lampa przy oknach za kadrem: KP2:161-162",
+    "dlugi blat z szufladami, lampka i kartkami na dalszej scianie az do naroznika z tablica: KP2:160-161, KP2:171; ST:305; ST:308",
+    "jedyne drzwi drewniane gladkie, zamkniete, sciana kadr-lewo rownolegla do tablicy, blizej kamery niz srodek, klamka prawo, zawiasy lewo: KP2:163-164; KP2:223 (zamkniete); ST:305; ST:308",
+    "brak drzwi na scianie tablicy, brak blatu naprzeciw tablicy, brak drugich drzwi: ST:305 (kolumna Czego nie ruszac)",
+    "dwa puste drewniane krzesla ok. 1,5 m od tablicy, siedziskami do niej: KP2:162 (do przestawienia), KP2:165, KP2:222; ST:308",
+    "swiatlo noc, cieple lampki, bez gornych swietlowek: KP2:162-163",
+    "bez widok_S jako wejscia (kopia ukladu): ST:305; EVAL_REF_P1_K1_r1.md pkt 1"
+  ],
+  "koszt_usd_szacunek_gorny": 0.043,
+  "parametry_przebiegu": "zero_gen obraz --only K1_r2_v1..v3 --execute --budget-usd 0.20, max_retries 0, klucz proxy-injected",
+  "stan": "TYMCZASOWA, do oceny Evaluatora i zatwierdzenia wlasciciela (ECHO-261)",
+  "data": "2026-12-10"
+}
