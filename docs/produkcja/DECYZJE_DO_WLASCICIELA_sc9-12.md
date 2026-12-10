@@ -1,6 +1,6 @@
 # Decyzje do właściciela — sceny 9, T−7, 10, 11, 12, T−5 (+ Q38–Q40 ze scen 7–8)
 
-Arkusz zbiorczy. Stan na 2026-12-09, po ECHO-221; naniesiono rozstrzygnięcia Q45 (ECHO-230) oraz Q38, Q39, Q40, Q43, Q44 i Q46 (ECHO-223, 224, 225, 228, 229, 231) [popr. 2026-12-10, DOKI-sc9-12-ECHO-SYNC: było „dopisano tylko Q45 (ECHO-230). Q38–Q40, Q43, Q44 i Q46 są już rozstrzygnięte (ECHO-223, 224, 225, 228, 229, 231), ale jeszcze nie naniesione do arkusza — zrobi to osobny temat DOKI-sc9-12-ECHO-SYNC”] [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA r2: pierwotnie „Stan na 2026-12-09, po ECHO-221”]. Nic tu nie generuje, nie nagrywa i nic nie kosztuje.
+Arkusz zbiorczy. Stan na 2026-12-09; naniesiono rozstrzygnięcia Q45 (ECHO-230) oraz Q38, Q39, Q40, Q43, Q44 i Q46 (ECHO-223, 224, 225, 228, 229, 231) [popr. 2026-12-10, DOKI-sc9-12-ECHO-SYNC: było „dopisano tylko Q45 (ECHO-230). Q38–Q40, Q43, Q44 i Q46 są już rozstrzygnięte (ECHO-223, 224, 225, 228, 229, 231), ale jeszcze nie naniesione do arkusza — zrobi to osobny temat DOKI-sc9-12-ECHO-SYNC”] [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA r2: pierwotnie „Stan na 2026-12-09, po ECHO-221”] [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: usunięto „, po ECHO-221” — niezręczne obok ECHO-231]. Nic tu nie generuje, nie nagrywa i nic nie kosztuje.
 
 **Jak odpowiadać:** numer pytania i litera, np. „Q47 B”, „Q51 A”. Kilka naraz: „Q47 B, Q48 A, Q51 A” [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA r2: przykłady tylko z pytań otwartych; pierwotnie „Q43 B” oraz „Q43 B, Q44 A, Q45 C”].
 Brak odpowiedzi oznacza, że zostaje **wariant domyślny**. Wyjątek: pytania oznaczone **BLOKADA**. Bez odpowiedzi na nie
@@ -33,14 +33,14 @@ Kolejność: najpierw blokady, potem decyzje, których zmiana pociąga najwięce
 | Q43 (P3-D1) | 10 | Skąd wziąć wygląd gabinetu Very, w którym pakuje się przed wyjazdem? | **rozstrzygnięte ECHO-228: B** (obrazy wzorcowe generujemy według karty) | **nie blokuje decyzją**; warunek: 4 obrazy wzorcowe gabinetu (BV1–BV4) zaakceptowane przez właściciela przed klatkami bloków 27–45 [DOKI-sc9-12-ECHO-SYNC: było „C: nie generujemy” / „BLOKADA”] | 4 obrazy bazowe + 20 klatek (19 ujęć); 19 klipów |
 | Q44 (P3-D2) | 10 (i 7) | Czy kuchnia w scenie 10 ma wyglądać jak kuchnia w scenie 7, odbita w lustrze i z 3 krzesłami? | **rozstrzygnięte ECHO-229: B** (kuchnia jak w sc. 7: odbita, 3 krzesła) | **nie czeka na decyzję**; karta sc. 10 (P3), brief i instrukcja do przepisania pod kuchnię ze sc. 7 [DOKI-sc9-12-ECHO-SYNC: było „A: wg karty sc. 10 (bez lustra, 4 krzesła)” / „czeka”] | 3 obrazy bazowe + 23 klatki (22 ujęcia); 22 klipy |
 | Q45 (D-S9-1) | 9 | Jak pokazać dwie córeczki Agi na zdjęciu w telefonie Very? | **rozstrzygnięte ECHO-230: B** (generujemy według karty) | **nie blokuje**; warunek: wygląd zdjęcia w telefonie (FA) zaakceptowany przez właściciela przed wideo UJ13-07 i UJ13-09 [DOKI-sc9-ECHO230: było „C: ujęcia wstrzymane” / „BLOKADA”] | 2 klatki; 2 klipy |
-| Q38 (D2 sc. 7–8) | 7 (i 10) | Ile lat ma mała Aga w scenie 7 i czy pokazujemy twarz dziecka? | **rozstrzygnięte ECHO-223: B** (wygląd 5–7 lat, twarz widoczna; wieku nigdzie nie podajemy) | **nie blokuje decyzją**; następny krok: obraz wzorcowy małej Agi do akceptacji, potem UJ8-24 (koniec), 25, 27, 28, 29 [DOKI-sc9-12-ECHO-SYNC: było „wstrzymane; opis roboczy: 4–5 lat” / „BLOKADA”] | 6 klatek; 5 klipów (analiza sc. 7: 6 ujęć UJ8-24…29) |
-| Q39 (D6 sc. 8) | 8 | Czy dodać na ścianie sali telefon ścienny, do którego idzie Marta? | **rozstrzygnięte ECHO-224: B** (telefon biurkowy przy pustym stanowisku obok; bez telefonu ściennego) | **nie blokuje decyzją**; inscenizacja sc. 8 (ok. 10 ujęć UJ9) do przepisania w karcie, briefie i instrukcjach dla czatu [DOKI-sc9-12-ECHO-SYNC: było „A: dodać” / „BLOKADA (wstrzymane)”] | 2 obrazy bazowe + 11 klatek (10 ujęć); 10 klipów |
+| Q38 (D2 sc. 7–8) | 7 (i 10) | Ile lat ma mała Aga w scenie 7 i czy pokazujemy twarz dziecka? | **rozstrzygnięte ECHO-223: B** (wygląd 5–7 lat, twarz widoczna; wieku nigdzie nie podajemy) | **nie blokuje decyzją**; następny krok: obraz wzorcowy małej Agi do akceptacji, potem UJ8-24 (koniec), 25, 27, 28, 29 [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: stan: wzorce A–D zatwierdzone, klatki D2 odblokowane — DEC l. 1275] [DOKI-sc9-12-ECHO-SYNC: było „wstrzymane; opis roboczy: 4–5 lat” / „BLOKADA”] | 6 klatek; 5 klipów (analiza sc. 7: 6 ujęć UJ8-24…29) |
+| Q39 (D6 sc. 8) | 8 | Czy dodać na ścianie sali telefon ścienny, do którego idzie Marta? | **rozstrzygnięte ECHO-224: B** (telefon biurkowy przy pustym stanowisku obok; bez telefonu ściennego) | **nie blokuje decyzją**; inscenizacja sc. 8 (ok. 10 ujęć UJ9) do przepisania w karcie, briefie i instrukcjach dla czatu [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: stan: KARTY-sc8-D6B przyjęte przez FC — DEC l. 999] [DOKI-sc9-12-ECHO-SYNC: było „A: dodać” / „BLOKADA (wstrzymane)”] | 2 obrazy bazowe + 11 klatek (10 ujęć); 10 klipów |
 | Q40 (D7 sc. 8) | 8 | Czy przyjmujesz planszę pełnej sali dyspozytorskiej jako bazę obrazów sceny 8? | **rozstrzygnięte ECHO-225: A** (plansza przyjęta jako baza sc. 8) | **nie czeka** [DOKI-sc9-12-ECHO-SYNC: było „A: przyjąć” / „czeka”] | co najmniej 5 ujęć z salą + wszystkie kadry z biurkami w tle |
 | Q46 (P3-D7, Q-05) | 10 | W jakim języku Vera i Aga rozmawiają w gabinecie, skoro scenariusz mówi „po norwesku”? | **rozstrzygnięte ECHO-231: A** (po polsku) | **nie blokuje decyzją**; do dogrania P3-015 i P3-022 po polsku, potem ścieżka dialogowa sc. 10 v4 [DOKI-sc9-12-ECHO-SYNC: było „A: po polsku” / „BLOKADA dźwięku 2 ujęć”] | 0 obrazów; 2 brakujące nagrania; przy B 12 kwestii od nowa |
 | Q47 (P3-D5) | 10 | Jaki kolor włosów ma Vera w scenie 10? | A: jasne z siwizną | tylko poprawki przy zmianie | 28 klatek (+2 końcowe) + nowa referencja Very; 28 klipów |
 | Q48 (P3-D11) | 10 | Czy kuchenka w kuchni jest elektryczna czy gazowa? | A: elektryczna | tylko poprawki przy zmianie | 3 obrazy bazowe + 23 klatki; 22 klipy |
 | Q49 (P3-STR) | 10 | Czy Vera i Aga mają ten sam strój w kuchni i w gabinecie „kilka tygodni później”? | A: ten sam strój | tylko poprawki przy zmianie | nowe referencje strojów + większość klatek z bloków 5–45 |
-| Q50 (P3-D12) | 10 | Ile ramek ze zdjęciami wisi na ścianie gabinetu Very przed pakowaniem i w trakcie? | A: 3 ramki, potem 1 + 2 jasne ślady | tylko poprawki przy zmianie (w BLOKADZIE Q43) | 4 obrazy bazowe + 20 klatek |
+| Q50 (P3-D12) | 10 | Ile ramek ze zdjęciami wisi na ścianie gabinetu Very przed pakowaniem i w trakcie? | A: 3 ramki, potem 1 + 2 jasne ślady | tylko poprawki przy zmianie (klatki gabinetu czekają na akceptację BV1–BV4 (ECHO-228, `autobot/DECYZJE.md` l. 962–963)) [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: było odesłanie do blokady Q43] | 4 obrazy bazowe + 20 klatek |
 | Q51 (S12-D1) | 12 | Co widać na ekranie telewizora w salonie Marty? | A: rozmyty prezenter i ciemny pas | tylko poprawki przy zmianie | 1 obraz bazowy + 14 klatek; 14 klipów |
 | Q52 (S12-D2) | 12 | Co leży na nietkniętym talerzu Karoliny? | A: „domowy obiad” bez nazwy | tylko poprawki przy zmianie | 1 obraz bazowy + 14 klatek; 14 klipów |
 | Q53 (S11-D1) | 11 | Czy scena w sali wideokonferencji jest chłodna i granatowa, czy ciepła i złocista? | A: chłodna | tylko poprawki przy zmianie | 3 obrazy bazowe + 10 klatek + nowa wersja referencji sali; 9 klipów |
@@ -59,7 +59,7 @@ Kolejność: najpierw blokady, potem decyzje, których zmiana pociąga najwięce
 | Q66 (T5-D4) | T−5 | Gdzie jest Karolina, gdy dzwoni do Michała w T−5? | A: jej pokój, brzeg łóżka, dzień | tylko poprawki przy zmianie | 2 klatki; 2 klipy |
 | Q67 (S11-D3) | 11 | Ile drzwi ma sala wideokonferencji i gdzie one są? | A: jedne drzwi w ścianie zachodniej | tylko poprawki przy zmianie | 2 klatki (start i koniec); 1 klip |
 | Q68 (P3-D4) | 10 | Czy gabinet Marka po 25 latach wygląda tak samo jak w scenie 5? | A: bez zmian | tylko poprawki przy zmianie | 1 klatka; 1 klip |
-| Q69 (P3-D14) | 10 | Jak pokazać zdjęcie zdejmowane ze ściany „tyłem do kamery”? | A: kamera z boku wzdłuż ściany | tylko poprawki przy zmianie (w BLOKADZIE Q43) | 1 klatka; 1 klip |
+| Q69 (P3-D14) | 10 | Jak pokazać zdjęcie zdejmowane ze ściany „tyłem do kamery”? | A: kamera z boku wzdłuż ściany | tylko poprawki przy zmianie (klatki gabinetu czekają na akceptację BV1–BV4 (ECHO-228, `autobot/DECYZJE.md` l. 962–963)) [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: było odesłanie do blokady Q43] | 1 klatka; 1 klip |
 | Q70 (S11-D4, Q-08) | 11 | Kogo widać, gdy lekarz mówi „Mechanizm wyklucza ewolucję naturalną…”? | A: lekarza na kamerce | tylko poprawki przy zmianie | 1 klatka; 1 klip (przy B nowa akcja) |
 | Q71 (T5-D3) | T−5 | Czy dwa ujęcia epidemiolog kręcimy z tej samej kamery, z inną wielkością kadru? | A: ta sama oś, inna wielkość | tylko poprawki przy zmianie | 1 klatka; 1 klip |
 | Q72 (T5-D5) | T−5 | Czy zbliżenie ekranu telefonu Karoliny generujemy, czy robimy jako grafikę w montażu? | A: generujemy | tylko poprawki przy zmianie | 1 klatka; 1 klip (B: −1 klip, −0,54 USD) |
@@ -82,7 +82,9 @@ Kolejność: najpierw blokady, potem decyzje, których zmiana pociąga najwięce
 
 ---
 
-## 2. Pytania — BLOKADY
+## 2. Pytania rozstrzygnięte (dawniej blokujące)
+
+[popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: nagłówek był „Pytania — BLOKADY”; wszystkie pytania tej sekcji są rozstrzygnięte]
 
 ### Q43 (P3-D1) — Gabinet Very w scenie 10 — **ROZSTRZYGNIĘTE ECHO-228 (Q43 B)**
 
@@ -181,8 +183,8 @@ Uwaga: kluczowe jest samo „tak” dla fikcyjnego wizerunku dzieci, bo ta sama 
 ### Q38 (D2 sc. 7–8) — Mała Aga w scenie 7: wiek i wizerunek — **ROZSTRZYGNIĘTE ECHO-223 (Q38 B)**
 
 **Rozstrzygnięcie.** ECHO-223: Q38 = B. `autobot/DECYZJE.md` l. 907: „ECHO-223 (2026-12-09) — Q38 = B: mała Aga wygląda na 5–7 lat, twarz widoczna; wieku NIGDZIE nie podajemy”; właściciel: „Q38b - ale wieku nie podajemy, bo potem się może nie zgadzać z latami w scenariuszu.”
-Skutek wg ECHO-223: wygląd dopasowany do zatwierdzonego głosu (dziecko ok. 5–7 lat), twarz widoczna (D2 rozstrzygnięte); liczby lat nie ma w tekście ekranowym, napisie, dialogu ani opisach do obrazu, w promptach „young child” bez liczby lat; wiek w scenie 10 / scenariuszu bez zmian. Następny krok: obraz wzorcowy małej Agi (do akceptacji), potem odblokowanie UJ8-24 (koniec), 25, 27, 28, 29.
-ODCZYT ORKIESTRATORA (ECHO-223, przepisany bez zmiany litery): „wieku nie podajemy” = wiek nie jest podany widzowi ani wpisany liczbą do promptów; w dokumentach roboczych zostaje informacja „wygląd zgodny z głosem 5–7”.
+Skutek wg ECHO-223: wygląd dopasowany do zatwierdzonego głosu (dziecko ok. 5–7 lat), twarz widoczna (D2 rozstrzygnięte); liczby lat nie ma w tekście ekranowym, napisie, dialogu ani opisach do obrazu, w promptach „young child” bez liczby lat; wiek w scenie 10 / scenariuszu bez zmian. Następny krok: obraz wzorcowy małej Agi (do akceptacji), potem odblokowanie UJ8-24 (koniec), 25, 27, 28, 29. [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: stan faktyczny: wzorce małej Agi A–D zatwierdzone (ECHO-246, `autobot/DECYZJE.md` l. 1271), klatki D2 sc7 (UJ8-24 KONIEC, -25, -27, -28, -29) odblokowane do przygotowania (l. 1275); treść rozstrzygnięcia bez zmian]
+ODCZYT ORKIESTRATORA (ECHO-223, przepisany bez zmiany litery): „wieku nie podajemy” = wiek nie jest podany widzowi ani wpisany liczbą do promptów; w dokumentach roboczych zostaje informacja „wygląd zgodny z głosem 5–7”. Do sprostowania jednym zdaniem, jeśli intencja była inna. [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: dopełniono ostatnie zdanie z `autobot/DECYZJE.md` l. 914; było ucięte po „5–7”.]
 [DOKI-sc9-12-ECHO-SYNC: było w nagłówku „— BLOKADA”; poniżej treść pytania sprzed decyzji, zachowana dla śladu.]
 
 **Pytanie.** W kuchni w scenie 7 pojawia się mała Aga. Źródła podają różny wiek:
@@ -214,7 +216,7 @@ Uwaga: to rekomendacja Operatora; źródła nie wskazują wariantu, a opisy uję
 ### Q39 (D6 sc. 8) — Telefon ścienny w sali dyspozytorskiej — **ROZSTRZYGNIĘTE ECHO-224 (Q39 B)**
 
 **Rozstrzygnięcie.** ECHO-224: Q39 = B. `autobot/DECYZJE.md` l. 917: „ECHO-224 (2026-12-09) — Q39 = B: w sc. 8 Marta odbiera telefon biurkowy przy pustym stanowisku obok”; właściciel: „Q39b”.
-Skutek wg ECHO-224: bez telefonu ściennego; sala jak w scenach 3 i 6 (D6 rozstrzygnięte). Inscenizacja sc. 8 (ok. 10 ujęć UJ9) do przepisania w karcie, briefie i instrukcjach dla czatu; klatki sc. 8 z paczki 01 zależne od D6 czekają na nową kartę.
+Skutek wg ECHO-224: bez telefonu ściennego; sala jak w scenach 3 i 6 (D6 rozstrzygnięte). Inscenizacja sc. 8 (ok. 10 ujęć UJ9) do przepisania w karcie, briefie i instrukcjach dla czatu; klatki sc. 8 z paczki 01 zależne od D6 czekają na nową kartę. [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: stan faktyczny: przeróbka sc. 8 (KARTY-sc8-D6B) przyjęta przez FC (`autobot/DECYZJE.md` l. 999); treść rozstrzygnięcia bez zmian]
 [DOKI-sc9-12-ECHO-SYNC: było w nagłówku „— BLOKADA (wstrzymane)”; poniżej treść pytania sprzed decyzji, zachowana dla śladu.]
 
 **Pytanie.** W scenie 8 Marta „idzie do telefonu” w sali dyspozytorskiej. Na żadnym obrazie wzorcowym sali nie ma
@@ -359,7 +361,7 @@ dokładnie? (Zasada: liczba rekwizytów musi być podana i stała.)
 
 **Rekomendacja:** A, bo zgadza się ze wszystkimi źródłami i jest gotowe.
 
-**Koszt zmiany później:** 4 obrazy bazowe + 20 klatek + 19 klipów. Wszystko w ramach blokady gabinetu (Q43), więc dziś zero.
+**Koszt zmiany później:** 4 obrazy bazowe + 20 klatek + 19 klipów. Klatki gabinetu czekają na akceptację BV1–BV4 (ECHO-228, `autobot/DECYZJE.md` l. 962–963), więc dziś zero. [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: było „Wszystko w ramach blokady gabinetu (Q43)”]
 
 Źródło: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc10_P3.md` sek. 4.4 (Ramki), sek. 6 (P3-D12); `docs/produkcja/wideo/KARTY_UJEC_P3.md` A0.4 pkt 5.
 
@@ -722,7 +724,7 @@ treść nieznana”. Na początku ujęcia zdjęcie jednak wisi na ścianie. Jak 
 
 **Rekomendacja:** A, bo ukrywa treść bez dodatkowej akcji.
 
-**Koszt zmiany później:** 1 klatka + 1 klip (UJ11-27), w ramach blokady gabinetu (Q43).
+**Koszt zmiany później:** 1 klatka + 1 klip (UJ11-27); klatki gabinetu czekają na akceptację BV1–BV4 (ECHO-228, `autobot/DECYZJE.md` l. 962–963). [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: było „w ramach blokady gabinetu (Q43)”]
 
 Źródło: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc10_P3.md` sek. 6 (P3-D14).
 
@@ -992,7 +994,7 @@ Ocena techniczna: przechodzą z uwagami, a rozpoznanie mowy przy epidemiolog by�
 
 **Rekomendacja:** A, bo cisza po tej kwestii jest częścią sceny, a różnica kosztu jest mała.
 
-**Koszt zmiany później:** 0 obrazów; 1 klip (w ramach blokady gabinetu, Q43).
+**Koszt zmiany później:** 0 obrazów; 1 klip (klatki gabinetu czekają na akceptację BV1–BV4 (ECHO-228, `autobot/DECYZJE.md` l. 962–963)) [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA-2: było „w ramach blokady gabinetu, Q43”].
 
 Źródło: `docs/produkcja/wideo/KARTY_UJEC_P3.md` UJ11-36, sek. 5 pkt 7; `docs/produkcja/wideo/ANALIZA_gotowosci_scena10_P3.md` sek. 8 pkt 12 („informacyjnie”).
 
