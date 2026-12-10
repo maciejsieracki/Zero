@@ -18,14 +18,13 @@ Skrypty `media/E01_sc7/zbuduj_spec_sc7.py` i `media/E01_sc8/zbuduj_spec_sc8.py`,
     - czy plik istnieje;
     - czy SHA-256 pliku jest zgodne.
   - `blokady_karty()` czyta sekcję A0.2 karty (`nie generować …`) i zwraca numer wiersza.
-  - MANIFEST nie jest używany.
 - Oba skrypty budujące:
   - `PRZYJETE` i `klatka()` korzystają z modułu;
   - `gotowy_do_generacji = not bramka_powody`;
   - `generuj()` liczy bramkę od nowa i przy odmowie kończy się kodem 2 z powodami, zanim zaimportuje moduły sieciowe;
   - przed POST wypisuje `BRAMKA OK`.
-- Specy przebudowane: 29 i 16 klipów. ID, długości, montaż i prompty są identyczne jak w HEAD; doszło pole `bramka_powody`.
-- README obu scen opisują bramkę i blokady.
+- Specy: 29 i 16 klipów, długości i prompty bez zmian; nowe pole `bramka_powody`.
+- README: opis bramki.
 
 ## TESTY (`unshare -rn`, sieć odcięta, zero płatnych wywołań)
 
@@ -34,7 +33,7 @@ Skrypty `media/E01_sc7/zbuduj_spec_sc7.py` i `media/E01_sc8/zbuduj_spec_sc8.py`,
 | UJ8-25, UJ8-26, UJ8-27, UJ8-09 | kod 2. Powód: blokada karty, `KARTY_UJEC_P2.md` w. 41 lub w. 39 |
 | UJ8-25 z `--audio-echo218` | kod 2 |
 | UJ8-10, UJ8-02, UJ9-01 (bez odbioru) | kod 2: „klatka bez odbioru w STATUS/FC” |
-| Niezgodne SHA: kopia UJ8-22 z dopisanym bajtem, w tymczasowym worktree, usuniętym po teście | kod 2: „SHA pliku 7ebe… != SHA w odbiorze a6eba878…1470” |
+| Niezgodne SHA: UJ8-22 + 1 bajt (tymczasowy worktree) | kod 2: „SHA pliku 7ebe… != SHA w odbiorze a6eba878…1470” |
 | UJ8-22, UJ9-15 | `BRAMKA OK -> zadanie POST`, potem `Network is unreachable` (oczekiwane) |
 
 Pozostałe sprawdzenia:
@@ -44,14 +43,14 @@ Pozostałe sprawdzenia:
 
 ## BLOKADY
 
-- UJ8-25…27 czekają na decyzję właściciela (głos i język małej Agi). UJ8-09 czeka na Q25.
+- UJ8-25…27: decyzja właściciela; UJ8-09: Q25.
 - UJ8-10: eksport v2 ma BLOCK w STATUS (plik ucięty), więc nie ma odbioru.
 - Karta sceny 6 (sc8) nie blokuje ujęć: A0.2 dotyczy tylko obrazów.
-- Słabość: dla UJ8-25 v2 odbiór (`EVAL_a.md`) zapisuje tylko 8-znakowy prefiks SHA (`18ef01cd…`). Bramka porównuje ten prefiks; pełne SHA należy dopisać w FC przy następnej sesji weryfikacyjnej.
+- Słabość: dla UJ8-25 v2 odbiór (`EVAL_a.md`) zapisuje tylko 8-znakowy prefiks SHA (`18ef01cd…`). Pełne SHA dopisać w następnym FC.
 
 ## NASTĘPNY KROK
 
-Ewaluacja. Po decyzjach właściciela (UJ8-25…27, Q25) i nowych odbiorach trzeba dopisać `ODBIORY` i przebudować specy.
+Ewaluacja. Nowe odbiory: dopisać `ODBIORY`, przebudować specy.
 
 DEPLOY: NIE DOTYCZY
 PUSH: wykonany (gałąź robocza)
