@@ -1675,3 +1675,4 @@ Decyzje techniczne (ECHO-245):
   4. każda klatka do osobnego Evaluatora, potem FC;
   5. pokazanie właścicielowi obok wersji GPT;
   6. przekazanie do STATUS sesji weryfikacyjnej.
+- **Zrzut konsoli od właściciela (2026-12-10).** Aktywne modele: Dreamina-Seedance-2.5-flash, Dola-Seedream-5.5, Dola-Seedream-5.0-flash, Dreamina-Seedance-2.5 oraz Dola-Seedream-5.0-pro (oznaczony „New”). Dola-Seed3D-3.0 nie jest aktywowany. Seedream 5.0 pro nie wchodzi do planu: nie ma potwierdzonej ceny ani identyfikatora, a nie dotyczy go żadna decyzja.
