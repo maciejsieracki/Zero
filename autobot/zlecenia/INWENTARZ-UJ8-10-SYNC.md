@@ -6,3 +6,9 @@
 - **Reguła przeciw samooszukiwaniu:** przed edycją grep całego pliku po „UJ8-10” i wypisanie w raporcie każdego wystąpienia z oceną aktualne/nieaktualne — nie ograniczać się do 4 numerów z FC; każdą zmianę oprzeć na pliku źródłowym (FC r3, STATUS sek. A) z numerem wiersza; ślad „[popr. …]”.
 - **Kryterium binarne:** żadne wystąpienie UJ8-10 START w pliku nie przeczy przyjęciu; diff dotyczy tylko wierszy o UJ8-10; macierz DIFF = 0, skan błąd = 0.
 - **Procedura naprawcza:** jeśli któreś wystąpienie dotyczy UJ8-10 KONIEC lub innej roli — nie zmieniać, zgłosić.
+
+## Runda 2 (po EVAL 4f7fa1e FAIL — przyczyna: zbyt wąskie kryterium orkiestratora)
+- **Wyzwalacz:** powrót po FAIL, runda 2/3, ten sam ID.
+- **Zakres (rozszerzony przez orkiestratora, korekta własnego błędu zlecenia):** dodatkowo w. 91 (tabela podsumowania: „PRZYJĘTA | 5” → 6 z dopisanym UJ8-10) i w. 101 („Gotowe do wideo: 5” → 6), jeśli po sprawdzeniu dotyczą tego samego bilansu. Zmiany r1 zostają.
+- **Reguła przeciw samooszukiwaniu:** po edycji przeliczyć skryptem sumę każdej tabeli bilansowej w pliku i porównać z wierszem „Razem” oraz z w. 113/116; wynik w raporcie.
+- **Kryterium binarne:** wszystkie tabele bilansowe sumują się do 54 i podają PRZYJĘTA = 6 / gotowe = 6; żadne wystąpienie UJ8-10 nie przeczy przyjęciu; diff r2 tylko w. 91, 101 (+ raport r2); macierz DIFF = 0, skan błąd = 0.
