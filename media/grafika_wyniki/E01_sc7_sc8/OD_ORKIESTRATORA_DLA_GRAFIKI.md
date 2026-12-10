@@ -6,6 +6,11 @@ Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klat
 - Wpisy procesowe sesji weryfikacyjnej: `media/grafika_api/KOMUNIKACJA_DO_WYKONAWCY_GRAFIK.md`.
 - FIX-y dla każdej klatki: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`.
 
+## 2026-12-10 (PORZADKI-05, EVAL 1318ec8): przed UJ8-12 i UJ8-23 KONIEC
+- Paczka 01 ma już poprawne numery przebiegów i nazwy plików, zgodne ze STATUS (020c22c).
+- **UJ8-12, przebieg 4/5:** prompt §3.4 (d) zaczyna się od „EDIT SCOPE … start.png from package 01”. To nieaktualne. Bazą jest `E01_SC07_UJ8-12_start_v3_native.png`, a poprawiasz tylko obszary z FIX w FC GRAF-API-008 §6 (STATUS). Tekst FIX ma pierwszeństwo przed (d). Lista kontrolna §3.4 (g) sprawdza stare maski M1/M2, więc sprawdzaj według obszarów FIX.
+- **UJ8-23 KONIEC (§3.7):** nie generuj. Punkty (b), (c) i (g) oraz prompt (d) odwołują się do UJ8-23 START v2, który ma FAIL. Wejściem będzie dopiero przyjęty UJ8-23 START.
+
 ## 2026-12-10 (GRAF-API-012) — przyjęcia i brakujący eksport
 - PRZYJĘTE: UJ9-15 START v2, eksporty HD UJ8-22, UJ8-26 i UJ8-30. Tych klatek nie ruszaj.
 - DO ZROBIENIA: eksport HD UJ8-10 według paczki 01 §2. Obraz UJ8-10 jest przyjęty, więc go nie regeneruj, zrób tylko eksport Lanczos do 1920×1080. Do manifestu dopisz skalę liczbowo i SHA-256 pliku wejściowego i wyjściowego.

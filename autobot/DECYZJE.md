@@ -1412,3 +1412,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - §3.7 i §3.8 (f): odwołanie „your UJ8-23 START v2” zamienić na „przyjęty UJ8-23 START (gdy będzie)”. UJ8-23 START v2 ma FAIL, więc nie wolno go użyć jako wejścia;
   - §3.4 (c), UJ8-12: zgodnie ze STATUS/FIX z FC GRAF-API-008, czyli jaką bazę wskazuje FC. Jeśli FC i paczka są sprzeczne, rozstrzyga FC, ze śladem. Nie zmieniać metody bez podstawy w FC;
   - REJESTR_UWAG, pola „Stan” wpisów K-001, K-006, K-007, K-008 i K-011: przebiegi według STATUS.
+
+### ECHO-250 (2026-12-10, właściciel)
+- Słowa właściciela: „Ty nie musisz tego raportować. Twój drugi czat tym tematem się zajmuje. Jak będziesz miał pełną paczkę gotową, zaakceptowaną, wtedy zaczynasz działać już ze mną, bo będziemy robić film.”
+- ODCZYT ORKIESTRATORA (właściciel może go sprostować jednym zdaniem):
+  - Grafiką klatek sc7–8 zajmuje się drugi czat razem z sesją weryfikacyjną.
+  - Nie raportuję właścicielowi postępów grafiki i nie otwieram nowych tematów graficznych.
+  - Domykam bez raportu tylko temat już rozpoczęty, PORZADKI-05 (FC w toku). Scalam też FC z grafika-api.
+  - Do właściciela wracam, gdy pełna paczka klatek będzie przyjęta. Wtedy zaczyna się etap filmu.
+- Wstrzymane do tego czasu: proponowany PORZADKI-06 (uwagi EVAL 1318ec8 P1–P3) oraz pozycje kolejki graficznej. Uwagi P1 i P2 wpisałem do kanału komunikacji z agentem graficznym.
