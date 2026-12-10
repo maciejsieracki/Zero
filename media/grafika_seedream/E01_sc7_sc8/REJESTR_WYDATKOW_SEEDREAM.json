@@ -387,6 +387,32 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_od_drzwi_v2.png",
    "wejscia": 2,
    "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "B1_v3",
+   "model": "dola-seedream-5-0-flash-260915",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "tryb": "edycja",
+   "status": "ok",
+   "sha256": "000e60d58410cee4e6bbc4a219defe450fb5c6cb2771f7f4bb2fd07227ff33c7",
+   "czas": "2026-12-10 22:56:40",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_od_drzwi_v3.png",
+   "wejscia": 1,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "B1ALT_v3",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "7b86b7637b2d6a50a78ec467de3e43bac3de1347764690e7540701b2a13feacc",
+   "czas": "2026-12-10 22:57:30",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_od_drzwi_v3b.png",
+   "wejscia": 2,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
   }
  ]
 }
