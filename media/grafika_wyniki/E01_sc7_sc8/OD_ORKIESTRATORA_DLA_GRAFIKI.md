@@ -2,6 +2,10 @@
 
 Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klatki (ECHO-249). Czytaj go przed każdą klatką, po `git pull`. Najnowsze wpisy są na górze. Lista poprawek z kontroli jest w `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`, prowadzi ją sesja weryfikacyjna.
 
+## Inne kanały
+- Wpisy procesowe sesji weryfikacyjnej: `media/grafika_api/KOMUNIKACJA_DO_WYKONAWCY_GRAFIK.md`.
+- FIX-y dla każdej klatki: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`.
+
 ## 2026-12-10
 
 ### Kto co robi (ECHO-248)
