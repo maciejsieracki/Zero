@@ -91,8 +91,11 @@ odbicia postaci w szybie i w ekranie [B-012]; bez ukłonu (ogólnie, scena nie m
 K-14]; strony w układzie kadru [K-27]; kamera statyczna (karty sek. 4).
 
 **8. Decyzje otwarte i zależne ujęcia** (ta sama lista w nagłówkach bloków briefu, w briefie sek. 6 i w analizie sek. 6):
-- D-S9-1 — wizerunek dwóch dziewczynek: **UJ13-07, UJ13-09 WSTRZYMANE** (brak referencji, LK-05;
-  `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1).
+- D-S9-1 — wizerunek dwóch dziewczynek: **rozstrzygnięte ECHO-230 (Q45 B)** — zdjęcie w telefonie generujemy według karty;
+  UJ13-07, UJ13-09 nie są już wstrzymane z powodu D-S9-1; jedyny warunek z tego tytułu: **wygląd zdjęcia w telefonie (FA)
+  zaakceptowany przez właściciela przed wideo UJ13-07 i UJ13-09** (wieku dziewczynek nie podajemy liczbą, jak ECHO-223)
+  [KARTY-sc9-A03: było „D-S9-1 — wizerunek dwóch dziewczynek: **UJ13-07, UJ13-09 WSTRZYMANE** (brak referencji, LK-05;
+  `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1).”].
 - D-S9-2 — wieża za oknem, domyślnie zostaje (sek. 5 pkt 3; bez „no recognisable landmarks”): B1, B2, UJ13-01, -06, -10, -11.
 - D-S9-3 — liczby rekwizytów (pkt 4): B1, B2, UJ13-01, -04, -05, -06, -10.
 - Nie zmieniają klatki: D-S9-4 (język nakładek) — UJ13-02, -04, -07; D-S9-5 (KP1) — UJ13-12; D-S9-6 (wideo czy stopklatka) —
