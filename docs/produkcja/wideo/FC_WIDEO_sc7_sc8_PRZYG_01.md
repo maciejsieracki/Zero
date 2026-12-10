@@ -3,9 +3,9 @@
 **WERDYKT: PRZYJĘTA.** Licznik rund: 2. Punkt odniesienia: wytwór `media/E01_sc7/`, `media/E01_sc8/`.
 
 ## AutoBot FC 1–7
-1. **Zlecenie przed startem:** 4dc6d9d (15:36) jest przodkiem 56573df (15:47, r1). Plik zlecenia ma jeden commit, więc GOAL jest bez zmian. Raporty r1 i r2 cytują GOAL dosłownie.
+1. **Zlecenie przed startem:** 4dc6d9d (15:36) jest przodkiem 56573df (15:47, r1). Plik zlecenia ma jeden commit, więc GOAL jest bez zmian. Raporty cytują GOAL dosłownie.
 2. **ID:** wszędzie `WIDEO-sc7-sc8-PRZYG-01`. Forma `_` występuje tylko w nazwach plików.
-3. **Zakres r2 (nota a0ecf59):** diff spec w 386c1a6 zmienia tylko UJ8-10 (PRZYJĘTA → OCZEKUJE, `first_frame` null). Przykład `--generuj` to UJ8-22. Błąd śladu (`commit -a`) jest odnotowany w dfb15ef. Treść jest poprawna, nauka zapisana.
+3. **Zakres r2 (nota a0ecf59):** diff spec w 386c1a6 zmienia tylko UJ8-10 (PRZYJĘTA → OCZEKUJE, `first_frame` null). Przykład `--generuj` to UJ8-22. Błąd śladu (`commit -a`): dfb15ef, treść poprawna.
 4. **EVAL na artefaktach:** r1 FAIL wskazał UJ8-10 z SHA. r2 przeliczył SHA plików i przebudował spec bez sieci.
 5. **Moja kontrola niezależna** (`unshare -rn`, własny skrypt na kartach i osiach):
    - `zloz_sc7.sh --dry-run` i `zloz_sc8.sh --dry-run`: kod 0.
