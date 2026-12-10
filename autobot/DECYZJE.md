@@ -1663,3 +1663,15 @@ Decyzje techniczne (ECHO-245):
 - **Właściciel (dosłownie):** „Włączone, identyfikator dola-seedream-5-0-flash-260915”.
 - Model jest aktywny na koncie BytePlus (ModelArk → Model activation). Identyfikator `dola-seedream-5-0-flash-260915` potwierdził właściciel z konsoli. To źródło rzędu 2 (stan konta), zgodne z `docs/research/ZERO-RESEARCH-010-klatki-alternatywy/zestawienie.md` w. 127.
 - Skutek: blokadę `--model 5.0-flash --generuj` w skrypcie SEEDREAM-PRZYG zdejmuje Operator w następnej rundzie, z przypisem do tego wpisu.
+
+### Polecenie właściciela (2026-12-10): najpierw kilka poprawek na próbę
+- **Właściciel (dosłownie):** „Zrób najpierw kilka poprawek tego, co mamy do poprawy po GPT i zobaczymy jak to wyjdzie.”
+- **Decyzja techniczna orkiestratora:** pilot na 3 klatkach (UJ8-02, UJ8-16, UJ9-01) w obu modelach, 5.5 i 5.0 Flash. Razem 6 obrazów, ok. 0,27 USD w ramach limitu 7 USD (ECHO-254).
+  - FIX-y z sekcji C/D STATUS (EVAL r1 potwierdził 107 punktów dosłownie). Bez czekania na sekcję F, ale tylko dla tych 3 klatek.
+- **Kolejność:**
+  1. runda 3 przygotowania (tryb `--pilot`);
+  2. EVAL r3 i FC;
+  3. Operator generacji, czyli płatne wywołania;
+  4. każda klatka do osobnego Evaluatora, potem FC;
+  5. pokazanie właścicielowi obok wersji GPT;
+  6. przekazanie do STATUS sesji weryfikacyjnej.
