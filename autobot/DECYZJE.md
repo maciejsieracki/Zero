@@ -1239,3 +1239,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Sposób liczenia skali: bok eksportu podzielony przez bok użytego wycinka natywnego.
 - Dlaczego nie wariant B: natywne wyjście generatora, np. 1536×1024, potrzebuje około ×1,25, żeby dojść do 1920×1080. Przy wariancie B każdy zwykły eksport dostawałby BLOCK.
 - Pomiary FC: UJ9-15 ×1,667 i UJ8-21 ×2. Obie klatki dostają BLOCK.
+
+### NOTA ORKIESTRATORA (2026-12-10) — PORZADKI-sc7-sc8-02: przegląd drzwi zakończony, zakres poszerzony PRZED rundą 2
+- Przegląd (analiza tylko do odczytu):
+  - widok_S ma drzwi na wschód od środka, około 25% szerokości ściany.
+  - Żadna przyjęta klatka nie pokazuje drzwi, więc kanon „wschód” nie zmienia ani jednej przyjętej klatki.
+  - Za „zachodem” przemawiają tylko: karta w. 163 (już poprawiona w 420f265) oraz paczka poprawek 01 §3.3 dla UJ8-11 (w. ok. 353, 357 i prompt ok. 370: „THE DOOR behind Marek … frame-RIGHT”).
+- Kanon „wschód” zostaje.
+- Zakres rundy 2 (pozycja 2):
+  - w POPRAWKI_PACZKA_01 §3.3 (UJ8-11, K4) drzwi mają stać po LEWEJ stronie kadru, a nie za Markiem po prawej;
+  - typ poprawki, maski i checklistę §3.3 dostosować tak, żeby agent graficzny nie zachował prawych drzwi.
+  - Ślad „było → jest”. Pozostałych sekcji paczki nie ruszamy.
+- Skutek dla właściciela: agent graficzny w czacie musi wziąć nową wersję paczki, zanim zrobi UJ8-11.
