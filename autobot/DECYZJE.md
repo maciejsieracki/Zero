@@ -1722,3 +1722,17 @@ Decyzje techniczne (ECHO-245):
 - **S7/S8:** odbiór Very i Marka obejmuje wyłącznie pliki wymienione w zapisie odbioru. Przypisy ST w. 70/126 trzeba poprawić na zapisy odbioru.
 - **M10_mirrored:** wolno go odtworzyć bezpłatnie przez odbicie przyjętego M10_glowny, bo jest pochodną przyjętego obrazu. Plik oznaczyć jako pochodny.
 - **Do właściciela (ECHO-245):** S4 (dyżurna: słuchawka i plan), S5 (który widok sali PSE jest „widokiem S”), DU-1 (Pałac Kultury w oknie), przyjęcie istniejących DYZURNA_30 albo generacja P6, sprzeczności UJ9-04 (ręce) i UJ9-07 (telefon, jeśli nie rozstrzyga go S3).
+
+### Zamknięcie REF-sc7-sc8-INWENTARZ (FC fd4be48 PRZYJĘTA Z ZASTRZEŻENIEM, 2 rundy), 2026-12-10
+- Najsłabszy element według FC: odbiór `M10_glowny`.
+- **Korekta własnego zapisu.** W w. 1723 napisałem „przyjętego M10_glowny” bez przypisu.
+  - Jest przyjęty `M10_mirrored` jako wejście (FC_GRAF_sc7_D2_BRIEF w. 39). Według paczki poprawek 01 §0.6 i DEC w. 1087–1089 jest on lustrzanym odbiciem `M10_glowny`, czyli jedynej bazy kuchni. Odbiór obejmuje więc treść `M10_glowny` w odbiciu lustrzanym, a nie osobny plik w orientacji oryginalnej.
+  - Skutek dla decyzji: rekwizyty kuchni bierzemy z `M10_mirrored`, w orientacji, w jakiej przyjęto klatki kuchni. Nic nie trzeba generować. Rekomendacja się nie zmienia.
+- **Z3: mapowanie pytań do właściciela** (wysłane w rozmowie 2026-12-10), według §6 inwentarza:
+  - Q98 = S4 (dyżurna: plan i słuchawka);
+  - Q99 = DYZURNA_30 (przyjąć wariant czy generować P6);
+  - Q100 = S5 (tylna ściana sali PSE);
+  - Q101 = DU-1 (Pałac Kultury w oknie);
+  - Q102 = UJ9-04 (ręce Marty).
+- Z1 (K1–K5) i Z2 (legenda skrótu „bramka”) trafiają do REF-INWENTARZ-KOSMETYKA.
+- Następny temat: REF-sc7-sc8-GENERACJA (P1–P6 i wyciągnięcie klatek z wideo sc. 2 za 0 USD). Koszt podaję właścicielowi po odpowiedziach na Q99 i Q100.
