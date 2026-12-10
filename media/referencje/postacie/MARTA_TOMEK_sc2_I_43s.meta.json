@@ -1,0 +1,23 @@
+{
+ "id": "MARTA_TOMEK_sc2_I_43s",
+ "kind": "klatka_z_wideo",
+ "temat": "REF-sc7-sc8-GENERACJA r1",
+ "zrodlo_wideo": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4",
+ "zrodlo_wideo_sha256": "3edadcd491098cc5c0d89a342baebb0eebb7271e6ffc4e7552e9afb0530e3548",
+ "czas_s": 43.0,
+ "klatka_nr_24fps": 1032,
+ "ujecie": "S2-I",
+ "tresc_wg_inwentarza": "Marta i Tomek stojący, od kolan",
+ "polecenie": "ffmpeg -i media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4 -ss 43.0 -frames:v 1 -an -c:v png media/referencje/postacie/MARTA_TOMEK_sc2_I_43s.png",
+ "narzedzie": "ffmpeg 6.1.1",
+ "skalowanie": "brak (854x480, rozdzielczosc zrodla)",
+ "format": "PNG",
+ "file": "MARTA_TOMEK_sc2_I_43s.png",
+ "bytes": 606862,
+ "sha256": "4676eb3a02a93123016f859ad8be5601a25e3e16b3bb38b485c87fffa5ae2f73",
+ "koszt_usd": 0.0,
+ "odbior": "przyjete wideo sc. 2, DEC w. 129 (ECHO-121); stan referencji: ECHO-260, DEC w. 1717-1718",
+ "podstawa": "media/referencje/INWENTARZ_REF_sc7_sc8.md par. 4b",
+ "ryzyko": "480p (inwentarz par. 4b)",
+ "created_at": "2026-12-10"
+}

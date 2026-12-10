@@ -1,0 +1,64 @@
+{
+  "id": "M09_UW_LABORATORIUM_TABLICA_K4_v3",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "1870363375249efefe1f70bdb25c6bc72946b1429f3a270549a72decc8fe462e",
+  "prompt_chars": 2543,
+  "reference_ids": [
+    "M09_UW_LABORATORIUM_TABLICA_glowny",
+    "M09_UW_LABORATORIUM_TABLICA_widok_S"
+  ],
+  "references": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    },
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_widok_S",
+      "sha256": "d99f0b56379091a3091f3a83022fc0973bc70aff233d9f5f104815a8baf6a5ff"
+    }
+  ],
+  "spec_hash": "2f99351a99a9583e441a73d428bd4785bb8f344acf550edd4b2cf42db83a6527",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M09_UW_LABORATORIUM_TABLICA_K4_v3.jpg",
+  "bytes": 322626,
+  "sha256": "7bc14ee78db8e66c96e41b5ec9d750968263ad3a295237ef0abcc0556ba292c8",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 18.911,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-10T20:36:47Z",
+  "temat": "REF-sc7-sc8-GENERACJA r1",
+  "pozycja": "P3 Lab K4",
+  "wariant": 3,
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the first input image as the master image of this exact laboratory: keep exactly the same architecture, materials, furniture, colours, night light and drawing style, and do not redesign anything. Use the second input image only for the look of the door leaf (a plain smooth wooden door with a lever handle); ignore the rest of its room layout. Room plan (north, east, south and west are only working labels of the plan, not compass directions): the large dark-green blackboard with a wooden frame and a chalk tray is on the north wall; the east wall has two large windows separated by one pillar, with night and city lights outside and a window sill below; in front of the windows stands a wooden table with a desk lamp and papers; the west wall has one continuous laboratory counter with drawers, a desk lamp and loose papers; the south wall, opposite the blackboard, has the only door of the room: plain smooth wooden, closed, slightly east of the middle of the wall, lever handle on the right side of the leaf and hinges on the left as seen from inside the room. Two empty wooden chairs stand about 1.5 m in front of the blackboard, side by side, seats facing the blackboard. Light: night, warm desk lamps, no overhead fluorescent lights; faded warm-neutral palette as in the master image. Camera K4: standing at eye height at the blackboard with its back to the blackboard, looking south. The blackboard is not visible. In the middle ground, about 1.5 m from the blackboard, the two empty wooden chairs stand side by side, about 0.5 m apart between seat centres, seats facing the camera. Background: the south wall with the only door, closed, plain smooth wooden, on the left of the middle of the wall in this view, hinges on the left, handle on the right; on the right the end of the west laboratory counter with drawers; on the left the windows of the east wall and the wooden table with the desk lamp in front of them, near the wall with the door. The room is empty. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames; a second door; any furniture or props other than those described.",
+  "wejscia": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    },
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_widok_S",
+      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_widok_S.jpg",
+      "sha256": "d99f0b56379091a3091f3a83022fc0973bc70aff233d9f5f104815a8baf6a5ff"
+    }
+  ],
+  "zrodla_opisu": "KP2 w. 158-177; DEC w. 1224-1231 (drzwi na wschod od srodka, w K4 po lewej); ST w. 309 (UJ8-08, krzesla ok. 0,5 m); ST w. 314-315 (UJ8-14/-15)",
+  "koszt_usd_szacunek_gorny": 0.051,
+  "stan": "TYMCZASOWA, do oceny Evaluatora i zatwierdzenia wlasciciela (ECHO-261)",
+  "data": "2026-12-10"
+}

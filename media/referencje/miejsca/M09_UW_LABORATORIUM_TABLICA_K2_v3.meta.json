@@ -1,0 +1,74 @@
+{
+  "id": "M09_UW_LABORATORIUM_TABLICA_K2_v3",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "0a975f2da933c8961b2705d9b507ff42454a450b40c4b6fc035754b7cb90bbc8",
+  "prompt_chars": 2799,
+  "reference_ids": [
+    "M09_UW_LABORATORIUM_TABLICA_glowny",
+    "M09_UW_LABORATORIUM_TABLICA_widok_S",
+    "M09_UW_LABORATORIUM_TABLICA_K2_wejscie_UJ8-10"
+  ],
+  "references": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    },
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_widok_S",
+      "sha256": "d99f0b56379091a3091f3a83022fc0973bc70aff233d9f5f104815a8baf6a5ff"
+    },
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_K2_wejscie_UJ8-10",
+      "sha256": "c01abe43cb26d7a68d7f36b3273475d195b405c2b41916f93cb0d1df896d0e5c"
+    }
+  ],
+  "spec_hash": "41962e0d6364eccd1fef19d58ef098357b1710f5569b1ba2d164f77b4c83d6a8",
+  "usage": {
+    "input_images": 3,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M09_UW_LABORATORIUM_TABLICA_K2_v3.jpg",
+  "bytes": 327792,
+  "sha256": "5102165369511b5e1cbd3f9de8f31787df238f27b5ba1cac6ce325e1f7d75b88",
+  "estimated_usd_min": 0.044,
+  "estimated_usd_max": 0.059,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 25.335,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-10T20:35:46Z",
+  "temat": "REF-sc7-sc8-GENERACJA r1",
+  "pozycja": "P2 Lab K2 szeroki",
+  "wariant": 3,
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the first input image as the master image of this exact laboratory: keep exactly the same architecture, materials, furniture, colours, night light and drawing style, and do not redesign anything. Use the second input image only for the look of the door leaf (a plain smooth wooden door with a lever handle); ignore the rest of its room layout. Room plan (north, east, south and west are only working labels of the plan, not compass directions): the large dark-green blackboard with a wooden frame and a chalk tray is on the north wall; the east wall has two large windows separated by one pillar, with night and city lights outside and a window sill below; in front of the windows stands a wooden table with a desk lamp and papers; the west wall has one continuous laboratory counter with drawers, a desk lamp and loose papers; the south wall, opposite the blackboard, has the only door of the room: plain smooth wooden, closed, slightly east of the middle of the wall, lever handle on the right side of the leaf and hinges on the left as seen from inside the room. Two empty wooden chairs stand about 1.5 m in front of the blackboard, side by side, seats facing the blackboard. Light: night, warm desk lamps, no overhead fluorescent lights; faded warm-neutral palette as in the master image. Camera K2: wide view, standing at eye height in the corner by the laboratory counter, at the left end of the blackboard, looking diagonally south-east. The blackboard runs along the left edge of the frame. In the background: the east wall with exactly two large windows separated by one pillar about one third as wide as a window; each window has exactly one central mullion and two equal columns of panes; night and city lights outside; the wooden table with the desk lamp in front of the windows; and the south wall with the only door, closed, hinges on the left, handle on the right. The west laboratory counter with drawers is on the right, near the camera. The two empty chairs stand about 1.5 m in front of the blackboard, seats facing it. Use the third input image only for the proportions of the windows, the mullions and the pillar between the windows; do not copy the person or the close-up framing from it. The room is empty. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames; a second door; any furniture or props other than those described.",
+  "wejscia": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    },
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_widok_S",
+      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_widok_S.jpg",
+      "sha256": "d99f0b56379091a3091f3a83022fc0973bc70aff233d9f5f104815a8baf6a5ff"
+    },
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_K2_wejscie_UJ8-10",
+      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K2_wejscie_UJ8-10.jpg",
+      "sha256": "c01abe43cb26d7a68d7f36b3273475d195b405c2b41916f93cb0d1df896d0e5c"
+    }
+  ],
+  "zrodla_opisu": "KP2 w. 158-174; ST w. 307 (UJ8-04: okna, slupek, filar); ST w. 316-317 (UJ8-16/-17); BR w. 120-125",
+  "koszt_usd_szacunek_gorny": 0.059,
+  "stan": "TYMCZASOWA, do oceny Evaluatora i zatwierdzenia wlasciciela (ECHO-261)",
+  "data": "2026-12-10"
+}

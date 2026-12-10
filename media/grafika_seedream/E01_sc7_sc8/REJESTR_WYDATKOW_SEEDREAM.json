@@ -55,6 +55,126 @@
    "czas": "2026-12-10 18:39:31",
    "usd": 0.018,
    "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/pilot/UJ9-01_START_5.0-flash_v1.png"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_TABLICA_K1_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "d34020111b63f8157562e9e1db4653e99fcf346052b1d393a49a729c5dfa92af",
+   "czas": "2026-12-10 20:33:52",
+   "usd": 0.051,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K1_v1.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_TABLICA_K1_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "5bd150c7bdd6f149aebcc41299d0a9eaf0405c7c5c737cdadebb8428ec1dc940",
+   "czas": "2026-12-10 20:34:10",
+   "usd": 0.051,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K1_v2.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_TABLICA_K1_v3",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "b241ad62ad84607d2764d5c8daa356b7fd3bfb24b13a48dafc1d19ce9d6edb8c",
+   "czas": "2026-12-10 20:34:31",
+   "usd": 0.051,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K1_v3.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_TABLICA_K2_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "8347986f0038b99d997b35910f8fa9f3c137758f930b08f50b6ae3c5c1967cb3",
+   "czas": "2026-12-10 20:34:58",
+   "usd": 0.059,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K2_v1.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_TABLICA_K2_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "8981b7b6603a1fb2ea190a1ef95e92199b24b3fae8d172529924b7829d1379da",
+   "czas": "2026-12-10 20:35:20",
+   "usd": 0.059,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K2_v2.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_TABLICA_K2_v3",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "5102165369511b5e1cbd3f9de8f31787df238f27b5ba1cac6ce325e1f7d75b88",
+   "czas": "2026-12-10 20:35:46",
+   "usd": 0.059,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K2_v3.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_TABLICA_K4_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "7ab2535b1ebed554d5a7a665ebe7fa0fc827cfdfb348f1d803c1218bf510fdec",
+   "czas": "2026-12-10 20:36:06",
+   "usd": 0.051,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K4_v1.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_TABLICA_K4_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "81bfd19853541c36895100c5f3b87ada461e2733c227ea3d41a21dd9cc1aa554",
+   "czas": "2026-12-10 20:36:28",
+   "usd": 0.051,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K4_v2.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_TABLICA_K4_v3",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "7bc14ee78db8e66c96e41b5ec9d750968263ad3a295237ef0abcc0556ba292c8",
+   "czas": "2026-12-10 20:36:47",
+   "usd": 0.051,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K4_v3.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_tablica_B_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "56f55ce3e51966bbd5c7a036a2e2ccd9e169bfcdd85729fab7c3b69659569f87",
+   "czas": "2026-12-10 20:37:06",
+   "usd": 0.043,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_tablica_B_v1.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_tablica_B_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "184348015767ac179d78e1f6b238adc7c5a4f0157d066fc0458ec023ff4bd613",
+   "czas": "2026-12-10 20:37:27",
+   "usd": 0.043,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_tablica_B_v2.jpg"
+  },
+  {
+   "id": "M09_UW_LABORATORIUM_tablica_B_v3",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "REF-sc7-sc8-GENERACJA",
+   "narzedzie": "zero_gen obraz",
+   "sha256": "207465d6b99202350b3667f5e1731fd197e62a4f41e7d6909926ceaa54cad1ad",
+   "czas": "2026-12-10 20:37:45",
+   "usd": 0.043,
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_tablica_B_v3.jpg"
   }
  ]
 }

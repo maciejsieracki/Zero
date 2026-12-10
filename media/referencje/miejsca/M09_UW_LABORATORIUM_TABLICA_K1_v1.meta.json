@@ -1,0 +1,64 @@
+{
+  "id": "M09_UW_LABORATORIUM_TABLICA_K1_v1",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "cc399dc86c26372b9dfca58610e199d7222882e9514859f01f87602782e63dcb",
+  "prompt_chars": 2602,
+  "reference_ids": [
+    "M09_UW_LABORATORIUM_TABLICA_glowny",
+    "M09_UW_LABORATORIUM_TABLICA_widok_S"
+  ],
+  "references": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    },
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_widok_S",
+      "sha256": "d99f0b56379091a3091f3a83022fc0973bc70aff233d9f5f104815a8baf6a5ff"
+    }
+  ],
+  "spec_hash": "3b3b1d62f063f98fd41a279311aca2859fbfe73bcedce5caee63777d2782b46d",
+  "usage": {
+    "input_images": 2,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M09_UW_LABORATORIUM_TABLICA_K1_v1.jpg",
+  "bytes": 379757,
+  "sha256": "d34020111b63f8157562e9e1db4653e99fcf346052b1d393a49a729c5dfa92af",
+  "estimated_usd_min": 0.036,
+  "estimated_usd_max": 0.051,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 24.303,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-10T20:33:52Z",
+  "temat": "REF-sc7-sc8-GENERACJA r1",
+  "pozycja": "P1 Lab K1",
+  "wariant": 1,
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the first input image as the master image of this exact laboratory: keep exactly the same architecture, materials, furniture, colours, night light and drawing style, and do not redesign anything. Use the second input image only for the look of the door leaf (a plain smooth wooden door with a lever handle); ignore the rest of its room layout. Room plan (north, east, south and west are only working labels of the plan, not compass directions): the large dark-green blackboard with a wooden frame and a chalk tray is on the north wall; the east wall has two large windows separated by one pillar, with night and city lights outside and a window sill below; in front of the windows stands a wooden table with a desk lamp and papers; the west wall has one continuous laboratory counter with drawers, a desk lamp and loose papers; the south wall, opposite the blackboard, has the only door of the room: plain smooth wooden, closed, slightly east of the middle of the wall, lever handle on the right side of the leaf and hinges on the left as seen from inside the room. Two empty wooden chairs stand about 1.5 m in front of the blackboard, side by side, seats facing the blackboard. Light: night, warm desk lamps, no overhead fluorescent lights; faded warm-neutral palette as in the master image. Camera K1: standing at eye height in the corner by the windows, at the right end of the blackboard, looking diagonally south-west into the room (two vanishing points). The blackboard runs along the right edge of the frame. On the far wall is the long laboratory counter with drawers, lamp and papers; this far wall meets the blackboard wall in the far corner. On the frame-left side is the south wall, parallel to the blackboard, with the only wooden door, closed, closer to the camera than the middle of that wall, handle on the right, hinges on the left. The two empty chairs stand about 1.5 m in front of the blackboard, seats facing it. No door on the blackboard wall, no counter on the wall opposite the blackboard. The room is empty. Do NOT include: people, human figures, faces or silhouettes of people; animals; any text, letters, numbers, readable signs, writing on boards or screens, posters with writing, logos or watermarks; speech bubbles, panel borders or frames; a second door; any furniture or props other than those described.",
+  "wejscia": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    },
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_widok_S",
+      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_widok_S.jpg",
+      "sha256": "d99f0b56379091a3091f3a83022fc0973bc70aff233d9f5f104815a8baf6a5ff"
+    }
+  ],
+  "zrodla_opisu": "KP2 w. 158-171; ST w. 305 (UJ8-02, geometria K1); ST w. 308 (UJ8-05-06, krzesla ok. 1,5 m) i KP2 w. 222 (krzesla); BR w. 120-125",
+  "koszt_usd_szacunek_gorny": 0.051,
+  "stan": "TYMCZASOWA, do oceny Evaluatora i zatwierdzenia wlasciciela (ECHO-261)",
+  "data": "2026-12-10"
+}

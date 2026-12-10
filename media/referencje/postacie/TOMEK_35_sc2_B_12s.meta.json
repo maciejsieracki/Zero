@@ -1,0 +1,23 @@
+{
+ "id": "TOMEK_35_sc2_B_12s",
+ "kind": "klatka_z_wideo",
+ "temat": "REF-sc7-sc8-GENERACJA r1",
+ "zrodlo_wideo": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4",
+ "zrodlo_wideo_sha256": "3edadcd491098cc5c0d89a342baebb0eebb7271e6ffc4e7552e9afb0530e3548",
+ "czas_s": 12.0,
+ "klatka_nr_24fps": 288,
+ "ujecie": "S2-B",
+ "tresc_wg_inwentarza": "Tomek ¾ w prawo, zbliżenie",
+ "polecenie": "ffmpeg -i media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4 -ss 12.0 -frames:v 1 -an -c:v png media/referencje/postacie/TOMEK_35_sc2_B_12s.png",
+ "narzedzie": "ffmpeg 6.1.1",
+ "skalowanie": "brak (854x480, rozdzielczosc zrodla)",
+ "format": "PNG",
+ "file": "TOMEK_35_sc2_B_12s.png",
+ "bytes": 657257,
+ "sha256": "808be8d0496864d35539f6aa029d973d93ce2b44c3e6625b7dd227a0083ecdfb",
+ "koszt_usd": 0.0,
+ "odbior": "przyjete wideo sc. 2, DEC w. 129 (ECHO-121); stan referencji: ECHO-260, DEC w. 1717-1718",
+ "podstawa": "media/referencje/INWENTARZ_REF_sc7_sc8.md par. 4b",
+ "ryzyko": "480p (inwentarz par. 4b)",
+ "created_at": "2026-12-10"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "M09_UW_LABORATORIUM_tablica_B_v1",
+  "kind": "obraz",
+  "tool_version": "1.1.0",
+  "model": "dola-seedream-5-5-261028",
+  "size": "2560x1440",
+  "output_format": "jpeg",
+  "response_format": "b64_json",
+  "watermark": false,
+  "prompt_sha256": "371f57d37f3fb720418a8f4a773f4e60829b7590267af8089364d074a64d08e8",
+  "prompt_chars": 1244,
+  "reference_ids": [
+    "M09_UW_LABORATORIUM_TABLICA_glowny"
+  ],
+  "references": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    }
+  ],
+  "spec_hash": "88cbc77ced21ebb82b1ac6695e68c9fa237e5d719e8fff0631db8e02dc14b744",
+  "usage": {
+    "input_images": 1,
+    "generated_images": 1,
+    "output_tokens": 14400,
+    "total_tokens": 14400
+  },
+  "usage_output_tokens": 14400,
+  "file": "M09_UW_LABORATORIUM_tablica_B_v1.jpg",
+  "bytes": 349987,
+  "sha256": "56f55ce3e51966bbd5c7a036a2e2ccd9e169bfcdd85729fab7c3b69659569f87",
+  "estimated_usd_min": 0.028,
+  "estimated_usd_max": 0.043,
+  "actual_usd": null,
+  "actual_usd_note": "cena obrazu NIEPOTWIERDZONA; limit liczy szacunek gorny",
+  "elapsed_s": 19.582,
+  "reason": "brak wyniku",
+  "created_at": "2026-12-10T20:37:06Z",
+  "temat": "REF-sc7-sc8-GENERACJA r1",
+  "pozycja": "P4 tablica stan B (insert K3)",
+  "wariant": 1,
+  "prompt_en": "Anime background reference image. Style: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, no film grain, no photographic look, 16:9 widescreen composition. Use the input image as the master image of this exact blackboard: the same dark-green board, the same wooden frame and chalk tray, the same ochre wall, the same diagram of rectangles and arrows in white and yellow chalk, the same night lamp light and drawing style. Camera K3: straight-on insert of the blackboard from the room, the whole board with its frame and chalk tray filling the 16:9 frame. Blackboard state B: keep every line of the existing diagram exactly as in the master image and add only two new marks between the two middle rectangles of the diagram: one short new arrow in white chalk and one small check mark in yellow chalk. On the chalk tray lie one white chalk stick and one yellow chalk stick. Nothing on the board reads as letters or digits. Do NOT include: people, human figures, hands, faces or silhouettes of people; any text, letters, numbers, readable signs, logos or watermarks; speech bubbles, panel borders or frames; any other new marks on the board.",
+  "wejscia": [
+    {
+      "id": "M09_UW_LABORATORIUM_TABLICA_glowny",
+      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    }
+  ],
+  "zrodla_opisu": "KP2 w. 218-220; BR w. 125; ST w. 309 i 317 (biala strzalka i zolty znak miedzy srodkowymi prostokatami)",
+  "koszt_usd_szacunek_gorny": 0.043,
+  "stan": "TYMCZASOWA, do oceny Evaluatora i zatwierdzenia wlasciciela (ECHO-261)",
+  "data": "2026-12-10"
+}

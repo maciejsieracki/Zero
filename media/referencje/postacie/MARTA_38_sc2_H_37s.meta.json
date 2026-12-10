@@ -1,0 +1,23 @@
+{
+ "id": "MARTA_38_sc2_H_37s",
+ "kind": "klatka_z_wideo",
+ "temat": "REF-sc7-sc8-GENERACJA r1",
+ "zrodlo_wideo": "media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4",
+ "zrodlo_wideo_sha256": "3edadcd491098cc5c0d89a342baebb0eebb7271e6ffc4e7552e9afb0530e3548",
+ "czas_s": 37.0,
+ "klatka_nr_24fps": 888,
+ "ujecie": "S2-H",
+ "tresc_wg_inwentarza": "Marta stojąca, kurtka, kok",
+ "polecenie": "ffmpeg -i media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4 -ss 37.0 -frames:v 1 -an -c:v png media/referencje/postacie/MARTA_38_sc2_H_37s.png",
+ "narzedzie": "ffmpeg 6.1.1",
+ "skalowanie": "brak (854x480, rozdzielczosc zrodla)",
+ "format": "PNG",
+ "file": "MARTA_38_sc2_H_37s.png",
+ "bytes": 597613,
+ "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da",
+ "koszt_usd": 0.0,
+ "odbior": "przyjete wideo sc. 2, DEC w. 129 (ECHO-121); stan referencji: ECHO-260, DEC w. 1717-1718",
+ "podstawa": "media/referencje/INWENTARZ_REF_sc7_sc8.md par. 4b",
+ "ryzyko": "480p (inwentarz par. 4b)",
+ "created_at": "2026-12-10"
+}
