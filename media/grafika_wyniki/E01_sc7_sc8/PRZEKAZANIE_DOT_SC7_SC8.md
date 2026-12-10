@@ -33,3 +33,5 @@ Nowy czat ZERO prowadzi produkcję i orkiestrację pozostałych klatek. Dot domy
 4. Zachowuj historię P01/P02. Nowe kwalifikowane PNG (natywny i HD) plus raport, adekwatne źródło/dawca/maska, pełne dane K-52 i SHA umieszczaj w osobnych katalogach wersji. Odczytaj pliki po zapisie na tej samej gałęzi. Nie uruchamiaj płatnego API bez odrębnej pewnej zgody.
 
 [Obieg weryfikacji przez Git i odpowiedzi GRAF-API](../../grafika_brief/OBIEG_WERYFIKACJI_GIT.md)
+
+- UJ8-20 START R3 (v3), scena 7, K-007. AutoBot EVAL PASS i odrębny Final Control PASS. Publikacja i odczyt zwrotny Git 14/14 plików ze zgodnymi SHA-256. Natywny 1672×941 `b51c8a7ec28880103ea366e859088bb861331ccdcdd2fdb6e07039100fe41754`, eksport 1920×1080 `7d3b8421760fc8d9f55ac47fd94fe9f62cbc59d77ff794311f14add132904af8`. [Pakiet, EVAL.md, FC.md i K-52](https://github.com/maciejsieracki/Zero/tree/1fad01aec3e81b8714dcd24a09a99a3f2ea856c6/media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/UJ8-20_START_R3). Odbiór Wideo oczekuje. Dalszy obieg prowadzi [rejestr Wideo](../../grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md).
