@@ -1782,3 +1782,8 @@ Decyzje techniczne (ECHO-245):
   3. Po FC referencji: SEEDREAM-G-REF-PODPIECIE, potem pilot 3 klatek (0,177 USD), Evaluator na każdy obraz, FC, pokazanie właścicielowi.
   4. Klatki zależne od Q98–Q102 (UJ9-02, -04, -05, P5, P6) czekają.
 - **Koszt:** w ramach ECHO-254 (limit 7 USD, wydane 0,271 USD). Referencje ≈0,61 + pilot 0,177 = ≈0,79 USD.
+
+### ECHO-262 (2026-12-10): ZASADA STAŁA, praca nie czeka na pytania
+- **Właściciel (dosłownie):** „Jeżeli nie masz odpowiedzi na jakieś rzeczy, bierzesz następne rzeczy i robisz, aż zrobisz wszystkie, a później wrócimy do tych, gdzie dawałeś pytania.”
+- **Zasada:** temat, który czeka na odpowiedź właściciela, stoi sam. Orkiestrator obsadza wolne miejsca kolejnymi niezablokowanymi tematami z REJESTR, aż kolejka się wyczerpie. Pytania właściciel rozstrzyga hurtem później. Lista otwartych pytań leży w PRZEKAZANIE.
+- **Skutek natychmiastowy:** startują równolegle BRAMKA-ODBIORY-SYNC i DOKI-sc9-12-KOSMETYKA (niezależne obszary).

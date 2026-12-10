@@ -28,6 +28,7 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 - Ponowne użycie referencji (ECHO-260): pomieszczenie lub postać, które już wystąpiły i mają przyjęty obraz, bierzemy z istniejącego obrazu. Nową referencję generujemy tylko dla rzeczy, które pojawiają się po raz pierwszy, albo dla brakującego widoku. Taki nowy obraz robimy z istniejącego jako wejścia.
 - Kolejność (ECHO-259): najpierw komplet przyjętych referencji postaci i pomieszczeń, potem klatki. Pierwsza generacja w Seedream 5.5, kolejne z referencjami (ECHO-257).
 - Każdą pracę zleca się subagentom (polecenie właściciela, 2026-12-10).
+- Praca nie czeka na pytania (ECHO-262): po zadaniu pytania biorę kolejne niezablokowane tematy. Otwarte pytania do właściciela: Q98–Q102 (mapowanie w DECYZJE, zamknięcie REF-INWENTARZ).
 
 ## Twardy bit
 
