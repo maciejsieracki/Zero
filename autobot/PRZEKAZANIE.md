@@ -61,3 +61,5 @@ Następne Q = Q95. Następne ECHO = ECHO-247.
 - PORZADKI-sc7-sc8-02 ZAMKNIĘTY (FC 0b84b59, 5 rund). UJ8-11 zwolnione dla sesji graficznej.
 - GRAF-sc7-D2-BRIEF: Operator r1 uruchomiony (zapis 5c361d8). Po nim Evaluator → FC → sygnał D2 do sesji graficznej.
 - Sesja graficzna: GRAF-API-004 od 21:00; ostatni jej commit na gałęzi głównej 80814d6 (poprawka UJ8-12 do ponownej weryfikacji).
+- 80814d6 (UJ8-12 v2) wrzucił właściciel albo jego czat, nie sesja graficzna. Sesja weryfikuje to jako GRAF-API-005 (a1aa6a7). Brak pliku natywnego i masek, więc spodziewany WAIT procesowy.
+- Otwarte pytanie do właściciela: czy jego czat wrzuca poprawki klatek równolegle z sesją graficzną od 21:00? Zasada robocza do odpowiedzi: przed każdą klatką sesja robi pull; jeśli klatka od właściciela już jest, sesja jej nie generuje, tylko ją weryfikuje.
