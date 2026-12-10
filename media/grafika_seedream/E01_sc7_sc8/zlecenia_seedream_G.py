@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """Zlecenia Seedream 5.5 wg sekcji G STATUS (temat KLATKI-sc7-sc8-SEEDREAM-G, ECHO-258), runda 3 (limit 650, K1/K2 doslownie, M10_mirrored pochodna).
+SEEDREAM-G-REF-PODPIECIE r1: przyjete referencje ECHO-263 (plik przyjec PRZYJETE_REF_sc7_sc8.json) podpiete do UJ8-16;
+bramka referencji (sciezka + sha256 z pliku przyjec, pozycje planu z inwentarza par. 4) blokuje --generuj kodem 2.
+Pilot tylko UJ8-16 (DT-PILOT-sc7); UJ8-16 zablokowana w kodzie, bo jest w kolejce grafika (tabela A, paczka 02).
 
 Nowy skrypt obok `zlecenia_seedream_sc7_sc8.py` (stary skrypt, jego JSON i wyniki `wyniki/pilot/` bez zmian).
 
@@ -41,7 +44,7 @@ REJESTR = TU + 'REJESTR_WYDATKOW_SEEDREAM.json'
 WYNIKI_PILOTA = TU + 'wyniki/pilot_g'
 LIMIT_LACZNY_USD = 7.0   # ECHO-254
 LIMIT_PILOTA_USD = 0.30  # ECHO-258 (tresc A: limit 0,30 USD)
-PILOT = ('UJ8-02_START', 'UJ8-16_START', 'UJ9-16_START')   # EVAL_G_r1 U3: lista pilota w kodzie, inna klatka -> kod 2
+PILOT = ('UJ8-16_START',)   # DT-PILOT-sc7 (DECYZJE): tylko UJ8-16; UJ8-02 u grafika, UJ9-16 odlozone (ECHO-269); inna klatka -> kod 2
 # EVAL_G_r1 U1: w repo brak udokumentowanego limitu dlugosci promptu Seedream (RYZYKO: obciecie po stronie API).
 # Twardy limit w kodzie: prompt dluzszy niz LIMIT_SLOW slow -> --generuj odmawia z kodem 2. Limit 650: decyzja A
 # orkiestratora (DECYZJE w. 1751; wierny UJ8-02 ma 645 slow, wczesniej 550 wg w. 1747). Skroty w promptach pilota tylko
@@ -79,6 +82,12 @@ SIZE = '2560x1440'   # 16:9, seedream_client.py:21-22,61-62
 # Zdjecie bramki = wpis (plik:linia decyzji) przez Operatora generacji, z przypisem.
 ECHO_259_KOMPLET_REFERENCJI = None
 ECHO_259_ZRODLO = (DEC, 1703, 'także przed pilotem z ECHO-258')
+# SEEDREAM-G-REF-PODPIECIE: niezaleznie od stalej (ktora zdejmuje orkiestrator osobnym commitem) bramka referencji czyta
+# plik przyjec (sciezka + sha256, ECHO-263) i inwentarz (par. 4: ktore pozycje planu obejmuja klatke). Brak, zmiana SHA,
+# przyjeta pozycja ani nie dolaczona, ani nie wylaczona z powodem, albo brak wymaganego opisu slownego -> kod 2.
+PRZYJETE = 'media/referencje/PRZYJETE_REF_sc7_sc8.json'
+KP2 = 'docs/produkcja/wideo/KARTY_UJEC_P2.md'
+INSTR = 'media/grafika_brief/INSTRUKCJA_DLA_CZATU.md'
 
 # --- Referencje: id -> (sciezka, rola EN, odbior [(plik, linia, kotwica)] albo [] gdy wejscie tylko z mocy wiersza G)
 POST = 'media/referencje/postacie/'
@@ -135,6 +144,12 @@ REF = {
     'S2H': ('media/scena2/wideo/S2-H_klatka_3.5s.png',
             'earlier-scene frame: ONLY the cabinet model, not its camera or angle',
             [(DEC, 129, 'Akceptacja sceny 2'), ('docs/produkcja/wideo/KARTY_UJEC_scena6.md', 578, 'S2-H')]),
+    'K2_V2': (MIEJ + 'M09_UW_LABORATORIUM_TABLICA_K2_v2.jpg',
+              'the same laboratory from this camera corner: blackboard at the left edge, windows, lamp table and door; '
+              'not the bench position or the chairs',
+              [(DEC, 1797, 'ECHO-263: Q103 = A'), (INW, 49, '| P2 | Lab K2 szeroki')]),
+    'TABLICA_B': (MIEJ + 'M09_UW_LABORATORIUM_tablica_B_v3.jpg', 'the chalk drawing on the blackboard only, not its camera or chalk sticks',
+                  [(DEC, 1797, 'ECHO-263: Q103 = A'), (INW, 51, '| P4 | Tablica stan B')]),
     'DYZURNA': (POST + 'DYZURNA_30_glowny.jpg', 'duty-officer reference: her face, hair and clothes only, not the pose or background', []),
     'DYZURNA_34': (POST + 'DYZURNA_30_3_4_lewo.jpg', 'duty-officer reference, three-quarter view: face, hair, clothes only', []),
 }
@@ -367,7 +382,8 @@ OD_NOWA = {
           'The window is at the left edge; Vera on the left and Marek on the right sit on chairs, both with closed mouths.')],
     negG=[], konflikt=[]),
  'UJ8-16 START': dict(
-    opis=(BR, 624, 'CAMERA K2'), neg=(BR, 629, 'Vera in the foreground'), refy=['M09', 'VERA', 'MAREK'],
+    opis=(BR, 624, 'CAMERA K2'), neg=(BR, 629, 'Vera in the foreground'), refy=['M09', 'K2_V2', 'TABLICA_B', 'VERA', 'MAREK'],
+    ref_wylaczone={},   # pozycje inwentarza obejmujace UJ8-16: P2 (K2_V2) i P4 (TABLICA_B), obie dolaczone
     podst=[('SHOT: medium shot of Marek standing at the laboratory bench, turned toward it, his face in three-quarter view from '
             'the front-right, eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands. Vera sits '
             'farther from the camera at the LEFT edge of the frame, softly out of focus, looking at him. Matter-of-fact face, '
@@ -386,7 +402,14 @@ OD_NOWA = {
          (318, ['tablica przy lewej krawędzi, dwa okna, drzwi (zawiasy po lewej, klamka po prawej), blat zachodni z prawej'],
           'Layout: the blackboard along the LEFT frame edge, two windows, the closed door (hinges left, handle right), the '
           'laboratory bench frame-RIGHT.'),
-         (318, ['Marek (twarz, koszula, dłonie na stosie)'], 'Marek\'s hands rest on the pile of paper sheets.')],
+         (318, ['Marek (twarz, koszula, dłonie na stosie)'], 'Marek\'s hands rest on the pile of paper sheets.'),
+         ((DEC, 1797), ['blat tylko pod ścianą W', 'K2 v2 nie jest wejściem obrazowym klatek z widocznym blatem'],
+          'The long bench with drawers stands ONLY along the west wall, frame-RIGHT near the camera; no bench on the door wall.'),
+         ((KP2, 166), ['blatu zachodniego ok. 1,5 m', 'od krzesła Very do drzwi'],
+          'Free floor about one and a half metres from the chairs to the bench; a clear path from Vera\'s chair to the door.'),
+         ((DEC, 1797), ['kredy 1+1'], 'ONE white and ONE yellow chalk stick lie on the blackboard ledge.')],
+
+
     negG=[], konflikt=[]),
  'UJ8-17 START': dict(
     opis=(BR, 648, 'CAMERA K1'), neg=(BR, 653, 'open door'), refy=['M09', 'VERA', 'MAREK'], podst=[],
@@ -532,6 +555,8 @@ BLOKADY['UJ9-02 START'] = ('pytania do wlasciciela: S4 dyzurna, S5 tylna sciana,
 BLOKADY['UJ9-04 START'] = ('pytania do wlasciciela: DU-1 Palac w oknie i rece Marty (inwentarz par. 6 pkt 3, 5)', INW, 82,
                            'UJ9-04, ręce Marty')
 BLOKADY['UJ9-05 START'] = ('pytanie do wlasciciela: DU-1 Palac w oknie (inwentarz par. 6 pkt 3)', INW, 80, 'DU-1, Pałac Kultury')
+# Kolejka grafika (EVAL_PLAN_sc7_KOMPLET_r1, sprawdzone u zrodla): tabela A instrukcji grafika "gotowy", wynik w paczce 02 (de4b822).
+BLOKADY['UJ8-16 START'] = ('w kolejce grafika (tabela A, paczka 02 de4b822): pilot wstrzymany do potwierdzenia grafika', INSTR, 109, '| 15 | UJ8-16 | B1 | B1 | gotowy |')
 for _k in DU3:
     BLOKADY[_k] = ('DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)', ST, 342, 'DU-3. Edycje maską')
 BLOKADY_ZDJETE = {}   # D6 zdjete: G pkt (g) w. 350/354 i ECHO-224; brak wpisow D6 w BLOKADY (UJ9-10 tylko DU-2)
@@ -726,6 +751,92 @@ def buduj():
             'zlecenia': zl}
 
 
+def przyjete():
+    with open(os.path.join(REPO, PRZYJETE), encoding='utf-8') as f:
+        return json.load(f)
+
+
+def _kody(komorka):
+    """'UJ8-04, -16…-18' -> {'UJ8-04', 'UJ8-16', 'UJ8-17', 'UJ8-18'}; '-05-06' -> 'UJ8-05-06'."""
+    out, pref = set(), None
+    for t in [x.strip() for x in komorka.split(',') if x.strip()]:
+        m = re.match(r'^(UJ\d)?-?(\d\d)(?:(…|-)-?(\d\d))?$', t)
+        if not m or not (m.group(1) or pref):
+            raise ValueError(f'{INW}: nieczytelny zapis ujec "{t}"')
+        pref = m.group(1) or pref
+        a, sep, b = int(m.group(2)), m.group(3), m.group(4)
+        if sep == '…':
+            out |= {f'{pref}-{n:02d}' for n in range(a, int(b) + 1)}
+        elif sep == '-':
+            out.add(f'{pref}-{a:02d}-{b}')
+        else:
+            out.add(f'{pref}-{a:02d}')
+    return out
+
+
+def pozycje_inwentarza():
+    """Inwentarz par. 4 (plan brakujacych): pozycja P -> zbior kodow klatek z kolumny "Ujecia"."""
+    with open(os.path.join(REPO, INW), encoding='utf-8') as f:
+        L = f.read().split('\n')
+    i = next(n for n, s in enumerate(L) if s.startswith('## 4. PLAN'))
+    out = {}
+    for s in L[i + 1:]:
+        if s.startswith('## ') or s.startswith('### '):
+            break
+        c = [x.strip() for x in s.strip().strip('|').split('|')]
+        if s.startswith('| P') and re.fullmatch(r'P\d', c[0]):
+            out[c[0]] = _kody(c[2])
+    return out
+
+
+def bramka_ref(z, prz=None, poz=None):
+    """Bramka ECHO-259 powiazana z inwentarzem i plikiem przyjec. Zwraca liste problemow (pusta = komplet)."""
+    prz = prz or przyjete()
+    poz = poz if poz is not None else pozycje_inwentarza()
+    pr = []
+    a, n, kot = prz['decyzja']['zrodlo'], prz['decyzja']['linia'], prz['decyzja']['kotwica']
+    if kot not in linia(a, n):
+        pr.append(f'plik przyjec: brak kotwicy decyzji {a}:{n}')
+    for e in prz['referencje']:   # integralnosc calego kompletu: zmiana dowolnej przyjetej referencji blokuje
+        if e['inwentarz_kotwica'] not in linia(INW, e['inwentarz_linia']):
+            pr.append(f'{e["id"]}: brak kotwicy inwentarza {INW}:{e["inwentarz_linia"]}')
+        if not os.path.exists(os.path.join(REPO, e['plik'])):
+            pr.append(f'{e["id"]}: brak pliku {e["plik"]}')
+        elif sha256(e['plik']) != e['sha256']:
+            pr.append(f'{e["id"]}: SHA {sha256(e["plik"])[:12]} != przyjete {e["sha256"][:12]} ({PRZYJETE})')
+    if not z.get('prompt'):
+        return pr
+    po_pliku = {e['plik']: e for e in prz['referencje']}
+    ids = {r['id']: r for r in z['referencje']}
+    kod = z['klatka'].split()[0]
+    wyl = OD_NOWA.get(z['klatka'], {}).get('ref_wylaczone', {})
+    for p, kody in sorted(poz.items()):
+        if kod not in kody:
+            continue
+        wp = [e for e in prz['referencje'] if e['pozycja_inwentarza'] == p]
+        if not wp:
+            pr.append(f'{p}: pozycja inwentarza obejmuje {kod}, brak przyjetej referencji w {PRZYJETE} (WSTRZYMANE)')
+        for e in wp:
+            if e['id'] not in ids and e['id'] not in wyl:
+                pr.append(f'{p} ({e["id"]}): przyjeta, ale ani wejsciem, ani wylaczona z powodem (ref_wylaczone)')
+    lab = False
+    for r in z['referencje']:
+        e = po_pliku.get(r['plik'])
+        if not e:
+            continue
+        lab = lab or e.get('pomieszczenie') == prz['opis_slowny_lab']['dotyczy_pomieszczenia']
+        if r['sha256'] != e['sha256']:
+            pr.append(f'{z["id"]}:{r["id"]}: SHA zadania {str(r["sha256"])[:12]} != przyjete {e["sha256"][:12]}')
+        for fr in e.get('warunek_wejscia', {}).get('prompt_musi_zawierac', []):
+            if fr not in z['prompt']:
+                pr.append(f'{z["id"]}:{r["id"]}: wejscie tylko z jawnym nadpisaniem w prompcie ("{fr}"; {e["warunek_wejscia"]["zrodlo"]})')
+    if lab:
+        for fr in prz['opis_slowny_lab']['frazy_w_prompcie']:
+            if fr not in z['prompt']:
+                pr.append(f'{z["id"]}: brak opisu slownego ECHO-263 ("{fr}")')
+    return pr
+
+
 def zakazane_obrazy(z):
     """Pliki GPT tej klatki: sciezki z wiersza G, obraz_wadliwy starego JSON i kazdy plik w W z kodem klatki w nazwie."""
     kod = z['klatka'].split()[0]
@@ -832,6 +943,10 @@ def kontrola(d):
         z = g.get(pid.replace('_', ' '))
         if not z or not z['prompt']:
             bledy.append(f'klatka pilota {pid} bez promptu')
+    try:
+        bledy += [f'bramka referencji: {x}' for x in bramka_ref({'prompt': None})]
+    except (FileNotFoundError, KeyError, StopIteration, json.JSONDecodeError) as e:
+        bledy.append(f'plik przyjec albo inwentarz nieczytelny: {type(e).__name__} {e}')
     return bledy
 
 
@@ -843,7 +958,8 @@ def pilot_niegotowy(d):
         z = g[pid]
         pw = [w for w, b in (('blokada', z['blokada']), ('konflikt', z['konflikty']),
                              (f'{z.get("slowa")} slow > limit {LIMIT_SLOW}', z.get('za_dlugi')),
-                             ('brak pliku referencji', not all(r['istnieje'] and r['odbior'] for r in z['referencje']))) if b]
+                             ('brak pliku referencji', not all(r['istnieje'] and r['odbior'] for r in z['referencje'])),
+                             ('bramka referencji: ' + '; '.join(bramka_ref(z)), bramka_ref(z))) if b]
         if pw:
             out.append(f'{pid}: {", ".join(pw)}')
     return out
@@ -882,12 +998,16 @@ def dry_run(argv):
     if tylko and len(wyb) != len(set(tylko)):
         bledy.append(f'nieznane ID w --tylko: {sorted(set(tylko) - {z["id"] for z in wyb})}')
     print(f'DRY-RUN (bez --generuj): nic nie wyslano. Zrodlo FIX: G ({ST}:{G_LINIE[0]}-{G_LINIE[1]})')
+    prz, poz = przyjete(), pozycje_inwentarza()
+    po_pliku = {e['plik']: e for e in prz['referencje']}
     for z in wyb:
         brak = [r['id'] for r in z.get('referencje', []) if not r['istnieje']]
         stan = ('ZABLOKOWANA: ' + z['blokada']['powod']) if z['blokada'] else \
                ('KONFLIKT ZRODEL (generacja kod 2)' if z['konflikty'] else
                 ('OCZEKUJE NA PLIK REFERENCJI ' + ','.join(brak) + ' (kod 2)' if brak else
-                 (f'ZA DLUGI PROMPT (> {LIMIT_SLOW} slow, kod 2)' if z.get('za_dlugi') else ('gotowa' if z['prompt'] else '-'))))
+                 (f'ZA DLUGI PROMPT (> {LIMIT_SLOW} slow, kod 2)' if z.get('za_dlugi') else
+                  (f'REFERENCJE NIEKOMPLETNE ({len(bramka_ref(z, prz, poz))} problemow bramki, kod 2)' if z['prompt'] and
+                   bramka_ref(z, prz, poz) else ('gotowa' if z['prompt'] else '-')))))
         k = f"{z['koszt_usd'][MODEL]:.3f} USD" if z['koszt_usd'] else '-'
         sl = z.get('slowa', '-')
         print(f"  {z['id']:<16} {z['tryb']:<8} wej={len(z['obrazy_zadania']):>2} slow={sl!s:>4} koszt={k:<10} "
@@ -907,7 +1027,12 @@ def dry_run(argv):
               + (f'; spoza listy PILOT: {", ".join(poza)}' if poza else ''))
         for z in wyb:
             for o in z['obrazy_zadania']:
-                print(f'    {z["id"]}: {o["plik"]} sha={o["sha256"][:12]}')
+                e = po_pliku.get(o['plik'])
+                st = (f'PRZYJETA ECHO-263 ({e["pozycja_inwentarza"]}), SHA {"ZGODNE" if e["sha256"] == o["sha256"] else "NIEZGODNE"} '
+                      f'z {PRZYJETE}') if e else 'odbior wczesniejszy (pole odbior w JSON)'
+                print(f'    {z["id"]}: {o["plik"]} sha={o["sha256"][:12]} {st}')
+            for x in bramka_ref(z, prz, poz):
+                print(f'    {z["id"]}: BRAMKA REFERENCJI: {x}')
     for x in pilot_niegotowy(d):
         print(f'PILOT NIEGOTOWY (--generuj odmowi, kod 2): {x}')
     print(f'Rejestr wydatkow: {wydane:.3f} USD z limitu {LIMIT_LACZNY_USD:.2f} USD')
@@ -972,6 +1097,10 @@ def generuj(argv):
     poza = [x for x in tylko if x not in PILOT]
     if poza:
         print(f'ODMOWA: pilot tylko z listy w kodzie ({", ".join(PILOT)}); spoza listy: {", ".join(poza)}. Nic nie wyslano.')
+        return 2
+    bram = [f'{z["id"]}: {x}' for z in wyb for x in bramka_ref(z)]
+    if bram:
+        print(f'ODMOWA: bramka ECHO-259 (referencje, {PRZYJETE} i inwentarz): {"; ".join(bram)}. Nic nie wyslano.')
         return 2
     bledy = kontrola(d)
     if bledy:

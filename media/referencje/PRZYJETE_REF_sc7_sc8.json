@@ -1,0 +1,27 @@
+{
+ "opis": "Plik przyjec referencji sc. 7-8 (temat SEEDREAM-G-REF-PODPIECIE). Bramka ECHO-259 w zlecenia_seedream_G.py czyta ten plik i inwentarz: sciezka + sha256 kazdej przyjetej referencji musza sie zgadzac z plikiem na dysku, a kazda pozycja planu inwentarza (par. 4) obejmujaca klatke musi byc wejsciem albo jawnie wylaczona z powodem.",
+ "decyzja": {"zrodlo": "autobot/DECYZJE.md", "linia": 1797, "kotwica": "ECHO-263: Q103 = A", "stan": "PRZYJETA (TYMCZASOWA -> PRZYJETA)"},
+ "inwentarz": "media/referencje/INWENTARZ_REF_sc7_sc8.md",
+ "fc": "media/referencje/FC_REF_GENERACJA.md",
+ "opis_slowny_lab": {
+  "zasada": "ECHO-263 i zastrzezenie FC (FC_REF_GENERACJA.md w. 31-35): roznice kompletu korygowane opisem slownym w kazdej klatce lab wg KP2 w. 166 i 222. Klatka, ktora ma wejscie z pomieszczenia M09 z tego pliku, musi miec w prompcie ponizsze frazy.",
+  "dotyczy_pomieszczenia": "M09",
+  "frazy_w_prompcie": ["about one and a half metres in front of the board, seats facing it", "ONE white and ONE yellow chalk stick", "about one and a half metres from the chairs to the bench", "stands ONLY along the west wall"]
+ },
+ "referencje": [
+  {"id": "K1_R2_V1", "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K1_r2_v1.jpg", "sha256": "55dd88a7854ff900f88535d88d7feea55d38a836fbf8b9e2afbea33ec7d58522", "pomieszczenie": "M09", "pozycja_inwentarza": "P1", "inwentarz_linia": 48, "inwentarz_kotwica": "| P1 | Lab K1", "eval": "media/referencje/EVAL_REF_P1_K1_r2.md",
+   "uwagi_fc": ["sala wezsza niz w K4 (ok. 3 m wobec 5 m): szerokosc slowami (FC w. 16)", "krzesla ok. 0,5 m od tablicy: polozenie slowami wg KP2 w. 166, 222 (FC w. 17)"]},
+  {"id": "K2_V2", "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K2_v2.jpg", "sha256": "8981b7b6603a1fb2ea190a1ef95e92199b24b3fae8d172529924b7829d1379da", "pomieszczenie": "M09", "pozycja_inwentarza": "P2", "inwentarz_linia": 49, "inwentarz_kotwica": "| P2 | Lab K2 szeroki", "eval": "media/referencje/EVAL_REF_P2_K2_r1.md",
+   "uwagi_fc": ["najslabszy wezel kompletu (FC w. 3)", "blat przy scianie S z drzwiami; w K1 ten odcinek pusty (FC w. 15)", "K2 v2 nie jest wzorcem blatu ani wejsciem obrazowym klatek z widocznym blatem bez slownego nadpisania (FC w. 33; DEC w. 1797)"],
+   "warunek_wejscia": {"prompt_musi_zawierac": ["stands ONLY along the west wall"], "zrodlo": "autobot/DECYZJE.md:1797 (ECHO-263); media/referencje/EVAL_REF_P2_K2_r1.md:26"}},
+  {"id": "K4_V3", "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K4_v3.jpg", "sha256": "7bc14ee78db8e66c96e41b5ec9d750968263ad3a295237ef0abcc0556ba292c8", "pomieszczenie": "M09", "pozycja_inwentarza": "P3", "inwentarz_linia": 50, "inwentarz_kotwica": "| P3 | Lab K4", "eval": "media/referencje/EVAL_REF_P3_K4_r1.md",
+   "uwagi_fc": ["krzesla przy scianie S: polozenie slowami wg KP2 w. 166, 222 (FC w. 17)", "cienki pret przy scianie za stolikiem pominac (EVAL P3 nota 2)"]},
+  {"id": "TABLICA_B", "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_tablica_B_v3.jpg", "sha256": "207465d6b99202350b3667f5e1731fd197e62a4f41e7d6909926ceaa54cad1ad", "pomieszczenie": "M09", "pozycja_inwentarza": "P4", "inwentarz_linia": 51, "inwentarz_kotwica": "| P4 | Tablica stan B", "eval": "media/referencje/EVAL_REF_P4_tablica_B_r1.md",
+   "uwagi_fc": ["kredy 2+2 zamiast 1+1: z obrazu tylko tresc tablicy, kredy 1+1 slowami (FC w. 18, 35)"]},
+  {"id": "TOMEK_SC2_A", "plik": "media/referencje/postacie/TOMEK_35_sc2_A_5s.png", "sha256": "7cb7b3b8c5f68651e7ec45eb156966d58865675e40a548fd25daf2e672ca9c36", "pozycja_inwentarza": "4b", "inwentarz_linia": 62, "inwentarz_kotwica": "TOMEK_35_sc2_A_5s.png", "eval": "media/referencje/EVAL_REF_klatki_sc2_r1.md", "uwagi_fc": ["480p; kadr uciety pod kolanami (EVAL sc2)"]},
+  {"id": "TOMEK_SC2_B", "plik": "media/referencje/postacie/TOMEK_35_sc2_B_12s.png", "sha256": "808be8d0496864d35539f6aa029d973d93ce2b44c3e6625b7dd227a0083ecdfb", "pozycja_inwentarza": "4b", "inwentarz_linia": 63, "inwentarz_kotwica": "TOMEK_35_sc2_B_12s.png", "eval": "media/referencje/EVAL_REF_klatki_sc2_r1.md", "uwagi_fc": ["480p; usta otwarte (mowa)"]},
+  {"id": "TOMEK_SC2_F", "plik": "media/referencje/postacie/TOMEK_35_sc2_F_29s.png", "sha256": "0e174a32b89a8eef23a8d16cf1b218d050cb88acb0f069c181bd2fae00dedcd5", "pozycja_inwentarza": "4b", "inwentarz_linia": 64, "inwentarz_kotwica": "TOMEK_35_sc2_F_29s.png", "eval": "media/referencje/EVAL_REF_klatki_sc2_r1.md", "uwagi_fc": ["480p; usta otwarte"]},
+  {"id": "MARTA_SC2", "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png", "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da", "pozycja_inwentarza": "4b", "inwentarz_linia": 65, "inwentarz_kotwica": "MARTA_38_sc2_H_37s.png", "eval": "media/referencje/EVAL_REF_klatki_sc2_r1.md", "uwagi_fc": ["480p; profil od tylu, zamek kurtki niewidoczny"]},
+  {"id": "MARTA_TOMEK_SC2_I", "plik": "media/referencje/postacie/MARTA_TOMEK_sc2_I_43s.png", "sha256": "4676eb3a02a93123016f859ad8be5601a25e3e16b3bb38b485c87fffa5ae2f73", "pozycja_inwentarza": "4b", "inwentarz_linia": 66, "inwentarz_kotwica": "MARTA_TOMEK_sc2_I_43s.png", "eval": "media/referencje/EVAL_REF_klatki_sc2_r1.md", "uwagi_fc": ["480p; pasek skory nad spodniami nie przenosic do promptu"]}
+ ]
+}
