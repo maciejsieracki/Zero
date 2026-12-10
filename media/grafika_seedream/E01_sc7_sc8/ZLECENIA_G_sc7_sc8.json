@@ -8,7 +8,7 @@
   "UJ8-16_START",
   "UJ9-16_START"
  ],
- "limit_slow": 550,
+ "limit_slow": 650,
  "limit_slow_zrodlo": "EVAL_G_r1 U1: brak limitu Seedream w repo (ryzyko obciecia); limit wlasny, kod 2",
  "kolejnosc_promptu": [
   "MODE",
@@ -483,8 +483,8 @@
     }
    ],
    "slowa": 579,
-   "limit_slow": 550,
-   "za_dlugi": true,
+   "limit_slow": 650,
+   "za_dlugi": false,
    "rozstrzygniete": [],
    "size": "2560x1440"
   },
@@ -685,8 +685,8 @@
     }
    ],
    "slowa": 645,
-   "limit_slow": 550,
-   "za_dlugi": true,
+   "limit_slow": 650,
+   "za_dlugi": false,
    "rozstrzygniete": [],
    "size": "2560x1440"
   },
@@ -888,7 +888,7 @@
     }
    ],
    "slowa": 746,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": true,
    "rozstrzygniete": [],
    "size": "2560x1440"
@@ -1082,8 +1082,8 @@
     }
    ],
    "slowa": 628,
-   "limit_slow": 550,
-   "za_dlugi": true,
+   "limit_slow": 650,
+   "za_dlugi": false,
    "rozstrzygniete": [],
    "size": "2560x1440"
   },
@@ -1278,8 +1278,8 @@
     }
    ],
    "slowa": 581,
-   "limit_slow": 550,
-   "za_dlugi": true,
+   "limit_slow": 650,
+   "za_dlugi": false,
    "rozstrzygniete": [],
    "size": "2560x1440"
   },
@@ -1491,7 +1491,7 @@
     }
    ],
    "slowa": 688,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": true,
    "rozstrzygniete": [],
    "size": "2560x1440"
@@ -1823,7 +1823,7 @@
     }
    ],
    "slowa": 549,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": false,
    "rozstrzygniete": [],
    "size": "2560x1440"
@@ -2005,8 +2005,8 @@
     }
    ],
    "slowa": 579,
-   "limit_slow": 550,
-   "za_dlugi": true,
+   "limit_slow": 650,
+   "za_dlugi": false,
    "rozstrzygniete": [],
    "size": "2560x1440"
   },
@@ -2206,8 +2206,8 @@
     }
    ],
    "slowa": 635,
-   "limit_slow": 550,
-   "za_dlugi": true,
+   "limit_slow": 650,
+   "za_dlugi": false,
    "rozstrzygniete": [],
    "size": "2560x1440"
   },
@@ -2459,7 +2459,7 @@
     }
    ],
    "slowa": 660,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": true,
    "rozstrzygniete": [],
    "size": "2560x1440"
@@ -2838,7 +2838,7 @@
     }
    ],
    "slowa": 844,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": true,
    "rozstrzygniete": [],
    "size": "2560x1440"
@@ -2996,7 +2996,7 @@
     }
    ],
    "slowa": 1126,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": true,
    "rozstrzygniete": [],
    "size": "2560x1440"
@@ -3194,7 +3194,7 @@
     }
    ],
    "slowa": 951,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": true,
    "rozstrzygniete": [],
    "size": "2560x1440"
@@ -3384,7 +3384,7 @@
     }
    ],
    "slowa": 700,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": true,
    "rozstrzygniete": [],
    "size": "2560x1440"
@@ -3559,7 +3559,7 @@
     }
    ],
    "slowa": 653,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": true,
    "rozstrzygniete": [],
    "size": "2560x1440"
@@ -3731,7 +3731,7 @@
     }
    ],
    "slowa": 670,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": true,
    "rozstrzygniete": [
     {
@@ -3913,7 +3913,7 @@
     }
    ],
    "slowa": 529,
-   "limit_slow": 550,
+   "limit_slow": 650,
    "za_dlugi": false,
    "rozstrzygniete": [],
    "size": "2560x1440"

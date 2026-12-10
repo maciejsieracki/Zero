@@ -21,8 +21,8 @@ for id in UJ9-06_START UJ9-07_START; do
   o=$(python3 -I $S --generuj --pilot --fix-z G --limit-usd 1 --tylko $id); rc=$?
   [ $rc -eq 2 ] && echo "$o" | grep -q "MARTA_SC2" && ok "$id: referencja sc. 2 oczekuje na plik, kod 2" || bad "$id rc=$rc: $o"
 done
-o=$(python3 -I $S --generuj --pilot --fix-z G --limit-usd 1 --tylko UJ8-17_START); rc=$?
-[ $rc -eq 2 ] && echo "$o" | grep -q "dluzszy niz limit" && ok "UJ8-17: prompt ponad limit slow, kod 2" || bad "limit slow rc=$rc: $o"
+o=$(python3 -I $S --generuj --pilot --fix-z G --limit-usd 1 --tylko UJ8-04_START); rc=$?
+[ $rc -eq 2 ] && echo "$o" | grep -q "dluzszy niz limit 650" && ok "UJ8-04 (746 slow): prompt ponad limit 650, kod 2" || bad "limit slow rc=$rc: $o"
 o=$(python3 -I $S --generuj --pilot --fix-z F --limit-usd 1 --tylko UJ8-02_START); [ $? -eq 2 ] && ok "--fix-z F: kod 2" || bad "fix-z F"
 o=$(python3 -I $S --generuj --pilot --limit-usd 1 --tylko UJ8-02_START); [ $? -eq 2 ] && ok "bez --fix-z: kod 2" || bad "bez fix-z"
 o=$(python3 -I $S --generuj --fix-z G --limit-usd 1 --tylko UJ8-02_START); [ $? -eq 2 ] && ok "bez --pilot: kod 2" || bad "bez pilot"
@@ -32,7 +32,7 @@ o=$(python3 -I $S --model 5.0-flash --generuj --pilot --fix-z G --limit-usd 1 --
 o=$(python3 -I $S --generuj --pilot --fix-z G --limit-usd 0.30 --tylko UJ8-16_START,UJ9-16_START); rc=$?
 [ $rc -eq 2 ] && echo "$o" | grep -q "ECHO-259" && ok "pilot UJ8-16+UJ9-16 w repo: kod 2 (bramka ECHO-259)" || bad "pilot ECHO-259 rc=$rc $o"
 o=$(python3 -I $S --generuj --pilot --fix-z G --limit-usd 0.30 --tylko UJ8-02_START,UJ8-16_START,UJ9-16_START); rc=$?
-[ $rc -eq 2 ] && echo "$o" | grep -q "dluzszy niz limit 550 slow: UJ8-02_START" && ok "pilot z UJ8-02 (wierny prompt ponad 550 slow): kod 2" || bad "UJ8-02 limit rc=$rc $o"
+[ $rc -eq 2 ] && echo "$o" | grep -q "ECHO-259" && ! echo "$o" | grep -q "dluzszy" && ok "pilot 3 klatek (UJ8-02 645 <= 650 slow): dochodzi do bramki ECHO-259, kod 2" || bad "pilot 3 rc=$rc $o"
 # 2b. kolejnosc promptu (U1), dlugosc, Marta, S3, bez "Keep:" i "lowered" (U6)
 python3 -I - "$R" <<'PY' || FAIL=1
 import json, os, re, sys; os.chdir(sys.argv[1])
@@ -43,7 +43,7 @@ for pid in d['pilot']:
     if not (p[0].startswith('MODE:') and p[1].startswith('REQUIRED') and p[2].startswith('IMAGES:') and p[3].startswith('DESCRIPTION:')
             and p[4].startswith('Avoid:')):
         b.append(pid)
-if sorted(x for x in d['pilot'] if z[x]['za_dlugi']) != ['UJ8-02_START'] or L != 550: b.append('limit/za_dlugi')
+if any(z[x]['za_dlugi'] for x in d['pilot']) or L != 650: b.append('limit/za_dlugi')
 br = open('docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md', encoding='utf-8').read().split('\n')
 k1 = re.search(r'CAMERA K1:[^.]*\.', br[291]).group(0); k2 = re.search(r'CAMERA K2:[^.]*\.', br[623]).group(0)
 if k1 not in z['UJ8-02_START']['prompt']: b.append('B1 K1')
@@ -61,7 +61,7 @@ for k in ('UJ9-03_START', 'UJ9-04_START', 'UJ9-05_START', 'UJ9-06_START', 'UJ9-0
     if 'MARTA' not in [r['id'] for r in z[k]['referencje']]: b.append(k + ' bez MARTA')
 if any(r['id'] == 'MAREK_34' for x in z.values() for r in x.get('referencje', [])): b.append('MAREK_34')
 print('OK  ' if not b else 'FAIL', f'prompty: MODE->REQUIRED(G)->IMAGES->DESCRIPTION->Avoid, limit {L} '
-      f'({", ".join(str(z[p]["slowa"]) for p in d["pilot"])}; ponad limit tylko UJ8-02); K1 i K2 doslownie z briefu, drzwi UJ8-16 '
+      f'({", ".join(str(z[p]["slowa"]) for p in d["pilot"])}; wszystkie <= limitu); K1 i K2 doslownie z briefu, drzwi UJ8-16 '
       'na scianie naprzeciw tablicy, "All mouths CLOSED"; UJ8-21 z M10_mirrored; bez Keep/lowered; UJ9-07 wg S3', b or '')
 sys.exit(1 if b else 0)
 PY
@@ -105,7 +105,7 @@ raise SystemExit(1 if bad else 0)
 PY
 # 4. dry-run pilota: koszt <= 0,30
 o=$(python3 -I $S --pilot --tylko UJ8-02_START,UJ8-16_START,UJ9-16_START); echo "$o" | grep "PILOT"
-echo "$o" | grep -q "PILOT: 3 klatek, koszt 0.177 USD, limit pilota 0.30 USD -> OK" && echo "$o" | grep -q "PILOT NIEGOTOWY.*UJ8-02_START: 645 slow > limit 550" && ok "dry-run pilota: 0,177 USD <= 0,30; UJ8-02 wypisana jako niegotowa (645 > 550)" || bad "koszt pilota"
+echo "$o" | grep -q "PILOT: 3 klatek, koszt 0.177 USD, limit pilota 0.30 USD -> OK" && ! echo "$o" | grep -q "PILOT NIEGOTOWY" && ok "dry-run pilota: 3 klatki gotowe, 0,177 USD <= 0,30" || bad "koszt pilota"
 # 5. kopia w scratchpadzie: atrapa sieci + test nienadpisywania
 C=$T/kopia; rm -rf $C; mkdir -p $C
 for f in media/grafika_seedream/E01_sc7_sc8 media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md autobot/DECYZJE.md docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md media/E01_wspolne/bramka_klatek.py docs/produkcja/wideo/OCENA_referencji_sali_pelnej_runda5.md docs/produkcja/wideo/KARTY_UJEC_scena6.md media/scena5/klatki/UJ7-01_start_v5.jpg media/scena5/klatki/UJ7-05_start_v4.jpg media/scena2/wideo/S2-H_klatka_3.5s.png docs/produkcja/wideo/OCENA_klatek_S6_runda7.md; do
@@ -133,27 +133,27 @@ json.dump([{'url': z['url'], 'auth': z['auth'], 'model': z['body']['model'], 'n_
             'prompt_start': z['body']['prompt'][:60]} for z in zadania], open(sys.argv[2 + sys.argv[2:].index('--zrzut') + 1] if '--zrzut' in sys.argv else '/dev/null', 'w'))
 print('ZADAN:', len(zadania), 'rc', rc); sys.exit(rc)
 PY
-P3="--generuj --pilot --fix-z G --limit-usd 0.30 --tylko UJ8-16_START,UJ9-16_START"   # UJ8-02 ponad limit slow
+P3="--generuj --pilot --fix-z G --limit-usd 0.30 --tylko UJ8-02_START,UJ8-16_START,UJ9-16_START"
 # U4: nieudane wywolanie -> wpis "blad" 0 USD; ponowienie tylko z --ponow
 o=$(python3 -I $T/atrapa.py $CS $P3 --awaria); rc=$?
 nb=$(python3 -I -c "import json,sys;r=json.load(open(sys.argv[1]));print(len([w for w in r['wpisy'] if w.get('temat')=='SEEDREAM-G' and w.get('status')=='blad' and w['usd']==0]))" $C/media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json)
-[ $rc -eq 5 ] && [ "$nb" = "1" ] && [ ! -e $C/media/grafika_seedream/E01_sc7_sc8/wyniki/pilot_g/UJ8-16_START_5.5_v1.png ] && ok "awaria: kod 5, wpis blad 0 USD w rejestrze, brak pliku" || bad "awaria rc=$rc nb=$nb $o"
+[ $rc -eq 5 ] && [ "$nb" = "1" ] && [ ! -e $C/media/grafika_seedream/E01_sc7_sc8/wyniki/pilot_g/UJ8-02_START_5.5_v1.png ] && ok "awaria: kod 5, wpis blad 0 USD w rejestrze, brak pliku" || bad "awaria rc=$rc nb=$nb $o"
 o=$(python3 -I $T/atrapa.py $CS $P3); rc=$?
 [ $rc -eq 2 ] && echo "$o" | grep -q -- "--ponow" && echo "$o" | grep -q "ZADAN: 0" && ok "ponowienie po bledzie bez --ponow: kod 2, 0 zadan" || bad "ponow rc=$rc $o"
 python3 -I $T/atrapa.py $CS $P3 --ponow --zrzut $T/zadania.json; rc=$?
 ls $C/media/grafika_seedream/E01_sc7_sc8/wyniki/pilot_g/
-[ $rc -eq 0 ] && [ $(ls $C/media/grafika_seedream/E01_sc7_sc8/wyniki/pilot_g/*_5.5_v1.png | wc -l) -eq 2 ] && ok "atrapa: 2 pliki pilot_g/<klatka>_5.5_v1.png" || bad "atrapa rc=$rc"
+[ $rc -eq 0 ] && [ $(ls $C/media/grafika_seedream/E01_sc7_sc8/wyniki/pilot_g/*_5.5_v1.png | wc -l) -eq 3 ] && ok "atrapa: 3 pliki pilot_g/<klatka>_5.5_v1.png" || bad "atrapa rc=$rc"
 python3 -I - $T/zadania.json $C <<'PY' || FAIL=1
 import json, sys
 z = json.load(open(sys.argv[1])); r = json.load(open(sys.argv[2] + '/media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json'))
 nowe = [w for w in r['wpisy'] if w.get('temat') == 'SEEDREAM-G' and w.get('status') == 'ok']
 bl = [w for w in r['wpisy'] if w.get('temat') == 'SEEDREAM-G' and w.get('status') == 'blad']
-ok = len(z) == 2 and all(x['auth'] == 'Bearer proxy-injected' and x['model'] == 'dola-seedream-5-5-261028' and x['n_img'] == 3 for x in z) \
+ok = len(z) == 3 and all(x['auth'] == 'Bearer proxy-injected' and x['model'] == 'dola-seedream-5-5-261028' and x['n_img'] == 3 for x in z) \
      and all(x['prompt_start'].startswith('MODE:') for x in z) \
-     and len(nowe) == 2 and len(bl) == 1 and all(len(w['sha256']) == 64 for w in nowe) \
-     and abs(sum(w['usd'] for w in nowe + bl) - 0.118) < 1e-9
-print('OK  ' if ok else 'FAIL', 'atrapa --ponow: 2 zadania, Bearer proxy-injected, model 5.5, 3 obrazy/zadanie; rejestr +2 wpisy ok z SHA '
-      '(0.118 USD) obok 1 wpisu blad (0 USD)')
+     and len(nowe) == 3 and len(bl) == 1 and all(len(w['sha256']) == 64 for w in nowe) \
+     and abs(sum(w['usd'] for w in nowe + bl) - 0.177) < 1e-9
+print('OK  ' if ok else 'FAIL', 'atrapa --ponow: 3 zadania, Bearer proxy-injected, model 5.5, 3 obrazy/zadanie; rejestr +3 wpisy ok z SHA '
+      '(0.177 USD) obok 1 wpisu blad (0 USD)')
 sys.exit(0 if ok else 1)
 PY
 before=$(sha256sum $C/media/grafika_seedream/E01_sc7_sc8/wyniki/pilot_g/UJ8-16_START_5.5_v1.png | cut -c1-64)
@@ -166,7 +166,7 @@ rm $C/media/grafika_seedream/E01_sc7_sc8/wyniki/pilot_g/UJ8-16_START_5.5_v1.png
 o=$(python3 -I $T/atrapa.py $CS --generuj --pilot --fix-z G --limit-usd 0.30 --tylko UJ8-16_START --ponow); rc=$?
 [ $rc -eq 2 ] && echo "$o" | grep -q "udany wpis" && echo "$o" | grep -q "ZADAN: 0" && ok "udany wpis w rejestrze (plik usuniety): kod 2 takze z --ponow" || bad "udany wpis rc=$rc $o"
 # U3: klatka spoza listy PILOT (w kopii limit slow podniesiony, zeby dojsc do tej kontroli)
-sed -i 's/^LIMIT_SLOW = 550$/LIMIT_SLOW = 5000/' $CS
+sed -i 's/^LIMIT_SLOW = 650$/LIMIT_SLOW = 5000/' $CS
 o=$(python3 -I $T/atrapa.py $CS --generuj --pilot --fix-z G --limit-usd 0.30 --tylko UJ8-17_START); rc=$?
 [ $rc -eq 2 ] && echo "$o" | grep -q "spoza listy: UJ8-17_START" && echo "$o" | grep -q "ZADAN: 0" && ok "klatka spoza listy PILOT (UJ8-17): kod 2" || bad "lista pilota rc=$rc $o"
 # repo nietkniete

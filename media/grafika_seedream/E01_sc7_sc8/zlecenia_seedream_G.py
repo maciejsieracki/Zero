@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zlecenia Seedream 5.5 wg sekcji G STATUS (temat KLATKI-sc7-sc8-SEEDREAM-G, ECHO-258), runda 3 (limit 550, K1/K2 doslownie, M10_mirrored pochodna).
+"""Zlecenia Seedream 5.5 wg sekcji G STATUS (temat KLATKI-sc7-sc8-SEEDREAM-G, ECHO-258), runda 3 (limit 650, K1/K2 doslownie, M10_mirrored pochodna).
 
 Nowy skrypt obok `zlecenia_seedream_sc7_sc8.py` (stary skrypt, jego JSON i wyniki `wyniki/pilot/` bez zmian).
 
@@ -43,10 +43,10 @@ LIMIT_LACZNY_USD = 7.0   # ECHO-254
 LIMIT_PILOTA_USD = 0.30  # ECHO-258 (tresc A: limit 0,30 USD)
 PILOT = ('UJ8-02_START', 'UJ8-16_START', 'UJ9-16_START')   # EVAL_G_r1 U3: lista pilota w kodzie, inna klatka -> kod 2
 # EVAL_G_r1 U1: w repo brak udokumentowanego limitu dlugosci promptu Seedream (RYZYKO: obciecie po stronie API).
-# Twardy limit w kodzie: prompt dluzszy niz LIMIT_SLOW slow -> --generuj odmawia z kodem 2. Limit 550: decyzja
-# orkiestratora przed runda 3 (DECYZJE w. 1747: wiernosc zrodlu przed liczba slow). Skroty w promptach pilota tylko
+# Twardy limit w kodzie: prompt dluzszy niz LIMIT_SLOW slow -> --generuj odmawia z kodem 2. Limit 650: decyzja A
+# orkiestratora (DECYZJE w. 1751; wierny UJ8-02 ma 645 slow, wczesniej 550 wg w. 1747). Skroty w promptach pilota tylko
 # sformulowan; zdanie zrodla znika tylko, gdy KAZDY jego warunek stoi doslownie w G albo w innym miejscu promptu.
-LIMIT_SLOW = 550
+LIMIT_SLOW = 650
 CEL_SLOW = 400   # cel z EVAL_G_r1 U1; klatki powyzej celu, a ponizej limitu, sa wypisane w dry-run
 TEMAT_REJESTRU = 'SEEDREAM-G'
 AUTH = 'Bearer proxy-injected'

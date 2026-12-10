@@ -1,11 +1,11 @@
 # PROMPTY PILOTA G — KLATKI-sc7-sc8-SEEDREAM-G r3
 
-Pełne prompty 3 klatek pilota (lista `PILOT` w kodzie; tryb `od_nowa`, Seedream 5.5, bez obrazu GPT tej klatki), wypisane z `ZLECENIA_G_sc7_sc8.json` bez zmian. Kolejność (EVAL_G_r1 U1): MODE, REQUIRED (poprawki z G), IMAGES (role obrazów), DESCRIPTION (skrócony opis źródła), Avoid. Twardy limit: 550 słów (kod 2; DEC w. 1747). UJ8-02 ma wierny prompt 645 słów, więc `--generuj` odmawia jej z kodem 2 do decyzji orkiestratora. API nie ma pola negatywu, więc negatyw stoi na końcu jako „Avoid:”. Generacji nie uruchamiano (bramka ECHO-259).
+Pełne prompty 3 klatek pilota (lista `PILOT` w kodzie; tryb `od_nowa`, Seedream 5.5, bez obrazu GPT tej klatki), wypisane z `ZLECENIA_G_sc7_sc8.json` bez zmian. Kolejność (EVAL_G_r1 U1): MODE, REQUIRED (poprawki z G), IMAGES (role obrazów), DESCRIPTION (skrócony opis źródła), Avoid. Twardy limit: 650 słów (kod 2; decyzja A, DEC w. 1751). API nie ma pola negatywu, więc negatyw stoi na końcu jako „Avoid:”. Generacji nie uruchamiano (bramka ECHO-259).
 
 ## UJ8-02 START
 
 - Wiersz G: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:305`. Opis kadru: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:292`, negatyw: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:297`.
-- Słów: 645 (limit 550). Koszt 5.5: 0.059 USD (3 obrazy wejściowe). Wyjście: `wyniki/pilot_g/UJ8-02_START_5.5_v1.png`.
+- Słów: 645 (limit 650). Koszt 5.5: 0.059 USD (3 obrazy wejściowe). Wyjście: `wyniki/pilot_g/UJ8-02_START_5.5_v1.png`.
 - Obrazy żądania (kolejność = numer w IMAGES; odbiór):
   1. `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` (SHA `ad7fd961cb01…`), odbiór: autobot/DECYZJE.md:1643, media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298.
   2. `media/referencje/postacie/VERA_P2_35_glowny.jpg` (SHA `37afe0fd25e5…`), odbiór: docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39, autobot/DECYZJE.md:1644, autobot/DECYZJE.md:1722.
@@ -25,7 +25,7 @@ Avoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel bo
 ## UJ8-16 START
 
 - Wiersz G: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316`. Opis kadru: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:624`, negatyw: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:629`.
-- Słów: 549 (limit 550). Koszt 5.5: 0.059 USD (3 obrazy wejściowe). Wyjście: `wyniki/pilot_g/UJ8-16_START_5.5_v1.png`.
+- Słów: 549 (limit 650). Koszt 5.5: 0.059 USD (3 obrazy wejściowe). Wyjście: `wyniki/pilot_g/UJ8-16_START_5.5_v1.png`.
 - Obrazy żądania (kolejność = numer w IMAGES; odbiór):
   1. `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` (SHA `ad7fd961cb01…`), odbiór: autobot/DECYZJE.md:1643, media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298.
   2. `media/referencje/postacie/VERA_P2_35_glowny.jpg` (SHA `37afe0fd25e5…`), odbiór: docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39, autobot/DECYZJE.md:1644, autobot/DECYZJE.md:1722.
@@ -45,7 +45,7 @@ Avoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel bo
 ## UJ9-16 START
 
 - Wiersz G: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334`. Opis kadru: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:967`, negatyw: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:973`.
-- Słów: 529 (limit 550). Koszt 5.5: 0.059 USD (3 obrazy wejściowe). Wyjście: `wyniki/pilot_g/UJ9-16_START_5.5_v1.png`.
+- Słów: 529 (limit 650). Koszt 5.5: 0.059 USD (3 obrazy wejściowe). Wyjście: `wyniki/pilot_g/UJ9-16_START_5.5_v1.png`.
 - Obrazy żądania (kolejność = numer w IMAGES; odbiór):
   1. `media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg` (SHA `d2cb714d2bd7…`), odbiór: docs/produkcja/wideo/OCENA_referencji_sali_pelnej_runda5.md:7, docs/produkcja/wideo/OCENA_referencji_sali_pelnej_runda5.md:48.
   2. `media/scena2/wideo/S2-H_klatka_3.5s.png` (SHA `db571e1e001c…`), odbiór: autobot/DECYZJE.md:129, docs/produkcja/wideo/KARTY_UJEC_scena6.md:578.
