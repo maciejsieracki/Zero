@@ -12,3 +12,7 @@ ZAKAZANE: przeredagowanie istniejących treści, brief, karty, paczki poprawek, 
 ROLE: Operator → Evaluator → FC. Limit 1 + 5.
 REGUŁY PRZECIW SAMOOSZUKIWANIU: reguła sprawdzalna (konkretna metoda); numery wolne (grep); nie duplikować istniejących wpisów; tylko dopisy.
 RUNDA: 1 z 6. DEPLOY/PUSH: NIE WYKONANO
+
+## Ślad korekty i licznika
+- Korekta zlecającego: w pkt 3 sformułowanie „nota orkiestratora: przekazanie Dot 21ffa34” jest błędne. 21ffa34 to dokument wykonawcy (PRZEKAZANIE_DOT) i przykład naruszenia. Źródłem reguły jest wiadomość orkiestratora do sesji graficznej z 2026-12-10.
+- Runda 1: EVAL FAIL (źródło reguły). Runda 2: EVAL PASS-WITH-NOTES, FC PRZYJĘTA. Licznik końcowy: 2 z 6.

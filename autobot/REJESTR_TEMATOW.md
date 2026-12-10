@@ -154,7 +154,7 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | GRAF-API-011 weryfikacja UJ8-05/06 v2 (druga sesja) | w toku (sesja graficzna) | — |
 | GRAF-API-012 zaległe weryfikacje: UJ8-01 v3, UJ9-15 v2, UJ8-20 v2, UJ8-21 v2, UJ8-23 START v2, UJ9-17 v2, manifest eksportów | w toku (sesja graficzna, zlecenie 1b7fb36) | — |
 | STATUS_WERYFIKACJI_2026-12-10 lista poprawek dla drugiej sesji | aktualizowany po każdym FC, scalany przez orkiestratora | ostatnie scalenie 5cb6c87 |
-| GRAF-REGULY (sesja graficzna): dopis B-227 (zmiana kadru dla progu ust), dopis B-185 (pomylona ręka UJ9-01), nowy błąd „wykonawca zmienia metodę z paczki” | zlecony sesji graficznej | — |
+| GRAF-API-013 reguły: B-243 (metoda niezgodna z paczką = FAIL), dopisy B-227, B-185, K-53..K-55, INSTRUKCJA §11 | zamknięty, scalony | FC r2 PRZYJĘTA c7f3d01. Najsłabszy: K-55(3) nie wykryje łaty na przebiegu pośrednim spoza repo |
 | BAZA-KUCHNI-SHA: M10_mirrored bez pliku i wzorcowego SHA-256 w repo (N2 z Eval PORZADKI-03) | w kolejce | — |
 | PRODUKCJA-sc7-sc8 generowanie klatek (druga sesja właściciela „Dot”, ECHO-248; przekazanie 21ffa34) | w toku poza AutoBot orkiestratora; weryfikacja w sesji graficznej | otwarte: kto prowadzi „nowy czat ZERO” — pytanie do właściciela |
 | PORZADKI-sc7-sc8-05 wyrównanie liczników i nazw (h) w paczce 01 §3.4–3.10 oraz tabel §0.1/§1 do STATUS_WERYFIKACJI (ryzyko nadpisania _vN; N2 z Eval -04; N4 wynik v2 w K-004) | w toku, runda 1 | — |

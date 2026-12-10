@@ -7,7 +7,7 @@ Rola: Evaluator (niezależny). Runda 1. Werdykt wydany na obrazie przed lekturą
 | Klatka | SHA-256 (eksport) | Werdykt |
 |---|---|---|
 | `poprawki_paczka_02/E01_SC07_UJ8-21_start_v2.png` 1920×1080 RGB | `8a9169734df96ce0baca501868d67271df5268606b5baa22d81b1beb2d5fd88d` (zgodny z manifestem) | **BLOCK** |
-| `poprawki_paczka_01/E01_SC07_UJ8-23_start_v2.png` 1920×1080 RGB | `d91d95f0057928b9f015a5d7e457713216311e63f92b06b95fc29fe41f757e3b` (zgodny z manifestem) | **BLOCK** (do tego WAIT procesowy K-52) |
+| `poprawki_paczka_01/E01_SC07_UJ8-23_start_v2.png` 1920×1080 RGB | `d91d95f0057928b9f015a5d7e457713216311e63f92b06b95fc29fe41f757e3b` (zgodny z manifestem) | **BLOCK** (WAIT procesowy K-52 zdjęty po lekturze rekordu, zob. koniec pliku) |
 
 ## Skala eksportu (K-49, 581464d) i paczka (K-52, 695da97)
 
@@ -96,4 +96,15 @@ W obu przypadkach paczka ma zawierać prompt z negatywem, parametry, zapis skali
 
 ## Po lekturze raportów wykonawcy
 
-(sekcja dopisana po zapisaniu werdyktu, niżej)
+Werdykty zapisałem przed lekturą raportów. Po lekturze werdykty się nie zmieniają.
+
+- **UJ8-21**:
+  - `_v2.md` podaje transformację: pełny kadr, Lanczos ×1,148. To zgadza się z moim odtworzeniem.
+  - `_produkcja.md` każe trzymać się kompozycji „IMAGE 1”, czyli klatki P02. Wykonawca świadomie przeniósł więc złe miejsce Marka; to wyjaśnia, skąd B-240.
+  - Brak parametrów generatora i SHA wejść, więc K-52 nadal = F i obowiązuje WAIT procesowy.
+  - PASS wykonawcy pomija sprawdzenie kotwicy z karty P2 §3.
+- **UJ8-23**:
+  - Rekord `_produkcja.md` zawiera wejścia z SHA, ustawienia (ImageGen, bez seeda), prompt i negatyw. `_v2.md` zawiera skalę. To pełna regeneracja, więc maski nie dotyczą.
+  - K-52 zmieniam więc na **T**. WAIT procesowy przestaje obowiązywać, a werdykt to **BLOCK** wyłącznie z powodów obrazowych.
+  - Wykonawca podaje usta ≈32 px, co zgadza się z moim pomiarem ≈33 px.
+  - Wykonawca nie sprawdził kierunku spojrzenia ani tabliczki lodówki.
