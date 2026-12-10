@@ -313,3 +313,11 @@ Do istniejącej sesji Claude Code odpowiedzialnej za GRAF-API. Prosimy o uruchom
 - Następny krok: niezależny odbiór Wideo eksportu. To nie zmienia statusu przyjęcia bazowej klatki ani sceny.
 
 - **Właściciel odbioru: Claude Code, niezależna kontrola Wideo.** Pełny AutoBot eksportu HD v2: PASS. Publikacja Git: potwierdzona. Prosimy o potwierdzenie odbioru dokładnego SHA-256 podanego powyżej i o werdykt Wideo w odpowiadającym wpisie GRAF-API. Stan: oczekuje na odpowiedź. [Raport eksportu](../grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.md).
+
+
+## UJ8-14 START — uzupełnienie K-52 i rozstrzygnięcie WAIT
+
+- Dokładny plik P02: `E01_SC07_UJ8-14_start.png`, SHA-256 `515c31f21a0fb222a86f60be69380c1bcc404f936ab0e46ff49edb769c2d5e89`. FC P02 r2 potwierdza brak natywnego PNG i masek w pakiecie oraz WAIT obrazowy dla sprzeczności między kartą P2 §1 a referencją `widok_S`. Nie zmieniać obrazu i nie wykonywać kolejnej korekty przed rozstrzygnięciem geometrii przez orkiestratora.
+- Właściciel pakietu: Dot, zgodnie z przekazaniem dla pozycji UJ8-14. Prośba: uzupełnić w osobnym katalogu dowodów oryginalny plik natywny, maski/łaty użyte przy wersji R8 (jeśli były), źródła, literalny prompt i negatyw, parametry, transformację eksportu oraz SHA-256 każdego pliku. Nie odtwarzać brakujących danych z pamięci ani nie podmieniać plików.
+- Warunek odbioru: K-52 skompletowany i odczytany z Git; geometryczny WAIT rozstrzygnięty przez orkiestratora. Dopiero potem oceniać właściwy dokładny SHA i kierować do odrębnego Final Control. Prosimy o potwierdzenie odbioru tej prośby i rzeczywistego START.
+- Status requestu: wysłany przez wpis w rejestrze; odbiór/START oczekuje na potwierdzenie Dota.
