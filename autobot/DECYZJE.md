@@ -1177,3 +1177,17 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem): ta decyzja nie oznacza zgody na płatne generowanie. Przed pierwszym płatnym obrazem podaję właścicielowi koszt i czekam na zgodę (ECHO-237). Sesja graficzna jest kanałem wykonawczym, a wyniki przechodzą przez Evaluator i FC.
 - Następne ECHO = ECHO-243.
 - Uzupełnienie ECHO-242 (właściciel: „Musisz otworzyć gałąź.”): sesja graficzna pracuje na własnej gałęzi `claude/grafika-api`, odgałęzionej od claude/friendly-franklin-mn4e88. Przyjęte wyniki scala orkiestrator.
+
+### ECHO-243 (2026-12-10, właściciel) — zadanie i limit poprawek sesji graficznej
+- Polecenie: „Jego zadaniem będzie generowanie wszystkich grafik na Twoje potrzeby i przepuszczenie go ich przez kontrolę Autobot. Może generować do pięciu poprawek. Jeżeli nie uda mu się (…) w pięciu poprawkach uzyskać efektu, raportuje do Ciebie, a Ty do mnie. Zapisz do reguł.”
+- Reguła:
+  1. Sesja graficzna generuje wszystkie grafiki, które zleca orkiestrator.
+  2. Każdy obraz przechodzi w sesji graficznej kontrolę AutoBot: wykonanie → niezależny Evaluator → osobny Final Control. Oceniający nie mogą być wykonawcą.
+  3. Na jeden obraz: pierwsza generacja plus najwyżej 5 poprawek. Licznik jest jawny w raporcie i nie wolno go zerować, także przez zmianę nazwy lub ID.
+  4. Jeśli po 5 poprawkach FC dalej odrzuca obraz, sesja graficzna przerywa pracę nad nim i raportuje orkiestratorowi: co próbowano, co zawiodło, warianty. Orkiestrator przekazuje to właścicielowi.
+- ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):
+  - (a) Dla grafik ten limit zastępuje „aż do skutku” z ECHO-240. ECHO-240 dalej dotyczy dokumentów.
+  - (b) Wyniki przyjęte przez FC sesji graficznej scala do głównej gałęzi orkiestrator. Przy grafikach do produkcji orkiestrator może zlecić własną kontrolę wyrywkową.
+  - (c) Przed pierwszym płatnym obrazem orkiestrator i tak podaje koszt (ECHO-237). Po tej zgodzie generowanie w ramach zleceń orkiestratora nie wymaga osobnej zgody za każdym razem.
+  - (d) Blokada klasyfikatora: STOP od razu, bez wykorzystywania poprawek.
+- Następne ECHO = ECHO-244.
