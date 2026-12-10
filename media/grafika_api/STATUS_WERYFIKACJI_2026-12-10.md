@@ -19,7 +19,8 @@
 | Klatka | Wersja | Źródło |
 |---|---|---|
 | UJ8-25 START | v2 | `2026-12-10_weryfikacja_D2_eksporty/FC.md`. Przyjęta przez orkiestratora. Mała Aga zgodna z wzorcami A–D |
-| Eksporty HD UJ8-22, UJ8-26, UJ8-30 | ab355d7 | EVAL d GRAF-API-012: manifest kompletny (skala ×1,148, narzędzie, SHA). PNG bez zmian. Czeka na FC GRAF-API-012 |
+| Eksporty HD UJ8-22, UJ8-26, UJ8-30 | ab355d7 | FC GRAF-API-012: CLEAR, manifest kompletny. **Brakuje eksportu UJ8-10** (paczka 01 §2 przewiduje 4 eksporty) |
+| UJ9-15 START | v2 (przebieg 2/5) | FC GRAF-API-012: CLEAR. Krawędź tła usunięta, eksport z pełnego kadru ×1,148. Uwaga formalna: skala tylko w `.md`, w manifeście jej brak |
 
 ## B. Obraz dobry, brakuje tylko danych w paczce (WAIT procesowy)
 | Klatka | Co dostarczyć | Źródło |
@@ -87,6 +88,30 @@
 - **Ciągłość z UJ8-24 START v2:** WAIT, dopóki UJ8-24 v2 nie zostanie przyjęta.
 - **Źródło:** `2026-12-10_weryfikacja_UJ8-04v2_UJ8-27r8/FC.md` §6.
 
+### UJ8-01 START: v3 = przebieg 3/5, następny 4/5 (+ WAIT procesowy)
+- **Co jest OK:** szary pas pod kredą usunięty; górna i prawa krawędź ramy czyste.
+- **Do poprawki:** na lewej krawędzi ramy tablicy (kolumna x=75, odcinki y 241–431, 548–722, 855–954) została jasna szarokremowa linia. **Pełna regeneracja klatki** według paczki 01 §3.1(c): przy widocznym szwie edycję odrzuca się i całą klatkę generuje od nowa. Druga maska na tym samym śladzie jest niedozwolona (B-234).
+- **Paczka:** maski, prompt i negatyw, parametry, skala.
+- **Źródło:** `2026-12-10_weryfikacja_zalegle_1434/FC.md`.
+
+### UJ8-20 START: v2 = przebieg 2/5 — obraz OK, WAIT procesowy
+- Obraz bez błędu: Marek patrzy w dół i w prawo, w górną część kartek. Zmiany tylko w obszarze głowy, eksport ×1,148.
+- **Dostarczyć:** plik maski, prompt i negatyw, parametry edycji. Po uzupełnieniu przejdzie bez ponownej oceny obrazu.
+
+### UJ8-21 START: v2 = przebieg 2/5, następny 3/5
+- **Co jest OK:** eksport z pełnego kadru ×1,148. Usta zamknięte (START jest przed oknem mowy, 1,27–4,56 s).
+- **Do poprawki:** Marek ma siedzieć na TYLNYM krześle przed kredensem, jak w UJ8-20 v2 i UJ8-23 v2 (karta P2 §3; B-240). Krzesło od strony przejścia puste. Ściana lodówka–przejście w proporcji jak w UJ8-23 v2 (≈0,8; teraz ≈1,5, bo ściana jest rozciągnięta). Krzesełko dziecięce na PRAWO od makaty, jak w UJ8-20/-23 (K-36). Zalecenie: usta Marka ≥ ok. 40 px szerokości (w klipie z mową).
+- **Paczka:** parametry (K-52).
+
+### UJ8-23 START: v2 = przebieg 2/5, następny 3/5
+- **Co jest OK:** kadr ciaśniejszy jak w paczce (≈1,75× względem UJ8-20), usta OK, paczka kompletna, skala ×1,148.
+- **Do poprawki:** Marek patrzy na kartki, które leżą z boku, w prawej części kadru na wysokości piersi. Teraz patrzy na wprost w dół, na blat (V-20/V-51, regresja względem P01). Przy okazji wyczyścić tabliczkę na lodówce (x≈422–447, y≈263–270) z kresek podobnych do znaków (uwaga B-187).
+
+### UJ9-17 START: v2 = przebieg 2/5, następny 3/5 (+ WAIT procesowy)
+- **Co jest OK:** krawędź tła usunięta (baza UJ9-15 v2), zmiany tylko w masce oczu, 0 px poza nią.
+- **Do poprawki:** pod dolną krawędzią maski w obu oczach zostały piksele obrysu starej tęczówki: lewe oko y=433, x 1019–1025; prawe oko y=426, x 1126–1132. Maskę poszerzyć o 2–3 px w dół i domalować ciągłą linię dolnej powieki (B-234/B-190).
+- **Paczka:** prompt i negatyw, parametry edycji, `_produkcja.md`.
+
 ### UJ8-05-06 START: v2 = przebieg 2/5, następny 3/5
 - **Co jest OK:** Vera i Marek, twarze, ubrania, pozy, kreda w prawych rękach, zamknięte usta (START jest przed oknem mowy), tablica w stanie B (WAIT do przyjęcia UJ8-01), paczka kompletna, skala ×1,148.
 - **Do poprawki:**
@@ -98,6 +123,9 @@
 ---
 
 ## D. Do poprawki: pozostałe klatki paczki 02 (FC_P02, jeszcze bez nowej wersji)
+
+UJ8-10: brak eksportu `E01_SC07_UJ8-10_start_1920x1080.png` (paczka 01 §2), do zrobienia tak jak eksporty 22/26/30.
+
 Źródło wszystkich pozycji: `2026-12-10_weryfikacja_P02/FC_P02.md`, tabela. Wspólny układ laboratorium według kamery K1 opisano wyżej przy UJ8-02.
 
 | Klatka | Przebieg | Co poprawić |
@@ -110,10 +138,7 @@
 | UJ8-16 | 1/5 FAIL | Krzesła ok. 1,5 m od ściany z tablicą (dziś 0,3–0,4 m). Vera w płaskich butach. Usta Marka zmierzyć szerokością (próg ok. 40 px; dziś ≈30 px) |
 | UJ8-17 | 1/5 FAIL | Na wschodniej ścianie dwa okna zamiast trzech (B-228). Tablica w stanie B (✓ i strzałka, bez pseudoznaków). Krzesło Marka obok krzesła Very, krzesła ok. 1,5 m od tablicy |
 | UJ8-18 | 1/5 FAIL | Usunąć brązową, schodkową łatę zasłaniającą biodro i nogę Very (x≈1565–1675, y 500–700) (B-234). Stolik w tym samym miejscu co w UJ8-16. Krzesła ok. 1,5 m od tablicy |
-| UJ8-21 | 1/5 FAIL | Marek na tylnym krześle przed kredensem, jak w UJ8-20/-23; krzesło od strony przejścia puste. Eksport z całego kadru natywnego: dziś to wycinek 960×540 powiększony ×2, a limit to ×1,5 (B-241) |
 | UJ9-03 | 1/5 FAIL | Marta z krzesłem na wprost swoich monitorów (środek pary monitorów x≈1140; dziś głowa przy x≈1630). Jej telefon po jej PRAWEJ, jak w UJ9-01. Usunąć kartkę z pustego biurka (x 475–590) |
-| UJ9-15 | 1/5 FAIL | Usunąć ostrą, schodkową krawędź w rozmytym tle przy włosach (x≈995–1045, y≈520–645) (B-236). Eksport z pełnego kadru natywnego. Dziś wycinek 1152×648 ×1,667 i brak pliku natywnego |
-| UJ9-17 | 1/5 FAIL | Jak w UJ9-15: ta sama krawędź tła. Do tego oczyścić ślady maski w oczach: postrzępione ciemne punkty pod tęczówką lewego oka i ubytek obrysu tęczówki prawego (B-234/B-190) |
 
 ---
 
@@ -123,4 +148,4 @@
 - Brief bloku 26: talerz na stole (PORZADKI-sc7-sc8-03, w toku).
 - Do tematu reguł: dopis do B-227 (zmiana kadru po to, żeby osiągnąć próg ust); dopis wystąpienia do B-185 (pomylona ręka, UJ9-01); kandydat na nowy błąd: wykonawca zmienia metodę zapisaną w paczce poprawek (maska zamiast pełnej regeneracji).
 
-Plik aktualizuje sesja graficzna po każdym FC. Ostatnia aktualizacja: GRAF-API-011 (UJ8-05-06 v2); GRAF-API-012 w toku (UJ8-01 v3, UJ8-20 v2, UJ8-21 v2, UJ8-23 v2, UJ9-15 v2, UJ9-17 v2).
+Plik aktualizuje sesja graficzna po każdym FC. Ostatnia aktualizacja: GRAF-API-012 (zaległe klatki z 14:34–14:44) i GRAF-API-013 (reguły B-243, K-53…K-55).
