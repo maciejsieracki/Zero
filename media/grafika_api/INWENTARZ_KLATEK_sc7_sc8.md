@@ -107,3 +107,7 @@ Przekrój dodatkowy:
 4. Licznik UJ9-03: STATUS liczy P02 jako 1/5 i pomija r1 (b902682). Dawny POPR01 liczył r1 jako 1. Przyjmuję licznik STATUS, tak jak robi to POPR01 (wiersz „+”).
 5. Nieaktualne zapisy w źródłach: STATUS C nadal podaje UJ8-12 jako „wstrzymaną”, a OD_ORK ją zwolnił (PORZADKI-05, FC d6d538c). REJ przy UJ8-14 nadal podaje WAIT geometryczny, który FC_P02_r2 zamknął (zostaje tylko WAIT procesowy).
 6. UJ8-10: klatka bazowa jest przyjęta od P01-a, ale eksport HD (wymagany produkt) ma WAIT procesowy GRAF-API-014 r2, a r3 metadanych (`171aca7`/`50ec9a4`) czeka na EVAL_r3 i FC_r3. Bramka jej nie przepuszcza, dlatego liczę ją jako WAIT procesowy, nie jako PRZYJĘTĄ.
+
+
+## Aktualizacja 2026-12-10 18:15
+UJ8-10 START: eksport HD v2 dostał CLEAR (GRAF-API-014 FC_r3; PNG eed8e95e…b474, metadane poprawione w 171aca7). Klatka przechodzi z WAIT procesowego do PRZYJĘTEJ. Bilans: PRZYJĘTA 6, FAIL 20, WAIT procesowy 2 (UJ8-14, UJ8-20), WSTRZYMANA 3, OCENIONA DAWNIEJ (FAIL P01) 9, BRAK OBRAZU 14. Suma 54.
