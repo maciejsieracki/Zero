@@ -83,9 +83,9 @@ Each frame has at most **5 evaluated passes**. The counter started with the firs
 | UJ8-04 | package 01 | `E01_SC07_UJ8-04_start_v2.png` (FC GRAF-API-010: BLOCK) | **pass 3 of 5** |
 | UJ8-11 | package 01 | `E01_SC07_UJ8-11_start_v2.png` (FC GRAF-API-009: BLOCK) | **pass 3 of 5** |
 | the other 12 rejected frames | package 01 | — | **pass 2 of 5** |
-
-[PORZADKI-sc7-sc8-04 r2: rows UJ8-04 and UJ8-11 added (counters from STATUS_WERYFIKACJI_2026-12-10, section C); was „| the other 14 rejected frames | package 01 | — | **pass 2 of 5** |”]
 | the 4 accepted frames | package 01 (ACCEPTED) | — | export only, no new pass |
+
+[PORZADKI-sc7-sc8-04 r2: rows UJ8-04 and UJ8-11 added (counters from STATUS_WERYFIKACJI_2026-12-10, section C); was „| the other 14 rejected frames | package 01 | — | **pass 2 of 5** |”] [PORZADKI-sc7-sc8-04 r3: this note moved from between the table rows (it stood after the row „the other 12 rejected frames” and before the row „the 4 accepted frames”) to below the table]
 
 ### 0.2 Files: never overwrite
 
