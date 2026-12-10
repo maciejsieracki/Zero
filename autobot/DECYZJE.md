@@ -1805,3 +1805,8 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-269 — priorytet: scena 7 (2026-12-10, właściciel)
 - **Właściciel (dosłownie):** „Skupmy się najpierw na skompletowaniu wszystkich ze siódmej sceny.” Także: „Sprawdź też te pięć zdjęć, które zaakceptował grafik.”
 - **Skutek:** sloty idą najpierw na klatki UJ8-* (35). Pilot SEEDREAM-G-REF-PODPIECIE zawężam do UJ8-02 i UJ8-16; UJ9-16 (sc. 8) odkładam. Nowe tematy: ODBIOR-GRAFIK-5, PLAN-sc7-KOMPLET.
+
+## ECHO-270 — dyżurna: warianty przyjęte (2026-12-10, właściciel)
+- **Właściciel (dosłownie):** „Zdjęcia o dyżurnej są okej.” (po ponownym wysłaniu planszy 7 wariantów, Q99 = A bez numeru)
+- **ODCZYT ORKIESTRATORA:** wszystkie 7 wariantów dyżurnej jest dla właściciela akceptowalnych, więc wybór jednego z nich to już sprawa techniczna. Wariant do klatek wybierze niezależny Evaluator: ten, który najlepiej zgadza się z przyjętymi referencjami i kadrami PSE. Do sprostowania jednym zdaniem, jeśli intencja była inna (np. konkretny numer).
+- **Skutek:** ECHO-267 odblokowane. Klatki z dyżurną są w scenie 8, więc według ECHO-269 idą po scenie 7.
