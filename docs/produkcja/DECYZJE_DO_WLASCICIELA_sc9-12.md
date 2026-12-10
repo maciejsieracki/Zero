@@ -1,8 +1,8 @@
 # Decyzje do właściciela — sceny 9, T−7, 10, 11, 12, T−5 (+ Q38–Q40 ze scen 7–8)
 
-Arkusz zbiorczy. Stan na 2026-12-10, po ECHO-230 [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA: było „Stan na 2026-12-09, po ECHO-221”]. Nic tu nie generuje, nie nagrywa i nic nie kosztuje.
+Arkusz zbiorczy. Stan na 2026-12-09, po ECHO-221; dopisano tylko Q45 (ECHO-230). Q38–Q40, Q43, Q44 i Q46 są już rozstrzygnięte (ECHO-223, 224, 225, 228, 229, 231), ale jeszcze nie naniesione do arkusza — zrobi to osobny temat DOKI-sc9-12-ECHO-SYNC [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA r2: pierwotnie „Stan na 2026-12-09, po ECHO-221”]. Nic tu nie generuje, nie nagrywa i nic nie kosztuje.
 
-**Jak odpowiadać:** numer pytania i litera, np. „Q43 B”, „Q51 A”. Kilka naraz: „Q43 B, Q44 A, Q47 B” [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA: było „Q45 C”].
+**Jak odpowiadać:** numer pytania i litera, np. „Q47 B”, „Q51 A”. Kilka naraz: „Q47 B, Q48 A, Q51 A” [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA r2: przykłady tylko z pytań otwartych; pierwotnie „Q43 B” oraz „Q43 B, Q44 A, Q45 C”].
 Brak odpowiedzi oznacza, że zostaje **wariant domyślny**. Wyjątek: pytania oznaczone **BLOKADA**. Bez odpowiedzi na nie
 obrazy z tych miejsc nie powstają.
 
