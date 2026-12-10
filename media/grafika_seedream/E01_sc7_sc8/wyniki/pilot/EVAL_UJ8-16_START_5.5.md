@@ -3,7 +3,7 @@
 **STATUS:** FAIL
 **TEMAT:** KLATKI-sc7-sc8-SEEDREAM-PILOT
 **GOAL:** sprawdzić, czy `UJ8-16_START_5.5_v1.png` (2560×1440) spełnia FIX ze STATUS_WERYFIKACJI_2026-12-10.md:144 i nie psuje reszty względem GPT (`paczka_02_16_do_weryfikacji/E01_SC07_UJ8-16_start.png`).
-**Metoda:** podgląd całości, wycinki ×2–×8 (PIL, skala HD = natywne ×3/4), profil jasności linii ust, średnia różnica |Δ| względem GPT po strefach. Wycinki zostały w scratchpadzie, nie w repo.
+**Metoda:** wycinki ×2–×8 w skali HD, profil jasności ust, |Δ| względem GPT po strefach.
 
 ## Ocena FIX
 | Punkt | Wynik | Dowód |
@@ -15,16 +15,15 @@
 ## Wady poza FIX
 - **Regresja:** brief żąda, żeby Vera była „softly out of focus”, a tutaj jest ostra (w GPT była rozmyta). Zmienia to hierarchię planów.
 - Vera siedzi dalej od tablicy, ale para krzeseł nie stoi już obok siebie. Ciągłość z UJ8-14 i UJ8-18 („krzesła obok siebie, ok. 1,5 m od tablicy”) jest zerwana.
-- Bez zmian względem GPT, więc jako ryzyko oceniam neutralnie: linie pseudotekstu na wierzchniej kartce (nieczytelne) i trzy otwory w tle (dwa okna i drzwi), co jest zgodne z K2.
 
 ## Artefakty
 Ręce Marka mają po 5 palców i poprawny chwyt stosu. Oczy w porządku. Nie widać napisów, logo, znaku wodnego (sprawdzone 4 narożniki), halo ani pasa starego tła po dawnej pozycji Very. Są dokładnie 2 osoby. Kreda: jedna biała i jedna żółta.
 
 ## Tożsamość, styl, kompozycja
-Marek ma tę samą twarz, fryzurę i koszulę (|Δ| w strefie 6,3). Vera ma blond włosy spięte z tyłu, granatową bluzkę i grafitowe spodnie, czyli zgodnie z P2. Sala, tablica, okna, drzwi z klamką po prawej, stolik z lampką i blat zostały zachowane. Styl anime jest spójny, kadr 16:9.
+Marek ma tę samą twarz, fryzurę i koszulę (|Δ| w strefie 6,3). Vera ma blond włosy spięte z tyłu, granatową bluzkę i grafitowe spodnie, czyli zgodnie z P2. Sala i rekwizyty są zachowane. Styl anime jest spójny, kadr 16:9.
 
 ## Porównanie z GPT
-**Porównywalny, marginalnie gorszy.** Zyskaliśmy płaskie buty. Główny błąd, czyli krzesło przy tablicy, został. Usta nie urosły, nawet się zwęziły. Doszła regresja w postaci ostrej Very i rozsuniętych krzeseł. Model zmienił tylko lokalny fragment wokół Very, a reszta jest prawie identyczna z GPT.
+**Porównywalny, marginalnie gorszy.** Zyskaliśmy płaskie buty. Główny błąd, czyli krzesło przy tablicy, został. Usta nie urosły, nawet się zwęziły. Doszła regresja w postaci ostrej Very i rozsuniętych krzeseł.
 
 ## Werdykt
 **FAIL.** Do poprawki: (1) puste krzesło ok. 1,5 m od tablicy, obok krzesła Very (ok. 0,5 m); (2) usta Marka ≥ ok. 40 px HD przy zamkniętych wargach; (3) Vera z powrotem nieostra.
