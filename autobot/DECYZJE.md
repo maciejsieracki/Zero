@@ -1144,3 +1144,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - sc9: drobiazgi;
   - test natywnego audio Seedance (ECHO-218, za zgodą i z kosztem).
 - Następne Q = Q95, następne ECHO = ECHO-241.
+
+### ECHO-241 (2026-12-10, właściciel) — wszystko na bieżąco w plikach i na Git
+- Polecenie właściciela: „Takie rzeczy powinieneś na bieżąco sobie zawsze rejestrować w plikach i wysyłać na Git.” oraz „Zresztą wszystko co tworzysz powinieneś wysyłać na Git, bo zawsze ci się może zresetować kontener i potem będzie problem.”
+- ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem, jeśli intencja była inna):
+  1. Stan pracy (PRZEKAZANIE.md, REJESTR_TEMATOW.md, DECYZJE.md) aktualizuję i wypycham po każdym istotnym kroku: dispatch, werdykt, ECHO, wydanie czegoś właścicielowi. Nie tylko przed kompresją.
+  2. Każdy plik, który powstaje w sesji (u mnie i u agentów), trafia na Git w tym samym kroku. Nic wartościowego nie zostaje tylko w scratchpadzie ani w kontenerze. Ograniczenia bez zmian: bez sekretów, pliki poniżej 90 MB, agenci commitują tylko swoje pliki.
+  3. Zlecenia dla agentów zawierają polecenie commit+push wyniku przed raportem terminalnym, także przy wyniku częściowym.
+- Stwierdzony stan przy zapisie: PRZEKAZANIE.md nieaktualizowany od 2026-11-27, REJESTR_TEMATOW.md od 2026-12-05; sesyjny twardy bit zniknął po kompresji/restarcie. Naprawa w tym samym commicie: PRZEKAZANIE przepisany, rejestr uzupełniony, bit odtworzony i opisany w PRZEKAZANIE jako do sprawdzenia przy starcie.
+- Następne ECHO = ECHO-242.

@@ -124,3 +124,14 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 - ZERO-RESEARCH-009 powstaje jednak na zlecenie wlasciciela (ECHO-066; pyt. 13 pozostaje uchylone, ECHO-062).
 - Wypelnienia luk czasu (ECHO-061): w plikach scen i UJECIA-023, etykieta WYPELNIENIE, bez pytania do wlasciciela.
 - Edycja `scenariusze/` wg tabeli zmian: dopiero po zamknieciu plikow produkcyjnych (zadanie #13), z backupem G4.
+
+## Uzupełnienie stanu 2026-12-10 (ECHO-241; rejestr nie był aktualizowany od 2026-12-05 — uchybienie orkiestratora, uzupełnione po fakcie)
+
+| Temat | Status | Ostatni werdykt |
+|---|---|---|
+| GRAF-POPRAWKI-PACZKA01-sc7-sc8 | zamknięty | FC PRZYJĘTA 34945d0 (r5) |
+| INSTRUKCJA-sc8-SPOJNOSC | zamknięty | FC PRZYJĘTA 5b522b7 (r7, ECHO-240); najsłabszy element: KARTY_UJEC_P2 l. 182 i 427 |
+| GRAF-sc10-KUCHNIA-ECHO229 | zamknięty | FC PRZYJĘTA c99b0b8 (r4) |
+| REF małej Agi sc7 (dokument) | zamknięty | FC b778714 |
+| Mała Aga, obraz A | czeka na wynik agenta graficznego | — |
+| Porządki po sc7–8, sc10 decyzje, sc9 drobiazgi | w kolejce | — |

@@ -1,30 +1,43 @@
-# ZERO — przekazanie (zastepowane w calosci)
+# ZERO — przekazanie (zastępowane w całości)
 
-Stan na 2026-11-27.
+Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git po każdym istotnym kroku, nie tylko przed kompresją. Wszystko, co powstaje w sesji, idzie na Git od razu.
 
-## Gdzie jestesmy
+## Gdzie jesteśmy
 
-Projekt ZERO (mini-serial sci-fi, 3 odcinki). Przeglad archiwum zakonczony; plan wdrozenia w `PLAN_WDROZENIA_ZERO.md`. Proces AutoBot zalozony, kalibracja zapisana (ECHO-001..006). Zakres biezacego etapu: analiza rozbieznosci E01 i E02 (logika, timing, napiecie). E03 poza zakresem.
+- Odcinek E01 „ADAM”, fokus: sceny 7–8.
+- Komplet dla agenta graficznego wydany właścicielowi:
+  - INSTRUKCJA_DLA_CZATU.md (FC 5b522b7);
+  - POPRAWKI_PACZKA_01_sc7_sc8.md (FC 34945d0);
+  - ZIP E01_sc7_sc8_referencje.zip (28 MB).
+- Nie używać starego `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc7_sc8_poprawki.md` (zastąpiony).
+- Tematy zamknięte ostatnio (FC PRZYJĘTA): GRAF-POPRAWKI-PACZKA01-sc7-sc8, INSTRUKCJA-sc8-SPOJNOSC (r7), GRAF-sc10-KUCHNIA-ECHO229 (r4).
 
-## Liczby obowiazujace
+## Na co czekamy
 
-Limit rund 3; pula 2; raport terminalny do 400 slow; Opus 5.5 dla wszystkich rol.
+- Mała Aga, obraz A (`AGA_P2_mala_glowny.png`, 3:4, 1728×2304): robi go agent graficzny w czacie według `media/grafika_brief/REF_MALA_AGA_sc7.md` (FC b778714). Po wyniku: Evaluator → FC → akceptacja właściciela (ECHO) → obrazy B–D → klatki D2 (UJ8-24 KONIEC, -25, -27, -28, -29) i przepisanie bloków 23–28 briefu.
+- Nowe klatki sc7–8 od agenta graficznego: po każdej dostawie Evaluator → FC.
 
-## Co zrobione ostatnio
+## Reguły stałe (skrót; pełny tekst w DECYZJE)
 
-Przeglad archiwum; plan; dwa audyty Opus (material wejsciowy); push galezi roboczej do `origin`; zalozenie dokumentow AutoBot i zlecen.
+- Generowanie obrazów przez API od 2026-12-10 (ECHO-237). Przed pierwszym użyciem podaję koszt; klucz wyłącznie przez request_credential.
+- Rundy naprawcze aż do skutku, bez pytania (ECHO-240). Licznik rund jawny, nota w DECYZJE przed każdą rundą powyżej 3. Powtórzony błąd = zmiana podejścia.
+- Każda paczka dla agenta graficznego: obowiązkowy skan całego zestawu (`narzedzia/skan_zestawu.py`) u Evaluatora i FC. Macierz zależności: `python3 -I narzedzia/macierz_zaleznosci.py check` = DIFF 0.
+- Wiek małej Agi i dziewczynek ze zdjęć nigdy liczbą (ECHO-223), bez kokard (ECHO-190), −20.5 LUFS (ECHO-199).
+- Wszystko, co tworzę, od razu na Git (ECHO-241).
 
-## Co blokuje
+## Twardy bit
 
-| # | Blokada | Kto zdejmuje |
-|---|---|---|
-| 1 | Potwierdzenie granic G1-G7 | wlasciciel (jedno zdanie) |
-| 2 | Decyzje kanoniczne D4-D16 | wlasciciel, po raportach analizy |
+- Co 30 min (minuty 13 i 43): git pull, szukanie nowych zdjęć, poprawek i raportów agentów; jeśli coś nowego — Evaluator → FC i krótki meldunek dla właściciela.
+- Zadanie jest sesyjne: ginie przy restarcie kontenera lub sesji. Po starcie sesji sprawdzić CronList i odtworzyć, jeśli go nie ma.
 
-## Slad procesu — dlug niespelniony
+## Kolejka po sc7–8
 
-Patrz `REJESTR_TEMATOW.md` (praca sprzed zasad AutoBot bez zapisu zlecenia, traktowana jako material wejsciowy).
+1. Porządki: KARTY_UJEC_P2 l. 182 i 427; POPRAWKI l. 42 i 135; wzorce UJ8-22/-26/-30 w „Dołącz”; etykieta „WSTRZYMANY” w skrypcie macierzy.
+2. sc10: decyzje Q47, Q49, Q50, Q58, Q62, Q64, Q68, Q69, Q83 (zadać jako Q95+), drobiazgi FC r4.
+3. sc9: drobiazgi.
+4. Ciągłość „drugi rząd” w innych kartach; luka 11,46 s w sc8.
+5. Test natywnego audio Seedance (ECHO-218) — za zgodą, z kosztem.
 
-## Nastepny krok
+## Liczniki
 
-Uruchomic workflow: ZERO-BAZA-001 (import), potem rownolegle ZERO-ANALIZA-001 i -002. Po kazdym: raport -> Evaluator -> Final Control -> wlaczenie przez orkiestratora.
+Następne Q = Q95. Następne ECHO = ECHO-242.
