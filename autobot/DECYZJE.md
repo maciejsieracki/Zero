@@ -1502,3 +1502,23 @@ N4 zostaje bez zmian.
   2. README sc7: przykład `--generuj UJ8-25` zastąpić ujęciem bez blokady. Karta P2, w. 41: UJ8-25…27 tylko po decyzji właściciela.
 - **Decyzja techniczna orkiestratora:** napis „T−9” zostaje w lewym dolnym rogu, 0,5–4,5 s. To domyślne ustawienia `napis_czasu.sh`, użyte też w poprzednich scenach.
 - **Kolejka:** sprawdzanie SHA klatki z manifestem przy `--generuj`, jako osobny temat WIDEO-SHA-KLATEK.
+
+### NOTA ORKIESTRATORA (2026-12-10): PORZADKI-sc7-sc8-05, runda 7 po EVAL r6 1c5c5fc (PASS-WITH-NOTES)
+- **Licznik rund:** 7.
+- **Wynik EVAL r6:** PASS-WITH-NOTES, ale uwaga N1 dotyczy GOAL (stan wyjścia UJ8-10). Zgodnie z AutoBot temat wraca jak przy FAIL, bez FC dla r6.
+- **Diagnoza powtarzającego się błędu:** paczka kopiuje zmienny stan klatek (współrzędne FIX, status eksportów), a ten stan zmienia się w STATUS szybciej niż rundy. Zdarzyło się to trzy razy: współrzędne w r2–r5, eksport UJ8-10 w r5–r6 i FIX UJ8-12 w korekcie 664c160.
+- **ZMIANA PODEJŚCIA:**
+  - §0 paczki dostaje zasadę nadrzędną: „Stan klatki (przebieg, FIX, obszary edycji, status eksportu) wiąże wg `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md` i wskazanego tam FC; przy rozbieżności z paczką wygrywa STATUS”.
+  - Paczka podaje stan z odsyłaczem do pliku FC lub STATUS i datą odczytu.
+- **Zakres r7:**
+  1. **§0:** zasada nadrzędna jak wyżej.
+  2. **§3.4, UJ8-12** w (b), (c), (d) w zdaniu EDIT SCOPE i w (g):
+     - obszary edycji i obszary chronione dosłownie z `media/grafika_api/2026-12-10_*/FC_FIX_UJ8-12_korekta.md` (664c160), we współrzędnych natywnych, z HD w nawiasie;
+     - odsyłacz do tego pliku.
+     - Stare obszary przenieść do śladu.
+     - W bloku kodu (d) wolno zmienić tylko zdanie EDIT SCOPE.
+     - Dowód wizualny jak w r5: prostokąty lub wielokąty narysowane na v3_native i obejrzane. Wycinki w `docs/produkcja/grafika/dowody_PORZADKI_05_r7/`.
+  3. **UJ8-10, 4 miejsca** (§0 w.42, §1 w.3, Dispatch (1), §2): wpisać „BLOCK GRAF-API-014: file in repo truncated; re-push full file (SHA per MANIFEST) with Git read-back; see STATUS”.
+  4. **§3.1:** linia zależności (w.295) „UJ8-01 v4 or later” zamiast v3. (N2)
+  5. **§4:** UJ8-25 START v2 oznaczyć jako przyjęte (615cae6/FC), nie „pass 2 of 5”. (N3)
+- **Kontrola przed commitem:** jak w r6, na bieżącym `origin`. Raport stwierdza też, że skrypt nie oznacza prawdziwie nowych wyjść jako „not new” (N4).
