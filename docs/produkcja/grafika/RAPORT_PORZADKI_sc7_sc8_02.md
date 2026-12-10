@@ -40,3 +40,41 @@ Wynik: po poprawce karta P2 i brief nie mają ani jednego opisu strony drzwi spr
 
 ## 5. Poza zakresem (według noty)
 UJ8-11 (drzwi po prawej, za Markiem) poprawia sesja graficzna. WAIT UJ8-14 (brak pliku natywnego i masek) zostaje.
+
+---
+
+# Runda 2 (pozycja 2, zakres z noty DECYZJE 22baea7)
+
+Plik: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md`, zmieniona wyłącznie §3.3 (UJ8-11, K4, kamera patrzy na S, więc wschód = lewa strona kadru).
+
+## Sprawdzenie obrazów
+- Bazowy obraz `E01_SC07_UJ8-11_start.png` (paczka 01, 1672×941): drzwi zajmują x ≈ 855–1565, w całości w prawej połowie kadru, za Markiem. To przeczy kanonowi.
+- Wzorce: na `widok_S` drzwi stoją na wschód od środka ściany. Na UJ8-14 z paczki 02 drzwi są po lewej, ale ta klatka jest nieprzyjęta, więc nie trafiła do załączników.
+
+## Zmiany w §3.3 (każda ze śladem „[PORZADKI-sc7-sc8-02 r2: was …]”)
+- **(a) Tabela błędów:** dodałem błąd E3: drzwi po złej stronie, za Markiem po prawej, a w K4 powinny być po lewej. Podałem dowody (`widok_S`, karta P2 §1, noty DECYZJE).
+- **TRUE, keep:** zostają jedno skrzydło, klamka po prawej, zawiasy po lewej, drzwi zamknięte, Vera po lewej i Marek po prawej. Położenie drzwi z paczki 01 jest wprost oznaczone jako nieprawdziwe.
+- **(b) Poprawka E1 + E3 (wymiary dla 1920×1080):**
+  - drzwi w LEWEJ połowie kadru, skrzydło ≈ 0,9 m (≈ 410 px);
+  - krawędź zawiasów ≈ x 400, częściowo za głową Very; krawędź klamki ≈ x 820; klamka ≈ x 760, y 510, widoczna między głowami;
+  - za Markiem (x ≈ 960–1920) tylko gładka ściana, bez drzwi i bez futryny.
+- **(c) Metoda:** zamiast lokalnej edycji z maskami M1 i M2 jest pełna regeneracja (V-63). Uzasadnienie: przeniesienie drzwi na drugą połowę kadru wymaga przemalowania tła wzdłuż włosów obu postaci i całej prawej połowy, a właśnie tam maski zostawiały wcześniej szwy i halo (§0.4, B-234). Masek już nie ma.
+- **(d) Prompt pozytywny:**
+  - usunąłem zdanie EDIT SCOPE, tak jak każe §0.5 przy pełnej regeneracji;
+  - drzwi opisane są teraz w lewej połowie, za Verą, a za Markiem jest gładka ściana;
+  - kadr i pozy wzorowane na paczce 01;
+  - reszta promptu (styl, światło, postacie, usta Very E2, reguły) bez zmian.
+- **(e) Negatyw:** dopisałem „door behind the man, door on the right side of the frame, door frame on the right half”. Ani prompt, ani negatyw nie utrzymują już prawych drzwi.
+- **(f) Załączniki:**
+  - plik z paczki 01 jest tylko wzorem kadru i póz („NOT a base”, drzwi po prawej są błędne);
+  - UJ8-12 zostaje, tylko jako wzór szerokości skrzydła;
+  - dodałem `widok_S` z dopiskiem, że tablica na prawej ścianie tego obrazu NIE obowiązuje.
+- **(g) Checklista:** sprawdza drzwi w lewej połowie (pozycje i szerokość), prawą połowę bez drzwi i bez śladów futryny, pełną regenerację (zamiast diffu masek) oraz kotwice K-36 bez „pozycji klamki jak w paczce 01”.
+- Bez zmian: skrzydło 0,9 m, klamka po prawej, zawiasy po lewej, drzwi zamknięte; Vera po lewej, Marek po prawej; plik wyjściowy (h). Pozostałe sekcje paczki są nietknięte.
+
+## Niespójność poza zakresem (do decyzji orkiestratora)
+§1 paczki, w. 157 (tabela podsumowania), nadal podaje dla UJ8-11 metodę „local edit”. W. 31 (lista wejść) nie wymienia `widok_S`. Zakaz ruszania innych sekcji nie pozwolił mi tego poprawić. Agent graficzny powinien kierować się §3.3.
+
+## Testy r2
+- `macierz_zaleznosci.py check`: DIFF RAZEM = 0.
+- `skan_zestawu.py`: polecenie (błąd) 0.
