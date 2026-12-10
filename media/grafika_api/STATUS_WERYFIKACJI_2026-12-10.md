@@ -19,11 +19,11 @@
 | Klatka | Wersja | Źródło |
 |---|---|---|
 | UJ8-25 START | v2 | `2026-12-10_weryfikacja_D2_eksporty/FC.md`. Przyjęta przez orkiestratora. Mała Aga zgodna z wzorcami A–D |
+| Eksporty HD UJ8-22, UJ8-26, UJ8-30 | ab355d7 | EVAL d GRAF-API-012: manifest kompletny (skala ×1,148, narzędzie, SHA). PNG bez zmian. Czeka na FC GRAF-API-012 |
 
 ## B. Obraz dobry, brakuje tylko danych w paczce (WAIT procesowy)
 | Klatka | Co dostarczyć | Źródło |
 |---|---|---|
-| Eksporty HD UJ8-22, UJ8-26, UJ8-30 | W każdej pozycji manifestu dopisać `scale: 1.1483 × 1.1477` i `export: 1920×1080`. PNG bez zmian, nie trzeba ponownie oceniać obrazu | `2026-12-10_weryfikacja_D2_eksporty/FC.md` |
 | UJ8-14 START (P02) | Plik natywny i maski. Obraz OK: krzesła zgodne z f1a8ded, drzwi po wschodniej stronie (17309b6) | `2026-12-10_weryfikacja_P02/FC_P02_r2_UJ8-14.md` |
 
 ---
@@ -87,7 +87,13 @@
 - **Ciągłość z UJ8-24 START v2:** WAIT, dopóki UJ8-24 v2 nie zostanie przyjęta.
 - **Źródło:** `2026-12-10_weryfikacja_UJ8-04v2_UJ8-27r8/FC.md` §6.
 
-### UJ8-05-06 START: v2 w ocenie (GRAF-API-011)
+### UJ8-05-06 START: v2 = przebieg 2/5, następny 3/5
+- **Co jest OK:** Vera i Marek, twarze, ubrania, pozy, kreda w prawych rękach, zamknięte usta (START jest przed oknem mowy), tablica w stanie B (WAIT do przyjęcia UJ8-01), paczka kompletna, skala ×1,148.
+- **Do poprawki:**
+  1. Układ sali z kamery K1 jak przy UJ8-02: długi blat z szufladami, lampą i kartkami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drzwi (klamka po prawej, zawiasy po lewej) w ścianie po LEWEJ kadru, równoległej do tablicy, bliżej kamery niż jej środek. Teraz drzwi i blat są zamienione ścianami (B-228).
+  2. Dwa puste krzesła ok. 1,5 m przed tablicą, siedzeniami do niej, za postaciami (teraz ok. 3 m).
+- **Nie robić:** nie kopiować układu z UJ8-02 v2. **Nie dołączać żadnej klatki z FAIL/BLOCK jako wzoru.** Wejście: v2 (tylko postacie i tablica) + M09.
+- **Źródło:** `2026-12-10_weryfikacja_UJ8-05-06v2/FC.md` §5.
 
 ---
 
@@ -117,4 +123,4 @@
 - Brief bloku 26: talerz na stole (PORZADKI-sc7-sc8-03, w toku).
 - Do tematu reguł: dopis do B-227 (zmiana kadru po to, żeby osiągnąć próg ust); dopis wystąpienia do B-185 (pomylona ręka, UJ9-01); kandydat na nowy błąd: wykonawca zmienia metodę zapisaną w paczce poprawek (maska zamiast pełnej regeneracji).
 
-Plik aktualizuje sesja graficzna po każdym FC. Ostatnia aktualizacja: GRAF-API-010 (UJ8-04 v2, UJ8-27 r8).
+Plik aktualizuje sesja graficzna po każdym FC. Ostatnia aktualizacja: GRAF-API-011 (UJ8-05-06 v2); GRAF-API-012 w toku (UJ8-01 v3, UJ8-20 v2, UJ8-21 v2, UJ8-23 v2, UJ9-15 v2, UJ9-17 v2).
