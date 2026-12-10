@@ -1,0 +1,46 @@
+§0 whitelist (output column) | 33 | E01_SC07_UJ8-01_start_v4.png | free | NEW OUTPUT
+§0 whitelist (output column) | 34 | E01_SC07_UJ8-04_start_v3.png | free | NEW OUTPUT
+§0 whitelist (output column) | 35 | E01_SC07_UJ8-11_start_v3.png | free | NEW OUTPUT
+§0 whitelist (output column) | 36 | E01_SC07_UJ8-12_start_v4.png | free | NEW OUTPUT
+§0 whitelist (output column) | 37 | E01_SC07_UJ8-20_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+§0 whitelist (output column) | 38 | E01_SC07_UJ8-23_start_v3.png | free | NEW OUTPUT
+§0 whitelist (output column) | 39 | E01_SC07_UJ8-23_koniec_v2.png | free | NEW OUTPUT
+§0 whitelist (output column) | 40 | E01_SC07_UJ8-24_start_v2.png | free | NEW OUTPUT
+§0 whitelist (output column) | 41 | E01_SC08_UJ9-02_start_v3.png | free | NEW OUTPUT
+§0 whitelist (output column) | 42 | E01_SC08_UJ9-16_start_v2.png | free | NEW OUTPUT
+§1 | 185 | E01_SC07_UJ8-01_start_v4.png | free | NEW OUTPUT
+§1 | 186 | E01_SC07_UJ8-04_start_v3.png | free | NEW OUTPUT
+§1 | 187 | E01_SC07_UJ8-10_start_1920x1080.png | exists | RE-PUSH same file (BLOCK GRAF-API-014, per STATUS)
+§1 | 188 | E01_SC07_UJ8-11_start_v3.png | free | NEW OUTPUT
+§1 | 189 | E01_SC07_UJ8-12_start_v4.png | free | NEW OUTPUT
+§1 | 190 | E01_SC07_UJ8-20_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 191 | E01_SC07_UJ8-22_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 192 | E01_SC07_UJ8-23_start_v3.png | free | NEW OUTPUT
+§1 | 193 | E01_SC07_UJ8-23_koniec_v2.png | free | NEW OUTPUT
+§1 | 194 | E01_SC07_UJ8-24_start_v2.png | free | NEW OUTPUT
+§1 | 195 | E01_SC07_UJ8-25_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 196 | E01_SC07_UJ8-26_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 198 | E01_SC07_UJ8-30_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§1 | 199 | E01_SC08_UJ9-02_start_v3.png | free | NEW OUTPUT
+§1 | 205 | E01_SC08_UJ9-16_start_v2.png | free | NEW OUTPUT
+§2 | 228 | E01_SC07_UJ8-10_start_1920x1080.png | exists | RE-PUSH same file (BLOCK GRAF-API-014, per STATUS)
+§2 | 229 | E01_SC07_UJ8-22_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§2 | 230 | E01_SC07_UJ8-26_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+§2 | 231 | E01_SC07_UJ8-30_start_1920x1080.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 317 | E01_SC07_UJ8-01_start_v4.png | free | NEW OUTPUT
+(h) | 317 | E01_SC07_UJ8-01_start_v3.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 398 | E01_SC07_UJ8-04_start_v3.png | free | NEW OUTPUT
+(h) | 398 | E01_SC07_UJ8-04_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 479 | E01_SC07_UJ8-11_start_v3.png | free | NEW OUTPUT
+(h) | 479 | E01_SC07_UJ8-11_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 584 | E01_SC07_UJ8-12_start_v4.png | free | NEW OUTPUT
+(h) | 584 | E01_SC07_UJ8-12_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 584 | E01_SC07_UJ8-12_start_v3.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 656 | E01_SC07_UJ8-20_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 730 | E01_SC07_UJ8-23_start_v3.png | free | NEW OUTPUT
+(h) | 730 | E01_SC07_UJ8-23_start_v2.png | exists | not new (delivered/accepted/never overwrite)
+(h) | 797 | E01_SC07_UJ8-23_koniec_v2.png | free | NEW OUTPUT
+(h) | 867 | E01_SC07_UJ8-24_start_v2.png | free | NEW OUTPUT
+(h) | 942 | E01_SC08_UJ9-02_start_v3.png | free | NEW OUTPUT
+(h) | 1005 | E01_SC08_UJ9-16_start_v2.png | free | NEW OUTPUT
+branches checked: 3 ['origin/claude/friendly-franklin-mn4e88', 'origin/claude/grafika-api', 'origin/review/asystent-zero-weryfikacja-klatek-20261209'] | bad (existing file named as new output): 0 | free names classified not new: 0
