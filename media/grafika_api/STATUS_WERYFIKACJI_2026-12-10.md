@@ -155,3 +155,12 @@ UJ8-10: eksport v2 trafił do repo uszkodzony. Patrz sekcja A i KOMUNIKACJA (pon
 - Do tematu reguł: dopis do B-227 (zmiana kadru po to, żeby osiągnąć próg ust); dopis wystąpienia do B-185 (pomylona ręka, UJ9-01); kandydat na nowy błąd: wykonawca zmienia metodę zapisaną w paczce poprawek (maska zamiast pełnej regeneracji).
 
 Plik aktualizuje sesja graficzna po każdym FC. Ostatnia aktualizacja: GRAF-API-012 (zaległe klatki z 14:34–14:44) i GRAF-API-013 (reguły B-243, K-53…K-55).
+
+
+## Aktualizacja 2026-12-10 19:10: UJ9-17 START R3 (GRAF-API-015)
+- **Werdykt FC:** BLOCK + WAIT procesowy, przebieg 3/5 FAIL. HD 60dfb966…d93e, natywny 4c3dbda8…1509 (7995666).
+- **Prawe oko:** jasna przerwa w linii dolnej powieki. Natywnie x 1133–1136, y 425–426; HD x 1301–1304, y 488–489. Prawa tęczówka nie ma odblasku. Lewe oko poprawione.
+- **WAIT:** brak promptu i negatywu dawcy tęczówek.
+- **FIX:** FIX 4/5 w `2026-12-10_weryfikacja_UJ9-17_R3/FC.md`.
+- **Klasyfikacja ECHO-252:** do wykorzystania po drobnej poprawce.
+- **ECHO-252:** wykonawca GPT nie dostaje już nowych poprawek. FIX przejmie wykonawca braków.
