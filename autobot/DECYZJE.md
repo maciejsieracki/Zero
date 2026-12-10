@@ -1636,3 +1636,15 @@ N4 zostaje bez zmian.
 - **Właściciel (dosłownie):** „No ale jeżeli coś przyszło to już to można wykorzystać, tylko trzeba to zweryfikować przez Autobot. Zleć to do grafiki.”
 - **Wykonanie:** zleciłem sesji weryfikacyjnej pełną weryfikację EVAL → FC wszystkich niezweryfikowanych dostaw wykonawcy GPT: UJ9-17 R4, ostatnią paczkę i każdy obraz po FC a198866.
 - Klatki przyjęte przez FC wchodzą do paczki. Klatki odrzucone trafiają do sekcji F i do poprawek przez Seedream (ECHO-254/256).
+
+### KLATKI-sc7-sc8-SEEDREAM-PRZYG: decyzje orkiestratora po EVAL 052a084 (FAIL), przed rundą 2 (2026-12-10)
+Decyzje techniczne (ECHO-245):
+1. **Referencje uznane za przyjęte:**
+   - M09 i UJ7-01_start_v5: kanon wg FC GRAF-API-009 w. 25 i STATUS w. 70/126;
+   - referencje Very i Marka: wg `docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md` w. 39.
+   Marta bez odbioru, więc bez referencji. M10_mirrored nie ma na Git, więc bez referencji.
+2. **UJ8-14 i UJ8-20** nie mają FIX, a obraz jest dobry, więc wypadają z poprawek Seedream. Zostają do odbioru przez sesję weryfikacyjną.
+3. **FIX pikselowe** (UJ9-17, UJ8-12) to edycja maską, a Seedream przerysowuje cały kadr. Wypadają z Seedream i zostają przy edycji lokalnej. Prowadzi to sesja weryfikacyjna z wykonawcą albo trafią w przyszłości do modelu lokalnego.
+4. **Prompty po angielsku.** Z negatywów usunąć instrukcje procesu (np. „Retusz maską…”).
+5. **Wydatki:** wspólny rejestr łącznych wydatków Seedream. Skrypt odmawia, gdy suma z rejestrem przekroczy 7 USD (ECHO-254).
+6. **Weryfikacja wyników:** każda klatka z Seedream dostaje osobnego subagenta Evaluatora, a potem FC. Odbiór robi sesja weryfikacyjna.
