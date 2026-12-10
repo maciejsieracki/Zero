@@ -1522,3 +1522,8 @@ N4 zostaje bez zmian.
   4. **§3.1:** linia zależności (w.295) „UJ8-01 v4 or later” zamiast v3. (N2)
   5. **§4:** UJ8-25 START v2 oznaczyć jako przyjęte (615cae6/FC), nie „pass 2 of 5”. (N3)
 - **Kontrola przed commitem:** jak w r6, na bieżącym `origin`. Raport stwierdza też, że skrypt nie oznacza prawdziwie nowych wyjść jako „not new” (N4).
+
+### Błąd orkiestratora (2026-12-10): `git commit -a` objął cudze zmiany
+- Commit 386c1a6 („Kanał grafiki: eksport UJ8-10 obcięty…”) zrobiłem z `-a`. Objął przez to niezacommitowane zmiany Operatora WIDEO-sc7-sc8-PRZYG-01 r2 (skrypt, spec, README i tabelę sc7). Wykrył to EVAL a67e3d1, uwaga N1.
+- **Skutek:** treść mieści się w zakresie r2 i jest poprawna. Mylący jest tylko ślad. Zmiany r2 to 386c1a6 razem z raportem a3d9a68.
+- **Stała zasada od teraz:** orkiestrator commituje wyłącznie wskazane ścieżki (`git add <ścieżki>` i `git commit`), nigdy z `-a` ani `-A`, gdy pracują agenci.
