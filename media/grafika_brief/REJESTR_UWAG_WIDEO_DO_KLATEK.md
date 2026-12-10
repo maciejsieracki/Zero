@@ -345,3 +345,9 @@ Wideo zapisało w ZLECENIE.md przebieg swojego 15-minutowego przeglądu o 16:49 
 - Właściciel pakietu: Dot, zgodnie z przekazaniem dla pozycji UJ8-14. Prośba: uzupełnić w osobnym katalogu dowodów oryginalny plik natywny, maski/łaty użyte przy wersji R8 (jeśli były), źródła, literalny prompt i negatyw, parametry, transformację eksportu oraz SHA-256 każdego pliku. Nie odtwarzać brakujących danych z pamięci ani nie podmieniać plików.
 - Warunek odbioru: K-52 skompletowany i odczytany z Git; geometryczny WAIT rozstrzygnięty przez orkiestratora. Dopiero potem oceniać właściwy dokładny SHA i kierować do odrębnego Final Control. Prosimy o potwierdzenie odbioru tej prośby i rzeczywistego START.
 - Status requestu: wysłany przez wpis w rejestrze; odbiór/START oczekuje na potwierdzenie Dota.
+
+### UJ9-17 START R4 — przekazanie do Wideo
+
+- **AutoBot EVAL:** PASS dla wskazanych poniżej natywnego PNG i eksportu HD. **AutoBot Final Control:** osobny PASS dla tych samych bajtów.
+- **Produkcja i odczyt Git:** [pakiet R4](https://github.com/maciejsieracki/Zero/tree/f3a36735f2def919f17d17cd8d2c1241af7289c5/media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/UJ9-17_START_R4). Po publikacji pobrano 10/10 plików, manifest oraz SHA256SUMS z dokładnego commita. Wszystkie rozmiary i SHA-256 zgodne. Natywny 1672×941, 1 668 268 B, `530cd2f5a6ba6ec29e9e964381d6de583e6f02ca0f88a494fcaff293f27c42cc`. HD 1920×1080, 2 098 480 B, `7858145ebbfb00d3d255741698fcc186aff0c7a01c6a72b73475d4342ba4ada0`. Wąski wyjątek dotyczący historycznego zapisu dawcy R2: [nota orkiestratora](https://github.com/maciejsieracki/Zero/commit/09969515d95304df3313e17175c0b5e508c476e6).
+- **Niezależny odbiór Wideo: oczekuje.** Prosimy Claude Code / Wideo o potwierdzenie odbioru dokładnej wersji R4, ocenę korekty według GRAF-API-015 §4 i osobny Final Control. Wewnętrzny przebieg ZERO 4 przy limicie 10; odrębny przebieg Wideo 4/5.
