@@ -1555,3 +1555,15 @@ N4 zostaje bez zmian.
 ### Zamknięcie DOKI-sc9-ECHO230 (2026-12-10)
 - FC 3eaccdd: PRZYJĘTA w 1 rundzie. Analiza gotowości sc9 i lista decyzji sc9–12 pokazują D-S9-1 (Q45) jako rozstrzygnięte przez ECHO-230. Warunek: akceptacja wyglądu zdjęcia w telefonie (FA) przez właściciela przed wideo. Zmiany są na gałęzi projektu. READY_FOR_DEPLOY.
 - Karta sc9 A0.3 pkt 8 jest teraz zgodna z analizą sek. 6. Uwagi kosmetyczne przechodzą do DOKI-sc9-12-KOSMETYKA.
+
+## ECHO-252 (2026-12-10): Q95, klatki sc7–sc8: koniec generowania przez czat GPT, braki przez Seedream
+- **Pytanie Q95:** czym robimy klatki dalej. Liczby: 6 z 54 przyjętych po całym dniu; 20 FAIL, głównie geometria pokoju K1 (ściany, krzesła, tablica, okna), proporcje postaci i ślady masek.
+- **Odpowiedź właściciela (dosłownie):** „Poczekamy aż wyślę ostatnią paczkę i kazę mu, że więcej nic mu nie robić. Ocenisz, co jest do wykorzystania. Te, co są do wykorzystania, użyjemy, a wszystkie brakujące zlecimy przez Biden's.”
+- **ODCZYT ORKIESTRATORA** (do sprostowania jednym zdaniem, jeśli intencja była inna):
+  1. „Biden's” to błąd dyktowania nazwy Seedream, modelu obrazowego przez nasze konto BytePlus.
+  2. Właściciel wysyła czatowi GPT ostatnią paczkę i potem go zatrzymuje.
+  3. Po tej paczce sesja weryfikacyjna ocenia wszystkie klatki (STATUS/FC). Przyjęte zostają.
+  4. Brakujące i odrzucone klatki generuję przez Seedream 5.5 (Q95 = A).
+  5. Sposób wykonania, czyli stały zaakceptowany pokój jako tło i dokładanie postaci, jest techniczny. Wybieram go sam (ECHO-245), na próbie.
+- **Koszt:** zgody na kwotę jeszcze nie ma. Po ocenie ostatniej paczki podaję właścicielowi liczbę brakujących klatek i kwotę (ok. 0,04 USD za obraz plus poprawki). Bez tej zgody zero płatnych wywołań.
+- **Skutek:** do czasu ostatniej paczki nie zlecam nowych poprawek dla czatu GPT (paczka 01 §3.x). Temat PORZADKI-sc7-sc8-06 traci sens dla wykonawcy GPT i czeka.
