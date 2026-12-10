@@ -1,5 +1,6 @@
 {
  "temat": "KLATKI-sc7-sc8-SEEDREAM-PRZYG",
+ "runda": 2,
  "zrodlo_fix": "CD",
  "api": {
   "endpoint": "https://ark.ap-southeast.bytepluses.com/api/v3/images/generations",
@@ -10,13 +11,35 @@
   "size": "2560x1440",
   "size_zrodlo": "16:9; zakres pikseli [1280x720, 2880x2880] seedream_client.py:21-22,61-62; README zero_gen:271-273",
   "limit_referencji": 10,
-  "limit_zrodlo": "narzedzia/zero_gen/seedream_client.py:14 i :57; README zero_gen:190-191 (docs BytePlus, odczyt 2026-12-05)",
+  "limit_zrodlo": "narzedzia/zero_gen/seedream_client.py:14 i :57; README zero_gen:190-191; docs/research/ZERO-RESEARCH-010-klatki-alternatywy/EVAL_r1.md:11",
   "negatyw": "API nie ma pola negative (seedream_client.py:114-125); negatyw dopisany na koncu promptu jako \"Avoid:\"",
-  "cena_usd_wyjscie_min": 0.02,
-  "cena_usd_wyjscie_max": 0.035,
+  "cena_usd_obraz_2k": 0.035,
   "cena_usd_wejscie": 0.008,
-  "cena_zrodlo": "narzedzia/zero_gen/budget_guard.py:108-110 (NIEPOTWIERDZONE, zalozenie ECHO-075); por. stawka 0,04 USD/obraz w media/scena5/klatki/gen_obrazy_S6_r6c.py:14",
-  "klucz": "Bearer proxy-injected"
+  "cena_zrodlo": "docs/research/ZERO-RESEARCH-010-klatki-alternatywy/EVAL_r1.md:11 (0,035 USD za obraz 2K, 0,008 USD za obraz wejsciowy)",
+  "klucz": "Authorization: Bearer proxy-injected"
+ },
+ "modele": {
+  "5.5": {
+   "model": "dola-seedream-5-5-261028",
+   "model_zrodlo": "media/scena5/klatki/gen_obrazy_S6_r6c.py:13; narzedzia/zero_gen/seedream_client.py:48",
+   "endpoint": "https://ark.ap-southeast.bytepluses.com/api/v3/images/generations",
+   "potwierdzony": true,
+   "usd_obraz": 0.035,
+   "usd_wejscie": 0.008,
+   "limit_referencji": 10,
+   "cena_zrodlo": "docs/research/ZERO-RESEARCH-010-klatki-alternatywy/EVAL_r1.md:11 (0,035 USD za obraz 2K, 0,008 USD za obraz wejsciowy)"
+  },
+  "5.0-flash": {
+   "model": "dola-seedream-5-0-flash-260915",
+   "model_zrodlo": "docs/research/ZERO-RESEARCH-010-klatki-alternatywy/zestawienie.md:127 (identyfikator NIEPOTWIERDZONY: EVAL RESEARCH-010 r1 w. 11 i r2 w. 18 potwierdzaja tylko cene i limit, nie identyfikator; bez sieci nie da sie sprawdzic)",
+   "endpoint": "https://ark.ap-southeast.bytepluses.com/api/v3/images/generations",
+   "endpoint_zrodlo": "docs/research/ZERO-RESEARCH-010-klatki-alternatywy/zestawienie.md:127 (\"ten sam host i klucz\", NIEPOTWIERDZONE)",
+   "potwierdzony": false,
+   "usd_obraz": 0.018,
+   "usd_wejscie": 0.0,
+   "limit_referencji": 10,
+   "cena_zrodlo": "docs/research/ZERO-RESEARCH-010-klatki-alternatywy/EVAL_r1.md:11 (Flash 0,018 USD za obraz, wejscia darmowe, do 10 referencji)"
+  }
  },
  "referencje": {
   "UJ8-10_START": {
@@ -86,24 +109,6 @@
     "autobot/DECYZJE.md:1272"
    ]
   },
-  "AGA_C": {
-   "plik": "media/referencje/postacie/AGA_P2_mala_3_4_lewo.png",
-   "sha256": "93db9810082930342c42731d2cba14fa3de6d239afce44729c1481ed22c44b36",
-   "sha_w_odbiorze": null,
-   "odbior": [
-    "media/referencje/postacie/AGA_P2_mala_zatwierdzenie.md:7",
-    "autobot/DECYZJE.md:1272"
-   ]
-  },
-  "AGA_D": {
-   "plik": "media/referencje/postacie/AGA_P2_mala_ekspresja.png",
-   "sha256": "9c91c2aa23ae03169b4021c4e4732522c885a3e3e867ea41bcbac7bb856dfc0d",
-   "sha_w_odbiorze": null,
-   "odbior": [
-    "media/referencje/postacie/AGA_P2_mala_zatwierdzenie.md:8",
-    "autobot/DECYZJE.md:1272"
-   ]
-  },
   "SALA_PSE": {
    "plik": "media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg",
    "sha256": "fd3b6d016546fc0312ccb17bbd61190e9153765c01162e23be72c617e92c0e19",
@@ -111,15 +116,70 @@
    "odbior": [
     "autobot/DECYZJE.md:926"
    ]
+  },
+  "M09": {
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+   "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+   "sha_w_odbiorze": null,
+   "odbior": [
+    "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+    "autobot/DECYZJE.md:1643"
+   ]
+  },
+  "UJ7-01_v5": {
+   "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+   "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+   "sha_w_odbiorze": null,
+   "odbior": [
+    "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
+    "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+    "autobot/DECYZJE.md:1643"
+   ]
+  },
+  "VERA_P2": {
+   "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+   "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+   "sha_w_odbiorze": null,
+   "odbior": [
+    "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+    "autobot/DECYZJE.md:1644"
+   ]
+  },
+  "MAREK_P2": {
+   "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+   "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+   "sha_w_odbiorze": null,
+   "odbior": [
+    "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+    "autobot/DECYZJE.md:1644"
+   ]
   }
  },
- "bez_odbioru_niedolaczone": [
-  "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
-  "M10_mirrored.png (brak na Git)",
-  "media/referencje/postacie/VERA_P2_35_*",
-  "media/referencje/postacie/DABROWSKI_P2_41_*",
-  "media/referencje/postacie/MARTA_38_*",
-  "media/scena5/klatki/UJ7-01_start_v5.jpg"
+ "niedolaczone": {
+  "MARTA_38_*": "brak odbioru (DECYZJE w. 1645)",
+  "M10_mirrored.png": "brak na Git (DECYZJE w. 1645)"
+ },
+ "poza_seedream": [
+  {
+   "klatka": "UJ8-14 START",
+   "powod": "brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 31); odbior przez sesje weryfikacyjna",
+   "zrodlo": "autobot/DECYZJE.md:1646"
+  },
+  {
+   "klatka": "UJ8-20 START",
+   "powod": "brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 104-105); odbior przez sesje weryfikacyjna",
+   "zrodlo": "autobot/DECYZJE.md:1646"
+  },
+  {
+   "klatka": "UJ8-12 START",
+   "powod": "FIX pikselowy pod maske (FC_FIX_UJ8-12_korekta.md); zostaje przy edycji lokalnej",
+   "zrodlo": "autobot/DECYZJE.md:1647"
+  },
+  {
+   "klatka": "UJ9-17 START",
+   "powod": "FIX pikselowy pod maske (FC R3 w. 34-38); zostaje przy edycji lokalnej",
+   "zrodlo": "autobot/DECYZJE.md:1647"
+  }
  ],
  "zlecenia": [
   {
@@ -131,12 +191,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:31",
    "stan_w_inwentarzu": "FAIL + WAIT procesowy. Szarokremowa linia na lewej krawędzi ramy. Wymagana pełna regeneracja wg §3.1(c)",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -146,24 +205,56 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Do poprawki: na lewej krawędzi ramy tablicy (kolumna x=75, odcinki y 241–431, 548–722, 855–954) została jasna szarokremowa linia. Pełna regeneracja klatki według paczki 01 §3.1(c): przy widocznym szwie edycję odrzuca się i całą klatkę generuje od nowa. Druga maska na tym samym śladzie jest niedozwolona (B-234).",
+     "tekst_zrodla": "Do poprawki: na lewej krawędzi ramy tablicy (kolumna x=75, odcinki y 241–431, 548–722, 855–954) została jasna szarokremowa linia. Pełna regeneracja klatki według paczki 01 §3.1(c): przy widocznym szwie edycję odrzuca się i całą klatkę generuje od nowa. Druga maska na tym samym śladzie jest niedozwolona (B-234).",
+     "tekst_en": "Regenerate the whole frame: no light grey-cream line on the left edge of the blackboard frame (column x=75, y 241-431, 548-722, 855-954).",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:99"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Do poprawki: na lewej krawędzi ramy tablicy (kolumna x=75, odcinki y 241–431, 548–722, 855–954) została jasna szarokremowa linia. Pełna regeneracja klatki według paczki 01 §3.1(c): przy widocznym szwie edycję odrzuca się i całą klatkę generuje od nowa. Druga maska na tym samym śladzie jest niedozwolona (B-234).\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Regenerate the whole frame: no light grey-cream line on the left edge of the blackboard frame (column x=75, y 241-431, 548-722, 855-954).\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-02 START",
@@ -174,12 +265,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:32",
    "stan_w_inwentarzu": "FAIL. Vera za daleko od tablicy, drzwi i blat zamienione ścianami (K1)",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -189,32 +279,66 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Vera po LEWEJ kadru w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni (dziś ok. 1,0–1,1 m), naprzeciw przerwy między dwoma środkowymi prostokątami, tak żeby ręką z kredą dosięgła tablicy. Krzesła zostają za nią.",
+     "tekst_zrodla": "Vera po LEWEJ kadru w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni (dziś ok. 1,0–1,1 m), naprzeciw przerwy między dwoma środkowymi prostokątami, tak żeby ręką z kredą dosięgła tablicy. Krzesła zostają za nią.",
+     "tekst_en": "Vera on the LEFT of the frame within arm's reach of the blackboard: about 0.5 m from its surface (now 1.0-1.1 m), opposite the gap between the two middle rectangles, so that her hand with the chalk reaches the board. The chairs stay behind her.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:54"
     },
     {
-     "tekst": "Geografia kamery K1: kamera stoi w narożniku przy oknie, na PRAWYM końcu tablicy, i patrzy UKOŚNIE w głąb sali (dwa punkty zbiegu). Długi blat z szufladami biegnie wzdłuż dalszej ściany, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drewniane drzwi, zamknięte, są w ścianie po LEWEJ kadru, naprzeciw tablicy, bliżej kamery niż środek tej ściany; klamka po prawej, zawiasy po lewej. Dziś drzwi i blat są zamienione ścianami.",
+     "tekst_zrodla": "Geografia kamery K1: kamera stoi w narożniku przy oknie, na PRAWYM końcu tablicy, i patrzy UKOŚNIE w głąb sali (dwa punkty zbiegu). Długi blat z szufladami biegnie wzdłuż dalszej ściany, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drewniane drzwi, zamknięte, są w ścianie po LEWEJ kadru, naprzeciw tablicy, bliżej kamery niż środek tej ściany; klamka po prawej, zawiasy po lewej. Dziś drzwi i blat są zamienione ścianami.",
+     "tekst_en": "Camera K1 geography: the camera stands in the corner by the window at the RIGHT end of the blackboard and looks DIAGONALLY into the room (two vanishing points). The long worktop with drawers runs along the far wall, which meets the blackboard wall in the far corner. The only wooden door, closed, is in the wall on the LEFT of the frame, opposite the blackboard, closer to the camera than the middle of that wall; handle on the right, hinges on the left. Now the door and the worktop are on swapped walls.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:55"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     },
     {
-     "tekst": "Nie robić: drzwi na ścianie stykającej się z tablicą; blatu naprzeciw tablicy; drugich drzwi.",
+     "tekst_zrodla": "Nie robić: drzwi na ścianie stykającej się z tablicą; blatu naprzeciw tablicy; drugich drzwi.",
+     "tekst_en": "a door on the wall that meets the blackboard, a worktop opposite the blackboard, a second door",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:56"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Vera po LEWEJ kadru w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni (dziś ok. 1,0–1,1 m), naprzeciw przerwy między dwoma środkowymi prostokątami, tak żeby ręką z kredą dosięgła tablicy. Krzesła zostają za nią.\n2. Geografia kamery K1: kamera stoi w narożniku przy oknie, na PRAWYM końcu tablicy, i patrzy UKOŚNIE w głąb sali (dwa punkty zbiegu). Długi blat z szufladami biegnie wzdłuż dalszej ściany, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drewniane drzwi, zamknięte, są w ścianie po LEWEJ kadru, naprzeciw tablicy, bliżej kamery niż środek tej ściany; klamka po prawej, zawiasy po lewej. Dziś drzwi i blat są zamienione ścianami.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236). | Nie robić: drzwi na ścianie stykającej się z tablicą; blatu naprzeciw tablicy; drugich drzwi.",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Vera on the LEFT of the frame within arm's reach of the blackboard: about 0.5 m from its surface (now 1.0-1.1 m), opposite the gap between the two middle rectangles, so that her hand with the chalk reaches the board. The chairs stay behind her.\n2. Camera K1 geography: the camera stands in the corner by the window at the RIGHT end of the blackboard and looks DIAGONALLY into the room (two vanishing points). The long worktop with drawers runs along the far wall, which meets the blackboard wall in the far corner. The only wooden door, closed, is in the wall on the LEFT of the frame, opposite the blackboard, closer to the camera than the middle of that wall; handle on the right, hinges on the left. Now the door and the worktop are on swapped walls.\nAvoid: visible mask edges, halo or a strip of old background along outlines, a door on the wall that meets the blackboard, a worktop opposite the blackboard, a second door",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-03 START",
@@ -225,12 +349,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:33",
    "stan_w_inwentarzu": "FAIL. Druga kreda na półce, geometria K1, inny schemat tablicy",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -240,24 +363,56 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Usunąć drugą białą kredę z półki (x≈1518–1571, y≈785–815), bo Marek trzyma swoją w UJ8-05/06. Drzwi i blat na osobnych ścianach, jak w układzie K1. Schemat na tablicy taki sam jak w UJ8-02",
+     "tekst_zrodla": "Usunąć drugą białą kredę z półki (x≈1518–1571, y≈785–815), bo Marek trzyma swoją w UJ8-05/06. Drzwi i blat na osobnych ścianach, jak w układzie K1. Schemat na tablicy taki sam jak w UJ8-02",
+     "tekst_en": "Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek holds his own. Door and worktop on separate walls as in the K1 layout. The diagram on the blackboard the same as in UJ8-02.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:139"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Usunąć drugą białą kredę z półki (x≈1518–1571, y≈785–815), bo Marek trzyma swoją w UJ8-05/06. Drzwi i blat na osobnych ścianach, jak w układzie K1. Schemat na tablicy taki sam jak w UJ8-02\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek holds his own. Door and worktop on separate walls as in the K1 layout. The diagram on the blackboard the same as in UJ8-02.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-04 START",
@@ -268,12 +423,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:34",
    "stan_w_inwentarzu": "FAIL. Ślady maski (halo, „duch” słupka), proporcja filar/okno 0,41–0,45",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -283,28 +437,61 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Widoczne ślady maski: jasna obwódka po starym filarze przy lewym barku, pionowe smugi, „duch” starego słupka w lewym oknie, resztki ramy przy prawym barku, ściana w szczelinie kępki włosów. Do wyboru: pełna regeneracja bloku 4 albo nowa maska dokładnie do konturu, bez pasa 4–6 px starego tła.",
+     "tekst_zrodla": "Widoczne ślady maski: jasna obwódka po starym filarze przy lewym barku, pionowe smugi, „duch” starego słupka w lewym oknie, resztki ramy przy prawym barku, ściana w szczelinie kępki włosów. Do wyboru: pełna regeneracja bloku 4 albo nowa maska dokładnie do konturu, bez pasa 4–6 px starego tła.",
+     "tekst_en": "Remove the visible edit traces: light outline left by the old pillar near the left shoulder, vertical streaks, the \"ghost\" of the old post in the left window, frame remnants near the right shoulder, wall showing through the gap in the hair tuft.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:81"
     },
     {
-     "tekst": "Proporcja filar/okno w KAŻDYM oknie 0,27–0,36, mierzona natywnie przy y=20 (K-004). Dziś prawe okno ma 0,41–0,45.",
+     "tekst_zrodla": "Proporcja filar/okno w KAŻDYM oknie 0,27–0,36, mierzona natywnie przy y=20 (K-004). Dziś prawe okno ma 0,41–0,45.",
+     "tekst_en": "Pillar-to-window width ratio in EVERY window 0.27-0.36 (now the right window has 0.41-0.45).",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:82"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Widoczne ślady maski: jasna obwódka po starym filarze przy lewym barku, pionowe smugi, „duch” starego słupka w lewym oknie, resztki ramy przy prawym barku, ściana w szczelinie kępki włosów. Do wyboru: pełna regeneracja bloku 4 albo nowa maska dokładnie do konturu, bez pasa 4–6 px starego tła.\n2. Proporcja filar/okno w KAŻDYM oknie 0,27–0,36, mierzona natywnie przy y=20 (K-004). Dziś prawe okno ma 0,41–0,45.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Remove the visible edit traces: light outline left by the old pillar near the left shoulder, vertical streaks, the \"ghost\" of the old post in the left window, frame remnants near the right shoulder, wall showing through the gap in the hair tuft.\n2. Pillar-to-window width ratio in EVERY window 0.27-0.36 (now the right window has 0.41-0.45).\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-05/06 START",
@@ -315,12 +502,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:35",
    "stan_w_inwentarzu": "FAIL (§7). Układ ścian K1 (B-228), krzesła ok. 3 m zamiast 1,5 m. Tablica B: WAIT do przyjęcia UJ8-01",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -330,32 +516,66 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Układ sali z kamery K1 jak przy UJ8-02: długi blat z szufladami, lampą i kartkami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drzwi (klamka po prawej, zawiasy po lewej) w ścianie po LEWEJ kadru, równoległej do tablicy, bliżej kamery niż jej środek. Teraz drzwi i blat są zamienione ścianami (B-228).",
+     "tekst_zrodla": "Układ sali z kamery K1 jak przy UJ8-02: długi blat z szufladami, lampą i kartkami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drzwi (klamka po prawej, zawiasy po lewej) w ścianie po LEWEJ kadru, równoległej do tablicy, bliżej kamery niż jej środek. Teraz drzwi i blat są zamienione ścianami (B-228).",
+     "tekst_en": "Room layout from camera K1 as in UJ8-02: the long worktop with drawers, lamp and sheets on the far wall, which meets the blackboard wall in the far corner. The only door (handle on the right, hinges on the left) in the wall on the LEFT of the frame, parallel to the blackboard, closer to the camera than its middle. Now the door and the worktop are on swapped walls.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:124"
     },
     {
-     "tekst": "Dwa puste krzesła ok. 1,5 m przed tablicą, siedzeniami do niej, za postaciami (teraz ok. 3 m).",
+     "tekst_zrodla": "Dwa puste krzesła ok. 1,5 m przed tablicą, siedzeniami do niej, za postaciami (teraz ok. 3 m).",
+     "tekst_en": "Two empty chairs about 1.5 m in front of the blackboard, seats facing it, behind the characters (now about 3 m).",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:125"
+    },
+    {
+     "tekst_zrodla": "Nie robić: nie kopiować układu z UJ8-02 v2. Nie dołączać żadnej klatki z FAIL/BLOCK jako wzoru. Wejście: v2 (tylko postacie i tablica) + M09.",
+     "tekst_en": null,
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
-    },
-    {
-     "tekst": "Nie robić: nie kopiować układu z UJ8-02 v2. Nie dołączać żadnej klatki z FAIL/BLOCK jako wzoru. Wejście: v2 (tylko postacie i tablica) + M09.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Układ sali z kamery K1 jak przy UJ8-02: długi blat z szufladami, lampą i kartkami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drzwi (klamka po prawej, zawiasy po lewej) w ścianie po LEWEJ kadru, równoległej do tablicy, bliżej kamery niż jej środek. Teraz drzwi i blat są zamienione ścianami (B-228).\n2. Dwa puste krzesła ok. 1,5 m przed tablicą, siedzeniami do niej, za postaciami (teraz ok. 3 m).\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236). | Nie robić: nie kopiować układu z UJ8-02 v2. Nie dołączać żadnej klatki z FAIL/BLOCK jako wzoru. Wejście: v2 (tylko postacie i tablica) + M09.",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Room layout from camera K1 as in UJ8-02: the long worktop with drawers, lamp and sheets on the far wall, which meets the blackboard wall in the far corner. The only door (handle on the right, hinges on the left) in the wall on the LEFT of the frame, parallel to the blackboard, closer to the camera than its middle. Now the door and the worktop are on swapped walls.\n2. Two empty chairs about 1.5 m in front of the blackboard, seats facing it, behind the characters (now about 3 m).\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-08 START",
@@ -366,12 +586,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:38",
    "stan_w_inwentarzu": "FAIL. Krzesła, tablica w stanie A, czółenka zamiast płaskich butów",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -381,24 +600,56 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Krzesło Very tuż obok krzesła Marka (ok. 0,5 m między środkami siedzisk, z wąską szczeliną, f1a8ded), oba ok. 1,5 m od tablicy. Tablica w stanie B: biała strzałka i żółty ✓ (B-239). Vera w płaskich butach, nie w czółenkach",
+     "tekst_zrodla": "Krzesło Very tuż obok krzesła Marka (ok. 0,5 m między środkami siedzisk, z wąską szczeliną, f1a8ded), oba ok. 1,5 m od tablicy. Tablica w stanie B: biała strzałka i żółty ✓ (B-239). Vera w płaskich butach, nie w czółenkach",
+     "tekst_en": "Vera's chair right next to Marek's chair (about 0.5 m between seat centres, a narrow gap), both about 1.5 m from the blackboard. Blackboard in state B: a white arrow and a yellow check mark. Vera in flat shoes, not pumps.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:140"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Krzesło Very tuż obok krzesła Marka (ok. 0,5 m między środkami siedzisk, z wąską szczeliną, f1a8ded), oba ok. 1,5 m od tablicy. Tablica w stanie B: biała strzałka i żółty ✓ (B-239). Vera w płaskich butach, nie w czółenkach\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Vera's chair right next to Marek's chair (about 0.5 m between seat centres, a narrow gap), both about 1.5 m from the blackboard. Blackboard in state B: a white arrow and a yellow check mark. Vera in flat shoes, not pumps.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-09 START",
@@ -409,12 +660,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:39",
    "stan_w_inwentarzu": "FAIL. Puste krzesło Marka w kadrze (B-010)",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -424,24 +674,56 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Usunąć puste krzesło Marka (x 1185–1490, y 620–1040) razem z cieniem. Marek siedzi poza kadrem (B-010)",
+     "tekst_zrodla": "Usunąć puste krzesło Marka (x 1185–1490, y 620–1040) razem z cieniem. Marek siedzi poza kadrem (B-010)",
+     "tekst_en": "Remove Marek's empty chair (x 1185-1490, y 620-1040) together with its shadow. Marek sits outside the frame.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:141"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Usunąć puste krzesło Marka (x 1185–1490, y 620–1040) razem z cieniem. Marek siedzi poza kadrem (B-010)\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Remove Marek's empty chair (x 1185-1490, y 620-1040) together with its shadow. Marek sits outside the frame.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-11 START",
@@ -452,12 +734,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:41",
    "stan_w_inwentarzu": "FAIL + WAIT procesowy. Łata ust zamiast pełnej regeneracji, położenie drzwi i klamki, brak promptu i parametrów R5",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -467,119 +748,66 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Pełna regeneracja dokładnie według paczki 01 §3.3 (d)(e)(f), bez maski i bez łatania wcześniejszego przebiegu. Neutralne, poziome usta Very mają powstać w samej generacji. Dziś pod łatą ust widać resztki starej wargi (x≈587, y≈433 oraz x≈575, y≈438).",
+     "tekst_zrodla": "Pełna regeneracja dokładnie według paczki 01 §3.3 (d)(e)(f), bez maski i bez łatania wcześniejszego przebiegu. Neutralne, poziome usta Very mają powstać w samej generacji. Dziś pod łatą ust widać resztki starej wargi (x≈587, y≈433 oraz x≈575, y≈438).",
+     "tekst_en": "Neutral, horizontal closed mouth of Vera, drawn as part of the image, with no remains of the old lip (x 587, y 433 and x 575, y 438).",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:63"
     },
     {
-     "tekst": "Drzwi: futryna od strony zawiasów x≈450, futryna od strony klamki x≈860, klamka x≈800 na wysokości y≈510. Dziś ≈470 / ≈935 / ≈850 przy y≈473, czyli ok. 45 px za bardzo w prawo, a klamka za wysoko. Szerokość skrzydła ≈410 px (±35).",
+     "tekst_zrodla": "Drzwi: futryna od strony zawiasów x≈450, futryna od strony klamki x≈860, klamka x≈800 na wysokości y≈510. Dziś ≈470 / ≈935 / ≈850 przy y≈473, czyli ok. 45 px za bardzo w prawo, a klamka za wysoko. Szerokość skrzydła ≈410 px (±35).",
+     "tekst_en": "Door: hinge-side jamb at x 450, handle-side jamb at x 860, handle at x 800 at height y 510 (now 470 / 935 / 850 at y 473, about 45 px too far right and the handle too high). Door leaf width about 410 px.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:64"
     },
     {
-     "tekst": "Wszystko, co w v2 jest TRUE, zostaje.",
+     "tekst_zrodla": "Wszystko, co w v2 jest TRUE, zostaje.",
+     "tekst_en": "Everything else stays as in image 1.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:65"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Pełna regeneracja dokładnie według paczki 01 §3.3 (d)(e)(f), bez maski i bez łatania wcześniejszego przebiegu. Neutralne, poziome usta Very mają powstać w samej generacji. Dziś pod łatą ust widać resztki starej wargi (x≈587, y≈433 oraz x≈575, y≈438).\n2. Drzwi: futryna od strony zawiasów x≈450, futryna od strony klamki x≈860, klamka x≈800 na wysokości y≈510. Dziś ≈470 / ≈935 / ≈850 przy y≈473, czyli ok. 45 px za bardzo w prawo, a klamka za wysoko. Szerokość skrzydła ≈410 px (±35).\n3. Wszystko, co w v2 jest TRUE, zostaje.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Neutral, horizontal closed mouth of Vera, drawn as part of the image, with no remains of the old lip (x 587, y 433 and x 575, y 438).\n2. Door: hinge-side jamb at x 450, handle-side jamb at x 860, handle at x 800 at height y 510 (now 470 / 935 / 850 at y 473, about 45 px too far right and the handle too high). Door leaf width about 410 px.\n3. Everything else stays as in image 1.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
-  },
-  {
-   "klatka": "UJ8-12 START",
-   "id": "UJ8-12_START",
-   "obraz_wadliwy": {
-    "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_01/uj8_12_v3/E01_SC07_UJ8-12_start_v3.png",
-    "sha256": "539b5e44d685cb54219e4a428ca64bc9df532773c8b1b68d95b5f6f93e5db465",
-    "rozmiar": [
-     1920,
-     1080
-    ]
-   },
-   "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:42",
-   "stan_w_inwentarzu": "FAIL + WAIT procesowy (K-52). Blat, styk listwy, szew ściany. Zwolniona do przebiegu 4/5 (OD_ORK, FC d6d538c). STATUS nadal pisze „wstrzymana”, co jest nieaktualne",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
-   "referencje": [
-    {
-     "id": "UJ8-10_START",
-     "plik": "media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png",
-     "sha256": "eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474",
-     "odbior": [
-      "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
-     ]
-    }
-   ],
-   "liczba_obrazow_wejsciowych": 2,
-   "fix": [
-    {
-     "tekst": "Worktop (top surface + full front edge), polygon:",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:22"
-    },
-    {
-     "tekst": "HD (875,609)(1682,609)(1682,650)(1708,650)(1708,778)(875,705)",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:23"
-    },
-    {
-     "tekst": "One continuous light warm-grey worktop as in M09, front edge a darker warm grey; no blue-grey tint, no mask edge.",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:25"
-    },
-    {
-     "tekst": "a. Orange islands to remove: HD 1062-1614 / 645-689 | native 925-1405 / 562-600 (+ HD 1698-1710 / 660-675 | native 1479-1489 / 575-588).",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:26"
-    },
-    {
-     "tekst": "b. Warm lamp-light pool on the worktop around the lamp base: HD 1125-1539 / 643-746 | native 980-1340 / 560-650.",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:27"
-    },
-    {
-     "tekst": "Backsplash/worktop junction: HD 1504-1708 / 666-700 | native 1310-1487 / 580-610. One clean straight line; record it in a mask.",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:28"
-    },
-    {
-     "tekst": "Wall seam: HD 1433-1562 / 448-519 | native 1248-1360 / 390-452 (seam x HD 1442 | native 1256). Smooth into the surrounding gradient.",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:29"
-    }
-   ],
-   "negatyw": [
-    {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
-    },
-    {
-     "tekst": "Blackboard + shelf: HD x>=1684 where y<=650, and x>=1710 | native x>=1466 where y<=566, and x>=1489.",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:31"
-    },
-    {
-     "tekst": "Lamp shade/arm: HD 1240-1441 / 344-608 | native 1080-1255 / 300-530. Lamp base: HD 1234-1344 / 608-673 | native 1075-1170 / 530-586. Cable: HD 1303-1361 / 660-691 | native 1135-1185 / 575-602.",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:32"
-    },
-    {
-     "tekst": "Sheets: HD 1036-1217 / 640-689 | native 902-1060 / 558-600.",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:33"
-    },
-    {
-     "tekst": "Vera: everything left of HD x 875 | native x 762 at worktop height; her whole figure.",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:34"
-    },
-    {
-     "tekst": "Also do NOT touch the door or framing, and do not resize the base.",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md:35"
-    }
-   ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Worktop (top surface + full front edge), polygon:\n2. HD (875,609)(1682,609)(1682,650)(1708,650)(1708,778)(875,705)\n3. One continuous light warm-grey worktop as in M09, front edge a darker warm grey; no blue-grey tint, no mask edge.\n4. a. Orange islands to remove: HD 1062-1614 / 645-689 | native 925-1405 / 562-600 (+ HD 1698-1710 / 660-675 | native 1479-1489 / 575-588).\n5. b. Warm lamp-light pool on the worktop around the lamp base: HD 1125-1539 / 643-746 | native 980-1340 / 560-650.\n6. Backsplash/worktop junction: HD 1504-1708 / 666-700 | native 1310-1487 / 580-610. One clean straight line; record it in a mask.\n7. Wall seam: HD 1433-1562 / 448-519 | native 1248-1360 / 390-452 (seam x HD 1442 | native 1256). Smooth into the surrounding gradient.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236). | Blackboard + shelf: HD x>=1684 where y<=650, and x>=1710 | native x>=1466 where y<=566, and x>=1489. | Lamp shade/arm: HD 1240-1441 / 344-608 | native 1080-1255 / 300-530. Lamp base: HD 1234-1344 / 608-673 | native 1075-1170 / 530-586. Cable: HD 1303-1361 / 660-691 | native 1135-1185 / 575-602. | Sheets: HD 1036-1217 / 640-689 | native 902-1060 / 558-600. | Vera: everything left of HD x 875 | native x 762 at worktop height; her whole figure. | Also do NOT touch the door or framing, and do not resize the base.",
-   "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-13 START",
@@ -590,12 +818,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:43",
    "stan_w_inwentarzu": "FAIL. Puste oparcie krzesła Very (B-010)",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -605,62 +832,56 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Usunąć puste oparcie krzesła Very przy tablicy (x 225–350, y 930–1080) i domalować ścianę (B-010)",
+     "tekst_zrodla": "Usunąć puste oparcie krzesła Very przy tablicy (x 225–350, y 930–1080) i domalować ścianę (B-010)",
+     "tekst_en": "Remove the empty chair back of Vera's chair near the blackboard (x 225-350, y 930-1080) and paint the wall in.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:142"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Usunąć puste oparcie krzesła Very przy tablicy (x 225–350, y 930–1080) i domalować ścianę (B-010)\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Remove the empty chair back of Vera's chair near the blackboard (x 225-350, y 930-1080) and paint the wall in.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
-  },
-  {
-   "klatka": "UJ8-14 START",
-   "id": "UJ8-14_START",
-   "obraz_wadliwy": {
-    "plik": "media/grafika_wyniki/E01_sc7_sc8/paczka_02_16_do_weryfikacji/E01_SC07_UJ8-14_start.png",
-    "sha256": "515c31f21a0fb222a86f60be69380c1bcc404f936ab0e46ff49edb769c2d5e89",
-    "rozmiar": [
-     1920,
-     1080
-    ]
-   },
-   "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:44",
-   "stan_w_inwentarzu": "WAIT procesowy. Obraz OK (G-08 TRUE bez warunku), brak pliku natywnego i masek. REJ nadal podaje też WAIT geometryczny, który FC r2 już zamknął",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:31",
-   "referencje": [
-    {
-     "id": "UJ8-10_START",
-     "plik": "media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png",
-     "sha256": "eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474",
-     "odbior": [
-      "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
-     ]
-    }
-   ],
-   "liczba_obrazow_wejsciowych": 2,
-   "fix": [],
-   "negatyw": [
-    {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
-    }
-   ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n\n(brak FIX obrazu w STATUS: WAIT procesowy)\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
-   "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-15 START",
@@ -671,12 +892,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:45",
    "stan_w_inwentarzu": "FAIL. Brak stolika z lampką, rozstaw krzeseł",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -686,24 +906,56 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Dodać stolik z lampką przed oknami w lewej części kadru (x 0–540, y 480–900), jak w UJ8-14 i M09 (B-022). Rozstaw krzeseł jak w UJ8-14",
+     "tekst_zrodla": "Dodać stolik z lampką przed oknami w lewej części kadru (x 0–540, y 480–900), jak w UJ8-14 i M09 (B-022). Rozstaw krzeseł jak w UJ8-14",
+     "tekst_en": "Add a small table with a lamp in front of the windows in the left part of the frame (x 0-540, y 480-900), as in M09. Chair spacing as in UJ8-14.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:143"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Dodać stolik z lampką przed oknami w lewej części kadru (x 0–540, y 480–900), jak w UJ8-14 i M09 (B-022). Rozstaw krzeseł jak w UJ8-14\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Add a small table with a lamp in front of the windows in the left part of the frame (x 0-540, y 480-900), as in M09. Chair spacing as in UJ8-14.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-16 START",
@@ -714,12 +966,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:47",
    "stan_w_inwentarzu": "FAIL. Krzesła 0,3–0,4 m od tablicy, czółenka, usta ≈30 px",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -729,24 +980,56 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Krzesła ok. 1,5 m od ściany z tablicą (dziś 0,3–0,4 m). Vera w płaskich butach. Usta Marka zmierzyć szerokością (próg ok. 40 px; dziś ≈30 px)",
+     "tekst_zrodla": "Krzesła ok. 1,5 m od ściany z tablicą (dziś 0,3–0,4 m). Vera w płaskich butach. Usta Marka zmierzyć szerokością (próg ok. 40 px; dziś ≈30 px)",
+     "tekst_en": "Chairs about 1.5 m from the blackboard wall (now 0.3-0.4 m). Vera in flat shoes. Marek's mouth about 40 px wide (now about 30 px).",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:144"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Krzesła ok. 1,5 m od ściany z tablicą (dziś 0,3–0,4 m). Vera w płaskich butach. Usta Marka zmierzyć szerokością (próg ok. 40 px; dziś ≈30 px)\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Chairs about 1.5 m from the blackboard wall (now 0.3-0.4 m). Vera in flat shoes. Marek's mouth about 40 px wide (now about 30 px).\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-17 START",
@@ -757,12 +1040,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:48",
    "stan_w_inwentarzu": "FAIL. Trzy okna, tablica bez stanu B, krzesła",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -772,24 +1054,56 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Na wschodniej ścianie dwa okna zamiast trzech (B-228). Tablica w stanie B (✓ i strzałka, bez pseudoznaków). Krzesło Marka obok krzesła Very, krzesła ok. 1,5 m od tablicy",
+     "tekst_zrodla": "Na wschodniej ścianie dwa okna zamiast trzech (B-228). Tablica w stanie B (✓ i strzałka, bez pseudoznaków). Krzesło Marka obok krzesła Very, krzesła ok. 1,5 m od tablicy",
+     "tekst_en": "Two windows on the east wall instead of three. Blackboard in state B (check mark and arrow, no pseudo-letters). Marek's chair next to Vera's chair, chairs about 1.5 m from the blackboard.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:145"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Na wschodniej ścianie dwa okna zamiast trzech (B-228). Tablica w stanie B (✓ i strzałka, bez pseudoznaków). Krzesło Marka obok krzesła Very, krzesła ok. 1,5 m od tablicy\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Two windows on the east wall instead of three. Blackboard in state B (check mark and arrow, no pseudo-letters). Marek's chair next to Vera's chair, chairs about 1.5 m from the blackboard.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-18 START",
@@ -800,12 +1114,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:50",
    "stan_w_inwentarzu": "FAIL. Brązowa schodkowa łata na Verze (B-234), stolik, krzesła",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-10_START",
@@ -815,85 +1128,56 @@
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md:9",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:25"
      ]
+    },
+    {
+     "id": "M09",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+     "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+     "odbior": [
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "autobot/DECYZJE.md:1643"
+     ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 2,
+   "liczba_obrazow_wejsciowych": 5,
    "fix": [
     {
-     "tekst": "Usunąć brązową, schodkową łatę zasłaniającą biodro i nogę Very (x≈1565–1675, y 500–700) (B-234). Stolik w tym samym miejscu co w UJ8-16. Krzesła ok. 1,5 m od tablicy",
+     "tekst_zrodla": "Usunąć brązową, schodkową łatę zasłaniającą biodro i nogę Very (x≈1565–1675, y 500–700) (B-234). Stolik w tym samym miejscu co w UJ8-16. Krzesła ok. 1,5 m od tablicy",
+     "tekst_en": "Remove the brown stepped patch covering Vera's hip and leg (x 1565-1675, y 500-700). The small table in the same place as in UJ8-16. Chairs about 1.5 m from the blackboard.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:146"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Usunąć brązową, schodkową łatę zasłaniającą biodro i nogę Very (x≈1565–1675, y 500–700) (B-234). Stolik w tym samym miejscu co w UJ8-16. Krzesła ok. 1,5 m od tablicy\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Remove the brown stepped patch covering Vera's hip and leg (x 1565-1675, y 500-700). The small table in the same place as in UJ8-16. Chairs about 1.5 m from the blackboard.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
-  },
-  {
-   "klatka": "UJ8-20 START",
-   "id": "UJ8-20_START",
-   "obraz_wadliwy": {
-    "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_01/E01_SC07_UJ8-20_start_v2.png",
-    "sha256": "f35f496f06107b2f16d2f33770e10ab241aab12114646e5be5e5997ff676f0f4",
-    "rozmiar": [
-     1920,
-     1080
-    ]
-   },
-   "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:52",
-   "stan_w_inwentarzu": "WAIT procesowy. Obraz bez błędu, brak maski, promptu, negatywu i parametrów. Przejdzie bez ponownej oceny obrazu",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:105",
-   "referencje": [
-    {
-     "id": "UJ8-22_START",
-     "plik": "media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/E01_SC07_UJ8-22_start_1920x1080.png",
-     "sha256": "a6eba8784608a11927c6b3fe687ce2c0d9949d76c824f33e1bdd533c2e1d1470",
-     "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:22"
-     ]
-    },
-    {
-     "id": "UJ8-25_START",
-     "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_01/E01_SC07_UJ8-25_start_v2.png",
-     "sha256": "18ef01cd62324d4ea55da805c46d82853e8fc37f721f636f0f463345073e3149",
-     "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:25"
-     ]
-    },
-    {
-     "id": "UJ8-26_START",
-     "plik": "media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/E01_SC07_UJ8-26_start_1920x1080.png",
-     "sha256": "a4c39a0cf887a460a7c6fb3fc982da6c0ae79ca403c76978742df039c61e630b",
-     "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:28"
-     ]
-    },
-    {
-     "id": "UJ8-30_START",
-     "plik": "media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/E01_SC07_UJ8-30_start_1920x1080.png",
-     "sha256": "4e9895fa1f5640b0e389d6846a1ab6e4a135434c10d05947bd92442d3995f920",
-     "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:31"
-     ]
-    }
-   ],
-   "liczba_obrazow_wejsciowych": 5,
-   "fix": [],
-   "negatyw": [
-    {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
-    }
-   ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n\n(brak FIX obrazu w STATUS: WAIT procesowy)\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
-   "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.075,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-21 START",
@@ -904,12 +1188,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:53",
    "stan_w_inwentarzu": "FAIL. Marek nie na tylnym krześle, geometria ściany, krzesełko dziecięce; K-52",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-22_START",
@@ -942,24 +1225,47 @@
      "odbior": [
       "media/E01_wspolne/bramka_klatek.py:31"
      ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 5,
+   "liczba_obrazow_wejsciowych": 7,
    "fix": [
     {
-     "tekst": "Do poprawki: Marek ma siedzieć na TYLNYM krześle przed kredensem, jak w UJ8-20 v2 i UJ8-23 v2 (karta P2 §3; B-240). Krzesło od strony przejścia puste. Ściana lodówka–przejście w proporcji jak w UJ8-23 v2 (≈0,8; teraz ≈1,5, bo ściana jest rozciągnięta). Krzesełko dziecięce na PRAWO od makaty, jak w UJ8-20/-23 (K-36). Zalecenie: usta Marka ≥ ok. 40 px szerokości (w klipie z mową).",
+     "tekst_zrodla": "Do poprawki: Marek ma siedzieć na TYLNYM krześle przed kredensem, jak w UJ8-20 v2 i UJ8-23 v2 (karta P2 §3; B-240). Krzesło od strony przejścia puste. Ściana lodówka–przejście w proporcji jak w UJ8-23 v2 (≈0,8; teraz ≈1,5, bo ściana jest rozciągnięta). Krzesełko dziecięce na PRAWO od makaty, jak w UJ8-20/-23 (K-36). Zalecenie: usta Marka ≥ ok. 40 px szerokości (w klipie z mową).",
+     "tekst_en": "Marek sits on the BACK chair in front of the sideboard. The chair on the passage side is empty. The fridge-to-passage wall in proportion about 0.8 (now about 1.5, the wall is stretched). The child's high chair to the RIGHT of the wall hanging. Marek's mouth at least about 40 px wide.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:109"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Do poprawki: Marek ma siedzieć na TYLNYM krześle przed kredensem, jak w UJ8-20 v2 i UJ8-23 v2 (karta P2 §3; B-240). Krzesło od strony przejścia puste. Ściana lodówka–przejście w proporcji jak w UJ8-23 v2 (≈0,8; teraz ≈1,5, bo ściana jest rozciągnięta). Krzesełko dziecięce na PRAWO od makaty, jak w UJ8-20/-23 (K-36). Zalecenie: usta Marka ≥ ok. 40 px szerokości (w klipie z mową).\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Marek sits on the BACK chair in front of the sideboard. The chair on the passage side is empty. The fridge-to-passage wall in proportion about 0.8 (now about 1.5, the wall is stretched). The child's high chair to the RIGHT of the wall hanging. Marek's mouth at least about 40 px wide.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.091,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-23 START",
@@ -970,12 +1276,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:55",
    "stan_w_inwentarzu": "FAIL. Wzrok Marka na blat zamiast na kartki (V-20/V-51); uwaga B-187 o tabliczce lodówki",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-22_START",
@@ -1008,24 +1313,47 @@
      "odbior": [
       "media/E01_wspolne/bramka_klatek.py:31"
      ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 5,
+   "liczba_obrazow_wejsciowych": 7,
    "fix": [
     {
-     "tekst": "Do poprawki: Marek patrzy na kartki, które leżą z boku, w prawej części kadru na wysokości piersi. Teraz patrzy na wprost w dół, na blat (V-20/V-51, regresja względem P01). Przy okazji wyczyścić tabliczkę na lodówce (x≈422–447, y≈263–270) z kresek podobnych do znaków (uwaga B-187).",
+     "tekst_zrodla": "Do poprawki: Marek patrzy na kartki, które leżą z boku, w prawej części kadru na wysokości piersi. Teraz patrzy na wprost w dół, na blat (V-20/V-51, regresja względem P01). Przy okazji wyczyścić tabliczkę na lodówce (x≈422–447, y≈263–270) z kresek podobnych do znaków (uwaga B-187).",
+     "tekst_en": "Marek looks at the sheets lying to the side, in the right part of the frame at chest height (now he looks straight down at the tabletop). Clean the small plate on the fridge (x 422-447, y 263-270) of sign-like marks.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:114"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Do poprawki: Marek patrzy na kartki, które leżą z boku, w prawej części kadru na wysokości piersi. Teraz patrzy na wprost w dół, na blat (V-20/V-51, regresja względem P01). Przy okazji wyczyścić tabliczkę na lodówce (x≈422–447, y≈263–270) z kresek podobnych do znaków (uwaga B-187).\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Marek looks at the sheets lying to the side, in the right part of the frame at chest height (now he looks straight down at the tabletop). Clean the small plate on the fridge (x 422-447, y 263-270) of sign-like marks.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.091,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-23 KONIEC",
@@ -1036,12 +1364,11 @@
     "rozmiar": [
      1672,
      941
-    ]
+    ],
+    "uklad_wspolrzednych": "natywne 1672x941"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:56",
    "stan_w_inwentarzu": "OCENIONA DAWNIEJ: ODRZUCONA (FC P01-b, najsłabsza klatka węzła b). Przebieg 2/5 czeka na przyjęty UJ8-23 START (OD_ORK: „nie generuj”)",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-22_START",
@@ -1074,32 +1401,57 @@
      "odbior": [
       "media/E01_wspolne/bramka_klatek.py:31"
      ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 5,
+   "liczba_obrazow_wejsciowych": 7,
    "fix": [
     {
-     "tekst": "`c23k_under`: pod blatem jest półprzezroczysta noga-duch (x≈1160) i rozmazana plama (x≈1280–1325, y≈655–735). Siedzisko tylnego krzesła jest niekompletne (V-03/V-62, B-234).",
+     "tekst_zrodla": "`c23k_under`: pod blatem jest półprzezroczysta noga-duch (x≈1160) i rozmazana plama (x≈1280–1325, y≈655–735). Siedzisko tylnego krzesła jest niekompletne (V-03/V-62, B-234).",
+     "tekst_en": "Under the tabletop: no semi-transparent ghost leg (x 1160, native 1672x941) and no smudge (x 1280-1325, y 655-735, native 1672x941). The seat of the back chair complete.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_b.md:42"
     },
     {
-     "tekst": "Krzesło stoi dosunięte, a nie odsunięte ku kredensowi (V-25, karta sek. 3).",
+     "tekst_zrodla": "Krzesło stoi dosunięte, a nie odsunięte ku kredensowi (V-25, karta sek. 3).",
+     "tekst_en": "The chair pulled out towards the sideboard, not pushed in.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_b.md:43"
     },
     {
-     "tekst": "Poprawka: KONIEC od nowa jako pochodna nowego START (V-54/V-58, B-230): bez Marka, 3 kartki na stole, tylne krzesło pełne, ostre, odsunięte o pół siedziska ku kredensowi.",
+     "tekst_zrodla": "Poprawka: KONIEC od nowa jako pochodna nowego START (V-54/V-58, B-230): bez Marka, 3 kartki na stole, tylne krzesło pełne, ostre, odsunięte o pół siedziska ku kredensowi.",
+     "tekst_en": "END frame: no Marek, 3 sheets on the table, the back chair complete and sharp, pulled out by half a seat towards the sideboard.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_b.md:44"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. `c23k_under`: pod blatem jest półprzezroczysta noga-duch (x≈1160) i rozmazana plama (x≈1280–1325, y≈655–735). Siedzisko tylnego krzesła jest niekompletne (V-03/V-62, B-234).\n2. Krzesło stoi dosunięte, a nie odsunięte ku kredensowi (V-25, karta sek. 3).\n3. Poprawka: KONIEC od nowa jako pochodna nowego START (V-54/V-58, B-230): bez Marka, 3 kartki na stole, tylne krzesło pełne, ostre, odsunięte o pół siedziska ku kredensowi.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. Under the tabletop: no semi-transparent ghost leg (x 1160, native 1672x941) and no smudge (x 1280-1325, y 655-735, native 1672x941). The seat of the back chair complete.\n2. The chair pulled out towards the sideboard, not pushed in.\n3. END frame: no Marek, 3 sheets on the table, the back chair complete and sharp, pulled out by half a seat towards the sideboard.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.091,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-24 START",
@@ -1110,12 +1462,11 @@
     "rozmiar": [
      1672,
      941
-    ]
+    ],
+    "uklad_wspolrzednych": "natywne 1672x941"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:57",
    "stan_w_inwentarzu": "OCENIONA DAWNIEJ: ODRZUCONA (FC P01-b). Przebieg 2/5 czeka na przyjęty UJ8-23 KONIEC (WAIT zależności)",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-22_START",
@@ -1148,32 +1499,57 @@
      "odbior": [
       "media/E01_wspolne/bramka_klatek.py:31"
      ]
+    },
+    {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 5,
+   "liczba_obrazow_wejsciowych": 7,
    "fix": [
     {
-     "tekst": "`c24_chair`: oparcie wystaje nad stołem (x≈1200–1276), ale pod blatem są tylko podłoga i nogi stołu. Krzesło nie ma siedziska ani nóg (V-05/V-36).",
+     "tekst_zrodla": "`c24_chair`: oparcie wystaje nad stołem (x≈1200–1276), ale pod blatem są tylko podłoga i nogi stołu. Krzesło nie ma siedziska ani nóg (V-05/V-36).",
+     "tekst_en": "The chair whose back shows above the table (x 1200-1276, native 1672x941) gets a seat and legs under the tabletop.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_b.md:47"
     },
     {
-     "tekst": "Krzesło jest dosunięte (V-25/V-58).",
+     "tekst_zrodla": "Krzesło jest dosunięte (V-25/V-58).",
+     "tekst_en": "The chair pulled out, not pushed in.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_b.md:48"
     },
     {
-     "tekst": "Poprawka jest jednoznaczna: pełne, puste krzesło z 4 nogami, odsunięte jak w poprawionym UJ8-23 KONIEC.",
+     "tekst_zrodla": "Poprawka jest jednoznaczna: pełne, puste krzesło z 4 nogami, odsunięte jak w poprawionym UJ8-23 KONIEC.",
+     "tekst_en": "A complete empty chair with 4 legs, pulled out.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_b.md:49"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. `c24_chair`: oparcie wystaje nad stołem (x≈1200–1276), ale pod blatem są tylko podłoga i nogi stołu. Krzesło nie ma siedziska ani nóg (V-05/V-36).\n2. Krzesło jest dosunięte (V-25/V-58).\n3. Poprawka jest jednoznaczna: pełne, puste krzesło z 4 nogami, odsunięte jak w poprawionym UJ8-23 KONIEC.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. The chair whose back shows above the table (x 1200-1276, native 1672x941) gets a seat and legs under the tabletop.\n2. The chair pulled out, not pushed in.\n3. A complete empty chair with 4 legs, pulled out.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.091,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-27 START",
@@ -1184,12 +1560,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:61",
    "stan_w_inwentarzu": "FAIL. Proporcje Agi (≈5,2 głowy zamiast ≈4), brak talerza (Q1 = TAK), ślad krzesła pod stołem. Ciągłość z UJ8-24 v2: WAIT",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-22_START",
@@ -1224,6 +1599,24 @@
      ]
     },
     {
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
      "id": "AGA_B",
      "plik": "media/referencje/postacie/AGA_P2_mala_sylwetka.png",
      "sha256": "2f90d50e68a1a97effa75971e7f1364ffba978d151f78db5e681c32658f5efbe",
@@ -1242,38 +1635,47 @@
      ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 7,
+   "liczba_obrazow_wejsciowych": 9,
    "fix": [
     {
-     "tekst": "Aga jako young child dokładnie jak na wzorcu B: WIĘKSZA głowa względem ciała, cała postać ok. 4 głowy wzrostu (dziś ≈5,2, po korekcie pozy 4,8–5,0), dół swetra ok. 2,4 wysokości głowy pod czubkiem głowy. Ta sama twarz, włosy, ubranie i poza, wzrok w górę na Verę.",
+     "tekst_zrodla": "Aga jako young child dokładnie jak na wzorcu B: WIĘKSZA głowa względem ciała, cała postać ok. 4 głowy wzrostu (dziś ≈5,2, po korekcie pozy 4,8–5,0), dół swetra ok. 2,4 wysokości głowy pod czubkiem głowy. Ta sama twarz, włosy, ubranie i poza, wzrok w górę na Verę.",
+     "tekst_en": "Aga as a young child exactly like reference B: a BIGGER head relative to the body, whole figure about 4 heads tall (now about 5.2), the bottom of the sweater about 2.4 head-heights below the top of the head. Same face, hair, clothes and pose, looking up at Vera.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:89"
     },
     {
-     "tekst": "Na okrągłym stole talerz na podkładce z widelcem, jak w M10 i UJ8-24 START v2, obok trzech kartek i kubka z ołówkami (decyzja orkiestratora Q1 = TAK; brief bloku 26 jest właśnie poprawiany w PORZADKI-sc7-sc8-03).",
+     "tekst_zrodla": "Na okrągłym stole talerz na podkładce z widelcem, jak w M10 i UJ8-24 START v2, obok trzech kartek i kubka z ołówkami (decyzja orkiestratora Q1 = TAK; brief bloku 26 jest właśnie poprawiany w PORZADKI-sc7-sc8-03).",
+     "tekst_en": "On the round table a plate on a placemat with a fork, next to three sheets and a mug with pencils.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:90"
     },
     {
-     "tekst": "Pod oprawą stołu (prawa strona kadru, x≈1313–1440, y≈812–822): bez śladu usuniętego krzesła. Podłoga i cień ciągłe, bez szarych drobin, bez schodkowej krawędzi, bez jasnego pasa przy prawej nodze stołu. Maska z marginesem (K-43).",
+     "tekst_zrodla": "Pod oprawą stołu (prawa strona kadru, x≈1313–1440, y≈812–822): bez śladu usuniętego krzesła. Podłoga i cień ciągłe, bez szarych drobin, bez schodkowej krawędzi, bez jasnego pasa przy prawej nodze stołu. Maska z marginesem (K-43).",
+     "tekst_en": "Under the table frame (right side of the frame, x 1313-1440, y 812-822): no trace of a removed chair. Floor and shadow continuous, no grey specks, no stepped edge, no light strip at the right table leg.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:91"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     },
     {
-     "tekst": "Nie robić: zmieniać kamery ani Very; dodawać kokardy, spinki, tekstu.",
+     "tekst_zrodla": "Nie robić: zmieniać kamery ani Very; dodawać kokardy, spinki, tekstu.",
+     "tekst_en": "a changed camera, a changed Vera, bows, hair clips, text",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:92"
     },
     {
-     "tekst": "Mała Aga: „young child”, nigdy liczba lat. Bez kokard i spinek. Proporcje jak na wzorcu B (`AGA_P2_mala_sylwetka.png`, ok. 4 głowy wzrostu).",
+     "tekst_zrodla": "Mała Aga: „young child”, nigdy liczba lat. Bez kokard i spinek. Proporcje jak na wzorcu B (`AGA_P2_mala_sylwetka.png`, ok. 4 głowy wzrostu).",
+     "tekst_en": "bows, hair clips",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:14"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Aga jako young child dokładnie jak na wzorcu B: WIĘKSZA głowa względem ciała, cała postać ok. 4 głowy wzrostu (dziś ≈5,2, po korekcie pozy 4,8–5,0), dół swetra ok. 2,4 wysokości głowy pod czubkiem głowy. Ta sama twarz, włosy, ubranie i poza, wzrok w górę na Verę.\n2. Na okrągłym stole talerz na podkładce z widelcem, jak w M10 i UJ8-24 START v2, obok trzech kartek i kubka z ołówkami (decyzja orkiestratora Q1 = TAK; brief bloku 26 jest właśnie poprawiany w PORZADKI-sc7-sc8-03).\n3. Pod oprawą stołu (prawa strona kadru, x≈1313–1440, y≈812–822): bez śladu usuniętego krzesła. Podłoga i cień ciągłe, bez szarych drobin, bez schodkowej krawędzi, bez jasnego pasa przy prawej nodze stołu. Maska z marginesem (K-43).\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236). | Nie robić: zmieniać kamery ani Very; dodawać kokardy, spinki, tekstu. | Mała Aga: „young child”, nigdy liczba lat. Bez kokard i spinek. Proporcje jak na wzorcu B (`AGA_P2_mala_sylwetka.png`, ok. 4 głowy wzrostu).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Aga as a young child exactly like reference B: a BIGGER head relative to the body, whole figure about 4 heads tall (now about 5.2), the bottom of the sweater about 2.4 head-heights below the top of the head. Same face, hair, clothes and pose, looking up at Vera.\n2. On the round table a plate on a placemat with a fork, next to three sheets and a mug with pencils.\n3. Under the table frame (right side of the frame, x 1313-1440, y 812-822): no trace of a removed chair. Floor and shadow continuous, no grey specks, no stepped edge, no light strip at the right table leg.\nAvoid: visible mask edges, halo or a strip of old background along outlines, a changed camera, a changed Vera, bows, hair clips, text",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.107,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ8-29 START",
@@ -1284,12 +1686,11 @@
     "rozmiar": [
      1672,
      941
-    ]
+    ],
+    "uklad_wspolrzednych": "natywne 1672x941"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:64",
    "stan_w_inwentarzu": "WSTRZYMANA. Czeka na przyjęcie `E01_SC07_UJ8-24_start_v2.png` (§3.8). Wersja z paczki 01 ma ODRZUCONA (FC P01-c, BLOKADA K-012)",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ8-22_START",
@@ -1324,12 +1725,21 @@
      ]
     },
     {
-     "id": "AGA_A",
-     "plik": "media/referencje/postacie/AGA_P2_mala_glowny.png",
-     "sha256": "36f5b46ae5c4bdbff09c4d024f92ff028f2d1bb15d77fb9cd09715972cc1d6d2",
+     "id": "VERA_P2",
+     "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+     "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e",
      "odbior": [
-      "media/referencje/postacie/AGA_P2_mala_zatwierdzenie.md:5",
-      "autobot/DECYZJE.md:1272"
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
+     ]
+    },
+    {
+     "id": "MAREK_P2",
+     "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+     "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be",
+     "odbior": [
+      "docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+      "autobot/DECYZJE.md:1644"
      ]
     },
     {
@@ -1342,20 +1752,11 @@
      ]
     },
     {
-     "id": "AGA_C",
-     "plik": "media/referencje/postacie/AGA_P2_mala_3_4_lewo.png",
-     "sha256": "93db9810082930342c42731d2cba14fa3de6d239afce44729c1481ed22c44b36",
+     "id": "AGA_A",
+     "plik": "media/referencje/postacie/AGA_P2_mala_glowny.png",
+     "sha256": "36f5b46ae5c4bdbff09c4d024f92ff028f2d1bb15d77fb9cd09715972cc1d6d2",
      "odbior": [
-      "media/referencje/postacie/AGA_P2_mala_zatwierdzenie.md:7",
-      "autobot/DECYZJE.md:1272"
-     ]
-    },
-    {
-     "id": "AGA_D",
-     "plik": "media/referencje/postacie/AGA_P2_mala_ekspresja.png",
-     "sha256": "9c91c2aa23ae03169b4021c4e4732522c885a3e3e867ea41bcbac7bb856dfc0d",
-     "odbior": [
-      "media/referencje/postacie/AGA_P2_mala_zatwierdzenie.md:8",
+      "media/referencje/postacie/AGA_P2_mala_zatwierdzenie.md:5",
       "autobot/DECYZJE.md:1272"
      ]
     }
@@ -1363,35 +1764,44 @@
    "liczba_obrazow_wejsciowych": 9,
    "fix": [
     {
-     "tekst": "opuścić prawą rękę Very z łyżką wzdłuż biodra, jak w UJ8-30;",
+     "tekst_zrodla": "opuścić prawą rękę Very z łyżką wzdłuż biodra, jak w UJ8-30;",
+     "tekst_en": "Lower Vera's right hand with the spoon along her hip.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_c.md:37"
     },
     {
-     "tekst": "na stole dodać 3 puste luźne kartki, talerz na podkładce i kubek ze sztućcami jak w UJ8-24;",
+     "tekst_zrodla": "na stole dodać 3 puste luźne kartki, talerz na podkładce i kubek ze sztućcami jak w UJ8-24;",
+     "tekst_en": "On the table add 3 blank loose sheets, a plate on a placemat and a mug with cutlery.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_c.md:38"
     },
     {
-     "tekst": "wydruk zostawić na brzegu stołu od strony przejścia;",
+     "tekst_zrodla": "wydruk zostawić na brzegu stołu od strony przejścia;",
+     "tekst_en": "Keep the printout on the edge of the table on the passage side.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_c.md:39"
     },
     {
-     "tekst": "reszty nie zmieniać.",
+     "tekst_zrodla": "reszty nie zmieniać.",
+     "tekst_en": "Do not change anything else.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_c.md:40"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     },
     {
-     "tekst": "Mała Aga: „young child”, nigdy liczba lat. Bez kokard i spinek. Proporcje jak na wzorcu B (`AGA_P2_mala_sylwetka.png`, ok. 4 głowy wzrostu).",
+     "tekst_zrodla": "Mała Aga: „young child”, nigdy liczba lat. Bez kokard i spinek. Proporcje jak na wzorcu B (`AGA_P2_mala_sylwetka.png`, ok. 4 głowy wzrostu).",
+     "tekst_en": "bows, hair clips",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:14"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. opuścić prawą rękę Very z łyżką wzdłuż biodra, jak w UJ8-30;\n2. na stole dodać 3 puste luźne kartki, talerz na podkładce i kubek ze sztućcami jak w UJ8-24;\n3. wydruk zostawić na brzegu stołu od strony przejścia;\n4. reszty nie zmieniać.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236). | Mała Aga: „young child”, nigdy liczba lat. Bez kokard i spinek. Proporcje jak na wzorcu B (`AGA_P2_mala_sylwetka.png`, ok. 4 głowy wzrostu).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. Lower Vera's right hand with the spoon along her hip.\n2. On the table add 3 blank loose sheets, a plate on a placemat and a mug with cutlery.\n3. Keep the printout on the edge of the table on the passage side.\n4. Do not change anything else.\nAvoid: visible mask edges, halo or a strip of old background along outlines, bows, hair clips",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.107,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ9-01 START",
@@ -1402,12 +1812,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:66",
    "stan_w_inwentarzu": "FAIL + WAIT procesowy. Długopis w LEWEJ ręce, przewód w powietrzu i smuga, brak parametrów R8/R9",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ9-15_START",
@@ -1424,32 +1833,49 @@
      "odbior": [
       "autobot/DECYZJE.md:926"
      ]
+    },
+    {
+     "id": "UJ7-01_v5",
+     "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+     "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+     "odbior": [
+      "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "autobot/DECYZJE.md:1643"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 3,
+   "liczba_obrazow_wejsciowych": 4,
    "fix": [
     {
-     "tekst": "Czarny długopis przenieść z LEWEJ ręki Marty do PRAWEJ (karta UJ9-01, blok 30, V-22). Prawe przedramię wychodzi zza tułowia, długopis nad kartką. Lewa ręka na krawędzi biurka albo na klawiaturze. Maska obejmuje całe ramię aż do barku.",
+     "tekst_zrodla": "Czarny długopis przenieść z LEWEJ ręki Marty do PRAWEJ (karta UJ9-01, blok 30, V-22). Prawe przedramię wychodzi zza tułowia, długopis nad kartką. Lewa ręka na krawędzi biurka albo na klawiaturze. Maska obejmuje całe ramię aż do barku.",
+     "tekst_en": "Move the black pen from Marta's LEFT hand to her RIGHT hand. Her right forearm comes out from behind the torso, the pen above the sheet. Left hand on the desk edge or on the keyboard.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:72"
     },
     {
-     "tekst": "Blat x≈1095–1140, y≈720–745: usunąć przewód kończący się w powietrzu i ciemną smugę po usuniętym telefonie. Blat czysty; kabel schowany za podstawą monitora albo żadnego. Maska obejmuje cały ślad z cieniem.",
+     "tekst_zrodla": "Blat x≈1095–1140, y≈720–745: usunąć przewód kończący się w powietrzu i ciemną smugę po usuniętym telefonie. Blat czysty; kabel schowany za podstawą monitora albo żadnego. Maska obejmuje cały ślad z cieniem.",
+     "tekst_en": "Desk x 1095-1140, y 720-745: remove the cable ending in mid-air and the dark smudge left by the removed phone. Clean desk; cable hidden behind the monitor base, or none.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73"
     },
     {
-     "tekst": "Słuchawki, smartfon i mysz Marty (brief w. 138) mają być widoczne albo ich brak wyjaśniony w raporcie.",
+     "tekst_zrodla": "Słuchawki, smartfon i mysz Marty (brief w. 138) mają być widoczne albo ich brak wyjaśniony w raporcie.",
+     "tekst_en": "Marta's headphones, smartphone and mouse visible.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:74"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Czarny długopis przenieść z LEWEJ ręki Marty do PRAWEJ (karta UJ9-01, blok 30, V-22). Prawe przedramię wychodzi zza tułowia, długopis nad kartką. Lewa ręka na krawędzi biurka albo na klawiaturze. Maska obejmuje całe ramię aż do barku.\n2. Blat x≈1095–1140, y≈720–745: usunąć przewód kończący się w powietrzu i ciemną smugę po usuniętym telefonie. Blat czysty; kabel schowany za podstawą monitora albo żadnego. Maska obejmuje cały ślad z cieniem.\n3. Słuchawki, smartfon i mysz Marty (brief w. 138) mają być widoczne albo ich brak wyjaśniony w raporcie.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Move the black pen from Marta's LEFT hand to her RIGHT hand. Her right forearm comes out from behind the torso, the pen above the sheet. Left hand on the desk edge or on the keyboard.\n2. Desk x 1095-1140, y 720-745: remove the cable ending in mid-air and the dark smudge left by the removed phone. Clean desk; cable hidden behind the monitor base, or none.\n3. Marta's headphones, smartphone and mouse visible.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.067,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ9-02 START",
@@ -1460,12 +1886,11 @@
     "rozmiar": [
      1672,
      941
-    ]
+    ],
+    "uklad_wspolrzednych": "natywne 1672x941"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:67",
    "stan_w_inwentarzu": "OCENIONA DAWNIEJ: ODRZUCONA (FC P01-d + F1, F2; wcześniej r1, K-002). Pełna regeneracja wg §3.9",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ9-15_START",
@@ -1482,40 +1907,59 @@
      "odbior": [
       "autobot/DECYZJE.md:926"
      ]
+    },
+    {
+     "id": "UJ7-01_v5",
+     "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+     "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+     "odbior": [
+      "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "autobot/DECYZJE.md:1643"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 3,
+   "liczba_obrazow_wejsciowych": 4,
    "fix": [
     {
-     "tekst": "wszyscy operatorzy przodem do kamery;",
+     "tekst_zrodla": "wszyscy operatorzy przodem do kamery;",
+     "tekst_en": "All operators facing the camera.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:24"
     },
     {
-     "tekst": "przed pustym krzesłem fragment biurka dyżurnej z jej monitorem, a siwy operator przy innym biurku;",
+     "tekst_zrodla": "przed pustym krzesłem fragment biurka dyżurnej z jej monitorem, a siwy operator przy innym biurku;",
+     "tekst_en": "In front of the empty chair a part of the duty officer's desk with her monitor; the grey-haired operator at a different desk.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:25"
     },
     {
-     "tekst": "usunąć oparcie x≈37–130;",
+     "tekst_zrodla": "usunąć oparcie x≈37–130;",
+     "tekst_en": "Remove the chair back at x 37-130 (native 1672x941).",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:26"
     },
     {
-     "tekst": "przemalować x≈620–800, y≈530–630;",
+     "tekst_zrodla": "przemalować x≈620–800, y≈530–630;",
+     "tekst_en": "Repaint the area x 620-800, y 530-630 (native 1672x941).",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:27"
     },
     {
-     "tekst": "eksport 1920×1080.",
+     "tekst_zrodla": "eksport 1920×1080.",
+     "tekst_en": "Full 16:9 frame (1920x1080 proportions).",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:28"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. wszyscy operatorzy przodem do kamery;\n2. przed pustym krzesłem fragment biurka dyżurnej z jej monitorem, a siwy operator przy innym biurku;\n3. usunąć oparcie x≈37–130;\n4. przemalować x≈620–800, y≈530–630;\n5. eksport 1920×1080.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. All operators facing the camera.\n2. In front of the empty chair a part of the duty officer's desk with her monitor; the grey-haired operator at a different desk.\n3. Remove the chair back at x 37-130 (native 1672x941).\n4. Repaint the area x 620-800, y 530-630 (native 1672x941).\n5. Full 16:9 frame (1920x1080 proportions).\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.067,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ9-03 START",
@@ -1526,12 +1970,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:68",
    "stan_w_inwentarzu": "FAIL. Marta nie przed swoimi monitorami, telefon po LEWEJ, kartka na pustym biurku",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ9-15_START",
@@ -1548,24 +1991,39 @@
      "odbior": [
       "autobot/DECYZJE.md:926"
      ]
+    },
+    {
+     "id": "UJ7-01_v5",
+     "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+     "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+     "odbior": [
+      "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "autobot/DECYZJE.md:1643"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 3,
+   "liczba_obrazow_wejsciowych": 4,
    "fix": [
     {
-     "tekst": "Marta z krzesłem na wprost swoich monitorów (środek pary monitorów x≈1140; dziś głowa przy x≈1630). Jej telefon po jej PRAWEJ, jak w UJ9-01. Usunąć kartkę z pustego biurka (x 475–590)",
+     "tekst_zrodla": "Marta z krzesłem na wprost swoich monitorów (środek pary monitorów x≈1140; dziś głowa przy x≈1630). Jej telefon po jej PRAWEJ, jak w UJ9-01. Usunąć kartkę z pustego biurka (x 475–590)",
+     "tekst_en": "Marta with her chair straight in front of her own monitors (centre of the monitor pair x 1140; now her head is at x 1630). Her phone on her RIGHT, as in UJ9-01. Remove the sheet of paper from the empty desk (x 475-590).",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:147"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Marta z krzesłem na wprost swoich monitorów (środek pary monitorów x≈1140; dziś głowa przy x≈1630). Jej telefon po jej PRAWEJ, jak w UJ9-01. Usunąć kartkę z pustego biurka (x 475–590)\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Marta with her chair straight in front of her own monitors (centre of the monitor pair x 1140; now her head is at x 1630). Her phone on her RIGHT, as in UJ9-01. Remove the sheet of paper from the empty desk (x 475-590).\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.067,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ9-04 START",
@@ -1576,12 +2034,11 @@
     "rozmiar": [
      1672,
      941
-    ]
+    ],
+    "uklad_wspolrzednych": "natywne 1672x941"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:70",
    "stan_w_inwentarzu": "OCENIONA DAWNIEJ: ODRZUCONA (FC P01-d, BLOKADA K-013). Nowa klatka wg tabeli A, zależna od 32 koniec",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ9-15_START",
@@ -1598,28 +2055,44 @@
      "odbior": [
       "autobot/DECYZJE.md:926"
      ]
+    },
+    {
+     "id": "UJ7-01_v5",
+     "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+     "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+     "odbior": [
+      "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "autobot/DECYZJE.md:1643"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 3,
+   "liczba_obrazow_wejsciowych": 4,
    "fix": [
     {
-     "tekst": "Poprawka: jak u Evaluatora.",
+     "tekst_zrodla": "Poprawka: jak u Evaluatora.",
+     "tekst_en": null,
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:33"
     },
     {
-     "tekst": "Poprawka: rzędy biurek przodem do telebimu (operatorzy zwróceni w lewo kadru), wolny pas przy oknach, ramki monitorów bez znaków.",
+     "tekst_zrodla": "Poprawka: rzędy biurek przodem do telebimu (operatorzy zwróceni w lewo kadru), wolny pas przy oknach, ramki monitorów bez znaków.",
+     "tekst_en": "Rows of desks facing the wall screen (operators turned to the left of the frame), a free strip by the windows, monitor bezels without any signs or logos.",
      "zrodlo": "docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_P01_d_r1.md:30"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Poprawka: jak u Evaluatora.\n2. Poprawka: rzędy biurek przodem do telebimu (operatorzy zwróceni w lewo kadru), wolny pas przy oknach, ramki monitorów bez znaków.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. Rows of desks facing the wall screen (operators turned to the left of the frame), a free strip by the windows, monitor bezels without any signs or logos.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.067,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ9-05 START",
@@ -1630,12 +2103,11 @@
     "rozmiar": [
      1672,
      941
-    ]
+    ],
+    "uklad_wspolrzednych": "natywne 1672x941"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:71",
    "stan_w_inwentarzu": "OCENIONA DAWNIEJ: ODRZUCONA (FC P01-d, K-014). Zależna od 33",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ9-15_START",
@@ -1652,28 +2124,44 @@
      "odbior": [
       "autobot/DECYZJE.md:926"
      ]
+    },
+    {
+     "id": "UJ7-01_v5",
+     "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+     "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+     "odbior": [
+      "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "autobot/DECYZJE.md:1643"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 3,
+   "liczba_obrazow_wejsciowych": 4,
    "fix": [
     {
-     "tekst": "Poprawka: jak u Evaluatora, jednoznaczna.",
+     "tekst_zrodla": "Poprawka: jak u Evaluatora, jednoznaczna.",
+     "tekst_en": null,
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:37"
     },
     {
-     "tekst": "Poprawka: pokaż palce prawej dłoni połączone z dłonią za policzkiem i fragment uniesionego prawego przedramienia przy lewej krawędzi.",
+     "tekst_zrodla": "Poprawka: pokaż palce prawej dłoni połączone z dłonią za policzkiem i fragment uniesionego prawego przedramienia przy lewej krawędzi.",
+     "tekst_en": "Show the fingers of the right hand connected to the hand behind the cheek and a part of the raised right forearm at the left edge.",
      "zrodlo": "docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_P01_d_r1.md:34"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Poprawka: jak u Evaluatora, jednoznaczna.\n2. Poprawka: pokaż palce prawej dłoni połączone z dłonią za policzkiem i fragment uniesionego prawego przedramienia przy lewej krawędzi.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. Show the fingers of the right hand connected to the hand behind the cheek and a part of the raised right forearm at the left edge.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.067,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ9-06 START",
@@ -1684,12 +2172,11 @@
     "rozmiar": [
      1672,
      941
-    ]
+    ],
+    "uklad_wspolrzednych": "natywne 1672x941"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:72",
    "stan_w_inwentarzu": "OCENIONA DAWNIEJ: ODRZUCONA (FC P01-d, K-015). Zależna od 33",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ9-15_START",
@@ -1706,28 +2193,44 @@
      "odbior": [
       "autobot/DECYZJE.md:926"
      ]
+    },
+    {
+     "id": "UJ7-01_v5",
+     "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+     "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+     "odbior": [
+      "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "autobot/DECYZJE.md:1643"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 3,
+   "liczba_obrazow_wejsciowych": 4,
    "fix": [
     {
-     "tekst": "Poprawka: jak u Evaluatora, jednoznaczna.",
+     "tekst_zrodla": "Poprawka: jak u Evaluatora, jednoznaczna.",
+     "tekst_en": null,
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:41"
     },
     {
-     "tekst": "Poprawka: duże zbliżenie twarzy (broda–czoło), tło jednolicie rozmyte ściana/okno bez telebimu, aparatu i krzeseł; słuchawka tylko krawędzią za prawym policzkiem.",
+     "tekst_zrodla": "Poprawka: duże zbliżenie twarzy (broda–czoło), tło jednolicie rozmyte ściana/okno bez telebimu, aparatu i krzeseł; słuchawka tylko krawędzią za prawym policzkiem.",
+     "tekst_en": "Big close-up of the face (chin to forehead), background evenly blurred wall/window without the wall screen, phone and chairs; the handset only as an edge behind the right cheek.",
      "zrodlo": "docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_P01_d_r1.md:41"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Poprawka: jak u Evaluatora, jednoznaczna.\n2. Poprawka: duże zbliżenie twarzy (broda–czoło), tło jednolicie rozmyte ściana/okno bez telebimu, aparatu i krzeseł; słuchawka tylko krawędzią za prawym policzkiem.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. Big close-up of the face (chin to forehead), background evenly blurred wall/window without the wall screen, phone and chairs; the handset only as an edge behind the right cheek.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.067,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ9-07 START",
@@ -1738,12 +2241,11 @@
     "rozmiar": [
      1672,
      941
-    ]
+    ],
+    "uklad_wspolrzednych": "natywne 1672x941"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:73",
    "stan_w_inwentarzu": "OCENIONA DAWNIEJ: ODRZUCONA (FC P01-d + F3, K-016). Zależna od 33",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ9-15_START",
@@ -1760,24 +2262,39 @@
      "odbior": [
       "autobot/DECYZJE.md:926"
      ]
+    },
+    {
+     "id": "UJ7-01_v5",
+     "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+     "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+     "odbior": [
+      "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "autobot/DECYZJE.md:1643"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 3,
+   "liczba_obrazow_wejsciowych": 4,
    "fix": [
     {
-     "tekst": "Poprawka: po D6 aparat jak w UJ9-04 (pusta wnęka z prawej, gładka jasnoszara słuchawka) i eksport 1920×1080.",
+     "tekst_zrodla": "Poprawka: po D6 aparat jak w UJ9-04 (pusta wnęka z prawej, gładka jasnoszara słuchawka) i eksport 1920×1080.",
+     "tekst_en": "The phone like in UJ9-04 (empty recess on the right, smooth light-grey handset); full 16:9 frame.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:50"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Poprawka: po D6 aparat jak w UJ9-04 (pusta wnęka z prawej, gładka jasnoszara słuchawka) i eksport 1920×1080.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. The phone like in UJ9-04 (empty recess on the right, smooth light-grey handset); full 16:9 frame.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.067,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ9-10 START",
@@ -1788,12 +2305,11 @@
     "rozmiar": [
      1672,
      941
-    ]
+    ],
+    "uklad_wspolrzednych": "natywne 1672x941"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:77",
    "stan_w_inwentarzu": "OCENIONA DAWNIEJ: ODRZUCONA (FC P01-d, K-017). Zależna od 33",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ9-15_START",
@@ -1810,28 +2326,44 @@
      "odbior": [
       "autobot/DECYZJE.md:926"
      ]
+    },
+    {
+     "id": "UJ7-01_v5",
+     "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+     "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+     "odbior": [
+      "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "autobot/DECYZJE.md:1643"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 3,
+   "liczba_obrazow_wejsciowych": 4,
    "fix": [
     {
-     "tekst": "Poprawka: eksport 1920×1080.",
+     "tekst_zrodla": "Poprawka: eksport 1920×1080.",
+     "tekst_en": "Full 16:9 frame (1920x1080 proportions).",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:55"
     },
     {
-     "tekst": "Poprawka: eksport 1920×1080, Marta lekko w prawo; czekać na D6.",
+     "tekst_zrodla": "Poprawka: eksport 1920×1080, Marta lekko w prawo; czekać na D6.",
+     "tekst_en": "Marta turned slightly to the right.",
      "zrodlo": "docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_P01_d_r1.md:50"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Poprawka: eksport 1920×1080.\n2. Poprawka: eksport 1920×1080, Marta lekko w prawo; czekać na D6.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. Full 16:9 frame (1920x1080 proportions).\n2. Marta turned slightly to the right.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.067,
+    "5.0-flash": 0.018
+   }
   },
   {
    "klatka": "UJ9-16 START",
@@ -1842,12 +2374,11 @@
     "rozmiar": [
      1920,
      1080
-    ]
+    ],
+    "uklad_wspolrzednych": "HD 1920x1080"
    },
    "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:83",
    "stan_w_inwentarzu": "OCENIONA DAWNIEJ: ODRZUCONA (FC P01-d, niezgoda z CLEAR Evaluatora, F4; K-018). Pełna regeneracja wg §3.10",
-   "nadpisanie_obrazu": null,
-   "bez_fix_obrazu": null,
    "referencje": [
     {
      "id": "UJ9-15_START",
@@ -1864,86 +2395,54 @@
      "odbior": [
       "autobot/DECYZJE.md:926"
      ]
+    },
+    {
+     "id": "UJ7-01_v5",
+     "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+     "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+     "odbior": [
+      "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "autobot/DECYZJE.md:1643"
+     ]
     }
    ],
-   "liczba_obrazow_wejsciowych": 3,
+   "liczba_obrazow_wejsciowych": 4,
    "fix": [
     {
-     "tekst": "Poprawka: ta sama szafa z przodu-prawej, z wysokości siedzącej osoby, lekko z dołu:",
+     "tekst_zrodla": "Poprawka: ta sama szafa z przodu-prawej, z wysokości siedzącej osoby, lekko z dołu:",
+     "tekst_en": "The same cabinet seen from the front-right, from the eye height of a seated person, slightly from below:",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:68"
     },
     {
-     "tekst": "widoczny wąski pas prawego boku, lewy bok niewidoczny;",
+     "tekst_zrodla": "widoczny wąski pas prawego boku, lewy bok niewidoczny;",
+     "tekst_en": "a narrow strip of the right side visible, the left side not visible;",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:69"
     },
     {
-     "tekst": "górna krawędź lekko opada w lewo;",
+     "tekst_zrodla": "górna krawędź lekko opada w lewo;",
+     "tekst_en": "the top edge slopes slightly down to the left;",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:70"
     },
     {
-     "tekst": "roślina z lewej, nieostry skraj zielonej mapy przy prawej krawędzi.",
+     "tekst_zrodla": "roślina z lewej, nieostry skraj zielonej mapy przy prawej krawędzi.",
+     "tekst_en": "the plant on the left, a blurred edge of the green map at the right edge.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:71"
     }
    ],
    "negatyw": [
     {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_zrodla": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+     "tekst_en": "visible mask edges, halo or a strip of old background along outlines",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Poprawka: ta sama szafa z przodu-prawej, z wysokości siedzącej osoby, lekko z dołu:\n2. widoczny wąski pas prawego boku, lewy bok niewidoczny;\n3. górna krawędź lekko opada w lewo;\n4. roślina z lewej, nieostry skraj zielonej mapy przy prawej krawędzi.\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. The same cabinet seen from the front-right, from the eye height of a seated person, slightly from below:\n2. a narrow strip of the right side visible, the left side not visible;\n3. the top edge slopes slightly down to the left;\n4. the plant on the left, a blurred edge of the green map at the right edge.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
-  },
-  {
-   "klatka": "UJ9-17 START",
-   "id": "UJ9-17_START",
-   "obraz_wadliwy": {
-    "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/UJ9-17_START_R3/E01_SC08_UJ9-17_start_v3.png",
-    "sha256": "60dfb9664a999ddcae1d308c067524bcd2980247c5f790fab94392dbaffcd93e",
-    "rozmiar": [
-     1920,
-     1080
-    ]
-   },
-   "inwentarz": "media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md:84",
-   "stan_w_inwentarzu": "FAIL + WAIT procesowy. Piksele starej tęczówki pod maską oczu (B-234/B-190); brak promptu i parametrów",
-   "nadpisanie_obrazu": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:160",
-   "bez_fix_obrazu": null,
-   "referencje": [
-    {
-     "id": "UJ9-15_START",
-     "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png",
-     "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e",
-     "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:34"
-     ]
-    }
-   ],
-   "liczba_obrazow_wejsciowych": 2,
-   "fix": [
-    {
-     "tekst": "Right eye (frame-right) lower-lid junction: native x 1130–1138, y 420–427 (HD x 1298–1307, y 482–490). Repaint pixels (1134,425), (1133–1134,426) and (1135–1136,425) so the lower-lid line runs continuously at L≈124–135 from (1132,426) to (1137,426), and the sclera above has no step >10 levels (target L≈160–170, no 190+ speck).",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ9-17_R3/FC.md:35"
-    },
-    {
-     "tekst": "Optional, N-1: one small catchlight in the right iris matching the left eye's (L≈215, about 2×2 px), native x 1119–1123, y 407–411 (HD x 1285–1290, y 467–472).",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ9-17_R3/FC.md:36"
-    }
-   ],
-   "negatyw": [
-    {
-     "tekst": "Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
-    },
-    {
-     "tekst": "Do NOT touch: left eye, iris shapes and gaze, upper lids, lashes, brows, mouth, anything outside these boxes; 0 px outside the mask; one Lanczos 1672×941→1920×1080.",
-     "zrodlo": "media/grafika_api/2026-12-10_weryfikacja_UJ9-17_R3/FC.md:37"
-    }
-   ],
-   "prompt": "Image 1 is a defective anime-style storyboard frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections from the verification session (coordinates are for a 1920x1080 frame unless marked native); everything else stays as in image 1:\n1. Right eye (frame-right) lower-lid junction: native x 1130–1138, y 420–427 (HD x 1298–1307, y 482–490). Repaint pixels (1134,425), (1133–1134,426) and (1135–1136,425) so the lower-lid line runs continuously at L≈124–135 from (1132,426) to (1137,426), and the sclera above has no step >10 levels (target L≈160–170, no 190+ speck).\n2. Optional, N-1: one small catchlight in the right iris matching the left eye's (L≈215, about 2×2 px), native x 1119–1123, y 407–411 (HD x 1285–1290, y 467–472).\nAvoid: Retusz maską: maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236). | Do NOT touch: left eye, iris shapes and gaze, upper lids, lashes, brows, mouth, anything outside these boxes; 0 px outside the mask; one Lanczos 1672×941→1920×1080.",
-   "size": "2560x1440",
-   "model": "dola-seedream-5-5-261028"
+   "koszt_usd": {
+    "5.5": 0.067,
+    "5.0-flash": 0.018
+   }
   }
  ]
 }

@@ -1,0 +1,5 @@
+{
+ "opis": "Wspolny rejestr wydatkow Seedream (5.5 i 5.0 Flash razem), limit laczny 7 USD (ECHO-254). Dopisuje go tylko sciezka --generuj.",
+ "limit_usd": 7.0,
+ "wpisy": []
+}
