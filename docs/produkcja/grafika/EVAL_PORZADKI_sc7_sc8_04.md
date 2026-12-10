@@ -24,3 +24,20 @@ Punkt odniesienia: zlecenie `autobot/zlecenia/PORZADKI-sc7-sc8-04.md` i nota ork
 - N3 (kosmetyka): K-005 „Stan” podaje `E01_SC07_UJ8-11_start_v3.png` dwa razy. Pole „Wynik Grafiki” K-004/K-005 nadal mówi tylko o paczce 01, bez wyniku v2 (BLOCK). Poza GOAL.
 
 **Uwaga Operatora (§3.4–3.10 „pass 2 of 5”): nie blokuje tego tematu, osobny temat o wysokim priorytecie.** GOAL i nota 0e4d354 obejmują tylko UJ8-04 i UJ8-11, a allowlista zawęża zmiany do ich sekcji. Ryzyko jest jednak realne, nie tylko formalne. Pole (h) §3.4 każe zapisać `E01_SC07_UJ8-12_start_v2.png`, a ten plik już istnieje, istnieje też v3. Podobnie `_v2` dla UJ8-20 i UJ8-23 START oraz `_v3` dla UJ8-01 wskazują pliki, które już są w `poprawki_paczka_01/`. Proponowany temat PORZADKI-sc7-sc8-05 obejmuje: liczniki i (h) wszystkich sekcji §3 według STATUS_WERYFIKACJI, tabele §0.1 i §1 (razem z N1 i N2), z zachowaniem §0.2.
+
+## r3 — commit 992f9ed; raport `RAPORT_PORZADKI_sc7_sc8_04_r3.md`
+
+**WERDYKT: PASS-WITH-NOTES**
+
+| # | Kryterium | Wynik | Dowód |
+|---|---|---|---|
+| 1 | N1: tabela §0.1 ciągła, ślady pod tabelą | TAK | Na surowym tekście (l. 78–86) nagłówek, separator i 8 wierszy danych od UJ8-01 do „the 4 accepted frames” następują po sobie bez pustej ani nietabelowej linii. Pod tabelą, po pustej linii, stoi ślad r2 o niezmienionej, pełnej treści, a obok ślad r3 z opisem przeniesienia. |
+| 2 | N3: K-005 | TAK | W polu „Stan” po usunięciu nawiasów śladów `E01_SC07_UJ8-11_start_v3.png` występuje raz, a `v2.png` w tekście czynnym nie występuje. Ślad r3 podaje pełny poprzedni nawias. W polu „Wynik” dopisano: v2, przebieg 2 z 5, FC = BLOCK (FC GRAF-API-009). Plik `media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md` istnieje, w l. 7: „BLOCK — potwierdzony”. Ślad r3 zawiera pełny poprzedni tekst. |
+| 3 | Brak regresji, zakres diffu | TAK | Commit 992f9ed zmienia tylko 2 hunki (§0.1 i K-005) oraz dodaje raport. Pozostałe zmiany w eb06ae3..992f9ed pochodzą z commitów orkiestratora i przeniesienia grafika-api (d3aefe0, c9bfa98, bc217bb, f86224f) oraz z mojego EVAL b11554a, nie od Operatora. Ustalenia r1+r2 (§3.2, §3.3, K-004, liczniki) są nietknięte. |
+| 4 | Bloki promptów | TAK | W diffie 992f9ed nie ma żadnej linii z ```. Bloki §3.2 i §3.3 bez zmian. |
+| 5 | Narzędzia | TAK | `macierz_zaleznosci.py check`: DIFF RAZEM = 0. `skan_zestawu.py`: polecenie (błąd) 0. |
+| 6 | GOAL, limit | TAK | GOAL jest dosłownie taki jak w zleceniu. `wc -w` = 241 (≤ 400). |
+
+**Uwagi (nieblokujące):**
+- N4: moja uwaga N3 z r1+r2 dotyczyła pola „Wynik Grafiki” w K-004 i K-005. Runda r3, zgodnie z poleceniem koordynatora, poprawiła tylko K-005. K-004 nadal podaje tylko „paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA” i nie ma wyniku v2 (BLOCK, FC GRAF-API-010). To kosmetyka. Można to dołączyć do PORZADKI-sc7-sc8-05.
+- N2 (rozjazd §0.1 z §1, stały „pass 2 of 5”) i §3.4–3.10 pozostają do osobnego tematu, jak w r1+r2.
