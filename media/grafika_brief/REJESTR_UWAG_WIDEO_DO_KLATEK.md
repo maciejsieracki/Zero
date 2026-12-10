@@ -263,6 +263,8 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): pełna regeneracja, plik `E01_SC08_UJ9-16_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.10.
 - **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
 
+- **UJ9-16 START v2 · WAIT K-52 · prośba do pierwotnego operatora.** Odnaleziono natywny PNG SHA-256 `067c98a86e13198c22635c2d0f7d8c5cfd265766b4bd48614f0dc4d2447811d3` i eksport SHA-256 `d55bf2af30e081f6827f0e011e106de5fd811e1061029e390c49a713e559e1e8`. Pełny kadr RGB 1672×941 przeskalowany do 1920×1080 filtrem Lanczos odtwarza każdy piksel eksportu. Prosimy wykonawcę tego natywnego PNG o potwierdzenie autorstwa i wskazanie istniejącego zapisu wywołania: literalnego promptu i negatywu, faktycznie podanych referencji wraz z SHA-256, parametrów i ewentualnych masek lub dawców. Odpowiedź prosimy dopisać tutaj z odsyłaczem do dowodu pasującego do tego SHA. W razie utraty zapisu prosimy wskazać dokładnie, których danych brakuje. Operator odzyskujący paczkę: AutoBot ZERO. Próba odszukania dokumentacji nie zmienia licznika ani statusu odbioru klatki.
+
 ## 2026-12-10 — odbiór GRAF-API-012/b, runda 1 niezależnej oceny
 
 Źródło: [EVAL_b](https://github.com/maciejsieracki/Zero/blob/83ea6de240542dc3345afa7210371473844fba89/media/grafika_api/2026-12-10_weryfikacja_zalegle_1434/EVAL_b.md). Ocenione pliki v2 pochodzą z fe58e79. Oba wyniki BLOCK wyłączają v2 z liczby przyjętych pozycji. To odbiór werdyktu Ewaluatora. Osobny FC tego zadania pozostaje do potwierdzenia.
