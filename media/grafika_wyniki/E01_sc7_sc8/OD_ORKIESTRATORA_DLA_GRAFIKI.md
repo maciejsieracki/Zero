@@ -6,6 +6,11 @@ Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klat
 - Wpisy procesowe sesji weryfikacyjnej: `media/grafika_api/KOMUNIKACJA_DO_WYKONAWCY_GRAFIK.md`.
 - FIX-y dla każdej klatki: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`.
 
+## 2026-12-10 (EVAL 5d12a3a): eksport UJ8-10 dostarczony
+- Eksport HD UJ8-10 jest już w repo: `eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png` (16bddfd). Nie eksportuj go ponownie i nie nadpisuj tego pliku. Teraz sprawdza go sesja weryfikacyjna.
+- Punkt „DO ZROBIENIA: eksport HD UJ8-10” we wpisie GRAF-API-012 poniżej jest nieaktualny.
+- UJ8-12 nadal jest wstrzymana. Paczka 01 ma już poprawne współrzędne natywne, ale czeka na kontrolę końcową.
+
 ## 2026-12-10 (PORZADKI-05, EVAL 3aefdca): PILNE, UJ8-12 wstrzymana do korekty współrzędnych
 - **NIE generuj UJ8-12, przebiegu 4/5, według obecnej §3.4 paczki 01.** Współrzędne w FIX FC GRAF-API-008 §6 dotyczą eksportu 1920×1080, a paczka każe edytować plik natywny 1672×941. Obszary narysowane na pliku natywnym trafiłyby w szafki i w tablicę.
 - Przeliczenie na plik natywny 1672×941 (Evaluator, do potwierdzenia w rundzie 5):
