@@ -1251,3 +1251,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - typ poprawki, maski i checklistę §3.3 dostosować tak, żeby agent graficzny nie zachował prawych drzwi.
   - Ślad „było → jest”. Pozostałych sekcji paczki nie ruszamy.
 - Skutek dla właściciela: agent graficzny w czacie musi wziąć nową wersję paczki, zanim zrobi UJ8-11.
+
+### ECHO-245 (2026-12-10, właściciel; słowa przekazane przez sesję graficzną) — właściciel decyduje tylko o wyglądzie i scenariuszu
+- Cytat (właściciel do sesji graficznej): „Ja nie chcę podejmować decyzji technicznych. To jest twoja sprawa.” oraz „Jedynie mogę podjąć decyzję co do wyglądu lub zmian w scenariuszu.”
+- Reguła dla wszystkich sesji:
+  - pytania do właściciela dotyczą wyłącznie wyglądu (postacie, miejsca, kadry, styl) i zmian w scenariuszu;
+  - sprawy techniczne, procesowe i wykonawcze rozstrzygają orkiestrator i sesja graficzna. Decyzja trafia do DECYZJE jako nota, a właściciel dostaje informację, nie pytanie.
+- Źródło: przekaz sesji graficznej, nie słowa wypowiedziane bezpośrednio do orkiestratora. Reguła jest zgodna z AutoBot §7, więc stosuję ją od razu.
+- Skutek dla kolejki: 9 decyzji sc10 (Q47, Q49, Q50, Q58, Q62, Q64, Q68, Q69, Q83) przeglądam pod tym kątem. Właściciel dostanie tylko te, które dotyczą wyglądu albo scenariusza.
+- Następne ECHO = ECHO-246.

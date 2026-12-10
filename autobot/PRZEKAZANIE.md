@@ -41,7 +41,7 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 
 ## Liczniki
 
-Następne Q = Q95. Następne ECHO = ECHO-245.
+Następne Q = Q95. Następne ECHO = ECHO-246.
 
 ## Sesja graficzna (ECHO-242)
 
