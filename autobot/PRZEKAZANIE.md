@@ -50,3 +50,4 @@ Następne Q = Q95. Następne ECHO = ECHO-245.
 - Zadanie startowe (bez płatnych operacji): test API, lista modeli, cennik ze źródłem. Raport w media/grafika_api/2026-12-10_start/RAPORT.md na tej gałęzi.
 - Twardy bit sprawdza też gałąź claude/grafika-api (`git fetch origin claude/grafika-api`).
 - 2026-12-10: GRAF-API-001 (obraz A małej Agi) ZABLOKOWANY — konto OpenAI bez środków (429 insufficient_quota). Czeka na doładowanie przez właściciela; potem sygnał do sesji graficznej. Negatyw promptu doklejany po znaczniku „NEGATIVE PROMPT (do not include any of these): ” (decyzja techniczna orkiestratora).
+- Właściciel: konto OpenAI doładowane po 9:30 (2026-12-10). Przypomnienie na 9:35 czasu polskiego wznawia GRAF-API-001.
