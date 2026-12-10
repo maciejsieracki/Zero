@@ -1819,3 +1819,8 @@ Decyzje techniczne (ECHO-245):
 - **Właściciel (dosłownie):** „Okej, pracuj autonomicznie w trybie Autobot tak długo, aż zrobisz wszystkie poprawki i wszystkie zdjęcia do siódemki i ósemki. Jak skończysz, to przygotuj scenariusz na dziewięć, dziesięć pod zdjęcia i też możesz zacząć je generować.”
 - **Zakres zgody na koszt (ODCZYT ORKIESTRATORA, do sprostowania):** płatne generacje wolno uruchamiać w ramach limitu ECHO-254 (7 USD łącznie, wydane 1,012 USD, plan sc. 7 ≈ 1,7 USD). Każde uruchomienie płatne zapisuję z kwotą w raporcie. Przekroczenie limitu albo przejście całości na 5.5 (≈ 6,75 USD dla sc. 7) wymaga nowej zgody właściciela.
 - **Kolejność:** sc. 7 → sc. 8 → przygotowanie sc. 9–10 (karty, briefy pod zdjęcia) → generacja sc. 9–10. Klatki przyjęte albo w toku u grafika nie są powielane. Tematy czekające na właściciela pauzują same (ECHO-262).
+
+## DT-UJ8-20-WERSJA — wybór v3 (2026-12-10, orkiestrator, decyzja techniczna)
+- ODBIOR-GRAFIK-5 r1 (EVAL 6dd194a): UJ8-20 START v3 PASS obrazu, UJ9-17 START R4 PASS, UJ8-10 HD v2 PASS; UJ9-17 R3 i UJ8-05-06 v2 FAIL (potwierdzają GRAF-API-015 i -011).
+- Dla UJ8-20 przyjmuję do odbioru wersję v3 (najnowsza, po EVAL+FC grafika 1fad01a i naszym PASS obrazu). v2 nie wchodzi do bramki. Następny krok: osobny Final Control dla UJ8-20 v3 i UJ9-17 R4, dopiero po nim wpis do ODBIORY.
+- Uwaga procesowa: EVAL 6dd194a ma 485 słów (limit 400) → PASS-WITH-NOTES kosmetyczne, bez wpływu na werdykty.
