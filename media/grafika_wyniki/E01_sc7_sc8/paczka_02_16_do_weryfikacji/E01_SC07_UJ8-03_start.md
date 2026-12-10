@@ -1,0 +1,9 @@
+# ZERO · E01 SC07 UJ8-03 START · B3
+
+**Werdykt Dota:** PASS w ocenie oraz odrębnym Final Control dla nowej wersji klatki statycznej. Zastępuje wcześniejszy niedostępny plik w tym samym kluczu, nie jest odzyskaniem identycznego rastra i nie daje dodatkowego punktu. Nie potwierdzono autentycznego przejścia z końcem UJ8-02 ani odbioru Wideo.
+**Źródło:** Git a0c9e685706c112a242632c4c5c228169ac37c65, brief blok 3 (26b7e91d6fe50e4d807daa7fe06bb080e49df3a5), M09 jako oficjalna alternatywa (6389551aae984d2d1239f13c884e5a93469be21b), Vera indywidualnie 640a59f7 oraz 7fda97f8. Wcześniejsza decyzja: zachować szerszy kadr z widoczną kredą.
+ 
+- Operator: K1 i tablica po prawej. Tylko Vera, twarz zwrócona w prawo, usta zamknięte, żółta kreda w opuszczonej prawej dłoni. Szerszy plan pozwala zobaczyć kredę. Osobna biała kreda na półce, dwa drewniane krzesła, zamknięte drzwi i jeden stos papierów na blacie. Stan B: krótka biała strzałka między środkowymi prostokątami i żółty znacznik. Bez napisów, ukłonu i drugiej postaci.
+- Ewaluator: nowy pełny kadr, bez porównania maską do niedostępnego historycznego obrazu. Osobno sprawdzono sylwetkę, palce, kolor i stronę kredy oraz fragment stanu B w przeskalowanym obrazie. Geometria sąsiedniego kadru jest materiałem porównawczym, nie dowodem ciągłości fizycznej.
+- Final Control: odrębny odczyt dokładnego PNG RGB 1920×1080; pełny kadr, bez pasów lub dodatkowych zmian. Pikselowo identyczny z kolejnym pełnym skalowaniem Lanczos natywnego RGB 1672×941 SHA256 `180dd4638829d25413cd8ae64fd9b553f29c24e8c7aa8ecc0e370e97719fef3e`. Eksport 2 359 395 B SHA256 `75f84bfe8cf46417923968b0b96f918c87f73b1eb87dcd27abdbc0dc145c5c25`, CRC32 `cc493539`.
+- Wydanie: tylko klatka START. Oryginalny manifest P01 nie wymienia tego klucza. Publikacja po złożeniu i potwierdzeniu całej P02; ten zapis nie jest publikacją.

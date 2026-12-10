@@ -1,0 +1,9 @@
+# ZERO · E01 SC08 UJ9-15 START · B43
+
+**Werdykt Dota:** PASS w ponownej ocenie oraz odrębnym Final Control dla klatki statycznej R2. Klatka zastępuje technicznie niedostępny starszy plik w tym samym kluczu. Nie dowodzi ruchu do szafy ani odbioru Wideo.
+**Źródło:** Git a0c9e685706c112a242632c4c5c228169ac37c65, brief blok 43 (26b7e91d6fe50e4d807daa7fe06bb080e49df3a5), S6 48410814, Marta wzorzec 067193b4 oraz lewy profil 25ad82f1.
+ 
+- Operator: Marta sama na pierwszym planie, po prawej, kąt z przodu-lewej, ruch oka jeszcze nie rozpoczęty, wzrok na monitorze. Niski kok, ciemna kurtka, zamknięte usta. W zbliżeniu widać krawędź monitora oraz telefon na blacie; pozostałych sprzętów i fizycznego numeru rzędu nie mierzymy poza kadrem. Nie widać aparatu ściennego, napisów ani ostrej sylwetki innej osoby.
+- Ewaluator / Obrona: R1 była zbyt szeroka i podważała układ widocznych rzędów. R2: zbliżenie z dokładnego źródła, chłodniejsza i miększa dyspozytornia wyłącznie w masce tła, ciepłe światło okien zachowane. Nie przesuwano sylwetki, nie zmieniono kierunku oczu ani szczegółów pierwszego planu poza samym kadrowaniem. Przed kadrem 439 767 zmian, zero poza maską, SHA maski `28b9a08a367436607f4378d507a2ec55fe5f5ae5a14ab5c4667007813d8ac0cd`.
+- Final Control: odrębnie sprawdzono ściśle 16:9 okno (432,0,1584,648) z efektu natywnego oraz RGB 1920×1080 pikselowo identyczny z ponownym Lanczos z pliku 1152×648 `60a669bb2371ee613ac2a33c7be8d8e8792f419dd387be6979d4f71b0199e0f8`. Źródło natywne R1 `2adca8ec56324ee6c8d44f28182b5ed2034617e00112933390d1ce1960d5d841`. PNG 1 544 686 B, SHA256 `d17783fa89b95a6a1a8c536fd35ddbffacd1ddc3d739344115e1a734e804f8e7`, CRC32 `fd533368`. Brak czarnych pasów.
+- Wydanie: START, bez przypisywania ruchu / odbioru Wideo. Zachować nową wersję jako dokładny punkt odniesienia do UJ9-17, bez przenoszenia dawnego UJ9-17 do nowej pary. P02 poza tym wymaga kompletnej kontroli paczki.

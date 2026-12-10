@@ -1,0 +1,10 @@
+# ZERO · E01 SC07 UJ8-14 START · B13
+
+**Werdykt Dota:** PASS w ponownej ocenie oraz odrębnym przebiegu Final Control dla klatki statycznej, R8. Nie jest to odbiór Wideo ani potwierdzenie ruchu pomiędzy ujęciami.
+**Źródło:** Git a0c9e685706c112a242632c4c5c228169ac37c65, brief blok 13 (26b7e91d6fe50e4d807daa7fe06bb080e49df3a5), M09 (6389551aae984d2d1239f13c884e5a93469be21b), Vera (640a59f7c50a3c85cba9c43b21b76955b59b8c2e), Marek (aa379cf6e4853c1664096ead54c877b361b52317).
+
+- Operator: Vera po lewej i Marek po prawej. Oboje siedzą i patrzą sobie w oczy, zamknięte usta, bez kontaktu i bez czytelnego tekstu. K4 od strony tablicy, okna po lewej, zamknięte drzwi naprzeciw, blat i jeden stos kartek po prawej. Twarze i ubrania porównano z indywidualnymi wzorcami, geometrię z briefem i M09.
+- Ewaluator / Obrona: R1 zbyt szeroki rozstaw i dodatkowa kartka; R2–R5 ślady obrazu na ścianie (duplikat włącznika, kontury, prostokątna zmiana jasności). Po odrębnej zgodzie rozliczono wyłącznie ścianę nad Markiem: R6–R7 ślad nadal widoczny, R8 usunęła odcięcie jasności. Oceniono widok całego kadru i powiększenie, bez zmiany postaci, scenografii poza miejscem poprawki ani kamery.
+- Ochrona: R8 względem R7: 11 787 zmienionych pikseli i zero poza maską; zakres x959–1232/y54–142. Łącznie R8 względem R5: 12 105 pikseli i zero poza sumą masek poprawek ściany. Natywny RGB 1672×941 SHA256 `73fa54388573f1504b8a51446ab649143632a3f9ad8afc347eee62ba1b935063`; suma masek SHA256 `b73fd7022b6587c84b0bac28a4f763c5b9840b24b619e3e661d614842119c20f`.
+- Final Control: odrębny odczyt dokładnego PNG RGB 1920×1080; pełny kadr, bez pasów i zmian kadru; pikselowo identyczny z ponownym skalowaniem Lanczos wersji R8. Kontrola natywna i HD nie wykazała pozostałego twardego odcięcia nad włosami. Plik 2 125 553 B, SHA256 `515c31f21a0fb222a86f60be69380c1bcc404f936ab0e46ff49edb769c2d5e89`, CRC32 `1c950f5b`.
+- Wydanie: tylko klatka START. Oryginalny manifest P01 nie wymienia tego klucza. Zachować osobną bramkę kompletu P02; brak publikacji.

@@ -1,0 +1,10 @@
+# ZERO · E01 SC07 UJ8-15 START · B14
+
+**Werdykt Dota:** PASS w ponownej ocenie oraz odrębnym przebiegu Final Control dla klatki statycznej R4. Klatka START zastępuje starszą wersję tego samego klucza; nie należy liczyć jej drugi raz. Nie weryfikuje to starszego END względem nowej geometrii ani materiału filmowego.
+**Źródło:** Git a0c9e685706c112a242632c4c5c228169ac37c65, brief blok 14 START (26b7e91d6fe50e4d807daa7fe06bb080e49df3a5), M09 (6389551aae984d2d1239f13c884e5a93469be21b), Vera (640a59f7c50a3c85cba9c43b21b76955b59b8c2e), Marek (aa379cf6e4853c1664096ead54c877b361b52317).
+ 
+- Operator: K4, średni plan szerszy niż UJ8-14. Vera z lewej, Marek z prawej. Siedzą na dwóch drewnianych krzesłach i w START jeszcze patrzą na siebie. Zamknięte usta i drzwi, okna po lewej, jeden stos kartek na blacie po prawej. Własne wzorce postaci, żadnego nowego kąta lub zmiany ogólnej scenografii.
+- Ewaluator / Obrona: R1 miała błędne kierunki spojrzeń i rozstaw; R2 z ograniczoną maską usunęła ten problem, lecz zostawiła ślady wcześniejszych pozycji na ścianie. R3 oczyściła prawą stronę, R4 wyrównała fragment tynku na lewej, bez zmieniania postaci i kadru.
+- Ochrona: R2 względem R1 546 528 zmienionych pikseli, zero poza maską; R3 38 967 zmian w strefach ściany; R4 względem R3 12 949, zero poza maską i po prawej stronie kadru. Natywny RGB 1672×941 SHA256 `1619db778528d7db8e00aaa51d9b72240746de8f67479b68d21eaff6a89524a3`; maska końcowa SHA256 `ccf8742ca792ca677c8e9272d84a08933e517bbf70c31e60504deffb10fd0312`.
+- Final Control: odrębny odczyt dokładnego PNG RGB 1920×1080; pełny kadr, bez pasów lub dodatkowych zmian. Pikselowo identyczny z ponownym skalowaniem Lanczos R4. Sprawdzono naturalną ścianę na powiększeniu oraz drzwi, okna i zgodność kierunków spojrzeń. Plik 2 303 257 B, SHA256 `8eb927c00c929e95346055f8d03c508615f19ac48e642591dfb25f4da75836f8`, CRC32 `5aa68458`.
+- Wydanie: tylko klatka START. Oryginalny manifest P01 nie wymienia tego klucza. Publikacja po złożeniu i potwierdzeniu całej P02; ten zapis nie jest publikacją.

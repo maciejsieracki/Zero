@@ -1,0 +1,9 @@
+# ZERO · E01 SC07 UJ8-18 START · B17
+
+**Werdykt Dota:** PASS w ponownej ocenie oraz odrębnym Final Control dla klatki statycznej R3. Techniczny następca niedostępnego historycznego pliku; ten sam klucz nie jest liczony drugi raz. Nie potwierdza prawdziwego przejścia z UJ8-17 END ani odbioru Wideo.
+**Źródło:** Git a0c9e685706c112a242632c4c5c228169ac37c65, blok 17 briefu 26b7e91d6fe50e4d807daa7fe06bb080e49df3a5, M09 6389551a, Marek aa379cf6, Vera przód 640a59f7 oraz tył 9d804f98.
+ 
+- Operator: K2, Marek po prawej przy blacie, ze stosem kartek w lewej dłoni. Odwrócony ku Verze i rzeczywistym zamkniętym drzwiom. Vera widziana od tyłu przed drzwiami, dwa drewniane krzesła zwrócone ku tablicy, dwa nocne okna, jedna biała i jedna żółta kreda. Obowiązuje widoczne zamknięte skrzydło, nie wariant D8 bez drzwi. Klatka nie dowodzi dokładnej fizycznej odległości Very od drzwi.
+- Ewaluator / Obrona: R1 ustawiała Verę przed ścianą i jedno krzesło w złym kierunku. R2: prawidłowe ustawienie obojga i krzesła; na ścianie zostały pozostałości starej sylwetki. R3 usunęła ślady na trzech małych fragmentach ściany/podłogi. R2 względem R1 231 602 zmian, zero poza maską i w chronionej strefie, R3 względem R2 17 414, zero poza maską i w chronionej strefie. R3 natywne `5fcf0c080fef10e988028781c3debfa560e21f0e84df2b62e320ec9347d9f2de`; maska `81d32bdce961a99b72f844bad06d22d8257fbb98e6377ec7b04c40a2db74b902`.
+- Final Control: odrębnie sprawdzono dokładny RGB PNG 1920×1080; pełny kadr, bez pasów. Pikselowo identyczny z ponownym pełnym skalowaniem Lanczos R3. Zweryfikowano drzwi, ku którym stoją postacie, lewą dłoń z papierami, brak pozostałości w miejscu dawnej sylwetki oraz zachowane podłogę, narożnik i otoczenie. PNG 2 360 697 B, SHA256 `18ca1ddf4c726e8b268d2bdada557371b2747d9ad35f3bce1c216714ac19685e`, CRC32 `3405452c`.
+- Wydanie: START; oryginalny P01 nie wymienia tego klucza. Bez potwierdzenia animacji i bez publikacji przed kompletem P02.
