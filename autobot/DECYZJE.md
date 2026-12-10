@@ -1309,3 +1309,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - pod negatywem (e) dopisać znacznik „added r2: …”.
   - Treść promptów (d) i (e) nie może się zmienić ani o znak.
 - Lekcja procesowa: Evaluator i FC sprawdzają ślad „było” przy każdym zastąpionym tekście promptu do wklejenia, nie tylko w prozie. Najsłabszy element według FC: prompt przepisany bez śladu.
+
+### NOTA ORKIESTRATORA (2026-12-10) — podział: weryfikacja klatek w sesji graficznej, kontrola dokumentów u orkiestratora
+- Właściciel polecił sesji graficznej: „Zajmij się orkiestracją weryfikacji zdjęć zgodnie z zasadami Autobot i Zero.”
+- Weryfikacja klatek i paczek obrazów (także od innych wykonawców) jest w sesji graficznej. Procedura: media/grafika_api/ORKIESTRACJA_WERYFIKACJI.md na claude/grafika-api.
+- Orkiestrator prowadzi tylko kontrolę dokumentów (brief, karty, instrukcje, paczki poprawek, tematy PORZADKI), scala wyniki i daje sygnały startu dla klatek zależnych od dokumentów.
+- Zadanie 91 (weryfikacja paczki 01, 4 węzły) uznaję za historię. Nowe oceny klatek prowadzi już tylko sesja graficzna.
