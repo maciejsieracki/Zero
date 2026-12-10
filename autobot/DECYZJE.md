@@ -1481,3 +1481,16 @@ N4 zostaje bez zmian.
 - FC 2f14b3c: PRZYJĘTA, w 1 rundzie. Punkt BG-08 i wpis B-244 obowiązują, więc ECHO-251 jest wdrożone w bramce gotowości.
 - Liczniki rejestru błędów są poza dosłowną allowlistą. FC przyjął je jako konsekwencję dopisania nowego wpisu.
 - Trzy miejsca do doprecyzowania oraz zasadę o liczniku wpisałem do kolejki jako PROCES-sc-WIDEO-PRZYG-02.
+
+### NOTA ORKIESTRATORA (2026-12-10): PORZADKI-sc7-sc8-05, runda 6 przed FC 58d25c0 (ODRZUCONA, tylko UJ8-10)
+- **Licznik rund:** 6.
+- **Przyczyna:** eksport UJ8-10 jest w repo od 16bddfd. Paczka nadal każe go wykonać w czterech miejscach:
+  - §2 „STILL TO DO”;
+  - Dispatch (1);
+  - §0, w. 42;
+  - §1, w. 183.
+- **Zakres:** we wszystkich czterech miejscach wpisać „delivered (16bddfd/c04f983), under verification; do not re-export or overwrite”, ze śladem.
+  - Nic więcej.
+  - Na ACCEPTED zmienia się to dopiero po odbiorze w STATUS, w osobnym temacie.
+- **Zmiana podejścia, żeby zatrzymać powtórki tej klasy błędów:** przed raportem Operator sprawdza każde wyjście w §0, §1, §2, Dispatch i (h) na bieżącym `origin` (wszystkie gałęzie) bezpośrednio przed commitem. Wynik sprawdzenia trafia do raportu.
+- **UJ8-12:** zostaje wstrzymana. FC zauważył, że prostokąt blatu z FIX FC 008 nie obejmuje przedniej części blatu (natywnie y≈610–655). Zgłaszam to sesji weryfikacyjnej do potwierdzenia albo poprawy FIX.
