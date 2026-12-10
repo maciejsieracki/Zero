@@ -1755,3 +1755,13 @@ Decyzje techniczne (ECHO-245):
 - **N3 akceptuję świadomie.** Rysy twarzy i detale stroju Very i Marka niesie przyjęta referencja tożsamości, zgodnie z podziałem ról w zleceniu. Przywrócenie ich przekroczyłoby limit. Pilot sprawdzi tożsamość: każdy Evaluator obrazu porównuje twarz i strój z referencją.
 - N4 i N5 trafiają do kolejki SEEDREAM-PRZYG-KOSMETYKA i do oceny pilota.
 - Dalej: FC SEEDREAM-G (nowy agent).
+
+### Zamknięcie KLATKI-sc7-sc8-SEEDREAM-G (FC 0bbec35 PRZYJĘTA Z ZASTRZEŻENIEM, 3 rundy), 2026-12-10
+- Najsłabszy element według FC: bramka ECHO-259 to sama stała, niepowiązana z inwentarzem referencji.
+- **Z1: wybieram wariant (a), zgodnie z ECHO-259.** UJ8-02 i UJ8-16 dostaną przyjęte widoki laboratorium P1 (K1) i P2 (K2) po ich wygenerowaniu i zatwierdzeniu przez właściciela. Wariantu (b), czyli pilota bez wzorcowych pomieszczeń, nie stosuję, bo właściciel wprost tego zabronił.
+- Nowy temat **SEEDREAM-G-REF-PODPIECIE**:
+  - dołączyć P1/P2 do żądań pilota;
+  - powiązać bramkę z listą referencji w inwentarzu, tak żeby żądanie z referencją BRAK dawało kod 2;
+  - powtórzyć test GPT, potem EVAL i FC.
+  Startuje po REF-sc7-sc8-GENERACJA.
+- Bramkę ECHO-259 zdejmuje osobny commit, który wskazuje zatwierdzenie referencji przez właściciela.
