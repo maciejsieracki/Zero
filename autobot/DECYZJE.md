@@ -1131,3 +1131,16 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Najsłabszy element: KARTY_UJEC_P2 l. 182 i 427 („glowny_lustro, poszerzony”) to materiał pomocniczy. Trafia do kolejki porządkowej po sc7–8 razem z drobiazgami paczki 01 (l. 42, l. 135) i wzorcami UJ8-22/-26/-30 w „Dołącz”.
 - Lekcja procesowa: pliki dla wykonawcy zewnętrznego sprawdza się jako CAŁY zestaw (rekurencyjnie, razem z ZIP). Narzędzie: narzedzia/skan_zestawu.py. Odtąd jest to obowiązkowy punkt Evaluatora i FC przy każdej paczce dla agenta graficznego.
 - Komplet sc7–8 dla agenta graficznego jest gotowy do wydania właścicielowi: paczka poprawek 01 (FC 34945d0), INSTRUKCJA_DLA_CZATU (FC 5b522b7), ZIP i INDEKS oraz REF małej Agi (FC b778714).
+
+### NOTA ORKIESTRATORA (2026-12-10) — stan przed kompresją kontekstu
+- sc7–8: komplet dla agenta graficznego wydany właścicielowi (INSTRUKCJA_DLA_CZATU FC 5b522b7, POPRAWKI_PACZKA_01 FC 34945d0, ZIP). Starego pliku INSTRUKCJA_DLA_CZATU_sc7_sc8_poprawki.md nie używać.
+- Mała Aga: dyspozycja dla agenta graficznego wydana (tylko obraz A). Czekam na wynik, potem Evaluator, FC i akceptacja właściciela. Dopiero wtedy B–D i klatki D2.
+- Od 2026-12-10 generowanie obrazów przez API (ECHO-237). Przed pierwszym użyciem podaję koszt, a klucz trafia wyłącznie przez request_credential.
+- Rundy naprawcze aż do skutku, bez pytania (ECHO-240).
+- Twardy bit co 30 min: sesyjne zadanie cron f950193f, sprawdza Git pod kątem nowych zdjęć i poprawek.
+- Kolejka po sc7–8:
+  - porządki: KARTY_UJEC_P2 l. 182 i 427, POPRAWKI l. 42 i 135, wzorce UJ8-22/-26/-30 w „Dołącz”, etykieta „WSTRZYMANY” w skrypcie macierzy;
+  - sc10: 9 decyzji Q47, Q49, Q50, Q58, Q62, Q64, Q68, Q69, Q83 oraz drobiazgi z FC r4;
+  - sc9: drobiazgi;
+  - test natywnego audio Seedance (ECHO-218, za zgodą i z kosztem).
+- Następne Q = Q95, następne ECHO = ECHO-241.
