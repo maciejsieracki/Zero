@@ -1676,3 +1676,9 @@ Decyzje techniczne (ECHO-245):
   5. pokazanie właścicielowi obok wersji GPT;
   6. przekazanie do STATUS sesji weryfikacyjnej.
 - **Zrzut konsoli od właściciela (2026-12-10).** Aktywne modele: Dreamina-Seedance-2.5-flash, Dola-Seedream-5.5, Dola-Seedream-5.0-flash, Dreamina-Seedance-2.5 oraz Dola-Seedream-5.0-pro (oznaczony „New”). Dola-Seed3D-3.0 nie jest aktywowany. Seedream 5.0 pro nie wchodzi do planu: nie ma potwierdzonej ceny ani identyfikatora, a nie dotyczy go żadna decyzja.
+
+### Decyzja orkiestratora po EVAL r3 SEEDREAM-PRZYG (ac89b1d, PASS-WITH-NOTES), 2026-12-10
+- Runda 3 z 3 była ostatnia. Licznika nie zeruję.
+- **Uwaga U1 (UJ8-03: dodany wymóg o kredzie Marka, Vera sama w kadrze) jest blokująca tylko dla UJ8-03.** Skutek: UJ8-03 jest wyłączona z każdej generacji, dopóki osobny temat nie poprawi przekładu (nowy wiersz w REJESTR: SEEDREAM-UJ8-03-PRZEKLAD). Zakres pilota i reszta zestawu bez zmian.
+- U2–U6 i N8 są kosmetyczne, idą do jednego tematu SEEDREAM-PRZYG-KOSMETYKA. Ograniczenie z U6: pilot ma jedno podejście (`_v1`) na klatkę i model.
+- Dalej: FC (nowy agent), a przy PRZYJĘTA Operator generacji pilota. Zgoda na koszt: ECHO-254 (limit 7 USD) i polecenie właściciela z 2026-12-10 („Działaj”). Pilot ≈ 0,271 USD, `--limit-usd 1`.
