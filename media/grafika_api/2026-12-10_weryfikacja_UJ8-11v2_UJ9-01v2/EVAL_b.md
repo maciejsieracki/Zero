@@ -46,4 +46,7 @@ Kontrola po poprawce: wycinek ×4 ręki (bark–łokieć–dłoń), mapa różni
 - **N-b1 (do rejestru, wariant B-185):** „ręka bliższa kamerze w ujęciu z tyłu w 3/4” — przy postaci zwróconej w lewo kadru generator daje rekwizyt w rękę po stronie kamery (tu lewą), a ocena czyta ją jako prawą, bo „widać dłoń z przodu”. Sprawdź: bark, z którego wychodzi rękaw, i stronę widocznego policzka; ręka przy konturze od strony kamery = lewa dla postaci patrzącej w lewo. Dotyczy też r7 (EVAL P02-d/FC_P02: przeoczenie).
 - F2 = B-234 (bez nowego ID).
 
+## Po werdykcie: raporty wykonawcy
+Przeczytane po zapisaniu werdyktu; werdykt bez zmian. Raport potwierdza mój pomiar eksportu (jeden Lanczos 1672×941 → 1920×1080, bez kadrowania) i 0 zmian poza maską (ostatni przebieg R10: 492 px, linia łączenia paneli telebimu = `maska_linia`). Ani raport, ani jego wewnętrzny „Final Control” nie sprawdzają, w której ręce Marta trzyma długopis, ani przewodu po usuniętym telefonie, więc ich wynik nie obejmuje F1 ani F2.
+
 DEPLOY/PUSH: NIE WYKONANO
