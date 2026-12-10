@@ -1446,3 +1446,14 @@ N4 zostaje bez zmian.
 - **Przyczyna:** reguła rundy 3 pozwalała zmienić w blokach kodu wyłącznie nazwę pliku. To mój błąd w zakresie. Przez niego EDIT SCOPE w §3.4 (d) nadal wskazuje obszary z przebiegu 2: szafki i miejsce po mikroskopie. Powinien wskazywać 3 obszary FIX z FC GRAF-API-008 §6, czego wymaga FC b438e53.
 - **Zmiana podejścia:** w §3.4 (d) wolno przepisać zdanie EDIT SCOPE w całości, tak by obszary były zgodne z FIX FC 008 §6, możliwie dosłownie. Reszta promptu i negatywu zostaje bez zmian. Pełny poprzedni tekst trafia do śladu pod blokiem kodu.
 - **Pozostałe zmiany rundy 3:** bez zmian. Rundę 3 i 4 oceniam łącznie: Evaluator, potem FC.
+
+## ECHO-251 (2026-12-10): stała zasada. Przygotowanie wideo i montażu jest częścią przygotowania każdej sceny
+- **Polecenie właściciela:** „Dorób to, co brakuje. I opisz w ogólne zasady, żeby potem pamiętać, że przy następnych scenach ma być to zrobione od razu.”
+- **Błąd:** w sc7–8 nie było specyfikacji ruchu dla generatora wideo (spec JSON i skryptu, który ją buduje) dla 45 klipów ani skryptu składania sceny z dźwiękiem. Wyszło to dopiero przy inwentarzu przed etapem filmu.
+- **STAŁA ZASADA, od teraz, dla każdej sceny:** razem z kartami ujęć i audio, a przed przyjęciem paczki klatek, powstają w katalogu `media/E01_scNN/`:
+  1. skrypt `zbuduj_spec_scNN.py` i wygenerowany przez niego `spec_scNN_*.json`, czyli opis ruchu dla każdego klipu z kart, z długościami zgodnymi z osią audio;
+  2. skrypt montażu `montaz/zloz_scNN.sh` z trybem `--dry-run`;
+  3. README z kosztem generacji wideo, wyliczonym do zgody właściciela.
+  - Skrypty nie wykonują płatnych wywołań bez jawnej flagi i zgody z kwotą.
+- **Bramka gotowości dostaje nowy punkt:** ta zasada jako punkt w checklistach i błąd w rejestrze błędów E01. Wpisuje je temat PROCES-sc-WIDEO-PRZYG (osobny, z oceną).
+- **Wykonanie dla sc7–8:** WIDEO-sc7-sc8-PRZYG-01 (w toku).
