@@ -1360,3 +1360,7 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Mój odczyt „druga sesja = sesja graficzna” był błędny. Dowód z historii git: od 14:30 inna sesja właściciela (autor maciejsieracki, commity „ZERO: corrected …”) wrzuca poprawki klatek z pełnymi paczkami: plik natywny, maski, donor, SHA. Commity: 80814d6, 5a730ce, 25a25c6, cd04f9a, 4ec48ea, a2a15e7. Sesja graficzna nie wygenerowała dziś żadnego obrazu.
 - Obowiązuje: poprawki klatek robi druga sesja właściciela. Sesja graficzna weryfikuje (5a71aa0). Generuje wyłącznie pozycje, których druga sesja nie ruszyła, i dopiero od 21:00, kiedy działa API. Przed każdą klatką robi pull, żeby nie dublować pracy. Każdą klatkę prowadzi jeden wykonawca z jednym licznikiem.
 - Liczniki według FC sesji graficznej: UJ8-12 3/5 (v3 FAIL, GRAF-API-008; „2/5” w ECHO-247 jest nieaktualne); UJ8-02 2/5 FAIL; UJ8-11 v2 i UJ9-01 v2 w ocenie (GRAF-API-009); UJ8-04 v2 i UJ8-27 r8 w ocenie (GRAF-API-010).
+
+### NOTA ORKIESTRATORA (2026-12-10) — status weryfikacji na gałęzi głównej
+- Zbiorcza lista poprawek media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md (sesja graficzna, polecenie właściciela) jest scalona do gałęzi głównej (52a7275).
+- Decyzja techniczna: zmiany wyłącznie w media/grafika_api (status i zapisy weryfikacji po FC) sesja graficzna może wypychać bezpośrednio na claude/friendly-franklin-mn4e88. Powód: druga sesja właściciela ma widzieć listę bez opóźnienia. Zmiany w dokumentach poza media/grafika_api nadal idą przez claude/grafika-api i scalenie przez orkiestratora.
