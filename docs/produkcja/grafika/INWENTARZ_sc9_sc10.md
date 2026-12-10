@@ -45,9 +45,9 @@ BV1–BV4 dodatkowo wymagają akceptacji właściciela przed jakąkolwiek klatk�
 | Nr | Klatka | Blok | Wejścia | Tryb | Stan | Zależy od | Źródło |
 |---|---|---|---|---|---|---|---|
 | 1 | UJ13-01 START | S9-01 | wynik B2; `media/referencje/postacie/VERA_dzis64_3_4_lewo.jpg`; `media/referencje/postacie/VERA_dzis64_glowny.jpg` | Flash | GOTOWA | B2 | KARTY_UJEC_scena8.md w. 190 |
-| 2 | UJ13-02 START | S9-02 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg` | Flash | GOTOWA | — | KARTY_UJEC_scena8.md w. 206 |
+| 2 | UJ13-02 START | S9-02 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg` | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator, uwaga: pasek przeglądarki z ikonami; przyjęcie: Evaluator i FC) | — | KARTY_UJEC_scena8.md w. 206 |
 | 3 | UJ13-03 START | S9-03 | wynik B2; `media/referencje/postacie/VERA_dzis64_3_4_lewo.jpg`; `media/referencje/postacie/VERA_dzis64_glowny.jpg` | Flash | GOTOWA | B2 | KARTY_UJEC_scena8.md w. 219 |
-| 4 | UJ13-04 START | S9-04 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg` (papier, blat, lampka) | Flash | GOTOWA | — | KARTY_UJEC_scena8.md w. 232 |
+| 4 | UJ13-04 START | S9-04 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg` (papier, blat, lampka) | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator, uwaga: dodatkowe luźne kartki na brzegach; przyjęcie: Evaluator i FC) | — | KARTY_UJEC_scena8.md w. 232 |
 | 5 | UJ13-05 START | S9-05 | wynik B1 | Flash | GOTOWA | B1 | KARTY_UJEC_scena8.md w. 243 |
 | 6 | UJ13-06 START | S9-06 | wynik B2; `media/referencje/postacie/VERA_dzis64_3_4_lewo.jpg`; `media/referencje/postacie/VERA_dzis64_glowny.jpg` | Flash | GOTOWA | B2 | KARTY_UJEC_scena8.md w. 257 |
 | 7 | UJ13-07 START | S9-07 | wynik UJ13-06 START; wynik FA | Flash | WSTRZYMANA (FA: akceptacja wyglądu przez właściciela, ECHO-230) | UJ13-06 START; FA | KARTY_UJEC_scena8.md w. 270 |
@@ -55,37 +55,37 @@ BV1–BV4 dodatkowo wymagają akceptacji właściciela przed jakąkolwiek klatk�
 | 9 | UJ13-09 START | S9-09 | wynik UJ13-07 START; wynik B1 | Flash | WSTRZYMANA (FA: akceptacja wyglądu przez właściciela, ECHO-230) | UJ13-07 START; B1 | KARTY_UJEC_scena8.md w. 297 |
 | 10 | UJ13-10 START | S9-10 | wynik B1; `media/referencje/postacie/VERA_dzis64_tyl.jpg`; `media/referencje/postacie/VERA_dzis64_sylwetka.jpg` | Flash | GOTOWA | B1 | KARTY_UJEC_scena8.md w. 315 |
 | 11 | UJ13-10 KONIEC | S9-10 | wynik UJ13-10 START; `media/referencje/postacie/VERA_dzis64_tyl.jpg`; `media/referencje/postacie/VERA_dzis64_sylwetka.jpg` | Flash | GOTOWA | UJ13-10 START | KARTY_UJEC_scena8.md w. 315 |
-| 12 | UJ13-11 START | S9-11 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg`; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg` | Flash | GOTOWA | — | KARTY_UJEC_scena8.md w. 336 |
-| 13 | UJ13-12 START | S9-12 | `media/referencje/postacie/VERA_dzis64_profil_lewo.jpg`; `media/referencje/postacie/VERA_dzis64_glowny.jpg`; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg` (światła miasta) | Flash | GOTOWA | — | KARTY_UJEC_scena8.md w. 345 |
+| 12 | UJ13-11 START | S9-11 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg`; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg` | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator, uwaga: kadr szerszy niż prawa kwatera, widać biurko i lampę; przyjęcie: Evaluator i FC) | — | KARTY_UJEC_scena8.md w. 336 |
+| 13 | UJ13-12 START | S9-12 | `media/referencje/postacie/VERA_dzis64_profil_lewo.jpg`; `media/referencje/postacie/VERA_dzis64_glowny.jpg`; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg` (światła miasta) | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator; przyjęcie: Evaluator i FC) | — | KARTY_UJEC_scena8.md w. 345 |
 
 ## Tabela B — wstawka T−7, ujęcia UJ10-01…07
 
 | Nr | Klatka | Blok | Wejścia | Tryb | Stan | Zależy od | Źródło |
 |---|---|---|---|---|---|---|---|
-| 14 | UJ10-01 START | T7-01 | `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_N.jpg` | Flash | GOTOWA | — | KARTY_UJEC_wstawka_T7.md w. 179 |
-| 15 | UJ10-02 START | T7-02 | wynik BT1 | Flash | GOTOWA | BT1 | KARTY_UJEC_wstawka_T7.md w. 195 |
-| 16 | UJ10-03 START | T7-03 | wynik BT2 | Flash | GOTOWA | BT2 | KARTY_UJEC_wstawka_T7.md w. 209 |
-| 17 | UJ10-04 START | T7-04 | `media/referencje/miejsca/M11_SZPITAL_WEJSCIE_KOLEJKA_widok_N.jpg` | Flash | GOTOWA | — | KARTY_UJEC_wstawka_T7.md w. 219 |
-| 18 | UJ10-05 START | T7-05 | wynik BT3 | Flash | GOTOWA | BT3 | KARTY_UJEC_wstawka_T7.md w. 241 |
-| 19 | UJ10-06 START | T7-06 | `media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4` (kadr ok. 40 s i 47 s do wyciągnięcia, 0 USD, ECHO-260; osobnego obrazu telefonu nie ma) | Flash (ref. z filmu sc. 2) | GOTOWA | — | KARTY_UJEC_wstawka_T7.md w. 260 |
-| 20 | UJ10-07 START | T7-07 | wynik UJ10-06 START; `media/referencje/postacie/KAROLINA_19_glowny.jpg`; `media/referencje/postacie/KAROLINA_19_3_4_prawo.jpg` (skóra, rękawy) | Flash | GOTOWA | UJ10-06 START | KARTY_UJEC_wstawka_T7.md w. 277 |
+| 14 | UJ10-01 START | T7-01 | `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_N.jpg` | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator; przyjęcie: Evaluator i FC) | — | KARTY_UJEC_wstawka_T7.md w. 179 |
+| 15 | UJ10-02 START | T7-02 | wynik BT1 | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator; przyjęcie: Evaluator i FC) | BT1 | KARTY_UJEC_wstawka_T7.md w. 195 |
+| 16 | UJ10-03 START | T7-03 | wynik BT2 | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator; przyjęcie: Evaluator i FC) | BT2 | KARTY_UJEC_wstawka_T7.md w. 209 |
+| 17 | UJ10-04 START | T7-04 | `media/referencje/miejsca/M11_SZPITAL_WEJSCIE_KOLEJKA_widok_N.jpg` | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator, uwaga: ok. 11 osób widocznych zamiast 13, część twarzą do kamery; przyjęcie: Evaluator i FC) | — | KARTY_UJEC_wstawka_T7.md w. 219 |
+| 18 | UJ10-05 START | T7-05 | wynik BT3 | 5.5 (wygenerowana) | ODRZUCONA (v1, fala 2A r1: 7 osób zamiast 6, zielona kurtka wbrew zakazowi; bez ponowienia w tej rundzie, dalej po EVAL) | BT3 | KARTY_UJEC_wstawka_T7.md w. 241 |
+| 19 | UJ10-06 START | T7-06 | `media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4` (kadr ok. 40 s i 47 s do wyciągnięcia, 0 USD, ECHO-260; osobnego obrazu telefonu nie ma) | Flash | ODRZUCONA (v1, fala 2A r1: cyfry „16:23” na ekranie telefonu, wbrew zakazowi tekstu i godzinie 18:23; bez ponowienia w tej rundzie, dalej po EVAL) | — | KARTY_UJEC_wstawka_T7.md w. 260 |
+| 20 | UJ10-07 START | T7-07 | wynik UJ10-06 START; `media/referencje/postacie/KAROLINA_19_glowny.jpg`; `media/referencje/postacie/KAROLINA_19_3_4_prawo.jpg` (skóra, rękawy) | Flash | CZEKA NA UJ10-06 START (v1 odrzucona) | UJ10-06 START | KARTY_UJEC_wstawka_T7.md w. 277 |
 
 ## Tabela C — scena 10 (przeszłość, kuchnia i gabinet), ujęcia UJ11-01…44
 
 | Nr | Klatka | Blok | Wejścia | Tryb | Stan | Zależy od | Źródło |
 |---|---|---|---|---|---|---|---|
-| 21 | UJ11-01 START | S10-01 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_tyl.jpg` | Flash | GOTOWA | — | KARTY_UJEC_P3.md w. 383 |
-| 22 | UJ11-02 START | S10-02 | `media/blokP1/referencje/zatwierdzone_klatki_S5/E01_S05_gabinet_K1_od_drzwi.jpg` (przyjęta klatka z sc. 5); `media/referencje/miejsca/M04_UW_GABINET_DABROWSKIEGO_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_3_4_lewo.jpg`; `media/referencje/postacie/DOKTORANTKA_P3_27_glowny.jpg` | Flash | GOTOWA | — | KARTY_UJEC_P3.md w. 395 |
-| 23 | UJ11-03 START | S10-03 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_widok_W.jpg`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | GOTOWA | — | KARTY_UJEC_P3.md w. 413 |
-| 24 | UJ11-04 START | S10-04 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_tyl.jpg` | Flash | GOTOWA | — | KARTY_UJEC_P3.md w. 422 |
-| 25 | UJ11-05 START | S10-05 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) | K1 | KARTY_UJEC_P3.md w. 432 |
-| 26 | UJ11-06 START | S10-06 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) | K1 | KARTY_UJEC_P3.md w. 447 |
-| 27 | UJ11-07 START | S10-07 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) | K1 | KARTY_UJEC_P3.md w. 460 |
+| 21 | UJ11-01 START | S10-01 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_tyl.jpg` | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator; przyjęcie: Evaluator i FC) | — | KARTY_UJEC_P3.md w. 383 |
+| 22 | UJ11-02 START | S10-02 | `media/blokP1/referencje/zatwierdzone_klatki_S5/E01_S05_gabinet_K1_od_drzwi.jpg` (przyjęta klatka z sc. 5); `media/referencje/miejsca/M04_UW_GABINET_DABROWSKIEGO_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_3_4_lewo.jpg`; `media/referencje/postacie/DOKTORANTKA_P3_27_glowny.jpg` | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator, uwaga: dwie kartki na biurku; przyjęcie: Evaluator i FC) | — | KARTY_UJEC_P3.md w. 395 |
+| 23 | UJ11-03 START | S10-03 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_widok_W.jpg`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | 5.5 (wygenerowana) | ODRZUCONA (v1, fala 2A r1: druga postać w korytarzu, wbrew „EXACTLY ONE person”; bez ponowienia w tej rundzie, dalej po EVAL) | — | KARTY_UJEC_P3.md w. 413 |
+| 24 | UJ11-04 START | S10-04 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_tyl.jpg` | 5.5 (wygenerowana) | ODRZUCONA (v1, fala 2A r1: teczka w prawej ręce zamiast lewej, kadr bliższy niż 3 m; bez ponowienia w tej rundzie, dalej po EVAL) | — | KARTY_UJEC_P3.md w. 422 |
+| 25 | UJ11-05 START | S10-05 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator, uwaga: kubek na sztućce na stole; Vera sama, Aga poza kadrem wg karty, bez referencji Agi; przyjęcie: Evaluator i FC) | K1 | KARTY_UJEC_P3.md w. 432 |
+| 26 | UJ11-06 START | S10-06 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator, uwaga: drzwi lodówki otwarte w prawo, nie w lewo; przyjęcie: Evaluator i FC) | K1 | KARTY_UJEC_P3.md w. 447 |
+| 27 | UJ11-07 START | S10-07 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | 5.5 (wygenerowana) | ODRZUCONA (v1, fala 2A r1: plan ogólny zamiast zbliżenia od piersi, czajnik przeniesiony na blat; bez ponowienia w tej rundzie, dalej po EVAL) | K1 | KARTY_UJEC_P3.md w. 460 |
 | 28 | UJ11-08a START | S10-08 | wynik K2; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | CZEKA NA K2/K1 (K2 odrzucony w v1–v3, BLOCK; K1 v2 kandydat; opcje: Flash na UJ8-30 albo UJ11-08a z UJ8-30) | K2 | KARTY_UJEC_P3.md w. 470 |
-| 29 | UJ11-08b START | S10-09 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) | K1 | KARTY_UJEC_P3.md w. 482; WYMAGANIE do promptu: jedna złożona ścierka na blacie przy kuchence (K1 v2 jej nie ma; bez poprawy bazy) |
+| 29 | UJ11-08b START | S10-09 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator, rekwizyty: ścierka, chochla, pokrywka obecne; przyjęcie: Evaluator i FC) | K1 | KARTY_UJEC_P3.md w. 482; WYMAGANIE do promptu: jedna złożona ścierka na blacie przy kuchence (K1 v2 jej nie ma; bez poprawy bazy) |
 | 30 | UJ11-08b KONIEC | S10-09 | wynik UJ11-08b START; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) | UJ11-08b START | KARTY_UJEC_P3.md w. 482 |
-| 31 | UJ11-09 START | S10-10 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) | K1 | KARTY_UJEC_P3.md w. 497; WYMAGANIE do promptu: jedna chochla w garnku na kuchence (K1 v2 jej nie ma; bez poprawy bazy) |
-| 32 | UJ11-10 START | S10-11 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) | K1 | KARTY_UJEC_P3.md w. 506 |
+| 31 | UJ11-09 START | S10-10 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | 5.5 (wygenerowana) | KANDYDAT (v1, fala 2A r1, Operator, rekwizyty obecne; uwaga: stół z kubkiem na sztućce i talerzem z widelcem jak w K1; przyjęcie: Evaluator i FC) | K1 | KARTY_UJEC_P3.md w. 497; WYMAGANIE do promptu: jedna chochla w garnku na kuchence (K1 v2 jej nie ma; bez poprawy bazy) |
+| 32 | UJ11-10 START | S10-11 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | 5.5 (wygenerowana) | ODRZUCONA (v1, fala 2A r1: druga postać w tle i krzesełko dziecięce; bez ponowienia w tej rundzie, dalej po EVAL) | K1 | KARTY_UJEC_P3.md w. 506 |
 | 33 | UJ11-11 START | S10-12 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) | K1 | KARTY_UJEC_P3.md w. 517 |
 | 34 | UJ11-12 START | S10-13 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) | K1 | KARTY_UJEC_P3.md w. 530 |
 | 35 | UJ11-13 START | S10-14 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) | K1 | KARTY_UJEC_P3.md w. 539 |
@@ -124,14 +124,14 @@ BV1–BV4 dodatkowo wymagają akceptacji właściciela przed jakąkolwiek klatk�
 
 ## Podsumowanie liczb
 
-| Zakres | START | KONIEC | Razem | GOTOWA | CZEKA NA K1 | KANDYDAT | WSTRZYMANA |
-|---|---|---|---|---|---|---|---|
-| sc. 9 | 12 | 1 | 13 | 11 | 0 | 0 | 2 |
-| wstawka T−7 | 7 | 0 | 7 | 7 | 0 | 0 | 0 |
-| sc. 10 | 45 | 2 | 47 | 4 | 22 | 1 | 20 |
-| **Razem** | 64 | 3 | 67 | 22 | 22 | 1 | 22 |
+| Zakres | START | KONIEC | Razem | GOTOWA | CZEKA (K1 / klatka) | KANDYDAT | ODRZUCONA | WSTRZYMANA |
+|---|---|---|---|---|---|---|---|---|
+| sc. 9 | 12 | 1 | 13 | 7 | 0 | 4 | 0 | 2 |
+| wstawka T−7 | 7 | 0 | 7 | 0 | 1 | 4 | 2 | 0 |
+| sc. 10 | 45 | 2 | 47 | 0 | 16 | 7 | 4 | 20 |
+| **Razem** | 64 | 3 | 67 | 7 | 17 | 15 | 6 | 22 |
 
-CZEKA NA K1: 22 klatki sc. 10 (UJ11-05…24 oraz UJ11-08b KONIEC), zależne od K1 bezpośrednio albo przez K2/K3, dopóki K1 v2 nie zostanie przyjęta.
+CZEKA: 16 klatek sc. 10 zależnych od K1 (UJ11-08a przez K2, UJ11-08b KONIEC, UJ11-11…24) do przyjęcia K1 v2, oraz UJ10-07 START (czeka na UJ10-06 START, bo v1 odrzucona). Stan po fali 2A r1.
 
 Podział 22 wstrzymanych klatek: 20 czeka na BV1–BV4 (UJ11-26…44 z UJ11-35 KONIEC), 2 na FA (UJ13-07, UJ13-09). Klatka KANDYDAT: UJ11-25 START.
 
@@ -142,6 +142,8 @@ Bazy: 13, z tego KANDYDAT 5 (BT1, BT2, BT3 v1; K1 v2, K3 v2), ODRZUCONA/BLOCK 3 
 **Fala 1, runda 2 (2026-12-10):** B1 v2 (`fala1_bazy_r2.py`, Seedream 5.5, jedna próba), 0,051 USD, `E01_SC09_BAZA_widok_od_drzwi_v2.png`, odrzucony (`OCENA_FALA1_BAZY_r2.md`). B2 v2 nie generowany. Koszt rundy 0,051 USD; razem w projekcie 1,685 USD z 7.
 
 **Fala 1, runda 3 (2026-12-10, ostatnia):** B1 v3 (edycja Flash na B1 v1, 0,018 USD) i B1 v3b (Seedream 5.5, 0,051 USD), `fala1_bazy_r3.py`; oba odrzucone (`OCENA_FALA1_BAZY_r3.md`), B2 v3 nie generowany. Koszt rundy 0,069 USD; razem w projekcie 1,754 USD z 7. Bez kandydata B1/B2: STOP, nota do właściciela (ECHO-240). Liczby stanów baz bez zmian (KANDYDAT 5, ODRZUCONA/BLOCK 3, WSTRZYMANE 5).
+
+**Fala 2A, runda 1 (2026-12-10):** 20 klatek START niezależnych od B1, B2, K2, BV1–BV4 i FA (`fala2_klatki_a.py`, jedna próba na klatkę, 5.5 z referencjami; Flash tylko UJ10-06), 1,099 USD; pliki `_start_v1.png` w `media/grafika_seedream/E01_sc9_sc10/`. Wg Operatora 14 KANDYDAT (UJ13-02, -04, -11, -12; UJ10-01…04; UJ11-01, -02, -05, -06, -08b, -09), 6 ODRZUCONA (UJ10-05, UJ10-06, UJ11-03, UJ11-04, UJ11-07, UJ11-10). Oceny: `OCENA_FALA2_KLATKI_A_r1.md`. Klatki z kolejki grafika: brak w sc. 9–10 do pominięcia. Razem w projekcie 2,853 USD z 7.
 
 Bilans przed aktualizacją (runda 2 PRZYG): klatki GOTOWA 1, WSTRZYMANA 66; bazy GOTOWE 3, WSTRZYMANE 10.
 
