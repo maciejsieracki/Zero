@@ -1711,3 +1711,14 @@ Decyzje techniczne (ECHO-245):
   - (a) pomieszczenie lub postać nie wystąpiły nigdzie wcześniej;
   - (b) scenariusz wymaga czegoś, czego istniejący obraz nie pokazuje (np. inna ściana pomieszczenia, inny strój), i wtedy nowy obraz musi być zgodny z istniejącym i używać go jako referencji wejściowej.
 - **Skutek dla REF-sc7-sc8-INWENTARZ:** każdą pozycję BRAK najpierw sprawdzić w przyjętych klatkach i referencjach wcześniejszych scen (sc. 1–6, P1–P4, wstawki). Dopiero gdy tam jej nie ma, trafia do planu generacji.
+
+### Decyzje techniczne orkiestratora po EVAL r1 REF-sc7-sc8-INWENTARZ (dcc9bae, FAIL), 2026-12-10
+- Runda 2 z tym samym ID. Poprawić B1–B4 i uwagi kosmetyczne.
+- **S1 Marta:** referencje z przyjętych klatek sc. 6 (DEC w. 510, OCENA_klatek_S6_runda7 w. 39) oraz klatka stojącej Marty wyciągnięta z przyjętego wideo sc. 2 (DEC w. 129), koszt 0 USD (ECHO-260). Zapis „Marta bez odbioru” z 1d48255 (DEC w. 1645) jest NIEAKTUALNY. P7 usunięte.
+- **Tomek:** klatka z przyjętego wideo sc. 2 (S2-B/S2-F), koszt 0 USD, stan PRZYJĘTA przez ECHO-260.
+- **S2 strój Marty:** grafitowa kurtka na zamek, jak w przyjętych scenach 2 i 6 (ECHO-111: obowiązuje film). „Marynarka” z A03 nie obowiązuje.
+- **S3 telefon:** kolor i strona słuchawki według przyjętych klatek UJ7, czyli według ciągłości. Operator ustala to z pikseli i zapisuje.
+- **S6 kuchnia:** przejście bez drzwi (KP2 w. 185). A05 była tylko propozycją.
+- **S7/S8:** odbiór Very i Marka obejmuje wyłącznie pliki wymienione w zapisie odbioru. Przypisy ST w. 70/126 trzeba poprawić na zapisy odbioru.
+- **M10_mirrored:** wolno go odtworzyć bezpłatnie przez odbicie przyjętego M10_glowny, bo jest pochodną przyjętego obrazu. Plik oznaczyć jako pochodny.
+- **Do właściciela (ECHO-245):** S4 (dyżurna: słuchawka i plan), S5 (który widok sali PSE jest „widokiem S”), DU-1 (Pałac Kultury w oknie), przyjęcie istniejących DYZURNA_30 albo generacja P6, sprzeczności UJ9-04 (ręce) i UJ9-07 (telefon, jeśli nie rozstrzyga go S3).
