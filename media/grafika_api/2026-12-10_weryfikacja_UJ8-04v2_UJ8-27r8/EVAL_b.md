@@ -7,7 +7,7 @@ Evaluator, runda 1. Źródła: kopia src6 (wszystkie z ORKIESTRACJA §2). Etap 1
 | Pole | Wartość |
 |---|---|
 | Plik | `E01_SC07_UJ8-27_start_r8.png`, 1920×1080, SHA-256 `9a361ef2…a654198e` (= SHA256SUMS, `sha256sum -c` OK dla 8 plików) |
-| Natywny | `_native.png` 1672×941, `c877a480…`; eksport = Lanczos(natywny): 0 różnych px, max 0 (BICUBIC: 1,14 mln px różnych) |
+| Natywny | 1672×941, `c877a480…`; eksport = Lanczos(natywny): 0 różnych px |
 | Skala | 1920/1672 = ×1,148 ≤ ×1,5 (581464d); pełny kadr, bez wycinka. K-49: wskaźnik 1,85 (> 0,5, obraz nieprzeskalowany z małego wycinka) |
 | Retusz | maska natywnie x 1139–1284, y 493–802 (20 233 px). Natywny vs baza R6: 20 219 px zmienionych, **0 poza maską**. W masce donor R7 (różni się w 7929 px, max 42 — mieszanie) |
 | Przebieg | 2 z 5 (R4 = przebieg 1; R5–R7 to próby wewnętrzne, B-237) |
@@ -18,7 +18,7 @@ Evaluator, runda 1. Źródła: kopia src6 (wszystkie z ORKIESTRACJA §2). Etap 1
 
 | Zarzut R4 | r8 | Dowód |
 |---|---|---|
-| F1 plan za ciasny, Vera na 1. planie, kuchenka ucięta (B-227) | **USUNIĘTY** | widok KA na całą kuchnię; kuchenka x≈12–315, cała w kadrze (`lewa_krawedz.png`); Vera i Aga w całości (stopy y≈990–1048), nikt przy obiektywie; kotwice M10_mirrored (ościeżnica, obraz, makatka, kredens, okno, krzesełko) w tej samej kolejności (`porownanie_kuchnia.png`) |
+| F1 plan za ciasny, Vera na 1. planie, kuchenka ucięta (B-227) | **USUNIĘTY** | KA na całą kuchnię; kuchenka x≈12–315 w całości; postacie w całości, nikt przy obiektywie; kotwice jak M10_mirrored (`porownanie_kuchnia.png`) |
 | F3 spojrzenia w obiektyw (B-068/B-070) | **USUNIĘTY** | Vera patrzy w dół na garnek, Aga w górę ku Verze (`vera_glowa.png`, `aga_glowa.png`) |
 | F2 talerz (B-030) | **OTWARTY** | stół x≈1075–1505, y≈680–790: 3 kartki + kubek, brak talerza na podkładce; pytanie Q1 FC do orkiestratora bez odpowiedzi w DECYZJE |
 | Paczka niekompletna (K-52) | zob. etap 2 | |
@@ -27,9 +27,9 @@ Evaluator, runda 1. Źródła: kopia src6 (wszystkie z ORKIESTRACJA §2). Etap 1
 
 - **A.** V-01 TRUE. V-02 TRUE. **V-03 FALSE (C)** — F1 niżej. V-04: 0 px zmian poza maską (TRUE liczbowo), ale treść przy granicy — F1. V-05 TRUE (stopy na podłodze, krzesła stoją).
 - **B.** V-06, V-07 (ciepła lampa sufitowa + dzień w oknie), V-08 (lodówka retro, kuchenka spiralna) TRUE.
-- **C.** V-09 TRUE (2). V-10 TRUE. V-11 TRUE: Vera = `VERA_P2_35_glowny` (kanciasta twarz, blond upięty, pasma, granatowa bluzka, grafitowe spodnie, czarne baleriny; `vera_vs_glowny.png`); twarz Agi zgodna z A/C/D (okrągłe policzki, duże ciemnobrązowe oczy, bob do linii brody, przedziałek z boku, pasma na czole). **Nic we włosach — brak kokardy i spinki** (×4). **V-12 FALSE (C)** — F2 niżej. V-13/V-14 TRUE (sweter przybrudzony róż ze ściągaczami, spodnie łupkowoniebieskie, białe trampki, bez nadruku). V-15 n/d. V-16 TRUE: prawa dłoń Very trzyma łyżkę (4 palce + kciuk), lewa przy udzie; dłonie Agi 5/5, luźno. V-17 TRUE: usta zamknięte; szerokość: Aga ≈16 px, Vera ≈10 px. START nie ma okna mowy (1,51 s), więc wystarczy „zamknięte” (FC GRAF-API-006). V-18 TRUE (Aga zadowolona, „young child”). V-19 TRUE. V-20 TRUE. V-21 TRUE (Vera lewo, Aga prawo). V-22 TRUE: Vera zwrócona do widza w ¾, łyżka w ręce po lewej stronie kadru = jej PRAWA.
+- **C.** V-09/V-10 TRUE. V-11 TRUE: Vera zgodna z `VERA_P2_35_glowny` (`vera_vs_glowny.png`); twarz Agi zgodna z A/C/D (policzki, oczy, bob do brody, przedziałek z boku). **Nic we włosach: bez kokardy i spinki** (×4). **V-12 FALSE (C)** — F2. V-13/V-14 TRUE (strój jak B). V-15 n/d. V-16 TRUE (dłonie 5/5; prawa Very trzyma łyżkę). V-17 TRUE: usta zamknięte; szerokość Aga ≈16 px, Vera ≈10 px; START bez okna mowy (1,51 s), więc wystarczy „zamknięte”. V-18–V-21 TRUE. V-22 TRUE: Vera w ¾ do widza, łyżka w ręce po lewej stronie kadru = PRAWA.
 - **D.** V-23 TRUE (liczby wyżej). V-24 TRUE. **V-25: krzesło Marka odsunięte — TRUE wizualnie** (tylne krzesło x≈1340–1460 odsunięte od blatu); **talerz — DECISION_REQUIRED (B-030)**; zgodność z poprzednikiem **WAIT** (UJ8-24 START v2 nieprzyjęta, B-230). V-26 n/d. V-27 TRUE.
-- **E.** V-28 TRUE (mapa M10_mirrored, KA). V-29 TRUE (przejście bez drzwi). V-30/V-31 n/d. V-32 TRUE (drzwi w głębi zamknięte, `przejscie.png`). V-33 TRUE. V-34 n/d. V-35/V-36/V-41 TRUE (lodówka z lewej w głębi, krzesełko–przejście–kredens na tylnej ścianie, okno z firanką i zlew po prawej, dywanik, okrągły stół z 3 krzesłami). V-37/V-38/V-39/V-40 TRUE. V-42 n/d.
+- **E.** V-28/V-29/V-32/V-33 TRUE (przejście bez drzwi, drzwi w głębi zamknięte). V-30/V-31/V-34/V-42 n/d. V-35–V-41 TRUE (układ M10_mirrored).
 - **F.** V-44 TRUE: kartki puste; tabliczka lodówki (x≈240–275, y≈425–435) po autokontraście ×12 = rozmyta, nieczytelna; włącznik i dozownik bez znaków. V-45 TRUE.
 - **G.** V-46/V-47 TRUE. V-48 OK.
 - **H.** V-49 TRUE (KA, średni-ogólny: postacie w całości, przejście w środku kadru). V-50 TRUE (inny plan i kamera niż KC w UJ8-25/-26 i KB w UJ8-28).
@@ -39,8 +39,8 @@ Evaluator, runda 1. Źródła: kopia src6 (wszystkie z ORKIESTRACJA §2). Etap 1
 
 ## Ustalenia
 
-- **F1 — V-03 (C), V-62/K-43 (B-234, B-190): ślad usuniętego krzesła przy granicy maski.** Pod oprawą stołu, eksport x≈1313–1440, y≈812–822 (natywnie x 1170–1250, y 705–712): granica maski idzie schodkami 1–2 px, a nad nią zostały piksele bazy R6 — jasnoszare plamki z siedziska krzesła, które w R6 stało pod stołem. Przy prawej nodze stołu (x≈1433–1437) jasny pionowy pasek. Dowód: `szew_natywny_R6_R7_r8_maska_x8.png` (rzędy: R6 / donor R7 / wynik / wynik + obrys maski), `szew_gora_x6.png`, `szew_prawy_x6.png`. Maska nie objęła całego śladu (K-43: „najwęższy obszar obejmujący CAŁY problem”). Według K-50 wielkość powiększenia nie obniża wagi.
-- **F2 — V-12 (C) / V-11: proporcje Agi odbiegają od wzorca B.** Pomiar tą samą metodą (czubek włosów → broda = 1 głowa): **B** — głowa 527 px, rąbek swetra 2,36 gł., stopy 4,19 gł., nogi (rąbek→stopy) 1,83 gł. **r8** — głowa ≈103 px (y 467–570), rąbek ≈2,70 gł. (y≈745), stopy ≈5,10 gł. (y≈992), nogi ≈2,40 gł. **R4** (dla porównania): rąbek ≈2,46 gł. Kamera stoi wyżej niż głowa Agi, więc perspektywa raczej powiększa głowę, nie zmniejsza. Postać jest smuklejsza i ma dłuższe nogi niż na B: czyta się jako starsze dziecko, nie „young child” z wzorca („a large head in relation to the body”). Aga/Vera wysokość ≈0,69. Dowód: `aga_A_D_vs_r8.png`, `aga_glowa_siatka.png`, `aga_stopy_siatka.png`, `aga_rabek_siatka.png`, `B_cala_siatka.png`, `R4_aga_siatka.png`. Twarz, włosy i strój są zgodne; odchylenie dotyczy proporcji ciała.
+- **F1 — V-03 (C), V-62/K-43 (B-234, B-190): ślad usuniętego krzesła przy granicy maski.** Pod oprawą stołu, eksport x≈1313–1440, y≈812–822 (natywnie x 1170–1250, y 705–712): granica maski idzie schodkami 1–2 px, a nad nią zostały piksele bazy R6 — jasnoszare plamki z siedziska krzesła, które w R6 stało pod stołem. Przy prawej nodze stołu (x≈1433–1437) jasny pionowy pasek. Dowód: `szew_natywny_R6_R7_r8_maska_x8.png` (R6 / donor / wynik / obrys maski), `szew_gora_x6.png`. Maska nie objęła całego śladu (K-43); powiększenie nie obniża wagi (K-50).
+- **F2 — V-12 (C) / V-11: proporcje Agi odbiegają od wzorca B.** Pomiar tą samą metodą (czubek włosów → broda = 1 głowa): **B** — głowa 527 px, rąbek swetra 2,36 gł., stopy 4,19 gł., nogi (rąbek→stopy) 1,83 gł. **r8** — głowa ≈103 px (y 467–570), rąbek ≈2,70 gł. (y≈745), stopy ≈5,10 gł. (y≈992), nogi ≈2,40 gł. **R4** (dla porównania): rąbek ≈2,46 gł. Kamera jest wyżej niż głowa Agi, więc perspektywa nie tłumaczy mniejszej głowy. Postać jest smuklejsza, ma dłuższe nogi, czyta się jako starsze dziecko, a nie „young child” z B. Dowód: `aga_A_D_vs_r8.png`, `*_siatka.png`.
 - **F3 — V-25 (B-030), DECISION_REQUIRED:** brak talerza na podkładce z widelcem, który jest w M10, UJ8-23 v2, UJ8-24 i jest wymagany w UJ8-29 (K-012). Bez noty orkiestratora do bloku 26 talerz znika i wraca między ujęciami.
 - **F4 — ciągłość WAIT (B-230):** poprzednik UJ8-24 START v2 nieprzyjęty.
 
@@ -68,7 +68,7 @@ Retusz pkt 2: nowa maska obejmująca cały ślad z marginesem i inną geometrią
 
 K-52: **TRUE** — paczka kompletna, WAIT procesowy z R4 usunięty.
 
-Czego raport nie mówi albo mówi błędnie: „Usunięto … pozostałe ślady krzesła” — nieprawda, zob. F1 (szare resztki siedziska R6 nad granicą maski). O proporcjach Agi (F2) raport milczy. Talerza świadomie nie dodano (zgodne z FC, ale B-030 pozostaje otwarte). Raport nie podaje szerokości ust.
+Raport wykonawcy: „usunięto … ślady krzesła” — nieprawda (F1). O proporcjach Agi (F2) milczy. Talerza świadomie nie dodano (B-030 otwarte).
 
 ## Pytania do orkiestratora
 - Q1 (z FC GRAF-API-006, bez odpowiedzi): czy dopisać do bloku 26 talerz na podkładce z widelcem (ciągłość UJ8-24 → UJ8-29, K-012)?

@@ -1,50 +1,120 @@
-# Status weryfikacji klatek E01 sc. 7–8 — 2026-12-10
+# Status weryfikacji klatek E01 sc. 7–8 — lista poprawek (2026-12-10)
 
-Weryfikację prowadzi sesja graficzna (AutoBot: osobny Evaluator, potem osobny Final Control, ocena na obrazie). Źródło każdego werdyktu to plik FC we wskazanym katalogu `media/grafika_api/…` na gałęzi `claude/grafika-api` (scalane przez orkiestratora do `claude/friendly-franklin-mn4e88`).
-Licznik prób: liczą się tylko przebiegi ocenione, a nie próby wewnętrzne wykonawcy. Limit wynosi 5.
+**Dla kogo:** dla wykonawcy poprawek, czyli drugiej sesji właściciela, i dla orkiestratora.
+**Kto weryfikuje:** sesja graficzna, według zasad AutoBot i ZERO: osobny Evaluator, potem osobny Final Control (FC). Ocena dotyczy obrazu.
+**Źródło werdyktu:** plik `FC.md` we wskazanym katalogu `media/grafika_api/…`. Bloki FIX w tych plikach są wiążące. Poniżej jest ich streszczenie.
+**Licznik:** liczą się tylko przebiegi ocenione, próby wewnętrzne wykonawcy się nie liczą. Limit to 5 przebiegów na klatkę. Po piątym nieudanym przebiegu: STOP i raport do orkiestratora.
 
-## Przyjęte, gotowe
-| Klatka | Wersja | Uwagi | Źródło |
-|---|---|---|---|
-| UJ8-25 START | v2 | Przyjęta przez orkiestratora. Mała Aga zgodna z wzorcami A–D | GRAF-API-006 FC |
+## Zasady wspólne dla każdej poprawki
+1. **Paczka (DECYZJE 695da97):** plik natywny z generatora, maski i łaty (jeśli były), prompt i negatyw dosłownie, parametry (model, seed, ustawienia), skala eksportu, SHA-256 każdego pliku. Brak któregokolwiek elementu daje WAIT procesowy, a klatka nie idzie dalej.
+2. **Skala eksportu:** ≤ ×1,5 (581464d). Liczona jako bok eksportu / bok użytego wycinka natywnego. Zalecany jest eksport z całego kadru natywnego (np. 1672×941 → 1920×1080 = ×1,148, Lanczos).
+3. **Retusz maską:** maska obejmuje cały ślad z marginesem i ma kształt konturu, nie prostokąta. Nie zostawiać pasa starego tła przy konturze. Po retuszu sprawdzić powiększenie ×3–×4 krawędzi maski (B-234, B-190, B-236).
+4. **Metoda:** jeśli paczka poprawek każe zrobić pełną regenerację bez masek (np. §3.3(c) „No masks”), nie wolno łatać wcześniejszego przebiegu.
+5. **Usta:** mierzy się szerokość od kącika do kącika. Próg to ok. 40 px, a w ujęciach dwuosobowych z „usta małe” ok. 29 px (48eb079). Na klatce START poza oknem mowy usta mają być zamknięte.
+6. **Mała Aga:** „young child”, nigdy liczba lat. Bez kokard i spinek. Proporcje jak na wzorcu B (`AGA_P2_mala_sylwetka.png`, ok. 4 głowy wzrostu).
 
-## Obraz dobry, brak tylko metadanych (WAIT procesowy)
-| Klatka | Co dopisać | Źródło |
+---
+
+## A. Przyjęte, gotowe
+| Klatka | Wersja | Źródło |
 |---|---|---|
-| Eksporty HD UJ8-22, UJ8-26, UJ8-30 | Do manifestu dopisać `scale: 1.1483 × 1.1477` i `export: 1920×1080`. PNG zostaje bez zmian, ponowna ocena obrazu niepotrzebna | GRAF-API-006 FC |
-| UJ8-14 START (P02) | Dostarczyć plik natywny i maski (paczka według DECYZJE 695da97). Krzesła i drzwi są już w porządku | GRAF-API-002 FC_P02_r2_UJ8-14 |
+| UJ8-25 START | v2 | `2026-12-10_weryfikacja_D2_eksporty/FC.md`. Przyjęta przez orkiestratora. Mała Aga zgodna z wzorcami A–D |
 
-## Do poprawki: klatki drugiej sesji (poprawki w toku)
-| Klatka | Przebieg | Co poprawić | Szczegółowy FIX |
-|---|---|---|---|
-| UJ8-12 START | v3 = **3/5** | 1) Blat x 872–1705, y 610–700: jeden ciągły jasnoszary blat jak w M09, z ciepłą plamą światła lampy wokół jej podstawy. Bez niebieskoszarego odcienia, bez pomarańczowych wysp, bez krawędzi maski wokół lampy i kabla. 2) Styk ściany i blatu x 1565–1610, y 668–680: prosta, czysta krawędź, zapisana w masce. 3) Ściana x 1440–1560, y 485–510: wygładzić. Paczka: brak liczbowych parametrów retuszu | `2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC.md` §6 |
-| UJ8-02 START | v2 = **2/5** | 1) Vera w zasięgu ręki od tablicy, ok. 0,5 m (teraz ok. 1,05 m), naprzeciw przerwy między środkowymi prostokątami. Krzesła zostają za nią. 2) Geografia K1: drzwi w ścianie po LEWEJ kadru, naprzeciw tablicy. Blat z szufladami wzdłuż dalszej ściany, która styka się ze ścianą tablicy w narożniku. Teraz drzwi i blat są zamienione ścianami. Wzór układu ścian: UJ8-12 v3 | tamże, §6 |
-| UJ8-27 START | R4 (= przebieg **1/5**, następny 2/5) | Prompt i negatyw bloku 26 brać dosłownie. Kamera KA szeroka, cała kuchenka w kadrze po lewej, nikt blisko kamery, Vera przy kuchence w głębi, Aga po jej prawej. Nikt nie patrzy w obiektyw (B-068). Na stole 3 kartki, krzesło Marka odsunięte i puste. Paczka: baza, donor, maski, prompt i negatyw każdego wywołania, SHA. **Wersja r8 jest już w ocenie** | `2026-12-10_weryfikacja_D2_eksporty/FC.md` „FIX — UJ8-27” |
-| UJ8-11 START | v2: **BLOCK (FC)** | Pełna regeneracja bez masek (§3.3(c): „No masks M1/M2”). Teraz pod łatą ust widać resztki starej wargi (x≈587, y≈433; x≈575, y≈438). Paczka: dodać prompt, negatyw i parametry. Drzwi po lewej są OK; położenie klamki to tylko UWAGA | `2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md` (blok FIX) |
-| UJ9-01 START | v2: **BLOCK (FC)** | Długopis Marty w PRAWEJ ręce (karta, blok 30, V-22); teraz w lewej. Usunąć urwany przewód i ciemną plamę po usuniętym telefonie (x≈1095–1140, y≈720–745). Paczka: parametry R8/R9. Brakujący rząd i obsadzone biurka są już OK | tamże (blok FIX) |
-| UJ8-04 START | v2: **w ocenie** | — | GRAF-API-010 (w toku) |
+## B. Obraz dobry, brakuje tylko danych w paczce (WAIT procesowy)
+| Klatka | Co dostarczyć | Źródło |
+|---|---|---|
+| Eksporty HD UJ8-22, UJ8-26, UJ8-30 | W każdej pozycji manifestu dopisać `scale: 1.1483 × 1.1477` i `export: 1920×1080`. PNG bez zmian, nie trzeba ponownie oceniać obrazu | `2026-12-10_weryfikacja_D2_eksporty/FC.md` |
+| UJ8-14 START (P02) | Plik natywny i maski. Obraz OK: krzesła zgodne z f1a8ded, drzwi po wschodniej stronie (17309b6) | `2026-12-10_weryfikacja_P02/FC_P02_r2_UJ8-14.md` |
 
-## Do poprawki: pozostałe klatki paczki 02 (FC_P02, nikt ich jeszcze nie poprawił)
-| Klatka | Co poprawić |
-|---|---|
-| UJ8-03 | Usunąć drugą białą kredę z półki (x≈1518–1571, y≈785–815); drzwi i blat na osobnych ścianach (jak UJ8-02) |
-| UJ8-05-06 | Drzwi i blat na dwóch ścianach z narożnikiem (karta §1 K1), nie na jednej ciągłej ścianie (B-228) |
-| UJ8-08 | Krzesło Very obok krzesła Marka (ok. 0,5 m między środkami siedzisk), ok. 1,5 m od tablicy. Tablica w stanie B (biała strzałka + żółte ✓, B-239). Vera w płaskich butach, nie w czółenkach |
-| UJ8-09 | Usunąć puste krzesło Marka z kadru (x 1185–1490), Marek siedzi gdzie indziej (B-010) |
-| UJ8-13 | Usunąć puste oparcie krzesła Very przy tablicy (x 225–350, y 930–1080) (B-010) |
-| UJ8-15 | Dodać stolik z lampką przed oknami w lewej części kadru, jak w UJ8-14 i M09 (B-022); rozstaw krzeseł jak w UJ8-14 |
-| UJ8-16 | Krzesła ok. 1,5 m od tablicy (teraz 0,3–0,4 m); Vera w płaskich butach |
-| UJ8-17 | Dwa okna zamiast trzech (B-228); tablica w stanie B; krzesło Marka obok Very |
-| UJ8-18 | Usunąć brązową schodkową łatę zasłaniającą biodro i nogę Very (x≈1565–1675, y 500–700); stolik w tym samym miejscu co w UJ8-16 |
-| UJ8-21 | Marek na tylnym krześle przed kredensem (jak UJ8-20/-23); eksport bez powiększenia małego wycinka (teraz 960×540 ×2, limit ×1,5) |
-| UJ9-03 | Marta na wprost swoich monitorów (teraz na prawym końcu blatu); jej telefon po prawej jak w UJ9-01; usunąć kartkę z pustego biurka |
-| UJ9-15 | Usunąć ostrą schodkową krawędź w rozmytym tle przy włosach (x≈995–1045, y≈520–645, B-236); eksport z pliku natywnego, bez wycinka ×1,667 |
-| UJ9-17 | Jak UJ9-15 (ta sama krawędź tła) + oczyścić ślady maski pod tęczówką lewego oka i obrys tęczówki prawego (B-234/B-190) |
+---
 
-Paczka każdej poprawki według DECYZJE 695da97: plik natywny, maski i łaty, prompt i negatyw dosłownie, parametry, skala eksportu, SHA-256. Brak któregokolwiek z tych elementów daje WAIT procesowy.
+## C. Do poprawki: klatki, nad którymi pracuje druga sesja
 
-## W toku (wyniki zostaną dopisane)
-- (GRAF-API-009 zakończony: oba BLOCK.)
-- GRAF-API-010 EVAL + FC: UJ8-04 v2, UJ8-27 r8.
+### UJ8-12 START: v3 = przebieg 3/5, następny 4/5
+- **Co jest OK:** Vera, drzwi, tablica, kreda, lampa, kartki, kadr. Kremowy fragment szafki przy Verze usunięty. Paczka kompletna poza parametrami. Eksport ×1,148.
+- **Do poprawki (tylko to, reszta bez zmian):**
+  1. Blat x 872–1705, y 610–700, także wokół podstawy lampy, kabla i kartek oraz pas pod listwą przyścienną: jeden ciągły jasny ciepłoszary blat jak w M09, z ciepłą plamą światła wokół podstawy lampy. Bez niebieskoszarego odcienia, bez pomarańczowych wysp starego blatu, bez krawędzi maski.
+  2. Styk listwy i blatu x 1565–1610, y 668–680: prosta, czysta krawędź. Ten obszar musi być w masce (dziś 169 px zmian poza maskami).
+  3. Ściana x 1440–1560, y 485–510 i szew przy x≈1442: wygładzić do otaczającego gradientu.
+- **Nie ruszać:** Very, lampy, kartek, drzwi, tablicy, kadru. Nie skalować ponownie bazy.
+- **Wejście:** `E01_SC07_UJ8-12_start_v3_native.png` + `M09_UW_LABORATORIUM_TABLICA_glowny.jpg`.
+- **Paczka:** maski każdego zmienionego obszaru (łącznie względem P01), parametry liczbowe albo skrypt, SHA-256.
+- **Źródło:** `2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC.md` §6.
 
-Plik aktualizuje sesja graficzna po każdym FC.
+### UJ8-02 START: v2 = przebieg 2/5, następny 3/5
+- **Co jest OK:** krzesła stoją już za Verą, nie między nią a tablicą. Tablica w stanie A. Dłonie OK, usta zamknięte. Paczka kompletna, skala ×1,148.
+- **Do poprawki:**
+  1. Vera po LEWEJ kadru w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni (dziś ok. 1,0–1,1 m), naprzeciw przerwy między dwoma środkowymi prostokątami, tak żeby ręką z kredą dosięgła tablicy. Krzesła zostają za nią.
+  2. Geografia kamery K1: kamera stoi w narożniku przy oknie, na PRAWYM końcu tablicy, i patrzy UKOŚNIE w głąb sali (dwa punkty zbiegu). Długi blat z szufladami biegnie wzdłuż dalszej ściany, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drewniane drzwi, zamknięte, są w ścianie po LEWEJ kadru, naprzeciw tablicy, bliżej kamery niż środek tej ściany; klamka po prawej, zawiasy po lewej. Dziś drzwi i blat są zamienione ścianami.
+- **Nie robić:** drzwi na ścianie stykającej się z tablicą; blatu naprzeciw tablicy; drugich drzwi.
+- **Wzór układu ścian:** UJ8-12 v3, który ten układ pokazuje poprawnie.
+- **Źródło:** tamże, §6.
+
+### UJ8-11 START: v2 = przebieg 2/5, następny 3/5
+- **Co jest OK:** drzwi po LEWEJ (zgodnie z 17309b6). Usta neutralne, ok. 41 px. SHA zgodne, skala ×1,148.
+- **Do poprawki:**
+  1. **Pełna regeneracja** dokładnie według paczki 01 §3.3 (d)(e)(f), **bez maski i bez łatania** wcześniejszego przebiegu. Neutralne, poziome usta Very mają powstać w samej generacji. Dziś pod łatą ust widać resztki starej wargi (x≈587, y≈433 oraz x≈575, y≈438).
+  2. Drzwi: futryna od strony zawiasów x≈450, futryna od strony klamki x≈860, klamka x≈800 na wysokości y≈510. Dziś ≈470 / ≈935 / ≈850 przy y≈473, czyli ok. 45 px za bardzo w prawo, a klamka za wysoko. Szerokość skrzydła ≈410 px (±35).
+  3. Wszystko, co w v2 jest TRUE, zostaje.
+- **Paczka:** plik natywny, prompt i negatyw dosłownie, model/seed/ustawienia przebiegu, który dał tę klatkę, skala, SHA-256. Dziś brak promptu, negatywu i parametrów.
+- **Źródło:** `2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md` §6.
+
+### UJ9-01 START: v2 = przebieg 2/5, następny 3/5
+- **Co jest OK:** zarzuty FC_P02 usunięte. Na pierwszym planie operator z papierami po lewej i operator w bieli po prawej, jak w kanonie `UJ7-01_start_v5`. Biurka po lewej stronie przejścia zajęte. Roślina na niskiej szafce. Telefon zgodny z ECHO-224. Skala ×1,148.
+- **Do poprawki:**
+  1. Czarny długopis przenieść z LEWEJ ręki Marty do PRAWEJ (karta UJ9-01, blok 30, V-22). Prawe przedramię wychodzi zza tułowia, długopis nad kartką. Lewa ręka na krawędzi biurka albo na klawiaturze. Maska obejmuje całe ramię aż do barku.
+  2. Blat x≈1095–1140, y≈720–745: usunąć przewód kończący się w powietrzu i ciemną smugę po usuniętym telefonie. Blat czysty; kabel schowany za podstawą monitora albo żadnego. Maska obejmuje cały ślad z cieniem.
+  3. Słuchawki, smartfon i mysz Marty (brief w. 138) mają być widoczne albo ich brak wyjaśniony w raporcie.
+- **Paczka:** parametry R8/R9 (model, seed, ustawienia). Dziś ich brak.
+- **Źródło:** tamże, §6.
+
+### UJ8-04 START: v2 = przebieg 2/5, następny 3/5
+- **Co jest OK:** SHA, skala ×1,148, 0 zmian poza maską, usta zamknięte (≈92 px).
+- **Do poprawki:**
+  1. Widoczne ślady maski: jasna obwódka po starym filarze przy lewym barku, pionowe smugi, „duch” starego słupka w lewym oknie, resztki ramy przy prawym barku, ściana w szczelinie kępki włosów. Do wyboru: pełna regeneracja bloku 4 albo nowa maska dokładnie do konturu, **bez pasa 4–6 px starego tła**.
+  2. Proporcja filar/okno w KAŻDYM oknie 0,27–0,36, mierzona natywnie przy y=20 (K-004). Dziś prawe okno ma 0,41–0,45.
+- **Uwaga procesowa:** ślady wynikają z instrukcji paczki 01 §3.2(c), która każe zostawić pas starego tła przy konturze. Przekazano to orkiestratorowi do poprawki paczki.
+- **Źródło:** `2026-12-10_weryfikacja_UJ8-04v2_UJ8-27r8/FC.md` §6 i EVAL_a.md.
+
+### UJ8-27 START: r8 = przebieg 2/5, następny 3/5
+- **Co jest OK:** kamera KA szeroka, kuchenka w całości po lewej, nikt blisko kamery, nikt nie patrzy w obiektyw. Paczka kompletna, skala ×1,148.
+- **Do poprawki (kadr, kamera, Vera, kuchnia i światło bez zmian):**
+  1. Aga jako young child dokładnie jak na wzorcu B: WIĘKSZA głowa względem ciała, cała postać ok. 4 głowy wzrostu (dziś ≈5,2, po korekcie pozy 4,8–5,0), dół swetra ok. 2,4 wysokości głowy pod czubkiem głowy. Ta sama twarz, włosy, ubranie i poza, wzrok w górę na Verę.
+  2. Na okrągłym stole talerz na podkładce z widelcem, jak w M10 i UJ8-24 START v2, obok trzech kartek i kubka z ołówkami (decyzja orkiestratora Q1 = TAK; brief bloku 26 jest właśnie poprawiany w PORZADKI-sc7-sc8-03).
+  3. Pod oprawą stołu (prawa strona kadru, x≈1313–1440, y≈812–822): bez śladu usuniętego krzesła. Podłoga i cień ciągłe, bez szarych drobin, bez schodkowej krawędzi, bez jasnego pasa przy prawej nodze stołu. Maska z marginesem (K-43).
+- **Nie robić:** zmieniać kamery ani Very; dodawać kokardy, spinki, tekstu.
+- **Wejście:** r8 + `AGA_P2_mala_sylwetka` + `AGA_P2_mala_glowny` + `M10_mirrored`.
+- **Ciągłość z UJ8-24 START v2:** WAIT, dopóki UJ8-24 v2 nie zostanie przyjęta.
+- **Źródło:** `2026-12-10_weryfikacja_UJ8-04v2_UJ8-27r8/FC.md` §6.
+
+### UJ8-05-06 START: v2 w ocenie (GRAF-API-011)
+
+---
+
+## D. Do poprawki: pozostałe klatki paczki 02 (FC_P02, jeszcze bez nowej wersji)
+Źródło wszystkich pozycji: `2026-12-10_weryfikacja_P02/FC_P02.md`, tabela. Wspólny układ laboratorium według kamery K1 opisano wyżej przy UJ8-02.
+
+| Klatka | Przebieg | Co poprawić |
+|---|---|---|
+| UJ8-03 | 1/5 FAIL | Usunąć drugą białą kredę z półki (x≈1518–1571, y≈785–815), bo Marek trzyma swoją w UJ8-05/06. Drzwi i blat na osobnych ścianach, jak w układzie K1. Schemat na tablicy taki sam jak w UJ8-02 |
+| UJ8-08 | 1/5 FAIL | Krzesło Very tuż obok krzesła Marka (ok. 0,5 m między środkami siedzisk, z wąską szczeliną, f1a8ded), oba ok. 1,5 m od tablicy. Tablica w stanie B: biała strzałka i żółty ✓ (B-239). Vera w płaskich butach, nie w czółenkach |
+| UJ8-09 | 1/5 FAIL | Usunąć puste krzesło Marka (x 1185–1490, y 620–1040) razem z cieniem. Marek siedzi poza kadrem (B-010) |
+| UJ8-13 | 1/5 FAIL | Usunąć puste oparcie krzesła Very przy tablicy (x 225–350, y 930–1080) i domalować ścianę (B-010) |
+| UJ8-15 | 1/5 FAIL | Dodać stolik z lampką przed oknami w lewej części kadru (x 0–540, y 480–900), jak w UJ8-14 i M09 (B-022). Rozstaw krzeseł jak w UJ8-14 |
+| UJ8-16 | 1/5 FAIL | Krzesła ok. 1,5 m od ściany z tablicą (dziś 0,3–0,4 m). Vera w płaskich butach. Usta Marka zmierzyć szerokością (próg ok. 40 px; dziś ≈30 px) |
+| UJ8-17 | 1/5 FAIL | Na wschodniej ścianie dwa okna zamiast trzech (B-228). Tablica w stanie B (✓ i strzałka, bez pseudoznaków). Krzesło Marka obok krzesła Very, krzesła ok. 1,5 m od tablicy |
+| UJ8-18 | 1/5 FAIL | Usunąć brązową, schodkową łatę zasłaniającą biodro i nogę Very (x≈1565–1675, y 500–700) (B-234). Stolik w tym samym miejscu co w UJ8-16. Krzesła ok. 1,5 m od tablicy |
+| UJ8-21 | 1/5 FAIL | Marek na tylnym krześle przed kredensem, jak w UJ8-20/-23; krzesło od strony przejścia puste. Eksport z całego kadru natywnego: dziś to wycinek 960×540 powiększony ×2, a limit to ×1,5 (B-241) |
+| UJ9-03 | 1/5 FAIL | Marta z krzesłem na wprost swoich monitorów (środek pary monitorów x≈1140; dziś głowa przy x≈1630). Jej telefon po jej PRAWEJ, jak w UJ9-01. Usunąć kartkę z pustego biurka (x 475–590) |
+| UJ9-15 | 1/5 FAIL | Usunąć ostrą, schodkową krawędź w rozmytym tle przy włosach (x≈995–1045, y≈520–645) (B-236). Eksport z pełnego kadru natywnego. Dziś wycinek 1152×648 ×1,667 i brak pliku natywnego |
+| UJ9-17 | 1/5 FAIL | Jak w UJ9-15: ta sama krawędź tła. Do tego oczyścić ślady maski w oczach: postrzępione ciemne punkty pod tęczówką lewego oka i ubytek obrysu tęczówki prawego (B-234/B-190) |
+
+---
+
+## E. Otwarte sprawy techniczne u orkiestratora
+- Paczka 01 §3.2(c) (UJ8-04): pas starego tła przy konturze powoduje halo. Wymaga zmiany instrukcji.
+- UJ8-11: czy przebieg R5 (dobre drzwi i poza) wolno dołączyć w (f) jako wzór kadru przy pełnej regeneracji (§0.4)?
+- Brief bloku 26: talerz na stole (PORZADKI-sc7-sc8-03, w toku).
+- Do tematu reguł: dopis do B-227 (zmiana kadru po to, żeby osiągnąć próg ust); dopis wystąpienia do B-185 (pomylona ręka, UJ9-01); kandydat na nowy błąd: wykonawca zmienia metodę zapisaną w paczce poprawek (maska zamiast pełnej regeneracji).
+
+Plik aktualizuje sesja graficzna po każdym FC. Ostatnia aktualizacja: GRAF-API-010 (UJ8-04 v2, UJ8-27 r8).
