@@ -105,3 +105,49 @@ Plik: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md`. Zmieniłem tylko wier
 ## Testy r3
 - `macierz_zaleznosci.py check`: DIFF RAZEM = 0.
 - `skan_zestawu.py`: polecenie (błąd) 0.
+
+---
+
+# Runda 4 (pozycja 4, zakres z noty DECYZJE 62e8e2d; uwagi Evaluatora `EVAL_PORZADKI_sc7_sc8_02.md`)
+
+## 1. Rejestr K-005 (N1)
+Plik `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md`, wpis WIDEO-E01-K-005. Każda zmiana ma ślad „[PORZADKI-sc7-sc8-02 r4: było …]”.
+- **Warunek zaliczenia:** było „klamka x≈1490 bez zmian, krawędź zawiasowa x≈1210, pas 855–1210 ściana” (drzwi po prawej). Jest tak, jak w checkliście §3.3 (g):
+  - drzwi w LEWEJ połowie kadru: zawiasy x≈450, krawędź klamki x≈860, klamka x≈800, y≈510;
+  - skrzydło ≈410 px ± 35, stosunek ≈0,9;
+  - ≥≈60 px ściany od ościeża okna;
+  - za Markiem gładka ściana;
+  - klamka po prawej, zawiasy po lewej, drzwi zamknięte;
+  - usta Very neutralne;
+  - nowa generacja, eksport 1920×1080.
+- **Referencja:** dodany `widok_S` z zastrzeżeniem, że tablica na prawej ścianie tego obrazu nie obowiązuje.
+- **Stan:** było „edycja lokalna drzwi i ust Very”, jest „pełna regeneracja”. Stan „W POPRAWIE (2 z 5)” bez zmian.
+- Bez zmian zostały: „Co widać” (opis klatki z paczki 01) i „Wynik” (FC ODRZUCONA), bo to zapis przeszłości.
+
+## 2. N2 (zawiasy przy ościeżu okna)
+Ocena: krawędź x≈400 zostawiała ok. 20 px ściany do ościeża okna (≈380), czyli mniej niż tolerancja szerokości ± 35 px, więc groziła kolizją futryny z oknem. Dlatego przesunąłem drzwi o 50 px w prawo:
+- zawiasy x≈450, krawędź klamki x≈860, klamka x≈800;
+- szerokość ≈410 px bez zmian, drzwi nadal przed środkiem kadru (860 < 960);
+- klamka nadal w przerwie między głowami (≈690–1170).
+Zmiana weszła w §3.3 (b), w prompt (d) (ślad pod blokiem promptu, bo prompt wkleja się dosłownie), w checklistę (g) i w K-005.
+
+## 3. Szerokie przeszukanie (media/grafika_brief/, docs/produkcja/)
+Szukałem: UJ8-11 razem z drzwi/door/local edit/edycja lokalna/M1/maska/regeneracja, wzorców x≈1490, x≈1210, 855–1210, oraz K4 razem z prawymi drzwiami. 17 plików wymienia UJ8-11. Każde trafienie oceniłem ręcznie.
+
+| Plik | Trafienie | Rodzaj | Ocena |
+|---|---|---|---|
+| REJESTR_UWAG_WIDEO_DO_KLATEK.md, K-005 | warunek z prawymi drzwiami, „edycja lokalna” | kryterium | **poprawione** (pkt 1) |
+| REJESTR_UWAG_WIDEO_DO_KLATEK.md, K2-001 | położenie drzwi względem okien w K2 „do diagnozy” | kryterium dla UJ8-04/K2 | nie dotyczy UJ8-11 i nie podaje strony; zostaje |
+| POPRAWKI_PACZKA_01 §0, §1, §3.3, §6 | po r2 i r3 zgodne; x 1490 w §3.4 to szafki UJ8-12 | instrukcja | zgodne |
+| INSTRUKCJA_WERYFIKACJI_ZDJEC.md w. 214 | K4 „towards chairs and door”, drzwi w ścianie S | instrukcja | strona nie jest podana; zgodne |
+| BRIEF_GRAFIKI_E01_sc7_sc8.md (w. 121–125, prompty K4 494/566/590/600) | „door … behind them”, okna z lewej | instrukcja | strona nie jest podana; zgodne |
+| ANALIZA_gotowosci_scena7_P2.md w. 119 | „closed wooden door behind” | analiza | neutralne |
+| KARTY_UJEC_P2.md, UJ08_blok_p2.md, E01_ujecia_dopasowane_do_audio.*, KARTY_UJEC_scena6.md, PELNE_AUDIO…, INSTRUKCJA_DLA_CZATU.md, INDEKS.txt, REJESTR_BLEDOW_E01.md | UJ8-11 bez strony drzwi i bez metody poprawy | różne | nie dotyczy |
+| FC_KLATEK_sc7_sc8_P01_a.md, OCENA_KLATEK_sc7_sc8_P01_a_r1.md | szerokość drzwi UJ8-11 i x 775–1490 (szafki UJ8-12) | zapis historyczny | bez zmian (przeszłość) |
+| EVAL_PORZADKI_sc7_sc8_02.md, ten raport (r1–r3) | cytaty x≈1490/1210 i „local edit” | zapis historyczny | bez zmian |
+
+Wynik: żaden plik z instrukcjami ani kryteriami nie utrzymuje już prawych drzwi ani lokalnej edycji dla UJ8-11.
+
+## Testy r4
+- `macierz_zaleznosci.py check`: DIFF RAZEM = 0.
+- `skan_zestawu.py`: polecenie (błąd) 0.
