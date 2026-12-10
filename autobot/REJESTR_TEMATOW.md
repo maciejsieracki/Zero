@@ -143,7 +143,7 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | PORZADKI-sc7-sc8-02 drzwi laboratorium (karta P2, paczka 01 §3.3, REJESTR_UWAG K-005) | zamknięty (5 rund) | Eval r1–r3 PASS-WITH-NOTES b104767, r4 PASS 208662d, r5 PASS 4178299; FC ODRZUCONA b5b9a8a → po r5 PRZYJĘTA 0b84b59. Najsłabszy element: wiersz §6 wszedł bez noty, zalegalizowany po fakcie (16a46ab) |
 | GRAF-sc7-D2-BRIEF brief klatek z małą Agą (D2) | zamknięty (2 rundy) | Eval r1 PASS-WITH-NOTES f5255f2, r2 PASS 62d0cad; FC PRZYJĘTA 50419d9. Najsłabszy element: ślady r1 skrócone („…”), poprzedni opis dziecka nie do odtworzenia z pliku (jest w historii git 23e2356^) |
 | PORZADKI-sc7-sc8-03 stan stołu w bloku 26 (UJ8-27, Q1 z FC GRAF-API-006) | zamknięty (2 rundy) | Eval r1 PASS-WITH-NOTES a736e2e, r2 PASS 3123b19; FC PRZYJĘTA f755fe2. Najsłabszy: widelec z M10 tylko przez obraz, prompt mówi „mug with cutlery” — ujednolicenie 26+28 razem, jeśli kiedyś potrzebne |
-| PORZADKI-sc7-sc8-04 paczka 01: UJ8-04 pełna regeneracja, UJ8-11 R5 w (f) | w toku, runda 1 | — |
+| PORZADKI-sc7-sc8-04 paczka 01: UJ8-04 pełna regeneracja, UJ8-11 R5 w (f) | w toku, runda 3 | Eval r1+r2 PASS-WITH-NOTES b11554a (N1 tabela §0.1, N3 K-005) |
 | GRAF-API-004 generowanie brakujących klatek sc7–8 (sesja graficzna, od 21:00) | wycofany (ECHO-248) — pozycje przechodzą do drugiej sesji właściciela | — |
 | GRAF-API-005 weryfikacja UJ8-12 v2 (80814d6) | zamknięty, scalony | FC 47bd9e0 (grafika-api): FAIL RUN 2/5 + WAIT procesowy (ślady łaty, 3 891 px poza obszarem, brak K-52) |
 | GRAF-API-006 weryfikacja UJ8-25 v2, UJ8-27 R4, eksporty HD UJ8-22/-26/-30 | zamknięty, scalony | FC 9d8979f: UJ8-25 START v2 CLEAR → PRZYJĘTY (fbd8c89); UJ8-27 R4 BLOCK; eksporty obraz CLEAR, WAIT do uzupełnienia skali (uzupełnienie ab355d7 w GRAF-API-012) |
@@ -157,3 +157,4 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | GRAF-REGULY (sesja graficzna): dopis B-227 (zmiana kadru dla progu ust), dopis B-185 (pomylona ręka UJ9-01), nowy błąd „wykonawca zmienia metodę z paczki” | zlecony sesji graficznej | — |
 | BAZA-KUCHNI-SHA: M10_mirrored bez pliku i wzorcowego SHA-256 w repo (N2 z Eval PORZADKI-03) | w kolejce | — |
 | PRODUKCJA-sc7-sc8 generowanie klatek (druga sesja właściciela „Dot”, ECHO-248; przekazanie 21ffa34) | w toku poza AutoBot orkiestratora; weryfikacja w sesji graficznej | otwarte: kto prowadzi „nowy czat ZERO” — pytanie do właściciela |
+| PORZADKI-sc7-sc8-05 wyrównanie liczników i nazw (h) w paczce 01 §3.4–3.10 oraz tabel §0.1/§1 do STATUS_WERYFIKACJI (ryzyko nadpisania _vN; N2 z Eval -04) | w kolejce, start po FC -04 (ten sam plik) | — |
