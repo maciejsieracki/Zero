@@ -1,0 +1,33 @@
+{
+  "frame": "E01 SC08 UJ9-17 START R4",
+  "operator": "AutoBot /root/uj916",
+  "files_sha256": {
+    "E01_SC08_UJ9-15_start_v2_native.png": "b50929eba49a2e1b6ba172a8dcd5d42aa833755b39f90c2686459507c2a80274",
+    "E01_SC08_UJ9-17_start_v3_mask.png": "c23f00fb03451931d05decb5786c6594852faae1b6516c9e6310ef5247f43fd6",
+    "E01_SC08_UJ9-17_start_v3_native.png": "4c3dbda8737c6d305a7413a3e3c19f8ee62ab2a882f903e2ab063d4df2841509",
+    "E01_SC08_UJ9-17_start_v4.png": "7858145ebbfb00d3d255741698fcc186aff0c7a01c6a72b73475d4342ba4ada0",
+    "E01_SC08_UJ9-17_start_v4_delta_mask.png": "36790b0bc6729dfdb27881ff6c4a0e5d42b265de54a3dd902df14117d718561d",
+    "E01_SC08_UJ9-17_start_v4_mask.png": "f957d2b0e38174513460dff6d8d87b9631b0bc80a86facb1ded7dbdfa5c57a5b",
+    "E01_SC08_UJ9-17_start_v4_native.png": "530cd2f5a6ba6ec29e9e964381d6de583e6f02ca0f88a494fcaff293f27c42cc",
+    "operator_r4.py": "3f62071f1243e3ae97d6842d629d8ea37e2a3f66b538ab8cadace67de758921b",
+    "production.json": "765bfe2ba7aa4805aab52465caf14b763bc4002727dfe061be9dda5e57aed108",
+    "E01_SC08_UJ9-17_start_v4_produkcja.md": "6b3719020a3f2e8d2cd83fa966339da41f824ab3e00cccfccb0a5ee2ab1e5f13"
+  },
+  "checksums_document": "SHA256SUMS.txt",
+  "waiver": {
+    "commit": "09969515d95304df3313e17175c0b5e508c476e6",
+    "path": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/UJ9-17_START_R4/ORCHESTRATOR_WAIVER_R2.md",
+    "scope": "Historical generation record for R2 iris donor only",
+    "donor_sha256": "01d4957917d5fa11612689f14c8d79af2ebde83c0bf37f3688d30fe5eb264a4a"
+  },
+  "autobot_evaluator": {
+    "status": "PASS",
+    "source": "Verdict relayed by orchestrator for this exact R4 candidate"
+  },
+  "autobot_final_control": {
+    "status": "PASS",
+    "source": "Verdict relayed by orchestrator for this exact R4 candidate"
+  },
+  "independent_video_receipt": "PENDING",
+  "publication": "Production package; see canonical register for binary readback"
+}
