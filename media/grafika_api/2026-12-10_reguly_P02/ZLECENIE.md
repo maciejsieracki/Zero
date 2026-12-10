@@ -24,3 +24,7 @@ DEPLOY/PUSH: NIE WYKONANO
 - Próg ust K-17 według B-112: wycinek ust ma co najmniej ok. 40 px wysokości w 1920×1080. Klatka z mową poniżej progu dostaje BLOCK. Przy klatce bez mowy sprawdza się tylko, czy usta są zamknięte i nieruchome.
 - K4: „ok. 0,5 m” oznacza odstęp między środkami siedzisk. To tylko wskazówka weryfikacji, brief i karty zostają bez zmian.
 Ponowna ocena UJ8-14 według tego odczytu idzie w temacie GRAF-API-002 (runda 2 węzła b), nie tutaj.
+
+## KOREKTA 2 (po FC rundy 3): skutek braku elementu paczki
+Ślad korekty błędu zlecającego. W uzupełnieniu 1 i w poleceniach do Operatora (r1, r3) zlecający wpisał „brak elementu paczki = BLOCK dowodu” i przypisał to decyzji f1a8ded. W f1a8ded tego skutku nie ma. Przeczą mu też FC_P02 (NOWY-3) oraz decyzja orkiestratora 17309b6 pkt 4, według których brak pliku natywnego lub masek to WAIT procesowy.
+Decyzja techniczna sesji graficznej, zgodna z 17309b6: **brak któregokolwiek elementu paczki (plik natywny, maski/łaty, prompt i negatyw, parametry, SHA-256) = WAIT procesowy (ECHO-215) do czasu uzupełnienia paczki, nie BLOCK.** Przy skali od ×1 do ×1,5 brak zapisanej skali lub pliku natywnego również daje WAIT procesowy. Skala > ×1,5 bez przewidzenia w karcie zostaje BLOCK (581464d).
