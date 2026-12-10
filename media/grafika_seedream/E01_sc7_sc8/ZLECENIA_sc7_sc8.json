@@ -122,7 +122,7 @@
    "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
    "sha_w_odbiorze": null,
    "odbior": [
-    "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+    "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
     "autobot/DECYZJE.md:1643"
    ]
   },
@@ -132,7 +132,7 @@
    "sha_w_odbiorze": null,
    "odbior": [
     "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
-    "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+    "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73",
     "autobot/DECYZJE.md:1643"
    ]
   },
@@ -162,12 +162,12 @@
  "poza_seedream": [
   {
    "klatka": "UJ8-14 START",
-   "powod": "brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 31); odbior przez sesje weryfikacyjna",
+   "powod": "brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 33); odbior przez sesje weryfikacyjna",
    "zrodlo": "autobot/DECYZJE.md:1646"
   },
   {
    "klatka": "UJ8-20 START",
-   "powod": "brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 104-105); odbior przez sesje weryfikacyjna",
+   "powod": "brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 108-110); odbior przez sesje weryfikacyjna",
    "zrodlo": "autobot/DECYZJE.md:1646"
   },
   {
@@ -211,7 +211,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -240,7 +240,7 @@
     {
      "tekst_zrodla": "Do poprawki: na lewej krawędzi ramy tablicy (kolumna x=75, odcinki y 241–431, 548–722, 855–954) została jasna szarokremowa linia. Pełna regeneracja klatki według paczki 01 §3.1(c): przy widocznym szwie edycję odrzuca się i całą klatkę generuje od nowa. Druga maska na tym samym śladzie jest niedozwolona (B-234).",
      "tekst_en": "Regenerate the whole frame: no light grey-cream line on the left edge of the blackboard frame (column x=75, y 241-431, 548-722, 855-954).",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:99"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:104"
     }
    ],
    "negatyw": [
@@ -286,7 +286,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -315,12 +315,12 @@
     {
      "tekst_zrodla": "Vera po LEWEJ kadru w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni (dziś ok. 1,0–1,1 m), naprzeciw przerwy między dwoma środkowymi prostokątami, tak żeby ręką z kredą dosięgła tablicy. Krzesła zostają za nią.",
      "tekst_en": "Vera on the LEFT of the frame within arm's reach of the blackboard: about 0.5 m from its surface (now 1.0-1.1 m), opposite the gap between the two middle rectangles, so that her hand with the chalk reaches the board. The chairs stay behind her.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:54"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:57"
     },
     {
      "tekst_zrodla": "Geografia kamery K1: kamera stoi w narożniku przy oknie, na PRAWYM końcu tablicy, i patrzy UKOŚNIE w głąb sali (dwa punkty zbiegu). Długi blat z szufladami biegnie wzdłuż dalszej ściany, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drewniane drzwi, zamknięte, są w ścianie po LEWEJ kadru, naprzeciw tablicy, bliżej kamery niż środek tej ściany; klamka po prawej, zawiasy po lewej. Dziś drzwi i blat są zamienione ścianami.",
      "tekst_en": "Camera K1 geography: the camera stands in the corner by the window at the RIGHT end of the blackboard and looks DIAGONALLY into the room (two vanishing points). The long worktop with drawers runs along the far wall, which meets the blackboard wall in the far corner. The only wooden door, closed, is in the wall on the LEFT of the frame, opposite the blackboard, closer to the camera than the middle of that wall; handle on the right, hinges on the left. Now the door and the worktop are on swapped walls.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:55"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:58"
     }
    ],
    "negatyw": [
@@ -332,7 +332,7 @@
     {
      "tekst_zrodla": "Nie robić: drzwi na ścianie stykającej się z tablicą; blatu naprzeciw tablicy; drugich drzwi.",
      "tekst_en": "a door on the wall that meets the blackboard, a worktop opposite the blackboard, a second door",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:56"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:59"
     }
    ],
    "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Vera on the LEFT of the frame within arm's reach of the blackboard: about 0.5 m from its surface (now 1.0-1.1 m), opposite the gap between the two middle rectangles, so that her hand with the chalk reaches the board. The chairs stay behind her.\n2. Camera K1 geography: the camera stands in the corner by the window at the RIGHT end of the blackboard and looks DIAGONALLY into the room (two vanishing points). The long worktop with drawers runs along the far wall, which meets the blackboard wall in the far corner. The only wooden door, closed, is in the wall on the LEFT of the frame, opposite the blackboard, closer to the camera than the middle of that wall; handle on the right, hinges on the left. Now the door and the worktop are on swapped walls.\nAvoid: visible mask edges, halo or a strip of old background along outlines, a door on the wall that meets the blackboard, a worktop opposite the blackboard, a second door",
@@ -371,7 +371,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -400,7 +400,7 @@
     {
      "tekst_zrodla": "Usunąć drugą białą kredę z półki (x≈1518–1571, y≈785–815), bo Marek trzyma swoją w UJ8-05/06. Drzwi i blat na osobnych ścianach, jak w układzie K1. Schemat na tablicy taki sam jak w UJ8-02",
      "tekst_en": "Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek has his own chalk in UJ8-05/06 (another frame); do not draw chalk in his hand in this frame. Door and worktop on separate walls as in the K1 layout. The diagram on the blackboard the same as in UJ8-02.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:139"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:147"
     }
    ],
    "negatyw": [
@@ -446,7 +446,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -475,12 +475,12 @@
     {
      "tekst_zrodla": "Widoczne ślady maski: jasna obwódka po starym filarze przy lewym barku, pionowe smugi, „duch” starego słupka w lewym oknie, resztki ramy przy prawym barku, ściana w szczelinie kępki włosów. Do wyboru: pełna regeneracja bloku 4 albo nowa maska dokładnie do konturu, bez pasa 4–6 px starego tła.",
      "tekst_en": "Remove the visible edit traces: light outline left by the old pillar near the left shoulder, vertical streaks, the \"ghost\" of the old post in the left window, frame remnants near the right shoulder, wall showing through the gap in the hair tuft.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:81"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:84"
     },
     {
      "tekst_zrodla": "Proporcja filar/okno w KAŻDYM oknie 0,27–0,36, mierzona natywnie przy y=20 (K-004). Dziś prawe okno ma 0,41–0,45.",
      "tekst_en": "Pillar-to-window width ratio in EVERY window 0.27-0.36 (now the right window has 0.41-0.45).",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:82"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:85"
     }
    ],
    "negatyw": [
@@ -526,7 +526,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -555,17 +555,17 @@
     {
      "tekst_zrodla": "Układ sali z kamery K1 jak przy UJ8-02: długi blat z szufladami, lampą i kartkami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drzwi (klamka po prawej, zawiasy po lewej) w ścianie po LEWEJ kadru, równoległej do tablicy, bliżej kamery niż jej środek. Teraz drzwi i blat są zamienione ścianami (B-228).",
      "tekst_en": "Room layout from camera K1 as in UJ8-02: the long worktop with drawers, lamp and sheets on the far wall, which meets the blackboard wall in the far corner. The only door (handle on the right, hinges on the left) in the wall on the LEFT of the frame, parallel to the blackboard, closer to the camera than its middle. Now the door and the worktop are on swapped walls.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:124"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:131"
     },
     {
      "tekst_zrodla": "Dwa puste krzesła ok. 1,5 m przed tablicą, siedzeniami do niej, za postaciami (teraz ok. 3 m).",
      "tekst_en": "Two empty chairs about 1.5 m in front of the blackboard, seats facing it, behind the characters (now about 3 m).",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:125"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:132"
     },
     {
      "tekst_zrodla": "Nie robić: nie kopiować układu z UJ8-02 v2. Nie dołączać żadnej klatki z FAIL/BLOCK jako wzoru. Wejście: v2 (tylko postacie i tablica) + M09.",
      "tekst_en": null,
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133"
     }
    ],
    "negatyw": [
@@ -611,7 +611,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -640,7 +640,7 @@
     {
      "tekst_zrodla": "Krzesło Very tuż obok krzesła Marka (ok. 0,5 m między środkami siedzisk, z wąską szczeliną, f1a8ded), oba ok. 1,5 m od tablicy. Tablica w stanie B: biała strzałka i żółty ✓ (B-239). Vera w płaskich butach, nie w czółenkach",
      "tekst_en": "Vera's chair right next to Marek's chair (about 0.5 m between seat centres, a narrow gap), both about 1.5 m from the blackboard. Blackboard in state B: a white arrow and a yellow check mark. Vera in flat shoes, not pumps.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:140"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:148"
     }
    ],
    "negatyw": [
@@ -686,7 +686,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -715,7 +715,7 @@
     {
      "tekst_zrodla": "Usunąć puste krzesło Marka (x 1185–1490, y 620–1040) razem z cieniem. Marek siedzi poza kadrem (B-010)",
      "tekst_en": "Remove Marek's empty chair (x 1185-1490, y 620-1040) together with its shadow. Marek sits outside the frame.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:141"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:149"
     }
    ],
    "negatyw": [
@@ -761,7 +761,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -790,17 +790,17 @@
     {
      "tekst_zrodla": "Pełna regeneracja dokładnie według paczki 01 §3.3 (d)(e)(f), bez maski i bez łatania wcześniejszego przebiegu. Neutralne, poziome usta Very mają powstać w samej generacji. Dziś pod łatą ust widać resztki starej wargi (x≈587, y≈433 oraz x≈575, y≈438).",
      "tekst_en": "Neutral, horizontal closed mouth of Vera, drawn as part of the image, with no remains of the old lip (x 587, y 433 and x 575, y 438).",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:63"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:66"
     },
     {
      "tekst_zrodla": "Drzwi: futryna od strony zawiasów x≈450, futryna od strony klamki x≈860, klamka x≈800 na wysokości y≈510. Dziś ≈470 / ≈935 / ≈850 przy y≈473, czyli ok. 45 px za bardzo w prawo, a klamka za wysoko. Szerokość skrzydła ≈410 px (±35).",
      "tekst_en": "Door: hinge-side jamb at x 450, handle-side jamb at x 860, handle at x 800 at height y 510 (now 470 / 935 / 850 at y 473, about 45 px too far right and the handle too high). Door leaf width about 410 px.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:64"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:67"
     },
     {
      "tekst_zrodla": "Wszystko, co w v2 jest TRUE, zostaje.",
      "tekst_en": "Everything else stays as in image 1.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:65"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:68"
     }
    ],
    "negatyw": [
@@ -846,7 +846,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -875,7 +875,7 @@
     {
      "tekst_zrodla": "Usunąć puste oparcie krzesła Very przy tablicy (x 225–350, y 930–1080) i domalować ścianę (B-010)",
      "tekst_en": "Remove the empty chair back of Vera's chair near the blackboard (x 225-350, y 930-1080) and paint the wall in.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:142"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:150"
     }
    ],
    "negatyw": [
@@ -921,7 +921,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -950,7 +950,7 @@
     {
      "tekst_zrodla": "Dodać stolik z lampką przed oknami w lewej części kadru (x 0–540, y 480–900), jak w UJ8-14 i M09 (B-022). Rozstaw krzeseł jak w UJ8-14",
      "tekst_en": "Add a small table with a lamp in front of the windows in the left part of the frame (x 0-540, y 480-900), as in M09. Chair spacing as in UJ8-14.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:143"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:151"
     }
    ],
    "negatyw": [
@@ -996,7 +996,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -1025,7 +1025,7 @@
     {
      "tekst_zrodla": "Krzesła ok. 1,5 m od ściany z tablicą (dziś 0,3–0,4 m). Vera w płaskich butach. Usta Marka zmierzyć szerokością (próg ok. 40 px; dziś ≈30 px)",
      "tekst_en": "Chairs about 1.5 m from the blackboard wall (now 0.3-0.4 m). Vera in flat shoes. Marek's mouth about 40 px wide (now about 30 px).",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:144"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:152"
     }
    ],
    "negatyw": [
@@ -1071,7 +1071,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -1100,7 +1100,7 @@
     {
      "tekst_zrodla": "Na wschodniej ścianie dwa okna zamiast trzech (B-228). Tablica w stanie B (✓ i strzałka, bez pseudoznaków). Krzesło Marka obok krzesła Very, krzesła ok. 1,5 m od tablicy",
      "tekst_en": "Two windows on the east wall instead of three. Blackboard in state B (check mark and arrow, no pseudo-letters). Marek's chair next to Vera's chair, chairs about 1.5 m from the blackboard.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:145"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:153"
     }
    ],
    "negatyw": [
@@ -1146,7 +1146,7 @@
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
      "odbior": [
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133",
       "autobot/DECYZJE.md:1643"
      ]
     },
@@ -1175,7 +1175,7 @@
     {
      "tekst_zrodla": "Usunąć brązową, schodkową łatę zasłaniającą biodro i nogę Very (x≈1565–1675, y 500–700) (B-234). Stolik w tym samym miejscu co w UJ8-16. Krzesła ok. 1,5 m od tablicy",
      "tekst_en": "Remove the brown stepped patch covering Vera's hip and leg (x 1565-1675, y 500-700). The small table in the same place as in UJ8-16. Chairs about 1.5 m from the blackboard.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:146"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:154"
     }
    ],
    "negatyw": [
@@ -1264,7 +1264,7 @@
     {
      "tekst_zrodla": "Do poprawki: Marek ma siedzieć na TYLNYM krześle przed kredensem, jak w UJ8-20 v2 i UJ8-23 v2 (karta P2 §3; B-240). Krzesło od strony przejścia puste. Ściana lodówka–przejście w proporcji jak w UJ8-23 v2 (≈0,8; teraz ≈1,5, bo ściana jest rozciągnięta). Krzesełko dziecięce na PRAWO od makaty, jak w UJ8-20/-23 (K-36). Zalecenie: usta Marka ≥ ok. 40 px szerokości (w klipie z mową).",
      "tekst_en": "Marek sits on the BACK chair in front of the sideboard. The chair on the passage side is empty. The fridge-to-passage wall in proportion about 0.8 (now about 1.5, the wall is stretched). The child's high chair to the RIGHT of the wall hanging. Recommendation (for the clip with speech): Marek's mouth at least about 40 px wide.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:109"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:114"
     }
    ],
    "negatyw": [
@@ -1353,7 +1353,7 @@
     {
      "tekst_zrodla": "Do poprawki: Marek patrzy na kartki, które leżą z boku, w prawej części kadru na wysokości piersi. Teraz patrzy na wprost w dół, na blat (V-20/V-51, regresja względem P01). Przy okazji wyczyścić tabliczkę na lodówce (x≈422–447, y≈263–270) z kresek podobnych do znaków (uwaga B-187).",
      "tekst_en": "Marek looks at the sheets lying to the side, in the right part of the frame at chest height (now he looks straight down at the tabletop). Clean the small plate on the fridge (x 422-447, y 263-270) of sign-like marks.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:114"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:119"
     }
    ],
    "negatyw": [
@@ -1658,17 +1658,17 @@
     {
      "tekst_zrodla": "Aga jako young child dokładnie jak na wzorcu B: WIĘKSZA głowa względem ciała, cała postać ok. 4 głowy wzrostu (dziś ≈5,2, po korekcie pozy 4,8–5,0), dół swetra ok. 2,4 wysokości głowy pod czubkiem głowy. Ta sama twarz, włosy, ubranie i poza, wzrok w górę na Verę.",
      "tekst_en": "Aga as a young child exactly like reference B: a BIGGER head relative to the body, whole figure about 4 heads tall (now about 5.2, after pose correction 4.8-5.0), the bottom of the sweater about 2.4 head-heights below the top of the head. Same face, hair, clothes and pose, looking up at Vera.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:89"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:93"
     },
     {
      "tekst_zrodla": "Na okrągłym stole talerz na podkładce z widelcem, jak w M10 i UJ8-24 START v2, obok trzech kartek i kubka z ołówkami (decyzja orkiestratora Q1 = TAK; brief bloku 26 jest właśnie poprawiany w PORZADKI-sc7-sc8-03).",
      "tekst_en": "On the round table a plate on a placemat with a fork, next to three sheets and a mug with pencils.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:90"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:94"
     },
     {
      "tekst_zrodla": "Pod oprawą stołu (prawa strona kadru, x≈1313–1440, y≈812–822): bez śladu usuniętego krzesła. Podłoga i cień ciągłe, bez szarych drobin, bez schodkowej krawędzi, bez jasnego pasa przy prawej nodze stołu. Maska z marginesem (K-43).",
      "tekst_en": "Under the table frame (right side of the frame, x 1313-1440, y 812-822): no trace of a removed chair. Floor and shadow continuous, no grey specks, no stepped edge, no light strip at the right table leg.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:91"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:95"
     }
    ],
    "negatyw": [
@@ -1680,7 +1680,7 @@
     {
      "tekst_zrodla": "Nie robić: zmieniać kamery ani Very; dodawać kokardy, spinki, tekstu.",
      "tekst_en": "a changed camera, a changed Vera, bows, hair clips, text",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:92"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:96"
     },
     {
      "tekst_zrodla": "Mała Aga: „young child”, nigdy liczba lat. Bez kokard i spinek. Proporcje jak na wzorcu B (`AGA_P2_mala_sylwetka.png`, ok. 4 głowy wzrostu).",
@@ -1859,7 +1859,7 @@
      "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
      "odbior": [
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73",
       "autobot/DECYZJE.md:1643"
      ]
     }
@@ -1870,17 +1870,17 @@
     {
      "tekst_zrodla": "Czarny długopis przenieść z LEWEJ ręki Marty do PRAWEJ (karta UJ9-01, blok 30, V-22). Prawe przedramię wychodzi zza tułowia, długopis nad kartką. Lewa ręka na krawędzi biurka albo na klawiaturze. Maska obejmuje całe ramię aż do barku.",
      "tekst_en": "Move the black pen from Marta's LEFT hand to her RIGHT hand. Her right forearm comes out from behind the torso, the pen above the sheet. Left hand on the desk edge or on the keyboard.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:72"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:75"
     },
     {
      "tekst_zrodla": "Blat x≈1095–1140, y≈720–745: usunąć przewód kończący się w powietrzu i ciemną smugę po usuniętym telefonie. Blat czysty; kabel schowany za podstawą monitora albo żadnego. Maska obejmuje cały ślad z cieniem.",
      "tekst_en": "Desk x 1095-1140, y 720-745: remove the cable ending in mid-air and the dark smudge left by the removed phone. Clean desk; cable hidden behind the monitor base, or none.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:76"
     },
     {
      "tekst_zrodla": "Słuchawki, smartfon i mysz Marty (brief w. 138) mają być widoczne albo ich brak wyjaśniony w raporcie.",
      "tekst_en": "Marta's headphones, smartphone and mouse visible.",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:74"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:77"
     }
    ],
    "negatyw": [
@@ -1934,7 +1934,7 @@
      "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
      "odbior": [
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73",
       "autobot/DECYZJE.md:1643"
      ]
     }
@@ -2019,7 +2019,7 @@
      "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
      "odbior": [
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73",
       "autobot/DECYZJE.md:1643"
      ]
     }
@@ -2030,7 +2030,7 @@
     {
      "tekst_zrodla": "Marta z krzesłem na wprost swoich monitorów (środek pary monitorów x≈1140; dziś głowa przy x≈1630). Jej telefon po jej PRAWEJ, jak w UJ9-01. Usunąć kartkę z pustego biurka (x 475–590)",
      "tekst_en": "Marta with her chair straight in front of her own monitors (centre of the monitor pair x 1140; now her head is at x 1630). Her phone on her RIGHT, as in UJ9-01. Remove the sheet of paper from the empty desk (x 475-590).",
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:147"
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:155"
     }
    ],
    "negatyw": [
@@ -2084,7 +2084,7 @@
      "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
      "odbior": [
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73",
       "autobot/DECYZJE.md:1643"
      ]
     }
@@ -2158,7 +2158,7 @@
      "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
      "odbior": [
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73",
       "autobot/DECYZJE.md:1643"
      ]
     }
@@ -2232,7 +2232,7 @@
      "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
      "odbior": [
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73",
       "autobot/DECYZJE.md:1643"
      ]
     }
@@ -2306,7 +2306,7 @@
      "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
      "odbior": [
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73",
       "autobot/DECYZJE.md:1643"
      ]
     }
@@ -2375,7 +2375,7 @@
      "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
      "odbior": [
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73",
       "autobot/DECYZJE.md:1643"
      ]
     }
@@ -2449,7 +2449,7 @@
      "sha256": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
      "odbior": [
       "media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73",
       "autobot/DECYZJE.md:1643"
      ]
     }

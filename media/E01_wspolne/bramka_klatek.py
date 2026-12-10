@@ -40,7 +40,7 @@ ODBIORY = {
                           zrodlo=A + '2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md',
                           status_wpis='Eksport UJ8-10 v2: **CLEAR (FC GRAF-API-014 r3)**',
                           opis='STATUS sek. A w. 25 (wiersz eksportow HD, komorka 3: CLEAR FC GRAF-API-014 r3); '
-                               'FC_r3 w. 5 CLEAR, SHA w FC_r3 w. 9; bilans 78b97fe (STATUS w. 370)'),
+                               'FC_r3 w. 5 CLEAR, SHA w FC_r3 w. 9; bilans 78b97fe (STATUS w. 372)'),
  ('UJ8-20', 'start'): dict(plik=W + 'poprawki_paczka_02/UJ8-20_START_R3/E01_SC07_UJ8-20_start_v3.png', sha='7d3b8421760fc8d9f55ac47fd94fe9f62cbc59d77ff794311f14add132904af8',
                           zrodlo=A + '2026-12-10_odbior_grafik_5/FC_ODBIOR_GRAFIK_5_r1.md', sha256='7d3b8421760fc8d9f55ac47fd94fe9f62cbc59d77ff794311f14add132904af8',
                           opis='STATUS sek. A (UJ8-20 START v3, DT-STATUS-A-WPIS); FC a9c44f8 ODBIOR-GRAFIK-5 r1: PRZYJETA; SHA w FC'),

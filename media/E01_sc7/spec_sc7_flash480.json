@@ -469,7 +469,7 @@
    "START": {
     "status": "PRZYJĘTA",
     "plik": "../grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png",
-    "zrodlo_statusu": "STATUS sek. A w. 25 (wiersz eksportow HD, komorka 3: CLEAR FC GRAF-API-014 r3); FC_r3 w. 5 CLEAR, SHA w FC_r3 w. 9; bilans 78b97fe (STATUS w. 370)",
+    "zrodlo_statusu": "STATUS sek. A w. 25 (wiersz eksportow HD, komorka 3: CLEAR FC GRAF-API-014 r3); FC_r3 w. 5 CLEAR, SHA w FC_r3 w. 9; bilans 78b97fe (STATUS w. 372)",
     "sha_odbioru": "eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474",
     "zrodlo_sha": "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md"
    },
