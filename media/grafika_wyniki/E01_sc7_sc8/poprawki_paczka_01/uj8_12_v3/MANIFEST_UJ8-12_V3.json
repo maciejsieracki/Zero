@@ -1,0 +1,95 @@
+{
+  "shot": "E01_SC07_UJ8-12",
+  "phase": "START",
+  "candidate": "v3/run5",
+  "status": "Wideo verification only",
+  "export_transform": {
+    "native": [
+      1672,
+      941
+    ],
+    "target": [
+      1920,
+      1080
+    ],
+    "tool": "Pillow 13.0.0",
+    "filter": "Lanczos",
+    "crop": null,
+    "scale_x": 1.1483253588516746,
+    "scale_y": 1.1477151965993624
+  },
+  "measurements": {
+    "changed_native": 1453,
+    "outside_allowed": 0,
+    "protected_changed": 0,
+    "cumulative_native_vs_P01": 197530,
+    "hd_resampling_support": 2007
+  },
+  "files": [
+    {
+      "name": "DOWOD_UJ8-12_RUN4_native.png",
+      "sha256": "a5ee49a75437bdd30cd6c8f20e07c2cfd83c1802c76dd079fbe8341d52d5ee94",
+      "bytes": 1624935
+    },
+    {
+      "name": "DOWOD_UJ8-12_v2_native.png",
+      "sha256": "cd27180040320eb10f5c1021c46439cea5138607ca7b5f90a06d0e7e5be7a7b8",
+      "bytes": 1617061
+    },
+    {
+      "name": "E01_SC07_UJ8-12_start_v3.md",
+      "sha256": "8fd71a246a01d4cb7571aa6d22e903e0a7275ae91964a483dbe0ce3ba0919f30",
+      "bytes": 1100
+    },
+    {
+      "name": "E01_SC07_UJ8-12_start_v3.png",
+      "sha256": "539b5e44d685cb54219e4a428ca64bc9df532773c8b1b68d95b5f6f93e5db465",
+      "bytes": 2026576
+    },
+    {
+      "name": "E01_SC07_UJ8-12_start_v3_native.png",
+      "sha256": "0b220c11e925d4ec4b827d58d67d97b7e0b2b7f67dc6c14c1bf9db1dee0faef9",
+      "bytes": 1601090
+    },
+    {
+      "name": "E01_SC07_UJ8-12_start_v3_produkcja.md",
+      "sha256": "d5727858089223f1e01b1517624ff115cb970dd8c8921d6c4dbdddb75e7ce3b6",
+      "bytes": 2077
+    },
+    {
+      "name": "RUN5_MASK_ALLOWED.png",
+      "sha256": "aab3c7191a42d0bea6a6ceb20bee29ddabbe6e4e27f3ed3844e735d826878eaa",
+      "bytes": 1813
+    },
+    {
+      "name": "RUN5_MASK_BASE_EXACT.png",
+      "sha256": "0d66f86ba26640d342601b2859fdba47dbf115a25c2432c7aaf15cdf1ad1c740",
+      "bytes": 7188
+    },
+    {
+      "name": "RUN5_MASK_HD_LANCZOS.png",
+      "sha256": "07ed52ee9595b0cc41eabd7d93070e97fad9c77a60cfb2eff5113da63844fa2c",
+      "bytes": 2839
+    },
+    {
+      "name": "RUN5_MASK_NATIVE_DELTA.png",
+      "sha256": "c6bb050caa4aca0dfc516d54a3a08975bd269be473b2dbd0c2e58759df641a1d",
+      "bytes": 1897
+    },
+    {
+      "name": "RUN5_MASK_PROTECTED_LOCK.png",
+      "sha256": "1e308e81827e5f4c390d81d3031897fd54d71e185738746c1afd3868b1189db7",
+      "bytes": 1809
+    },
+    {
+      "name": "V3_M1_WORKTOP_CABINET.png",
+      "sha256": "0ae0aebf4a49a371fce831c14b66ff25ad0a16608f086157ff51bfa91d1ef306",
+      "bytes": 5645
+    },
+    {
+      "name": "V3_M2_SHADOW_RESIDUAL.png",
+      "sha256": "2ab50aff41916239c0e1e047b6249fc2f398c2efea74ac225ffe428b28ed27b7",
+      "bytes": 1883
+    }
+  ]
+}
