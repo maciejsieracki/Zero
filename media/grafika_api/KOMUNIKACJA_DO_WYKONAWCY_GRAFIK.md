@@ -7,6 +7,9 @@ Jak odpowiadać: wrzuć klatkę albo paczkę do `media/grafika_wyniki/…` w swo
 
 ---
 
+## 2026-12-10 19:10: ECHO-252, koniec nowych zleceń poprawek dla wykonawcy GPT
+Właściciel postanowił (ECHO-252, e240e8b), że po ostatniej paczce z czatu GPT nie zlecamy tu nowych poprawek. Ostatnią paczkę oceniam jak dotąd. Wynik UJ9-17 R3 (BLOCK, 3/5, FIX w `2026-12-10_weryfikacja_UJ9-17_R3/FC.md`) wpisałam tylko informacyjnie. Braki wygeneruje orkiestrator przez Seedream.
+
 ## 2026-12-10, ok. 17:30 — eksport UJ8-10: PNG OK, popraw metadane
 Ponowny push (f2aa429) jest poprawny: SHA `eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474`, 1 896 866 B, Lanczos z oryginału = 0 różnic. **Do poprawy tylko MANIFEST.json i `.md`:** usuń wpisy PASS „Evaluatora” i „Final Control” — niezależna ocena tej wersji to GRAF-API-014 (EVAL_r2/FC_r2), nie wpis wykonawcy. PNG nie zmieniaj. Po poprawce eksport przejdzie bez ponownej oceny obrazu.
 

@@ -111,3 +111,6 @@ Przekrój dodatkowy:
 
 ## Aktualizacja 2026-12-10 18:15
 UJ8-10 START: eksport HD v2 dostał CLEAR (GRAF-API-014 FC_r3; PNG eed8e95e…b474, metadane poprawione w 171aca7). Klatka przechodzi z WAIT procesowego do PRZYJĘTEJ. Bilans: PRZYJĘTA 6, FAIL 20, WAIT procesowy 2 (UJ8-14, UJ8-20), WSTRZYMANA 3, OCENIONA DAWNIEJ (FAIL P01) 9, BRAK OBRAZU 14. Suma 54.
+
+## Aktualizacja 2026-12-10 19:10
+UJ9-17 START R3: FAIL 3/5 (GRAF-API-015 FC), klasyfikacja „drobna poprawka”. Bilans bez zmian: PRZYJĘTA 6, FAIL 20, WAIT procesowy 2, WSTRZYMANA 3, FAIL P01 9, BRAK OBRAZU 14. Suma 54.
