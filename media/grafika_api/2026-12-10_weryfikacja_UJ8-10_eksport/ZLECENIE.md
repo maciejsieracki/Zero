@@ -7,3 +7,6 @@ ALLOWLISTA: tylko ten katalog. RUNDA: 1. DEPLOY/PUSH: NIE WYKONANO
 
 ## RUNDA 2 (heartbeat 17:21): ponowny push eksportu
 Wyzwalacz: commit f2aa429 („przywróć pełny eksport HD UJ8-10 po GRAF-API-014”). GOAL i kryteria bez zmian. Ocena dotyczy bajtów z f2aa429. Evaluator i FC muszą wskazać ten sam SHA-256. Licznik: eksport nie ma licznika przebiegów generacji; to runda 2 oceny.
+
+## RUNDA 3 (heartbeat 18:09): poprawka metadanych
+Wyzwalacz: commit 171aca7 („popraw historię odbioru w metadanych po FC r2”). Zakres: sprawdzić, że PNG ma te same bajty co w f2aa429 (SHA eed8e95e…b474) oraz że MANIFEST i .md nie zawierają już fałszywych wpisów PASS Evaluatora i FC. Jeśli oba warunki są spełnione, eksport dostaje CLEAR.
