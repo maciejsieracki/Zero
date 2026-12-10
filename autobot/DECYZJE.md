@@ -1792,3 +1792,12 @@ Decyzje techniczne (ECHO-245):
 - **Kontekst:** BRAMKA-ROLA-STATUS r1 DECISION_REQUIRED (bb0ae18): STATUS sek. A podaje rolę tylko dla 2 z 6 przyjęć.
 - **Decyzja (wariant 2 z raportu):** rola wpisu ODBIORY musi zgadzać się z rolą zakodowaną w nazwie przyjętego pliku (`_start` / `_koniec`, bez rozróżniania wielkości liter); jeśli wiersz STATUS sek. A podaje rolę jawnie — musi się zgadzać także z nim; brak roli w nazwie pliku = ODMOWA. Nie zmieniamy dokumentu STATUS (zapis zamkniętej sesji graficznej) i nie przyjmujemy reguły „brak roli = START”.
 - **Dlaczego:** źródło jest deterministyczne i już obecne przy każdym przyjęciu; nie wymaga przepisywania cudzego zapisu ani domniemań. Bez wpływu na koszt, dane, dostęp i odwracalność.
+
+## ECHO-263…268 (2026-12-10): odpowiedzi właściciela na Q98–Q103 (formularz w rozmowie z orkiestratorem)
+- **ECHO-263: Q103 = A.** Komplet referencji sc. 7–8 (K1 r2 v1, K2 v2, K4 v3, tablica_B v3, 5 klatek sc. 2) przyjęty jako wzorzec. Różnice (blat tylko pod ścianą W, krzesła ok. 1,5 m przed tablicą, szerokość sali, kredy 1+1) korygowane opisem słownym w każdej klatce wg KP2 w. 166, 222; K2 v2 nie jest wejściem obrazowym klatek z widocznym blatem (FC_REF_GENERACJA). Status TYMCZASOWA → PRZYJĘTA.
+- **ECHO-264: Q101 (DU-1) = A.** Za oknem centrum PSE bez Pałacu Kultury — anonimowe miasto nocą.
+- **ECHO-265: Q98 (S4) = A.** Dyżurna w planie średnim, bez słuchawki w ręku.
+- **ECHO-266: Q102 (UJ9-04) = A.** W UJ9-04 dyżurna oddaje słuchawkę.
+  ODCZYT ORKIESTRATORA: Q98=A dotyczy jej własnego ujęcia (S4), a Q102=A — akcji w UJ9-04; nie traktuję tego jako sprzeczności (w UJ9-04 słuchawka pojawia się tylko w geście oddania). Do sprostowania jednym zdaniem, jeśli intencja była inna.
+- **ECHO-267: Q99 (DYZURNA_30) = A.** Wzorzec z jednego z 7 istniejących wariantów; numer wariantu jeszcze niepodany — pytanie uzupełniające w rozmowie. Do tego czasu klatki z dyżurną stoją.
+- **ECHO-268: Q100 (S5) = A.** Tylna ściana PSE wg przyjętego widok_S, bez nowej generacji.
