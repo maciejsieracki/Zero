@@ -12,14 +12,14 @@
    - Jeden wydruk leży na brzegu stołu od strony przejścia.
    - Krzesło Marka jest odsunięte i puste, a pokrywka leży na blacie (uwaga FC).
    - Negatyw dostał „stirring, spoon in the pot, spoon raised, empty table, missing sheets/plate/mug, printout in hands”.
-   - Ślad „było → jest” jest w cytacie nad tabelą bloku. Blok promptu jest czysty.
-   - Punkt K-012 o formacie 1920×1080 prompt już spełnia. Włącznik to uwaga niebokująca, bez zmian.
+   - Ślad „było → jest” nad tabelą bloku; blok promptu czysty.
+   - Format 1920×1080 już był; włącznik — uwaga niebokująca.
    - Status bez zmian: WSTRZYMANY do przyjęcia UJ8-24 START v2.
-2. **N2, rejestr uwag K-011 i K-012.** Było: „edycja lokalna … POPRAWKI §4.1/§4.2”. Jest: nowa generacja według bloku briefu 24 (gotowe, wzorce A, C, D) i bloku 28 (WSTRZYMANE do przyjęcia UJ8-24 START v2). Odrzuconych klatek z paczki 01 nie dołączamy. Zmieniłem też sformułowania „tylko twarz” / „jedna edycja … reszta bez zmian”, które zakładały edycję. Każda zmiana ma ślad.
+2. **N2, rejestr uwag K-011 i K-012.** Było: „edycja lokalna … POPRAWKI §4.1/§4.2”. Jest: nowa generacja według bloku briefu 24 (gotowe, wzorce A, C, D) i bloku 28 (WSTRZYMANE do przyjęcia UJ8-24 START v2). Odrzuconych klatek z paczki 01 nie dołączamy. Poprawiłem też „tylko twarz” / „jedna edycja”, ze śladem.
 3. **N4.** GOAL w tym raporcie jest skopiowany dosłownie ze zlecenia.
 
 **TESTY:**
-- S-MACIERZ: `macierz_zaleznosci.py check` daje DIFF RAZEM = 0. Nie zmieniły się nagłówki ani pola „Dołącz”, więc `gen` nie był potrzebny.
+- S-MACIERZ: `macierz_zaleznosci.py check` daje DIFF RAZEM = 0. (`gen` zbędny: nagłówki i „Dołącz” bez zmian).
 - S-ZESTAW: `skan_zestawu.py` daje polecenie (błąd) = 0.
 - S-WIEK: powtórzyłem szeroki skan z r1 na 5 plikach. Dodatkowo sprawdziłem nowy tekst bloku 28 i rejestru. Liczby lat dziecka w promptach i poleceniach: 0.
 - ZIP: nie przebudowany. Lista `.jpg` i pola „Dołącz” są bez zmian.
