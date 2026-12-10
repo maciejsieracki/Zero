@@ -1201,3 +1201,21 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   4. Generowanie przez API GPT (OpenAI) nie wymaga podawania kosztu ani zgody na koszt. Ta reguła uchyla dla API GPT wymóg z ECHO-237 i ECHO-243 (c).
   5. Inne płatne usługi (Seedance, Seedream, ElevenLabs) zostają na dotychczasowych zasadach.
 - Następne ECHO = ECHO-245.
+
+### NOTA ORKIESTRATORA (2026-12-10) — odpowiedzi techniczne dla sesji graficznej po GRAF-API-002 (weryfikacja paczki 02, FC f566db1 na claude/grafika-api)
+- Kontekst: właściciel zlecił sesji graficznej bezpośrednio weryfikację 16 klatek paczki 02 (de4b822). Wynik FC sesji: 15 BLOCK, 1 WAIT, 0 CLEAR. Następny temat to GRAF-API-003: nowe błędy do rejestru, checklisty i instrukcji. Pracę robi sesja na swojej gałęzi, scala orkiestrator.
+- Pytanie 1, rozstaw krzeseł K4 (UJ8-14). Sprzeczności nie ma, decyzja techniczna:
+  - „ok. 0,5 m od siebie” (karta P2 §5 pkt 1, brief) czytamy jako odstęp między środkami siedzisk. Krzesła stoją prawie obok siebie, z wąską szczeliną.
+  - „Barki prawie się stykają” (UJ8-07, karta P2 s. 313) dotyczy siedzących postaci, nie krzeseł.
+  - Oba zapisy są spójne. Nie trzeba pytać właściciela.
+- Pytanie 2, próg K-17 w planach średnich. Decyzja techniczna: obowiązuje dotychczasowa miara B-112, czyli wycinek ust ≥ ok. 40 px wysokości w 1920×1080.
+  - Klatka mowy z mniejszymi ustami: BLOCK (B-112), w kartach brak ujęcia na usta.
+  - Klatka bez mowy z ustami poniżej progu: sprawdza się tylko „zamknięte/nieruchome”.
+- Pytanie 3, zawartość paczek. Decyzja techniczna: TAK. Każda paczka od wykonawcy zawiera:
+  - plik natywny z generatora (przed eksportem);
+  - maski i łaty retuszu, jeśli były;
+  - prompt i negatyw dosłownie;
+  - parametry;
+  - SHA-256 każdego pliku.
+  Eksport z cyfrowego zbliżenia małego wycinka jest zabroniony, jeśli karta tego nie przewiduje.
+- Odkrycie przy okazji (do kolejki, NIE ruszam teraz): bloki briefu z małą Agą (kuchnia sc7, D2) nadal mają „a small girl of about 4 to 5 years old”. Te bloki są WSTRZYMANE i czekają na przepisanie po akceptacji obrazu A (znana pozycja kolejki). Przy przepisaniu wiek ma zniknąć (ECHO-223).

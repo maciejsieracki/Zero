@@ -138,3 +138,5 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | Pozostałe: P2 w. 192 kadr szerszy niż baza; reguła dziedziczenia PRZYJĘTY w macierzy; sc10 decyzje; sc9 drobiazgi | w kolejce | — |
 | PORZADKI-sc7-sc8-01 | zamknięty (rundy 2) | FC PRZYJĘTA 09ad2b3; Eval r1 PASS-WITH-NOTES 0a72264, r2 PASS ab829f3; najsłabszy element: KARTY_UJEC_P2 w. 192 (KA „kamera ok. 1,5 m dalej” niż baza) i nagłówek zastąpionego B2 w briefie |
 | GRAF-API-001-mala-Aga-A | ZABLOKOWANY: brak środków na koncie OpenAI (HTTP 429 insufficient_quota), czeka na doładowanie przez właściciela; licznik 0/1 + 0/5 | raport f145f12 (claude/grafika-api) |
+| GRAF-API-002-weryfikacja-P02 (sesja graficzna, zlecone przez właściciela) | zakończony | FC f566db1 (claude/grafika-api): 15 BLOCK, 1 WAIT, 0 CLEAR |
+| GRAF-API-003 nowe błędy do rejestru/checklisty/instrukcji (sesja graficzna) | w toku | — (scala orkiestrator) |
