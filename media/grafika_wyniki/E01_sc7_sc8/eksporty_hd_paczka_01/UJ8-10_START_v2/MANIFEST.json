@@ -7,7 +7,12 @@
   "output_file": "E01_SC07_UJ8-10_start_1920x1080.png",
   "output_sha256": "eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474",
   "transform": "Pillow 13.0.0 LANCZOS, full frame 1671x941 to 1920x1080, single resize, no crop",
-  "evaluator": "PASS exact SHA; independently reproduced, zero differing pixels",
-  "final_control": "PASS exact SHA; independent FC checked export integrity/content preservation",
-  "scope": "Export approval only, not full scene approval"
+  "review": {
+    "round": 2,
+    "verdict": "WAIT",
+    "scope": "Export package metadata",
+    "evaluator_report": "https://github.com/maciejsieracki/Zero/blob/1a79a2b8f41b1d4925110fc91c2e02334b48cac2/media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/EVAL_r2.md",
+    "final_control_report": "https://github.com/maciejsieracki/Zero/blob/1a79a2b8f41b1d4925110fc91c2e02334b48cac2/media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r2.md"
+  },
+  "next_step": "Review corrected metadata in GRAF-API-014 round 3"
 }
