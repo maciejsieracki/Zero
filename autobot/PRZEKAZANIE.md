@@ -63,3 +63,5 @@ Następne Q = Q95. Następne ECHO = ECHO-247.
 - Sesja graficzna: GRAF-API-004 od 21:00; ostatni jej commit na gałęzi głównej 80814d6 (poprawka UJ8-12 do ponownej weryfikacji).
 - 80814d6 (UJ8-12 v2) wrzucił właściciel albo jego czat, nie sesja graficzna. Sesja weryfikuje to jako GRAF-API-005 (a1aa6a7). Brak pliku natywnego i masek, więc spodziewany WAIT procesowy.
 - Otwarte pytanie do właściciela: czy jego czat wrzuca poprawki klatek równolegle z sesją graficzną od 21:00? Zasada robocza do odpowiedzi: przed każdą klatką sesja robi pull; jeśli klatka od właściciela już jest, sesja jej nie generuje, tylko ją weryfikuje.
+- GRAF-API-005 (UJ8-12 v2 od właściciela): FAIL, RUN 2/5, plus WAIT procesowy (FC 47bd9e0 na claude/grafika-api). Powody: ślady łaty (B-234, B-190), 3 891 px zmienionych poza obszarem poprawki, brak pliku natywnego, masek, promptu i parametrów. Decyzja techniczna: bez nowszej wersji od właściciela do 21:00 klatkę przejmuje sesja graficzna i kontynuuje licznik od 2/5.
+- GRAF-sc7-D2-BRIEF r1: Operator skończył (23e2356, cca429f), Evaluator w toku.
