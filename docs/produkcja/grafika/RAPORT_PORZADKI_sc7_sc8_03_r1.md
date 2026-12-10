@@ -6,11 +6,11 @@
 **GOAL:** prompt bloku 26 briefu sc7–8 (UJ8-27 START i KONIEC) opisuje stan stołu zgodny z ciągłością M10, bloku 24/UJ8-24 START v2 i bloku 28, w tym talerz na podkładce ze sztućcami, chyba że karta P2 lub kadr wprost wyklucza stół z kadru.
 
 **USTALENIA (przed zmianą):**
-- Stół jest w kadrze. Karta P2 UJ8-27 podaje: KA, plan średni-ogólny na środek kuchni i przejście. W klatce końcowej wydruk leży na brzegu stołu obok przejścia. Klatka `uj8_27_r8/E01_SC07_UJ8-27_start_r8.png` (obejrzana przez Read) pokazuje stół w całości z prawej strony. Na stole są 3 kartki i kubek, talerza i podkładki brak.
+- Stół jest w kadrze: karta P2 UJ8-27 — KA, plan średni-ogólny, w końcu wydruk na brzegu stołu. Klatka `uj8_27_r8/..._start_r8.png` (Read) pokazuje cały stół z prawej: 3 kartki i kubek, bez talerza i podkładki.
 - Kanoniczny stan stołu to 3 puste luźne kartki, talerz na podkładce i kubek ze sztućcami. Źródła: karta P2 sek. 3 (kartki „na stole” UJ8-23…29, wydruk od UJ8-27), K-010/K-012, `POPRAWKI_PACZKA_01` §3.8 oraz blok 28.
-- `M10_mirrored.png` nie ma w repo, bo powstaje lokalnie (§0.6). Obejrzałem oryginał M10 (Read), który różni się od niego tylko odbiciem. Na okrągłym stole jest talerz na plecionej podkładce z widelcem i kubek ze sztućcami.
+- `M10_mirrored.png` powstaje lokalnie (§0.6), w repo go nie ma. Oryginał M10 (Read, różni się tylko odbiciem): talerz na plecionej podkładce z widelcem i kubek ze sztućcami.
 - `E01_SC07_UJ8-24_start_v2.png` nie ma w repo, więc stan stołu wziąłem z jego instrukcji (§3.8) i z K-012.
-- Między źródłami nie ma sprzeczności, DECISION_REQUIRED nie było potrzebne. „Z widelcem” (Q1) i „ze sztućcami” (GOAL) to ten sam talerz z M10. Brzmienie wziąłem z bloku 28, żeby oba bloki były spójne.
+- Źródła są zgodne, bez DECISION_REQUIRED. „Z widelcem” (Q1) i „ze sztućcami” (GOAL) to ten sam talerz z M10. Brzmienie z bloku 28 dla spójności.
 
 **ZMIANY (tylko blok 26):**
 1. START: zdanie o krześle i kartkach opisuje teraz cały stan stołu: 3 kartki, talerz na podkładce i kubek ze sztućcami, jak w M10_mirrored.
