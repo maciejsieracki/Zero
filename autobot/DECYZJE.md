@@ -1560,7 +1560,7 @@ N4 zostaje bez zmian.
 - **Pytanie Q95:** czym robimy klatki dalej. Liczby: 6 z 54 przyjętych po całym dniu; 20 FAIL, głównie geometria pokoju K1 (ściany, krzesła, tablica, okna), proporcje postaci i ślady masek.
 - **Odpowiedź właściciela (dosłownie):** „Poczekamy aż wyślę ostatnią paczkę i kazę mu, że więcej nic mu nie robić. Ocenisz, co jest do wykorzystania. Te, co są do wykorzystania, użyjemy, a wszystkie brakujące zlecimy przez Biden's.”
 - **ODCZYT ORKIESTRATORA** (do sprostowania jednym zdaniem, jeśli intencja była inna):
-  1. „Biden's” to błąd dyktowania nazwy Seedream, modelu obrazowego przez nasze konto BytePlus.
+  1. „Biden's” to „ByteDance” (sprostowanie właściciela: „bidance”), czyli model obrazowy Seedream 5.5 firmy ByteDance przez nasze konto BytePlus.
   2. Właściciel wysyła czatowi GPT ostatnią paczkę i potem go zatrzymuje.
   3. Po tej paczce sesja weryfikacyjna ocenia wszystkie klatki (STATUS/FC). Przyjęte zostają.
   4. Brakujące i odrzucone klatki generuję przez Seedream 5.5 (Q95 = A).
