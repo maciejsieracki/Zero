@@ -129,33 +129,33 @@ Download each image when a block's „Dołącz” field names it. You may also d
 | 43 | UJ9-15 | — | — | gotowy |
 | 45 | UJ9-17 | 43 | 43 | gotowy |
 
-5. **Table B — not from this file.** (00) The row B2 („ZASTĄPIONY przez M10_mirrored”): never make it; the kitchen base is `M10_mirrored.png` of item 3. (0) The 4 rows with status „PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2” (blocks 9, 21, 25, 29) are ACCEPTED frames and continuity patterns: never generate, edit or retouch them; the only task is the export of item 4 a, to the `_1920x1080` file named in the row. (1) The 10 rows with status „W PACZCE POPRAWEK 01 — sekcja 3.x” (blocks 1, 4, 10, 11, 19, 22 start, 22 koniec, 23 start, 31, 44) are made now, WYŁĄCZNIE according to fix package 01, the section 3.x named in the row (item 4 b). The script that writes this table puts „WSTRZYMANY — czeka na:” in front of every table B status; for the rows of (00), (0) and (1) it only means „not from this file”. (2) You do NOT make any row of table B from this instruction or from its brief block: the rows of (0) are only exported and the rows of (1) come only from package 01; every other row (block 18, which needs the accepted `E01_SC07_UJ8-01_start_v3.png`, and the small-Aga rows) waits until the owner sends a new instruction. [D6B r2: było „**Skip** blocks marked **WSTRZYMANE** (small Aga, decision D2). In block 23 make only the start frame; its end frame is held.” → jest: table B, generated from the brief headers, BG-04/BG-05. INSTRUKCJA-sc8-SPOJNOSC r2: było one item that said both „Do NOT make these frames” and „make them ONLY from package 01” → jest: two separate sentences (1) and (2).]
+5. **Table B — not from this file.** (00) The row B2 („ZASTĄPIONY przez M10_mirrored”): never make it; the kitchen base is `M10_mirrored.png` of item 3. (0) The 4 rows with status „PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2” (blocks 9, 21, 25, 29) are ACCEPTED frames and continuity patterns: never generate, edit or retouch them; the only task is the export of item 4 a, to the `_1920x1080` file named in the row. (1) The 10 rows with status „W PACZCE POPRAWEK 01 — sekcja 3.x” (blocks 1, 4, 10, 11, 19, 22 start, 22 koniec, 23 start, 31, 44) are made now, WYŁĄCZNIE according to fix package 01, the section 3.x named in the row (item 4 b). The script that writes this table puts „WSTRZYMANY — czeka na:” only in front of a status that is a hold (block 18, the small-Aga rows of item (2), the end frame of block 23); the rows of (00), (0) and (1) carry their own status without that label (ZASTĄPIONY, PRZYJĘTY, W PACZCE POPRAWEK 01) and are simply „not from this file”. [PORZADKI-sc7-sc8-01: było „puts „WSTRZYMANY — czeka na:” in front of every table B status; for the rows of (00), (0) and (1) it only means „not from this file”” → jest: the label only for holds.] (2) You do NOT make any row of table B from this instruction or from its brief block: the rows of (0) are only exported and the rows of (1) come only from package 01; every other row (block 18, which needs the accepted `E01_SC07_UJ8-01_start_v3.png`, and the small-Aga rows) waits until the owner sends a new instruction. [D6B r2: było „**Skip** blocks marked **WSTRZYMANE** (small Aga, decision D2). In block 23 make only the start frame; its end frame is held.” → jest: table B, generated from the brief headers, BG-04/BG-05. INSTRUKCJA-sc8-SPOJNOSC r2: było one item that said both „Do NOT make these frames” and „make them ONLY from package 01” → jest: two separate sentences (1) and (2).]
 
 <!-- MACIERZ-WSTRZYMANE -->
 | Blok | Ujęcie | Dołącza wynik bloku | Dziedziczy decyzje z | Status |
 |---|---|---|---|---|
-| B2 | baza kuchnia (sc. 7) | — | — | WSTRZYMANY — czeka na: ZASTĄPIONY przez M10_mirrored — `M10_mirrored.png` wg paczki poprawek 01 §0.6; nie generować |
-| 1 | UJ8-01 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.1, prompt tylko tam |
-| 4 | UJ8-04 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.2, prompt tylko tam |
-| 9 | UJ8-10 | B1 | B1 | WSTRZYMANY — czeka na: PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-10_start_1920x1080.png` |
-| 10 | UJ8-11 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.3, prompt tylko tam |
-| 11 | UJ8-12 | B1 | B1 | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.4, prompt tylko tam |
+| B2 | baza kuchnia (sc. 7) | — | — | ZASTĄPIONY przez M10_mirrored — `M10_mirrored.png` wg paczki poprawek 01 §0.6; nie generować |
+| 1 | UJ8-01 | B1 | B1 | W PACZCE POPRAWEK 01 — sekcja 3.1, prompt tylko tam |
+| 4 | UJ8-04 | B1 | B1 | W PACZCE POPRAWEK 01 — sekcja 3.2, prompt tylko tam |
+| 9 | UJ8-10 | B1 | B1 | PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-10_start_1920x1080.png` |
+| 10 | UJ8-11 | B1 | B1 | W PACZCE POPRAWEK 01 — sekcja 3.3, prompt tylko tam |
+| 11 | UJ8-12 | B1 | B1 | W PACZCE POPRAWEK 01 — sekcja 3.4, prompt tylko tam |
 | 18 | UJ8-19 | B1, 1 | B1, 1 | WSTRZYMANY — czeka na: przyjęcie `E01_SC07_UJ8-01_start_v3.png` z paczki poprawek 01, sekcja 3.1 |
-| 19 | UJ8-20 | — | — | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.5, prompt tylko tam |
-| 21 | UJ8-22 | — | — | WSTRZYMANY — czeka na: PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-22_start_1920x1080.png` |
-| 22 start | UJ8-23 | — | — | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
-| 22 koniec | UJ8-23 | 22 start | 22 start | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
-| 23 start | UJ8-24 | — | — | WSTRZYMANY — czeka na: start — W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam; koniec — czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 23 koniec | UJ8-24 | 23 start | 23 start | WSTRZYMANY — czeka na: start — W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam; koniec — czeka na zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 19 | UJ8-20 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.5, prompt tylko tam |
+| 21 | UJ8-22 | — | — | PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-22_start_1920x1080.png` |
+| 22 start | UJ8-23 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
+| 22 koniec | UJ8-23 | 22 start | 22 start | W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
+| 23 start | UJ8-24 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam |
+| 23 koniec | UJ8-24 | 23 start | 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 24 | UJ8-25 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 25 | UJ8-26 | — | — | WSTRZYMANY — czeka na: PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-26_start_1920x1080.png` |
+| 25 | UJ8-26 | — | — | PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-26_start_1920x1080.png` |
 | 26 start | UJ8-27 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 26 koniec | UJ8-27 | 26 start | 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 27 | UJ8-28 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
 | 28 | UJ8-29 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 29 | UJ8-30 | — | — | WSTRZYMANY — czeka na: PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-30_start_1920x1080.png` |
-| 31 | UJ9-02 | — | — | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.9, prompt tylko tam |
-| 44 | UJ9-16 | — | — | WSTRZYMANY — czeka na: W PACZCE POPRAWEK 01 — sekcja 3.10, prompt tylko tam |
+| 29 | UJ8-30 | — | — | PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-30_start_1920x1080.png` |
+| 31 | UJ9-02 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.9, prompt tylko tam |
+| 44 | UJ9-16 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.10, prompt tylko tam |
 
 6. Scene 8 blocks 30–45: **D6 is decided (ECHO-224 = Q39 B)**. Their frames are made by the rule of item 4: only the rows of table A, in the order of table A (no separate order here); blocks 31 and 44 come only from fix package 01, sections 3.9 and 3.10 (item 4 b) [INSTRUKCJA-sc8-SPOJNOSC r1: było „make them in order” → jest: by item 4]. Earlier text: „Skip blocks marked ZALEŻNE OD D6 (the wall phone), including B3 and B4 …” — no longer valid. In scene 8 Marta answers the black DESK telephone on the empty desk directly to her LEFT (as in `UJ7-01_start_v5.jpg`); the room stays exactly as in scenes 3 and 6. Use each prompt and negative prompt exactly as written.
 

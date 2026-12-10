@@ -179,7 +179,7 @@ blatu zachodniego ok. 1,5 m; od krzesła Very do drzwi — prosto na południe, 
 w LEWO (na Verę i na tablicę). Żadne ujęcie z postaciami nie jest kręcone od strony sali (od południa) — inaczej strony się
 odwracają.
 
-**Kuchnia (M10), obraz główny `M10_KUCHNIA_VERA_MAREK_glowny` ODBITY W LUSTRZE (`…glowny_lustro`, sek. 5).** W lustrze:
+**Kuchnia (M10), obraz główny `M10_KUCHNIA_VERA_MAREK_glowny` ODBITY W LUSTRZE — jedyna baza kuchni: `M10_mirrored.png` (paczka poprawek 01 §0.6, ECHO-239; B2 ZASTĄPIONY) [PORZADKI-sc7-sc8-01: było „(`…glowny_lustro`, sek. 5)”].** W lustrze:
 lewy pierwszy plan — kuchenka elektryczna (garnek z pokrywką, czajnik), obok blat z szufladami i deskami; w głębi z lewej
 lodówka; na tylnej ścianie od lewej: krzesełko dziecięce (drewniane, zielone siedzisko) PUSTE przy ścianie, potem
 **przejście do korytarzyka — sama futryna, BEZ drzwi**; w głębi korytarzyka drzwi ZAMKNIĘTE przez całą scenę; z prawej
@@ -189,7 +189,7 @@ w SCEN nie podana, LK-07 — zostawiam światło z referencji). **Wolna podłoga
 tylnego krzesła stołu w lewo, za lewym krzesłem, do przejścia (ok. 2 m); droga od przejścia skosem do kuchenki (ok. 3 m), obok
 krzesełka dziecięcego, bez dotykania go.
 
-**Stanowiska kamery w kuchni:** **KA** — plan ogólny jak `glowny_lustro`, ale kamera ok. 1,5 m dalej (kuchenka cała w kadrze,
+**Stanowiska kamery w kuchni:** **KA** — plan ogólny jak `M10_mirrored.png` [PORZADKI-sc7-sc8-01: było „jak `glowny_lustro`”], ale kamera ok. 1,5 m dalej (kuchenka cała w kadrze,
 nikt przy samej kamerze; sek. 5); **KB** — od strony okna/zlewu, ok. 45° w prawo od KA, na stół i przejście (tło: kredens,
 przejście); **KC** — od strony stołu na kuchenkę (tło: lodówka, półka, ściana). **Oś akcji kuchni:** Vera przy kuchence po
 LEWEJ, Marek przy stole i w przejściu po PRAWEJ; Aga wbiega z przejścia w głębi.
@@ -424,7 +424,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **NIGDY:** tekst, ludzie, cienie.
 
 ### UJ8-20 — kuchnia, inny dzień (bez mowy) — 4 s
-- **Kadr:** KA, plan ogólny (`M10…glowny_lustro`, poszerzony — sek. 5), kamera statyczna. Vera LEWA przy kuchence, Marek PRAWY
+- **Kadr:** KA, plan ogólny (baza kuchni `M10_mirrored.png` wg paczki poprawek 01 §0.6, kamera jak KA [PORZADKI-sc7-sc8-01: było „`M10…glowny_lustro`, poszerzony — sek. 5”]), kamera statyczna. Vera LEWA przy kuchence, Marek PRAWY
   na tylnym krześle przy stole (przed kredensem), twarzą do kamery. „EXACTLY TWO people”. Krzesełko dziecięce PUSTE przy ścianie.
 - **Sekunda po sekundzie:** 0–4,0 Vera stoi przy kuchence bokiem, prawą ręką miesza drewnianą łyżką w garnku (pokrywka leży
   na blacie); Marek czyta kilka luźnych kartek trzymanych w LEWEJ ręce, prawa na stole, ok. 2,4 s [ECHO-213 r4: było ok. 2,3 s (r3), ok. 2,5 s (pierwotnie); kartka w stemie efektów 2,38–3,08 s, szczyt 2,52 [PORZADKI-sc7-sc8: było „szelest kartki 2,27–3,21 s, pierwszy szczyt 2,28, 10 % energii 2,29, środek energii 2,75” — 2,28 to łyżka w garnku; jest wg osi `os_v6.json` i FC_KARTY_ECHO213]; ECHO-222] przewraca kartkę; nikt nie

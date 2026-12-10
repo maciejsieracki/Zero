@@ -10,8 +10,11 @@ Wymaga: Python 3 (tylko biblioteka standardowa); pliki w repo:
 
 Co robi: z pól „Dołącz” każdego bloku briefu (nazwa pliku z „Plik wyniku” albo „wynik bloku N”) i z nagłówka
 „Prompt — klatka końcowa (… oraz te same pliki)” buduje macierz: jeden wiersz na klatkę, kolumny Dołącza /
-Dziedziczy (domknięcie) / Status. Status „WSTRZYMANY — czeka na” bierze z nagłówka bloku; blok załączający
-wynik wstrzymanego dostaje „WSTRZYMANY — dziedziczy z”.
+Dziedziczy (domknięcie) / Status. Status bierze z nagłówka bloku; etykietę „WSTRZYMANY — czeka na:” dostaje
+tylko status, który jest wstrzymaniem (tekst w nagłówku zaczyna się od „czeka na”); inne statusy tabeli B
+(ZASTĄPIONY, PRZYJĘTY — tylko eksport, W PACZCE POPRAWEK 01) idą bez tej etykiety [PORZADKI-sc7-sc8-01].
+Nagłówek „start — …; koniec — …” jest dzielony na klatki. Blok załączający wynik bloku ze statusem z nagłówka
+dostaje „WSTRZYMANY — dziedziczy z”.
 Co porównuje (check): (1) tabela w briefie sek. 5.0, (2) tabela w karcie sc. 8 A0.5, (3) tabele „gotowe” +
 „wstrzymane” w instrukcji dla czatu (i czy statusy są we właściwej tabeli), (4) status w nagłówkach bloków
 i wiersze „Zależność” bloków 30-45. Wypisuje brakujące/nadmiarowe wiersze i DIFF RAZEM.
@@ -73,6 +76,12 @@ def frames_of(bid, b):
     return [bid + ' start', bid + ' koniec'] if b['tryb'] else [bid]
 
 
+def status_label(t):
+    """„WSTRZYMANY — czeka na:” tylko dla wstrzymania; ZASTĄPIONY / PRZYJĘTY / W PACZCE POPRAWEK 01 bez etykiety."""
+    m = re.match(r'^czeka na:?\s*', t)
+    return ('WSTRZYMANY — czeka na: ' + t[m.end():]) if m else t
+
+
 def build(blocks):
     file2frame, shot2block = {}, {}
     for bid, b in blocks.items():
@@ -114,6 +123,9 @@ def build(blocks):
             deps[fr[1]] = set(base) | e
         for f in fr:
             own_held[f] = b['held_all']
+        sm = b['tryb'] and b['held_all'] and re.match(r'^start — (.*?); koniec — (.*)$', b['held_all'])
+        if sm:  # nagłówek z osobnym statusem klatki startowej i końcowej
+            own_held[fr[0]], own_held[fr[1]] = sm.group(1), sm.group(2)
         if b['held_end']:
             own_held[fr[1]] = b['held_end']
     clo = {}
@@ -131,7 +143,7 @@ def build(blocks):
     for f in sorted(deps, key=key):
         c = closure(f)
         if own_held[f]:
-            st = 'WSTRZYMANY — czeka na: ' + re.sub(r'^czeka na:?\s*', '', own_held[f])
+            st = status_label(own_held[f])
         else:
             hp = sorted([d for d in c if own_held[d]], key=key)
             st = ('WSTRZYMANY — dziedziczy z: ' + ', '.join(hp)) if hp else 'gotowy'
@@ -195,7 +207,7 @@ def gen():
     s = re.sub(re.escape(marker_a) + r'\n(?:\|.*\n)*', marker_a + '\n' + table(ready) + '\n', s)
     s = re.sub(re.escape(marker_b) + r'\n(?:\|.*\n)*', marker_b + '\n' + table(held) + '\n', s)
     open(INSTR, 'w', encoding='utf-8').write(s)
-    print('gen: %d wierszy (%d gotowe, %d wstrzymane)' % (len(rows), len(ready), len(held)))
+    print('gen: %d wierszy (%d tabela A „gotowe”, %d tabela B)' % (len(rows), len(ready), len(held)))
 
 
 def check():
@@ -244,9 +256,9 @@ def check():
     print('%-44s bloków %3d  rozbieżności %d' % ('4. nagłówki bloków (status + Zależność)', len(blocks), hd))
     total += hd
     print('DIFF RAZEM =', total)
-    print('statusy: gotowy %d, wstrzymany %d (w tym dziedziczony %d)' % (
+    print('statusy: gotowy %d, tabela B %d (w tym WSTRZYMANY %d, dziedziczony %d)' % (
         sum(r[4] == 'gotowy' for r in rows), sum(r[4] != 'gotowy' for r in rows),
-        sum('dziedziczy z' in r[4] for r in rows)))
+        sum(r[4].startswith('WSTRZYMANY') for r in rows), sum('dziedziczy z' in r[4] for r in rows)))
     for r in rows:
         if r[0] in ('1', '18', '37 start', '37 koniec', '42 start', '42 koniec') or r[4] != 'gotowy':
             print('  ', ' | '.join(r))
