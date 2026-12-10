@@ -141,3 +141,4 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | GRAF-API-002-weryfikacja-P02 (sesja graficzna, zlecone przez właściciela) | zakończony | FC f566db1 (claude/grafika-api): 15 BLOCK, 1 WAIT, 0 CLEAR |
 | GRAF-API-003 nowe błędy do rejestru/checklisty/instrukcji (sesja graficzna) | zamknięty, scalony | FC r4 PRZYJĘTA 96614a7 (claude/grafika-api) |
 | PORZADKI-sc7-sc8-02 drzwi laboratorium w karcie P2 | w toku, runda 1 | — |
+| GRAF-sc7-D2-BRIEF brief klatek z małą Agą (D2) | zlecony, start po FC PORZADKI-sc7-sc8-02 | — |

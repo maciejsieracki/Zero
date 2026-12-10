@@ -1,0 +1,15 @@
+# Zlecenie GRAF-sc7-D2-BRIEF — klatki z małą Agą (D2) gotowe do generowania
+
+- Wyzwalacz: ECHO-246 (wzorce małej Agi A–D zatwierdzone przez właściciela, 341bb68).
+- GOAL: bloki briefu sc7 z małą Agą (23 koniec, 24, 26 start/koniec, 27, 28 → UJ8-24 KONIEC, -25, -27, -28, -29) są gotowe do generowania: dołączają zatwierdzone wzorce A–D, opisują dziecko jako „young child” bez liczby lat, bez kokard, a ich status w macierzy przestaje być „WSTRZYMANY — czeka na wzorzec małej Agi”.
+- Zakres:
+  1. Brief sc7–8, bloki 23–28 (D2): w promptach usunąć każdą liczbę lat dziecka (ECHO-223) — „young child” z dziecięcymi proporcjami; wygląd dziecka zgodny z wzorcami A–D i REF_MALA_AGA_sc7.md (bez sprzeczności z obrazami: włosy, oczy, strój z B); „Dołącz”: właściwe wzorce A–D (A twarz zawsze; B przy sylwetce; C przy ujęciu z ukosa; D przy ekspresji „z przejęciem”) + dotychczasowe wejścia (M10_mirrored, Vera, Marek, łańcuch klatek); negatyw bez kokard.
+  2. Nagłówki/statusy bloków D2 i macierz: „czeka na wzorzec małej Agi” znika; jeśli blok zależy od klatki wcześniejszej nieprzyjętej (np. 23 koniec ← 23 start), status dziedziczy tę zależność. Macierz odświeżona skryptem w 4 miejscach (`gen`, potem `check` = DIFF 0).
+  3. Instrukcja dla czatu / paczka 01 §4 (D2 ON HOLD): zaktualizować tylko zdania o wstrzymaniu D2 (ślad było → jest).
+  4. Pełny skan briefu, instrukcji, paczki 01, kart P2 i REF_MALA_AGA pod kątem liczby lat dziecka w promptach i poleceniach (wzorce: „about [0-9]”, „[0-9]+ to [0-9]+ years”, „year-old”, „lat”, „latk”, cyfry przy „girl/child/Aga”) — w promptach i poleceniach 0 trafień; trafienia w śladach historycznych dozwolone.
+- Allowlista: docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md; media/grafika_brief/INSTRUKCJA_DLA_CZATU.md; media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md (tylko §4 i zdania o D2); docs/produkcja/wideo/KARTY_UJEC_P2.md (tylko opis dziecka i D2, jeśli zawiera liczbę lat lub sprzeczność z A–D); docs/produkcja/wideo/KARTY_UJEC_scena6.md A0.5 (tylko przez skrypt macierzy); INDEKS.txt i ZIP tylko przez zbuduj_paczke.py; raport w docs/produkcja/grafika/.
+- Poza allowlistą: obrazy, wzorce A–D, DECYZJE.md, statusy klatek nie-D2, prompty bloków nie-D2.
+- Reguła przeciw samooszukiwaniu: nie sprawdzać wieku jednym wąskim grepem (błąd sc10 FC r3) — szeroki skan + ręczny przegląd trafień; wygląd dziecka porównać z faktycznymi obrazami A–D (Read), nie z opisem w REF; nie zmieniać statusu bloku na „gotowy”, jeśli jego wejście (klatka wcześniejsza) nie jest przyjęte.
+- Kryterium: 0 liczb lat dziecka w promptach/poleceniach; każdy blok D2 dołącza właściwe wzorce A–D; opis dziecka zgodny z obrazami A–D; macierz DIFF 0; skan_zestawu 0 błędów; ZIP (jeśli przebudowany) < 90 MB i różni się tylko zmienionymi plikami. Scenariusze: S-ZESTAW, S-MACIERZ, S-WIEK.
+- Procedura naprawcza: FAIL → ta sama pozycja wraca; rundy do skutku (ECHO-240); powtórzony błąd → zmiana podejścia.
+- Git: commit+push przed raportem (ECHO-241). Nie zostawiać merge w toku; nie domykać cudzego merge.
