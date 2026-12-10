@@ -22,7 +22,7 @@ Wszystkie współrzędne x/y w tym pliku i w blokach FIX plików FC dotyczą **e
 | Klatka | Wersja | Źródło |
 |---|---|---|
 | UJ8-25 START | v2 | `2026-12-10_weryfikacja_D2_eksporty/FC.md`. Przyjęta przez orkiestratora. Mała Aga zgodna z wzorcami A–D |
-| Eksporty HD UJ8-22, UJ8-26, UJ8-30 | ab355d7 | FC GRAF-API-012: CLEAR, manifest kompletny. Eksport UJ8-10 v2: f2aa429 — **PNG poprawny** (SHA eed8e95e…b474, Lanczos 0 różnic, ×1,149). **WAIT procesowy:** MANIFEST i `.md` fałszywie podają PASS Evaluatora/FC — poprawić metadane, PNG bez zmian (GRAF-API-014 FC_r2) |
+| Eksporty HD UJ8-22, UJ8-26, UJ8-30 | ab355d7 | FC GRAF-API-012: CLEAR, manifest kompletny. Eksport UJ8-10 v2: **CLEAR (FC GRAF-API-014 r3)**. PNG z f2aa429/171aca7, SHA eed8e95e…b474, metadane poprawione |
 | UJ9-15 START | v2 (przebieg 2/5) | FC GRAF-API-012: CLEAR. Krawędź tła usunięta, eksport z pełnego kadru ×1,148. Uwaga formalna: skala tylko w `.md`, w manifeście jej brak |
 
 ## B. Obraz dobry, brakuje tylko danych w paczce (WAIT procesowy)
