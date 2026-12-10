@@ -1440,3 +1440,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 6. N1 w wierszu 9 tabel 0.1 i 1: „after #8 is accepted”.
 
 N4 zostaje bez zmian.
+
+### NOTA ORKIESTRATORA (2026-12-10): PORZADKI-sc7-sc8-05, runda 4, przed oceną rundy 3
+- **Licznik rund:** 4. Notę piszę przed rundą wyższą niż 3, zgodnie z ECHO-240.
+- **Przyczyna:** reguła rundy 3 pozwalała zmienić w blokach kodu wyłącznie nazwę pliku. To mój błąd w zakresie. Przez niego EDIT SCOPE w §3.4 (d) nadal wskazuje obszary z przebiegu 2: szafki i miejsce po mikroskopie. Powinien wskazywać 3 obszary FIX z FC GRAF-API-008 §6, czego wymaga FC b438e53.
+- **Zmiana podejścia:** w §3.4 (d) wolno przepisać zdanie EDIT SCOPE w całości, tak by obszary były zgodne z FIX FC 008 §6, możliwie dosłownie. Reszta promptu i negatywu zostaje bez zmian. Pełny poprzedni tekst trafia do śladu pod blokiem kodu.
+- **Pozostałe zmiany rundy 3:** bez zmian. Rundę 3 i 4 oceniam łącznie: Evaluator, potem FC.
