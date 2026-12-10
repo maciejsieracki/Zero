@@ -1,0 +1,27 @@
+{
+  "shot": "E01_SC07_UJ8-27",
+  "block": 26,
+  "phase": "START",
+  "revision": 4,
+  "intended_use": "Wideo verification only",
+  "internal_review": "Evaluator and Final Control passed on exact files",
+  "files": [
+    {
+      "name": "E01_SC07_UJ8-27_start.png",
+      "bytes": 2735782,
+      "sha256": "487e631ac7832ba3ab18d2209bcb501985848f80f05cb67b01b07314f2ad4429"
+    },
+    {
+      "name": "E01_SC07_UJ8-27_start_native.png",
+      "bytes": 2188799,
+      "sha256": "e61125dc27f50d0db8a7200df6e52e7f78322abbf45e56cb4f17a4850980cca0"
+    },
+    {
+      "name": "E01_SC07_UJ8-27_start_maska.png",
+      "bytes": 1976,
+      "sha256": "476212863a349f889f7877302c6948790fcfcbecf934680a13ed4917b0750400"
+    }
+  ],
+  "report": "E01_SC07_UJ8-27_start.md",
+  "provenance": "E01_SC07_UJ8-27_start_produkcja.md"
+}
