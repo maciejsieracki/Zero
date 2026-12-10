@@ -1,5 +1,3 @@
-SZKIC, temat przerwany decyzją właściciela 2026-12-10; nie generować z tego skryptu bez nowego zlecenia.
-
 # Zlecenia Seedream 5.5 — E01 sc7–sc8 (KLATKI-sc7-sc8-SEEDREAM-PRZYG, ECHO-253)
 
 Przygotowanie bez kosztów. Generowanie wymaga zgody właściciela na kwotę (Q96).
