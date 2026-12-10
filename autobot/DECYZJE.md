@@ -1765,3 +1765,20 @@ Decyzje techniczne (ECHO-245):
   - powtórzyć test GPT, potem EVAL i FC.
   Startuje po REF-sc7-sc8-GENERACJA.
 - Bramkę ECHO-259 zdejmuje osobny commit, który wskazuje zatwierdzenie referencji przez właściciela.
+
+### ECHO-261 (2026-12-10): „Rób kolejne klatki, a później zdecyduję”
+- **Właściciel (dosłownie):** „Rób kolejne klatki, a później zdecyduję.”
+- **ODCZYT ORKIESTRATORA** (do sprostowania jednym zdaniem, jeśli intencja była inna):
+  - Praca idzie dalej tam, gdzie nie zależy od Q98–Q102.
+  - Decyzje o wyglądzie (Q98–Q102 i zatwierdzenie nowych referencji) właściciel podejmie później, hurtem.
+  - ECHO-259 (najpierw referencje) zostaje w mocy.
+- **Plan:**
+  1. REF-sc7-sc8-GENERACJA, zakres niezależny od pytań:
+     - P1 Lab K1, P2 Lab K2, P3 Lab K4, P4 tablica w stanie B, po 3 warianty, ≈0,61 USD;
+     - wyciągnięcie 5 klatek z przyjętego wideo sc. 2 (0 USD).
+     - Narzędzie: przyjęte `narzedzia/zero_gen obraz` (INTEG-002).
+     - Każdy wariant ocenia osobny Evaluator, potem FC.
+  2. Wariant wybrany przez AutoBot staje się referencją **TYMCZASOWĄ**. Klatki generowane na nim są oznaczone jako tymczasowe, a właściciel zatwierdza je razem z referencjami. Odrzucenie referencji unieważnia klatki, które na niej powstały.
+  3. Po FC referencji: SEEDREAM-G-REF-PODPIECIE, potem pilot 3 klatek (0,177 USD), Evaluator na każdy obraz, FC, pokazanie właścicielowi.
+  4. Klatki zależne od Q98–Q102 (UJ9-02, -04, -05, P5, P6) czekają.
+- **Koszt:** w ramach ECHO-254 (limit 7 USD, wydane 0,271 USD). Referencje ≈0,61 + pilot 0,177 = ≈0,79 USD.
