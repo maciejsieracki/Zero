@@ -62,3 +62,45 @@ We wszystkich 6 negatywach z Agą dopisano „hair bow, bows, ribbons, hair ribb
 - **N4:** w kolejnych raportach GOAL należy kopiować dosłownie i trzymać się ≤ 400 słów wg `wc -w`.
 - **N5:** ECHO-246 uzasadnia „bez kokard” odwołaniem do ECHO-190, a ECHO-190 dotyczy ukłonu. Operator słusznie to zgłosił. Orkiestrator powinien poprawić odwołanie notą. Dopisanie kokard do negatywów jest i tak spójne z negatywami REF (hair bow).
 - **N6:** ZIP nie zawiera A–D. Przy pracy wyłącznie z ZIP czat nie miałby wzorców. Obecna instrukcja wymaga pobierania z raw URL, więc nie jest to błąd.
+
+## r2
+
+Zakres oceny: commity Operatora f989296 i ca05bc9 wobec noty orkiestratora b392505 (zakres r2: N1, N2, N4). Wszystko sprawdziłem od zera: `git show`, porównanie z rejestrem uwag K-012, z `FC_KLATEK_sc7_sc8_P01_c.md` i z kartą P2 §4, własna analiza różnic promptu. Raport przeczytałem na końcu.
+
+**WERDYKT r2: PASS.**
+
+### 1. N1: blok 28 (UJ8-29)
+Prompt bloku 28 porównałem z pełną listą K-012 i z przyczynami odrzucenia w FC P01-c (sekcja „UJ8-29: ODRZUCONA” i jej „Poprawka”):
+- **F1, łyżka:** jest „standing still, NOT stirring: her RIGHT hand holds exactly ONE wooden spoon lowered along her hip, the spoon out of the pot (the same hand position as … UJ8-30); her left hand empty”. Zgadza się z kartą sek. 3 („opuszczona przy biodrze”), z kartą sek. 4 („Vera nieruchomo”) i z cropem `30_hand` w FC.
+- **B-030 i B-230, stół:** jest „exactly THREE loose blank sheets of paper, a plate on a placemat and a mug with cutlery”, jak w UJ8-24.
+- **Wydruk:** jest „exactly ONE thick printout lies on the edge of the table on the doorway side”.
+- **Pozostałe punkty FC:**
+  - pokrywka leży na blacie (uwaga FC o ujednoliceniu jest spełniona);
+  - krzesło Marka jest odsunięte i puste;
+  - włącznik to uwaga niebokująca;
+  - format V-01 to „target 1920x1080”, eksport następuje przy wyniku.
+- **Negatyw:** dopisano „stirring, spoon in the pot, spoon raised, empty table, missing sheets, missing plate, missing mug, printout in hands”. Usunięto tylko 2 linie: stary prompt i stary negatyw, które zastąpiła treść rozszerzona. Poza tym prompt jest identyczny, co sprawdziłem porównaniem zdań: zmieniła się tylko część SHOT.
+- **Ślad:** ślad r2 jest w cytacie nad tabelą bloku, poza blokiem kodu. Blok kodu jest czysty.
+- **Status:** nagłówek, macierz briefu i tabela B instrukcji mają nadal „WSTRZYMANY — czeka na: przyjęcie `E01_SC07_UJ8-24_start_v2.png`”.
+- **Plan UJ8-29 a UJ8-30:** to nie jest sprzeczność blokująca. Zdanie „UJ8-29 dostosować do tej klatki” stoi w FC w sekcji UJ8-30, obok porównania kotwic i planu tej klatki. Lista poprawek FC dla UJ8-29 („Poprawka (po D2)”) nie zawiera zmiany planu. Karta P2 §4 wprost ustala dla UJ8-29 „KA, plan ogólny (kluczowy kadr OPIS L74)”, a dla UJ8-30 „KC, plan średni”, czyli to są różne kamery z założenia. Prompt jest zgodny z kartą. Zdanie FC czytam jako wymóg ciągłości (łyżka, kotwice, pokrywka), który prompt spełnia. Do sprawdzenia przy ocenie klatki, jak proponuje Operator.
+
+### 2. N2: rejestr uwag
+- Diff `REJESTR_UWAG_WIDEO_DO_KLATEK.md` ma 2 hunki, tylko w K-011 (w. 173–182) i K-012 (w. 185–194). W każdym zmieniły się 2 pola: „Oczekiwany efekt” i „Stan”.
+- Każda zmiana ma ślad „było → jest” z pełnym poprzednim tekstem.
+- Odsyłacze są poprawne: K-011 wskazuje blok 24 (tabela A, wzorce A, C, D), K-012 wskazuje blok 28 (WSTRZYMANY do przyjęcia UJ8-24 START v2). Oba zawierają zakaz dołączania odrzuconej klatki z paczki 01 i stwierdzenie, że §4.1 i §4.2 nie istnieją.
+- Warunek zaliczenia K-012 jest tożsamy z treścią promptu 28.
+
+### 3. N4: raport
+- GOAL w raporcie r2 jest dosłowną kopią GOAL ze zlecenia: sprawdziłem skryptem, że jest podciągiem raportu.
+- Raport ma 387 słów wg `wc -w`, czyli mieści się w limicie 400.
+- Nie ma sekretów ani identyfikatorów modelu asystenta.
+
+### 4. Regresja względem r1
+- Commity Operatora zmieniają tylko brief (blok 28), rejestr (K-011, K-012) i raport r2. Zmiany w DECYZJE.md i REJESTR_TEMATOW.md to commit orkiestratora b392505.
+- Bloki 23 koniec, 24, 26 i 27, ich wzorce, negatywy i statusy są bez zmian.
+- Powtórzony skan wieku objął brief i rejestr. Liczb lat dziecka w promptach i poleceniach jest 0.
+- `macierz_zaleznosci.py check`: DIFF RAZEM = 0. `skan_zestawu.py`: polecenie (błąd) = 0.
+- ZIP: nie trzeba go przebudowywać, bo pola „Dołącz” i lista `.jpg` się nie zmieniły.
+
+### Uwagi pozostające
+N3 (26 koniec bez C) i N6 (A–D przez raw URL) zostają bez zmian, zgodnie z notą b392505. N5 zamknęło sprostowanie w b392505.
