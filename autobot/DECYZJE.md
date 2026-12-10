@@ -1810,3 +1810,7 @@ Decyzje techniczne (ECHO-245):
 - **Właściciel (dosłownie):** „Zdjęcia o dyżurnej są okej.” (po ponownym wysłaniu planszy 7 wariantów, Q99 = A bez numeru)
 - **ODCZYT ORKIESTRATORA:** wszystkie 7 wariantów dyżurnej jest dla właściciela akceptowalnych, więc wybór jednego z nich to już sprawa techniczna. Wariant do klatek wybierze niezależny Evaluator: ten, który najlepiej zgadza się z przyjętymi referencjami i kadrami PSE. Do sprostowania jednym zdaniem, jeśli intencja była inna (np. konkretny numer).
 - **Skutek:** ECHO-267 odblokowane. Klatki z dyżurną są w scenie 8, więc według ECHO-269 idą po scenie 7.
+
+## DT-PILOT-sc7 — skład pilota (2026-12-10, orkiestrator, decyzja techniczna)
+- Pilot SEEDREAM-G-REF-PODPIECIE obejmuje tylko UJ8-16. UJ8-02 wypada, bo jest w toku u grafika (PLAN_KOMPLET_sc7 f10cf94; właściciel: „żeby ich nie powielać”). UJ8-08 nie wchodzi do pilota, idzie Flashem według planu.
+- PLAN-sc7-KOMPLET r1: Operator f10cf94. Następny krok: EVAL.
