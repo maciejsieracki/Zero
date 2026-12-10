@@ -1,0 +1,13 @@
+{
+  "frame": "E01 SC07 UJ8-10 START",
+  "operation": "HD export",
+  "source_commit": "6baafee17b1efc3795d1c0e10e42f97a914525bf",
+  "source_path": "media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-10_start.png",
+  "source_sha256": "09e097d30c334c7af862d877b5a784ded6cb6c1d7628616afa8dcb2840d90c86",
+  "output_file": "E01_SC07_UJ8-10_start_1920x1080.png",
+  "output_sha256": "eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474",
+  "transform": "Pillow 13.0.0 LANCZOS, full frame 1671x941 to 1920x1080, single resize, no crop",
+  "evaluator": "PASS exact SHA; independently reproduced, zero differing pixels",
+  "final_control": "PASS exact SHA; independent FC checked export integrity/content preservation",
+  "scope": "Export approval only, not full scene approval"
+}
