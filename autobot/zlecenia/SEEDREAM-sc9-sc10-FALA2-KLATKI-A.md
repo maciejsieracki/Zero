@@ -13,3 +13,8 @@
 - **Do poprawy (11):** UJ13-02 (EVAL r1), UJ10-04, UJ11-05, UJ11-06, UJ11-09 oraz odrzucone przez Operatora: UJ10-05, UJ10-06, UJ11-03, UJ11-04, UJ11-07, UJ11-10. Poprawki promptów według sekcji „Poprawka promptu” w EVAL_FALA2A_<ID>_r1.md dla pięciu, a dla sześciu według OCENA_FALA2_KLATKI_A_r1.md. Potem UJ10-07 START, jeśli UJ10-06 przejdzie.
 - **Zgoda na koszt (ECHO-254/271):** limit rundy 0,90 USD (wydane 2,853 USD z 7). Jedna próba na klatkę, kolejność jak wyżej; po wyczerpaniu limitu STOP.
 - **Reguły:** jak w rundzie 1 (dry-run, ≤ 650 słów liczone PRZED wywołaniem, negatyw nie skracany, obejrzeć obraz, ocena „kandydat/odrzucony” z uzasadnieniem, nie nadpisywać plików v1, wpis do rejestru wydatków i logu). Nie commituj cudzych plików.
+
+## Wynik FC r1 (9d7098e) i dopisek do rundy 2 (orkiestrator)
+- **ZAAKCEPTOWANE (2):** UJ10-01, UJ10-02. **Z ZASTRZEŻENIEM (5):** UJ13-04, UJ13-12, UJ10-03, UJ11-01, UJ11-08b. **ZWROT (2):** UJ13-11 (kadr tylko prawa szyba i parapet, bez biurka i lampy), UJ11-02 (jedna kartka, Marek za biurkiem w 3/4, tylko lewa dłoń doktorantki). Najsłabszy punkt FC: UJ11-02 i UJ11-08b opierają się na referencjach, które przyjął właściciel zbiorczo (ECHO-273 = A).
+- **Reguła techniczna ciągłości (orkiestrator, ECHO-245):** ekran laptopa w sc. 9 ma chłodną, przygaszoną poświatę (jak w UJ13-02/-04 i M17); UJ13-12 i UJ13-11 do zgodności w montażu lub przy ponowieniu.
+- **Dopisek do rundy 2:** UJ13-11 i UJ11-02 dołączają do rundy 2 po zakończeniu bieżącego Operatora (osobne zlecenie, limit 0,15 USD); nie uruchamiać równolegle z bieżącym przebiegiem, żeby nie ścigać się o rejestr wydatków.
