@@ -224,7 +224,7 @@ moves”.
   czoło (1. osoba) na chodniku tuż na PRAWO od końca poręczy, ok. jeden krok od linii dolnego stopnia (luka), dalej osoby
   co ok. 0,7 m w prawo; ostatnie 2 osoby przy PRAWEJ krawędzi kadru, ogon wychodzi poza kadr. Wszyscy stoją bokiem/tyłem,
   twarzą w LEWO (ku wejściu). Plac przed nimi pusty.
-- **Sekunda po sekundzie:** 0–1,5 wszyscy stoją spokojnie, lekko przestępują z nogi na nogę, 2 osoby (4. i 9.) patrzą w
+- **Sekunda po sekundzie:** 0–1,5 wszyscy stoją spokojnie, lekko przestępują z nogi na nogę, 2 osoby (5. i 10.) patrzą w
   telefon trzymany w prawej ręce; 1,5–2,3 czoło robi JEDEN mały krok w lewo do linii dolnego stopnia, a cały rząd za nim
   przesuwa się o ten sam krok, równo, bez pośpiechu (po wolnym chodniku, nikt nie wchodzi na schody); 2,3–4,0 znowu stoją;
   ktoś poprawia pasek torby; nikt nie mówi widocznie, nikt nie kaszle, nikt nie odwraca się do kamery.
@@ -232,6 +232,7 @@ moves”.
 - **Dźwięk:** przyciszony szmer rozmów bez zrozumiałych słów, daleki ruch uliczny (bez klaksonów, bez syren); kroków
   przy przesunięciu NIE dodajemy; bez buczenia (< 200 Hz); bez muzyki.
 - **Koniec:** czoło kolejki przy dolnym stopniu, z prawej strony poręczy; drzwi zamknięte; wszyscy stoją.
+- **Zadanie montażowe (obowiązkowe):** klatka startowa UJ10-04 v3 przed użyciem: przyciąć prawą krawędź do x≈2510 (14. osoba zaczyna się w x≈2513) i skalować do 2560x1440; numeracja osób 1–13 bez zmian, telefony u osób 5. i 10.
 - **NIGDY:** drzwi się nie otwierają, nikt nie wchodzi ani nie wychodzi z budynku; nikt nie wchodzi na schody ani nie
   przechodzi przez poręcz i słup; nikt nie biegnie, nie przepycha się; brak maseczek na twarzach (Q-07 A), brak karetki,
   aut, napisów; kartki na drzwiach puste; nikt w oliwkowej kurtce.
