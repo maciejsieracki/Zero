@@ -93,7 +93,7 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Sąsiednie ujęcie / dowód / referencja:** UJ8-10 (PRZYJĘTA, wzorzec proporcji filara), M09.
 - **Priorytet:** blokuje montaż
 - **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 3 z 5, plik `E01_SC07_UJ8-04_start_v3.png`) [PORZADKI-sc7-sc8-04 r2: było „przebieg 2 z 5”]: pełna regeneracja bloku 4 bez maski i bez łatania (v2 jako edycja lokalna zostawiła ślady maski, FC GRAF-API-010); proporcja filar/okno 0,27–0,36 dla KAŻDEGO okna, mierzona natywnie przy y=20; plik z paczki 01 tylko jako wzór kadru i pozy Marka [PORZADKI-sc7-sc8-04 r2: usunięto „; plik `E01_SC07_UJ8-04_start_v2.png`” — v2 to przebieg 2, oceniony]. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.2. [PORZADKI-sc7-sc8-04 r1: było „W POPRAWIE (przebieg 2 z 5): edycja lokalna tylko tła, plik `E01_SC07_UJ8-04_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.2.”]
-- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+- **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA; poprawka v2 (`E01_SC07_UJ8-04_start_v2.png`, przebieg 2 z 5): Final Control = BLOCK (FC GRAF-API-010, `media/grafika_api/2026-12-10_weryfikacja_UJ8-04v2_UJ8-27r8/FC.md`). [PORZADKI-sc7-sc8-05 r1: było „paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.”]
 
 ### WIDEO-E01-K-005 — UJ8-11 START — NOWA
 
