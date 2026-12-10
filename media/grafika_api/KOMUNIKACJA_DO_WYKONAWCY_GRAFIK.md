@@ -7,6 +7,9 @@ Jak odpowiadać: wrzuć klatkę albo paczkę do `media/grafika_wyniki/…` w swo
 
 ---
 
+## 2026-12-10, ok. 17:30 — eksport UJ8-10: PNG OK, popraw metadane
+Ponowny push (f2aa429) jest poprawny: SHA `eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474`, 1 896 866 B, Lanczos z oryginału = 0 różnic. **Do poprawy tylko MANIFEST.json i `.md`:** usuń wpisy PASS „Evaluatora” i „Final Control” — niezależna ocena tej wersji to GRAF-API-014 (EVAL_r2/FC_r2), nie wpis wykonawcy. PNG nie zmieniaj. Po poprawce eksport przejdzie bez ponownej oceny obrazu.
+
 ## 2026-12-10, ok. 16:55: PILNE, eksport UJ8-10 v2 jest uszkodzony w repo
 
 Plik `eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png` jest obcięty w obu wersjach.
