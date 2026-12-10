@@ -27,3 +27,11 @@ PROCEDURA PRZY BLOCK: Evaluator wskazuje dokładnie, co jest złe (współrzędn
 
 RUNDA: 1 (weryfikacja; limit rund dla ewentualnych poprawek liczy wykonawca klatek).
 DEPLOY/PUSH: NIE WYKONANO
+
+## UZUPEŁNIENIE 1 (po starcie węzłów, polecenie właściciela 2026-12-10)
+Ślad korekty: pierwotne zlecenie nie wymagało jawnie pełnego pokrycia każdego punktu. Uzupełnienie wysłano do wszystkich 4 węzłów w trakcie pracy:
+- pełen zakres na każdą klatkę: cały §1, GEOGRAFIA MIEJSCA, cały §5a (z ECHO-215 i uzupełnieniem 2026-12-09), „10 najczęstszych błędów E01”, blok briefu + §2.4, karta ujęcia; „n/d” tylko z powodem;
+- dodatkowe źródła: REJESTR_BLEDOW_E01.md, INSTRUKCJA_generowania_i_weryfikacji_klatek.md, INSTRUKCJA_unikanie_bledow_generowania_wideo.md, autobot/SESJA_GRAFICZNA.md;
+- zasady Evaluatora AutoBot i zasady treści karty sesji podane wprost;
+- sekcja „NOWE BŁĘDY” w każdym EVAL: opis, miejsce, przyczyna, reguła generowania (rób / nie rób), reguła weryfikacji. Na tej podstawie powstanie osobny temat aktualizujący rejestr błędów, checklisty i instrukcję (zmiana reguł ≠ allowlista tego tematu).
+- limit pliku EVAL: ~1500 słów.
