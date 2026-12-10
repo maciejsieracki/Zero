@@ -1,0 +1,5 @@
+# ZERO E01 SC07 UJ8-02 START — poprawka P02
+
+Do weryfikacji Wideo; bez zatwierdzenia klipu, END ani ciągłości. Ocena statyczna: plan K1 z wysokości oczu, zachodni blat na lewej, nieprzeszklonej ścianie; zamknięte południowe drzwi na osobnej prostopadłej płaszczyźnie; tablica po prawej. Na blacie lampka i jeden stos papierów. Obie postacie stoją między tablicą a dwoma pustymi krzesłami: Vera bliżej, żółta kreda w opuszczonej prawej dłoni; Marek dalej, z białą kredą w podniesionej prawej ręce. Usta zamknięte. Tablica: schemat A, dwie środkowe małe figury mają pusty odstęp, brak łączącej je krótkiej białej strzałki i żółtego znaku B. Bez luźnej kredy na półce.
+
+Osobny Final Control (statyczny): dokładny natywny RGB8 1672×941 i pełnokadrowy eksport 1920×1080 RGB8, bez kadrowania, pasów i zmian kolorystycznych. Pillow 13.0.0, pojedynczy Lanczos, ×1,1483254 poziomo i ×1,1477152 pionowo. Ponowne odtworzenie i porównanie obrazu: 0 różnych pikseli. Obraz w całości wygenerowany w tym przebiegu, bez retuszu i maski.
