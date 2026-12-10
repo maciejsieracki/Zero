@@ -241,3 +241,39 @@ Wiersze F z poniższych klatek czytać razem z tymi dopiskami; przy sprzecznośc
 - **UJ8-23 KONIEC, UJ8-24, UJ8-29, Korekta FC:** kolejność rozstrzygnięta w PORZADKI-05 r3 pkt 3: START v3 (przyjęty) → KONIEC v2 → UJ8-24 v2. Nie generować przed przyjęciem poprzednika.
 - **Otwarte DO USTALENIA (realne luki):** Pałac Kultury w oknie UJ9-04/-05/-10 (właściciel; brak w DECYZJE); UJ9-10 „drobna (eksport)” wg FC P01-d wobec „nowa klatka” wg POPR01 r4 po ECHO-224; pomiar rozstawu krzeseł w UJ8-15; czy ECHO-254 zdejmuje wstrzymanie UJ8-29.
 - Sekcje C (UJ8-01, -02, -11, -21, UJ9-01) i D nie mają dopisku „→ zastąpiony”, mimo że F je uzupełnia; przy budowie promptu brać F.
+
+### Korekty FC r2 i Tabela ostateczna (GRAF-API-016 r2, Final Control; nic nie usunięto)
+**Korekty r2:** (1) wiersze F zawierają jeszcze starą treść (np. UJ8-02 z UJ8-12 v3 w wejściach, UJ8-21 z UJ8-23 v2 i M10_mirrored, UJ8-27 z M10_mirrored): przy sprzeczności obowiązuje poniższa tabela, potem „Korekta FC:”, na końcu wiersz F. (2) Nagłówek F mówi „Seedream 5.5”: model wybiera orkiestrator wg ECHO-257 i pilota (5.5 tylko dla nowych referencji, Flash dla klatek). (3) UJ8-11 i UJ8-04 podają jako wejścia starsze wersje tej samej klatki z FAIL (R5, P01 UJ8-11, P01 UJ8-04): do Seedream idzie tylko „obraz do poprawy” z kolumny 2, starsze wersje wyłączone (L4/§0.6). (4) UJ8-08, Korekta FC: pozycja Very HD x≈420–690 = nat. ≈366–601. (5) UJ8-23 KONIEC: „START v3 (przyjęty)” — v3 jeszcze nie istnieje na Git. (6) Wiersze „drobna” z maską (UJ8-23 START, -24, -09, -13, -15, -29): 1d48255 pkt 3 wyłącza z Seedream edycje pikselowe, bo Seedream przerysowuje kadr; zapisy „0 px poza maską” nie są wykonalne w Seedream. DO USTALENIA, właściciel decyzji: orkiestrator (technicznie). (7) Właściciele otwartych DO USTALENIA: Pałac Kultury UJ9-04/-05/-10 = właściciel (wygląd/scenariusz); UJ9-10 eksport kontra nowa klatka = orkiestrator; pomiar rozstawu krzeseł UJ8-15 = orkiestrator (pomiar wykonuje sesja weryfikacyjna); zdjęcie wstrzymania UJ8-29 przez ECHO-254 = orkiestrator; UJ8-20 v2 jako kotwica ściany w UJ8-21 (obraz OK, WAIT proc., nieprzyjęta) = orkiestrator.
+
+**Tabela ostateczna** (S = Seedream; „wg F” = obszary HD+nat. jak w wierszu F; wejścia = obraz do poprawy z kol. 2 + wymienione; zawsze bez cudzych FAIL/BLOCK):
+- UJ8-01: S tak, od nowa; wg F.
+- UJ8-02: S tak, od nowa; v2, M09 glowny, widok_S (skrzydło drzwi), BEZ UJ8-12 v3; wg F.
+- UJ8-03: S tak, od nowa; wg F.
+- UJ8-04: S tak, od nowa; v2, M09, DABROWSKI_P2_41, UJ8-10; bez P01; wg F.
+- UJ8-05-06: S tak, od nowa; v2, M09; wg F.
+- UJ8-08: S tak, od nowa; Vera HD 420–690 / nat. ≈366–601; wg F.
+- UJ8-09: S tak, drobna (maska: DO UST. pkt 6); wg F.
+- UJ8-11: S tak, od nowa; v2, M09, VERA_P2_35, DABROWSKI_P2_41, widok_S; BEZ R5, P01 UJ8-11/-12; wg F.
+- UJ8-12: S NIE (edycja lokalna); wg F.
+- UJ8-13: S tak, drobna (maska: pkt 6); wg F.
+- UJ8-14: S NIE, obraz OK, do odbioru.
+- UJ8-15: S tak, drobna: tylko stolik HD 0–540 / 480–900, nat. ≈0–470 / 418–784; krzesła bez zmian do pomiaru.
+- UJ8-16: S tak, od nowa; usta zamknięte, ≥40 px jako zalecenie; wg F.
+- UJ8-17: S tak, od nowa; rozstaw krzeseł 0,5 m = opis, nie zarzut; wg F.
+- UJ8-18: S tak, od nowa; BEZ UJ8-16; wg F.
+- UJ8-20: S NIE, obraz OK, do odbioru.
+- UJ8-21: S tak, od nowa; v2, M10 glowny (nie M10_mirrored), DABROWSKI_P2_41, UJ8-20 v2 (pkt 7), BEZ UJ8-23 v2; krzesło HD 1215–1530 / 565–770, nat. ≈1058–1332 / 492–671.
+- UJ8-23 START: S tak, drobna (pkt 6); oczy HD 1400–1500 / 345–385, kartki HD 1500–1700 / 460–640; wg F.
+- UJ8-23 KONIEC: S tak, od nowa, WSTRZYMANA do przyjęcia START (v3 jeszcze brak).
+- UJ8-24: S tak, drobna, WSTRZYMANA do KONIEC v2.
+- UJ8-27: S tak, drobna; r8, AGA_P2_mala_sylwetka, AGA_P2_mala_glowny, M10 glowny; kubek ze sztućcami; pod stołem HD 1313–1440 / 812–822 = nat. ≈1143–1254 / 708–716.
+- UJ8-29: S tak, drobna, WSTRZYMANA (UJ8-24 v2; pkt 7); stół nat. 1015–1340 / 550–630 = HD 1166–1539 / 631–723.
+- UJ9-01: S tak, drobna; wg F.
+- UJ9-02: S tak, od nowa; P01, widok_S_v5, REF_sala_pelna_FINAL, DYZURNA_30, STYL; wg F.
+- UJ9-03: S tak, od nowa (nowa klatka, blok 32); kartka HD 475–590 / 690–715 = nat. ≈414–514 / 601–623.
+- UJ9-04, UJ9-05: S tak, od nowa; Pałac Kultury = właściciel (pkt 7).
+- UJ9-06, UJ9-07: S tak, od nowa; wg F.
+- UJ9-10: S do ustalenia (eksport czy nowa klatka; pkt 7); Pałac Kultury = właściciel.
+- UJ9-16: S tak, od nowa; wg F (HD).
+- UJ9-17: S NIE (edycja lokalna), kolejność: ocena R4 (f3a3673).
+Bilans po korektach: S tak 28 (od nowa 19, drobna 9, z czego 3 wstrzymane: UJ8-23 KONIEC, -24, -29), S nie 4 (UJ8-12, -14, -20, UJ9-17).
