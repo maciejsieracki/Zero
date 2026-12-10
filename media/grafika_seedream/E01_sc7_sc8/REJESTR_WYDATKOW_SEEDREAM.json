@@ -309,6 +309,71 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BAZA_kuchnia_wieczor_KC_v3.png",
    "wejscia": 1,
    "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "B1_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "68a242c816a243109d2db0aee84ffe28981f5736092a39ef62a6f1947e17769d",
+   "czas": "2026-12-10 22:47:49",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_od_drzwi_v1.png",
+   "wejscia": 2,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "B2_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "ebfc8453186a1aa586fd1d985723dc4dc9c81e4499216af00af9b5089056a868",
+   "czas": "2026-12-10 22:48:30",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_z_naroznika_v1.png",
+   "wejscia": 2,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "BT1_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "c58e0a3f26f0b1cd35634724442b8c4c408f28784ac04bc0e599aebf44d8471b",
+   "czas": "2026-12-10 22:48:56",
+   "usd": 0.043,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_T07_BAZA_stacja2_v1.png",
+   "wejscia": 1,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "BT2_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "d05041e76bb52610ef63817861c428d06bd33c2eaa328fe58d16996cb6a1e006",
+   "czas": "2026-12-10 22:49:20",
+   "usd": 0.043,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_T07_BAZA_stacja3_v1.png",
+   "wejscia": 1,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "BT3_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "f14e1b618ef9618fb75349083edf29cef811af22eb5ec5cd9cf7e728e77d00d1",
+   "czas": "2026-12-10 22:49:39",
+   "usd": 0.043,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_T07_BAZA_apteka_stojak_v1.png",
+   "wejscia": 1,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
   }
  ]
 }
