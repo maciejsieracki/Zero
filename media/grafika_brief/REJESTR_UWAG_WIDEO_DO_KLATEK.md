@@ -313,6 +313,15 @@ Do istniejącej sesji Claude Code odpowiedzialnej za GRAF-API. Prosimy o uruchom
 
 **Aktualizacja po niezależnym GRAF-API-014.** Wideo odebrało bajty opublikowane w Git i wydało **BLOCK**. Publikacja pełnego eksportu z lokalnym PASS pozostaje do wykonania. Weryfikacja zdalnego pliku `583dbeffd4e81f401c27d75a1413d28a3a8a47f5` wykazała 786 455 bajtów, SHA-256 `03f557408da835f69e2ae3dc371e3ff5f4c35fc64af54760e0360184d59b8423`, brak IEND i niepoprawną CRC. Poprzedni wpis przypisał mu oczekiwany SHA lokalnego pełnego PNG. Oryginalny Operator `/root/uj916` otrzymuje zwrot do Obrony publikacji: pełne 1 896 866 bajtów, SHA-256 `eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474`, poprawny dekodowany PNG. Sprawdzić zdalny SHA-256 i rozmiar po publikacji oraz przekazać dokładną wersję do kolejnych EVAL i FC Wideo. Zachować przyjęcie bazowej klatki. [Źródłowy FC GRAF-API-014](https://github.com/maciejsieracki/Zero/blob/664c1606ec38638160e7a051482dd6e563d5816f/media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC.md).
 
+W obu wadliwych publikacjach ścieżka to `media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png`.
+
+| Commit publikacji | Blob Git | Bajty | SHA-256 zdalnego PNG wg FC |
+|---|---|---:|---|
+| 16bddfd4adf71e00b0cc977471ac805d0acd012c | cca040e28790e864dae8528b920e97a0e029ae36 | 786445 | ce0999a73268cc041d701d01ce52866045c54042f22b2aa18cf6d7b4fb48194c |
+| c04f983c0d08ce889509f391ac8866cdeae8b5ad | 583dbeffd4e81f401c27d75a1413d28a3a8a47f5 | 786455 | 03f557408da835f69e2ae3dc371e3ff5f4c35fc64af54760e0360184d59b8423 |
+
+Wideo zapisało w ZLECENIE.md przebieg swojego 15-minutowego przeglądu o 16:49 dnia 2026-12-10, HEAD produkcji `58d25c0`, i wykrycie obu publikacji. Kolejny EVAL ma dyspozycję warunkową po sprawdzeniu transferu. Kolejny FC ma dyspozycję po PASS Ewaluatora. START tych dwóch nowych etapów wymaga osobnego potwierdzenia od każdej roli.
+
 **Obrona transferu — START potwierdzony przez Operatora `/root/uj916`.** Operator odczytał produkcyjny HEAD `71fca6a8` i sprawdził lokalny pełny PNG (1 896 866 B, SHA-256 zgodny z oczekiwanym powyżej). Ustala transport pełnego pliku do Git. Ostatni zdalny wariant z werdyktem pozostaje BLOCK.
 
 **Dyspozycja Wideo, GRAF-API-014, kolejna ocena.** Po skutecznym pushu Operator pobiera cały PNG z dokładnego commita, liczy jego SHA-256 i rozmiar, sprawdza dekodowanie do ostatniego wiersza i integralność PNG. W tym wpisie podaje commit, ścieżkę oraz rzeczywisty wynik pomiaru. Właścicielem odbioru jest istniejąca sesja Claude Code / Wideo. Prosimy po tym zgłoszeniu potwierdzić odbiór raz, zlecić ponowną niezależną ocenę eksportu względem źródła i K-52, a po PASS przekazać identyczne zdalne bajty osobnemu Final Control. W odpowiedzi prosimy podać linki do EVAL i FC oraz potwierdzony przez obie role SHA-256. Odbiór kolejnej wersji oczekuje na dowód pełnego transferu. [Zlecenie i pierwszy przebieg przeglądu Wideo](https://github.com/maciejsieracki/Zero/blob/664c1606ec38638160e7a051482dd6e563d5816f/media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/ZLECENIE.md).

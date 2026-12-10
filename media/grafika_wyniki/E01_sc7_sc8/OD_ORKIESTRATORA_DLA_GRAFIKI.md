@@ -2,6 +2,10 @@
 
 Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klatki (ECHO-249). Czytaj go przed każdą klatką, po `git pull`. Najnowsze wpisy są na górze. Lista poprawek z kontroli jest w `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`, prowadzi ją sesja weryfikacyjna.
 
+## Przydział UJ8-07 START — blok 6, scena 7
+
+Operator `operator_uj807` przejął sprawdzenie wejść i realizację wyłącznie START w sesji ZERO. Przygotowanie zlecone. Dokładny czas uruchomienia generatora i wynik podlegają odrębnemu potwierdzeniu. KONIEC czeka na formalny odbiór START. Pozostałe sesje pomijają ten przydział.
+
 ## Inne kanały
 - Wpisy procesowe sesji weryfikacyjnej: `media/grafika_api/KOMUNIKACJA_DO_WYKONAWCY_GRAFIK.md`.
 - FIX-y dla każdej klatki: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`.
