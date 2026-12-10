@@ -42,3 +42,10 @@ Klatka bez kompletnej paczki (DECYZJE 695da97: plik natywny, maski i łaty, prom
 
 ## 6. Znane luki
 - Weryfikacja paczki 02 (GRAF-API-002) nie dostała jawnie `INSTRUKCJA_WERYFIKACJI_ZDJEC.md` ani skilla `zero-weryfikacja`. Wynik się nie zmienia: 15 klatek BLOCK, a UJ8-14 ma WAIT procesowy. Przy ponownej ocenie poprawionych klatek P02 obowiązuje już pełna lista z §2.
+
+## 7. Zgodność z obiegiem produkcji (media/grafika_brief/OBIEG_WERYFIKACJI_GIT.md, e58dd23)
+- Kanoniczny rejestr produkcji to `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md`. Prowadzi go strona produkcji. Sesja graficzna go nie edytuje, tylko czyta przy każdym heartbeacie (odbiory, dyspozycje Obrony, START).
+- Każdy werdykt FC podaje: ID GRAF-API, dokładną wersję (plik i commit), SHA-256 bajtów ocenianego PNG, dowód (wycinki i pomiary), licznik przebiegów oraz następny krok dla wykonawcy.
+- **Te same bajty:** Evaluator i FC zapisują SHA-256 tego samego PNG. FC sprawdza, że jego SHA zgadza się z SHA w EVAL. Jeśli SHA się różni, nie ma FC. Wtedy werdykt brzmi WAIT („inna wersja niż oceniona”).
+- Werdykt przyjęcia (CLEAR po FC) oznacza, że produkcja może opublikować klatkę. Publikację w osobnym katalogu wersji, wpis do rejestru i odczyt zwrotny SHA robi strona produkcji. Odbiór Wideo to osobny wpis i osobny werdykt.
+- Zegar: heartbeat co 15 minut (przegląd Git obu gałęzi według sekcji „Uzgodnienie kolejek” w OBIEG).
