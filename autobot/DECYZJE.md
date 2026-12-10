@@ -1841,6 +1841,6 @@ Decyzje techniczne (ECHO-245):
 - **Skutek:** wstrzymania sc. 9, T−7 i sc. 10 z powodu pytań i nieprzyjętych referencji znikają. Zostają blokady BV1–BV4 (20 klatek gabinetu) i FA (UJ13-07, UJ13-09). Koszt w ramach ECHO-254/271.
 
 ## SEEDREAM-sc9-sc10-FALA0 — K2 wyczerpało 3 rundy; pytanie otwarte Q105 (2026-12-10)
-- **Licznik:** r1 FAIL (K1, K2, K3), r2 FAIL tylko K2 (EVAL 0dab0b2), r3 K2 v3 odrzucone (Operator 32b4416 → raport 32b3f18). Limit 3 rund wyczerpany dla K2; licznik nie jest zerowany. Wydane w fali 0: 0,391 USD (rejestr 1,403 z 7 USD).
+- **Licznik:** r1 FAIL (K1, K2, K3), r2 FAIL tylko K2 (EVAL 0dab0b2), r3 K2 v3 odrzucone (Operator 32b3f18). Limit 3 rund wyczerpany dla K2; licznik nie jest zerowany. Wydane w fali 0: 0,391 USD (rejestr 1,403 z 7 USD).
 - **Stan:** K1 v2, K3 v2 i UJ11-25 v1 są kandydatami (EVAL PASS) i idą do Final Control. K2 (kuchnia wieczór, kadr KC od stołu na kuchenkę) BLOCK.
 - **ZERO-FALA0-Q105 (otwarte):** jak zrobić kadr KC kuchni? A: Flash na UJ8-30 z usunięciem kobiety i krzesełka (odstępstwo od ECHO-257: Flash w edit-mode z postacią). B (rekomendacja orkiestratora): pominąć bazę K2 i zrobić UJ11-08a bezpośrednio z UJ8-30 jako referencji; koszt 0 USD za bazę, K2 nie jest potrzebna. C: przyjąć v3 jako kuchnię ogólną i poszerzyć kadr UJ11-08a. Temat K2/UJ11-08a pauzuje do odpowiedzi (ECHO-262); reszta toczy się dalej.
