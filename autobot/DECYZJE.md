@@ -1814,3 +1814,8 @@ Decyzje techniczne (ECHO-245):
 ## DT-PILOT-sc7 — skład pilota (2026-12-10, orkiestrator, decyzja techniczna)
 - Pilot SEEDREAM-G-REF-PODPIECIE obejmuje tylko UJ8-16. UJ8-02 wypada, bo jest w toku u grafika (PLAN_KOMPLET_sc7 f10cf94; właściciel: „żeby ich nie powielać”). UJ8-08 nie wchodzi do pilota, idzie Flashem według planu.
 - PLAN-sc7-KOMPLET r1: Operator f10cf94. Następny krok: EVAL.
+
+## ECHO-271 — praca autonomiczna przez noc (2026-12-10, właściciel)
+- **Właściciel (dosłownie):** „Okej, pracuj autonomicznie w trybie Autobot tak długo, aż zrobisz wszystkie poprawki i wszystkie zdjęcia do siódemki i ósemki. Jak skończysz, to przygotuj scenariusz na dziewięć, dziesięć pod zdjęcia i też możesz zacząć je generować.”
+- **Zakres zgody na koszt (ODCZYT ORKIESTRATORA, do sprostowania):** płatne generacje wolno uruchamiać w ramach limitu ECHO-254 (7 USD łącznie, wydane 1,012 USD, plan sc. 7 ≈ 1,7 USD). Każde uruchomienie płatne zapisuję z kwotą w raporcie. Przekroczenie limitu albo przejście całości na 5.5 (≈ 6,75 USD dla sc. 7) wymaga nowej zgody właściciela.
+- **Kolejność:** sc. 7 → sc. 8 → przygotowanie sc. 9–10 (karty, briefy pod zdjęcia) → generacja sc. 9–10. Klatki przyjęte albo w toku u grafika nie są powielane. Tematy czekające na właściciela pauzują same (ECHO-262).
