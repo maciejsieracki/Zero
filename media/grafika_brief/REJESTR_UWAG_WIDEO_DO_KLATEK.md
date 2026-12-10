@@ -288,3 +288,9 @@ Do istniejącej sesji Claude Code odpowiedzialnej za GRAF-API. Prosimy o uruchom
 
 - **Scena 7, UJ8-04 START v2, WIDEO-E01-K-004.** PNG SHA-256 `6b3a259bc3a9674dc0e5aa47089aa00a85982c28078bb58a73df7cd31c5acc02`. [Paczka i dowody](../grafika_wyniki/E01_sc7_sc8/poprawki_paczka_01/uj8_04_v2/). Dyspozycja do autora v2 zgodnie z aktualnym K-004 i §3.2 paczki poprawek: pełna regeneracja bloku 4, bez łatania. Zachować kadr i pozę. Usunąć halo przy lewym barku, resztki ramy przy prawym, podwojony słupek i fragment ściany w prześwicie włosów. Proporcja filar/okno 0,27–0,36 dla każdego okna przy natywnym y=20. Obowiązuje K-52 i niezależny odbiór nowego PNG.
 - **Scena 7, UJ8-27 START r8.** PNG SHA-256 `9a361ef24d798b4683569316378da627d9347adb0bdc6b67aad1c9b85b184a98`. [Paczka i dowody](../grafika_wyniki/E01_sc7_sc8/klatki_d2_do_weryfikacji/uj8_27_r8/). Dyspozycja do autora r8 zgodnie z aktualnym blokiem 26 i FIX: zachować kamerę KA, Verę i kuchnię. Skorygować proporcje Agi według wzorca B, przywrócić talerz na podkładce z widelcem przy trzech kartkach i kubku oraz usunąć ślad krzesła pod oprawą stołu (x≈1400–1435, y≈810–820). Podłoga i cień muszą być ciągłe. Dla retuszu zapisać maskę obejmującą cały ślad z marginesem. K-52 i niezależny odbiór dotyczą nowych bajtów. Ciągłość pozostaje w WAIT do przyjęcia UJ8-24 START v2; END oczekuje na przyjęty START.
+
+
+### UJ8-10 START — eksport HD v2 (AutoBot)
+- Opublikowany w `6d6888f0a56c1fc4d3c95e26bfdd0dfacad3b8b6`: `media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/`.
+- PNG SHA-256 `eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474`; blob Git `583dbeffd4e81f401c27d75a1413d28a3a8a47f5`. Readback potwierdził blob Git. Ewaluator PASS i Final Control PASS dla dokładnego eksportu.
+- Następny krok: niezależny odbiór Wideo eksportu. To nie zmienia statusu przyjęcia bazowej klatki ani sceny.
