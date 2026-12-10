@@ -34,7 +34,7 @@
 - Brak liczby lat dziecka. Nie ruszano niczego poza allowlistą i notą r2.
 
 ## Uwagi
-Nagłówki pozostałych sekcji (3.4–3.10) nadal mają „pass 2 of 5”. Część tych klatek ma już według STATUS nowe przebiegi, np. UJ8-12 v3. Te sekcje są poza zakresem r2, a sprawa wymaga osobnego tematu.
+Sekcje 3.4–3.10 nadal mają „pass 2 of 5”, choć część klatek (np. UJ8-12 v3) ma nowsze przebiegi. To poza zakresem r2, do osobnego tematu.
 
 **Pliki:** 2 powyższe + ten raport.
-**PUSH:** wykonany (hash w odpowiedzi Operatora).
+**PUSH:** wykonany: 8001198 (treść), ten raport poprawiony w commicie następnym.
