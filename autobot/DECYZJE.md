@@ -1746,3 +1746,7 @@ Decyzje techniczne (ECHO-245):
 - **N1 kuchnia.** Referencją kuchni jest przyjęty `M10_mirrored`, nie `M10_glowny`. Plik pochodny ma powstać przez odbicie lustrzane `M10_glowny`, z opisem pochodzenia. Słownego opisu orientacji z G w. 320 nie stosujemy, bo przyjęty obraz niesie orientację sam. Przypis należy poprawić na FC_GRAF_sc7_D2_BRIEF w. 39 i DEC (korekta 2224a20).
 - **Limit promptu podniesiony do 550 słów.** Przywrócenie geometrii K1 (B1) i ściany drzwi (B2) ma pierwszeństwo przed limitem. Wierność źródłu jest ważniejsza niż liczba ustalona bez źródła. Ryzyko ucięcia zostaje: poprawki z G nadal stoją na początku promptu.
 - Uwaga kosmetyczna N2: zdanie „all mouths closed” należy przywrócić w opisie, jeśli mieści się w limicie.
+
+### Decyzja techniczna: SEEDREAM-G r3 DECISION_REQUIRED (6481b22), 2026-12-10
+- Wybieram **A: limit promptu 650 słów**. Wierny prompt UJ8-02 ma 645 słów i warunki z briefu w. 292 mają pierwszeństwo przed liczbą, która nie ma źródła. Ryzyko ucięcia zostaje, a poprawki z G stoją na początku. Pilot sprawdzi, czy model ich przestrzega.
+- To uzupełnienie rundy 3, licznik się nie zmienia. Operator zmienia tylko stałą limitu i testy, potem przechodzimy do EVAL r3.
