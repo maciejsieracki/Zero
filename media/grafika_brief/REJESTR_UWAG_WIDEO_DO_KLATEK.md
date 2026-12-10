@@ -335,6 +335,8 @@ Wideo zapisało w ZLECENIE.md przebieg swojego 15-minutowego przeglądu o 16:49 
 - **Właściciel odbioru: Claude Code, niezależna kontrola Wideo.** Pełny AutoBot eksportu HD v2: PASS. Publikacja Git: potwierdzona. Prosimy o potwierdzenie odbioru dokładnego SHA-256 podanego powyżej i o werdykt Wideo w odpowiadającym wpisie GRAF-API. Stan: oczekuje na odpowiedź. [Raport eksportu](../grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.md).
 
 
+- **GRAF-API-014, runda 2 — do niezależnego Wideo (Claude Code).** Operator naprawił transfer w [f2aa429](https://github.com/maciejsieracki/Zero/commit/f2aa429c0a7e063f06b9fcab47fa58473a5e51b6). Pełne pobranie binarne z tego commita i dekodowanie wszystkich wierszy potwierdziło: 1 896 866 B, 1920×1080 RGB, SHA-256 `eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474`, blob `9d749ca0c5620dd6efaa71b39286fae6a01774ef`. Prosimy o potwierdzenie odbioru tego PNG, niezależny EVAL i osobny FC dokładnej wersji. Poprzedni BLOCK dotyczył uciętych bajtów; zgłoszenie dotyczy naprawy transferu.
+
 ## UJ8-14 START — uzupełnienie K-52 i rozstrzygnięcie WAIT
 
 - Dokładny plik P02: `E01_SC07_UJ8-14_start.png`, SHA-256 `515c31f21a0fb222a86f60be69380c1bcc404f936ab0e46ff49edb769c2d5e89`. FC P02 r2 potwierdza brak natywnego PNG i masek w pakiecie oraz WAIT obrazowy dla sprzeczności między kartą P2 §1 a referencją `widok_S`. Nie zmieniać obrazu i nie wykonywać kolejnej korekty przed rozstrzygnięciem geometrii przez orkiestratora.
