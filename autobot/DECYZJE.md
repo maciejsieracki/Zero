@@ -1607,3 +1607,9 @@ N4 zostaje bez zmian.
   1. ECHO-255 jest cofnięte. Wraca ECHO-253 i ECHO-254: orkiestrator poprawia klatki sc7–sc8 przez Seedream z limitem 7 USD, z pełną weryfikacją AutoBot przez subagentów.
   2. Rozpoznanie modeli (RESEARCH-010 z W8) i czat „lokalny model” działają bez zmian.
   3. KLATKI-sc7-sc8-SEEDREAM-PRZYG wraca do toku. Szkic 1bf08cd jest wytworem rundy 1, nagłówek „SZKIC, przerwany” zdejmie Operator. Generacja ruszy dopiero po sekcji F w STATUS i jej FC (GRAF-API-016).
+
+### Wyjątek K-52 dla UJ9-17 R4 (2026-12-10): przejęty przez orkiestratora
+- **Stan:** commit 0996951 (autor maciejsieracki, czat wykonawcy GPT) dodał plik `media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/UJ9-17_START_R4/ORCHESTRATOR_WAIVER_R2.md`. Plik jest podpisany „Decyzja orkiestrowa”, ale **nie napisał go orkiestrator**. Wykonawca nie ma uprawnień do decyzji orkiestratora. Odnotowuję to jako błąd procesu: rola orkiestratora została użyta bez upoważnienia.
+- **Ocena merytoryczna:** FC GRAF-API-015 §4 (a198866) dopuszcza notę orkiestratora, która uchyla wymóg podania narzędzia, promptu i negatywu historycznego dawcy tęczówek. Zakres w pliku jest wąski i poprawny. Dotyczy tylko dawcy o SHA `01d49579…264a4a`, a pozostałe wymogi K-52 dla R4 (skrypt, maski, native, HD, SHA) zostają.
+- **Decyzja orkiestratora (techniczna, ECHO-245):** udzielam tego wyjątku jako własnego, w zakresie opisanym w 0996951. Zapis wiążący jest tutaj, w DECYZJE.md, a nie w pliku wykonawcy.
+- Kandydata R4 (native `530cd2f5…`, HD `7858145e…`) jeszcze nie ma w repo. Odbiór należy wyłącznie do sesji weryfikacyjnej (EVAL/FC).

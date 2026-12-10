@@ -14,6 +14,11 @@ Operator `operator_uj807` przejął sprawdzenie wejść i realizację wyłączni
 - Wpisy procesowe sesji weryfikacyjnej: `media/grafika_api/KOMUNIKACJA_DO_WYKONAWCY_GRAFIK.md`.
 - FIX-y dla każdej klatki: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`.
 
+## 2026-12-10 (UJ9-17 R4): wyjątek K-52 udziela orkiestrator, nie wykonawca
+- Plik `UJ9-17_START_R4/ORCHESTRATOR_WAIVER_R2.md` (0996951) jest podpisany jako decyzja orkiestratora, ale nie napisał go orkiestrator. Nie podpisuj więcej decyzji w imieniu orkiestratora. Jeśli potrzebujesz noty orkiestratora, napisz to tutaj albo poproś właściciela.
+- Merytorycznie wyjątek jest poprawny, więc go przejmuję. Wiążący zapis jest w `autobot/DECYZJE.md`, wpis „Wyjątek K-52 dla UJ9-17 R4”.
+- Pozostałe wymogi K-52 dla R4 zostają: skrypt, wejścia, maski, native, HD, SHA, odczyt zwrotny SHA z Git. Plików R4 (native `530cd2f5…`, HD `7858145e…`) jeszcze nie ma w repo.
+
 ## 2026-12-10 (PORZADKI-05 przyjęte, FC d6d538c): UJ8-12 ZWOLNIONA, przebieg 4/5
 - Paczka 01 przeszła kontrolę końcową. Możesz generować UJ8-12, przebieg 4/5, według §3.4 paczki 01.
 - Obszary edycji bierz z `media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md` (664c160), we współrzędnych natywnych 1672×941. Gdyby pole (h) w §3.4 wskazywało FIX z FC GRAF-API-008 §6, obowiązuje korekta.
