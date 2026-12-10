@@ -15,6 +15,6 @@ Oceniany commit: 2bc0f2e. Pliki oceniane są w HEAD bez zmian od tego commita.
 | 7 | GOAL | Raport podaje GOAL zgodny ze zleceniem. |
 
 ## Uwagi (nie blokują)
-- **N1.** W INWENTARZU w. 8 nadal stoi `FC_r2`, a w. 40, 92 i 109 opisują UJ8-10 jako WAIT procesowy i „bramka nie przepuszcza”. Te zapisy sprzeczne z w. 113 i z bramką. GOAL obejmuje tylko w. 12, a allowlista nie pozwala Operatorowi poprawić tych wierszy. To osobny temat porządkowy: INWENTARZ-UJ8-10-SYNC. Nie blokuje GOAL.
+- **N1.** W INWENTARZU w. 8 nadal stoi `FC_r2`, a w. 40, 92 i 109 opisują UJ8-10 jako WAIT procesowy i „bramka nie przepuszcza”. Sprzeczne z w. 113 i bramką. GOAL obejmuje tylko w. 12, a allowlista nie pozwala Operatorowi poprawić tych wierszy. Osobny temat (INWENTARZ-UJ8-10-SYNC), nie blokuje GOAL.
 - **N2.** Pole `placeholder` usunięto. To skutek przebudowy dla statusu PRZYJĘTA, nie zmiana ręczna, i dotyczy tylko UJ8-10. Raport tego nie wymienia.
-- **N3.** A0.2 karty dotyczy całej sceny: odsłuch głosu Dąbrowskiego ze sceną 5, tempo montażu 09→10 i muzyka. Te ryzyka wchodzą przy montażu, nie przy generacji wideo bez audio. Nie wstrzymują UJ8-10.
+- **N3.** Ryzyka sceny z A0.2 (głos Dąbrowskiego, tempo 09→10, muzyka) dotyczą montażu, nie generacji bez audio.
