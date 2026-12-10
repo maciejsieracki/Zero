@@ -1,0 +1,73 @@
+{
+  "shot": "E01_SC08_UJ9-01",
+  "phase": "START",
+  "candidate": "v2/R10",
+  "status": "Wideo verification only",
+  "export_transform": {
+    "native": [
+      1672,
+      941
+    ],
+    "target": [
+      1920,
+      1080
+    ],
+    "tool": "Pillow 13.0.0",
+    "filter": "Lanczos",
+    "crop": null,
+    "scale_x": 1.1483253588516746,
+    "scale_y": 1.1477151965993624
+  },
+  "measurements": {
+    "changed_native_r10_vs_r9": 492,
+    "changed_native_r10_vs_r8": 44541,
+    "outside_mask": 0
+  },
+  "files": [
+    {
+      "name": "DOWOD_UJ9-01_R8_native.png",
+      "bytes": 2135634,
+      "sha256": "4d8dbfcfa07bfd7095154b7a631890b93851ef40495ea9e6cebe5fb6c45af38c"
+    },
+    {
+      "name": "DOWOD_UJ9-01_R9_donor.png",
+      "bytes": 2058090,
+      "sha256": "5674ebffe12ec7e58a31b5236dbdb13366a3fd89224a94266a8efcd5fc8575f4"
+    },
+    {
+      "name": "DOWOD_UJ9-01_R9_native.png",
+      "bytes": 2023195,
+      "sha256": "8e9cc4388078512b7c195521755cdfb54b4781bb30d730131579d4efef691866"
+    },
+    {
+      "name": "E01_SC08_UJ9-01_start_v2.md",
+      "bytes": 835,
+      "sha256": "ba71026b14c905a72ac34e8613ffb8c397111216a135e0ab778f94f6be73dfac"
+    },
+    {
+      "name": "E01_SC08_UJ9-01_start_v2.png",
+      "bytes": 2542293,
+      "sha256": "a2d3169b9f88736d9e341f0684aa4afabd2cc688e7ec984477ec1607f6cabf76"
+    },
+    {
+      "name": "E01_SC08_UJ9-01_start_v2_maska.png",
+      "bytes": 3555,
+      "sha256": "efe9cc81770520813595c0ec3ec05e3f6e37071a28b9018f48ef7776f23af044"
+    },
+    {
+      "name": "E01_SC08_UJ9-01_start_v2_maska_linia.png",
+      "bytes": 1664,
+      "sha256": "d459578b090cb61721f9893a507f41d6a777be7cbebe626bfebcc8ac5dda9c11"
+    },
+    {
+      "name": "E01_SC08_UJ9-01_start_v2_native.png",
+      "bytes": 2023057,
+      "sha256": "de8da9b4424e85743dfc53465e2cd2f89f5de6369a5750487e0ab0a287a9bf11"
+    },
+    {
+      "name": "E01_SC08_UJ9-01_start_v2_produkcja.md",
+      "bytes": 9906,
+      "sha256": "f0aa1b71f64c2ab4880fd6b0838198f6b87fee9b25f8aed7a7e1d7cd3b9c752b"
+    }
+  ]
+}
