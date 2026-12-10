@@ -3,7 +3,7 @@
 **STATUS:** FAIL
 **TEMAT:** KLATKI-sc7-sc8-SEEDREAM-PILOT
 **GOAL:** niezależna ocena `UJ9-01_START_5.5_v1.png` (SHA e699322a…, 2560×1440) wobec FIX z `ZLECENIA_sc7_sc8.json` (źródło: STATUS_WERYFIKACJI w. 72–74, FC GRAF-API-009 §3, §6) i obrazu GPT `E01_SC08_UJ9-01_start_v2.png`.
-**Metoda:** własne wycinki ×2–×6 i zestawienia GPT|Seedream (Seedream przeskalowany ×3/4 do HD), autokontrast, mapa różnic |A−G| (scratchpad, poza repo).
+**Metoda:** własne wycinki ×2–×6 i zestawienia GPT|Seedream (Seedream przeskalowany ×3/4 do HD), autokontrast, mapa różnic |A−G|.
 
 ## Ocena FIX
 1. **Długopis w PRAWEJ ręce: NIESPEŁNIONY (BLOCK).** Poza Marty jest taka sama jak w GPT. Twarz z profilu w lewo kadru, widać lewe ucho (teraz z nausznikiem). Ramię z długopisem biegnie wzdłuż lewego konturu pleców, od strony kamery, z dłonią przy HD ≈1250/745. To LEWA ręka, czyli dokładnie ten sam zarzut co w FC 009 §3a. Prawego przedramienia zza tułowia nie ma.
@@ -29,4 +29,4 @@ Obraz jest **nieznacznie lepszy**: usunięto smugę i wiszący kabel, a słuchaw
 3. Operator po prawej bez długopisu (zmiana spoza FIX).
 4. Kabel widoczny na blacie (uwaga).
 
-Kierunek: polecenie 1 wymaga jawnej zmiany pozy, a nie samej redakcji. Na przykład: „left arm resting on desk edge, right forearm emerging from behind her torso on the far side, pen in right hand”. Warto też rozważyć referencję z prawą ręką.
+Kierunek: polecenie 1 wymaga jawnej zmiany pozy (lewa ręka na blacie, prawe przedramię zza tułowia z długopisem).
