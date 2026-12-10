@@ -1736,3 +1736,8 @@ Decyzje techniczne (ECHO-245):
   - Q102 = UJ9-04 (ręce Marty).
 - Z1 (K1–K5) i Z2 (legenda skrótu „bramka”) trafiają do REF-INWENTARZ-KOSMETYKA.
 - Następny temat: REF-sc7-sc8-GENERACJA (P1–P6 i wyciągnięcie klatek z wideo sc. 2 za 0 USD). Koszt podaję właścicielowi po odpowiedziach na Q99 i Q100.
+
+### Decyzja techniczna orkiestratora: limit długości promptu SEEDREAM-G (2026-12-10)
+- Twardy limit wynosi **500 słów** (kod 2 w skrypcie), poprawki z G stoją na początku promptu. Cel ok. 400 słów z poprzedniej rundy był wytyczną, nie wymogiem. Treści źródła nie wycinamy, żeby zmieścić się w 400.
+- Nie wiemy, czy Seedream ma limit długości promptu (brak źródła w repo). Dlatego pilot sprawdza też, czy poprawki z G stojące na początku zostały wykonane.
+- 14 klatek „od nowa” ma prompty dłuższe niż 500 słów. Pozostają zablokowane do osobnego skrócenia po wyniku pilota.
