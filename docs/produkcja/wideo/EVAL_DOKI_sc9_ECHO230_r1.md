@@ -23,3 +23,6 @@ Wytwór: commit 32b4416. Sprawdzone na `git show 32b4416` i własnym grepie, bez
 - N2. Decyzje l. 5 podają przykład odpowiedzi „Q45 C”, a Q45 jest już rozstrzygnięte. Przykład myli, ale nic nie blokuje. Linia jest poza allowlistą, więc trzeba to zostawić do osobnego tematu. Tak samo l. 3 („Stan na 2026-12-09, po ECHO-221”).
 - N3. Analiza sek. 6 nosi nagłówek „Otwarte decyzje (DO DECYZJI…)”, a wiersz D-S9-1 jest w niej już rozstrzygnięty. Treść jest spójna, nagłówek nie jest. Nagłówek jest poza allowlistą, to drobiazg.
 - N4. Decyzje l. 153 („Zgoda na wizerunek dzieci jest otwarta”) to treść pytania sprzed decyzji. Jest jawnie zachowana dla śladu (l. 150). Nie jest to sprzeczność.
+
+## Errata [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA]
+- Kontrola pkt 7: „Karta sc8 A0.3 pkt 8” należy czytać „Karta sc9 A0.3 pkt 8” (plik `KARTY_UJEC_scena8.md`). Literówka wskazana w FC 3eaccdd. Treść i werdykt oceny bez zmian.

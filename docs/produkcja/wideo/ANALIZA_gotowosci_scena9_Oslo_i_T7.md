@@ -79,7 +79,7 @@ Obowiązujące karty: `docs/produkcja/wideo/KARTY_UJEC_scena8.md` (scena 9 w fil
 | Telefon Karoliny | NIE (rekwizyt) | pierwsza klatka UJ10-06 = referencja; wygląd D-T7-7 |
 | Karolina 19 (dłonie, rękawy) | TAK: `KAROLINA_19_glowny`, `_3_4_prawo` | tylko dłonie |
 
-## 6. Otwarte decyzje (DO DECYZJI, z wariantem domyślnym użytym w briefie)
+## 6. Decyzje (DO DECYZJI, z wariantem domyślnym użytym w briefie; D-S9-1 rozstrzygnięte ECHO-230) [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA: było „Otwarte decyzje”]
 
 Ta sama lista zależności jest w nagłówkach bloków briefu, w A0.3 obu kart i w briefie (sek. 6).
 

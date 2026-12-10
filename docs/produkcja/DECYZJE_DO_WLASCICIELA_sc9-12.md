@@ -1,8 +1,8 @@
 # Decyzje do właściciela — sceny 9, T−7, 10, 11, 12, T−5 (+ Q38–Q40 ze scen 7–8)
 
-Arkusz zbiorczy. Stan na 2026-12-09, po ECHO-221. Nic tu nie generuje, nie nagrywa i nic nie kosztuje.
+Arkusz zbiorczy. Stan na 2026-12-10, po ECHO-230 [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA: było „Stan na 2026-12-09, po ECHO-221”]. Nic tu nie generuje, nie nagrywa i nic nie kosztuje.
 
-**Jak odpowiadać:** numer pytania i litera, np. „Q43 B”, „Q51 A”. Kilka naraz: „Q43 B, Q44 A, Q45 C”.
+**Jak odpowiadać:** numer pytania i litera, np. „Q43 B”, „Q51 A”. Kilka naraz: „Q43 B, Q44 A, Q47 B” [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA: było „Q45 C”].
 Brak odpowiedzi oznacza, że zostaje **wariant domyślny**. Wyjątek: pytania oznaczone **BLOKADA**. Bez odpowiedzi na nie
 obrazy z tych miejsc nie powstają.
 
@@ -168,7 +168,7 @@ Uwaga: kluczowe jest samo „tak” dla fikcyjnego wizerunku dzieci, bo ta sama 
 
 **Koszt zmiany później:** 2 klatki + 2 klipy. Zdjęcie w telefonie jest małe, więc to tania poprawka.
 
-Źródło: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc9_T7.md` sek. 6 (D-S9-1); `docs/produkcja/wideo/KARTY_UJEC_scena8.md` A0.2, A0.3 pkt 8, UJ13-07, sek. 2 (dziewczynki: BRAK DANYCH); `docs/produkcja/wideo/ANALIZA_gotowosci_scena9_Oslo_i_T7.md` sek. 5–6. Analiza dopisuje „alternatywa: stopklatka w montażu”. To dotyczy formy ujęcia (Q73), a obrazu dziewczynek i tak nie omija. Zgoda na wizerunek dzieci: `docs/produkcja/wideo/ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1.
+Źródło: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc9_T7.md` sek. 6 (D-S9-1); `docs/produkcja/wideo/KARTY_UJEC_scena8.md` A0.2, A0.3 pkt 8, UJ13-07, sek. 2 (dziewczynki: BRAK DANYCH); `docs/produkcja/wideo/ANALIZA_gotowosci_scena9_Oslo_i_T7.md` sek. 5–6. Analiza dopisywała (przed ECHO-230) „alternatywa: stopklatka w montażu” [popr. 2026-12-10, DOKI-sc9-12-KOSMETYKA: było „Analiza dopisuje”]. To dotyczy formy ujęcia (Q73), a obrazu dziewczynek i tak nie omija. Zgoda na wizerunek dzieci: `docs/produkcja/wideo/ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1.
 
 ### Q38 (D2 sc. 7–8) — Mała Aga w scenie 7: wiek i wizerunek — **BLOKADA**
 
