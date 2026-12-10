@@ -1,0 +1,13 @@
+{
+  "shot": "UJ9-17",
+  "phase": "START",
+  "status": "do ponownej weryfikacji Wideo",
+  "depends_on": "UJ9-15 START v2",
+  "image": "E01_SC08_UJ9-17_start_v2.png",
+  "sha256": "188e1807dae7e2bc65342f239396ad2df513927257c3cad105b53bb5a56797f2",
+  "native": "E01_SC08_UJ9-17_start_v2_native.png",
+  "native_sha256": "295f3da58f5750081b49b9149b503a9e4a452e34b0556764179b0a5e17c27eac",
+  "mask": "E01_SC08_UJ9-17_start_v2_maska.png",
+  "mask_sha256": "afa0b5bbc3f562186eea647159fafbba42b56ca4199970a9c14aff933e79fb3c",
+  "report": "E01_SC08_UJ9-17_start_v2.md"
+}
