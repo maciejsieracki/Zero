@@ -65,3 +65,4 @@ Następne Q = Q95. Następne ECHO = ECHO-247.
 - Otwarte pytanie do właściciela: czy jego czat wrzuca poprawki klatek równolegle z sesją graficzną od 21:00? Zasada robocza do odpowiedzi: przed każdą klatką sesja robi pull; jeśli klatka od właściciela już jest, sesja jej nie generuje, tylko ją weryfikuje.
 - GRAF-API-005 (UJ8-12 v2 od właściciela): FAIL, RUN 2/5, plus WAIT procesowy (FC 47bd9e0 na claude/grafika-api). Powody: ślady łaty (B-234, B-190), 3 891 px zmienionych poza obszarem poprawki, brak pliku natywnego, masek, promptu i parametrów. Decyzja techniczna: bez nowszej wersji od właściciela do 21:00 klatkę przejmuje sesja graficzna i kontynuuje licznik od 2/5.
 - GRAF-sc7-D2-BRIEF r1: Operator skończył (23e2356, cca429f), Evaluator w toku.
+- GRAF-sc7-D2-BRIEF ZAMKNIĘTY (FC 50419d9). Sygnał D2 wysłany do sesji graficznej: UJ8-25, -27, -28. UJ8-24 KONIEC i UJ8-29 czekają na przyjęcie UJ8-24 START v2.

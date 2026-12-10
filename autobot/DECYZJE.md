@@ -1331,3 +1331,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   2. N2 (poszerzenie allowlisty o REJESTR_UWAG_WIDEO_DO_KLATEK.md, tylko K-011 i K-012). Decyzja techniczna: UJ8-25 i UJ8-29 robimy jako nową generację według briefu, nie jako edycję lokalną, bo zmienił się wygląd małej Agi (wzorce A–D). K-011 i K-012 mają odsyłać do bloków briefu 24 i 28 zamiast nieistniejących §4.1/§4.2, ze śladem „było → jest”.
   3. N4: GOAL w raporcie ma być dosłowną kopią GOAL ze zlecenia; raport ≤ 400 słów.
 - Bez zmian: N3 (26 koniec bez C, zgodnie z REF §6, uwaga kosmetyczna), N6 (A–D przez raw URL, tak ma być).
+
+### NOTA ORKIESTRATORA (2026-12-10) — zamknięcie GRAF-sc7-D2-BRIEF
+- FC PRZYJĘTA (50419d9) po 2 rundach. Eval r2 PASS (62d0cad). Macierz DIFF 0, skan 0.
+- Najsłabszy element: ślady r1 przy promptach są skrócone („…”). Pełny poprzedni tekst jest w historii git (rodzic 23e2356). Lekcja do następnych zleceń: ślad „było” zawiera pełny poprzedni tekst, jak w nocie 16a46ab.
+- Skutek: sygnał D2 dla sesji graficznej obejmuje bloki 24, 26 i 27 (UJ8-25, -27, -28). Bloki 23 koniec i 28 (UJ8-24 KONIEC, UJ8-29) czekają na przyjęcie UJ8-24 START v2.
