@@ -1591,3 +1591,12 @@ N4 zostaje bez zmian.
 - **ODCZYT:** chodzi o lokalny model do generowania obrazów (klatek), bo o nim była rozmowa.
 - **Wykonanie:** utworzona sesja `session_01Eq7NKEk7KA62JQ4yfjf2Co`, tytuł „ZERO – lokalny model do klatek (RTX 5070)”, gałąź `claude/lokalny-model`. Sesja dostała przekazanie: wymogi W1–W8, sprzęt bez identyfikatorów, wyniki RESEARCH-010, zasady projektu.
 - Właściciel rozmawia z tą sesją bezpośrednio. Do orkiestratora trafiają tylko hashe do włączenia.
+
+## ECHO-255 (2026-12-10): poprawki klatek nie u orkiestratora; orkiestrator tylko szuka modelu
+- **Właściciel (dosłownie):** „Halo, ale miałeś zlecić szukanie lokalnego modelu, a nie generowanie poprawek do Seedream.” Po moim wyjaśnieniu: „Poprawki ewentualnie mogę zgłosić do drugiego czatu, czyli tam gdzie masz zero grafiki.”
+- **ODCZYT ORKIESTRATORA** (do sprostowania jednym zdaniem, jeśli intencja była inna):
+  1. Poprawki klatek, także przez Seedream, nie są tematem orkiestratora. Jeśli będą, właściciel zleca je sam czatowi graficznemu.
+  2. Temat KLATKI-sc7-sc8-SEEDREAM-PRZYG jest przerwany. Szkic zostaje w repo jako materiał pomocniczy, bez generacji.
+  3. Zgoda z ECHO-254 na wydatki Seedream (7 USD) nie jest używana przez orkiestratora. Zero płatnych wywołań.
+  4. Orkiestrator zajmuje się wyszukaniem modelu: ZERO-RESEARCH-010, w tym W8 (alternatywa API), oraz przekazaniem do czatu „lokalny model”.
+- **Lekcja:** przy poleceniu z dwiema częściami („szukaj X … a na razie zrób Y”) potwierdzić krótko, czy Y jest moim zadaniem, zanim uruchomię wykonawcę.
