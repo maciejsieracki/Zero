@@ -1191,3 +1191,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - (c) Przed pierwszym płatnym obrazem orkiestrator i tak podaje koszt (ECHO-237). Po tej zgodzie generowanie w ramach zleceń orkiestratora nie wymaga osobnej zgody za każdym razem.
   - (d) Blokada klasyfikatora: STOP od razu, bez wykorzystywania poprawek.
 - Następne ECHO = ECHO-244.
+
+### ECHO-244 (2026-12-10, właściciel) — kontrola w całości w sesji graficznej; koszty API GPT pomijalne
+- Polecenie: „Tak zgadza się, ale całą kontrolę pierwszą i generowanie poprawionej grafiki zgodnie z zasadami musisz prowadzić niezależny czat. Tobie ma dać gotowe już poprawione grafiki, a jeżeli nie jesteś w stanie tego po pięciu próbach zrobić, informujecie o tym. Jednocześnie nie musisz podawać mi kosztów, bo będziesz korzystał z API GPT, więc przyjmujemy, że koszty są tutaj pomijalne.”
+- Reguła:
+  1. Kontrolę AutoBot (Evaluator, FC) i poprawki prowadzi w całości sesja graficzna.
+  2. Orkiestrator dostaje tylko gotowe grafiki, przyjęte przez FC tej sesji, albo raport o niepowodzeniu po 5 poprawkach. Ten raport przekazuje właścicielowi.
+  3. Odczyt (b) z ECHO-243 przestaje obowiązywać: orkiestrator nie robi własnej kontroli wyrywkowej, tylko scala gotowe wyniki.
+  4. Generowanie przez API GPT (OpenAI) nie wymaga podawania kosztu ani zgody na koszt. Ta reguła uchyla dla API GPT wymóg z ECHO-237 i ECHO-243 (c).
+  5. Inne płatne usługi (Seedance, Seedream, ElevenLabs) zostają na dotychczasowych zasadach.
+- Następne ECHO = ECHO-245.
