@@ -1787,3 +1787,8 @@ Decyzje techniczne (ECHO-245):
 - **Właściciel (dosłownie):** „Jeżeli nie masz odpowiedzi na jakieś rzeczy, bierzesz następne rzeczy i robisz, aż zrobisz wszystkie, a później wrócimy do tych, gdzie dawałeś pytania.”
 - **Zasada:** temat, który czeka na odpowiedź właściciela, stoi sam. Orkiestrator obsadza wolne miejsca kolejnymi niezablokowanymi tematami z REJESTR, aż kolejka się wyczerpie. Pytania właściciel rozstrzyga hurtem później. Lista otwartych pytań leży w PRZEKAZANIE.
 - **Skutek natychmiastowy:** startują równolegle BRAMKA-ODBIORY-SYNC i DOKI-sc9-12-KOSMETYKA (niezależne obszary).
+
+### DT-BRAMKA-ROLA (2026-12-10): źródło roli klatki w bramce — decyzja techniczna orkiestratora (informacyjnie)
+- **Kontekst:** BRAMKA-ROLA-STATUS r1 DECISION_REQUIRED (bb0ae18): STATUS sek. A podaje rolę tylko dla 2 z 6 przyjęć.
+- **Decyzja (wariant 2 z raportu):** rola wpisu ODBIORY musi zgadzać się z rolą zakodowaną w nazwie przyjętego pliku (`_start` / `_koniec`, bez rozróżniania wielkości liter); jeśli wiersz STATUS sek. A podaje rolę jawnie — musi się zgadzać także z nim; brak roli w nazwie pliku = ODMOWA. Nie zmieniamy dokumentu STATUS (zapis zamkniętej sesji graficznej) i nie przyjmujemy reguły „brak roli = START”.
+- **Dlaczego:** źródło jest deterministyczne i już obecne przy każdym przyjęciu; nie wymaga przepisywania cudzego zapisu ani domniemań. Bez wpływu na koszt, dane, dostęp i odwracalność.
