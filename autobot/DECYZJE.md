@@ -1640,7 +1640,7 @@ N4 zostaje bez zmian.
 ### KLATKI-sc7-sc8-SEEDREAM-PRZYG: decyzje orkiestratora po EVAL 052a084 (FAIL), przed rundą 2 (2026-12-10)
 Decyzje techniczne (ECHO-245):
 1. **Referencje uznane za przyjęte:**
-   - M09 i UJ7-01_start_v5: kanon wg FC GRAF-API-009 w. 25 i STATUS w. 70/126;
+   - M09 i UJ7-01_start_v5: kanon wg FC GRAF-API-009 w. 25 i STATUS w. 73/133 (korekta po przesunięciu wierszy o +2, zob. KOSMETYKA-G r1);
    - referencje Very i Marka: wg `docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md` w. 39.
    Marta bez odbioru, więc bez referencji. M10_mirrored nie ma na Git, więc bez referencji.
 2. **UJ8-14 i UJ8-20** nie mają FIX, a obraz jest dobry, więc wypadają z poprawek Seedream. Zostają do odbioru przez sesję weryfikacyjną.
