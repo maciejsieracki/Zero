@@ -1315,3 +1315,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Weryfikacja klatek i paczek obrazów (także od innych wykonawców) jest w sesji graficznej. Procedura: media/grafika_api/ORKIESTRACJA_WERYFIKACJI.md na claude/grafika-api.
 - Orkiestrator prowadzi tylko kontrolę dokumentów (brief, karty, instrukcje, paczki poprawek, tematy PORZADKI), scala wyniki i daje sygnały startu dla klatek zależnych od dokumentów.
 - Zadanie 91 (weryfikacja paczki 01, 4 węzły) uznaję za historię. Nowe oceny klatek prowadzi już tylko sesja graficzna.
+
+### NOTA ORKIESTRATORA (2026-12-10) — zamknięcie PORZADKI-sc7-sc8-02
+- FC po r5: PRZYJĘTA (0b84b59). Eval r5 PASS (4178299). Macierz DIFF 0, skan 0 błędów.
+- Najsłabszy element: wiersz §6 paczki 01 wszedł bez noty i został zalegalizowany dopiero po fakcie (nota 16a46ab). Lekcja: zmiana poza zakresem noty wymaga noty PRZED rundą, nie po niej.
+- Kanon drzwi laboratorium = ściana S, na wschód od środka (w K4 kadr-LEWO) obowiązuje w karcie P2, paczce 01 §3.3 i REJESTR_UWAG K-005.
+- Skutki: UJ8-11 zwolnione dla sesji graficznej (GRAF-API-004 krok 3). Start GRAF-sc7-D2-BRIEF (zapis zlecenia 5c361d8), runda 1.
+- Czat-agent właściciela potrzebuje nowej wersji paczki poprawek 01 (ZIP bez zmian).
