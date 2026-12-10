@@ -4,9 +4,7 @@
  "zrodlo_fix": "G",
  "model_generacji": "5.5",
  "pilot": [
-  "UJ8-02_START",
-  "UJ8-16_START",
-  "UJ9-16_START"
+  "UJ8-16_START"
  ],
  "limit_slow": 650,
  "limit_slow_zrodlo": "EVAL_G_r1 U1: brak limitu Seedream w repo (ryzyko obciecia); limit wlasny, kod 2",
@@ -307,6 +305,28 @@
    ],
    "odbior_wymagany": 2
   },
+  "K2_V2": {
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K2_v2.jpg",
+   "sha256": "8981b7b6603a1fb2ea190a1ef95e92199b24b3fae8d172529924b7829d1379da",
+   "istnieje": true,
+   "rola": "the same laboratory from this camera corner: blackboard at the left edge, windows, lamp table and door; not the bench position or the chairs",
+   "odbior": [
+    "autobot/DECYZJE.md:1797",
+    "media/referencje/INWENTARZ_REF_sc7_sc8.md:49"
+   ],
+   "odbior_wymagany": 2
+  },
+  "TABLICA_B": {
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_tablica_B_v3.jpg",
+   "sha256": "207465d6b99202350b3667f5e1731fd197e62a4f41e7d6909926ceaa54cad1ad",
+   "istnieje": true,
+   "rola": "the chalk drawing on the blackboard only, not its camera or chalk sticks",
+   "odbior": [
+    "autobot/DECYZJE.md:1797",
+    "media/referencje/INWENTARZ_REF_sc7_sc8.md:51"
+   ],
+   "odbior_wymagany": 2
+  },
   "DYZURNA": {
    "plik": "media/referencje/postacie/DYZURNA_30_glowny.jpg",
    "sha256": "0b78186bf22069a79ed81b6b06f54b5ddaf4f1bcee125e59346ebb2e2383f485",
@@ -531,7 +551,7 @@
     "5.5": 0.059,
     "5.0-flash": 0.018
    },
-   "pilot": true,
+   "pilot": false,
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:292",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:297",
    "podstawienia": [
@@ -1652,13 +1672,25 @@
      "sha256": "582565ae43e7de81f58e7d1fe2c58bd5eec5dbf8e1c1b9ac0025a5135087a178"
     }
    ],
-   "blokada": null,
+   "blokada": {
+    "powod": "w kolejce grafika (tabela A, paczka 02 de4b822): pilot wstrzymany do potwierdzenia grafika",
+    "zrodlo": "media/grafika_brief/INSTRUKCJA_DLA_CZATU.md:109",
+    "zdjeta": null
+   },
    "konflikty": [],
-   "prompt": "MODE: new picture from this text; attached images are references, not drafts.\nREQUIRED (overrides the description): Both wooden chairs stand about one and a half metres from the blackboard wall. Vera wears black flat shoes without heels, not pumps. Marek's mouth is closed, lips together, drawn at its natural full width. Layout: the blackboard along the LEFT frame edge, two windows, the closed door (hinges left, handle right), the laboratory bench frame-RIGHT. Marek's hands rest on the pile of paper sheets.\nIMAGES: 1) the laboratory (look only, not its camera or layout). 2) Vera reference (face, hair, clothes). 3) Marek reference (face, hair, clothes).\nDESCRIPTION: STYLE: modern Japanese anime/manga, clean line art, soft cel shading, detailed hand-painted feature-film anime backgrounds, natural semi-realistic proportions, muted natural colours, no photographic look; drawing style of the attached images. FORMAT: one single 16:9 landscape still, full frame. TIME AND LIGHT: Warsaw, about 29 years ago, late evening; only warm desk lamps, no overhead fluorescent lights; dark windows, night city lights; slightly warm-desaturated, faded warm-neutral palette (beige, faded gold, olive, matte brown) between cold and warm. No modern computers, no smartphones. PROPS IN THE LAB (exact counts): ONE green blackboard, abstract schematic of rectangles and arrows in white and yellow chalk, NO letters or numbers; ONE white and ONE yellow chalk stick; TWO plain wooden chairs about one and a half metres in front of the board, seats facing it, about half a metre apart; ONE loose pile of paper sheets on the long laboratory bench with drawers along the side wall; desk lamps; ONE plain smooth wooden door in the wall opposite the blackboard, lever handle on the RIGHT of the leaf seen from inside, hinges left, opening into the room. CAMERA K2: in the corner by the laboratory benches next to the LEFT end of the blackboard, looking diagonally back into the room; the blackboard runs along the LEFT edge of the frame; in the background two tall dark windows with night city lights and the wall with the closed wooden door. CHARACTERS: Marek, about 41 (the man in the attached Marek reference, same face and clothes): clean-shaven; short dark-brown slightly tousled hair; grey-olive shirt with a chest pocket, sleeves rolled up; black trousers; dark-grey shoes; no tie, glasses or jewellery. Vera, about 35 (the woman in the attached Vera reference, same face and clothes): tall, fair skin, no make-up; light-blond hair pinned back; navy top; dark-graphite straight trousers; no apron, no jewellery. SHOT: medium shot: Marek stands at the laboratory bench, turned to it, face in three-quarter view from the front-right, eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands; Vera sits farther away at the LEFT frame edge, softly out of focus, looking at him. Matter-of-fact face. RULES: EXACTLY TWO people in the whole frame, each appears ONCE; nobody close to the camera, no shoulder or head in the foreground. All mouths CLOSED, lips together; five fingers on each visible hand; sides are frame-left / frame-right (the viewer's); furniture is solid, nobody passes through it; papers and screens unreadable; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, Vera in the foreground",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts.\nREQUIRED (overrides the description): Both wooden chairs stand about one and a half metres from the blackboard wall. Vera wears black flat shoes without heels, not pumps. Marek's mouth is closed, lips together, drawn at its natural full width. Layout: the blackboard along the LEFT frame edge, two windows, the closed door (hinges left, handle right), the laboratory bench frame-RIGHT. Marek's hands rest on the pile of paper sheets. The long bench with drawers stands ONLY along the west wall, frame-RIGHT near the camera; no bench on the door wall. Free floor about one and a half metres from the chairs to the bench; a clear path from Vera's chair to the door. ONE white and ONE yellow chalk stick lie on the blackboard ledge.\nIMAGES: 1) the laboratory (look only, not its camera or layout). 2) the same laboratory from this camera corner: blackboard at the left edge, windows, lamp table and door; not the bench position or the chairs. 3) the chalk drawing on the blackboard only, not its camera or chalk sticks. 4) Vera reference (face, hair, clothes). 5) Marek reference (face, hair, clothes).\nDESCRIPTION: STYLE: modern Japanese anime/manga, clean line art, soft cel shading, detailed hand-painted feature-film anime backgrounds, natural semi-realistic proportions, muted natural colours, no photographic look; drawing style of the attached images. FORMAT: one single 16:9 landscape still, full frame. TIME AND LIGHT: Warsaw, about 29 years ago, late evening; only warm desk lamps, no overhead fluorescent lights; dark windows, night city lights; slightly warm-desaturated, faded warm-neutral palette (beige, faded gold, olive, matte brown) between cold and warm. No modern computers, no smartphones. PROPS IN THE LAB (exact counts): ONE green blackboard, abstract schematic of rectangles and arrows in white and yellow chalk, NO letters or numbers; ONE white and ONE yellow chalk stick; TWO plain wooden chairs about one and a half metres in front of the board, seats facing it, about half a metre apart; ONE loose pile of paper sheets on the long laboratory bench with drawers along the side wall; desk lamps; ONE plain smooth wooden door in the wall opposite the blackboard, lever handle on the RIGHT of the leaf seen from inside, hinges left, opening into the room. CAMERA K2: in the corner by the laboratory benches next to the LEFT end of the blackboard, looking diagonally back into the room; the blackboard runs along the LEFT edge of the frame; in the background two tall dark windows with night city lights and the wall with the closed wooden door. CHARACTERS: Marek, about 41 (the man in the attached Marek reference, same face and clothes): clean-shaven; short dark-brown slightly tousled hair; grey-olive shirt with a chest pocket, sleeves rolled up; black trousers; dark-grey shoes; no tie, glasses or jewellery. Vera, about 35 (the woman in the attached Vera reference, same face and clothes): tall, fair skin, no make-up; light-blond hair pinned back; navy top; dark-graphite straight trousers; no apron, no jewellery. SHOT: medium shot: Marek stands at the laboratory bench, turned to it, face in three-quarter view from the front-right, eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands; Vera sits farther away at the LEFT frame edge, softly out of focus, looking at him. Matter-of-fact face. RULES: EXACTLY TWO people in the whole frame, each appears ONCE; nobody close to the camera, no shoulder or head in the foreground. All mouths CLOSED, lips together; five fingers on each visible hand; sides are frame-left / frame-right (the viewer's); furniture is solid, nobody passes through it; papers and screens unreadable; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, Vera in the foreground",
    "obrazy_zadania": [
     {
      "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
      "sha256": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3"
+    },
+    {
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K2_v2.jpg",
+     "sha256": "8981b7b6603a1fb2ea190a1ef95e92199b24b3fae8d172529924b7829d1379da"
+    },
+    {
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_tablica_B_v3.jpg",
+     "sha256": "207465d6b99202350b3667f5e1731fd197e62a4f41e7d6909926ceaa54cad1ad"
     },
     {
      "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
@@ -1670,7 +1702,7 @@
     }
    ],
    "koszt_usd": {
-    "5.5": 0.059,
+    "5.5": 0.075,
     "5.0-flash": 0.018
    },
    "pilot": true,
@@ -1782,6 +1814,29 @@
       "Marek (twarz, koszula, dłonie na stosie)"
      ],
      "tekst_en": "Marek's hands rest on the pile of paper sheets."
+    },
+    {
+     "zrodlo": "autobot/DECYZJE.md:1797",
+     "fragment_zrodla": [
+      "blat tylko pod ścianą W",
+      "K2 v2 nie jest wejściem obrazowym klatek z widocznym blatem"
+     ],
+     "tekst_en": "The long bench with drawers stands ONLY along the west wall, frame-RIGHT near the camera; no bench on the door wall."
+    },
+    {
+     "zrodlo": "docs/produkcja/wideo/KARTY_UJEC_P2.md:166",
+     "fragment_zrodla": [
+      "blatu zachodniego ok. 1,5 m",
+      "od krzesła Very do drzwi"
+     ],
+     "tekst_en": "Free floor about one and a half metres from the chairs to the bench; a clear path from Vera's chair to the door."
+    },
+    {
+     "zrodlo": "autobot/DECYZJE.md:1797",
+     "fragment_zrodla": [
+      "kredy 1+1"
+     ],
+     "tekst_en": "ONE white and ONE yellow chalk stick lie on the blackboard ledge."
     }
    ],
    "negatyw_g": [],
@@ -1794,6 +1849,28 @@
      "odbior": [
       "autobot/DECYZJE.md:1643",
       "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
+     ],
+     "istnieje": true
+    },
+    {
+     "id": "K2_V2",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K2_v2.jpg",
+     "sha256": "8981b7b6603a1fb2ea190a1ef95e92199b24b3fae8d172529924b7829d1379da",
+     "rola": "the same laboratory from this camera corner: blackboard at the left edge, windows, lamp table and door; not the bench position or the chairs",
+     "odbior": [
+      "autobot/DECYZJE.md:1797",
+      "media/referencje/INWENTARZ_REF_sc7_sc8.md:49"
+     ],
+     "istnieje": true
+    },
+    {
+     "id": "TABLICA_B",
+     "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_tablica_B_v3.jpg",
+     "sha256": "207465d6b99202350b3667f5e1731fd197e62a4f41e7d6909926ceaa54cad1ad",
+     "rola": "the chalk drawing on the blackboard only, not its camera or chalk sticks",
+     "odbior": [
+      "autobot/DECYZJE.md:1797",
+      "media/referencje/INWENTARZ_REF_sc7_sc8.md:51"
      ],
      "istnieje": true
     },
@@ -1822,7 +1899,7 @@
      "istnieje": true
     }
    ],
-   "slowa": 549,
+   "slowa": 644,
    "limit_slow": 650,
    "za_dlugi": false,
    "rozstrzygniete": [],
@@ -3818,7 +3895,7 @@
     "5.5": 0.059,
     "5.0-flash": 0.018
    },
-   "pilot": true,
+   "pilot": false,
    "zrodlo_opisu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:967",
    "zrodlo_negatywu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:973",
    "podstawienia": [
