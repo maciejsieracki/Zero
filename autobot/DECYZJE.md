@@ -1350,3 +1350,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - UJ8-27 START R4 (26b97c5): BLOCK i WAIT. Decyzja techniczna, ta sama zasada co dla UJ8-12: jeśli do 21:00 nie przyjdzie nowsza wersja od właściciela albo jego czatu, klatkę przejmuje sesja graficzna. Robi pełną generację według bloku 26 briefu i FIX z FC, a licznik prowadzi dalej, bez zerowania.
 - Scalenie zapisów z claude/grafika-api (weryfikacje i GRAF-API-007, czyli miara ust) nastąpi po FC GRAF-API-007, bo jej zmiany w dokumentach są jeszcze w ocenie.
 - Zmiana statusu UJ8-25 START na PRZYJĘTY w briefie, rejestrze uwag i macierzy: osobny temat dokumentowy razem z kolejnymi przyjęciami (zbiorczo, żeby nie robić macierzy po każdej klatce).
+
+## ECHO-247 (2026-12-10) — poprawki grafik robi sesja graficzna
+- Właściciel: „Okej, zleciłem drugiej sesji, żeby robił poprawki do grafik. Niech się wdroży.”
+- ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem, jeśli intencja była inna): „druga sesja” to sesja graficzna (ZERO — grafiki, gałąź claude/grafika-api). Od teraz to ona jest wykonawcą poprawek klatek: UJ8-12 (RUN 2/5), UJ8-27 (R4), uzupełnienie manifestu eksportów UJ8-22/-26/-30, UJ8-24 START v2 (K-010) i pozostałe pozycje paczki 01 i tabeli A. Termin 21:00 przestaje dotyczyć przejęcia tych klatek; dotyczy już tylko dostępu do API generowania. Czat właściciela nie jest już domyślnym wykonawcą poprawek. Jeśli mimo to wrzuci klatkę, sesja ją weryfikuje i nie generuje jej drugi raz.
+- Wdrożenie: sesja czyta autobot/SESJA_GRAFICZNA.md, GRAF-API-004, paczkę poprawek 01 (§0.6, §3, §4), REJESTR_UWAG_WIDEO_DO_KLATEK, brief sc7–8 i bloki FIX z FC GRAF-API-005/-006. Limit 1+5 na klatkę, liczniki kontynuowane.
