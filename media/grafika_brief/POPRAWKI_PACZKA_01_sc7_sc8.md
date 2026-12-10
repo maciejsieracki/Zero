@@ -27,8 +27,8 @@
 | # | Frame | Brief block | Section | Attaches the result of a held block? |
 |---|---|---|---|---|
 | 1 | UJ8-01 START → `E01_SC07_UJ8-01_start_v3.png` | 1 | 3.1 | no — attaches only M09, the package-01 file and the STYL frames |
-| 2 | UJ8-04 START → `E01_SC07_UJ8-04_start_v2.png` | 4 | 3.2 | no — M09, Marek references, package-01 UJ8-04 (framing guide and Marek's TRUE pose only; full regeneration, not a base) and accepted UJ8-10, STYL [PORZADKI-sc7-sc8-04 r1: was „no — M09, Marek references, package-01 UJ8-04 and accepted UJ8-10, STYL”] |
-| 3 | UJ8-11 START → `E01_SC07_UJ8-11_start_v2.png` | 10 | 3.3 | no — M09, Vera and Marek references, package-01 UJ8-11 (framing guide only) and UJ8-12, `M09…widok_S` (door position only; the blackboard on the RIGHT wall of that image is NOT valid), STYL [PORZADKI-sc7-sc8-02 r3: was „… package-01 UJ8-11 and UJ8-12, STYL”]; R5 `DOWOD_UJ8-11_R5_native.png` (framing, poses and door side only; never the mouths) [PORZADKI-sc7-sc8-04 r1: R5 added] |
+| 2 | UJ8-04 START → `E01_SC07_UJ8-04_start_v3.png` [PORZADKI-sc7-sc8-04 r2: was „`E01_SC07_UJ8-04_start_v2.png`”] | 4 | 3.2 | no — M09, Marek references, package-01 UJ8-04 (framing guide and Marek's TRUE pose only; full regeneration, not a base) and accepted UJ8-10, STYL [PORZADKI-sc7-sc8-04 r1: was „no — M09, Marek references, package-01 UJ8-04 and accepted UJ8-10, STYL”] |
+| 3 | UJ8-11 START → `E01_SC07_UJ8-11_start_v3.png` [PORZADKI-sc7-sc8-04 r2: was „`E01_SC07_UJ8-11_start_v2.png`”] | 10 | 3.3 | no — M09, Vera and Marek references, package-01 UJ8-11 (framing guide only) and UJ8-12, `M09…widok_S` (door position only; the blackboard on the RIGHT wall of that image is NOT valid), STYL [PORZADKI-sc7-sc8-02 r3: was „… package-01 UJ8-11 and UJ8-12, STYL”]; R5 `DOWOD_UJ8-11_R5_native.png` (framing, poses and door side only; never the mouths) [PORZADKI-sc7-sc8-04 r1: R5 added] |
 | 4 | UJ8-12 START → `E01_SC07_UJ8-12_start_v2.png` | 11 | 3.4 | no — M09, Vera references, package-01 UJ8-12, STYL |
 | 5 | UJ8-20 START → `E01_SC07_UJ8-20_start_v2.png` | 19 | 3.5 | no — M10_mirrored, Vera and Marek references, package-01 UJ8-20, STYL |
 | 6 | UJ8-23 START → `E01_SC07_UJ8-23_start_v2.png` | 22 start | 3.6 | no — M10_mirrored, references, package-01 UJ8-20 / UJ8-23 / UJ8-24 START (UJ8-24 START is not held), STYL |
@@ -80,7 +80,11 @@ Each frame has at most **5 evaluated passes**. The counter started with the firs
 | UJ8-01 | r1 on `E01_SC07_UJ8-01_start.png` (commit `b902682`) | package 01 | **pass 3 of 5** |
 | UJ9-02 | r1 on `E01_SC08_UJ9-02_start.png` (commit `b902682`) | package 01 | **pass 3 of 5** |
 | UJ9-03 | r1 on `E01_SC08_UJ9-03_start.png` (commit `b902682`) | (not delivered) | **pass 2 of 5** |
-| the other 14 rejected frames | package 01 | — | **pass 2 of 5** |
+| UJ8-04 | package 01 | `E01_SC07_UJ8-04_start_v2.png` (FC GRAF-API-010: BLOCK) | **pass 3 of 5** |
+| UJ8-11 | package 01 | `E01_SC07_UJ8-11_start_v2.png` (FC GRAF-API-009: BLOCK) | **pass 3 of 5** |
+| the other 12 rejected frames | package 01 | — | **pass 2 of 5** |
+
+[PORZADKI-sc7-sc8-04 r2: rows UJ8-04 and UJ8-11 added (counters from STATUS_WERYFIKACJI_2026-12-10, section C); was „| the other 14 rejected frames | package 01 | — | **pass 2 of 5** |”]
 | the 4 accepted frames | package 01 (ACCEPTED) | — | export only, no new pass |
 
 ### 0.2 Files: never overwrite
@@ -152,9 +156,9 @@ Fix types: **local edit** · **full regeneration** · **export 1920×1080 only**
 | # | Frame | FC verdict (node) | Fix type | Can be done now? | Pass | Output file |
 |---|---|---|---|---|---|---|
 | 1 | UJ8-01 START | REJECTED (a) | local edit with new mask geometry; full regeneration if any trace remains | **yes** | 3/5 | `E01_SC07_UJ8-01_start_v3.png` |
-| 2 | UJ8-04 START | REJECTED (a) | full regeneration, no mask (see 3.2) [PORZADKI-sc7-sc8-04 r1: was „local edit”] | **yes** | 2/5 | `E01_SC07_UJ8-04_start_v2.png` |
+| 2 | UJ8-04 START | REJECTED (a) | full regeneration, no mask (see 3.2) [PORZADKI-sc7-sc8-04 r1: was „local edit”] | **yes** | 3/5 | `E01_SC07_UJ8-04_start_v3.png` [PORZADKI-sc7-sc8-04 r2: was „2/5”, „`E01_SC07_UJ8-04_start_v2.png`”] |
 | 3 | UJ8-10 START | **ACCEPTED** (a) | export 1920×1080 only | **yes** | — | `E01_SC07_UJ8-10_start_1920x1080.png` |
-| 4 | UJ8-11 START | REJECTED (a) | full regeneration (door moves to frame-LEFT, see 3.3) [PORZADKI-sc7-sc8-02 r3: was „local edit”] | **yes** | 2/5 | `E01_SC07_UJ8-11_start_v2.png` |
+| 4 | UJ8-11 START | REJECTED (a) | full regeneration (door moves to frame-LEFT, see 3.3) [PORZADKI-sc7-sc8-02 r3: was „local edit”] | **yes** | 3/5 | `E01_SC07_UJ8-11_start_v3.png` [PORZADKI-sc7-sc8-04 r2: was „2/5”, „`E01_SC07_UJ8-11_start_v2.png`”] |
 | 5 | UJ8-12 START | REJECTED (a) | local edit | **yes** | 2/5 | `E01_SC07_UJ8-12_start_v2.png` |
 | 6 | UJ8-20 START | REJECTED (b) | local edit | **yes** | 2/5 | `E01_SC07_UJ8-20_start_v2.png` |
 | 7 | UJ8-22 START | **ACCEPTED** (b) | export 1920×1080 only | **yes** | — | `E01_SC07_UJ8-22_start_1920x1080.png` |
@@ -265,7 +269,9 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 ---
 
-### 3.2 UJ8-04 START — block 4, camera K2, Marek close-up — REJECTED (FC P01-a; the Evaluator had CLEAR, FC overrules) — pass 2 of 5
+### 3.2 UJ8-04 START — block 4, camera K2, Marek close-up — REJECTED (FC P01-a; the Evaluator had CLEAR, FC overrules; v2 BLOCK, FC GRAF-API-010) — pass 3 of 5
+
+[PORZADKI-sc7-sc8-04 r2: was „3.2 UJ8-04 START — block 4, camera K2, Marek close-up — REJECTED (FC P01-a; the Evaluator had CLEAR, FC overrules) — pass 2 of 5”]
 
 Checked file: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-04_start.png (1672×941, SHA-256 `16dc0b42cae6b9e094468f267e2d2aebc20043a7fe2f2f7fcd646c8752e89b45`). Register: WIDEO-E01-K-004. Marek speaks in this shot (mouth window 2.00–8.43 s).
 
@@ -340,11 +346,13 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 - [ ] K-36 anchors: blackboard edge at the frame-left, sill line and outer window corners close to their positions in package 01 (framing guide); the pillar NOT as wide as in package 01. [PORZADKI-sc7-sc8-04 r1: was „K-36 anchors: blackboard edge, sill line and outer window corners at the same positions as in package 01.”]
 - [ ] Export 1920×1080 RGB.
 
-**(h) Output:** `E01_SC07_UJ8-04_start_v2.png` + `.md` (RUN: 2 of 5).
+**(h) Output:** `E01_SC07_UJ8-04_start_v3.png` + `.md` (RUN: 3 of 5); never overwrite `E01_SC07_UJ8-04_start_v2.png` (0.2). [PORZADKI-sc7-sc8-04 r2: was „`E01_SC07_UJ8-04_start_v2.png` + `.md` (RUN: 2 of 5).”]
 
 ---
 
-### 3.3 UJ8-11 START — block 10, camera K4, close two-shot — REJECTED (FC P01-a) — pass 2 of 5
+### 3.3 UJ8-11 START — block 10, camera K4, close two-shot — REJECTED (FC P01-a; v2 BLOCK, FC GRAF-API-009) — pass 3 of 5
+
+[PORZADKI-sc7-sc8-04 r2: was „3.3 UJ8-11 START — block 10, camera K4, close two-shot — REJECTED (FC P01-a) — pass 2 of 5”]
 
 Checked file: https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-11_start.png (1672×941, SHA-256 `c73b1d429072397b00e7a9b9ce5acd251a3806255f6b3af188f8cbb3c7a7c536`). Register: WIDEO-E01-K-005.
 
@@ -419,7 +427,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 - [ ] K-17: nobody speaks in this shot; both mouths closed. K-36 anchors: window frame at the left edge, chair backs, Vera left / Marek right as in package 01; the door handle NOT where package 01 had it (it moves to the left half). [PORZADKI-sc7-sc8-02 r2: was „handle position equal to package 01”]
 - [ ] Export 1920×1080 RGB.
 
-**(h) Output:** `E01_SC07_UJ8-11_start_v2.png` + `.md` (RUN: 2 of 5).
+**(h) Output:** `E01_SC07_UJ8-11_start_v3.png` + `.md` (RUN: 3 of 5); never overwrite `E01_SC07_UJ8-11_start_v2.png` (0.2). [PORZADKI-sc7-sc8-04 r2: was „`E01_SC07_UJ8-11_start_v2.png` + `.md` (RUN: 2 of 5).”]
 
 ---
 
