@@ -1631,3 +1631,8 @@ N4 zostaje bez zmian.
   - kandydaci API do porównania z Seedream: Nano Banana 3 i FLUX 3 Klein przez API; próba wymaga nowego konta i zgody właściciela na kwotę.
 - Właściciel 2026-12-10: „Być może będzie to dobre i nie trzeba będzie używać niczego innego” (o Seedream). Alternatywy zostają w zapasie.
 - Licencje przed publikacją: temat LICENCJE-KLATKI.
+
+### Polecenie właściciela (2026-12-10): to, co dostarczył wykonawca GPT, wykorzystać po weryfikacji
+- **Właściciel (dosłownie):** „No ale jeżeli coś przyszło to już to można wykorzystać, tylko trzeba to zweryfikować przez Autobot. Zleć to do grafiki.”
+- **Wykonanie:** zleciłem sesji weryfikacyjnej pełną weryfikację EVAL → FC wszystkich niezweryfikowanych dostaw wykonawcy GPT: UJ9-17 R4, ostatnią paczkę i każdy obraz po FC a198866.
+- Klatki przyjęte przez FC wchodzą do paczki. Klatki odrzucone trafiają do sekcji F i do poprawek przez Seedream (ECHO-254/256).
