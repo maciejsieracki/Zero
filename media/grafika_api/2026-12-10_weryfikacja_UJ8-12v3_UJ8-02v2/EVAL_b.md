@@ -27,15 +27,15 @@ Punkt zbiegu ściany z tablicą: przecięcie listwy (1470,700)→(1745,1080) i p
 - Kanon: tablica N, blat ciągły na W, drzwi na S, czyli „ONE plain smooth wooden door in the wall opposite the blackboard” (brief blok 2, §4.1, karta §1; nota 17309b6/kanon `widok_S`: S, na wschód od środka). W v2 drzwi stoją na ścianie W, a blat na S. **Drzwi i blat zamieniły się ścianami.** V-29/G-02, V-35/G-08, V-56/K-37, B-228: FALSE.
 - Z K1 (narożnik NE, przy prawym końcu tablicy) drzwi na S „na wschód od środka” muszą wypaść na lewej ścianie, bliżej kamery niż jej środek. Nie mogą stać na ścianie czołowej przy narożniku z tablicą.
 - Kadr jest osiowy (jeden punkt zbiegu, ściana tylna na wprost), a K1 ma patrzeć „diagonally back into the room” (V-49): FALSE (to ten sam błąd).
-- Układ „drzwi na wprost, wyłącznik po prawej od drzwi, tablica na prawej ścianie” powtarza `M09…widok_S`, czyli widok, który karta §1 i brief §4.1 uznają za niespójny i zakazują (V-40).
-- Brak przyjętej klatki K1 do porównania: UJ8-03, -05/06, -09, -17 z paczki 02 mają BLOCK i są niespójne między sobą (`sasiedzi_K1.png`). Rozstrzyga tekst karty, jak w FC_P02 dla UJ8-05/06.
+- Układ powtarza zakazany, niespójny `M09…widok_S` (drzwi na wprost, wyłącznik obok, tablica z prawej; V-40).
+- Przyjętej klatki K1 brak (sąsiedzi z P02 mają BLOCK, `sasiedzi_K1.png`); rozstrzyga tekst karty, jak w FC_P02.
 
 ## Checklista §3 (skrót; TRUE, jeśli nie zaznaczono inaczej)
 - **A:** V-01 TRUE; V-02 TRUE; V-03/V-04 n/d (pełna regeneracja, nie łata; brak masek, bo nie było retuszu, do potwierdzenia w paczce); V-05 TRUE (krzesło ok. wysokości kolana, skrzydło drzwi ok. 0,9 m).
 - **B:** V-06, V-07 (jedna ciepła lampka, bez świetlówek), V-08 TRUE.
 - **C:** V-09: 2 osoby, każda raz. V-10 TRUE. V-11–V-14 TRUE (`twarze_vs_wzorce.png`: Vera blond upięta, granatowa bluzka, grafitowe spodnie, czarne płaskie buty; Marek szarooliwkowa koszula z kieszenią, rękawy podwinięte, ciemnoszare buty). V-16: 5 palców przy widocznych dłoniach. V-17: usta zamknięte, szerokość (48eb079) Vera ok. 15 px, Marek ok. 17 px; ujęcie bez mowy, więc sprawdzam tylko „zamknięte” (K-51): TRUE. V-18 TRUE. **V-19: FALSE** (dystans Very). V-20 TRUE (oboje patrzą na tablicę). V-21 TRUE. V-22 TRUE: Vera żółta kreda w dłoni od bliższego barku (prawa, x≈1150, y≈680), Marek biała kreda w prawej, ramię przez pierś (`marek_tors_x2.png`).
 - **D:** V-23: 1 biała i 1 żółta kreda, półka pusta (`polka.png`), 2 krzesła, 1 stos kartek, 1 tablica. V-24, V-25: krzesła puste, za nimi TRUE. V-27 TRUE.
-- **E:** V-28 mapa z karty §1. V-29: FALSE (ściana). V-30–V-33 TRUE (klamka-dźwignia po prawej, zawiasy po lewej, zamknięte). **V-35, V-36, V-39/V-40, V-55/V-56: FALSE** (rzut). V-37 TRUE. V-38 krzesła 1,8–1,9 m, uwaga bez wagi FAIL.
+- **E:** V-28 mapa z karty §1. V-29: FALSE (ściana). V-30–V-33 TRUE (klamka-dźwignia po prawej, zawiasy po lewej, zamknięte). **V-35, V-36, V-39/V-40, V-55/V-56: FALSE** (rzut). V-37 TRUE.
 - **F:** V-44/V-45 TRUE: tablica bez liter i cyfr, kartki nieczytelne.
 - **G:** V-46/V-47 TRUE.
 - **H:** **V-49 FALSE** (oś kamery). V-50 n/d (brak przyjętych sąsiadów K1).
@@ -57,5 +57,10 @@ FIX for E01_SC07_UJ8-02_start_v2.png: change ONLY the following and keep everyth
 Do NOT: put the door on the far wall next to the board; put the bench opposite the board; add a second door; move the camera axis parallel to the board.
 Input images: E01_SC07_UJ8-02_start_v2.png + M09_UW_LABORATORIUM_TABLICA_glowny.jpg + M09…widok_S (door only).
 ```
+
+## Po werdykcie: pliki wykonawcy (`_v2.md`, `_produkcja.md`)
+- K-52: plik natywny, skala, SHA, prompt i negatyw dosłownie są w paczce. Parametry podane jako „seed, sampler, steps niedostępne” (generator wbudowany), maski: brak retuszu. TRUE, z uwagą formalną bez numeru rejestru.
+- Wykonawca opisuje lewą ścianę jako W, a ścianę czołową jako S („southern door on a separate perpendicular plane”). Geometria obrazu temu przeczy: ściana czołowa styka się w narożniku ze ścianą z tablicą (N), więc jest ścianą W, a nie S. Prompt („different angled SOUTH return wall”) zmusił generator do pokazania narożnika, ale przy osiowym kadrze ten narożnik wypadł na złej ścianie. Werdykt bez zmian.
+- Prompt miał „within ~0.5 m of board”. Wynik to ok. 1,05 m, czyli B-240 powtarza się mimo kotwicy w tekście. Wskazówka dla Obrony: dodać kotwicę obiektu akcji („opposite the gap between the two central rectangles, chalk hand can touch the board”).
 
 DEPLOY/PUSH: NIE WYKONANO
