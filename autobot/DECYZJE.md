@@ -1336,3 +1336,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - FC PRZYJĘTA (50419d9) po 2 rundach. Eval r2 PASS (62d0cad). Macierz DIFF 0, skan 0.
 - Najsłabszy element: ślady r1 przy promptach są skrócone („…”). Pełny poprzedni tekst jest w historii git (rodzic 23e2356). Lekcja do następnych zleceń: ślad „było” zawiera pełny poprzedni tekst, jak w nocie 16a46ab.
 - Skutek: sygnał D2 dla sesji graficznej obejmuje bloki 24, 26 i 27 (UJ8-25, -27, -28). Bloki 23 koniec i 28 (UJ8-24 KONIEC, UJ8-29) czekają na przyjęcie UJ8-24 START v2.
+
+### NOTA ORKIESTRATORA (2026-12-10) — K-17/K-51: co mierzymy (decyzja techniczna, wariant C)
+- Pytanie sesji graficznej (GRAF-API-006): sformułowanie „wycinek ust ≥ ok. 40 px wysokości” z B-112, powtórzone w mojej decyzji f1a8ded, nie mówi jednoznacznie, co mierzyć.
+- Decyzja: mierzymy SZEROKOŚĆ ust (od kącika do kącika) w eksporcie 1920×1080. Progi: ok. 40 px; ok. 29 px w ujęciach dwuosobowych, gdzie karta przewiduje „usta małe” (ECHO-226).
+- Podstawa: paczka 01 (K-17 w §3 i listy kontrolne) każe mierzyć szerokość ust. W tej mierze zmierzono ok. 29 px, na którym właściciel oparł ECHO-226. Tak samo mierzyli Evaluatorzy P02 i UJ8-12. Wysokość samych warg przy zamkniętych ustach jest z natury mała, więc się nie nadaje (wariant B odrzucony). Wysokość wycinka „nos–broda” nigdzie nie była stosowana (wariant A odrzucony).
+- SPROSTOWANIE: słowo „wysokości” w f1a8ded i w B-112 to nieprecyzyjne sformułowanie z mojej strony. Obowiązuje szerokość. Sesja graficzna poprawia brzmienie B-112 i K-51 w swoich rejestrach (ślad „było → jest”).
+- Skutek: UJ8-25 v2, szerokość ust ok. 84 px, spełnia K-17.
