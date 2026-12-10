@@ -374,6 +374,19 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_T07_BAZA_apteka_stojak_v1.png",
    "wejscia": 1,
    "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "B1_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "c798677b193bd91da01ab22b1d7f75b214a760cc89f2dc20a03f8174802bf85e",
+   "czas": "2026-12-10 22:54:12",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_od_drzwi_v2.png",
+   "wejscia": 2,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
   }
  ]
 }
