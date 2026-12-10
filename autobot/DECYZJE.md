@@ -1844,3 +1844,8 @@ Decyzje techniczne (ECHO-245):
 - **Licznik:** r1 FAIL (K1, K2, K3), r2 FAIL tylko K2 (EVAL 0dab0b2), r3 K2 v3 odrzucone (Operator 32b3f18). Limit 3 rund wyczerpany dla K2; licznik nie jest zerowany. Wydane w fali 0: 0,391 USD (rejestr 1,403 z 7 USD).
 - **Stan:** K1 v2, K3 v2 i UJ11-25 v1 są kandydatami (EVAL PASS) i idą do Final Control. K2 (kuchnia wieczór, kadr KC od stołu na kuchenkę) BLOCK.
 - **ZERO-FALA0-Q105 (otwarte):** jak zrobić kadr KC kuchni? A: Flash na UJ8-30 z usunięciem kobiety i krzesełka (odstępstwo od ECHO-257: Flash w edit-mode z postacią). B (rekomendacja orkiestratora): pominąć bazę K2 i zrobić UJ11-08a bezpośrednio z UJ8-30 jako referencji; koszt 0 USD za bazę, K2 nie jest potrzebna. C: przyjąć v3 jako kuchnię ogólną i poszerzyć kadr UJ11-08a. Temat K2/UJ11-08a pauzuje do odpowiedzi (ECHO-262); reszta toczy się dalej.
+
+## SEEDREAM-sc9-sc10-FALA1-BAZY — B1 wyczerpało 3 rundy; pytanie otwarte Q106 (2026-12-10)
+- **Licznik:** r1 FAIL (B1, B2), r2 B1 v2 odrzucony (fc42b0d), r3 B1 v3 (edycja Flash) i v3b (Seedream 5.5 z referencjami) odrzucone (8123f92). Limit 3 rund wyczerpany dla B1; licznik nie zerowany. B2 nie powstał (zależy od B1). BT1, BT2, BT3 PASS. Koszt całej fali 1: 0,351 USD; projekt 1,754 USD z 7.
+- **Przyczyna:** generator nie przesuwa mebli wg opisu; stolik z rośliną i lampa zostają przy kotarze, więc nie ma wolnego pasa ok. 1 m.
+- **ZERO-FALA1-Q106 (otwarte):** A: rozluźnić wymóg pasa 1 m i przyjąć najlepszą wersję (v3b) po poprawce drobiazgów. B (rekomendacja orkiestratora): zrobić nową referencję pokoju z pustym pasem (jedna nowa baza, ok. 0,10 USD), na niej B1 i B2. C: pas poprawia ręcznie grafik poza generatorem. Temat B1/B2 pauzuje do odpowiedzi (ECHO-262); reszta toczy się dalej.
