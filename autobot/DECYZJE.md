@@ -1536,3 +1536,8 @@ N4 zostaje bez zmian.
 - FC 027dbaf: PRZYJĘTA w 1 rundzie. Karty sc9 i sc10 są zgrane z przyjętym audio, więc BG-02 dla audio jest spełniony.
 - Warunek FC dla UJ11-21 i UJ11-13, czyli nachodzenia akcji na okno ust, przechodzi do tematu WIDEO-sc9-sc10-PRZYG.
 - Sprzeczność A0.3 pkt 8 w sc9 pozostaje w kolejce jako KARTY-sc9-A03.
+
+### Ślad (2026-12-10): commit 8b84ae4 objął skrócenie FC_KARTY_sc9_sc10_SYNC_01.md
+- Operator WIDEO-SHA-KLATEK zrobił `commit --amend`. Ten commit zabrał niezacommitowane skrócenie pliku FC, które autor FC wykonywał w tym samym katalogu roboczym.
+- Sprawdziłem diff 027dbaf..HEAD: 3 linie skrócone, werdykt, rozstrzygnięcia i warunki bez zmian. Przyjmuję stan HEAD jako tekst FC.
+- **Lekcja:** równoległe agenty dzielą jeden katalog roboczy. Agentom zakazuję `--amend` i `-a`. Każdy commit tylko przez `git add <własne ścieżki>`.
