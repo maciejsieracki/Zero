@@ -1,6 +1,6 @@
 # EVAL KARTY-sc9-A03 r1
 
-Evaluator (niezależny), 2026-12-10. Oceniany commit: 6ba2481. Wszystko sprawdziłem od zera: grep, diff i oba narzędzia.
+Evaluator, 2026-12-10. Commit 6ba2481, sprawdzony od zera.
 
 GOAL (dosłownie): Karta sc9 nie wstrzymuje już UJ13-07 i UJ13-09 z powodu D-S9-1. Zamiast tego podaje jedyny pozostały warunek: wygląd zdjęcia w telefonie (FA) zaakceptowany przez właściciela przed wideo (ECHO-230). Treść jest spójna we wszystkich miejscach karty.
 
@@ -24,7 +24,7 @@ Pozostałe sprawdzenia:
 - Raport ma 340 słów, GOAL podany dosłownie.
 
 ## Uwagi
-- **N1.** Pkt 8 mówi, że lista jest „ta sama” w nagłówkach briefu, w briefie sek. 6 i w analizie sek. 6. Tymczasem `ANALIZA_gotowosci_scena9_Oslo_i_T7.md` l. 88 i l. 118 nadal ma „WSTRZYMANE do D-S9-1: UJ13-07, UJ13-09”. Plik leży poza allowlistą i poza kartą, więc nie łamie GOAL. Na osobny temat albo notę orkiestratora: ślad ECHO-230 w analizie.
+- **N1.** Pkt 8 mówi, że lista jest „ta sama” w nagłówkach briefu, w briefie sek. 6 i w analizie sek. 6. Tymczasem `ANALIZA_gotowosci_scena9_Oslo_i_T7.md` l. 88 i l. 118 nadal ma „WSTRZYMANE do D-S9-1: UJ13-07, UJ13-09”. Poza allowlistą, GOAL nie złamany. Na osobny temat albo notę orkiestratora: ślad ECHO-230 w analizie.
 - **N2.** Dla czytelności przy najbliższej edycji można dodać w bloku UJ13-09 odsyłacz „warunek FA: A0.3 pkt 8”. Nie jest wymagany, bo warunek już wiąże ten blok przez sekcję nadrzędną.
 - **N3.** `DECYZJE_DO_WLASCICIELA_sc9-12.md` l. 35 nadal ma Q45 jako „BLOKADA”. To rejestr spoza tematu.
 
