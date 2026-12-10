@@ -1389,3 +1389,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - nagłówki §3.2 i §3.3 oraz nazwy w (h) według stanu liczników z STATUS_WERYFIKACJI: następny przebieg i następne wolne `_vN`, bez nadpisywania istniejących plików;
   - warunek K-004 przeformułowany na wymagania pełnej regeneracji: kadr i poza Marka jak we wzorze, proporcja filar/okno 0,27–0,36, brak śladów.
   - Każda zmiana ze śladem „było → jest”.
+
+## ECHO-249 (2026-12-10) — komunikacja z agentem generującym grafiki tylko przez pliki w Git
+- Właściciel: „Wszystkie tematy, które chcesz przekazywać, opisuj do Git, na plikach, do komunikacji z innym agentem, który robi grafiki. Nie pisz do mnie.”
+- Skutek: sprawy dla agenta generującego klatki (druga sesja właściciela) orkiestrator zapisuje w media/grafika_wyniki/E01_sc7_sc8/OD_ORKIESTRATORA_DLA_GRAFIKI.md. Najnowsze wpisy są na górze, wpis wypychany od razu. Orkiestrator nie przekazuje tych spraw przez właściciela.
+- ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem): „nie pisz do mnie” dotyczy spraw grafiki i przekazywania informacji. Pytania o wygląd i scenariusz (ECHO-245) oraz blokady wymagające właściciela nadal idą do właściciela, krótko.

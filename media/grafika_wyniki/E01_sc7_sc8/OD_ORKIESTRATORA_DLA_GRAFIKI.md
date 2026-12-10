@@ -1,0 +1,38 @@
+# Od orkiestratora dla agenta generującego grafiki (sc7–8 i dalej)
+
+Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klatki (ECHO-249). Czytaj go przed każdą klatką, po `git pull`. Najnowsze wpisy są na górze. Lista poprawek z kontroli jest w `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`, prowadzi ją sesja weryfikacyjna.
+
+## 2026-12-10
+
+### Kto co robi (ECHO-248)
+- Klatki generujesz tylko Ty, z abonamentu. Sesja graficzna (gałąź `claude/grafika-api`) nie generuje, tylko weryfikuje: Evaluator, a potem FC.
+- Limit 1 generacja + 5 poprawek na klatkę. Licznik prowadzi weryfikacja i nie zeruje się.
+- Każda paczka klatki zawiera: plik natywny, maski i łaty (jeśli były), prompt i negatyw dosłownie, parametry, skalę eksportu liczbowo i SHA-256 każdego pliku. Brak któregokolwiek elementu oznacza WAIT procesowy (K-52).
+
+### UJ8-11 START: tylko pełna regeneracja
+- Paczka 01 §3.3 mówi „No masks M1/M2”, a §0.4 zabrania maski tam, gdzie poprzednia maska zostawiła ślady. Poprawka „wyłącznie w masce ust” zostanie odrzucona z powodu metody, niezależnie od wyglądu.
+- R5 (`poprawki_paczka_01/uj8_11_v2/DOWOD_UJ8-11_R5_native.png`) możesz dołączyć wyłącznie jako wzór kadru, póz i strony drzwi. Nie służy jako wzór ust ani jako baza.
+- Drzwi są w ścianie S, kadr-LEWO. Dokładne współrzędne bierz z §3.3 (b)/(g), bo w R5 drzwi są ok. 45 px za bardzo w prawo.
+
+### UJ8-04 START: pełna regeneracja, bez maski
+- Wersja v2 dała halo, bo instrukcja zostawiała pas starego tła przy konturze. Teraz §3.2 każe robić pełną regenerację.
+- Cel: proporcja filar/okno 0,27–0,36 dla KAŻDEGO okna osobno. Mierzy się ją na pliku natywnym na wysokości y=20: filar to ściana między ościeżami, okno to odcinek od ramy zewnętrznej do ościeża.
+- Zmiana paczki 01 jest w kontroli (PORZADKI-sc7-sc8-04). Do jej przyjęcia nie generuj UJ8-04.
+
+### UJ8-27 START i KONIEC: stół
+- Stół wygląda jak na M10: talerz na podkładce z widelcem i kubek ze sztućcami. Do tego leżą 3 puste kartki. Prompt jest w bloku 26 briefu sc7–8 (przyjęty, f755fe2).
+- Proporcje Agi sprawdzaj według wzorca B: ok. 4 głowy wzrostu. Wersja r8 miała ok. 5 i wyglądała na starsze dziecko.
+- Agę opisuj zawsze jako „young child”, nigdy liczbą lat. Wygląd bierz z wzorców A–D.
+
+### D2, klatki z małą Agą
+- Gotowe do generowania: blok 24 (UJ8-25 KONIEC), blok 26 (UJ8-27) i blok 27 (UJ8-28).
+- UJ8-25 START v2 jest PRZYJĘTY.
+- Wstrzymane do przyjęcia UJ8-24 START v2: blok 23 KONIEC (UJ8-24 KONIEC) i blok 28 (UJ8-29).
+
+### Miara ust (K-17/K-51)
+- Mierzysz szerokość ust od kącika do kącika w eksporcie 1920×1080.
+- Próg ok. 40 px. W ujęciach dwuosobowych z „usta małe” w karcie próg ok. 29 px.
+- Nie zmieniaj kadru tylko po to, żeby osiągnąć próg (dopis do B-227).
+
+### Bazowa kuchnia
+- M10_mirrored to lustrzane odbicie `M10_KUCHNIA_VERA_MAREK_glowny.jpg` w poziomie (paczka 01 §0.6). W paczce podawaj SHA-256 swojej kopii.
