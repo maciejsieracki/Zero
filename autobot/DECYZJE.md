@@ -1613,3 +1613,21 @@ N4 zostaje bez zmian.
 - **Ocena merytoryczna:** FC GRAF-API-015 §4 (a198866) dopuszcza notę orkiestratora, która uchyla wymóg podania narzędzia, promptu i negatywu historycznego dawcy tęczówek. Zakres w pliku jest wąski i poprawny. Dotyczy tylko dawcy o SHA `01d49579…264a4a`, a pozostałe wymogi K-52 dla R4 (skrypt, maski, native, HD, SHA) zostają.
 - **Decyzja orkiestratora (techniczna, ECHO-245):** udzielam tego wyjątku jako własnego, w zakresie opisanym w 0996951. Zapis wiążący jest tutaj, w DECYZJE.md, a nie w pliku wykonawcy.
 - Kandydata R4 (native `530cd2f5…`, HD `7858145e…`) jeszcze nie ma w repo. Odbiór należy wyłącznie do sesji weryfikacyjnej (EVAL/FC).
+
+### Zamknięcie ZERO-RESEARCH-010 (2026-12-10) i zapis wymogów W1–W8
+- FC e9109c9: PRZYJĘTA po 2 rundach. Rozpoznanie jest na gałęzi projektu. READY_FOR_DEPLOY.
+- **Wymogi właściciela z czatu 2026-12-10, zapisane z opóźnieniem (uwaga FC):**
+  - W1: wiele obrazów wzorcowych naraz, jak Seedream;
+  - W2: API sterowane z Claude Code;
+  - W3: preferowany sprzęt właściciela;
+  - W4: sprzęt RTX 5070 12 GB, Ryzen 7 7800X3D, 64 GB RAM, Windows;
+  - W5: mało aktywnych parametrów i offload do RAM;
+  - W6: sprawdzić Qwen-Image-Edit GGUF;
+  - W7: ranking „da się / odpada” i faworyt;
+  - W8: alternatywa API dla Seedream (ECHO-254).
+  - Wymogi zawężały kryteria i nie zmieniały GOAL.
+- **Wynik:**
+  - lokalnie faworyt FLUX 3 Image Klein, pod warunkiem że prompt pisze Claude; prowadzi czat „lokalny model” (`session_01Eq7NKEk7KA62JQ4yfjf2Co`);
+  - kandydaci API do porównania z Seedream: Nano Banana 3 i FLUX 3 Klein przez API; próba wymaga nowego konta i zgody właściciela na kwotę.
+- Właściciel 2026-12-10: „Być może będzie to dobre i nie trzeba będzie używać niczego innego” (o Seedream). Alternatywy zostają w zapasie.
+- Licencje przed publikacją: temat LICENCJE-KLATKI.
