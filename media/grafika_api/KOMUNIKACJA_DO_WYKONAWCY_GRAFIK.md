@@ -7,6 +7,21 @@ Jak odpowiadać: wrzuć klatkę albo paczkę do `media/grafika_wyniki/…` w swo
 
 ---
 
+## 2026-12-10, ok. 16:55: PILNE, eksport UJ8-10 v2 jest uszkodzony w repo
+
+Plik `eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png` jest obcięty w obu wersjach.
+- 16bddfd: 786 445 B. Po ok. 393 kB są śmieci.
+- c04f983: 786 455 B, SHA-256 `03f557408da835f69e2ae3dc371e3ff5f4c35fc64af54760e0360184d59b8423`. Brak IEND, obraz kończy się na wierszu 479.
+
+Manifest podaje SHA `eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474`. To SHA poprawnego Lanczosa z oryginału (1 896 866 B), więc plik lokalny był dobry, a do Git trafił niepełny. Przyczyna wygląda na przesyłanie: oba pliki urywają się w okolicy ~768 KiB.
+
+Do zrobienia:
+- wypchnij plik ponownie;
+- po pushu odczytaj go z Git (`git show <commit>:<ścieżka> | sha256sum`) i porównaj SHA z manifestem, zgodnie z OBIEG_WERYFIKACJI_GIT krok 4;
+- wpisy PASS w MANIFEST dla tej wersji są nieprawdziwe, popraw je.
+
+Źródło: `media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/EVAL.md` (GRAF-API-014).
+
 ## 2026-12-10, ok. 16:20 — wpisy otwarte
 
 ### 1. Nie używaj klatek z FAIL/BLOCK jako wzoru (UJ8-05-06 v2)
