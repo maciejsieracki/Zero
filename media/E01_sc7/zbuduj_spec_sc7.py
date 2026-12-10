@@ -32,7 +32,7 @@ G = '../grafika_wyniki/E01_sc7_sc8/'
 # ---------------------------------------------------------------- klatki i bramka (WIDEO-SHA-KLATEK) ----------------
 # Odbior klatki wylacznie z STATUS sek. A i EVAL/FC sesji weryfikacyjnej (nie z MANIFEST dostawcy); lista odbiorow, SHA
 # i blokady karty (A0.2) w jednym miejscu: media/E01_wspolne/bramka_klatek.py.
-# UJ8-10 START: brak odbioru eksportu v2 w STATUS, SHA pliku != manifest (EVAL r1 F1, nota orkiestratora r2) -> OCZEKUJE
+# UJ8-10 START: eksport v2 PRZYJĘTA (FC GRAF-API-014 r3, SHA eed8e95e…b474; wpis ODBIORY po BRAMKA-ODBIORY-SYNC)
 sys.path.insert(0, os.path.join(H, '..', 'E01_wspolne'))
 import bramka_klatek as BR  # noqa: E402
 PREF = 'UJ8'

@@ -9,7 +9,7 @@
 - **FC P01-a…d** = `docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_{a,b,c,d}.md` (dawne przyjęcia i odrzucenia paczki 01).
 - **POPR01** = `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` (§0.1 liczniki, §1, §2, §4).
 - **REJ** = `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md` (WIDEO-E01-K-xxx i odbiory).
-- **BRAMKA** = `media/E01_wspolne/bramka_klatek.py`, słownik `ODBIORY`. Ma dokładnie 5 wpisów: UJ8-22, UJ8-25, UJ8-26, UJ8-30, UJ9-15.
+- **BRAMKA** = `media/E01_wspolne/bramka_klatek.py`, słownik `ODBIORY`. Ma dokładnie 6 wpisów: UJ8-22, UJ8-25, UJ8-26, UJ8-30, UJ9-15, UJ8-10.
 - **OD_ORK** = `media/grafika_wyniki/E01_sc7_sc8/OD_ORKIESTRATORA_DLA_GRAFIKI.md`.
 
 **Znaczenie stanów:**

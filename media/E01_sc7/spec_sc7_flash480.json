@@ -467,24 +467,23 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-10_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-10 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png",
+    "zrodlo_statusu": "STATUS sek. A w. 25 (wiersz eksportow HD, komorka 3: CLEAR FC GRAF-API-014 r3); FC_r3 w. 5 CLEAR, SHA w FC_r3 w. 9; bilans 78b97fe (STATUS w. 370)",
+    "sha_odbioru": "eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474",
+    "zrodlo_sha": "media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close-up of Marek from the chest up from the bench corner, tighter and lower than the previous shot of him, looking frame-LEFT and up at the board, not at Vera; Vera off screen. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers), two large windows with the night city lights, a long lab bench with drawers along the far wall with a lamp and loose sheets of paper, a small wooden table with a lamp in front of the windows. The only wooden door (handle on its right, hinges on its left) stays CLOSED. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. EXACTLY ONE person in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.3 s he looks at the board. Speaking window 1.50-6.74 s: he speaks quietly and sincerely, a short pause after the first clause, a hint of warmth in the corner of his mouth near the end. 6.8-11.0 s he breathes out, falls silent, keeps looking at the board, lips closed. LIP-SYNC RULE: Marek moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-10 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
