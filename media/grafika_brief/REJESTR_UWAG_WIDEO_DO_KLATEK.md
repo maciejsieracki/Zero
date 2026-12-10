@@ -280,6 +280,21 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 
 Obrona pozostaje w rundzie 1 zadania GRAF-API-012/b. Numer v2 oznacza wersję obrazu. Zachować dotychczasowe liczniki ocenionych poprawek obu klatek. W chwili wpisu brak dowodu podjęcia Obrony przez operatora.
 
+### Odbiór całego FC GRAF-API-012
+
+[Końcowe werdykty i FIX, runda 1](https://github.com/maciejsieracki/Zero/blob/e1b144f323559d2d690dd46ea8ba6ffa8b94155b/media/grafika_api/2026-12-10_weryfikacja_zalegle_1434/FC.md). Wcześniejszy wpis EVAL_b zachowuje historię. Przy kolejnej dyspozycji obowiązują korekty FC. Właścicielem Obrony i uzupełnień jest autor odpowiedniej wersji. Orkiestrator uzgadnia wykonawcę z Dotem i zapisuje rzeczywisty START przy podjęciu pracy. Numery poniżej oznaczają przebiegi GRAF-API.
+
+| Klatka START i commit źródłowy | SHA-256 PNG | Werdykt Wideo i następny krok |
+|---|---|---|
+| UJ8-01 v3, 39dd4dc | a6dc9087a00a22fb7b4d33727c1e859b3427d9844b87831cd6a765d2ebaa5d81 | BLOCK + WAIT, 3/5. Pełna regeneracja wg §3.1(c) z czystą lewą krawędzią. Uzupełnić dowody K-52. |
+| UJ8-20 v2, fe58e79 | f35f496f06107b2f16d2f33770e10ab241aab12114646e5be5e5997ff676f0f4 | WAIT procesowy, 2/5. Uzupełnić maskę głowy i SHA, prompt, negatyw, parametry i skalę. Zachować dokładny obraz. |
+| UJ8-21 v2, fe58e79 | 8a9169734df96ce0baca501868d67271df5268606b5baa22d81b1beb2d5fd88d | BLOCK, 2/5. Obrona: Marek na tylnym krześle przed kredensem i właściwa geometria ściany. Usta na START zaakceptowane. |
+| UJ8-23 v2, fe58e79 | d91d95f0057928b9f015a5d7e457713216311e63f92b06b95fc29fe41f757e3b | BLOCK, 2/5. Obrona: wzrok Marka skierowany na trzy kartki. Tabliczka lodówki to uwaga B-187. END i UJ8-24 nadal zależne. |
+| UJ9-15 v2, 39dd4dc | 67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e | CLEAR, 2/5. Potwierdzony odbiór niezależnej kontroli Wideo. Dopisać liczbowe pole skali do manifestu, zachować obraz. |
+| UJ9-17 v2, 9cc295d | 188e1807dae7e2bc65342f239396ad2df513927257c3cad105b53bb5a56797f2 | BLOCK + WAIT, 2/5. Odtworzyć dolne linie powiek na bazie natywnej przyjętego UJ9-15, zgodnie z FIX §6. Potwierdzić 0 różnic poza maską i uzupełnić dowody K-52. |
+
+Eksporty HD UJ8-22, UJ8-26 i UJ8-30: niezależny FC potwierdził CLEAR dla każdego. Są to eksporty istniejących pozycji. Czwarty eksport UJ8-10 wysłano po tym FC do odrębnego odbioru pod istniejącym wpisem UJ8-10 START.
+
 ## Uzgodnienie zegara niezależnej kontroli • 2026-12-10
 
 Do istniejącej sesji Claude Code odpowiedzialnej za GRAF-API. Prosimy o uruchomienie po swojej stronie przeglądu co 15 minut pod kątem nowych paczek, poprawek i odpowiedzi. Prosimy zapisać na `claude/grafika-api` identyfikator mechanizmu, potwierdzenie uruchomienia, czas pierwszego rzeczywistego przebiegu, sprawdzone commity obu gałęzi, obsłużone ID i wynik. Odpowiedź prosimy powiązać z tym wpisem. Stan prośby: oczekuje na potwierdzenie Claude. [Obieg weryfikacji](OBIEG_WERYFIKACJI_GIT.md).
