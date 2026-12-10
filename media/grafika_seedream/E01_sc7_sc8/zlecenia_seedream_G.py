@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zlecenia Seedream 5.5 wg sekcji G STATUS (temat KLATKI-sc7-sc8-SEEDREAM-G, ECHO-258), runda 2.
+"""Zlecenia Seedream 5.5 wg sekcji G STATUS (temat KLATKI-sc7-sc8-SEEDREAM-G, ECHO-258), runda 3 (limit 550, K1/K2 doslownie, M10_mirrored pochodna).
 
 Nowy skrypt obok `zlecenia_seedream_sc7_sc8.py` (stary skrypt, jego JSON i wyniki `wyniki/pilot/` bez zmian).
 
@@ -43,9 +43,10 @@ LIMIT_LACZNY_USD = 7.0   # ECHO-254
 LIMIT_PILOTA_USD = 0.30  # ECHO-258 (tresc A: limit 0,30 USD)
 PILOT = ('UJ8-02_START', 'UJ8-16_START', 'UJ9-16_START')   # EVAL_G_r1 U3: lista pilota w kodzie, inna klatka -> kod 2
 # EVAL_G_r1 U1: w repo brak udokumentowanego limitu dlugosci promptu Seedream (RYZYKO: obciecie po stronie API).
-# Twardy limit w kodzie: prompt dluzszy niz LIMIT_SLOW slow -> --generuj odmawia z kodem 2. Limit 500, nie 400: UJ8-02
-# (4 poprawki G, dwie postacie) po skrotach ma ~490 slow; nizej trzeba by ciac tresc zrodla (RAPORT_G_r2).
-LIMIT_SLOW = 500
+# Twardy limit w kodzie: prompt dluzszy niz LIMIT_SLOW slow -> --generuj odmawia z kodem 2. Limit 550: decyzja
+# orkiestratora przed runda 3 (DECYZJE w. 1747: wiernosc zrodlu przed liczba slow). Skroty w promptach pilota tylko
+# sformulowan; zdanie zrodla znika tylko, gdy KAZDY jego warunek stoi doslownie w G albo w innym miejscu promptu.
+LIMIT_SLOW = 550
 CEL_SLOW = 400   # cel z EVAL_G_r1 U1; klatki powyzej celu, a ponizej limitu, sa wypisane w dry-run
 TEMAT_REJESTRU = 'SEEDREAM-G'
 AUTH = 'Bearer proxy-injected'
@@ -106,9 +107,9 @@ REF = {
                [('media/E01_wspolne/bramka_klatek.py', 28, 'UJ8-26')]),
     'UJ8-30': (W + 'eksporty_hd_paczka_01/E01_SC07_UJ8-30_start_1920x1080.png', 'accepted frame of the same kitchen: ' + ROLA_KLATKA,
                [('media/E01_wspolne/bramka_klatek.py', 31, 'UJ8-30')]),
-    'M10': (MIEJ + 'M10_KUCHNIA_VERA_MAREK_glowny.jpg', 'the kitchen: ' + ROLA_MIEJSCE +
-            '; its stove stands on the opposite side, the left-right layout comes only from the text',
-            [(DEC, 1723, 'przyjętego M10_glowny'), (INW, 22, 'PRZYJĘTA')]),
+    'M10_MIRR': (TU + 'ref_pochodne/M10_mirrored.png', 'the kitchen (already mirrored, use as is): look and layout, not its camera',
+                 [(BRF, 39, 'M10_mirrored'), (DEC, 1730, 'rekwizyty kuchni bierzemy z `M10_mirrored`'),
+                  (DEC, 1746, 'Referencją kuchni jest przyjęty `M10_mirrored`')]),
     'UJ9-15': (W + 'poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png',
                'accepted frame of the same dispatch room with Marta: her look and the look of the room only, not its camera',
                [('media/E01_wspolne/bramka_klatek.py', 34, 'UJ9-15')]),
@@ -140,11 +141,34 @@ REF = {
 # Referencje przyjete, ktorych pliku jeszcze nie ma (inwentarz par. 4b: kadry z wideo sc. 2 "tylko plan, wyciagniecie po FC").
 # Klatka z taka referencja: --generuj odmawia z kodem 2, dopoki plik nie istnieje.
 OCZEKUJACE = {'MARTA_SC2': (INW, 57, '4b. Klatki z przyjętego wideo sc. 2')}
+# Referencje pochodne (0 USD): plik powstaje z przyjetego obrazu deterministycznie (--pochodne); kontrola SHA zrodla i wyniku.
+POCHODNE = {'M10_MIRR': {'zrodlo': MIEJ + 'M10_KUCHNIA_VERA_MAREK_glowny.jpg', 'operacja': 'PIL.ImageOps.mirror (odbicie w poziomie)',
+                         'decyzja': f'{DEC}:1746; {DEC}:1723; {DEC}:1728-1730 (korekta 2224a20); {BRF}:39'}}
+
+
+def utworz_pochodne():
+    from PIL import Image, ImageOps   # tylko na zadanie (--pochodne); bez sieci
+    for k, d in POCHODNE.items():
+        cel = os.path.join(REPO, REF[k][0])
+        os.makedirs(os.path.dirname(cel), exist_ok=True)
+        with Image.open(os.path.join(REPO, d['zrodlo'])) as im:
+            ImageOps.mirror(im.convert('RGB')).save(cel, format='PNG')
+        meta = {'plik': REF[k][0], 'pochodna': True, 'zrodlo': d['zrodlo'], 'sha256_zrodla': sha256(d['zrodlo']),
+                'operacja': d['operacja'], 'format': 'PNG (bezstratnie, piksele zrodla po odbiciu)', 'decyzja': d['decyzja'],
+                'sha256': sha256(REF[k][0])}
+        with open(cel.rsplit('.', 1)[0] + '.meta.json', 'w', encoding='utf-8') as f:
+            json.dump(meta, f, ensure_ascii=False, indent=1)
+            f.write('\n')
+        print(REF[k][0], meta['sha256'])
+    return 0
+
+
 NIEDOLACZONE = {
     'widok_S (M09_..._widok_S.jpg)': 'brak na liscie przyjetych G (zasady pkt 2); brief 4.1: pozostale widoki M09 niespojne - nie uzywac; drzwi opisane slowami',
     'DABROWSKI_P2_41_3_4_lewo.jpg': f'NIEPRZYJETA ({DEC}:1722 S7/S8; {INW}:10); usunieta z UJ8-04 i UJ8-21',
     'MARTA_38_* (arkusz postaci)': f'bez odbioru ({INW}:12); Marta z przyjetych klatek sc. 6 ({DEC}:1717) i z kadru wideo sc. 2 (OCZEKUJACE)',
-    'M10_mirrored': f'brak na Git; {ST}:320 "BEZ M10_mirrored"; uklad kuchni slowami (pochodna dozwolona: {DEC}:1723)',
+    'M10_KUCHNIA_VERA_MAREK_glowny.jpg': f'zastapiony pochodna M10_mirrored (odbicie lustrzane, {DEC}:1746); {ST}:320 '
+                                         '"M10 glowny (orientacje podac slowami)" i "BEZ M10_mirrored" nieaktualne wg tej decyzji',
     'STYL/*': 'G dopuszcza; pominiete, wzorzec stylu jest w opisie i w referencjach (koszt wejsc)',
     'VERA w UJ8-21': 'Very nie ma w kadrze (brief blok 20: Marek alone); identyczny obraz osoby spoza kadru grozi dodaniem postaci',
 }
@@ -159,62 +183,51 @@ GLOBALNE = [
 SLOWNIE = {'0.3': 'thirty centimetres', '0.5': 'half a metre', '0.9': 'ninety centimetres', '1.5': 'one and a half metres',
            '2': 'two metres', '2.5': 'two and a half metres', '3': 'three metres', '20cm': 'twenty centimetres'}
 
-# --- EVAL_G_r1 U1: skroty zdan wspolnych opisow (stosowane do surowego zrodla PRZED podstawieniami klatki).
-# Kazdy skrot zachowuje tresc zdania (liczby, strony, kolory, zakazy); usuwa powtorzenia i rysy twarzy, ktore niesie
-# przyjeta referencja tozsamosci tej postaci (dolaczona w tej samej klatce, kontrola OSOBY_REF). Wystapien 0 albo 1.
+# --- Skroty zdan wspolnych (runda 3, EVAL_G_r2 B1/B2): stosowane do surowego zrodla PRZED podstawieniami klatki.
+# Skrot zmienia WYLACZNIE sformulowanie: kazdy warunek zdania (liczba, strona, kolor, material, zakaz, cecha postaci)
+# zostaje. Zdania K1 i K2 nie sa skracane (pelna geometria z briefu). Wystapien 0 albo 1 na klatke.
+_R_SK = 'skrot sformulowania: wszystkie warunki zdania zostaja'
+_R_TW = ('skrot postaci jak w r2 (EVAL_G_r2 N3: zgodny ze zleceniem): rysy twarzy i szczegoly stroju niesie przyjeta '
+         'referencja tozsamosci dolaczona w tej klatce (kontrola OSOBY_REF)')
 _STY = ('STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background '
         'art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, ')
-_STY_K = ('STYLE: feature-film Japanese anime, clean line art, soft cel shading, hand-painted backgrounds, semi-realistic '
-          'proportions, muted natural colours, ')
-_STY_K2 = 'STYLE: feature-film Japanese anime, clean line art, soft cel shading, hand-painted backgrounds, semi-realistic proportions; '
-_R_SK = 'U1 skrot: ta sama tresc krocej'
-K1_KROTKO = ('CAMERA K1: in the corner by the windows at the RIGHT end of the blackboard, looking diagonally back into the room; '
-             'the blackboard runs along the RIGHT frame edge; behind: the long bench with drawers along the side wall and the '
-             'wall with the closed wooden door.')
-_PROPS_A = ('LAB PROPS (exact counts): ONE green blackboard with an abstract white-and-yellow chalk schematic of rectangles and '
-            'arrows, NO letters or numbers; ONE white and ONE yellow chalk stick; ')
-PROPS_KROTKO = (_PROPS_A + 'TWO plain wooden chairs about 1.5 m in front of the board, seats facing it, about 0.5 m apart; ONE '
-                'loose pile of papers on the long bench with drawers along the side wall; desk lamps; ONE plain wooden door in the '
-                'wall opposite the board, lever handle RIGHT, hinges left, opening inward.')
-K2_KROTKO = ('CAMERA K2: in the corner by the benches at the LEFT end of the blackboard, looking diagonally back into the room; '
-             'the blackboard runs along the LEFT frame edge; behind: two tall dark windows with night city lights and the wall '
-             'with the closed wooden door.')
-_R_TW = 'U1 skrot: rysy twarzy i szczegoly stroju niesie przyjeta referencja tozsamosci (dolaczona w tej klatce)'
+_STY_K = ('STYLE: modern Japanese anime/manga, clean line art, soft cel shading, detailed hand-painted feature-film anime '
+          'backgrounds, natural semi-realistic proportions, muted natural colours, ')   # wszystkie cechy zrodla
 SKROTY = [
     (_STY + 'no photographic look; the same drawing style as the attached input images.',
-     _STY_K2 + 'style of the attached images.', _R_SK + '; muted colours w LIGHT, "photorealistic" w Avoid kazdej klatki z tym zdaniem'),
+     _STY_K + 'no photographic look; drawing style of the attached images.', _R_SK),
     (_STY + 'painted illustration look; the same drawing style as the attached STYL frames and the attached input images.',
      _STY_K + 'painted illustration look; drawing style of the attached images.', _R_SK + '; STYL nie jest dolaczany'),
     (_STY + 'painted illustration look; the same drawing style as the attached input images.',
      _STY_K + 'painted illustration look; drawing style of the attached images.', _R_SK),
     ('FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from '
-     'edge to edge.', 'FORMAT: one 16:9 full-frame still.', _R_SK + '; zakaz wymiarow w pikselach'),
+     'edge to edge.', 'FORMAT: one single still 16:9 landscape image filling the whole frame edge to edge.',
+     _R_SK + '; zakaz wymiarow w pikselach'),
     ('FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080), full frame, no black bars, no borders, no '
      'panel frames, no speech bubbles.',
-     'FORMAT: one 16:9 full-frame still.',
-     _R_SK + '; zakaz wymiarow w pikselach; paski, ramki i dymki stoja w "Avoid" kazdej klatki z tym zdaniem'),
+     'FORMAT: one single 16:9 landscape still, full frame.',
+     'zakaz wymiarow w pikselach; "black bars", "panel border", "speech bubble" stoja doslownie w Avoid kazdej klatki z tym zdaniem'),
     ('FORMAT: one single still image, landscape 16:9 widescreen (target 1920x1080); the picture fills the whole frame from edge '
-     'to edge as one continuous film frame.', 'FORMAT: one 16:9 full-frame still, one continuous film frame.', _R_SK + '; zakaz wymiarow w pikselach'),
+     'to edge as one continuous film frame.', 'FORMAT: one single still 16:9 landscape image filling the whole frame edge to '
+     'edge as one continuous film frame.', _R_SK + '; zakaz wymiarow w pikselach'),
     ('TIME AND LIGHT: Warsaw, about 29 years ago, late evening: the room is lit only by warm desk lamps (no overhead fluorescent '
      'lights), the windows are dark with night city lights; colour grade slightly warm-desaturated, a faded warm-neutral palette '
      '(beige, faded gold, olive, matte brown), between cold and warm.',
-     'LIGHT: Warsaw, 29 years ago, late evening; only warm desk lamps; dark windows, night city lights; faded, muted palette '
-     'between cold and warm (beige, faded gold, olive, matte brown).', _R_SK),
+     'TIME AND LIGHT: Warsaw, about 29 years ago, late evening; only warm desk lamps, no overhead fluorescent lights; dark '
+     'windows, night city lights; slightly warm-desaturated, faded warm-neutral palette (beige, faded gold, olive, matte '
+     'brown) between cold and warm.', _R_SK),
     ('PROPS IN THE LAB (exact counts): exactly ONE green blackboard with an abstract schematic of rectangles and arrows drawn in '
      'two chalk colours, white and yellow, with NO letters and NO numbers; exactly ONE white chalk stick and exactly ONE yellow '
      'chalk stick; exactly TWO plain wooden chairs standing about 1.5 m in front of the blackboard with their seats facing the '
      'board, about 0.5 m apart; exactly ONE loose pile of paper sheets on the long laboratory bench with drawers along the side '
      'wall; desk lamps; ONE plain smooth wooden door in the wall opposite the blackboard, lever handle on the RIGHT side of the '
      'door leaf as seen from inside the room, hinges on the left, the door opens into the room.',
-     PROPS_KROTKO, _R_SK),
-    ('CAMERA K1: in the corner by the windows next to the RIGHT end of the blackboard, looking diagonally back into the room; the '
-     'blackboard runs along the RIGHT edge of the frame; in the background the long laboratory bench with drawers along the side '
-     'wall and the wall with the closed wooden door.',
-     K1_KROTKO, _R_SK),
-    ('CAMERA K2: in the corner by the laboratory benches next to the LEFT end of the blackboard, looking diagonally back into the '
-     'room; the blackboard runs along the LEFT edge of the frame; in the background two tall dark windows with night city lights '
-     'and the wall with the closed wooden door.',
-     K2_KROTKO, _R_SK),
+     'PROPS IN THE LAB (exact counts): ONE green blackboard, abstract schematic of rectangles and arrows in white and yellow '
+     'chalk, NO letters or numbers; ONE white and ONE yellow chalk stick; TWO plain wooden chairs about 1.5 m in front of the '
+     'board, seats facing it, about 0.5 m apart; ONE loose pile of paper sheets on the long laboratory bench with drawers along '
+     'the side wall; desk lamps; ONE plain smooth wooden door in the wall opposite the blackboard, lever handle on the RIGHT '
+     'of the leaf seen from inside, hinges left, opening into the room.',
+     _R_SK + '; "exactly" zastepuje naglowek "(exact counts)"'),
     ('a woman of about 35 (the same woman as in the attached Vera images, same face): tall, strong-boned, angular face, high '
      'cheekbones, straight nose, pale blue-grey eyes, thin straight eyebrows, firm thin mouth, fair skin,',
      'about 35 (the woman in the attached Vera reference, same face and clothes): tall, fair skin,', _R_TW),
@@ -227,41 +240,17 @@ SKROTY = [
     ('; a grey-olive collared shirt with a chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, '
      'no glasses, no jewellery.', '; grey-olive shirt with a chest pocket, sleeves rolled up; black trousers; dark-grey shoes; '
      'no tie, glasses or jewellery.', _R_TW),
-    ('short dark-brown slightly tousled hair;', 'short dark-brown tousled hair;', _R_SK),
-    ('a woman of 38 (the same woman as in the attached Marta images, same face): her own feminine face, focused intelligent look, '
-     'alert brown eyes;', '38 (the woman in the attached Marta reference, same face and clothes): focused look;', _R_TW),
-    ('RULES: EXACTLY TWO people in the whole frame, each appears ONCE; nobody close to the camera, no shoulder or head in the '
-     'foreground.', 'RULES: EXACTLY TWO people, each appears ONCE; nobody near the camera.', _R_SK + '; glowa i bark w pierwszym planie to "nobody near the camera"'),
+    ('a woman of 38 (the same woman as in the attached Marta images, same face):',
+     '38 (the same woman as in the attached Marta reference, same face):', _R_SK + '; OSOBY_REF'),
     ("All mouths CLOSED, lips together (unless this prompt says otherwise). Five fingers on each visible hand, no extra hands or "
      "limbs. Nobody bows. Sides are given as frame-left / frame-right (the viewer's left and right). Furniture is solid, nobody "
      "passes through it. No text, letters, numbers, logos, watermarks or captions anywhere (papers and screens unreadable). "
      "Static camera.",
-     "Five fingers per hand; left and right are the viewer's; solid furniture; papers and screens unreadable; static camera.",
-     _R_SK + '; otwarte usta, dodatkowe konczyny, uklon i tekst stoja w "Avoid" kazdej klatki z tym zdaniem'),
-    ("RULES: EXACTLY ONE person in the foreground, each person appears ONCE; the area near the camera is clear of people and "
-     "objects; all mouths CLOSED, lips together; five fingers on each visible hand, two arms and two hands per person; upright "
-     "posture; sides are given as frame-left / frame-right (the viewer's left and right); furniture is solid and every person "
-     "stays clear of it; every screen, paper, keyboard and phone button shows plain blank texture or soft blurred shapes; static "
-     "camera.",
-     "RULES: EXACTLY ONE person in the foreground, each person appears ONCE; nothing near the camera; mouths CLOSED; five fingers "
-     "per visible hand, two arms and two hands per person; upright posture; left and right are the viewer's; furniture is solid, "
-     "people stay clear of it; screens, papers, keyboards and phone buttons blank or softly blurred; static camera.", _R_SK),
-    ("THE DESK TELEPHONE MARTA ANSWERS: on the empty desk immediately to Marta's LEFT, at the LEFT end of that desk next to its "
-     "left monitor, about 20 cm from the front edge: a black office desk telephone, the same model as on every desk of the room "
-     "(as in the attached scene-6 frames): a low, angled black base, the handset lying lengthwise on the hook along the LEFT side "
-     "of the base, a black coiled spiral cord from the handset to the base, a keypad and a small grey display on the right part "
-     "with plain blank keys, one small green line light.",
-     "THE DESK TELEPHONE MARTA ANSWERS: on the empty desk immediately to Marta's LEFT, at its LEFT end next to its left monitor, "
-     "about 20 cm from the front edge: a black office desk telephone, the same model as on every desk (as in the attached "
-     "scene-6 frames): low angled black base, handset lying lengthwise on the hook along the LEFT side of the base, black coiled "
-     "cord, keypad and small grey display on the right with blank keys, one small green line light.", _R_SK),
-    ("THE ROOM (power-grid dispatch control room, the same room as in the attached room images, fixed geography): on the FRONT "
-     "WALL exactly ONE large wall screen showing a calm GREEN map of Poland with thin white grid lines; to the left of the screen, "
-     "at the same wall, a grey metal TWO-DOOR cabinet with two vertical handles in the middle (closed) and a potted plant; to the "
-     "right of the screen a black speaker panel; the rest of the front wall is a plain wall surface.",
-     "THE ROOM (the dispatch room of the attached room images, fixed geography): on the FRONT WALL ONE large wall screen with a "
-     "calm GREEN map of Poland and thin white grid lines; left of it a closed grey metal TWO-DOOR cabinet with two vertical "
-     "handles in the middle and a potted plant; right of it a black speaker panel; the rest is plain wall.", _R_SK),
+     "All mouths CLOSED, lips together; five fingers on each visible hand; sides are frame-left / frame-right (the viewer's); "
+     "furniture is solid, nobody passes through it; papers and screens unreadable; static camera.",
+     'zostaje kazdy warunek; "no extra hands or limbs", "nobody bows" i zakaz tekstu stoja doslownie w Avoid kazdej klatki '
+     'z tym zdaniem ("extra hands, extra limbs", "bowing", "text, letters, numbers, logo, watermark, caption"); zaden prompt '
+     'nie mowi inaczej o ustach (EVAL_G_r2 N2)'),
 ]
 
 
@@ -297,31 +286,19 @@ OD_NOWA = {
           'bez v3 rysunek tylko slowami')]),
  'UJ8-02 START': dict(
     opis=(BR, 292, 'CAMERA K1'), neg=(BR, 297, 'letters on the board'), refy=['M09', 'VERA', 'MAREK'],
-    podst=[(K1_KROTKO + ' ', '', f'U1: kamere K1 i tlo podaje poprawka {ST}:305 na poczatku promptu'),
-           (PROPS_KROTKO, _PROPS_A + 'TWO plain wooden chairs about 1.5 m in front of the board, seats facing it, about 0.5 m '
-            'apart; ONE loose pile of papers on the bench; desk lamps; the door opens inward.',
-            f'U1: blat i drzwi (sciana, klamka, zawiasy) podaje poprawka {ST}:305'),
-           ('SHOT: wide shot at standing eye height. Vera stands frame-LEFT, nearer to the camera (about 3 m away); Marek stands '
-            'frame-RIGHT, farther away; both stand about 0.5 m in front of the blackboard, facing it, so their faces are seen in '
-            'three-quarter view toward the camera. Marek holds the white chalk in his RIGHT hand raised at the board, about to '
-            'draw; Vera holds the yellow chalk in her RIGHT hand, lowered.',
-            'SHOT: wide, at standing eye height. Vera frame-LEFT, nearer (about 3 m from the camera); Marek frame-RIGHT, farther; '
-            'both face the board from about 0.5 m, faces in three-quarter view toward the camera. Marek raises the white '
-            'chalk in his RIGHT hand at the board, about to draw; Vera holds the yellow chalk in her RIGHT hand.',
-            f'U1 skrot; U6: bez "lowered", bo {ST}:305 "ręka z kredą sięga tablicy"'),
-           ('Behind them the two wooden chairs stand EMPTY.', 'The chairs are EMPTY.',
-            f'U1: polozenie krzesel za Vera podaje poprawka {ST}:305')],
+    podst=[('Vera holds the yellow chalk in her RIGHT hand, lowered.', 'Vera holds the yellow chalk in her RIGHT hand.',
+            f'U6: {ST}:305 "ręka z kredą sięga tablicy" (zamiast "lowered")')],
     fix=[(305, ['Vera kadr-LEWO w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni, naprzeciw przerwy między dwoma środkowymi '
                 'prostokątami; ręka z kredą sięga tablicy, krzesła zostają za nią'],
-          'Vera stands frame-LEFT within arm\'s reach of the board, about half a metre from it, opposite the gap between the two '
-          'middle rectangles; her chalk hand reaches the board; both chairs stay behind her.'),
+          'Vera: frame-LEFT, within arm\'s reach, about half a metre from the board, opposite the gap between the two middle '
+          'rectangles; her chalk hand reaches the board; the chairs stay behind her.'),
          (305, ['kamera w narożniku przy oknie, na PRAWYM końcu tablicy, patrzy ukośnie w głąb (dwa punkty zbiegu)'],
-          'Camera K1: in the window corner at the RIGHT end of the board, looking diagonally into the room (two vanishing points).'),
+          'Camera K1: window corner at the RIGHT end of the board, looking diagonally into the depth (two vanishing points).'),
          (305, ['długi blat z szufladami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy'],
-          'The long bench with drawers stands on the far wall, meeting the board wall in the far corner.'),
+          'Long bench with drawers on the far wall, which meets the board wall in the far corner.'),
          (305, ['jedyne drewniane drzwi, zamknięte, w ścianie kadr-LEWO równoległej do tablicy, bliżej kamery niż jej środek, '
                 'klamka po prawej, zawiasy po lewej'],
-          'The only door, wooden and closed, is in the frame-LEFT wall parallel to the board, nearer the camera than that wall\'s '
+          'The only door, wooden, closed: in the frame-LEFT wall parallel to the board, nearer the camera than that wall\'s '
           'middle; handle right, hinges left.')],
     negG=[(305, ['drzwi na ścianie stykającej się z tablicą', 'blat naprzeciw tablicy', 'drugie drzwi'],
            'a door in the wall meeting the board, a bench opposite the board, a second door')],
@@ -347,7 +324,7 @@ OD_NOWA = {
     negG=[], konflikt=[]),
  'UJ8-05-06 START': dict(
     opis=(BR, 364, 'CAMERA K1'), neg=(BR, 369, 'looking at each other'), refy=['M09', 'VERA', 'MAREK'],
-    podst=[(K1_KROTKO + ' ', '', f'U1: kamere K1 i tlo podaje poprawka {ST}:308 na poczatku promptu')],
+    podst=[],
     fix=[(308, ['kamera w narożniku przy oknie, na prawym końcu tablicy, patrzy ukośnie'],
           'Camera K1 stands in the corner by the window at the right end of the blackboard and looks diagonally into the room.'),
          (308, ['długi blat z szufladami, lampą i kartkami na dalszej ścianie, stykającej się w dalekim narożniku ze ścianą tablicy'],
@@ -391,11 +368,16 @@ OD_NOWA = {
     negG=[], konflikt=[]),
  'UJ8-16 START': dict(
     opis=(BR, 624, 'CAMERA K2'), neg=(BR, 629, 'Vera in the foreground'), refy=['M09', 'VERA', 'MAREK'],
-    podst=[(K2_KROTKO, 'CAMERA K2: in the corner by the benches at the LEFT end of the blackboard, looking diagonally back into '
-            'the room.', f'U1: uklad (tablica przy lewej krawedzi, okna, drzwi, blat) podaje poprawka {ST}:316'),
-           (PROPS_KROTKO, _PROPS_A + 'TWO plain wooden chairs, seats facing the board, about 0.5 m apart; ONE loose pile of papers '
-            'on the long bench with drawers; desk lamps; ONE plain wooden door, opening inward.',
-            f'U1: odleglosc krzesel i zawiasy/klamke drzwi podaje poprawka {ST}:316')],
+    podst=[('SHOT: medium shot of Marek standing at the laboratory bench, turned toward it, his face in three-quarter view from '
+            'the front-right, eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands. Vera sits '
+            'farther from the camera at the LEFT edge of the frame, softly out of focus, looking at him. Matter-of-fact face, '
+            'mouth closed.',
+            'SHOT: medium shot: Marek stands at the laboratory bench, turned to it, face in three-quarter view from the '
+            'front-right, eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands; Vera sits farther '
+            'away at the LEFT frame edge, softly out of focus, looking at him. Matter-of-fact face.',
+            f'skrot sformulowania; "mouth closed" stoi doslownie w poprawce {ST}:316 ("Marek\'s mouth is closed")'),
+           ('dark-graphite straight trousers; black flats; no apron', 'dark-graphite straight trousers; no apron',
+            f'"black flat shoes" stoi doslownie w poprawce {ST}:363 ("Vera wears black flat shoes")')],
     fix=[(316, ['Oba krzesła ok. 1,5 m od ściany z tablicą'],
           'Both wooden chairs stand about one and a half metres from the blackboard wall.'),
          (363, ['czarne płaskie buty, bez obcasa'], 'Vera wears black flat shoes without heels, not pumps.'),
@@ -433,9 +415,9 @@ OD_NOWA = {
     negG=[], konflikt=[]),
  'UJ8-21 START': dict(
     opis=(BR, 754, 'CAMERA KB'), neg=(BR, 759, 'second person'),
-    refy=['MAREK', 'M10', 'UJ8-22', 'UJ8-25', 'UJ8-26', 'UJ8-30'],
-    podst=[('(the kitchen of the attached M10_mirrored image (already mirrored — use as is);', '(the kitchen of the attached kitchen images;',
-            f'{ST}:320 BEZ M10_mirrored; orientacja slowami')],
+    refy=['MAREK', 'M10_MIRR', 'UJ8-22', 'UJ8-25', 'UJ8-26', 'UJ8-30'],
+    podst=[('the attached M10_mirrored image (already mirrored', 'the attached mirrored kitchen reference image (already mirrored',
+            'nazwa pliku poza promptem; obraz = pochodna M10_mirrored (DEC w. 1746)')],
     fix=[(320, ['Marek na TYLNYM krześle okrągłego stołu, między stołem a kredensem, z kredensem tuż za plecami'],
           'Marek sits on the BACK chair of the round table, between the table and the dresser, with the dresser right behind his back.'),
          (320, ['Krzesło od strony przejścia, po lewej, ma być puste'], 'The chair on the doorway side, on the left, is empty.'),
@@ -521,18 +503,7 @@ OD_NOWA = {
  'UJ9-16 START': dict(
     opis=(PP, 967, 'THE OBJECT'), neg=(PP, 973, 'open cabinet door'), refy=['M02_V6', 'S2H', 'SALA'],
     podst=[('the same cabinet as in the attached frame S2-H and in the attached package-01 image',
-            'the same cabinet as in the attached frame from the earlier scene', f'{ST}:334 ODP P01 wylaczony (ECHO-258)'),
-           ("CAMERA: static, at the eye height of a seated person, placed at the front-RIGHT of the cabinet, in the direction of "
-            "Marta's desk in the right half of the room, looking slightly up at the cabinet. The front of the cabinet faces the "
-            "camera at a slight angle; a narrow strip of the cabinet's RIGHT side panel is visible along its right edge, and the "
-            "left side panel stays hidden behind the front; the top edge of the cabinet slopes gently down toward frame-LEFT.",
-            "CAMERA: static, at the front-RIGHT of the cabinet, toward Marta's desk in the right half of the room; the front of "
-            "the cabinet faces the camera at a slight angle.",
-            f'U1: wysokosc kamery, widok z dolu, prawy bok i spadek gornej krawedzi podaje poprawka {ST}:334'),
-           ('SHOT: close shot of the cabinet filling the centre of the frame; the potted plant at frame-LEFT; along the '
-            'frame-RIGHT edge a soft, out-of-focus strip of the calm GREEN map on the wall screen.',
-            'SHOT: close shot of the cabinet filling the centre of the frame; the map on the wall screen is calm GREEN.',
-            f'U1: roslina i pas mapy podaje poprawka {ST}:334')],
+            'the same cabinet as in the attached frame from the earlier scene', f'{ST}:334 ODP P01 wylaczony (ECHO-258)')],
     fix=[(334, ['Ta sama szafa widziana z przodu-PRAWEJ, z wysokości siedzącej osoby, lekko z dołu'],
           'The same cabinet seen from its front-RIGHT, from the eye height of a seated person, slightly from below.'),
          (334, ['Widoczny wąski pas prawego boku, lewy bok niewidoczny'],
@@ -845,15 +816,37 @@ def kontrola(d):
     for old, _, _ in SKROTY:
         if old not in uzyte:
             bledy.append(f'skrot nieuzyty: "{old[:50]}..."')
+    for k, d in POCHODNE.items():
+        mp = os.path.join(REPO, REF[k][0].rsplit('.', 1)[0] + '.meta.json')
+        try:
+            with open(mp, encoding='utf-8') as f:
+                m = json.load(f)
+            if m['sha256_zrodla'] != sha256(d['zrodlo']) or m['sha256'] != sha256(REF[k][0]) or m['zrodlo'] != d['zrodlo']:
+                bledy.append(f'pochodna {k}: SHA zrodla albo pliku niezgodne z meta (uruchom --pochodne)')
+        except (FileNotFoundError, KeyError):
+            bledy.append(f'pochodna {k}: brak pliku albo meta (uruchom --pochodne)')
     for k, (a, n, kot) in OCZEKUJACE.items():
         if kot not in linia(a, n):
             bledy.append(f'referencja oczekujaca {k}: brak kotwicy {a}:{n}')
     for pid in PILOT:
         z = g.get(pid.replace('_', ' '))
-        if not z or not z['prompt'] or z['blokada'] or z['konflikty'] or z['za_dlugi'] or \
-                not all(r['istnieje'] and r['odbior'] for r in z['referencje']):
-            bledy.append(f'klatka pilota {pid} nie jest gotowa (blokada, konflikt, dlugosc albo referencja)')
+        if not z or not z['prompt']:
+            bledy.append(f'klatka pilota {pid} bez promptu')
     return bledy
+
+
+def pilot_niegotowy(d):
+    """Klatki z listy PILOT, ktorych --generuj odmowi (kod 2): nie blad kompletnosci, tylko stan do decyzji."""
+    g = {z['id']: z for z in d['zlecenia']}
+    out = []
+    for pid in PILOT:
+        z = g[pid]
+        pw = [w for w, b in (('blokada', z['blokada']), ('konflikt', z['konflikty']),
+                             (f'{z.get("slowa")} slow > limit {LIMIT_SLOW}', z.get('za_dlugi')),
+                             ('brak pliku referencji', not all(r['istnieje'] and r['odbior'] for r in z['referencje']))) if b]
+        if pw:
+            out.append(f'{pid}: {", ".join(pw)}')
+    return out
 
 
 def rejestr():
@@ -915,6 +908,8 @@ def dry_run(argv):
         for z in wyb:
             for o in z['obrazy_zadania']:
                 print(f'    {z["id"]}: {o["plik"]} sha={o["sha256"][:12]}')
+    for x in pilot_niegotowy(d):
+        print(f'PILOT NIEGOTOWY (--generuj odmowi, kod 2): {x}')
     print(f'Rejestr wydatkow: {wydane:.3f} USD z limitu {LIMIT_LACZNY_USD:.2f} USD')
     print(f'ECHO-259 (komplet referencji): {"zdjeta " + str(ECHO_259_KOMPLET_REFERENCJI) if ECHO_259_KOMPLET_REFERENCJI else "generacja wstrzymana"}')
     print(f'Bledy kompletnosci: {len(bledy)}')
@@ -1070,7 +1065,7 @@ if __name__ == '__main__':
         print('ODMOWA: ten skrypt czyta FIX wylacznie z sekcji G (--fix-z G). Nic nie wyslano.')
         sys.exit(2)
     try:
-        sys.exit(generuj(a) if '--generuj' in a else dry_run(a))
+        sys.exit(utworz_pochodne() if '--pochodne' in a else generuj(a) if '--generuj' in a else dry_run(a))
     except ValueError as e:
         print(f'ODMOWA: {e}. Nic nie wyslano.')
         sys.exit(2)

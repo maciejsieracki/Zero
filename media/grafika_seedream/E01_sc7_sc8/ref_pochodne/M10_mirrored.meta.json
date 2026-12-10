@@ -1,0 +1,10 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg",
+ "sha256_zrodla": "a4d14fdc72092634f89426ea356458fec5220e7d4a6742524d752a72d1864c3b",
+ "operacja": "PIL.ImageOps.mirror (odbicie w poziomie)",
+ "format": "PNG (bezstratnie, piksele zrodla po odbiciu)",
+ "decyzja": "autobot/DECYZJE.md:1746; autobot/DECYZJE.md:1723; autobot/DECYZJE.md:1728-1730 (korekta 2224a20); docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39",
+ "sha256": "dbab62bbb1a74b4ea44c40e3c1ae9a5dd1f17f019e59138e20dfa382800e0387"
+}

@@ -102,7 +102,7 @@ Wyniki: `wyniki/pilot/<klatka>_<model>_v1.png`. Istniejący plik daje odmowę z 
 
 ---
 
-# Zlecenia Seedream wg sekcji G (KLATKI-sc7-sc8-SEEDREAM-G, ECHO-258), runda 2
+# Zlecenia Seedream wg sekcji G (KLATKI-sc7-sc8-SEEDREAM-G, ECHO-258), runda 3
 
 Nowe pliki obok starych (stary skrypt, `ZLECENIA_sc7_sc8.json` i `wyniki/pilot/` bez zmian):
 - `zlecenia_seedream_G.py`: dry-run wszystkich 32 wierszy G (domyślnie), `--zapisz`, `--pilot --tylko ID,ID,ID` (dry-run pilota z kosztem i obrazami żądań), `--generuj --pilot --fix-z G --limit-usd 0.30 --tylko …` (płatne).
@@ -112,7 +112,7 @@ Nowe pliki obok starych (stary skrypt, `ZLECENIA_sc7_sc8.json` i `wyniki/pilot/`
 
 Tryb `od_nowa` (19 klatek G): bez obrazu GPT tej klatki. Opis kadru = prompt bloku briefu albo paczki poprawek 01 (plik:linia), z jawnymi podstawieniami (piksele usunięte, odległości słownie, „black flat shoes”, nazwy plików i niedołączone obrazy usunięte) i poprawkami z wiersza G (każda z dosłownym fragmentem źródła). Referencje tylko z wiersza G, każda z rolą (tożsamość postaci / wygląd miejsca / model obiektu).
 
-Prompt (r2, EVAL_G_r1 U1): MODE, REQUIRED (poprawki z G), IMAGES (role), DESCRIPTION (opis źródła ze skrótami z listy `skroty`), Avoid. Twardy limit 500 słów (kod 2; w repo brak limitu Seedream), cel 400. Marta: przyjęta klatka sc. 6 `UJ7-05_start_v4.jpg` (DEC w. 1717); dla stojącej Marty (UJ9-04…-07) kadr wideo sc. 2 `MARTA_38_sc2_H_37s.png` oczekuje na plik (kod 2). Telefon wg S3: czarny, słuchawka wzdłuż LEWEGO boku, spiralny przewód (UJ9-07; UJ9-01 po zdjęciu DU-3).
+Prompt (r2, EVAL_G_r1 U1): MODE, REQUIRED (poprawki z G), IMAGES (role), DESCRIPTION (opis źródła ze skrótami z listy `skroty`), Avoid. Twardy limit 550 słów (kod 2; DEC w. 1747; w repo brak limitu Seedream). Skróty w `skroty` zmieniają tylko sformułowanie; zdanie źródła znika tylko, gdy każdy jego warunek stoi dosłownie w G albo w innym miejscu promptu. Wierny prompt UJ8-02 ma 645 słów, więc pilot UJ8-02 dostaje kod 2 do decyzji. Kuchnia (UJ8-21): `ref_pochodne/M10_mirrored.png`, odbicie lustrzane `M10_glowny` (`--pochodne`, meta z SHA źródła; DEC w. 1746). Marta: przyjęta klatka sc. 6 `UJ7-05_start_v4.jpg` (DEC w. 1717); dla stojącej Marty (UJ9-04…-07) kadr wideo sc. 2 `MARTA_38_sc2_H_37s.png` oczekuje na plik (kod 2). Telefon wg S3: czarny, słuchawka wzdłuż LEWEGO boku, spiralny przewód (UJ9-07; UJ9-01 po zdjęciu DU-3).
 
 Blokady w kodzie (kod 2): UJ8-03, 8 klatek DU-3, UJ8-23 KONIEC, UJ9-10 (DU-2), 4 klatki „NIE”, UJ9-02/-04/-05 (pytania do właściciela, inwentarz §6), konflikt źródeł UJ8-01 (UJ9-04 ma też konflikt rąk), prompt ponad limit słów, brak pliku referencji, klatka spoza listy `PILOT` oraz bramka ECHO-259 (generacja czeka na komplet referencji; `ECHO_259_KOMPLET_REFERENCJI`). D6 zdjęte dla UJ9-04…-07. `--generuj` tylko z `--pilot`, tylko model 5.5, tylko klatki z listy `PILOT`, limit pilota 0,30 USD i łączny 7 USD; pilot wymaga referencji z odbiorem. Wyniki: `wyniki/pilot_g/<klatka>_5.5_v1.png` (zapis `xb`, SHA i wpis w rejestrze). Nieudane wywołanie: wpis `status: blad`, 0 USD; ponowienie tej klatki i modelu tylko z jawnym `--ponow`, a po wpisie udanym nigdy. Nagłówek stały `Authorization: Bearer proxy-injected`.
 
