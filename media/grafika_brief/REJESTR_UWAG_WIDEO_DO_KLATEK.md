@@ -123,6 +123,8 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 
 ### WIDEO-E01-K-007 — UJ8-20 START — NOWA
 
+- UJ8-20 START R3 (v3), scena 7, K-007. AutoBot EVAL PASS i odrębny Final Control PASS. Publikacja i odczyt zwrotny Git 14/14 plików ze zgodnymi SHA-256. Natywny 1672×941 `b51c8a7ec28880103ea366e859088bb861331ccdcdd2fdb6e07039100fe41754`, eksport 1920×1080 `7d3b8421760fc8d9f55ac47fd94fe9f62cbc59d77ff794311f14add132904af8`. [Pakiet, EVAL.md, FC.md i K-52](https://github.com/maciejsieracki/Zero/tree/1fad01aec3e81b8714dcd24a09a99a3f2ea856c6/media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/UJ8-20_START_R3). Odbiór Wideo oczekuje. Prosimy Wideo o niezależną ocenę i Final Control tej wersji.
+
 - **ID:** WIDEO-E01-K-007 | **Ujęcie:** UJ8-20 (blok 19, KA, plan ogólny kuchni) | **START/END:** START
 - **Klatka:** `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-20_start.png`, commit `2c4c8d9`, SHA-256 `bf0cdd7aca6b95a9fb298abdc9222e2a1bfd7fdd63dbc3aa75b2d415e1f24579`, 1672×941
 - **Klip i czas:** brak klipu (ocena klatki przed wideo; Evaluator `OCENA_KLATEK_sc7_sc8_P01_b_r1.md`, Final Control `FC_KLATEK_sc7_sc8_P01_b.md`)
