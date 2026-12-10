@@ -1741,3 +1741,8 @@ Decyzje techniczne (ECHO-245):
 - Twardy limit wynosi **500 słów** (kod 2 w skrypcie), poprawki z G stoją na początku promptu. Cel ok. 400 słów z poprzedniej rundy był wytyczną, nie wymogiem. Treści źródła nie wycinamy, żeby zmieścić się w 400.
 - Nie wiemy, czy Seedream ma limit długości promptu (brak źródła w repo). Dlatego pilot sprawdza też, czy poprawki z G stojące na początku zostały wykonane.
 - 14 klatek „od nowa” ma prompty dłuższe niż 500 słów. Pozostają zablokowane do osobnego skrócenia po wyniku pilota.
+
+### Decyzje techniczne przed rundą 3 z 3 SEEDREAM-G (EVAL r2 7ae5f3a FAIL), 2026-12-10
+- **N1 kuchnia.** Referencją kuchni jest przyjęty `M10_mirrored`, nie `M10_glowny`. Plik pochodny ma powstać przez odbicie lustrzane `M10_glowny`, z opisem pochodzenia. Słownego opisu orientacji z G w. 320 nie stosujemy, bo przyjęty obraz niesie orientację sam. Przypis należy poprawić na FC_GRAF_sc7_D2_BRIEF w. 39 i DEC (korekta 2224a20).
+- **Limit promptu podniesiony do 550 słów.** Przywrócenie geometrii K1 (B1) i ściany drzwi (B2) ma pierwszeństwo przed limitem. Wierność źródłu jest ważniejsza niż liczba ustalona bez źródła. Ryzyko ucięcia zostaje: poprawki z G nadal stoją na początku promptu.
+- Uwaga kosmetyczna N2: zdanie „all mouths closed” należy przywrócić w opisie, jeśli mieści się w limicie.
