@@ -1585,3 +1585,9 @@ N4 zostaje bez zmian.
   3. Pierwsza partia to 5 klatek. To techniczna kontrola potoku, decyduję o niej sam (ECHO-245). Nie wracam z nią do właściciela, chyba że wyniki będą gorsze od obecnych.
   4. Każdy wynik przechodzi pełną weryfikację AutoBot przez subagentów: Operator → niezależny Evaluator → Final Control. Sesja weryfikacyjna grafika-api dostaje wyniki do swojego STATUS jak dotąd.
   5. ZERO-RESEARCH-010 dostaje wymóg W8. Szukamy alternatywy API dla Seedream o podobnych parametrach: wiele obrazów wzorcowych naraz (postacie, pomieszczenie, rekwizyty). Porównanie po API: cena, limit referencji, sterowanie z Claude Code.
+
+### Polecenie właściciela (2026-12-10): osobny czat do modelu lokalnego
+- **Polecenie (dosłownie):** „otwórz nowy czat związany z modelem językowym lokalnym, przekaż wszystko temu agentowi i będę z nim już korespondował w temacie ewentualnie na przyszłość założenia lokalnego modelu”.
+- **ODCZYT:** chodzi o lokalny model do generowania obrazów (klatek), bo o nim była rozmowa.
+- **Wykonanie:** utworzona sesja `session_01Eq7NKEk7KA62JQ4yfjf2Co`, tytuł „ZERO – lokalny model do klatek (RTX 5070)”, gałąź `claude/lokalny-model`. Sesja dostała przekazanie: wymogi W1–W8, sprzęt bez identyfikatorów, wyniki RESEARCH-010, zasady projektu.
+- Właściciel rozmawia z tą sesją bezpośrednio. Do orkiestratora trafiają tylko hashe do włączenia.
