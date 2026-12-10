@@ -202,3 +202,22 @@ Uzupełnienie (runda 2 PROCES-013): zdjęcia (klatki, referencje) wyłącznie pr
 - GENEROWANIE — rób: każda paczka zawiera plik natywny prosto z generatora (przed eksportem), maski i łaty retuszu (jeśli były), prompt i negatyw dosłownie, parametry oraz SHA-256 każdego pliku.
 - GENEROWANIE — nie rób: nie przekazuj samego eksportu ani streszczenia promptu.
 - WERYFIKACJA — sprawdź: lista plików paczki pozycja po pozycji i `sha256sum -c`; brak któregokolwiek elementu = WAIT procesowy (ECHO-215), klatka niezweryfikowalna, do czasu uzupełnienia paczki (decyzja orkiestratora 17309b6 pkt 4 oraz KOREKTA 2 zlecenia GRAF-API-003; K-52).
+
+### Dopisek GRAF-API-013 (2026-12-10) — metoda z paczki, ręka, kadr
+
+Ślad zmian: dopisek tematu GRAF-API-013-reguly-metoda-reka-kadr; wcześniejsze sekcje bez zmian. Źródła: GRAF-API-006 EVAL_a N1 (566bfe0) i FC §6 (9d8979f); GRAF-API-009 FC §2b, §3a, §5 (4fc22ab); nota orkiestratora: przekazanie Dot 21ffa34. Pełne wpisy: `docs/produkcja/REJESTR_BLEDOW_E01.md` (B-243, dopisy 2026-12-10 do B-227 i B-185); punkty kontrolne: `docs/produkcja/CHECKLISTY_KONTROLI_E01.md` §5a „Uzupełnienie 2026-12-10 (2): GRAF-API-013” (K-53…K-55).
+
+**B-243 — metoda poprawki inna niż zapisana w paczce (sprawdzać jako pierwsze)**
+- GENEROWANIE — rób: stosuj dokładnie metodę z paczki poprawek (typ poprawki w tabeli i punkt (c) klatki) albo z późniejszej noty orkiestratora z commitem, która ją jawnie zmienia (np. przekazanie Dot 21ffa34, wiersz UJ8-11). Gdy uważasz inną metodę za lepszą, zgłoś DECISION_REQUIRED przed generowaniem. W MANIFEST i `_produkcja.md` zapisz metodę tymi samymi słowami co paczka.
+- GENEROWANIE — nie rób: nie zastępuj „full regeneration, no masks” łatą maską (UJ8-11 v2 „mouth-only pass”), nie łataj własnego przebiegu pośredniego i nie oddawaj go jako wykonania paczki. Bez noty dozwolona jest tylko zmiana, którą przewiduje sama paczka (§0.4: lokalna edycja z widocznym śladem → pełna regeneracja).
+- WERYFIKACJA — sprawdź (przed oceną pikseli): metodę z paczki i not obok metody z MANIFEST/`_produkcja.md` oraz pliki. Przy pełnej regeneracji: brak maski, łaty, bazy do edycji i zdania EDIT SCOPE, a porównanie z poprzednim przebiegiem tej klatki nie pokazuje kadru identycznego poza małym obszarem. Przy lokalnej edycji: baza, maska i diff według §0.4. Niezgodność = FAIL (BLOCK) niezależnie od wyglądu; brak zapisu metody = WAIT procesowy (K-52, K-55).
+
+**Dopis do B-227 — kadr zbliżony lub przycięty pod próg ust**
+- GENEROWANIE — rób: wklej prompt bloku i jego negatyw dosłownie; gdy próg ust K-17/K-51 jest nieosiągalny w planie z karty, zatrzymaj się i zgłoś DECISION_REQUIRED.
+- GENEROWANIE — nie rób: nie zmieniaj kamery, planu, skali ani rozmieszczenia postaci i nie przycinaj ani nie zbliżaj kadru (także cyfrowo, B-241) w celu spełnienia progu ust (UJ8-27 R3/R4: „NOT an establishing master shot… frame Vera and Aga at knees”). Na START/END bez okna mowy próg ust nie obowiązuje (dopis do B-112).
+- WERYFIKACJA — sprawdź: plan i skalę wobec karty (kto najbliżej kamery, linia cięcia każdej postaci, obiekty wymagane w całości) oraz wykonany prompt zdanie po zdaniu wobec bloku. Dodane zdanie o kamerze lub planie bez noty orkiestratora = FAIL V-51/K-19; plan lub skala inne niż w karcie = FAIL K-53, niezależnie od ust.
+
+**Dopis do B-185 — pomylona ręka (ramię od strony kamery)**
+- GENEROWANIE — rób: podaj rękę anatomicznie i w układzie kadru, gdy postać jest zwrócona tyłem lub profilem w głąb (np. „pen in her RIGHT hand, the hand on the far side from the camera”).
+- GENEROWANIE / OCENA — nie rób: nie ustalaj ręki po stronie kadru ani po tym, która ręka jest lepiej widoczna; ramię z barku od strony kamery nie jest automatycznie prawą ręką (UJ9-01 r7 i v2: długopis w LEWEJ; fałszywe TRUE V-22 w EVAL P02-d, przeoczenie w FC_P02).
+- WERYFIKACJA — sprawdź: (1) które ucho widać, czyli która strona twarzy jest bliżej kamery; (2) z którego barku wychodzi ramię (bark od strony kamery = strona widocznego ucha); (3) wycinek ×3 ramię–łokieć–dłoń ze współrzędnymi barku, łokcia i dłoni; (4) tabela „ucho → strona bliższa kamerze → bark → ręka anatomiczna → karta”. Niezgodność = FAIL K-54/K-27; ciąg nieprześledzalny = WAIT. FC sprawdza rękę niezależnie, także przy BLOCK z innego powodu.
