@@ -1457,3 +1457,22 @@ N4 zostaje bez zmian.
   - Skrypty nie wykonują płatnych wywołań bez jawnej flagi i zgody z kwotą.
 - **Bramka gotowości dostaje nowy punkt:** ta zasada jako punkt w checklistach i błąd w rejestrze błędów E01. Wpisuje je temat PROCES-sc-WIDEO-PRZYG (osobny, z oceną).
 - **Wykonanie dla sc7–8:** WIDEO-sc7-sc8-PRZYG-01 (w toku).
+
+### NOTA ORKIESTRATORA (2026-12-10): PORZADKI-sc7-sc8-05, runda 5 przed EVAL 3aefdca (FAIL F1)
+- **Licznik rund:** 5.
+- **Przyczyna:** współrzędne obszarów FIX FC 008 §6 są w układzie HD 1920×1080. Paczka każe edytować plik natywny 1672×941, a jej konwencja (l. 59) mówi, że współrzędne są natywne. Błąd powstał w r2, a r3 i r4 go powieliły. Ten błąd to nowa klasa problemu, a nie powtórzenie wcześniejszego.
+- **Zmiana podejścia:** każda współrzędna w §3.4 musi mieć dowód wizualny. Operator rysuje prostokąty na pliku natywnym i na eksporcie HD i ogląda je. Wycinki dowodu zapisuje w `docs/produkcja/grafika/dowody_PORZADKI_05_r5/` (allowlista poszerzona o ten katalog).
+- **Zakres r5:**
+  1. §3.4 (b), (c), (d), (g):
+     - współrzędne natywne 1672×941 z jawnym opisem układu i odpowiednikami HD w nawiasie;
+     - przelicznik 1920/1672;
+     - (b) bez celów przebiegu 2;
+     - (c) bez zdania „Prompt (d) describes the pass-2 edit…”.
+     - W bloku kodu (d) wolno zmienić tylko zdanie EDIT SCOPE. Ślad pełny.
+  2. §3.7: baza = „przyjęty UJ8-23 START v3 lub późniejszy”.
+  3. §3.10 (h), UJ9-16:
+     - nazwa wyjścia według STATUS;
+     - dopisek „jeśli plik o tej nazwie istnieje na dowolnej gałęzi, następny wolny `_vN`”;
+     - ślad o wpisie właściciela b02b7bf (START v2 zgłoszony poza repo).
+- **Poza zakresem tematu:** STATUS_WERYFIKACJI sekcja C ma ten sam rozjazd układu. Zgłaszam to sesji weryfikacyjnej.
+- **Bezpieczeństwo:** UJ8-12 jest wstrzymana w kanale OD_ORKIESTRATORA do czasu przyjęcia rundy 5.
