@@ -1219,3 +1219,15 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - SHA-256 każdego pliku.
   Eksport z cyfrowego zbliżenia małego wycinka jest zabroniony, jeśli karta tego nie przewiduje.
 - Odkrycie przy okazji (do kolejki, NIE ruszam teraz): bloki briefu z małą Agą (kuchnia sc7, D2) nadal mają „a small girl of about 4 to 5 years old”. Te bloki są WSTRZYMANE i czekają na przepisanie po akceptacji obrazu A (znana pozycja kolejki). Przy przepisaniu wiek ma zniknąć (ECHO-223).
+
+### NOTA ORKIESTRATORA (2026-12-10) — drzwi laboratorium sc7 (ściana S): kanonem jest widok_S, czyli wariant B, decyzja techniczna
+- Pytanie zadała sesja graficzna (GRAF-API-002 r2, a22456e). Karta P2 §1 (w. 163) podaje drzwi „nieco na zachód od środka (`widok_S`)”, a sam widok_S pokazuje drzwi na wschód od środka.
+- Rozstrzygają źródła w samej karcie:
+  - w. 166: „od krzesła Very do drzwi — prosto na południe”;
+  - w. 313: krzesło Very jest wschodnie.
+  - Drzwi leżą więc na wschód od środka, zgodnie z widok_S. Słowa „na zachód” to pomyłka w jednym słowie, a nie zamiar treściowy, więc nie pytam właściciela.
+- Skutki:
+  - (1) w karcie P2 §1 zmieniam „na zachód” na „na wschód”, ze śladem; temat PORZADKI-sc7-sc8-02;
+  - (2) w K4 drzwi są po LEWEJ stronie kadru; UJ8-14 przechodzi w punkcie G-08;
+  - (3) UJ8-11 (drzwi po prawej, za Markiem) trafia do poprawki w sesji graficznej;
+  - (4) WAIT procesowy UJ8-14 (brak pliku natywnego i masek) zostaje.

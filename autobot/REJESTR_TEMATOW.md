@@ -140,3 +140,4 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | GRAF-API-001-mala-Aga-A | ZABLOKOWANY: brak środków na koncie OpenAI (HTTP 429 insufficient_quota), czeka na doładowanie przez właściciela; licznik 0/1 + 0/5 | raport f145f12 (claude/grafika-api) |
 | GRAF-API-002-weryfikacja-P02 (sesja graficzna, zlecone przez właściciela) | zakończony | FC f566db1 (claude/grafika-api): 15 BLOCK, 1 WAIT, 0 CLEAR |
 | GRAF-API-003 nowe błędy do rejestru/checklisty/instrukcji (sesja graficzna) | w toku | — (scala orkiestrator) |
+| PORZADKI-sc7-sc8-02 drzwi laboratorium w karcie P2 | w toku, runda 1 | — |
