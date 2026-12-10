@@ -11,6 +11,7 @@ Podstawa: plan `docs/produkcja/ujecia/UJ13_scena8.md` (sek. 2, 3A–3G, 4, 5, 6,
 **Audio:** sekwencja nie ma żadnej kwestii (plan sek. 2.3). W `docs/produkcja/audio/E01_czasy_realne.json` nie ma ani jednej
 pozycji „SCENA 8”, a w `E01_ujecia_dopasowane_do_audio.md` nie ma sekcji „## UJ13_scena8” — zgodnie z planem. W żadnym ujęciu
 nie ma okna ust: usta Very zamknięte przez cały czas (wyjątek tylko przy wyborze opcjonalnej KP1, Q-02 — sek. 4, UJ13-12).
+**Przyjęte audio sceny (KARTY-sc9-sc10-SYNC-01, 2026-12-10):** `media/audio_scen/E01/E01_SCENA09_dialog_v1.flac`, sha256 `5f29bf7ff9ead0df4ae34dfbc48bb2f5be9d5f8181c26c22eb0570fb7478ff9f` (kopia `E01_SCENA09_dialog_v1.mp3`, sha256 `4d57cfd40d201ad7664c6591148a840e3df1a0ae5f981debde1275a9447dcec4`); ffprobe 57,000 s = długość montażu (sek. 6); cyfrowa cisza, 0 kwestii (KP1 tylko przy Q-02 B/C); oś: klucz `sc9` w `media/audio_scen/E01/E01_SCENA10_dialog_os_v4.json`; przyjęcie: `docs/produkcja/audio/FC_AUDIO_sc9_T7_sc10.md` (runda 3 PASS) [było — karta nie podawała nazwy ani sha256 pliku audio].
 Ten plik niczego nie generuje i nic nie kosztuje.
 
 ## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
@@ -36,7 +37,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 ### A0.2 Zmiany i ryzyka właściwe tej karcie
 
 - **Wydruki na biurku:** liczba kartek/plików ustalona na klatce startowej i stała w każdym ujęciu (np. „exactly three printouts”) [ECHO-182].
-- **Zdjęcie profilowe Agi z dwiema dziewczynkami** — wymaga decyzji o wizerunku dzieci (otwarte) [`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1].
+- **Zdjęcie profilowe Agi z dwiema dziewczynkami** — rozstrzygnięte ECHO-230 (Q45 B): generujemy według karty, wygląd do akceptacji właściciela przed wideo; wieku dziewczynek nie podajemy liczbą (jak ECHO-223); D-S9-1 rozstrzygnięte [KARTY-sc9-sc10-SYNC-01: było „wymaga decyzji o wizerunku dzieci (otwarte) [`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1]”].
 - **Odbicie w szybie okna** = ryzyko drugiej postaci — w kontroli klatek liczyć osoby łącznie z odbiciem [B-012].
 - **Wygląd Very** jak w zaakceptowanej scenie 1 (Oslo BSL-4, ta sama epoka) — Evaluator porównuje z klatkami sceny 1 [`INSTRUKCJA_generowania_i_weryfikacji_klatek.md`, ECHO-155].
 - **Muzyka:** TAK — Q18 B wprost zastępuje dawne „NIE — brak muzyki ma być najgłośniejszą rzeczą” dla sceny 9; scena bez dialogu → 50 % przez całą scenę; w bibliotece nie ma pliku dla tej sceny — generowanie dopiero przy produkcji [ECHO-171 Q18 B, ECHO-173, ECHO-169].

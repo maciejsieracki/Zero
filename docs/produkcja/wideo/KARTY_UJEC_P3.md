@@ -18,7 +18,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 ### A0.6 Kuchnia jak w scenie 7 i gabinet Very ON HOLD (GRAF-sc10-KUCHNIA-ECHO229, 2026-12-09) — NADRZĘDNA
 
-Ta podsekcja jest nadrzędna wobec A0.1–A0.5 i sek. 0–7 tam, gdzie się różnią. Źródła: ECHO-228 (Q43 B), ECHO-229 (Q44 B), ECHO-231 (`autobot/DECYZJE.md`); układ kuchni = karta sceny 7 `docs/produkcja/wideo/KARTY_UJEC_P2.md` sek. 1 „Kuchnia (M10)”. Czasy akcji, okna ust i montaż in–out bez zmian (zgodne ze ścieżką `media/audio_scen/E01/E01_SCENA10_dialog_v3.flac`, sha256 `f865200063d0a6c56f25f3c46b4fd2a95336fc41542997b900703d6124b4b8af`; ocena kart wobec tego audio: `docs/produkcja/wideo/FC_KARTY_ECHO213_sc10_sc12_T5.md`, PASS); czasy dźwięków bez zmian (efekty z Seedance, ECHO-221); zmienia się tylko geografia, strony i to, czym się porusza.
+Ta podsekcja jest nadrzędna wobec A0.1–A0.5 i sek. 0–7 tam, gdzie się różnią. Źródła: ECHO-228 (Q43 B), ECHO-229 (Q44 B), ECHO-231 (`autobot/DECYZJE.md`); układ kuchni = karta sceny 7 `docs/produkcja/wideo/KARTY_UJEC_P2.md` sek. 1 „Kuchnia (M10)”. Czasy akcji bez zmian; okna ust i montaż in–out zgodne z przyjętą ścieżką **`media/audio_scen/E01/E01_SCENA10_dialog_v4.flac`**, sha256 `f32533f114cc2dda32c7a88df682e4baa40f43b2628b633948d5ce46eabb3ffa` (kopia `E01_SCENA10_dialog_v4.mp3`, sha256 `cc8ff4e0dde949e0e8b8170df10a9b8996b8850db8dc9a7d0daa3c25a27312ac`; ffprobe 201,167 s; oś `media/audio_scen/E01/E01_SCENA10_dialog_os_v4.json`; okna `docs/produkcja/audio/OKNA_UST_sc10_v4.md`; `docs/produkcja/audio/FC_AUDIO_sc10_v4.md`: PRZYJĘTA; wartości w A0.5) [KARTY-sc9-sc10-SYNC-01, 2026-12-10: było „Czasy akcji, okna ust i montaż in–out bez zmian (zgodne ze ścieżką `media/audio_scen/E01/E01_SCENA10_dialog_v3.flac`, sha256 `f865200063d0a6c56f25f3c46b4fd2a95336fc41542997b900703d6124b4b8af`; ocena kart wobec tego audio: `docs/produkcja/wideo/FC_KARTY_ECHO213_sc10_sc12_T5.md`, PASS)”]; czasy dźwięków bez zmian (efekty z Seedance, ECHO-221); zmienia się tylko geografia, strony i to, czym się porusza.
 
 **1. Decyzje.** P3-D1 → ECHO-228: gabinet Very powstaje jako 4 obrazy wzorcowe BV1–BV4 według tej karty (tylna ściana gładka, bez okna); bloki ujęć gabinetu czekają na akceptację BV1–BV4 przez właściciela. P3-D2 → ECHO-229: kuchnia sc. 10 = kuchnia sc. 7 (obraz M10 odbity lewo-prawo, 3 krzesła, ten sam układ). P3-D11 → wynika z ECHO-229: kuchenka **elektryczna** jak w sc. 7 (płyty grzejne, pokrętła na tylnym panelu); w całej karcie „gaz”, „płomień”, „zapalenie gazu” = „kuchenka włączona/wyłączona”, „kliknięcie pokrętła”. P3-D7 → ECHO-231 (audio, żaden blok obrazu). Pozostałe P3-D3, -D4, -D5, -D6, -D12, -D13, -D14 oraz P3-STR (Q49, strój Very i Agi w kuchni i w gabinecie; wariant A: ten sam strój) i UJ11-36 (Q83, 12 s czy 8 s; wariant A: 12 s; w macierzy pkt 10 kody `P3-STR` i `Q83`) — nieblokujące, bez ECHO, wariant A arkusza `docs/produkcja/DECYZJE_DO_WLASCICIELA_sc9-12.md`, plik z dopiskiem `_DOMYSLNY`, dopóki nie ma wpisu ECHO.
 
@@ -42,7 +42,9 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.5 i sek. 0–7 tam, gdzie się ró�
 
 **8. Obrazy bazowe kuchni:** K1 — wieczór, KA; K2 — wieczór, KC; K3 — noc, KA (pliki `E01_SC10_BAZA_kuchnia_wieczor_KA.png`, `…_wieczor_KC.png`, `…_noc_KA.png`). Bloki ujęć kuchni dołączają wynik K1, K2 albo K3 i `M10_mirrored.png`.
 
-**9. Gabinet Very — ON HOLD.** UJ11-26…44 (bloki briefu 27–45): ON HOLD „czeka na akceptację BV1–BV4 przez właściciela”, bez gotowych poleceń (ECHO-227 pkt 3). Brief zawiera tylko opis obrazów wzorcowych BV1–BV4 do akceptacji. UJ11-30 i UJ11-38: „okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231)” — ON HOLD; wartości okien w A0.5 i sek. 4 bez zmian do czasu pomiaru audio v4.
+**9. Gabinet Very — ON HOLD.** UJ11-26…44 (bloki briefu 27–45): ON HOLD „czeka na akceptację BV1–BV4 przez właściciela”, bez gotowych poleceń (ECHO-227 pkt 3). Brief zawiera tylko opis obrazów wzorcowych BV1–BV4 do akceptacji.
+
+**9a. Audio UJ11-30 i UJ11-38 (KARTY-sc9-sc10-SYNC-01).** UJ11-30 i UJ11-38: okna ust z audio v4 (`E01-P3-015_v2.mp3`, `E01-P3-022_v2.mp3`; A0.5 i sek. 4) — z powodu audio żadne ujęcie nie jest wstrzymane; oba czekają wyłącznie jak cały gabinet (BV1–BV4) [KARTY-sc9-sc10-SYNC-01: było „okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231) — wstrzymane; wartości okien w A0.5 i sek. 4 bez zmian do czasu pomiaru audio v4”].
 
 **10. Macierz zależności bloków** — identyczna w nagłówkach bloków briefu `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc10_P3.md`, w jego sek. 6 i w instrukcji czatu `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc10.md` (krok 5). Blok dziedziczy status bloku, którego wynik dołącza. Ta tabela zastępuje macierz z A0.4 pkt 10.
 
@@ -124,8 +126,8 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.5 i sek. 0–7 tam, gdzie się ró�
 - **Okna mowy:** 16 z 25 kwestii ma rozbieżność > 40 ms (głównie próg −40/−35 dB) — poprawić mechanicznie wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 10” przed generowaniem [ECHO-180].
 - **Język K14–K25** (scenariusz: po norwesku; nagrania po polsku) — nadal otwarte [B-123; `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2].
 - **Muzyka:** wersja robocza `media/muzyka/E01/E01_M_scena10_TM02w3_przeszlosc_v1.mp3` — do sprawdzenia przy produkcji [ECHO-169, ECHO-179].
-- **P3-012 „Nie wiem.” (aktualizacja ECHO-213, data 2026-12-09):** było — `E01-P3-012.mp3` „do odsłuchu” (pauza 0,73 s w dwóch słowach) → jest — obowiązuje `E01-P3-012_v4.mp3`, który zastępuje stary plik (powtórzone „Nie wiem” usunięte); okno UJ11-21 było 2,50–3,10 → jest **2,50–3,30** (r2, pomiar sygnału; A0.5). Zaakceptowana ścieżka sceny: `media/audio_scen/E01/E01_SCENA10_dialog_v3.flac` (Final Control runda 3 PASS, `docs/produkcja/audio/FC_AUDIO_sc9_T7_sc10.md`).
-- **Aktualizacja audio (PRZYGOTOWANIE-sc10-P3, 2026-12-09):** P3-003 i P3-004 są już nagrane właściwymi głosami (`E01-P3-003_v2.mp3` Kinga, `E01-P3-004_v2.mp3` Luiza; dogrania runda 1, ocena OK) — UJ11-09 i UJ11-10 nie są już zablokowane. Nadal BRAK AUDIO: P3-015 Vera „Tak.” i P3-022 Aga „Co?” (gabinet, w scenariuszu „po norwesku”; czekają na decyzję językową Q-05) — UJ11-30 i UJ11-38 bez wideo do nagrania; klatki startowe — ON HOLD wg A0.6 pkt 9 (okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231)) [`docs/produkcja/audio/DOGRANIA_sc7_sc8_runda1.md` sek. 2 i 4; ECHO-204; B-199].
+- **P3-012 „Nie wiem.” (aktualizacja ECHO-213, data 2026-12-09):** było — `E01-P3-012.mp3` „do odsłuchu” (pauza 0,73 s w dwóch słowach) → jest — obowiązuje `E01-P3-012_v4.mp3`, który zastępuje stary plik (powtórzone „Nie wiem” usunięte); okno UJ11-21 było 2,50–3,10 → jest **2,50–3,30** (r2, pomiar sygnału; A0.5). Zaakceptowana ścieżka sceny: `media/audio_scen/E01/E01_SCENA10_dialog_v3.flac` (Final Control runda 3 PASS, `docs/produkcja/audio/FC_AUDIO_sc9_T7_sc10.md`). [KARTY-sc9-sc10-SYNC-01: obowiązuje przyjęta ścieżka v4 — A0.6 i A0.5.]
+- **Aktualizacja audio (PRZYGOTOWANIE-sc10-P3, 2026-12-09):** P3-003 i P3-004 są już nagrane właściwymi głosami (`E01-P3-003_v2.mp3` Kinga, `E01-P3-004_v2.mp3` Luiza; dogrania runda 1, ocena OK) — UJ11-09 i UJ11-10 nie są już zablokowane. P3-015 Vera „Tak.” i P3-022 Aga „Co?” są nagrane po polsku (ECHO-231; `E01-P3-015_v2.mp3`, `E01-P3-022_v2.mp3`; ścieżka v4) — okna w A0.5; klatki startowe UJ11-30 i UJ11-38 — wg A0.6 pkt 9 (tylko gabinet BV1–BV4) [KARTY-sc9-sc10-SYNC-01: było „Nadal BRAK AUDIO: P3-015 Vera „Tak.” i P3-022 Aga „Co?” (gabinet, w scenariuszu „po norwesku”; czekają na decyzję językową Q-05) — UJ11-30 i UJ11-38 bez wideo do nagrania; klatki startowe — wstrzymane wg A0.6 pkt 9 (okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231))”] [`docs/produkcja/audio/DOGRANIA_sc7_sc8_runda1.md` sek. 2 i 4; ECHO-204; B-199].
 
 ### A0.3 Okna mowy wg pomiaru plików (próg −35 dBFS, ramki 10 ms; zastępują okna z sek. 4)
 
@@ -149,14 +151,14 @@ Dodane w temacie PRZYGOTOWANIE-sc10-P3 (2026-12-09), wzór `KARTY_UJEC_P2.md` A0
 | UJ11-21 | E01-P3-012 | 0,18–2,17 (1,99; **pauza 0,82–1,55** w „Nie wiem.”) | 2,50–4,85 | **2,50–4,49** | 2,32 | odsłuch: pauza 0,73 s w dwóch słowach |
 | UJ11-23 | E01-P3-013 | 0,13–0,77 (0,64) | 1,00–1,87 | **1,00–1,64** | 0,87 | wstanie dopiero od 2,5 s — bez zmian |
 | UJ11-29 | E01-P3-014 | 0,21–1,54 (1,33) | 1,00–2,38 | **1,00–2,33** | 0,79 | język: Q-05 |
-| UJ11-30 | E01-P3-015 | **brak audio** (Q-05) | 1,00–1,60 | po nagraniu | — | okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231); ON HOLD |
+| UJ11-30 | E01-P3-015 | **brak audio** (Q-05) | 1,00–1,60 | po nagraniu | — | okno z audio v4: A0.5 [KARTY-sc9-sc10-SYNC-01: było „okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231)”, wstrzymane] |
 | UJ11-31 | E01-P3-016 | 0,15–1,04 (0,89) | 1,00–2,05 | **1,00–1,89** | 0,85 | język: Q-05 |
 | UJ11-32 | E01-P3-017 | 0,13–3,05 (2,92; pauza 1,48–1,74) | 1,00–4,06 | **1,00–3,92** | 0,87 | |
 | UJ11-33 | E01-P3-018 | 0,10–1,01 (0,91) | 1,50–2,52 | **1,50–2,41** | 1,40 | |
 | UJ11-34 | E01-P3-019 | 0,19–1,32 (1,13) | 1,80–2,99 | **1,80–2,93** | 1,61 | |
 | UJ11-36 | E01-P3-020 | 0,12–4,34 (4,22; pauza 1,42–1,65) | 1,00–5,34 | **1,00–5,22** | 0,88 | |
 | UJ11-37 | E01-P3-021 | 0,13–0,64 (0,51) | 1,00–1,68 | **1,00–1,51** | 0,87 | mowa do końca pliku (B-128) |
-| UJ11-38 | E01-P3-022 | **brak audio** (Q-05) | 1,00–1,72 | po nagraniu | — | okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231); ON HOLD |
+| UJ11-38 | E01-P3-022 | **brak audio** (Q-05) | 1,00–1,72 | po nagraniu | — | okno z audio v4: A0.5 [KARTY-sc9-sc10-SYNC-01: było „okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231)”, wstrzymane] |
 | UJ11-39 | E01-P3-023 | 0,24–7,71 (7,47; pauzy 1,22–1,67, 2,45–2,79, 4,29–4,91, 6,38–6,74) | 1,00–8,50 | **1,00–8,47** | 0,76 | |
 | UJ11-41 | E01-P3-024 | 0,08–0,78 (0,70) | 1,00–1,81 | **1,00–1,70** | 0,92 | |
 | UJ11-42 | E01-P3-025 | 0,10–1,75 (1,65) | 3,00–4,80 | **3,00–4,65** | 2,90 | mowa do końca pliku (B-128) |
@@ -165,60 +167,64 @@ Każda kwestia mieści się w klipie z sek. 6 z zapasem ≥ 1,3 s. Tempo (ECHO-1
 
 **Pary — aktualizacja ECHO-213, data 2026-12-09:** dochodzą pary UJ11-12→13 (P3-006 „Idź, jeśli chcesz.” → P3-007 „Mamo.”, przerwa 0,70 s) i UJ11-18→19 (P3-010 „Vera —” → P3-011, **przerwanie**, przerwa 0,30 s). Para 09→10 jest teraz bez pauzy w karcie: UJ11-10 kończy się w montażu w 1,833 s. Wszystkie przerwy w parach wg `E01_SCENA10_dialog_os_v3.json` („przerwy_w_parach”, numery kwestii P3): 001→002 0,71 s, 003→004 0,69 s, 007→008 0,69 s, 006→007 0,70 s, 009→010 2,42 s (pauza ze scenariusza), 010→011 0,30 s (przerwanie), 014→015 0,70 s, 015→016 0,69 s, 016→017 0,69 s, 020→021 0,70 s, 021→022 0,71 s, 022→023 0,70 s, 024→025 2,38 s (pauza ze scenariusza).
 
-### A0.5 Okna ust i montaż wg zaakceptowanej ścieżki sceny 10 (aktualizacja ECHO-213, data 2026-12-09)
+**Pary — aktualizacja KARTY-sc9-sc10-SYNC-01 (oś v4, 2026-12-10):** wg `E01_SCENA10_dialog_os_v4.json` („przerwy_w_parach”) zmieniają się tylko: 015→016 było 0,692 → jest **0,697 s**; 022→023 było 0,697 → jest **0,693 s**; 024→025 było 2,383 → jest **2,384 s** (w v3 okna P3-015 i P3-022 były zarezerwowaną ciszą). Pozostałe przerwy bez zmian (014→015 0,702 s, 021→022 0,708 s). Przerwy na sygnale: `OKNA_UST_sc10_v4.md` sek. 6.
 
-Źródło: `media/audio_scen/E01/E01_SCENA10_dialog_os_v3.json` (oś montażu ścieżki `E01_SCENA10_dialog_v3.flac`, ffprobe 201,625 s; Final Control runda 3 PASS). Okno = mowa z JSON (`mowa_od_s`–`mowa_do_s`, sekundy ścieżki) przeliczona na sekundy klipu: okno = mowa − `start_s` ujęcia + `in_s`. Okna zastępują A0.3 i sek. 4. „Montaż in–out” = fragment wygenerowanego klipu, który wchodzi do montażu (reszta to zapas wycinany). **Reguła pomiaru (aktualizacja ECHO-213 r2, data 2026-12-09):** koniec okna mierzony na sygnale ścieżki `E01_SCENA10_dialog_v3.flac` (silencedetect −35 i −40 dB, d = 0,2 s; obowiązuje późniejszy koniec), bo `mowa_do_s` w JSON jest liczone przed wzmocnieniem kwestii; start okna = otwarcie ust z JSON. UJ11-30 i UJ11-38: okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231) — ON HOLD (w ścieżce v3 cisza; wartości okien poniżej bez zmian).
+### A0.5 Okna ust i montaż wg zaakceptowanej ścieżki sceny 10 (aktualizacja ECHO-213, data 2026-12-09) — aktualizacja KARTY-sc9-sc10-SYNC-01 (audio v4, 2026-12-10)
 
-| Ujęcie | Kwestia (plik w ścieżce) | Okno ust — było [s klipu] | **Okno ust — jest (JSON)** [s klipu] | Montaż in–out [s klipu] | W montażu [s] | Generować [s] |
+Źródło: `media/audio_scen/E01/E01_SCENA10_dialog_os_v3.json` (oś montażu ścieżki `E01_SCENA10_dialog_v3.flac`, ffprobe 201,625 s; Final Control runda 3 PASS). Okno = mowa z JSON (`mowa_od_s`–`mowa_do_s`, sekundy ścieżki) przeliczona na sekundy klipu: okno = mowa − `start_s` ujęcia + `in_s`. Okna zastępują A0.3 i sek. 4. „Montaż in–out” = fragment wygenerowanego klipu, który wchodzi do montażu (reszta to zapas wycinany). **Reguła pomiaru (aktualizacja ECHO-213 r2, data 2026-12-09):** koniec okna mierzony na sygnale ścieżki `E01_SCENA10_dialog_v3.flac` (silencedetect −35 i −40 dB, d = 0,2 s; obowiązuje późniejszy koniec), bo `mowa_do_s` w JSON jest liczone przed wzmocnieniem kwestii; start okna = otwarcie ust z JSON.
+
+**Aktualizacja KARTY-sc9-sc10-SYNC-01 (2026-12-10) — obowiązuje:** źródło `media/audio_scen/E01/E01_SCENA10_dialog_os_v4.json` (ścieżka `E01_SCENA10_dialog_v4.flac`, sha256 `f32533f114cc2dda32c7a88df682e4baa40f43b2628b633948d5ce46eabb3ffa`, ffprobe 201,167 s; `docs/produkcja/audio/FC_AUDIO_sc10_v4.md`: PRZYJĘTA) i okna z `docs/produkcja/audio/OKNA_UST_sc10_v4.md` sek. 4 (start = początek mowy na sygnale przy −40 dB, koniec = późniejszy z silence_start −35/−40 dB, d = 0,2 s; okno w klipie = okno w scenie − `start_s` + `in_s`). W kolumnie „jest” ostatnia wartość (pogrubiona, „(v4)”) obowiązuje; wartości przed strzałką to ślad. Montaż in–out z osi v4: zmieniają się tylko UJ11-30 i UJ11-38. UJ11-30 i UJ11-38 mają okna z nagrań ECHO-231 — z powodu audio nic nie jest wstrzymane [KARTY-sc9-sc10-SYNC-01: było „UJ11-30 i UJ11-38: okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231) — wstrzymane (w ścieżce v3 cisza; wartości okien poniżej bez zmian)”].
+
+| Ujęcie | Kwestia (plik w ścieżce) | Okno ust — było [s klipu] | **Okno ust — jest (JSON → sygnał → v4)** [s klipu] | Montaż in–out [s klipu] | W montażu [s] | Generować [s] |
 |---|---|---|---|---|---|---|
 | UJ11-01 | — (bez mowy) | — | — | 0,000–5,000 | 5,000 | 5 |
 | UJ11-02 | — (bez mowy) | — | — | 0,000–5,000 | 5,000 | 5 |
 | UJ11-03 | — (bez mowy) | — | — | 0,000–5,000 | 5,000 | 5 |
 | UJ11-04 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
 | UJ11-05 | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
-| UJ11-06 | E01-P3-001 (`E01-P3-001.mp3`) | 1,00–4,74 | **1,00–4,71** | 0,000–5,125 | 5,125 | 7 |
-| UJ11-07 | E01-P3-002 (`E01-P3-002.mp3`) | 1,00–2,97 | **1,00–2,97** | 0,708–7,000 | 6,292 | 7 |
+| UJ11-06 | E01-P3-001 (`E01-P3-001.mp3`) | 1,00–4,74 | 1,00–4,71 → **1,000–4,727** (v4) | 0,000–5,125 | 5,125 | 7 |
+| UJ11-07 | E01-P3-002 (`E01-P3-002.mp3`) | 1,00–2,97 | 1,00–2,97 → **1,003–2,993** (v4) | 0,708–7,000 | 6,292 | 7 |
 | UJ11-08a | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
 | UJ11-08b | — (bez mowy) | — | — | 0,000–7,000 | 7,000 | 7 |
-| UJ11-09 | E01-P3-003 (`E01-P3-003_v2.mp3`) | 1,00–1,99 | **1,00–1,93** | 0,000–2,333 | 2,333 | 4 |
-| UJ11-10 | E01-P3-004 (`E01-P3-004_v2.mp3`) | 1,00–1,49 | 1,00–1,45 (JSON) → **1,00–1,58** (sygnał, r2) | 0,708–1,833 | 1,125 | 5 |
-| UJ11-11 | E01-P3-005 (`E01-P3-005.mp3`) | 2,00–5,13 | **2,00–5,13** | 0,000–7,000 | 7,000 | 7 |
-| UJ11-12 | E01-P3-006 (`E01-P3-006.mp3`) | 1,50–2,97 | 1,50–2,97 (JSON) → **1,50–3,06** (sygnał, r2) | 0,000–3,375 | 3,375 | 6 |
-| UJ11-13 | E01-P3-007 (`E01-P3-007.mp3`) | 1,00–1,51 | **1,00–1,48** | 0,708–1,875 | 1,167 | 5 |
-| UJ11-14 | E01-P3-008 (`E01-P3-008.mp3`) | 1,00–2,74 | **1,00–2,72** | 0,708–5,000 | 4,292 | 5 |
+| UJ11-09 | E01-P3-003 (`E01-P3-003_v2.mp3`) | 1,00–1,99 | 1,00–1,93 → **0,963–1,960** (v4) | 0,000–2,333 | 2,333 | 4 |
+| UJ11-10 | E01-P3-004 (`E01-P3-004_v2.mp3`) | 1,00–1,49 | 1,00–1,45 (JSON) → 1,00–1,58 (sygnał, r2) → **0,978–1,580** (v4) | 0,708–1,833 | 1,125 | 5 |
+| UJ11-11 | E01-P3-005 (`E01-P3-005.mp3`) | 2,00–5,13 | 2,00–5,13 → **2,005–5,136** (v4) | 0,000–7,000 | 7,000 | 7 |
+| UJ11-12 | E01-P3-006 (`E01-P3-006.mp3`) | 1,50–2,97 | 1,50–2,97 (JSON) → 1,50–3,06 (sygnał, r2) → **1,505–3,062** (v4) | 0,000–3,375 | 3,375 | 6 |
+| UJ11-13 | E01-P3-007 (`E01-P3-007.mp3`) | 1,00–1,51 | 1,00–1,48 → **0,928–1,494** (v4) | 0,708–1,875 | 1,167 | 5 |
+| UJ11-14 | E01-P3-008 (`E01-P3-008.mp3`) | 1,00–2,74 | 1,00–2,72 → **0,972–2,719** (v4) | 0,708–5,000 | 4,292 | 5 |
 | UJ11-15 | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
 | UJ11-16 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
-| UJ11-17 | E01-P3-009 (`E01-P3-009.mp3`) | 1,00–1,99 | **1,00–1,96** | 0,000–2,375 | 2,375 | 5 |
-| UJ11-18 | E01-P3-010 (`E01-P3-010.mp3`) | 3,00–3,70 | 3,00–3,70 (JSON) → **3,00–3,79** (sygnał, r2) | 1,000–3,917 | 2,917 | 7 |
-| UJ11-19 | E01-P3-011 (`E01-P3-011.mp3`) | 1,00–4,52 | **1,00–4,51** | 0,917–8,000 | 7,083 | 8 |
+| UJ11-17 | E01-P3-009 (`E01-P3-009.mp3`) | 1,00–1,99 | 1,00–1,96 → **0,992–1,970** (v4) | 0,000–2,375 | 2,375 | 5 |
+| UJ11-18 | E01-P3-010 (`E01-P3-010.mp3`) | 3,00–3,70 | 3,00–3,70 (JSON) → 3,00–3,79 (sygnał, r2) → **2,997–3,792** (v4) | 1,000–3,917 | 2,917 | 7 |
+| UJ11-19 | E01-P3-011 (`E01-P3-011.mp3`) | 1,00–4,52 | 1,00–4,51 → **0,997–4,510** (v4) | 0,917–8,000 | 7,083 | 8 |
 | UJ11-20 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
-| UJ11-21 | E01-P3-012 (`E01-P3-012_v4.mp3`) | 2,50–4,49 (stary plik) | 2,50–3,10 (JSON) → **2,50–3,30** (sygnał, r2) | 0,000–7,000 | 7,000 | 7 |
+| UJ11-21 | E01-P3-012 (`E01-P3-012_v4.mp3`) | 2,50–4,49 (stary plik) | 2,50–3,10 (JSON) → 2,50–3,30 (sygnał, r2) → **2,367–3,299** (v4) | 0,000–7,000 | 7,000 | 7 |
 | UJ11-22 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
-| UJ11-23 | E01-P3-013 (`E01-P3-013.mp3`) | 1,00–1,64 | 1,00–1,64 (JSON) → **1,00–1,82** (sygnał, r2) | 0,000–7,000 | 7,000 | 7 |
+| UJ11-23 | E01-P3-013 (`E01-P3-013.mp3`) | 1,00–1,64 | 1,00–1,64 (JSON) → 1,00–1,82 (sygnał, r2) → **0,997–1,822** (v4) | 0,000–7,000 | 7,000 | 7 |
 | UJ11-24 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
 | UJ11-25 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
 | UJ11-26 | — (bez mowy) | — | — | 0,000–5,000 | 5,000 | 5 |
 | UJ11-27 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
 | UJ11-28 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
-| UJ11-29 | E01-P3-014 (`E01-P3-014.mp3`) | 1,00–2,33 | 1,00–2,34 (JSON) → **1,00–2,44** (sygnał, r2) | 0,000–2,750 | 2,750 | 6 |
-| UJ11-30 | E01-P3-015 — okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231); ON HOLD | po nagraniu (sek. 4: 1,00–1,60) | **1,00–1,60** | 0,708–2,000 | 1,292 | 5 |
-| UJ11-31 | E01-P3-016 (`E01-P3-016.mp3`) | 1,00–1,89 | 1,00–1,89 (JSON) → **1,00–1,96** (sygnał, r2) | 0,708–2,292 | 1,583 | 5 |
-| UJ11-32 | E01-P3-017 (`E01-P3-017.mp3`) | 1,00–3,92 | **1,00–3,92** | 0,708–7,000 | 6,292 | 7 |
-| UJ11-33 | E01-P3-018 (`E01-P3-018.mp3`) | 1,50–2,41 | **1,50–2,41** | 0,000–5,000 | 5,000 | 5 |
-| UJ11-34 | E01-P3-019 (`E01-P3-019.mp3`) | 1,80–2,93 | 1,80–2,93 (JSON) → **1,80–3,01** (sygnał, r2) | 0,000–5,000 | 5,000 | 5 |
+| UJ11-29 | E01-P3-014 (`E01-P3-014.mp3`) | 1,00–2,33 | 1,00–2,34 (JSON) → 1,00–2,44 (sygnał, r2) → **0,987–2,445** (v4) | 0,000–2,750 | 2,750 | 6 |
+| UJ11-30 | E01-P3-015 (`E01-P3-015_v2.mp3`) [KARTY-sc9-sc10-SYNC-01: było „— okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231)”, wstrzymane] | po nagraniu (sek. 4: 1,00–1,60) | 1,00–1,60 → **0,995–1,546** (v4) | 0,708–2,000 → **0,708–1,875** (v4) | 1,292 → **1,167** | 5 |
+| UJ11-31 | E01-P3-016 (`E01-P3-016.mp3`) | 1,00–1,89 | 1,00–1,89 (JSON) → 1,00–1,96 (sygnał, r2) → **0,988–1,959** (v4) | 0,708–2,292 | 1,583 | 5 |
+| UJ11-32 | E01-P3-017 (`E01-P3-017.mp3`) | 1,00–3,92 | 1,00–3,92 → **0,995–3,920** (v4) | 0,708–7,000 | 6,292 | 7 |
+| UJ11-33 | E01-P3-018 (`E01-P3-018.mp3`) | 1,50–2,41 | 1,50–2,41 → **1,495–2,445** (v4) | 0,000–5,000 | 5,000 | 5 |
+| UJ11-34 | E01-P3-019 (`E01-P3-019.mp3`) | 1,80–2,93 | 1,80–2,93 (JSON) → 1,80–3,01 (sygnał, r2) → **1,745–3,009** (v4) | 0,000–5,000 | 5,000 | 5 |
 | UJ11-35 | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
-| UJ11-36 | E01-P3-020 (`E01-P3-020.mp3`) | 1,00–5,22 | **1,00–5,22** | 0,000–5,625 | 5,625 | 12 |
-| UJ11-37 | E01-P3-021 (`E01-P3-021.mp3`) | 1,00–1,51 | **1,00–1,50** | 0,708–1,917 | 1,208 | 5 |
-| UJ11-38 | E01-P3-022 — okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231); ON HOLD | po nagraniu (sek. 4: 1,00–1,72) | **1,00–1,72** | 0,708–2,125 | 1,417 | 5 |
-| UJ11-39 | E01-P3-023 (`E01-P3-023.mp3`) | 1,00–8,47 | **1,00–8,47** | 0,708–10,000 | 9,292 | 10 |
+| UJ11-36 | E01-P3-020 (`E01-P3-020.mp3`) | 1,00–5,22 | 1,00–5,22 → **0,995–5,221** (v4) | 0,000–5,625 | 5,625 | 12 |
+| UJ11-37 | E01-P3-021 (`E01-P3-021.mp3`) | 1,00–1,51 | 1,00–1,50 → **0,998–1,504** (v4) | 0,708–1,917 | 1,208 | 5 |
+| UJ11-38 | E01-P3-022 (`E01-P3-022_v2.mp3`) [KARTY-sc9-sc10-SYNC-01: było „— okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231)”, wstrzymane] | po nagraniu (sek. 4: 1,00–1,72) | 1,00–1,72 → **0,970–1,393** (v4) | 0,708–2,125 → **0,708–1,792** (v4) | 1,417 → **1,083** | 5 |
+| UJ11-39 | E01-P3-023 (`E01-P3-023.mp3`) | 1,00–8,47 | 1,00–8,47 → **0,977–8,500** (v4) | 0,708–10,000 | 9,292 | 10 |
 | UJ11-40 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
-| UJ11-41 | E01-P3-024 (`E01-P3-024.mp3`) | 1,00–1,70 | 1,00–1,70 (JSON) → **1,00–1,82** (sygnał, r2) | 0,000–2,083 | 2,083 | 6 |
-| UJ11-42 | E01-P3-025 (`E01-P3-025.mp3`) | 3,00–4,65 | **3,00–4,62** | 1,000–7,000 | 6,000 | 7 |
+| UJ11-41 | E01-P3-024 (`E01-P3-024.mp3`) | 1,00–1,70 | 1,00–1,70 (JSON) → 1,00–1,82 (sygnał, r2) → **0,997–1,821** (v4) | 0,000–2,083 | 2,083 | 6 |
+| UJ11-42 | E01-P3-025 (`E01-P3-025.mp3`) | 3,00–4,65 | 3,00–4,62 → **3,003–4,628** (v4) | 1,000–7,000 | 6,000 | 7 |
 | UJ11-43 | — (bez mowy) | — | — | 0,000–4,000 | 4,000 | 4 |
 | UJ11-44 | — (bez mowy) | — | — | 0,000–6,000 | 6,000 | 6 |
-| **Razem** | | | | | **201,625** (suma 201,625) | **255** |
+| **Razem** | | | | | 201,625 (v3) → **201,167** (suma 201,167 = ffprobe v4; KARTY-sc9-sc10-SYNC-01) | **255** |
 
-Długość montażu: było — 212,125 s (ścieżka v1) / 204,792 s (v2) → jest **201,625 s** (v3); generowanie bez zmian **255 s**. Zmiana v2 → v3: tylko UJ11-10 (było 0,708–5,000 → jest 0,708–1,833), kwestie od P3-005 o 3,167 s wcześniej w ścieżce; okna w klipach bez zmian. Przycięte klipy: 1-06 0,000–5,125, 1-07 0,708–7,000, 1-09 0,000–2,333, 1-10 0,708–1,833, 1-12 0,000–3,375, 1-13 0,708–1,875, 1-14 0,708–5,000, 1-17 0,000–2,375, 1-18 1,000–3,917, 1-19 0,917–8,000, 1-29 0,000–2,750, 1-30 0,708–2,000, 1-31 0,708–2,292, 1-32 0,708–7,000, 1-36 0,000–5,625, 1-37 0,708–1,917, 1-38 0,708–2,125, 1-39 0,708–10,000, 1-41 0,000–2,083, 1-42 1,000–7,000.
+Długość montażu [KARTY-sc9-sc10-SYNC-01]: było 201,625 s (v3) → jest **201,167 s** (v4, −0,458 s; tylko UJ11-30 i UJ11-38 krótsze, kwestie od P3-016 o 0,125 s, od P3-023 o 0,458 s wcześniej w ścieżce, okna w klipach z OKNA_UST v4). Wcześniej: było — 212,125 s (ścieżka v1) / 204,792 s (v2) → 201,625 s (v3); generowanie bez zmian **255 s**. Zmiana v2 → v3: tylko UJ11-10 (było 0,708–5,000 → jest 0,708–1,833), kwestie od P3-005 o 3,167 s wcześniej w ścieżce; okna w klipach bez zmian. Przycięte klipy: 1-06 0,000–5,125, 1-07 0,708–7,000, 1-09 0,000–2,333, 1-10 0,708–1,833, 1-12 0,000–3,375, 1-13 0,708–1,875, 1-14 0,708–5,000, 1-17 0,000–2,375, 1-18 1,000–3,917, 1-19 0,917–8,000, 1-29 0,000–2,750, 1-30 0,708–1,875 [KARTY-sc9-sc10-SYNC-01: było 0,708–2,000], 1-31 0,708–2,292, 1-32 0,708–7,000, 1-36 0,000–5,625, 1-37 0,708–1,917, 1-38 0,708–1,792 [KARTY-sc9-sc10-SYNC-01: było 0,708–2,125], 1-39 0,708–10,000, 1-41 0,000–2,083, 1-42 1,000–7,000.
 
 ### A0.4 Uzupełnienia przed klatkami (PRZYGOTOWANIE-sc10-P3, 2026-12-09)
 
@@ -442,21 +448,23 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 - **Kadr:** plan średni dwójki, kamera KA bliżej i niżej niż UJ11-05 (jak skorygowany kadr UJ8-23 sc. 7; obraz bazowy
   K1): Aga LEWA przy otwartej lodówce, Vera PRAWA na tylnym krześle. Kamera statyczna. „EXACTLY TWO people, each appears ONCE, nobody close to the camera”.
 - **Start:** = koniec UJ11-05; Aga PRAWĄ ręką trzyma uchwyt otwartych drzwi lodówki.
-- **Sekunda po sekundzie:** 0–0,9 Aga patrzy do lodówki; 0,9 odwraca głowę w PRAWO, do matki; 1,00–4,87 **Aga mówi**
+- **Sekunda po sekundzie:** 0–0,9 Aga patrzy do lodówki; 0,9 odwraca głowę w PRAWO, do matki; 1,000–4,727 [KARTY-sc9-sc10-SYNC-01: było 1,00–4,87] **Aga mówi**
   naturalnie, raz zerka z powrotem do lodówki; Vera patrzy w kubek, usta zamknięte; 4,9–7,0 Aga czeka, patrzy na
   matkę.
-- **Okno ust:** Aga 1,00–4,87 (E01-P3-001, mowa netto 3,87 s). Vera: usta zamknięte.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,00–4,87 (E01-P3-001, mowa netto 3,87 s). Vera: usta zamknięte.
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–4,74 → jest **1,00–4,71** (`E01-P3-001.mp3`; montaż klipu 0,000–5,125 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–4,71 → jest **1,000–4,727** (s sceny v4 26,000–29,727; `E01-P3-001.mp3`; montaż klipu 0,000–5,125 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 - **Koniec:** Aga przy otwartej lodówce, Vera przy stole.
 - **NIGDY:** Vera nie podnosi kubka; Aga niczego nie wyjmuje z lodówki.
 
 ### UJ11-07 — „Zupa w garnku. Podgrzej.” (okno Very) — 7 s
 - **Kadr:** zbliżenie Very (od piersi), 3/4, wzrok w dół na stół/kubek (BEAT 5–6); tło: kredens i okno z firanką, nieostre
   (od strony KA; A0.6 pkt 4). Sama w kadrze. Kamera statyczna.
-- **Sekunda po sekundzie:** 0–1,0 patrzy w kubek; 1,00–3,27 **mówi** spokojnie, bez emocji, nie podnosi wzroku;
+- **Sekunda po sekundzie:** 0–1,0 patrzy w kubek; 1,003–2,993 [KARTY-sc9-sc10-SYNC-01: było 1,00–3,27] **mówi** spokojnie, bez emocji, nie podnosi wzroku;
   3,3–7,0 milczy, kciuk raz przesuwa się po kubku.
-- **Okno ust:** Vera 1,00–3,27 (E01-P3-002, mowa 2,27 s).
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,00–3,27 (E01-P3-002, mowa 2,27 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–2,97 → jest **1,00–2,97** (`E01-P3-002.mp3`; montaż klipu 0,708–7,000 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–2,97 → jest **1,003–2,993** (s sceny v4 30,420–32,410; `E01-P3-002.mp3`; montaż klipu 0,708–7,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 - **Koniec:** jak start.
 
 ### UJ11-08a — Aga podgrzewa zupę (bez mowy) — 6 s (nowy podział)
@@ -465,11 +473,11 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
   Kamera statyczna. „EXACTLY ONE person”.
 - **Start:** Aga przy otwartej lodówce (PRAWA ręka na uchwycie drzwi).
 - **Sekunda po sekundzie:** 0–1,0 PRAWĄ ręką zamyka lodówkę; 1,0–2,0 dwa kroki w lewo wzdłuż blatu do kuchenki;
-  2,0–2,5 PRAWĄ ręką przekręca pokrętło na tylnym panelu kuchenki (płyta pod garnkiem włączona); 2,5–5,0 bierze chochlę z garnka, powoli
+  2,0–2,5 PRAWĄ ręką przekręca pokrętło na tylnym panelu kuchenki (płyta pod garnkiem włączona; P3-D11, zob. A0.4 pkt 4 i A0.6 pkt 1); 2,5–5,0 bierze chochlę z garnka, powoli
   miesza; 5,0–6,0 odkłada chochlę do garnka, czeka przy kuchence.
 - **Dźwięk:** domknięcie lodówki (ok. 0,9 s), kliknięcie pokrętła (ok. 2,3 s), cichy stuk chochli.
 - **Koniec:** Aga przy kuchence, kuchenka włączona, chochla w garnku.
-- **NIGDY:** Aga nie nalewa jeszcze zupy; nic nie wypada; kuchenka elektryczna — bez płomienia.
+- **NIGDY:** Aga nie nalewa jeszcze zupy; nic nie wypada; kuchenka elektryczna — bez płomienia (P3-D11, zob. A0.4 pkt 4 i A0.6 pkt 1).
 
 ### UJ11-08b — przenosi garnek, siada przy stole (bez mowy) — 7 s — TRYB KLATEK
 - **Kadr:** plan średni szeroki, KA (obraz bazowy K1): kuchenka z LEWEJ, stół z PRAWEJ, Vera PRAWA na tylnym krześle. Kamera
@@ -477,7 +485,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 - **Metoda:** pierwsza klatka: Aga przy kuchence, kuchenka włączona, Vera na tylnym krześle z kubkiem; ostatnia klatka:
   garnek na drewnianej podstawce na środku stołu, ścierka obok (P3-D13), Aga siedzi na lewym krześle twarzą w PRAWO do
   Very, krzesło przysunięte. Obie do akceptacji właściciela.
-- **Sekunda po sekundzie:** 0–0,8 PRAWĄ ręką wyłącza kuchenkę (pokrętło); 0,8–1,8 bierze ścierkę z blatu, chwyta oba uchwyty garnka
+- **Sekunda po sekundzie:** 0–0,8 PRAWĄ ręką wyłącza kuchenkę (pokrętło; kuchenka elektryczna, bez płomienia — P3-D11, zob. A0.4 pkt 4 i A0.6 pkt 1); 0,8–1,8 bierze ścierkę z blatu, chwyta oba uchwyty garnka
   przez ścierkę; 1,8–3,8 niesie garnek 3 krokami po wolnej podłodze od kuchenki przez dywanik do stołu (prosto, z dala od Very)
   i stawia na podstawce; 3,8–5,0 PRAWĄ ręką odsuwa lewe krzesło od stołu; 5,0–6,0 siada; 6,0–7,0 przysuwa się, patrzy
   na matkę. Vera nieruchoma, dłonie na kubku.
@@ -489,52 +497,58 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 ### UJ11-09 — „Wszystko dobrze?” (okno Agi) — 4 s
 - **Kadr:** zbliżenie Agi (od piersi), 3/4, patrzy w PRAWO (na matkę poza kadrem); tło: tylna ściana z przejściem,
   nieostra (od strony KA). Sama w kadrze. Kamera statyczna.
-- **Sekunda po sekundzie:** 0–1,0 patrzy na matkę uważnie; 1,00–1,70 **mówi** cicho; 1,7–4,0 czeka, usta zamknięte.
-- **Okno ust:** Aga 1,00–1,70 („one short line, mouth moves only about 0.7 s”). UWAGA: E01-P3-003 to plik wspólny
+- **Sekunda po sekundzie:** 0–1,0 patrzy na matkę uważnie; 0,963–1,960 [KARTY-sc9-sc10-SYNC-01: było 1,00–1,70] **mówi** cicho; 1,7–4,0 czeka, usta zamknięte.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,00–1,70 („one short line, mouth moves only about 0.7 s”). UWAGA: E01-P3-003 to plik wspólny
   (5,07 s, kilka kwestii, mowa 4,77 s) — okno wzięte z planu; **do odsłuchu i wycięcia samej kwestii** (sek. 5).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,99 → jest **1,00–1,93** (`E01-P3-003_v2.mp3`; montaż klipu 0,000–2,333 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–1,93 → jest **0,963–1,960** (s sceny v4 50,380–51,377; `E01-P3-003_v2.mp3`; montaż klipu 0,000–2,333 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-10 — „Tak.” (okno Very) — 5 s
 - **Kadr:** zbliżenie Very, 3/4, patrzy w LEWO na Agę (BEAT 8; rozbieżność RZ-17 — wybieram BEAT 8); tło: kredens i okno, nieostre.
   Nieco wyższy kąt niż UJ11-07.
 - **Montaż — aktualizacja ECHO-213, data 2026-12-09:** było — klip w montażu 0,708–5,000 („1,6–5,0 milczy”) → jest — **0,708–1,833 s** (w montażu ok. 0,4 s milczenia po „Tak.”); generowanie zostaje 5 s (może spaść do 4 s). Nalewanie w UJ11-11 bez zmian.
-- **Sekunda po sekundzie:** 0–1,0 podnosi wzrok na córkę; 1,00–1,60 **mówi**; 1,6–5,0 milczy, wzrok wraca na kubek
+- **Sekunda po sekundzie:** 0–1,0 podnosi wzrok na córkę; 0,978–1,580 [KARTY-sc9-sc10-SYNC-01: było 1,00–1,60] **mówi**; 1,6–5,0 milczy, wzrok wraca na kubek
   ok. 3,5 s.
-- **Okno ust:** Vera 1,00–1,60 (E01-P3-004, mowa 0,60 s; plik zaczyna mowę w 0,17 s — wejście pliku 0,83 s).
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,00–1,60 (E01-P3-004, mowa 0,60 s; plik zaczyna mowę w 0,17 s — wejście pliku 0,83 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,49 → jest **1,00–1,45** (`E01-P3-004_v2.mp3`; montaż klipu 0,708–1,833 s; A0.5).
 - **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 1,52, −40 dB: 1,58; późniejszy) — było 1,00–1,45 (JSON) → jest **1,00–1,58** (A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–1,58 → jest **0,978–1,580** (s sceny v4 52,020–52,622; `E01-P3-004_v2.mp3`; montaż klipu 0,708–1,833 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-11 — „Tata dzwonił…” (okno Agi) — 7 s
 - **Kadr:** plan średni Agi samej przy stole (od pasa, widać garnek i talerz), od strony KA, patrzy w dół i w PRAWO; tło:
   tylna ściana z przejściem, nieostra. Kamera statyczna. Very nie ma w kadrze.
 - **Sekunda po sekundzie:** 0,2–1,8 PRAWĄ ręką nabiera chochlą zupę z garnka i nalewa do swojego talerza, odkłada
-  chochlę do garnka; 2,00–5,20 **mówi** mimochodem, patrzy w talerz, raz zerka w PRAWO na matkę; 5,3–7,0 bierze łyżkę
+  chochlę do garnka; 2,005–5,136 [KARTY-sc9-sc10-SYNC-01: było 2,00–5,20] **mówi** mimochodem, patrzy w talerz, raz zerka w PRAWO na matkę; 5,3–7,0 bierze łyżkę
   do prawej ręki, nie je, czeka.
-- **Okno ust:** Aga 2,00–5,20 (E01-P3-005, mowa 3,20 s; oryginał 1,00–4,20 — przesunięte o 1 s, bo nalewanie musi się
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 2,00–5,20 (E01-P3-005, mowa 3,20 s; oryginał 1,00–4,20 — przesunięte o 1 s, bo nalewanie musi się
   skończyć przed mową, S2-C).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 2,00–5,13 → jest **2,00–5,13** (`E01-P3-005.mp3`; montaż klipu 0,000–7,000 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 2,00–5,13 → jest **2,005–5,136** (s sceny v4 54,880–58,011; `E01-P3-005.mp3`; montaż klipu 0,000–7,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 - **Dźwięk:** chochla, zupa do talerza (0,5–1,6 s).
 - **Koniec:** talerz pełny, łyżka w prawej ręce.
 
 ### UJ11-12 — „Idź, jeśli chcesz.” (okno Very) — 6 s
 - **Kadr:** zbliżenie Very z wyższego kąta (lekko z góry), wzrok w stół; tło: blat i kubek.
-- **Sekunda po sekundzie:** 0–1,5 krótka cisza, patrzy w kubek; 1,50–3,15 **mówi** równo; 3,2–6,0 milczy, krótki
+- **Sekunda po sekundzie:** 0–1,5 krótka cisza, patrzy w kubek; 1,505–3,062 [KARTY-sc9-sc10-SYNC-01: było 1,50–3,15] **mówi** równo; 3,2–6,0 milczy, krótki
   wydech nosem ok. 3,5 s.
-- **Okno ust:** Vera 1,50–3,15 (E01-P3-006, mowa 1,65 s; oryginał 1,00–2,65 — przesunięte o 0,5 s na „(krótka cisza)”).
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,50–3,15 (E01-P3-006, mowa 1,65 s; oryginał 1,00–2,65 — przesunięte o 0,5 s na „(krótka cisza)”).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,97 → jest **1,50–2,97** (`E01-P3-006.mp3`; montaż klipu 0,000–3,375 s; A0.5).
 - **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 2,98, −40 dB: 3,06; późniejszy) — było 1,50–2,97 (JSON) → jest **1,50–3,06** (A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,50–3,06 → jest **1,505–3,062** (s sceny v4 61,380–62,937; `E01-P3-006.mp3`; montaż klipu 0,000–3,375 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-13 — „Mamo.” (okno Agi) — 5 s
 - **Kadr:** plan zbliżony Agi (od pasa, łyżka w dłoni), z niższego kąta, patrzy w PRAWO; sama w kadrze.
-- **Sekunda po sekundzie:** 0–1,0 patrzy na matkę z troską; 1,00–1,56 **mówi** cicho; 1,6–5,0 czeka, łyżka nieruchoma.
-- **Okno ust:** Aga 1,00–1,56 (E01-P3-007, mowa 0,56 s, „mouth moves only about 0.6 s”; plik od 0,20 s).
+- **Sekunda po sekundzie:** 0–1,0 patrzy na matkę z troską; 0,928–1,494 [KARTY-sc9-sc10-SYNC-01: było 1,00–1,56] **mówi** cicho; 1,6–5,0 czeka, łyżka nieruchoma.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,00–1,56 (E01-P3-007, mowa 0,56 s, „mouth moves only about 0.6 s”; plik od 0,20 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,51 → jest **1,00–1,48** (`E01-P3-007.mp3`; montaż klipu 0,708–1,875 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–1,48 → jest **0,928–1,494** (s sceny v4 63,470–64,036; `E01-P3-007.mp3`; montaż klipu 0,708–1,875 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-14 — „Aga. Zjedz zupę.” (okno Very) — 5 s
 - **Kadr:** duże zbliżenie twarzy Very (inna wielkość niż UJ11-10/12), wzrok w dół, nie unosi głowy (BEAT 11).
-- **Sekunda po sekundzie:** 0–1,0 nieruchoma; 1,00–2,80 **mówi** spokojnie, definitywnie; 2,8–5,0 milczy.
-- **Okno ust:** Vera 1,00–2,80 (E01-P3-008, mowa 1,80 s; plik od 0,16 s).
+- **Sekunda po sekundzie:** 0–1,0 nieruchoma; 0,972–2,719 [KARTY-sc9-sc10-SYNC-01: było 1,00–2,80] **mówi** spokojnie, definitywnie; 2,8–5,0 milczy.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,00–2,80 (E01-P3-008, mowa 1,80 s; plik od 0,16 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–2,74 → jest **1,00–2,72** (`E01-P3-008.mp3`; montaż klipu 0,708–5,000 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–2,72 → jest **0,972–2,719** (s sceny v4 64,680–66,427; `E01-P3-008.mp3`; montaż klipu 0,708–5,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-15 — Aga zaczyna jeść, Vera nie pije herbaty (bez mowy) — 6 s
 - **Kadr:** plan średni dwójki przy stole, KA nisko, na wysokości blatu (obraz bazowy K1): Aga LEWA (lewe
@@ -558,27 +572,30 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 ### UJ11-17 — „Wiem o Kaśce.” (okno Very) — 5 s
 - **Kadr:** zbliżenie Very siedzącej, 3/4, patrzy w PRAWO (na plecy Marka poza kadrem); tło: kredens, nieostry,
   nocne światło. Sama w kadrze.
-- **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–2,15 **mówi** bez dramatyzmu, bez łez; 2,2–5,0 patrzy dalej.
-- **Okno ust:** Vera 1,00–2,15 (E01-P3-009, mowa 1,15 s).
+- **Sekunda po sekundzie:** 0–1,0 patrzy; 0,992–1,970 [KARTY-sc9-sc10-SYNC-01: było 1,00–2,15] **mówi** bez dramatyzmu, bez łez; 2,2–5,0 patrzy dalej.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,00–2,15 (E01-P3-009, mowa 1,15 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,99 → jest **1,00–1,96** (`E01-P3-009.mp3`; montaż klipu 0,000–2,375 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–1,96 → jest **0,992–1,970** (s sceny v4 79,700–80,678; `E01-P3-009.mp3`; montaż klipu 0,000–2,375 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-18 — „Vera —” plecami (okno Marka) — 7 s
 - **Kadr:** plan średni Marka samego przy zlewie, z tyłu w 3/4 (widać policzek i linię szczęki z profilu), czarne
   okno przed nim. Kamera statyczna. Very nie ma w kadrze.
 - **Sekunda po sekundzie:** 0–3,0 stoi plecami, nie odwraca się (SCEN L678), dłonie na krawędzi zlewu, głowa lekko
-  opuszczona; 3,00–4,15 **mówi „Vera —”** nie odwracając się, urywa; 4,2–7,0 stoi tak samo.
-- **Okno ust:** Marek 3,00–4,15 (E01-P3-010, mowa 1,15 s; oryginał 1,00–2,15 — przesunięte o 2 s na „nie odwraca się od
+  opuszczona; 2,997–3,792 [KARTY-sc9-sc10-SYNC-01: było 3,00–4,15] **mówi „Vera —”** nie odwracając się, urywa; 4,2–7,0 stoi tak samo.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Marek 3,00–4,15 (E01-P3-010, mowa 1,15 s; oryginał 1,00–2,15 — przesunięte o 2 s na „nie odwraca się od
   razu”). 1,15 s na dwie sylaby — do odsłuchu (sek. 5).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 3,00–3,70 → jest **3,00–3,70** (`E01-P3-010.mp3`; montaż klipu 1,000–3,917 s; A0.5).
 - **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 3,74, −40 dB: 3,79; późniejszy) — było 3,00–3,70 (JSON) → jest **3,00–3,79** (A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 3,00–3,79 → jest **2,997–3,792** (s sceny v4 83,080–83,875; `E01-P3-010.mp3`; montaż klipu 1,000–3,917 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 - **NIGDY:** nie odwraca się w tym klipie; kran zakręcony.
 
 ### UJ11-19 — „Nie chcę wyjaśnień…” (okno Very) — 8 s
 - **Kadr:** plan zbliżony Very siedzącej (od pasa, dłonie na blacie), z niższego kąta niż UJ11-17, patrzy w PRAWO.
-- **Sekunda po sekundzie:** 0–1,0 patrzy na jego plecy; 1,00–4,51 **mówi** spokojnie, przerywa mu; dłonie nieruchome;
+- **Sekunda po sekundzie:** 0–1,0 patrzy na jego plecy; 0,997–4,510 [KARTY-sc9-sc10-SYNC-01: było 1,00–4,51] **mówi** spokojnie, przerywa mu; dłonie nieruchome;
   4,6–8,0 patrzy na niego, czeka.
-- **Okno ust:** Vera 1,00–4,51 (E01-P3-011, mowa 3,51 s; plik od 0,21 s).
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,00–4,51 (E01-P3-011, mowa 3,51 s; plik od 0,21 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–4,52 → jest **1,00–4,51** (`E01-P3-011.mp3`; montaż klipu 0,917–8,000 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–4,51 → jest **0,997–4,510** (s sceny v4 84,080–87,593; `E01-P3-011.mp3`; montaż klipu 0,917–8,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-20 — Marek odwraca się (bez mowy) — 4 s
 - **Kadr:** plan średni Marka przy zlewie, od przodu-boku (okno częściowo za nim). Kamera statyczna. Sam w kadrze.
@@ -589,13 +606,14 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 
 ### UJ11-21 — „Nie wiem.” (okno Marka) — 7 s
 - **Kadr:** zbliżenie Marka, 3/4, patrzy w LEWO; tło: czarne okno ze światłami miasta, nieostre. Sam w kadrze.
-- **Sekunda po sekundzie:** 0–2,5 długa chwila: patrzy na nią, raz przełyka, raz opuszcza wzrok i wraca; 2,50–4,85
+- **Sekunda po sekundzie:** 0–2,5 długa chwila: patrzy na nią, raz przełyka, raz opuszcza wzrok i wraca; 2,367–3,299 [KARTY-sc9-sc10-SYNC-01: było 2,50–4,85]
   **mówi** cicho, uczciwie; 4,9–7,0 patrzy na nią.
-- **Okno ust:** Marek 2,50–4,85 (E01-P3-012, mowa 2,35 s; oryginał 1,00–3,35 — przesunięte o 1,5 s na „(długa chwila)”).
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Marek 2,50–4,85 (E01-P3-012, mowa 2,35 s; oryginał 1,00–3,35 — przesunięte o 1,5 s na „(długa chwila)”).
   2,35 s na dwa słowa (cel 0,8 s) — **do odsłuchu** (czy w pliku nie ma pauzy/oddechu; jeśli plik przycięty, okno
   skrócić do realnej mowy).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 2,50–4,49 (stary plik) → jest **2,50–3,10** (`E01-P3-012_v4.mp3`; montaż klipu 0,000–7,000 s; A0.5).
 - **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 3,23, −40 dB: 3,30; późniejszy) — było 2,50–3,10 (JSON) → jest **2,50–3,30** (A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 2,50–3,30 → jest **2,367–3,299** (s sceny v4 97,450–98,382; `E01-P3-012_v4.mp3`; montaż klipu 0,000–7,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-22 — Vera kiwa głową (bez mowy) — 4 s
 - **Kadr:** zbliżenie Very siedzącej, prawie en face, patrzy lekko w PRAWO; inny kąt niż UJ11-17 (bliżej, wyżej).
@@ -606,12 +624,13 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 - **Kadr:** plan średni Very przy stole (od kolan), KA bliżej, kamera STATYCZNA; na lewo od Very wolna podłoga za
   lewym krzesłem w stronę przejścia w tylnej ścianie. Jeden plan przez cały klip — bez najazdu i odjazdu. Sama w kadrze.
 - **Start:** siedzi, dłonie na blacie, patrzy w PRAWO.
-- **Sekunda po sekundzie:** 0–1,0 patrzy na Marka; 1,00–1,87 **mówi**; 1,9–2,5 nieruchomo; 2,5–3,5 odpycha się dłońmi
+- **Sekunda po sekundzie:** 0–1,0 patrzy na Marka; 0,997–1,822 [KARTY-sc9-sc10-SYNC-01: było 1,00–1,87] **mówi**; 1,9–2,5 nieruchomo; 2,5–3,5 odpycha się dłońmi
   od blatu, krzesło odjeżdża do tyłu, w stronę kredensu, wstaje; 3,5–4,5 odwraca się w LEWO; 4,5–7,0 idzie 2–3
   spokojnymi krokami po wolnej podłodze w lewo, za lewym krzesłem, i wychodzi z kadru lewą krawędzią (do przejścia — poza kadrem).
-- **Okno ust:** Vera 1,00–1,87 (E01-P3-013, mowa 0,87 s, „mouth moves only about 0.9 s”).
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,00–1,87 (E01-P3-013, mowa 0,87 s, „mouth moves only about 0.9 s”).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,64 → jest **1,00–1,64** (`E01-P3-013.mp3`; montaż klipu 0,000–7,000 s; A0.5).
 - **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 1,67, −40 dB: 1,82; późniejszy) — było 1,00–1,64 (JSON) → jest **1,00–1,82** (A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–1,82 → jest **0,997–1,822** (s sceny v4 107,080–107,905; `E01-P3-013.mp3`; montaż klipu 0,000–7,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 - **Dźwięk:** krzesło po podłodze (ok. 3,0 s, z klatek); bez kroków.
 - **Koniec:** puste krzesło odsunięte od stołu, Very nie ma.
 - **NIGDY:** nie przechodzi przez krzesło ani stół; żadne drzwi się nie otwierają.
@@ -654,53 +673,60 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 
 ### UJ11-29 — „Naprawdę wyjeżdżasz.” (okno Agi) — 6 s
 - **Kadr:** plan zbliżony Agi w progu (od pasa), 3/4, patrzy w LEWO; tło: futryna i jasny korytarz nieostro. Sama.
-- **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–2,38 **mówi** (stwierdzenie, nie pytanie); 2,4–6,0 patrzy dalej;
+- **Sekunda po sekundzie:** 0–1,0 patrzy; 0,987–2,445 [KARTY-sc9-sc10-SYNC-01: było 1,00–2,38] **mówi** (stwierdzenie, nie pytanie); 2,4–6,0 patrzy dalej;
   z lewej pakowanie trwa (dźwięk).
-- **Okno ust:** Aga 1,00–2,38 (E01-P3-014, mowa 1,38 s; plik od 0,21 s). Język: SCEN „po norwesku — napisy polskie”,
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,00–2,38 (E01-P3-014, mowa 1,38 s; plik od 0,21 s). Język: SCEN „po norwesku — napisy polskie”,
   nagranie po polsku (Q-05/RZ-05 planu) — decyzja właściciela.
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–2,33 → jest **1,00–2,34** (`E01-P3-014.mp3`; montaż klipu 0,000–2,750 s; A0.5).
 - **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 2,38, −40 dB: 2,44; późniejszy) — było 1,00–2,34 (JSON) → jest **1,00–2,44** (A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–2,44 → jest **0,987–2,445** (s sceny v4 135,070–136,528; `E01-P3-014.mp3`; montaż klipu 0,000–2,750 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-30 — „Tak.” (okno Very) — 5 s
 - **Kadr:** zbliżenie Very z boku, patrzy w DÓŁ do pudła (BEAT 21); dłonie z książką na dole kadru; sama.
-- **Sekunda po sekundzie:** 0–1,0 układa książkę w pudle PRAWĄ ręką; 1,00–1,60 **mówi**, nie przerywając pakowania (ręce
+- **Sekunda po sekundzie:** 0–1,0 układa książkę w pudle PRAWĄ ręką; 0,995–1,546 [KARTY-sc9-sc10-SYNC-01: było 1,00–1,60] **mówi**, nie przerywając pakowania (ręce
   poruszają się wolno, tylko dłonie); 1,6–5,0 dalej układa książki, nie patrzy na córkę.
-- **Okno ust:** Vera 1,00–1,60 (E01-P3-015, mowa 0,60 s; ten sam plik co P3-004).
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,00–1,60 (E01-P3-015, mowa 0,60 s; ten sam plik co P3-004).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było po nagraniu (sek. 4: 1,00–1,60) → jest **1,00–1,60** (okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231); montaż klipu 0,708–2,000 s; A0.5).
-- **Status:** ON HOLD — okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231); gabinet Very czeka na akceptację BV1–BV4 (A0.6 pkt 9).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–1,60 → jest **0,995–1,546** (s sceny v4 137,120–137,671; `E01-P3-015_v2.mp3`; nowe nagranie ECHO-231, nie „ten sam plik co P3-004”; montaż klipu 0,708–1,875 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
+- **Status:** ON HOLD — tylko gabinet Very: czeka na akceptację BV1–BV4 (A0.6 pkt 9).
+- **Status — ślad KARTY-sc9-sc10-SYNC-01:** okno ust z audio v4 gotowe (A0.5), drugi powód wstrzymania usunięty; było „okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231)”.
 - **Kontrola:** czy ruch rąk nie opóźnił ust (S2-C) — pomiar po generacji.
 
 ### UJ11-31 — „Do Norwegii.” (okno Agi) — 5 s
 - **Kadr:** zbliżenie Agi w progu (od piersi), 3/4, patrzy w LEWO; bliżej niż UJ11-29. Sama. Stoi (SCEN: siada dopiero
   po K19; rozbieżność RZ-12 — wybieram SCEN).
-- **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–2,05 **mówi**; 2,1–5,0 czeka.
-- **Okno ust:** Aga 1,00–2,05 (E01-P3-016, mowa 1,05 s).
+- **Sekunda po sekundzie:** 0–1,0 patrzy; 0,988–1,959 [KARTY-sc9-sc10-SYNC-01: było 1,00–2,05] **mówi**; 2,1–5,0 czeka.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,00–2,05 (E01-P3-016, mowa 1,05 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,89 → jest **1,00–1,89** (`E01-P3-016.mp3`; montaż klipu 0,708–2,292 s; A0.5).
 - **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 1,89, −40 dB: 1,96; późniejszy) — było 1,00–1,89 (JSON) → jest **1,00–1,96** (A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–1,96 → jest **0,988–1,959** (s sceny v4 138,280–139,251; `E01-P3-016.mp3`; montaż klipu 0,708–2,292 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-32 — „Jest projekt w Oslo…” (okno Very) — 7 s
 - **Kadr:** plan średni Very przy biurku z wyższego kąta (widać pudło A), patrzy w pudło; książka w PRAWEJ ręce. Sama.
-- **Sekunda po sekundzie:** 0–1,0 trzyma książkę nad pudłem; 1,00–4,06 **mówi** równo, nie odkładając książki;
+- **Sekunda po sekundzie:** 0–1,0 trzyma książkę nad pudłem; 0,995–3,920 [KARTY-sc9-sc10-SYNC-01: było 1,00–4,06] **mówi** równo, nie odkładając książki;
   4,2–5,5 kładzie książkę do pudła; 5,5–7,0 wyrównuje ją dłonią.
-- **Okno ust:** Vera 1,00–4,06 (E01-P3-017, mowa 3,06 s).
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,00–4,06 (E01-P3-017, mowa 3,06 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–3,92 → jest **1,00–3,92** (`E01-P3-017.mp3`; montaż klipu 0,708–7,000 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–3,92 → jest **0,995–3,920** (s sceny v4 139,870–142,795; `E01-P3-017.mp3`; montaż klipu 0,708–7,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 - **Dźwięk:** książka o dno pudła (ok. 5,3 s).
 
 ### UJ11-33 — „To nie dlatego.” (okno Agi) — 5 s
 - **Kadr:** duże zbliżenie Agi (twarz), 3/4, patrzy w LEWO. Sama.
-- **Sekunda po sekundzie:** 0–1,5 „po chwili”: patrzy, zaciska usta; 1,50–2,52 **mówi** wprost; 2,6–5,0 patrzy, czeka.
-- **Okno ust:** Aga 1,50–2,52 (E01-P3-018, mowa 1,02 s; oryginał 1,00–2,02 — przesunięte o 0,5 s na „(po chwili)”).
+- **Sekunda po sekundzie:** 0–1,5 „po chwili”: patrzy, zaciska usta; 1,495–2,445 [KARTY-sc9-sc10-SYNC-01: było 1,50–2,52] **mówi** wprost; 2,6–5,0 patrzy, czeka.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,50–2,52 (E01-P3-018, mowa 1,02 s; oryginał 1,00–2,02 — przesunięte o 0,5 s na „(po chwili)”).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,50–2,41 → jest **1,50–2,41** (`E01-P3-018.mp3`; montaż klipu 0,000–5,000 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,50–2,41 → jest **1,495–2,445** (s sceny v4 147,370–148,320; `E01-P3-018.mp3`; montaż klipu 0,000–5,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 - **Dźwięk:** pakowanie poza kadrem cichnie.
 
 ### UJ11-34 — „Nie tylko dlatego.” (okno Very) — 5 s
 - **Kadr:** zbliżenie Very, 3/4, en face bardziej niż UJ11-30, patrzy w PRAWO na córkę. Sama.
 - **Sekunda po sekundzie:** 0–1,2 zatrzymuje ręce (dłonie poza kadrem nieruchome), podnosi wzrok na córkę (SCEN L726);
-  1,80–2,99 **mówi** uczciwie, nie ucieka wzrokiem; 3,0–5,0 patrzy na nią.
-- **Okno ust:** Vera 1,80–2,99 (E01-P3-019, mowa 1,19 s; oryginał 1,00–2,19 — przesunięte o 0,8 s, bo zatrzymanie i
+  1,745–3,009 [KARTY-sc9-sc10-SYNC-01: było 1,80–2,99] **mówi** uczciwie, nie ucieka wzrokiem; 3,0–5,0 patrzy na nią.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,80–2,99 (E01-P3-019, mowa 1,19 s; oryginał 1,00–2,19 — przesunięte o 0,8 s, bo zatrzymanie i
   podniesienie wzroku musi się skończyć przed mową; plik od 0,15 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,80–2,93 → jest **1,80–2,93** (`E01-P3-019.mp3`; montaż klipu 0,000–5,000 s; A0.5).
 - **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 2,96, −40 dB: 3,01; późniejszy) — było 1,80–2,93 (JSON) → jest **1,80–3,01** (A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,80–3,01 → jest **1,745–3,009** (s sceny v4 152,620–153,884; `E01-P3-019.mp3`; montaż klipu 0,000–5,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-35 — Aga podchodzi i siada przy biurku (bez mowy) — 6 s (zamiast 4) — TRYB KLATEK
 - **Kadr:** plan ogólny gabinetu, kamera STATYCZNA (widok „z boku na biurko”, sek. 5): Vera LEWA przy pudle A, drzwi
@@ -716,34 +742,39 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 
 ### UJ11-36 — „Nie musisz uciekać…” (okno Agi) — 12 s
 - **Kadr:** zbliżenie Agi siedzącej (od piersi), 3/4, patrzy w LEWO w górę (matka stoi); sama. Kamera statyczna.
-- **Sekunda po sekundzie:** 0–1,0 patrzy na matkę; 1,00–5,34 **mówi** lekko podniesionym głosem (BEAT 26), dłonie na
+- **Sekunda po sekundzie:** 0–1,0 patrzy na matkę; 0,995–5,221 [KARTY-sc9-sc10-SYNC-01: było 1,00–5,34] **mówi** lekko podniesionym głosem (BEAT 26), dłonie na
   kolanach, raz pochyla się do przodu przy „To ty powinnaś zostać”; 5,4–12,0 milczy, patrzy na matkę, oddycha szybciej,
   potem się uspokaja; usta zamknięte.
-- **Okno ust:** Aga 1,00–5,34 (E01-P3-020, mowa 4,34 s). Długość 12 s z pliku dopasowania (plan 10 s zostaje, kwestia
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,00–5,34 (E01-P3-020, mowa 4,34 s). Długość 12 s z pliku dopasowania (plan 10 s zostaje, kwestia
   krótsza — 6,7 s ciszy); decyzja do potwierdzenia: można skrócić do 8 s (oszczędność 0,27 USD).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–5,22 → jest **1,00–5,22** (`E01-P3-020.mp3`; montaż klipu 0,000–5,625 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–5,22 → jest **0,995–5,221** (s sceny v4 162,870–167,096; `E01-P3-020.mp3`; montaż klipu 0,000–5,625 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-37 — „Aga.” (okno Very) — 5 s
 - **Kadr:** plan zbliżony Very stojącej (od pasa), z niższego kąta (z poziomu siedzącej Agi), patrzy w PRAWO w dół.
-- **Sekunda po sekundzie:** 0–1,0 patrzy na córkę; 1,00–1,68 **mówi**; 1,7–5,0 milczy.
-- **Okno ust:** Vera 1,00–1,68 (E01-P3-021, mowa 0,68 s).
+- **Sekunda po sekundzie:** 0–1,0 patrzy na córkę; 0,998–1,504 [KARTY-sc9-sc10-SYNC-01: było 1,00–1,68] **mówi**; 1,7–5,0 milczy.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,00–1,68 (E01-P3-021, mowa 0,68 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,51 → jest **1,00–1,50** (`E01-P3-021.mp3`; montaż klipu 0,708–1,917 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–1,50 → jest **0,998–1,504** (s sceny v4 167,790–168,296; `E01-P3-021.mp3`; montaż klipu 0,708–1,917 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-38 — „Co?” (okno Agi) — 5 s
 - **Kadr:** duże zbliżenie Agi (inna wielkość niż UJ11-36), patrzy w LEWO w górę.
-- **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–1,72 **mówi**; 1,8–5,0 czeka.
-- **Okno ust:** Aga 1,00–1,72 (E01-P3-022, mowa 0,72 s).
+- **Sekunda po sekundzie:** 0–1,0 patrzy; 0,970–1,393 [KARTY-sc9-sc10-SYNC-01: było 1,00–1,72] **mówi**; 1,8–5,0 czeka.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,00–1,72 (E01-P3-022, mowa 0,72 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było po nagraniu (sek. 4: 1,00–1,72) → jest **1,00–1,72** (okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231); montaż klipu 0,708–2,125 s; A0.5).
-- **Status:** ON HOLD — okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231); gabinet Very czeka na akceptację BV1–BV4 (A0.6 pkt 9).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–1,72 → jest **0,970–1,393** (s sceny v4 168,970–169,393; `E01-P3-022_v2.mp3`; nowe nagranie ECHO-231; montaż klipu 0,708–1,792 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
+- **Status:** ON HOLD — tylko gabinet Very: czeka na akceptację BV1–BV4 (A0.6 pkt 9).
+- **Status — ślad KARTY-sc9-sc10-SYNC-01:** okno ust z audio v4 gotowe (A0.5), drugi powód wstrzymania usunięty; było „okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231)”.
 
 ### UJ11-39 — „Muszę wyjechać…” (okno Very) — 10 s
 - **Kadr:** plan średni Very przy biurku (od pasa), 3/4, dłonie oparte o blat obok pudła A, patrzy w PRAWO na córkę,
   w połowie wzrok ucieka w bok („jakby tłumaczyła tylko sobie”, BEAT 27). Sama. Kamera statyczna.
-- **Sekunda po sekundzie:** 0–1,0 opiera dłonie o biurko; 1,00–8,50 **mówi** wolno; przy „bez — bez” naturalna pauza i
+- **Sekunda po sekundzie:** 0–1,0 opiera dłonie o biurko; 0,977–8,500 [KARTY-sc9-sc10-SYNC-01: było 1,00–8,50] **mówi** wolno; przy „bez — bez” naturalna pauza i
   opuszczony wzrok; dłonie nieruchome; 8,5–10,0 milczy, wzrok wraca na córkę.
-- **Okno ust:** Vera 1,00–8,50 (E01-P3-023, mowa netto 7,50 s; plik od 0,24 s). Uwaga: plik dopasowania błędnie przypisał
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 1,00–8,50 (E01-P3-023, mowa netto 7,50 s; plik od 0,24 s). Uwaga: plik dopasowania błędnie przypisał
   tę kwestię do UJ11-01/02 — tu wartość policzona z `E01_czasy_realne.json`.
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–8,47 → jest **1,00–8,47** (`E01-P3-023.mp3`; montaż klipu 0,708–10,000 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–8,47 → jest **0,977–8,500** (s sceny v4 170,060–177,583; `E01-P3-023.mp3`; montaż klipu 0,708–10,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-40 — Aga patrzy na matkę (bez mowy) — 4 s
 - **Kadr:** plan zbliżony dwójki z boku (od pasa): Vera LEWA stoi przy biurku, Aga PRAWA siedzi; biurko między nimi.
@@ -752,18 +783,20 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 
 ### UJ11-41 — „Wrócisz?” (okno Agi) — 6 s
 - **Kadr:** zbliżenie Agi siedzącej, 3/4, patrzy w LEWO w górę; sama.
-- **Sekunda po sekundzie:** 0–1,0 patrzy; 1,00–1,81 **mówi** cicho; 1,9–6,0 czeka na odpowiedź, nie spuszcza wzroku.
-- **Okno ust:** Aga 1,00–1,81 (E01-P3-024, mowa 0,81 s).
+- **Sekunda po sekundzie:** 0–1,0 patrzy; 0,997–1,821 [KARTY-sc9-sc10-SYNC-01: było 1,00–1,81] **mówi** cicho; 1,9–6,0 czeka na odpowiedź, nie spuszcza wzroku.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,00–1,81 (E01-P3-024, mowa 0,81 s).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–1,70 → jest **1,00–1,70** (`E01-P3-024.mp3`; montaż klipu 0,000–2,083 s; A0.5).
 - **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 1,76, −40 dB: 1,82; późniejszy) — było 1,00–1,70 (JSON) → jest **1,00–1,82** (A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–1,82 → jest **0,997–1,821** (s sceny v4 184,080–184,904; `E01-P3-024.mp3`; montaż klipu 0,000–2,083 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-42 — „Zadzwonię, kiedy dojadę.” (okno Very) — 7 s
 - **Kadr:** zbliżenie Very, 3/4; sama. Kamera statyczna.
 - **Sekunda po sekundzie:** 0–1,5 milczy, patrzy na córkę (w PRAWO); 1,5–2,7 odwraca głowę i tułów w LEWO, do pudła A;
-  3,00–4,80 **mówi**, nie patrząc na Agę; 4,9–7,0 PRAWĄ ręką wkłada książkę do pudła.
-- **Okno ust:** Vera 3,00–4,80 (E01-P3-025, mowa 1,80 s; oryginał 1,00–2,80 — przesunięte o 2 s na „(milczy przez
+  3,003–4,628 [KARTY-sc9-sc10-SYNC-01: było 3,00–4,80] **mówi**, nie patrząc na Agę; 4,9–7,0 PRAWĄ ręką wkłada książkę do pudła.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Vera 3,00–4,80 (E01-P3-025, mowa 1,80 s; oryginał 1,00–2,80 — przesunięte o 2 s na „(milczy przez
   chwilę)” i obrót, który musi się skończyć przed mową).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 3,00–4,65 → jest **3,00–4,62** (`E01-P3-025.mp3`; montaż klipu 1,000–7,000 s; A0.5).
+- **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 3,00–4,62 → jest **3,003–4,628** (s sceny v4 187,170–188,795; `E01-P3-025.mp3`; montaż klipu 1,000–7,000 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).
 
 ### UJ11-43 — cisza: to nie jest odpowiedź (bez mowy) — 4 s
 - **Kadr:** plan zbliżony dwójki z boku, z wyższego kąta niż UJ11-40: Vera LEWA odwrócona do pudła, Aga PRAWA siedzi i
@@ -857,6 +890,8 @@ Razem obrazy: 13 × ok. 0,04 USD ≈ **0,52 USD**.
 | Obrazy przygotowawcze (sek. 5) | 13 obrazów | ok. 0,52 USD |
 
 **Długość montażu (aktualizacja ECHO-213, data 2026-12-09):** było — brak w tej sekcji (ścieżki v1 212,125 s, v2 204,792 s) → jest **201,625 s** wg `E01_SCENA10_dialog_os_v3.json` = długość `E01_SCENA10_dialog_v3.flac`; generowanie bez zmian 255 s. In–out każdego klipu: A0.5.
+
+**Długość montażu (KARTY-sc9-sc10-SYNC-01, 2026-12-10):** było 201,625 s (v3) → jest **201,167 s** wg `E01_SCENA10_dialog_os_v4.json` = długość `E01_SCENA10_dialog_v4.flac` (ffprobe 201,167 s; sha256 w A0.6); generowanie bez zmian 255 s; in–out: A0.5.
 
 Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne polecenie z kwotą.
 
