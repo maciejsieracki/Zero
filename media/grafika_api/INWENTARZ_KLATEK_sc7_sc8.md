@@ -87,7 +87,7 @@ Wszystkie ścieżki zaczynają się od `media/grafika_wyniki/E01_sc7_sc8/`. Comm
 
 | Stan | Liczba | Klatki |
 |---|---:|---|
-| PRZYJĘTA | 5 | UJ8-22, UJ8-25, UJ8-26, UJ8-30, UJ9-15 (zgodne z BRAMKA `ODBIORY`) |
+| PRZYJĘTA | 6 | UJ8-22, UJ8-25, UJ8-26, UJ8-30, UJ9-15, UJ8-10 (zgodne z BRAMKA `ODBIORY`) [popr. INWENTARZ-UJ8-10-SYNC r2: +UJ8-10, było 5; FC_r3 w. 5, bramka_klatek.py w. 37] |
 | FAIL | 20 | UJ8-01, -02, -03, -04, -05/06, -08, -09, -11, -12, -13, -15 S, -16, -17 S, -18, -21, -23 S, -27 S; UJ9-01, -03 S, -17 |
 | WAIT procesowy | 2 | UJ8-14, UJ8-20 [popr. INWENTARZ-UJ8-10-SYNC: UJ8-10 START przeszła do PRZYJĘTEJ (FC GRAF-API-014 r3 w. 5, STATUS sek. A w. 25, bramka_klatek.py w. 37); bilans jak w. 113] |
 | WSTRZYMANA | 3 | UJ8-19 (czeka na UJ8-01), UJ8-24 KONIEC i UJ8-29 (czekają na UJ8-24 START v2) |
@@ -98,7 +98,7 @@ Wszystkie ścieżki zaczynają się od `media/grafika_wyniki/E01_sc7_sc8/`. Comm
 Przekrój dodatkowy:
 - Klatki z jakimkolwiek obrazem na Git: 54 − 14 (BRAK OBRAZU) − 2 (UJ8-19 i UJ8-24 KONIEC, wstrzymane bez obrazu) = **38**.
 - Klatki KONIEC: 1 z obrazem (UJ8-23 KONIEC, ocenione dawniej), 1 wstrzymana, 7 bez obrazu.
-- Gotowe do wideo według bramki: 5.
+- Gotowe do wideo według bramki: 6 [popr. INWENTARZ-UJ8-10-SYNC r2: było 5; BRAMKA `ODBIORY` ma 6 wpisów, w. 12; bramka_klatek.py w. 37].
 
 ## Rozbieżności i uwagi (liczba 54 się zgadza)
 1. Brief §7 mówi o 56 plikach do odesłania (2 bazowe + 45 + 9). Różnica 2 to obrazy bazowe B1 i B2. B2 zastąpiono `M10_mirrored.png` (ECHO-239), a B1 nie ma na Git. Żadnego z nich nie liczę wśród 54 klatek.
