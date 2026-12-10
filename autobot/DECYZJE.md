@@ -1828,3 +1828,8 @@ Decyzje techniczne (ECHO-245):
 ## DT-STATUS-A-WPIS — wiersze dla UJ8-20 i UJ9-17 (2026-12-10, orkiestrator, decyzja techniczna)
 - FC a9c44f8: UJ8-20 START v3 (SHA 7d3b8421…4af8) i UJ9-17 START R4 (SHA 7858145e…ada0) PRZYJĘTE. Bramka odmówi wpisu do ODBIORY bez wiersza z ID w sek. A STATUS (DT-BRAMKA-ROLA).
 - Decyzja: dopuszczam wyłącznie DOPISANIE dwóch wierszy do sek. A pliku STATUS (bez zmiany istniejących treści) i dwóch wpisów do ODBIORY, w temacie BRAMKA-ODBIORY-UJ8-20-UJ9-17. Zmiana reguły bramki nie jest dopuszczona. Temat idzie przez Operator → EVAL → FC.
+
+## PLAN-sc7-KOMPLET r2 — wynik i pytanie otwarte Q104 (2026-12-10)
+- Operator r2 9afdf35: wg tabeli A grafika 26 klatek sc. 7 jest w jego kolejce lub w toku, 1 przyjęta przez grafika (UJ8-20 S), 5 przyjętych z listy grafika; nasza generacja planowana: 0 (3 wstrzymane warunkowo: UJ8-19 S, -24 K, -29 S). Koszt planowany 0 USD; warunkowo maks. 1,687 USD.
+- **Niespójność źródeł:** PRZEKAZANIE_DOT_SC7_SC8.md w. 5 i 28 oddaje „pozostałe klatki” nowemu czatowi ZERO (nam), a tabela A grafika nadal je wymienia. Do rozstrzygnięcia przez właściciela.
+- **ZERO-PLAN-sc7-Q104 (otwarte):** Kto generuje klatki sc. 7, które grafik ma w kolejce, ale jeszcze nie zrobił? A: generuje grafik, my tylko odbieramy (rekomendacja przy braku odpowiedzi: A dla klatek z paczki 02). B: my generujemy wersję Seedream równolegle do GPT i pokazujemy obok. C: zwracamy do nas tylko klatki, które grafik jawnie odda na piśmie. Temat pauzuje (ECHO-262); bez odpowiedzi pracuję nad klatkami przyjętymi, bramką i sc. 9–10.
