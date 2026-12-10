@@ -1575,3 +1575,13 @@ N4 zostaje bez zmian.
   2. Ocena wyników zostaje bez zmian: robi ją sesja weryfikacyjna (STATUS/FC).
   3. To zmienia kolejność względem ECHO-252: nie czekamy na końcowy inwentarz, tylko poprawiamy już teraz to, co ma znany FIX.
 - **Koszt:** płatne. Przygotowanie zleceń jest bez kosztów. Generowanie zaczyna się dopiero po zgodzie właściciela na kwotę (Q96).
+
+## ECHO-254 (2026-12-10): Q96: zgoda na poprawki przez Seedream; szukać alternatywy API
+- **Pytanie Q96:** „Czy zgadzasz się na próbę 5 klatek w Seedream z limitem 1 USD, a jeśli wyjdzie dobrze, na resztę z limitem 6 USD?”
+- **Odpowiedź właściciela (dosłownie):** „Okej, poszukaj alternatywy dla Seedream, który ma podobne parametry, że może założyć kilka klatek referencyjnych plus pomieszczenia i inne rzeczy, które Seedream też przyjmuje i zobaczymy po API. A na razie wszystkie te, które odrzuciłeś klatki, robisz poprawki przez Seedream, ale przechodzisz potem znowu pełną weryfikację AutoBot, dajesz to subagentom.”
+- **ODCZYT ORKIESTRATORA** (do sprostowania jednym zdaniem, jeśli intencja była inna):
+  1. Q96 = TAK. Wszystkie klatki sc7–sc8 z obrazem i bez odbioru poprawiam przez Seedream 5.5.
+  2. Łączny limit wydatków na Seedream w tym temacie wynosi 7 USD, tak jak w pytaniu (1 + 6). Przekroczenie wymaga nowej zgody.
+  3. Pierwsza partia to 5 klatek. To techniczna kontrola potoku, decyduję o niej sam (ECHO-245). Nie wracam z nią do właściciela, chyba że wyniki będą gorsze od obecnych.
+  4. Każdy wynik przechodzi pełną weryfikację AutoBot przez subagentów: Operator → niezależny Evaluator → Final Control. Sesja weryfikacyjna grafika-api dostaje wyniki do swojego STATUS jak dotąd.
+  5. ZERO-RESEARCH-010 dostaje wymóg W8. Szukamy alternatywy API dla Seedream o podobnych parametrach: wiele obrazów wzorcowych naraz (postacie, pomieszczenie, rekwizyty). Porównanie po API: cena, limit referencji, sterowanie z Claude Code.
