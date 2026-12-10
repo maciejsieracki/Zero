@@ -16,7 +16,20 @@ Zmienione 3 wiersze z `glowny_lustro` (pełny grep `lustr|poszerz|B2` w pliku, n
 
 Opis wyglądu kuchni bez zmian. Wiersz 192 to trzecie wystąpienie, w tym samym akapicie opisu kuchni; zmieniony, żeby nie zostawić tej samej niespójności.
 
-**Uwaga, bez zmian (poza zakresem poz. 1):** sek. 5 pkt 3 karty (w. 540–541) to dawny plan produkcji: „odbicie lustrzane `M10…glowny` … i jego wersja szersza, z kamerą ok. 1,5 m dalej (Seedream)”. To pojęcie B2 („poszerzona”). Zlecenie wskazuje tylko opis kuchni i UJ8-20, więc tego nie zmieniam. Do decyzji Orkiestratora: dopisać ślad ECHO-239 albo zostawić jako historię.
+**Uwaga z pierwszej części r1:** sek. 5 pkt 3 karty zgłosiłem jako sprawę poza zakresem. Orkiestrator włączył ją do zakresu jako poz. 1b (nota DECYZJE 8bdf113).
+
+## Poz. 1b — KARTY_UJEC_P2.md, sek. 5 pkt 3 (dopisane w r1 po nocie 8bdf113)
+
+- Było (w. 540–541): „odbicie lustrzane `M10…glowny` (PIL, bez kosztu) i jego wersja szersza, z kamerą ok. 1,5 m dalej (Seedream, ok. 0,04 USD); widoki KB i KC na bazie wersji lustrzanej (2 × ok. 0,04 USD)”. To dawne B2.
+- Jest: „jedyna baza: `M10_mirrored.png` = `M10…glowny` odbity w poziomie raz, bez innych zmian (bez kadrowania i bez poszerzania), wg §0.6 (ECHO-239; B2 ZASTĄPIONY). Wersja szersza i osobne obrazy widoków KB i KC nie powstają: każdy blok kuchni dołącza `M10_mirrored.png`, a kadr KA, KB albo KC opisuje jego prompt. Pozostałe widoki M10 nie używać (niespójne).” Do tego ślad „było → jest” w osobnym wierszu. W jednym wierszu, bo skan klasyfikuje wiersze; przy śladzie łamanym na dwa wiersze skan dał 1 fałszywe „polecenie (błąd)”.
+- Podstawa zdania o KB/KC: pola „Dołącz” bloków kuchni 19–29 w briefie i listy (f) paczki 01 (3.5–3.8). Wszystkie dołączają tylko `M10_mirrored.png` i postacie. Żadne nie dołącza obrazu widoku KB/KC ani wersji szerszej.
+- Szeroki przegląd:
+  - Skan zestawu: 0 błędów.
+  - Grep „szersz|poszerz|widened|wider” razem z „kuch|M10|kitchen|B2|baz” w karcie P2, karcie sc7, briefie, instrukcjach i INDEKS.
+  - Pozostałe trafienia to ślady ECHO-239 (brief w. 128 i D5 w. 1496; INSTRUKCJA_WERYFIKACJI_ZDJEC w. 216, ślad r7) albo nagłówek zastąpionego bloku B2 (brief w. 226, status ZASTĄPIONY, nagłówek statusu poza zakresem).
+  - P2 w. 192 („KA … kamera ok. 1,5 m dalej”) opisuje kadr kamery, nie obraz bazowy. Bez zmian.
+  - P2 w. 148 („referencja kuchni odbita w lustrze”) jest zgodny z bazą. Bez zmian.
+- Opis wyglądu kuchni i prompty bez zmian.
 
 ## Poz. 2 — POPRAWKI_PACZKA_01_sc7_sc8.md
 
@@ -49,10 +62,10 @@ Nie znalazłem błędnych ani nieistniejących ścieżek. **Zmian: 0** (zgodnie 
 ## Testy
 
 - `python3 -I narzedzia/macierz_zaleznosci.py check`: **DIFF RAZEM = 0** (przed `gen`: 16 brak + 16 nadmiar na miejsce, co jest oczekiwane po zmianie etykiet).
-- `python3 -I narzedzia/skan_zestawu.py`: **polecenie (błąd) 0**; 38 plików + INDEKS, 89 trafień. ZASTĄPIONY 30 (było 29), źródło §0.6 22 (było 23): KARTY_UJEC_P2:182 przeszła do klasy ZASTĄPIONY.
+- `python3 -I narzedzia/skan_zestawu.py`: **polecenie (błąd) 0**; 38 plików + INDEKS, 89 trafień (po 1b: 92 trafienia, błędów 0, ZASTĄPIONY 31, ślad 24). ZASTĄPIONY 30 (było 29), źródło §0.6 22 (było 23): KARTY_UJEC_P2:182 przeszła do klasy ZASTĄPIONY.
 - ZIP: **nie przebudowany**. W ZIP jest tylko INDEKS.txt jako plik tekstowy, a INDEKS powstaje z pól „Dołącz”, sekcji WKLEJ i ścieżek .jpg briefu. Żadnego z tych elementów nie zmieniłem.
 - Wiek dziecka nie jest nigdzie podany liczbą. Brak sekretów.
 
 ## DECISION_REQUIRED
 
-Brak dla poz. 1–4. Do decyzji Orkiestratora pozostają dwie uwagi spoza zakresu: karta P2 sek. 5 pkt 3 oraz reguła dziedziczenia w macierzy.
+Brak dla poz. 1, 1b, 2, 3 i 4. Reguła dziedziczenia w macierzy pozostaje poza tematem (nota 8bdf113).

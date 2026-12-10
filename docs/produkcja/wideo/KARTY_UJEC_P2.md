@@ -537,8 +537,11 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
    zachodniego i od wschodniego krzesła do drzwi; kartki na blacie zachodnim; reszta bez zmian.
 2. **Laboratorium — widoki K1, K2, K4** na bazie obrazu z pkt 1 (3 × ok. 0,04 USD). K4 zastępuje `widok_S`, na którym jest
    druga tablica na złej ścianie (usunąć). Sprawdzić: drzwi w ścianie południowej, klamka po prawej, brak napisów.
-3. **Kuchnia — odbicie lustrzane `M10…glowny`** (PIL, bez kosztu) i jego wersja szersza, z kamerą ok. 1,5 m dalej (Seedream,
-   ok. 0,04 USD); **widoki KB i KC** na bazie wersji lustrzanej (2 × ok. 0,04 USD). Pozostałe widoki M10 nie używać (niespójne).
+3. **Kuchnia — jedyna baza: `M10_mirrored.png`** = `M10…glowny` odbity w poziomie raz, bez innych zmian (bez kadrowania
+   i bez poszerzania; bez kosztu), wg paczki poprawek 01 §0.6 (ECHO-239; B2 ZASTĄPIONY). Wersja szersza i osobne obrazy widoków
+   KB i KC nie powstają: każdy blok kuchni dołącza `M10_mirrored.png`, a kadr KA, KB albo KC opisuje jego prompt. Pozostałe
+   widoki M10 nie używać (niespójne).
+   [PORZADKI-sc7-sc8-01 poz. 1b: było „odbicie lustrzane `M10…glowny` (PIL, bez kosztu) i jego wersja szersza, z kamerą ok. 1,5 m dalej (Seedream, ok. 0,04 USD); widoki KB i KC na bazie wersji lustrzanej (2 × ok. 0,04 USD)” (dawne B2) → jest: tylko `M10_mirrored.png`.]
 4. **Klatki do trybu klatek** (pierwsza + ostatnia, każda do akceptacji): UJ8-07, UJ8-15, UJ8-17, UJ8-18 (opcjonalnie), UJ8-23,
    UJ8-24, UJ8-27 — 14 obrazów × ok. 0,04 USD = ok. 0,56 USD.
 5. **Referencja małej Agi — BRAK, zablokowana** (`AGA_P2_mala_*`, R01 sek. 8.4: zgoda właściciela na wizerunek dziecka). Bez
