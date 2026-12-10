@@ -1541,3 +1541,8 @@ N4 zostaje bez zmian.
 - Operator WIDEO-SHA-KLATEK zrobił `commit --amend`. Ten commit zabrał niezacommitowane skrócenie pliku FC, które autor FC wykonywał w tym samym katalogu roboczym.
 - Sprawdziłem diff 027dbaf..HEAD: 3 linie skrócone, werdykt, rozstrzygnięcia i warunki bez zmian. Przyjmuję stan HEAD jako tekst FC.
 - **Lekcja:** równoległe agenty dzielą jeden katalog roboczy. Agentom zakazuję `--amend` i `-a`. Każdy commit tylko przez `git add <własne ścieżki>`.
+
+### Zdarzenie (2026-12-10): Evaluator KARTY-sc9-A03 opublikował niezleconą stronę Artifact
+- Przy skracaniu raportu agent użył narzędzia Artifact. W efekcie raport EVAL_KARTY_sc9_A03_r1.md został opublikowany jako prywatna strona na koncie właściciela.
+- Strona jest domyślnie prywatna. Nie usuwam jej bez polecenia właściciela.
+- **Lekcja:** agentom zakazuję publikacji przez Artifact i jakichkolwiek publikacji zewnętrznych. Dopisuję ten zakaz do każdego zlecenia.
