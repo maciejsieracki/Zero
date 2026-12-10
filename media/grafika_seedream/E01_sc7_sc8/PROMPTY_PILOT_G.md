@@ -4,14 +4,14 @@ Pełne prompty 3 klatek pilota (lista `PILOT` w kodzie; tryb `od_nowa`, Seedream
 
 ## UJ8-02 START
 
-- Wiersz G: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:305`. Opis kadru: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:292`, negatyw: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:297`.
+- Wiersz G: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307`. Opis kadru: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:292`, negatyw: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:297`.
 - Słów: 645 (limit 650). Koszt 5.5: 0.059 USD (3 obrazy wejściowe). Wyjście: `wyniki/pilot_g/UJ8-02_START_5.5_v1.png`.
 - Obrazy żądania (kolejność = numer w IMAGES; odbiór):
-  1. `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` (SHA `ad7fd961cb01…`), odbiór: autobot/DECYZJE.md:1643, media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298.
+  1. `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` (SHA `ad7fd961cb01…`), odbiór: autobot/DECYZJE.md:1643, media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300.
   2. `media/referencje/postacie/VERA_P2_35_glowny.jpg` (SHA `37afe0fd25e5…`), odbiór: docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39, autobot/DECYZJE.md:1644, autobot/DECYZJE.md:1722.
   3. `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg` (SHA `ea67f06512b3…`), odbiór: docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39, autobot/DECYZJE.md:1644, autobot/DECYZJE.md:1722.
 - Wykluczone obrazy GPT tej klatki: `E01_SC07_UJ8-02_start_v2.png` (`9c85ecf306c8…`).
-- Skróty zdań wspólnych (lista `skroty` w JSON): 9. Pozostałe podstawienia: „Vera holds the yellow chalk in her RIGHT hand, lowered.” → „Vera holds the yellow chalk in her RIGHT hand.” (U6: media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:305 "ręka z kredą sięga tablicy" (zamiast "lowered")); „black flats” → „black flat shoes” (media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363 (r5: "black flat shoes"); brief tab. postaci: czarne plaskie buty); „odleglosci liczbami (m, cm)” → „odleglosci slownie” (zlecenie: odleglosci slownie).
+- Skróty zdań wspólnych (lista `skroty` w JSON): 9. Pozostałe podstawienia: „Vera holds the yellow chalk in her RIGHT hand, lowered.” → „Vera holds the yellow chalk in her RIGHT hand.” (U6: media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307 "ręka z kredą sięga tablicy" (zamiast "lowered")); „black flats” → „black flat shoes” (media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365 (r5: "black flat shoes"); brief tab. postaci: czarne plaskie buty); „odleglosci liczbami (m, cm)” → „odleglosci slownie” (zlecenie: odleglosci slownie).
 - Poprawki z G (źródło: fragment): [305] „Vera kadr-LEWO w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni, naprzeciw przerwy między dwoma środkowymi prostokątami; ręka z kredą sięga tablicy, krzesła zostają za nią”. [305] „kamera w narożniku przy oknie, na PRAWYM końcu tablicy, patrzy ukośnie w głąb (dwa punkty zbiegu)”. [305] „długi blat z szufladami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy”. [305] „jedyne drewniane drzwi, zamknięte, w ścianie kadr-LEWO równoległej do tablicy, bliżej kamery niż jej środek, klamka po prawej, zawiasy po lewej”. [305] „drzwi na ścianie stykającej się z tablicą / blat naprzeciw tablicy / drugie drzwi”.
 
 ```text
@@ -24,14 +24,14 @@ Avoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel bo
 
 ## UJ8-16 START
 
-- Wiersz G: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316`. Opis kadru: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:624`, negatyw: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:629`.
+- Wiersz G: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318`. Opis kadru: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:624`, negatyw: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:629`.
 - Słów: 549 (limit 650). Koszt 5.5: 0.059 USD (3 obrazy wejściowe). Wyjście: `wyniki/pilot_g/UJ8-16_START_5.5_v1.png`.
 - Obrazy żądania (kolejność = numer w IMAGES; odbiór):
-  1. `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` (SHA `ad7fd961cb01…`), odbiór: autobot/DECYZJE.md:1643, media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298.
+  1. `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` (SHA `ad7fd961cb01…`), odbiór: autobot/DECYZJE.md:1643, media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300.
   2. `media/referencje/postacie/VERA_P2_35_glowny.jpg` (SHA `37afe0fd25e5…`), odbiór: docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39, autobot/DECYZJE.md:1644, autobot/DECYZJE.md:1722.
   3. `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg` (SHA `ea67f06512b3…`), odbiór: docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39, autobot/DECYZJE.md:1644, autobot/DECYZJE.md:1722.
 - Wykluczone obrazy GPT tej klatki: `E01_SC07_UJ8-16_start.png` (`582565ae43e7…`).
-- Skróty zdań wspólnych (lista `skroty` w JSON): 9. Pozostałe podstawienia: „SHOT: medium shot of Marek standing at the laboratory bench, turned to…” → „SHOT: medium shot: Marek stands at the laboratory bench, turned to it,…” (skrot sformulowania; "mouth closed" stoi doslownie w poprawce media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316 ("Marek's mouth is closed")); „dark-graphite straight trousers; black flats; no apron” → „dark-graphite straight trousers; no apron” ("black flat shoes" stoi doslownie w poprawce media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363 ("Vera wears black flat shoes")); „odleglosci liczbami (m, cm)” → „odleglosci slownie” (zlecenie: odleglosci slownie).
+- Skróty zdań wspólnych (lista `skroty` w JSON): 9. Pozostałe podstawienia: „SHOT: medium shot of Marek standing at the laboratory bench, turned to…” → „SHOT: medium shot: Marek stands at the laboratory bench, turned to it,…” (skrot sformulowania; "mouth closed" stoi doslownie w poprawce media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318 ("Marek's mouth is closed")); „dark-graphite straight trousers; black flats; no apron” → „dark-graphite straight trousers; no apron” ("black flat shoes" stoi doslownie w poprawce media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365 ("Vera wears black flat shoes")); „odleglosci liczbami (m, cm)” → „odleglosci slownie” (zlecenie: odleglosci slownie).
 - Poprawki z G (źródło: fragment): [316] „Oba krzesła ok. 1,5 m od ściany z tablicą”. [363] „czarne płaskie buty, bez obcasa”. [316] „Usta Marka zamknięte, zalecenie szerokość ≥ 40 px”. [316] „tablica przy lewej krawędzi, dwa okna, drzwi (zawiasy po lewej, klamka po prawej), blat zachodni z prawej”. [316] „Marek (twarz, koszula, dłonie na stosie)”.
 
 ```text
@@ -44,14 +44,14 @@ Avoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel bo
 
 ## UJ9-16 START
 
-- Wiersz G: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334`. Opis kadru: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:967`, negatyw: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:973`.
+- Wiersz G: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:336`. Opis kadru: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:967`, negatyw: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:973`.
 - Słów: 529 (limit 650). Koszt 5.5: 0.059 USD (3 obrazy wejściowe). Wyjście: `wyniki/pilot_g/UJ9-16_START_5.5_v1.png`.
 - Obrazy żądania (kolejność = numer w IMAGES; odbiór):
   1. `media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg` (SHA `d2cb714d2bd7…`), odbiór: docs/produkcja/wideo/OCENA_referencji_sali_pelnej_runda5.md:7, docs/produkcja/wideo/OCENA_referencji_sali_pelnej_runda5.md:48.
   2. `media/scena2/wideo/S2-H_klatka_3.5s.png` (SHA `db571e1e001c…`), odbiór: autobot/DECYZJE.md:129, docs/produkcja/wideo/KARTY_UJEC_scena6.md:578.
   3. `media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg` (SHA `fd3b6d016546…`), odbiór: autobot/DECYZJE.md:926.
 - Wykluczone obrazy GPT tej klatki: `E01_SC08_UJ9-16_start.png` (`7fba9c5a8116…`).
-- Skróty zdań wspólnych (lista `skroty` w JSON): 2. Pozostałe podstawienia: „the same cabinet as in the attached frame S2-H and in the attached pac…” → „the same cabinet as in the attached frame from the earlier scene” (media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334 ODP P01 wylaczony (ECHO-258)).
+- Skróty zdań wspólnych (lista `skroty` w JSON): 2. Pozostałe podstawienia: „the same cabinet as in the attached frame S2-H and in the attached pac…” → „the same cabinet as in the attached frame from the earlier scene” (media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:336 ODP P01 wylaczony (ECHO-258)).
 - Poprawki z G (źródło: fragment): [334] „Ta sama szafa widziana z przodu-PRAWEJ, z wysokości siedzącej osoby, lekko z dołu”. [334] „Widoczny wąski pas prawego boku, lewy bok niewidoczny”. [334] „Górna krawędź lekko opada ku lewej stronie kadru”. [334] „Roślina z lewej, nieostry skraj zielonej mapy przy prawej krawędzi”. [334] „Dwa uchwyty, skrzynka na górze, gładka tabliczka, model szafy jak w S2-H, domknięte skrzydła. Brak teczki, osób i tekstu.”.
 
 ```text

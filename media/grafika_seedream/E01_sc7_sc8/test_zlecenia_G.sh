@@ -3,9 +3,82 @@
 # Kopia do testu atrapy, nienadpisywania i ponowien powstaje w katalogu T (domyslnie scratchpad sesji, EVAL_G_r1 U7).
 R=$(cd "$(dirname "$0")/../../.." && pwd); S=media/grafika_seedream/E01_sc7_sc8/zlecenia_seedream_G.py
 T=${T:-/tmp/claude-0/-home-user-Zero/3337db06-529b-5b00-81d6-a0a7013a451d/scratchpad/test_G}
+# KOSMETYKA-G r1 (FC_G_PODPIECIE U3): odmowa poza wlasna kopia repo; rejestr wydatkow nie moze sie zmienic ani byc dowiazaniem
+TOP=$(git -C "$R" rev-parse --show-toplevel 2>/dev/null)
+if [ -z "$TOP" ] || [ "$(cd "$TOP" && pwd -P)" != "$(cd "$R" && pwd -P)" ]; then
+  echo "ODMOWA: test dziala tylko w wlasnej kopii repozytorium (git rev-parse --show-toplevel != $R). Nic nie uruchomiono."; exit 2; fi
+REJ=media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json
+if [ -L "$R/$REJ" ]; then echo "ODMOWA: rejestr wydatkow w tej kopii jest dowiazaniem. Nic nie uruchomiono."; exit 2; fi
+REJ_SHA0=$(sha256sum "$R/$REJ" | cut -c1-64)
 mkdir -p $T
 cd $R; FAIL=0
 ok(){ echo "OK   $1"; }; bad(){ echo "FAIL $1"; FAIL=1; }
+# 0. KOSMETYKA-G r1: spojnosc cytatow wierszy STATUS (kotwica w wierszu, nie samo przesuniecie o +2)
+python3 -I - "$R" <<'PYC' || FAIL=1
+import json, os, re, sys; os.chdir(sys.argv[1])
+D = 'media/grafika_seedream/E01_sc7_sc8/'
+S = open('media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md', encoding='utf-8').read().split('\n')
+row = lambda n: S[n - 1].replace('**', '') if 1 <= n <= len(S) else ''
+rd = lambda p: open(p, encoding='utf-8').read()
+b = []; n = 0
+# (1) krotki (ST, nr, 'kotwica') w obu skryptach: kotwica stoi w wierszu o tym numerze
+for f in ('zlecenia_seedream_sc7_sc8.py', 'zlecenia_seedream_G.py'):
+    for m in re.finditer(r"\bST, (\d+), '((?:[^'\\]|\\.)*)'", rd(D + f)):
+        n += 1
+        if m.group(2).replace('**', '') not in row(int(m.group(1))): b.append(f'{f}: ST:{m.group(1)} bez "{m.group(2)[:30]}"')
+# (2) JSON sc7_sc8: zrodlo ...STATUS:N, tekst_zrodla stoi w wierszu N
+def walk(x):
+    if isinstance(x, dict):
+        if 'zrodlo' in x and 'tekst_zrodla' in x and str(x['zrodlo']).startswith('media/grafika_api/STATUS_'):
+            yield x
+        for v in x.values(): yield from walk(v)
+    elif isinstance(x, list):
+        for v in x: yield from walk(v)
+for x in walk(json.load(open(D + 'ZLECENIA_sc7_sc8.json'))):
+    k = int(x['zrodlo'].rsplit(':', 1)[1]); n += 1
+    if x['tekst_zrodla'].replace('**', '') not in row(k): b.append(f'ZLECENIA_sc7_sc8.json: :{k}')
+# (3) JSON G: wiersz_g to wiersz tej klatki
+for z in json.load(open(D + 'ZLECENIA_G_sc7_sc8.json'))['zlecenia']:
+    k = int(z['wiersz_g'].rsplit(':', 1)[1]); n += 1
+    if not row(k).startswith('| ' + z['klatka'].split(' (')[0]): b.append(f'ZLECENIA_G: {z["id"]} :{k}')
+# (4) cytaty opisowe "STATUS w. N" / "...md:N" w dokumentach i komentarzach: numer -> oczekiwana tresc wiersza
+OCZ = {
+ D + 'zlecenia_seedream_sc7_sc8.py': {93: 'wzorcu B', 33: 'UJ8-14 START', '108-110': 'UJ8-20 START'},
+ D + 'README.md': {25: 'Eksporty HD', 33: 'UJ8-14 START', '108-110': 'UJ8-20 START', 133: 'M09', 73: 'UJ7-01_start_v5'},
+ D + 'zlecenia_seedream_G.py': {'306-337': 'UJ8-01 START', '364-368': 'Wartości ostateczne'},
+ D + 'PROMPTY_PILOT_G.md': {307: 'UJ8-02 START', 300: 'Zasady wejść', 365: 'black flat shoes', 318: 'UJ8-16 START', 336: 'UJ9-16 START'},
+ 'media/E01_wspolne/bramka_klatek.py': {25: 'Eksporty HD', 372: 'Bilans 54 klatek'},
+ 'media/E01_sc7/spec_sc7_flash480.json': {25: 'Eksporty HD', 372: 'Bilans 54 klatek'},
+ 'media/referencje/INWENTARZ_REF_sc7_sc8.md': {365: 'black flat shoes', 309: 'UJ8-04 START', 322: 'UJ8-21 START', 310: 'UJ8-05-06 START',
+     358: 'UJ8-03', 323: 'UJ8-23 START', 307: 'UJ8-02 START', 319: 'UJ8-17 START', 334: 'UJ9-07 START', 329: 'UJ9-02 START',
+     340: 'DU-1', 331: 'UJ9-04 START', '292-368': 'Tabela obowiązująca'},
+}
+for f, oc in OCZ.items():
+    txt = rd(f); got = set()
+    for m in re.finditer(r"STATUS_WERYFIKACJI_2026-12-10\.md:(\d+)", txt): got.add(int(m.group(1)))
+    for m in re.finditer(r"\b(?:ST|G|STATUS(?: sek\. [A-Z])?) w\. (\d+(?:/\d+|, \d+)*)(?:[-–](\d+))?", txt):
+        if m.group(2): got.add(f'{m.group(1)}-{m.group(2)}')
+        else: got.update(int(v) for v in re.findall(r'\d+', m.group(1)))
+    for m in re.finditer(r"\(w\. (\d+)–(\d+)\)", txt): got.add(f'{m.group(1)}-{m.group(2)}')
+    if f.endswith('zlecenia_seedream_G.py'): got.update({'306-337', '364-368'} & set(re.findall(r'\d+-\d+', txt)))
+    if f.endswith('bramka_klatek.py') or f.endswith('flash480.json'): got = {x for x in got if x in (25, 372)}
+    if f.endswith('README.md') or f.endswith('sc7_sc8.py'): got = {x for x in got if isinstance(x, str) or x in oc}
+    for k in got:
+        n += 1
+        if k not in oc: b.append(f'{f.split("/")[-1]}: cytat STATUS {k} bez oczekiwanej tresci w tescie')
+    for k, frag in oc.items():
+        n += 1
+        rows = range(int(k.split('-')[0]), int(k.split('-')[1]) + 1) if isinstance(k, str) else [k]
+        if not any(frag in row(r) for r in rows): b.append(f'{f.split("/")[-1]}: STATUS {k} bez "{frag}"')
+        if k not in got and not (isinstance(k, str) and f.endswith('G.py')): b.append(f'{f.split("/")[-1]}: oczekiwany cytat {k} nie wystepuje')
+# (5) sc. 7-8 w skrypcie G: zakresy i stale
+G = rd(D + 'zlecenia_seedream_G.py')
+if 'G_LINIE = (306, 337)' not in G or 'R5_LINIE = (364, 368)' not in G: b.append('G_LINIE/R5_LINIE')
+if '306-337' not in G or '306-335' in G: b.append('komentarz G: zakres 306-337')
+if '106-105' in rd(D + 'zlecenia_seedream_sc7_sc8.py') or 'brak kotwicy' in os.popen('python3 -I ' + D + 'zlecenia_seedream_sc7_sc8.py 2>&1').read(): b.append('sc7_sc8: zly zakres lub brak kotwicy')
+print('OK  ' if not b else 'FAIL', f'cytaty wierszy STATUS: {n} sprawdzen (krotki ST, JSON, komentarze i dokumenty), kazdy numer wskazuje wiersz z oczekiwana trescia', b[:12] or '')
+sys.exit(1 if b else 0)
+PYC
 # 1. dry-run wszystkich klatek G
 out=$(python3 -I $S); rc=$?
 echo "$out" | grep -E "^Klatek|^Bledy|^Zadania"
@@ -17,10 +90,25 @@ for id in UJ8-03_START UJ8-09_START UJ8-13_START UJ8-15_START UJ8-23_START UJ8-2
 done
 o=$(python3 -I $S --generuj --pilot --fix-z G --limit-usd 1 --tylko UJ8-01_START); rc=$?
 [ $rc -eq 2 ] && echo "$o" | grep -q "sprzecznosc zrodel" && ok "konflikt UJ8-01: kod 2" || bad "konflikt UJ8-01 rc=$rc: $o"
-# PODPIECIE r1: plik MARTA_SC2 juz istnieje (przyjety ECHO-263), wiec odmowa nie dotyczy braku pliku (tu: limit slow)
+# KOSMETYKA-G r1: UJ9-06/07 odmawiaja z powodu limitu slow (decyzja A w DECYZJE.md), a nie z braku pliku MARTA_SC2
+grep -q 'Wybieram \*\*A: limit promptu 650 słów\*\*' autobot/DECYZJE.md && ok "limit 650 slow: zapis decyzji A w DECYZJE.md" || bad "brak zapisu decyzji o limicie 650"
+python3 -I - <<'PYU' || FAIL=1
+import json, os, re
+d = json.load(open('media/grafika_seedream/E01_sc7_sc8/ZLECENIA_G_sc7_sc8.json')); z = {x['id']: x for x in d['zlecenia']}
+src = open('media/grafika_seedream/E01_sc7_sc8/zlecenia_seedream_G.py', encoding='utf-8').read()
+post = re.search(r"^POST = '([^']+)'", src, re.M).group(1); plik = re.search(r"'MARTA_SC2': \(POST \+ '([^']+)'", src).group(1)
+b = []
+if not os.path.isfile(post + plik): b.append('MARTA_SC2: brak pliku ' + post + plik)
+for k in ('UJ9-06_START', 'UJ9-07_START'):
+    r = [x for x in z[k]['referencje'] if x['id'] == 'MARTA_SC2']
+    if len(r) != 1: b.append(k + ': MARTA_SC2 nie jest w referencjach')
+    if not (z[k]['slowa'] > d['limit_slow'] == 650 and z[k]['za_dlugi'] is True): b.append(k + ': nie przekracza limitu 650')
+print('OK  ' if not b else 'FAIL', 'UJ9-06/07: plik MARTA_SC2 istnieje i jest w referencjach; slow %s i %s > limit %s (za_dlugi=True)' % (z['UJ9-06_START']['slowa'], z['UJ9-07_START']['slowa'], d['limit_slow']), b or '')
+raise SystemExit(1 if b else 0)
+PYU
 for id in UJ9-06_START UJ9-07_START; do
   o=$(python3 -I $S --generuj --pilot --fix-z G --limit-usd 1 --tylko $id); rc=$?
-  [ $rc -eq 2 ] && ! echo "$o" | grep -q "pliku jeszcze nie ma" && ok "$id: plik MARTA_SC2 jest, kod 2 z innego powodu" || bad "$id rc=$rc: $o"
+  [ $rc -eq 2 ] && echo "$o" | grep -q "dluzszy niz limit 650 slow: $id" && ! echo "$o" | grep -q "pliku jeszcze nie ma" && ok "$id: kod 2 z powodu limitu 650 slow (nie z braku pliku)" || bad "$id rc=$rc: $o"
 done
 o=$(python3 -I $S --generuj --pilot --fix-z G --limit-usd 1 --tylko UJ8-04_START); rc=$?
 [ $rc -eq 2 ] && echo "$o" | grep -q "dluzszy niz limit 650" && ok "UJ8-04 (746 slow): prompt ponad limit 650, kod 2" || bad "limit slow rc=$rc: $o"
@@ -134,6 +222,7 @@ for f in media/grafika_seedream/E01_sc7_sc8 media/grafika_api/STATUS_WERYFIKACJI
   mkdir -p $C/$(dirname $f); cp -rL $R/$f $C/$f; done   # -L: kopia tresci, nigdy dowiazan do repo (rejestr w kopii)
 cp -rs $R/media/referencje $C/media/referencje; ln -s $R/media/grafika_wyniki $C/media/grafika_wyniki   # referencje: drzewo dowiazan, zmieniany plik zastepuje kopia
 CS=$C/$S
+[ ! -L $C/$REJ ] && [ "$(readlink -f $C/$REJ)" != "$(readlink -f $R/$REJ)" ] && ok "kopia: rejestr wydatkow to osobny plik, nie dowiazanie do repo" || { bad "kopia: rejestr dowiazany do repo"; exit 2; }
 sed -i "/^BLOKADY\['UJ8-16 START'\]/d" $CS   # w kopii zdjeta blokada kolejki grafika, zeby dojsc do bramek
 cat > $T/atrapa.py <<'PY'
 import sys, json, base64, importlib.util, urllib.request
@@ -216,5 +305,6 @@ o=$(python3 -I $T/atrapa.py $CS --generuj --pilot --fix-z G --limit-usd 0.30 --t
 [ $rc -eq 2 ] && echo "$o" | grep -q "spoza listy: UJ8-17_START" && echo "$o" | grep -q "ZADAN: 0" && ok "klatka spoza listy PILOT (UJ8-17): kod 2" || bad "lista pilota rc=$rc $o"
 # repo nietkniete
 [ ! -d $R/media/grafika_seedream/E01_sc7_sc8/wyniki/pilot_g ] && ok "repo: brak wyniki/pilot_g (nic nie wygenerowano)" || bad "pilot_g w repo"
+[ "$(sha256sum "$R/$REJ" | cut -c1-64)" = "$REJ_SHA0" ] && ok "prawdziwy REJESTR_WYDATKOW_SEEDREAM.json bez zmian po tescie (sha256 jak na starcie)" || bad "REJESTR_WYDATKOW_SEEDREAM.json zmieniony przez test"
 echo "WYNIK: $([ $FAIL -eq 0 ] && echo WSZYSTKIE OK || echo SA BLEDY)"
 exit $FAIL

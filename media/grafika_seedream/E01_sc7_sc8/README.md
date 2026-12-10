@@ -44,8 +44,8 @@ Przygotowanie bez kosztów. **Generacja czeka na sekcję F w STATUS i jej FC (GR
 ## Poza Seedream
 | Klatka | Powód | Źródło |
 |---|---|---|
-| UJ8-14 START | brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 31); odbior przez sesje weryfikacyjna | autobot/DECYZJE.md:1646 |
-| UJ8-20 START | brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 104-105); odbior przez sesje weryfikacyjna | autobot/DECYZJE.md:1646 |
+| UJ8-14 START | brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 33); odbior przez sesje weryfikacyjna | autobot/DECYZJE.md:1646 |
+| UJ8-20 START | brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 108-110); odbior przez sesje weryfikacyjna | autobot/DECYZJE.md:1646 |
 | UJ8-12 START | FIX pikselowy pod maske (FC_FIX_UJ8-12_korekta.md); zostaje przy edycji lokalnej | autobot/DECYZJE.md:1647 |
 | UJ9-17 START | FIX pikselowy pod maske (FC R3 w. 34-38); zostaje przy edycji lokalnej | autobot/DECYZJE.md:1647 |
 
@@ -61,8 +61,8 @@ Przygotowanie bez kosztów. **Generacja czeka na sekcję F w STATUS i jej FC (GR
 | AGA_A | `media/referencje/postacie/AGA_P2_mala_glowny.png` | `36f5b46ae5c4bdbff09c4d024f92ff028f2d1bb15d77fb9cd09715972cc1d6d2` | media/referencje/postacie/AGA_P2_mala_zatwierdzenie.md:5, autobot/DECYZJE.md:1272 |
 | AGA_B | `media/referencje/postacie/AGA_P2_mala_sylwetka.png` | `2f90d50e68a1a97effa75971e7f1364ffba978d151f78db5e681c32658f5efbe` | media/referencje/postacie/AGA_P2_mala_zatwierdzenie.md:6, autobot/DECYZJE.md:1272 |
 | SALA_PSE | `media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg` | `fd3b6d016546fc0312ccb17bbd61190e9153765c01162e23be72c617e92c0e19` | autobot/DECYZJE.md:926 |
-| M09 | `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` | `ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3` | media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:126, autobot/DECYZJE.md:1643 |
-| UJ7-01_v5 | `media/scena5/klatki/UJ7-01_start_v5.jpg` | `fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f` | media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25, media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:70, autobot/DECYZJE.md:1643 |
+| M09 | `media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg` | `ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3` | media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:133, autobot/DECYZJE.md:1643 |
+| UJ7-01_v5 | `media/scena5/klatki/UJ7-01_start_v5.jpg` | `fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f` | media/grafika_api/2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md:25, media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:73, autobot/DECYZJE.md:1643 |
 | VERA_P2 | `media/referencje/postacie/VERA_P2_35_glowny.jpg` | `37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e` | docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39, autobot/DECYZJE.md:1644 |
 | MAREK_P2 | `media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg` | `ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be` | docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md:39, autobot/DECYZJE.md:1644 |
 

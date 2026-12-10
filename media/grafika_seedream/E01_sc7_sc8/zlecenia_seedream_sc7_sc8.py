@@ -86,9 +86,9 @@ REFERENCJE = {
     'SALA_PSE': ('media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg', None,
                  [(DEC, 926, 'REF_sala_pelna_FINAL_do_akceptacji')]),
     'M09': ('media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg', None,
-            [(ST, 128, 'M09'), (DEC, 1643, 'M09 i UJ7-01_start_v5')]),
+            [(ST, 133, 'M09'), (DEC, 1643, 'M09 i UJ7-01_start_v5')]),
     'UJ7-01_v5': ('media/scena5/klatki/UJ7-01_start_v5.jpg', None,
-                  [(A + '2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md', 25, 'UJ7-01_start_v5'), (ST, 72, 'UJ7-01_start_v5'),
+                  [(A + '2026-12-10_weryfikacja_UJ8-11v2_UJ9-01v2/FC.md', 25, 'UJ7-01_start_v5'), (ST, 73, 'UJ7-01_start_v5'),
                    (DEC, 1643, 'M09 i UJ7-01_start_v5')]),
     'VERA_P2': ('media/referencje/postacie/VERA_P2_35_glowny.jpg', None,
                 [('docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md', 39, 'referencje Very i Marka'), (DEC, 1644, 'Very i Marka')]),
@@ -98,51 +98,51 @@ REFERENCJE = {
 LOK = {'lab': ['UJ8-10_START', 'M09', 'VERA_P2', 'MAREK_P2'],
        'kuchnia': ['UJ8-22_START', 'UJ8-25_START', 'UJ8-26_START', 'UJ8-30_START', 'VERA_P2', 'MAREK_P2'],
        'sala': ['UJ9-15_START', 'SALA_PSE', 'UJ7-01_v5']}
-AGA2 = ['AGA_B', 'AGA_A']   # wzorzec B i A jak w STATUS w. 95; A-D razem przekroczylyby limit 10 obrazow
+AGA2 = ['AGA_B', 'AGA_A']   # wzorzec B i A jak w STATUS w. 93; A-D razem przekroczylyby limit 10 obrazow
 
 # --- Przeklady EN punktow zrodla (klucz plik:linia). None = punkt tylko odsylajacy albo czysto procesowy (poza promptem).
 EN = {
  f'{ST}:11': 'visible mask edges, halo or a strip of old background along outlines',
  f'{ST}:14': 'bows, hair clips',
- f'{ST}:101': 'Regenerate the whole frame: no light grey-cream line on the left edge of the blackboard frame '
+ f'{ST}:104': 'Regenerate the whole frame: no light grey-cream line on the left edge of the blackboard frame '
              '(column x=75, y 241-431, 548-722, 855-954).',
- f'{ST}:56': 'Vera on the LEFT of the frame within arm\'s reach of the blackboard: about 0.5 m from its surface (now 1.0-1.1 m), '
+ f'{ST}:57': 'Vera on the LEFT of the frame within arm\'s reach of the blackboard: about 0.5 m from its surface (now 1.0-1.1 m), '
              'opposite the gap between the two middle rectangles, so that her hand with the chalk reaches the board. The chairs stay behind her.',
- f'{ST}:57': 'Camera K1 geography: the camera stands in the corner by the window at the RIGHT end of the blackboard and looks DIAGONALLY '
+ f'{ST}:58': 'Camera K1 geography: the camera stands in the corner by the window at the RIGHT end of the blackboard and looks DIAGONALLY '
              'into the room (two vanishing points). The long worktop with drawers runs along the far wall, which meets the blackboard wall '
              'in the far corner. The only wooden door, closed, is in the wall on the LEFT of the frame, opposite the blackboard, closer to '
              'the camera than the middle of that wall; handle on the right, hinges on the left. Now the door and the worktop are on swapped walls.',
- f'{ST}:58': 'a door on the wall that meets the blackboard, a worktop opposite the blackboard, a second door',
- f'{ST}:141': 'Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek has his own chalk in UJ8-05/06 (another frame); do not draw chalk in his hand in this frame. Door and worktop on separate '
+ f'{ST}:59': 'a door on the wall that meets the blackboard, a worktop opposite the blackboard, a second door',
+ f'{ST}:147': 'Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek has his own chalk in UJ8-05/06 (another frame); do not draw chalk in his hand in this frame. Door and worktop on separate '
               'walls as in the K1 layout. The diagram on the blackboard the same as in UJ8-02.',
- f'{ST}:83': 'Remove the visible edit traces: light outline left by the old pillar near the left shoulder, vertical streaks, the "ghost" '
+ f'{ST}:84': 'Remove the visible edit traces: light outline left by the old pillar near the left shoulder, vertical streaks, the "ghost" '
              'of the old post in the left window, frame remnants near the right shoulder, wall showing through the gap in the hair tuft.',
- f'{ST}:84': 'Pillar-to-window width ratio in EVERY window 0.27-0.36 (now the right window has 0.41-0.45).',
- f'{ST}:126': 'Room layout from camera K1 as in UJ8-02: the long worktop with drawers, lamp and sheets on the far wall, which meets the '
+ f'{ST}:85': 'Pillar-to-window width ratio in EVERY window 0.27-0.36 (now the right window has 0.41-0.45).',
+ f'{ST}:131': 'Room layout from camera K1 as in UJ8-02: the long worktop with drawers, lamp and sheets on the far wall, which meets the '
               'blackboard wall in the far corner. The only door (handle on the right, hinges on the left) in the wall on the LEFT of the '
               'frame, parallel to the blackboard, closer to the camera than its middle. Now the door and the worktop are on swapped walls.',
- f'{ST}:127': 'Two empty chairs about 1.5 m in front of the blackboard, seats facing it, behind the characters (now about 3 m).',
- f'{ST}:128': None,
- f'{ST}:142': 'Vera\'s chair right next to Marek\'s chair (about 0.5 m between seat centres, a narrow gap), both about 1.5 m from the '
+ f'{ST}:132': 'Two empty chairs about 1.5 m in front of the blackboard, seats facing it, behind the characters (now about 3 m).',
+ f'{ST}:133': None,
+ f'{ST}:148': 'Vera\'s chair right next to Marek\'s chair (about 0.5 m between seat centres, a narrow gap), both about 1.5 m from the '
               'blackboard. Blackboard in state B: a white arrow and a yellow check mark. Vera in flat shoes, not pumps.',
- f'{ST}:143': 'Remove Marek\'s empty chair (x 1185-1490, y 620-1040) together with its shadow. Marek sits outside the frame.',
- f'{ST}:65': 'Neutral, horizontal closed mouth of Vera, drawn as part of the image, with no remains of the old lip '
+ f'{ST}:149': 'Remove Marek\'s empty chair (x 1185-1490, y 620-1040) together with its shadow. Marek sits outside the frame.',
+ f'{ST}:66': 'Neutral, horizontal closed mouth of Vera, drawn as part of the image, with no remains of the old lip '
              '(x 587, y 433 and x 575, y 438).',
- f'{ST}:66': 'Door: hinge-side jamb at x 450, handle-side jamb at x 860, handle at x 800 at height y 510 (now 470 / 935 / 850 at y 473, '
+ f'{ST}:67': 'Door: hinge-side jamb at x 450, handle-side jamb at x 860, handle at x 800 at height y 510 (now 470 / 935 / 850 at y 473, '
              'about 45 px too far right and the handle too high). Door leaf width about 410 px.',
- f'{ST}:67': 'Everything else stays as in image 1.',
- f'{ST}:144': 'Remove the empty chair back of Vera\'s chair near the blackboard (x 225-350, y 930-1080) and paint the wall in.',
- f'{ST}:145': 'Add a small table with a lamp in front of the windows in the left part of the frame (x 0-540, y 480-900), as in M09. '
+ f'{ST}:68': 'Everything else stays as in image 1.',
+ f'{ST}:150': 'Remove the empty chair back of Vera\'s chair near the blackboard (x 225-350, y 930-1080) and paint the wall in.',
+ f'{ST}:151': 'Add a small table with a lamp in front of the windows in the left part of the frame (x 0-540, y 480-900), as in M09. '
               'Chair spacing as in UJ8-14.',
- f'{ST}:146': 'Chairs about 1.5 m from the blackboard wall (now 0.3-0.4 m). Vera in flat shoes. Marek\'s mouth about 40 px wide (now about 30 px).',
- f'{ST}:147': 'Two windows on the east wall instead of three. Blackboard in state B (check mark and arrow, no pseudo-letters). '
+ f'{ST}:152': 'Chairs about 1.5 m from the blackboard wall (now 0.3-0.4 m). Vera in flat shoes. Marek\'s mouth about 40 px wide (now about 30 px).',
+ f'{ST}:153': 'Two windows on the east wall instead of three. Blackboard in state B (check mark and arrow, no pseudo-letters). '
               'Marek\'s chair next to Vera\'s chair, chairs about 1.5 m from the blackboard.',
- f'{ST}:148': 'Remove the brown stepped patch covering Vera\'s hip and leg (x 1565-1675, y 500-700). The small table in the same place '
+ f'{ST}:154': 'Remove the brown stepped patch covering Vera\'s hip and leg (x 1565-1675, y 500-700). The small table in the same place '
               'as in UJ8-16. Chairs about 1.5 m from the blackboard.',
- f'{ST}:111': 'Marek sits on the BACK chair in front of the sideboard. The chair on the passage side is empty. The fridge-to-passage wall '
+ f'{ST}:114': 'Marek sits on the BACK chair in front of the sideboard. The chair on the passage side is empty. The fridge-to-passage wall '
               'in proportion about 0.8 (now about 1.5, the wall is stretched). The child\'s high chair to the RIGHT of the wall hanging. '
               'Recommendation (for the clip with speech): Marek\'s mouth at least about 40 px wide.',
- f'{ST}:116': 'Marek looks at the sheets lying to the side, in the right part of the frame at chest height (now he looks straight down at '
+ f'{ST}:119': 'Marek looks at the sheets lying to the side, in the right part of the frame at chest height (now he looks straight down at '
               'the tabletop). Clean the small plate on the fridge (x 422-447, y 263-270) of sign-like marks.',
  f'{FCb}:42': 'Under the tabletop: no semi-transparent ghost leg (x 1160, native 1672x941) and no smudge (x 1280-1325, y 655-735, '
               'native 1672x941). The seat of the back chair complete.',
@@ -151,28 +151,28 @@ EN = {
  f'{FCb}:47': 'The chair whose back shows above the table (x 1200-1276, native 1672x941) gets a seat and legs under the tabletop.',
  f'{FCb}:48': 'The chair pulled out, not pushed in.',
  f'{FCb}:49': 'A complete empty chair with 4 legs, pulled out.',
- f'{ST}:91': 'Aga as a young child exactly like reference B: a BIGGER head relative to the body, whole figure about 4 heads tall '
+ f'{ST}:93': 'Aga as a young child exactly like reference B: a BIGGER head relative to the body, whole figure about 4 heads tall '
              '(now about 5.2, after pose correction 4.8-5.0), the bottom of the sweater about 2.4 head-heights below the top of the head. Same face, hair, clothes and '
              'pose, looking up at Vera.',
- f'{ST}:92': 'On the round table a plate on a placemat with a fork, next to three sheets and a mug with pencils.',
- f'{ST}:93': 'Under the table frame (right side of the frame, x 1313-1440, y 812-822): no trace of a removed chair. Floor and shadow '
+ f'{ST}:94': 'On the round table a plate on a placemat with a fork, next to three sheets and a mug with pencils.',
+ f'{ST}:95': 'Under the table frame (right side of the frame, x 1313-1440, y 812-822): no trace of a removed chair. Floor and shadow '
              'continuous, no grey specks, no stepped edge, no light strip at the right table leg.',
- f'{ST}:94': 'a changed camera, a changed Vera, bows, hair clips, text',
+ f'{ST}:96': 'a changed camera, a changed Vera, bows, hair clips, text',
  f'{FCc}:37': 'Lower Vera\'s right hand with the spoon along her hip.',
  f'{FCc}:38': 'On the table add 3 blank loose sheets, a plate on a placemat and a mug with cutlery.',
  f'{FCc}:39': 'Keep the printout on the edge of the table on the passage side.',
  f'{FCc}:40': 'Do not change anything else.',
- f'{ST}:74': 'Move the black pen from Marta\'s LEFT hand to her RIGHT hand. Her right forearm comes out from behind the torso, the pen '
+ f'{ST}:75': 'Move the black pen from Marta\'s LEFT hand to her RIGHT hand. Her right forearm comes out from behind the torso, the pen '
              'above the sheet. Left hand on the desk edge or on the keyboard.',
- f'{ST}:75': 'Desk x 1095-1140, y 720-745: remove the cable ending in mid-air and the dark smudge left by the removed phone. Clean desk; '
+ f'{ST}:76': 'Desk x 1095-1140, y 720-745: remove the cable ending in mid-air and the dark smudge left by the removed phone. Clean desk; '
              'cable hidden behind the monitor base, or none.',
- f'{ST}:76': 'Marta\'s headphones, smartphone and mouse visible.',
+ f'{ST}:77': 'Marta\'s headphones, smartphone and mouse visible.',
  f'{FCd}:24': 'All operators facing the camera.',
  f'{FCd}:25': 'In front of the empty chair a part of the duty officer\'s desk with her monitor; the grey-haired operator at a different desk.',
  f'{FCd}:26': 'Remove the chair back at x 37-130 (native 1672x941).',
  f'{FCd}:27': 'Repaint the area x 620-800, y 530-630 (native 1672x941).',
  f'{FCd}:28': 'Full 16:9 frame (1920x1080 proportions).',
- f'{ST}:149': 'Marta with her chair straight in front of her own monitors (centre of the monitor pair x 1140; now her head is at x 1630). '
+ f'{ST}:155': 'Marta with her chair straight in front of her own monitors (centre of the monitor pair x 1140; now her head is at x 1630). '
               'Her phone on her RIGHT, as in UJ9-01. Remove the sheet of paper from the empty desk (x 475-590).',
  f'{FCd}:33': None,
  f'{EVd}:30': 'Rows of desks facing the wall screen (operators turned to the left of the frame), a free strip by the windows, '
@@ -195,41 +195,41 @@ NEG_ALL = [(ST, 11, 'Retusz maską')]
 NEG_AGA = [(ST, 14, 'Mała Aga')]
 # --- Klatki w zestawie generacji: etykieta z inwentarza, obraz, lokacja, FIX [(plik, linia, kotwica)], negatyw, nadpisanie ref.
 K = [
- ('UJ8-01 START', 'poprawki_paczka_01/E01_SC07_UJ8-01_start_v3.png', 'lab', [(ST, 101, 'Pełna regeneracja klatki')], [], None),
+ ('UJ8-01 START', 'poprawki_paczka_01/E01_SC07_UJ8-01_start_v3.png', 'lab', [(ST, 104, 'Pełna regeneracja klatki')], [], None),
  ('UJ8-02 START', 'poprawki_paczka_02/E01_SC07_UJ8-02_start_v2.png', 'lab',
-  [(ST, 56, 'Vera po LEWEJ'), (ST, 57, 'Geografia kamery K1')], [(ST, 58, 'Nie robić')], None),
- ('UJ8-03 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-03_start.png', 'lab', [(ST, 141, 'drugą białą kredę')], [], None),
+  [(ST, 57, 'Vera po LEWEJ'), (ST, 58, 'Geografia kamery K1')], [(ST, 59, 'Nie robić')], None),
+ ('UJ8-03 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-03_start.png', 'lab', [(ST, 147, 'drugą białą kredę')], [], None),
  ('UJ8-04 START', 'poprawki_paczka_01/uj8_04_v2/E01_SC07_UJ8-04_start_v2.png', 'lab',
-  [(ST, 83, 'Widoczne ślady maski'), (ST, 84, 'Proporcja filar/okno')], [], None),
+  [(ST, 84, 'Widoczne ślady maski'), (ST, 85, 'Proporcja filar/okno')], [], None),
  ('UJ8-05/06 START', 'poprawki_paczka_02/uj8_05_06_v2/E01_SC07_UJ8-05-06_start_v2.png', 'lab',
-  [(ST, 126, 'Układ sali z kamery K1'), (ST, 127, 'Dwa puste krzesła'), (ST, 128, 'Nie robić')], [], None),
- ('UJ8-08 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-08_start.png', 'lab', [(ST, 142, 'Krzesło Very tuż obok')], [], None),
- ('UJ8-09 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-09_start_1920x1080.png', 'lab', [(ST, 143, 'Usunąć puste krzesło Marka')], [], None),
+  [(ST, 131, 'Układ sali z kamery K1'), (ST, 132, 'Dwa puste krzesła'), (ST, 133, 'Nie robić')], [], None),
+ ('UJ8-08 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-08_start.png', 'lab', [(ST, 148, 'Krzesło Very tuż obok')], [], None),
+ ('UJ8-09 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-09_start_1920x1080.png', 'lab', [(ST, 149, 'Usunąć puste krzesło Marka')], [], None),
  ('UJ8-11 START', 'poprawki_paczka_01/uj8_11_v2/E01_SC07_UJ8-11_start_v2.png', 'lab',
-  [(ST, 65, 'Pełna regeneracja'), (ST, 66, 'Drzwi: futryna'), (ST, 67, 'co w v2 jest TRUE')], [], None),
- ('UJ8-13 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-13_start.png', 'lab', [(ST, 144, 'puste oparcie krzesła Very')], [], None),
- ('UJ8-15 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-15_start.png', 'lab', [(ST, 145, 'Dodać stolik z lampką')], [], None),
- ('UJ8-16 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-16_start.png', 'lab', [(ST, 146, 'Krzesła ok. 1,5 m od ściany')], [], None),
- ('UJ8-17 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-17_start.png', 'lab', [(ST, 147, 'dwa okna zamiast trzech')], [], None),
- ('UJ8-18 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-18_start.png', 'lab', [(ST, 148, 'brązową, schodkową łatę')], [], None),
- ('UJ8-21 START', 'poprawki_paczka_02/E01_SC07_UJ8-21_start_v2.png', 'kuchnia', [(ST, 111, 'Marek ma siedzieć na TYLNYM')], [], None),
- ('UJ8-23 START', 'poprawki_paczka_01/E01_SC07_UJ8-23_start_v2.png', 'kuchnia', [(ST, 116, 'Marek patrzy na kartki')], [], None),
+  [(ST, 66, 'Pełna regeneracja'), (ST, 67, 'Drzwi: futryna'), (ST, 68, 'co w v2 jest TRUE')], [], None),
+ ('UJ8-13 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-13_start.png', 'lab', [(ST, 150, 'puste oparcie krzesła Very')], [], None),
+ ('UJ8-15 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-15_start.png', 'lab', [(ST, 151, 'Dodać stolik z lampką')], [], None),
+ ('UJ8-16 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-16_start.png', 'lab', [(ST, 152, 'Krzesła ok. 1,5 m od ściany')], [], None),
+ ('UJ8-17 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-17_start.png', 'lab', [(ST, 153, 'dwa okna zamiast trzech')], [], None),
+ ('UJ8-18 START', 'paczka_02_16_do_weryfikacji/E01_SC07_UJ8-18_start.png', 'lab', [(ST, 154, 'brązową, schodkową łatę')], [], None),
+ ('UJ8-21 START', 'poprawki_paczka_02/E01_SC07_UJ8-21_start_v2.png', 'kuchnia', [(ST, 114, 'Marek ma siedzieć na TYLNYM')], [], None),
+ ('UJ8-23 START', 'poprawki_paczka_01/E01_SC07_UJ8-23_start_v2.png', 'kuchnia', [(ST, 119, 'Marek patrzy na kartki')], [], None),
  ('UJ8-23 KONIEC', 'paczka_01_21_do_weryfikacji/E01_SC07_UJ8-23_koniec.png', 'kuchnia',
   [(FCb, 42, 'noga-duch'), (FCb, 43, 'Krzesło stoi dosunięte'), (FCb, 44, 'KONIEC od nowa')], [], None),
  ('UJ8-24 START', 'paczka_01_21_do_weryfikacji/E01_SC07_UJ8-24_start.png', 'kuchnia',
   [(FCb, 47, 'oparcie wystaje nad stołem'), (FCb, 48, 'Krzesło jest dosunięte'), (FCb, 49, 'pełne, puste krzesło z 4 nogami')], [], None),
  ('UJ8-27 START', 'klatki_d2_do_weryfikacji/uj8_27_r8/E01_SC07_UJ8-27_start_r8.png', 'kuchnia',
-  [(ST, 91, 'Aga jako young child'), (ST, 92, 'talerz na podkładce'), (ST, 93, 'bez śladu usuniętego krzesła')],
-  [(ST, 94, 'Nie robić')] + NEG_AGA, LOK['kuchnia'] + AGA2),
+  [(ST, 93, 'Aga jako young child'), (ST, 94, 'talerz na podkładce'), (ST, 95, 'bez śladu usuniętego krzesła')],
+  [(ST, 96, 'Nie robić')] + NEG_AGA, LOK['kuchnia'] + AGA2),
  ('UJ8-29 START', 'paczka_01_21_do_weryfikacji/E01_SC07_UJ8-29_start.png', 'kuchnia',
   [(FCc, 37, 'opuścić prawą rękę Very'), (FCc, 38, '3 puste luźne kartki'), (FCc, 39, 'wydruk zostawić'), (FCc, 40, 'reszty nie zmieniać')],
   NEG_AGA, LOK['kuchnia'] + AGA2),
  ('UJ9-01 START', 'poprawki_paczka_02/uj9_01_v2/E01_SC08_UJ9-01_start_v2.png', 'sala',
-  [(ST, 74, 'Czarny długopis'), (ST, 75, 'usunąć przewód'), (ST, 76, 'Słuchawki, smartfon i mysz')], [], None),
+  [(ST, 75, 'Czarny długopis'), (ST, 76, 'usunąć przewód'), (ST, 77, 'Słuchawki, smartfon i mysz')], [], None),
  ('UJ9-02 START', 'paczka_01_21_do_weryfikacji/E01_SC08_UJ9-02_start.png', 'sala',
   [(FCd, 24, 'wszyscy operatorzy przodem'), (FCd, 25, 'fragment biurka dyżurnej'), (FCd, 26, 'usunąć oparcie'),
    (FCd, 27, 'przemalować'), (FCd, 28, 'eksport 1920')], [], None),
- ('UJ9-03 START', 'paczka_02_16_do_weryfikacji/E01_SC08_UJ9-03_start_1920x1080.png', 'sala', [(ST, 149, 'Marta z krzesłem na wprost')], [], None),
+ ('UJ9-03 START', 'paczka_02_16_do_weryfikacji/E01_SC08_UJ9-03_start_1920x1080.png', 'sala', [(ST, 155, 'Marta z krzesłem na wprost')], [], None),
  ('UJ9-04 START', 'paczka_01_21_do_weryfikacji/E01_SC08_UJ9-04_start.png', 'sala',
   [(FCd, 33, 'jak u Evaluatora'), (EVd, 30, 'rzędy biurek przodem do telebimu')], [], None),
  ('UJ9-05 START', 'paczka_01_21_do_weryfikacji/E01_SC08_UJ9-05_start.png', 'sala',
@@ -246,7 +246,7 @@ K = [
 # --- Poza Seedream (decyzje orkiestratora po EVAL 052a084, DECYZJE w. 1646-1647) ---
 POZA_SEEDREAM = {
     'UJ8-14 START': ((DEC, 1646, 'UJ8-14 i UJ8-20'), 'brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 33); odbior przez sesje weryfikacyjna'),
-    'UJ8-20 START': ((DEC, 1646, 'UJ8-14 i UJ8-20'), 'brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 106-105); odbior przez sesje weryfikacyjna'),
+    'UJ8-20 START': ((DEC, 1646, 'UJ8-14 i UJ8-20'), 'brak FIX obrazu, obraz dobry (WAIT procesowy, STATUS w. 108-110); odbior przez sesje weryfikacyjna'),
     'UJ8-12 START': ((DEC, 1647, 'UJ9-17, UJ8-12'), 'FIX pikselowy pod maske (FC_FIX_UJ8-12_korekta.md); zostaje przy edycji lokalnej'),
     'UJ9-17 START': ((DEC, 1647, 'UJ9-17, UJ8-12'), 'FIX pikselowy pod maske (FC R3 w. 34-38); zostaje przy edycji lokalnej'),
 }

@@ -16,7 +16,7 @@ Uzycie (z katalogu glownego repo):
                                                                                        poprzednia proba ma w rejestrze status "blad"
 
 Zasady (zlecenie autobot/zlecenia/KLATKI-sc7-sc8-SEEDREAM-G.md, ECHO-258):
-- FIX i klasyfikacja wylacznie z sekcji G (STATUS w. 306-335) i akapitu "Wartosci ostateczne po r4/r5" (w. 364-368).
+- FIX i klasyfikacja wylacznie z sekcji G (STATUS w. 306-337) i akapitu "Wartosci ostateczne po r4/r5" (w. 364-368).
   Kazdy punkt promptu ma `fragment_zrodla`: doslowny fragment wiersza G; dry-run sprawdza, ze fragment stoi w tej linii.
 - Tryb `od_nowa` (19 klatek G): BEZ obrazu GPT tej klatki. Opis calego kadru = prompt klatki z briefu albo z paczki
   poprawek 01 (plik:linia, kotwica), z jawnymi podstawieniami (lista `podstawienia`), plus poprawki z wiersza G.

@@ -1,13 +1,13 @@
 # Inwentarz referencji sc. 7–8 (REF-sc7-sc8-INWENTARZ, r2, 2026-12-10)
 
-Klatki = sekcja G pliku ST = `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md` (w. 290–366). Skróty: DEC = `autobot/DECYZJE.md`, BR = `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md`, KP2 = `docs/produkcja/wideo/KARTY_UJEC_P2.md`, KS8 = `docs/produkcja/wideo/KARTY_UJEC_scena6.md` (w filmie sc. 8), OS6 = `docs/produkcja/wideo/OCENA_klatek_S6_runda7.md`, FCD2 = `docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md`, A03/A05 = biblie w `docs/produkcja/pakiet/`. Podstawa: ECHO-260 (DEC w. 1708) i DEC w. 1715–1724.
+Klatki = sekcja G pliku ST = `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md` (w. 292–368). Skróty: DEC = `autobot/DECYZJE.md`, BR = `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md`, KP2 = `docs/produkcja/wideo/KARTY_UJEC_P2.md`, KS8 = `docs/produkcja/wideo/KARTY_UJEC_scena6.md` (w filmie sc. 8), OS6 = `docs/produkcja/wideo/OCENA_klatek_S6_runda7.md`, FCD2 = `docs/produkcja/grafika/FC_GRAF_sc7_D2_BRIEF.md`, A03/A05 = biblie w `docs/produkcja/pakiet/`. Podstawa: ECHO-260 (DEC w. 1708) i DEC w. 1715–1724.
 
 ## 1. POSTACIE
 
 | Postać | Klatki G | Referencja | Stan | Odbiór | Wcześniejsza scena (ECHO-260) | Warianty |
 |---|---|---|---|---|---|---|
-| Vera P2 | UJ8-02…-18 (bez -01, -04, -10, -13), -20…-29 | `VERA_P2_35_glowny.jpg`; kuchnia: UJ8-22/-25/-26/-30 | PRZYJĘTA (tylko te pliki, DEC w. 1722) | FCD2 w. 39; DEC w. 1644; bramka w. 22–31 | – | strój sc. 7 (BR w. 108); buty „black flat shoes” słowami (ST w. 363); `_sylwetka` NIEPRZYJĘTA |
-| Marek P2 | UJ8-02…-18 (bez -01, -03, -09, -12), -20, -21, -23 S, -29 | `DABROWSKI_P2_41_glowny.jpg` | PRZYJĘTA (glowny) | FCD2 w. 39; DEC w. 1644 | – | `_3_4_lewo` z G w. 307/320 NIEPRZYJĘTA (DEC w. 1722) |
+| Vera P2 | UJ8-02…-18 (bez -01, -04, -10, -13), -20…-29 | `VERA_P2_35_glowny.jpg`; kuchnia: UJ8-22/-25/-26/-30 | PRZYJĘTA (tylko te pliki, DEC w. 1722) | FCD2 w. 39; DEC w. 1644; bramka w. 22–31 | – | strój sc. 7 (BR w. 108); buty „black flat shoes” słowami (ST w. 365); `_sylwetka` NIEPRZYJĘTA |
+| Marek P2 | UJ8-02…-18 (bez -01, -03, -09, -12), -20, -21, -23 S, -29 | `DABROWSKI_P2_41_glowny.jpg` | PRZYJĘTA (glowny) | FCD2 w. 39; DEC w. 1644 | – | `_3_4_lewo` z G w. 309/322 NIEPRZYJĘTA (DEC w. 1722) |
 | Mała Aga | UJ8-27, -29 | `AGA_P2_mala_glowny.png`, `_sylwetka.png` | PRZYJĘTA | `AGA_P2_mala_zatwierdzenie.md` w. 5–8; DEC w. 1272 | – | A, B |
 | Marta | UJ9-01, -03…-07, -10, -17 | klatki sc. 6: `media/scena5/klatki/UJ7-05_start_v4.jpg` (¾), `UJ7-01_start_v5.jpg` (tył) | PRZYJĘTA (ECHO-260) | DEC w. 510; OS6 w. 39; DEC w. 1717 | sc. 6, sc. 2 | stojąca: kadr z wideo sc. 2 (§4b), 0 USD; `MARTA_38_*` bez odbioru |
 | Tomek | UJ9-01 (KS8 w. 333–336; G bez wejścia, N2 z EVAL) | kadr z wideo sc. 2 (§4b) | PRZYJĘTA (ECHO-260) | DEC w. 129; DEC w. 1718 | sc. 2 | ¾ w prawo, stojący |
@@ -28,11 +28,11 @@ Klatki = sekcja G pliku ST = `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md
 | Rekwizyt | Klatki | Źródło wyglądu | Stan |
 |---|---|---|---|
 | Tablica stan A; półka z kredą | UJ8-01 i tło lab | M09 glowny | PRZYJĘTA |
-| Tablica stan B | UJ8-02…-18 | brak (K-47; ST w. 308, 356) | BRAK → P4 |
+| Tablica stan B | UJ8-02…-18 | brak (K-47; ST w. 310, 358) | BRAK → P4 |
 | Kreda biała (Marek), żółta (Vera) w prawych rękach | UJ8-02…-05-06 | kolory i ręce słowami (KP2 w. 218–219) | słowami |
 | Kartki na blacie W, potem stos w lewej ręce Marka | UJ8-15…-18 | kartki na blacie W w M09 glowny; stos słowami (KP2 w. 221) | PRZYJĘTA / słowami |
 | Krzesła ×2, blat z szufladami, stolik z lampą | lab | M09 glowny; położenie słowami (KP2 w. 166) | PRZYJĘTA |
-| Łyżka, garnek, czajnik, kuchenka, lodówka z tabliczką | kuchnia | UJ8-22/-25/-26/-30; tabliczka gładka (ST w. 321) | PRZYJĘTA |
+| Łyżka, garnek, czajnik, kuchenka, lodówka z tabliczką | kuchnia | UJ8-22/-25/-26/-30; tabliczka gładka (ST w. 323) | PRZYJĘTA |
 | Okrągły stół, 3 krzesła, talerz na podkładce, kubek ze sztućcami, kredens, krzesełko dziecięce | UJ8-21…-29 | M10 glowny | PRZYJĘTA |
 | 3 puste kartki, gruby wydruk | UJ8-21…-29 | słowami, bez tekstu (KP2 w. 231, 233) | słowami |
 | Długopis Marty | UJ9-01, -03 | słowami (KS8 w. 314) | słowami |
@@ -45,8 +45,8 @@ Klatki = sekcja G pliku ST = `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md
 
 | # | Pozycja | Ujęcia | Opis (plik:wiersz) | Wejścia | USD |
 |---|---|---|---|---|---|
-| P1 | Lab K1 (ukośnie SW) | UJ8-02, -03, -05-06 | KP2 w. 158–171; ST w. 305 | M09 glowny, widok_S | 0,153 |
-| P2 | Lab K2 szeroki | UJ8-04, -16…-18 | KP2 w. 172–174; ST w. 317 | M09, widok_S, UJ8-10 | 0,177 |
+| P1 | Lab K1 (ukośnie SW) | UJ8-02, -03, -05-06 | KP2 w. 158–171; ST w. 307 | M09 glowny, widok_S | 0,153 |
+| P2 | Lab K2 szeroki | UJ8-04, -16…-18 | KP2 w. 172–174; ST w. 319 | M09, widok_S, UJ8-10 | 0,177 |
 | P3 | Lab K4 (ściana S) | UJ8-08, -14, -15 | KP2 w. 175–177; DEC w. 1224–1231 | M09, widok_S | 0,153 |
 | P4 | Tablica stan B (insert K3) | UJ8-02…-18 | KP2 w. 220; BR w. 125 | M09 glowny | 0,129 |
 | P5 | Tylna ściana PSE (po decyzji S5) | UJ9-02 | KS8 w. 283–286 | `PL_widok_S_v5` | 0,129 |
@@ -68,15 +68,15 @@ Plik: `media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_
 ## 5. ROZSTRZYGNIĘCIA (bffbf2f)
 - **S1 Marta:** klatki sc. 6 i sc. 2. Zapis DEC w. 1645 jest nieaktualny (DEC w. 1717).
 - **S2:** grafitowa kurtka na zamek; „marynarka” z A03 w. 450 nie obowiązuje (DEC w. 1719).
-- **S3 telefon (piksele):** UJ7-05 v4 (x≈380–640, y≈800–960): czarna obudowa, słuchawka wzdłuż LEWEGO boku, spiralny przewód. UJ7-01 v5 (x≈520–700, y≈610–690): ta sama ciemna skośna obudowa. Obowiązuje KS8 w. 277, a nie ST w. 332 („jasnoszara słuchawka, wnęka z prawej”). Rozstrzyga też UJ9-07.
+- **S3 telefon (piksele):** UJ7-05 v4 (x≈380–640, y≈800–960): czarna obudowa, słuchawka wzdłuż LEWEGO boku, spiralny przewód. UJ7-01 v5 (x≈520–700, y≈610–690): ta sama ciemna skośna obudowa. Obowiązuje KS8 w. 277, a nie ST w. 334 („jasnoszara słuchawka, wnęka z prawej”). Rozstrzyga też UJ9-07.
 - **S6:** przejście bez drzwi (KP2 w. 185); A05 w. 437 to tylko propozycja (DEC w. 1721).
 - **S7:** odbiór obejmuje tylko pliki z zapisu odbioru (DEC w. 1722).
 - **S8:** przypisy poprawione (OS6 w. 39, FC_r3 w. 5, DEC w. 1224–1231).
 - **M10_mirrored:** pochodna, 0 USD (DEC w. 1723).
 
 ## 6. DO WŁAŚCICIELA (ECHO-245)
-1. **S4, dyżurna.** A03 w. 605, 1051: mała postać daleko, ze słuchawką. BR w. 113, KS8 w. 303, ST w. 327: plan średni, bez słuchawki, kremowa koszula, kucyk.
+1. **S4, dyżurna.** A03 w. 605, 1051: mała postać daleko, ze słuchawką. BR w. 113, KS8 w. 303, ST w. 329: plan średni, bez słuchawki, kremowa koszula, kucyk.
 2. **S5, tylna ściana.** KS8 w. 284 bierze tło z `widok_S`, a `PL_widok_S_v5` pokazuje telebim, krótkie okno i szklane drzwi, bez długiego okna. Decyzja dotyczy P5.
-3. **DU-1, Pałac Kultury w oknie** (UJ9-04, -05, -10; ST w. 338). Przyjęte UJ7-01 v5 i UJ7-05 v4: zieleń bez budynku; odrzucona UJ9-04: Pałac.
+3. **DU-1, Pałac Kultury w oknie** (UJ9-04, -05, -10; ST w. 340). Przyjęte UJ7-01 v5 i UJ7-05 v4: zieleń bez budynku; odrzucona UJ9-04: Pałac.
 4. **DYZURNA_30.** Istnieje 7 wariantów bez odbioru: przyjąć je (0 USD) czy generować P6 (0,363 USD)?
-5. **UJ9-04, ręce Marty** (nie dyżurnej). ST w. 329: „ręce wzdłuż ciała”; KS8 w. 402: start z prawą dłonią nad słuchawką.
+5. **UJ9-04, ręce Marty** (nie dyżurnej). ST w. 331: „ręce wzdłuż ciała”; KS8 w. 402: start z prawą dłonią nad słuchawką.
