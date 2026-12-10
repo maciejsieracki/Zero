@@ -140,6 +140,6 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | GRAF-API-001-mala-Aga-A | ZASTĄPIONY i zamknięty — wzorce A–D zatwierdzone przez właściciela (341bb68, ECHO-246) | — |
 | GRAF-API-002-weryfikacja-P02 (sesja graficzna, zlecone przez właściciela) | zakończony | FC f566db1 (claude/grafika-api): 15 BLOCK, 1 WAIT, 0 CLEAR |
 | GRAF-API-003 nowe błędy do rejestru/checklisty/instrukcji (sesja graficzna) | zamknięty, scalony | FC r4 PRZYJĘTA 96614a7 (claude/grafika-api) |
-| PORZADKI-sc7-sc8-02 drzwi laboratorium w karcie P2 | w toku, runda 1 | — |
+| PORZADKI-sc7-sc8-02 drzwi laboratorium (karta P2, paczka 01 §3.3, REJESTR_UWAG K-005) | w toku, runda 5 | Eval r1–r3 PASS-WITH-NOTES b104767, r4 PASS 208662d; FC ODRZUCONA b5b9a8a (W1 ślad promptu, W2 §6 poza notą) |
 | GRAF-sc7-D2-BRIEF brief klatek z małą Agą (D2) | zlecony, start po FC PORZADKI-sc7-sc8-02 | — |
 | GRAF-API-004 generowanie brakujących klatek sc7–8 (sesja graficzna, od 21:00) | zlecony | — |

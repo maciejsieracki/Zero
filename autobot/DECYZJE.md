@@ -1301,3 +1301,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - dostosować wpis K-005 do §3.3 po r2/r3: drzwi po lewej, pełna regeneracja, warunki zaliczenia z checklisty §3.3, ślad „było → jest”;
   - przeszukać szeroko cały katalog media/grafika_brief i docs/produkcja pod kątem pozostałych odniesień do drzwi lub metody UJ8-11.
   Uwaga N2 (zawiasy przy ościeżu okna) jest drobna. Operator ocenia ją jednym zdaniem i zmienia tylko wtedy, gdy grozi kolizją.
+
+### NOTA ORKIESTRATORA (2026-12-10) — PORZADKI-sc7-sc8-02: FC r1–r4 ODRZUCONA (b5b9a8a), zakres r5 zapisany PRZED dispatchem (runda > 3, ECHO-240)
+- Uwaga W2: wiersz UJ8-11 w tabeli pokrycia §6 paczki 01 (556099f) wyszedł poza notę 1300876. Odnotowuję to jako odchylenie po fakcie, bez antydatowania. Zmianę ZATWIERDZAM i nie cofam jej. Jest konieczną konsekwencją E3 z r2, ma ślad, a jej cofnięcie przywróciłoby niespójność tabeli.
+- Uwaga W1, zakres r5:
+  - pod promptem (d) w §3.3 dopisać ślad r2 „was: …”, czyli pełny poprzedni tekst usuniętych fragmentów: zdanie EDIT SCOPE i opis drzwi za Markiem z x 1490/1210/pas 855–1210;
+  - pod negatywem (e) dopisać znacznik „added r2: …”.
+  - Treść promptów (d) i (e) nie może się zmienić ani o znak.
+- Lekcja procesowa: Evaluator i FC sprawdzają ślad „było” przy każdym zastąpionym tekście promptu do wklejenia, nie tylko w prozie. Najsłabszy element według FC: prompt przepisany bez śladu.
