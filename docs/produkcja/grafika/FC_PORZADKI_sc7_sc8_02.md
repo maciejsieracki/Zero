@@ -55,3 +55,25 @@ Zakres: zlecenie `autobot/zlecenia/PORZADKI-sc7-sc8-02.md` (17309b6), noty DECYZ
 
 ## 6. Najsłabszy element
 Prompt (d) §3.3, czyli tekst, który agent graficzny wkleja dosłownie, został w r2 przepisany bez śladu „było”, a Evaluator tego nie wychwycił w żadnej rundzie.
+
+---
+
+# Po r5 (nota 16a46ab, Operator 899da76, Eval r5 PASS 4178299)
+
+**WERDYKT po r5: PRZYJĘTA.** Przed pracą: `git pull` czysty, brak `.git/MERGE_HEAD`.
+
+## Sprawdzenie
+1. **W1 jest naprawione.** Sprawdziłem to własnym skryptem (`git show` 17309b6 / 208662d / HEAD, §3.3):
+   - Bloki ```text (d) i (e) w HEAD są identyczne co do znaku z 208662d (2 bloki, porównanie `==`).
+   - Trzy cytaty „was” pod (d) to dosłowne podciągi oryginalnego promptu z 17309b6: EDIT SCOPE, „…the window at the LEFT side of the frame.” oraz opis drzwi za Markiem z x 1490/1210/855.
+   - Każde zdanie usunięte z oryginalnego promptu jest objęte którymś z tych cytatów; nic nie zostało usunięte bez śladu.
+   - Znacznik „added” pod (e) jest dosłowny: oryginał z dopiskiem po „second door, ” daje dokładnie obecny negatyw.
+   - Żaden ślad nie leży wewnątrz bloku kodu.
+   - Commit 899da76 to wyłącznie +4 wiersze w paczce (plus raport), bez usunięć.
+2. **W2 jest rozstrzygnięte.** Nota 16a46ab (13:27:25) jawnie zatwierdza wiersz §6 jako odchylenie po fakcie, bez antydatowania. Powstała przed 899da76 (13:28:08).
+3. **Licznik rund jest jawny.** Rundy 1–5 są oznaczone w commitach, a nota 16a46ab zapisuje zakres r5 przed dispatchem („runda > 3, ECHO-240”). ID jest jedno.
+4. **Skrypty:** macierz `check` daje DIFF RAZEM = 0, `skan_zestawu` daje polecenie (błąd) 0.
+5. **Rejestr tematów** (w. 143): stan „w toku, runda 5” i poszerzona nazwa odpowiadają stanowi sprzed FC. Rozbieżność: kolumna werdyktu nie wymienia Eval r5 PASS (4178299), bo rejestr zaktualizowano w 16a46ab, przed oceną. Ustalenia z r1–r4 (kanon, §3.3 ↔ K-005, grep, brak wieku dziecka i sekretów) pozostają aktualne, a r5 nie zmienił treści.
+
+## Najsłabszy element
+Wiersz §6 (w. 925) wszedł bez noty i został zalegalizowany dopiero po fakcie; to odchylenie procesu, nie zakres zapisany z góry.
