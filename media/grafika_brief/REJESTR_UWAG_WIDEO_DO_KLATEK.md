@@ -290,7 +290,7 @@ Obrona pozostaje w rundzie 1 zadania GRAF-API-012/b. Numer v2 oznacza wersję ob
 | UJ8-20 v2, fe58e79 | f35f496f06107b2f16d2f33770e10ab241aab12114646e5be5e5997ff676f0f4 | WAIT procesowy, 2/5. Uzupełnić maskę głowy i SHA, prompt, negatyw, parametry i skalę. Zachować dokładny obraz. |
 | UJ8-21 v2, fe58e79 | 8a9169734df96ce0baca501868d67271df5268606b5baa22d81b1beb2d5fd88d | BLOCK, 2/5. Obrona: Marek na tylnym krześle przed kredensem i właściwa geometria ściany. Usta na START zaakceptowane. |
 | UJ8-23 v2, fe58e79 | d91d95f0057928b9f015a5d7e457713216311e63f92b06b95fc29fe41f757e3b | BLOCK, 2/5. Obrona: wzrok Marka skierowany na trzy kartki. Tabliczka lodówki to uwaga B-187. END i UJ8-24 nadal zależne. |
-| UJ9-15 v2, 39dd4dc | 67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e | CLEAR, 2/5. Potwierdzony odbiór niezależnej kontroli Wideo. Dopisać liczbowe pole skali do manifestu, zachować obraz. |
+| UJ9-15 v2, 39dd4dc | 67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e | CLEAR, 2/5. Potwierdzony odbiór niezależnej kontroli Wideo. Dyspozycja do pierwotnego Operatora 39dd4dc (druga sesja właściciela, Dot): dopisać w MANIFEST_UJ9-15.json skalę ×1,14833 w poziomie i ×1,14772 w pionie według raportu. SHA-256 po pełnym odczycie Git jest zgodny dla PNG HD i natywnego. Zachować oba PNG. Potwierdzić START tej czynności oraz commit i readback manifestu. |
 | UJ9-17 v2, 9cc295d | 188e1807dae7e2bc65342f239396ad2df513927257c3cad105b53bb5a56797f2 | BLOCK + WAIT, 2/5. Odtworzyć dolne linie powiek na bazie natywnej przyjętego UJ9-15, zgodnie z FIX §6. Potwierdzić 0 różnic poza maską i uzupełnić dowody K-52. |
 
 Eksporty HD UJ8-22, UJ8-26 i UJ8-30: niezależny FC potwierdził CLEAR dla każdego. Są to eksporty istniejących pozycji. Czwarty eksport UJ8-10 wysłano po tym FC do odrębnego odbioru pod istniejącym wpisem UJ8-10 START.
@@ -308,6 +308,11 @@ Do istniejącej sesji Claude Code odpowiedzialnej za GRAF-API. Prosimy o uruchom
 
 
 ### UJ8-10 START — eksport HD v2 (AutoBot)
+
+**Aktualizacja po niezależnym GRAF-API-014.** Wideo odebrało bajty opublikowane w Git i wydało **BLOCK**. Publikacja pełnego eksportu z lokalnym PASS pozostaje do wykonania. Weryfikacja zdalnego pliku `583dbeffd4e81f401c27d75a1413d28a3a8a47f5` wykazała 786 455 bajtów, SHA-256 `03f557408da835f69e2ae3dc371e3ff5f4c35fc64af54760e0360184d59b8423`, brak IEND i niepoprawną CRC. Poprzedni wpis przypisał mu oczekiwany SHA lokalnego pełnego PNG. Oryginalny Operator `/root/uj916` otrzymuje zwrot do Obrony publikacji: pełne 1 896 866 bajtów, SHA-256 `eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474`, poprawny dekodowany PNG. Sprawdzić zdalny SHA-256 i rozmiar po publikacji oraz przekazać dokładną wersję do kolejnych EVAL i FC Wideo. Zachować przyjęcie bazowej klatki. [Źródłowy FC GRAF-API-014](https://github.com/maciejsieracki/Zero/blob/664c1606ec38638160e7a051482dd6e563d5816f/media/grafika_api/2026-12-10_weryfikacja_UJ8-10_eksport/FC.md).
+
+**Historia wcześniejszego przekazania**
+
 - Opublikowany w `6d6888f0a56c1fc4d3c95e26bfdd0dfacad3b8b6`: `media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/`.
 - PNG SHA-256 `eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474`; blob Git `583dbeffd4e81f401c27d75a1413d28a3a8a47f5`. Readback potwierdził blob Git. Ewaluator PASS i Final Control PASS dla dokładnego eksportu.
 - Następny krok: niezależny odbiór Wideo eksportu. To nie zmienia statusu przyjęcia bazowej klatki ani sceny.
