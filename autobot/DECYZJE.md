@@ -1157,3 +1157,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 ### NOTA ORKIESTRATORA (2026-12-10) — PORZADKI-sc7-sc8-01 po raporcie Operatora r1 (6d58fe6)
 - Operator zgłosił poza zakresem: (a) KARTY_UJEC_P2 sek. 5 pkt 3 (ok. w. 540) nadal opisuje „wersję szerszą” M10 (dawne B2); (b) reguła dziedziczenia w macierzy liczy też status PRZYJĘTY (dziś bez skutku).
 - Decyzja techniczna orkiestratora: (a) należy do GOAL pozycji 1 (jedna baza kuchni) i do tego samego pliku z allowlisty, więc dołączam go do zakresu tematu jako pozycję 1b, zapisaną TERAZ, przed oceną Evaluatora. Wykona ją runda 2 albo poprawka po werdykcie r1. (b) zapisuję jako osobną pozycję kolejki porządkowej (bez skutku dziś), poza tym tematem.
+
+### NOTA ORKIESTRATORA (2026-12-10) — PORZADKI-sc7-sc8-01: Eval r1 PASS-WITH-NOTES (0a72264), zakres rundy 2 zapisany PRZED dispatchem
+- Evaluator przyjął pozycje 1, 1b, 2a, 2b, 3 i 4. Główna uwaga dotyczy dowodu wykonania, więc wg AutoBot wraca jak FAIL.
+- Uwaga: commit właściciela 5361a86 (2026-12-10 06:36, „route ready independent frames”) przepisał pkt 4 INSTRUKCJA_DLA_CZATU. Przy okazji zniknęła jedyna ścieżka/URL do POPRAWKI_PACZKA_01_sc7_sc8.md. Agent graficzny może przez to nie znaleźć paczki, a skan zestawu nie obejmuje paczki (23 pliki zamiast 36).
+- Odczyt orkiestratora: właściciel celowo zmienił kolejność pracy na niezależne ścieżki (5361a86, 4a22ccb, 1f0197d) i tej zmiany NIE cofam. Utrata URL wygląda na przypadkową, bo sam commit mówi „This changes scheduling only”.
+- Zakres r2 (pozycja 5): w pkt 4 instrukcji, przy (a) i (b), przywrócić pełny URL raw do paczki poprawek 01. Treść pkt 4 zostaje słowo w słowo, poza dopisanym linkiem i śladem „było → jest”. Następnie ponownie uruchomić skan zestawu, który ma objąć paczkę (≥36 plików, 0 błędów). INDEKS/ZIP przebudować skryptem tylko wtedy, gdy wymaga tego zmiana.
+- Przy okazji: zmiany właściciela z rana nie zostały wyłapane przez twardy bit, bo bit zginął przy kompresji (ECHO-241). Bit jest odtworzony.
