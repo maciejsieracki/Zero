@@ -30,20 +30,24 @@ FPS = 24
 BASE = 'https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks'
 G = '../grafika_wyniki/E01_sc7_sc8/'
 
-# ---------------------------------------------------------------- klatki (status wylacznie z STATUS i FC) ----------
-PRZYJETE = {
- ('UJ9-15', 'start'): (G + 'poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png',
-                       'STATUS sek. A (UJ9-15 START v2, przebieg 2/5) + FC GRAF-API-012 (2026-12-10_weryfikacja_zalegle_1434): CLEAR'),
-}
+# ---------------------------------------------------------------- klatki i bramka (WIDEO-SHA-KLATEK) ----------------
+# Odbior klatki wylacznie z STATUS sek. A i EVAL/FC sesji weryfikacyjnej (nie z MANIFEST dostawcy); lista odbiorow, SHA
+# i blokady karty (A0.2) w jednym miejscu: media/E01_wspolne/bramka_klatek.py.
+sys.path.insert(0, os.path.join(H, '..', 'E01_wspolne'))
+import bramka_klatek as BR  # noqa: E402
+PREF = 'UJ9'
+PRZYJETE = {k: (os.path.relpath(os.path.join(REPO, w['plik']), H), w['opis'])
+            for k, w in BR.ODBIORY.items() if k[0].startswith(PREF + '-')}
 
 
 def klatka(uid, rola):
-    k = PRZYJETE.get((uid, rola))
-    if k:
-        return {'status': 'PRZYJĘTA', 'plik': k[0], 'zrodlo_statusu': k[1]}
+    ok, w = BR.odbior(uid, rola)
+    if ok:
+        return {'status': 'PRZYJĘTA', 'plik': os.path.relpath(os.path.join(REPO, w['plik']), H), 'zrodlo_statusu': w['opis'],
+                'sha_odbioru': w['sha'], 'zrodlo_sha': w['zrodlo']}
     return {'status': 'OCZEKUJE', 'plik': None,
             'placeholder': f"E01_SC08_{uid.replace('/', '-')}_{rola}_<wersja po przyjęciu>.png",
-            'zrodlo_statusu': 'STATUS_WERYFIKACJI_2026-12-10.md: brak w sek. A (nieprzyjęta); uzupełnić po FC'}
+            'zrodlo_statusu': 'STATUS_WERYFIKACJI_2026-12-10.md / FC: ' + w}
 
 
 # ---------------------------------------------------------------- stale fragmenty promptu (karta sek. 1-2, A0.1, A0.5)
@@ -339,21 +343,26 @@ def buduj(os_):
             'tryb_klatek': 'pierwsza + ostatnia' if c['koniec'] else 'pierwsza',
             'START': st, 'KONIEC': ko if ko else {'status': 'nie dotyczy', 'plik': None},
             'first_frame': st['plik'], 'last_frame': ko['plik'] if ko else None,
-            'gotowy_do_generacji': bool(st['plik']) and (not ko or bool(ko['plik'])),
             'prompt_en': {'ANIME': prompt(c)},
         })
+        pw = BR.bramka(klipy[-1], KARTA, PREF)
+        klipy[-1]['bramka_powody'] = pw
+        klipy[-1]['gotowy_do_generacji'] = not pw
     return klipy
 
 
 def generuj(spec, ids, limit, audio218):
     """PLATNE. Wywolywane wylacznie z flaga --generuj. Klucz: proxy (Bearer proxy-injected)."""
-    import base64, time, urllib.request
     wyb = [k for k in spec['clips'] if k['id'] in ids]
     if len(wyb) != len(ids):
         sys.exit(f'nieznane ID: {sorted(set(ids) - {k["id"] for k in wyb})}')
-    for k in wyb:
-        if not k['gotowy_do_generacji']:
-            sys.exit(f'{k["id"]}: klatki nie sa PRZYJETE (START {k["START"]["status"]}, KONIEC {k["KONIEC"]["status"]}) - odmowa')
+    odm = [p for k in wyb for p in BR.bramka(k, KARTA, PREF)]   # liczone od nowa (STATUS, EVAL/FC, SHA pliku, karta)
+    if odm:
+        print('ODMOWA bramki (przed jakimkolwiek zadaniem)' + (' [takze z --audio-echo218]' if audio218 else '') + ':')
+        for p in odm:
+            print(' -', p)
+        sys.exit(2)
+    import base64, time, urllib.request   # moduly sieciowe dopiero po bramce
     koszt = sum(k['duration_s'] for k in wyb) * USD_S
     if koszt > limit + 1e-9:
         sys.exit(f'koszt {koszt:.2f} USD > limit {limit:.2f} USD - odmowa')
@@ -375,6 +384,7 @@ def generuj(spec, ids, limit, audio218):
         body = {'model': k['model'], 'content': content, 'resolution': k['resolution'], 'ratio': k['ratio'],
                 'duration': k['duration_s'], 'generate_audio': bool(audio218 and k['kwestie']),
                 'watermark': False}
+        print(k['id'], 'BRAMKA OK -> zadanie POST', BASE, flush=True)
         req = urllib.request.Request(BASE, data=json.dumps(body).encode(), headers=hdr, method='POST')
         tid = json.load(urllib.request.urlopen(req, timeout=120))['id']
         print(k['id'], 'zadanie', tid, flush=True)
@@ -411,7 +421,7 @@ def main():
     json.dump(spec, open(os.path.join(H, OUT), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     przyj = sum(1 for k in klipy if k['gotowy_do_generacji'])
     print(f'{len(klipy)} klipow, generowanie {gen} s, montaz {s_os:.4f} s (os {os_["dlugosc_s"]} s), '
-          f'koszt {gen * USD_S:.2f} USD; gotowe do generacji (klatki PRZYJETA): {przyj}')
+          f'koszt {gen * USD_S:.2f} USD; gotowe do generacji (bramka: odbior + SHA + karta): {przyj}')
     if '--generuj' in a:
         i = a.index('--generuj')
         ids = []

@@ -21,8 +21,13 @@ bash media/E01_sc7/montaz/zloz_sc7.sh                 # montaż (wymaga 29 klip�
 ## Generowanie (PŁATNE — tylko na wyraźne polecenie właściciela z kwotą)
 
 `python3 -I media/E01_sc7/zbuduj_spec_sc7.py --generuj UJ8-22 [ID …] --limit-usd KWOTA`
-Bez flagi `--generuj` skrypt nie importuje modułów sieciowych i nie wysyła żądań. Z flagą odmawia, gdy klatka START
-(lub KONIEC w trybie klatek) nie ma statusu PRZYJĘTA albo gdy koszt przekracza `--limit-usd`. Klucz: nagłówek
+Bez flagi `--generuj` skrypt nie importuje modułów sieciowych i nie wysyła żądań. Z flagą najpierw liczy od nowa
+bramkę (`media/E01_wspolne/bramka_klatek.py`) i kończy się kodem 2 z podanym powodem, zanim zaimportuje moduły
+sieciowe, gdy: (a) klatka START (lub KONIEC w trybie klatek) nie ma odbioru w STATUS sek. A i w EVAL/FC sesji
+weryfikacyjnej (MANIFEST dostawcy się nie liczy); (b) SHA-256 pliku różni się od SHA zapisanego w odbiorze;
+(c) ujęcie ma blokadę w karcie (czytaną z sekcji A0.2 pliku karty, z numerem wiersza) — także z `--audio-echo218`.
+Odmawia też, gdy koszt przekracza `--limit-usd`. Pole `gotowy_do_generacji` w specu = brak powodów
+(`bramka_powody`). Klucz: nagłówek
 `Authorization: Bearer proxy-injected` (wstawia go proxy; klucza nie ma w żadnym pliku). Przełącznik
 `--audio-echo218` (test dźwięku z generatora, ECHO-218) domyślnie wyłączony — tylko po osobnej zgodzie właściciela.
 
@@ -41,7 +46,8 @@ Sceny 7 i 8 razem: 270 s × 0,0675 = **18,23 USD** (z zapasem 20–30 %: 21,87�
 
 ## Stan klatek (2026-12-10, wg STATUS i FC)
 
-PRZYJĘTA (START): UJ8-22, UJ8-25 v2, UJ8-26, UJ8-30. UJ8-10: OCZEKUJE (eksport v2 bez odbioru w STATUS, SHA pliku ≠
-manifest; EVAL r1 F1). UJ8-25…27 generować dopiero po decyzji właściciela (karta P2 A0.2, w. 41). Reszta: OCZEKUJE z placeholderem
-`E01_SC07_<ID>_<start|koniec>_<wersja po przyjęciu>.png`. Po przyjęciu klatki: dopisać ją w `PRZYJETE` w
-`zbuduj_spec_sc7.py` (ścieżka + źródło statusu) i zbudować spec ponownie. Klatek z FAIL nie wpisywać.
+Odbiór (STATUS + EVAL/FC, SHA zgodne), START: UJ8-22, UJ8-25 v2, UJ8-26, UJ8-30. Gotowe do generacji: UJ8-22, UJ8-30.
+Zablokowane w karcie: UJ8-25…27 (decyzja właściciela, KARTY_UJEC_P2.md w. 41), UJ8-09 (Q25, w. 39). UJ8-10: bez odbioru
+(eksport v2 BLOCK w STATUS — plik ucięty). Reszta: OCZEKUJE z placeholderem
+`E01_SC07_<ID>_<start|koniec>_<wersja po przyjęciu>.png`. Po przyjęciu klatki: dopisać ją w `ODBIORY` w
+`media/E01_wspolne/bramka_klatek.py` (ścieżka, SHA jak w EVAL/FC, plik źródłowy) i zbudować spec ponownie. Klatek z FAIL nie wpisywać.

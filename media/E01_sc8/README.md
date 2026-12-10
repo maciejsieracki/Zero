@@ -25,8 +25,13 @@ w skrypcie.
 ## Generowanie (PŁATNE — tylko na wyraźne polecenie właściciela z kwotą)
 
 `python3 -I media/E01_sc8/zbuduj_spec_sc8.py --generuj UJ9-15 [ID …] --limit-usd KWOTA`
-Bez flagi `--generuj` skrypt nie importuje modułów sieciowych i nie wysyła żądań. Z flagą odmawia, gdy klatka START
-(lub KONIEC w trybie klatek) nie ma statusu PRZYJĘTA albo gdy koszt przekracza `--limit-usd`. Klucz: nagłówek
+Bez flagi `--generuj` skrypt nie importuje modułów sieciowych i nie wysyła żądań. Z flagą najpierw liczy od nowa
+bramkę (`media/E01_wspolne/bramka_klatek.py`) i kończy się kodem 2 z podanym powodem, zanim zaimportuje moduły
+sieciowe, gdy: (a) klatka START (lub KONIEC w trybie klatek) nie ma odbioru w STATUS sek. A i w EVAL/FC sesji
+weryfikacyjnej (MANIFEST dostawcy się nie liczy); (b) SHA-256 pliku różni się od SHA zapisanego w odbiorze;
+(c) ujęcie ma blokadę w karcie (czytaną z sekcji A0.2 pliku karty, z numerem wiersza) — także z `--audio-echo218`.
+Odmawia też, gdy koszt przekracza `--limit-usd`. Pole `gotowy_do_generacji` w specu = brak powodów
+(`bramka_powody`). Klucz: nagłówek
 `Authorization: Bearer proxy-injected` (wstawia go proxy). Przełącznik `--audio-echo218` domyślnie wyłączony.
 
 ## Koszt generacji (do zgody właściciela)
@@ -43,5 +48,6 @@ Sceny 7 i 8 razem: 270 s × 0,0675 = **18,23 USD** (z zapasem 20–30 %: 21,87�
 ## Stan klatek (2026-12-10, wg STATUS i FC)
 
 PRZYJĘTA (START): UJ9-15 v2. Reszta: OCZEKUJE z placeholderem `E01_SC08_<ID>_<start|koniec>_<wersja po przyjęciu>.png`
-(UJ9-03 START ma FAIL — nie wpisywać). KONIEC UJ9-14 = pierwsza klatka UJ9-03 (karta). Po przyjęciu klatki: dopisać ją
-w `PRZYJETE` w `zbuduj_spec_sc8.py` i zbudować spec ponownie.
+(UJ9-03 START ma FAIL — nie wpisywać). KONIEC UJ9-14 = pierwsza klatka UJ9-03 (karta). Karta sceny 6 nie ma blokad ujęć
+(A0.2 dotyczy tylko obrazów). Po przyjęciu klatki: dopisać ją w `ODBIORY` w `media/E01_wspolne/bramka_klatek.py`
+(ścieżka, SHA jak w EVAL/FC, plik źródłowy) i zbudować spec ponownie.
