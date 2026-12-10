@@ -1,10 +1,10 @@
-# Brief grafiki E01 — sceny 9 (z wstawką T−7) i 10: klatki START/KONIEC pod zdjęcia przez API (runda 2)
+# Brief grafiki E01 — sceny 9 (z wstawką T−7) i 10: klatki START/KONIEC pod zdjęcia przez API (runda 3 fali 0, stan po rundzie 3)
 
 Pakiet przygotowawczy dla generacji obrazów przez API (ECHO-237, ECHO-254, ECHO-257). Ten plik niczego nie generuje i nic nie kosztuje; szacunek kosztu jest w sek. 7. Wyzwalacz: ECHO-271 (właściciel, 2026-12-10: po scenach 7–8 przygotować scenariusz sc. 9–10 pod zdjęcia). Wzór formatu: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md` i `media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md`; lista klatek ze stanem: `docs/produkcja/grafika/INWENTARZ_sc9_sc10.md`.
 
 - **Sceny (numery w filmie):** scena 9 = dawna scena 8 (Vera w Oslo, ujęcia `UJ13-01…12`, karta `docs/produkcja/wideo/KARTY_UJEC_scena8.md`); wstawka T−7 (bez numeru, po scenie 9; `UJ10-01…07`, karta `docs/produkcja/wideo/KARTY_UJEC_wstawka_T7.md`); scena 10 = dawny blok P3 (`UJ11-01…44`, karta `docs/produkcja/wideo/KARTY_UJEC_P3.md`, nadrzędna A0.6) — wg `docs/produkcja/NUMERACJA_SCEN_E01.md`.
 - **Liczby:** 64 ujęcia (12 + 7 + 45) = 64 klatki START; 3 klatki KONIEC (UJ13-10, UJ11-08b, UJ11-35); razem **67 klatek** i **13 obrazów bazowych** (B1, B2, FA, BT1–BT3, K1–K3, BV1–BV4). Suma zgadza się z kartami (inwentarz, nagłówek).
-- **Status w jednym zdaniu (runda 1 fali 0, po ECHO-272…274):** powody wstrzymań z pytań (Q47–Q69 = A, ECHO-274) i z nieprzyjętych referencji (ECHO-273) zniknęły: 44 klatki i 7 baz GOTOWYCH; WSTRZYMANE zostają FA, BV1–BV4 i 22 klatki od nich zależne (20 gabinetu, UJ13-07, UJ13-09) do akceptacji obrazów przez właściciela. Fala 0 wykonana (0,187 USD): K3 i UJ11-25 = KANDYDAT, K1 i K2 w v1 odrzucone (szczegóły: `media/grafika_seedream/E01_sc9_sc10/OCENA_FALA0_r1.md`).
+- **Status w jednym zdaniu (po rundzie 3 fali 0, ostatniej):** powody wstrzymań z pytań (Q47–Q69 = A, ECHO-274) i z nieprzyjętych referencji (ECHO-273) zniknęły: 44 klatki i 7 baz GOTOWYCH; WSTRZYMANE zostają FA, BV1–BV4 i 22 klatki od nich zależne (20 gabinetu, UJ13-07, UJ13-09) do akceptacji obrazów przez właściciela. Fala 0 wykonana w 3 rundach (0,391 USD z 0,60): K1 v2 i K3 v2 = KANDYDAT, UJ11-25 v1 = KANDYDAT, K2 odrzucony w v1, v2 i v3 (BLOCK, limit rund wyczerpany; opcje do właściciela: Flash na UJ8-30 z usunięciem postaci i krzesełka albo pominięcie K2 i UJ11-08a z UJ8-30). Oceny: `media/grafika_seedream/E01_sc9_sc10/OCENA_FALA0_r1.md`, `_r2.md`, `_r3.md`.
 - **Stare briefy** `BRIEF_GRAFIKI_E01_sc9_T7.md` i `BRIEF_GRAFIKI_E01_sc10_P3.md` zawierają pełne prompty dla zewnętrznego czatu. Ten brief nie powtarza promptów: opisuje kadr, wejścia, tryb narzędzia i zależności, a treść promptu bierze się z karty (sek. 4) i z odpowiedniego bloku starego briefu (kolumna „prompt źródłowy”). Tam, gdzie się różnią, nadrzędny jest ten brief co do statusu, modelu i wejść.
 
 ## 1. Zasady, które obowiązują w każdej klatce
@@ -135,8 +135,8 @@ Wszystkie w Seedream 5.5 (ECHO-257). Kolejność w ramach kroku: FA, K1 → K2, 
 | Tryb | Seedream 5.5 |
 | Zależy od | — |
 | Pytania | — |
-| Stan | GOTOWA (fala 0: v1 odrzucona, potrzebny nowy wariant) |
-| Plik wyniku | `E01_SC10_BAZA_kuchnia_wieczor_KA.png` |
+| Stan | KANDYDAT (v2, fala 0 runda 2; v1 odrzucona; przyjęcie: Evaluator i FC; uwagi rekwizytów: kubek ze sztućcami, widelec zamiast łyżki, brak chochli, ścierki i pokrywki; nie poprawiać bazy, wymagania w promptach UJ11-08b i UJ11-09) |
+| Plik wyniku | `E01_SC10_BAZA_kuchnia_wieczor_KA_v2.png` |
 | Prompt źródłowy | `BRIEF_GRAFIKI_E01_sc10_P3.md` blok K1 |
 
 #### Baza K2 — sc. 10: kuchnia wieczorem, kamera KC od stołu na kuchenkę
@@ -147,8 +147,8 @@ Wszystkie w Seedream 5.5 (ECHO-257). Kolejność w ramach kroku: FA, K1 → K2, 
 | Tryb | Seedream 5.5 |
 | Zależy od | K1 |
 | Pytania | — |
-| Stan | GOTOWA (fala 0: v1 odrzucona, potrzebny nowy wariant) |
-| Plik wyniku | `E01_SC10_BAZA_kuchnia_wieczor_KC.png` |
+| Stan | ODRZUCONA, BLOCK (v1, v2, v3 odrzucone; v3: jedyna referencja UJ8-30, ale kadr nadal szeroki z widocznym stołem, oknem i kredensem, nie średni plan KC; limit 3 rund wyczerpany, bez ponawiania) |
+| Plik wyniku | brak (próby: `E01_SC10_BAZA_kuchnia_wieczor_KC_v3.png`, odrzucona) |
 | Prompt źródłowy | tamże blok K2 |
 
 #### Baza K3 — sc. 10: kuchnia nocą, kamera KA, przygaszona lampa, czarne okno ze światłami miasta
@@ -159,8 +159,8 @@ Wszystkie w Seedream 5.5 (ECHO-257). Kolejność w ramach kroku: FA, K1 → K2, 
 | Tryb | Seedream 5.5 |
 | Zależy od | K1 |
 | Pytania | — |
-| Stan | KANDYDAT (v1, fala 0; przyjęcie: Evaluator i FC) |
-| Plik wyniku | `E01_SC10_BAZA_kuchnia_noc_KA.png` |
+| Stan | KANDYDAT (v2, fala 0 runda 2; v1 odrzucona; wejście K1 v2; przyjęcie warunkowe od przyjęcia K1 v2: Evaluator i FC) |
+| Plik wyniku | `E01_SC10_BAZA_kuchnia_noc_KA_v2.png` |
 | Prompt źródłowy | tamże blok K3 |
 
 #### Baza BV1 — sc. 10: gabinet Very „przed” (3 ramki, półka z książkami, pudło A na biurku, pudło B i walizka), tylna ściana gładka, bez okna
@@ -641,7 +641,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q47, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | w klipie dwie osoby; Vera siedzi na tylnym krześle |
 | Plik wyniku | `E01_SC10_UJ11-05_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 432; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 5 |
@@ -658,7 +658,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q47, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | dokładnie dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-06_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 447; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 6 |
@@ -675,7 +675,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q47, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-07_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 460; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 7 |
@@ -692,7 +692,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K2 |
 | Pytania o wygląd | — (Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K2/K1 (K2 odrzucony w v1–v3, BLOCK; K1 v2 kandydat; opcje: Flash na UJ8-30 albo UJ11-08a z UJ8-30) |
 | Uwagi | kuchenka elektryczna, bez płomienia |
 | Plik wyniku | `E01_SC10_UJ11-08a_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 470; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 8 |
@@ -709,7 +709,8 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q47, Q64, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
+| Wymaganie do promptu | WYMAGANIE REKWIZYTU (runda 3): na blacie przy kuchence leży jedna złożona ścierka; K1 v2 jej nie ma, baza nie jest poprawiana, ścierka ma wejść do promptu klatki. |
 | Uwagi | tryb klatek; dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-08b_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 482; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 9 |
@@ -726,7 +727,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: UJ11-08b START |
 | Pytania o wygląd | — (Q47, Q64, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | krzesło odsunięte ręką |
 | Plik wyniku | `E01_SC10_UJ11-08b_koniec.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 482; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 9 |
@@ -743,7 +744,8 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
+| Wymaganie do promptu | WYMAGANIE REKWIZYTU (runda 3): w garnku na kuchence stoi jedna chochla; K1 v2 jej nie ma, baza nie jest poprawiana, chochla ma wejść do promptu klatki. |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-09_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 497; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 10 |
@@ -760,7 +762,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q47, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-10_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 506; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 11 |
@@ -777,7 +779,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q64, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | Very w kadrze nie ma |
 | Plik wyniku | `E01_SC10_UJ11-11_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 517; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 12 |
@@ -794,7 +796,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q47, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-12_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 530; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 13 |
@@ -811,7 +813,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-13_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 539; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 14 |
@@ -828,7 +830,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q47, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-14_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 546; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 15 |
@@ -845,7 +847,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | — (Q47, Q64, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | dokładnie dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-15_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 553; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 16 |
@@ -862,7 +864,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | — (Q47, Q58, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | dokładnie dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-16_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 562; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 17 |
@@ -879,7 +881,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | — (Q47, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-17_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 572; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 18 |
@@ -896,7 +898,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | — (Q58 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | Very w kadrze nie ma |
 | Plik wyniku | `E01_SC10_UJ11-18_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 580; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 19 |
@@ -913,7 +915,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | — (Q47, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-19_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 592; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 20 |
@@ -930,7 +932,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | — (Q58 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | sam w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-20_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 600; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 21 |
@@ -947,7 +949,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | — (Q58 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | sam w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-21_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 607; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 22 |
@@ -964,7 +966,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | — (Q47, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-22_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 618; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 23 |
@@ -981,7 +983,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | — (Q47, Q49 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | jeden plan przez cały klip |
 | Plik wyniku | `E01_SC10_UJ11-23_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 623; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 24 |
@@ -998,7 +1000,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | — (Q58 = A, ECHO-274) |
-| Stan | GOTOWA (zależy od K1: v1 odrzucona) |
+| Stan | CZEKA NA K1 (K1 v2 kandydat, bez przyjęcia; v1 odrzucona) |
 | Uwagi | start = koniec UJ11-21 |
 | Plik wyniku | `E01_SC10_UJ11-24_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 638; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 25 |
@@ -1410,6 +1412,8 @@ Stawki wg ECHO-257: Flash 0,018 USD za obraz (referencje wejściowe bez opłaty)
 | Fala 0 r2 (K1–K3 + UJ11-25) | 3 + 1 | 0.19 USD | ok. 0.56 USD |
 
 Liczby klatek i baz się nie zmieniły (13 + 67), więc koszt całości jest ten sam; r2 zmienia tylko to, ile z niego można wydać od razu (fala 0: 0,19 USD nominalnie, wzór: K1 2 referencje, K2 i K3 po 3, po 0,035 + 0,008 za referencję, plus jedna klatka Flash 0,018). Odbiór referencji nic nie kosztuje (pliki istnieją).
+
+**Runda 3 (ostatnia):** K2 v3 (Seedream 5.5, jedyna referencja UJ8-30), 0,043 USD, ODRZUCONY; razem fala 0 0,391 USD, rejestr 1,403 USD z 7. Oceny: `OCENA_FALA0_r3.md`.
 
 **Wykonanie fali 0 (runda 1):** faktycznie 0,187 USD (K1 0,051; K2 0,059; K3 0,059; UJ11-25 0,018), zgodnie z planem 0,19 USD; rejestr po fali 1,199 USD z 7 USD. Powtórka K1 i K2 (nowy wariant) to ok. 0,11 USD i wymaga zgody, bo zlecenie dopuszczało jeden wariant.
 

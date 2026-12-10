@@ -296,6 +296,19 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BAZA_kuchnia_noc_KA_v2.png",
    "wejscia": 3,
    "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "K2_v3",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA0",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "08d8430acbb4ac00fbe7f2eb287b5c4752e619cc5d9b305fdf07a3616ea6c2af",
+   "czas": "2026-12-10 22:42:44",
+   "usd": 0.043,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BAZA_kuchnia_wieczor_KC_v3.png",
+   "wejscia": 1,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
   }
  ]
 }
