@@ -1687,3 +1687,13 @@ Decyzje techniczne (ECHO-245):
 - 6 z 6 obrazów to FAIL, potwierdzone na pikselach. Koszt 0,271 USD, łącznie ze wszystkimi dotychczasowymi wydatkami w limicie 7 USD.
 - Wniosek techniczny orkiestratora: tryb „wadliwy obraz jako obraz 1 + lista poprawek” nie zmienia pozy, kamery ani układu mebli (udało się 1 z 8 takich poleceń), a lokalne poprawki rekwizytów częściowo wychodzą (6 z 10). Pełnego przebiegu 28 zleceń tą metodą NIE uruchamiam. Flasha nie używamy do edycji klatek z postaciami.
 - Dalsza metoda wymaga decyzji właściciela (Q97, koszt).
+
+### ECHO-258 (2026-12-10): Q97 = A
+- **Właściciel (dosłownie):** „A, działaj”.
+- **Treść A:** Seedream 5.5 rysuje klatki od nowa z opisu klatki i przyjętych referencji, BEZ wadliwego obrazu GPT jako obrazu 1. Drobne poprawki zostają na istniejących obrazach. Najpierw pilot na 3 klatkach, limit 0,30 USD (w ramach ECHO-254, 7 USD). Ocena AutoBot: osobny Evaluator na obraz, potem FC, potem właściciel.
+- **Decyzje techniczne orkiestratora:**
+  1. Źródłem FIX i klasyfikacji jest sekcja G w `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md` (8c1e0b8) wraz z akapitem „Wartości ostateczne po r4/r5”. Sekcja F służy tylko jako ślad.
+  2. Pilot obejmuje UJ8-02 i UJ8-16 (obie „od nowa” w G, dla porównania z pilotem 712f243) oraz jedną klatkę sc. 8 z listy „od nowa”. Wymagania wobec trzeciej klatki: komplet przyjętych referencji, bez Marty i bez DU. Wybiera ją Operator i zapisuje uzasadnienie. UJ9-01 nie wchodzi, bo w G jest „drobna”, a wstrzymuje ją DU-3.
+  3. Model to wyłącznie 5.5. Flash nie bierze udziału (FC 712f243).
+  4. DU-3: drobne edycje maską zostają wstrzymane zgodnie z bezpiecznym zachowaniem domyślnym G. Wrócę do nich po pilocie.
+- **Nowy temat:** KLATKI-sc7-sc8-SEEDREAM-G (przebudowa generatora na G, tryb „od nowa”, pilot).
