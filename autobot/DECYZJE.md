@@ -1600,3 +1600,10 @@ N4 zostaje bez zmian.
   3. Zgoda z ECHO-254 na wydatki Seedream (7 USD) nie jest używana przez orkiestratora. Zero płatnych wywołań.
   4. Orkiestrator zajmuje się wyszukaniem modelu: ZERO-RESEARCH-010, w tym W8 (alternatywa API), oraz przekazaniem do czatu „lokalny model”.
 - **Lekcja:** przy poleceniu z dwiema częściami („szukaj X … a na razie zrób Y”) potwierdzić krótko, czy Y jest moim zadaniem, zanim uruchomię wykonawcę.
+
+## ECHO-256 (2026-12-10): ECHO-255 cofnięte, wraca ECHO-253/254
+- **Właściciel (dosłownie):** „Ale chyba jest okej, źle popatrzyłem.”
+- **ODCZYT ORKIESTRATORA** (do sprostowania jednym zdaniem, jeśli intencja była inna):
+  1. ECHO-255 jest cofnięte. Wraca ECHO-253 i ECHO-254: orkiestrator poprawia klatki sc7–sc8 przez Seedream z limitem 7 USD, z pełną weryfikacją AutoBot przez subagentów.
+  2. Rozpoznanie modeli (RESEARCH-010 z W8) i czat „lokalny model” działają bez zmian.
+  3. KLATKI-sc7-sc8-SEEDREAM-PRZYG wraca do toku. Szkic 1bf08cd jest wytworem rundy 1, nagłówek „SZKIC, przerwany” zdejmie Operator. Generacja ruszy dopiero po sekcji F w STATUS i jej FC (GRAF-API-016).
