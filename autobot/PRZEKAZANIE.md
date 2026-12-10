@@ -42,3 +42,10 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 ## Liczniki
 
 Następne Q = Q95. Następne ECHO = ECHO-243.
+
+## Sesja graficzna (ECHO-242)
+
+- Sesja „ZERO — grafiki (API GPT)”, id session_01Eq7NKG7t26qq4pskQ9t77W, gałąź claude/grafika-api. Karta: autobot/SESJA_GRAFICZNA.md.
+- Klucz OpenAI jest już w środowisku. Płatne generowanie dopiero po podaniu kosztu właścicielowi i jego zgodzie.
+- Zadanie startowe (bez płatnych operacji): test API, lista modeli, cennik ze źródłem. Raport w media/grafika_api/2026-12-10_start/RAPORT.md na tej gałęzi.
+- Twardy bit sprawdza też gałąź claude/grafika-api (`git fetch origin claude/grafika-api`).
