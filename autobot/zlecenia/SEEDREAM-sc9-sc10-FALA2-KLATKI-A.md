@@ -7,3 +7,9 @@
 - **Kryterium (binarne):** lista klatek wygenerowanych z kosztem, SHA-256, ścieżką, ocena wstępna po obejrzeniu każdego obrazu (Read); INWENTARZ zaktualizowany; koszt ≤ 1,20 USD; macierz_zaleznosci check DIFF RAZEM = 0; skan_zestawu błąd 0.
 - **Procedura naprawcza:** klatka z oczywistym błędem → zaznacz „odrzucona” i nie powtarzaj w tej rundzie; następne rundy tylko po EVAL.
 - **Dalej:** po raporcie osobny Evaluator na każdy obraz (≤ 250 słów), potem Final Control na partię.
+
+## Runda 2 z 3 (orkiestrator, po 14 EVAL: 9 PASS-WITH-NOTES, 5 FAIL; plus 6 odrzuconych wstępnie przez Operatora)
+- **Licznik:** runda 2 z 3 dla klatek, które nie przeszły; rundy 3 nie wolno bez noty do właściciela (ECHO-240). Klatki z PASS-WITH-NOTES nie wracają; idą do Final Control.
+- **Do poprawy (11):** UJ13-02 (EVAL r1), UJ10-04, UJ11-05, UJ11-06, UJ11-09 oraz odrzucone przez Operatora: UJ10-05, UJ10-06, UJ11-03, UJ11-04, UJ11-07, UJ11-10. Poprawki promptów według sekcji „Poprawka promptu” w EVAL_FALA2A_<ID>_r1.md dla pięciu, a dla sześciu według OCENA_FALA2_KLATKI_A_r1.md. Potem UJ10-07 START, jeśli UJ10-06 przejdzie.
+- **Zgoda na koszt (ECHO-254/271):** limit rundy 0,90 USD (wydane 2,853 USD z 7). Jedna próba na klatkę, kolejność jak wyżej; po wyczerpaniu limitu STOP.
+- **Reguły:** jak w rundzie 1 (dry-run, ≤ 650 słów liczone PRZED wywołaniem, negatyw nie skracany, obejrzeć obraz, ocena „kandydat/odrzucony” z uzasadnieniem, nie nadpisywać plików v1, wpis do rejestru wydatków i logu). Nie commituj cudzych plików.
