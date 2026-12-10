@@ -1567,3 +1567,11 @@ N4 zostaje bez zmian.
   5. Sposób wykonania, czyli stały zaakceptowany pokój jako tło i dokładanie postaci, jest techniczny. Wybieram go sam (ECHO-245), na próbie.
 - **Koszt:** zgody na kwotę jeszcze nie ma. Po ocenie ostatniej paczki podaję właścicielowi liczbę brakujących klatek i kwotę (ok. 0,04 USD za obraz plus poprawki). Bez tej zgody zero płatnych wywołań.
 - **Skutek:** do czasu ostatniej paczki nie zlecam nowych poprawek dla czatu GPT (paczka 01 §3.x). Temat PORZADKI-sc7-sc8-06 traci sens dla wykonawcy GPT i czeka.
+
+## ECHO-253 (2026-12-10): poprawki wadliwych klatek przez Seedream, z wadliwym obrazem jako referencją
+- **Polecenie właściciela (dosłownie):** „To już te zdjęcia z wadami dajesz koreferencyjne być może dla C-Dream i powiesz co ma poprawić. Może będzie tak szybciej. Wszystkie w ogóle zdjęcia, które otrzymałeś, jeżeli wiesz co masz poprawić, sprawdź co ma być poprawione i dajmy to C-Dreamowi, może łatwiej i szybciej to zrobi.” Sprostowanie właściciela: „See Dream”, czyli Seedream.
+- **ODCZYT ORKIESTRATORA** (do sprostowania jednym zdaniem, jeśli intencja była inna):
+  1. Każda klatka, która ma obraz na Git i nie jest PRZYJĘTA (FAIL, WAIT, odrzucona w FC P01), idzie do Seedream 5.5 jako referencja. Razem z nią idą zaakceptowane referencje pokoju i postaci oraz lista poprawek z FIX sesji weryfikacyjnej.
+  2. Ocena wyników zostaje bez zmian: robi ją sesja weryfikacyjna (STATUS/FC).
+  3. To zmienia kolejność względem ECHO-252: nie czekamy na końcowy inwentarz, tylko poprawiamy już teraz to, co ma znany FIX.
+- **Koszt:** płatne. Przygotowanie zleceń jest bez kosztów. Generowanie zaczyna się dopiero po zgodzie właściciela na kwotę (Q96).
