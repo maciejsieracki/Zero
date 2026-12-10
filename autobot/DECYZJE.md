@@ -1176,3 +1176,4 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Ustalenie: orkiestrator zakłada sesję zależną (to samo repo i środowisko). Karta stała w autobot/SESJA_GRAFICZNA.md. Klucz OpenAI jest już zapisany w środowisku (sekret sieciowy dla api.openai.com), więc nie trzeba go pobierać ponownie.
 - ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem): ta decyzja nie oznacza zgody na płatne generowanie. Przed pierwszym płatnym obrazem podaję właścicielowi koszt i czekam na zgodę (ECHO-237). Sesja graficzna jest kanałem wykonawczym, a wyniki przechodzą przez Evaluator i FC.
 - Następne ECHO = ECHO-243.
+- Uzupełnienie ECHO-242 (właściciel: „Musisz otworzyć gałąź.”): sesja graficzna pracuje na własnej gałęzi `claude/grafika-api`, odgałęzionej od claude/friendly-franklin-mn4e88. Przyjęte wyniki scala orkiestrator.
