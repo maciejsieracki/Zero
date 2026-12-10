@@ -364,3 +364,11 @@ Drobne (bez korekty wiersza): lista „Referencje (z odbiorem)” jest w `media/
 - **UJ8-03:** „Czego nie ruszać” = Vera (twarz, strój, poza), światło, styl; geometria K1 jest przebudowywana. Schemat tablicy opisać słowami (brak przyjętej klatki z tablicą, K-47). Wiersz nadal wstrzymany (1ae0e85).
 - **UJ8-04:** „dwa okna po ≈600–700 px” to CEL; stan dziś: prawe okno ≈530–550 px, lewe ≈700 px (nat.).
 - **UJ8-11 i UJ8-04:** R5 UJ8-11, P01 UJ8-11, P01 UJ8-12, P01 UJ8-04 są dopuszczone przez POPR01 §3.3(f)/§3.2(f) tylko jako przewodnik (nigdy baza, nigdy usta), v2 UJ8-04 zabronione. Powód „L4” w wierszach nie obowiązuje. Włączone do DU-4 (właściciel: orkiestrator); do decyzji nie dołączać.
+
+
+## Zamknięcie sesji graficznej 2026-12-10 (na polecenie właściciela)
+- **Bilans 54 klatek:** PRZYJĘTA 6 (UJ8-25 v2, UJ9-15 v2, UJ8-22, UJ8-26, UJ8-30, UJ8-10), FAIL 20, WAIT procesowy 2 (UJ8-14, UJ8-20), WSTRZYMANA 3 (UJ8-19, UJ8-24 KONIEC, UJ8-29), FAIL P01 bez nowej wersji 9, BRAK OBRAZU 14.
+- **Wszystko z Gita ma werdykt.** Nie ma obrazu bez zlecenia i werdyktu. Niezweryfikowane: UJ9-17 R4 (plików nie ma w repo) i UJ9-16 START v2 (nie ma na Gicie).
+- **Obowiązująca lista poprawek:** sekcja G wyżej (GRAF-API-016, CLEAR po r5).
+- **Co wznowić:** gdy pojawią się UJ9-17 R4, UJ9-16 START v2, ostatnia paczka GPT lub wyniki Seedream (ECHO-258), zlecić EVAL → FC wg SZABLON_ZLECENIA_SUBAGENTA.md i dopisać do STATUS i INWENTARZA.
+- Heartbeat 15 min wyłączony.
