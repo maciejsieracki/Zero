@@ -1,10 +1,10 @@
 """Bramka platnej generacji wideo sc. 7-8 (temat WIDEO-SHA-KLATEK; warunek FC d044ab4, ECHO-245).
 
 Klip przechodzi do zadania platnego tylko, gdy:
-  (1) kazda klatka wejsciowa (START, a w trybie klatek tez KONIEC) ma odbior sesji weryfikacyjnej: wpis w ODBIORY
-      ponizej, a w chwili uruchomienia (a) STATUS sek. A ma wiersz, ktorego PIERWSZA komorka zawiera ID ujecia,
-      (b) plik zrodla odbioru (EVAL/FC sesji weryfikacyjnej) zawiera zapisany tam SHA-256 (fragment, dokladnie jak
-      w zrodle) - MANIFEST dostawcy NIE jest zrodlem (lekcja GRAF-API-014);
+  (1) kazda klatka wejsciowa (START, a w trybie klatek tez KONIEC) ma odbior: wpis w ODBIORY, ktorego rola == rola
+      z nazwy pliku (`_start`/`_koniec`, bez wielkosci liter; brak roli w nazwie = ODMOWA; DT-BRAMKA-ROLA), a w chwili
+      uruchomienia (a) STATUS sek. A ma wiersz z ID w PIERWSZEJ komorce (albo status_wpis); rola podana tam jawnie
+      ("ID START") musi byc ta sama, (b) plik zrodla odbioru (EVAL/FC) zawiera zapisany SHA-256 (fragment jak w zrodle);
   (2) SHA-256 pliku klatki zgadza sie z SHA zapisanym w odbiorze (pelny albo poczatek…koniec, poczatek >= 8 znakow hex);
   (3) ujecie nie jest zablokowane w karcie: blokady czytane z sekcji A0.2 pliku karty (punkty z „nie generować UJ…”),
       z numerem wiersza; blokada dotyczy tez trybu --audio-echo218.
@@ -45,6 +45,23 @@ ODBIORY = {
 # sha256 = pelny SHA-256 policzony z pliku na dysku (BRAMKA-ODBIORY-SYNC r1); bramka wymaga rownosci z plikiem.
 # status_wpis (opcjonalnie): gdy ID nie stoi w PIERWSZEJ komorce wiersza STATUS sek. A, wymagany jest wiersz sek. A
 # zawierajacy ID ORAZ dokladnie ten tekst (UJ8-10: komorka 3 wiersza eksportow HD).
+# Rola (DT-BRAMKA-ROLA): klucz ODBIORY (ID, rola) musi zgadzac sie z rola w nazwie pliku; gdy wiersz STATUS sek. A
+# podaje role jawnie ("ID START" / "ID KONIEC"), musi zgadzac sie takze z nia. MANIFEST dostawcy NIE jest zrodlem
+# odbioru (lekcja GRAF-API-014).
+ROLE = ('start', 'koniec')
+
+
+def rola_z_nazwy(plik):
+    """'start' / 'koniec' z nazwy pliku (`_start` / `_koniec`, bez wielkosci liter) albo None (brak lub obie)."""
+    r = {m.lower() for m in re.findall(r'_(start|koniec)(?=[_.\-]|$)', os.path.splitext(os.path.basename(plik))[0] + '.',
+                                         re.I)}
+    return r.pop() if len(r) == 1 else None
+
+
+def role_jawne_status(uid, wiersze):
+    """Role podane jawnie po ID w wierszach STATUS sek. A ("UJ8-25 START")."""
+    rx = re.escape(uid) + r'(?![0-9])\s+(START|KONIEC)\b'
+    return {m.lower() for ln in wiersze for m in re.findall(rx, ln, re.I)}
 
 
 def _txt(p):
@@ -86,12 +103,26 @@ def odbior(uid, rola):
     w = ODBIORY.get((uid, rola))
     if not w:
         return False, f'{uid} {rola}: klatka bez odbioru w STATUS/FC'
+    if rola not in ROLE:
+        return False, f'{uid} {rola}: nieznana rola klatki'
+    rn = rola_z_nazwy(w['plik'])
+    if rn is None:
+        return False, f'{uid} {rola}: brak jednoznacznej roli (_start/_koniec) w nazwie pliku {w["plik"]}'
+    if rn != rola:
+        return False, f'{uid} {rola}: rola wpisu ODBIORY != rola z nazwy pliku ({rn}) {w["plik"]}'
     rx = re.escape(uid) + r'(?![0-9])'
+    wiersze = status_sek_a_wiersze()
     if w.get('status_wpis'):
-        if not any(re.search(rx, ln) and w['status_wpis'] in ln for ln in status_sek_a_wiersze()):
+        wiersze = [ln for ln in wiersze if re.search(rx, ln) and w['status_wpis'] in ln]
+        if not wiersze:
             return False, f'{uid} {rola}: brak wiersza odbioru w {STATUS} sek. A z tekstem {w["status_wpis"]!r}'
-    elif not any(re.search(rx, k) for k in status_sek_a()):
-        return False, f'{uid} {rola}: brak wiersza odbioru w {STATUS} sek. A'
+    else:
+        wiersze = [ln for ln in wiersze if re.search(rx, ln.strip().strip('|').split('|')[0])]
+        if not wiersze:
+            return False, f'{uid} {rola}: brak wiersza odbioru w {STATUS} sek. A'
+    rj = role_jawne_status(uid, wiersze)
+    if rj and rola not in rj:
+        return False, f'{uid} {rola}: rola != rola podana jawnie w {STATUS} sek. A ({", ".join(sorted(rj))})'
     if w['sha'] not in _txt(w['zrodlo']):
         return False, f'{uid} {rola}: SHA {w["sha"]} nie wystepuje w zrodle odbioru {w["zrodlo"]}'
     if not os.path.isfile(os.path.join(REPO, w['plik'])):
