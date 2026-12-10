@@ -43,7 +43,7 @@ Do the steps in this order. Do not skip a step because the image "looks fine".
 
 **Step 1. Identify the image.** File name (pattern `E01_SC07_UJ8-03_start.png`, `E01_SC07_UJ8-07_koniec.png`, base image `E01_SC07_BAZA_laboratorium.png` (B1; the kitchen base is `M10_mirrored.png`, a plain mirror of M10 by fix package 01 §0.6, not a generated image: B2 / `E01_SC07_BAZA_kuchnia.png` REPLACED, ECHO-239), `E01_SC08_BAZA_*.png`; brief §7) [r7: było „base images `E01_SC07_BAZA_*.png`”]. Find its block in brief §5 (block number, shot ID, start or end frame).
 
-**Step 2. Check the status of the block first.** If the block header says **WSTRZYMANE** (small Aga, decision D2: UJ8-24 end frame, UJ8-25, UJ8-27, UJ8-28, UJ8-29) or **ZALEŻNE OD D6** (wall phone: B3, B4, blocks 30, 33–41) and the owner has not written that the decision is made, the image is **not evaluated as ready**: status `HELD (D2)` or `HELD (D6)`, never PASS (V-53).
+**Step 2. Check the current block status first.** A block with a live formal hold or missing required approved reference is `HELD`, never PASS (V-53). Use the current owner-approved instructions and decision, not a stale label. The small-Aga frames still require the accepted reference (ECHO-223). ECHO-224 specifies a desk phone for scene 8; do not reinstate the superseded B3/B4 wall-phone dependency.
 
 **Step 3. Download what the block needs:**
 - the block itself: the table (Plan, Kamera / kąt, Kto w kadrze i co robi, Emocja, Czy mówi, Ciągłość, Dołącz, Plik wyniku), the prompt and the negative prompt;
@@ -65,6 +65,15 @@ Do the steps in this order. Do not skip a step because the image "looks fine".
 **Step 9. Verdict and report** (§7, §8).
 
 ---
+## 2A. Eligibility and independent lanes
+
+1. **Check eligibility before the assignment.** Pin the current brief/decision and exact input versions for the frame. Check required references and accepted bases, any named preceding endpoint (and its own START for an END), approvals, formal holds and the existing job key (scene, shot, START/END, role, attempt). Verify the prior run is terminal before starting a replacement for the same key.
+2. **Use every eligible free lane.** Give ready corrections of already delivered or checked frames priority. If the next item or an entire earlier batch is blocked, record the affected frame, dependency/evidence, owner and next action; start a later READY frame only where none of those dependencies are needed. Do not reorder or preempt a running job. A local finding cannot stop an unrelated lane, but it does stop that frame and dependent frames.
+3. **Wait is not fail.** Missing input or uncertain delivery is WAIT; an explicit hold is HELD; contradictory scope goes to DECISION_REQUIRED. A render failure, absent terminal artifact, unverified intermediate layer, pixel-identical diagnostic or partial check is neither a judged round nor an accepted frame. FAIL requires actual image evidence; five judged runs and the per-frame approval limit remain unchanged.
+4. **Pass the result, not the timer.** Return an evaluated failure to the original Operator in Defence; re-evaluate the exact revision independently. Send CLEAR on the same PNG immediately to separate Final Control. Log source and output SHA-256, verdict, evidence, next owner and actual START. The heartbeat is only a fallback. Independent scheduling authorizes neither a partial delivery nor a Git write for an image; existing handoff and publication gates still apply.
+
+
+
 
 ## 3. Checklist (each point TRUE/FALSE)
 
@@ -173,7 +182,7 @@ All sides are **frame-left / frame-right from the viewer's point of view** (brie
 
 | ID | C | Statement (TRUE if…) | How to check | Source |
 |---|---|---|---|---|
-| V-53 | C | The block is not HELD: not WSTRZYMANE (D2, small Aga: UJ8-24 end frame, UJ8-25, -27, -28, -29) and not ZALEŻNE OD D6 (B3, B4, blocks 30, 33–41) — or the owner has written that the decision is made. If FALSE: status `HELD`, no PASS. | Block header; owner's message. | brief §0 pt 5, §6 (D2, D6), `INSTRUKCJA_DLA_CZATU.md` step 4 pts 5–6 |
+| V-53 | C | No live formal hold or missing approved reference under the current decision. Affected frames stay `HELD` without PASS; superseded labels or reference blocks do not create a hold. Small Aga still needs her accepted reference; scene 8 follows ECHO-224. | Current block, release decision and required reference. | brief §0 pt 5, §6; operator instructions Step 4 pts 5–6 |
 | V-54 | C | An end frame (TRYB KLATEK) is judged only after its start frame has PASS; it keeps the start frame's camera, framing, light and background and changes only what the end-frame prompt describes; no error of the start frame is carried over. | Start and end frame side by side; difference only in the described action. | K-18, B-100, brief §5 (end frame "after acceptance of the start") |
 
 ### K. Additional controls derived from E01 scene 7–8 failures (2026-12-09)
@@ -206,7 +215,7 @@ Use the brief as the full text; this is a reminder of what you must find in ever
 
 **Kitchen of Vera and Marek, another day (scene 7, UJ8-20…30).** Kitchen geometry = `M10_mirrored.png`: the source `M10_KUCHNIA_VERA_MAREK_glowny.jpg` flipped horizontally **once**, no other change, by fix package 01 §0.6 (brief §6, D5; B2 REPLACED, ECHO-239) [r7: było „Proposed B2 geometry = reference … mirrored and widened”]. This describes the proposal, not owner approval. If D5 is unresolved in the pinned decisions, mark dependent shots `DECISION_REQUIRED`; do not adopt the unmirrored room or substitute another M10 view. After mirroring: electric stove (pot, kettle) on the LEFT with a counter with drawers, fridge back-left; back wall from left: empty wooden child's high chair with green seat, door-less passage to a small corridor (its far door closed), dresser; right wall: window with net curtain and sink; rug in the middle; round table with 3 chairs on the RIGHT. Cameras KA (wide as `M10_mirrored.png`, about 1.5 m further back per card P2) [r7: było „wide as B2”], KB (from the window/sink about 45° right, towards the table and passage), KC (from the table towards the stove). Light: warm home light plus daylight in the window.
 
-**PSE dispatch room, afternoon T−9 (scene 8, UJ9-01…17).** Full room `M02_PSE_SALA_PL_popoludnie_v6.jpg` (only `_PL_` variants); Marta's desk `media/scena5/klatki/S6-stanowisko_ref_v6.jpg`; background canon `media/scena5/klatki/UJ7-11_start_v5.jpg`. Front wall: ONE telebim with a green map of Poland; left of it a grey two-door metal cabinet with two vertical handles (same as scene 3, S2-H) and a plant; right of it a black speaker panel, then the wall phone (D6). Right wall: row of large windows. Rows of desks facing the telebim (2 monitors, keyboard, black phone each). Glass doors closed. Marta's desk: second row, right half of the room; her neighbour's desk empty.
+**PSE dispatch room, afternoon T−9 (scene 8, UJ9-01…17).** Full room `M02_PSE_SALA_PL_popoludnie_v6.jpg` (only `_PL_` variants); Marta's desk `media/scena5/klatki/S6-stanowisko_ref_v6.jpg`; background canon `media/scena5/klatki/UJ7-11_start_v5.jpg`. Front wall: ONE telebim with a green map of Poland; left of it a grey two-door metal cabinet with two vertical handles (same as scene 3, S2-H) and a plant; right of it a black speaker panel. Marta uses the black desk phone directly to her left, under ECHO-224; the superseded wall-phone setup is not a reference. Right wall: row of large windows. Rows of desks facing the telebim (2 monitors, keyboard, black phone each). Glass doors closed. Marta's desk: second row, right half of the room; her neighbour's desk empty.
 
 **People:** Vera ~35 (left), Marek ~41 (right) in scene 7; small Aga — no reference, HELD (D2). Marta 38 (right half, looks left), Tomek 35 (left, faces right, empty hands), duty officer ~30 (high ponytail, cream-white blouse, no headset). Background operators sit and work, slightly out of focus, look like none of them.
 
@@ -261,7 +270,7 @@ Check these before the rest of the list. They come from "10 najczęstszych błę
 - **PASS-WITH-NOTES** — only cosmetic deviations that do not matter for the video and do not touch any critical (C) point, the block's action, the brief's goal or continuity. A note about any of those is FAIL, not a note (AutoBot: "PASS-WITH-NOTES does not end the process if notes concern GOAL, evidence, scope").
 - **FAIL** — at least one critical point FALSE, or any non-cosmetic FALSE.
 - **WAIT — missing or unusable input** — required file, exact bytes, qualified anchor or preceding endpoint is missing or not verifiable. Do not treat an unperformed mandatory check as N/A or as an evaluated run.
-- **HELD (D2/D6)** — block not released (V-53); not evaluated as ready.
+- **HELD (formal hold or required reference)** — block not released (V-53); not evaluated as ready.
 - **DECISION_REQUIRED** — the brief contradicts itself or an open decision blocks the judgement (V-52).
 - **BLOCK** — the run limit below is used up and the image still fails; it is never shown as ready (ECHO-215).
 
@@ -296,7 +305,7 @@ Input images: <the previous version of this image> + <reference that shows the c
 ```text
 FILE: E01_SC07_UJ8-07_start.png
 SHOT: block 6, UJ8-07, start frame (camera K2)
-VERDICT: PASS | PASS-WITH-NOTES | FAIL | WAIT | HELD (D2/D6) | DECISION_REQUIRED | BLOCK
+VERDICT: PASS | PASS-WITH-NOTES | FAIL | WAIT | HELD (formal hold or required reference) | DECISION_REQUIRED | BLOCK
 REVIEW STAGE: INITIAL QA (Dot) | INDEPENDENT (Claude) | FINAL CONTROL (Claude)
 HANDOFF / ACCEPTANCE: <not delivered / PRZEKAZANE DO CLAUDE — NIEZAAKCEPTOWANE / accepted after both Claude checks>
 COUNTS: people = 2; hands checked = 4 (5 fingers each); chairs = 2; chalk = 1 white + 1 yellow
@@ -318,8 +327,8 @@ AUTHOR'S COMMENT MISSED: <what the author did not mention, or "nothing">
 |---|---|---|---|---|---|---|
 | 1 | E01_SC07_BAZA_laboratorium.png | B1 | | | | |
 | 2 | E01_SC07_BAZA_kuchnia.png | B2 | REPLACED by `M10_mirrored.png` (not made, ECHO-239) | | | |
-| 3 | E01_SC08_BAZA_telefon_scienny.png | B3 | HELD (D6) | | | |
-| 4 | E01_SC08_BAZA_sciana_z_telefonem.png | B4 | HELD (D6) | | | |
+| 3 | E01_SC08_BAZA_telefon_scienny.png | B3 | REPLACED / not evaluated | | | |
+| 4 | E01_SC08_BAZA_sciana_z_telefonem.png | B4 | REPLACED / not evaluated | | | |
 | … | E01_SC07_UJ8-01_start.png … E01_SC08_UJ9-17_start.png, all *_koniec.png | 1–45 | | | | |
 
 Every row must have a verdict or the status "not delivered". The table ends with totals: PASS / PASS-WITH-NOTES / FAIL / WAIT / HELD / DECISION_REQUIRED / BLOCK / not delivered. Record Claude’s independent verification and separate Final Control; never infer acceptance from the initial check or a Git upload. A verified static frame is not an accepted clip; a finished contact sheet is not evidence that each source PNG can be opened.
