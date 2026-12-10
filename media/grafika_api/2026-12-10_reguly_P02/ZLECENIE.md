@@ -16,3 +16,11 @@ ROLE: Operator (subagent) → Evaluator (osobny subagent) → Final Control (oso
 REGUŁY PRZECIW SAMOOSZUKIWANIU: reguła musi dać się sprawdzić na obrazie (konkretny sposób: kadr, porównanie z sąsiednim ujęciem, pomiar), nie ogólnik typu „uważaj na…”; numer B-xxx sprawdzony jako wolny w aktualnym rejestrze; żaden z 4 błędów nie może być w rejestrze już opisany (jeśli jest — dopis do istniejącego wpisu zamiast nowego numeru, z uzasadnieniem).
 RUNDA: 1 z 6
 DEPLOY/PUSH: NIE WYKONANO
+
+## UZUPEŁNIENIE 1 (po starcie Operatora): decyzje orkiestratora 2026-12-10, commit f1a8ded
+Ślad korekty: zakres GOAL rozszerzono o reguły z decyzji technicznych, które przyszły w trakcie pracy Operatora.
+- Paczka od wykonawcy musi zawierać plik natywny z generatora, maski i łaty retuszu, prompt i negatyw dosłownie, parametry oraz SHA-256 każdego pliku. Brak któregoś elementu daje BLOCK dowodu.
+- Eksport z cyfrowego zbliżenia małego wycinka jest zabroniony, jeśli karta tego nie przewiduje.
+- Próg ust K-17 według B-112: wycinek ust ma co najmniej ok. 40 px wysokości w 1920×1080. Klatka z mową poniżej progu dostaje BLOCK. Przy klatce bez mowy sprawdza się tylko, czy usta są zamknięte i nieruchome.
+- K4: „ok. 0,5 m” oznacza odstęp między środkami siedzisk. To tylko wskazówka weryfikacji, brief i karty zostają bez zmian.
+Ponowna ocena UJ8-14 według tego odczytu idzie w temacie GRAF-API-002 (runda 2 węzła b), nie tutaj.
