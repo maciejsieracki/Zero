@@ -54,3 +54,4 @@ Następne Q = Q95. Następne ECHO = ECHO-247.
 - Godzina potwierdzona przez właściciela: API OpenAI dostępne po 21:30 (2026-12-10). Sesja graficzna wznawia GRAF-API-001 o 21:35; orkiestrator sprawdza o 22:05.
 - ECHO-246: wzorce małej Agi A–D zatwierdzone przez właściciela (341bb68). GRAF-API-001 zamknięty bez generowania. Następny krok: przepisać bloki briefu 23–28 (D2) z załącznikami A–D i bez liczby lat, potem klatki D2.
 - GRAF-API-003 scalony (reguły B-239…B-242, K-47…K-52, INSTRUKCJA §11).
+- GRAF-API-004: od 21:00 sesja graficzna generuje brakujące klatki sc7–8 przez API wg kolejności w autobot/zlecenia/GRAF-API-004-sc7-sc8-generowanie.md. Agent graficzny w czacie nie dubluje tych klatek.
