@@ -262,3 +262,16 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Priorytet:** blokuje montaż
 - **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): pełna regeneracja, plik `E01_SC08_UJ9-16_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.10.
 - **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
+
+## 2026-12-10 — odbiór GRAF-API-012/b, runda 1 niezależnej oceny
+
+Źródło: [EVAL_b](https://github.com/maciejsieracki/Zero/blob/83ea6de240542dc3345afa7210371473844fba89/media/grafika_api/2026-12-10_weryfikacja_zalegle_1434/EVAL_b.md). Ocenione pliki v2 pochodzą z fe58e79. Oba wyniki BLOCK wyłączają v2 z liczby przyjętych pozycji. To odbiór werdyktu Ewaluatora. Osobny FC tego zadania pozostaje do potwierdzenia.
+
+| Pozycja | Wynik i dyspozycja |
+|---|---|
+| UJ8-21 START v2 | BLOCK. SHA-256 eksportu `8a9169734df96ce0baca501868d67271df5268606b5baa22d81b1beb2d5fd88d`. Pierwotny operator v2 (druga sesja właściciela, Dot) otrzymuje do Obrony położenie Marka na tylnym krześle przed kredensem i braki danych wejść oraz parametrów K-52 zgodnie z FIX w EVAL_b. Przed generacją uzgodnić zatwierdzone referencje kotwic. |
+| UJ8-23 START v2 (K-008) | BLOCK. SHA-256 eksportu `d91d95f0057928b9f015a5d7e457713216311e63f92b06b95fc29fe41f757e3b`. Dyspozycja Obrony dla tego samego pierwotnego operatora v2: zgodnie z FIX w EVAL_b zmienić kierunek spojrzenia Marka na trzy kartki i usunąć oznaczenia z tabliczki lodówki. K-52 tej wersji potwierdzony. |
+| UJ8-23 KONIEC (K-009) | WAIT do formalnego przyjęcia dokładnego UJ8-23 START. Szkic pozostaje w kolejce Dota. |
+| UJ8-24 START (K-010) | WAIT do przyjęcia dokładnego UJ8-23 KONIEC i ciągłości START–KONIEC. |
+
+Obrona pozostaje w rundzie 1 zadania GRAF-API-012/b. Numer v2 oznacza wersję obrazu. Zachować dotychczasowe liczniki ocenionych poprawek obu klatek. W chwili wpisu brak dowodu podjęcia Obrony przez operatora.
