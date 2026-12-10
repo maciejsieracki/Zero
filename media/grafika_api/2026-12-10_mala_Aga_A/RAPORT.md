@@ -16,3 +16,6 @@ Generacje: **0 / 1**, poprawki: **0 / 5**. Odrzucenie przez billing nastąpiło 
 
 ## Potrzebne do odblokowania
 Właściciel musi doładować kredyty na koncie OpenAI (Settings → Organization → Billing). Potem ponawiam generację nr 1 z tymi samymi parametrami.
+
+## Zamknięcie (2026-12-10)
+Właściciel zatwierdził wzorce małej Agi A–D (commit 341bb68, ECHO-246 w autobot/DECYZJE.md, 695da97). Orkiestrator zamknął GRAF-API-001 bez generowania. Licznik końcowy: 0/1 generacji, 0/5 poprawek. Koszt: 0 USD.

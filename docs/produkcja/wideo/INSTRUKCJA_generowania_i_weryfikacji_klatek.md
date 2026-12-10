@@ -194,9 +194,9 @@ Uzupełnienie (runda 2 PROCES-013): zdjęcia (klatki, referencje) wyłącznie pr
 - WERYFIKACJA (Final Control) — sprawdź: w każdym CLEAR wyszukaj w uwagach „B-” i „K-”; każde trafienie obejrzyj na wskazanym wycinku; potwierdzony ślad = FAIL oceny (K-50).
 
 **Dopis do B-112 / K-17 — próg ust w planach średnich (decyzja orkiestratora 2026-12-10 (f1a8ded))**
-- GENEROWANIE — rób: w klatkach z mową (okno mowy z karty) kadruj tak, by wycinek ust miał ≥ ok. 40 px wysokości w 1920×1080.
+- GENEROWANIE — rób: w klatkach z mową (okno mowy z karty) kadruj tak, by szerokość ust od kącika do kącika ≥ ok. 40 px w eksporcie 1920×1080; ok. 29 px w ujęciach dwuosobowych, w których karta przewiduje „usta małe” (ECHO-226). Ślad: było „kadruj tak, by wycinek ust miał ≥ ok. 40 px wysokości w 1920×1080.” → jest „kadruj tak, by szerokość ust od kącika do kącika ≥ ok. 40 px w eksporcie 1920×1080; ok. 29 px w ujęciach dwuosobowych, w których karta przewiduje „usta małe” (ECHO-226)” (decyzja orkiestratora 2026-12-10, nota 48eb079 (K-17/K-51, wariant C)).
 - GENEROWANIE — nie rób: nie oddawaj klatki z mową z ustami poniżej progu.
-- WERYFIKACJA — sprawdź: zmierz wysokość ust w px w eksporcie 1920×1080 (wycinek ×3). Mowa i < ok. 40 px = BLOCK (B-112). Bez mowy i < ok. 40 px: sprawdź tylko, czy usta są zamknięte i nieruchome (K-51).
+- WERYFIKACJA — sprawdź: zmierz w px szerokość ust od kącika do kącika ≥ ok. 40 px w eksporcie 1920×1080; ok. 29 px w ujęciach dwuosobowych, w których karta przewiduje „usta małe” (ECHO-226) (wycinek ×3). Mowa i usta poniżej progu = BLOCK (B-112). Bez mowy i usta poniżej progu: sprawdź tylko, czy usta są zamknięte i nieruchome (K-51). Ślad: było „zmierz wysokość ust w px w eksporcie 1920×1080 (wycinek ×3). Mowa i < ok. 40 px = BLOCK (B-112). Bez mowy i < ok. 40 px: sprawdź tylko, czy usta są zamknięte i nieruchome (K-51).” → jest brzmienie powyżej (decyzja orkiestratora 2026-12-10, nota 48eb079 (K-17/K-51, wariant C)).
 
 **Zawartość paczki od wykonawcy (lista elementów: decyzja orkiestratora 2026-12-10 (f1a8ded); B-241, B-242, ECHO-215)**
 - GENEROWANIE — rób: każda paczka zawiera plik natywny prosto z generatora (przed eksportem), maski i łaty retuszu (jeśli były), prompt i negatyw dosłownie, parametry oraz SHA-256 każdego pliku.
