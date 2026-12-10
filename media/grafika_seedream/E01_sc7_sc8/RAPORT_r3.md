@@ -17,13 +17,13 @@
    - UJ9-07: „After D6”. UJ9-10: „wait for D6”.
 3. **N1:** `--fix-z F` bez sekcji F daje czytelną odmowę z kodem 2, bez tracebacku.
 4. **Flash:**
-   - Blokada zdjęta. Identyfikator ma przypis do DECYZJE w. 1662–1664 i cennika model-pricing (2026-12-10).
-   - Endpoint 5.5 jest oznaczony jako ZAŁOŻENIE i wypisywany przed wywołaniem.
+   - Blokada zdjęta (DECYZJE w. 1662–1664, cennik 2026-12-10).
+   - Endpoint jak dla 5.5 (ZAŁOŻENIE, wypisywane).
    - Pierwszy błąd przerywa partię kodem 5, bez ponawiania.
 5. **N6:** przypis „wejścia bez opłaty” wskazuje cennik model-pricing (2026-12-10) i ECHO-257 (DECYZJE w. 1661).
 6. **Dodatek, pilot** `--generuj --pilot`:
    - FIX z C/D, najwyżej 3 klatki, wymagany przekład EN, bez blokady D6.
-   - Rejestr 7 USD, model 5.5 lub 5.0-flash.
+   - Rejestr 7 USD, oba modele.
    - Wyniki trafiają do `wyniki/pilot/<klatka>_<model>_v1.png` bez nadpisywania (odmowa i zapis `xb`), potem SHA i wpis w rejestrze.
    - Bez `--pilot` nadal wymagana jest sekcja F. Generacji nie uruchamiano.
 
@@ -31,7 +31,7 @@ Zleceń: 28. Koszt 5.5: 2,156 USD za 1 podejście i 6,468 USD za 3. Flash: 0,504
 
 ## TESTY (pod `unshare -rn`)
 - Dry-run 5.5 i Flash: 0 błędów kompletności, 0 żądań sieciowych.
-- `--generuj` bez limitu, z Flash bez limitu, `--fix-z F`: kod 2. Moduły sieciowe nie są ładowane.
+- `--generuj` bez limitu i `--fix-z F`: kod 2, bez modułów sieci.
 - Atrapa modułu, wszystkie przypadki z kodem 2 i bez urllib:
   - pilot z 4 klatkami;
   - pilot bez przekładu;
@@ -42,10 +42,10 @@ Zleceń: 28. Koszt 5.5: 2,156 USD za 1 podejście i 6,468 USD za 3. Flash: 0,504
 - DIFF RAZEM = 0, polecenie (błąd) 0.
 
 ## BLOKADY
-1. Sekcji F i jej FC jeszcze nie ma (dotyczy generacji bez pilota).
+1. Brak sekcji F i jej FC (poza pilotem).
 2. Endpoint Flash to założenie.
 3. D6 nierozstrzygnięte.
-4. Zlecenia z Martą nie mają jej referencji (N8).
+4. Marta bez referencji (N8).
 
 ## NASTĘPNY KROK
 Evaluator r3. Potem zgoda Q96 na pilot.
