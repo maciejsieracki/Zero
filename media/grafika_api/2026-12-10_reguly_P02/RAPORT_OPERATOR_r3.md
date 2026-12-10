@@ -24,7 +24,9 @@ TESTY:
 - Diff roboczy względem 4418fda: 3 pliki, +3/−3, tylko w moich dopisach.
 - Kolumny policzone skryptem z pominięciem `\|`: rejestr 6 wierszy, checklisty 11 wierszy z B-239…B-242, K-47…K-52 i GRAF-API-003 — wszystkie zgodne z nagłówkiem.
 
-BLOKADY: brak. Wpis decyzji „wariant A” w autobot/DECYZJE.md jest w toku po stronie orkiestratora. Do tego czasu odnośnik wskazuje wiadomość.
+- Krok 3 (domknięcie rundy): w 3 miejscach odnośnik zmieniony na „decyzja orkiestratora 2026-12-10, wariant A (autobot/DECYZJE.md, commit 581464d)”. Zapis porównałem z treścią 581464d (`git show`). Próg > ×1,5 → BLOCK, gdy karta nie przewiduje kadru; ×1–×1,5 dozwolone przy zapisanej skali i pliku natywnym; skala = bok eksportu / bok wycinka natywnego; uzasadnienie 1536×1024 ≈ ×1,25. Te warunki są zgodne, więc niczego nie dopasowywałem. Jedna różnica: 581464d nie zawiera zdania „jeśli ich brak, BLOCK dowodu (K-52)”. Zostawiłem je, bo pochodzi z polecenia orkiestratora w r3 i z f1a8ded: brak elementu paczki = BLOCK dowodu. Do potwierdzenia przez Evaluatora i FC.
+
+BLOKADY: brak.
 
 NASTĘPNY KROK: Evaluator r3, potem FC.
 
