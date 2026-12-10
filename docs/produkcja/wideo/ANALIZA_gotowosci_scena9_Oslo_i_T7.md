@@ -71,7 +71,7 @@ Obowiązujące karty: `docs/produkcja/wideo/KARTY_UJEC_scena8.md` (scena 9 w fil
 | Vera 64 (twarz, 3/4 lewo, profil lewo, tył, sylwetka) | TAK: `VERA_dzis64_glowny`, `_3_4_lewo`, `_profil_lewo`, `_tyl`, `_sylwetka` | do „Dołącz” |
 | Pokój Very w Oslo | TAK: `M17_…_glowny`, `_widok_W`, `_widok_S` (`_widok_N` lustrzany, `_widok_E` sprzeczny — nie używać) | obrazy bazowe B1 (poprawiony `widok_W`) i B2 (widok z narożnika) robi czat |
 | Aga 34 (twarz na zdjęciu) | TAK: `AGA_dzis34_glowny` | tylko twarz i włosy |
-| **Dwie małe dziewczynki (córki Agi)** | **NIE** | **BLOKADA**: wygląd i wiek — BRAK DANYCH (LK-05); wizerunek dzieci — decyzja otwarta (`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 1). UJ13-07 i UJ13-09 wstrzymane (D-S9-1) |
+| **Dwie małe dziewczynki (córki Agi)** | **NIE** | wizerunek dzieci — **rozstrzygnięte ECHO-230 (Q45 B)**: zdjęcie generujemy według karty; wieku nie podajemy liczbą (jak ECHO-223). Wygląd — BRAK DANYCH (LK-05), do uzupełnienia w generacji według karty (brak danych, nie blokada decyzji). UJ13-07 i UJ13-09 nie są wstrzymane z powodu D-S9-1; warunek: wygląd zdjęcia w telefonie (FA) zaakceptowany przez właściciela przed wideo UJ13-07 i UJ13-09 [DOKI-sc9-ECHO230: było „BLOKADA: wygląd i wiek — BRAK DANYCH (LK-05); wizerunek dzieci — decyzja otwarta (ZBIORCZE_decyzje_kart_ujec_E01.md sek. 2 pkt 1). UJ13-07 i UJ13-09 wstrzymane (D-S9-1)”] |
 | Oslo za oknem | TAK: na `M17_…_glowny` / `_widok_W` | ten sam widok (UJ13-11) |
 | Studio TV (3 stacje) | TAK: `M08_…_widok_N`, `_widok_W` | stacje 2 i 3 — obrazy bazowe BT1, BT2 |
 | Szpital — wejście | TAK: `M11_…_widok_N` | bez zmian (kartki na drzwiach zostają puste) |
@@ -85,7 +85,7 @@ Ta sama lista zależności jest w nagłówkach bloków briefu, w A0.3 obu kart i
 
 | Nr | Decyzja | Wariant domyślny | Ujęcia zależne |
 |---|---|---|---|
-| D-S9-1 | Wizerunek dwóch dziewczynek na zdjęciu (brak referencji, zgoda na wizerunek dzieci) | **WSTRZYMANE** do decyzji; alternatywa: stopklatka w montażu | UJ13-07, UJ13-09 |
+| D-S9-1 | Wizerunek dwóch dziewczynek na zdjęciu (brak referencji, zgoda na wizerunek dzieci) | **rozstrzygnięte ECHO-230 (Q45 B)**: generujemy według karty; UJ13-07, UJ13-09 nie są wstrzymane; warunek: wygląd zdjęcia w telefonie (FA) zaakceptowany przez właściciela przed wideo UJ13-07 i UJ13-09 [DOKI-sc9-ECHO230: było „WSTRZYMANE do decyzji; alternatywa: stopklatka w montażu”] | UJ13-07, UJ13-09 |
 | D-S9-2 | Biała podświetlona wieża za oknem (jest na wszystkich M17; plan 3G: bez rozpoznawalnych budynków) | zostaje (ciągłość z referencjami, fikcyjna wieża) | B1, B2, UJ13-01, -06, -10, -11 |
 | D-S9-3 | Liczba wydruków na biurku | z `widok_W`: 3 stosy (lewy, stos A przy laptopie, prawy za lampką) + 1 zszyty wydruk na stosie A + 1 płaski plik B + 1 telefon; innych luźnych kartek brak | B1, B2, UJ13-01, -04, -05, -06, -10 |
 | D-S9-4 | Język nakładek TE01–TE04 (Q-04) | montaż (nie zmienia klatki) | UJ13-02, -04, -07 |
@@ -115,12 +115,14 @@ Pozostałe pytania z planów (sc. 9: Q-01, Q-03, Q-05, Q-07; T−7: D2, Q-01, Q-
 ## 8. Klatki do zrobienia (brief)
 
 - Sc. 9: 12 ujęć w karcie (UJ13-01…12) = **12 promptów startowych** + 1 końcowy (UJ13-10, tryb klatek) + 2 obrazy bazowe (B1, B2).
-  Wstrzymane do D-S9-1: UJ13-07, UJ13-09.
+  UJ13-07, UJ13-09: D-S9-1 rozstrzygnięte ECHO-230 (Q45 B), nie są wstrzymane; warunek: wygląd zdjęcia w telefonie (FA) zaakceptowany przez właściciela przed wideo UJ13-07 i UJ13-09
+  [DOKI-sc9-ECHO230: było „Wstrzymane do D-S9-1: UJ13-07, UJ13-09.”].
 - T−7: 7 ujęć w karcie (UJ10-01…07) = **7 promptów startowych**, 0 końcowych + 3 obrazy bazowe (BT1, BT2, BT3).
 - Razem: 19 ujęć = 19 promptów startowych, 1 końcowy, 5 bazowych.
 
 ## 9. Następny krok
 
-1. Właściciel: D-S9-1 i D-T7-7 (reszta ma warianty domyślne).
+1. Właściciel: D-T7-7 (reszta ma warianty domyślne). D-S9-1 rozstrzygnięte ECHO-230 (Q45 B); przed wideo właściciel akceptuje
+   wygląd zdjęcia w telefonie (FA) dla UJ13-07 i UJ13-09 [DOKI-sc9-ECHO230: było „1. Właściciel: D-S9-1 i D-T7-7 (reszta ma warianty domyślne).”].
 2. Zewnętrzny czat: `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc9_T7.md` → wyniki do `media/grafika_wyniki/E01_sc9_T7/`.
 3. Wewnętrzna weryfikacja (ECHO-215/216), uwagi w `media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md` (ECHO-217).

@@ -32,7 +32,7 @@ Kolejność: najpierw blokady, potem decyzje, których zmiana pociąga najwięce
 |---|---|---|---|---|---|
 | Q43 (P3-D1) | 10 | Skąd wziąć wygląd gabinetu Very, w którym pakuje się przed wyjazdem? | C: nie generujemy | **BLOKADA** | 4 obrazy bazowe + 20 klatek (19 ujęć); 19 klipów |
 | Q44 (P3-D2) | 10 (i 7) | Czy kuchnia w scenie 10 ma wyglądać jak kuchnia w scenie 7, odbita w lustrze i z 3 krzesłami? | A: wg karty sc. 10 (bez lustra, 4 krzesła) | **czeka** | 3 obrazy bazowe + 23 klatki (22 ujęcia); 22 klipy |
-| Q45 (D-S9-1) | 9 | Jak pokazać dwie córeczki Agi na zdjęciu w telefonie Very? | C: ujęcia wstrzymane | **BLOKADA** | 2 klatki; 2 klipy |
+| Q45 (D-S9-1) | 9 | Jak pokazać dwie córeczki Agi na zdjęciu w telefonie Very? | **rozstrzygnięte ECHO-230: B** (generujemy według karty) | **nie blokuje**; warunek: wygląd zdjęcia w telefonie (FA) zaakceptowany przez właściciela przed wideo UJ13-07 i UJ13-09 [DOKI-sc9-ECHO230: było „C: ujęcia wstrzymane” / „BLOKADA”] | 2 klatki; 2 klipy |
 | Q38 (D2 sc. 7–8) | 7 (i 10) | Ile lat ma mała Aga w scenie 7 i czy pokazujemy twarz dziecka? | wstrzymane; opis roboczy: 4–5 lat | **BLOKADA** | 6 klatek; 5 klipów (analiza sc. 7: 6 ujęć UJ8-24…29) |
 | Q39 (D6 sc. 8) | 8 | Czy dodać na ścianie sali telefon ścienny, do którego idzie Marta? | A: dodać | **BLOKADA** (wstrzymane) | 2 obrazy bazowe + 11 klatek (10 ujęć); 10 klipów |
 | Q40 (D7 sc. 8) | 8 | Czy przyjmujesz planszę pełnej sali dyspozytorskiej jako bazę obrazów sceny 8? | A: przyjąć | **czeka** | co najmniej 5 ujęć z salą + wszystkie kadry z biurkami w tle |
@@ -142,7 +142,12 @@ Uwaga: to rekomendacja Operatora; źródła podają A jako domyślny układ do c
 
 Źródło: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc10_P3.md` sek. 6 (P3-D2); `docs/produkcja/wideo/KARTY_UJEC_P3.md` A0.4 pkt 4; `docs/produkcja/wideo/ANALIZA_gotowosci_scena10_P3.md` sek. 6 R2, sek. 8 pkt 2; `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md` sek. 6 (D5).
 
-### Q45 (D-S9-1) — Dwie córeczki Agi na zdjęciu w telefonie (scena 9) — **BLOKADA**
+### Q45 (D-S9-1) — Dwie córeczki Agi na zdjęciu w telefonie (scena 9) — **ROZSTRZYGNIĘTE ECHO-230 (Q45 B)**
+
+**Rozstrzygnięcie.** ECHO-230: Q45 = B. Zdjęcie generujemy według karty; wieku dziewczynek nie podajemy liczbą (jak ECHO-223).
+UJ13-07 i UJ13-09 nie są wstrzymane z powodu D-S9-1. Jedyny warunek: wygląd zdjęcia w telefonie (FA) zaakceptowany przez właściciela przed wideo UJ13-07 i UJ13-09.
+Brak danych o wyglądzie dziewczynek (LK-05) uzupełnia generacja według karty; to nie jest blokada decyzji.
+[DOKI-sc9-ECHO230: było w nagłówku „— BLOKADA”; poniżej treść pytania sprzed decyzji, zachowana dla śladu.]
 
 **Pytanie.** W Oslo Vera patrzy w telefonie na kontakt „Aga”. Zdjęcie profilowe pokazuje dorosłą Agę z dwiema małymi
 dziewczynkami w słonecznym parku. Wieku i wyglądu dziewczynek źródła nie podają. Zgoda na wizerunek dzieci jest otwarta.
@@ -154,7 +159,7 @@ Jak pokazać dziewczynki?
 - **B — generujemy sami według opisu z karty** („dwie małe dziewczynki przy Adze w słonecznym parku”). Wygląd do twojej akceptacji przed wideo.
   - Za: (1) od razu odblokowuje 2 ujęcia; (2) dziewczynki są małe i tylko na zdjęciu w telefonie, więc szczegóły twarzy są mało widoczne.
   - Przeciw: (1) generator sam wybierze wiek i wygląd, a źródła tego nie ustalają; (2) to też wymaga zgody na wizerunek dzieci (fikcyjnych).
-- **C — ujęcia zostają wstrzymane (stan obecny).**
+- **C — ujęcia zostają wstrzymane (stan sprzed ECHO-230; wybrano B, warunek: akceptacja FA przed wideo)** [DOKI-sc9-ECHO230: było „(stan obecny)”].
   - Za: (1) nic nie przesądzamy w sprawie wizerunku dzieci; (2) pozostałe 10 ujęć sceny 9 można robić.
   - Przeciw: (1) scena 9 jest niekompletna (brak zdjęcia i kciuka nad przyciskiem); (2) sprawa wróci przy innych scenach z dziewczynkami.
 
@@ -1030,7 +1035,7 @@ Uwaga: przy następnej wersji warto sprawdzić, czy T−10 nie powinna dostać n
 | D2 (sc. 7–8), mała Aga | brief sc. 7–8 sek. 6; brief sc. 10 sek. 6 | Q38 |
 | D6 (sc. 7–8), telefon ścienny | brief sc. 7–8 sek. 6 | Q39 |
 | D7 (sc. 7–8), plansza pełnej sali | brief sc. 7–8 sek. 6 | Q40 |
-| D-S9-1 | brief sc. 9/T−7 sek. 6; karta sc. 9 A0.3 pkt 8; analiza sek. 6 | Q45 |
+| D-S9-1 | brief sc. 9/T−7 sek. 6; karta sc. 9 A0.3 pkt 8; analiza sek. 6 | Q45 — rozstrzygnięte ECHO-230 (B); warunek: akceptacja FA przed wideo [DOKI-sc9-ECHO230: było „Q45”] |
 | D-S9-2 | j.w. | Q56 |
 | D-S9-3 | j.w. | Q55 |
 | D-S9-4 (= Q-04 planu sc. 9) | j.w. | Q74 |
