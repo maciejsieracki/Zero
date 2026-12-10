@@ -1527,3 +1527,7 @@ N4 zostaje bez zmian.
 - Commit 386c1a6 („Kanał grafiki: eksport UJ8-10 obcięty…”) zrobiłem z `-a`. Objął przez to niezacommitowane zmiany Operatora WIDEO-sc7-sc8-PRZYG-01 r2 (skrypt, spec, README i tabelę sc7). Wykrył to EVAL a67e3d1, uwaga N1.
 - **Skutek:** treść mieści się w zakresie r2 i jest poprawna. Mylący jest tylko ślad. Zmiany r2 to 386c1a6 razem z raportem a3d9a68.
 - **Stała zasada od teraz:** orkiestrator commituje wyłącznie wskazane ścieżki (`git add <ścieżki>` i `git commit`), nigdy z `-a` ani `-A`, gdy pracują agenci.
+
+### Zamknięcie WIDEO-sc7-sc8-PRZYG-01 (2026-12-10)
+- FC d044ab4: PRZYJĘTA w 2 rundach. Pliki `media/E01_sc7/` i `media/E01_sc8/` są na gałęzi głównej projektu, więc zmiana jest włączona.
+- Warunek FC przed pierwszym płatnym `--generuj` w sc7: temat WIDEO-SHA-KLATEK, poszerzony o odmowę dla ujęć zablokowanych w karcie. Do tego czasu jedynym zabezpieczeniem jest README.
