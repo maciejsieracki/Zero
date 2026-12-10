@@ -145,3 +145,15 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | PORZADKI-sc7-sc8-03 stan stołu w bloku 26 (UJ8-27, Q1 z FC GRAF-API-006) | zamknięty (2 rundy) | Eval r1 PASS-WITH-NOTES a736e2e, r2 PASS 3123b19; FC PRZYJĘTA f755fe2. Najsłabszy: widelec z M10 tylko przez obraz, prompt mówi „mug with cutlery” — ujednolicenie 26+28 razem, jeśli kiedyś potrzebne |
 | PORZADKI-sc7-sc8-04 paczka 01: UJ8-04 pełna regeneracja, UJ8-11 R5 w (f) | w toku, runda 1 | — |
 | GRAF-API-004 generowanie brakujących klatek sc7–8 (sesja graficzna, od 21:00) | wycofany (ECHO-248) — pozycje przechodzą do drugiej sesji właściciela | — |
+| GRAF-API-005 weryfikacja UJ8-12 v2 (80814d6) | zamknięty, scalony | FC 47bd9e0 (grafika-api): FAIL RUN 2/5 + WAIT procesowy (ślady łaty, 3 891 px poza obszarem, brak K-52) |
+| GRAF-API-006 weryfikacja UJ8-25 v2, UJ8-27 R4, eksporty HD UJ8-22/-26/-30 | zamknięty, scalony | FC 9d8979f: UJ8-25 START v2 CLEAR → PRZYJĘTY (fbd8c89); UJ8-27 R4 BLOCK; eksporty obraz CLEAR, WAIT do uzupełnienia skali (uzupełnienie ab355d7 w GRAF-API-012) |
+| GRAF-API-007 miara ust K-17/K-51 = szerokość (48eb079) | zamknięty, scalony (97641d5) | FC r2 PRZYJĘTA 0c8aef4 |
+| GRAF-API-008 weryfikacja UJ8-12 v3, UJ8-02 v2 | zamknięty, scalony | FC: UJ8-12 FAIL 3/5; UJ8-02 FAIL 2/5 |
+| GRAF-API-009 weryfikacja UJ8-11 v2, UJ9-01 v2 | zamknięty, scalony (2d66096) | FC 4fc22ab: oba BLOCK (UJ8-11 resztki wargi + metoda; UJ9-01 lewa ręka, przewód) |
+| GRAF-API-010 weryfikacja UJ8-04 v2, UJ8-27 r8 | zamknięty, scalony (5cb6c87) | FC 2b9f8e3: UJ8-04 BLOCK 2/5 (halo z §3.2(c)); UJ8-27 r8 BLOCK 2/5 (proporcje Agi, brak talerza, szew) |
+| GRAF-API-011 weryfikacja UJ8-05/06 v2 (druga sesja) | w toku (sesja graficzna) | — |
+| GRAF-API-012 zaległe weryfikacje: UJ8-01 v3, UJ9-15 v2, UJ8-20 v2, UJ8-21 v2, UJ8-23 START v2, UJ9-17 v2, manifest eksportów | w toku (sesja graficzna, zlecenie 1b7fb36) | — |
+| STATUS_WERYFIKACJI_2026-12-10 lista poprawek dla drugiej sesji | aktualizowany po każdym FC, scalany przez orkiestratora | ostatnie scalenie 5cb6c87 |
+| GRAF-REGULY (sesja graficzna): dopis B-227 (zmiana kadru dla progu ust), dopis B-185 (pomylona ręka UJ9-01), nowy błąd „wykonawca zmienia metodę z paczki” | zlecony sesji graficznej | — |
+| BAZA-KUCHNI-SHA: M10_mirrored bez pliku i wzorcowego SHA-256 w repo (N2 z Eval PORZADKI-03) | w kolejce | — |
+| PRODUKCJA-sc7-sc8 generowanie klatek (druga sesja właściciela „Dot”, ECHO-248; przekazanie 21ffa34) | w toku poza AutoBot orkiestratora; weryfikacja w sesji graficznej | otwarte: kto prowadzi „nowy czat ZERO” — pytanie do właściciela |
