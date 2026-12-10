@@ -1380,3 +1380,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - PORZADKI-sc7-sc8-03 zamknięty, FC PRZYJĘTA f755fe2. Blok 26 opisuje stan stołu: talerz na podkładce i kubek ze sztućcami jak na M10, plus 3 puste kartki. Najsłabszy element: widelec z M10 trafia do klatki tylko przez obraz.
 - Druga sesja właściciela („Dot”) zostawiła przekazanie: media/grafika_wyniki/E01_sc7_sc8/PRZEKAZANIE_DOT_SC7_SC8.md (21ffa34). Według niego „nowy czat ZERO prowadzi produkcję i orkiestrację pozostałych klatek”, a Dot domyka tylko pozycje z tabeli „W toku”.
 - Rozbieżność do pilnowania: Dot planuje dla UJ8-11 poprawkę „wyłącznie w masce ust”. Paczka 01 §3.3 i §0.4 każą zrobić pełną regenerację, bo maska już zostawiła ślady, a w §3.3 jest zapis „No masks M1/M2”. Obowiązuje paczka. PORZADKI-sc7-sc8-04 pozwala dołączyć R5 jako wzór kadru, pozy i drzwi przy pełnej regeneracji. Poprawka samej maski ust będzie odrzucana przy weryfikacji (§0.4).
+
+### NOTA ORKIESTRATORA (2026-12-10) — PORZADKI-sc7-sc8-04: poszerzenie zakresu przed r2
+- Operator r1 (2a7698d) zgłosił dwie rozbieżności spoza allowlisty r1. Obie dotyczą GOAL:
+  1. Nagłówki §3.2 i §3.3 podają „pass 2 of 5”, a w (h) jest nazwa pliku `_v2`. Według STATUS_WERYFIKACJI kolejny przebieg to 3/5. Groziłoby to nadpisaniem przyjętej nazwy v2, co narusza §0.2 („nie nadpisuj, `_vN`”).
+  2. Warunek zaliczenia K-004 w REJESTR_UWAG („okna, parapet i Marek bez zmian”) jest sprzeczny z pełną regeneracją.
+- Decyzja techniczna, zakres r2 (bez pośredniego Evaluatora, który oceni r1 i r2 razem):
+  - nagłówki §3.2 i §3.3 oraz nazwy w (h) według stanu liczników z STATUS_WERYFIKACJI: następny przebieg i następne wolne `_vN`, bez nadpisywania istniejących plików;
+  - warunek K-004 przeformułowany na wymagania pełnej regeneracji: kadr i poza Marka jak we wzorze, proporcja filar/okno 0,27–0,36, brak śladów.
+  - Każda zmiana ze śladem „było → jest”.
