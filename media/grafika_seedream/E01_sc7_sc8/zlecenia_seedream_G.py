@@ -13,7 +13,7 @@ Uzycie (z katalogu glownego repo):
                                                                                        poprzednia proba ma w rejestrze status "blad"
 
 Zasady (zlecenie autobot/zlecenia/KLATKI-sc7-sc8-SEEDREAM-G.md, ECHO-258):
-- FIX i klasyfikacja wylacznie z sekcji G (STATUS w. 304-335) i akapitu "Wartosci ostateczne po r4/r5" (w. 362-366).
+- FIX i klasyfikacja wylacznie z sekcji G (STATUS w. 306-335) i akapitu "Wartosci ostateczne po r4/r5" (w. 364-368).
   Kazdy punkt promptu ma `fragment_zrodla`: doslowny fragment wiersza G; dry-run sprawdza, ze fragment stoi w tej linii.
 - Tryb `od_nowa` (19 klatek G): BEZ obrazu GPT tej klatki. Opis calego kadru = prompt klatki z briefu albo z paczki
   poprawek 01 (plik:linia, kotwica), z jawnymi podstawieniami (lista `podstawienia`), plus poprawki z wiersza G.
@@ -56,10 +56,10 @@ DEC = 'autobot/DECYZJE.md'
 BR = 'docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md'
 PP = 'media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md'
 CENA_ZR = 'docs/research/ZERO-RESEARCH-010-klatki-alternatywy/EVAL_r1.md'
-G_LINIE = (304, 335)      # wiersze tabeli G
-R5_LINIE = (362, 366)     # "Wartosci ostateczne po r4/r5"
-BILANS = {'od nowa': (345, 'Od nowa (19)'), 'drobna': (346, 'Drobna (8'), 'du': (347, 'DO USTALENIA: 1'),
-          'nie': (348, 'Seedream NIE: 4')}
+G_LINIE = (306, 337)      # wiersze tabeli G
+R5_LINIE = (364, 368)     # "Wartosci ostateczne po r4/r5"
+BILANS = {'od nowa': (347, 'Od nowa (19)'), 'drobna': (348, 'Drobna (8'), 'du': (349, 'DO USTALENIA: 1'),
+          'nie': (350, 'Seedream NIE: 4')}
 
 # --- Modele: --generuj tylko 5.5 (ECHO-258 pkt 3). Flash zostaje jako opcja dry-run (koszt porownawczy).
 MODELE = {
@@ -91,7 +91,7 @@ ROLA_MIEJSCE = 'look only, not its camera or layout'
 ROLA_KLATKA = 'look only, not its camera or people'
 REF = {
     'M09': (MIEJ + 'M09_UW_LABORATORIUM_TABLICA_glowny.jpg', 'the laboratory (look only, not its camera or layout)',
-            [(DEC, 1643, 'M09 i UJ7-01_start_v5'), (ST, 298, 'UJ9-15 v2, M09, VERA')]),
+            [(DEC, 1643, 'M09 i UJ7-01_start_v5'), (ST, 300, 'UJ9-15 v2, M09, VERA')]),
     'VERA': (POST + 'VERA_P2_35_glowny.jpg', 'Vera reference (face, hair, clothes)',
              [(BRF, 39, 'referencje Very i Marka'), (DEC, 1644, 'Very i Marka'), (DEC, 1722, 'S7/S8')]),
     'MAREK': (POST + 'DABROWSKI_P2_41_glowny.jpg', 'Marek reference (face, hair, clothes)',
@@ -116,7 +116,7 @@ REF = {
     'UJ7-01': ('media/scena5/klatki/UJ7-01_start_v5.jpg',
                'accepted earlier frame of the same room, Marta seen from behind: the desks, monitors and the black desk telephone, '
                'not its camera',
-               [(DEC, 1643, 'M09 i UJ7-01_start_v5'), (ST, 352, 'UJ7-01_start_v5 JEST na Git'), (DEC, 1717, 'S1 Marta')]),
+               [(DEC, 1643, 'M09 i UJ7-01_start_v5'), (ST, 354, 'UJ7-01_start_v5 JEST na Git'), (DEC, 1717, 'S1 Marta')]),
     'MARTA': ('media/scena5/klatki/UJ7-05_start_v4.jpg',
               'Marta reference (accepted earlier frame, three-quarter view): her face, hair and graphite jacket, and the black desk '
               'telephone; not its camera or pose',
@@ -167,7 +167,7 @@ NIEDOLACZONE = {
     'widok_S (M09_..._widok_S.jpg)': 'brak na liscie przyjetych G (zasady pkt 2); brief 4.1: pozostale widoki M09 niespojne - nie uzywac; drzwi opisane slowami',
     'DABROWSKI_P2_41_3_4_lewo.jpg': f'NIEPRZYJETA ({DEC}:1722 S7/S8; {INW}:10); usunieta z UJ8-04 i UJ8-21',
     'MARTA_38_* (arkusz postaci)': f'bez odbioru ({INW}:12); Marta z przyjetych klatek sc. 6 ({DEC}:1717) i z kadru wideo sc. 2 (OCZEKUJACE)',
-    'M10_KUCHNIA_VERA_MAREK_glowny.jpg': f'zastapiony pochodna M10_mirrored (odbicie lustrzane, {DEC}:1746); {ST}:320 '
+    'M10_KUCHNIA_VERA_MAREK_glowny.jpg': f'zastapiony pochodna M10_mirrored (odbicie lustrzane, {DEC}:1746); {ST}:322 '
                                          '"M10 glowny (orientacje podac slowami)" i "BEZ M10_mirrored" nieaktualne wg tej decyzji',
     'STYL/*': 'G dopuszcza; pominiete, wzorzec stylu jest w opisie i w referencjach (koszt wejsc)',
     'VERA w UJ8-21': 'Very nie ma w kadrze (brief blok 20: Marek alone); identyczny obraz osoby spoza kadru grozi dodaniem postaci',
@@ -178,7 +178,7 @@ GLOBALNE = [
     (' (target 1920x1080)', '', 'zlecenie: zakaz wymiarow w pikselach'),
     (', 1920x1080 pixels, RGB,', ',', 'zlecenie: zakaz wymiarow w pikselach'),
     ('the attached STYL frames and the attached input images', 'the attached input images', 'STYL nie jest dolaczany'),
-    ('black flats', 'black flat shoes', f'{ST}:363 (r5: "black flat shoes"); brief tab. postaci: czarne plaskie buty'),
+    ('black flats', 'black flat shoes', f'{ST}:365 (r5: "black flat shoes"); brief tab. postaci: czarne plaskie buty'),
 ]
 SLOWNIE = {'0.3': 'thirty centimetres', '0.5': 'half a metre', '0.9': 'ninety centimetres', '1.5': 'one and a half metres',
            '2': 'two metres', '2.5': 'two and a half metres', '3': 'three metres', '20cm': 'twenty centimetres'}
@@ -268,7 +268,7 @@ OD_NOWA = {
  'UJ8-01 START': dict(
     opis=(PP, 277, 'CAMERA K3'), neg=(PP, 283, 'readable equations'), refy=['M09'],
     podst=[('EDIT SCOPE: work on the attached image E01_SC07_UJ8-01_start.png from package 01; repaint only the chalk ledge and the '
-            'outer edge band of the wooden frame, and keep every other pixel identical. ', '', f'{ST}:304 "bez zdania EDIT SCOPE"; brak obrazu GPT'),
+            'outer edge band of the wooden frame, and keep every other pixel identical. ', '', f'{ST}:306 "bez zdania EDIT SCOPE"; brak obrazu GPT'),
            ('the attached STYL frames and the attached laboratory image M09', 'the attached laboratory reference image', 'STYL nie jest dolaczany'),
            ('the same as the attached M09 laboratory image', 'the same as the attached laboratory reference image', 'nazwa pliku poza promptem'),
            ('the abstract schematic of the attached image, line for line: the same rectangles, arrows, the small circle and the end ticks, '
@@ -276,31 +276,31 @@ OD_NOWA = {
             'brak obrazu GPT (ECHO-258); konflikt K-UJ8-01'),
            (', in their present places', '', 'odwolanie do obrazu GPT'),
            ('plaster wall as in M09,', 'plaster wall as in the attached laboratory reference image,', 'nazwa pliku poza promptem')],
-    fix=[(304, ['brązowe drewno ramy styka się z ochrowym tynkiem jedną czystą, ciepłą linią, bez jasnej, kremowej ani szarej linii 1 px'],
+    fix=[(306, ['brązowe drewno ramy styka się z ochrowym tynkiem jedną czystą, ciepłą linią, bez jasnej, kremowej ani szarej linii 1 px'],
           'On all four edges of the blackboard frame the brown wood of the frame meets the ochre plaster in one clean, warm line, '
           'with no light, cream or grey hairline.'),
-         (304, ['Rysunek tablicy (stan A), ochra ściany, drewno półki z obiema kredami'],
+         (306, ['Rysunek tablicy (stan A), ochra ściany, drewno półki z obiema kredami'],
           'The board drawing is in state A; the ochre wall; the wooden ledge with both chalk sticks.')],
-    negG=[], konflikt=[(304, 'Rysunek linia w linię jak w stanie A',
+    negG=[], konflikt=[(306, 'Rysunek linia w linię jak w stanie A',
           'G wymaga rysunku tablicy linia w linie z v3 (obraz GPT tej klatki), a ECHO-258 zakazuje obrazu GPT tej klatki; '
           'bez v3 rysunek tylko slowami')]),
  'UJ8-02 START': dict(
     opis=(BR, 292, 'CAMERA K1'), neg=(BR, 297, 'letters on the board'), refy=['M09', 'VERA', 'MAREK'],
     podst=[('Vera holds the yellow chalk in her RIGHT hand, lowered.', 'Vera holds the yellow chalk in her RIGHT hand.',
-            f'U6: {ST}:305 "ręka z kredą sięga tablicy" (zamiast "lowered")')],
-    fix=[(305, ['Vera kadr-LEWO w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni, naprzeciw przerwy między dwoma środkowymi '
+            f'U6: {ST}:307 "ręka z kredą sięga tablicy" (zamiast "lowered")')],
+    fix=[(307, ['Vera kadr-LEWO w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni, naprzeciw przerwy między dwoma środkowymi '
                 'prostokątami; ręka z kredą sięga tablicy, krzesła zostają za nią'],
           'Vera: frame-LEFT, within arm\'s reach, about half a metre from the board, opposite the gap between the two middle '
           'rectangles; her chalk hand reaches the board; the chairs stay behind her.'),
-         (305, ['kamera w narożniku przy oknie, na PRAWYM końcu tablicy, patrzy ukośnie w głąb (dwa punkty zbiegu)'],
+         (307, ['kamera w narożniku przy oknie, na PRAWYM końcu tablicy, patrzy ukośnie w głąb (dwa punkty zbiegu)'],
           'Camera K1: window corner at the RIGHT end of the board, looking diagonally into the depth (two vanishing points).'),
-         (305, ['długi blat z szufladami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy'],
+         (307, ['długi blat z szufladami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy'],
           'Long bench with drawers on the far wall, which meets the board wall in the far corner.'),
-         (305, ['jedyne drewniane drzwi, zamknięte, w ścianie kadr-LEWO równoległej do tablicy, bliżej kamery niż jej środek, '
+         (307, ['jedyne drewniane drzwi, zamknięte, w ścianie kadr-LEWO równoległej do tablicy, bliżej kamery niż jej środek, '
                 'klamka po prawej, zawiasy po lewej'],
           'The only door, wooden, closed: in the frame-LEFT wall parallel to the board, nearer the camera than that wall\'s '
           'middle; handle right, hinges left.')],
-    negG=[(305, ['drzwi na ścianie stykającej się z tablicą', 'blat naprzeciw tablicy', 'drugie drzwi'],
+    negG=[(307, ['drzwi na ścianie stykającej się z tablicą', 'blat naprzeciw tablicy', 'drugie drzwi'],
            'a door in the wall meeting the board, a bench opposite the board, a second door')],
     konflikt=[]),
  'UJ8-04 START': dict(
@@ -309,61 +309,61 @@ OD_NOWA = {
            ('the same proportion as in the attached accepted frame UJ8-10', 'the same proportion as in the attached accepted frame of '
             'the same laboratory', 'nazwa klatki poza promptem'),
            ('; the framing and Marek\'s pose as in the attached package-01 frame E01_SC07_UJ8-04_start.png, but with the narrow pillar '
-            'described below', '', f'{ST}:307 "BEZ v2 i BEZ P01"; kadr i poza opisane w SHOT')],
-    fix=[(307, ['Za barkami i w szczelinach włosów tylko nocna szyba albo wąski filar'],
+            'described below', '', f'{ST}:309 "BEZ v2 i BEZ P01"; kadr i poza opisane w SHOT')],
+    fix=[(309, ['Za barkami i w szczelinach włosów tylko nocna szyba albo wąski filar'],
           'Behind both shoulders and in the gaps of his hair only the dark night glass or the narrow wall pillar.'),
-         (307, ['Bez beżowej obwódki i pionowych smug', 'bez fragmentów ramy'],
+         (309, ['Bez beżowej obwódki i pionowych smug', 'bez fragmentów ramy'],
           'No beige outline and no vertical streaks around him, no pieces of a frame at his shoulders.'),
-         (307, ['Każde okno ma dokładnie jeden środkowy słupek i dwie równe kolumny szyb, bez „ducha” słupka'],
+         (309, ['Każde okno ma dokładnie jeden środkowy słupek i dwie równe kolumny szyb, bez „ducha” słupka'],
           'Each window has exactly one vertical centre bar and two equal columns of panes, with no faint ghost of a bar.'),
-         (307, ['Proporcja filar/okno 0,27–0,36 dla KAŻDEGO okna osobno'],
+         (309, ['Proporcja filar/okno 0,27–0,36 dla KAŻDEGO okna osobno'],
           'For EACH window separately the pillar is between about a quarter and about a third of that window\'s width.'),
-         (365, ['to CEL'], 'Both windows are about equally wide.'),
-         (307, ['Marek: twarz, włosy, koszula z kieszenią, zamknięte usta', 'wzrok kadr-LEWO. Kadr K2 zbliżenie, drzwi poza kadrem'],
+         (367, ['to CEL'], 'Both windows are about equally wide.'),
+         (309, ['Marek: twarz, włosy, koszula z kieszenią, zamknięte usta', 'wzrok kadr-LEWO. Kadr K2 zbliżenie, drzwi poza kadrem'],
           'Marek: face, hair, shirt with the pocket, closed mouth, eyes to frame-LEFT; K2 close-up; the door is outside the frame.')],
     negG=[], konflikt=[]),
  'UJ8-05-06 START': dict(
     opis=(BR, 364, 'CAMERA K1'), neg=(BR, 369, 'looking at each other'), refy=['M09', 'VERA', 'MAREK'],
     podst=[],
-    fix=[(308, ['kamera w narożniku przy oknie, na prawym końcu tablicy, patrzy ukośnie'],
+    fix=[(310, ['kamera w narożniku przy oknie, na prawym końcu tablicy, patrzy ukośnie'],
           'Camera K1 stands in the corner by the window at the right end of the blackboard and looks diagonally into the room.'),
-         (308, ['długi blat z szufladami, lampą i kartkami na dalszej ścianie, stykającej się w dalekim narożniku ze ścianą tablicy'],
+         (310, ['długi blat z szufladami, lampą i kartkami na dalszej ścianie, stykającej się w dalekim narożniku ze ścianą tablicy'],
           'The long bench with drawers, a lamp and sheets of paper stands along the far wall, which meets the blackboard wall in the far corner.'),
-         (308, ['jedyne drzwi, zamknięte (klamka prawo, zawiasy lewo), w ścianie kadr-LEWO równoległej do tablicy, bliżej kamery niż jej środek'],
+         (310, ['jedyne drzwi, zamknięte (klamka prawo, zawiasy lewo), w ścianie kadr-LEWO równoległej do tablicy, bliżej kamery niż jej środek'],
           'The only door, closed (handle on the right, hinges on the left), is in the frame-LEFT wall parallel to the blackboard, '
           'closer to the camera than the middle of that wall.'),
-         (308, ['Dwa puste drewniane krzesła ok. 1,5 m przed tablicą, siedziskami do niej, za postaciami'],
+         (310, ['Dwa puste drewniane krzesła ok. 1,5 m przed tablicą, siedziskami do niej, za postaciami'],
           'Two empty wooden chairs stand about one and a half metres in front of the blackboard, seats facing it, behind the two people.'),
-         (308, ['Vera i Marek (twarze, ubrania, pozy, zamknięte usta, kreda w prawych rękach), tablica w stanie B'],
+         (310, ['Vera i Marek (twarze, ubrania, pozy, zamknięte usta, kreda w prawych rękach), tablica w stanie B'],
           'Vera and Marek have closed mouths and hold the chalk in their right hands; the board is in state B.')],
     negG=[], konflikt=[]),
  'UJ8-08 START': dict(
     opis=(BR, 422, 'CAMERA K2'), neg=(BR, 427, 'Vera in the foreground'), refy=['M09', 'VERA', 'MAREK'], podst=[],
-    fix=[(309, ['Krzesło Very tuż obok krzesła Marka (na lewo od niego): ok. 0,5 m między środkami siedzisk, wąska szczelina'],
+    fix=[(311, ['Krzesło Very tuż obok krzesła Marka (na lewo od niego): ok. 0,5 m między środkami siedzisk, wąska szczelina'],
           'Vera\'s chair stands right next to Marek\'s chair, on his left: about half a metre between the seat centres, a narrow gap.'),
-         (309, ['oba krzesła ok. 1,5 m od tablicy; Vera nieostra, patrzy na Marka'],
+         (311, ['oba krzesła ok. 1,5 m od tablicy; Vera nieostra, patrzy na Marka'],
           'Both chairs stand about one and a half metres from the blackboard; Vera is out of focus and looks at Marek.'),
-         (309, ['Tablica w stanie B: krótka biała strzałka i żółty ✓ między dwoma środkowymi prostokątami'],
+         (311, ['Tablica w stanie B: krótka biała strzałka i żółty ✓ między dwoma środkowymi prostokątami'],
           'Board state B: a short white arrow and a yellow tick mark between the two middle rectangles.'),
-         (363, ['czarne płaskie buty, bez obcasa'], 'Vera wears black flat shoes without heels, not pumps.'),
-         (309, ['Marek (patrzy w lewo i w górę, nie na Verę; usta zamknięte', 'dwie dłonie na kolanach', 'kreda na półce (biała i żółta)'],
+         (365, ['czarne płaskie buty, bez obcasa'], 'Vera wears black flat shoes without heels, not pumps.'),
+         (311, ['Marek (patrzy w lewo i w górę, nie na Verę; usta zamknięte', 'dwie dłonie na kolanach', 'kreda na półce (biała i żółta)'],
           'Marek looks left and up, not at Vera, mouth closed, both hands on his knees; the white and the yellow chalk lie on the ledge.')],
     negG=[], konflikt=[]),
  'UJ8-11 START': dict(
     opis=(PP, 432, 'CAMERA K4'), neg=(PP, 442, 'text, letters'), refy=['M09', 'VERA', 'MAREK'],
     podst=[('; the framing and the poses as in the attached package-01 frame E01_SC07_UJ8-11_start.png, but with the door moved to the '
-            'LEFT half as described below', '', f'{ST}:311 ODP tylko jako przewodnik; ECHO-258 bez obrazu GPT'),
+            'LEFT half as described below', '', f'{ST}:313 ODP tylko jako przewodnik; ECHO-258 bez obrazu GPT'),
            ('at about x 450 of 1920', 'a little less than a quarter of the frame width from the left edge', 'zakaz pikseli; 450/1920'),
            ('at about x 860 of 1920', 'a little less than half of the frame width from the left edge', 'zakaz pikseli; 860/1920'),
            ('at about x 800, y 510', 'a little left of that edge, at about mid-height of the frame', 'zakaz pikseli; 800/1920, 510/1080')],
-    fix=[(311, ['Neutralne, poziome usta Very w samej generacji'], 'Vera\'s mouth is neutral, closed and horizontal.'),
-         (311, ['Drzwi w LEWEJ połowie kadru', 'ok. 0,9 m'],
+    fix=[(313, ['Neutralne, poziome usta Very w samej generacji'], 'Vera\'s mouth is neutral, closed and horizontal.'),
+         (313, ['Drzwi w LEWEJ połowie kadru', 'ok. 0,9 m'],
           'The door is in the LEFT half of the frame; its leaf is about ninety centimetres wide.'),
-         (311, ['między ościeżem okna a futryną ≥ ok. 60 px gładkiej ściany'],
+         (313, ['między ościeżem okna a futryną ≥ ok. 60 px gładkiej ściany'],
           'A strip of plain wall separates the window reveal from the door frame.'),
-         (311, ['gładka ściana, bez drzwi i futryny'],
+         (313, ['gładka ściana, bez drzwi i futryny'],
           'The RIGHT half of the frame behind Marek is a plain wall, with no door and no door frame.'),
-         (311, ['okno przy lewej krawędzi, Vera po lewej i Marek po prawej, pozy, krzesła, ubrania, oboje z zamkniętymi ustami (nikt nie mówi)'],
+         (313, ['okno przy lewej krawędzi, Vera po lewej i Marek po prawej, pozy, krzesła, ubrania, oboje z zamkniętymi ustami (nikt nie mówi)'],
           'The window is at the left edge; Vera on the left and Marek on the right sit on chairs, both with closed mouths.')],
     negG=[], konflikt=[]),
  'UJ8-16 START': dict(
@@ -375,41 +375,41 @@ OD_NOWA = {
             'SHOT: medium shot: Marek stands at the laboratory bench, turned to it, face in three-quarter view from the '
             'front-right, eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands; Vera sits farther '
             'away at the LEFT frame edge, softly out of focus, looking at him. Matter-of-fact face.',
-            f'skrot sformulowania; "mouth closed" stoi doslownie w poprawce {ST}:316 ("Marek\'s mouth is closed")'),
+            f'skrot sformulowania; "mouth closed" stoi doslownie w poprawce {ST}:318 ("Marek\'s mouth is closed")'),
            ('dark-graphite straight trousers; black flats; no apron', 'dark-graphite straight trousers; no apron',
-            f'"black flat shoes" stoi doslownie w poprawce {ST}:363 ("Vera wears black flat shoes")')],
-    fix=[(316, ['Oba krzesła ok. 1,5 m od ściany z tablicą'],
+            f'"black flat shoes" stoi doslownie w poprawce {ST}:365 ("Vera wears black flat shoes")')],
+    fix=[(318, ['Oba krzesła ok. 1,5 m od ściany z tablicą'],
           'Both wooden chairs stand about one and a half metres from the blackboard wall.'),
-         (363, ['czarne płaskie buty, bez obcasa'], 'Vera wears black flat shoes without heels, not pumps.'),
-         (316, ['Usta Marka zamknięte, zalecenie szerokość ≥ 40 px'],
+         (365, ['czarne płaskie buty, bez obcasa'], 'Vera wears black flat shoes without heels, not pumps.'),
+         (318, ['Usta Marka zamknięte, zalecenie szerokość ≥ 40 px'],
           'Marek\'s mouth is closed, lips together, drawn at its natural full width.'),
-         (316, ['tablica przy lewej krawędzi, dwa okna, drzwi (zawiasy po lewej, klamka po prawej), blat zachodni z prawej'],
+         (318, ['tablica przy lewej krawędzi, dwa okna, drzwi (zawiasy po lewej, klamka po prawej), blat zachodni z prawej'],
           'Layout: the blackboard along the LEFT frame edge, two windows, the closed door (hinges left, handle right), the '
           'laboratory bench frame-RIGHT.'),
-         (316, ['Marek (twarz, koszula, dłonie na stosie)'], 'Marek\'s hands rest on the pile of paper sheets.')],
+         (318, ['Marek (twarz, koszula, dłonie na stosie)'], 'Marek\'s hands rest on the pile of paper sheets.')],
     negG=[], konflikt=[]),
  'UJ8-17 START': dict(
     opis=(BR, 648, 'CAMERA K1'), neg=(BR, 653, 'open door'), refy=['M09', 'VERA', 'MAREK'], podst=[],
-    fix=[(317, ['Na ścianie okien (wschodniej) dwa okna z filarem jak w M09/K2, zamiast trzech'],
+    fix=[(319, ['Na ścianie okien (wschodniej) dwa okna z filarem jak w M09/K2, zamiast trzech'],
           'On the window wall there are two windows with a wall pillar between them, not three windows.'),
-         (317, ['w stanie B: biała strzałka i żółty ✓ między środkowymi prostokątami; bez pseudoznaków'],
+         (319, ['w stanie B: biała strzałka i żółty ✓ między środkowymi prostokątami; bez pseudoznaków'],
           'The blackboard is in state B: a white arrow and a yellow tick mark between the middle rectangles; no letter-like marks.'),
-         (317, ['Krzesła ok. 1,5 m od tablicy'], 'The chairs stand about one and a half metres from the blackboard.'),
-         (317, ['Vera (zgodna ze wzorcem), Marek w tle, drzwi zamknięte w głębi (zawiasy po lewej, klamka po prawej), dwie kredy na półce'],
+         (319, ['Krzesła ok. 1,5 m od tablicy'], 'The chairs stand about one and a half metres from the blackboard.'),
+         (319, ['Vera (zgodna ze wzorcem), Marek w tle, drzwi zamknięte w głębi (zawiasy po lewej, klamka po prawej), dwie kredy na półce'],
           'Marek is in the background; the closed door in the depth (hinges on the left, handle on the right); two chalk sticks on the ledge.')],
     negG=[], konflikt=[]),
  'UJ8-18 START': dict(
     opis=(BR, 682, 'CAMERA K2'), neg=(BR, 687, 'Vera close to camera'), refy=['M09', 'VERA', 'MAREK'], podst=[],
-    fix=[(318, ['Usunąć brązową, schodkową łatę wokół kartek i lewej dłoni Marka'],
+    fix=[(320, ['Usunąć brązową, schodkową łatę wokół kartek i lewej dłoni Marka'],
           'No brown stepped patch around the papers and Marek\'s left hand.'),
-         (318, ['odsłonić biodro i lewą nogę Very (granatowa bluzka, grafitowe spodnie) oraz tło drzwi; krawędź kartek ostra, bez obwódki'],
+         (320, ['odsłonić biodro i lewą nogę Very (granatowa bluzka, grafitowe spodnie) oraz tło drzwi; krawędź kartek ostra, bez obwódki'],
           'Vera\'s hip and left leg (navy top, graphite trousers) and the door behind her are visible; the edge of the papers is sharp, with no outline.'),
-         (318, ['Stolik z lampką: HD x 735–1105'],
+         (320, ['Stolik z lampką: HD x 735–1105'],
           'The small table with a lamp stands between about two fifths and three fifths of the frame width from the left edge.'),
-         (318, ['Blat zachodni: dolna krawędź przy HD x≈870'],
+         (320, ['Blat zachodni: dolna krawędź przy HD x≈870'],
           'The lower end of the west bench reaches to a little left of the middle of the frame.'),
-         (318, ['Krzesła ok. 1,5 m od tablicy'], 'The chairs stand about one and a half metres from the blackboard.'),
-         (318, ['Stos kartek w lewej dłoni Marka (5 palców), prawa dłoń, drzwi (zawiasy po lewej, klamka po prawej), dwie kredy'],
+         (320, ['Krzesła ok. 1,5 m od tablicy'], 'The chairs stand about one and a half metres from the blackboard.'),
+         (320, ['Stos kartek w lewej dłoni Marka (5 palców), prawa dłoń, drzwi (zawiasy po lewej, klamka po prawej), dwie kredy'],
           'Marek holds the pile of papers in his left hand with five fingers; his right hand, the door (hinges on the left, handle '
           'on the right) and two chalk sticks are visible.')],
     negG=[], konflikt=[]),
@@ -418,100 +418,100 @@ OD_NOWA = {
     refy=['MAREK', 'M10_MIRR', 'UJ8-22', 'UJ8-25', 'UJ8-26', 'UJ8-30'],
     podst=[('the attached M10_mirrored image (already mirrored', 'the attached mirrored kitchen reference image (already mirrored',
             'nazwa pliku poza promptem; obraz = pochodna M10_mirrored (DEC w. 1746)')],
-    fix=[(320, ['Marek na TYLNYM krześle okrągłego stołu, między stołem a kredensem, z kredensem tuż za plecami'],
+    fix=[(322, ['Marek na TYLNYM krześle okrągłego stołu, między stołem a kredensem, z kredensem tuż za plecami'],
           'Marek sits on the BACK chair of the round table, between the table and the dresser, with the dresser right behind his back.'),
-         (320, ['Krzesło od strony przejścia, po lewej, ma być puste'], 'The chair on the doorway side, on the left, is empty.'),
-         (320, ['Ściana tylna od lewej: lodówka, okrągła makata z krzesełkiem dziecięcym pod nią i na PRAWO od niej, obraz, włącznik, przejście'],
+         (322, ['Krzesło od strony przejścia, po lewej, ma być puste'], 'The chair on the doorway side, on the left, is empty.'),
+         (322, ['Ściana tylna od lewej: lodówka, okrągła makata z krzesełkiem dziecięcym pod nią i na PRAWO od niej, obraz, włącznik, przejście'],
           'The back wall from the left: the refrigerator, a round wall hanging with the child\'s high chair below it and to its RIGHT, '
           'a picture, a light switch, the doorway.'),
-         (320, ['ściana lodówka–przejście węższa niż otwór przejścia z ościeżnicą (≈0,8'],
+         (322, ['ściana lodówka–przejście węższa niż otwór przejścia z ościeżnicą (≈0,8'],
           'The wall between the refrigerator and the doorway is narrower than the doorway opening with its frame (about four fifths of it).'),
-         (320, ['Ujęcie ¾. Usta zamknięte, w całości widoczne'], 'Three-quarter view; his mouth closed and fully visible.'),
-         (320, ['Wzrok w dół, na TRZY kartki w LEWEJ ręce'], 'His eyes look down at the THREE sheets of paper in his LEFT hand.')],
-    negG=[(320, ['Nie: Marek na lewym krześle, wycinek ani powiększenie, tekst'], 'Marek on the left chair, a cropped or enlarged view, text')],
+         (322, ['Ujęcie ¾. Usta zamknięte, w całości widoczne'], 'Three-quarter view; his mouth closed and fully visible.'),
+         (322, ['Wzrok w dół, na TRZY kartki w LEWEJ ręce'], 'His eyes look down at the THREE sheets of paper in his LEFT hand.')],
+    negG=[(322, ['Nie: Marek na lewym krześle, wycinek ani powiększenie, tekst'], 'Marek on the left chair, a cropped or enlarged view, text')],
     konflikt=[]),
  'UJ9-02 START': dict(
     opis=(PP, 900, 'CAMERA: static'), neg=(PP, 906, 'brand name on monitors'), refy=['M02_S_V5', 'SALA', 'DYZURNA', 'DYZURNA_34'],
     podst=[('the attached STYL frames;', 'the attached input images;', 'STYL nie jest dolaczany'),
            ('the attached full-room board REF_sala_pelna_FINAL', 'the attached sheet of room views', 'nazwa pliku poza promptem'),
            ('the attached image M02_PSE_SALA_PL_widok_S_v5', 'the attached back-wall image', 'nazwa pliku poza promptem')],
-    fix=[(327, ['Plan średni od pasa, dyżurna przy swoim biurku w ostatnim rzędzie, przy tylnej ścianie, obok swojego pustego krzesła; '
+    fix=[(329, ['Plan średni od pasa, dyżurna przy swoim biurku w ostatnim rzędzie, przy tylnej ścianie, obok swojego pustego krzesła; '
                 'ujęcie ¾, wzrok kadr-LEWO'],
           'Medium shot from the waist up: the duty officer at her own desk in the last row by the back wall, next to her own empty '
           'chair; three-quarter view, eyes to frame-LEFT.'),
-         (327, ['Tło: tylna ściana z długim oknem wewnętrznym, nieostra; szklane drzwi poza kadrem'],
+         (329, ['Tło: tylna ściana z długim oknem wewnętrznym, nieostra; szklane drzwi poza kadrem'],
           'Background: the back wall with the long interior window, out of focus; the glass doors are outside the frame.'),
-         (327, ['W tle dokładnie 2 siedzących operatorów przy sąsiednich biurkach, przodem do kamery'],
+         (329, ['W tle dokładnie 2 siedzących operatorów przy sąsiednich biurkach, przodem do kamery'],
           'In the background exactly two seated operators at the neighbouring desks, facing the camera.'),
-         (327, ['każde widoczne krzesło zajęte, z wyjątkiem jej własnego'], 'Every visible chair is occupied except her own.'),
-         (327, ['Czyste tyły monitorów, ciągłe linie barków', 'Ramki monitorów bez logo'],
+         (329, ['każde widoczne krzesło zajęte, z wyjątkiem jej własnego'], 'Every visible chair is occupied except her own.'),
+         (329, ['Czyste tyły monitorów, ciągłe linie barków', 'Ramki monitorów bez logo'],
           'Clean backs of the monitors, continuous shoulder lines; monitor bezels without logos.'),
-         (327, ['Usta zamknięte, ≥ 40 px szerokości'], 'Her mouth is closed, drawn at its natural full width.')],
+         (329, ['Usta zamknięte, ≥ 40 px szerokości'], 'Her mouth is closed, drawn at its natural full width.')],
     negG=[], konflikt=[]),
  'UJ9-03 START': dict(
     opis=(BR, 1115, 'SHOT (START FRAME)'), neg=(BR, 1120, 'text, letters'), refy=['MARTA', 'UJ7-01', 'SALA', 'UJ9-15'],
     podst=[('(as in the attached scene-6 frames)', '(as in the attached earlier frames of this room)', f'nazwa sceny poza promptem; klatki sc. 6 dolaczone ({DEC}:1717)')],
-    fix=[(328, ['Marta z krzesłem na wprost swoich dwóch monitorów', 'klawiatura przed nią'],
+    fix=[(330, ['Marta z krzesłem na wprost swoich dwóch monitorów', 'klawiatura przed nią'],
           'Marta sits with her chair straight in front of her own two monitors, the keyboard in front of her.'),
-         (328, ['Jej telefon po jej PRAWEJ stronie'], 'Her telephone is on her RIGHT side.'),
-         (328, ['Usunąć kartkę z pustego biurka'], 'There is no sheet of paper on the empty desk.')],
+         (330, ['Jej telefon po jej PRAWEJ stronie'], 'Her telephone is on her RIGHT side.'),
+         (330, ['Usunąć kartkę z pustego biurka'], 'There is no sheet of paper on the empty desk.')],
     negG=[], konflikt=[]),
  'UJ9-04 START': dict(
     opis=(BR, 1152, 'SHOT: medium shot'), neg=(BR, 1157, 'text, letters'), refy=MARTA_STOI,
     podst=[('(as in the attached scene-6 frames)', '(as in the attached earlier frames of this room)', f'nazwa sceny poza promptem; klatki sc. 6 dolaczone ({DEC}:1717)')],
-    fix=[(329, ['Rzędy biurek przodem do telebimu (operatorzy zwróceni w lewo kadru), wolny pas przy oknach'],
+    fix=[(331, ['Rzędy biurek przodem do telebimu (operatorzy zwróceni w lewo kadru), wolny pas przy oknach'],
           'The rows of desks face the wall screen (the operators are turned to frame-LEFT); a free strip of floor by the windows.'),
-         (329, ['Ramki monitorów bez znaków'], 'Monitor bezels without any marks.'),
-         (329, ['telefon biurkowy przy pustym stanowisku obok, bez telefonu ściennego'],
+         (331, ['Ramki monitorów bez znaków'], 'Monitor bezels without any marks.'),
+         (331, ['telefon biurkowy przy pustym stanowisku obok, bez telefonu ściennego'],
           'The desk telephone stands at the empty desk next to her; there is no wall telephone.'),
-         (329, ['W oknie bez rozpoznawalnego budynku (DU-1)'], 'No recognisable building in the windows.'),
-         (329, ['Marta w prawej połowie kadru, ¾ w lewo, usta zamknięte'],
+         (331, ['W oknie bez rozpoznawalnego budynku (DU-1)'], 'No recognisable building in the windows.'),
+         (331, ['Marta w prawej połowie kadru, ¾ w lewo, usta zamknięte'],
           'Marta is in the right half of the frame, three-quarter view to the left, mouth closed.')],
-    negG=[], konflikt=[(329, 'ręce wzdłuż ciała', 'G "Czego nie ruszac": rece wzdluz ciala (OCENA P01-d); brief blok 33 (ECHO-224): '
+    negG=[], konflikt=[(331, 'ręce wzdłuż ciała', 'G "Czego nie ruszac": rece wzdluz ciala (OCENA P01-d); brief blok 33 (ECHO-224): '
                          'prawa dlon tuz nad sluchawka, lewa reka wzdluz ciala; prompt wg briefu, do rozstrzygniecia')]),
  'UJ9-05 START': dict(
     opis=(BR, 1179, 'SHOT: close-up'), neg=(BR, 1184, 'text, letters'), refy=MARTA_STOI,
     podst=[('(as in the attached scene-6 frames)', '(as in the attached earlier frames of this room)', f'nazwa sceny poza promptem; klatki sc. 6 dolaczone ({DEC}:1717)'),
            ('from the same side as the attached UJ9-04 image', 'from the same side as the wide shot of her at the empty desk '
             '(camera in the central aisle at the left end of the console)', f'UJ9-04 odrzucona; strona kamery z briefu {BR}:1152')],
-    fix=[(330, ['Palce prawej dłoni połączone z dłonią i z uniesionym prawym przedramieniem'],
+    fix=[(332, ['Palce prawej dłoni połączone z dłonią i z uniesionym prawym przedramieniem'],
           'The fingers of her right hand are joined to the hand and to the raised right forearm.'),
-         (330, ['Przewód ciągły, usta i bliższy policzek widoczne'], 'The cord is continuous; her mouth and the nearer cheek are visible.'),
-         (330, ['W oknie bez rozpoznawalnego budynku (DU-1)'], 'No recognisable building in the windows.'),
-         (330, ['Zamknięte usta (TRUE)'], 'Her mouth is closed.')],
+         (332, ['Przewód ciągły, usta i bliższy policzek widoczne'], 'The cord is continuous; her mouth and the nearer cheek are visible.'),
+         (332, ['W oknie bez rozpoznawalnego budynku (DU-1)'], 'No recognisable building in the windows.'),
+         (332, ['Zamknięte usta (TRUE)'], 'Her mouth is closed.')],
     negG=[], konflikt=[]),
  'UJ9-06 START': dict(
     opis=(BR, 1206, 'SHOT: big close-up'), neg=(BR, 1211, 'text, letters'), refy=MARTA_STOI,
     podst=[('(as in the attached scene-6 frames)', '(as in the attached earlier frames of this room)', f'nazwa sceny poza promptem; klatki sc. 6 dolaczone ({DEC}:1717)')],
-    fix=[(331, ['Duże zbliżenie twarzy (od brody do czoła)'], 'Big close-up of her face, from the chin to the forehead.'),
-         (331, ['Tło jednolicie rozmyte, ściana lub okno: bez czytelnej mapy Polski, bez telebimu, bez drugiego aparatu', 'bez pustych krzeseł'],
+    fix=[(333, ['Duże zbliżenie twarzy (od brody do czoła)'], 'Big close-up of her face, from the chin to the forehead.'),
+         (333, ['Tło jednolicie rozmyte, ściana lub okno: bez czytelnej mapy Polski, bez telebimu, bez drugiego aparatu', 'bez pustych krzeseł'],
           'The background is evenly blurred wall or window: no readable map of Poland, no wall screen, no second telephone, no empty chairs.'),
-         (331, ['Słuchawka widoczna tylko krawędzią, za prawym policzkiem'], 'The handset shows only as an edge behind her right cheek.')],
+         (333, ['Słuchawka widoczna tylko krawędzią, za prawym policzkiem'], 'The handset shows only as an edge behind her right cheek.')],
     negG=[], konflikt=[]),
  'UJ9-07 START': dict(
     opis=(BR, 1233, 'SHOT: chest-up'), neg=(BR, 1238, 'text, letters'), refy=MARTA_STOI,
     podst=[('(as in the attached scene-6 frames)', '(as in the attached earlier frames of this room)', f'nazwa sceny poza promptem; klatki sc. 6 dolaczone ({DEC}:1717)'),
-           ('than in the attached UJ9-04 image', 'than in the wide shot of her at the empty desk', f'{ST}:332 BEZ UJ9-04')],
-    fix=[(332, ['Dłoń połączona z przedramieniem, usta wolne i widoczne, prawa ręka przy prawym uchu'],
+           ('than in the attached UJ9-04 image', 'than in the wide shot of her at the empty desk', f'{ST}:334 BEZ UJ9-04')],
+    fix=[(334, ['Dłoń połączona z przedramieniem, usta wolne i widoczne, prawa ręka przy prawym uchu'],
           'Her hand is joined to the forearm, her mouth free and visible, her right hand at her right ear.'),
          ((INW, 71), ['czarna obudowa, słuchawka wzdłuż LEWEGO boku, spiralny przewód'],
           'The desk telephone is black; its empty hook runs along the LEFT side of the base; the cord is coiled.')],
     negG=[], konflikt=[],
-    rozstrzygniete=[{'zrodlo': f'{ST}:332', 'fragment_zrodla': 'pusta wnęka na słuchawkę z prawej, gładka jasnoszara słuchawka',
+    rozstrzygniete=[{'zrodlo': f'{ST}:334', 'fragment_zrodla': 'pusta wnęka na słuchawkę z prawej, gładka jasnoszara słuchawka',
                      'rozstrzygniecie': f'S3 ({DEC}:1720; {INW}:71): obowiazuje KS8 w. 277 - czarny telefon, sluchawka wzdluz '
                                         'LEWEGO boku, spiralny przewod; fragment G nie wchodzi do promptu'}]),
  'UJ9-16 START': dict(
     opis=(PP, 967, 'THE OBJECT'), neg=(PP, 973, 'open cabinet door'), refy=['M02_V6', 'S2H', 'SALA'],
     podst=[('the same cabinet as in the attached frame S2-H and in the attached package-01 image',
-            'the same cabinet as in the attached frame from the earlier scene', f'{ST}:334 ODP P01 wylaczony (ECHO-258)')],
-    fix=[(334, ['Ta sama szafa widziana z przodu-PRAWEJ, z wysokości siedzącej osoby, lekko z dołu'],
+            'the same cabinet as in the attached frame from the earlier scene', f'{ST}:336 ODP P01 wylaczony (ECHO-258)')],
+    fix=[(336, ['Ta sama szafa widziana z przodu-PRAWEJ, z wysokości siedzącej osoby, lekko z dołu'],
           'The same cabinet seen from its front-RIGHT, from the eye height of a seated person, slightly from below.'),
-         (334, ['Widoczny wąski pas prawego boku, lewy bok niewidoczny'],
+         (336, ['Widoczny wąski pas prawego boku, lewy bok niewidoczny'],
           'A narrow strip of the cabinet\'s right side panel is visible; the left side panel is not visible.'),
-         (334, ['Górna krawędź lekko opada ku lewej stronie kadru'], 'The top edge of the cabinet slopes gently down toward frame-LEFT.'),
-         (334, ['Roślina z lewej, nieostry skraj zielonej mapy przy prawej krawędzi'],
+         (336, ['Górna krawędź lekko opada ku lewej stronie kadru'], 'The top edge of the cabinet slopes gently down toward frame-LEFT.'),
+         (336, ['Roślina z lewej, nieostry skraj zielonej mapy przy prawej krawędzi'],
           'The plant at frame-LEFT; a soft, out-of-focus edge of the green map at the frame-RIGHT edge.'),
-         (334, ['Dwa uchwyty, skrzynka na górze, gładka tabliczka, model szafy jak w S2-H, domknięte skrzydła. Brak teczki, osób i tekstu.'],
+         (336, ['Dwa uchwyty, skrzynka na górze, gładka tabliczka, model szafy jak w S2-H, domknięte skrzydła. Brak teczki, osób i tekstu.'],
           'Two vertical handles, a small box on top, a plain smooth plate, the cabinet model of the earlier-scene frame, '
           'both doors closed. No folder, no people, no text.')],
     negG=[], konflikt=[]),
@@ -519,13 +519,13 @@ OD_NOWA = {
 
 # --- Blokady w KODZIE (kod 2): klatka -> (powod, plik, linia, kotwica)
 DU3 = ['UJ8-09 START', 'UJ8-13 START', 'UJ8-15 START', 'UJ8-23 START', 'UJ8-24 START', 'UJ8-27 START', 'UJ8-29 START', 'UJ9-01 START']
-BLOKADY = {'UJ8-03 START': ('wylaczona z generacji do tematu SEEDREAM-UJ8-03-PRZEKLAD (1ae0e85)', ST, 306, '1ae0e85'),
-           'UJ8-23 KONIEC': ('czeka na przyjecie UJ8-23 START v3', ST, 322, 'WSTRZYMANA'),
-           'UJ9-10 START': ('DU-2: domyslnie nie generowac', ST, 333, 'DU-2'),
-           'UJ8-12 START': ('Seedream NIE: edycja lokalna (1d48255 pkt 3)', ST, 312, '**NIE**'),
-           'UJ9-17 START': ('Seedream NIE: edycja lokalna (1d48255 pkt 3)', ST, 335, '**NIE**'),
-           'UJ8-14 START': ('Seedream NIE: obraz OK, tylko paczka (1d48255 pkt 2)', ST, 314, '**NIE**'),
-           'UJ8-20 START': ('Seedream NIE: obraz OK, tylko paczka (1d48255 pkt 2)', ST, 319, '**NIE**')}
+BLOKADY = {'UJ8-03 START': ('wylaczona z generacji do tematu SEEDREAM-UJ8-03-PRZEKLAD (1ae0e85)', ST, 308, '1ae0e85'),
+           'UJ8-23 KONIEC': ('czeka na przyjecie UJ8-23 START v3', ST, 324, 'WSTRZYMANA'),
+           'UJ9-10 START': ('DU-2: domyslnie nie generowac', ST, 335, 'DU-2'),
+           'UJ8-12 START': ('Seedream NIE: edycja lokalna (1d48255 pkt 3)', ST, 314, '**NIE**'),
+           'UJ9-17 START': ('Seedream NIE: edycja lokalna (1d48255 pkt 3)', ST, 337, '**NIE**'),
+           'UJ8-14 START': ('Seedream NIE: obraz OK, tylko paczka (1d48255 pkt 2)', ST, 316, '**NIE**'),
+           'UJ8-20 START': ('Seedream NIE: obraz OK, tylko paczka (1d48255 pkt 2)', ST, 321, '**NIE**')}
 # Pytania do wlasciciela (inwentarz par. 6; w REJESTR_TEMATOW "Q98-Q102"): klatki, ktorych dotycza, NIE sa odblokowane.
 BLOKADY['UJ9-02 START'] = ('pytania do wlasciciela: S4 dyzurna, S5 tylna sciana, przyjecie DYZURNA_30 (inwentarz par. 6 pkt 1, 2, 4)',
                            INW, 78, 'S4, dyżurna')
@@ -533,8 +533,8 @@ BLOKADY['UJ9-04 START'] = ('pytania do wlasciciela: DU-1 Palac w oknie i rece Ma
                            'UJ9-04, ręce Marty')
 BLOKADY['UJ9-05 START'] = ('pytanie do wlasciciela: DU-1 Palac w oknie (inwentarz par. 6 pkt 3)', INW, 80, 'DU-1, Pałac Kultury')
 for _k in DU3:
-    BLOKADY[_k] = ('DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)', ST, 340, 'DU-3. Edycje maską')
-BLOKADY_ZDJETE = {}   # D6 zdjete: G pkt (g) w. 348/352 i ECHO-224; brak wpisow D6 w BLOKADY (UJ9-10 tylko DU-2)
+    BLOKADY[_k] = ('DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)', ST, 342, 'DU-3. Edycje maską')
+BLOKADY_ZDJETE = {}   # D6 zdjete: G pkt (g) w. 350/354 i ECHO-224; brak wpisow D6 w BLOKADY (UJ9-10 tylko DU-2)
 D6_ZDJETE = {'UJ9-04 START', 'UJ9-05 START', 'UJ9-06 START', 'UJ9-07 START'}
 PL = re.compile('[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]')
 ZAKAZANE_W_PROMPCIE = [r'\d+(?:[.,]\d+)?\s*(?:px|pixels?|cm|m)\b', r'\b\d{3,4}\s*[x×]\s*\d{3,4}\b', r'\bpixels?\b',
@@ -796,7 +796,7 @@ def kontrola(d):
         if re.search(r'\byoung child\b', p) and re.search(r'\b\d+\s*(?:-?\s*years?|-year)', p):
             bledy.append(f'{lab}: wiek dziecka liczba (ECHO-223)')
         if 'dark-graphite straight trousers' in p and 'black flat shoes' not in p:
-            bledy.append(f'{lab}: buty Very bez "black flat shoes" ({ST}:363)')
+            bledy.append(f'{lab}: buty Very bez "black flat shoes" ({ST}:365)')
         if len(z['obrazy_zadania']) > MODELE[MODEL]['limit_referencji']:
             bledy.append(f'{lab}: za duzo obrazow wejsciowych')
         if any('blad' in k for k in z['konflikty']):
@@ -809,7 +809,7 @@ def kontrola(d):
         if w * 9 != h * 16:
             bledy.append(f'{lab}: size nie 16:9')
         if lab == 'UJ8-02 START' and re.search(r'\blowered\b', p):
-            bledy.append(f'{lab}: "lowered" sprzeczne z {ST}:305 "ręka z kredą sięga tablicy" (U6)')
+            bledy.append(f'{lab}: "lowered" sprzeczne z {ST}:307 "ręka z kredą sięga tablicy" (U6)')
         if z['slowa'] != slowa(p) or z['za_dlugi'] != (z['slowa'] > LIMIT_SLOW):
             bledy.append(f'{lab}: niespojna liczba slow')
     uzyte = {x['bylo'] for z in g.values() for x in z.get('podstawienia', []) if x.get('skrot')}

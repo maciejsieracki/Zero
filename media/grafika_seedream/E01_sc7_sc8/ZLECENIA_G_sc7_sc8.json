@@ -122,7 +122,7 @@
    "rola": "the laboratory (look only, not its camera or layout)",
    "odbior": [
     "autobot/DECYZJE.md:1643",
-    "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298"
+    "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
    ],
    "odbior_wymagany": 2
   },
@@ -229,7 +229,7 @@
    "rola": "accepted earlier frame of the same room, Marta seen from behind: the desks, monitors and the black desk telephone, not its camera",
    "odbior": [
     "autobot/DECYZJE.md:1643",
-    "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:352",
+    "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:354",
     "autobot/DECYZJE.md:1717"
    ],
    "odbior_wymagany": 3
@@ -249,8 +249,8 @@
   },
   "MARTA_SC2": {
    "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png",
-   "sha256": null,
-   "istnieje": false,
+   "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da",
+   "istnieje": true,
    "rola": "Marta reference (frame from an accepted earlier scene, standing): her figure, face, hair and jacket only, not its camera or background",
    "odbior": [
     "autobot/DECYZJE.md:1717",
@@ -261,7 +261,7 @@
    "oczekuje": {
     "zrodlo": "media/referencje/INWENTARZ_REF_sc7_sc8.md:57",
     "kotwica_ok": true,
-    "stan": "BRAK PLIKU: generacja klatki odmawia (kod 2)"
+    "stan": "plik istnieje"
    }
   },
   "SALA": {
@@ -328,7 +328,7 @@
   "widok_S (M09_..._widok_S.jpg)": "brak na liscie przyjetych G (zasady pkt 2); brief 4.1: pozostale widoki M09 niespojne - nie uzywac; drzwi opisane slowami",
   "DABROWSKI_P2_41_3_4_lewo.jpg": "NIEPRZYJETA (autobot/DECYZJE.md:1722 S7/S8; media/referencje/INWENTARZ_REF_sc7_sc8.md:10); usunieta z UJ8-04 i UJ8-21",
   "MARTA_38_* (arkusz postaci)": "bez odbioru (media/referencje/INWENTARZ_REF_sc7_sc8.md:12); Marta z przyjetych klatek sc. 6 (autobot/DECYZJE.md:1717) i z kadru wideo sc. 2 (OCZEKUJACE)",
-  "M10_KUCHNIA_VERA_MAREK_glowny.jpg": "zastapiony pochodna M10_mirrored (odbicie lustrzane, autobot/DECYZJE.md:1746); media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320 \"M10 glowny (orientacje podac slowami)\" i \"BEZ M10_mirrored\" nieaktualne wg tej decyzji",
+  "M10_KUCHNIA_VERA_MAREK_glowny.jpg": "zastapiony pochodna M10_mirrored (odbicie lustrzane, autobot/DECYZJE.md:1746); media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322 \"M10 glowny (orientacje podac slowami)\" i \"BEZ M10_mirrored\" nieaktualne wg tej decyzji",
   "STYL/*": "G dopuszcza; pominiete, wzorzec stylu jest w opisie i w referencjach (koszt wejsc)",
   "VERA w UJ8-21": "Very nie ma w kadrze (brief blok 20: Marek alone); identyczny obraz osoby spoza kadru grozi dodaniem postaci"
  },
@@ -351,7 +351,7 @@
   {
    "bylo": "black flats",
    "jest": "black flat shoes",
-   "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty"
+   "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty"
   }
  ],
  "odleglosci_slownie": {
@@ -373,7 +373,7 @@
   {
    "klatka": "UJ8-01 START",
    "id": "UJ8-01_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:304",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:306",
    "komorki_g": {
     "Klatka": "UJ8-01 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. FC zalegle §6 i POPR01 §3.1(c): drugi ślad maski na tym samym śladzie zakazany (B-234).",
@@ -395,7 +395,7 @@
    "blokada": null,
    "konflikty": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:304",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:306",
      "fragment_zrodla": "Rysunek linia w linię jak w stanie A",
      "opis": "G wymaga rysunku tablicy linia w linie z v3 (obraz GPT tej klatki), a ECHO-258 zakazuje obrazu GPT tej klatki; bez v3 rysunek tylko slowami"
     }
@@ -424,7 +424,7 @@
     {
      "bylo": "EDIT SCOPE: work on the attached image E01_SC07_UJ8-01_start.png from package 01; repaint only the chalk ledge and the outer edge band of the wooden frame, and keep every other pixel identical. ",
      "jest": "",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:304 \"bez zdania EDIT SCOPE\"; brak obrazu GPT"
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:306 \"bez zdania EDIT SCOPE\"; brak obrazu GPT"
     },
     {
      "bylo": "the attached STYL frames and the attached laboratory image M09",
@@ -454,14 +454,14 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:304",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:306",
      "fragment_zrodla": [
       "brązowe drewno ramy styka się z ochrowym tynkiem jedną czystą, ciepłą linią, bez jasnej, kremowej ani szarej linii 1 px"
      ],
      "tekst_en": "On all four edges of the blackboard frame the brown wood of the frame meets the ochre plaster in one clean, warm line, with no light, cream or grey hairline."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:304",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:306",
      "fragment_zrodla": [
       "Rysunek tablicy (stan A), ochra ściany, drewno półki z obiema kredami"
      ],
@@ -477,7 +477,7 @@
      "rola": "the laboratory (look only, not its camera or layout)",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298"
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
      ],
      "istnieje": true
     }
@@ -491,7 +491,7 @@
   {
    "klatka": "UJ8-02 START",
    "id": "UJ8-02_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:305",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
    "komorki_g": {
     "Klatka": "UJ8-02 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. Zamiana ścian K1 to nowe tło, Vera zmienia miejsce.",
@@ -592,12 +592,12 @@
     {
      "bylo": "Vera holds the yellow chalk in her RIGHT hand, lowered.",
      "jest": "Vera holds the yellow chalk in her RIGHT hand.",
-     "powod": "U6: media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:305 \"ręka z kredą sięga tablicy\" (zamiast \"lowered\")"
+     "powod": "U6: media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307 \"ręka z kredą sięga tablicy\" (zamiast \"lowered\")"
     },
     {
      "bylo": "black flats",
      "jest": "black flat shoes",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
      "wystapien": 1
     },
     {
@@ -608,28 +608,28 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:305",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
      "fragment_zrodla": [
       "Vera kadr-LEWO w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni, naprzeciw przerwy między dwoma środkowymi prostokątami; ręka z kredą sięga tablicy, krzesła zostają za nią"
      ],
      "tekst_en": "Vera: frame-LEFT, within arm's reach, about half a metre from the board, opposite the gap between the two middle rectangles; her chalk hand reaches the board; the chairs stay behind her."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:305",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
      "fragment_zrodla": [
       "kamera w narożniku przy oknie, na PRAWYM końcu tablicy, patrzy ukośnie w głąb (dwa punkty zbiegu)"
      ],
      "tekst_en": "Camera K1: window corner at the RIGHT end of the board, looking diagonally into the depth (two vanishing points)."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:305",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
      "fragment_zrodla": [
       "długi blat z szufladami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy"
      ],
      "tekst_en": "Long bench with drawers on the far wall, which meets the board wall in the far corner."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:305",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
      "fragment_zrodla": [
       "jedyne drewniane drzwi, zamknięte, w ścianie kadr-LEWO równoległej do tablicy, bliżej kamery niż jej środek, klamka po prawej, zawiasy po lewej"
      ],
@@ -638,7 +638,7 @@
    ],
    "negatyw_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:305",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
      "fragment_zrodla": [
       "drzwi na ścianie stykającej się z tablicą",
       "blat naprzeciw tablicy",
@@ -655,7 +655,7 @@
      "rola": "the laboratory (look only, not its camera or layout)",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298"
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
      ],
      "istnieje": true
     },
@@ -693,7 +693,7 @@
   {
    "klatka": "UJ8-03 START",
    "id": "UJ8-03_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:306",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:308",
    "komorki_g": {
     "Klatka": "UJ8-03 START",
     "Seedream (tak/nie, powód)": "**TAK, ale WSTRZYMANA**: decyzja 1ae0e85 wyłącza UJ8-03 z każdej generacji do tematu SEEDREAM-UJ8-03-PRZEKLAD (przekład dodał wymóg kredy Marka, a Vera jest sama w kadrze; FC Z1: w skrypcie brak blokady kodowej).",
@@ -714,7 +714,7 @@
    ],
    "blokada": {
     "powod": "wylaczona z generacji do tematu SEEDREAM-UJ8-03-PRZEKLAD (1ae0e85)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:306",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:308",
     "zdjeta": null
    },
    "konflikty": [],
@@ -727,7 +727,7 @@
   {
    "klatka": "UJ8-04 START",
    "id": "UJ8-04_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
    "komorki_g": {
     "Klatka": "UJ8-04 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. PORZADKI-sc7-sc8-04 i §0.4: tylko pełna regeneracja, maska zakazana.",
@@ -802,19 +802,19 @@
     {
      "bylo": "; the framing and Marek's pose as in the attached package-01 frame E01_SC07_UJ8-04_start.png, but with the narrow pillar described below",
      "jest": "",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307 \"BEZ v2 i BEZ P01\"; kadr i poza opisane w SHOT"
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309 \"BEZ v2 i BEZ P01\"; kadr i poza opisane w SHOT"
     }
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
      "fragment_zrodla": [
       "Za barkami i w szczelinach włosów tylko nocna szyba albo wąski filar"
      ],
      "tekst_en": "Behind both shoulders and in the gaps of his hair only the dark night glass or the narrow wall pillar."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
      "fragment_zrodla": [
       "Bez beżowej obwódki i pionowych smug",
       "bez fragmentów ramy"
@@ -822,28 +822,28 @@
      "tekst_en": "No beige outline and no vertical streaks around him, no pieces of a frame at his shoulders."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
      "fragment_zrodla": [
       "Każde okno ma dokładnie jeden środkowy słupek i dwie równe kolumny szyb, bez „ducha” słupka"
      ],
      "tekst_en": "Each window has exactly one vertical centre bar and two equal columns of panes, with no faint ghost of a bar."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
      "fragment_zrodla": [
       "Proporcja filar/okno 0,27–0,36 dla KAŻDEGO okna osobno"
      ],
      "tekst_en": "For EACH window separately the pillar is between about a quarter and about a third of that window's width."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:367",
      "fragment_zrodla": [
       "to CEL"
      ],
      "tekst_en": "Both windows are about equally wide."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:307",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
      "fragment_zrodla": [
       "Marek: twarz, włosy, koszula z kieszenią, zamknięte usta",
       "wzrok kadr-LEWO. Kadr K2 zbliżenie, drzwi poza kadrem"
@@ -860,7 +860,7 @@
      "rola": "the laboratory (look only, not its camera or layout)",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298"
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
      ],
      "istnieje": true
     },
@@ -896,7 +896,7 @@
   {
    "klatka": "UJ8-05-06 START",
    "id": "UJ8-05-06_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:308",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:310",
    "komorki_g": {
     "Klatka": "UJ8-05-06 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. Całe tło K1 do przebudowy; postacie biorą się z v2.",
@@ -997,7 +997,7 @@
     {
      "bylo": "black flats",
      "jest": "black flat shoes",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
      "wystapien": 1
     },
     {
@@ -1008,35 +1008,35 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:308",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:310",
      "fragment_zrodla": [
       "kamera w narożniku przy oknie, na prawym końcu tablicy, patrzy ukośnie"
      ],
      "tekst_en": "Camera K1 stands in the corner by the window at the right end of the blackboard and looks diagonally into the room."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:308",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:310",
      "fragment_zrodla": [
       "długi blat z szufladami, lampą i kartkami na dalszej ścianie, stykającej się w dalekim narożniku ze ścianą tablicy"
      ],
      "tekst_en": "The long bench with drawers, a lamp and sheets of paper stands along the far wall, which meets the blackboard wall in the far corner."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:308",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:310",
      "fragment_zrodla": [
       "jedyne drzwi, zamknięte (klamka prawo, zawiasy lewo), w ścianie kadr-LEWO równoległej do tablicy, bliżej kamery niż jej środek"
      ],
      "tekst_en": "The only door, closed (handle on the right, hinges on the left), is in the frame-LEFT wall parallel to the blackboard, closer to the camera than the middle of that wall."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:308",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:310",
      "fragment_zrodla": [
       "Dwa puste drewniane krzesła ok. 1,5 m przed tablicą, siedziskami do niej, za postaciami"
      ],
      "tekst_en": "Two empty wooden chairs stand about one and a half metres in front of the blackboard, seats facing it, behind the two people."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:308",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:310",
      "fragment_zrodla": [
       "Vera i Marek (twarze, ubrania, pozy, zamknięte usta, kreda w prawych rękach), tablica w stanie B"
      ],
@@ -1052,7 +1052,7 @@
      "rola": "the laboratory (look only, not its camera or layout)",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298"
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
      ],
      "istnieje": true
     },
@@ -1090,7 +1090,7 @@
   {
    "klatka": "UJ8-08 START",
    "id": "UJ8-08_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
    "komorki_g": {
     "Klatka": "UJ8-08 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. Vera z krzesłem zmienia miejsce, do tego tablica i buty.",
@@ -1191,7 +1191,7 @@
     {
      "bylo": "black flats",
      "jest": "black flat shoes",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
      "wystapien": 1
     },
     {
@@ -1202,35 +1202,35 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
      "fragment_zrodla": [
       "Krzesło Very tuż obok krzesła Marka (na lewo od niego): ok. 0,5 m między środkami siedzisk, wąska szczelina"
      ],
      "tekst_en": "Vera's chair stands right next to Marek's chair, on his left: about half a metre between the seat centres, a narrow gap."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
      "fragment_zrodla": [
       "oba krzesła ok. 1,5 m od tablicy; Vera nieostra, patrzy na Marka"
      ],
      "tekst_en": "Both chairs stand about one and a half metres from the blackboard; Vera is out of focus and looks at Marek."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
      "fragment_zrodla": [
       "Tablica w stanie B: krótka biała strzałka i żółty ✓ między dwoma środkowymi prostokątami"
      ],
      "tekst_en": "Board state B: a short white arrow and a yellow tick mark between the two middle rectangles."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365",
      "fragment_zrodla": [
       "czarne płaskie buty, bez obcasa"
      ],
      "tekst_en": "Vera wears black flat shoes without heels, not pumps."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:309",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
      "fragment_zrodla": [
       "Marek (patrzy w lewo i w górę, nie na Verę; usta zamknięte",
       "dwie dłonie na kolanach",
@@ -1248,7 +1248,7 @@
      "rola": "the laboratory (look only, not its camera or layout)",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298"
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
      ],
      "istnieje": true
     },
@@ -1286,7 +1286,7 @@
   {
    "klatka": "UJ8-09 START",
    "id": "UJ8-09_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:310",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:312",
    "komorki_g": {
     "Klatka": "UJ8-09 START",
     "Seedream (tak/nie, powód)": "**TAK, warunkowo (WSTRZYMANA do DU-3)**: edycja pikselowa pod maskę (1d48255 pkt 3: Seedream przerysowuje kadr, „0 px poza maską” niewykonalne).",
@@ -1307,7 +1307,7 @@
    ],
    "blokada": {
     "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:340",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
     "zdjeta": null
    },
    "konflikty": [],
@@ -1320,7 +1320,7 @@
   {
    "klatka": "UJ8-11 START",
    "id": "UJ8-11_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:313",
    "komorki_g": {
     "Klatka": "UJ8-11 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. §3.3(c) i §0.4 zakazują maski.",
@@ -1391,7 +1391,7 @@
     {
      "bylo": "; the framing and the poses as in the attached package-01 frame E01_SC07_UJ8-11_start.png, but with the door moved to the LEFT half as described below",
      "jest": "",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311 ODP tylko jako przewodnik; ECHO-258 bez obrazu GPT"
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:313 ODP tylko jako przewodnik; ECHO-258 bez obrazu GPT"
     },
     {
      "bylo": "at about x 450 of 1920",
@@ -1416,14 +1416,14 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:313",
      "fragment_zrodla": [
       "Neutralne, poziome usta Very w samej generacji"
      ],
      "tekst_en": "Vera's mouth is neutral, closed and horizontal."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:313",
      "fragment_zrodla": [
       "Drzwi w LEWEJ połowie kadru",
       "ok. 0,9 m"
@@ -1431,21 +1431,21 @@
      "tekst_en": "The door is in the LEFT half of the frame; its leaf is about ninety centimetres wide."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:313",
      "fragment_zrodla": [
       "między ościeżem okna a futryną ≥ ok. 60 px gładkiej ściany"
      ],
      "tekst_en": "A strip of plain wall separates the window reveal from the door frame."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:313",
      "fragment_zrodla": [
       "gładka ściana, bez drzwi i futryny"
      ],
      "tekst_en": "The RIGHT half of the frame behind Marek is a plain wall, with no door and no door frame."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:311",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:313",
      "fragment_zrodla": [
       "okno przy lewej krawędzi, Vera po lewej i Marek po prawej, pozy, krzesła, ubrania, oboje z zamkniętymi ustami (nikt nie mówi)"
      ],
@@ -1461,7 +1461,7 @@
      "rola": "the laboratory (look only, not its camera or layout)",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298"
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
      ],
      "istnieje": true
     },
@@ -1499,7 +1499,7 @@
   {
    "klatka": "UJ8-12 START",
    "id": "UJ8-12_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:312",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:314",
    "komorki_g": {
     "Klatka": "UJ8-12 START",
     "Seedream (tak/nie, powód)": "**NIE**. 1d48255 pkt 3: FIX pikselowy, zostaje przy edycji lokalnej (sesja weryfikacyjna z wykonawcą albo przyszły model lokalny).",
@@ -1520,7 +1520,7 @@
    ],
    "blokada": {
     "powod": "Seedream NIE: edycja lokalna (1d48255 pkt 3)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:312",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:314",
     "zdjeta": null
    },
    "konflikty": [],
@@ -1532,7 +1532,7 @@
   {
    "klatka": "UJ8-13 START",
    "id": "UJ8-13_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:313",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:315",
    "komorki_g": {
     "Klatka": "UJ8-13 START",
     "Seedream (tak/nie, powód)": "**TAK, warunkowo (WSTRZYMANA do DU-3)**: edycja pikselowa pod maskę (1d48255 pkt 3).",
@@ -1553,7 +1553,7 @@
    ],
    "blokada": {
     "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:340",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
     "zdjeta": null
    },
    "konflikty": [],
@@ -1566,7 +1566,7 @@
   {
    "klatka": "UJ8-14 START",
    "id": "UJ8-14_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:314",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316",
    "komorki_g": {
     "Klatka": "UJ8-14 START",
     "Seedream (tak/nie, powód)": "**NIE**. 1d48255 pkt 2: obraz dobry, brak FIX obrazu; zostaje do odbioru przez sesję weryfikacyjną.",
@@ -1587,7 +1587,7 @@
    ],
    "blokada": {
     "powod": "Seedream NIE: obraz OK, tylko paczka (1d48255 pkt 2)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:314",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316",
     "zdjeta": null
    },
    "konflikty": [],
@@ -1599,7 +1599,7 @@
   {
    "klatka": "UJ8-15 START",
    "id": "UJ8-15_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:315",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:317",
    "komorki_g": {
     "Klatka": "UJ8-15 START",
     "Seedream (tak/nie, powód)": "**TAK, warunkowo (WSTRZYMANA do DU-3)**: dodanie stolika maską (1d48255 pkt 3).",
@@ -1620,7 +1620,7 @@
    ],
    "blokada": {
     "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:340",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
     "zdjeta": null
    },
    "konflikty": [],
@@ -1633,7 +1633,7 @@
   {
    "klatka": "UJ8-16 START",
    "id": "UJ8-16_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
    "komorki_g": {
     "Klatka": "UJ8-16 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. Przesunięcie krzeseł z siedzącymi postaciami zmienia głębię całego kadru.",
@@ -1734,12 +1734,12 @@
     {
      "bylo": "SHOT: medium shot of Marek standing at the laboratory bench, turned toward it, his face in three-quarter view from the front-right, eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands. Vera sits farther from the camera at the LEFT edge of the frame, softly out of focus, looking at him. Matter-of-fact face, mouth closed.",
      "jest": "SHOT: medium shot: Marek stands at the laboratory bench, turned to it, face in three-quarter view from the front-right, eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands; Vera sits farther away at the LEFT frame edge, softly out of focus, looking at him. Matter-of-fact face.",
-     "powod": "skrot sformulowania; \"mouth closed\" stoi doslownie w poprawce media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316 (\"Marek's mouth is closed\")"
+     "powod": "skrot sformulowania; \"mouth closed\" stoi doslownie w poprawce media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318 (\"Marek's mouth is closed\")"
     },
     {
      "bylo": "dark-graphite straight trousers; black flats; no apron",
      "jest": "dark-graphite straight trousers; no apron",
-     "powod": "\"black flat shoes\" stoi doslownie w poprawce media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363 (\"Vera wears black flat shoes\")"
+     "powod": "\"black flat shoes\" stoi doslownie w poprawce media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365 (\"Vera wears black flat shoes\")"
     },
     {
      "bylo": "odleglosci liczbami (m, cm)",
@@ -1749,35 +1749,35 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
      "fragment_zrodla": [
       "Oba krzesła ok. 1,5 m od ściany z tablicą"
      ],
      "tekst_en": "Both wooden chairs stand about one and a half metres from the blackboard wall."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365",
      "fragment_zrodla": [
       "czarne płaskie buty, bez obcasa"
      ],
      "tekst_en": "Vera wears black flat shoes without heels, not pumps."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
      "fragment_zrodla": [
       "Usta Marka zamknięte, zalecenie szerokość ≥ 40 px"
      ],
      "tekst_en": "Marek's mouth is closed, lips together, drawn at its natural full width."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
      "fragment_zrodla": [
       "tablica przy lewej krawędzi, dwa okna, drzwi (zawiasy po lewej, klamka po prawej), blat zachodni z prawej"
      ],
      "tekst_en": "Layout: the blackboard along the LEFT frame edge, two windows, the closed door (hinges left, handle right), the laboratory bench frame-RIGHT."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:316",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
      "fragment_zrodla": [
       "Marek (twarz, koszula, dłonie na stosie)"
      ],
@@ -1793,7 +1793,7 @@
      "rola": "the laboratory (look only, not its camera or layout)",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298"
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
      ],
      "istnieje": true
     },
@@ -1831,7 +1831,7 @@
   {
    "klatka": "UJ8-17 START",
    "id": "UJ8-17_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:317",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:319",
    "komorki_g": {
     "Klatka": "UJ8-17 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. Trzy niezależne obszary, w tym geometria ściany i krzeseł.",
@@ -1927,7 +1927,7 @@
     {
      "bylo": "black flats",
      "jest": "black flat shoes",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
      "wystapien": 1
     },
     {
@@ -1938,28 +1938,28 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:317",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:319",
      "fragment_zrodla": [
       "Na ścianie okien (wschodniej) dwa okna z filarem jak w M09/K2, zamiast trzech"
      ],
      "tekst_en": "On the window wall there are two windows with a wall pillar between them, not three windows."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:317",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:319",
      "fragment_zrodla": [
       "w stanie B: biała strzałka i żółty ✓ między środkowymi prostokątami; bez pseudoznaków"
      ],
      "tekst_en": "The blackboard is in state B: a white arrow and a yellow tick mark between the middle rectangles; no letter-like marks."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:317",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:319",
      "fragment_zrodla": [
       "Krzesła ok. 1,5 m od tablicy"
      ],
      "tekst_en": "The chairs stand about one and a half metres from the blackboard."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:317",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:319",
      "fragment_zrodla": [
       "Vera (zgodna ze wzorcem), Marek w tle, drzwi zamknięte w głębi (zawiasy po lewej, klamka po prawej), dwie kredy na półce"
      ],
@@ -1975,7 +1975,7 @@
      "rola": "the laboratory (look only, not its camera or layout)",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298"
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
      ],
      "istnieje": true
     },
@@ -2013,7 +2013,7 @@
   {
    "klatka": "UJ8-18 START",
    "id": "UJ8-18_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
    "komorki_g": {
     "Klatka": "UJ8-18 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. Łata, stolik i krzesła.",
@@ -2114,7 +2114,7 @@
     {
      "bylo": "black flats",
      "jest": "black flat shoes",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
      "wystapien": 1
     },
     {
@@ -2125,42 +2125,42 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
      "fragment_zrodla": [
       "Usunąć brązową, schodkową łatę wokół kartek i lewej dłoni Marka"
      ],
      "tekst_en": "No brown stepped patch around the papers and Marek's left hand."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
      "fragment_zrodla": [
       "odsłonić biodro i lewą nogę Very (granatowa bluzka, grafitowe spodnie) oraz tło drzwi; krawędź kartek ostra, bez obwódki"
      ],
      "tekst_en": "Vera's hip and left leg (navy top, graphite trousers) and the door behind her are visible; the edge of the papers is sharp, with no outline."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
      "fragment_zrodla": [
       "Stolik z lampką: HD x 735–1105"
      ],
      "tekst_en": "The small table with a lamp stands between about two fifths and three fifths of the frame width from the left edge."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
      "fragment_zrodla": [
       "Blat zachodni: dolna krawędź przy HD x≈870"
      ],
      "tekst_en": "The lower end of the west bench reaches to a little left of the middle of the frame."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
      "fragment_zrodla": [
       "Krzesła ok. 1,5 m od tablicy"
      ],
      "tekst_en": "The chairs stand about one and a half metres from the blackboard."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:318",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
      "fragment_zrodla": [
       "Stos kartek w lewej dłoni Marka (5 palców), prawa dłoń, drzwi (zawiasy po lewej, klamka po prawej), dwie kredy"
      ],
@@ -2176,7 +2176,7 @@
      "rola": "the laboratory (look only, not its camera or layout)",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:298"
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:300"
      ],
      "istnieje": true
     },
@@ -2214,7 +2214,7 @@
   {
    "klatka": "UJ8-20 START",
    "id": "UJ8-20_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:319",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:321",
    "komorki_g": {
     "Klatka": "UJ8-20 START",
     "Seedream (tak/nie, powód)": "**NIE**. 1d48255 pkt 2: obraz dobry, brak FIX obrazu; zostaje do odbioru.",
@@ -2235,7 +2235,7 @@
    ],
    "blokada": {
     "powod": "Seedream NIE: obraz OK, tylko paczka (1d48255 pkt 2)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:319",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:321",
     "zdjeta": null
    },
    "konflikty": [],
@@ -2247,7 +2247,7 @@
   {
    "klatka": "UJ8-21 START",
    "id": "UJ8-21_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322",
    "komorki_g": {
     "Klatka": "UJ8-21 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. Zmienia się geometria ściany i miejsce Marka (FC zalegle §6).",
@@ -2341,42 +2341,42 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322",
      "fragment_zrodla": [
       "Marek na TYLNYM krześle okrągłego stołu, między stołem a kredensem, z kredensem tuż za plecami"
      ],
      "tekst_en": "Marek sits on the BACK chair of the round table, between the table and the dresser, with the dresser right behind his back."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322",
      "fragment_zrodla": [
       "Krzesło od strony przejścia, po lewej, ma być puste"
      ],
      "tekst_en": "The chair on the doorway side, on the left, is empty."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322",
      "fragment_zrodla": [
       "Ściana tylna od lewej: lodówka, okrągła makata z krzesełkiem dziecięcym pod nią i na PRAWO od niej, obraz, włącznik, przejście"
      ],
      "tekst_en": "The back wall from the left: the refrigerator, a round wall hanging with the child's high chair below it and to its RIGHT, a picture, a light switch, the doorway."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322",
      "fragment_zrodla": [
       "ściana lodówka–przejście węższa niż otwór przejścia z ościeżnicą (≈0,8"
      ],
      "tekst_en": "The wall between the refrigerator and the doorway is narrower than the doorway opening with its frame (about four fifths of it)."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322",
      "fragment_zrodla": [
       "Ujęcie ¾. Usta zamknięte, w całości widoczne"
      ],
      "tekst_en": "Three-quarter view; his mouth closed and fully visible."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322",
      "fragment_zrodla": [
       "Wzrok w dół, na TRZY kartki w LEWEJ ręce"
      ],
@@ -2385,7 +2385,7 @@
    ],
    "negatyw_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:320",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322",
      "fragment_zrodla": [
       "Nie: Marek na lewym krześle, wycinek ani powiększenie, tekst"
      ],
@@ -2467,7 +2467,7 @@
   {
    "klatka": "UJ8-23 START",
    "id": "UJ8-23_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:321",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:323",
    "komorki_g": {
     "Klatka": "UJ8-23 START",
     "Seedream (tak/nie, powód)": "**TAK, warunkowo (WSTRZYMANA do DU-3)**: lokalna edycja maską (1d48255 pkt 3).",
@@ -2488,7 +2488,7 @@
    ],
    "blokada": {
     "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:340",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
     "zdjeta": null
    },
    "konflikty": [],
@@ -2501,7 +2501,7 @@
   {
    "klatka": "UJ8-23 KONIEC",
    "id": "UJ8-23_KONIEC",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:324",
    "komorki_g": {
     "Klatka": "UJ8-23 KONIEC",
     "Seedream (tak/nie, powód)": "**TAK, ale WSTRZYMANA** do przyjęcia UJ8-23 START v3 (PORZADKI-05 r3 pkt 3; v3 jeszcze brak).",
@@ -2522,7 +2522,7 @@
    ],
    "blokada": {
     "powod": "czeka na przyjecie UJ8-23 START v3",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:322",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:324",
     "zdjeta": null
    },
    "konflikty": [],
@@ -2535,7 +2535,7 @@
   {
    "klatka": "UJ8-24 START",
    "id": "UJ8-24_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:323",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:325",
    "komorki_g": {
     "Klatka": "UJ8-24 START",
     "Seedream (tak/nie, powód)": "**TAK, warunkowo (WSTRZYMANA)**: do przyjęcia UJ8-23 KONIEC v2 (REJ K-010) i do DU-3 (maska).",
@@ -2556,7 +2556,7 @@
    ],
    "blokada": {
     "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:340",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
     "zdjeta": null
    },
    "konflikty": [],
@@ -2569,7 +2569,7 @@
   {
    "klatka": "UJ8-27 START",
    "id": "UJ8-27_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:324",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:326",
    "komorki_g": {
     "Klatka": "UJ8-27 START",
     "Seedream (tak/nie, powód)": "**TAK, warunkowo (WSTRZYMANA do DU-3)**: edycja lokalna (Aga, stół, podłoga). Dodatkowo WAIT ciągłości z UJ8-24 v2.",
@@ -2590,7 +2590,7 @@
    ],
    "blokada": {
     "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:340",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
     "zdjeta": null
    },
    "konflikty": [],
@@ -2603,7 +2603,7 @@
   {
    "klatka": "UJ8-29 START",
    "id": "UJ8-29_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:325",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:327",
    "komorki_g": {
     "Klatka": "UJ8-29 START",
     "Seedream (tak/nie, powód)": "**TAK, ale WSTRZYMANA**: do przyjęcia UJ8-24 v2 (POPR01 §4) i do DU-3 (maska); czy ECHO-254 zdejmuje wstrzymanie = DU-3.",
@@ -2624,7 +2624,7 @@
    ],
    "blokada": {
     "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:340",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
     "zdjeta": null
    },
    "konflikty": [],
@@ -2637,7 +2637,7 @@
   {
    "klatka": "UJ9-01 START",
    "id": "UJ9-01_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:326",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:328",
    "komorki_g": {
     "Klatka": "UJ9-01 START",
     "Seedream (tak/nie, powód)": "**TAK, warunkowo (WSTRZYMANA do DU-3)**: maska ramienia i blatu (tabela r2 tego nie oznaczała; FC r3 pkt 4). Pilot (4257ca6) obejmuje tę klatkę.",
@@ -2658,7 +2658,7 @@
    ],
    "blokada": {
     "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:340",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
     "zdjeta": null
    },
    "konflikty": [],
@@ -2672,7 +2672,7 @@
   {
    "klatka": "UJ9-02 START",
    "id": "UJ9-02_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:327",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
    "komorki_g": {
     "Klatka": "UJ9-02 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. POPR01 §3.9(c): dwie wcześniejsze łaty zostawiły ślady (B-234).",
@@ -2748,41 +2748,41 @@
     {
      "bylo": "black flats",
      "jest": "black flat shoes",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:363 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:365 (r5: \"black flat shoes\"); brief tab. postaci: czarne plaskie buty",
      "wystapien": 1
     }
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:327",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
      "fragment_zrodla": [
       "Plan średni od pasa, dyżurna przy swoim biurku w ostatnim rzędzie, przy tylnej ścianie, obok swojego pustego krzesła; ujęcie ¾, wzrok kadr-LEWO"
      ],
      "tekst_en": "Medium shot from the waist up: the duty officer at her own desk in the last row by the back wall, next to her own empty chair; three-quarter view, eyes to frame-LEFT."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:327",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
      "fragment_zrodla": [
       "Tło: tylna ściana z długim oknem wewnętrznym, nieostra; szklane drzwi poza kadrem"
      ],
      "tekst_en": "Background: the back wall with the long interior window, out of focus; the glass doors are outside the frame."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:327",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
      "fragment_zrodla": [
       "W tle dokładnie 2 siedzących operatorów przy sąsiednich biurkach, przodem do kamery"
      ],
      "tekst_en": "In the background exactly two seated operators at the neighbouring desks, facing the camera."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:327",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
      "fragment_zrodla": [
       "każde widoczne krzesło zajęte, z wyjątkiem jej własnego"
      ],
      "tekst_en": "Every visible chair is occupied except her own."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:327",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
      "fragment_zrodla": [
       "Czyste tyły monitorów, ciągłe linie barków",
       "Ramki monitorów bez logo"
@@ -2790,7 +2790,7 @@
      "tekst_en": "Clean backs of the monitors, continuous shoulder lines; monitor bezels without logos."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:327",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
      "fragment_zrodla": [
       "Usta zamknięte, ≥ 40 px szerokości"
      ],
@@ -2846,7 +2846,7 @@
   {
    "klatka": "UJ9-03 START",
    "id": "UJ9-03_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:328",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:330",
    "komorki_g": {
     "Klatka": "UJ9-03 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa (nowa klatka wg INSTRUKCJA, tabela A, blok 32; POPR01 r4).",
@@ -2925,7 +2925,7 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:328",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:330",
      "fragment_zrodla": [
       "Marta z krzesłem na wprost swoich dwóch monitorów",
       "klawiatura przed nią"
@@ -2933,14 +2933,14 @@
      "tekst_en": "Marta sits with her chair straight in front of her own two monitors, the keyboard in front of her."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:328",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:330",
      "fragment_zrodla": [
       "Jej telefon po jej PRAWEJ stronie"
      ],
      "tekst_en": "Her telephone is on her RIGHT side."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:328",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:330",
      "fragment_zrodla": [
       "Usunąć kartkę z pustego biurka"
      ],
@@ -2969,7 +2969,7 @@
      "rola": "accepted earlier frame of the same room, Marta seen from behind: the desks, monitors and the black desk telephone, not its camera",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:352",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:354",
       "autobot/DECYZJE.md:1717"
      ],
      "istnieje": true
@@ -3004,7 +3004,7 @@
   {
    "klatka": "UJ9-04 START",
    "id": "UJ9-04_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
    "komorki_g": {
     "Klatka": "UJ9-04 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. REJ K-013: pełna regeneracja; POPR01 §1 #16 (blok 33).",
@@ -3030,7 +3030,7 @@
    },
    "konflikty": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
      "fragment_zrodla": "ręce wzdłuż ciała",
      "opis": "G \"Czego nie ruszac\": rece wzdluz ciala (OCENA P01-d); brief blok 33 (ECHO-224): prawa dlon tuz nad sluchawka, lewa reka wzdluz ciala; prompt wg briefu, do rozstrzygniecia"
     }
@@ -3043,7 +3043,7 @@
     },
     {
      "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png",
-     "sha256": null
+     "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da"
     },
     {
      "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
@@ -3098,35 +3098,35 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
      "fragment_zrodla": [
       "Rzędy biurek przodem do telebimu (operatorzy zwróceni w lewo kadru), wolny pas przy oknach"
      ],
      "tekst_en": "The rows of desks face the wall screen (the operators are turned to frame-LEFT); a free strip of floor by the windows."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
      "fragment_zrodla": [
       "Ramki monitorów bez znaków"
      ],
      "tekst_en": "Monitor bezels without any marks."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
      "fragment_zrodla": [
       "telefon biurkowy przy pustym stanowisku obok, bez telefonu ściennego"
      ],
      "tekst_en": "The desk telephone stands at the empty desk next to her; there is no wall telephone."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
      "fragment_zrodla": [
       "W oknie bez rozpoznawalnego budynku (DU-1)"
      ],
      "tekst_en": "No recognisable building in the windows."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:329",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
      "fragment_zrodla": [
       "Marta w prawej połowie kadru, ¾ w lewo, usta zamknięte"
      ],
@@ -3151,14 +3151,14 @@
     {
      "id": "MARTA_SC2",
      "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png",
-     "sha256": null,
+     "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da",
      "rola": "Marta reference (frame from an accepted earlier scene, standing): her figure, face, hair and jacket only, not its camera or background",
      "odbior": [
       "autobot/DECYZJE.md:1717",
       "autobot/DECYZJE.md:129",
       "media/referencje/INWENTARZ_REF_sc7_sc8.md:65"
      ],
-     "istnieje": false
+     "istnieje": true
     },
     {
      "id": "UJ7-01",
@@ -3167,7 +3167,7 @@
      "rola": "accepted earlier frame of the same room, Marta seen from behind: the desks, monitors and the black desk telephone, not its camera",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:352",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:354",
       "autobot/DECYZJE.md:1717"
      ],
      "istnieje": true
@@ -3202,7 +3202,7 @@
   {
    "klatka": "UJ9-05 START",
    "id": "UJ9-05_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:330",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:332",
    "komorki_g": {
     "Klatka": "UJ9-05 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. REJ K-014: pełna regeneracja; POPR01 §1 #17 (blok 34).",
@@ -3235,7 +3235,7 @@
     },
     {
      "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png",
-     "sha256": null
+     "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da"
     },
     {
      "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
@@ -3295,28 +3295,28 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:330",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:332",
      "fragment_zrodla": [
       "Palce prawej dłoni połączone z dłonią i z uniesionym prawym przedramieniem"
      ],
      "tekst_en": "The fingers of her right hand are joined to the hand and to the raised right forearm."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:330",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:332",
      "fragment_zrodla": [
       "Przewód ciągły, usta i bliższy policzek widoczne"
      ],
      "tekst_en": "The cord is continuous; her mouth and the nearer cheek are visible."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:330",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:332",
      "fragment_zrodla": [
       "W oknie bez rozpoznawalnego budynku (DU-1)"
      ],
      "tekst_en": "No recognisable building in the windows."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:330",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:332",
      "fragment_zrodla": [
       "Zamknięte usta (TRUE)"
      ],
@@ -3341,14 +3341,14 @@
     {
      "id": "MARTA_SC2",
      "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png",
-     "sha256": null,
+     "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da",
      "rola": "Marta reference (frame from an accepted earlier scene, standing): her figure, face, hair and jacket only, not its camera or background",
      "odbior": [
       "autobot/DECYZJE.md:1717",
       "autobot/DECYZJE.md:129",
       "media/referencje/INWENTARZ_REF_sc7_sc8.md:65"
      ],
-     "istnieje": false
+     "istnieje": true
     },
     {
      "id": "UJ7-01",
@@ -3357,7 +3357,7 @@
      "rola": "accepted earlier frame of the same room, Marta seen from behind: the desks, monitors and the black desk telephone, not its camera",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:352",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:354",
       "autobot/DECYZJE.md:1717"
      ],
      "istnieje": true
@@ -3392,7 +3392,7 @@
   {
    "klatka": "UJ9-06 START",
    "id": "UJ9-06_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:333",
    "komorki_g": {
     "Klatka": "UJ9-06 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. Cztery niezależne błędy; POPR01 §1 #18 (blok 35).",
@@ -3421,7 +3421,7 @@
     },
     {
      "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png",
-     "sha256": null
+     "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da"
     },
     {
      "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
@@ -3476,14 +3476,14 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:333",
      "fragment_zrodla": [
       "Duże zbliżenie twarzy (od brody do czoła)"
      ],
      "tekst_en": "Big close-up of her face, from the chin to the forehead."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:333",
      "fragment_zrodla": [
       "Tło jednolicie rozmyte, ściana lub okno: bez czytelnej mapy Polski, bez telebimu, bez drugiego aparatu",
       "bez pustych krzeseł"
@@ -3491,7 +3491,7 @@
      "tekst_en": "The background is evenly blurred wall or window: no readable map of Poland, no wall screen, no second telephone, no empty chairs."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:333",
      "fragment_zrodla": [
       "Słuchawka widoczna tylko krawędzią, za prawym policzkiem"
      ],
@@ -3516,14 +3516,14 @@
     {
      "id": "MARTA_SC2",
      "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png",
-     "sha256": null,
+     "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da",
      "rola": "Marta reference (frame from an accepted earlier scene, standing): her figure, face, hair and jacket only, not its camera or background",
      "odbior": [
       "autobot/DECYZJE.md:1717",
       "autobot/DECYZJE.md:129",
       "media/referencje/INWENTARZ_REF_sc7_sc8.md:65"
      ],
-     "istnieje": false
+     "istnieje": true
     },
     {
      "id": "UJ7-01",
@@ -3532,7 +3532,7 @@
      "rola": "accepted earlier frame of the same room, Marta seen from behind: the desks, monitors and the black desk telephone, not its camera",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:352",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:354",
       "autobot/DECYZJE.md:1717"
      ],
      "istnieje": true
@@ -3567,7 +3567,7 @@
   {
    "klatka": "UJ9-07 START",
    "id": "UJ9-07_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:332",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334",
    "komorki_g": {
     "Klatka": "UJ9-07 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. Inscenizacja telefonu zmieniona (ECHO-224); POPR01 §1 #19 (blok 36).",
@@ -3596,7 +3596,7 @@
     },
     {
      "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png",
-     "sha256": null
+     "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da"
     },
     {
      "plik": "media/scena5/klatki/UJ7-01_start_v5.jpg",
@@ -3646,7 +3646,7 @@
     {
      "bylo": "than in the attached UJ9-04 image",
      "jest": "than in the wide shot of her at the empty desk",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:332 BEZ UJ9-04"
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334 BEZ UJ9-04"
     },
     {
      "bylo": "odleglosci liczbami (m, cm)",
@@ -3656,7 +3656,7 @@
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:332",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334",
      "fragment_zrodla": [
       "Dłoń połączona z przedramieniem, usta wolne i widoczne, prawa ręka przy prawym uchu"
      ],
@@ -3688,14 +3688,14 @@
     {
      "id": "MARTA_SC2",
      "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png",
-     "sha256": null,
+     "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da",
      "rola": "Marta reference (frame from an accepted earlier scene, standing): her figure, face, hair and jacket only, not its camera or background",
      "odbior": [
       "autobot/DECYZJE.md:1717",
       "autobot/DECYZJE.md:129",
       "media/referencje/INWENTARZ_REF_sc7_sc8.md:65"
      ],
-     "istnieje": false
+     "istnieje": true
     },
     {
      "id": "UJ7-01",
@@ -3704,7 +3704,7 @@
      "rola": "accepted earlier frame of the same room, Marta seen from behind: the desks, monitors and the black desk telephone, not its camera",
      "odbior": [
       "autobot/DECYZJE.md:1643",
-      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:352",
+      "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:354",
       "autobot/DECYZJE.md:1717"
      ],
      "istnieje": true
@@ -3735,7 +3735,7 @@
    "za_dlugi": true,
    "rozstrzygniete": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:332",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334",
      "fragment_zrodla": "pusta wnęka na słuchawkę z prawej, gładka jasnoszara słuchawka",
      "rozstrzygniecie": "S3 (autobot/DECYZJE.md:1720; media/referencje/INWENTARZ_REF_sc7_sc8.md:71): obowiazuje KS8 w. 277 - czarny telefon, sluchawka wzdluz LEWEGO boku, spiralny przewod; fragment G nie wchodzi do promptu"
     }
@@ -3745,7 +3745,7 @@
   {
    "klatka": "UJ9-10 START",
    "id": "UJ9-10_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:333",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:335",
    "komorki_g": {
     "Klatka": "UJ9-10 START",
     "Seedream (tak/nie, powód)": "**DO USTALENIA (DU-2)**: eksport nie jest zadaniem Seedream; „nowa klatka” (POPR01 r4 #20, blok 39) wymaga decyzji. Domyślnie: nie generować.",
@@ -3766,7 +3766,7 @@
    ],
    "blokada": {
     "powod": "DU-2: domyslnie nie generowac",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:333",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:335",
     "zdjeta": null
    },
    "konflikty": [],
@@ -3778,7 +3778,7 @@
   {
    "klatka": "UJ9-16 START",
    "id": "UJ9-16_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:336",
    "komorki_g": {
     "Klatka": "UJ9-16 START",
     "Seedream (tak/nie, powód)": "**TAK**, od nowa. Kamera zmienia stronę (POPR01 §3.10; blok 44).",
@@ -3837,40 +3837,40 @@
     {
      "bylo": "the same cabinet as in the attached frame S2-H and in the attached package-01 image",
      "jest": "the same cabinet as in the attached frame from the earlier scene",
-     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334 ODP P01 wylaczony (ECHO-258)"
+     "powod": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:336 ODP P01 wylaczony (ECHO-258)"
     }
    ],
    "poprawki_g": [
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:336",
      "fragment_zrodla": [
       "Ta sama szafa widziana z przodu-PRAWEJ, z wysokości siedzącej osoby, lekko z dołu"
      ],
      "tekst_en": "The same cabinet seen from its front-RIGHT, from the eye height of a seated person, slightly from below."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:336",
      "fragment_zrodla": [
       "Widoczny wąski pas prawego boku, lewy bok niewidoczny"
      ],
      "tekst_en": "A narrow strip of the cabinet's right side panel is visible; the left side panel is not visible."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:336",
      "fragment_zrodla": [
       "Górna krawędź lekko opada ku lewej stronie kadru"
      ],
      "tekst_en": "The top edge of the cabinet slopes gently down toward frame-LEFT."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:336",
      "fragment_zrodla": [
       "Roślina z lewej, nieostry skraj zielonej mapy przy prawej krawędzi"
      ],
      "tekst_en": "The plant at frame-LEFT; a soft, out-of-focus edge of the green map at the frame-RIGHT edge."
     },
     {
-     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:334",
+     "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:336",
      "fragment_zrodla": [
       "Dwa uchwyty, skrzynka na górze, gładka tabliczka, model szafy jak w S2-H, domknięte skrzydła. Brak teczki, osób i tekstu."
      ],
@@ -3921,7 +3921,7 @@
   {
    "klatka": "UJ9-17 START",
    "id": "UJ9-17_START",
-   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:335",
+   "wiersz_g": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:337",
    "komorki_g": {
     "Klatka": "UJ9-17 START",
     "Seedream (tak/nie, powód)": "**NIE**. 1d48255 pkt 3: FIX pikselowy (ok. 4 px na linii powieki), zostaje przy edycji lokalnej.",
@@ -3942,7 +3942,7 @@
    ],
    "blokada": {
     "powod": "Seedream NIE: edycja lokalna (1d48255 pkt 3)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:335",
+    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:337",
     "zdjeta": null
    },
    "konflikty": [],
