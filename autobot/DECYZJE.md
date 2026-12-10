@@ -1658,3 +1658,8 @@ Decyzje techniczne (ECHO-245):
   - Kryterium wyboru modelu: jeśli dla obiektu (pomieszczenia, postaci, rekwizytu) nie ma jeszcze przyjętej referencji, używamy 5.5. Jeśli generujemy na podstawie przyjętych referencji, używamy Flash.
 - **ODCZYT ORKIESTRATORA:** zasada wchodzi w życie dla klatek po porównaniu 3 klatek 5.5 i Flash (KLATKI-sc7-sc8-SEEDREAM). Jeśli Flash nie da jakości albo rozdzielczości 16:9 Full HD potrzebnej do klatek, wracam do właściciela z wynikiem i nie przełączam po cichu.
 - Koszt: Flash 0,018 USD za obraz, referencje darmowe; 5.5 0,035 USD za obraz 2K i 0,008 USD za referencję (RESEARCH-010 EVAL_r1). Limit tematu bez zmian: 7 USD.
+
+### Seedream 5.0 Flash aktywowany (2026-12-10)
+- **Właściciel (dosłownie):** „Włączone, identyfikator dola-seedream-5-0-flash-260915”.
+- Model jest aktywny na koncie BytePlus (ModelArk → Model activation). Identyfikator `dola-seedream-5-0-flash-260915` potwierdził właściciel z konsoli. To źródło rzędu 2 (stan konta), zgodne z `docs/research/ZERO-RESEARCH-010-klatki-alternatywy/zestawienie.md` w. 127.
+- Skutek: blokadę `--model 5.0-flash --generuj` w skrypcie SEEDREAM-PRZYG zdejmuje Operator w następnej rundzie, z przypisem do tego wpisu.
