@@ -1322,3 +1322,12 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Kanon drzwi laboratorium = ściana S, na wschód od środka (w K4 kadr-LEWO) obowiązuje w karcie P2, paczce 01 §3.3 i REJESTR_UWAG K-005.
 - Skutki: UJ8-11 zwolnione dla sesji graficznej (GRAF-API-004 krok 3). Start GRAF-sc7-D2-BRIEF (zapis zlecenia 5c361d8), runda 1.
 - Czat-agent właściciela potrzebuje nowej wersji paczki poprawek 01 (ZIP bez zmian).
+
+### NOTA ORKIESTRATORA (2026-12-10) — GRAF-sc7-D2-BRIEF: sprostowanie ECHO-246 i zakres r2
+- SPROSTOWANIE: w ECHO-246 napisałem „bez kokard (ECHO-190)”. To moja błędna interpretacja: ECHO-190 dotyczy ukłonu prezenterki w T−10, nie kokard. Właściciel nie wydał decyzji o kokardach. Skutek: kokardy i wstążki zostają w negatywach D2 jako decyzja techniczna orkiestratora. Powód: wzorce A–D nie mają nic we włosach, a negatyw tylko pilnuje zgodności z nimi. Treść ECHO-246 zostaje bez zmian, sprostowanie jest tutaj.
+- Eval r1: PASS-WITH-NOTES (f5255f2). Uwaga N1 dotyczy GOAL (blok 28 nie spełnia warunków K-012), więc temat wraca do Operatora. Runda 2.
+- Zakres r2:
+  1. N1: prompt UJ8-29 (blok 28) ma spełniać warunki K-012. Musi zawierać: łyżkę opuszczoną przy biodrze; na stole 3 kartki, talerz i kubek; wydruk na brzegu stołu od strony przejścia. Status bloku 28 zostaje WSTRZYMANY do przyjęcia UJ8-24 START v2.
+  2. N2 (poszerzenie allowlisty o REJESTR_UWAG_WIDEO_DO_KLATEK.md, tylko K-011 i K-012). Decyzja techniczna: UJ8-25 i UJ8-29 robimy jako nową generację według briefu, nie jako edycję lokalną, bo zmienił się wygląd małej Agi (wzorce A–D). K-011 i K-012 mają odsyłać do bloków briefu 24 i 28 zamiast nieistniejących §4.1/§4.2, ze śladem „było → jest”.
+  3. N4: GOAL w raporcie ma być dosłowną kopią GOAL ze zlecenia; raport ≤ 400 słów.
+- Bez zmian: N3 (26 koniec bez C, zgodnie z REF §6, uwaga kosmetyczna), N6 (A–D przez raw URL, tak ma być).

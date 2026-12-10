@@ -141,5 +141,5 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | GRAF-API-002-weryfikacja-P02 (sesja graficzna, zlecone przez właściciela) | zakończony | FC f566db1 (claude/grafika-api): 15 BLOCK, 1 WAIT, 0 CLEAR |
 | GRAF-API-003 nowe błędy do rejestru/checklisty/instrukcji (sesja graficzna) | zamknięty, scalony | FC r4 PRZYJĘTA 96614a7 (claude/grafika-api) |
 | PORZADKI-sc7-sc8-02 drzwi laboratorium (karta P2, paczka 01 §3.3, REJESTR_UWAG K-005) | zamknięty (5 rund) | Eval r1–r3 PASS-WITH-NOTES b104767, r4 PASS 208662d, r5 PASS 4178299; FC ODRZUCONA b5b9a8a → po r5 PRZYJĘTA 0b84b59. Najsłabszy element: wiersz §6 wszedł bez noty, zalegalizowany po fakcie (16a46ab) |
-| GRAF-sc7-D2-BRIEF brief klatek z małą Agą (D2) | w toku, runda 1 (Operator) | — |
+| GRAF-sc7-D2-BRIEF brief klatek z małą Agą (D2) | w toku, runda 2 | Eval r1 PASS-WITH-NOTES f5255f2 (N1 K-012 w bloku 28, N2 K-011/K-012 lokalna edycja) |
 | GRAF-API-004 generowanie brakujących klatek sc7–8 (sesja graficzna, od 21:00) | zlecony | — |
