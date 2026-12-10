@@ -135,3 +135,4 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | REF małej Agi sc7 (dokument) | zamknięty | FC b778714 |
 | Mała Aga, obraz A | czeka na wynik agenta graficznego | — |
 | Porządki po sc7–8, sc10 decyzje, sc9 drobiazgi | w kolejce | — |
+| PORZADKI-sc7-sc8-01 | w toku, runda 1 | — (zlecenie autobot/zlecenia/PORZADKI-sc7-sc8-01.md) |
