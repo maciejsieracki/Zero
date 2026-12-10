@@ -1153,3 +1153,7 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   3. Zlecenia dla agentów zawierają polecenie commit+push wyniku przed raportem terminalnym, także przy wyniku częściowym.
 - Stwierdzony stan przy zapisie: PRZEKAZANIE.md nieaktualizowany od 2026-11-27, REJESTR_TEMATOW.md od 2026-12-05; sesyjny twardy bit zniknął po kompresji/restarcie. Naprawa w tym samym commicie: PRZEKAZANIE przepisany, rejestr uzupełniony, bit odtworzony i opisany w PRZEKAZANIE jako do sprawdzenia przy starcie.
 - Następne ECHO = ECHO-242.
+
+### NOTA ORKIESTRATORA (2026-12-10) — PORZADKI-sc7-sc8-01 po raporcie Operatora r1 (6d58fe6)
+- Operator zgłosił poza zakresem: (a) KARTY_UJEC_P2 sek. 5 pkt 3 (ok. w. 540) nadal opisuje „wersję szerszą” M10 (dawne B2); (b) reguła dziedziczenia w macierzy liczy też status PRZYJĘTY (dziś bez skutku).
+- Decyzja techniczna orkiestratora: (a) należy do GOAL pozycji 1 (jedna baza kuchni) i do tego samego pliku z allowlisty, więc dołączam go do zakresu tematu jako pozycję 1b, zapisaną TERAZ, przed oceną Evaluatora. Wykona ją runda 2 albo poprawka po werdykcie r1. (b) zapisuję jako osobną pozycję kolejki porządkowej (bez skutku dziś), poza tym tematem.
