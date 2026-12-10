@@ -20,21 +20,31 @@ A = 'media/grafika_api/'
 # Jedyna lista odbiorow (sciezki wzgledem repo). sha = fragment DOKLADNIE jak w pliku zrodla odbioru.
 ODBIORY = {
  ('UJ8-22', 'start'): dict(plik=W + 'eksporty_hd_paczka_01/E01_SC07_UJ8-22_start_1920x1080.png', sha='a6eba878…1470',
-                          zrodlo=A + '2026-12-10_weryfikacja_zalegle_1434/EVAL_d.md',
+                          zrodlo=A + '2026-12-10_weryfikacja_zalegle_1434/EVAL_d.md', sha256='a6eba8784608a11927c6b3fe687ce2c0d9949d76c824f33e1bdd533c2e1d1470',
                           opis='STATUS sek. A (eksporty HD ab355d7); FC zalegle_1434: CLEAR; SHA w EVAL_d w. 16'),
  ('UJ8-25', 'start'): dict(plik=W + 'poprawki_paczka_01/E01_SC07_UJ8-25_start_v2.png', sha='18ef01cd…',
-                          zrodlo=A + '2026-12-10_weryfikacja_D2_eksporty/EVAL_a.md',
+                          zrodlo=A + '2026-12-10_weryfikacja_D2_eksporty/EVAL_a.md', sha256='18ef01cd62324d4ea55da805c46d82853e8fc37f721f636f0f463345073e3149',
                           opis='STATUS sek. A (UJ8-25 START v2); FC D2_eksporty: CLEAR; SHA w EVAL_a w. 9 (tylko poczatek)'),
  ('UJ8-26', 'start'): dict(plik=W + 'eksporty_hd_paczka_01/E01_SC07_UJ8-26_start_1920x1080.png', sha='a4c39a0c…630b',
-                          zrodlo=A + '2026-12-10_weryfikacja_zalegle_1434/EVAL_d.md',
+                          zrodlo=A + '2026-12-10_weryfikacja_zalegle_1434/EVAL_d.md', sha256='a4c39a0cf887a460a7c6fb3fc982da6c0ae79ca403c76978742df039c61e630b',
                           opis='STATUS sek. A (eksporty HD ab355d7); FC zalegle_1434: CLEAR; SHA w EVAL_d w. 16'),
  ('UJ8-30', 'start'): dict(plik=W + 'eksporty_hd_paczka_01/E01_SC07_UJ8-30_start_1920x1080.png', sha='4e9895fa…f920',
-                          zrodlo=A + '2026-12-10_weryfikacja_zalegle_1434/EVAL_d.md',
+                          zrodlo=A + '2026-12-10_weryfikacja_zalegle_1434/EVAL_d.md', sha256='4e9895fa1f5640b0e389d6846a1ab6e4a135434c10d05947bd92442d3995f920',
                           opis='STATUS sek. A (eksporty HD ab355d7); FC zalegle_1434: CLEAR; SHA w EVAL_d w. 16'),
  ('UJ9-15', 'start'): dict(plik=W + 'poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png', sha='67fca974…87486e',
-                          zrodlo=A + '2026-12-10_weryfikacja_zalegle_1434/EVAL_c.md',
+                          zrodlo=A + '2026-12-10_weryfikacja_zalegle_1434/EVAL_c.md', sha256='67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e',
                           opis='STATUS sek. A (UJ9-15 START v2); FC GRAF-API-012: CLEAR; SHA w EVAL_c w. 11'),
+ ('UJ8-10', 'start'): dict(plik=W + 'eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png',
+                          sha='eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474',
+                          sha256='eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474',
+                          zrodlo=A + '2026-12-10_weryfikacja_UJ8-10_eksport/FC_r3.md',
+                          status_wpis='Eksport UJ8-10 v2: **CLEAR (FC GRAF-API-014 r3)**',
+                          opis='STATUS sek. A w. 25 (wiersz eksportow HD, komorka 3: CLEAR FC GRAF-API-014 r3); '
+                               'FC_r3 w. 5 CLEAR, SHA w FC_r3 w. 9; bilans 78b97fe (STATUS w. 370)'),
 }
+# sha256 = pelny SHA-256 policzony z pliku na dysku (BRAMKA-ODBIORY-SYNC r1); bramka wymaga rownosci z plikiem.
+# status_wpis (opcjonalnie): gdy ID nie stoi w PIERWSZEJ komorce wiersza STATUS sek. A, wymagany jest wiersz sek. A
+# zawierajacy ID ORAZ dokladnie ten tekst (UJ8-10: komorka 3 wiersza eksportow HD).
 
 
 def _txt(p):
@@ -58,12 +68,17 @@ def sha_zgodny(pelny, frag):
     return len(a) >= 8 and re.fullmatch(r'[0-9a-f]*', a + b) is not None and pelny.startswith(a) and pelny.endswith(b)
 
 
-def status_sek_a():
-    """Pierwsze komorki wierszy sekcji A STATUS (czytane przy kazdym uruchomieniu)."""
+def status_sek_a_wiersze():
+    """Pelne wiersze tabeli sekcji A STATUS (czytane przy kazdym uruchomieniu)."""
     t = _txt(STATUS)
     sek = t.split('## A.', 1)[1].split('\n## ', 1)[0] if '## A.' in t else ''
-    return [ln.strip().strip('|').split('|')[0] for ln in sek.splitlines()
+    return [ln for ln in sek.splitlines()
             if ln.startswith('|') and not ln.startswith('|---') and not ln.startswith('| Klatka')]
+
+
+def status_sek_a():
+    """Pierwsze komorki wierszy sekcji A STATUS."""
+    return [ln.strip().strip('|').split('|')[0] for ln in status_sek_a_wiersze()]
 
 
 def odbior(uid, rola):
@@ -71,7 +86,11 @@ def odbior(uid, rola):
     w = ODBIORY.get((uid, rola))
     if not w:
         return False, f'{uid} {rola}: klatka bez odbioru w STATUS/FC'
-    if not any(re.search(re.escape(uid) + r'(?![0-9])', k) for k in status_sek_a()):
+    rx = re.escape(uid) + r'(?![0-9])'
+    if w.get('status_wpis'):
+        if not any(re.search(rx, ln) and w['status_wpis'] in ln for ln in status_sek_a_wiersze()):
+            return False, f'{uid} {rola}: brak wiersza odbioru w {STATUS} sek. A z tekstem {w["status_wpis"]!r}'
+    elif not any(re.search(rx, k) for k in status_sek_a()):
         return False, f'{uid} {rola}: brak wiersza odbioru w {STATUS} sek. A'
     if w['sha'] not in _txt(w['zrodlo']):
         return False, f'{uid} {rola}: SHA {w["sha"]} nie wystepuje w zrodle odbioru {w["zrodlo"]}'
@@ -80,6 +99,8 @@ def odbior(uid, rola):
     s = sha256(w['plik'])
     if not sha_zgodny(s, w['sha']):
         return False, f'{uid} {rola}: SHA pliku {s} != SHA w odbiorze {w["sha"]} ({w["zrodlo"]})'
+    if s != w.get('sha256'):
+        return False, f'{uid} {rola}: SHA pliku {s} != pelny SHA odbioru {w.get("sha256")}'
     return True, w
 
 
