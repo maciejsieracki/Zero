@@ -1654,5 +1654,7 @@ Decyzje techniczne (ECHO-245):
 - **Zasada stała** (do sprostowania jednym zdaniem, jeśli intencja była inna):
   - **Seedream 5.5:** pierwsze grafiki referencyjne nowych pomieszczeń i nowych postaci, w wysokiej jakości.
   - **Seedream 5.0 Flash:** wszystkie pozostałe obrazy, czyli klatki startowe i końcowe oraz ich poprawki.
+- **Doprecyzowanie właściciela (dosłownie):** „Czyli jeżeli generujemy coś po raz pierwszy, to możemy użyć pięć i pół. A już wszystkie, gdzie mamy referencyjne, używalibyśmy Flash.”
+  - Kryterium wyboru modelu: jeśli dla obiektu (pomieszczenia, postaci, rekwizytu) nie ma jeszcze przyjętej referencji, używamy 5.5. Jeśli generujemy na podstawie przyjętych referencji, używamy Flash.
 - **ODCZYT ORKIESTRATORA:** zasada wchodzi w życie dla klatek po porównaniu 3 klatek 5.5 i Flash (KLATKI-sc7-sc8-SEEDREAM). Jeśli Flash nie da jakości albo rozdzielczości 16:9 Full HD potrzebnej do klatek, wracam do właściciela z wynikiem i nie przełączam po cichu.
 - Koszt: Flash 0,018 USD za obraz, referencje darmowe; 5.5 0,035 USD za obraz 2K i 0,008 USD za referencję (RESEARCH-010 EVAL_r1). Limit tematu bez zmian: 7 USD.
