@@ -1170,3 +1170,9 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Najsłabszy element (FC): KARTY_UJEC_P2 w. 192 opisuje kadr KA „kamera ok. 1,5 m dalej” niż baza, a zastąpiony blok B2 w briefie ma nagłówek „poszerzona”. To kolejna pozycja kolejki. Może wymagać pytania treściowego: czy UJ8-20 ma kadr szerszy niż jedyna baza.
 - Uchybienie orkiestratora, zgłoszone przez FC: wiersz rejestru nie był aktualizowany po r1 i r2. Uzupełniony teraz. Zasada ECHO-241: rejestr aktualizuję po każdym werdykcie.
 - Dla właściciela: agent graficzny powinien wziąć z Gita aktualną INSTRUKCJA_DLA_CZATU.md i POPRAWKI_PACZKA_01 (zmiany tekstowe), ZIP nie wymaga ponownego pobrania.
+
+### ECHO-242 (2026-12-10, właściciel) — osobna sesja do grafik przez API GPT
+- Polecenie: „Okej, załóż nową sesję w tym samym projekcie do tworzenia grafik. Będziemy tam tworzyć grafiki pod twoje potrzeby poprzez też API z GPT.”
+- Ustalenie: orkiestrator zakłada sesję zależną (to samo repo i środowisko). Karta stała w autobot/SESJA_GRAFICZNA.md. Klucz OpenAI jest już zapisany w środowisku (sekret sieciowy dla api.openai.com), więc nie trzeba go pobierać ponownie.
+- ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem): ta decyzja nie oznacza zgody na płatne generowanie. Przed pierwszym płatnym obrazem podaję właścicielowi koszt i czekam na zgodę (ECHO-237). Sesja graficzna jest kanałem wykonawczym, a wyniki przechodzą przez Evaluator i FC.
+- Następne ECHO = ECHO-243.
