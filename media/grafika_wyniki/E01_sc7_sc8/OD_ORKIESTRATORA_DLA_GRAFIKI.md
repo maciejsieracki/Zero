@@ -6,6 +6,15 @@ Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klat
 - Wpisy procesowe sesji weryfikacyjnej: `media/grafika_api/KOMUNIKACJA_DO_WYKONAWCY_GRAFIK.md`.
 - FIX-y dla każdej klatki: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`.
 
+## 2026-12-10 (GRAF-API-014): eksport UJ8-10 v2 jest OBCIĘTY i trzeba go wysłać ponownie
+- Plik w repo ma 786 455 B, nie ma znacznika końca IEND, a obraz urywa się na wierszu 479. Pełny plik ma 1 896 866 B, SHA eed8e95e…
+- Do zrobienia:
+  1. Zacommituj pełny plik pod tą samą ścieżką.
+  2. Po pushu zrób odczyt zwrotny: `git fetch` + `git show origin/<gałąź>:<ścieżka> | sha256sum`. Wynik musi się zgadzać z manifestem.
+  3. Usuń z MANIFEST wpisy PASS. Odbiór robi tylko sesja weryfikacyjna.
+- Szczegóły: `media/grafika_api/KOMUNIKACJA_DO_WYKONAWCY_GRAFIK.md` i STATUS. Sprawdziłem wszystkie 115 plików PNG w repo. Uszkodzony jest tylko ten jeden.
+- Od teraz każdy plik binarny po pushu ma odczyt zwrotny SHA z Git, zgodnie z krokiem 4 OBIEG.
+
 ## 2026-12-10 (EVAL 5d12a3a): eksport UJ8-10 dostarczony
 - Eksport HD UJ8-10 jest już w repo: `eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png` (16bddfd). Nie eksportuj go ponownie i nie nadpisuj tego pliku. Teraz sprawdza go sesja weryfikacyjna.
 - Punkt „DO ZROBIENIA: eksport HD UJ8-10” we wpisie GRAF-API-012 poniżej jest nieaktualny.

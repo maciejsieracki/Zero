@@ -1,5 +1,7 @@
 # WIDEO-sc7-sc8-PRZYG-01 r1 — tabela kontrolna per klip
 
+[r2: UJ8-10 START było PRZYJĘTA → jest OCZEKUJE (EVAL r1 F1, nota orkiestratora r2)]
+
 Długość z karty: „Generować” i „W montażu” z tabeli A0.4 (odczyt pliku karty). Długość z osi: out − in z osi audio JSON
 (niezależnie od spec). START/KONIEC: status wg `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md` i FC; „—” = ujęcie
 bez trybu klatek (tylko START). Plik klatki: ścieżka przyjętej albo placeholder.
@@ -16,7 +18,7 @@ bez trybu klatek (tylko START). Plik klatki: ścieżka przyjętej albo placehold
 | UJ8-07 | 5 | 5,000 | 5,000 | +0.0 | OCZEKUJE | OCZEKUJE | `E01_SC07_UJ8-07_start_<wersja po przyjęciu>.png` |
 | UJ8-08 | 5 | 3,750 | 3,750 | +0.0 | OCZEKUJE | — | `E01_SC07_UJ8-08_start_<wersja po przyjęciu>.png` |
 | UJ8-09 | 5 | 1,167 | 1,167 | +0.01 | OCZEKUJE | — | `E01_SC07_UJ8-09_start_<wersja po przyjęciu>.png` |
-| UJ8-10 | 11 | 6,917 | 6,917 | +0.01 | PRZYJĘTA | — | `E01_SC07_UJ8-10_start_1920x1080.png` |
+| UJ8-10 | 11 | 6,917 | 6,917 | +0.01 | OCZEKUJE | — | `E01_SC07_UJ8-10_start_<wersja po przyjęciu>.png` |
 | UJ8-11 | 4 | 4,000 | 4,000 | +0.0 | OCZEKUJE | — | `E01_SC07_UJ8-11_start_<wersja po przyjęciu>.png` |
 | UJ8-12 | 6 | 4,333 | 4,333 | -0.01 | OCZEKUJE | — | `E01_SC07_UJ8-12_start_<wersja po przyjęciu>.png` |
 | UJ8-13 | 6 | 4,917 | 4,917 | +0.01 | OCZEKUJE | — | `E01_SC07_UJ8-13_start_<wersja po przyjęciu>.png` |

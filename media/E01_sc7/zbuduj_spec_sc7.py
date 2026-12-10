@@ -4,7 +4,7 @@
 Zrodla (zlecenie WIDEO-sc7-sc8-PRZYG-01, ECHO-251):
   karty   docs/produkcja/wideo/KARTY_UJEC_P2.md  (A0.1, A0.4 = dlugosci i okna ust, sek. 4 = ruch, sek. 6 = koszt)
   os      media/audio_scen/E01/E01_SCENA07_os_v6.json  (mix v6, 147,792 s)
-  klatki  media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md + FC w media/grafika_api/ i przy eksporcie UJ8-10
+  klatki  media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md + FC w media/grafika_api/
 UWAGA numeracja: sc7 = dawny blok P2 (UJ8). KARTY_UJEC_scena7.md to INNA scena (11 w filmie) - nie uzywac.
 
 Parametry jak sceny 0-6: Seedance 2.5 Flash, 480p, kadr 16:9 (ratio 'adaptive' w trybie klatek = proporcje klatki
@@ -12,7 +12,7 @@ Parametry jak sceny 0-6: Seedance 2.5 Flash, 480p, kadr 16:9 (ratio 'adaptive' w
 
 Uzycie (z katalogu repozytorium):
   python3 -I media/E01_sc7/zbuduj_spec_sc7.py            # buduje spec + kontrole; ZADNYCH zadan sieciowych
-  python3 -I media/E01_sc7/zbuduj_spec_sc7.py --generuj UJ8-25 --limit-usd 0.50
+  python3 -I media/E01_sc7/zbuduj_spec_sc7.py --generuj UJ8-22 --limit-usd 0.50
         # PLATNE: tylko z jawna flaga --generuj, tylko klipy z klatkami PRZYJETA, tylko w limicie kwoty
 Klucz API nigdy w pliku: naglowek 'Authorization: Bearer proxy-injected' (proxy podstawia klucz)."""
 import json, os, re, sys
@@ -31,10 +31,8 @@ G = '../grafika_wyniki/E01_sc7_sc8/'
 
 # ---------------------------------------------------------------- klatki (status wylacznie z STATUS i FC) ----------
 # PRZYJETA: (plik wzgledem media/E01_sc7, zrodlo statusu). Kazda inna klatka = OCZEKUJE z placeholderem nazwy.
+# UJ8-10 START: brak odbioru eksportu v2 w STATUS, SHA pliku != manifest (EVAL r1 F1, nota orkiestratora r2) -> OCZEKUJE
 PRZYJETE = {
- ('UJ8-10', 'start'): (G + 'eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png',
-                       'STATUS sek. A (obraz UJ8-10 przyjety, brak eksportu) + eksport v2: Evaluator PASS, FC PASS '
-                       '(eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.md, commit 16bddfd)'),
  ('UJ8-22', 'start'): (G + 'eksporty_hd_paczka_01/E01_SC07_UJ8-22_start_1920x1080.png',
                        'STATUS sek. A (eksport HD ab355d7) + FC 2026-12-10_weryfikacja_zalegle_1434: CLEAR'),
  ('UJ8-25', 'start'): (G + 'poprawki_paczka_01/E01_SC07_UJ8-25_start_v2.png',

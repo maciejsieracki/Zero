@@ -20,7 +20,7 @@ bash media/E01_sc7/montaz/zloz_sc7.sh                 # montaż (wymaga 29 klip�
 
 ## Generowanie (PŁATNE — tylko na wyraźne polecenie właściciela z kwotą)
 
-`python3 -I media/E01_sc7/zbuduj_spec_sc7.py --generuj UJ8-25 [ID …] --limit-usd KWOTA`
+`python3 -I media/E01_sc7/zbuduj_spec_sc7.py --generuj UJ8-22 [ID …] --limit-usd KWOTA`
 Bez flagi `--generuj` skrypt nie importuje modułów sieciowych i nie wysyła żądań. Z flagą odmawia, gdy klatka START
 (lub KONIEC w trybie klatek) nie ma statusu PRZYJĘTA albo gdy koszt przekracza `--limit-usd`. Klucz: nagłówek
 `Authorization: Bearer proxy-injected` (wstawia go proxy; klucza nie ma w żadnym pliku). Przełącznik
@@ -41,6 +41,7 @@ Sceny 7 i 8 razem: 270 s × 0,0675 = **18,23 USD** (z zapasem 20–30 %: 21,87�
 
 ## Stan klatek (2026-12-10, wg STATUS i FC)
 
-PRZYJĘTA (START): UJ8-10 (eksport v2, FC PASS), UJ8-22, UJ8-25 v2, UJ8-26, UJ8-30. Reszta: OCZEKUJE z placeholderem
+PRZYJĘTA (START): UJ8-22, UJ8-25 v2, UJ8-26, UJ8-30. UJ8-10: OCZEKUJE (eksport v2 bez odbioru w STATUS, SHA pliku ≠
+manifest; EVAL r1 F1). UJ8-25…27 generować dopiero po decyzji właściciela (karta P2 A0.2, w. 41). Reszta: OCZEKUJE z placeholderem
 `E01_SC07_<ID>_<start|koniec>_<wersja po przyjęciu>.png`. Po przyjęciu klatki: dopisać ją w `PRZYJETE` w
 `zbuduj_spec_sc7.py` (ścieżka + źródło statusu) i zbudować spec ponownie. Klatek z FAIL nie wpisywać.
