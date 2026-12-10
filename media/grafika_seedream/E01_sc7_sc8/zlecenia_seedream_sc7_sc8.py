@@ -5,6 +5,8 @@ Uzycie (z katalogu glownego repo):
   python3 -I media/grafika_seedream/E01_sc7_sc8/zlecenia_seedream_sc7_sc8.py            DRY-RUN (domyslnie, 0 zadan sieciowych)
   python3 -I media/grafika_seedream/E01_sc7_sc8/zlecenia_seedream_sc7_sc8.py --zapisz   DRY-RUN + zapis ZLECENIA_sc7_sc8.json
   python3 -I ... --generuj --fix-z F --limit-usd N --tylko ID[,ID]                      PLATNE (wymaga zgody Q96)
+  python3 -I ... --generuj --pilot [--model 5.0-flash] --limit-usd N --tylko ID[,ID,ID] PILOT: FIX z C/D, najwyzej 3 klatki,
+                                                                                        wyniki/pilot/<klatka>_<model>_v1.png
 
 Zasady:
 - Zrodlo kazdego punktu FIX/negatywu: plik, linia i kotwica; dry-run sprawdza, ze kotwica stoi w tej linii, a tekst
@@ -12,7 +14,7 @@ Zasady:
   instrukcje procesu, np. o maskach i paczce, nie ida do promptu - decyzja orkiestratora po EVAL 052a084, pkt 4).
 - Referencje: tylko pliki z zapisanym odbiorem (plik i linia odbioru w REFERENCJE).
 - Bez --generuj skrypt nie importuje modulow sieciowych; hak audytu liczy proby polaczen (wynik: 0).
-- --generuj: kod 2 bez --limit-usd albo --tylko, bez --fix-z F, albo gdy rejestr wydatkow + koszt > 7 USD (ECHO-254).
+- --generuj: kod 2 bez --limit-usd albo --tylko, bez --fix-z F (poza --pilot), przy blokadzie D6, albo gdy rejestr wydatkow + koszt > 7 USD (ECHO-254).
 - Naglowek autoryzacji jest stala: `Authorization: Bearer proxy-injected` (klucz wstrzykuje proxy).
 """
 import hashlib, json, os, re, sys
@@ -57,11 +59,14 @@ MODELE = {
             'potwierdzony': True, 'usd_obraz': 0.035, 'usd_wejscie': 0.008, 'limit_referencji': 10,
             'cena_zrodlo': CENA_ZR + ':11 (0,035 USD za obraz 2K, 0,008 USD za obraz wejsciowy)'},
     '5.0-flash': {'model': 'dola-seedream-5-0-flash-260915',
-                  'model_zrodlo': ZEST + ':127 (identyfikator NIEPOTWIERDZONY: EVAL RESEARCH-010 r1 w. 11 i r2 w. 18 '
-                                  'potwierdzaja tylko cene i limit, nie identyfikator; bez sieci nie da sie sprawdzic)',
-                  'endpoint': API['endpoint'], 'endpoint_zrodlo': ZEST + ':127 ("ten sam host i klucz", NIEPOTWIERDZONE)',
-                  'potwierdzony': False, 'usd_obraz': 0.018, 'usd_wejscie': 0.0, 'limit_referencji': 10,
-                  'cena_zrodlo': CENA_ZR + ':11 (Flash 0,018 USD za obraz, wejscia darmowe, do 10 referencji)'},
+                  'model_zrodlo': DEC + ':1662-1664 (wlasciciel z konsoli BytePlus, "Seedream 5.0 Flash aktywowany"); '
+                                  + ZEST + ':127; cennik https://docs.byteplus.com/en/docs/modelark/model-pricing (odczyt 2026-12-10)',
+                  'endpoint': API['endpoint'],
+                  'endpoint_zrodlo': 'ZALOZENIE: ten sam endpoint co dla 5.5 (' + ZEST + ':127 "ten sam host i klucz")',
+                  'potwierdzony': True, 'usd_obraz': 0.018, 'usd_wejscie': 0.0, 'limit_referencji': 10,
+                  'cena_zrodlo': CENA_ZR + ':11 (Flash 0,018 USD za obraz, do 10 referencji); wejscia bez oplaty: cennik '
+                                 'https://docs.byteplus.com/en/docs/modelark/model-pricing (odczyt 2026-12-10) i ECHO-257 '
+                                 '(' + DEC + ':1661)'},
 }
 MODEL = '5.5'
 
@@ -108,7 +113,7 @@ EN = {
              'in the far corner. The only wooden door, closed, is in the wall on the LEFT of the frame, opposite the blackboard, closer to '
              'the camera than the middle of that wall; handle on the right, hinges on the left. Now the door and the worktop are on swapped walls.',
  f'{ST}:56': 'a door on the wall that meets the blackboard, a worktop opposite the blackboard, a second door',
- f'{ST}:139': 'Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek holds his own. Door and worktop on separate '
+ f'{ST}:139': 'Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek has his own chalk in UJ8-05/06 (another frame); do not draw chalk in his hand in this frame. Door and worktop on separate '
               'walls as in the K1 layout. The diagram on the blackboard the same as in UJ8-02.',
  f'{ST}:81': 'Remove the visible edit traces: light outline left by the old pillar near the left shoulder, vertical streaks, the "ghost" '
              'of the old post in the left window, frame remnants near the right shoulder, wall showing through the gap in the hair tuft.',
@@ -136,7 +141,7 @@ EN = {
               'as in UJ8-16. Chairs about 1.5 m from the blackboard.',
  f'{ST}:109': 'Marek sits on the BACK chair in front of the sideboard. The chair on the passage side is empty. The fridge-to-passage wall '
               'in proportion about 0.8 (now about 1.5, the wall is stretched). The child\'s high chair to the RIGHT of the wall hanging. '
-              'Marek\'s mouth at least about 40 px wide.',
+              'Recommendation (for the clip with speech): Marek\'s mouth at least about 40 px wide.',
  f'{ST}:114': 'Marek looks at the sheets lying to the side, in the right part of the frame at chest height (now he looks straight down at '
               'the tabletop). Clean the small plate on the fridge (x 422-447, y 263-270) of sign-like marks.',
  f'{FCb}:42': 'Under the tabletop: no semi-transparent ghost leg (x 1160, native 1672x941) and no smudge (x 1280-1325, y 655-735, '
@@ -147,7 +152,7 @@ EN = {
  f'{FCb}:48': 'The chair pulled out, not pushed in.',
  f'{FCb}:49': 'A complete empty chair with 4 legs, pulled out.',
  f'{ST}:89': 'Aga as a young child exactly like reference B: a BIGGER head relative to the body, whole figure about 4 heads tall '
-             '(now about 5.2), the bottom of the sweater about 2.4 head-heights below the top of the head. Same face, hair, clothes and '
+             '(now about 5.2, after pose correction 4.8-5.0), the bottom of the sweater about 2.4 head-heights below the top of the head. Same face, hair, clothes and '
              'pose, looking up at Vera.',
  f'{ST}:90': 'On the round table a plate on a placemat with a fork, next to three sheets and a mug with pencils.',
  f'{ST}:91': 'Under the table frame (right side of the frame, x 1313-1440, y 812-822): no trace of a removed chair. Floor and shadow '
@@ -171,15 +176,15 @@ EN = {
               'Her phone on her RIGHT, as in UJ9-01. Remove the sheet of paper from the empty desk (x 475-590).',
  f'{FCd}:33': None,
  f'{EVd}:30': 'Rows of desks facing the wall screen (operators turned to the left of the frame), a free strip by the windows, '
-              'monitor bezels without any signs or logos.',
+              'monitor bezels without signs.',
  f'{FCd}:37': None,
  f'{EVd}:34': 'Show the fingers of the right hand connected to the hand behind the cheek and a part of the raised right forearm at the left edge.',
  f'{FCd}:41': None,
  f'{EVd}:41': 'Big close-up of the face (chin to forehead), background evenly blurred wall/window without the wall screen, phone and '
               'chairs; the handset only as an edge behind the right cheek.',
- f'{FCd}:50': 'The phone like in UJ9-04 (empty recess on the right, smooth light-grey handset); full 16:9 frame.',
+ f'{FCd}:50': 'After D6: the phone like in UJ9-04 (empty recess on the right, smooth light-grey handset); full 16:9 frame.',
  f'{FCd}:55': 'Full 16:9 frame (1920x1080 proportions).',
- f'{EVd}:50': 'Marta turned slightly to the right.',
+ f'{EVd}:50': 'Full 16:9 frame, Marta turned slightly to the right; wait for D6.',
  f'{FCd}:68': 'The same cabinet seen from the front-right, from the eye height of a seated person, slightly from below:',
  f'{FCd}:69': 'a narrow strip of the right side visible, the left side not visible;',
  f'{FCd}:70': 'the top edge slopes slightly down to the left;',
@@ -245,6 +250,10 @@ POZA_SEEDREAM = {
     'UJ8-12 START': ((DEC, 1647, 'UJ9-17, UJ8-12'), 'FIX pikselowy pod maske (FC_FIX_UJ8-12_korekta.md); zostaje przy edycji lokalnej'),
     'UJ9-17 START': ((DEC, 1647, 'UJ9-17, UJ8-12'), 'FIX pikselowy pod maske (FC R3 w. 34-38); zostaje przy edycji lokalnej'),
 }
+# Blokada D6 (FC P01-d: HELD). Zdjecie blokady = wpis w BLOKADY_ZDJETE z przypisem do zrodla (plik:linia).
+BLOKADY = {'UJ9-04 START': (FCd, 31, 'HELD'), 'UJ9-05 START': (FCd, 36, 'HELD'), 'UJ9-06 START': (FCd, 40, 'HELD'),
+           'UJ9-07 START': (FCd, 44, 'HELD'), 'UJ9-10 START': (FCd, 53, 'HELD')}
+BLOKADY_ZDJETE = {}
 PRZYJETE_STATUS = {'UJ8-10 START': (ST, 25, 'CLEAR (FC GRAF-API-014 r3)')}
 NIEDOLACZONE = {'MARTA_38_*': 'brak odbioru (DECYZJE w. 1645)', 'M10_mirrored.png': 'brak na Git (DECYZJE w. 1645)'}
 PL = re.compile('[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]')
@@ -384,6 +393,8 @@ def buduj():
                    'inwentarz': f'{INW}:{il}', 'stan_w_inwentarzu': stan,
                    'referencje': [dict(id=x, plik=refs[x]['plik'], sha256=refs[x]['sha256'], odbior=refs[x]['odbior']) for x in r],
                    'liczba_obrazow_wejsciowych': 1 + len(r),
+                   'blokada': ({'powod': 'HELD D6 (czeka na decyzje D6)', 'zrodlo': f'{BLOKADY[lab][0]}:{BLOKADY[lab][1]}',
+                                'zdjeta': BLOKADY_ZDJETE.get(lab)} if lab in BLOKADY else None),
                    'fix': fx, 'negatyw': ng, 'prompt': prompt, 'size': API['size'],
                    'koszt_usd': {k: round(koszt(1 + len(r), k), 6) for k in MODELE}})
     poza = [{'klatka': k, 'powod': p, 'zrodlo': f'{a}:{n}'} for k, ((a, n, kot), p) in POZA_SEEDREAM.items()]
@@ -405,6 +416,9 @@ def kontrola(d):
             oczek.discard(lab)
         else:
             bledy.append(f'{lab}: brak potwierdzenia przyjecia {a}:{n}')
+    for lab, (a, n, kot) in BLOKADY.items():
+        if kot not in linia(a, n):
+            bledy.append(f'{lab}: brak zrodla blokady {a}:{n}')
     for lab, ((a, n, kot), _) in POZA_SEEDREAM.items():
         if kot not in linia(a, n):
             bledy.append(f'{lab}: brak zrodla wylaczenia {a}:{n}')
@@ -502,16 +516,30 @@ def generuj(argv):
     if not lim or lim <= 0 or not tylko:
         print('ODMOWA: --generuj wymaga jawnego --limit-usd N (>0) i --tylko ID[,ID] (zgoda Q96). Nic nie wyslano.')
         return 2
-    if ZRODLO_FIX != 'F':
+    pilot = '--pilot' in argv
+    if pilot and len(set(tylko)) > 3:
+        print(f'ODMOWA: --pilot dopuszcza najwyzej 3 klatki w --tylko (podano {len(set(tylko))}). Nic nie wyslano.')
+        return 2
+    if not pilot and ZRODLO_FIX != 'F':
         print('ODMOWA: generacja czeka na STATUS sek. F (GRAF-API-016) i jej FC; uruchom z --fix-z F. Nic nie wyslano.')
         return 2
     d = buduj()
-    if kontrola(d):
-        print('ODMOWA: zlecenia niekompletne (uruchom dry-run). Nic nie wyslano.')
-        return 2
     wyb = [z for z in d['zlecenia'] if z['id'] in tylko]
     if len(wyb) != len(set(tylko)):
         print('ODMOWA: nieznane ID w --tylko (klatki poza Seedream nie sa w zestawie). Nic nie wyslano.')
+        return 2
+    if pilot:
+        bez = [z['id'] for z in wyb if any(x['tekst_en'] == '<<BRAK PRZEKLADU>>' for x in z['fix'] + z['negatyw'])
+               or not [x for x in z['fix'] if x['tekst_en']]]
+        if bez:
+            print(f'ODMOWA: --pilot: brak przekladu EN dla {", ".join(bez)}. Nic nie wyslano.')
+            return 2
+    if kontrola(d):
+        print('ODMOWA: zlecenia niekompletne (uruchom dry-run). Nic nie wyslano.')
+        return 2
+    zabl = [z['id'] for z in wyb if z['blokada'] and not z['blokada']['zdjeta']]
+    if zabl:
+        print(f'ODMOWA: blokada D6 (FC P01-d, HELD) dla {", ".join(zabl)}; najpierw zdjecie blokady z przypisem. Nic nie wyslano.')
         return 2
     suma = sum(koszt(z['liczba_obrazow_wejsciowych']) for z in wyb)
     rj, wydane = rejestr()
@@ -521,8 +549,15 @@ def generuj(argv):
     if suma > lim + 1e-9:
         print(f'ODMOWA: szacunek {suma:.3f} USD > --limit-usd {lim}. Nic nie wyslano.')
         return 3
+    if MODEL != '5.5':
+        print(f'UWAGA: endpoint dla {MODEL} to ZALOZENIE: {MODELE[MODEL]["endpoint_zrodlo"]}.')
+    wyj = os.path.join(REPO, TU, 'wyniki', 'pilot') if pilot else os.path.join(REPO, TU, 'wyniki')
+    nazwa = (lambda z: f'{z["id"]}_{MODEL}_v1.png') if pilot else (lambda z: f'{z["id"]}_{MODEL}_seedream.png')
+    jest = [nazwa(z) for z in wyb if os.path.exists(os.path.join(wyj, nazwa(z)))]
+    if jest:
+        print(f'ODMOWA: pliki juz istnieja (nigdy nie nadpisuje): {", ".join(jest)}. Nic nie wyslano.')
+        return 2
     import base64, time, urllib.request  # dopiero tu: siec tylko w sciezce platnej
-    wyj = os.path.join(REPO, TU, 'wyniki')
     os.makedirs(wyj, exist_ok=True)
     for z in wyb:
         pl = [z['obraz_wadliwy']['plik']] + [r['plik'] for r in z['referencje']]
@@ -535,11 +570,17 @@ def generuj(argv):
                 'watermark': False, 'output_format': 'png', 'image': img}
         req = urllib.request.Request(MODELE[MODEL]['endpoint'], data=json.dumps(body).encode(),
                                      headers={'Content-Type': 'application/json', 'Authorization': AUTH})
-        r = json.loads(urllib.request.urlopen(req, timeout=300).read())
-        out = os.path.join(wyj, z['id'] + '_seedream.png')
-        with open(out, 'wb') as f:
+        try:   # jedna proba; blad (np. modelu) przerywa cala partie, bez ponawiania
+            r = json.loads(urllib.request.urlopen(req, timeout=300).read())
+        except Exception as e:
+            info = e.read().decode('utf-8', 'replace')[:400] if hasattr(e, 'read') else ''
+            print(f'PRZERWANO PARTIE na {z["id"]}: {type(e).__name__} {getattr(e, "code", "")} {info}')
+            return 5
+        out = os.path.join(wyj, nazwa(z))
+        with open(out, 'xb') as f:   # 'x': nigdy nie nadpisuje
             f.write(base64.b64decode(r['data'][0]['b64_json']))
-        rj.setdefault('wpisy', []).append({'id': z['id'], 'model': MODELE[MODEL]['model'], 'czas': time.strftime('%Y-%m-%d %H:%M:%S'),
+        rj.setdefault('wpisy', []).append({'id': z['id'], 'model': MODELE[MODEL]['model'], 'pilot': pilot,
+                                           'sha256': sha256(os.path.relpath(out, REPO)), 'czas': time.strftime('%Y-%m-%d %H:%M:%S'),
                                            'usd': round(koszt(z['liczba_obrazow_wejsciowych']), 6), 'plik': os.path.relpath(out, REPO)})
         with open(os.path.join(REPO, REJESTR), 'w', encoding='utf-8') as f:
             json.dump(rj, f, ensure_ascii=False, indent=1)
@@ -558,6 +599,8 @@ if __name__ == '__main__':
             print(f'ODMOWA: --model musi byc jednym z {sorted(MODELE)}.')
             sys.exit(2)
         MODEL = a[i + 1]
-    if '--generuj' in a:
-        sys.exit(generuj(a))
-    sys.exit(dry_run('--zapisz' in a))
+    try:
+        sys.exit(generuj(a) if '--generuj' in a else dry_run('--zapisz' in a))
+    except ValueError as e:
+        print(f'ODMOWA: {e}. Nic nie wyslano.')
+        sys.exit(2)

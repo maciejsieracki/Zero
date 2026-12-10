@@ -31,14 +31,14 @@
   },
   "5.0-flash": {
    "model": "dola-seedream-5-0-flash-260915",
-   "model_zrodlo": "docs/research/ZERO-RESEARCH-010-klatki-alternatywy/zestawienie.md:127 (identyfikator NIEPOTWIERDZONY: EVAL RESEARCH-010 r1 w. 11 i r2 w. 18 potwierdzaja tylko cene i limit, nie identyfikator; bez sieci nie da sie sprawdzic)",
+   "model_zrodlo": "autobot/DECYZJE.md:1662-1664 (wlasciciel z konsoli BytePlus, \"Seedream 5.0 Flash aktywowany\"); docs/research/ZERO-RESEARCH-010-klatki-alternatywy/zestawienie.md:127; cennik https://docs.byteplus.com/en/docs/modelark/model-pricing (odczyt 2026-12-10)",
    "endpoint": "https://ark.ap-southeast.bytepluses.com/api/v3/images/generations",
-   "endpoint_zrodlo": "docs/research/ZERO-RESEARCH-010-klatki-alternatywy/zestawienie.md:127 (\"ten sam host i klucz\", NIEPOTWIERDZONE)",
-   "potwierdzony": false,
+   "endpoint_zrodlo": "ZALOZENIE: ten sam endpoint co dla 5.5 (docs/research/ZERO-RESEARCH-010-klatki-alternatywy/zestawienie.md:127 \"ten sam host i klucz\")",
+   "potwierdzony": true,
    "usd_obraz": 0.018,
    "usd_wejscie": 0.0,
    "limit_referencji": 10,
-   "cena_zrodlo": "docs/research/ZERO-RESEARCH-010-klatki-alternatywy/EVAL_r1.md:11 (Flash 0,018 USD za obraz, wejscia darmowe, do 10 referencji)"
+   "cena_zrodlo": "docs/research/ZERO-RESEARCH-010-klatki-alternatywy/EVAL_r1.md:11 (Flash 0,018 USD za obraz, do 10 referencji); wejscia bez oplaty: cennik https://docs.byteplus.com/en/docs/modelark/model-pricing (odczyt 2026-12-10) i ECHO-257 (autobot/DECYZJE.md:1661)"
   }
  },
  "referencje": {
@@ -235,6 +235,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Do poprawki: na lewej krawędzi ramy tablicy (kolumna x=75, odcinki y 241–431, 548–722, 855–954) została jasna szarokremowa linia. Pełna regeneracja klatki według paczki 01 §3.1(c): przy widocznym szwie edycję odrzuca się i całą klatkę generuje od nowa. Druga maska na tym samym śladzie jest niedozwolona (B-234).",
@@ -309,6 +310,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Vera po LEWEJ kadru w zasięgu ręki od tablicy: ok. 0,5 m od jej powierzchni (dziś ok. 1,0–1,1 m), naprzeciw przerwy między dwoma środkowymi prostokątami, tak żeby ręką z kredą dosięgła tablicy. Krzesła zostają za nią.",
@@ -393,10 +395,11 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Usunąć drugą białą kredę z półki (x≈1518–1571, y≈785–815), bo Marek trzyma swoją w UJ8-05/06. Drzwi i blat na osobnych ścianach, jak w układzie K1. Schemat na tablicy taki sam jak w UJ8-02",
-     "tekst_en": "Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek holds his own. Door and worktop on separate walls as in the K1 layout. The diagram on the blackboard the same as in UJ8-02.",
+     "tekst_en": "Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek has his own chalk in UJ8-05/06 (another frame); do not draw chalk in his hand in this frame. Door and worktop on separate walls as in the K1 layout. The diagram on the blackboard the same as in UJ8-02.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:139"
     }
    ],
@@ -407,7 +410,7 @@
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek holds his own. Door and worktop on separate walls as in the K1 layout. The diagram on the blackboard the same as in UJ8-02.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Remove the second white chalk from the shelf (x 1518-1571, y 785-815), Marek has his own chalk in UJ8-05/06 (another frame); do not draw chalk in his hand in this frame. Door and worktop on separate walls as in the K1 layout. The diagram on the blackboard the same as in UJ8-02.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
    "koszt_usd": {
     "5.5": 0.075,
@@ -467,6 +470,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Widoczne ślady maski: jasna obwódka po starym filarze przy lewym barku, pionowe smugi, „duch” starego słupka w lewym oknie, resztki ramy przy prawym barku, ściana w szczelinie kępki włosów. Do wyboru: pełna regeneracja bloku 4 albo nowa maska dokładnie do konturu, bez pasa 4–6 px starego tła.",
@@ -546,6 +550,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Układ sali z kamery K1 jak przy UJ8-02: długi blat z szufladami, lampą i kartkami na dalszej ścianie, która w dalekim narożniku styka się ze ścianą tablicy. Jedyne drzwi (klamka po prawej, zawiasy po lewej) w ścianie po LEWEJ kadru, równoległej do tablicy, bliżej kamery niż jej środek. Teraz drzwi i blat są zamienione ścianami (B-228).",
@@ -630,6 +635,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Krzesło Very tuż obok krzesła Marka (ok. 0,5 m między środkami siedzisk, z wąską szczeliną, f1a8ded), oba ok. 1,5 m od tablicy. Tablica w stanie B: biała strzałka i żółty ✓ (B-239). Vera w płaskich butach, nie w czółenkach",
@@ -704,6 +710,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Usunąć puste krzesło Marka (x 1185–1490, y 620–1040) razem z cieniem. Marek siedzi poza kadrem (B-010)",
@@ -778,6 +785,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Pełna regeneracja dokładnie według paczki 01 §3.3 (d)(e)(f), bez maski i bez łatania wcześniejszego przebiegu. Neutralne, poziome usta Very mają powstać w samej generacji. Dziś pod łatą ust widać resztki starej wargi (x≈587, y≈433 oraz x≈575, y≈438).",
@@ -862,6 +870,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Usunąć puste oparcie krzesła Very przy tablicy (x 225–350, y 930–1080) i domalować ścianę (B-010)",
@@ -936,6 +945,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Dodać stolik z lampką przed oknami w lewej części kadru (x 0–540, y 480–900), jak w UJ8-14 i M09 (B-022). Rozstaw krzeseł jak w UJ8-14",
@@ -1010,6 +1020,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Krzesła ok. 1,5 m od ściany z tablicą (dziś 0,3–0,4 m). Vera w płaskich butach. Usta Marka zmierzyć szerokością (próg ok. 40 px; dziś ≈30 px)",
@@ -1084,6 +1095,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Na wschodniej ścianie dwa okna zamiast trzech (B-228). Tablica w stanie B (✓ i strzałka, bez pseudoznaków). Krzesło Marka obok krzesła Very, krzesła ok. 1,5 m od tablicy",
@@ -1158,6 +1170,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 5,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Usunąć brązową, schodkową łatę zasłaniającą biodro i nogę Very (x≈1565–1675, y 500–700) (B-234). Stolik w tym samym miejscu co w UJ8-16. Krzesła ok. 1,5 m od tablicy",
@@ -1246,10 +1259,11 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 7,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Do poprawki: Marek ma siedzieć na TYLNYM krześle przed kredensem, jak w UJ8-20 v2 i UJ8-23 v2 (karta P2 §3; B-240). Krzesło od strony przejścia puste. Ściana lodówka–przejście w proporcji jak w UJ8-23 v2 (≈0,8; teraz ≈1,5, bo ściana jest rozciągnięta). Krzesełko dziecięce na PRAWO od makaty, jak w UJ8-20/-23 (K-36). Zalecenie: usta Marka ≥ ok. 40 px szerokości (w klipie z mową).",
-     "tekst_en": "Marek sits on the BACK chair in front of the sideboard. The chair on the passage side is empty. The fridge-to-passage wall in proportion about 0.8 (now about 1.5, the wall is stretched). The child's high chair to the RIGHT of the wall hanging. Marek's mouth at least about 40 px wide.",
+     "tekst_en": "Marek sits on the BACK chair in front of the sideboard. The chair on the passage side is empty. The fridge-to-passage wall in proportion about 0.8 (now about 1.5, the wall is stretched). The child's high chair to the RIGHT of the wall hanging. Recommendation (for the clip with speech): Marek's mouth at least about 40 px wide.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:109"
     }
    ],
@@ -1260,7 +1274,7 @@
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Marek sits on the BACK chair in front of the sideboard. The chair on the passage side is empty. The fridge-to-passage wall in proportion about 0.8 (now about 1.5, the wall is stretched). The child's high chair to the RIGHT of the wall hanging. Marek's mouth at least about 40 px wide.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Marek sits on the BACK chair in front of the sideboard. The chair on the passage side is empty. The fridge-to-passage wall in proportion about 0.8 (now about 1.5, the wall is stretched). The child's high chair to the RIGHT of the wall hanging. Recommendation (for the clip with speech): Marek's mouth at least about 40 px wide.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
    "koszt_usd": {
     "5.5": 0.091,
@@ -1334,6 +1348,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 7,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Do poprawki: Marek patrzy na kartki, które leżą z boku, w prawej części kadru na wysokości piersi. Teraz patrzy na wprost w dół, na blat (V-20/V-51, regresja względem P01). Przy okazji wyczyścić tabliczkę na lodówce (x≈422–447, y≈263–270) z kresek podobnych do znaków (uwaga B-187).",
@@ -1422,6 +1437,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 7,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "`c23k_under`: pod blatem jest półprzezroczysta noga-duch (x≈1160) i rozmazana plama (x≈1280–1325, y≈655–735). Siedzisko tylnego krzesła jest niekompletne (V-03/V-62, B-234).",
@@ -1520,6 +1536,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 7,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "`c24_chair`: oparcie wystaje nad stołem (x≈1200–1276), ale pod blatem są tylko podłoga i nogi stołu. Krzesło nie ma siedziska ani nóg (V-05/V-36).",
@@ -1636,10 +1653,11 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 9,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Aga jako young child dokładnie jak na wzorcu B: WIĘKSZA głowa względem ciała, cała postać ok. 4 głowy wzrostu (dziś ≈5,2, po korekcie pozy 4,8–5,0), dół swetra ok. 2,4 wysokości głowy pod czubkiem głowy. Ta sama twarz, włosy, ubranie i poza, wzrok w górę na Verę.",
-     "tekst_en": "Aga as a young child exactly like reference B: a BIGGER head relative to the body, whole figure about 4 heads tall (now about 5.2), the bottom of the sweater about 2.4 head-heights below the top of the head. Same face, hair, clothes and pose, looking up at Vera.",
+     "tekst_en": "Aga as a young child exactly like reference B: a BIGGER head relative to the body, whole figure about 4 heads tall (now about 5.2, after pose correction 4.8-5.0), the bottom of the sweater about 2.4 head-heights below the top of the head. Same face, hair, clothes and pose, looking up at Vera.",
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:89"
     },
     {
@@ -1670,7 +1688,7 @@
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:14"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Aga as a young child exactly like reference B: a BIGGER head relative to the body, whole figure about 4 heads tall (now about 5.2), the bottom of the sweater about 2.4 head-heights below the top of the head. Same face, hair, clothes and pose, looking up at Vera.\n2. On the round table a plate on a placemat with a fork, next to three sheets and a mug with pencils.\n3. Under the table frame (right side of the frame, x 1313-1440, y 812-822): no trace of a removed chair. Floor and shadow continuous, no grey specks, no stepped edge, no light strip at the right table leg.\nAvoid: visible mask edges, halo or a strip of old background along outlines, a changed camera, a changed Vera, bows, hair clips, text",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (HD 1920x1080 coordinates):\n1. Aga as a young child exactly like reference B: a BIGGER head relative to the body, whole figure about 4 heads tall (now about 5.2, after pose correction 4.8-5.0), the bottom of the sweater about 2.4 head-heights below the top of the head. Same face, hair, clothes and pose, looking up at Vera.\n2. On the round table a plate on a placemat with a fork, next to three sheets and a mug with pencils.\n3. Under the table frame (right side of the frame, x 1313-1440, y 812-822): no trace of a removed chair. Floor and shadow continuous, no grey specks, no stepped edge, no light strip at the right table leg.\nAvoid: visible mask edges, halo or a strip of old background along outlines, a changed camera, a changed Vera, bows, hair clips, text",
    "size": "2560x1440",
    "koszt_usd": {
     "5.5": 0.107,
@@ -1762,6 +1780,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 9,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "opuścić prawą rękę Very z łyżką wzdłuż biodra, jak w UJ8-30;",
@@ -1846,6 +1865,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 4,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Czarny długopis przenieść z LEWEJ ręki Marty do PRAWEJ (karta UJ9-01, blok 30, V-22). Prawe przedramię wychodzi zza tułowia, długopis nad kartką. Lewa ręka na krawędzi biurka albo na klawiaturze. Maska obejmuje całe ramię aż do barku.",
@@ -1920,6 +1940,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 4,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "wszyscy operatorzy przodem do kamery;",
@@ -2004,6 +2025,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 4,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Marta z krzesłem na wprost swoich monitorów (środek pary monitorów x≈1140; dziś głowa przy x≈1630). Jej telefon po jej PRAWEJ, jak w UJ9-01. Usunąć kartkę z pustego biurka (x 475–590)",
@@ -2068,6 +2090,11 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 4,
+   "blokada": {
+    "powod": "HELD D6 (czeka na decyzje D6)",
+    "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:31",
+    "zdjeta": null
+   },
    "fix": [
     {
      "tekst_zrodla": "Poprawka: jak u Evaluatora.",
@@ -2076,7 +2103,7 @@
     },
     {
      "tekst_zrodla": "Poprawka: rzędy biurek przodem do telebimu (operatorzy zwróceni w lewo kadru), wolny pas przy oknach, ramki monitorów bez znaków.",
-     "tekst_en": "Rows of desks facing the wall screen (operators turned to the left of the frame), a free strip by the windows, monitor bezels without any signs or logos.",
+     "tekst_en": "Rows of desks facing the wall screen (operators turned to the left of the frame), a free strip by the windows, monitor bezels without signs.",
      "zrodlo": "docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_P01_d_r1.md:30"
     }
    ],
@@ -2087,7 +2114,7 @@
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. Rows of desks facing the wall screen (operators turned to the left of the frame), a free strip by the windows, monitor bezels without any signs or logos.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. Rows of desks facing the wall screen (operators turned to the left of the frame), a free strip by the windows, monitor bezels without signs.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
    "koszt_usd": {
     "5.5": 0.067,
@@ -2137,6 +2164,11 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 4,
+   "blokada": {
+    "powod": "HELD D6 (czeka na decyzje D6)",
+    "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:36",
+    "zdjeta": null
+   },
    "fix": [
     {
      "tekst_zrodla": "Poprawka: jak u Evaluatora, jednoznaczna.",
@@ -2206,6 +2238,11 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 4,
+   "blokada": {
+    "powod": "HELD D6 (czeka na decyzje D6)",
+    "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:40",
+    "zdjeta": null
+   },
    "fix": [
     {
      "tekst_zrodla": "Poprawka: jak u Evaluatora, jednoznaczna.",
@@ -2275,10 +2312,15 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 4,
+   "blokada": {
+    "powod": "HELD D6 (czeka na decyzje D6)",
+    "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:44",
+    "zdjeta": null
+   },
    "fix": [
     {
      "tekst_zrodla": "Poprawka: po D6 aparat jak w UJ9-04 (pusta wnęka z prawej, gładka jasnoszara słuchawka) i eksport 1920×1080.",
-     "tekst_en": "The phone like in UJ9-04 (empty recess on the right, smooth light-grey handset); full 16:9 frame.",
+     "tekst_en": "After D6: the phone like in UJ9-04 (empty recess on the right, smooth light-grey handset); full 16:9 frame.",
      "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:50"
     }
    ],
@@ -2289,7 +2331,7 @@
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. The phone like in UJ9-04 (empty recess on the right, smooth light-grey handset); full 16:9 frame.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. After D6: the phone like in UJ9-04 (empty recess on the right, smooth light-grey handset); full 16:9 frame.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
    "koszt_usd": {
     "5.5": 0.067,
@@ -2339,6 +2381,11 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 4,
+   "blokada": {
+    "powod": "HELD D6 (czeka na decyzje D6)",
+    "zrodlo": "docs/produkcja/grafika/FC_KLATEK_sc7_sc8_P01_d.md:53",
+    "zdjeta": null
+   },
    "fix": [
     {
      "tekst_zrodla": "Poprawka: eksport 1920×1080.",
@@ -2347,7 +2394,7 @@
     },
     {
      "tekst_zrodla": "Poprawka: eksport 1920×1080, Marta lekko w prawo; czekać na D6.",
-     "tekst_en": "Marta turned slightly to the right.",
+     "tekst_en": "Full 16:9 frame, Marta turned slightly to the right; wait for D6.",
      "zrodlo": "docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_P01_d_r1.md:50"
     }
    ],
@@ -2358,7 +2405,7 @@
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:11"
     }
    ],
-   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. Full 16:9 frame (1920x1080 proportions).\n2. Marta turned slightly to the right.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
+   "prompt": "Image 1 is a defective anime-style frame. The following images are accepted references of the same location and characters. Redraw image 1 as a 16:9 frame and apply ONLY these corrections; everything else stays as in image 1. Pixel positions refer to image 1 (native 1672x941 coordinates):\n1. Full 16:9 frame (1920x1080 proportions).\n2. Full 16:9 frame, Marta turned slightly to the right; wait for D6.\nAvoid: visible mask edges, halo or a strip of old background along outlines",
    "size": "2560x1440",
    "koszt_usd": {
     "5.5": 0.067,
@@ -2408,6 +2455,7 @@
     }
    ],
    "liczba_obrazow_wejsciowych": 4,
+   "blokada": null,
    "fix": [
     {
      "tekst_zrodla": "Poprawka: ta sama szafa z przodu-prawej, z wysokości siedzącej osoby, lekko z dołu:",
