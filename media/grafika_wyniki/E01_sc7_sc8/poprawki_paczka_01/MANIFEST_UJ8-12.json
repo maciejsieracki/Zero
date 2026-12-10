@@ -1,0 +1,13 @@
+{
+  "episode": "E01",
+  "scene": "SC07",
+  "shot": "UJ8-12",
+  "phase": "START",
+  "issue": "WIDEO-E01-K-006",
+  "status": "do ponownej weryfikacji Wideo",
+  "baseline_commit": "2c4c8d9ba7ae08a78f41a2ee62a6e94a7917aa3b",
+  "baseline_sha256": "7afe329a5005f489423f4e5983372ae04b530da538470fadd12c46494f849d49",
+  "image": "E01_SC07_UJ8-12_start_v2.png",
+  "sha256": "d7ad12c9150910a192a2755cc3cd19059cbd32a7f2fca21ef1818dab05ece855",
+  "report": "E01_SC07_UJ8-12_start_v2.md"
+}
