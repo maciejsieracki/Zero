@@ -1365,3 +1365,13 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Zbiorcza lista poprawek media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md (sesja graficzna, polecenie właściciela) jest scalona do gałęzi głównej (52a7275).
 - Decyzja techniczna: zmiany wyłącznie w media/grafika_api (status i zapisy weryfikacji po FC) sesja graficzna może wypychać bezpośrednio na claude/friendly-franklin-mn4e88. Powód: druga sesja właściciela ma widzieć listę bez opóźnienia. Zmiany w dokumentach poza media/grafika_api nadal idą przez claude/grafika-api i scalenie przez orkiestratora.
 - KOREKTA (2026-12-10): sesja graficzna ma zgodę na push tylko do claude/grafika-api (reguła 4 karty; rozszerzyć może wyłącznie właściciel). Bezpośredni push z noty wyżej NIE obowiązuje. Status nadal idzie przez claude/grafika-api, a orkiestrator scala go po każdym FC, w tym aktualizacje dotyczące tylko media/grafika_api.
+
+## ECHO-248 (2026-12-10) — generowanie grafik wraca do drugiej sesji właściciela (abonament)
+- Źródło: właściciel napisał w rozmowie z sesją graficzną (przekazała to orkiestratorowi): „No to nic, wracamy do poprzedniego rozwiązania.” Kontekst: właściciel chciał generować z abonamentu ChatGPT. Abonamentu nie da się podpiąć pod API, a kredyty API organizacji wynoszą 0.
+- Skutek:
+  - Grafiki generuje wyłącznie druga sesja właściciela, z abonamentu.
+  - Sesja graficzna tylko weryfikuje (Evaluator, potem FC), prowadzi STATUS_WERYFIKACJI i przekazuje hash do scalenia.
+  - Generowanie przez API jest wyłączone, także start o 21:00.
+  - Pozycje z GRAF-API-004 (B1, eksport UJ8-10, nietknięte klatki P02, D2 bloki 24/26/27 i pozostałe) przechodzą do drugiej sesji właściciela.
+- Zastępuje część wykonawczą ECHO-242/243/244 (generowanie przez API) i zasadę roboczą z noty 83add89 („generuje tylko to, czego druga sesja nie ruszyła, od 21:00”). Kontrola AutoBot w sesji graficznej (ECHO-244, 5a71aa0) zostaje.
+- ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem, jeśli intencja była inna): limit 1+5 na klatkę obowiązuje dalej, liczy go sesja graficzna przy weryfikacji.
