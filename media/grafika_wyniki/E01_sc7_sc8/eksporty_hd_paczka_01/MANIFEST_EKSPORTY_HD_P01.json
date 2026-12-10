@@ -7,21 +7,81 @@
       "original_sha256": "d02a1c8a53d70ba5714ba3c5f9d33edc399b02b018fd0780f82a4605bdd41787",
       "file": "E01_SC07_UJ8-22_start_1920x1080.png",
       "sha256": "a6eba8784608a11927c6b3fe687ce2c0d9949d76c824f33e1bdd533c2e1d1470",
-      "bytes": 2187424
+      "bytes": 2187424,
+      "width": 1920,
+      "height": 1080,
+      "tool": "Pillow 13.0.0 (Image.Resampling.LANCZOS)",
+      "scale": {
+        "x": 1.1483253588516746,
+        "y": 1.1477151965993624
+      },
+      "export_transform": {
+        "source_width": 1672,
+        "source_height": 941,
+        "width": 1920,
+        "height": 1080,
+        "scale_x": 1.1483253588516746,
+        "scale_y": 1.1477151965993624,
+        "crop": null,
+        "pad": null,
+        "filter": "Lanczos",
+        "color_mode": "RGB",
+        "tool": "Pillow 13.0.0"
+      }
     },
     {
       "original": "media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-26_start.png",
       "original_sha256": "b317410033c62cc351a02e0a43358c566d2c7c8da499399dff7d053f90f5e0c7",
       "file": "E01_SC07_UJ8-26_start_1920x1080.png",
       "sha256": "a4c39a0cf887a460a7c6fb3fc982da6c0ae79ca403c76978742df039c61e630b",
-      "bytes": 1930128
+      "bytes": 1930128,
+      "width": 1920,
+      "height": 1080,
+      "tool": "Pillow 13.0.0 (Image.Resampling.LANCZOS)",
+      "scale": {
+        "x": 1.1483253588516746,
+        "y": 1.1477151965993624
+      },
+      "export_transform": {
+        "source_width": 1672,
+        "source_height": 941,
+        "width": 1920,
+        "height": 1080,
+        "scale_x": 1.1483253588516746,
+        "scale_y": 1.1477151965993624,
+        "crop": null,
+        "pad": null,
+        "filter": "Lanczos",
+        "color_mode": "RGB",
+        "tool": "Pillow 13.0.0"
+      }
     },
     {
       "original": "media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-30_start.png",
       "original_sha256": "8cedc9c999e87e57714d57116814270b97bacd81059a3b414a6e693d10a53ce6",
       "file": "E01_SC07_UJ8-30_start_1920x1080.png",
       "sha256": "4e9895fa1f5640b0e389d6846a1ab6e4a135434c10d05947bd92442d3995f920",
-      "bytes": 2280764
+      "bytes": 2280764,
+      "width": 1920,
+      "height": 1080,
+      "tool": "Pillow 13.0.0 (Image.Resampling.LANCZOS)",
+      "scale": {
+        "x": 1.1483253588516746,
+        "y": 1.1477151965993624
+      },
+      "export_transform": {
+        "source_width": 1672,
+        "source_height": 941,
+        "width": 1920,
+        "height": 1080,
+        "scale_x": 1.1483253588516746,
+        "scale_y": 1.1477151965993624,
+        "crop": null,
+        "pad": null,
+        "filter": "Lanczos",
+        "color_mode": "RGB",
+        "tool": "Pillow 13.0.0"
+      }
     }
   ]
 }
