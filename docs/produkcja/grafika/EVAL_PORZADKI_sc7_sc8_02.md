@@ -64,3 +64,43 @@ Zakres oceny: commity Operatora 420f265 (r1), 0b00ea6 (r2), 556099f (r3) względ
 ## Uwagi
 - **N1** (do orkiestratora, przed wysyłką UJ8-11): wpis WIDEO-E01-K-005 w `REJESTR_UWAG_WIDEO_DO_KLATEK.md` ma warunek zaliczenia z drzwiami po prawej i metodę „edycja lokalna”. Trzeba go zaktualizować do §3.3 (drzwi po lewej, pełna regeneracja).
 - **N2** (drobna): w (b) krawędź zawiasów ma x ≈ 400, tuż przy ościeżu okna (≈ 300–380 w paczce 01). W `widok_S` drzwi stoją dalej od narożnika. W ciasnej dwójce jest to akceptowalne, ale wykonawca nie powinien wciskać futryny w okno.
+
+---
+
+# Runda 4 (zakres z noty DECYZJE 62e8e2d; commit Operatora 7045501)
+
+**WERDYKT r4: PASS.** Nota 62e8e2d (13:22:15) powstała PRZED commitem 7045501 (13:23:43). Przed pracą ani przed commitem nie było MERGE_HEAD.
+
+## 1. Wpis K-005 (`REJESTR_UWAG_WIDEO_DO_KLATEK.md` w. 104–107)
+- Warunek zaliczenia odpowiada checkliście §3.3 (g) w każdym punkcie:
+  - drzwi w LEWEJ połowie kadru: zawiasy x≈450, krawędź klamki x≈860, klamka x≈800, y≈510, między głowami;
+  - pas ściany ≥≈60 px od okna;
+  - skrzydło 410 px ± 35, stosunek ≈0,9;
+  - za Markiem gładka ściana;
+  - usta Very neutralne;
+  - nowa generacja, eksport 1920×1080.
+- Stan wpisu to „pełna regeneracja” zamiast „edycja lokalna”. Dodano `widok_S` z zastrzeżeniem o tablicy. Przy każdej zmianie jest ślad „było → jest”.
+- Historia jest nietknięta. Wiersze „Klatka”, „Klip”, „Co widać”, „Priorytet” i „Wynik Grafiki/FC = ODRZUCONA” są bez zmian. Diff obejmuje tylko w. 104, 105 i 107.
+
+## 2. Przesunięcie N2 o +50 px
+- Zmierzyłem jasność klatki z paczki 01 przeskalowanej do 1920×1080 w wierszu y 150. Ościeże okna kończy się przy x≈375–380, a od x≈380 zaczyna się ściana.
+- Przy starej wartości x 400 zostawało ok. 20 px ściany, czyli mniej niż tolerancja ±35. Groziła kolizja futryny z oknem, więc zmiana była uzasadniona.
+- Nowa wartość x 450 daje ok. 70 px ściany, co spełnia warunek ≥60.
+- Wartości są spójne w §3.3 (b), (d) i (g) oraz w K-005: 450, 860, 800/510, ≥60 px.
+- Szerokość 860−450 = 410 px się nie zmieniła. Odległość klamki od krawędzi to 60 px, jak przed zmianą.
+- Drzwi kończą się na 860, czyli przed środkiem kadru (960).
+- Klamka na x 800 leży między głowami. Głowa Very kończy się przy x≈690, głowa Marka zaczyna przy x≈1170.
+- W §3.3 nie zostały stare współrzędne 400, 820 ani 760 poza śladami.
+
+## 3. Szeroki grep w `media/grafika_brief/` i `docs/produkcja/`
+Szukałem UJ8-11 razem z: door, drzwi, local, lokaln, M1, 1490, 1210, 855, prawej, right. Żaden plik z instrukcjami ani kryteriami nie utrzymuje dla UJ8-11 prawych drzwi ani edycji lokalnej. Zostały tylko:
+- ślady „was/było”;
+- zapisy historyczne w OCENA/FC P01;
+- neutralne „closed wooden door behind” w ANALIZA_gotowosci_scena7_P2.
+Trafienia 1490 i 1210 poza śladami dotyczą szafek w UJ8-12 i sceny 6, a nie drzwi.
+
+## 4. Skrypty i zakres
+- Macierz: DIFF RAZEM = 0. Skan zestawu: polecenie (błąd) 0.
+- Commit 7045501 zmienia tylko 3 pliki: paczkę 01 §3.3 (N2), wpis K-005 w REJESTR_UWAG i raport. Mieści się to w zakresie noty 62e8e2d.
+
+Otwarte uwagi z r1–r3: N1 jest zamknięta, N2 też jest zamknięta.
