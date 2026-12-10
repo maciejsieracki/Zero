@@ -151,3 +151,20 @@ Wynik: żaden plik z instrukcjami ani kryteriami nie utrzymuje już prawych drzw
 ## Testy r4
 - `macierz_zaleznosci.py check`: DIFF RAZEM = 0.
 - `skan_zestawu.py`: polecenie (błąd) 0.
+
+---
+
+# Runda 5 (tylko ślady; FC b5b9a8a, zakres z noty DECYZJE 16a46ab)
+
+Plik: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.3. Dodałem 2 linie śladu, obie POZA blokami kodu. Nie zmieniłem ani nie usunąłem żadnej innej linii.
+- **Pod blokiem (d):** dodałem ślad „[PORZADKI-sc7-sc8-02 r2: was: …]”. Zawiera dosłowny tekst z `git show 17309b6:…`, który wycina skrypt z pliku źródłowego (bez przepisywania ręcznego):
+  - (1) usunięte zdanie EDIT SCOPE;
+  - (2) dawne zdanie CAMERA K4 „looking into the room toward the south wall … the window at the LEFT side of the frame.”, zastąpione w r2;
+  - (3) pełny opis „THE DOOR behind Marek: …” z x 1490, x 1210 i pasem 855–1210.
+  Ślad r4 (N2) zostaje pod nim.
+- **Pod blokiem (e):** dodałem ślad „[PORZADKI-sc7-sc8-02 r2: added: „door behind the man, door on the right side of the frame, door frame on the right half,” (after „second door,”)]”. Skrypt sprawdził, że negatyw r2 różni się od wersji z 17309b6 wyłącznie tym fragmentem.
+- **Kontrola diffu:** wszystkie 20 bloków ```text w paczce jest identycznych z HEAD sprzed rundy (porównanie skryptem). Diff to +4 linie: 2 ślady i 2 puste linie, bez linii „−”. Wiersz §6 bez zmian.
+
+## Testy r5
+- `macierz_zaleznosci.py check`: DIFF RAZEM = 0.
+- `skan_zestawu.py`: polecenie (błąd) 0.
