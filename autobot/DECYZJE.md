@@ -1260,3 +1260,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Źródło: przekaz sesji graficznej, nie słowa wypowiedziane bezpośrednio do orkiestratora. Reguła jest zgodna z AutoBot §7, więc stosuję ją od razu.
 - Skutek dla kolejki: 9 decyzji sc10 (Q47, Q49, Q50, Q58, Q62, Q64, Q68, Q69, Q83) przeglądam pod tym kątem. Właściciel dostanie tylko te, które dotyczą wyglądu albo scenariusza.
 - Następne ECHO = ECHO-246.
+
+### NOTA ORKIESTRATORA (2026-12-10) — PORZADKI-sc7-sc8-02 zakres rundy 3, zapisany PRZED dispatchem
+- Operator r2 (0b00ea6) przerobił §3.3 paczki 01 na pełną regenerację z drzwiami po lewej stronie.
+- Poza sekcją §3.3 zostały 2 niespójności z tą zmianą:
+  - tabela podsumowania (ok. w. 157) nadal ma dla UJ8-11 „local edit”;
+  - lista wejść (ok. w. 31) nie wymienia widok_S.
+- Obie wynikają z tego samego celu (GOAL), więc dołączam je do zakresu jako pozycję 3. Inne zmiany w paczce są niedozwolone.
