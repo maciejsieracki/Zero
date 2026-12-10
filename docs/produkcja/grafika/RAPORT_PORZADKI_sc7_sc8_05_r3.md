@@ -25,8 +25,7 @@ Każda zmiana ma ślad z pełnym poprzednim tekstem, poza blokami kodu i pod tab
 - Bloki kodu są domknięte (40 znaczników). Poza nazwami plików prompty i negatywy są nietknięte.
 
 ## Do decyzji
-- **§3.4 (d):** dalsza część zdania EDIT SCOPE nadal mówi „repaint only the bench cabinets … and the spot … where the instrument stood”. Opisuje to obszary z przebiegu 2, a nie 3 obszary FIX z FC 008. FC r2 chciał w EDIT SCOPE także tych obszarów. Reguła rundy pozwala jednak zmienić w bloku kodu tylko nazwę pliku. Sekcja (c) mówi, że FIX wygrywa, ale wykonawca, który wklei (d), dostanie sprzeczny opis obszaru. Potrzebna jest zgoda na zmianę tego fragmentu promptu.
-- **§3.4 (a)/(b):** nadal opisują błędy z P01 (szafki, mikroskop). To zastany kontekst, poza zakresem r3.
+- **§3.4 (d):** dalsza część zdania EDIT SCOPE nadal mówi „repaint only the bench cabinets … and the spot … where the instrument stood”. Opisuje to obszary z przebiegu 2, a nie 3 obszary FIX z FC 008. FC r2 chciał w EDIT SCOPE także tych obszarów. Reguła rundy pozwala jednak zmienić w bloku kodu tylko nazwę pliku. Wiąże (c) („FIX wygrywa”), ale potrzebna jest zgoda na zmianę tego fragmentu promptu.
 
 **Pliki:** paczka, REJESTR_UWAG, raport i tabela. **Allowlista:** według noty r3.
-**PUSH:** wykonany (hash w odpowiedzi Operatora).
+**PUSH:** wykonany: 3411ae6 (treść); ten raport skrócony w następnym commicie.
