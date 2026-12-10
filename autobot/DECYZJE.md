@@ -1824,3 +1824,7 @@ Decyzje techniczne (ECHO-245):
 - ODBIOR-GRAFIK-5 r1 (EVAL 6dd194a): UJ8-20 START v3 PASS obrazu, UJ9-17 START R4 PASS, UJ8-10 HD v2 PASS; UJ9-17 R3 i UJ8-05-06 v2 FAIL (potwierdzają GRAF-API-015 i -011).
 - Dla UJ8-20 przyjmuję do odbioru wersję v3 (najnowsza, po EVAL+FC grafika 1fad01a i naszym PASS obrazu). v2 nie wchodzi do bramki. Następny krok: osobny Final Control dla UJ8-20 v3 i UJ9-17 R4, dopiero po nim wpis do ODBIORY.
 - Uwaga procesowa: EVAL 6dd194a ma 485 słów (limit 400) → PASS-WITH-NOTES kosmetyczne, bez wpływu na werdykty.
+
+## DT-STATUS-A-WPIS — wiersze dla UJ8-20 i UJ9-17 (2026-12-10, orkiestrator, decyzja techniczna)
+- FC a9c44f8: UJ8-20 START v3 (SHA 7d3b8421…4af8) i UJ9-17 START R4 (SHA 7858145e…ada0) PRZYJĘTE. Bramka odmówi wpisu do ODBIORY bez wiersza z ID w sek. A STATUS (DT-BRAMKA-ROLA).
+- Decyzja: dopuszczam wyłącznie DOPISANIE dwóch wierszy do sek. A pliku STATUS (bez zmiany istniejących treści) i dwóch wpisów do ODBIORY, w temacie BRAMKA-ODBIORY-UJ8-20-UJ9-17. Zmiana reguły bramki nie jest dopuszczona. Temat idzie przez Operator → EVAL → FC.
