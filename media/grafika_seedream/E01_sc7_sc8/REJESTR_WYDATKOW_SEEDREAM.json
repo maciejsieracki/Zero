@@ -869,6 +869,20 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-02_start_v2.png",
    "wejscia": 5,
    "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ10-07_START_v2",
+   "model": "dola-seedream-5-0-flash-260915",
+   "temat": "SEEDREAM-sc9-sc10-FALA2-KLATKI-A",
+   "runda": "F2A-r2c",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "8511c0b67246ee0f4cf02d601301baed5583197f2e85dda63f39a43740d18606",
+   "czas": "2026-12-10 23:33:34",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_T07_UJ10-07_start_v2.png",
+   "wejscia": 3,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
   }
  ]
 }

@@ -68,7 +68,7 @@ BV1–BV4 dodatkowo wymagają akceptacji właściciela przed jakąkolwiek klatk�
 | 17 | UJ10-04 START | T7-04 | `media/referencje/miejsca/M11_SZPITAL_WEJSCIE_KOLEJKA_widok_N.jpg` | 5.5 (wygenerowana) | ODRZUCONA (v2, fala 2A r2: oliwkowa kurtka osoby 2 wbrew zakazowi, telefony u osób 2, 4, 5, 11 zamiast 4 i 9; profil/tył poprawiony; v1 FAIL; plik `E01_T07_UJ10-04_start_v2.png`; limit 2 z 3 rund wykorzystany, dalej tylko po EVAL) | — | KARTY_UJEC_wstawka_T7.md w. 219 |
 | 18 | UJ10-05 START | T7-05 | wynik BT3 | 5.5 (wygenerowana) | KANDYDAT (v2, fala 2A r2, Operator, 6 osób, bez zieleni i żółci, uwaga: telefon osoby 6 w ręce bliższej kamery; v1 odrzucona; plik `E01_T07_UJ10-05_start_v2.png`; przyjęcie: Evaluator i FC) | BT3 | KARTY_UJEC_wstawka_T7.md w. 241 |
 | 19 | UJ10-06 START | T7-06 | `media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4` (kadr ok. 40 s i 47 s do wyciągnięcia, 0 USD, ECHO-260; osobnego obrazu telefonu nie ma) | Flash | KANDYDAT (v2, fala 2A r2, Operator, Flash, brak cyfr i liter, uwaga: ikony sygnału, Wi-Fi i baterii oraz pasek home na ciemnym ekranie; v1 odrzucona; plik `E01_T07_UJ10-06_start_v2.png`; przyjęcie: Evaluator i FC) | — | KARTY_UJEC_wstawka_T7.md w. 260 |
-| 20 | UJ10-07 START | T7-07 | wynik UJ10-06 START; `media/referencje/postacie/KAROLINA_19_glowny.jpg`; `media/referencje/postacie/KAROLINA_19_3_4_prawo.jpg` (skóra, rękawy) | Flash | KANDYDAT (v1, fala 2A r2, Operator, Flash, referencja UJ10-06 v2, uwaga: ekran widoczny, ciemny, bez poświaty na palcach; palce prawej dłoni niejednoznaczne; plik `E01_T07_UJ10-07_start_v1.png`; przyjęcie: Evaluator i FC) | UJ10-06 START | KARTY_UJEC_wstawka_T7.md w. 277 |
+| 20 | UJ10-07 START | T7-07 | wynik UJ10-06 START; `media/referencje/postacie/KAROLINA_19_glowny.jpg`; `media/referencje/postacie/KAROLINA_19_3_4_prawo.jpg` (skóra, rękawy) | Flash | ODRZUCONA (v2, fala 2A r2c, Operator, Flash, poprawka z EVAL: nadal widoczna jasnoniebieska płaszczyzna z kciukami na niej (czytelna jako ekran), widok z góry, słaba poświata, zbędny palec pod telefonem; v1 FAIL w EVAL; pliki `E01_T07_UJ10-07_start_v1.png`, `E01_T07_UJ10-07_start_v2.png`; dalej tylko po EVAL i nocie do właściciela, ECHO-240) | UJ10-06 START | KARTY_UJEC_wstawka_T7.md w. 277 |
 
 ## Tabela C — scena 10 (przeszłość, kuchnia i gabinet), ujęcia UJ11-01…44
 
@@ -131,7 +131,7 @@ BV1–BV4 dodatkowo wymagają akceptacji właściciela przed jakąkolwiek klatk�
 | sc. 10 | 45 | 2 | 47 | 0 | 16 | 7 | 4 | 20 |
 | **Razem** | 64 | 3 | 67 | 7 | 17 | 15 | 6 | 22 |
 
-CZEKA: 16 klatek sc. 10 zależnych od K1 (UJ11-08a przez K2, UJ11-08b KONIEC, UJ11-11…24) do przyjęcia K1 v2. UJ10-07 START wygenerowana jako kandydat (czeka na EVAL razem z UJ10-06 v2). Stan po fali 2A r2.
+CZEKA: 16 klatek sc. 10 zależnych od K1 (UJ11-08a przez K2, UJ11-08b KONIEC, UJ11-11…24) do przyjęcia K1 v2. UJ10-07 START: v1 FAIL w EVAL, v2 (r2c) odrzucona przez Operatora. Stan po fali 2A r2.
 
 Podział 22 wstrzymanych klatek: 20 czeka na BV1–BV4 (UJ11-26…44 z UJ11-35 KONIEC), 2 na FA (UJ13-07, UJ13-09). Klatka KANDYDAT: UJ11-25 START.
 
@@ -148,6 +148,8 @@ Bazy: 13, z tego KANDYDAT 5 (BT1, BT2, BT3 v1; K1 v2, K3 v2), ODRZUCONA/BLOCK 3 
 **Fala 2A, runda 2 z 3 (2026-12-10):** poprawki 11 klatek jedną próbą każda (`fala2_klatki_a_r2.py`, 5.5, Flash dla UJ10-06 i UJ10-07) plus UJ10-07 START (UJ10-06 v2 kandydat); pliki `_start_v2.png` (UJ10-07 `_v1`), pliki v1 nietknięte. Wg Operatora 10 KANDYDAT (UJ13-02, UJ10-05, UJ10-06, UJ10-07, UJ11-03, -04, -05, -07, -09, -10), 2 ODRZUCONA (UJ10-04, UJ11-06). Oceny: `OCENA_FALA2_KLATKI_A_r2.md`. Koszt rundy 0,626 USD z limitu 0,90; razem w projekcie 3,479 USD z 7. Odrzucone w r2 mają wyczerpane 2 z 3 rund; trzecia tylko po EVAL i nocie do właściciela (ECHO-240).
 
 **Fala 2A, runda 2 z 3, uzupełnienie r2b (2026-12-10):** zwroty FC UJ13-11 i UJ11-02, po jednej próbie (`fala2_klatki_a_r2b.py`, 5.5), pliki `_start_v2.png`, v1 nietknięte. Wg Operatora UJ13-11 KANDYDAT, UJ11-02 ODRZUCONA. Oceny: `OCENA_FALA2_KLATKI_A_r2b.md`. Koszt 0,126 USD z limitu 0,15; razem w projekcie 3,605 USD z 7.
+
+**Fala 2A, runda 2 z 3, uzupełnienie r2c (2026-12-10):** UJ10-07 START v2, jedna próba (`fala2_klatki_a_r2c.py`, Flash, poprawka z `EVAL_FALA2A_UJ10-07_r1.md`), plik `E01_T07_UJ10-07_start_v2.png`, v1 nietknięty. Wg Operatora ODRZUCONA (`OCENA_FALA2_KLATKI_A_r2c.md`). Koszt 0,018 USD z limitu 0,08; razem w projekcie 3,623 USD z 7.
 
 Bilans przed aktualizacją (runda 2 PRZYG): klatki GOTOWA 1, WSTRZYMANA 66; bazy GOTOWE 3, WSTRZYMANE 10.
 
