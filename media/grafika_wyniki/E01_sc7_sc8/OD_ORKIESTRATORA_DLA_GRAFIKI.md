@@ -8,7 +8,7 @@ Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klat
 
 ## 2026-12-10 (późniejsze) — UWAGA: nazwy plików w paczce 01 §3.4–3.10 są nieaktualne
 - Pola (h) w §3.4–3.10 paczki 01 nadal mają „pass 2 of 5” i nazwy plików, które już istnieją: UJ8-12 `_v2`, UJ8-20 `_v2`, UJ8-23 START `_v2`, UJ8-01 `_v3`. NIE nadpisuj istniejących plików. Zanim zapiszesz wynik, sprawdź `ls` i użyj następnego wolnego `_vN`. Numer przebiegu bierz ze STATUS_WERYFIKACJI. Wyrównanie paczki to temat PORZADKI-sc7-sc8-05, w kolejce.
-- UJ8-04 i UJ8-11: następny przebieg to 3/5, a pliki to `E01_SC07_UJ8-04_start_v3.png` i `E01_SC07_UJ8-11_start_v3.png` (paczka 01 po PORZADKI-sc7-sc8-04, przed FC).
+- UJ8-04 i UJ8-11: paczka 01 PRZYJĘTA (FC 80a40e7). Następny przebieg 3/5, pliki `E01_SC07_UJ8-04_start_v3.png` i `E01_SC07_UJ8-11_start_v3.png`. UJ8-04: pełna regeneracja wg §3.2. UJ8-11: pełna regeneracja wg §3.3, R5 tylko jako wzór kadru/póz/drzwi. Obie klatki możesz generować.
 
 ## 2026-12-10
 
@@ -25,7 +25,7 @@ Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klat
 ### UJ8-04 START: pełna regeneracja, bez maski
 - Wersja v2 dała halo, bo instrukcja zostawiała pas starego tła przy konturze. Teraz §3.2 każe robić pełną regenerację.
 - Cel: proporcja filar/okno 0,27–0,36 dla KAŻDEGO okna osobno. Mierzy się ją na pliku natywnym na wysokości y=20: filar to ściana między ościeżami, okno to odcinek od ramy zewnętrznej do ościeża.
-- Zmiana paczki 01 jest w kontroli (PORZADKI-sc7-sc8-04). Do jej przyjęcia nie generuj UJ8-04.
+- Paczka 01 §3.2 przyjęta (FC 80a40e7) — UJ8-04 możesz generować.
 
 ### UJ8-27 START i KONIEC: stół
 - Stół wygląda jak na M10: talerz na podkładce z widelcem i kubek ze sztućcami. Do tego leżą 3 puste kartki. Prompt jest w bloku 26 briefu sc7–8 (przyjęty, f755fe2).
