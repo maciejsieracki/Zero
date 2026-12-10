@@ -3,7 +3,7 @@
 **STATUS:** FAIL
 **TEMAT:** KLATKI-sc7-sc8-SEEDREAM-PILOT
 **GOAL:** ocenić `UJ9-01_START_5.0-flash_v1.png` (2560×1440) wobec FIX z `ZLECENIA_sc7_sc8.json` (źródło: STATUS_WERYFIKACJI w. 72–74, FC GRAF-API-009 §3, §6) i obrazu GPT `E01_SC08_UJ9-01_start_v2.png`.
-**Metoda:** wycinki własne ×3–×6 (PIL, autokontrast) w scratchpadzie, współrzędne HD ×4/3, mapa różnic po skalowaniu do HD.
+**Metoda:** wycinki własne ×3–×6 (PIL), współrzędne HD ×4/3, mapa różnic.
 
 ## Ocena FIX
 1. **Długopis w PRAWEJ ręce: NIESPEŁNIONY (BLOCK).** Poza jest identyczna jak w GPT. Głowa z profilu w lewo kadru, widać LEWE ucho (teraz pod słuchawką). Ramię z długopisem biegnie wzdłuż konturu pleców od strony kamery: bark ≈(1780, 905), łokieć ≈(1715, 1010), dłoń ≈(1665, 990) natywnie. To LEWA ręka (B-185). Prawe przedramię nie wychodzi zza tułowia.
@@ -27,4 +27,4 @@ Obraz jest **nieco lepszy, ale z tym samym blokującym błędem**. Plusy: znika 
 - W3 (uwaga): kabel widoczny, a nie schowany za podstawą.
 - W4 (proces, poza oceną pikseli): do paczki potrzebne są parametry przebiegu (model, seed, ustawienia).
 
-**Werdykt:** FAIL. Nie wysyłać do STATUS jako kandydata. Kierunek: w promptcie opisać ramię wprost (np. „right arm on the far side of her body, partly hidden by the torso; left hand flat on the desk edge”) albo odwrócić profil głowy.
+**Werdykt:** FAIL. Nie wysyłać do STATUS jako kandydata. Kierunek: opisać w promptcie wprost prawe ramię po dalszej stronie tułowia.
