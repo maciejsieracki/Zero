@@ -49,3 +49,4 @@ Klatka bez kompletnej paczki (DECYZJE 695da97: plik natywny, maski i łaty, prom
 - **Te same bajty:** Evaluator i FC zapisują SHA-256 tego samego PNG. FC sprawdza, że jego SHA zgadza się z SHA w EVAL. Jeśli SHA się różni, nie ma FC. Wtedy werdykt brzmi WAIT („inna wersja niż oceniona”).
 - Werdykt przyjęcia (CLEAR po FC) oznacza, że produkcja może opublikować klatkę. Publikację w osobnym katalogu wersji, wpis do rejestru i odczyt zwrotny SHA robi strona produkcji. Odbiór Wideo to osobny wpis i osobny werdykt.
 - Zegar: heartbeat co 15 minut (przegląd Git obu gałęzi według sekcji „Uzgodnienie kolejek” w OBIEG).
+- **Współrzędne:** domyślnie HD 1920×1080. Jeśli FIX wskazuje jako wejście plik natywny (np. 1672×941), FC podaje współrzędne w obu układach: HD i natywnym (x × 1672/1920, y × 941/1080). Źródło: zgłoszenie EVAL_PORZADKI_sc7_sc8_05_r4 (3aefdca).
