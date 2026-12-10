@@ -167,3 +167,38 @@ Evaluator — dodatkowo: liczenie krzeseł/osób/rekwizytów na pełnej klatce, 
 Generowanie przez API GPT (ECHO-201): test na jednym obrazie i potwierdzony koszt/limit przed pierwszą serią; wejście = referencja postaci + klatka kanoniczna sceny; pętla poprawek z limitem z §1 nie zwalnia z oceny — każda wersja `_vN` przechodzi Evaluatora wg sekcji 5a; nic nie nadpisujemy (stare do `odrzucone/`).
 
 Uzupełnienie (runda 2 PROCES-013): zdjęcia (klatki, referencje) wyłącznie przez API GPT; płatna generacja obrazu u innego dostawcy = FAIL; od ECHO-202 grafika i wideo wstrzymane do odwołania (punkt PR-06). Wyjątek zaakceptowany: uśmiech prezenterki T−10 UJ6-02 (Q31 = A, ECHO-193/196; KK-04) — nie zgłaszać.
+
+## 11. Dopisek GRAF-API-003 (2026-12-10) — błędy z weryfikacji paczki 02 sc. 7–8
+
+Ślad zmian: dopisek tematu GRAF-API-003-reguly-P02; wcześniejsze sekcje bez zmian. Źródło: `media/grafika_api/2026-12-10_weryfikacja_P02/FC_P02.md` p. 7 (claude/grafika-api f566db1) i decyzja orkiestratora 2026-12-10 (f1a8ded). Pełne wpisy: `docs/produkcja/REJESTR_BLEDOW_E01.md` (B-239…B-242, dopis do B-112); punkty kontrolne: `docs/produkcja/CHECKLISTY_KONTROLI_E01.md` §5a „Uzupełnienie 2026-12-10” (K-47…K-52).
+
+**B-239 — rysunek na tablicy cofa się do wcześniejszego stanu**
+- Stan tablicy: stan A w UJ8-01 i na klatce startowej UJ8-02; przejście A→B w klipie UJ8-02; stan B na końcu UJ8-02 i na każdej klatce od UJ8-03 do UJ8-19 (karta P2 §3, wiersz „Schemat na tablicy”; brief §4.1 „Ciągłość” i blok 2 „tablica w stanie A na starcie”).
+- GENEROWANIE — rób: w prompcie każdego ujęcia ze stanem B wpisz dosłownie „board state B: the schematic now HAS one short extra white chalk arrow between the two central rectangles and one small yellow correction mark next to it” (brief, blok 18 UJ8-19; schemat jak w UJ8-01: „same schematic”); wycinek tablicy jako wejście dołączaj tylko z klatki stanu B przyjętej przez FC.
+- GENEROWANIE — nie rób: nie generuj tablicy bez opisu stanu; nie dołączaj jako wzorca klatek z BLOCK (w paczce 02 nie ma przyjętej klatki stanu B).
+- WERYFIKACJA — sprawdź: wycinek tablicy ×3 z opisem stanu B (brief blok 18, karta P2 §3): jedna biała strzałka między dwoma środkowymi prostokątami, jeden mały żółty znak obok, brak liter i pseudo-znaków; prostokąty jednakowe we wszystkich klatkach stanu B paczki i zgodne z UJ8-01 przyjętą przez FC (brak przyjętej = WAIT). Różnica = FAIL K-47/K-07; tablica nieczytelna = WAIT.
+
+**B-240 — postać poza przypisanym miejscem**
+- GENEROWANIE — rób: każdej postaci podaj kotwicę miejsca względem stałych obiektów i to, co ma za plecami i po bokach, np. „within arm's reach of the board surface, between the board and the chairs; chairs behind them”, „the back chair between the table and the dresser, dresser directly behind him; the doorway-side chair stays empty”, „seated centred in front of her two monitors, her own desk telephone to her RIGHT, keyboard directly in front of her”; dołącz przyjęte sąsiednie ujęcie tego miejsca.
+- GENEROWANIE — nie rób: nie podawaj samej odległości od kamery („nearer to the camera, about 3 m”), samej strony kadru ani ogólnika („facing her monitors”).
+- WERYFIKACJA — sprawdź: tabela „postać → kotwica → co za plecami / po lewej / po prawej (anatomicznie)” obok sąsiedniego ujęcia; x środka głowy vs środek kotwicy: odchyłka > ½ szerokości monitora lub krzesła = FAIL; mebel między postacią a obiektem akcji = FAIL; rekwizyt po innej stronie postaci niż w karcie = FAIL (K-48). Wskazówka K4 (decyzja orkiestratora 2026-12-10 (f1a8ded)): „ok. 0,5 m od siebie” = odstęp środków siedzisk (krzesła prawie obok siebie, wąska szczelina); „barki prawie się stykają” dotyczy siedzących postaci, nie krzeseł.
+
+**B-241 — eksport z cyfrowego zbliżenia małego wycinka**
+- GENEROWANIE — rób: generuj plan docelowy natywnie. Gdy karta wprost przewiduje wycinek: zapisz prostokąt `[x0,y0,x1,y1)`, skalę, metodę próbkowania, SHA-256 pliku natywnego i dołącz plik natywny do paczki.
+- GENEROWANIE — nie rób: nie eksportuj z cyfrowego zbliżenia małego wycinka, jeśli karta ujęcia wprost tego nie przewiduje — ZABRONIONE (decyzja orkiestratora 2026-12-10 (f1a8ded)).
+- WERYFIKACJA — sprawdź: rozmiar natywny vs eksport i współczynnik skali (szerokość eksportu / szerokość wycinka). Eksport z cyfrowego zbliżenia małego wycinka bez przewidzenia w karcie ujęcia = BLOCK (decyzja orkiestratora 2026-12-10 (f1a8ded)). Próg (decyzja orkiestratora 2026-12-10, wariant A (autobot/DECYZJE.md, commit 581464d)): skala > ×1,5 przy cyfrowym zbliżeniu albo wycinku, którego karta nie przewiduje = BLOCK; skala od ×1 do ×1,5 dozwolona pod warunkiem, że w paczce jest zapisana skala i dołączony plik natywny — jeśli ich brak, WAIT procesowy (ECHO-215) do czasu uzupełnienia paczki (decyzja orkiestratora 17309b6 pkt 4 oraz KOREKTA 2 zlecenia GRAF-API-003; K-52); skala = długość boku eksportu / długość boku użytego wycinka natywnego. Uzasadnienie: natywne wyjście generatora (np. 1536×1024) wymaga ok. ×1,25 do 1920×1080. Kontrola niezależna „zmniejsz ×1,5 i wróć”: obraz w odcieniach szarości (PIL `convert('L')`), zmniejszenie 1920×1080 → 1280×720 i powiększenie z powrotem do 1920×1080 filtrem Lanczos (PIL `Image.LANCZOS`) w obu krokach; wskaźnik = średnia \|eksport − wynik\| w skali 0–255; < ok. 0,5 = obraz przeskalowany (P02 tą metodą: klatki natywne 0,74–2,05; UJ8-21 0,39; UJ9-15/-17 0,29–0,30 — pomiar powtórzony w GRAF-API-003 r2) (K-49).
+
+**B-242 — CLEAR mimo uwag przypisanych do rejestru (reguła oceny)**
+- OCENA — rób: widoczna na obrazie uwaga z numerem B-xxx/K-xx = FAIL danego punktu i werdykt BLOCK (ECHO-215 pkt 2: widoczna regresja = FAIL).
+- OCENA — nie rób: nie obniżaj wagi uwagi z powodu powiększenia potrzebnego do jej zobaczenia; nie wystawiaj „CLEAR z uwagami” z uwagą przypisaną do rejestru.
+- WERYFIKACJA (Final Control) — sprawdź: w każdym CLEAR wyszukaj w uwagach „B-” i „K-”; każde trafienie obejrzyj na wskazanym wycinku; potwierdzony ślad = FAIL oceny (K-50).
+
+**Dopis do B-112 / K-17 — próg ust w planach średnich (decyzja orkiestratora 2026-12-10 (f1a8ded))**
+- GENEROWANIE — rób: w klatkach z mową (okno mowy z karty) kadruj tak, by wycinek ust miał ≥ ok. 40 px wysokości w 1920×1080.
+- GENEROWANIE — nie rób: nie oddawaj klatki z mową z ustami poniżej progu.
+- WERYFIKACJA — sprawdź: zmierz wysokość ust w px w eksporcie 1920×1080 (wycinek ×3). Mowa i < ok. 40 px = BLOCK (B-112). Bez mowy i < ok. 40 px: sprawdź tylko, czy usta są zamknięte i nieruchome (K-51).
+
+**Zawartość paczki od wykonawcy (lista elementów: decyzja orkiestratora 2026-12-10 (f1a8ded); B-241, B-242, ECHO-215)**
+- GENEROWANIE — rób: każda paczka zawiera plik natywny prosto z generatora (przed eksportem), maski i łaty retuszu (jeśli były), prompt i negatyw dosłownie, parametry oraz SHA-256 każdego pliku.
+- GENEROWANIE — nie rób: nie przekazuj samego eksportu ani streszczenia promptu.
+- WERYFIKACJA — sprawdź: lista plików paczki pozycja po pozycji i `sha256sum -c`; brak któregokolwiek elementu = WAIT procesowy (ECHO-215), klatka niezweryfikowalna, do czasu uzupełnienia paczki (decyzja orkiestratora 17309b6 pkt 4 oraz KOREKTA 2 zlecenia GRAF-API-003; K-52).

@@ -1,0 +1,12 @@
+{
+ "endpoint": "POST https://api.openai.com/v1/images/edits",
+ "model": "gpt-image-2.6-sunburst",
+ "image[]": ["media/referencje/postacie/AGA_dzis34_glowny.jpg"],
+ "size": "1728x2304",
+ "quality": "high",
+ "output_format": "png",
+ "n": 1,
+ "input_fidelity": "pominięty (brak w dokumentacji dla 2.6)",
+ "prompt": "PROMPT_A_proba1.txt = brief §4.2 prompt dosłownie + negatyw §4.2 dosłownie po znaczniku 'NEGATIVE PROMPT (do not include any of these): ' (API nie ma osobnego pola negatywu)",
+ "odpowiedź": "HTTP 429 insufficient_quota / credit_balance_exhausted: 'You have no credits remaining.'"
+}
