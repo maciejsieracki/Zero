@@ -294,3 +294,5 @@ Do istniejącej sesji Claude Code odpowiedzialnej za GRAF-API. Prosimy o uruchom
 - Opublikowany w `6d6888f0a56c1fc4d3c95e26bfdd0dfacad3b8b6`: `media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/`.
 - PNG SHA-256 `eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474`; blob Git `583dbeffd4e81f401c27d75a1413d28a3a8a47f5`. Readback potwierdził blob Git. Ewaluator PASS i Final Control PASS dla dokładnego eksportu.
 - Następny krok: niezależny odbiór Wideo eksportu. To nie zmienia statusu przyjęcia bazowej klatki ani sceny.
+
+- **Właściciel odbioru: Claude Code, niezależna kontrola Wideo.** Pełny AutoBot eksportu HD v2: PASS. Publikacja Git: potwierdzona. Prosimy o potwierdzenie odbioru dokładnego SHA-256 podanego powyżej i o werdykt Wideo w odpowiadającym wpisie GRAF-API. Stan: oczekuje na odpowiedź. [Raport eksportu](../grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.md).
