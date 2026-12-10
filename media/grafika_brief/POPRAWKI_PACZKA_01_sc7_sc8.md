@@ -28,7 +28,7 @@
 |---|---|---|---|---|
 | 1 | UJ8-01 START → `E01_SC07_UJ8-01_start_v3.png` | 1 | 3.1 | no — attaches only M09, the package-01 file and the STYL frames |
 | 2 | UJ8-04 START → `E01_SC07_UJ8-04_start_v2.png` | 4 | 3.2 | no — M09, Marek references, package-01 UJ8-04 and accepted UJ8-10, STYL |
-| 3 | UJ8-11 START → `E01_SC07_UJ8-11_start_v2.png` | 10 | 3.3 | no — M09, Vera and Marek references, package-01 UJ8-11 and UJ8-12, STYL |
+| 3 | UJ8-11 START → `E01_SC07_UJ8-11_start_v2.png` | 10 | 3.3 | no — M09, Vera and Marek references, package-01 UJ8-11 (framing guide only) and UJ8-12, `M09…widok_S` (door position only; the blackboard on the RIGHT wall of that image is NOT valid), STYL [PORZADKI-sc7-sc8-02 r3: was „… package-01 UJ8-11 and UJ8-12, STYL”] |
 | 4 | UJ8-12 START → `E01_SC07_UJ8-12_start_v2.png` | 11 | 3.4 | no — M09, Vera references, package-01 UJ8-12, STYL |
 | 5 | UJ8-20 START → `E01_SC07_UJ8-20_start_v2.png` | 19 | 3.5 | no — M10_mirrored, Vera and Marek references, package-01 UJ8-20, STYL |
 | 6 | UJ8-23 START → `E01_SC07_UJ8-23_start_v2.png` | 22 start | 3.6 | no — M10_mirrored, references, package-01 UJ8-20 / UJ8-23 / UJ8-24 START (UJ8-24 START is not held), STYL |
@@ -154,7 +154,7 @@ Fix types: **local edit** · **full regeneration** · **export 1920×1080 only**
 | 1 | UJ8-01 START | REJECTED (a) | local edit with new mask geometry; full regeneration if any trace remains | **yes** | 3/5 | `E01_SC07_UJ8-01_start_v3.png` |
 | 2 | UJ8-04 START | REJECTED (a) | local edit | **yes** | 2/5 | `E01_SC07_UJ8-04_start_v2.png` |
 | 3 | UJ8-10 START | **ACCEPTED** (a) | export 1920×1080 only | **yes** | — | `E01_SC07_UJ8-10_start_1920x1080.png` |
-| 4 | UJ8-11 START | REJECTED (a) | local edit | **yes** | 2/5 | `E01_SC07_UJ8-11_start_v2.png` |
+| 4 | UJ8-11 START | REJECTED (a) | full regeneration (door moves to frame-LEFT, see 3.3) [PORZADKI-sc7-sc8-02 r3: was „local edit”] | **yes** | 2/5 | `E01_SC07_UJ8-11_start_v2.png` |
 | 5 | UJ8-12 START | REJECTED (a) | local edit | **yes** | 2/5 | `E01_SC07_UJ8-12_start_v2.png` |
 | 6 | UJ8-20 START | REJECTED (b) | local edit | **yes** | 2/5 | `E01_SC07_UJ8-20_start_v2.png` |
 | 7 | UJ8-22 START | **ACCEPTED** (b) | export 1920×1080 only | **yes** | — | `E01_SC07_UJ8-22_start_1920x1080.png` |
@@ -920,7 +920,7 @@ ECHO-227 point 3: this file holds **no prompt** for a frame that waits for a dec
 | UJ8-01 | REJ | 2 + 0 (already 1920×1080) | 2 | E1, E2 (3.1) |
 | UJ8-04 | REJ | 1 + 1 | 2 | E1, V-01 (3.2) |
 | UJ8-10 | ACC | 0 + 1 | 1 | export (2) |
-| UJ8-11 | REJ | 2 + 1 | 3 | E1, E2, V-01 (3.3) |
+| UJ8-11 | REJ | 3 + 1 (E3 added by PORZADKI-sc7-sc8-02 r2) | 4 | E1, E2, E3, V-01 (3.3) [PORZADKI-sc7-sc8-02 r3: was „2 + 1”, „3”, „E1, E2, V-01”] |
 | UJ8-12 | REJ | 2 + 1 | 3 | E1, E2, V-01 (3.4) |
 | UJ8-20 | REJ | 1 + 1 | 2 | E1, V-01 (3.5) |
 | UJ8-22 | ACC | 0 + 1 | 1 | export (2) |

@@ -78,3 +78,30 @@ Plik: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md`, zmieniona wyłącznie
 ## Testy r2
 - `macierz_zaleznosci.py check`: DIFF RAZEM = 0.
 - `skan_zestawu.py`: polecenie (błąd) 0.
+
+---
+
+# Runda 3 (pozycja 3, zakres z noty DECYZJE 1300876)
+
+Plik: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md`. Zmieniłem tylko wiersze dotyczące UJ8-11. Każda zmiana ma ślad „[PORZADKI-sc7-sc8-02 r3: was …]”.
+
+## Zmiany
+- **Lista wejść (§0, w. 31), wiersz 3:**
+  - przy pliku UJ8-11 z paczki 01 dopisałem „framing guide only”;
+  - dopisałem `M09…widok_S` z zastrzeżeniem „door position only; the blackboard on the RIGHT wall of that image is NOT valid”, tak samo jak w §3.3 (f).
+- **Tabela podsumowania (§1, w. 157), wiersz 4:** typ poprawki zmieniłem z „local edit” na „full regeneration (door moves to frame-LEFT, see 3.3)”. Pozostałe kolumny już zgadzały się z §3.3 i zostały bez zmian: REJECTED (a), yes, 2/5, plik `_v2`.
+- **Tabela pokrycia (§6, w. 923), wiersz UJ8-11:**
+  - liczba błędów: było „2 + 1”, jest „3 + 1” (E3 dodany w r2);
+  - pokrycie: było 3, jest 4;
+  - identyfikatory: było „E1, E2, V-01”, jest „E1, E2, E3, V-01”.
+  - Ta pozycja wyszła przy przeszukaniu. Ślad zapisałem bez znaków „|”, więc wiersz ma tyle samo kolumn co sąsiednie.
+
+## Przeszukanie całej paczki (local edit, M1, EDIT SCOPE, frame-right, door, UJ8-11)
+- Inne trafienia dla UJ8-11 poza §3.3: kolejność wysyłki (w. 177) podaje tylko priorytet, nie metodę, więc ją zostawiłem.
+- §0.3, §0.4 i §0.7 to ogólne reguły lokalnej edycji, które nie wskazują UJ8-11.
+- Trafienia „local edit”, M1 i drzwi w innych sekcjach (§3.1, 3.2, 3.4–3.10) nie dotyczą UJ8-11 i zostały nietknięte.
+- Wynik: poza §3.3 paczka nie ma już ani „local edit”, ani M1, ani prawych drzwi przy UJ8-11.
+
+## Testy r3
+- `macierz_zaleznosci.py check`: DIFF RAZEM = 0.
+- `skan_zestawu.py`: polecenie (błąd) 0.
