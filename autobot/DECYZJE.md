@@ -1682,3 +1682,8 @@ Decyzje techniczne (ECHO-245):
 - **Uwaga U1 (UJ8-03: dodany wymóg o kredzie Marka, Vera sama w kadrze) jest blokująca tylko dla UJ8-03.** Skutek: UJ8-03 jest wyłączona z każdej generacji, dopóki osobny temat nie poprawi przekładu (nowy wiersz w REJESTR: SEEDREAM-UJ8-03-PRZEKLAD). Zakres pilota i reszta zestawu bez zmian.
 - U2–U6 i N8 są kosmetyczne, idą do jednego tematu SEEDREAM-PRZYG-KOSMETYKA. Ograniczenie z U6: pilot ma jedno podejście (`_v1`) na klatkę i model.
 - Dalej: FC (nowy agent), a przy PRZYJĘTA Operator generacji pilota. Zgoda na koszt: ECHO-254 (limit 7 USD) i polecenie właściciela z 2026-12-10 („Działaj”). Pilot ≈ 0,271 USD, `--limit-usd 1`.
+
+### Wynik pilota Seedream (FC 712f243, 2026-12-10)
+- 6 z 6 obrazów to FAIL, potwierdzone na pikselach. Koszt 0,271 USD, łącznie ze wszystkimi dotychczasowymi wydatkami w limicie 7 USD.
+- Wniosek techniczny orkiestratora: tryb „wadliwy obraz jako obraz 1 + lista poprawek” nie zmienia pozy, kamery ani układu mebli (udało się 1 z 8 takich poleceń), a lokalne poprawki rekwizytów częściowo wychodzą (6 z 10). Pełnego przebiegu 28 zleceń tą metodą NIE uruchamiam. Flasha nie używamy do edycji klatek z postaciami.
+- Dalsza metoda wymaga decyzji właściciela (Q97, koszt).
