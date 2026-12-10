@@ -257,6 +257,45 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-25_start_v1.png",
    "wejscia": 1,
    "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "K1_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA0",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "da519634e18b9e734fa6c304347d23f77bc064018a6085c119dd8d99ab92e690",
+   "czas": "2026-12-10 22:36:58",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BAZA_kuchnia_wieczor_KA_v2.png",
+   "wejscia": 2,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "K2_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA0",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "1f9ed915fe73fdddf5a1d649045efaa8484adfd63d26a5d5781f1cc97435f620",
+   "czas": "2026-12-10 22:37:34",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BAZA_kuchnia_wieczor_KC_v2.png",
+   "wejscia": 2,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "K3_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA0",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "sha256": "8afb52819c8531f6861e62f5182341f1743fd9f998856332db0f62975f1f59fb",
+   "czas": "2026-12-10 22:38:12",
+   "usd": 0.059,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BAZA_kuchnia_noc_KA_v2.png",
+   "wejscia": 3,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
   }
  ]
 }
