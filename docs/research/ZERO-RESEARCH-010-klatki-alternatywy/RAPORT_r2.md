@@ -14,7 +14,6 @@
   - Werdykt „TAK, 12 GB” ma teraz ten warunek.
   - Droga alternatywna, czyli model opisów kolejno z odciążeniem do RAM: niepotwierdzona.
   - Węzła modelu opisów w rdzeniu ComfyUI nie znaleziono [B].
-  - Szczyt kodu referencyjnego bez modelu opisów: 25–31 GB na B200 [B]. Opisany jako kod bez zarządzania pamięcią ComfyUI.
   - Plan testu ma krok 2a (opis pisze Claude) i pomiar szczytu VRAM i RAM.
 - **N2.** Próg 5 mln USD oznaczony jako niepotwierdzony. Dodany krok 0 testu: przeczytać LICENSE.md.
 - **N3.** FLUX.2 dev: obrazy wynikowe komercyjnie tak, model komercyjnie nie.
