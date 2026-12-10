@@ -25,6 +25,9 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 - Każda paczka dla agenta graficznego: obowiązkowy skan całego zestawu (`narzedzia/skan_zestawu.py`) u Evaluatora i FC. Macierz zależności: `python3 -I narzedzia/macierz_zaleznosci.py check` = DIFF 0.
 - Wiek małej Agi i dziewczynek ze zdjęć nigdy liczbą (ECHO-223), bez kokard (ECHO-190), −20.5 LUFS (ECHO-199).
 - Wszystko, co tworzę, od razu na Git (ECHO-241).
+- Ponowne użycie referencji (ECHO-260): pomieszczenie lub postać, które już wystąpiły i mają przyjęty obraz, bierzemy z istniejącego obrazu. Nową referencję generujemy tylko dla rzeczy, które pojawiają się po raz pierwszy, albo dla brakującego widoku. Taki nowy obraz robimy z istniejącego jako wejścia.
+- Kolejność (ECHO-259): najpierw komplet przyjętych referencji postaci i pomieszczeń, potem klatki. Pierwsza generacja w Seedream 5.5, kolejne z referencjami (ECHO-257).
+- Każdą pracę zleca się subagentom (polecenie właściciela, 2026-12-10).
 
 ## Twardy bit
 

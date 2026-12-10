@@ -1704,3 +1704,10 @@ Decyzje techniczne (ECHO-245):
 - Przygotowanie skryptu SEEDREAM-G (bez kosztów) trwa dalej. Generacja pilota czeka na zatwierdzenie kompletu referencji.
 - Koszt referencji podam właścicielowi z kwotą przed generacją.
 - **Nowy temat:** REF-sc7-sc8-INWENTARZ, a po nim REF-sc7-sc8-GENERACJA.
+
+### ECHO-260 (2026-12-10): ZASADA STAŁA — ponowne użycie referencji
+- **Właściciel (dosłownie):** „Jeżeli pomieszczenie jest takie samo jak już kiedyś scena w nim wcześniejsza, to używamy tego, co mamy. To samo z postaciami. Zapisz sobie do zasad.”
+- **Zasada (obowiązuje we wszystkich scenach i odcinkach):** jeżeli pomieszczenie albo postać pojawiły się już we wcześniejszej scenie i mają przyjęty obraz, to ten obraz jest referencją. Nowej referencji tego pomieszczenia ani postaci nie generujemy. Nowa referencja powstaje tylko wtedy, gdy:
+  - (a) pomieszczenie lub postać nie wystąpiły nigdzie wcześniej;
+  - (b) scenariusz wymaga czegoś, czego istniejący obraz nie pokazuje (np. inna ściana pomieszczenia, inny strój), i wtedy nowy obraz musi być zgodny z istniejącym i używać go jako referencji wejściowej.
+- **Skutek dla REF-sc7-sc8-INWENTARZ:** każdą pozycję BRAK najpierw sprawdzić w przyjętych klatkach i referencjach wcześniejszych scen (sc. 1–6, P1–P4, wstawki). Dopiero gdy tam jej nie ma, trafia do planu generacji.
