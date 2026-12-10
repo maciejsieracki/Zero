@@ -1,0 +1,60 @@
+{
+  "shot": "E01_SC07_UJ8-27_start_r8",
+  "status": "Wideo verification only",
+  "export_transform": {
+    "native": [
+      1672,
+      941
+    ],
+    "target": [
+      1920,
+      1080
+    ],
+    "tool": "Pillow 13.0.0",
+    "filter": "Lanczos",
+    "crop": null,
+    "scale_x": 1.1483253588516746,
+    "scale_y": 1.1477151965993624
+  },
+  "measurements": {
+    "changed_native": 20219,
+    "outside_mask": 0
+  },
+  "files": [
+    {
+      "name": "DOWOD_UJ8-27_R6_native.png",
+      "bytes": 2378417,
+      "sha256": "9533c3153971ac9eadec58744b964b68361d9e0879bc5153ec038f3da654198e"
+    },
+    {
+      "name": "DOWOD_UJ8-27_R7_donor.png",
+      "bytes": 2168940,
+      "sha256": "d8238b089f3ac9736cf4482fdf0f8ba5d1b4f697fa001e225e052afdabce6ff4"
+    },
+    {
+      "name": "E01_SC07_UJ8-27_start_r8.md",
+      "bytes": 705,
+      "sha256": "c54117a9a6aa6ce888c135c1456bfdd47e772a5506f2f4695b8e26dacc351d39"
+    },
+    {
+      "name": "E01_SC07_UJ8-27_start_r8.png",
+      "bytes": 2803713,
+      "sha256": "9a361ef24d798b4683569316378da627d9347adb0bdc6b67aad1c9b85b184a98"
+    },
+    {
+      "name": "E01_SC07_UJ8-27_start_r8_maska.png",
+      "bytes": 2506,
+      "sha256": "54b5ece6e36bb361c1bda3af29d0d2311055269139da4a60f328a83bc9125e9a"
+    },
+    {
+      "name": "E01_SC07_UJ8-27_start_r8_native.png",
+      "bytes": 2244196,
+      "sha256": "c877a480089c062a1ca2e0084c5b07e9e3f48a54fd0b8b87d40dcfc95705966b"
+    },
+    {
+      "name": "E01_SC07_UJ8-27_start_r8_produkcja.md",
+      "bytes": 11608,
+      "sha256": "560531474e2219b3853f604c149df9673f7a43609078e6542abf3b33fea3fb71"
+    }
+  ]
+}

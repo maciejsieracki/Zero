@@ -1,0 +1,3 @@
+# E01 SC07 UJ8-04 START v2 — wąska poprawka K2
+
+Ocena i osobny statyczny Final Control: zwężono filar z ok. 440 do 200 pikseli natywnych (y=20, x810–1010), około 0,326 średniej szerokości otworów. Marek i zachowane kosmyki nie zostały przerysowane, sill i skrajne szyby w zastanej geometrii, drzwi pozostają poza kadrem. Wyrównano przejście ściany w okno przy prawdziwym kosmyku bez powielonej obwódki tła. Porównanie z P01: 437 539 zmienionych pikseli w masce, zero poza. Natywny 1672×941 RGB8, jeden pełnokadrowy Lanczos do 1920×1080, Pillow 13.0.0, zero różnic po ponownym odtworzeniu. Wersja do niezależnego odbioru; nie jest to baza szerokiego K2.

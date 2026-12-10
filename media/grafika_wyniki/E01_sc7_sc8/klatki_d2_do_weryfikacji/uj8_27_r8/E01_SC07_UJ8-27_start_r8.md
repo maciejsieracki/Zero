@@ -1,0 +1,3 @@
+# E01 SC07 UJ8-27 START R8 — do niezależnego odbioru Wideo
+
+Ocena i osobny statyczny Final Control: szeroki kąt KA, cała kuchenka na lewo z podstawą i widocznym marginesem, naturalny wzrok Very ku garnkowi i Agi ku Verze, usta zamknięte, puste przejście, trzy luźne kartki i odsunięte puste tylne krzesło. Talerza nie dodano jako nowego elementu poza bieżącym blokiem START. Usunięto w obrazie poprzednią plamę pod stołem i pozostałe ślady krzesła. 20 219 zmienionych pikseli natywnych wewnątrz maski, zero poza. Jednorazowy pełnokadrowy Lanczos, Pillow 13.0.0, 1672×941 do 1920×1080 RGB8, ponowienie dało zero różnic. Nie jest to odbiór Wideo, END ani decyzja o animacji ust.

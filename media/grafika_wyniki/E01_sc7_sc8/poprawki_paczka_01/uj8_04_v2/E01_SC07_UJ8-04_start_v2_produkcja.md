@@ -1,0 +1,5 @@
+# UJ8-04 v2 — K-52
+
+Wejście pikselowe: E01_SC07_UJ8-04_start.png z paczki P01, Git d7d85291ba1bc03d46a03ccad004b41a9b81cc9d, SHA-256 16dc0b42cae6b9e094468f267e2d2aebc20043a7fe2f2f7fcd646c8752e89b45. UJ8-10 natywny z P01 to wzorzec pomiaru, nie dawca pikseli: Git c98111959371c5d2b1ba32340b35faf115d2808a, SHA-256 09e097d30c334c7af862d877b5a784ded6cb6c1d7628616afa8dcb2840d90c86. M09 i portrety Marka sprawdzono jako referencje kanonu. Nie wprowadzono ich pikseli do pliku. Pomocnicza próba ilustracyjna z dwoma wejściami P01 UJ8-04/UJ8-10 została odrzucona i dostarczyła zero pikseli finalnej poprawki.
+
+Actual composite bez nowego generatora: wierszowe poziome przeliczenie w dozwolonej powierzchni tła, x wyjściowe [370,476,810,1010,1302,1433] do x źródłowych [370,407,689,1130,1383,1433], interpolacja liniowa RGB oraz ograniczone miękkie wtopienie wyłącznie w tło. Następnie odtworzenie czystych górnych obszarów i gradientu ściana–okno w prześwicie przy kosmykach. Ostatnie przejście: 1705 pikseli tła względem poprzedniej próby, 109 próbek włosów/frędzli przy granicy zachowano dokładnie. Żaden piksel poza binarną maską nie zmieniony.
