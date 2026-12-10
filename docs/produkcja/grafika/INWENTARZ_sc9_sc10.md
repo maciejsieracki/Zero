@@ -24,8 +24,8 @@ Wszystkie ścieżki zaczynają się od katalogu głównego repo. „wynik X” t
 
 | Baza | Opis | Wejścia | Tryb | Zależy od | Pytania | Stan | Plik wyniku |
 |---|---|---|---|---|---|---|---|
-| B1 | sc. 9: pokój Very od strony drzwi, drzwi ZAMKNIĘTE, wolny pas przy prawej kwaterze okna (poprawiony widok_W) | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg`; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg` | 5.5 | — | — (Q55, Q56 = A, ECHO-274) | ODRZUCONA (v1 FAIL w EVAL 9985a60; v2 fala 1 r2 odrzucony przez Operatora: stolik z rośliną i lampa nadal przy kotarze; do rundy 3 tylko po nocie do właściciela, ECHO-240) | `E01_SC09_BAZA_widok_od_drzwi.png` |
-| B2 | sc. 9: widok z narożnika przy regale, okno po lewej, bez ramy okna i parapetu na pierwszym planie | wynik B1; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_S.jpg` (tylko kąt kamery) | 5.5 | B1 | — (Q55, Q56 = A, ECHO-274) | ODRZUCONA (v1 FAIL w EVAL; v2 NIE wygenerowany, bo B1 v2 odrzucony, zależność od B1) | `E01_SC09_BAZA_widok_z_naroznika.png` |
+| B1 | sc. 9: pokój Very od strony drzwi, drzwi ZAMKNIĘTE, wolny pas przy prawej kwaterze okna (poprawiony widok_W) | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg`; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg` | 5.5 | — | — (Q55, Q56 = A, ECHO-274) | ODRZUCONA (v1 FAIL w EVAL 9985a60; v2 fala 1 r2 odrzucony przez Operatora: stolik z rośliną i lampa nadal przy kotarze; runda 3: v3 edycja i v3b Seedream 5.5 odrzucone, limit rund wyczerpany, STOP i nota do właściciela, ECHO-240) | `E01_SC09_BAZA_widok_od_drzwi.png` |
+| B2 | sc. 9: widok z narożnika przy regale, okno po lewej, bez ramy okna i parapetu na pierwszym planie | wynik B1; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_S.jpg` (tylko kąt kamery) | 5.5 | B1 | — (Q55, Q56 = A, ECHO-274) | ODRZUCONA (v1 FAIL w EVAL; v2 i v3 NIE wygenerowane, bo B1 odrzucony, zależność od B1) | `E01_SC09_BAZA_widok_z_naroznika.png` |
 | FA | sc. 9: zdjęcie profilowe kontaktu w telefonie: Aga z dwiema małymi dziewczynkami w słonecznym parku (ECHO-230; wieku nie podajemy) | `media/referencje/postacie/AGA_dzis34_glowny.jpg` (tylko twarz i włosy) | 5.5 | — | — | WSTRZYMANA (akceptacja wyglądu przez właściciela po obejrzeniu obrazu, ECHO-230) | `E01_SC09_FOTO_Aga_z_dziewczynkami.png` |
 | BT1 | T−7: studio stacji 2 (ściana wideo ciemnoczerwono-grafitowa), studio PUSTE, bez tekstu | `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_N.jpg` | 5.5 | — | — (Q59 = A, ECHO-274) | KANDYDAT (v1, fala 1 r1, Operator; przyjęcie: Evaluator i FC) | `E01_T07_BAZA_stacja2.png` |
 | BT2 | T−7: studio stacji 3 (ściana wideo ciemnoszaro-biała), z kierunku widok_W, studio PUSTE | `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_W.jpg` | 5.5 | — | — (Q59 = A, ECHO-274) | KANDYDAT (v1, fala 1 r1, Operator; przyjęcie: Evaluator i FC) | `E01_T07_BAZA_stacja3.png` |
@@ -135,11 +135,13 @@ CZEKA NA K1: 22 klatki sc. 10 (UJ11-05…24 oraz UJ11-08b KONIEC), zależne od K
 
 Podział 22 wstrzymanych klatek: 20 czeka na BV1–BV4 (UJ11-26…44 z UJ11-35 KONIEC), 2 na FA (UJ13-07, UJ13-09). Klatka KANDYDAT: UJ11-25 START.
 
-Bazy: 13, z tego KANDYDAT 5 (BT1, BT2, BT3 v1; K1 v2, K3 v2), ODRZUCONA/BLOCK 3 (K2: v1, v2, v3; B1: v1 FAIL, v2 odrzucony; B2: v1 FAIL, v2 niewykonany), WSTRZYMANE 5 (FA, BV1–BV4). Stany klatek bez zmian do przyjęcia baz.
+Bazy: 13, z tego KANDYDAT 5 (BT1, BT2, BT3 v1; K1 v2, K3 v2), ODRZUCONA/BLOCK 3 (K2: v1, v2, v3; B1: v1 FAIL, v2, v3, v3b odrzucone, limit rund wyczerpany; B2: v1 FAIL, v2 i v3 niewykonane), WSTRZYMANE 5 (FA, BV1–BV4). Stany klatek bez zmian do przyjęcia baz.
 
 **Fala 1, runda 1 (2026-12-10):** B1, B2, BT1, BT2, BT3 (Seedream 5.5), po jednej próbie, `fala1_bazy.py`, 0,231 USD; pliki `_v1` w `media/grafika_seedream/E01_sc9_sc10/` (E01_SC09_BAZA_widok_od_drzwi_v1, E01_SC09_BAZA_widok_z_naroznika_v1, E01_T07_BAZA_stacja2_v1, E01_T07_BAZA_stacja3_v1, E01_T07_BAZA_apteka_stojak_v1). Wszystkie KANDYDAT wg Operatora (`OCENA_FALA1_BAZY_r1.md`).
 
 **Fala 1, runda 2 (2026-12-10):** B1 v2 (`fala1_bazy_r2.py`, Seedream 5.5, jedna próba), 0,051 USD, `E01_SC09_BAZA_widok_od_drzwi_v2.png`, odrzucony (`OCENA_FALA1_BAZY_r2.md`). B2 v2 nie generowany. Koszt rundy 0,051 USD; razem w projekcie 1,685 USD z 7.
+
+**Fala 1, runda 3 (2026-12-10, ostatnia):** B1 v3 (edycja Flash na B1 v1, 0,018 USD) i B1 v3b (Seedream 5.5, 0,051 USD), `fala1_bazy_r3.py`; oba odrzucone (`OCENA_FALA1_BAZY_r3.md`), B2 v3 nie generowany. Koszt rundy 0,069 USD; razem w projekcie 1,754 USD z 7. Bez kandydata B1/B2: STOP, nota do właściciela (ECHO-240). Liczby stanów baz bez zmian (KANDYDAT 5, ODRZUCONA/BLOCK 3, WSTRZYMANE 5).
 
 Bilans przed aktualizacją (runda 2 PRZYG): klatki GOTOWA 1, WSTRZYMANA 66; bazy GOTOWE 3, WSTRZYMANE 10.
 
