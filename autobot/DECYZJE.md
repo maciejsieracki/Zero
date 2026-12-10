@@ -1294,3 +1294,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   Diff zawiera wyłącznie dopisy: +1202, −0.
 - Odchylenie: merge zrobiłem z `--no-commit` we wspólnym drzewie roboczym w chwili, gdy Evaluator PORZADKI-sc7-sc8-02 commitował swój plik. Jego commit b104767 stał się commitem scalającym (rodzice 556099f i 96614a7). Treść jest poprawna: 29 plików, same dopisy, czyli 1202 z merge i plik EVAL. Brakuje tylko osobnego opisu scalenia, który uzupełnia ta nota.
 - Lekcja: gdy w tym samym drzewie pracują agenci, nie zostawiam niezacommitowanego merge. Scalam jednym poleceniem z commitem albo po zakończeniu agentów.
+
+### NOTA ORKIESTRATORA (2026-12-10) — PORZADKI-sc7-sc8-02: Eval PASS-WITH-NOTES (b104767), korekta noty 22baea7, zakres rundy 4 PRZED dispatchem
+- Korekta: nota 22baea7 twierdziła, że poza kartą i paczką §3.3 nic nie wskazuje zachodu. To nieprawda. Przegląd nie objął pliku media/grafika_brief/REJESTR_UWAG_WIDEO_DO_KLATEK.md. Jego wpis WIDEO-E01-K-005 (w. ok. 105, 107) dla UJ8-11 ma warunek „klamka x≈1490 bez zmian, krawędź zawiasowa x≈1210” (drzwi po prawej) i metodę „edycja lokalna”. Wideo odrzuciłoby przez to poprawną klatkę v2.
+- Zakres r4, pozycja 4:
+  - dostosować wpis K-005 do §3.3 po r2/r3: drzwi po lewej, pełna regeneracja, warunki zaliczenia z checklisty §3.3, ślad „było → jest”;
+  - przeszukać szeroko cały katalog media/grafika_brief i docs/produkcja pod kątem pozostałych odniesień do drzwi lub metody UJ8-11.
+  Uwaga N2 (zawiasy przy ościeżu okna) jest drobna. Operator ocenia ją jednym zdaniem i zmienia tylko wtedy, gdy grozi kolizją.
