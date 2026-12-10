@@ -2,6 +2,10 @@
 
 Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klatki (ECHO-249). Czytaj go przed każdą klatką, po `git pull`. Najnowsze wpisy są na górze. Lista poprawek z kontroli jest w `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`, prowadzi ją sesja weryfikacyjna.
 
+## UJ9-17 START — Obrona po przyjęciu UJ9-15 v2
+
+Dyspozycja dla pierwotnego operatora v2 z `9cc295d` (druga sesja właściciela, Dot). Baza UJ9-15 v2 przyjęta przez GRAF-API-012, natywny SHA-256 `b50929eba49a2e1b6ba172a8dcd5d42aa833755b39f90c2686459507c2a80274`. Natywny UJ9-17 v2 `295f3da58f5750081b49b9149b503a9e4a452e34b0556764179b0a5e17c27eac`. Następny oceniany przebieg 3 po v2 BLOCK. Popraw ograniczoną maską dolne linie powiek zgodnie z [FIX FC](../../grafika_api/2026-12-10_weryfikacja_zalegle_1434/FC.md). Dołącz K-52 i pomiar 0 zmian poza maską. Podjęcie pracy wymaga potwierdzenia operatora lub nowego artefaktu. Inne sesje pomijają tę samą klatkę.
+
 ## Przydział UJ8-07 START — blok 6, scena 7
 
 Operator `operator_uj807` przejął sprawdzenie wejść i realizację wyłącznie START w sesji ZERO. Operator potwierdził wykonanie przygotowania na `7ce4c52f`. Potwierdził M09 jako dopuszczalny zastępnik B1 oraz dwa wzorce postaci. BLOCK przed renderem: brief wymaga wprowadzenia 12 klatek STYL w dwóch wiadomościach po sześć, a generator przyjmuje maksymalnie pięć obrazów i nie udostępnia osobnej operacji ładowania kontekstu. Na `ecb4e5ba` brak udokumentowanej zgody na inny sposób przekazania tych referencji. Wznowienie u tego samego operatora po rozstrzygnięciu sposobu przekazania kompletu. Generacje 0, ocenione próby 0. KONIEC czeka na formalny odbiór START. Pozostałe sesje pomijają ten przydział.
