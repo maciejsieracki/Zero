@@ -1421,3 +1421,22 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - Domykam bez raportu tylko temat już rozpoczęty, PORZADKI-05 (FC w toku). Scalam też FC z grafika-api.
   - Do właściciela wracam, gdy pełna paczka klatek będzie przyjęta. Wtedy zaczyna się etap filmu.
 - Wstrzymane do tego czasu: proponowany PORZADKI-06 (uwagi EVAL 1318ec8 P1–P3) oraz pozycje kolejki graficznej. Uwagi P1 i P2 wpisałem do kanału komunikacji z agentem graficznym.
+
+### NOTA ORKIESTRATORA (2026-12-10): PORZADKI-sc7-sc8-05, poszerzenie zakresu przed rundą 3 (FC b438e53 = ODRZUCONA)
+- Licznik rund: runda 3.
+- Allowlista zostaje poszerzona o miejsca, które FC wskazał jako objęte GOAL.
+- Prompty w blokach kodu wolno zmienić TYLKO w zakresie wskazania pliku bazowego. Każda zmiana ma ślad z pełnym poprzednim tekstem poza blokiem kodu.
+
+**Zakres rundy 3**
+1. Sekcja 3.7, punkty (b), (c), (d) i (g): bazą jest przyjęty `E01_SC07_UJ8-23_start_v3.png`. Nazwa „start_v2” jako wejście ma zniknąć.
+2. Sekcja 3.4:
+   - EDIT SCOPE w promptach (d) wskazuje `E01_SC07_UJ8-12_start_v3_native.png`.
+   - Lista (g) sprawdza 3 obszary FIX z FC GRAF-API-008, sekcja 6.
+3. Sekcja 0.6, łańcuch: START v3 → KONIEC v2 → 24 v2. UJ8-01 przechodzi na v4.
+4. „Dispatch priority”:
+   - z eksportów zostaje tylko UJ8-10;
+   - UJ8-20: tylko uzupełnienie paczki, bez nowego obrazu.
+5. REJESTR_UWAG K-003: przebieg według STATUS.
+6. N1 w wierszu 9 tabel 0.1 i 1: „after #8 is accepted”.
+
+N4 zostaje bez zmian.
