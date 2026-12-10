@@ -26,16 +26,18 @@
 
 | # | Frame | Brief block | Section | Attaches the result of a held block? |
 |---|---|---|---|---|
-| 1 | UJ8-01 START → `E01_SC07_UJ8-01_start_v3.png` | 1 | 3.1 | no — attaches only M09, the package-01 file and the STYL frames |
+| 1 | UJ8-01 START → `E01_SC07_UJ8-01_start_v4.png` (pass 4 of 5) | 1 | 3.1 | no — attaches only M09, the package-01 file and the STYL frames |
 | 2 | UJ8-04 START → `E01_SC07_UJ8-04_start_v3.png` [PORZADKI-sc7-sc8-04 r2: was „`E01_SC07_UJ8-04_start_v2.png`”] | 4 | 3.2 | no — M09, Marek references, package-01 UJ8-04 (framing guide and Marek's TRUE pose only; full regeneration, not a base) and accepted UJ8-10, STYL [PORZADKI-sc7-sc8-04 r1: was „no — M09, Marek references, package-01 UJ8-04 and accepted UJ8-10, STYL”] |
 | 3 | UJ8-11 START → `E01_SC07_UJ8-11_start_v3.png` [PORZADKI-sc7-sc8-04 r2: was „`E01_SC07_UJ8-11_start_v2.png`”] | 10 | 3.3 | no — M09, Vera and Marek references, package-01 UJ8-11 (framing guide only) and UJ8-12, `M09…widok_S` (door position only; the blackboard on the RIGHT wall of that image is NOT valid), STYL [PORZADKI-sc7-sc8-02 r3: was „… package-01 UJ8-11 and UJ8-12, STYL”]; R5 `DOWOD_UJ8-11_R5_native.png` (framing, poses and door side only; never the mouths) [PORZADKI-sc7-sc8-04 r1: R5 added] |
-| 4 | UJ8-12 START → `E01_SC07_UJ8-12_start_v2.png` | 11 | 3.4 | no — M09, Vera references, package-01 UJ8-12, STYL |
-| 5 | UJ8-20 START → `E01_SC07_UJ8-20_start_v2.png` | 19 | 3.5 | no — M10_mirrored, Vera and Marek references, package-01 UJ8-20, STYL |
-| 6 | UJ8-23 START → `E01_SC07_UJ8-23_start_v2.png` | 22 start | 3.6 | no — M10_mirrored, references, package-01 UJ8-20 / UJ8-23 / UJ8-24 START (UJ8-24 START is not held), STYL |
-| 7 | UJ8-23 KONIEC → `E01_SC07_UJ8-23_koniec_v2.png` | 22 end | 3.7 | no — your UJ8-23 START v2 (whitelist #6), M10_mirrored, references |
+| 4 | UJ8-12 START → `E01_SC07_UJ8-12_start_v4.png` (pass 4 of 5) | 11 | 3.4 | no — `E01_SC07_UJ8-12_start_v3_native.png` (base, FC GRAF-API-008) and M09 |
+| 5 | UJ8-20 START → no new image: complete the package of the delivered `E01_SC07_UJ8-20_start_v2.png` (mask, prompt and negative, edit parameters; FC GRAF-API-012) | 19 | 3.5 | no — nothing is generated |
+| 6 | UJ8-23 START → `E01_SC07_UJ8-23_start_v3.png` (pass 3 of 5) | 22 start | 3.6 | no — M10_mirrored, references, package-01 UJ8-20 / UJ8-23 / UJ8-24 START (UJ8-24 START is not held), STYL |
+| 7 | UJ8-23 KONIEC → `E01_SC07_UJ8-23_koniec_v2.png` | 22 end | 3.7 | no — the accepted UJ8-23 START (whitelist #6; none yet: v2 FAIL), M10_mirrored, references; WAIT until that START is accepted |
 | 8 | UJ8-24 START → `E01_SC07_UJ8-24_start_v2.png` | 23 start | 3.8 | no — M10_mirrored, Vera, package-01 UJ8-24 START, your UJ8-23 KONIEC v2 (whitelist #7), STYL |
 | 9 | UJ9-02 START → `E01_SC08_UJ9-02_start_v3.png` | 31 | 3.9 | no — widok_S_v5, room board, duty-officer references, STYL (accepted files only) |
 | 10 | UJ9-16 START → `E01_SC08_UJ9-16_start_v2.png` | 44 | 3.10 | no — M02 main v6, S2-H frame, room board, package-01 UJ9-16, STYL |
+
+[PORZADKI-sc7-sc8-05 r2: whitelist rows 1, 4, 5, 6, 7 (file names per STATUS_WERYFIKACJI and FC GRAF-API-008/-012; no existing file named as a new output), was: „| 1 | UJ8-01 START → `E01_SC07_UJ8-01_start_v3.png` | 1 | 3.1 | no — attaches only M09, the package-01 file and the STYL frames |” / „| 4 | UJ8-12 START → `E01_SC07_UJ8-12_start_v2.png` | 11 | 3.4 | no — M09, Vera references, package-01 UJ8-12, STYL |” / „| 5 | UJ8-20 START → `E01_SC07_UJ8-20_start_v2.png` | 19 | 3.5 | no — M10_mirrored, Vera and Marek references, package-01 UJ8-20, STYL |” / „| 6 | UJ8-23 START → `E01_SC07_UJ8-23_start_v2.png` | 22 start | 3.6 | no — M10_mirrored, references, package-01 UJ8-20 / UJ8-23 / UJ8-24 START (UJ8-24 START is not held), STYL |” / „| 7 | UJ8-23 KONIEC → `E01_SC07_UJ8-23_koniec_v2.png` | 22 end | 3.7 | no — your UJ8-23 START v2 (whitelist #6), M10_mirrored, references |”]
 
 The four lossless exports of section 2 (UJ8-10, -22, -26, -30 → `_1920x1080`) are exports, not generations; they are allowed too.
 
@@ -77,14 +79,14 @@ Each frame has at most **5 evaluated passes**. The counter started with the firs
 
 | # | Frame | Evaluated passes so far (source: STATUS_WERYFIKACJI_2026-12-10 and the FC files in `media/grafika_api/`) | Your delivery from this file |
 |---|---|---|---|
-| 1 | UJ8-01 START | 1: r1 on `E01_SC07_UJ8-01_start.png` (commit `b902682`); 2: package 01; 3: `E01_SC07_UJ8-01_start_v3.png` — GRAF-API-012 (Evaluator; Final Control pending): BLOCK | **pass 4 of 5** → `E01_SC07_UJ8-01_start_v4.png`, only if Final Control GRAF-API-012 rejects v3 |
+| 1 | UJ8-01 START | 1: r1 on `E01_SC07_UJ8-01_start.png` (commit `b902682`); 2: package 01; 3: `E01_SC07_UJ8-01_start_v3.png` — FC GRAF-API-012: BLOCK (FAIL) | **pass 4 of 5** → `E01_SC07_UJ8-01_start_v4.png` (full regeneration, 3.1 (c)) |
 | 2 | UJ8-04 START | 1: package 01; 2: `E01_SC07_UJ8-04_start_v2.png` — FC GRAF-API-010: BLOCK | **pass 3 of 5** → `E01_SC07_UJ8-04_start_v3.png` |
 | 3 | UJ8-10 START | 1: package 01 — ACCEPTED | export only, no new pass |
 | 4 | UJ8-11 START | 1: package 01; 2: `E01_SC07_UJ8-11_start_v2.png` — FC GRAF-API-009: BLOCK | **pass 3 of 5** → `E01_SC07_UJ8-11_start_v3.png` |
 | 5 | UJ8-12 START | 1: package 01; 2: `E01_SC07_UJ8-12_start_v2.png` — FC GRAF-API-005: BLOCK; 3: `E01_SC07_UJ8-12_start_v3.png` — FC GRAF-API-008: FAIL | **pass 4 of 5** → `E01_SC07_UJ8-12_start_v4.png` |
-| 6 | UJ8-20 START | 1: package 01; 2: `E01_SC07_UJ8-20_start_v2.png` — GRAF-API-012 (Evaluator; Final Control pending): WAIT (process: package incomplete) | no new image now: complete the v2 package; **pass 3 of 5** → `E01_SC07_UJ8-20_start_v3.png` only if Final Control GRAF-API-012 rejects the image |
+| 6 | UJ8-20 START | 1: package 01; 2: `E01_SC07_UJ8-20_start_v2.png` — FC GRAF-API-012: image without error, WAIT (process: package incomplete) | no new image and no new pass: complete the v2 package (mask, prompt and negative, edit parameters) |
 | 7 | UJ8-22 START | 1: package 01 — ACCEPTED; export delivered | export done (`E01_SC07_UJ8-22_start_1920x1080.png` exists), no new pass |
-| 8 | UJ8-23 START | 1: package 01; 2: `E01_SC07_UJ8-23_start_v2.png` — GRAF-API-012 (Evaluator; Final Control pending): BLOCK | **pass 3 of 5** → `E01_SC07_UJ8-23_start_v3.png`, after Final Control GRAF-API-012 |
+| 8 | UJ8-23 START | 1: package 01; 2: `E01_SC07_UJ8-23_start_v2.png` — FC GRAF-API-012: BLOCK (FAIL) | **pass 3 of 5** → `E01_SC07_UJ8-23_start_v3.png` |
 | 9 | UJ8-23 KONIEC | 1: package 01 | **pass 2 of 5** → `E01_SC07_UJ8-23_koniec_v2.png` (after #8) |
 | 10 | UJ8-24 START | 1: package 01 | **pass 2 of 5** → `E01_SC07_UJ8-24_start_v2.png` (after #9) |
 | 11 | UJ8-25 START | 1: package 01; 2: `E01_SC07_UJ8-25_start_v2.png` — FC GRAF-API-006: CLEAR, ACCEPTED | ACCEPTED — do not generate |
@@ -98,7 +100,9 @@ Each frame has at most **5 evaluated passes**. The counter started with the firs
 | 19 | UJ9-07 START | 1: package 01 | not from this file (INSTRUKCJA table A, block 36); counter in STATUS_WERYFIKACJI |
 | 20 | UJ9-10 START | 1: package 01 | not from this file (INSTRUKCJA table A, block 39); counter in STATUS_WERYFIKACJI |
 | 21 | UJ9-16 START | 1: package 01 | **pass 2 of 5** → `E01_SC08_UJ9-16_start_v2.png` |
-| + | UJ9-03 START (not in package 01) | r1 on `E01_SC08_UJ9-03_start.png` (commit `b902682`); package 02 `E01_SC08_UJ9-03_start_1920x1080.png` — FC_P02: BLOCK | not from this file (INSTRUKCJA table A, block 32); counter in STATUS_WERYFIKACJI |
+| + | UJ9-03 START (not in package 01) | counter per STATUS_WERYFIKACJI (it leads the count): 1: package 02 `E01_SC08_UJ9-03_start_1920x1080.png` — FC_P02: BLOCK (FAIL 1/5); the earlier r1 on `E01_SC08_UJ9-03_start.png` (commit `b902682`) is not counted by STATUS | **pass 2 of 5**, not from this file (INSTRUKCJA table A, block 32) |
+
+[PORZADKI-sc7-sc8-05 r2: §0.1 rows 1, 6, 8 and + after FC GRAF-API-012 and the orchestrator note before r2 (UJ9-03: STATUS leads the counter; the old §0.1 counted r1 b902682 as pass 1, STATUS counts package 02 as 1/5 — discrepancy recorded here), was: „| 1 | UJ8-01 START | 1: r1 on `E01_SC07_UJ8-01_start.png` (commit `b902682`); 2: package 01; 3: `E01_SC07_UJ8-01_start_v3.png` — GRAF-API-012 (Evaluator; Final Control pending): BLOCK | **pass 4 of 5** → `E01_SC07_UJ8-01_start_v4.png`, only if Final Control GRAF-API-012 rejects v3 |” / „| 6 | UJ8-20 START | 1: package 01; 2: `E01_SC07_UJ8-20_start_v2.png` — GRAF-API-012 (Evaluator; Final Control pending): WAIT (process: package incomplete) | no new image now: complete the v2 package; **pass 3 of 5** → `E01_SC07_UJ8-20_start_v3.png` only if Final Control GRAF-API-012 rejects the image |” / „| 8 | UJ8-23 START | 1: package 01; 2: `E01_SC07_UJ8-23_start_v2.png` — GRAF-API-012 (Evaluator; Final Control pending): BLOCK | **pass 3 of 5** → `E01_SC07_UJ8-23_start_v3.png`, after Final Control GRAF-API-012 |” / „| + | UJ9-03 START (not in package 01) | r1 on `E01_SC08_UJ9-03_start.png` (commit `b902682`); package 02 `E01_SC08_UJ9-03_start_1920x1080.png` — FC_P02: BLOCK | not from this file (INSTRUKCJA table A, block 32); counter in STATUS_WERYFIKACJI |”]
 
 [PORZADKI-sc7-sc8-04 r2: rows UJ8-04 and UJ8-11 added (counters from STATUS_WERYFIKACJI_2026-12-10, section C); was „| the other 14 rejected frames | package 01 | — | **pass 2 of 5** |”] [PORZADKI-sc7-sc8-04 r3: this note moved from between the table rows (it stood after the row „the other 12 rejected frames” and before the row „the 4 accepted frames”) to below the table]
 
@@ -172,14 +176,14 @@ Fix types: **local edit** · **full regeneration** · **export 1920×1080 only**
 
 | # | Frame | FC verdict (node) | Fix type | Can be done now? | Pass | Output file |
 |---|---|---|---|---|---|---|
-| 1 | UJ8-01 START | REJECTED (a) | local edit with new mask geometry; full regeneration if any trace remains | **only if Final Control GRAF-API-012 rejects v3** | 4/5 | `E01_SC07_UJ8-01_start_v4.png` |
+| 1 | UJ8-01 START | REJECTED (a); v3 FAIL (FC GRAF-API-012) | full regeneration (3.1 (c): a trace remained on the frame edge) | **yes** | 4/5 | `E01_SC07_UJ8-01_start_v4.png` |
 | 2 | UJ8-04 START | REJECTED (a) | full regeneration, no mask (see 3.2) [PORZADKI-sc7-sc8-04 r1: was „local edit”] | **yes** | 3/5 | `E01_SC07_UJ8-04_start_v3.png` [PORZADKI-sc7-sc8-04 r2: was „2/5”, „`E01_SC07_UJ8-04_start_v2.png`”] |
 | 3 | UJ8-10 START | **ACCEPTED** (a) | export 1920×1080 only | **yes** | — | `E01_SC07_UJ8-10_start_1920x1080.png` |
 | 4 | UJ8-11 START | REJECTED (a) | full regeneration (door moves to frame-LEFT, see 3.3) [PORZADKI-sc7-sc8-02 r3: was „local edit”] | **yes** | 3/5 | `E01_SC07_UJ8-11_start_v3.png` [PORZADKI-sc7-sc8-04 r2: was „2/5”, „`E01_SC07_UJ8-11_start_v2.png`”] |
 | 5 | UJ8-12 START | REJECTED (a) | local edit | **yes** | 4/5 | `E01_SC07_UJ8-12_start_v4.png` |
-| 6 | UJ8-20 START | REJECTED (b) | local edit | **no new image now** (v2 in GRAF-API-012: WAIT, complete the package) | 3/5 only if Final Control GRAF-API-012 rejects the image | `E01_SC07_UJ8-20_start_v3.png` (only then) |
+| 6 | UJ8-20 START | REJECTED (b); v2 image without error, WAIT process (FC GRAF-API-012) | complete the v2 package only (mask, prompt and negative, edit parameters) | **yes — package only, no new image** | 2/5 (no new pass) | none (`E01_SC07_UJ8-20_start_v2.png` is delivered; do not overwrite) |
 | 7 | UJ8-22 START | **ACCEPTED** (b) | export 1920×1080 only | **done** (export exists) | — | none (`E01_SC07_UJ8-22_start_1920x1080.png` is delivered; do not re-export) |
-| 8 | UJ8-23 START | REJECTED (b) | full regeneration | **after Final Control GRAF-API-012** (camera per FC P01-b; K-17 threshold ≈ 29 px, ECHO-226) | 3/5 | `E01_SC07_UJ8-23_start_v3.png` |
+| 8 | UJ8-23 START | REJECTED (b); v2 FAIL (FC GRAF-API-012) | full regeneration | **yes** (camera per FC P01-b; K-17 threshold ≈ 29 px, ECHO-226) | 3/5 | `E01_SC07_UJ8-23_start_v3.png` |
 | 9 | UJ8-23 KONIEC | REJECTED (b) | full regeneration as derivative of the new START | **yes, after #8** | 2/5 | `E01_SC07_UJ8-23_koniec_v2.png` |
 | 10 | UJ8-24 START | REJECTED (b) | local edit | **yes, after #9** | 2/5 | `E01_SC07_UJ8-24_start_v2.png` |
 | 11 | UJ8-25 START | REJECTED (c); v2 **ACCEPTED** (FC GRAF-API-006) | none | **no — ACCEPTED, do not generate** | — | none (`E01_SC07_UJ8-25_start_v2.png` is accepted) |
@@ -193,7 +197,9 @@ Fix types: **local edit** · **full regeneration** · **export 1920×1080 only**
 | 19 | UJ9-07 START | REJECTED (d) | not in this fix package: new frame per INSTRUKCJA table A, block 36 (r4; było „ON HOLD — section 4”) | via INSTRUKCJA | — | per INSTRUKCJA |
 | 20 | UJ9-10 START | REJECTED (d) | not in this fix package: new frame per INSTRUKCJA table A, block 39 (r4; było „ON HOLD — section 4”) | via INSTRUKCJA | — | per INSTRUKCJA |
 | 21 | UJ9-16 START | REJECTED (d) | full regeneration | **yes** (not a phone shot; D6 does not apply) | 2/5 | `E01_SC08_UJ9-16_start_v2.png` |
-| + | UJ9-03 START (not in package 01) | REJECTED r1 (WIDEO-E01-K-003) | not in this fix package: new frame per INSTRUKCJA table A, block 32 (r4; było „ON HOLD — section 4”) | via INSTRUKCJA | — | per INSTRUKCJA |
+| + | UJ9-03 START (not in package 01) | REJECTED r1 (WIDEO-E01-K-003); package 02 FAIL 1/5 (FC_P02, STATUS) | not in this fix package: new frame per INSTRUKCJA table A, block 32 (r4; było „ON HOLD — section 4”) | via INSTRUKCJA | 2/5 (STATUS) | per INSTRUKCJA |
+
+[PORZADKI-sc7-sc8-05 r2: §1 rows 1, 6, 8 and + after FC GRAF-API-012 and STATUS, was: „| 1 | UJ8-01 START | REJECTED (a) | local edit with new mask geometry; full regeneration if any trace remains | **only if Final Control GRAF-API-012 rejects v3** | 4/5 | `E01_SC07_UJ8-01_start_v4.png` |” / „| 6 | UJ8-20 START | REJECTED (b) | local edit | **no new image now** (v2 in GRAF-API-012: WAIT, complete the package) | 3/5 only if Final Control GRAF-API-012 rejects the image | `E01_SC07_UJ8-20_start_v3.png` (only then) |” / „| 8 | UJ8-23 START | REJECTED (b) | full regeneration | **after Final Control GRAF-API-012** (camera per FC P01-b; K-17 threshold ≈ 29 px, ECHO-226) | 3/5 | `E01_SC07_UJ8-23_start_v3.png` |” / „| + | UJ9-03 START (not in package 01) | REJECTED r1 (WIDEO-E01-K-003) | not in this fix package: new frame per INSTRUKCJA table A, block 32 (r4; było „ON HOLD — section 4”) | via INSTRUKCJA | — | per INSTRUKCJA |”]
 
 [PORZADKI-sc7-sc8-05 r1: rows 1, 5, 6, 7, 8, 11, 12 and 14 of the table above, was: „| 1 | UJ8-01 START | REJECTED (a) | local edit with new mask geometry; full regeneration if any trace remains | **yes** | 3/5 | `E01_SC07_UJ8-01_start_v3.png` |” / „| 5 | UJ8-12 START | REJECTED (a) | local edit | **yes** | 2/5 | `E01_SC07_UJ8-12_start_v2.png` |” / „| 6 | UJ8-20 START | REJECTED (b) | local edit | **yes** | 2/5 | `E01_SC07_UJ8-20_start_v2.png` |” / „| 7 | UJ8-22 START | **ACCEPTED** (b) | export 1920×1080 only | **yes** | — | `E01_SC07_UJ8-22_start_1920x1080.png` |” / „| 8 | UJ8-23 START | REJECTED (b) | full regeneration | **yes** (camera per FC P01-b; K-17 threshold ≈ 29 px, ECHO-226) | 2/5 | `E01_SC07_UJ8-23_start_v2.png` |” / „| 11 | UJ8-25 START | REJECTED (c) | **ON HOLD — section 4** (no prompt in this file) | **no — ON HOLD** | 2/5 on release | see section 4 |” / „| 12 | UJ8-26 START | **ACCEPTED** (c) | export 1920×1080 only | **yes** | — | `E01_SC07_UJ8-26_start_1920x1080.png` |” / „| 14 | UJ8-30 START | **ACCEPTED** (c) | export 1920×1080 only | **yes** | — | `E01_SC07_UJ8-30_start_1920x1080.png` |” → is: passes and file names from STATUS_WERYFIKACJI_2026-12-10 and the FC files; no row names an existing file as a new result]
 
@@ -207,10 +213,12 @@ These four frames passed Evaluator and Final Control. **Do not edit, regenerate 
 
 | Frame | Package-01 file (size, SHA-256) | Task | Continuity pattern for |
 |---|---|---|---|
-| UJ8-10 START (K2) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-10_start.png (**1671×941**, `09e097d3…0c86`) | export → `E01_SC07_UJ8-10_start_1920x1080.png` | **UJ8-04**: the window pillar of the K2 wall (x 521–649 ≈ 128 px against a window ≈ 477 px, ratio ≈ 0.27); Marek's face, hair and shirt in K2. FC note: the lamp table geometry of K2 stays WAIT until B1; that is not a change request. |
-| UJ8-22 START (KC) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-22_start.png (1672×941, `d02a1c8a…1787`) | export → `E01_SC07_UJ8-22_start_1920x1080.png` | all KC kitchen frames (**UJ8-25**): plain magnets on the refrigerator, the container on top of the refrigerator, anchor order refrigerator → wall hanging → framed picture → high chair, 1 pot, lid on the counter, spoon in Vera's right hand. |
-| UJ8-26 START (KC) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-26_start.png (1672×941, `b3174100…c0e7`) | export → `E01_SC07_UJ8-26_start_1920x1080.png` | **UJ8-25**: Vera's face, bun and navy top in KC; wooden spoon raised above the pot in her right hand (end state of UJ8-25). |
-| UJ8-30 START (KC) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-30_start.png (1672×941, `8cedc9c9…3ce6`) | export → `E01_SC07_UJ8-30_start_1920x1080.png` | **UJ8-29**: wooden spoon held in the right hand, **lowered at the hip**, left hand free; 1 pot and kettle on the stove, lid on the counter, empty high chair, anchor order refrigerator → wall hanging → framed picture → high chair. UJ8-29 is adapted to this frame. |
+| UJ8-10 START (K2) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-10_start.png (**1671×941**, `09e097d3…0c86`) | export → `E01_SC07_UJ8-10_start_1920x1080.png` — STILL TO DO (FC GRAF-API-012: the set of §2 lacks UJ8-10) | **UJ8-04**: the window pillar of the K2 wall (x 521–649 ≈ 128 px against a window ≈ 477 px, ratio ≈ 0.27); Marek's face, hair and shirt in K2. FC note: the lamp table geometry of K2 stays WAIT until B1; that is not a change request. |
+| UJ8-22 START (KC) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-22_start.png (1672×941, `d02a1c8a…1787`) | DONE: export `E01_SC07_UJ8-22_start_1920x1080.png` delivered and accepted (FC GRAF-API-012: CLEAR; 615cae6); do not re-export | all KC kitchen frames (**UJ8-25**): plain magnets on the refrigerator, the container on top of the refrigerator, anchor order refrigerator → wall hanging → framed picture → high chair, 1 pot, lid on the counter, spoon in Vera's right hand. |
+| UJ8-26 START (KC) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-26_start.png (1672×941, `b3174100…c0e7`) | DONE: export `E01_SC07_UJ8-26_start_1920x1080.png` delivered and accepted (FC GRAF-API-012: CLEAR; 615cae6); do not re-export | **UJ8-25**: Vera's face, bun and navy top in KC; wooden spoon raised above the pot in her right hand (end state of UJ8-25). |
+| UJ8-30 START (KC) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-30_start.png (1672×941, `8cedc9c9…3ce6`) | DONE: export `E01_SC07_UJ8-30_start_1920x1080.png` delivered and accepted (FC GRAF-API-012: CLEAR; 615cae6); do not re-export | **UJ8-29**: wooden spoon held in the right hand, **lowered at the hip**, left hand free; 1 pot and kettle on the stove, lid on the counter, empty high chair, anchor order refrigerator → wall hanging → framed picture → high chair. UJ8-29 is adapted to this frame. |
+
+[PORZADKI-sc7-sc8-05 r2: §2 table, column „Task” of all four rows (exports UJ8-22/-26/-30 accepted, UJ8-10 still to do), was: „| UJ8-10 START (K2) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-10_start.png (**1671×941**, `09e097d3…0c86`) | export → `E01_SC07_UJ8-10_start_1920x1080.png` | **UJ8-04**: the window pillar of the K2 wall (x 521–649 ≈ 128 px against a window ≈ 477 px, ratio ≈ 0.27); Marek's face, hair and shirt in K2. FC note: the lamp table geometry of K2 stays WAIT until B1; that is not a change request. |” / „| UJ8-22 START (KC) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-22_start.png (1672×941, `d02a1c8a…1787`) | export → `E01_SC07_UJ8-22_start_1920x1080.png` | all KC kitchen frames (**UJ8-25**): plain magnets on the refrigerator, the container on top of the refrigerator, anchor order refrigerator → wall hanging → framed picture → high chair, 1 pot, lid on the counter, spoon in Vera's right hand. |” / „| UJ8-26 START (KC) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-26_start.png (1672×941, `b3174100…c0e7`) | export → `E01_SC07_UJ8-26_start_1920x1080.png` | **UJ8-25**: Vera's face, bun and navy top in KC; wooden spoon raised above the pot in her right hand (end state of UJ8-25). |” / „| UJ8-30 START (KC) | https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-30_start.png (1672×941, `8cedc9c9…3ce6`) | export → `E01_SC07_UJ8-30_start_1920x1080.png` | **UJ8-29**: wooden spoon held in the right hand, **lowered at the hip**, left hand free; 1 pot and kettle on the stove, lid on the counter, empty high chair, anchor order refrigerator → wall hanging → framed picture → high chair. UJ8-29 is adapted to this frame. |”]
 
 Self-check for each export: 1920×1080, RGB, no alpha; SHA-256 of the source equals the value above; visual compare source vs export side by side (same content, same colours); `export_transform` filled in.
 
@@ -218,7 +226,9 @@ Self-check for each export: 1920×1080, RGB, no alpha; SHA-256 of the source equ
 
 ## 3. REJECTED — fix now
 
-### 3.1 UJ8-01 START — block 1, camera K3, insert of the blackboard — REJECTED (FC P01-a; v3 = pass 3: Evaluator GRAF-API-012 BLOCK, Final Control pending) — pass 4 of 5
+### 3.1 UJ8-01 START — block 1, camera K3, insert of the blackboard — REJECTED (FC P01-a; v3 = pass 3: FC GRAF-API-012 BLOCK, full regeneration) — pass 4 of 5
+
+[PORZADKI-sc7-sc8-05 r2: was „3.1 UJ8-01 START — block 1, camera K3, insert of the blackboard — REJECTED (FC P01-a; v3 = pass 3: Evaluator GRAF-API-012 BLOCK, Final Control pending) — pass 4 of 5”]
 
 [PORZADKI-sc7-sc8-05 r1: was „3.1 UJ8-01 START — block 1, camera K3, insert of the blackboard — REJECTED (FC P01-a) — pass 3 of 5”]
 
@@ -286,7 +296,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 - [ ] K-17: N/A (nobody in frame). Text: zoom ×3, no letters or digits on the board.
 - [ ] 1920×1080, 8-bit RGB, no alpha.
 
-**(h) Output:** `E01_SC07_UJ8-01_start_v4.png` + `E01_SC07_UJ8-01_start_v4.md` (RUN: 4 of 5), only if Final Control GRAF-API-012 rejects v3; never overwrite `E01_SC07_UJ8-01_start_v3.png` (0.2). [PORZADKI-sc7-sc8-05 r1: was „`E01_SC07_UJ8-01_start_v3.png` + `E01_SC07_UJ8-01_start_v3.md` (RUN: 3 of 5).”]
+**(h) Output:** `E01_SC07_UJ8-01_start_v4.png` + `E01_SC07_UJ8-01_start_v4.md` (RUN: 4 of 5), full regeneration per (c) (FC GRAF-API-012: v3 FAIL, a trace on the left frame edge); never overwrite `E01_SC07_UJ8-01_start_v3.png` (0.2). [PORZADKI-sc7-sc8-05 r1: was „`E01_SC07_UJ8-01_start_v3.png` + `E01_SC07_UJ8-01_start_v3.md` (RUN: 3 of 5).”] [PORZADKI-sc7-sc8-05 r2: was „`E01_SC07_UJ8-01_start_v4.png` + `E01_SC07_UJ8-01_start_v4.md` (RUN: 4 of 5), only if Final Control GRAF-API-012 rejects v3; never overwrite `E01_SC07_UJ8-01_start_v3.png` (0.2).”]
 
 ---
 
@@ -474,11 +484,14 @@ TRUE, keep: door (handle right, ≈ 0.9 m), blackboard at the right edge with bo
 - E2: the microscope is removed; its place x ≈ 1230–1350, y ≈ 400–615 shows the bench worktop and the wall behind it. On the bench stay exactly one desk lamp and one pile of sheets.
 - Everything else identical; then export.
 
-**(c) Method — local edit (two masks)**
+**(c) Method — local edit on the v3 native file (pass 4, FC GRAF-API-008 §6)**
 
-- M1: x ≈ 760–1505, y ≈ 590–941 (the whole cabinet run down to the bottom edge, with its shadows).
-- M2: x ≈ 1215–1365, y ≈ 390–630 (the microscope with its shadow on the worktop).
-- Protected: Vera, the lamp, the pile of sheets, the door, the blackboard.
+- Base: `E01_SC07_UJ8-12_start_v3_native.png` (frozen; do not resize it again). Not the package-01 file.
+- Change only the three areas of the FIX in FC GRAF-API-008 §6 (worktop x 872–1705, y 610–700 with the strip under the backsplash; backsplash/worktop junction x 1565–1610, y 668–680; wall x 1440–1560, y 485–510 and the seam at x ≈ 1442); each changed area in a mask; masks cumulative against package 01, with numeric parameters or a script and SHA-256 (FC GRAF-API-008 §6).
+- Protected: Vera, the lamp, the sheets, the door, the blackboard, the framing.
+- The FIX text of FC GRAF-API-008 §6 is binding for this pass. Prompt (d) describes the pass-2 edit of the package-01 file; where it differs, the FIX wins.
+
+[PORZADKI-sc7-sc8-05 r2: was „(c) Method — local edit (two masks)” with: „M1: x ≈ 760–1505, y ≈ 590–941 (the whole cabinet run down to the bottom edge, with its shadows). M2: x ≈ 1215–1365, y ≈ 390–630 (the microscope with its shadow on the worktop). Protected: Vera, the lamp, the pile of sheets, the door, the blackboard.” — base and areas changed per FC GRAF-API-008 §6 (input: v3_native + M09)]
 
 **(d) Positive prompt**
 
@@ -492,12 +505,12 @@ EDIT SCOPE: work on the attached image E01_SC07_UJ8-12_start.png from package 01
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, second person, bowing, open mouth, white cabinets, cream cabinets, painted cabinets, modern laboratory furniture, microscope, scientific instrument, beakers, flasks, laboratory glassware, extra lamp, second pile of papers, visible mask edge, patch seam, halo, overhead fluorescent light, modern computer, smartphone, make-up, jewellery
 ```
 
-**(f) Attach (raw URLs)** — source matrix of block 11: B1 result (not in the repository, so M09) + two Vera images. Added: the package-01 file (base).
+**(f) Attach (raw URLs)** — source matrix of block 11: B1 result (not in the repository, so M09) + two Vera images. Pass 4 base (FC GRAF-API-008 §6): `E01_SC07_UJ8-12_start_v3_native.png`; the package-01 file is no longer the base. [PORZADKI-sc7-sc8-05 r2: was „Added: the package-01 file (base).”]
 
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg (brown drawer cabinets, grey worktop)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_3_4_prawo.jpg
-- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-12_start.png (base)
+- https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_01/uj8_12_v3/E01_SC07_UJ8-12_start_v3_native.png (base of pass 4, FC GRAF-API-008) [PORZADKI-sc7-sc8-05 r2: was „https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-12_start.png (base)”]
 - the 12 STYL frames (drawing style, light and colour only; faces and ages come from the character images):
   - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t010.5s.png
   - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/grafika_brief/STYL/STYL_sc05_t040.0s.png
@@ -525,7 +538,9 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 
 ---
 
-### 3.5 UJ8-20 START — block 19, camera KA, wide kitchen — REJECTED (FC P01-b; v2 = pass 2 delivered, Evaluator GRAF-API-012 WAIT, Final Control pending) — pass 3 of 5 only if the v2 image is rejected
+### 3.5 UJ8-20 START — block 19, camera KA, wide kitchen — REJECTED (FC P01-b); v2 = pass 2: image without error, WAIT process (FC GRAF-API-012) — complete the v2 package, no new pass
+
+[PORZADKI-sc7-sc8-05 r2: was „3.5 UJ8-20 START — block 19, camera KA, wide kitchen — REJECTED (FC P01-b; v2 = pass 2 delivered, Evaluator GRAF-API-012 WAIT, Final Control pending) — pass 3 of 5 only if the v2 image is rejected”]
 
 [PORZADKI-sc7-sc8-05 r1: was „3.5 UJ8-20 START — block 19, camera KA, wide kitchen — REJECTED (FC P01-b) — pass 2 of 5”]
 
@@ -591,11 +606,13 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 - [ ] K-36 anchors: doorway edges, dresser corner, table edge at the same positions as in package 01 (UJ8-24 shares this grid).
 - [ ] Export 1920×1080 RGB.
 
-**(h) Output:** v2 is delivered (`E01_SC07_UJ8-20_start_v2.png`, RUN 2 of 5; never overwrite it, 0.2). Now no new image: complete the v2 package (Evaluator GRAF-API-012 a: WAIT, process). Only if Final Control GRAF-API-012 rejects the image: `E01_SC07_UJ8-20_start_v3.png` + `.md` (RUN: 3 of 5). [PORZADKI-sc7-sc8-05 r1: was „`E01_SC07_UJ8-20_start_v2.png` + `.md` (RUN: 2 of 5).”]
+**(h) Output:** no new image and no new pass. v2 is delivered (`E01_SC07_UJ8-20_start_v2.png`, RUN 2 of 5; never overwrite it, 0.2) and its image has no error (FC GRAF-API-012). Deliver only the missing package items for v2: the mask file, the prompt and negative prompt verbatim, the edit parameters. [PORZADKI-sc7-sc8-05 r1: was „`E01_SC07_UJ8-20_start_v2.png` + `.md` (RUN: 2 of 5).”] [PORZADKI-sc7-sc8-05 r2: was „v2 is delivered (`E01_SC07_UJ8-20_start_v2.png`, RUN 2 of 5; never overwrite it, 0.2). Now no new image: complete the v2 package (Evaluator GRAF-API-012 a: WAIT, process). Only if Final Control GRAF-API-012 rejects the image: `E01_SC07_UJ8-20_start_v3.png` + `.md` (RUN: 3 of 5).”]
 
 ---
 
-### 3.6 UJ8-23 START — block 22, camera KA closer — REJECTED (FC P01-b; the Evaluator had CLEAR, FC overrules; v2 = pass 2: Evaluator GRAF-API-012 BLOCK, Final Control pending) — pass 3 of 5
+### 3.6 UJ8-23 START — block 22, camera KA closer — REJECTED (FC P01-b; the Evaluator had CLEAR, FC overrules; v2 = pass 2: FC GRAF-API-012 BLOCK) — pass 3 of 5
+
+[PORZADKI-sc7-sc8-05 r2: was „3.6 UJ8-23 START — block 22, camera KA closer — REJECTED (FC P01-b; the Evaluator had CLEAR, FC overrules; v2 = pass 2: Evaluator GRAF-API-012 BLOCK, Final Control pending) — pass 3 of 5”]
 
 [PORZADKI-sc7-sc8-05 r1: was „3.6 UJ8-23 START — block 22, camera KA closer — REJECTED (FC P01-b; the Evaluator had CLEAR, FC overrules) — pass 2 of 5”]
 
@@ -663,7 +680,7 @@ text, letters, numbers, logo, watermark, caption, speech bubble, panel border, b
 - [ ] The chair under Marek complete (4 legs countable at ×2); 2 people; no text.
 - [ ] 1920×1080 RGB.
 
-**(h) Output:** `E01_SC07_UJ8-23_start_v3.png` + `.md` (RUN: 3 of 5), after Final Control GRAF-API-012; never overwrite `E01_SC07_UJ8-23_start_v2.png` (0.2). [PORZADKI-sc7-sc8-05 r1: was „`E01_SC07_UJ8-23_start_v2.png` + `.md` (RUN: 2 of 5).”]
+**(h) Output:** `E01_SC07_UJ8-23_start_v3.png` + `.md` (RUN: 3 of 5) (FC GRAF-API-012: v2 FAIL); never overwrite `E01_SC07_UJ8-23_start_v2.png` (0.2). [PORZADKI-sc7-sc8-05 r1: was „`E01_SC07_UJ8-23_start_v2.png` + `.md` (RUN: 2 of 5).”] [PORZADKI-sc7-sc8-05 r2: was „`E01_SC07_UJ8-23_start_v3.png` + `.md` (RUN: 3 of 5), after Final Control GRAF-API-012; never overwrite `E01_SC07_UJ8-23_start_v2.png` (0.2).”]
 
 ---
 
@@ -706,9 +723,9 @@ EDIT SCOPE: work on your new image E01_SC07_UJ8-23_start_v2.png; keep the camera
 text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, Marek, man, legs under the table, trouser remnant, ghost leg, semi-transparent leg, translucent furniture, blurred smear, smudge on the floor, chair missing its seat, chair with three legs, chair pushed in, chair floating, person in the doorway, open hallway door, child, visible mask edge, patch seam, halo
 ```
 
-**(f) Attach (raw URLs)** — source matrix of block 22 (END): the START result + `M10_mirrored.png` (rule 0.6; replaces B2) + Marek + Vera. The START result is your own `E01_SC07_UJ8-23_start_v2.png`; this frame inherits its status (WAIT until START v2 is accepted).
+**(f) Attach (raw URLs)** — source matrix of block 22 (END): the START result + `M10_mirrored.png` (rule 0.6; replaces B2) + Marek + Vera. The START result is the **accepted UJ8-23 START (when it exists)**; `E01_SC07_UJ8-23_start_v2.png` has FAIL (FC GRAF-API-012) and is never an input; this frame inherits the status of that START (WAIT until it is accepted). [PORZADKI-sc7-sc8-05 r2: was „The START result is your own `E01_SC07_UJ8-23_start_v2.png`; this frame inherits its status (WAIT until START v2 is accepted).”]
 
-- your `E01_SC07_UJ8-23_start_v2.png` (base; once committed: `media/grafika_wyniki/E01_sc7_sc8/paczka_02_do_weryfikacji/E01_SC07_UJ8-23_start_v2.png` with the prefix rule)
+- the accepted UJ8-23 START (base; its file name and path as accepted in STATUS_WERYFIKACJI; none yet) [PORZADKI-sc7-sc8-05 r2: was „your `E01_SC07_UJ8-23_start_v2.png` (base; once committed: `media/grafika_wyniki/E01_sc7_sc8/paczka_02_do_weryfikacji/E01_SC07_UJ8-23_start_v2.png` with the prefix rule)”]
 - **M10_mirrored.png** — your own left-right mirror of https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/miejsca/M10_KUCHNIA_VERA_MAREK_glowny.jpg made once by the rule in 0.6 (attach M10_mirrored.png, already mirrored — use as is; this replaces the brief's B2)
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/VERA_P2_35_glowny.jpg
 - https://raw.githubusercontent.com/maciejsieracki/Zero/claude/friendly-franklin-mn4e88/media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg (block matrix; used only to check that Marek is absent)

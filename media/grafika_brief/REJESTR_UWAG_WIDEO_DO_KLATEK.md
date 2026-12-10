@@ -46,7 +46,7 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Oczekiwany efekt i warunek zaliczenia:** ciepła beżowo-oliwkowa ściana jak w M09, światło tylko od lampki z lewej, półka w całości drewniana, bez szarych resztek i uchwytów. Tablica, schemat (stan A) i kredy bez zmian. Ponowna pełna ocena V-01…V-54.
 - **Sąsiednie ujęcie / dowód / referencja:** M09 główny; UJ8-02 (K1), UJ8-19 (ten sam kadr, stan B). Dowody w `docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_r1.md` §1.
 - **Priorytet:** blokuje montaż
-- **Stan, wykonawca, następny krok:** NOWA. Grafika (Operator/Obrona) poprawia tylko wskazane elementy, potem niezależna ocena r2.
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 4 z 5): v3 (przebieg 3 z 5) = FAIL (FC GRAF-API-012, ślad na lewej krawędzi ramy); pełna regeneracja według `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.1(c), plik `E01_SC07_UJ8-01_start_v4.png`. [PORZADKI-sc7-sc8-05 r2: było „NOWA. Grafika (Operator/Obrona) poprawia tylko wskazane elementy, potem niezależna ocena r2.”]
 - **Wynik Grafiki / oceny / testu Wideo:** ocena r1 = BLOCK (FAIL)
 
 - **AKTUALIZACJA (2026-12-09, paczka 01 = przebieg 2 z 5):** sprawdzona wersja `media/grafika_wyniki/E01_sc7_sc8/paczka_01_21_do_weryfikacji/E01_SC07_UJ8-01_start.png`, commit `2c4c8d9`, SHA-256 `c585a7244e1e773a4e27d808e2f597c17fbd585f0341321525a1aab2326a9e97`, 1920×1080. Ocena `docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_P01_a_r1.md` = BLOCK, Final Control `FC_KLATEK_sc7_sc8_P01_a.md` = **ODRZUCONA**. Z zarzutów (1)–(3): ściana ciepła ochra — usunięte (RGB 159/128/84 dół, 139/119/83 prawa krawędź); uchwyty — usunięte; **szare pasy — zostały**: E1 jasny pas pod obiema kredami (FC crop x 820–1100, y 930–990, pas y≈960–962; Evaluator x 867–948 i 978–1048, RGB ≈154–179/117–137/100–118 przy reszcie półki ≈205–235/133–151/83–92), E2 jasnoszary obrys lewej i górnej krawędzi ramy (linia y=81, obrys x≈1843–1847). V-03 C, B-234, B-235.
@@ -116,7 +116,7 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Oczekiwany efekt i warunek zaliczenia:** szafki brązowe, drewniane, z szufladami i jasnoszarym blatem jak w M09; bez mikroskopu, na blacie tylko lampka i jeden stos kartek; usta Very (mówi 1,51–4,02 s) ≥ ok. 40 px.
 - **Sąsiednie ujęcie / dowód / referencja:** M09.
 - **Priorytet:** blokuje montaż
-- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): edycja lokalna, plik `E01_SC07_UJ8-12_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.4.
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 4 z 5): v2 = BLOCK (FC GRAF-API-005), v3 (przebieg 3 z 5) = FAIL (FC GRAF-API-008); edycja lokalna na `E01_SC07_UJ8-12_start_v3_native.png` według FIX FC GRAF-API-008 §6, plik `E01_SC07_UJ8-12_start_v4.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.4. [PORZADKI-sc7-sc8-05 r2: było „W POPRAWIE (przebieg 2 z 5): edycja lokalna, plik `E01_SC07_UJ8-12_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.4.”]
 - **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
 
 ### WIDEO-E01-K-007 — UJ8-20 START — NOWA
@@ -128,7 +128,7 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Oczekiwany efekt i warunek zaliczenia:** zmienione tylko głowa i oczy Marka: wzrok na 3 kartkach w lewej dłoni; reszta bez zmian.
 - **Sąsiednie ujęcie / dowód / referencja:** M10 w lustrze (B2 brak w repo), UJ8-24 (ta sama siatka).
 - **Priorytet:** blokuje montaż
-- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): edycja lokalna głowy, plik `E01_SC07_UJ8-20_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.5.
+- **Stan, wykonawca, następny krok:** WAIT procesowy (przebieg 2 z 5, `E01_SC07_UJ8-20_start_v2.png`): obraz bez błędu (FC GRAF-API-012); uzupełnić paczkę v2 (plik maski, prompt i negatyw, parametry edycji), bez nowego obrazu i bez nowego przebiegu. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.5. [PORZADKI-sc7-sc8-05 r2: było „W POPRAWIE (przebieg 2 z 5): edycja lokalna głowy, plik `E01_SC07_UJ8-20_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.5.”]
 - **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
 
 ### WIDEO-E01-K-008 — UJ8-23 START — NOWA
@@ -140,7 +140,7 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Oczekiwany efekt i warunek zaliczenia:** nowa klatka (pełna regeneracja, bez skalowania starego PNG): kamera KA bliżej, kadr jak wycinek x140–1440, y110–841 obecnego pliku; usta Marka ≥ ok. 29 px po eksporcie (ECHO-226: dwójka z „usta małe” w karcie).
 - **Sąsiednie ujęcie / dowód / referencja:** UJ8-20 (kotwice KA), UJ8-24 (rekwizyty stołu), M10 w lustrze.
 - **Priorytet:** blokuje montaż
-- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 2 z 5): pełna regeneracja, plik `E01_SC07_UJ8-23_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.6.
+- **Stan, wykonawca, następny krok:** W POPRAWIE (przebieg 3 z 5): v2 (przebieg 2 z 5) = FAIL (FC GRAF-API-012); pełna regeneracja, plik `E01_SC07_UJ8-23_start_v3.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.6. [PORZADKI-sc7-sc8-05 r2: było „W POPRAWIE (przebieg 2 z 5): pełna regeneracja, plik `E01_SC07_UJ8-23_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §3.6.”]
 - **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
 
 ### WIDEO-E01-K-009 — UJ8-23 KONIEC — NOWA
@@ -176,7 +176,7 @@ Nie wpisuj poufnych adresów ani tokenów, nie dołączaj niezatwierdzonych klip
 - **Oczekiwany efekt i warunek zaliczenia:** [GRAF-sc7-D2-BRIEF r2: było „tylko twarz Agi:” (edycja lokalna) → jest „twarz Agi w nowej generacji:”] twarz Agi w nowej generacji: oczy szeroko, brwi w górę, lekki zadyszany wdech, usta zamknięte i widoczne (Aga mówi 1,51–5,15 s; próg K-17 ok. 40 px — karta nie przewiduje „małych ust”); twarz zgodna z zatwierdzonym obrazem wzorcowym.
 - **Sąsiednie ujęcie / dowód / referencja:** UJ8-26 i UJ8-22 (PRZYJĘTE, ciągłość KC), M10 w lustrze.
 - **Priorytet:** blokuje montaż
-- **Stan, wykonawca, następny krok:** GOTOWE DO GENERACJI — wzorce małej Agi A–D zatwierdzone (ECHO-246). Nowa generacja (nie edycja lokalna: zmienił się wygląd Agi), przebieg 2 z 5, plik `E01_SC07_UJ8-25_start_v2.png`. Instrukcja dla Grafiki: brief `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md`, blok 24 (INSTRUKCJA_DLA_CZATU, tabela A; dołącza wzorce A, C, D). Odrzuconej klatki z paczki 01 nie dołączać. [GRAF-sc7-D2-BRIEF r2: było „ON HOLD — czeka na zatwierdzony obraz wzorcowy małej Agi (ECHO-223: D2 rozstrzygnięte, wiek bez liczby w promptach); zwalnia orkiestrator. Potem edycja lokalna, przebieg 2 z 5, plik `E01_SC07_UJ8-25_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §4.1.” → jest jak wyżej; §4.1 nie istnieje]
+- **Stan, wykonawca, następny krok:** PRZYJĘTA: v2 (`E01_SC07_UJ8-25_start_v2.png`, przebieg 2 z 5) = CLEAR (FC GRAF-API-006), przyjęta przez orkiestratora (STATUS_WERYFIKACJI, sekcja A); nie generować. [PORZADKI-sc7-sc8-05 r2: było „GOTOWE DO GENERACJI — wzorce małej Agi A–D zatwierdzone (ECHO-246). Nowa generacja (nie edycja lokalna: zmienił się wygląd Agi), przebieg 2 z 5, plik `E01_SC07_UJ8-25_start_v2.png`. Instrukcja dla Grafiki: brief `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md`, blok 24 (INSTRUKCJA_DLA_CZATU, tabela A; dołącza wzorce A, C, D). Odrzuconej klatki z paczki 01 nie dołączać. [GRAF-sc7-D2-BRIEF r2: było „ON HOLD — czeka na zatwierdzony obraz wzorcowy małej Agi (ECHO-223: D2 rozstrzygnięte, wiek bez liczby w promptach); zwalnia orkiestrator. Potem edycja lokalna, przebieg 2 z 5, plik `E01_SC07_UJ8-25_start_v2.png`. Instrukcja dla Grafiki: `media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md` §4.1.” → jest jak wyżej; §4.1 nie istnieje]”]
 - **Wynik Grafiki / oceny / testu Wideo:** paczka 01 (przebieg 1 z 5): Final Control = ODRZUCONA.
 
 ### WIDEO-E01-K-012 — UJ8-29 START — BLOKADA
