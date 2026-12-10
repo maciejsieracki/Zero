@@ -1,6 +1,6 @@
 # EVAL WIDEO-sc7-sc8-PRZYG-01 r1 (Operator 56573df)
 
-**WERDYKT: FAIL (runda 2, wąski zakres: UJ8-10).** Wszystko liczyłem od zera własnym skryptem (`python3 -I`).
+**WERDYKT: FAIL (runda 2, wąski zakres: UJ8-10).**
 
 ## Kryteria
 1. TAK. Liczba ujęć według nagłówków sek. 4:
@@ -12,14 +12,14 @@
 4. TAK. Oba `--dry-run` uruchomione bez sieci (`unshare -n`) kończą się kodem 0.
 5. TAK. Macierz DIFF 0, skan 0.
 6. TAK. Klucz tylko jako `Bearer proxy-injected`.
-7. TAK. `urllib` jest importowany tylko w `generuj()`. Bez flagi i bez sieci skrypt kończy się kodem 0, a spec zostaje bajtowo bez zmian.
+7. TAK. `urllib` jest importowany tylko w `generuj()`. Bez flagi i bez sieci: kod 0.
 
 Pozostałe sprawdzenia:
 - Allowlista: 10 plików, największy ma 111 KB.
 - Raport: 398 słów, GOAL dosłowny.
 - Wiek dziecka podany liczbą: brak.
 - Koszt: 270 s × 0,0675 = 18,23 USD. Stawka z karty sek. 6, arytmetyka poprawna.
-- Prompty, losowanie z ziarnem 20261210: UJ8-28, -19, -11, -17, -27, -09 oraz UJ9-05, -07, -17, -15, -02, -06. Kamera, akcja i okna z pauzami są zgodne z kartą.
+- Prompty (losowo 6+6: UJ8-28, -19, -11, -17, -27, -09; UJ9-05, -07, -17, -15, -02, -06) zgodne z kartą.
 
 ## F1 (FAIL): UJ8-10 START oznaczona jako PRZYJĘTA
 - STATUS (w. 25 i 132) podaje „brak eksportu UJ8-10”. W `media/grafika_api` nie ma EVAL ani FC eksportu v2.
@@ -40,6 +40,5 @@ Pozostałe sprawdzenia:
 ## Uwagi
 - N1: przykład `--generuj UJ8-25` w README jest sprzeczny z kartą P2 w. 41: UJ8-25…27 nie generować bez decyzji właściciela. Lepiej podać UJ8-22.
 - N2: przy `--generuj` warto sprawdzać SHA przyjętej klatki z manifestem.
-- N3: napis „T−9” jest zgodny z kartą scena6 w. 35. Ustawienie 0,5–4,5 s w lewym dolnym rogu to domyślne `napis_czasu.sh`, tak jak w sc7. Położenie do potwierdzenia przez orkiestratora.
+- N3: napis „T−9” jest zgodny z kartą scena6 w. 35. Położenie i czas (domyślne `napis_czasu.sh`) potwierdza orkiestrator.
 - N4: `ratio: adaptive` ma precedens w scena3 i S6 (tryb klatek, klatki 1920×1080). Akceptuję.
-- N5: rozliczenie jest tokenowe (INSTRUKCJA w. 66), więc 0,0675 USD/s to przybliżenie.
