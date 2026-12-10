@@ -219,6 +219,19 @@ Stosuj razem z K-31/K-32 i dowodem natywnej klatki. Dla istniejącego miejsca ob
 | K-45 | Rozmywaj spójnie dwa istniejące tylne okna/parapety według głębi; miękka granica po stronie tła, oddzielona od włosów, karku i ramienia. Nie przestawiaj geometrii ani nie dodawaj niewidocznych elementów. | Zobacz pełną klatkę i crop ×2 przy głowie, parapecie i skraju szprosów: bez skoku ostrości w tej samej płaszczyźnie. Zgodne tło pozostaje miękkie, a twarz i sylwetka są ostre bez nowego halo. | B-236, V-64 | ☐ OK ☐ FAIL |
 | K-46 | Przed wywołaniem potwierdź obsługiwany tor pełnego zapisu/odczytu. Chroń zachowany wynik; nie powtarzaj bez nowej zdolności zapisu i braku istniejącego pliku. Zapisuj role/etapy i ponowną zgodę osobno; 5 ocenionych korekt w puli, suma nie zeruje się. | Dowód START to realne wywołanie, dowód pliku to pełny, dekodowalny PNG z SHA po odczycie, dowód rundy to nowy oceniony obraz. Eksport ma odrębny SHA/transformację; szkic D2/D6 i jego kontrola nigdy nie są kanonem, Final Control ani zgodą do Git. | B-237, V-65 | ☐ OK ☐ FAIL |
 
+#### Uzupełnienie 2026-12-10: błędy z weryfikacji paczki 02 (GRAF-API-002)
+
+Źródło: `media/grafika_api/2026-12-10_weryfikacja_P02/FC_P02.md` p. 7 (claude/grafika-api f566db1); decyzja orkiestratora 2026-12-10 (f1a8ded). Stosuj razem z K-07, K-17, K-31/K-32 i dowodem natywnej klatki (ECHO-215).
+
+| ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
+|---|---|---|---|---|
+| K-47 | Sprawdź, czy rysunek na tablicy jest w stanie wymaganym przez kartę dla tego ujęcia (od UJ8-03 stan B) i identyczny z przyjętą klatką tego stanu. | Wycinek tablicy ×3 obok wycinka wzorca stanu (przyjęta klatka stanu B, np. UJ8-05/06): policz prostokąty, sprawdź położenie białej strzałki i żółtego ✓ między dwoma środkowymi prostokątami, brak liter/pseudo-znaków. Każda różnica = FAIL; tablica nieczytelna = WAIT. W poleceniu: wzorzec stanu jako wejście. | B-239 (K-07) | ☐ OK ☐ FAIL |
+| K-48 | Sprawdź, czy każda postać jest w miejscu z karty (kotwica), z którego akcja z karty jest wykonalna, a rekwizyty są po właściwej stronie postaci. | Tabela „postać → kotwica → co za plecami / po lewej / po prawej (anatomicznie)” obok sąsiedniego ujęcia tego miejsca; pomiar x środka głowy vs środek kotwicy (para monitorów, krzesło): odchyłka > ½ szerokości monitora lub krzesła = FAIL; mebel między postacią a obiektem akcji (np. krzesła między postacią a tablicą) = FAIL; rekwizyt po innej stronie postaci niż w karcie = FAIL. Wskazówka K4 (decyzja orkiestratora 2026-12-10 (f1a8ded)): „ok. 0,5 m od siebie” = odstęp środków siedzisk, krzesła prawie obok siebie z wąską szczeliną; „barki prawie się stykają” = siedzące postacie, nie krzesła. | B-240 | ☐ OK ☐ FAIL |
+| K-49 | Sprawdź, czy eksport nie jest cyfrowym zbliżeniem małego wycinka, chyba że karta ujęcia wprost to przewiduje. | Rozmiar pliku natywnego vs eksport i rekord transformacji: współczynnik skali = szerokość eksportu / szerokość wycinka; skala > 1 bez zapisu w karcie = BLOCK (decyzja orkiestratora 2026-12-10 (f1a8ded)). Kontrola niezależna: średnia |eksport − (eksport zmniejszony ×1,5 i powiększony z powrotem)| w skali 0–255; < ok. 0,5 = przeskalowanie (natywne klatki P02: 0,74–2,05; przeskalowane: 0,29–0,39). | B-241 | ☐ OK ☐ FAIL |
+| K-50 | Sprawdź (Final Control / kontrola oceny), czy żaden CLEAR nie zawiera uwagi z numerem rejestru lub checklisty, która jest widoczna na obrazie. | W każdym raporcie z CLEAR wyszukaj „B-” i „K-” w uwagach; każde trafienie obejrzyj na wskazanym wycinku (położenie i powiększenie z raportu). Ślad potwierdzony przy CLEAR = FAIL oceny, werdykt klatki → BLOCK (ECHO-215 pkt 2); wielkość powiększenia potrzebnego do zobaczenia śladu nie obniża wagi. | B-242 | ☐ OK ☐ FAIL |
+| K-51 | Doprecyzowanie K-17 dla planów średnich (decyzja orkiestratora 2026-12-10 (f1a8ded)): sprawdź wysokość wycinka ust w klatkach z mową i stan ust w klatkach bez mowy. | Zmierz wysokość obszaru ust w px w eksporcie 1920×1080 (od górnej krawędzi wargi górnej do dolnej krawędzi wargi dolnej, wycinek ×3). Klatka z mową (okno mowy z karty) i usta < ok. 40 px = BLOCK (B-112). Klatka bez mowy i usta < ok. 40 px: sprawdź tylko, czy usta są zamknięte i nieruchome (na START/END i w sąsiednich klatkach bez zmiany kształtu). | B-112 (dopis 2026-12-10) | ☐ OK ☐ FAIL |
+| K-52 | Sprawdź, czy paczka od wykonawcy zawiera komplet dowodu (decyzja orkiestratora 2026-12-10 (f1a8ded)): plik natywny prosto z generatora (przed eksportem), maski i łaty retuszu (jeśli były), prompt i negatyw dosłownie, parametry, SHA-256 każdego pliku. | Lista plików paczki odhaczona pozycja po pozycji; `sha256sum -c` dla każdego pliku; rozmiar pliku natywnego ≠ eksport → rekord transformacji (K-49). Brak któregokolwiek elementu = BLOCK dowodu (klatka niezweryfikowalna), niezależnie od oceny obrazu. | B-241, B-242 (ECHO-215) | ☐ OK ☐ FAIL |
+
 ### 5b. Wideo z klatek
 
 | ID | Sprawdź | Jak sprawdzić (próg, narzędzie) | Rejestr | OK/FAIL |
@@ -543,6 +556,11 @@ Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (trzecia kolumna = 
 | B-236 | ZERO sc. 7–8: OBRAZ-kamera: nieciągła głębia ostrości | K-45 |
 | B-237 | ZERO sc. 7–8: PROCES: zapis, liczenie prób i status | K-46 |
 | B-238 | PROCES: generowanie przed bramką gotowości | sekcja 0: BG-01…BG-07 |
+| B-239 | P02 (2026-12-10): OBRAZ-ciągłość: stan rysunku na tablicy | K-47, K-07 |
+| B-240 | P02 (2026-12-10): OBRAZ-inscenizacja: postać poza przypisanym miejscem | K-48 |
+| B-241 | P02 (2026-12-10): OBRAZ-eksport: cyfrowe zbliżenie z małego wycinka | K-49, K-52 |
+| B-242 | P02 (2026-12-10): PROCES-ocena: CLEAR mimo uwag przypisanych do rejestru | K-50, K-52 |
+| B-112 (dopis 2026-12-10) | USTA-synchronizacja: próg ust w planach średnich | K-51 |
 
 ## Dla nowego agenta — 10 najczęstszych błędów E01
 
