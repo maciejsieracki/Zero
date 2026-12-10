@@ -1,0 +1,3 @@
+# UJ9-17 START R3 — wykonanie operatora
+
+Właściciel wykonania: AutoBot /root/uj916. Przejęcie dd3ef624. Baza: zatwierdzony UJ9-15 v2 native; pośredni obraz i maska z 9cc295d, oryginalny dawca i skrypt kompozycji w paczce. Dyspozycja: GRAF-API-012 FC §6, linie dolnych powiek. R3 to deterministyczna poprawka RGB w Python/Pillow/NumPy. Generator, prompt i negatyw dla R3: nie użyto. Historycznego promptu dawcy v2 nie odnaleziono. Dokładne polecenie: python operator_r3.py. Skrypt zawiera wszystkie współrzędne, jasności i parametry. production.json podaje pomiary oraz skalę pełnokadrowego eksportu Lanczos 1920×1080. Niezależna ocena oczekuje.
