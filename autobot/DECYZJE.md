@@ -1801,3 +1801,7 @@ Decyzje techniczne (ECHO-245):
   ODCZYT ORKIESTRATORA: Q98=A dotyczy jej własnego ujęcia (S4), a Q102=A — akcji w UJ9-04; nie traktuję tego jako sprzeczności (w UJ9-04 słuchawka pojawia się tylko w geście oddania). Do sprostowania jednym zdaniem, jeśli intencja była inna.
 - **ECHO-267: Q99 (DYZURNA_30) = A.** Wzorzec z jednego z 7 istniejących wariantów; numer wariantu jeszcze niepodany — pytanie uzupełniające w rozmowie. Do tego czasu klatki z dyżurną stoją.
 - **ECHO-268: Q100 (S5) = A.** Tylna ściana PSE wg przyjętego widok_S, bez nowej generacji.
+
+## ECHO-269 — priorytet: scena 7 (2026-12-10, właściciel)
+- **Właściciel (dosłownie):** „Skupmy się najpierw na skompletowaniu wszystkich ze siódmej sceny.” Także: „Sprawdź też te pięć zdjęć, które zaakceptował grafik.”
+- **Skutek:** sloty idą najpierw na klatki UJ8-* (35). Pilot SEEDREAM-G-REF-PODPIECIE zawężam do UJ8-02 i UJ8-16; UJ9-16 (sc. 8) odkładam. Nowe tematy: ODBIOR-GRAFIK-5, PLAN-sc7-KOMPLET.
