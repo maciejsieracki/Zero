@@ -137,4 +137,4 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 | Porządki po sc7–8 (4 pozycje + 1b + URL paczki) | zrobione w PORZADKI-sc7-sc8-01 | FC 09ad2b3 |
 | Pozostałe: P2 w. 192 kadr szerszy niż baza; reguła dziedziczenia PRZYJĘTY w macierzy; sc10 decyzje; sc9 drobiazgi | w kolejce | — |
 | PORZADKI-sc7-sc8-01 | zamknięty (rundy 2) | FC PRZYJĘTA 09ad2b3; Eval r1 PASS-WITH-NOTES 0a72264, r2 PASS ab829f3; najsłabszy element: KARTY_UJEC_P2 w. 192 (KA „kamera ok. 1,5 m dalej” niż baza) i nagłówek zastąpionego B2 w briefie |
-| GRAF-API-001-mala-Aga-A | w toku (sesja graficzna), runda 1 | — |
+| GRAF-API-001-mala-Aga-A | ZABLOKOWANY: brak środków na koncie OpenAI (HTTP 429 insufficient_quota), czeka na doładowanie przez właściciela; licznik 0/1 + 0/5 | raport f145f12 (claude/grafika-api) |
