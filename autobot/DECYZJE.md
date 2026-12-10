@@ -1551,3 +1551,7 @@ N4 zostaje bez zmian.
 - **PORZADKI-sc7-sc8-05:** FC d6d538c PRZYJĘTA po 7 rundach (EVAL r6 1c5c5fc, r7 cba1b8b). Paczka 01 jest na gałęzi projektu, więc zmiana jest włączona. READY_FOR_DEPLOY. Zwalniam UJ8-12 (przebieg 4/5) w kanale grafiki, z obszarami wg FC_FIX_UJ8-12_korekta.md (664c160). Uwagi FC idą do PORZADKI-sc7-sc8-06.
 - **WIDEO-SHA-KLATEK:** FC a12c146 PRZYJĘTA w 1 rundzie. Bramka jest włączona. READY_FOR_DEPLOY. Warunki FC przed płatnym generowaniem: pełne SHA odbioru UJ8-25 przed zdjęciem blokady UJ8-25…27; ręczny odsłuch końcówek nagrań przed pierwszym `--generuj` UJ8-22; do czasu BRAMKA-STATUS-FORMAT odbiór cofa się przez usunięcie wpisu z `ODBIORY`. Płatnego generowania nadal nie ma bez zgody właściciela z kwotą.
 - **KARTY-sc9-A03:** FC 2870ad9 PRZYJĘTA w 1 rundzie. READY_FOR_DEPLOY. DOKI-sc9-ECHO230 musi być zamknięte przed klatkami sc9.
+
+### Zamknięcie DOKI-sc9-ECHO230 (2026-12-10)
+- FC 3eaccdd: PRZYJĘTA w 1 rundzie. Analiza gotowości sc9 i lista decyzji sc9–12 pokazują D-S9-1 (Q45) jako rozstrzygnięte przez ECHO-230. Warunek: akceptacja wyglądu zdjęcia w telefonie (FA) przez właściciela przed wideo. Zmiany są na gałęzi projektu. READY_FOR_DEPLOY.
+- Karta sc9 A0.3 pkt 8 jest teraz zgodna z analizą sek. 6. Uwagi kosmetyczne przechodzą do DOKI-sc9-12-KOSMETYKA.
