@@ -1231,3 +1231,11 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - (2) w K4 drzwi są po LEWEJ stronie kadru; UJ8-14 przechodzi w punkcie G-08;
   - (3) UJ8-11 (drzwi po prawej, za Markiem) trafia do poprawki w sesji graficznej;
   - (4) WAIT procesowy UJ8-14 (brak pliku natywnego i masek) zostaje.
+
+### NOTA ORKIESTRATORA (2026-12-10) — próg skali eksportu (B-241/K-49), wariant A, decyzja techniczna
+- Pytanie zadała sesja graficzna w GRAF-API-003 r3.
+- Próg: skala eksportu z cyfrowego zbliżenia lub wycinka powyżej ×1,5 daje BLOCK, jeśli karta nie przewiduje takiego kadru.
+- Skala od ×1 do ×1,5 jest dozwolona, gdy w paczce są zapisana skala i plik natywny.
+- Sposób liczenia skali: bok eksportu podzielony przez bok użytego wycinka natywnego.
+- Dlaczego nie wariant B: natywne wyjście generatora, np. 1536×1024, potrzebuje około ×1,25, żeby dojść do 1920×1080. Przy wariancie B każdy zwykły eksport dostawałby BLOCK.
+- Pomiary FC: UJ9-15 ×1,667 i UJ8-21 ×2. Obie klatki dostają BLOCK.
