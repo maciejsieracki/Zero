@@ -1494,3 +1494,11 @@ N4 zostaje bez zmian.
   - Na ACCEPTED zmienia się to dopiero po odbiorze w STATUS, w osobnym temacie.
 - **Zmiana podejścia, żeby zatrzymać powtórki tej klasy błędów:** przed raportem Operator sprawdza każde wyjście w §0, §1, §2, Dispatch i (h) na bieżącym `origin` (wszystkie gałęzie) bezpośrednio przed commitem. Wynik sprawdzenia trafia do raportu.
 - **UJ8-12:** zostaje wstrzymana. FC zauważył, że prostokąt blatu z FIX FC 008 nie obejmuje przedniej części blatu (natywnie y≈610–655). Zgłaszam to sesji weryfikacyjnej do potwierdzenia albo poprawy FIX.
+
+### NOTA ORKIESTRATORA (2026-12-10): WIDEO-sc7-sc8-PRZYG-01, zakres rundy 2 po EVAL 39cd175/16fe19f (FAIL)
+- **Licznik rund:** 2.
+- **Zakres:**
+  1. UJ8-10 START: usunąć z listy `PRZYJETE` i przebudować spec. Eksport v2 nie ma odbioru w STATUS, a SHA pliku nie zgadza się z manifestem dostawcy. README sc7, raport i tabela: zmienić wiersz UJ8-10 i liczbę przyjętych klatek.
+  2. README sc7: przykład `--generuj UJ8-25` zastąpić ujęciem bez blokady. Karta P2, w. 41: UJ8-25…27 tylko po decyzji właściciela.
+- **Decyzja techniczna orkiestratora:** napis „T−9” zostaje w lewym dolnym rogu, 0,5–4,5 s. To domyślne ustawienia `napis_czasu.sh`, użyte też w poprzednich scenach.
+- **Kolejka:** sprawdzanie SHA klatki z manifestem przy `--generuj`, jako osobny temat WIDEO-SHA-KLATEK.
