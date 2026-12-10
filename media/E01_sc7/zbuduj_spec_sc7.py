@@ -1,0 +1,497 @@
+#!/usr/bin/env python3
+"""Buduje media/E01_sc7/spec_sc7_flash480.json: SCENA 7 w filmie (dawny blok P2, ujecia UJ8-xx, laboratorium UW i kuchnia).
+
+Zrodla (zlecenie WIDEO-sc7-sc8-PRZYG-01, ECHO-251):
+  karty   docs/produkcja/wideo/KARTY_UJEC_P2.md  (A0.1, A0.4 = dlugosci i okna ust, sek. 4 = ruch, sek. 6 = koszt)
+  os      media/audio_scen/E01/E01_SCENA07_os_v6.json  (mix v6, 147,792 s)
+  klatki  media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md + FC w media/grafika_api/ i przy eksporcie UJ8-10
+UWAGA numeracja: sc7 = dawny blok P2 (UJ8). KARTY_UJEC_scena7.md to INNA scena (11 w filmie) - nie uzywac.
+
+Parametry jak sceny 0-6: Seedance 2.5 Flash, 480p, kadr 16:9 (ratio 'adaptive' w trybie klatek = proporcje klatki
+1920x1080), 24 kl./s, generate_audio=false (test ECHO-218 tylko przelacznikiem --audio-echo218, wymaga zgody wlasciciela).
+
+Uzycie (z katalogu repozytorium):
+  python3 -I media/E01_sc7/zbuduj_spec_sc7.py            # buduje spec + kontrole; ZADNYCH zadan sieciowych
+  python3 -I media/E01_sc7/zbuduj_spec_sc7.py --generuj UJ8-25 --limit-usd 0.50
+        # PLATNE: tylko z jawna flaga --generuj, tylko klipy z klatkami PRZYJETA, tylko w limicie kwoty
+Klucz API nigdy w pliku: naglowek 'Authorization: Bearer proxy-injected' (proxy podstawia klucz)."""
+import json, os, re, sys
+
+H = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.abspath(os.path.join(H, '..', '..'))
+KARTA = 'docs/produkcja/wideo/KARTY_UJEC_P2.md'
+OS = 'media/audio_scen/E01/E01_SCENA07_os_v6.json'
+STATUS = 'media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md'
+OUT = 'spec_sc7_flash480.json'
+MODEL = 'dreamina-seedance-2-5-flash-261115'
+USD_S = 0.0675   # Seedance 2.5 Flash 480p, KARTY_UJEC_P2.md sek. 6; INSTRUKCJA_unikanie_bledow_generowania_wideo.md w. 65
+FPS = 24
+BASE = 'https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks'
+G = '../grafika_wyniki/E01_sc7_sc8/'
+
+# ---------------------------------------------------------------- klatki (status wylacznie z STATUS i FC) ----------
+# PRZYJETA: (plik wzgledem media/E01_sc7, zrodlo statusu). Kazda inna klatka = OCZEKUJE z placeholderem nazwy.
+PRZYJETE = {
+ ('UJ8-10', 'start'): (G + 'eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png',
+                       'STATUS sek. A (obraz UJ8-10 przyjety, brak eksportu) + eksport v2: Evaluator PASS, FC PASS '
+                       '(eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.md, commit 16bddfd)'),
+ ('UJ8-22', 'start'): (G + 'eksporty_hd_paczka_01/E01_SC07_UJ8-22_start_1920x1080.png',
+                       'STATUS sek. A (eksport HD ab355d7) + FC 2026-12-10_weryfikacja_zalegle_1434: CLEAR'),
+ ('UJ8-25', 'start'): (G + 'poprawki_paczka_01/E01_SC07_UJ8-25_start_v2.png',
+                       'STATUS sek. A (UJ8-25 START v2) + FC 2026-12-10_weryfikacja_D2_eksporty'),
+ ('UJ8-26', 'start'): (G + 'eksporty_hd_paczka_01/E01_SC07_UJ8-26_start_1920x1080.png',
+                       'STATUS sek. A (eksport HD ab355d7) + FC 2026-12-10_weryfikacja_zalegle_1434: CLEAR'),
+ ('UJ8-30', 'start'): (G + 'eksporty_hd_paczka_01/E01_SC07_UJ8-30_start_1920x1080.png',
+                       'STATUS sek. A (eksport HD ab355d7) + FC 2026-12-10_weryfikacja_zalegle_1434: CLEAR'),
+}
+
+
+def klatka(uid, rola):
+    k = PRZYJETE.get((uid, rola))
+    if k:
+        return {'status': 'PRZYJĘTA', 'plik': k[0], 'zrodlo_statusu': k[1]}
+    return {'status': 'OCZEKUJE', 'plik': None,
+            'placeholder': f"E01_SC07_{uid.replace('/', '-')}_{rola}_<wersja po przyjęciu>.png",
+            'zrodlo_statusu': 'STATUS_WERYFIKACJI_2026-12-10.md: brak w sek. A (nieprzyjęta); uzupełnić po FC'}
+
+
+# ---------------------------------------------------------------- stale fragmenty promptu (z kart sek. 1-2, A0.1) ---
+STYLE = ('Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, '
+         'about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. ')
+LAB = ('University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract '
+       'boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers), two large windows '
+       'with the night city lights, a long lab bench with drawers along the far wall with a lamp and loose sheets of paper, '
+       'a small wooden table with a lamp in front of the windows. The only wooden door (handle on its right, hinges on its '
+       'left) stays CLOSED. ')
+KITCHEN = ('Home kitchen in daylight, warm domestic light, exactly the layout of the kitchen image: an electric stove with a '
+           'pot (lid lying on the counter) in the left foreground, the fridge at the back left, an EMPTY wooden high chair with '
+           'a green seat by the back wall, a doorless opening to a small hallway (the door at the far end of the hallway stays '
+           'CLOSED), a dresser right of the opening, a window with a curtain and a sink on the right wall, a rug in the middle '
+           'of the floor, a round table with three chairs on the right. ')
+FIRST = ('The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props '
+         'for the whole clip; continue from it naturally. ')
+LAST = 'The last frame is also given as an image: the clip ends exactly on that frame. '
+STATIC = 'STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. '
+VERA = ('Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the '
+        'back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly '
+        'pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. ')
+MAREK = ('Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a '
+         'grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. ')
+AGA = ('Aga, a young child, exactly as in the first frame: childlike proportions (big head, about four heads tall), dark '
+       'brown straight chin-length bob with a slight side parting, nothing in her hair (no bows, no clips), big dark brown '
+       'eyes, a plain dusty-pink sweater, loose slate-blue trousers, white sneakers, no text on clothes. ')
+AXIS_LAB = ('Screen direction: Vera is on the frame-LEFT side and looks frame-right; Marek is on the frame-RIGHT side and '
+            'looks frame-left. ')
+AXIS_KIT = ('Screen direction: Vera at the stove on the frame-LEFT side; Marek at the table and the opening on the frame-RIGHT '
+            'side. ')
+SOLID = ('PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or '
+         'another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing. ')
+CLOSED = 'MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. '
+EMO = 'No tears, no trembling lips, no melodramatic gestures. '
+END = ('No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers '
+       'anywhere (chalkboard, papers, printout), no logos.')
+
+
+def n_people(n):
+    w = {1: 'ONE person', 2: 'TWO people', 3: 'THREE people'}[n]
+    return (f'EXACTLY {w} in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the '
+            f'foreground. ')
+
+
+def lip(who):
+    return (f'LIP-SYNC RULE: {who} moves the lips ONLY inside the speaking window(s) given above; before and after it and in '
+            f'the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. '
+            f'Polish dialogue (the voice is added in editing). ')
+
+
+# ---------------------------------------------------------------- klipy (A0.4 + sek. 4 karty) ------------------------
+# gen = "Generować [s]" (A0.4 / sek. 6); mont = "Montaż in–out [s klipu]" (A0.4); okna = A0.4 "Okno ust — jest (sygnał)";
+# koniec = TRYB KLATEK (pierwsza + ostatnia klatka) wg naglowka karty; tekst kwestii tylko do przelacznika ECHO-218.
+C = []
+
+
+def clip(uid, gen, mont, body, okna=(), koniec=False, kwestie=()):
+    C.append(dict(id=uid, gen=gen, mont=mont, body=body, okna=list(okna), koniec=koniec, kwestie=list(kwestie)))
+
+
+clip('UJ8-01', 4, (0.0, 4.0), 'Close insert of the chalkboard, straight on, tight framing on the board. ' + STATIC +
+     LAB + 'NO people, no hands, no shadows of people. 0-4.0 s the schematic is completely still: white and yellow chalk '
+     'lines side by side (state A of the board), warm lamp light from the left. Nothing moves. ' + CLOSED)
+clip('UJ8-02', 4, (0.0, 4.0), 'Wide shot from the corner by the windows at the right end of the chalkboard, camera at eye '
+     'height, looking diagonally into the room. ' + STATIC + LAB + VERA + MAREK + AXIS_LAB + n_people(2) +
+     'Vera frame-LEFT and nearer (about 3 m from the camera), Marek frame-RIGHT and farther; both about 0.5 m in front of '
+     'the board facing it (three-quarter to the camera); two empty chairs stand behind them. Marek holds WHITE chalk in his '
+     'RIGHT hand, Vera holds YELLOW chalk in her lowered RIGHT hand. Second by second: 0-1.5 s Marek draws a short arrow '
+     'between two boxes with his right hand; 1.5-3.0 s Vera raises her right hand and adds a small yellow correction mark '
+     'next to his arrow while Marek watches; 3.0-4.0 s Marek nods once, both look at the board, hands lowered. Nobody sits '
+     'down. ' + CLOSED + SOLID)
+clip('UJ8-03', 14, (0.0, 12.125), 'Medium shot of Vera from the waist up, three-quarter view, looking frame-RIGHT at the '
+     'board and at Marek (off screen right); the board at the right edge of the frame. ' + STATIC + LAB + VERA +
+     n_people(1) + 'Yellow chalk in her RIGHT hand. Second by second: 0-1.3 s she looks at the schematic, raises her right '
+     'hand and points the tip of the chalk at one box (she does not write); the gesture ends before she speaks. Speaking '
+     'window 1.50-10.93 s: she speaks calmly and precisely, her gaze moves from the schematic to Marek (off screen right) '
+     'and back; around the middle she moves the chalk to a second box without writing; a short breath mid-sentence. '
+     '11.0-14.0 s she lowers her hand, looks right at Marek and waits, lips closed. ' + lip('Vera') + SOLID,
+     okna=[('VERA', 1.50, 10.93, [])], kwestie=['E01-P2-001'])
+clip('UJ8-04', 10, (0.0, 8.792), 'Close-up of Marek from the chest up, three-quarter view, looking frame-LEFT and up at '
+     'the board; Vera off screen left; background: the windows at night, out of focus. ' + STATIC + LAB + MAREK +
+     n_people(1) + 'White chalk in his lowered right hand below the frame. Second by second: 0-1.9 s silent, his eyes move '
+     'over the schematic, brows slightly drawn together. Speaking window 2.00-8.43 s (pause with closed lips 2.90-3.35 s): '
+     'he admits she is right without irony, brows lift on the first words, the corner of his mouth softens, he reads the '
+     'identifier calmly. 8.6-10.0 s a quiet breath out, eyes still on the board, lips closed. ' + lip('Marek') + SOLID,
+     okna=[('MAREK', 2.00, 8.43, [(2.90, 3.35)])], kwestie=['E01-P2-002'])
+clip('UJ8-05/06', 7, (1.0, 7.0), 'Close two-shot from a lower position (camera at chest height) from the window corner: '
+     'Vera frame-LEFT and nearer, Marek frame-RIGHT and farther, shoulder to shoulder in front of the board, facing it '
+     '(three-quarter to the camera). ' + STATIC + LAB + VERA + MAREK + AXIS_LAB + n_people(2) +
+     'Both hold chalk in their RIGHT hands (Vera yellow, Marek white) and look at the schematic. Second by second: 0-1.3 s '
+     'they look at the schematic, Vera takes a short breath. Speaking window of VERA 1.50-3.21 s: she speaks fast and '
+     'lively and breaks off mid-word; Marek keeps his lips closed. Speaking window of MAREK 3.30-5.25 s (pause with closed '
+     'lips 4.59-4.92 s): he continues at once, eyes on the board, and points the chalk at the schematic without writing; '
+     'Vera keeps her lips closed and nods. 5.5-7.0 s both look at the board, not at each other, lips closed. They do not '
+     'turn to each other. ' + lip('each speaker') + SOLID,
+     okna=[('VERA', 1.50, 3.21, []), ('MAREK', 3.30, 5.25, [(4.59, 4.92)])], kwestie=['E01-P2-003', 'E01-P2-004'])
+clip('UJ8-07', 5, (0.0, 5.0), 'Wide shot from the corner by the bench at the left end of the chalkboard (mirror of the '
+     'window-corner wide shot): Marek frame-RIGHT and nearer, Vera frame-LEFT and farther; the board at the left edge; '
+     'both chairs and the floor visible. ' + STATIC + LAST + LAB + VERA + MAREK + AXIS_LAB + n_people(2) +
+     'Two wooden chairs stand about 1.5 m in front of the board, seats facing the board. Second by second: 0.2-0.8 s both '
+     'put their chalk down on the board ledge with the right hand; 0.8-1.8 s Vera steps back to her chair, touches the '
+     'backrest with her left hand and sits down; 1.5-3.0 s Marek steps back to his chair and sits next to her, shoulders '
+     'almost touching; the chairs stay where they are, nobody moves them; 3.0-5.0 s they sit relaxed facing the board, '
+     'neutral faces. Nobody sits beside or through a chair, nobody sits with the back to the board. ' + CLOSED + SOLID,
+     koniec=True)
+clip('UJ8-08', 5, (0.0, 3.75), 'Medium shot of Marek seated, three-quarter view, from the bench corner, looking frame-LEFT '
+     'and up at the schematic (NOT at Vera); Vera farther from the camera at the left edge, out of focus, looking at him - '
+     'or out of frame in a tighter framing. ' + STATIC + LAB + MAREK + VERA + AXIS_LAB +
+     'Nobody close to the camera, Vera never in the foreground. Second by second: 0-1.3 s he looks at the schematic. '
+     'Speaking window 1.49-3.37 s: he speaks thoughtfully, brows slightly raised on the last word. 3.5-5.0 s he keeps '
+     'looking at the board, lips closed. He does not turn to her. ' + lip('Marek') + SOLID,
+     okna=[('MAREK', 1.49, 3.37, [])], kwestie=['E01-P2-005'])
+clip('UJ8-09', 5, (0.9167, 2.0833), 'Close-up of Vera seated, from the chest up, three-quarter view from the window '
+     'corner, looking frame-RIGHT at Marek (off screen). ' + STATIC + LAB + VERA + n_people(1) +
+     'Second by second: 0-1.1 s she moves her eyes from the board to Marek (to the right). Speaking window 1.28-1.83 s: one '
+     'short word, calm; the mouth moves only about 0.6 s. 2.1-5.0 s she waits, lips closed, a briefly held breath. ' +
+     lip('Vera') + SOLID, okna=[('VERA', 1.28, 1.83, [])], kwestie=['E01-P2-006'])
+clip('UJ8-10', 11, (1.0833, 8.0), 'Close-up of Marek from the chest up from the bench corner, tighter and lower than the '
+     'previous shot of him, looking frame-LEFT and up at the board, not at Vera; Vera off screen. ' + STATIC + LAB + MAREK +
+     n_people(1) + 'Second by second: 0-1.3 s he looks at the board. Speaking window 1.50-6.74 s: he speaks quietly and '
+     'sincerely, a short pause after the first clause, a hint of warmth in the corner of his mouth near the end. '
+     '6.8-11.0 s he breathes out, falls silent, keeps looking at the board, lips closed. ' + lip('Marek') + SOLID,
+     okna=[('MAREK', 1.50, 6.74, [])], kwestie=['E01-P2-007'])
+clip('UJ8-11', 4, (0.0, 4.0), 'Close two-shot of the two seated people, straight on, camera at the board looking at the '
+     'opposite wall: Vera frame-LEFT, Marek frame-RIGHT; background: the far wall with the CLOSED door. ' + STATIC + LAB +
+     VERA + MAREK + n_people(2) + 'Second by second: 0-4.0 s Vera looks right at Marek, soft eyes, lips closed; Marek looks '
+     'at the board (just above the lens), neutral face; nothing moves. The door in the background does not open. ' +
+     CLOSED + SOLID)
+clip('UJ8-12', 6, (0.0, 4.3333), 'Close-up of Vera from the window corner, closer than the previous close-up of her, '
+     'looking frame-RIGHT at Marek (off screen). ' + STATIC + LAB + VERA + n_people(1) +
+     'Second by second: 0-1.3 s she breathes in and looks at him. Speaking window 1.51-4.02 s: she speaks quietly and '
+     'seriously, a micro-pause in the middle. 4.1-6.0 s she holds his gaze, lips closed. ' + lip('Vera') + EMO + SOLID,
+     okna=[('VERA', 1.51, 4.02, [])], kwestie=['E01-P2-008'])
+clip('UJ8-13', 6, (1.0833, 6.0), 'Close-up of Marek from the bench corner, looking at the board; Vera off screen left. ' +
+     STATIC + LAB + MAREK + n_people(1) + 'Second by second: 0-1.3 s he looks at the board. Speaking window 1.50-2.39 s: '
+     'he speaks quietly and warmly. 2.4-3.8 s silence, lips closed. 3.8-5.2 s he slowly turns his face frame-LEFT, towards '
+     'Vera (the turn comes AFTER the line). 5.2-6.0 s he looks at her, lips closed. ' + lip('Marek') + SOLID,
+     okna=[('MAREK', 1.50, 2.39, [])], kwestie=['E01-P2-009'])
+clip('UJ8-14', 4, (0.0, 4.0), 'Close two-shot, tighter than the earlier straight-on two-shot, camera at the board: faces '
+     'close, Vera frame-LEFT looking right, Marek frame-RIGHT looking left. ' + STATIC + LAB + VERA + MAREK + n_people(2) +
+     '0-4.0 s they look into each other\'s eyes, barely visible breathing, no smile, no touch, no movement towards each '
+     'other, no kiss. ' + CLOSED + EMO + SOLID)
+clip('UJ8-15', 5, (0.0, 5.0), 'Medium shot, wider than the previous two-shot, camera at the board looking at the opposite '
+     'wall: both chairs visible, the end of the lab bench with loose sheets at the right edge of the frame. ' + STATIC +
+     LAST + LAB + VERA + MAREK + n_people(2) + 'Second by second: 0-0.6 s Marek looks away from Vera, down; 0.6-1.8 s he '
+     'stands up (hands on his knees), his chair stays in place; 1.8-3.5 s two calm steps frame-RIGHT over the free floor, '
+     'past his chair, to the bench; 3.5-5.0 s he stands sideways to the camera at the bench and starts gathering the '
+     'sheets with both hands (paper rustle about 3.46-4.22 s), then his hands rest still on the sheets. Vera stays seated '
+     'and looks down. The door in the background stays closed. ' + CLOSED + SOLID, koniec=True)
+clip('UJ8-16', 7, (0.0, 7.0), 'Medium shot of Marek at the bench from the bench corner: he faces the bench (face '
+     'three-quarter from front-right, eyes down on the sheets); Vera farther away at the left edge, seated, out of focus, '
+     'looking at him. ' + STATIC + LAB + MAREK + VERA + n_people(2) + 'Second by second: 0-1.1 s he squares the sheets into '
+     'a stack with both hands. Speaking window 1.30-4.53 s (pause with closed lips 2.30-2.63 s): he speaks matter-of-factly '
+     'without looking at Vera, his hands only lightly straighten the stack, no walking. 4.7-7.0 s he taps the stack on the '
+     'bench and takes it in both hands. Vera keeps her lips closed. ' + lip('Marek') + SOLID,
+     okna=[('MAREK', 1.30, 4.53, [(2.30, 2.63)])], kwestie=['E01-P2-010'])
+clip('UJ8-17', 7, (1.0833, 7.0), 'Medium shot of Vera (not a close-up) seated on her chair, from the window corner; in the '
+     'background right Marek at the bench (small, out of focus, his back to us); in the background centre the wall with '
+     'the CLOSED door. ' + STATIC + LAST + LAB + VERA + MAREK + n_people(2) + 'Second by second: 0-1.3 s she looks right '
+     'at Marek. Speaking window 1.51-3.75 s: she speaks calmly, the last word quieter; 3.3-3.5 s she briefly looks down '
+     'while still speaking; 3.5-4.9 s she stands up (the chair stays in place), finishing the line (lips move until 3.75 s), '
+     'and steps sideways away from the chair; 4.9-7.0 s she walks calmly (does not run) into the depth with her back to the '
+     'camera, straight towards the door over the free floor between the chairs and the small table by the window; she does '
+     'NOT reach the door. The door does not open in this clip. ' + lip('Vera') + SOLID,
+     okna=[('VERA', 1.51, 3.75, [])], koniec=True, kwestie=['E01-P2-011'])
+clip('UJ8-18', 5, (0.0, 5.0), 'Medium shot from the bench corner: Marek on the frame-RIGHT side at the bench holding the '
+     'stack of sheets; in the background centre the door and Vera (small, far away). ' + STATIC + LAB + MAREK + VERA +
+     n_people(2) + 'Start: Vera with her back to the camera about 1.5 m in front of the closed door. Second by second: '
+     '0-0.6 s Vera reaches the door; Marek turns his head over his left shoulder and watches her; 0.6-0.8 s Vera puts her '
+     'RIGHT hand on the handle (right side of the door leaf); 0.8-1.3 s she presses the handle and pulls the door towards '
+     'herself - the leaf opens INTO the room on hinges on the left; 1.3-2.1 s she passes through the opening into the dark '
+     'corridor; 2.1-2.7 s from the corridor she pulls the door shut behind her with her LEFT hand - fully closed at 2.7 s; '
+     '2.7-5.0 s Marek still looks at the closed door, then slowly returns his eyes to the sheets, stack in his LEFT hand. '
+     'The door does not stay open; nobody passes through a closed door; Marek does not move from his place. ' + CLOSED +
+     SOLID)
+clip('UJ8-19', 4, (0.0, 4.0), 'Close insert of the chalkboard, straight on, the same framing as the first insert of the '
+     'board, state B of the board (with the white arrow and the small yellow correction mark). ' + STATIC + LAB +
+     'NO people, no hands, no shadows. 0-4.0 s completely still. ' + CLOSED)
+clip('UJ8-20', 4, (0.0, 4.0), 'Wide shot of the kitchen like the kitchen image. ' + STATIC + KITCHEN + VERA + MAREK +
+     AXIS_KIT + n_people(2) + 'Vera frame-LEFT at the stove, Marek frame-RIGHT on the back chair at the table (in front of '
+     'the dresser), facing the camera. The high chair is EMPTY. No child in the frame. Second by second: 0-4.0 s Vera stands '
+     'sideways at the stove and stirs the pot with a wooden spoon in her RIGHT hand; Marek reads a few loose sheets held in '
+     'his LEFT hand, his right hand on the table; at about 2.4 s he turns a page. Nobody speaks. ' + CLOSED + SOLID)
+clip('UJ8-21', 6, (0.0, 4.9167), 'Medium shot of Marek at the table from the window and sink side, three-quarter view, '
+     'eyes down on the sheets (he does not look up); background: the dresser and the opening. Vera off screen left. ' +
+     STATIC + KITCHEN + MAREK + n_people(1) + 'Second by second: 0-1.1 s he reads. Speaking window 1.27-4.56 s (quiet '
+     'fade 2.25-2.53 s, closing the lips there is optional): he speaks casually, a short pause after the first word, eyes on '
+     'the page. 4.6-6.0 s he waits for the answer and keeps reading, lips closed. ' + lip('Marek') + SOLID,
+     okna=[('MAREK', 1.27, 4.56, [(2.25, 2.53)])], kwestie=['E01-P2-012'])
+clip('UJ8-22', 6, (1.0, 4.7083), 'Medium shot of Vera at the stove from the table side, three-quarter view, eyes down on '
+     'the pot; she does not turn around. Marek off screen. ' + STATIC + KITCHEN + VERA + n_people(1) +
+     'Second by second: 0-1.3 s she stirs. Speaking window 1.50-4.28 s: she answers at once, from memory, a hint of warmth '
+     'in the corner of her mouth, still stirring (only the hand circles with the spoon). 4.4-6.0 s she stirs, lips closed. '
+     + lip('Vera') + SOLID, okna=[('VERA', 1.50, 4.28, [])], kwestie=['E01-P2-013'])
+clip('UJ8-23', 7, (1.0, 7.0), 'Medium-wide shot of the kitchen (tighter than the wide shot): the table, the back chair and '
+     'the opening; Vera on the left at the stove in the background, stirring. No over-the-shoulder framing. ' + STATIC +
+     LAST + KITCHEN + MAREK + VERA + n_people(2) + 'Second by second: 0-1.3 s Marek reads, seated. Speaking window '
+     '1.51-3.59 s with a short pause 2.72-2.98 s: he says both phrases SEATED, lips closed in the pause. 3.6-4.3 s with his '
+     'LEFT hand he puts the sheets down on the table; 3.9-5.3 s he stands up pushing his chair back (towards the dresser); '
+     '5.3-6.3 s he walks calmly (does not run) behind the left chair to the opening; 6.3-6.8 s he passes through the '
+     'opening and turns left into the hallway, disappears; 6.8-7.0 s the opening is empty. Vera keeps stirring in the '
+     'background. The hallway door does not open. ' + lip('Marek') + SOLID,
+     okna=[('MAREK', 1.51, 3.59, [(2.72, 2.98)])], koniec=True, kwestie=['E01-P2-014'])
+clip('UJ8-24', 4, (0.0, 4.0), 'Wide shot of the kitchen like the kitchen image; Vera frame-LEFT at the stove. ' + STATIC +
+     LAST + KITCHEN + VERA + AGA + n_people(2) + 'Second by second: 0-0.5 s from the hallway (from behind the left edge of '
+     'the opening) the child runs in; 0.5-2.6 s she runs lightly over the free floor across the middle of the kitchen (over '
+     'the rug) diagonally to the left towards the stove, past the high chair without touching it; 1.5-2.5 s Vera turns her '
+     'head to the right with a gentle smile, the spoon above the pot; 2.6-4.0 s the child stops on Vera\'s right side, half '
+     'a step from the stove, and looks up. Marek is not in the frame. The child never touches the stove, table, chairs or '
+     'high chair; the hallway door stays closed. ' + CLOSED + SOLID, koniec=True)
+clip('UJ8-25', 7, (0.0, 5.1667), 'Wider close two-shot from the table side: Vera frame-LEFT at the stove, wooden spoon in '
+     'her RIGHT hand; the child frame-RIGHT, lower, looking up at her mother. ' + STATIC + KITCHEN + VERA + AGA +
+     n_people(2) + 'Second by second: 0-1.3 s the child stands, catches her breath, looks up. Speaking window of AGA '
+     '1.51-5.15 s: she speaks eagerly, eyes wide, brows up (no grabbing of clothes); Vera looks down at her with a half '
+     'smile, lips closed. 5.2-7.0 s the child waits, shifting from foot to foot. The child does not touch the stove or the '
+     'pot. ' + lip('the child') + SOLID, okna=[('AGA', 1.51, 5.15, [])], kwestie=['E01-P2-015'])
+clip('UJ8-26', 5, (0.9167, 5.0), 'Close-up of Vera from the table side, looking frame-RIGHT and down (at the child off '
+     'screen below the right edge). ' + STATIC + KITCHEN + VERA + n_people(1) +
+     'Second by second: 0-1.1 s she looks at the child. Speaking window 1.31-3.54 s (pause with closed lips 1.97-2.21 s): '
+     'she answers at once, without hesitation, brows slightly up on the first word. 3.7-5.0 s her eyes move right and up, '
+     'following the child who turns towards the opening. ' + lip('Vera') + SOLID,
+     okna=[('VERA', 1.31, 3.54, [(1.97, 2.21)])], kwestie=['E01-P2-016'])
+clip('UJ8-27', 5, (0.0, 5.0), 'Medium-wide shot of the middle of the kitchen and the opening; Vera on the left in the '
+     'background at the stove. ' + STATIC + LAST + KITCHEN + MAREK + AGA + VERA + n_people(3) +
+     'Second by second: 0-1.0 s Marek enters through the opening (from the left side of the hallway) with a thick printout '
+     'in his RIGHT hand; 0.3-1.3 s the child runs from Vera to him over the rug and stops in front of him. Speaking window '
+     'of AGA 1.51-4.17 s (pauses with closed lips 1.67-1.88 s and 2.77-3.11 s): she calls and asks, her face in profile '
+     'turned to her father. 2.0-2.8 s Marek puts the printout down with his RIGHT hand on the edge of the table next to '
+     'the opening; 2.8-5.0 s he smiles more widely and bends towards her; Vera in the background with the spoon, watching. '
+     'Marek and Vera keep their lips closed. The hallway door stays closed. ' + lip('the child') + SOLID,
+     okna=[('AGA', 1.51, 4.17, [(1.67, 1.88), (2.77, 3.11)])], koniec=True, kwestie=['E01-P2-017'])
+clip('UJ8-28', 7, (0.0, 7.0), 'Close two-shot of Marek and the child from the window side; background: the opening and the '
+     'fridge; Vera off screen. ' + STATIC + KITCHEN + MAREK + AGA + n_people(2) + 'Second by second: 0.3-1.8 s Marek takes '
+     'the child under the arms with both hands and lifts her, seats her on his LEFT forearm, his right hand on her back; '
+     'she puts her arms around his neck; 1.8-2.2 s calm. Speaking window of MAREK 2.31-4.15 s (pause with closed lips '
+     '3.17-3.43 s): he speaks warmly, looking at her. 4.2-7.0 s the child laughs, squints, head slightly back; Marek keeps '
+     'his lips closed and smiles. The child is always supported, never floats, never passes through his arms. The child\'s '
+     'lips stay closed until 4.2 s. ' + lip('Marek') + SOLID,
+     okna=[('MAREK', 2.31, 4.15, [(3.17, 3.43)])], kwestie=['E01-P2-018'])
+clip('UJ8-29', 4, (0.0, 4.0), 'Wide shot of the kitchen (the key frame of the scene): Vera frame-LEFT at the stove with the '
+     'spoon in her RIGHT hand; Marek with the child in his arms in the background, between the table and the high chair, '
+     'in front of the opening. ' + STATIC + KITCHEN + VERA + MAREK + AGA + n_people(3) +
+     '0-4.0 s the child laughs in his arms (fading), Marek smiles and rocks her lightly; Vera stands still and watches them '
+     'with a calm half smile. Nobody walks, nobody speaks. ' + SOLID)
+clip('UJ8-30', 4, (0.0, 4.0), 'Medium shot of Vera from the table side (wider than her close-up), the spoon lowered in her '
+     'RIGHT hand by her hip; she looks frame-RIGHT (at Marek and the child off screen). ' + STATIC + KITCHEN + VERA +
+     n_people(1) + 'Second by second: 0-1.0 s she watches, soft eyes; 1.0-3.0 s the half smile slowly fades into calm; '
+     '3.0-4.0 s her gaze stays, calm breathing, lips closed. ' + CLOSED + EMO + SOLID)
+
+# ---------------------------------------------------------------- kontrole niezaleznie od wlasnego JSON ---------------
+def num(s):
+    return float(s.replace(',', '.').replace('−', '-'))
+
+
+def karta_a04():
+    """Wiersze tabeli A0.4 karty: id -> (montaz in, out, w montazu, generowac). Czytane z pliku karty."""
+    t = open(os.path.join(REPO, KARTA), encoding='utf-8').read()
+    sek = re.split(r'\n#{2,3} ', t.split('### A0.4', 1)[1], maxsplit=1)[0]
+    rows = {}
+    for ln in sek.splitlines():
+        m = re.match(r'\| (UJ8-[0-9/]+) \|', ln)
+        if not m:
+            continue
+        k = [x.strip() for x in ln.strip().strip('|').split('|')]
+        a, b = k[7].split('–')
+        rows[m.group(1)] = (num(a), num(b), num(k[9]), int(k[10]))
+    return rows
+
+
+def karta_naglowki():
+    """Ujecia z naglowkow sek. 4 karty ('### UJ8-xx — ... — N s')."""
+    t = open(os.path.join(REPO, KARTA), encoding='utf-8').read()
+    sek4 = t.split('## 4. Karty ujęć', 1)[1].split('\n## 5.', 1)[0]
+    out = {}
+    for m in re.finditer(r'^### (UJ8-[0-9/]+) — .*? — (\d+) s', sek4, re.M):
+        out[m.group(1)] = int(m.group(2))
+    return out
+
+
+def status_fail():
+    """Klatki z FAIL w STATUS (sek. D) - nie moga byc wejsciem."""
+    t = open(os.path.join(REPO, STATUS), encoding='utf-8').read()
+    return set(re.findall(r'^\| (UJ[89]-[0-9-]+) \| \d/5 FAIL', t, re.M))
+
+
+def kontrole():
+    err = []
+    os_ = json.load(open(os.path.join(REPO, OS), encoding='utf-8'))
+    a04, nag = karta_a04(), karta_naglowki()
+    ids = [c['id'] for c in C]
+    osi = [u['ujecie'] for u in os_['ujecia']]
+    if ids != osi:
+        err.append(f'kolejnosc/zestaw ujec spec != os: {ids} vs {osi}')
+    if sorted(ids) != sorted(nag):
+        err.append(f'ujecia spec != naglowki sek. 4 karty: {sorted(set(ids) ^ set(nag))}')
+    if sorted(ids) != sorted(a04):
+        err.append(f'ujecia spec != tabela A0.4: {sorted(set(ids) ^ set(a04))}')
+    fr = 1.0 / FPS
+    for c, u in zip(C, os_['ujecia']):
+        i = c['id']
+        if i in a04:
+            ka, kb, kw, kg = a04[i]
+            if c['gen'] != kg or nag.get(i) != kg:
+                err.append(f'{i}: generowac spec {c["gen"]} / A0.4 {kg} / naglowek {nag.get(i)}')
+            if abs(c['mont'][0] - ka) > fr or abs(c['mont'][1] - kb) > fr or abs((kb - ka) - kw) > 0.002:
+                err.append(f'{i}: montaz spec {c["mont"]} vs A0.4 {ka}-{kb} ({kw})')
+        if u['dlugosc_klipu_karta_s'] != c['gen']:
+            err.append(f'{i}: dlugosc klipu os {u["dlugosc_klipu_karta_s"]} != karta {c["gen"]}')
+        if abs(u['in_s'] - c['mont'][0]) > fr or abs(u['out_s'] - c['mont'][1]) > fr:
+            err.append(f'{i}: in/out os {u["in_s"]}-{u["out_s"]} != karta {c["mont"]}')
+        if u['out_s'] > c['gen'] + 1e-6:
+            err.append(f'{i}: out {u["out_s"]} poza klipem {c["gen"]} s')
+    s_karta = sum(v[2] for v in a04.values())
+    s_os = sum(u['out_s'] - u['in_s'] for u in os_['ujecia'])
+    if abs(s_karta - os_['dlugosc_s']) > fr or abs(s_os - os_['dlugosc_s']) > fr:
+        err.append(f'suma: karta {s_karta:.4f} / os (in-out) {s_os:.4f} / os dlugosc {os_["dlugosc_s"]}')
+    fail = status_fail()
+    for c in C:
+        for rola in ('start', 'koniec'):
+            if (c['id'], rola) in PRZYJETE:
+                if c['id'] in fail:
+                    err.append(f'{c["id"]} {rola}: klatka z FAIL wskazana jako wejscie')
+                if not os.path.isfile(os.path.join(H, PRZYJETE[(c['id'], rola)][0])):
+                    err.append(f'{c["id"]} {rola}: brak pliku przyjetej klatki')
+    wiek = re.compile(r'(child|girl|Aga)[^.]{0,60}\b\d+\s*(?:-|\s)?(?:year|yr)|\b\d+\s*(?:-|\s)?years?[- ]old', re.I)
+    for c in C:
+        if wiek.search(c['body']):
+            err.append(f'{c["id"]}: liczbowy wiek w prompcie (ECHO-223)')
+    return err, os_, a04, nag, s_karta, s_os
+
+
+def prompt(c):
+    return STYLE + FIRST + c['body'] + ' ' + END
+
+
+def buduj(os_):
+    teksty = {k['id']: k['tekst_scenariusza'] for k in os_['kwestie']}
+    klipy = []
+    for c, u in zip(C, os_['ujecia']):
+        st, ko = klatka(c['id'], 'start'), (klatka(c['id'], 'koniec') if c['koniec'] else None)
+        klipy.append({
+            'model': MODEL, 'style': 'ANIME', 'resolution': '480p', 'ratio': 'adaptive', 'proporcje': '16:9', 'fps': FPS,
+            'return_last_frame': False, 'watermark': False, 'id': c['id'],
+            'scene': f"Scena 7 (dawny blok P2), ujecie {c['id']} (KARTY_UJEC_P2.md A0.4 + sek. 4)",
+            'duration_s': c['gen'], 'generate_audio': False,
+            'montaz_karta': {'in_s': c['mont'][0], 'out_s': c['mont'][1], 'w_montazu_s': round(c['mont'][1] - c['mont'][0], 4)},
+            'okna_ust_s': [{'kto': k, 'od': a, 'do': b, 'pauzy': [list(p) for p in pz]} for k, a, b, pz in c['okna']],
+            'kwestie': c['kwestie'],
+            'tekst_kwestii_ECHO218': [teksty[k] for k in c['kwestie']],
+            'tryb_klatek': 'pierwsza + ostatnia' if c['koniec'] else 'pierwsza',
+            'START': st, 'KONIEC': ko if ko else {'status': 'nie dotyczy', 'plik': None},
+            'first_frame': st['plik'], 'last_frame': ko['plik'] if ko else None,
+            'gotowy_do_generacji': bool(st['plik']) and (not ko or bool(ko['plik'])),
+            'prompt_en': {'ANIME': prompt(c)},
+        })
+    return klipy
+
+
+def generuj(spec, ids, limit, audio218):
+    """PLATNE. Wywolywane wylacznie z flaga --generuj. Klucz: proxy (Bearer proxy-injected)."""
+    import base64, time, urllib.request
+    wyb = [k for k in spec['clips'] if k['id'] in ids]
+    if len(wyb) != len(ids):
+        sys.exit(f'nieznane ID: {sorted(set(ids) - {k["id"] for k in wyb})}')
+    for k in wyb:
+        if not k['gotowy_do_generacji']:
+            sys.exit(f'{k["id"]}: klatki nie sa PRZYJETE (START {k["START"]["status"]}, KONIEC {k["KONIEC"]["status"]}) - odmowa')
+    koszt = sum(k['duration_s'] for k in wyb) * USD_S
+    if koszt > limit + 1e-9:
+        sys.exit(f'koszt {koszt:.2f} USD > limit {limit:.2f} USD - odmowa')
+    os.makedirs(os.path.join(H, 'wideo'), exist_ok=True)
+    hdr = {'Authorization': 'Bearer proxy-injected', 'Content-Type': 'application/json'}
+
+    def img(p, role):
+        b = base64.b64encode(open(os.path.join(H, p), 'rb').read()).decode()
+        return {'type': 'image_url', 'image_url': {'url': 'data:image/png;base64,' + b}, 'role': role}
+
+    for k in wyb:
+        tekst = k['prompt_en']['ANIME']
+        if audio218 and k['tekst_kwestii_ECHO218']:
+            tekst = tekst.replace(' ' + END, ' Spoken lines in the speaking windows, in Polish: ' +
+                                  ' '.join('{%s}' % t for t in k['tekst_kwestii_ECHO218']) + ' ' + END)
+        content = [{'type': 'text', 'text': tekst}, img(k['first_frame'], 'first_frame')]
+        if k['last_frame']:
+            content.append(img(k['last_frame'], 'last_frame'))
+        body = {'model': k['model'], 'content': content, 'resolution': k['resolution'], 'ratio': k['ratio'],
+                'duration': k['duration_s'], 'generate_audio': bool(audio218 and k['kwestie']),
+                'watermark': False}
+        req = urllib.request.Request(BASE, data=json.dumps(body).encode(), headers=hdr, method='POST')
+        tid = json.load(urllib.request.urlopen(req, timeout=120))['id']
+        print(k['id'], 'zadanie', tid, flush=True)
+        while True:
+            time.sleep(15)
+            r = json.load(urllib.request.urlopen(urllib.request.Request(BASE + '/' + tid, headers=hdr), timeout=60))
+            if r.get('status') in ('succeeded', 'failed', 'cancelled', 'expired'):
+                break
+        nazwa = k['id'].replace('/', '-')
+        json.dump(r, open(os.path.join(H, 'wideo', nazwa + '.task.json'), 'w'), ensure_ascii=False, indent=1)
+        if r.get('status') != 'succeeded':
+            sys.exit(f'{k["id"]}: {r.get("status")}')
+        urllib.request.urlretrieve(r['content']['video_url'], os.path.join(H, 'wideo', nazwa + '.mp4'))
+        print(k['id'], 'OK', flush=True)
+
+
+def main():
+    a = sys.argv[1:]
+    err, os_, a04, nag, s_karta, s_os = kontrole()
+    if err:
+        print('KONTROLE: BLAD'); [print(' -', e) for e in err]
+        sys.exit(1)
+    klipy = buduj(os_)
+    gen = sum(k['duration_s'] for k in klipy)
+    spec = {'version': 1, 'project': 'ZERO',
+            'comment': 'Scena 7 (dawny blok P2, UJ8): zbuduj_spec_sc7.py z KARTY_UJEC_P2.md (A0.4, sek. 4) i osi '
+                       'E01_SCENA07_os_v6.json; klatki wg STATUS_WERYFIKACJI_2026-12-10.md',
+            'zrodla': {'karta': KARTA, 'os_audio': OS, 'status_klatek': STATUS},
+            'kontrola': {'klipy_spec': len(klipy), 'ujecia_karta_sek4': len(nag), 'wiersze_A04': len(a04),
+                         'ujecia_os': len(os_['ujecia']), 'suma_montazu_karta_s': round(s_karta, 4),
+                         'suma_montazu_os_s': round(s_os, 4), 'dlugosc_osi_s': os_['dlugosc_s'],
+                         'generowanie_s': gen, 'koszt_usd': round(gen * USD_S, 3), 'stawka_usd_s': USD_S},
+            'clips': klipy}
+    json.dump(spec, open(os.path.join(H, OUT), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    przyj = sum(1 for k in klipy if k['gotowy_do_generacji'])
+    print(f'{len(klipy)} klipow, generowanie {gen} s, montaz {s_os:.4f} s (os {os_["dlugosc_s"]} s), '
+          f'koszt {gen * USD_S:.2f} USD; gotowe do generacji (klatki PRZYJETA): {przyj}')
+    if '--generuj' in a:
+        i = a.index('--generuj')
+        ids = []
+        for x in a[i + 1:]:
+            if x.startswith('--'):
+                break
+            ids.append(x)
+        if '--limit-usd' not in a:
+            sys.exit('--generuj wymaga --limit-usd KWOTA (zgoda wlasciciela)')
+        generuj(spec, ids, float(a[a.index('--limit-usd') + 1]), '--audio-echo218' in a)
+    else:
+        print('bez flagi --generuj: zadnych zadan sieciowych')
+
+
+if __name__ == '__main__':
+    main()
