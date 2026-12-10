@@ -277,3 +277,12 @@ Wiersze F z poniższych klatek czytać razem z tymi dopiskami; przy sprzecznośc
 - UJ9-16: S tak, od nowa; wg F (HD).
 - UJ9-17: S NIE (edycja lokalna), kolejność: ocena R4 (f3a3673).
 Bilans po korektach: S tak 28 (od nowa 19, drobna 9, z czego 3 wstrzymane: UJ8-23 KONIEC, -24, -29), S nie 4 (UJ8-12, -14, -20, UJ9-17).
+
+**Korekta FC r3 (GRAF-API-016 r3, Final Control; nic nie usunięto; przy sprzeczności obowiązuje to nad Tabelą ostateczną):**
+1. **UJ9-02:** w tabeli „P01” jako wejście jest błędne. Paczka POPR01 §3.9(c)/(f) i wiersz F: „rejected package-01 frame is not attached… only accepted files”, bo dwie łaty zostawiły ślady (B-234). Wejścia UJ9-02: widok_S_v5, REF_sala_pelna_FINAL, DYZURNA_30 (glowny, 3_4_lewo; pliki są na Git), STYL, BEZ P01. Wyjątek od zakazu paczki (ECHO-253 pkt 1) może dać tylko orkiestrator; domyślnie: bez P01.
+2. **UJ8-04:** tabela podaje „v2” jako wejście, a wiersz F: „v2 nie jest załącznikiem”. Domyślnie: bez v2 i bez P01, układ kadru i Marka opisać słowami; dołączenie v2 (ECHO-253 pkt 1) = decyzja orkiestratora. Wejścia przyjęte: M09, DABROWSKI_P2_41, UJ8-10.
+3. **UJ8-21:** UJ8-20 v2 nie jest przyjęta (WAIT proc.), więc wg L4/§0.6 nie jest wzorcem. Domyślnie: bez UJ8-20 v2, proporcje ściany słowami; właściciel decyzji: orkiestrator. M10 `glowny` ma kuchenkę po przeciwnej stronie niż wymaga układ (lewo kadru): w prompcie podać orientację słowami.
+4. **Maski (r2 pkt 6):** dotyczy też UJ8-27 (maska pod stołem) i UJ9-01 (maska ramienia i blatu), których tabela nie oznacza. Domyślnie dla wszystkich „drobnych” z maską (UJ8-09, -13, -15, -23 START, -24, -27, -29, UJ9-01): nie generować, dopóki orkiestrator nie zdecyduje o Seedream (właściciel: orkiestrator).
+5. **UJ9-10 i bilans:** „S do ustalenia” nie wchodzi w „S tak 28”. Poprawnie: S tak 27 (od nowa 19, drobna 8), S do ustalenia 1 (UJ9-10), S nie 4. Domyślnie UJ9-10: nie generować do decyzji orkiestratora.
+
+Uwagi bez blokady: tabela odsyła „wg F” (obszary, „nie ruszać”), więc prompt buduje się z tabeli plus wiersza F; kolejność pierwszeństwa jest podana. Pozostałe DO USTALENIA mają właściciela (r2 pkt 7); Pałac Kultury UJ9-04/-05/-10: do decyzji właściciela, zachowanie domyślne: okno bez rozpoznawalnego budynku. UJ8-15: tylko stolik, krzesła bez zmian. UJ8-29: wstrzymana.
