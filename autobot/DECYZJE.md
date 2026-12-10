@@ -1375,3 +1375,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - Pozycje z GRAF-API-004 (B1, eksport UJ8-10, nietknięte klatki P02, D2 bloki 24/26/27 i pozostałe) przechodzą do drugiej sesji właściciela.
 - Zastępuje część wykonawczą ECHO-242/243/244 (generowanie przez API) i zasadę roboczą z noty 83add89 („generuje tylko to, czego druga sesja nie ruszyła, od 21:00”). Kontrola AutoBot w sesji graficznej (ECHO-244, 5a71aa0) zostaje.
 - ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem, jeśli intencja była inna): limit 1+5 na klatkę obowiązuje dalej, liczy go sesja graficzna przy weryfikacji.
+
+### NOTA ORKIESTRATORA (2026-12-10) — zamknięcie PORZADKI-sc7-sc8-03; przekazanie od drugiej sesji
+- PORZADKI-sc7-sc8-03 zamknięty, FC PRZYJĘTA f755fe2. Blok 26 opisuje stan stołu: talerz na podkładce i kubek ze sztućcami jak na M10, plus 3 puste kartki. Najsłabszy element: widelec z M10 trafia do klatki tylko przez obraz.
+- Druga sesja właściciela („Dot”) zostawiła przekazanie: media/grafika_wyniki/E01_sc7_sc8/PRZEKAZANIE_DOT_SC7_SC8.md (21ffa34). Według niego „nowy czat ZERO prowadzi produkcję i orkiestrację pozostałych klatek”, a Dot domyka tylko pozycje z tabeli „W toku”.
+- Rozbieżność do pilnowania: Dot planuje dla UJ8-11 poprawkę „wyłącznie w masce ust”. Paczka 01 §3.3 i §0.4 każą zrobić pełną regenerację, bo maska już zostawiła ślady, a w §3.3 jest zapis „No masks M1/M2”. Obowiązuje paczka. PORZADKI-sc7-sc8-04 pozwala dołączyć R5 jako wzór kadru, pozy i drzwi przy pełnej regeneracji. Poprawka samej maski ust będzie odrzucana przy weryfikacji (§0.4).
