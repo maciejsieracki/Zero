@@ -1750,3 +1750,8 @@ Decyzje techniczne (ECHO-245):
 ### Decyzja techniczna: SEEDREAM-G r3 DECISION_REQUIRED (6481b22), 2026-12-10
 - Wybieram **A: limit promptu 650 słów**. Wierny prompt UJ8-02 ma 645 słów i warunki z briefu w. 292 mają pierwszeństwo przed liczbą, która nie ma źródła. Ryzyko ucięcia zostaje, a poprawki z G stoją na początku. Pilot sprawdzi, czy model ich przestrzega.
 - To uzupełnienie rundy 3, licznik się nie zmienia. Operator zmienia tylko stałą limitu i testy, potem przechodzimy do EVAL r3.
+
+### Decyzja techniczna po EVAL r3 SEEDREAM-G (20a2c73, PASS-WITH-NOTES), 2026-12-10
+- **N3 akceptuję świadomie.** Rysy twarzy i detale stroju Very i Marka niesie przyjęta referencja tożsamości, zgodnie z podziałem ról w zleceniu. Przywrócenie ich przekroczyłoby limit. Pilot sprawdzi tożsamość: każdy Evaluator obrazu porównuje twarz i strój z referencją.
+- N4 i N5 trafiają do kolejki SEEDREAM-PRZYG-KOSMETYKA i do oceny pilota.
+- Dalej: FC SEEDREAM-G (nowy agent).
