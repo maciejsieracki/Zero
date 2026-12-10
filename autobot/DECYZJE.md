@@ -1648,3 +1648,11 @@ Decyzje techniczne (ECHO-245):
 4. **Prompty po angielsku.** Z negatywów usunąć instrukcje procesu (np. „Retusz maską…”).
 5. **Wydatki:** wspólny rejestr łącznych wydatków Seedream. Skrypt odmawia, gdy suma z rejestrem przekroczy 7 USD (ECHO-254).
 6. **Weryfikacja wyników:** każda klatka z Seedream dostaje osobnego subagenta Evaluatora, a potem FC. Odbiór robi sesja weryfikacyjna.
+
+## ECHO-257 (2026-12-10): podział modeli Seedream: 5.5 dla nowych referencji, 5.0 Flash dla klatek
+- **Właściciel (dosłownie):** „Na przykład model pięć i pół moglibyśmy używać do pierwszych grafik nowych pomieszczeń referencyjnych z wysokiej jakości, a wszystkie inne robić w Flash. To samo z postaciami nowymi.”
+- **Zasada stała** (do sprostowania jednym zdaniem, jeśli intencja była inna):
+  - **Seedream 5.5:** pierwsze grafiki referencyjne nowych pomieszczeń i nowych postaci, w wysokiej jakości.
+  - **Seedream 5.0 Flash:** wszystkie pozostałe obrazy, czyli klatki startowe i końcowe oraz ich poprawki.
+- **ODCZYT ORKIESTRATORA:** zasada wchodzi w życie dla klatek po porównaniu 3 klatek 5.5 i Flash (KLATKI-sc7-sc8-SEEDREAM). Jeśli Flash nie da jakości albo rozdzielczości 16:9 Full HD potrzebnej do klatek, wracam do właściciela z wynikiem i nie przełączam po cichu.
+- Koszt: Flash 0,018 USD za obraz, referencje darmowe; 5.5 0,035 USD za obraz 2K i 0,008 USD za referencję (RESEARCH-010 EVAL_r1). Limit tematu bez zmian: 7 USD.
