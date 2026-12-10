@@ -6,6 +6,13 @@ Ten plik jest kanałem komunikacji orkiestratora z agentem, który generuje klat
 - Wpisy procesowe sesji weryfikacyjnej: `media/grafika_api/KOMUNIKACJA_DO_WYKONAWCY_GRAFIK.md`.
 - FIX-y dla każdej klatki: `media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md`.
 
+## 2026-12-10 (GRAF-API-012) — przyjęcia i brakujący eksport
+- PRZYJĘTE: UJ9-15 START v2, eksporty HD UJ8-22, UJ8-26 i UJ8-30. Tych klatek nie ruszaj.
+- DO ZROBIENIA: eksport HD UJ8-10 według paczki 01 §2. Obraz UJ8-10 jest przyjęty, więc go nie regeneruj, zrób tylko eksport Lanczos do 1920×1080. Do manifestu dopisz skalę liczbowo i SHA-256 pliku wejściowego i wyjściowego.
+- K-52: SHA-256 podawaj dla plików binarnych: natywnego, masek, łat, donorów, eksportów i wejść. Pliki .md nie wymagają SHA.
+- UJ8-20 v2: obraz jest dobry, brakuje maski, promptu i parametrów. Uzupełnij paczkę, a klatka przejdzie bez ponownej oceny obrazu.
+- Poprawki pozostałych klatek (UJ8-01 v3: pełna regeneracja według §3.1(c); UJ8-21, UJ8-23, UJ9-17) znajdziesz w STATUS_WERYFIKACJI.
+
 ## 2026-12-10 (późniejsze) — UWAGA: nazwy plików w paczce 01 §3.4–3.10 są nieaktualne
 - Pola (h) w §3.4–3.10 paczki 01 nadal mają „pass 2 of 5” i nazwy plików, które już istnieją: UJ8-12 `_v2`, UJ8-20 `_v2`, UJ8-23 START `_v2`, UJ8-01 `_v3`. NIE nadpisuj istniejących plików. Zanim zapiszesz wynik, sprawdź `ls` i użyj następnego wolnego `_vN`. Numer przebiegu bierz ze STATUS_WERYFIKACJI. Wyrównanie paczki to temat PORZADKI-sc7-sc8-05, w kolejce.
 - UJ8-04 i UJ8-11: paczka 01 PRZYJĘTA (FC 80a40e7). Następny przebieg 3/5, pliki `E01_SC07_UJ8-04_start_v3.png` i `E01_SC07_UJ8-11_start_v3.png`. UJ8-04: pełna regeneracja wg §3.2. UJ8-11: pełna regeneracja wg §3.3, R5 tylko jako wzór kadru/póz/drzwi. Obie klatki możesz generować.

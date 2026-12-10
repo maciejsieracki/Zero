@@ -1394,3 +1394,8 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Właściciel: „Wszystkie tematy, które chcesz przekazywać, opisuj do Git, na plikach, do komunikacji z innym agentem, który robi grafiki. Nie pisz do mnie.”
 - Skutek: sprawy dla agenta generującego klatki (druga sesja właściciela) orkiestrator zapisuje w media/grafika_wyniki/E01_sc7_sc8/OD_ORKIESTRATORA_DLA_GRAFIKI.md. Najnowsze wpisy są na górze, wpis wypychany od razu. Orkiestrator nie przekazuje tych spraw przez właściciela.
 - ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem): „nie pisz do mnie” dotyczy spraw grafiki i przekazywania informacji. Pytania o wygląd i scenariusz (ECHO-245) oraz blokady wymagające właściciela nadal idą do właściciela, krótko.
+
+### NOTA ORKIESTRATORA (2026-12-10) — GRAF-API-012: przyjęcia; K-52 a pliki .md
+- Na podstawie FC GRAF-API-012 PRZYJMUJĘ: UJ9-15 START v2 (przebieg 2/5) oraz eksporty HD UJ8-22, UJ8-26 i UJ8-30 (manifest jest już kompletny).
+- Brak eksportu HD UJ8-10, który przewiduje paczka 01 §2. Przekazane do agenta generującego.
+- K-52, decyzja techniczna: „SHA-256 każdego pliku” dotyczy plików binarnych paczki: pliku natywnego, masek, łat, donorów, eksportów i obrazów wejściowych. Pliki tekstowe (.md, _produkcja.md) są wersjonowane w git, więc ich integralność zapewnia hash commita i osobne SHA nie jest wymagane. To potwierdza odczyt FC-006 i FC-012 (695da97).
