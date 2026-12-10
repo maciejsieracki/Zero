@@ -67,3 +67,4 @@ Następne Q = Q95. Następne ECHO = ECHO-247.
 - GRAF-sc7-D2-BRIEF r1: Operator skończył (23e2356, cca429f), Evaluator w toku.
 - GRAF-sc7-D2-BRIEF ZAMKNIĘTY (FC 50419d9). Sygnał D2 wysłany do sesji graficznej: UJ8-25, -27, -28. UJ8-24 KONIEC i UJ8-29 czekają na przyjęcie UJ8-24 START v2.
 - 15:11: czat właściciela wrzucił 5 obrazów (bad0bba UJ8-25 v2, 26b97c5 UJ8-27 START R4, 8a9fcf2 eksporty UJ8-22/-26/-30). Sesja graficzna weryfikuje je jako GRAF-API-006 (d0ebe68), węzły a i b, potem FC. Z tego wynika, że właściciel generuje równolegle. Zgodnie z zasadą roboczą sesja nie dubluje tych pozycji o 21:00; eksport UJ8-10 zostaje u niej.
+- GRAF-API-006 FC (9d8979f grafika-api): UJ8-25 START v2 PRZYJĘTY. Eksporty UJ8-22/-26/-30 czekają na wartość skali w manifeście. UJ8-27 R4 BLOCK; jeśli do 21:00 nie przyjdzie nowsza wersja, przejmuje ją sesja graficzna. Do zrobienia: zbiorczy temat statusów PRZYJĘTY w dokumentach i scalenie grafika-api po FC GRAF-API-007.

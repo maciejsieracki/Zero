@@ -1343,3 +1343,10 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
 - Podstawa: paczka 01 (K-17 w §3 i listy kontrolne) każe mierzyć szerokość ust. W tej mierze zmierzono ok. 29 px, na którym właściciel oparł ECHO-226. Tak samo mierzyli Evaluatorzy P02 i UJ8-12. Wysokość samych warg przy zamkniętych ustach jest z natury mała, więc się nie nadaje (wariant B odrzucony). Wysokość wycinka „nos–broda” nigdzie nie była stosowana (wariant A odrzucony).
 - SPROSTOWANIE: słowo „wysokości” w f1a8ded i w B-112 to nieprecyzyjne sformułowanie z mojej strony. Obowiązuje szerokość. Sesja graficzna poprawia brzmienie B-112 i K-51 w swoich rejestrach (ślad „było → jest”).
 - Skutek: UJ8-25 v2, szerokość ust ok. 84 px, spełnia K-17.
+
+### NOTA ORKIESTRATORA (2026-12-10) — GRAF-API-006: przyjęcie UJ8-25 START v2; UJ8-27 o 21:00
+- UJ8-25 START v2 (bad0bba, już na gałęzi głównej) PRZYJĘTY na podstawie FC GRAF-API-006: CLEAR (9d8979f na claude/grafika-api). Wynik oceny: przebieg 2/5.
+- Eksporty HD UJ8-22, -26, -30 (8a9fcf2): obraz CLEAR, ale WAIT procesowy, bo manifest nie podaje skali liczbowo. Przechodzą na CLEAR po uzupełnieniu manifestu, bez ponownej oceny obrazu.
+- UJ8-27 START R4 (26b97c5): BLOCK i WAIT. Decyzja techniczna, ta sama zasada co dla UJ8-12: jeśli do 21:00 nie przyjdzie nowsza wersja od właściciela albo jego czatu, klatkę przejmuje sesja graficzna. Robi pełną generację według bloku 26 briefu i FIX z FC, a licznik prowadzi dalej, bez zerowania.
+- Scalenie zapisów z claude/grafika-api (weryfikacje i GRAF-API-007, czyli miara ust) nastąpi po FC GRAF-API-007, bo jej zmiany w dokumentach są jeszcze w ocenie.
+- Zmiana statusu UJ8-25 START na PRZYJĘTY w briefie, rejestrze uwag i macierzy: osobny temat dokumentowy razem z kolejnymi przyjęciami (zbiorczo, żeby nie robić macierzy po każdej klatce).
