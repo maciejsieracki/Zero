@@ -1,0 +1,160 @@
+# Inwentarz klatek START/KONIEC — E01, sceny 9 (z wstawką T−7) i 10 (67 klatek)
+
+**Stan na:** 2026-12-10, runda 1 zlecenia PRZYG-sc9-sc10-ZDJECIA (wyzwalacz ECHO-271, rejestr: zadanie #92). Dokument niczego nie generuje i nic nie kosztuje. Towarzyszy mu brief `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc9_sc10.md`.
+
+**Liczba 67:** karty dają 64 ujęcia (sc. 9: 12, wstawka T−7: 7, sc. 10: 45; UJ11-08 = 08a + 08b). Każde ujęcie ma klatkę START (64). Tryb klatek mają 3 ujęcia (UJ13-10, UJ11-08b, UJ11-35) i dostają po jednej klatce KONIEC (3). 64 + 3 = 67. Zgadza się to z kartami: `KARTY_UJEC_scena8.md` A0.3 pkt 9 (12 startowych + 1 końcowa), `KARTY_UJEC_wstawka_T7.md` A0.3 pkt 7 (7 startowych, trybu klatek brak), `KARTY_UJEC_P3.md` sek. 4 i 6 (45 klipów) oraz `ANALIZA_gotowosci_scena10_P3.md` w. 112 (45 startowych, 2 końcowe). Obrazów bazowych (B1, B2, FA, BT1–BT3, K1–K3, BV1–BV4 = 13) nie liczę do klatek, tak jak w inwentarzu sc. 7–8.
+
+**Podział:** sc. 9 = 13 klatek (12 START + 1 KONIEC), wstawka T−7 = 7 (START), sc. 10 = 47 (45 START + 2 KONIEC).
+
+**Wynik w jednym zdaniu:** 3 klatek i 4 baz jest GOTOWYCH do generacji bez pytań (FA, K1, K2, K3 oraz UJ13-02, UJ13-12, UJ11-25); 64 klatek i 9 baz ma status WSTRZYMANA z numerem pytania o wygląd (Q47…Q69). Wszystkie pytania mają wariant domyślny A w arkuszu `docs/produkcja/DECYZJE_DO_WLASCICIELA_sc9-12.md`; odpowiedź jednym zdaniem: „Q47 A, Q49 A, Q50 A, Q54 A, Q55 A, Q56 A, Q58 A, Q59 A, Q60 A, Q61 A, Q62 A, Q63 A, Q64 A, Q65 A, Q68 A, Q69 A”.
+
+**Źródła:** karty (`KARTY_UJEC_scena8.md` = sc. 9, `KARTY_UJEC_wstawka_T7.md`, `KARTY_UJEC_P3.md` = sc. 10), zlecenia `KARTY-sc9-A03` i `KARTY-sc9-sc10-SYNC-01`, `ANALIZA_gotowosci_scena9_Oslo_i_T7.md`, `ANALIZA_gotowosci_scena10_P3.md`, `DECYZJE_DO_WLASCICIELA_sc9-12.md` (skrót ARK), `autobot/DECYZJE.md` (ECHO-223, -228…-231, -245, -254, -257, -259, -260, -262…-271), `media/referencje/` i wzór `media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md`.
+
+**Znaczenie stanów:**
+- **GOTOWA:** wszystkie wejścia istnieją albo są w tym inwentarzu GOTOWE, żadne pytanie o wygląd nie jest otwarte. Generacja możliwa po wprowadzeniu do kolejki (ECHO-262).
+- **WSTRZYMANA (Qxx):** wygląd klatki zależy od pytania, na które właściciel jeszcze nie odpowiedział; opisu „na zgadywanie” nie ma. Klatka dziedziczy pytania każdej bazy i klatki, której wynik dołącza. Wariant domyślny z arkusza podaję tylko w sek. 5 briefu.
+- **BRAK OBRAZU:** na Git nie ma jeszcze żadnego pliku tej klatki (dla wszystkich 67 klatek tak jest; kolumna nie powtarza tego w wierszach).
+
+Wszystkie ścieżki zaczynają się od katalogu głównego repo. „wynik X” to plik, który powstanie w kroku 0 lub w poprzednim bloku; istniejące pliki podaję z pełną ścieżką.
+
+## Tabela 0 — obrazy bazowe (krok 0)
+
+| Baza | Opis | Wejścia | Tryb | Zależy od | Pytania | Stan | Plik wyniku |
+|---|---|---|---|---|---|---|---|
+| B1 | sc. 9: pokój Very od strony drzwi, drzwi ZAMKNIĘTE, wolny pas przy prawej kwaterze okna (poprawiony widok_W) | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg`; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg` | 5.5 | — | Q55, Q56 | WSTRZYMANA (Q55, Q56) | `E01_SC09_BAZA_widok_od_drzwi.png` |
+| B2 | sc. 9: widok z narożnika przy regale, okno po lewej, bez ramy okna i parapetu na pierwszym planie | wynik B1; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_S.jpg` (tylko kąt kamery) | 5.5 | B1 | Q55, Q56 | WSTRZYMANA (Q55, Q56) | `E01_SC09_BAZA_widok_z_naroznika.png` |
+| FA | sc. 9: zdjęcie profilowe kontaktu w telefonie: Aga z dwiema małymi dziewczynkami w słonecznym parku (ECHO-230; wieku nie podajemy) | `media/referencje/postacie/AGA_dzis34_glowny.jpg` (tylko twarz i włosy) | 5.5 | — | — | GOTOWA | `E01_SC09_FOTO_Aga_z_dziewczynkami.png` |
+| BT1 | T−7: studio stacji 2 (ściana wideo ciemnoczerwono-grafitowa), studio PUSTE, bez tekstu | `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_N.jpg` | 5.5 | — | Q59 | WSTRZYMANA (Q59) | `E01_T07_BAZA_stacja2.png` |
+| BT2 | T−7: studio stacji 3 (ściana wideo ciemnoszaro-biała), z kierunku widok_W, studio PUSTE | `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_W.jpg` | 5.5 | — | Q59 | WSTRZYMANA (Q59) | `E01_T07_BAZA_stacja3.png` |
+| BT3 | T−7: apteka z pustym stojakiem na maseczki za lewą taflą witryny, bez krzyża i napisu | `media/referencje/miejsca/M12_APTEKA_KOLEJKA_glowny.jpg` | 5.5 | — | Q60, Q61 | WSTRZYMANA (Q60, Q61) | `E01_T07_BAZA_apteka_stojak.png` |
+| K1 | sc. 10: kuchnia wieczorem, kamera KA (plan ogólny jak M10_mirrored), 3 krzesła, bez krzesełka dziecięcego | `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/E01_SC07_UJ8-22_start_1920x1080.png` (wzorzec ciągłości: tylko pokój, kolor, światło) | 5.5 | — | — | GOTOWA | `E01_SC10_BAZA_kuchnia_wieczor_KA.png` |
+| K2 | sc. 10: kuchnia wieczorem, kamera KC od stołu na kuchenkę | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/E01_SC07_UJ8-30_start_1920x1080.png` (wzorzec ciągłości) | 5.5 | K1 | — | GOTOWA | `E01_SC10_BAZA_kuchnia_wieczor_KC.png` |
+| K3 | sc. 10: kuchnia nocą, kamera KA, przygaszona lampa, czarne okno ze światłami miasta | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/E01_SC07_UJ8-26_start_1920x1080.png` (wzorzec ciągłości) | 5.5 | K1 | — | GOTOWA | `E01_SC10_BAZA_kuchnia_noc_KA.png` |
+| BV1 | sc. 10: gabinet Very „przed” (3 ramki, półka z książkami, pudło A na biurku, pudło B i walizka), tylna ściana gładka, bez okna | brak obrazu wejściowego: opis z karty P3 A0.6 pkt 9 i sek. 1 | 5.5 | — | Q50 | WSTRZYMANA (Q50) | `E01_SC10_BAZA_gabinet_Very_przed.png` |
+| BV2 | sc. 10: gabinet Very „w trakcie” (1 ramka + 2 jaśniejsze ślady, półka w połowie pusta) | wynik BV1 | 5.5 | BV1 | Q50 | WSTRZYMANA (Q50) | `E01_SC10_BAZA_gabinet_Very_w_trakcie.png` |
+| BV3 | sc. 10: gabinet Very, widok na drzwi w prawej ścianie (otwarte do środka, skrzydło przy ścianie) | wynik BV1; wynik BV2 | 5.5 | BV1, BV2 | Q50 | WSTRZYMANA (Q50) | `E01_SC10_BAZA_gabinet_Very_drzwi.png` |
+| BV4 | sc. 10: gabinet Very, z boku na biurko z krzesłem przy prawym końcu | wynik BV1; wynik BV2 | 5.5 | BV1, BV2 | Q50 | WSTRZYMANA (Q50) | `E01_SC10_BAZA_gabinet_Very_z_boku.png` |
+
+BV1–BV4 dodatkowo wymagają akceptacji właściciela przed jakąkolwiek klatką gabinetu (ECHO-228, karta P3 A0.6 pkt 9); FA wymaga akceptacji wyglądu przed wideo UJ13-07 i UJ13-09 (ECHO-230).
+
+## Tabela A — scena 9 (Oslo, T−8), ujęcia UJ13-01…12
+
+| Nr | Klatka | Blok | Wejścia | Tryb | Stan | Zależy od | Źródło |
+|---|---|---|---|---|---|---|---|
+| 1 | UJ13-01 START | S9-01 | wynik B2; `media/referencje/postacie/VERA_dzis64_3_4_lewo.jpg`; `media/referencje/postacie/VERA_dzis64_glowny.jpg` | Flash | WSTRZYMANA (Q55, Q56) | B2; Q55; Q56 | KARTY_UJEC_scena8.md w. 190 |
+| 2 | UJ13-02 START | S9-02 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg` | Flash | GOTOWA | — | KARTY_UJEC_scena8.md w. 206 |
+| 3 | UJ13-03 START | S9-03 | wynik B2; `media/referencje/postacie/VERA_dzis64_3_4_lewo.jpg`; `media/referencje/postacie/VERA_dzis64_glowny.jpg` | Flash | WSTRZYMANA (Q55, Q56) | B2; Q55; Q56 | KARTY_UJEC_scena8.md w. 219 |
+| 4 | UJ13-04 START | S9-04 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg` (papier, blat, lampka) | Flash | WSTRZYMANA (Q55) | Q55 | KARTY_UJEC_scena8.md w. 232 |
+| 5 | UJ13-05 START | S9-05 | wynik B1 | Flash | WSTRZYMANA (Q55, Q56) | B1; Q55; Q56 | KARTY_UJEC_scena8.md w. 243 |
+| 6 | UJ13-06 START | S9-06 | wynik B2; `media/referencje/postacie/VERA_dzis64_3_4_lewo.jpg`; `media/referencje/postacie/VERA_dzis64_glowny.jpg` | Flash | WSTRZYMANA (Q55, Q56) | B2; Q55; Q56 | KARTY_UJEC_scena8.md w. 257 |
+| 7 | UJ13-07 START | S9-07 | wynik UJ13-06 START; wynik FA | Flash | WSTRZYMANA (Q55, Q56) | UJ13-06 START; FA; Q55; Q56 | KARTY_UJEC_scena8.md w. 270 |
+| 8 | UJ13-08 START | S9-08 | wynik B2; `media/referencje/postacie/VERA_dzis64_3_4_lewo.jpg`; `media/referencje/postacie/VERA_dzis64_glowny.jpg` | Flash | WSTRZYMANA (Q55, Q56) | B2; Q55; Q56 | KARTY_UJEC_scena8.md w. 284 |
+| 9 | UJ13-09 START | S9-09 | wynik UJ13-07 START; wynik B1 | Flash | WSTRZYMANA (Q55, Q56) | UJ13-07 START; B1; Q55; Q56 | KARTY_UJEC_scena8.md w. 297 |
+| 10 | UJ13-10 START | S9-10 | wynik B1; `media/referencje/postacie/VERA_dzis64_tyl.jpg`; `media/referencje/postacie/VERA_dzis64_sylwetka.jpg` | Flash | WSTRZYMANA (Q55, Q56) | B1; Q55; Q56 | KARTY_UJEC_scena8.md w. 315 |
+| 11 | UJ13-10 KONIEC | S9-10 | wynik UJ13-10 START; `media/referencje/postacie/VERA_dzis64_tyl.jpg`; `media/referencje/postacie/VERA_dzis64_sylwetka.jpg` | Flash | WSTRZYMANA (Q55, Q56) | UJ13-10 START; Q55; Q56 | KARTY_UJEC_scena8.md w. 315 |
+| 12 | UJ13-11 START | S9-11 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg`; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_widok_W.jpg` | Flash | WSTRZYMANA (Q56) | Q56 | KARTY_UJEC_scena8.md w. 336 |
+| 13 | UJ13-12 START | S9-12 | `media/referencje/postacie/VERA_dzis64_profil_lewo.jpg`; `media/referencje/postacie/VERA_dzis64_glowny.jpg`; `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg` (światła miasta) | Flash | GOTOWA | — | KARTY_UJEC_scena8.md w. 345 |
+
+## Tabela B — wstawka T−7, ujęcia UJ10-01…07
+
+| Nr | Klatka | Blok | Wejścia | Tryb | Stan | Zależy od | Źródło |
+|---|---|---|---|---|---|---|---|
+| 14 | UJ10-01 START | T7-01 | `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_N.jpg` | Flash | WSTRZYMANA (Q59, Q63) | Q59; Q63 | KARTY_UJEC_wstawka_T7.md w. 179 |
+| 15 | UJ10-02 START | T7-02 | wynik BT1 | Flash | WSTRZYMANA (Q59, Q63) | BT1; Q59; Q63 | KARTY_UJEC_wstawka_T7.md w. 195 |
+| 16 | UJ10-03 START | T7-03 | wynik BT2 | Flash | WSTRZYMANA (Q59, Q63) | BT2; Q59; Q63 | KARTY_UJEC_wstawka_T7.md w. 209 |
+| 17 | UJ10-04 START | T7-04 | `media/referencje/miejsca/M11_SZPITAL_WEJSCIE_KOLEJKA_widok_N.jpg` | Flash | WSTRZYMANA (Q60, Q61) | Q60; Q61 | KARTY_UJEC_wstawka_T7.md w. 219 |
+| 18 | UJ10-05 START | T7-05 | wynik BT3 | Flash | WSTRZYMANA (Q60, Q61) | BT3; Q60; Q61 | KARTY_UJEC_wstawka_T7.md w. 241 |
+| 19 | UJ10-06 START | T7-06 | `media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4` (kadr ok. 40 s i 47 s do wyciągnięcia, 0 USD, ECHO-260; osobnego obrazu telefonu nie ma) | Flash (ref. z filmu sc. 2) | WSTRZYMANA (Q54, Q65) | Q54; Q65 | KARTY_UJEC_wstawka_T7.md w. 260 |
+| 20 | UJ10-07 START | T7-07 | wynik UJ10-06 START; `media/referencje/postacie/KAROLINA_19_glowny.jpg`; `media/referencje/postacie/KAROLINA_19_3_4_prawo.jpg` (skóra, rękawy) | Flash | WSTRZYMANA (Q54, Q65) | UJ10-06 START; Q54; Q65 | KARTY_UJEC_wstawka_T7.md w. 277 |
+
+## Tabela C — scena 10 (przeszłość, kuchnia i gabinet), ujęcia UJ11-01…44
+
+| Nr | Klatka | Blok | Wejścia | Tryb | Stan | Zależy od | Źródło |
+|---|---|---|---|---|---|---|---|
+| 21 | UJ11-01 START | S10-01 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_tyl.jpg` | Flash | WSTRZYMANA (Q62, Q47) | Q62; Q47 | KARTY_UJEC_P3.md w. 383 |
+| 22 | UJ11-02 START | S10-02 | `media/blokP1/referencje/zatwierdzone_klatki_S5/E01_S05_gabinet_K1_od_drzwi.jpg` (przyjęta klatka z sc. 5); `media/referencje/miejsca/M04_UW_GABINET_DABROWSKIEGO_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_3_4_lewo.jpg`; `media/referencje/postacie/DOKTORANTKA_P3_27_glowny.jpg` | Flash | WSTRZYMANA (Q68, Q58) | Q68; Q58 | KARTY_UJEC_P3.md w. 395 |
+| 23 | UJ11-03 START | S10-03 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_widok_W.jpg`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q62, Q47) | Q62; Q47 | KARTY_UJEC_P3.md w. 413 |
+| 24 | UJ11-04 START | S10-04 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_tyl.jpg` | Flash | WSTRZYMANA (Q62, Q47) | Q62; Q47 | KARTY_UJEC_P3.md w. 422 |
+| 25 | UJ11-05 START | S10-05 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q47, Q49) | K1; Q47; Q49 | KARTY_UJEC_P3.md w. 432 |
+| 26 | UJ11-06 START | S10-06 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q49) | K1; Q47; Q49 | KARTY_UJEC_P3.md w. 447 |
+| 27 | UJ11-07 START | S10-07 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q49) | K1; Q47; Q49 | KARTY_UJEC_P3.md w. 460 |
+| 28 | UJ11-08a START | S10-08 | wynik K2; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q49) | K2; Q49 | KARTY_UJEC_P3.md w. 470 |
+| 29 | UJ11-08b START | S10-09 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q64, Q49) | K1; Q47; Q64; Q49 | KARTY_UJEC_P3.md w. 482 |
+| 30 | UJ11-08b KONIEC | S10-09 | wynik UJ11-08b START; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q47, Q64, Q49) | UJ11-08b START; Q47; Q64; Q49 | KARTY_UJEC_P3.md w. 482 |
+| 31 | UJ11-09 START | S10-10 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q49) | K1; Q49 | KARTY_UJEC_P3.md w. 497 |
+| 32 | UJ11-10 START | S10-11 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q49) | K1; Q47; Q49 | KARTY_UJEC_P3.md w. 506 |
+| 33 | UJ11-11 START | S10-12 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q64, Q49) | K1; Q64; Q49 | KARTY_UJEC_P3.md w. 517 |
+| 34 | UJ11-12 START | S10-13 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q49) | K1; Q47; Q49 | KARTY_UJEC_P3.md w. 530 |
+| 35 | UJ11-13 START | S10-14 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q49) | K1; Q49 | KARTY_UJEC_P3.md w. 539 |
+| 36 | UJ11-14 START | S10-15 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q49) | K1; Q47; Q49 | KARTY_UJEC_P3.md w. 546 |
+| 37 | UJ11-15 START | S10-16 | wynik K1; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q64, Q49) | K1; Q47; Q64; Q49 | KARTY_UJEC_P3.md w. 553 |
+| 38 | UJ11-16 START | S10-17 | wynik K3; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q47, Q58, Q49) | K3; Q47; Q58; Q49 | KARTY_UJEC_P3.md w. 562 |
+| 39 | UJ11-17 START | S10-18 | wynik K3; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q49) | K3; Q47; Q49 | KARTY_UJEC_P3.md w. 572 |
+| 40 | UJ11-18 START | S10-19 | wynik K3; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_3_4_lewo.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_tyl.jpg` | Flash | WSTRZYMANA (Q58) | K3; Q58 | KARTY_UJEC_P3.md w. 580 |
+| 41 | UJ11-19 START | S10-20 | wynik K3; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q49) | K3; Q47; Q49 | KARTY_UJEC_P3.md w. 592 |
+| 42 | UJ11-20 START | S10-21 | wynik K3; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q58) | K3; Q58 | KARTY_UJEC_P3.md w. 600 |
+| 43 | UJ11-21 START | S10-22 | wynik K3; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q58) | K3; Q58 | KARTY_UJEC_P3.md w. 607 |
+| 44 | UJ11-22 START | S10-23 | wynik K3; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q49) | K3; Q47; Q49 | KARTY_UJEC_P3.md w. 618 |
+| 45 | UJ11-23 START | S10-24 | wynik K3; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q49) | K3; Q47; Q49 | KARTY_UJEC_P3.md w. 623 |
+| 46 | UJ11-24 START | S10-25 | wynik K3; `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png`; `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg`; `media/referencje/postacie/DABROWSKI_P3_55_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q58) | K3; Q58 | KARTY_UJEC_P3.md w. 638 |
+| 47 | UJ11-25 START | S10-26 | wynik K3 | Flash | GOTOWA | K3 | KARTY_UJEC_P3.md w. 645 |
+| 48 | UJ11-26 START | S10-27 | wynik BV1; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV1; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 651 |
+| 49 | UJ11-27 START | S10-28 | wynik BV1; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q69, Q49) | BV1; Q47; Q50; Q69; Q49 | KARTY_UJEC_P3.md w. 659 |
+| 50 | UJ11-28 START | S10-29 | wynik BV3; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q50, Q49) | BV3; Q50; Q49 | KARTY_UJEC_P3.md w. 666 |
+| 51 | UJ11-29 START | S10-30 | wynik BV3; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q50, Q49) | BV3; Q50; Q49 | KARTY_UJEC_P3.md w. 674 |
+| 52 | UJ11-30 START | S10-31 | wynik BV2; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV2; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 684 |
+| 53 | UJ11-31 START | S10-32 | wynik BV3; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q50, Q49) | BV3; Q50; Q49 | KARTY_UJEC_P3.md w. 695 |
+| 54 | UJ11-32 START | S10-33 | wynik BV2; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV2; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 704 |
+| 55 | UJ11-33 START | S10-34 | wynik BV3; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q50, Q49) | BV3; Q50; Q49 | KARTY_UJEC_P3.md w. 713 |
+| 56 | UJ11-34 START | S10-35 | wynik BV2; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV2; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 721 |
+| 57 | UJ11-35 START | S10-36 | wynik BV4; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV4; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 731 |
+| 58 | UJ11-35 KONIEC | S10-36 | wynik UJ11-35 START; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | UJ11-35 START; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 731 |
+| 59 | UJ11-36 START | S10-37 | wynik BV4; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q50, Q49) | BV4; Q50; Q49 | KARTY_UJEC_P3.md w. 743 |
+| 60 | UJ11-37 START | S10-38 | wynik BV2; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV2; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 753 |
+| 61 | UJ11-38 START | S10-39 | wynik BV3; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q50, Q49) | BV3; Q50; Q49 | KARTY_UJEC_P3.md w. 760 |
+| 62 | UJ11-39 START | S10-40 | wynik BV2; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV2; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 769 |
+| 63 | UJ11-40 START | S10-41 | wynik BV4; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV4; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 779 |
+| 64 | UJ11-41 START | S10-42 | wynik BV3; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q50, Q49) | BV3; Q50; Q49 | KARTY_UJEC_P3.md w. 784 |
+| 65 | UJ11-42 START | S10-43 | wynik BV2; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV2; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 792 |
+| 66 | UJ11-43 START | S10-44 | wynik BV4; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV4; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 801 |
+| 67 | UJ11-44 START | S10-45 | wynik BV2; wynik BV4; `media/referencje/postacie/VERA_P3_49_glowny.jpg`; `media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg`; `media/referencje/postacie/AGA_P3_19_glowny.jpg`; `media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg` | Flash | WSTRZYMANA (Q47, Q50, Q49) | BV2; BV4; Q47; Q50; Q49 | KARTY_UJEC_P3.md w. 806 |
+
+## Podsumowanie liczb
+
+| Zakres | START | KONIEC | Razem | GOTOWA | WSTRZYMANA |
+|---|---|---|---|---|---|
+| sc. 9 | 12 | 1 | 13 | 2 | 11 |
+| wstawka T−7 | 7 | 0 | 7 | 0 | 7 |
+| sc. 10 | 45 | 2 | 47 | 1 | 46 |
+| **Razem** | 64 | 3 | 67 | 3 | 64 |
+
+Bazy: 13, z tego GOTOWE 4 (FA, K1, K2, K3), WSTRZYMANE 9.
+
+## Pytania o wygląd i liczba zależnych pozycji
+
+| Pytanie | Sprawa | Wariant domyślny ARK | Klatki | Bazy |
+|---|---|---|---|---|
+| Q47 | kolor włosów Very w sc. 10 | A: jasne z siwizną | 30 | 0 |
+| Q49 | ten sam strój Very i Agi w kuchni i w gabinecie | A: ten sam strój | 38 | 0 |
+| Q50 | liczba ramek na ścianie gabinetu Very | A: 3 ramki, potem 1 i 2 jasne ślady | 20 | 4 |
+| Q54 | wygląd telefonu Karoliny | A: jak w gotowym filmie sc. 2 | 2 | 0 |
+| Q55 | liczba wydruków na biurku Very | A: 3 stosy + zszyty wydruk + plik kartek + telefon | 10 | 2 |
+| Q56 | biała podświetlona wieża za oknem Very | A: zostaje | 10 | 2 |
+| Q58 | strój Marka w sc. 10 | A: granatowy sweter w serek | 6 | 0 |
+| Q59 | puste studio na ekranach TV | A: puste studio | 3 | 2 |
+| Q60 | zielony krzyż i znak szpitala (bez napisów) | A: bez symboli | 2 | 1 |
+| Q61 | pora dnia kolejek (dzień) | A: dzień | 2 | 1 |
+| Q62 | które drzwi na korytarzu to gabinet Marka | A: drugie po prawej | 3 | 0 |
+| Q63 | „kilka ekranów” jako seria trzech ujęć albo podzielony ekran | A: seria trzech ujęć | 3 | 0 |
+| Q64 | położenie ścierki po przeniesieniu garnka | A: złożona na stole obok garnka | 4 | 0 |
+| Q65 | tło za Karoliną o 18:23 | A: ciemne, nieostre tło | 2 | 0 |
+| Q68 | gabinet Marka po latach bez zmian | A: bez zmian | 1 | 0 |
+| Q69 | zdjęcie zdejmowane ze ściany „tyłem do kamery” | A: kamera z boku wzdłuż ściany | 1 | 0 |
+
+Zgodność z arkuszem (kontrola): Q47 = 30 klatek (arkusz: „28 klatek (+2 końcowe)”), Q58 = 6, Q62 = 3, Q59 = 3 klatki + 2 bazy, Q60 = 2 klatki + 1 baza, Q61 = 2 + 1, Q63 = 3, Q65 = 2, Q68 = 1, Q54 = 2 klatki T−7, Q56 = 2 bazy. Rozbieżności (Q55, Q56 w sc. 9) opisane w sek. 6 briefu.
+
+## Zależności zewnętrzne spoza pytań
+- BV1–BV4 (akceptacja właściciela, ECHO-228): bramka dla 20 klatek UJ11-26…44 (z UJ11-35 KONIEC).
+- FA (akceptacja wyglądu, ECHO-230): UJ13-07 i UJ13-09 powstają jako TYMCZASOWE; odrzucenie FA unieważnia je (zasada TYMCZASOWA z ECHO-261).
+- Zdolność Flash do 16:9 w pełnej rozdzielczości: jeśli test pierwszej klatki tego nie potwierdzi, powrót do właściciela z wynikiem, bez cichego przełączenia (ECHO-257).
+
