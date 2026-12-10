@@ -111,6 +111,10 @@ Download each image when a block's „Dołącz” field names it. You may also d
 | 16 koniec | UJ8-17 | B1, 16 start | B1, 16 start | gotowy |
 | 17 | UJ8-18 | B1 | B1 | gotowy |
 | 20 | UJ8-21 | — | — | gotowy |
+| 24 | UJ8-25 | — | — | gotowy |
+| 26 start | UJ8-27 | — | — | gotowy |
+| 26 koniec | UJ8-27 | 26 start | 26 start | gotowy |
+| 27 | UJ8-28 | — | — | gotowy |
 | 30 | UJ9-01 | — | — | gotowy |
 | 32 start | UJ9-03 | — | — | gotowy |
 | 32 koniec | UJ9-03 | 32 start | 32 start | gotowy |
@@ -129,7 +133,7 @@ Download each image when a block's „Dołącz” field names it. You may also d
 | 43 | UJ9-15 | — | — | gotowy |
 | 45 | UJ9-17 | 43 | 43 | gotowy |
 
-5. **Table B — not from this file.** (00) The row B2 („ZASTĄPIONY przez M10_mirrored”): never make it; the kitchen base is `M10_mirrored.png` of item 3. (0) The 4 rows with status „PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2” (blocks 9, 21, 25, 29) are ACCEPTED frames and continuity patterns: never generate, edit or retouch them; the only task is the export of item 4 a, to the `_1920x1080` file named in the row. (1) The 10 rows with status „W PACZCE POPRAWEK 01 — sekcja 3.x” (blocks 1, 4, 10, 11, 19, 22 start, 22 koniec, 23 start, 31, 44) are made now, WYŁĄCZNIE according to fix package 01, the section 3.x named in the row (item 4 b). The script that writes this table puts „WSTRZYMANY — czeka na:” only in front of a status that is a hold (block 18, the small-Aga rows of item (2), the end frame of block 23); the rows of (00), (0) and (1) carry their own status without that label (ZASTĄPIONY, PRZYJĘTY, W PACZCE POPRAWEK 01) and are simply „not from this file”. [PORZADKI-sc7-sc8-01: było „puts „WSTRZYMANY — czeka na:” in front of every table B status; for the rows of (00), (0) and (1) it only means „not from this file”” → jest: the label only for holds.] (2) You do NOT make any row of table B from this instruction or from its brief block: the rows of (0) are only exported and the rows of (1) come only from package 01; every other row (block 18, which needs the accepted `E01_SC07_UJ8-01_start_v3.png`, and the small-Aga rows) waits until the owner sends a new instruction. [D6B r2: było „**Skip** blocks marked **WSTRZYMANE** (small Aga, decision D2). In block 23 make only the start frame; its end frame is held.” → jest: table B, generated from the brief headers, BG-04/BG-05. INSTRUKCJA-sc8-SPOJNOSC r2: było one item that said both „Do NOT make these frames” and „make them ONLY from package 01” → jest: two separate sentences (1) and (2).]
+5. **Table B — not from this file.** (00) The row B2 („ZASTĄPIONY przez M10_mirrored”): never make it; the kitchen base is `M10_mirrored.png` of item 3. (0) The 4 rows with status „PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2” (blocks 9, 21, 25, 29) are ACCEPTED frames and continuity patterns: never generate, edit or retouch them; the only task is the export of item 4 a, to the `_1920x1080` file named in the row. (1) The 10 rows with status „W PACZCE POPRAWEK 01 — sekcja 3.x” (blocks 1, 4, 10, 11, 19, 22 start, 22 koniec, 23 start, 31, 44) are made now, WYŁĄCZNIE according to fix package 01, the section 3.x named in the row (item 4 b). The script that writes this table puts „WSTRZYMANY — czeka na:” only in front of a status that is a hold (block 18, the end frame of block 23 and block 28 — see item (2)); the rows of (00), (0) and (1) carry their own status without that label (ZASTĄPIONY, PRZYJĘTY, W PACZCE POPRAWEK 01) and are simply „not from this file”. [PORZADKI-sc7-sc8-01: było „puts „WSTRZYMANY — czeka na:” in front of every table B status; for the rows of (00), (0) and (1) it only means „not from this file”” → jest: the label only for holds.] (2) You do NOT make any row of table B from this instruction or from its brief block: the rows of (0) are only exported and the rows of (1) come only from package 01; every other row (block 18, which needs the accepted `E01_SC07_UJ8-01_start_v3.png`; the end frame of block 23 = UJ8-24 KONIEC and block 28 = UJ8-29, which need the accepted `E01_SC07_UJ8-24_start_v2.png` of package 01 §3.8) waits until the owner sends a new instruction. Small-Aga blocks 24 (UJ8-25), 26 (UJ8-27) and 27 (UJ8-28) are in table A: attach the approved small-Aga references A–D named in their „Dołącz” field. [GRAF-sc7-D2-BRIEF r1, ECHO-246: było „(the small-Aga rows of item (2), the end frame of block 23)” and „every other row (block 18 …, and the small-Aga rows) waits” → jest: small-Aga references A–D approved; only UJ8-24 KONIEC and UJ8-29 still wait, for the accepted UJ8-24 START v2.] [D6B r2: było „**Skip** blocks marked **WSTRZYMANE** (small Aga, decision D2). In block 23 make only the start frame; its end frame is held.” → jest: table B, generated from the brief headers, BG-04/BG-05. INSTRUKCJA-sc8-SPOJNOSC r2: było one item that said both „Do NOT make these frames” and „make them ONLY from package 01” → jest: two separate sentences (1) and (2).]
 
 <!-- MACIERZ-WSTRZYMANE -->
 | Blok | Ujęcie | Dołącza wynik bloku | Dziedziczy decyzje z | Status |
@@ -146,13 +150,9 @@ Download each image when a block's „Dołącz” field names it. You may also d
 | 22 start | UJ8-23 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
 | 22 koniec | UJ8-23 | 22 start | 22 start | W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
 | 23 start | UJ8-24 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam |
-| 23 koniec | UJ8-24 | 23 start | 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 24 | UJ8-25 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 23 koniec | UJ8-24 | 23 start | 23 start | WSTRZYMANY — czeka na: przyjęcie `E01_SC07_UJ8-24_start_v2.png` z paczki poprawek 01, sekcja 3.8 |
 | 25 | UJ8-26 | — | — | PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-26_start_1920x1080.png` |
-| 26 start | UJ8-27 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 26 koniec | UJ8-27 | 26 start | 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 27 | UJ8-28 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 28 | UJ8-29 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 28 | UJ8-29 | 23 start | 23 start | WSTRZYMANY — czeka na: przyjęcie `E01_SC07_UJ8-24_start_v2.png` z paczki poprawek 01, sekcja 3.8 |
 | 29 | UJ8-30 | — | — | PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-30_start_1920x1080.png` |
 | 31 | UJ9-02 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.9, prompt tylko tam |
 | 44 | UJ9-16 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.10, prompt tylko tam |

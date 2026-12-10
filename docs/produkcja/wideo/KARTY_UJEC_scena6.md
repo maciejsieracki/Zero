@@ -212,13 +212,13 @@ briefu, z kolumną Status i dziedziczeniem statusów (BG-05); zasady w briefie s
 | 22 start | UJ8-23 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
 | 22 koniec | UJ8-23 | 22 start | 22 start | W PACZCE POPRAWEK 01 — sekcja 3.6 start, 3.7 koniec, prompt tylko tam |
 | 23 start | UJ8-24 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.8, prompt tylko tam |
-| 23 koniec | UJ8-24 | 23 start | 23 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 24 | UJ8-25 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 23 koniec | UJ8-24 | 23 start | 23 start | WSTRZYMANY — czeka na: przyjęcie `E01_SC07_UJ8-24_start_v2.png` z paczki poprawek 01, sekcja 3.8 |
+| 24 | UJ8-25 | — | — | gotowy |
 | 25 | UJ8-26 | — | — | PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-26_start_1920x1080.png` |
-| 26 start | UJ8-27 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 26 koniec | UJ8-27 | 26 start | 26 start | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 27 | UJ8-28 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
-| 28 | UJ8-29 | — | — | WSTRZYMANY — czeka na: zaakceptowany obraz wzorcowy małej Agi — ECHO-223; D2 rozstrzygnięte |
+| 26 start | UJ8-27 | — | — | gotowy |
+| 26 koniec | UJ8-27 | 26 start | 26 start | gotowy |
+| 27 | UJ8-28 | — | — | gotowy |
+| 28 | UJ8-29 | 23 start | 23 start | WSTRZYMANY — czeka na: przyjęcie `E01_SC07_UJ8-24_start_v2.png` z paczki poprawek 01, sekcja 3.8 |
 | 29 | UJ8-30 | — | — | PRZYJĘTY — nie generować; tylko eksport wg paczki poprawek 01 §2 → `E01_SC07_UJ8-30_start_1920x1080.png` |
 | 30 | UJ9-01 | — | — | gotowy |
 | 31 | UJ9-02 | — | — | W PACZCE POPRAWEK 01 — sekcja 3.9, prompt tylko tam |
