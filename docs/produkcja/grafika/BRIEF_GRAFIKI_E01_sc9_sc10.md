@@ -1,10 +1,10 @@
-# Brief grafiki E01 — sceny 9 (z wstawką T−7) i 10: klatki START/KONIEC pod zdjęcia przez API (runda 1)
+# Brief grafiki E01 — sceny 9 (z wstawką T−7) i 10: klatki START/KONIEC pod zdjęcia przez API (runda 2)
 
 Pakiet przygotowawczy dla generacji obrazów przez API (ECHO-237, ECHO-254, ECHO-257). Ten plik niczego nie generuje i nic nie kosztuje; szacunek kosztu jest w sek. 7. Wyzwalacz: ECHO-271 (właściciel, 2026-12-10: po scenach 7–8 przygotować scenariusz sc. 9–10 pod zdjęcia). Wzór formatu: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md` i `media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md`; lista klatek ze stanem: `docs/produkcja/grafika/INWENTARZ_sc9_sc10.md`.
 
 - **Sceny (numery w filmie):** scena 9 = dawna scena 8 (Vera w Oslo, ujęcia `UJ13-01…12`, karta `docs/produkcja/wideo/KARTY_UJEC_scena8.md`); wstawka T−7 (bez numeru, po scenie 9; `UJ10-01…07`, karta `docs/produkcja/wideo/KARTY_UJEC_wstawka_T7.md`); scena 10 = dawny blok P3 (`UJ11-01…44`, karta `docs/produkcja/wideo/KARTY_UJEC_P3.md`, nadrzędna A0.6) — wg `docs/produkcja/NUMERACJA_SCEN_E01.md`.
 - **Liczby:** 64 ujęcia (12 + 7 + 45) = 64 klatki START; 3 klatki KONIEC (UJ13-10, UJ11-08b, UJ11-35); razem **67 klatek** i **13 obrazów bazowych** (B1, B2, FA, BT1–BT3, K1–K3, BV1–BV4). Suma zgadza się z kartami (inwentarz, nagłówek).
-- **Status w jednym zdaniu:** 3 klatek i 4 baz GOTOWYCH; 64 klatek i 9 baz WSTRZYMANYCH z numerami pytań o wygląd (sek. 5).
+- **Status w jednym zdaniu (r2):** od razu, bez pytań i bez odbioru referencji, można robić 3 bazy (K1–K3) i 1 klatkę (UJ11-25); 66 klatek i 10 baz WSTRZYMANYCH: z tego 4 klatki tylko przez pytania właściciela, 2 tylko przez nieprzyjęte referencje, 60 przez jedno i drugie (sek. 2 i 5).
 - **Stare briefy** `BRIEF_GRAFIKI_E01_sc9_T7.md` i `BRIEF_GRAFIKI_E01_sc10_P3.md` zawierają pełne prompty dla zewnętrznego czatu. Ten brief nie powtarza promptów: opisuje kadr, wejścia, tryb narzędzia i zależności, a treść promptu bierze się z karty (sek. 4) i z odpowiedniego bloku starego briefu (kolumna „prompt źródłowy”). Tam, gdzie się różnią, nadrzędny jest ten brief co do statusu, modelu i wejść.
 
 ## 1. Zasady, które obowiązują w każdej klatce
@@ -19,37 +19,37 @@ Pakiet przygotowawczy dla generacji obrazów przez API (ECHO-237, ECHO-254, ECHO
 
 ## 2. Plan ponownego użycia referencji (ECHO-259, ECHO-260)
 
-Stan: „ISTNIEJE” = plik jest w repo. Odbiór formalny referencji postaci i miejsc spoza sc. 7–8 nie jest zapisany w `autobot/DECYZJE.md`; Evaluator potwierdza zgodność na pierwszej klatce z danym obiektem (nowe referencje nie powstają, dopóki ta kontrola nie wskaże braku).
+Stan (ECHO-259): „przyjęta (źródło)” albo „NIEPRZYJĘTA”. Przyjęta jest referencja, która była wejściem materiału zaakceptowanego przez właściciela, ze śladem w `autobot/DECYZJE.md`. Samo istnienie pliku w `media/referencje/` nie jest odbiorem (ECHO-079 pkt 3; ECHO-263 obejmuje tylko komplet sc. 7–8). Pełna tabela stanów ze źródłami: `docs/produkcja/grafika/INWENTARZ_sc9_sc10.md`, sek. „Stan referencji”. Klatka lub baza z nieprzyjętym wejściem ma stan WSTRZYMANA z powodem „wejście nieprzyjęte”; Evaluator na pierwszej klatce nadal sprawdza zgodność, ale nie zastępuje to odbioru.
 
 ### 2.1 Postacie
 
 | Postać | Gdzie w sc. 9–10 | Referencja (ścieżka) | Stan | Decyzja |
 |---|---|---|---|---|
-| Vera dzisiejsza | sc. 9, UJ13-01, -03, -06, -08, -10, -12 | `media/referencje/postacie/VERA_dzis64_glowny.jpg, _3_4_lewo, _profil_lewo, _tyl, _sylwetka` | ISTNIEJE; twarz porównywana z kadrem filmu sc. 1 (ok. 32 s) `media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4` | użyć; innych wieków Very (`VERA_P1_24`, `VERA_P2_35`, `VERA_P3_49`, `VERA_P4_52`) nie używać w sc. 9 |
-| Vera z przeszłości (sc. 10) | sc. 10, kuchnia i gabinet | `media/referencje/postacie/VERA_P3_49_glowny.jpg, _3_4_prawo, _tyl` | ISTNIEJE | użyć; nie kopiować twarzy ani stroju z klatek sc. 7 |
-| Aga w sc. 10 | sc. 10 | `media/referencje/postacie/AGA_P3_19_glowny.jpg, _3_4_lewo, _tyl` | ISTNIEJE | użyć |
-| Aga na zdjęciu FA | sc. 9, UJ13-07, -09 (zdjęcie w telefonie) | `media/referencje/postacie/AGA_dzis34_glowny.jpg (tylko twarz i włosy)` | ISTNIEJE | użyć; ubranie zwykłe, bez fartucha |
+| Vera dzisiejsza | sc. 9, UJ13-01, -03, -06, -08, -10, -12 | `media/referencje/postacie/VERA_dzis64_glowny.jpg, _3_4_lewo, _profil_lewo, _tyl, _sylwetka` | NIEPRZYJĘTA; twarz porównywana z kadrem filmu sc. 1 (ok. 32 s) `media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4` | użyć; innych wieków Very (`VERA_P1_24`, `VERA_P2_35`, `VERA_P3_49`, `VERA_P4_52`) nie używać w sc. 9 |
+| Vera z przeszłości (sc. 10) | sc. 10, kuchnia i gabinet | `media/referencje/postacie/VERA_P3_49_glowny.jpg, _3_4_prawo, _tyl` | NIEPRZYJĘTA | użyć; nie kopiować twarzy ani stroju z klatek sc. 7 |
+| Aga w sc. 10 | sc. 10 | `media/referencje/postacie/AGA_P3_19_glowny.jpg, _3_4_lewo, _tyl` | NIEPRZYJĘTA | użyć |
+| Aga na zdjęciu FA | sc. 9, UJ13-07, -09 (zdjęcie w telefonie) | `media/referencje/postacie/AGA_dzis34_glowny.jpg (tylko twarz i włosy)` | NIEPRZYJĘTA (przyjęte są tylko widoki 3_4 i tył, sc. 4, ECHO-119) | użyć; ubranie zwykłe, bez fartucha |
 | Dwie młode dziewczynki | tylko zdjęcie FA | `brak` | BRAK referencji | nowa (ECHO-260 a); powstaje w FA w 5.5, wygląd do akceptacji właściciela (ECHO-230); wieku nie podajemy |
-| Marek Dąbrowski w sc. 10 | UJ11-02, -16, -18, -20, -21, -24 | `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg, _3_4_lewo, _tyl` | ISTNIEJE; strój zależy od Q58 | użyć po odpowiedzi Q58 |
-| Doktorantka | tylko UJ11-02 | `media/referencje/postacie/DOKTORANTKA_P3_27_glowny.jpg, _3_4_prawo` | ISTNIEJE | użyć |
-| Karolina (dłonie) | T−7, UJ10-07 | `media/referencje/postacie/KAROLINA_19_glowny.jpg, _3_4_prawo` | ISTNIEJE | użyć; twarz i włosy poza kadrem |
+| Marek Dąbrowski w sc. 10 | UJ11-02, -16, -18, -20, -21, -24 | `media/referencje/postacie/DABROWSKI_P3_55_glowny.jpg, _3_4_lewo, _tyl` | NIEPRZYJĘTA; strój zależy od Q58 | użyć po odpowiedzi Q58 |
+| Doktorantka | tylko UJ11-02 | `media/referencje/postacie/DOKTORANTKA_P3_27_glowny.jpg, _3_4_prawo` | NIEPRZYJĘTA | użyć |
+| Karolina (dłonie) | T−7, UJ10-07 | `media/referencje/postacie/KAROLINA_19_glowny.jpg, _3_4_prawo` | `_glowny`: przyjęta (źródło: sc. 2, ECHO-110, ECHO-121); `_3_4_prawo`: NIEPRZYJĘTA | użyć; twarz i włosy poza kadrem |
 | Statyści kolejek | UJ10-04 (13 osób), UJ10-05 (6 osób) | `brak` | nie wymagają referencji (daleko, tył i profil) | opis słowny; nikt w oliwkowej kurtce ani swetrze z naszywką |
 
 ### 2.2 Pomieszczenia i rekwizyty
 
 | Miejsce | Gdzie | Referencja (ścieżka) | Stan | Decyzja |
 |---|---|---|---|---|
-| Pokój Very w Oslo (M17) | sc. 9 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg, _widok_W, _widok_S` | ISTNIEJE; drzwi uchylone, wąski pas przy oknie, widok_S z ramą okna na pierwszym planie (karta A0.3 pkt 2) | nowe widoki B1 i B2 (ECHO-260 b) z M17 jako wejściem; `widok_N` i `widok_E` nie używać |
-| Studio TV (M08) | T−7, UJ10-01…03 | `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_N.jpg, _widok_W` | ISTNIEJE; stacje 2 i 3 nie istnieją | stacja 1 = oryginał; BT1 i BT2 = nowe warianty ścian wideo. Kandydat do sprawdzenia: klatki wstawki T−10 `media/wstawkaT10/klatki/T10-01_start.jpg` |
-| Wejście szpitala (M11) | T−7, UJ10-04 | `media/referencje/miejsca/M11_SZPITAL_WEJSCIE_KOLEJKA_widok_N.jpg` | ISTNIEJE | użyć bez zmian (kartki na szybach puste); `glowny` i `widok_W` nie używać (murek w rogu) |
-| Apteka (M12) | T−7, UJ10-05 | `media/referencje/miejsca/M12_APTEKA_KOLEJKA_glowny.jpg` | ISTNIEJE bez stojaka | BT3 = nowy widok z pustym stojakiem |
-| Korytarz wydziału (M03) | sc. 10, UJ11-01, -03, -04 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_glowny.jpg, _widok_N, _widok_W` | ISTNIEJE | użyć; drzwi gabinetu wg Q62 |
-| Gabinet Marka (M04) | sc. 10, UJ11-02 | `media/referencje/miejsca/M04_UW_GABINET_DABROWSKIEGO_glowny.jpg; przyjęta klatka sc. 5 `media/blokP1/referencje/zatwierdzone_klatki_S5/E01_S05_gabinet_K1_od_drzwi.jpg`` | ISTNIEJE | użyć obu jako wejścia (ECHO-260); gabinet po latach wg Q68 |
-| Kuchnia (M10) | sc. 10, UJ11-05…25 | `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png` | ISTNIEJE (pochodna, PRZYJĘTA w sc. 7–8) | K1–K3 = nowe widoki (kamery KA, KC, noc); wzorce: UJ8-22, UJ8-26, UJ8-30 (eksporty HD w `media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/`) |
+| Pokój Very w Oslo (M17) | sc. 9 | `media/referencje/miejsca/M17_OSLO_MIESZKANIE_VERY_glowny.jpg, _widok_W, _widok_S` | NIEPRZYJĘTA; drzwi uchylone, wąski pas przy oknie, widok_S z ramą okna na pierwszym planie (karta A0.3 pkt 2) | nowe widoki B1 i B2 (ECHO-260 b) z M17 jako wejściem; `widok_N` i `widok_E` nie używać |
+| Studio TV (M08) | T−7, UJ10-01…03 | `media/referencje/miejsca/M08_STUDIO_TV_INFORMACYJNE_widok_N.jpg, _widok_W` | przyjęta (źródło: ECHO-187, ECHO-196, wstawka T−10); stacje 2 i 3 nie istnieją | stacja 1 = oryginał; BT1 i BT2 = nowe warianty ścian wideo. Klatki wstawki T−10 (przyjęte, ECHO-187) `media/wstawkaT10/klatki/T10-01_start.jpg` |
+| Wejście szpitala (M11) | T−7, UJ10-04 | `media/referencje/miejsca/M11_SZPITAL_WEJSCIE_KOLEJKA_widok_N.jpg` | NIEPRZYJĘTA | użyć bez zmian (kartki na szybach puste); `glowny` i `widok_W` nie używać (murek w rogu) |
+| Apteka (M12) | T−7, UJ10-05 | `media/referencje/miejsca/M12_APTEKA_KOLEJKA_glowny.jpg` | NIEPRZYJĘTA (i bez stojaka) | BT3 = nowy widok z pustym stojakiem |
+| Korytarz wydziału (M03) | sc. 10, UJ11-01, -03, -04 | `media/referencje/miejsca/M03_UW_KORYTARZ_WYDZIALU_glowny.jpg, _widok_N, _widok_W` | `_glowny`, `_widok_W`: przyjęta (źródło: sc. 5, ECHO-144); `_widok_N`: NIEPRZYJĘTA | użyć; drzwi gabinetu wg Q62 |
+| Gabinet Marka (M04) | sc. 10, UJ11-02 | `media/referencje/miejsca/M04_UW_GABINET_DABROWSKIEGO_glowny.jpg; przyjęta klatka sc. 5 `media/blokP1/referencje/zatwierdzone_klatki_S5/E01_S05_gabinet_K1_od_drzwi.jpg`` | przyjęta (źródło: ECHO-134, ECHO-144, README zatwierdzone_klatki_S5) | użyć obu jako wejścia (ECHO-260); gabinet po latach wg Q68 |
+| Kuchnia (M10) | sc. 10, UJ11-05…25 | `media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png` | przyjęta (pochodna, źródło: DECYZJE w. 969, 1085–1089, ECHO-263) | K1–K3 = nowe widoki (kamery KA, KC, noc); wzorce: UJ8-22, UJ8-26, UJ8-30 (eksporty HD w `media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/`) |
 | Gabinet Very (nowa lokacja) | sc. 10, UJ11-26…44 | `brak` | BRAK | nowa (ECHO-260 a, ECHO-228 B): BV1–BV4 w 5.5, do akceptacji właściciela; liczba ramek wg Q50 |
 | Okno kuchni z widokiem na Warszawę nocą | UJ11-25 | `wynik K3` | pochodna K3 | Flash na K3; bez szyldów i ludzi |
 | Telefon Karoliny | T−7, UJ10-06, -07 | `kadr z filmu sc. 2 (ok. 40 s i 47 s): `media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4`` | kadr do wyciągnięcia (0 USD); wygląd rozstrzyga Q54 | po Q54 = A: kadr z filmu jako referencja; inaczej nowa referencja w 5.5 |
-| Pokój Karoliny (M16) | tło UJ10-06/-07 tylko jeśli Q65 ≠ A | `media/referencje/miejsca/M16_POKOJ_KAROLINY_glowny.jpg` | ISTNIEJE | nie używany w wariancie domyślnym (nieostre ciemne tło) |
+| Pokój Karoliny (M16) | tło UJ10-06/-07 tylko jeśli Q65 ≠ A | `media/referencje/miejsca/M16_POKOJ_KAROLINY_glowny.jpg` | NIEPRZYJĘTA | nie używany w wariancie domyślnym (nieostre ciemne tło) |
 
 ## 3. Krok 0 — obrazy bazowe
 
@@ -63,7 +63,7 @@ Wszystkie w Seedream 5.5 (ECHO-257). Kolejność w ramach kroku: FA, K1 → K2, 
 | Tryb | Seedream 5.5 |
 | Zależy od | — |
 | Pytania | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: M17) |
 | Plik wyniku | `E01_SC09_BAZA_widok_od_drzwi.png` |
 | Prompt źródłowy | `BRIEF_GRAFIKI_E01_sc9_T7.md` blok B1 |
 
@@ -75,7 +75,7 @@ Wszystkie w Seedream 5.5 (ECHO-257). Kolejność w ramach kroku: FA, K1 → K2, 
 | Tryb | Seedream 5.5 |
 | Zależy od | B1 |
 | Pytania | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: M17) |
 | Plik wyniku | `E01_SC09_BAZA_widok_z_naroznika.png` |
 | Prompt źródłowy | tamże blok B2 |
 
@@ -87,7 +87,7 @@ Wszystkie w Seedream 5.5 (ECHO-257). Kolejność w ramach kroku: FA, K1 → K2, 
 | Tryb | Seedream 5.5 |
 | Zależy od | — |
 | Pytania | — |
-| Stan | GOTOWA |
+| Stan | WSTRZYMANA (wejście nieprzyjęte: AGA_dzis34_glowny) |
 | Plik wyniku | `E01_SC09_FOTO_Aga_z_dziewczynkami.png` |
 | Prompt źródłowy | tamże sek. 4A blok FA |
 
@@ -123,7 +123,7 @@ Wszystkie w Seedream 5.5 (ECHO-257). Kolejność w ramach kroku: FA, K1 → K2, 
 | Tryb | Seedream 5.5 |
 | Zależy od | — |
 | Pytania | Q60, Q61 |
-| Stan | WSTRZYMANA (Q60, Q61) |
+| Stan | WSTRZYMANA (Q60, Q61; wejście nieprzyjęte: M12) |
 | Plik wyniku | `E01_T07_BAZA_apteka_stojak.png` |
 | Prompt źródłowy | tamże blok BT3 |
 
@@ -229,7 +229,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: B2 |
 | Pytania o wygląd | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: M17, VERA_dzis64) |
 | Uwagi | dokładnie jedna osoba, zero odbić w szybie |
 | Plik wyniku | `E01_SC09_UJ13-01_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 190; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 1 |
@@ -246,7 +246,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | brak bloków wejściowych |
 | Pytania o wygląd | — |
-| Stan | GOTOWA |
+| Stan | WSTRZYMANA (wejście nieprzyjęte: M17) |
 | Uwagi | zero liter w obrazie |
 | Plik wyniku | `E01_SC09_UJ13-02_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 206; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 2 |
@@ -263,7 +263,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: B2 |
 | Pytania o wygląd | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: M17, VERA_dzis64) |
 | Uwagi | usta zamknięte, bez łez |
 | Plik wyniku | `E01_SC09_UJ13-03_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 219; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 3 |
@@ -280,7 +280,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | brak bloków wejściowych |
 | Pytania o wygląd | Q55 |
-| Stan | WSTRZYMANA (Q55) |
+| Stan | WSTRZYMANA (Q55; wejście nieprzyjęte: M17) |
 | Uwagi | liczba wydruków wg karty A0.3 pkt 4 (3 stosy + 1 zszyty + 1 plik B) |
 | Plik wyniku | `E01_SC09_UJ13-04_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 232; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 4 |
@@ -297,7 +297,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: B1 |
 | Pytania o wygląd | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: M17) |
 | Uwagi | jedna dłoń w klipie, bez drugiej |
 | Plik wyniku | `E01_SC09_UJ13-05_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 243; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 5 |
@@ -314,7 +314,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: B2 |
 | Pytania o wygląd | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: M17, VERA_dzis64) |
 | Uwagi | telefon bez logo i napisów |
 | Plik wyniku | `E01_SC09_UJ13-06_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 257; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 6 |
@@ -331,7 +331,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: UJ13-06 START, FA |
 | Pytania o wygląd | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: AGA_dzis34_glowny, M17, VERA_dzis64) |
 | Uwagi | TYMCZASOWA do akceptacji FA przez właściciela (ECHO-230) |
 | Plik wyniku | `E01_SC09_UJ13-07_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 270; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 7 |
@@ -348,7 +348,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: B2 |
 | Pytania o wygląd | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: M17, VERA_dzis64) |
 | Uwagi | usta zamknięte |
 | Plik wyniku | `E01_SC09_UJ13-08_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 284; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 8 |
@@ -365,7 +365,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: UJ13-07 START, B1 |
 | Pytania o wygląd | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: AGA_dzis34_glowny, M17, VERA_dzis64) |
 | Uwagi | TYMCZASOWA do akceptacji FA (ECHO-230) |
 | Plik wyniku | `E01_SC09_UJ13-09_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 297; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 9 |
@@ -382,7 +382,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: B1 |
 | Pytania o wygląd | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: M17, VERA_dzis64) |
 | Uwagi | tryb klatek; drzwi zamknięte |
 | Plik wyniku | `E01_SC09_UJ13-10_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 315; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 10 |
@@ -399,7 +399,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: UJ13-10 START |
 | Pytania o wygląd | Q55, Q56 |
-| Stan | WSTRZYMANA (Q55, Q56) |
+| Stan | WSTRZYMANA (Q55, Q56; wejście nieprzyjęte: M17, VERA_dzis64) |
 | Uwagi | stopy na podłodze, wolny pas ok. 1 m |
 | Plik wyniku | `E01_SC09_UJ13-10_koniec.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 315; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 10 |
@@ -416,7 +416,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | brak bloków wejściowych |
 | Pytania o wygląd | Q56 |
-| Stan | WSTRZYMANA (Q56) |
+| Stan | WSTRZYMANA (Q56; wejście nieprzyjęte: M17) |
 | Uwagi | zero odbicia postaci w szybie |
 | Plik wyniku | `E01_SC09_UJ13-11_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 336; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 11 |
@@ -433,7 +433,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | brak bloków wejściowych |
 | Pytania o wygląd | — |
-| Stan | GOTOWA |
+| Stan | WSTRZYMANA (wejście nieprzyjęte: M17, VERA_dzis64) |
 | Uwagi | jeśli Evaluator wykryje wieżę w tle, klatka dziedziczy Q56 |
 | Plik wyniku | `E01_SC09_UJ13-12_start.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 345; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 12 |
@@ -503,7 +503,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | brak bloków wejściowych |
 | Pytania o wygląd | Q60, Q61 |
-| Stan | WSTRZYMANA (Q60, Q61) |
+| Stan | WSTRZYMANA (Q60, Q61; wejście nieprzyjęte: M11) |
 | Uwagi | drzwi szpitala zamknięte; kartki na szybach puste |
 | Plik wyniku | `E01_T07_UJ10-04_start.png` |
 | Źródło | `KARTY_UJEC_wstawka_T7.md` w. 219; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 16 |
@@ -520,7 +520,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BT3 |
 | Pytania o wygląd | Q60, Q61 |
-| Stan | WSTRZYMANA (Q60, Q61) |
+| Stan | WSTRZYMANA (Q60, Q61; wejście nieprzyjęte: M12) |
 | Uwagi | drzwi apteki zamknięte; druga od drzwi osoba w szarym płaszczu |
 | Plik wyniku | `E01_T07_UJ10-05_start.png` |
 | Źródło | `KARTY_UJEC_wstawka_T7.md` w. 241; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 17 |
@@ -554,7 +554,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: UJ10-06 START |
 | Pytania o wygląd | Q54, Q65 |
-| Stan | WSTRZYMANA (Q54, Q65) |
+| Stan | WSTRZYMANA (Q54, Q65; wejście nieprzyjęte: KAROLINA_19_3_4_prawo) |
 | Uwagi | liczba palców sprawdzana na każdej klatce |
 | Plik wyniku | `E01_T07_UJ10-07_start.png` |
 | Źródło | `KARTY_UJEC_wstawka_T7.md` w. 277; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 19 |
@@ -573,7 +573,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | brak bloków wejściowych |
 | Pytania o wygląd | Q62, Q47 |
-| Stan | WSTRZYMANA (Q62, Q47) |
+| Stan | WSTRZYMANA (Q62, Q47; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | drzwi gabinetu: wg Q62 |
 | Plik wyniku | `E01_SC10_UJ11-01_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 383; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 1 |
@@ -590,7 +590,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | brak bloków wejściowych |
 | Pytania o wygląd | Q68, Q58 |
-| Stan | WSTRZYMANA (Q68, Q58) |
+| Stan | WSTRZYMANA (Q68, Q58; wejście nieprzyjęte: DABROWSKI_P3_55, DOKTORANTKA_P3_27) |
 | Uwagi | doktorantka ma jasne włosy jak Vera: w kadrze tylko ona |
 | Plik wyniku | `E01_SC10_UJ11-02_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 395; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 2 |
@@ -607,7 +607,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | brak bloków wejściowych |
 | Pytania o wygląd | Q62, Q47 |
-| Stan | WSTRZYMANA (Q62, Q47) |
+| Stan | WSTRZYMANA (Q62, Q47; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | bez skrawka drzwi na pierwszym planie |
 | Plik wyniku | `E01_SC10_UJ11-03_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 413; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 3 |
@@ -624,7 +624,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | brak bloków wejściowych |
 | Pytania o wygląd | Q62, Q47 |
-| Stan | WSTRZYMANA (Q62, Q47) |
+| Stan | WSTRZYMANA (Q62, Q47; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | bez postaci w szparze |
 | Plik wyniku | `E01_SC10_UJ11-04_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 422; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 4 |
@@ -641,7 +641,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q47, Q49 |
-| Stan | WSTRZYMANA (Q47, Q49) |
+| Stan | WSTRZYMANA (Q47, Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | w klipie dwie osoby; Vera siedzi na tylnym krześle |
 | Plik wyniku | `E01_SC10_UJ11-05_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 432; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 5 |
@@ -658,7 +658,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q47, Q49 |
-| Stan | WSTRZYMANA (Q47, Q49) |
+| Stan | WSTRZYMANA (Q47, Q49; wejście nieprzyjęte: AGA_P3_19, VERA_P3_49) |
 | Uwagi | dokładnie dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-06_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 447; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 6 |
@@ -675,7 +675,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q47, Q49 |
-| Stan | WSTRZYMANA (Q47, Q49) |
+| Stan | WSTRZYMANA (Q47, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-07_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 460; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 7 |
@@ -692,7 +692,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K2 |
 | Pytania o wygląd | Q49 |
-| Stan | WSTRZYMANA (Q49) |
+| Stan | WSTRZYMANA (Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | kuchenka elektryczna, bez płomienia |
 | Plik wyniku | `E01_SC10_UJ11-08a_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 470; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 8 |
@@ -709,7 +709,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q47, Q64, Q49 |
-| Stan | WSTRZYMANA (Q47, Q64, Q49) |
+| Stan | WSTRZYMANA (Q47, Q64, Q49; wejście nieprzyjęte: AGA_P3_19, VERA_P3_49) |
 | Uwagi | tryb klatek; dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-08b_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 482; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 9 |
@@ -726,7 +726,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: UJ11-08b START |
 | Pytania o wygląd | Q47, Q64, Q49 |
-| Stan | WSTRZYMANA (Q47, Q64, Q49) |
+| Stan | WSTRZYMANA (Q47, Q64, Q49; wejście nieprzyjęte: AGA_P3_19, VERA_P3_49) |
 | Uwagi | krzesło odsunięte ręką |
 | Plik wyniku | `E01_SC10_UJ11-08b_koniec.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 482; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 9 |
@@ -743,7 +743,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q49 |
-| Stan | WSTRZYMANA (Q49) |
+| Stan | WSTRZYMANA (Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-09_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 497; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 10 |
@@ -760,7 +760,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q47, Q49 |
-| Stan | WSTRZYMANA (Q47, Q49) |
+| Stan | WSTRZYMANA (Q47, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-10_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 506; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 11 |
@@ -777,7 +777,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q64, Q49 |
-| Stan | WSTRZYMANA (Q64, Q49) |
+| Stan | WSTRZYMANA (Q64, Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | Very w kadrze nie ma |
 | Plik wyniku | `E01_SC10_UJ11-11_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 517; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 12 |
@@ -794,7 +794,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q47, Q49 |
-| Stan | WSTRZYMANA (Q47, Q49) |
+| Stan | WSTRZYMANA (Q47, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-12_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 530; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 13 |
@@ -811,7 +811,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q49 |
-| Stan | WSTRZYMANA (Q49) |
+| Stan | WSTRZYMANA (Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-13_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 539; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 14 |
@@ -828,7 +828,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q47, Q49 |
-| Stan | WSTRZYMANA (Q47, Q49) |
+| Stan | WSTRZYMANA (Q47, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-14_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 546; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 15 |
@@ -845,7 +845,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K1 |
 | Pytania o wygląd | Q47, Q64, Q49 |
-| Stan | WSTRZYMANA (Q47, Q64, Q49) |
+| Stan | WSTRZYMANA (Q47, Q64, Q49; wejście nieprzyjęte: AGA_P3_19, VERA_P3_49) |
 | Uwagi | dokładnie dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-15_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 553; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 16 |
@@ -862,7 +862,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | Q47, Q58, Q49 |
-| Stan | WSTRZYMANA (Q47, Q58, Q49) |
+| Stan | WSTRZYMANA (Q47, Q58, Q49; wejście nieprzyjęte: DABROWSKI_P3_55, VERA_P3_49) |
 | Uwagi | dokładnie dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-16_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 562; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 17 |
@@ -879,7 +879,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | Q47, Q49 |
-| Stan | WSTRZYMANA (Q47, Q49) |
+| Stan | WSTRZYMANA (Q47, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-17_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 572; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 18 |
@@ -896,7 +896,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | Q58 |
-| Stan | WSTRZYMANA (Q58) |
+| Stan | WSTRZYMANA (Q58; wejście nieprzyjęte: DABROWSKI_P3_55) |
 | Uwagi | Very w kadrze nie ma |
 | Plik wyniku | `E01_SC10_UJ11-18_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 580; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 19 |
@@ -913,7 +913,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | Q47, Q49 |
-| Stan | WSTRZYMANA (Q47, Q49) |
+| Stan | WSTRZYMANA (Q47, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-19_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 592; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 20 |
@@ -930,7 +930,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | Q58 |
-| Stan | WSTRZYMANA (Q58) |
+| Stan | WSTRZYMANA (Q58; wejście nieprzyjęte: DABROWSKI_P3_55) |
 | Uwagi | sam w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-20_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 600; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 21 |
@@ -947,7 +947,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | Q58 |
-| Stan | WSTRZYMANA (Q58) |
+| Stan | WSTRZYMANA (Q58; wejście nieprzyjęte: DABROWSKI_P3_55) |
 | Uwagi | sam w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-21_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 607; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 22 |
@@ -964,7 +964,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | Q47, Q49 |
-| Stan | WSTRZYMANA (Q47, Q49) |
+| Stan | WSTRZYMANA (Q47, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | sama w kadrze |
 | Plik wyniku | `E01_SC10_UJ11-22_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 618; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 23 |
@@ -981,7 +981,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | Q47, Q49 |
-| Stan | WSTRZYMANA (Q47, Q49) |
+| Stan | WSTRZYMANA (Q47, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | jeden plan przez cały klip |
 | Plik wyniku | `E01_SC10_UJ11-23_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 623; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 24 |
@@ -998,7 +998,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: K3 |
 | Pytania o wygląd | Q58 |
-| Stan | WSTRZYMANA (Q58) |
+| Stan | WSTRZYMANA (Q58; wejście nieprzyjęte: DABROWSKI_P3_55) |
 | Uwagi | start = koniec UJ11-21 |
 | Plik wyniku | `E01_SC10_UJ11-24_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 638; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 25 |
@@ -1032,7 +1032,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV1 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | czeka też na akceptację BV1–BV4 (ECHO-228) |
 | Plik wyniku | `E01_SC10_UJ11-26_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 651; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 27 |
@@ -1049,7 +1049,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV1 |
 | Pytania o wygląd | Q47, Q50, Q69, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q69, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q69, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-27_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 659; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 28 |
@@ -1066,7 +1066,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV3 |
 | Pytania o wygląd | Q50, Q49 |
-| Stan | WSTRZYMANA (Q50, Q49) |
+| Stan | WSTRZYMANA (Q50, Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-28_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 666; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 29 |
@@ -1083,7 +1083,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV3 |
 | Pytania o wygląd | Q50, Q49 |
-| Stan | WSTRZYMANA (Q50, Q49) |
+| Stan | WSTRZYMANA (Q50, Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-29_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 674; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 30 |
@@ -1100,7 +1100,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV2 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | okno ust z audio v4, nie blokuje |
 | Plik wyniku | `E01_SC10_UJ11-30_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 684; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 31 |
@@ -1117,7 +1117,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV3 |
 | Pytania o wygląd | Q50, Q49 |
-| Stan | WSTRZYMANA (Q50, Q49) |
+| Stan | WSTRZYMANA (Q50, Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-31_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 695; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 32 |
@@ -1134,7 +1134,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV2 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-32_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 704; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 33 |
@@ -1151,7 +1151,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV3 |
 | Pytania o wygląd | Q50, Q49 |
-| Stan | WSTRZYMANA (Q50, Q49) |
+| Stan | WSTRZYMANA (Q50, Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-33_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 713; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 34 |
@@ -1168,7 +1168,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV2 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-34_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 721; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 35 |
@@ -1185,7 +1185,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV4 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: AGA_P3_19, VERA_P3_49) |
 | Uwagi | tryb klatek; dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-35_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 731; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 36 |
@@ -1202,7 +1202,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: UJ11-35 START |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: AGA_P3_19, VERA_P3_49) |
 | Uwagi | krzesło odsunięte ręką |
 | Plik wyniku | `E01_SC10_UJ11-35_koniec.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 731; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 36 |
@@ -1219,7 +1219,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV4 |
 | Pytania o wygląd | Q50, Q49 |
-| Stan | WSTRZYMANA (Q50, Q49) |
+| Stan | WSTRZYMANA (Q50, Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | długość 12 s (Q83) nie zmienia klatki |
 | Plik wyniku | `E01_SC10_UJ11-36_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 743; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 37 |
@@ -1236,7 +1236,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV2 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-37_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 753; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 38 |
@@ -1253,7 +1253,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV3 |
 | Pytania o wygląd | Q50, Q49 |
-| Stan | WSTRZYMANA (Q50, Q49) |
+| Stan | WSTRZYMANA (Q50, Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | okno ust z audio v4, nie blokuje |
 | Plik wyniku | `E01_SC10_UJ11-38_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 760; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 39 |
@@ -1270,7 +1270,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV2 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-39_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 769; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 40 |
@@ -1287,7 +1287,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV4 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: AGA_P3_19, VERA_P3_49) |
 | Uwagi | dokładnie dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-40_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 779; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 41 |
@@ -1304,7 +1304,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV3 |
 | Pytania o wygląd | Q50, Q49 |
-| Stan | WSTRZYMANA (Q50, Q49) |
+| Stan | WSTRZYMANA (Q50, Q49; wejście nieprzyjęte: AGA_P3_19) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-41_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 784; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 42 |
@@ -1321,7 +1321,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV2 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: VERA_P3_49) |
 | Uwagi | czeka też na akceptację BV1–BV4 |
 | Plik wyniku | `E01_SC10_UJ11-42_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 792; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 43 |
@@ -1338,7 +1338,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV4 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: AGA_P3_19, VERA_P3_49) |
 | Uwagi | dokładnie dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-43_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 801; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 44 |
@@ -1355,7 +1355,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Tryb narzędzia | Seedream 5.0 Flash (ECHO-257: są referencje wejściowe) |
 | Zależności | klatki i bazy: BV2, BV4 |
 | Pytania o wygląd | Q47, Q50, Q49 |
-| Stan | WSTRZYMANA (Q47, Q50, Q49) |
+| Stan | WSTRZYMANA (Q47, Q50, Q49; wejście nieprzyjęte: AGA_P3_19, VERA_P3_49) |
 | Uwagi | dokładnie dwie osoby |
 | Plik wyniku | `E01_SC10_UJ11-44_start.png` |
 | Źródło | `KARTY_UJEC_P3.md` w. 806; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc10_P3.md` blok 45 |
@@ -1385,9 +1385,9 @@ Pytania dotyczą wyłącznie wyglądu (ECHO-245). Wszystkie mają wariant domyś
 
 **Odpowiedź, która odblokowuje wszystko poza bramkami akceptacji:** „Q47 A, Q49 A, Q50 A, Q54 A, Q55 A, Q56 A, Q58 A, Q59 A, Q60 A, Q61 A, Q62 A, Q63 A, Q64 A, Q65 A, Q68 A, Q69 A”.
 
-Po niej zostają dwie bramki: akceptacja BV1–BV4 (ECHO-228; 20 klatek gabinetu) i akceptacja FA (ECHO-230; UJ13-07 i UJ13-09 jako TYMCZASOWE).
+Po niej zostają trzy bramki: odbiór nieprzyjętych referencji (sek. 2 i inwentarz, „Stan referencji”: 62 klatki i 4 bazy B1, B2, BT3, FA), akceptacja BV1–BV4 (ECHO-228; 20 klatek gabinetu) i akceptacja FA (ECHO-230; UJ13-07 i UJ13-09 jako TYMCZASOWE). Odpowiedź na Q sama nie uruchamia klatek z nieprzyjętym wejściem.
 
-**Fala 0 (bez żadnego pytania, wg ECHO-262):** bazy FA, K1, K2, K3 oraz klatki UJ13-02, UJ13-12, UJ11-25. Kolejność: FA, K1, K2, K3, potem trzy klatki Flash.
+**Fala 0 (r2: wszystkie wejścia przyjęte i brak pytań, wg ECHO-262):** bazy K1, K2, K3 oraz klatka UJ11-25. Kolejność: K1, K2, K3, potem UJ11-25 (Flash na K3). Zdjęte z fali 0 po EVAL r1: FA (wejście AGA_dzis34_glowny nieprzyjęte), UJ13-02 (M17_glowny nieprzyjęte), UJ13-12 (VERA_dzis64 i M17_glowny nieprzyjęte; dodatkowo ryzyko Q56). Faktycznie od razu: 1 klatka i 3 bazy, bez pytań właściciela.
 
 ## 6. Rozbieżności źródeł (procedura naprawcza zlecenia)
 
@@ -1407,7 +1407,9 @@ Stawki wg ECHO-257: Flash 0,018 USD za obraz (referencje wejściowe bez opłaty)
 | Bazy 5.5, 1 wariant | 13 | 0.62 USD | 1.87 USD (3 warianty jak w REF-sc7-sc8-GENERACJA) |
 | Klatki Flash | 67 | 1.21 USD | 3.25 USD (wskaźnik z sc. 7) |
 | **Razem** | | **1.83 USD** | **3.88 USD** (1 wariant baz) do **5.12 USD** (3 warianty) |
-| Fala 0 (FA, K1–K3 + 3 klatki) | 4 + 3 | 0.27 USD | ok. 0.78 USD |
+| Fala 0 r2 (K1–K3 + UJ11-25) | 3 + 1 | 0.19 USD | ok. 0.56 USD |
+
+Liczby klatek i baz się nie zmieniły (13 + 67), więc koszt całości jest ten sam; r2 zmienia tylko to, ile z niego można wydać od razu (fala 0: 0,19 USD nominalnie, wzór: K1 2 referencje, K2 i K3 po 3, po 0,035 + 0,008 za referencję, plus jedna klatka Flash 0,018). Odbiór referencji nic nie kosztuje (pliki istnieją).
 
 Limit tematu ECHO-254: 7 USD; według ECHO-271 wydano 1,012 USD, plan sc. 7 ok. 1,7 USD, zostaje ok. 4,29 USD. Wariant „realistycznie z 3 wariantami baz” (5.12 USD) przekracza ten zapas, więc przed pełną generacją sc. 9–10 potrzebna jest nowa zgoda właściciela albo ograniczenie do 1 wariantu bazy (3.88 USD, mieści się). Stan wydatków może być nowszy niż dane z ECHO-271; kwotę sprawdzam przed startem.
 
