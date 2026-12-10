@@ -6,5 +6,7 @@
   "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e",
   "native": "E01_SC08_UJ9-15_start_v2_native.png",
   "native_sha256": "b50929eba49a2e1b6ba172a8dcd5d42aa833755b39f90c2686459507c2a80274",
+  "scale": "×1.14833 width ×1.14772 height",
+  "export": "1920×1080 full-frame Lanczos, no crop; exact independent replay, 0 differing pixels",
   "report": "E01_SC08_UJ9-15_start_v2.md"
 }
