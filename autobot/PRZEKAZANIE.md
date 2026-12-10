@@ -41,7 +41,7 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 
 ## Liczniki
 
-Następne Q = Q95. Następne ECHO = ECHO-246.
+Następne Q = Q95. Następne ECHO = ECHO-247.
 
 ## Sesja graficzna (ECHO-242)
 
@@ -52,3 +52,5 @@ Następne Q = Q95. Następne ECHO = ECHO-246.
 - 2026-12-10: GRAF-API-001 (obraz A małej Agi) ZABLOKOWANY — konto OpenAI bez środków (429 insufficient_quota). Czeka na doładowanie przez właściciela; potem sygnał do sesji graficznej. Negatyw promptu doklejany po znaczniku „NEGATIVE PROMPT (do not include any of these): ” (decyzja techniczna orkiestratora).
 - (nieaktualne: 9:30 — sprostowane na 21:30)
 - Godzina potwierdzona przez właściciela: API OpenAI dostępne po 21:30 (2026-12-10). Sesja graficzna wznawia GRAF-API-001 o 21:35; orkiestrator sprawdza o 22:05.
+- ECHO-246: wzorce małej Agi A–D zatwierdzone przez właściciela (341bb68). GRAF-API-001 zamknięty bez generowania. Następny krok: przepisać bloki briefu 23–28 (D2) z załącznikami A–D i bez liczby lat, potem klatki D2.
+- GRAF-API-003 scalony (reguły B-239…B-242, K-47…K-52, INSTRUKCJA §11).

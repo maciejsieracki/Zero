@@ -1267,3 +1267,30 @@ Decyzje kanoniczne: pytania 1-9 i 11 rozstrzygniete (ECHO-050..058, ECHO-060). O
   - tabela podsumowania (ok. w. 157) nadal ma dla UJ8-11 „local edit”;
   - lista wejść (ok. w. 31) nie wymienia widok_S.
 - Obie wynikają z tego samego celu (GOAL), więc dołączam je do zakresu jako pozycję 3. Inne zmiany w paczce są niedozwolone.
+
+### ECHO-246 (2026-12-10, właściciel) — wzorce małej Agi A–D zatwierdzone
+- Źródło: commit właściciela 341bb68 (12:57). Plik media/referencje/postacie/AGA_P2_mala_zatwierdzenie.md: „10 grudnia 2026 zatwierdzono komplet wzorców postaci do sceny 7” — A portret, B sylwetka i strój, C widok z ukosa, D mimika. Zatwierdzenie nie obejmuje klatek sceny.
+- Skutki:
+  - GRAF-API-001 (obraz A przez API) jest ZASTĄPIONY i zamknięty bez generowania. Wznowienie o 21:35 zostaje odwołane.
+  - Klatki D2 sc7 (UJ8-24 KONIEC, -25, -27, -28, -29) są odblokowane do przygotowania. Najpierw trzeba przepisać bloki briefu 23–28: załączniki A–D, „young child” bez liczby lat (ECHO-223), bez kokard (ECHO-190).
+- Następne ECHO = ECHO-247.
+
+### NOTA ORKIESTRATORA (2026-12-10) — pełna lista elementów paczki (doprecyzowanie f1a8ded i 17309b6 pkt 4)
+- Paczka od wykonawcy zawiera:
+  - plik natywny;
+  - maski i łaty (jeśli były);
+  - prompt i negatyw dosłownie;
+  - parametry;
+  - skalę eksportu;
+  - SHA-256 każdego pliku.
+- Brak dowolnego z tych elementów daje WAIT procesowy, a nie BLOCK dowodu. Klatka nie przechodzi dalej, dopóki paczka nie jest kompletna.
+
+### NOTA ORKIESTRATORA (2026-12-10) — scalenie GRAF-API-002/003 (96614a7) i odchylenie procesowe
+- Wyniki sesji graficznej scalone do głównej gałęzi:
+  - REJESTR_BLEDOW_E01: B-239…B-242;
+  - CHECKLISTY_KONTROLI_E01: K-47…K-52;
+  - INSTRUKCJA_generowania_i_weryfikacji_klatek: §11;
+  - pliki media/grafika_api/.
+  Diff zawiera wyłącznie dopisy: +1202, −0.
+- Odchylenie: merge zrobiłem z `--no-commit` we wspólnym drzewie roboczym w chwili, gdy Evaluator PORZADKI-sc7-sc8-02 commitował swój plik. Jego commit b104767 stał się commitem scalającym (rodzice 556099f i 96614a7). Treść jest poprawna: 29 plików, same dopisy, czyli 1202 z merge i plik EVAL. Brakuje tylko osobnego opisu scalenia, który uzupełnia ta nota.
+- Lekcja: gdy w tym samym drzewie pracują agenci, nie zostawiam niezacommitowanego merge. Scalam jednym poleceniem z commitem albo po zakończeniu agentów.
