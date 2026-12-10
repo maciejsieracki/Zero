@@ -3,6 +3,12 @@
 Data odczytu wszystkich źródeł: **2026-12-10**. Sesja: graficzna (kanał wykonawczy), gałąź `claude/grafika-api`.
 Wykonano wyłącznie darmowe operacje. **Nie wygenerowano żadnego obrazu, koszt 0 USD.**
 
+## 0. Wnioski (ECHO-244: koszty tylko informacyjnie)
+- **API działa** (HTTP 200 na `GET /v1/models`).
+- **Rekomendowany model: `gpt-image-2.6-sunburst`.** To najnowsza rodzina (2026-10-28). Według przewodnika Sunburst służy do pracy, w której „editing precision matters most”. Jest też domyślnym modelem endpointu `/v1/images/edits`. Do szybkich szkiców i iteracji pasuje `gpt-image-2.6-flare` w tej samej cenie. Rekomendacja jest moja i wynika z opisów w dokumentacji, nie z testów porównawczych.
+- **Obrazy referencyjne: tak.** `/v1/images/edits` przyjmuje do 16 obrazów, także w obu modelach 2.6 (szczegóły w pkt 3). Działanie `input_fidelity` w modelach 2.5 i 2.6 jest nieudokumentowane i trzeba je sprawdzić w pierwszym zleceniu.
+- Koszt obrazu 2.6 high 1024x1024 według kalkulatora wynosi ok. $0.05. Liczba jest tylko informacyjna.
+
 ## 1. Czy API odpowiada
 
 `GET https://api.openai.com/v1/models` z nagłówkiem `Authorization: Bearer proxy-injected` (klucz wstrzykuje proxy) zwrócił **HTTP 200** i listę 100 modeli.
