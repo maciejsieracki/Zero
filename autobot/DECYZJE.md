@@ -1476,3 +1476,8 @@ N4 zostaje bez zmian.
      - ślad o wpisie właściciela b02b7bf (START v2 zgłoszony poza repo).
 - **Poza zakresem tematu:** STATUS_WERYFIKACJI sekcja C ma ten sam rozjazd układu. Zgłaszam to sesji weryfikacyjnej.
 - **Bezpieczeństwo:** UJ8-12 jest wstrzymana w kanale OD_ORKIESTRATORA do czasu przyjęcia rundy 5.
+
+### Zamknięcie PROCES-sc-WIDEO-PRZYG (2026-12-10)
+- FC 2f14b3c: PRZYJĘTA, w 1 rundzie. Punkt BG-08 i wpis B-244 obowiązują, więc ECHO-251 jest wdrożone w bramce gotowości.
+- Liczniki rejestru błędów są poza dosłowną allowlistą. FC przyjął je jako konsekwencję dopisania nowego wpisu.
+- Trzy miejsca do doprecyzowania oraz zasadę o liczniku wpisałem do kolejki jako PROCES-sc-WIDEO-PRZYG-02.
