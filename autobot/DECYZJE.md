@@ -2349,3 +2349,8 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-378 — taski, równoległość i sprzątanie dysku (2026-12-11)
 - **Słowa właściciela:** „Wszystkie zadania, poprawki, dopisz do tasków. Realizuj je potem zgodnie z zadaniami AutoBot jeden za drugim. Możesz puszczać maksymalnie do czterech operatorów. Po każdym zakończonym etapie posprzątać dysk.”
 - **Reguła:** wszystkie poprawki w liście zadań (sc7 klipy 0:56/1:16/UJ8-24/UJ8-28, dźwięk, montaż v13, sc8, sc13); realizacja kolejno wg AutoBot (workflow, ECHO-368); do 4 operatorów równolegle (zmiana poprzedniego limitu 5 agentów; jeden płatny operator naraz pozostaje: wspólny rejestr wydatków); po każdym zakończonym etapie sprzątanie dysku (katalogi tymczasowe poza r, repo, wt_orch, f w scratchpadzie; pliki śledzone nietykane; sprawdzenie df).
+
+## ECHO-379 — klatki sc7 etap 1b: poprawki lokalne po FC ZWROT (2026-12-11)
+- **Decyzja techniczna orkiestratora (0 USD, bez pytania właściciela):** W4 lokalny_v3 jako wyjątek od limitu 2 retuszy (BG-016) — to ta sama klatka, błąd to szew maski; UJ8-24 lokalny_v1 (ciemny front piekarnika, bez płytek za kuchenką); W1 lokalny_v1 (jak W4). Płatnej rundy 3/3 UJ8-24 nie ma (zostaje 0,020 USD < 0,051).
+- **Przyjęte z FC:** UJ8-16 PWN (drzwi W3 w kadrze dopuszczalne; klamka i krzesła idą do właściciela jako uwaga); UJ8-12 PASS; UJ8-28 lokalny_v2 PASS.
+- **Błąd procesu:** workflow pominął Obronę, bo test statusu czytał słowo „done”, nie werdykt. Poprawka: etap poprawek zawsze działa, gdy EVAL wskazuje punkty. Dalej: Obrona → EVAL → FC; pokazanie właścicielowi dopiero po FC.
