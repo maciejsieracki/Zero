@@ -1,0 +1,14 @@
+{
+ "wynik": "wyniki/przejecie/UJ9-11-12_START_5.5_r1.png",
+ "sha256_wynik": "c5ccc1acbec57d7ef41fc095cf2e49b30e6d51fd5d0c7303c6d07c3336b064e4",
+ "droga": "generacja 5.5 (przejecie), runda 1/3",
+ "model": "5.5",
+ "runda": 1,
+ "przyjete_wejscia": {
+  "UJ9-08_KONIEC": {
+   "plik": "wyniki/przejecie/UJ9-08_KONIEC_5.5_r2.png",
+   "sha256": "a5fd1d2a7bb70ed1fa16775e855efcfdd4590550bf03d5439c4d1318213d5d88"
+  }
+ },
+ "koszt_usd": 0.051
+}
