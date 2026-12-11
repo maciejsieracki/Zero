@@ -56,3 +56,7 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 ## Kontekst przy każdym zdjęciu pokazywanym właścicielowi (ECHO-306, 2026-12-11)
 - **Polecenie właściciela:** „W ogóle do każdych zdjęć powinieneś mi kontekst pokazywać. Jak mam ocenić zdjęcie i co tam jest dobrze, a co źle, jak nie znam kontekstu? Ja nie mam scenariusza w głowie.”
 - **Zasada:** każde zdjęcie wysyłane właścicielowi do oceny dostaje krótki kontekst: kto jest w kadrze, co dzieje się w scenie i co widz ma poczuć, jak ma wyglądać wg karty, na co patrzeć (co ma być, czego nie ma być), oraz co w obrazie jest dobrze, a co źle. Zwykły język, bez ścieżek i ID w zdaniach. Czego nie ma w źródłach, zapisujemy jako „brak w źródłach”.
+
+## Opis zlecenia (prompt) przy każdym zdjęciu pokazywanym właścicielowi (ECHO-307, 2026-12-11)
+- **Polecenie właściciela:** „Proszę o podanie zawsze opisu tego, co podajecie do generatora zdjęć, żebym wiedział, jakie było oczekiwanie, i wtedy mogę ocenić, czy to jest zgodne, czy nie, czy przepuszczamy.”
+- **Zasada:** do każdego zdjęcia wysyłanego właścicielowi do oceny dołączam polskie streszczenie tego, co zamówiono u generatora (kto, gdzie, poza, światło, kadr, czego unikać, które obrazy odniesienia), oraz informację, który model i która runda. Pełny tekst zlecenia (prompt) leży w pliku meta obok obrazu i podaję go na życzenie. Streszczenie idzie razem z kontekstem z ECHO-306.
