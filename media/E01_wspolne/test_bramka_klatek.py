@@ -201,5 +201,61 @@ class GenerujZabezpieczenia(unittest.TestCase):
         u.assert_not_called()
 
 
+class KontrolaCLI(unittest.TestCase):
+    """Sciezka kontroli zbuduj_spec_sc7.py end-to-end (main), bez sieci; spec pisany do katalogu tymczasowego."""
+    @classmethod
+    def setUpClass(cls):
+        cls.m = zaladuj_spec_py()
+
+    def uruchom(self, argv, tmp):
+        sieć = mock.patch('urllib.request.urlopen', side_effect=AssertionError('wywolanie sieci!'))
+        with mock.patch.object(sys, 'argv', ['x'] + argv), mock.patch.object(self.m, 'OUT', os.path.join(tmp, 's.json')), \
+             sieć as u:
+            try:
+                self.m.main()
+                kod = 0
+            except SystemExit as e:
+                kod = e.code
+        u.assert_not_called()
+        return kod
+
+    def test_kontrole_przechodza_34_klatki_bez_bledow(self):
+        err = self.m.kontrole()[0]
+        self.assertEqual(err, [])
+        spec = json.load(open(SPEC, encoding='utf-8'))
+        ok = 0
+        for c in spec['clips']:
+            if BR.bramka(c, KARTA, 'UJ8'):
+                continue
+            ok += 1 + (c['tryb_klatek'] == 'pierwsza + ostatnia')
+        self.assertEqual(ok, 34)
+
+    def test_cli_bez_generuj_kod_0(self):
+        with tempfile.TemporaryDirectory() as t:
+            self.assertEqual(self.uruchom([], t), 0)
+
+    def test_cli_uj8_09_blokuje_kod_2(self):
+        with tempfile.TemporaryDirectory() as t:
+            self.assertEqual(self.uruchom(['--generuj', 'UJ8-09', '--limit-usd', '99'], t), 2)
+
+    def test_cli_zepsuta_klatka_blokuje(self):
+        with tempfile.TemporaryDirectory() as t:
+            w = BR.ODBIORY[('UJ8-02', 'start')]
+            kopia = os.path.join(t, os.path.basename(w['plik']))
+            shutil.copy(os.path.join(BR.REPO, w['plik']), kopia)
+            with open(kopia, 'ab') as f:
+                f.write(b'x')
+            with mock.patch.dict(BR.ODBIORY, {('UJ8-02', 'start'): {**w, 'plik': kopia}}):
+                self.assertEqual(self.uruchom(['--generuj', 'UJ8-02', '--limit-usd', '99'], t), 1)   # kontrole blokuja przed bramka
+                self.assertEqual(self.uruchom([], t), 1)   # brak waznego odbioru
+
+    def test_cli_klatka_bez_wiersza_zamkniecia_blokuje(self):
+        with tempfile.TemporaryDirectory() as t:
+            k = ('UJ8-03', 'start')
+            w = {**BR.ODBIORY[k], 'zamkniecie': '99S'}
+            with mock.patch.dict(BR.ODBIORY, {k: w}):
+                self.assertEqual(self.uruchom([], t), 1)
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=1)

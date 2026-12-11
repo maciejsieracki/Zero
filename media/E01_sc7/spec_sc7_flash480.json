@@ -43,24 +43,23 @@
    "tekst_kwestii_ECHO218": [],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-01_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-01 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-01_START_5.5_r3_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 01S; SHA w UJ8-01_START_5.5_r3_lokalny.meta.json",
+    "sha_odbioru": "fe73d2a4409c5471b37aeddc0f502272c7ec6a4401cf06d98439607ac7919a72",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-01_START_5.5_r3_lokalny.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-01_START_5.5_r3_lokalny.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Static insert facing the chalkboard straight on (as in the first frame): the board in the middle, the desk lamp at the left, a window at the right, two empty wooden chairs below the board. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Straight-on view of the board: a desk lamp on the lab bench at the left, one window at the right, two empty wooden chairs below the board. NO people, no hands, no shadows of people. 0-4.0 s the schematic is completely still: white and yellow chalk lines side by side (state A of the board), warm lamp light from the left, night behind the window. Nothing moves. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-01 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -85,24 +84,23 @@
    "tekst_kwestii_ECHO218": [],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-02_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-02 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-02_START_5.5_r3.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 02S; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "141fbb6731153e7955fa48df8a633f18c492e6dd8373bb4410261fcf6a895c4c",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-02_START_5.5_r3.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Wide shot from the corner by the windows at the right end of the chalkboard, camera at eye height, looking diagonally into the room. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera in the window corner: the windows are BEHIND the camera and NOT visible; visible are the board at the right edge of the frame, the closed door at the left, a lab bench with drawers, a lamp and loose sheets along the back wall, two wooden chairs. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. Screen direction: Vera is on the frame-LEFT side and looks frame-right; Marek is on the frame-RIGHT side and looks frame-left. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Vera frame-LEFT and nearer (about 3 m from the camera), Marek frame-RIGHT and farther; both about 0.5 m in front of the board facing it (three-quarter to the camera); two empty chairs stand behind them. Marek holds WHITE chalk in his RIGHT hand, Vera holds YELLOW chalk in her lowered RIGHT hand. Second by second: 0-1.5 s Marek draws a short arrow between two boxes with his right hand; 1.5-3.0 s Vera raises her right hand and adds a small yellow correction mark next to his arrow while Marek watches; 3.0-4.0 s Marek nods once, both look at the board, hands lowered. Nobody sits down. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-02 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -138,24 +136,23 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-03_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-03 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-03_START_5.5_r2_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 03S; SHA w UJ8-03_START_5.5_r2_lokalny.meta.json",
+    "sha_odbioru": "96e4857e0f9442a30fc8d44087d3e457fb469b087548da21569df0c9c5035ecf",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-03_START_5.5_r2_lokalny.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-03_START_5.5_r2_lokalny.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium shot of Vera from the waist up, three-quarter view, looking frame-RIGHT at the board and at Marek (off screen right); the board at the right edge of the frame. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera in the window corner: the windows are BEHIND the camera and NOT visible; visible are the board at the right edge of the frame, the closed door at the left, a lab bench with drawers, a lamp and loose sheets along the back wall, two wooden chairs. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. EXACTLY ONE person in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Yellow chalk in her RIGHT hand. Second by second: 0-1.3 s she looks at the schematic, raises her right hand and points the tip of the chalk at one box (she does not write); the gesture ends before she speaks. Speaking window 1.50-10.93 s: she speaks calmly and precisely, her gaze moves from the schematic to Marek (off screen right) and back; around the middle she moves the chalk to a second box without writing; a short breath mid-sentence. 11.0-14.0 s she lowers her hand, looks right at Marek and waits, lips closed. LIP-SYNC RULE: Vera moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-03 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -196,24 +193,23 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-04_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-04 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-04_START_5.5_r3_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 04S; SHA w UJ8-04_START_5.5_r3_lokalny.meta.json",
+    "sha_odbioru": "424bbae463b8e8e00f09fb639f30196d505480aaed612a1a2b020d3c3f861497",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-04_START_5.5_r3_lokalny.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-04_START_5.5_r3_lokalny.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close-up of Marek from the chest up, three-quarter view, looking frame-LEFT and up at the board; Vera off screen left; background: the windows at night, out of focus. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera in the bench corner: the board at the left edge, two large windows with the night city lights on the far wall, the closed door at the back right, a lab bench with drawers, a lamp and loose sheets, a small wooden table with a lamp in front of the windows. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. EXACTLY ONE person in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. White chalk in his lowered right hand below the frame. Second by second: 0-1.9 s silent, his eyes move over the schematic, brows slightly drawn together. Speaking window 2.00-8.43 s (pause with closed lips 2.90-3.35 s): he admits she is right without irony, brows lift on the first words, the corner of his mouth softens, he reads the identifier calmly. 8.6-10.0 s a quiet breath out, eyes still on the board, lips closed. LIP-SYNC RULE: Marek moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-04 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -262,24 +258,23 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-05-06_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-05/06 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-05-06_START_5.5_r3.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 05-06S; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "5e5fcffd3595475e8e69f0d182fcf05408cc47cc640a70ff203105f2608fac83",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-05-06_START_5.5_r3.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close two-shot from a lower position (camera at chest height) from the window corner: Vera frame-LEFT and nearer, Marek frame-RIGHT and farther, shoulder to shoulder in front of the board, facing it (three-quarter to the camera). STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera in the window corner: the windows are BEHIND the camera and NOT visible; visible are the board at the right edge of the frame, the closed door at the left, a lab bench with drawers, a lamp and loose sheets along the back wall, two wooden chairs. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. Screen direction: Vera is on the frame-LEFT side and looks frame-right; Marek is on the frame-RIGHT side and looks frame-left. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Both hold chalk in their RIGHT hands (Vera yellow, Marek white) and look at the schematic. Second by second: 0-1.3 s they look at the schematic, Vera takes a short breath. Speaking window of VERA 1.50-3.21 s: she speaks fast and lively and breaks off mid-word; Marek keeps his lips closed. Speaking window of MAREK 3.30-5.25 s (pause with closed lips 4.59-4.92 s): he continues at once, eyes on the board, and points the chalk at the schematic without writing; Vera keeps her lips closed and nods. 5.5-7.0 s both look at the board, not at each other, lips closed. They do not turn to each other. LIP-SYNC RULE: each speaker moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-05/06 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -304,27 +299,26 @@
    "tekst_kwestii_ECHO218": [],
    "tryb_klatek": "pierwsza + ostatnia",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-07_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-07 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-07_START_5.5_r2_lokalny_v2.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 07S; SHA w UJ8-07_START_5.5_r2_lokalny_v2.meta.json",
+    "sha_odbioru": "56e67e418ef372b1dc073f36e995ac0f97cadbf4ee4d49953abea9c4fed0f222",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-07_START_5.5_r2_lokalny_v2.meta.json"
    },
    "KONIEC": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-07_koniec_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-07 koniec: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-07_KONIEC_5.5_r2_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 07K; SHA w UJ8-07_KONIEC_5.5_r2_lokalny.meta.json",
+    "sha_odbioru": "92ac0b297f08bc7d44246b0e034b5c63aa086561465f9a50c97817ead9bf71c2",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-07_KONIEC_5.5_r2_lokalny.meta.json"
    },
-   "first_frame": null,
-   "last_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-07_START_5.5_r2_lokalny_v2.png",
+   "last_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-07_KONIEC_5.5_r2_lokalny.png",
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Wide shot from the corner by the bench at the left end of the chalkboard (mirror of the window-corner wide shot): Marek frame-RIGHT and nearer, Vera frame-LEFT and farther; the board at the left edge; both chairs and the floor visible. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The last frame is also given as an image: the clip ends exactly on that frame. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera in the bench corner: the board at the left edge, two large windows with the night city lights on the far wall, the closed door at the back right, a lab bench with drawers, a lamp and loose sheets, a small wooden table with a lamp in front of the windows. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. Screen direction: Vera is on the frame-LEFT side and looks frame-right; Marek is on the frame-RIGHT side and looks frame-left. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Two wooden chairs stand about 1.5 m in front of the board, seats facing the board. Second by second: 0.2-0.8 s both put their chalk down on the board ledge with the right hand; 0.8-1.8 s Vera steps back to her chair, touches the backrest with her left hand and sits down; 1.5-3.0 s Marek steps back to his chair and sits next to her, shoulders almost touching; the chairs stay where they are, nobody moves them; 3.0-5.0 s they sit relaxed facing the board, neutral faces. Nobody sits beside or through a chair, nobody sits with the back to the board. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-07 start: klatka bez odbioru w STATUS/FC",
-    "UJ8-07 koniec: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -360,24 +354,23 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-08_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-08 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-08_START_5.5_r3.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 08S; SHA w RAPORT_FALA_paczkaB_r3.md",
+    "sha_odbioru": "6b774eb84b7af1684e36bc308d99992c900c51fef46ac1dabab9aa5d3796f314",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/RAPORT_FALA_paczkaB_r3.md"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-08_START_5.5_r3.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium shot of Marek seated, three-quarter view, from the bench corner, looking frame-LEFT and up at the schematic (NOT at Vera); Vera farther from the camera at the left edge, out of focus, looking at him - or out of frame in a tighter framing. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera in the bench corner: the board at the left edge, two large windows with the night city lights on the far wall, the closed door at the back right, a lab bench with drawers, a lamp and loose sheets, a small wooden table with a lamp in front of the windows. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Screen direction: Vera is on the frame-LEFT side and looks frame-right; Marek is on the frame-RIGHT side and looks frame-left. Nobody close to the camera, Vera never in the foreground. Second by second: 0-1.3 s he looks at the schematic. Speaking window 1.49-3.37 s: he speaks thoughtfully, brows slightly raised on the last word. 3.5-5.0 s he keeps looking at the board, lips closed. He does not turn to her. LIP-SYNC RULE: Marek moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-08 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -413,23 +406,24 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-09_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-09 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-09_START_5.5_r3_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 09S; SHA w UJ8-09_START_5.5_r3_lokalny.meta.json",
+    "sha_odbioru": "4d8a3ab20537ba2b1a89ca86161816fbd39c076d9ec532fcdbb6252d2a2bd9e3",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-09_START_5.5_r3_lokalny.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-09_START_5.5_r3_lokalny.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close-up of Vera seated, from the chest up, three-quarter view from the window corner, looking frame-RIGHT at Marek (off screen). STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera in the window corner: the windows are BEHIND the camera and NOT visible; visible are the board at the right edge of the frame, the closed door at the left, a lab bench with drawers, a lamp and loose sheets along the back wall, two wooden chairs. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. EXACTLY ONE person in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.1 s she moves her eyes from the board to Marek (to the right). Speaking window 1.28-1.83 s: one short word, calm; the mouth moves only about 0.6 s. 2.1-5.0 s she waits, lips closed, a briefly held breath. LIP-SYNC RULE: Vera moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
    "bramka_powody": [
     "UJ8-09: blokada karty (docs/produkcja/wideo/KARTY_UJEC_P2.md w. 39: - **UJ8-09 „Co?” (E01-P2-006) — audio JEST (sprostowanie r3):** stary plik `031_…` to był głos Tomka (Maciej), nie Very; zastąpiony nagraniem głosem Very `E01-P)",
-    "UJ8-09 start: klatka bez odbioru w STATUS/FC"
+    "UJ8-09: blokada twarda bramki (decyzja Q25 wlasciciela otwarta (blokada w kodzie bramki, niezalezna od karty))"
    ],
    "gotowy_do_generacji": false
   },
@@ -508,24 +502,23 @@
    "tekst_kwestii_ECHO218": [],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-11_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-11 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-11_START_5.5_r2.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 11S; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "02f45606f77815dd8736a8f1e2097b87955e3efddd77545c89be23d2f183145e",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-11_START_5.5_r2.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close two-shot of the two seated people, straight on, camera at the board looking at the opposite wall: Vera frame-LEFT, Marek frame-RIGHT; background: the far wall with the CLOSED door. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera at the board facing the opposite wall: the closed door in the centre, a window at the left edge with a small wooden table with a lamp and one sheet in front of it, the lab bench with loose sheets and a lamp at the right edge. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-4.0 s Vera looks right at Marek, soft eyes, lips closed; Marek looks at the board (just above the lens), neutral face; nothing moves. The door in the background does not open. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-11 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -561,24 +554,23 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-12_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-12 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v6_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 12S; SHA w UJ8-12_START_v6_lokalny.meta.json",
+    "sha_odbioru": "d7a588327c4a123bed294feb5e4eb7d379ba6e98dff6a0578f3b20489db03df5",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v6_lokalny.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v6_lokalny.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close-up of Vera from the window corner, closer than the previous close-up of her, looking frame-RIGHT at Marek (off screen). STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera in the window corner: the windows are BEHIND the camera and NOT visible; visible are the board at the right edge of the frame, the closed door at the left, a lab bench with drawers, a lamp and loose sheets along the back wall, two wooden chairs. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. EXACTLY ONE person in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.3 s she breathes in and looks at him. Speaking window 1.51-4.02 s: she speaks quietly and seriously, a micro-pause in the middle. 4.1-6.0 s she holds his gaze, lips closed. LIP-SYNC RULE: Vera moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). No tears, no trembling lips, no melodramatic gestures. PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-12 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -614,24 +606,23 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-13_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-13 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-13_START_5.5_r2_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 13S; SHA w UJ8-13_START_5.5_r2_lokalny.meta.json",
+    "sha_odbioru": "a4c9b81b6fc6a5f6855e66e54a9c6997ae97fd00e423f89c0fa20f7dcd4848ac",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-13_START_5.5_r2_lokalny.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-13_START_5.5_r2_lokalny.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close-up of Marek from the bench corner, looking at the board; Vera off screen left. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera in the bench corner: the board at the left edge, two large windows with the night city lights on the far wall, the closed door at the back right, a lab bench with drawers, a lamp and loose sheets, a small wooden table with a lamp in front of the windows. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. EXACTLY ONE person in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.3 s he looks at the board. Speaking window 1.50-2.39 s: he speaks quietly and warmly. 2.4-3.8 s silence, lips closed. 3.8-5.2 s he slowly turns his face frame-LEFT, towards Vera (the turn comes AFTER the line). 5.2-6.0 s he looks at her, lips closed. LIP-SYNC RULE: Marek moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-13 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -656,24 +647,23 @@
    "tekst_kwestii_ECHO218": [],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-14_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-14 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_wyniki/E01_sc7_sc8/paczka_02_16_do_weryfikacji/E01_SC07_UJ8-14_start.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 14S; SHA w E01_SC07_UJ8-14_start_odbior_stan.meta.json",
+    "sha_odbioru": "515c31f21a0fb222a86f60be69380c1bcc404f936ab0e46ff49edb769c2d5e89",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/E01_SC07_UJ8-14_start_odbior_stan.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_wyniki/E01_sc7_sc8/paczka_02_16_do_weryfikacji/E01_SC07_UJ8-14_start.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close two-shot, tighter than the earlier straight-on two-shot, camera at the board: faces close, Vera frame-LEFT looking right, Marek frame-RIGHT looking left. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera at the board facing the opposite wall: the closed door in the centre, a window at the left edge with a small wooden table with a lamp and one sheet in front of it, the lab bench with loose sheets and a lamp at the right edge. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. 0-4.0 s they look into each other's eyes, barely visible breathing, no smile, no touch, no movement towards each other, no kiss. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. No tears, no trembling lips, no melodramatic gestures. PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-14 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -698,27 +688,26 @@
    "tekst_kwestii_ECHO218": [],
    "tryb_klatek": "pierwsza + ostatnia",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-15_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-15 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-15_START_5.5_r1.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 15S; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "061fc663ba45c6d8040bc92c948c81298ff9795dced67662fcf70d5aa807f4fe",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
    },
    "KONIEC": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-15_koniec_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-15 koniec: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-15_KONIEC_5.5_r1.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 15K; SHA w RAPORT_FALA_paczkaB_r3.md",
+    "sha_odbioru": "2a42d1cff86c87a5c9694c569f59f5ded07a98fef53bf12038fa50fff818c6b6",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/RAPORT_FALA_paczkaB_r3.md"
    },
-   "first_frame": null,
-   "last_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-15_START_5.5_r1.png",
+   "last_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-15_KONIEC_5.5_r1.png",
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium shot, wider than the previous two-shot, camera at the board looking at the opposite wall: both chairs visible, a small wooden table with a lamp and one sheet in the left foreground, the end of the lab bench with loose sheets at the right edge of the frame. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The last frame is also given as an image: the clip ends exactly on that frame. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera at the board facing the opposite wall: the closed door in the centre, a window at the left edge with a small wooden table with a lamp and one sheet in front of it, the lab bench with loose sheets and a lamp at the right edge. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-0.6 s Marek looks away from Vera, down; 0.6-1.8 s he stands up (hands on his knees), his chair stays in place; 1.8-3.5 s two calm steps frame-RIGHT over the free floor, past his chair, to the bench; 3.5-5.0 s he stands sideways to the camera at the bench and starts gathering the sheets with both hands (paper rustle about 3.46-4.22 s), then his hands rest still on the sheets. Vera stays seated and looks down. The door in the background stays closed. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-15 start: klatka bez odbioru w STATUS/FC",
-    "UJ8-15 koniec: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -759,24 +748,23 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-16_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-16 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-16_START_5.5_r2.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 16S; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "0e4d469bd7d9314301d1bb88e433cbb9a542022709f6d4a9db24ee83d7a50c01",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-16_START_5.5_r2.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium shot of Marek at the bench from the bench corner: he faces the bench (face three-quarter from front-right, eyes down on the sheets); Vera farther away at the left edge, seated, out of focus, looking at him. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera in the bench corner: the board at the left edge, two large windows with the night city lights on the far wall, the closed door at the back right, a lab bench with drawers, a lamp and loose sheets, a small wooden table with a lamp in front of the windows. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.1 s he squares the sheets into a stack with both hands. Speaking window 1.30-4.53 s (pause with closed lips 2.30-2.63 s): he speaks matter-of-factly without looking at Vera, his hands only lightly straighten the stack, no walking. 4.7-7.0 s he taps the stack on the bench and takes it in both hands. Vera keeps her lips closed. LIP-SYNC RULE: Marek moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-16 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -812,27 +800,26 @@
    ],
    "tryb_klatek": "pierwsza + ostatnia",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-17_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-17 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_START_5.5_r3_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 17S; SHA w UJ8-17_START_5.5_r3_lokalny.meta.json",
+    "sha_odbioru": "8420bc912980722aaa5bc136d31d9ddc7c1224e1fafe8a455a08b1baec0b8ee1",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_START_5.5_r3_lokalny.meta.json"
    },
    "KONIEC": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-17_koniec_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-17 koniec: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_KONIEC_5.5_r2_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 17K; SHA w UJ8-17_KONIEC_5.5_r2_lokalny.meta.json",
+    "sha_odbioru": "dc0584aebcaaa00a92a86abc2defcc3216eb3cff94f0cbe6b145aaeb3742f3fe",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_KONIEC_5.5_r2_lokalny.meta.json"
    },
-   "first_frame": null,
-   "last_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_START_5.5_r3_lokalny.png",
+   "last_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_KONIEC_5.5_r2_lokalny.png",
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium shot of Vera (not a close-up) seated on her chair in the left foreground, from the window corner close to the door; in the background right Marek at the bench (small, out of focus, his back to us); the CLOSED door stands at the frame-LEFT edge close to the camera. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The last frame is also given as an image: the clip ends exactly on that frame. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera as in the window corner but closer to the door: the closed door stands at the frame-LEFT edge close to the camera in a plain wall (hinges on its left); NO windows in the frame (they are behind the camera); the board at the right edge; at the back a lab bench with a lamp and cabinets; two wooden chairs on the floor. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.3 s she looks right at Marek. Speaking window 1.51-3.75 s: she speaks calmly, the last word quieter; 3.3-3.5 s she briefly looks down while still speaking; 3.5-4.9 s she stands up (the chair stays in place), finishing the line (lips move until 3.75 s), and steps sideways away from the chair; 4.9-7.0 s she walks calmly (does not run) into the depth with her back to the camera, straight towards the door over the free floor between the chairs and the small table by the window; she does NOT reach the door. The door does not open in this clip. LIP-SYNC RULE: Vera moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-17 start: klatka bez odbioru w STATUS/FC",
-    "UJ8-17 koniec: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -857,24 +844,23 @@
    "tekst_kwestii_ECHO218": [],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-18_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-18 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-18_START_5.5_r3_lokalny_v2.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 18S; SHA w UJ8-18_START_5.5_r3_lokalny_v2.meta.json",
+    "sha_odbioru": "6a15495bca6bf23d7014157d5027e29f25c917cf7db9620d6d59d02c81f24a1b",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-18_START_5.5_r3_lokalny_v2.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-18_START_5.5_r3_lokalny_v2.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium shot from the window corner close to the door (as in the first frame): the closed door at the frame-LEFT edge close to the camera in a plain wall, hinges on its left; the board at the right edge; at the back the lab bench with a lamp and cabinets, and Marek at the bench on the frame-RIGHT side with his back to us, sheets in his LEFT hand; Vera in front of the door with her back to the camera; two empty chairs on the floor. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Camera as in the window corner but closer to the door: the closed door stands at the frame-LEFT edge close to the camera in a plain wall (hinges on its left); NO windows in the frame (they are behind the camera); the board at the right edge; at the back a lab bench with a lamp and cabinets; two wooden chairs on the floor. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. Screen direction: Vera is on the frame-LEFT side and looks frame-right; Marek is on the frame-RIGHT side and looks frame-left. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Start: Vera with her back to the camera about 1.5 m in front of the closed door. DOOR (one leaf, one handle, one frame; the opening keeps a constant width; the camera does not move): hinges on the frame-LEFT edge of the leaf, handle on its right edge; the leaf swings INTO the room, a rigid leaf rotating around the vertical line of its hinge edge, NOT a sliding door; a narrow gap opens first on the handle side and grows while the visible width of the leaf shrinks in perspective. Second by second: 0-0.6 s Vera reaches the door; Marek turns his head over his left shoulder and watches her; 0.6-0.8 s Vera puts her RIGHT hand on the handle, gripping the lever from above; 0.8-1.3 s she presses the handle and pulls the door towards herself; 1.3-2.1 s she passes through the opening into the dark corridor; 2.1-2.7 s from the corridor she pulls the door shut with her LEFT hand on the OUTER lever (her hand never touches the room-side lever) - fully closed at 2.7 s; 2.7-5.0 s Marek still looks at the closed door, then slowly returns his eyes to the sheets, stack in his LEFT hand. FORBIDDEN: the door does not slide sideways, fold or split into two leaves; no second door, leaf, handle or frame anywhere; the opening does not widen or double; frame and wall do not move; the leaf does not pass through the wall, the frame or a person, is not transparent, does not vanish or appear; the door does not stay open; nobody passes through a closed door; Marek does not move from his place. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-18 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -899,24 +885,23 @@
    "tekst_kwestii_ECHO218": [],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-19_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-19 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-19_START_5.5_r2_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 19S; SHA w UJ8-19_START_5.5_r2_lokalny.meta.json",
+    "sha_odbioru": "eddd281abe5ce8c2f90d1c0aa486e06428abf5c978d8254e207a0db7a574123a",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-19_START_5.5_r2_lokalny.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-19_START_5.5_r2_lokalny.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Static insert facing the chalkboard straight on (as in the first frame), the same framing as the first insert of the board, state B of the board (with the white arrow and the small yellow correction mark); the desk lamp at the left, a window at the right, two empty wooden chairs below the board. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. The only wooden door (handle on its right side, hinges on its left) stays CLOSED. Straight-on view of the board: a desk lamp on the lab bench at the left, one window at the right, two empty wooden chairs below the board. NO people, no hands, no shadows. 0-4.0 s completely still. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-19 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -998,24 +983,23 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-21_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-21 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-21_START_5.5_r3_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 21S; SHA w UJ8-21_START_5.5_r3_lokalny.meta.json",
+    "sha_odbioru": "1a5497ef021a31395430c3a33074892db872ce4064fe30afc00e8be946000313",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-21_START_5.5_r3_lokalny.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-21_START_5.5_r3_lokalny.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium shot of Marek at the table from the window and sink side, three-quarter view, eyes down on the sheets (he does not look up); background: the dresser and the opening. Vera off screen left. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Home kitchen in daylight, warm domestic light, exactly the layout of the kitchen image and of the first frame: an electric stove with spiral burners, a black kettle and a pot (lid lying on the counter) in the left foreground, a wooden shelf with chopping boards on the left wall, a cream fridge with a brass handle at the back left, an EMPTY wooden high chair with a green seat by the back wall, a framed landscape picture and a round red wall tapestry on the back wall, a doorless opening in a wooden frame to a small hallway (the door at the far end of the hallway stays CLOSED), a tall wooden dresser with open shelves of linen right of the opening, a window with a white sheer curtain and a dark brown drape (daylight, rooftops outside) and a sink with a cupboard on the right wall, a rug on the parquet in the middle of the floor, a round wooden table with three chairs on the right. Small props (pot, plate, cup, sheets of paper) exactly as in the first frame. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. EXACTLY ONE person in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.1 s he reads. Speaking window 1.27-4.56 s (quiet fade 2.25-2.53 s, closing the lips there is optional): he speaks casually, a short pause after the first word, eyes on the page. 4.6-6.0 s he waits for the answer and keeps reading, lips closed. LIP-SYNC RULE: Marek moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-21 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -1108,27 +1092,26 @@
    ],
    "tryb_klatek": "pierwsza + ostatnia",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-23_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-23 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-23_START_5.5_r2.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 23S; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "999dd780d470ce27e553b3d68b98b61bdb3a78c3d18f665c39a9f9f85201fe4b",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
    },
    "KONIEC": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-23_koniec_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-23 koniec: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-23_KONIEC_5.5_r2_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 23K; SHA w UJ8-23_KONIEC_5.5_r2_lokalny.meta.json",
+    "sha_odbioru": "38085e5f6f04ba81359a3ba70bb2093ff1cc6147faed5389ccb2bdba7e37204d",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-23_KONIEC_5.5_r2_lokalny.meta.json"
    },
-   "first_frame": null,
-   "last_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-23_START_5.5_r2.png",
+   "last_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-23_KONIEC_5.5_r2_lokalny.png",
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium-wide shot of the kitchen (tighter than the wide shot): the table, the back chair and the opening; Vera on the left at the stove in the background, stirring. No over-the-shoulder framing. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The last frame is also given as an image: the clip ends exactly on that frame. Home kitchen in daylight, warm domestic light, exactly the layout of the kitchen image and of the first frame: an electric stove with spiral burners, a black kettle and a pot (lid lying on the counter) in the left foreground, a wooden shelf with chopping boards on the left wall, a cream fridge with a brass handle at the back left, an EMPTY wooden high chair with a green seat by the back wall, a framed landscape picture and a round red wall tapestry on the back wall, a doorless opening in a wooden frame to a small hallway (the door at the far end of the hallway stays CLOSED), a tall wooden dresser with open shelves of linen right of the opening, a window with a white sheer curtain and a dark brown drape (daylight, rooftops outside) and a sink with a cupboard on the right wall, a rug on the parquet in the middle of the floor, a round wooden table with three chairs on the right. Small props (pot, plate, cup, sheets of paper) exactly as in the first frame. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.3 s Marek reads, seated. Speaking window 1.51-3.59 s with a short pause 2.72-2.98 s: he says both phrases SEATED, lips closed in the pause. 3.6-4.3 s with his LEFT hand he puts the sheets down on the table; 3.9-5.3 s he stands up pushing his chair back (towards the dresser); 5.3-6.3 s he walks calmly (does not run) behind the left chair to the opening; 6.3-6.8 s he passes through the opening and turns left into the hallway, disappears; 6.8-7.0 s the opening is empty. Vera keeps stirring in the background. The hallway door does not open. LIP-SYNC RULE: Marek moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-23 start: klatka bez odbioru w STATUS/FC",
-    "UJ8-23 koniec: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -1153,27 +1136,26 @@
    "tekst_kwestii_ECHO218": [],
    "tryb_klatek": "pierwsza + ostatnia",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-24_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-24 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-24_START_5.5_r1.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 24S; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "b77a0bc3b1a5f472808fabc5bdf863d3594a2a55c1f1c8807aaf4aa9cff20683",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
    },
    "KONIEC": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-24_koniec_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-24 koniec: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-24_KONIEC_5.5_r1.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 24K; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "a81cfc0483d6b0282b270672a3f8cf010194de1ed7305c5052cbdf99c246872e",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
    },
-   "first_frame": null,
-   "last_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-24_START_5.5_r1.png",
+   "last_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-24_KONIEC_5.5_r1.png",
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Wide shot of the kitchen like the kitchen image; Vera frame-LEFT at the stove. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The last frame is also given as an image: the clip ends exactly on that frame. Home kitchen in daylight, warm domestic light, exactly the layout of the kitchen image and of the first frame: an electric stove with spiral burners, a black kettle and a pot (lid lying on the counter) in the left foreground, a wooden shelf with chopping boards on the left wall, a cream fridge with a brass handle at the back left, an EMPTY wooden high chair with a green seat by the back wall, a framed landscape picture and a round red wall tapestry on the back wall, a doorless opening in a wooden frame to a small hallway (the door at the far end of the hallway stays CLOSED), a tall wooden dresser with open shelves of linen right of the opening, a window with a white sheer curtain and a dark brown drape (daylight, rooftops outside) and a sink with a cupboard on the right wall, a rug on the parquet in the middle of the floor, a round wooden table with three chairs on the right. Small props (pot, plate, cup, sheets of paper) exactly as in the first frame. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Aga, a young child, exactly as in the first frame: childlike proportions (big head, about four heads tall), dark brown straight chin-length bob with a slight side parting, nothing in her hair (no bows, no clips), big dark brown eyes, a plain dusty-pink sweater, loose slate-blue trousers, white sneakers, no text on clothes. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-0.5 s from the hallway (from behind the left edge of the opening) the child runs in; 0.5-2.6 s she runs lightly over the free floor across the middle of the kitchen (over the rug) diagonally to the left towards the stove, past the high chair without touching it; 1.5-2.5 s Vera turns her head to the right with a gentle smile, the spoon above the pot; 2.6-4.0 s the child stops on Vera's right side, half a step from the stove, and looks up. Marek is not in the frame. The child never touches the stove, table, chairs or high chair; the hallway door stays closed. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-24 start: klatka bez odbioru w STATUS/FC",
-    "UJ8-24 koniec: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -1327,27 +1309,26 @@
    ],
    "tryb_klatek": "pierwsza + ostatnia",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-27_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-27 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-27_START_5.5_r1_lokalny.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 27S; SHA w UJ8-27_START_5.5_r1_lokalny.meta.json",
+    "sha_odbioru": "a2903a63e45876eedd1b2628305578d8783f7fe5b4849ae1f701c2aeeb241456",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-27_START_5.5_r1_lokalny.meta.json"
    },
    "KONIEC": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-27_koniec_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-27 koniec: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-27_KONIEC_5.5_r2.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 27K; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "2e574f0d782c9598de2d5f4fd7bb97c314e6d508468e32b20db5cb77e5d09f50",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
    },
-   "first_frame": null,
-   "last_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-27_START_5.5_r1_lokalny.png",
+   "last_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-27_KONIEC_5.5_r2.png",
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium-wide shot of the middle of the kitchen and the opening; Vera on the left in the background at the stove. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The last frame is also given as an image: the clip ends exactly on that frame. Home kitchen in daylight, warm domestic light, exactly the layout of the kitchen image and of the first frame: an electric stove with spiral burners, a black kettle and a pot (lid lying on the counter) in the left foreground, a wooden shelf with chopping boards on the left wall, a cream fridge with a brass handle at the back left, an EMPTY wooden high chair with a green seat by the back wall, a framed landscape picture and a round red wall tapestry on the back wall, a doorless opening in a wooden frame to a small hallway (the door at the far end of the hallway stays CLOSED), a tall wooden dresser with open shelves of linen right of the opening, a window with a white sheer curtain and a dark brown drape (daylight, rooftops outside) and a sink with a cupboard on the right wall, a rug on the parquet in the middle of the floor, a round wooden table with three chairs on the right. Small props (pot, plate, cup, sheets of paper) exactly as in the first frame. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. Aga, a young child, exactly as in the first frame: childlike proportions (big head, about four heads tall), dark brown straight chin-length bob with a slight side parting, nothing in her hair (no bows, no clips), big dark brown eyes, a plain dusty-pink sweater, loose slate-blue trousers, white sneakers, no text on clothes. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. EXACTLY THREE people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.0 s Marek enters through the opening (from the left side of the hallway) with a thick printout in his RIGHT hand; 0.3-1.3 s the child runs from Vera to him over the rug and stops in front of him. Speaking window of AGA 1.51-4.17 s (pauses with closed lips 1.67-1.88 s and 2.77-3.11 s): she calls and asks, her face in profile turned to her father. 2.0-2.8 s Marek puts the printout down with his RIGHT hand on the edge of the table next to the opening; 2.8-5.0 s he smiles more widely and bends towards her; Vera in the background with the spoon, watching. Marek and Vera keep their lips closed. The hallway door stays closed. LIP-SYNC RULE: the child moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-27 start: klatka bez odbioru w STATUS/FC",
-    "UJ8-27 koniec: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -1388,24 +1369,23 @@
    ],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-28_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-28 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-28_START_5.5_r6_lokalny_v4.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 28S; SHA w UJ8-28_START_5.5_r6_lokalny_v4.meta.json",
+    "sha_odbioru": "93b3e255411803fb17477e44b705786f30b597c89a4ae075de4c6f7869737595",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-28_START_5.5_r6_lokalny_v4.meta.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-28_START_5.5_r6_lokalny_v4.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close two-shot of Marek and the child from the window side; background: the opening and the fridge; Vera off screen. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Home kitchen in daylight, warm domestic light, exactly the layout of the kitchen image and of the first frame: an electric stove with spiral burners, a black kettle and a pot (lid lying on the counter) in the left foreground, a wooden shelf with chopping boards on the left wall, a cream fridge with a brass handle at the back left, an EMPTY wooden high chair with a green seat by the back wall, a framed landscape picture and a round red wall tapestry on the back wall, a doorless opening in a wooden frame to a small hallway (the door at the far end of the hallway stays CLOSED), a tall wooden dresser with open shelves of linen right of the opening, a window with a white sheer curtain and a dark brown drape (daylight, rooftops outside) and a sink with a cupboard on the right wall, a rug on the parquet in the middle of the floor, a round wooden table with three chairs on the right. Small props (pot, plate, cup, sheets of paper) exactly as in the first frame. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. Aga, a young child, exactly as in the first frame: childlike proportions (big head, about four heads tall), dark brown straight chin-length bob with a slight side parting, nothing in her hair (no bows, no clips), big dark brown eyes, a plain dusty-pink sweater, loose slate-blue trousers, white sneakers, no text on clothes. EXACTLY TWO people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0.3-1.8 s Marek takes the child under the arms with both hands and lifts her, seats her on his LEFT forearm, his right hand on her back; she puts her arms around his neck; 1.8-2.2 s calm. Speaking window of MAREK 2.31-4.15 s (pause with closed lips 3.17-3.43 s): he speaks warmly, looking at her. 4.2-7.0 s the child laughs, squints, head slightly back; Marek keeps his lips closed and smiles. The child is always supported, never floats, never passes through his arms. The child's lips stay closed until 4.2 s. LIP-SYNC RULE: Marek moves the lips ONLY inside the speaking window(s) given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-28 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",
@@ -1430,24 +1410,23 @@
    "tekst_kwestii_ECHO218": [],
    "tryb_klatek": "pierwsza",
    "START": {
-    "status": "OCZEKUJE",
-    "plik": null,
-    "placeholder": "E01_SC07_UJ8-29_start_<wersja po przyjęciu>.png",
-    "zrodlo_statusu": "STATUS_WERYFIKACJI_2026-12-10.md / FC: UJ8-29 start: klatka bez odbioru w STATUS/FC"
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-29_START_5.5_r1.png",
+    "zrodlo_statusu": "SC7_ZAMKNIECIE (ECHO-301) wiersz 29S; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "ad421a525dae4f123c96dc8a40785cb4170286466ceb4808965630e61c0da187",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
    },
    "KONIEC": {
     "status": "nie dotyczy",
     "plik": null
    },
-   "first_frame": null,
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-29_START_5.5_r1.png",
    "last_frame": null,
    "prompt_en": {
     "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Wide shot of the kitchen (the key frame of the scene): Vera frame-LEFT at the stove with the spoon in her RIGHT hand; Marek with the child in his arms in the background, between the table and the high chair, in front of the opening. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Home kitchen in daylight, warm domestic light, exactly the layout of the kitchen image and of the first frame: an electric stove with spiral burners, a black kettle and a pot (lid lying on the counter) in the left foreground, a wooden shelf with chopping boards on the left wall, a cream fridge with a brass handle at the back left, an EMPTY wooden high chair with a green seat by the back wall, a framed landscape picture and a round red wall tapestry on the back wall, a doorless opening in a wooden frame to a small hallway (the door at the far end of the hallway stays CLOSED), a tall wooden dresser with open shelves of linen right of the opening, a window with a white sheer curtain and a dark brown drape (daylight, rooftops outside) and a sink with a cupboard on the right wall, a rug on the parquet in the middle of the floor, a round wooden table with three chairs on the right. Small props (pot, plate, cup, sheets of paper) exactly as in the first frame. Vera, a woman in her mid-thirties, as in the first frame: shoulder-length light blonde hair loosely pinned up at the back with a few strands by her face, a navy almost black long-sleeved top with a round neckline and slightly pushed-up sleeves, dark graphite straight trousers, black FLAT shoes; no apron, no jewellery. Marek, a man in his early forties, as in the first frame: short dark brown slightly tousled hair, clean-shaven, a grey-olive collared shirt with a chest pocket and sleeves rolled to the elbows, black trousers, dark grey shoes. Aga, a young child, exactly as in the first frame: childlike proportions (big head, about four heads tall), dark brown straight chin-length bob with a slight side parting, nothing in her hair (no bows, no clips), big dark brown eyes, a plain dusty-pink sweater, loose slate-blue trousers, white sneakers, no text on clothes. EXACTLY THREE people in the frame, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. 0-4.0 s the child laughs in his arms (fading), Marek smiles and rocks her lightly; Vera stands still and watches them with a calm half smile. Nobody walks, nobody speaks. PHYSICAL RULE: chairs, tables, bench, stove, high chair and door are solid; nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (chalkboard, papers, printout), no logos."
    },
-   "bramka_powody": [
-    "UJ8-29 start: klatka bez odbioru w STATUS/FC"
-   ],
-   "gotowy_do_generacji": false
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
   },
   {
    "model": "dreamina-seedance-2-5-flash-261115",

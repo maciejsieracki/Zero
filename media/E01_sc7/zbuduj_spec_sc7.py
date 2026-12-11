@@ -358,7 +358,7 @@ def karta_naglowki():
 
 
 def status_fail():
-    """Klatki z FAIL w STATUS (sek. D) - nie moga byc wejsciem."""
+    """ID z wierszem FAIL w STATUS sek. D (wpisy historyczne; o wejsciu decyduje biezacy odbior, patrz kontrole)."""
     t = open(os.path.join(REPO, STATUS), encoding='utf-8').read()
     return set(re.findall(r'^\| (UJ[89]-[0-9-]+) \| \d/5 FAIL', t, re.M))
 
@@ -398,7 +398,14 @@ def kontrole():
     for c in C:
         for rola in ('start', 'koniec'):
             if (c['id'], rola) in PRZYJETE:
-                if c['id'] in fail:
+                # Decyduje biezacy odbior (bramka: wiersz SC7_ZAMKNIECIE A/PWN/PASS + plik + pelny SHA-256), nie sam
+                # stary wiersz "FAIL" w STATUS sek. D (dotyczy zastapionej wersji). FAIL blokuje, gdy klatka nie ma
+                # waznego odbioru, albo gdy jej odbior pochodzi ze STATUS (bez SC7_ZAMKNIECIE), czyli ten sam wiersz.
+                ok, w = BR.odbior(c['id'], rola)
+                if not ok:
+                    err.append(f'{c["id"]} {rola}: brak waznego odbioru ({w})' +
+                               (' + FAIL w STATUS' if c['id'] in fail else ''))
+                elif c['id'] in fail and not w.get('zamkniecie'):
                     err.append(f'{c["id"]} {rola}: klatka z FAIL wskazana jako wejscie')
                 if not os.path.isfile(os.path.join(H, PRZYJETE[(c['id'], rola)][0])):
                     err.append(f'{c["id"]} {rola}: brak pliku przyjetej klatki')
