@@ -1372,6 +1372,34 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-14_start_v3.png",
    "wejscia": 3,
    "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "B1_v4_nowa_ref_pokoju",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "runda": "Q105-Q106",
+   "tryb": "od_nowa_nowa_referencja_Q106",
+   "status": "ok",
+   "sha256": "82f6ca3c7673ce2f1bf1de2e1fe96deba810882eda4f5293af5740f1534c69db",
+   "czas": "2026-12-11 03:29:32",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_od_drzwi_v4_pas.png",
+   "wejscia": 2,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ11-08a_START_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA0",
+   "runda": "Q105-Q106",
+   "tryb": "od_nowa_z_UJ8-30_bez_K2",
+   "status": "ok",
+   "sha256": "5a882d784a49a706c79f07f0688324c983ea7afdd03d4e38e1605368d5733c3d",
+   "czas": "2026-12-11 03:30:13",
+   "usd": 0.075,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-08a_start_v1.png",
+   "wejscia": 5,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
   }
  ]
 }
