@@ -3608,6 +3608,48 @@
    "czas": "2026-12-11 20:24:05",
    "usd": 0.067,
    "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-07_START_5.5_r3.png"
+  },
+  {
+   "id": "UJ13-04A_plan_ogolny_5.5_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-WYDRUK-UJ13-04",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "f45ab1612f59af6290de8340d4c58d932f32ddb1f16f83809743b0dfa185ad79",
+   "czas": "2026-12-11 20:49:57",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04A_plan_ogolny_start_r1.png",
+   "wejscia": 2,
+   "uwaga": "ECHO-340/351; kwota wg cennika"
+  },
+  {
+   "id": "UJ13-04B_naglowek_5.5_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-WYDRUK-UJ13-04",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "eaac0ebf4db5928482ec1f520aab598c7c50825d5d8f991cc68d339539be6ef4",
+   "czas": "2026-12-11 20:50:33",
+   "usd": 0.043,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04B_naglowek_start_r1.png",
+   "wejscia": 1,
+   "uwaga": "ECHO-340/351; kwota wg cennika"
+  },
+  {
+   "id": "UJ13-04C_przypis_5.5_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-WYDRUK-UJ13-04",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "5dab1004673e9a4334d531cf2492fea9bbacbc566614506419cba2f2909753fa",
+   "czas": "2026-12-11 20:51:06",
+   "usd": 0.043,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04C_przypis_start_r1.png",
+   "wejscia": 1,
+   "uwaga": "ECHO-340/351; kwota wg cennika"
   }
  ]
 }

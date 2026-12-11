@@ -1,24 +1,21 @@
 # Raport operatora: klatki wydruku sc. 9 (ECHO-340/351)
 
-Status: po operatorze, niezatwierdzone. Koszt: 0,000 USD (nic nie wyslano). Wygenerowanych klatek: 0, podgladow: brak.
+Status: po operatorze, niezatwierdzone (ocena Evaluatora i FC jeszcze nie było). Koszt: 0,137 USD (0,051 + 0,043 + 0,043; wg cennika), limit 0,30. Po jednej próbie (r1) na klatkę, licznik prób 1/2; drugiej próby nie użyto.
 
-## Zatrzymanie przed platna generacja
-Zlecenie wymaga generacji wylacznie przez `zlecenia_seedream_G.py --generuj --fix-z G --tylko <ID>`. Ten skrypt zna tylko 45 klatek sc. 7-8 (UJ8-*, UJ9-*) z `PROMPTY_P0_sc7_sc8.json`; dry-run z `--tylko UJ13-04_START` konczy sie bledem "nieznane ID". Klatki sc. 9 powstawaly dotad osobnymi skryptami (`fala*.py`, `ekran_UJ13-02_gen.py`), ktore dopisuja do tego samego rejestru wydatkow. Uzycie takiego skryptu albo dopisanie nowych ID do danych skryptu G to inna sciezka niz wskazana, wiec nie robie tego bez decyzji. Bramek, ODBIORY, scenariusza i kart nie ruszalem.
+## Ścieżka
+Generator G zna tylko klatki sc. 7–8, więc wg decyzji orkiestratora użyto osobnego skryptu wg wzoru `ekran_UJ13-02_gen.py`: `media/grafika_seedream/E01_sc9_sc10/wydruk_UJ13-04_gen.py`. Ten sam model, wpisy we wspólnym rejestrze wydatków i w `log_wywolan.jsonl`, nagłówek tylko `Bearer proxy-injected`, jedno zadanie naraz, odmowa przy przekroczeniu 0,30 USD lub 2 prób. Bramek, ODBIORÓW, scenariusza i kart nie ruszano. Pełne prompty: `media/E01_sc9/PROMPTY_KLATKI_WYDRUK_SC9.md` (397–454 słowa, limit 650).
 
-## Jak sc. 9 jest dzis zlecana (a)
-- Rejestr: `media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json` (wspolny), log: `E01_sc9_sc10/log_wywolan.jsonl`; skrypty sc. 9 maja wlasny limit zlecenia i `Bearer proxy-injected`.
-- Bramka klatek wideo: `media/E01_sc9/bramka_sc9.py` (ODBIORY9, SC9_STAN.md); dotyczy klatek wejsciowych klipow, nie generacji obrazow.
-- Licznik rund P0 (`LICZNIK_RUND_P0.json`) obejmuje tylko sc. 7-8; dla UJ13-04 w sc. 9 klatka v1 (lokalny retusz) ma werdykt PWN, brak rund platnych zapisanych w liczniku. Nowe klatki to r1 (limit 3).
-- Bramka 4 fraz ECHO-263 dotyczy paczek lab A/B sc. 7-8; prompty Oslo jej nie dotycza, nie osłabiałem niczego.
+## Co podano generatorowi (ECHO-306/307)
+Wszystkie trzy: styl anime jak reszta sceny, Oslo późnym wieczorem, jedyne ciepłe światło to lampa; kamera nieruchoma; bez ludzi; zakaz jakiegokolwiek tekstu, liter i cyfr w obrazie (tekst dojdzie jako lokalna warstwa, ECHO-339).
+1. **Plan ogólny** (`E01_SC09_UJ13-04A_plan_ogolny_start_r1.png`): referencje obrazem: baza pokoju z narożnika v2 (układ pokoju) i UJ13-04 v1 lokalny (papier, światło). Biurko pod oknem, lampa, laptop, trzy stosy, zszyty wydruk na wierzchu stosu A, krzesło puste.
+2. **Zbliżenie na nagłówek** (`..._04B_naglowek_start_r1.png`): referencja: UJ13-04 v1 lokalny. Strona tytułowa jako jednolity dokument, pusty pas na nazwisko „prof. Marek Dąbrowski”, kolumny jako rozmyte kreski.
+3. **Zbliżenie na przypis** (`..._04C_przypis_start_r1.png`): ta sama referencja. Dolna część tej samej strony, pusty pas na przypis „V. Strand (dane własne, niepublikowane).”, stopka rozmyta.
 
-## Przygotowane prompty (b), plik `PROMPTY_KLATKI_WYDRUK_SC9.md`
-Oba po ok. 450 slow (limit 650), bez tekstu w obrazie, bez ludzi (karta UJ13-04: Vera poza kadrem; dlon pominieta, by uniknac ryzyka anatomii).
-- Ujecie 1 (plan ogolny): referencje obrazem: baza pokoju z naroznika v2 (uklad pokoju) i UJ13-04 v1 lokalny (papier, swiatlo). Oczekiwanie: biurko pod oknem, lampa, laptop, stos A z zszytym wydrukiem na wierzchu jako srodek kadru, krzeslo puste.
-- Ujecie 2 (zblizenie): referencja: UJ13-04 v1 lokalny. Oczekiwanie: jedna strona A4 z gory, jednolity dokument, pusty pas na nazwisko, kolumny jako rozmyte kreski, stopka rozmyta. Nazwisko "prof. Marek Dąbrowski" dochodzi lokalnie (ECHO-339).
-Szacunek: 0,051 i 0,043 USD za probe; maks. 2 proby na klatke = 0,188 USD (limit 0,30).
+## Ocena własna (nie zastępuje Evaluatora)
+- **1:** pokój zgodny z bazą (okno, wieża, drzwi, krzesło, szafa), brak tekstu. Wada: widać małą spinkę zamiast samej zszywki; stos A jest mniej centralny niż w opisie; telefon leży, ekran nieczytelny.
+- **2:** papier i światło spójne z UJ13-04, brak liter. Wada: kadr bardziej ukośny niż „z góry”, kartka zajmuje ok. połowy kadru, pas na nazwisko jest, ale mniej wyraźny.
+- **3:** najlepsza: czysta strona, dwie linie i pusty pas między nimi, rozmyty druk, brak liter. Wada: lampa i okno mocniej widoczne po bokach.
+Wymagana zgodność kartki w ujęciach 2 i 3 (zszywka w rogu, układ kolumn) jest tylko przybliżona; ostatecznie decyduje montaż z warstwą tekstu.
 
-## Ocena wlasna
-Brak obrazow do oceny. Przy wyslaniu zostaje ryzyko: generator moze dorysowac pseudo-litery mimo zakazu (wtedy retusz lokalny, 0 USD).
-
-## Do decyzji
-A) zgoda na dopisanie sc. 9 do danych skryptu G (nowe ID UJ13-04A/B), albo B) zgoda na osobny maly skrypt wg wzoru `ekran_UJ13-02_gen.py`, z kosztem do 0,188 USD.
+## Podglądy
+Pliki w `media/grafika_seedream/E01_sc9_sc10/` (nazwy wyżej), 2560x1440.
