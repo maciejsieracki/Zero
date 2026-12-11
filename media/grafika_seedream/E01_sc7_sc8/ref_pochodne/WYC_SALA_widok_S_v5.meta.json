@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_SALA_widok_S_v5.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg",
+ "sha256_zrodla": "fd3b6d016546fc0312ccb17bbd61190e9153765c01162e23be72c617e92c0e19",
+ "ramka_x0_y0_x1_y1": [
+  1331,
+  10512,
+  2533,
+  11188
+ ],
+ "rozmiar": [
+  1202,
+  676
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "plansza sali, widok PL_widok_S_v5: tylna sciana",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "3db4cd15167f078ed9e5d8ada79084a55643780b0bdcb82e2873151e7f8f25f5"
+}

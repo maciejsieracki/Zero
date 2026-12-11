@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_UJ7-01_stanowisko.png",
+ "pochodna": true,
+ "zrodlo": "media/scena5/klatki/UJ7-01_start_v5.jpg",
+ "sha256_zrodla": "fc33ca868552b1fbee6ff59fee405a89b9b025901a398ea25d8c70152e9d605f",
+ "ramka_x0_y0_x1_y1": [
+  330,
+  470,
+  1130,
+  920
+ ],
+ "rozmiar": [
+  800,
+  450
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "przyjety UJ7-01 v5: biurka z monitorami i czarnym telefonem biurkowym",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "d65fa95c71b38adda3004e611339d5bc1a65dd508668443aab3f44d1c52080e6"
+}

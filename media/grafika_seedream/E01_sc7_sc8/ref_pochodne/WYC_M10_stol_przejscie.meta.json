@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M10_stol_przejscie.png",
+ "pochodna": true,
+ "zrodlo": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png",
+ "sha256_zrodla": "dbab62bbb1a74b4ea44c40e3c1ae9a5dd1f17f019e59138e20dfa382800e0387",
+ "ramka_x0_y0_x1_y1": [
+  700,
+  240,
+  2400,
+  1196
+ ],
+ "rozmiar": [
+  1700,
+  956
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "kuchnia po odbiciu, kadr KB: stol, przejscie bez drzwi, kredens (UJ8-21, -27 K, -28)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "dc57419dbb5f6b536fb746d4de34abbfd458defa4ff5e4fbf2a31bb93b678d4a"
+}

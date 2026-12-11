@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M10_kuchnia_blizej.png",
+ "pochodna": true,
+ "zrodlo": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png",
+ "sha256_zrodla": "dbab62bbb1a74b4ea44c40e3c1ae9a5dd1f17f019e59138e20dfa382800e0387",
+ "ramka_x0_y0_x1_y1": [
+  0,
+  120,
+  2000,
+  1245
+ ],
+ "rozmiar": [
+  2000,
+  1125
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "kuchnia po odbiciu, kadr KA blizej: kuchenka z lewej, lodowka, krzeselko, przejscie, kredens, stol (UJ8-21, -23, -24)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "9b86dd4d6683e95cbe6adc69bd53eddfe1b80c5ddc65ad10b003ff0e05ab62bf"
+}

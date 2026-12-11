@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K1_blat.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K1_r2_v1.jpg",
+ "sha256_zrodla": "55dd88a7854ff900f88535d88d7feea55d38a836fbf8b9e2afbea33ec7d58522",
+ "ramka_x0_y0_x1_y1": [
+  760,
+  560,
+  1720,
+  1100
+ ],
+ "rozmiar": [
+  960,
+  540
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "lab K1: blat z szufladami i lampa za Vera (UJ8-12)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "a52ea00a0a8554194151f4e74344202102515001fc83207f2ffacce1198f6e38"
+}

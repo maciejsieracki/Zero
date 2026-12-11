@@ -1,0 +1,983 @@
+{
+ "temat": "SEEDREAM-PRZEJECIE-P0",
+ "zrodlo": "autobot/zlecenia/PLAN-sc7-sc8-PRZEJECIE.md (495974e); ECHO-279, ECHO-280",
+ "zasady": [
+  "ECHO-257: Seedream 5.5 (Flash tylko test ECHO-281)",
+  "ECHO-258: FIX z G; bez obrazu wadliwego jako wejscia; odleglosci slowami",
+  "ECHO-259: komplet referencji przyjety (ECHO-263), bramka referencji w kodzie",
+  "ECHO-260: referencje uzywane ponownie, nic nowego nie generujemy; wycinki lokalne 0 USD",
+  "ECHO-263: opis slowny lab (4 frazy) w kazdym prompcie lab",
+  "ECHO-264: za oknem sali anonimowe miasto, bez Palacu",
+  "ECHO-280: bez limitu USD, maks. 3 rundy na zdjecie, STOP po przekroczeniu"
+ ],
+ "limit_slow": 650,
+ "size": "2560x1440",
+ "dyzurna": {
+  "wybrany_wariant": "DYZURNA_30_3_4_lewo",
+  "plik": "media/referencje/postacie/DYZURNA_30_3_4_lewo.jpg",
+  "decyzja": "ECHO-270 (7 wariantow akceptowanych, wybor techniczny Operatora/Evaluatora)",
+  "uzasadnienie": "UJ9-02 wymaga widoku 3/4 ze wzrokiem kadr-LEWO; ten wariant ma ja skierowana w lewo, widoczny wysoki kucyk, kolnierz i bialy kolor bluzki (oglad obrazow); inwentarz par. 4 P6 wskazuje glowny, potem 3_4_lewo; glowny jest frontalny, wiec zostaje poza wejsciem. Wybor potwierdza Evaluator przed platna generacja UJ9-02 (paczka E)."
+ },
+ "przeklad_UJ8-03": {
+  "temat": "SEEDREAM-UJ8-03-PRZEKLAD",
+  "tresc": "z FIX zostaje tylko: usunac druga biala krede, schemat tablicy jak w stanie B z przyjetej tablicy, geometria K1 slowami; ZADNEGO wymogu kredy Marka (Vera sama w kadrze, Marek poza kadrem); jedna zolta kreda w prawej rece Very",
+  "zrodla": "STATUS_WERYFIKACJI_2026-12-10.md:308; autobot/DECYZJE.md:1682; autobot/REJESTR_TEMATOW.md:190"
+ },
+ "referencje": {
+  "K1_TAB": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K1_tablica_krzesla.png",
+   "rola": "laboratory crop from the camera corner by the windows (blackboard at the right, chairs, bench, closed door): room crop: use only its camera angle, wall layout and furniture positions; it holds no people"
+  },
+  "K1_BLAT": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K1_blat.png",
+   "rola": "laboratory bench crop: brown drawer cabinets under a light-grey worktop, one lamp; look of the bench only"
+  },
+  "K1_DRZWI": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K1_drzwi_blat.png",
+   "rola": "laboratory crop of the door wall and the bench: room crop: use only its camera angle, wall layout and furniture positions; it holds no people"
+  },
+  "K2_SZ": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K2_szeroki.png",
+   "rola": "laboratory crop from the corner by the bench (blackboard at the left, windows, lamp table, door): room crop: use only its camera angle, wall layout and furniture positions; it holds no people"
+  },
+  "K2_OKNA": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K2_okna.png",
+   "rola": "laboratory window wall crop: two windows with ONE narrow pillar, lamp table; background look only"
+  },
+  "UJ810_OKNA": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_UJ8-10_okna.png",
+   "rola": "accepted frame, window part only: take ONLY the proportion of the narrow pillar to the windows"
+  },
+  "K4_POKOJ": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K4_pokoj.png",
+   "rola": "laboratory crop looking at the door wall (windows at the left, lamp table, chairs, bench at the right): room crop: use only its camera angle, wall layout and furniture positions; it holds no people"
+  },
+  "K4_DRZWI": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K4_okno_drzwi.png",
+   "rola": "laboratory crop: edge of the window, plain wall and the door: room crop: use only its camera angle, wall layout and furniture positions; it holds no people"
+  },
+  "M09_TAB_A": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M09_tablica_A.png",
+   "rola": "blackboard in state A with its wooden frame and ledge: copy the chalk schematic and the frame; no people"
+  },
+  "M09_BLAT": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M09_blat.png",
+   "rola": "laboratory bench with drawers and one lamp: look of the bench only"
+  },
+  "TABLICA_B": {
+   "plik": "media/referencje/miejsca/M09_UW_LABORATORIUM_tablica_B_v3.jpg",
+   "rola": "blackboard in state B: copy only the chalk schematic, NOT its chalk sticks on the ledge"
+  },
+  "M10_FULL": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png",
+   "rola": "the kitchen, already mirrored: layout and look; stove at the left, round table at the right; it holds no people"
+  },
+  "M10_BL": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M10_kuchnia_blizej.png",
+   "rola": "kitchen crop (stove, fridge, high chair, doorway, dresser, table): room crop: use only its camera angle, wall layout and furniture positions; it holds no people"
+  },
+  "M10_SP": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M10_stol_przejscie.png",
+   "rola": "kitchen crop (table, doorway without a door, dresser, fridge): room crop: use only its camera angle, wall layout and furniture positions; it holds no people"
+  },
+  "UJ830_LOD": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_UJ8-30_lodowka.png",
+   "rola": "accepted kitchen frame, fridge side only: look of fridge, basket, rug and high chair"
+  },
+  "SALA_POP": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_SALA_popoludnie_v6.png",
+   "rola": "dispatch room crop (wall screen with green map, grey cabinet, rows of desks with seated operators): room crop: use only its camera angle, wall layout and furniture positions; it shows background operators only"
+  },
+  "SALA_N": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_SALA_widok_N_v3.png",
+   "rola": "dispatch room crop looking down the central aisle to the wall screen: layout only"
+  },
+  "SALA_S": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_SALA_widok_S_v5.png",
+   "rola": "back wall of the dispatch room: layout only"
+  },
+  "M02_V6": {
+   "plik": "media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg",
+   "rola": "dispatch room and its grey two-door cabinet: look only, not its camera"
+  },
+  "UJ701_ST": {
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_UJ7-01_stanowisko.png",
+   "rola": "accepted frame, desks with monitors and the black desk telephone: look of the desks and the telephone only"
+  },
+  "UJ915": {
+   "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png",
+   "rola": "accepted frame of Marta: her face, hair and jacket only, not its camera"
+  },
+  "MARTA": {
+   "plik": "media/scena5/klatki/UJ7-05_start_v4.jpg",
+   "rola": "accepted earlier frame of Marta in three-quarter view: face, hair, graphite jacket, black desk telephone; not its camera"
+  },
+  "TOMEK": {
+   "plik": "media/referencje/postacie/TOMEK_35_sc2_B_12s.png",
+   "rola": "accepted earlier frame of Tomek: face, hair, light-blue shirt only"
+  },
+  "VERA": {
+   "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+   "rola": "Vera reference: face, hair and clothes only"
+  },
+  "MAREK": {
+   "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+   "rola": "Marek reference: face, hair and clothes only"
+  },
+  "AGA_A": {
+   "plik": "media/referencje/postacie/AGA_P2_mala_glowny.png",
+   "rola": "Aga reference A: face, hair and clothes only"
+  },
+  "AGA_B": {
+   "plik": "media/referencje/postacie/AGA_P2_mala_sylwetka.png",
+   "rola": "Aga reference B: body proportions (large head, about four heads tall) and clothes"
+  },
+  "DYZ": {
+   "plik": "media/referencje/postacie/DYZURNA_30_3_4_lewo.jpg",
+   "rola": "duty-officer reference, three-quarter view: face, high ponytail, cream blouse only"
+  },
+  "S2H": {
+   "plik": "media/scena2/wideo/S2-H_klatka_3.5s.png",
+   "rola": "earlier-scene frame: ONLY the model of the grey two-door metal cabinet, not its camera"
+  }
+ },
+ "klatki": [
+  {
+   "id": "UJ8-01_START",
+   "klatka": "UJ8-01 START",
+   "paczka": "A",
+   "kolejnosc_w_paczce": 1,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "M09_TAB_A"
+   ],
+   "uwaga": "KONFLIKT ZRODEL z G (rysunek \"linia w linie jak v3\") zamkniety: rysunek stanu A z przyjetej M09 (wycinek), bez obrazu GPT (ECHO-258)",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) blackboard in state A with its wooden frame and ledge: copy the chalk schematic and the frame; no people.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, straight on to the board at board-centre height, in the middle of the room.\nSHOT: close shot of the green blackboard filling most of the frame in its dark-brown wooden frame, seen straight on; on all four sides the outer edge of the wooden frame meets the ochre plaster wall in one clean warm brown line, with no light, cream or grey hairline; the wall shows as a band around the board. Board state A: the chalk schematic exactly as in the attached crop; the space between the two central rectangles is clean dark green. On the continuous wooden ledge along the bottom lie exactly ONE white chalk stick and exactly ONE yellow chalk stick. An empty quiet room: no people, no hands. Warm lamp light falls from the frame-left and fades toward the frame-right edge.\nRULES: EXACTLY ZERO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, people, hands, shadow of a person.",
+   "slowa": 463,
+   "osoby": "",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-02_START",
+   "klatka": "UJ8-02 START",
+   "paczka": "A",
+   "kolejnosc_w_paczce": 2,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K1_TAB",
+    "M09_TAB_A",
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": "tablica w stanie A (G w. 307 i blok 2), wiec wycinek M09 a nie TABLICA_B z planu; plan wskazuje TABLICA_B: patrz raport (sprzecznosc zrodel)",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop from the camera corner by the windows (blackboard at the right, chairs, bench, closed door): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) blackboard in state A with its wooden frame and ledge: copy the chalk schematic and the frame; no people. 3) Vera reference: face, hair and clothes only. 4) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: wide shot at standing eye height. Vera stands frame-LEFT, nearer the camera, within arm reach of the board: about half a metre from its surface, opposite the gap between the two central rectangles, her RIGHT hand with the yellow chalk reaching toward the board. Marek stands frame-RIGHT, farther away, also about half a metre from the board, his RIGHT hand with the white chalk raised at the board, about to draw. Both face the board, faces in three-quarter view. Behind them the two wooden chairs stand EMPTY. Board state A (no short white arrow between the two central rectangles yet). Calm concentration.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, chairs close to the board, extra door, second door.",
+   "slowa": 630,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-03_START",
+   "klatka": "UJ8-03 START",
+   "paczka": "A",
+   "kolejnosc_w_paczce": 3,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K1_TAB",
+    "TABLICA_B",
+    "VERA"
+   ],
+   "uwaga": "przeklad UJ8-03 (SEEDREAM-UJ8-03-PRZEKLAD): z FIX zostaje tylko usuniecie drugiej bialej kredy; zadnego wymogu kredy Marka, Vera sama",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop from the camera corner by the windows (blackboard at the right, chairs, bench, closed door): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) blackboard in state B: copy only the chalk schematic, NOT its chalk sticks on the ledge. 3) Vera reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT: medium shot of Vera alone from the waist up, three-quarter view, looking frame-RIGHT toward the blackboard. The blackboard runs along the RIGHT edge of the frame, in state B: the same chalk schematic as the attached board crop, with a short white arrow and a small yellow check mark between two central rectangles. She holds exactly ONE yellow chalk stick in her RIGHT hand, lowered; no other chalk stick is visible in the frame. Calm, precise, focused face, mouth closed. Nobody else is in the frame.\nRULES: EXACTLY ONE person in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, second chalk stick, extra white chalk on the ledge, Marek.",
+   "slowa": 566,
+   "osoby": "V",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-05-06_START",
+   "klatka": "UJ8-05/06 START",
+   "paczka": "A",
+   "kolejnosc_w_paczce": 4,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K1_TAB",
+    "TABLICA_B",
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop from the camera corner by the windows (blackboard at the right, chairs, bench, closed door): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) blackboard in state B: copy only the chalk schematic, NOT its chalk sticks on the ledge. 3) Vera reference: face, hair and clothes only. 4) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: close two-shot from a lower camera at chest height. Vera frame-LEFT, nearer; Marek frame-RIGHT, slightly farther; they stand shoulder to shoulder in front of the blackboard, facing it, three-quarter view toward the camera, both looking at the schematic (state B: short white arrow and yellow check between two central rectangles), not at each other. Vera holds the yellow chalk in her RIGHT hand, Marek the white chalk in his RIGHT hand. The two EMPTY wooden chairs stand behind them, about one and a half metres from the board, seats toward it. Lively, focused faces, both mouths closed.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, chairs far from the board, extra door.",
+   "slowa": 620,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-09_START",
+   "klatka": "UJ8-09 START",
+   "paczka": "A",
+   "kolejnosc_w_paczce": 5,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K1_TAB",
+    "VERA"
+   ],
+   "uwaga": "G: drobna/DU-3; plan: od nowa; opcja najpierw edycja lokalna 0 USD (poza zakresem P0)",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop from the camera corner by the windows (blackboard at the right, chairs, bench, closed door): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) Vera reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT: close-up of Vera alone from the chest up, seated on her wooden chair, three-quarter view, looking frame-RIGHT toward Marek, who is outside the frame. Calm, curious face, mouth closed. Her chair is the ONLY chair visible; no other chair, no empty chair and no shadow of one in the frame. The blackboard edge at the right, state B.\nRULES: EXACTLY ONE person in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, second chair, empty chair, Marek, shadow of a chair.",
+   "slowa": 520,
+   "osoby": "V",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-12_START",
+   "klatka": "UJ8-12 START",
+   "paczka": "A",
+   "kolejnosc_w_paczce": 6,
+   "zal": [],
+   "warunek": "UJ8-12",
+   "refs": [
+    "K1_BLAT",
+    "VERA"
+   ],
+   "uwaga": "plan: od nowa dopiero po nieudanej edycji lokalnej 0 USD (ECHO-279 plan); kod wymaga --po-edycji-lokalnej UJ8-12_START",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory bench crop: brown drawer cabinets under a light-grey worktop, one lamp; look of the bench only. 2) Vera reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT: close-up of Vera alone, head and shoulders, seated, three-quarter view, looking frame-RIGHT at Marek, who is outside the frame; quiet, serious face, mouth closed, the whole mouth clearly visible. The BENCH behind her: one continuous run of brown wooden drawer cabinets with small metal pulls under a light-grey worktop, reaching down to the bottom edge of the frame; on the worktop exactly ONE desk lamp and exactly ONE loose pile of blank paper sheets, with plain worktop and plain wall between them; the whole bench softly out of focus. Blackboard edge at the right with ONE white and ONE yellow chalk stick on its ledge.\nRULES: EXACTLY ONE person in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, second lamp, second pile of paper, seam in the wall, Marek.",
+   "slowa": 553,
+   "osoby": "V",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-17_START",
+   "klatka": "UJ8-17 START",
+   "paczka": "A",
+   "kolejnosc_w_paczce": 7,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K1_DRZWI",
+    "TABLICA_B",
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": "G w. 319 \"dwa okna\" dotyczy starego obrazu; w K1 okna sa za kamera, wygrywa przyjeta ref K1 (ECHO-263)",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop of the door wall and the bench: room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) blackboard in state B: copy only the chalk schematic, NOT its chalk sticks on the ledge. 3) Vera reference: face, hair and clothes only. 4) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: medium shot of Vera seated on her wooden chair, looking frame-RIGHT toward Marek. In the background on the right Marek stands small and softly out of focus at the laboratory bench with his back to the camera, holding the pile of papers; in the background centre the wall with the plain wooden door, CLOSED. The other wooden chair stands EMPTY about one and a half metres from the board. The blackboard at the right edge is in state B (short white arrow and yellow check between the central rectangles). Calm face, mouth closed.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, three windows, door open.",
+   "slowa": 605,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-17_KONIEC",
+   "klatka": "UJ8-17 KONIEC",
+   "paczka": "A",
+   "kolejnosc_w_paczce": 8,
+   "zal": [
+    "UJ8-17_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) Vera reference: face, hair and clothes only. 2) Marek reference: face, hair and clothes only. 3) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT (END FRAME, same camera, framing and light): Vera is seen from behind, standing about one and a half metres in front of the CLOSED wooden door, walking calmly toward it; her chair stands EMPTY in the same place; Marek is still small and soft at the bench in the background on the right.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, door open, face of Vera toward the camera.",
+   "slowa": 550,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-19_START",
+   "klatka": "UJ8-19 START",
+   "paczka": "A",
+   "kolejnosc_w_paczce": 9,
+   "zal": [
+    "UJ8-01_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "TABLICA_B"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) blackboard in state B: copy only the chalk schematic, NOT its chalk sticks on the ledge. 2) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, straight on to the board at board-centre height, in the middle of the room.\nSHOT: exactly the same close shot of the green blackboard as the attached accepted start frame of this insert (same framing, same wall band, same frame, same light), but in board state B: the schematic now HAS one short extra white chalk arrow between the two central rectangles and one small yellow check mark next to it. On the chalk ledge lie exactly ONE white chalk stick and exactly ONE yellow chalk stick. No people, no hands.\nRULES: EXACTLY ZERO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, people, hands, second chalk stick.",
+   "slowa": 438,
+   "osoby": "",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-04_START",
+   "klatka": "UJ8-04 START",
+   "paczka": "B",
+   "kolejnosc_w_paczce": 10,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "UJ810_OKNA",
+    "K2_OKNA",
+    "MAREK"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted frame, window part only: take ONLY the proportion of the narrow pillar to the windows. 2) laboratory window wall crop: two windows with ONE narrow pillar, lamp table; background look only. 3) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; behind: two tall night windows with ONE narrow pillar, then the closed door; the bench only at the right.\nCHARACTERS (the same as in the attached references): Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: close-up of Marek alone from the chest up, three-quarter view, looking frame-LEFT and slightly up at the blackboard; eyebrows slightly drawn together; mouth closed, lips together, the whole mouth clearly visible; his RIGHT hand with the white chalk is lowered below the frame. BACKGROUND: two tall night windows stand close together, both equally wide; the wall pillar between them is narrow, each window about three times as wide as the pillar, as in the attached accepted frame crop; each window has exactly ONE vertical centre bar and horizontal bars continuous across it; behind both shoulders and in the gaps of his hair only dark night glass or the narrow pillar; windows, pillar and sill are softly and evenly out of focus.\nRULES: EXACTLY ONE person in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, second vertical bar, beige outline around the head, door.",
+   "slowa": 569,
+   "osoby": "M",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-07_START",
+   "klatka": "UJ8-07 START",
+   "paczka": "B",
+   "kolejnosc_w_paczce": 11,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K2_SZ",
+    "TABLICA_B",
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop from the corner by the bench (blackboard at the left, windows, lamp table, door): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) blackboard in state B: copy only the chalk schematic, NOT its chalk sticks on the ledge. 3) Vera reference: face, hair and clothes only. 4) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; behind: two tall night windows with ONE narrow pillar, then the closed door; the bench only at the right.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT (START FRAME): wide shot. Marek frame-RIGHT, nearer the camera; Vera frame-LEFT, farther; both stand at the blackboard, which runs along the LEFT edge of the frame, facing it; Marek with the white chalk in his RIGHT hand, Vera with the yellow chalk in her RIGHT hand. The two wooden chairs and the free floor in front of the board are fully visible; the chairs are EMPTY, about one and a half metres from the board, seats facing it. Board state B. Relaxed, routine.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, chairs moved, bench in front of the windows.",
+   "slowa": 598,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-07_KONIEC",
+   "klatka": "UJ8-07 KONIEC",
+   "paczka": "B",
+   "kolejnosc_w_paczce": 12,
+   "zal": [
+    "UJ8-07_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) Vera reference: face, hair and clothes only. 2) Marek reference: face, hair and clothes only. 3) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; behind: two tall night windows with ONE narrow pillar, then the closed door; the bench only at the right.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT (END FRAME): both now sit side by side on the two wooden chairs facing the blackboard, shoulders almost touching: Vera on the chair farther from the camera (frame-LEFT), Marek on the chair nearer the camera (frame-RIGHT). The chairs have NOT moved. Both chalk sticks (one white, one yellow) lie on the chalk ledge. Neutral, relaxed faces, mouths closed, looking at the board.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, chairs moved, person beside a chair.",
+   "slowa": 549,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-08_START",
+   "klatka": "UJ8-08 START",
+   "paczka": "B",
+   "kolejnosc_w_paczce": 13,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K2_SZ",
+    "UJ810_OKNA",
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop from the corner by the bench (blackboard at the left, windows, lamp table, door): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) accepted frame, window part only: take ONLY the proportion of the narrow pillar to the windows. 3) Vera reference: face, hair and clothes only. 4) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; behind: two tall night windows with ONE narrow pillar, then the closed door; the bench only at the right.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: medium shot of Marek seated on his wooden chair in the foreground, three-quarter view, looking frame-LEFT and up at the schematic (NOT at Vera), both hands on his knees, mouth closed. Vera sits on the chair immediately frame-LEFT of his, farther from the camera, softly out of focus, looking at him; the two seats are about half a metre apart, a narrow gap. Both chairs are about one and a half metres from the board. Board state B: short white arrow and yellow check between the two central rectangles. Both chalk sticks lie on the ledge. Vera wears black FLAT shoes.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, high heels, board in state A, chairs against the window wall.",
+   "slowa": 619,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-11_START",
+   "klatka": "UJ8-11 START",
+   "paczka": "B",
+   "kolejnosc_w_paczce": 14,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K4_DRZWI",
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop: edge of the window, plain wall and the door: room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) Vera reference: face, hair and clothes only. 3) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing at the blackboard with its back to the board, looking toward the south wall with the closed door; windows at the LEFT of the frame, the end of the bench at the RIGHT.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: close two-shot, straight on, of the two seated on plain wooden chairs facing the camera. Vera frame-LEFT looks frame-RIGHT at Marek with soft eyes and a calm neutral mouth: lips together in a straight relaxed line with level corners. Marek frame-RIGHT looks at the blackboard just above the lens, neutral face, mouth closed. THE DOOR is in the LEFT half of the frame behind Vera: ONE plain dark-brown wooden door leaf in a matching frame, to the right of the window; its hinge edge about a quarter of the frame width from the left edge, partly hidden behind Vera, with a clear strip of plain wall between the window and the door frame; its handle edge a little under half the frame width from the left edge, the lever handle visible in the gap between the two heads; closed. Behind Marek, in the whole right half, only plain warm painted wall.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, door in the right half, patched lips, second door.",
+   "slowa": 629,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-13_START",
+   "klatka": "UJ8-13 START",
+   "paczka": "B",
+   "kolejnosc_w_paczce": 15,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K2_OKNA",
+    "MAREK"
+   ],
+   "uwaga": "G: drobna/DU-3; plan: od nowa",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory window wall crop: two windows with ONE narrow pillar, lamp table; background look only. 2) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; behind: two tall night windows with ONE narrow pillar, then the closed door; the bench only at the right.\nCHARACTERS (the same as in the attached references): Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: close-up of Marek alone, seated, three-quarter view, looking frame-LEFT and up at the blackboard, which is outside the frame on the left. Quiet, warm face, mouth closed. His chair is the ONLY chair visible: no other chair, no chair back and no shadow of a chair anywhere in the frame; behind him two night windows and the plain wall.\nRULES: EXACTLY ONE person in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, second chair, chair back, Vera, shadow of a chair.",
+   "slowa": 490,
+   "osoby": "M",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-15_START",
+   "klatka": "UJ8-15 START",
+   "paczka": "B",
+   "kolejnosc_w_paczce": 16,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K4_POKOJ",
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": "G: drobna (stolik); plan: od nowa",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop looking at the door wall (windows at the left, lamp table, chairs, bench at the right): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) Vera reference: face, hair and clothes only. 3) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing at the blackboard with its back to the board, looking toward the south wall with the closed door; windows at the LEFT of the frame, the end of the bench at the RIGHT.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT (START FRAME): medium shot, wider than a two-shot: both seated on the two wooden chairs facing the camera, Vera frame-LEFT, Marek frame-RIGHT, still looking at each other; the seats are about half a metre apart; both chairs fully visible. At the LEFT, in front of the windows, a small wooden table with ONE desk lamp and a few sheets. At the RIGHT edge the end of the laboratory bench with exactly ONE loose pile of paper sheets. The door behind them is closed.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, chairs far apart, no table, no lamp table.",
+   "slowa": 567,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-15_KONIEC",
+   "klatka": "UJ8-15 KONIEC",
+   "paczka": "B",
+   "kolejnosc_w_paczce": 17,
+   "zal": [
+    "UJ8-15_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) Vera reference: face, hair and clothes only. 2) Marek reference: face, hair and clothes only. 3) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing at the blackboard with its back to the board, looking toward the south wall with the closed door; windows at the LEFT of the frame, the end of the bench at the RIGHT.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT (END FRAME): Marek now stands at the laboratory bench at the RIGHT edge of the frame, side-on to the camera, both hands on the pile of papers; Vera still sits on her chair frame-LEFT, looking down; Marek's chair stands EMPTY in the same place. The door is closed.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Marek sitting.",
+   "slowa": 515,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-16_START",
+   "klatka": "UJ8-16 START",
+   "paczka": "B",
+   "kolejnosc_w_paczce": 18,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K2_SZ",
+    "M09_BLAT",
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": "pierwsza do proby w paczce B (plan)",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop from the corner by the bench (blackboard at the left, windows, lamp table, door): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) laboratory bench with drawers and one lamp: look of the bench only. 3) Vera reference: face, hair and clothes only. 4) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; behind: two tall night windows with ONE narrow pillar, then the closed door; the bench only at the right.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: medium shot of Marek standing at the laboratory bench along the west wall, turned toward it, his face in three-quarter view from the front-right, eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands; his mouth is closed and clearly visible. Vera sits on her chair farther from the camera at the LEFT edge of the frame, softly out of focus, looking at him; she wears black FLAT shoes. Both chairs stand about one and a half metres from the board, not against it. Matter-of-fact face.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, high heels, chairs against the board.",
+   "slowa": 600,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-18_START",
+   "klatka": "UJ8-18 START",
+   "paczka": "B",
+   "kolejnosc_w_paczce": 19,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "K2_SZ",
+    "VERA",
+    "MAREK"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop from the corner by the bench (blackboard at the left, windows, lamp table, door): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) Vera reference: face, hair and clothes only. 3) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; behind: two tall night windows with ONE narrow pillar, then the closed door; the bench only at the right.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: medium shot: Marek stands frame-RIGHT at the laboratory bench, holding the pile of papers in his LEFT hand, sharp paper edges, his head turned toward the door; in the depth of the frame, in the centre, Vera stands small, seen from behind, about one and a half metres in front of the CLOSED plain wooden door (lever handle on the right of the leaf, hinges on the left); her hip and legs are fully visible. The lamp table stands in front of the windows, the chairs about one and a half metres from the board.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, brown patch on Vera, hands without fingers, door open.",
+   "slowa": 594,
+   "osoby": "VM",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-21_START",
+   "klatka": "UJ8-21 START",
+   "paczka": "C",
+   "kolejnosc_w_paczce": 20,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "M10_SP",
+    "MAREK",
+    "UJ830_LOD"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) kitchen crop (table, doorway without a door, dresser, fridge): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) Marek reference: face, hair and clothes only. 3) accepted kitchen frame, fridge side only: look of fridge, basket, rug and high chair.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.\nROOM: a small old kitchen; stove with ONE pot and ONE kettle at the left, a wooden counter, a cream fridge, a green child high chair (always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table with three chairs; the far hallway door stays closed.\nCAMERA: static, from the window and sink side, turned about forty-five degrees to the right of the main view, looking at the table and the doorway; dresser and doorway behind.\nCHARACTERS (the same as in the attached references): Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: medium shot, three-quarter view of Marek alone, seated on the BACK chair of the round table, between the table and the dresser, the dresser right behind his back; the chair on the doorway side (frame-left) is EMPTY. He looks down at exactly THREE loose blank sheets of paper held in his LEFT hand; his mouth is closed and fully visible. Behind him the dresser and the doorway without a door; the back wall from the left: fridge, empty high chair, doorway. Absent-minded, relaxed face. Vera is not in the frame.\nRULES: EXACTLY ONE person in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, child at the table, Vera, chair against the dresser wall, text on the sheets.",
+   "slowa": 463,
+   "osoby": "M",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-23_START",
+   "klatka": "UJ8-23 START",
+   "paczka": "C",
+   "kolejnosc_w_paczce": 21,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "M10_BL",
+    "MAREK",
+    "VERA",
+    "UJ830_LOD"
+   ],
+   "uwaga": "G: drobna/DU-3; plan: od nowa (start lancucha 23 > 24 > 29)",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) kitchen crop (stove, fridge, high chair, doorway, dresser, table): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) Marek reference: face, hair and clothes only. 3) Vera reference: face, hair and clothes only. 4) accepted kitchen frame, fridge side only: look of fridge, basket, rug and high chair.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.\nROOM: a small old kitchen; stove with ONE pot and ONE kettle at the left, a wooden counter, a cream fridge, a green child high chair (always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table with three chairs; the far hallway door stays closed.\nCAMERA (nearer): static, the same direction as the wide kitchen view but nearer: round table, back chair, doorway and dresser, the stove at the left edge.\nCHARACTERS (the same as in the attached references): Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses. Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT (START FRAME): medium-wide shot. Marek sits on the back chair of the table, in front of the dresser, body toward the camera, reading exactly THREE loose blank sheets held in his LEFT hand, his right hand flat on the table, his eyes on the sheets; his face is turned toward the camera so that his whole mouth is clearly visible; mouth closed. The back chair under him is complete: seat, backrest and four legs on the floor. Vera stands at the stove at the frame-LEFT edge, side-on, stirring with exactly ONE wooden spoon in her RIGHT hand, mouth closed. The doorway is empty. The fridge nameplate is plain smooth metal without marks.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, ghost leg under the table, text, marks on the fridge.",
+   "slowa": 528,
+   "osoby": "MV",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-23_KONIEC",
+   "klatka": "UJ8-23 KONIEC",
+   "paczka": "C",
+   "kolejnosc_w_paczce": 22,
+   "zal": [
+    "UJ8-23_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "VERA"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) Vera reference: face, hair and clothes only. 2) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.\nROOM: a small old kitchen; stove with ONE pot and ONE kettle at the left, a wooden counter, a cream fridge, a green child high chair (always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table with three chairs; the far hallway door stays closed.\nCAMERA (nearer): static, the same direction as the wide kitchen view but nearer: round table, back chair, doorway and dresser, the stove at the left edge.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT (END FRAME): Marek has left the kitchen. Vera stands at the stove at the frame-LEFT edge exactly as in the start frame, stirring with ONE wooden spoon in her RIGHT hand. Exactly THREE loose blank sheets lie on the table next to the plate. The back chair of the table stands complete, sharp and EMPTY, with seat, backrest and four legs on the floor, pushed back from the table toward the dresser by about half a seat width. Under the table clean wooden boards, the four table legs and the soft shadow of the table top. The doorway is empty.\nRULES: EXACTLY ONE person in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, ghost leg under the table, smear, Marek, chair against the table.",
+   "slowa": 454,
+   "osoby": "V",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-24_START",
+   "klatka": "UJ8-24 START",
+   "paczka": "C",
+   "kolejnosc_w_paczce": 23,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "M10_FULL",
+    "VERA",
+    "UJ830_LOD"
+   ],
+   "uwaga": "G: drobna/DU-3; plan: od nowa",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) the kitchen, already mirrored: layout and look; stove at the left, round table at the right; it holds no people. 2) Vera reference: face, hair and clothes only. 3) accepted kitchen frame, fridge side only: look of fridge, basket, rug and high chair.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.\nROOM: a small old kitchen; stove with ONE pot and ONE kettle at the left, a wooden counter, a cream fridge, a green child high chair (always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table with three chairs; the far hallway door stays closed.\nCAMERA: static, wide view of the whole kitchen, the stove fully in frame at the left, nobody near the camera.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT (START FRAME): wide shot of the kitchen: Vera stands frame-LEFT at the stove stirring with exactly ONE wooden spoon in her RIGHT hand, mouth closed. The back chair of the round table, in front of the dresser, stands complete and EMPTY, with backrest, seat and four legs on the floor, pushed back from the table toward the dresser by about half a seat width. On the table exactly THREE loose blank sheets, a plate on a placemat and a mug with cutlery. The doorway is empty. Vera is the only person in the kitchen.\nRULES: EXACTLY ONE person in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Aga, Marek, chair without legs.",
+   "slowa": 448,
+   "osoby": "V",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-24_KONIEC",
+   "klatka": "UJ8-24 KONIEC",
+   "paczka": "C",
+   "kolejnosc_w_paczce": 24,
+   "zal": [
+    "UJ8-24_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "AGA_A",
+    "VERA"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) Aga reference A: face, hair and clothes only. 2) Vera reference: face, hair and clothes only. 3) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.\nROOM: a small old kitchen; stove with ONE pot and ONE kettle at the left, a wooden counter, a cream fridge, a green child high chair (always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table with three chairs; the far hallway door stays closed.\nCAMERA: static, wide view of the whole kitchen, the stove fully in frame at the left, nobody near the camera.\nCHARACTERS (the same as in the attached references): Aga, a young child with child proportions (large head, the whole figure about four heads tall): round cheeks, big dark-brown eyes, soft brows, fair skin; dark-brown chin-length bob with a slight side parting; plain dusty-pink sweater with round neckline; loose slate-blue trousers; white sneakers; no bows, no clips, no print. Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT (END FRAME): the small girl Aga now stands on Vera's frame-RIGHT side, half a step from the stove, looking up at her; Vera holds ONE wooden spoon in her RIGHT hand above the pot and looks down at Aga with a gentle smile. Aga does not touch the stove or the pot. The high chair is still EMPTY; Marek's chair is pushed back and EMPTY; the three sheets lie on the table. Mouths closed.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Aga touching the stove, Marek.",
+   "slowa": 475,
+   "osoby": "AV",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-27_START",
+   "klatka": "UJ8-27 START",
+   "paczka": "C",
+   "kolejnosc_w_paczce": 25,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "M10_FULL",
+    "AGA_A",
+    "AGA_B",
+    "VERA"
+   ],
+   "uwaga": "G: drobna/DU-3; plan: od nowa",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) the kitchen, already mirrored: layout and look; stove at the left, round table at the right; it holds no people. 2) Aga reference A: face, hair and clothes only. 3) Aga reference B: body proportions (large head, about four heads tall) and clothes. 4) Vera reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.\nROOM: a small old kitchen; stove with ONE pot and ONE kettle at the left, a wooden counter, a cream fridge, a green child high chair (always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table with three chairs; the far hallway door stays closed.\nCAMERA: static, wide view of the whole kitchen, the stove fully in frame at the left, nobody near the camera.\nCHARACTERS (the same as in the attached references): Aga, a young child with child proportions (large head, the whole figure about four heads tall): round cheeks, big dark-brown eyes, soft brows, fair skin; dark-brown chin-length bob with a slight side parting; plain dusty-pink sweater with round neckline; loose slate-blue trousers; white sneakers; no bows, no clips, no print. Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT (START FRAME): medium-wide shot of the middle of the kitchen and the doorway. Vera stands frame-LEFT at the stove with the wooden spoon in her RIGHT hand. Aga stands next to her on her frame-RIGHT side, her whole figure about four heads tall with a larger head, looking UP at Vera. The doorway is EMPTY; Marek's back chair is pushed back toward the dresser and EMPTY, with no trace of a chair under the table. On the round table: a plate on a placemat, a mug with cutlery (no pencils) and exactly THREE loose blank sheets. Floor and shadow under the table are continuous. Mouths closed.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Aga taller than four heads, chair trace under the table, bow, hair clip.",
+   "slowa": 526,
+   "osoby": "AV",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-27_KONIEC",
+   "klatka": "UJ8-27 KONIEC",
+   "paczka": "C",
+   "kolejnosc_w_paczce": 26,
+   "zal": [
+    "UJ8-27_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "MAREK",
+    "AGA_A"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) Marek reference: face, hair and clothes only. 2) Aga reference A: face, hair and clothes only. 3) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.\nROOM: a small old kitchen; stove with ONE pot and ONE kettle at the left, a wooden counter, a cream fridge, a green child high chair (always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table with three chairs; the far hallway door stays closed.\nCAMERA: static, wide view of the whole kitchen, the stove fully in frame at the left, nobody near the camera.\nCHARACTERS (the same as in the attached references): Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses. Aga, a young child with child proportions (large head, the whole figure about four heads tall): round cheeks, big dark-brown eyes, soft brows, fair skin; dark-brown chin-length bob with a slight side parting; plain dusty-pink sweater with round neckline; loose slate-blue trousers; white sneakers; no bows, no clips, no print. Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT (END FRAME): Marek stands one step inside the doorway, bending toward Aga and smiling; Aga stands in front of him, her face in profile turned up to him; exactly ONE thick printout lies on the edge of the table near the doorway; on the round table also exactly THREE loose blank sheets, a plate on a placemat and a mug with cutlery; Vera in the background frame-LEFT at the stove with the spoon, watching.\nRULES: EXACTLY THREE people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, second printout, Marek smiling with open mouth.",
+   "slowa": 515,
+   "osoby": "MAV",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-28_START",
+   "klatka": "UJ8-28 START",
+   "paczka": "C",
+   "kolejnosc_w_paczce": 27,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "M10_SP",
+    "MAREK",
+    "AGA_A"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) kitchen crop (table, doorway without a door, dresser, fridge): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) Marek reference: face, hair and clothes only. 3) Aga reference A: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.\nROOM: a small old kitchen; stove with ONE pot and ONE kettle at the left, a wooden counter, a cream fridge, a green child high chair (always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table with three chairs; the far hallway door stays closed.\nCAMERA: static, from the window and sink side, turned about forty-five degrees to the right of the main view, looking at the table and the doorway; dresser and doorway behind.\nCHARACTERS (the same as in the attached references): Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses. Aga, a young child with child proportions (large head, the whole figure about four heads tall): round cheeks, big dark-brown eyes, soft brows, fair skin; dark-brown chin-length bob with a slight side parting; plain dusty-pink sweater with round neckline; loose slate-blue trousers; white sneakers; no bows, no clips, no print.\nSHOT: close two-shot from the window side: Marek bends toward Aga, who stands in front of him looking up at him; his hands are about to take her under the arms; behind them the doorway without a door and the fridge. Warm faces, mouths closed. Vera is not in the frame.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Vera, Aga in the high chair.",
+   "slowa": 459,
+   "osoby": "MA",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ8-29_START",
+   "klatka": "UJ8-29 START",
+   "paczka": "C",
+   "kolejnosc_w_paczce": 28,
+   "zal": [
+    "UJ8-24_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "M10_FULL",
+    "MAREK",
+    "AGA_A",
+    "VERA"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) the kitchen, already mirrored: layout and look; stove at the left, round table at the right; it holds no people. 2) Marek reference: face, hair and clothes only. 3) Aga reference A: face, hair and clothes only. 4) Vera reference: face, hair and clothes only. 5) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.\nROOM: a small old kitchen; stove with ONE pot and ONE kettle at the left, a wooden counter, a cream fridge, a green child high chair (always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table with three chairs; the far hallway door stays closed.\nCAMERA: static, wide view of the whole kitchen, the stove fully in frame at the left, nobody near the camera.\nCHARACTERS (the same as in the attached references): Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses. Aga, a young child with child proportions (large head, the whole figure about four heads tall): round cheeks, big dark-brown eyes, soft brows, fair skin; dark-brown chin-length bob with a slight side parting; plain dusty-pink sweater with round neckline; loose slate-blue trousers; white sneakers; no bows, no clips, no print. Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT: wide shot of the kitchen. Vera stands frame-LEFT at the stove, standing still, NOT stirring: her RIGHT hand holds exactly ONE wooden spoon lowered along her hip, the spoon out of the pot; her left hand is empty; she looks at them with a calm half-smile. In the back, between the table and the EMPTY high chair, in front of the doorway, Marek holds Aga in his arms: she sits on his LEFT forearm, his right hand on her back, her arms around his neck. Aga laughs happily with squinted eyes (her laughing mouth is the only open mouth allowed); Marek smiles with his mouth closed. On the table exactly THREE loose blank sheets, a plate on a placemat and a mug with cutlery, and exactly ONE thick printout on the edge of the table by the doorway. Marek's back chair is pushed back and EMPTY. The pot lid lies on the counter next to the stove.\nRULES: EXACTLY THREE people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Vera stirring, Aga on the floor.",
+   "slowa": 624,
+   "osoby": "MAV",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-03_START",
+   "klatka": "UJ9-03 START",
+   "paczka": "D",
+   "kolejnosc_w_paczce": 29,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "SALA_POP",
+    "UJ701_ST",
+    "UJ915"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) dispatch room crop (wall screen with green map, grey cabinet, rows of desks with seated operators): room crop: use only its camera angle, wall layout and furniture positions; it shows background operators only. 2) accepted frame, desks with monitors and the black desk telephone: look of the desks and the telephone only. 3) accepted frame of Marta: her face, hair and jacket only, not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nCAMERA: static, standing eye height in the gap between Marta's fourth row and the fifth row, about two and a half metres behind her chair; the fifth row stays behind the camera. SHOT (START FRAME): medium-wide shot from behind and slightly to the right. Marta sits in the RIGHT half of the frame, three-quarter view from behind, on a swivel chair pulled in to her desk, her head right in front of her pair of monitors, the keyboard before her, a black pen in her RIGHT hand above the desk, her own black telephone to her RIGHT. Immediately to her LEFT in the same console stands the EMPTY desk of an absent colleague with its empty chair pulled back about half a metre, and a black desk telephone at its left end, handset on the hook, small green line light glowing; the desk is bare, no sheet of paper. Beyond it the central aisle with cable trays; in the depth at the upper left the wall screen with the green map; windows with afternoon sun at the right. Focused, neutral face, mouth closed. Marta is the only person in the foreground group; every other person is a seated working operator, small and soft.\nRULES: draw the named people exactly once each (Marta), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Marta in front of the wrong monitors, telephone on her left, paper on the empty desk.",
+   "slowa": 594,
+   "osoby": "T",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-03_KONIEC",
+   "klatka": "UJ9-03 KONIEC",
+   "paczka": "D",
+   "kolejnosc_w_paczce": 30,
+   "zal": [
+    "UJ9-03_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "UJ915",
+    "UJ701_ST"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted frame of Marta: her face, hair and jacket only, not its camera. 2) accepted frame, desks with monitors and the black desk telephone: look of the desks and the telephone only. 3) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nSHOT (END FRAME, same camera, framing and light as the attached start frame): Marta's swivel chair is pushed back about half a metre from her desk and EMPTY; the black pen lies on her desk to the right of the keyboard; Marta STANDS in front of the empty neighbouring desk, close to the centre of the frame, at its left end, to the LEFT of its pulled-back empty chair with a gap of air between her and the chair, facing its black desk telephone, three-quarter view from behind; her RIGHT hand is raised a hand's width above the handset, which still lies on the hook; her left arm hangs at her side. Marta is the only person in the foreground group; every other person is a seated working operator, small and soft.\nRULES: draw the named people exactly once each (Marta), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, handset lifted, sitting.",
+   "slowa": 500,
+   "osoby": "T",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-04_START",
+   "klatka": "UJ9-04 START",
+   "paczka": "D",
+   "kolejnosc_w_paczce": 31,
+   "zal": [
+    "UJ9-03_KONIEC"
+   ],
+   "warunek": null,
+   "refs": [
+    "MARTA",
+    "UJ915"
+   ],
+   "uwaga": "ECHO-266 (dyzurna oddaje sluchawke): patrz raport, w kadrze Marta sama wg bloku 33 i KS8; gest oddania jest w wideo",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted earlier frame of Marta in three-quarter view: face, hair, graphite jacket, black desk telephone; not its camera. 2) accepted frame of Marta: her face, hair and jacket only, not its camera. 3) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nCAMERA: static, in the central aisle at the left end of the console at eye height, looking along the console toward the windows. SHOT: medium shot from the waist up of Marta alone, standing at the empty desk immediately LEFT of her own, a short step from the desk edge, facing it. The desk top with the black desk telephone is in the lower LEFT of the frame, Marta in the RIGHT half, her face in three-quarter view turned frame-LEFT toward the telephone. The handset lies on the hook along the LEFT side of the base, the coiled cord resting beside it, the small green line light glowing. Her RIGHT hand hovers just above the handset; her left arm hangs at her side. Behind her, soft: her own empty swivel chair pushed back, rows of working operators and large windows with afternoon sun, an anonymous city outside with no landmark. Professional, even face, mouth closed. Marta is the only person in the foreground group; every other person is a seated working operator, small and soft.\nRULES: draw the named people exactly once each (Marta), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, landmark tower in the window, handset in the hand, second person.",
+   "slowa": 549,
+   "osoby": "T",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-05_START",
+   "klatka": "UJ9-05 START",
+   "paczka": "D",
+   "kolejnosc_w_paczce": 32,
+   "zal": [
+    "UJ9-04_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "MARTA",
+    "UJ915"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted earlier frame of Marta in three-quarter view: face, hair, graphite jacket, black desk telephone; not its camera. 2) accepted frame of Marta: her face, hair and jacket only, not its camera. 3) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nSHOT: close-up from the shoulders up of Marta alone, three-quarter view turned frame-LEFT, level camera, from the same side as the last attached image, closer and more frontal; the room behind her completely out of focus (anonymous windows). She holds the handset of the black desk telephone in her RIGHT hand at her RIGHT ear, the ear farther from the camera: her fingers are joined to her hand and to the raised forearm, and only the fingers and the edge of the handset show behind her cheek; the coiled black cord hangs down continuously toward the desk. Her mouth and the nearer cheek are fully visible. She listens, still, professional face, dry eyes, mouth closed.\nRULES: draw the named people exactly once each (Marta), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, detached fingertips, broken cord, landmark tower.",
+   "slowa": 484,
+   "osoby": "T",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-06_START",
+   "klatka": "UJ9-06 START",
+   "paczka": "D",
+   "kolejnosc_w_paczce": 33,
+   "zal": [
+    "UJ9-04_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "MARTA",
+    "UJ915"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted earlier frame of Marta in three-quarter view: face, hair, graphite jacket, black desk telephone; not its camera. 2) accepted frame of Marta: her face, hair and jacket only, not its camera. 3) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nSHOT: big close-up of Marta's face from the chin to the forehead with a little margin, from a slightly lower angle, almost frontal, slightly from the left; her face in the RIGHT half of the frame. The background is one uniformly blurred wall or window light: no readable map, no wall screen, no second telephone, no empty chairs. The handset is at her RIGHT ear, held in her RIGHT hand: only its edge shows behind her cheek. Her mouth is fully visible and closed. Listening, eyes fixed, professional face.\nRULES: draw the named people exactly once each (Marta), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, wall screen, map, second telephone, chair.",
+   "slowa": 458,
+   "osoby": "T",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-07_START",
+   "klatka": "UJ9-07 START",
+   "paczka": "D",
+   "kolejnosc_w_paczce": 34,
+   "zal": [
+    "UJ9-04_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "MARTA",
+    "UJ915",
+    "UJ701_ST"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted earlier frame of Marta in three-quarter view: face, hair, graphite jacket, black desk telephone; not its camera. 2) accepted frame of Marta: her face, hair and jacket only, not its camera. 3) accepted frame, desks with monitors and the black desk telephone: look of the desks and the telephone only. 4) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nSHOT: chest-up shot from the side, the camera lower and closer to the desk than in the last attached image. The black desk telephone (low slanted body, small grey display without readable characters, black spiral cord) stands at the lower LEFT edge of the frame with its hook EMPTY. Marta in the RIGHT half, three-quarter view turned frame-LEFT, holds the BLACK handset at her RIGHT ear with her RIGHT hand, the coiled cord running from the handset down to the base; her hand is joined to her wrist. Behind her the room softly out of focus. Mouth visible and closed, calm professional face.\nRULES: draw the named people exactly once each (Marta), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, grey handset, hook at the top, cord from the lower left, floating hand.",
+   "slowa": 498,
+   "osoby": "T",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-10_START",
+   "klatka": "UJ9-10 START",
+   "paczka": "D",
+   "kolejnosc_w_paczce": 35,
+   "zal": [
+    "UJ9-04_START"
+   ],
+   "warunek": "DU2",
+   "refs": [
+    "MARTA",
+    "UJ915"
+   ],
+   "uwaga": "DU-2 domyslnie nie: kod wymaga --potwierdz-du2 UJ9-10_START; nowa klatka vs eksport 1920x1080 do potwierdzenia",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted earlier frame of Marta in three-quarter view: face, hair, graphite jacket, black desk telephone; not its camera. 2) accepted frame of Marta: her face, hair and jacket only, not its camera. 3) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nSHOT: close-up from the shoulders up of Marta alone, three-quarter view turned frame-LEFT toward Tomek, who stands outside the frame on the left; level camera from the central aisle; behind her the console, the working operators and the windows with warm afternoon light, an anonymous city, all out of focus. Her arms hang at her sides, below the frame. Very calm face, dry eyes, mouth closed, both hands away from the face.\nRULES: draw the named people exactly once each (Marta), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, landmark tower, hands at the face, Tomek.",
+   "slowa": 442,
+   "osoby": "T",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-13_START",
+   "klatka": "UJ9-13 START",
+   "paczka": "D",
+   "kolejnosc_w_paczce": 36,
+   "zal": [
+    "UJ9-10_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "MARTA",
+    "UJ915"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted earlier frame of Marta in three-quarter view: face, hair, graphite jacket, black desk telephone; not its camera. 2) accepted frame of Marta: her face, hair and jacket only, not its camera. 3) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nSHOT: chest-up shot of Marta alone from a slightly higher camera, on the same side as the last attached image, in the RIGHT half of the frame, three-quarter view turned frame-LEFT toward Tomek, who is outside the frame; her shoulders slightly raised and tense, her hands visible with the fingers clenched; behind her the console and the windows, out of focus. Too-calm, colourless face, dry eyes, mouth closed.\nRULES: draw the named people exactly once each (Marta), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, tears, smile.",
+   "slowa": 433,
+   "osoby": "T",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-14_START",
+   "klatka": "UJ9-14 START",
+   "paczka": "D",
+   "kolejnosc_w_paczce": 37,
+   "zal": [
+    "UJ9-03_START",
+    "UJ9-03_KONIEC"
+   ],
+   "warunek": null,
+   "refs": [
+    "UJ915",
+    "UJ701_ST"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted frame of Marta: her face, hair and jacket only, not its camera. 2) accepted frame, desks with monitors and the black desk telephone: look of the desks and the telephone only. 3) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera. 4) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nSHOT (START FRAME): the same camera, framing and light as the last two attached images (medium-wide shot from behind and slightly to the right of Marta's desk). Marta's swivel chair is pushed back about half a metre and EMPTY; the black pen lies on her desk to the right of the keyboard; Marta stands in front of the empty neighbouring desk near the centre of the frame, to the LEFT of its pulled-back empty chair, already turned frame-RIGHT toward her own chair, her arms at her sides; the handset lies on the hook. Tomek stays outside the frame. Neutral, professional face, mouth closed. Marta is the only person in the foreground group; every other person is a seated working operator, small and soft.\nRULES: draw the named people exactly once each (Marta), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Tomek in the frame.",
+   "slowa": 512,
+   "osoby": "T",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-14_KONIEC",
+   "klatka": "UJ9-14 KONIEC",
+   "paczka": "D",
+   "kolejnosc_w_paczce": 38,
+   "zal": [
+    "UJ9-14_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "UJ915"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted frame of Marta: her face, hair and jacket only, not its camera. 2) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nSHOT (END FRAME): Marta sits on her swivel chair pulled in to the desk, facing her monitors, both hands resting on the keyboard; the black pen still lies on the desk to the right of the keyboard; the neighbouring desk is empty, its chair still pulled back about half a metre, its handset on the hook. Neutral, professional face, back straight, mouth closed. Marta is the only person in the foreground group; every other person is a seated working operator, small and soft.\nRULES: draw the named people exactly once each (Marta), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Tomek.",
+   "slowa": 430,
+   "osoby": "T",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-01_START",
+   "klatka": "UJ9-01 START",
+   "paczka": "E",
+   "kolejnosc_w_paczce": 39,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "SALA_POP",
+    "UJ701_ST",
+    "UJ915",
+    "TOMEK"
+   ],
+   "uwaga": "G: drobna/DU-3; plan: od nowa; telefon wg S3 (czarny, sluchawka wzdluz lewego boku)",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) dispatch room crop (wall screen with green map, grey cabinet, rows of desks with seated operators): room crop: use only its camera angle, wall layout and furniture positions; it shows background operators only. 2) accepted frame, desks with monitors and the black desk telephone: look of the desks and the telephone only. 3) accepted frame of Marta: her face, hair and jacket only, not its camera. 4) accepted earlier frame of Tomek: face, hair, light-blue shirt only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes. Tomek, a man of about 35: slightly tired everyday face, soft jaw, warm hazel eyes; short tousled brown hair; light-blue collared shirt, sleeves rolled to the elbows, top button open; navy trousers; brown shoes; empty hands.\nCAMERA: static, standing eye height at the closed glass doors (right foreground), looking toward the front wall. SHOT: wide shot of the whole dispatch room. Marta sits at her desk in the fourth row counted from the wall screen (three rows of occupied desks in front of her console), in the RIGHT half of the frame, seen from behind in three-quarter view, facing her monitors, a black pen in her RIGHT hand above a sheet, her right forearm coming out from behind her torso, her left hand on the desk edge; an over-ear headset, a black smartphone and a mouse lie on her desk; no cable ends in the air. Immediately to her LEFT in the same console stands the EMPTY desk of the absent colleague with its chair pulled back about half a metre and its black desk telephone at the left end, handset on the hook. Tomek stands on the free strip of floor in front of the wall screen in the LEFT half of the frame, side-on to the screen, facing frame-RIGHT toward Marta, hands at his sides. The cabinet left of the screen is closed. Marta and Tomek are the only two named people; every other person is a seated operator, small and soft.\nRULES: draw the named people exactly once each (Marta, Tomek), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, pen in the left hand, loose cable, standing operators.",
+   "slowa": 640,
+   "osoby": "TO",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-02_START",
+   "klatka": "UJ9-02 START",
+   "paczka": "E",
+   "kolejnosc_w_paczce": 40,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "SALA_S",
+    "DYZ",
+    "SALA_POP"
+   ],
+   "uwaga": "wariant dyzurnej: DYZURNA_30_3_4_lewo (ECHO-270, uzasadnienie w polu dyzurna)",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) back wall of the dispatch room: layout only. 2) duty-officer reference, three-quarter view: face, high ponytail, cream blouse only. 3) dispatch room crop (wall screen with green map, grey cabinet, rows of desks with seated operators): room crop: use only its camera angle, wall layout and furniture positions; it shows background operators only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): the duty officer, a woman of about 30: pleasant attentive face, small nose, dark eyes, soft eyebrows; long dark-brown hair in a HIGH ponytail with a few strands at the face; cream-white collared blouse; dark high-waisted trousers; black flat shoes.\nCAMERA: static, standing eye level just in front of the last row, looking toward the back wall; the other rows, Marta's console among them, lie behind the camera. SHOT: medium shot from the waist up of the duty officer alone in the foreground, at her own desk in the last row. She stands next to her own black swivel chair, body three-quarter toward the camera, head and eyes turned frame-LEFT toward the front of the room; arms relaxed along her sides, nothing in her hands; calm attentive face, mouth closed. In the lower part of the frame the near edge of HER OWN desk with her own monitor (plain dark back toward the camera), a keyboard with blank keys and one black desk telephone, handset on the cradle. BACKGROUND: at the neighbouring desks of the same last row exactly TWO seated operators, each at his or her own desk, monitor and chair, facing the camera, hands on keyboard or mouse, eyes on the monitors, softly out of focus, one in a grey sweater, one in a white shirt; every visible chair is occupied except hers. The back wall behind them with one long interior window, soft; the glass doors are outside the frame. Monitor frames without logos.\nRULES: draw the named people exactly once each (the duty officer), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, empty chair at a desk, striped shoulders, logo on a monitor, handset in her hand, glass door in the frame.",
+   "slowa": 588,
+   "osoby": "D",
+   "dyzurna": true
+  },
+  {
+   "id": "UJ9-08_START",
+   "klatka": "UJ9-08 START",
+   "paczka": "E",
+   "kolejnosc_w_paczce": 41,
+   "zal": [
+    "UJ9-01_START",
+    "UJ9-03_KONIEC"
+   ],
+   "warunek": null,
+   "refs": [
+    "SALA_N",
+    "TOMEK",
+    "UJ915"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) dispatch room crop looking down the central aisle to the wall screen: layout only. 2) accepted earlier frame of Tomek: face, hair, light-blue shirt only. 3) accepted frame of Marta: her face, hair and jacket only, not its camera. 4) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera. 5) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes. Tomek, a man of about 35: slightly tired everyday face, soft jaw, warm hazel eyes; short tousled brown hair; light-blue collared shirt, sleeves rolled to the elbows, top button open; navy trousers; brown shoes; empty hands.\nCAMERA: static, standing eye height in the central aisle with the cable trays, about four metres behind Marta's console, looking toward the front wall; in the depth the wall screen with the green map. SHOT (START FRAME): medium-wide two-shot. Marta stands in the RIGHT half of the frame at the empty desk at the left end of her console (that end borders the central aisle), facing the desk and its black desk telephone, handset back on the hook, seen in three-quarter view from behind. Tomek stands further back in the central aisle at the left end of the third row, about three metres from her, centre-left of the frame, looking at her, eyebrows slightly drawn, hands at his sides. Mouths closed. Marta and Tomek are the only two named people; the operators are seated, small and soft.\nRULES: draw the named people exactly once each (Marta, Tomek), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Tomek next to Marta, Tomek in front of the screen.",
+   "slowa": 576,
+   "osoby": "TO",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-08_KONIEC",
+   "klatka": "UJ9-08 KONIEC",
+   "paczka": "E",
+   "kolejnosc_w_paczce": 42,
+   "zal": [
+    "UJ9-08_START"
+   ],
+   "warunek": null,
+   "refs": [
+    "TOMEK",
+    "UJ915"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted earlier frame of Tomek: face, hair, light-blue shirt only. 2) accepted frame of Marta: her face, hair and jacket only, not its camera. 3) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes. Tomek, a man of about 35: slightly tired everyday face, soft jaw, warm hazel eyes; short tousled brown hair; light-blue collared shirt, sleeves rolled to the elbows, top button open; navy trousers; brown shoes; empty hands.\nSHOT (END FRAME, same camera, framing and light as the attached start frame): Tomek now stands in the central aisle about one metre frame-LEFT of Marta, next to the left end of her console; they face each other (Tomek facing frame-RIGHT, Marta turned frame-LEFT toward him). The handset lies on the hook of the desk telephone. Mouths closed. Marta and Tomek are the only two named people.\nRULES: draw the named people exactly once each (Marta, Tomek), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, handset lifted, hands touching.",
+   "slowa": 465,
+   "osoby": "TO",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-09_START",
+   "klatka": "UJ9-09 START",
+   "paczka": "E",
+   "kolejnosc_w_paczce": 43,
+   "zal": [
+    "UJ9-08_KONIEC"
+   ],
+   "warunek": null,
+   "refs": [
+    "TOMEK",
+    "UJ915"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted earlier frame of Tomek: face, hair, light-blue shirt only. 2) accepted frame of Marta: her face, hair and jacket only, not its camera. 3) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes. Tomek, a man of about 35: slightly tired everyday face, soft jaw, warm hazel eyes; short tousled brown hair; light-blue collared shirt, sleeves rolled to the elbows, top button open; navy trousers; brown shoes; empty hands.\nSHOT: tight chest-up two-shot from the side: Tomek in the LEFT half of the frame facing frame-RIGHT, leaning slightly toward Marta, eyebrows slightly raised; Marta in the RIGHT half facing frame-LEFT, looking at him with a neutral face; behind Marta the edge of the empty desk with the black desk telephone, handset on the hook; further back the rows of desks and the wall screen, softly out of focus. Mouths closed.\nRULES: draw the named people exactly once each (Marta, Tomek), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, third named person.",
+   "slowa": 466,
+   "osoby": "TO",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-11-12_START",
+   "klatka": "UJ9-11/12 START",
+   "paczka": "E",
+   "kolejnosc_w_paczce": 44,
+   "zal": [
+    "UJ9-08_KONIEC"
+   ],
+   "warunek": null,
+   "refs": [
+    "TOMEK"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted earlier frame of Tomek: face, hair, light-blue shirt only. 2) the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCHARACTERS (the same as in the attached references): Tomek, a man of about 35: slightly tired everyday face, soft jaw, warm hazel eyes; short tousled brown hair; light-blue collared shirt, sleeves rolled to the elbows, top button open; navy trousers; brown shoes; empty hands.\nSHOT: close-up from the shoulders up of Tomek alone, three-quarter view turned frame-RIGHT toward Marta, who stands outside the frame on the right; behind him the central aisle and the edge of the wall screen with the green map, softly out of focus. Eyebrows drawn together, eyes searching her face, mouth closed. Tomek is the only person in the foreground.\nRULES: draw the named people exactly once each (Tomek), no extra named person and no reflection of a person; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, Marta in the frame.",
+   "slowa": 398,
+   "osoby": "O",
+   "dyzurna": false
+  },
+  {
+   "id": "UJ9-16_START",
+   "klatka": "UJ9-16 START",
+   "paczka": "E",
+   "kolejnosc_w_paczce": 45,
+   "zal": [],
+   "warunek": null,
+   "refs": [
+    "S2H",
+    "M02_V6",
+    "SALA_POP"
+   ],
+   "uwaga": null,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) earlier-scene frame: ONLY the model of the grey two-door metal cabinet, not its camera. 2) dispatch room and its grey two-door cabinet: look only, not its camera. 3) dispatch room crop (wall screen with green map, grey cabinet, rows of desks with seated operators): room crop: use only its camera angle, wall layout and furniture positions; it shows background operators only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; the glass doors are closed.\nCAMERA: static, at the eye height of a seated person, at the front-RIGHT of the cabinet, looking slightly up at it. SHOT: close shot of the grey two-door metal cabinet filling the centre of the frame, seen from the front-RIGHT: a narrow strip of its RIGHT side panel is visible along its right edge, its left side panel stays hidden behind the front; the top edge slopes gently down toward frame-LEFT. The cabinet has two vertical handles, a small box on top and a plain smooth nameplate; the doors are closed; no folder. The potted plant at frame-LEFT; along the frame-RIGHT edge a soft out-of-focus strip of the calm GREEN map on the wall screen. A quiet empty corner of the room: no people.\nRULES: EXACTLY ZERO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, people, folder, text on the nameplate, left side of the cabinet.",
+   "slowa": 454,
+   "osoby": "",
+   "dyzurna": false
+  }
+ ]
+}

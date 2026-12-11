@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M09_blat.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+ "sha256_zrodla": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+ "ramka_x0_y0_x1_y1": [
+  0,
+  520,
+  640,
+  880
+ ],
+ "rozmiar": [
+  640,
+  360
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "blat z szufladami i lampa (UJ8-16, -18)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "eef7ac7986c889a446e1802cf7a7678fad67738e5e93732627fef6c0808b7dcc"
+}

@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K1_tablica_krzesla.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K1_r2_v1.jpg",
+ "sha256_zrodla": "55dd88a7854ff900f88535d88d7feea55d38a836fbf8b9e2afbea33ec7d58522",
+ "ramka_x0_y0_x1_y1": [
+  1180,
+  250,
+  2560,
+  1026
+ ],
+ "rozmiar": [
+  1380,
+  776
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "lab K1: tablica z prawej, krzesla, blat, drzwi (paczka A: UJ8-03, -05/06, -09)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "3e9bf11d5677ac1381cd29b7f1898f1c8d4b7307f826ff218d09bba00baafdca"
+}

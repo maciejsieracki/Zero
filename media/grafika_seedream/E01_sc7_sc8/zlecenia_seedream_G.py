@@ -2,16 +2,24 @@
 """Zlecenia Seedream 5.5 wg sekcji G STATUS (temat KLATKI-sc7-sc8-SEEDREAM-G, ECHO-258), runda 3 (limit 650, K1/K2 doslownie, M10_mirrored pochodna).
 SEEDREAM-G-REF-PODPIECIE r1: przyjete referencje ECHO-263 (plik przyjec PRZYJETE_REF_sc7_sc8.json) podpiete do UJ8-16;
 bramka referencji (sciezka + sha256 z pliku przyjec, pozycje planu z inwentarza par. 4) blokuje --generuj kodem 2.
-Pilot tylko UJ8-16 (DT-PILOT-sc7); UJ8-16 zablokowana w kodzie, bo jest w kolejce grafika (tabela A, paczka 02).
+P0 (ECHO-279/280, plan PLAN-sc7-sc8-PRZEJECIE): PILOT zdjety (PILOT = ()), zdjete blokady UJ8-16, DU-3, UJ9-02/04/05 (ECHO-264...270);
+45 klatek do naszej generacji (28 odrzuconych, 14 bez obrazu, 3 zalezne) maja prompty w PROMPTY_P0_sc7_sc8.json (generator:
+prompty_P0_sc7_sc8.py; lokalne wycinki referencji: wycinki_P0.py -> ref_pochodne/WYC_*); wynik budowy: ZLECENIA_P0_sc7_sc8.json.
+Limit lacznny 7 USD (ECHO-254) wylaczony (ECHO-280); rejestr wydatkow nadal zapisuje koszt kazdej generacji. Licznik rund: maks. 3 na zdjecie
+(r1 = pierwsze wygenerowanie), po trzeciej STOP tej klatki (pozostale ida dalej), bez zerowania (LICZNIK_RUND_P0.json + rejestr).
 
 Nowy skrypt obok `zlecenia_seedream_sc7_sc8.py` (stary skrypt, jego JSON i wyniki `wyniki/pilot/` bez zmian).
 
 Uzycie (z katalogu glownego repo):
   python3 -I media/grafika_seedream/E01_sc7_sc8/zlecenia_seedream_G.py                 DRY-RUN wszystkich 32 wierszy G (0 zadan)
   python3 -I ... --zapisz                                                              DRY-RUN + zapis ZLECENIA_G_sc7_sc8.json
-  python3 -I ... --pilot --tylko ID,ID,ID                                              DRY-RUN pilota: koszt i obrazy zadan
-  python3 -I ... --generuj --pilot --fix-z G --limit-usd 0.30 --tylko ID,ID,ID         PLATNE: pilot, tylko klatki z PILOT,
-                                                                                       wyniki/pilot_g/<klatka>_5.5_v1.png
+  python3 -I ... --paczka C --zapisz                                                   DRY-RUN jednej paczki (A-E) z P0: slowa, koszt, stan
+  python3 -I ... --generuj --fix-z G --paczka C [--limit-usd N] [--przyjeta ID=plik]   PLATNE (nie uruchamiac bez zlecenia operatora
+                                                                                       platnego): wyniki/przejecie/<klatka>_5.5_r<N>.png;
+                                                                                       zalezne klatki wymagaja --przyjeta ID=plik
+                                                                                       (obraz przyjety przez Evaluatora), UJ8-12:
+                                                                                       --po-edycji-lokalnej UJ8-12_START, UJ9-10:
+                                                                                       --potwierdz-du2 UJ9-10_START
   ... --ponow                                                                          jawna zgoda na ponowienie klatki, ktorej
                                                                                        poprzednia proba ma w rejestrze status "blad"
 
@@ -42,9 +50,17 @@ JSON_OUT = TU + 'ZLECENIA_G_sc7_sc8.json'
 JSON_STARY = TU + 'ZLECENIA_sc7_sc8.json'
 REJESTR = TU + 'REJESTR_WYDATKOW_SEEDREAM.json'
 WYNIKI_PILOTA = TU + 'wyniki/pilot_g'
-LIMIT_LACZNY_USD = 7.0   # ECHO-254
-LIMIT_PILOTA_USD = 0.30  # ECHO-258 (tresc A: limit 0,30 USD)
-PILOT = ('UJ8-16_START',)   # DT-PILOT-sc7 (DECYZJE): tylko UJ8-16; UJ8-02 u grafika, UJ9-16 odlozone (ECHO-269); inna klatka -> kod 2
+LIMIT_LACZNY_USD = None   # ECHO-280 (DECYZJE w. 1880): limit 7 USD z ECHO-254 NIE obowiazuje; koszt zapisujemy w rejestrze i raportujemy po fakcie
+PILOT = ()   # P0/ECHO-279: pilot (DT-PILOT-sc7) zdjety; generacja idzie paczkami A-E z PLAN-sc7-sc8-PRZEJECIE
+P0_PROMPTY = TU + 'PROMPTY_P0_sc7_sc8.json'
+JSON_P0 = TU + 'ZLECENIA_P0_sc7_sc8.json'
+LICZNIK = TU + 'LICZNIK_RUND_P0.json'
+WYNIKI_P0 = TU + 'wyniki/przejecie'
+TEMAT_P0 = 'SEEDREAM-PRZEJECIE'
+MAX_RUND = 3   # ECHO-280: maks. 3 rundy na zdjecie, po przekroczeniu STOP tej klatki, bez zerowania licznika
+KOLEJKA_PACZEK = ('C', 'A', 'B', 'D', 'E')   # plan: kuchnia pierwsza (najmocniejsze przyjete kotwice)
+OSOBY_P0 = {'V': ('Vera', ('VERA',)), 'M': ('Marek', ('MAREK',)), 'A': ('Aga', ('AGA_A',)), 'T': ('Marta', ('MARTA', 'UJ915')),
+            'O': ('Tomek', ('TOMEK',)), 'D': ('the duty officer', ('DYZ',))}
 # EVAL_G_r1 U1: w repo brak udokumentowanego limitu dlugosci promptu Seedream (RYZYKO: obciecie po stronie API).
 # Twardy limit w kodzie: prompt dluzszy niz LIMIT_SLOW slow -> --generuj odmawia z kodem 2. Limit 650: decyzja A
 # orkiestratora (DECYZJE w. 1751; wierny UJ8-02 ma 645 slow, wczesniej 550 wg w. 1747). Skroty w promptach pilota tylko
@@ -80,7 +96,7 @@ SIZE = '2560x1440'   # 16:9, seedream_client.py:21-22,61-62
 
 # --- ECHO-259: generacja (takze pilota) czeka na zatwierdzenie kompletu referencji (REF-sc7-sc8-INWENTARZ).
 # Zdjecie bramki = wpis (plik:linia decyzji) przez Operatora generacji, z przypisem.
-ECHO_259_KOMPLET_REFERENCJI = None
+ECHO_259_KOMPLET_REFERENCJI = 'autobot/DECYZJE.md:1797 (ECHO-263: Q103 = A, komplet referencji przyjety; P0 ECHO-279, plan: brakujacych referencji nie ma)'
 ECHO_259_ZRODLO = (DEC, 1703, 'także przed pilotem z ECHO-258')
 # SEEDREAM-G-REF-PODPIECIE: niezaleznie od stalej (ktora zdejmuje orkiestrator osobnym commitem) bramka referencji czyta
 # plik przyjec (sciezka + sha256, ECHO-263) i inwentarz (par. 4: ktore pozycje planu obejmuja klatke). Brak, zmiana SHA,
@@ -541,24 +557,14 @@ OD_NOWA = {
 }
 
 # --- Blokady w KODZIE (kod 2): klatka -> (powod, plik, linia, kotwica)
-DU3 = ['UJ8-09 START', 'UJ8-13 START', 'UJ8-15 START', 'UJ8-23 START', 'UJ8-24 START', 'UJ8-27 START', 'UJ8-29 START', 'UJ9-01 START']
-BLOKADY = {'UJ8-03 START': ('wylaczona z generacji do tematu SEEDREAM-UJ8-03-PRZEKLAD (1ae0e85)', ST, 308, '1ae0e85'),
-           'UJ8-23 KONIEC': ('czeka na przyjecie UJ8-23 START v3', ST, 324, 'WSTRZYMANA'),
-           'UJ9-10 START': ('DU-2: domyslnie nie generowac', ST, 335, 'DU-2'),
-           'UJ8-12 START': ('Seedream NIE: edycja lokalna (1d48255 pkt 3)', ST, 314, '**NIE**'),
+DU3 = []   # P0: blokada DU-3 zdjeta (8 klatek drobnych idzie od nowa wg planu; ich prompty w P0)
+P0_KLATKI = set()   # uzupelnia wczytaj_p0(): etykiety G zastapione promptem P0
+# P0: zdjete blokady UJ8-16, DU-3 (8 klatek), UJ9-02/04/05 (ECHO-264...270), UJ8-03 (przeklad w P0: patrz PROMPTY_P0 'przeklad_UJ8-03'),
+# UJ8-23 KONIEC (zalezna: P0 'zal'), UJ9-10 (DU-2) i UJ8-12 (edycja lokalna) przechodza na 'warunek' w P0 (flagi w --generuj).
+BLOKADY = {
            'UJ9-17 START': ('Seedream NIE: edycja lokalna (1d48255 pkt 3)', ST, 337, '**NIE**'),
            'UJ8-14 START': ('Seedream NIE: obraz OK, tylko paczka (1d48255 pkt 2)', ST, 316, '**NIE**'),
            'UJ8-20 START': ('Seedream NIE: obraz OK, tylko paczka (1d48255 pkt 2)', ST, 321, '**NIE**')}
-# Pytania do wlasciciela (inwentarz par. 6; w REJESTR_TEMATOW "Q98-Q102"): klatki, ktorych dotycza, NIE sa odblokowane.
-BLOKADY['UJ9-02 START'] = ('pytania do wlasciciela: S4 dyzurna, S5 tylna sciana, przyjecie DYZURNA_30 (inwentarz par. 6 pkt 1, 2, 4)',
-                           INW, 78, 'S4, dyżurna')
-BLOKADY['UJ9-04 START'] = ('pytania do wlasciciela: DU-1 Palac w oknie i rece Marty (inwentarz par. 6 pkt 3, 5)', INW, 82,
-                           'UJ9-04, ręce Marty')
-BLOKADY['UJ9-05 START'] = ('pytanie do wlasciciela: DU-1 Palac w oknie (inwentarz par. 6 pkt 3)', INW, 80, 'DU-1, Pałac Kultury')
-# Kolejka grafika (EVAL_PLAN_sc7_KOMPLET_r1, sprawdzone u zrodla): tabela A instrukcji grafika "gotowy", wynik w paczce 02 (de4b822).
-BLOKADY['UJ8-16 START'] = ('w kolejce grafika (tabela A, paczka 02 de4b822): pilot wstrzymany do potwierdzenia grafika', INSTR, 109, '| 15 | UJ8-16 | B1 | B1 | gotowy |')
-for _k in DU3:
-    BLOKADY[_k] = ('DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)', ST, 342, 'DU-3. Edycje maską')
 BLOKADY_ZDJETE = {}   # D6 zdjete: G pkt (g) w. 350/354 i ECHO-224; brak wpisow D6 w BLOKADY (UJ9-10 tylko DU-2)
 D6_ZDJETE = {'UJ9-04 START', 'UJ9-05 START', 'UJ9-06 START', 'UJ9-07 START'}
 PL = re.compile('[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]')
@@ -707,6 +713,7 @@ def buduj():
         if lab == 'UJ9-01 START':
             z['s3_telefon'] = (f'S3 ({DEC}:1720; {INW}:71): czarny telefon, sluchawka wzdluz LEWEGO boku, spiralny przewod; '
                                'obowiazuje w prompcie tej klatki po zdjeciu DU-3')
+        z['zastapiona_przez_P0'] = lab in p0_ids()
         if lab in BLOKADY:
             pw, a, n, kot = BLOKADY[lab]
             z['blokada'] = {'powod': pw, 'zrodlo': f'{a}:{n}', 'zdjeta': BLOKADY_ZDJETE.get(lab)}
@@ -874,13 +881,11 @@ def kontrola(d):
             bledy.append(f'{lab}: brak zrodla blokady {a}:{n}')
         if lab not in g:
             bledy.append(f'{lab}: blokada dla klatki spoza G')
-    for lab in DU3:
-        if g[lab]['tryb'] != 'drobna':
-            bledy.append(f'{lab}: DU-3 dla klatki spoza "drobna"')
-    if [x for x, z in g.items() if z['tryb'] == 'drobna' and x not in BLOKADY]:
-        bledy.append('klatka drobna bez blokady DU-3')
-    if [x for x, z in g.items() if z['tryb'] in ('nie', 'du') and x not in BLOKADY]:
-        bledy.append('klatka NIE/DU bez blokady')
+    p0 = p0_ids()   # P0: klatki objete zleceniem P0 nie wymagaja blokad G (warunki w stan_p0/generuj)
+    if [x for x, z in g.items() if z['tryb'] == 'drobna' and x not in BLOKADY and x not in p0]:
+        bledy.append('klatka drobna spoza P0 bez blokady')
+    if [x for x, z in g.items() if z['tryb'] in ('nie', 'du') and x not in BLOKADY and x not in p0]:
+        bledy.append('klatka NIE/DU spoza P0 bez blokady')
     a, n, kot = ECHO_259_ZRODLO
     if kot not in linia(a, n):
         bledy.append(f'ECHO-259: brak kotwicy {a}:{n}')
@@ -888,7 +893,7 @@ def kontrola(d):
         if len(r['odbior']) != r['odbior_wymagany']:
             bledy.append(f'referencja {k}: kotwica odbioru nie stoi w linii')
     for lab, z in g.items():
-        if z['tryb'] == 'od_nowa' and lab not in BLOKADY and lab not in OD_NOWA:
+        if z['tryb'] == 'od_nowa' and lab not in BLOKADY and lab not in OD_NOWA and lab not in p0:
             bledy.append(f'{lab}: od nowa bez specyfikacji')
         if not z['prompt']:
             continue
@@ -939,10 +944,6 @@ def kontrola(d):
     for k, (a, n, kot) in OCZEKUJACE.items():
         if kot not in linia(a, n):
             bledy.append(f'referencja oczekujaca {k}: brak kotwicy {a}:{n}')
-    for pid in PILOT:
-        z = g.get(pid.replace('_', ' '))
-        if not z or not z['prompt']:
-            bledy.append(f'klatka pilota {pid} bez promptu')
     try:
         bledy += [f'bramka referencji: {x}' for x in bramka_ref({'prompt': None})]
     except (FileNotFoundError, KeyError, StopIteration, json.JSONDecodeError) as e:
@@ -977,66 +978,212 @@ def argument(argv, nazwa):
     return None
 
 
+def p0_wczytaj():
+    with open(os.path.join(REPO, P0_PROMPTY), encoding='utf-8') as f:
+        return json.load(f)
+
+
+def p0_ids():
+    try:
+        return {k['klatka'] for k in p0_wczytaj()['klatki']}
+    except FileNotFoundError:
+        return set()
+
+
+def buduj_p0():
+    """45 zlecen P0: prompt z PROMPTY_P0, wejscia = referencje (plik + SHA) + wejscia zalezne ZAL:<ID> (po przyjeciu)."""
+    p = p0_wczytaj()
+    wiersze = []
+    for k in sorted(p['klatki'], key=lambda x: x['kolejnosc_w_paczce']):
+        refs = []
+        for rid in k['refs']:
+            r = p['referencje'][rid]
+            jest = os.path.exists(os.path.join(REPO, r['plik']))
+            refs.append({'id': rid, 'plik': r['plik'], 'sha256': sha256(r['plik']) if jest else None, 'istnieje': jest,
+                         'rola': r['rola']})
+        n = len(refs) + len(k['zal'])
+        wiersze.append({'id': k['id'], 'klatka': k['klatka'], 'paczka': k['paczka'], 'kolejnosc': k['kolejnosc_w_paczce'],
+                        'zal': [f'ZAL:{x}' for x in k['zal']], 'warunek': k['warunek'], 'uwaga': k['uwaga'],
+                        'referencje': refs, 'prompt': k['prompt'], 'slowa': slowa(k['prompt']), 'limit_slow': LIMIT_SLOW,
+                        'za_dlugi': slowa(k['prompt']) > LIMIT_SLOW, 'size': SIZE, 'wejsc': n,
+                        'koszt_usd': {m: koszt(n, m) for m in MODELE}})
+    return {'temat': 'PRZEJECIE-sc7-sc8-P0', 'zrodlo_promptow': P0_PROMPTY, 'model_generacji': MODEL, 'limit_slow': LIMIT_SLOW,
+            'maks_rund_na_zdjecie': MAX_RUND, 'limit_usd': None, 'kolejka_paczek': list(KOLEJKA_PACZEK),
+            'zasady': p['zasady'], 'dyzurna': p['dyzurna'], 'przeklad_UJ8-03': p['przeklad_UJ8-03'], 'zlecenia': wiersze}
+
+
+WYKLUCZONE_P0 = ('UJ8-10', 'UJ8-14', 'UJ8-20', 'UJ8-22', 'UJ8-25', 'UJ8-26', 'UJ8-30', 'UJ9-15', 'UJ9-17')
+PACZKI_P0 = {'A': 9, 'B': 10, 'C': 9, 'D': 10, 'E': 7}
+
+
+def kontrola_p0(dp):
+    bledy = []
+    zl = dp['zlecenia']
+    if len(zl) != 45:
+        bledy.append(f'P0: klatek {len(zl)} != 45')
+    if len({z['id'] for z in zl}) != len(zl):
+        bledy.append('P0: powtorzone id')
+    for pc, n in PACZKI_P0.items():
+        if len([z for z in zl if z['paczka'] == pc]) != n:
+            bledy.append(f'P0: paczka {pc} ma {len([z for z in zl if z["paczka"] == pc])} klatek != {n}')
+    ids = {z['id'] for z in zl}
+    prz, tsv = przyjete(), {}
+    for z in zl:
+        i, p = z['id'], z['prompt']
+        if any(z['klatka'].startswith(x + ' ') for x in WYKLUCZONE_P0):
+            bledy.append(f'{i}: klatka wykluczona z planu P0')
+        if not p.startswith(TRYB_ZDANIE):
+            bledy.append(f'{i}: prompt bez zdania o trybie')
+        for wz in ZAKAZANE_W_PROMPCIE:
+            m = re.search(wz, p)
+            if m:
+                bledy.append(f'{i}: zakazany wzorzec w prompcie "{m.group(0)}"')
+        if PL.search(p):
+            bledy.append(f'{i}: polskie znaki w prompcie')
+        m = re.search(r'\bUJ\d-\d\d|\bM\d\d\b|\bREF_|\bK[1-4]\b|\bECHO-', p)
+        if m:
+            bledy.append(f'{i}: identyfikator wewnetrzny w prompcie "{m.group(0)}"')
+        if re.search(r'\b(?:young )?child\b', p) and (re.search(r'\b\d+[- ]?(?:years?[- ]old|yo)\b', p) or re.search(r'\baged?\s+\d', p)):
+            bledy.append(f'{i}: wiek liczba w prompcie (ECHO-223)')
+        if 'dark-graphite straight trousers' in p and 'black flat shoes' not in p:
+            bledy.append(f'{i}: buty Very bez "black flat shoes"')
+        if z['za_dlugi'] or z['slowa'] > LIMIT_SLOW:
+            bledy.append(f'{i}: prompt {z["slowa"]} slow > {LIMIT_SLOW}')
+        if z['wejsc'] > MODELE[MODEL]['limit_referencji']:
+            bledy.append(f'{i}: za duzo obrazow wejsciowych')
+        w = re.search(r'IMAGES:(.*?)\n', p)
+        nm = len(re.findall(r'(?:^|\s)(\d+)\) ', w.group(1))) if w else 0
+        if nm != z['wejsc']:
+            bledy.append(f'{i}: IMAGES wymienia {nm} obrazow, zlecenie ma {z["wejsc"]}')
+        for r in z['referencje']:
+            if not r['istnieje']:
+                bledy.append(f'{i}: brak pliku referencji {r["id"]} {r["plik"]}')
+        for x in z['zal']:
+            if x[4:] not in ids:
+                bledy.append(f'{i}: wejscie zalezne {x} spoza P0')
+        bz = {'A': 'A', 'B': 'B'}
+        for x in bramka_ref({'id': i, 'klatka': z['klatka'], 'prompt': p, 'referencje': z['referencje']}, prz, {}):
+            bledy.append(f'bramka referencji {i}: {x}')
+        if z['paczka'] in ('A', 'B') and any(f not in p for f in prz['opis_slowny_lab']['frazy_w_prompcie']):
+            bledy.append(f'{i}: paczka lab bez 4 fraz ECHO-263')
+        if re.search(r'\bPalace of Culture\b|\bPa[lł]ac Kultury\b', p, re.I) and 'no Palace' not in p and 'without' not in p:
+            bledy.append(f'{i}: Palac Kultury w prompcie (ECHO-264)')
+    for r in {r['plik'] for z in zl for r in z['referencje'] if '/ref_pochodne/WYC_' in r['plik']}:
+        try:
+            with open(os.path.join(REPO, r.rsplit('.', 1)[0] + '.meta.json'), encoding='utf-8') as f:
+                m = json.load(f)
+            if m['sha256'] != sha256(r):
+                bledy.append(f'wycinek {r}: SHA pliku != meta')
+            if m['sha256_zrodla'] != sha256(m['zrodlo']):
+                bledy.append(f'wycinek {r}: SHA zrodla != meta')
+        except (FileNotFoundError, KeyError):
+            bledy.append(f'wycinek {r}: brak meta')
+    return bledy
+
+
+def liczniki_rund():
+    """Rundy zuzyte na zdjecie: max(plik licznika, wpisy 'ok' rejestru tej klatki i modelu). Nigdy nie maleje (ECHO-280)."""
+    plik = {}
+    if os.path.exists(os.path.join(REPO, LICZNIK)):
+        with open(os.path.join(REPO, LICZNIK), encoding='utf-8') as f:
+            plik = json.load(f).get('rundy', {})
+    rj, _ = rejestr()
+    z_rej = {}
+    for w in rj.get('wpisy', []):
+        if w.get('model') == MODELE[MODEL]['model'] and w.get('status', 'ok') == 'ok' and w.get('id'):
+            z_rej[w['id']] = z_rej.get(w['id'], 0) + 1
+    return {k: max(plik.get(k, 0), z_rej.get(k, 0)) for k in set(plik) | set(z_rej)}
+
+
+def licznik_zapisz(i):
+    """Zwieksza licznik PRZED wyslaniem zadania (probe liczymy zawsze); brak sciezki zmniejszajacej lub zerujacej."""
+    sc = os.path.join(REPO, LICZNIK)
+    obecny = {}
+    if os.path.exists(sc):
+        with open(sc, encoding='utf-8') as f:
+            obecny = json.load(f)
+    rr = obecny.setdefault('rundy', {})
+    rr[i] = max(rr.get(i, 0), liczniki_rund().get(i, 0)) + 1
+    obecny['zasada'] = f'ECHO-280: maks. {MAX_RUND} rundy na zdjecie, po przekroczeniu STOP; kod nie ma sciezki zerowania'
+    with open(sc, 'w', encoding='utf-8') as f:
+        json.dump(obecny, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    return rr[i]
+
+
+def stan_p0(z, przyjeta, rundy, argv):
+    """Stan klatki wg dry-runu i --generuj: lista powodow odmowy (pusta = gotowa do platnej generacji)."""
+    pw = []
+    if rundy.get(z['id'], 0) >= MAX_RUND:
+        pw.append(f'STOP: wyczerpane {MAX_RUND}/{MAX_RUND} rund na zdjecie (ECHO-280)')
+    for x in z['zal']:
+        i = x[4:]
+        if i not in przyjeta:
+            pw.append(f'czeka na przyjecie {i} (--przyjeta {i}=plik)')
+    if z['warunek'] == 'UJ8-12' and z['id'] not in (argument(argv, '--po-edycji-lokalnej') or '').split(','):
+        pw.append('warunek: najpierw edycja lokalna 0 USD (--po-edycji-lokalnej UJ8-12_START po jej niepowodzeniu)')
+    if z['warunek'] == 'DU2' and z['id'] not in (argument(argv, '--potwierdz-du2') or '').split(','):
+        pw.append('warunek DU-2: --potwierdz-du2 UJ9-10_START')
+    return pw
+
+
+def przyjete_zal(argv):
+    out, i = {}, 0
+    while i < len(argv):
+        if argv[i] == '--przyjeta' and i + 1 < len(argv):
+            k, _, v = argv[i + 1].partition('=')
+            out[k] = v
+            i += 1
+        i += 1
+    return out
+
+
 def dry_run(argv):
     proby = []
     sys.addaudithook(lambda ev, a: proby.append(ev) if ev in ('socket.connect', 'socket.getaddrinfo', 'urllib.Request') else None)
-    d = buduj()
-    bledy = kontrola(d)
+    d, dp = buduj(), buduj_p0()
+    bledy = kontrola(d) + kontrola_p0(dp)
     if '--zapisz' in argv:
-        with open(os.path.join(REPO, JSON_OUT), 'w', encoding='utf-8') as f:
-            json.dump(d, f, ensure_ascii=False, indent=1)
-            f.write('\n')
+        for sc, obj in ((JSON_OUT, d), (JSON_P0, dp)):
+            with open(os.path.join(REPO, sc), 'w', encoding='utf-8') as f:
+                json.dump(obj, f, ensure_ascii=False, indent=1)
+                f.write('\n')
     else:
-        try:
-            with open(os.path.join(REPO, JSON_OUT), encoding='utf-8') as f:
-                if json.load(f) != json.loads(json.dumps(d, ensure_ascii=False)):
-                    bledy.append(f'{JSON_OUT} nieaktualny (uruchom z --zapisz)')
-        except FileNotFoundError:
-            bledy.append(f'brak {JSON_OUT}')
+        for sc, obj in ((JSON_OUT, d), (JSON_P0, dp)):
+            try:
+                with open(os.path.join(REPO, sc), encoding='utf-8') as f:
+                    if json.load(f) != json.loads(json.dumps(obj, ensure_ascii=False)):
+                        bledy.append(f'{sc} nieaktualny (uruchom z --zapisz)')
+            except FileNotFoundError:
+                bledy.append(f'brak {sc}')
     tylko = [x for x in (argument(argv, '--tylko') or '').split(',') if x]
-    wyb = [z for z in d['zlecenia'] if not tylko or z['id'] in tylko]
-    if tylko and len(wyb) != len(set(tylko)):
+    pacz = (argument(argv, '--paczka') or '').upper()
+    wyb = [z for z in dp['zlecenia'] if (not tylko or z['id'] in tylko) and (not pacz or z['paczka'] == pacz)]
+    if tylko and len({z['id'] for z in wyb}) != len(set(tylko)):
         bledy.append(f'nieznane ID w --tylko: {sorted(set(tylko) - {z["id"] for z in wyb})}')
-    print(f'DRY-RUN (bez --generuj): nic nie wyslano. Zrodlo FIX: G ({ST}:{G_LINIE[0]}-{G_LINIE[1]})')
-    prz, poz = przyjete(), pozycje_inwentarza()
-    po_pliku = {e['plik']: e for e in prz['referencje']}
-    for z in wyb:
-        brak = [r['id'] for r in z.get('referencje', []) if not r['istnieje']]
-        stan = ('ZABLOKOWANA: ' + z['blokada']['powod']) if z['blokada'] else \
-               ('KONFLIKT ZRODEL (generacja kod 2)' if z['konflikty'] else
-                ('OCZEKUJE NA PLIK REFERENCJI ' + ','.join(brak) + ' (kod 2)' if brak else
-                 (f'ZA DLUGI PROMPT (> {LIMIT_SLOW} slow, kod 2)' if z.get('za_dlugi') else
-                  (f'REFERENCJE NIEKOMPLETNE ({len(bramka_ref(z, prz, poz))} problemow bramki, kod 2)' if z['prompt'] and
-                   bramka_ref(z, prz, poz) else ('gotowa' if z['prompt'] else '-')))))
-        k = f"{z['koszt_usd'][MODEL]:.3f} USD" if z['koszt_usd'] else '-'
-        sl = z.get('slowa', '-')
-        print(f"  {z['id']:<16} {z['tryb']:<8} wej={len(z['obrazy_zadania']):>2} slow={sl!s:>4} koszt={k:<10} "
-              f"{'PILOT ' if z['pilot'] else ''}{stan}")
-    n_got = [z for z in wyb if z['prompt'] and not z['blokada'] and not z['konflikty'] and not z['za_dlugi']
-             and all(r['istnieje'] for r in z['referencje'])]
-    suma = sum(z['koszt_usd'][MODEL] for z in wyb if z['koszt_usd'])
+    przyjeta, rundy = przyjete_zal(argv), liczniki_rund()
+    print(f'DRY-RUN (bez --generuj): nic nie wyslano, 0 USD. Zrodlo promptow: {P0_PROMPTY}; kolejnosc paczek: {", ".join(KOLEJKA_PACZEK)}')
+    for z in sorted(wyb, key=lambda x: (KOLEJKA_PACZEK.index(x['paczka']), x['kolejnosc'])):
+        pw = stan_p0(z, przyjeta, rundy, argv)
+        print(f"  {z['paczka']} {z['id']:<16} wej={z['wejsc']:>2} slow={z['slowa']:>4} koszt={z['koszt_usd'][MODEL]:.3f} USD "
+              f"rundy={rundy.get(z['id'], 0)}/{MAX_RUND} " + ('; '.join(pw) if pw else 'gotowa do platnej generacji'))
+    sl = [z['slowa'] for z in wyb]
+    mx = max(wyb, key=lambda z: z['slowa']) if wyb else None
+    print(f'Klatek P0: {len(wyb)}; slowa promptow: min {min(sl) if sl else 0}, srednio {sum(sl) // max(len(sl), 1)}, '
+          f'maks {mx["slowa"] if mx else 0} ({mx["id"] if mx else "-"}), limit {LIMIT_SLOW}; powyzej 600 slow: '
+          f'{len([s for s in sl if s > 600])}')
+    for pc in KOLEJKA_PACZEK:
+        sp = [z for z in wyb if z['paczka'] == pc]
+        if sp:
+            print(f'  paczka {pc}: {len(sp)} klatek, szacunek 1 rundy {sum(z["koszt_usd"][MODEL] for z in sp):.3f} USD')
+    suma = sum(z['koszt_usd'][MODEL] for z in wyb)
     _, wydane = rejestr()
-    print(f'Klatek: {len(wyb)}; z promptem: {len([z for z in wyb if z["prompt"]])}; gotowych bez blokad, konfliktow, '
-          f'brakow i nadmiaru slow: {len(n_got)}; lista pilota w kodzie: {", ".join(PILOT)}; limit slow: {LIMIT_SLOW}')
-    print(f'Model {MODEL} ({MODELE[MODEL]["model"]}); koszt wybranych zlecen z promptem: {suma:.3f} USD '
-          f'(cena: {MODELE[MODEL]["cena_zrodlo"]})')
-    if '--pilot' in argv:
-        poza = [z['id'] for z in wyb if z['id'] not in PILOT]
-        print(f'PILOT: {len(wyb)} klatek, koszt {suma:.3f} USD, limit pilota {LIMIT_PILOTA_USD:.2f} USD -> '
-              f'{"OK" if suma <= LIMIT_PILOTA_USD + 1e-9 and len(wyb) <= 3 and not poza else "PRZEKROCZONY"}'
-              + (f'; spoza listy PILOT: {", ".join(poza)}' if poza else ''))
-        for z in wyb:
-            for o in z['obrazy_zadania']:
-                e = po_pliku.get(o['plik'])
-                st = (f'PRZYJETA ECHO-263 ({e["pozycja_inwentarza"]}), SHA {"ZGODNE" if e["sha256"] == o["sha256"] else "NIEZGODNE"} '
-                      f'z {PRZYJETE}') if e else 'odbior wczesniejszy (pole odbior w JSON)'
-                print(f'    {z["id"]}: {o["plik"]} sha={o["sha256"][:12]} {st}')
-            for x in bramka_ref(z, prz, poz):
-                print(f'    {z["id"]}: BRAMKA REFERENCJI: {x}')
-    for x in pilot_niegotowy(d):
-        print(f'PILOT NIEGOTOWY (--generuj odmowi, kod 2): {x}')
-    print(f'Rejestr wydatkow: {wydane:.3f} USD z limitu {LIMIT_LACZNY_USD:.2f} USD')
+    print(f'Model {MODEL} ({MODELE[MODEL]["model"]}); szacunek 1 rundy wybranych: {suma:.3f} USD (maks. {MAX_RUND} rundy: '
+          f'{suma * MAX_RUND:.3f} USD); cena: {MODELE[MODEL]["cena_zrodlo"]}')
+    print(f'Rejestr wydatkow: {wydane:.3f} USD; limit laczny: BRAK (ECHO-280; koszt nadal zapisywany w rejestrze)')
     print(f'ECHO-259 (komplet referencji): {"zdjeta " + str(ECHO_259_KOMPLET_REFERENCJI) if ECHO_259_KOMPLET_REFERENCJI else "generacja wstrzymana"}')
+    gr = [x for x in d['zlecenia'] if x['klatka'] not in p0_ids()]
+    print(f'Wiersze G poza P0 (bez zmian, nieobjete zleceniem): {len(gr)} z {len(d["zlecenia"])}')
     print(f'Bledy kompletnosci: {len(bledy)}')
     for b in bledy:
         print('  BLAD', b)
@@ -1045,64 +1192,62 @@ def dry_run(argv):
 
 
 def generuj(argv):
+    """Sciezka PLATNA. Nie uruchamiac bez zlecenia operatora platnego. Bez limitu USD (ECHO-280), z licznikiem rund."""
     if (argument(argv, '--fix-z') or '').upper() != 'G':
         print('ODMOWA: --generuj wymaga --fix-z G (zrodlo FIX: sekcja G). Nic nie wyslano.')
         return 2
     if not MODELE[MODEL]['generuj']:
         print(f'ODMOWA: model {MODEL} nie generuje w tym temacie (ECHO-258 pkt 3: wylacznie 5.5). Nic nie wyslano.')
         return 2
-    if '--pilot' not in argv:
-        print('ODMOWA: w tym temacie dozwolony jest tylko pilot (--pilot, ECHO-258). Nic nie wyslano.')
-        return 2
-    try:
-        lim = float(argument(argv, '--limit-usd') or 0)
-    except ValueError:
-        lim = 0
     tylko = [x for x in (argument(argv, '--tylko') or '').split(',') if x]
-    if lim <= 0 or not tylko:
-        print('ODMOWA: --generuj wymaga jawnego --limit-usd N (>0) i --tylko ID[,ID,ID]. Nic nie wyslano.')
+    pacz = (argument(argv, '--paczka') or '').upper()
+    if not tylko and pacz not in KOLEJKA_PACZEK:
+        print('ODMOWA: --generuj wymaga --paczka A|B|C|D|E albo --tylko ID[,ID]. Nic nie wyslano.')
         return 2
-    if len(set(tylko)) > 3:
-        print(f'ODMOWA: --pilot dopuszcza najwyzej 3 klatki (podano {len(set(tylko))}). Nic nie wyslano.')
-        return 2
-    d = buduj()
-    wyb = [z for z in d['zlecenia'] if z['id'] in tylko]
-    if len(wyb) != len(set(tylko)):
+    lim = None
+    if argument(argv, '--limit-usd') is not None:   # opcjonalny, jako zabezpieczenie jednego wywolania (nie limit z ECHO-254)
+        try:
+            lim = float(argument(argv, '--limit-usd'))
+        except ValueError:
+            print('ODMOWA: --limit-usd musi byc liczba. Nic nie wyslano.')
+            return 2
+    dp, d = buduj_p0(), buduj()
+    wszystkie = {z['id']: z for z in dp['zlecenia']}
+    if tylko and any(x not in wszystkie for x in tylko):
         print('ODMOWA: nieznane ID w --tylko (format np. UJ8-02_START). Nic nie wyslano.')
         return 2
-    zabl = [f"{z['id']} ({z['blokada']['powod']})" for z in wyb if z['blokada'] and not z['blokada']['zdjeta']]
-    if zabl:
-        print(f'ODMOWA: blokada w kodzie: {"; ".join(zabl)}. Nic nie wyslano.')
-        return 2
-    konf = [z['id'] for z in wyb if z['konflikty']]
-    if konf:
-        print(f'ODMOWA: nierozstrzygnieta sprzecznosc zrodel dla {", ".join(konf)} (pole konflikty). Nic nie wyslano.')
-        return 2
-    bez = [z['id'] for z in wyb if z['tryb'] != 'od_nowa' or not z['prompt']]
-    if bez:
-        print(f'ODMOWA: brak gotowego zlecenia od_nowa dla {", ".join(bez)}. Nic nie wyslano.')
-        return 2
-    brak = [f"{z['id']}:{r['id']}" for z in wyb for r in z['referencje'] if not r['istnieje']]
-    if brak:
-        print(f'ODMOWA: referencja przyjeta, ale pliku jeszcze nie ma (oczekuje): {", ".join(brak)}. Nic nie wyslano.')
-        return 2
+    przyjeta, rundy = przyjete_zal(argv), liczniki_rund()
+    rj, wydane = rejestr()
+    if tylko:
+        wyb = [wszystkie[x] for x in dict.fromkeys(tylko)]
+        stop = [f'{z["id"]} ({rundy.get(z["id"], 0)}/{MAX_RUND})' for z in wyb if rundy.get(z['id'], 0) >= MAX_RUND]
+        if stop:
+            print(f'STOP (ECHO-280): wyczerpane rundy: {", ".join(stop)}. Nic nie wyslano.')
+            return 4
+        pw = [f'{z["id"]}: {"; ".join(stan_p0(z, przyjeta, rundy, argv))}' for z in wyb if stan_p0(z, przyjeta, rundy, argv)]
+        if pw:
+            print(f'ODMOWA: {" | ".join(pw)}. Nic nie wyslano.')
+            return 2
+    else:   # cala paczka: klatki gotowe; zalezne bez przyjetego wejscia, warunkowe i juz wygenerowane tej rundy pomijamy
+        zrobione = {w.get('id') for w in rj.get('wpisy', []) if w.get('temat') == TEMAT_P0 and w.get('status', 'ok') == 'ok'}
+        wyb, pomin = [], []
+        for z in sorted((z for z in dp['zlecenia'] if z['paczka'] == pacz), key=lambda x: x['kolejnosc']):
+            if z['id'] in zrobione:
+                pomin.append(f'{z["id"]} (juz wygenerowana w tej serii: kolejna runda tylko przez --tylko)')
+            elif stan_p0(z, przyjeta, rundy, argv):
+                pomin.append(f'{z["id"]} ({"; ".join(stan_p0(z, przyjeta, rundy, argv))})')
+            else:
+                wyb.append(z)
+        for x in pomin:
+            print('POMINIETA:', x)
+        if not wyb:
+            print('Brak klatek do wygenerowania w tej paczce. Nic nie wyslano.')
+            return 0
     dlugie = [f"{z['id']} ({z['slowa']} slow)" for z in wyb if z['za_dlugi']]
     if dlugie:
         print(f'ODMOWA: prompt dluzszy niz limit {LIMIT_SLOW} slow: {", ".join(dlugie)}. Nic nie wyslano.')
         return 2
-    nieprz = [f"{z['id']}:{r['id']}" for z in wyb for r in z['referencje'] if not r['odbior']]
-    if nieprz:
-        print(f'ODMOWA: pilot wymaga przyjetych referencji; bez odbioru: {", ".join(nieprz)}. Nic nie wyslano.')
-        return 2
-    poza = [x for x in tylko if x not in PILOT]
-    if poza:
-        print(f'ODMOWA: pilot tylko z listy w kodzie ({", ".join(PILOT)}); spoza listy: {", ".join(poza)}. Nic nie wyslano.')
-        return 2
-    bram = [f'{z["id"]}: {x}' for z in wyb for x in bramka_ref(z)]
-    if bram:
-        print(f'ODMOWA: bramka ECHO-259 (referencje, {PRZYJETE} i inwentarz): {"; ".join(bram)}. Nic nie wyslano.')
-        return 2
-    bledy = kontrola(d)
+    bledy = kontrola(d) + kontrola_p0(dp)
     if bledy:
         print(f'ODMOWA: zlecenia niekompletne ({len(bledy)} bledow; uruchom dry-run). Nic nie wyslano.')
         return 2
@@ -1110,42 +1255,34 @@ def generuj(argv):
         a, n, _ = ECHO_259_ZRODLO
         print(f'ODMOWA: ECHO-259 ({a}:{n}): generacja czeka na zatwierdzenie kompletu referencji. Nic nie wyslano.')
         return 2
+    wejscia_zal = {}
+    for z in wyb:
+        for x in z['zal']:
+            p = przyjeta[x[4:]]
+            if not os.path.isfile(os.path.join(REPO, p)):
+                print(f'ODMOWA: --przyjeta {x[4:]}={p}: plik nie istnieje. Nic nie wyslano.')
+                return 2
+            wejscia_zal[x] = {'plik': p, 'sha256': sha256(p)}
     suma = round(sum(z['koszt_usd'][MODEL] for z in wyb), 6)
-    rj, wydane = rejestr()
-    if suma > LIMIT_PILOTA_USD + 1e-9:
-        print(f'ODMOWA: pilot {suma:.3f} USD > limit pilota {LIMIT_PILOTA_USD} USD (ECHO-258). Nic nie wyslano.')
-        return 2
-    if wydane + suma > LIMIT_LACZNY_USD + 1e-9:
-        print(f'ODMOWA: rejestr {wydane:.3f} + biezace {suma:.3f} USD > limit laczny {LIMIT_LACZNY_USD} USD (ECHO-254). Nic nie wyslano.')
-        return 2
-    if suma > lim + 1e-9:
+    if lim is not None and suma > lim + 1e-9:
         print(f'ODMOWA: szacunek {suma:.3f} USD > --limit-usd {lim}. Nic nie wyslano.')
         return 3
-    if MODEL != '5.5':
-        print(f'UWAGA: endpoint dla {MODEL} to ZALOZENIE: {MODELE[MODEL].get("endpoint_zrodlo")}.')
-    wyj = os.path.join(REPO, WYNIKI_PILOTA)
-    nazwa = lambda z: f'{z["id"]}_{MODEL}_v1.png'
-    jest = [nazwa(z) for z in wyb if os.path.exists(os.path.join(wyj, nazwa(z)))]
-    if jest:
-        print(f'ODMOWA: pliki juz istnieja (nigdy nie nadpisuje): {", ".join(jest)}. Nic nie wyslano.')
-        return 2
-    # EVAL_G_r1 U4: kazda wczesniejsza proba tej klatki i modelu w tym temacie blokuje ponowienie; wpis "blad"
-    # mozna ponowic tylko z jawnym --ponow; wpisu udanego nie ponawia nic.
-    for z in wyb:
-        wcz = [w for w in rj.get('wpisy', []) if w.get('id') == z['id'] and w.get('model') == MODELE[MODEL]['model']
-               and w.get('temat') == TEMAT_REJESTRU]
-        if any(w.get('status', 'ok') != 'blad' for w in wcz):
-            print(f'ODMOWA: {z["id"]} ma juz udany wpis w rejestrze ({TEMAT_REJESTRU}). Nic nie wyslano.')
-            return 2
-        if wcz and '--ponow' not in argv:
-            print(f'ODMOWA: {z["id"]} ma w rejestrze nieudana probe ({len(wcz)}x "blad"); ponowienie tylko z jawnym --ponow. '
-                  'Nic nie wyslano.')
-            return 2
-    import base64, time, urllib.request  # dopiero tu: siec tylko w sciezce platnej
+    print(f'Rejestr przed: {wydane:.3f} USD; ta seria: {suma:.3f} USD (bez limitu lacznego, ECHO-280); klatek {len(wyb)}')
+    wyj = os.path.join(REPO, WYNIKI_P0)
+    import base64, time, urllib.request   # dopiero tu: siec tylko w sciezce platnej
     os.makedirs(wyj, exist_ok=True)
     for z in wyb:
+        r_ = liczniki_rund().get(z['id'], 0)
+        if r_ >= MAX_RUND:   # powtorne sprawdzenie tuz przed wyslaniem
+            print(f'STOP (ECHO-280): {z["id"]} wyczerpane {r_}/{MAX_RUND} rund.')
+            return 4
+        nazwa = f'{z["id"]}_{MODEL}_r{r_ + 1}.png'
+        out = os.path.join(wyj, nazwa)
+        if os.path.exists(out):
+            print(f'ODMOWA: plik {nazwa} juz istnieje (nigdy nie nadpisuje). Przerwano.')
+            return 2
         img = []
-        for o in z['obrazy_zadania']:
+        for o in [r for r in z['referencje']] + [wejscia_zal[x] for x in z['zal']]:
             mime = 'png' if o['plik'].endswith('.png') else 'jpeg'
             with open(os.path.join(REPO, o['plik']), 'rb') as f:
                 img.append(f'data:image/{mime};base64,' + base64.b64encode(f.read()).decode())
@@ -1153,14 +1290,15 @@ def generuj(argv):
                 'watermark': False, 'output_format': 'png', 'image': img}
         req = urllib.request.Request(MODELE[MODEL]['endpoint'], data=json.dumps(body).encode(),
                                      headers={'Content-Type': 'application/json', 'Authorization': AUTH})
-        try:   # jedna proba; blad przerywa partie, bez ponawiania (raport INFRA)
+        runda = licznik_zapisz(z['id'])   # licznik rosnie przed wyslaniem; nie ma sciezki zmniejszajacej
+        try:   # jedna proba na klatke; blad przerywa serie, bez ponawiania
             r = json.loads(urllib.request.urlopen(req, timeout=300).read())
             dane = base64.b64decode(r['data'][0]['b64_json'])
         except Exception as e:
             info = e.read().decode('utf-8', 'replace')[:400] if hasattr(e, 'read') else ''
-            print(f'PRZERWANO PARTIE na {z["id"]}: {type(e).__name__} {getattr(e, "code", "")} {info}')
-            rj.setdefault('wpisy', []).append({'id': z['id'], 'model': MODELE[MODEL]['model'], 'pilot': True,
-                                               'temat': TEMAT_REJESTRU, 'tryb': 'od_nowa', 'status': 'blad',
+            print(f'PRZERWANO SERIE na {z["id"]}: {type(e).__name__} {getattr(e, "code", "")} {info}')
+            rj.setdefault('wpisy', []).append({'id': z['id'], 'model': MODELE[MODEL]['model'], 'pilot': False, 'temat': TEMAT_P0,
+                                               'tryb': 'przejecie', 'status': 'blad', 'runda': runda,
                                                'blad': f'{type(e).__name__} {getattr(e, "code", "")}'.strip(),
                                                'czas': time.strftime('%Y-%m-%d %H:%M:%S'), 'usd': 0.0, 'plik': None,
                                                'uwaga': 'koszt nieznany; 0 USD w sumie rejestru, do sprawdzenia w panelu'})
@@ -1168,17 +1306,17 @@ def generuj(argv):
                 json.dump(rj, f, ensure_ascii=False, indent=1)
                 f.write('\n')
             return 5
-        out = os.path.join(wyj, nazwa(z))
         with open(out, 'xb') as f:   # 'x': nigdy nie nadpisuje
             f.write(dane)
         rel = os.path.relpath(out, REPO)
-        rj.setdefault('wpisy', []).append({'id': z['id'], 'model': MODELE[MODEL]['model'], 'pilot': True, 'temat': TEMAT_REJESTRU,
-                                           'tryb': 'od_nowa', 'status': 'ok', 'sha256': sha256(rel), 'czas': time.strftime('%Y-%m-%d %H:%M:%S'),
+        rj.setdefault('wpisy', []).append({'id': z['id'], 'model': MODELE[MODEL]['model'], 'pilot': False, 'temat': TEMAT_P0,
+                                           'tryb': 'przejecie', 'status': 'ok', 'runda': runda, 'paczka': z['paczka'],
+                                           'sha256': sha256(rel), 'czas': time.strftime('%Y-%m-%d %H:%M:%S'),
                                            'usd': z['koszt_usd'][MODEL], 'plik': rel})
         with open(os.path.join(REPO, REJESTR), 'w', encoding='utf-8') as f:
             json.dump(rj, f, ensure_ascii=False, indent=1)
             f.write('\n')
-        print(rel, sha256(rel))
+        print(rel, sha256(rel), f'runda {runda}/{MAX_RUND}')
     return 0
 
 

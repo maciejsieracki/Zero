@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K2_okna.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K2_v2.jpg",
+ "sha256_zrodla": "8981b7b6603a1fb2ea190a1ef95e92199b24b3fae8d172529924b7829d1379da",
+ "ramka_x0_y0_x1_y1": [
+  560,
+  70,
+  1760,
+  745
+ ],
+ "rozmiar": [
+  1200,
+  675
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "lab K2: dwa okna z jednym filarem i stolik z lampa (UJ8-13)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "8445eb1fcaa0d5d058bc24b87b96582f34297ce0ac1e9ec67bea3881c5cbb773"
+}

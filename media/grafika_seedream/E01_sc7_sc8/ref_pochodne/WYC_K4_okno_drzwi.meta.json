@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K4_okno_drzwi.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K4_v3.jpg",
+ "sha256_zrodla": "7bc14ee78db8e66c96e41b5ec9d750968263ad3a295237ef0abcc0556ba292c8",
+ "ramka_x0_y0_x1_y1": [
+  640,
+  200,
+  1910,
+  914
+ ],
+ "rozmiar": [
+  1270,
+  714
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "lab K4: skraj okna, sciana i drzwi (UJ8-11)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "8d6d805ab0b9fa7b41de85efc14a92d59f993f4de9152693bacd89006373d0a9"
+}

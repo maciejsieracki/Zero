@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M09_tablica_A.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_glowny.jpg",
+ "sha256_zrodla": "ad7fd961cb01f482026fd932ac35f9bdade2195261a6551e63f6118d5f41f1d3",
+ "ramka_x0_y0_x1_y1": [
+  430,
+  200,
+  1510,
+  808
+ ],
+ "rozmiar": [
+  1080,
+  608
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "tablica w stanie A z pólka (UJ8-01)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "7bd7a78a89b33f6ce3392ad47552c67edf8f112be4269a3b00ea89f053640215"
+}

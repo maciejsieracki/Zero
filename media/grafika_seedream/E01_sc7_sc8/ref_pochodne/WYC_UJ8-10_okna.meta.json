@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_UJ8-10_okna.png",
+ "pochodna": true,
+ "zrodlo": "media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png",
+ "sha256_zrodla": "eed8e95ee368bf5ce1e93d4d1c1f303346ae299a811557bdd977b7ca62e5b474",
+ "ramka_x0_y0_x1_y1": [
+  0,
+  0,
+  960,
+  540
+ ],
+ "rozmiar": [
+  960,
+  540
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "przyjety UJ8-10: tylko proporcja filara do okien (UJ8-04), bez twarzy",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "13a24f0efb96b8b20771e707c9f565c8fa6d73ef398d28c0425d87837726ad4d"
+}

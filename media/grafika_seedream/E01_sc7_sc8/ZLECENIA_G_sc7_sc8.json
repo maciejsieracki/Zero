@@ -3,9 +3,7 @@
  "runda": 2,
  "zrodlo_fix": "G",
  "model_generacji": "5.5",
- "pilot": [
-  "UJ8-16_START"
- ],
+ "pilot": [],
  "limit_slow": 650,
  "limit_slow_zrodlo": "EVAL_G_r1 U1: brak limitu Seedream w repo (ryzyko obciecia); limit wlasny, kod 2",
  "kolejnosc_promptu": [
@@ -387,7 +385,7 @@
  "echo_259": {
   "bramka": "generacja czeka na komplet referencji",
   "zrodlo": "autobot/DECYZJE.md:1703",
-  "zdjeta": null
+  "zdjeta": "autobot/DECYZJE.md:1797 (ECHO-263: Q103 = A, komplet referencji przyjety; P0 ECHO-279, plan: brakujacych referencji nie ma)"
  },
  "zlecenia": [
   {
@@ -432,6 +430,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:277",
    "zrodlo_negatywu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:283",
    "podstawienia": [
@@ -552,6 +551,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:292",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:297",
    "podstawienia": [
@@ -732,16 +732,13 @@
      "sha256": "75f84bfe8cf46417923968b0b96f918c87f73b1eb87dcd27abdbc0dc145c5c25"
     }
    ],
-   "blokada": {
-    "powod": "wylaczona z generacji do tematu SEEDREAM-UJ8-03-PRZEKLAD (1ae0e85)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:308",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "uwaga": "prompt nie jest budowany, bo klatka jest zablokowana w kodzie"
   },
   {
@@ -788,6 +785,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:353",
    "zrodlo_negatywu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:361",
    "podstawienia": [
@@ -957,6 +955,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": false,
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:364",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:369",
    "podstawienia": [
@@ -1151,6 +1150,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:422",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:427",
    "podstawienia": [
@@ -1325,16 +1325,13 @@
      "sha256": "ad2130efccd3ebf5dea73750e47547ffe43ecf13e4027cecaf4917430502605a"
     }
    ],
-   "blokada": {
-    "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "uwaga": "tryb drobnych poprawek (obraz GPT + FIX z G); prompt powstaje dopiero po zdjeciu DU-3 i dopisaniu przekladu EN wiersza G"
   },
   {
@@ -1381,6 +1378,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:432",
    "zrodlo_negatywu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:442",
    "podstawienia": [
@@ -1538,16 +1536,13 @@
      "sha256": "539b5e44d685cb54219e4a428ca64bc9df532773c8b1b68d95b5f6f93e5db465"
     }
    ],
-   "blokada": {
-    "powod": "Seedream NIE: edycja lokalna (1d48255 pkt 3)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:314",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
-   "pilot": false
+   "pilot": false,
+   "zastapiona_przez_P0": true
   },
   {
    "klatka": "UJ8-13 START",
@@ -1571,16 +1566,13 @@
      "sha256": "6d7737e872f395aa7c5b39b1c84d27fe02da56b0161d70f8784f869ac29621d2"
     }
    ],
-   "blokada": {
-    "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "uwaga": "tryb drobnych poprawek (obraz GPT + FIX z G); prompt powstaje dopiero po zdjeciu DU-3 i dopisaniu przekladu EN wiersza G"
   },
   {
@@ -1614,7 +1606,8 @@
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
-   "pilot": false
+   "pilot": false,
+   "zastapiona_przez_P0": false
   },
   {
    "klatka": "UJ8-15 START",
@@ -1638,16 +1631,13 @@
      "sha256": "8eb927c00c929e95346055f8d03c508615f19ac48e642591dfb25f4da75836f8"
     }
    ],
-   "blokada": {
-    "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "uwaga": "tryb drobnych poprawek (obraz GPT + FIX z G); prompt powstaje dopiero po zdjeciu DU-3 i dopisaniu przekladu EN wiersza G"
   },
   {
@@ -1672,11 +1662,7 @@
      "sha256": "582565ae43e7de81f58e7d1fe2c58bd5eec5dbf8e1c1b9ac0025a5135087a178"
     }
    ],
-   "blokada": {
-    "powod": "w kolejce grafika (tabela A, paczka 02 de4b822): pilot wstrzymany do potwierdzenia grafika",
-    "zrodlo": "media/grafika_brief/INSTRUKCJA_DLA_CZATU.md:109",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": "MODE: new picture from this text; attached images are references, not drafts.\nREQUIRED (overrides the description): Both wooden chairs stand about one and a half metres from the blackboard wall. Vera wears black flat shoes without heels, not pumps. Marek's mouth is closed, lips together, drawn at its natural full width. Layout: the blackboard along the LEFT frame edge, two windows, the closed door (hinges left, handle right), the laboratory bench frame-RIGHT. Marek's hands rest on the pile of paper sheets. The long bench with drawers stands ONLY along the west wall, frame-RIGHT near the camera; no bench on the door wall. Free floor about one and a half metres from the chairs to the bench; a clear path from Vera's chair to the door. ONE white and ONE yellow chalk stick lie on the blackboard ledge.\nIMAGES: 1) the laboratory (look only, not its camera or layout). 2) the same laboratory from this camera corner: blackboard at the left edge, windows, lamp table and door; not the bench position or the chairs. 3) the chalk drawing on the blackboard only, not its camera or chalk sticks. 4) Vera reference (face, hair, clothes). 5) Marek reference (face, hair, clothes).\nDESCRIPTION: STYLE: modern Japanese anime/manga, clean line art, soft cel shading, detailed hand-painted feature-film anime backgrounds, natural semi-realistic proportions, muted natural colours, no photographic look; drawing style of the attached images. FORMAT: one single 16:9 landscape still, full frame. TIME AND LIGHT: Warsaw, about 29 years ago, late evening; only warm desk lamps, no overhead fluorescent lights; dark windows, night city lights; slightly warm-desaturated, faded warm-neutral palette (beige, faded gold, olive, matte brown) between cold and warm. No modern computers, no smartphones. PROPS IN THE LAB (exact counts): ONE green blackboard, abstract schematic of rectangles and arrows in white and yellow chalk, NO letters or numbers; ONE white and ONE yellow chalk stick; TWO plain wooden chairs about one and a half metres in front of the board, seats facing it, about half a metre apart; ONE loose pile of paper sheets on the long laboratory bench with drawers along the side wall; desk lamps; ONE plain smooth wooden door in the wall opposite the blackboard, lever handle on the RIGHT of the leaf seen from inside, hinges left, opening into the room. CAMERA K2: in the corner by the laboratory benches next to the LEFT end of the blackboard, looking diagonally back into the room; the blackboard runs along the LEFT edge of the frame; in the background two tall dark windows with night city lights and the wall with the closed wooden door. CHARACTERS: Marek, about 41 (the man in the attached Marek reference, same face and clothes): clean-shaven; short dark-brown slightly tousled hair; grey-olive shirt with a chest pocket, sleeves rolled up; black trousers; dark-grey shoes; no tie, glasses or jewellery. Vera, about 35 (the woman in the attached Vera reference, same face and clothes): tall, fair skin, no make-up; light-blond hair pinned back; navy top; dark-graphite straight trousers; no apron, no jewellery. SHOT: medium shot: Marek stands at the laboratory bench, turned to it, face in three-quarter view from the front-right, eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands; Vera sits farther away at the LEFT frame edge, softly out of focus, looking at him. Matter-of-fact face. RULES: EXACTLY TWO people in the whole frame, each appears ONCE; nobody close to the camera, no shoulder or head in the foreground. All mouths CLOSED, lips together; five fingers on each visible hand; sides are frame-left / frame-right (the viewer's); furniture is solid, nobody passes through it; papers and screens unreadable; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, Vera in the foreground",
    "obrazy_zadania": [
@@ -1705,7 +1691,8 @@
     "5.5": 0.075,
     "5.0-flash": 0.018
    },
-   "pilot": true,
+   "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:624",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:629",
    "podstawienia": [
@@ -1944,6 +1931,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:648",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:653",
    "podstawienia": [
@@ -2131,6 +2119,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:682",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:687",
    "podstawienia": [
@@ -2319,7 +2308,8 @@
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
-   "pilot": false
+   "pilot": false,
+   "zastapiona_przez_P0": false
   },
   {
    "klatka": "UJ8-21 START",
@@ -2377,6 +2367,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:754",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:759",
    "podstawienia": [
@@ -2563,16 +2554,13 @@
      "sha256": "d91d95f0057928b9f015a5d7e457713216311e63f92b06b95fc29fe41f757e3b"
     }
    ],
-   "blokada": {
-    "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "uwaga": "tryb drobnych poprawek (obraz GPT + FIX z G); prompt powstaje dopiero po zdjeciu DU-3 i dopisaniu przekladu EN wiersza G"
   },
   {
@@ -2597,16 +2585,13 @@
      "sha256": "ad9dced1136c45edb5ec1eb5d4e1c2ff08329817432f5bfef823418112c2221d"
     }
    ],
-   "blokada": {
-    "powod": "czeka na przyjecie UJ8-23 START v3",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:324",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "uwaga": "prompt nie jest budowany, bo klatka jest zablokowana w kodzie"
   },
   {
@@ -2631,16 +2616,13 @@
      "sha256": "c1a80f4fcf1ac4bf713e5761f1c110271f2f51ce7be7bd38e6e03d5d14d6dd99"
     }
    ],
-   "blokada": {
-    "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "uwaga": "tryb drobnych poprawek (obraz GPT + FIX z G); prompt powstaje dopiero po zdjeciu DU-3 i dopisaniu przekladu EN wiersza G"
   },
   {
@@ -2665,16 +2647,13 @@
      "sha256": "9a361ef24d798b4683569316378da627d9347adb0bdc6b67aad1c9b85b184a98"
     }
    ],
-   "blokada": {
-    "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "uwaga": "tryb drobnych poprawek (obraz GPT + FIX z G); prompt powstaje dopiero po zdjeciu DU-3 i dopisaniu przekladu EN wiersza G"
   },
   {
@@ -2699,16 +2678,13 @@
      "sha256": "84599290f2abaff8d9577b0406e77a5751311a5bda3204a91eeed2b94700aaef"
     }
    ],
-   "blokada": {
-    "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "uwaga": "tryb drobnych poprawek (obraz GPT + FIX z G); prompt powstaje dopiero po zdjeciu DU-3 i dopisaniu przekladu EN wiersza G"
   },
   {
@@ -2733,17 +2709,14 @@
      "sha256": "a2d3169b9f88736d9e341f0684aa4afabd2cc688e7ec984477ec1607f6cabf76"
     }
    ],
-   "blokada": {
-    "powod": "DU-3: edycja maska wstrzymana (bezpieczne zachowanie domyslne G)",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:342",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
    "pilot": false,
    "s3_telefon": "S3 (autobot/DECYZJE.md:1720; media/referencje/INWENTARZ_REF_sc7_sc8.md:71): czarny telefon, sluchawka wzdluz LEWEGO boku, spiralny przewod; obowiazuje w prompcie tej klatki po zdjeciu DU-3",
+   "zastapiona_przez_P0": true,
    "uwaga": "tryb drobnych poprawek (obraz GPT + FIX z G); prompt powstaje dopiero po zdjeciu DU-3 i dopisaniu przekladu EN wiersza G"
   },
   {
@@ -2768,11 +2741,7 @@
      "sha256": "ad6d1a167fb4d5907561deea7892c917bfa4bfc5ae5e1279917f3507a24c985e"
     }
    ],
-   "blokada": {
-    "powod": "pytania do wlasciciela: S4 dyzurna, S5 tylna sciana, przyjecie DYZURNA_30 (inwentarz par. 6 pkt 1, 2, 4)",
-    "zrodlo": "media/referencje/INWENTARZ_REF_sc7_sc8.md:78",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": "MODE: new picture from this text; attached images are references, not drafts.\nREQUIRED (overrides the description): Medium shot from the waist up: the duty officer at her own desk in the last row by the back wall, next to her own empty chair; three-quarter view, eyes to frame-LEFT. Background: the back wall with the long interior window, out of focus; the glass doors are outside the frame. In the background exactly two seated operators at the neighbouring desks, facing the camera. Every visible chair is occupied except her own. Clean backs of the monitors, continuous shoulder lines; monitor bezels without logos. Her mouth is closed, drawn at its natural full width.\nIMAGES: 1) the back wall of the dispatch room: look only, not its camera or layout. 2) sheet of dispatch-room views: look only, not its camera or layout. 3) duty-officer reference: her face, hair and clothes only, not the pose or background. 4) duty-officer reference, three-quarter view: face, hair, clothes only.\nDESCRIPTION: STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached input images; the woman and the room are painted in one single consistent style and light, as one scene. FORMAT: one single still 16:9 landscape image filling the whole frame edge to edge. TIME AND LIGHT: present day, Warsaw, late afternoon in a large power-grid dispatch control room, the same room as in the attached sheet of room views: cool working light of the room plus warm streaks of afternoon sunlight from the windows of the room, coming from the frame-LEFT side; the same warm sunlight touches the duty officer's hair and shoulder, so she shares the light of the room. LOCATION: the last row of desks, by the back wall of the room, in the left half of the room. Background: the back wall from the attached back-wall image, light-grey wall panels and ONE long interior window, softly out of focus; this part of the back wall is a closed wall with that interior window. CAMERA: static, at standing eye level, just in front of the last row, looking toward the back wall; the other rows of the room, Marta's console among them, lie behind the camera. CHARACTER: the duty officer, a woman of about 30 (the same woman as in the attached duty-officer images, same face): pleasant, attentive face, small nose, dark eyes, soft eyebrows; long dark-brown hair in a HIGH ponytail with a few strands at the face; a cream-white collared blouse; dark high-waisted trousers; black flat shoes; both hands empty. SHOT: medium shot from the waist up of the duty officer alone in the foreground, at her own desk in the last row. She stands next to her own black swivel office chair, body three-quarter toward the camera, head and eyes turned frame-LEFT toward the front of the room; arms hanging relaxed along her sides; calm, attentive face; mouth closed, lips together, the whole mouth clearly visible. In the lower part of the frame the near edge of HER OWN desk with HER OWN monitor (its plain dark back toward the camera), a keyboard with blank keys and one black desk telephone with its handset resting on the cradle. BACKGROUND PEOPLE: at the neighbouring desks of the same last row, exactly TWO seated operators, each at his or her own desk with its own monitor, each on his or her own chair, facing the camera, hands on the keyboard or mouse, eyes on their monitors, softly out of focus; adults in a grey sweater and a white shirt. RULES: EXACTLY ONE person in the foreground plus the two seated background operators, each person appearing ONCE; the space near the camera is clear; five fingers on each visible hand, two arms, two hands; upright posture; sides given as frame-left / frame-right; solid furniture; every surface, screen, key and paper shows plain unmarked texture or soft blurred shapes; static camera.\nAvoid: text, letters, numbers, logo, brand name on monitors, watermark, caption, speech bubble, panel border, black bars, photorealistic, photographic look, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, second person in the foreground, bowing, open mouth, walking, glass door, handset in hand, phone in hand, raised hand, wall telephone, wall-mounted phone, Marta, woman with a low bun, graphite zip jacket, empty workstation with a telephone, chair pushed away from an empty desk, row of desks in front of the camera, front wall, wall screen, green map, empty chair in the background, empty chair back, unoccupied desk in the background, operator with his back to the camera, operators facing the back wall, monitors at the back wall, standing person in the background, third background operator, second woman with a ponytail, man in a light-blue shirt, horizontal stripes on a monitor, stepped shoulder outline, patch seam, visible mask edge, medium-wide shot, full figure, tight close-up, pasted-in look, cut-out outline, flat frontal lighting, mismatched lighting, sharp background",
    "obrazy_zadania": [
@@ -2798,6 +2767,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:900",
    "zrodlo_negatywu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:906",
    "podstawienia": [
@@ -2968,6 +2938,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:1115",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:1120",
    "podstawienia": [
@@ -3100,11 +3071,7 @@
      "sha256": "98a05252f3135ba09d43e2a427fba4a43633cfb48e9f5cb9c13daa5518677eb7"
     }
    ],
-   "blokada": {
-    "powod": "pytania do wlasciciela: DU-1 Palac w oknie i rece Marty (inwentarz par. 6 pkt 3, 5)",
-    "zrodlo": "media/referencje/INWENTARZ_REF_sc7_sc8.md:82",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [
     {
      "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:331",
@@ -3140,6 +3107,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "d6": "zdjete: G pkt (g) i ECHO-224 (blokada HELD D6 nieaktualna)",
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:1152",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:1157",
@@ -3298,11 +3266,7 @@
      "sha256": "39933eb6c668cb4a2d78b1e49c1e0f6b2c0702a91702554f99b6584e2618922e"
     }
    ],
-   "blokada": {
-    "powod": "pytanie do wlasciciela: DU-1 Palac w oknie (inwentarz par. 6 pkt 3)",
-    "zrodlo": "media/referencje/INWENTARZ_REF_sc7_sc8.md:80",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": "MODE: new picture from this text; attached images are references, not drafts.\nREQUIRED (overrides the description): The fingers of her right hand are joined to the hand and to the raised right forearm. The cord is continuous; her mouth and the nearer cheek are visible. No recognisable building in the windows. Her mouth is closed.\nIMAGES: 1) Marta reference (accepted earlier frame, three-quarter view): her face, hair and graphite jacket, and the black desk telephone; not its camera or pose. 2) Marta reference (frame from an accepted earlier scene, standing): her figure, face, hair and jacket only, not its camera or background. 3) accepted earlier frame of the same room, Marta seen from behind: the desks, monitors and the black desk telephone, not its camera. 4) sheet of dispatch-room views: look only, not its camera or layout. 5) accepted frame of the same dispatch room with Marta: her look and the look of the room only, not its camera.\nDESCRIPTION: STYLE: modern Japanese anime/manga, clean line art, soft cel shading, detailed hand-painted feature-film anime backgrounds, natural semi-realistic proportions, muted natural colours, painted illustration look; drawing style of the attached images. FORMAT: one single still 16:9 landscape image filling the whole frame edge to edge as one continuous film frame. TIME AND LIGHT: present day, Warsaw, late afternoon: cool working light of a large power-grid dispatch control room plus warm streaks of afternoon sunlight from the large windows. THE DESK TELEPHONE MARTA ANSWERS: on the empty desk immediately to Marta's LEFT, at the LEFT end of that desk next to its left monitor, about twenty centimetres from the front edge: a black office desk telephone, the same model as on every desk of the room (as in the attached earlier frames of this room): a low, angled black base, the handset lying lengthwise on the hook along the LEFT side of the base, a black coiled spiral cord from the handset to the base, a keypad and a small grey display on the right part with plain blank keys, one small green line light. Marta's own desk keeps its own single black desk telephone next to her RIGHT monitor, in its place. CHARACTERS: Marta, 38 (the same woman as in the attached Marta reference, same face): her own feminine face, focused intelligent look, alert brown eyes; dark-brown hair pinned up in a LOW loose bun with a few loose strands framing the face; a dark-graphite loose zip-up jacket with a stand-up collar over a dark T-shirt; dark straight trousers; dark shoes. Her private phone stays inside her jacket pocket. SHOT: close-up from the shoulders up of Marta alone, three-quarter view turned frame-LEFT, level camera, from the same side as the wide shot of her at the empty desk (camera in the central aisle at the left end of the console), closer and more frontal; the room behind her (desks, operators, windows) completely out of focus. She holds the handset of the black desk telephone in her RIGHT hand at her RIGHT ear (the ear farther from the camera): only her fingers and the edge of the handset are visible behind her cheek, the coiled black cord hangs down toward the desk; her mouth and the cheek nearer the camera are fully visible. She listens, still, professional face, dry eyes, mouth closed. RULES: EXACTLY ONE person in the foreground, each person appears ONCE; the area near the camera is clear of people and objects; all mouths CLOSED, lips together; five fingers on each visible hand, two arms and two hands per person; upright posture; sides are given as frame-left / frame-right (the viewer's left and right); furniture is solid and every person stays clear of it; every screen, paper, keyboard and phone button shows plain blank texture or soft blurred shapes; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, open mouth, wall telephone, wall-mounted phone, phone on the wall, telephone on the front wall, two wall screens, mirrored room, map of Japan, red or orange map, standing extras, open glass door, handset at the left ear, hand covering the mouth, tears",
    "obrazy_zadania": [
@@ -3332,6 +3296,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "d6": "zdjete: G pkt (g) i ECHO-224 (blokada HELD D6 nieaktualna)",
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:1179",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:1184",
@@ -3518,6 +3483,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "d6": "zdjete: G pkt (g) i ECHO-224 (blokada HELD D6 nieaktualna)",
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:1206",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:1211",
@@ -3693,6 +3659,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "d6": "zdjete: G pkt (g) i ECHO-224 (blokada HELD D6 nieaktualna)",
    "zrodlo_opisu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:1233",
    "zrodlo_negatywu": "docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md:1238",
@@ -3841,16 +3808,13 @@
      "sha256": "60f473e59d3b9532f86d541de5e34584d9774fdd090119a618803c86f982a462"
     }
    ],
-   "blokada": {
-    "powod": "DU-2: domyslnie nie generowac",
-    "zrodlo": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md:335",
-    "zdjeta": null
-   },
+   "blokada": null,
    "konflikty": [],
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
-   "pilot": false
+   "pilot": false,
+   "zastapiona_przez_P0": true
   },
   {
    "klatka": "UJ9-16 START",
@@ -3896,6 +3860,7 @@
     "5.0-flash": 0.018
    },
    "pilot": false,
+   "zastapiona_przez_P0": true,
    "zrodlo_opisu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:967",
    "zrodlo_negatywu": "media/grafika_brief/POPRAWKI_PACZKA_01_sc7_sc8.md:973",
    "podstawienia": [
@@ -4026,7 +3991,8 @@
    "prompt": null,
    "obrazy_zadania": [],
    "koszt_usd": null,
-   "pilot": false
+   "pilot": false,
+   "zastapiona_przez_P0": false
   }
  ]
 }

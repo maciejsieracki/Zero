@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_UJ8-30_lodowka.png",
+ "pochodna": true,
+ "zrodlo": "media/grafika_wyniki/E01_sc7_sc8/eksporty_hd_paczka_01/E01_SC07_UJ8-30_start_1920x1080.png",
+ "sha256_zrodla": "4e9895fa1f5640b0e389d6846a1ab6e4a135434c10d05947bd92442d3995f920",
+ "ramka_x0_y0_x1_y1": [
+  960,
+  0,
+  1920,
+  540
+ ],
+ "rozmiar": [
+  960,
+  540
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "przyjety UJ8-30: lodowka, makata, krzeselko, bez osob (kuchnia lewa strona)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "fde077822da08a638a3d1b1b886c4d4bc9106c75e1341908ab008d392d0a0a2b"
+}
