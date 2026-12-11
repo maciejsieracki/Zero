@@ -22,6 +22,10 @@ Do wklejenia w prompt. Wpisy BG-xxx: `REJESTR_BLEDOW_GENERACJI_sc7_sc8.md`, `REJ
 - Wymogi karty (kadr, wzrok, skala, liczba osób i rekwizytów) oceniaj osobno od kosmetyki; nie spłaszczaj ich (BG-525).
 - Retusz oceniaj przy jasności x3; szukaj szwów i mglistych prostokątów (BG-016, 509).
 - Po zmianie bazy sprawdź klatki zależne (BG-512).
+- Wady pomijalne (ECHO-290/291): skala, kadr, gest, spojrzenie, drobny wyraz. Liczą się: układ pokoi, okna, drzwi, elementy stałe, wygląd osób, kostium, anatomia. Wymogi karty z pierwszej grupy zgłoś, ale nie odrzucaj klatki tylko z ich powodu.
+
+## Ścieżka zatwierdzenia
+- ECHO-314: każdy wytwór przechodzi pełną ścieżkę Operator, Evaluator, FC. Bez niej jest "niezatwierdzony" i nie trafia do właściciela jako gotowy.
 
 ## Orkiestrator
 - Zdjęcie dla właściciela zawsze z kontekstem: kto w kadrze, co się dzieje, na co patrzeć, co dobrze, co źle; zwykły język, bez ścieżek i ID (ECHO-306).

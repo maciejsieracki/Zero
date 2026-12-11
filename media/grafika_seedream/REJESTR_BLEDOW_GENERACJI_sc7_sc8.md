@@ -23,7 +23,7 @@ ECHO-313. Źródła: EVAL, FC, RAPORT_* w `E01_sc7_sc8/`, AUDYT_KOMPLETU_SC7-10.
 | BG-015 | Kadr i skala: zbyt szeroko, kamera nie wyżej, tablica w zbliżeniu | UJ8-04 r2, UJ9-08 r2, 13 | Kadr ignorowany | Ciaśniejszy kadr tak; "kamera wyżej" nie, 3/3 | Podaj wysokość kamery i plan; ref kadru |
 | BG-016 | Łaty i szwy po RL: szew pionowy, cyjanowy pas, plama półki, płaskie nogi | UJ8-12, 17, 28; UJ9-09 | Wypełnienie kopiuje kolor; kolejne RL pogłębiają | Wypełnienie z otoczenia + ziarno tak; trzeci retusz nie | Maks. 2 RL na klatkę; maska mała; sprawdź w 3x |
 | BG-017 | Runda płatna pogarsza lub nie zmienia | UJ8-08 r4, 24K r2, 29 r2; UJ9-13 r3 | Pełna regeneracja | Odrzucone; liczniki 3/3, wyjątek 6 rund | RL przed płatną rundą; zmieniaj jedną cechę |
-| BG-018 | Pilot Flash ignoruje układ i referencję, gubi stałe elementy, kreda | UJ8-08, 11, 17K, 23 | Słabsze trzymanie referencji | Zniknął tylko pas na spodniach | Nie używać do ujęć z kanonem pokoju |
+| BG-018 | Tryb próbny (tani) ignoruje układ i referencję, gubi stałe elementy, kreda | UJ8-08, 11, 17K, 23 | Słabsze trzymanie referencji | Zniknął tylko pas na spodniach | Nie używać do ujęć z kanonem pokoju |
 
 ## Najważniejsze
 

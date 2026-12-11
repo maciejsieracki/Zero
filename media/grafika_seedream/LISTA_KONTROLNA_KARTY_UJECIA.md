@@ -10,6 +10,8 @@ Skróty: BG = wpisy w `REJESTR_BLEDOW_GENERACJI_sc7_sc8.md` (001-018) i `REJESTR
 5. **Ułożenie rąk i telefonu:** rola lewej i prawej dłoni; telefon ekranem w dół lub od kamery; poza dłoni prosta (BG-012, 510).
 6. **Wymiary z bazy:** zmierz pas podłogi i skalę w obrazie bazowym przed napisaniem karty; karta nie może być sprzeczna z przyjętą bazą (BG-010, 502, 527).
 7. **Kierunek wzroku i ustawienie pary** względem stałego mebla, nie "obok siebie" (BG-013, 514).
+8. **Kreda i gąbka na półce:** podaj ich dokładną liczbę ("jedna gąbka, najwyżej dwa kawałki kredy") i pustą resztę półki; nadmiar i druga gąbka wracają (BG-001).
+9. **Obce osoby i nogi w kadrze:** "nikogo poza X"; pod biurkiem i za krzesłem pusta wykładzina, kadr ciasny (BG-003, 500).
 
 ## Referencje przed opisem słownym
 - Obraz odniesienia jest silniejszy niż tekst. Pierwsza referencja: baza pokoju; do niej tablica, drzwi, okna, kuchenka jako osobne obrazy (BG-006, 009, 004, 005, 008).
