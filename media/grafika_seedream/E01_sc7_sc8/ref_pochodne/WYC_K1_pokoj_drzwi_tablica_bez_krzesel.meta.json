@@ -1,0 +1,10 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K1_pokoj_drzwi_tablica_bez_krzesel.png",
+ "pochodna": true,
+ "zrodlo": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K1_pokoj_drzwi_tablica.png",
+ "operacja": "lokalne retuszowanie (OpenCV inpaint) dwoch krzesel w prawym dolnym rogu; bez nadpisania zrodla; 0 USD",
+ "po_co": "UJ8-09_START r3: uklad K1 (drzwi z lewej, tablica z prawej) bez sugestii drugiego krzesla; retusz miekki, tlo i tak rozmyte",
+ "sha256": "8831ed865f0ebc5e0be27ccdd53edab4cfe533a5a7b10c72035e23bf1d41c478",
+ "sha256_zrodla": "07212ad796a85e92d22ba3779e232cdd083e3a510b3b6ed56a78bba034327e9c",
+ "decyzja": "UJ8-09_START runda 3 (EVAL r2 + r2_lokalny); 0 USD"
+}
