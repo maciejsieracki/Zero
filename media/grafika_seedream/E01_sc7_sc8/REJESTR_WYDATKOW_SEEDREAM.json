@@ -3580,6 +3580,34 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_ekran_B_v1.png",
    "wejscia": 0,
    "uwaga": "ECHO-335; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ9-04_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 3,
+   "paczka": "D",
+   "sha256": "6742bef0d9b7fd01da4e0ca1c9f721e97079f6e53d5f35a619166cc0bea2db23",
+   "czas": "2026-12-11 20:23:24",
+   "usd": 0.067,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-04_START_5.5_r3.png"
+  },
+  {
+   "id": "UJ9-07_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 3,
+   "paczka": "D",
+   "sha256": "74cf60ae1f8805a95d12fcc19fb451d89919f40ed6a9eb3d0b2fecf06e78b476",
+   "czas": "2026-12-11 20:24:05",
+   "usd": 0.067,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-07_START_5.5_r3.png"
   }
  ]
 }

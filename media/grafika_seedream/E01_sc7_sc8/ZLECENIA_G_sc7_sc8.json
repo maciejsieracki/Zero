@@ -162,7 +162,7 @@
    "istnieje": true,
    "rola": "accepted frame of the same kitchen: look only, not its camera or people",
    "odbior": [
-    "media/E01_wspolne/bramka_klatek.py:22"
+    "media/E01_wspolne/bramka_klatek.py:51"
    ],
    "odbior_wymagany": 1
   },
@@ -172,7 +172,7 @@
    "istnieje": true,
    "rola": "accepted frame of the same kitchen: look only, not its camera or people",
    "odbior": [
-    "media/E01_wspolne/bramka_klatek.py:25"
+    "media/E01_wspolne/bramka_klatek.py:54"
    ],
    "odbior_wymagany": 1
   },
@@ -182,7 +182,7 @@
    "istnieje": true,
    "rola": "accepted frame of the same kitchen: look only, not its camera or people",
    "odbior": [
-    "media/E01_wspolne/bramka_klatek.py:28"
+    "media/E01_wspolne/bramka_klatek.py:57"
    ],
    "odbior_wymagany": 1
   },
@@ -192,7 +192,7 @@
    "istnieje": true,
    "rola": "accepted frame of the same kitchen: look only, not its camera or people",
    "odbior": [
-    "media/E01_wspolne/bramka_klatek.py:31"
+    "media/E01_wspolne/bramka_klatek.py:60"
    ],
    "odbior_wymagany": 1
   },
@@ -214,7 +214,7 @@
    "istnieje": true,
    "rola": "accepted frame of the same dispatch room with Marta: her look and the look of the room only, not its camera",
    "odbior": [
-    "media/E01_wspolne/bramka_klatek.py:34"
+    "media/E01_wspolne/bramka_klatek.py:63"
    ],
    "odbior_wymagany": 1
   },
@@ -1811,7 +1811,7 @@
      "tekst_en": "The long bench with drawers stands ONLY along the west wall, frame-RIGHT near the camera; no bench on the door wall."
     },
     {
-     "zrodlo": "docs/produkcja/wideo/KARTY_UJEC_P2.md:166",
+     "zrodlo": "docs/produkcja/wideo/KARTY_UJEC_P2.md:175",
      "fragment_zrodla": [
       "blatu zachodniego ok. 1,5 m",
       "od krzesła Very do drzwi"
@@ -2491,7 +2491,7 @@
      "sha256": "a6eba8784608a11927c6b3fe687ce2c0d9949d76c824f33e1bdd533c2e1d1470",
      "rola": "accepted frame of the same kitchen: look only, not its camera or people",
      "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:22"
+      "media/E01_wspolne/bramka_klatek.py:51"
      ],
      "istnieje": true
     },
@@ -2501,7 +2501,7 @@
      "sha256": "18ef01cd62324d4ea55da805c46d82853e8fc37f721f636f0f463345073e3149",
      "rola": "accepted frame of the same kitchen: look only, not its camera or people",
      "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:25"
+      "media/E01_wspolne/bramka_klatek.py:54"
      ],
      "istnieje": true
     },
@@ -2511,7 +2511,7 @@
      "sha256": "a4c39a0cf887a460a7c6fb3fc982da6c0ae79ca403c76978742df039c61e630b",
      "rola": "accepted frame of the same kitchen: look only, not its camera or people",
      "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:28"
+      "media/E01_wspolne/bramka_klatek.py:57"
      ],
      "istnieje": true
     },
@@ -2521,7 +2521,7 @@
      "sha256": "4e9895fa1f5640b0e389d6846a1ab6e4a135434c10d05947bd92442d3995f920",
      "rola": "accepted frame of the same kitchen: look only, not its camera or people",
      "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:31"
+      "media/E01_wspolne/bramka_klatek.py:60"
      ],
      "istnieje": true
     }
@@ -3038,7 +3038,7 @@
      "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e",
      "rola": "accepted frame of the same dispatch room with Marta: her look and the look of the room only, not its camera",
      "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:34"
+      "media/E01_wspolne/bramka_klatek.py:63"
      ],
      "istnieje": true
     }
@@ -3233,7 +3233,7 @@
      "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e",
      "rola": "accepted frame of the same dispatch room with Marta: her look and the look of the room only, not its camera",
      "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:34"
+      "media/E01_wspolne/bramka_klatek.py:63"
      ],
      "istnieje": true
     }
@@ -3420,7 +3420,7 @@
      "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e",
      "rola": "accepted frame of the same dispatch room with Marta: her look and the look of the room only, not its camera",
      "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:34"
+      "media/E01_wspolne/bramka_klatek.py:63"
      ],
      "istnieje": true
     }
@@ -3596,7 +3596,7 @@
      "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e",
      "rola": "accepted frame of the same dispatch room with Marta: her look and the look of the room only, not its camera",
      "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:34"
+      "media/E01_wspolne/bramka_klatek.py:63"
      ],
      "istnieje": true
     }
@@ -3769,7 +3769,7 @@
      "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e",
      "rola": "accepted frame of the same dispatch room with Marta: her look and the look of the room only, not its camera",
      "odbior": [
-      "media/E01_wspolne/bramka_klatek.py:34"
+      "media/E01_wspolne/bramka_klatek.py:63"
      ],
      "istnieje": true
     }
