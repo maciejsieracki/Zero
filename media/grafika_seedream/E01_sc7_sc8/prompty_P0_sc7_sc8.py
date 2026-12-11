@@ -19,7 +19,6 @@ W = 'media/grafika_wyniki/E01_sc7_sc8/'
 LAYOUT = 'room crop: use only its camera angle, wall layout and furniture positions; it holds no people'
 
 REF = {   # id -> (plik, rola EN)
-    'K1_POKOJ_BK': (RP + 'WYC_K1_pokoj_drzwi_tablica_bez_krzesel.png', 'laboratory room crop, the layout authority, wins over wording: brown door with dark frame in the plain wall at the left, blackboard at the right; no chair, no people'),
     'K1_TAB': (RP + 'WYC_K1_tablica_krzesla.png', 'laboratory crop from the camera corner by the windows (blackboard at the right, chairs, bench, closed door): ' + LAYOUT),
     'K1_POKOJ': (RP + 'WYC_K1_pokoj_drzwi_tablica.png', 'laboratory room crop, the layout authority, wins over wording: brown door with dark frame at the left, bench with lamp at the back, blackboard at the right, two chairs; windows are behind this camera; no people'),
     'K1_BLAT': (RP + 'WYC_K1_blat.png', 'laboratory bench crop: brown drawer cabinets under a light-grey worktop, one lamp; look of the bench only'),
@@ -83,9 +82,6 @@ ROOM = {
                'metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half '
                'metres from the chairs to the bench; exactly ONE pile of papers on the bench; '
                'the left wall is plain with exactly ONE closed door, leaf and frame in polished brown wood, never white; the back wall has only the bench and its lamp.'),
-    'lab_K1_bk': ('ROOM: exactly ONE green blackboard at the right edge of the frame with an abstract schematic of rectangles and arrows in white and '
-                  'yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick on its ledge; behind the person only a plain wall with exactly ONE closed door at frame-LEFT, '
-                  'leaf and frame in polished brown wood, never white; no window, no bench, no furniture and no chair in the frame.'),
     'lab_K3': ('ROOM (image 1 wins over words): exactly ONE green blackboard; windows ONLY on the right side of the blackboard wall, none at its left; the door is outside the frame; '
                'exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs stand side by side in the middle about one and a half metres in front of the board, seats facing it; '
                'the long bench with its lamp stands ONLY along the west wall, at the left, about one and a half metres from the chairs to the bench.'),
@@ -188,15 +184,12 @@ f('UJ8-05-06_START', 'A', 'lab', 'K1b', ['K1_POKOJ', 'TABLICA_B', 'VERA', 'MAREK
   'wooden chairs stand side by side, one slightly behind the other, both clearly visible between the characters and the bench, as in image 1; never one chair. Windows are behind the camera and NOT visible; the left wall of the frame is a plain wall with the ONE closed door nearer the camera. '
   'Focused faces, mouths closed.',
   'extra door, second door, window in frame, second white chalk, view from above')
-f('UJ8-09_START', 'A', 'lab', 'K1b', ['K1_POKOJ_BK', 'VERA'], 'V',
-  'SHOT: close-up of Vera alone, framed from the chest up, three-quarter view, looking frame-RIGHT toward Marek, who is outside the frame. Her head is in the '
-  'middle of the frame and her navy top with the round neckline fills the lower half of the picture. Calm, curious face, mouth closed. '
-  'Behind her the plain wall: the brown door at frame-LEFT, and at the RIGHT edge of the frame the edge of the blackboard (state B) with its ledge. '
-  'Only Vera is in the frame, nobody else: no legs, no shoes, no silhouette of Marek. There is NO chair in the frame: no chair at all, no chair back, no seat, no shadow of one. '
-  'No window in the frame; the background is softly out of focus.',
-  'chair, two chairs, second chair, empty chair, chair back, window, bench, Marek, legs, shoes, trousers, headless figure, second person, shadow of a chair',
-  roomk='lab_K1_bk', light='lab_K1_bw',
-  uwaga='G: drobna/DU-3; r3 (ostatnia): ref bez krzesel (WYC_K1_pokoj_drzwi_tablica_bez_krzesel), kadr chest up z topem w dolnej polowie, bez okna i krzesel (EVAL_UJ8-09_START_r2 + _r2_lokalny)')
+f('UJ8-09_START', 'A', 'lab', 'K1b', ['K1_POKOJ', 'VERA'], 'V',
+  'SHOT: close-up of Vera alone from the chest up, seated on her wooden chair, three-quarter view, looking frame-RIGHT toward Marek, who is outside the '
+  'frame. Calm, curious face, mouth closed. Only Vera is in the frame: no legs, no shoes and no silhouette of Marek, nobody else at all. Her chair is the ONLY chair visible; no second chair, no empty chair and no shadow of one in the frame. '
+  'Behind her only the empty floor and the bench (the desk), softly out of focus. The blackboard edge at the right, state B.',
+  'second chair, empty chair, Marek, legs, shoes, trousers, headless figure, second person, shadow of a chair',
+  uwaga='G: drobna/DU-3; plan: od nowa; opcja najpierw edycja lokalna 0 USD (poza zakresem P0); r2: tylko Vera, bez nog/butow Marka (EVAL_UJ8-09_START_r1)')
 f('UJ8-12_START', 'A', 'lab', 'K1', ['K1_BLAT', 'VERA'], 'V',
   'SHOT: close-up of Vera alone, head and shoulders, seated, three-quarter view, looking frame-RIGHT at Marek, who is outside the frame; quiet, serious '
   'face, mouth closed, the whole mouth clearly visible. The BENCH behind her: one continuous run of brown wooden drawer cabinets with small metal pulls '
