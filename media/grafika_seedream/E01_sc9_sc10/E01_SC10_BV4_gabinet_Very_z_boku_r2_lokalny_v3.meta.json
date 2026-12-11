@@ -1,0 +1,134 @@
+{
+  "klatka": "E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v3",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV_wspolny_v3.py",
+  "opis": "wspolny grading BV1-BV4 (te same parametry): sciany chlodny krem, podloga chlodny braz-szary, sufit neutralny; korytarz i reszta tylko lekki ton; zamalowany trzeci prostokat (dwa jasniejsze prostokaty i jedna ramka zostaja)",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2.png",
+  "wejscie_sha256": "2eedcd1c89684b5f05c1afe1e8b4f4caa329a870c0d9cafca2220d0aafc47bb1",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v3.png",
+  "wyjscie_sha256": "f04b292acdcddf092992b7f55ba561d085fd50a95d2e2d0ce6b0aa801224afa9",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v3_maska.png",
+  "maska_sha256": "f43bc6dec61ae4537355d636cf96f0d3faab2293c51d2a9b9fb4b956d3bf7a88",
+  "maska_kodowanie": "255 = powierzchnie (sciany, podloga, sufit, korytarz) i obszar zamalowania prostokata; 128 = reszta kadru z lekkim tonem (meble, drzwi, szyba, polka, pudla, walizka, ramki, lampa, listwy); 0 = bez zmian",
+  "bbox_x0y0x1y1": [
+    0,
+    0,
+    2560,
+    1440
+  ],
+  "piksele_maski_255": 2405103,
+  "piksele_maski_128": 1281297,
+  "piksele_poza_maska_0": 0,
+  "piksele_zmienione": 3018976,
+  "zmienione_poza_maska": 0,
+  "opis_pikseli_poza_maska": "maska 128 obejmuje cale dopelnienie powierzchni, wiec poza maska zostaja tylko piksele o zerowej zmianie (zaokraglenie 8 bit); zmienione_poza_maska powinno byc 0",
+  "bbox_zamalowania_prostokata_x0y0x1y1": [
+    514,
+    504,
+    699,
+    719
+  ],
+  "parametry_wspolne": {
+    "sciany": {
+      "L_cel": 73.0,
+      "L_przesuniecie_max": 10.0,
+      "L_wyblaklosc": 0.92,
+      "a_cel": 1.0,
+      "b_cel": 9.5,
+      "chroma_lokalna": 0.8,
+      "b_min": 5.0
+    },
+    "podloga": {
+      "L_cel": 55.5,
+      "L_przesuniecie_max": 10.0,
+      "L_wyblaklosc": 0.9,
+      "a_cel": 5.5,
+      "b_cel": 13.0,
+      "chroma_lokalna": 0.55,
+      "a_min": 2.5,
+      "b_min": 6.0
+    },
+    "sufit": {
+      "L_cel": 45.0,
+      "L_przesuniecie_max": 14.0,
+      "L_wyblaklosc": 1.0,
+      "a_cel": 0.3,
+      "b_cel": -0.5,
+      "chroma_lokalna": 0.8,
+      "b_min": -1.5
+    },
+    "korytarz": {
+      "a_mnoznik": 0.9,
+      "b_mnoznik": 0.85
+    },
+    "ton_reszty": {
+      "a_mnoznik": 0.97,
+      "b_mnoznik": 0.94
+    }
+  },
+  "srednia_Lab_wejscie_po_zamalowaniu": {
+    "sciany": [
+      67.06,
+      1.7,
+      13.05
+    ],
+    "podloga": [
+      49.7,
+      10.91,
+      21.72
+    ],
+    "sufit": [
+      42.77,
+      1.15,
+      0.95
+    ]
+  },
+  "piksele_powierzchni_pomiar": {
+    "sciany": 1312569,
+    "podloga": 411990,
+    "sufit": 206613
+  },
+  "rozmiar": [
+    2560,
+    1440
+  ],
+  "srednia_Lab_wynik": {
+    "sciany": [
+      72.9,
+      1.01,
+      9.48
+    ],
+    "podloga": [
+      55.4,
+      5.54,
+      13.07
+    ],
+    "sufit": [
+      44.88,
+      0.25,
+      -0.09
+    ]
+  },
+  "dE76_miedzy_obrazami": {
+    "sciany BV1-BV2": 0.03,
+    "sciany BV1-BV3": 0.03,
+    "sciany BV1-BV4": 0.02,
+    "sciany BV2-BV3": 0.02,
+    "sciany BV2-BV4": 0.02,
+    "sciany BV3-BV4": 0.01,
+    "podloga BV1-BV2": 0.01,
+    "podloga BV1-BV3": 2.41,
+    "podloga BV1-BV4": 0.02,
+    "podloga BV2-BV3": 2.4,
+    "podloga BV2-BV4": 0.01,
+    "podloga BV3-BV4": 2.39,
+    "sufit BV1-BV2": 0.11,
+    "sufit BV1-BV3": 0.12,
+    "sufit BV1-BV4": 0.2,
+    "sufit BV2-BV3": 0.17,
+    "sufit BV2-BV4": 0.1,
+    "sufit BV3-BV4": 0.24
+  }
+}
