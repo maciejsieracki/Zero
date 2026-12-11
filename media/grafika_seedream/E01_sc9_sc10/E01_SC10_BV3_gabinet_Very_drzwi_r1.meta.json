@@ -1,0 +1,30 @@
+{
+ "id": "BV3",
+ "runda": 1,
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r1.png",
+ "sha256": "33f615df8135be5988d245f9ead6a25bbe1edafe7fa88c367a76599d60caf98c",
+ "model": "dola-seedream-5-5-261028",
+ "size": "2560x1440",
+ "czas": "2026-12-11 13:36:54",
+ "refs": [
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV1_gabinet_Very_przed_r2.png",
+   "sha256": "da1767e8d1544ff3b02731b08f49e008ee675b2c662af9b0743a37c74859f18e"
+  },
+  {
+   "plik": "media/blokP1/referencje/zatwierdzone_klatki_S5/E01_S05_gabinet_K1_od_drzwi.jpg",
+   "sha256": "cbdb62927160519834cc39c1449555924649c96b13fce4c423f02617637fb5ee"
+  }
+ ],
+ "slowa": 590,
+ "prompt": "IMAGES: 1 = BV1, the master of this room (keep the same room, wall colour, finish, furniture, boxes, suitcase and light; only the camera moves as the task says); 2 = approved office of the same building (room finish and door style only). STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 15 years ago, a few weeks later, daytime: cold, empty, even light in the room; colour grade slightly faded and desaturated, like the other flashback scenes of this series. LOCATION: Vera's university office (fixed layout for all four base images): on the LEFT wall framed photographs and a bookshelf with books; a wooden desk across the middle of the room; exactly ONE plain wooden chair at the right end of the desk (on the room side), empty; in the RIGHT wall the door stands fully OPEN, inward, its leaf resting flat against the wall; a clear strip of floor from the door to the chair and between the left wall and the desk; exactly ONE open cardboard box (box A) on the left end of the desk, partly filled with books; exactly ONE taped-shut cardboard box (box B) and exactly ONE closed suitcase standing upright on the floor under the left wall; the back wall is a plain, pale cream, smooth wall. The photographs show only soft, unrecognisable shapes and colours. ROOM FINISH (same building and same finish as image 1): warm pale cream plaster walls, dark-brown wooden trim under the ceiling and a dark-brown skirting board, worn polished wooden plank floor, suspended acoustic ceiling tiles with a fluorescent strip light, the door is a dark-brown wooden door with a small frosted-glass panel and a dark metal lever handle in a dark-brown frame; the desk is a heavy dark-brown wooden desk with a drawer pedestal, the chair is the plain wooden slat-back chair with a woven seat. There is NO window anywhere in the room: even cold light from the ceiling fixture and the bright corridor only, no sunbeams, no sun patches on the floor. TASK: the same room as the attached base images BV1 and BV2, camera inside the room near the left end of the desk, looking at the door in the right wall: the door stands fully open inward, its leaf flat against the wall; through the doorway, about 0.9 m wide, a bright, empty university corridor softly out of focus. An empty office, ready for the scene. RULES: an empty scene: the whole frame shows only the place and its objects; the space near the camera is clear; sides given as frame-left / frame-right (the viewer's left and right); solid furniture and doors; papers, book spines, signs and labels show plain unmarked texture; static camera, crisp focus. AVOID (must not appear): text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, head bow, open mouth, looking at camera, motion blur, people, person, hands, reflection of a person, shadow of a person, closed door, door leaf in the doorway, window, window, curtains, blackboard, green chair, sunbeams, sun patches, people, extra door, glowing window, wall colour other than pale cream.",
+ "prompt_sha256": "ba3266f9abe0cb5fb95744e298bf64bb8bf4eac5b15d641db957d16e1b791fd2",
+ "usd": 0.051,
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "status": "KANDYDAT: czeka na niezalezna ocene Evaluatora, nie przyjety"
+}

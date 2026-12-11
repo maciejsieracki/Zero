@@ -1,0 +1,30 @@
+{
+ "id": "BV4",
+ "runda": 2,
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2.png",
+ "sha256": "2eedcd1c89684b5f05c1afe1e8b4f4caa329a870c0d9cafca2220d0aafc47bb1",
+ "model": "dola-seedream-5-5-261028",
+ "size": "2560x1440",
+ "czas": "2026-12-11 13:39:18",
+ "refs": [
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1.png",
+   "sha256": "026d58c701e1e7ab601ff908c1613f22441dd6df84ceeedbbd0d2b0b9b54f2fb"
+  },
+  {
+   "plik": "media/blokP1/referencje/zatwierdzone_klatki_S5/E01_S05_gabinet_K2_z_boku.jpg",
+   "sha256": "75b80ab7164ca494cea3cc3bbc2f3aed059b3a9db5c822a7c70c89a933efa062"
+  }
+ ],
+ "slowa": 556,
+ "prompt": "IMAGES: 1 = the SAME office (same furniture, finish, boxes, suitcase, wall state with ONE frame and lighter rectangles, half-empty shelf, same light) but you must draw it from a DIFFERENT camera position: do NOT repeat the framing of image 1; 2 = approved office of the same building seen from the side (room finish and door style only). STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as the attached input images. FORMAT: one single still image, landscape 16:9 widescreen, 1920x1080 pixels, RGB, the picture fills the whole frame from edge to edge. TIME AND LIGHT: Warsaw, about 15 years ago, a few weeks later, daytime: cold, empty, even light in the room; colour grade slightly faded and desaturated, like the other flashback scenes of this series. LOCATION: Vera's university office (fixed layout for all four base images): on the LEFT wall framed photographs and a bookshelf with books; a wooden desk across the middle of the room; exactly ONE plain wooden chair at the right end of the desk (on the room side), empty; in the RIGHT wall the door stands fully OPEN, inward, its leaf resting flat against the wall; a clear strip of floor from the door to the chair and between the left wall and the desk; exactly ONE open cardboard box (box A) on the left end of the desk, partly filled with books; exactly ONE taped-shut cardboard box (box B) and exactly ONE closed suitcase standing upright on the floor under the left wall; the back wall is a plain, pale cream, smooth wall. The photographs show only soft, unrecognisable shapes and colours. TASK: NEW camera, a diagonal view: the camera stands in the back-right part of the room, close to the right wall behind the right end of the desk, at eye level, wide lens, looking diagonally across the room towards the front-left corner. In the frame: at frame-LEFT the left wall with the bookshelf and the pale frames wall, the open box A at the left end of the desk, box B and the suitcase on the floor under the left wall; the desk in the middle seen from its end, the empty wooden chair at its right end in the middle-right; at the frame-RIGHT edge the open door in the right wall, its leaf flat against the wall; clear floor from the door to the chair. An empty office, ready for the scene. RULES: an empty scene: the whole frame shows only the place and its objects; the space near the camera is clear; sides given as frame-left / frame-right (the viewer's left and right); solid furniture and doors; papers, book spines, signs and labels show plain unmarked texture; static camera, crisp focus. AVOID (must not appear): text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, bowing, head bow, open mouth, looking at camera, motion blur, people, person, hands, reflection of a person, shadow of a person, extra chairs, closed door, window, window, curtains, blackboard, green chair, sunbeams, sun patches, people, extra door, glowing window, wall colour other than pale cream.",
+ "prompt_sha256": "7b3b78117e882c93125aa7f2a618987a2811a831bc2ced9d0375a80071d4ee6c",
+ "usd": 0.051,
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "status": "KANDYDAT: czeka na niezalezna ocene Evaluatora, nie przyjety"
+}
