@@ -1,0 +1,16 @@
+{
+ "id": "KUCHNIA_W1_gen_r2_lokalny_v1",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "zrodlo": "KUCHNIA_W1_gen_r2.png",
+ "zrodlo_sha256": "fc6605446c18aa5099b24c3ed8de88598432b8509bef2dcbe43ddb480e840663",
+ "wynik_sha256": "6359394baede909010d7d7d4841094aecc1cd7216e425aa53abc424dc131d35c",
+ "maska": "KUCHNIA_W1_gen_r2_lokalny_v1_maska.png",
+ "maska_sha256": "18c96e575b679a0da86fda8ee350e25c8fb29e44875746063940a63877e75779",
+ "koszt_USD": 0,
+ "piksele_zmienione": 27637,
+ "piksele_w_masce": 34162,
+ "piksele_zmienione_poza_maska": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_kuchnia_lokalny_etap1c.py w1",
+ "opis": "W1 r2 lokalny_v1: ta sama korekta co W4 - front piekarnika cieplo-ciemnoszary (BG-006), szare plytki za kuchenka i blatem zamalowane przedluzeniem sciany (BG-007)",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

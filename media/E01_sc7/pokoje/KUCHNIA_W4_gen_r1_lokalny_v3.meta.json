@@ -1,0 +1,16 @@
+{
+ "id": "KUCHNIA_W4_gen_r1_lokalny_v3",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "zrodlo": "KUCHNIA_W4_gen_r1_lokalny_v2.png",
+ "zrodlo_sha256": "add8dec958f6338d488a64304c6e347f449099df1f4cdc5207da55e97199053c",
+ "wynik_sha256": "bb9ac0ffaa7d2a8b6e720a80f1cb6df640a347372d8bfd8089f3a34283f38aa7",
+ "maska": "KUCHNIA_W4_gen_r1_lokalny_v3_maska.png",
+ "maska_sha256": "9e45b3a1b1cefc957f1a9aed17429935ef08a32e545d9078199986ebbd3af4ac",
+ "koszt_USD": 0,
+ "piksele_zmienione": 22599,
+ "piksele_w_masce": 24818,
+ "piksele_zmienione_poza_maska": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_kuchnia_lokalny_etap1c.py w4",
+ "opis": "W4 v3: maska na cale drzwi piekarnika razem z pasem pod raczka, jednolity front cieplo-ciemnoszary bez szwu (wyjatek od BG-016, ECHO-379); raczka i szyba bez zmian",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

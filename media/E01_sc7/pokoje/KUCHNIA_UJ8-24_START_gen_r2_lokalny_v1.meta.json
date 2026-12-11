@@ -1,0 +1,16 @@
+{
+ "id": "KUCHNIA_UJ8-24_START_gen_r2_lokalny_v1",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "zrodlo": "KUCHNIA_UJ8-24_START_gen_r2.png",
+ "zrodlo_sha256": "dbfd2ff77781db353143a85576db80c5fe7f2e92c2e44bd9c9c9ef4e1b2f636a",
+ "wynik_sha256": "88de71fa78db1fd25737d27a32b06fd8cd99f2d2b209c512d5e4f2b860633132",
+ "maska": "KUCHNIA_UJ8-24_START_gen_r2_lokalny_v1_maska.png",
+ "maska_sha256": "3ab0dea4da96b81fe1d3041137fe5456343b6a0df6d391288fc9e63c455a0d3d",
+ "koszt_USD": 0,
+ "piksele_zmienione": 38986,
+ "piksele_w_masce": 45465,
+ "piksele_zmienione_poza_maska": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_kuchnia_lokalny_etap1c.py uj24",
+ "opis": "UJ8-24 START lokalny_v1: front piekarnika bialy->cieplo-ciemnoszary (BG-006), szare plytki za kuchenka i blatem zamalowane przedluzeniem sciany (BG-007); Vera, lodowka i reszta kadru bez zmian",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}
