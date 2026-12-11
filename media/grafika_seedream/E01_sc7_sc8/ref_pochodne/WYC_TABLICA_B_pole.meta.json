@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_TABLICA_B_pole.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/M09_UW_LABORATORIUM_tablica_B_v3.jpg",
+ "sha256_zrodla": "207465d6b99202350b3667f5e1731fd197e62a4f41e7d6909926ceaa54cad1ad",
+ "ramka_x0_y0_x1_y1": [
+  230,
+  0,
+  2354,
+  1195
+ ],
+ "rozmiar": [
+  2124,
+  1195
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "tablica stan B: tylko pole z rysunkiem, przyciete nad polka, wiec bez kredy, drzwi i okien (UJ8-19 r2)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "31f553dc2230613bce1c2b337d33c7f41e1cec4299085ad57103c914d7cb23fa"
+}

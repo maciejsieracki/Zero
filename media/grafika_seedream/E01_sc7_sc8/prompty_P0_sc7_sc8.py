@@ -35,6 +35,7 @@ REF = {   # id -> (plik, rola EN)
     'M09_GLOWNY': (MI + 'M09_UW_LABORATORIUM_TABLICA_glowny.jpg', 'laboratory room as seen from the middle, the layout authority, wins over wording: blackboard on the back wall, two chairs under it, windows ONLY on the right of that wall, bench with lamp at the left; copy its left-right layout, not its chalk sticks'),
     'M09_TAB_A': (RP + 'WYC_M09_tablica_A.png', 'blackboard in state A with its wooden frame and ledge: copy the chalk schematic and the frame; no people'),
     'M09_BLAT': (RP + 'WYC_M09_blat.png', 'laboratory bench with drawers and one lamp: look of the bench only'),
+    'TAB_B_POLE': (RP + 'WYC_TABLICA_B_pole.png', 'blackboard face in state B, cropped above its ledge: copy ONLY the chalk schematic (including the short white arrow and the yellow check mark); it shows no ledge, no chalk sticks, no door and no windows'),
     'TABLICA_B': (MI + 'M09_UW_LABORATORIUM_tablica_B_v3.jpg', 'blackboard in state B: copy only the chalk schematic, NOT its chalk sticks on the ledge'),
     'M10_FULL': (RP + 'M10_mirrored.png', 'the kitchen, already mirrored: layout and look; stove at the left, round table at the right; it holds no people'),
     'M10_BL': (RP + 'WYC_M10_kuchnia_blizej.png', 'kitchen crop (stove, fridge, high chair, doorway, dresser, table): ' + LAYOUT),
@@ -247,11 +248,14 @@ f('UJ8-17_KONIEC', 'A', 'lab', 'K1', ['VERA', 'MAREK'], 'VM',
   'SHOT (END FRAME, same camera, framing and light): Vera is seen from behind, standing about one and a half metres in front of the CLOSED wooden door, '
   'walking calmly toward it; her chair stands EMPTY in the same place; Marek is still small and soft at the bench in the background on the right.',
   'door open, face of Vera toward the camera', zal=['UJ8-17_START'], sama=True)
-f('UJ8-19_START', 'A', 'lab', 'K3', ['TABLICA_B'], '',
+f('UJ8-19_START', 'A', 'lab', 'K3', ['TAB_B_POLE'], '',
   'SHOT: exactly the same close shot of the green blackboard as the attached accepted start frame of this insert (same framing, same wall band, same frame, '
-  'same light), but in board state B: the schematic now HAS one short extra white chalk arrow between the two central rectangles and one small yellow '
-  'check mark next to it. On the chalk ledge lie exactly ONE white chalk stick and exactly ONE yellow chalk stick. No people, no hands.',
-  'people, hands, second chalk stick', zal=['UJ8-01_START'], sama=True)
+  'same light, same windows at the right), but in board state B: the schematic now HAS one short extra white chalk arrow between the two central rectangles and one small yellow '
+  'check mark next to it. The chalk ledge holds exactly TWO chalk sticks, one white and one yellow, and one sponge at its far right; ignore any sticks in the first image. '
+  'No door visible anywhere in this shot; the right edge shows only the window wall, as in the accepted start frame, with the same window panes and no door leaf, no door frame and no handle. '
+  'No people, no hands.',
+  'people, hands, door, door leaf, door frame, door handle, brown door, extra window split, third chalk stick, many chalk pieces', zal=['UJ8-01_START'], sama=True,
+  uwaga='r2 wg EVAL_UJ8-19_START_r1: bez drzwi (okna jak w UJ8-01), kreda 1+1; ref tablicy = lokalny wycinek WYC_TABLICA_B_pole (nad polka, bez kredy i drzwi)')
 # ---------------- B: laboratorium K2/K4 ----------------
 f('UJ8-04_START', 'B', 'lab', 'K2', ['UJ810_OKNA', 'K2_OKNA', 'MAREK'], 'M',
   'SHOT: very tight close-up of Marek alone, only his head and the top of his shoulders; the lower frame edge cuts across the upper chest, just below the collar, so no arm, no hand and no chalk can be in the frame. '
