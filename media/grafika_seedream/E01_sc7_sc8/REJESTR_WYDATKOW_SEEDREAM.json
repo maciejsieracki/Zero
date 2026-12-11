@@ -3664,6 +3664,62 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_FOTO_Aga_z_wnuczkami_flash_r1.png",
    "wejscia": 6,
    "uwaga": "ECHO-354 pkt 3; kwota wg cennika"
+  },
+  {
+   "id": "LAB_W4_gen_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc7-KLATKI-SCIAN-LAB",
+   "tryb": "od_nowa_z_referencjami",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "553ea3a5726c22ee00c7325af11547b3619c916046568699b7baece25ca584fa",
+   "czas": "2026-12-11 21:42:23",
+   "usd": 0.043,
+   "plik": "media/E01_sc7/pokoje/LAB_W4_gen_r1.png",
+   "wejscia": 1,
+   "uwaga": "ECHO-366/367; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "LAB_W2_gen_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc7-KLATKI-SCIAN-LAB",
+   "tryb": "od_nowa_z_referencjami",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "77a7de1552aff21c25a6b72088b46883811a772f29c4d45f7b8003563741b500",
+   "czas": "2026-12-11 21:42:54",
+   "usd": 0.043,
+   "plik": "media/E01_sc7/pokoje/LAB_W2_gen_r1.png",
+   "wejscia": 1,
+   "uwaga": "ECHO-366/367; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "LAB_W3_gen_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc7-KLATKI-SCIAN-LAB",
+   "tryb": "od_nowa_z_referencjami",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "a5bda257f2938bc865aa0fff6e79ccf7822c9c64a59c6a502b2741ad3dd74175",
+   "czas": "2026-12-11 21:43:18",
+   "usd": 0.051,
+   "plik": "media/E01_sc7/pokoje/LAB_W3_gen_r1.png",
+   "wejscia": 2,
+   "uwaga": "ECHO-366/367; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "LAB_W3_gen_r2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc7-KLATKI-SCIAN-LAB",
+   "tryb": "od_nowa_z_referencjami",
+   "status": "ok",
+   "runda": 2,
+   "sha256": "7c5a17db7169ee488c79190ad7cdc58a376fe1cbedb19939fa5ef8be7ef6ed26",
+   "czas": "2026-12-11 21:43:45",
+   "usd": 0.043,
+   "plik": "media/E01_sc7/pokoje/LAB_W3_gen_r2.png",
+   "wejscia": 1,
+   "uwaga": "ECHO-366/367; kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }
