@@ -166,7 +166,7 @@ SYMBOL G-VERA-P2 — Vera, ok. 35 lat (blok P2)
 SYMBOL G-VERA-P3 — Vera, ok. 49 lat (blok P3)
   Tembr (A04, PROPOZYCJA REZYSERSKA): równy, głęboki, kontrolowany.
   Język i akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); do córki także po polsku, bez napisów (ECHO-319; było: norweski, SC L711-L714).
-  Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Norwegian, speaking Polish. Woman, about 49. Good quality. Level, controlled, low-mid voice; calm to the point of flatness; minimal accent; no raised volume, no tremor.
+  Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Polish. Woman, about 49. Good quality. Level, controlled, low-mid voice; calm to the point of flatness; fluent Polish with almost no accent; no raised volume, no tremor.
   Kwestie próbne (różny rejestr i długość; kryterium: próbka na trzech kwestiach): E01-P3-002 (1600 ms); E01-P3-023 (6800 ms); E01-P3-025 (1200 ms).
   Uwaga: Akcent w SC: BRAK DANYCH (RG-04). W gabinecie także po polsku, bez napisów (ECHO-319; było: po norwesku, SC L714).
 

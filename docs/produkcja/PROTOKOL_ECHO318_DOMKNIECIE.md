@@ -7,3 +7,5 @@ Zastrzeżenie FC ECHO-319 zamknięte. Vera i Aga w kuchni (sc. 7) mówią po pol
 - A03 (ZR-13, KBP-36), A04 (arkusz Agi).
 
 Kopie oryginałów: _kopie_przed_ECHO319/*_jezyk6. Pominięto generator wideo sc. 7 i wpisy historyczne. Pliku PDF audiobooka nie odtworzono. Nic nie wygenerowano.
+
+Domknięcie (EVAL PWN): PDF audiobooka zregenerowany lokalnie jako e01_audiobook_jezyk7.pdf (stary zostaje). A04 RG-05 oznaczone ZAMKNIĘTE. G-VERA-P3: Native Polish. Kopie _jezyk7. Parsery 150/150, testy 201 OK, bez sieci.
