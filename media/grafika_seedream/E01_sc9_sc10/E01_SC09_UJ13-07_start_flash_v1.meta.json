@@ -1,0 +1,26 @@
+{
+ "id": "UJ13-07_START_flash_v1",
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-07_start_flash_v1.png",
+ "sha256": "90de995d2230831a432fed8dd4728d4ff37521394e2db438b80057f4bcb5c14c",
+ "model": "dola-seedream-5-0-flash-260915",
+ "runda": 1,
+ "tryb": "Flash, nowy plik, nieoceniony, nieprzyjety",
+ "prompt": "IMAGES: 1 = the contact photo (the content of the round picture on the phone screen: take it as it is, the same three figures, the same park; it wins over the text); 2 = frame of the same scene with the phone, the right hand, the desk and the lamp (take the look of the phone, the hand, the sleeve and the drawing style); 3 = the room (take the desk, the black desk lamp and the cold night light). STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, no photographic look; the same drawing style as the attached images. FORMAT: one single still image, landscape 16:9 widescreen, full frame, no black bars, no borders, no panel frames. TIME AND LIGHT: present day, late evening in a dark room; cool muted navy-grey tones; the only warm light is the black desk lamp, a warm soft patch of light on the desk behind the phone; the phone screen glows softly. SHOT: static close-up of a black smartphone without logo held in a woman's RIGHT hand, screen facing the camera straight on, the screen fills about 60 percent of the frame; the fingers curl around the edge of the phone, the thumb rests near the lower edge of the screen, the elbow rests on the desk (out of frame); an adult hand in a dark-graphite knit sleeve; ONE hand only. THE SCREEN: a contact screen: at the top centre a round profile picture showing exactly the photo from image 1 (the woman crouching between the two little girls in the sunny park, shown small and complete inside the circle); under the round picture an empty plain strip left blank for a name, with no letters; at the bottom of the screen one round plain button with no icon and no label; the rest of the screen dark and plain. BACKGROUND: soft out-of-focus wooden desk and a warm blurred patch of the lamp light; no face, no other person in the room. RULES: exactly one hand in the frame, five fingers; the only people anywhere are the three small figures inside the round picture; no readable text, letters, numbers, clock, icons or logos anywhere; static camera. AVOID (must not appear): text, letters, numbers, logo, watermark, caption, clock, status bar, icons, app interface, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, second hand, extra limbs, face of the woman holding the phone, phone at the ear, extra person, screen showing a different photo, distorted photo, cracked screen.",
+ "prompt_sha256": "0bb64885db9a9f8b0bf2173b93e6413e1ddf6ecce3e6cc49495f5ccecbadb27d",
+ "size": "2560x1440",
+ "referencje": [
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_FOTO_Aga_z_dziewczynkami_flash_v1.png",
+   "sha256": "0671f6326739fad6a6a181adcf421d9a944ddf98b680badada7af2d8fd2b14a1"
+  },
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-06_start_v2.png",
+   "sha256": "a050297dfc39f12f54a3e8a2e89089f3c41fe67f6e433bb9cf8044e16d0052e6"
+  },
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_z_naroznika_v3.png",
+   "sha256": "724f4581da913a96b2c22d6ff3c09ec5bfc4ad433c8abe904247d9368df91594"
+  }
+ ],
+ "usd": 0.018
+}

@@ -13,10 +13,15 @@ Operator, 2026-12-11. Wyniki nieocenione i nieprzyjęte.
 - Runda 1 (próba Flash dla nowego pliku). Koszt 0,018 USD wg cennika; wpis w rejestrze wydatków i w `log_wywolan.jsonl`.
 - Do akceptacji właściciela. Zalecenie: bez ponowień na własną rękę. Do rozstrzygnięcia przez Evaluatora i właściciela, między innymi lista kontrolna z briefu 4A.3 (liczba postaci, ubranie, rozmiar dziewczynek, mieszczenie w kole).
 
+## UJ13-07 START: jedna próba Flash (po ECHO-305: FA przyjęte)
+- Plik: `E01_SC09_UJ13-07_start_flash_v1.png` + `.meta.json` (SHA-256 90de995d…). Nic nie nadpisano. Runda 1, koszt 0,018 USD wg cennika; rejestr i log uzupełnione.
+- Referencje: FA (treść okrągłego zdjęcia, bez wklejania lokalnego), UJ13-06 START v2 (telefon, dłoń), B2 v3 (pokój, światło). 2560x1440.
+- Prompt: złożony z karty UJ13-07 (zbliżenie telefonu w prawej dłoni, ekran ok. 60% kadru, pusty pas na imię, przycisk bez ikony) i stylu bloku 6; brief nie ma gotowego promptu tego bloku, więc to moja kompozycja z karty. Nieoceniony.
+- UJ13-09 nie generowane (czeka na przyjętą UJ13-07).
+
 ## Pytania otwarte
-1. Rozmiar wyjściowy: brief podaje cel 1024x1024; użyto 2048x2048 (do przycięcia do koła w obróbce). Czy docelowo zmniejszać?
-2. Gdzie złożyć plik po akceptacji: brief wskazuje `media/grafika_wyniki/E01_sc9_T7/E01_SC09_FOTO_Aga_z_dziewczynkami.png`; kandydat leży w katalogu sc. 9–10.
-3. UJ13-09: karta nie rozstrzyga, czy ekran w klatce START ma być widoczny z boku; do ustalenia po przyjęciu UJ13-07.
+1. UJ13-07: prompt klatki nie istniał w briefie; czy Evaluator ma go uznać za dopisany do briefu?
+2. UJ13-09: karta nie rozstrzyga, czy ekran w klatce START ma być widoczny z boku; do ustalenia po przyjęciu UJ13-07.
 
 ## Kontrole przed commitem
 `macierz_zaleznosci.py check`: DIFF RAZEM = 0. `skan_zestawu.py`: kod 0.
