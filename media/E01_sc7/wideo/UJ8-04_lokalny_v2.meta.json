@@ -1,0 +1,35 @@
+{
+ "id": "UJ8-04",
+ "typ": "lokalna poprawka v2 (0 USD): zywe klatki oryginalu + przytrzymanie ostatniej czystej klatki, bez nowej generacji",
+ "zrodlo": "UJ8-04.mp4",
+ "zrodlo_sha256": "7ba22246e48d17356927df4ae06ee3af3f043ebe89c54b5cba23228876c1b63a",
+ "wynik": "UJ8-04_lokalny_v2.mp4",
+ "wynik_sha256": "074daa120c3b463549cb8f1bf05c9d98c6fc4c04b79be3a087fbd19d76b76f0f",
+ "podzial": {
+  "zywe_klatki_zrodla": "0-171",
+  "zywych_klatek": 172,
+  "zywe_do_s": 7.1667,
+  "zamrozona_klatka_zrodla": 171,
+  "zamrozonych_klatek": 39,
+  "klatek_wyniku": 211,
+  "dlugosc_s": 8.7917,
+  "opis": "zywe klatki 0-171; twarde ciecie do innego pokoju na klatce 172 (roznica 44,6 vs <=1,9 miedzy czystymi); klatki 164-171 obejrzane, bez artefaktu; przytrzymanie klatki 171 do 8,7917 s"
+ },
+ "zrodlo_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "10.041667",
+  "nb_read_frames": "241"
+ },
+ "wynik_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "8.791667",
+  "nb_read_frames": "211"
+ },
+ "audio": false,
+ "zastepuje": "UJ8-04_lokalny_v1 (v1 nietkniete)",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

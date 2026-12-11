@@ -9,7 +9,7 @@
 # Wynik:    media/E01_sc7/montaz/E01_SCENA07_v1_bez_napisu.mp4 i E01_SCENA07_v1.mp4 (napis czasu, narzedzia/napis_czasu.sh)
 # Napis:    "WARSAW. 29 YEARS AGO", 0,5-4,5 s, lewy dolny rog (KARTY_UJEC_P2.md A0.1, ECHO-151/152).
 #
-# Mapowanie klipow lokalnych: media/E01_sc7/montaz/mapowanie_klipow_lokalnych.json (ID -> <ID>_lokalny_v1.mp4, poprawka 0 USD,
+# Mapowanie klipow lokalnych: media/E01_sc7/montaz/mapowanie_klipow_lokalnych.json (ID -> <ID>_lokalny_vN.mp4, poprawka 0 USD,
 #            lokalne_poprawki_sc7.py). Plik mapowania jest opcjonalny; brak = oryginaly. Mapowany plik musi miec zgodny SHA-256
 #            z .meta.json, inaczej blad. Oryginalow nie nadpisujemy.
 #
