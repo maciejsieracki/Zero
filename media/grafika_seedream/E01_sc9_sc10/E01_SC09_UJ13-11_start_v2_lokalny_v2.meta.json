@@ -1,0 +1,55 @@
+{
+  "klatka": "UJ13-11_start_v2_lokalny_v2",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy, PIL",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_UJ13-11_v2.py",
+  "opis": "odbicie ekranu usuniete: odjecie gladkiego dodatku koloru r(x) (skok na krawedziach + wypelnienie harmoniczne), detale tla zachowane, miekkie brzegi maski",
+  "parametry": {
+    "sigma_krawedzi": 3.0,
+    "lam": 1.0,
+    "offset_probki_px": 10,
+    "wielokat_odbicia": [
+      [
+        1472,
+        924
+      ],
+      [
+        1722,
+        959
+      ],
+      [
+        1680,
+        1124
+      ],
+      [
+        1437,
+        1076
+      ]
+    ],
+    "r_mediana_rgb": [
+      16.0,
+      26.0,
+      31.5
+    ]
+  },
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-11_start_v2.png",
+  "wejscie_sha256": "c14160fe8dcdb2b821efa3cf342d8f18bcc753b8020cdc68cd01ff3af8206ee1",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-11_start_v2_lokalny_v2.png",
+  "wyjscie_sha256": "f5d87e3ce3a648800d757df77b3dac9e579eaca3dcece3dc56b869108fbfad08",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-11_start_v2_lokalny_v2_maska.png",
+  "maska_sha256": "b2b5236745000bace55d44220502bf13412d3325c3618e18a092c151e2968f4d",
+  "bbox_x0y0x1y1": [
+    1426,
+    913,
+    1734,
+    1136
+  ],
+  "piksele_maski": 51576,
+  "piksele_zmienione": 47587,
+  "zmienione_poza_maska": 0,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
