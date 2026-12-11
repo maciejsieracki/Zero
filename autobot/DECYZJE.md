@@ -2023,3 +2023,8 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-308 — UJ13-07 START: Q = B, poprawka lokalna (2026-12-11)
 - **Odpowiedź właściciela:** „B” (poprawka lokalna, 0 USD) dla `E01_SC09_UJ13-07_start_flash_v1.png`: kciuk nad przyciskiem (zamiast przy lewej krawędzi), abażur lampki kopułkowy (zamiast stożkowego). Evaluator: PASS z dwiema wadami kosmetycznymi.
 - **Skutek:** retusz `_lokalny` (nowy plik, nie nadpisuje), potem Evaluator; UJ13-09 po przyjętej UJ13-07. Jeśli kciuk jako anatomia nie da się poprawić retuszem bez zniekształcenia — zgłaszam właścicielowi wybór (nowa runda 5.5), bez generowania na własną rękę.
+
+## ECHO-310 — UJ13-07 START: przyjęta wersja z poprawionym abażurem (2026-12-11)
+- **Podstawa:** ECHO-308/309, ECHO-291 (gest, pozycja kciuka — pomijalne; orkiestrator decyduje i informuje).
+- **Wynik oceny:** (a) `E01_SC09_UJ13-07_start_flash_v1_lokalny.png` (abażur kopułkowy) PWN; (b) `..._lokalny_v2.png` (przemodelowany kciuk) FAIL — anatomia gorsza niż w oryginale. Oryginał też PASS.
+- **Decyzja orkiestratora:** obowiązuje (a). Kciuk zostaje jak w oryginale (ruch kciuka niesie ujęcie UJ13-09, generowane osobno). UJ13-09 START rusza (Flash, ECHO-300).
