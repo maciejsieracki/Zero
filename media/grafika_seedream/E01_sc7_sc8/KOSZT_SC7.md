@@ -2,7 +2,7 @@
 
 Źródło: REJESTR_WYDATKOW_SEEDREAM.json (wpisy UJ8-*), kwoty w USD.
 
-**Suma sceny 7: 3,779 USD, 63 wywołania płatne.**
+**Suma sceny 7: 3,779 USD, 63 wywołania płatne (stan do 2026-12-11 r1). Stan po ECHO-301: 4,060 USD, 70 wywołań, zob. sekcja na końcu pliku.**
 
 klatka|rundy|koszt
 ---|---|---
@@ -50,3 +50,20 @@ Retusze lokalne (m.in. 01S, 04S, 07S, 09S, 12S, 13S, 18S, 19S, 28S): 0 USD, bez 
 Nie obejmuje: starszego potoku (grafika_wyniki, brak kosztów), referencji i wycinków lokalnych, ewentualnych sesji spoza rejestru, log_wywolan sc9_sc10 (brak UJ8), kosztów wpisów UJ10/UJ11/UJ13 oraz innych w rejestrze (6,755 USD poza zakresem; rejestr razem 12,244 USD, 217 wpisów). Limit 7 USD wyłączony (ECHO-280).
 
 **Korekta 2026-12-11 (r1):** było UJ9-* 1,533 USD (26 wywołań), suma sc7_sc8 5,312 i rejestr 12,067; jest UJ9-* 1,710 (29), sc7_sc8 5,489 i rejestr 12,244 (różnica 0,177 = 3 późniejsze wywołania sc. 8); wszystkie liczby przeliczone skryptem z REJESTR_WYDATKOW_SEEDREAM.json, wartości sc. 7 (3,779; 63) bez zmian.
+
+## Dopisek po audycie (ECHO-301, 2026-12-11)
+
+Przeliczone skryptem z REJESTR_WYDATKOW_SEEDREAM.json (231 wpisów); nowe wpisy UJ8-* względem stanu z korekty r1 (217 wpisów):
+
+pozycja|wywołania|USD
+---|---|---
+płatne rundy: 08S r4 (0,075), 24K r2 (0,059), 29S r2 (0,075)|3|0,209
+testy Flash (pilot, nie liczą się do rund): 17K, 08S, 11S, 23S, po 0,018|4|0,072
+retusze lokalne (03S, 07S, 07K, 09S, 12S, 17S, 17K, 21S, 23K, 27S, 28S v4 i in.)|0|0,000
+razem po audycie|7|0,281
+
+**Scena 7 razem: 3,779 + 0,281 = 4,060 USD, 70 wywołań** (płatne rundy 3,802 USD / 62; pilot i testy Flash 0,258 USD / 8). Zgodne z ECHO-301 (0,209 + 0,072).
+
+**Suma rejestru (faktyczna, przeliczona): 12,882 USD, 231 wpisów.** Podział: sc. 7 (UJ8-*) 4,060; sc. 8 (UJ9-*) 1,710; sc. 7 + 8 razem 5,770; pozostałe 7,112 (w tym BV1-BV4, 7 wywołań, 0,357 USD, oraz testy Flash poza sc. 7). Kontrola: 12,244 + 0,357 + 0,281 = 12,882.
+
+Wersje zastąpione po audycie (08S r4, 24K r2, 29S r2) zostały odrzucone, stare r3/r1/r1 obowiązują (zob. SC7_ZAMKNIECIE.md).
