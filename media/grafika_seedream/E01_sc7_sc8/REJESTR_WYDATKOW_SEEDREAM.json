@@ -3720,6 +3720,20 @@
    "plik": "media/E01_sc7/pokoje/LAB_W3_gen_r2.png",
    "wejscia": 1,
    "uwaga": "ECHO-366/367; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "LAB_W3_gen_r3",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc7-KLATKI-SCIAN-LAB",
+   "tryb": "od_nowa_z_referencjami",
+   "status": "ok",
+   "runda": 3,
+   "sha256": "9045052b5232f9f605b0ef32bf93c1b46a6ce660ef4b4ac2fd7f1671c6b18566",
+   "czas": "2026-12-11 21:51:08",
+   "usd": 0.051,
+   "plik": "media/E01_sc7/pokoje/LAB_W3_gen_r3.png",
+   "wejscia": 2,
+   "uwaga": "ECHO-366/367 r3 po EVAL; kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }
