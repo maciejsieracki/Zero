@@ -393,7 +393,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 
 ### UJ8-17 — „Będę na ósmą. Dobranoc.” (ECHO-209, P2-011: nagrane — `E01-P2-011_v3.mp3` w audio sc. 7 v6, okno 1,51–3,75 wg A0.4 / OKNA_UST [PORZADKI-sc7-sc8: było „P2-011: do nagrania”]) — Vera wstaje i odchodzi ku drzwiom (okno Very) — 7 s (zamiast 6) — TRYB KLATEK
 - **Kadr:** K1, plan średni Very (nie zbliżenie), siedzi na wschodnim krześle; w głębi z prawej Marek przy blacie (mały,
-  nieostry, plecami), w głębi na środku ściana z DRZWIAMI ZAMKNIĘTYMI. Kamera STATYCZNA. „EXACTLY TWO people”.
+  nieostry, plecami), jedne DRZWI ZAMKNIĘTE z lewej, bliżej kamery niż środek (wg K1). Kamera STATYCZNA. „EXACTLY TWO people”.
 - **Metoda:** pierwsza klatka: Vera siedzi, Marek w tle przy blacie; ostatnia klatka: Vera plecami do kamery ok. 1,5 m przed
   zamkniętymi drzwiami, jej krzesło puste w miejscu. Obie do akceptacji.
 - **Sekunda po sekundzie:** 0–1,3 patrzy w prawo na Marka; 1,51–3,75 [ECHO-213 r2: było 1,50–2,86] **mówi** spokojnie, „Dobranoc.” [ECHO-213 r2: było „Idę.”, tekst wg ECHO-209 i nagrania P2-011_v3] ciszej; 3,3–3,5 [ECHO-213 r3: było 3,8–4,0 (r2), 2,9–3,3 (pierwotnie)] krótko
