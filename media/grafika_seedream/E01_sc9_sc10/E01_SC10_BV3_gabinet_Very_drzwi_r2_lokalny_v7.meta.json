@@ -1,0 +1,173 @@
+{
+  "klatka": "E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v7",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV3_v7.py",
+  "pipeline_bazowy": "media/grafika_seedream/E01_sc9_sc10/retusz_BV3_v6.py",
+  "opis": "z oryginalu: pipeline v6 + alfa podlogi = caly wielokat podlogi bez bramki koloru (poza listwa, biurkiem, pudlem, skrzydlem drzwi; gladkie rozmycia)",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2.png",
+  "wejscie_sha256": "e949513fb664d2c414e44ea2e9ecd3854cae02cedf3b74049eafae6d1ff5df34",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v7.png",
+  "wyjscie_sha256": "24643678d559622dfb1dc3e3bf1d82ca51477266dcc7081ca33639f7e7badd3d",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v7_maska.png",
+  "maska_sha256": "0fad9fe87c5a183876fedb2c6de9a1a9e66265f01974ed442c1ebc255044f761",
+  "maska_kodowanie": "255 = powierzchnie i korekta scian; 128 = lekki ton; 0 = bez zmian",
+  "bbox_x0y0x1y1": [
+    0,
+    0,
+    2560,
+    1440
+  ],
+  "piksele_maski_255": 2899135,
+  "piksele_maski_128": 787265,
+  "piksele_poza_maska_0": 0,
+  "piksele_zmienione": 3615444,
+  "zmienione_poza_maska": 0,
+  "dE76_mediana_zestawow_ABC": {
+    "sciany BV3v7-BV1v5 (mediana A/B/C)": 1.13,
+    "podloga BV3v7-BV1v5 (czyste probki)": 0.99,
+    "sciany BV3v7-BV2v5 (mediana A/B/C)": 1.1,
+    "podloga BV3v7-BV2v5 (czyste probki)": 1.15,
+    "sciany BV3v7-BV4v5 (mediana A/B/C)": 1.24,
+    "podloga BV3v7-BV4v5 (czyste probki)": 0.49
+  },
+  "jednorodnosc_std_L_stref": {
+    "naroznik_prawy_1": {
+      "std_L_v7": 1.71,
+      "std_L_v4": 7.98,
+      "std_L_v6": 1.72,
+      "std_L_oryginal": 2.23
+    },
+    "naroznik_prawy_2": {
+      "std_L_v7": 2.11,
+      "std_L_v4": 7.17,
+      "std_L_v6": 2.11,
+      "std_L_oryginal": 2.8
+    },
+    "naroznik_lewy_1": {
+      "std_L_v7": 2.04,
+      "std_L_v4": 4.1,
+      "std_L_v6": 2.05,
+      "std_L_oryginal": 2.51
+    },
+    "naroznik_lewy_2": {
+      "std_L_v7": 2.23,
+      "std_L_v4": 4.38,
+      "std_L_v6": 2.25,
+      "std_L_oryginal": 2.38
+    },
+    "pod_biurkiem_y1395_1440": {
+      "std_L_v7": 7.54,
+      "std_L_v4": 14.26,
+      "std_L_v6": 14.8,
+      "std_L_oryginal": 7.41
+    },
+    "stopa_drzwi": {
+      "std_L_v7": 13.65,
+      "std_L_v4": 14.24,
+      "std_L_v6": 14.99,
+      "std_L_oryginal": 6.64
+    },
+    "pas_pod_listwa_prawy": {
+      "std_L_v7": 11.96,
+      "std_L_v4": 6.86,
+      "std_L_v6": 12.2,
+      "std_L_oryginal": 3.39
+    }
+  },
+  "gradient_L_max_stopa_drzwi_v7_v4_oryginal": [
+    6.15,
+    7.95,
+    4.39
+  ],
+  "srednia_zmiana_v7_wzgledem_v4_w_wykluczeniach_mebli": 0.261,
+  "geometria": {
+    "listwa_lewa": [
+      [
+        0,
+        1350
+      ],
+      [
+        350,
+        1220
+      ],
+      [
+        660,
+        1117
+      ],
+      [
+        660,
+        900
+      ],
+      [
+        0,
+        900
+      ]
+    ],
+    "listwa_prawa": [
+      [
+        2195,
+        1128
+      ],
+      [
+        2300,
+        1141
+      ],
+      [
+        2400,
+        1153
+      ],
+      [
+        2500,
+        1168
+      ],
+      [
+        2560,
+        1177
+      ],
+      [
+        2560,
+        900
+      ],
+      [
+        2195,
+        900
+      ]
+    ],
+    "drzwi": [
+      [
+        1896,
+        290
+      ],
+      [
+        2236,
+        260
+      ],
+      [
+        2203,
+        1180
+      ],
+      [
+        1896,
+        1100
+      ]
+    ]
+  },
+  "cel_kalibracji_Lab": [
+    [
+      73.36,
+      1.0,
+      8.2
+    ],
+    [
+      55.21,
+      5.0,
+      11.5
+    ]
+  ],
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
