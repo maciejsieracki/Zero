@@ -2252,3 +2252,9 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-356 — Poziom wysiłku (effort) „medium” dla wszystkich agentów (2026-12-11)
 - **Słowa właściciela (czat):** „I we wszystkich modelach afford medium.” ODCZYT ORKIESTRATORA: „afford” = effort; poziom średni (medium) dla Operatora, Evaluatora, Final Control i obrony. Do sprostowania, jeśli chodziło o coś innego.
 - **Wykonanie:** od następnych zleceń parametr effort = medium w każdym zleceniu agenta (obok modelu z ECHO-355); już trwające zadania kończą się bez zmiany.
+
+## ECHO-357 — odpowiedzi właściciela P2, P3, P5, P9 (formularz ABC, 2026-12-11)
+- **P2 · Scena 7 · 1:40–2:20 (v7/v8/v9) = „Wyślij mi ten film jeszcze raz, to sprawdzę czy wszystko się zgadza.”** ODCZYT: właściciel sam odsłucha kuchnię; wysłana wersja v9 (niezatwierdzona, na jego polecenie, ECHO-314 wyjątek). Pytanie o to, czy „kuchnia” to końcowy blok, zostaje otwarte do jego odsłuchu.
+- **P3 · Scena 9 · cała scena (v4) = A: bez muzyki.**
+- **P5 · Scena 8 · 0:20–0:45 (v6, UJ9-04) = A: czwarta płatna runda klatki UJ9-04** (wyjątek od limitu 3 rund dla zdjęcia, zgoda właściciela; koszt zgłoszę po generacji, ECHO-280); po niej Evaluator klatek przed wideo.
+- **P9 · Scena 13 · ok. 0:48–0:52 = A:** przygotować zmianę scenariusza „To było moje.” zamiast „Moje.” (nowe nagranie głosu Very, drobna zmiana kart UJ15-*); przypis i teksty sceny 9 bez zmian. Zmiana pliku scenariusza wymaga akceptacji krótkiej wersji przez właściciela.
