@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M10_kuchenka_blat_lodowka.png",
+ "pochodna": true,
+ "zrodlo": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png",
+ "sha256_zrodla": "dbab62bbb1a74b4ea44c40e3c1ae9a5dd1f17f019e59138e20dfa382800e0387",
+ "ramka_x0_y0_x1_y1": [
+  0,
+  400,
+  1440,
+  1210
+ ],
+ "rozmiar": [
+  1440,
+  810
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "kuchnia po odbiciu: ciemnoszara kuchenka, drewniany blat z szufladami miedzy kuchenka a lodowka, zloty pojemnik i kosz na lodowce, polka, goly musztardowy tynk bez plytek, krzeselko; bez osob (UJ8-28 r5, ECHO-285)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "b5e18ba1a976a4ea37a3a0885ed0a00436aeee5bf36305bb5c090e8757dba108"
+}
