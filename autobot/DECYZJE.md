@@ -2058,3 +2058,8 @@ Decyzje techniczne (ECHO-245):
 - **Polecenie właściciela (cytat):** „A jak mówiłem, jeżeli możesz coś zretuszować, to retuszuj, zmieniaj sam i dawaj do ponownej weryfikacji. Jeżeli weryfikacja przejdzie negatywnie, wtedy zadawaj mi pytania, ewentualnie o wygenerowanie kolejnego zdjęcia lub zaakceptowanie.”
 - **Zasada:** wada możliwa do usunięcia lokalnie → retusz (0 USD, nowy plik) → niezależna ocena, bez pytania właściciela, także o zmianę koloru. Właściciel dostaje zdjęcie dopiero po werdykcie PASS albo gdy retusz zawiódł (wtedy A/B/C: kolejna generacja lub akceptacja). Doprecyzowuje ECHO-309.
 - **Skutek:** BV1 (odpowiedź B, ECHO-315) i BV2 (kosmetyka: ciepłe ściany, zimna podłoga), BV4 (zbyt mocny grading) idą w pętli retusz→ocena bez pytań. BV2 został pokazany przedwcześnie; pytanie o niego wycofuję.
+
+## ECHO-306 / ECHO-307 — uzupełnienie wpisów (zapisane trwale w WYBORY_TRWALE.md) (2026-12-11)
+- **ECHO-306 (cytat):** „W ogóle do każdych zdjęć powinieneś mi kontekst pokazywać. Jak mam ocenić zdjęcie i co tam jest dobrze, a co źle, jak nie znam kontekstu?” → do każdego zdjęcia pokazywanego właścicielowi dołączam kontekst scenariusza (kto, co, jak).
+- **ECHO-307 (cytat):** „Proszę o podanie zawsze opisu tego, co podajecie do generatora zdjęć, żebym wiedział, jakie było oczekiwanie” → zawsze polskie streszczenie zlecenia dla generatora (referencje, model, runda).
+- Pełne zasady: `autobot/WYBORY_TRWALE.md`. Wpis dodany po uwadze Evaluatorów skilli (brak własnych wpisów w tym dzienniku).
