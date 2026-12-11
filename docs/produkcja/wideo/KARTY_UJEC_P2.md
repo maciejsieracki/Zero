@@ -405,8 +405,10 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **NIGDY:** drzwi nie otwierają się w tym klipie; Vera nie przechodzi przez stolik ani krzesło; kroków nie dodajemy.
 
 ### UJ8-18 — Marek patrzy, jak Vera wychodzi; drzwi (bez mowy) — 5 s (zamiast 3)
-- **Kadr:** K2, plan średni: Marek PRAWA strona kadru przy blacie, ze stosem kartek; w głębi na środku drzwi i Vera (mała, daleko).
-  Kamera statyczna. „EXACTLY TWO people, nobody close to the camera”.
+- **Kadr:** K1b (K1 jak w przyjętym UJ8-17; okna za kamerą, w kadrze ich nie ma), plan średni: drzwi z LEWEJ strony kadru, blisko
+  kamery, w gładkiej ścianie, zawiasy po lewej; tablica przy prawej krawędzi; w głębi blat z lampą i szafkami, przy nim Marek
+  (PRAWA strona kadru, tyłem do kamery, ze stosem kartek w LEWEJ ręce); Vera przed drzwiami, plecami do kamery. Dwa puste krzesła
+  na podłodze. Kamera statyczna. „EXACTLY TWO people”. [KOREKTA-UJ8-18: było K2 z drzwiami w głębi na środku; zob. media/grafika_seedream/E01_sc7_sc8/KOREKTA_KARTY_UJ8-18.md]
 - **Start:** = koniec UJ8-17: Vera plecami do kamery ok. 1,5 m przed zamkniętymi drzwiami.
 - **Sekunda po sekundzie:** 0–0,6 Vera dochodzi do drzwi; Marek odwraca głowę przez lewe ramię i patrzy za nią (w lewo-w głąb);
   0,6–0,8 Vera kładzie PRAWĄ dłoń na klamce (prawa strona skrzydła); 0,8–1,3 naciska klamkę i ciągnie drzwi do siebie —
