@@ -1,0 +1,31 @@
+{
+  "zadanie": "UJ11-27 kadr lokalny: dlonie Very z ramka, bez rekawow i przedramion (0 USD)",
+  "status": "KANDYDAT",
+  "skrypt": "kadr_lokalny_UJ11-27.py",
+  "wejscie": "E01_SC10_UJ11-27_start_flash_v1.png",
+  "wejscie_sha256": "8a915d6359d13e59097d52c353fd3d3e6936ff8ae4f0091078b68eb32fb3fe70",
+  "wyjscie": "E01_SC10_UJ11-27_start_flash_v1_kadr_lokalny_v1.png",
+  "wyjscie_sha256": "193e64cc7a326be88a4907a1691af5167222674fb00f0093ac7f18785379bdf6",
+  "rozmiar_wejscia": [
+    2560,
+    1440
+  ],
+  "kadr_x0y0x1y1": [
+    120,
+    190,
+    1260,
+    831
+  ],
+  "rozmiar_wyciecia": [
+    1140,
+    641
+  ],
+  "skala": 2.2456,
+  "skalowanie": "Lanczos",
+  "wyostrzenie": "UnsharpMask {\"radius\": 1.0, \"percent\": 30, \"threshold\": 3}",
+  "rozdzielczosc_wyjscia": [
+    2560,
+    1440
+  ],
+  "koszt_usd": 0
+}
