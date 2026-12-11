@@ -1,0 +1,58 @@
+[
+ {
+  "id": "E01-P2-002",
+  "ujecie": "UJ8-04",
+  "klip": "UJ8-04_r2.mp4",
+  "odcinki_ruchu_ust_klip_s": [
+   [
+    2.125,
+    4.25
+   ],
+   [
+    5.792,
+    6.792
+   ],
+   [
+    7.625,
+    9.333
+   ]
+  ],
+  "mowa_dlugosc_s": 5.792,
+  "start_mowy_klip_offset0_s": 2.005,
+  "pokrycie_offset0": 0.576,
+  "pokrycie_max_teoretyczne": 0.834,
+  "offset_s": 0.125,
+  "start_mowy_klip_s": 2.13,
+  "koniec_mowy_klip_s": 8.547,
+  "roznica_start_mowa_ruch_s": 0.005,
+  "pokrycie_ruchem_ust": 0.597,
+  "zakres_dopuszczalny_s": [
+   -0.042,
+   0.125
+  ]
+ },
+ {
+  "id": "E01-P2-015",
+  "ujecie": "UJ8-25",
+  "klip": "UJ8-25_r2_lokalny_v1.mp4",
+  "odcinki_ruchu_ust_klip_s": [
+   [
+    0.375,
+    4.292
+   ]
+  ],
+  "mowa_dlugosc_s": 3.375,
+  "start_mowy_klip_offset0_s": 1.504,
+  "pokrycie_offset0": 0.765,
+  "pokrycie_max_teoretyczne": 1.0,
+  "offset_s": -1.125,
+  "start_mowy_klip_s": 0.379,
+  "koniec_mowy_klip_s": 4.045,
+  "roznica_start_mowa_ruch_s": 0.004,
+  "pokrycie_ruchem_ust": 1.0,
+  "zakres_dopuszczalny_s": [
+   -1.292,
+   -0.958
+  ]
+ }
+]

@@ -1,0 +1,397 @@
+{
+ "dlugosc": {
+  "klatek": 3547,
+  "obraz_s": 147.791667,
+  "audio_s": 147.792,
+  "os_s": 147.7917,
+  "roznica_obraz_audio_s": -0.0003,
+  "roznica_klatek_os": 0
+ },
+ "kwestie": [
+  {
+   "id": "E01-P2-001",
+   "ujecie": "UJ8-03",
+   "offset_s": 0.0,
+   "od_s": 9.5,
+   "do_s": 18.91,
+   "przerwa_od_poprzedniej_s": null,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 9.5
+  },
+  {
+   "id": "E01-P2-002",
+   "ujecie": "UJ8-04",
+   "offset_s": 0.125,
+   "od_s": 22.25,
+   "do_s": 28.66,
+   "przerwa_od_poprzedniej_s": 3.34,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 22.25
+  },
+  {
+   "id": "E01-P2-003",
+   "ujecie": "UJ8-05/06",
+   "offset_s": 0.0,
+   "od_s": 29.417,
+   "do_s": 31.127,
+   "przerwa_od_poprzedniej_s": 0.757,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 29.417
+  },
+  {
+   "id": "E01-P2-004",
+   "ujecie": "UJ8-05/06",
+   "offset_s": 0.0,
+   "od_s": 31.217,
+   "do_s": 33.057,
+   "przerwa_od_poprzedniej_s": 0.09,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 30.917
+  },
+  {
+   "id": "E01-P2-005",
+   "ujecie": "UJ8-08",
+   "offset_s": 0.0,
+   "od_s": 41.417,
+   "do_s": 43.257,
+   "przerwa_od_poprzedniej_s": 8.36,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 41.407
+  },
+  {
+   "id": "E01-P2-006",
+   "ujecie": "UJ8-09",
+   "offset_s": 0.0,
+   "od_s": 44.05,
+   "do_s": 44.42,
+   "przerwa_od_poprzedniej_s": 0.793,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 44.03
+  },
+  {
+   "id": "E01-P2-007",
+   "ujecie": "UJ8-10",
+   "offset_s": 0.52,
+   "od_s": 45.77,
+   "do_s": 51.0,
+   "przerwa_od_poprzedniej_s": 1.35,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 45.77
+  },
+  {
+   "id": "E01-P2-008",
+   "ujecie": "UJ8-12",
+   "offset_s": 0.48,
+   "od_s": 57.73,
+   "do_s": 60.17,
+   "przerwa_od_poprzedniej_s": 6.73,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 57.73
+  },
+  {
+   "id": "E01-P2-009",
+   "ujecie": "UJ8-13",
+   "offset_s": -0.22,
+   "od_s": 60.28,
+   "do_s": 61.16,
+   "przerwa_od_poprzedniej_s": 0.11,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 60.03
+  },
+  {
+   "id": "E01-P2-010",
+   "ujecie": "UJ8-16",
+   "offset_s": 0.0,
+   "od_s": 75.3,
+   "do_s": 78.51,
+   "przerwa_od_poprzedniej_s": 14.14,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 75.3
+  },
+  {
+   "id": "E01-P2-011",
+   "ujecie": "UJ8-17",
+   "offset_s": 0.0,
+   "od_s": 81.417,
+   "do_s": 83.627,
+   "przerwa_od_poprzedniej_s": 2.907,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 81.417
+  },
+  {
+   "id": "E01-P2-012",
+   "ujecie": "UJ8-21",
+   "offset_s": 0.0,
+   "od_s": 101.217,
+   "do_s": 104.437,
+   "przerwa_od_poprzedniej_s": 17.59,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 101.187
+  },
+  {
+   "id": "E01-P2-013",
+   "ujecie": "UJ8-22",
+   "offset_s": 0.0,
+   "od_s": 105.333,
+   "do_s": 108.113,
+   "przerwa_od_poprzedniej_s": 0.896,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 105.333
+  },
+  {
+   "id": "E01-P2-014",
+   "ujecie": "UJ8-23",
+   "offset_s": 0.0,
+   "od_s": 109.042,
+   "do_s": 111.112,
+   "przerwa_od_poprzedniej_s": 0.929,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 109.042
+  },
+  {
+   "id": "E01-P2-015",
+   "ujecie": "UJ8-25",
+   "offset_s": -1.125,
+   "od_s": 118.917,
+   "do_s": 122.567,
+   "przerwa_od_poprzedniej_s": 7.805,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 118.917
+  },
+  {
+   "id": "E01-P2-016",
+   "ujecie": "UJ8-26",
+   "offset_s": 0.0,
+   "od_s": 124.092,
+   "do_s": 126.332,
+   "przerwa_od_poprzedniej_s": 1.525,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 124.092
+  },
+  {
+   "id": "E01-P2-017",
+   "ujecie": "UJ8-27",
+   "offset_s": 0.0,
+   "od_s": 129.292,
+   "do_s": 131.912,
+   "przerwa_od_poprzedniej_s": 2.96,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 129.302
+  },
+  {
+   "id": "E01-P2-018",
+   "ujecie": "UJ8-28",
+   "offset_s": 0.0,
+   "od_s": 135.092,
+   "do_s": 136.912,
+   "przerwa_od_poprzedniej_s": 3.18,
+   "w_ujeciu": true,
+   "poczatek_w_stemie_s": 135.092
+  }
+ ],
+ "kolejnosc_P2_001_018": true,
+ "poziomy": {
+  "mowa_w_oknach_LUFS": -20.39,
+  "cel_LUFS": -20.5,
+  "tolerancja": 1.0,
+  "kwestie_LUFS": {
+   "E01-P2-001": -20.4,
+   "E01-P2-002": -20.3,
+   "E01-P2-003": -20.0,
+   "E01-P2-004": -19.6,
+   "E01-P2-005": -19.6,
+   "E01-P2-006": -67.0,
+   "E01-P2-007": -20.4,
+   "E01-P2-008": -21.7,
+   "E01-P2-009": -18.6,
+   "E01-P2-010": -20.3,
+   "E01-P2-011": -19.7,
+   "E01-P2-012": -20.0,
+   "E01-P2-013": -20.2,
+   "E01-P2-014": -19.5,
+   "E01-P2-015": -20.2,
+   "E01-P2-016": -19.9,
+   "E01-P2-017": -20.1,
+   "E01-P2-018": -19.7
+  },
+  "calosc_LUFS": -21.8,
+  "TP_dBFS": -1.3,
+  "probki_ge_0_999": 0,
+  "maks_probka": 0.8588,
+  "cisza_ponizej_minus60dB": [
+   "0",
+   "0.338625"
+  ],
+  "volumedetect": [
+   [
+    "mean_volume",
+    "-27.5"
+   ],
+   [
+    "max_volume",
+    "-1.3"
+   ]
+  ]
+ },
+ "szwy": {
+  "liczba_szwow": 28,
+  "szwy": [
+   {
+    "klatka": 96,
+    "ujecie": "UJ8-02",
+    "roznica": 44.7
+   },
+   {
+    "klatka": 192,
+    "ujecie": "UJ8-03",
+    "roznica": 22.6
+   },
+   {
+    "klatka": 483,
+    "ujecie": "UJ8-04",
+    "roznica": 45.4
+   },
+   {
+    "klatka": 694,
+    "ujecie": "UJ8-05/06",
+    "roznica": 7.3
+   },
+   {
+    "klatka": 838,
+    "ujecie": "UJ8-07",
+    "roznica": 37.7
+   },
+   {
+    "klatka": 958,
+    "ujecie": "UJ8-08",
+    "roznica": 36.7
+   },
+   {
+    "klatka": 1048,
+    "ujecie": "UJ8-09",
+    "roznica": 0.3
+   },
+   {
+    "klatka": 1076,
+    "ujecie": "UJ8-10",
+    "roznica": 60.4
+   },
+   {
+    "klatka": 1242,
+    "ujecie": "UJ8-11",
+    "roznica": 40.2
+   },
+   {
+    "klatka": 1338,
+    "ujecie": "UJ8-12",
+    "roznica": 39.4
+   },
+   {
+    "klatka": 1442,
+    "ujecie": "UJ8-13",
+    "roznica": 54.6
+   },
+   {
+    "klatka": 1560,
+    "ujecie": "UJ8-14",
+    "roznica": 49.5
+   },
+   {
+    "klatka": 1656,
+    "ujecie": "UJ8-15",
+    "roznica": 36.0
+   },
+   {
+    "klatka": 1776,
+    "ujecie": "UJ8-16",
+    "roznica": 35.7
+   },
+   {
+    "klatka": 1944,
+    "ujecie": "UJ8-17",
+    "roznica": 48.6
+   },
+   {
+    "klatka": 2086,
+    "ujecie": "UJ8-18",
+    "roznica": 5.5
+   },
+   {
+    "klatka": 2206,
+    "ujecie": "UJ8-19",
+    "roznica": 44.8
+   },
+   {
+    "klatka": 2302,
+    "ujecie": "UJ8-20",
+    "roznica": 54.3
+   },
+   {
+    "klatka": 2398,
+    "ujecie": "UJ8-21",
+    "roznica": 38.3
+   },
+   {
+    "klatka": 2516,
+    "ujecie": "UJ8-22",
+    "roznica": 45.1
+   },
+   {
+    "klatka": 2605,
+    "ujecie": "UJ8-23",
+    "roznica": 50.8
+   },
+   {
+    "klatka": 2749,
+    "ujecie": "UJ8-24",
+    "roznica": 44.0
+   },
+   {
+    "klatka": 2845,
+    "ujecie": "UJ8-25",
+    "roznica": 57.8
+   },
+   {
+    "klatka": 2969,
+    "ujecie": "UJ8-26",
+    "roznica": 49.3
+   },
+   {
+    "klatka": 3067,
+    "ujecie": "UJ8-27",
+    "roznica": 54.4
+   },
+   {
+    "klatka": 3187,
+    "ujecie": "UJ8-28",
+    "roznica": 38.3
+   },
+   {
+    "klatka": 3355,
+    "ujecie": "UJ8-29",
+    "roznica": 38.6
+   },
+   {
+    "klatka": 3451,
+    "ujecie": "UJ8-30",
+    "roznica": 52.9
+   }
+  ],
+  "twarde_ciecia_roznica_gt_12": 25,
+  "skoki_poza_szwami_gt_12": [],
+  "dissolve_UJ8_04_do_05_06_roznice_klatek": [
+   0.6,
+   0.1,
+   0.7,
+   7.1,
+   7.4,
+   7.4,
+   7.5,
+   7.4,
+   7.3,
+   0.1,
+   0.1
+  ],
+  "maks_roznica_poza_szwami": 7.5
+ }
+}

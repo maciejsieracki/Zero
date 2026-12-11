@@ -1,0 +1,95 @@
+{
+ "opis": "Offsety audio kwestii v3 (os miksu; wideo bez zmian). P2-002 i P2-015: pomiar v3 klatka po klatce (pomiar_ust_sc7_v3.py, dobor_offsetow_sc7_v3.py); P2-007/008/009 jak v2. Pozostale kwestie offset 0.",
+ "offsety": [
+  {
+   "id": "E01-P2-002",
+   "ujecie": "UJ8-04",
+   "offset_s": 0.125,
+   "zrodlo": "pomiar v3 (dobor_offsetow_sc7_v3.py)",
+   "mowa_od_v1_s": 22.125,
+   "mowa_do_v1_s": 28.535,
+   "mowa_od_v3_s": 22.25,
+   "mowa_do_v3_s": 28.66,
+   "start_mowy_w_klipie_s": 2.13,
+   "odcinki_ruchu_ust_klip_s": [
+    [
+     2.125,
+     4.25
+    ],
+    [
+     5.792,
+     6.792
+    ],
+    [
+     7.625,
+     9.333
+    ]
+   ],
+   "roznica_start_mowa_ruch_s": 0.005,
+   "pokrycie_ruchem_ust": 0.597,
+   "pokrycie_offset0": 0.576,
+   "pokrycie_max_teoretyczne": 0.834,
+   "zakres_dopuszczalny_s": [
+    -0.042,
+    0.125
+   ]
+  },
+  {
+   "id": "E01-P2-007",
+   "ujecie": "UJ8-10",
+   "offset_s": 0.52,
+   "mowa_od_v1_s": 45.25,
+   "mowa_do_v1_s": 50.48,
+   "mowa_od_v3_s": 45.77,
+   "mowa_do_v3_s": 51.0,
+   "zrodlo": "jak v2 (bez zmian)"
+  },
+  {
+   "id": "E01-P2-008",
+   "ujecie": "UJ8-12",
+   "offset_s": 0.48,
+   "mowa_od_v1_s": 57.25,
+   "mowa_do_v1_s": 59.69,
+   "mowa_od_v3_s": 57.73,
+   "mowa_do_v3_s": 60.17,
+   "zrodlo": "jak v2 (bez zmian)"
+  },
+  {
+   "id": "E01-P2-009",
+   "ujecie": "UJ8-13",
+   "offset_s": -0.22,
+   "mowa_od_v1_s": 60.5,
+   "mowa_do_v1_s": 61.38,
+   "mowa_od_v3_s": 60.28,
+   "mowa_do_v3_s": 61.16,
+   "zrodlo": "jak v2 (bez zmian)"
+  },
+  {
+   "id": "E01-P2-015",
+   "ujecie": "UJ8-25",
+   "offset_s": -1.125,
+   "zrodlo": "pomiar v3 (dobor_offsetow_sc7_v3.py)",
+   "mowa_od_v1_s": 120.042,
+   "mowa_do_v1_s": 123.692,
+   "mowa_od_v3_s": 118.917,
+   "mowa_do_v3_s": 122.567,
+   "start_mowy_w_klipie_s": 0.379,
+   "odcinki_ruchu_ust_klip_s": [
+    [
+     0.375,
+     4.292
+    ]
+   ],
+   "roznica_start_mowa_ruch_s": 0.004,
+   "pokrycie_ruchem_ust": 1.0,
+   "pokrycie_offset0": 0.765,
+   "pokrycie_max_teoretyczne": 1.0,
+   "zakres_dopuszczalny_s": [
+    -1.292,
+    -0.958
+   ]
+  }
+ ],
+ "mix": "media/E01_sc7/montaz/E01_SCENA07_audio_v3_offsety.flac",
+ "stem_mowa": "media/E01_sc7/montaz/E01_SCENA07_stem_mowa_v3_offsety.flac"
+}
