@@ -2106,3 +2106,7 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-325 — Scena 7: ciągłość treści tablicy (2026-12-11)
 - **Podstawa:** właściciel: „Minuta 19 na tablicy. Na tym ujęciu są całkiem inne bazgroły, schematy niż wcześniej i niż później.” (ODCZYT ORKIESTRATORA: chodzi o ok. 0:19 montażu roboczego v2 sceny 7; do sprostowania jednym zdaniem, jeśli chodziło o inny moment.)
 - **Działanie:** to wada wyglądu pomieszczenia (treść tablicy musi być spójna w całej scenie, razem z ECHO-324). Diagnoza rozszerzona o to ujęcie; najpierw poprawka lokalna, w razie potrzeby regeneracja klipu na Flash; koszt zgłoszę po scenie (ECHO-287).
+
+## ECHO-326 — Scena 7: drzwi (0:30) i reguła opisu drzwi (2026-12-11)
+- **Podstawa:** właściciel o ok. 0:30 montażu roboczego v2: klamka po prawej, a drzwi otwierają się w złą stronę (przy klamce po prawej zawiasy po lewej i drzwi powinny otwierać się ku postaci od strony klamki); zamknięcie też źle; z drzwiami „zawsze jest problem" — unikać w scenach, ale bez przesady, a gdy występują, opisywać: gdzie klamka, którą ręką otwiera/zamyka, gdzie zawias, w którą stronę i jak się otwierają.
+- **Decyzja (technika, ECHO-245):** (1) naprawa klipu: najpierw lokalnie, potem regeneracja; (2) nowa reguła w skillu budowania scenariuszy i wytycznych agentów: obowiązkowy opis drzwi w każdej karcie/prompcie; preferowane cięcie na drzwi już otwarte/zamknięte, gdy scena nie wymaga pełnego ruchu. Wcześniejsza uwaga Evaluatora o UJ8-18 (zawias po złej stronie), którą uznawałem za akceptowalną, jest tym samym uchylona.
