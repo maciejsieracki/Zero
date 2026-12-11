@@ -92,20 +92,37 @@ class T(unittest.TestCase):
         self.assertEqual(f[2], 'BV4')
         self.assertIn('BV4', [r[2][0] for r in self.m.refy(f) if r[2]])
 
-    def test_uj11_36_poprawka_vera_i_aga(self):
+    def test_uj11_36_aga_sama(self):
         f = [x for x in self.m.F if self.m.klucz(x) == 'UJ11-36_START'][0]
+        self.assertEqual(f[4], ['Aga'])
         p, neg = self.m.prompt(f)
         pl = [r[1] for r in self.m.refy(f) if r[1]]
-        for v in self.m.VERA + self.m.AGA:
+        for v in self.m.AGA:
             self.assertIn(v, pl)
+        for v in self.m.VERA:
+            self.assertNotIn(v, pl)
+        self.assertIn('exactly ONE person in the whole frame, Aga', p)
+        self.assertNotIn('IDENTITY:', p)
+        self.assertNotIn('Vera, a middle-aged', p)
+        self.assertIn(', Vera, second woman', neg)
         self.assertLessEqual(len(p.split()), 650)
-        for fr in ('standing blond woman in black is Vera', 'seated dark-haired young woman', 'IDENTITY: images 3-4 show Aga', 'images 5-6 show Vera', 'exactly ONE Aga and exactly ONE Vera'):
-            self.assertIn(fr, p)
-        self.assertNotIn(', Vera, second woman', neg)
         self.assertEqual(self.m.kontrola_promptu(f), [])
-        # inne klatki bez zmiany tresci IDENTITY
         g = [x for x in self.m.F if self.m.klucz(x) == 'UJ11-35_START'][0]
-        self.assertNotIn('IDENTITY:', self.m.prompt(g)[0])
+        self.assertEqual(g[4], ['Aga', 'Vera'])
+
+    def test_status_przyjecia_startu(self):
+        for st in ('ZAAKCEPTOWANA (FC)', 'Z ZASTRZEŻENIEM (FC): x', 'Z ZASTRZEZENIEM', 'PRZYJETA: EVAL+FC'):
+            self.assertTrue(self.m.STATUS_PRZYJETY.match(st.upper()), st)
+        for st in ('KANDYDAT', 'ODRZUCONA', 'ZWROT'):
+            self.assertFalse(self.m.STATUS_PRZYJETY.match(st.upper()), st)
+
+    def test_meta_35_start_przyjety_i_przeprowadza_dry_run_konca(self):
+        rel = self.m.TU + 'E01_SC10_UJ11-35_start_flash_v1.png'
+        self.assertEqual(self.m.przyjety_start(rel, 'UJ11-35_START'), [])
+        rc, out = uruchom(self.m, '--tylko', 'UJ11-35_KONIEC', '--przyjeta', 'UJ11-35_START=' + rel)
+        self.assertEqual(rc, 0, out)
+        self.assertIn('DRY-RUN', out)
+        self.assertEqual(open(self.rej, 'rb').read(), self.rej0)
 
     def test_tryb_55_sufiks_r_bez_nadpisania_oryginalu(self):
         f = [x for x in self.m.F if self.m.klucz(x) == 'UJ11-36_START'][0]
@@ -146,6 +163,8 @@ class T(unittest.TestCase):
             self.assertTrue(self.m.przyjety_start(rel, 'UJ11-35_START'))          # inna para
             meta(status='PRZYJETA: EVAL+FC', sha256='0' * 64)
             self.assertTrue(self.m.przyjety_start(rel, 'UJ11-35_START'))          # SHA
+            meta(status='ODRZUCONA')
+            self.assertTrue(self.m.przyjety_start(rel, 'UJ11-35_START'))          # obcy status
             meta(status='PRZYJETA: EVAL+FC')
             self.assertEqual(self.m.przyjety_start(rel, 'UJ11-35_START'), [])
             meta()                                                                 # przez main: KANDYDAT = odmowa, bez sieci

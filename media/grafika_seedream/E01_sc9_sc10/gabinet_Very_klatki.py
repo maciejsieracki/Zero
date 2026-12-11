@@ -98,11 +98,9 @@ F = [
     ('UJ11-35', 'KONIEC', 'BV4', None, ['Aga', 'Vera'], ROOM_TRAKCIE + '; ' + DRZWI,
      'wide shot of the whole office, static camera exactly as in image 1',
      'Frame-left: Vera standing next to the open box A at the left end of the desk, looking at Aga. Frame-right: Aga SITTING on the wooden chair at the right end of the desk, turned toward frame-left, hands on her knees, looking at her mother; the chair pulled slightly back from the desk; both lips closed.'),
-    ('UJ11-36', 'START', 'BV4', (1300, 640, 2300, 1202), ['Aga', 'Vera'], 'the open door and the bright corridor behind, the desk end softly out of focus; exactly ONE plain wooden slat-back chair',
-     'medium two-shot from slightly below eye level, static camera, Aga seated large in the foreground at frame-right, Vera standing at the left edge of the frame',
-     'Frame-right: Aga SEATED on the wooden slat-back chair, 3/4 view, hands on her knees, looking toward frame-left and slightly up at her mother, lips closed. '
-     'Frame-left edge: Vera STANDING, shown from the waist up and cut by the left frame edge, in the black tailored blazer over the cream blouse, her light-blond grey-streaked hair in the low bun, looking down at Aga, lips closed. '
-     'The two are two DIFFERENT women with different faces and different clothes: the standing blond woman in black is Vera (older, taller, angular face), the seated dark-haired young woman in the taupe sweater is Aga; nobody else.'),
+    ('UJ11-36', 'START', 'BV4', (1300, 640, 2300, 1202), ['Aga'], 'the open door and the bright corridor behind, the desk end softly out of focus; exactly ONE plain wooden slat-back chair',
+     'close-up from the chest up, static camera from slightly below eye level, Aga seated large in the frame',
+     'Aga alone, SEATED on the wooden slat-back chair, 3/4 view, hands on her knees, looking toward frame-left and slightly up at her mother off-frame, lips closed; Vera is not in the frame.'),
     ('UJ11-37', 'START', 'BV2', (300, 300, 1400, 919), ['Vera'], ROOM_TRAKCIE,
      'medium close-up from the waist up, static camera from a lower angle',
      'Vera alone, standing, from the waist up, 3/4 view, looking toward frame-right and slightly down (at her seated daughter off-frame); her hands lowered; calm; her lips are closed.'),
@@ -128,7 +126,7 @@ F = [
      'wide shot of the whole office, static camera as in image 1',
      'Frame-left: Vera standing at the shelf end of the desk next to box A, her RIGHT hand reaching toward a book on the shelf, her LEFT hand on the box. Frame-right: Aga SEATED on the wooden chair, watching her mother; the door open; both lips closed.'),
 ]
-JAWNE_ROLE = {'UJ11-36'}   # dwie postacie: prompt wprost mowi, ktory obraz to ktora kobieta (poprawka UJ11-36, ECHO-306/307)
+JAWNE_ROLE = set()   # dwie postacie w jednym kadrze: prompt wprost mowi, ktory obraz to ktora kobieta (obecnie brak: UJ11-36 wg karty to Aga sama)
 POTRZEBNE_BV2 = {'UJ11-44'}   # druga baza (BV2) jako wzorzec pustej polki
 
 
@@ -281,6 +279,9 @@ def licz_wpisy(rj, fid, prefiks):
     return sum(1 for w in rj['wpisy'] if w.get('temat') == TEMAT and str(w.get('id', '')).startswith(f'{fid}_{prefiks}') and w.get('status') == 'ok')
 
 
+STATUS_PRZYJETY = re.compile(r'^(ZAAKCEPTOWAN|PRZYJ[EĘ]T|Z ZASTRZE[ZŻ])')
+
+
 def przyjety_start(sciezka, klucz_startu):
     """Bramka KONIEC (U2): START tej samej pary ma plik, meta z tym samym id i SHA oraz status przyjecia (nie KANDYDAT). Lista bledow."""
     if not sciezka:
@@ -299,9 +300,11 @@ def przyjety_start(sciezka, klucz_startu):
         bl.append(f'meta nalezy do {m.get("id")}, a nie do {klucz_startu}')
     if m.get('sha256') != sha(sciezka):
         bl.append('SHA pliku rozni sie od meta')
-    st = str(m.get('status', ''))
-    if not st.strip() or st.upper().startswith('KANDYDAT'):
+    st = str(m.get('status', '')).strip().upper()
+    if not st.strip() or st.startswith('KANDYDAT'):
         bl.append('status startu to KANDYDAT lub pusty (brak zapisu przyjecia przez Evaluatora i FC)')
+    elif not STATUS_PRZYJETY.match(st):
+        bl.append('status startu nie jest przyjeciem (dozwolone: ZAAKCEPTOWANA..., PRZYJETA..., Z ZASTRZEZENIEM...)')
     return bl
 
 

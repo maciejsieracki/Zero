@@ -1,6 +1,6 @@
 {
   "zadanie": "UJ11-29: usuniecie szaro-bezowej walizki z blatu (retusz lokalny, 0 USD, bez generacji); wypelnienie sciana i krawedzia blatu",
-  "status": "KANDYDAT: czeka na niezalezna ocene Evaluatora, potem FC; nie przyjety",
+  "status": "Z ZASTRZEŻENIEM (FC_GABINET_KLATKI_START.md): gładki blat widoczny przy jasności x3; retusze wyczerpane (2/2)",
   "koszt_usd": 0,
   "generacja": false,
   "narzedzia": "opencv, numpy, PIL",

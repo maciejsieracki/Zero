@@ -1,6 +1,6 @@
 {
   "klatka": "E01_SC10_UJ11-33_start_flash_v1_lokalny_v1",
-  "status": "KANDYDAT",
+  "status": "Z ZASTRZEŻENIEM (FC_GABINET_KLATKI_START.md): uskok i kreska desek przy powiększeniu",
   "koszt_usd": 0,
   "generacja": false,
   "narzedzia": "opencv, numpy",

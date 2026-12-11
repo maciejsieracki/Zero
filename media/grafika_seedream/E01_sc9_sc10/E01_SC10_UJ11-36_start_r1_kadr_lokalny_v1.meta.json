@@ -1,6 +1,6 @@
 {
   "zadanie": "UJ11-36 kadr lokalny: Aga sama od piersi, Vera poza kadrem (0 USD)",
-  "status": "KANDYDAT",
+  "status": "Z ZASTRZEŻENIEM (FC_GABINET_KLATKI_START.md): miękkość po powiększeniu 2,84x; dłonie poza kadrem",
   "skrypt": "kadr_lokalny_UJ11-36.py",
   "wejscie": "E01_SC10_UJ11-36_start_r1.png",
   "wejscie_sha256": "62c8226839feec91f8992311a9d4f72db8687c465a074cde63875c9d849b23ac",

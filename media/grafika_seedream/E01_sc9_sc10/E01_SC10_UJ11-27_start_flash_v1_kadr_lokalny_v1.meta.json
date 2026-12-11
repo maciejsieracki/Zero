@@ -1,6 +1,6 @@
 {
   "zadanie": "UJ11-27 kadr lokalny: dlonie Very z ramka, bez rekawow i przedramion (0 USD)",
-  "status": "KANDYDAT",
+  "status": "Z ZASTRZEŻENIEM (FC_UJ11-27_KADR_V1.md): warunek: kontrola klipu pod kątem pudła A; zastępuje oryginał",
   "skrypt": "kadr_lokalny_UJ11-27.py",
   "wejscie": "E01_SC10_UJ11-27_start_flash_v1.png",
   "wejscie_sha256": "8a915d6359d13e59097d52c353fd3d3e6936ff8ae4f0091078b68eb32fb3fe70",
