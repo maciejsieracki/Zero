@@ -3454,6 +3454,76 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-39_start_flash_v1.png",
    "wejscia": 4,
    "uwaga": "kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ11-40_START_flash_v1",
+   "model": "dola-seedream-5-0-flash-260915",
+   "temat": "SEEDREAM-sc10-GABINET-KLATKI",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": "pilot_flash",
+   "sha256": "c4e1f9dc25dac1a7dd4bded826506357259309d0038b23580ef36a2d935b7e0e",
+   "czas": "2026-12-11 18:20:51",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-40_start_flash_v1.png",
+   "wejscia": 6,
+   "uwaga": "kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ11-41_START_flash_v1",
+   "model": "dola-seedream-5-0-flash-260915",
+   "temat": "SEEDREAM-sc10-GABINET-KLATKI",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": "pilot_flash",
+   "sha256": "cbe335bd4b4581e1672084bd34397a409f462feb5a54dfbc561550461fb60314",
+   "czas": "2026-12-11 18:21:17",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-41_start_flash_v1.png",
+   "wejscia": 4,
+   "uwaga": "kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ11-42_START_flash_v1",
+   "model": "dola-seedream-5-0-flash-260915",
+   "temat": "SEEDREAM-sc10-GABINET-KLATKI",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": "pilot_flash",
+   "sha256": "bb089925ab791263a34735d9325ab74d85aed3a39c12acc2bac268b473ca6a89",
+   "czas": "2026-12-11 18:21:43",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-42_start_flash_v1.png",
+   "wejscia": 4,
+   "uwaga": "kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ11-43_START_flash_v1",
+   "model": "dola-seedream-5-0-flash-260915",
+   "temat": "SEEDREAM-sc10-GABINET-KLATKI",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": "pilot_flash",
+   "sha256": "9228c66b0fbe53e461ed3e7502db8efe7ea00d3941ef606d83af1ad472583ae5",
+   "czas": "2026-12-11 18:22:08",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-43_start_flash_v1.png",
+   "wejscia": 6,
+   "uwaga": "kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ11-44_START_flash_v1",
+   "model": "dola-seedream-5-0-flash-260915",
+   "temat": "SEEDREAM-sc10-GABINET-KLATKI",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": "pilot_flash",
+   "sha256": "dd53299d703eb8c2f5632e82bd64f32a237a836a4fae3bb4a11977c1dc5068a3",
+   "czas": "2026-12-11 18:22:34",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-44_start_flash_v1.png",
+   "wejscia": 6,
+   "uwaga": "kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }
