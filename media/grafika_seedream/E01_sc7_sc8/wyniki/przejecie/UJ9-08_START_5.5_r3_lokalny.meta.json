@@ -1,0 +1,19 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ9-03_KONIEC_5.5_r2.png",
+ "sha256_zrodlo": "1793247ecba3151d9b65ff37ec86b285cd6b9431530f1e4513a8041a8124ccfe",
+ "dawca_tomka": "wyniki/przejecie/UJ9-08_START_5.5_r3.png",
+ "sha256_dawca": "bf46ed9f12c10e660cec09cdeb2d2ddb9f77946585b42afe6a0890fd1737b326",
+ "skrypt": "retusz_UJ9-08.py",
+ "wynik": "wyniki/przejecie/UJ9-08_START_5.5_r3_lokalny.png",
+ "sha256_wynik": "516eab8b170164aab41889a1b5769423d8b0ca0f80e5892bd058c5b96c981614",
+ "droga": "retusz lokalny 0 USD (PIL/numpy/cv2), bez sieci, ECHO-283 wariant A",
+ "metoda": "baza UJ9-03 KONIEC r2 (Marta bez zmian) + wycinek Tomka z UJ9-08 START r3 (GrabCut, miekka krawedz sigma 1,3 px, skala 0,92 i przesuniecie do lewego konca 3. rzedu, prawa noga z klonu lewej, czesciowa korekta koloru z pierscienia, cien kontaktowy); bez drzwi",
+ "pikseli_zmienionych": 97076,
+ "bbox_zmian": [
+  416,
+  362,
+  650,
+  1075
+ ],
+ "koszt_usd": 0
+}
