@@ -6,3 +6,6 @@
 - **Kryterium (binarne):** lista klatek z kosztem, SHA-256, ścieżką i oceną wstępną; INWENTARZ zaktualizowany; koszt ≤ 1,20 USD; macierz_zaleznosci check DIFF RAZEM = 0; skan_zestawu błąd 0.
 - **Procedura naprawcza:** odrzucona klatka nie jest powtarzana w tej rundzie; następne rundy tylko po EVAL; po trzeciej rundzie STOP i nota (ECHO-240).
 - **Dalej:** osobny Evaluator na każdy kandydat (≤ 250 słów), potem Final Control na partię.
+
+## Wynik (2026-12-11)
+FC r1 542cbb5: 5 zaakceptowanych, 9 z zastrzeżeniem, 0 zwrotów; UJ11-23 wyczerpana (przycięcie lokalne). Obróbka montażowa wg FC_FALA3_KLATKI_B_r1.md. Koszt rund: 1,037 + 0,488 + 0,429 USD; projekt 5,896 USD z 7. Pytanie Q108 (wiek twarzy Very) w DECYZJE.md.
