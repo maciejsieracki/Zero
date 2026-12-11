@@ -1,0 +1,9 @@
+{
+ "wynik": "wyniki/przejecie/UJ8-28_START_5.5_r4.png",
+ "sha256_wynik": "60c6fef85305c3cc6c4529c6ff7fb5391dc077f359b22488d61e2ab45d5245ce",
+ "droga": "generacja 5.5 (przejecie), runda 4/6 (wyjatek ECHO-285)",
+ "model": "5.5",
+ "runda": 4,
+ "przyjete_wejscia": {},
+ "koszt_usd": 0.075
+}
