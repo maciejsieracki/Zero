@@ -1,0 +1,14 @@
+{
+ "id": "UJ8-30_v10",
+ "poprawka": "S7-13",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "opis": "UJ8-30 jako jedno ujecie z UJ8-26 kl. 0-29 (zwolnione ok. x3,3, najazd x1,07), bez wstawki z ruchem ust",
+ "zrodlo": "media/E01_sc7/wideo/UJ8-26_v10.mp4",
+ "zrodlo_sha256": "97c0541c6e9910af6243c5e4c155ec330157536896103820862aa2967554385c",
+ "wynik": "UJ8-30_v10.mp4",
+ "wynik_sha256": "2ff6757f4827db58d33029525e7e0c619849e3e69eaffc694c0388a6409d2f55",
+ "koszt_USD": 0,
+ "audio": false,
+ "skrypt": "media/E01_sc7/montaz/retusz_S7-13_UJ8-30.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}
