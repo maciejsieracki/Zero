@@ -2289,3 +2289,6 @@ Decyzje techniczne (ECHO-245):
 
 ## ECHO-364 — P15 = A: bezpośrednia zgoda na jedno płatne wywołanie UJ9-04 r4 (2026-12-11)
 - Kontrola środowiska zablokowała wywołanie operatora (zgoda przekazana przez orkiestratora nie wystarczyła). Właściciel odpowiedział w formularzu: P15 = A — zatwierdza TO JEDNO płatne wywołanie `--generuj --fix-z G --tylko UJ9-04_START --limit-usd 0.15` (4. runda). Dotyczy wyłącznie tego wywołania.
+
+## ECHO-365 — pokoje sceny 7: okno kuchni i ściana za kamerą (2026-12-11)
+- P16 = A (okno kuchni na prawej ścianie W2, zgodnie z kartą; ujęcia z oknem za kuchenką do sprawdzenia/retuszu). P17 = A (ściana za kamerą kuchni nie jest pokazywana w żadnym ujęciu). Decyzje techniczne orkiestratora (informuję): L-D1 szare biurko z lampą = ciągły blat W4; L-D3 szafki W4 szare (właściciel); L-D2 dopisek ECHO-349 w KARTY_UJEC_P2.md do poprawienia (sprzeczny z ECHO-358/359).
