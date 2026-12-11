@@ -36,3 +36,9 @@ Do wklejenia w prompt. Wpisy BG-xxx: `REJESTR_BLEDOW_GENERACJI_sc7_sc8.md`, `REJ
 
 ## Drzwi (karta i prompt)
 Podaj: stronę klamki i stronę zawiasów (przeciwną niż klamka), kierunek otwarcia (do wnętrza / na zewnątrz; krawędź z klamką idzie ku osobie ciągnącej), którą ręką otwiera i zamyka oraz ruch ręki i ciała. Gdy scena nie wymaga ruchu skrzydła, tnij na drzwi otwarte lub zamknięte. Szczegóły: skill `zero-budowanie-scenariuszy` §12.
+
+## Pomieszczenia: każda ściana sfotografowana (ECHO-366)
+- Przy pierwszym wystąpieniu pomieszczenia każda ściana ma własną klatkę referencyjną bez postaci. Ściana główna na pierwszym planie, kadr zawsze lekko zahacza o lewą i prawą ścianę sąsiednią.
+- Ściany numerowane W1…Wn, rzut z góry, listy „JEST / NIE MA”. Generator dostaje rzut i numer ściany (karta: „kamera patrzy na ścianę Wn”).
+- Operator tworzy rzut i klatki ścian przed klatkami z postaciami; Evaluator sprawdza referencje ścian i zgodność z rzutem.
+- Orkiestrator przed wideo pokazuje właścicielowi wszystkie klatki sceny, referencje pomieszczenia i wszystkie postacie (ECHO-362). Szczegóły: skill `zero-budowanie-scenariuszy` §4a.

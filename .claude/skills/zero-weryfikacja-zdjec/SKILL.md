@@ -59,6 +59,7 @@ Maks. 3 rundy płatne na klatkę (ECHO-280). Wyjątek: jawne dodatkowe rundy od 
 - Kadr szerszy niż karta, tło ostre, wzrok (BG-015, 503, 514, tylko kosmetyka wg p. 4); lewo/prawo i osie (BG-505); tłum (BG-513).
 - Ślady retuszu: szwy, plamy, mglisty prostokąt (BG-016, 509).
 - Zgodność z rzutem pokoju (ECHO-360): porównaj klatkę ze schematem pokoju (`media/<scena>/pokoje/POKOJ_*.md`) i numerem ściany z karty („kamera patrzy na ścianę Wn”): każdy mebel z listy „JEST” na swojej ścianie, nic z listy „NIE MA”, drzwi i okna po właściwej stronie. Dodatkowy lub przeniesiony mebel to błąd pomieszczenia (podstawa rundy, p. 5 retusz lokalny najpierw).
+- Referencje ścian (ECHO-366): przy pierwszym wystąpieniu pomieszczenia sprawdź, że istnieje klatka referencyjna każdej ściany W1…Wn bez postaci, ściana główna na pierwszym planie, kadr lekko zahacza o lewą i prawą ścianę sąsiednią, a klatka pomieszczenia zgadza się z rzutem (lista „JEST / NIE MA”). Brak referencji ściany lub niezgodność z rzutem to błąd (nie PWN).
 - Pełna tabela z radami: oba rejestry BG oraz `docs/produkcja/REJESTR_BLEDOW_E01.md`.
 
 ## 8. Błędy procesu (BG-520…528)

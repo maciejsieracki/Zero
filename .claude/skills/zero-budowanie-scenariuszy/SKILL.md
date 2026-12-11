@@ -51,6 +51,11 @@ Wzór: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (UJ16-02) oraz `KARTY_UJEC_P2
 - Każda ściana ma własną klatkę referencyjną (istniejąca przyjęta klatka lub wycinek ma pierwszeństwo, ECHO-260; nowa tylko dla ściany bez obrazu).
 - Karta ujęcia pisze „kamera patrzy na ścianę Wn” (przy narożniku: „Wn i Wm”) i podaje numer ściany; prompt dostaje schemat i klatkę tej ściany, nie opis z pamięci. To, czego ściany NIE MA, trafia do NIGDY w prompcie.
 - Evaluator sprawdza zgodność ujęcia z rzutem i ścianą (patrz `zero-weryfikacja-zdjec`, p. 7).
+- **Reguła ECHO-366 (scala ECHO-360/361/362; wiąże każdego agenta tworzącego zdjęcia pomieszczeń):**
+  - Przy PIERWSZYM wystąpieniu pomieszczenia KAŻDA ściana dostaje własną klatkę referencyjną BEZ postaci. Ściana główna jest na pierwszym planie, a kadr ZAWSZE lekko zahacza o lewą i prawą ścianę sąsiednią (widać styki).
+  - Ściany numerujemy W1…Wn; w schemacie i na liście „JEST / NIE MA” przy każdej.
+  - Generator dostaje rzut z góry i numer ściany, nie opis z pamięci.
+  - Przed wideo sceny orkiestrator pokazuje właścicielowi: wszystkie klatki sceny po kolei, referencje pomieszczenia (wszystkie ściany) i wszystkie postacie sceny (ECHO-362). Wideo startuje po jego uwagach.
 
 ## 5. Kamera i gra aktorska
 - Gra: sekunda i ręka („5,6–8,0 kciuk raz przesuwa po ekranie”), niechciane gesty zakaż wprost („does not point”).

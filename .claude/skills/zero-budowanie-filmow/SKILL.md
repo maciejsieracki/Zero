@@ -44,6 +44,9 @@ Obejrzyj arkusz klatek co ok. 0,8 s plus ostatnią klatkę (nie tylko pierwszą)
 - **Długość:** liczba całkowita 4–30 s; zapas ok. 0,5–1 s przed pierwszą kwestią; nadmiar przycinasz w montażu.
 Wada ujęcia = poprawiasz TYLKO to ujęcie (nowa wersja `_vN`), reszta zostaje. Błędy: `docs/produkcja/REJESTR_BLEDOW_E01.md` (B-xxx) i `CHECKLISTY_KONTROLI_E01.md`.
 
+### 3a. Bramka przed wideo sceny (ECHO-362, ECHO-366)
+Zanim ruszy generowanie klipów sceny, orkiestrator pokazuje właścicielowi: wszystkie klatki sceny po kolei, referencje pomieszczenia (klatka każdej ściany W1…Wn, bez postaci, kadr zahaczający o sąsiednie ściany) i wszystkie postacie sceny. Brak klatki którejś ściany albo zgodności z rzutem = nie startuj. Wideo rusza po uwagach właściciela. Zasady klatek ścian: skill `zero-budowanie-scenariuszy` §4a.
+
 ## 4. Typowe błędy wideo
 Dublowanie osoby lub rekwizytu, zamiana stron, ruch ust dłuższy lub krótszy niż mowa, niechciany element z referencji (murek, ukośne szyny) mimo zakazu w prompcie, zła naszywka, wymyślone tło po usunięciu referencji, szum w łańcuchu klatek, ciche audio po miksie, to samo cięcie kątem, zbyt długa pauza. Najpierw popraw referencję, potem wideo; ciągłość od klatki dziedziczy jej błąd.
 
