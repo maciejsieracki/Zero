@@ -2688,6 +2688,34 @@
    "czas": "2026-12-11 05:58:26",
    "usd": 0.051,
    "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-19_START_5.5_r1.png"
+  },
+  {
+   "id": "UJ9-07_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 2,
+   "paczka": "D",
+   "sha256": "44782f408f8c9fea28fb57b6fb4e479e39d35596406b7ad51d4b2835d9a09652",
+   "czas": "2026-12-11 06:03:42",
+   "usd": 0.067,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-07_START_5.5_r2.png"
+  },
+  {
+   "id": "UJ8-19_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 2,
+   "paczka": "A",
+   "sha256": "b9a98549fa5e670e5a05c361d790e9a43ed12b1ffb435fbff89ff5009510774a",
+   "czas": "2026-12-11 06:04:14",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-19_START_5.5_r2.png"
   }
  ]
 }
