@@ -2090,3 +2090,7 @@ Decyzje techniczne (ECHO-245):
 - **Polecenie właściciela (cytat):** „Audiobooka na razie nie aktualizujemy. Zostawiamy go na przyszłość.”
 - **Skutek:** żadnych dalszych prac nad audiobookiem (tekst, PDF, MP3) do osobnego polecenia. Zmiany językowe Very/Agi w sc. 7, wykonane wcześniej w ramach ECHO-318 (audiobook .md i nowy PDF `e01_audiobook_jezyk7.pdf`), zostają w repozytorium jako wersje z kopiami oryginałów w `_kopie_przed_ECHO319/` (`_jezyk6`/`_jezyk7`); stary PDF oznaczony nieaktualny. Możliwe cofnięcie z kopii na polecenie właściciela.
 - **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** nie cofam dotychczasowych zmian samodzielnie; pytam właściciela, czy je cofnąć.
+
+## ECHO-322 — Scena 8 wideo: start w wariancie A, „Co?” Tomka nagrane od nowa (2026-12-11)
+- **Podstawa:** ECHO-280 (bez limitu 7 USD, raport kosztu po generacji), ECHO-287 (koszt po każdej scenie), ECHO-318 (dla sc. 7 wybrano wariant A), polecenie właściciela „Skupiamy się na wszystkim, co ma wygenerować nam kolejne sceny filmu.” FC_SC8_START.md ZAAKCEPTOWANA Z ZASTRZEŻENIEM (ce5af3f), EVAL_SC8_WIDEO_PLAN.md PASS.
+- **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** (1) wariant A (tania wersja próbna całej sceny 8, 6,62 USD, rezerwa ok. 8,60 USD), w partiach: najpierw pięć ujęć ryzykownych (ok. 2,03 USD), reszta po ocenie; (2) „Co?” Tomka (pół sekundy, tymczasowe z sc. 3) nagrać od nowa przed generowaniem — drobna sprawa techniczna (grosze), bez zmiany wyglądu ani scenariusza. Start po zakończeniu płatnego generowania sc. 7 (jeden operator płatny naraz).
