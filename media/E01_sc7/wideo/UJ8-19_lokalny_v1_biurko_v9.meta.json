@@ -1,0 +1,25 @@
+{
+ "id": "UJ8-19_lokalny_v1",
+ "typ": "retusz lokalny v9 (0 USD, bez generacji): biurko przy drzwiach SZARE (ECHO-349), korekta chromy w masce",
+ "zrodlo": "UJ8-19_lokalny_v1.mp4",
+ "zrodlo_sha256": "74cec53a5c37956b0a0c433e2eff9c5620e2cf485fa6a45f1ea6dccce68130fc",
+ "wynik": "UJ8-19_lokalny_v1_biurko_v9.mp4",
+ "wynik_sha256": "25ba38544ffb81e0f18e8f191a765e82a5a46e67d6f6453050114fd97823a3fb",
+ "segmenty": [
+  {
+   "klatki": [
+    0,
+    95
+   ],
+   "widok": "sz01"
+  }
+ ],
+ "klatek": 97,
+ "klatek_skorygowanych": 96,
+ "maks_proc_pikseli_zmienionych_w_klatce": 1.46,
+ "zmienione_piksele_poza_maska": 0,
+ "koszt_USD": 0,
+ "audio": false,
+ "skrypt": "media/E01_sc7/montaz/retusz_biurko_v9.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}
