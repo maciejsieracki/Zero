@@ -2124,3 +2124,9 @@ Decyzje techniczne (ECHO-245):
 - **Śmiech dziecka (ECHO-328):** przyczyna to położenie i wycięcie tymczasowego nagrania (śmiech 1,25 s przed otwarciem ust w UJ8-28, urwany w momencie, gdy usta się otwierają, 10–15 dB pod kwestiami). Decyzja: najpierw poprawka lokalna (0 kredytów) w montażu v4 — fragment 1,5–3,5 s nagrania, start w momencie otwarcia ust, ok. +6 dB, dłuższy ogon; po ocenie, jeśli nadal brzmi jak kwilenie — nowe nagranie (ok. 44 kredytów/wariant) po odsłuchu właściciela.
 - **Mina Very (ECHO-328):** w UJ8-29 twarz neutralna, w UJ8-30 uśmiech zgaszony przez prompt karty („półuśmiech zanika do spokoju"). Decyzja: regeneracja UJ8-29 i UJ8-30 (razem 0,54 USD) z dopiskiem: ciepły, miękki uśmiech utrzymany do końca ujęcia (ulga i czułość).
 - **Paczka płatna (jedna naraz, po generacji sceny 9):** UJ8-02 i UJ8-03 (ECHO-327), UJ8-18 (ciasny kadr, drzwi poza kadrem; ECHO-326), UJ8-29/30; razem ok. 2,1 USD; potem montaż v4, niezależna ocena, FC, pokazanie. Koszt zgłoszę po scenie (ECHO-287).
+
+## ECHO-330 — Koszty i plan: sceny 8 i 9, paczka płatna (2026-12-11)
+- **Scena 9 (UJ13-01..12, Flash 480p, bez audio, 61 s):** 4,1175 USD, jedna runda na klip, w limicie 5,00 USD. Oceny w toku.
+- **Scena 8:** koszt wygenerowania 16 klipów 6,64 USD + regeneracja UJ9-07 (r2) 0,405 USD + 15 kredytów ElevenLabs („Co?" Tomka). EVAL montażu v2: PWN; do regeneracji UJ9-10 (ok. 0,47 USD) — usta Marty 1,6 s po początku kwestii; lokalnie: linia 001 (cięcie na Martę), poziom 008.
+- **Paczka płatna (jedna, limit 3,20 USD):** scena 7 UJ8-02, 03, 18, 29, 30 (ECHO-326/327/329), scena 8 UJ9-10, gabinet UJ11-35 KONIEC (0,018 USD).
+- **Scena 7:** dotychczas ≈ 12,76 USD (27 klipów 11,27 + UJ8-07 0,34 + regeny 1,1475). Suma wraz z paczką zostanie podana po scenie (ECHO-287).
