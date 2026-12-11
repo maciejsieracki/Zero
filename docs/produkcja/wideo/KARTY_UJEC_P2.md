@@ -129,6 +129,15 @@ okno ze starego nagrania „Wiem. Idę.” → jest `E01-P2-011_v3.mp3` „Będ�
 P2-010 → P2-011 = 2,89 s (wyjątek akcji w osi JSON); P2-001 → P2-002 = 3,19 s („patrzy, milczy”).
 
 
+### A0.5 Synchronizacja z klatkami obowiązującymi i wytycznymi generatora (SC7-WIDEO, ECHO-311, 2026-12-11)
+
+Obowiązujące klatki START i KONIEC: `media/grafika_seedream/E01_sc7_sc8/SC7_ZAMKNIECIE.md` (35 z 35, ECHO-301). Spis zmian kart i promptów:
+`docs/produkcja/wideo/SC7_WIDEO_ZMIANY.md`; podział na ujęcia: `SC7_WIDEO_PLAN.md`; dźwięk i montaż: `SC7_DZWIEK_MONTAZ.md`; koszt: `SC7_KOSZTORYS_WIDEO.md`.
+Zasady dopisane do poleceń generatora (bez zmiany fabuły i dialogów): (1) opis sali zależy od stanowiska kamery — w K1 i K1b okien nie ma w kadrze;
+(2) rysunek na tablicy „dokładnie jak w pierwszej klatce”, bez nowych napisów poza kreską wskazaną w karcie; (3) małe rekwizyty (garnek, kubek, kartki)
+„jak w pierwszej klatce”; (4) blokady A0.2 (UJ8-09, UJ8-25…27) nie ruszone — czyta je bramka; przyczyny i decyzja: `SC7_WIDEO_DO_DECYZJI.md`.
+
+
 ## 0. Co zmieniam względem planu UJ08 (i dlaczego — z rejestru błędów)
 
 | Plan UJ08 | Zmiana | Błąd z rejestru, który to wymusza |
@@ -171,9 +180,13 @@ blatu zachodniego ok. 1,5 m; od krzesła Very do drzwi — prosto na południe, 
   zachodni, ściana południowa z drzwiami.
 - **K2** — róg przy BLATACH, przy lewym końcu tablicy, patrzy na południowy wschód. Marek bliżej i po PRAWEJ, Vera dalej po
   LEWEJ; tablica przy lewej krawędzi. Tło: okna wschodnie, ściana południowa z drzwiami.
-- **K3** — na wprost tablicy z sali (jak `glowny`), tylko inserty bez postaci (UJ8-01, UJ8-19).
+- **K3** — na wprost tablicy z sali (jak `glowny`), tylko inserty bez postaci (UJ8-01, UJ8-19). [SC7-WIDEO-01: według przyjętych klatek 01S i 19S kadr to tablica na środku, lampka na blacie z lewej, okno z prawej, dwa puste krzesła pod tablicą; było — „plan bliski, kadr ciasny na tablicę”; ECHO-301, SC7_ZAMKNIECIE.md]
 - **K4** — przy tablicy, plecami do niej, patrzy na południe: dwa krzesła z siedzącymi twarzą do kamery; Vera LEWA, Marek
   PRAWY; tło: ściana południowa z drzwiami (zamknięte), z prawej koniec blatu zachodniego, z lewej okna.
+- **K1b** — [SC7-WIDEO-02: dopisane wg przyjętych klatek UJ8-17 i UJ8-18 oraz KOREKTA_KARTY_UJ8-18.md; ECHO-290, ECHO-301] wariant K1 bliżej
+  drzwi: drzwi w gładkiej ścianie z LEWEJ strony kadru tuż przy kamerze (zawiasy po lewej, klamka po prawej), tablica przy prawej
+  krawędzi, w głębi blat z lampą i szafkami, dwa krzesła na podłodze; okien w kadrze NIE ma (są za kamerą). Oś akcji bez zmian
+  (Vera po LEWEJ, Marek po PRAWEJ). Używane w UJ8-17 i UJ8-18.
 
 **Oś akcji P2 (laboratorium):** Vera zawsze po LEWEJ i patrzy w PRAWO (na Marka i na tablicę); Marek zawsze po PRAWEJ i patrzy
 w LEWO (na Verę i na tablicę). Żadne ujęcie z postaciami nie jest kręcone od strony sali (od południa) — inaczej strony się
@@ -188,6 +201,8 @@ przejścia kredens; prawa ściana: okno z firanką i zlewem. Na środku podłogi
 w SCEN nie podana, LK-07 — zostawiam światło z referencji). **Wolna podłoga:** dywanik między kuchenką a stołem; droga od
 tylnego krzesła stołu w lewo, za lewym krzesłem, do przejścia (ok. 2 m); droga od przejścia skosem do kuchenki (ok. 3 m), obok
 krzesełka dziecięcego, bez dotykania go.
+
+**Elementy stałe kuchni wg przyjętych klatek** [SC7-WIDEO-05: dopisane; ECHO-290/291, SC7_ZAMKNIECIE.md; zasada: układ mebli, okna, zasłony, kolory stałe, drobiazgi mogą się różnić]: czarny czajnik i garnek na kuchence ze spiralnymi palnikami; półka z deskami do krojenia na lewej ścianie; kremowa lodówka z mosiężną klamką; obraz w ramie i okrągły czerwony gobelin na tylnej ścianie; przejście w drewnianej futrynie; wysoki kredens z otwartymi półkami z pościelą; okno z białą firanką i ciemnobrązową zasłoną, widok na dachy w dzień; zlew z szafką i kosz na śmieci; parkiet z dywanikiem; okrągły stół (talerz, kubek, kartki). Kolor garnka i liczba kartek różnią się między klatkami (wyposażenie dodatkowe) — w poleceniu „jak w pierwszej klatce”.
 
 **Stanowiska kamery w kuchni:** **KA** — plan ogólny jak `M10_mirrored.png` [PORZADKI-sc7-sc8-01: było „jak `glowny_lustro`”], ale kamera ok. 1,5 m dalej (kuchenka cała w kadrze,
 nikt przy samej kamerze; sek. 5); **KB** — od strony okna/zlewu, ok. 45° w prawo od KA, na stół i przejście (tło: kredens,
@@ -243,10 +258,10 @@ nobody close to the camera, no shoulder or head in the foreground”, „No cut 
 boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 
 ### UJ8-01 — insert: tablica, dwa kolory pisma (bez mowy) — 4 s
-- **Kadr:** K3, plan bliski tablicy na wprost (`M09…glowny`/`widok_N`, kadr ciasny na tablicę), kamera statyczna (ewentualnie
-  dojazd o kilka procent bez zmiany planu). Bez postaci, bez rąk.
+- **Kadr:** K3, plan na wprost tablicy wg przyjętej klatki 01S: tablica na środku, lampka na blacie z lewej, okno z prawej, dwa
+  puste drewniane krzesła pod tablicą; kamera statyczna (bez dojazdu). Bez postaci, bez rąk. [SC7-WIDEO-03: było „plan bliski tablicy na wprost (`M09…glowny`/`widok_N`, kadr ciasny na tablicę), ewentualnie dojazd o kilka procent” — klatka obowiązująca jest szersza, dojazd pominięty]
 - **Start / sekunda po sekundzie:** 0–4,0 nieruchomy schemat: białe i żółte linie obok siebie; lampka daje ciepłe światło z
-  lewej; za oknami (poza kadrem) noc. Nic się nie rusza.
+  lewej; za oknem po prawej noc. Nic się nie rusza.
 - **Dźwięk:** cicha sala, bez szumu i buczenia; napis bloku w montażu.
 - **Koniec:** stan A tablicy (ten sam co w UJ8-19, z różnicą strzałki z UJ8-02 — patrz sek. 3).
 - **NIGDY:** litery, cyfry, czytelne równania; ludzie, ręce, cienie postaci.
@@ -372,7 +387,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 
 ### UJ8-15 — Marek wstaje i idzie do blatu (bez mowy) — 5 s — TRYB KLATEK
 - **Kadr:** K4, plan średni szerszy niż UJ8-14 (widać oba krzesła, prawą krawędzią koniec blatu zachodniego z kartkami);
-  kamera STATYCZNA. „EXACTLY TWO people”.
+  kamera STATYCZNA. [SC7-WIDEO-04: klatka obowiązująca 15S dodatkowo pokazuje w lewym pierwszym planie mały drewniany stolik z lampką i jedną kartką, drzwi pośrodku, okno z lewej] „EXACTLY TWO people”.
 - **Metoda:** pierwsza klatka = koniec UJ8-14 w szerszym kadrze; ostatnia klatka: Marek stoi przy blacie (prawa krawędź
   kadru), bokiem, dłonie na kartkach; Vera siedzi; jego krzesło puste w miejscu.
 - **Sekunda po sekundzie:** 0–0,6 Marek odrywa wzrok od Very, patrzy w dół; 0,6–1,8 wstaje (dłonie na kolanach), krzesło
@@ -392,8 +407,8 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Koniec:** Marek stoi przy blacie ze stosem kartek w obu rękach.
 
 ### UJ8-17 — „Będę na ósmą. Dobranoc.” (ECHO-209, P2-011: nagrane — `E01-P2-011_v3.mp3` w audio sc. 7 v6, okno 1,51–3,75 wg A0.4 / OKNA_UST [PORZADKI-sc7-sc8: było „P2-011: do nagrania”]) — Vera wstaje i odchodzi ku drzwiom (okno Very) — 7 s (zamiast 6) — TRYB KLATEK
-- **Kadr:** K1, plan średni Very (nie zbliżenie), siedzi na wschodnim krześle; w głębi z prawej Marek przy blacie (mały,
-  nieostry, plecami), jedne DRZWI ZAMKNIĘTE z lewej, bliżej kamery niż środek (wg K1). Kamera STATYCZNA. „EXACTLY TWO people”.
+- **Kadr:** K1b (sek. 1; [SC7-WIDEO-02: było „K1”]), plan średni Very (nie zbliżenie), siedzi na wschodnim krześle; w głębi z prawej Marek przy blacie (mały,
+  nieostry, plecami), jedne DRZWI ZAMKNIĘTE z lewej, tuż przy kamerze (wg K1b). Kamera STATYCZNA. „EXACTLY TWO people”.
 - **Metoda:** pierwsza klatka: Vera siedzi, Marek w tle przy blacie; ostatnia klatka: Vera plecami do kamery ok. 1,5 m przed
   zamkniętymi drzwiami, jej krzesło puste w miejscu. Obie do akceptacji.
 - **Sekunda po sekundzie:** 0–1,3 patrzy w prawo na Marka; 1,51–3,75 [ECHO-213 r2: było 1,50–2,86] **mówi** spokojnie, „Dobranoc.” [ECHO-213 r2: było „Idę.”, tekst wg ECHO-209 i nagrania P2-011_v3] ciszej; 3,3–3,5 [ECHO-213 r3: było 3,8–4,0 (r2), 2,9–3,3 (pierwotnie)] krótko
@@ -421,7 +436,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Wariant zastępczy (decyzja właściciela):** ciasny kadr Marka bez drzwi, oba dźwięki drzwi spoza kadru (taniej o ryzyko).
 
 ### UJ8-19 — insert: tablica, dwa kolory pisma (bez mowy) — 4 s
-- **Kadr:** K3, jak UJ8-01 (ten sam kadr, stan B tablicy — ze strzałką i żółtym znakiem z UJ8-02). Bez postaci.
+- **Kadr:** K3, jak UJ8-01 (ten sam kadr, stan B tablicy — ze strzałką i żółtym znakiem z UJ8-02). Bez postaci. [SC7-WIDEO-03: klatka obowiązująca 19S — lampka z lewej, okno z prawej, dwa puste krzesła pod tablicą]
 - **Sekunda po sekundzie:** 0–4,0 nieruchomo. Ostatnie 0,5 s: dźwięk sali cichnie (most do kuchni, PTW-W2, Q-13).
 - **NIGDY:** tekst, ludzie, cienie.
 
@@ -534,6 +549,8 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 
 ## 5. Przygotowanie przed generowaniem (tanie kroki, do zgody właściciela)
 
+[SC7-WIDEO-06: stan po ECHO-301 — pkt 1–5 wykonane inną drogą: komplet 35 klatek (START i KONIEC, w tym klatki trybu klatek) zatwierdzony, koszt zdjęć 4,060 USD (KOSZT_SC7.md); referencje Agi A–D zatwierdzone (ECHO-246); kuchnia wg `M10_mirrored.png`. Kolejne kroki: `SC7_WIDEO_PLAN.md`.]
+
 1. **Laboratorium — obraz główny z krzesłami i wolną drogą** (Seedream na bazie `M09…glowny`, ok. 0,04 USD): dwa krzesła
    przestawione ok. 1,5 m przed tablicę, siedziskami DO tablicy, ok. 0,5 m od siebie; wolny pas od krzeseł do blatu
    zachodniego i od wschodniego krzesła do drzwi; kartki na blacie zachodnim; reszta bez zmian.
@@ -561,6 +578,8 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
    kolory kredy (biała = Marek, żółta = Vera); kuchnia w lustrze; dzień w oknie kuchni (LK-07).
 
 ## 6. Długości i koszt (Seedance 2.5 Flash 480p, ok. 0,0675 USD/s)
+
+[SC7-WIDEO-06: warianty kosztowe, rezerwa na powtórki i wariant docelowy — `SC7_KOSZTORYS_WIDEO.md`; tabela poniżej bez zmian.]
 
 | Ujęcie | Generować (s) | Koszt (USD) |
 |---|---|---|

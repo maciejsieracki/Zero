@@ -53,16 +53,34 @@ def klatka(uid, rola):
 # ---------------------------------------------------------------- stale fragmenty promptu (z kart sek. 1-2, A0.1) ---
 STYLE = ('Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Warsaw, '
          'about 29 years ago. Colour temperature in between: warmer than Oslo, cooler than present-day Warsaw. ')
-LAB = ('University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of abstract '
-       'boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers), two large windows '
-       'with the night city lights, a long lab bench with drawers along the far wall with a lamp and loose sheets of paper, '
-       'a small wooden table with a lamp in front of the windows. The only wooden door (handle on its right, hinges on its '
-       'left) stays CLOSED. ')
-KITCHEN = ('Home kitchen in daylight, warm domestic light, exactly the layout of the kitchen image: an electric stove with a '
-           'pot (lid lying on the counter) in the left foreground, the fridge at the back left, an EMPTY wooden high chair with '
-           'a green seat by the back wall, a doorless opening to a small hallway (the door at the far end of the hallway stays '
-           'CLOSED), a dresser right of the opening, a window with a curtain and a sink on the right wall, a rug in the middle '
-           'of the floor, a round table with three chairs on the right. ')
+# [SC7-WIDEO-07] opis sali zalezy od stanowiska kamery (K1/K1b: okien w kadrze nie ma; K2: okna widac; K3 i K4 wg klatek 01S/19S i 11S/15S)
+LAB_COMMON = ('University laboratory at night, warm desk lamps, no ceiling lights: a green chalkboard with a schematic of '
+              'abstract boxes and arrows in white and yellow chalk (abstract boxes and arrows, no letters, no numbers); the '
+              'drawing on the board stays exactly as in the first frame, nothing is added to it except a stroke named below. '
+              'The only wooden door (handle on its right side, hinges on its left) stays CLOSED. ')
+LAB_K1 = (LAB_COMMON + 'Camera in the window corner: the windows are BEHIND the camera and NOT visible; visible are the board at the '
+          'right edge of the frame, the closed door at the left, a lab bench with drawers, a lamp and loose sheets along the back '
+          'wall, two wooden chairs. ')
+LAB_K1B = (LAB_COMMON + 'Camera as in the window corner but closer to the door: the closed door stands at the frame-LEFT edge close '
+           'to the camera in a plain wall (hinges on its left); NO windows in the frame (they are behind the camera); the board '
+           'at the right edge; at the back a lab bench with a lamp and cabinets; two wooden chairs on the floor. ')
+LAB_K2 = (LAB_COMMON + 'Camera in the bench corner: the board at the left edge, two large windows with the night city lights on '
+          'the far wall, the closed door at the back right, a lab bench with drawers, a lamp and loose sheets, a small wooden '
+          'table with a lamp in front of the windows. ')
+LAB_K3 = (LAB_COMMON + 'Straight-on view of the board: a desk lamp on the lab bench at the left, one window at the right, two '
+          'empty wooden chairs below the board. ')
+LAB_K4 = (LAB_COMMON + 'Camera at the board facing the opposite wall: the closed door in the centre, a window at the left edge '
+          'with a small wooden table with a lamp and one sheet in front of it, the lab bench with loose sheets and a lamp at the '
+          'right edge. ')
+KITCHEN = ('Home kitchen in daylight, warm domestic light, exactly the layout of the kitchen image and of the first frame: an '
+           'electric stove with spiral burners, a black kettle and a pot (lid lying on the counter) in the left foreground, a '
+           'wooden shelf with chopping boards on the left wall, a cream fridge with a brass handle at the back left, an EMPTY '
+           'wooden high chair with a green seat by the back wall, a framed landscape picture and a round red wall tapestry on '
+           'the back wall, a doorless opening in a wooden frame to a small hallway (the door at the far end of the hallway stays '
+           'CLOSED), a tall wooden dresser with open shelves of linen right of the opening, a window with a white sheer curtain '
+           'and a dark brown drape (daylight, rooftops outside) and a sink with a cupboard on the right wall, a rug on the '
+           'parquet in the middle of the floor, a round wooden table with three chairs on the right. Small props (pot, plate, '
+           'cup, sheets of paper) exactly as in the first frame. ')
 FIRST = ('The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props '
          'for the whole clip; continue from it naturally. ')
 LAST = 'The last frame is also given as an image: the clip ends exactly on that frame. '
@@ -109,11 +127,12 @@ def clip(uid, gen, mont, body, okna=(), koniec=False, kwestie=()):
     C.append(dict(id=uid, gen=gen, mont=mont, body=body, okna=list(okna), koniec=koniec, kwestie=list(kwestie)))
 
 
-clip('UJ8-01', 4, (0.0, 4.0), 'Close insert of the chalkboard, straight on, tight framing on the board. ' + STATIC +
-     LAB + 'NO people, no hands, no shadows of people. 0-4.0 s the schematic is completely still: white and yellow chalk '
-     'lines side by side (state A of the board), warm lamp light from the left. Nothing moves. ' + CLOSED)
+clip('UJ8-01', 4, (0.0, 4.0), 'Static insert facing the chalkboard straight on (as in the first frame): the board in the middle, '
+     'the desk lamp at the left, a window at the right, two empty wooden chairs below the board. ' + STATIC +
+     LAB_K3 + 'NO people, no hands, no shadows of people. 0-4.0 s the schematic is completely still: white and yellow chalk '
+     'lines side by side (state A of the board), warm lamp light from the left, night behind the window. Nothing moves. ' + CLOSED)
 clip('UJ8-02', 4, (0.0, 4.0), 'Wide shot from the corner by the windows at the right end of the chalkboard, camera at eye '
-     'height, looking diagonally into the room. ' + STATIC + LAB + VERA + MAREK + AXIS_LAB + n_people(2) +
+     'height, looking diagonally into the room. ' + STATIC + LAB_K1 + VERA + MAREK + AXIS_LAB + n_people(2) +
      'Vera frame-LEFT and nearer (about 3 m from the camera), Marek frame-RIGHT and farther; both about 0.5 m in front of '
      'the board facing it (three-quarter to the camera); two empty chairs stand behind them. Marek holds WHITE chalk in his '
      'RIGHT hand, Vera holds YELLOW chalk in her lowered RIGHT hand. Second by second: 0-1.5 s Marek draws a short arrow '
@@ -121,7 +140,7 @@ clip('UJ8-02', 4, (0.0, 4.0), 'Wide shot from the corner by the windows at the r
      'next to his arrow while Marek watches; 3.0-4.0 s Marek nods once, both look at the board, hands lowered. Nobody sits '
      'down. ' + CLOSED + SOLID)
 clip('UJ8-03', 14, (0.0, 12.125), 'Medium shot of Vera from the waist up, three-quarter view, looking frame-RIGHT at the '
-     'board and at Marek (off screen right); the board at the right edge of the frame. ' + STATIC + LAB + VERA +
+     'board and at Marek (off screen right); the board at the right edge of the frame. ' + STATIC + LAB_K1 + VERA +
      n_people(1) + 'Yellow chalk in her RIGHT hand. Second by second: 0-1.3 s she looks at the schematic, raises her right '
      'hand and points the tip of the chalk at one box (she does not write); the gesture ends before she speaks. Speaking '
      'window 1.50-10.93 s: she speaks calmly and precisely, her gaze moves from the schematic to Marek (off screen right) '
@@ -129,7 +148,7 @@ clip('UJ8-03', 14, (0.0, 12.125), 'Medium shot of Vera from the waist up, three-
      '11.0-14.0 s she lowers her hand, looks right at Marek and waits, lips closed. ' + lip('Vera') + SOLID,
      okna=[('VERA', 1.50, 10.93, [])], kwestie=['E01-P2-001'])
 clip('UJ8-04', 10, (0.0, 8.792), 'Close-up of Marek from the chest up, three-quarter view, looking frame-LEFT and up at '
-     'the board; Vera off screen left; background: the windows at night, out of focus. ' + STATIC + LAB + MAREK +
+     'the board; Vera off screen left; background: the windows at night, out of focus. ' + STATIC + LAB_K2 + MAREK +
      n_people(1) + 'White chalk in his lowered right hand below the frame. Second by second: 0-1.9 s silent, his eyes move '
      'over the schematic, brows slightly drawn together. Speaking window 2.00-8.43 s (pause with closed lips 2.90-3.35 s): '
      'he admits she is right without irony, brows lift on the first words, the corner of his mouth softens, he reads the '
@@ -137,7 +156,7 @@ clip('UJ8-04', 10, (0.0, 8.792), 'Close-up of Marek from the chest up, three-qua
      okna=[('MAREK', 2.00, 8.43, [(2.90, 3.35)])], kwestie=['E01-P2-002'])
 clip('UJ8-05/06', 7, (1.0, 7.0), 'Close two-shot from a lower position (camera at chest height) from the window corner: '
      'Vera frame-LEFT and nearer, Marek frame-RIGHT and farther, shoulder to shoulder in front of the board, facing it '
-     '(three-quarter to the camera). ' + STATIC + LAB + VERA + MAREK + AXIS_LAB + n_people(2) +
+     '(three-quarter to the camera). ' + STATIC + LAB_K1 + VERA + MAREK + AXIS_LAB + n_people(2) +
      'Both hold chalk in their RIGHT hands (Vera yellow, Marek white) and look at the schematic. Second by second: 0-1.3 s '
      'they look at the schematic, Vera takes a short breath. Speaking window of VERA 1.50-3.21 s: she speaks fast and '
      'lively and breaks off mid-word; Marek keeps his lips closed. Speaking window of MAREK 3.30-5.25 s (pause with closed '
@@ -147,7 +166,7 @@ clip('UJ8-05/06', 7, (1.0, 7.0), 'Close two-shot from a lower position (camera a
      okna=[('VERA', 1.50, 3.21, []), ('MAREK', 3.30, 5.25, [(4.59, 4.92)])], kwestie=['E01-P2-003', 'E01-P2-004'])
 clip('UJ8-07', 5, (0.0, 5.0), 'Wide shot from the corner by the bench at the left end of the chalkboard (mirror of the '
      'window-corner wide shot): Marek frame-RIGHT and nearer, Vera frame-LEFT and farther; the board at the left edge; '
-     'both chairs and the floor visible. ' + STATIC + LAST + LAB + VERA + MAREK + AXIS_LAB + n_people(2) +
+     'both chairs and the floor visible. ' + STATIC + LAST + LAB_K2 + VERA + MAREK + AXIS_LAB + n_people(2) +
      'Two wooden chairs stand about 1.5 m in front of the board, seats facing the board. Second by second: 0.2-0.8 s both '
      'put their chalk down on the board ledge with the right hand; 0.8-1.8 s Vera steps back to her chair, touches the '
      'backrest with her left hand and sits down; 1.5-3.0 s Marek steps back to his chair and sits next to her, shoulders '
@@ -156,76 +175,85 @@ clip('UJ8-07', 5, (0.0, 5.0), 'Wide shot from the corner by the bench at the lef
      koniec=True)
 clip('UJ8-08', 5, (0.0, 3.75), 'Medium shot of Marek seated, three-quarter view, from the bench corner, looking frame-LEFT '
      'and up at the schematic (NOT at Vera); Vera farther from the camera at the left edge, out of focus, looking at him - '
-     'or out of frame in a tighter framing. ' + STATIC + LAB + MAREK + VERA + AXIS_LAB +
+     'or out of frame in a tighter framing. ' + STATIC + LAB_K2 + MAREK + VERA + AXIS_LAB +
      'Nobody close to the camera, Vera never in the foreground. Second by second: 0-1.3 s he looks at the schematic. '
      'Speaking window 1.49-3.37 s: he speaks thoughtfully, brows slightly raised on the last word. 3.5-5.0 s he keeps '
      'looking at the board, lips closed. He does not turn to her. ' + lip('Marek') + SOLID,
      okna=[('MAREK', 1.49, 3.37, [])], kwestie=['E01-P2-005'])
 clip('UJ8-09', 5, (0.9167, 2.0833), 'Close-up of Vera seated, from the chest up, three-quarter view from the window '
-     'corner, looking frame-RIGHT at Marek (off screen). ' + STATIC + LAB + VERA + n_people(1) +
+     'corner, looking frame-RIGHT at Marek (off screen). ' + STATIC + LAB_K1 + VERA + n_people(1) +
      'Second by second: 0-1.1 s she moves her eyes from the board to Marek (to the right). Speaking window 1.28-1.83 s: one '
      'short word, calm; the mouth moves only about 0.6 s. 2.1-5.0 s she waits, lips closed, a briefly held breath. ' +
      lip('Vera') + SOLID, okna=[('VERA', 1.28, 1.83, [])], kwestie=['E01-P2-006'])
 clip('UJ8-10', 11, (1.0833, 8.0), 'Close-up of Marek from the chest up from the bench corner, tighter and lower than the '
-     'previous shot of him, looking frame-LEFT and up at the board, not at Vera; Vera off screen. ' + STATIC + LAB + MAREK +
+     'previous shot of him, looking frame-LEFT and up at the board, not at Vera; Vera off screen. ' + STATIC + LAB_K2 + MAREK +
      n_people(1) + 'Second by second: 0-1.3 s he looks at the board. Speaking window 1.50-6.74 s: he speaks quietly and '
      'sincerely, a short pause after the first clause, a hint of warmth in the corner of his mouth near the end. '
      '6.8-11.0 s he breathes out, falls silent, keeps looking at the board, lips closed. ' + lip('Marek') + SOLID,
      okna=[('MAREK', 1.50, 6.74, [])], kwestie=['E01-P2-007'])
 clip('UJ8-11', 4, (0.0, 4.0), 'Close two-shot of the two seated people, straight on, camera at the board looking at the '
-     'opposite wall: Vera frame-LEFT, Marek frame-RIGHT; background: the far wall with the CLOSED door. ' + STATIC + LAB +
+     'opposite wall: Vera frame-LEFT, Marek frame-RIGHT; background: the far wall with the CLOSED door. ' + STATIC + LAB_K4 +
      VERA + MAREK + n_people(2) + 'Second by second: 0-4.0 s Vera looks right at Marek, soft eyes, lips closed; Marek looks '
      'at the board (just above the lens), neutral face; nothing moves. The door in the background does not open. ' +
      CLOSED + SOLID)
 clip('UJ8-12', 6, (0.0, 4.3333), 'Close-up of Vera from the window corner, closer than the previous close-up of her, '
-     'looking frame-RIGHT at Marek (off screen). ' + STATIC + LAB + VERA + n_people(1) +
+     'looking frame-RIGHT at Marek (off screen). ' + STATIC + LAB_K1 + VERA + n_people(1) +
      'Second by second: 0-1.3 s she breathes in and looks at him. Speaking window 1.51-4.02 s: she speaks quietly and '
      'seriously, a micro-pause in the middle. 4.1-6.0 s she holds his gaze, lips closed. ' + lip('Vera') + EMO + SOLID,
      okna=[('VERA', 1.51, 4.02, [])], kwestie=['E01-P2-008'])
 clip('UJ8-13', 6, (1.0833, 6.0), 'Close-up of Marek from the bench corner, looking at the board; Vera off screen left. ' +
-     STATIC + LAB + MAREK + n_people(1) + 'Second by second: 0-1.3 s he looks at the board. Speaking window 1.50-2.39 s: '
+     STATIC + LAB_K2 + MAREK + n_people(1) + 'Second by second: 0-1.3 s he looks at the board. Speaking window 1.50-2.39 s: '
      'he speaks quietly and warmly. 2.4-3.8 s silence, lips closed. 3.8-5.2 s he slowly turns his face frame-LEFT, towards '
      'Vera (the turn comes AFTER the line). 5.2-6.0 s he looks at her, lips closed. ' + lip('Marek') + SOLID,
      okna=[('MAREK', 1.50, 2.39, [])], kwestie=['E01-P2-009'])
 clip('UJ8-14', 4, (0.0, 4.0), 'Close two-shot, tighter than the earlier straight-on two-shot, camera at the board: faces '
-     'close, Vera frame-LEFT looking right, Marek frame-RIGHT looking left. ' + STATIC + LAB + VERA + MAREK + n_people(2) +
+     'close, Vera frame-LEFT looking right, Marek frame-RIGHT looking left. ' + STATIC + LAB_K4 + VERA + MAREK + n_people(2) +
      '0-4.0 s they look into each other\'s eyes, barely visible breathing, no smile, no touch, no movement towards each '
      'other, no kiss. ' + CLOSED + EMO + SOLID)
 clip('UJ8-15', 5, (0.0, 5.0), 'Medium shot, wider than the previous two-shot, camera at the board looking at the opposite '
-     'wall: both chairs visible, the end of the lab bench with loose sheets at the right edge of the frame. ' + STATIC +
-     LAST + LAB + VERA + MAREK + n_people(2) + 'Second by second: 0-0.6 s Marek looks away from Vera, down; 0.6-1.8 s he '
+     'wall: both chairs visible, a small wooden table with a lamp and one sheet in the left foreground, the end of the lab bench '
+     'with loose sheets at the right edge of the frame. ' + STATIC +
+     LAST + LAB_K4 + VERA + MAREK + n_people(2) + 'Second by second: 0-0.6 s Marek looks away from Vera, down; 0.6-1.8 s he '
      'stands up (hands on his knees), his chair stays in place; 1.8-3.5 s two calm steps frame-RIGHT over the free floor, '
      'past his chair, to the bench; 3.5-5.0 s he stands sideways to the camera at the bench and starts gathering the '
      'sheets with both hands (paper rustle about 3.46-4.22 s), then his hands rest still on the sheets. Vera stays seated '
      'and looks down. The door in the background stays closed. ' + CLOSED + SOLID, koniec=True)
 clip('UJ8-16', 7, (0.0, 7.0), 'Medium shot of Marek at the bench from the bench corner: he faces the bench (face '
      'three-quarter from front-right, eyes down on the sheets); Vera farther away at the left edge, seated, out of focus, '
-     'looking at him. ' + STATIC + LAB + MAREK + VERA + n_people(2) + 'Second by second: 0-1.1 s he squares the sheets into '
+     'looking at him. ' + STATIC + LAB_K2 + MAREK + VERA + n_people(2) + 'Second by second: 0-1.1 s he squares the sheets into '
      'a stack with both hands. Speaking window 1.30-4.53 s (pause with closed lips 2.30-2.63 s): he speaks matter-of-factly '
      'without looking at Vera, his hands only lightly straighten the stack, no walking. 4.7-7.0 s he taps the stack on the '
      'bench and takes it in both hands. Vera keeps her lips closed. ' + lip('Marek') + SOLID,
      okna=[('MAREK', 1.30, 4.53, [(2.30, 2.63)])], kwestie=['E01-P2-010'])
-clip('UJ8-17', 7, (1.0833, 7.0), 'Medium shot of Vera (not a close-up) seated on her chair, from the window corner; in the '
-     'background right Marek at the bench (small, out of focus, his back to us); in the background centre the wall with '
-     'the CLOSED door. ' + STATIC + LAST + LAB + VERA + MAREK + n_people(2) + 'Second by second: 0-1.3 s she looks right '
+clip('UJ8-17', 7, (1.0833, 7.0), 'Medium shot of Vera (not a close-up) seated on her chair in the left foreground, from the '
+     'window corner close to the door; in the background right Marek at the bench (small, out of focus, his back to us); the '
+     'CLOSED door stands at the frame-LEFT edge close to the camera. ' + STATIC + LAST + LAB_K1B + VERA + MAREK + n_people(2) + 'Second by second: 0-1.3 s she looks right '
      'at Marek. Speaking window 1.51-3.75 s: she speaks calmly, the last word quieter; 3.3-3.5 s she briefly looks down '
      'while still speaking; 3.5-4.9 s she stands up (the chair stays in place), finishing the line (lips move until 3.75 s), '
      'and steps sideways away from the chair; 4.9-7.0 s she walks calmly (does not run) into the depth with her back to the '
      'camera, straight towards the door over the free floor between the chairs and the small table by the window; she does '
      'NOT reach the door. The door does not open in this clip. ' + lip('Vera') + SOLID,
      okna=[('VERA', 1.51, 3.75, [])], koniec=True, kwestie=['E01-P2-011'])
-clip('UJ8-18', 5, (0.0, 5.0), 'Medium shot from the bench corner: Marek on the frame-RIGHT side at the bench holding the '
-     'stack of sheets; in the background centre the door and Vera (small, far away). ' + STATIC + LAB + MAREK + VERA +
-     n_people(2) + 'Start: Vera with her back to the camera about 1.5 m in front of the closed door. Second by second: '
-     '0-0.6 s Vera reaches the door; Marek turns his head over his left shoulder and watches her; 0.6-0.8 s Vera puts her '
-     'RIGHT hand on the handle (right side of the door leaf); 0.8-1.3 s she presses the handle and pulls the door towards '
-     'herself - the leaf opens INTO the room on hinges on the left; 1.3-2.1 s she passes through the opening into the dark '
-     'corridor; 2.1-2.7 s from the corridor she pulls the door shut behind her with her LEFT hand - fully closed at 2.7 s; '
-     '2.7-5.0 s Marek still looks at the closed door, then slowly returns his eyes to the sheets, stack in his LEFT hand. '
-     'The door does not stay open; nobody passes through a closed door; Marek does not move from his place. ' + CLOSED +
-     SOLID)
-clip('UJ8-19', 4, (0.0, 4.0), 'Close insert of the chalkboard, straight on, the same framing as the first insert of the '
-     'board, state B of the board (with the white arrow and the small yellow correction mark). ' + STATIC + LAB +
+clip('UJ8-18', 5, (0.0, 5.0), 'Medium shot from the window corner close to the door (as in the first frame): the closed door at the '
+     'frame-LEFT edge close to the camera in a plain wall, hinges on its left; the board at the right edge; at the back the lab '
+     'bench with a lamp and cabinets, and Marek at the bench on the frame-RIGHT side with his back to us, sheets in his LEFT '
+     'hand; Vera in front of the door with her back to the camera; two empty chairs on the floor. ' + STATIC + LAB_K1B + VERA +
+     MAREK + AXIS_LAB + n_people(2) + 'Start: Vera with her back to the camera about 1.5 m in front of the closed door. DOOR '
+     '(one leaf, one handle, one frame; the opening keeps a constant width; the camera does not move): hinges on the frame-LEFT '
+     'edge of the leaf, handle on its right edge; the leaf swings INTO the room, a rigid leaf rotating around the vertical line '
+     'of its hinge edge, NOT a sliding door; a narrow gap opens first on the handle side and grows while the visible width of '
+     'the leaf shrinks in perspective. Second by second: 0-0.6 s Vera reaches the door; Marek turns his head over his left '
+     'shoulder and watches her; 0.6-0.8 s Vera puts her RIGHT hand on the handle, gripping the lever from above; 0.8-1.3 s she '
+     'presses the handle and pulls the door towards herself; 1.3-2.1 s she passes through the opening into the dark corridor; '
+     '2.1-2.7 s from the corridor she pulls the door shut with her LEFT hand on the OUTER lever (her hand never touches the '
+     'room-side lever) - fully closed at 2.7 s; 2.7-5.0 s Marek still looks at the closed door, then slowly returns his eyes '
+     'to the sheets, stack in his LEFT hand. FORBIDDEN: the door does not slide sideways, fold or split into two leaves; no '
+     'second door, leaf, handle or frame anywhere; the opening does not widen or double; frame and wall do not move; the leaf '
+     'does not pass through the wall, the frame or a person, is not transparent, does not vanish or appear; the door does not '
+     'stay open; nobody passes through a closed door; Marek does not move from his place. ' + CLOSED + SOLID)
+clip('UJ8-19', 4, (0.0, 4.0), 'Static insert facing the chalkboard straight on (as in the first frame), the same framing as the '
+     'first insert of the board, state B of the board (with the white arrow and the small yellow correction mark); the desk lamp '
+     'at the left, a window at the right, two empty wooden chairs below the board. ' + STATIC + LAB_K3 +
      'NO people, no hands, no shadows. 0-4.0 s completely still. ' + CLOSED)
 clip('UJ8-20', 4, (0.0, 4.0), 'Wide shot of the kitchen like the kitchen image. ' + STATIC + KITCHEN + VERA + MAREK +
      AXIS_KIT + n_people(2) + 'Vera frame-LEFT at the stove, Marek frame-RIGHT on the back chair at the table (in front of '
@@ -259,14 +287,14 @@ clip('UJ8-24', 4, (0.0, 4.0), 'Wide shot of the kitchen like the kitchen image; 
      'head to the right with a gentle smile, the spoon above the pot; 2.6-4.0 s the child stops on Vera\'s right side, half '
      'a step from the stove, and looks up. Marek is not in the frame. The child never touches the stove, table, chairs or '
      'high chair; the hallway door stays closed. ' + CLOSED + SOLID, koniec=True)
-clip('UJ8-25', 7, (0.0, 5.1667), 'Wider close two-shot from the table side: Vera frame-LEFT at the stove, wooden spoon in '
-     'her RIGHT hand; the child frame-RIGHT, lower, looking up at her mother. ' + STATIC + KITCHEN + VERA + AGA +
+clip('UJ8-25', 7, (0.0, 5.1667), 'Close two-shot from the table side, framing as in the first frame: Vera from the chest up '
+     'frame-LEFT at the stove, wooden spoon in her RIGHT hand; the child frame-RIGHT, lower, looking up at her mother. ' + STATIC + KITCHEN + VERA + AGA +
      n_people(2) + 'Second by second: 0-1.3 s the child stands, catches her breath, looks up. Speaking window of AGA '
      '1.51-5.15 s: she speaks eagerly, eyes wide, brows up (no grabbing of clothes); Vera looks down at her with a half '
      'smile, lips closed. 5.2-7.0 s the child waits, shifting from foot to foot. The child does not touch the stove or the '
      'pot. ' + lip('the child') + SOLID, okna=[('AGA', 1.51, 5.15, [])], kwestie=['E01-P2-015'])
 clip('UJ8-26', 5, (0.9167, 5.0), 'Close-up of Vera from the table side, looking frame-RIGHT and down (at the child off '
-     'screen below the right edge). ' + STATIC + KITCHEN + VERA + n_people(1) +
+     'screen below the right edge); the wooden spoon is raised in her RIGHT hand beside her face. ' + STATIC + KITCHEN + VERA + n_people(1) +
      'Second by second: 0-1.1 s she looks at the child. Speaking window 1.31-3.54 s (pause with closed lips 1.97-2.21 s): '
      'she answers at once, without hesitation, brows slightly up on the first word. 3.7-5.0 s her eyes move right and up, '
      'following the child who turns towards the opening. ' + lip('Vera') + SOLID,
