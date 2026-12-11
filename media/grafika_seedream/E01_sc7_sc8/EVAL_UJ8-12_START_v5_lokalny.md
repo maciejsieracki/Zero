@@ -6,7 +6,7 @@ Kolejność lektury: karta UJ8-12, FC_FIX_UJ8-12_korekta, baza v3, v4 i v5 (cał
 
 **Kontrole twarde**
 - SHA-256 wyniku, HD, maski, bazy v3, v4 i skryptu zgodne z meta.json. HD to dokładnie Lanczos z v5.
-- Diff: 4843 px, bbox x 1014-1487, y 408-613, jak w meta; maska = diff.
+- Diff: 4843 px, bbox x 1014-1487, y 408-613, jak w meta.
 - Zmiany: Vera x<762 0; tablica z półką 0; klosz i ramię 0; stos kartek 0. W prostokątach kabla (230 px) i podstawy (63 px) zmieniły się wyłącznie jasne piksele otoczki; ciemne i średnie pasma kabla (lum<118) 0 zmian.
 - Nowych obiektów, tekstu, halo: brak.
 
@@ -24,4 +24,3 @@ Kolejność lektury: karta UJ8-12, FC_FIX_UJ8-12_korekta, baza v3, v4 i v5 (cał
 2. Pomarańczowe kreski pod kartkami (x 895-960).
 3. Dziedzictwo: postrzępiony lewy brzeg podstawy, ciemny pas blatu x 760-900, lampa ciemna vs jasna w UJ8-13.
 
-Płatna generacja zbędna.
