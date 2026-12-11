@@ -2002,3 +2002,9 @@ Decyzje techniczne (ECHO-245):
 - **Odrzucone, zostaje stara:** UJ9-13S r3 FAIL (nowa szklana tafla przy lewej krawędzi wbrew kanonowi sali); obowiązuje r2.
 - **Koszt płatnej rundy:** 0,276 USD (4 klatki, Seedream 5.5); rejestr 13,158 USD. Liczniki UJ9-01/02/06/13 = 3/3 (bez dalszych rund bez jawnej decyzji właściciela).
 - **Otwarte w sc. 8:** UJ9-04 (dłoń), UJ9-09 (szew, cyjanowy pas, po dwóch retuszach) — w pracy.
+
+## ECHO-303 — Zamknięcie sceny 8 (2026-12-11)
+- **Podstawa:** ECHO-297/298/302. Wszystkie 19 klatek sc. 8 zatwierdzonych.
+- **Dodatkowo przyjęte po Evaluatorze:** UJ9-04S r2 (PWN; drugi aparat usunięty, gest dłoni kosmetyczny), UJ9-09S r1_lokalny_v3 (PWN; kosmetyka).
+- **Koszt UJ9-04S r2:** 0,067 USD (licznik 2/3); razem z ECHO-302 płatne rundy po audycie sc. 8 = 0,343 USD; rejestr 13,225 USD.
+- **ODCZYT:** sc. 9 rusza wg ECHO-298 (klatki Z; UJ13-07/09 i klatki biura Very czekają na właściciela wg ECHO-296).
