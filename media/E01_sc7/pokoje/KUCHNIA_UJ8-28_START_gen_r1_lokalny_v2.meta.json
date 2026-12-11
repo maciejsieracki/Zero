@@ -1,0 +1,11 @@
+{
+ "id": "KUCHNIA_UJ8-28_START_gen_r1_lokalny_v2",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "zrodlo": "KUCHNIA_UJ8-28_START_gen_r1_lokalny_v1.png",
+ "zrodlo_sha256": "fd93169d20280d8a5c6872f60b5b5071c36128daeebfd95d3270162c7f1588e2",
+ "wynik_sha256": "3230c6aaaa04d42d2f1b45ad5ed52c7711fcfaeb980da97c438009765d280679",
+ "koszt_USD": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_kuchnia_lokalny_r3.py",
+ "opis": "UJ8-28 v2: front kuchenki z bialego na ciemnoszary jak W4 v2 (BG-006)",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

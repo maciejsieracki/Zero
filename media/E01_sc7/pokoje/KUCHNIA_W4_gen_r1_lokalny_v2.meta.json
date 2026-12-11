@@ -1,0 +1,11 @@
+{
+ "id": "KUCHNIA_W4_gen_r1_lokalny_v2",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "zrodlo": "KUCHNIA_W4_gen_r1_lokalny_v1.png",
+ "zrodlo_sha256": "f7c5d27ab16316f79cbc28f784d9e6f17f01a6a8ce62198a76ca644f19292373",
+ "wynik_sha256": "add8dec958f6338d488a64304c6e347f449099df1f4cdc5207da55e97199053c",
+ "koszt_USD": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_kuchnia_lokalny_r3.py",
+ "opis": "W4 v2: plytki za blatem zamalowane tlem sciany, jasny pasek miedzy kuchenka a blatem przyciemniony, front kuchenki cieplo-ciemnoszary (BG-006)",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}
