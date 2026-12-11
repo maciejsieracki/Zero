@@ -1,0 +1,31 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ9-09_START_5.5_r1_lokalny.png",
+ "sha256_zrodlo": "cba0e567fd733da74b29785aee7d93417d976d2867c2c946e3b20383a10aee5e",
+ "skrypt": "retusz_UJ9-09_v2.py",
+ "wynik": "wyniki/przejecie/UJ9-09_START_5.5_r1_lokalny_v2.png",
+ "sha256_wynik": "30604d4164848e8d17e900d24d990307f1db657520ad1b9078d2bea563b7c70d",
+ "droga": "retusz lokalny 0 USD (PIL/numpy/cv2), bez sieci",
+ "metoda": "(1) odmieszanie skladnika panelu za roslina do tonu sciany (bez ruszania rosliny/doniczki/szafki); (2) wypelnienie otworu ust skora i cienka linia zamknietych ust, bez dawcy",
+ "pikseli_zmienionych_wzgledem_bazy": 12096,
+ "bbox_zmian": [
+  195,
+  332,
+  848,
+  562
+ ],
+ "koszt_usd": 0,
+ "zmienione_panel": 11456,
+ "bbox_panel": [
+  195,
+  332,
+  268,
+  562
+ ],
+ "zmienione_usta": 640,
+ "bbox_usta": [
+  800,
+  536,
+  848,
+  555
+ ]
+}
