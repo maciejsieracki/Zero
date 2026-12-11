@@ -1,0 +1,16 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-13_START_5.5_r2.png",
+ "sha256_zrodlo": "226025d365d26fd4862a0974d39c1ff0fb1e205dd0c078357cfafe20edc40941",
+ "wynik": "wyniki/przejecie/UJ8-13_START_5.5_r2_lokalny.png",
+ "sha256_wynik": "a4c9b81b6fc6a5f6855e66e54a9c6997ae97fd00e423f89c0fa20f7dcd4848ac",
+ "metoda": "maska wielokatna + cv2.inpaint TELEA",
+ "pikseli_zmienionych": 8874,
+ "poza_maska_roznica": 0,
+ "bbox_zmian": [
+  542,
+  1343,
+  684,
+  1434
+ ],
+ "koszt_usd": 0
+}

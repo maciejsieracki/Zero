@@ -1,0 +1,16 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-07_START_5.5_r2.png",
+ "sha256_zrodlo": "7b9570c30ef65b4926e666625634f3ba54815e1fb980d87c1082312be61c2159",
+ "wynik": "wyniki/przejecie/UJ8-07_START_5.5_r2_lokalny.png",
+ "sha256_wynik": "07bd7993e5e0d612e540fec8172de8b3ef34227bbcefd3ceabd005bf21915b08",
+ "metoda": "maski kolorowe/wielokatne; tablica i polka cv2.inpaint TELEA; reka: kolor spodni/skory; wygladzenie wewnatrz maski",
+ "pikseli_zmienionych": 2541,
+ "poza_maska_roznica": 0,
+ "bbox_zmian": [
+  423,
+  536,
+  851,
+  1000
+ ],
+ "koszt_usd": 0
+}
