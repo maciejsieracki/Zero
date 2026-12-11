@@ -3552,6 +3552,34 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-35_koniec_flash_v1.png",
    "wejscia": 6,
    "uwaga": "kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ13-02_EKRAN_A_5.5_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-UJ13-02-EKRAN",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "1a2097c4f38f1ff4ae01c52006adb6b2728b1d466b258d116590a1589aad4d60",
+   "czas": "2026-12-11 19:32:28",
+   "usd": 0.035,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_ekran_A_v1.png",
+   "wejscia": 0,
+   "uwaga": "ECHO-335; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ13-02_EKRAN_B_5.5_v1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-UJ13-02-EKRAN",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "fe375aeb11df69ddaff5ff01af0adbcc2759a2d266217f995ced019c5675e8a6",
+   "czas": "2026-12-11 19:32:51",
+   "usd": 0.035,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_ekran_B_v1.png",
+   "wejscia": 0,
+   "uwaga": "ECHO-335; kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }
