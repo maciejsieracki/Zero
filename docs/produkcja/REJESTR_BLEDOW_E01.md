@@ -506,3 +506,10 @@ Wpis z ECHO-251 (polecenie właściciela 2026-12-10: „Dorób to, co brakuje. I
 | 10 | Poprawka wysłana bez sprawdzenia / pominięte uwagi właściciela | B-162, B-163, B-164, B-168 | źródło frustracji; powielało koszty wszystkich powyższych |
 
 Wniosek ogólny: większość kosztów brała się z tego, że (1) geometria miejsca nie była spisana przed generowaniem, (2) kontrola była na miniaturach lub fragmencie klipu, (3) poprawka nie była sprawdzana przed wysłaniem. Dlatego checklisty zaczynają się od mapy miejsca i wymagają kontroli całego klipu z krokiem 0,1–0,25 s.
+
+## Odsyłacze: rejestry błędów generacji obrazów i wytyczne (ECHO-313)
+
+- Błędy generacji klatek sc. 7–8 (BG-001…018): `media/grafika_seedream/REJESTR_BLEDOW_GENERACJI_sc7_sc8.md`.
+- Błędy generacji sc. 9–10 i błędy procesu agentów (BG-500…528): `media/grafika_seedream/REJESTR_BLEDOW_GENERACJI_sc9_sc10_PROCES.md`.
+- Lista kontrolna pisania kart ujęć i opisu dla generatora: `media/grafika_seedream/LISTA_KONTROLNA_KARTY_UJECIA.md`.
+- Wytyczne dla operatora, Evaluatora i orkiestratora (do wklejenia w prompt): `media/grafika_seedream/WYTYCZNE_AGENTOW_GRAFIKA.md`.

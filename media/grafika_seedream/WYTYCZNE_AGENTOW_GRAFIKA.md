@@ -1,0 +1,31 @@
+# Wytyczne dla agentów: generacja grafiki
+
+Do wklejenia w prompt. Wpisy BG-xxx: `REJESTR_BLEDOW_GENERACJI_sc7_sc8.md`, `REJESTR_BLEDOW_GENERACJI_sc9_sc10_PROCES.md`. Przed pisaniem karty czytaj `LISTA_KONTROLNA_KARTY_UJECIA.md`.
+
+## Zasady wspólne
+- Nie obchodź żadnej blokady, bramki, limitu ani odmowy kontroli. Zatrzymaj się i opisz w raporcie (BG-524, 523).
+- Nie zmieniaj fabuły ani karty po cichu. Zmiana wymaga decyzji; propozycje idą na listę dla właściciela (BG-527).
+- Cudzych raportów i obrazów nie nadpisuj; nowe wersje jako `_vN` lub `_lokalny` (BG-521).
+- Żadnych kluczy, nazw urządzeń ani identyfikatorów modeli w plikach.
+
+## Operator
+- Prompt maks. 650 słów; kadr w pierwszym zdaniu; raport terminalny maks. 400 słów, wytwór w pliku nie jest limitowany. Policz `wc -w` przed commitem (BG-522, 503).
+- Najpierw retusz lokalny (0 USD, nowy plik `_lokalny`), niezależna ocena, dopiero potem płatna runda (ECHO-309). Retusz anatomii też spróbuj lokalnie; jeśli wygląda nienaturalnie, zgłoś wybór, nie generuj na własną rękę (BG-523, 510).
+- Płatne wywołania tylko skryptem z bramką, z kompletem przyjętych referencji obrazem (BG-524, 526).
+- Limit 3 rund na klatkę; po 3/3 stop i zgłoszenie; licznika nie zerować (BG-527, 017).
+- Ocena własnego wyniku nie liczy się (BG-525).
+
+## Evaluator
+- Kolejność: karta, obraz, hash, dopiero raport operatora. Zapisz w EVAL linię "Kolejność" (BG-520).
+- Raport maks. 250 słów, werdykt i wady na początku; `wc -w` przed commitem (BG-522).
+- Pisz tylko pliki `EVAL_*`; nie rusz raportów operatora ani obrazów (BG-521).
+- Wymogi karty (kadr, wzrok, skala, liczba osób i rekwizytów) oceniaj osobno od kosmetyki; nie spłaszczaj ich (BG-525).
+- Retusz oceniaj przy jasności x3; szukaj szwów i mglistych prostokątów (BG-016, 509).
+- Po zmianie bazy sprawdź klatki zależne (BG-512).
+
+## Orkiestrator
+- Zdjęcie dla właściciela zawsze z kontekstem: kto w kadrze, co się dzieje, na co patrzeć, co dobrze, co źle; zwykły język, bez ścieżek i ID (ECHO-306).
+- Do każdego zdjęcia polskie streszczenie zlecenia dla generatora: kto, gdzie, poza, światło, kadr, czego unikać, referencje, model i runda; pełny prompt na życzenie (ECHO-307).
+- Odpowiedź typu "okej, super" bez litery wyboru odczytaj jawnie i zapisz odczyt (BG-528).
+- Start generacji tylko po jawnym "odblokowane"; przy ON HOLD nie generuj (BG-523).
+- Ocenę zleca niezależnemu Evaluatorowi; FC sprawdza EVAL (BG-525).
