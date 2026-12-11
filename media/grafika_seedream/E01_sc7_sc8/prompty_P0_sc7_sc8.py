@@ -414,8 +414,9 @@ f('UJ9-05_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
 f('UJ9-06_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'SHOT: big close-up of Marta\'s face from the chin to the forehead with a little margin, from a slightly lower angle, almost frontal, slightly from the left; her face in '
   'the RIGHT half of the frame. The background is one uniformly blurred wall or window light: no readable map, no wall screen, no second telephone, no empty chairs. The '
-  'handset is at her RIGHT ear, held in her RIGHT hand: only its edge shows behind her cheek. Her mouth is fully visible and closed. Listening, eyes fixed, professional face.',
-  'wall screen, map, second telephone, chair', zal=['UJ9-04_START'], roomk='sala_blur', light='sala_nomap')
+  'device is a black corded desk-telephone handset with a coiled spiral cord, pressed to her right ear, held in her RIGHT hand: only its edge shows behind her cheek, the '
+  'same handset as in the last attached image (image 4 is for this handset only, the background stays plain). Her mouth is fully visible and closed. Listening, eyes fixed, professional face.',
+  'wall screen, map, second telephone, chair, smartphone, mobile phone', zal=['UJ9-04_START', 'UJ9-05_START'], roomk='sala_blur', light='sala_nomap')
 f('UJ9-07_START', 'D', 'sala', None, ['MARTA', 'UJ915', 'UJ701_ST'], 'T',
   'SHOT: chest-up shot from the side, the camera lower and closer to the desk than in the last attached image. The black desk telephone (low slanted body, small grey display '
   'without readable characters, black spiral cord) stands at the lower LEFT edge of the frame with its hook EMPTY. Marta in the RIGHT half, three-quarter view turned '
@@ -437,9 +438,10 @@ f('UJ9-14_START', 'D', 'sala', None, ['UJ915', 'UJ701_ST'], 'T',
   'centre of the frame, to the LEFT of its pulled-back empty chair, already turned frame-RIGHT toward her own chair, her arms at her sides; the handset lies on the hook. '
   'Tomek stays outside the frame. Neutral, professional face, mouth closed.' + SC, 'Tomek in the frame', zal=['UJ9-03_START', 'UJ9-03_KONIEC'])
 f('UJ9-14_KONIEC', 'D', 'sala', None, ['UJ915'], 'T',
-  'SHOT (END FRAME): Marta sits on her swivel chair pulled in to the desk, facing her monitors, both hands resting on the keyboard; the black pen still lies on the desk to the '
-  'right of the keyboard; the neighbouring desk is empty, its chair still pulled back about half a metre, its handset on the hook. Neutral, professional face, back straight, '
-  'mouth closed.' + SC, 'Tomek', zal=['UJ9-14_START'], sama=True)
+  'SHOT (END FRAME): Marta sits at her OWN desk, the RIGHT one of the two, on her swivel chair pulled in close to the desk, facing her monitors, both hands resting on the keyboard; '
+  'the black pen lies on this desk to the right of the keyboard and her telephone stands by its right monitor. The LEFT neighbouring desk, the one with the telephone with the '
+  'green lamp, stays EMPTY (the only empty desk in view), its chair still pulled back about half a metre, its handset on the hook. Neutral, professional face, back straight, '
+  'mouth closed. The windows on the right are plain panes of glass with thin frames and no door.' + SC, 'Tomek, Marta at the left desk, glass door, door frame, door handles in the windows', zal=['UJ9-14_START'], sama=True)
 # ---------------- E: sala, Tomek, dyzurna, szafa ----------------
 f('UJ9-01_START', 'E', 'sala', None, ['SALA_POP', 'UJ701_ST', 'UJ915', 'TOMEK'], 'TO',
   'CAMERA: static, standing eye height at the closed glass doors (right foreground), looking toward the front wall. SHOT: wide shot of the whole dispatch room. Marta sits at her '
