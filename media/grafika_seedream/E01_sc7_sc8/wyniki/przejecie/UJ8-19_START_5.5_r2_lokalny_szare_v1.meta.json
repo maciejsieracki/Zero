@@ -1,0 +1,11 @@
+{
+ "id": "UJ8-19_START_5.5_r2_lokalny_szare_v1",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "P23": "A: korpusy szafek i blat szare (ECHO-369)",
+ "zrodlo": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-19_START_5.5_r2_lokalny.png",
+ "zrodlo_sha256": "eddd281abe5ce8c2f90d1c0aa486e06428abf5c978d8254e207a0db7a574123a",
+ "wynik_sha256": "de3219067610cdb9ba9eeee40ec4ce3027e0d4d4fe2621b2fd95c47a2ca2ce24",
+ "koszt_USD": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_scian_LAB_szare_P23.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

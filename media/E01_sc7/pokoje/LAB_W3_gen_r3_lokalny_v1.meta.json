@@ -1,0 +1,11 @@
+{
+ "id": "LAB_W3_gen_r3_lokalny_v1",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "zrodlo": "LAB_W3_gen_r3.png",
+ "zrodlo_sha256": "9045052b5232f9f605b0ef32bf93c1b46a6ce660ef4b4ac2fd7f1671c6b18566",
+ "wynik_sha256": "58dff6d6186a018fa94ba35bfc7c9ecf83db14849f94b991a11e570699eca1f8",
+ "koszt_USD": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_scian_LAB_W3_r3_lokalny.py",
+ "opis": "usuniety szary segment blatu/szafki w narozniku sciany drzwi; sciana, listwa, podloga i pilaster dopelnione, klonowanie Poissona",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "LAB_W4_gen_r1_lokalny_v1_szare_v1",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "P23": "A: korpusy szafek i blat szare (ECHO-369)",
+ "zrodlo": "media/E01_sc7/pokoje/LAB_W4_gen_r1_lokalny_v1.png",
+ "zrodlo_sha256": "5135e09edaa278eca8306541b7e6f71d8776d6d38a559d33007f7800d4a72b08",
+ "wynik_sha256": "5ddaead7566e600438c50e692f437679f9657b6d0101653cd37d2abca94da094",
+ "koszt_USD": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_scian_LAB_szare_P23.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

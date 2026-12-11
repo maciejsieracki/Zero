@@ -1,0 +1,14 @@
+{
+ "id": "UJ8-21_v11",
+ "poprawka": "S7-09",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "opis": "zblizenie x1,5 na Marka tylko kl. 0-58 i 94-117 (koniec na kl. 2456 filmu); kl. 59 bez skali",
+ "zrodlo": "media/E01_sc7/wideo/UJ8-21_lokalny_v1.mp4",
+ "zrodlo_sha256": "a6812d8995857c852d1ef6463e7f6c37b9fd9c3abc7ef68d83603d40fb7e3598",
+ "wynik": "UJ8-21_v11.mp4",
+ "wynik_sha256": "15c7e002957ab07bdc72f8a7cd960b7a3884fafa78cb2c2918afd229d6f90f6d",
+ "koszt_USD": 0,
+ "audio": false,
+ "skrypt": "media/E01_sc7/montaz/retusz_S7-09_UJ8-21_v11.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "UJ8-26_v11_aga",
+ "poprawka": "S7-12",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "opis": "Aga wstawiona w zblizenie Very (z UJ8-25 kl. 105-123, usta zamkniete)",
+ "zrodlo": "media/E01_sc7/wideo/UJ8-26_v10.mp4",
+ "zrodlo_sha256": "97c0541c6e9910af6243c5e4c155ec330157536896103820862aa2967554385c",
+ "wynik": "UJ8-26_v11_aga.mp4",
+ "wynik_sha256": "a4f30dbdaf0e672f5657a3538905a44c5153a1436e48f6d1e4b72c17f5bf274f",
+ "koszt_USD": 0,
+ "audio": false,
+ "skrypt": "media/E01_sc7/montaz/retusz_S7-12_UJ8-26_v11.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "UJ8-07_v11",
+ "poprawka": "S7-01",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "opis": "UJ8-07: faktura sciany i ostra listwa przy drzwiach (usuniety rozmyty pas)",
+ "zrodlo": "media/E01_sc7/wideo/UJ8-07_lokalny_v1.mp4",
+ "zrodlo_sha256": "c2752bd3bd6c31394bd8b21623ec3f9583a1e4f2e8c4ec231435d4846be7cf8c",
+ "wynik": "UJ8-07_v11.mp4",
+ "wynik_sha256": "3df5e4616085d629f950b890bc50f3e0e3c0133e5932d5f8df8567b281fb9a22",
+ "koszt_USD": 0,
+ "audio": false,
+ "skrypt": "media/E01_sc7/montaz/retusz_S7-01_UJ8-07_v11.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}
