@@ -1,0 +1,27 @@
+{
+  "klatka": "UJ13-09_start_flash_v1_lokalny",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy, PIL",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_UJ13-09.py",
+  "opis": "abazur lampki w tle: wypukla lewa krawedz (kopulka) zamiast stozkowej; kciuk nietkniety (wymaga nowej generacji)",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-09_start_flash_v1.png",
+  "wejscie_sha256": "7972201836d5ec12035148a5140e1947f9eaa337006bddaaa365171163b0e905",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-09_start_flash_v1_lokalny.png",
+  "wyjscie_sha256": "c8dac4e3fc52930d3c45831689d105caa913944fe0265b5cd45080050611ddc1",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-09_start_flash_v1_lokalny_maska.png",
+  "maska_sha256": "e932fc28897c76876dfa365c091a94f34d82a44acb45d603d255b85983d1575b",
+  "bbox_x0y0x1y1": [
+    1827,
+    0,
+    1977,
+    105
+  ],
+  "piksele_maski": 9016,
+  "piksele_zmienione": 7720,
+  "zmienione_poza_maska": 0,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
