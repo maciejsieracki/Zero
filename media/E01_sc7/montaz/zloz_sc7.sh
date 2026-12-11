@@ -34,7 +34,7 @@ FR = 1.0 / FPS
 bledy, uwagi = [], []
 import hashlib
 MAP = {}
-_mp = os.path.join(KAT, 'montaz', 'mapowanie_klipow_lokalnych.json')
+_mp = os.environ.get('MAPOWANIE') or os.path.join(KAT, 'montaz', 'mapowanie_klipow_lokalnych.json')  # MAPOWANIE=<plik> (np. ..._v3.json) zastepuje domyslne
 if os.path.isfile(_mp):
     MAP = json.load(open(_mp, encoding='utf-8')).get('mapowanie', {})
 

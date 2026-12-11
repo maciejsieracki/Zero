@@ -1,0 +1,34 @@
+{
+ "id": "UJ8-25",
+ "typ": "lokalna poprawka (0 USD): zywe klatki regeneracji r2 + przytrzymanie ostatniej czystej klatki, bez nowej generacji",
+ "zrodlo": "UJ8-25_r2.mp4",
+ "zrodlo_sha256": "6244bbd2034a9a8e9edde86c1930d26c8dc5ce7061b44a174ffddcda9c61a237",
+ "wynik": "UJ8-25_r2_lokalny_v1.mp4",
+ "wynik_sha256": "4c9b7e23e7303f0dab85b3556caa557696e72952550ad3583ca844dfff69348a",
+ "podzial": {
+  "zywe_klatki_zrodla": "0-122",
+  "zywych_klatek": 123,
+  "zywe_do_s": 5.125,
+  "zamrozona_klatka_zrodla": 122,
+  "zamrozonych_klatek": 1,
+  "klatek_wyniku": 124,
+  "dlugosc_s": 5.1667,
+  "opis": "twarde ciecie do innej kuchni miedzy klatkami 122 i 123 (pts 5,125 s; scene score 0,46; roznica 54,6 vs <= 3,5 w klatkach 0-122); klatka 122 czysta, margines nie byl potrzebny; przytrzymanie tylko 1 klatka (0,04 s), bo ciecie jest tuz przy koncu okna mowy (5,15 s)"
+ },
+ "zrodlo_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "7.041667",
+  "nb_read_frames": "169"
+ },
+ "wynik_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "5.166667",
+  "nb_read_frames": "124"
+ },
+ "audio": false,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

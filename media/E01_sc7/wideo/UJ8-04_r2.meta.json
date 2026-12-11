@@ -1,0 +1,16 @@
+{
+ "id": "UJ8-04",
+ "typ": "regeneracja r2 (plik generatora bez zmian), meta tylko do weryfikacji SHA w montazu",
+ "wynik": "UJ8-04_r2.mp4",
+ "wynik_sha256": "89333d2b0a1b11b0a8d92e10150a3c46c41a0a41c0f2699b0cb797ef4a496dbb",
+ "wynik_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "10.041667",
+  "nb_read_frames": "241"
+ },
+ "audio": false,
+ "uzycie_w_montazu": "klatki 0-210 (in 0, out 211 wg osi, 8,7917 s); w klatkach 0-210 brak ciecia (maks. roznica kolejnych klatek 1,9; scene score < 0,1 w calym klipie)",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

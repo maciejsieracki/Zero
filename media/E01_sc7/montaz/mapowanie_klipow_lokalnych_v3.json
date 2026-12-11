@@ -1,0 +1,11 @@
+{
+ "opis": "Mapowanie v3 (v1 i v2 nietkniete): jak v2, ale UJ8-04 -> UJ8-04_r2.mp4 (regeneracja, bez ciecia, 10,04 s; montaz bierze klatki 0-210 wg osi) i UJ8-25 -> UJ8-25_r2_lokalny_v1.mp4 (lokalne_poprawki_sc7_v4.py: zywe klatki 0-122 + 1 klatka przytrzymana). UJ8-01 i UJ8-19 v1, UJ8-26 lokalny v1, UJ8-09 zastepcze v1 bez zmian. SHA w .meta.json. Status: niezatwierdzone do czasu EVAL i FC (ECHO-314).",
+ "mapowanie": {
+  "UJ8-01": "UJ8-01_lokalny_v1.mp4",
+  "UJ8-04": "UJ8-04_r2.mp4",
+  "UJ8-19": "UJ8-19_lokalny_v1.mp4",
+  "UJ8-25": "UJ8-25_r2_lokalny_v1.mp4",
+  "UJ8-26": "UJ8-26_lokalny_v1.mp4",
+  "UJ8-09": "UJ8-09_zastepcze_v1.mp4"
+ }
+}
