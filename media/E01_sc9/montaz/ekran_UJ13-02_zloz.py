@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """ECHO-335: lokalne (0 USD) wstawienie nowego obrazu ekranu portalu w klip UJ13-02 (kamera statyczna, ekran nieruchomy).
 Naglowek TE01 jest OSOBNA warstwa (RGBA) renderowana czcionka z pliku naklad_sc9/TE01_<jezyk>.txt; generator tekstu nie rysuje.
-Uzycie (z korzenia repo): python3 -I media/E01_sc9/montaz/ekran_UJ13-02_zloz.py --wariant A|B [--jezyk pl]
+Uzycie (z korzenia repo): python3 -I media/E01_sc9/montaz/ekran_UJ13-02_zloz.py --wariant A|B [--jezyk pl] [--jasnosc G]
+--jasnosc G (domyslnie 1.0 = zachowanie v1): mnozy jasnosc obrazu ekranu przez G, tylko w masce; wynik z G != 1 trafia do pliku _lokalny_v2 (v1 nie jest nadpisywany).
 Wynik: media/E01_sc9/wideo/UJ13-02_ekran_<W>_lokalny_v1.mp4 (+ .meta.json, maska, warstwa naglowka)."""
 import sys, os, json, hashlib, subprocess, shutil, tempfile
 import numpy as np, cv2
@@ -26,13 +27,13 @@ def warstwa_naglowka(wariant, jezyk):
         if ' -- ' in tekst:   # podzial po "--" jak w karcie (naglowek dwuwierszowy)
             a_, b_ = tekst.split(' -- ', 1); lines = [a_ + ' --', b_]
             if any(f.getlength(l) > w for l in lines): continue
-        else:
-            lines = []; cur = ''
-            for word in tekst.split(' '):
-                t = (cur + ' ' + word).strip()
-                if f.getlength(t) <= w: cur = t
-                else: lines.append(cur); cur = word
-            lines.append(cur)
+        else:   # zawijanie wywazone: podzial na <=2 wiersze o mozliwie rownej szerokosci (bez sieroty w drugim wierszu)
+            words = tekst.split(' ')
+            if f.getlength(tekst) <= w: lines = [tekst]
+            else:
+                cand = [(max(f.getlength(' '.join(words[:i])), f.getlength(' '.join(words[i:]))), [' '.join(words[:i]), ' '.join(words[i:])]) for i in range(1, len(words))]
+                lines = min(cand, key=lambda c: c[0])[1]
+                if any(f.getlength(l) > w for l in lines): continue
         lh = int(fs * 1.18)
         if len(lines) <= 2 and lh * len(lines) <= h: best = (f, lines, lh, fs); break
     f, lines, lh, fs = best
@@ -45,6 +46,8 @@ def warstwa_naglowka(wariant, jezyk):
 
 def main(a):
     W = a[a.index('--wariant') + 1]; J = a[a.index('--jezyk') + 1] if '--jezyk' in a else 'pl'
+    G_J = float(a[a.index('--jasnosc') + 1]) if '--jasnosc' in a else 1.0
+    wer = 'v1' if G_J == 1.0 else 'v2'
     suf = '' if J == 'pl' else '_' + J
     tmp = tempfile.mkdtemp(prefix='uj1302_')
     os.makedirs(tmp + '/in'); os.makedirs(tmp + '/out')
@@ -79,7 +82,7 @@ def main(a):
     illum = num / den; illum = illum / ref   # pole wzgledne ~1
     illum = np.where(den > 0.02, illum, 1.0)
     illum = np.clip(illum, 0.85, 1.1)
-    new0 = Sw * ref[None, None, :] * illum * 0.97   # 255 -> kolor bieli oryginalnego ekranu
+    new0 = Sw * ref[None, None, :] * illum * 0.97 * G_J   # 255 -> kolor bieli oryginalnego ekranu
     # ziarno statyczne: dopasowane do ziarna wysokiej czestotliwosci oryginalnej strony
     hp = med - cv2.GaussianBlur(med, (0, 0), 1.5)
     sig_static = float(np.std(hp[er & (ok > 0.5)]))
@@ -116,7 +119,7 @@ def main(a):
         for k in range(2):
             o = ysz + k * (ysz // 4); P = R[t, o:o + ysz // 4].reshape(H // 2, Wd // 2); P[Mc] = E[t, o:o + ysz // 4].reshape(H // 2, Wd // 2)[Mc]
     R.tofile(tmp + '/res.yuv')
-    wyj = f'media/E01_sc9/wideo/UJ13-02_ekran_{W}_lokalny_v1{suf}.mp4'
+    wyj = f'media/E01_sc9/wideo/UJ13-02_ekran_{W}_lokalny_{wer}{suf}.mp4'
     subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', f'{Wd}x{H}', '-framerate', '24', '-i', tmp + '/res.yuv',
                            '-c:v', 'libx264', '-preset', 'slow', '-qp', '0', '-pix_fmt', 'yuv420p', '-an', '-movflags', '+faststart', os.path.join(REPO, wyj)])
     # pomiar: dekod wyniku vs dekod oryginalu (surowe YUV i RGB), poza maska
@@ -140,9 +143,15 @@ def main(a):
             'bbox_maski_x0_y0_x1_y1': [int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())], 'piksele_maski': int(M1.sum()), 'maska_opis': 'wielokat ekranu (antyaliasing) + 2 px marginesu na krawedz',
             'klatki': int(T), 'zmienione_piksele_poza_maska_RGB_przed_skladaniem': outside_changed,
             'po_kodowaniu_poza_maska': {'max_roznica_poziomow_YUV': d_out_max, 'probki_YUV_rozne_lacznie': n_diff_px, 'metoda': 'skladanie w YUV 4:2:0 z oryginalnego dekodu, kodowanie bezstratne qp 0'}, 'srednia_zmiana_jasnosci_w_masce': round(d_in, 2),
-            'ziarno_statyczne_sigma': round(sig_static, 3), 'kolor_bieli_ekranu_BGR': [round(float(v), 1) for v in ref], 'nakladka_montazowa': 'patrz RAPORT_EKRAN_UJ13-02.md'}
+            'ziarno_statyczne_sigma': round(sig_static, 3), 'kolor_bieli_ekranu_BGR': [round(float(v), 1) for v in ref], 'nakladka_montazowa': 'patrz RAPORT_EKRAN_UJ13-02.md', 'jasnosc_wspolczynnik': G_J, 'wersja': wer}
+    if wer == 'v2':
+        sel = np.zeros((H, Wd), bool); sel[M1] = True
+        def luma_klipu(path):
+            subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(REPO, path), '-f', 'rawvideo', '-pix_fmt', 'gray', tmp + '/g.raw'])
+            g = np.fromfile(tmp + '/g.raw', np.uint8).reshape(-1, H, Wd)[:, M1]; return float(g.mean()), float((g >= 250).mean())
+        l0, s0 = luma_klipu(KLIP); l2, s2 = luma_klipu(wyj)
+        meta['luma_w_masce'] = {'oryginal': round(l0, 2), 'v2': round(l2, 2), 'udzial_pikseli_ge250_oryginal': round(s0, 5), 'udzial_pikseli_ge250_v2': round(s2, 5)}
     json.dump(meta, open(os.path.join(REPO, wyj.replace('.mp4', '.meta.json')), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    shutil.copy(f'{tmp}/out/f_001.png', f'/tmp/claude-0/s/{W}_f1.png'); shutil.copy(f'{tmp}/out/f_060.png', f'/tmp/claude-0/s/{W}_f60.png')
     print(json.dumps({k: meta[k] for k in ('klip_wyjscie', 'bbox_maski_x0_y0_x1_y1', 'piksele_maski', 'zmienione_piksele_poza_maska_RGB_przed_skladaniem', 'po_kodowaniu_poza_maska', 'naglowek')}, ensure_ascii=False))
     shutil.rmtree(tmp)
 if __name__ == '__main__': main(sys.argv[1:])

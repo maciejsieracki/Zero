@@ -1,0 +1,75 @@
+{
+ "zadanie": "ECHO-335 UJ13-02: lokalne wstawienie obrazu ekranu portalu, wariant A",
+ "koszt_usd_lokalnie": 0.0,
+ "skrypt": "media/E01_sc9/montaz/ekran_UJ13-02_zloz.py",
+ "klip_wejscie": "media/E01_sc9/wideo/UJ13-02.mp4",
+ "klip_wejscie_sha256": "39d904fafc4c59d874e57733da86b8286a35c24ec3784fab490f76cd9078c419",
+ "klip_wyjscie": "media/E01_sc9/wideo/UJ13-02_ekran_A_lokalny_v2.mp4",
+ "klip_wyjscie_sha256": "ba7419330788f37cb81c64ef12b07cd3201421f51b6f9d2665706855653a88b8",
+ "obraz_ekranu": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_ekran_A_v1.png",
+ "obraz_ekranu_sha256": "1a2097c4f38f1ff4ae01c52006adb6b2728b1d466b258d116590a1589aad4d60",
+ "warstwa_naglowka": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_naglowek_TE01_pl_A_warstwa.png",
+ "warstwa_naglowka_sha256": "bdd6a38b4829ea22d0d36a2b824319bcc453f7831edf399853e12d80d000aa40",
+ "naglowek": {
+  "jezyk": "pl",
+  "plik_tekstu": "media/E01_sc9/montaz/naklad_sc9/TE01_pl.txt",
+  "tekst": "TAJEMNICZA CHOROBA MĘŻCZYZN -- TRZECI PRZYPADEK W BERLINIE.",
+  "wiersze": [
+   "TAJEMNICZA CHOROBA MĘŻCZYZN --",
+   "TRZECI PRZYPADEK W BERLINIE."
+  ],
+  "czcionka": "DejaVu Sans Bold",
+  "rozmiar_px_w_obrazie_2560": 82
+ },
+ "prostokat_ekranu_klatka_854x480_TL_TR_BR_BL": [
+  [
+   151.76,
+   91.48
+  ],
+  [
+   714.16,
+   89.6
+  ],
+  [
+   725.71,
+   425.08
+  ],
+  [
+   132.7,
+   419.67
+  ]
+ ],
+ "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_ekran_maska.png",
+ "maska_sha256": "84479846cec1071a05683a56f07ac34c6542a3afad412fc284906cd3290dcf62",
+ "bbox_maski_x0_y0_x1_y1": [
+  130,
+  87,
+  728,
+  427
+ ],
+ "piksele_maski": 196806,
+ "maska_opis": "wielokat ekranu (antyaliasing) + 2 px marginesu na krawedz",
+ "klatki": 97,
+ "zmienione_piksele_poza_maska_RGB_przed_skladaniem": 0,
+ "po_kodowaniu_poza_maska": {
+  "max_roznica_poziomow_YUV": 0,
+  "probki_YUV_rozne_lacznie": 0,
+  "metoda": "skladanie w YUV 4:2:0 z oryginalnego dekodu, kodowanie bezstratne qp 0"
+ },
+ "srednia_zmiana_jasnosci_w_masce": 37.75,
+ "ziarno_statyczne_sigma": 1.966,
+ "kolor_bieli_ekranu_BGR": [
+  199.0,
+  184.0,
+  170.0
+ ],
+ "nakladka_montazowa": "patrz RAPORT_EKRAN_UJ13-02.md",
+ "jasnosc_wspolczynnik": 1.3,
+ "wersja": "v2",
+ "luma_w_masce": {
+  "oryginal": 160.48,
+  "v2": 158.35,
+  "udzial_pikseli_ge250_oryginal": 0.0,
+  "udzial_pikseli_ge250_v2": 0.0
+ }
+}
