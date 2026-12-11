@@ -171,7 +171,7 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 - Tembr (A04, PROPOZYCJA REZYSERSKA): cienki, przygaszony, prawie bez dźwięczności.
 - Język i akcent: polski, bez napisu (ECHO-319; było: norweski, SC L900); jedno slowo.
 - Opis źródłowy z A04 (EN, bez zmian): `Woman, about 52. Thin, muted voice; a single whispered word in Norwegian, barely voiced.`
-- **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Norwegian. Woman, about 52. Good quality. Thin, muted voice; a single whispered word, barely voiced.`
+- **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Polish. Woman, about 52. Good quality. Thin, muted voice; a single whispered word, barely voiced.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P4-001 (1000 ms).
 - Uwaga: Jedna wypowiedź, jedno słowo (SC L901).
 

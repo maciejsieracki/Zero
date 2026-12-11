@@ -37,3 +37,8 @@ Kopia: `audio/_kopie_przed_ECHO319/E01_elevenlabs_kwestie_jezyk5.txt`.
 - Parser (inwentarz, spec TTS) czyta tylko bloki ID; wynik identyczny przed i po.
 - Zostaje: szept sc. 1, sc. 7 (ECHO-318).
 
+
+## Runda 4
+Kopia: `audio/_kopie_przed_ECHO319/E01_elevenlabs_instrukcja_jezyk9.md`.
+- Instrukcja, G-VERA-P4: prompt „Native Polish” (był Norwegian); kwestie.txt już poprawione w rundzie 3.
+- „Moje.”: do odsłuchu właściciela; głosu nie generowano.
