@@ -1,0 +1,17 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ9-07_START_5.5_r2.png",
+ "sha256_zrodlo": "44782f408f8c9fea28fb57b6fb4e479e39d35596406b7ad51d4b2835d9a09652",
+ "skrypt": "retusz_UJ9-07.py",
+ "wynik": "wyniki/przejecie/UJ9-07_START_5.5_r2_lokalny.png",
+ "sha256_wynik": "724c47d2a967f1711683ff32b6658974fcac098f99edd278cbc3b4b23dfc993d",
+ "droga": "retusz lokalny 0 USD (PIL/numpy/cv2), bez sieci",
+ "metoda": "rama drzwi ze szybami i druga roslina w tle zastapione gladka sciana (normalizowana konwolucja kolorow sasiedztwa, ziarno dopasowane), miekka maska; Marta, osoby w tle i reszta bez zmian",
+ "pikseli_zmienionych": 37757,
+ "bbox_zmian": [
+  1475,
+  365,
+  1709,
+  567
+ ],
+ "koszt_usd": 0
+}
