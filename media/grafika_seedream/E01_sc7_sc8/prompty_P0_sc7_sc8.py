@@ -20,6 +20,7 @@ LAYOUT = 'room crop: use only its camera angle, wall layout and furniture positi
 
 REF = {   # id -> (plik, rola EN)
     'K1_TAB': (RP + 'WYC_K1_tablica_krzesla.png', 'laboratory crop from the camera corner by the windows (blackboard at the right, chairs, bench, closed door): ' + LAYOUT),
+    'K1_POKOJ': (RP + 'WYC_K1_pokoj_drzwi_tablica.png', 'laboratory room crop, the layout authority, wins over wording: brown door with dark frame at the left, bench with lamp at the back, blackboard at the right, two chairs; windows are behind this camera; no people'),
     'K1_BLAT': (RP + 'WYC_K1_blat.png', 'laboratory bench crop: brown drawer cabinets under a light-grey worktop, one lamp; look of the bench only'),
     'K1_DRZWI': (RP + 'WYC_K1_drzwi_blat.png', 'laboratory crop of the door wall and the bench: ' + LAYOUT),
     'K2_SZ': (RP + 'WYC_K2_szeroki.png', 'laboratory crop from the corner by the bench (blackboard at the left, windows, lamp table, door): ' + LAYOUT),
@@ -65,6 +66,11 @@ ROOM = {
             'metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half '
             'metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar '
             'between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.'),
+    'lab_K1': ('ROOM: exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and '
+               'yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half '
+               'metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half '
+               'metres from the chairs to the bench; exactly ONE pile of papers on the bench; '
+               'the left wall is plain with exactly ONE closed door, leaf and frame in polished brown wood, never white; the back wall has only the bench and its lamp.'),
     'kit': ('ROOM: a small old kitchen; electric stove with black spiral coil burners at the left, ONE pot WITH lid and ONE black enamel kettle; no range hood, no wall cabinets, no gas burners; a wooden counter, a cream fridge, a green child high chair '
             '(always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table '
             'with three chairs; the far hallway door stays closed.'),
@@ -75,6 +81,7 @@ ROOM = {
 }
 CAM = {
     'K1': 'CAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.',
+    'K1b': 'CAMERA: static, standing eye height, in the corner at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the windows are BEHIND the camera; the closed door is in the plain wall at frame-LEFT, nearer the camera than its middle.',
     'K2': 'CAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; behind: two tall night windows with ONE narrow pillar, then the closed door; the bench only at the right.',
     'K3': 'CAMERA: static, straight on to the board at board-centre height, in the middle of the room.',
     'K4': 'CAMERA: static, standing at the blackboard with its back to the board, looking toward the south wall with the closed door; windows at the LEFT of the frame, the end of the bench at the RIGHT.',
@@ -124,33 +131,36 @@ f('UJ8-01_START', 'A', 'lab', 'K3', ['M09_TAB_A'], '',
   'SHOT: close shot of the green blackboard filling most of the frame in its dark-brown wooden frame, seen straight on; on all four sides the outer edge '
   'of the wooden frame meets the ochre plaster wall in one clean warm brown line, with no light, cream or grey hairline; the wall shows as a band around '
   'the board. Board state A: the chalk schematic exactly as in the attached crop; the space between the two central rectangles is clean dark green. On the '
-  'continuous wooden ledge along the bottom lie exactly ONE white chalk stick and exactly ONE yellow chalk stick. An empty quiet room: no people, no hands. '
+  'continuous wooden ledge along the bottom lie exactly ONE white chalk stick and exactly ONE yellow chalk stick: no third chalk, no grey or green stick on the ledge, only one white and one yellow stick plus one eraser at the far right. An empty quiet room: no people, no hands. '
   'Warm lamp light falls from the frame-left and fades toward the frame-right edge.',
-  'people, hands, shadow of a person', uwaga='KONFLIKT ZRODEL z G (rysunek "linia w linie jak v3") zamkniety: rysunek stanu A z przyjetej M09 (wycinek), bez obrazu GPT (ECHO-258)')
-f('UJ8-02_START', 'A', 'lab', 'K1', ['K1_TAB', 'M09_TAB_A', 'VERA', 'MAREK'], 'VM',
-  'SHOT: wide shot at standing eye height. Vera stands frame-LEFT, nearer the camera, within arm reach of the board: about half a metre from its surface, '
-  'opposite the gap between the two central rectangles, her RIGHT hand with the yellow chalk reaching toward the board. Marek stands frame-RIGHT, '
-  'farther away, also about half a metre from the board, his RIGHT hand with the white chalk raised at the board, about to draw. Both face the board, '
-  'faces in three-quarter view. Behind them the two wooden chairs stand EMPTY. Board state A (no short white arrow between the two central rectangles yet). '
-  'Calm concentration.', 'chairs close to the board, extra door, second door',
-  uwaga='tablica w stanie A (G w. 307 i blok 2), wiec wycinek M09 a nie TABLICA_B z planu; plan wskazuje TABLICA_B: patrz raport (sprzecznosc zrodel)')
-f('UJ8-03_START', 'A', 'lab', 'K1', ['K1_TAB', 'TABLICA_B', 'VERA'], 'V',
+  'people, hands, shadow of a person, third chalk stick, grey stick, green stick', uwaga='KONFLIKT ZRODEL z G (rysunek "linia w linie jak v3") zamkniety: rysunek stanu A z przyjetej M09 (wycinek), bez obrazu GPT (ECHO-258)')
+f('UJ8-02_START', 'A', 'lab', 'K1b', ['K1_POKOJ', 'M09_TAB_A', 'VERA', 'MAREK'], 'VM',
+  'SHOT: wide shot at standing eye height; image 1 wins over any wording about the layout. Vera stands frame-LEFT, nearer the camera, about half a metre from the board, '
+  'opposite the gap between the two central rectangles, her RIGHT hand with the yellow chalk lowered. Marek stands frame-RIGHT, '
+  'farther away, also about half a metre from the board, his RIGHT hand with the white chalk raised at the board. Both face the board, '
+  'three-quarter view. The two wooden chairs stand EMPTY behind the two people; no chair is nearer to the camera than the people. '
+  'Windows are only behind the camera, never in frame. Both chalk sticks are only in their hands; the chalk ledge is empty. Board state A (no short white arrow between the two central rectangles yet).', 'chairs nearer than the people, chalk on the ledge, window in frame, second door',
+  uwaga='tablica w stanie A (G w. 307 i blok 2), wiec wycinek M09 a nie TABLICA_B z planu; plan wskazuje TABLICA_B: patrz raport (sprzecznosc zrodel); r3 = ostatnia proba (EVAL_UJ8-02_START_r2)')
+f('UJ8-03_START', 'A', 'lab', 'K1b', ['K1_POKOJ', 'K1_DRZWI', 'TABLICA_B', 'VERA'], 'V',
   'SHOT: medium shot of Vera alone from the waist up, three-quarter view, looking frame-RIGHT toward the blackboard. The blackboard runs along the RIGHT '
   'edge of the frame, in state B: the same chalk schematic as the attached board crop, with a short white arrow and a small yellow check mark between '
-  'two central rectangles. She holds exactly ONE yellow chalk stick in her RIGHT hand, lowered; no other chalk stick is visible in the frame. Calm, '
-  'precise, focused face, mouth closed. Nobody else is in the frame.', 'second chalk stick, extra white chalk on the ledge, Marek',
-  uwaga='przeklad UJ8-03 (SEEDREAM-UJ8-03-PRZEKLAD): z FIX zostaje tylko usuniecie drugiej bialej kredy; zadnego wymogu kredy Marka, Vera sama')
-f('UJ8-05-06_START', 'A', 'lab', 'K1', ['K1_TAB', 'TABLICA_B', 'VERA', 'MAREK'], 'VM',
-  'SHOT: close two-shot from a lower camera at chest height. Vera frame-LEFT, nearer; Marek frame-RIGHT, slightly farther; they stand shoulder to shoulder '
-  'in front of the blackboard, facing it, three-quarter view toward the camera, both looking at the schematic (state B: short white arrow and yellow check '
-  'between two central rectangles), not at each other. Vera holds the yellow chalk in her RIGHT hand, Marek the white chalk in his RIGHT hand. The two '
-  'EMPTY wooden chairs stand behind them, about one and a half metres from the board, seats toward it. Lively, focused faces, both mouths closed.',
-  'chairs far from the board, extra door')
-f('UJ8-09_START', 'A', 'lab', 'K1', ['K1_TAB', 'VERA'], 'V',
+  'two central rectangles. She holds exactly ONE yellow chalk stick in her RIGHT hand, lowered. Exactly one white chalk stick exists in the whole room, none loose on the ledge; the ledge holds no chalk. '
+  'Behind her at frame-LEFT the door leaf and frame in polished brown wood, never white, as in the attached door crops. Two wooden chairs are visible. Calm, '
+  'precise, focused face, mouth closed. Nobody else is in the frame.', 'second chalk stick, extra white chalk on the ledge, Marek, shoe on the floor, white door',
+  uwaga='przeklad UJ8-03 (SEEDREAM-UJ8-03-PRZEKLAD): z FIX zostaje tylko usuniecie drugiej bialej kredy; zadnego wymogu kredy Marka, Vera sama; r2: dodane ref drzwi K1 i brazowe drzwi (EVAL_UJ8-03_START_r1)')
+f('UJ8-05-06_START', 'A', 'lab', 'K1b', ['K1_POKOJ', 'TABLICA_B', 'VERA', 'MAREK'], 'VM',
+  'SHOT: close two-shot from a lower camera at chest height. Vera frame-LEFT, nearer; Marek frame-RIGHT, farther; they stand shoulder to shoulder '
+  'facing the blackboard, three-quarter view toward the camera, both looking at the schematic (state B: short white arrow and yellow check '
+  'between two central rectangles), not at each other. Vera holds the yellow chalk in her RIGHT hand; Marek holds ONE white chalk stick in his RIGHT hand, no second white chalk. The two '
+  'EMPTY wooden chairs stand behind them, both visible. Windows are behind the camera and NOT visible; the left wall of the frame is a plain wall with the ONE closed door nearer the camera; the back wall has only the bench. '
+  'Lively, focused faces, both mouths closed.',
+  'extra door, second door, window in frame, second white chalk, view from above')
+f('UJ8-09_START', 'A', 'lab', 'K1b', ['K1_POKOJ', 'VERA'], 'V',
   'SHOT: close-up of Vera alone from the chest up, seated on her wooden chair, three-quarter view, looking frame-RIGHT toward Marek, who is outside the '
-  'frame. Calm, curious face, mouth closed. Her chair is the ONLY chair visible; no other chair, no empty chair and no shadow of one in the frame. '
-  'The blackboard edge at the right, state B.', 'second chair, empty chair, Marek, shadow of a chair',
-  uwaga='G: drobna/DU-3; plan: od nowa; opcja najpierw edycja lokalna 0 USD (poza zakresem P0)')
+  'frame. Calm, curious face, mouth closed. Only Vera is in the frame: no legs, no shoes and no silhouette of Marek, nobody else at all. Her chair is the ONLY chair visible; no second chair, no empty chair and no shadow of one in the frame. '
+  'Behind her only the empty floor and the bench (the desk), softly out of focus. The blackboard edge at the right, state B.',
+  'second chair, empty chair, Marek, legs, shoes, trousers, headless figure, second person, shadow of a chair',
+  uwaga='G: drobna/DU-3; plan: od nowa; opcja najpierw edycja lokalna 0 USD (poza zakresem P0); r2: tylko Vera, bez nog/butow Marka (EVAL_UJ8-09_START_r1)')
 f('UJ8-12_START', 'A', 'lab', 'K1', ['K1_BLAT', 'VERA'], 'V',
   'SHOT: close-up of Vera alone, head and shoulders, seated, three-quarter view, looking frame-RIGHT at Marek, who is outside the frame; quiet, serious '
   'face, mouth closed, the whole mouth clearly visible. The BENCH behind her: one continuous run of brown wooden drawer cabinets with small metal pulls '
@@ -158,12 +168,12 @@ f('UJ8-12_START', 'A', 'lab', 'K1', ['K1_BLAT', 'VERA'], 'V',
   'blank paper sheets, with plain worktop and plain wall between them; the whole bench softly out of focus. Blackboard edge at the right with ONE white '
   'and ONE yellow chalk stick on its ledge.', 'second lamp, second pile of paper, seam in the wall, Marek', warunek='UJ8-12',
   uwaga='plan: od nowa dopiero po nieudanej edycji lokalnej 0 USD (ECHO-279 plan); kod wymaga --po-edycji-lokalnej UJ8-12_START')
-f('UJ8-17_START', 'A', 'lab', 'K1', ['K1_DRZWI', 'TABLICA_B', 'VERA', 'MAREK'], 'VM',
+f('UJ8-17_START', 'A', 'lab', 'K1b', ['K1_POKOJ', 'TABLICA_B', 'VERA', 'MAREK'], 'VM',
   'SHOT: medium shot of Vera seated on her wooden chair, looking frame-RIGHT toward Marek. In the background on the right Marek stands small and softly '
-  'out of focus at the laboratory bench with his back to the camera, holding the pile of papers; in the background centre the wall with the plain wooden '
-  'door, CLOSED. The other wooden chair stands EMPTY about one and a half metres from the board. The blackboard at the right edge is in state B (short '
-  'white arrow and yellow check between the central rectangles). Calm face, mouth closed.', 'three windows, door open',
-  uwaga='G w. 319 "dwa okna" dotyczy starego obrazu; w K1 okna sa za kamera, wygrywa przyjeta ref K1 (ECHO-263)')
+  'out of focus at the laboratory bench with his back to the camera, holding the pile of papers. Exactly ONE door in the whole room, at frame-left, CLOSED; the far wall behind Marek has NO door. '
+  'The other wooden chair stands EMPTY about one and a half metres from the board. The blackboard at the right edge is in state B (short '
+  'white arrow and yellow check between the central rectangles). Calm face, mouth closed.', 'three windows, door open, second door, door in the far wall, window in frame',
+  uwaga='G w. 319 "dwa okna" dotyczy starego obrazu; w K1 okna sa za kamera, wygrywa przyjeta ref K1 (ECHO-263); r2: jedne drzwi z lewej; KARTA UJ8-17 pisze drzwi "w glebi na srodku", ale baza K1 i EVAL: z lewej (patrz raport)')
 f('UJ8-17_KONIEC', 'A', 'lab', 'K1', ['VERA', 'MAREK'], 'VM',
   'SHOT (END FRAME, same camera, framing and light): Vera is seen from behind, standing about one and a half metres in front of the CLOSED wooden door, '
   'walking calmly toward it; her chair stands EMPTY in the same place; Marek is still small and soft at the bench in the background on the right.',
@@ -407,7 +417,7 @@ def zloz(z):
         rules = f'RULES: EXACTLY {LICZ[nm]} {"person" if nm == 1 else "people"} in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; '
     rules += ('all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer\'s '
               'left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.')
-    parts = ['MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.', images, STYLE, LIGHT[z['room']], ROOM[z['room']]]
+    parts = ['MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.', images, STYLE, LIGHT[z['room']], ROOM['lab_K1' if z['cam'] == 'K1b' else z['room']]]
     cam = CAM.get(z['cam'], '') if z['cam'] else ''
     if cam:
         parts.append(cam)

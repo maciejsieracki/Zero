@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K1_pokoj_drzwi_tablica.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K1_r2_v1.jpg",
+ "sha256_zrodla": "55dd88a7854ff900f88535d88d7feea55d38a836fbf8b9e2afbea33ec7d58522",
+ "ramka_x0_y0_x1_y1": [
+  200,
+  100,
+  2560,
+  1428
+ ],
+ "rozmiar": [
+  2360,
+  1328
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "lab K1: cale tlo w jednym wycinku: drzwi (brazowe skrzydlo i ciemna oscieznica) z lewej, blat z lampa w glebi, tablica z prawej, dwa krzesla; okien brak (sa za kamera). Paczka A: UJ8-02, -03, -05/06, -09, -17",
+ "decyzja": "naprawa paczki A po EVAL (wspolna przyczyna: wycinki bez drzwi); 0 USD",
+ "sha256": "07212ad796a85e92d22ba3779e232cdd083e3a510b3b6ed56a78bba034327e9c"
+}
