@@ -1,0 +1,37 @@
+{
+  "klatka": "E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v2",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV1_lokalny_v2.py",
+  "opis": "drugi retusz BV2: zamalowany 3. prostokat (jak _lokalny) + podloga chlodny braz-szary bez fioletu (parametry BV1 v2) + sciany lekko ochlodzone (kremowe)",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1.png",
+  "wejscie_sha256": "026d58c701e1e7ab601ff908c1613f22441dd6df84ceeedbbd0d2b0b9b54f2fb",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v2.png",
+  "wyjscie_sha256": "00973827fc4bc316d31dca1802dca04196ed0709cc11d2a96dd958ae1785bf65",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v2_maska.png",
+  "maska_sha256": "df960b36a8847699d96e90d465930a720c0c26afdd772f1800bc1bfa850e3d35",
+  "bbox_x0y0x1y1": [
+    210,
+    0,
+    2560,
+    1440
+  ],
+  "piksele_maski": 2147584,
+  "piksele_zmienione": 2048779,
+  "zmienione_poza_maska": 0,
+  "rozmiar": [
+    2560,
+    1440
+  ],
+  "typ": "grading obszarowy (podloga + sciany, nie globalny) + zamalowanie prostokata; sufit, listwy, meble, drzwi, polka, ramka poza maska",
+  "start": "oryginal r1, nie _lokalny; istniejace pliki nietkniete",
+  "parametry_podlogi": "jak retusz_BV1_lokalny_v2.py: chroma 0,60 (w plamie 0,48), a*0,88k, b*1,04k, offset b -0,8 w plamie",
+  "parametry_scian": "Lab a*0,95, b*0,78, L bez zmian, wielokaty scian z wylaczeniem ramki, pudla A, biurka/krzesla, wlacznika",
+  "maska_prostokat_bbox_x0y0x1y1": [
+    398,
+    472,
+    535,
+    675
+  ]
+}
