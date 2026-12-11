@@ -1,0 +1,263 @@
+{
+  "klatka": "E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v6",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV3_v6.py",
+  "pipeline_bazowy": "media/grafika_seedream/E01_sc9_sc10/retusz_BV134_v5.py",
+  "opis": "z oryginalu (nie z v5): metoda v5 (zacieki scian, luk swiatla) + poprawka podlogi: alfa podlogi w narozach bez bramki koloru B/A (przyczyna plam: plamista alfa w cieniu), w obrebie podlogi tylko grading",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2.png",
+  "wejscie_sha256": "e949513fb664d2c414e44ea2e9ecd3854cae02cedf3b74049eafae6d1ff5df34",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v6.png",
+  "wyjscie_sha256": "2ffe6558b823dc0d642538508edbc78c55f9f558ad21a5a735900ae4fd2fa44f",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v6_maska.png",
+  "maska_sha256": "485a838599b04eb7161740fd5fc22c9e8c22bba97b45e08bada905d544e2c9dc",
+  "maska_kodowanie": "255 = powierzchnie i korekta scian; 128 = reszta kadru z lekkim tonem; 0 = bez zmian",
+  "bbox_x0y0x1y1": [
+    0,
+    0,
+    2560,
+    1440
+  ],
+  "piksele_maski_255": 2840473,
+  "piksele_maski_128": 845927,
+  "piksele_poza_maska_0": 0,
+  "piksele_zmienione": 3614875,
+  "zmienione_poza_maska": 0,
+  "geometria_naroznikow_podlogi": {
+    "lewy": [
+      [
+        0,
+        1350
+      ],
+      [
+        350,
+        1220
+      ],
+      [
+        660,
+        1117
+      ],
+      [
+        660,
+        1440
+      ],
+      [
+        0,
+        1440
+      ]
+    ],
+    "prawy": [
+      [
+        2195,
+        1128
+      ],
+      [
+        2300,
+        1141
+      ],
+      [
+        2400,
+        1153
+      ],
+      [
+        2500,
+        1168
+      ],
+      [
+        2560,
+        1177
+      ],
+      [
+        2560,
+        1440
+      ],
+      [
+        2195,
+        1440
+      ]
+    ]
+  },
+  "cel_kalibracji_Lab": [
+    [
+      73.36,
+      1.0,
+      8.2
+    ],
+    [
+      55.21,
+      5.0,
+      11.5
+    ]
+  ],
+  "dE76_mediana_zestawow_ABC": {
+    "sciany BV3v6-BV1v5 (mediana zestawow A/B/C)": 1.13,
+    "podloga BV3v6-BV1v5 (srednia czystych probek, bez cienia biurka)": 2.18,
+    "sciany BV3v6-BV2v5 (mediana zestawow A/B/C)": 1.1,
+    "podloga BV3v6-BV2v5 (srednia czystych probek, bez cienia biurka)": 2.2,
+    "sciany BV3v6-BV4v5 (mediana zestawow A/B/C)": 1.24,
+    "podloga BV3v6-BV4v5 (srednia czystych probek, bez cienia biurka)": 1.79
+  },
+  "naroznik_podlogi_pomiar": {
+    "podloga_prawy_naroznik_1": {
+      "Lab_v6": [
+        54.6,
+        4.0,
+        9.0
+      ],
+      "Lab_v5": [
+        32.7,
+        4.8,
+        3.5
+      ],
+      "Lab_oryginal": [
+        30.6,
+        5.4,
+        3.6
+      ],
+      "std_Lab_v6": [
+        1.72,
+        0.38,
+        0.73
+      ],
+      "std_Lab_v5": [
+        7.98,
+        0.83,
+        2.77
+      ],
+      "dE76_v6_vs_oryginal_(mapowanie cienia: roznica L)": 24.59,
+      "dab_v6_vs_czysta_podloga_BV3": 0.86,
+      "dE76_Lab_v6_vs_podloga_BV1_2_4_v5": 2.67,
+      "dab_v6_vs_podloga_BV1_2_4_v5": 2.97
+    },
+    "podloga_prawy_naroznik_2": {
+      "Lab_v6": [
+        56.0,
+        4.5,
+        10.3
+      ],
+      "Lab_v5": [
+        54.1,
+        4.8,
+        9.5
+      ],
+      "Lab_oryginal": [
+        36.3,
+        7.0,
+        8.4
+      ],
+      "std_Lab_v6": [
+        2.11,
+        0.46,
+        1.19
+      ],
+      "std_Lab_v5": [
+        7.16,
+        1.07,
+        3.15
+      ],
+      "dE76_v6_vs_oryginal_(mapowanie cienia: roznica L)": 19.86,
+      "dab_v6_vs_czysta_podloga_BV3": 1.21,
+      "dE76_Lab_v6_vs_podloga_BV1_2_4_v5": 1.35,
+      "dab_v6_vs_podloga_BV1_2_4_v5": 1.57
+    },
+    "podloga_prawy_naroznik_3": {
+      "Lab_v6": [
+        52.2,
+        4.2,
+        8.9
+      ],
+      "Lab_v5": [
+        30.2,
+        4.8,
+        4.6
+      ],
+      "Lab_oryginal": [
+        27.4,
+        5.3,
+        4.5
+      ],
+      "std_Lab_v6": [
+        1.88,
+        0.39,
+        0.52
+      ],
+      "std_Lab_v5": [
+        6.76,
+        0.8,
+        2.16
+      ],
+      "dE76_v6_vs_oryginal_(mapowanie cienia: roznica L)": 25.2,
+      "dab_v6_vs_czysta_podloga_BV3": 0.67,
+      "dE76_Lab_v6_vs_podloga_BV1_2_4_v5": 4.07,
+      "dab_v6_vs_podloga_BV1_2_4_v5": 2.99
+    },
+    "podloga_lewy_dol_1": {
+      "Lab_v6": [
+        55.2,
+        4.4,
+        10.1
+      ],
+      "Lab_v5": [
+        53.0,
+        4.6,
+        9.0
+      ],
+      "Lab_oryginal": [
+        32.4,
+        6.6,
+        7.5
+      ],
+      "std_Lab_v6": [
+        2.05,
+        0.46,
+        0.65
+      ],
+      "std_Lab_v5": [
+        4.1,
+        0.72,
+        1.69
+      ],
+      "dE76_v6_vs_oryginal_(mapowanie cienia: roznica L)": 23.02,
+      "dab_v6_vs_czysta_podloga_BV3": 1.11,
+      "dE76_Lab_v6_vs_podloga_BV1_2_4_v5": 1.41,
+      "dab_v6_vs_podloga_BV1_2_4_v5": 1.8
+    },
+    "podloga_lewy_dol_2": {
+      "Lab_v6": [
+        54.7,
+        4.1,
+        10.2
+      ],
+      "Lab_v5": [
+        53.3,
+        4.1,
+        9.4
+      ],
+      "Lab_oryginal": [
+        31.1,
+        5.9,
+        7.5
+      ],
+      "std_Lab_v6": [
+        2.25,
+        0.38,
+        0.44
+      ],
+      "std_Lab_v5": [
+        4.37,
+        0.77,
+        1.45
+      ],
+      "dE76_v6_vs_oryginal_(mapowanie cienia: roznica L)": 23.81,
+      "dab_v6_vs_czysta_podloga_BV3": 1.25,
+      "dE76_Lab_v6_vs_podloga_BV1_2_4_v5": 1.61,
+      "dab_v6_vs_podloga_BV1_2_4_v5": 1.86
+    }
+  },
+  "srednia_zmiana_v6_wzgledem_v4_w_wykluczeniach_mebli_drzwi_ramek": 0.051,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
