@@ -12,9 +12,9 @@ Rzut z góry: [`POKOJ_KUCHNIA_sc7.svg`](POKOJ_KUCHNIA_sc7.svg) (otwórz w przegl
 ## 2. Tabela ścian
 | Ściana | JEST | NIE MA | Patrzą na nią ujęcia | Źródło |
 |---|---|---|---|---|
-| **W1 (tył)** | kremowa lodówka z mosiężną klamką (róg z W4) z koszem wiklinowym i garnkiem na wierzchu; okrągły czerwony gobelin; obraz w ramie (krajobraz); krzesełko dziecięce (drewniane, zielone siedzisko) PUSTE przy ścianie; przejście w drewnianej futrynie, SAMA futryna, w głębi korytarzyka drzwi zamknięte; wysoki kredens z otwartymi półkami z pościelą; włącznik przy futrynie | skrzydła drzwi w przejściu, okna (wg karty, patrz K-D1), kuchenki, stołu | KA: UJ8-20, 23, 24, 27, 29; KB: UJ8-21, 28 (przejście, lodówka); KC: UJ8-22, 25, 26, 30 (lodówka, gobelin, krzesełko w tle) | KP2 w. 203-207, 212; M10_mirrored.png; v9 kl. 2350 (UJ8-20), 2676 (UJ8-23), 3127 (UJ8-27), 3271 (UJ8-28) |
+| **W1 (tył)** | kremowa lodówka z mosiężną klamką (róg z W4) z koszem wiklinowym i garnkiem na wierzchu; okrągły czerwony gobelin; obraz w ramie (krajobraz); krzesełko dziecięce (drewniane, zielone siedzisko) PUSTE przy ścianie; przejście w drewnianej futrynie, SAMA futryna, w głębi korytarzyka drzwi zamknięte; wysoki kredens z otwartymi półkami z pościelą; włącznik przy futrynie | skrzydła drzwi w przejściu, okna (okno jest na W2, K-D1), kuchenki, stołu | KA: UJ8-20, 23, 24, 27, 29; KB: UJ8-21, 28 (przejście, lodówka); KC: UJ8-22, 25, 26, 30 (lodówka, gobelin, krzesełko w tle) | KP2 w. 203-207, 212; M10_mirrored.png; v9 kl. 2350 (UJ8-20), 2676 (UJ8-23), 3127 (UJ8-27), 3271 (UJ8-28) |
 | **W2 (prawa)** | okno z białą firanką i ciemnobrązową zasłoną, widok na dachy w dzień; pod nim zlew z szafką; kosz na śmieci; przed ścianą okrągły stół z trzema krzesłami (talerz, kubek, kartki) | drzwi, lodówki, kuchenki, obrazów | KA: UJ8-20, 24, 27, 29 (prawa część kadru); KB: UJ8-21 (tło okno) | KP2 w. 206-207, 212; M10_mirrored.png; v9 kl. 2350, 2796, 3127, 3403 |
-| **W3 (przód)** | **brak danych**: żaden przyjęty obraz jej nie pokazuje (kamera KA stoi przed nią) | wszystko do ustalenia | nikt (wszystkie ujęcia patrzą od niej) | KP2 w. 214-215; widok_S/E/W odrzucone jako niespójne |
+| **W3 (przód)** | **NIE POKAZYWANA (K-D2)**: za kamerą KA, brak danych i nie są potrzebne | nic nie ustalane (ściana nie jest pokazywana) | nikt (wszystkie ujęcia patrzą od niej) | KP2 w. 214-215; widok_S/E/W odrzucone jako niespójne |
 | **W4 (lewa)** | półka z deskami do krojenia (wysoko, z garnkiem); szafka z szufladami i blat (deski, kubek z łyżkami); kuchenka elektryczna ze spiralnymi palnikami, czarny czajnik i garnek z pokrywką; lodówka przy rogu z W1 | okna, drzwi, krzesełka dziecięcego, gazu, okapu, szafek wiszących, płytek | KA: UJ8-20, 23, 24, 29 (lewy brzeg); KB: UJ8-28 (lewy brzeg); KC: UJ8-22, 25, 26, 30 (kuchenka, tło lodówka) | KP2 w. 203-204, 212; REJESTR BG-006/007 (zakazy); v9 kl. 2561 (UJ8-22), 2906 (UJ8-25) |
 
 Podłoga: parkiet z dywanikiem między kuchenką a stołem (KP2 w. 206-208). Światło: lampa sufitowa, w oknie dzień (KP2 w. 207).
@@ -31,10 +31,11 @@ Podłoga: parkiet z dywanikiem między kuchenką a stołem (KP2 w. 206-208). Św
 ## 4. Niezgodności ujęć z kanonem
 Nie znaleziono ujęcia z przeniesionym meblem kuchni (lodówka, kuchenka, kredens, krzesełko, przejście są na swoich ścianach w UJ8-20…29, kl. 2350-3403). Uwagi właściciela do kuchni (ECHO-358: znikanie Very ≈1:40, wzrost Very i Agi ≈1:55, para z ust, Aga zza garnków) dotyczą postaci i rekwizytów, nie geografii; poza zakresem tego pliku.
 
-## 5. Sprzeczności źródeł: DO DECYZJI
-- **K-D1:** gdzie jest okno. Karta i M10_mirrored.png: **W2 (prawa)**, kredens w rogu na W1. Klatki KA (UJ8-20, 24, 27, 29; kl. 2350, 2796, 3127, 3403): okno wraz z kredensem i zlewem w jednej płaskiej linii na wprost kamery, czyli wygląda na **W1 (tył)**. **DO DECYZJI:** okno na W2 (jak karta, baza) czy na W1 (jak klatki). Do czasu decyzji rzut rysuje W2.
-- **K-D2:** ściana W3 (za kamerą): brak jakiegokolwiek źródła. **DO DECYZJI:** (a) nie pokazujemy W3 (kamery tylko od niej; 0 USD) albo (b) ustalamy jej wyposażenie i generujemy klatkę.
-- **K-D3:** liczba krzeseł przy stole: karta 3 (KP2 w. 206); klatki UJ8-20/27 pokazują 3. Zgodne, bez decyzji; do pilnowania przy generacji („exactly three chairs”).
+## 5. Rozstrzygnięcia (ECHO-365; zapis operatora, niezatwierdzone)
+- **K-D1 ROZSTRZYGNIĘTE (P16 = A):** okno kuchni na **prawej ścianie W2**, zgodnie z kartą i bazą M10_mirrored.png. Okno NIE jest na W1 ani za kuchenką (kuchenka jest na W4, lewa).
+  **Do sprawdzenia (ujęcia, gdzie okno może wyglądać na ścianie tylnej/za kuchenką):** w miniaturach v9 okno stoi na prawej ścianie w UJ8-20 i UJ8-23 (zgodnie). Wzrokowo do potwierdzenia/retuszu: **UJ8-24 (kl. 2796), UJ8-27 (kl. 3127), UJ8-29 (kl. 3403)**, gdzie okno z kredensem i zlewem układa się niemal w jednej płaszczyźnie ze ścianą tylną, oraz **UJ8-21 i UJ8-28 (KB, kl. 3271)**, gdzie okno jest w tle. Żadnego ujęcia z oknem dosłownie za kuchenką nie stwierdzono na miniaturach; ocena pełnych klatek należy do Evaluatora.
+- **K-D2 ROZSTRZYGNIĘTE (P17 = A):** **ściana W3 (za kamerą) nie jest pokazywana w żadnym ujęciu.** Nie generujemy jej klatki; wariant (b) odpada.
+- **K-D3:** liczba krzeseł przy stole: 3 (karta i klatki zgodne); pilnować przy generacji („exactly three chairs”).
 
 ## 6. Klatki referencyjne ścian (następny krok, bez generowania)
 | Ściana | Klatka referencyjna | Stan | Koszt |
@@ -42,4 +43,4 @@ Nie znaleziono ujęcia z przeniesionym meblem kuchni (lodówka, kuchenka, kreden
 | W1 | `M10_mirrored.png`, wycinek środka (przejście, kredens, krzesełko, gobelin, obraz) | przyjęta baza | 0 |
 | W2 | `M10_mirrored.png`, wycinek prawej strony (okno, zlew, kosz); do rozstrzygnięcia K-D1 | przyjęta baza | 0 |
 | W4 | `M10_mirrored.png`, wycinek lewej strony (kuchenka, półka, lodówka); pomocniczo UJ8-22 kl. 2561 (z Verą) | przyjęta baza | 0 |
-| W3 | brak; po decyzji K-D2 (b) **1 klatka do wygenerowania**, wejście: M10_mirrored.png | do decyzji | ok. 0,06 USD (maks. 0,18) |
+| W3 | nie dotyczy: ściana nie jest pokazywana (K-D2) | nie robić | 0 |

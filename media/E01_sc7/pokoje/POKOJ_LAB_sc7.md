@@ -14,7 +14,7 @@ Rzut z góry: [`POKOJ_LAB_sc7.svg`](POKOJ_LAB_sc7.svg) (otwórz w przeglądarce)
 | **W1 (N)** | zielona tablica z drewnianą ramą i półką, kreda biała i żółta, schemat z prostokątów i strzałek (stan A/B); przed nią dwa drewniane krzesła ok. 1,5 m, siedziskami do tablicy (krzesła nie na ścianie) | drzwi, okien, biurka, szafek | K3: UJ8-01, 19; K4 (tył kamery, tablica za plecami); K1/K1b: UJ8-02, 03, 05/06, 12, 17, 18 (po prawej); K2: UJ8-04*, 07, 08, 13, 16 (po lewej) | KP2 w. 167-168, 171-172, 190; v9 kl. 48 (UJ8-01), 144 (UJ8-02), 2254 (UJ8-19) |
 | **W2 (E)** | dwa duże okna (noc, światła miasta), parapet; przed oknami drewniany stolik z lampką i kartkami | drzwi, tablicy, szarego biurka | K2: UJ8-07, 08, 10, 13 (tło); K4: UJ8-11, 14, 15 (po lewej); K3: UJ8-01, 19 (prawy brzeg) | KP2 w. 168-171; v9 kl. 898 (UJ8-07), 1500 (UJ8-13), 1716 (UJ8-15); wideo/UJ8-07_lokalny_v1.mp4 (bez mebla przy drzwiach) |
 | **W3 (S)** | jedne drzwi drewniane, gładkie, nieco na wschód od środka; klamka po prawej stronie skrzydła patrząc od środka (zawiasy po wschodniej stronie), otwierają się do wnętrza; zamknięte przez całą scenę, poza UJ8-18 | **żadnego biurka (ani szarego), tablicy, lampy, szafek**, okien | K4: UJ8-11, 14, 15 (na wprost); K1/K1b: UJ8-02, 03, 05/06, 12, 17 (po lewej); K2: UJ8-07, 08, 16 (róg z prawej) | KP2 w. 172-174, 191-194; ECHO-358 (P13), ECHO-359; v9 kl. 1248 (0:52, UJ8-11), wideo/UJ8-07_lokalny_v1.mp4 kl. 48 |
-| **W4 (W)** | ciągły blat laboratoryjny z szufladami (blat szary, szafki szare lub brązowe), na nim lampka biurkowa i luźne kartki: to jest „szare biurko z lampą”; koniec blatu widać w K4 z prawej | drzwi, okien, tablicy | K1/K1b: UJ8-02, 03, 05/06, 12, 17, 18 (tło); K3: UJ8-01, 19 (lewy brzeg); K4: UJ8-11, 14, 15 (prawy brzeg) | KP2 w. 169-170, 190-192, 396; v9 kl. 48, 144, 1248, 1716 |
+| **W4 (W)** | ciągły blat laboratoryjny z szufladami, ciągły na całej W4 (L-D1) (blat szary, szafki SZARE (L-D3)), na nim lampka biurkowa i luźne kartki: to jest „szare biurko z lampą”; koniec blatu widać w K4 z prawej | drzwi, okien, tablicy | K1/K1b: UJ8-02, 03, 05/06, 12, 17, 18 (tło); K3: UJ8-01, 19 (lewy brzeg); K4: UJ8-11, 14, 15 (prawy brzeg) | KP2 w. 169-170, 190-192, 396; v9 kl. 48, 144, 1248, 1716 |
 
 \* UJ8-04: karta K2; w v9 klip ma wstawki Very w widoku K1.
 
@@ -36,10 +36,10 @@ Rzut z góry: [`POKOJ_LAB_sc7.svg`](POKOJ_LAB_sc7.svg) (otwórz w przeglądarce)
 4. **UJ8-07 w v9 (kl. 898):** biurko przy drzwiach po prawej (wklejone w v8/v9). Usunąć (wrócić do `lokalny_v1`).
 5. **Treść W1 różni się między ujęciami:** UJ8-08 prostokąty ze znacznikiem, UJ8-13 wykres z osiami, UJ8-16 schemat liniowy (kl. 1003, 1500, 1860), a UJ8-01/19 duży schemat (kl. 48, 2254). Właściciel (ECHO-358): ma być kontynuacja wcześniejszej treści; do ujednolicenia w poście.
 
-## 5. Sprzeczności źródeł: DO DECYZJI
-- **L-D1 (do potwierdzenia):** „szare biurko z lampą” = ciągły blat W4 (karta nazywa go blatem zachodnim; właściciel „biurkiem”). Wniosek z klatki 0:52 (UJ8-11, kl. 1248: blat z lampą przy prawym brzegu, drzwi bez mebli) i KP2 w. 169-170, 192. Czy blat W4 to ten sam mebel? **DO DECYZJI** (jeśli nie: gdzie stoi osobne biurko).
-- **L-D2:** KP2 w. 177-182 (dopisek ECHO-349: biurko przy drzwiach, „zastępuje ‚ma zniknąć’”) jest sprzeczny z ECHO-358/359 (P13). Dopisek wymaga korekty karty. Plik karty nie jest tu ruszany (cudzy). **DO DECYZJI:** kto koryguje i czy odesłać do ECHO-342 (biurka przy drzwiach nie ma).
-- **L-D3:** kolor mebla W4: KP2 „korpus szary lub brązowy”, właściciel „szare”, v9 ujednolica na szary z odchyłkami (EVAL_MONTAZ_SC7_V9 wady 1-3). **DO DECYZJI:** czy szafki W4 mają być szare w całości.
+## 5. Rozstrzygnięcia (ECHO-365, ECHO-358/359; zapis operatora, niezatwierdzone)
+- **L-D1 ROZSTRZYGNIĘTE:** „szare biurko z lampą” = **ciągły blat W4** (jeden mebel; decyzja techniczna orkiestratora, ECHO-365). Osobnego biurka nie ma.
+- **L-D2 ROZSTRZYGNIĘTE:** dopisek ECHO-349 w `KARTY_UJEC_P2.md` (w. 177-182) skorygowany z zachowaniem śladu (tekst unieważniony zostawiony przekreślony; kopia przed zmianą: `docs/produkcja/wideo/_kopie_przed_ECHO358_KARTY/`). Biurka przy drzwiach (W3) nie ma; ECHO-342 w mocy.
+- **L-D3 ROZSTRZYGNIĘTE:** **szafki W4 szare** w całości (właściciel, ECHO-365); „szary lub brązowy” z karty nie obowiązuje. Odchyłki koloru w v9 (EVAL_MONTAZ_SC7_V9, wady 1-3) to wady do retuszu.
 
 ## 6. Klatki referencyjne ścian (następny krok, bez generowania)
 | Ściana | Klatka referencyjna | Stan | Koszt |

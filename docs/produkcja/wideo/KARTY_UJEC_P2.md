@@ -174,12 +174,14 @@ klamka po PRAWEJ stronie skrzydła (patrząc od środka sali), zawiasy po lewej,
 inscenizacji — referencja nie pokazuje kierunku). **Wolna podłoga:** pas ok. 1,5 m między tablicą a krzesłami; od krzeseł do
 blatu zachodniego ok. 1,5 m; od krzesła Very do drzwi — prosto na południe, między krzesłami a stolikiem przy oknie.
 
-**Stały mebel przy drzwiach (dopisane, ECHO-349, P1 = A; nic powyżej nie zmieniono):** szare biurko z szufladami i włączoną lampką
-biurkową (blat szary, korpus z szufladami szary lub brązowy, metalowy klosz) stoi przy ścianie z drzwiami, tuż obok drzwi, w tym samym
-miejscu przez całą scenę 7. W kadrze od strony okien (UJ8-07) jest po PRAWEJ od drzwi, na prawym brzegu; w kadrach K1/K1b i UJ8-05/06,
-UJ8-12, UJ8-15 do UJ8-18 widać je jako blat z lampką pod ścianą obok drzwi (Dąbrowski przy nim pracuje, UJ8-15 do UJ8-18). Nie znika,
-nie zmienia koloru ani miejsca i nie „wsuwa się” w kadr; w ciepłym świetle lampki (UJ8-08, UJ8-11) blat może wyglądać cieplej, ale nie
-ma być w innym miejscu. Kontrola między ujęciami: tabela biurka w `media/E01_sc7/RAPORT_MONTAZ_SC7_V8.md`. Zastępuje „ma zniknąć” z ECHO-342.
+**Stały mebel przy drzwiach — UNIEWAŻNIONE (ECHO-358/359 P13, korekta 2026-12-11; dopisek ECHO-349 był błędnym odczytem):** przy drzwiach (ściana W3)
+NIE MA biurka, ani szarego, ani żadnego innego, i nie ma tablicy; drzwi stoją w gładkiej ścianie. Szare biurko z włączoną lampką biurkową
+(ciągły blat z szufladami, szafki szare, ECHO-365) stoi na ścianie przyległej **W4** (zachodniej) i jest tam przez całą scenę 7; wzorzec: ujęcie
+ok. 0:52 filmu v9 (UJ8-11, kl. 1248). Za Verą (UJ8-12, ok. 0:56, ECHO-359 P14) w kadrze tylko tablica i ściana, bez drzwi i biurka. ECHO-342
+(biurka przy drzwiach nie ma) wraca w mocy. Układ ścian: `media/E01_sc7/pokoje/POKOJ_LAB_sc7.md`. Kopia przed korektą:
+`_kopie_przed_ECHO358_KARTY/KARTY_UJEC_P2.md`. Tekst unieważniony, zostawiony dla śladu:
+
+> ~~**Stały mebel przy drzwiach (dopisane, ECHO-349, P1 = A; nic powyżej nie zmieniono):** szare biurko z szufladami i włączoną lampką biurkową (blat szary, korpus z szufladami szary lub brązowy, metalowy klosz) stoi przy ścianie z drzwiami, tuż obok drzwi, w tym samym miejscu przez całą scenę 7. W kadrze od strony okien (UJ8-07) jest po PRAWEJ od drzwi, na prawym brzegu; w kadrach K1/K1b i UJ8-05/06, UJ8-12, UJ8-15 do UJ8-18 widać je jako blat z lampką pod ścianą obok drzwi (Dąbrowski przy nim pracuje, UJ8-15 do UJ8-18). Nie znika, nie zmienia koloru ani miejsca i nie „wsuwa się” w kadr; w ciepłym świetle lampki (UJ8-08, UJ8-11) blat może wyglądać cieplej, ale nie ma być w innym miejscu. Kontrola między ujęciami: tabela biurka w `media/E01_sc7/RAPORT_MONTAZ_SC7_V8.md`. Zastępuje „ma zniknąć” z ECHO-342.~~
 
 **Stanowiska kamery w laboratorium (stałe):**
 - **K1** — róg przy OKNACH, przy prawym końcu tablicy, patrzy na południowy zachód. Vera bliżej kamery i po LEWEJ, Marek
