@@ -83,3 +83,4 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 - Każdy pokój ma dokładny schemat (rzut z góry: meble, drzwi, okna) oraz klatki referencyjne każdej ściany, ściany numerowane (W1…Wn) z listą tego, co jest i czego nie ma. Generator dostaje schemat i numer ściany; Evaluator sprawdza zgodność.
 - Nowy pokój: cztery zdjęcia referencyjne ścian z oddali, z skrajami sąsiednich ścian (ECHO-361).
 - Przed wideo sceny pokazuję właścicielowi wszystkie klatki po kolei, referencje pomieszczenia i wszystkie postacie (ECHO-362).
+- Każda ściana nowego pomieszczenia: osobna klatka referencyjna bez postaci, ściana główna na pierwszym planie, kadr zahacza o lewą i prawą ścianę sąsiednią (ECHO-366).

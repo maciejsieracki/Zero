@@ -2292,3 +2292,7 @@ Decyzje techniczne (ECHO-245):
 
 ## ECHO-365 — pokoje sceny 7: okno kuchni i ściana za kamerą (2026-12-11)
 - P16 = A (okno kuchni na prawej ścianie W2, zgodnie z kartą; ujęcia z oknem za kuchenką do sprawdzenia/retuszu). P17 = A (ściana za kamerą kuchni nie jest pokazywana w żadnym ujęciu). Decyzje techniczne orkiestratora (informuję): L-D1 szare biurko z lampą = ciągły blat W4; L-D3 szafki W4 szare (właściciel); L-D2 dopisek ECHO-349 w KARTY_UJEC_P2.md do poprawienia (sprzeczny z ECHO-358/359).
+
+## ECHO-366 — reguła dla agentów: każda ściana sfotografowana przy pierwszym wystąpieniu pomieszczenia (2026-12-11)
+- **Słowa właściciela:** „Tak, teraz się wszystko zgadza i zapisz sobie zasady tego takiego sposobu podejścia dla innych kolejnych agentów, którzy będą tworzyć zdjęcia pomieszczeń, żeby dokładnie w ten sposób do tego podchodzili, że każda ściana musi być sfotografowana, jeżeli pierwszy raz występuje. Przy czym na głównym planie jest główna ściana i zawsze zahacza trochę o lewą ścianę i prawą ścianę z jej ujęcia.”
+- **Reguła (scala ECHO-360/361/362):** przy pierwszym wystąpieniu pomieszczenia każda ściana dostaje własną klatkę referencyjną (bez postaci); na pierwszym planie ściana główna, a kadr zawsze lekko zahacza o lewą i prawą sąsiednią ścianę. Numeracja W1…Wn, rzut z góry, listy „jest/NIE MA”. Generator dostaje rzut i numer ściany. Przed wideo pokazuję wszystko właścicielowi (ECHO-362). Wiąże każdego agenta tworzącego zdjęcia pomieszczeń; zapis do skilla i wytycznych agentów grafiki.
