@@ -1966,3 +1966,9 @@ Decyzje techniczne (ECHO-245):
 - **Stan (RAPORT_UJ8-14_START_ODBIOR.md, commit 1781df4):** obraz dobry; plik HD 1920×1080 w repo (SHA-256 515c31f2…5e89, zgodny z SHA256SUMS). Brak pliku natywnego 1672×941 i masek poprawek ściany, które istnieją tylko po stronie wykonawcy grafik.
 - **Decyzja (wariant B, 0 USD):** przyjmuję samo HD z zastrzeżeniem „brak pliku natywnego i masek” jako wyjątek od K-52; powód: właściciel wyznaczył priorytet domknięcia sceny 7 (abonament się kończy), a brak nie zmienia wyglądu pomieszczenia ani osób. Natywny plik i maski mogą być dołożone później (wariant A) bez wpływu na akceptację. Nowej generacji (wariant C) nie zlecam.
 - **Skutek:** scena 7 zamknięta w pełni: 35 klatek z przyjętym plikiem (13 zaakceptowanych, 22 z zastrzeżeniem).
+
+## ECHO-296 — Formalne domknięcie klatek z AUDYT_KOMPLETU_SC7-10 (2026-12-11, decyzja orkiestratora wg ECHO-290/291)
+- **Audyt (`media/grafika_seedream/AUDYT_KOMPLETU_SC7-10.md`, f8e6233):** 115 klatek sc. 7–10; przyjętych 89 (sc. 7: 35/35 po ECHO-295; sc. 8: 19/19; sc. 9: 12 z 14; sc. 10: 27 z 47). BRAK OCENY i BRAK PLIKU = 0 w klatkach z kart, poza klatkami zależnymi od BV1–BV4 i FA.
+- **UJ13-05 START i UJ11-08a START:** przyjęte z zastrzeżeniem (triaż `TRIAZ_OTWARTE_KLATKI_r1.md`: wady wyłącznie pomijalne wg ECHO-290/291).
+- **UJ13-10 KONIEC:** sprostowanie do ECHO-290 — „r2” oznacza 2. rundę generacji, plik w repo to `E01_SC09_UJ13-10_koniec_v1.png` (nazwa pliku v1, licznik 2/3); przyjęty z zastrzeżeniem (FC_SC9_r1: ZWROT zastąpiony decyzją właściciela z ECHO-290).
+- **Nadal zablokowane (zależność od akceptacji wyglądu przez właściciela):** UJ13-07, UJ13-09 (FA — zdjęcie w telefonie, ECHO-230); UJ11-26…44 START i UJ11-35 KONIEC, 20 klatek gabinetu (BV1–BV4, ECHO-228). Obrazy wzorcowe do wygenerowania/pokazania właścicielowi.
