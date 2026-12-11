@@ -1,0 +1,17 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ9-09_START_5.5_r1.png",
+ "sha256_zrodlo": "a23415e1ee1fd57c657f467c6bfaa2b16d23510962e3f387013f775db816f698",
+ "skrypt": "retusz_UJ9-09.py",
+ "wynik": "wyniki/przejecie/UJ9-09_START_5.5_r1_lokalny.png",
+ "sha256_wynik": "cba0e567fd733da74b29785aee7d93417d976d2867c2c946e3b20383a10aee5e",
+ "droga": "retusz lokalny 0 USD (PIL/numpy/cv2), bez sieci",
+ "metoda": "lewy pas kadru (szklana sciana z oscieznica) zastapiony gladka sciana z koloru i faktury sasiedztwa (stala barwa czystej sciany z pasa x 216-300 y 150-330, lekki gradient, ziarno), miekka maska brzegu; postacie, monitor i reszta bez zmian; usta Tomka nie ruszane",
+ "pikseli_zmienionych": 162456,
+ "bbox_zmian": [
+  0,
+  0,
+  218,
+  796
+ ],
+ "koszt_usd": 0
+}
