@@ -1,0 +1,205 @@
+"""Testy bramki klatek sc. 7 (ECHO-318 pkt 4). Bez sieci i bez platnych wywolan.
+Uruchomienie: python3 -I media/E01_wspolne/test_bramka_klatek.py"""
+import importlib.util, json, os, shutil, sys, tempfile, unittest
+from unittest import mock
+
+H = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, H)
+import bramka_klatek as BR  # noqa: E402
+
+KARTA = 'docs/produkcja/wideo/KARTY_UJEC_P2.md'
+SPEC = os.path.join(H, '..', 'E01_sc7', 'spec_sc7_flash480.json')
+SPEC_PY = os.path.join(H, '..', 'E01_sc7', 'zbuduj_spec_sc7.py')
+
+
+def klip(uid, koniec=False):
+    return {'id': uid, 'tryb_klatek': 'pierwsza + ostatnia' if koniec else 'pierwsza', 'duration_s': 4}
+
+
+def zaladuj_spec_py():
+    s = importlib.util.spec_from_file_location('zbuduj_spec_sc7_test', SPEC_PY)
+    m = importlib.util.module_from_spec(s)
+    s.loader.exec_module(m)   # main() pod __main__: import nic nie buduje ani nie zapisuje
+    return m
+
+
+class Pokrycie(unittest.TestCase):
+    def test_wszystkie_klatki_sc7_znane(self):
+        """Kazda klatka wymagana przez 29 klipow sc. 7 ma wpis w ODBIORY (35 klatek)."""
+        spec = json.load(open(SPEC, encoding='utf-8'))
+        wym = set()
+        for c in spec['clips']:
+            wym.add((c['id'], 'start'))
+            if c['tryb_klatek'] == 'pierwsza + ostatnia':
+                wym.add((c['id'], 'koniec'))
+        self.assertEqual(len(wym), 35)
+        self.assertEqual(sorted(wym - set(BR.ODBIORY)), [])
+
+    def test_kazda_klatka_przechodzi_kontrole_odbioru_i_sha(self):
+        for (uid, rola) in sorted(BR.ODBIORY):
+            if not uid.startswith('UJ8-'):
+                continue
+            ok, w = BR.odbior(uid, rola)
+            self.assertTrue(ok, w)
+            self.assertEqual(BR.sha256(w['plik']), w['sha256'])
+
+    def test_dry_run_bramki_tylko_uj8_09_zablokowany_z_powodu_q25(self):
+        spec = json.load(open(SPEC, encoding='utf-8'))
+        odm = {c['id']: BR.bramka(c, KARTA, 'UJ8') for c in spec['clips']}
+        self.assertTrue(any('twarda' in p for p in odm['UJ8-09']))
+        for uid, pw in odm.items():
+            if uid not in ('UJ8-09', 'UJ8-25', 'UJ8-26', 'UJ8-27'):   # 25-27: blokada karty, osobna decyzja
+                self.assertEqual(pw, [], uid)
+
+    def test_uj8_09_blokada_twarda_niezalezna_od_karty(self):
+        with mock.patch.object(BR, 'blokady_karty', return_value={}):
+            pw = BR.bramka(klip('UJ8-09'), KARTA, 'UJ8')
+        self.assertTrue(any('blokada twarda' in p and 'Q25' in p for p in pw), pw)
+
+    def test_klatka_spoza_listy_zablokowana(self):
+        ok, w = BR.odbior('UJ8-99', 'start')
+        self.assertFalse(ok)
+        self.assertIn('bez odbioru', w)
+        pw = BR.bramka(klip('UJ8-99'), KARTA, 'UJ8')
+        self.assertTrue(pw)
+
+    def test_brak_klatki_koniec_blokuje_tryb_klatek(self):
+        pw = BR.bramka(klip('UJ8-01', koniec=True), KARTA, 'UJ8')   # 01 nie ma odbioru KONIEC
+        self.assertTrue(any('koniec' in p for p in pw), pw)
+
+
+class ZlaSuma(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.tmp)
+        self.w = dict(BR.ODBIORY[('UJ8-02', 'start')])
+        self.kopia = os.path.join(self.tmp, os.path.basename(self.w['plik']))
+        shutil.copy(os.path.join(BR.REPO, self.w['plik']), self.kopia)
+        self.w['plik'] = self.kopia   # sciezka bezwzgledna: os.path.join(REPO, abs) = abs
+
+    def wpis(self, **kw):
+        return mock.patch.dict(BR.ODBIORY, {('UJ8-02', 'start'): {**self.w, **kw}})
+
+    def test_kopia_zgodna_przechodzi(self):
+        with self.wpis():
+            ok, w = BR.odbior('UJ8-02', 'start')
+        self.assertTrue(ok, w)
+
+    def test_zmieniony_plik_blokuje(self):
+        with open(self.kopia, 'ab') as f:
+            f.write(b'x')
+        with self.wpis():
+            ok, w = BR.odbior('UJ8-02', 'start')
+            pw = BR.bramka(klip('UJ8-02'), KARTA, 'UJ8')
+        self.assertFalse(ok)
+        self.assertIn('SHA pliku', w)
+        self.assertTrue(pw)
+
+    def test_zla_suma_w_odbiorze_blokuje(self):
+        zla = '0' * 64
+        with self.wpis(sha=zla, sha256=zla):
+            ok, w = BR.odbior('UJ8-02', 'start')
+        self.assertFalse(ok)
+        self.assertIn('nie wystepuje w zrodle', w)
+
+    def test_suma_w_zrodle_ok_ale_inna_niz_przypieta_blokuje(self):
+        with self.wpis(sha256='f' * 64):
+            ok, w = BR.odbior('UJ8-02', 'start')
+        self.assertFalse(ok)
+        self.assertIn('pelny SHA odbioru', w)
+
+    def test_skrocony_sha_za_krotki_lub_zly_blokuje(self):
+        with self.wpis(sha='abcdef01…'):
+            ok, w = BR.odbior('UJ8-02', 'start')
+        self.assertFalse(ok)
+
+    def test_werdykt_fail_w_zamknieciu_blokuje(self):
+        zam = os.path.join(self.tmp, 'ZAM.md')
+        open(zam, 'w', encoding='utf-8').write('klatka|plik|werdykt\n---|---|---\n02S|%s|FAIL\n' % os.path.basename(self.kopia))
+        with self.wpis(), mock.patch.object(BR, 'SC7_ZAMKNIECIE', zam):
+            ok, w = BR.odbior('UJ8-02', 'start')
+        self.assertFalse(ok)
+        self.assertIn('werdykt', w)
+
+    def test_inny_plik_niz_w_zamknieciu_blokuje(self):
+        zam = os.path.join(self.tmp, 'ZAM.md')
+        open(zam, 'w', encoding='utf-8').write('klatka|plik|werdykt\n---|---|---\n02S|inny.png|A\n')
+        with self.wpis(), mock.patch.object(BR, 'SC7_ZAMKNIECIE', zam):
+            ok, w = BR.odbior('UJ8-02', 'start')
+        self.assertFalse(ok)
+
+    def test_brak_wiersza_w_zamknieciu_blokuje(self):
+        zam = os.path.join(self.tmp, 'ZAM.md')
+        open(zam, 'w', encoding='utf-8').write('klatka|plik|werdykt\n---|---|---\n')
+        with self.wpis(), mock.patch.object(BR, 'SC7_ZAMKNIECIE', zam):
+            ok, w = BR.odbior('UJ8-02', 'start')
+        self.assertFalse(ok)
+
+    def test_rola_start_w_pliku_koniec_blokuje(self):
+        inny = os.path.join(self.tmp, 'UJ8-02_KONIEC_x.png')
+        shutil.copy(self.kopia, inny)
+        with self.wpis(plik=inny):
+            ok, w = BR.odbior('UJ8-02', 'start')
+        self.assertFalse(ok)
+        self.assertIn('rola', w)
+
+
+class GenerujZabezpieczenia(unittest.TestCase):
+    """--generuj w zbuduj_spec_sc7.py: bramka przed siecia, limit kosztu, brak startu bez ID. Zadne zadanie nie wychodzi."""
+    @classmethod
+    def setUpClass(cls):
+        cls.m = zaladuj_spec_py()
+
+    def zadanie_zabronione(self):
+        return mock.patch('urllib.request.urlopen', side_effect=AssertionError('wywolanie sieci!'))
+
+    def spec(self):
+        return json.load(open(SPEC, encoding='utf-8'))
+
+    def test_generuj_bez_id_nie_wysyla_zadnego_zadania(self):
+        with self.zadanie_zabronione() as u:
+            self.m.generuj(self.spec(), [], 1.0, False)
+        u.assert_not_called()
+
+    def test_generuj_bez_limit_usd_konczy_sie_bez_sieci(self):
+        with mock.patch.object(sys, 'argv', ['x', '--generuj', 'UJ8-02']), \
+             mock.patch.object(self.m, 'kontrole', side_effect=RuntimeError('stop przed budowa')) as k, \
+             self.zadanie_zabronione() as u:
+            with self.assertRaises(RuntimeError):
+                self.m.main()
+        u.assert_not_called()
+
+    def test_generuj_zablokowany_uj8_09_kod2_przed_siecia(self):
+        with self.zadanie_zabronione() as u, self.assertRaises(SystemExit) as e:
+            self.m.generuj(self.spec(), ['UJ8-09'], 99.0, False)
+        self.assertEqual(e.exception.code, 2)
+        u.assert_not_called()
+
+    def test_generuj_zablokowany_takze_z_audio_echo218(self):
+        with self.zadanie_zabronione() as u, self.assertRaises(SystemExit) as e:
+            self.m.generuj(self.spec(), ['UJ8-09'], 99.0, True)
+        self.assertEqual(e.exception.code, 2)
+        u.assert_not_called()
+
+    def test_generuj_zla_suma_sha_kod2_przed_siecia(self):
+        w = dict(BR.ODBIORY[('UJ8-02', 'start')])
+        with mock.patch.dict(BR.ODBIORY, {('UJ8-02', 'start'): {**w, 'sha256': 'e' * 64}}), \
+             self.zadanie_zabronione() as u, self.assertRaises(SystemExit) as e:
+            self.m.generuj(self.spec(), ['UJ8-02'], 99.0, False)
+        self.assertEqual(e.exception.code, 2)
+        u.assert_not_called()
+
+    def test_generuj_limit_kosztu_odmowa_przed_siecia(self):
+        with self.zadanie_zabronione() as u, self.assertRaises(SystemExit) as e:
+            self.m.generuj(self.spec(), ['UJ8-02'], 0.01, False)   # 4 s * 0,0675 = 0,27 USD > 0,01
+        self.assertIn('odmowa', str(e.exception.code))
+        u.assert_not_called()
+
+    def test_nieznane_id_odmowa(self):
+        with self.zadanie_zabronione() as u, self.assertRaises(SystemExit):
+            self.m.generuj(self.spec(), ['UJ8-77'], 99.0, False)
+        u.assert_not_called()
+
+
+if __name__ == '__main__':
+    unittest.main(verbosity=1)
