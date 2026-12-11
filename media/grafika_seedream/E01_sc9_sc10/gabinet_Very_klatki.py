@@ -3,7 +3,7 @@
 eksperymentalnie na Seedream 5 Flash, ok. 0,018 USD/klatka; klatka, ktora nie wyjdzie, idzie na 5.5 i liczy sie do rund, ECHO-280: maks. 3).
 Referencje: cztery zaakceptowane bazy BV1 v5, BV2 v5, BV3 v7, BV4 v5 (FC_BV1_BV4_V5.md) + wycinki tych baz (lokalnie, 0 USD, tylko w pamieci)
 + wyglad postaci z paczek referencji (VERA_P3_49_*, AGA_P3_19_*), ECHO-259/260 (ponowne uzycie). Bez tekstu w obrazie; Vera mowi po polsku (ECHO-319).
-Bramki: SHA czterech baz = FC, 3 rundy 5.5 na klatke, limit kosztu, KONIEC tylko po przyjetym STARCIE, brak nadpisywania, prompt <= 650 slow.
+Bramki: SHA czterech baz = FC, 3 rundy 5.5 na klatke, limit kosztu, KONIEC tylko po przyjetym STARCIE tej pary (meta: id, SHA, status inny niz KANDYDAT), brak nadpisywania, prompt <= 650 slow.
 Bramka kompletnosci ECHO-263 (4 frazy opisu slownego lab pakietu A) jest GLOBALNA i dotyczy laboratorium sc. 7-8; tutaj nie jest zmieniana ani omijana.
 Uzycie (z korzenia repo):
   python3 -I media/grafika_seedream/E01_sc9_sc10/gabinet_Very_klatki.py                         DRY-RUN (domyslnie; 0 USD, zero polaczen sieciowych)
@@ -45,7 +45,7 @@ STYLE = ('STYLE: modern Japanese anime and manga style, clean line art, soft cel
          'feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as image 1. '
          'FORMAT: one single still image, landscape 16:9 widescreen, full frame, no black bars, no borders, no panel frames. '
          'TIME AND LIGHT: Warsaw, about 15 years ago, a few weeks later, daytime: cold, empty, even light from the ceiling fixture and the bright corridor, '
-         'colour grade slightly faded; there is no window in this room and no sunbeams. ')
+         'colour grade slightly faded. ')
 VERA_T = ('Vera, a middle-aged woman (same face as the Vera face images): tall, angular face, high cheekbones, pale blue-grey eyes, firm thin mouth, fair skin, '
           'bare natural face; light-blond hair with grey strands pinned up in a neat low bun; black tailored blazer over a cream blouse with a round neckline, '
           'black trousers, black flat shoes. ')
@@ -98,7 +98,7 @@ F = [
     ('UJ11-35', 'KONIEC', 'BV4', None, ['Aga', 'Vera'], ROOM_TRAKCIE + '; ' + DRZWI,
      'wide shot of the whole office, static camera exactly as in image 1',
      'Frame-left: Vera standing next to the open box A at the left end of the desk, looking at Aga. Frame-right: Aga SITTING on the wooden chair at the right end of the desk, turned toward frame-left, hands on her knees, looking at her mother; the chair pulled slightly back from the desk; both lips closed.'),
-    ('UJ11-36', 'START', 'BV3', (1100, 300, 2300, 975), ['Aga'], 'the open door and the bright corridor behind, the desk end softly out of focus',
+    ('UJ11-36', 'START', 'BV4', (1300, 640, 2300, 1202), ['Aga'], 'the open door and the bright corridor behind, the desk end softly out of focus',
      'close-up from the chest up, static camera slightly below eye level',
      'Aga alone, SEATED on the wooden slat-back chair, 3/4 view, hands on her knees, looking toward frame-left and slightly up (at her mother standing off-frame); her lips are closed.'),
     ('UJ11-37', 'START', 'BV2', (300, 300, 1400, 919), ['Vera'], ROOM_TRAKCIE,
@@ -271,6 +271,30 @@ def licz_wpisy(rj, fid, prefiks):
     return sum(1 for w in rj['wpisy'] if w.get('temat') == TEMAT and str(w.get('id', '')).startswith(f'{fid}_{prefiks}') and w.get('status') == 'ok')
 
 
+def przyjety_start(sciezka, klucz_startu):
+    """Bramka KONIEC (U2): START tej samej pary ma plik, meta z tym samym id i SHA oraz status przyjecia (nie KANDYDAT). Lista bledow."""
+    if not sciezka:
+        return ['brak --przyjeta']
+    pelna = os.path.join(REPO, sciezka)
+    if not os.path.isfile(pelna):
+        return [f'brak pliku {sciezka}']
+    mp = os.path.join(REPO, os.path.splitext(sciezka)[0] + '.meta.json')
+    try:
+        with open(mp, encoding='utf-8') as fh:
+            m = json.load(fh)
+    except (OSError, ValueError):
+        return ['brak lub uszkodzony plik meta przy starcie']
+    bl = []
+    if m.get('id') != klucz_startu:
+        bl.append(f'meta nalezy do {m.get("id")}, a nie do {klucz_startu}')
+    if m.get('sha256') != sha(sciezka):
+        bl.append('SHA pliku rozni sie od meta')
+    st = str(m.get('status', ''))
+    if not st.strip() or st.upper().startswith('KANDYDAT'):
+        bl.append('status startu to KANDYDAT lub pusty (brak zapisu przyjecia przez Evaluatora i FC)')
+    return bl
+
+
 def rejestr():
     with open(os.path.join(REPO, REJESTR), encoding='utf-8') as f:
         return json.load(f)
@@ -336,9 +360,11 @@ def main(a):
     f = sel[0]
     fid = klucz(f)
     pst = prz.get(f[0] + '_START') if f[1] == 'KONIEC' else None
-    if f[1] == 'KONIEC' and (not pst or not os.path.exists(os.path.join(REPO, pst))):
-        print('ODMOWA: KONIEC wymaga --przyjeta UJ11-35_START=PLIK (START przyjety przez Evaluatora i FC, ECHO-314). Nic nie wyslano.')
-        return 2
+    if f[1] == 'KONIEC':
+        bs = przyjety_start(pst, f[0] + '_START')
+        if bs:
+            print('ODMOWA: KONIEC wymaga --przyjeta UJ11-35_START=PLIK przyjetego STARTU tej pary (ECHO-314): ' + '; '.join(bs) + '. Nic nie wyslano.')
+            return 2
     rj = rejestr()
     if model is M55:
         ile = licz_wpisy(rj, fid, '5.5_r')

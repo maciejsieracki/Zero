@@ -87,6 +87,52 @@ class T(unittest.TestCase):
             self.assertIn('Nic nie wyslano', out)
         self.assertEqual(open(self.rej, 'rb').read(), self.rej0)
 
+    def test_uj11_36_na_bv4(self):
+        f = [x for x in self.m.F if self.m.klucz(x) == 'UJ11-36_START'][0]
+        self.assertEqual(f[2], 'BV4')
+        self.assertIn('BV4', [r[2][0] for r in self.m.refy(f) if r[2]])
+
+    def test_style_bez_dodatniego_okna(self):
+        self.assertNotIn('no window', self.m.STYLE)
+        self.assertIn('window', self.m.NEG)
+
+    def test_bramka_koniec_status_startu(self):
+        import json, tempfile
+        d = tempfile.mkdtemp(dir=os.path.join(REPO, 'media'))
+        try:
+            rel = os.path.relpath(os.path.join(d, 'st.png'), REPO)
+            with open(os.path.join(REPO, rel), 'wb') as fh:
+                fh.write(b'\x89PNGtest')
+            sh = self.m.sha(rel)
+            mp = os.path.join(REPO, rel[:-4] + '.meta.json')
+
+            def meta(**k):
+                m = {'id': 'UJ11-35_START', 'sha256': sh, 'status': 'KANDYDAT: czeka'}
+                m.update(k)
+                json.dump(m, open(mp, 'w'))
+            self.assertTrue(self.m.przyjety_start(None, 'UJ11-35_START'))
+            self.assertTrue(self.m.przyjety_start(rel + 'x', 'UJ11-35_START'))
+            self.assertTrue(self.m.przyjety_start(rel, 'UJ11-35_START'))          # brak meta
+            meta()
+            self.assertTrue(self.m.przyjety_start(rel, 'UJ11-35_START'))          # KANDYDAT
+            meta(status='')
+            self.assertTrue(self.m.przyjety_start(rel, 'UJ11-35_START'))          # pusty
+            meta(status='PRZYJETA: EVAL+FC', id='UJ11-26_START')
+            self.assertTrue(self.m.przyjety_start(rel, 'UJ11-35_START'))          # inna para
+            meta(status='PRZYJETA: EVAL+FC', sha256='0' * 64)
+            self.assertTrue(self.m.przyjety_start(rel, 'UJ11-35_START'))          # SHA
+            meta(status='PRZYJETA: EVAL+FC')
+            self.assertEqual(self.m.przyjety_start(rel, 'UJ11-35_START'), [])
+            meta()                                                                 # przez main: KANDYDAT = odmowa, bez sieci
+            rc, out = uruchom(self.m, '--generuj', '--tylko', 'UJ11-35_KONIEC', '--przyjeta', 'UJ11-35_START=' + rel, '--limit-usd', '0.1')
+            self.assertEqual(rc, 2)
+            self.assertIn('KANDYDAT', out)
+            self.assertIn('Nic nie wyslano', out)
+        finally:
+            import shutil
+            shutil.rmtree(d, ignore_errors=True)
+        self.assertEqual(open(self.rej, 'rb').read(), self.rej0)
+
     def test_koszt(self):
         k = self.m.kosztorys()
         self.assertAlmostEqual(k['flash_1x'], 0.36, places=3)

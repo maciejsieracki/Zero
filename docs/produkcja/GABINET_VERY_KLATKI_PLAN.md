@@ -3,16 +3,17 @@
 Status: po operatorze, niezatwierdzone (ECHO-314: Evaluator, potem FC).
 
 ## Zakres
-UJ11-26…44 START (19) oraz UJ11-35 KONIEC. Żadna nie ma jeszcze pliku. Skrypt `media/grafika_seedream/E01_sc9_sc10/gabinet_Very_klatki.py`, test bez sieci `test_gabinet_Very_klatki.py` (7 testów OK).
+UJ11-26…44 START (19) oraz UJ11-35 KONIEC. Żadna nie ma jeszcze pliku. Skrypt `media/grafika_seedream/E01_sc9_sc10/gabinet_Very_klatki.py`, test bez sieci `test_gabinet_Very_klatki.py` (10 testów OK).
 
 ## Metoda (ECHO-300, 259, 260)
 - Pierwsza próba na Flash (pilot, nie liczy się do rund); poprawka na 5.5, maks. 3 rundy (ECHO-280).
-- Referencje: baza BV1, BV2, BV3 albo BV4 (wg macierzy), jej wycinek robiony w pamięci, twarze Very i Agi z paczek P3. Do 6 obrazów.
-- Prompty 380–574 słów (limit 650). Bez tekstu w obrazie, usta zamknięte, liczby osób i rekwizytów wprost. Vera mówi po polsku (ECHO-319), więc w klatkach nie ma napisów.
+- Referencje: baza BV1, BV2, BV3 albo BV4 (wg tabeli karty; UJ11-36 na BV4, wycinek wokół krzesła), jej wycinek robiony w pamięci, twarze Very i Agi z paczek P3. Do 6 obrazów.
+- Prompty 370–564 słów (limit 650). Bez tekstu w obrazie, usta zamknięte, liczby osób i rekwizytów wprost. Vera mówi po polsku (ECHO-319), więc w klatkach nie ma napisów.
 - Bramka kompletności ECHO-263 (laboratorium) pozostaje globalna, bez zmian.
 
 ## Tryb bezpieczny
-Domyślnie dry-run. Generowanie: `--generuj --tylko ID --limit-usd N` (jedna klatka, N do 0,50). Klucz stały `Bearer proxy-injected`. KONIEC tylko z `--przyjeta` (przyjęty START).
+Domyślnie dry-run. Generowanie: `--generuj --tylko ID --limit-usd N` (jedna klatka, N do 0,50). Klucz stały `Bearer proxy-injected`. KONIEC tylko z `--przyjeta UJ11-35_START=PLIK`: skrypt sprawdza plik, meta tej samej pary (id, SHA) i status inny niż KANDYDAT. Przyjęcie zapisuje operator po EVAL i FC, zmieniając status w meta startu (np. „PRZYJETA: EVAL, FC”).
+Wpis „blad” w rejestrze (nieudane wywołanie) blokuje ponowienie tego samego identyfikatora bez decyzji operatora i nie liczy się do rund 5.5.
 
 ## Kosztorys
 | Wariant | USD |
