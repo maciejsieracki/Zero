@@ -2,7 +2,7 @@
 
 **Werdykt: PWN**
 
-Własne pomiary (ffprobe, ebur128, astats, korelacja stem v7 / mix, klatki ust 8/s), raport czytany po.
+Własne pomiary: ebur128, astats, korelacja stem/mix, klatki ust; raport czytany po.
 
 ## Zgodne
 1. Plik 10,4 MB, 77,042 s, 1849 kl., 854x480; v1-v6 nietknięte; UJ9-04 bez zmian (mapa v6/v7 różni się tylko wstawką UJ9-10).
