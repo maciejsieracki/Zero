@@ -1,0 +1,27 @@
+{
+  "klatka": "UJ13-02_start_v2",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_sc9_G1.py",
+  "opis": "wyczyszczone rozmyte kropki przyciskow okna u gory ekranu (2 pasy), wypelnienie interpolacja poziomia z sasiednich kolumn + ziarno",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_start_v2.png",
+  "wejscie_sha256": "628f1bccab2cbb8841a4c4ce0ab79ad123ad97a8a861e37c71a40af29c453773",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_start_v2_lokalny.png",
+  "wyjscie_sha256": "f986d989fe5072e6566468ebe51568bae2f0f86b48503b36921fddef7a28b4d4",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_start_v2_lokalny_maska.png",
+  "maska_sha256": "fb27b6b46eb1ea8544b667ab5bf812dc42494ebb077ec17d7b250549d5185e45",
+  "bbox_x0y0x1y1": [
+    488,
+    322,
+    2125,
+    354
+  ],
+  "piksele_maski": 11264,
+  "piksele_zmienione": 11106,
+  "zmienione_poza_maska": 0,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}

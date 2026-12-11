@@ -1,0 +1,27 @@
+{
+  "klatka": "UJ13-11_start_v2",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_sc9_G1.py",
+  "opis": "odbicie ekranu (jednolity niebieski prostokat) zmiekczone: rozmycie, gradient zaniku, mniejsze nasycenie",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-11_start_v2.png",
+  "wejscie_sha256": "c14160fe8dcdb2b821efa3cf342d8f18bcc753b8020cdc68cd01ff3af8206ee1",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-11_start_v2_lokalny.png",
+  "wyjscie_sha256": "5722196c46b8957ccde4b475972c9b0f26bade1a2ca5502558912f56dd383b71",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-11_start_v2_lokalny_maska.png",
+  "maska_sha256": "6946d42905a8f152a788837ce4f5a343da20ca0d515c403a6e76d7d4b52e57e8",
+  "bbox_x0y0x1y1": [
+    1346,
+    845,
+    1809,
+    1210
+  ],
+  "piksele_maski": 146075,
+  "piksele_zmienione": 117221,
+  "zmienione_poza_maska": 0,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}

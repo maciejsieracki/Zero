@@ -1,0 +1,27 @@
+{
+  "klatka": "UJ13-04_start_v1",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_sc9_G1.py",
+  "opis": "prawy gorny ostry stos kartek (mozliwa kolizja z plikiem B, UJ13-05) rozmyty i obnizony kontrast; reszta kadru bez zmian",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04_start_v1.png",
+  "wejscie_sha256": "1f5337ae09eda163abad4717438728a4da2dbebf94578bdc24ed71220b56d105",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04_start_v1_lokalny.png",
+  "wyjscie_sha256": "8b32097c59276169a81bb27be5a726f5d8b77e6898df5742599acbddd49a6611",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04_start_v1_lokalny_maska.png",
+  "maska_sha256": "44191a03fbfdd4288155d2678bdbabf0150165a0b8b02c12ba6e06e9c077d191",
+  "bbox_x0y0x1y1": [
+    1813,
+    0,
+    2560,
+    650
+  ],
+  "piksele_maski": 376909,
+  "piksele_zmienione": 366166,
+  "zmienione_poza_maska": 0,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
