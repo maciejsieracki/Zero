@@ -1,0 +1,41 @@
+{
+  "zadanie": "UJ11-29: usuniecie szaro-bezowej walizki z blatu (retusz lokalny, 0 USD, bez generacji); wypelnienie sciana i krawedzia blatu",
+  "status": "KANDYDAT: czeka na niezalezna ocene Evaluatora, potem FC; nie przyjety",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy, PIL",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_UJ11-29_v1.py",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-29_start_flash_v1.png",
+  "wejscie_sha256": "00debb3fb0acd00a69bb63438e6ff2764be72676d0bb2eef6021ead28c076521",
+  "baza_odniesienia": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v7.png",
+  "baza_odniesienia_sha256": "24643678d559622dfb1dc3e3bf1d82ca51477266dcc7081ca33639f7e7badd3d",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-29_start_flash_v1_lokalny_v1.png",
+  "wyjscie_sha256": "a7e0614cc6c86764f39b19b31574ff7790073d669d77381a1a3406b60ff1f2e0",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-29_start_flash_v1_lokalny_v1_maska.png",
+  "maska_sha256": "72ba38545bd41858f86fe34e0cbd993358bac7249aac461e639a9548367b6ef3",
+  "maska_kodowanie": "255 = wnetrze maski (alfa > 0,004; brzeg miekki 2,5 px tylko wewnatrz); 0 = bez zmian",
+  "bbox_maski_x0y0x1y1": [
+    950,
+    650,
+    1252,
+    898
+  ],
+  "piksele_maski": 44991,
+  "piksele_poza_maska_0": 3641409,
+  "piksele_zmienione_razem": 42203,
+  "zmienione_poza_maska": 0,
+  "dE76_wypelnienie_vs_sasiedztwo": {
+    "sciana_prawa_wypelnienie_vs_czysta_x1250-1300_y740-790": 0.63,
+    "sciana_lewa_wypelnienie_vs_czysta_y600-650": 1.74,
+    "blat_wypelnienie_vs_czysty_x1250-1300_y830-870": 0.44
+  },
+  "dE76_vs_BV3": {
+    "sciana_prawa_klatka_wynik_vs_BV3 (x1120-1170,y740-790 vs x1400-1500,y200-300)": 3.28
+  },
+  "rundy_retuszu": 2,
+  "metoda": "sciana: pionowy pas czystej sciany y570-658 lustrzanie; blat: srednia pasa czystego blatu x1236-1272 wzdluz skosu 0,0627 + ziarno lustrzanego kafla; krawedz sciana/blat prosta; pudlo A wylaczone twardym wielokatem; Aga nietknieta",
+  "obraz_px": [
+    2560,
+    1440
+  ]
+}
