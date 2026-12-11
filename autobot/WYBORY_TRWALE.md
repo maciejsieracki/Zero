@@ -70,3 +70,7 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 
 ## Retusz → ocena → dopiero potem pytanie (ECHO-316, 2026-12-11)
 - Nie pytam właściciela o wadę, którą da się naprawić lokalnie. Retuszuję, oddaję do niezależnej oceny; pytam (A/B/C: kolejna generacja lub akceptacja) tylko po negatywnym werdykcie albo po wyczerpaniu retuszu.
+
+## Format pytań do właściciela (ECHO-347, 2026-12-11)
+- Każde pytanie: „P<n> · Scena <numer filmowy> · <m:ss> (wersja filmu) — treść”; numer sceny filmowy (nie numer ujęcia/karty), czas w wersji, którą właściciel ma; przy całej scenie „cała scena”, przy kilku momentach wszystkie czasy.
+- Wiele pytań naraz = jedna numerowana lista; opcje A/B/C pod numerem pytania, z dwoma argumentami za i dwoma przeciw oraz rekomendacją; odpowiedź zapisywana „P<n> = <litera>”. Odpowiedź bez numeru przy kilku otwartych pytaniach — dopytuję, nie zgaduję.
