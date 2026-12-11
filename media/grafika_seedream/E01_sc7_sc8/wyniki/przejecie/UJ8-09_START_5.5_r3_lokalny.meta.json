@@ -1,0 +1,22 @@
+{
+ "wejscie": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-09_START_5.5_r3.png",
+ "sha256_wejscia": "bc09323ac567bfa94527fb0c6fe1ec34ffd8824807c66f1014a5ddffcfe6fd42",
+ "skrypt": "media/grafika_seedream/E01_sc7_sc8/retusz_UJ8-09_r3.py",
+ "sha256_skryptu": "f3d5e50684d18edf38bb6aa16468927effff71219f125ed88576630bfcf78be3",
+ "wynik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-09_START_5.5_r3_lokalny.png",
+ "sha256_wynik": "4d8a3ab20537ba2b1a89ca86161816fbd39c076d9ec532fcdbb6252d2a2bd9e3",
+ "maska_zmian": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-09_START_5.5_r3_lokalny_maska.png",
+ "sha256_maski": "866a88ae160cea5e841056648e97344220c9f248c6eda45e6198822611b4f35a",
+ "wada": "rozmyty plaski bialy przedmiot na koncu polki czytelny jak druga biala kreda",
+ "pikseli_zmienionych": 5031,
+ "bbox_zmian": [
+  2030,
+  1083,
+  2148,
+  1145
+ ],
+ "zmian_poza_stopa_miekkiej_maski": 0,
+ "pikseli_wielokat_dylatowany": 2555,
+ "droga": "edycja lokalna 0 USD (PIL/numpy/cv2), bez sieci",
+ "koszt_usd": 0
+}

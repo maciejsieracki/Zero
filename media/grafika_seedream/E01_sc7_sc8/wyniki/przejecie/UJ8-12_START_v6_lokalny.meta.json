@@ -1,0 +1,23 @@
+{
+ "wejscie_v5": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v5_lokalny.png",
+ "sha256_wejscia_v5": "5dd06d99c7057d14879dc743c40b6204b7c4f7a3a8354a334cc39c075f106617",
+ "skrypt": "media/grafika_seedream/E01_sc7_sc8/retusz_UJ8-12_v6.py",
+ "sha256_skryptu": "3d88687d333a815ce99abd59919b302b2a7e3221be1d3348f650991f62050d7a",
+ "wynik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v6_lokalny.png",
+ "sha256_wynik": "d7a588327c4a123bed294feb5e4eb7d379ba6e98dff6a0578f3b20489db03df5",
+ "maska_zmian_vs_v5": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v6_lokalny_maska.png",
+ "sha256_maski": "948bee8b6d9e8fa17b07d65b029e132b7c06008410ef5fcc33ed7d61b67c9446",
+ "wada": "pozostalosc kabla lampy na blacie (pomaranczowy postrzepiony ksztalt)",
+ "pikseli_maski": 676,
+ "pikseli_zmienionych_vs_v5": 672,
+ "bbox_zmian": [
+  1132,
+  572,
+  1193,
+  601
+ ],
+ "zmian_poza_maska": 0,
+ "zmian_w_Verze_x_lt_762": 0,
+ "droga": "edycja lokalna 0 USD (PIL/numpy/cv2), bez sieci",
+ "koszt_usd": 0
+}
