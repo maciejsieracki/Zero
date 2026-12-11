@@ -13,7 +13,8 @@ Skill zwięzły; szczegóły i numery BG/ECHO są w plikach (odsyłacze na dole)
 3. DOPIERO POTEM raport operatora. Ocena nie może być kotwiczona cudzą opinią.
 4. W EVAL zapisz linię "Kolejność: karta, obraz, hash, raport".
 5. Oceniasz niezależnie. Własnego wyniku nie oceniasz (BG-525). FC sprawdza EVAL.
-6. Piszesz tylko pliki `EVAL_*`. Raportów operatora i obrazów nie ruszasz; nowe wersje jako `_vN` lub `_lokalny` (BG-521).
+6. Pełna ścieżka (ECHO-314): Operator, niezależny Evaluator, FC (inny agent), dopiero włączenie. FC jest obowiązkowy także dla EVAL i dla tego skilla; wytwór bez niej ma status „po operatorze, niezatwierdzone”.
+7. Piszesz tylko pliki `EVAL_*`. Raportów operatora i obrazów nie ruszasz; nowe wersje jako `_vN` lub `_lokalny` (BG-521).
 
 ## 2. Werdykty
 - **PASS**: wszystko zgodne z kartą i ciągłością; brak istotnych uwag.
@@ -23,6 +24,7 @@ Skill zwięzły; szczegóły i numery BG/ECHO są w plikach (odsyłacze na dole)
 
 ## 3. Formalny EVAL (maks. 250 słów) i FC
 - Werdykt i lista wad na początku. Potem: weryfikacja (SHA, kolejność), kanon karty, obraz, zalecenie.
+- Limity operatora (wskazówka do oceny bramki): prompt do generatora 650 słów, raport 400 słów.
 - Zmierz `wc -w` PRZED commitem; przekroczenie limitu to błąd procesu (BG-522).
 - Po zmianie bazy pokoju oceń klatki zależne (BG-512).
 - FC (Final Control) sprawdza EVAL, nie obraz od zera; zgłasza zbyt łagodne PWN.
@@ -31,6 +33,7 @@ Skill zwięzły; szczegóły i numery BG/ECHO są w plikach (odsyłacze na dole)
 ## 4. Co jest pomijalne, a co nie (ECHO-290, ECHO-291; `autobot/WYBORY_TRWALE.md`)
 - **Pomijalne (PWN, bez rundy):** skala i kadr, odległość postaci od mebli, gest, kierunek spojrzenia, drobny wyraz twarzy, odchylenia od karty w tych kwestiach; drobne wyposażenie (kubki, papiery, dołożone drobiazgi).
 - **Liczą się:** układ i rozmieszczenie mebli, okna, drzwi, elementy stałe i ważne (kolory ścian, zasłony, podłoga, wykończenie), wygląd osób (rozpoznawalność, kostium), anatomia. Widz nie może zauważyć, że to inne pomieszczenie.
+- **Wyjątek (ECHO-297, ECHO-298):** polecenie właściciela poprawienia klatek „z zastrzeżeniem” (sc. 7) ma pierwszeństwo przed pomijalnością z ECHO-290/291; takie wady poprawiamy (retusz lokalny, potem runda), scena po scenie. Nie uznawaj ich za pomijalne.
 - Do właściciela trafia tylko zmiana wyglądu pomieszczenia lub osoby (nowy kanon), pieniądze, prawo, zakres. Resztę rozstrzyga orkiestrator.
 
 ## 5. Lokalny retusz przed płatną rundą (ECHO-309)
@@ -44,7 +47,7 @@ Wada do usunięcia lokalnie: najpierw retusz (0 USD), niezależna ocena, dopiero
 - Retusz anatomii wolno spróbować, ale gdy wygląda nienaturalnie, zgłoś właścicielowi wybór; nie generuj na własną rękę (ECHO-308).
 
 ## 6. Limit rund
-Maks. 3 rundy płatne na klatkę (ECHO-280). Po 3/3 STOP i zgłoszenie; licznika nie zeruj; po wyczerpaniu orkiestrator przyjmuje wariant najlepszy ciągłością i informuje właściciela. Zmieniaj jedną cechę na rundę (BG-017). Odrzuconej klatki nie używaj jako referencji (BG-504).
+Maks. 3 rundy płatne na klatkę (ECHO-280). Wyjątek: jawne dodatkowe rundy od właściciela (ECHO-285, ECHO-297; ID i licznik zachowane, bez resetu). Po 3/3 STOP i zgłoszenie; licznika nie zeruj; po wyczerpaniu orkiestrator przyjmuje wariant najlepszy ciągłością i informuje właściciela. Zmieniaj jedną cechę na rundę (BG-017). Odrzuconej klatki nie używaj jako referencji (BG-504).
 
 ## 7. Najczęstsze błędy generatora (sprawdzaj w tej kolejności)
 - Kreda i gąbka: za dużo, kreda-widmo (BG-001). Dodatkowe lub puste krzesła (BG-002).
@@ -77,4 +80,4 @@ Jedno zdjęcie naraz. Zwykły język, bez ścieżek i ID w zdaniach. Układ:
 - Nie generuj obrazów bez jawnego zlecenia i bramki; start generacji po "odblokowane".
 
 ## Odsyłacze
-`media/grafika_seedream/`: `REJESTR_BLEDOW_GENERACJI_sc7_sc8.md`, `REJESTR_BLEDOW_GENERACJI_sc9_sc10_PROCES.md`, `LISTA_KONTROLNA_KARTY_UJECIA.md`, `WYTYCZNE_AGENTOW_GRAFIKA.md`, `AUDYT_KOMPLETU_SC7-10.md`. Dalej: `docs/produkcja/REJESTR_BLEDOW_E01.md`, `autobot/WYBORY_TRWALE.md`, `autobot/DECYZJE.md` (ECHO-250…313).
+`media/grafika_seedream/`: `REJESTR_BLEDOW_GENERACJI_sc7_sc8.md`, `REJESTR_BLEDOW_GENERACJI_sc9_sc10_PROCES.md`, `LISTA_KONTROLNA_KARTY_UJECIA.md`, `WYTYCZNE_AGENTOW_GRAFIKA.md`, `AUDYT_KOMPLETU_SC7-10.md`. Dalej: `docs/produkcja/REJESTR_BLEDOW_E01.md`, `autobot/WYBORY_TRWALE.md`, `autobot/DECYZJE.md` (ECHO-250…314).
