@@ -1,0 +1,24 @@
+{
+ "wejscie": "wyniki/przejecie/UJ9-14_KONIEC_5.5_r2.png",
+ "sha256_wejscia": "497557184e3982927d2988ecbe74e4a5535d1a209347ecccb582fb79bb908433",
+ "wynik": "wyniki/przejecie/UJ9-14_KONIEC_5.5_r2_lokalny.png",
+ "sha256_wyniku": "799a0f9be623b19460990df403d2003f26e87d016a185d154fc905abab3cc8b3",
+ "maska": "wyniki/przejecie/UJ9-14_KONIEC_5.5_r2_lokalny_maska.png",
+ "sha256_maski": "8a3f292e066c685c50700c2e7cbdf306bacc44c6e3be9794c8c7c61e607684c2",
+ "maska_px": 32970,
+ "bbox_maski": [
+  1993,
+  298,
+  2149,
+  507
+ ],
+ "pikseli_zmienionych_lacznie": 32955,
+ "bbox_zmian": [
+  1993,
+  298,
+  2149,
+  507
+ ],
+ "pikseli_zmienionych_poza_maska": 0,
+ "koszt_usd": 0
+}
