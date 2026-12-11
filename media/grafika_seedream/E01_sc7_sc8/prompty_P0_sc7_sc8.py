@@ -136,6 +136,9 @@ ROOM = {
              'rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated '
              'working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows in the right-hand wall with afternoon sun; '
              'the glass doors are closed.'),
+    'sala_bd': ('ROOM: a dispatch room; the front wall has ONE wall screen with a green map of Poland, at its left a grey two-door metal cabinet and a plant, and a black speaker panel on each side of the screen; '
+                'rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated '
+                'working operator, softly out of focus; a central aisle with cable trays; large windows in the right-hand wall with afternoon sun; no door in view.'),
     'sala_blur': 'ROOM: a dispatch room, seen only as soft blurred wall and window light behind her: no screen, no map, no other desk in view.',
     'sala_back': ('ROOM: a dispatch room seen toward its plain back wall with ONE long interior window; rows of desks, each with two monitors, a keyboard and a black desk telephone; '
                   'the wall screen, the large exterior windows and the glass doors are outside the frame.'),
@@ -463,14 +466,18 @@ f('UJ9-02_START', 'E', 'sala', None, ['SALA_S_BD', 'DYZ'], 'D',
   'The back wall behind them with one long interior window, soft; no exterior window, no glass door and no wall screen in the frame. Monitor frames without logos.',
   'empty chair, empty desk, empty workstation, wide shot, full-length figure, striped shoulders, logo on a monitor, handset in her hand, glass door in the frame, third operator',
   uwaga='wariant dyzurnej: DYZURNA_30_3_4_lewo (ECHO-270, uzasadnienie w polu dyzurna)', dyzurna=True, roomk='sala_back', light='sala_nomap')
-f('UJ9-08_START', 'E', 'sala', None, ['SALA_N', 'TOMEK', 'UJ915'], 'TO',
-  'CAMERA: exactly the camera of image 5: static, standing eye height behind Marta\'s console, looking diagonally toward the wall screen in the upper left; '
-  'windows at the right. Image 4 gives only the room, NOT the camera: no glass door and no door frame in the frame.'
-  ' SHOT (START FRAME): medium-wide two-shot, same framing as image 5. Marta stands as in image 5: '
-  'at the left end of the empty neighbouring desk, three-quarter view from behind, facing its black desk telephone, handset on the hook, hands at her sides. In the LEFT third of the frame, in the central aisle with the cable trays at the left end of the third row, '
+f('UJ9-08_START', 'E', 'sala', None, ['TOMEK', 'UJ915'], 'TO',
+  'CAMERA: exactly the camera of image 3 and no other: static, standing eye height behind Marta\'s console, looking diagonally toward the wall screen in the upper left; '
+  'the same framing, the windows at the right. The right edge of the frame is only the row of windows and desks, '
+  'as in image 3: NO glass door, NO door leaf, NO door frame, NO card reader and NO door handle anywhere.'
+  ' SHOT (START FRAME): medium-wide two-shot. Marta stands exactly as at the end of image 3: '
+  'at the left end of the empty neighbouring desk beside her own, three-quarter view from behind, head turned left and slightly down toward its black desk telephone, handset on the hook, hands at her sides. '
+  'In the LEFT third of the frame, in the central aisle beside the floor cable trays, at the left end of the third row of desks, '
   'stands Tomek, about three metres from Marta, full figure, turned toward her and looking at her, eyebrows slightly drawn, arms at '
-  'his sides, mouth closed. He stands on the aisle floor, far from the wall screen, seated operators between him and it. Light-blue shirt with rolled sleeves, navy trousers. Marta and Tomek are the only two named people; the operators are seated, small and soft.', 'Tomek next to Marta, Tomek in front of the screen, Tomek by the cabinet, glass door, door frame, side view of Marta',
-  zal=['UJ9-01_START', 'UJ9-03_KONIEC'])
+  'his sides, mouth closed. Behind him are third-row desks and seated operators; the wall screen is far beyond them, '
+  'never directly behind his back. Marta and Tomek are the only two named people; the operators are seated.',
+  'Tomek next to Marta, Tomek in front of the screen, Tomek under the screen, Tomek by the cabinet, glass door, door leaf, door frame, door handle, card reader, glass wall on the right, side view of Marta, Marta at another desk, wide shot from the door',
+  zal=['UJ9-03_KONIEC'], sama=True, roomk='sala_bd')
 f('UJ9-08_KONIEC', 'E', 'sala', None, ['TOMEK', 'UJ915'], 'TO',
   'SHOT (END FRAME, same camera, framing and light as the attached start frame): Tomek now stands in the central aisle about one metre frame-LEFT of Marta, next to the left end of '
   'her console; they face each other (Tomek facing frame-RIGHT, Marta turned frame-LEFT toward him). The handset lies on the hook of the desk telephone. Mouths closed.'
