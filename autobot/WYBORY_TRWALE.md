@@ -60,3 +60,7 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 ## Opis zlecenia (prompt) przy każdym zdjęciu pokazywanym właścicielowi (ECHO-307, 2026-12-11)
 - **Polecenie właściciela:** „Proszę o podanie zawsze opisu tego, co podajecie do generatora zdjęć, żebym wiedział, jakie było oczekiwanie, i wtedy mogę ocenić, czy to jest zgodne, czy nie, czy przepuszczamy.”
 - **Zasada:** do każdego zdjęcia wysyłanego właścicielowi do oceny dołączam polskie streszczenie tego, co zamówiono u generatora (kto, gdzie, poza, światło, kadr, czego unikać, które obrazy odniesienia), oraz informację, który model i która runda. Pełny tekst zlecenia (prompt) leży w pliku meta obok obrazu i podaję go na życzenie. Streszczenie idzie razem z kontekstem z ECHO-306.
+
+## Najpierw poprawka lokalna, potem płatna generacja (ECHO-309, 2026-12-11)
+- **Polecenie właściciela:** „Jeżeli możesz coś lokalnie poprawić, to spróbuj poprawić i daj ponownie do oceny. Wtedy nas to mniej kosztuje. Być może walidacja zaakceptuje poprawkę bez generowania nowego zdjęcia. Zapisz do zasad.”
+- **Zasada:** gdy obraz ma wadę, którą da się usunąć retuszem lokalnym (0 USD, nowy plik `_lokalny`, bez nadpisywania), najpierw robię retusz i oddaję go do niezależnej oceny (Evaluator, potem właściciel). Płatna runda generatora dopiero, gdy retusz odpada albo ocena go odrzuci. Retusz anatomii (dłonie, palce, twarz) próbuję też lokalnie; jeśli wychodzi nienaturalnie, zgłaszam właścicielowi wybór, nie generuję na własną rękę.
