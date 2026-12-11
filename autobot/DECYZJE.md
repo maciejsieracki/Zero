@@ -1961,3 +1961,8 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-294 — Licznik rund a rejestr wydatków: rozbieżność = wpis pilota Flash (2026-12-11, decyzja orkiestratora)
 - Audyt `PORZADKI_SC7_SC8_r1.md`: rozbieżności UJ8-02 (licznik 3, rejestr 4), UJ8-16 (2 vs 3), UJ9-01 (2 vs 3) wynikają z jednego wpisu pilota Flash (0,018 USD) na klatkę; pilot Flash nie liczy się do rund. Licznik i rejestr zostają bez zmian (bez cichego resetu); reguła: wpis pilota Flash jest w rejestrze wydatków, ale nie w liczniku rund.
 - Skutek dla kosztów: sc. 7 = 3,779 USD (63 wywołania), sc. 8 = 1,710 (29), razem 5,489; rejestr łącznie 12,244 USD (217 wpisów). `KOSZT_SC7.md` skorygowany (ślad korekty w pliku).
+
+## ECHO-295 — UJ8-14 START: odbiór z zastrzeżeniem, wyjątek od K-52 (2026-12-11, decyzja orkiestratora wg ECHO-291)
+- **Stan (RAPORT_UJ8-14_START_ODBIOR.md, commit 1781df4):** obraz dobry; plik HD 1920×1080 w repo (SHA-256 515c31f2…5e89, zgodny z SHA256SUMS). Brak pliku natywnego 1672×941 i masek poprawek ściany, które istnieją tylko po stronie wykonawcy grafik.
+- **Decyzja (wariant B, 0 USD):** przyjmuję samo HD z zastrzeżeniem „brak pliku natywnego i masek” jako wyjątek od K-52; powód: właściciel wyznaczył priorytet domknięcia sceny 7 (abonament się kończy), a brak nie zmienia wyglądu pomieszczenia ani osób. Natywny plik i maski mogą być dołożone później (wariant A) bez wpływu na akceptację. Nowej generacji (wariant C) nie zlecam.
+- **Skutek:** scena 7 zamknięta w pełni: 35 klatek z przyjętym plikiem (13 zaakceptowanych, 22 z zastrzeżeniem).
