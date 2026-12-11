@@ -2275,3 +2275,14 @@ Decyzje techniczne (ECHO-245):
 - **Słowa właściciela:** „Na przyszłość. Każdy pokój przecież było ustalone, robisz dokładny schemat, rzut z góry rozmieszczenia mebli i wszystkiego w pomieszczeniu, drzwi, okna i tak dalej. Po drugie zawsze jako referencyjne robisz klatki każdej ściany, tak żeby potem system wiedział, co jest na każdej ścianie, i numerujesz te ściany, żeby potem nie wymyślał i nie dokładał rzeczy, których nie ma.”
 - **Reguła (obowiązuje każdy pokój i nowe sceny):** (1) dla każdego pokoju: dokładny schemat — rzut z góry z rozmieszczeniem mebli, drzwi, okien i wyposażenia, z wymiarami względnymi; (2) klatki referencyjne KAŻDEJ ściany, ściany numerowane (np. W1…Wn) z listą tego, co na nich stoi/wisi i czego NIE ma; (3) generator dostaje schemat i numer ściany widocznej w kadrze (nie opis z pamięci), a ujęcie ma opis „kamera patrzy na ścianę Wn”; (4) przy ocenie Evaluator sprawdza zgodność ujęcia z rzutem i ścianą. Wiąże się z ECHO-259/260 (referencje najpierw, ponowne użycie pomieszczeń).
 - **Wykonanie:** wpis do WYBORY_TRWALE.md i PRZEKAZANIE.md oraz do skilla zero-budowanie-scenariuszy; operator tworzy schemat i numerowane ściany dla laboratorium i kuchni sceny 7 (ECHO-358: błędne biurko przy drzwiach); klatki ścian (płatne, Seedream) po akceptacji schematu.
+
+## ECHO-361 — nowy pokój: cztery zdjęcia referencyjne z oddali (2026-12-11)
+- **Słowa właściciela:** „Także każde pomieszczenie, jeżeli jest nowe, zaczynasz od czterech zdjęć referencyjnych każdej ściany z oddali, które jednocześnie trochę łapią lewej i prawej strony innych ścian.”
+- **Reguła:** nowy pokój zaczyna się od czterech klatek referencyjnych (po jednej na ścianę W1…W4), robionych z oddali, kadr obejmuje też skraje sąsiednich ścian (lewą i prawą), żeby było widać styki. Uzupełnia ECHO-360.
+
+## ECHO-362 — pokazanie właścicielowi przed wideo (2026-12-11)
+- **Słowa właściciela:** „I na przyszłość przed robieniem wideo pokazujesz mi wszystkie rzuty po kolei danej sceny, jeżeli chodzi o zdjęcia oraz referencyjne zdjęcia danego pomieszczenia. Oraz wszystkie postacie, bo ja też to muszę sprawdzać po tobie.”
+- **Reguła (bramka przed wideo):** zanim ruszy generowanie klipów sceny, wysyłam właścicielowi (SendUserFile): wszystkie klatki sceny po kolei, referencje pomieszczenia (cztery ściany) i wszystkie postacie sceny; wideo startuje dopiero po jego ewentualnych uwagach. Dotyczy także scen w toku (7, 8, 9) przy nowych klipach płatnych.
+
+## ECHO-363 — wyjątek rund UJ9-04 (2026-12-11)
+- Za wyraźną zgodą właściciela (ECHO-359 P12=A) orkiestrator sam wpisał jedną linię `'UJ9-04_START': 4` w `MAX_RUND_WYJATKI`; operator wznowiony do rundy 4 (limit 0,15 USD). Wcześniejsza blokada dotyczyła edycji wykonanej na polecenie agenta, nie właściciela.
