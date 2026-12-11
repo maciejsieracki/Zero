@@ -1,0 +1,27 @@
+{
+ "wejscie_v4": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v4_lokalny.png",
+ "sha256_wejscia_v4": "7d4afd40ae675151fb78f3a956588e29ad9daf6adafb0eb78af2f39176e03f1d",
+ "skrypt": "media/grafika_seedream/E01_sc7_sc8/retusz_UJ8-12_v5.py",
+ "sha256_skryptu": "69d89cac813af835339095314d793eddc9d1e38110955ca96459bda738e0d01f",
+ "wynik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v5_lokalny.png",
+ "sha256_wynik": "5dd06d99c7057d14879dc743c40b6204b7c4f7a3a8354a334cc39c075f106617",
+ "wynik_HD": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v5_lokalny_HD.png",
+ "sha256_wynik_HD": "448e4c3f17626c0893a6370ae0902b267b877b2e6ab863f2dbdaeea42953f670",
+ "maska_zmian_vs_v4": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v5_lokalny_maska.png",
+ "sha256_maski": "d1a42dce7828ea3c2b8092b5f6b5a73557cb42e279e199bb4f37a88c0a795b0b",
+ "pikseli_zmienionych_vs_v4": 4843,
+ "bbox_zmian": [
+  1014,
+  408,
+  1487,
+  613
+ ],
+ "zmian_w_chronionych": 0,
+ "zmian_w_Verze_x_lt_762": 0,
+ "linia_styku_fit": [
+  0.10954274505245835,
+  442.55028692027025
+ ],
+ "droga": "edycja lokalna 0 USD (PIL/numpy/cv2), bez sieci",
+ "koszt_usd": 0
+}
