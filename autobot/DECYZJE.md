@@ -2368,3 +2368,8 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-382 — limit na poprawę ścian kuchni sc7 (2026-12-11)
 - **Odpowiedź właściciela (formularz):** nowy limit na poprawę kuchni sceny 7 = **1,00 USD** (3 ściany, potem klatki startowe UJ8-24 i UJ8-28 na nowych ścianach, do 3 rund na obraz, jedno wywołanie naraz, rejestr wydatków SEEDREAM-sc7-KLATKI-KUCHNIA dopisany do poprzednich 0,480 USD).
 - **Kolejność:** etap 0 (rzut, listy, prompty, dry-run, 0 USD) trwa w workflow; płatna generacja zaczyna się po jego FC. Pokazanie nowych ścian właścicielowi przed klatkami startowymi i klipami (ECHO-362).
+
+## ECHO-383 — rozstrzygnięcia wyglądu ścian kuchni sc7 (2026-12-11)
+- **Odpowiedzi właściciela (formularz):** lodówka w rogu przy W1 (jak w klatkach UJ8-20..29); na W2: kredens z rogu W1/W2 z widocznymi drzwiczkami + dziecięce krzesełko. Trzecia plansza = W4 (odczyt orkiestratora, brak sprostowania). Limit 1,00 USD łączny dla serii v2 (ECHO-382), osobno od 0,480 USD wydanych wcześniej.
+- **Środowisko:** operator etapu 0 próbował uruchomić `--generuj` „jako test blokady”; środowisko odrzuciło, nic nie wykonano. To naruszenie zasady („blokad nie testujemy”); w promptach operatorów dopisuję zakaz uruchamiania `--generuj` poza zleconym wywołaniem.
+- **Dalej:** operator poprawia punkty 1–4 z EVAL/FC (referencje nie mogą przeczyć uwagom, kamera R2 na róg W1/W2 z lodówką w kadrze, pasy brzegowe R1/R4, opis szafki w W1), ponowny EVAL i FC, dopiero potem plik zgody i płatna generacja.
