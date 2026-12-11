@@ -1834,6 +1834,62 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-05_start_v3.png",
    "wejscia": 1,
    "uwaga": "proba 3/3 tego zdjecia; kwota wg cennika (obraz + wejscia)"
+  },
+  {
+   "id": "UJ8-21_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 3,
+   "paczka": "C",
+   "sha256": "6bb55eaa15606bb457dce48fec7e844deeffb0e867de837a1e791b191dd779e8",
+   "czas": "2026-12-11 04:08:40",
+   "usd": 0.059,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-21_START_5.5_r3.png"
+  },
+  {
+   "id": "UJ8-28_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 3,
+   "paczka": "C",
+   "sha256": "a8c8c16c4e01e4b7649736e3bec0514960c0c0f5d87c1415977f456951862b9e",
+   "czas": "2026-12-11 04:09:12",
+   "usd": 0.059,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-28_START_5.5_r3.png"
+  },
+  {
+   "id": "UJ8-23_KONIEC",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 1,
+   "paczka": "C",
+   "sha256": "159d4994eb15f86fdd0594711ea002e9f976d8fd977cb7a9a08d3ae66bd7dc97",
+   "czas": "2026-12-11 04:09:42",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-23_KONIEC_5.5_r1.png"
+  },
+  {
+   "id": "UJ8-29_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 1,
+   "paczka": "C",
+   "sha256": "ad421a525dae4f123c96dc8a40785cb4170286466ceb4808965630e61c0da187",
+   "czas": "2026-12-11 04:10:20",
+   "usd": 0.075,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-29_START_5.5_r1.png"
   }
  ]
 }

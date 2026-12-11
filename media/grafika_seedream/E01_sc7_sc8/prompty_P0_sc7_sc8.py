@@ -234,7 +234,7 @@ f('UJ8-21_START', 'C', 'kit', 'KB', ['M10_SP', 'MAREK', 'UJ830_LOD'], 'M',
   'SHOT: medium shot, three-quarter view of Marek alone, seated on the BACK chair of the round table, between the table and the dresser, the dresser '
   'right behind his back; the chair on the doorway side (frame-left) is EMPTY. He looks down at exactly THREE loose blank sheets of paper held in his LEFT '
   'hand; his mouth is closed and fully visible. Behind him the dresser and the doorway without a door; the back wall from the left: fridge, empty high '
-  'chair, doorway. Absent-minded, relaxed face. Vera is not in the frame.', 'child at the table, Vera, chair against the dresser wall, text on the sheets, extra sheet on the table, hood over the stove, gas burners')
+  'chair, doorway. Absent-minded, relaxed face. Vera is not in the frame. Top-left corner shows only plain wall and ceiling above the stove: no cabinet, no hood, no shelf.', 'child at the table, Vera, chair against the dresser wall, text on the sheets, extra sheet on the table, hood over the stove, gas burners, cabinet or hood edge at frame top-left, extra sheet on the table')
 f('UJ8-23_START', 'C', 'kit', 'KAb', ['M10_BL', 'MAREK', 'VERA', 'UJ830_LOD'], 'MV',
   'SHOT (START FRAME): medium-wide shot. Marek sits on the back chair of the table, in front of the dresser, body toward the camera, reading exactly THREE loose '
   'blank sheets held in his LEFT hand, all THREE sheets clearly visible and separate (not two), his right hand flat on the table, his eyes on the sheets; his face is turned toward the camera so that his whole '
@@ -244,7 +244,7 @@ f('UJ8-23_START', 'C', 'kit', 'KAb', ['M10_BL', 'MAREK', 'VERA', 'UJ830_LOD'], '
   uwaga='G: drobna/DU-3; plan: od nowa (start lancucha 23 > 24 > 29)')
 f('UJ8-23_KONIEC', 'C', 'kit', 'KAb', ['VERA'], 'V',
   'SHOT (END FRAME): Marek has left the kitchen. Vera stands at the stove at the frame-LEFT edge exactly as in the start frame, stirring with ONE wooden spoon in '
-  'her RIGHT hand. Exactly THREE loose blank sheets lie on the table next to the plate. The back chair of the table stands complete, sharp and EMPTY, with '
+  'her RIGHT hand. Exactly THREE loose blank sheets lie on the table next to the plate, three sheets fanned apart with visible gaps. The back chair of the table stands complete, sharp and EMPTY, with '
   'seat, backrest and four legs on the floor, pushed back from the table toward the dresser by about half a seat width. Under the table clean wooden boards, '
   'the four table legs and the soft shadow of the table top. The doorway is empty.', 'ghost leg under the table, smear, Marek, chair against the table',
   zal=['UJ8-23_START'], sama=True)
@@ -271,8 +271,8 @@ f('UJ8-27_KONIEC', 'C', 'kit', 'KA', ['MAREK', 'AGA_A'], 'MAV',
   'and a mug with cutlery; Vera in the background frame-LEFT at the stove with the spoon, watching.', 'second printout, Marek smiling with open mouth',
   zal=['UJ8-27_START'], sama=True)
 f('UJ8-28_START', 'C', 'kit', 'KB', ['M10_SP', 'MAREK', 'AGA_A'], 'MA',
-  'SHOT: close two-shot from the window side: Marek bends toward Aga, who stands in front of him looking up at him; his hands are about to take her under the '
-  'arms; behind them the doorway without a door and the fridge; the electric stove with black spiral coil burners, the pot with its lid and the black enamel kettle stay as in image 1; fridge and left wall as in image 1. Warm faces, mouths closed. Vera is not in the frame.', 'Vera, Aga in the high chair, hanging cabinets, hood over the stove, steel kettle, gas burners, grates')
+  'SHOT: ROOM: the left wall above the stove and fridge is bare yellow plaster with only one small open wooden shelf holding cutting boards; no upper cabinets, no closed cupboards on any wall except the dresser. Close two-shot from the window side: Marek bends toward Aga, who stands in front of him looking up at him; his hands are about to take her under the '
+  'arms; behind them the doorway without a door and the fridge; the electric stove with black spiral coil burners, the pot with its lid and the black enamel kettle stay as in image 1; fridge and left wall as in image 1. Warm faces, mouths closed. Vera is not in the frame.', 'Vera, Aga in the high chair, hanging cabinets, hood over the stove, steel kettle, gas burners, grates, upper cabinets, overhead cupboards, cabinet above fridge')
 f('UJ8-29_START', 'C', 'kit', 'KA', ['M10_FULL', 'MAREK', 'AGA_A', 'VERA'], 'MAV',
   'SHOT: wide shot of the kitchen. Vera stands frame-LEFT at the stove, standing still, NOT stirring: her RIGHT hand holds exactly ONE wooden spoon lowered '
   'along her hip, the spoon out of the pot; her left hand is empty; she looks at them with a calm half-smile. In the back, between the table and the EMPTY '
