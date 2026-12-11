@@ -93,6 +93,21 @@ for i in ('UJ8-09_START', 'UJ8-17_START'):
     ok &= g.stan_p0(z(i), set(), {i: 2}, []) == []
 sys.exit(0 if ok else 1)
 PYW
+# 0c. ECHO-286: wyjatek od 4 fraz ECHO-263 tylko dla UJ8-09_START; reszta klatek lab nadal wymaga 4 fraz
+python3 -I - "$R/$S" <<'PYX' && ok "ECHO-286: tylko UJ8-09_START bez 4 fraz ECHO-263; inne klatki A/B dalej je wymagaja, UJ8-09 bez krzesel" || { bad "ECHO-286 wyjatek 4 fraz"; }
+import sys, json, importlib.util
+spec = importlib.util.spec_from_file_location('g', sys.argv[1]); g = importlib.util.module_from_spec(spec); spec.loader.exec_module(g)
+pj = json.load(open(g.REPO + '/' + g.TU + 'PROMPTY_P0_sc7_sc8.json', encoding='utf-8'))
+kl = {k['id']: k for k in pj['klatki']}
+fr = json.load(open(g.REPO + '/' + g.PRZYJETE, encoding='utf-8'))['opis_slowny_lab']['frazy_w_prompcie']
+ok = g.WYJATKI_FRAZY_ECHO263 == frozenset({'UJ8-09_START'})
+p9 = kl['UJ8-09_START']['prompt']
+ok &= any(f not in p9 for f in fr) and 'There is NO chair in the frame' in p9 and kl['UJ8-09_START']['slowa'] <= 650
+for i, k in kl.items():
+    if k['paczka'] in ('A', 'B') and i != 'UJ8-09_START':
+        ok &= all(f in k['prompt'] for f in fr)   # pozostale klatki A/B: komplet 4 fraz
+sys.exit(0 if ok else 1)
+PYX
 # 1. dry-run wszystkich klatek G
 out=$(python3 -I $S); rc=$?
 echo "$out" | grep -E "^Klatek|^Bledy|^Zadania"

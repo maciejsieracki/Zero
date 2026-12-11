@@ -60,6 +60,10 @@ TEMAT_P0 = 'SEEDREAM-PRZEJECIE'
 MAX_RUND = 3   # ECHO-280: maks. 3 rundy na zdjecie, po przekroczeniu STOP tej klatki, bez zerowania licznika
 MAX_RUND_WYJATKI = {'UJ8-28_START': 6}   # ECHO-285 (decyzja wlasciciela 2026-12-11): +3 rundy tylko dla tej klatki
 
+# ECHO-286 (decyzja wlasciciela 2026-12-11, odp. A na UJ8-09 START-Q1): wyjatek od ECHO-263 (4 frazy opisu slownego lab) WYLACZNIE dla UJ8-09_START:
+# kadr od piersi bez krzesel i mebli, wiec frazy o krzeslach i blacie z ECHO-263 przeczyly obrazowi. Kazda inna klatka paczki A/B nadal wymaga 4 fraz.
+WYJATKI_FRAZY_ECHO263 = frozenset({'UJ8-09_START'})
+
 
 def max_rund(i):
     return MAX_RUND_WYJATKI.get(i, MAX_RUND)
@@ -1069,7 +1073,7 @@ def kontrola_p0(dp):
         bz = {'A': 'A', 'B': 'B'}
         for x in bramka_ref({'id': i, 'klatka': z['klatka'], 'prompt': p, 'referencje': z['referencje']}, prz, {}):
             bledy.append(f'bramka referencji {i}: {x}')
-        if z['paczka'] in ('A', 'B') and any(f not in p for f in prz['opis_slowny_lab']['frazy_w_prompcie']):
+        if z['paczka'] in ('A', 'B') and i not in WYJATKI_FRAZY_ECHO263 and any(f not in p for f in prz['opis_slowny_lab']['frazy_w_prompcie']):
             bledy.append(f'{i}: paczka lab bez 4 fraz ECHO-263')
         if re.search(r'\bPalace of Culture\b|\bPa[lł]ac Kultury\b', p, re.I) and 'no Palace' not in p and 'without' not in p:
             bledy.append(f'{i}: Palac Kultury w prompcie (ECHO-264)')
