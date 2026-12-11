@@ -39,6 +39,7 @@
    "paczka": "A",
    "kolejnosc": 1,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "KONFLIKT ZRODEL z G (rysunek \"linia w linie jak v3\") zamkniety: rysunek stanu A z przyjetej M09 (wycinek), bez obrazu GPT (ECHO-258)",
    "referencje": [
@@ -74,6 +75,7 @@
    "paczka": "A",
    "kolejnosc": 2,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "tablica w stanie A (G w. 307 i blok 2), wiec wycinek M09 a nie TABLICA_B z planu; plan wskazuje TABLICA_B: patrz raport (sprzecznosc zrodel); r3 = ostatnia proba (EVAL_UJ8-02_START_r2)",
    "referencje": [
@@ -123,6 +125,7 @@
    "paczka": "A",
    "kolejnosc": 3,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "przeklad UJ8-03 (SEEDREAM-UJ8-03-PRZEKLAD): z FIX zostaje tylko usuniecie drugiej bialej kredy; zadnego wymogu kredy Marka, Vera sama; r2: dodane ref drzwi K1 i brazowe drzwi (EVAL_UJ8-03_START_r1)",
    "referencje": [
@@ -172,6 +175,7 @@
    "paczka": "A",
    "kolejnosc": 4,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -221,6 +225,7 @@
    "paczka": "A",
    "kolejnosc": 5,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "G: drobna/DU-3; plan: od nowa; opcja najpierw edycja lokalna 0 USD (poza zakresem P0); r2: tylko Vera, bez nog/butow Marka (EVAL_UJ8-09_START_r1)",
    "referencje": [
@@ -256,6 +261,7 @@
    "paczka": "A",
    "kolejnosc": 6,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": "UJ8-12",
    "uwaga": "plan: od nowa dopiero po nieudanej edycji lokalnej 0 USD (ECHO-279 plan); kod wymaga --po-edycji-lokalnej UJ8-12_START",
    "referencje": [
@@ -291,6 +297,7 @@
    "paczka": "A",
    "kolejnosc": 7,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "G w. 319 \"dwa okna\" dotyczy starego obrazu; w K1 okna sa za kamera, wygrywa przyjeta ref K1 (ECHO-263); r2: jedne drzwi z lewej; KARTA UJ8-17 pisze drzwi \"w glebi na srodku\", ale baza K1 i EVAL: z lewej (patrz raport)",
    "referencje": [
@@ -342,8 +349,9 @@
    "zal": [
     "ZAL:UJ8-17_START"
    ],
+   "zal_pierwsze": true,
    "warunek": null,
-   "uwaga": null,
+   "uwaga": "r2 wg EVAL_UJ8-17_KONIEC_r1: pierwszy ref = przyjety START r3 (--przyjeta UJ8-17_START=...r3.png); kadr jak START; sciana gladka bez okien; stos kartek; spodnie jednolite",
    "referencje": [
     {
      "id": "VERA",
@@ -360,8 +368,8 @@
      "rola": "Marek reference: face, hair and clothes only"
     }
    ],
-   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) Vera reference: face, hair and clothes only. 2) Marek reference: face, hair and clothes only. 3) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT (END FRAME, same camera, framing and light): Vera is seen from behind, standing about one and a half metres in front of the CLOSED wooden door, walking calmly toward it; her chair stands EMPTY in the same place; Marek is still small and soft at the bench in the background on the right.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, door open, face of Vera toward the camera.",
-   "slowa": 550,
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change. 2) Vera reference: face, hair and clothes only. 3) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; no window visible in the frame; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (image 1 wins over words): ONE green blackboard at the right; exactly ONE white and ONE yellow chalk stick in the whole room, on its ledge beside ONE sponge; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the bench with ONE lamp stands ONLY along the west wall, about one and a half metres from the chairs to the bench; ONE single neat stack of papers on it; the wall behind the bench is plain and smooth, no window; exactly ONE closed door at frame-left, brown wood with a dark frame.\nCAMERA: static, standing eye height, in the corner at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the windows are BEHIND the camera; the closed door is in the plain wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT (END FRAME): image 1 wins over any wording: copy its room, framing, camera position and distance, lamp light and props exactly; only the poses change. Vera is no longer seated: seen from behind, she walks calmly away from the camera toward the CLOSED door, about one and a half metres in front of it, not touching it. Her chair stands EMPTY exactly where it stood in image 1, the second chair in its place too. Marek is still small and soft at the bench in the background on the right, back to the camera, holding papers. Trousers of both people are one even dark colour, no stripes, no lighter side bands.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, window, night cityscape, door open, face of Vera toward the camera, wider framing, camera farther away, second door, second chalk, two separate sheets, striped trousers.",
+   "slowa": 601,
    "limit_slow": 650,
    "za_dlugi": false,
    "size": "2560x1440",
@@ -379,6 +387,7 @@
    "zal": [
     "ZAL:UJ8-01_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "r2 wg EVAL_UJ8-19_START_r1: bez drzwi (okna jak w UJ8-01), kreda 1+1; ref tablicy = lokalny wycinek WYC_TABLICA_B_pole (nad polka, bez kredy i drzwi)",
    "referencje": [
@@ -407,6 +416,7 @@
    "paczka": "B",
    "kolejnosc": 10,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "r3 wg EVAL_UJ8-04_START_r2: ciasniejszy kadr (glowa i bark, kadr konczy sie nad piersia), dlon z krega i listwa poza kadrem, w tle tylko okna; cztery frazy ECHO-263 zachowane (opis poza kadrem), bramka nietknieta",
    "referencje": [
@@ -449,6 +459,7 @@
    "paczka": "B",
    "kolejnosc": 11,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -500,6 +511,7 @@
    "zal": [
     "ZAL:UJ8-07_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -535,6 +547,7 @@
    "paczka": "B",
    "kolejnosc": 13,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "r3 wg EVAL_UJ8-08_START_r2: nowy wycinek K2_BK (WYC_K2_bez_krzesel_bez_kredy: bez krzesel i bez kredy na polce), dwa krzesla obok siebie oba zajete, polka 1 biala + 1 zolta + 1 gabka, Vera patrzy na Marka",
    "referencje": [
@@ -584,6 +597,7 @@
    "paczka": "B",
    "kolejnosc": 14,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "r2: wycinek K4 bez krzesel (WYC_K4_okno_drzwi_bez_krzesel), fraza o dwoch krzeslach (EVAL_UJ8-11_START_r1)",
    "referencje": [
@@ -626,6 +640,7 @@
    "paczka": "B",
    "kolejnosc": 15,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "G: drobna/DU-3; plan: od nowa; r2: nowy wycinek K2_OKNO_FILAR (okna bez mebli), ciasniejszy kadr (EVAL_UJ8-13_START_r1)",
    "referencje": [
@@ -661,6 +676,7 @@
    "paczka": "B",
    "kolejnosc": 16,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "G: drobna (stolik); plan: od nowa",
    "referencje": [
@@ -705,6 +721,7 @@
    "zal": [
     "ZAL:UJ8-15_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "r2 wg EVAL_UJ8-15_START_r1 uwaga 1: swiadome utrzymanie krawedzi tablicy z kreda w lewym dolnym rogu; poprawiony sprzeczny zapis tablica za kamera tylko w KONIEC",
    "referencje": [
@@ -740,6 +757,7 @@
    "paczka": "B",
    "kolejnosc": 18,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "pierwsza do proby w paczce B (plan)",
    "referencje": [
@@ -782,6 +800,7 @@
    "paczka": "B",
    "kolejnosc": 19,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "r2: Vera w centrum tla ok. 1,5 m przed drzwiami, plecami do kamery; jedna zolta i jedna biala kreda; dwa krzesla lacznie (EVAL_UJ8-18_START_r1)",
    "referencje": [
@@ -824,6 +843,7 @@
    "paczka": "C",
    "kolejnosc": 20,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -866,6 +886,7 @@
    "paczka": "C",
    "kolejnosc": 21,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "G: drobna/DU-3; plan: od nowa (start lancucha 23 > 24 > 29)",
    "referencje": [
@@ -917,6 +938,7 @@
    "zal": [
     "ZAL:UJ8-23_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -945,6 +967,7 @@
    "paczka": "C",
    "kolejnosc": 23,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "G: drobna/DU-3; plan: od nowa",
    "referencje": [
@@ -989,6 +1012,7 @@
    "zal": [
     "ZAL:UJ8-24_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1024,6 +1048,7 @@
    "paczka": "C",
    "kolejnosc": 25,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "G: drobna/DU-3; plan: od nowa",
    "referencje": [
@@ -1075,6 +1100,7 @@
    "zal": [
     "ZAL:UJ8-27_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1110,6 +1136,7 @@
    "paczka": "C",
    "kolejnosc": 27,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "ECHO-285: runda 6; r5 PASS-WITH-NOTES: kaloryfer pod oknem, wysoki pas plytek, 4-5 kartek, kadr pelna postac, pochylona perspektywa; refy bez zmian (wycinek okna bez kaloryfera i bez szerokiego pasa plytek)",
    "referencje": [
@@ -1175,6 +1202,7 @@
    "zal": [
     "ZAL:UJ8-24_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1224,6 +1252,7 @@
    "paczka": "D",
    "kolejnosc": 29,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1268,6 +1297,7 @@
    "zal": [
     "ZAL:UJ9-03_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1305,6 +1335,7 @@
    "zal": [
     "ZAL:UJ9-03_KONIEC"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "ECHO-266 (dyzurna oddaje sluchawke): patrz raport, w kadrze Marta sama wg bloku 33 i KS8; gest oddania jest w wideo",
    "referencje": [
@@ -1342,6 +1373,7 @@
    "zal": [
     "ZAL:UJ9-04_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1380,6 +1412,7 @@
     "ZAL:UJ9-04_START",
     "ZAL:UJ9-05_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1417,6 +1450,7 @@
    "zal": [
     "ZAL:UJ9-04_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1461,6 +1495,7 @@
    "zal": [
     "ZAL:UJ9-04_START"
    ],
+   "zal_pierwsze": false,
    "warunek": "DU2",
    "uwaga": "DU-2 domyslnie nie: kod wymaga --potwierdz-du2 UJ9-10_START; nowa klatka vs eksport 1920x1080 do potwierdzenia",
    "referencje": [
@@ -1498,6 +1533,7 @@
    "zal": [
     "ZAL:UJ9-10_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1536,6 +1572,7 @@
     "ZAL:UJ9-03_START",
     "ZAL:UJ9-03_KONIEC"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1573,6 +1610,7 @@
    "zal": [
     "ZAL:UJ9-14_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1601,6 +1639,7 @@
    "paczka": "E",
    "kolejnosc": 39,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "G: drobna/DU-3; plan: od nowa; telefon wg S3 (czarny, sluchawka wzdluz lewego boku)",
    "referencje": [
@@ -1650,6 +1689,7 @@
    "paczka": "E",
    "kolejnosc": 40,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": "wariant dyzurnej: DYZURNA_30_3_4_lewo (ECHO-270, uzasadnienie w polu dyzurna)",
    "referencje": [
@@ -1687,6 +1727,7 @@
    "zal": [
     "ZAL:UJ9-03_KONIEC"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1724,6 +1765,7 @@
    "zal": [
     "ZAL:UJ9-08_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1761,6 +1803,7 @@
    "zal": [
     "ZAL:UJ9-08_KONIEC"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1798,6 +1841,7 @@
    "zal": [
     "ZAL:UJ9-08_KONIEC"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [
@@ -1826,6 +1870,7 @@
    "paczka": "E",
    "kolejnosc": 45,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "uwaga": null,
    "referencje": [

@@ -1008,7 +1008,7 @@ def buduj_p0():
                          'rola': r['rola']})
         n = len(refs) + len(k['zal'])
         wiersze.append({'id': k['id'], 'klatka': k['klatka'], 'paczka': k['paczka'], 'kolejnosc': k['kolejnosc_w_paczce'],
-                        'zal': [f'ZAL:{x}' for x in k['zal']], 'warunek': k['warunek'], 'uwaga': k['uwaga'],
+                        'zal': [f'ZAL:{x}' for x in k['zal']], 'zal_pierwsze': bool(k.get('zal_pierwsze')), 'warunek': k['warunek'], 'uwaga': k['uwaga'],
                         'referencje': refs, 'prompt': k['prompt'], 'slowa': slowa(k['prompt']), 'limit_slow': LIMIT_SLOW,
                         'za_dlugi': slowa(k['prompt']) > LIMIT_SLOW, 'size': SIZE, 'wejsc': n,
                         'koszt_usd': {m: koszt(n, m) for m in MODELE}})
@@ -1287,7 +1287,8 @@ def generuj(argv):
             print(f'ODMOWA: plik {nazwa} juz istnieje (nigdy nie nadpisuje). Przerwano.')
             return 2
         img = []
-        for o in [r for r in z['referencje']] + [wejscia_zal[x] for x in z['zal']]:
+        _zl, _rf = [wejscia_zal[x] for x in z['zal']], [r for r in z['referencje']]
+        for o in (_zl + _rf if z.get('zal_pierwsze') else _rf + _zl):
             mime = 'png' if o['plik'].endswith('.png') else 'jpeg'
             with open(os.path.join(REPO, o['plik']), 'rb') as f:
                 img.append(f'data:image/{mime};base64,' + base64.b64encode(f.read()).decode())

@@ -92,6 +92,9 @@ ROOM = {
                'metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half '
                'metres from the chairs to the bench; exactly ONE pile of papers on the bench; '
                'the left wall is plain with exactly ONE closed door, leaf and frame in polished brown wood, never white; the back wall has only the bench and its lamp.'),
+    'lab_K1_17k': ('ROOM (image 1 wins over words): ONE green blackboard at the right; exactly ONE white and ONE yellow chalk stick in the whole room, on its ledge beside ONE sponge; '
+                   'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the bench with ONE lamp stands ONLY along the west wall, about one and a half metres from the chairs to the bench; '
+                   'ONE single neat stack of papers on it; the wall behind the bench is plain and smooth, no window; exactly ONE closed door at frame-left, brown wood with a dark frame.'),
     'lab_K3': ('ROOM (image 1 wins over words): exactly ONE green blackboard; windows ONLY on the right side of the blackboard wall, none at its left; the door is outside the frame; '
                'exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs stand side by side in the middle about one and a half metres in front of the board, seats facing it; '
                'the long bench with its lamp stands ONLY along the west wall, at the left, about one and a half metres from the chairs to the bench.'),
@@ -254,10 +257,15 @@ f('UJ8-17_START', 'A', 'lab', 'K1b', ['K1_POKOJ', 'TABLICA_B', 'VERA', 'MAREK'],
   'white arrow and yellow check between the central rectangles); exactly ONE white and ONE yellow chalk on the ledge, nothing else. Calm face, mouth closed.', 'three windows, window, night cityscape, second chalk, door open, second door, door in the far wall, window in frame',
   light='lab_K1_bw',
   uwaga='G w. 319 "dwa okna" dotyczy starego obrazu; w K1 okna sa za kamera, wygrywa przyjeta ref K1 (ECHO-263); r2: jedne drzwi z lewej; KARTA UJ8-17 pisze drzwi "w glebi na srodku", ale baza K1 i EVAL: z lewej (patrz raport)')
-f('UJ8-17_KONIEC', 'A', 'lab', 'K1', ['VERA', 'MAREK'], 'VM',
-  'SHOT (END FRAME, same camera, framing and light): Vera is seen from behind, standing about one and a half metres in front of the CLOSED wooden door, '
-  'walking calmly toward it; her chair stands EMPTY in the same place; Marek is still small and soft at the bench in the background on the right.',
-  'door open, face of Vera toward the camera', zal=['UJ8-17_START'], sama=True)
+f('UJ8-17_KONIEC', 'A', 'lab', 'K1b', ['VERA', 'MAREK'], 'VM',
+  'SHOT (END FRAME): image 1 wins over any wording: copy its room, framing, camera position and distance, lamp light and props exactly; only the poses change. '
+  'Vera is no longer seated: seen from behind, she walks calmly away from the camera toward the CLOSED door, about one and a half metres in front of it, not touching it. '
+  'Her chair stands EMPTY exactly where it stood in image 1, the second chair in its place too. '
+  'Marek is still small and soft at the bench in the background on the right, back to the camera, holding papers. '
+  'Trousers of both people are one even dark colour, no stripes, no lighter side bands.',
+  'window, night cityscape, door open, face of Vera toward the camera, wider framing, camera farther away, second door, second chalk, two separate sheets, striped trousers',
+  zal=['UJ8-17_START'], sama=True, zal_pierwsze=True, light='lab_K1_bw', roomk='lab_K1_17k',
+  uwaga='r2 wg EVAL_UJ8-17_KONIEC_r1: pierwszy ref = przyjety START r3 (--przyjeta UJ8-17_START=...r3.png); kadr jak START; sciana gladka bez okien; stos kartek; spodnie jednolite')
 f('UJ8-19_START', 'A', 'lab', 'K3', ['TAB_B_POLE'], '',
   'SHOT: exactly the same close shot of the green blackboard as the attached accepted start frame of this insert (same framing, same wall band, same frame, '
   'same light, same windows at the right), but in board state B: the schematic now HAS one short extra white chalk arrow between the two central rectangles and one small yellow '
@@ -535,9 +543,15 @@ def zloz(z):
         lens.append(f'{i}) {REF[k][1]}.')
     n_zal = len(z['zal'])
     zal_l = []
-    for j, idz in enumerate(z['zal']):
-        zal_l.append(f'{len(refs) + j + 1}) {zal_rola(idz, z["sama"])}.')
-    images = 'IMAGES: ' + ' '.join(lens + zal_l)
+    if z.get('zal_pierwsze'):   # przyjety obraz klatki poprzedniej jako PIERWSZY ref (obraz wazniejszy niz opis)
+        lens = [f'{i + n_zal}) {REF[k][1]}.' for i, k in enumerate(refs, 1)]
+        for j, idz in enumerate(z['zal']):
+            zal_l.append(f'{j + 1}) {zal_rola(idz, z["sama"])}.')
+        images = 'IMAGES: ' + ' '.join(zal_l + lens)
+    else:
+        for j, idz in enumerate(z['zal']):
+            zal_l.append(f'{len(refs) + j + 1}) {zal_rola(idz, z["sama"])}.')
+        images = 'IMAGES: ' + ' '.join(lens + zal_l)
     osoby = z['osoby']
     nm = len(osoby)
     if z['room'] == 'sala' and nm:
@@ -562,7 +576,7 @@ def main():
     for kol, z in enumerate(F, 1):
         p = zloz(z)
         out.append({'id': z['id'], 'klatka': z['id'].replace('_', ' ').replace('-05-06', '-05/06').replace('-11-12', '-11/12'), 'paczka': z['paczka'], 'kolejnosc_w_paczce': kol,
-                    'zal': z['zal'], 'warunek': z.get('warunek'), 'refs': z['refs'], 'uwaga': z.get('uwaga'), 'prompt': p, 'slowa': len(p.split()),
+                    'zal': z['zal'], 'zal_pierwsze': bool(z.get('zal_pierwsze')), 'warunek': z.get('warunek'), 'refs': z['refs'], 'uwaga': z.get('uwaga'), 'prompt': p, 'slowa': len(p.split()),
                     'osoby': z['osoby'], 'dyzurna': bool(z.get('dyzurna'))})
     d = {'temat': 'SEEDREAM-PRZEJECIE-P0', 'zrodlo': 'autobot/zlecenia/PLAN-sc7-sc8-PRZEJECIE.md (495974e); ECHO-279, ECHO-280',
          'zasady': ['ECHO-257: Seedream 5.5 (Flash tylko test ECHO-281)', 'ECHO-258: FIX z G; bez obrazu wadliwego jako wejscia; odleglosci slowami',

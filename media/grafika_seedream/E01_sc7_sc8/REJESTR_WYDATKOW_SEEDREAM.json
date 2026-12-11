@@ -2814,6 +2814,20 @@
    "czas": "2026-12-11 08:25:56",
    "usd": 0.083,
    "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-28_START_5.5_r6.png"
+  },
+  {
+   "id": "UJ8-17_KONIEC",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 2,
+   "paczka": "A",
+   "sha256": "b8ff7b0386a9d7d9ebab7bb6d89225caa7169439087920b12505ecde0c7b3981",
+   "czas": "2026-12-11 08:30:55",
+   "usd": 0.059,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_KONIEC_5.5_r2.png"
   }
  ]
 }

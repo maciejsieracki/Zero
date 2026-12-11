@@ -204,6 +204,7 @@
    "paczka": "A",
    "kolejnosc_w_paczce": 1,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "M09_GLOWNY",
@@ -221,6 +222,7 @@
    "paczka": "A",
    "kolejnosc_w_paczce": 2,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K1_POKOJ",
@@ -240,6 +242,7 @@
    "paczka": "A",
    "kolejnosc_w_paczce": 3,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K1_POKOJ",
@@ -259,6 +262,7 @@
    "paczka": "A",
    "kolejnosc_w_paczce": 4,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K1_POKOJ",
@@ -278,6 +282,7 @@
    "paczka": "A",
    "kolejnosc_w_paczce": 5,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K1_POKOJ",
@@ -295,6 +300,7 @@
    "paczka": "A",
    "kolejnosc_w_paczce": 6,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": "UJ8-12",
    "refs": [
     "K1_BLAT",
@@ -312,6 +318,7 @@
    "paczka": "A",
    "kolejnosc_w_paczce": 7,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K1_POKOJ",
@@ -333,14 +340,15 @@
    "zal": [
     "UJ8-17_START"
    ],
+   "zal_pierwsze": true,
    "warunek": null,
    "refs": [
     "VERA",
     "MAREK"
    ],
-   "uwaga": null,
-   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) Vera reference: face, hair and clothes only. 2) Marek reference: face, hair and clothes only. 3) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; dark windows with night city lights; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (words override the pictures): exactly ONE green blackboard with an abstract schematic of rectangles and arrows in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.\nCAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT (END FRAME, same camera, framing and light): Vera is seen from behind, standing about one and a half metres in front of the CLOSED wooden door, walking calmly toward it; her chair stands EMPTY in the same place; Marek is still small and soft at the bench in the background on the right.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, door open, face of Vera toward the camera.",
-   "slowa": 550,
+   "uwaga": "r2 wg EVAL_UJ8-17_KONIEC_r1: pierwszy ref = przyjety START r3 (--przyjeta UJ8-17_START=...r3.png); kadr jak START; sciana gladka bez okien; stos kartek; spodnie jednolite",
+   "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change. 2) Vera reference: face, hair and clothes only. 3) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; no window visible in the frame; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (image 1 wins over words): ONE green blackboard at the right; exactly ONE white and ONE yellow chalk stick in the whole room, on its ledge beside ONE sponge; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the bench with ONE lamp stands ONLY along the west wall, about one and a half metres from the chairs to the bench; ONE single neat stack of papers on it; the wall behind the bench is plain and smooth, no window; exactly ONE closed door at frame-left, brown wood with a dark frame.\nCAMERA: static, standing eye height, in the corner at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the windows are BEHIND the camera; the closed door is in the plain wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT (END FRAME): image 1 wins over any wording: copy its room, framing, camera position and distance, lamp light and props exactly; only the poses change. Vera is no longer seated: seen from behind, she walks calmly away from the camera toward the CLOSED door, about one and a half metres in front of it, not touching it. Her chair stands EMPTY exactly where it stood in image 1, the second chair in its place too. Marek is still small and soft at the bench in the background on the right, back to the camera, holding papers. Trousers of both people are one even dark colour, no stripes, no lighter side bands.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, window, night cityscape, door open, face of Vera toward the camera, wider framing, camera farther away, second door, second chalk, two separate sheets, striped trousers.",
+   "slowa": 601,
    "osoby": "VM",
    "dyzurna": false
   },
@@ -352,6 +360,7 @@
    "zal": [
     "UJ8-01_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "TAB_B_POLE"
@@ -368,6 +377,7 @@
    "paczka": "B",
    "kolejnosc_w_paczce": 10,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "UJ810_OKNA",
@@ -386,6 +396,7 @@
    "paczka": "B",
    "kolejnosc_w_paczce": 11,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K2_SZ",
@@ -407,6 +418,7 @@
    "zal": [
     "UJ8-07_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "VERA",
@@ -424,6 +436,7 @@
    "paczka": "B",
    "kolejnosc_w_paczce": 13,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K2_BK",
@@ -443,6 +456,7 @@
    "paczka": "B",
    "kolejnosc_w_paczce": 14,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K4_DRZWI_BK",
@@ -461,6 +475,7 @@
    "paczka": "B",
    "kolejnosc_w_paczce": 15,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K2_OKNO_FILAR",
@@ -478,6 +493,7 @@
    "paczka": "B",
    "kolejnosc_w_paczce": 16,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K4_POKOJ",
@@ -498,6 +514,7 @@
    "zal": [
     "UJ8-15_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "VERA",
@@ -515,6 +532,7 @@
    "paczka": "B",
    "kolejnosc_w_paczce": 18,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K2_DB",
@@ -533,6 +551,7 @@
    "paczka": "B",
    "kolejnosc_w_paczce": 19,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "K2_DB",
@@ -551,6 +570,7 @@
    "paczka": "C",
    "kolejnosc_w_paczce": 20,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "M10_SP",
@@ -569,6 +589,7 @@
    "paczka": "C",
    "kolejnosc_w_paczce": 21,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "M10_BL",
@@ -590,6 +611,7 @@
    "zal": [
     "UJ8-23_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "VERA"
@@ -606,6 +628,7 @@
    "paczka": "C",
    "kolejnosc_w_paczce": 23,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "M10_FULL",
@@ -626,6 +649,7 @@
    "zal": [
     "UJ8-24_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "AGA_A",
@@ -643,6 +667,7 @@
    "paczka": "C",
    "kolejnosc_w_paczce": 25,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "M10_FULL",
@@ -664,6 +689,7 @@
    "zal": [
     "UJ8-27_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "MAREK",
@@ -681,6 +707,7 @@
    "paczka": "C",
    "kolejnosc_w_paczce": 27,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "M10_SP2",
@@ -704,6 +731,7 @@
    "zal": [
     "UJ8-24_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "M10_FULL",
@@ -723,6 +751,7 @@
    "paczka": "D",
    "kolejnosc_w_paczce": 29,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "SALA_POP_BD",
@@ -743,6 +772,7 @@
    "zal": [
     "UJ9-03_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "UJ915",
@@ -762,6 +792,7 @@
    "zal": [
     "UJ9-03_KONIEC"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "MARTA",
@@ -781,6 +812,7 @@
    "zal": [
     "UJ9-04_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "MARTA",
@@ -801,6 +833,7 @@
     "UJ9-04_START",
     "UJ9-05_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "MARTA",
@@ -820,6 +853,7 @@
    "zal": [
     "UJ9-04_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "MARTA",
@@ -840,6 +874,7 @@
    "zal": [
     "UJ9-04_START"
    ],
+   "zal_pierwsze": false,
    "warunek": "DU2",
    "refs": [
     "MARTA",
@@ -859,6 +894,7 @@
    "zal": [
     "UJ9-10_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "MARTA",
@@ -879,6 +915,7 @@
     "UJ9-03_START",
     "UJ9-03_KONIEC"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "UJ915",
@@ -898,6 +935,7 @@
    "zal": [
     "UJ9-14_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "UJ915"
@@ -914,6 +952,7 @@
    "paczka": "E",
    "kolejnosc_w_paczce": 39,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "SALA_POP",
@@ -933,6 +972,7 @@
    "paczka": "E",
    "kolejnosc_w_paczce": 40,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "SALA_S_BD",
@@ -952,6 +992,7 @@
    "zal": [
     "UJ9-03_KONIEC"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "TOMEK",
@@ -971,6 +1012,7 @@
    "zal": [
     "UJ9-08_START"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "TOMEK",
@@ -990,6 +1032,7 @@
    "zal": [
     "UJ9-08_KONIEC"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "TOMEK",
@@ -1009,6 +1052,7 @@
    "zal": [
     "UJ9-08_KONIEC"
    ],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "TOMEK"
@@ -1025,6 +1069,7 @@
    "paczka": "E",
    "kolejnosc_w_paczce": 45,
    "zal": [],
+   "zal_pierwsze": false,
    "warunek": null,
    "refs": [
     "S2H",
