@@ -2130,3 +2130,7 @@ Decyzje techniczne (ECHO-245):
 - **Scena 8:** koszt wygenerowania 16 klipów 6,64 USD + regeneracja UJ9-07 (r2) 0,405 USD + 15 kredytów ElevenLabs („Co?" Tomka). EVAL montażu v2: PWN; do regeneracji UJ9-10 (ok. 0,47 USD) — usta Marty 1,6 s po początku kwestii; lokalnie: linia 001 (cięcie na Martę), poziom 008.
 - **Paczka płatna (jedna, limit 3,20 USD):** scena 7 UJ8-02, 03, 18, 29, 30 (ECHO-326/327/329), scena 8 UJ9-10, gabinet UJ11-35 KONIEC (0,018 USD).
 - **Scena 7:** dotychczas ≈ 12,76 USD (27 klipów 11,27 + UJ8-07 0,34 + regeny 1,1475). Suma wraz z paczką zostanie podana po scenie (ECHO-287).
+
+## ECHO-331 — Paczka płatna wykonana; efekty dźwięku sceny 9 (2026-12-11)
+- **Koszt paczki (5545b29):** 2,6505 USD — UJ8-02_r2 0,27; UJ8-03_r2 0,945; UJ8-18_r2 0,3375; UJ8-29_r2 0,27; UJ8-30_r2 0,27; UJ9-10_r2 0,54 (8 s, okno mowy do 7,65 s); UJ11-35 KONIEC 0,018. Wszystkie niezatwierdzone, w ocenie. Operator zgłasza możliwe wady: żółty prostokąt w UJ8-03 od ok. 8 s, drzwi w UJ8-18 nadal w ruchu, start ust w UJ9-10 ok. 3,0 s.
+- **Decyzja (technika, ECHO-245/290):** scena 9 ma tylko ciszę — zatwierdzam wygenerowanie czterech brakujących efektów (klik touchpada, oddech, podniesienie telefonu, wdech; razem ok. 61 kredytów ElevenLabs, limit 80) oraz regenerację UJ13-06 (ok. 0,27 USD, zdublowany telefon). Muzyka: bez muzyki (sprzeczność ECHO-171 Q18 B vs opis sceny) — pytanie do właściciela przy pokazaniu sceny, rekomendacja „bez muzyki, tło ambientowe".
