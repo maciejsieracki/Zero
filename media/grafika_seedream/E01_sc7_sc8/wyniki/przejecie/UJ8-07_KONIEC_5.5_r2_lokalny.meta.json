@@ -1,0 +1,28 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-07_KONIEC_5.5_r2.png",
+ "sha256_zrodlo": "de04a822e40129c68e61e6261e3826687cdc7ff60a0732c1d3c258903fa49bb6",
+ "wynik": "wyniki/przejecie/UJ8-07_KONIEC_5.5_r2_lokalny.png",
+ "sha256_wynik": "92ac0b297f08bc7d44246b0e034b5c63aa086561465f9a50c97817ead9bf71c2",
+ "metoda": "lata z czystego odcinka tej samej polki (przesuniecie wzdluz osi polki -122,+58 px), brzeg rozmyty; usuniecie dwoch nadmiarowych bialych elementow (kreda + pasek)",
+ "maski": {
+  "nadmiarowe_biale_na_polce": {
+   "bbox_maski": [
+    562,
+    894,
+    648,
+    937
+   ],
+   "pikseli_w_masce": 1292,
+   "pikseli_zmienionych": 1292
+  }
+ },
+ "pikseli_zmienionych": 1292,
+ "poza_maska_roznica": 0,
+ "bbox_zmian": [
+  562,
+  894,
+  648,
+  937
+ ],
+ "koszt_usd": 0
+}

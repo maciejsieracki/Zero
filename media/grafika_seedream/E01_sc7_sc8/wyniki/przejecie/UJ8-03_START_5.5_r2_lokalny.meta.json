@@ -1,0 +1,28 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-03_START_5.5_r2.png",
+ "sha256_zrodlo": "b3c85c2da38f98859612dfb374e6c1f2be5e92709757e90cd3f1900403bfe028",
+ "wynik": "wyniki/przejecie/UJ8-03_START_5.5_r2_lokalny.png",
+ "sha256_wynik": "96e4857e0f9442a30fc8d44087d3e457fb469b087548da21569df0c9c5035ecf",
+ "metoda": "zamkniecie otwartej szuflady: front w kolorze zamknietego frontu z UJ8-02/18 + wnetrze wneki, lekki blur i ziarno",
+ "maski": {
+  "szuflada_z_kreda": {
+   "bbox_maski": [
+    1033,
+    767,
+    1248,
+    842
+   ],
+   "pikseli_w_masce": 14307,
+   "pikseli_zmienionych": 14302
+  }
+ },
+ "pikseli_zmienionych": 14302,
+ "poza_maska_roznica": 0,
+ "bbox_zmian": [
+  1033,
+  767,
+  1248,
+  842
+ ],
+ "koszt_usd": 0
+}
