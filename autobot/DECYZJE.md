@@ -2019,3 +2019,7 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-305 — FA (zdjęcie Agi z dziewczynkami): Q = A (2026-12-11)
 - **Odpowiedź właściciela:** „A” na pytanie o FA (przyjęcie obrazu `E01_SC09_FOTO_Aga_z_dziewczynkami_flash_v1.png`, Seedream 5 Flash, 0,018 USD). Evaluator: PWN (dziewczynki starsze i podobne, Aga nie kuca) — właściciel przyjął mimo uwag.
 - **Skutek:** FA zaakceptowane do ECHO-230 (wygląd przed wideo). UJ13-07 START rusza z FA jako referencją (nowa klatka, Flash wg ECHO-300); UJ13-09 START po przyjętej UJ13-07. Rozmiar docelowy FA i ścieżka — decyzja techniczna orkiestratora.
+
+## ECHO-308 — UJ13-07 START: Q = B, poprawka lokalna (2026-12-11)
+- **Odpowiedź właściciela:** „B” (poprawka lokalna, 0 USD) dla `E01_SC09_UJ13-07_start_flash_v1.png`: kciuk nad przyciskiem (zamiast przy lewej krawędzi), abażur lampki kopułkowy (zamiast stożkowego). Evaluator: PASS z dwiema wadami kosmetycznymi.
+- **Skutek:** retusz `_lokalny` (nowy plik, nie nadpisuje), potem Evaluator; UJ13-09 po przyjętej UJ13-07. Jeśli kciuk jako anatomia nie da się poprawić retuszem bez zniekształcenia — zgłaszam właścicielowi wybór (nowa runda 5.5), bez generowania na własną rękę.
