@@ -1,0 +1,23 @@
+{
+  "zadanie": "UJ9-07 r3: usuniecie pseudo-napisu z telebimu (retusz lokalny, 0 USD, bez generacji); ECHO-339: czytelny tekst to osobna warstwa",
+  "wejscie": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-07_START_5.5_r3.png",
+  "wejscie_sha256": "74cf60ae1f8805a95d12fcc19fb451d89919f40ed6a9eb3d0b2fecf06e78b476",
+  "wyjscie": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-07_START_5.5_r3_lokalny.png",
+  "wyjscie_sha256": "de2cc4e150ae2df83ce9c6d6175aa14a8c6296d447b89c12fa303c831dd4edcd",
+  "skrypt": "media/grafika_seedream/E01_sc7_sc8/retusz_UJ9-07_r3.py",
+  "bbox_maski_xyxy": [
+    813,
+    254,
+    1026,
+    321
+  ],
+  "piksele_maski": 10789,
+  "piksele_zmienione_razem": 10205,
+  "piksele_zmienione_poza_maska": 0,
+  "obraz_px": [
+    2560,
+    1440
+  ],
+  "metoda": "maska z ciemnych pikseli napisu, rozszerzona o 13 px, gladki obrys; tlo z normalizowanej konwolucji sasiedztwa; odtworzony szew paneli (interpolacja pionowa reszty) i linia wezlow sieci przy literze d (interpolacja wzdluz polilinii); ziarno z otoczenia; krawedz miekka tylko wewnatrz maski; bez rozmywania calej lacki; Marta i reszta kadru bez zmian",
+  "koszt_usd": 0
+}
