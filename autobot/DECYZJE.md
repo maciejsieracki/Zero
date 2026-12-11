@@ -2008,3 +2008,10 @@ Decyzje techniczne (ECHO-245):
 - **Dodatkowo przyjęte po Evaluatorze:** UJ9-04S r2 (PWN; drugi aparat usunięty, gest dłoni kosmetyczny), UJ9-09S r1_lokalny_v3 (PWN; kosmetyka).
 - **Koszt UJ9-04S r2:** 0,067 USD (licznik 2/3); razem z ECHO-302 płatne rundy po audycie sc. 8 = 0,343 USD; rejestr 13,225 USD.
 - **ODCZYT:** sc. 9 rusza wg ECHO-298 (klatki Z; UJ13-07/09 i klatki biura Very czekają na właściciela wg ECHO-296).
+
+## ECHO-304 — Scena 9, poprawki klatek Z: wyniki (2026-12-11)
+- **Podstawa:** ECHO-297/298/303.
+- **Przyjęte, nowa wersja zastępuje obowiązującą (Evaluator):** UJ13-02S v2_lokalny (PASS), UJ13-04S v1_lokalny (PWN), UJ13-11S v2_lokalny_v2 (PASS; odbicie usunięte; wcześniejszy v2_lokalny odrzucony PWN jako mglisty prostokąt), UJ13-01S v2 (PASS), UJ13-06S v2 (PASS), B2 v3 (PASS).
+- **Odrzucone, zostaje stara:** UJ13-10S v2 (PWN; skala Very prawie bez zmian, v1 pasuje geometrią do przyjętego KONIEC).
+- **Koszt płatnej rundy:** 0,228 USD (B2 0,051; UJ13-01/06/10S po 0,059 USD), rejestr 13,453 USD. Liczniki: B2 3/3 (wyczerpany), UJ13-01/06/10S 2/3.
+- **Otwarte w sc. 9:** UJ13-07, UJ13-09 (FA, ECHO-230, czekają na właściciela); UJ13-12 bez zmian (kosmetyka); kontrola spójności tła UJ13-01/03/06/08 względem B2 v3 (zalecenie Evaluatora).
