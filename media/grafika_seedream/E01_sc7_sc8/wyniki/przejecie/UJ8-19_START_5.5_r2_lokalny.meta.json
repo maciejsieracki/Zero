@@ -1,0 +1,18 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-19_START_5.5_r2.png",
+ "sha256_zrodlo": "b9a98549fa5e670e5a05c361d790e9a43ed12b1ffb435fbff89ff5009510774a",
+ "dawca_tekstury": "wyniki/przejecie/UJ8-01_START_5.5_r3_lokalny.png",
+ "sha256_dawca": "fe73d2a4409c5471b37aeddc0f502272c7ec6a4401cf06d98439607ac7919a72",
+ "wynik": "wyniki/przejecie/UJ8-19_START_5.5_r2_lokalny.png",
+ "sha256_wynik": "eddd281abe5ce8c2f90d1c0aa486e06428abf5c978d8254e207a0db7a574123a",
+ "metoda": "pas lewej sciany z UJ8-01 r3_lokalny (1:1) + korekta jasnosci/koloru z pasa x150-260 + miekka maska (x128-168, y1000-1030); bez drzwi",
+ "pikseli_zmienionych": 163184,
+ "poza_maska_roznica": 0,
+ "bbox_zmian": [
+  0,
+  0,
+  166,
+  1028
+ ],
+ "koszt_usd": 0
+}
