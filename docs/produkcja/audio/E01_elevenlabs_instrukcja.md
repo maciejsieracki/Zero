@@ -151,7 +151,7 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 - Tembr (A04, PROPOZYCJA REZYSERSKA): niższy, rozluźniony, pewny.
 - Język i akcent: polski „prawie bez akcentu” (SC L432); do córki także po polsku, bez napisów (zmiana SC w ECHO-318; było: norweski, SC L513-L517).
 - Opis źródłowy z A04 (EN, bez zmian): `Woman, about 35. Settled, lower, relaxed voice; fluent Polish with almost no accent; quick overlapping exchanges with a colleague; quiet certainty.`
-- **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Norwegian, speaking Polish. Woman, about 35. Good quality. Settled, lower, relaxed voice; fluent Polish with almost no accent; quick overlapping exchanges with a colleague; quiet certainty.`
+- **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Polish. Woman, about 35. Good quality. Settled, lower, relaxed voice; fluent Polish with almost no accent; quick overlapping exchanges with a colleague; quiet certainty.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P2-001 (8800 ms); E01-P2-016 (1700 ms).
 - Uwaga: Do córki (E01-P2-016) mówi po polsku, bez napisów (ECHO-318; było: po norwesku, SC L516, RG-02) — wariant NO dla P2-016 nieaktualny; dla bloku P3 bez zmian.
 
@@ -161,7 +161,7 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 - Tembr (A04, PROPOZYCJA REZYSERSKA): równy, głęboki, kontrolowany.
 - Język i akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); do córki także po polsku, bez napisów (ECHO-319; było: norweski, SC L711-L714).
 - Opis źródłowy z A04 (EN, bez zmian): `Woman, about 49. Level, controlled, low-mid voice; calm to the point of flatness; minimal accent; no raised volume, no tremor.`
-- **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Norwegian, speaking Polish. Woman, about 49. Good quality. Level, controlled, low-mid voice; calm to the point of flatness; minimal accent; no raised volume, no tremor.`
+- **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Polish. Woman, about 49. Good quality. Level, controlled, low-mid voice; calm to the point of flatness; minimal accent; no raised volume, no tremor.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P3-002 (1600 ms); E01-P3-023 (6800 ms); E01-P3-025 (1200 ms).
 - Uwaga: Akcent w SC: BRAK DANYCH (RG-04). W gabinecie także po polsku, bez napisów (ECHO-319; było: po norwesku, SC L714).
 
@@ -220,7 +220,7 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 - Tembr (A04, PROPOZYCJA REZYSERSKA): jasny, wysoki, dziecięcy; piskliwy z radości.
 - Język i akcent: po polsku, także do mamy, bez napisów (ECHO-318; było: norweski do mamy, SC L513); do taty: po polsku jak nagranie.
 - Opis źródłowy z A04 (EN, bez zmian): `Girl, 4–5. Bright, high, clear child's voice, bursting with excitement; short breathless phrases; Norwegian to her mother.`
-- **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Norwegian. Girl, 4-5. Good quality. Bright, high, clear child's voice, bursting with excitement; short breathless phrases.`
+- **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Polish. Girl, 4-5. Good quality. Bright, high, clear child's voice, bursting with excitement; short breathless phrases.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P2-015 (2700 ms); E01-P2-017 (2000 ms).
 - Uwaga: GŁOS DZIECKA: polityka ElevenLabs wobec generowania głosu dziecka NIEPOTWIERDZONA (sekcja 3.10); nie generuj przed odpowiedzią na Q4.
 

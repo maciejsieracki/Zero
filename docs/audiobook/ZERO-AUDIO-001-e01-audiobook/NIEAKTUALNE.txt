@@ -1,0 +1,4 @@
+NIEAKTUALNE: e01_audiobook.pdf
+Ten plik zawiera przestarzały zapis "po norwesku" (Vera i Aga, sc. 7); nie używać do nagrania (ECHO-318/319).
+Aktualny PDF: e01_audiobook_jezyk7.pdf (zgodny z e01_audiobook.md). Stary plik zachowany, nie usunięty (reguła: nie usuwać zatwierdzonych).
+Wyjątek norweski: tylko sc. 1, szept "Nå er alt over." (ECHO-109).
