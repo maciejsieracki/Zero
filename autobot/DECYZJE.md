@@ -2308,3 +2308,7 @@ Decyzje techniczne (ECHO-245):
 
 ## ECHO-369 — P22/P23 (2026-12-11)
 - P22 = A: lab W3 — retusz lokalny narożnika (usunięcie szarego segmentu blatu przy ścianie drzwi), bez 4. rundy płatnej. P23 = A: biurko i szafki lab W4 SZARE (blat i korpusy); klatki W1 (UJ8-19) i UJ8-11 mają beżowy blat i brązowe korpusy — do przemalowania lokalnie w klatkach referencyjnych i w ujęciach filmu (decyzja właściciela; ECHO-358 „szare biurko”).
+
+## ECHO-370 — scena 7: przeskok ok. 1:27, cięcie do ujęcia na Marka ok. 1:28 (2026-12-11)
+- **Słowa właściciela:** „Około minuty dwadzieścia siedem sekund jest przeskok, odciąłbym go w momencie przeskoku, bo nagle w jednej sekundzie jest trochę inne ujęcie, w drugie jest trochę inne i taki widać przeskok jakby Matrixa, dlatego najlepiej byłoby to uciąć w tym momencie, kiedy jest przeskok i zacząć od kolejnego ujęcia już na Marka, który jest w okolicy 1:28. Wystarczyłoby wycięcie tego przeskoku. Widać, że było to dogrywane.”
+- **ODCZYT ORKIESTRATORA:** wyciąć sam przeskok (kilka klatek) na styku dwóch ujęć w scenie 7 ok. 1:27 i przejść twardym cięciem do ujęcia na Marka ok. 1:28; dźwięk przycięty tak, by synchronizacja mowy nie przesunęła się (do sprostowania jednym zdaniem, jeśli intencja inna). Dotyczy v11b (i następnych). Zgłoszenie o rozjeździe mowy z obrazem (diagnoza w toku) może mieć ten sam związek.
