@@ -9,6 +9,10 @@
 # Wynik:    media/E01_sc7/montaz/E01_SCENA07_v1_bez_napisu.mp4 i E01_SCENA07_v1.mp4 (napis czasu, narzedzia/napis_czasu.sh)
 # Napis:    "WARSAW. 29 YEARS AGO", 0,5-4,5 s, lewy dolny rog (KARTY_UJEC_P2.md A0.1, ECHO-151/152).
 #
+# Mapowanie klipow lokalnych: media/E01_sc7/montaz/mapowanie_klipow_lokalnych.json (ID -> <ID>_lokalny_v1.mp4, poprawka 0 USD,
+#            lokalne_poprawki_sc7.py). Plik mapowania jest opcjonalny; brak = oryginaly. Mapowany plik musi miec zgodny SHA-256
+#            z .meta.json, inaczej blad. Oryginalow nie nadpisujemy.
+#
 # --dry-run: bez klipow sprawdza os (suma in-out = dlugosc osi = ffprobe audio, tolerancja 1 klatka), zgodnosc spec z osia,
 #            okna mowy wewnatrz ujec, poziom mowy i TP miksu, odbiory klatek (BR.odbior: wiersz zamkniecia, plik, pelny SHA; brak odbioru = blad) i liste plikow klipow.
 #            Brak klipow = OCZEKUJE (nie blad). Kod 0, gdy wszystkie kontrole osi/spec/audio przechodza.
@@ -28,6 +32,25 @@ E = os.environ
 TRYB, KAT, FPS, LUFS_CEL, LUFS_TOL, TP_MAX, MB_MAX = E['TRYB'], E['KAT'], 24, -20.5, 0.5, -1.0, 90
 FR = 1.0 / FPS
 bledy, uwagi = [], []
+import hashlib
+MAP = {}
+_mp = os.path.join(KAT, 'montaz', 'mapowanie_klipow_lokalnych.json')
+if os.path.isfile(_mp):
+    MAP = json.load(open(_mp, encoding='utf-8')).get('mapowanie', {})
+
+
+def plik_klipu(cid):
+    """Sciezka klipu: mapowanie lokalne (z weryfikacja SHA wg .meta.json) albo oryginal."""
+    nazwa = cid.replace('/', '-')
+    if cid in MAP:
+        p = os.path.join(KAT, 'wideo', MAP[cid])
+        if os.path.isfile(p):
+            meta = json.load(open(p[:-4] + '.meta.json', encoding='utf-8'))
+            if hashlib.sha256(open(p, 'rb').read()).hexdigest() != meta['wynik_sha256']:
+                bledy.append(f'{cid}: SHA klipu lokalnego != meta')
+            return p
+        bledy.append(f'{cid}: mapowanie wskazuje brak pliku {MAP[cid]}')
+    return os.path.join(KAT, 'wideo', nazwa + '.mp4')
 
 
 def run(cmd):
@@ -115,7 +138,7 @@ for c in spec['clips']:
                     bledy.append(f"{c['id']} {rola}: klatka z FAIL jako wejscie")
             if not os.path.isfile(os.path.join(KAT, k['plik'])):
                 bledy.append(f"{c['id']} {rola}: brak pliku {k['plik']}")
-    plik = os.path.join(KAT, 'wideo', c['id'].replace('/', '-') + '.mp4')
+    plik = plik_klipu(c['id'])
     jest = os.path.isfile(plik)
     if not jest:
         brak.append(plik)
@@ -133,7 +156,7 @@ if brak:
     sys.exit(f'brak {len(brak)} klipow - montaz niemozliwy (uzyj --dry-run)')
 wej, filt = [], ''
 for n, (c, u) in enumerate(zip(spec['clips'], uj)):
-    wej += ['-i', os.path.join(KAT, 'wideo', c['id'].replace('/', '-') + '.mp4')]
+    wej += ['-i', plik_klipu(c['id'])]
     filt += (f"[{n}:v]fps={FPS},trim=start_frame={u['in_klatka']}:end_frame={u['out_klatka']},setpts=PTS-STARTPTS,"
              f"scale=854:480,setsar=1,format=yuv420p[v{n}];")
 N = len(uj)

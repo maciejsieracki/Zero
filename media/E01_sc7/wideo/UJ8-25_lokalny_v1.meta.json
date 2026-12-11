@@ -1,0 +1,31 @@
+{
+ "id": "UJ8-25",
+ "typ": "lokalna poprawka (0 USD): zamrozenie klatki, bez nowej generacji",
+ "zrodlo": "UJ8-25.mp4",
+ "zrodlo_sha256": "9a950bbc61798c1e2eb4da622a9f2c35328d71b520ee414523f804836d3c31fe",
+ "wynik": "UJ8-25_lokalny_v1.mp4",
+ "wynik_sha256": "716253ad9fb16ee7e6eb147aa27a52228a49310fadd2876dd9ebd5a1a6aa2669",
+ "ciecie": {
+  "zamrozona_klatka_zrodla": 112,
+  "zamrozona_klatka_s": 4.6667,
+  "klatek_wyniku": 124,
+  "dlugosc_s": 5.1667,
+  "opis": "twarde ciecie do innej kuchni na klatce 113 (4,7083 s); zamrozona ostatnia czysta klatka 112; dlugosc = out montazu 5,1667 s"
+ },
+ "zrodlo_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "7.041667",
+  "nb_read_frames": "169"
+ },
+ "wynik_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "5.166667",
+  "nb_read_frames": "124"
+ },
+ "audio": false,
+ "uwaga": "caly klip to jedna nieruchoma klatka (brak ruchu); ocena: niezaleznie, FC"
+}

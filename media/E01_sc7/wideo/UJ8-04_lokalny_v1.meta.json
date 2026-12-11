@@ -1,0 +1,31 @@
+{
+ "id": "UJ8-04",
+ "typ": "lokalna poprawka (0 USD): zamrozenie klatki, bez nowej generacji",
+ "zrodlo": "UJ8-04.mp4",
+ "zrodlo_sha256": "7ba22246e48d17356927df4ae06ee3af3f043ebe89c54b5cba23228876c1b63a",
+ "wynik": "UJ8-04_lokalny_v1.mp4",
+ "wynik_sha256": "940309f54a9c8857d8847fa70fd23cd4b84c3f809d797c025f49c36a50152151",
+ "ciecie": {
+  "zamrozona_klatka_zrodla": 171,
+  "zamrozona_klatka_s": 7.125,
+  "klatek_wyniku": 211,
+  "dlugosc_s": 8.7917,
+  "opis": "twarde ciecie do innego pokoju na klatce 172 (7,1667 s); zamrozona ostatnia czysta klatka 171; dlugosc = out montazu 8,7917 s"
+ },
+ "zrodlo_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "10.041667",
+  "nb_read_frames": "241"
+ },
+ "wynik_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "8.791667",
+  "nb_read_frames": "211"
+ },
+ "audio": false,
+ "uwaga": "caly klip to jedna nieruchoma klatka (brak ruchu); ocena: niezaleznie, FC"
+}

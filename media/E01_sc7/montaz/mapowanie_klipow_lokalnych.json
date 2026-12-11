@@ -1,0 +1,9 @@
+{
+ "opis": "Mapowanie ID ujecia -> klip lokalny (0 USD, zamrozenie klatki). Wynik lokalne_poprawki_sc7.py; SHA w .meta.json. Status: niezatwierdzone do czasu EVAL i FC (ECHO-314).",
+ "mapowanie": {
+  "UJ8-01": "UJ8-01_lokalny_v1.mp4",
+  "UJ8-04": "UJ8-04_lokalny_v1.mp4",
+  "UJ8-19": "UJ8-19_lokalny_v1.mp4",
+  "UJ8-25": "UJ8-25_lokalny_v1.mp4"
+ }
+}

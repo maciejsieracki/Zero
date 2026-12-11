@@ -1,0 +1,31 @@
+{
+ "id": "UJ8-19",
+ "typ": "lokalna poprawka (0 USD): zamrozenie klatki, bez nowej generacji",
+ "zrodlo": "UJ8-19.mp4",
+ "zrodlo_sha256": "b6835d5ed2ec9207be81737011b2b8b7e1688d8fa8db8f3e0e05efa95f7c375d",
+ "wynik": "UJ8-19_lokalny_v1.mp4",
+ "wynik_sha256": "74cec53a5c37956b0a0c433e2eff9c5620e2cf485fa6a45f1ea6dccce68130fc",
+ "ciecie": {
+  "zamrozona_klatka_zrodla": 0,
+  "zamrozona_klatka_s": 0.0,
+  "klatek_wyniku": 97,
+  "dlugosc_s": 4.0417,
+  "opis": "karta: nieruchomo; wada (kreska) od ok. 1,2 s; zamrozona klatka START (klatka 0)"
+ },
+ "zrodlo_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "4.041667",
+  "nb_read_frames": "97"
+ },
+ "wynik_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "4.041667",
+  "nb_read_frames": "97"
+ },
+ "audio": false,
+ "uwaga": "caly klip to jedna nieruchoma klatka (brak ruchu); ocena: niezaleznie, FC"
+}
