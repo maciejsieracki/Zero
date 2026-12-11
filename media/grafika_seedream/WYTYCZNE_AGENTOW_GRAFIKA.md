@@ -33,3 +33,6 @@ Do wklejenia w prompt. Wpisy BG-xxx: `REJESTR_BLEDOW_GENERACJI_sc7_sc8.md`, `REJ
 - Odpowiedź typu "okej, super" bez litery wyboru odczytaj jawnie i zapisz odczyt (BG-528).
 - Start generacji tylko po jawnym "odblokowane"; przy ON HOLD nie generuj (BG-523).
 - Ocenę zleca niezależnemu Evaluatorowi; FC sprawdza EVAL (BG-525).
+
+## Drzwi (karta i prompt)
+Podaj: stronę klamki i stronę zawiasów (przeciwną niż klamka), kierunek otwarcia (do wnętrza / na zewnątrz; krawędź z klamką idzie ku osobie ciągnącej), którą ręką otwiera i zamyka oraz ruch ręki i ciała. Gdy scena nie wymaga ruchu skrzydła, tnij na drzwi otwarte lub zamknięte. Szczegóły: skill `zero-budowanie-scenariuszy` §12.

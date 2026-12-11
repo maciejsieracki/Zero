@@ -82,3 +82,11 @@ Wzór: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (UJ16-02) oraz `KARTY_UJEC_P2
 - **Właściciel:** wygląd (postacie, miejsca, kadry, styl, nowy kanon wyglądu), zmiany w scenariuszu, pieniądze, prawo, zakres.
 - **Orkiestrator i operator (informują, nie pytają):** wszystko techniczne: model, długości, okna, poziomy, kolejność, sposób wykonania, wybór wariantu najlepiej zachowującego ciągłość po 3 rundach.
 - Rundę poprawkową uzasadnia tylko niespójność pomieszczenia, wada anatomii lub nierozpoznawalna postać; reszta to uwagi kosmetyczne. Najpierw retusz lokalny (ECHO-309).
+
+## 12. Opis drzwi (obowiązkowy, po uwadze właściciela do UJ8-18)
+Drzwi generator odwraca i łamie fizykę najczęściej. Każda karta i prompt z drzwiami podaje:
+- po której stronie kadru klamka i po której zawiasy (klamka po prawej ⇒ zawiasy po lewej i odwrotnie; zawiasy zawsze po stronie przeciwnej niż klamka);
+- kierunek otwarcia (do wnętrza / na zewnątrz): skrzydło obraca się wokół zawiasów, a krawędź z klamką odchyla się od framugi ku osobie ciągnącej drzwi do siebie;
+- którą ręką postać otwiera i którą zamyka (zamykając z drugiej strony zwykle drugą ręką), ruch ręki (naciska klamkę, ciągnie, puszcza) i ciała (krok, obrót) z sekundami;
+- stan drzwi na START i KONIEC.
+Gdy scena nie wymaga pokazania ruchu skrzydła, nie pokazuj go: tnij na drzwi już otwarte lub zamknięte, postać wychodzi poza kadrem, dźwięk drzwi spoza kadru (wariant zastępczy). Bez przesady: nie unikaj drzwi całkiem, tylko opisuj je precyzyjnie. Kontrola klipu: klatki co 0,1–0,2 s w czasie ruchu skrzydła; zła strona zawiasów to wada PWN do poprawki lokalnej (cięcie przed ruchem i po nim), a dopiero potem regeneracji.

@@ -1,0 +1,16 @@
+{
+ "id": "UJ8-18",
+ "typ": "lokalna poprawka drzwi v1 (0 USD): cieto z pominieciem ruchu skrzydla, bez nowej generacji",
+ "zrodlo": "UJ8-18.mp4",
+ "zrodlo_sha256": "234bd56ab612cd280b102365b45594c816b7d23320de58e0ef25b9b725bc9aa3",
+ "wynik": "UJ8-18_lokalny_v1.mp4",
+ "wynik_sha256": "c796bdcd8fbee8914db6ffbc4e6934d4f37dd88cef0d20bcb8a14e277b5d1493",
+ "podzial": {
+  "zywe_A": "0-41",
+  "ciecie": "twarde",
+  "zywe_B": "105-120",
+  "przytrzymanie_klatek": 62,
+  "klatek_wyniku": 120
+ },
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314); wymaga mapowania v4 i montazu, nie wlaczone"
+}
