@@ -27,3 +27,11 @@ ECHO-171 Q18 B (muzyka tak, 50 %) kontra opis muzyki (nie). Rekomendacja: BEZ mu
 
 ## Ograniczenia
 Nic nie odsluchano; tlo to jedno 12-sekundowe nagranie, potrzebny odsluch (powtarzalnosc, szum po +25,5 dB). UJ13-06 nadal oryginal (FAIL obrazu).
+
+## C) Wygenerowane efekty (Operator, runda R2; 61 kr wg naglowkow, 1 wywolanie na efekt)
+Skrypt `dzwiek/gen_efekty_sc9.py`, log `dzwiek/efekty_sc9_koszt_log.json`. Prompty (EN, `prompt_influence` 0,5):
+1. `S9_klik_touchpada_v1.mp3`, 1 s: "One single very quiet click of a laptop touchpad in a quiet room. No voices, no music."
+2. `S9_oddech_cichy_v1.mp3`, 2 s: "Very quiet slow breath of an adult woman, through the nose, close, subtle. No voices, no music."
+3. `S9_telefon_z_blatu_v1.mp3`, 1,5 s: "A smartphone lifted off a wooden desk, soft small scrape. No voices, no music."
+4. `S9_wdech_ledwo_v1.mp3`, 1 s: "One faint inhale of an adult woman, barely audible. No voices, no music."
+Niezatwierdzone, nieodsluchane.

@@ -217,6 +217,34 @@ class Generator(unittest.TestCase):
                 Z.main()
         self.assertIn('--limit-usd', str(e.exception))
 
+    def test_sufiks_zly_format_odmowa_przed_siecia(self):
+        for z in ('r2', '_r0', '_r10', '_x', ''):
+            with mock.patch('urllib.request.urlopen', side_effect=AssertionError('siec!')):
+                with self.assertRaises(SystemExit) as e:
+                    Z.generuj(self.spec(), ['UJ13-06'], 1.0, z)
+            self.assertIn('--sufiks', str(e.exception))
+
+    def test_sufiks_istniejacy_plik_odmowa_bez_nadpisania(self):
+        with mock.patch('os.path.exists', return_value=True), \
+             mock.patch('urllib.request.urlopen', side_effect=AssertionError('siec!')):
+            with self.assertRaises(SystemExit) as e:
+                Z.generuj(self.spec(), ['UJ13-06'], 1.0, '_r2')
+        self.assertIn('juz istnieje', str(e.exception))
+
+    def test_dopisek_tylko_przy_sufiksie(self):
+        k = [x for x in self.spec()['clips'] if x['id'] == 'UJ13-06'][0]
+        self.assertEqual(Z.tekst_klipu(k), k['prompt_en']['ANIME'])
+        self.assertIn('exactly ONE phone', Z.tekst_klipu(k, '_r2'))
+        k5 = [x for x in self.spec()['clips'] if x['id'] == 'UJ13-05'][0]
+        self.assertEqual(Z.tekst_klipu(k5, '_r2'), k5['prompt_en']['ANIME'])
+
+    def test_main_przekazuje_sufiks(self):
+        with mock.patch.object(Z, 'generuj') as g, \
+             mock.patch('sys.argv', ['x', '--generuj', 'UJ13-06', '--sufiks', '_r2', '--limit-usd', '0.35']), \
+             mock.patch('sys.stdout', new_callable=io.StringIO):
+            Z.main()
+        self.assertEqual(g.call_args[0][3], '_r2')
+
     def test_brak_przelacznika_audio_z_generatora(self):
         src = open(os.path.join(H, 'zbuduj_spec_sc9.py'), encoding='utf-8').read()
         self.assertNotIn('audio-echo218', src)

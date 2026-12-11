@@ -313,8 +313,29 @@ def buduj():
     return klipy
 
 
-def generuj(spec, ids, limit):
+# Regeneracja _rN: wynik do wideo/<ID>_rN.*, oryginalu NIE ruszamy; dopisek do promptu tylko przy --sufiks.
+DOPISEK_R = {
+    'UJ13-06': ('Vera lifts exactly ONE phone from the desk; no second phone remains on the desk at any moment. The lifted '
+                'phone shows its BACK side to the camera, its screen facing Vera, and her hand does not cover the other '
+                'phone area or any second phone.'),
+}
+
+
+def sufiks_ok(sufiks):
+    return sufiks is None or re.fullmatch(r'_r[1-9]', sufiks) is not None
+
+
+def tekst_klipu(k, sufiks=None):
+    t = k['prompt_en']['ANIME']
+    if sufiks and k['id'] in DOPISEK_R:
+        t += ' ' + DOPISEK_R[k['id']]
+    return t
+
+
+def generuj(spec, ids, limit, sufiks=None):
     """PLATNE. Wywolywane wylacznie z flaga --generuj. Klucz: proxy (Bearer proxy-injected). generate_audio zawsze false."""
+    if not sufiks_ok(sufiks):
+        sys.exit(f'--sufiks musi miec postac _r1.._r9, jest {sufiks!r} - odmowa')
     if not ids:
         sys.exit('--generuj wymaga jawnych ID ujec (np. UJ13-05); bez ID zadne zadanie nie startuje')
     wyb = [k for k in spec['clips'] if k['id'] in ids]
@@ -326,6 +347,12 @@ def generuj(spec, ids, limit):
         for p in odm:
             print(' -', p)
         sys.exit(2)
+    if sufiks:   # nigdy nie nadpisujemy: istniejacy wynik _rN = odmowa przed siecia
+        for k in wyb:
+            for rozsz in ('.mp4', '.task.json'):
+                f = os.path.join(H, 'wideo', k['id'].replace('/', '-') + sufiks + rozsz)
+                if os.path.exists(f):
+                    sys.exit(f'{os.path.basename(f)} juz istnieje - odmowa (bez nadpisywania)')
     koszt = sum(k['duration_s'] for k in wyb) * USD_S
     if koszt > limit + 1e-9:
         sys.exit(f'koszt {koszt:.2f} USD > limit {limit:.2f} USD - odmowa')
@@ -338,7 +365,7 @@ def generuj(spec, ids, limit):
         return {'type': 'image_url', 'image_url': {'url': 'data:image/png;base64,' + b}, 'role': role}
 
     for k in wyb:
-        content = [{'type': 'text', 'text': k['prompt_en']['ANIME']}, img(k['first_frame'], 'first_frame')]
+        content = [{'type': 'text', 'text': tekst_klipu(k, sufiks)}, img(k['first_frame'], 'first_frame')]
         if k['last_frame']:
             content.append(img(k['last_frame'], 'last_frame'))
         body = {'model': k['model'], 'content': content, 'resolution': k['resolution'], 'ratio': k['ratio'],
@@ -352,11 +379,12 @@ def generuj(spec, ids, limit):
             r = json.load(urllib.request.urlopen(urllib.request.Request(BASE + '/' + tid, headers=hdr), timeout=60))
             if r.get('status') in ('succeeded', 'failed', 'cancelled', 'expired'):
                 break
-        with open(os.path.join(H, 'wideo', k['id'] + '.task.json'), 'w') as f:
+        nazwa = k['id'].replace('/', '-') + (sufiks or '')
+        with open(os.path.join(H, 'wideo', nazwa + '.task.json'), 'w') as f:
             json.dump(r, f, ensure_ascii=False, indent=1)
         if r.get('status') != 'succeeded':
             sys.exit(f'{k["id"]}: {r.get("status")}')
-        urllib.request.urlretrieve(r['content']['video_url'], os.path.join(H, 'wideo', k['id'] + '.mp4'))
+        urllib.request.urlretrieve(r['content']['video_url'], os.path.join(H, 'wideo', nazwa + '.mp4'))
         print(k['id'], 'OK', flush=True)
 
 
@@ -394,7 +422,8 @@ def main():
             ids.append(x)
         if '--limit-usd' not in a:
             sys.exit('--generuj wymaga --limit-usd KWOTA (zgoda wlasciciela)')
-        generuj(spec, ids, float(a[a.index('--limit-usd') + 1]))
+        suf = a[a.index('--sufiks') + 1] if '--sufiks' in a else None
+        generuj(spec, ids, float(a[a.index('--limit-usd') + 1]), suf)
     else:
         print('bez flagi --generuj: zadnych zadan sieciowych')
 

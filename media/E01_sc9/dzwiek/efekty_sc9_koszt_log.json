@@ -1,0 +1,51 @@
+{
+ "limit_kredytow": 80,
+ "stawka_szacunek_kr_s": 11,
+ "pozycje": [
+  {
+   "plik": "S9_klik_touchpada_v1.mp3",
+   "prompt": "One single very quiet click of a laptop touchpad in a quiet room. No voices, no music.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "endpoint": "sound-generation",
+   "licznik_przed": 53492,
+   "licznik_po": 53492,
+   "kredyty_licznik": 0,
+   "naglowek_koszt": "11"
+  },
+  {
+   "plik": "S9_oddech_cichy_v1.mp3",
+   "prompt": "Very quiet slow breath of an adult woman, through the nose, close, subtle. No voices, no music.",
+   "duration_seconds": 2.0,
+   "prompt_influence": 0.5,
+   "endpoint": "sound-generation",
+   "licznik_przed": 53492,
+   "licznik_po": 53492,
+   "kredyty_licznik": 0,
+   "naglowek_koszt": "22"
+  },
+  {
+   "plik": "S9_telefon_z_blatu_v1.mp3",
+   "prompt": "A smartphone lifted off a wooden desk, soft small scrape. No voices, no music.",
+   "duration_seconds": 1.5,
+   "prompt_influence": 0.5,
+   "endpoint": "sound-generation",
+   "licznik_przed": 53492,
+   "licznik_po": 53492,
+   "kredyty_licznik": 0,
+   "naglowek_koszt": "17"
+  },
+  {
+   "plik": "S9_wdech_ledwo_v1.mp3",
+   "prompt": "One faint inhale of an adult woman, barely audible. No voices, no music.",
+   "duration_seconds": 1.0,
+   "prompt_influence": 0.5,
+   "endpoint": "sound-generation",
+   "licznik_przed": 53492,
+   "licznik_po": 53492,
+   "kredyty_licznik": 0,
+   "naglowek_koszt": "11"
+  }
+ ],
+ "kredyty_razem": 0
+}
