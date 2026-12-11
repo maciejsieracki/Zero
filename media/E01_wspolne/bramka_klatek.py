@@ -12,6 +12,10 @@ Klip przechodzi do zadania platnego tylko, gdy:
       klatka|plik|werdykt: A/PWN/PASS, nazwa pliku zgodna, rola S/K zgodna) + pelny SHA-256 przypiety w ODBIORY, rowny SHA
       pliku i wystepujacy w zrodle (meta/EVAL/RAPORT). Klatka spoza ODBIORY albo z innym SHA = ODMOWA (zadne pole spec
       tego nie zmienia). Opis: media/E01_sc7/BRAMKA_SC7_ROZSZERZENIE.md.
+  (5) ROZSZERZENIE SC8 (temat SC8-WIDEO-PRZYG): 17 klatek sc. 8 (UJ9) spoza STATUS sek. A ma odbior z SC8_ZAMKNIECIE.md (wiersz
+      klatka|plik|werdykt: PASS/PWN/CLEAR, pierwszy token komorki pliku == nazwa pliku bez rozszerzenia, rola START/KONIEC
+      zgodna) + pelny SHA-256 przypiety w ODBIORY (rowny SHA pliku i wystepujacy w zrodle). UJ9-15 i UJ9-17 maja odbior
+      ze STATUS sek. A (bez zmian). Opis: media/E01_sc8/BRAMKA_SC8_ROZSZERZENIE.md.
 Modul tylko czyta pliki; nie wykonuje zadan sieciowych.
 """
 import hashlib, os, re
@@ -22,6 +26,7 @@ W = 'media/grafika_wyniki/E01_sc7_sc8/'
 A = 'media/grafika_api/'
 
 SC7_ZAMKNIECIE = 'media/grafika_seedream/E01_sc7_sc8/SC7_ZAMKNIECIE.md'
+SC8_ZAMKNIECIE = 'media/grafika_seedream/E01_sc7_sc8/SC8_ZAMKNIECIE.md'
 PRZ = 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/'
 
 
@@ -29,6 +34,13 @@ def _zam(kod, plik, sha256, zrodlo):
     """Wpis odbioru z SC7_ZAMKNIECIE (kod np. '05-06S', '07K'); sha = sha256 = pelny SHA-256 przypiety."""
     return dict(plik=plik, sha=sha256, sha256=sha256, zrodlo=zrodlo, zamkniecie=kod,
                 opis=f'SC7_ZAMKNIECIE (ECHO-301) wiersz {kod}; SHA w {os.path.basename(zrodlo)}')
+
+
+
+def _zam8(kod, plik, sha256, zrodlo):
+    """Wpis odbioru z SC8_ZAMKNIECIE (kod np. '03 KONIEC', '11/12 START'); sha = sha256 = pelny SHA-256 przypiety."""
+    return dict(plik=plik, sha=sha256, sha256=sha256, zrodlo=zrodlo, zamkniecie=kod, dok='sc8',
+                opis=f'SC8_ZAMKNIECIE (ECHO-303) wiersz {kod}; SHA w {os.path.basename(zrodlo)}')
 
 
 # Blokady twarde (kod, nie karta): zdjecie wymaga zmiany kodu i zgody. UJ8-09: decyzja Q25 wlasciciela (otwarta).
@@ -98,6 +110,27 @@ ODBIORY.update({
  ('UJ8-29', 'start'): _zam('29S', PRZ + 'UJ8-29_START_5.5_r1.png', 'ad421a525dae4f123c96dc8a40785cb4170286466ceb4808965630e61c0da187', 'media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json'),
 })
 
+# SC8-WIDEO-PRZYG: 17 klatek sc. 8 (UJ9) z SC8_ZAMKNIECIE.md (UJ9-15 i UJ9-17 sa wyzej, ze STATUS sek. A).
+ODBIORY.update({
+ ('UJ9-01', 'start'): _zam8('01 START', PRZ + 'UJ9-01_START_5.5_r3.png', '244930a9ad85802a2a026624ab511efde1374c94957fa9897344fcdfbb6e9f79', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-01_START_5.5_r3.meta.json'),
+ ('UJ9-02', 'start'): _zam8('02 START', PRZ + 'UJ9-02_START_5.5_r3.png', 'a186fe75b48808a9c320ee89f5320f38ee31798d9c6f59126e20d1036e3f776a', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-02_START_5.5_r3.meta.json'),
+ ('UJ9-03', 'start'): _zam8('03 START', PRZ + 'UJ9-03_START_5.5_r1_lokalny.png', '35421234ad834867eea1382a27b2fa7c287c829a5abd464ea6584c1adf8e5214', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-03_START_5.5_r1_lokalny.meta.json'),
+ ('UJ9-03', 'koniec'): _zam8('03 KONIEC', PRZ + 'UJ9-03_KONIEC_5.5_r2.png', '1793247ecba3151d9b65ff37ec86b285cd6b9431530f1e4513a8041a8124ccfe', 'media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json'),
+ ('UJ9-04', 'start'): _zam8('04 START', PRZ + 'UJ9-04_START_5.5_r2.png', '39d2824ff713543cc2e70a9ae48c95da3c1c76c9682596528b3b4b48660f8e53', 'media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json'),
+ ('UJ9-05', 'start'): _zam8('05 START', PRZ + 'UJ9-05_START_5.5_r1.png', '3a86b0408b30807d4f5ec82a7b4c28692f3c43df3fd3a36362f2744af59e8bdf', 'media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json'),
+ ('UJ9-06', 'start'): _zam8('06 START', PRZ + 'UJ9-06_START_5.5_r3.png', '6985a846e180f5198bdda8b25cab0002d607c28e1fa9c53c7c2c5e450e12a8f9', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-06_START_5.5_r3.meta.json'),
+ ('UJ9-07', 'start'): _zam8('07 START', PRZ + 'UJ9-07_START_5.5_r2_lokalny.png', '724c47d2a967f1711683ff32b6658974fcac098f99edd278cbc3b4b23dfc993d', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-07_START_5.5_r2_lokalny.meta.json'),
+ ('UJ9-08', 'start'): _zam8('08 START', PRZ + 'UJ9-08_START_5.5_r3_lokalny_v2.png', '75c938ce75d262bbedc8b8d5c805dcc645858a49d0ec854d78540c3b679c91fa', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-08_START_5.5_r3_lokalny_v2.meta.json'),
+ ('UJ9-08', 'koniec'): _zam8('08 KONIEC', PRZ + 'UJ9-08_KONIEC_5.5_r2.png', 'a5fd1d2a7bb70ed1fa16775e855efcfdd4590550bf03d5439c4d1318213d5d88', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-08_KONIEC_5.5_r2.meta.json'),
+ ('UJ9-09', 'start'): _zam8('09 START', PRZ + 'UJ9-09_START_5.5_r1_lokalny_v3.png', '00cd5b919e39d61062f3e99430371970f31e2dd03e9d4c09cf9954dc4210a160', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-09_START_5.5_r1_lokalny_v3.meta.json'),
+ ('UJ9-10', 'start'): _zam8('10 START', PRZ + 'UJ9-10_START_5.5_r1.png', '316530570a98e744fc7b62904ef156843c3b5a2e396282cbdcb346637bf492f4', 'media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json'),
+ ('UJ9-11/12', 'start'): _zam8('11/12 START', PRZ + 'UJ9-11-12_START_5.5_r1.png', 'c5ccc1acbec57d7ef41fc095cf2e49b30e6d51fd5d0c7303c6d07c3336b064e4', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-11-12_START_5.5_r1.meta.json'),
+ ('UJ9-13', 'start'): _zam8('13 START', PRZ + 'UJ9-13_START_5.5_r2.png', 'e230374e2de04db2a1e1b195ad895ece9ab9066065289bb092d1e1e8d03a60f6', 'media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json'),
+ ('UJ9-14', 'start'): _zam8('14 START', PRZ + 'UJ9-14_START_5.5_r1_lokalny.png', '8346eb207cfdb3456005c54d1f7619fd44dfddec2f65121990f3de752f476370', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_START_5.5_r1_lokalny.meta.json'),
+ ('UJ9-14', 'koniec'): _zam8('14 KONIEC', PRZ + 'UJ9-14_KONIEC_5.5_r2_lokalny.png', '799a0f9be623b19460990df403d2003f26e87d016a185d154fc905abab3cc8b3', 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_KONIEC_5.5_r2_lokalny.meta.json'),
+ ('UJ9-16', 'start'): _zam8('16 START', PRZ + 'UJ9-16_START_5.5_r2.png', 'c28690cc3abd57f3be2c8e80f2a5434cf26dccd87abc9d888b2d4e5ea11c2748', 'media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json'),
+})
+
 # sha256 = pelny SHA-256 policzony z pliku na dysku (BRAMKA-ODBIORY-SYNC r1); bramka wymaga rownosci z plikiem.
 # status_wpis (opcjonalnie): gdy ID nie stoi w PIERWSZEJ komorce wiersza STATUS sek. A, wymagany jest wiersz sek. A
 # zawierajacy ID ORAZ dokladnie ten tekst (UJ8-10: komorka 3 wiersza eksportow HD).
@@ -154,8 +187,28 @@ def status_sek_a_wiersze():
             if ln.startswith('|') and not ln.startswith('|---') and not ln.startswith('| Klatka')]
 
 
+def odbior_zamkniecie_sc8(uid, rola, w):
+    """None albo powod. Wiersz tabeli SC8_ZAMKNIECIE (`| 03 KONIEC | plik (uwagi) | PWN |`): klatka == w['zamkniecie'],
+    pierwszy token komorki pliku == nazwa pliku wpisu bez rozszerzenia, werdykt PASS/PWN/CLEAR (FAIL i inne = odmowa)."""
+    kod = w['zamkniecie']
+    if not kod.endswith({'start': ' START', 'koniec': ' KONIEC'}[rola]):
+        return f'{uid} {rola}: kod klatki {kod} nie odpowiada roli'
+    stem = os.path.splitext(os.path.basename(w['plik']))[0]
+    for ln in _txt(SC8_ZAMKNIECIE).splitlines():
+        c = [x.strip() for x in ln.strip().strip('|').split('|')]
+        if len(c) == 3 and c[0] == kod:
+            if c[1].split()[0] != stem:
+                return f'{uid} {rola}: plik {stem} != plik w {SC8_ZAMKNIECIE} wiersz {kod} ({c[1]})'
+            if not re.match(r'(PASS|PWN|CLEAR)(?![A-Za-z])', c[2]):
+                return f'{uid} {rola}: werdykt {c[2]!r} w {SC8_ZAMKNIECIE} nie jest odbiorem (PASS/PWN/CLEAR)'
+            return None
+    return f'{uid} {rola}: brak wiersza {kod} w {SC8_ZAMKNIECIE}'
+
+
 def odbior_zamkniecie(uid, rola, w):
     """None albo powod. Wiersz SC7_ZAMKNIECIE: klatka == w['zamkniecie'], plik == nazwa pliku wpisu, werdykt A/PWN/PASS."""
+    if w.get('dok') == 'sc8':
+        return odbior_zamkniecie_sc8(uid, rola, w)
     kod = w['zamkniecie']
     if not kod.endswith({'start': 'S', 'koniec': 'K'}[rola]):
         return f'{uid} {rola}: kod klatki {kod} nie odpowiada roli'

@@ -65,6 +65,16 @@ ROOM = ('The room stays exactly as in the first frame (never mirrored): ONE larg
         'Marta\'s desk (its empty chair stands about 0.5 m out from the desk, facing it, and nobody moves it); nobody in the '
         'background stands up, walks, enters or leaves; nobody in the background looks like Marta, Tomek or the duty '
         'officer; the glass door stays CLOSED. ')
+# Krotsze warianty ROOM i PHONE dla UJ9-03 i UJ9-04 (pelne wersje dawaly 721 i 709 slow, limit 650: BG-522/503).
+# Tresc ta sama co w ROOM/PHONE, bez powtorzen opisu, ktory niesie klatka START (zasada: prompt = ruch).
+ROOM_S = ('The room stays exactly as in the first frame (never mirrored): ONE large video wall with a CALM GREEN map of POLAND '
+          '(no orange or red points), the grey cabinet CLOSED, large windows on the right, rows of '
+          'console desks; every desk in view is occupied by a SEATED operator working calmly, except the empty desk directly '
+          'to the left of Marta\'s desk (its empty chair stays 0.5 m out, nobody moves it); nobody in the background '
+          'stands up, walks, enters or leaves; the glass door stays CLOSED. ')
+PHONE_S = ('The desk phone of the empty desk: black office phone, handset lying along its LEFT side on the hook, black COILED '
+           'cord, small green line light; it stands at the LEFT end of the empty desk. Marta\'s own desk phone is never '
+           'touched. The phones do not ring. ')
 MARTA = ('Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a '
          'loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark '
          'shoes. ')
@@ -132,7 +142,7 @@ clip('UJ9-03', 7, (0.0, 7.0), 'Wide medium shot from behind-right: the camera st
      'the row behind it, about 2.5 m behind her chair, at standing eye height; Marta at her desk in the RIGHT half of the '
      'frame, seen three-quarter from behind; the empty neighbouring desk (same console, to her LEFT) in the centre-left of '
      'the frame with its phone at its LEFT end; the video wall with the green map high in the background left, windows on '
-     'the right. ' + STATIC + LAST + ROOM + MARTA + PHONE + n_people(1) + 'The green line light of the empty desk\'s phone '
+     'the right. ' + STATIC + LAST + ROOM_S + MARTA + PHONE_S + n_people(1) + 'The green line light of the empty desk\'s phone '
      'blinks. Second by second: 0-1.0 s she looks at her monitor; 1.0-2.0 s she turns her head over her RIGHT shoulder to '
      'the right towards the back of the room, brows slightly up (her face in profile to the camera); 2.0-2.5 s one short '
      'nod; 2.5-3.0 s her RIGHT hand with the pen goes down to the desk; at 3.00 s the pen touches the desk to the right of '
@@ -145,7 +155,7 @@ clip('UJ9-04', 5, (0.0, 5.0), 'Medium shot from the waist up of MARTA alone, sta
      'camera stands in the central aisle at the left end of the console at eye height, looking along the console towards '
      'the windows: the empty desk with the black desk phone at the LEFT edge of the frame (lower left), Marta in the RIGHT '
      'half, face three-quarter to the LEFT (towards the phone and monitors); in the background right her pushed-back empty '
-     'chair, rows of desks with operators and the sunny windows, out of focus. ' + STATIC + ROOM + MARTA + PHONE +
+     'chair, rows of desks with operators and the sunny windows, out of focus. ' + STATIC + ROOM_S + MARTA + PHONE_S +
      n_people(1) + 'Start: she stands facing the desk about 0.3 m from its edge, handset on the hook, the green line light '
      'on, her RIGHT hand just above the handset, left arm along her body. Second by second: 0.09-0.23 s her fingers close '
      'around the handset; 0.43 s the handset leaves the hook; 0.5-1.2 s she brings it to her RIGHT ear; 1.2-1.49 s still. '
@@ -311,7 +321,14 @@ def kontrole():
     for c in C:
         for rola in ('start', 'koniec'):
             if (c['id'], rola) in PRZYJETE:
-                if c['id'] in fail:
+                # Decyduje biezacy odbior (bramka: wiersz SC8_ZAMKNIECIE PASS/PWN/CLEAR + plik + pelny SHA-256), nie sam
+                # stary wiersz "FAIL" w STATUS sek. D (dotyczy zastapionej wersji). FAIL blokuje, gdy klatka nie ma
+                # waznego odbioru, albo gdy jej odbior pochodzi ze STATUS (bez SC8_ZAMKNIECIE), czyli ten sam wiersz.
+                ok, w = BR.odbior(c['id'], rola)
+                if not ok:
+                    err.append(f'{c["id"]} {rola}: brak waznego odbioru ({w})' +
+                               (' + FAIL w STATUS' if c['id'] in fail else ''))
+                elif c['id'] in fail and not w.get('zamkniecie'):
                     err.append(f'{c["id"]} {rola}: klatka z FAIL wskazana jako wejscie')
                 if not os.path.isfile(os.path.join(H, PRZYJETE[(c['id'], rola)][0])):
                     err.append(f'{c["id"]} {rola}: brak pliku przyjetej klatki')

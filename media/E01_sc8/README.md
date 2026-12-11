@@ -45,9 +45,9 @@ Stawka: Seedance 2.5 Flash 480p **0,0675 USD/s** (`KARTY_UJEC_scena6.md` sek. 6;
 
 Sceny 7 i 8 razem: 270 s × 0,0675 = **18,23 USD** (z zapasem 20–30 %: 21,87–23,69 USD).
 
-## Stan klatek (2026-12-10, wg STATUS i FC)
+## Stan klatek (2026-12-11, po ECHO-303)
 
-PRZYJĘTA (START): UJ9-15 v2. Reszta: OCZEKUJE z placeholderem `E01_SC08_<ID>_<start|koniec>_<wersja po przyjęciu>.png`
-(UJ9-03 START ma FAIL — nie wpisywać). KONIEC UJ9-14 = pierwsza klatka UJ9-03 (karta). Karta sceny 6 nie ma blokad ujęć
-(A0.2 dotyczy tylko obrazów). Po przyjęciu klatki: dopisać ją w `ODBIORY` w `media/E01_wspolne/bramka_klatek.py`
-(ścieżka, SHA jak w EVAL/FC, plik źródłowy) i zbudować spec ponownie.
+Wszystkie 19 klatek sc. 8 ma odbiór w `media/E01_wspolne/bramka_klatek.py`: 17 z `SC8_ZAMKNIECIE.md` (wiersz klatka|plik|werdykt
+PASS/PWN/CLEAR, nazwa pliku i rola zgodne, pełny SHA-256 przypięty w `ODBIORY`, równy SHA pliku i obecny w źródle) oraz UJ9-15 i UJ9-17
+ze STATUS sek. A. Spec: 16 z 16 klipów gotowych do generacji (bramka), prompty UJ9-03 i 04 skrócone do limitu 650 słów.
+Testy bez sieci: `python3 -I media/E01_sc8/test_sc8.py` (25). Plan, kosztorys i pytania: `docs/produkcja/wideo/SC8_*.md`.

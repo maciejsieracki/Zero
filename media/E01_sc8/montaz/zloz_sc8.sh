@@ -10,7 +10,7 @@
 # Napis:    "T−9" (T, minus U+2212, liczba), 0,5-4,5 s, na poczatku sceny, w montazu (KARTY_UJEC_scena6.md A0.1, A0.2; B-151).
 #
 # --dry-run: bez klipow sprawdza os (suma in-out = dlugosc osi = ffprobe audio, tolerancja 1 klatka), zgodnosc spec z osia,
-#            okna mowy wewnatrz ujec, poziom mowy i TP miksu, statusy klatek (zaden FAIL jako wejscie) i liste plikow klipow.
+#            okna mowy wewnatrz ujec, poziom mowy i TP miksu, odbiory klatek (BR.odbior: wiersz zamkniecia, plik, pelny SHA; brak odbioru = blad) i liste plikow klipow.
 #            Brak klipow = OCZEKUJE (nie blad). Kod 0, gdy wszystkie kontrole osi/spec/audio przechodza.
 # Tryb pelny: wymaga wszystkich klipow; tnie je wg osi (klatki), skleja 854x480 24 kl./s, podklada miks, dodaje napis,
 #            sprawdza TP wyniku i rozmiar < 90 MB (ECHO-083). Zadnych wywolan API.
@@ -90,14 +90,25 @@ if tp_mix > TP_MAX:
 # 5) klatki: zaden FAIL jako wejscie; lista plikow
 st = open(E['STATUS'], encoding='utf-8').read()
 fail = set(re.findall(r'^\| (UJ[89]-[0-9-]+) \| \d/5 FAIL', st, re.M))
+# Decyduje biezacy odbior klatki (BR.odbior: wiersz SC8_ZAMKNIECIE PASS/PWN/CLEAR, plik, pelny SHA-256), jak w sc. 7.
+# Stary wiersz FAIL w STATUS sek. D (zastapiona wersja) sam nie blokuje; blokuje brak waznego odbioru albo odbior
+# oparty wylacznie o STATUS (bez SC8_ZAMKNIECIE) przy wierszu FAIL.
+sys.path.insert(0, 'media/E01_wspolne')
+import bramka_klatek as BR
 print('[klatki] ID | START | KONIEC | klip')
 brak = []
 for c in spec['clips']:
     for rola in ('START', 'KONIEC'):
         k = c[rola]
         if k['plik']:
-            if c['id'] in fail:
-                bledy.append(f"{c['id']} {rola}: klatka z FAIL jako wejscie")
+            ok, w = BR.odbior(c['id'], rola.lower())
+            if not ok:
+                bledy.append(f"{c['id']} {rola}: brak waznego odbioru ({w})" + (' + FAIL w STATUS' if c['id'] in fail else ''))
+            else:
+                if os.path.basename(w['plik']) != os.path.basename(k['plik']):
+                    bledy.append(f"{c['id']} {rola}: plik spec != plik odbioru ({os.path.basename(w['plik'])})")
+                if c['id'] in fail and not w.get('zamkniecie'):
+                    bledy.append(f"{c['id']} {rola}: klatka z FAIL jako wejscie")
             if not os.path.isfile(os.path.join(KAT, k['plik'])):
                 bledy.append(f"{c['id']} {rola}: brak pliku {k['plik']}")
     plik = os.path.join(KAT, 'wideo', c['id'].replace('/', '-') + '.mp4')
