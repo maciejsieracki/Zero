@@ -79,6 +79,20 @@ if '106-105' in rd(D + 'zlecenia_seedream_sc7_sc8.py') or 'brak kotwicy' in os.p
 print('OK  ' if not b else 'FAIL', f'cytaty wierszy STATUS: {n} sprawdzen (krotki ST, JSON, komentarze i dokumenty), kazdy numer wskazuje wiersz z oczekiwana trescia', b[:12] or '')
 sys.exit(1 if b else 0)
 PYC
+# 0b. ECHO-285: wyjatek rund tylko dla UJ8-28_START (6), reszta 3; licznik bez resetu
+python3 -I - "$R/$S" <<'PYW' && ok "ECHO-285: UJ8-28_START gotowa w r4, STOP w r7; UJ8-09/UJ8-17 STOP przy 3/3" || { bad "ECHO-285 wyjatek rund"; }
+import sys, importlib.util
+spec = importlib.util.spec_from_file_location('g', sys.argv[1]); g = importlib.util.module_from_spec(spec); spec.loader.exec_module(g)
+z = lambda i: {'id': i, 'zal': [], 'warunek': None}
+ok = g.MAX_RUND == 3 and g.MAX_RUND_WYJATKI == {'UJ8-28_START': 6}
+ok &= g.stan_p0(z('UJ8-28_START'), set(), {'UJ8-28_START': 3}, []) == []
+ok &= g.stan_p0(z('UJ8-28_START'), set(), {'UJ8-28_START': 5}, []) == []
+ok &= any('STOP' in x for x in g.stan_p0(z('UJ8-28_START'), set(), {'UJ8-28_START': 6}, []))
+for i in ('UJ8-09_START', 'UJ8-17_START'):
+    ok &= any('STOP' in x for x in g.stan_p0(z(i), set(), {i: 3}, []))
+    ok &= g.stan_p0(z(i), set(), {i: 2}, []) == []
+sys.exit(0 if ok else 1)
+PYW
 # 1. dry-run wszystkich klatek G
 out=$(python3 -I $S); rc=$?
 echo "$out" | grep -E "^Klatek|^Bledy|^Zadania"

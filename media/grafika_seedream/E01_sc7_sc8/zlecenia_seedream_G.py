@@ -58,6 +58,11 @@ LICZNIK = TU + 'LICZNIK_RUND_P0.json'
 WYNIKI_P0 = TU + 'wyniki/przejecie'
 TEMAT_P0 = 'SEEDREAM-PRZEJECIE'
 MAX_RUND = 3   # ECHO-280: maks. 3 rundy na zdjecie, po przekroczeniu STOP tej klatki, bez zerowania licznika
+MAX_RUND_WYJATKI = {'UJ8-28_START': 6}   # ECHO-285 (decyzja wlasciciela 2026-12-11): +3 rundy tylko dla tej klatki
+
+
+def max_rund(i):
+    return MAX_RUND_WYJATKI.get(i, MAX_RUND)
 KOLEJKA_PACZEK = ('C', 'A', 'B', 'D', 'E')   # plan: kuchnia pierwsza (najmocniejsze przyjete kotwice)
 OSOBY_P0 = {'V': ('Vera', ('VERA',)), 'M': ('Marek', ('MAREK',)), 'A': ('Aga', ('AGA_A',)), 'T': ('Marta', ('MARTA', 'UJ915')),
             'O': ('Tomek', ('TOMEK',)), 'D': ('the duty officer', ('DYZ',))}
@@ -1114,8 +1119,8 @@ def licznik_zapisz(i):
 def stan_p0(z, przyjeta, rundy, argv):
     """Stan klatki wg dry-runu i --generuj: lista powodow odmowy (pusta = gotowa do platnej generacji)."""
     pw = []
-    if rundy.get(z['id'], 0) >= MAX_RUND:
-        pw.append(f'STOP: wyczerpane {MAX_RUND}/{MAX_RUND} rund na zdjecie (ECHO-280)')
+    if rundy.get(z['id'], 0) >= max_rund(z['id']):
+        pw.append(f'STOP: wyczerpane {max_rund(z["id"])}/{max_rund(z["id"])} rund na zdjecie (ECHO-280)')
     for x in z['zal']:
         i = x[4:]
         if i not in przyjeta:
@@ -1166,7 +1171,7 @@ def dry_run(argv):
     for z in sorted(wyb, key=lambda x: (KOLEJKA_PACZEK.index(x['paczka']), x['kolejnosc'])):
         pw = stan_p0(z, przyjeta, rundy, argv)
         print(f"  {z['paczka']} {z['id']:<16} wej={z['wejsc']:>2} slow={z['slowa']:>4} koszt={z['koszt_usd'][MODEL]:.3f} USD "
-              f"rundy={rundy.get(z['id'], 0)}/{MAX_RUND} " + ('; '.join(pw) if pw else 'gotowa do platnej generacji'))
+              f"rundy={rundy.get(z['id'], 0)}/{max_rund(z['id'])} " + ('; '.join(pw) if pw else 'gotowa do platnej generacji'))
     sl = [z['slowa'] for z in wyb]
     mx = max(wyb, key=lambda z: z['slowa']) if wyb else None
     print(f'Klatek P0: {len(wyb)}; slowa promptow: min {min(sl) if sl else 0}, srednio {sum(sl) // max(len(sl), 1)}, '
@@ -1220,7 +1225,7 @@ def generuj(argv):
     rj, wydane = rejestr()
     if tylko:
         wyb = [wszystkie[x] for x in dict.fromkeys(tylko)]
-        stop = [f'{z["id"]} ({rundy.get(z["id"], 0)}/{MAX_RUND})' for z in wyb if rundy.get(z['id'], 0) >= MAX_RUND]
+        stop = [f'{z["id"]} ({rundy.get(z["id"], 0)}/{max_rund(z["id"])})' for z in wyb if rundy.get(z['id'], 0) >= max_rund(z['id'])]
         if stop:
             print(f'STOP (ECHO-280): wyczerpane rundy: {", ".join(stop)}. Nic nie wyslano.')
             return 4
@@ -1273,8 +1278,8 @@ def generuj(argv):
     os.makedirs(wyj, exist_ok=True)
     for z in wyb:
         r_ = liczniki_rund().get(z['id'], 0)
-        if r_ >= MAX_RUND:   # powtorne sprawdzenie tuz przed wyslaniem
-            print(f'STOP (ECHO-280): {z["id"]} wyczerpane {r_}/{MAX_RUND} rund.')
+        if r_ >= max_rund(z['id']):   # powtorne sprawdzenie tuz przed wyslaniem
+            print(f'STOP (ECHO-280): {z["id"]} wyczerpane {r_}/{max_rund(z["id"])} rund.')
             return 4
         nazwa = f'{z["id"]}_{MODEL}_r{r_ + 1}.png'
         out = os.path.join(wyj, nazwa)
@@ -1316,7 +1321,7 @@ def generuj(argv):
         with open(os.path.join(REPO, REJESTR), 'w', encoding='utf-8') as f:
             json.dump(rj, f, ensure_ascii=False, indent=1)
             f.write('\n')
-        print(rel, sha256(rel), f'runda {runda}/{MAX_RUND}')
+        print(rel, sha256(rel), f'runda {runda}/{max_rund(z["id"])}')
     return 0
 
 
