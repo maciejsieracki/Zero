@@ -28,6 +28,19 @@ Zrodlo: zasady wlasciciela z handoffu 2026-10-11 i z rozmowy. **Do potwierdzenia
 - **G6** Materialy zrodlowe (paczka `Zero.rar`, wewnetrzne ZIP-y) nie sa modyfikowane.
 - **G7** Poza zakresem: E03, Planify, pliki spoza allowlisty tematu.
 
+## Zasady oceny klatek graficznych (ECHO-290, ECHO-291; polecenie wlasciciela 2026-12-11)
+
+Obowiazuja Evaluatora, Final Control i orkiestratora przy kazdej klatce. Zrodlo: polecenie wlasciciela („Zapisz sobie to w zasadach”).
+
+- **Nie poprawiamy wszystkiego bez konca.** Orkiestrator sam rozstrzyga kwestie, ktore nie zmieniaja wygladu pomieszczen ani osob (decyduje i informuje, nie pyta).
+- **Ciaglosc pomieszczen — do zachowania:** uklad i rozmieszczenie mebli, okna, drzwi, elementy stale i wazne (kolory scian, zaslony/firanki, podloga, wykonczenie). Widz nie moze zauwazyc, ze to inne pomieszczenie.
+- **Wolno sie roznic:** drobne wyposazenie dodatkowe (kubki, papiery, drobne przedmioty, dolozone rzeczy).
+- **Ciaglosc osob:** rozpoznawalnosc, wyglad, stroj i anatomia zachowane.
+- **Pomijalne (uwaga kosmetyczna, PWN — nie FAIL/ZWROT, bez kolejnej platnej rundy):** skala i kadr, odleglosc postaci od mebli, drobna mimika, gest i kierunek wzroku, odchylenia od karty w tych kwestiach.
+- **Powod kolejnej rundy:** wylacznie niespojnosc pomieszczenia (wg listy wyzej), wady anatomii lub nierozpoznawalna postac.
+- **Po wyczerpaniu rund (ECHO-280)** orkiestrator przyjmuje wariant najlepszy ciagloscia i informuje wlasciciela; bez cichego resetu licznika.
+- **Do wlasciciela trafiaja tylko:** zmiana wygladu pomieszczenia lub osoby (nowy kanon wygladu), pieniadze, prawo, zakres.
+
 ## Czego swiadomie nie robimy
 
 Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo; nie budujemy budzetu; nie gonimy parytetu z cudzymi narzedziami. Pomysl spoza GOAL = nowy temat, nie poszerzenie allowlisty.
