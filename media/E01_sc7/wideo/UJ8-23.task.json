@@ -1,0 +1,25 @@
+{
+ "id": "cgt-20261212013712-afc9u",
+ "model": "dreamina-seedance-2-5-flash-261115",
+ "status": "succeeded",
+ "content": {
+  "video_url": "https://ark-acg-ap-southeast-1.tos-ap-southeast-1.volces.com/dreamina-seedance-2-5-flash/3005755507/Video/u9cfa-21731021216202-tgc_fd19f991178a0cffff00000000000000000000411536010797120/cgt-20261212013712-afc9u.mp4?(podpis usuniety)"
+ },
+ "usage": {
+  "completion_tokens": 67652,
+  "total_tokens": 67652
+ },
+ "created_at": 1797010634,
+ "updated_at": 1797010676,
+ "seed": 1379,
+ "resolution": "480p",
+ "ratio": "427:240",
+ "duration": 7,
+ "framespersecond": 24,
+ "service_tier": "default",
+ "execution_expires_after": 172800,
+ "generate_audio": false,
+ "draft": false,
+ "priority": 0,
+ "output_format": "mp4"
+}
