@@ -1,0 +1,29 @@
+{
+ "klip": "media/E01_sc9/wideo/UJ13-07_foto_wnuczki_lokalny_v1.mp4",
+ "status": "po operatorze, niezatwierdzone",
+ "koszt_usd": 0,
+ "generacja": false,
+ "wejscie": "media/E01_sc9/wideo/UJ13-07.mp4",
+ "wejscie_sha256": "0e57fe887e704f5ab15ac3bbac2a1116b88a43bf9a13a91d0c6efea14fb374dd",
+ "foto": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_FOTO_Aga_z_wnuczkami_flash_r1.png",
+ "foto_sha256": "c23908105e904cea64af98939e048eebafdaf348d02b02934e5eea462c556645",
+ "skrypt": "media/E01_sc9/montaz/foto_wnuczki_podmien_UJ13-07.py",
+ "klatek": 97,
+ "kolo_wykadrowane_srednica_px": 1600,
+ "kolo_srodek_w_foto": [
+  1024.0,
+  1024.0
+ ],
+ "kolo_w_klatce_promien_px": 46.27,
+ "tor_srodek_zakres_x": [
+  444.23,
+  445.68
+ ],
+ "tor_srodek_zakres_y": [
+  169.39,
+  170.43
+ ],
+ "max_roznica_poza_kolem_0_255": 0,
+ "wyjscie_sha256": "9268619b6452e037efcc00e50c308bcc4071fc6dc9d4b0a500267df3be39429c",
+ "klip_wyjscie_sha256": "9268619b6452e037efcc00e50c308bcc4071fc6dc9d4b0a500267df3be39429c"
+}

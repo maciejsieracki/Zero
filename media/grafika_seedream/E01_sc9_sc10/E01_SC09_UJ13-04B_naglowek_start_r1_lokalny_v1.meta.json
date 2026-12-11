@@ -1,0 +1,27 @@
+{
+ "klatka": "UJ13-04B_naglowek_r1",
+ "koszt_usd": 0,
+ "generacja": false,
+ "narzedzia": "opencv, numpy",
+ "skrypt": "media/E01_sc9/montaz/retusz_spinka_UJ13-04B.py",
+ "opis": "usunieta spinka w lewym gornym rogu naglowka wydruku (okolica 742,276); inpainting TELEA, maska gruba linia wzdluz spinki (13 px)",
+ "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04B_naglowek_start_r1.png",
+ "wejscie_sha256": "eaac0ebf4db5928482ec1f520aab598c7c50825d5d8f991cc68d339539be6ef4",
+ "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04B_naglowek_start_r1_lokalny_v1.png",
+ "wyjscie_sha256": "2bedf11792de631c3491738b9c0860f1ad749cff74d1eb88cfd3b918be254ecf",
+ "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04B_naglowek_start_r1_lokalny_v1_maska.png",
+ "maska_sha256": "98f968a5117043ee26793da7798e13e15f3c49ff24a13a41ca21fc7669f85a26",
+ "bbox_x0y0x1y1": [
+  709,
+  254,
+  775,
+  298
+ ],
+ "piksele_maski": 1375,
+ "piksele_zmienione": 1362,
+ "zmienione_poza_maska": 0,
+ "rozmiar": [
+  2560,
+  1440
+ ]
+}

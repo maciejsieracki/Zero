@@ -71,8 +71,9 @@ def zloz_ujecie(u, cfg, j, debug):
         if debug:
             cv2.polylines(out, [np.round(np.array(quad_pasa(l))).astype(np.int32)], True, (0, 0, 255), 3); info['warstwy'].append({'klucz': l['klucz'], 'quad': quad_pasa(l)}); continue
         a, fs = warstwa(tekst, quad_pasa(l), w, h, l['pogrubiona'], cfg, l['wys_czcionki_wzgl'])
-        if u.get('rozmycie_px'): a = cv2.GaussianBlur(a, (0, 0), u['rozmycie_px'] * (w / 2560.0) * 1.0 + 0.3)
-        a = a * cfg['krycie']
+        if u.get('rozmycie_tekstu_px'): a = cv2.GaussianBlur(a, (0, 0), u['rozmycie_tekstu_px'] * (w / 2560.0))   # v5: miekkie krawedzie (sigma w px kadru 2560), tekst jak rozmyty wydruk
+        elif u.get('rozmycie_px'): a = cv2.GaussianBlur(a, (0, 0), u['rozmycie_px'] * (w / 2560.0) * 1.0 + 0.3)
+        a = a * u.get('krycie', cfg['krycie'])
         out = out * (1 - a[..., None]) + out * kolor[None, None, :] * a[..., None]   # mnozenie: tusz zachowuje oswietlenie papieru
         info['warstwy'].append({'klucz': l['klucz'], 'tekst': tekst, 'quad': quad_pasa(l), 'czcionka_px_w_kadrze': round(fs, 1)})
     out = np.clip(out, 0, 255).astype(np.uint8)

@@ -1,0 +1,104 @@
+{
+ "status": "NIEZATWIERDZONY (ECHO-314)",
+ "jezyk": "pl",
+ "koszt_usd": 0.0,
+ "debug_quad": false,
+ "ujecia": [
+  {
+   "kadr": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04A_plan_ogolny_start_r1_lokalny_v1.png",
+   "kadr_sha256": "356c59bbf9cd37247525b49185bc4a800227bef8dfdb063d00e2ddf2d477f9f5",
+   "rozmiar_kadru": [
+    2560,
+    1440
+   ],
+   "warstwy": [],
+   "id": "W1_plan_ogolny",
+   "dlugosc_s": 2.5,
+   "zastepcze": false,
+   "png": "media/E01_sc9/montaz/wydruk_v5/W1_plan_ogolny_pl.png",
+   "png_sha256": "2b7bc56e86d84a7b509e785c2a129040edb9347d3fa240d83bbda64b86c7fd7c",
+   "mp4": "media/E01_sc9/montaz/wydruk_v5/W1_plan_ogolny_pl.mp4",
+   "mp4_sha256": "e6126acc5b15eb41b542cdbac49cc1eb0f7095999041218d136ae744e3ee9de1"
+  },
+  {
+   "kadr": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04B_naglowek_start_r1_lokalny_v1.png",
+   "kadr_sha256": "2bedf11792de631c3491738b9c0860f1ad749cff74d1eb88cfd3b918be254ecf",
+   "rozmiar_kadru": [
+    2560,
+    1440
+   ],
+   "warstwy": [
+    {
+     "klucz": "nazwisko",
+     "tekst": "prof. Marek Dąbrowski",
+     "quad": [
+      [
+       791.1445617921437,
+       404.1204340459568
+      ],
+      [
+       1688.6111819647479,
+       336.63957990226186
+      ],
+      [
+       1708.8554382078562,
+       605.8795659540432
+      ],
+      [
+       811.3888180352523,
+       673.360420097738
+      ]
+     ],
+     "czcionka_px_w_kadrze": 89.0
+    }
+   ],
+   "id": "W2_nazwisko",
+   "dlugosc_s": 2.5,
+   "zastepcze": false,
+   "png": "media/E01_sc9/montaz/wydruk_v5/W2_nazwisko_pl.png",
+   "png_sha256": "e80e0be46bf5c0ec2877bb5be3e10c5f259d1bf2a4af2dccda0db6e2f51172c5",
+   "mp4": "media/E01_sc9/montaz/wydruk_v5/W2_nazwisko_pl.mp4",
+   "mp4_sha256": "620c6245e9f28ef7719be4f029eefafd9ba5497258c3e8bb51cc377a068e2110"
+  },
+  {
+   "kadr": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04C_przypis_start_r1.png",
+   "kadr_sha256": "5dab1004673e9a4334d531cf2492fea9bbacbc566614506419cba2f2909753fa",
+   "rozmiar_kadru": [
+    2560,
+    1440
+   ],
+   "warstwy": [
+    {
+     "klucz": "przypis",
+     "tekst": "V. Strand (dane własne, niepublikowane).",
+     "quad": [
+      [
+       546.178220573767,
+       743.2366632019443
+      ],
+      [
+       2006.13319073516,
+       731.7699679044258
+      ],
+      [
+       2007.8217794262332,
+       946.7633367980557
+      ],
+      [
+       547.86680926484,
+       958.2300320955742
+      ]
+     ],
+     "czcionka_px_w_kadrze": 73.0
+    }
+   ],
+   "id": "W3_przypis",
+   "dlugosc_s": 2.5,
+   "zastepcze": false,
+   "png": "media/E01_sc9/montaz/wydruk_v5/W3_przypis_pl.png",
+   "png_sha256": "c1de6f058b7bae38768c0d4a0b4735d70375d320bd46f9201ea870e9973ba571",
+   "mp4": "media/E01_sc9/montaz/wydruk_v5/W3_przypis_pl.mp4",
+   "mp4_sha256": "b743bbbbc8e556ed37f63a80b939ef1c09fab8379893c0e4bdda62abe64987f2"
+  }
+ ]
+}
