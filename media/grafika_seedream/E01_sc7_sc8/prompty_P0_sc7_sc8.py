@@ -42,8 +42,8 @@ REF = {   # id -> (plik, rola EN)
     'M10_SP': (RP + 'WYC_M10_stol_przejscie.png', 'kitchen crop (table, doorway without a door, dresser, fridge): ' + LAYOUT),
     'M10_OKNO': (RP + 'WYC_M10_okno_zaslony.png', 'window wall crop, the authority for curtains and wall colour: a white sheer curtain at the LEFT of the window AND a thick dark-brown drape at its RIGHT on one wooden rod; no people'),
     'M10_SP2': (RP + 'WYC_M10_stol_przejscie.png', 'kitchen crop (table, doorway without a door, dresser): layout only; no people'),
-    'M10_OKNO2': (RP + 'WYC_M10_okno_bez_plytek.png', 'window wall: white sheer curtain at the LEFT, thick dark-brown drape at the RIGHT, one wooden rod; no people'),
-    'M10_KUCH': (RP + 'WYC_M10_kuchenka_blat_lodowka.png', 'stove wall: dark grey stove, wooden counter with drawers between stove and fridge, gold container and basket on the fridge, bare mustard plaster without tiles, one picture; no people'),
+    'M10_OKNO2': (RP + 'WYC_M10_okno_bez_plytek.png', 'window wall: white sheer curtain at the LEFT, thick dark-brown drape at the RIGHT; no people'),
+    'M10_KUCH': (RP + 'WYC_M10_kuchenka_blat_lodowka.png', 'stove wall: dark grey stove, wooden counter with drawers, gold container and basket on the fridge, bare plaster; no people'),
     'M10_PODLOGA': (RP + 'WYC_M10_podloga_parkiet.png', 'floor crop, the authority for the floor: honey-brown wooden parquet boards and a small woven rug; no people'),
     'UJ830_LOD': (RP + 'WYC_UJ8-30_lodowka.png', 'accepted kitchen frame, fridge side only: look of fridge, basket, rug and high chair'),
     'SALA_POP': (RP + 'WYC_SALA_popoludnie_v6.png', 'dispatch room crop (wall screen with green map, grey cabinet, rows of desks with seated operators): ' + LAYOUT.replace('holds no people', 'shows background operators only')),
@@ -139,7 +139,7 @@ ROOM = {
             '(always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table '
             'with three chairs; the far hallway door stays closed.'),
     'kit_28': ('ROOM: a small old kitchen, mustard-yellow plaster walls; the WHOLE floor honey-brown wooden parquet with a small woven rug; '
-               'the wall behind the stove and fridge is bare mustard plaster, no tiles; tiles only as a narrow strip behind the sink; ONE framed picture in the room, above the high chair, none beside the window; '
+               'bare plaster behind the stove and fridge; under the window only bare mustard wall and the sink counter; tiles only a narrow strip directly behind the sink; ONE framed picture in the room, above the high chair, none beside the window; '
                'window at the right: white sheer curtain at its left AND thick dark-brown drape at its right; dark grey electric stove, black spiral burners, ONE lidded pot, ONE black kettle; '
                'wooden counter with drawers between the stove and the cream fridge; gold container and wicker basket on the fridge; EMPTY green high chair; doorway without a door.'),
     'sala': ('ROOM: a dispatch room; the front wall has ONE wall screen with a green map of Poland, at its left a grey two-door metal cabinet and a plant, and a black speaker panel on each side of the screen; '
@@ -163,7 +163,7 @@ CAM = {
     'K4': 'CAMERA: static, standing at the blackboard with its back to the board, looking toward the south wall with the closed door; windows at the LEFT of the frame, the end of the bench at the RIGHT.',
     'KA': 'CAMERA: static, wide view of the whole kitchen, the stove fully in frame at the left, nobody near the camera.',
     'KAb': 'CAMERA (nearer): static, the same direction as the wide kitchen view but nearer: round table, back chair, doorway and dresser, the stove at the left edge.',
-    'KB28': 'CAMERA: static, chest height, close: the two people fill the middle, stove edge at the far left, window at the right edge, a corner of the round table at the lower right.',
+    'KB28': 'CAMERA: static, chest height, level and straight, close two-shot: the two people fill the middle, stove edge at the far left, window at the right edge, a corner of the round table at the lower right.',
     'KB': 'CAMERA: static, from the window and sink side, turned about forty-five degrees to the right of the main view, looking at the table and the doorway; dresser and doorway behind.',
 }
 VERA = ('Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length '
@@ -386,11 +386,11 @@ f('UJ8-27_KONIEC', 'C', 'kit', 'KA', ['MAREK', 'AGA_A'], 'MAV',
   'the black kettle stands in the foreground as in the start frame.', 'second printout, Marek smiling with open mouth, Vera looking into the camera, two spoons, pot without lid, printout in the middle of the table, only two loose sheets, small kettle behind the pot',
   zal=['UJ8-27_START'], sama=True)
 f('UJ8-28_START', 'C', 'kit', 'KB28', ['M10_SP2', 'M10_OKNO2', 'M10_KUCH', 'M10_PODLOGA', 'MAREK', 'AGA_A'], 'MA',
-  'SHOT: close two-shot. Marek bends toward Aga, who stands in front of him looking up at him; his hands are about to take her under the arms; '
-  'behind them the fridge with the gold container and basket, the doorway and the high chair; at the far left the dark grey stove and the counter between it and the fridge. '
-  'On the round table in the lower-right corner: a placemat with a plate, a mug with cutlery, exactly THREE loose blank sheets, exactly ONE thick printout at the edge nearest the doorway. Warm faces, mouths closed.',
-  'Vera, Aga in the high chair, tiled floor, tiles behind the stove, second picture, picture beside the window, stove touching the fridge, silver stove, grey jar, empty table, wide shot',
-  roomk='kit_28', uwaga='ECHO-285: runda 5; r4 FAIL: plytki za kuchenka, drugi obraz, brak blatu, jasna kuchenka, rekwizyty lodowki i stolu, kadr za szeroki; nowe wycinki bez plytek (okno_bez_plytek, kuchenka_blat_lodowka), rekwizyty stolu jak UJ8-27/29')
+  'SHOT: close two-shot, waist up, level camera as in the wide kitchen view. Marek bends toward Aga, who stands in front of him looking up at him; his hands are about to take her under the arms; '
+  'behind them the fridge, the doorway and the high chair; at the far left the dark grey stove and the counter. '
+  'On the round table in the lower-right corner: a placemat with a plate, a mug with cutlery, exactly 3 loose sheets plus the thick printout at the edge nearest the doorway. Warm faces, mouths closed.',
+  'radiator, heater, tall tile panel, Vera, Aga in the high chair, tiled floor, tiles behind the stove, second picture, picture beside the window, stove touching the fridge, silver stove, empty table, full-length figures, tilted camera, wide shot',
+  roomk='kit_28', uwaga='ECHO-285: runda 6; r5 PASS-WITH-NOTES: kaloryfer pod oknem, wysoki pas plytek, 4-5 kartek, kadr pelna postac, pochylona perspektywa; refy bez zmian (wycinek okna bez kaloryfera i bez szerokiego pasa plytek)')
 f('UJ8-29_START', 'C', 'kit', 'KA', ['M10_FULL', 'MAREK', 'AGA_A', 'VERA'], 'MAV',
   'SHOT: wide shot of the kitchen. Vera stands frame-LEFT at the stove, standing still, NOT stirring: her RIGHT hand holds exactly ONE wooden spoon lowered '
   'along her hip, the spoon out of the pot; her left hand is empty; she looks at them with a calm half-smile. In the back, between the table and the EMPTY '
