@@ -1,0 +1,29 @@
+{
+  "klatka": "UJ13-07_start_flash_v1_lokalny_v2",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy, PIL",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_UJ13-07_v2.py",
+  "opis": "kciuk usuniety z lewej krawedzi (inpainting tla) i dorysowany nad dolnym przyciskiem; abazur jak w _lokalny; best-effort, do oceny Evaluatora",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-07_start_flash_v1.png",
+  "wejscie_sha256": "90de995d2230831a432fed8dd4728d4ff37521394e2db438b80057f4bcb5c14c",
+  "wejscie_posrednie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-07_start_flash_v1_lokalny.png",
+  "wejscie_posrednie_sha256": "dc69867a13d29f15427b2c1d4d312e6644ceee3841a94dd42b62a611f5be6f5b",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-07_start_flash_v1_lokalny_v2.png",
+  "wyjscie_sha256": "04a17fb62818504054abc7cd19e4e0c21311f57ec746f1a040fd190626abc19c",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-07_start_flash_v1_lokalny_v2_maska.png",
+  "maska_sha256": "6ca2d38a0a24f566661f9f542ddc3a4a8d23d67de96a1da9440908b63aa80c1b",
+  "bbox_x0y0x1y1": [
+    675,
+    0,
+    1939,
+    1202
+  ],
+  "piksele_maski": 145453,
+  "piksele_zmienione": 136245,
+  "zmienione_poza_maska": 0,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
