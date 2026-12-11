@@ -1,0 +1,20 @@
+{
+  "shot": "E01_SC07_UJ8-14",
+  "phase": "START",
+  "stan_odbioru": "WAIT procesowy (nie przyjeta); obraz dobry, G-08 TRUE bez warunku",
+  "obecne_w_repo": [
+    {"name": "media/grafika_wyniki/E01_sc7_sc8/paczka_02_16_do_weryfikacji/E01_SC07_UJ8-14_start.png",
+     "bytes": 2125553, "sha256": "515c31f21a0fb222a86f60be69380c1bcc404f936ab0e46ff49edb769c2d5e89",
+     "weryfikacja": "sha256sum 2026-12-11 zgodna z SHA256SUMS paczki i raportem"}
+  ],
+  "brakujace_w_repo": [
+    {"name": "E01_SC07_UJ8-14_start_native.png (RGB 1672x941, R8)",
+     "deklarowany_sha256": "73fa54388573f1504b8a51446ab649143632a3f9ad8afc347eee62ba1b935063",
+     "zrodlo_deklaracji": "paczka_02_16_do_weryfikacji/E01_SC07_UJ8-14_start.md"},
+    {"name": "maska R8 wzgledem R7 (x959-1232, y54-142) oraz suma masek poprawek sciany",
+     "deklarowany_sha256_sumy_masek": "b73fd7022b6587c84b0bac28a4f763c5b9840b24b619e3e661d614842119c20f",
+     "zrodlo_deklaracji": "paczka_02_16_do_weryfikacji/E01_SC07_UJ8-14_start.md"}
+  ],
+  "proba_rekonstrukcji_natywnego": "Zmniejszenie HD do 1672x941 (4 filtry) nie daje deklarowanego SHA; rekonstrukcja nie jest oryginalem, nie zastepuje pliku natywnego i nie byla zapisana",
+  "odbior": "brak; nie uznawac za odebrana bez pliku natywnego i masek z SHA w repo"
+}
