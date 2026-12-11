@@ -3216,6 +3216,20 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-10_start_v2.png",
    "wejscia": 3,
    "uwaga": "proba 2/3 tego zdjecia; kwota wg cennika (obraz + wejscia)"
+  },
+  {
+   "id": "FA_FOTO_Aga_z_dziewczynkami_flash_v1",
+   "model": "dola-seedream-5-0-flash-260915",
+   "temat": "SEEDREAM-sc9-FA",
+   "runda": 1,
+   "tryb": "nowa_klatka_flash_z_referencjami",
+   "status": "ok",
+   "sha256": "0671f6326739fad6a6a181adcf421d9a944ddf98b680badada7af2d8fd2b14a1",
+   "czas": "2026-12-11 14:32:54",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_FOTO_Aga_z_dziewczynkami_flash_v1.png",
+   "wejscia": 6,
+   "uwaga": "proba Flash = runda 1 nowego pliku (ECHO-300); kwota wg cennika"
   }
  ]
 }
