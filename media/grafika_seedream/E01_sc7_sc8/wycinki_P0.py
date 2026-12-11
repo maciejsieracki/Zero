@@ -36,6 +36,9 @@ CROPS = {
     'WYC_SALA_popoludnie_v6': (SALA, (1331, 5737, 2533, 6413), 'plansza sali, widok PL_popoludnie_v6: telebim, szafa, rzedy biurek'),
     'WYC_SALA_widok_N_v3': (SALA, (1331, 8920, 2533, 9596), 'plansza sali, widok PL_widok_N_v3: przejscie srodkowe ku telebimowi'),
     'WYC_SALA_widok_S_v5': (SALA, (1331, 10512, 2533, 11188), 'plansza sali, widok PL_widok_S_v5: tylna sciana'),
+    'WYC_K2_drzwi_blat': (M09 + 'K2_v2.jpg', (960, 180, 2560, 1080), 'lab K2: prawa czesc tylnej sciany: koniec okien, stolik, krzesla, jedne drzwi i blat z lampa przy prawej scianie (UJ8-16, -18)'),
+    'WYC_SALA_popoludnie_v6_bez_drzwi': (SALA, (1331, 5737, 2387, 6331), 'plansza sali, widok PL_popoludnie_v6 bez szklanych drzwi (z prawej): telebim, szafa, rzedy biurek (UJ9-03 S, UJ9-16)'),
+    'WYC_SALA_widok_S_v5_bez_drzwi': (SALA, (1763, 10662, 2307, 10968), 'plansza sali, widok PL_widok_S_v5: tylna sciana z oknem wewnetrznym, bez telebimu i bez szklanych drzwi (UJ9-02)'),
     'WYC_UJ7-01_stanowisko': ('media/scena5/klatki/UJ7-01_start_v5.jpg', (330, 470, 1130, 920), 'przyjety UJ7-01 v5: biurka z monitorami i czarnym telefonem biurkowym'),
 }
 

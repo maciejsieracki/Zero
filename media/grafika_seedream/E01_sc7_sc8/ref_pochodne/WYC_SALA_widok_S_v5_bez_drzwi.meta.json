@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_SALA_widok_S_v5_bez_drzwi.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg",
+ "sha256_zrodla": "fd3b6d016546fc0312ccb17bbd61190e9153765c01162e23be72c617e92c0e19",
+ "ramka_x0_y0_x1_y1": [
+  1763,
+  10662,
+  2307,
+  10968
+ ],
+ "rozmiar": [
+  544,
+  306
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "plansza sali, widok PL_widok_S_v5: tylna sciana z oknem wewnetrznym, bez telebimu i bez szklanych drzwi (UJ9-02)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "3899fe12517c2f16a7d400209eac2de4da5460ed5b0dfe16479d67b78d4a1f38"
+}

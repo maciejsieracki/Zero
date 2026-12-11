@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_SALA_popoludnie_v6_bez_drzwi.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/REF_sala_pelna_FINAL_do_akceptacji.jpg",
+ "sha256_zrodla": "fd3b6d016546fc0312ccb17bbd61190e9153765c01162e23be72c617e92c0e19",
+ "ramka_x0_y0_x1_y1": [
+  1331,
+  5737,
+  2387,
+  6331
+ ],
+ "rozmiar": [
+  1056,
+  594
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "plansza sali, widok PL_popoludnie_v6 bez szklanych drzwi (z prawej): telebim, szafa, rzedy biurek (UJ9-03 S, UJ9-16)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "ab49c65efb5db7d4614e8b489b95dcf6f34202640f15aeff59c0e72bc23aa4c2"
+}

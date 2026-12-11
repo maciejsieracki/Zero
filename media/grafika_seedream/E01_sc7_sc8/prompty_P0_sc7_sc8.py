@@ -27,6 +27,7 @@ REF = {   # id -> (plik, rola EN)
     'K2_SZ': (RP + 'WYC_K2_szeroki.png', 'laboratory crop from the corner by the bench (blackboard at the left, windows, lamp table, door): ' + LAYOUT),
     'K2_OKNA': (RP + 'WYC_K2_okna.png', 'laboratory window wall crop: two windows with ONE narrow pillar, lamp table; background look only'),
     'UJ810_OKNA': (RP + 'WYC_UJ8-10_okna.png', 'accepted frame, window part only: take ONLY the proportion of the narrow pillar to the windows'),
+    'K2_DB': (RP + 'WYC_K2_drzwi_blat.png', 'laboratory crop of the door wall and the bench at the right (lamp table, chairs, ONE brown door): ' + LAYOUT),
     'K4_POKOJ': (RP + 'WYC_K4_pokoj.png', 'laboratory crop looking at the door wall (windows at the left, lamp table, chairs, bench at the right): ' + LAYOUT),
     'K4_DRZWI': (RP + 'WYC_K4_okno_drzwi.png', 'laboratory crop: edge of the window, plain wall and the door: ' + LAYOUT),
     'M09_GLOWNY': (MI + 'M09_UW_LABORATORIUM_TABLICA_glowny.jpg', 'laboratory room as seen from the middle, the layout authority, wins over wording: blackboard on the back wall, two chairs under it, windows ONLY on the right of that wall, bench with lamp at the left; copy its left-right layout, not its chalk sticks'),
@@ -38,6 +39,8 @@ REF = {   # id -> (plik, rola EN)
     'M10_SP': (RP + 'WYC_M10_stol_przejscie.png', 'kitchen crop (table, doorway without a door, dresser, fridge): ' + LAYOUT),
     'UJ830_LOD': (RP + 'WYC_UJ8-30_lodowka.png', 'accepted kitchen frame, fridge side only: look of fridge, basket, rug and high chair'),
     'SALA_POP': (RP + 'WYC_SALA_popoludnie_v6.png', 'dispatch room crop (wall screen with green map, grey cabinet, rows of desks with seated operators): ' + LAYOUT.replace('holds no people', 'shows background operators only')),
+    'SALA_POP_BD': (RP + 'WYC_SALA_popoludnie_v6_bez_drzwi.png', 'dispatch room crop without the glass door (wall screen with green map, grey cabinet, rows of desks with seated operators): ' + LAYOUT.replace('holds no people', 'shows background operators only')),
+    'SALA_S_BD': (RP + 'WYC_SALA_widok_S_v5_bez_drzwi.png', 'back wall of the dispatch room with its long interior window, no door: layout only; ignore the number of operators in it'),
     'SALA_N': (RP + 'WYC_SALA_widok_N_v3.png', 'dispatch room crop looking down the central aisle to the wall screen: layout only'),
     'SALA_S': (RP + 'WYC_SALA_widok_S_v5.png', 'back wall of the dispatch room: layout only'),
     'M02_V6': (MI + 'M02_PSE_SALA_PL_glowny_v6.jpg', 'dispatch room and its grey two-door cabinet: look only, not its camera'),
@@ -63,6 +66,9 @@ LIGHT = {
                  'faded warm-neutral palette (beige, faded gold, olive, matte brown).',
     'lab_K3': 'LIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; the dark window glass appears only at the far right edge of the board wall; '
               'faded warm-neutral palette (beige, faded gold, olive, matte brown).',
+    'lab_B': 'LIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; window glass dark night with a few tiny far lit windows, no skyline; '
+             'faded warm-neutral palette (beige, faded gold, olive, matte brown).',
+    'sala_nomap': 'LIGHT: present day, afternoon; cool working light plus warm sun streaks.',
     'kit': 'LIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.',
     'sala': 'LIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.',
 }
@@ -83,18 +89,31 @@ ROOM = {
     'lab_K3': ('ROOM (image 1 wins over words): exactly ONE green blackboard; windows ONLY on the right side of the blackboard wall, none at its left; the door is outside the frame; '
                'exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs stand side by side in the middle about one and a half metres in front of the board, seats facing it; '
                'the long bench with its lamp stands ONLY along the west wall, at the left, about one and a half metres from the chairs to the bench.'),
+    'lab_K2': ('ROOM (the room crop wins over words about the layout): ONE green blackboard at the LEFT edge, abstract schematic in white and yellow chalk, no letters; '
+               'exactly ONE white and ONE yellow chalk stick in the whole room, on its ledge unless held, plus ONE sponge; exactly TWO plain wooden chairs about one and a half '
+               'metres in front of the board, seats facing it; the laboratory bench with drawers and ONE lamp stands ONLY along the west wall, the right-hand wall in this view, '
+               'about one and a half metres from the chairs to the bench, ONE loose pile of paper on it; two tall windows with ONE narrow pillar in the back wall, a small lamp table under them; '
+               'ONE closed brown door in the right-hand wall beyond the bench, lever handle on the right of the leaf, hinges on the left.'),
+    'lab_K4': ('ROOM (the room crop wins over words about the layout): the blackboard is behind the camera; exactly ONE white and ONE yellow chalk stick in the whole room, none in view; '
+               'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it, side by side at the plain back wall right of the door, as the crop shows; '
+               'the laboratory bench with drawers and ONE lamp stands ONLY along the west wall, the right-hand wall in this view, about one and a half metres from the chairs to the bench, '
+               'ONE loose pile of paper on it; two tall windows with ONE narrow pillar in the left-hand wall, a small lamp table under them; '
+               'the plain back wall has ONE closed brown door, lever handle on the right of the leaf, hinges on the left, and no window.'),
     'kit': ('ROOM: a small old kitchen; electric stove with black spiral coil burners at the left, ONE pot WITH lid and ONE black enamel kettle; no range hood, no wall cabinets, no gas burners; a wooden counter, a cream fridge, a green child high chair '
             '(always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table '
             'with three chairs; the far hallway door stays closed.'),
-    'sala': ('ROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel '
-             'at its right; rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated '
-             'working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows at the right with afternoon sun; '
+    'sala': ('ROOM: a dispatch room; the front wall has ONE wall screen with a green map of Poland, at its left a grey two-door metal cabinet and a plant, and a black speaker panel on each side of the screen; '
+             'rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated '
+             'working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows in the right-hand wall with afternoon sun; '
              'the glass doors are closed.'),
+    'sala_blur': 'ROOM: a dispatch room, seen only as soft blurred wall and window light behind her: no screen, no map, no other desk in view.',
+    'sala_back': ('ROOM: a dispatch room seen toward its plain back wall with ONE long interior window; rows of desks, each with two monitors, a keyboard and a black desk telephone; '
+                  'the wall screen, the large exterior windows and the glass doors are outside the frame.'),
 }
 CAM = {
     'K1': 'CAMERA: static, standing eye height, in the corner by the windows at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the far bench wall meets the blackboard wall in the far corner; the closed door is in the wall at frame-LEFT, nearer the camera than its middle.',
     'K1b': 'CAMERA: static, standing eye height, in the corner at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the windows are BEHIND the camera; the closed door is in the plain wall at frame-LEFT, nearer the camera than its middle.',
-    'K2': 'CAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; behind: two tall night windows with ONE narrow pillar, then the closed door; the bench only at the right.',
+    'K2': 'CAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; windows behind, then the door; the bench only at the right.',
     'K3': 'CAMERA: static, straight on to the board at board-centre height, in the middle of the room.',
     'K4': 'CAMERA: static, standing at the blackboard with its back to the board, looking toward the south wall with the closed door; windows at the LEFT of the frame, the end of the bench at the RIGHT.',
     'KA': 'CAMERA: static, wide view of the whole kitchen, the stove fully in frame at the left, nobody near the camera.',
@@ -208,30 +227,29 @@ f('UJ8-04_START', 'B', 'lab', 'K2', ['UJ810_OKNA', 'K2_OKNA', 'MAREK'], 'M',
   'two tall night windows stand close together, both equally wide; the wall pillar between them is narrow, each window about three times as wide as the '
   'pillar, as in the attached accepted frame crop; each window has exactly ONE vertical centre bar and horizontal bars continuous across it; behind both '
   'shoulders and in the gaps of his hair only dark night glass or the narrow pillar; windows, pillar and sill are softly and evenly out of focus.',
-  'second vertical bar, beige outline around the head, door')
+  'second vertical bar, beige outline around the head, door, chair, blackboard, loose chalk')
 f('UJ8-07_START', 'B', 'lab', 'K2', ['K2_SZ', 'TABLICA_B', 'VERA', 'MAREK'], 'VM',
   'SHOT (START FRAME): wide shot. Marek frame-RIGHT, nearer the camera; Vera frame-LEFT, farther; both stand at the blackboard, which runs along the '
-  'LEFT edge of the frame, facing it; Marek with the white chalk in his RIGHT hand, Vera with the yellow chalk in her RIGHT hand. The two wooden chairs '
+  'LEFT edge of the frame, facing it; Marek with the white chalk in his RIGHT hand, Vera with the yellow chalk in her RIGHT hand, so the ledge holds only one sponge: draw no other chalk there, whatever image 1 shows. The two wooden chairs '
   'and the free floor in front of the board are fully visible; the chairs are EMPTY, about one and a half metres from the board, seats facing it. '
-  'Board state B. Relaxed, routine.', 'chairs moved, bench in front of the windows')
+  'Board state B. Relaxed.', 'chairs moved, bench in front of the windows, third chair, chalk on the ledge')
 f('UJ8-07_KONIEC', 'B', 'lab', 'K2', ['VERA', 'MAREK'], 'VM',
   'SHOT (END FRAME): both now sit side by side on the two wooden chairs facing the blackboard, shoulders almost touching: Vera on the chair farther from the '
   'camera (frame-LEFT), Marek on the chair nearer the camera (frame-RIGHT). The chairs have NOT moved. Both chalk sticks (one white, one yellow) lie on the '
-  'chalk ledge. Neutral, relaxed faces, mouths closed, looking at the board.', 'chairs moved, person beside a chair', zal=['UJ8-07_START'], sama=True)
+  'chalk ledge with one sponge and no other chalk. Neutral, relaxed faces, mouths closed, looking at the board.', 'chairs moved, person beside a chair, third chair, extra chalk', zal=['UJ8-07_START'], sama=True)
 f('UJ8-08_START', 'B', 'lab', 'K2', ['K2_SZ', 'UJ810_OKNA', 'VERA', 'MAREK'], 'VM',
   'SHOT: medium shot of Marek seated on his wooden chair in the foreground, three-quarter view, looking frame-LEFT and up at the schematic (NOT at Vera), '
   'both hands on his knees, mouth closed. Vera sits on the chair immediately frame-LEFT of his, farther from the camera, softly out of focus, looking '
-  'at him; the two seats are about half a metre apart, a narrow gap. Both chairs are about one and a half metres from the board. Board state B: short '
-  'white arrow and yellow check between the two central rectangles. Both chalk sticks lie on the ledge. Vera wears black FLAT shoes.',
-  'high heels, board in state A, chairs against the window wall')
+  'at him; the two seats are about half a metre apart, a narrow gap. Board state B: short '
+  'white arrow and yellow check between the two central rectangles. Exactly one white and one yellow chalk stick lie on the ledge with one sponge, no other chalk, whatever image 1 shows.',
+  'high heels, board in state A, chairs against the window wall, third chair, extra chalk')
 f('UJ8-11_START', 'B', 'lab', 'K4', ['K4_DRZWI', 'VERA', 'MAREK'], 'VM',
-  'SHOT: close two-shot, straight on, of the two seated on plain wooden chairs facing the camera. Vera frame-LEFT looks frame-RIGHT at Marek with soft eyes '
-  'and a calm neutral mouth: lips together in a straight relaxed line with level corners. Marek frame-RIGHT looks at the blackboard just above the lens, '
-  'neutral face, mouth closed. THE DOOR is in the LEFT half of the frame behind Vera: ONE plain dark-brown wooden door leaf in a matching frame, to the '
-  'right of the window; its hinge edge about a quarter of the frame width from the left edge, partly hidden behind Vera, with a clear strip of plain wall '
-  'between the window and the door frame; its handle edge a little under half the frame width from the left edge, the lever handle visible in the gap '
-  'between the two heads; closed. Behind Marek, in the whole right half, only plain warm painted wall.',
-  'door in the right half, patched lips, second door')
+  'SHOT: close two-shot, straight on, of the two seated on plain wooden chairs facing the camera. Vera frame-LEFT looks frame-RIGHT at Marek with soft eyes, '
+  'lips together in a calm straight line. Marek frame-RIGHT looks at the blackboard just above the lens, '
+  'neutral face, mouth closed. THE DOOR is in the LEFT half of the frame behind Vera: ONE dark-brown wooden door in a matching frame, to the '
+  'right of the window, with a clear strip of plain wall between window and door frame; its hinge edge about a quarter of the frame width from the left edge, partly hidden behind Vera, '
+  'the lever handle visible in the gap between the two heads; closed. Behind Marek, in the whole right half, only plain warm painted wall, no window, no door.',
+  'door in the right half, patched lips, second door, window in the right half, blackboard')
 f('UJ8-13_START', 'B', 'lab', 'K2', ['K2_OKNA', 'MAREK'], 'M',
   'SHOT: close-up of Marek alone, seated, three-quarter view, looking frame-LEFT and up at the blackboard, which is outside the frame on the left. Quiet, '
   'warm face, mouth closed. His chair is the ONLY chair visible: no other chair, no chair back and no shadow of a chair anywhere in the frame; '
@@ -246,17 +264,21 @@ f('UJ8-15_START', 'B', 'lab', 'K4', ['K4_POKOJ', 'VERA', 'MAREK'], 'VM',
 f('UJ8-15_KONIEC', 'B', 'lab', 'K4', ['VERA', 'MAREK'], 'VM',
   'SHOT (END FRAME): Marek now stands at the laboratory bench at the RIGHT edge of the frame, side-on to the camera, both hands on the pile of papers; Vera '
   'still sits on her chair frame-LEFT, looking down; Marek\'s chair stands EMPTY in the same place. The door is closed.', 'Marek sitting', zal=['UJ8-15_START'], sama=True)
-f('UJ8-16_START', 'B', 'lab', 'K2', ['K2_SZ', 'M09_BLAT', 'VERA', 'MAREK'], 'VM',
+f('UJ8-16_START', 'B', 'lab', 'K2', ['K2_DB', 'VERA', 'MAREK'], 'VM',
   'SHOT: medium shot of Marek standing at the laboratory bench along the west wall, turned toward it, his face in three-quarter view from the front-right, '
   'eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands; his mouth is closed and clearly visible. Vera sits on her chair '
-  'farther from the camera at the LEFT edge of the frame, softly out of focus, looking at him; she wears black FLAT shoes. Both chairs stand about one and '
-  'a half metres from the board, not against it. Matter-of-fact face.', 'high heels, chairs against the board',
+  'farther from the camera at the LEFT edge of the frame, softly out of focus, looking at him; she wears black FLAT shoes. Vera sits on one of the two chairs, the other is EMPTY, '
+  'neither stands against the board. Matter-of-fact face.', 'high heels, chairs against the board, third chair, extra chalk',
   uwaga='pierwsza do proby w paczce B (plan)')
-f('UJ8-18_START', 'B', 'lab', 'K2', ['K2_SZ', 'VERA', 'MAREK'], 'VM',
+f('UJ8-18_START', 'B', 'lab', 'K2', ['K2_DB', 'VERA', 'MAREK'], 'VM',
   'SHOT: medium shot: Marek stands frame-RIGHT at the laboratory bench, holding the pile of papers in his LEFT hand, sharp paper edges, his head turned toward '
   'the door; in the depth of the frame, in the centre, Vera stands small, seen from behind, about one and a half metres in front of the CLOSED plain wooden '
   'door (lever handle on the right of the leaf, hinges on the left); her hip and legs are fully visible. The lamp table stands in front of the windows, '
-  'the chairs about one and a half metres from the board.', 'brown patch on Vera, hands without fingers, door open')
+  'beside it exactly TWO empty chairs.', 'brown patch on Vera, hands without fingers, door open, third chair, second door, window in the door wall')
+for _z in F:   # paczka B: uklad pokoju i swiatlo wg baz K2/K4 (okna i drzwi tylko tam, gdzie je ma baza)
+    if _z['paczka'] == 'B':
+        _z.setdefault('light', 'lab_B')
+        _z.setdefault('roomk', 'lab_K2' if _z['cam'] == 'K2' else 'lab_K4')
 # ---------------- C: kuchnia ----------------
 f('UJ8-21_START', 'C', 'kit', 'KB', ['M10_SP', 'MAREK', 'UJ830_LOD'], 'M',
   'SHOT: medium shot, three-quarter view of Marek alone, seated on the BACK chair of the round table, between the table and the dresser, the dresser '
@@ -312,14 +334,14 @@ f('UJ8-29_START', 'C', 'kit', 'KA', ['M10_FULL', 'MAREK', 'AGA_A', 'VERA'], 'MAV
   'is pushed back and EMPTY. The pot lid lies on the counter next to the stove.', 'Vera stirring, Aga on the floor', zal=['UJ8-24_START'])
 # ---------------- D: sala, Marta ----------------
 SC = ' Marta is the only person in the foreground group; every other person is a seated working operator, small and soft.'
-f('UJ9-03_START', 'D', 'sala', None, ['SALA_POP', 'UJ701_ST', 'UJ915'], 'T',
+f('UJ9-03_START', 'D', 'sala', None, ['SALA_POP_BD', 'UJ701_ST', 'UJ915'], 'T',
   'CAMERA: static, standing eye height in the gap between Marta\'s fourth row and the fifth row, about two and a half metres behind her chair; the fifth row stays '
   'behind the camera. SHOT (START FRAME): medium-wide shot from behind and slightly to the right. Marta sits in the RIGHT half of the frame, three-quarter view '
   'from behind, on a swivel chair pulled in to her desk, her head right in front of her pair of monitors, the keyboard before her, a black pen in her RIGHT '
   'hand above the desk, her own black telephone to her RIGHT. Immediately to her LEFT in the same console stands the EMPTY desk of an absent colleague with its '
   'empty chair pulled back about half a metre, and a black desk telephone at its left end, handset on the hook, small green line light glowing; the desk is bare, '
   'no sheet of paper. Beyond it the central aisle with cable trays; in the depth at the upper left the wall screen with the green map; windows with afternoon '
-  'sun at the right. Focused, neutral face, mouth closed.' + SC, 'Marta in front of the wrong monitors, telephone on her left, paper on the empty desk')
+  'sun at the right. Focused, neutral face, mouth closed.' + SC, 'Marta in front of the wrong monitors, telephone on her left, paper on the empty desk, glass door in the frame')
 f('UJ9-03_KONIEC', 'D', 'sala', None, ['UJ915', 'UJ701_ST'], 'T',
   'SHOT (END FRAME, same camera, framing and light as the attached start frame): Marta\'s swivel chair is pushed back about half a metre from her desk and EMPTY; '
   'the black pen lies on her desk to the right of the keyboard; Marta STANDS in front of the empty neighbouring desk, close to the centre of the frame, at its '
@@ -344,7 +366,7 @@ f('UJ9-06_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'SHOT: big close-up of Marta\'s face from the chin to the forehead with a little margin, from a slightly lower angle, almost frontal, slightly from the left; her face in '
   'the RIGHT half of the frame. The background is one uniformly blurred wall or window light: no readable map, no wall screen, no second telephone, no empty chairs. The '
   'handset is at her RIGHT ear, held in her RIGHT hand: only its edge shows behind her cheek. Her mouth is fully visible and closed. Listening, eyes fixed, professional face.',
-  'wall screen, map, second telephone, chair', zal=['UJ9-04_START'])
+  'wall screen, map, second telephone, chair', zal=['UJ9-04_START'], roomk='sala_blur', light='sala_nomap')
 f('UJ9-07_START', 'D', 'sala', None, ['MARTA', 'UJ915', 'UJ701_ST'], 'T',
   'SHOT: chest-up shot from the side, the camera lower and closer to the desk than in the last attached image. The black desk telephone (low slanted body, small grey display '
   'without readable characters, black spiral cord) stands at the lower LEFT edge of the frame with its hook EMPTY. Marta in the RIGHT half, three-quarter view turned '
@@ -379,16 +401,16 @@ f('UJ9-01_START', 'E', 'sala', None, ['SALA_POP', 'UJ701_ST', 'UJ915', 'TOMEK'],
   'front of the wall screen in the LEFT half of the frame, side-on to the screen, facing frame-RIGHT toward Marta, hands at his sides. The cabinet left of the screen is '
   'closed. Marta and Tomek are the only two named people; every other person is a seated operator, small and soft.', 'pen in the left hand, loose cable, standing operators',
   uwaga='G: drobna/DU-3; plan: od nowa; telefon wg S3 (czarny, sluchawka wzdluz lewego boku)')
-f('UJ9-02_START', 'E', 'sala', None, ['SALA_S', 'DYZ', 'SALA_POP'], 'D',
+f('UJ9-02_START', 'E', 'sala', None, ['SALA_S_BD', 'DYZ'], 'D',
   'CAMERA: static, standing eye level just in front of the last row, looking toward the back wall; the other rows, Marta\'s console among them, lie behind the camera. SHOT: medium '
   'shot from the waist up of the duty officer alone in the foreground, at her own desk in the last row. She stands next to her own black swivel chair, body three-quarter '
   'toward the camera, head and eyes turned frame-LEFT toward the front of the room; arms relaxed along her sides, nothing in her hands; calm attentive face, mouth closed. In the '
   'lower part of the frame the near edge of HER OWN desk with her own monitor (plain dark back toward the camera), a keyboard with blank keys and one black desk '
   'telephone, handset on the cradle. BACKGROUND: at the neighbouring desks of the same last row exactly TWO seated operators, each at his or her own desk, monitor and chair, '
   'facing the camera, hands on keyboard or mouse, eyes on the monitors, softly out of focus, one in a grey sweater, one in a white shirt; every visible chair is occupied '
-  'except hers. The back wall behind them with one long interior window, soft; the glass doors are outside the frame. Monitor frames without logos.',
-  'empty chair at a desk, striped shoulders, logo on a monitor, handset in her hand, glass door in the frame',
-  uwaga='wariant dyzurnej: DYZURNA_30_3_4_lewo (ECHO-270, uzasadnienie w polu dyzurna)', dyzurna=True)
+  'except hers. The back wall behind them with one long interior window, soft; no exterior window, no glass door and no wall screen in the frame. Monitor frames without logos.',
+  'empty chair at a desk, striped shoulders, logo on a monitor, handset in her hand, glass door in the frame, third operator',
+  uwaga='wariant dyzurnej: DYZURNA_30_3_4_lewo (ECHO-270, uzasadnienie w polu dyzurna)', dyzurna=True, roomk='sala_back', light='sala_nomap')
 f('UJ9-08_START', 'E', 'sala', None, ['SALA_N', 'TOMEK', 'UJ915'], 'TO',
   'CAMERA: static, standing eye height in the central aisle with the cable trays, about four metres behind Marta\'s console, looking toward the front wall; in the depth the wall '
   'screen with the green map. SHOT (START FRAME): medium-wide two-shot. Marta stands in the RIGHT half of the frame at the empty desk at the left end of her console (that '
@@ -408,12 +430,12 @@ f('UJ9-11-12_START', 'E', 'sala', None, ['TOMEK'], 'O',
   'SHOT: close-up from the shoulders up of Tomek alone, three-quarter view turned frame-RIGHT toward Marta, who stands outside the frame on the right; behind him the central '
   'aisle and the edge of the wall screen with the green map, softly out of focus. Eyebrows drawn together, eyes searching her face, mouth closed. Tomek is the only person in '
   'the foreground.', 'Marta in the frame', zal=['UJ9-08_KONIEC'])
-f('UJ9-16_START', 'E', 'sala', None, ['S2H', 'M02_V6', 'SALA_POP'], '',
+f('UJ9-16_START', 'E', 'sala', None, ['S2H', 'M02_V6', 'SALA_POP_BD'], '',
   'CAMERA: static, at the eye height of a seated person, at the front-RIGHT of the cabinet, looking slightly up at it. SHOT: close shot of the grey two-door metal cabinet filling '
   'the centre of the frame, seen from the front-RIGHT: a narrow strip of its RIGHT side panel is visible along its right edge, its left side panel stays hidden behind the front; '
   'the top edge slopes gently down toward frame-LEFT. The cabinet has two vertical handles, a small box on top and a plain smooth nameplate; the doors are closed; no folder. The '
   'potted plant at frame-LEFT; along the frame-RIGHT edge a soft out-of-focus strip of the calm GREEN map on the wall screen. A quiet empty corner of the room: no people.',
-  'people, folder, text on the nameplate, left side of the cabinet')
+  'people, folder, text on the nameplate, left side of the cabinet, glass door')
 
 
 def zloz(z):
