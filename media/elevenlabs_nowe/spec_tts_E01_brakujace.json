@@ -181,12 +181,12 @@
    "scene": "SCENA P2",
    "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 2000 ms",
    "previous_text": "Vera -- gdzie jest wydruk z serii trzeciej?",
-   "next_text": "Pod czerwonym. (wstaje, idzie) Już widzę."
+   "next_text": "Pod czerwonym. (wstaje, idzie) Już wiem."
   },
   {
    "id": "E01-P2-014",
    "voice_id": "jGk1sjruA9wQTyWDbhL9",
-   "text": "[distracted, domestic, casual] Pod czerwonym. Już widzę.",
+   "text": "[distracted, domestic, casual] Pod czerwonym. Już wiem.",
    "model": "eleven_v4",
    "settings": {
     "stability": 0.5,
@@ -194,7 +194,7 @@
    },
    "language_code": "pl",
    "scene": "SCENA P2",
-   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 1300 ms",
+   "comment": "DĄBROWSKI / Matt – Deep & Calm / cel 1100 ms",
    "previous_text": "Na twoim biurku, pod czerwonym segregatorem.",
    "next_text": "Mamma! Pappa powiedział, że możemy jutro do parku!"
   },
@@ -210,7 +210,7 @@
    "language_code": "pl",
    "scene": "SCENA P2",
    "comment": "AGA / Kinga – Warm & Energetic Polish Voice / cel 2700 ms",
-   "previous_text": "Pod czerwonym. (wstaje, idzie) Już widzę.",
+   "previous_text": "Pod czerwonym. (wstaje, idzie) Już wiem.",
    "next_text": "Powiedział? To znaczy, że idziemy."
   },
   {

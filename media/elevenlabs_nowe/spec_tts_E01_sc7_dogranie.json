@@ -1,0 +1,190 @@
+{
+ "version": 1,
+ "project": "ZERO E01 sc7 dogranie (ECHO-374, ECHO-375)",
+ "status": "DRY-RUN: po operatorze, niezatwierdzone. Nie uruchamiac bez osobnej zgody wlasciciela; 0 wywolan API w tym zleceniu.",
+ "dry_run": true,
+ "limity": {
+  "limit_kredytow_sesji": 500,
+  "max_prob_na_kwestie": 3,
+  "reguly": "stop po 3. probie danej kwestii albo po przekroczeniu limitu sesji (licznik konta przed/po + naglowek kosztu, jak w gen_dogrania_sc7_sc8_r1.py); kolejna proba tylko gdy dlugosc poza tolerancja lub dykcja nie przechodzi odsluchu; jeden operator platny naraz",
+  "szacunek_kredytow": {
+   "zasada": "ok. 0,45 kredytu na znak (log DOGRANIA_sc7_sc8_r1: 0,43-0,45)",
+   "na_probe": {
+    "E01-P2-014B": 20,
+    "E01-P2-015": 40,
+    "E01-P2-017": 30
+   },
+   "maks_3_proby": 270
+  }
+ },
+ "wspolne": {
+  "model": "jak w media/elevenlabs_nowe/spec_tts_E01_brakujace.json (pole model)",
+  "language_code": "pl",
+  "output_format": "mp3_44100_128"
+ },
+ "glos_Agi_ECHO-375": {
+  "uwaga": "Wlasciciel: glos za dzieciecy/seplenie; ma byc wyrazniejszy, nadal dziecko. Wiek liczbowo nie trafia do repo (ECHO-223).",
+  "arkusz": "G-AGA-MALA (GL-07, A04 4.7)",
+  "wariant_A_domyslny": {
+   "voice_id": "hq1SDzCP9HutY7Ea9PAW",
+   "settings": {
+    "stability": 0.65,
+    "similarity_boost": 0.8
+   },
+   "znacznik": "[child, excited, clear articulation, crisp consonants]",
+   "opis": "ten sam glos, wyzsza stabilnosc i podobienstwo (bylo 0,5 / 0,75), znacznik dykcji; bez dodatkowych kosztow glosu"
+  },
+  "wariant_B_jesli_A_nie_przejdzie": {
+   "voice_design_prompt": "Native Polish. Preschool-aged girl, a little older and more mature than a toddler. Good quality. Bright child's voice with very clear articulation, crisp consonants, no lisp, natural excitement; short breathless phrases.",
+   "uwaga": "Voice Design = nowy glos, osobna zgoda wlasciciela i odsluch porownawczy; polityka dla glosu dziecka wg Q4 w instrukcji"
+  },
+  "kryterium_odsluchu": "spolgloski s/sz/cz/rz/p/t wyrazne, brak seplenienia, tempo i tembr dziecka zachowane"
+ },
+ "nagrania": [
+  {
+   "id": "E01-P2-014B",
+   "tekst_sceny": "Już wiem.",
+   "tekst_do_wklejenia": "[distracted, domestic, casual] Już wiem.",
+   "postac": "DABROWSKI",
+   "voice_id": "jGk1sjruA9wQTyWDbhL9",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75
+   },
+   "previous_text": "Pod czerwonym.",
+   "next_text": "Mamma! Pappa powiedział, że możemy jutro do parku!",
+   "ujecie": "UJ8-23 (UJ8-23.mp4, in 1,0-7,0 s)",
+   "okno_ust_klip_s": [
+    3.44,
+    4.31
+   ],
+   "okno_ust_v11b_s": [
+    110.98,
+    111.85
+   ],
+   "okno_ust_v12_s": [
+    109.69,
+    110.56
+   ],
+   "cel_ms": 870,
+   "tolerancja_ms": 60,
+   "obecna_mowa_v12_s": [
+    109.71,
+    110.28
+   ],
+   "obecny_rozjazd_s": {
+    "start": 0.02,
+    "koniec": -0.28
+   },
+   "sylaby": "2 (bylo 3: Już widzę)",
+   "miejsce_w_miksie": "zastepuje faze B pliku E01-P2-014 (po podziale 110,40 s pliku); faza A „Pod czerwonym.” bez zmian",
+   "pomiar": "klatki OpenCV, ruch ust co 3 kl. (8 odsw./s), +-0,06 s; usta zamkniete 2,75-3,38 s klipu, otwarte 3,44-4,31, potem wstaje",
+   "proby_max": 3
+  },
+  {
+   "id": "E01-P2-015",
+   "tekst_sceny": "Mamma! Pappa powiedział, że możemy jutro do parku!",
+   "tekst_do_wklejenia": "[child, excited, clear articulation, crisp consonants] Mamma! Pappa powiedział, że możemy jutro do parku!",
+   "postac": "AGA",
+   "voice_id": "wg glos_Agi_ECHO-375",
+   "settings": {
+    "stability": 0.65,
+    "similarity_boost": 0.8
+   },
+   "previous_text": "Pod czerwonym. Już wiem.",
+   "next_text": "Powiedział? To znaczy, że idziemy.",
+   "ujecie": "UJ8-25 (UJ8-25_r2_lokalny_v1.mp4, in 0-5,17 s)",
+   "okno_ust_klip_s": [
+    0.375,
+    4.292
+   ],
+   "okno_ust_v11b_s": [
+    118.92,
+    122.83
+   ],
+   "okno_ust_v12_s": [
+    117.63,
+    121.54
+   ],
+   "cel_ms": 3900,
+   "tolerancja_ms": 150,
+   "obecna_mowa_v12_s": [
+    117.63,
+    121.27
+   ],
+   "obecny_rozjazd_s": {
+    "start": 0.0,
+    "koniec": -0.27
+   },
+   "powod": "glos (ECHO-375); koniec mowy 0,27 s przed zamknieciem ust",
+   "proby_max": 3
+  },
+  {
+   "id": "E01-P2-017",
+   "tekst_sceny": "Pappaaaaa. Jutro park?",
+   "tekst_do_wklejenia": "[child, excited, drawn-out “Pappaaaa”, clear articulation] Pappaaaaa. Jutro park?",
+   "postac": "AGA",
+   "voice_id": "wg glos_Agi_ECHO-375",
+   "settings": {
+    "stability": 0.65,
+    "similarity_boost": 0.8
+   },
+   "previous_text": "Powiedział? To znaczy, że idziemy.",
+   "next_text": "Jutro park. Obiecuję.",
+   "ujecie": "UJ8-27 (UJ8-27.mp4, in 0-5 s; plan ogolny, Aga w polprofilu/tylem, usta niemierzalne)",
+   "okno_ust_klip_s": null,
+   "okno_mowy_klip_s": [
+    1.51,
+    4.17
+   ],
+   "okno_v12_s": [
+    128.01,
+    130.67
+   ],
+   "cel_ms": 2600,
+   "tolerancja_ms": 200,
+   "obecna_mowa_v12_s": [
+    128.02,
+    130.62
+   ],
+   "obecny_rozjazd_s": "niemierzalny z ust",
+   "powod": "glos (ECHO-375)",
+   "proby_max": 3,
+   "warunek": "dogranie po decyzji o UJ8-27/28 (ECHO-372 P25 = B, nowy klip UJ8-28); okno do potwierdzenia na nowym klipie"
+  }
+ ],
+ "do_decyzji_bez_nagrania": [
+  {
+   "id": "E01-P2-010",
+   "tekst": "Jest późno. Jutro o ósmej mamy radę wydziału.",
+   "ujecie": "UJ8-16 (UJ8-16_biurko_v9.mp4)",
+   "okno_ust_klip_s": [
+    1.58,
+    2.7
+   ],
+   "okno_ust_v12_s": [
+    75.58,
+    76.7
+   ],
+   "mowa_v12_s": [
+    75.3,
+    78.52
+   ],
+   "obecny_rozjazd_s": {
+    "start": -0.28,
+    "koniec": 1.82
+   },
+   "problem": "usta Marka (profil, wzrok w dol) ruszaja sie tylko 1,1 s (dwa wybuchy 1,62-2,00 i 2,25-2,62), potem zamkniete do konca klipu (ok. 15 sylab, 1,1 s = ponad 13 sylab/s - niewykonalne samym nagraniem)",
+   "warianty": {
+    "A": "nowy klip UJ8-16 z ruchem ust przez cala kwestie (platne wideo), nagranie bez zmian",
+    "B": "nagranie w oknie 75,58-76,70 obejmuje tylko „Jest późno. Jutro”, reszte kwestii ukryc ciecie na Vere (zmiana montazu)",
+    "C": "bez zmian, zaakceptowac rozjazd"
+   },
+   "zadnych_wywolan": true
+  }
+ ],
+ "uwagi": [
+  "P2-018 (Marek, UJ8-28): bez nowego nagrania; okna ust z nowego klipu po ECHO-372 P25 = B",
+  "Vera: wzrost/obecnosc w UJ8-28 to usterka klipu, nie nagrania"
+ ]
+}

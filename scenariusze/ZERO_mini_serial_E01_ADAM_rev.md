@@ -1331,7 +1331,7 @@ z codziennością i nie pamięta początku.
   Na twoim biurku, pod czerwonym segregatorem.
 
   DĄBROWSKI
-  Pod czerwonym. (wstaje, idzie) Już widzę.
+  Pod czerwonym. (wstaje, idzie) Już wiem.
 
 Z pokoju: AGA (mała, może 4-5 lat) wybiega do kuchni.
 

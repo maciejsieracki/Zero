@@ -123,7 +123,7 @@ Kolumny: **Mowa w pliku** = od–do (długość) przy −35 dB, w sekundach plik
 | UJ8-17 | E01-P2-011 | `E01-P2-011.mp3` | 0,01–1,36 (1,35) | 1,36 | 1,50–2,86 (1,36) | 7 | +0,01 | +0,00 | OK |  |
 | UJ8-21 | E01-P2-012 | `E01-P2-012.mp3` | 0,19–3,04 (2,85) | 2,89 | 1,30–4,19 (2,89) | 6 | +0,00 | -0,04 | OK |  |
 | UJ8-22 | E01-P2-013 | `E01-P2-013.mp3` | 0,10–2,79 (2,69) | 2,85 | 1,50–4,35 (2,85) | 6 | +0,10 | -0,06 | ROZBIEŻNOŚĆ (+0,10 / -0,06) | dźwięk rusza +0,10 s względem otwarcia ust; mowa kończy się -0,06 s względem zamknięcia ust; karta = pomiar −40 dB; różnica to cichy wdech/wybrzmienie między −40 a −35 dB |
-| UJ8-23 | E01-P2-014 | `E01-P2-014.mp3` | 0,03–2,10 (2,07) | 2,27 | 1,50–3,77 (2,27) | 7 | +0,03 | -0,17 | ROZBIEŻNOŚĆ (+0,03 / -0,17) | mowa kończy się -0,17 s względem zamknięcia ust; karta = pomiar −40 dB; różnica to cichy wdech/wybrzmienie między −40 a −35 dB |
+| UJ8-23 | E01-P2-014 | `E01-P2-014.mp3` | 0,03–2,10 (2,07) | 2,27 | 1,50–3,77 (2,27) | 7 | +0,03 | -0,17 | NIEAKTUALNE (ECHO-374: „Już widzę” → „Już wiem”; pomiar starego pliku; do ponownego pomiaru po nowym nagraniu, cel pełnej kwestii ok. 1,1 s SZACUNEK) | mowa kończy się -0,17 s względem zamknięcia ust; karta = pomiar −40 dB; różnica to cichy wdech/wybrzmienie między −40 a −35 dB |
 | UJ8-25 | E01-P2-015 | `E01-P2-015.mp3` | 0,03–3,29 (3,26) | 3,29 | 1,50–4,79 (3,29) | 7 | +0,03 | +0,00 | OK |  |
 | UJ8-26 | E01-P2-016 | `E01-P2-016.mp3` | 0,06–2,32 (2,26) | 2,35 | 1,30–3,65 (2,35) | 5 | +0,06 | -0,03 | ROZBIEŻNOŚĆ (+0,06 / -0,03) | dźwięk rusza +0,06 s względem otwarcia ust; karta = pomiar −40 dB; różnica to cichy wdech/wybrzmienie między −40 a −35 dB |
 | UJ8-27 | E01-P2-017 | `E01-P2-017.mp3` | 0,03–2,48 (2,45) | 2,50 | 1,50–4,00 (2,50) | 5 | +0,03 | -0,02 | OK |  |

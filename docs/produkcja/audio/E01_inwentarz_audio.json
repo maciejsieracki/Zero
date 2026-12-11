@@ -989,8 +989,8 @@
   "id": "E01-P2-014",
   "scena": "SCENA P2",
   "postac": "DĄBROWSKI",
-  "tekst": "Pod czerwonym. (wstaje, idzie) Już widzę.",
-  "cel_ms": 1300,
+  "tekst": "Pod czerwonym. (wstaje, idzie) Już wiem.",
+  "cel_ms": 1100,
   "okno_ms": [
    96500,
    97800

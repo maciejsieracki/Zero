@@ -136,7 +136,7 @@ Pomiar: `python3 narzedzia/czasy_realne_E01.py` (ffmpeg silencedetect -40 dB / 0
 | E01-P2-011 | VERA | Będę na ósmą. Dobranoc. (tekst wg ECHO-209; czasy ze starego nagrania) | 0.8 | 1.88 | 0.00–1.36 | 1.36 | +0.56 | nowe (ECHO-104) |
 | E01-P2-012 | DĄBROWSKI | Vera -- gdzie jest wydruk z serii trzeciej? | 2.3 | 3.08 | 0.19–3.08 | 2.89 | +0.59 | nowe (ECHO-104) |
 | E01-P2-013 | VERA | Na twoim biurku, pod czerwonym segregatorem. | 2.0 | 2.85 | 0.00–2.85 | 2.85 | +0.85 | nowe (ECHO-104) |
-| E01-P2-014 | DĄBROWSKI | Pod czerwonym. (wstaje, idzie) Już widzę. | 1.3 | 2.27 | 0.00–2.27 | 2.27 | +0.97 | nowe (ECHO-104) |
+| E01-P2-014 | DĄBROWSKI | Pod czerwonym. (wstaje, idzie) Już wiem. | 1.3 | 2.27 | 0.00–2.27 | 2.27 | +0.97 | czasy starego nagrania „Już widzę”, do zmierzenia (ECHO-374) |
 | E01-P2-015 | AGA | Mamma! Pappa powiedział, że możemy jutro do parku! | 2.7 | 3.63 | 0.00–3.29 | 3.29 | +0.59 | nowe (ECHO-104) |
 | E01-P2-016 | VERA | Powiedział? To znaczy, że idziemy. | 1.7 | 2.35 | 0.00–2.35 | 2.35 | +0.65 | nowe (ECHO-104) |
 | E01-P2-017 | AGA | Pappaaaaa. Jutro park? | 2.0 | 2.85 | 0.00–2.50 | 2.50 | +0.50 | nowe (ECHO-104) |

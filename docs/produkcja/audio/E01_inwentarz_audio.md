@@ -101,7 +101,7 @@
 | E01-P2-011 | VERA | Będę na ósmą. Dobranoc. (tekst wg ECHO-209) | 800 | **BRAK** |  |  |
 | E01-P2-012 | DĄBROWSKI | Vera -- gdzie jest wydruk z serii trzeciej? | 2300 | **BRAK** |  |  |
 | E01-P2-013 | VERA | Na twoim biurku, pod czerwonym segregatorem. | 2000 | **BRAK** |  |  |
-| E01-P2-014 | DĄBROWSKI | Pod czerwonym. (wstaje, idzie) Już widzę. | 1300 | **BRAK** |  |  |
+| E01-P2-014 | DĄBROWSKI | Pod czerwonym. (wstaje, idzie) Już wiem. | 1100 | **BRAK** |  |  |
 | E01-P2-015 | AGA | Mamma! Pappa powiedział, że możemy jutro do parku! | 2700 | **BRAK** |  |  |
 | E01-P2-016 | VERA | Powiedział? To znaczy, że idziemy. | 1700 | **BRAK** |  |  |
 | E01-P2-017 | AGA | Pappaaaaa. Jutro park? | 2000 | **BRAK** |  |  |

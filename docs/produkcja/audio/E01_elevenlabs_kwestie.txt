@@ -3314,7 +3314,7 @@ KONTEKST (ECHO-068):
   Scena, miejsce i moment T: INT. LABORATORIUM UW / MIESZKANIE — PRZESZŁOŚĆ (SC L428); napis „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.” (SC L431); Vera ok. 35 lat (SC L429); rok: BRAK DANYCH
   Kto słyszy i z jakiej odległości: mówi z kuchni do Marka w drugim pokoju lub obok; ok. 2-3 m (PROPOZYCJA REZYSERSKA)
   Kwestia poprzednia: E01-P2-012 (DĄBROWSKI): „Vera -- gdzie jest wydruk z serii trzeciej?”
-  Kwestia następna: E01-P2-014 (DĄBROWSKI): „Pod czerwonym. (wstaje, idzie) Już widzę.”
+  Kwestia następna: E01-P2-014 (DĄBROWSKI): „Pod czerwonym. (wstaje, idzie) Już wiem.”
   Relacja rozmówców: współpracownicy w pracy i w domu; „Kończą zdania wzajemnie” (SC L455); status małżeński: BRAK DANYCH
   Rola i funkcja postaci: ok. 35 lat, współpracowniczka Dąbrowskiego przy jednej tablicy, matka małej Agi (SC L429, L511-L517)
   Co postać wie i czego nie wie: zna projekt i wariant; w SC nic nie wskazuje, że w P2 wie o niewierności Dąbrowskiego (to dopiero P3, SC L676); kontekst sceny: Vera i Marek są zgrani w pracy i w domu; nie wiedzą, co będzie dalej (blok jest przeszłością widza, nie ich)
@@ -3345,9 +3345,9 @@ LINIA SCENARIUSZA: L509 (etykieta mówcy w L508; scenariusz ZERO_mini_serial_E01
 POSTAĆ: DĄBROWSKI
 GŁOS (symbol z instrukcji .md): G-DABROWSKI-P2 (arkusz GL-06 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
-Pod czerwonym. (wstaje, idzie) Już widzę.
+Pod czerwonym. (wstaje, idzie) Już wiem.
 TEKST DO WKLEJENIA (ElevenLabs v4; znaczniki w nawiasach kwadratowych są PROPOZYCJĄ, tekst bez nawiasów = tekst dosłowny):
-[distracted, domestic, casual] Pod czerwonym. Już widzę.
+[distracted, domestic, casual] Pod czerwonym. Już wiem.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
@@ -3369,13 +3369,13 @@ KONTEKST (ECHO-068):
   Środowisko akustyczne i kanał: laboratorium w późny wieczór: cisza, szum aparatury, kreda/marker (PROPOZYCJA REZYSERSKA); mieszkanie: kuchnia, ciepła lampa, gotowanie, w tle zabawa dziecka z innego pokoju (SC L498-L499)
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: didaskalium „(wstaje, idzie)” NIE jest czytane; w paste usunięte (zob. tekst do wklejenia)
-  Tempo i pauzy: 2,8-3,2 sł/s; pauza w miejscu didaskalium: „Pod czerwonym. [ruch] Już widzę.”
+  Tempo i pauzy: 2,8-3,2 sł/s; pauza w miejscu didaskalium: „Pod czerwonym. [ruch] Już wiem.”
   Akcent: polski standardowy; akcent w SC i materiałach: BRAK DANYCH (A04, szukano: SZ-AK); PROPOZYCJA: neutralna polszczyzna warszawska
   Tembr: stabilny, koleżeński baryton (A04 4.6, P2)
   Emocja i podtekst: rozproszenie; podtekst: brak
   Sytuacja: późny wieczór; potem wieczór w mieszkaniu
-CZAS DOCELOWY (ms): 1300
-  Źródło: docs/produkcja/ujecia/UJ08_blok_p2.md, tabela czasów kwestii, wiersz 383 (K14): 4 słów PL, czas PL 1,3 s
+CZAS DOCELOWY (ms): 1100
+  Źródło: docs/produkcja/ujecia/UJ08_blok_p2.md, tabela czasów kwestii, wiersz 383 (K14): 4 słów PL, czas PL 1,3 s [ECHO-374: „Już widzę” → „Już wiem”, 7 → 6 sylab; cel pełnej kwestii ok. 1100 ms = SZACUNEK do zmierzenia po nagraniu; dogranie samej frazy „Już wiem.”: okno ust 3,44–4,31 s klipu UJ8-23, cel ok. 870 ms, zob. media/elevenlabs_nowe/spec_tts_E01_sc7_dogranie.json]
   okno w sekwencji (ms): 96500-97800 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 96,5-97,8)
   okno w sekwencji (klatki 24 fps): 2316-2347 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
@@ -3403,7 +3403,7 @@ USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I
 KONTEKST (ECHO-068):
   Scena, miejsce i moment T: INT. LABORATORIUM UW / MIESZKANIE — PRZESZŁOŚĆ (SC L428); napis „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.” (SC L431); Vera ok. 35 lat (SC L429); rok: BRAK DANYCH
   Kto słyszy i z jakiej odległości: laboratorium: Vera i Marek przy tej samej tablicy, ok. 1 m (SC L434-L436); mieszkanie: Vera przy kuchence, Marek z papierami, mała Aga wbiega z pokoju (SC L511-L523)
-  Kwestia poprzednia: E01-P2-014 (DĄBROWSKI): „Pod czerwonym. (wstaje, idzie) Już widzę.”
+  Kwestia poprzednia: E01-P2-014 (DĄBROWSKI): „Pod czerwonym. (wstaje, idzie) Już wiem.”
   Kwestia następna: E01-P2-016 (VERA): „Powiedział? To znaczy, że idziemy.”
   Relacja rozmówców: ojciec i córka (SC L520 „Pappaaaaa”, L522 „bierze ją na ręce”)
   Rola i funkcja postaci: mała dziewczynka, ok. 4-5 lat (SC L511 „mała, może 4-5 lat”); córka Very i Dąbrowskiego („Mamma”, „Pappa”, „Pappaaaaa”, SC L513-L520; Dąbrowski = ojciec Agi wg obsady SC L45-L46); funkcja: zwykła scena rodzinna w bloku przeszłości (SC L526 „Zwykła scena. Zupełnie zwykła.”); wiedza widza o relacji Vera-Aga: ECHO-020, rozbieżność z SC L16 i L41 pokazana w instrukcji (wiek i rola dorosłej Agi z teraźniejszości dotyczą tylko symbolu G-AGA-DZIS)
