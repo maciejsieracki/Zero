@@ -302,6 +302,8 @@ Czasy w kolumnie "mimika" liczone od poczatku danego ujecia (s); poczatek i koni
 | UJ8-29 | 0-3 s: Aga smieje sie na rekach Marka; Marek usmiechniety; Vera L z lyzka, wzrok na nich, usta w spokojnym polusmiechu (PR); oddech rowny | Vera nieruchoma przy kuchence; Marek z Aga na rekach; trzy osoby w jednym kadrze [OPIS L74] | Wide shot, three figures in the kitchen: Marek holding a laughing child, Vera by the stove with a spoon in hand, watching them with a calm half-smile; an ordinary evening | Bez mowy. Smiech dziecka cichnie, dzwieki kuchni, oddech Very spokojny |
 | UJ8-30 | 0-1 s: Vera patrzy na nich, oczy miekkie; 1-3 s: utrzymuje spojrzenie, polusmiech powoli zanika do spokoju (PR; "Zwykła scena", SCEN L526); 3-4 s: oddech, wzrok pozostaje; bez interpretacji w mimice | lyzka w reku, nieruchoma poza przy kuchence; kamera zostaje na twarzy | Medium shot of Vera at the stove, spoon in hand, looking toward Marek and the child; her soft half-smile fades slowly into stillness; she keeps looking, breathing calmly, with no hint of anything beyond the ordinary moment | Bez mowy. Cichy oddech, dzwieki kuchni cichna, ok. 1 s ciszy na koncu ujecia |
 
+Vera patrzy na dziecko tulone przez ojca; ciepły, miękki uśmiech pojawia się w pierwszej sekundzie i jest utrzymany do końca ujęcia (ulga i czułość, bez żałoby).
+
 ### 3.4 Kroki czasowe (kazdy krok najwyzej 3 s)
 
 Starty mowy z sek. 4.1 (czasy bezwzgledne od poczatku sekwencji, w sekundach). Przejscia miedzy krokami to ciaglosc obrazu w obrebie ujecia; ciecia miedzy ujeciami wg 3C.

@@ -1,0 +1,18 @@
+{
+ "id": "UJ8-03",
+ "typ": "lokalny montaz (0 USD): r3 od kl. 36, zasloniecie martwych ust przecieciem na Marka (UJ8-10 kl. 192-264, nieuzyte w osi), powrot do Very",
+ "zrodla": {
+  "UJ8-03_r3.mp4": "9a2c7dbc5e13669b4f04e129494f4f03fcbf748fe747ce6cd0fd77d283ac4b1e",
+  "UJ8-10.mp4": "978c73549bbc03214f578d4b16761f815b4aca48bf1510dc4fd821bf4a96a53f"
+ },
+ "wynik": "UJ8-03_lokalny_v1.mp4",
+ "wynik_sha256": "9ea5b51c7f4e44253c34e596b60549cbc55be2270f80b6507d0e2d93df0be567",
+ "podzial": {
+  "r3_kl_36_206": "171 kl. (os kl. 192-362; usta Very ruszaja od kl. 72 klipu = os 9,5 s)",
+  "wstawka_Marek": "UJ8-10 kl. 192-264 (73 kl.) rozciagniete do 93 kl. (x1,274), os kl. 363-455 = 15,125-19,0 s",
+  "r3_kl_300_326": "27 kl. (os kl. 456-482), Vera z zamknietymi ustami, mowa skonczona (18,91 s)",
+  "klatek_wyniku": 291
+ },
+ "audio": false,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

@@ -1,0 +1,8 @@
+{
+ "id": "UJ8-29",
+ "typ": "regeneracja r2 (plik generatora bez zmian), meta tylko do weryfikacji SHA w montazu",
+ "wynik": "UJ8-29_r2.mp4",
+ "wynik_sha256": "f935bc0c1b6fd0d1097b68bec20ed322e75eba9fde2797bb29ac2f213cb7c4c3",
+ "audio": false,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

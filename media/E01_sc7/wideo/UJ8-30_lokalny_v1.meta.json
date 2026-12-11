@@ -1,0 +1,19 @@
+{
+ "id": "UJ8-30",
+ "typ": "lokalny montaz (0 USD): r2 kl. 0-22 (slaby usmiech, plan sredni) + wstawka zblizenia Very z UJ8-26 (usmiech), bez nowej generacji",
+ "zrodla": {
+  "UJ8-30_r2.mp4": "e5ddc43754f641024ad3d351f65aeaa7e1992780c97eb23d186e1fd26444bfe9",
+  "UJ8-26_lokalny_v1.mp4": "f985797dbd7f16941edc36627fc9d3e2b9c3b2ca43171fcbea1674be02aab1d4"
+ },
+ "wynik": "UJ8-30_lokalny_v1.mp4",
+ "wynik_sha256": "63ab4389eab404d84ffd055f8da0b33321b6d63f1d937adff560b9acd45e0b12",
+ "podzial": {
+  "r2_kl_0_22": "23 kl. (plan sredni)",
+  "zblizenie_A": "UJ8-26 kl. 0-31 (32 kl., usta zamkniete, lagodny usmiech, mrugniecie)",
+  "przenikanie": "5 kl.",
+  "zblizenie_B": "UJ8-26 kl. 86-120 x1,3 = 46 kl. (usmiech)",
+  "klatek_wyniku": 96
+ },
+ "audio": false,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

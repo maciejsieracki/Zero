@@ -1,0 +1,18 @@
+{
+ "id": "UJ8-18",
+ "typ": "lokalna poprawka drzwi v2 (0 USD): jak v1 (kl. 0-41, twarde ciecie, kl. 105-120), kl. 105-120 spowolnione x2,4, hold 40 kl. (v1: 62)",
+ "zrodla": {
+  "UJ8-18.mp4": "234bd56ab612cd280b102365b45594c816b7d23320de58e0ef25b9b725bc9aa3"
+ },
+ "wynik": "UJ8-18_lokalny_v2.mp4",
+ "wynik_sha256": "46719b79fa26d05f6cd7928b7fc2a8365d7b02d6bcd5b403a8ad35cff330d535",
+ "podzial": {
+  "zywe_A": "0-41",
+  "ciecie": "twarde (os 88,667 s)",
+  "zywe_B": "105-120 x2,4 = 38 kl.",
+  "hold_klatek": 40,
+  "klatek_wyniku": 120
+ },
+ "audio": false,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}
