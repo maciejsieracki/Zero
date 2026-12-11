@@ -1,0 +1,38 @@
+{
+ "id": "UJ8-11_START",
+ "wynik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-11_START_flash_test.png",
+ "sha256": "a201468f00579736e9d62ae532e25f418b36a751074860c9995b347ae9a2193f",
+ "model": "dola-seedream-5-0-flash-260915",
+ "tryb": "test porownawczy Flash (ECHO-299), nie runda, nie przyjete",
+ "porownanie_z": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-11_START_5.5_r2.png",
+ "porownanie_sha256": "02f45606f77815dd8736a8f1e2097b87955e3efddd77545c89be23d2f183145e",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop: edge of the window, plain wall and the door, cut above the chairs, so it shows NO chairs and no furniture at all: room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) Vera reference: face, hair and clothes only. 3) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; window glass dark night with a few tiny far lit windows, no skyline; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (the room crop wins): blackboard behind the camera; ONE white and ONE yellow chalk stick in the whole room, none in view; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it: the only chairs in the room are the two the characters sit on; the wall and floor right of Marek are empty up to the bench end; the bench with ONE lamp stands ONLY along the west wall, about one and a half metres from the chairs to the bench; windows in the left-hand wall; ONE closed brown door in the back wall.\nCAMERA: static, standing at the blackboard with its back to the board, looking toward the south wall with the closed door; windows at the LEFT of the frame, the end of the bench at the RIGHT.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: close two-shot, straight on, of the two seated on plain wooden chairs facing the camera. Vera frame-LEFT looks frame-RIGHT at Marek with soft eyes, lips together in a calm straight line. Marek frame-RIGHT looks at the blackboard just above the lens, neutral face, mouth closed. THE DOOR is in the LEFT half of the frame behind Vera: ONE dark-brown wooden door in a matching frame, to the right of the window, with a strip of plain wall between window and door frame; hinge edge about a quarter of the frame width from the left edge, partly hidden behind Vera, lever handle in the gap between the two heads; closed. Behind Marek, the whole right half is plain warm painted wall. The only chairs in the room are the two the characters sit on; the wall and floor right of Marek are empty up to the bench end.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, door in the right half, patched lips, second door, window in the right half, blackboard, third chair, fourth chair.",
+ "prompt_sha256": "13fd17002ddc3e6b47482799380d0ac5bfb613f781c61796e3ec5c38b683566c",
+ "size": "2560x1440",
+ "referencje": [
+  {
+   "id": "K4_DRZWI_BK",
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K4_okno_drzwi_bez_krzesel.png",
+   "sha256": "6f33a0a5d36cb93ebc495dfa78ba97ca4da71484c77ff75d457d74f68ce5d5ac"
+  },
+  {
+   "id": "VERA",
+   "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+   "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e"
+  },
+  {
+   "id": "MAREK",
+   "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+   "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be"
+  }
+ ],
+ "koszt_usd": 0.018,
+ "cennik": "obraz 0,018 USD, wejscia bez oplaty (wg cennika, nie wg rachunku dostawcy)",
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "czas": "2026-12-11 13:47:11"
+}

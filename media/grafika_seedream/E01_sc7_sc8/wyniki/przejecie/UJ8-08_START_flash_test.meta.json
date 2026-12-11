@@ -1,0 +1,43 @@
+{
+ "id": "UJ8-08_START",
+ "wynik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-08_START_flash_test.png",
+ "sha256": "6e11415d2908a42b064fe3b3010e4b05851db4e22fdb5902df7fa8f0256f2e06",
+ "model": "dola-seedream-5-0-flash-260915",
+ "tryb": "test porownawczy Flash (ECHO-299), nie runda, nie przyjete",
+ "porownanie_z": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-08_START_5.5_r3.png",
+ "porownanie_sha256": "6b774eb84b7af1684e36bc308d99992c900c51fef46ac1dabab9aa5d3796f314",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) laboratory crop of the window wall, lamp table and ONE brown door, the layout authority for the back wall; it holds no chairs, no ledge, no chalk: draw those from the words. 2) accepted frame, window part only: take ONLY the proportion of the narrow pillar to the windows. 3) Vera reference: face, hair and clothes only. 4) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; window glass dark night with a few tiny far lit windows, no skyline; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (the room crop wins): ONE green blackboard at the LEFT edge, schematic in white and yellow chalk, no letters; exactly ONE white and ONE yellow chalk stick in the whole room, lying on the ledge beside ONE sponge, nothing else on the ledge; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it, side by side, both occupied; the bench with ONE lamp stands ONLY along the west wall, the right-hand wall, about one and a half metres from the chairs to the bench; two tall windows with ONE narrow pillar in the back wall, a small lamp table under them; ONE closed brown door.\nCAMERA: static, standing eye height, in the corner by the bench at the LEFT end of the blackboard, looking diagonally into the room; the blackboard runs along the LEFT edge of the frame; windows behind, then the door; the bench only at the right.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT: medium shot of Marek seated on his wooden chair in the foreground, three-quarter view, looking frame-LEFT and up at the schematic (NOT at Vera), both hands on his knees, mouth closed. Vera sits on the chair immediately frame-LEFT of his, farther from the camera, softly out of focus, her face turned toward Marek, her eyes on his face, NOT at the camera; seats about half a metre apart. Exactly TWO chairs, side by side, both occupied. Board state B: short white arrow and yellow check between the two central rectangles. The ledge holds only ONE white chalk, ONE yellow chalk and ONE sponge.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, high heels, board in state A, chairs against the window wall, third chair, empty chair, chair in the foreground, Vera looking at the camera, extra chalk, white chalk pieces, second sponge.",
+ "prompt_sha256": "945376ca1142f5576bd5d98fd16999feff416462eaf8f90a99dd12522e97c30c",
+ "size": "2560x1440",
+ "referencje": [
+  {
+   "id": "K2_BK",
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K2_bez_krzesel_bez_kredy.png",
+   "sha256": "432a054af307fd8cc9e1bcb732f33a7ce3aa242bdaa103c145cbbba92035e73c"
+  },
+  {
+   "id": "UJ810_OKNA",
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_UJ8-10_okna.png",
+   "sha256": "13a24f0efb96b8b20771e707c9f565c8fa6d73ef398d28c0425d87837726ad4d"
+  },
+  {
+   "id": "VERA",
+   "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+   "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e"
+  },
+  {
+   "id": "MAREK",
+   "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+   "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be"
+  }
+ ],
+ "koszt_usd": 0.018,
+ "cennik": "obraz 0,018 USD, wejscia bez oplaty (wg cennika, nie wg rachunku dostawcy)",
+ "usage": {
+  "input_images": 4,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "czas": "2026-12-11 13:46:49"
+}

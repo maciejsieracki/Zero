@@ -1,0 +1,38 @@
+{
+ "id": "UJ8-17_KONIEC",
+ "wynik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_KONIEC_flash_test.png",
+ "sha256": "67d38429fb70a3735b6c4c3f3adcc7f3987ea856e3deb4a4dde64ae544f4c8cb",
+ "model": "dola-seedream-5-0-flash-260915",
+ "tryb": "test porownawczy Flash (ECHO-299), nie runda, nie przyjete",
+ "porownanie_z": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_KONIEC_5.5_r2.png",
+ "porownanie_sha256": "b8ff7b0386a9d7d9ebab7bb6d89225caa7169439087920b12505ecde0c7b3981",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change. 2) Vera reference: face, hair and clothes only. 3) Marek reference: face, hair and clothes only.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, late evening; only warm desk lamps, no ceiling lights; no window visible in the frame; faded warm-neutral palette (beige, faded gold, olive, matte brown).\nROOM (image 1 wins over words): ONE green blackboard at the right; exactly ONE white and ONE yellow chalk stick in the whole room, on its ledge beside ONE sponge; exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the bench with ONE lamp stands ONLY along the west wall, about one and a half metres from the chairs to the bench; ONE single neat stack of papers on it; the wall behind the bench is plain and smooth, no window; exactly ONE closed door at frame-left, brown wood with a dark frame.\nCAMERA: static, standing eye height, in the corner at the RIGHT end of the blackboard, looking diagonally into the room; the blackboard runs along the RIGHT edge of the frame; the windows are BEHIND the camera; the closed door is in the plain wall at frame-LEFT, nearer the camera than its middle.\nCHARACTERS (the same as in the attached references): Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery. Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses.\nSHOT (END FRAME): image 1 wins over any wording: copy its room, framing, camera position and distance, lamp light and props exactly; only the poses change. Vera is no longer seated: seen from behind, she walks calmly away from the camera toward the CLOSED door, about one and a half metres in front of it, not touching it. Her chair stands EMPTY exactly where it stood in image 1, the second chair in its place too. Marek is still small and soft at the bench in the background on the right, back to the camera, holding papers. Trousers of both people are one even dark colour, no stripes, no lighter side bands.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, window, night cityscape, door open, face of Vera toward the camera, wider framing, camera farther away, second door, second chalk, two separate sheets, striped trousers.",
+ "prompt_sha256": "c0d5a14f352fe0509e22eae6b6fa3055535f695eed96f3081aa859bb43f7e657",
+ "size": "2560x1440",
+ "referencje": [
+  {
+   "id": "ZAL:UJ8-17_START",
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_START_5.5_r3.png",
+   "sha256": "002454ef954f5b3f2e04ee6fb002cdb1a04b671e36f10d01e8b41a95d570d734"
+  },
+  {
+   "id": "VERA",
+   "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+   "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e"
+  },
+  {
+   "id": "MAREK",
+   "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+   "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be"
+  }
+ ],
+ "koszt_usd": 0.018,
+ "cennik": "obraz 0,018 USD, wejscia bez oplaty (wg cennika, nie wg rachunku dostawcy)",
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "czas": "2026-12-11 13:46:25"
+}

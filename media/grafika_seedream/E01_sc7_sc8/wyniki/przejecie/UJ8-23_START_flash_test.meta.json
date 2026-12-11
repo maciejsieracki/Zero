@@ -1,0 +1,43 @@
+{
+ "id": "UJ8-23_START",
+ "wynik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-23_START_flash_test.png",
+ "sha256": "5dad90902cc909f8c759a2d69b5e7221b419b7aea8c3a7c69558e076c42315e7",
+ "model": "dola-seedream-5-0-flash-260915",
+ "tryb": "test porownawczy Flash (ECHO-299), nie runda, nie przyjete",
+ "porownanie_z": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-23_START_5.5_r2.png",
+ "porownanie_sha256": "999dd780d470ce27e553b3d68b98b61bdb3a78c3d18f665c39a9f9f85201fe4b",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) kitchen crop (stove, fridge, high chair, doorway, dresser, table): room crop: use only its camera angle, wall layout and furniture positions; it holds no people. 2) Marek reference: face, hair and clothes only. 3) Vera reference: face, hair and clothes only. 4) accepted kitchen frame, fridge side only: look of fridge, basket, rug and high chair.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: Warsaw about 29 years ago, another day; warm ceiling lamp light plus daylight in the window; faded warm palette.\nROOM: a small old kitchen; electric stove with black spiral coil burners at the left, ONE pot WITH lid and ONE black enamel kettle; no range hood, no wall cabinets, no gas burners; a wooden counter, a cream fridge, a green child high chair (always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table with three chairs; the far hallway door stays closed.\nCAMERA (nearer): static, the same direction as the wide kitchen view but nearer: round table, back chair, doorway and dresser, the stove at the left edge.\nCHARACTERS (the same as in the attached references): Marek, a man of about 41: angular face, strong straight dark brows, dark-brown eyes, clean-shaven; short tousled dark-brown hair; grey-olive collared shirt with chest pocket, sleeves rolled to the elbows; black trousers; dark-grey shoes; no tie, no glasses. Vera, a woman of about 35: tall, angular face, high cheekbones, pale blue-grey eyes, thin straight eyebrows, no make-up; shoulder-length light-blond hair loosely pinned back; navy almost black long-sleeve top with round neckline; dark-graphite straight trousers; black flat shoes; no apron, no jewellery.\nSHOT (START FRAME): medium-wide shot. Marek sits on the back chair of the table, in front of the dresser, body toward the camera, reading exactly THREE loose blank sheets held in his LEFT hand, all THREE sheets clearly visible and separate (not two), his right hand flat on the table, his eyes on the sheets; his face is turned toward the camera so that his whole mouth is clearly visible; mouth closed. The back chair under him is complete: seat, backrest and four legs on the floor. Vera stands at the stove at the frame-LEFT edge, side-on, stirring with exactly ONE wooden spoon in her RIGHT hand, mouth closed. The doorway is empty. The fridge nameplate is plain smooth metal without marks.\nRULES: EXACTLY TWO people in the whole frame, each ONCE; no extra person, no reflection, nobody near the camera; all mouths closed unless stated; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's left and right; furniture is solid; no readable text, letters, numbers or logos anywhere; static camera.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing, range hood, gas stove, steel kettle, wall cabinets, ghost leg under the table, text, marks on the fridge, only two sheets, frying pan, extra lid, gas burners.",
+ "prompt_sha256": "74cdc16605e6bb8e157127f2d9f489ef5de4a1793f22c2f3dd8f9772735475f5",
+ "size": "2560x1440",
+ "referencje": [
+  {
+   "id": "M10_BL",
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M10_kuchnia_blizej.png",
+   "sha256": "9b86dd4d6683e95cbe6adc69bd53eddfe1b80c5ddc65ad10b003ff0e05ab62bf"
+  },
+  {
+   "id": "MAREK",
+   "plik": "media/referencje/postacie/DABROWSKI_P2_41_glowny.jpg",
+   "sha256": "ea67f06512b3dbf29015e1b9307a5e3af0a08c89c1dd7c1b9aae6275e6a076be"
+  },
+  {
+   "id": "VERA",
+   "plik": "media/referencje/postacie/VERA_P2_35_glowny.jpg",
+   "sha256": "37afe0fd25e56af4a15bdf9d4c126081837a73da163142e353a40786f7688c4e"
+  },
+  {
+   "id": "UJ830_LOD",
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_UJ8-30_lodowka.png",
+   "sha256": "fde077822da08a638a3d1b1b886c4d4bc9106c75e1341908ab008d392d0a0a2b"
+  }
+ ],
+ "koszt_usd": 0.018,
+ "cennik": "obraz 0,018 USD, wejscia bez oplaty (wg cennika, nie wg rachunku dostawcy)",
+ "usage": {
+  "input_images": 4,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "czas": "2026-12-11 13:47:39"
+}

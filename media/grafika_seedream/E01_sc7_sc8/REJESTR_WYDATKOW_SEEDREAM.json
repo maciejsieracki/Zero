@@ -2996,6 +2996,58 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2.png",
    "wejscia": 2,
    "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ8-17_KONIEC_TEST_FLASH",
+   "model": "dola-seedream-5-0-flash-260915",
+   "pilot": true,
+   "temat": "SEEDREAM-TEST-FLASH-SC7",
+   "status": "ok",
+   "sha256": "67d38429fb70a3735b6c4c3f3adcc7f3987ea856e3deb4a4dde64ae544f4c8cb",
+   "czas": "2026-12-11 13:46:25",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-17_KONIEC_flash_test.png",
+   "wejscia": 3,
+   "uwaga": "ECHO-299 test porownawczy Flash; nie runda; kwota wg cennika"
+  },
+  {
+   "id": "UJ8-08_START_TEST_FLASH",
+   "model": "dola-seedream-5-0-flash-260915",
+   "pilot": true,
+   "temat": "SEEDREAM-TEST-FLASH-SC7",
+   "status": "ok",
+   "sha256": "6e11415d2908a42b064fe3b3010e4b05851db4e22fdb5902df7fa8f0256f2e06",
+   "czas": "2026-12-11 13:46:49",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-08_START_flash_test.png",
+   "wejscia": 4,
+   "uwaga": "ECHO-299 test porownawczy Flash; nie runda; kwota wg cennika"
+  },
+  {
+   "id": "UJ8-11_START_TEST_FLASH",
+   "model": "dola-seedream-5-0-flash-260915",
+   "pilot": true,
+   "temat": "SEEDREAM-TEST-FLASH-SC7",
+   "status": "ok",
+   "sha256": "a201468f00579736e9d62ae532e25f418b36a751074860c9995b347ae9a2193f",
+   "czas": "2026-12-11 13:47:11",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-11_START_flash_test.png",
+   "wejscia": 3,
+   "uwaga": "ECHO-299 test porownawczy Flash; nie runda; kwota wg cennika"
+  },
+  {
+   "id": "UJ8-23_START_TEST_FLASH",
+   "model": "dola-seedream-5-0-flash-260915",
+   "pilot": true,
+   "temat": "SEEDREAM-TEST-FLASH-SC7",
+   "status": "ok",
+   "sha256": "5dad90902cc909f8c759a2d69b5e7221b419b7aea8c3a7c69558e076c42315e7",
+   "czas": "2026-12-11 13:47:39",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-23_START_flash_test.png",
+   "wejscia": 4,
+   "uwaga": "ECHO-299 test porownawczy Flash; nie runda; kwota wg cennika"
   }
  ]
 }
