@@ -95,6 +95,9 @@ ROOM = {
     'lab_K1_17k': ('ROOM (image 1 wins over words): ONE green blackboard at the right; exactly ONE white and ONE yellow chalk stick in the whole room, on its ledge beside ONE sponge; '
                    'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the bench with ONE lamp stands ONLY along the west wall, about one and a half metres from the chairs to the bench; '
                    'ONE single neat stack of papers on it; the wall behind the bench is plain and smooth, no window; exactly ONE closed door at frame-left, brown wood with a dark frame.'),
+    'lab_K1_18': ('ROOM (image 1 wins over words): ONE green blackboard at the right in state B; exactly ONE white and ONE yellow chalk stick in the whole room, on its ledge beside ONE sponge, nothing else on the ledge; '
+                  'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the bench with ONE lamp stands ONLY along the west wall, about one and a half metres from the chairs to the bench; '
+                  'ONE single neat stack of papers on it; the wall behind the bench is plain and smooth, no window; exactly ONE closed door at frame-left, brown wood with a dark frame.'),
     'lab_K3': ('ROOM (image 1 wins over words): exactly ONE green blackboard; windows ONLY on the right side of the blackboard wall, none at its left; the door is outside the frame; '
                'exactly ONE white and ONE yellow chalk stick in the whole room; exactly TWO plain wooden chairs stand side by side in the middle about one and a half metres in front of the board, seats facing it; '
                'the long bench with its lamp stands ONLY along the west wall, at the left, about one and a half metres from the chairs to the bench.'),
@@ -339,13 +342,18 @@ f('UJ8-16_START', 'B', 'lab', 'K2', ['K2_DB', 'VERA', 'MAREK'], 'VM',
   'farther from the camera at the LEFT edge of the frame, softly out of focus, looking at him; she wears black FLAT shoes. Vera sits on one of the two chairs, the other is EMPTY, '
   'neither stands against the board. Matter-of-fact face.', 'high heels, chairs against the board, third chair, extra chalk',
   uwaga='pierwsza do proby w paczce B (plan)')
-f('UJ8-18_START', 'B', 'lab', 'K2', ['K2_DB', 'VERA', 'MAREK'], 'VM',
-  'SHOT: medium shot: Marek stands frame-RIGHT at the laboratory bench, holding the pile of papers in his LEFT hand, his head turned toward '
-  'the door; Vera stands in the exact centre of the background, small, seen from behind, back to the camera, facing the door, about one and a half metres in front of the CLOSED plain wooden '
-  'door (lever handle on the right of the leaf, hinges on the left); her hip and legs are fully visible. The windows are at the left of the door, no window behind her. '
-  'The lamp table stands in front of the windows, beside it exactly TWO empty chairs, two chairs in total.',
-  'brown patch on Vera, door open, third chair, second door, Vera at the windows, Vera facing the camera, chalk, second yellow chalk',
-  roomk='lab_K2_18', uwaga='r2: Vera w centrum tla ok. 1,5 m przed drzwiami, plecami do kamery; jedna zolta i jedna biala kreda; dwa krzesla lacznie (EVAL_UJ8-18_START_r1)')
+f('UJ8-18_START', 'B', 'lab', 'K1b', ['VERA', 'MAREK'], 'VM',
+  'SHOT (START FRAME): image 1 wins over any wording: copy its room, framing, camera position and distance, lamp light and props exactly; '
+  'image 2 only for the blackboard, ledge and chairs. '
+  'Vera stands still about one and a half metres from the CLOSED door, seen from behind, her face turned toward the door and NOT toward the camera, hand not on the handle. '
+  'Both chairs EMPTY as in image 1. '
+  'Marek stands small at the bench in the background on the right, back to the camera, pile of papers in his LEFT hand; his head is turned over his LEFT shoulder toward Vera, '
+  'face in profile or hidden, eyes NOT toward the camera. Trousers one even dark colour, no stripes.',
+  'Marek facing the camera, window, night cityscape, door open, Vera facing the camera, wider framing, second door, second chalk, chalk pieces on the ledge, sink, striped trousers',
+  zal=['UJ8-17_KONIEC', 'UJ8-17_START'], sama=True, zal_pierwsze=True, light='lab_K1_bw', roomk='lab_K1_18',
+  zal_role={'UJ8-17_KONIEC': 'the accepted end frame of the previous shot, the start of this one: keep its camera, framing, room, light, props and poses; only the named head turn changes',
+            'UJ8-17_START': 'the same room earlier: its blackboard, ledge and chairs only'},
+  uwaga='r3 (ostatnia) wg EVAL_UJ8-18_START_r2 i FC_PACZKA_B_r1: kamera K1b jak przyjete UJ8-17 (refy ciaglosci --przyjeta UJ8-17_KONIEC=...r2.png i UJ8-17_START=...r3.png, zal_pierwsze); tekst karty UJ8-18 (K2, drzwi w glebi na srodku, okna) kloci sie z przyjetymi obrazami K1b (drzwi z lewej, sciana gladka bez okien): wygrywa obraz, patrz raport')
 for _z in F:   # paczka B: uklad pokoju i swiatlo wg baz K2/K4 (okna i drzwi tylko tam, gdzie je ma baza)
     if _z['paczka'] == 'B':
         _z.setdefault('light', 'lab_B')
@@ -546,11 +554,11 @@ def zloz(z):
     if z.get('zal_pierwsze'):   # przyjety obraz klatki poprzedniej jako PIERWSZY ref (obraz wazniejszy niz opis)
         lens = [f'{i + n_zal}) {REF[k][1]}.' for i, k in enumerate(refs, 1)]
         for j, idz in enumerate(z['zal']):
-            zal_l.append(f'{j + 1}) {zal_rola(idz, z["sama"])}.')
+            zal_l.append(f'{j + 1}) {z.get("zal_role", {}).get(idz) or zal_rola(idz, z["sama"])}.')
         images = 'IMAGES: ' + ' '.join(zal_l + lens)
     else:
         for j, idz in enumerate(z['zal']):
-            zal_l.append(f'{len(refs) + j + 1}) {zal_rola(idz, z["sama"])}.')
+            zal_l.append(f'{len(refs) + j + 1}) {z.get("zal_role", {}).get(idz) or zal_rola(idz, z["sama"])}.')
         images = 'IMAGES: ' + ' '.join(lens + zal_l)
     osoby = z['osoby']
     nm = len(osoby)
