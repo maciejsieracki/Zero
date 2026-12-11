@@ -251,6 +251,18 @@ class GenerujSufiksR(unittest.TestCase):
         for i in ('UJ8-29', 'UJ8-30'):
             self.assertNotRegex(self.m.DOPISEK_R[i], r'\b\d+[- ]year')
 
+    def test_dopiski_r3_zastepuja_r2(self):
+        k = {k['id']: k for k in self.spec()['clips']}
+        for i, f in (('UJ8-03', 'board looks in every frame exactly like the START frame'),
+                     ('UJ8-30', 'until the very last frame')):
+            bazowy = k[i]['prompt_en']['ANIME']
+            r3 = self.m.tekst_klipu(k[i], '_r3')
+            self.assertTrue(r3.startswith(bazowy) and f in r3)
+            self.assertNotIn(self.m.DOPISEK_R[i], r3)
+            self.assertLessEqual(len(r3.split()) - len(bazowy.split()), 120)
+            self.assertNotRegex(self.m.DOPISEK_R3[i], r'\b\d+[- ]year')
+        self.assertEqual(self.m.tekst_klipu(k['UJ8-02'], '_r3'), self.m.tekst_klipu(k['UJ8-02'], '_r2'))
+
     def test_koszty_paczki_platnej_w_limicie(self):
         k = {k['id']: k for k in self.spec()['clips']}
         koszt = sum(k[i]['duration_s'] for i in ('UJ8-02', 'UJ8-03', 'UJ8-18', 'UJ8-29', 'UJ8-30')) * self.m.USD_S

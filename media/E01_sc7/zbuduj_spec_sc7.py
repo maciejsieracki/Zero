@@ -476,13 +476,26 @@ DOPISEK_R = {
 }
 
 
+# Runda 3 (_r3): dopisek ZASTEPUJE dopisek _r2 (nie sumuje sie z nim).
+DOPISEK_R3 = {
+    'UJ8-03': ('Vera holds the chalk perfectly STILL in her hand, lowered along her body or held against her chest, and '
+               'she does NOT raise her hand to the board. NO new stroke, no mark, no check mark, no X, no yellow shape '
+               'and no rectangle appears on the board: the board looks in every frame exactly like the START frame.'),
+    'UJ8-30': ('Vera looks at the child held by her father with a warm, soft smile that appears in the first second and '
+               'stays on her face until the very last frame: it does not fade and she does not turn serious; her eyes are '
+               'moist with relief and tenderness, not grief. Keep her clothing and framing from the START frame.'),
+}
+
+
 def sufiks_ok(sufiks):
     return sufiks is None or re.fullmatch(r'_r[1-9]', sufiks) is not None
 
 
 def tekst_klipu(k, sufiks=None):
     t = k['prompt_en']['ANIME']
-    if sufiks and k['id'] in DOPISEK_R:
+    if sufiks == '_r3' and k['id'] in DOPISEK_R3:
+        t += ' ' + DOPISEK_R3[k['id']]
+    elif sufiks and k['id'] in DOPISEK_R:
         t += ' ' + DOPISEK_R[k['id']]
     return t
 

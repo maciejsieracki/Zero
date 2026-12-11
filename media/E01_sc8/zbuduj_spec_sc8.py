@@ -384,13 +384,24 @@ DOPISEK_R = {
 }
 
 
+# Runda 3 (_r3): dopisek ZASTEPUJE dopisek _r2 (nie sumuje sie z nim).
+DOPISEK_R3 = {
+    'UJ9-10': ('SINGLE CONTINUOUS SHOT from the first to the last frame, NO CUT, never another room: the camera stays '
+               'in the same position in the same control room. Marta starts speaking immediately at 0.4 s: her lips move '
+               'continuously through the whole first phrase until about 4.7 s, then rhythmically in the pauses and '
+               'sentences until about 7.6 s, with mouth shapes of fluent speech; the lips close only at the end.'),
+}
+
+
 def sufiks_ok(sufiks):
     return sufiks is None or re.fullmatch(r'_r[1-9]', sufiks) is not None
 
 
 def tekst_klipu(k, sufiks=None):
     t = k['prompt_en']['ANIME']
-    if sufiks and k['id'] in DOPISEK_R:
+    if sufiks == '_r3' and k['id'] in DOPISEK_R3:
+        t += ' ' + DOPISEK_R3[k['id']]
+    elif sufiks and k['id'] in DOPISEK_R:
         t += ' ' + DOPISEK_R[k['id']]
     return t
 
