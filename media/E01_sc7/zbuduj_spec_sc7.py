@@ -287,6 +287,7 @@ clip('UJ8-24', 4, (0.0, 4.0), 'Wide shot of the kitchen like the kitchen image; 
      'head to the right with a gentle smile, the spoon above the pot; 2.6-4.0 s the child stops on Vera\'s right side, half '
      'a step from the stove, and looks up. Marek is not in the frame. The child never touches the stove, table, chairs or '
      'high chair; the hallway door stays closed. ' + CLOSED + SOLID, koniec=True)
+# Jezyk kwestii kuchni P2-015/016/017: polski, bez napisow i bez norweskiego (ECHO-318; scenariusz zmieniony).
 clip('UJ8-25', 7, (0.0, 5.1667), 'Close two-shot from the table side, framing as in the first frame: Vera from the chest up '
      'frame-LEFT at the stove, wooden spoon in her RIGHT hand; the child frame-RIGHT, lower, looking up at her mother. ' + STATIC + KITCHEN + VERA + AGA +
      n_people(2) + 'Second by second: 0-1.3 s the child stands, catches her breath, looks up. Speaking window of AGA '

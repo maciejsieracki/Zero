@@ -38,7 +38,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 - **Okna mowy poprawione wg pomiaru plików** (tabela A0.3) — start okna = otwarcie ust zostaje jak w karcie, koniec = start + zmierzona długość mowy; różnice do −0,58 s (UJ8-03) [ECHO-180; `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 7”]. Przy rozbieżności z sek. 4 obowiązuje tabela A0.3.
 - **UJ8-09 „Co?” (E01-P2-006) — audio JEST (sprostowanie r3):** stary plik `031_…` to był głos Tomka (Maciej), nie Very; zastąpiony nagraniem głosem Very `E01-P2-006_v2.mp3` (miks v6 go używa, ocena dograń: najbliższa Vera 5/5), okno 1,28–1,83 (tabela A0.4). Zostaje formalna decyzja właściciela Q25 (9 kwestii nagranych wcześniej złymi głosami; ECHO-201, ECHO-202, ECHO-204); do jej zamknięcia nie generować UJ8-09. Stare okno 1,30–2,02 było liczone z cudzego pliku [`AUDYT_czasow_dialogow_E01.md` sek. 3; ECHO-201: Q25].
 - **UJ8-23 „Pod czerwonym. … Już widzę.”** — zmierzona pauza między frazami w pliku 1,24–1,51 s (0,27 s) — za krótka na odłożenie kartek i wstanie. Do czasu decyzji właściciela obowiązuje wariant z karty „wstaje dopiero po kwestii” (Q-12 C, sek. 4 UJ8-23); okna fraz w klipie: 1,50–2,71 i 2,98–3,57 [ECHO-153, ECHO-176].
-- **Mała Aga — głos i język:** E01-P2-015 i -017 nagrano dorosłym głosem Kingi (głos dorosłej Agi); scenariusz: Aga i Vera mówią „po norwesku — napisy polskie” (P2-015, -016), nagrania są po polsku. Bez decyzji właściciela nie generować UJ8-25…27 z tym dźwiękiem [`AUDYT_czasow_dialogow_E01.md` sek. 3 „Inne uwagi”; karta sek. 5 pkt 6; `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2].
+- **Mała Aga i Vera — język kwestii kuchni (ECHO-318, 2026-12-11; było: „po norwesku — napisy polskie”, blokada UJ8-25…27 zdjęta):** zmiana scenariusza na polecenie właściciela: w scenie 7 Vera i Aga mówią **po polsku, bez napisów i bez norweskiego** (E01-P2-015, -016; -017 bez wskazania języka, po polsku jak nagranie); powód diegetyczny: Vera ma ojca polskiego pochodzenia. Nagrania zostają bez zmian (miks v6: `E01-P2-015_v2.mp3`, `E01-P2-016.mp3`, `E01-P2-017_v7.mp3`; głos Agi wg `OCENA_AUDIO_sc7_sc8_r3_r4.md`). Okna ust bez zmian: UJ8-25 3,64 s, UJ8-26 2,23 s (pauza 1,97–2,21), UJ8-27 2,66 s — każde mieści się w swoim klipie (koniec okna 5,15 / 3,54 / 4,17 s przy klipach 7 / 5 / 5 s; w UJ8-25 mowa kończy się 0,02 s przed cięciem montażu 5,167 s — nie przycinać). UJ8-09 zostaje zablokowane do decyzji Q25 (linia wyżej). Pozostałe sceny z norweskim Very (Oslo itd.) nie zmienione: `SC7_JEZYK_VERY_INNE_SCENY.md`.
 - **Ucięte końcówki:** w plikach E01-P2-005, -008, -012, -013, -016 mowa trwa do samego końca pliku (po mowie 0,00–0,01 s) — odsłuch ostatniego słowa przed generowaniem [B-128].
 - **Tempo dialogu (montaż):** odstęp ≤ 1,0 s w parach UJ8-08→09, 09→10, 12→13, 16→17, 21→22, 22→23, 25→26; dłuższa przerwa dozwolona tylko tam, gdzie scenariusz zapisał akcję: UJ8-03→04 („patrzy, milczy przez chwilę”), UJ8-13→14 („Chwila ciszy. On odwraca się.”), UJ8-27→28 (podnosi Agę przed „Jutro park”) [ECHO-172, ECHO-176].
 - **Ciągłość postaci między scenami:** Vera (35) i Marek (41) to te same osoby co w zaakceptowanej scenie 5 (Vera 24: długie jasne blond włosy; Dąbrowski 30: ciemnobrązowe włosy) — Evaluator porównuje twarze klatek z klatkami sceny 5, nie tylko z referencjami P2 [`INSTRUKCJA_generowania_i_weryfikacji_klatek.md`, ECHO-155].
@@ -135,7 +135,7 @@ Obowiązujące klatki START i KONIEC: `media/grafika_seedream/E01_sc7_sc8/SC7_ZA
 `docs/produkcja/wideo/SC7_WIDEO_ZMIANY.md`; podział na ujęcia: `SC7_WIDEO_PLAN.md`; dźwięk i montaż: `SC7_DZWIEK_MONTAZ.md`; koszt: `SC7_KOSZTORYS_WIDEO.md`.
 Zasady dopisane do poleceń generatora (bez zmiany fabuły i dialogów): (1) opis sali zależy od stanowiska kamery — w K1 i K1b okien nie ma w kadrze;
 (2) rysunek na tablicy „dokładnie jak w pierwszej klatce”, bez nowych napisów poza kreską wskazaną w karcie; (3) małe rekwizyty (garnek, kubek, kartki)
-„jak w pierwszej klatce”; (4) blokady A0.2 (UJ8-09, UJ8-25…27) nie ruszone — czyta je bramka; przyczyny i decyzja: `SC7_WIDEO_DO_DECYZJI.md`.
+„jak w pierwszej klatce”; (4) blokada A0.2: UJ8-09 nie ruszona (czeka na Q25) — czyta ją bramka; blokada UJ8-25…27 zdjęta w ECHO-318 (język polski, bez napisów); przyczyny i decyzje: `SC7_WIDEO_DO_DECYZJI.md`.
 
 
 ## 0. Co zmieniam względem planu UJ08 (i dlaczego — z rejestru błędów)
@@ -499,6 +499,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   przestępuje z nogi na nogę.
 - **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Aga 1,50–4,79 (E01-P2-015, mowa 3,29 s). Vera: usta zamknięte.
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-015: było 1,50–4,76 → jest **1,51–5,15** (s sceny 120,05–123,69; pauzy w klipie: —).
+- **Język (ECHO-318):** Aga mówi po polsku, bez napisów w montażu i bez norweskiego.
 - **NIGDY:** Aga nie dotyka kuchenki ani garnka.
 
 ### UJ8-26 — „Powiedział? To znaczy, że idziemy.” (okno Very) — 5 s
@@ -507,6 +508,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   przy „Powiedział?”; 3,7–5,0 wzrok idzie w prawo-w górę, za Agą, która odwraca się ku przejściu (taty jeszcze nie widać).
 - **Okno ust (było — nieaktualne, ECHO-213; obowiązuje linia „aktualizacja” poniżej i A0.4):** Vera 1,30–3,65 (E01-P2-016, mowa 2,35 s).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-016: było 1,30–3,56 → jest **1,31–3,54** (s sceny 124,10–126,34; pauzy w klipie: 1,97–2,21).
+- **Język (ECHO-318):** Vera mówi po polsku, bez napisów (ojciec polskiego pochodzenia).
 
 ### UJ8-27 — Marek wraca z wydrukiem; „Pappaaaaa. Jutro park?” (okno Agi) — 5 s — TRYB KLATEK
 - **Kadr:** KA, plan średni-ogólny na środek kuchni i przejście; Vera z lewej w tle przy kuchence. Kamera STATYCZNA.
@@ -571,7 +573,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
    - E01-P2-014 „Pod czerwonym. (wstaje, idzie) Już widzę.” — sprawdzić, czy didaskalium „wstaje, idzie” NIE zostało
      przeczytane; gdzie jest pauza między frazami (moment wstania w UJ8-23) [ECHO-213 r4: nieaktualne — obowiązuje wariant A0.2: obie frazy na siedząco, wstaje 3,9–5,3 s klipu].
    - E01-P2-001 — 10,45 s (plan 8,8 s); tylko potwierdzić tempo.
-   - E01-P2-015, -016 — tekst nagrany po polsku, a SCEN mówi „po norwesku — napisy polskie” (Q-06 planu); decyzja, czy zostaje.
+   - E01-P2-015, -016 — tekst nagrany po polsku; SCEN zmieniony w ECHO-318 na „po polsku”, bez napisów (dawne Q-06 planu zamknięte).
    - Śmiech Agi (UJ8-28, -29) i zabawa dziecka w tle — nie ma ich w audio; osobny dźwięk do przygotowania (płatny, nie robię).
 7. **Decyzje inscenizacyjne do akceptacji:** strony przy tablicy (Vera przy oknach, Marek przy blatach) i kamera tylko od
    strony tablicy; połączenie UJ8-05/06 i nowe okno Marka 3,30–5,49; drzwi widoczne w UJ8-18 (albo wariant zastępczy);

@@ -26,8 +26,8 @@ Stan: 2026-12-11, ECHO-311. Zadnej generacji nie wykonano (0 USD). Pelne prompty
 | UJ8-22 | 6 | 1.0-4.7083 | E01_SC07_UJ8-22_start_1920x1080.png | - | kuchnia | Vera mowi | P2-013: VERA 1.5-4.28 s | kuchnia; lyzka w garnku (tylko w pauz | spec | standardowe |
 | UJ8-23 | 7 | 1.0-7.0 | UJ8-23_START_5.5_r2.png | UJ8-23_KONIEC_5.5_r2_lokalny.png | kuchnia | ruch w kuchni, Marek mowi | P2-014: MAREK 1.51-3.59 s (pauzy [[2.72, 2.98]]) | kuchnia; lyzka w garnku (tlo, tylko w; kartki odlozone na stol; krzeslo odsunie | spec | START+KONIEC, ruch miedzy meblami |
 | UJ8-24 | 4 | 0.0-4.0 | UJ8-24_START_5.5_r1.png | UJ8-24_KONIEC_5.5_r1.png | kuchnia | ruch bez mowy | - | kuchnia; bieg dziecka do kuchni | spec | START+KONIEC |
-| UJ8-25 | 7 | 0.0-5.1667 | E01_SC07_UJ8-25_start_v2.png | - | kuchnia | Aga mowi do Very przy kuchence | P2-015: AGA 1.51-5.15 s | kuchnia; - | spec | jezyk kwestii (decyzja wlasciciela) |
-| UJ8-26 | 5 | 0.9167-5.0 | E01_SC07_UJ8-26_start_1920x1080.png | - | kuchnia | Vera z lyzka, pauza w mowie | P2-016: VERA 1.31-3.54 s (pauzy [[1.97, 2.21]]) | kuchnia; - | spec | jezyk kwestii; lyzka w prawej rece |
+| UJ8-25 | 7 | 0.0-5.1667 | E01_SC07_UJ8-25_start_v2.png | - | kuchnia | Aga mowi do Very przy kuchence | P2-015: AGA 1.51-5.15 s | kuchnia; - | spec | jezyk: polski, bez napisow (ECHO-318) |
+| UJ8-26 | 5 | 0.9167-5.0 | E01_SC07_UJ8-26_start_1920x1080.png | - | kuchnia | Vera z lyzka, pauza w mowie | P2-016: VERA 1.31-3.54 s (pauzy [[1.97, 2.21]]) | kuchnia; - | spec | jezyk: polski, bez napisow (ECHO-318); lyzka w prawej rece |
 | UJ8-27 | 5 | 0.0-5.0 | UJ8-27_START_5.5_r1_lokalny.png | UJ8-27_KONIEC_5.5_r2.png | kuchnia | Aga na rekach, mowi | P2-017: AGA 1.51-4.17 s (pauzy [[1.67, 1.88], [2.77, 3.11]]) | kuchnia; bieg dziecka do taty; wydruk polozony na stole | spec | dziecko na rekach, START+KONIEC |
 | UJ8-28 | 7 | 0.0-7.0 | UJ8-28_START_5.5_r6_lokalny_v4.png | - | kuchnia | Marek podnosi dziecko i mowi | P2-018: MAREK 2.31-4.15 s (pauzy [[3.17, 3.43]]) | kuchnia; szelest ubran: podnosi Age; smiech Agi | spec | podnoszenie dziecka |
 | UJ8-29 | 4 | 0.0-4.0 | UJ8-29_START_5.5_r1.png | - | kuchnia | Marek w otworze przejscia | - | kuchnia; smiech Agi cichnie | spec | Marek w otworze przejscia |
@@ -40,4 +40,4 @@ Suma generowania: 172 s; na ekranie 147,792 s. Klipow: 29 (UJ8-05/06 w jednym).
 - UJ8-10 mozna na 8-9 s zamiast 11 s, UJ8-03 na 13 s (oszczednosc ok. 0,3 USD).
 - UJ8-05/06 nie da sie rozdzielic bez osobnych klatek.
 - Lancuch ostatnia-pierwsza klatka najwyzej 2-3 ogniwa (par. 17 instrukcji).
-- Bramka klatek zna 6 z 35 klatek; przed generowaniem trzeba ja rozszerzyc (osobny temat z niezalezna kontrola), a blokady A0.2 zdjac po decyzjach: UJ8-25..27 po decyzji o jezyku kwestii, UJ8-09 po decyzji Q25 (audio v2 istnieje).
+- Bramka klatek zna 6 z 35 klatek; przed generowaniem trzeba ja rozszerzyc (osobny temat z niezalezna kontrola), a blokady A0.2 zdjac po decyzjach: UJ8-25..27 zdjete w ECHO-318 (jezyk polski), UJ8-09 po decyzji Q25 (audio v2 istnieje).

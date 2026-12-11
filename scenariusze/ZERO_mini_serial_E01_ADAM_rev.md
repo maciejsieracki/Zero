@@ -78,6 +78,8 @@ jest mniej płynny (jest młodsza, uczy się). W scenach teraźniejszości
 (Oslo) mówi do siebie po norwesku -- napisy polskie
 (wyjątek: szept w scenie 1 bez napisów, ECHO-109).
 Z Agą rozmawiały po norwesku -- ale w E01 nie ma ich wspólnej sceny.
+Wyjątek (ECHO-318): w scenie kuchennej bloku P2 (Warszawa) Vera i Aga
+mówią po polsku, bez napisów -- Vera ma ojca polskiego pochodzenia.
 
 
 NOTA PRODUKCYJNA (2026-12-06, ECHO-107)
@@ -1333,10 +1335,10 @@ z codziennością i nie pamięta początku.
 
 Z pokoju: AGA (mała, może 4-5 lat) wybiega do kuchni.
 
-  AGA (po norwesku -- napisy polskie)
+  AGA (po polsku)
   Mamma! Pappa powiedział, że możemy jutro do parku!
 
-  VERA (po norwesku, automatycznie, bez zastanowienia)
+  VERA (po polsku, automatycznie, bez zastanowienia)
   Powiedział? To znaczy, że idziemy.
 
   AGA (do Marka, który wraca z wydrukiem)

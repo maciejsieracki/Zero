@@ -149,11 +149,11 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 
 - Arkusz źródłowy: GL-05, kolumna P2 (A04 4.5). Wypowiedzi: 7 (E01-P2-001 do E01-P2-016).
 - Tembr (A04, PROPOZYCJA REZYSERSKA): niższy, rozluźniony, pewny.
-- Język i akcent: polski „prawie bez akcentu” (SC L432); do córki norweski (SC L513-L517).
+- Język i akcent: polski „prawie bez akcentu” (SC L432); do córki także po polsku, bez napisów (zmiana SC w ECHO-318; było: norweski, SC L513-L517).
 - Opis źródłowy z A04 (EN, bez zmian): `Woman, about 35. Settled, lower, relaxed voice; fluent Polish with almost no accent; quick overlapping exchanges with a colleague; quiet certainty.`
 - **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Norwegian, speaking Polish. Woman, about 35. Good quality. Settled, lower, relaxed voice; fluent Polish with almost no accent; quick overlapping exchanges with a colleague; quiet certainty.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P2-001 (8800 ms); E01-P2-016 (1700 ms).
-- Uwaga: Do córki mówi po norwesku (SC L516, RG-02); kwestie norweskie generuj z tekstem NO (sekcja 3.7).
+- Uwaga: Do córki (E01-P2-016) mówi po polsku, bez napisów (ECHO-318; było: po norwesku, SC L516, RG-02) — wariant NO dla P2-016 nieaktualny; dla bloku P3 bez zmian.
 
 #### G-VERA-P3 — Vera, ok. 49 lat (blok P3)
 
@@ -218,7 +218,7 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 
 - Arkusz źródłowy: GL-07, mała Aga (A04 4.7). Wypowiedzi: 2 (E01-P2-015 do E01-P2-017).
 - Tembr (A04, PROPOZYCJA REZYSERSKA): jasny, wysoki, dziecięcy; piskliwy z radości.
-- Język i akcent: norweski do mamy (SC L513); do taty: język w SC BRAK DANYCH (A04 RG-05).
+- Język i akcent: po polsku, także do mamy, bez napisów (ECHO-318; było: norweski do mamy, SC L513); do taty: po polsku jak nagranie.
 - Opis źródłowy z A04 (EN, bez zmian): `Girl, 4–5. Bright, high, clear child's voice, bursting with excitement; short breathless phrases; Norwegian to her mother.`
 - **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Norwegian. Girl, 4-5. Good quality. Bright, high, clear child's voice, bursting with excitement; short breathless phrases.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P2-015 (2700 ms); E01-P2-017 (2000 ms).
@@ -445,7 +445,7 @@ Ostrzeżenie dla kolejności po symbolu: Aga dziś (18 wypowiedzi) ma łuk zmęc
 
 ### 3.10 Głos dziecka (mała Aga, E01-P2-015 i E01-P2-017)
 
-W bloku P2 są dwie wypowiedzi małej Agi (4-5 lat) po norwesku. Czy ElevenLabs pozwala projektować i generować głos dziecka (Voice Design „Girl, 4-5”), jest **NIEPOTWIERDZONE**: w pobranych stronach (Voice Design, Voice Library, best-practices, v4, modele) nie znalazłem polityki dotyczącej głosów dzieci ani wprost zezwolenia, ani zakazu. Nie zakładam więc, że można; warunki użytkowania i zasady treści ElevenLabs nie były w zakresie pobranych stron. Pytanie Q4. Do czasu odpowiedzi wypowiedzi E01-P2-015 i E01-P2-017 mają w tabeli zbiorczej oznaczenie „Q4”.
+W bloku P2 są dwie wypowiedzi małej Agi (4-5 lat), po polsku (ECHO-318; scenariusz miał: po norwesku). Czy ElevenLabs pozwala projektować i generować głos dziecka (Voice Design „Girl, 4-5”), jest **NIEPOTWIERDZONE**: w pobranych stronach (Voice Design, Voice Library, best-practices, v4, modele) nie znalazłem polityki dotyczącej głosów dzieci ani wprost zezwolenia, ani zakazu. Nie zakładam więc, że można; warunki użytkowania i zasady treści ElevenLabs nie były w zakresie pobranych stron. Pytanie Q4. Do czasu odpowiedzi wypowiedzi E01-P2-015 i E01-P2-017 mają w tabeli zbiorczej oznaczenie „Q4”.
 
 ### 3.11 Efekty kanału (telefon, radio, interkom, wideokonferencja)
 

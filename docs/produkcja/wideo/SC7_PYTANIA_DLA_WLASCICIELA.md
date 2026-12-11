@@ -17,6 +17,8 @@
 
 ## Pytanie 2. Język kwestii Agi i Very w kuchni
 
+**ROZSTRZYGNIĘTE (ECHO-318, 2026-12-11).** Właściciel: Vera mówi po polsku, ma ojca polskiego pochodzenia, bez napisów. Scenariusz sceny 7 zmieniony, kwestie Agi i Very w kuchni zostają po polsku (wariant A poniżej, zapis historyczny); ujęcia UJ8-25 i UJ8-26 odblokowane, UJ8-27 czeka już tylko na bramkę klatek. Inne sceny z norweskim Very: `SC7_JEZYK_VERY_INNE_SCENY.md`.
+
 **Kontekst.** Warszawa, 29 lat wcześniej. Vera miesza coś na kuchence, Marek szuka wydruku, do kuchni wbiega mała Aga. Widz ma poczuć zwykłe, ciepłe życie rodziny.
 
 **Co mówi scenariusz.** Aga „po norwesku — napisy polskie”: „Mamma! Pappa powiedział, że możemy jutro do parku!”. Vera „po norwesku, automatycznie, bez zastanowienia”: „Powiedział? To znaczy, że idziemy.” Odpowiedź Agi do ojca („Pappaaaaa. Jutro park?”) nie ma wskazanego języka (niepotwierdzone), a Marek odpowiada po polsku. Notatka o postaci mówi jednak, że Vera mówi po polsku przez cały film, a norweski jest w Oslo, i że wspólnej sceny z Agą nie ma. Te zapisy sobie przeczą.
