@@ -5,7 +5,7 @@ description: Jak budować gotowe filmy (scena jako całość) w serialu ZERO (E0
 
 # ZERO: budowanie filmów (ujęcia + dźwięk = jedna całość)
 
-Skrót. Szczegóły są w plikach; czytaj je, nie kopiuj. Karty i prompty: skill `zero-budowanie-scenariuszy`. Ocena klatek: skill `zero-weryfikacja-zdjec`.
+Skrót. Szczegóły w plikach. Karty i prompty: skill `zero-budowanie-scenariuszy`. Ocena klatek: skill `zero-weryfikacja-zdjec`.
 
 ## 0. Zasady nadrzędne
 - **Płatna generacja tylko na wyraźne polecenie właściciela.** Koszt (kwota, liczba ujęć, model) podajesz PRZED startem; pieniądze to decyzja właściciela. Bramka kosztu w skrypcie (`--budget-usd`), bez obchodzenia blokad. Zablokowane = opisz i zgłoś.
@@ -23,13 +23,13 @@ Skrót. Szczegóły są w plikach; czytaj je, nie kopiuj. Karty i prompty: skill
 6. **Montaż** (sekcja 6).
 7. **Eksport i podgląd** (sekcja 7), potem Evaluator, FC, właściciel.
 
-Analiza gotowości i plan sceny: `docs/produkcja/wideo/ANALIZA_gotowosci_scena*.md`, plany `SC7_WIDEO_*.md` (jeśli już są; cudzych plików nie edytuj).
+Analiza gotowości i plan sceny: `docs/produkcja/wideo/ANALIZA_gotowosci_scena*.md`, plany `SC7_WIDEO_*.md` powstają w trakcie planu sceny 7 i mogą jeszcze nie istnieć (cudzych plików nie edytuj).
 
 ## 2. Tryb próbny a pełna jakość; koszt
-- **Próbny, tani:** Seedance Flash, 480p, ok. 0,067 USD za sekundę (klip 5 s ≈ 0,34 USD). Wzorzec: TEST-001 (`media/test_scena1/`, spec `spec_test001_flash480.json`, wynik w `wynik/`): Flash plus dźwięk ElevenLabs sklejony ffmpegiem; właściciel ocenił „super”. Tak sprawdzasz ruch, ciągłość i okna ust, zanim pójdzie drożej.
+- **Próbny, tani:** Seedance Flash, 480p, ok. 0,067 USD za sekundę (klip 5 s ≈ 0,34 USD). Wzorzec: TEST-001 (`media/test_scena1/`): Flash plus dźwięk ElevenLabs sklejony ffmpegiem; właściciel ocenił go pozytywnie (dosłownego cytatu w źródłach brak). Tak sprawdzasz ruch, ciągłość i okna ust przed droższą rundą.
 - **Pełna jakość** (wyższa rozdzielczość, model nie-Flash) dopiero po akceptacji próbnej i osobnej zgodzie właściciela na kwotę.
 - Retusz lokalny (0 USD) przed płatną rundą (ECHO-309).
-- **Rejestr wydatków:** każdy płatny klip dopisujesz (data, ID ujęcia, model, sekundy, USD) do wspólnego rejestru (`autobot/DECYZJE.md`, wpis kosztu). Jeden operator płatny naraz. Koszt liczysz też z tokenów API, raport podajesz po generacji.
+- **Rejestr wydatków:** każdy płatny klip dopisujesz (data, ID ujęcia, model, sekundy, USD) do wspólnego rejestru (`autobot/DECYZJE.md`, wpis kosztu).
 - Limit rund: 3 na ujęcie; potem decyzja, nie czwarta runda „na ślepo”.
 - Instrukcja błędów i cen: `docs/produkcja/wideo/INSTRUKCJA_unikanie_bledow_generowania_wideo.md` §5–6.
 
@@ -42,28 +42,28 @@ Obejrzyj arkusz klatek co ok. 0,8 s plus ostatnią klatkę (nie tylko pierwszą)
 - **Artefakty:** kolorowe plamy na gładkich ścianach, dryf kamery, skok na cięciu. Łańcuch „ostatnia klatka → pierwsza” najwyżej 2–3 ogniwa (§17).
 - **Fizyka:** drzwi na zawiasach, tramwaj kołami po szynach, naturalne zachowanie tła.
 - **Długość:** liczba całkowita 4–30 s; zapas ok. 0,5–1 s przed pierwszą kwestią; nadmiar przycinasz w montażu.
-Wada ujęcia = poprawiasz TYLKO to ujęcie (nowa wersja `_vN`), reszta zostaje. Pełna lista błędów: `docs/produkcja/REJESTR_BLEDOW_E01.md` (B-xxx) i `CHECKLISTY_KONTROLI_E01.md`.
+Wada ujęcia = poprawiasz TYLKO to ujęcie (nowa wersja `_vN`), reszta zostaje. Błędy: `docs/produkcja/REJESTR_BLEDOW_E01.md` (B-xxx) i `CHECKLISTY_KONTROLI_E01.md`.
 
 ## 4. Typowe błędy wideo
-Dublowanie osoby lub rekwizytu, zamiana stron, ruch ust dłuższy lub krótszy niż mowa, niechciany element z referencji (murek, ukośne szyny) mimo zakazu w prompcie, zła naszywka, wymyślone tło po usunięciu referencji, szum w łańcuchu klatek, ciche audio po miksie, niedopasowane cięcie (ten sam kąt), zbyt długa pauza. Najpierw popraw referencję, potem wideo; ciągłość od klatki dziedziczy jej błąd.
+Dublowanie osoby lub rekwizytu, zamiana stron, ruch ust dłuższy lub krótszy niż mowa, niechciany element z referencji (murek, ukośne szyny) mimo zakazu w prompcie, zła naszywka, wymyślone tło po usunięciu referencji, szum w łańcuchu klatek, ciche audio po miksie, to samo cięcie kątem, zbyt długa pauza. Najpierw popraw referencję, potem wideo; ciągłość od klatki dziedziczy jej błąd.
 
 ## 5. Dźwięk
 - Warstwy: dialog (ElevenLabs, czysty, bez dodanego pogłosu), foley/efekty, ambient (tło), muzyka (`docs/produkcja/audio/MUZYKA_E01_opis_scen.md`).
 - Kwestie z `docs/produkcja/audio/E01_czasy_realne.json` (mowa netto), inwentarz `E01_inwentarz_audio.md`; osie scen w `media/audio_scen/E01/`.
 - **Poziomy (ECHO-199):** mowa ok. −20,5 LUFS (±1) na odcinkach mowy, szczyt ≤ −1 dBTP po każdym kodowaniu, bez limitera na mowie. Muzyka ok. −18,8 dB poza dialogiem i −23,2 dB pod dialogiem, rampy 0,5 s. Wyjątki i pomiary: `docs/produkcja/audio/OCENA_pomiaru_poziomow_E01.md`.
-- Głosu nigdy nie przyspieszasz; w razie potrzeby zwalniasz obraz (≤ ok. 30 %).
+- Głosu nigdy nie przyspieszasz (ECHO-099, 100). Tempo 1,0–1,05 to tolerancja POMIARU okna ust, nie zgoda na przyspieszenie; większy rozjazd to decyzja z właścicielem. W razie potrzeby zwalniasz obraz (≤ ok. 30 %).
 - Po KAŻDYM miksie: `ffprobe` pokazuje strumień audio, `volumedetect` powyżej −60 dB, brak buczenia i szumu tła.
 - Dźwięk natywny generatora (`generate_audio=true`) tylko jako test lub dla efektów i za zgodą właściciela; domyślnie fałsz.
 - Audio składasz do długości OBRAZU (skrypty `narzedzia/zloz_audio_scen.py`, `zloz_audio_scena1_pod_wideo*.py`).
 
 ## 6. Montaż: przejścia i rytm
 - Narzędzie: `narzedzia/zlacz_sceny.sh WYJŚCIE PLIK1 PLIK2 ...` (obraz i dźwięk od 0 s, 854x480, 24 kl./s, 48 kHz stereo; błąd nie sumuje się na kolejnych częściach).
-- Cięcia zmieniają KĄT, nie tylko odległość. Mieszaj plany (ogólny, średni, zbliżenie, detal), kąty i ruch kamery; nie więcej niż dwa kolejne ujęcia z tym samym planem i kątem.
-- Cięcie proste jest domyślne; przenikanie tylko przy upływie czasu lub zmianie miejsca. Dźwięk lekko wyprzedza lub zostaje po obrazie (nakładka 0,2–0,5 s), ambient ciągły przez cięcia.
+- Cięcia zmieniają KĄT, nie tylko odległość. Mieszaj plany (ogólny, średni, zbliżenie, detal), kąty i ruch kamery; nie więcej niż dwa kolejne ujęcia z tym samym planem i kątem (`INSTRUKCJA_unikanie_bledow_generowania_wideo.md` §11).
+- Cięcie proste jest domyślne (zalecenie niepotwierdzone w źródłach). Przenikanie (DISSOLVE) wg `docs/produkcja/pakiet/A02_przewodnik_wizualny.md` (R-T3): przy wejściu w przeszłość i gdy łączy je motyw, 1000–1500 ms (propozycja); reguła „upływ czasu lub zmiana miejsca” jest zaleceniem niepotwierdzonym w źródłach.
+- Dźwięk może wyprzedzać obraz (J-cut) lub trwać po cięciu (L-cut), ambient ciągły przez cięcia, crossfade ambientu 250 ms na szwach (`docs/produkcja/pakiet/A07_biblia_dzwieku.md`). Długość nakładki 0,2–0,5 s: zalecenie niepotwierdzone w źródłach.
 - Pauzy dialogowe wg kart (`docs/produkcja/wideo/OCENA_pauz_scena5_v4.md` jako wzór), nie dłuższe niż potrzeba.
-- 
 ## 7. Eksport, rozmiar, nazwy
-- Jeden film z dźwiękiem na scenę (ECHO-311). **Podgląd dla właściciela ≤ 90 MB**, plik w repo < 90 MB (ECHO-083). Kontrola: `narzedzia/kontrola_rozmiaru.sh` (staged); dłuższe dzieli `--podziel PLIK.mp4` na części ≤ 85 MB bez ponownego kodowania, z oznaczeniem części.
+- Jeden film z dźwiękiem na scenę (ECHO-311). **Limit 90 MB na plik w repo (ECHO-083)**, podgląd dla właściciela też ≤ 90 MB. Części dłuższych filmów składasz bez pogorszenia jakości (ECHO-200). Kontrola: `narzedzia/kontrola_rozmiaru.sh` (staged); dłuższe dzieli `--podziel PLIK.mp4` na części ≤ 85 MB bez ponownego kodowania, z oznaczeniem części.
 - Format: MP4 (H.264, AAC), `-movflags +faststart`, 854x480, 24 kl./s do podglądu.
 - **Nazwy:** `SCENAN_wideo_audio_vK.mp4`; nowa wersja = nowy numer `_vN`, NIGDY nie nadpisuj. Stare klipy archiwizuj z powodem w nazwie; wyniki generatora poza repo, potem kopia do `media/scenaN/wideo/`.
 - Sprawdź: długość obrazu = długość dźwięku, ostatnia klatka, `ffprobe`, rozmiar, SHA-256.
@@ -76,8 +76,8 @@ Dublowanie osoby lub rekwizytu, zamiana stron, ruch ust dłuższy lub krótszy n
 
 ## 9. Jak pokazać film właścicielowi
 Właściciel nie ma scenariusza w głowie (ECHO-306, 307). Do każdego filmu:
-- **Kontekst:** kto jest w kadrze, co się dzieje i co widz ma poczuć, na co patrzeć (co ma być, czego nie ma być), co jest dobrze, a co źle. Zwykły język, bez ścieżek i ID w zdaniach; czego brak w źródłach, to „brak w źródłach”.
-- **Opis zlecenia:** polskie streszczenie tego, co zamówiono u generatora (ujęcia, kadry, okna ust, dźwięk, model, runda). Pełne prompty podaj na życzenie.
+- **Kontekst:** kto jest w kadrze, co się dzieje i co widz ma poczuć, na co patrzeć (co ma być, czego nie ma być), co jest dobrze, a co źle. Zwykły język, bez ścieżek i ID; czego brak, to „brak w źródłach”.
+- **Opis zlecenia:** polskie streszczenie tego, co zamówiono u generatora (ujęcia, kadry, okna ust, dźwięk, model, runda).
 - **Koszt:** kwota tej rundy i łączny rejestr.
 - **Wybór A/B/C:** gdy trzeba decyzji, krótkie warianty z rekomendacją; decyzje techniczne podejmuje i ogłasza orkiestrator, wygląd, fabuła, pieniądze i zakres należą do właściciela.
 - Plik (< 90 MB), nazwa wersji, lista ujęć z długościami.
