@@ -1868,3 +1868,9 @@ Decyzje techniczne (ECHO-245):
 - **ECHO-276 (ZERO-FALA0-Q105 = B):** pomijamy bazę K2; UJ11-08a powstaje bezpośrednio z UJ8-30 jako referencji. Koszt bazy 0 USD; sama klatka ok. 0,075 USD.
 - **ECHO-277 (ZERO-FALA1-Q106 = B):** powstaje jedna nowa referencja pokoju Very z pustym pasem ok. 1 m (ok. 0,10 USD), na niej B1 i B2. ODCZYT ORKIESTRATORA: to jawna decyzja właściciela o ręcznym wznowieniu tematu; ID FALA1-BAZY, licznik (B1 3/3 wyczerpane) i ostatni werdykt zostają zachowane, nowa referencja jest osobnym wejściem (nie zerowaniem licznika); baza przechodzi EVAL przed użyciem. Kolejne generacje B1/B2 i 7 klatek sc. 9 mieszczą się w ECHO-254 (zostaje 1,045 USD); każde uruchomienie z zapisem kwoty.
 - **ECHO-278 (ZERO-FALA2-Q107 = B):** UJ11-06 v3 przyjęta bez poprawek; kierunek drzwi lodówki poprawiamy w następnym ujęciu.
+
+## ECHO-279 — przejęcie klatek sc. 7–8 od grafika (2026-12-11)
+- **Polecenie właściciela (cytat):** „Przejmij też pracę od grafika. I przypisz subagentom.”
+- **Skutek:** zmienia ECHO-272 (Q104 = A: klatki sc. 7 generuje grafik). Od teraz generujemy sami wszystkie klatki sc. 7 i 8 z kolejki grafika (28 odrzuconych w odbiorze + 14 bez obrazu wg raportu stanu df1e1ee) oraz wstrzymane 3 zależne (UJ8-19 S, -24 K, -29 S), po spełnieniu zależności. Blokada pilota UJ8-16 w kodzie zdejmowana osobnym zadaniem operatora (zmiana kodu = jawna zgoda z tego ECHO).
+- **Koszt:** ECHO-254 (limit 7 USD) NIE jest zmieniony tym poleceniem. Wydane 5,955 USD + trwająca runda bazy/UJ11-08a. Szacunek kosztu przejęcia przygotuje plan (0 USD); powyżej limitu generujemy dopiero po zgodzie właściciela na nową kwotę. Prace nieodpłatne (plan, prompty, referencje lokalne, montaż) idą bez czekania.
+- **Zasady:** jeden operator płatny naraz (wspólny rejestr wydatków); ECHO-257/258/259/260 bez zmian; klatki, które grafik już oddał i FC przyjął, nie są powtarzane.
