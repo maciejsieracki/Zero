@@ -1892,3 +1892,7 @@ Decyzje techniczne (ECHO-245):
 - **Przejęcie sc. 7–8 (ECHO-279):** P0 gotowe (d0ef4a3; 45 klatek, 17 wycinków, prompty ≤650 słów, kod bez PILOT i bez limitu 7 USD). Paczka C r1: starty UJ8-24, -27 PASS-WITH-NOTES; UJ8-21, -23, -28 FAIL (kuchenka gazowa) → poprawka promptów (46fad4d); r2: UJ8-23 PASS-WITH-NOTES, UJ8-21 i -28 FAIL (szafki wiszące) → r3 zlecona; końce UJ8-24 i UJ8-27 r1 PASS-WITH-NOTES.
 - **Wydatki (zapis techniczny, ECHO-280):** rejestr łącznie 7,640 USD po trzech falach; koszt raportujemy właścicielowi po wygenerowaniu.
 - **Uwagi procesowe:** Evaluatorzy UJ8-27 koniec i montaż UJ13-01 przyznali odstępstwa od kolejności czytania (raport przed obrazem / niepełne referencje) — FC powtórzy sprawdzenie.
+
+## Uwaga do FC paczki C (2026-12-11, orkiestrator)
+- FC_PACZKA_C_r1 (media/grafika_seedream/E01_sc7_sc8/) zaznaczył, że rejestr wydatków (7,927 USD) przekracza limit 7 USD z ECHO-254 i wymaga zgody właściciela. To nieaktualne: ECHO-280 (potwierdzone przez właściciela) zniosło limit 7 USD; koszt raportujemy po wygenerowaniu. Generowanie trwa bez dodatkowej zgody na kwotę. Obowiązuje nadal limit 3 rund na zdjęcie (ECHO-280).
+- Paczka C (FC): zaakceptowana UJ8-24 start; z zastrzeżeniem UJ8-21 start r3, UJ8-23 start r2, UJ8-24 koniec, UJ8-27 start, UJ8-28 start r3, UJ8-29 start; ZWROT UJ8-23 koniec i UJ8-27 koniec (runda 2/3 dostępna). Do zgłoszenia właścicielowi: UJ8-28 start r3 (3/3) ma beżowe płytki zamiast parkietu i brak brązowej zasłony — przyjąć z ryzykiem skoku tła czy STOP.
