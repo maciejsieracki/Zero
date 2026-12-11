@@ -1,0 +1,26 @@
+{
+ "wynik": "wyniki/przejecie/UJ9-02_START_5.5_r3.png",
+ "sha256_wynik": "a186fe75b48808a9c320ee89f5320f38ee31798d9c6f59126e20d1036e3f776a",
+ "droga": "generacja 5.5 (poprawka FC_SC8_r2), runda 3/3",
+ "model": "5.5",
+ "runda": 3,
+ "przyjete_wejscia": {
+  "UJ9-02_START": {
+   "plik": "wyniki/przejecie/UJ9-02_START_5.5_r2.png",
+   "sha256": "e7203ccbeb145b7fe029a89cbf810fd779fb069eb52a07d8ad8e9309a3354362"
+  }
+ },
+ "referencje": [
+  {
+   "id": "SALA_S_BD",
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_SALA_widok_S_v5_bez_drzwi.png",
+   "sha256": "3899fe12517c2f16a7d400209eac2de4da5460ed5b0dfe16479d67b78d4a1f38"
+  },
+  {
+   "id": "DYZ",
+   "plik": "media/referencje/postacie/DYZURNA_30_3_4_lewo.jpg",
+   "sha256": "3a7223b9fd9591356ecb4a3e94d71bdd28e9e74f19b30dc3175e6db79aa0672d"
+  }
+ ],
+ "koszt_usd": 0.059
+}

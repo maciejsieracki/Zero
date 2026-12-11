@@ -1,0 +1,34 @@
+{
+ "wynik": "wyniki/przejecie/UJ9-06_START_5.5_r3.png",
+ "sha256_wynik": "6985a846e180f5198bdda8b25cab0002d607c28e1fa9c53c7c2c5e450e12a8f9",
+ "droga": "generacja 5.5 (poprawka FC_SC8_r2), runda 3/3",
+ "model": "5.5",
+ "runda": 3,
+ "przyjete_wejscia": {
+  "UJ9-06_START": {
+   "plik": "wyniki/przejecie/UJ9-06_START_5.5_r2.png",
+   "sha256": "a0b7b9ceaca159ea3a00b31065bfefa9e655fea3df10f1f2e2eb235282cf8122"
+  },
+  "UJ9-04_START": {
+   "plik": "wyniki/przejecie/UJ9-04_START_5.5_r1.png",
+   "sha256": "bfd6fad405af508753a557609973f069dec07b7e55b66837ac4a817a1ab26ae4"
+  },
+  "UJ9-05_START": {
+   "plik": "wyniki/przejecie/UJ9-05_START_5.5_r1.png",
+   "sha256": "3a86b0408b30807d4f5ec82a7b4c28692f3c43df3fd3a36362f2744af59e8bdf"
+  }
+ },
+ "referencje": [
+  {
+   "id": "MARTA",
+   "plik": "media/scena5/klatki/UJ7-05_start_v4.jpg",
+   "sha256": "d9a953a844cfa5111cbb8e5806b41a36b25d16eaee4659c81a7750273cfa6826"
+  },
+  {
+   "id": "UJ915",
+   "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png",
+   "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e"
+  }
+ ],
+ "koszt_usd": 0.075
+}

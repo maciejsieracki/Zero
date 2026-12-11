@@ -1,0 +1,36 @@
+{
+ "wynik": "wyniki/przejecie/UJ9-01_START_5.5_r3.png",
+ "sha256_wynik": "244930a9ad85802a2a026624ab511efde1374c94957fa9897344fcdfbb6e9f79",
+ "droga": "generacja 5.5 (poprawka FC_SC8_r2), runda 3/3",
+ "model": "5.5",
+ "runda": 3,
+ "przyjete_wejscia": {
+  "UJ9-01_START": {
+   "plik": "wyniki/przejecie/UJ9-01_START_5.5_r2.png",
+   "sha256": "9678b8aa59d8bfef392595786ba0358af4d73bed3bd3dbee6700d608a226ca28"
+  }
+ },
+ "referencje": [
+  {
+   "id": "SALA_POP",
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_SALA_popoludnie_v6.png",
+   "sha256": "0b9c2416ee78d335b7360a62bee73edb4608777ef2185ce01b82e051c297126f"
+  },
+  {
+   "id": "UJ701_ST",
+   "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_UJ7-01_stanowisko.png",
+   "sha256": "d65fa95c71b38adda3004e611339d5bc1a65dd508668443aab3f44d1c52080e6"
+  },
+  {
+   "id": "UJ915",
+   "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png",
+   "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e"
+  },
+  {
+   "id": "TOMEK",
+   "plik": "media/referencje/postacie/TOMEK_35_sc2_B_12s.png",
+   "sha256": "808be8d0496864d35539f6aa029d973d93ce2b44c3e6625b7dd227a0083ecdfb"
+  }
+ ],
+ "koszt_usd": 0.075
+}

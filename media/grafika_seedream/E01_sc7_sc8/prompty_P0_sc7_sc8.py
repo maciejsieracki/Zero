@@ -163,6 +163,8 @@ ROOM = {
     'sala_ng': ('ROOM (the attached image wins over words): a dispatch room; the front wall has ONE wall screen with a green map of Poland, at its left a grey two-door metal cabinet and a plant, and a black speaker panel on each side of the screen; '
                 'rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated '
                 'working operator, softly out of focus; a central aisle with cable trays; large windows in the right-hand wall with warm afternoon light and plain sky, no recognizable building.'),
+    'sala_zajete': ('ROOM (image 1 wins over words): the same dispatch room as in image 1, with the front wall screen and its ONE green map and the closed glass doors at the right; '
+                    'every desk in view has a seated working operator, softly out of focus, except the one empty console beside Marta.'),
     'sala_blur': 'ROOM: a dispatch room, seen only as soft blurred wall and window light behind her: no screen, no map, no other desk in view.',
     'sala_back': ('ROOM: a dispatch room seen toward its plain back wall with ONE long interior window; rows of desks, each with two monitors, a keyboard and a black desk telephone; '
                   'the wall screen, the large exterior windows and the glass doors are outside the frame.'),
@@ -459,11 +461,18 @@ f('UJ9-05_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'her cheek; the coiled black cord hangs down continuously toward the desk. Her mouth and the nearer cheek are fully visible. She listens, still, professional face, '
   'dry eyes, mouth closed.', 'detached fingertips, broken cord, landmark tower', zal=['UJ9-04_START'])
 f('UJ9-06_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
-  'SHOT: big close-up of Marta\'s face from the chin to the forehead with a little margin, from a slightly lower angle, almost frontal, slightly from the left; her face in '
-  'the RIGHT half of the frame. The background is one uniformly blurred wall or window light: no readable map, no wall screen, no second telephone, no empty chairs. The '
-  'device is a black corded desk-telephone handset with a coiled spiral cord, pressed to her right ear, held in her RIGHT hand: only its edge shows behind her cheek, the '
-  'same handset as in the last attached image (image 4 is for this handset only, the background stays plain). Her mouth is fully visible and closed. Listening, eyes fixed, professional face.',
-  'wall screen, map, second telephone, chair, smartphone, mobile phone', zal=['UJ9-04_START', 'UJ9-05_START'], roomk='sala_blur', light='sala_nomap')
+  'SHOT: big close-up of Marta\'s face from the chin to the forehead with a little margin, the same shot as image 1, with ONE group of changes only. FACE ANGLE: her face is almost FRONTAL, '
+  'turned at most a quarter of the way toward frame-LEFT, so her nose points almost at the lens and both eyes and both cheeks are visible at nearly equal width; slightly lower camera; her face in the RIGHT half of the frame. '
+  'SKIN: smooth, even skin of a woman of about 38, with no forehead lines, no frown lines, no crow\'s feet and no deep lines at the mouth, as in the faces of images 4 and 5. '
+  'HANDSET: the black corded desk-telephone handset with a coiled spiral cord, the same as in image 3, is pressed to her right ear in her RIGHT hand and stays BEHIND her cheek and ear: '
+  'only a narrow edge of it and a short bit of the cord show at the frame-left edge of her face, and it covers none of her face. The background stays one uniformly blurred wall or window light, as in image 1: '
+  'no readable map, no wall screen, no second telephone, no empty chairs. Her mouth is fully visible and closed. Listening, eyes fixed, professional face.',
+  'wall screen, map, second telephone, chair, smartphone, mobile phone, wrinkles, forehead lines, crow\'s feet, profile view, side view, handset in front of the cheek',
+  zal=['UJ9-06_START', 'UJ9-04_START', 'UJ9-05_START'], zal_pierwsze=True, roomk='sala_blur', light='sala_nomap',
+  zal_role={'UJ9-06_START': 'the current version of this close-up: keep its blurred background, warm window light, hair in a low bun, graphite jacket collar and the look of her eyes exactly; change only what is named below',
+            'UJ9-04_START': 'the accepted earlier frame of this scene: the look of her face and her skin; not its camera',
+            'UJ9-05_START': 'the accepted earlier frame of this scene: the black coiled handset, for the handset only; the background stays plain'},
+  uwaga='r3 (ostatnia, 3/3), FC_SC8_r2 / EVAL_UJ9-06_START_r2: wyraznie 3/4 zamiast prawie en face, sluchawka cala przed policzkiem, zmarszczki mocniejsze niz w UJ9-04; obraz obowiazujacy r2 jako pierwszy ref, zmiana tylko tych trzech cech')
 f('UJ9-07_START', 'D', 'sala', None, ['MARTA', 'UJ915', 'UJ701_ST'], 'T',
   'SHOT: chest-up shot from the side, the camera lower and closer to the desk than in the last attached image. The black desk telephone (low slanted body, small grey display '
   'without readable characters, black spiral cord) stands at the lower LEFT edge of the frame with its hook EMPTY. Marta in the RIGHT half, three-quarter view turned '
@@ -480,15 +489,16 @@ f('UJ9-10_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'sides, below the frame. Very calm face, dry eyes, mouth closed, both hands away from the face.', 'landmark tower, recognizable building, skyscraper, hands at the face, Tomek, glass door, door frame, glass panel, glass partition',
   zal=['UJ9-04_START'], roomk='sala_ng', warunek='DU2', uwaga='DU-2 domyslnie nie: kod wymaga --potwierdz-du2 UJ9-10_START; nowa klatka vs eksport 1920x1080 do potwierdzenia')
 f('UJ9-13_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
-  'SHOT: continuation of image 1 (the accepted frame of Marta in this same room; its room, light, wall screen, cabinet, windows and the look of her face win over any wording): '
-  'the same side of the room and the same lighting, but a waist-up shot from a CLEARLY HIGHER camera: the lens is about half a metre above her eye level and looks slightly DOWN at her '
-  '(about 15 degrees), so the top of her head and her shoulders are seen a little from above. Marta stands in the RIGHT half of the frame, three-quarter view turned '
-  'frame-LEFT toward Tomek, who is outside the frame; she looks at him. GESTURE: both arms hang straight down along her sides, NOT crossed and NOT folded; her shoulders are '
-  'slightly raised and tense, and both hands, visible at the lower edge of the frame beside her hips, are clenched into tight fists, knuckles whitened. '
-  'Behind her the console, the working operators and the windows, softly out of focus. Too-calm, colourless face, dry eyes, mouth closed. The window shows only blurred trees '
-  'and sky, no recognizable building.', 'arms crossed, crossed arms, hands folded on stomach, hands clasped, hands relaxed, tears, smile, glass door, door frame, glass panel, glass partition, glass wall, narrow vertical niche with a turquoise frame, landmark tower, recognizable building, skyscraper, Tomek, hands at the face',
-  zal=['UJ9-10_START'], roomk='sala_ng', zal_pierwsze=True,
-  uwaga='r2: gest wg karty (ramiona uniesione, piesci zacisniete, rece wzdluz ciala, bez skrzyzowania); kamera wyraznie wyzej; ref jak r1 (UJ9-10_START r1), UJ9-13_START r1 NIE dopiety (niesie skrzyzowane rece); obraz wazniejszy niz opis')
+  'SHOT: the same shot as image 1 (Marta in this same room; its room, light, wall screen, cabinet, windows, her face, hair, jacket, pose and clenched fists win over any wording), '
+  'with TWO changes only. CAMERA: a CLEARLY HIGHER camera, the lens well above her head height, looking DOWN at her at about twenty-five degrees, so the top of her head and her shoulders are seen clearly from above and the floor and desk tops show around her; '
+  'still a waist-up shot. SHOULDERS: her shoulders are visibly lifted and tense, drawn up toward her ears, her neck short; both arms hang straight down along her sides, NOT crossed, '
+  'both hands beside her hips are clenched into tight fists, knuckles whitened. Marta stands in the RIGHT half of the frame, three-quarter view turned frame-LEFT toward Tomek, who is outside the frame; she looks at him. '
+  'The room is as in image 2: behind her the console, the working operators and the windows, softly out of focus. Too-calm, colourless face, dry eyes, mouth closed. '
+  'The window shows only blurred trees and sky, no recognizable building.', 'arms crossed, crossed arms, hands folded on stomach, hands clasped, hands relaxed, drooping shoulders, low relaxed shoulders, eye-level camera, tears, smile, glass door, door frame, glass panel, glass partition, glass wall, narrow vertical niche with a turquoise frame, landmark tower, recognizable building, skyscraper, Tomek, hands at the face',
+  zal=['UJ9-13_START', 'UJ9-10_START'], roomk='sala_ng', zal_pierwsze=True,
+  zal_role={'UJ9-13_START': 'the current version of this shot: keep its room, light, her face, hair, jacket, three-quarter pose, arms along her sides and tight fists exactly; change only what is named below',
+            'UJ9-10_START': 'the accepted earlier frame of this scene: its room, light, wall screen, cabinet and windows; not its camera'},
+  uwaga='r3 (ostatnia, 3/3), FC_SC8_r2 / EVAL_UJ9-13_START_r2: kamera tylko minimalnie wyzej, ramiona slabo uniesione; obraz obowiazujacy r2 jako pierwszy ref, UJ9-10 START r1 jako drugi, zmiana tylko wysokosci kamery i ramion')
 f('UJ9-14_START', 'D', 'sala', None, ['UJ915', 'UJ701_ST'], 'T',
   'SHOT (START FRAME): the same camera, framing and light as the last two attached images (medium-wide shot from behind and slightly to the right of Marta\'s desk). Marta\'s swivel '
   'chair is pushed back about half a metre and EMPTY; the black pen lies on her desk to the right of the keyboard; Marta stands in front of the empty neighbouring desk near the '
@@ -501,25 +511,29 @@ f('UJ9-14_KONIEC', 'D', 'sala', None, ['UJ915'], 'T',
   'mouth closed. The windows on the right are plain panes of glass with thin frames and no door.' + SC, 'Tomek, Marta at the left desk, glass door, door frame, door handles in the windows', zal=['UJ9-14_START'], sama=True)
 # ---------------- E: sala, Tomek, dyzurna, szafa ----------------
 f('UJ9-01_START', 'E', 'sala', None, ['SALA_POP', 'UJ701_ST', 'UJ915', 'TOMEK'], 'TO',
-  'CAMERA: static, standing eye height at the closed glass doors (right foreground), looking toward the front wall. SHOT: wide shot of the whole dispatch room. Marta sits at her '
-  'desk in the fourth row counted from the wall screen (three rows of occupied desks in front of her console), in the RIGHT half of the frame, seen from behind in three-quarter '
-  'view, facing her monitors, a black pen in her RIGHT hand above a sheet, her right forearm coming out from behind her torso, her left hand on the desk edge; an over-ear '
-  'headset, a black smartphone and a mouse lie on her desk; no cable ends in the air. Immediately to her LEFT in the same console stands the EMPTY desk of the absent '
-  'colleague with its chair pulled back about half a metre and its black desk telephone at the left end, handset on the hook. Tomek stands on the free strip of floor in '
-  'front of the wall screen in the LEFT half of the frame, side-on to the screen, facing frame-RIGHT toward Marta, hands at his sides. The cabinet left of the screen is '
-  'closed. Marta and Tomek are the only two named people; every other person is a seated operator, small and soft.', 'pen in the left hand, loose cable, standing operators',
-  uwaga='G: drobna/DU-3; plan: od nowa; telefon wg S3 (czarny, sluchawka wzdluz lewego boku)')
+  'CAMERA: static, standing eye height at the closed glass doors (right foreground), looking toward the front wall. SHOT: wide shot of the whole dispatch room, the same view as image 1, whose room, light, '
+  'desks, people and the empty console beside Marta stay exactly as they are. ONE change only: the two desks nearest the camera, at the lower LEFT and at the RIGHT edge beside the glass doors, '
+  'each have a seated operator in a plain shirt, seen from behind or in profile, hands on the keyboard, small and soft. Marta sits at her '
+  'desk in the fourth row from the wall screen, in the RIGHT half of the frame, seen from behind, a black pen in her RIGHT hand, her left hand on the desk edge; an over-ear '
+  'headset, a black smartphone and a mouse lie on HER desk and on no other. Immediately to her LEFT stands the EMPTY desk of the absent '
+  'colleague, its chair pulled back about half a metre, its telephone handset on the hook. Tomek stands in '
+  'front of the wall screen in the LEFT half of the frame, facing frame-RIGHT toward Marta, hands at his sides. '
+  'Marta and Tomek are the only two named people; every other person is a seated operator.', 'pen in the left hand, loose cable, standing operators, empty desk at the lower left, empty desk at the right edge, headset on another desk',
+  zal=['UJ9-01_START'], zal_pierwsze=True, roomk='sala_zajete', light='sala',
+  zal_role={'UJ9-01_START': 'the current version of this shot: keep its camera, room, light, people and props exactly; change only what is named below'},
+  uwaga='r3 (ostatnia, 3/3), FC_SC8_r2 / EVAL_UJ9-01_START_r2: dwa biurka na 1. planie puste (karta: zajete), sluchawki na pustym biurku zamiast na biurku Marty; obraz obowiazujacy r2 jako pierwszy ref, zmiana tylko tych dwoch biurek i sluchawek')
 f('UJ9-02_START', 'E', 'sala', None, ['SALA_S_BD', 'DYZ'], 'D',
-  'CAMERA: static, standing eye level close in front of the last row, looking toward the back wall; the other rows, Marta\'s console among them, lie behind the camera. SHOT: tight '
-  'medium shot from the waist up, the duty officer large in the frame, filling most of its height, alone in the foreground, at her own desk in the last row. She stands, body three-quarter '
-  'toward the camera, head and eyes turned frame-LEFT toward the front of the room; arms relaxed along her sides, nothing in her hands; calm attentive face, mouth closed. In the '
-  'lower part of the frame the near edge of HER OWN desk with her own monitor (plain dark back toward the camera), a keyboard with blank keys and one black desk '
-  'telephone, handset on the cradle. Her chair is pushed in under the desk, below the frame. BACKGROUND: the frame shows ONLY her desk and, at the desks right behind it, exactly TWO '
+  'CAMERA: static, standing eye level close in front of the last row, looking toward the back wall; the other rows, Marta\'s console among them, lie behind the camera. SHOT: the same shot as image 1 (everything else stays exactly as in image 1), with THREE changes only. '
+  'Tight medium shot from the waist up, the duty officer large in the frame, alone in the foreground, at her own desk in the last row. She stands, body three-quarter '
+  'toward the camera. HEAD: turned only a quarter of the way toward frame-LEFT, so her face stays in three-quarter view with both eyes, the far cheek and the far ear side visible, NEVER a profile; her eyes look frame-LEFT toward the front of the room. '
+  'BLOUSE: warm cream colour as in image 3, NOT pure white, with LONG sleeves hanging to the wrists and buttoned there, NOT rolled up. Arms relaxed along her sides, nothing in her hands; calm attentive face, mouth closed. Her '
+  'own desk with her monitor, a blank keyboard and one black telephone fills the lower part of the frame; her chair is pushed in, below the frame. BACKGROUND: the frame shows ONLY her desk and, at the desks right behind it, exactly TWO '
   'seated operators, each at his or her own desk, monitor and chair, one at each side of her, facing the camera, hands on keyboard or mouse, eyes on the monitors, softly out of '
-  'focus, one in a grey sweater, one in a white shirt. No other desk, no other chair and no empty workstation anywhere in the frame; the camera is so close that nothing else fits. '
-  'The back wall behind them with one long interior window, soft; no exterior window, no glass door and no wall screen in the frame. Monitor frames without logos.',
-  'empty chair, empty desk, empty workstation, wide shot, full-length figure, striped shoulders, logo on a monitor, handset in her hand, glass door in the frame, third operator',
-  uwaga='wariant dyzurnej: DYZURNA_30_3_4_lewo (ECHO-270, uzasadnienie w polu dyzurna)', dyzurna=True, roomk='sala_back', light='sala_nomap')
+  'focus, one in a grey sweater, one in a white shirt. No other desk, no other chair and no empty workstation anywhere in the frame; '
+  'The back wall behind them with one long interior window, soft; no exterior window, no glass door and no wall screen in the frame.',
+  'empty chair, empty desk, empty workstation, wide shot, full-length figure, striped shoulders, logo on a monitor, handset in her hand, glass door in the frame, third operator, rolled sleeves, pure white blouse, profile view, side view',
+  uwaga='r3 (ostatnia, 3/3), FC_SC8_r2 / EVAL_UJ9-02_START_r2: glowa blizej profilu niz 3/4, rekawy podwiniete, bluzka biala zamiast kremowej; obraz obowiazujacy r2 jako pierwszy ref, zmiana tylko tych trzech cech; wariant dyzurnej: DYZURNA_30_3_4_lewo (ECHO-270)', dyzurna=True, roomk='sala_back', light='sala_nomap', zal=['UJ9-02_START'], zal_pierwsze=True,
+  zal_role={'UJ9-02_START': 'the current version of this shot: keep its camera, framing, desk, the two seated operators, back wall and light exactly; change only what is named below'})
 f('UJ9-08_START', 'E', 'sala', None, ['TOMEK', 'UJ915'], 'TO',
   'CAMERA: exactly the camera of image 3 and no other: static, standing eye height behind Marta\'s console, looking diagonally toward the wall screen in the upper left; '
   'the same framing, the windows at the right. The right edge of the frame is only the row of windows and desks, '
