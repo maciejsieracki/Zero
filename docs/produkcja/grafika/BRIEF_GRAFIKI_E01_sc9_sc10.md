@@ -400,7 +400,7 @@ Numeracja bloków: S9-01…12 (UJ13-01…12), T7-01…07 (UJ10-01…07), S10-01�
 | Zależności | klatki i bazy: UJ13-10 START |
 | Pytania o wygląd | — (Q55, Q56 = A, ECHO-274) |
 | Stan | GOTOWA |
-| Uwagi | stopy na podłodze, wolny pas ok. 1 m |
+| Uwagi | stopy na podłodze, wolna podłoga na prawo od końca biurka, przed prawą kwaterą okna i dolnym brzegiem zasłony, ok. 0,8 m; zasłona może lekko zasłaniać Verę |
 | Plik wyniku | `E01_SC09_UJ13-10_koniec.png` |
 | Źródło | `KARTY_UJEC_scena8.md` w. 315; prompt źródłowy: `BRIEF_GRAFIKI_E01_sc9_T7.md` blok 10 |
 

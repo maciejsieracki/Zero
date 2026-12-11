@@ -318,12 +318,12 @@ muzyki, logo i napisów („no readable text anywhere, no letters, no subtitles�
   STATYCZNA.
 - **Metoda:** pierwsza klatka (Seedream): Vera siedzi na krześle przy biurku plecami do kamery (lekko 3/4), lampka i laptop
   włączone, telefon ekranem do dołu przy jej prawej dłoni, drzwi zamknięte (lewa krawędź kadru) lub poza kadrem. Ostatnia
-  klatka (Seedream): krzesło odsunięte ok. 30 cm od biurka, puste; Vera stoi przy prawej kwaterze okna, w wolnym pasie między
-  prawym końcem biurka a zasłoną, przodem do szyby, ok. pół kroku od niej, ręce wzdłuż ciała. Obie do akceptacji właściciela.
+  klatka (Seedream): krzesło odsunięte ok. 30 cm od biurka, puste; Vera stoi przy prawej kwaterze okna, na wolnej podłodze
+  na prawo od końca biurka, przed prawą kwaterą okna i dolnym brzegiem zasłony (ok. 0,8 m; zasłona może lekko zasłaniać Verę), przodem do szyby, ok. pół kroku od niej, ręce wzdłuż ciała. Obie do akceptacji właściciela.
 - **Sekunda po sekundzie:** 0–1,0 Vera wstaje jednym płynnym ruchem; łydkami i prawą dłonią na oparciu odsuwa krzesło do
   tyłu (ok. 30 cm, po wykładzinie); 1,0–1,5 stoi między biurkiem a odsuniętym krzesłem, prawa dłoń puszcza oparcie;
   1,5–3,5 dwa spokojne kroki w PRAWO wzdłuż przedniej krawędzi biurka (po wolnej podłodze między biurkiem a krzesłem), mija
-  prawy koniec biurka — nie dotyka go; 3,5–4,3 obraca się przodem do szyby w wolnym pasie przy zasłonie i staje; 4,3–5,0
+  prawy koniec biurka — nie dotyka go; 3,5–4,3 obraca się przodem do szyby na wolnej podłodze przed prawą kwaterą okna i dolnym brzegiem zasłony (ok. 0,8 m; zasłona może lekko zasłaniać Verę) i staje; 4,3–5,0
   stoi nieruchomo, głowa lekko uniesiona, patrzy za szybę.
 - **Okno ust:** brak (twarz niewidoczna).
 - **Dźwięk:** ciche przesunięcie krzesła po wykładzinie (0,3–0,9 s, z klatek); kroków NIE dodajemy (spokojny chód,
