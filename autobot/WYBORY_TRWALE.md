@@ -77,3 +77,4 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 
 ## Modele językowe wg ról (ECHO-355)
 - Evaluator i Final Control: model wyższej klasy (wskazany przez właściciela w czacie); Operator i obrona: model standardowy. Orkiestrator wskazuje model w każdym zleceniu; identyfikatorów modeli nie zapisujemy w repozytorium.
+- Poziom wysiłku (effort): medium dla wszystkich ról (ECHO-356), ustawiany w każdym zleceniu agenta.

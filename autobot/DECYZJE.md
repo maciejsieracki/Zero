@@ -2248,3 +2248,7 @@ Decyzje techniczne (ECHO-245):
 - **Słowa właściciela (czat):** „Do ewaluatora możesz przypisać opus pięć i pół. Tak samo jak do Final Control, a operator i obrona idzie na Sonet.” Nazwy modeli podane w czacie (w repozytorium nie zapisuję identyfikatorów modeli, zgodnie z zasadą projektu).
 - **Decyzja:** Evaluator i Final Control — model wyższej klasy wskazany przez właściciela; Operator i „obrona” (rola obrońcy/wykonawcy poprawek) — model standardowy wskazany przez właściciela. Obowiązuje od następnych zleceń; już trwające zadania kończą się na dotychczasowym modelu. ODCZYT ORKIESTRATORA: „obrona” = agent broniący/naprawiający wytwór po werdykcie (jeśli chodziło o coś innego — do sprostowania). Orkiestrator (ja) pozostaje na modelu sesji.
 - **Wykonanie:** parametr modelu w każdym nowym zleceniu Evaluatora i Final Control; wpis do WYBORY_TRWALE.md (bez identyfikatorów).
+
+## ECHO-356 — Poziom wysiłku (effort) „medium” dla wszystkich agentów (2026-12-11)
+- **Słowa właściciela (czat):** „I we wszystkich modelach afford medium.” ODCZYT ORKIESTRATORA: „afford” = effort; poziom średni (medium) dla Operatora, Evaluatora, Final Control i obrony. Do sprostowania, jeśli chodziło o coś innego.
+- **Wykonanie:** od następnych zleceń parametr effort = medium w każdym zleceniu agenta (obok modelu z ECHO-355); już trwające zadania kończą się bez zmiany.

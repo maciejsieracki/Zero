@@ -32,7 +32,7 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 
 - **Format pytań do właściciela (ECHO-347):** numer pytania P<n>, numer sceny filmowej i czas m:ss z wersją filmu; wiele pytań = lista numerowana; odpowiedź „P<n> = <litera>”.
 
-- **Modele wg ról (ECHO-355):** Evaluator i Final Control = model wyższej klasy (parametr modelu w zleceniu, nazwę podał właściciel w czacie); Operator i obrona = standardowy. Nie zapisuj identyfikatorów modeli w repo. Obowiązuje od nowych zleceń.
+- **Modele wg ról (ECHO-355):** Evaluator i Final Control = model wyższej klasy (parametr modelu w zleceniu, nazwę podał właściciel w czacie); Operator i obrona = standardowy. Nie zapisuj identyfikatorów modeli w repo. Effort = medium dla wszystkich ról (ECHO-356). Obowiązuje od nowych zleceń.
 
 ## Twardy bit
 
