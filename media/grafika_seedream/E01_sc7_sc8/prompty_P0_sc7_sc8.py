@@ -447,13 +447,18 @@ f('UJ9-03_KONIEC', 'D', 'sala', None, ['UJ915', 'UJ701_ST'], 'T',
   'no note, no second keyboard, only its black telephone, with no paper under the telephone and none on the join of the two consoles.' + SC,
   'handset lifted, sitting, looking at the monitors, paper on the desk, second keyboard', zal=['UJ9-03_START'], sama=True)
 f('UJ9-04_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
-  'CAMERA: static, in the central aisle at the left end of the console at eye height, looking along the console toward the windows. SHOT: medium shot from the waist up '
-  'of Marta alone, standing at the empty desk immediately LEFT of her own, a short step from the desk edge, facing it. The desk top with the black desk telephone is '
-  'in the lower LEFT of the frame, Marta in the RIGHT half, her face in three-quarter view turned frame-LEFT toward the telephone. The handset lies on the hook '
-  'along the LEFT side of the base, the coiled cord resting beside it, the small green line light glowing. Her RIGHT hand hovers just above the handset; her left arm '
-  'hangs at her side. Behind her, soft: her own empty swivel chair pushed back, rows of working operators and large windows with afternoon sun, an anonymous city '
-  'outside with no landmark. Professional, even face, mouth closed.' + SC, 'landmark tower in the window, handset in the hand, second person',
-  zal=['UJ9-03_KONIEC'], uwaga='ECHO-266 (dyzurna oddaje sluchawke): patrz raport, w kadrze Marta sama wg bloku 33 i KS8; gest oddania jest w wideo')
+  'CAMERA: static, in the central aisle at the left end of the console at eye height, looking along the console toward the windows. SHOT: the same shot as image 1 (its camera, room, light, '
+  'Marta\'s face, hair, graphite jacket, pose and the black telephone in the lower left win over any wording), with TWO changes only. '
+  'RIGHT HAND: her RIGHT hand is held flat and relaxed directly ABOVE the handset, about ten centimetres over it, palm down, with five natural fingers that are all visible and together, '
+  'NOT in front of the handset and NOT beside it; her left arm hangs at her side. '
+  'SECOND TELEPHONE: the console behind the foreground telephone has NO second telephone and no green lamp except the one of the foreground telephone; that desk top shows only its keyboard and monitors. '
+  'The handset lies on the hook along the LEFT side of the base, the coiled cord resting beside it, the small green line light glowing. Marta stands in the RIGHT half of the frame, three-quarter view turned frame-LEFT toward the telephone, mouth closed. '
+  'Behind her, soft: rows of working operators and large windows with afternoon sun, no recognizable building outside.' + SC,
+  'landmark tower in the window, handset in the hand, second person, second telephone, extra fingers, hand in front of the handset',
+  zal=['UJ9-04_START', 'UJ9-03_KONIEC'], zal_pierwsze=True,
+  zal_role={'UJ9-04_START': 'the current version of this shot: keep its camera, framing, room, light, Marta\'s face, hair, jacket, pose and the foreground telephone exactly; change only what is named below',
+            'UJ9-03_KONIEC': 'the accepted earlier frame of this room: its room and light only, not its camera'},
+  uwaga='r2 (2/3), FC_SC8_r2 / EVAL_UJ9-04_START_r1: dlon przed sluchawka zamiast nad nia, drugi aparat z lampka za pierwszym; obraz obowiazujacy r1 jako pierwszy ref, zmiana tylko tych dwoch cech')
 f('UJ9-05_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'SHOT: close-up from the shoulders up of Marta alone, three-quarter view turned frame-LEFT, level camera, from the same side as the last attached image, closer and '
   'more frontal; the room behind her completely out of focus (anonymous windows). She holds the handset of the black desk telephone in her RIGHT hand at her RIGHT '

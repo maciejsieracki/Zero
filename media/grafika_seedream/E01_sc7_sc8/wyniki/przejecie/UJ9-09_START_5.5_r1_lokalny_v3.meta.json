@@ -1,0 +1,26 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ9-09_START_5.5_r1_lokalny_v2.png",
+ "sha256_zrodlo": "30604d4164848e8d17e900d24d990307f1db657520ad1b9078d2bea563b7c70d",
+ "skrypt": "retusz_UJ9-09_v3.py",
+ "wynik": "wyniki/przejecie/UJ9-09_START_5.5_r1_lokalny_v3.png",
+ "sha256_wynik": "00cd5b919e39d61062f3e99430371970f31e2dd03e9d4c09cf9954dc4210a160",
+ "maska": "wyniki/przejecie/UJ9-09_START_5.5_r1_lokalny_v3_maska.png",
+ "sha256_maska": "90fc9e17c7b849dbdacb9d320af045e3f6d26c374750ebd97b7f980e16f4c475",
+ "bbox_maski": [
+  120,
+  330,
+  261,
+  661
+ ],
+ "droga": "retusz lokalny 0 USD (PIL/numpy/cv2), bez sieci",
+ "metoda": "(1) wyrownanie skoku koloru na szwie pionowym lewej sciany (rampa po lewej + rozmycie poziome na styku); (2) odmieszanie cyjanowego pasa do tonu sciany bez ruszania konturu koszuli",
+ "pikseli_zmienionych_wzgledem_bazy": 23907,
+ "bbox_zmian": [
+  135,
+  330,
+  255,
+  661
+ ],
+ "pikseli_zmienionych_poza_maska": 0,
+ "koszt_usd": 0
+}
