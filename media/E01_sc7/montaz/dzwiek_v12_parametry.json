@@ -1,0 +1,21 @@
+{
+ "wyciete_klatki_v11b": [
+  2086,
+  2116
+ ],
+ "wyciete_s": [
+  86.91666666666667,
+  88.20833333333333
+ ],
+ "dlugosc_wyciecia_s": 1.2916666666666667,
+ "probki": 62000,
+ "przenikanie_tlo_muzyka_s": 0.1,
+ "mowa_ostatnia_przed_s": 83.937,
+ "mowa_pierwsza_po_s_v11b": 100.617,
+ "poziomy": {
+  "efekty_w_A_dBFS": -240.0,
+  "efekty_w_B_dBFS": -71.2,
+  "efekty_wycinek_max_dBFS": -69.0
+ },
+ "miks_v8_hash_s16": "cc2df75f3e2b85e6aa353e62d99f5589349aa9457bf3d10ac30af1c5eddfed9e"
+}
