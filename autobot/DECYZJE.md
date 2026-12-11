@@ -1861,3 +1861,4 @@ Decyzje techniczne (ECHO-245):
 
 ## ECHO-275 (2026-12-11)
 - **ECHO-275 (ZERO-FALA3-Q108 = B):** właściciel wybrał B: UJ11-22 przyjęta, UJ11-14 poprawiana jedną próbą („smoother skin, fewer wrinkles”, wiek ok. 49). Koszt ok. 0,06 USD w ramach ECHO-254/271 (wydane 5,896 z 7). UJ11-14 ma wykorzystane r1 i r2, więc to r3/3 — bez kolejnej po niej.
+- **Wynik ECHO-275 (2026-12-11):** UJ11-14 v3 (3/3, 0,059 USD, projekt 5,955 USD z 7): EVAL PASS-WITH-NOTES, FC a366eea ZAAKCEPTOWANA Z ZASTRZEŻENIEM (wiek ok. 50–52; w animacji pilnować dryfu), obróbka montażowa niewymagana. Q108 zamknięte; FALA3-KLATKI-B zamknięta.
