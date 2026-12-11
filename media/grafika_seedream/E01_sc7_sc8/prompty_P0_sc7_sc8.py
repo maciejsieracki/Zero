@@ -65,7 +65,7 @@ ROOM = {
             'metres in front of the board, seats facing it; the long laboratory bench with drawers stands ONLY along the west wall, about one and a half '
             'metres from the chairs to the bench; exactly ONE loose pile of paper sheets on the bench; two tall windows with ONE narrow wall pillar '
             'between them; ONE plain wooden door, lever handle on the right of the leaf seen from inside, hinges on the left, closed.'),
-    'kit': ('ROOM: a small old kitchen; stove with ONE pot and ONE kettle at the left, a wooden counter, a cream fridge, a green child high chair '
+    'kit': ('ROOM: a small old kitchen; electric stove with black spiral coil burners at the left, ONE pot WITH lid and ONE black enamel kettle; no range hood, no wall cabinets, no gas burners; a wooden counter, a cream fridge, a green child high chair '
             '(always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table '
             'with three chairs; the far hallway door stays closed.'),
     'sala': ('ROOM: a dispatch room; ONE wall screen with a green map of Poland, a grey two-door metal cabinet and a plant at its left, a black speaker panel '
@@ -102,6 +102,7 @@ REFOS = {'VERA': 'V', 'MAREK': 'M', 'AGA_A': 'A', 'MARTA': 'T', 'UJ915': 'T', 'T
 LICZ = ['ZERO', 'ONE', 'TWO', 'THREE']
 AVOID = ('text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, '
          'extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, bowing')
+AVOID_KIT = 'range hood, gas stove, steel kettle, wall cabinets'
 ROLA_ZAL_SAMA = 'the accepted start frame of this same shot: keep its camera, framing, room, light and props exactly; only the poses named below change'
 ROLA_ZAL_INNA = 'the accepted earlier frame of this scene: keep its room, light, props and the look of the people; not its camera'
 
@@ -410,7 +411,7 @@ def zloz(z):
         parts.append(cam)
     if osoby:
         parts.append('CHARACTERS (the same as in the attached references): ' + ' '.join(PERS[c] for c in osoby))
-    parts += [z['shot'], rules, 'Avoid: ' + AVOID + (', ' + z['avoid'] if z['avoid'] else '') + '.']
+    parts += [z['shot'], rules, 'Avoid: ' + AVOID + (', ' + AVOID_KIT if z['room'] == 'kit' else '') + (', ' + z['avoid'] if z['avoid'] else '') + '.']
     return '\n'.join(parts)
 
 
