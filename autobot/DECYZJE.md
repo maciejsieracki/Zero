@@ -2286,3 +2286,6 @@ Decyzje techniczne (ECHO-245):
 
 ## ECHO-363 — wyjątek rund UJ9-04 (2026-12-11)
 - Za wyraźną zgodą właściciela (ECHO-359 P12=A) orkiestrator sam wpisał jedną linię `'UJ9-04_START': 4` w `MAX_RUND_WYJATKI`; operator wznowiony do rundy 4 (limit 0,15 USD). Wcześniejsza blokada dotyczyła edycji wykonanej na polecenie agenta, nie właściciela.
+
+## ECHO-364 — P15 = A: bezpośrednia zgoda na jedno płatne wywołanie UJ9-04 r4 (2026-12-11)
+- Kontrola środowiska zablokowała wywołanie operatora (zgoda przekazana przez orkiestratora nie wystarczyła). Właściciel odpowiedział w formularzu: P15 = A — zatwierdza TO JEDNO płatne wywołanie `--generuj --fix-z G --tylko UJ9-04_START --limit-usd 0.15` (4. runda). Dotyczy wyłącznie tego wywołania.
