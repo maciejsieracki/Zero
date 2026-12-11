@@ -64,3 +64,6 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 ## Najpierw poprawka lokalna, potem płatna generacja (ECHO-309, 2026-12-11)
 - **Polecenie właściciela:** „Jeżeli możesz coś lokalnie poprawić, to spróbuj poprawić i daj ponownie do oceny. Wtedy nas to mniej kosztuje. Być może walidacja zaakceptuje poprawkę bez generowania nowego zdjęcia. Zapisz do zasad.”
 - **Zasada:** gdy obraz ma wadę, którą da się usunąć retuszem lokalnym (0 USD, nowy plik `_lokalny`, bez nadpisywania), najpierw robię retusz i oddaję go do niezależnej oceny (Evaluator, potem właściciel). Płatna runda generatora dopiero, gdy retusz odpada albo ocena go odrzuci. Retusz anatomii (dłonie, palce, twarz) próbuję też lokalnie; jeśli wychodzi nienaturalnie, zgłaszam właścicielowi wybór, nie generuję na własną rękę.
+
+## Pełna ścieżka AutoBot dla każdego wytworu (ECHO-314, 2026-12-11)
+- Wszystko: Operator → Evaluator → Final Control → włączenie. Dotyczy zdjęć, filmów, scenariuszy, kart, wytycznych, skilli, rejestrów. Bez niezależnej oceny wytwór ma status „niezatwierdzony” i nie jest używany przez innych agentów.
