@@ -1,0 +1,28 @@
+{
+ "id": "E01-P2-014B",
+ "plik": "E01-P2-014B_v1.mp3",
+ "plik_surowy": "E01-P2-014B_v1_surowe.mp3",
+ "tekst_sceny": "Już wiem.",
+ "tekst_wyslany": "[distracted, domestic, casual, slow, unhurried] Już wiem.",
+ "postac": "DABROWSKI (Marek)",
+ "glos": "jak zatwierdzone nagrania tej postaci (voice_id jGk1sjruA9wQTyWDbhL9, stability 0.5, similarity_boost 0.75, language_code pl, mp3_44100_128, previous_text/next_text wg spec)",
+ "ujecie": "UJ8-23, okno ust klipu 3,44-4,31 s",
+ "cel_ms": 870,
+ "tolerancja_ms": 60,
+ "dlugosc_pliku_s": 1.149,
+ "dlugosc_mowy_ms": {"prog_-35dB": 829, "prog_-40dB": 884, "uwaga": "mierzone na pliku surowym; poczatek ok. 0,14 s od startu pliku"},
+ "LUFS_surowy": -27.9,
+ "LUFS_plik": -20.9,
+ "LUFS_cel": -20.5,
+ "true_peak_dBTP": -6.6,
+ "korekta": "liniowe wzmocnienie +7,4 dB, ponowne kodowanie mp3 128 kb/s",
+ "proby": [
+  {"nr": 1, "znacznik": "[distracted, domestic, casual]", "mowa_ms": 500, "kredyty": 18, "wynik": "za krotka, odrzucona"},
+  {"nr": 2, "znacznik": "[distracted, domestic, casual, slow, unhurried]", "mowa_ms": 829, "kredyty": 25, "wynik": "w tolerancji, wybrana"}
+ ],
+ "kredyty_razem": 43,
+ "limit_kredytow": 500,
+ "licznik_konta_przed_po": [53553, 53596],
+ "odsluch": "pomiar maszynowy; odsluch dykcji przez czlowieka niewykonany",
+ "status": "po operatorze, niezatwierdzone; nie zmontowane do filmu"
+}
