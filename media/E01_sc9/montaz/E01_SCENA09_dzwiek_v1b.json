@@ -1,0 +1,100 @@
+{
+ "status": "NIEZATWIERDZONY (ECHO-314), wymaga Evaluatora i FC",
+ "muzyka": "brak (sprzecznosc zrodel, patrz raport)",
+ "wideo": "media/E01_sc9/montaz/E01_SCENA09_v1b_z_dzwiekiem.mp4",
+ "obraz_s": 57.0,
+ "audio_s": 57.0,
+ "strumien_wideo_md5_v1": "MD5=a262798c272ca200e2850cef9ef0f686",
+ "strumien_wideo_md5_v1b": "MD5=a262798c272ca200e2850cef9ef0f686",
+ "rozmiar_MB": 6.28,
+ "sha256_v1b": "1069ec3ef686839bee3c94a91cd80e6f5ac05476734a199f27b0969ba907b56c",
+ "miks_wav": null,
+ "film": {
+  "LUFS": -29.3,
+  "TP_dBFS": -11.6,
+  "mean_dB": -32.4,
+  "max_dB": -11.6,
+  "cisza_ponizej_60dB_odcinki": 0
+ },
+ "LUFS_okna": {
+  "0-14 s (tlo)": -28.5,
+  "14-20 s (cisza pokoju)": -31.4,
+  "47-50 s (miasto wyrazniej)": -25.4
+ },
+ "uzyte_pliki": [
+  {
+   "plik": "media/scena0/tlo/tlo_A_miasto_za_szyba.mp3",
+   "zrodlo": "sc.0, ElevenLabs sound-generation (commit 95a0cad, 2026-12-05); 12,04 s; filtr 200 Hz, gain +25,5 dB, petla tam-i-z-powrotem",
+   "rola": "tlo pokoju + miasto (cala scena), -3 dB w \"ciszy pokoju\", +3 dB UJ13-11"
+  },
+  {
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "zrodlo": "sc.2 UJ2 G, ElevenLabs sound-generation, filtr 120 Hz",
+   "rola": "szelest papieru: zsuniecie (UJ13-05, 20,5 s)",
+   "wyciete_s": [
+    0.35,
+    1.4500000000000002
+   ],
+   "szczyt_dBFS": -14,
+   "czas_w_scenie_s": 20.5
+  },
+  {
+   "plik": "media/audio_scen/E01/sfx/P2_kartki_stos_stukniecie_v1.mp3",
+   "zrodlo": "AUDIO-016 (ECHO-204/205), ElevenLabs sound-generation 1,5 s, 17 kr.",
+   "rola": "szelest/stuk papieru: polozenie pliku (UJ13-05, 22,7 s)",
+   "wyciete_s": [
+    0.05,
+    0.39999999999999997
+   ],
+   "szczyt_dBFS": -16,
+   "czas_w_scenie_s": 22.7
+  },
+  {
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_zeszyt_na_blat_v2.mp3",
+   "zrodlo": "sc.5 (ECHO-143), ElevenLabs sound-generation",
+   "rola": "ZAMIENNIK stuku telefonu o blat (UJ13-09, 40,45 s)",
+   "wyciete_s": [
+    0.03,
+    0.48
+   ],
+   "szczyt_dBFS": -18,
+   "czas_w_scenie_s": 40.45
+  },
+  {
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_fotel_kolka_odsuniecie_v2.mp3",
+   "zrodlo": "sc.5 (ECHO-143), ElevenLabs sound-generation",
+   "rola": "przesuniecie krzesla (UJ13-10, 43,3 s)",
+   "wyciete_s": [
+    0.0,
+    0.7
+   ],
+   "szczyt_dBFS": -15,
+   "czas_w_scenie_s": 43.3
+  }
+ ],
+ "brakujace": [
+  {
+   "id": "UJ13-01 klik touchpada",
+   "t_s": 1.5
+  },
+  {
+   "id": "UJ13-03 oddech",
+   "t_s": 12.5
+  },
+  {
+   "id": "UJ13-06 podniesienie telefonu",
+   "t_s": 24.8
+  },
+  {
+   "id": "UJ13-08 wdech",
+   "t_s": 31.3
+  }
+ ],
+ "nieuzyte": [
+  "media/scena0/tlo/tlo_B_pusty_pokoj.mp3 (-69,6 LUFS, prawie sam szum <200 Hz)",
+  "S3_tlo_gabinet (zegar, gwar korytarza)",
+  "S2_tlo_biuro_bez_buczenia (klawiatury, gwar biura)"
+ ],
+ "obraz_rowna_audio": true,
+ "strumien_wideo_identyczny": true
+}
