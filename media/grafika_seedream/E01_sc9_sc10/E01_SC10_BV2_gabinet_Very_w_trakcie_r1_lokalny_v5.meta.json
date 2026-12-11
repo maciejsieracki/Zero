@@ -1,0 +1,118 @@
+{
+  "klatka": "E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v5",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV2_v5.py",
+  "pipeline_bazowy": "media/grafika_seedream/E01_sc9_sc10/retusz_BV_wspolny_v4.py",
+  "opis": "BV2 v5 z oryginalu: grading v4 (cel Lab z meta v4) + lokalna miekka korekta scian: zacieki w narozach (podniesienie L i b* ku tlu, maska z deficytu L) i splaszczenie luku po plamie swiatla (niskie czestotliwosci L, miekka maska). Zamalowany 3. prostokat jak w v4. Meble bez zmian.",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1.png",
+  "wejscie_sha256": "026d58c701e1e7ab601ff908c1613f22441dd6df84ceeedbbd0d2b0b9b54f2fb",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v5.png",
+  "wyjscie_sha256": "f6e3f5bb1084218b713e9acdc6e8016b51aee75dfc32129f209317cddc14db54",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v5_maska.png",
+  "maska_sha256": "f8a41200589f77df9313838496befdd22b5ca42c4f5def2d610a4003fdb67f22",
+  "maska_kodowanie": "255 = powierzchnie i obszar zamalowania; 128 = reszta kadru z lekkim tonem; 0 = bez zmian",
+  "bbox_x0y0x1y1": [
+    0,
+    0,
+    2560,
+    1440
+  ],
+  "piksele_maski_255": 2462215,
+  "piksele_maski_128": 1224185,
+  "piksele_poza_maska_0": 0,
+  "piksele_zmienione": 3503812,
+  "zmienione_poza_maska": 0,
+  "korekta_scian_piksele_alfa_gt_0_2": 204578,
+  "parametry_v5": {
+    "zacieki": {
+      "zamkniecie": 121,
+      "sigma_tlo": 70,
+      "sila_L": 0.95,
+      "sila_b": 0.95,
+      "tekstura": 0.5,
+      "prog_L": [
+        2.0,
+        6.0
+      ],
+      "rozmycie_maski": 10
+    },
+    "luk": {
+      "sigma_niski": 9,
+      "sigma_tlo": 140,
+      "sila": 0.95,
+      "sila_b": 0.9,
+      "rozmycie_maski": 40
+    }
+  },
+  "cel_kalibracji_Lab": [
+    [
+      73.36,
+      1.0,
+      8.2
+    ],
+    [
+      55.21,
+      5.0,
+      11.5
+    ]
+  ],
+  "srednia_Lab_probek_BV2_v5": {
+    "sciany A": [
+      73.51,
+      0.97,
+      8.01
+    ],
+    "podloga A": [
+      56.09,
+      5.22,
+      11.9
+    ],
+    "sciany B": [
+      72.72,
+      0.98,
+      8.19
+    ],
+    "podloga B": [
+      53.17,
+      5.03,
+      10.38
+    ],
+    "sciany C_weryf": [
+      72.79,
+      1.12,
+      8.28
+    ],
+    "podloga C_weryf": [
+      53.63,
+      4.89,
+      10.8
+    ]
+  },
+  "dE76_BV2v5_vs_BV1_BV3_BV4_v4": {
+    "sciany A BV2v5-BV1v4": 0.38,
+    "sciany A BV2v5-BV3v4": 2.11,
+    "sciany A BV2v5-BV4v4": 1.1,
+    "podloga A BV2v5-BV1v4": 0.42,
+    "podloga A BV2v5-BV3v4": 1.75,
+    "podloga A BV2v5-BV4v4": 2.59,
+    "sciany B BV2v5-BV1v4": 0.28,
+    "sciany B BV2v5-BV3v4": 1.78,
+    "sciany B BV2v5-BV4v4": 1.48,
+    "podloga B BV2v5-BV1v4": 0.35,
+    "podloga B BV2v5-BV3v4": 2.86,
+    "podloga B BV2v5-BV4v4": 4.22,
+    "sciany C_weryf BV2v5-BV1v4": 0.45,
+    "sciany C_weryf BV2v5-BV3v4": 1.59,
+    "sciany C_weryf BV2v5-BV4v4": 0.75,
+    "podloga C_weryf BV2v5-BV1v4": 0.42,
+    "podloga C_weryf BV2v5-BV3v4": 1.92,
+    "podloga C_weryf BV2v5-BV4v4": 2.7
+  },
+  "dE76_max": 4.22,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
