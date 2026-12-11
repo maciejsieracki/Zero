@@ -1,0 +1,11 @@
+{
+ "id": "LAB_W3_gen_r3_lokalny_v2",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "zrodlo": "LAB_W3_gen_r3_lokalny_v1.png",
+ "zrodlo_sha256": "58dff6d6186a018fa94ba35bfc7c9ecf83db14849f94b991a11e570699eca1f8",
+ "wynik_sha256": "0398eac9844277e3fcfa68ea06274b46f7375da5aaad3d41b8102906dfb81648",
+ "koszt_USD": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_scian_LAB_W3_r3_lokalny_v2.py",
+ "opis": "W3: gladki styk sciana/pilaster zamiast twardej krawedzi ze szczelina, bez plamy na podlodze, listwa bez luki",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

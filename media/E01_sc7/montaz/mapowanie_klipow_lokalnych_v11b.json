@@ -1,0 +1,28 @@
+{
+ "opis": "Mapowanie v11b (v1-v11 nietkniete): jak v11, z UJ8-08_v11b (S7-02: drzwi z jednej parametryzacji, bez szwu) i UJ8-09_zastepcze_v11b (ostatnia klatka UJ8-08_v11b). Reszta bez zmian. Status: po operatorze, niezatwierdzone.",
+ "mapowanie": {
+  "UJ8-01": "UJ8-01_lokalny_v1_biurko_v9.mp4",
+  "UJ8-02": "UJ8-02_r2_biurko_v9.mp4",
+  "UJ8-03": "UJ8-03_lokalny_v2_biurko_v9.mp4",
+  "UJ8-04": "UJ8-04_r2_lokalny_v1_biurko_v9.mp4",
+  "UJ8-09": "UJ8-09_zastepcze_v11b.mp4",
+  "UJ8-18": "UJ8-18_lokalny_v4_biurko_v9.mp4",
+  "UJ8-19": "UJ8-19_lokalny_v1_biurko_v9.mp4",
+  "UJ8-25": "UJ8-25_r2_lokalny_v1.mp4",
+  "UJ8-26": "UJ8-26_v11_aga.mp4",
+  "UJ8-29": "UJ8-29_r2.mp4",
+  "UJ8-30": "UJ8-30_v10.mp4",
+  "UJ8-07": "UJ8-07_v11.mp4",
+  "UJ8-21": "UJ8-21_v11.mp4",
+  "UJ8-05/06": "UJ8-05-06_biurko_v9.mp4",
+  "UJ8-08": "UJ8-08_v11b.mp4",
+  "UJ8-10": "UJ8-10_biurko_v9.mp4",
+  "UJ8-11": "UJ8-11_biurko_v9.mp4",
+  "UJ8-12": "UJ8-12_biurko_v9.mp4",
+  "UJ8-13": "UJ8-13_v11.mp4",
+  "UJ8-14": "UJ8-14_v10.mp4",
+  "UJ8-15": "UJ8-15_biurko_v9.mp4",
+  "UJ8-16": "UJ8-16_biurko_v9.mp4",
+  "UJ8-17": "UJ8-17_biurko_v9.mp4"
+ }
+}

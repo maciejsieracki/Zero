@@ -1,0 +1,14 @@
+{
+ "id": "UJ8-09_zastepcze_v11b",
+ "poprawka": "S7-03",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "opis": "zastepcze UJ8-09: klatka 89 poprawionego UJ8-08, 28 klatek, wygaszanie do czerni, etykieta jak v1",
+ "zrodlo": "media/E01_sc7/wideo/UJ8-08_v11b.mp4",
+ "zrodlo_sha256": "28ca89cc03e1552ce9520210f96535a87261a960cc2ae42b97fcaa4596aca11e",
+ "wynik": "UJ8-09_zastepcze_v11b.mp4",
+ "wynik_sha256": "6ad1967cb1293e73d02ec59619ed666248212aa0012045ef0085c0ad9391295f",
+ "koszt_USD": 0,
+ "audio": false,
+ "skrypt": "media/E01_sc7/montaz/retusz_S7-03_UJ8-08_09_v11b.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "UJ8-08_v11b",
+ "poprawka": "S7-03",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "opis": "schemat z UJ8-07 (homografia) zamiast prostego szkicu na tablicy",
+ "zrodlo": "media/E01_sc7/wideo/UJ8-08_v11b_bez_biurka.mp4",
+ "zrodlo_sha256": "31b776a62c14b92d0a96ba351bd3a05392e25a202e5dc5bc0792713349f48964",
+ "wynik": "UJ8-08_v11b.mp4",
+ "wynik_sha256": "28ca89cc03e1552ce9520210f96535a87261a960cc2ae42b97fcaa4596aca11e",
+ "koszt_USD": 0,
+ "audio": false,
+ "skrypt": "media/E01_sc7/montaz/retusz_S7-03_UJ8-08_09_v11b.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}
