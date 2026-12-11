@@ -1,0 +1,35 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-27_START_5.5_r1.png",
+ "sha256_wejscia": "18f67d69b04142182a1fcc070087ea195ea6027d5dbaae9205e3bf853c50d069",
+ "wynik": "wyniki/przejecie/UJ8-27_START_5.5_r1_lokalny.png",
+ "sha256_wyniku": "a2903a63e45876eedd1b2628305578d8783f7fe5b4849ae1f701c2aeeb241456",
+ "maska": "wyniki/przejecie/UJ8-27_START_5.5_r1_lokalny_maska.png",
+ "metoda": "dolozona trzecia kartka: kopia czworokata istniejacej kartki (obrot -8 st., skala 0.75, przesuniecie -15,-40), krawedz rozmyta 0.7 px, cien 28% przesuniety 2,3 px",
+ "czworokat_zrodlowy": [
+  [
+   1860,
+   1002
+  ],
+  [
+   1994,
+   1029
+  ],
+  [
+   1930,
+   1054
+  ],
+  [
+   1786,
+   1021
+  ]
+ ],
+ "pikseli_zmienionych": 4354,
+ "pikseli_poza_maska_zmienionych": 0,
+ "bbox_zmian": [
+  1798,
+  964,
+  1958,
+  1018
+ ],
+ "koszt_usd": 0
+}

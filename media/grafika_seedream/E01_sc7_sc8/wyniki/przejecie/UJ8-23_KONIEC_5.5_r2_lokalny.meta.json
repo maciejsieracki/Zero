@@ -1,0 +1,35 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-23_KONIEC_5.5_r2.png",
+ "sha256_wejscia": "d0a9e2ecfc7f113b224b3b6cf4c7044686076ff681a34064f864e74037c55509",
+ "wynik": "wyniki/przejecie/UJ8-23_KONIEC_5.5_r2_lokalny.png",
+ "sha256_wyniku": "38085e5f6f04ba81359a3ba70bb2093ff1cc6147faed5389ccb2bdba7e37204d",
+ "maska": "wyniki/przejecie/UJ8-23_KONIEC_5.5_r2_lokalny_maska.png",
+ "metoda": "dolozona trzecia kartka: kopia czworokata istniejacej kartki (obrot 4 st., skala 0.75, przesuniecie -208,-6), krawedz rozmyta 0.7 px, cien 28% przesuniety 2,3 px",
+ "czworokat_zrodlowy": [
+  [
+   1840,
+   997
+  ],
+  [
+   1945,
+   985
+  ],
+  [
+   2057,
+   1007
+  ],
+  [
+   1972,
+   1029
+  ]
+ ],
+ "pikseli_zmienionych": 4239,
+ "pikseli_poza_maska_zmienionych": 0,
+ "bbox_zmian": [
+  1659,
+  983,
+  1828,
+  1023
+ ],
+ "koszt_usd": 0
+}
