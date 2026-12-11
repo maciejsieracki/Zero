@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M10_podloga_parkiet.png",
+ "pochodna": true,
+ "zrodlo": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png",
+ "sha256_zrodla": "dbab62bbb1a74b4ea44c40e3c1ae9a5dd1f17f019e59138e20dfa382800e0387",
+ "ramka_x0_y0_x1_y1": [
+  700,
+  540,
+  2300,
+  1440
+ ],
+ "rozmiar": [
+  1600,
+  900
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "kuchnia po odbiciu: podloga z drewnianego parkietu, dywanik, krzeselko, stol, dolna czesc przejscia i kredensu; bez osob, bez kartek (UJ8-28 r4, ECHO-285)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "247ae5d86034559e63584a72beaee84995c5cc4938ef78a5588fae8c9d0793b4"
+}

@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_M10_okno_zaslony.png",
+ "pochodna": true,
+ "zrodlo": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png",
+ "sha256_zrodla": "dbab62bbb1a74b4ea44c40e3c1ae9a5dd1f17f019e59138e20dfa382800e0387",
+ "ramka_x0_y0_x1_y1": [
+  960,
+  60,
+  2560,
+  960
+ ],
+ "rozmiar": [
+  1600,
+  900
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "kuchnia po odbiciu: cale okno z biala firanka i brazowa zaslona na karniszu, zlew, kredens, futryna przejscia; bez osob (UJ8-28 r4, ECHO-285)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "ac4b1ee238d10ac45caa695f00d1a9a82082e1d90ad146402f7f1538dabfb454"
+}

@@ -40,6 +40,8 @@ REF = {   # id -> (plik, rola EN)
     'M10_FULL': (RP + 'M10_mirrored.png', 'the kitchen, already mirrored: layout and look; stove at the left, round table at the right; it holds no people'),
     'M10_BL': (RP + 'WYC_M10_kuchnia_blizej.png', 'kitchen crop (stove, fridge, high chair, doorway, dresser, table): ' + LAYOUT),
     'M10_SP': (RP + 'WYC_M10_stol_przejscie.png', 'kitchen crop (table, doorway without a door, dresser, fridge): ' + LAYOUT),
+    'M10_OKNO': (RP + 'WYC_M10_okno_zaslony.png', 'window wall crop, the authority for curtains and wall colour: a white sheer curtain at the LEFT of the window AND a thick dark-brown drape at its RIGHT on one wooden rod; no people'),
+    'M10_PODLOGA': (RP + 'WYC_M10_podloga_parkiet.png', 'floor crop, the authority for the floor: honey-brown wooden parquet boards and a small woven rug; no people'),
     'UJ830_LOD': (RP + 'WYC_UJ8-30_lodowka.png', 'accepted kitchen frame, fridge side only: look of fridge, basket, rug and high chair'),
     'SALA_POP': (RP + 'WYC_SALA_popoludnie_v6.png', 'dispatch room crop (wall screen with green map, grey cabinet, rows of desks with seated operators): ' + LAYOUT.replace('holds no people', 'shows background operators only')),
     'SALA_POP_BD': (RP + 'WYC_SALA_popoludnie_v6_bez_drzwi.png', 'dispatch room crop without the glass door (wall screen with green map, grey cabinet, rows of desks with seated operators): ' + LAYOUT.replace('holds no people', 'shows background operators only')),
@@ -133,6 +135,10 @@ ROOM = {
     'kit': ('ROOM: a small old kitchen; electric stove with black spiral coil burners at the left, ONE pot WITH lid and ONE black enamel kettle; no range hood, no wall cabinets, no gas burners; a wooden counter, a cream fridge, a green child high chair '
             '(always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table '
             'with three chairs; the far hallway door stays closed.'),
+    'kit_28': ('ROOM (the same room as the attached kitchen images): a small old kitchen, mustard-yellow plaster walls; the WHOLE floor is honey-brown wooden parquet with a small woven rug; '
+               'the window at the right has a white sheer curtain at its left AND a thick dark-brown drape at its right on one wooden rod; electric stove, dark grey body, black spiral coil burners, ONE pot WITH lid and ONE black enamel kettle; '
+               'no range hood, no wall cabinets, no gas burners; the wall above the stove and fridge is bare plaster with one small open shelf of cutting boards; '
+               'a cream fridge, an EMPTY green child high chair, a doorway without a door, a wooden dresser, a white sink below the window, a round table.'),
     'sala': ('ROOM: a dispatch room; the front wall has ONE wall screen with a green map of Poland, at its left a grey two-door metal cabinet and a plant, and a black speaker panel on each side of the screen; '
              'rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated '
              'working operator, softly out of focus, nobody else stands; a central aisle with cable trays; large windows in the right-hand wall with afternoon sun; '
@@ -375,9 +381,12 @@ f('UJ8-27_KONIEC', 'C', 'kit', 'KA', ['MAREK', 'AGA_A'], 'MAV',
   'and a mug with cutlery; Vera in the background frame-LEFT at the stove, holding ONE wooden spoon in her RIGHT hand, looks at Aga and Marek; the pot on the stove WITH its lid; '
   'the black kettle stands in the foreground as in the start frame.', 'second printout, Marek smiling with open mouth, Vera looking into the camera, two spoons, pot without lid, printout in the middle of the table, only two loose sheets, small kettle behind the pot',
   zal=['UJ8-27_START'], sama=True)
-f('UJ8-28_START', 'C', 'kit', 'KB', ['M10_SP', 'MAREK', 'AGA_A'], 'MA',
-  'SHOT: ROOM: the left wall above the stove and fridge is bare yellow plaster with only one small open wooden shelf holding cutting boards; no upper cabinets, no closed cupboards on any wall except the dresser. Close two-shot from the window side: Marek bends toward Aga, who stands in front of him looking up at him; his hands are about to take her under the '
-  'arms; behind them the doorway without a door and the fridge; the electric stove with black spiral coil burners, the pot with its lid and the black enamel kettle stay as in image 1; fridge and left wall as in image 1. Warm faces, mouths closed. Vera is not in the frame.', 'Vera, Aga in the high chair, hanging cabinets, hood over the stove, steel kettle, gas burners, grates, upper cabinets, overhead cupboards, cabinet above fridge')
+f('UJ8-28_START', 'C', 'kit', 'KB', ['M10_SP', 'M10_OKNO', 'M10_PODLOGA', 'MAREK', 'AGA_A'], 'MA',
+  'SHOT: close two-shot in the same room as images 1, 2 and 3: same curtains, same parquet floor, same wall colour. Marek bends toward Aga, who stands in front of him looking up at him; '
+  'his hands are about to take her under the arms; behind them the doorway without a door and the cream fridge; the window with its white sheer curtain and dark-brown drape at the right frame edge; '
+  'parquet under their feet. Stove, lidded pot and black kettle as in image 1. Warm faces, mouths closed.',
+  'Vera, Aga in the high chair, tiled floor, beige floor tiles, tile backsplash, lace curtain, missing brown drape, different wall colour',
+  roomk='kit_28', uwaga='ECHO-285: runda 4 z referencjami pokoju (okno/zaslony, parkiet); r1-r3 mialy plytki zamiast parkietu i brak brazowej zaslony')
 f('UJ8-29_START', 'C', 'kit', 'KA', ['M10_FULL', 'MAREK', 'AGA_A', 'VERA'], 'MAV',
   'SHOT: wide shot of the kitchen. Vera stands frame-LEFT at the stove, standing still, NOT stirring: her RIGHT hand holds exactly ONE wooden spoon lowered '
   'along her hip, the spoon out of the pot; her left hand is empty; she looks at them with a calm half-smile. In the back, between the table and the EMPTY '
