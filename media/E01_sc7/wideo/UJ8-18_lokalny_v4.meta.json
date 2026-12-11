@@ -1,0 +1,21 @@
+{
+ "id": "UJ8-18",
+ "typ": "lokalny montaz v4 (0 USD, ECHO-343 + EVAL v7): Dabrowski stoi w calej sekwencji wyjscia Very",
+ "podzial": {
+  "A_UJ8-18_kl_0_30": "31 kl. (os 86,917-88,208 s) Vera chwyta klamke",
+  "B_UJ8-16_kl_140_165_crop": "26 kl. (os 88,208-89,292 s) Dabrowski stoi przy szarym biurku z lampka",
+  "C_UJ8-17_kl_0_25_crop": "26 kl. (os 89,292-90,375 s) Dabrowski stoi plecami przy tablicy",
+  "D_UJ8-18_kl_111_120": "37 kl. (os 90,375-91,917 s) plan ogolny, drzwi zamkniete"
+ },
+ "zrodla": {
+  "UJ8-18.mp4": "234bd56ab612cd280b102365b45594c816b7d23320de58e0ef25b9b725bc9aa3",
+  "UJ8-16.mp4": "e9487606253f541822f7dbb7e9f9ae8e93fd983022264adf273cace0bb7c2e67",
+  "UJ8-17.mp4": "92a7408eeea0451ec0d84cddec6f867a70ebe16dbad1465e91f668b86c9003ec"
+ },
+ "wynik": "UJ8-18_lokalny_v4.mp4",
+ "wynik_sha256": "e24cd7840b09d5d8da6eda1221c083f419c963f3e68dfeff8b142d4fcb7f096c",
+ "klatek_wyniku": 120,
+ "audio": false,
+ "koszt_USD": 0,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

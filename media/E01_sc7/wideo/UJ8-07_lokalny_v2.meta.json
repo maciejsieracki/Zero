@@ -1,0 +1,27 @@
+{
+ "id": "UJ8-07",
+ "typ": "retusz lokalny v2 (0 USD, bez generacji): biurko przy drzwiach stale przez cale ujecie (ECHO-349 P1=A)",
+ "zrodlo": "UJ8-07.mp4",
+ "zrodlo_sha256": "75f00791c0cb6acf8ea3902a63426460c9af45bd6fb4a78b347613a81c7beaf6",
+ "wynik": "UJ8-07_lokalny_v2.mp4",
+ "wynik_sha256": "148c36bbcd3df7c551a716f9919b7a0a01ed4043b69b00368cb46b17cd90c374",
+ "maska": {
+  "plik": "UJ8-07_lokalny_v2_maska.png",
+  "plik_sha256": "5e028fe017b1b774c2af97754586227a74e5b6f71cbe340844aa03d4e176a427",
+  "wsparcie": "x>=725, y>=150",
+  "liczba_pikseli_wsparcia": 42570,
+  "krawedz": "miekka 18 px, tylko wewnatrz wsparcia"
+ },
+ "metoda": {
+  "plyta": "mediana klatek 104-116 (biurko z szufladami i lampka, stan koncowy)",
+  "gain_per_klatka": "pierscien na drzwiach, 0,85-1,15",
+  "ziarno": "gaussowskie, sigma per klatka z drzwi",
+  "sigma_plate": 4.203
+ },
+ "klatek": 121,
+ "zmienione_piksele_poza_maska": 0,
+ "koszt_USD": 0,
+ "audio": false,
+ "skrypt": "media/E01_sc7/montaz/retusz_UJ8-07_v2.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

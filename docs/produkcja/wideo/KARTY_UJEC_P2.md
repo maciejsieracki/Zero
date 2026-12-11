@@ -174,6 +174,13 @@ klamka po PRAWEJ stronie skrzydła (patrząc od środka sali), zawiasy po lewej,
 inscenizacji — referencja nie pokazuje kierunku). **Wolna podłoga:** pas ok. 1,5 m między tablicą a krzesłami; od krzeseł do
 blatu zachodniego ok. 1,5 m; od krzesła Very do drzwi — prosto na południe, między krzesłami a stolikiem przy oknie.
 
+**Stały mebel przy drzwiach (dopisane, ECHO-349, P1 = A; nic powyżej nie zmieniono):** szare biurko z szufladami i włączoną lampką
+biurkową (blat szary, korpus z szufladami szary lub brązowy, metalowy klosz) stoi przy ścianie z drzwiami, tuż obok drzwi, w tym samym
+miejscu przez całą scenę 7. W kadrze od strony okien (UJ8-07) jest po PRAWEJ od drzwi, na prawym brzegu; w kadrach K1/K1b i UJ8-05/06,
+UJ8-12, UJ8-15 do UJ8-18 widać je jako blat z lampką pod ścianą obok drzwi (Dąbrowski przy nim pracuje, UJ8-15 do UJ8-18). Nie znika,
+nie zmienia koloru ani miejsca i nie „wsuwa się” w kadr; w ciepłym świetle lampki (UJ8-08, UJ8-11) blat może wyglądać cieplej, ale nie
+ma być w innym miejscu. Kontrola między ujęciami: tabela biurka w `media/E01_sc7/RAPORT_MONTAZ_SC7_V8.md`. Zastępuje „ma zniknąć” z ECHO-342.
+
 **Stanowiska kamery w laboratorium (stałe):**
 - **K1** — róg przy OKNACH, przy prawym końcu tablicy, patrzy na południowy zachód. Vera bliżej kamery i po LEWEJ, Marek
   dalej i po PRAWEJ, tablica przy prawej krawędzi kadru; postacie zwrócone do tablicy = twarzą w 3/4 do kamery. Tło: blat
