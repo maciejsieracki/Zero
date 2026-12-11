@@ -16,3 +16,4 @@ Fabula i dialogi bez zmian (ECHO-245). Kopie oryginalow: `_kopie_przed_SC7_WIDEO
 | Nowy rozdzial A0.5 i uwagi w sekcjach 5 i 6 | karta | wskazuja klatki obowiazujace i nowe pliki SC7 | ECHO-311 |
 
 Nie zmieniono: dialogow, fabuly, tabeli A0.4, naglowkow sekcji 4, bramki klatek, blokad A0.2 (zob. SC7_WIDEO_DO_DECYZJI.md). Macierz zaleznosci i skan zestawu: wyniki w raporcie koncowym.
+| UJ8-09: audio istnieje (P2-006_v2, Vera), usunieto bledne "brak audio / glos Tomka" z A0.2 i dokumentow SC7; zostaje decyzja Q25 | karta A0.2, SC7_DZWIEK_MONTAZ, DO_DECYZJI, PLAN, KOSZTORYS | EVAL r2 pkt 1; miks v6, OCENA_DOGRANIA | ECHO-213 |

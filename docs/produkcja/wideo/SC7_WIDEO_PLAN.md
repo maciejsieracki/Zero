@@ -40,4 +40,4 @@ Suma generowania: 172 s; na ekranie 147,792 s. Klipow: 29 (UJ8-05/06 w jednym).
 - UJ8-10 mozna na 8-9 s zamiast 11 s, UJ8-03 na 13 s (oszczednosc ok. 0,3 USD).
 - UJ8-05/06 nie da sie rozdzielic bez osobnych klatek.
 - Lancuch ostatnia-pierwsza klatka najwyzej 2-3 ogniwa (par. 17 instrukcji).
-- Bramka klatek zna 6 z 35 klatek; przed generowaniem trzeba ja rozszerzyc (osobny temat z niezalezna kontrola), a blokady A0.2 (UJ8-09, 25-27) zdjac po decyzji o jezyku kwestii.
+- Bramka klatek zna 6 z 35 klatek; przed generowaniem trzeba ja rozszerzyc (osobny temat z niezalezna kontrola), a blokady A0.2 zdjac po decyzjach: UJ8-25..27 po decyzji o jezyku kwestii, UJ8-09 po decyzji Q25 (audio v2 istnieje).

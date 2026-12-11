@@ -36,7 +36,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 - **Napis w UJ8-01** — zamiast „WARSZAWA. OK. 11 LAT PO PRZYJEŹDZIE.” (sek. 0) obowiązuje „WARSAW. 29 YEARS AGO”, 0,5–4,5 s sceny, montaż [ECHO-152]. Tytuł karty („ok. 11 lat po przyjeździe”) to tylko opis epoki — zgodny (Vera przyjechała 40 lat temu).
 - **Okna mowy poprawione wg pomiaru plików** (tabela A0.3) — start okna = otwarcie ust zostaje jak w karcie, koniec = start + zmierzona długość mowy; różnice do −0,58 s (UJ8-03) [ECHO-180; `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 7”]. Przy rozbieżności z sek. 4 obowiązuje tabela A0.3.
-- **UJ8-09 „Co?” (E01-P2-006) — BRAK AUDIO:** przypisany plik `031_…` to głos Tomka (Maciej), nie Very. Ponowne nagranie głosem Luizy czeka na odpowiedź na Q25 (ECHO-201, ECHO-202: kwestie złymi głosami tylko po Q25); nie generować UJ8-09 przed nim; okno 1,30–2,02 z karty jest liczone z cudzego pliku [`AUDYT_czasow_dialogow_E01.md` sek. 3; ECHO-201: Q25].
+- **UJ8-09 „Co?” (E01-P2-006) — audio JEST (sprostowanie r3):** stary plik `031_…` to był głos Tomka (Maciej), nie Very; zastąpiony nagraniem głosem Very `E01-P2-006_v2.mp3` (miks v6 go używa, ocena dograń: najbliższa Vera 5/5), okno 1,28–1,83 (tabela A0.4). Zostaje formalna decyzja właściciela Q25 (9 kwestii nagranych wcześniej złymi głosami; ECHO-201, ECHO-202, ECHO-204); do jej zamknięcia nie generować UJ8-09. Stare okno 1,30–2,02 było liczone z cudzego pliku [`AUDYT_czasow_dialogow_E01.md` sek. 3; ECHO-201: Q25].
 - **UJ8-23 „Pod czerwonym. … Już widzę.”** — zmierzona pauza między frazami w pliku 1,24–1,51 s (0,27 s) — za krótka na odłożenie kartek i wstanie. Do czasu decyzji właściciela obowiązuje wariant z karty „wstaje dopiero po kwestii” (Q-12 C, sek. 4 UJ8-23); okna fraz w klipie: 1,50–2,71 i 2,98–3,57 [ECHO-153, ECHO-176].
 - **Mała Aga — głos i język:** E01-P2-015 i -017 nagrano dorosłym głosem Kingi (głos dorosłej Agi); scenariusz: Aga i Vera mówią „po norwesku — napisy polskie” (P2-015, -016), nagrania są po polsku. Bez decyzji właściciela nie generować UJ8-25…27 z tym dźwiękiem [`AUDYT_czasow_dialogow_E01.md` sek. 3 „Inne uwagi”; karta sek. 5 pkt 6; `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2].
 - **Ucięte końcówki:** w plikach E01-P2-005, -008, -012, -013, -016 mowa trwa do samego końca pliku (po mowie 0,00–0,01 s) — odsłuch ostatniego słowa przed generowaniem [B-128].
@@ -58,7 +58,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 | UJ8-05/06 | E01-P2-003 (Vera) | 0,00–1,71 (1,71) | 1,50–3,21 | **1,50–3,21** | 1,50 |
 | UJ8-05/06 | E01-P2-004 (Marek) | 0,02–1,86 (1,84) | 3,30–5,49 | **3,30–5,14** | 3,28 |
 | UJ8-08 | E01-P2-005 | 0,12–1,92 (1,80) | 1,50–3,46 | **1,50–3,30** | 1,38 |
-| UJ8-09 | E01-P2-006 | **brak audio** (plik 031 = głos Tomka) | 1,30–2,02 | do przeliczenia po nagraniu | — |
+| UJ8-09 | E01-P2-006 | `E01-P2-006_v2.mp3` (Vera; stary plik 031 = głos Tomka, nieużywany) | 1,30–2,02 (stare) | 1,28–1,83 (A0.4) | — |
 | UJ8-10 | E01-P2-007 | 0,02–5,25 (5,23) | 1,50–6,76 | **1,50–6,73** | 1,48 |
 | UJ8-12 | E01-P2-008 | 0,09–2,08 (1,99) | 1,50–3,62 | **1,50–3,49** | 1,41 |
 | UJ8-13 | E01-P2-009 | 0,01–1,84 (1,83) | 1,50–3,35 | **1,50–3,33** | 1,49 |

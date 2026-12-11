@@ -1,6 +1,6 @@
 # SC7 kosztorys wideo
 
-Zrodlo cen: `narzedzia/zero_gen/budget_guard.py` (stan cen 2026-12-05); wzor: tokeny = czas x szer. x wys. x 24 / 1024; 1 mln tokenow: Flash 7,00 USD, pelna wersja 10,70 (480p, 720p), 11,70 (1080p). Potwierdzenie: sc. 6 zaplacona 0,0677 USD/s (96 s = 6,495 USD) przy cenniku 0,0675. Generowanie 172 s, na ekranie 147,8 s. Dzwiek: 0 USD (do nagrania zostaje 1 kwestia, P2-006, patrz SC7_DZWIEK_MONTAZ; koszt lektora wg pozycji nizej). Lektor (ewentualne nagrania): 0,08 USD za 1000 znakow (cena niepotwierdzona).
+Zrodlo cen: `narzedzia/zero_gen/budget_guard.py` (stan cen 2026-12-05); wzor: tokeny = czas x szer. x wys. x 24 / 1024; 1 mln tokenow: Flash 7,00 USD, pelna wersja 10,70 (480p, 720p), 11,70 (1080p). Potwierdzenie: sc. 6 zaplacona 0,0677 USD/s (96 s = 6,495 USD) przy cenniku 0,0675. Generowanie 172 s, na ekranie 147,8 s. Dzwiek: 0 USD (29 z 29 ujec ma audio, takze UJ8-09: P2-006_v2; nic do nagrania, patrz SC7_DZWIEK_MONTAZ; koszt lektora wg pozycji nizej, jesli Q25 zleci ponowne nagranie). Lektor (ewentualne nagrania): 0,08 USD za 1000 znakow (cena niepotwierdzona).
 
 | Wariant | Opis | 1 przebieg | z 2-3 probami na ujecie |
 |---|---|---|---|
