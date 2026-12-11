@@ -84,3 +84,4 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 - Nowy pokój: cztery zdjęcia referencyjne ścian z oddali, z skrajami sąsiednich ścian (ECHO-361).
 - Przed wideo sceny pokazuję właścicielowi wszystkie klatki po kolei, referencje pomieszczenia i wszystkie postacie (ECHO-362).
 - Każda ściana nowego pomieszczenia: osobna klatka referencyjna bez postaci, ściana główna na pierwszym planie, kadr zahacza o lewą i prawą ścianę sąsiednią (ECHO-366).
+- Prace AutoBot prowadzę jako workflow: Operator → Evaluator → Obrona → Evaluator → Final Control, automatycznie (ECHO-368); granice kosztów, blokad środowiska i bramki pokazania (ECHO-362) bez zmian.

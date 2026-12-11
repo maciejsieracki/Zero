@@ -36,6 +36,8 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 
 - **Pokoje (ECHO-360):** każdy pokój = rzut z góry + numerowane klatki ścian (W1…Wn); generator dostaje schemat i numer ściany, nie opis z pamięci.
 
+- **Workflow (ECHO-368):** wszystkie prace AutoBot idą jako workflow (Operator→Evaluator→Obrona→Evaluator→FC); wcześniej załadować skill workflow-authoring.
+
 ## Twardy bit
 
 - Co 30 min (minuty 13 i 43): git pull, szukanie nowych zdjęć, poprawek i raportów agentów; jeśli coś nowego — Evaluator → FC i krótki meldunek dla właściciela.
