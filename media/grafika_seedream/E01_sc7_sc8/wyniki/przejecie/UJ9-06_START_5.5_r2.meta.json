@@ -1,0 +1,18 @@
+{
+ "wynik": "wyniki/przejecie/UJ9-06_START_5.5_r2.png",
+ "sha256_wynik": "a0b7b9ceaca159ea3a00b31065bfefa9e655fea3df10f1f2e2eb235282cf8122",
+ "droga": "generacja 5.5 (przejecie), runda 2/3",
+ "model": "5.5",
+ "runda": 2,
+ "przyjete_wejscia": {
+  "UJ9-04_START": {
+   "plik": "wyniki/przejecie/UJ9-04_START_5.5_r1.png",
+   "sha256": "bfd6fad405af508753a557609973f069dec07b7e55b66837ac4a817a1ab26ae4"
+  },
+  "UJ9-05_START": {
+   "plik": "wyniki/przejecie/UJ9-05_START_5.5_r1.png",
+   "sha256": "3a86b0408b30807d4f5ec82a7b4c28692f3c43df3fd3a36362f2744af59e8bdf"
+  }
+ },
+ "koszt_usd": 0.067
+}
