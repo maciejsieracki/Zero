@@ -58,7 +58,8 @@ LICZNIK = TU + 'LICZNIK_RUND_P0.json'
 WYNIKI_P0 = TU + 'wyniki/przejecie'
 TEMAT_P0 = 'SEEDREAM-PRZEJECIE'
 MAX_RUND = 3   # ECHO-280: maks. 3 rundy na zdjecie, po przekroczeniu STOP tej klatki, bez zerowania licznika
-MAX_RUND_WYJATKI = {'UJ8-28_START': 6}   # ECHO-285 (decyzja wlasciciela 2026-12-11): +3 rundy tylko dla tej klatki
+MAX_RUND_WYJATKI = {'UJ8-28_START': 6,   # ECHO-285 (decyzja wlasciciela 2026-12-11): +3 rundy tylko dla tej klatki
+                      'UJ8-08_START': 6}   # ECHO-297 (polecenie wlasciciela 2026-12-11): jawne wznowienie, +3 rundy tylko dla tej klatki, licznik 3/3 bez resetu
 
 # ECHO-286 (decyzja wlasciciela 2026-12-11, odp. A na UJ8-09 START-Q1): wyjatek od ECHO-263 (4 frazy opisu slownego lab) WYLACZNIE dla UJ8-09_START:
 # kadr od piersi bez krzesel i mebli, wiec frazy o krzeslach i blacie z ECHO-263 przeczyly obrazowi. Kazda inna klatka paczki A/B nadal wymaga 4 fraz.

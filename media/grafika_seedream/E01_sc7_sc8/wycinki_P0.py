@@ -51,6 +51,8 @@ CROPS = {
     'WYC_SALA_popoludnie_v6_bez_drzwi': (SALA, (1331, 5737, 2387, 6331), 'plansza sali, widok PL_popoludnie_v6 bez szklanych drzwi (z prawej): telebim, szafa, rzedy biurek (UJ9-03 S, UJ9-16)'),
     'WYC_SALA_widok_S_v5_bez_drzwi': (SALA, (1763, 10662, 2307, 10968), 'plansza sali, widok PL_widok_S_v5: tylna sciana z oknem wewnetrznym, bez telebimu i bez szklanych drzwi (UJ9-02)'),
     'WYC_TABLICA_B_pole': (MI + 'M09_UW_LABORATORIUM_tablica_B_v3.jpg', (230, 0, 2354, 1195), 'tablica stan B: tylko pole z rysunkiem, przyciete nad polka, wiec bez kredy, drzwi i okien (UJ8-19 r2)'),
+    'WYC_UJ8-11_krzesla': ('media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-11_START_5.5_r2.png', (880, 960, 1700, 1421),
+                           'UJ8-11 START r2 (przyjety z zastrzezeniem): dolna czesc dwoch drewnianych krzesel (kwadratowe ciemne nogi, bez metalu); TYLKO wzor krzesla (UJ8-08 r4, ECHO-297)'),
     'WYC_UJ7-01_stanowisko': ('media/scena5/klatki/UJ7-01_start_v5.jpg', (330, 470, 1130, 920), 'przyjety UJ7-01 v5: biurka z monitorami i czarnym telefonem biurkowym'),
 }
 

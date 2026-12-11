@@ -3048,6 +3048,48 @@
    "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-23_START_flash_test.png",
    "wejscia": 4,
    "uwaga": "ECHO-299 test porownawczy Flash; nie runda; kwota wg cennika"
+  },
+  {
+   "id": "UJ8-08_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 4,
+   "paczka": "B",
+   "sha256": "263f42c29398bbd5027d300b12a392de8a9f50ce9b45047aec53cb622fbc1c08",
+   "czas": "2026-12-11 13:52:57",
+   "usd": 0.075,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-08_START_5.5_r4.png"
+  },
+  {
+   "id": "UJ8-24_KONIEC",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 2,
+   "paczka": "C",
+   "sha256": "b6f5e756822f695015d7b9f168e7b68031a1dd21635c5e4e1e292f6f50bce7f6",
+   "czas": "2026-12-11 13:53:33",
+   "usd": 0.059,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-24_KONIEC_5.5_r2.png"
+  },
+  {
+   "id": "UJ8-29_START",
+   "model": "dola-seedream-5-5-261028",
+   "pilot": false,
+   "temat": "SEEDREAM-PRZEJECIE",
+   "tryb": "przejecie",
+   "status": "ok",
+   "runda": 2,
+   "paczka": "C",
+   "sha256": "5e1db9e10ebdea784f6c1c15ef3b28ea0d1cab67c21e49ec10d719ece6339351",
+   "czas": "2026-12-11 13:54:12",
+   "usd": 0.075,
+   "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-29_START_5.5_r2.png"
   }
  ]
 }

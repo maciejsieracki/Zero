@@ -57,6 +57,7 @@ REF = {   # id -> (plik, rola EN)
     'UJ915': ('media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png', 'accepted frame of Marta: her face, hair and jacket only, not its camera'),
     'MARTA': ('media/scena5/klatki/UJ7-05_start_v4.jpg', 'accepted earlier frame of Marta in three-quarter view: face, hair, graphite jacket, black desk telephone; not its camera'),
     'TOMEK': (PO + 'TOMEK_35_sc2_B_12s.png', 'accepted earlier frame of Tomek: face, hair, light-blue shirt only'),
+    'KRZESLO_UJ811': (RP + 'WYC_UJ8-11_krzesla.png', 'chair crop: wooden chair design only'),
     'VERA': (PO + 'VERA_P2_35_glowny.jpg', 'Vera reference: face, hair and clothes only'),
     'MAREK': (PO + 'DABROWSKI_P2_41_glowny.jpg', 'Marek reference: face, hair and clothes only'),
     'AGA_A': (PO + 'AGA_P2_mala_glowny.png', 'Aga reference A: face, hair and clothes only'),
@@ -309,12 +310,12 @@ f('UJ8-07_KONIEC', 'B', 'lab', 'K2', ['VERA', 'MAREK'], 'VM',
   'SHOT (END FRAME): both now sit side by side on the two wooden chairs facing the blackboard, shoulders almost touching: Vera on the chair farther from the '
   'camera (frame-LEFT), Marek on the chair nearer the camera (frame-RIGHT). The chairs have NOT moved: exactly TWO chairs in the whole room, both occupied; the two chairs from the start frame are the ones they sit on, same positions; no empty chair anywhere, none in the foreground. Both pairs of shoes stay fully inside the frame, with a little more floor visible at the bottom edge, same camera position. Both chalk sticks (one white, one yellow) lie on the '
   'chalk ledge with one sponge and no other chalk. Neutral, relaxed faces, mouths closed, looking at the board.', 'chairs moved, person beside a chair, third chair, empty chair, chair in the foreground, cropped feet, extra chalk', zal=['UJ8-07_START'], sama=True)
-f('UJ8-08_START', 'B', 'lab', 'K2', ['K2_BK', 'UJ810_OKNA', 'VERA', 'MAREK'], 'VM',
+f('UJ8-08_START', 'B', 'lab', 'K2', ['K2_BK', 'UJ810_OKNA', 'VERA', 'MAREK', 'KRZESLO_UJ811'], 'VM',
   'SHOT: medium shot of Marek seated on his wooden chair in the foreground, three-quarter view, looking frame-LEFT and up at the schematic (NOT at Vera), '
   'both hands on his knees, mouth closed. Vera sits on the chair immediately frame-LEFT of his, farther from the camera, softly out of focus, her face turned toward Marek, her eyes on his face, '
-  'NOT at the camera; seats about half a metre apart. Exactly TWO chairs, side by side, both occupied. Board state B: short '
+  'NOT at the camera; seats about half a metre apart. Exactly TWO chairs, side by side, both occupied: wooden chairs, square dark-wood legs, no metal tube frame. Board state B: short '
   'white arrow and yellow check between the two central rectangles. The ledge holds only ONE white chalk, ONE yellow chalk and ONE sponge.',
-  'high heels, board in state A, chairs against the window wall, third chair, empty chair, chair in the foreground, Vera looking at the camera, extra chalk, white chalk pieces, second sponge',
+  'high heels, board in state A, chairs against the window wall, third chair, empty chair, chair in the foreground, Vera looking at the camera, extra chalk, second sponge',
   roomk='lab_K2_08', uwaga='r3 wg EVAL_UJ8-08_START_r2: nowy wycinek K2_BK (WYC_K2_bez_krzesel_bez_kredy: bez krzesel i bez kredy na polce), dwa krzesla obok siebie oba zajete, polka 1 biala + 1 zolta + 1 gabka, Vera patrzy na Marka')
 f('UJ8-11_START', 'B', 'lab', 'K4', ['K4_DRZWI_BK', 'VERA', 'MAREK'], 'VM',
   'SHOT: close two-shot, straight on, of the two seated on plain wooden chairs facing the camera. Vera frame-LEFT looks frame-RIGHT at Marek with soft eyes, '
@@ -395,7 +396,7 @@ f('UJ8-24_START', 'C', 'kit', 'KA', ['M10_FULL', 'VERA', 'UJ830_LOD'], 'V',
   uwaga='G: drobna/DU-3; plan: od nowa')
 f('UJ8-24_KONIEC', 'C', 'kit', 'KA', ['AGA_A', 'VERA'], 'AV',
   'SHOT (END FRAME): the small girl Aga now stands on Vera\'s frame-RIGHT side, half a step from the stove, looking up at her; Vera holds ONE wooden spoon in her '
-  'RIGHT hand above the pot and looks down at Aga with a gentle smile. Aga does not touch the stove or the pot. The high chair is still EMPTY; Marek\'s chair is '
+  'RIGHT hand above the pot; Vera turns her head and looks down at Aga with a gentle smile. Aga does not touch the stove or the pot. The high chair is still EMPTY; Marek\'s chair is '
   'pushed back and EMPTY; the three sheets lie on the table. Mouths closed.', 'Aga touching the stove, Marek', zal=['UJ8-24_START'], sama=True)
 f('UJ8-27_START', 'C', 'kit', 'KA', ['M10_FULL', 'AGA_A', 'AGA_B', 'VERA'], 'AV',
   'SHOT (START FRAME): medium-wide shot of the middle of the kitchen and the doorway. Vera stands frame-LEFT at the stove with the wooden spoon in her RIGHT hand. '
@@ -417,12 +418,13 @@ f('UJ8-28_START', 'C', 'kit', 'KB28', ['M10_SP2', 'M10_OKNO2', 'M10_KUCH', 'M10_
   'radiator, heater, tall tile panel, Vera, Aga in the high chair, tiled floor, tiles behind the stove, second picture, picture beside the window, stove touching the fridge, silver stove, empty table, full-length figures, tilted camera, wide shot',
   roomk='kit_28', uwaga='ECHO-285: runda 6; r5 PASS-WITH-NOTES: kaloryfer pod oknem, wysoki pas plytek, 4-5 kartek, kadr pelna postac, pochylona perspektywa; refy bez zmian (wycinek okna bez kaloryfera i bez szerokiego pasa plytek)')
 f('UJ8-29_START', 'C', 'kit', 'KA', ['M10_FULL', 'MAREK', 'AGA_A', 'VERA'], 'MAV',
-  'SHOT: wide shot of the kitchen. Vera stands frame-LEFT at the stove, standing still, NOT stirring: her RIGHT hand holds exactly ONE wooden spoon lowered '
-  'along her hip, the spoon out of the pot; her left hand is empty; she looks at them with a calm half-smile. In the back, between the table and the EMPTY '
+  'SHOT: wide shot of the kitchen. Vera stands frame-LEFT at the stove, standing still, NOT stirring: her RIGHT hand holds exactly ONE wooden spoon: it '
+  'hangs straight down at her side, tip pointing to the floor, forearm relaxed; her left hand is empty; she looks at them with a calm half-smile. In the back, between the table and the EMPTY '
   'high chair, in front of the doorway, Marek holds Aga in his arms: she sits on his LEFT forearm, his right hand on her back, her arms around his neck. '
   'Aga laughs happily with squinted eyes (her laughing mouth is the only open mouth allowed); Marek smiles with his mouth closed. On the table exactly THREE '
   'loose blank sheets, a plate on a placemat and a mug with cutlery, and exactly ONE thick printout on the edge of the table by the doorway. Marek\'s back chair '
-  'is pushed back and EMPTY. The pot lid lies on the counter next to the stove.', 'Vera stirring, Aga on the floor', zal=['UJ8-24_START'])
+  'is pushed back and EMPTY. The pot lid lies on the counter next to the stove.', 'Vera stirring, Aga on the floor', zal=['UJ8-24_START'],
+  zal_role={'UJ8-24_START': 'the accepted earlier frame of this scene: room, light and props only, not Vera\'s pose'})
 # ---------------- D: sala, Marta ----------------
 SC = ' Marta is the only person in the foreground group; every other person is a seated working operator, small and soft.'
 f('UJ9-03_START', 'D', 'sala', None, ['SALA_POP_BD', 'UJ701_ST', 'UJ915'], 'T',
