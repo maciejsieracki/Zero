@@ -1,0 +1,33 @@
+{
+ "klatka": "UJ13-06_START_v2",
+ "generacja": true,
+ "model": "dola-seedream-5-5-261028",
+ "runda": "SC9-P1",
+ "tryb": "poprawka_v1_wzrok_na_laptop_telefon_przy_prawej_dloni_r2",
+ "koszt_usd": 0.059,
+ "licznik": "proba 2/3 tego zdjecia; kwota wg cennika (obraz + wejscia)",
+ "skrypt": "media/grafika_seedream/E01_sc9_sc10/zlecenia_sc9_runda_p1.py",
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-06_start_v2.png",
+ "sha256": "a050297dfc39f12f54a3e8a2e89089f3c41fe67f6e433bb9cf8044e16d0052e6",
+ "rozmiar": [
+  2560,
+  1440
+ ],
+ "slowa_promptu": 389,
+ "prompt_sha256": "ac2595c393e4b34eca0ac733776611014297afc2df6a113340a343ad73353cfd",
+ "wejscia": [
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-06_start_v1.png",
+   "sha256": "1f7763354ce81c9386e6eaffe50e6d1bc5ca6c10f295cf8fd54b45304c55ac96"
+  },
+  {
+   "plik": "media/referencje/postacie/VERA_dzis64_3_4_lewo.jpg",
+   "sha256": "2a83aa90abd8005c15905cf1d714cb98a94a2b28430f7a3ac564e3e130262fce"
+  },
+  {
+   "plik": "media/referencje/postacie/VERA_dzis64_glowny.jpg",
+   "sha256": "2125b15b637e35a79b0371f4731f788ec6e644e500d9fc0e440411d3193d2fe3"
+  }
+ ],
+ "zakres_poprawki": "tylko wada z FC_SC9_r1.md; obowiazujaca wersja jako pierwsze wejscie"
+}

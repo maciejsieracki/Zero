@@ -1,0 +1,29 @@
+{
+ "klatka": "B2_v3_poprawka_stos_biurko",
+ "generacja": true,
+ "model": "dola-seedream-5-5-261028",
+ "runda": "SC9-P1",
+ "tryb": "poprawka_B2v2_stos_ksiazek_krotsze_biurko_r3",
+ "koszt_usd": 0.051,
+ "licznik": "proba 3/3 tego zdjecia; kwota wg cennika (obraz + wejscia)",
+ "skrypt": "media/grafika_seedream/E01_sc9_sc10/zlecenia_sc9_runda_p1.py",
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_z_naroznika_v3.png",
+ "sha256": "724f4581da913a96b2c22d6ff3c09ec5bfc4ad433c8abe904247d9368df91594",
+ "rozmiar": [
+  2560,
+  1440
+ ],
+ "slowa_promptu": 435,
+ "prompt_sha256": "985c85054f073811e774211ce02ced9e5e06f18b5742a15de4a75ccd28dc8e40",
+ "wejscia": [
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_z_naroznika_v2.png",
+   "sha256": "3cf4b3591d62b5292d9ba0a03f426364ce5f94fd148a619f9eca10f43634f027"
+  },
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_od_drzwi_v5_pas.png",
+   "sha256": "556dd7d9ec340bc730b173a412e3b5a2071f8fe027db8fa0ed21cbbad19f6c1d"
+  }
+ ],
+ "zakres_poprawki": "tylko wada z FC_SC9_r1.md; obowiazujaca wersja jako pierwsze wejscie"
+}

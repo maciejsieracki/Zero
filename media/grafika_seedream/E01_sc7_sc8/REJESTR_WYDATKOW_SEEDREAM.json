@@ -3160,6 +3160,62 @@
    "czas": "2026-12-11 14:17:23",
    "usd": 0.067,
    "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-04_START_5.5_r2.png"
+  },
+  {
+   "id": "B2_v3_poprawka_stos_biurko",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "runda": "SC9-P1",
+   "tryb": "poprawka_B2v2_stos_ksiazek_krotsze_biurko_r3",
+   "status": "ok",
+   "sha256": "724f4581da913a96b2c22d6ff3c09ec5bfc4ad433c8abe904247d9368df91594",
+   "czas": "2026-12-11 14:26:49",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_z_naroznika_v3.png",
+   "wejscia": 2,
+   "uwaga": "proba 3/3 tego zdjecia; kwota wg cennika (obraz + wejscia)"
+  },
+  {
+   "id": "UJ13-01_START_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA2-KLATKI-Q106",
+   "runda": "SC9-P1",
+   "tryb": "poprawka_v1_plan_sredni_dlonie_r2",
+   "status": "ok",
+   "sha256": "ca853c89b2738e75e78f8d942cde350449d5958695937885d0a414a3893d77c8",
+   "czas": "2026-12-11 14:27:20",
+   "usd": 0.059,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-01_start_v2.png",
+   "wejscia": 3,
+   "uwaga": "proba 2/3 tego zdjecia; kwota wg cennika (obraz + wejscia)"
+  },
+  {
+   "id": "UJ13-06_START_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA2-KLATKI-Q106",
+   "runda": "SC9-P1",
+   "tryb": "poprawka_v1_wzrok_na_laptop_telefon_przy_prawej_dloni_r2",
+   "status": "ok",
+   "sha256": "a050297dfc39f12f54a3e8a2e89089f3c41fe67f6e433bb9cf8044e16d0052e6",
+   "czas": "2026-12-11 14:27:49",
+   "usd": 0.059,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-06_start_v2.png",
+   "wejscia": 3,
+   "uwaga": "proba 2/3 tego zdjecia; kwota wg cennika (obraz + wejscia)"
+  },
+  {
+   "id": "UJ13-10_START_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA2-KLATKI-Q106",
+   "runda": "SC9-P1",
+   "tryb": "poprawka_v1_skala_Very_1_3_kadru_r2",
+   "status": "ok",
+   "sha256": "16954cd39c3692b371756fd085eb882463f73d732dcba17c59e3d3a626217390",
+   "czas": "2026-12-11 14:28:17",
+   "usd": 0.059,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-10_start_v2.png",
+   "wejscia": 3,
+   "uwaga": "proba 2/3 tego zdjecia; kwota wg cennika (obraz + wejscia)"
   }
  ]
 }

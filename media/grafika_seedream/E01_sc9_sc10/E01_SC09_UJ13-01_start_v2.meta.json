@@ -1,0 +1,33 @@
+{
+ "klatka": "UJ13-01_START_v2",
+ "generacja": true,
+ "model": "dola-seedream-5-5-261028",
+ "runda": "SC9-P1",
+ "tryb": "poprawka_v1_plan_sredni_dlonie_r2",
+ "koszt_usd": 0.059,
+ "licznik": "proba 2/3 tego zdjecia; kwota wg cennika (obraz + wejscia)",
+ "skrypt": "media/grafika_seedream/E01_sc9_sc10/zlecenia_sc9_runda_p1.py",
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-01_start_v2.png",
+ "sha256": "ca853c89b2738e75e78f8d942cde350449d5958695937885d0a414a3893d77c8",
+ "rozmiar": [
+  2560,
+  1440
+ ],
+ "slowa_promptu": 523,
+ "prompt_sha256": "b71ebde8e4c19fccd375c6aa7b97f1b05220dd6d78979619162ed091d5aee6a6",
+ "wejscia": [
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-01_start_v1.png",
+   "sha256": "841565b12ffc465fd54eca3babc8aabee2d5811d6bf21032e7e5d7ec33988e59"
+  },
+  {
+   "plik": "media/referencje/postacie/VERA_dzis64_3_4_lewo.jpg",
+   "sha256": "2a83aa90abd8005c15905cf1d714cb98a94a2b28430f7a3ac564e3e130262fce"
+  },
+  {
+   "plik": "media/referencje/postacie/VERA_dzis64_glowny.jpg",
+   "sha256": "2125b15b637e35a79b0371f4731f788ec6e644e500d9fc0e440411d3193d2fe3"
+  }
+ ],
+ "zakres_poprawki": "tylko wada z FC_SC9_r1.md; obowiazujaca wersja jako pierwsze wejscie"
+}
