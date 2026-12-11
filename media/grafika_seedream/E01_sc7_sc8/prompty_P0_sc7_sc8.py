@@ -159,6 +159,9 @@ ROOM = {
     'sala_bd': ('ROOM: a dispatch room; the front wall has ONE wall screen with a green map of Poland, at its left a grey two-door metal cabinet and a plant, and a black speaker panel on each side of the screen; '
                 'rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated '
                 'working operator, softly out of focus; a central aisle with cable trays; large windows in the right-hand wall with afternoon sun; no door in view.'),
+    'sala_ng': ('ROOM (the attached image wins over words): a dispatch room; the front wall has ONE wall screen with a green map of Poland, at its left a grey two-door metal cabinet and a plant, and a black speaker panel on each side of the screen; '
+                'rows of desks facing the screen, each with two monitors, a keyboard and a black desk telephone; every desk in view has a seated '
+                'working operator, softly out of focus; a central aisle with cable trays; large windows in the right-hand wall with warm afternoon light and plain sky, no recognizable building.'),
     'sala_blur': 'ROOM: a dispatch room, seen only as soft blurred wall and window light behind her: no screen, no map, no other desk in view.',
     'sala_back': ('ROOM: a dispatch room seen toward its plain back wall with ONE long interior window; rows of desks, each with two monitors, a keyboard and a black desk telephone; '
                   'the wall screen, the large exterior windows and the glass doors are outside the frame.'),
@@ -472,12 +475,12 @@ f('UJ9-07_START', 'D', 'sala', None, ['MARTA', 'UJ915', 'UJ701_ST'], 'T',
 f('UJ9-10_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'SHOT: close-up from the shoulders up of Marta alone, three-quarter view turned frame-LEFT toward Tomek, who stands outside the frame on the left; level camera from the '
   'central aisle; behind her the console, the working operators and the windows with warm afternoon light, an anonymous city, all out of focus. Her arms hang at her '
-  'sides, below the frame. Very calm face, dry eyes, mouth closed, both hands away from the face.', 'landmark tower, hands at the face, Tomek',
-  zal=['UJ9-04_START'], warunek='DU2', uwaga='DU-2 domyslnie nie: kod wymaga --potwierdz-du2 UJ9-10_START; nowa klatka vs eksport 1920x1080 do potwierdzenia')
+  'sides, below the frame. Very calm face, dry eyes, mouth closed, both hands away from the face.', 'landmark tower, recognizable building, skyscraper, hands at the face, Tomek, glass door, door frame, glass panel, glass partition',
+  zal=['UJ9-04_START'], roomk='sala_ng', warunek='DU2', uwaga='DU-2 domyslnie nie: kod wymaga --potwierdz-du2 UJ9-10_START; nowa klatka vs eksport 1920x1080 do potwierdzenia')
 f('UJ9-13_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'SHOT: chest-up shot of Marta alone from a slightly higher camera, on the same side as the last attached image, in the RIGHT half of the frame, three-quarter view turned '
   'frame-LEFT toward Tomek, who is outside the frame; her shoulders slightly raised and tense, her hands visible with the fingers clenched; behind her the console and the '
-  'windows, out of focus. Too-calm, colourless face, dry eyes, mouth closed.', 'tears, smile', zal=['UJ9-10_START'])
+  'windows, out of focus. Too-calm, colourless face, dry eyes, mouth closed.', 'tears, smile, glass door, door frame, glass panel, glass partition', zal=['UJ9-10_START'], roomk='sala_ng')
 f('UJ9-14_START', 'D', 'sala', None, ['UJ915', 'UJ701_ST'], 'T',
   'SHOT (START FRAME): the same camera, framing and light as the last two attached images (medium-wide shot from behind and slightly to the right of Marta\'s desk). Marta\'s swivel '
   'chair is pushed back about half a metre and EMPTY; the black pen lies on her desk to the right of the keyboard; Marta stands in front of the empty neighbouring desk near the '
