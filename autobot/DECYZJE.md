@@ -2063,3 +2063,8 @@ Decyzje techniczne (ECHO-245):
 - **ECHO-306 (cytat):** „W ogóle do każdych zdjęć powinieneś mi kontekst pokazywać. Jak mam ocenić zdjęcie i co tam jest dobrze, a co źle, jak nie znam kontekstu?” → do każdego zdjęcia pokazywanego właścicielowi dołączam kontekst scenariusza (kto, co, jak).
 - **ECHO-307 (cytat):** „Proszę o podanie zawsze opisu tego, co podajecie do generatora zdjęć, żebym wiedział, jakie było oczekiwanie” → zawsze polskie streszczenie zlecenia dla generatora (referencje, model, runda).
 - Pełne zasady: `autobot/WYBORY_TRWALE.md`. Wpis dodany po uwadze Evaluatorów skilli (brak własnych wpisów w tym dzienniku).
+
+## ECHO-317 — Zamknięcie ECHO-313 i trzech skilli (ECHO-314), 2026-12-11
+- **Zatwierdzone przez pełną ścieżkę Operator → Evaluator → FC:** skill `zero-weryfikacja-zdjec` (FC ZAAKCEPTOWANA, r2), `zero-budowanie-scenariuszy` (FC ZAAKCEPTOWANA, r2), `zero-budowanie-filmow` (FC ZAAKCEPTOWANA, r3; r2 z zastrzeżeniem o domyślnym `generate_audio`), `LISTA_KONTROLNA_KARTY_UJECIA.md` + `WYTYCZNE_AGENTOW_GRAFIKA.md` + oba rejestry błędów BG (FC ZAAKCEPTOWANA, r2).
+- **Do dopisania przy następnej edycji (niekrytyczne):** w wytycznych pierwszeństwo ECHO-290 nad BG-525.
+- **Zasada na przyszłość:** każdy nowy agent dostaje w prompcie odsyłacz do tych skilli i wytycznych.
