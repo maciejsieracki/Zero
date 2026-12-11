@@ -46,6 +46,12 @@ Wzór: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (UJ16-02) oraz `KARTY_UJEC_P2
 - Kontynuacja od klatki dziedziczy jej błąd.
 - Dzieci: „małe, głowa wyraźnie mniejsza”. Wieku dziecka NIE podajemy liczbą (ECHO-223).
 
+### 4a. Schemat pokoju i numerowane ściany (ECHO-360)
+- Każdy pokój ma plik schematu `media/<scena>/pokoje/POKOJ_<nazwa>.md` (+ `.svg` obok): rzut z góry (ściany W1…Wn, drzwi, okna, meble, wyposażenie, wymiary względne, stanowiska kamer) i tabela ścian: numer, co stoi/wisi (JEST), czego NIE MA, które ujęcia na nią patrzą, źródło każdego ustalenia (karta lub ujęcie z numerem klatki). Sprzeczności źródeł wypisz i oznacz „DO DECYZJI”; nie zgaduj.
+- Każda ściana ma własną klatkę referencyjną (istniejąca przyjęta klatka lub wycinek ma pierwszeństwo, ECHO-260; nowa tylko dla ściany bez obrazu).
+- Karta ujęcia pisze „kamera patrzy na ścianę Wn” (przy narożniku: „Wn i Wm”) i podaje numer ściany; prompt dostaje schemat i klatkę tej ściany, nie opis z pamięci. To, czego ściany NIE MA, trafia do NIGDY w prompcie.
+- Evaluator sprawdza zgodność ujęcia z rzutem i ścianą (patrz `zero-weryfikacja-zdjec`, p. 7).
+
 ## 5. Kamera i gra aktorska
 - Gra: sekunda i ręka („5,6–8,0 kciuk raz przesuwa po ekranie”), niechciane gesty zakaż wprost („does not point”).
 - Ruch kamery nazwij jednym słowem i kierunkiem (statyczna, najazd, jazda boczna); zmiana kąta = inna referencja miejsca.
