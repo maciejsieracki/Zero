@@ -1,0 +1,327 @@
+{
+ "opis": "mapa zrodel klatek filmu v4 (24 kl./s)",
+ "kawalki": [
+  {
+   "od_kl": 0,
+   "do_kl": 89,
+   "od_s": 0.0,
+   "do_s": 3.7083,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-01",
+   "plik": "UJ9-01.mp4",
+   "klatki_zrodla": [
+    7,
+    96
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 89,
+   "do_kl": 184,
+   "od_s": 3.7083,
+   "do_s": 7.6667,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-02",
+   "plik": "UJ9-02.mp4",
+   "klatki_zrodla": [
+    0,
+    95
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 184,
+   "do_kl": 352,
+   "od_s": 7.6667,
+   "do_s": 14.6667,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-03",
+   "plik": "UJ9-03.mp4",
+   "klatki_zrodla": [
+    0,
+    168
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 352,
+   "do_kl": 472,
+   "od_s": 14.6667,
+   "do_s": 19.6667,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-04",
+   "plik": "UJ9-04.mp4",
+   "klatki_zrodla": [
+    0,
+    120
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 472,
+   "do_kl": 606,
+   "od_s": 19.6667,
+   "do_s": 25.25,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-05",
+   "plik": "UJ9-05_lokalny_v2.mp4",
+   "klatki_zrodla": [
+    8,
+    142
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 606,
+   "do_kl": 782,
+   "od_s": 25.25,
+   "do_s": 32.5833,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-06",
+   "plik": "UJ9-06.mp4",
+   "klatki_zrodla": [
+    42,
+    218
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 782,
+   "do_kl": 926,
+   "od_s": 32.5833,
+   "do_s": 38.5833,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-07",
+   "plik": "UJ9-07_r2.mp4",
+   "klatki_zrodla": [
+    0,
+    144
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 926,
+   "do_kl": 1046,
+   "od_s": 38.5833,
+   "do_s": 43.5833,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-08",
+   "plik": "UJ9-08.mp4",
+   "klatki_zrodla": [
+    0,
+    120
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1046,
+   "do_kl": 1116,
+   "od_s": 43.5833,
+   "do_s": 46.5,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-09",
+   "plik": "UJ9-09.mp4",
+   "klatki_zrodla": [
+    0,
+    70
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1116,
+   "do_kl": 1132,
+   "od_s": 46.5,
+   "do_s": 47.1667,
+   "rodzaj": "Marta",
+   "opis": "UJ9-10",
+   "plik": "UJ9-10_r3.mp4",
+   "klatki_zrodla": [
+    17,
+    33
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1132,
+   "do_kl": 1154,
+   "od_s": 47.1667,
+   "do_s": 48.0833,
+   "rodzaj": "wstawka",
+   "opis": "Tomek UJ9-11-12 126-148",
+   "plik": "UJ9-11-12.mp4",
+   "klatki_zrodla": [
+    126,
+    148
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1154,
+   "do_kl": 1192,
+   "od_s": 48.0833,
+   "do_s": 49.6667,
+   "rodzaj": "Marta",
+   "opis": "UJ9-10",
+   "plik": "UJ9-10_r3.mp4",
+   "klatki_zrodla": [
+    55,
+    93
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1192,
+   "do_kl": 1212,
+   "od_s": 49.6667,
+   "do_s": 50.5,
+   "rodzaj": "wstawka",
+   "opis": "Tomek UJ9-11-12 148-168",
+   "plik": "UJ9-11-12.mp4",
+   "klatki_zrodla": [
+    148,
+    168
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1212,
+   "do_kl": 1218,
+   "od_s": 50.5,
+   "do_s": 50.75,
+   "rodzaj": "wstawka",
+   "opis": "Tomek UJ9-11-12 161-167 od tylu",
+   "plik": "UJ9-11-12.mp4",
+   "klatki_zrodla": [
+    161,
+    167
+   ],
+   "odwrotnie": true
+  },
+  {
+   "od_kl": 1218,
+   "do_kl": 1235,
+   "od_s": 50.75,
+   "do_s": 51.4583,
+   "rodzaj": "Marta",
+   "opis": "UJ9-10",
+   "plik": "UJ9-10_r3.mp4",
+   "klatki_zrodla": [
+    119,
+    136
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1235,
+   "do_kl": 1246,
+   "od_s": 51.4583,
+   "do_s": 51.9167,
+   "rodzaj": "wstawka",
+   "opis": "Tomek UJ9-11-12 128-139 od tylu",
+   "plik": "UJ9-11-12.mp4",
+   "klatki_zrodla": [
+    128,
+    139
+   ],
+   "odwrotnie": true
+  },
+  {
+   "od_kl": 1246,
+   "do_kl": 1289,
+   "od_s": 51.9167,
+   "do_s": 53.7083,
+   "rodzaj": "Marta",
+   "opis": "UJ9-10",
+   "plik": "UJ9-10_r3.mp4",
+   "klatki_zrodla": [
+    147,
+    190
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1289,
+   "do_kl": 1414,
+   "od_s": 53.7083,
+   "do_s": 58.9167,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-11/12",
+   "plik": "UJ9-11-12.mp4",
+   "klatki_zrodla": [
+    0,
+    125
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1414,
+   "do_kl": 1505,
+   "od_s": 58.9167,
+   "do_s": 62.7083,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-13",
+   "plik": "UJ9-13.mp4",
+   "klatki_zrodla": [
+    53,
+    144
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1505,
+   "do_kl": 1649,
+   "od_s": 62.7083,
+   "do_s": 68.7083,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-14",
+   "plik": "UJ9-14.mp4",
+   "klatki_zrodla": [
+    0,
+    144
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1649,
+   "do_kl": 1745,
+   "od_s": 68.7083,
+   "do_s": 72.7083,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-15",
+   "plik": "UJ9-15.mp4",
+   "klatki_zrodla": [
+    0,
+    96
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1745,
+   "do_kl": 1769,
+   "od_s": 72.7083,
+   "do_s": 73.7083,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-16",
+   "plik": "UJ9-16.mp4",
+   "klatki_zrodla": [
+    36,
+    60
+   ],
+   "odwrotnie": false
+  },
+  {
+   "od_kl": 1769,
+   "do_kl": 1849,
+   "od_s": 73.7083,
+   "do_s": 77.0417,
+   "rodzaj": "ujecie",
+   "opis": "UJ9-17",
+   "plik": "UJ9-17.mp4",
+   "klatki_zrodla": [
+    0,
+    80
+   ],
+   "odwrotnie": false
+  }
+ ]
+}

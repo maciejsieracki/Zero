@@ -1,0 +1,622 @@
+{
+ "opis": "Scena 8: audio v7 (pod klipy z lokalnymi poprawkami i pomiarem ust; v1-v3 bez zmian); os montazu wideo",
+ "skrypt": "media/E01_sc8/montaz/zloz_dzwiek_sc8_v7.py",
+ "fps": 24,
+ "dlugosc_s": 77.0417,
+ "sr": 48000,
+ "klipy_lokalne": {
+  "UJ9-05": "UJ9-05_lokalny_v2.mp4",
+  "UJ9-07": "UJ9-07_r2.mp4",
+  "UJ9-10": "UJ9-10_r3.mp4"
+ },
+ "pliki": {
+  "mix": "media/audio_scen/E01/E01_SCENA08_audio_v7.flac",
+  "odsluch": "media/audio_scen/E01/E01_SCENA08_audio_v7.mp3",
+  "stemy": {
+   "mowa": "media/audio_scen/E01/E01_SCENA08_stem_mowa_v7.flac",
+   "tlo": "media/audio_scen/E01/E01_SCENA08_stem_tlo_v7.flac",
+   "efekty": "media/audio_scen/E01/E01_SCENA08_stem_efekty_v7.flac",
+   "muzyka": "media/audio_scen/E01/E01_SCENA08_stem_muzyka_v7.flac"
+  }
+ },
+ "zasady": {
+  "mowa_lufs_stereo": -20.5,
+  "mowa_lufs_kwestii_mono": -23.51,
+  "pomiar_kwestii": "odcinek mowy (bez ciszy)",
+  "tp_kwestii_max_dBTP": -1.2,
+  "efekty_dB": -3.01,
+  "tlo_mediana_M_stereo": -61.8,
+  "muzyka_dB_wzgl_pliku": {
+   "przed_po": -18.8,
+   "pod_dialogiem": -23.3,
+   "rampa_s": 0.5
+  },
+  "limiter": false,
+  "normalizacja_miksu": false
+ },
+ "dialog_od_s": 5.378,
+ "dialog_do_s": 60.238,
+ "pary_max_1s": [
+  [
+   "E01-S06-005",
+   "E01-S06-006"
+  ],
+  [
+   "E01-S06-007",
+   "E01-S06-008"
+  ]
+ ],
+ "ujecia": [
+  {
+   "ujecie": "UJ9-01",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.2917,
+   "out_s": 4.0,
+   "in_klatka": 7,
+   "out_klatka": 96,
+   "start_s": 0.0,
+   "koniec_s": 3.7083,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ9-02",
+   "dlugosc_klipu_karta_s": 8,
+   "in_s": 0.0,
+   "out_s": 3.9583,
+   "in_klatka": 0,
+   "out_klatka": 95,
+   "start_s": 3.7083,
+   "koniec_s": 7.6667,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ9-03",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.0,
+   "out_s": 7.0,
+   "in_klatka": 0,
+   "out_klatka": 168,
+   "start_s": 7.6667,
+   "koniec_s": 14.6667,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ9-04",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "in_klatka": 0,
+   "out_klatka": 120,
+   "start_s": 14.6667,
+   "koniec_s": 19.6667,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ9-05",
+   "dlugosc_klipu_karta_s": 9,
+   "in_s": 0.3333,
+   "out_s": 5.9167,
+   "in_klatka": 8,
+   "out_klatka": 142,
+   "start_s": 19.6667,
+   "koniec_s": 25.25,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ9-06",
+   "dlugosc_klipu_karta_s": 11,
+   "in_s": 1.75,
+   "out_s": 9.0833,
+   "in_klatka": 42,
+   "out_klatka": 218,
+   "start_s": 25.25,
+   "koniec_s": 32.5833,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ9-07",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 6.0,
+   "in_klatka": 0,
+   "out_klatka": 144,
+   "start_s": 32.5833,
+   "koniec_s": 38.5833,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ9-08",
+   "dlugosc_klipu_karta_s": 5,
+   "in_s": 0.0,
+   "out_s": 5.0,
+   "in_klatka": 0,
+   "out_klatka": 120,
+   "start_s": 38.5833,
+   "koniec_s": 43.5833,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ9-09",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 2.9167,
+   "in_klatka": 0,
+   "out_klatka": 70,
+   "start_s": 43.5833,
+   "koniec_s": 46.5,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ9-10",
+   "dlugosc_klipu_karta_s": 8,
+   "in_s": 0.7083,
+   "out_s": 7.9167,
+   "in_klatka": 17,
+   "out_klatka": 190,
+   "start_s": 46.5,
+   "koniec_s": 53.7083,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ9-11/12",
+   "dlugosc_klipu_karta_s": 7,
+   "in_s": 0.0,
+   "out_s": 5.2083,
+   "in_klatka": 0,
+   "out_klatka": 125,
+   "start_s": 53.7083,
+   "koniec_s": 58.9167,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ9-13",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 2.2083,
+   "out_s": 6.0,
+   "in_klatka": 53,
+   "out_klatka": 144,
+   "start_s": 58.9167,
+   "koniec_s": 62.7083,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ9-14",
+   "dlugosc_klipu_karta_s": 6,
+   "in_s": 0.0,
+   "out_s": 6.0,
+   "in_klatka": 0,
+   "out_klatka": 144,
+   "start_s": 62.7083,
+   "koniec_s": 68.7083,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ9-15",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 4.0,
+   "in_klatka": 0,
+   "out_klatka": 96,
+   "start_s": 68.7083,
+   "koniec_s": 72.7083,
+   "przyciete": false
+  },
+  {
+   "ujecie": "UJ9-16",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 1.5,
+   "out_s": 2.5,
+   "in_klatka": 36,
+   "out_klatka": 60,
+   "start_s": 72.7083,
+   "koniec_s": 73.7083,
+   "przyciete": true
+  },
+  {
+   "ujecie": "UJ9-17",
+   "dlugosc_klipu_karta_s": 4,
+   "in_s": 0.0,
+   "out_s": 3.3333,
+   "in_klatka": 0,
+   "out_klatka": 80,
+   "start_s": 73.7083,
+   "koniec_s": 77.0417,
+   "przyciete": true
+  }
+ ],
+ "kwestie": [
+  {
+   "id": "E01-S06-001",
+   "postac": "DYZURNA",
+   "tekst_scenariusza": "Marta -- masz pilny na wewnętrznym. Numer trzy.",
+   "plik": "media/audio_scen/E01/nagrania/E01-S06-001_v3.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ9-02",
+   "start_pliku_s": 5.348,
+   "koniec_pliku_s": 9.188,
+   "mowa_od_s": 5.378,
+   "mowa_do_s": 8.878,
+   "okno_ust_w_klipie_s": [
+    1.67,
+    5.17
+   ],
+   "otwarcie_ust_pomiar_s": 1.67,
+   "zakotwiczenie_s": 5.378,
+   "frazy_s": [
+    [
+     5.378,
+     7.798
+    ],
+    [
+     8.258,
+     8.878
+    ]
+   ],
+   "miesci_sie_w_klipie": false,
+   "lufs_mowy_pliku_mono": -20.0,
+   "wzmocnienie_dB": -3.51,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -7.6,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa",
+   "podbicie_drugiej_frazy_dB": null
+  },
+  {
+   "id": "E01-S06-002",
+   "postac": "MARTA",
+   "tekst_scenariusza": "Kowalska, słucham.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-002_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ9-04",
+   "start_pliku_s": 17.517,
+   "koniec_pliku_s": 18.957,
+   "mowa_od_s": 17.627,
+   "mowa_do_s": 18.837,
+   "okno_ust_w_klipie_s": [
+    2.96,
+    4.17
+   ],
+   "otwarcie_ust_pomiar_s": 2.96,
+   "zakotwiczenie_s": 17.627,
+   "frazy_s": [
+    [
+     17.627,
+     18.837
+    ]
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -25.2,
+   "wzmocnienie_dB": 1.69,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -3.6,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa",
+   "podbicie_drugiej_frazy_dB": null
+  },
+  {
+   "id": "E01-S06-003",
+   "postac": "MARTA",
+   "tekst_scenariusza": "Kiedy?",
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-003_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ9-06",
+   "start_pliku_s": 27.66,
+   "koniec_pliku_s": 28.3,
+   "mowa_od_s": 27.75,
+   "mowa_do_s": 28.16,
+   "okno_ust_w_klipie_s": [
+    4.25,
+    4.66
+   ],
+   "otwarcie_ust_pomiar_s": 4.25,
+   "zakotwiczenie_s": 27.75,
+   "frazy_s": [
+    [
+     27.75,
+     28.16
+    ]
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -26.3,
+   "wzmocnienie_dB": 1.29,
+   "korekta_zamierzona_dB": -1.5,
+   "cel_stereo_LUFS": -22.0,
+   "tp_kwestii_dBTP": -7.3,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa",
+   "podbicie_drugiej_frazy_dB": null
+  },
+  {
+   "id": "E01-S06-004",
+   "postac": "MARTA",
+   "tekst_scenariusza": "Rozumiem. Przekażę dalej.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-004.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ9-07",
+   "start_pliku_s": 33.893,
+   "koniec_pliku_s": 36.213,
+   "mowa_od_s": 34.033,
+   "mowa_do_s": 35.943,
+   "okno_ust_w_klipie_s": [
+    1.45,
+    3.36
+   ],
+   "otwarcie_ust_pomiar_s": 1.45,
+   "zakotwiczenie_s": 34.033,
+   "frazy_s": [
+    [
+     34.033,
+     34.653
+    ],
+    [
+     35.133,
+     35.943
+    ]
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -27.8,
+   "wzmocnienie_dB": 4.29,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -6.3,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa",
+   "podbicie_drugiej_frazy_dB": null
+  },
+  {
+   "id": "E01-S06-005",
+   "postac": "TOMEK",
+   "tekst_scenariusza": "Co?",
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-005_v2.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ9-09",
+   "start_pliku_s": 45.793,
+   "koniec_pliku_s": 46.673,
+   "mowa_od_s": 45.833,
+   "mowa_do_s": 46.223,
+   "okno_ust_w_klipie_s": [
+    2.25,
+    2.64
+   ],
+   "otwarcie_ust_pomiar_s": 2.25,
+   "zakotwiczenie_s": 45.833,
+   "frazy_s": [
+    [
+     45.833,
+     46.223
+    ]
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -33.4,
+   "wzmocnienie_dB": 9.89,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -6.0,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa",
+   "podbicie_drugiej_frazy_dB": null
+  },
+  {
+   "id": "E01-S06-006",
+   "postac": "MARTA",
+   "tekst_scenariusza": "Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-006_v4.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ9-10",
+   "start_pliku_s": 47.162,
+   "koniec_pliku_s": 53.482,
+   "mowa_od_s": 47.192,
+   "mowa_do_s": 53.312,
+   "okno_ust_w_klipie_s": [
+    1.4,
+    7.52
+   ],
+   "otwarcie_ust_pomiar_s": 1.4,
+   "zakotwiczenie_s": 47.192,
+   "frazy_s": [
+    [
+     47.192,
+     50.302
+    ],
+    [
+     50.792,
+     51.812
+    ],
+    [
+     52.502,
+     53.312
+    ]
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -27.6,
+   "wzmocnienie_dB": 4.09,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -4.5,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa",
+   "podbicie_drugiej_frazy_dB": null
+  },
+  {
+   "id": "E01-S06-007",
+   "postac": "TOMEK",
+   "tekst_scenariusza": "Pewnie zakłócenia. Zdarzało się.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-007.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ9-11/12",
+   "start_pliku_s": 55.548,
+   "koniec_pliku_s": 58.348,
+   "mowa_od_s": 55.748,
+   "mowa_do_s": 57.948,
+   "okno_ust_w_klipie_s": [
+    2.04,
+    4.24
+   ],
+   "otwarcie_ust_pomiar_s": 2.04,
+   "zakotwiczenie_s": 55.748,
+   "frazy_s": [
+    [
+     55.748,
+     56.798
+    ],
+    [
+     57.178,
+     57.948
+    ]
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -28.4,
+   "wzmocnienie_dB": 4.89,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -3.5,
+   "obnizenie_przez_szczyt_dB": 0.0,
+   "status": "gotowa",
+   "podbicie_drugiej_frazy_dB": null
+  },
+  {
+   "id": "E01-S06-008",
+   "postac": "MARTA",
+   "tekst_scenariusza": "Tak. Pewnie zakłócenia.",
+   "plik": "media/elevenlabs_nowe/E01/E01-S06-008.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ9-13",
+   "start_pliku_s": 58.258,
+   "koniec_pliku_s": 60.338,
+   "mowa_od_s": 58.328,
+   "mowa_do_s": 60.238,
+   "okno_ust_w_klipie_s": [
+    2.55,
+    3.53
+   ],
+   "otwarcie_ust_pomiar_s": 2.55,
+   "zakotwiczenie_s": 59.258,
+   "frazy_s": [
+    [
+     58.328,
+     58.778
+    ],
+    [
+     59.258,
+     60.238
+    ]
+   ],
+   "miesci_sie_w_klipie": true,
+   "lufs_mowy_pliku_mono": -35.2,
+   "wzmocnienie_dB": 11.39,
+   "korekta_zamierzona_dB": 0,
+   "cel_stereo_LUFS": -20.5,
+   "tp_kwestii_dBTP": -1.2,
+   "obnizenie_przez_szczyt_dB": 0.3,
+   "status": "gotowa",
+   "podbicie_drugiej_frazy_dB": 2.4
+  }
+ ],
+ "efekty": [
+  {
+   "opis": "dlugopis odlozony na blat",
+   "plik": "media/audio_scen/E01/sfx/S8_dlugopis_na_blat_v1.mp3",
+   "wyciecie_pliku_s": [
+    0.3,
+    0.75
+   ],
+   "ujecie": "UJ9-03",
+   "moment_w_klipie_s": 3.0,
+   "start_s": 10.557,
+   "koniec_s": 11.007,
+   "szczyt_dBFS": -37.0,
+   "filtr": null,
+   "status": "gotowy"
+  },
+  {
+   "opis": "krzeslo obrotowe: Marta wstaje",
+   "plik": "media/scena5/montaz/sfx/S6_krzeslo_obrotowe_skrzyp_v1.mp3",
+   "wyciecie_pliku_s": [
+    0.0,
+    1.2
+   ],
+   "ujecie": "UJ9-03",
+   "moment_w_klipie_s": 3.8,
+   "start_s": 11.457,
+   "koniec_s": 12.657,
+   "szczyt_dBFS": -33.0,
+   "filtr": "lp6k",
+   "status": "gotowy"
+  },
+  {
+   "opis": "sluchawka zdjeta z widelek (obraz: unosi sie ok. 1,3 s)",
+   "plik": "media/audio_scen/E01/sfx/S8_sluchawka_podniesienie_v1.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ9-04",
+   "moment_w_klipie_s": 1.3,
+   "start_s": 15.557,
+   "koniec_s": 16.557,
+   "szczyt_dBFS": -33.0,
+   "filtr": null,
+   "status": "gotowy"
+  },
+  {
+   "opis": "sluchawka odlozona na widelki (obraz: ladowanie ok. 4,95 s)",
+   "plik": "media/audio_scen/E01/sfx/S8_sluchawka_odlozenie_v1.mp3",
+   "wyciecie_pliku_s": null,
+   "ujecie": "UJ9-07",
+   "moment_w_klipie_s": 5.1,
+   "start_s": 37.083,
+   "koniec_s": 38.083,
+   "szczyt_dBFS": -31.0,
+   "filtr": null,
+   "status": "gotowy"
+  },
+  {
+   "opis": "krzeslo obrotowe: Marta siada (obraz: siada ok. 3,6 s)",
+   "plik": "media/scena5/montaz/sfx/S6_krzeslo_obrotowe_skrzyp_v1.mp3",
+   "wyciecie_pliku_s": [
+    0.0,
+    1.2
+   ],
+   "ujecie": "UJ9-14",
+   "moment_w_klipie_s": 3.6,
+   "start_s": 66.298,
+   "koniec_s": 67.498,
+   "szczyt_dBFS": -33.0,
+   "filtr": "lp6k",
+   "status": "gotowy"
+  },
+  {
+   "opis": "klawisze - powrot do pracy (jak sc. 6)",
+   "plik": "media/elevenlabs_nowe/efekty/S2_tlo_biuro_bez_buczenia.mp3",
+   "wyciecie_pliku_s": [
+    9.0,
+    10.5
+   ],
+   "ujecie": "UJ9-17",
+   "moment_w_klipie_s": 1.0,
+   "start_s": 74.378,
+   "koniec_s": 75.878,
+   "szczyt_dBFS": -24.5,
+   "filtr": "hp120",
+   "status": "gotowy"
+  }
+ ],
+ "tla": [
+  {
+   "opis": "sala PSE (jak sc. 6 v4/v5: plik S2_tlo_biuro_bez_buczenia, 0-21 s, petla)",
+   "plik": "media/elevenlabs_nowe/efekty/S2_tlo_biuro_bez_buczenia.mp3",
+   "odcinek_petli_s": [
+    0.0,
+    21.0
+   ],
+   "od_s": 0.0,
+   "do_s": 77.042,
+   "filtr": "hp120",
+   "poziom": "mediana M -61.8 LUFS stereo (jak v3)"
+  }
+ ],
+ "muzyka": {
+  "plik": "media/muzyka/E01/E01_M_scena06_TM01_popoludnie_telefon_v1_CS05.mp3",
+  "metoda": "1:1 (scena ~ dlugosc pliku), narastanie w dB 4 s",
+  "powtorzenie": null
+ }
+}
