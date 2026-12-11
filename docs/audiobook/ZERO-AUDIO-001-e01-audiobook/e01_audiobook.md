@@ -292,11 +292,11 @@ Marek wstaje i idzie do biurka.
 
 — Pod czerwonym. Już widzę.
 
-Z pokoju wybiega do kuchni mała Aga, może cztero-, pięcioletnia. Mówi po norwesku.
+Z pokoju wybiega do kuchni mała Aga, może cztero-, pięcioletnia. Mówi po polsku.
 
 — Mamma! Pappa powiedział, że możemy jutro do parku!
 
-Vera odpowiada po norwesku, automatycznie, bez zastanowienia.
+Vera odpowiada po polsku, automatycznie, bez zastanowienia.
 
 — Powiedział? To znaczy, że idziemy.
 

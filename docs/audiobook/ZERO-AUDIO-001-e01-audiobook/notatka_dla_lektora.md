@@ -20,7 +20,7 @@ Material: `e01_audiobook.md` (i identyczny `e01_audiobook.pdf`). Jeden lektor cz
 | Vera Strand | Wera Strand |
 | Marek Dabrowski | Marek Dąbrowski (normalnie) |
 | Aga Bryk, Pawel Bryk | Aga Bryk, Paweł Bryk (normalnie) |
-| Mamma, Pappa (norweskie, scena pe dwa) | mamma, pappa — krotkie, podwojone "m" i "p", akcent na pierwszej zglosce |
+| Mamma, Pappa (zapis kanoniczny, po polsku, scena pe dwa) | mamma, pappa — krotkie, podwojone "m" i "p", akcent na pierwszej zglosce |
 | Pappaaaaa | przedluzone "a", wolanie dziecka |
 | Oslo | Oslo (polskie "o") |
 | Swinoujscie (nazwa portu, scena pietnasta) | Świnoujście |

@@ -1,0 +1,9 @@
+# Protokół ECHO-318: domknięcie śladów NO w scenie 7 (blok P2)
+
+Zastrzeżenie FC ECHO-319 zamknięte. Vera i Aga w kuchni (sc. 7) mówią po polsku, bez napisów. Zmieniono tylko aktualne instrukcje i opisy:
+
+- E01_elevenlabs_kwestie.txt: bloki E01-P2-015..017 (usunięty wariant NO, język, akcent, relacja), symbole G-VERA-P2 i G-AGA-MALA (prompty Voice Design: Native Polish), pola Akcent w blokach Very P2;
+- audiobook (l. 295, 299), ślad dodatków, notatka dla lektora;
+- A03 (ZR-13, KBP-36), A04 (arkusz Agi).
+
+Kopie oryginałów: _kopie_przed_ECHO319/*_jezyk6. Pominięto generator wideo sc. 7 i wpisy historyczne. Pliku PDF audiobooka nie odtworzono. Nic nie wygenerowano.

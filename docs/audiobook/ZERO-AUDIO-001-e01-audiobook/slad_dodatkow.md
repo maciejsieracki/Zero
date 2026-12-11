@@ -47,7 +47,7 @@ Numeracja linii zrodlowych: plik scenariusza, wersja z MANIFEST.sha256.
 | 39 | P2 | "zapach gotowania, para na szybie" | L497 `Vera przy kuchence` + L505 `miesza coś na kuchence` — **szczegol zmyslowy bez faktu** |
 | 40 | P2 | "Pod sciana dzieciece krzeselko, puste; dziecko jest gdzies w pokoju, slychac zabawe" | L498-L499 `Przy ścianie -- krzesełko dziecięce. Puste -- dziecko gdzieś w pokoju, słychać zabawę.` |
 | 41 | P2 | "Marek wstaje i idzie do biurka" | L509 `(wstaje, idzie)` + L506 `Na twoim biurku` |
-| 42 | P2 | "mala Aga, moze cztero-, pieciolatka. Mowi po norwesku." | L511 `AGA (mała, może 4-5 lat)` + L513 `(po norwesku -- napisy polskie)` |
+| 42 | P2 | "mala Aga, moze cztero-, pieciolatka. Mowi po polsku." (ECHO-318: bez "po norwesku") | L511 `AGA (mała, może 4-5 lat)` + L513 `(po polsku)` |
 | 43 | Scena 6 | "Normalna popoludniowa zmiana" | L535 `Normalna popołudniowa zmiana.` |
 | 44 | Scena 6 | "Nagle z drugiego konca sali wola dyzurna" | L540 `Nagle: zadzwoniła dyżurna z drugiego końca sali.` |
 | 45 | Scena 6 | "Stoi przez chwile bez ruchu" | L561 `Odkłada słuchawkę. Stoi przez chwilę.` |

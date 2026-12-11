@@ -158,10 +158,10 @@ SYMBOL G-VERA-P1 — Vera, 24 lata (blok P1)
 
 SYMBOL G-VERA-P2 — Vera, ok. 35 lat (blok P2)
   Tembr (A04, PROPOZYCJA REZYSERSKA): niższy, rozluźniony, pewny.
-  Język i akcent: polski „prawie bez akcentu” (SC L432); do córki norweski (SC L513-L517).
-  Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Norwegian, speaking Polish. Woman, about 35. Good quality. Settled, lower, relaxed voice; fluent Polish with almost no accent; quick overlapping exchanges with a colleague; quiet certainty.
+  Język i akcent: polski „prawie bez akcentu” (SC L432); do córki także po polsku, bez napisów (ECHO-318; było: norweski, SC L513-L517).
+  Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Polish. Woman, about 35. Good quality. Settled, lower, relaxed voice; fluent Polish with almost no accent; quick overlapping exchanges with a colleague; quiet certainty.
   Kwestie próbne (różny rejestr i długość; kryterium: próbka na trzech kwestiach): E01-P2-001 (8800 ms); E01-P2-016 (1700 ms).
-  Uwaga: Do córki mówi po norwesku (SC L516, RG-02); kwestie norweskie generuj z tekstem NO (drugi plik, sekcja 3.7).
+  Uwaga: Do córki mówi po polsku, bez napisów (ECHO-318; było: po norwesku, SC L516, RG-02); wariant NO nieaktualny.
 
 SYMBOL G-VERA-P3 — Vera, ok. 49 lat (blok P3)
   Tembr (A04, PROPOZYCJA REZYSERSKA): równy, głęboki, kontrolowany.
@@ -206,8 +206,8 @@ SYMBOL G-DABROWSKI-P3 — Marek Dąbrowski, ok. 55 lat (blok P3)
 
 SYMBOL G-AGA-MALA — Aga, 4-5 lat (blok P2)
   Tembr (A04, PROPOZYCJA REZYSERSKA): jasny, wysoki, dziecięcy; piskliwy z radości.
-  Język i akcent: norweski do mamy (SC L513); do taty: język w SC BRAK DANYCH (A04 RG-05).
-  Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Norwegian. Girl, 4-5. Good quality. Bright, high, clear child's voice, bursting with excitement; short breathless phrases.
+  Język i akcent: polski, także do mamy, bez napisów (ECHO-318; było: norweski do mamy, SC L513); do taty po polsku (SC L522).
+  Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Polish. Girl, 4-5. Good quality. Bright, high, clear child's voice, bursting with excitement; short breathless phrases.
   Kwestie próbne (różny rejestr i długość; kryterium: próbka na trzech kwestiach): E01-P2-015 (2700 ms); E01-P2-017 (2000 ms).
   Uwaga: GŁOS DZIECKA: polityka ElevenLabs wobec generowania głosu dziecka NIEPOTWIERDZONA (drugi plik, sekcja 3.10); nie generuj przed odpowiedzią na Q4.
 
@@ -2793,7 +2793,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: „XY” = „iks-igrek”, „XX” = „iks-iks” (paste: litery rozdzielone); „anomalią chromosomową” wyraźnie
   Tempo i pauzy: 2,5-3,2 sł/s (A04 4.5 P2: 2,8-3,2; UJ08 K01: 2,5); pauza po „problem.” i po „selektywny --”
-  Akcent: polski „prawie bez akcentu” (SC L432); do córki norweski (SC L513-L517)
+  Akcent: polski „prawie bez akcentu” (SC L432); do córki także po polsku (ECHO-318; było: norweski, SC L513-L517)
   Tembr: niższy, rozluźniony, pewny (A04 4.5, kolumna P2)
   Emocja i podtekst: skupiona pewność; podtekst: „to jest sedno”
   Sytuacja: późny wieczór; potem wieczór w mieszkaniu
@@ -2882,7 +2882,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 3,0-3,2 sł/s; urwanie na „musimy --” (Dąbrowski kończy; 0 ms przerwy)
-  Akcent: polski „prawie bez akcentu” (SC L432); do córki norweski (SC L513-L517)
+  Akcent: polski „prawie bez akcentu” (SC L432); do córki także po polsku (ECHO-318; było: norweski, SC L513-L517)
   Tembr: niższy, rozluźniony, pewny (A04 4.5, kolumna P2)
   Emocja i podtekst: ekscytacja pracą; podtekst: „znów myślimy tak samo”
   Sytuacja: późny wieczór; potem wieczór w mieszkaniu
@@ -3015,7 +3015,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 1 słowo, 0,3-0,5 s; wznoszenie
-  Akcent: polski „prawie bez akcentu” (SC L432); do córki norweski (SC L513-L517)
+  Akcent: polski „prawie bez akcentu” (SC L432); do córki także po polsku (ECHO-318; było: norweski, SC L513-L517)
   Tembr: niższy, rozluźniony, pewny (A04 4.5, kolumna P2)
   Emocja i podtekst: zaciekawienie
   Sytuacja: późny wieczór; potem wieczór w mieszkaniu
@@ -3104,7 +3104,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 2,2-2,6 sł/s; cicho; kropka opadająca
-  Akcent: polski „prawie bez akcentu” (SC L432); do córki norweski (SC L513-L517)
+  Akcent: polski „prawie bez akcentu” (SC L432); do córki także po polsku (ECHO-318; było: norweski, SC L513-L517)
   Tembr: niższy, rozluźniony, pewny (A04 4.5, kolumna P2)
   Emocja i podtekst: cicha duma i zmęczenie; podtekst: „wiesz, ile to kosztowało”
   Sytuacja: późny wieczór; potem wieczór w mieszkaniu
@@ -3236,7 +3236,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: krótko, 5 słów (ECHO-209: nowy tekst)
-  Akcent: polski „prawie bez akcentu” (SC L432); do córki norweski (SC L513-L517)
+  Akcent: polski „prawie bez akcentu” (SC L432); do córki także po polsku (ECHO-318; było: norweski, SC L513-L517)
   Tembr: niższy, rozluźniony, pewny (A04 4.5, kolumna P2)
   Emocja i podtekst: zmęczenie i ciepło; podtekst: „zaraz wracam do ciebie”
   Sytuacja: późny wieczór; potem wieczór w mieszkaniu
@@ -3326,7 +3326,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 2,8-3,2 sł/s; kropka domykająca
-  Akcent: polski „prawie bez akcentu” (SC L432); do córki norweski (SC L513-L517)
+  Akcent: polski „prawie bez akcentu” (SC L432); do córki także po polsku (ECHO-318; było: norweski, SC L513-L517)
   Tembr: niższy, rozluźniony, pewny (A04 4.5, kolumna P2)
   Emocja i podtekst: spokojna cierpliwość; podtekst: „zawsze to ja wiem”
   Sytuacja: późny wieczór; potem wieczór w mieszkaniu
@@ -3390,15 +3390,13 @@ POSTAĆ: AGA
 GŁOS (symbol z instrukcji .md): G-AGA-MALA (arkusz GL-07 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Mamma! Pappa powiedział, że możemy jutro do parku!
-DYDASKALIA SC (nie czytać): po norwesku -- napisy polskie
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+DYDASKALIA SC (nie czytać): po polsku (ECHO-318: adnotacja o norweskim i napisach usunięta ze scenariusza)
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-318):
 [child, excited, breathless] Mamma! Pappa powiedział, że możemy jutro do parku!
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[child, excited, breathless] Mamma! Pappa sa at vi kan gå i parken i morgen!
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-318), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
   UWAGA USTAWIEŃ: nie generuj tej wypowiedzi przed odpowiedzią na Q4 (polityka ElevenLabs wobec głosu dziecka NIEPOTWIERDZONA).
@@ -3416,9 +3414,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: współpracownicy blisko po latach: skrótowy, kończą sobie zdania (SC L455); dom: rodzinny, ciepły
   Środowisko akustyczne i kanał: laboratorium w późny wieczór: cisza, szum aparatury, kreda/marker (PROPOZYCJA REZYSERSKA); mieszkanie: kuchnia, ciepła lampa, gotowanie, w tle zabawa dziecka z innego pokoju (SC L498-L499)
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, do weryfikacji): „Mamma! Pappa sa at vi kan gå i parken i morgen!”; wariant PL: tekst kanoniczny; ElevenLabs a głos dziecka: polityka NIEPOTWIERDZONA (zob. instrukcja, luki)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-318); ElevenLabs a głos dziecka: polityka NIEPOTWIERDZONA (zob. instrukcja, luki)
   Tempo i pauzy: szybko, wybuchowo; „Mamma!” głośno; wykrzyknik na końcu
-  Akcent: norweski do mamy (SC L513); do taty: język w SC BRAK DANYCH (A04 RG-05)
+  Akcent: polski, także do mamy i do taty (ECHO-318; było: norweski do mamy, SC L513; A04 RG-05 zamknięte)
   Tembr: jasny, wysoki, dziecięcy; piskliwy z radości (A04 4.7, P2)
   Emocja i podtekst: dziecięca radość; podtekst: „obiecał!”
   Sytuacja: późny wieczór; potem wieczór w mieszkaniu
@@ -3427,7 +3425,7 @@ CZAS DOCELOWY (ms): 2700
   okno w sekwencji (ms): 103500-106800 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 103,5-106,8)
   okno w sekwencji (klatki 24 fps): 2484-2563 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L513 „po norwesku -- napisy polskie” a SC L56 „W E01 nie ma ich wspólnej sceny” (RG-02): rozbieżność w rzędzie 1; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-318: SC L513 zmieniony na polski, bez napisów; A04 RG-02 i RG-05 zamknięte)
 PLIK WYJŚCIOWY: E01-P2-015_AGA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -3438,15 +3436,13 @@ POSTAĆ: VERA
 GŁOS (symbol z instrukcji .md): G-VERA-P2 (arkusz GL-05 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Powiedział? To znaczy, że idziemy.
-DYDASKALIA SC (nie czytać): po norwesku, automatycznie, bez zastanowienia
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+DYDASKALIA SC (nie czytać): po polsku, automatycznie, bez zastanowienia
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-318):
 [warm, automatic, amused] Powiedział? To znaczy, że idziemy.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[warm, automatic, amused] Sa han det? Da går vi.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-318), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -3454,18 +3450,18 @@ KONTEKST (ECHO-068):
   Kto słyszy i z jakiej odległości: laboratorium: Vera i Marek przy tej samej tablicy, ok. 1 m (SC L434-L436); mieszkanie: Vera przy kuchence, Marek z papierami, mała Aga wbiega z pokoju (SC L511-L523)
   Kwestia poprzednia: E01-P2-015 (AGA): „Mamma! Pappa powiedział, że możemy jutro do parku!”
   Kwestia następna: E01-P2-017 (AGA): „Pappaaaaa. Jutro park?”
-  Relacja rozmówców: matka i córka 4-5 lat (SC L511); mała Aga mówi po norwesku (SC L513)
+  Relacja rozmówców: matka i córka 4-5 lat (SC L511); mała Aga mówi po polsku (ECHO-318; było: po norwesku, SC L513)
   Rola i funkcja postaci: ok. 35 lat, współpracowniczka Dąbrowskiego przy jednej tablicy, matka małej Agi (SC L429, L511-L517)
   Co postać wie i czego nie wie: zna projekt i wariant; w SC nic nie wskazuje, że w P2 wie o niewierności Dąbrowskiego (to dopiero P3, SC L676); kontekst sceny: Vera i Marek są zgrani w pracy i w domu; nie wiedzą, co będzie dalej (blok jest przeszłością widza, nie ich)
-  Intencja i stawka: odpowiada automatycznie po norwesku; stawka: zwykła wymiana matka-córka w domu
+  Intencja i stawka: odpowiada automatycznie po polsku (ECHO-318); stawka: zwykła wymiana matka-córka w domu
   Stan fizyczny i emocjonalny: miesza coś na kuchence, odruch (SC L516 „automatycznie, bez zastanowienia”)
   Czy ukrywa uczucia: nie ukrywa; odruch
   Rejestr i formalność: współpracownicy blisko po latach: skrótowy, kończą sobie zdania (SC L455); dom: rodzinny, ciepły
   Środowisko akustyczne i kanał: laboratorium w późny wieczór: cisza, szum aparatury, kreda/marker (PROPOZYCJA REZYSERSKA); mieszkanie: kuchnia, ciepła lampa, gotowanie, w tle zabawa dziecka z innego pokoju (SC L498-L499)
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, do weryfikacji): „Sa han det? Da går vi.”; wariant PL: tekst kanoniczny
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-318)
   Tempo i pauzy: 2,8-3,2 sł/s; pauza po „Powiedział?”; dwa zdania
-  Akcent: polski „prawie bez akcentu” (SC L432); do córki norweski (SC L513-L517)
+  Akcent: polski „prawie bez akcentu” (SC L432); do córki także po polsku (ECHO-318; było: norweski, SC L513-L517)
   Tembr: niższy, rozluźniony, pewny (A04 4.5, kolumna P2)
   Emocja i podtekst: ciepła rutyna; podtekst: „oczywiście”
   Sytuacja: późny wieczór; potem wieczór w mieszkaniu
@@ -3486,14 +3482,12 @@ GŁOS (symbol z instrukcji .md): G-AGA-MALA (arkusz GL-07 w A04_arkusze_glosow.m
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Pappaaaaa. Jutro park?
 DYDASKALIA SC (nie czytać): do Marka, który wraca z wydrukiem
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-318):
 [child, excited, drawn-out “Pappaaaa”] Pappaaaaa. Jutro park?
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[child, excited, drawn-out] Pappaaaaa. Park i morgen?
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-318), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
   UWAGA USTAWIEŃ: nie generuj tej wypowiedzi przed odpowiedzią na Q4 (polityka ElevenLabs wobec głosu dziecka NIEPOTWIERDZONA).
@@ -3502,7 +3496,7 @@ KONTEKST (ECHO-068):
   Kto słyszy i z jakiej odległości: laboratorium: Vera i Marek przy tej samej tablicy, ok. 1 m (SC L434-L436); mieszkanie: Vera przy kuchence, Marek z papierami, mała Aga wbiega z pokoju (SC L511-L523)
   Kwestia poprzednia: E01-P2-016 (VERA): „Powiedział? To znaczy, że idziemy.”
   Kwestia następna: E01-P2-018 (DĄBROWSKI): „Jutro park. Obiecuję.”
-  Relacja rozmówców: matka i córka 4-5 lat (SC L511); mała Aga mówi po norwesku (SC L513)
+  Relacja rozmówców: matka i córka 4-5 lat (SC L511); mała Aga mówi po polsku (ECHO-318; było: po norwesku, SC L513)
   Rola i funkcja postaci: mała dziewczynka, ok. 4-5 lat (SC L511 „mała, może 4-5 lat”); córka Very i Dąbrowskiego („Mamma”, „Pappa”, „Pappaaaaa”, SC L513-L520; Dąbrowski = ojciec Agi wg obsady SC L45-L46); funkcja: zwykła scena rodzinna w bloku przeszłości (SC L526 „Zwykła scena. Zupełnie zwykła.”); wiedza widza o relacji Vera-Aga: ECHO-020, rozbieżność z SC L16 i L41 pokazana w instrukcji (wiek i rola dorosłej Agi z teraźniejszości dotyczą tylko symbolu G-AGA-DZIS)
   Co postać wie i czego nie wie: wie, że tata obiecał park (SC L514); nic poza dziecięcym światem; kontekst sceny: Vera i Marek są zgrani w pracy i w domu; nie wiedzą, co będzie dalej (blok jest przeszłością widza, nie ich)
   Intencja i stawka: prosi tatę o potwierdzenie; stawka: pewność obietnicy
@@ -3511,9 +3505,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: współpracownicy blisko po latach: skrótowy, kończą sobie zdania (SC L455); dom: rodzinny, ciepły
   Środowisko akustyczne i kanał: laboratorium w późny wieczór: cisza, szum aparatury, kreda/marker (PROPOZYCJA REZYSERSKA); mieszkanie: kuchnia, ciepła lampa, gotowanie, w tle zabawa dziecka z innego pokoju (SC L498-L499)
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: „Pappaaaaa” z wydłużoną samogłoską; język odpowiedzi do taty: w SC BRAK DANYCH (A04 RG-05), tata odpowiada po polsku (SC L522); wariant NO (PROPOZYCJA): „Pappaaaaa. Park i morgen?”
+  Wymowa: „Pappaaaaa” z wydłużoną samogłoską; po polsku, bez napisów (ECHO-318); tata odpowiada po polsku (SC L522)
   Tempo i pauzy: „Pappaaaaa.” z przeciągnięciem (+1,0 s wg UJ08 K17); „Jutro park?” szybko, pytanie
-  Akcent: norweski do mamy (SC L513); do taty: język w SC BRAK DANYCH (A04 RG-05)
+  Akcent: polski, także do mamy i do taty (ECHO-318; było: norweski do mamy, SC L513; A04 RG-05 zamknięte)
   Tembr: jasny, wysoki, dziecięcy; piskliwy z radości (A04 4.7, P2)
   Emocja i podtekst: dziecięca radość; podtekst: „obiecaj!”
   Sytuacja: późny wieczór; potem wieczór w mieszkaniu
