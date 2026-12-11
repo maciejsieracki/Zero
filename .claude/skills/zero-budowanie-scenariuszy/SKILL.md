@@ -5,9 +5,8 @@ description: Jak budować karty ujęć, podział sceny na krótkie ujęcia, prom
 
 # ZERO — budowanie kart ujęć i promptów wideo z dźwiękiem
 
-Skrót; przy wątpliwości czytaj wskazany plik.
-
 ## 0. Zasady nadrzędne
+- ECHO-314: każda karta i scenariusz przechodzi pełną ścieżkę Operator → Evaluator → Final Control; bez niej wytwór jest „niezatwierdzony”.
 - Płatne generowanie (wideo, obrazy, audio) tylko na wyraźne polecenie właściciela z kwotą, skryptem z bramką, bez obchodzenia blokad. Sekretów nie zapisuj (repo publiczne).
 - Fabuły i dialogów nie zmieniasz. Propozycje idą na listę dla właściciela (G2, G3 w `autobot/WYBORY_TRWALE.md`; BG-527).
 - Numeracja: w rozmowie numery filmowe, w plikach dawne. Zawsze sprawdź `docs/produkcja/NUMERACJA_SCEN_E01.md` (pułapka: `UJ3-…` występuje w dwóch scenach, podawaj folder). Nazwy `media/scena7` i `scena8` to INNE sceny.
@@ -23,7 +22,7 @@ Skrót; przy wątpliwości czytaj wskazany plik.
 ## 2. Podział sceny na ujęcia
 - Jedno ujęcie = jedna przestrzeń, jeden plan, jedna akcja. Nie łącz dojścia z daleka z detalem akcji. Jeśli ważna akcja przy szafie czy drzwiach, zacznij klip już przy nich.
 - Długość generacji: liczba całkowita 4–30 s; nadmiar przycinasz w montażu. Kwestia nie w pierwszej klatce: zapas 0,5–1 s na początku.
-- Cięcia zmieniają KĄT, nie tylko odległość (inny widok miejsca). Mieszaj plany, kąty i ruch; nie więcej niż dwa kolejne ujęcia z tym samym planem i kątem.
+- Cięcia zmieniają KĄT, nie tylko odległość. Mieszaj plany, kąty i ruch; najwyżej dwa kolejne ujęcia z tym samym planem i kątem.
 - Łańcuch „ostatnia klatka → pierwsza klatka” najwyżej 2–3 ogniwa (narasta szum, §17 instrukcji); potem czysta klatka z zaakceptowanej bazy.
 
 ## 3. Struktura karty ujęcia
@@ -33,7 +32,7 @@ Wzór: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (UJ16-02) oraz `KARTY_UJEC_P2
 3. Referencje: kolejność i rola każdego obrazu (baza pokoju pierwsza), głosy tylko osób mówiących.
 4. START: kto gdzie stoi, co w której ręce, stan drzwi i mebli. KONIEC = START następnego ujęcia.
 5. Sekunda po sekundzie (od–do, ręka, tempo chodu).
-6. Okno ust (sekcja 6).
+6. Okno ust (sekcja 6). Przykład (UJ3-12, `KARTY_UJEC_P1.md`): „Vera 1,50–2,76 (mowa 1,26 s; one short word, mouth moves only about 1.3 s)”.
 7. NIGDY: zdania-strażnicy z rejestrów, opisane pozytywnie, gdzie się da.
 8. Ciągłość: strój, rekwizyty (liczba i stan), pora dnia, oś lewo/prawo.
 9. Status klatek START/KONIEC (PRZYJĘTA / OCZEKUJE; klatek z FAIL nie wpisuj).
@@ -43,12 +42,12 @@ Wzór: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (UJ16-02) oraz `KARTY_UJEC_P2
 - Elementy stałe wypisz lewo-prawo i osiami zdaniem („zlew pod oknem po PRAWEJ jak na obrazie 1”). Strony w układzie kadru (frame-left / frame-right), anatomiczne tylko dodatkowo. Oś akcji sceny (kto z lewej) w KAŻDYM prompcie.
 - Podaj liczby wprost: „exactly one person”, „exactly two sheets of paper”, liczba drzwi. Dublowanie drobiazgu jest typowe.
 - Kolor i kształt rekwizytu oraz ubiór przepisuj z obrazu referencyjnego, nie ze scenariusza. Telefon: ekranem do policzka lub od kamery; poza dłoni prosta.
-- Opisuj stan pozytywnie, nie samym zakazem. Kontynuacja od klatki dziedziczy jej błąd.
+- Kontynuacja od klatki dziedziczy jej błąd.
 - Dzieci: „małe, głowa wyraźnie mniejsza”. Wieku dziecka NIE podajemy liczbą (ECHO-223).
 
 ## 5. Kamera i gra aktorska
 - Gra: sekunda i ręka („5,6–8,0 kciuk raz przesuwa po ekranie”), niechciane gesty zakaż wprost („does not point”).
-- Ruch kamery nazwij jednym słowem i kierunkiem (statyczna, najazd, jazda boczna); słowne polecenia kamery są słabe, więc zmiana kąta = inna referencja miejsca.
+- Ruch kamery nazwij jednym słowem i kierunkiem (statyczna, najazd, jazda boczna); zmiana kąta = inna referencja miejsca.
 - Akcje fizyczne kończ PRZED oknem mowy albo przesuń okno o ich czas.
 
 ## 6. Dialog po polsku i okna ust
@@ -58,20 +57,20 @@ Wzór: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (UJ16-02) oraz `KARTY_UJEC_P2
 
 ## 7. Dźwięk
 - Warstwy: dialog (ElevenLabs, czysty, bez dodanego pogłosu), foley/efekty, ambient (tło), muzyka.
-- Poziomy (ECHO-199): mowa ok. −20,5 LUFS (±1) na odcinkach mowy, szczyt ≤ −1 dBTP po każdym kodowaniu, bez limitera na mowie. Muzyka względem pliku ok. −18,8 dB poza dialogiem i −23,2 dB pod dialogiem, rampy 0,5 s; tło ≥ 27 LU pod mową. Szczegóły i wyjątki: `docs/produkcja/audio/POMIAR_poziomow_E01_sc0-6.md`, §20 instrukcji.
+- Poziomy (ECHO-199): mowa ok. −20,5 LUFS (±1) na odcinkach mowy, szczyt ≤ −1 dBTP po każdym kodowaniu, bez limitera na mowie. Muzyka względem pliku ok. −18,8 dB poza dialogiem i −23,2 dB pod dialogiem, rampy 0,5 s; tło ≥ 27 LU pod mową (próg A-21: `docs/produkcja/audio/AUDYT_PELNE_AUDIO_sc7_sc8_runda1.md`). Szczegóły: `docs/produkcja/audio/POMIAR_poziomow_E01_sc0-6.md`, §20 instrukcji.
 - Tło: w prompcie „no hum, no fan, no hiss”. Po KAŻDYM miksie: `ffprobe` pokazuje strumień audio, `volumedetect` > −60 dB.
 - Kiedy dźwięk razem z obrazem: tylko jako test lub dla efektów (`generate_audio=true`, ECHO-218 i ECHO-221: dialogi z ElevenLabs, efekty natywne z Seedance, słabe przykrywamy własną nakładką). Wymaga zgody właściciela. Domyślnie w specyfikacjach `generate_audio=false`.
-- Kiedy osobno (ElevenLabs): każda kwestia dialogowa, polskie głosy, okna ust i poziomy muszą być kontrolowalne. Referencja głosu w wideo to prawdziwe nagrania postaci (`ref_audio`). Kolejność: wideo, pomiar ust, nagranie/dopasowanie kwestii, montaż (instrukcja §8–9; test TEST-001 w `media/test_scena1/`).
+- Kiedy osobno (ElevenLabs): każda kwestia dialogowa, polskie głosy, okna ust i poziomy muszą być kontrolowalne. Referencja głosu w wideo to prawdziwe nagrania postaci (`ref_audio`). Kolejność: wideo, pomiar ust, nagranie/dopasowanie kwestii, montaż (instrukcja §8–9; test TEST-001, wyniki w `media/test_scena1/wynik`).
 
 ## 8. Klatki START/KONIEC i zdjęcia zatwierdzone
-- Gdy są zaakceptowane zdjęcia: START = zatwierdzona klatka, a prompt opisuje tylko RUCH z karty (kamera, akcja, okno ust); opis wyglądu zostaje w obrazie. Nie opisuj ponownie pomieszczenia innymi słowami.
+- Gdy są zaakceptowane zdjęcia: START = zatwierdzona klatka, a prompt opisuje tylko RUCH z karty (kamera, akcja, okno ust); opis wyglądu zostaje w obrazie.
 - Niechciany element w referencji (murek, ukośne szyny) trafia do wideo mimo zakazu: popraw referencję przed wideo. Nigdy nie usuwaj referencji miejsca.
 
 ## 9. Prompt: limity
 - Maks. 650 słów (BG-522, 503), kadr w pierwszym zdaniu, prompt ruchu po angielsku, polskie streszczenie dla właściciela (ECHO-306/307). Raport terminalny maks. 400 słów. `wc -w` przed commitem.
-- Typowe błędy (pełne listy w rejestrach): dubel osoby lub rekwizytu, zamiana stron, wymyślone tło po usunięciu referencji, postać przez biurko, ukłon, ciche audio po miksie, odrzucona klatka jako referencja.
+- Typowe błędy (listy w rejestrach): dubel osoby lub rekwizytu, zamiana stron, wymyślone tło, ciche audio po miksie, odrzucona klatka jako referencja.
 
-## 11. Kontrola przed wysłaniem do generatora
+## 10. Kontrola przed wysłaniem do generatora
 - [ ] Kadr w 1. zdaniu; liczba osób i rekwizytów; lewo/prawo; elementy stałe.
 - [ ] Referencje przyjęte i w kolejności; brak odrzuconych klatek.
 - [ ] Okna ust z mowy netto; zapas 1 s; akcja kończy się przed oknem.
@@ -79,7 +78,7 @@ Wzór: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (UJ16-02) oraz `KARTY_UJEC_P2
 - [ ] Prompt ≤ 650 słów; brak wieku dziecka liczbą; brak sekretów.
 - [ ] Dry-run skryptu; kwota podana; zgoda właściciela; limit 3 rund na klatkę.
 
-## 12. Kto decyduje (ECHO-245, WYBORY_TRWALE)
+## 11. Kto decyduje (ECHO-245, WYBORY_TRWALE)
 - **Właściciel:** wygląd (postacie, miejsca, kadry, styl, nowy kanon wyglądu), zmiany w scenariuszu, pieniądze, prawo, zakres.
 - **Orkiestrator i operator (informują, nie pytają):** wszystko techniczne: model, długości, okna, poziomy, kolejność, sposób wykonania, wybór wariantu najlepiej zachowującego ciągłość po 3 rundach.
-- Do rundy poprawkowej uprawnia tylko niespójność pomieszczenia, wada anatomii lub nierozpoznawalna postać; skala, kadr i drobna mimika to uwagi kosmetyczne. Najpierw retusz lokalny (ECHO-309).
+- Rundę poprawkową uzasadnia tylko niespójność pomieszczenia, wada anatomii lub nierozpoznawalna postać; reszta to uwagi kosmetyczne. Najpierw retusz lokalny (ECHO-309).
