@@ -1,0 +1,166 @@
+{
+ "status": "NIEZATWIERDZONY (ECHO-314), wymaga Evaluatora i FC",
+ "muzyka": "brak (sprzecznosc zrodel, patrz raport)",
+ "wideo": "media/E01_sc9/montaz/E01_SCENA09_v3_z_dzwiekiem.mp4",
+ "obraz_s": 57.0,
+ "audio_s": 57.0,
+ "strumien_wideo_md5_v1": "MD5=e193768d1edb6da7564488da415c6826",
+ "strumien_wideo_md5_v1b": "MD5=e193768d1edb6da7564488da415c6826",
+ "rozmiar_MB": 6.26,
+ "sha256_v1b": "74cb93be2708475d1500761c1d5c8461cfe1628efa286475c8945298295376f0",
+ "miks_wav": null,
+ "film": {
+  "LUFS": -28.3,
+  "TP_dBFS": -10.2,
+  "mean_dB": -31.3,
+  "max_dB": -10.2,
+  "cisza_ponizej_60dB_odcinki": 0
+ },
+ "LUFS_okna": {
+  "0-14 s (tlo)": -27.4,
+  "14-20 s (cisza pokoju)": -30.4,
+  "47-50 s (miasto wyrazniej)": -24.4
+ },
+ "uzyte_pliki": [
+  {
+   "plik": "media/scena0/tlo/tlo_A_miasto_za_szyba.mp3",
+   "zrodlo": "sc.0, ElevenLabs sound-generation; 12,04 s; filtr 200 Hz, gain +26,5 dB, petla tam-i-z-powrotem (ciaglosc na laczeniach)",
+   "rola": "tlo pokoju + miasto (cala scena), -3 dB w \"ciszy pokoju\", +3 dB UJ13-11"
+  },
+  {
+   "efekt_RMS10ms_max_dB": -34.9,
+   "plik": "media/E01_sc9/dzwiek/S9_klik_touchpada_v1.mp3",
+   "zrodlo": "ElevenLabs sound-generation, runda R2 sc.9 (dzwiek/gen_efekty_sc9.py, log efekty_sc9_koszt_log.json)",
+   "rola": "klik touchpada (UJ13-01, 1,5 s)",
+   "wyciete_s": [
+    0.6801666666666667,
+    1.0
+   ],
+   "szczyt_dBFS": -20.5,
+   "czas_w_scenie_s": 1.5,
+   "obwiednia_nad_tlem_dB": 3.6,
+   "tlo_RMS10ms_mediana_dB": -31.8,
+   "efekt_sam_nad_tlem_dB": -3.1
+  },
+  {
+   "efekt_RMS10ms_max_dB": -34.4,
+   "plik": "media/E01_sc9/dzwiek/S9_oddech_cichy_v1.mp3",
+   "zrodlo": "ElevenLabs sound-generation, runda R2 sc.9 (dzwiek/gen_efekty_sc9.py, log efekty_sc9_koszt_log.json)",
+   "rola": "cichy oddech (UJ13-03, 12,5 s); zrodlo -50 LUFS (szczyt -38,7), podniesiony do szczytu -23 dBFS (ok. -34 LUFS, ok. 6 dB pod tlem)",
+   "wyciete_s": [
+    0.0,
+    2.0
+   ],
+   "szczyt_dBFS": -23,
+   "czas_w_scenie_s": 12.5,
+   "obwiednia_nad_tlem_dB": 6.6,
+   "tlo_RMS10ms_mediana_dB": -33.3,
+   "efekt_sam_nad_tlem_dB": -1.1
+  },
+  {
+   "efekt_RMS10ms_max_dB": -25.9,
+   "plik": "media/elevenlabs_nowe/efekty/S2_teczka_papiery.mp3",
+   "zrodlo": "sc.2 UJ2 G, ElevenLabs sound-generation",
+   "rola": "szelest papieru: zsuniecie (UJ13-05, 20,5 s)",
+   "wyciete_s": [
+    0.35,
+    1.4500000000000002
+   ],
+   "szczyt_dBFS": -14,
+   "czas_w_scenie_s": 20.5,
+   "obwiednia_nad_tlem_dB": 7.6,
+   "tlo_RMS10ms_mediana_dB": -32.1,
+   "efekt_sam_nad_tlem_dB": 6.2
+  },
+  {
+   "efekt_RMS10ms_max_dB": -23.2,
+   "plik": "media/audio_scen/E01/sfx/P2_kartki_stos_stukniecie_v1.mp3",
+   "zrodlo": "AUDIO-016 (ECHO-204/205), ElevenLabs sound-generation 1,5 s, 17 kr.",
+   "rola": "szelest/stuk papieru: polozenie pliku (UJ13-05, 22,7 s)",
+   "wyciete_s": [
+    0.05,
+    0.39999999999999997
+   ],
+   "szczyt_dBFS": -16,
+   "czas_w_scenie_s": 22.7,
+   "obwiednia_nad_tlem_dB": 8.9,
+   "tlo_RMS10ms_mediana_dB": -31.3,
+   "efekt_sam_nad_tlem_dB": 8.1
+  },
+  {
+   "efekt_RMS10ms_max_dB": -23.0,
+   "plik": "media/E01_sc9/dzwiek/S9_telefon_z_blatu_v1.mp3",
+   "zrodlo": "ElevenLabs sound-generation, runda R2 sc.9 (dzwiek/gen_efekty_sc9.py, log efekty_sc9_koszt_log.json)",
+   "rola": "telefon unoszony z blatu (UJ13-06, 24,8 s)",
+   "wyciete_s": [
+    0.5226041666666666,
+    1.48
+   ],
+   "szczyt_dBFS": -16,
+   "czas_w_scenie_s": 24.8,
+   "obwiednia_nad_tlem_dB": 9.6,
+   "tlo_RMS10ms_mediana_dB": -31.7,
+   "efekt_sam_nad_tlem_dB": 8.7
+  },
+  {
+   "efekt_RMS10ms_max_dB": -31.8,
+   "plik": "media/E01_sc9/dzwiek/S9_wdech_ledwo_v1.mp3",
+   "zrodlo": "ElevenLabs sound-generation, runda R2 sc.9 (dzwiek/gen_efekty_sc9.py, log efekty_sc9_koszt_log.json)",
+   "rola": "ledwo slyszalny wdech (UJ13-08, 31,3 s)",
+   "wyciete_s": [
+    0.0,
+    1.0
+   ],
+   "szczyt_dBFS": -22.5,
+   "czas_w_scenie_s": 31.3,
+   "obwiednia_nad_tlem_dB": 5.4,
+   "tlo_RMS10ms_mediana_dB": -34.8,
+   "efekt_sam_nad_tlem_dB": 3.0
+  },
+  {
+   "efekt_RMS10ms_max_dB": -25.6,
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_zeszyt_na_blat_v2.mp3",
+   "zrodlo": "sc.5 (ECHO-143), ElevenLabs sound-generation",
+   "rola": "ZAMIENNIK stuku telefonu o blat (UJ13-09, 40,45 s), wzmocniony w v3 (szczyt ok. +9 dB nad tlem)",
+   "wyciete_s": [
+    0.03,
+    0.48
+   ],
+   "szczyt_dBFS": -9.5,
+   "czas_w_scenie_s": 40.45,
+   "obwiednia_nad_tlem_dB": 9.3,
+   "tlo_RMS10ms_mediana_dB": -34.8,
+   "efekt_sam_nad_tlem_dB": 9.2
+  },
+  {
+   "efekt_RMS10ms_max_dB": -22.7,
+   "plik": "media/elevenlabs_nowe/efekty_S5/S5_fotel_kolka_odsuniecie_v2.mp3",
+   "zrodlo": "sc.5 (ECHO-143), ElevenLabs sound-generation",
+   "rola": "przesuniecie krzesla (UJ13-10, 43,3 s)",
+   "wyciete_s": [
+    0.0,
+    0.7
+   ],
+   "szczyt_dBFS": -15,
+   "czas_w_scenie_s": 43.3,
+   "obwiednia_nad_tlem_dB": 10.6,
+   "tlo_RMS10ms_mediana_dB": -32.5,
+   "efekt_sam_nad_tlem_dB": 9.8
+  }
+ ],
+ "brakujace": [],
+ "nieuzyte": [
+  "media/scena0/tlo/tlo_B_pusty_pokoj.mp3 (-69,6 LUFS, prawie sam szum <200 Hz)",
+  "S3_tlo_gabinet (zegar, gwar korytarza)",
+  "S2_tlo_biuro_bez_buczenia (klawiatury, gwar biura)"
+ ],
+ "szwy_petli": {
+  "laczenia_n": 4,
+  "max_skok_na_laczeniu": 0.0005570626817643642,
+  "mediana_skoku": 0.00023422151571139693,
+  "max_skok_wszedzie": 0.001434721634723246,
+  "okres_petli_s": 23.6
+ },
+ "obraz_rowna_audio": true,
+ "strumien_wideo_identyczny": true
+}
