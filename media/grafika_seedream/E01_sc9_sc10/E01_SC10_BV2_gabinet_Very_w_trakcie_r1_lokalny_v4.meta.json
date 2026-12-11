@@ -1,0 +1,284 @@
+{
+  "klatka": "E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v4",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV_wspolny_v4.py",
+  "poprzednik_geometrii_i_masek": "media/grafika_seedream/E01_sc9_sc10/retusz_BV_wspolny_v3.py",
+  "opis": "wspolny grading v4: oslabiona i ochlodzona plama cieplego swiatla (miekka maska), sciany chlodny krem b* ok. 7,5, podloga chlodny braz-szary, kalibracja na niezaleznych probkach (osobne dla kazdego kadru, BV3 z wlasnych); zamalowany trzeci prostokat (dwa jasniejsze prostokaty i jedna ramka zostaja)",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1.png",
+  "wejscie_sha256": "026d58c701e1e7ab601ff908c1613f22441dd6df84ceeedbbd0d2b0b9b54f2fb",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v4.png",
+  "wyjscie_sha256": "eb7c1cbb701ce56b659c9dec7c71aed6e9b89bb2a3b99d97c2483ba9d8528c84",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v4_maska.png",
+  "maska_sha256": "f8a41200589f77df9313838496befdd22b5ca42c4f5def2d610a4003fdb67f22",
+  "maska_kodowanie": "255 = powierzchnie (sciany, podloga, sufit, korytarz) i obszar zamalowania; 128 = reszta kadru z lekkim tonem; 0 = bez zmian",
+  "bbox_x0y0x1y1": [
+    0,
+    0,
+    2560,
+    1440
+  ],
+  "piksele_maski_255": 2462215,
+  "piksele_maski_128": 1224185,
+  "piksele_poza_maska_0": 0,
+  "piksele_zmienione": 3492485,
+  "zmienione_poza_maska": 0,
+  "opis_pikseli_poza_maska": "piksele maski 0 nie sa zmieniane (zmienione_poza_maska powinno byc 0)",
+  "bbox_zamalowania_prostokata_x0y0x1y1": [
+    398,
+    472,
+    535,
+    675
+  ],
+  "plama_swiatla": {
+    "piksele_alfa_gt_0_2": 949982,
+    "bbox_x0y0x1y1": [
+      276,
+      278,
+      2131,
+      1440
+    ],
+    "opis": "automatyczna miekka maska (sigma 45 px + rozmycie 25 px), tylko wewnatrz sciany i podlogi"
+  },
+  "parametry_v4": {
+    "sciany": {
+      "L_cel_v3": 73.0,
+      "a_cel": 1.0,
+      "b_cel": 8.2,
+      "b_min": 4.0,
+      "chroma_lokalna": 0.5
+    },
+    "podloga": {
+      "L_cel_v3": 55.5,
+      "a_cel": 5.0,
+      "b_cel": 11.5,
+      "a_min": 2.5,
+      "b_min": 6.0,
+      "chroma_lokalna": 0.3
+    },
+    "wyrownanie_swiatla": {
+      "sigma_px": 60,
+      "sila": 0.85
+    },
+    "plama": {
+      "sigma_px": 45,
+      "L_oslabienie": 0.7,
+      "chroma_oslabienie": 0.85,
+      "prog_nadwyzki_L": [
+        2.0,
+        7.0
+      ],
+      "prog_nadwyzki_b": [
+        1.5,
+        5.0
+      ]
+    },
+    "kalibracja_cel": {
+      "sciany_Lab": null,
+      "podloga_Lab": null
+    }
+  },
+  "parametry_v3_bazowe": {
+    "sciany": {
+      "L_cel": 73.0,
+      "L_przesuniecie_max": 10.0,
+      "L_wyblaklosc": 0.92,
+      "a_cel": 1.0,
+      "b_cel": 9.5,
+      "chroma_lokalna": 0.8,
+      "b_min": 5.0
+    },
+    "podloga": {
+      "L_cel": 55.5,
+      "L_przesuniecie_max": 10.0,
+      "L_wyblaklosc": 0.9,
+      "a_cel": 5.5,
+      "b_cel": 13.0,
+      "chroma_lokalna": 0.55,
+      "a_min": 2.5,
+      "b_min": 6.0
+    },
+    "sufit": {
+      "L_cel": 45.0,
+      "L_przesuniecie_max": 14.0,
+      "L_wyblaklosc": 1.0,
+      "a_cel": 0.3,
+      "b_cel": -0.5,
+      "chroma_lokalna": 0.8,
+      "b_min": -1.5
+    },
+    "korytarz": {
+      "a_mnoznik": 0.9,
+      "b_mnoznik": 0.85
+    },
+    "ton_reszty": {
+      "a_mnoznik": 0.97,
+      "b_mnoznik": 0.94
+    }
+  },
+  "probki_kalibracyjne_x0y0x1y1": {
+    "w": [
+      [
+        400,
+        640,
+        600,
+        900
+      ],
+      [
+        680,
+        600,
+        840,
+        840
+      ],
+      [
+        1450,
+        400,
+        1620,
+        640
+      ]
+    ],
+    "f": [
+      [
+        660,
+        1240,
+        860,
+        1400
+      ],
+      [
+        1000,
+        1230,
+        1200,
+        1400
+      ],
+      [
+        1260,
+        1260,
+        1500,
+        1400
+      ]
+    ]
+  },
+  "probki_kontrolne_x0y0x1y1": {
+    "w": [
+      [
+        700,
+        360,
+        900,
+        520
+      ],
+      [
+        1100,
+        200,
+        1300,
+        400
+      ],
+      [
+        1250,
+        420,
+        1400,
+        560
+      ]
+    ],
+    "f": [
+      [
+        880,
+        1260,
+        980,
+        1400
+      ],
+      [
+        330,
+        1330,
+        450,
+        1420
+      ]
+    ]
+  },
+  "cel_kalibracji_Lab": {
+    "sciany": [
+      73.36,
+      1.0,
+      8.2
+    ],
+    "podloga": [
+      55.21,
+      5.0,
+      11.5
+    ]
+  },
+  "srednia_Lab_probek_wynik": {
+    "sciany A": [
+      73.79,
+      0.95,
+      8.26
+    ],
+    "podloga A": [
+      56.2,
+      5.24,
+      12.04
+    ],
+    "sciany B": [
+      72.77,
+      0.96,
+      8.39
+    ],
+    "podloga B": [
+      53.22,
+      5.1,
+      10.44
+    ],
+    "sciany C_weryf": [
+      72.63,
+      1.24,
+      8.36
+    ],
+    "podloga C_weryf": [
+      53.7,
+      4.92,
+      10.9
+    ]
+  },
+  "dE76_miedzy_obrazami_i_odchylki": {
+    "sciany A BV1-BV2": 0.15,
+    "sciany A BV1-BV3": 2.45,
+    "sciany A BV1-BV4": 1.39,
+    "sciany A BV2-BV3": 2.44,
+    "sciany A BV2-BV4": 1.35,
+    "sciany A BV3-BV4": 1.18,
+    "podloga A BV1-BV2": 0.29,
+    "podloga A BV1-BV3": 1.98,
+    "podloga A BV1-BV4": 2.83,
+    "podloga A BV2-BV3": 1.89,
+    "podloga A BV2-BV4": 2.74,
+    "podloga A BV3-BV4": 0.86,
+    "sciany B BV1-BV2": 0.26,
+    "sciany B BV1-BV3": 1.91,
+    "sciany B BV1-BV4": 1.63,
+    "sciany B BV2-BV3": 1.72,
+    "sciany B BV2-BV4": 1.41,
+    "sciany B BV3-BV4": 0.43,
+    "podloga B BV1-BV2": 0.38,
+    "podloga B BV1-BV3": 2.77,
+    "podloga B BV1-BV4": 4.13,
+    "podloga B BV2-BV3": 2.8,
+    "podloga B BV2-BV4": 4.15,
+    "podloga B BV3-BV4": 1.36,
+    "sciany C_weryf BV1-BV2": 0.24,
+    "sciany C_weryf BV1-BV3": 1.83,
+    "sciany C_weryf BV1-BV4": 0.94,
+    "sciany C_weryf BV2-BV3": 1.67,
+    "sciany C_weryf BV2-BV4": 0.81,
+    "sciany C_weryf BV3-BV4": 0.91,
+    "podloga C_weryf BV1-BV2": 0.43,
+    "podloga C_weryf BV1-BV3": 2.13,
+    "podloga C_weryf BV1-BV4": 2.86,
+    "podloga C_weryf BV2-BV3": 1.83,
+    "podloga C_weryf BV2-BV4": 2.59,
+    "podloga C_weryf BV3-BV4": 1.14
+  },
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
