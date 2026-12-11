@@ -1,0 +1,61 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-18_START_5.5_r3.png",
+ "sha256_zrodlo": "ce0e7dc10a6a8e19d98e88836eeab6300a011b2807244f6a8ba57b68e79861e9",
+ "dawca_schematu": "wyniki/przejecie/UJ8-17_KONIEC_5.5_r2.png",
+ "sha256_dawca": "b8ff7b0386a9d7d9ebab7bb6d89225caa7169439087920b12505ecde0c7b3981",
+ "wynik": "wyniki/przejecie/UJ8-18_START_5.5_r3_lokalny.png",
+ "sha256_wynik": "dd95b3e5833c2ca6a91321b31b765548dc90e1a7adddca4b0447963cb8eb5175",
+ "metoda": "warstwa kredy z KONIEC r2 (homografia SIFT) + czyszczenie polki + odbicie zrenicy + sciemnienie pasa nogawki",
+ "homografia": [
+  [
+   1.032088,
+   -0.021125,
+   -55.29712
+  ],
+  [
+   0.018607,
+   0.967605,
+   -19.832784
+  ],
+  [
+   1.7e-05,
+   -1.1e-05,
+   0.970745
+  ]
+ ],
+ "dopasowania_sift_inliery": [
+  65,
+  112
+ ],
+ "polka": {
+  "biala_mala": {
+   "przesuniecie": [
+    45,
+    35
+   ],
+   "rmse_pierscienia": 40.93
+  },
+  "zolta_z_biala": {
+   "przesuniecie": [
+    192,
+    148
+   ],
+   "rmse_pierscienia": 18.75
+  },
+  "biala_ciemny_pret": {
+   "przesuniecie": [
+    100,
+    79
+   ],
+   "rmse_pierscienia": 39.46
+  }
+ },
+ "pikseli_zmienionych": 199166,
+ "bbox_zmian": [
+  1508,
+  0,
+  2425,
+  1061
+ ],
+ "koszt_usd": 0
+}
