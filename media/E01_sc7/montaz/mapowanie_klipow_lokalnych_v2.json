@@ -1,0 +1,11 @@
+{
+ "opis": "Mapowanie v2 (v1 nietkniete): jak v1 plus UJ8-26 (lokalne_poprawki_sc7_v3.py, bez dryfu kamery) i UJ8-09 = ZASTEPCZE (UJ8-08 wygaszona do czerni, etykieta; do decyzji Q25). SHA w .meta.json. Status: niezatwierdzone do czasu EVAL i FC (ECHO-314).",
+ "mapowanie": {
+  "UJ8-01": "UJ8-01_lokalny_v1.mp4",
+  "UJ8-04": "UJ8-04_lokalny_v2.mp4",
+  "UJ8-19": "UJ8-19_lokalny_v1.mp4",
+  "UJ8-25": "UJ8-25_lokalny_v2.mp4",
+  "UJ8-26": "UJ8-26_lokalny_v1.mp4",
+  "UJ8-09": "UJ8-09_zastepcze_v1.mp4"
+ }
+}

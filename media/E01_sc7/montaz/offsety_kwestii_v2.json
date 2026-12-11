@@ -1,0 +1,34 @@
+{
+ "opis": "Offsety audio kwestii v2 (os miksu; wideo bez zmian). Zrodlo: os v6 + pomiar ruchu ust pomiar_ust_sc7_v2.py",
+ "offsety": [
+  {
+   "id": "E01-P2-007",
+   "ujecie": "UJ8-10",
+   "offset_s": 0.52,
+   "mowa_od_v1_s": 45.25,
+   "mowa_do_v1_s": 50.48,
+   "mowa_od_v2_s": 45.77,
+   "mowa_do_v2_s": 51.0
+  },
+  {
+   "id": "E01-P2-008",
+   "ujecie": "UJ8-12",
+   "offset_s": 0.48,
+   "mowa_od_v1_s": 57.25,
+   "mowa_do_v1_s": 59.69,
+   "mowa_od_v2_s": 57.73,
+   "mowa_do_v2_s": 60.17
+  },
+  {
+   "id": "E01-P2-009",
+   "ujecie": "UJ8-13",
+   "offset_s": -0.22,
+   "mowa_od_v1_s": 60.5,
+   "mowa_do_v1_s": 61.38,
+   "mowa_od_v2_s": 60.28,
+   "mowa_do_v2_s": 61.16
+  }
+ ],
+ "mix": "media/E01_sc7/montaz/E01_SCENA07_audio_v2_offsety.flac",
+ "stem_mowa": "media/E01_sc7/montaz/E01_SCENA07_stem_mowa_v2_offsety.flac"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "UJ8-26",
+ "typ": "lokalna poprawka v1 (0 USD): zywe klatki oryginalu + przytrzymanie ostatniej czystej klatki, bez nowej generacji",
+ "zrodlo": "UJ8-26.mp4",
+ "zrodlo_sha256": "f6394c6f4efa9cf0ce895f7213eb71172a2327597582cbbdb4db4e9cc839a13a",
+ "wynik": "UJ8-26_lokalny_v1.mp4",
+ "wynik_sha256": "f985797dbd7f16941edc36627fc9d3e2b9c3b2ca43171fcbea1674be02aab1d4",
+ "podzial": {
+  "zywe_klatki_zrodla": "0-86",
+  "zywych_klatek": 87,
+  "zywe_do_s": 3.625,
+  "zamrozona_klatka_zrodla": 86,
+  "zamrozonych_klatek": 34,
+  "klatek_wyniku": 121,
+  "dlugosc_s": 5.0417,
+  "opis": "klatki 0-86 czyste (roznica kolejnych <= 6, bez ruchu kamery); od klatki 87 gwaltowny dryf/cofniecie kamery (roznica 10-16, przesuniecie fazowe do 14 px); klatki 79-90 obejrzane; ostatnia klatka mowy Very (okno do 3,54 s klipu = klatka 85) zywa; przytrzymanie klatki 86 do konca klipu"
+ },
+ "zrodlo_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "5.041667",
+  "nb_read_frames": "121"
+ },
+ "wynik_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "5.041667",
+  "nb_read_frames": "121"
+ },
+ "audio": false,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

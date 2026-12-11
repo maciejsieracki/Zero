@@ -783,7 +783,8 @@
    "cel_stereo_LUFS": -20.5,
    "tp_kwestii_dBTP": -6.6,
    "obnizenie_przez_szczyt_dB": 0.0,
-   "status": "TYMCZASOWA: wariant norweski (scenariusz: po norwesku) - decyzja 7"
+   "status": "gotowa (jezyk PL wg ECHO-318/319; nagranie bez zmian)",
+   "korekta_statusu": "2026-12-11 (montaz v2): dawna etykieta 'TYMCZASOWA: wariant norweski (scenariusz: po norwesku) - decyzja 7' byla nieaktualna - decyzja 7 zamknieta w ECHO-318 (Vera po polsku, bez napisow), ECHO-319/320; tekst nagrania polski jak w kartach, plik E01-P2-016.mp3 bez zmian. Brak odsluchu/ASR - jezyk wynika z tekstu osi."
   },
   {
    "id": "E01-P2-017",

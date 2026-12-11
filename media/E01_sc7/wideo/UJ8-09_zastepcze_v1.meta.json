@@ -1,0 +1,19 @@
+{
+ "id": "UJ8-09",
+ "typ": "ZASTEPCZE (nie klip ujecia): ostatnia klatka UJ8-08 przytrzymana i wygaszona do czerni, z etykieta na obrazie",
+ "zrodlo": "UJ8-08.mp4 klatka 89",
+ "zrodlo_sha256": "7e35ee3443c57d8df976d10fba9dd8be6a37930e61ce80e74cbd69e366225785",
+ "wynik": "UJ8-09_zastepcze_v1.mp4",
+ "wynik_sha256": "ec5299ac19519d52f242c46b3e6dff4db203e5dedaca9f6a98b89c26900c8e14",
+ "klatek_wyniku": 28,
+ "dlugosc_s": 1.1667,
+ "wynik_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "1.166667",
+  "nb_read_frames": "28"
+ },
+ "audio": false,
+ "uwaga": "ROBOCZE ZASTEPCZE do czasu decyzji Q25 (UJ8-09 niewygenerowane, blokada). Nie zatwierdza ujecia; po Q25 wymienic."
+}
