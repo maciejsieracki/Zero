@@ -1,0 +1,35 @@
+{
+ "id": "UJ9-05",
+ "typ": "lokalna poprawka (0 USD): sklejka dwoch odcinkow oryginalu przy zamknietych ustach, bez nowej generacji",
+ "zrodlo": "UJ9-05.mp4",
+ "zrodlo_sha256": "f14bc1cfa84322e1002cd4cc966a8ffe9a2d988281c61f533789eae458baeac4",
+ "wynik": "UJ9-05_lokalny_v1.mp4",
+ "wynik_sha256": "d0e93535ea6f64ca80073de32a027185dd733552cb056168185bbf00857f8a1e",
+ "parametry": {
+  "czesc_1_klatki_zrodla": "0-110",
+  "czesc_1_s": "0-4.6250",
+  "czesc_2_klatki_zrodla": "182-216",
+  "czesc_2_s": "7.5833-9.0417",
+  "klatek_wyniku": 146,
+  "dlugosc_s": 6.0833,
+  "cieto_s": 2.9583,
+  "szew_na_klatce_wyniku": 111,
+  "uzasadnienie": "usta zamkniete 0-4,6 s i od 7,45 s (ROI ust, krok klatki); ruch ust ok. 4,7-7,4 s wyciety; roznica obrazu na szwie 3,7 (srednia |delta| szarosci, kadr bez lewej czesci) wobec 0,2 miedzy sasiednimi klatkami; ciecie proste"
+ },
+ "zrodlo_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "9.041667",
+  "nb_read_frames": "217"
+ },
+ "wynik_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "6.083333",
+  "nb_read_frames": "146"
+ },
+ "audio": false,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314); zrodlo nietkniete"
+}
