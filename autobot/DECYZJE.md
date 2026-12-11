@@ -1909,3 +1909,6 @@ Decyzje techniczne (ECHO-245):
 
 ## ECHO-283 — UJ9-08 START po wyczerpaniu 3 rund (2026-12-11)
 - **UJ9-08 START-Q1 = A** (właściciel, 2026-12-11, odpowiedź „a”): lokalny retusz na bazie UJ9-03 KONIEC r2 z dorysowanym Tomkiem w lewej części kadru, 0 USD. Licznik rund zostaje 3/3 (retusz lokalny to osobny wynik `_lokalny`, nie nowa runda płatna); wynik przechodzi niezależny EVAL i FC.
+
+## ECHO-284 — UJ8-17 START po wyczerpaniu 3 rund (2026-12-11)
+- **UJ8-17 START-Q1 = B** (właściciel, 2026-12-11, odpowiedź „b”): UJ8-17 START r3 przyjęta z zastrzeżeniem (nadmiar kredy na półce pod tablicą); licznik zostaje 3/3. Odblokowuje UJ8-17 KONIEC i UJ8-18 START (do oceny/generacji w kolejce).
