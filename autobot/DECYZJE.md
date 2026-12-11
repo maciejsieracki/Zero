@@ -1988,3 +1988,10 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-300 — Podział modeli: poprawki na Seedream 5.5, nowe klatki testowo na Seedream 5 Flash (2026-12-11)
 - **Polecenie właściciela (cytat):** „Sprawdziłem kilka zdjęć na Flash, także poprawek, czy wyjdą OK. Chyba że poprawki lepiej zostawić na 5,5, a nowe możemy spróbować generować testowo na 5 Flash i zobaczymy, czy wyjdą OK.”
 - **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** (1) poprawki istniejących klatek (płatne rundy po retuszu lokalnym) zostają na Seedream 5.5; (2) nowe klatki, które nie miały jeszcze pliku, generuję testowo na Seedream 5 Flash i oceniam jak zwykle (Evaluator, potem FC); klatka z Flash, która nie wyjdzie prawidłowo, jest generowana ponownie na 5.5 (liczy się do rund według ECHO-280, próba Flash jako pilot nie liczy się); (3) trwające testy porównawcze Flash na klatkach sc. 7 (ECHO-299) kończą się jako porównanie. Kolejność scen (ECHO-298) bez zmian: nowe klatki, które nie mają pliku, są w scenach 9–10 (UJ13-07, UJ13-09, UJ11-26…44 START, UJ11-35 KONIEC — zależne od FA i BV1–BV4) i ruszają po zamknięciu scen 7 i 8.
+
+## ECHO-301 — Zamknięcie sceny 7 po ECHO-297 (2026-12-11)
+- **Podstawa:** ECHO-297, ECHO-298. Wszystkie 35 klatek sc. 7 zatwierdzonych.
+- **Zastąpione nowszą wersją po Evaluatorze (PASS/PWN):** UJ8-28S r6_lokalny_v4, UJ8-27S r1_lokalny, UJ8-23K r2_lokalny, UJ8-09S r3_lokalny, UJ8-12S v6_lokalny, UJ8-03S r2_lokalny, UJ8-07S r2_lokalny_v2, UJ8-07K r2_lokalny, UJ8-17S r3_lokalny (PASS), UJ8-17K r2_lokalny (PASS-WITH-NOTES), UJ8-21S r3_lokalny (PASS-WITH-NOTES; kuchenka zgodna z kanonem M10).
+- **Zostają stare wersje:** UJ8-08S r3 (r4 FAIL), UJ8-24K r1, UJ8-29S r1 (rundy płatne odrzucone). Bez zmian (kosmetyka): UJ8-02, 04, 11, 15, 16S, 23S, 27K.
+- **Koszt rund po audycie:** 0,209 USD (płatne) + 0,072 USD (testy Flash) = 0,281 USD; rejestr 12,882 USD. Retusze lokalne 0 USD.
+- **ODCZYT:** po tej decyzji sc. 8 rusza wg ECHO-298, w trybie ECHO-297 (poprawa klatek Z; lokalnie najpierw).
