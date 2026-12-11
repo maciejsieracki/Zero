@@ -1,0 +1,30 @@
+{
+ "przed_lufs": -24.2,
+ "przed_tp": -3.4,
+ "gain_dB": 3.6999999999999993,
+ "limiter_max_redukcja_dB": -1.621059775352478,
+ "po_lufs": -20.5,
+ "po_tp": -1.3,
+ "przesuniecia": [
+  {
+   "od": 33.8,
+   "do": 36.3,
+   "przesuniecie_s": -0.5833
+  },
+  {
+   "od": 47.1,
+   "do": 50.55,
+   "przesuniecie_s": 1.0
+  },
+  {
+   "od": 50.55,
+   "do": 52.16,
+   "przesuniecie_s": 0.71
+  },
+  {
+   "od": 52.16,
+   "do": 53.6,
+   "przesuniecie_s": 0.22
+  }
+ ]
+}
