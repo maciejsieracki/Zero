@@ -1,0 +1,30 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-28_START_5.5_r6_lokalny_v3.png",
+ "sha256_wejscia": "6826598a060535689b489c09c11e1459d74d30eb89cec55fb264af2377789526",
+ "wynik": "wyniki/przejecie/UJ8-28_START_5.5_r6_lokalny_v4.png",
+ "sha256_wyniku": "93b3e255411803fb17477e44b705786f30b597c89a4ae075de4c6f7869737595",
+ "metoda": "Lab: ocieplenie b, plamy jasnosci i ziarno ze sciany nad lodowka, miekka maska panelu; kontury nietkniete",
+ "pikseli_w_masce": 60384,
+ "pikseli_zmienionych": 49904,
+ "bbox_maski": [
+  193,
+  555,
+  393,
+  930
+ ],
+ "bbox_zmian": [
+  195,
+  556,
+  391,
+  928
+ ],
+ "pikseli_zmienionych_poza_maska": 0,
+ "obwiednia_postaci_Marek_Aga": [
+  1255,
+  480,
+  1700,
+  1375
+ ],
+ "pikseli_zmienionych_w_obwiedni_postaci": 0,
+ "koszt_usd": 0
+}
