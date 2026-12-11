@@ -1344,6 +1344,20 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-23_start_v3.png",
    "wejscia": 3,
    "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ11-11_START_v3",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA3-KLATKI-B",
+   "runda": "F3B-r3b",
+   "tryb": "od_nowa_z_wycinkiem_r3",
+   "status": "ok",
+   "sha256": "318c1a8f32c87adcae675e86dc2030c3f4e0031b4661e84185e7d15569a91e56",
+   "czas": "2026-12-11 00:19:25",
+   "usd": 0.059,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-11_start_v3.png",
+   "wejscia": 3,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
   }
  ]
 }
