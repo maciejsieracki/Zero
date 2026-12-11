@@ -2170,3 +2170,7 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-339 — Tekst w obrazie: zawsze osobna warstwa lokalna (2026-12-11)
 - **Podstawa (właściciel):** programy graficzne mają problem z tekstem — mogą go zakłamać i błędnie napisać.
 - **Zasada (technika, ECHO-245/290; uzupełnia ECHO-338):** każdy czytelny tekst w kadrze (wydruk, przypis, ekran, napis) jest renderowany lokalnie jako osobna, wymienna językowo warstwa i wklejany w obraz; generator dostaje tylko tło/papier bez czytelnego tekstu (z zakazem tekstu w prompcie). Tekst z generatora nigdy nie jest „źródłem prawdy". Dotyczy też późniejszej realizacji wydruku w scenie 9.
+
+## ECHO-340 — Wydruk sceny 9: dwa kadry zamiast najazdu (2026-12-11)
+- **Podstawa (właściciel):** najazd kamery będzie trudny do uzyskania; lepiej przybliżenie jako osobna klatka: klatka z daleka (stos papierów), druga klatka z bliska (nazwisko i przypis) i tekst po polsku.
+- **Odczyt orkiestratora (do sprostowania):** zastępuje trzy kroki z ECHO-338 prostszym układem: kadr 1 = plan ogólny stosu papierów obok laptopa; kadr 2 = zbliżenie na stronę tytułową z nazwiskiem „prof. Marek Dąbrowski" i przypisem (może być jeden kadr z oboma, albo dwa zbliżenia — do ustalenia przy projekcie karty); tekst po polsku jako osobna lokalna warstwa (ECHO-339), bez lektora. Cięcie zamiast ruchu kamery. Nadal czeka na powrót właściciela do sceny 9 (ECHO-337); zmiana scenariusza wymaga zgody właściciela.
