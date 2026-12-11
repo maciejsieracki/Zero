@@ -215,7 +215,7 @@ Brak kwestii mówionych — nic do sprawdzenia (okna ust „brak” w każdej ka
 
 | Ujęcie | Kwestia | Plik audio | Mowa w pliku −35 dB | −40 dB | Okno w karcie | Klip (s) | Δ start | Δ koniec | Status | Uwagi |
 |---|---|---|---|---|---|---|---|---|---|---|
-| UJ15-12 | E01-P4-001 | `E01-P4-001.mp3` | 0,19–0,62 (0,43) | 0,68 | 1,00–1,68 (0,68) | 5 | +0,19 | -0,06 | ROZBIEŻNOŚĆ (+0,19 / -0,06) | dźwięk rusza +0,19 s względem otwarcia ust; mowa kończy się -0,06 s względem zamknięcia ust; karta = pomiar −40 dB; różnica to cichy wdech/wybrzmienie między −40 a −35 dB |
+| UJ15-12 | E01-P4-001 | `E01-P4-001.mp3` | 0,19–0,62 (0,43) | 0,68 | 1,00–2,20 (1,20; ECHO-359, SZACUNEK) | 5 | +0,19 | -0,06 | NIEAKTUALNE: pomiar dotyczy starego pliku „Moje.”; do ponownego pomiaru po nowym nagraniu „To było moje.” | pomiar starego pliku (ECHO-359): dźwięk rusza +0,19 s względem otwarcia ust; mowa kończy się -0,06 s względem zamknięcia ust; karta = pomiar −40 dB; różnica to cichy wdech/wybrzmienie między −40 a −35 dB |
 
 ### Scena 14 (dawna 10, UJ17, `KARTY_UJEC_scena10.md`)
 

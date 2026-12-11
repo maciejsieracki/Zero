@@ -5309,10 +5309,10 @@ LINIA SCENARIUSZA: L901 (etykieta mówcy w L900; scenariusz ZERO_mini_serial_E01
 POSTAĆ: VERA
 GŁOS (symbol z instrukcji .md): G-VERA-P4 (arkusz GL-05 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
-Moje.
+To było moje.
 DYDASKALIA SC (nie czytać): do siebie, bardzo cicho
 TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
-[whispering, very quiet, barely voiced] Moje.
+[whispering, very quiet, barely voiced] To było moje.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
@@ -5327,25 +5327,25 @@ KONTEKST (ECHO-068):
   Relacja rozmówców: brak rozmówcy: mówi do siebie
   Rola i funkcja postaci: ok. 52 lata, w Oslo, po wyjeździe z Warszawy (SC L867)
   Co postać wie i czego nie wie: właśnie przeczytała artykuł i przypis o „materiałach niepublikowanych” (SC L885-L889); resztę wniosków SC nie wypowiada; kontekst sceny: Vera przeczytała artykuł Dąbrowskiego: „To są jej wyniki. Jej metodologia.” (SC L885) i przypis „Dane wstępne: V. Strand (materiały niepublikowane)” (SC L888-L889); wniosków poza tym SC nie wypowiada
-  Intencja i stawka: wypowiada jedno słowo po przeczytaniu artykułu; stawka: wszystko, co czuje, mieści się w tym słowie
+  Intencja i stawka: wypowiada jedno zdanie po przeczytaniu artykułu; stawka: wszystko, co czuje, mieści się w tym zdaniu
   Stan fizyczny i emocjonalny: stoi przy oknie po bardzo długiej chwili ciszy (SC L895-L897); wdech przed słowem, wydech po (UJ15 sek. 3E)
   Czy ukrywa uczucia: TAK: mówi do siebie, szeptem
   Rejestr i formalność: wewnętrzny, szept do siebie
   Środowisko akustyczne i kanał: Oslo w deszczu (SC L898), deszcz za szybą, cisza gabinetu (UJ15 PC-03)
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: po polsku: „Moje.” (dwie sylaby, akcent na pierwszą; ECHO-319)
-  Tempo i pauzy: 1,0 sł/s (UJ15 K01: 1,0 s; w UJ15 w toku rund); szept; po słowie cisza ok. 1,5 s; kropka opadająca
-  Akcent: polski (SC L900; ECHO-319); jedno słowo
+  Wymowa: po polsku: „To było moje.” (cztery sylaby; ECHO-319, ECHO-359; było: „Moje.”)
+  Tempo i pauzy: 3 sł/s (SZACUNEK: mowa ok. 1,2 s; ECHO-359); szept; po zdaniu cisza ok. 1,5 s; kropka opadająca
+  Akcent: polski (SC L900; ECHO-319); jedno zdanie
   Tembr: cienki, przygaszony, prawie bez dźwięczności (A04 4.5, kolumna P4)
   Emocja i podtekst: kondensat żalu i poczucia własności; podtekst: „to są moje wyniki” (SC L885, L888-L889)
   Sytuacja: stoi przy oknie, deszcz
-CZAS DOCELOWY (ms): 1000
-  Źródło: docs/produkcja/ujecia/UJ15_blok_p4.md, tabela czasów kwestii, wiersz 304 (K01): 1 słów PL, czas PL 1,0 s
-  okno w sekwencji (ms): 49500-50500 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 49,5-50,5)
-  okno w sekwencji (klatki 24 fps): 1188-1212 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
+CZAS DOCELOWY (ms): 1200 (ECHO-359, SZACUNEK do pomiaru po nowym nagraniu; było 1000)
+  Źródło: docs/produkcja/ujecia/UJ15_blok_p4.md, tabela czasów kwestii, wiersz 304 (K01): plan 1,0 s dla „Moje.”; po ECHO-359 okno w karcie UJ15-12 1,00–2,20 s
+  okno w sekwencji (ms): 49500-50700 (WYLICZENIE: start 49,5 s z pliku UJ + 1,2 s; ECHO-359)
+  okno w sekwencji (klatki 24 fps): 1188-1217 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   UWAGA: UJ w toku rund (ECHO-065): czas z UJ z adnotacją; tekst kwestii wg SC
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: ECHO-319: SC L900 „Moje.” po polsku, bez napisu (A04 RG-06 zamknięte); napis „DWA LATA PO WYJEŹDZIE Z WARSZAWY.” (SC L869): bez zmiany, rok BRAK DANYCH (W-051-5)
+ZMIANA KANONICZNA: ECHO-359 (P10=B): SC „Moje.” → „To było moje.” (nowe nagranie głosu Very, jeszcze niewykonane; plik v01 „Moje.” nieaktualny); ECHO-319: SC L900 po polsku, bez napisu (A04 RG-06 zamknięte); napis „DWA LATA PO WYJEŹDZIE Z WARSZAWY.” (SC L869): bez zmiany, rok BRAK DANYCH (W-051-5)
 PLIK WYJŚCIOWY: E01-P4-001_VERA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================

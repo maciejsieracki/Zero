@@ -169,11 +169,11 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 
 - Arkusz źródłowy: GL-05, kolumna P4 (A04 4.5). Wypowiedzi: 1 (E01-P4-001).
 - Tembr (A04, PROPOZYCJA REZYSERSKA): cienki, przygaszony, prawie bez dźwięczności.
-- Język i akcent: polski, bez napisu (ECHO-319; było: norweski, SC L900); jedno slowo.
+- Język i akcent: polski, bez napisu (ECHO-319; było: norweski, SC L900); jedno zdanie „To było moje.” (ECHO-359; było: jedno słowo „Moje.”).
 - Opis źródłowy z A04 (EN, bez zmian): `Woman, about 52. Thin, muted voice; a single whispered word in Norwegian, barely voiced.`
-- **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Polish. Woman, about 52. Good quality. Thin, muted voice; a single whispered word, barely voiced.`
-- Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P4-001 (1000 ms).
-- Uwaga: Jedna wypowiedź, jedno słowo (SC L901).
+- **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Polish. Woman, about 52. Good quality. Thin, muted voice; a single whispered sentence, barely voiced.`
+- Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P4-001 (1200 ms, SZACUNEK; było 1000).
+- Uwaga: Jedna wypowiedź, jedno zdanie (SC L901; ECHO-359).
 
 #### G-VERA-DZIS — Vera, 64 lata (czasy teraźniejsze, Scena 3)
 
@@ -605,7 +605,7 @@ Suma 378 600 ms (6 min 18,6 s) to WYLICZENIE: suma wierszy źródłowych, bez pa
 | E01-S07-004 | AGA | G-AGA-DZIS | L787 | 1900 | UJ12 w.271 | `E01-S07-004_AGA_v01.mp3` |  |
 | E01-S07-005 | LEKARZ Z BERLINA | G-LEKARZ-BERLIN | L790 | 4000 | UJ12 w.272 | `E01-S07-005_LEKARZ_v01.mp3` | RG-11 |
 | E01-W05-001 | EPIDEMIOLOG | G-EPIDEMIOLOG | L844 | 8000 | UJ14 w.282-287 | `E01-W05-001_EPIDEMIOLOG_v01.mp3` | RG-12 |
-| E01-P4-001 | VERA | G-VERA-P4 | L901 | 1000 | UJ15 w.304 | `E01-P4-001_VERA_v01.mp3` | PL (ECHO-319), RG-06, W-051-5, UJ w toku |
+| E01-P4-001 | VERA | G-VERA-P4 | L901 | 1200 (SZACUNEK, ECHO-359; było 1000) | UJ15 w.304 | `E01-P4-001_VERA_v01.mp3` („To było moje.”; nowe nagranie do wykonania) | PL (ECHO-319), RG-06, W-051-5, UJ w toku |
 | E01-S09-001 | KAROLINA | G-KAROLINA | L938 | 5400 | UJ16 w.318 | `E01-S09-001_KAROLINA_v01.mp3` |  |
 | E01-S09-002 | KAROLINA | G-KAROLINA | L943 | 500 | UJ16 w.319 | `E01-S09-002_KAROLINA_v01.mp3` |  |
 | E01-S09-003 | MARTA | G-MARTA | L946 | 500 | UJ16 w.320 | `E01-S09-003_MARTA_v01.mp3` |  |

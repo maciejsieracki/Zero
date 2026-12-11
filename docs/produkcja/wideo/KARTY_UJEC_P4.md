@@ -11,7 +11,7 @@ ust z realnego audio `docs/produkcja/wideo/E01_ujecia_dopasowane_do_audio.md` (T
 VERA_P4_52 — 7 widoków; powiększenia M18 `glowny`, `widok_E`, `widok_S`, `widok_W`, M19 `glowny`, `widok_S`, `widok_W`).
 Ten plik niczego nie generuje i nic nie kosztuje.
 
-Sekwencja ma 18 ujęć i JEDNĄ kwestię (K01 „Moje.”, UJ15-12). Jedyna postać w kadrze: Vera (ok. 52 lata). Nikt inny.
+Sekwencja ma 18 ujęć i JEDNĄ kwestię (K01 „To było moje.”, UJ15-12; ECHO-359, było: „Moje.”). Jedyna postać w kadrze: Vera (ok. 52 lata). Nikt inny.
 
 ## A0. Przegląd po produkcji scen 0–6 i wstawki T−10 (ZERO-E01-UJECIA-014, 2026-12-07)
 
@@ -56,7 +56,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 | Laboratorium: „Vera przy stanowisku”, 3E „siedzi”; na M19 przy stanowisku NIE MA krzesła ani taboretu | taboret laboratoryjny dodany na pierwszej klatce UJ15-14 (Seedream); Vera siedzi na nim od pierwszej klatki (nie siada w kadrze) | S2-L: siadanie bez mebla; dodatki sc. 02: „rekwizyt z akcji nie ma go na widoku miejsca” |
 | Tablica „po PRAWEJ od stanowiska” (PROPOZYCJA planu) | wg M19: tablica na tylnej ścianie pod oknem, na LEWO od stanowiska (patrząc z `glowny`); w UJ15-14…17 poza kadrem (ZAŁOŻENIE planu PC-05 zachowane) | dodatki sc. 02: wybrać widok, na którym rekwizyt jest |
 | Deszcz: w planie od UJ15-10 (UJ15-01…09: BRAK DANYCH, LK-06, Q-05) | na KAŻDYM widoku M18 za oknem pada deszcz → deszcz widoczny przez szybę od UJ15-01 (wariant Q-05 B); dźwięk deszczu bardzo cichy w 01–09, wyraźny przy oknie 10–13. Do potwierdzenia | §10: czego nie ma na referencji, tego słowo nie usunie (usunięcie = nowe referencje) |
-| UJ15-12 okno mowy 1,5–2,5 s (tempo 1,0 słowa/s — ZAŁOŻENIE planu) | okno 1,00–1,68 (mowa netto 0,68 s z realnego pliku); klip 5 s; „one short whispered word, mouth moves only about 0.7 s” | S2-D: okno z mowy netto, nie z założonego tempa |
+| UJ15-12 okno mowy 1,5–2,5 s (tempo 1,0 słowa/s — ZAŁOŻENIE planu) | okno 1,00–2,20 (ECHO-359: „To było moje.”, mowa ok. 1,2 s — SZACUNEK do pomiaru po nowym nagraniu; było 1,00–1,68, mowa netto 0,68 s „Moje.”); klip 5 s; „one short whispered phrase, mouth moves only about 1.2 s” | S2-D: okno z mowy netto, nie z założonego tempa |
 | UJ15-04, -05, -08, -11, -17: 3 s | generować 4 s (minimum generatora), przyciąć w montażu do 3 s | §9: czasy klipu całkowite, min. 4 s |
 | UJ15-14 dźwięk „cichy szum wentylacji (PROPOZYCJA wg DZW L10)” | bez szumu wentylacji: cisza nocnego laboratorium + jedynie klawiatura (DZW L32) | dodatki sc. 02: tło z buczeniem w paśmie < 200 Hz |
 | Ubiór „szara bluzka akademicka”, „krótkie włosy” (RZ-05) | opis z obrazów `VERA_P4_52_*` (sek. 2); na widoku `widok_S` gabinetu na biurku stoi MONITOR stacjonarny zamiast laptopa → `widok_S` tylko jako nieostre tło ściany z drzwiami; w każdym prompcie „only a laptop on the desk, no desktop monitor” | dodatki sc. 02: opis stroju z referencji; rekwizyty znikają/podmieniają się |
@@ -262,18 +262,20 @@ no desktop monitor, the door in the background is CLOSED”.
 - **Montaż:** 3 s.
 - **NIGDY:** odbicie postaci w szybie; ludzie; napisy, szyldy, flagi; ruch kamery.
 
-### UJ15-12 — „Moje.” (okno Very) — 5 s
+### UJ15-12 — „To było moje.” (okno Very) — 5 s
 - **Kadr:** plan zbliżony (głowa i ramiona), ustawienie D: Vera w lewej połowie kadru, profil / 3/4 w PRAWO (`_profil_prawo`,
   `_3_4_prawo`), patrzy przez szybę; prawą krawędź kadru zajmuje okno z kroplami deszczu; tło: nieostre biurko i regały.
   Kamera statyczna. Referencja miejsca: widok A/D (sek. 5, pkt 2).
 - **Start:** = koniec UJ15-10 (stoi przed oknem, ręce opuszczone — poza kadrem).
-- **Sekunda po sekundzie:** 0–1,0 patrzy w deszcz, nieruchoma, krótki wdech nosem ok. 0,6; 1,00–1,68 **szepcze jedno słowo**
-  do siebie, wargi ledwie się rozchylają, wzrok zostaje na mieście; 1,7–3,0 usta zamknięte, powolny wydech nosem, powieki
-  opadają o ułamek; 3,0–5,0 bez ruchu, patrzy dalej.
-- **Okno ust:** Vera 1,00–1,68 (E01-P4-001, mowa netto 0,68 s; plik 0,68 s, mowa 0,00–0,68). W prompcie: „one short whispered
-  word, mouth moves only about 0.7 s, Vera (voice of Audio 1)”.
-- **Napis** „Moje.” — brak: Vera mówi po polsku (ECHO-319; było: napis w montażu, plan sek. 6.3).
-- **Montaż:** plan 4 s — np. 0–4,0 (1,0 s przed słowem, 2,3 s ciszy po nim; plan zakładał 1,5 / 1,5 — przesunięcie granic
+- **Sekunda po sekundzie:** 0–1,0 patrzy w deszcz, nieruchoma, krótki wdech nosem ok. 0,6; 1,00–2,20 **szepcze jedno zdanie**
+  do siebie, wargi ledwie się rozchylają, wzrok zostaje na mieście; 2,2–3,5 usta zamknięte, powolny wydech nosem, powieki
+  opadają o ułamek; 3,5–5,0 bez ruchu, patrzy dalej. (ECHO-359: wydech i cisza przesunięte o ok. 0,5 s względem wersji
+  „Moje.” — 1,7–3,0 / 3,0–5,0; wdech ok. 0,6 przed oknem bez zmiany.)
+- **Okno ust:** Vera 1,00–2,20 (E01-P4-001 „To było moje.”, mowa ok. 1,2 s — SZACUNEK, do pomiaru po nowym nagraniu; było
+  1,00–1,68, mowa netto 0,68 s „Moje.”). W prompcie: „one short whispered phrase, mouth moves only about 1.2 s, Vera
+  (voice of Audio 1)”.
+- **Napis** „To było moje.” — brak: Vera mówi po polsku (ECHO-319; było: napis w montażu, plan sek. 6.3).
+- **Montaż:** plan 4 s — np. 0–4,0 (1,0 s przed zdaniem, 1,8 s ciszy po nim; plan zakładał 1,5 / 1,5 — przesunięcie granic
   bez kosztów).
 - **Dźwięk:** deszcz o szybę; szept bez pogłosu.
 - **Koniec:** stoi przy oknie, patrzy w prawo.
@@ -361,7 +363,7 @@ no desktop monitor, the door in the background is CLOSED”.
    (tytuł, przypis, sekwencja, „Adam.”) wstawiana w montażu (PIL/ffmpeg, 0 USD).
 6. **Widok przez szybę UJ15-11:** wycinek okna z `M18…glowny` jako referencja (0 USD); sprawdzić, czy widok miasta nie ma
    napisów ani flag i czy wieża nie kojarzy się z innym miastem niż Oslo (rejestr: treść z innego kraju na referencji).
-7. **Odsłuch E01-P4-001 „Moje.”** (0,68 s) — długość pliku nie jest podejrzana (jedno słowo), ale do sprawdzenia przez
+7. **Odsłuch E01-P4-001 „To było moje.”** (nowe nagranie po ECHO-359; stary plik „Moje.” 0,68 s nieaktualny) — długość do sprawdzenia przez
    właściciela: język pliku — ZAMKNIĘTE: po polsku (ECHO-319; było: SCEN L900 po norwesku z napisami) — i czy to SZEPT („bardzo cicho”).
 
 Brakujące referencje: widok gabinetu z boku biurka (pkt 2); taboret w laboratorium (pkt 4); zbliżenia ekranów i tablicy

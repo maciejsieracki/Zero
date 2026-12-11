@@ -751,12 +751,12 @@
    "scene": "WSTAWKA MEDIALNA T-5",
    "comment": "EPIDEMIOLOG / Aleksandra AGK - Calm & Warm / cel 8000 ms",
    "previous_text": "Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.",
-   "next_text": "Moje."
+   "next_text": "To było moje."
   },
   {
    "id": "E01-P4-001",
    "voice_id": "C8ZVSJxcymeT86xT429O",
-   "text": "[whispering, very quiet, barely voiced] Moje.",
+   "text": "[whispering, very quiet, barely voiced] To było moje.",
    "model": "eleven_v4",
    "settings": {
     "stability": 0.5,
@@ -764,7 +764,7 @@
    },
    "language_code": "pl",
    "scene": "SCENA P4",
-   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1000 ms",
+   "comment": "VERA / Luiza - Crisp, Rich and Expressive / cel 1200 ms",
    "previous_text": "Śmiertelność u mężczyzn -- we wszystkich udokumentowanych przypadkach -- jest bliska stuprocentowej. Wirus rozpoznaje sekwencję chromosomu Y. Nie mamy leczenia przyczynowego. Pracujemy.",
    "next_text": "Michał mówi, że jego tata jest w szpitalu od wczoraj."
   },

@@ -1775,9 +1775,9 @@ Potem wstaje. Podchodzi do okna.
 Oslo w deszczu. Jej miasto. Jej okno.
 
   VERA (do siebie, bardzo cicho)
-  Moje.
+  To było moje.
 
-Jedno słowo.
+Jedno zdanie.
 
 Stoi przy oknie. Deszcz pada.
 
