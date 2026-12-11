@@ -1,0 +1,49 @@
+{
+ "wejscie_v1": "wyniki/przejecie/UJ8-18_START_5.5_r3_lokalny.png",
+ "sha256_wejscia_v1": "dd95b3e5833c2ca6a91321b31b765548dc90e1a7adddca4b0447963cb8eb5175",
+ "wynik": "wyniki/przejecie/UJ8-18_START_5.5_r3_lokalny_v2.png",
+ "sha256_wyniku": "6a15495bca6bf23d7014157d5027e29f25c917cf7db9620d6d59d02c81f24a1b",
+ "metoda": "oko: tecz owka -2 px + biel; polka: tekstura wzdluz polki (inpainting); nogawka: sciemnienie reszty paska",
+ "polka": {
+  "metoda": "inpainting TELEA + faktura oryginalu",
+  "maska_px": 291
+ },
+ "pikseli_zmienionych_wzgledem_v1": 2684,
+ "bbox_zmian": [
+  1513,
+  374,
+  1779,
+  957
+ ],
+ "podzial": {
+  "oko": {
+   "pikseli": 21,
+   "bbox": [
+    1553,
+    374,
+    1559,
+    376
+   ]
+  },
+  "polka": {
+   "pikseli": 430,
+   "bbox": [
+    1752,
+    657,
+    1779,
+    678
+   ]
+  },
+  "nogawka": {
+   "pikseli": 2233,
+   "bbox": [
+    1513,
+    612,
+    1539,
+    957
+   ]
+  }
+ },
+ "poza_bbox_zmian": 0,
+ "koszt_usd": 0
+}
