@@ -213,6 +213,8 @@ krzesełka dziecięcego, bez dotykania go.
 
 **Elementy stałe kuchni wg przyjętych klatek** [SC7-WIDEO-05: dopisane; ECHO-290/291, SC7_ZAMKNIECIE.md; zasada: układ mebli, okna, zasłony, kolory stałe, drobiazgi mogą się różnić]: czarny czajnik i garnek na kuchence ze spiralnymi palnikami; półka z deskami do krojenia na lewej ścianie; kremowa lodówka z mosiężną klamką; obraz w ramie i okrągły czerwony gobelin na tylnej ścianie; przejście w drewnianej futrynie; wysoki kredens z otwartymi półkami z pościelą; okno z białą firanką i ciemnobrązową zasłoną, widok na dachy w dzień; zlew z szafką i kosz na śmieci; parkiet z dywanikiem; okrągły stół (talerz, kubek, kartki). Kolor garnka i liczba kartek różnią się między klatkami (wyposażenie dodatkowe) — w poleceniu „jak w pierwszej klatce”.
 
+**[ECHO-380, korekta ścian kuchni; rzut v2 `media/E01_sc7/pokoje/POKOJ_KUCHNIA_sc7_v2.md`]:** szafka przy lewej ścianie jest PROSTA (bez narożnika, L i skosu) i stoi ok. 0,6 m od lodówki; lodówka w rogu przy ścianie jest w pełni widoczna, nic jej nie zasłania; kredens ma widoczne drzwiczki; krzesełko dziecięce i okrągły stół z trzema krzesłami są w kadrach z ich widocznością wg rzutu v2 (w kadrze KA stół w dolnym prawym rogu). Klatki startowe UJ8-24 i UJ8-28 do regeneracji wg tego rzutu.
+
 **Stanowiska kamery w kuchni:** **KA** — plan ogólny jak `M10_mirrored.png` [PORZADKI-sc7-sc8-01: było „jak `glowny_lustro`”], ale kamera ok. 1,5 m dalej (kuchenka cała w kadrze,
 nikt przy samej kamerze; sek. 5); **KB** — od strony okna/zlewu, ok. 45° w prawo od KA, na stół i przejście (tło: kredens,
 przejście); **KC** — od strony stołu na kuchenkę (tło: lodówka, półka, ściana). **Oś akcji kuchni:** Vera przy kuchence po
@@ -499,6 +501,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
 - **Dźwięk:** lekki bieg dziecka (bieg — wyjątek od zasady „bez kroków”; z klatek), zabawa z pokoju cichnie.
 - **Koniec:** = ostatnia klatka; Marka nie ma.
 - **NIGDY:** Aga nie biegnie przez stół, krzesła ani krzesełko; nie dotyka kuchenki; drzwi w głębi zamknięte.
+- **Korekta ECHO-380:** klatka startowa UJ8-24 wg rzutu v2: prosta szafka, wolna lodówka, kredens z drzwiczkami, stół z trzema krzesłami w dolnym prawym rogu; nic poza tym nie zmienia karty.
 
 ### UJ8-25 — „Mamma! Pappa powiedział, że możemy jutro do parku!” (okno Agi) — 7 s
 - **Kadr:** KC szerzej (zbliżona dwójka): Vera LEWA (przy kuchence, łyżka w prawej ręce), Aga PRAWA (niższa, patrzy w górę na
@@ -542,6 +545,7 @@ boxes and arrows, no letters, no numbers”), zakaz muzyki i logo.
   musi się skończyć przed mową). Aga: usta zamknięte do 4,2 s, potem śmiech (osobny dźwięk — sek. 5).
 - **Okno ust — aktualizacja ECHO-213, 2026-12-09 (sygnał, A0.4):** E01-P2-018: było 2,30–4,13 → jest **2,31–4,15** (s sceny 135,10–136,94; pauzy w klipie: 3,17–3,43).
 - **NIGDY:** dziecko nie wisi w powietrzu bez podparcia; nie przenika przez jego ręce.
+- **Korekta ECHO-380:** tło klatki startowej wg rzutu v2 (prosta szafka, wolna lodówka, kredens z drzwiczkami, stół z krzesłami). Uwaga: ECHO-372 P25 = B (Vera w kadrze przy gotowaniu) obowiązuje; geometria klatki to KA, a karta mówi KB, rozstrzyga FC.
 
 ### UJ8-29 — troje w jednym kadrze (bez mowy) — 4 s
 - **Kadr:** KA, plan ogólny (kluczowy kadr OPIS L74): Vera LEWA przy kuchence z łyżką w prawej ręce; Marek z Agą na rękach
