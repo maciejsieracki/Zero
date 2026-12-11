@@ -29,6 +29,7 @@ REF = {   # id -> (plik, rola EN)
     'UJ810_OKNA': (RP + 'WYC_UJ8-10_okna.png', 'accepted frame, window part only: take ONLY the proportion of the narrow pillar to the windows'),
     'K2_DB': (RP + 'WYC_K2_drzwi_blat.png', 'laboratory crop of the door wall and the bench at the right (lamp table, chairs, ONE brown door): ' + LAYOUT),
     'K4_POKOJ': (RP + 'WYC_K4_pokoj.png', 'laboratory crop looking at the door wall (windows at the left, lamp table, chairs, bench at the right): ' + LAYOUT),
+    'K4_DRZWI_BK': (RP + 'WYC_K4_okno_drzwi_bez_krzesel.png', 'laboratory crop: edge of the window, plain wall and the door, cut above the chairs, so it shows NO chairs and no furniture at all: ' + LAYOUT),
     'K4_DRZWI': (RP + 'WYC_K4_okno_drzwi.png', 'laboratory crop: edge of the window, plain wall and the door: ' + LAYOUT),
     'M09_GLOWNY': (MI + 'M09_UW_LABORATORIUM_TABLICA_glowny.jpg', 'laboratory room as seen from the middle, the layout authority, wins over wording: blackboard on the back wall, two chairs under it, windows ONLY on the right of that wall, bench with lamp at the left; copy its left-right layout, not its chalk sticks'),
     'M09_TAB_A': (RP + 'WYC_M09_tablica_A.png', 'blackboard in state A with its wooden frame and ledge: copy the chalk schematic and the frame; no people'),
@@ -114,6 +115,15 @@ ROOM = {
                'the laboratory bench with drawers and ONE lamp stands ONLY along the west wall, the right-hand wall in this view, about one and a half metres from the chairs to the bench, '
                'ONE loose pile of paper on it; two tall windows with ONE narrow pillar in the left-hand wall, a small lamp table under them; '
                'the plain back wall has ONE closed brown door, lever handle on the right of the leaf, hinges on the left, and no window.'),
+    'lab_K4_11': ('ROOM (the room crop wins): blackboard behind the camera; ONE white and ONE yellow chalk stick in the whole room, none in view; '
+                  'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it: the only chairs in the room are the two the characters sit on; '
+                  'the wall and floor right of Marek are empty up to the bench end; '
+                  'the bench with ONE lamp stands ONLY along the west wall, about one and a half metres from the chairs to the bench; '
+                  'windows in the left-hand wall; ONE closed brown door in the back wall.'),
+    'lab_K2_18': ('ROOM (the room crop wins): the blackboard is outside this frame, no chalk in view; exactly ONE yellow chalk, exactly ONE white chalk: ONE white and ONE yellow chalk stick in the whole room; '
+                  'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; two chairs in total in the room; '
+                  'the bench with ONE lamp stands ONLY along the west wall, the right-hand wall here, about one and a half metres from the chairs to the bench; '
+                  'two tall windows with ONE narrow pillar at the left of the door; ONE closed brown door in the middle of the back wall.'),
     'kit': ('ROOM: a small old kitchen; electric stove with black spiral coil burners at the left, ONE pot WITH lid and ONE black enamel kettle; no range hood, no wall cabinets, no gas burners; a wooden counter, a cream fridge, a green child high chair '
             '(always EMPTY and untouched), a doorway without a door, a wooden dresser, a window with a net curtain and a sink at the right, and a round table '
             'with three chairs; the far hallway door stays closed.'),
@@ -262,13 +272,15 @@ f('UJ8-08_START', 'B', 'lab', 'K2', ['K2_SZ', 'UJ810_OKNA', 'VERA', 'MAREK'], 'V
   'white arrow and yellow check between the two central rectangles. The chalk ledge holds ONLY one large white chalk stick, one yellow chalk stick and ONE sponge, whatever image 1 shows: no small white chalk pieces, no second sponge, the rest of the ledge is bare and empty.',
   'high heels, board in state A, chairs against the window wall, third chair, extra chalk, second sponge',
   roomk='lab_K2_08')
-f('UJ8-11_START', 'B', 'lab', 'K4', ['K4_DRZWI', 'VERA', 'MAREK'], 'VM',
+f('UJ8-11_START', 'B', 'lab', 'K4', ['K4_DRZWI_BK', 'VERA', 'MAREK'], 'VM',
   'SHOT: close two-shot, straight on, of the two seated on plain wooden chairs facing the camera. Vera frame-LEFT looks frame-RIGHT at Marek with soft eyes, '
   'lips together in a calm straight line. Marek frame-RIGHT looks at the blackboard just above the lens, '
   'neutral face, mouth closed. THE DOOR is in the LEFT half of the frame behind Vera: ONE dark-brown wooden door in a matching frame, to the '
-  'right of the window, with a clear strip of plain wall between window and door frame; its hinge edge about a quarter of the frame width from the left edge, partly hidden behind Vera, '
-  'the lever handle visible in the gap between the two heads; closed. Behind Marek, in the whole right half, only plain warm painted wall, no window, no door.',
-  'door in the right half, patched lips, second door, window in the right half, blackboard')
+  'right of the window, with a strip of plain wall between window and door frame; hinge edge about a quarter of the frame width from the left edge, partly hidden behind Vera, '
+  'lever handle in the gap between the two heads; closed. Behind Marek, the whole right half is plain warm painted wall. '
+  'The only chairs in the room are the two the characters sit on; the wall and floor right of Marek are empty up to the bench end.',
+  'door in the right half, patched lips, second door, window in the right half, blackboard, third chair, fourth chair',
+  roomk='lab_K4_11', uwaga='r2: wycinek K4 bez krzesel (WYC_K4_okno_drzwi_bez_krzesel), fraza o dwoch krzeslach (EVAL_UJ8-11_START_r1)')
 f('UJ8-13_START', 'B', 'lab', 'K2', ['K2_OKNO_FILAR', 'MAREK'], 'M',
   'SHOT: tight close-up of Marek alone from the chest up, seated, three-quarter view, looking frame-LEFT and up at the blackboard, which is outside the frame on the left. Quiet, '
   'warm face, mouth closed. The frame is tight: behind him only the window wall, two night windows with ONE narrow pillar between them, and plain wall, as in image 1; '
@@ -293,10 +305,12 @@ f('UJ8-16_START', 'B', 'lab', 'K2', ['K2_DB', 'VERA', 'MAREK'], 'VM',
   'neither stands against the board. Matter-of-fact face.', 'high heels, chairs against the board, third chair, extra chalk',
   uwaga='pierwsza do proby w paczce B (plan)')
 f('UJ8-18_START', 'B', 'lab', 'K2', ['K2_DB', 'VERA', 'MAREK'], 'VM',
-  'SHOT: medium shot: Marek stands frame-RIGHT at the laboratory bench, holding the pile of papers in his LEFT hand, sharp paper edges, his head turned toward '
-  'the door; in the depth of the frame, in the centre, Vera stands small, seen from behind, about one and a half metres in front of the CLOSED plain wooden '
-  'door (lever handle on the right of the leaf, hinges on the left); her hip and legs are fully visible. The lamp table stands in front of the windows, '
-  'beside it exactly TWO empty chairs.', 'brown patch on Vera, hands without fingers, door open, third chair, second door, window in the door wall')
+  'SHOT: medium shot: Marek stands frame-RIGHT at the laboratory bench, holding the pile of papers in his LEFT hand, his head turned toward '
+  'the door; Vera stands in the exact centre of the background, small, seen from behind, back to the camera, facing the door, about one and a half metres in front of the CLOSED plain wooden '
+  'door (lever handle on the right of the leaf, hinges on the left); her hip and legs are fully visible. The windows are at the left of the door, no window behind her. '
+  'The lamp table stands in front of the windows, beside it exactly TWO empty chairs, two chairs in total.',
+  'brown patch on Vera, door open, third chair, second door, Vera at the windows, Vera facing the camera, chalk, second yellow chalk',
+  roomk='lab_K2_18', uwaga='r2: Vera w centrum tla ok. 1,5 m przed drzwiami, plecami do kamery; jedna zolta i jedna biala kreda; dwa krzesla lacznie (EVAL_UJ8-18_START_r1)')
 for _z in F:   # paczka B: uklad pokoju i swiatlo wg baz K2/K4 (okna i drzwi tylko tam, gdzie je ma baza)
     if _z['paczka'] == 'B':
         _z.setdefault('light', 'lab_B')

@@ -26,6 +26,7 @@ CROPS = {
                         'przyjety UJ8-10: tylko proporcja filara do okien (UJ8-04), bez twarzy'),
     'WYC_K4_pokoj': (M09 + 'K4_v3.jpg', (200, 120, 2440, 1380), 'lab K4: okna z lewej, stolik, krzesla, drzwi, blat z prawej (UJ8-08, -15 S, -16, -18)'),
     'WYC_K4_okno_drzwi': (M09 + 'K4_v3.jpg', (640, 200, 1910, 914), 'lab K4: skraj okna, sciana i drzwi (UJ8-11)'),
+    'WYC_K4_okno_drzwi_bez_krzesel': (M09 + 'K4_v3.jpg', (640, 200, 1689, 790), 'lab K4: okno, sciana i drzwi, przyciete nad siedziskami krzesel (UJ8-11 r2)'),
     'WYC_M09_tablica_A': (M09 + 'glowny.jpg', (430, 200, 1510, 808), 'tablica w stanie A z pólka (UJ8-01)'),
     'WYC_M09_blat': (M09 + 'glowny.jpg', (0, 520, 640, 880), 'blat z szufladami i lampa (UJ8-16, -18)'),
     'WYC_M10_kuchnia_blizej': ('media/grafika_seedream/E01_sc7_sc8/ref_pochodne/M10_mirrored.png', (0, 120, 2000, 1245),

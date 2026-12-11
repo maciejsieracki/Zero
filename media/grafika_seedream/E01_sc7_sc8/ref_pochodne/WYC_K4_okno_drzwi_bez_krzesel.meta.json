@@ -1,0 +1,20 @@
+{
+ "plik": "media/grafika_seedream/E01_sc7_sc8/ref_pochodne/WYC_K4_okno_drzwi_bez_krzesel.png",
+ "pochodna": true,
+ "zrodlo": "media/referencje/miejsca/M09_UW_LABORATORIUM_TABLICA_K4_v3.jpg",
+ "sha256_zrodla": "7bc14ee78db8e66c96e41b5ec9d750968263ad3a295237ef0abcc0556ba292c8",
+ "ramka_x0_y0_x1_y1": [
+  640,
+  200,
+  1689,
+  790
+ ],
+ "rozmiar": [
+  1049,
+  590
+ ],
+ "operacja": "PIL crop, bez skalowania, PNG bezstratnie; 0 USD",
+ "po_co": "lab K4: okno, sciana i drzwi, przyciete nad siedziskami krzesel (UJ8-11 r2)",
+ "decyzja": "ECHO-279, PLAN-sc7-sc8-PRZEJECIE (P0); ECHO-260 (ponowne uzycie referencji)",
+ "sha256": "6f33a0a5d36cb93ebc495dfa78ba97ca4da71484c77ff75d457d74f68ce5d5ac"
+}
