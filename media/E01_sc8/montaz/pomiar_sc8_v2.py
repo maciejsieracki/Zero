@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""Pomiar filmu sceny 8 v2 (0 USD): dlugosci, ebur128, przestery, luki, kolejnosc kwestii, synchronizacja z ruchem ust.
+Niezaleznie od skryptu montazu: ruch ust wykrywany OD NOWA na klatkach gotowego filmu (ROI ust, proxy ciemnych pikseli lub
+roznicy klatek), poczatek kwestii z sciezki mowy (stem) i z dzwieku filmu. Zapis: media/E01_sc8/montaz/pomiar_sc8_v2.json (os v5; 008 liczona do poczatku drugiej frazy)
+Uzycie: python3 -I media/E01_sc8/montaz/pomiar_sc8_v2.py [FILM.mp4]"""
+import json, os, re, subprocess, sys, tempfile
+import numpy as np
+from PIL import Image
+ROOT = subprocess.run(['git', 'rev-parse', '--show-toplevel'], capture_output=True, text=True,
+                      cwd=os.path.dirname(os.path.abspath(__file__))).stdout.strip()
+os.chdir(ROOT)
+sys.path.insert(0, 'media/audio_scen/E01')
+import wspolne_audio as W  # noqa: E402
+FILM = sys.argv[1] if len(sys.argv) > 1 else 'media/E01_sc8/montaz/E01_SCENA08_v2_z_dzwiekiem.mp4'
+OS = json.load(open('media/audio_scen/E01/E01_SCENA08_os_v5.json', encoding='utf-8'))
+SR, FPS = 48000, 24
+run = lambda c: subprocess.run(c, capture_output=True, text=True)
+R = {}
+# 1) dlugosci
+pr = json.loads(run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,duration,width,height,r_frame_rate,nb_frames,sample_rate,channels',
+                     '-show_entries', 'format=duration,size', '-of', 'json', FILM]).stdout)
+v = [s for s in pr['streams'] if s['codec_type'] == 'video'][0]; a = [s for s in pr['streams'] if s['codec_type'] == 'audio'][0]
+R['dlugosci'] = dict(obraz_s=float(v['duration']), audio_s=float(a['duration']), klatek=int(v['nb_frames']), kontener_s=float(pr['format']['duration']),
+                     roznica_ms=round((float(v['duration']) - float(a['duration'])) * 1000, 1), rozmiar_MB=round(int(pr['format']['size']) / 1048576, 2),
+                     wideo=f"{v['width']}x{v['height']} {v['r_frame_rate']}", audio=f"{a['sample_rate']} Hz, {a['channels']} kan.")
+# 2) audio filmu
+x = W.load(FILM, mono=False)      # [n,2]
+mono = x.mean(1)
+o = run(['ffmpeg', '-hide_banner', '-nostats', '-i', FILM, '-af', 'ebur128=peak=true', '-f', 'null', '-']).stderr
+R['ebur128'] = dict(I_LUFS=float(re.findall(r'I:\s+(-?[\d.]+) LUFS', o)[-1]), LRA=float(re.findall(r'LRA:\s+(-?[\d.]+) LU', o)[-1]),
+                    TP_dBTP=float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', o)[-1]))
+R['przestery'] = dict(probki_ge_0_999=int((np.abs(x) >= 0.999).sum()), szczyt_probki_dBFS=round(float(20 * np.log10(np.abs(x).max())), 2))
+# lag film vs miks (kontrola synchronizacji audio=obraz): korelacja na obwiedni 10 ms
+mix = W.load(OS['pliki']['mix'])
+n = min(len(mix), len(mono)); e1 = W.frames_db(mix[:n]); e2 = W.frames_db(mono[:n])
+lags = range(-10, 11); cc = [float(np.corrcoef(e1[max(0, l):len(e1) + min(0, l)], e2[max(0, -l):len(e2) - max(0, l)])[0, 1]) for l in lags]
+R['lag_film_vs_miks_ms'] = int(list(lags)[int(np.argmax(cc))] * 10)
+# 3) mowa: LUFS na oknach mowy (sciezka mowy i dzwiek filmu), kolejnosc kwestii
+stem = W.load(OS['pliki']['stemy']['mowa'])
+tmp = tempfile.mkdtemp()
+def lufs_okna(sig, okna, stereo_corr):
+    af = 'aselect=' + "'" + '+'.join(f'between(t,{a_},{b_})' for a_, b_ in okna) + "',asetpts=N/SR/TB"
+    p = os.path.join(tmp, 's.wav'); W.write_wav(p, sig, codec='pcm_f32le')
+    r = run(['ffmpeg', '-nostats', '-i', p, '-af', af + ',ebur128=peak=true', '-f', 'null', '-']).stderr
+    return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', r)[-1]) + stereo_corr
+okna = [(k['mowa_od_s'], k['mowa_do_s']) for k in OS['kwestie']]
+R['mowa_lufs'] = dict(sciezka_mowy_stereo_rownowaznik=round(lufs_okna(stem, okna, 3.01), 2), dzwiek_filmu_na_oknach_mowy=round(lufs_okna(mono, okna, 0.0) if False else lufs_okna(x.mean(1), okna, 0.0), 2),
+                      cel='-20,5 +-1 (ECHO-199); kwestie z korekta -1,5 dB (cicho): 003, 008')
+# film stereo: mono=L=R => ebur na dwoch kanalach; liczymy na stereo
+p = os.path.join(tmp, 'st.wav'); W.write_wav(p, x, codec='pcm_f32le')
+af = 'aselect=' + "'" + '+'.join(f'between(t,{a_},{b_})' for a_, b_ in okna) + "',asetpts=N/SR/TB"
+rr = run(['ffmpeg', '-nostats', '-i', p, '-af', af + ',ebur128=peak=true', '-f', 'null', '-']).stderr
+R['mowa_lufs']['dzwiek_filmu_na_oknach_mowy'] = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', rr)[-1])
+kw = []
+for k in OS['kwestie']:
+    a0, b0 = k['mowa_od_s'], k['mowa_do_s']
+    seg = (np.stack([stem, stem], 1))[int(a0 * SR):int(b0 * SR)]
+    pp = os.path.join(tmp, 'k.wav'); W.write_wav(pp, np.concatenate([np.zeros((SR // 2, 2), np.float32), seg, np.zeros((SR // 2, 2), np.float32)]), codec='pcm_f32le')
+    ro = run(['ffmpeg', '-nostats', '-i', pp, '-af', 'ebur128=peak=true', '-f', 'null', '-']).stderr
+    kw.append(dict(id=k['id'], I_LUFS_stereo=float(re.findall(r'I:\s+(-?[\d.]+) LUFS', ro)[-1]), TP_dBTP=float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', ro)[-1])))
+R['kwestie_poziomy'] = kw
+sg = W.speech_segments(stem); m = []
+for a_, b_ in sg:
+    if m and a_ - m[-1][1] < 0.12: m[-1][1] = b_
+    else: m.append([a_, b_])
+R['kolejnosc'] = dict(oczekiwana=[k['id'] for k in OS['kwestie']], liczba_odcinkow_mowy_w_stemie=len(m),
+                      odcinki_s=[[round(a_, 2), round(b_, 2)] for a_, b_ in m],
+                      kwestie_rosnaco=all(OS['kwestie'][i]['mowa_od_s'] < OS['kwestie'][i + 1]['mowa_od_s'] for i in range(7)),
+                      bez_nakladania=all(OS['kwestie'][i]['mowa_do_s'] < OS['kwestie'][i + 1]['mowa_od_s'] for i in range(7)))
+R['przerwy_kwestii_s'] = [round(OS['kwestie'][i + 1]['mowa_od_s'] - OS['kwestie'][i]['mowa_do_s'], 2) for i in range(7)]
+# 4) luki (ciche): ramki 10 ms ponizej -50 dBFS dluzsze niz 0,3 s w dzwieku filmu
+db = W.frames_db(mono); low = db < -50; luki = []; i = 0
+while i < len(low):
+    if low[i]:
+        j = i
+        while j < len(low) and low[j]: j += 1
+        if (j - i) * 0.01 >= 0.3: luki.append([round(i * 0.01, 2), round(j * 0.01, 2)])
+        i = j
+    else: i += 1
+R['luki_ponizej_-50dBFS_ge_0_3s'] = luki
+vd = run(['ffmpeg', '-hide_banner', '-nostats', '-i', FILM, '-af', 'volumedetect', '-f', 'null', '-']).stderr
+R['volumedetect'] = dict(mean_dB=float(re.findall(r'mean_volume:\s+(-?[\d.]+)', vd)[-1]), max_dB=float(re.findall(r'max_volume:\s+(-?[\d.]+)', vd)[-1]))
+# 5) synchronizacja: ruch ust wykryty od nowa na klatkach filmu
+fd = tempfile.mkdtemp()
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', FILM, '-vf', 'fps=24', os.path.join(fd, '%05d.png')], check=True)
+frame = lambda t: Image.open(os.path.join(fd, f'{int(round(t * FPS)) + 1:05d}.png')).convert('RGB')
+ROI = {'E01-S06-001': ((355, 105, 415, 150), 'dark'), 'E01-S06-002': ((525, 130, 575, 175), 'red'),
+       'E01-S06-003': ((440, 235, 550, 310), 'dark'), 'E01-S06-004': ((605, 198, 660, 235), 'diff'),
+       'E01-S06-005': ((305, 165, 375, 215), 'dark'), 'E01-S06-006': ((505, 205, 590, 260), 'diff'),
+       'E01-S06-007': ((285, 165, 360, 225), 'dark'), 'E01-S06-008': ((510, 130, 585, 190), 'dark')}
+def proxy(roi, kind, ts):
+    out = []; prev = None
+    for t in ts:
+        a_ = np.asarray(frame(t).crop(roi)).astype(float)
+        if kind == 'dark': out.append(((a_[:, :, 0] < 140) & (a_[:, :, 1] < 80)).sum())
+        elif kind == 'red': out.append(((a_[:, :, 0] < 150) & (a_[:, :, 1] < 90) & (a_[:, :, 0] - a_[:, :, 1] > 25)).sum())
+        else:
+            g = a_.mean(2); out.append(0.0 if prev is None else np.abs(g - prev).mean()); prev = g
+    return np.array(out, float)
+sync = []
+for k in OS['kwestie']:
+    roi, kind = ROI[k['id']]; t_a = k.get('zakotwiczenie_s', k['mowa_od_s'])
+    u0 = next(u['start_s'] for u in OS['ujecia'] if u['ujecie'] == k['ujecie'])   # okno nie przekracza ciecia ujecia
+    ts = np.arange(max(u0 + 0.02, t_a - 0.9), min(OS['dlugosc_s'] - 0.1, t_a + 1.2), 1 / FPS)
+    s = proxy(roi, kind, ts)
+    if kind == 'diff': base, thr = 0.3, 1.0
+    else:
+        base = float(np.median(s[:max(4, int(0.5 * FPS))])); thr = base + 0.25 * (float(np.percentile(s, 95)) - base)
+    idx = np.where(s > thr)[0]
+    # pierwszy kadr z ruchem ust, po ktorym ruch trwa (>= 3 z 5 kolejnych klatek)
+    on = next((ts[i] for i in idx if (s[i:i + 5] > thr).sum() >= 3), None)
+    sync.append(dict(id=k['id'], ujecie=k['ujecie'], poczatek_mowy_s=t_a, kotwica_druga_fraza=('zakotwiczenie_s' in k and k['zakotwiczenie_s'] != k['mowa_od_s']), koniec_mowy_s=k['mowa_do_s'],
+                     poczatek_ruchu_ust_w_filmie_s=None if on is None else round(float(on), 3),
+                     roznica_start_s=None if on is None else round(t_a - float(on), 3)))
+R['synchronizacja_ust'] = sync
+json.dump(R, open('media/E01_sc8/montaz/pomiar_sc8_v2.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(json.dumps({k: v for k, v in R.items() if k != 'synchronizacja_ust'}, ensure_ascii=False, indent=1))
+for q in sync: print(q)

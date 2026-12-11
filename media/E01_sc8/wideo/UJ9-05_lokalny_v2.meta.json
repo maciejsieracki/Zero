@@ -1,0 +1,24 @@
+{
+ "id": "UJ9-05",
+ "typ": "lokalna poprawka (0 USD): jak v1, szew z przenikaniem 4 klatek",
+ "zrodlo": "UJ9-05.mp4",
+ "zrodlo_sha256": "f14bc1cfa84322e1002cd4cc966a8ffe9a2d988281c61f533789eae458baeac4",
+ "wynik": "UJ9-05_lokalny_v2.mp4",
+ "wynik_sha256": "165abd3ed809a3d1ee9a128d26bf957c958d2149ede4fa9b9c50ca93eff58d70",
+ "parametry": {
+  "czesc_1_klatki_zrodla": "0-110",
+  "czesc_2_klatki_zrodla": "182-216",
+  "przenikanie_klatek": 4,
+  "szew_od_klatki_wyniku": 107,
+  "klatek_wyniku": 142,
+  "dlugosc_s": 5.9167
+ },
+ "wynik_parametry": {
+  "width": 854,
+  "height": 480,
+  "r_frame_rate": "24/1",
+  "duration": "5.916667",
+  "nb_read_frames": "142"
+ },
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314); zrodlo i v1 nietkniete"
+}
