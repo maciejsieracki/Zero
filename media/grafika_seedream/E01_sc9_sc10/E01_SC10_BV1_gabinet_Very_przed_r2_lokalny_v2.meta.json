@@ -1,0 +1,28 @@
+{
+  "klatka": "E01_SC10_BV1_gabinet_Very_przed_r2_lokalny_v2",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV1_lokalny_v2.py",
+  "opis": "drugi retusz: podloga chlodny braz-szary (nizsza chroma, bez fioletu), cien pod biurkiem i krzeslem bez blekitu; obiekty poza maska",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV1_gabinet_Very_przed_r2.png",
+  "wejscie_sha256": "da1767e8d1544ff3b02731b08f49e008ee675b2c662af9b0743a37c74859f18e",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV1_gabinet_Very_przed_r2_lokalny_v2.png",
+  "wyjscie_sha256": "d874ca366ef17f5af752c317c2be9d1c9d85586ccd4e7511ec6560539f7176fc",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV1_gabinet_Very_przed_r2_lokalny_v2_maska.png",
+  "maska_sha256": "e2b4753b21ded33237635340eee19dec470425b52a5dc56ebe46d8874948436a",
+  "bbox_x0y0x1y1": [
+    210,
+    954,
+    2278,
+    1440
+  ],
+  "piksele_maski": 634344,
+  "piksele_zmienione": 611704,
+  "zmienione_poza_maska": 0,
+  "rozmiar": [
+    2560,
+    1440
+  ],
+  "typ": "grading w obszarze podlogi (nie globalny); obiekty wyciete z maski"
+}

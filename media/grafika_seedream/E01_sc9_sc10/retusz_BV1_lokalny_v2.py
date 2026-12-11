@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""V2 (ECHO-315 B): chlodny braz-szary, bez mauve, cien bez blekitu. Tylko BV1.
+Retusz lokalny 0 USD (bez generacji, bez API): BV1 r2 (chlodzenie podlogi/plamy swiatla)
+oraz BV2 r1 (zamalowanie dolnego, trzeciego prostokata po ramce + ten sam grading).
+Uzycie z korzenia repo: python3 -I media/grafika_seedream/E01_sc9_sc10/retusz_BV_lokalny.py
+Oryginaly nie sa ruszane; wyjscia *_lokalny.png + _maska.png + .meta.json."""
+import cv2, numpy as np, json, hashlib
+D = 'media/grafika_seedream/E01_sc9_sc10/'
+def sha(p): return hashlib.sha256(open(p, 'rb').read()).hexdigest()
+
+FLOOR = [(215,1440),(300,1385),(325,1250),(680,965),(1120,962),(1850,1010),(1960,1125),
+         (2010,1135),(2130,1215),(2270,1440)]
+EXCL = [
+ [(1100,1155),(1105,800),(1880,800),(1880,1040),(1855,1040),(1850,1140),(1810,1135),(1810,1040),
+  (1765,1005),(1740,1010),(1700,955),(1600,948),(1480,975),(1385,1040),(1385,1158)],  # biurko + siedzisko/oparcie krzesla
+ [(1478,1000),(1512,1000),(1508,1130),(1495,1180),(1472,1175)],   # krzeslo: noga
+ [(1498,1055),(1625,1090),(1630,1112),(1498,1080)],               # krzeslo: poprzeczka
+ [(1625,1000),(1665,1000),(1665,1180),(1650,1225),(1630,1222),(1622,1100)],  # noga przednia
+ [(1722,1000),(1762,1000),(1760,1150),(1752,1182),(1725,1175)],   # noga prawa
+ [(1590,1010),(1615,1010),(1612,1135),(1595,1135)],               # noga tylna
+ [(1660,1055),(1735,1065),(1735,1095),(1660,1085)],               # poprzeczka prawa
+ [(1765,750),(1790,770),(1765,1005),(1740,1010)],                 # oparcie
+ [(355,1120),(380,1050),(665,1040),(675,1100),(660,1260),(580,1285),(375,1275)],   # pudlo B
+ [(505,985),(530,965),(700,965),(730,1000),(735,1140),(700,1165),(675,1160),(520,1120)],  # walizka
+]
+def fmask(shape, polys, val=255):
+    m = np.zeros(shape[:2], np.uint8)
+    for p in polys: cv2.fillPoly(m, [np.array(p, np.int32)], val)
+    return m
+
+def grade(img):
+    """Chlodzenie podlogi i plamy swiatla; drzwi, biurko, pudla, sciany poza maska."""
+    sh = img.shape
+    reg = fmask(sh, [FLOOR]).astype(np.float32)/255
+    ex = cv2.dilate(fmask(sh, EXCL), np.ones((9, 9), np.uint8)).astype(np.float32)/255
+    a = cv2.GaussianBlur(reg*(1-ex), (0, 0), 3)
+    lab = cv2.cvtColor(img.astype(np.float32)/255, cv2.COLOR_BGR2Lab)
+    L, A, B = lab[..., 0], lab[..., 1], lab[..., 2]
+    lit = np.clip((cv2.GaussianBlur(L, (0, 0), 6) - 58)/20, 0, 1)   # jasna plama od korytarza
+    k = 0.72 - 0.25*lit                                              # skala chromy
+    k = 0.60 - 0.12*lit                      # v2: nizsza chroma, bez offsetow w strone fioletu/blekitu
+    A2 = A*(k*0.88)
+    B2 = B*(k*1.04) - 0.8*lit
+    out = np.dstack([L, A2, B2])
+    out = np.clip(cv2.cvtColor(out, cv2.COLOR_Lab2BGR), 0, 1)*255
+    w = (a*0.92)[..., None]
+    return img.astype(np.float32)*(1-w) + out*w, a
+
+def write(name_in, name_out, out, support, opis, extra):
+    p_out = D+name_out+'.png'; p_m = D+name_out+'_maska.png'; p_j = D+name_out+'.meta.json'
+    import os
+    for p in (p_out, p_m, p_j): assert not os.path.exists(p), p
+    cv2.imwrite(p_out, np.clip(out+0.5, 0, 255).astype(np.uint8))
+    cv2.imwrite(p_m, support)
+    a = cv2.imread(D+name_in+'.png').astype(np.int16); b = cv2.imread(p_out).astype(np.int16)
+    ch = (np.abs(a-b).sum(2) > 0)
+    ys, xs = np.where(support > 0)
+    meta = {"klatka": name_out, "koszt_usd": 0, "generacja": False, "narzedzia": "opencv, numpy",
+        "skrypt": D+"retusz_BV1_lokalny_v2.py", "opis": opis,
+        "wejscie": D+name_in+'.png', "wejscie_sha256": sha(D+name_in+'.png'),
+        "wyjscie": p_out, "wyjscie_sha256": sha(p_out),
+        "maska": p_m, "maska_sha256": sha(p_m),
+        "bbox_x0y0x1y1": [int(xs.min()), int(ys.min()), int(xs.max())+1, int(ys.max())+1],
+        "piksele_maski": int((support > 0).sum()), "piksele_zmienione": int(ch.sum()),
+        "zmienione_poza_maska": int((ch & (support == 0)).sum()),
+        "rozmiar": [int(a.shape[1]), int(a.shape[0])]}
+    meta.update(extra)
+    json.dump(meta, open(p_j, 'w'), indent=2, ensure_ascii=False)
+    print(name_out, meta['piksele_maski'], meta['piksele_zmienione'], meta['zmienione_poza_maska'])
+
+n1 = 'E01_SC10_BV1_gabinet_Very_przed_r2'
+img = cv2.imread(D+n1+'.png')
+o, a = grade(img)
+write(n1, n1+'_lokalny_v2', o, ((a > 0.004)*255).astype(np.uint8),
+  "drugi retusz: podloga chlodny braz-szary (nizsza chroma, bez fioletu), cien pod biurkiem i krzeslem bez blekitu; obiekty poza maska",
+  {"typ": "grading w obszarze podlogi (nie globalny); obiekty wyciete z maski"})
