@@ -1,0 +1,306 @@
+{
+  "klatka": "E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v5",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV134_v5.py",
+  "pipeline_bazowy": "media/grafika_seedream/E01_sc9_sc10/retusz_BV_wspolny_v4.py",
+  "metoda_wzorcowa": "media/grafika_seedream/E01_sc9_sc10/retusz_BV2_v5.py",
+  "opis": "z oryginalu (nie z v4): grading v4 (cel Lab z meta v4) + lokalna miekka korekta scian: zacieki w narozach podniesione ku tlu czystej sciany, luk po plamie swiatla splaszczony osobno na kazdej scianie.",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2.png",
+  "wejscie_sha256": "e949513fb664d2c414e44ea2e9ecd3854cae02cedf3b74049eafae6d1ff5df34",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v5.png",
+  "wyjscie_sha256": "1acce5e92b9f0afca049699926b736e6ee75403368ccb41cbd8e190a104bbd22",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v5_maska.png",
+  "maska_sha256": "5a75e2a9196a676c0091bc4d8c33062da56b30c12439bbf96d9d894322ce29f8",
+  "maska_kodowanie": "255 = powierzchnie, obszar zamalowania i korekty scian; 128 = reszta kadru z lekkim tonem; 0 = bez zmian",
+  "bbox_x0y0x1y1": [
+    0,
+    0,
+    2560,
+    1440
+  ],
+  "piksele_maski_255": 2815441,
+  "piksele_maski_128": 870959,
+  "piksele_poza_maska_0": 0,
+  "piksele_zmienione": 3612132,
+  "zmienione_poza_maska": 0,
+  "korekta_scian_piksele_alfa_gt_0_2": 388354,
+  "srednia_zmiana_v5_wzgledem_v4_w_wykluczeniach_mebli_drzwi_ramek": 0.033,
+  "parametry_v5": {
+    "zacieki": {
+      "zamkniecie": 121,
+      "sigma_tlo": 70,
+      "sila_L": 0.95,
+      "sila_b": 0.95,
+      "tekstura": 0.5,
+      "prog_L": [
+        2.0,
+        6.0
+      ],
+      "rozmycie_maski": 10
+    },
+    "luk": {
+      "sigma_niski": 9,
+      "sigma_tlo": 140,
+      "sila": 0.95,
+      "sila_b": 0.9,
+      "rozmycie_maski": 40
+    },
+    "bramka_L_min": [
+      21,
+      26
+    ],
+    "bramka_L_pas": [
+      32,
+      38
+    ]
+  },
+  "geometria_v5": {
+    "pas_listwy": [
+      8,
+      70
+    ],
+    "scx": [
+      [
+        0,
+        1120
+      ],
+      [
+        1120,
+        2560
+      ]
+    ],
+    "door": [
+      [
+        1896,
+        290
+      ],
+      [
+        2236,
+        260
+      ],
+      [
+        2224,
+        1170
+      ],
+      [
+        1896,
+        1080
+      ]
+    ],
+    "zony": [
+      [
+        0,
+        0,
+        130,
+        130
+      ],
+      [
+        200,
+        150,
+        420,
+        320
+      ],
+      [
+        990,
+        150,
+        1640,
+        500
+      ],
+      [
+        1960,
+        80,
+        2560,
+        520
+      ],
+      [
+        2440,
+        680,
+        2560,
+        860
+      ],
+      [
+        2250,
+        650,
+        2560,
+        1180
+      ],
+      [
+        0,
+        900,
+        700,
+        1300
+      ]
+    ],
+    "extra": [
+      [
+        [
+          1585,
+          265
+        ],
+        [
+          1660,
+          265
+        ],
+        [
+          1660,
+          1100
+        ],
+        [
+          1585,
+          1100
+        ]
+      ],
+      [
+        [
+          1585,
+          265
+        ],
+        [
+          1965,
+          265
+        ],
+        [
+          1965,
+          335
+        ],
+        [
+          1585,
+          335
+        ]
+      ],
+      [
+        [
+          1520,
+          600
+        ],
+        [
+          1570,
+          600
+        ],
+        [
+          1570,
+          680
+        ],
+        [
+          1520,
+          680
+        ]
+      ],
+      [
+        [
+          830,
+          700
+        ],
+        [
+          900,
+          700
+        ],
+        [
+          900,
+          790
+        ],
+        [
+          830,
+          790
+        ]
+      ],
+      [
+        [
+          2200,
+          300
+        ],
+        [
+          2290,
+          300
+        ],
+        [
+          2290,
+          1120
+        ],
+        [
+          2200,
+          1120
+        ]
+      ]
+    ]
+  },
+  "cel_kalibracji_Lab": [
+    [
+      73.36,
+      1.0,
+      8.2
+    ],
+    [
+      55.21,
+      5.0,
+      11.5
+    ]
+  ],
+  "srednia_Lab_probek_v5": {
+    "sciany A": [
+      71.77,
+      0.93,
+      7.74
+    ],
+    "podloga A": [
+      54.28,
+      5.15,
+      11.58
+    ],
+    "sciany B": [
+      73.75,
+      1.13,
+      8.08
+    ],
+    "podloga B": [
+      55.71,
+      4.92,
+      11.45
+    ],
+    "sciany C": [
+      73.69,
+      0.89,
+      8.85
+    ],
+    "podloga C": [
+      55.4,
+      4.74,
+      11.09
+    ]
+  },
+  "dE76_wszystkie_probki": {
+    "sciany A BV3v5-BV1v5": 1.87,
+    "sciany A BV3v5-BV4v5": 0.93,
+    "sciany A BV3v5-BV2v5": 1.76,
+    "podloga A BV3v5-BV1v5": 1.98,
+    "podloga A BV3v5-BV4v5": 0.84,
+    "podloga A BV3v5-BV2v5": 1.83,
+    "sciany B BV3v5-BV1v5": 1.2,
+    "sciany B BV3v5-BV4v5": 0.19,
+    "sciany B BV3v5-BV2v5": 1.04,
+    "podloga B BV3v5-BV1v5": 2.65,
+    "podloga B BV3v5-BV4v5": 1.35,
+    "podloga B BV3v5-BV2v5": 2.75,
+    "sciany C BV3v5-BV1v5": 1.02,
+    "sciany C BV3v5-BV4v5": 1.21,
+    "sciany C BV3v5-BV2v5": 1.09,
+    "podloga C BV3v5-BV1v5": 2.05,
+    "podloga C BV3v5-BV4v5": 1.21,
+    "podloga C BV3v5-BV2v5": 1.8
+  },
+  "dE76_mediana_ABC_vs_pozostale": {
+    "sciany BV3v5-BV1": 1.2,
+    "sciany BV3v5-BV4": 0.93,
+    "sciany BV3v5-BV2": 1.09,
+    "podloga BV3v5-BV1": 2.05,
+    "podloga BV3v5-BV4": 1.21,
+    "podloga BV3v5-BV2": 1.83
+  },
+  "dE76_max_mediana": 2.05,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}

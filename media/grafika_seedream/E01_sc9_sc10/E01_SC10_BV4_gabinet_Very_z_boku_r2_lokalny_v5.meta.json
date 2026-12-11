@@ -1,0 +1,330 @@
+{
+  "klatka": "E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v5",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV134_v5.py",
+  "pipeline_bazowy": "media/grafika_seedream/E01_sc9_sc10/retusz_BV_wspolny_v4.py",
+  "metoda_wzorcowa": "media/grafika_seedream/E01_sc9_sc10/retusz_BV2_v5.py",
+  "opis": "z oryginalu (nie z v4): grading v4 (cel Lab z meta v4) + lokalna miekka korekta scian: zacieki w narozach podniesione ku tlu czystej sciany, luk po plamie swiatla splaszczony osobno na kazdej scianie. Zamalowany 3. prostokat jak w v4.",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2.png",
+  "wejscie_sha256": "2eedcd1c89684b5f05c1afe1e8b4f4caa329a870c0d9cafca2220d0aafc47bb1",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v5.png",
+  "wyjscie_sha256": "c59362fb0cba7aaa9f395e9db5793dd133c221bf1b07611a53bd708ce03e3282",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v5_maska.png",
+  "maska_sha256": "307c16d2dcbb5ce9f5dd1f3f9aa142f43bb5b0defe16ff4251994f0c20c898ee",
+  "maska_kodowanie": "255 = powierzchnie, obszar zamalowania i korekty scian; 128 = reszta kadru z lekkim tonem; 0 = bez zmian",
+  "bbox_x0y0x1y1": [
+    0,
+    0,
+    2560,
+    1440
+  ],
+  "piksele_maski_255": 2494468,
+  "piksele_maski_128": 1191932,
+  "piksele_poza_maska_0": 0,
+  "piksele_zmienione": 3487950,
+  "zmienione_poza_maska": 0,
+  "korekta_scian_piksele_alfa_gt_0_2": 281770,
+  "srednia_zmiana_v5_wzgledem_v4_w_wykluczeniach_mebli_drzwi_ramek": 0.81,
+  "parametry_v5": {
+    "zacieki": {
+      "zamkniecie": 121,
+      "sigma_tlo": 70,
+      "sila_L": 0.95,
+      "sila_b": 0.95,
+      "tekstura": 0.5,
+      "prog_L": [
+        2.0,
+        6.0
+      ],
+      "rozmycie_maski": 10
+    },
+    "luk": {
+      "sigma_niski": 9,
+      "sigma_tlo": 140,
+      "sila": 0.95,
+      "sila_b": 0.9,
+      "rozmycie_maski": 40
+    },
+    "bramka_L_min": [
+      21,
+      26
+    ],
+    "bramka_L_pas": [
+      32,
+      38
+    ]
+  },
+  "geometria_v5": {
+    "pas_listwy": [
+      26,
+      70
+    ],
+    "scx": [
+      [
+        0,
+        880
+      ],
+      [
+        880,
+        2000
+      ],
+      [
+        2000,
+        2560
+      ]
+    ],
+    "door": [
+      [
+        2125,
+        265
+      ],
+      [
+        2350,
+        185
+      ],
+      [
+        2360,
+        530
+      ],
+      [
+        2290,
+        1410
+      ],
+      [
+        2040,
+        1410
+      ],
+      [
+        2030,
+        1180
+      ]
+    ],
+    "zony": [
+      [
+        0,
+        0,
+        540,
+        330
+      ],
+      [
+        780,
+        150,
+        900,
+        500
+      ],
+      [
+        880,
+        150,
+        1250,
+        420
+      ],
+      [
+        780,
+        620,
+        1060,
+        940
+      ],
+      [
+        1700,
+        140,
+        2010,
+        380
+      ],
+      [
+        1900,
+        300,
+        2030,
+        680
+      ],
+      [
+        1990,
+        0,
+        2150,
+        480
+      ],
+      [
+        2380,
+        0,
+        2560,
+        200
+      ],
+      [
+        2250,
+        1100,
+        2560,
+        1440
+      ]
+    ],
+    "extra": [
+      [
+        [
+          1240,
+          665
+        ],
+        [
+          1475,
+          665
+        ],
+        [
+          1475,
+          840
+        ],
+        [
+          1240,
+          840
+        ]
+      ],
+      [
+        [
+          665,
+          370
+        ],
+        [
+          810,
+          370
+        ],
+        [
+          810,
+          525
+        ],
+        [
+          665,
+          525
+        ]
+      ],
+      [
+        [
+          270,
+          270
+        ],
+        [
+          400,
+          270
+        ],
+        [
+          400,
+          400
+        ],
+        [
+          270,
+          400
+        ]
+      ],
+      [
+        [
+          420,
+          255
+        ],
+        [
+          530,
+          255
+        ],
+        [
+          530,
+          410
+        ],
+        [
+          420,
+          410
+        ]
+      ],
+      [
+        [
+          2040,
+          620
+        ],
+        [
+          2100,
+          620
+        ],
+        [
+          2100,
+          730
+        ],
+        [
+          2040,
+          730
+        ]
+      ]
+    ]
+  },
+  "cel_kalibracji_Lab": [
+    [
+      73.36,
+      1.0,
+      8.2
+    ],
+    [
+      55.21,
+      5.0,
+      11.5
+    ]
+  ],
+  "srednia_Lab_probek_v5": {
+    "sciany A": [
+      72.56,
+      1.16,
+      8.18
+    ],
+    "podloga A": [
+      53.54,
+      5.25,
+      11.2
+    ],
+    "sciany B": [
+      73.78,
+      1.02,
+      8.22
+    ],
+    "podloga B": [
+      56.93,
+      5.08,
+      11.99
+    ],
+    "sciany C": [
+      72.65,
+      1.32,
+      8.39
+    ],
+    "podloga C": [
+      55.93,
+      5.44,
+      11.92
+    ]
+  },
+  "dE76_wszystkie_probki": {
+    "sciany A BV4v5-BV1v5": 1.06,
+    "sciany A BV4v5-BV3v5": 0.93,
+    "sciany A BV4v5-BV2v5": 0.98,
+    "podloga A BV4v5-BV1v5": 2.8,
+    "podloga A BV4v5-BV3v5": 0.84,
+    "podloga A BV4v5-BV2v5": 2.64,
+    "sciany B BV4v5-BV1v5": 1.17,
+    "sciany B BV4v5-BV3v5": 0.19,
+    "sciany B BV4v5-BV2v5": 1.06,
+    "podloga B BV4v5-BV1v5": 3.99,
+    "podloga B BV4v5-BV3v5": 1.35,
+    "podloga B BV4v5-BV2v5": 4.09,
+    "sciany C BV4v5-BV1v5": 0.33,
+    "sciany C BV4v5-BV3v5": 1.21,
+    "sciany C BV4v5-BV2v5": 0.26,
+    "podloga C BV4v5-BV1v5": 2.78,
+    "podloga C BV4v5-BV3v5": 1.21,
+    "podloga C BV4v5-BV2v5": 2.62
+  },
+  "dE76_mediana_ABC_vs_pozostale": {
+    "sciany BV4v5-BV1": 1.06,
+    "sciany BV4v5-BV3": 0.93,
+    "sciany BV4v5-BV2": 0.98,
+    "podloga BV4v5-BV1": 2.8,
+    "podloga BV4v5-BV3": 1.21,
+    "podloga BV4v5-BV2": 2.64
+  },
+  "dE76_max_mediana": 2.8,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
