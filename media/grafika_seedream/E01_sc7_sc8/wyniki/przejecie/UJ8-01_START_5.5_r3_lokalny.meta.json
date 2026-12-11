@@ -1,0 +1,35 @@
+{
+ "zrodlo": "UJ8-01_START_5.5_r3.png",
+ "sha256_zrodla": "5069f67c5dbec5b7bd505526a42feae8279d864d7b4618f41bd3b2885afcf7dd",
+ "wynik": "UJ8-01_START_5.5_r3_lokalny.png",
+ "sha256_wyniku": "fe73d2a4409c5471b37aeddc0f502272c7ec6a4401cf06d98439607ac7919a72",
+ "metoda": "lokalna kopia sasiednich pikseli polki (PIL/numpy), 0 USD",
+ "poligony_maski": [
+  [
+   [
+    1479,
+    910
+   ],
+   [
+    1511,
+    910
+   ],
+   [
+    1511,
+    921
+   ],
+   [
+    1479,
+    921
+   ]
+  ]
+ ],
+ "przesuniecia": [
+  [
+   -34,
+   0
+  ]
+ ],
+ "pikseli_w_masce": 396,
+ "pikseli_zmienionych_poza_maska": 0
+}
