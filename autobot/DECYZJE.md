@@ -2085,3 +2085,8 @@ Decyzje techniczne (ECHO-245):
 - **Pełna ścieżka (ECHO-314):** ECHO-318 (scena 7 po polsku): operator → EVAL PWN → poprawki → FC „z zastrzeżeniem” → domknięcie dokumentów r1–r3, FC r2 „z zastrzeżeniem” (59fc52c), jedyne zastrzeżenie (G-VERA-P4) naprawione w r3 ECHO-319. ECHO-319 (norweski tylko w sc. 1): FC ZAAKCEPTOWANA z zastrzeżeniem (0a79b85), zastrzeżenie dotyczyło sc. 7 — domknięte jw.
 - **Otwarte:** „Moje.” (E01-P4-001) — do odsłuchu właściciela (brak STT). Stary PDF audiobooka oznaczony nieaktualny (NIEAKTUALNE.txt).
 - **Start generowania sc. 7:** polecenie właściciela „zacznij nagrywanie całej sceny” + kosztorys A; FC_SC7_START.md ZAAKCEPTOWANA z zastrzeżeniem (naprawione fa5c11b). UJ8-07: 0,34 USD, EVAL PWN (kadr/gest — pomijalne wg ECHO-290/291). Reszta: jeden płatny operator, limit 12 USD. UJ8-09 czeka na Q25.
+
+## ECHO-321 — Audiobook: na razie bez aktualizacji (2026-12-11)
+- **Polecenie właściciela (cytat):** „Audiobooka na razie nie aktualizujemy. Zostawiamy go na przyszłość.”
+- **Skutek:** żadnych dalszych prac nad audiobookiem (tekst, PDF, MP3) do osobnego polecenia. Zmiany językowe Very/Agi w sc. 7, wykonane wcześniej w ramach ECHO-318 (audiobook .md i nowy PDF `e01_audiobook_jezyk7.pdf`), zostają w repozytorium jako wersje z kopiami oryginałów w `_kopie_przed_ECHO319/` (`_jezyk6`/`_jezyk7`); stary PDF oznaczony nieaktualny. Możliwe cofnięcie z kopii na polecenie właściciela.
+- **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** nie cofam dotychczasowych zmian samodzielnie; pytam właściciela, czy je cofnąć.
