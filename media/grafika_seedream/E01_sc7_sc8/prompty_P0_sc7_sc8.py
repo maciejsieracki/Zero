@@ -390,10 +390,13 @@ f('UJ9-03_START', 'D', 'sala', None, ['SALA_POP_BD', 'UJ701_ST', 'UJ915'], 'T',
   'sun at the right. Focused, neutral face, mouth closed.' + SC, 'Marta in front of the wrong monitors, telephone on her left, paper on the empty desk, glass door in the frame')
 f('UJ9-03_KONIEC', 'D', 'sala', None, ['UJ915', 'UJ701_ST'], 'T',
   'SHOT (END FRAME, same camera, framing and light as the attached start frame): Marta\'s swivel chair is pushed back about half a metre from her desk and EMPTY; '
-  'the black pen lies on her desk to the right of the keyboard; Marta STANDS in front of the empty neighbouring desk, close to the centre of the frame, at its '
-  'left end, to the LEFT of its pulled-back empty chair with a gap of air between her and the chair, facing its black desk telephone, three-quarter view from '
-  'behind; her RIGHT hand is raised a hand\'s width above the handset, which still lies on the hook; her left arm hangs at her side.' + SC,
-  'handset lifted, sitting', zal=['UJ9-03_START'], sama=True)
+  'her desk holds ONE keyboard only (no second keyboard), her own telephone at its right end, and the black pen lies on it to the right of the keyboard. '
+  'Marta STANDS right at the LEFT END of the empty neighbouring desk, to the LEFT of its pulled-back empty chair with a gap of air between her and the chair, '
+  'close beside the black desk telephone that stands on that left end, three-quarter view from behind. She faces the telephone: her head is turned to the LEFT '
+  'and slightly down, her eyes on the handset and its small green line light, NOT toward the monitors on the right. Her RIGHT hand is raised and hovers about ten '
+  'centimetres above the handset, which still lies on the hook; her left arm hangs at her side. The neighbouring desk top is completely bare: no sheet of paper, '
+  'no note, no second keyboard, only its black telephone, with no paper under the telephone and none on the join of the two consoles.' + SC,
+  'handset lifted, sitting, looking at the monitors, paper on the desk, second keyboard', zal=['UJ9-03_START'], sama=True)
 f('UJ9-04_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'CAMERA: static, in the central aisle at the left end of the console at eye height, looking along the console toward the windows. SHOT: medium shot from the waist up '
   'of Marta alone, standing at the empty desk immediately LEFT of her own, a short step from the desk edge, facing it. The desk top with the black desk telephone is '
