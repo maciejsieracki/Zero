@@ -2028,3 +2028,8 @@ Decyzje techniczne (ECHO-245):
 - **Podstawa:** ECHO-308/309, ECHO-291 (gest, pozycja kciuka — pomijalne; orkiestrator decyduje i informuje).
 - **Wynik oceny:** (a) `E01_SC09_UJ13-07_start_flash_v1_lokalny.png` (abażur kopułkowy) PWN; (b) `..._lokalny_v2.png` (przemodelowany kciuk) FAIL — anatomia gorsza niż w oryginale. Oryginał też PASS.
 - **Decyzja orkiestratora:** obowiązuje (a). Kciuk zostaje jak w oryginale (ruch kciuka niesie ujęcie UJ13-09, generowane osobno). UJ13-09 START rusza (Flash, ECHO-300).
+
+## ECHO-311 — Scena 7 jako wideo z dźwiękiem: przygotowanie (2026-12-11)
+- **Polecenie właściciela (cytat):** „Okej, super. W takim razie jeszcze raz aktualizuj scenariusz i wszystkie wytyczne dla programu do robienia wideo i przygotuj całą scenę siódmą. Oczywiście podziel to na drobne ujęcia, jak tam uważasz, ale ja bym chciał widzieć to jako całość, jak będziesz mieć całość złożoną razem z dźwiękiem, dodaj mi to do oglądu.”
+- **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** (1) „scena siódma” = scena 7 w numeracji kart ujęć (UJ8-*, 35 klatek zatwierdzonych, ECHO-301); (2) etap przygotowawczy (0 USD): synchronizacja scenariusza i wytycznych dla generatora wideo z zatwierdzonymi klatkami i decyzjami z pracy nad grafiką, podział na ujęcia, plan dźwięku, kosztorys; (3) generacja płatna wideo (pieniądze → decyzja właściciela) dopiero po kosztorysie i jego zgodzie; (4) wynik końcowy: jeden film sceny 7 z dźwiękiem do obejrzenia.
+- **Na boku (ECHO-291/309):** UJ13-09 START — abażur do poprawy lokalnej (0 USD) w tle tej zmiany; odpowiedź „Okej, super” nie wybrała jednoznacznie A/B/C, więc traktuję to jako decyzję techniczną orkiestratora (kosmetyka), nie jako wybór właściciela.
