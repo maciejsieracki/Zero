@@ -1,0 +1,760 @@
+{
+ "version": 1,
+ "project": "ZERO",
+ "comment": "Scena 9 (dawna 8, Oslo, UJ13): zbuduj_spec_sc9.py z KARTY_UJEC_scena8.md (sek. 4, 6), audio E01_SCENA09_dialog_v1 (cisza, 0 kwestii), klatki wg SC9_STAN.md + ECHO-312; bez mowy, okna ust: brak",
+ "zrodla": {
+  "karta": "docs/produkcja/wideo/KARTY_UJEC_scena8.md",
+  "audio_dialog": "media/audio_scen/E01/E01_SCENA09_dialog_v1.flac",
+  "os_audio": "media/audio_scen/E01/E01_SCENA10_dialog_os_v4.json (klucz sc9)",
+  "stan_klatek": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md"
+ },
+ "audio": {
+  "dialog_plik": "media/audio_scen/E01/E01_SCENA09_dialog_v1.flac",
+  "dialog_sha256": "5f29bf7ff9ead0df4ae34dfbc48bb2f5be9d5f8181c26c22eb0570fb7478ff9f",
+  "dialog_dlugosc_s": 57.0,
+  "kwestie": 0,
+  "okna_ust": "brak w kazdym ujeciu (usta zamkniete)",
+  "muzyka": "brak pliku sc. 9 (Q18 B vs MUZYKA_E01_opis_scen: do decyzji, SC9_PYTANIA)",
+  "tlo": "brak stemu tla sc. 9 (do wygenerowania/montazu)"
+ },
+ "kontrola": {
+  "klipy_spec": 12,
+  "ujecia_karta_sek4": 12,
+  "wiersze_sek6": 12,
+  "suma_montazu_s": 57.0,
+  "suma_planu_karta_s": 57,
+  "dlugosc_audio_s": 57.0,
+  "generowanie_s": 61,
+  "koszt_usd": 4.1175,
+  "stawka_usd_s": 0.0675
+ },
+ "clips": [
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-01",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-01 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 4.0,
+    "w_montazu_s": 4.0,
+    "start_w_scenie_s": 0.0,
+    "koniec_w_scenie_s": 4.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "tlo pokoju + odlegle miasto",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 4.0,
+     "w_scenie_od_s": 0.0
+    },
+    {
+     "co": "klik touchpada, TYLKO jesli palec widocznie klika",
+     "od_s_klipu": 1.5,
+     "do_s_klipu": 1.6,
+     "w_scenie_od_s": 1.5
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-01_start_v2.png",
+    "sha256": "ca853c89b2738e75e78f8d942cde350449d5958695937885d0a414a3893d77c8",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-304",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-01_start_v2.meta.json",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-01_start_v2.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Medium-wide shot from the corner by the bookshelf, camera at eye height, looking diagonally into the room: the window frame-LEFT, Vera frame-RIGHT seated on the dark wooden chair in three-quarter profile, facing frame-LEFT toward the laptop and the window; the closed door at the frame-right edge behind her. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. Vera (short grey hair with light blonde strands, dark graphite knit T-shirt over a black long-sleeved top, dark trousers) exactly as in the first frame. EXACTLY ONE person in the whole frame, she appears ONCE, nobody else, no second pair of hands, no reflection of a person in the window glass or in the laptop screen. The only wooden door of the room stays CLOSED. Second by second: 0-3.0 s she reads the laptop screen: her eyes move in small horizontal steps, one rare slow blink, both hands rest on the desk exactly as in the first frame, her body does not move; 3.0-4.0 s her gaze drops one line lower on the screen. She does not stand up, does not lean closer and does not touch the phone. MOUTH RULE: nobody speaks in this clip; her lips stay closed and still for the WHOLE clip. PHYSICAL RULE: hands, paper, phone, chair and desk are solid and never pass through each other; every hand has exactly five fingers.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 328,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-02",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-02 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 4.0,
+    "w_montazu_s": 4.0,
+    "start_w_scenie_s": 4.0,
+    "koniec_w_scenie_s": 8.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [
+    {
+     "id": "TE01",
+     "tekst": "TAJEMNICZA CHOROBA MĘŻCZYZN -- TRZECI PRZYPADEK W BERLINIE.",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 4.0
+    }
+   ],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "tlo pokoju + odlegle miasto",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 4.0,
+     "w_scenie_od_s": 4.0
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_start_v2_lokalny.png",
+    "sha256": "f986d989fe5072e6566468ebe51568bae2f0f86b48503b36921fddef7a28b4d4",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-304",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_start_v2_lokalny.meta.json",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-02_start_v2_lokalny.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Close-up of a laptop screen straight on, the screen flat and parallel to the frame, filling about 80% of the frame; the desk lamp at the frame-right edge, the dark window at the frame-left edge. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. NO person in the frame, no hands, no shadow or reflection of a person. Nobody speaks in this clip. Second by second: 0-4.0 s nothing moves. The page on the screen stays exactly as in the first frame (a wide empty header bar, grey blocks, an empty picture box); the page does not scroll, there is no cursor, only a faint flicker of the screen glow and a slight shimmer of the lamp light. The grey bars stay blank bars: no letters. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 229,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-03",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-03 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 6,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 6.0,
+    "w_montazu_s": 6.0,
+    "start_w_scenie_s": 8.0,
+    "koniec_w_scenie_s": 14.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "tlo pokoju + odlegle miasto",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 6.0,
+     "w_scenie_od_s": 8.0
+    },
+    {
+     "co": "oddech ledwo slyszalny (opcjonalnie)",
+     "od_s_klipu": 4.5,
+     "do_s_klipu": 6.0,
+     "w_scenie_od_s": 12.5
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-03_start_v2_lokalny.png",
+    "sha256": "e443a20f6b7f26c795f1c87fc008957eb17cc5081eeb3d1fbc7f533dbbb5b508",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-292",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-03_start_v2_lokalny.meta.json",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-03_start_v2_lokalny.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Close-up of Vera's face from the shoulders up, three-quarter view, looking frame-LEFT at the laptop screen (off screen at the frame-left); shallow depth of field, the dark room softly out of focus behind her. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. Vera (short grey hair with light blonde strands, dark graphite knit T-shirt over a black long-sleeved top, dark trousers) exactly as in the first frame. EXACTLY ONE person in the whole frame, she appears ONCE, nobody else, no second pair of hands, no reflection of a person in the window glass or in the laptop screen. Cool screen glow and warm lamp light both come from the frame-LEFT. Second by second: 0-3.0 s she reads: her eyes follow lines, brows slightly drawn together, one slow blink, head still; 3.0-4.5 s her eyes stop moving and fix on one point, eyelids narrow slightly, lips pressed into a straight line; 4.5-6.0 s one long inhale and a slow exhale, shoulders barely rise, expression unchanged: calm, not fear. No hand near her face. MOUTH RULE: nobody speaks in this clip; her lips stay closed and still for the WHOLE clip. No tears, no trembling lips, no melodramatic gestures.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 301,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-04",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-04 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 6,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 6.0,
+    "w_montazu_s": 6.0,
+    "start_w_scenie_s": 14.0,
+    "koniec_w_scenie_s": 20.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [
+    {
+     "id": "TE02",
+     "tekst": "prof. Marek Dąbrowski",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 3.0
+    },
+    {
+     "id": "TE03",
+     "tekst": "V. Strand (dane własne, niepublikowane).",
+     "od_s_klipu": 3.0,
+     "do_s_klipu": 6.0
+    }
+   ],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "cisza pokoju",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 6.0,
+     "w_scenie_od_s": 14.0
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04_start_v1_lokalny.png",
+    "sha256": "8b32097c59276169a81bb27be5a726f5d8b77e6898df5742599acbddd49a6611",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-304",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04_start_v1_lokalny.meta.json",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04_start_v1_lokalny.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Insert shot from above at about 60 degrees onto the desk: the title page of a stapled printout fills about two thirds of the frame, warm lamp light from the frame-left, other papers soft and out of focus around it, a corner of the laptop at the frame-bottom-left. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. NO person in the frame, no hands, no shadow or reflection of a person. Nobody speaks in this clip. Second by second: 0-6.0 s nothing moves; only a very faint shimmer of the lamp light. The whole page stays in sharp focus, the focus does not shift; the blurred grey lines and thin rules on the page stay unreadable exactly as in the first frame. No hands, no moving paper. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 230,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-05",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-05 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 5,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 4.0,
+    "w_montazu_s": 4.0,
+    "start_w_scenie_s": 20.0,
+    "koniec_w_scenie_s": 24.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "szelest papieru: zsuniecie",
+     "od_s_klipu": 0.5,
+     "do_s_klipu": 1.5,
+     "w_scenie_od_s": 20.5
+    },
+    {
+     "co": "szelest papieru: polozenie pliku",
+     "od_s_klipu": 2.7,
+     "do_s_klipu": 2.9,
+     "w_scenie_od_s": 22.7
+    },
+    {
+     "co": "tlo pokoju + odlegle miasto",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 4.0,
+     "w_scenie_od_s": 20.0
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-05_start_v3.png",
+    "sha256": "f8baadcfc2c2b97d7bf59632f207ad89b8f2c138ce27f3a549f64a644f48fa0f",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-296",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/log_wywolan.jsonl",
+    "uwaga": "EVAL_UJ13-05_v3 = FAIL (3/3), przyjeta z zastrzezeniem decyzja ECHO-296 (wady pomijalne wg ECHO-290/291)"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-05_start_v3.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Low side view of the desk from Vera's side (about 35 degrees), wider than the previous insert: the first frame shows the stack with the stapled printout (paperclip) on top at the frame-centre-left and a flat pile of loose sheets at the frame-right (that flat pile is \"pile B\"), the laptop at the frame-left edge, the lamp above. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. Only ONE hand of ONE person is ever in the frame; no face, no second hand. No face in the frame. Second by second: 0-0.5 s one hand (hers) enters the frame from the bottom edge; 0.5-1.5 s with the fingertips it takes the stapled printout by its right edge and slides it flat across the desk to the free spot in front of pile B; 1.5-3.0 s the same hand lifts pile B a few centimetres and lays it flat ON TOP of the printout, so that the printout is completely covered; 3.0-3.5 s the fingers square the edge of the pile; 3.5-5.0 s the hand withdraws out of the bottom edge and the papers lie still. Paper never passes through paper or through the hand; the printout never comes back on top. Nobody speaks in this clip. PHYSICAL RULE: hands, paper, phone, chair and desk are solid and never pass through each other; every hand has exactly five fingers.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 331,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-06",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-06 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 3.0,
+    "w_montazu_s": 3.0,
+    "start_w_scenie_s": 24.0,
+    "koniec_w_scenie_s": 27.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "podniesienie telefonu z blatu",
+     "od_s_klipu": 0.8,
+     "do_s_klipu": 1.0,
+     "w_scenie_od_s": 24.8
+    },
+    {
+     "co": "tlo pokoju + odlegle miasto",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 3.0,
+     "w_scenie_od_s": 24.0
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-06_start_v2.png",
+    "sha256": "a050297dfc39f12f54a3e8a2e89089f3c41fe67f6e433bb9cf8044e16d0052e6",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-304",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-06_start_v2.meta.json",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-06_start_v2.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Medium shot of Vera from the chest up plus the desk, as in the first frame: the window frame-LEFT, Vera frame-RIGHT in three-quarter profile facing frame-LEFT, the edge of the bookcase at the frame-left. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. Vera (short grey hair with light blonde strands, dark graphite knit T-shirt over a black long-sleeved top, dark trousers) exactly as in the first frame. EXACTLY ONE person in the whole frame, she appears ONCE, nobody else, no second pair of hands, no reflection of a person in the window glass or in the laptop screen. The only wooden door of the room stays CLOSED. Second by second: 0-0.6 s her gaze moves from the laptop screen down to the phone; 0.6-1.4 s the hand that rests on the black phone takes it off the desk; 1.4-2.2 s she lifts it about 15 cm above the desk, elbow resting on the desk, the screen turned toward her (the camera sees the back of the phone); the screen lights up: a warm-cold glow on her hand and chin; 2.2-4.0 s she looks down at the screen, holds her breath, stillness. The other hand stays on the paper. She does not hold the phone to her ear, does not dial and does not type; the screen is not visible to the camera. MOUTH RULE: nobody speaks in this clip; her lips stay closed and still for the WHOLE clip. PHYSICAL RULE: hands, paper, phone, chair and desk are solid and never pass through each other; every hand has exactly five fingers.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 365,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-07",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-07 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 4.0,
+    "w_montazu_s": 4.0,
+    "start_w_scenie_s": 27.0,
+    "koniec_w_scenie_s": 31.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [
+    {
+     "id": "TE04",
+     "tekst": "Aga",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 4.0
+    }
+   ],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "cisza pokoju",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 4.0,
+     "w_scenie_od_s": 27.0
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-07_start_flash_v1_lokalny.png",
+    "sha256": "dc69867a13d29f15427b2c1d4d312e6644ceee3841a94dd42b62a611f5be6f5b",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-305, ECHO-310",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-07_start_flash_v1_lokalny.meta.json",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-07_start_flash_v1_lokalny.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Close-up of a smartphone held in one hand, the screen straight to the camera, filling about 60% of the frame; fingers on the edge of the phone, the thumb near the lower edge of the screen; behind it the desk out of focus and the warm lamp at the frame-right. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. Only ONE hand of ONE person is ever in the frame; no face, no second hand. Nobody speaks in this clip. Second by second: 0-4.0 s the hand holds the phone completely still (elbow resting); the screen stays exactly as in the first frame: a small round contact photo at the top, a blank bar, a round button at the bottom; nothing scrolls or animates, the photo does not change, no text, time or icons appear. At most a faint tremor of light. PHYSICAL RULE: hands, paper, phone, chair and desk are solid and never pass through each other; every hand has exactly five fingers.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 267,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-08",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-08 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 5,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 5.0,
+    "w_montazu_s": 5.0,
+    "start_w_scenie_s": 31.0,
+    "koniec_w_scenie_s": 36.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "wdech ledwo slyszalny (opcjonalnie)",
+     "od_s_klipu": 0.3,
+     "do_s_klipu": 1.2,
+     "w_scenie_od_s": 31.3
+    },
+    {
+     "co": "cisza pokoju",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 5.0,
+     "w_scenie_od_s": 31.0
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-08_start_v2.png",
+    "sha256": "f11fa8f38e46332697e0f1b2598946fad929eafb12693570c522bfd3f3bda655",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/log_wywolan.jsonl",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-08_start_v2.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Close-up of Vera's face, three-quarter view from slightly below, tighter than the previous face shot; she looks DOWN and slightly frame-LEFT at a phone below the lower edge of the frame; the warm glow of the screen from below on her face, cold light from the frame-left. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. Vera (short grey hair with light blonde strands, dark graphite knit T-shirt over a black long-sleeved top, dark trousers) exactly as in the first frame. EXACTLY ONE person in the whole frame, she appears ONCE, nobody else, no second pair of hands, no reflection of a person in the window glass or in the laptop screen. Second by second: 0-3.0 s her gaze stays on the photo with small movements of the eyes, one quiet slow inhale; around 1.5-2.0 s a barely visible softening around the eyes, immediately controlled; 3.0-5.0 s one slow blink, breath held for about 1 s, the face returns to calm. The phone does not enter the frame, no hand near her face. MOUTH RULE: nobody speaks in this clip; her lips stay closed and still for the WHOLE clip. No tears, no trembling lips, no melodramatic gestures. No sigh, no broad smile. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 306,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-09",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-09 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 7,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 7.0,
+    "w_montazu_s": 7.0,
+    "start_w_scenie_s": 36.0,
+    "koniec_w_scenie_s": 43.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "stuk telefonu o blat",
+     "od_s_klipu": 4.45,
+     "do_s_klipu": 4.6,
+     "w_scenie_od_s": 40.45
+    },
+    {
+     "co": "cisza pokoju",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 7.0,
+     "w_scenie_od_s": 36.0
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-09_start_flash_v1_lokalny.png",
+    "sha256": "c8dac4e3fc52930d3c45831689d105caa913944fe0265b5cd45080050611ddc1",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-305, ECHO-310",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-09_start_flash_v1_lokalny.meta.json",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-09_start_flash_v1_lokalny.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Close-up of a hand holding a smartphone low above the desk (about 15 cm), seen from the side and slightly from above; the desk surface under the hand and the lamp at the frame-right are visible, so that both the thumb above the screen and the spot where the phone will be put down are in ONE frame. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. Only ONE hand of ONE person is ever in the frame; no face, no second hand. Nobody speaks in this clip. In the first frame the thumb already hovers above the round button at the bottom of the screen. Second by second: 0-0.5 s the thumb lifts slightly; 0.5-3.0 s it hovers about 1 cm above the round button and STOPS: it never touches the screen, the other fingers stay rigid, no tremor; 3.0-3.4 s the thumb withdraws to the edge of the phone; 3.4-4.6 s the wrist turns and the phone is turned screen DOWN and laid flat on the desk (it touches the desk at about 4.5 s), the glow of the screen disappears; 4.6-7.0 s the hand stays still with the fingertips on the back of the phone, then lies beside it: one long second of stillness. The screen does not react, no call starts; the phone ends face down and dark; no text on the screen. PHYSICAL RULE: hands, paper, phone, chair and desk are solid and never pass through each other; every hand has exactly five fingers.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 352,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-10",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-10 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 5,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 4.0,
+    "w_montazu_s": 4.0,
+    "start_w_scenie_s": 43.0,
+    "koniec_w_scenie_s": 47.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "przesuniecie krzesla po wykladzinie (bez krokow)",
+     "od_s_klipu": 0.3,
+     "do_s_klipu": 0.9,
+     "w_scenie_od_s": 43.3
+    },
+    {
+     "co": "tlo pokoju + odlegle miasto",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 4.0,
+     "w_scenie_od_s": 43.0
+    }
+   ],
+   "tryb_klatek": "pierwsza + ostatnia",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-10_start_v1.png",
+    "sha256": "ac10b975985bcde88f65dbd7bedbc8009710dbfb4b95401ff2f76766f75fa404",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-304",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/log_wywolan.jsonl",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-10_koniec_v1.png",
+    "sha256": "815f4d8ad6086b757b794a1959be17ba98a0d8266e6cda7e97ccec90a38a9677",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-290, ECHO-296",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/log_wywolan.jsonl",
+    "uwaga": "FC_SC9_r1 = ZWROT, przyjeta z zastrzezeniem decyzja ECHO-290, sprostowana w ECHO-296 (plik v1 = runda 2)"
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-10_start_v1.png",
+   "last_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-10_koniec_v1.png",
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Wide shot from the door side looking at the desk and the window, as in the first frame: the desk under the window, the dark chair, the bookcase at the frame-left, the curtain at the frame-right; Vera seen full-length, about one third of the frame height, from behind. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The last frame is also given as an image: the clip ends exactly on that frame. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. Vera (short grey hair with light blonde strands, dark graphite knit T-shirt over a black long-sleeved top, dark trousers) exactly as in the first frame. EXACTLY ONE person in the whole frame, she appears ONCE, nobody else, no second pair of hands, no reflection of a person in the window glass or in the laptop screen. The only wooden door of the room stays CLOSED. Second by second: 0-1.0 s Vera stands up in one smooth movement and with her legs and one hand on the backrest pushes the chair back about 30 cm over the carpet; 1.0-1.5 s she stands between the desk and the pushed-back chair, the hand leaves the backrest; 1.5-3.5 s two calm steps frame-RIGHT along the front edge of the desk over the free floor, she passes the right end of the desk without touching it; 3.5-4.3 s she turns to face the window and stops on the free floor in front of the right window pane (the curtain may slightly cover her); 4.3-5.0 s she stands motionless, head slightly raised, looking out. The clip ends exactly on the last frame: the chair pushed back and empty, Vera at the window. She never passes through the desk, chair or curtain, does not open the window or the door and does not take the phone; the chair does not vanish or move by itself; her reflection in the glass is not a second person. Nobody speaks in this clip. PHYSICAL RULE: hands, paper, phone, chair and desk are solid and never pass through each other; every hand has exactly five fingers.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 441,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-11",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-11 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 3.0,
+    "w_montazu_s": 3.0,
+    "start_w_scenie_s": 47.0,
+    "koniec_w_scenie_s": 50.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "odlegle miasto nieco wyrazniej niz w pokoju",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 3.0,
+     "w_scenie_od_s": 47.0
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-11_start_v2_lokalny_v2.png",
+    "sha256": "f5d87e3ce3a648800d757df77b3dac9e579eaca3dcece3dc56b869108fbfad08",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312, ECHO-304",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-11_start_v2_lokalny_v2.meta.json",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-11_start_v2_lokalny_v2.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. View through the right window pane at the night city, from the eye height of a standing person, NO person in the frame: the lit white tower, the hills, rows of lights and the water; the curtain at the frame-right edge. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. NO person in the frame, no hands, no shadow or reflection of a person. Nobody speaks in this clip. Second by second: 0-4.0 s calm: the lights on the water shimmer gently, single windows glow; nothing moves in the foreground, no traffic, no rain, no people. A very faint warm reflection of the desk lamp on the glass; no reflection of any face or silhouette; no neon signs, no letters. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 223,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ13-12",
+   "scene": "Scena 9 (dawna 8, Oslo), ujecie UJ13-12 (KARTY_UJEC_scena8.md sek. 4 i 6)",
+   "duration_s": 7,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 7.0,
+    "w_montazu_s": 7.0,
+    "start_w_scenie_s": 50.0,
+    "koniec_w_scenie_s": 57.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii": [],
+   "nakladki_montaz": [],
+   "dzwiek_zdarzenia": [
+    {
+     "co": "cisza pokoju",
+     "od_s_klipu": 0.0,
+     "do_s_klipu": 7.0,
+     "w_scenie_od_s": 50.0
+    }
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-12_start_v1.png",
+    "sha256": "4adb40401ccb1bdd00892b7d037a330c7e444f24c30d0c381e3f2ebee2c056f9",
+    "zrodlo_odbioru": "media/grafika_seedream/E01_sc9_sc10/SC9_STAN.md + autobot/DECYZJE.md ECHO-312",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc9_sc10/log_wywolan.jsonl",
+    "uwaga": ""
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-12_start_v1.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Oslo, present day, night. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, person and props for the whole clip; continue from it naturally. Close-up of Vera in profile from the shoulders up, facing frame-LEFT toward the window glass; the camera at her side looking along the glass; behind her the dark right wall and the curtain, out of focus. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Cold dim grey-blue night palette, one warm pool of light from the black desk lamp, cool glow of the laptop screen, small warm city lights outside; no rain. Vera (short grey hair with light blonde strands, dark graphite knit T-shirt over a black long-sleeved top, dark trousers) exactly as in the first frame. EXACTLY ONE person in the whole frame, she appears ONCE, nobody else, no second pair of hands, no reflection of a person in the window glass or in the laptop screen. Cold city-light reflections on her face from the frame-LEFT. Second by second: 0-3.0 s complete stillness, eyes open, her gaze far beyond the glass, light reflections in her eyes, very slow breathing; 3.0-6.0 s one slow blink (at about 4.0 s), a barely visible swallow (at about 5.0 s), a slow exhale; 6.0-7.0 s the last frame without any change of expression: a stone-calm face. Her face is not reflected in the glass as a second person. MOUTH RULE: nobody speaks in this clip; her lips stay closed and still for the WHOLE clip. No tears, no trembling lips, no melodramatic gestures.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere (screen, paper, phone), no logos, no subtitles."
+   },
+   "slow_promptu": 306,
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  }
+ ]
+}
