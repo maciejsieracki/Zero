@@ -4,9 +4,9 @@
 
 ## Co przeczytałem
 - Karta UJ8-27 w `docs/produkcja/wideo/KARTY_UJEC_P2.md` (stan końcowy: Marek krok za przejściem, pochylony ku Adze, wydruk na stole, Vera w tle z łyżką).
-- Prompt UJ8-27_KONIEC w `PROMPTY_P0_sc7_sc8.json` oraz definicje referencji w `prompty_P0_sc7_sc8.py`.
+- Prompt UJ8-27_KONIEC w `PROMPTY_P0_sc7_sc8.json`.
 - Klatka startowa UJ8-27_START_5.5_r1.png (obejrzana) i EVAL_UJ8-27_START_r1.md.
-- Referencje: twarz Marka (`DABROWSKI_P2_41_glowny.jpg`), Agi (`AGA_P2_mala_glowny.png`), Very (`VERA_P2_35_glowny.jpg`) oraz baza kuchni `M10_mirrored.png`. Twarze Agi, Very i bazy znam z oceny startu, nie otwierałem ich ponownie.
+- Referencje: twarz Marka (`DABROWSKI_P2_41_glowny.jpg`, obejrzana); Aga i Vera wg oceny startu, nieotwierane ponownie; baza kuchni `M10_mirrored.png`.
 - Obraz obejrzałem. Raport `RAPORT_FALA_paczkaC_r2_UJ13-05_r3.md` przeczytałem dopiero po obejrzeniu obrazu.
 
 ## Ustalenia
@@ -22,6 +22,5 @@
 2. Luźne kartki: widoczne tylko dwie, prompt wymaga trzech.
 3. Garnek bez pokrywki, prompt wymaga pokrywki (tak samo jak w starcie).
 4. Vera patrzy w kamerę, nie na Agę i Marka.
-5. Marek częściowo za krzesłem, jedna dłoń na głowie Agi (poza kartą, nieszkodliwe).
 
 Poprawka (jedna): dopisać „exactly THREE loose sheets, all clearly visible; printout at the table edge nearest the doorway; Vera looks at Aga and Marek”.
