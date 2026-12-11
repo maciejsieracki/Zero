@@ -1,0 +1,37 @@
+{
+ "id": "UJ11-36_START",
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-36_start_flash_v1.png",
+ "sha256": "a5ac317e696eda58030c9d0c7ccb06afaa25fa75fa4f6fe156fe598b99964369",
+ "model": "dola-seedream-5-0-flash-260915",
+ "size": "2560x1440",
+ "czas": "2026-12-11 18:18:57",
+ "refs": [
+  {
+   "wycinek": "BV4 [1300, 640, 2300, 1202]",
+   "sha256": "24a036d519b436eb8bdca89510ed5802dd08897ef2fdfa9d75baaea5a7924908"
+  },
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v5.png",
+   "sha256": "c59362fb0cba7aaa9f395e9db5793dd133c221bf1b07611a53bd708ce03e3282"
+  },
+  {
+   "plik": "media/referencje/postacie/AGA_P3_19_glowny.jpg",
+   "sha256": "f0f4817f551711adcb8cc214b1f9c3b0f705c92ad919dff8e17bc63aad847b5e"
+  },
+  {
+   "plik": "media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg",
+   "sha256": "62012107b2164f32e929e887f13e9a9aec55e348225c74004d866a51ea55dd92"
+  }
+ ],
+ "slowa": 384,
+ "prompt": "IMAGES: 1 = crop of the base room (the exact framing: keep walls, furniture, finish); 2 = full base room BV4 (accepted master of this office: layout, finish, boxes, suitcase, door); 3 = Aga face images (identity only, not their pose); 4 = Aga face. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as image 1. FORMAT: one single still image, landscape 16:9 widescreen, full frame, no black bars, no borders, no panel frames. TIME AND LIGHT: Warsaw, about 15 years ago, a few weeks later, daytime: cold, empty, even light from the ceiling fixture and the bright corridor, colour grade slightly faded. LOCATION: Vera's university office, the same room as the images: the open door and the bright corridor behind, the desk end softly out of focus. CHARACTERS: Aga, Vera's grown-up daughter, a young woman (same face as the Aga face images): soft jaw, large dark-brown eyes, small straight nose; dark-brown chin-length bob with a side parting; loose taupe crew-neck sweater, blue jeans, white sneakers. SHOT (START FRAME): close-up from the chest up, static camera slightly below eye level. Aga alone, SEATED on the wooden slat-back chair, 3/4 view, hands on her knees, looking toward frame-left and slightly up (at her mother standing off-frame); her lips are closed. RULES: exactly ONE person in the whole frame, Aga, a single figure, no second copy, no reflection, nobody in the background; no readable text, letters, numbers, logos or captions anywhere (book spines, backs of frames and boxes show plain unmarked texture); every visible person has the lips closed; five fingers on every hand; the room is exactly the room of the images (layout, wall colour, finish, door, desk, chair, boxes, suitcase unchanged); static camera, crisp focus. AVOID (must not appear): text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, mirrored copy of a person, reflection of a person, bowing, head bow, open mouth, looking at camera, motion blur, window, curtains, sunbeams, readable book titles, faces in photos, third box, second suitcase, extra chair, tears, closed door, Vera, second woman.",
+ "prompt_sha256": "3af301e039a15674d51c50d7114754ed5c2f65667835e789ecccea1d9e6adb0e",
+ "usd": 0.018,
+ "usage": {
+  "input_images": 4,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "status": "KANDYDAT: czeka na niezalezna ocene Evaluatora (zdjecie przed raportem), potem FC; nie przyjety"
+}

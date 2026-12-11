@@ -1,0 +1,41 @@
+{
+ "id": "UJ11-35_START",
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-35_start_flash_v1.png",
+ "sha256": "ca976355dab989573d20c700697ed0c6d3ca3a2f38afc482531c9f79eac52c59",
+ "model": "dola-seedream-5-0-flash-260915",
+ "size": "2560x1440",
+ "czas": "2026-12-11 18:18:34",
+ "refs": [
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v5.png",
+   "sha256": "c59362fb0cba7aaa9f395e9db5793dd133c221bf1b07611a53bd708ce03e3282"
+  },
+  {
+   "plik": "media/referencje/postacie/AGA_P3_19_glowny.jpg",
+   "sha256": "f0f4817f551711adcb8cc214b1f9c3b0f705c92ad919dff8e17bc63aad847b5e"
+  },
+  {
+   "plik": "media/referencje/postacie/AGA_P3_19_3_4_lewo.jpg",
+   "sha256": "62012107b2164f32e929e887f13e9a9aec55e348225c74004d866a51ea55dd92"
+  },
+  {
+   "plik": "media/referencje/postacie/VERA_P3_49_glowny.jpg",
+   "sha256": "92108e6c775d8ae94dc6ba7afa8f77aac42a84b041952af0ae8bb06c7196915f"
+  },
+  {
+   "plik": "media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg",
+   "sha256": "80aa4708450a8d756d8c387738ee0f9838233a29157b1eb0b219e28138131a60"
+  }
+ ],
+ "slowa": 556,
+ "prompt": "IMAGES: 1 = full base room BV4 (accepted master of this office: layout, finish, boxes, suitcase, door); 2 = Aga face images (identity only, not their pose); 3 = Aga face; 4 = Vera face images (identity only, not their pose); 5 = Vera face. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as image 1. FORMAT: one single still image, landscape 16:9 widescreen, full frame, no black bars, no borders, no panel frames. TIME AND LIGHT: Warsaw, about 15 years ago, a few weeks later, daytime: cold, empty, even light from the ceiling fixture and the bright corridor, colour grade slightly faded. LOCATION: Vera's university office, the same room as the images: the left wall with a half-empty bookshelf, exactly ONE framed picture and two lighter rectangles where frames hung, exactly ONE open cardboard box (box A) with books at the left end of the desk, exactly ONE taped-shut cardboard box (box B) and exactly ONE closed suitcase on the floor under the left wall; the door in the right wall is fully OPEN inward, its leaf flat against the wall; behind it a bright empty corridor, softly out of focus; exactly ONE plain wooden slat-back chair with a woven seat at the right end of the desk. CHARACTERS: Aga, Vera's grown-up daughter, a young woman (same face as the Aga face images): soft jaw, large dark-brown eyes, small straight nose; dark-brown chin-length bob with a side parting; loose taupe crew-neck sweater, blue jeans, white sneakers. Vera, a middle-aged woman (same face as the Vera face images): tall, angular face, high cheekbones, pale blue-grey eyes, firm thin mouth, fair skin, bare natural face; light-blond hair with grey strands pinned up in a neat low bun; black tailored blazer over a cream blouse with a round neckline, black trousers, black flat shoes. SHOT (START FRAME): wide shot of the whole office, static camera in the back-right of the room as in image 1. Frame-left: Vera standing next to the open box A at the left end of the desk, turned toward frame-right, looking at Aga. Frame-right: Aga standing in the open doorway at the right edge of the frame, full length, arms along her body, looking toward frame-left; clear floor between the door and the chair; both lips closed. RULES: exactly TWO people in the whole frame, exactly ONE Aga and exactly ONE Vera, each appearing once, no third figure, no second copy, no reflection; no readable text, letters, numbers, logos or captions anywhere (book spines, backs of frames and boxes show plain unmarked texture); every visible person has the lips closed; five fingers on every hand; the room is exactly the room of the images (layout, wall colour, finish, door, desk, chair, boxes, suitcase unchanged); static camera, crisp focus. AVOID (must not appear): text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, mirrored copy of a person, reflection of a person, bowing, head bow, open mouth, looking at camera, motion blur, window, curtains, sunbeams, readable book titles, faces in photos, third box, second suitcase, extra chair, tears, closed door.",
+ "prompt_sha256": "8dd907cc91fabad46756cedc2c3f4194f178f594e67931564dfdb8ddbc8e119c",
+ "usd": 0.018,
+ "usage": {
+  "input_images": 5,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "status": "KANDYDAT: czeka na niezalezna ocene Evaluatora (zdjecie przed raportem), potem FC; nie przyjety"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "UJ11-39_START",
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-39_start_flash_v1.png",
+ "sha256": "b8db5f42dec69dece2618332ebe0d0c8b3b7009c2549b701e0a84f0806add7e7",
+ "model": "dola-seedream-5-0-flash-260915",
+ "size": "2560x1440",
+ "czas": "2026-12-11 18:20:14",
+ "refs": [
+  {
+   "wycinek": "BV2 [400, 200, 1900, 1044]",
+   "sha256": "505e5dfd8710e74b2960a176570b5af2ed1657d5bb2fa814c6d214fc909d84c1"
+  },
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v5.png",
+   "sha256": "f6e3f5bb1084218b713e9acdc6e8016b51aee75dfc32129f209317cddc14db54"
+  },
+  {
+   "plik": "media/referencje/postacie/VERA_P3_49_glowny.jpg",
+   "sha256": "92108e6c775d8ae94dc6ba7afa8f77aac42a84b041952af0ae8bb06c7196915f"
+  },
+  {
+   "plik": "media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg",
+   "sha256": "80aa4708450a8d756d8c387738ee0f9838233a29157b1eb0b219e28138131a60"
+  }
+ ],
+ "slowa": 448,
+ "prompt": "IMAGES: 1 = crop of the base room (the exact framing: keep walls, furniture, finish); 2 = full base room BV2 (accepted master of this office: layout, finish, boxes, suitcase, door); 3 = Vera face images (identity only, not their pose); 4 = Vera face. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as image 1. FORMAT: one single still image, landscape 16:9 widescreen, full frame, no black bars, no borders, no panel frames. TIME AND LIGHT: Warsaw, about 15 years ago, a few weeks later, daytime: cold, empty, even light from the ceiling fixture and the bright corridor, colour grade slightly faded. LOCATION: Vera's university office, the same room as the images: the left wall with a half-empty bookshelf, exactly ONE framed picture and two lighter rectangles where frames hung, exactly ONE open cardboard box (box A) with books at the left end of the desk, exactly ONE taped-shut cardboard box (box B) and exactly ONE closed suitcase on the floor under the left wall. CHARACTERS: Vera, a middle-aged woman (same face as the Vera face images): tall, angular face, high cheekbones, pale blue-grey eyes, firm thin mouth, fair skin, bare natural face; light-blond hair with grey strands pinned up in a neat low bun; black tailored blazer over a cream blouse with a round neckline, black trousers, black flat shoes. SHOT (START FRAME): medium shot from the waist up, static camera at eye level. Vera alone, standing at the left end of the desk next to the open box A, both hands resting flat on the desk top, 3/4 view, looking toward frame-right at her daughter off-frame; her lips are closed. RULES: exactly ONE person in the whole frame, Vera, a single figure, no second copy, no reflection, nobody in the background; no readable text, letters, numbers, logos or captions anywhere (book spines, backs of frames and boxes show plain unmarked texture); every visible person has the lips closed; five fingers on every hand; the room is exactly the room of the images (layout, wall colour, finish, door, desk, chair, boxes, suitcase unchanged); static camera, crisp focus. AVOID (must not appear): text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, mirrored copy of a person, reflection of a person, bowing, head bow, open mouth, looking at camera, motion blur, window, curtains, sunbeams, readable book titles, faces in photos, third box, second suitcase, extra chair, tears, closed door, Aga, second woman.",
+ "prompt_sha256": "a9aa307ffb853ede503b4a4ec96a5dc621fc08cc25f57b48040058978c9adbd5",
+ "usd": 0.018,
+ "usage": {
+  "input_images": 4,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "status": "KANDYDAT: czeka na niezalezna ocene Evaluatora (zdjecie przed raportem), potem FC; nie przyjety"
+}
