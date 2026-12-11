@@ -1,0 +1,42 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-28_START_5.5_r6_lokalny_v2.png",
+ "sha256_wejscia": "27fae7cfb77281a6d1808093ef42ab983444470d48f2d743dd20e1e6c1367516",
+ "wynik": "wyniki/przejecie/UJ8-28_START_5.5_r6_lokalny_v3.png",
+ "sha256_wyniku": "6826598a060535689b489c09c11e1459d74d30eb89cec55fb264af2377789526",
+ "metoda": "miska: zamalowanie fakturą ściany z pasa nad nią; tynk przy firance: wyrównanie nasycenia Lab + ziarno; narożnik za lodówką: ocieplenie, gradient, ziarno",
+ "pikseli_zmienionych_wzgledem_v2": 96315,
+ "bbox_zmian": [
+  170,
+  434,
+  1835,
+  931
+ ],
+ "obszary_zmian_bbox": {
+  "miska": [
+   170,
+   434,
+   265,
+   490
+  ],
+  "tynk_firanka": [
+   1728,
+   560,
+   1836,
+   882
+  ],
+  "naroznik_lodowka": [
+   233,
+   540,
+   389,
+   927
+  ]
+ },
+ "obwiednia_postaci_Marek_Aga": [
+  1255,
+  480,
+  1700,
+  1375
+ ],
+ "pikseli_zmienionych_w_obwiedni_postaci": 0,
+ "koszt_usd": 0
+}
