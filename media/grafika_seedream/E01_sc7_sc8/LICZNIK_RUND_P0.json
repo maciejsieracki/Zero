@@ -30,7 +30,10 @@
   "UJ9-01_START": 2,
   "UJ9-02_START": 2,
   "UJ9-16_START": 2,
-  "UJ9-03_KONIEC": 2
+  "UJ9-03_KONIEC": 2,
+  "UJ9-04_START": 1,
+  "UJ9-08_START": 1,
+  "UJ9-14_START": 1
  },
  "zasada": "ECHO-280: maks. 3 rundy na zdjecie, po przekroczeniu STOP; kod nie ma sciezki zerowania"
 }
