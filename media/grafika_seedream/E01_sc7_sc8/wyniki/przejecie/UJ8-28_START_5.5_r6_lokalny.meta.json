@@ -1,0 +1,29 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-28_START_5.5_r6.png",
+ "sha256_wejscia": "d7a88539532733a4cdfc14650a7b23935cc3ae46e29b5837991efba4fd9e9d3c",
+ "dawca_obiektow": "wyniki/przejecie/UJ8-29_START_5.5_r1.png",
+ "sha256_dawca": "ad421a525dae4f123c96dc8a40785cb4170286466ceb4808965630e61c0da187",
+ "wynik": "wyniki/przejecie/UJ8-28_START_5.5_r6_lokalny.png",
+ "sha256_wyniku": "8b5fcba0a626edbec97d47b5012997c3bb3b3ed1a89c7af4815dda658e1c5884",
+ "metoda": "inpainting+tekstura tynku (platki lewa sciana i pole przy oknie), grabcut pojemnika i kosza z UJ8-29 na lodowke, usuniecie tylnej prawej kartki",
+ "pikseli_zmienionych": 121600,
+ "bbox_zmian": [
+  55,
+  424,
+  2167,
+  1171
+ ],
+ "bbox_pojemnik": [
+  450,
+  447,
+  551,
+  527
+ ],
+ "bbox_kosz": [
+  585,
+  415,
+  785,
+  532
+ ],
+ "koszt_usd": 0
+}
