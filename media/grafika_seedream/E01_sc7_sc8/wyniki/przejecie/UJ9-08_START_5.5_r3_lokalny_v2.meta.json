@@ -1,0 +1,19 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ9-03_KONIEC_5.5_r2.png",
+ "sha256_zrodlo": "1793247ecba3151d9b65ff37ec86b285cd6b9431530f1e4513a8041a8124ccfe",
+ "dawca_tomka": "wyniki/przejecie/UJ9-08_START_5.5_r2.png",
+ "sha256_dawca": "c7fe45dae35de95e912c0db891eb9a759d09c0be74b2eda995bb4d1c497767d5",
+ "skrypt": "retusz_UJ9-08_v2.py",
+ "wynik": "wyniki/przejecie/UJ9-08_START_5.5_r3_lokalny_v2.png",
+ "sha256_wynik": "75c938ce75d262bbedc8b8d5c805dcc645858a49d0ec854d78540c3b679c91fa",
+ "droga": "retusz lokalny 0 USD (PIL/numpy/cv2), bez sieci, ECHO-283 wariant A, wersja v2",
+ "metoda": "baza UJ9-03 KONIEC r2 (Marta bez zmian) + Tomek w calosci z UJ9-08 START r2 (obie nogi i buty z dawcy, bez klonowania; GrabCut + reczne wyciecie tla, miekka krawedz sigma 1,0 px, skala 1,06, stopy w przejsciu przy lewym koncu 3. rzedu, lagodna korekta koloru, miekki cien kontaktowy); wzrok w prawo ku Marcie z dawcy; bez drzwi",
+ "pikseli_zmienionych": 68243,
+ "bbox_zmian": [
+  414,
+  434,
+  665,
+  1091
+ ],
+ "koszt_usd": 0
+}
