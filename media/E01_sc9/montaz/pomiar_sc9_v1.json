@@ -1,0 +1,98 @@
+{
+ "dlugosc": {
+  "klatek": 1368,
+  "obraz_s": 57.0,
+  "audio_s": 57.0,
+  "kl_os": 1368,
+  "roznica_obraz_audio_s": 0.0
+ },
+ "poziomy": {
+  "calosc_LUFS": "-70.0",
+  "TP_dBFS": "-inf",
+  "max_volume_dB": "-91.0",
+  "mowa_LUFS": "brak mowy (0 kwestii)",
+  "uwaga": "cisza cyfrowa: brak tla/foley/muzyki"
+ },
+ "szwy": [
+  {
+   "po": "UJ13-01",
+   "klatka": 96,
+   "czas_s": 4.0,
+   "roznica": 61.89,
+   "mediana": 0.19
+  },
+  {
+   "po": "UJ13-02",
+   "klatka": 192,
+   "czas_s": 8.0,
+   "roznica": 53.97,
+   "mediana": 0.19
+  },
+  {
+   "po": "UJ13-03",
+   "klatka": 336,
+   "czas_s": 14.0,
+   "roznica": 69.25,
+   "mediana": 0.14
+  },
+  {
+   "po": "UJ13-04",
+   "klatka": 480,
+   "czas_s": 20.0,
+   "roznica": 58.71,
+   "mediana": 0.19
+  },
+  {
+   "po": "UJ13-05",
+   "klatka": 576,
+   "czas_s": 24.0,
+   "roznica": 49.86,
+   "mediana": 0.26
+  },
+  {
+   "po": "UJ13-06",
+   "klatka": 648,
+   "czas_s": 27.0,
+   "roznica": 43.1,
+   "mediana": 0.13
+  },
+  {
+   "po": "UJ13-07",
+   "klatka": 744,
+   "czas_s": 31.0,
+   "roznica": 45.62,
+   "mediana": 0.13
+  },
+  {
+   "po": "UJ13-08",
+   "klatka": 864,
+   "czas_s": 36.0,
+   "roznica": 45.26,
+   "mediana": 0.09
+  },
+  {
+   "po": "UJ13-09",
+   "klatka": 1032,
+   "czas_s": 43.0,
+   "roznica": 33.34,
+   "mediana": 0.23
+  },
+  {
+   "po": "UJ13-10",
+   "klatka": 1128,
+   "czas_s": 47.0,
+   "roznica": 26.64,
+   "mediana": 0.14
+  },
+  {
+   "po": "UJ13-11",
+   "klatka": 1200,
+   "czas_s": 50.0,
+   "roznica": 28.15,
+   "mediana": 0.08
+  }
+ ],
+ "kolejnosc_ujec": true,
+ "UJ13-09_ruch_do_s_klipu": 6.54,
+ "UJ13-09_pierwsze_6_kl_stopklatka": true
+}
