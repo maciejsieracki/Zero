@@ -1,0 +1,30 @@
+{
+ "wejscie": "wyniki/przejecie/UJ8-17_START_5.5_r3.png",
+ "sha256_wejscia": "002454ef954f5b3f2e04ee6fb002cdb1a04b671e36f10d01e8b41a95d570d734",
+ "wynik": "wyniki/przejecie/UJ8-17_START_5.5_r3_lokalny.png",
+ "sha256_wyniku": "8420bc912980722aaa5bc136d31d9ddc7c1224e1fafe8a455a08b1baec0b8ee1",
+ "maska": "wyniki/przejecie/UJ8-17_START_5.5_r3_lokalny_maska.png",
+ "sha256_maski": "0bedbc33ed0c8140c9c052e7ac15ac6bf4c420ed52562a9809be82a24f78adcd",
+ "metoda": "polka: interpolacja promieniami do punktu zbiegu linii polki + ziarno; bez nogawki",
+ "maski": {
+  "polka_kreda": {
+   "maska_px": 5623,
+   "bbox_maski": [
+    1733,
+    666,
+    1991,
+    879
+   ],
+   "zmienionych_px_w_masce_z_marginesem": 5621
+  }
+ },
+ "pikseli_zmienionych_lacznie": 5621,
+ "bbox_zmian": [
+  1733,
+  666,
+  1991,
+  879
+ ],
+ "pikseli_zmienionych_poza_maska_z_marginesem": 0,
+ "koszt_usd": 0
+}

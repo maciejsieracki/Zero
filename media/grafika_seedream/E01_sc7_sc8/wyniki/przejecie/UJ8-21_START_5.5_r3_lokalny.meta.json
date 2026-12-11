@@ -1,0 +1,39 @@
+{
+ "wejscie": "wyniki/przejecie/UJ8-21_START_5.5_r3.png",
+ "sha256_wejscia": "6bb55eaa15606bb457dce48fec7e844deeffb0e867de837a1e791b191dd779e8",
+ "wynik": "wyniki/przejecie/UJ8-21_START_5.5_r3_lokalny.png",
+ "sha256_wyniku": "1a5497ef021a31395430c3a33074892db872ce4064fe30afc00e8be946000313",
+ "maska": "wyniki/przejecie/UJ8-21_START_5.5_r3_lokalny_maska.png",
+ "sha256_maski": "fcee938683a9e2190ed4a269b9dc7a84f82227f6ea442023e9ce84e5703829ae",
+ "maski": {
+  "kuchenka_korpus": {
+   "maska_px": 114102,
+   "bbox_maski": [
+    0,
+    850,
+    506,
+    1439
+   ],
+   "zmienionych_px": 107321
+  },
+  "arkusz_na_stole": {
+   "maska_px": 8169,
+   "bbox_maski": [
+    1414,
+    895,
+    1612,
+    949
+   ],
+   "zmienionych_px": 8518
+  }
+ },
+ "pikseli_zmienionych_lacznie": 115919,
+ "bbox_zmian": [
+  0,
+  850,
+  1613,
+  1439
+ ],
+ "pikseli_zmienionych_poza_maska": 80,
+ "koszt_usd": 0
+}

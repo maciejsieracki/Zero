@@ -1,0 +1,40 @@
+{
+ "wejscie": "wyniki/przejecie/UJ8-17_KONIEC_5.5_r2.png",
+ "sha256_wejscia": "b8ff7b0386a9d7d9ebab7bb6d89225caa7169439087920b12505ecde0c7b3981",
+ "wynik": "wyniki/przejecie/UJ8-17_KONIEC_5.5_r2_lokalny.png",
+ "sha256_wyniku": "dc0584aebcaaa00a92a86abc2defcc3216eb3cff94f0cbe6b145aaeb3742f3fe",
+ "maska": "wyniki/przejecie/UJ8-17_KONIEC_5.5_r2_lokalny_maska.png",
+ "sha256_maski": "eca2ca63cb3a224e692a91788b98a605a04b37a51946a4c357fb0509eef9a5d8",
+ "metoda": "polka: interpolacja promieniami do punktu zbiegu linii polki + ziarno; nogawka: pas zastapiony kolorem nogawki",
+ "maski": {
+  "polka_kreda": {
+   "maska_px": 6685,
+   "bbox_maski": [
+    1757,
+    654,
+    2002,
+    870
+   ],
+   "zmienionych_px_w_masce_z_marginesem": 6682
+  },
+  "nogawka_pas": {
+   "maska_px": 6016,
+   "bbox_maski": [
+    779,
+    690,
+    850,
+    1321
+   ],
+   "zmienionych_px_w_masce_z_marginesem": 6016
+  }
+ },
+ "pikseli_zmienionych_lacznie": 12698,
+ "bbox_zmian": [
+  779,
+  654,
+  2002,
+  1321
+ ],
+ "pikseli_zmienionych_poza_maska_z_marginesem": 0,
+ "koszt_usd": 0
+}
