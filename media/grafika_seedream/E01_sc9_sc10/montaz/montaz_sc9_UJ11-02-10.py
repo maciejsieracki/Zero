@@ -21,10 +21,10 @@ def sat(a, k):
 # UJ13-02: czyszczenie kropek okna na pasku nad ekranem (inpaint), rozmiar bez zmian
 n = "E01_SC09_UJ13-02_start_v2"
 im = load(n); a = np.asarray(im)
-m = np.zeros(a.shape[:2], np.uint8)
-m[296:352, 462:620] = 255      # kropki lewe
-m[296:352, 1960:2130] = 255    # kwadraciki prawe
-out = cv2.inpaint(a, m, 9, cv2.INPAINT_TELEA)
+out = a.copy()
+# kropki lewe i prawe zastapione czystym pasem tego samego paska (kopia z x=900..1100, ta sama wysokosc)
+out[300:346, 485:625] = a[300:346, 900:1040]
+out[300:346, 1985:2125] = a[300:346, 1100:1240]
 save(Image.fromarray(out), n)
 
 # UJ13-04: ostry stos kartek (prawy gorny rog i prawy dolny) -> rozmycie i przygaszenie do tla
@@ -42,14 +42,14 @@ save(Image.fromarray(out.clip(0, 255).astype(np.uint8)), n)
 # UJ13-11: zmiekczenie odbicia ekranu: rozmycie, gradient zaniku, odsycenie i przygaszenie
 n = "E01_SC09_UJ13-11_start_v2"
 im = load(n); a = np.asarray(im, np.float32)
-bl = np.asarray(im.filter(ImageFilter.GaussianBlur(28)), np.float32)
+bl = np.asarray(im.filter(ImageFilter.GaussianBlur(45)), np.float32)
 H, W = a.shape[:2]
 mk = poly_mask(im.size, [(1440, 905), (1730, 935), (1700, 1130), (1420, 1150)], 40)
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 grad = np.clip(1.0 - ((xx - 1440) / 300.0) * 0.6 - ((yy - 905) / 250.0) * 0.4, 0.15, 1.0)[..., None]
-soft = sat(bl, 0.45) * np.array([0.78, 0.82, 0.90], np.float32)
-alpha = mk * 0.8
-out = a * (1 - alpha) + (soft * 0.6 + a * 0.4) * alpha
+soft = sat(bl, 0.3) * np.array([0.72, 0.78, 0.86], np.float32)
+alpha = mk * 1.0
+out = a * (1 - alpha) + (soft * 0.85 + a * 0.15) * alpha
 # dodatkowy gradient: dalszy zanik jasnosci odbicia
 out = a * (1 - alpha * grad) + out * (alpha * grad)
 save(Image.fromarray(out.clip(0, 255).astype(np.uint8)), n)
@@ -57,9 +57,19 @@ save(Image.fromarray(out.clip(0, 255).astype(np.uint8)), n)
 # UJ11-02: retusz drugiej kartki (x~1290-1460) + zbicie nasycenia, chlodniejsza biel, uniesione czernie
 n = "E01_SC10_UJ11-02_start_v3"
 im = load(n); a = np.asarray(im)
-m = np.zeros(a.shape[:2], np.uint8)
-m[808:852, 1285:1470] = 255
-a2 = cv2.inpaint(a, m, 7, cv2.INPAINT_TELEA).astype(np.float32)
+a2 = a.astype(np.float32)
+# kartka: wypelnienie blatu liniowa interpolacja poziomo miedzy czystymi kolumnami (x=1278 i x=1480), wiersz po wierszu
+y0, y1, xl, xr = 814, 852, 1286, 1470
+L = a2[y0:y1, xl - 8:xl].mean(axis=1, keepdims=True)
+R = a2[y0:y1, xr:xr + 8].mean(axis=1, keepdims=True)
+t = np.linspace(0, 1, xr - xl, dtype=np.float32)[None, :, None]
+patch = L * (1 - t) + R * t
+rng = np.random.default_rng(1)
+patch += rng.normal(0, 1.2, patch.shape[:2] + (1,)).astype(np.float32)
+ey = np.minimum(np.arange(y1 - y0), (y1 - y0 - 1) - np.arange(y1 - y0))[:, None]
+ex = np.minimum(np.arange(xr - xl), (xr - xl - 1) - np.arange(xr - xl))[None, :]
+fm = np.clip(np.minimum(ey, ex) / 6.0, 0, 1).astype(np.float32)[..., None]
+a2[y0:y1, xl:xr] = a2[y0:y1, xl:xr] * (1 - fm) + patch * fm
 a2 = sat(a2, 0.6)
 a2 = a2 * np.array([0.95, 1.0, 1.07], np.float32)
 a2 = 18 + a2 * (1 - 18 / 255.0)
