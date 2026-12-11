@@ -1,48 +1,24 @@
-# PRZEGLAD SC7 STAN (UJ8-*, 2026-12-11, odczyt plików)
+# PRZEGLAD SC7 STAN (UJ8-*, odświeżony 2026-12-11)
 
-Skróty: S=START, K=KONIEC, PWN=PASS-WITH-NOTES, L=retusz lokalny 0 USD, A=ZAAKCEPTOWANA, Z=Z ZASTRZEŻENIEM. Pliki w wyniki/przejecie/ (sufiks _rN lub _rN_lokalny). FC: A/Z/ZW=zwrot, brak=nie ma wpisu FC.
+Źródła: FC_SC7_r1, FC_SC7_r2, FC_UJ8-28_START_r1 (zbiorcza kompletność 35 klatek), DECYZJE ECHO-287 (zamknięcie sceny 7) i ECHO-289. Skróty: S=START, K=KONIEC, PWN=PASS-WITH-NOTES, A=ZAAKCEPTOWANA, Z=Z ZASTRZEŻENIEM.
 
-|Klatka|Plik|Rundy|Ostatni EVAL|FC|Status|Następny krok (kto)|
-|---|---|---|---|---|---|---|
-|01S|r3_lokalny|3|PWN|A|A|brak|
-|02S|r3|3|PWN|Z|Z|brak|
-|03S|r2|2|PWN|Z|Z|brak|
-|04S|r3_lokalny|3|PWN|Z|Z|brak|
-|05-06S|r3|3|PWN|A|A|brak|
-|07S|r2_lokalny|2|PWN|Z|Z|brak|
-|07K|r2|2|PWN|Z|Z|brak|
-|08S|r3|3|PWN|Z|Z|brak|
-|09S|brak kandydata|2|FAIL (r2_lokalny)|brak|CZEKA NA WŁAŚCICIELA|decyzja: wyjątek ECHO-263 (kadr bez krzeseł) czy r3 płatna (właściciel)|
-|11S|r2|2|PWN|Z|Z|brak|
-|12S|brak|0|brak|brak|W TOKU|edycja lokalna (Operator); płatnie dopiero po nieudanej|
-|13S|r2_lokalny|2|PWN|A|A|brak|
-|15S|r1|1|PWN|Z|Z|brak|
-|15K|r1|1|PWN|A|A|brak|
-|16S|r2|2|PWN|Z|Z|brak|
-|17S|r3|3|FAIL, przyjęta ECHO-284|brak|Z|brak|
-|17K|r2|2|PWN|brak|Z|FC (opcjonalnie)|
-|18S|r2 (r3 w toku)|3 (licznik)|PWN r2|ZW|W TOKU|generacja r3, potem EVAL (Operator, Evaluator)|
-|19S|r2_lokalny|2|PASS|brak|A|FC (opcjonalnie)|
-|21S|r3|3|PWN|Z|Z|brak|
-|23S|r2|2|PWN|Z|Z|brak|
-|23K|r2|2|PWN|ZW (r1)|Z|brak|
-|24S|r1|1|PWN|A|A|brak|
-|24K|r1|1|PWN|Z|Z|brak|
-|27S|r1|1|PWN|Z|Z|brak|
-|27K|r2|2|PWN|ZW (r1)|Z|brak|
-|28S|r5 (najlepszy)|6|FAIL (r6)|Z (r3)|W TOKU|retusz lokalny wariant A wg EVAL, potem EVAL (Operator)|
-|29S|r1|1|PWN|Z|Z|brak|
+## Stan sceny 7: 35 klatek ma przyjęty plik
+- **13 zaakceptowanych (A):** 01S, 05-06S, 13S, 15K, 19S, 24S, 18S (z 28 klatek ZLECENIA_P0, razem 7) oraz 10, 20, 22, 25, 26, 30 START (ze starszego potoku, razem 6).
+- **21 z zastrzeżeniem (Z), wszystkie z ZLECENIA_P0:** 02S, 03S, 04S, 07S, 07K, 08S, 09S, 11S, 12S, 15S, 16S, 17S, 17K, 21S, 23S, 23K, 24K, 27S, 27K, 29S, 28S.
+- **UJ8-14 START:** dobry obraz, plik jest; czeka formalnie na odbiór procesowy (brak pliku natywnego i masek). To WAIT procesowy, nie wada obrazu.
+- Brak pliku: 0. Klatek nierozpoczętych: 0. Suma: 13 + 21 + 1 = 35.
 
-Razem 28: A 6, Z 18, W TOKU 3, CZEKA NA WŁAŚCICIELA 1, NIEROZPOCZĘTA 0.
+## Klatki, które w poprzedniej wersji przeglądu były otwarte
+- 09S: r3 (ECHO-286, wyjątek bez krzeseł), FC_SC7_r2: Z.
+- 12S: v4 lokalny (0 USD), FC_SC7_r2: Z (kabel przy lampie, falujący styk blatu).
+- 18S: r3 lokalny v2, FC_SC7_r2: A.
+- 28S: r6 lokalny v3 (licznik 6/6, wyjątek ECHO-285), FC_UJ8-28_START_r1: Z; bez dalszych rund.
+- 17S, 17K, 19S: FC_SC7_r1 (17S Z po ECHO-284, 17K Z, 19S A).
+- 23K, 27K: przyjęte na EVAL r2 po zwrocie FC r1, bez osobnego FC.
 
-## Blokady sceny 7 (4 klatki bez przyjętego pliku)
-1. 09S: odpowiedź właściciela; w plikach to jedno pytanie o wyjątek, wariantów A/B/C nie znalazłem.
-2. 18S: r3 to ostatnia runda, brak wpisu r3 w rejestrze.
-3. 28S: r6 FAIL, plik retuszu nie istnieje; bez niego zostaje r5 z zastrzeżeniami.
-4. 12S: brak jakiegokolwiek pliku.
-
-## Rozbieżności
-- Licznik 18S=3 jest tylko w niezacommitowanej kopii roboczej (razem ze zmianami zleceń i promptów), rejestr kończy na r2.
-- 17K i 19S nie mają wpisu FC; 19S uznana za przyjętą wg notatki orkiestratora.
-- FC paczki C (28S r3 do decyzji, limit 7 USD) wyprzedzone przez ECHO-280/285.
-- Zlecenia P0 nie obejmują UJ8-10, 14, 20, 22, 25, 26, 30; pominięte.
+## Otwarte sprawy (nie blokują sceny)
+1. UJ8-14 START: formalny odbiór procesowy.
+2. Karta UJ8-18 rozbieżna z przyjętym UJ8-17 (K1b vs K2); propozycja korekty w FC_SC7_r2.md, karty nie edytowano.
+3. Kredens w cięciu UJ8-27, 28, 29 znika i wraca (cecha kadru, uwaga montażowa).
+4. Licznik rund a rejestr (UJ8-02, UJ8-16, UJ9-01): zob. PORZADKI_SC7_SC8_r1.md.
+5. Koszt sceny 7: 3,779 USD, 63 wywołania płatne (zob. KOSZT_SC7.md).

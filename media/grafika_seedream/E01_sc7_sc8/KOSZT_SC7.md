@@ -42,9 +42,11 @@ Retusze lokalne (m.in. 01S, 04S, 07S, 09S, 12S, 13S, 18S, 19S, 28S): 0 USD, bez 
 
 **Błędy URLError:** w rejestrze 0 wpisów ze statusem błąd; kod zapisuje je z 0 USD. Test zapisał takie wpisy, ale przywrócono plik z gita. Nie obciążają sumy; czy dostawca coś naliczył, nie da się sprawdzić.
 
-**Weryfikacja:** suma po klatkach = suma wpisów UJ8-* = 3,779. Rozbieżności: PRZEGLAD_SC7_STAN jest nieaktualny (brak 09S r3, 18S r3), nie wpływa na sumę.
+**Weryfikacja:** suma po klatkach = suma wpisów UJ8-* = 3,779. Rozbieżności: brak (PRZEGLAD_SC7_STAN odświeżony 2026-12-11, uwzględnia 09S r3 i 18S r3). Licznik rund vs rejestr: zob. PORZADKI_SC7_SC8_r1.md.
 
-**Suma rejestru sc7_sc8 (UJ8+UJ9): 5,312 USD.**
-**UJ9-* do tej pory: 1,533 USD (26 wywołań).**
+**Suma rejestru sc7_sc8 (UJ8+UJ9): 5,489 USD.**
+**UJ9-* (sc. 8): 1,710 USD (29 wywołań płatnych, 17 klatek; szczegóły w KOSZT_SC8.md).**
 
-Nie obejmuje: starszego potoku (grafika_wyniki, brak kosztów), referencji i wycinków lokalnych, ewentualnych sesji spoza rejestru, log_wywolan sc9_sc10 (brak UJ8), kosztów wpisów UJ10/UJ11/UJ13 oraz innych w rejestrze (6,755 USD poza zakresem; rejestr razem 12,067 USD). Limit 7 USD wyłączony (ECHO-280).
+Nie obejmuje: starszego potoku (grafika_wyniki, brak kosztów), referencji i wycinków lokalnych, ewentualnych sesji spoza rejestru, log_wywolan sc9_sc10 (brak UJ8), kosztów wpisów UJ10/UJ11/UJ13 oraz innych w rejestrze (6,755 USD poza zakresem; rejestr razem 12,244 USD, 217 wpisów). Limit 7 USD wyłączony (ECHO-280).
+
+**Korekta 2026-12-11 (r1):** było UJ9-* 1,533 USD (26 wywołań), suma sc7_sc8 5,312 i rejestr 12,067; jest UJ9-* 1,710 (29), sc7_sc8 5,489 i rejestr 12,244 (różnica 0,177 = 3 późniejsze wywołania sc. 8); wszystkie liczby przeliczone skryptem z REJESTR_WYDATKOW_SEEDREAM.json, wartości sc. 7 (3,779; 63) bez zmian.
