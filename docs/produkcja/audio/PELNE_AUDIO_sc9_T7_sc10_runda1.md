@@ -122,9 +122,8 @@ Pozostałe 27 klipów idą 1:1.
 
 ## Blokady (decyzja właściciela)
 
-1. **Q-05 / P3-D7 — język gabinetu.** P3-015 „Tak.” i P3-022 „Co?” są nienagrane, a okna zostają puste. W scenariuszu cały
-   gabinet (P3-014…025) jest „po norwesku”. Ścieżka zawiera wariant polski, więc przy wyborze norweskiego trzeba nagrać od
-   nowa 12 kwestii.
+1. **Q-05 / P3-D7 — język gabinetu.** P3-015 „Tak.” i P3-022 „Co?” są nienagrane, a okna zostają puste. [ECHO-319: zamknięte — gabinet po polsku, bez napisów; nagrania PL zostają.] Było: w scenariuszu cały
+   gabinet (P3-014…025) „po norwesku”; ścieżka zawiera wariant polski.
 2. **Q-02 — KP1 w sc. 9.** Opcjonalna kwestia, domyślnie scena jest bez mowy.
 3. **Q-11 — T04-V w T−7.** Opcjonalny głos Michała, domyślnie bez mowy.
 4. **Do odsłuchu, bez blokady:**

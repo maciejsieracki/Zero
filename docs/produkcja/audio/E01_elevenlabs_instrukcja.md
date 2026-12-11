@@ -77,7 +77,7 @@ Decyzja, którą drogą idziesz dla którego symbolu, jest Twoja (pytanie Q5 w s
 
 Kryteria do odhaczenia przy odsłuchu, w kolejności sprawdzania. Instrukcja nie mówi, który głos je spełnia (ECHO-027).
 
-1. **Język i akcent zgodne z kartą symbolu** (sekcja 2.5): polski standardowy dla większości; norweski akcent w polskim dla Very; angielski dla Rzecznika WHO. Dokumentacja: filtr języka zwraca głosy trenowane na danym języku, a głosy oznaczone językiem „najlepiej działają w tym języku” (Voice Library, link wyżej).
+1. **Język i akcent zgodne z kartą symbolu** (sekcja 2.5): polski standardowy dla większości (Vera i Aga po polsku, bez napisów, poza szeptem Very „Nå er alt over.” w pierwszej scenie w laboratorium; ECHO-319, było: norweski akcent w polskim dla Very); angielski dla Rzecznika WHO. Dokumentacja: filtr języka zwraca głosy trenowane na danym języku, a głosy oznaczone językiem „najlepiej działają w tym języku” (Voice Library, link wyżej).
 2. **Płeć i zakres wieku brzmienia** zgodne z kartą (A04: zakresy wieku głosu).
 3. **Barwa i tempo** zgodne z opisem tembru z karty; tempo źródłowe w słowach na sekundę jest w polu „Tempo i pauzy” przy każdej kwestii w `.txt`.
 4. **Zakres emocji.** Dokumentacja: tagi działają łatwiej, gdy dana emocja jest w danych treningowych głosu, a głos medytacyjny nie będzie przekonująco krzyczał (https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices#prompting-eleven-v4, sekcja „Voice selection” i „Single speaker examples”). Sprawdź na próbce: czy głos potrafi ściszyć się do szeptu (Vera dziś, Aga zmęczona), zaśmiać się (Karolina, Michał), mówić urzędowo (Prezenterka, Premier).
@@ -90,7 +90,7 @@ Kryteria do odhaczenia przy odsłuchu, w kolejności sprawdzania. Instrukcja nie
 
 - **Ten sam człowiek w kilku wiekach.** Droga a) osobny głos na każdy okres (z opisu z karty); droga b) jeden głos bazowy, zmiana wieku tylko tagiem i tekstem. Czy `eleven_v4` pozwala „postarzyć” głos tagiem, jest NIEPOTWIERDZONE w dokumentacji (v4 opisuje tagi emocji i dźwięków, nie wiek). Wybór drogi: Q5 i Q10.
 - **Podobieństwo głosów Very i Agi** (matka i córka) zależy od odpowiedzi na ECHO-020 i od sprzeczności w sekcji 7 (RG-10); nie rozstrzygam.
-- **Język obcy w polskim głosie.** Dokumentacja Eleven v4 (rozdział „Native accent handling”): gdy język generowanej mowy zgadza się z językiem głosu referencyjnego, akcent jest zachowany; gdy się różni, v4 „generuje płynną, naturalną mowę w języku docelowym”, a nie przenosi akcentu głosu referencyjnego (https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4, pobrano 2026-12-05). Skutki dla E01: kwestie norweskie (Vera, Aga) i angielska (Rzecznik WHO) trzeba generować z tekstem w danym języku (sekcja 3.7), a polski z norweskim akcentem (Vera P1) wymaga testu: dokumentacja wspomina, że tagami można próbować kierować akcentem, „ale wyniki mogą się różnić”.
+- **Język obcy w polskim głosie.** Dokumentacja Eleven v4 (rozdział „Native accent handling”): gdy język generowanej mowy zgadza się z językiem głosu referencyjnego, akcent jest zachowany; gdy się różni, v4 „generuje płynną, naturalną mowę w języku docelowym”, a nie przenosi akcentu głosu referencyjnego (https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4, pobrano 2026-12-05). Skutki dla E01: kwestię norweską (szept Very, ECHO-109, pierwsza scena w laboratorium) i angielską (Rzecznik WHO) trzeba generować z tekstem w danym języku (sekcja 3.7); Vera i Aga poza tym szeptem mówią po polsku (ECHO-318/319), a polski z norweskim akcentem (Vera P1; siła akcentu otwarta, Q9) wymaga testu: dokumentacja wspomina, że tagami można próbować kierować akcentem, „ale wyniki mogą się różnić”.
 
 ### 2.5 Karty symboli
 
@@ -139,7 +139,7 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 
 - Arkusz źródłowy: GL-05, kolumna P1 (A04 4.5). Wypowiedzi: 6 (E01-P1-001 do E01-P1-012).
 - Tembr (A04, PROPOZYCJA REZYSERSKA): jasny, lekki, średnio-wysoki.
-- Język i akcent: norweski akcent w polskim; siła SPRZECZNA w SC (L190-L191 "lekki akcent" vs L193 "silnym akcentem"; A04 RG-13): nie rozstrzygać, test wariantów.
+- Język i akcent: polski (ECHO-319; Vera mówi po polsku poza szeptem w pierwszej scenie w laboratorium); akcent norweski w polskim: siła SPRZECZNA w SC (L190-L191 "lekki akcent" vs L193 "silnym akcentem"; A04 RG-13): nie rozstrzygać, test wariantów.
 - Opis źródłowy z A04 (EN, bez zmian): `Young woman, 24, Norwegian. Light, clear mid-high voice; careful, slightly stiff Polish with a Norwegian accent (strength per RG-13: light or strong, to be decided), correct grammar, deliberate pauses; shy confidence.`
 - **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Norwegian, speaking Polish. Young woman, 24. Good quality. Light, clear mid-high voice; careful, slightly stiff Polish with a [slight | thick] Norwegian accent (RG-13 open: test both words), correct grammar, deliberate pauses; shy confidence.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P1-001 (2000 ms); E01-P1-005 (5200 ms); E01-P1-012 (4400 ms).
@@ -420,12 +420,12 @@ Czy `eleven_v4` pozwala regulować tempo przez Speed: NIEPOTWIERDZONE (sprzeczno
 
 ### 3.7 Kwestie w innym języku niż polski
 
-W E01 są wypowiedzi po norwesku (E01-S03-001; E01-P2-015, -016, -017) [ECHO-319: E01-P3-014..025 i E01-P4-001 są po polsku, bez napisów; było: po norwesku, SC L711 i L900] i jedna po angielsku (E01-S14-001). Scenariusz oznacza je adnotacją „po norwesku -- napisy polskie” albo „po angielsku -- napisy polskie”; tekst polski w scenariuszu jest więc tekstem napisów (kanon), a mowa obca to PROPOZYCJA tłumaczenia.
+W E01 jest po norwesku tylko szept Very (E01-S03-001, ECHO-109, pierwsza scena w laboratorium); E01-P2-015, -016, -017 są po polsku, bez napisów [ECHO-318/319: E01-P3-014..025 i E01-P4-001 są po polsku, bez napisów; było: po norwesku, SC L711 i L900] i jedna po angielsku (E01-S14-001). Scenariusz oznacza je adnotacją „po norwesku -- napisy polskie” albo „po angielsku -- napisy polskie”; tekst polski w scenariuszu jest więc tekstem napisów (kanon), a mowa obca to PROPOZYCJA tłumaczenia.
 
 - W bloku są trzy pola: „TEKST DOSŁOWNY PL” (kanon, napisy), „TEKST DO WKLEJENIA” z wariantami PL, NO i EN.
 - Wariant NO i EN to PROPOZYCJA tłumaczenia (nie kanon; G2). **Tekst norweski BRAK DANYCH w źródłach** poza tym, co proponuje plik `.txt`; wymaga weryfikacji przez osobę znającą norweski (Q3).
 - Generacja wymaga tekstu w języku docelowym (3.2, 2.4). W API możesz dodatkowo przekazać `language_code` (ISO 639-1), który „wymusza język modelu i normalizację tekstu”; jeśli model nie wspiera kodu, jest ignorowany (convert). W aplikacji web nie wybierasz języka: piszesz tekst w danym języku, a model rozpoznaje go automatycznie (playground, FAQ).
-- Akcent: v4 przy zmianie języka względem głosu referencyjnego nie przenosi akcentu głosu (sekcja 2.4). Dla Very i Agi mówiących po norwesku wybierz więc głos, który jest norweski w tym języku (albo opis Voice Design „Native Norwegian”), a nie polski głos z akcentem.
+- Akcent: v4 przy zmianie języka względem głosu referencyjnego nie przenosi akcentu głosu (sekcja 2.4). Dla szeptu Very po norwesku (E01-S03-001) wybierz głos, który jest norweski w tym języku (albo opis Voice Design „Native Norwegian”), a nie polski głos z akcentem. Aga nie mówi po norwesku (ECHO-318/319).
 
 ### 3.8 Nazewnictwo plików i wersje
 
@@ -664,7 +664,7 @@ Odhaczaj w rejestrze (5.2). Jeśli któryś punkt nie przechodzi, generuj nowy t
 12. **Nazwa pliku** zgodna ze schematem (3.8) i z polem „PLIK WYJŚCIOWY”.
 13. **Rejestr uzupełniony**: głos (nazwa i identyfikator), model, Stability, Similarity, seed (jeśli API), format, wersja, data, długość w ms.
 14. **Zmiana kanoniczna**: sprawdź pole „ZMIANA KANONICZNA” bloku; jeśli podaje rozbieżność źródeł (RG-nn), pomiń zatwierdzenie do czasu odpowiedzi właściciela albo oznacz take jako „wersja testowa”.
-15. **Lip sync (ECHO-072, „bardzo pilnować”)**: zapisz moment startu pierwszego słowa i końca ostatniego (ms od początku pliku) oraz miejsca pauz wewnątrz kwestii; dane trafią do plików scen. Narzędzia dokumentacji pomocne przy tym: API TTS z znacznikami czasu (`/v1/text-to-speech/{voice_id}/with-timestamps`, https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps) oraz Forced Alignment (https://elevenlabs.io/docs/overview/capabilities/forced-alignment; lista wspieranych języków obejmuje polski, a norweskiego na niej nie ma: dla wypowiedzi norweskich działanie NIEPOTWIERDZONE). To są opcje, nie wymóg tej instrukcji.
+15. **Lip sync (ECHO-072, „bardzo pilnować”)**: zapisz moment startu pierwszego słowa i końca ostatniego (ms od początku pliku) oraz miejsca pauz wewnątrz kwestii; dane trafią do plików scen. Narzędzia dokumentacji pomocne przy tym: API TTS z znacznikami czasu (`/v1/text-to-speech/{voice_id}/with-timestamps`, https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps) oraz Forced Alignment (https://elevenlabs.io/docs/overview/capabilities/forced-alignment; lista wspieranych języków obejmuje polski, a norweskiego na niej nie ma: dla jedynej wypowiedzi norweskiej, szeptu Very, działanie NIEPOTWIERDZONE). To są opcje, nie wymóg tej instrukcji.
 
 ### 5.2 Rejestr kontroli (szablon do wypełnienia; plik rejestru nie jest częścią tej pary)
 
@@ -711,10 +711,10 @@ Rozbieżności z `A04_arkusze_glosow.md` (sekcja 2) i kilka dodatkowych, widoczn
 | ID | Cytat A | Cytat B | Dotyczy | Skutek dla audio |
 |---|---|---|---|---|
 | RG-01 | `SC L52`: „Vera mówi po polsku przez cały E01 -- z wyraźnym norweskim akcentem.” | `SC L281`: „VERA (do siebie, szeptem, po norwesku -- napisy polskie)” | E01-S03-001 | Czy szept Very w Scenie 3 jest po polsku z akcentem, czy po norwesku (Q3) |
-| RG-02 | `SC L56`: „Z Agą rozmawiały po norwesku -- ale w E01 nie ma ich wspólnej sceny.” | `SC L516`: „VERA (po norwesku, automatycznie, bez zastanowienia)” (bloki P2 i P3 są wspólnymi scenami) | E01-P2-015, -016, -017; E01-P3-014..025 | Kwestie norweskie Very i Agi (Q3) |
+| RG-02 | `SC L56`: „Z Agą rozmawiały po norwesku -- ale w E01 nie ma ich wspólnej sceny.” | `SC L516`: „VERA (po norwesku, automatycznie, bez zastanowienia)” (bloki P2 i P3 są wspólnymi scenami) | E01-P2-015, -016, -017; E01-P3-014..025 | ZAMKNIĘTE ECHO-318/319: Vera i Aga po polsku, bez napisów (było: kwestie norweskie Very i Agi, Q3) |
 | RG-03 | `SC L639`: „AGA (po polsku, naturalnie)” i `SC L642`: „VERA (po polsku, spokojnie)” | `SC L711`: „AGA (po norwesku -- napisy polskie)” i `SC L714`: „VERA (po norwesku, nie przerywając pakowania)” — ZAMKNIĘTE ECHO-319: SC zmieniony, w gabinecie po polsku, bez napisów | E01-P3-001..025 | zamknięte (było: zmiana języka w tej samej sekwencji bez wyjaśnienia, Q3) |
 | RG-04 | `SC L52`: „z wyraźnym norweskim akcentem” | `SC L432`: „Polski prawie bez akcentu.” (w P3 scenariusz o akcencie milczy; MAT-R4 BP3 L12: „Mówi po polsku bez akcentu.”) | Vera P2 i P3 | Siła akcentu Very w P2 i P3 (Q9) |
-| RG-05 | `SC L513`: „AGA (po norwesku -- napisy polskie)” | MAT-R4 BP2 L26: „Aga z mamą: po norwesku (napisy polskie). Aga z tatą: po angielsku.”; `SC L522`: „DĄBROWSKI (po polsku, bierze ją na ręce)” | E01-P2-015, -017 | Język małej Agi do ojca (Q3, Q4) |
+| RG-05 | `SC L513`: „AGA (po norwesku -- napisy polskie)” | MAT-R4 BP2 L26: „Aga z mamą: po norwesku (napisy polskie). Aga z tatą: po angielsku.”; `SC L522`: „DĄBROWSKI (po polsku, bierze ją na ręce)” | E01-P2-015, -017 | ZAMKNIĘTE ECHO-318: Aga po polsku, bez napisów (było: język małej Agi, Q3); Q4 (głos dziecka) otwarte |
 | RG-06 | `SC L900`: „VERA (do siebie, bardzo cicho, po norwesku -- napisy)” | MAT-R4 BP4 L12: „Mówi po angielsku z norweskim akcentem.” | E01-P4-001 | ZAMKNIĘTE ECHO-319: po polsku, bez napisu (SC zmieniony; było: po norwesku) |
 | RG-09 | `SC L1194`: „RZECZNIK WHO (po angielsku -- napisy polskie)” | `SC L1191`: „Genewa. Konferencja prasowa WHO. Ta sama kobieta, co wcześniej” | E01-S14-001 | Płeć głosu Rzecznika (Q8) |
 | RG-10 | `SC L41`: „Widz tego jeszcze nie wie.” | ECHO-020: „Widz wie od E01, ze Vera jest matka Agi; Aga jeszcze nie.” | Vera i Aga | Czy głos Very ma przypominać głos Agi (Q10); tekst bez zmian |
@@ -733,7 +733,7 @@ Odpowiedz literą (A, B albo C). Rekomendacje Operatora dotyczą kolejności i t
 
 **Q2. Konto i plan.** Ta instrukcja nie założyła konta ani nie sprawdziła planu. Jaki masz plan? A) Creator lub wyższy; B) niższy niż Creator; C) nie wiem, sprawdzę ekran „Subscription” i wpiszę do rejestru.
 
-**Q3. Wypowiedzi obcojęzyczne i język Very i Agi** (RG-01, -02, -03, -05, -06). A) Generować po norwesku i angielsku według wariantów NO i EN z pliku `.txt` po weryfikacji przez osobę znającą norweski; B) Dostarczysz własne teksty norweskie (wariant NO w `.txt` zostaje tylko szkicem); C) Generować wszystko po polsku (odstępstwo od adnotacji „po norwesku -- napisy polskie” w scenariuszu; decyzja kanoniczna, G3).
+**Q3. Wypowiedzi obcojęzyczne** (RG-01; RG-02, -03, -05, -06 zamknięte ECHO-318/319: Vera i Aga po polsku, bez napisów; zostaje szept Very i angielski Rzecznika WHO). A) Generować po norwesku i angielsku według wariantów NO i EN z pliku `.txt` po weryfikacji przez osobę znającą norweski; B) Dostarczysz własne teksty norweskie (wariant NO w `.txt` zostaje tylko szkicem); C) Generować wszystko po polsku (odstępstwo od adnotacji „po norwesku -- napisy polskie” w scenariuszu; decyzja kanoniczna, G3).
 
 **Q4. Głos dziecka (mała Aga, E01-P2-015 i -017).** Polityka ElevenLabs wobec głosu dziecka jest NIEPOTWIERDZONA (3.10). A) Spróbować Voice Design „Girl, 4-5” i zapisać odpowiedź platformy; B) Użyć głosu spoza ElevenLabs (nagranie lub inne źródło, poza zakresem tej instrukcji); C) Wstrzymać dwie wypowiedzi do osobnej decyzji.
 
@@ -745,7 +745,7 @@ Odpowiedz literą (A, B albo C). Rekomendacje Operatora dotyczą kolejności i t
 
 **Q8. Płeć głosu Rzecznika WHO** (RG-09). A) Kobieta (opis „Ta sama kobieta” w `SC L1191` i MAT-R4 BZD L16); B) Mężczyzna (etykieta „RZECZNIK” w `SC L1194`); C) Rozstrzygniesz później; na teraz wersja testowa jednego z wariantów. To decyzja kanoniczna.
 
-**Q9. Siła akcentu norweskiego Very** (RG-04, RG-13). A) Lekki w P1 (zgodnie z `SC L190-L191`), prawie żaden w P2 i P3; B) Wyraźny we wszystkich okresach P1-P3 (zgodnie z `SC L193` i `SC L52`); C) Test obu wariantów P1 na kwestiach E01-P1-001 i E01-P1-003, potem decyzja. Rekomendacja Operatora: C (nie rozstrzyga sprzeczności, daje odsłuch).
+**Q9. Siła akcentu norweskiego Very** (RG-04, RG-13). (Dotyczy akcentu w polskim; język Very to polski, ECHO-319.) A) Lekki w P1 (zgodnie z `SC L190-L191`), prawie żaden w P2 i P3; B) Wyraźny we wszystkich okresach P1-P3 (zgodnie z `SC L193` i `SC L52`); C) Test obu wariantów P1 na kwestiach E01-P1-001 i E01-P1-003, potem decyzja. Rekomendacja Operatora: C (nie rozstrzyga sprzeczności, daje odsłuch).
 
 **Q10. Rodziny głosu w różnym wieku i podobieństwo głosów Very i Agi** (RG-10). A) Osobny głos na każdy okres i każdą postać; B) Jeden głos bazowy na postać, wiek zmieniany znacznikiem i testem (działanie v4 NIEPOTWIERDZONE, 2.4); C) Test na Verze P1, P2, P3 i decyzja po odsłuchu; osobno: czy głos Very ma przypominać głos Agi (tak, nie, bez znaczenia).
 
@@ -785,7 +785,7 @@ Teksty na ekranie (napisy, paski, wiadomości) nie są generowane jako audio; li
 
 ### 10.1 Luki (nic z tego nie zostało wymyślone)
 
-1. **Teksty norweskie**: scenariusz podaje tylko polskie napisy; warianty NO i EN w `.txt` to PROPOZYCJA tłumaczenia. BRAK DANYCH w źródłach; wymagają weryfikacji (Q3).
+1. **Tekst norweski szeptu Very**: scenariusz podaje tylko polskie napisy; warianty NO i EN w `.txt` to PROPOZYCJA tłumaczenia. BRAK DANYCH w źródłach; wymagają weryfikacji (Q3).
 2. **Czasy z plików UJ w rundach** (UJ07, UJ09, UJ15, UJ19): 31 wypowiedzi z adnotacją „UJ w toku”; czas do potwierdzenia po zamknięciu rund (ECHO-065).
 3. **Czas Sceny 1**: trzy wartości (WYLICZENIE z 2,8 sł/s, okno osi z wersji EN, pomiar testowy) pokazane w blokach; nie rozstrzygnięte (sekcja 7, CZ-01).
 4. **Dokumentacja ElevenLabs**: NIEPOTWIERDZONE są: polityka głosu dziecka; cennik i limity planów; seed w aplikacji web; Speaker Boost w v4; `audio_effects` w aplikacji web; działanie `previous_text` i `previous_request_ids` z v4; czy znacznik nie jest czytany na głos; czy `--` daje pauzę; czy Voice Design wytworzy polski głos z norweskim akcentem; czy v4 postarza głos znacznikiem; zależność formatów od planu w aplikacji web.
@@ -796,13 +796,13 @@ Teksty na ekranie (napisy, paski, wiadomości) nie są generowane jako audio; li
 9. **Poziomy głośności i normy**: nie ustalono (PAKIET-021).
 10. **Prawa i licencje**: PAKIET-010 (Q16).
 11. **Dźwięki bez słów**: treść poczty głosowej, głosu z telewizora, rozmówcy Marty: BRAK DANYCH, nie generowane.
-12. **Kwestie wypowiadane po angielsku i norwesku a napisy**: czy napisy polskie to osobna ścieżka (scenariusz: „napisy polskie”), nie jest tu rozstrzygane.
+12. **Kwestie wypowiadane po angielsku i norwesku a napisy** (norweski: tylko szept Very; Vera i Aga poza nim po polsku, bez napisów, ECHO-319): czy napisy polskie to osobna ścieżka (scenariusz: „napisy polskie”), nie jest tu rozstrzygane.
 
 ### 10.2 Co jeszcze dołożyć (PROPOZYCJE; nie są częścią zlecenia)
 
 1. Plik rejestru kontroli (CSV z polami z 5.2) wypełniany przy generowaniu.
 2. Parser pliku `.txt` dla skryptu REST (ECHO-069): bloki mają stałe etykiety pól (ID, SCENA, TEKST DO WKLEJENIA, CZAS DOCELOWY, PLIK WYJŚCIOWY), więc da się je czytać maszynowo, bez zmiany pliku.
-3. Zweryfikowany tekst norweski i angielski kwestii obcojęzycznych (Q3).
+3. Zweryfikowany tekst norweski (szept Very) i angielski (Rzecznik WHO) kwestii obcojęzycznych (Q3).
 4. Zestaw odsłuchowy „kwestie próbne” po trzy na symbol (sekcja 2.5) jako pierwszy test głosów.
 5. Pomiar długości plików po generacji i raport różnic względem celu (wejście do planu montażu i do plików scen Seedance, ECHO-072).
 6. Plan przerw między kwestiami (ms) dla każdej sekwencji (plan montażu).
