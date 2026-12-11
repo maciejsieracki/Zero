@@ -1,0 +1,34 @@
+{
+  "klatka": "E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v2",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV4_lokalny_v2.py",
+  "opis": "drugi retusz: zamalowany trzeci prostokat + slaby grading tylko w podlodze i cieniach (parametry BV1 v2); sciany, meble, drzwi, regal poza maska",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2.png",
+  "wejscie_sha256": "2eedcd1c89684b5f05c1afe1e8b4f4caa329a870c0d9cafca2220d0aafc47bb1",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v2.png",
+  "wyjscie_sha256": "b48ae0d5bc9489291bf688ae2d8e9349cc099ff66355c29fadd48e1b109c8f07",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_v2_maska.png",
+  "maska_sha256": "c0d148165d29f2db9f9c18e9b42118451ce2f7078abe3180ee34c262311fc150",
+  "bbox_x0y0x1y1": [
+    302,
+    504,
+    2123,
+    1440
+  ],
+  "bbox_retuszu_prostokata_x0y0x1y1": [
+    514,
+    504,
+    699,
+    719
+  ],
+  "piksele_maski": 586495,
+  "piksele_zmienione": 560804,
+  "zmienione_poza_maska": 0,
+  "typ": "maska = zamalowanie prostokata na scianie + obszar gradingu podlogi (nie globalny); grading nie dotyka scian",
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
