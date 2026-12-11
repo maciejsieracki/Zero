@@ -3524,6 +3524,20 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-44_start_flash_v1.png",
    "wejscia": 6,
    "uwaga": "kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ11-36_START_5.5_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc10-GABINET-KLATKI",
+   "tryb": "od_nowa",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "62c8226839feec91f8992311a9d4f72db8687c465a074cde63875c9d849b23ac",
+   "czas": "2026-12-11 18:26:44",
+   "usd": 0.083,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-36_start_r1.png",
+   "wejscia": 6,
+   "uwaga": "kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }

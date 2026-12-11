@@ -92,6 +92,31 @@ class T(unittest.TestCase):
         self.assertEqual(f[2], 'BV4')
         self.assertIn('BV4', [r[2][0] for r in self.m.refy(f) if r[2]])
 
+    def test_uj11_36_poprawka_vera_i_aga(self):
+        f = [x for x in self.m.F if self.m.klucz(x) == 'UJ11-36_START'][0]
+        p, neg = self.m.prompt(f)
+        pl = [r[1] for r in self.m.refy(f) if r[1]]
+        for v in self.m.VERA + self.m.AGA:
+            self.assertIn(v, pl)
+        self.assertLessEqual(len(p.split()), 650)
+        for fr in ('standing blond woman in black is Vera', 'seated dark-haired young woman', 'IDENTITY: images 3-4 show Aga', 'images 5-6 show Vera', 'exactly ONE Aga and exactly ONE Vera'):
+            self.assertIn(fr, p)
+        self.assertNotIn(', Vera, second woman', neg)
+        self.assertEqual(self.m.kontrola_promptu(f), [])
+        # inne klatki bez zmiany tresci IDENTITY
+        g = [x for x in self.m.F if self.m.klucz(x) == 'UJ11-35_START'][0]
+        self.assertNotIn('IDENTITY:', self.m.prompt(g)[0])
+
+    def test_tryb_55_sufiks_r_bez_nadpisania_oryginalu(self):
+        f = [x for x in self.m.F if self.m.klucz(x) == 'UJ11-36_START'][0]
+        o = self.m.wyjscie(f, self.m.M55, 1)
+        self.assertTrue(o.endswith('E01_SC10_UJ11-36_start_r1.png'))
+        self.assertNotEqual(o, self.m.wyjscie(f, self.m.FLASH, 1))
+        rc, out = uruchom(self.m, '--tylko', 'UJ11-36_START', '--model', '5.5', '--runda', '1')
+        self.assertEqual(rc, 0, out)
+        self.assertIn('_start_r1.png', out)
+        self.assertEqual(open(self.rej, 'rb').read(), self.rej0)
+
     def test_style_bez_dodatniego_okna(self):
         self.assertNotIn('no window', self.m.STYLE)
         self.assertIn('window', self.m.NEG)
