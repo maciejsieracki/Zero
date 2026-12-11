@@ -2053,3 +2053,8 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-315 — BV1: odpowiedź właściciela „B” (2026-12-11)
 - **Odpowiedź:** „b” na pytanie o BV1 (gabinet Very „przed”): wariant B = drugi retusz lokalny koloru (0 USD), mniej fioletu w podłodze i mniej błękitu w cieniu pod biurkiem.
 - **Skutek:** operator robi `_lokalny_v2` (nie nadpisuje `_lokalny`), potem niezależny Evaluator (ECHO-309/314). Drzwi pod kątem pomijalne (ECHO-290/291). Licznik rund BV1 bez zmian (2/3).
+
+## ECHO-316 — Retusz i ponowna weryfikacja bez pytania; pytania tylko po negatywnej weryfikacji (2026-12-11)
+- **Polecenie właściciela (cytat):** „A jak mówiłem, jeżeli możesz coś zretuszować, to retuszuj, zmieniaj sam i dawaj do ponownej weryfikacji. Jeżeli weryfikacja przejdzie negatywnie, wtedy zadawaj mi pytania, ewentualnie o wygenerowanie kolejnego zdjęcia lub zaakceptowanie.”
+- **Zasada:** wada możliwa do usunięcia lokalnie → retusz (0 USD, nowy plik) → niezależna ocena, bez pytania właściciela, także o zmianę koloru. Właściciel dostaje zdjęcie dopiero po werdykcie PASS albo gdy retusz zawiódł (wtedy A/B/C: kolejna generacja lub akceptacja). Doprecyzowuje ECHO-309.
+- **Skutek:** BV1 (odpowiedź B, ECHO-315) i BV2 (kosmetyka: ciepłe ściany, zimna podłoga), BV4 (zbyt mocny grading) idą w pętli retusz→ocena bez pytań. BV2 został pokazany przedwcześnie; pytanie o niego wycofuję.

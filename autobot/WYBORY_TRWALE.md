@@ -67,3 +67,6 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 
 ## Pełna ścieżka AutoBot dla każdego wytworu (ECHO-314, 2026-12-11)
 - Wszystko: Operator → Evaluator → Final Control → włączenie. Dotyczy zdjęć, filmów, scenariuszy, kart, wytycznych, skilli, rejestrów. Bez niezależnej oceny wytwór ma status „niezatwierdzony” i nie jest używany przez innych agentów.
+
+## Retusz → ocena → dopiero potem pytanie (ECHO-316, 2026-12-11)
+- Nie pytam właściciela o wadę, którą da się naprawić lokalnie. Retuszuję, oddaję do niezależnej oceny; pytam (A/B/C: kolejna generacja lub akceptacja) tylko po negatywnym werdykcie albo po wyczerpaniu retuszu.
