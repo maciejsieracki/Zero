@@ -832,7 +832,7 @@ Robić je jako krótkie wideo, czy jako stopklatki z ruchem dodanym w montażu? 
 - **A — bez kwestii** (kanon).
   - Za: (1) zgodne ze scenariuszem; (2) cisza i muzyka budują samotność Very.
   - Przeciw: (1) mniej informacji dla widza; (2) scena bez słów jest dłuższa w odbiorze.
-- **B — kwestia po norwesku z polskimi napisami.** Tekst norweski dostarcza właściciel.
+- **B — kwestia po norwesku z polskimi napisami.** [ODPADA wg ECHO-319: norweski tylko w sc. 1, Vera w Oslo po polsku.] Tekst norweski dostarcza właściciel.
   - Za: (1) zgodne z oznaczeniem języka w scenariuszu; (2) wzmacnia „Oslo”.
   - Przeciw: (1) nowa kwestia w kanonie; (2) wymaga twojego tekstu i nagrania.
 - **C — po angielsku z lekkim norweskim akcentem, polskie napisy.**

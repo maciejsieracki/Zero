@@ -228,7 +228,7 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 
 - Arkusz źródłowy: GL-07, 19 lat (A04 4.7). Wypowiedzi: 10 (E01-P3-001 do E01-P3-024).
 - Tembr (A04, PROPOZYCJA REZYSERSKA): świeży, młody, naturalny, lekko zmęczony, średnio-wysoki.
-- Język i akcent: polski (SC L639); w scenie pakowania także po polsku, bez napisów (ECHO-319; było: norweski, SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4).
+- Język i akcent: polski (SC L639); w scenie pakowania także po polsku, bez napisów (ECHO-319; było: norweski, SC L711); MAT-R4 BP3 L245 „Aga podobnie” (lekki akcent w scenie pakowania, źródło rzędu 4) nieaktualne po ECHO-319.
 - Opis źródłowy z A04 (EN, bez zmian): `Young woman, 19. Fresh, natural, slightly tired mid-high voice; direct; switches quietly to Norwegian with her mother in the packing scene.`
 - **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Polish. Young woman, 19. Good quality. Fresh, natural, slightly tired mid-high voice; direct; she switches quietly to Norwegian with her mother in one scene.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P3-001 (3300 ms); E01-P3-020 (4000 ms); E01-P3-024 (400 ms).

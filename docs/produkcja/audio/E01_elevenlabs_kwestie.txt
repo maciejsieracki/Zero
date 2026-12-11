@@ -66,7 +66,7 @@ B. Wklejanie tekstu i wymowa
   2. Liczby i symbole: dokumentacja zaleca nie pisać liczb cyframi ani symbolami, bo bywają wymawiane niejednoznacznie; aplikacja web ma automatyczną normalizację (https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech, sekcja Generate); w API apply_text_normalization ma wartość domyślną auto. Dlatego w polu TEKST DO WKLEJENIA liczby i skróty z cyframi są zapisane słownie wg pola Wymowa, a literalny tekst kanoniczny zostaje w polu TEKST DOSŁOWNY PL. Po generacji odsłuchaj osobno liczby, skróty (WHO, ESA, PSE) i nazwy własne.
   3. IPA: Eleven v4 rozumie IPA między ukośnikami (https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices, sekcja IPA with Eleven v4), ale wyniki zależą od głosu i frazy; używaj tylko, gdy zapis słowny nie zadziałał, i zapisz zmianę w rejestrze.
   4. Myślnik podwójny (dwa znaki minus) ze scenariusza jest zachowany w polu wklejenia; czy v4 czyta go jako pauzę, trzeba sprawdzić na próbce (NIEPOTWIERDZONE).
-  5. Dla wypowiedzi po norwesku i angielsku blok ma warianty: PL (napisy, kanon), NO lub EN (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą język; wybór wariantu to decyzja Q3). Przy zmianie języka względem głosu referencyjnego v4 generuje płynną mowę w języku docelowym i nie przenosi akcentu głosu referencyjnego (https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4, Native accent handling), więc dla norweskiego wybierz głos norweski w tym języku (albo opis Native Norwegian).
+  5. Dla wypowiedzi po angielsku blok ma warianty: PL (napisy, kanon) i EN (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą język; wybór wariantu to decyzja Q3). ECHO-319: kwestie Very i Agi po polsku, bez napisów, bez wariantu NO (wyjątek: szept w sc. 1). Przy zmianie języka względem głosu referencyjnego v4 generuje płynną mowę w języku docelowym i nie przenosi akcentu głosu referencyjnego (https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4, Native accent handling), więc dla norweskiego wybierz głos norweski w tym języku (albo opis Native Norwegian).
 
 C. Znaczniki emocji i pauzy (v4)
   Źródło: https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices (sekcja Prompting Eleven v4).
@@ -103,7 +103,7 @@ F. Kontrola po generacji (skrót; pełna lista 15 punktów jest w drugim pliku, 
 G. Decyzje otwarte właściciela (skrót; pełne opcje A, B, C i rekomendacje są w drugim pliku, sekcja 8). Do czasu odpowiedzi stosuj wartości domyślne z tej listy
   Q1 format plików: domyślnie mp3_44100_128; inne: MP3 192 kbps (plan Creator+), WAV lub PCM 44,1 kHz (plan Pro+ w API).
   Q2 konto i plan: nie założono konta ani nie sprawdzono planu; zapisz plan w rejestrze.
-  Q3 wypowiedzi obce i język Very i Agi: domyślnie generuj wariant PL albo oznacz take jako testowy; warianty NO i EN to propozycje tłumaczenia do weryfikacji.
+  Q3 wypowiedzi obce i język Very i Agi: domyślnie generuj wariant PL albo oznacz take jako testowy; wariant EN to propozycja tłumaczenia do weryfikacji; ECHO-319: Vera i Aga po polsku poza szeptem w sc. 1.
   Q4 głos dziecka (mała Aga, E01-P2-015 i E01-P2-017): nie generuj przed odpowiedzią.
   Q5 droga do głosów (Voice Design, biblioteka, mieszana): decyduje właściciel.
   Q6 dźwięki bez słów: lista DZWIEK-E01-01..11 na końcu pliku.
@@ -3965,7 +3965,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 2,6-3,0 sł/s; pytanie z wznoszeniem po „jedzenia?”; „do ósmej” wyraźnie
-  Akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4)
+  Akcent: polski (SC L639); w gabinecie też po polsku (SC L711; ECHO-319)
   Tembr: świeży, młody, naturalny, lekko zmęczony, średnio-wysoki (A04 4.7, P3)
   Emocja i podtekst: naturalność córki, która jeszcze nie wie; podtekst: brak
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4010,7 +4010,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 2,4-2,7 sł/s; krótkie, dwie frazy; bez wzrostu
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: spokojna kontrola; podtekst: „nie pytaj”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4054,7 +4054,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 2,2-2,6 sł/s; pytanie z lekkim wznoszeniem; pauza po pytaniu
-  Akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4)
+  Akcent: polski (SC L639); w gabinecie też po polsku (SC L711; ECHO-319)
   Tembr: świeży, młody, naturalny, lekko zmęczony, średnio-wysoki (A04 4.7, P3)
   Emocja i podtekst: czujna troska; podtekst: „widzę, że coś się dzieje”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4098,7 +4098,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 1 słowo, 0,3-0,5 s; kropka opadająca, bez ciepła
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: sucha obrona; podtekst: „nie teraz”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4143,7 +4143,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 2,6-3,0 sł/s; pauza po „dzwonił.”; „w sobotę na obiad” wyraźnie
-  Akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4)
+  Akcent: polski (SC L639); w gabinecie też po polsku (SC L711; ECHO-319)
   Tembr: świeży, młody, naturalny, lekko zmęczony, średnio-wysoki (A04 4.7, P3)
   Emocja i podtekst: ostrożność; podtekst: „tata coś próbuje”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4188,7 +4188,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 2,2-2,6 sł/s; pauza 0,5-1,0 s przed kwestią; „Idź,” krótko, „jeśli chcesz.” ciszej
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: kontrolowana obojętność; podtekst: „możesz iść, ja i tak wiem”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4232,7 +4232,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 1 słowo, 0,5-0,8 s; opadająca intonacja, cicho
-  Akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4)
+  Akcent: polski (SC L639); w gabinecie też po polsku (SC L711; ECHO-319)
   Tembr: świeży, młody, naturalny, lekko zmęczony, średnio-wysoki (A04 4.7, P3)
   Emocja i podtekst: prośba o szczerość; podtekst: „powiedz mi”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4276,7 +4276,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 2,4-2,7 sł/s; „Aga.” oddzielnie, pauza, „Zjedz zupę.” miękko
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: czułe zamknięcie; podtekst: „nie dziś”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4321,7 +4321,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: „Kaśce” (miejscownik od Kaśka) wyraźnie; nie rozwijać do „Katarzyna”
   Tempo i pauzy: 2,4-2,7 sł/s; pauza po „Wiem”; „o Kaśce” wyraźnie i płasko
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: stłumiony chłód; podtekst: „widziałam”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4409,7 +4409,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 2,4-2,7 sł/s; pauza po „wyjaśnień.”; „to już koniec” z lekkim naciskiem, pytanie
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: kontrolowana stanowczość; podtekst: „powiedz prawdę”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4498,7 +4498,7 @@ KONTEKST (ECHO-068):
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
   Wymowa: pełne polskie diakrytyki; zapis kanoniczny bez zmian; szczególnych trudności wymowy w tej kwestii: brak
   Tempo i pauzy: 3 słowa; pauza 0,4-0,6 s po kwestii Marka; kropka opadająca
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: chłodne zamknięcie; podtekst: „nie ma już nic do dodania”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4518,15 +4518,13 @@ POSTAĆ: AGA
 GŁOS (symbol z instrukcji .md): G-AGA-19 (arkusz GL-07 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Naprawdę wyjeżdżasz.
-DYDASKALIA SC (nie czytać): po norwesku -- napisy polskie
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+DYDASKALIA SC (nie czytać): brak (ECHO-319: adnotacja o języku usunięta ze scenariusza)
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [quiet, hurt, flat statement] Naprawdę wyjeżdżasz.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[quiet, hurt, flat statement] Du reiser virkelig.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -4543,9 +4541,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: gabinet: szelest pakowania, papier, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 2,2-2,6 sł/s; kropka, nie pytanie; „Naprawdę” z akcentem
-  Akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4)
+  Akcent: polski (SC L639); w gabinecie też po polsku (SC L711; ECHO-319)
   Tembr: świeży, młody, naturalny, lekko zmęczony, średnio-wysoki (A04 4.7, P3)
   Emocja i podtekst: cicha pretensja i smutek; podtekst: „nie rób tego”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4554,7 +4552,7 @@ CZAS DOCELOWY (ms): 800
   okno w sekwencji (ms): 118000-119200 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 118,0-119,2)
   okno w sekwencji (klatki 24 fps): 2832-2861 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-014_AGA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -4565,15 +4563,13 @@ POSTAĆ: VERA
 GŁOS (symbol z instrukcji .md): G-VERA-P3 (arkusz GL-05 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Tak.
-DYDASKALIA SC (nie czytać): po norwesku, nie przerywając pakowania
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+DYDASKALIA SC (nie czytać): nie przerywając pakowania
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [brief, level, packing] Tak.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[brief, level, packing] Ja.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -4590,9 +4586,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 1 słowo, 0,3-0,5 s; kropka
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: chłodna powściągliwość; podtekst: „nie dopytuj”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4601,7 +4597,7 @@ CZAS DOCELOWY (ms): 400
   okno w sekwencji (ms): 121500-121900 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 121,5-121,9)
   okno w sekwencji (klatki 24 fps): 2916-2926 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-015_VERA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -4612,14 +4608,12 @@ POSTAĆ: AGA
 GŁOS (symbol z instrukcji .md): G-AGA-19 (arkusz GL-07 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Do Norwegii.
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [quiet, flat] Do Norwegii.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[quiet, flat] Til Norge.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -4636,9 +4630,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 2 słowa; kropka, nie pytanie
-  Akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4)
+  Akcent: polski (SC L639); w gabinecie też po polsku (SC L711; ECHO-319)
   Tembr: świeży, młody, naturalny, lekko zmęczony, średnio-wysoki (A04 4.7, P3)
   Emocja i podtekst: niedowierzanie; podtekst: „tak daleko?”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4647,7 +4641,7 @@ CZAS DOCELOWY (ms): 800
   okno w sekwencji (ms): 124500-125300 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 124,5-125,3)
   okno w sekwencji (klatki 24 fps): 2988-3007 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-016_AGA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -4658,14 +4652,12 @@ POSTAĆ: VERA
 GŁOS (symbol z instrukcji .md): G-VERA-P3 (arkusz GL-05 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Jest projekt w Oslo. Dostałam finansowanie.
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [level, matter-of-fact, guarded] Jest projekt w Oslo. Dostałam finansowanie.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[level, matter-of-fact, guarded] Det er et prosjekt i Oslo. Jeg har fått finansiering.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -4682,9 +4674,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 2,4-2,7 sł/s; pauza po „Oslo.”
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: rzeczowość jako tarcza; podtekst: „to jest wystarczające wyjaśnienie”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4693,7 +4685,7 @@ CZAS DOCELOWY (ms): 2400
   okno w sekwencji (ms): 127500-130700 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 127,5-130,7)
   okno w sekwencji (klatki 24 fps): 3060-3137 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-017_VERA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -4705,14 +4697,12 @@ GŁOS (symbol z instrukcji .md): G-AGA-19 (arkusz GL-07 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 To nie dlatego.
 DYDASKALIA SC (nie czytać): po chwili
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [quiet, certain, perceptive] To nie dlatego.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[quiet, certain, perceptive] Det er ikke derfor.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -4729,9 +4719,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 3 słowa; pauza 0,6-1,0 s przed kwestią; cicho
-  Akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4)
+  Akcent: polski (SC L639); w gabinecie też po polsku (SC L711; ECHO-319)
   Tembr: świeży, młody, naturalny, lekko zmęczony, średnio-wysoki (A04 4.7, P3)
   Emocja i podtekst: cicha pewność; podtekst: „znam prawdziwy powód”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4740,7 +4730,7 @@ CZAS DOCELOWY (ms): 1200
   okno w sekwencji (ms): 133500-134700 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 133,5-134,7)
   okno w sekwencji (klatki 24 fps): 3204-3233 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-018_AGA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -4751,14 +4741,12 @@ POSTAĆ: VERA
 GŁOS (symbol z instrukcji .md): G-VERA-P3 (arkusz GL-05 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Nie tylko dlatego.
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [quiet, honest, pained] Nie tylko dlatego.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[quiet, honest, pained] Ikke bare derfor.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -4775,9 +4763,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 3 słowa; pauza przed kwestią; kropka opadająca
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: uczciwość z bólem; podtekst: „masz rację”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4786,7 +4774,7 @@ CZAS DOCELOWY (ms): 1200
   okno w sekwencji (ms): 137500-139500 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 137,5-139,5)
   okno w sekwencji (klatki 24 fps): 3300-3348 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-019_VERA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -4797,14 +4785,12 @@ POSTAĆ: AGA
 GŁOS (symbol z instrukcji .md): G-AGA-19 (arkusz GL-07 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść.
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [firm, angry underneath, pleading] Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[firm, angry underneath, pleading] Du trenger ikke å flykte. Det er du som burde bli. Han burde gå.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -4821,9 +4807,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 2,4-2,8 sł/s; trzy zdania, rosnąca stanowczość; pauzy po kropkach
-  Akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4)
+  Akcent: polski (SC L639); w gabinecie też po polsku (SC L711; ECHO-319)
   Tembr: świeży, młody, naturalny, lekko zmęczony, średnio-wysoki (A04 4.7, P3)
   Emocja i podtekst: gniew i troska; podtekst: „to on powinien płacić”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4832,7 +4818,7 @@ CZAS DOCELOWY (ms): 4000
   okno w sekwencji (ms): 144500-152100 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 144,5-152,1)
   okno w sekwencji (klatki 24 fps): 3468-3650 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-020_AGA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -4843,14 +4829,12 @@ POSTAĆ: VERA
 GŁOS (symbol z instrukcji .md): G-VERA-P3 (arkusz GL-05 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Aga.
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
-[gentle, restraining] Aga.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [gentle, restraining] Aga.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -4867,9 +4851,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 1 słowo, 0,4-0,6 s; kropka, miękko
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: łagodne ucięcie; podtekst: „nie rób tego”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4878,7 +4862,7 @@ CZAS DOCELOWY (ms): 400
   okno w sekwencji (ms): 154500-154900 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 154,5-154,9)
   okno w sekwencji (klatki 24 fps): 3708-3718 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-021_VERA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -4889,14 +4873,12 @@ POSTAĆ: AGA
 GŁOS (symbol z instrukcji .md): G-AGA-19 (arkusz GL-07 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Co?
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [short, challenging] Co?
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[short, challenging] Hva?
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -4913,9 +4895,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 1 słowo, 0,3-0,5 s; wznoszenie
-  Akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4)
+  Akcent: polski (SC L639); w gabinecie też po polsku (SC L711; ECHO-319)
   Tembr: świeży, młody, naturalny, lekko zmęczony, średnio-wysoki (A04 4.7, P3)
   Emocja i podtekst: krótkie niezrozumienie/wyzwanie
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4924,7 +4906,7 @@ CZAS DOCELOWY (ms): 400
   okno w sekwencji (ms): 157500-157900 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 157,5-157,9)
   okno w sekwencji (klatki 24 fps): 3780-3790 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-022_AGA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -4935,14 +4917,12 @@ POSTAĆ: VERA
 GŁOS (symbol z instrukcji .md): G-VERA-P3 (arkusz GL-05 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Muszę wyjechać. To było moje. Ten projekt, ta praca. Muszę to zrobić sama, bez -- bez tego wszystkiego.
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [quiet, firm, honest, breaking slightly] Muszę wyjechać. To było moje. Ten projekt, ta praca. Muszę to zrobić sama, bez -- bez tego wszystkiego.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[quiet, firm, honest, breaking slightly] Jeg må reise. Det var mitt. Dette prosjektet, dette arbeidet. Jeg må gjøre det alene, uten -- uten alt det der.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -4959,9 +4939,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 2,4-2,7 sł/s; pauza po „moje.”, po „praca.”; urwanie i powtórzenie „bez -- bez” (zachować)
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: stanowcza szczerość; podtekst: „to jedyne, co mi zostało”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -4970,7 +4950,7 @@ CZAS DOCELOWY (ms): 6800
   okno w sekwencji (ms): 160500-168900 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 160,5-168,9)
   okno w sekwencji (klatki 24 fps): 3852-4054 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-023_VERA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -4982,14 +4962,12 @@ GŁOS (symbol z instrukcji .md): G-AGA-19 (arkusz GL-07 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Wrócisz?
 DYDASKALIA SC (nie czytać): cicho
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [very quiet, vulnerable] Wrócisz?
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[very quiet, vulnerable] Kommer du tilbake?
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -5006,9 +4984,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: 1 słowo; pauza przed kwestią (długa chwila); wznoszenie
-  Akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4)
+  Akcent: polski (SC L639); w gabinecie też po polsku (SC L711; ECHO-319)
   Tembr: świeży, młody, naturalny, lekko zmęczony, średnio-wysoki (A04 4.7, P3)
   Emocja i podtekst: cichy lęk; podtekst: „nie zostawiaj mnie”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -5017,7 +4995,7 @@ CZAS DOCELOWY (ms): 400
   okno w sekwencji (ms): 174500-176100 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 174,5-176,1)
   okno w sekwencji (klatki 24 fps): 4188-4226 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-024_AGA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -5029,14 +5007,12 @@ GŁOS (symbol z instrukcji .md): G-VERA-P3 (arkusz GL-05 w A04_arkusze_glosow.md
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Zadzwonię, kiedy dojadę.
 DYDASKALIA SC (nie czytać): milczy przez chwilę
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [quiet, evasive, tired] Zadzwonię, kiedy dojadę.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[quiet, evasive, tired] Jeg ringer når jeg er framme.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -5053,9 +5029,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: matka i córka dorosła: bezpośredni, krótki, wstrzymany; Vera i Marek: oficjalnie spokojny po zdradzie
   Środowisko akustyczne i kanał: kuchnia mieszkania wieczorem (cisza, garnek, kroki); korytarz wydziału: ciche echo, pusty o tej porze (PROPOZYCJA REZYSERSKA); gabinet: szelest pakowania, pudełka
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji przez osobę znającą norweski; BRAK DANYCH w źródłach); wariant PL = tekst kanoniczny (napisy PL)
+  Wymowa: po polsku, tekst kanoniczny, bez napisów (ECHO-319)
   Tempo i pauzy: pauza 1,0-1,5 s przed kwestią; 3 słowa; kropka opadająca
-  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714)
+  Akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); w gabinecie po polsku (SC L711-L714; ECHO-319)
   Tembr: równy, głęboki, kontrolowany (A04 4.5, kolumna P3)
   Emocja i podtekst: unik; podtekst: „nie wiem”
   Sytuacja: kilka epizodów: kuchnia, korytarz wydziału, po kilku tygodniach pakowanie w gabinecie (SC L704-L707)
@@ -5064,7 +5040,7 @@ CZAS DOCELOWY (ms): 1200
   okno w sekwencji (ms): 180000-182400 (WYLICZENIE: sekundy z pliku UJ x 1000; źródło w s: 180,0-182,4)
   okno w sekwencji (klatki 24 fps): 4320-4378 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L639/L642 „po polsku” a SC L711/L714 „po norwesku -- napisy polskie” w jednej scenie (A04 RG-03): kanon SC, tekst nie tłumaczy zmiany języka; język dalszych kwestii po L714: BRAK DANYCH, WNIOSEK: ciągłość norweskiego do końca sceny; nie rozstrzygać (ABC Q3)
+ZMIANA KANONICZNA: brak (ECHO-319: SC L711/L714 zmieniony na polski, bez napisów; A04 RG-03 zamknięte)
 PLIK WYJŚCIOWY: E01-P3-025_VERA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -5340,15 +5316,13 @@ POSTAĆ: VERA
 GŁOS (symbol z instrukcji .md): G-VERA-P4 (arkusz GL-05 w A04_arkusze_glosow.md)
 TEKST DOSŁOWNY PL (scenariusz, G2):
 Moje.
-DYDASKALIA SC (nie czytać): do siebie, bardzo cicho, po norwesku -- napisy
-TEKST DO WKLEJENIA, WARIANT PL (PROPOZYCJA znaczników; tekst wg kanonu = napisy PL):
+DYDASKALIA SC (nie czytać): do siebie, bardzo cicho
+TEKST DO WKLEJENIA (PROPOZYCJA znaczników; po polsku, bez napisów, ECHO-319):
 [whispering, very quiet, barely voiced] Moje.
-TEKST DO WKLEJENIA, WARIANT NO (PROPOZYCJA tłumaczenia; wymaga weryfikacji przez osobę znającą norweski; wybór wariantu = pytanie ABC Q3 w instrukcji):
-[whispering, very quiet, barely voiced] Mitt.
 USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I USTAWIENIA na początku tego pliku):
   Głos: symbol z pola GŁOS (definicja w sekcji DEFINICJE SYMBOLI GŁOSÓW)
   Model: eleven_v4; Stability 0,5 (start); Similarity 0,75 (start); Style: wg strony v4 niedostępny; Speed: NIEPOTWIERDZONE dla v4 (sprzeczność źródeł, A.2; zostaw 1); SSML: niewspierane
-  Język tekstu: polski (wariant PL) albo norweski (wariant NO), wybór wg Q3; tekst obcojęzyczny wklejasz w całości w języku docelowym
+  Język tekstu: polski (ECHO-319), bez napisów
   Format wyjścia: mp3_44100_128 (domyślny; zmiana wg Q1); seed (tylko API): zapisz seed zatwierdzonego take'u
   Kanał: plik suchy, efekt kanału w montażu wg pola Środowisko akustyczne i kanał (Q14)
 KONTEKST (ECHO-068):
@@ -5365,9 +5339,9 @@ KONTEKST (ECHO-068):
   Rejestr i formalność: wewnętrzny, szept do siebie
   Środowisko akustyczne i kanał: Oslo w deszczu (SC L898), deszcz za szybą, cisza gabinetu (UJ15 PC-03)
 WARSTWA WYKONANIA (ECHO-047; PROPOZYCJA REZYSERSKA, o ile nie wskazano linii SC lub źródła):
-  Wymowa: wariant NO (PROPOZYCJA tłumaczenia, wymaga weryfikacji): „Mitt.”; wariant PL: tekst kanoniczny „Moje.” (dwie sylaby, akcent na pierwszą)
+  Wymowa: po polsku: „Moje.” (dwie sylaby, akcent na pierwszą; ECHO-319)
   Tempo i pauzy: 1,0 sł/s (UJ15 K01: 1,0 s; w UJ15 w toku rund); szept; po słowie cisza ok. 1,5 s; kropka opadająca
-  Akcent: norweski (SC L900); jedno slowo
+  Akcent: polski (SC L900; ECHO-319); jedno słowo
   Tembr: cienki, przygaszony, prawie bez dźwięczności (A04 4.5, kolumna P4)
   Emocja i podtekst: kondensat żalu i poczucia własności; podtekst: „to są moje wyniki” (SC L885, L888-L889)
   Sytuacja: stoi przy oknie, deszcz
@@ -5377,7 +5351,7 @@ CZAS DOCELOWY (ms): 1000
   okno w sekwencji (klatki 24 fps): 1188-1212 (WYLICZENIE: ms x 24 / 1000, zaokrąglone do całej klatki; 1 klatka = 41,667 ms)
   UWAGA: UJ w toku rund (ECHO-065): czas z UJ z adnotacją; tekst kwestii wg SC
   Długość wygenerowanego pliku zmierzyć po generacji i porównać z wartością docelową (instrukcja, kontrola jakości); czy v4 pozwala regulować tempo (Speed) jest NIEPOTWIERDZONE (A.2), więc wartość jest celem kontroli, nie parametrem.
-ZMIANA KANONICZNA: SC L900 „po norwesku -- napisy” a MAT-R4 BP4 L12 „po angielsku z norweskim akcentem” (A04 RG-06): obowiązuje SC; nie rozstrzygać (ABC Q3); zmiana sceny: napis „DWA LATA PO WYJEŹDZIE Z WARSZAWY.” (SC L869): bez zmiany, rok BRAK DANYCH (W-051-5)
+ZMIANA KANONICZNA: ECHO-319: SC L900 „Moje.” po polsku, bez napisu (A04 RG-06 zamknięte); napis „DWA LATA PO WYJEŹDZIE Z WARSZAWY.” (SC L869): bez zmiany, rok BRAK DANYCH (W-051-5)
 PLIK WYJŚCIOWY: E01-P4-001_VERA_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
@@ -7143,5 +7117,5 @@ Poniższe elementy scenariusza są tekstem ekranowym lub paskiem; w tym pliku ni
 UWAGI KOŃCOWE
 Scena 8 (Vera w Oslo), wstawka T-7 i Scena 15 nie mają w scenariuszu kwestii mówionych (UJ10, UJ13, UJ23: lista kwestii pusta; tekst ekranowy i obraz). W Scenie 14 poza dwiema wypowiedziami z tego pliku występują dźwięki z listy DZWIEK-NIEMOWNY oraz syreny i muzyka (A07), których ElevenLabs tu nie dotyczy.
 Rozbieżności źródeł ważne dla głosu (RG-01..RG-13 w A04_arkusze_glosow.md) są pokazane w instrukcji z dwoma cytatami i oznaczone w polu ZMIANA KANONICZNA przy konkretnej kwestii; żadna z nich nie została rozstrzygnięta.
-Kwestie po norwesku w E01: E01-S03-001, E01-P2-015, E01-P2-016, E01-P2-017 (język odpowiedzi do ojca: BRAK DANYCH), E01-P3-014..E01-P3-025 (od linii L711, język dalszych kwestii: WNIOSEK z ciągłości) i E01-P4-001. Kwestia po angielsku: E01-S14-001. Warianty NO i EN w polu „TEKST DO WKLEJENIA” są PROPOZYCJĄ tłumaczeń i wymagają weryfikacji przez osobę znającą język.
+Kwestia po norwesku w E01 (ECHO-319): tylko E01-S03-001 (szept w sc. 1, ECHO-109); bloki E01-P2-015..017 (sc. 7) wg ECHO-318, poza tą zmianą; E01-P3-014..025 i E01-P4-001 po polsku. Kwestia po angielsku: E01-S14-001. Warianty EN w polu „TEKST DO WKLEJENIA” są PROPOZYCJĄ tłumaczeń i wymagają weryfikacji przez osobę znającą język.
 KONIEC PLIKU. Liczba bloków wypowiedzi: 150.

@@ -74,7 +74,7 @@ Numeracja linii zrodlowych: plik scenariusza, wersja z MANIFEST.sha256.
 | 66 | P4 | "Na ekranie napis: Oslo, dwa lata po wyjezdzie z Warszawy." | L869 `Napis: "OSLO. DWA LATA PO WYJEŹDZIE Z WARSZAWY."` |
 | 67 | P4 | Tytul artykulu i autor oddane narracja | L876-L879 (tekst na ekranie) |
 | 68 | P4 | "Jej twarz nie wyraza nic. Absolutnie nic." | L882 `Jej twarz -- nic. Absolutnie nic.` |
-| 69 | P4 | "Mowi do siebie bardzo cicho, po norwesku" | L900 `VERA (do siebie, bardzo cicho, po norwesku -- napisy)` |
+| 69 | P4 | "Mowi do siebie bardzo cicho" (ECHO-319: bez "po norwesku") | L900 `VERA (do siebie, bardzo cicho)` |
 | 70 | P4 | "Laboratorium, noc" (zamiast "Ciecie. Laboratorium. Noc.") | L907 `Cięcie. Laboratorium. Noc.` |
 | 71 | Scena 9 | "Wlaczony telewizor, program informacyjny" | L930 `Telewizor. Program informacyjny.` |
 | 72 | Scena 9 | "Karolina mowi, nie odrywajac wzroku od telefonu" | L937 `KAROLINA (nie odrywając wzroku od telefonu)` |

@@ -100,7 +100,7 @@ S12-005, który jest przycięty.
 Pominięcie wszystkich sześciu jest uzasadnione otwartą decyzją:
 - P2-016: decyzja 7 w `ANALIZA_gotowosci_scena7_P2.md` („dotyczy kwestii Very P2-016”).
 - P2-015 i P2-017: decyzja 7 (głos i język małej Agi).
-- P3-015 i P3-022: scenariusz „po norwesku” w gabinecie, RG-03/Q3.
+- P3-015 i P3-022: [ECHO-319: zamknięte — gabinet po polsku, bez napisów; nagrania PL zgodne ze scenariuszem] było: scenariusz „po norwesku” w gabinecie, RG-03/Q3.
 - S06-005: decyzja 4 w `ANALIZA_gotowosci_scena8_PSE_Ares.md` (zostaje plik 031 albo nowe wykonanie).
 
 ## 7. S12-005 — cięcie

@@ -17,3 +17,16 @@ Cytaty historyczne („było: …”) zostają. Sc. 1 i sc. 7 nietknięte. Bez k
 
 ## Kontrole
 `macierz_zaleznosci.py check`: DIFF RAZEM = 0; `skan_zestawu.py`: kod 0.
+
+## Runda 2 (po werdykcie PWN)
+Kopie: `_kopie_przed_ECHO319/*_jezyk4.*`.
+- RD-K10: indeks i kolejność ZAMKNIETA (ECHO-319), liczniki 49 OTWARTA.
+- A04: GO-12 (słowo po polsku), arkusze Very P3/P4 i Agi P3.
+- `E01_elevenlabs_kwestie.txt`: 24 bloki P3 i P4 bez wariantu NO i napisów.
+- B-123: rozwiązane (sc. 1 norweski, sc. 10 polski).
+- Inne: UJ13, ANALIZA P3, ZBIORCZE, DECYZJE sc9-12, DOGRANIA, instrukcja, audiobook.
+- Zostawione: sc. 1, sc. 7 (ECHO-318: m.in. A04 l. 357, A03 ZR-13, P2-015..017), cytaty „było”.
+
+„Moje.” (E01-P4-001): spec ma tekst „Moje.”, `pl`; mp3 0,68 s; brak STT i odsłuchu, więc **do odsłuchu właściciela**.
+
+Kontrole: DIFF RAZEM = 0; `skan_zestawu.py` kod 0.

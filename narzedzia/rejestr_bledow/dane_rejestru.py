@@ -885,7 +885,7 @@ r("at_jezyk", AT, LAB + " (szept Very); " + "sc. 10 [P3] (K14–K25)",
   "Nagranie zrobione przed decyzją językową.",
   "Język każdej kwestii w karcie; STT z rozpoznaniem języka.",
   "STT: wykryty język = język z karty.",
-  "audio", "rozwiązane w sc. 1; P3 do decyzji")
+  "audio", "rozwiązane: sc. 1 norweski (ECHO-109); sc. 10 po polsku (ECHO-319)")
 r("at_seedance_pl", AT, "test Seedance (2026-12-05)",
   "Mowa po polsku generowana przez Seedance nie działa.",
   "„na język polski to kompletnie nie działa” (2026-12-05)",

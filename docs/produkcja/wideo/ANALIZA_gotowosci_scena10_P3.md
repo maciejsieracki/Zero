@@ -132,7 +132,7 @@ ECHO-207/212 dotyczą wyłącznie małej Agi), **Dąbrowski = Matt** („Deep & 
 | P3-011 | Vera | „Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.” | `E01-P3-011.mp3` | 3,52 | jest |
 | P3-012 | Dąbrowski | „Nie wiem.” | było `E01-P3-012.mp3` → jest `E01-P3-012_v4.mp3` (aktualizacja ECHO-213, data 2026-12-09) | było 1,99 → jest 0,60 (okno UJ11-21 było 2,50–3,10 → jest 2,50–3,30 wg sygnału ścieżki v3, aktualizacja ECHO-213 r2) | jest; było: pauza 0,73 s między słowami — odsłuch → `_v4` zastępuje stary plik |
 | P3-013 | Vera | „To ja wiem.” | `E01-P3-013.mp3` | 0,64 | jest; zostaje (odpowiedź z treścią na „Nie wiem.”) |
-| P3-014 | Aga | „Naprawdę wyjeżdżasz.” | `E01-P3-014.mp3` | 1,33 | jest po polsku; scenariusz: po norwesku (Q-05) |
+| P3-014 | Aga | „Naprawdę wyjeżdżasz.” | `E01-P3-014.mp3` | 1,33 | jest po polsku; scenariusz zgodny (ECHO-319, było: po norwesku, Q-05) |
 | P3-015 | Vera | „Tak.” | — | — | **BRAK** (Q-05, język) |
 | P3-016 | Aga | „Do Norwegii.” | `E01-P3-016.mp3` | 0,89 | jest po polsku (Q-05) |
 | P3-017 | Vera | „Jest projekt w Oslo. Dostałam finansowanie.” | `E01-P3-017.mp3` | 2,92 | jest po polsku (Q-05) |
@@ -146,7 +146,7 @@ ECHO-207/212 dotyczą wyłącznie małej Agi), **Dąbrowski = Matt** („Deep & 
 | P3-025 | Vera | „Zadzwonię, kiedy dojadę.” | `E01-P3-025.mp3` | 1,65 | jest; do końca pliku (B-128) |
 
 Teksty plików zgodne z aktualnym scenariuszem (porównanie z polem `text` spec). Skrótów w tej scenie nie ma (ECHO-189 nie dotyczy).
-Do nagrania po decyzji Q-05: P3-015 (Luiza), P3-022 (Kinga); przy wariancie norweskim — także P3-014…025 (12 kwestii obecnych).
+Do nagrania po decyzji Q-05: P3-015 (Luiza), P3-022 (Kinga); wariant norweski odpadł (ECHO-319: gabinet po polsku, bez napisów), więc P3-014…025 zostają.
 Odsłuch (bez kosztu): P3-001, -007, -008, -009, -021, -025 (mowa do końca pliku), P3-010 (wymowa imienia), P3-012 (pauza; aktualizacja ECHO-213, data 2026-12-09: zastąpione plikiem `E01-P3-012_v4.mp3`).
 
 ## 6. Ryzyka
@@ -162,7 +162,7 @@ Odsłuch (bez kosztu): P3-001, -007, -008, -009, -021, -025 (mowa do końca plik
 | R7 | krzesełko dziecięce z referencji M10 | błąd epoki (Aga 19) | K1–K3 bez krzesełka; negative | karta sek. 1 |
 | R8 | ukłon przy wejściu/wyjściu | odrzucenie klipu | „no head bow” | ECHO-190; B-193 |
 | R9 | tekst na grzbietach książek, kartkach, szyldach za oknem | nieczytelne napisy | „no text”; negative | K-13 |
-| R10 | brak audio P3-015, P3-022 i język gabinetu | UJ11-30, -38 bez dźwięku; nagrania polskie przy scenariuszu norweskim | Q-05; klatki nie zależą od audio | B-123, B-199 |
+| R10 | brak audio P3-015, P3-022 i język gabinetu | UJ11-30, -38 bez dźwięku; [ECHO-319: zamknięte — scenariusz po polsku, nagrania zgodne] | Q-05; klatki nie zależą od audio | B-123, B-199 |
 
 ## 7. Koszt (bez zmian względem karty)
 

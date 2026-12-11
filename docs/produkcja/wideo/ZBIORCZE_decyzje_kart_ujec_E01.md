@@ -34,7 +34,7 @@ Razem z obrazami ok. **125–126 USD** (bez poprawek i powtórek; z doświadczen
 ## 2. Decyzje blokujące (bez nich nie da się generować)
 
 1. **Zgoda na wizerunek dziecka** — mała Aga w P2 (6 ujęć UJ8-24…29) i dziewczynki ze zdjęcia w telefonie (scena 8).
-2. **Język nagrań** — scenariusz mówi „po norwesku/angielsku”, nagrania są po polsku: scena 3 („Już po wszystkim”), P2 (-015/-016), P3 (K14–K25), P4 („Moje.”), scena 14 (premier/WHO i szept Agi), T-1. Zostaje polski?
+2. **Język nagrań** [ECHO-319: P3 (K14–K25) i P4 („Moje.”) zamknięte — po polsku, bez napisów; P2 wg ECHO-318; sc. 1 szept po norwesku, ECHO-109] — scenariusz mówił „po norwesku/angielsku”, nagrania są po polsku: scena 3 („Już po wszystkim”), P2 (-015/-016), P3 (K14–K25), P4 („Moje.”), scena 14 (premier/WHO i szept Agi), T-1. Zostaje polski?
 3. **Wiek Wolskiej** (T-1) — bez tego brak jej referencji.
 4. **Strój Pawła jako pacjenta** (sc. 12) — koszula szpitalna zamiast zielonego stroju z referencji.
 

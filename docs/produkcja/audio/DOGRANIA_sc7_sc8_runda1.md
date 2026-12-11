@@ -56,7 +56,7 @@ Mowa stara/nowa w sekundach; przy Q25 zamiast starej długości podano cel z inw
 ## 4. Pominięte (zależą od otwartej decyzji)
 
 - P2-016: język Very (decyzja 7, wariant norweski). [ECHO-318: zamknięte — po polsku, bez napisów; nagranie PL zostaje.]
-- P3-015 „Tak.” i P3-022 „Co?” (Q25): gabinet K14–K25, w scenariuszu „po norwesku”. Język nadal otwarty (Q-05, `KARTY_UJEC_P3.md`).
+- P3-015 „Tak.” i P3-022 „Co?” (Q25): gabinet K14–K25, w scenariuszu było „po norwesku”. [ECHO-319: zamknięte — gabinet po polsku, bez napisów; scenariusz zmieniony, nagrania PL zgodne.]
 - P2-015 i P2-017: mała Aga (głos i język). [ECHO-318: język zamknięty — po polsku.]
 - S06-005 Tomek: decyzja 4; nagranie istnieje, więc to nie jest brak.
 - P2-005 i P2-012 nagrano głosem Matt, jak pozostałe kwestie P2. Jeśli decyzja 8 zmieni głos Dąbrowskiego, trzeba je nagrać ponownie.

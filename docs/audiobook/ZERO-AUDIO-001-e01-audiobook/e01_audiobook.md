@@ -414,11 +414,11 @@ Vera kiwa głową, jakby to była odpowiedź, której się spodziewała i które
 
 Wstaje i wychodzi z kuchni. Marek zostaje przy zlewie. Patrzy przez okno. Za oknem Warszawa w nocy.
 
-Kilka tygodni później. Vera w gabinecie pakuje rzeczy do pudełka. Spokojnie, metodycznie. Zdjęcia ze ściany. Książki z półki. W drzwiach stoi Aga i patrzy. Mówi po norwesku.
+Kilka tygodni później. Vera w gabinecie pakuje rzeczy do pudełka. Spokojnie, metodycznie. Zdjęcia ze ściany. Książki z półki. W drzwiach stoi Aga i patrzy.
 
 — Naprawdę wyjeżdżasz.
 
-Vera odpowiada po norwesku, nie przerywając pakowania.
+Vera odpowiada, nie przerywając pakowania.
 
 — Tak.
 
@@ -524,7 +524,7 @@ W przypisach, drobnym drukiem, na stronie czternastej, jedno zdanie: Dane wstęp
 
 Vera zatrzymuje się na tym przypisie. Czyta go trzy razy. Zamyka laptopa. Siedzi w ciszy przez bardzo długą chwilę.
 
-Potem wstaje i podchodzi do okna. Oslo w deszczu. Jej miasto. Jej okno. Mówi do siebie bardzo cicho, po norwesku.
+Potem wstaje i podchodzi do okna. Oslo w deszczu. Jej miasto. Jej okno. Mówi do siebie bardzo cicho.
 
 — Moje.
 
