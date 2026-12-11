@@ -2049,3 +2049,7 @@ Decyzje techniczne (ECHO-245):
 - **Polecenie właściciela (cytat):** „pamiętaj za każdym razem o zasadzie Autobot do każdego generowania, każdego pliku i decyzji. Także do budowania skill też przejdź przez Autobot. Do generowania filmów, do generowania zdjęć, do budowania scenariusza, wytycznych, do wszystkiego zawsze musi przejść pełną ścieżkę Autobotu.”
 - **Zasada:** każdy wytwór (zdjęcie, film, scenariusz, karta, wytyczne, skill, rejestr) przechodzi Operator → niezależny Evaluator → Final Control (inny agent niż wykonawca i zlecający) → dopiero włączenie. Raport operatora nie jest dowodem zakończenia.
 - **Skutek natychmiast:** skille `zero-weryfikacja-zdjec`, `zero-budowanie-scenariuszy` (w pracy) i `zero-budowanie-filmow` (do uruchomienia) oraz `LISTA_KONTROLNA_KARTY_UJECIA.md` i `WYTYCZNE_AGENTOW_GRAFIKA.md` oraz oba rejestry błędów dostają Evaluatora i FC; do tego czasu mają status „po operatorze, niezatwierdzone”. Dotyczy też retuszy BV1–BV4 `_lokalny` i planu wideo sceny 7.
+
+## ECHO-315 — BV1: odpowiedź właściciela „B” (2026-12-11)
+- **Odpowiedź:** „b” na pytanie o BV1 (gabinet Very „przed”): wariant B = drugi retusz lokalny koloru (0 USD), mniej fioletu w podłodze i mniej błękitu w cieniu pod biurkiem.
+- **Skutek:** operator robi `_lokalny_v2` (nie nadpisuje `_lokalny`), potem niezależny Evaluator (ECHO-309/314). Drzwi pod kątem pomijalne (ECHO-290/291). Licznik rund BV1 bez zmian (2/3).
