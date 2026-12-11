@@ -1,0 +1,16 @@
+{
+ "opis": "Mapowanie v5 (v1-v4 nietkniete): jak v4, ale UJ8-03 -> UJ8-03_lokalny_v2 (wstawka Marka z korekta koloru do sasiednich ujec). SHA w .meta.json. Status: niezatwierdzone do czasu EVAL i FC (ECHO-314).",
+ "mapowanie": {
+  "UJ8-01": "UJ8-01_lokalny_v1.mp4",
+  "UJ8-02": "UJ8-02_r2.mp4",
+  "UJ8-03": "UJ8-03_lokalny_v2.mp4",
+  "UJ8-04": "UJ8-04_r2.mp4",
+  "UJ8-09": "UJ8-09_zastepcze_v1.mp4",
+  "UJ8-18": "UJ8-18_lokalny_v2.mp4",
+  "UJ8-19": "UJ8-19_lokalny_v1.mp4",
+  "UJ8-25": "UJ8-25_r2_lokalny_v1.mp4",
+  "UJ8-26": "UJ8-26_lokalny_v1.mp4",
+  "UJ8-29": "UJ8-29_r2.mp4",
+  "UJ8-30": "UJ8-30_lokalny_v1.mp4"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "UJ8-03",
+ "typ": "lokalny montaz v2 (0 USD): jak v1 plus korekta koloru calej wstawki Marka do sasiednich ujec (colorchannelmixer, bez maski)",
+ "zrodla": {
+  "UJ8-03_r3.mp4": "9a2c7dbc5e13669b4f04e129494f4f03fcbf748fe747ce6cd0fd77d283ac4b1e",
+  "UJ8-10.mp4": "978c73549bbc03214f578d4b16761f815b4aca48bf1510dc4fd821bf4a96a53f"
+ },
+ "wynik": "UJ8-03_lokalny_v2.mp4",
+ "wynik_sha256": "660ea429ffa54b8b45eb8255e02d873177f10b05fe354d8f7248cbf144d02f35",
+ "podzial": {
+  "r3_kl_36_206": "171 kl. bez zmian (os 8,0-15,125 s)",
+  "wstawka_Marek": "UJ8-10 kl. 192-264 x1,274 = 93 kl. (os 15,125-19,0 s) z colorchannelmixer=rr=1.01:gg=1.12:bb=1.12",
+  "r3_kl_300_326": "27 kl. bez zmian",
+  "klatek_wyniku": 291
+ },
+ "audio": false,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}
