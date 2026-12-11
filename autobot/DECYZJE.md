@@ -2040,3 +2040,7 @@ Decyzje techniczne (ECHO-245):
 - **Koszt nowych klatek Flash:** 0,054 USD (3 × 0,018); rejestr ≈ 13,507 USD (do potwierdzenia skryptem).
 - **ODCZYT:** wybór „B” dla UJ13-09 (lampa lokalnie) przyjęty jako decyzja techniczna orkiestratora (ECHO-291) — odpowiedź właściciela „Okej, super” nie wskazała litery.
 - **Skutek:** wszystkie klatki sc. 9 zatwierdzone poza biurem Very (sc. 10: UJ11-26…44 START + UJ11-35 KONIEC — BV1–BV4, ECHO-228, czekają na właściciela).
+
+## ECHO-313 — Rejestr błędów generacji i wytyczne dla agentów (wznowienie ECHO-293) (2026-12-11)
+- **Polecenie właściciela (cytat):** „Każdym agentowi zaktualizować wszystkie błędy oraz wytyczne co do weryfikacji na przyszłość, co do błędów oraz wytyczne co do opisywania scenariusza, tak żeby w przyszłości przy generowaniu zdjęć tych błędów już nie popełniał generator.”
+- **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** wznawiam ECHO-293 (wstrzymane na czas sceny 7): (1) rejestr błędów generacji z całej pracy nad klatkami sc. 7–9 (+ testy Flash i błędy procesu agentów), (2) lista kontrolna do pisania kart ujęć i opisów scenariusza pod generator (co zapisać, żeby błąd się nie powtórzył), (3) wytyczne dla agentów: operatora (prompty), Evaluatora (kolejność oceny, limity) i orkiestratora (raportowanie właścicielowi: kontekst, zamówienie, ECHO-306/307/309). Wytyczne trafiają do każdego nowego zlecenia agentowi. Zmiany fabuły i dialogów — tylko na listę do decyzji właściciela (ECHO-245).
