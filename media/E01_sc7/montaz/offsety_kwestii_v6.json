@@ -1,0 +1,88 @@
+{
+ "opis": "Offsety audio kwestii v6 = identyczne jak v5 (audio nie zmieniane; v6 zmienia tylko obraz UJ8-04). Opis v5: Offsety audio kwestii v5 (os miksu; wideo bez zmian dlugosci). Zmiana wzgledem v4: P2-002 podzielone w ciszy 23,28 s pliku v6 (miedzy frazami; cisza < -60 dB) na dwie fazy: A (do 23,28 s) offset +0,955 (start glosu 23,080 s = pierwsza klatka z otwartymi ustami Marka 554 = 23,083 s, roznica -0,003 s), B (od 23,28 s) offset +0,78 (koniec mowy 29,315 s, przerwa 0,10 s do P2-003 29,417 s; v4: P2-004/P2-003 maja przerwe 0,09 s). Pozostale offsety jak v4.",
+ "offsety": [
+  {
+   "id": "E01-P2-001",
+   "ujecie": "UJ8-03",
+   "offset_s": 0.0,
+   "zrodlo": "pomiar v4 klatka po klatce (pomiar_ust_sc7_v4.py): r3 usta zamkniete 0-3,0 s, ruch 3,0-8,67 s; po przycieciu o 1,5 s start ust = 9,5 s osi",
+   "mowa_od_v1_s": 9.5,
+   "mowa_do_v1_s": 18.91,
+   "mowa_od_v3_s": 9.5,
+   "mowa_do_v3_s": 18.91
+  },
+  {
+   "id": "E01-P2-002",
+   "ujecie": "UJ8-04",
+   "offset_s": 0.955,
+   "zrodlo": "pomiar v5 klatka po klatce (crop ust, kl. 554 = pierwsza otwarta); v4/v3: 0,125 z dobor_offsetow_sc7_v3.py",
+   "mowa_od_v1_s": 22.125,
+   "mowa_do_v1_s": 28.535,
+   "offset_B_s": 0.78,
+   "podzial_pliku_s": 23.28,
+   "mowa_od_v4_s": 22.25,
+   "mowa_do_v4_s": 28.66,
+   "mowa_od_v5_s": 23.08,
+   "mowa_do_v5_s": 29.315,
+   "usta_start_klatka": 554,
+   "usta_start_s": 23.083
+  },
+  {
+   "id": "E01-P2-007",
+   "ujecie": "UJ8-10",
+   "offset_s": 0.52,
+   "mowa_od_v1_s": 45.25,
+   "mowa_do_v1_s": 50.48,
+   "mowa_od_v3_s": 45.77,
+   "mowa_do_v3_s": 51.0,
+   "zrodlo": "jak v2 (bez zmian)"
+  },
+  {
+   "id": "E01-P2-008",
+   "ujecie": "UJ8-12",
+   "offset_s": 0.48,
+   "mowa_od_v1_s": 57.25,
+   "mowa_do_v1_s": 59.69,
+   "mowa_od_v3_s": 57.73,
+   "mowa_do_v3_s": 60.17,
+   "zrodlo": "jak v2 (bez zmian)"
+  },
+  {
+   "id": "E01-P2-009",
+   "ujecie": "UJ8-13",
+   "offset_s": -0.22,
+   "mowa_od_v1_s": 60.5,
+   "mowa_do_v1_s": 61.38,
+   "mowa_od_v3_s": 60.28,
+   "mowa_do_v3_s": 61.16,
+   "zrodlo": "jak v2 (bez zmian)"
+  },
+  {
+   "id": "E01-P2-015",
+   "ujecie": "UJ8-25",
+   "offset_s": -1.125,
+   "zrodlo": "pomiar v3 (dobor_offsetow_sc7_v3.py)",
+   "mowa_od_v1_s": 120.042,
+   "mowa_do_v1_s": 123.692,
+   "mowa_od_v3_s": 118.917,
+   "mowa_do_v3_s": 122.567,
+   "start_mowy_w_klipie_s": 0.379,
+   "odcinki_ruchu_ust_klip_s": [
+    [
+     0.375,
+     4.292
+    ]
+   ],
+   "roznica_start_mowa_ruch_s": 0.004,
+   "pokrycie_ruchem_ust": 1.0,
+   "pokrycie_offset0": 0.765,
+   "pokrycie_max_teoretyczne": 1.0,
+   "zakres_dopuszczalny_s": [
+    -1.292,
+    -0.958
+   ]
+  }
+ ],
+ "mix": "media/E01_sc7/montaz/E01_SCENA07_audio_v5_offsety.flac",
+ "stem_mowa": "media/E01_sc7/montaz/E01_SCENA07_stem_mowa_v5_offsety.flac"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "UJ8-04",
+ "typ": "lokalny montaz v1 z UJ8-04_r2 (0 USD): wstawki reakcji Very z istniejacych klipow na fragmenty z zamknietymi ustami Marka",
+ "zrodla": {
+  "UJ8-04_r2.mp4": "89333d2b0a1b11b0a8d92e10150a3c46c41a0a41c0f2699b0cb797ef4a496dbb",
+  "UJ8-03_r2.mp4": "a8e8e444ac51ddf9e5723e594c7d3c21e252b64bad0030c33702dcd8af0157cd",
+  "UJ8-03.mp4": "7ca52e93d5c5511f5966999b561994f036b28b9ab14f2c733619ab31cfffa7c1"
+ },
+ "wynik": "UJ8-04_r2_lokalny_v1.mp4",
+ "wynik_sha256": "1d77fb764a12740fdce0b83010d3500351be533ff390076c78ec3e456e62eb88",
+ "podzial": {
+  "r2_kl_0_96": "97 kl. Marek bez zmian (os 20,125-24,167 s)",
+  "wstawka_A": "UJ8-03_r2 kl. 14-55 = 42 kl. (os 24,167-25,917 s), Vera slucha",
+  "r2_kl_139_158": "20 kl. Marek (os 25,917-26,75 s)",
+  "wstawka_B": "UJ8-03 kl. 29-53 = 25 kl. (os 26,75-27,792 s), Vera slucha",
+  "r2_kl_184_210": "27 kl. Marek (os 27,792-28,917 s)",
+  "klatek_wyniku": 211
+ },
+ "audio": false,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

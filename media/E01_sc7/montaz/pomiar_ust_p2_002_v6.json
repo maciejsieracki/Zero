@@ -1,0 +1,35 @@
+{
+ "audio_v6_rowne_v5": true,
+ "audio_maks_roznica": 0.0,
+ "obraz_v6_inne_niz_v5_s": [
+  24.167,
+  27.792
+ ],
+ "klatki_inne_niz_v5": 67,
+ "wstawki_s_od_do_dl": [
+  [
+   24.167,
+   25.917,
+   1.75
+  ],
+  [
+   26.75,
+   27.792,
+   1.042
+  ]
+ ],
+ "v5_mowa_przy_zamknietych_ustach_s": 2.833,
+ "v5_usta_otwarte_bez_mowy_s": 0.0,
+ "v6_mowa_przy_zamknietych_ustach_s": 0.208,
+ "v6_usta_otwarte_bez_mowy_s": 0.0,
+ "v6_klatki_zamkniete_przy_mowie_t_s": [
+  26.25,
+  26.417,
+  26.458,
+  27.792,
+  27.833
+ ],
+ "v6_Marek_widoczny_w_P2_002_s": 2.833,
+ "v6_wstawki_razem_s": 2.792,
+ "uwaga": "zamkniete usta + ciagla mowa liczone tylko gdy mowa w calym oknie +-0,2 s klatki; otwarte usta + brak mowy w oknie +-0,2 s"
+}

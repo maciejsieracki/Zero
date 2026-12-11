@@ -1,0 +1,26 @@
+{
+ "smiech": {
+  "start_s": 138.333,
+  "koniec_s": 141.233,
+  "dlugosc_s": 2.9,
+  "fragmenty_pliku_s": [
+   [
+    1.5,
+    3.5
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ],
+  "przenikanie_s": 0.1,
+  "gain_v6_dB": -18.5,
+  "gain_v5_dB": -15.51,
+  "poziom_fragmentu_LUFS_mono_po_gainie": -25.2
+ },
+ "drzwi": {
+  "ciecie_s": 88.667,
+  "uderzenie_zamkniecia_s": 88.667,
+  "przesuniecie_zamkniecia_s": -0.912
+ }
+}
