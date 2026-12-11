@@ -30,3 +30,10 @@ Kopie: `_kopie_przed_ECHO319/*_jezyk4.*`.
 „Moje.” (E01-P4-001): spec ma tekst „Moje.”, `pl`; mp3 0,68 s; brak STT i odsłuchu, więc **do odsłuchu właściciela**.
 
 Kontrole: DIFF RAZEM = 0; `skan_zestawu.py` kod 0.
+
+## Runda 3
+Kopia: `audio/_kopie_przed_ECHO319/E01_elevenlabs_kwestie_jezyk5.txt`.
+- `E01_elevenlabs_kwestie.txt`: nagłówki G-VERA-P3, G-VERA-P4, G-AGA-19 po polsku (jak instrukcja); prompt P4 „Native Polish”, z promptu Agi usunięto norweski.
+- Parser (inwentarz, spec TTS) czyta tylko bloki ID; wynik identyczny przed i po.
+- Zostaje: szept sc. 1, sc. 7 (ECHO-318).
+

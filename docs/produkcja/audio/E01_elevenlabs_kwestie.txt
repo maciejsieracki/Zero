@@ -165,15 +165,15 @@ SYMBOL G-VERA-P2 — Vera, ok. 35 lat (blok P2)
 
 SYMBOL G-VERA-P3 — Vera, ok. 49 lat (blok P3)
   Tembr (A04, PROPOZYCJA REZYSERSKA): równy, głęboki, kontrolowany.
-  Język i akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714).
+  Język i akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); do córki także po polsku, bez napisów (ECHO-319; było: norweski, SC L711-L714).
   Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Norwegian, speaking Polish. Woman, about 49. Good quality. Level, controlled, low-mid voice; calm to the point of flatness; minimal accent; no raised volume, no tremor.
   Kwestie próbne (różny rejestr i długość; kryterium: próbka na trzech kwestiach): E01-P3-002 (1600 ms); E01-P3-023 (6800 ms); E01-P3-025 (1200 ms).
-  Uwaga: Akcent w SC: BRAK DANYCH (RG-04). W gabinecie po norwesku (SC L714).
+  Uwaga: Akcent w SC: BRAK DANYCH (RG-04). W gabinecie także po polsku, bez napisów (ECHO-319; było: po norwesku, SC L714).
 
 SYMBOL G-VERA-P4 — Vera, ok. 52 lata (blok P4)
   Tembr (A04, PROPOZYCJA REZYSERSKA): cienki, przygaszony, prawie bez dźwięczności.
-  Język i akcent: norweski (SC L900); jedno slowo.
-  Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Norwegian. Woman, about 52. Good quality. Thin, muted voice; a single whispered word, barely voiced.
+  Język i akcent: polski, bez napisu (ECHO-319; było: norweski, SC L900); jedno slowo.
+  Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Polish. Woman, about 52. Good quality. Thin, muted voice; a single whispered word, barely voiced.
   Kwestie próbne (różny rejestr i długość; kryterium: próbka na trzech kwestiach): E01-P4-001 (1000 ms).
   Uwaga: Jedna wypowiedź, jedno słowo (SC L901).
 
@@ -213,10 +213,10 @@ SYMBOL G-AGA-MALA — Aga, 4-5 lat (blok P2)
 
 SYMBOL G-AGA-19 — Aga, 19 lat (blok P3)
   Tembr (A04, PROPOZYCJA REZYSERSKA): świeży, młody, naturalny, lekko zmęczony, średnio-wysoki.
-  Język i akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4).
-  Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Polish. Young woman, 19. Good quality. Fresh, natural, slightly tired mid-high voice; direct; she switches quietly to Norwegian with her mother in one scene.
+  Język i akcent: polski (SC L639); w scenie pakowania także po polsku, bez napisów (ECHO-319; było: norweski, SC L711); MAT-R4 BP3 L245 „Aga podobnie” (lekki akcent w scenie pakowania, źródło rzędu 4) nieaktualne po ECHO-319.
+  Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji): Native Polish. Young woman, 19. Good quality. Fresh, natural, slightly tired mid-high voice; direct.
   Kwestie próbne (różny rejestr i długość; kryterium: próbka na trzech kwestiach): E01-P3-001 (3300 ms); E01-P3-020 (4000 ms); E01-P3-024 (400 ms).
-  Uwaga: Po polsku (SC L639); po norwesku w gabinecie (SC L711, RG-03).
+  Uwaga: Po polsku (SC L639); w gabinecie także po polsku, bez napisów (ECHO-319; było: po norwesku, SC L711, RG-03).
 
 SYMBOL G-AGA-DZIS — dr Aga Bryk, 34 lata (czasy teraźniejsze)
   Tembr (A04, PROPOZYCJA REZYSERSKA): czysty, średni, rzeczowy; z czasem niski, suchy.
