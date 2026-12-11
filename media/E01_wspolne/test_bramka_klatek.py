@@ -1,6 +1,6 @@
 """Testy bramki klatek sc. 7 (ECHO-318 pkt 4). Bez sieci i bez platnych wywolan.
 Uruchomienie: python3 -I media/E01_wspolne/test_bramka_klatek.py"""
-import importlib.util, json, os, shutil, sys, tempfile, unittest
+import importlib.util, json, os, shutil, subprocess, sys, tempfile, unittest
 from unittest import mock
 
 H = os.path.dirname(os.path.abspath(__file__))
@@ -255,6 +255,51 @@ class KontrolaCLI(unittest.TestCase):
             w = {**BR.ODBIORY[k], 'zamkniecie': '99S'}
             with mock.patch.dict(BR.ODBIORY, {k: w}):
                 self.assertEqual(self.uruchom([], t), 1)
+
+
+class MontazDryRun(unittest.TestCase):
+    """zloz_sc7.sh --dry-run (bez sieci, bez klipow): decyduje biezacy odbior klatki, nie stary FAIL ze STATUS."""
+    SH = os.path.join(H, '..', 'E01_sc7', 'montaz', 'zloz_sc7.sh')
+    ENV = {'SC': '07', 'KAT': 'media/E01_sc7', 'SPEC': 'media/E01_sc7/spec_sc7_flash480.json',
+           'OS': 'media/audio_scen/E01/E01_SCENA07_os_v6.json', 'MIX': 'media/audio_scen/E01/E01_SCENA07_audio_v6.flac',
+           'MOWA': 'media/audio_scen/E01/E01_SCENA07_stem_mowa_v6.flac',
+           'STATUS': 'media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md', 'NAPIS': 'x', 'NAPIS_OD': '0', 'NAPIS_DO': '1',
+           'TRYB': 'dry'}
+
+    def kod(self):
+        t = open(self.SH, encoding='utf-8').read()
+        return t[t.index("<<'PY'\n") + 7:t.rindex('\nPY')]
+
+    def uruchom(self, prelude=''):
+        env = {**os.environ, **self.ENV}
+        return subprocess.run(['python3', '-I', '-c', prelude + self.kod()], cwd=BR.REPO, env=env,
+                              capture_output=True, text=True)
+
+    def test_dry_run_kod_0(self):
+        r = subprocess.run(['bash', self.SH, '--dry-run'], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout[-600:] + r.stderr[-300:])
+        self.assertIn('DRY-RUN OK', r.stdout)
+        self.assertIn('UJ8-09: blokada twarda', r.stdout)
+
+    def test_zepsuta_kopia_klatki_blokuje(self):
+        with tempfile.TemporaryDirectory() as t:
+            w = BR.ODBIORY[('UJ8-03', 'start')]
+            kopia = os.path.join(t, os.path.basename(w['plik']))
+            shutil.copy(os.path.join(BR.REPO, w['plik']), kopia)
+            with open(kopia, 'ab') as f:
+                f.write(b'x')
+            pre = (f"import sys; sys.path.insert(0, {os.path.abspath(H)!r}); import bramka_klatek as B\n"
+                   f"B.ODBIORY[('UJ8-03','start')] = {{**B.ODBIORY[('UJ8-03','start')], 'plik': {kopia!r}}}\n")
+            r = self.uruchom(pre)
+            self.assertEqual(r.returncode, 1, r.stdout[-400:])
+            self.assertIn('UJ8-03 START: brak waznego odbioru', r.stdout)
+
+    def test_brak_wiersza_zamkniecia_blokuje(self):
+        pre = (f"import sys; sys.path.insert(0, {os.path.abspath(H)!r}); import bramka_klatek as B\n"
+               "B.ODBIORY[('UJ8-03','start')] = {**B.ODBIORY[('UJ8-03','start')], 'zamkniecie': '99S'}\n")
+        r = self.uruchom(pre)
+        self.assertEqual(r.returncode, 1)
+        self.assertIn('UJ8-03 START: brak waznego odbioru', r.stdout)
 
 
 if __name__ == '__main__':
