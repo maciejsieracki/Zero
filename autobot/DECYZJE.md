@@ -1995,3 +1995,10 @@ Decyzje techniczne (ECHO-245):
 - **Zostają stare wersje:** UJ8-08S r3 (r4 FAIL), UJ8-24K r1, UJ8-29S r1 (rundy płatne odrzucone). Bez zmian (kosmetyka): UJ8-02, 04, 11, 15, 16S, 23S, 27K.
 - **Koszt rund po audycie:** 0,209 USD (płatne) + 0,072 USD (testy Flash) = 0,281 USD; rejestr 12,882 USD. Retusze lokalne 0 USD.
 - **ODCZYT:** po tej decyzji sc. 8 rusza wg ECHO-298, w trybie ECHO-297 (poprawa klatek Z; lokalnie najpierw).
+
+## ECHO-302 — Scena 8, poprawki klatek Z: wyniki (2026-12-11)
+- **Podstawa:** ECHO-297/298/301 (tryb poprawy klatek z zastrzeżeniem, scena po scenie).
+- **Przyjęte, nowa wersja zastępuje starą (Evaluator):** UJ9-03S r1_lokalny (PASS z uwagami), UJ9-14S i UJ9-14K r1_lokalny (PASS z uwagami; okna zamiast szklanych drzwi), UJ9-01S r3 (PASS), UJ9-02S r3 (PASS), UJ9-06S r3 (PASS).
+- **Odrzucone, zostaje stara:** UJ9-13S r3 FAIL (nowa szklana tafla przy lewej krawędzi wbrew kanonowi sali); obowiązuje r2.
+- **Koszt płatnej rundy:** 0,276 USD (4 klatki, Seedream 5.5); rejestr 13,158 USD. Liczniki UJ9-01/02/06/13 = 3/3 (bez dalszych rund bez jawnej decyzji właściciela).
+- **Otwarte w sc. 8:** UJ9-04 (dłoń), UJ9-09 (szew, cyjanowy pas, po dwóch retuszach) — w pracy.
