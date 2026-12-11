@@ -32,6 +32,8 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 
 - **Format pytań do właściciela (ECHO-347):** numer pytania P<n>, numer sceny filmowej i czas m:ss z wersją filmu; wiele pytań = lista numerowana; odpowiedź „P<n> = <litera>”.
 
+- **Modele wg ról (ECHO-355):** Evaluator i Final Control = model wyższej klasy (parametr modelu w zleceniu, nazwę podał właściciel w czacie); Operator i obrona = standardowy. Nie zapisuj identyfikatorów modeli w repo. Obowiązuje od nowych zleceń.
+
 ## Twardy bit
 
 - Co 30 min (minuty 13 i 43): git pull, szukanie nowych zdjęć, poprawek i raportów agentów; jeśli coś nowego — Evaluator → FC i krótki meldunek dla właściciela.
