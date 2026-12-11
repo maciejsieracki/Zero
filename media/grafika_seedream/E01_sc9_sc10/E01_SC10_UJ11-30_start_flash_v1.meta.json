@@ -1,0 +1,37 @@
+{
+ "id": "UJ11-30_START",
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-30_start_flash_v1.png",
+ "sha256": "e1435b5729c8277f3774fcc3b8b875316b0042db32b9123aa5bccf088ddddd6c",
+ "model": "dola-seedream-5-0-flash-260915",
+ "size": "2560x1440",
+ "czas": "2026-12-11 18:16:12",
+ "refs": [
+  {
+   "wycinek": "BV2 [700, 300, 1980, 1020]",
+   "sha256": "f57f7b44835db579b991e6d0d2c412b2405caf1c15e60e5f24aae196bb6796b2"
+  },
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_v5.png",
+   "sha256": "f6e3f5bb1084218b713e9acdc6e8016b51aee75dfc32129f209317cddc14db54"
+  },
+  {
+   "plik": "media/referencje/postacie/VERA_P3_49_glowny.jpg",
+   "sha256": "92108e6c775d8ae94dc6ba7afa8f77aac42a84b041952af0ae8bb06c7196915f"
+  },
+  {
+   "plik": "media/referencje/postacie/VERA_P3_49_3_4_prawo.jpg",
+   "sha256": "80aa4708450a8d756d8c387738ee0f9838233a29157b1eb0b219e28138131a60"
+  }
+ ],
+ "slowa": 462,
+ "prompt": "IMAGES: 1 = crop of the base room (the exact framing: keep walls, furniture, finish); 2 = full base room BV2 (accepted master of this office: layout, finish, boxes, suitcase, door); 3 = Vera face images (identity only, not their pose); 4 = Vera face. STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as image 1. FORMAT: one single still image, landscape 16:9 widescreen, full frame, no black bars, no borders, no panel frames. TIME AND LIGHT: Warsaw, about 15 years ago, a few weeks later, daytime: cold, empty, even light from the ceiling fixture and the bright corridor, colour grade slightly faded. LOCATION: Vera's university office, the same room as the images: the left wall with a half-empty bookshelf, exactly ONE framed picture and two lighter rectangles where frames hung, exactly ONE open cardboard box (box A) with books at the left end of the desk, exactly ONE taped-shut cardboard box (box B) and exactly ONE closed suitcase on the floor under the left wall. CHARACTERS: Vera, a middle-aged woman (same face as the Vera face images): tall, angular face, high cheekbones, pale blue-grey eyes, firm thin mouth, fair skin, bare natural face; light-blond hair with grey strands pinned up in a neat low bun; black tailored blazer over a cream blouse with a round neckline, black trousers, black flat shoes. SHOT (START FRAME): close-up from the side, static camera slightly above eye level. Vera alone, seen from the side in 3/4 view, looking down into the open cardboard box (box A) on the desk, exactly ONE book in her RIGHT hand just above the box, her LEFT hand resting on the desk edge; her hands at the bottom of the frame; her lips are closed. RULES: exactly ONE person in the whole frame, Vera, a single figure, no second copy, no reflection, nobody in the background; no readable text, letters, numbers, logos or captions anywhere (book spines, backs of frames and boxes show plain unmarked texture); every visible person has the lips closed; five fingers on every hand; the room is exactly the room of the images (layout, wall colour, finish, door, desk, chair, boxes, suitcase unchanged); static camera, crisp focus. AVOID (must not appear): text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, mirrored copy of a person, reflection of a person, bowing, head bow, open mouth, looking at camera, motion blur, window, curtains, sunbeams, readable book titles, faces in photos, third box, second suitcase, extra chair, tears, closed door, Aga, second woman.",
+ "prompt_sha256": "98ed1e1b87f1733628124acb867e05bf9b6ffa72c079d543c72f9a4a0dee9ff3",
+ "usd": 0.018,
+ "usage": {
+  "input_images": 4,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "status": "KANDYDAT: czeka na niezalezna ocene Evaluatora (zdjecie przed raportem), potem FC; nie przyjety"
+}

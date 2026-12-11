@@ -1,0 +1,29 @@
+{
+ "id": "UJ11-27_START",
+ "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-27_start_flash_v1.png",
+ "sha256": "8a915d6359d13e59097d52c353fd3d3e6936ff8ae4f0091078b68eb32fb3fe70",
+ "model": "dola-seedream-5-0-flash-260915",
+ "size": "2560x1440",
+ "czas": "2026-12-11 18:14:50",
+ "refs": [
+  {
+   "wycinek": "BV1 [240, 260, 1520, 980]",
+   "sha256": "011c2e3ffd7a15373bac3bc7f73be10ec6888d16f76f8287b2e74311705b9bec"
+  },
+  {
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV1_gabinet_Very_przed_r2_lokalny_v5.png",
+   "sha256": "37609002fe2984db3d9c29a55b0a4fff336d0d4252f1f93f2183fd7b1f37fffd"
+  }
+ ],
+ "slowa": 373,
+ "prompt": "IMAGES: 1 = crop of the base room (the exact framing: keep walls, furniture, finish); 2 = full base room BV1 (accepted master of this office: layout, finish, boxes, suitcase, door). STYLE: modern Japanese anime and manga style, clean line art, soft cel shading, detailed hand-painted anime background art in the manner of a feature-film anime, natural semi-realistic proportions, muted natural colours, painted illustration look; the same drawing style as image 1. FORMAT: one single still image, landscape 16:9 widescreen, full frame, no black bars, no borders, no panel frames. TIME AND LIGHT: Warsaw, about 15 years ago, a few weeks later, daytime: cold, empty, even light from the ceiling fixture and the bright corridor, colour grade slightly faded. LOCATION: Vera's university office, the same room as the images: the left wall with exactly THREE framed pictures with soft unreadable content, the edge of the bookshelf, the edge of the open cardboard box (box A) with books. SHOT (START FRAME): tight insert close-up along the wall, static camera, slightly from the side. only the two hands of an adult woman in black blazer sleeves with cream blouse cuffs lift one framed picture off its nail on the wall; the BACK of the frame (plain brown backing board) faces the camera; two other frames stay on the wall; no face, no head, no body in the frame; exactly TWO hands, five fingers each. RULES: exactly TWO hands and no other part of any person in the whole frame; no readable text, letters, numbers, logos or captions anywhere (book spines, backs of frames and boxes show plain unmarked texture); every visible person has the lips closed; five fingers on every hand; the room is exactly the room of the images (layout, wall colour, finish, door, desk, chair, boxes, suitcase unchanged); static camera, crisp focus. AVOID (must not appear): text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, extra fingers, extra hands, extra limbs, duplicated person, extra person, mirrored copy of a person, reflection of a person, bowing, head bow, open mouth, looking at camera, motion blur, window, curtains, sunbeams, readable book titles, faces in photos, third box, second suitcase, extra chair, tears, closed door, face, head, body, third hand.",
+ "prompt_sha256": "af22d7d6d678d7f27c099871c8df4bfae9376342921ebd152d43ee2eeabf112a",
+ "usd": 0.018,
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "status": "KANDYDAT: czeka na niezalezna ocene Evaluatora (zdjecie przed raportem), potem FC; nie przyjety"
+}
