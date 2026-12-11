@@ -478,9 +478,13 @@ f('UJ9-10_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'sides, below the frame. Very calm face, dry eyes, mouth closed, both hands away from the face.', 'landmark tower, recognizable building, skyscraper, hands at the face, Tomek, glass door, door frame, glass panel, glass partition',
   zal=['UJ9-04_START'], roomk='sala_ng', warunek='DU2', uwaga='DU-2 domyslnie nie: kod wymaga --potwierdz-du2 UJ9-10_START; nowa klatka vs eksport 1920x1080 do potwierdzenia')
 f('UJ9-13_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
-  'SHOT: chest-up shot of Marta alone from a slightly higher camera, on the same side as the last attached image, in the RIGHT half of the frame, three-quarter view turned '
-  'frame-LEFT toward Tomek, who is outside the frame; her shoulders slightly raised and tense, her hands visible with the fingers clenched; behind her the console and the '
-  'windows, out of focus. Too-calm, colourless face, dry eyes, mouth closed.', 'tears, smile, glass door, door frame, glass panel, glass partition', zal=['UJ9-10_START'], roomk='sala_ng')
+  'SHOT: continuation of image 1 (the accepted frame of Marta in this same room; its room, light, wall screen, cabinet, windows and the look of her face win over any wording): '
+  'the same side of the room and the same lighting, but a chest-up shot from a slightly higher camera, with Marta in the RIGHT half of the frame, three-quarter view turned '
+  'frame-LEFT toward Tomek, who is outside the frame; she looks at him. Her shoulders are slightly raised and tense, her hands visible with the fingers clenched; '
+  'behind her the console, the working operators and the windows, softly out of focus. Too-calm, colourless face, dry eyes, mouth closed. The window shows only blurred trees '
+  'and sky, no recognizable building.', 'tears, smile, glass door, door frame, glass panel, glass partition, glass wall, narrow vertical niche with a turquoise frame, landmark tower, recognizable building, skyscraper, Tomek, hands at the face',
+  zal=['UJ9-10_START'], roomk='sala_ng', zal_pierwsze=True,
+  uwaga='r1: ciaglosc z przyjetym UJ9-10_START r1 jako pierwszy ref (--przyjeta UJ9-10_START=...UJ9-10_START_5.5_r1.png); obraz wazniejszy niz opis')
 f('UJ9-14_START', 'D', 'sala', None, ['UJ915', 'UJ701_ST'], 'T',
   'SHOT (START FRAME): the same camera, framing and light as the last two attached images (medium-wide shot from behind and slightly to the right of Marta\'s desk). Marta\'s swivel '
   'chair is pushed back about half a metre and EMPTY; the black pen lies on her desk to the right of the keyboard; Marta stands in front of the empty neighbouring desk near the '
