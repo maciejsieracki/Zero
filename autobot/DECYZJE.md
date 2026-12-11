@@ -2033,3 +2033,10 @@ Decyzje techniczne (ECHO-245):
 - **Polecenie właściciela (cytat):** „Okej, super. W takim razie jeszcze raz aktualizuj scenariusz i wszystkie wytyczne dla programu do robienia wideo i przygotuj całą scenę siódmą. Oczywiście podziel to na drobne ujęcia, jak tam uważasz, ale ja bym chciał widzieć to jako całość, jak będziesz mieć całość złożoną razem z dźwiękiem, dodaj mi to do oglądu.”
 - **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** (1) „scena siódma” = scena 7 w numeracji kart ujęć (UJ8-*, 35 klatek zatwierdzonych, ECHO-301); (2) etap przygotowawczy (0 USD): synchronizacja scenariusza i wytycznych dla generatora wideo z zatwierdzonymi klatkami i decyzjami z pracy nad grafiką, podział na ujęcia, plan dźwięku, kosztorys; (3) generacja płatna wideo (pieniądze → decyzja właściciela) dopiero po kosztorysie i jego zgodzie; (4) wynik końcowy: jeden film sceny 7 z dźwiękiem do obejrzenia.
 - **Na boku (ECHO-291/309):** UJ13-09 START — abażur do poprawy lokalnej (0 USD) w tle tej zmiany; odpowiedź „Okej, super” nie wybrała jednoznacznie A/B/C, więc traktuję to jako decyzję techniczną orkiestratora (kosmetyka), nie jako wybór właściciela.
+
+## ECHO-312 — Zamknięcie sceny 9 (2026-12-11)
+- **Podstawa:** ECHO-297/298/304/305/310/311.
+- **Nowe klatki sc. 9 (Flash, ECHO-300):** FA (przyjęte przez właściciela, ECHO-305), UJ13-07 START `_flash_v1_lokalny` (abażur kopułkowy; kciuk bez zmian, ECHO-310), UJ13-09 START `_flash_v1_lokalny` (abażur kopułkowy; Evaluator PASS z uwagami kosmetycznymi). Uwaga proceduralna: Evaluator UJ13-09 odczytał raport operatora przed obrazem — wynik oceny bez wpływu (zmiana lokalna, 7720 px), odnotowane.
+- **Koszt nowych klatek Flash:** 0,054 USD (3 × 0,018); rejestr ≈ 13,507 USD (do potwierdzenia skryptem).
+- **ODCZYT:** wybór „B” dla UJ13-09 (lampa lokalnie) przyjęty jako decyzja techniczna orkiestratora (ECHO-291) — odpowiedź właściciela „Okej, super” nie wskazała litery.
+- **Skutek:** wszystkie klatki sc. 9 zatwierdzone poza biurem Very (sc. 10: UJ11-26…44 START + UJ11-35 KONIEC — BV1–BV4, ECHO-228, czekają na właściciela).
