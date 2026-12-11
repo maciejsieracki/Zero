@@ -1,0 +1,14 @@
+{
+ "zrodlo": "UJ8-04_START_5.5_r3.png",
+ "sha256_zrodla": "2bbe7a4c0c570e8e0895ca6dfbf2093e95748916327ecc0d4aa36b46dad1f34b",
+ "wynik": "UJ8-04_START_5.5_r3_lokalny.png",
+ "sha256_wyniku": "424bbae463b8e8e00f09fb639f30196d505480aaed612a1a2b020d3c3f861497",
+ "metoda": "kadr + Lanczos, 0 USD",
+ "kadr_box": [
+  480,
+  0,
+  2560,
+  1170
+ ],
+ "skala": 1.231
+}
