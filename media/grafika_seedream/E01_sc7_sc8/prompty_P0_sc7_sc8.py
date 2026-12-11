@@ -479,12 +479,14 @@ f('UJ9-10_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   zal=['UJ9-04_START'], roomk='sala_ng', warunek='DU2', uwaga='DU-2 domyslnie nie: kod wymaga --potwierdz-du2 UJ9-10_START; nowa klatka vs eksport 1920x1080 do potwierdzenia')
 f('UJ9-13_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'SHOT: continuation of image 1 (the accepted frame of Marta in this same room; its room, light, wall screen, cabinet, windows and the look of her face win over any wording): '
-  'the same side of the room and the same lighting, but a chest-up shot from a slightly higher camera, with Marta in the RIGHT half of the frame, three-quarter view turned '
-  'frame-LEFT toward Tomek, who is outside the frame; she looks at him. Her shoulders are slightly raised and tense, her hands visible with the fingers clenched; '
-  'behind her the console, the working operators and the windows, softly out of focus. Too-calm, colourless face, dry eyes, mouth closed. The window shows only blurred trees '
-  'and sky, no recognizable building.', 'tears, smile, glass door, door frame, glass panel, glass partition, glass wall, narrow vertical niche with a turquoise frame, landmark tower, recognizable building, skyscraper, Tomek, hands at the face',
+  'the same side of the room and the same lighting, but a waist-up shot from a CLEARLY HIGHER camera: the lens is about half a metre above her eye level and looks slightly DOWN at her '
+  '(about 15 degrees), so the top of her head and her shoulders are seen a little from above. Marta stands in the RIGHT half of the frame, three-quarter view turned '
+  'frame-LEFT toward Tomek, who is outside the frame; she looks at him. GESTURE: both arms hang straight down along her sides, NOT crossed and NOT folded; her shoulders are '
+  'slightly raised and tense, and both hands, visible at the lower edge of the frame beside her hips, are clenched into tight fists, knuckles whitened. '
+  'Behind her the console, the working operators and the windows, softly out of focus. Too-calm, colourless face, dry eyes, mouth closed. The window shows only blurred trees '
+  'and sky, no recognizable building.', 'arms crossed, crossed arms, hands folded on stomach, hands clasped, hands relaxed, tears, smile, glass door, door frame, glass panel, glass partition, glass wall, narrow vertical niche with a turquoise frame, landmark tower, recognizable building, skyscraper, Tomek, hands at the face',
   zal=['UJ9-10_START'], roomk='sala_ng', zal_pierwsze=True,
-  uwaga='r1: ciaglosc z przyjetym UJ9-10_START r1 jako pierwszy ref (--przyjeta UJ9-10_START=...UJ9-10_START_5.5_r1.png); obraz wazniejszy niz opis')
+  uwaga='r2: gest wg karty (ramiona uniesione, piesci zacisniete, rece wzdluz ciala, bez skrzyzowania); kamera wyraznie wyzej; ref jak r1 (UJ9-10_START r1), UJ9-13_START r1 NIE dopiety (niesie skrzyzowane rece); obraz wazniejszy niz opis')
 f('UJ9-14_START', 'D', 'sala', None, ['UJ915', 'UJ701_ST'], 'T',
   'SHOT (START FRAME): the same camera, framing and light as the last two attached images (medium-wide shot from behind and slightly to the right of Marta\'s desk). Marta\'s swivel '
   'chair is pushed back about half a metre and EMPTY; the black pen lies on her desk to the right of the keyboard; Marta stands in front of the empty neighbouring desk near the '
