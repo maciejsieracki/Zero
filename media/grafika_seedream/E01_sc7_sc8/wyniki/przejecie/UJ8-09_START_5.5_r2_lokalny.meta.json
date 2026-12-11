@@ -1,0 +1,15 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-09_START_5.5_r2.png",
+ "sha256_zrodlo": "4ffb125c5331ba7b7c0f226a08d457ee61c8a95049c922955cc302d70cc30e07",
+ "wynik": "wyniki/przejecie/UJ8-09_START_5.5_r2_lokalny.png",
+ "sha256_wynik": "4a3ccb214d1adfba35f67751b82be90400f92bfb9555706e1b017af72768fbfd",
+ "droga": "b (kadr Very, Lanczos 1.5x)",
+ "kadr_px": [
+  0,
+  60,
+  1280,
+  780
+ ],
+ "skala": 1.5,
+ "koszt_usd": 0
+}
