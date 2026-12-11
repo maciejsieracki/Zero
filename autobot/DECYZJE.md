@@ -1912,3 +1912,9 @@ Decyzje techniczne (ECHO-245):
 
 ## ECHO-284 — UJ8-17 START po wyczerpaniu 3 rund (2026-12-11)
 - **UJ8-17 START-Q1 = B** (właściciel, 2026-12-11, odpowiedź „b”): UJ8-17 START r3 przyjęta z zastrzeżeniem (nadmiar kredy na półce pod tablicą); licznik zostaje 3/3. Odblokowuje UJ8-17 KONIEC i UJ8-18 START (do oceny/generacji w kolejce).
+
+## ECHO-285 — UJ8-28 START: trzy dodatkowe rundy i spójność pokoju (2026-12-11)
+- **Polecenie właściciela (cytat, odpowiedź na UJ8-28 START-Q1):** „Popraw to ujęcie. Kolejne trzy razy masz budżet, a że osiągniesz cel. Daj mu referencyjne wcześniejsze. Musi być spójność pomieszczeń. Nie może być, że raz są firanki, raz nie ma, raz jest taki kolor, raz jest inny, a to jest to samo pomieszczenie.”
+- **Skutek:** to jawne ręczne wznowienie wyłącznie UJ8-28 START (ECHO-280: limit 3 rund; po przekroczeniu decyduje właściciel). Przyznane 3 dodatkowe rundy (r4–r6); ID, licznik i ostatni werdykt zostają zachowane (r3 = 3/3 FAIL), bez resetu. Płatna generacja z referencjami z wcześniejszych, zaakceptowanych klatek tego samego pomieszczenia (płytki/parkiet, zasłona, kolory ścian).
+- **Reguła spójności pokoju (ogólna, wg właściciela):** w każdej klatce tego samego pomieszczenia kolory, zasłony/firanki i wykończenie muszą się zgadzać z zaakceptowanymi klatkami; Evaluator sprawdza to wprost względem referencji.
+- **Po 6 rundach (3/3 + 3 dodatkowe) bez kandydata:** STOP i zgłoszenie właścicielowi.
