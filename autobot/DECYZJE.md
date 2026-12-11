@@ -2364,3 +2364,7 @@ Decyzje techniczne (ECHO-245):
 - **Słowa właściciela:** „Popraw te zdjęcia.” oraz „Pozostałe zdjęcia są dobre.”
 - **Odczyt:** przyjęte przez właściciela: klatki startowe lab UJ8-12 i UJ8-16, ściany lab W1–W4, postacie (z uwagami FC jako notatki). Do poprawy tylko ściany kuchni wg ECHO-380 oraz zależne klatki UJ8-24 i UJ8-28.
 - **Koszt:** właściciel nie wskazał nowego limitu (formularz pominięty). Bez zgody na kwotę wykonuję wyłącznie etap 0 USD (rzut, listy JEST/NIE MA, prompty, dry-run). Pierwsze płatne wywołanie dopiero po zapisanym limicie właściciela (ECHO-372: kuchnia 0,480 z 0,50 USD).
+
+## ECHO-382 — limit na poprawę ścian kuchni sc7 (2026-12-11)
+- **Odpowiedź właściciela (formularz):** nowy limit na poprawę kuchni sceny 7 = **1,00 USD** (3 ściany, potem klatki startowe UJ8-24 i UJ8-28 na nowych ścianach, do 3 rund na obraz, jedno wywołanie naraz, rejestr wydatków SEEDREAM-sc7-KLATKI-KUCHNIA dopisany do poprzednich 0,480 USD).
+- **Kolejność:** etap 0 (rzut, listy, prompty, dry-run, 0 USD) trwa w workflow; płatna generacja zaczyna się po jego FC. Pokazanie nowych ścian właścicielowi przed klatkami startowymi i klipami (ECHO-362).
