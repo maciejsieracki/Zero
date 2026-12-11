@@ -124,7 +124,7 @@ Ta podsekcja jest nadrzędna wobec A0.1–A0.5 i sek. 0–7 tam, gdzie się ró�
 - **Napis** — zamiast „WARSZAWA. OK. 25 LAT PO PRZYJEŹDZIE.” (sek. 0) obowiązuje „WARSAW. 15 YEARS AGO” [ECHO-152].
 - **BRAK AUDIO — 4 kwestie złymi głosami (Q25):** E01-P3-003 Aga „Wszystko dobrze?” (plik 092 = Natalia/Karolina, kilka kwestii), E01-P3-004 i E01-P3-015 Vera „Tak.” (plik 071 = Klara/Joanna), E01-P3-022 Aga „Co?” (plik 031 = Maciej/Tomek). Ujęcia UJ11-09, -10, -30, -38 nie generować przed nowym nagraniem; okna do przeliczenia [`AUDYT_czasow_dialogow_E01.md` sek. 3; ECHO-201].
 - **Okna mowy:** 16 z 25 kwestii ma rozbieżność > 40 ms (głównie próg −40/−35 dB) — poprawić mechanicznie wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 10” przed generowaniem [ECHO-180].
-- **Język K14–K25** (scenariusz: po norwesku; nagrania po polsku) — nadal otwarte [B-123; `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2].
+- **Język K14–K25** — ZAMKNIĘTE: po polsku, bez napisów (ECHO-319; scenariusz zmieniony, nagrania zgodne; było: sprawa otwarta [B-123; `ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2], w scenariuszu „po norwesku”).
 - **Muzyka:** wersja robocza `media/muzyka/E01/E01_M_scena10_TM02w3_przeszlosc_v1.mp3` — do sprawdzenia przy produkcji [ECHO-169, ECHO-179].
 - **P3-012 „Nie wiem.” (aktualizacja ECHO-213, data 2026-12-09):** było — `E01-P3-012.mp3` „do odsłuchu” (pauza 0,73 s w dwóch słowach) → jest — obowiązuje `E01-P3-012_v4.mp3`, który zastępuje stary plik (powtórzone „Nie wiem” usunięte); okno UJ11-21 było 2,50–3,10 → jest **2,50–3,30** (r2, pomiar sygnału; A0.5). Zaakceptowana ścieżka sceny: `media/audio_scen/E01/E01_SCENA10_dialog_v3.flac` (Final Control runda 3 PASS, `docs/produkcja/audio/FC_AUDIO_sc9_T7_sc10.md`). [KARTY-sc9-sc10-SYNC-01: obowiązuje przyjęta ścieżka v4 — A0.6 i A0.5.]
 - **Aktualizacja audio (PRZYGOTOWANIE-sc10-P3, 2026-12-09):** P3-003 i P3-004 są już nagrane właściwymi głosami (`E01-P3-003_v2.mp3` Kinga, `E01-P3-004_v2.mp3` Luiza; dogrania runda 1, ocena OK) — UJ11-09 i UJ11-10 nie są już zablokowane. P3-015 Vera „Tak.” i P3-022 Aga „Co?” są nagrane po polsku (ECHO-231; `E01-P3-015_v2.mp3`, `E01-P3-022_v2.mp3`; ścieżka v4) — okna w A0.5; klatki startowe UJ11-30 i UJ11-38 — wg A0.6 pkt 9 (tylko gabinet BV1–BV4) [KARTY-sc9-sc10-SYNC-01: było „Nadal BRAK AUDIO: P3-015 Vera „Tak.” i P3-022 Aga „Co?” (gabinet, w scenariuszu „po norwesku”; czekają na decyzję językową Q-05) — UJ11-30 i UJ11-38 bez wideo do nagrania; klatki startowe — wstrzymane wg A0.6 pkt 9 (okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231))”] [`docs/produkcja/audio/DOGRANIA_sc7_sc8_runda1.md` sek. 2 i 4; ECHO-204; B-199].
@@ -150,9 +150,9 @@ Dodane w temacie PRZYGOTOWANIE-sc10-P3 (2026-12-09), wzór `KARTY_UJEC_P2.md` A0
 | UJ11-19 | E01-P3-011 | 0,20–3,72 (3,52; pauza 1,33–1,78) | 1,00–4,51 | **1,00–4,52** | 0,80 | |
 | UJ11-21 | E01-P3-012 | 0,18–2,17 (1,99; **pauza 0,82–1,55** w „Nie wiem.”) | 2,50–4,85 | **2,50–4,49** | 2,32 | odsłuch: pauza 0,73 s w dwóch słowach |
 | UJ11-23 | E01-P3-013 | 0,13–0,77 (0,64) | 1,00–1,87 | **1,00–1,64** | 0,87 | wstanie dopiero od 2,5 s — bez zmian |
-| UJ11-29 | E01-P3-014 | 0,21–1,54 (1,33) | 1,00–2,38 | **1,00–2,33** | 0,79 | język: Q-05 |
+| UJ11-29 | E01-P3-014 | 0,21–1,54 (1,33) | 1,00–2,38 | **1,00–2,33** | 0,79 | język: po polsku (ECHO-319) |
 | UJ11-30 | E01-P3-015 | **brak audio** (Q-05) | 1,00–1,60 | po nagraniu | — | okno z audio v4: A0.5 [KARTY-sc9-sc10-SYNC-01: było „okno do aktualizacji po audio v4 (P3-015/P3-022 dogrywane, ECHO-231)”, wstrzymane] |
-| UJ11-31 | E01-P3-016 | 0,15–1,04 (0,89) | 1,00–2,05 | **1,00–1,89** | 0,85 | język: Q-05 |
+| UJ11-31 | E01-P3-016 | 0,15–1,04 (0,89) | 1,00–2,05 | **1,00–1,89** | 0,85 | język: po polsku (ECHO-319) |
 | UJ11-32 | E01-P3-017 | 0,13–3,05 (2,92; pauza 1,48–1,74) | 1,00–4,06 | **1,00–3,92** | 0,87 | |
 | UJ11-33 | E01-P3-018 | 0,10–1,01 (0,91) | 1,50–2,52 | **1,50–2,41** | 1,40 | |
 | UJ11-34 | E01-P3-019 | 0,19–1,32 (1,13) | 1,80–2,99 | **1,80–2,93** | 1,61 | |
@@ -675,8 +675,8 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 - **Kadr:** plan zbliżony Agi w progu (od pasa), 3/4, patrzy w LEWO; tło: futryna i jasny korytarz nieostro. Sama.
 - **Sekunda po sekundzie:** 0–1,0 patrzy; 0,987–2,445 [KARTY-sc9-sc10-SYNC-01: było 1,00–2,38] **mówi** (stwierdzenie, nie pytanie); 2,4–6,0 patrzy dalej;
   z lewej pakowanie trwa (dźwięk).
-- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,00–2,38 (E01-P3-014, mowa 1,38 s; plik od 0,21 s). Język: SCEN „po norwesku — napisy polskie”,
-  nagranie po polsku (Q-05/RZ-05 planu) — decyzja właściciela.
+- **Okno ust (było — nieaktualne; obowiązuje linia „aktualizacja KARTY-sc9-sc10-SYNC-01” poniżej i A0.5):** Aga 1,00–2,38 (E01-P3-014, mowa 1,38 s; plik od 0,21 s). Język: po polsku, bez napisów (ECHO-319; było: SCEN „po norwesku — napisy polskie”,
+  nagranie po polsku — Q-05/RZ-05 planu).
 - **Okno ust — aktualizacja ECHO-213, data 2026-12-09:** było 1,00–2,33 → jest **1,00–2,34** (`E01-P3-014.mp3`; montaż klipu 0,000–2,750 s; A0.5).
 - **Okno ust — aktualizacja ECHO-213 r2, data 2026-12-09:** koniec z sygnału ścieżki v3 (silencedetect −35 dB: 2,38, −40 dB: 2,44; późniejszy) — było 1,00–2,34 (JSON) → jest **1,00–2,44** (A0.5).
 - **Okno ust — aktualizacja KARTY-sc9-sc10-SYNC-01, 2026-12-10 (audio v4):** było 1,00–2,44 → jest **0,987–2,445** (s sceny v4 135,070–136,528; `E01-P3-014.mp3`; montaż klipu 0,000–2,750 s; `OKNA_UST_sc10_v4.md` sek. 4; A0.5).

@@ -159,17 +159,17 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 
 - Arkusz źródłowy: GL-05, kolumna P3 (A04 4.5). Wypowiedzi: 13 (E01-P3-002 do E01-P3-025).
 - Tembr (A04, PROPOZYCJA REZYSERSKA): równy, głęboki, kontrolowany.
-- Język i akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); norweski do córki (SC L711-L714).
+- Język i akcent: polski; akcent w SC: BRAK DANYCH (MAT-R4 BP3 L12: „bez akcentu”, A04 RG-04); do córki także po polsku, bez napisów (ECHO-319; było: norweski, SC L711-L714).
 - Opis źródłowy z A04 (EN, bez zmian): `Woman, about 49. Level, controlled, low-mid voice; calm to the point of flatness; minimal accent; no raised volume, no tremor.`
 - **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Norwegian, speaking Polish. Woman, about 49. Good quality. Level, controlled, low-mid voice; calm to the point of flatness; minimal accent; no raised volume, no tremor.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P3-002 (1600 ms); E01-P3-023 (6800 ms); E01-P3-025 (1200 ms).
-- Uwaga: Akcent w SC: BRAK DANYCH (RG-04). W gabinecie po norwesku (SC L714).
+- Uwaga: Akcent w SC: BRAK DANYCH (RG-04). W gabinecie także po polsku, bez napisów (ECHO-319; było: po norwesku, SC L714).
 
 #### G-VERA-P4 — Vera, ok. 52 lata (blok P4)
 
 - Arkusz źródłowy: GL-05, kolumna P4 (A04 4.5). Wypowiedzi: 1 (E01-P4-001).
 - Tembr (A04, PROPOZYCJA REZYSERSKA): cienki, przygaszony, prawie bez dźwięczności.
-- Język i akcent: norweski (SC L900); jedno slowo.
+- Język i akcent: polski, bez napisu (ECHO-319; było: norweski, SC L900); jedno slowo.
 - Opis źródłowy z A04 (EN, bez zmian): `Woman, about 52. Thin, muted voice; a single whispered word in Norwegian, barely voiced.`
 - **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Norwegian. Woman, about 52. Good quality. Thin, muted voice; a single whispered word, barely voiced.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P4-001 (1000 ms).
@@ -228,11 +228,11 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 
 - Arkusz źródłowy: GL-07, 19 lat (A04 4.7). Wypowiedzi: 10 (E01-P3-001 do E01-P3-024).
 - Tembr (A04, PROPOZYCJA REZYSERSKA): świeży, młody, naturalny, lekko zmęczony, średnio-wysoki.
-- Język i akcent: polski (SC L639); norweski w scenie pakowania (SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4).
+- Język i akcent: polski (SC L639); w scenie pakowania także po polsku, bez napisów (ECHO-319; było: norweski, SC L711); lekki norweski akcent: MAT-R4 BP3 L245 „Aga podobnie” (źródło rzędu 4).
 - Opis źródłowy z A04 (EN, bez zmian): `Young woman, 19. Fresh, natural, slightly tired mid-high voice; direct; switches quietly to Norwegian with her mother in the packing scene.`
 - **Prompt do pola Voice Design (PROPOZYCJA, format z dokumentacji):** `Native Polish. Young woman, 19. Good quality. Fresh, natural, slightly tired mid-high voice; direct; she switches quietly to Norwegian with her mother in one scene.`
 - Kwestie próbne (różny rejestr i długość; sekcja 2.3 pkt 8): E01-P3-001 (3300 ms); E01-P3-020 (4000 ms); E01-P3-024 (400 ms).
-- Uwaga: Po polsku (SC L639); po norwesku w gabinecie (SC L711, RG-03).
+- Uwaga: Po polsku (SC L639); w gabinecie także po polsku, bez napisów (ECHO-319; było: po norwesku, SC L711, RG-03).
 
 #### G-AGA-DZIS — dr Aga Bryk, 34 lata (czasy teraźniejsze)
 
@@ -420,7 +420,7 @@ Czy `eleven_v4` pozwala regulować tempo przez Speed: NIEPOTWIERDZONE (sprzeczno
 
 ### 3.7 Kwestie w innym języku niż polski
 
-W E01 są wypowiedzi po norwesku (E01-S03-001; E01-P2-015, -016, -017; E01-P3-014..025 od SC L711; E01-P4-001) i jedna po angielsku (E01-S14-001). Scenariusz oznacza je adnotacją „po norwesku -- napisy polskie” albo „po angielsku -- napisy polskie”; tekst polski w scenariuszu jest więc tekstem napisów (kanon), a mowa obca to PROPOZYCJA tłumaczenia.
+W E01 są wypowiedzi po norwesku (E01-S03-001; E01-P2-015, -016, -017) [ECHO-319: E01-P3-014..025 i E01-P4-001 są po polsku, bez napisów; było: po norwesku, SC L711 i L900] i jedna po angielsku (E01-S14-001). Scenariusz oznacza je adnotacją „po norwesku -- napisy polskie” albo „po angielsku -- napisy polskie”; tekst polski w scenariuszu jest więc tekstem napisów (kanon), a mowa obca to PROPOZYCJA tłumaczenia.
 
 - W bloku są trzy pola: „TEKST DOSŁOWNY PL” (kanon, napisy), „TEKST DO WKLEJENIA” z wariantami PL, NO i EN.
 - Wariant NO i EN to PROPOZYCJA tłumaczenia (nie kanon; G2). **Tekst norweski BRAK DANYCH w źródłach** poza tym, co proponuje plik `.txt`; wymaga weryfikacji przez osobę znającą norweski (Q3).
@@ -587,25 +587,25 @@ Suma 378 600 ms (6 min 18,6 s) to WYLICZENIE: suma wierszy źródłowych, bez pa
 | E01-P3-011 | VERA | G-VERA-P3 | L684 | 3600 | UJ11 w.494 | `E01-P3-011_VERA_v01.mp3` |  |
 | E01-P3-012 | DĄBROWSKI | G-DABROWSKI-P3 | L690 | 800 | UJ11 w.495 | `E01-P3-012_DABROWSKI_v01.mp3` |  |
 | E01-P3-013 | VERA | G-VERA-P3 | L696 | 1200 | UJ11 w.496 | `E01-P3-013_VERA_v01.mp3` |  |
-| E01-P3-014 | AGA | G-AGA-19 | L712 | 800 | UJ11 w.497 | `E01-P3-014_AGA_v01.mp3` | NO, RG-03 |
-| E01-P3-015 | VERA | G-VERA-P3 | L715 | 400 | UJ11 w.498 | `E01-P3-015_VERA_v01.mp3` | NO, RG-03 |
-| E01-P3-016 | AGA | G-AGA-19 | L718 | 800 | UJ11 w.499 | `E01-P3-016_AGA_v01.mp3` | NO, RG-03 |
-| E01-P3-017 | VERA | G-VERA-P3 | L721 | 2400 | UJ11 w.500 | `E01-P3-017_VERA_v01.mp3` | NO, RG-03 |
-| E01-P3-018 | AGA | G-AGA-19 | L724 | 1200 | UJ11 w.501 | `E01-P3-018_AGA_v01.mp3` | NO, RG-03 |
-| E01-P3-019 | VERA | G-VERA-P3 | L729 | 1200 | UJ11 w.502 | `E01-P3-019_VERA_v01.mp3` | NO, RG-03 |
-| E01-P3-020 | AGA | G-AGA-19 | L734 | 4000 | UJ11 w.503 | `E01-P3-020_AGA_v01.mp3` | NO, RG-03 |
-| E01-P3-021 | VERA | G-VERA-P3 | L738 | 400 | UJ11 w.504 | `E01-P3-021_VERA_v01.mp3` | NO, RG-03 |
-| E01-P3-022 | AGA | G-AGA-19 | L741 | 400 | UJ11 w.505 | `E01-P3-022_AGA_v01.mp3` | NO, RG-03 |
-| E01-P3-023 | VERA | G-VERA-P3 | L744 | 6800 | UJ11 w.506 | `E01-P3-023_VERA_v01.mp3` | NO, RG-03 |
-| E01-P3-024 | AGA | G-AGA-19 | L750 | 400 | UJ11 w.507 | `E01-P3-024_AGA_v01.mp3` | NO, RG-03 |
-| E01-P3-025 | VERA | G-VERA-P3 | L754 | 1200 | UJ11 w.508 | `E01-P3-025_VERA_v01.mp3` | NO, RG-03 |
+| E01-P3-014 | AGA | G-AGA-19 | L712 | 800 | UJ11 w.497 | `E01-P3-014_AGA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-015 | VERA | G-VERA-P3 | L715 | 400 | UJ11 w.498 | `E01-P3-015_VERA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-016 | AGA | G-AGA-19 | L718 | 800 | UJ11 w.499 | `E01-P3-016_AGA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-017 | VERA | G-VERA-P3 | L721 | 2400 | UJ11 w.500 | `E01-P3-017_VERA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-018 | AGA | G-AGA-19 | L724 | 1200 | UJ11 w.501 | `E01-P3-018_AGA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-019 | VERA | G-VERA-P3 | L729 | 1200 | UJ11 w.502 | `E01-P3-019_VERA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-020 | AGA | G-AGA-19 | L734 | 4000 | UJ11 w.503 | `E01-P3-020_AGA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-021 | VERA | G-VERA-P3 | L738 | 400 | UJ11 w.504 | `E01-P3-021_VERA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-022 | AGA | G-AGA-19 | L741 | 400 | UJ11 w.505 | `E01-P3-022_AGA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-023 | VERA | G-VERA-P3 | L744 | 6800 | UJ11 w.506 | `E01-P3-023_VERA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-024 | AGA | G-AGA-19 | L750 | 400 | UJ11 w.507 | `E01-P3-024_AGA_v01.mp3` | PL (ECHO-319), RG-03 |
+| E01-P3-025 | VERA | G-VERA-P3 | L754 | 1200 | UJ11 w.508 | `E01-P3-025_VERA_v01.mp3` | PL (ECHO-319), RG-03 |
 | E01-S07-001 | LEKARZ Z BERLINA | G-LEKARZ-BERLIN | L772 | 5500 | UJ12 w.267 | `E01-S07-001_LEKARZ_v01.mp3` | RG-11 |
 | E01-S07-002 | AGA | G-AGA-DZIS | L776 | 400 | UJ12 w.268 | `E01-S07-002_AGA_v01.mp3` |  |
 | E01-S07-003 | LEKARZ Z BERLINA | G-LEKARZ-BERLIN | L779 | 11800 | UJ12 w.269-270 | `E01-S07-003_LEKARZ_v01.mp3` | RG-11 |
 | E01-S07-004 | AGA | G-AGA-DZIS | L787 | 1900 | UJ12 w.271 | `E01-S07-004_AGA_v01.mp3` |  |
 | E01-S07-005 | LEKARZ Z BERLINA | G-LEKARZ-BERLIN | L790 | 4000 | UJ12 w.272 | `E01-S07-005_LEKARZ_v01.mp3` | RG-11 |
 | E01-W05-001 | EPIDEMIOLOG | G-EPIDEMIOLOG | L844 | 8000 | UJ14 w.282-287 | `E01-W05-001_EPIDEMIOLOG_v01.mp3` | RG-12 |
-| E01-P4-001 | VERA | G-VERA-P4 | L901 | 1000 | UJ15 w.304 | `E01-P4-001_VERA_v01.mp3` | NO, RG-06, W-051-5, UJ w toku |
+| E01-P4-001 | VERA | G-VERA-P4 | L901 | 1000 | UJ15 w.304 | `E01-P4-001_VERA_v01.mp3` | PL (ECHO-319), RG-06, W-051-5, UJ w toku |
 | E01-S09-001 | KAROLINA | G-KAROLINA | L938 | 5400 | UJ16 w.318 | `E01-S09-001_KAROLINA_v01.mp3` |  |
 | E01-S09-002 | KAROLINA | G-KAROLINA | L943 | 500 | UJ16 w.319 | `E01-S09-002_KAROLINA_v01.mp3` |  |
 | E01-S09-003 | MARTA | G-MARTA | L946 | 500 | UJ16 w.320 | `E01-S09-003_MARTA_v01.mp3` |  |
@@ -712,10 +712,10 @@ Rozbieżności z `A04_arkusze_glosow.md` (sekcja 2) i kilka dodatkowych, widoczn
 |---|---|---|---|---|
 | RG-01 | `SC L52`: „Vera mówi po polsku przez cały E01 -- z wyraźnym norweskim akcentem.” | `SC L281`: „VERA (do siebie, szeptem, po norwesku -- napisy polskie)” | E01-S03-001 | Czy szept Very w Scenie 3 jest po polsku z akcentem, czy po norwesku (Q3) |
 | RG-02 | `SC L56`: „Z Agą rozmawiały po norwesku -- ale w E01 nie ma ich wspólnej sceny.” | `SC L516`: „VERA (po norwesku, automatycznie, bez zastanowienia)” (bloki P2 i P3 są wspólnymi scenami) | E01-P2-015, -016, -017; E01-P3-014..025 | Kwestie norweskie Very i Agi (Q3) |
-| RG-03 | `SC L639`: „AGA (po polsku, naturalnie)” i `SC L642`: „VERA (po polsku, spokojnie)” | `SC L711`: „AGA (po norwesku -- napisy polskie)” i `SC L714`: „VERA (po norwesku, nie przerywając pakowania)” | E01-P3-001..025 | Zmiana języka w tej samej sekwencji bez wyjaśnienia (Q3) |
+| RG-03 | `SC L639`: „AGA (po polsku, naturalnie)” i `SC L642`: „VERA (po polsku, spokojnie)” | `SC L711`: „AGA (po norwesku -- napisy polskie)” i `SC L714`: „VERA (po norwesku, nie przerywając pakowania)” — ZAMKNIĘTE ECHO-319: SC zmieniony, w gabinecie po polsku, bez napisów | E01-P3-001..025 | zamknięte (było: zmiana języka w tej samej sekwencji bez wyjaśnienia, Q3) |
 | RG-04 | `SC L52`: „z wyraźnym norweskim akcentem” | `SC L432`: „Polski prawie bez akcentu.” (w P3 scenariusz o akcencie milczy; MAT-R4 BP3 L12: „Mówi po polsku bez akcentu.”) | Vera P2 i P3 | Siła akcentu Very w P2 i P3 (Q9) |
 | RG-05 | `SC L513`: „AGA (po norwesku -- napisy polskie)” | MAT-R4 BP2 L26: „Aga z mamą: po norwesku (napisy polskie). Aga z tatą: po angielsku.”; `SC L522`: „DĄBROWSKI (po polsku, bierze ją na ręce)” | E01-P2-015, -017 | Język małej Agi do ojca (Q3, Q4) |
-| RG-06 | `SC L900`: „VERA (do siebie, bardzo cicho, po norwesku -- napisy)” | MAT-R4 BP4 L12: „Mówi po angielsku z norweskim akcentem.” | E01-P4-001 | Obowiązuje SC; wariant do potwierdzenia (Q3) |
+| RG-06 | `SC L900`: „VERA (do siebie, bardzo cicho, po norwesku -- napisy)” | MAT-R4 BP4 L12: „Mówi po angielsku z norweskim akcentem.” | E01-P4-001 | ZAMKNIĘTE ECHO-319: po polsku, bez napisu (SC zmieniony; było: po norwesku) |
 | RG-09 | `SC L1194`: „RZECZNIK WHO (po angielsku -- napisy polskie)” | `SC L1191`: „Genewa. Konferencja prasowa WHO. Ta sama kobieta, co wcześniej” | E01-S14-001 | Płeć głosu Rzecznika (Q8) |
 | RG-10 | `SC L41`: „Widz tego jeszcze nie wie.” | ECHO-020: „Widz wie od E01, ze Vera jest matka Agi; Aga jeszcze nie.” | Vera i Aga | Czy głos Very ma przypominać głos Agi (Q10); tekst bez zmian |
 | RG-11 | `SC L771`: „LEKARZ Z BERLINA” i `SC L772`: „Śmiertelność wynosi już kilkadziesiąt procent wśród” (etykieta i kwestia bez adnotacji o języku) | MAT-R4 BS7 L13: „Mówi po angielsku.” | E01-S07-001, -003, -005 | Język Lekarza z Berlina (Q11) |

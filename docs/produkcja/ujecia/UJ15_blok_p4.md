@@ -126,7 +126,7 @@ Podstawa kontroli pelnosci. Kolumna "Ujecie" wskazuje, gdzie pozycja trafia w se
 | Z18 | 895 | "Siedzi w ciszy przez bardzo długą chwilę." | UJ15-09 |
 | Z19 | 897 | "Potem wstaje. Podchodzi do okna." | UJ15-10 |
 | Z20 | 898 | "Oslo w deszczu. Jej miasto. Jej okno." | UJ15-11 (widok), UJ15-10 i UJ15-12 (Vera przy oknie) |
-| K01 | 900-901 | VERA (do siebie, bardzo cicho, po norwesku -- napisy): "Moje." | UJ15-12 |
+| K01 | 900-901 | VERA (do siebie, bardzo cicho): "Moje." (ECHO-319; było: po norwesku -- napisy) | UJ15-12 |
 | Z21 | 903 | "Jedno słowo." | UJ15-12 (cisza po kwestii) |
 | Z22 | 905 | "Stoi przy oknie. Deszcz pada." | UJ15-13 |
 | Z23 | 907 | "Cięcie. Laboratorium. Noc." | przejscie UJ15-13 -> UJ15-14 (sek. 5.4), UJ15-14 |
@@ -182,7 +182,7 @@ Kwestia: PL = kanon doslowny (SCEN); EN = PROPOZYCJA (ECHO-003). Teksty na ekran
 | UJ15-09 | Vera siedzi w ciszy "przez bardzo długą chwilę" (SCEN L895) | brak kwestii | cisza pokoju; nic wiecej (DZW L32: wygaszona muzyka) |
 | UJ15-10 | Vera wstaje i podchodzi do okna (SCEN L897) | brak kwestii | odsuniecie krzesla, kroki; deszcz za oknem slyszalny od momentu podejscia (PROPOZYCJA; BEAT L16 lokalizuje deszcz inaczej: RZ-04) |
 | UJ15-11 | Oslo w deszczu za oknem (SCEN L898) | brak kwestii | deszcz o szybe, daleki szum miasta (PROPOZYCJA) |
-| UJ15-12 | Vera przy oknie mowi do siebie bardzo cicho jedno slowo; potem cisza (SCEN L900-L903; BEAT 7) | K01 VERA (do siebie, bardzo cicho, po norwesku -- napisy): PL "Moje." EN (BEAT 7): "Mine." Napis PL w montazu: "Moje."; brzmienie w jezyku norweskim: BRAK DANYCH (Q-02) | deszcz o szybe; cisza po slowie ok. 1,5 s |
+| UJ15-12 | Vera przy oknie mowi do siebie bardzo cicho jedno slowo; potem cisza (SCEN L900-L903; BEAT 7) | K01 VERA (do siebie, bardzo cicho; po polsku, ECHO-319): PL "Moje." EN (BEAT 7): "Mine." Bez napisu w montazu (bylo: napis PL "Moje."; ECHO-319) | deszcz o szybe; cisza po slowie ok. 1,5 s |
 | UJ15-13 | Vera stoi przy oknie, deszcz pada (SCEN L905) | brak kwestii | deszcz o szybe; nic wiecej |
 | UJ15-14 | Ciecie (SCEN L907): laboratorium, noc; Vera przy stanowisku; praca osobna, nocna, skrywana (SCEN L909-L910; BEAT 8) | brak kwestii | cisza laboratorium nocnego (BEAT L16; DZW L32); cichy szum wentylacji (PROPOZYCJA wg DZW L10); deszczu brak (RZ-04) |
 | UJ15-15 | Na ekranie sekwencja, znana Verze na pamiec; chromosom Y, kaskada odpornosciowa (SCEN L912-L913) | etykiety "Chromosom Y", "Kaskada odpornościowa" jako czytelny tekst: nie (PROPOZYCJA, Q-08); brak kwestii | cisza; klawiatury jeszcze nie slychac |
@@ -235,13 +235,13 @@ Przejscie wyjsciowe = z danego ujecia do nastepnego. "Ciecie twarde, 0 s" bez oz
 
 | Mowca | Akcent i jezyk | Tembr | Rejestr | Zrodlo |
 |---|---|---|---|---|
-| VERA (ok. 52 l.) | jezyk kwestii wg SCEN L900: norweski, napisy polskie; wariant wg BEAT L18 i BEAT 7: angielski z norweskim akcentem Very (RZ-01); wariant dla dubbingu: polszczyzna Very z norweskim akcentem wg SCEN L52 (wariant roboczy; Q-02) | niski do sredniego, matowy, chlodny (PR; ZALOZENIE wieku ok. 52 l.) | szept, "bardzo cicho" (SCEN L900); poza kwestia glos nie jest uzywany | SCEN L52, L900; BEAT L12, L18, L105 |
+| VERA (ok. 52 l.) | jezyk kwestii: polski, bez napisow (ECHO-319; bylo wg SCEN L900: norweski, napisy polskie); wariant wg BEAT L18 i BEAT 7: angielski z norweskim akcentem Very (RZ-01); wariant dla dubbingu: polszczyzna Very z norweskim akcentem wg SCEN L52 (wariant roboczy; Q-02) | niski do sredniego, matowy, chlodny (PR; ZALOZENIE wieku ok. 52 l.) | szept, "bardzo cicho" (SCEN L900); poza kwestia glos nie jest uzywany | SCEN L52, L900; BEAT L12, L18, L105 |
 
 **3D-1. Wymowa, tempo, glos i podtekst.**
 
 | K | wymowa i tempo (pauzy, akcenty, intonacja, oddech) | akcent, tembr, rejestr | stan emocjonalny i podtekst (zrodlo) | sytuacja |
 |---|---|---|---|---|
-| K01 | PL: jedno slowo, dwie sylaby "Mo-je", akcent na pierwsza sylabe; szept, intonacja opadajaca (kanon: kropka), bez pytania i bez patosu; tempo 1,0 slowa/s (ZALOZENIE, sek. 4.1); przed slowem krotki wdech (PR), po slowie wydech i cisza ok. 1,5 s (SCEN L903 "Jedno słowo."). Okno mowy t=1,5-2,5 s. EN (BEAT 7): "Mine." | norweski wg SCEN L900 (brzmienie slowa po norwesku: BRAK DANYCH, Q-02); tembr niski, matowy; rejestr szept; po dlugim milczeniu lekko zachrypniety szept (PR) | POD: BRAK DANYCH. Z SCEN: "Jej twarz -- nic. Absolutnie nic." (L882), "To są jej wyniki." (L885), "Jej miasto. Jej okno." (L898); BEAT L105: "Jedyne słowo Very ("Mine") niesie cały ciężar." Interpretacja: roszczenie do pracy, ktora ktos przypisal sobie, wypowiedziane bez adresata (PR; zrodlo: L885-L891) | Vera sama w gabinecie, po zamknieciu laptopa i dlugiej ciszy (SCEN L893-L897), przy oknie w deszczu; nikt jej nie slyszy; nad glosem panuje, pod spodem napiecie (SCEN L882 kontra L885-L891) |
+| K01 | PL: jedno slowo, dwie sylaby "Mo-je", akcent na pierwsza sylabe; szept, intonacja opadajaca (kanon: kropka), bez pytania i bez patosu; tempo 1,0 slowa/s (ZALOZENIE, sek. 4.1); przed slowem krotki wdech (PR), po slowie wydech i cisza ok. 1,5 s (SCEN L903 "Jedno słowo."). Okno mowy t=1,5-2,5 s. EN (BEAT 7): "Mine." | polski (ECHO-319; bylo wg SCEN L900: norweski); tembr niski, matowy; rejestr szept; po dlugim milczeniu lekko zachrypniety szept (PR) | POD: BRAK DANYCH. Z SCEN: "Jej twarz -- nic. Absolutnie nic." (L882), "To są jej wyniki." (L885), "Jej miasto. Jej okno." (L898); BEAT L105: "Jedyne słowo Very ("Mine") niesie cały ciężar." Interpretacja: roszczenie do pracy, ktora ktos przypisal sobie, wypowiedziane bez adresata (PR; zrodlo: L885-L891) | Vera sama w gabinecie, po zamknieciu laptopa i dlugiej ciszy (SCEN L893-L897), przy oknie w deszczu; nikt jej nie slyszy; nad glosem panuje, pod spodem napiecie (SCEN L882 kontra L885-L891) |
 
 **3D-2. Mimika z czasem, gest, prompt EN, rezyseria PL, niedoskonalosci.**
 
@@ -482,9 +482,9 @@ Kadry, ktorych swiadomie nie proponuje sie: twarz kogos innego niz Vera (Marek D
 | UJ15-06 | przypis | `Dane wstępne: V. Strand (materiały niepublikowane).` | SCEN L889 | "Preliminary data: V. Strand (unpublished materials)." (BEAT 4) | RZ-03: inne brzmienie w SCEN L819 i INS L77 |
 | UJ15-15 | ekran z sekwencja | brak czytelnego tekstu PL w SCEN (L912-L913 opisuja tresc, nie napis) | SCEN L912-L913 | brak | etykiety "Chromosom Y", "Kaskada odpornościowa" czytelne albo nie: Q-08 |
 | UJ15-18 | tablica | `Adam.` (kropka wewnatrz cudzyslowu SCEN) | SCEN L919 | "Adam." (BEAT 10, 11) | RZ-08: w Scenie 3 `Adam` bez kropki (L273) |
-| UJ15-12 | napisy kwestii | `Moje.` (napisy polskie dla kwestii norweskiej) | SCEN L900-L901 | "Mine." (BEAT 7) | napis w montazu; Q-02 |
+| UJ15-12 | napisy kwestii | brak: Vera mowi po polsku (ECHO-319; bylo: `Moje.` jako napis polski dla kwestii norweskiej) | SCEN L900-L901 | "Mine." (BEAT 7) | bez napisu; Q-02 zamkniete |
 
-Napisy w obrazie a napisy w montazu (AN3 R-45): tekst na ekranie laptopa, stanowiska i na tablicy jest rekwizytem w kadrze (tresc kadru), natomiast napis otwierajacy z UJ15-01 i napisy polskie dla K01 sa nakladane w montazu (ZALOZENIE). Zrodla beatow mieszaja oba sposoby; plik nie rozstrzyga.
+Napisy w obrazie a napisy w montazu (AN3 R-45): tekst na ekranie laptopa, stanowiska i na tablicy jest rekwizytem w kadrze (tresc kadru), natomiast napis otwierajacy z UJ15-01 sa nakladane w montazu; napisu polskiego dla K01 nie ma (ECHO-319). Zrodla beatow mieszaja oba sposoby; plik nie rozstrzyga.
 
 ---
 
@@ -494,7 +494,7 @@ Rozbieznosci sa zapisane z dwoma cytatami i nie sa rozstrzygane (G3, hierarchia 
 ### 7.1 Rozbieznosci zrodel (RZ)
 | RZ | Temat | Cytat 1 | Cytat 2 | Wplyw na plik |
 |---|---|---|---|---|
-| RZ-01 | Jezyk kwestii K01 | SCEN L900: `VERA (do siebie, bardzo cicho, po norwesku -- napisy)`; SCEN L52 i L55: `Vera mówi po polsku przez cały E01 -- z wyraźnym norweskim akcentem.` / `(Oslo) mówi do siebie po norwesku -- napisy polskie.` | BEAT L18: `Dialog po angielsku z norweskim akcentem Very (lip-sync); polskie napisy w poście.`; BEAT 7: `Mówi do siebie, bardzo cicho, po angielsku z norweskim akcentem: "Mine."` (zob. tez AN3 R-46) | w tabelach: PL kanon "Moje.", EN "Mine." PROPOZYCJA; brzmienie norweskie: BRAK DANYCH; Q-02 |
+| RZ-01 [ZAMKNIETE ECHO-319: po polsku, bez napisu] | Jezyk kwestii K01 | SCEN L900: `VERA (do siebie, bardzo cicho, po norwesku -- napisy)`; SCEN L52 i L55: `Vera mówi po polsku przez cały E01 -- z wyraźnym norweskim akcentem.` / `(Oslo) mówi do siebie po norwesku -- napisy polskie.` | BEAT L18: `Dialog po angielsku z norweskim akcentem Very (lip-sync); polskie napisy w poście.`; BEAT 7: `Mówi do siebie, bardzo cicho, po angielsku z norweskim akcentem: "Mine."` (zob. tez AN3 R-46) | w tabelach: PL kanon "Moje.", EN "Mine." PROPOZYCJA; brzmienie norweskie: BRAK DANYCH; Q-02 |
 | RZ-02 | Miejsce sceny | SCEN L866: `INT. GABINET W OSLO / MIESZKANIE W OSLO -- PRZESZŁOŚĆ` | ROZP L972: `INT. GABINET W OSLO / LABORATORIUM W OSLO`; SCEN L873: `Gabinet na uniwersytecie w Oslo.` i L907: `Laboratorium. Noc.` (mieszkania w tekscie sceny brak) | plan: gabinet i laboratorium; mieszkanie bez ujecia (LK-01); Q-04 |
 | RZ-03 | Brzmienie przypisu | SCEN L889: `"Dane wstępne: V. Strand (materiały niepublikowane)."` | SCEN L819: `"V. Strand (dane własne, niepublikowane)."`; INS L77: `w przypisach: "V. Strand (dane własne, niepublikowane)."` (AN3 R-54) | UJ15-06 uzywa SCEN L889; Q-03 |
 | RZ-04 | Gdzie pada deszcz | BEAT L16: `Deszcz za oknem (sub-scena B).` (sub-scena B = laboratorium, BEAT L74) | BEAT 7: `Oslo w deszczu.` (gabinet); SCEN L898: `Oslo w deszczu.`; SCEN L905: `Deszcz pada.` (gabinet); BEAT 8: laboratorium `Cisza.` | plan: deszcz w gabinecie (UJ15-10...13), w laboratorium brak; Q-05 |
@@ -521,7 +521,7 @@ Rozbieznosci sa zapisane z dwoma cytatami i nie sa rozstrzygane (G3, hierarchia 
 | LK-06 | stan pogody za oknem w UJ15-01...09 | deszcz opisany od UJ15-11 (SCEN L898) | PC-03; Q-05 |
 | LK-07 | czynnosc pisania "Adam" i wyjscie Very z kadru | tylko w BEAT 10-11 i PRZ L119; w SCEN stan | PK7; Q-07 |
 | LK-08 | moment wejscia muzyki i czas przenikania na wejsciu | DZW L32: "wchodzi gdy rozumie co widzi"; PRZ: DISSOLVE bez czasu | Q-09, Q-13 |
-| LK-09 | brzmienie K01 po norwesku | SCEN L900: po norwesku | BRAK DANYCH; Q-02 |
+| LK-09 | brzmienie K01 po norwesku — NIEAKTUALNE (ECHO-319: po polsku) | SCEN L900 (bylo: po norwesku) | zamkniete |
 
 ### 7.3 Pytania ABC do wlasciciela (decyzje kanonu naleza do wlasciciela, G3)
 Pytania sa niezalezne; odpowiedz kazdego zmienia opisane pole, a nie liczbe ujec w pozostalych pytaniach. Brak odpowiedzi nie blokuje planu: pola zostaja w stanie opisanym w kolumnie "Stan w pliku".
@@ -529,7 +529,7 @@ Pytania sa niezalezne; odpowiedz kazdego zmienia opisane pole, a nie liczbe ujec
 | Q | Pytanie | A | B | C | Stan w pliku do czasu odpowiedzi |
 |---|---|---|---|---|---|
 | Q-01 | Jaki czas ma miec P4 w odcinku (RZ-13)? | zostawic etykiete `ok. 3,5 min` i uznac 78 s za stan tresci; luka 132 s zostaje otwarta | zmienic etykiete w scenariuszu na czas zgodny z trescia (sek. 4.3) | dopisac tresc scenariusza (nowe zdarzenia lub kwestie) tak, by dojsc do 3,5 min; tresc dostarcza wlasciciel | os 78 s; luka jawna |
-| Q-02 | W jakim jezyku mowi Vera w K01 (RZ-01)? | po norwesku, napisy polskie (SCEN L900) | po angielsku z norweskim akcentem: "Mine." (BEAT) | po polsku z norweskim akcentem: "Moje." (SCEN L52) | PL kanon "Moje.", EN "Mine." PROPOZYCJA; wykonanie 3D bez ostatecznego akcentu |
+| Q-02 [ZAMKNIETE ECHO-319: po polsku, bez napisu] | W jakim jezyku mowi Vera w K01 (RZ-01)? | po norwesku, napisy polskie (SCEN L900) | po angielsku z norweskim akcentem: "Mine." (BEAT) | po polsku z norweskim akcentem: "Moje." (SCEN L52) | PL kanon "Moje.", EN "Mine." PROPOZYCJA; wykonanie 3D bez ostatecznego akcentu |
 | Q-03 | Ktore brzmienie przypisu obowiazuje (RZ-03)? | SCEN L889 (`Dane wstępne: V. Strand (materiały niepublikowane).`) | SCEN L819 i INS L77 (`V. Strand (dane własne, niepublikowane).`) | ujednolicic w scenariuszu; brzmienie podaje wlasciciel | UJ15-06: SCEN L889 |
 | Q-04 | Co zrobic z "MIESZKANIEM" w naglowku (RZ-02)? | zostawic naglowek, plan bez mieszkania | poprawic naglowek na `GABINET W OSLO / LABORATORIUM W OSLO` | dodac scene w mieszkaniu (nowa tresc; dostarcza wlasciciel) | gabinet + laboratorium |
 | Q-05 | Gdzie pada deszcz (RZ-04)? | tylko w gabinecie od UJ15-10 (SCEN) | rowniez za oknem w gabinecie od UJ15-01 (caly gabinet) | deszcz takze w laboratorium (BEAT L16) | deszcz od UJ15-10 do UJ15-13 |

@@ -75,11 +75,11 @@ NOTA JĘZYKOWA
 Vera mówi po polsku przez cały E01 -- z wyraźnym norweskim akcentem.
 Nauczyła się przez lata w Warszawie. W scenach przeszłości jej polski
 jest mniej płynny (jest młodsza, uczy się). W scenach teraźniejszości
-(Oslo) mówi do siebie po norwesku -- napisy polskie
-(wyjątek: szept w scenie 1 bez napisów, ECHO-109).
-Z Agą rozmawiały po norwesku -- ale w E01 nie ma ich wspólnej sceny.
-Wyjątek (ECHO-318): w scenie kuchennej bloku P2 (Warszawa) Vera i Aga
-mówią po polsku, bez napisów -- Vera ma ojca polskiego pochodzenia.
+(Oslo) także po polsku. Norweski tylko raz: szept Very w pierwszej
+scenie w laboratorium, „Nå er alt over.”, bez napisów (ECHO-109).
+Wszędzie indziej, także w Oslo i z Agą, Vera i Aga mówią po polsku,
+bez napisów -- Vera ma ojca polskiego pochodzenia
+(ECHO-318, ECHO-319; było: norweski z napisami w sc. 10 i 13).
 
 
 NOTA PRODUKCYJNA (2026-12-06, ECHO-107)
@@ -1567,10 +1567,10 @@ metodycznie. Zdjęcia ze ściany. Książki z półki.
 
 AGA stoi w drzwiach. Patrzy.
 
-  AGA (po norwesku -- napisy polskie)
+  AGA
   Naprawdę wyjeżdżasz.
 
-  VERA (po norwesku, nie przerywając pakowania)
+  VERA (nie przerywając pakowania)
   Tak.
 
   AGA
@@ -1774,7 +1774,7 @@ Siedzi w ciszy przez bardzo długą chwilę.
 Potem wstaje. Podchodzi do okna.
 Oslo w deszczu. Jej miasto. Jej okno.
 
-  VERA (do siebie, bardzo cicho, po norwesku -- napisy)
+  VERA (do siebie, bardzo cicho)
   Moje.
 
 Jedno słowo.

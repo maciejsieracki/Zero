@@ -39,7 +39,7 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 - **Napis** — zamiast „OSLO. DWA LATA PO WYJEŹDZIE Z WARSZAWY.” (sek. 4, UJ15-01) obowiązuje „OSLO. 12 YEARS AGO”, 0,5–4,5 s, lewy dolny róg [ECHO-152].
 - **Okna mowy:** 1 kwestia (E01-P4-001) z rozbieżnością > 40 ms (próg) — poprawić wg `AUDYT_czasow_dialogow_E01.md` sek. 4 „Scena 13” [ECHO-180].
-- **„Moje.” — język** (scenariusz: po norwesku z polskim napisem; nagranie po polsku) — otwarte [`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2; analogia ECHO-109: szept Very po norwesku bez napisu].
+- **„Moje.” — język** — ZAMKNIĘTE: po polsku, bez napisu (ECHO-319; scenariusz zmieniony, nagranie zgodne; było: otwarte — scenariusz „po norwesku z polskim napisem” [`ZBIORCZE_decyzje_kart_ujec_E01.md` sek. 2 pkt 2]; norweski zostaje tylko w sc. 1, ECHO-109).
 - **Muzyka:** wersja robocza `media/muzyka/E01/E01_M_scena13_TM02w4_przeszlosc_v1.mp3` — sprawdzić przy produkcji [ECHO-169, ECHO-179].
 
 ## 0. Co zmieniam względem planu UJ15 (i dlaczego — z rejestru błędów)
@@ -272,7 +272,7 @@ no desktop monitor, the door in the background is CLOSED”.
   opadają o ułamek; 3,0–5,0 bez ruchu, patrzy dalej.
 - **Okno ust:** Vera 1,00–1,68 (E01-P4-001, mowa netto 0,68 s; plik 0,68 s, mowa 0,00–0,68). W prompcie: „one short whispered
   word, mouth moves only about 0.7 s, Vera (voice of Audio 1)”.
-- **Napis** „Moje.” w montażu (napisy polskie, plan sek. 6.3).
+- **Napis** „Moje.” — brak: Vera mówi po polsku (ECHO-319; było: napis w montażu, plan sek. 6.3).
 - **Montaż:** plan 4 s — np. 0–4,0 (1,0 s przed słowem, 2,3 s ciszy po nim; plan zakładał 1,5 / 1,5 — przesunięcie granic
   bez kosztów).
 - **Dźwięk:** deszcz o szybę; szept bez pogłosu.
@@ -362,9 +362,7 @@ no desktop monitor, the door in the background is CLOSED”.
 6. **Widok przez szybę UJ15-11:** wycinek okna z `M18…glowny` jako referencja (0 USD); sprawdzić, czy widok miasta nie ma
    napisów ani flag i czy wieża nie kojarzy się z innym miastem niż Oslo (rejestr: treść z innego kraju na referencji).
 7. **Odsłuch E01-P4-001 „Moje.”** (0,68 s) — długość pliku nie jest podejrzana (jedno słowo), ale do sprawdzenia przez
-   właściciela: w jakim języku plik jest nagrany (SCEN L900: po norwesku z napisami; tekst w JSON: „Moje.”, czyli prawdopodobnie
-   po polsku — RZ-01/Q-02 planu, RG-06 instrukcji ElevenLabs) i czy to SZEPT („bardzo cicho”). Jeśli plik zostanie nagrany od
-   nowa po norwesku, okno ust w UJ15-12 przeliczyć z nowej mowy netto.
+   właściciela: język pliku — ZAMKNIĘTE: po polsku (ECHO-319; było: SCEN L900 po norwesku z napisami) — i czy to SZEPT („bardzo cicho”).
 
 Brakujące referencje: widok gabinetu z boku biurka (pkt 2); taboret w laboratorium (pkt 4); zbliżenia ekranów i tablicy
 (pkt 5). Referencje postaci (VERA_P4_52, 7 widoków) i miejsc (M18, M19, po 5 widoków) są komplet. Obrazy: 8 szt., ok. 0,32 USD.
@@ -420,5 +418,5 @@ Kontrola: suma „W montażu” 4+4+4+3+3+4+6+3+9+5+3+4+5+4+5+4+3+5 = 78 s = oś
 2. Ujęcia z tekstem (02, 04, 06, 15, 18) robione w montażu na statycznym obrazie — tak / wariant Seedance (+1,49 USD).
 3. Język tekstów na ekranie laptopa: PL (kanon SCEN) czy EN (BEAT 2, 4).
 4. Ubiór w laboratorium nocnym: ta sama szara koszula (przyjęte) czy fartuch; rękawy podwinięte w całej sekwencji (przyjęte).
-5. Odsłuch E01-P4-001: język (norweski wg SCEN?) i czy to szept (sek. 5, pkt 7).
+5. Odsłuch E01-P4-001: język zamknięty — po polsku (ECHO-319); do sprawdzenia tylko, czy to szept (sek. 5, pkt 7).
 6. Tablica na lewo od stanowiska (wg referencji M19), nie na prawo (PROPOZYCJA planu).
