@@ -1,0 +1,35 @@
+{
+  "klatka": "E01_SC10_UJ11-33_start_flash_v1_lokalny_v1",
+  "status": "KANDYDAT",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_UJ11-33_v1.py",
+  "zadanie": "usuniecie zdublowanej Agi w drzwiach w tle (UJ11-33 FAIL), wypelnienie geometria drzwi/progu/korytarza/podlogi z BV3 v7; pierwszy plan nietkniety",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-33_start_flash_v1.png",
+  "wejscie_sha256": "238906dca4474a9bcd54fb418e22a8b861334ffd9c14c6e73b50fe90c9e866d7",
+  "baza_BV3": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_v7.png",
+  "baza_BV3_sha256": "24643678d559622dfb1dc3e3bf1d82ca51477266dcc7081ca33639f7e7badd3d",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-33_start_flash_v1_lokalny_v1.png",
+  "wyjscie_sha256": "b58cc6abd012bc8cdf62b25c9f134721afbfce57460ae6923c033bf489dd84d3",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-33_start_flash_v1_lokalny_v1_maska.png",
+  "maska_sha256": "53354555f68af74485d525edf6cf19bd072bfa8ad99842e65e53bde923739086",
+  "maska_kodowanie": "255 = obszar retuszu (miekka krawedz tylko wewnatrz); 0 = bez zmian",
+  "bbox_x0y0x1y1": [
+    1825,
+    477,
+    2196,
+    1298
+  ],
+  "piksele_maski": 185722,
+  "piksele_poza_maska_0": 3500678,
+  "piksele_zmienione": 181393,
+  "zmienione_poza_maska": 0,
+  "dE76_zmiana_w_masce_srednia": 17.16,
+  "dE76_zmiana_poza_maska_max": 0.0,
+  "dE76_wypelnienie_vs_BV3_dopasowane_w_masce_srednia": 2.39,
+  "rozmiar": [
+    2560,
+    1440
+  ]
+}
