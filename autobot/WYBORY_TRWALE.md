@@ -52,3 +52,7 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 | 1 | Decyzje kanoniczne D4-D16 (Wolska, Zofia, reveal Agi, os milczenia Ares, metraz...) | otwarte, do podjecia po raportach analizy |
 | 2 | Kanal i model wydania serialu | otwarte |
 | 3 | Potwierdzenie granic G1-G7 jednym zdaniem | oczekuje na wlasciciela |
+
+## Kontekst przy każdym zdjęciu pokazywanym właścicielowi (ECHO-306, 2026-12-11)
+- **Polecenie właściciela:** „W ogóle do każdych zdjęć powinieneś mi kontekst pokazywać. Jak mam ocenić zdjęcie i co tam jest dobrze, a co źle, jak nie znam kontekstu? Ja nie mam scenariusza w głowie.”
+- **Zasada:** każde zdjęcie wysyłane właścicielowi do oceny dostaje krótki kontekst: kto jest w kadrze, co dzieje się w scenie i co widz ma poczuć, jak ma wyglądać wg karty, na co patrzeć (co ma być, czego nie ma być), oraz co w obrazie jest dobrze, a co źle. Zwykły język, bez ścieżek i ID w zdaniach. Czego nie ma w źródłach, zapisujemy jako „brak w źródłach”.
