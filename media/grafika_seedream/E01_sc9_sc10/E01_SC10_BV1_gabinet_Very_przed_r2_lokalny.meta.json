@@ -1,0 +1,28 @@
+{
+  "klatka": "E01_SC10_BV1_gabinet_Very_przed_r2_lokalny",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV_lokalny.py",
+  "opis": "korekta koloru podlogi i plamy swiatla od korytarza (chlodzenie, nizsze nasycenie); drzwi, biurko, krzeslo, pudla, walizka, sciany bez zmian",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV1_gabinet_Very_przed_r2.png",
+  "wejscie_sha256": "da1767e8d1544ff3b02731b08f49e008ee675b2c662af9b0743a37c74859f18e",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV1_gabinet_Very_przed_r2_lokalny.png",
+  "wyjscie_sha256": "4a6b1ef4e71a990b6b95ede23eb48d634ba947d77ff343f257a4783a918ee12e",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV1_gabinet_Very_przed_r2_lokalny_maska.png",
+  "maska_sha256": "e2b4753b21ded33237635340eee19dec470425b52a5dc56ebe46d8874948436a",
+  "bbox_x0y0x1y1": [
+    210,
+    954,
+    2278,
+    1440
+  ],
+  "piksele_maski": 634344,
+  "piksele_zmienione": 620737,
+  "zmienione_poza_maska": 0,
+  "rozmiar": [
+    2560,
+    1440
+  ],
+  "typ": "grading w obszarze podlogi (nie globalny); obiekty wyciete z maski"
+}

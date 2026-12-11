@@ -1,0 +1,34 @@
+{
+  "klatka": "E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny",
+  "koszt_usd": 0,
+  "generacja": false,
+  "narzedzia": "opencv, numpy",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_BV_lokalny.py",
+  "opis": "zamalowany dolny, trzeci jasniejszy prostokat po ramce (karta: dwa) kolorem i faktura sciany; ten sam grading podlogi/plamy co BV1",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1.png",
+  "wejscie_sha256": "026d58c701e1e7ab601ff908c1613f22441dd6df84ceeedbbd0d2b0b9b54f2fb",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny.png",
+  "wyjscie_sha256": "77537138af672a62b1990ec1e680b52629663774b0a9d6c61772ab3999a1f04e",
+  "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV2_gabinet_Very_w_trakcie_r1_lokalny_maska.png",
+  "maska_sha256": "44fdced5aeb12d5992e58bdb83f8dfff56222686d3cb34a2a0ea329eb2fefd97",
+  "bbox_x0y0x1y1": [
+    210,
+    472,
+    2278,
+    1440
+  ],
+  "piksele_maski": 659093,
+  "piksele_zmienione": 640921,
+  "zmienione_poza_maska": 0,
+  "rozmiar": [
+    2560,
+    1440
+  ],
+  "typ": "maska = zamalowanie prostokata na scianie + obszar gradingu podlogi (jak BV1)",
+  "maska_prostokat_bbox_x0y0x1y1": [
+    398,
+    472,
+    535,
+    675
+  ]
+}
