@@ -25,11 +25,12 @@
   "UJ8-15_START": 1,
   "UJ8-18_START": 2,
   "UJ8-15_KONIEC": 1,
-  "UJ8-07_KONIEC": 1,
+  "UJ8-07_KONIEC": 2,
   "UJ9-03_START": 1,
   "UJ9-01_START": 2,
-  "UJ9-02_START": 1,
-  "UJ9-16_START": 1
+  "UJ9-02_START": 2,
+  "UJ9-16_START": 2,
+  "UJ9-03_KONIEC": 1
  },
  "zasada": "ECHO-280: maks. 3 rundy na zdjecie, po przekroczeniu STOP; kod nie ma sciezki zerowania"
 }
