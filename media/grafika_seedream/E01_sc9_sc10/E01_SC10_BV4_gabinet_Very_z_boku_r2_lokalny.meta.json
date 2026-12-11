@@ -1,0 +1,23 @@
+{
+ "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2.png",
+ "sha256_wejscia": "2eedcd1c89684b5f05c1afe1e8b4f4caa329a870c0d9cafca2220d0aafc47bb1",
+ "wynik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny.png",
+ "sha256_wyniku": "d50d8176be34351cf19313c549670a519b838aa468ff10120e734fb99b0f604b",
+ "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV4_gabinet_Very_z_boku_r2_lokalny_maska.png",
+ "bbox_maski_xyxy": [
+  535,
+  525,
+  678,
+  698
+ ],
+ "metoda": "lokalnie PIL/numpy, 0 USD, bez API",
+ "retusz": "zamalowanie najnizszego trzeciego prostokata (donor: sciana nizej, niska czestotliwosc z pierscienia, krawedz rozmyta)",
+ "grading": "GLOBALNY: odsycenie ok. 28% (mocniej cieple/nasycone), bialy ku zimnemu (R x0.93, G x0.985, B x1.08), luminancja zachowana; zmienia praktycznie wszystkie piksele, w tym poza maska",
+ "piksele_zmienione_poza_maska_tylko_retusz": 5968,
+ "piksele_zmienione_poza_maska_po_gradingu": 3661661,
+ "piksele_w_masce": 24739,
+ "rozmiar": [
+  2560,
+  1440
+ ]
+}

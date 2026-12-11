@@ -1,0 +1,18 @@
+{
+ "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2.png",
+ "sha256_wejscia": "e949513fb664d2c414e44ea2e9ecd3854cae02cedf3b74049eafae6d1ff5df34",
+ "wynik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny.png",
+ "sha256_wyniku": "78d94bbe2384ba76e45b17b5f389830b49991cd03d059e76c5e2db77c1da32af",
+ "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_BV3_gabinet_Very_drzwi_r2_lokalny_maska.png",
+ "bbox_maski_xyxy": null,
+ "metoda": "lokalnie PIL/numpy, 0 USD, bez API",
+ "retusz": "brak retuszu geometrii",
+ "grading": "GLOBALNY: odsycenie ok. 28% (mocniej cieple/nasycone), bialy ku zimnemu (R x0.93, G x0.985, B x1.08), luminancja zachowana; zmienia praktycznie wszystkie piksele, w tym poza maska",
+ "piksele_zmienione_poza_maska_tylko_retusz": 0,
+ "piksele_zmienione_poza_maska_po_gradingu": 3686400,
+ "piksele_w_masce": 0,
+ "rozmiar": [
+  2560,
+  1440
+ ]
+}
