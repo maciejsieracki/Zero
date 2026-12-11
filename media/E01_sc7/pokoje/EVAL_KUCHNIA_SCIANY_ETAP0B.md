@@ -10,8 +10,8 @@
 - Macierz DIFF RAZEM = 0, skan zestawu: kod 0.
 
 ## Błędy
-1. **R1 a kuchenka.** Lewa krawędź R1 biegnie z (420, 655) do (190, 360): front kuchenki (palnik 243/405) jest w wachlarzu. Prompt W1 mówi „the stove is outside the frame”, lista W1 „bez kuchenki”. Dodatkowo klatki UJ8-24/28 z prawie tej samej pozycji (KA 420/650) mają kuchenkę na lewym brzegu: W1 przeczy klatkom startowym.
-2. **R4 a stół.** Stół (490, 410) i krzesła leżą w wachlarzu R4, a linia wzroku na lodówkę mija środek stołu o ok. 0,37 m (promień 0,55 m): stół zasłania dół lodówki. Prompt W4 zakazuje stołu i krzeseł, lista W4 ich nie ma w kadrze. To ten sam błąd „na ścianie / w kadrze”, który wywołał ECHO-380.
+1. **R1 a kuchenka.** Lewa krawędź R1 biegnie z (420, 655) do (190, 360): front kuchenki (palnik 243/405) jest w wachlarzu. Prompt W1 mówi „the stove is outside the frame”, lista W1 „bez kuchenki”. Klatki UJ8-24/28 (KA 420/650) mają kuchenkę na lewym brzegu: W1 przeczy klatkom startowym.
+2. **R4 a stół.** Stół (490, 410) i krzesła leżą w wachlarzu R4, a linia wzroku na lodówkę mija środek stołu o ok. 0,37 m (promień 0,55 m): stół zasłania dół lodówki. Prompt W4 zakazuje stołu i krzeseł, lista W4 ich nie ma w kadrze. Ten sam błąd co w ECHO-380.
 
 ## Do zrobienia
 Przestawić lub zawęzić R1 i R4 albo opisać kuchenkę i stół w listach i promptach; potem ponowny EVAL.
