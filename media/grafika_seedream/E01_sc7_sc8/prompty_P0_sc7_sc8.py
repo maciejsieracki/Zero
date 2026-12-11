@@ -424,7 +424,11 @@ f('UJ9-07_START', 'D', 'sala', None, ['MARTA', 'UJ915', 'UJ701_ST'], 'T',
   'SHOT: chest-up shot from the side, the camera lower and closer to the desk than in the last attached image. The black desk telephone (low slanted body, small grey display '
   'without readable characters, black spiral cord) stands at the lower LEFT edge of the frame with its hook EMPTY. Marta in the RIGHT half, three-quarter view turned '
   'frame-LEFT, holds the BLACK handset at her RIGHT ear with her RIGHT hand, the coiled cord running from the handset down to the base; her hand is joined to her wrist. '
-  'Behind her the room softly out of focus. Mouth visible and closed, calm professional face.', 'grey handset, hook at the top, cord from the lower left, floating hand',
+  'Behind her the room softly out of focus, with the same layout as in the last attached image: ONE wall screen with its green map is the only screen on the front wall, with a '
+  'loudspeaker on each side; the whole LEFT wall is full, solid, plain grey panelling with the tall grey cabinet and the plant standing against it, no glass, no window and no opening in it, '
+  'and nothing on it shows a map or a picture; the windows are only at the RIGHT. Behind her sit the seated operators at their desks, small and soft. '
+  'Mouth visible and closed, calm professional face.' + SC,
+  'grey handset, hook at the top, cord from the lower left, floating hand, glass partition, glass wall, second green map, second screen, second wall screen, reflection of a map',
   zal=['UJ9-04_START'])
 f('UJ9-10_START', 'D', 'sala', None, ['MARTA', 'UJ915'], 'T',
   'SHOT: close-up from the shoulders up of Marta alone, three-quarter view turned frame-LEFT toward Tomek, who stands outside the frame on the left; level camera from the '
