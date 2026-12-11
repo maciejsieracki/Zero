@@ -19,9 +19,13 @@ Operator, 2026-12-11. Wyniki nieocenione i nieprzyjęte.
 - Prompt: złożony z karty UJ13-07 (zbliżenie telefonu w prawej dłoni, ekran ok. 60% kadru, pusty pas na imię, przycisk bez ikony) i stylu bloku 6; brief nie ma gotowego promptu tego bloku, więc to moja kompozycja z karty. Nieoceniony.
 - UJ13-09 nie generowane (czeka na przyjętą UJ13-07).
 
+## UJ13-09 START: jedna próba Flash (po ECHO-310)
+- Plik: `E01_SC09_UJ13-09_start_flash_v1.png` + `.meta.json` (SHA-256 79722018…, prompt w meta). Runda 1, koszt 0,018 USD wg cennika; rejestr i log uzupełnione. Nic nie nadpisano.
+- Referencje: FA, UJ13-07 START `_lokalny` (telefon, dłoń, rękaw), B2 v3, UJ13-06 START v2. 2560x1440.
+- Prompt z karty UJ13-09 (telefon ok. 15 cm nad blatem, kciuk nad przyciskiem bez dotyku, blat w tym samym kadrze) i stylu oraz zakazów UJ13-07. Dopisany do briefu (bloki 7 i 9, wcześniej ON HOLD). Nieoceniony.
+
 ## Pytania otwarte
-1. UJ13-07: prompt klatki nie istniał w briefie; czy Evaluator ma go uznać za dopisany do briefu?
-2. UJ13-09: karta nie rozstrzyga, czy ekran w klatce START ma być widoczny z boku; do ustalenia po przyjęciu UJ13-07.
+1. UJ13-09: karta nie rozstrzyga, czy ekran w klatce START jest widoczny z boku; przyjąłem „lekko ku kamerze” z briefu.
 
 ## Kontrole przed commitem
 `macierz_zaleznosci.py check`: DIFF RAZEM = 0. `skan_zestawu.py`: kod 0.

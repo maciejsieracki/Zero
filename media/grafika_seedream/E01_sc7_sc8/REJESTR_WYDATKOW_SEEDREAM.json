@@ -3244,6 +3244,20 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-07_start_flash_v1.png",
    "wejscia": 3,
    "uwaga": "proba Flash = runda 1 nowego pliku (ECHO-300); kwota wg cennika"
+  },
+  {
+   "id": "UJ13-09_START_flash_v1",
+   "model": "dola-seedream-5-0-flash-260915",
+   "temat": "SEEDREAM-sc9-UJ13-09",
+   "runda": 1,
+   "tryb": "nowa_klatka_flash_z_referencjami",
+   "status": "ok",
+   "sha256": "7972201836d5ec12035148a5140e1947f9eaa337006bddaaa365171163b0e905",
+   "czas": "2026-12-11 15:13:50",
+   "usd": 0.018,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-09_start_flash_v1.png",
+   "wejscia": 4,
+   "uwaga": "proba Flash = runda 1 nowego pliku (ECHO-300); kwota wg cennika"
   }
  ]
 }
