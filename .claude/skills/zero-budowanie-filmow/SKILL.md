@@ -53,7 +53,7 @@ Dublowanie osoby lub rekwizytu, zamiana stron, ruch ust dłuższy lub krótszy n
 - **Poziomy (ECHO-199):** mowa ok. −20,5 LUFS (±1) na odcinkach mowy, szczyt ≤ −1 dBTP po każdym kodowaniu, bez limitera na mowie. Muzyka ok. −18,8 dB poza dialogiem i −23,2 dB pod dialogiem, rampy 0,5 s. Wyjątki i pomiary: `docs/produkcja/audio/OCENA_pomiaru_poziomow_E01.md`.
 - Głosu nigdy nie przyspieszasz (ECHO-099, 100). Tempo 1,0–1,05 to tolerancja POMIARU okna ust, nie zgoda na przyspieszenie; większy rozjazd to decyzja z właścicielem. W razie potrzeby zwalniasz obraz (≤ ok. 30 %).
 - Po KAŻDYM miksie: `ffprobe` pokazuje strumień audio, `volumedetect` powyżej −60 dB, brak buczenia i szumu tła.
-- Dźwięk natywny generatora (`generate_audio=true`) tylko jako test lub dla efektów i za zgodą właściciela; domyślnie fałsz.
+- Dźwięk natywny generatora (`generate_audio=true`) tylko jako test lub efekty, za zgodą właściciela; domyślnie prawda (`narzedzia/zero_gen/spec_schema.md`), więc ustaw `false`.
 - Audio składasz do długości OBRAZU (skrypty `narzedzia/zloz_audio_scen.py`, `zloz_audio_scena1_pod_wideo*.py`).
 
 ## 6. Montaż: przejścia i rytm
