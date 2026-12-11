@@ -1,0 +1,35 @@
+[
+ {
+  "proba": 1,
+  "plik": "E01-P4-001_v2_proba1.mp3",
+  "tekst": "[whispering, very quiet, barely voiced] To było moje.",
+  "znaki": 53,
+  "voice_id": "C8ZVSJxcymeT86xT429O",
+  "licznik_przed": 53597,
+  "licznik_po": 53597,
+  "koszt_naglowek": "23",
+  "request_id": "VabZzawR84ogY4AujIcO"
+ },
+ {
+  "proba": 2,
+  "plik": "E01-P4-001_v2_proba2.mp3",
+  "tekst": "[whispering, very quiet, barely voiced, slow, unhurried, long pause after each word] To było moje.",
+  "znaki": 98,
+  "voice_id": "C8ZVSJxcymeT86xT429O",
+  "licznik_przed": 53597,
+  "licznik_po": 53597,
+  "koszt_naglowek": "43",
+  "request_id": "yzJtgAS1rwI6nCNyPx75"
+ },
+ {
+  "proba": 3,
+  "plik": "E01-P4-001_v2_proba3.mp3",
+  "tekst": "[whispering, very quiet, barely voiced, slow, heavy, drawn out, grieving] To było moje.",
+  "znaki": 87,
+  "voice_id": "C8ZVSJxcymeT86xT429O",
+  "licznik_przed": 53597,
+  "licznik_po": 53597,
+  "koszt_naglowek": "38",
+  "request_id": "5WGBAojduOxBOczoICRN"
+ }
+]

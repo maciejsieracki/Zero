@@ -1649,8 +1649,8 @@
   "id": "E01-P4-001",
   "scena": "SCENA P4",
   "postac": "VERA",
-  "tekst": "Moje.",
-  "cel_ms": 1000,
+  "tekst": "To było moje.",
+  "cel_ms": 1200,
   "okno_ms": [
    49500,
    50500

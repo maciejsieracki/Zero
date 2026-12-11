@@ -145,7 +145,7 @@
 | E01-S07-004 | AGA | Ktoś to zaprojektował. | 1900 | **BRAK** |  |  |
 | E01-S07-005 | LEKARZ Z BERLINA | Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztw | 4000 | **BRAK** |  |  |
 | E01-W05-001 | EPIDEMIOLOG | Śmiertelność u mężczyzn -- we wszystkich udokumentowanych przypadkach  | 8000 | **BRAK** |  |  |
-| E01-P4-001 | VERA | Moje. | 1000 | **BRAK** |  |  |
+| E01-P4-001 | VERA | To było moje. | 1200 | **BRAK** (nowe nagranie: media/elevenlabs_nowe/E01/E01-P4-001_v2.mp3, ECHO-359) |  |  |
 | E01-S09-001 | KAROLINA | Michał mówi, że jego tata jest w szpitalu od wczoraj. | 5400 | **BRAK** |  |  |
 | E01-S09-002 | KAROLINA | Mamo. | 500 | **BRAK** |  |  |
 | E01-S09-003 | MARTA | Słyszę. | 500 | **BRAK** |  |  |

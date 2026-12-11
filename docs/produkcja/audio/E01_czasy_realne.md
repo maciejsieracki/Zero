@@ -205,7 +205,7 @@ Pomiar: `python3 narzedzia/czasy_realne_E01.py` (ffmpeg silencedetect -40 dB / 0
 
 | ID | Postać | Tekst | Cel (s) | Plik (s) | Okno ust w pliku (s) | Mowa netto (s) | Różnica | Źródło |
 |---|---|---|---|---|---|---|---|---|
-| E01-P4-001 | VERA | Moje. | 1.0 | 0.68 | 0.00–0.68 | 0.68 | -0.32 | nowe (ECHO-104) |
+| E01-P4-001 | VERA | To było moje. | 1.2 | 1.2 | 0.19–1.18 | 0.99 | -0.21 | nowe v2 (ECHO-359), plik E01-P4-001_v2.mp3; stary „Moje.” (E01-P4-001.mp3, 0,68 s) nieaktualny |
 
 ## SCENA 9
 
