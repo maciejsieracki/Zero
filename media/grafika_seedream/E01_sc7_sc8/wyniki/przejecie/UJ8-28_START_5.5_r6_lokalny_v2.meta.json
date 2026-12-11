@@ -1,0 +1,33 @@
+{
+ "zrodlo": "wyniki/przejecie/UJ8-28_START_5.5_r6.png",
+ "sha256_wejscia": "d7a88539532733a4cdfc14650a7b23935cc3ae46e29b5837991efba4fd9e9d3c",
+ "dawca_obiektow": "ref_pochodne/M10_mirrored.png",
+ "sha256_dawca": "dbab62bbb1a74b4ea44c40e3c1ae9a5dd1f17f019e59138e20dfa382800e0387",
+ "wynik": "wyniki/przejecie/UJ8-28_START_5.5_r6_lokalny_v2.png",
+ "sha256_wyniku": "27fae7cfb77281a6d1808093ef42ab983444470d48f2d743dd20e1e6c1367516",
+ "metoda": "lustro pionowe prawdziwego tynku (narozniki), obiekty z czystej bazy M10 (grabcut, przyciete krawedzia mebla), stol: usuniecie jednej kartki",
+ "pikseli_zmienionych": 97444,
+ "bbox_zmian": [
+  27,
+  267,
+  2158,
+  1168
+ ],
+ "obwiednia_postaci_Marek_Aga": [
+  1255,
+  480,
+  1700,
+  1375
+ ],
+ "pikseli_zmienionych_w_obwiedni_postaci": 1418,
+ "pikseli_zmienionych_w_sylwetce_postaci_Marek_Aga": 0,
+ "pikseli_zmienionych_w_obwiedni_poza_sylwetka": 1418,
+ "uwaga_obwiednia": "zmienione piksele obwiedni to wylacznie tlo: platki/fuga tuz przy brzegu Marka, x 1673-1699, y 748-881; sylwetka 0",
+ "bbox_zmian_w_obwiedni": [
+  1673,
+  748,
+  1699,
+  881
+ ],
+ "koszt_usd": 0
+}
