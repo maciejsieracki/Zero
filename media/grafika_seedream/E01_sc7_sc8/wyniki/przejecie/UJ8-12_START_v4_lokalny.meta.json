@@ -1,0 +1,76 @@
+{
+ "zrodlo": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_01/uj8_12_v3/E01_SC07_UJ8-12_start_v3_native.png",
+ "sha256_zrodlo": "0b220c11e925d4ec4b827d58d67d97b7e0b2b7f67dc6c14c1bf9db1dee0faef9",
+ "skrypt": "media/grafika_seedream/E01_sc7_sc8/retusz_UJ8-12.py",
+ "sha256_skryptu": "27047e4f5f759fa3a533497277905b1c39210e5c4754e781b8687fe6953602f3",
+ "wynik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v4_lokalny.png",
+ "sha256_wynik": "7d4afd40ae675151fb78f3a956588e29ad9daf6adafb0eb78af2f39176e03f1d",
+ "wynik_HD": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v4_lokalny_HD.png",
+ "sha256_wynik_HD": "6c0082b6220946b9390c480165e283c17d5095da4cad670f66952fdd5662d722",
+ "maska_zmian": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ8-12_START_v4_lokalny_maska.png",
+ "sha256_maski": "8d12abcc19acf592ba182545b2b75f330887c9f774bac43f34b6904fff2e940d",
+ "droga": "edycja lokalna 0 USD (PIL/numpy/cv2), bez sieci, bez generatora",
+ "podstawa_zakresu": "media/grafika_api/2026-12-10_weryfikacja_UJ8-12v3_UJ8-02v2/FC_FIX_UJ8-12_korekta.md (664c160)",
+ "wielokat_blatu_nat": [
+  [
+   762,
+   531
+  ],
+  [
+   1465,
+   531
+  ],
+  [
+   1465,
+   566
+  ],
+  [
+   1487,
+   566
+  ],
+  [
+   1487,
+   678
+  ],
+  [
+   762,
+   614
+  ]
+ ],
+ "chronione_prostokaty_nat": [
+  [
+   1080,
+   300,
+   1255,
+   530
+  ],
+  [
+   1075,
+   530,
+   1170,
+   557
+  ]
+ ],
+ "styk_nat": [
+  1310,
+  580,
+  1487,
+  610
+ ],
+ "szew_nat": [
+  1248,
+  390,
+  1360,
+  452
+ ],
+ "pikseli_zmienionych": 50438,
+ "bbox_zmian": [
+  763,
+  390,
+  1487,
+  671
+ ],
+ "zmian_w_chronionych": 0,
+ "zmian_poza_dozwolonymi": 0,
+ "koszt_usd": 0
+}
