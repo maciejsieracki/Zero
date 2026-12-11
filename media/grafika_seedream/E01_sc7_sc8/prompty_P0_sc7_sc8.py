@@ -500,9 +500,15 @@ f('UJ9-08_START', 'E', 'sala', None, ['TOMEK', 'UJ915'], 'TO',
   'Tomek next to Marta, Tomek in front of the screen, Tomek under the screen, Tomek by the cabinet, glass door, door leaf, door frame, door handle, card reader, glass wall on the right, side view of Marta, Marta at another desk, wide shot from the door',
   zal=['UJ9-03_KONIEC'], sama=True, roomk='sala_bd')
 f('UJ9-08_KONIEC', 'E', 'sala', None, ['TOMEK', 'UJ915'], 'TO',
-  'SHOT (END FRAME, same camera, framing and light as the attached start frame): Tomek now stands in the central aisle about one metre frame-LEFT of Marta, next to the left end of '
-  'her console; they face each other (Tomek facing frame-RIGHT, Marta turned frame-LEFT toward him). The handset lies on the hook of the desk telephone. Mouths closed.'
-  ' Marta and Tomek are the only two named people.', 'handset lifted, hands touching', zal=['UJ9-08_START'], sama=True)
+  'CAMERA: exactly the camera of image 3: static, standing eye height behind Marta\'s console, looking diagonally toward the wall screen in the upper left; the same framing and room. '
+  'Image 3 is the start frame and serves ONLY as the camera and the room: in it Tomek is still far away by the cabinet; in this frame he has now walked up and stands right at the left edge of Marta\'s desk, about one metre from her, large in the frame. '
+  'SHOT (END FRAME): medium-wide two-shot. Marta stays exactly where she stood in image 3, at the black desk telephone, handset on the hook, feet in the same place; only her head and upper body have turned frame-LEFT toward Tomek, '
+  'her face in three-quarter view looking at him, hands at her sides, mouth closed.'
+  'In the central aisle, directly beside the left edge of her desk, at the height of her shoulder, stands Tomek, full figure, larger than in image 3, much closer to the camera; '
+  'he faces frame-RIGHT, looking at her, eyebrows slightly drawn, arms at his sides, mouth closed. Behind him the seated operator at the left desk, as in image 3. '
+  'Marta and Tomek are the only two named people.',
+  'Tomek by the cabinet, Tomek far from Marta, Tomek at the left edge of the frame, Marta moved to the right, glass door, door frame, handset lifted, hands touching, third named person, missing operator, changed monitors',
+  zal=['UJ9-08_START'], sama=True)
 f('UJ9-09_START', 'E', 'sala', None, ['TOMEK', 'UJ915'], 'TO',
   'SHOT: tight chest-up two-shot from the side: Tomek in the LEFT half of the frame facing frame-RIGHT, leaning slightly toward Marta, eyebrows slightly raised; Marta in the RIGHT '
   'half facing frame-LEFT, looking at him with a neutral face; behind Marta the edge of the empty desk with the black desk telephone, handset on the hook; further back the '
