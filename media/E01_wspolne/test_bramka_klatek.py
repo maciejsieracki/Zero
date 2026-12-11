@@ -201,6 +201,47 @@ class GenerujZabezpieczenia(unittest.TestCase):
         u.assert_not_called()
 
 
+class GenerujSufiksR(unittest.TestCase):
+    """--sufiks _rN (regeneracja bez nadpisania oryginalu): wszystko bez sieci."""
+    @classmethod
+    def setUpClass(cls):
+        cls.m = zaladuj_spec_py()
+
+    def spec(self):
+        return json.load(open(SPEC, encoding='utf-8'))
+
+    def test_zly_sufiks_odmowa_przed_siecia(self):
+        with mock.patch('urllib.request.urlopen', side_effect=AssertionError('siec!')) as u, self.assertRaises(SystemExit):
+            self.m.generuj(self.spec(), ['UJ8-04'], 99.0, False, '../x')
+        u.assert_not_called()
+
+    def test_istniejacy_wynik_r_odmowa_bez_nadpisania(self):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, 'wideo'))
+            open(os.path.join(d, 'wideo', 'UJ8-04_r2.mp4'), 'w').close()
+            with mock.patch.object(self.m, 'H', d), \
+                 mock.patch('urllib.request.urlopen', side_effect=AssertionError('siec!')) as u, \
+                 self.assertRaises(SystemExit) as e:
+                self.m.generuj(self.spec(), ['UJ8-04'], 99.0, False, '_r2')
+        self.assertIn('juz istnieje', str(e.exception.code))
+        u.assert_not_called()
+
+    def test_dopisek_tylko_z_sufiksem_i_tylko_dla_dwoch_klipow(self):
+        k = {k['id']: k for k in self.spec()['clips']}
+        bazowy = k['UJ8-04']['prompt_en']['ANIME']
+        self.assertEqual(self.m.tekst_klipu(k['UJ8-04']), bazowy)
+        r2 = self.m.tekst_klipu(k['UJ8-04'], '_r2')
+        self.assertTrue(r2.startswith(bazowy) and 'NO CUT' in r2 and len(r2) > len(bazowy))
+        self.assertIn('NO CUT', self.m.tekst_klipu(k['UJ8-25'], '_r2'))
+        self.assertEqual(self.m.tekst_klipu(k['UJ8-02'], '_r2'), k['UJ8-02']['prompt_en']['ANIME'])
+
+    def test_bramka_nadal_dziala_z_sufiksem(self):
+        with mock.patch('urllib.request.urlopen', side_effect=AssertionError('siec!')) as u, self.assertRaises(SystemExit) as e:
+            self.m.generuj(self.spec(), ['UJ8-09'], 99.0, False, '_r2')
+        self.assertEqual(e.exception.code, 2)
+        u.assert_not_called()
+
+
 class KontrolaCLI(unittest.TestCase):
     """Sciezka kontroli zbuduj_spec_sc7.py end-to-end (main), bez sieci; spec pisany do katalogu tymczasowego."""
     @classmethod

@@ -445,8 +445,35 @@ def buduj(os_):
     return klipy
 
 
-def generuj(spec, ids, limit, audio218):
+# Regeneracja _rN (zlecenie regen UJ8-04/UJ8-25): wynik do wideo/<ID>_rN.*, oryginalu NIE ruszamy; dopisek do promptu
+# tylko przy --sufiks (reszta karty bez zmian). Bramka klatek/SHA/blokady karty dziala jak zawsze.
+DOPISEK_R = {
+    'UJ8-04': ('SINGLE CONTINUOUS SHOT from the first to the last frame, NO CUT, never another room: the camera stays in the '
+               'same bench corner and the same laboratory (night windows behind him, the same board) for all 10 seconds. '
+               'Marek keeps speaking the WHOLE speaking window 2.00-8.43 s: his lips move continuously through the whole '
+               'window (pausing only 2.90-3.35 s), with mouth shapes of fluent speech until 8.43 s.'),
+    'UJ8-25': ('SINGLE CONTINUOUS SHOT from the first to the last frame, NO CUT, never another kitchen: the camera stays at '
+               'the same table side and the same kitchen (same rug, same chairs, Vera in the same dark graphite trousers) '
+               'for all 7 seconds. Aga keeps speaking the WHOLE speaking window 1.51-5.15 s: her lips move continuously '
+               'from 1.51 s to 5.15 s, with mouth shapes of fluent speech.'),
+}
+
+
+def sufiks_ok(sufiks):
+    return sufiks is None or re.fullmatch(r'_r[1-9]', sufiks) is not None
+
+
+def tekst_klipu(k, sufiks=None):
+    t = k['prompt_en']['ANIME']
+    if sufiks and k['id'] in DOPISEK_R:
+        t += ' ' + DOPISEK_R[k['id']]
+    return t
+
+
+def generuj(spec, ids, limit, audio218, sufiks=None):
     """PLATNE. Wywolywane wylacznie z flaga --generuj. Klucz: proxy (Bearer proxy-injected)."""
+    if not sufiks_ok(sufiks):
+        sys.exit(f'--sufiks musi miec postac _r1.._r9, jest {sufiks!r} - odmowa')
     wyb = [k for k in spec['clips'] if k['id'] in ids]
     if len(wyb) != len(ids):
         sys.exit(f'nieznane ID: {sorted(set(ids) - {k["id"] for k in wyb})}')
@@ -456,6 +483,12 @@ def generuj(spec, ids, limit, audio218):
         for p in odm:
             print(' -', p)
         sys.exit(2)
+    if sufiks:   # nigdy nie nadpisujemy: istniejacy wynik _rN = odmowa przed siecia
+        for k in wyb:
+            for rozsz in ('.mp4', '.task.json'):
+                f = os.path.join(H, 'wideo', k['id'].replace('/', '-') + sufiks + rozsz)
+                if os.path.exists(f):
+                    sys.exit(f'{os.path.basename(f)} juz istnieje - odmowa (bez nadpisywania)')
     import base64, time, urllib.request   # moduly sieciowe dopiero po bramce
     koszt = sum(k['duration_s'] for k in wyb) * USD_S
     if koszt > limit + 1e-9:
@@ -468,7 +501,7 @@ def generuj(spec, ids, limit, audio218):
         return {'type': 'image_url', 'image_url': {'url': 'data:image/png;base64,' + b}, 'role': role}
 
     for k in wyb:
-        tekst = k['prompt_en']['ANIME']
+        tekst = tekst_klipu(k, sufiks)
         if audio218 and k['tekst_kwestii_ECHO218']:
             tekst = tekst.replace(' ' + END, ' Spoken lines in the speaking windows, in Polish: ' +
                                   ' '.join('{%s}' % t for t in k['tekst_kwestii_ECHO218']) + ' ' + END)
@@ -487,7 +520,7 @@ def generuj(spec, ids, limit, audio218):
             r = json.load(urllib.request.urlopen(urllib.request.Request(BASE + '/' + tid, headers=hdr), timeout=60))
             if r.get('status') in ('succeeded', 'failed', 'cancelled', 'expired'):
                 break
-        nazwa = k['id'].replace('/', '-')
+        nazwa = k['id'].replace('/', '-') + (sufiks or '')
         json.dump(r, open(os.path.join(H, 'wideo', nazwa + '.task.json'), 'w'), ensure_ascii=False, indent=1)
         if r.get('status') != 'succeeded':
             sys.exit(f'{k["id"]}: {r.get("status")}')
@@ -525,7 +558,8 @@ def main():
             ids.append(x)
         if '--limit-usd' not in a:
             sys.exit('--generuj wymaga --limit-usd KWOTA (zgoda wlasciciela)')
-        generuj(spec, ids, float(a[a.index('--limit-usd') + 1]), '--audio-echo218' in a)
+        suf = a[a.index('--sufiks') + 1] if '--sufiks' in a else None
+        generuj(spec, ids, float(a[a.index('--limit-usd') + 1]), '--audio-echo218' in a, suf)
     else:
         print('bez flagi --generuj: zadnych zadan sieciowych')
 
