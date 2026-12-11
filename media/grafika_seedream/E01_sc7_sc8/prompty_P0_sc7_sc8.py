@@ -24,6 +24,7 @@ REF = {   # id -> (plik, rola EN)
     'K1_BLAT': (RP + 'WYC_K1_blat.png', 'laboratory bench crop: brown drawer cabinets under a light-grey worktop, one lamp; look of the bench only'),
     'K1_DRZWI': (RP + 'WYC_K1_drzwi_blat.png', 'laboratory crop of the door wall and the bench: ' + LAYOUT),
     'K2_SZ': (RP + 'WYC_K2_szeroki.png', 'laboratory crop from the corner by the bench (blackboard at the left, windows, lamp table, door): ' + LAYOUT),
+    'K2_BK': (RP + 'WYC_K2_bez_krzesel_bez_kredy.png', 'laboratory crop of the window wall, lamp table and ONE brown door, the layout authority for the back wall; it holds no chairs, no ledge, no chalk: draw those from the words'),
     'K2_OKNA': (RP + 'WYC_K2_okna.png', 'laboratory window wall crop: two windows with ONE narrow pillar, lamp table; background look only'),
     'K2_OKNO_FILAR': (RP + 'WYC_K2_okno_filar.png', 'laboratory window wall, upper part only: two night windows, ONE narrow pillar, plain wall; no furniture, no lamp, no door, no city silhouettes; background look only'),
     'UJ810_OKNA': (RP + 'WYC_UJ8-10_okna.png', 'accepted frame, window part only: take ONLY the proportion of the narrow pillar to the windows'),
@@ -93,18 +94,17 @@ ROOM = {
                'metres in front of the board, seats facing it; the laboratory bench with drawers and ONE lamp stands ONLY along the west wall, the right-hand wall in this view, '
                'about one and a half metres from the chairs to the bench, ONE loose pile of paper on it; two tall windows with ONE narrow pillar in the back wall, a small lamp table under them; '
                'ONE closed brown door in the right-hand wall beyond the bench, lever handle on the right of the leaf, hinges on the left.'),
-    'lab_K2_04': ('ROOM (the room crop wins): ONE green blackboard at the LEFT edge, outside this frame; '
-                  'exactly ONE white and ONE yellow chalk stick in the whole room: the white one only in Marek\'s hand below the lower frame edge, the yellow one on the ledge beside ONE sponge; '
-                  'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it, outside this frame; '
-                  'the bench stands ONLY along the west wall, about one and a half metres from the chairs to the bench, outside this frame; '
-                  'two tall windows with ONE narrow pillar in the back wall.'),
+    'lab_K2_04': ('ROOM (the window crop wins): only the two night windows with ONE narrow pillar are visible behind Marek; everything else is outside this frame: ONE green blackboard at the LEFT edge; '
+                  'exactly ONE white and ONE yellow chalk stick in the whole room: the white one only in Marek\'s hand far below the lower frame edge, the yellow one on the ledge beside ONE sponge, both outside the frame; '
+                  'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it, outside the frame; '
+                  'the bench stands ONLY along the west wall, about one and a half metres from the chairs to the bench, outside the frame.'),
     'lab_K2_ruce': ('ROOM (the room crop wins): ONE green blackboard at the LEFT edge, schematic in white and yellow chalk, no letters; '
                     'exactly ONE white and ONE yellow chalk stick in the whole room, both only in the two people\'s hands, none on the ledge, which holds only ONE sponge; '
                     'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the bench with ONE lamp stands ONLY along the west wall, '
                     'the right-hand wall, about one and a half metres from the chairs to the bench; two tall windows with ONE narrow pillar in the back wall; ONE closed brown door in the right-hand wall.'),
     'lab_K2_08': ('ROOM (the room crop wins): ONE green blackboard at the LEFT edge, schematic in white and yellow chalk, no letters; '
                   'exactly ONE white and ONE yellow chalk stick in the whole room, lying on the ledge beside ONE sponge, nothing else on the ledge; '
-                  'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it; the bench with ONE lamp stands ONLY along the west wall, '
+                  'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it, side by side, both occupied; the bench with ONE lamp stands ONLY along the west wall, '
                   'the right-hand wall, about one and a half metres from the chairs to the bench; two tall windows with ONE narrow pillar in the back wall, a small lamp table under them; ONE closed brown door.'),
     'lab_K2_13': ('ROOM (the window crop wins over words about the layout): the frame shows only the window wall: two tall night windows with ONE narrow pillar and plain wall; '
                   'elsewhere in the room, outside this frame: ONE green blackboard with a schematic in white and yellow chalk, exactly ONE white and ONE yellow chalk stick in the whole room, on its ledge, plus ONE sponge; '
@@ -115,6 +115,11 @@ ROOM = {
                'the laboratory bench with drawers and ONE lamp stands ONLY along the west wall, the right-hand wall in this view, about one and a half metres from the chairs to the bench, '
                'ONE loose pile of paper on it; two tall windows with ONE narrow pillar in the left-hand wall, a small lamp table under them; '
                'the plain back wall has ONE closed brown door, lever handle on the right of the leaf, hinges on the left, and no window.'),
+    'lab_K4_15k': ('ROOM (the room crop wins over words about the layout): the blackboard stands just outside the frame, only its near edge with the wooden frame and ledge cuts into the LOWER-LEFT corner of the frame, as in the accepted start frame, and holds exactly ONE white and ONE yellow chalk stick, the only chalk in the room; '
+                   'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it, side by side at the plain back wall right of the door, as the crop shows; '
+                   'the laboratory bench with drawers and ONE lamp stands ONLY along the west wall, the right-hand wall in this view, about one and a half metres from the chairs to the bench, '
+                   'ONE loose pile of paper on it; two tall windows with ONE narrow pillar in the left-hand wall, a small lamp table under them; '
+                   'the plain back wall has ONE closed brown door, lever handle on the right of the leaf, hinges on the left, and no window.'),
     'lab_K4_11': ('ROOM (the room crop wins): blackboard behind the camera; ONE white and ONE yellow chalk stick in the whole room, none in view; '
                   'exactly TWO plain wooden chairs about one and a half metres in front of the board, seats facing it: the only chairs in the room are the two the characters sit on; '
                   'the wall and floor right of Marek are empty up to the bench end; '
@@ -244,15 +249,15 @@ f('UJ8-19_START', 'A', 'lab', 'K3', ['TABLICA_B'], '',
   'people, hands, second chalk stick', zal=['UJ8-01_START'], sama=True)
 # ---------------- B: laboratorium K2/K4 ----------------
 f('UJ8-04_START', 'B', 'lab', 'K2', ['UJ810_OKNA', 'K2_OKNA', 'MAREK'], 'M',
-  'SHOT: close-up of Marek alone from the chest up, three-quarter view, looking frame-LEFT and slightly up at the blackboard; eyebrows slightly drawn '
-  'together; mouth closed, lips together, the whole mouth clearly visible; his RIGHT hand with the white chalk is lowered entirely below the lower frame edge, so neither the hand nor the chalk is visible. CHALK: the only chalk that can show is the YELLOW stick on the ledge '
-  'next to ONE sponge; the ledge holds no white chalk. BACKGROUND: '
-  'two tall night windows stand close together, both equally wide; the wall pillar between them is narrow, each window about three times as wide as the '
+  'SHOT: very tight close-up of Marek alone, only his head and the top of his shoulders; the lower frame edge cuts across the upper chest, just below the collar, so no arm, no hand and no chalk can be in the frame. '
+  'Three-quarter view, looking frame-LEFT and slightly up; eyebrows slightly drawn together; mouth closed, the whole mouth clearly visible. '
+  'BACKGROUND: of image 2 use ONLY the two night windows and the narrow pillar; ignore its lamp table, lamp, door and floor. '
+  'The two tall night windows are close together, both equally wide; the wall pillar between them is narrow, each window about three times as wide as the '
   'pillar, as in the attached accepted frame crop; each window has exactly ONE vertical centre bar and horizontal bars continuous across it; behind both '
   'shoulders and in the gaps of his hair only dark night glass or the narrow pillar; windows, pillar and sill are softly and evenly out of focus. '
-  'No furniture in the frame: no chair, no grey chair back at the right edge, no bench, no third chair.',
-  'second vertical bar, beige outline around the head, door, chair, grey chair back, blackboard, second white chalk, hand with chalk in view',
-  roomk='lab_K2_04')
+  'Nothing else is in the frame.',
+  'second vertical bar, beige outline around the head, door, chair, grey chair back, bench, shoes, floor, lamp table, blackboard, blackboard ledge, any chalk, hand, arm, wide shot',
+  roomk='lab_K2_04', uwaga='r3 wg EVAL_UJ8-04_START_r2: ciasniejszy kadr (glowa i bark, kadr konczy sie nad piersia), dlon z krega i listwa poza kadrem, w tle tylko okna; cztery frazy ECHO-263 zachowane (opis poza kadrem), bramka nietknieta')
 f('UJ8-07_START', 'B', 'lab', 'K2', ['K2_SZ', 'TABLICA_B', 'VERA', 'MAREK'], 'VM',
   'SHOT (START FRAME): wide shot. Marek stands right at the blackboard, which runs along the LEFT edge of the frame, beside Vera, shoulders almost touching: '
   'Marek frame-RIGHT, nearer the camera; Vera frame-LEFT, a little farther. Both face the BOARD, three-quarter view from behind, '
@@ -265,13 +270,13 @@ f('UJ8-07_KONIEC', 'B', 'lab', 'K2', ['VERA', 'MAREK'], 'VM',
   'SHOT (END FRAME): both now sit side by side on the two wooden chairs facing the blackboard, shoulders almost touching: Vera on the chair farther from the '
   'camera (frame-LEFT), Marek on the chair nearer the camera (frame-RIGHT). The chairs have NOT moved. Both chalk sticks (one white, one yellow) lie on the '
   'chalk ledge with one sponge and no other chalk. Neutral, relaxed faces, mouths closed, looking at the board.', 'chairs moved, person beside a chair, third chair, extra chalk', zal=['UJ8-07_START'], sama=True)
-f('UJ8-08_START', 'B', 'lab', 'K2', ['K2_SZ', 'UJ810_OKNA', 'VERA', 'MAREK'], 'VM',
+f('UJ8-08_START', 'B', 'lab', 'K2', ['K2_BK', 'UJ810_OKNA', 'VERA', 'MAREK'], 'VM',
   'SHOT: medium shot of Marek seated on his wooden chair in the foreground, three-quarter view, looking frame-LEFT and up at the schematic (NOT at Vera), '
-  'both hands on his knees, mouth closed. Vera sits on the chair immediately frame-LEFT of his, farther from the camera, softly out of focus, looking '
-  'at him; the two seats are about half a metre apart, a narrow gap. Board state B: short '
-  'white arrow and yellow check between the two central rectangles. The chalk ledge holds ONLY one large white chalk stick, one yellow chalk stick and ONE sponge, whatever image 1 shows: no small white chalk pieces, no second sponge, the rest of the ledge is bare and empty.',
-  'high heels, board in state A, chairs against the window wall, third chair, extra chalk, second sponge',
-  roomk='lab_K2_08')
+  'both hands on his knees, mouth closed. Vera sits on the chair immediately frame-LEFT of his, farther from the camera, softly out of focus, her face turned toward Marek, her eyes on his face, '
+  'NOT at the camera; seats about half a metre apart. Exactly TWO chairs, side by side, both occupied. Board state B: short '
+  'white arrow and yellow check between the two central rectangles. The ledge holds only ONE white chalk, ONE yellow chalk and ONE sponge.',
+  'high heels, board in state A, chairs against the window wall, third chair, empty chair, chair in the foreground, Vera looking at the camera, extra chalk, white chalk pieces, second sponge',
+  roomk='lab_K2_08', uwaga='r3 wg EVAL_UJ8-08_START_r2: nowy wycinek K2_BK (WYC_K2_bez_krzesel_bez_kredy: bez krzesel i bez kredy na polce), dwa krzesla obok siebie oba zajete, polka 1 biala + 1 zolta + 1 gabka, Vera patrzy na Marka')
 f('UJ8-11_START', 'B', 'lab', 'K4', ['K4_DRZWI_BK', 'VERA', 'MAREK'], 'VM',
   'SHOT: close two-shot, straight on, of the two seated on plain wooden chairs facing the camera. Vera frame-LEFT looks frame-RIGHT at Marek with soft eyes, '
   'lips together in a calm straight line. Marek frame-RIGHT looks at the blackboard just above the lens, '
@@ -297,7 +302,10 @@ f('UJ8-15_START', 'B', 'lab', 'K4', ['K4_POKOJ', 'VERA', 'MAREK'], 'VM',
   uwaga='G: drobna (stolik); plan: od nowa')
 f('UJ8-15_KONIEC', 'B', 'lab', 'K4', ['VERA', 'MAREK'], 'VM',
   'SHOT (END FRAME): Marek now stands at the laboratory bench at the RIGHT edge of the frame, side-on to the camera, both hands on the pile of papers; Vera '
-  'still sits on her chair frame-LEFT, looking down; Marek\'s chair stands EMPTY in the same place. The door is closed.', 'Marek sitting', zal=['UJ8-15_START'], sama=True)
+  'still sits on her chair frame-LEFT, looking down; Marek\'s chair stands EMPTY in the same place. The door is closed. '
+  'FOREGROUND, kept on purpose exactly as in the accepted start frame (image 3): in the LOWER-LEFT corner of the frame the near edge of the green blackboard with its wooden frame and ledge cuts into the picture, with ONE white and ONE yellow chalk stick on the ledge; nothing else of the board is visible.',
+  'Marek sitting, board edge removed, extra chalk, second white chalk', zal=['UJ8-15_START'], sama=True, roomk='lab_K4_15k',
+  uwaga='r2 wg EVAL_UJ8-15_START_r1 uwaga 1: swiadome utrzymanie krawedzi tablicy z kreda w lewym dolnym rogu; poprawiony sprzeczny zapis tablica za kamera tylko w KONIEC')
 f('UJ8-16_START', 'B', 'lab', 'K2', ['K2_DB', 'VERA', 'MAREK'], 'VM',
   'SHOT: medium shot of Marek standing at the laboratory bench along the west wall, turned toward it, his face in three-quarter view from the front-right, '
   'eyes down at the papers, squaring exactly ONE pile of paper sheets with both hands; his mouth is closed and clearly visible. Vera sits on her chair '

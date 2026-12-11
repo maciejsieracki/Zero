@@ -24,6 +24,7 @@ CROPS = {
     'WYC_K2_okno_filar': (M09 + 'K2_v2.jpg', (860, 115, 1340, 385), 'lab K2: tylko wyzsza czesc dwoch okien i filar, bez mebli, drzwi i prawie bez sylwet miasta (UJ8-13 r2)'),
     'WYC_UJ8-10_okna': (W + 'eksporty_hd_paczka_01/UJ8-10_START_v2/E01_SC07_UJ8-10_start_1920x1080.png', (0, 0, 960, 540),
                         'przyjety UJ8-10: tylko proporcja filara do okien (UJ8-04), bez twarzy'),
+    'WYC_K2_bez_krzesel_bez_kredy': (M09 + 'K2_v2.jpg', (570, 0, 1886, 740), 'lab K2: okna, stolik z lampa i drzwi; przyciete nad oparciami krzesel i bez tablicy z polka, wiec bez krzesel i bez kredy (UJ8-08 r3)'),
     'WYC_K4_pokoj': (M09 + 'K4_v3.jpg', (200, 120, 2440, 1380), 'lab K4: okna z lewej, stolik, krzesla, drzwi, blat z prawej (UJ8-08, -15 S, -16, -18)'),
     'WYC_K4_okno_drzwi': (M09 + 'K4_v3.jpg', (640, 200, 1910, 914), 'lab K4: skraj okna, sciana i drzwi (UJ8-11)'),
     'WYC_K4_okno_drzwi_bez_krzesel': (M09 + 'K4_v3.jpg', (640, 200, 1689, 790), 'lab K4: okno, sciana i drzwi, przyciete nad siedziskami krzesel (UJ8-11 r2)'),
