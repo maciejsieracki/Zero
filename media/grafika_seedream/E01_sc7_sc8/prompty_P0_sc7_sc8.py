@@ -246,7 +246,8 @@ f('UJ8-23_KONIEC', 'C', 'kit', 'KAb', ['VERA'], 'V',
   'SHOT (END FRAME): Marek has left the kitchen. Vera stands at the stove at the frame-LEFT edge exactly as in the start frame, stirring with ONE wooden spoon in '
   'her RIGHT hand. Exactly THREE loose blank sheets lie on the table next to the plate, three sheets fanned apart with visible gaps. The back chair of the table stands complete, sharp and EMPTY, with '
   'seat, backrest and four legs on the floor, pushed back from the table toward the dresser by about half a seat width. Under the table clean wooden boards, '
-  'the four table legs and the soft shadow of the table top. The doorway is empty.', 'ghost leg under the table, smear, Marek, chair against the table',
+  'the four table legs and the soft shadow of the table top. The doorway is empty. Keep the wooden wall shelf with two cutting boards and a bowl at the upper left, as in the start frame. '
+  'The pot with its lid stands on the same burner as in the start frame. The back chair is clearly pulled back from the table, a full seat width, toward the dresser, farther than in the start frame.', 'ghost leg under the table, smear, Marek, chair against the table, missing shelf, pot on another burner',
   zal=['UJ8-23_START'], sama=True)
 f('UJ8-24_START', 'C', 'kit', 'KA', ['M10_FULL', 'VERA', 'UJ830_LOD'], 'V',
   'SHOT (START FRAME): wide shot of the kitchen: Vera stands frame-LEFT at the stove stirring with exactly ONE wooden spoon in her RIGHT hand, mouth closed. The '
@@ -267,8 +268,9 @@ f('UJ8-27_START', 'C', 'kit', 'KA', ['M10_FULL', 'AGA_A', 'AGA_B', 'VERA'], 'AV'
   uwaga='G: drobna/DU-3; plan: od nowa')
 f('UJ8-27_KONIEC', 'C', 'kit', 'KA', ['MAREK', 'AGA_A'], 'MAV',
   'SHOT (END FRAME): Marek stands one step inside the doorway, bending toward Aga and smiling; Aga stands in front of him, her face in profile turned up to him; '
-  'exactly ONE thick printout lies on the edge of the table near the doorway; on the round table also exactly THREE loose blank sheets, a plate on a placemat '
-  'and a mug with cutlery; Vera in the background frame-LEFT at the stove with the spoon, watching.', 'second printout, Marek smiling with open mouth',
+  'exactly ONE thick printout lies at the table edge nearest the doorway; on the round table also exactly THREE loose blank sheets, all clearly visible, a plate on a placemat '
+  'and a mug with cutlery; Vera in the background frame-LEFT at the stove, holding ONE wooden spoon in her RIGHT hand, looks at Aga and Marek; the pot on the stove WITH its lid; '
+  'the black kettle stands in the foreground as in the start frame.', 'second printout, Marek smiling with open mouth, Vera looking into the camera, two spoons, pot without lid, printout in the middle of the table, only two loose sheets, small kettle behind the pot',
   zal=['UJ8-27_START'], sama=True)
 f('UJ8-28_START', 'C', 'kit', 'KB', ['M10_SP', 'MAREK', 'AGA_A'], 'MA',
   'SHOT: ROOM: the left wall above the stove and fridge is bare yellow plaster with only one small open wooden shelf holding cutting boards; no upper cabinets, no closed cupboards on any wall except the dresser. Close two-shot from the window side: Marek bends toward Aga, who stands in front of him looking up at him; his hands are about to take her under the '
