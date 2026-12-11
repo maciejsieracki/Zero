@@ -268,8 +268,8 @@ f('UJ8-07_START', 'B', 'lab', 'K2', ['K2_SZ', 'TABLICA_B', 'VERA', 'MAREK'], 'VM
   roomk='lab_K2_ruce')
 f('UJ8-07_KONIEC', 'B', 'lab', 'K2', ['VERA', 'MAREK'], 'VM',
   'SHOT (END FRAME): both now sit side by side on the two wooden chairs facing the blackboard, shoulders almost touching: Vera on the chair farther from the '
-  'camera (frame-LEFT), Marek on the chair nearer the camera (frame-RIGHT). The chairs have NOT moved. Both chalk sticks (one white, one yellow) lie on the '
-  'chalk ledge with one sponge and no other chalk. Neutral, relaxed faces, mouths closed, looking at the board.', 'chairs moved, person beside a chair, third chair, extra chalk', zal=['UJ8-07_START'], sama=True)
+  'camera (frame-LEFT), Marek on the chair nearer the camera (frame-RIGHT). The chairs have NOT moved: exactly TWO chairs in the whole room, both occupied; the two chairs from the start frame are the ones they sit on, same positions; no empty chair anywhere, none in the foreground. Both pairs of shoes stay fully inside the frame, with a little more floor visible at the bottom edge, same camera position. Both chalk sticks (one white, one yellow) lie on the '
+  'chalk ledge with one sponge and no other chalk. Neutral, relaxed faces, mouths closed, looking at the board.', 'chairs moved, person beside a chair, third chair, empty chair, chair in the foreground, cropped feet, extra chalk', zal=['UJ8-07_START'], sama=True)
 f('UJ8-08_START', 'B', 'lab', 'K2', ['K2_BK', 'UJ810_OKNA', 'VERA', 'MAREK'], 'VM',
   'SHOT: medium shot of Marek seated on his wooden chair in the foreground, three-quarter view, looking frame-LEFT and up at the schematic (NOT at Vera), '
   'both hands on his knees, mouth closed. Vera sits on the chair immediately frame-LEFT of his, farther from the camera, softly out of focus, her face turned toward Marek, her eyes on his face, '
