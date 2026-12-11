@@ -57,7 +57,7 @@ Teksty ekranowe TE01–TE04 identyczne ze scenariuszem, wszystkie w montażu [K-
 pierwszym planie ramę okna z klamką, szybę i parapet (kamera „za szybą”), a regał stoi za tą szybą po prawej. Nie podajemy go
 generatorowi jako tła. Kolejność obrazów bazowych:
 - **B1 (widok od drzwi)** = `widok_W` poprawiony wg sek. 5 pkt 1 (drzwi zamknięte, stolik z roślinką i lampa stojąca ok. 1 m w
-  prawo do narożnika, wolny pas ok. 1 m przed prawą kwaterą okna, rekwizyty na biurku wg pkt 4). Tło UJ13-10.
+  prawo do narożnika, wolna podłoga ok. 0,8 m na prawo od końca biurka, przed prawą kwaterą okna i dolnym brzegiem zasłony (zasłona może lekko zasłaniać Verę), rekwizyty na biurku wg pkt 4). Tło UJ13-10.
 - **B2 (widok z narożnika przy regale)** = nowy widok zrobiony z B1 jako mastera; kąt jak opisany w sek. 1 dla `widok_S`
   (okno po LEWEJ biegnie w głąb, biurko pod nim, krzesło, zamknięte drzwi w tle po PRAWEJ), BEZ ramy okna, szyby i parapetu
   na pierwszym planie. Tło UJ13-01, -03, -06, -08 (zastępuje sek. 5 pkt 2).
@@ -360,8 +360,8 @@ muzyki, logo i napisów („no readable text anywhere, no letters, no subtitles�
 ## 5. Przygotowanie przed generowaniem (tanie kroki, do zgody właściciela)
 
 1. **Referencja `M17…widok_W` poprawiona** (Seedream, ok. 0,04 USD): drzwi ZAMKNIĘTE (bez światła z korytarza); stolik z
-   roślinką i lampa stojąca przesunięte ok. 1 m w prawo, do narożnika — wolny pas podłogi (ok. 1 m) przed prawą kwaterą
-   okna, między prawym końcem biurka a zasłoną; na blacie: telefon przed stosem z prawej laptopa, plik luźnych kartek obok;
+   roślinką i lampa stojąca przesunięte ok. 1 m w prawo, do narożnika — wolna podłoga ok. 0,8 m na prawo od końca biurka, przed prawą kwaterą
+   okna i dolnym brzegiem zasłony (zasłona może lekko zasłaniać Verę); na blacie: telefon przed stosem z prawej laptopa, plik luźnych kartek obok;
    reszta pokoju bez zmian.
 2. **Referencja `M17…widok_S` poprawiona tak samo** (ok. 0,04 USD): drzwi w tle zamknięte, ten sam przesunięty stolik i lampa;
    krzesło na wprost laptopa. Sprawdzić zgodność obu widoków (biurko, lampka, stosy, telefon).
