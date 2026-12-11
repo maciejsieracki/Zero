@@ -1,0 +1,19 @@
+{
+ "id": "UJ8-21",
+ "typ": "lokalny montaz v1 (0 USD, ECHO-344): bez otwartych ust Marka przed mowa, wstawka reakcji Very na reszte kwestii",
+ "podzial": {
+  "A_UJ8-21_kl_24_82": "59 kl. Marek (os 99,917-102,375 s); pierwsze otwarcie ust przy mowie = kl. 43 klipu = kl. 19 wyniku = 100,708 s",
+  "B_UJ8-22_kl_0_34": "35 kl. Vera slucha, usta zamkniete (os 102,375-103,833 s)",
+  "C_UJ8-21_kl_83_106": "24 kl. Marek, usta zamkniete (os 103,833-104,833 s)"
+ },
+ "zrodla": {
+  "UJ8-21.mp4": "3e318a1be6db2d6aeb726d1431db6467a00daedcdd305416d38a5a0600aaaf38",
+  "UJ8-22.mp4": "247b91a06ed810f0177130e5bb50c5e9531d8ee7cfda1415d5c3a806d584e007"
+ },
+ "wynik": "UJ8-21_lokalny_v1.mp4",
+ "wynik_sha256": "a6812d8995857c852d1ef6463e7f6c37b9fd9c3abc7ef68d83603d40fb7e3598",
+ "klatek_wyniku": 118,
+ "audio": false,
+ "koszt_USD": 0,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

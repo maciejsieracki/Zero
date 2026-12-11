@@ -1,0 +1,35 @@
+{
+ "id": "UJ8-07",
+ "typ": "retusz lokalny (0 USD, bez generacji): usuniecie szarego mebla i lampki przy drzwiach (ECHO-342)",
+ "zrodlo": "UJ8-07.mp4",
+ "zrodlo_sha256": "75f00791c0cb6acf8ea3902a63426460c9af45bd6fb4a78b347613a81c7beaf6",
+ "wynik": "UJ8-07_lokalny_v1.mp4",
+ "wynik_sha256": "c2752bd3bd6c31394bd8b21623ec3f9583a1e4f2e8c4ec231435d4846be7cf8c",
+ "maska": {
+  "plik": "UJ8-07_lokalny_v1_maska.png",
+  "plik_sha256": "5e028fe017b1b774c2af97754586227a74e5b6f71cbe340844aa03d4e176a427",
+  "wsparcie": "x>=725, y>=150 (do krawedzi kadru 854x480)",
+  "liczba_pikseli_wsparcia": 42570,
+  "krawedz": "miekka 18 px, tylko wewnatrz wsparcia (lewa i gorna)"
+ },
+ "metoda": {
+  "tlo": "mediana klatek 0-3 + wypelnienie rogu (kolumny 806-813, skos listwy 0,24)",
+  "wypelniony_rog_bbox": [
+   806,
+   286,
+   854,
+   462
+  ],
+  "gain_per_klatka": "pierscien na drzwiach x690-722,y180-430, zakres 0,85-1,15",
+  "ziarno": "gaussowskie, sigma per klatka z drzwi",
+  "sigma_plate": 3.258
+ },
+ "klatek": 121,
+ "zmienione_piksele_poza_maska": 0,
+ "zmienione_piksele_w_masce_suma_po_klatkach": 4778692,
+ "kontrola": "0 pikseli zmienionych poza maska liczone na klatkach RGB przed kodowaniem (kodowanie crf 14 zmienia caly obraz minimalnie)",
+ "koszt_USD": 0,
+ "audio": false,
+ "skrypt": "media/E01_sc7/montaz/retusz_UJ8-07_v1.py",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

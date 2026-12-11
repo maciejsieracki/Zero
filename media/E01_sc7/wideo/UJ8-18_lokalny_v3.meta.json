@@ -1,0 +1,21 @@
+{
+ "id": "UJ8-18",
+ "typ": "lokalny montaz v3 (0 USD, ECHO-343): wyjscie Very bez teleportu i bez pokazywania drzwi w ruchu",
+ "podzial": {
+  "A_kl_0_30": "31 kl. Vera chwyta klamke (os 86,917-88,208 s); ostatni czytelny kadr: kl. 30 = 88,167 s, dlon na klamce",
+  "B_UJ8-10_kl_0_25": "26 kl. Dabrowski sam, zblizenie, usta zamkniete (os 88,208-89,292 s)",
+  "C_UJ8-13_kl_0_25": "26 kl. Dabrowski sam, usta zamkniete (os 89,292-90,375 s)",
+  "D_UJ8-18_kl_111_120": "10 kl. zwolnione x2,7 = 27 kl. + 10 kl. przytrzymania ostatniej klatki (os 90,375-91,917 s); drzwi zamkniete, Vera poza kadrem"
+ },
+ "zrodla": {
+  "UJ8-18.mp4": "234bd56ab612cd280b102365b45594c816b7d23320de58e0ef25b9b725bc9aa3",
+  "UJ8-10.mp4": "978c73549bbc03214f578d4b16761f815b4aca48bf1510dc4fd821bf4a96a53f",
+  "UJ8-13.mp4": "1aa7795e1b37f1b6b725ca7c4c9f5dfc3f23ba4fb7b8e0667008949dcac16f8c"
+ },
+ "wynik": "UJ8-18_lokalny_v3.mp4",
+ "wynik_sha256": "e79440984a56bec88cd9bc83528a44c75a585260b66b4004a77d9b37e63fb7ac",
+ "klatek_wyniku": 120,
+ "audio": false,
+ "koszt_USD": 0,
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

@@ -1,0 +1,135 @@
+{
+ "opis": "Offsety audio kwestii v7 (os miksu; wideo bez zmian dlugosci). Jak v6 + synchron mowy w kuchni (ECHO-344): pomiar crop ust co 2-3 klatki (kl. = klatka klipu 24 kl./s; os = start ujecia + (kl. - in_klatka)/24). Mowa w stemie v6 byla PRZED ruchem ust (P2-012 0,48 s, P2-013 0,30 s i 0,48 s, P2-014 faza B 0,46 s, P2-018 0,53 s i 1,17 s); P2-016 (Vera, UJ8-26) zgodna (+-0,05 s), bez zmian. Pozostale offsety jak v6.",
+ "offsety": [
+  {
+   "id": "E01-P2-001",
+   "ujecie": "UJ8-03",
+   "offset_s": 0.0,
+   "zrodlo": "pomiar v4 klatka po klatce (pomiar_ust_sc7_v4.py): r3 usta zamkniete 0-3,0 s, ruch 3,0-8,67 s; po przycieciu o 1,5 s start ust = 9,5 s osi",
+   "mowa_od_v1_s": 9.5,
+   "mowa_do_v1_s": 18.91,
+   "mowa_od_v3_s": 9.5,
+   "mowa_do_v3_s": 18.91
+  },
+  {
+   "id": "E01-P2-002",
+   "ujecie": "UJ8-04",
+   "offset_s": 0.955,
+   "zrodlo": "pomiar v5 klatka po klatce (crop ust, kl. 554 = pierwsza otwarta); v4/v3: 0,125 z dobor_offsetow_sc7_v3.py",
+   "mowa_od_v1_s": 22.125,
+   "mowa_do_v1_s": 28.535,
+   "offset_B_s": 0.78,
+   "podzial_pliku_s": 23.28,
+   "mowa_od_v4_s": 22.25,
+   "mowa_do_v4_s": 28.66,
+   "mowa_od_v5_s": 23.08,
+   "mowa_do_v5_s": 29.315,
+   "usta_start_klatka": 554,
+   "usta_start_s": 23.083
+  },
+  {
+   "id": "E01-P2-007",
+   "ujecie": "UJ8-10",
+   "offset_s": 0.52,
+   "mowa_od_v1_s": 45.25,
+   "mowa_do_v1_s": 50.48,
+   "mowa_od_v3_s": 45.77,
+   "mowa_do_v3_s": 51.0,
+   "zrodlo": "jak v2 (bez zmian)"
+  },
+  {
+   "id": "E01-P2-008",
+   "ujecie": "UJ8-12",
+   "offset_s": 0.48,
+   "mowa_od_v1_s": 57.25,
+   "mowa_do_v1_s": 59.69,
+   "mowa_od_v3_s": 57.73,
+   "mowa_do_v3_s": 60.17,
+   "zrodlo": "jak v2 (bez zmian)"
+  },
+  {
+   "id": "E01-P2-009",
+   "ujecie": "UJ8-13",
+   "offset_s": -0.22,
+   "mowa_od_v1_s": 60.5,
+   "mowa_do_v1_s": 61.38,
+   "mowa_od_v3_s": 60.28,
+   "mowa_do_v3_s": 61.16,
+   "zrodlo": "jak v2 (bez zmian)"
+  },
+  {
+   "id": "E01-P2-015",
+   "ujecie": "UJ8-25",
+   "offset_s": -1.125,
+   "zrodlo": "pomiar v3 (dobor_offsetow_sc7_v3.py)",
+   "mowa_od_v1_s": 120.042,
+   "mowa_do_v1_s": 123.692,
+   "mowa_od_v3_s": 118.917,
+   "mowa_do_v3_s": 122.567,
+   "start_mowy_w_klipie_s": 0.379,
+   "odcinki_ruchu_ust_klip_s": [
+    [
+     0.375,
+     4.292
+    ]
+   ],
+   "roznica_start_mowa_ruch_s": 0.004,
+   "pokrycie_ruchem_ust": 1.0,
+   "pokrycie_offset0": 0.765,
+   "pokrycie_max_teoretyczne": 1.0,
+   "zakres_dopuszczalny_s": [
+    -1.292,
+    -0.958
+   ]
+  },
+  {
+   "id": "E01-P2-012",
+   "ujecie": "UJ8-21",
+   "offset_s": -0.52,
+   "mowa_od_v6_s": 101.23,
+   "mowa_od_v7_s": 100.71,
+   "mowa_do_v7_s": 103.91,
+   "zrodlo": "UJ8-21: pierwsze otwarcie ust przy mowie kl. 43 (1,79 s klipu); w v7 klip UJ8-21_lokalny_v1 zaczyna od kl. 24 => kl. 43 = os 100,708 s; ruch ust do kl. 77-79 (os 102,2 s), potem wstawka reakcji Very; kl. 16-22 (usta otwarte bez mowy) pominiete",
+   "usta_start_os_s": 100.708,
+   "usta_koniec_os_s": 102.17
+  },
+  {
+   "id": "E01-P2-013",
+   "ujecie": "UJ8-22",
+   "offset_s": 0.0,
+   "offset_B_s": 0.48,
+   "podzial_pliku_s": 106.46,
+   "mowa_B_od_v6_s": 106.56,
+   "mowa_B_od_v7_s": 107.04,
+   "zrodlo": "UJ8-22: ruch ust kl. 43-65 (faza A), pauza 66-83, kl. 84-131 (faza B); v7 in_klatka 31 (v6: 24) => kl. 43 = os 105,333 s = start mowy (faza A bez offsetu); faza B start ust kl. 84 = os 107,04 s",
+   "usta_start_os_s": 105.333,
+   "usta_B_start_os_s": 107.042
+  },
+  {
+   "id": "E01-P2-014",
+   "ujecie": "UJ8-23",
+   "offset_s": 0.0,
+   "offset_B_s": 0.46,
+   "podzial_pliku_s": 110.4,
+   "mowa_B_od_v6_s": 110.54,
+   "mowa_B_od_v7_s": 111.0,
+   "zrodlo": "UJ8-23 (in_klatka 24): ruch ust kl. 35-61 (os 109,04-110,13 s) = faza A zgodna; faza B kl. 83-100 (os 111,00-111,71 s), mowa B v6 110,54 s => +0,46 s",
+   "usta_start_os_s": 109.042,
+   "usta_B_start_os_s": 111.0
+  },
+  {
+   "id": "E01-P2-018",
+   "ujecie": "UJ8-28",
+   "offset_s": 0.53,
+   "offset_B_s": 1.17,
+   "podzial_pliku_s": 136.07,
+   "mowa_od_v6_s": 135.09,
+   "mowa_od_v7_s": 135.62,
+   "mowa_B_od_v6_s": 136.29,
+   "mowa_B_od_v7_s": 137.46,
+   "zrodlo": "UJ8-28 (in_klatka 0): ruch ust Marka kl. 68-91 (2,83-3,79 s = os 135,62-136,58) i kl. 112-128 (4,67-5,33 s = os 137,46-138,12); mowa v6 135,09 i 136,29 s",
+   "usta_start_os_s": 135.625,
+   "usta_B_start_os_s": 137.458
+  }
+ ]
+}

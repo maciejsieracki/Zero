@@ -40,6 +40,7 @@ Wzór: `docs/produkcja/wideo/KARTY_UJEC_scena9.md` (UJ16-02) oraz `KARTY_UJEC_P2
 ## 4. Pomieszczenia i postacie
 - Referencja obrazem jest silniejsza niż tekst. Pierwsza: baza pokoju; osobno tablica, drzwi, okno, kuchenka. Do referencji bierz wycinek bazy bez rzeczy, których ma nie być. Nigdy odrzuconej klatki.
 - Elementy stałe wypisz lewo-prawo i osiami zdaniem („zlew pod oknem po PRAWEJ jak na obrazie 1”). Strony w układzie kadru (frame-left / frame-right), anatomiczne tylko dodatkowo. Oś akcji sceny (kto z lewej) w KAŻDYM prompcie.
+- Stałe meble pokoju (biurko, stolik, lampka, szafka) opisuj w karcie lokacji i w każdej karcie ujęcia, a po generacji kontroluj między ujęciami sceny, czy są w tym samym miejscu i tego samego koloru (ECHO-342: szary mebel przy drzwiach pojawiał się i znikał w scenie 7). Mebel, którego nie ma być w pokoju, wpisz do NIGDY we wszystkich kartach sceny.
 - Podaj liczby wprost: „exactly one person”, „exactly two sheets of paper”, liczba drzwi. Dublowanie drobiazgu jest typowe.
 - Kolor i kształt rekwizytu oraz ubiór przepisuj z obrazu referencyjnego, nie ze scenariusza. Telefon: ekranem do policzka lub od kamery; poza dłoni prosta.
 - Kontynuacja od klatki dziedziczy jej błąd.

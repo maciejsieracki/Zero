@@ -1,0 +1,329 @@
+{
+ "opis": "Os montazu sceny 7 v7 (24 kl./s, 147,792 s, 3547 kl.). Jak v6 (dlugosci ujec bez zmian); zmiany: UJ8-07 -> lokalny_v1 (retusz mebla przy drzwiach), UJ8-18 -> lokalny_v3 (wyjscie Very), UJ8-21 -> lokalny_v1 (wstawka reakcji Very), UJ8-22 in/out 31-120 (synchron ust), offsety audio kwestii wg offsety_kwestii_v7.json.",
+ "film": "media/E01_sc7/montaz/E01_SCENA07_v7_zastepcze_UJ8-09.mp4",
+ "film_sha256": "dd8bea50b81167d5c4f08a9ad1b300a3e0ba5097b99a04d7f46bc669fbc3cc67",
+ "ujecia": [
+  {
+   "ujecie": "UJ8-01",
+   "klip": "UJ8-01_lokalny_v1.mp4",
+   "start_s": 0.0,
+   "koniec_s": 4.0,
+   "klatki": 96,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 96
+  },
+  {
+   "ujecie": "UJ8-02",
+   "klip": "UJ8-02_r2.mp4",
+   "start_s": 4.0,
+   "koniec_s": 8.0,
+   "klatki": 96,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 96
+  },
+  {
+   "ujecie": "UJ8-03",
+   "klip": "UJ8-03_lokalny_v2.mp4",
+   "start_s": 8.0,
+   "koniec_s": 20.125,
+   "klatki": 291,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 291
+  },
+  {
+   "ujecie": "UJ8-04",
+   "klip": "UJ8-04_r2_lokalny_v1.mp4",
+   "start_s": 20.125,
+   "koniec_s": 28.9167,
+   "klatki": 211,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 211
+  },
+  {
+   "ujecie": "UJ8-05/06",
+   "klip": "UJ8-05-06.mp4",
+   "start_s": 28.9167,
+   "koniec_s": 34.9167,
+   "klatki": 144,
+   "in_klatka_klipu": 24,
+   "out_klatka_klipu": 168
+  },
+  {
+   "ujecie": "UJ8-07",
+   "klip": "UJ8-07_lokalny_v1.mp4",
+   "start_s": 34.9167,
+   "koniec_s": 39.9167,
+   "klatki": 120,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 120
+  },
+  {
+   "ujecie": "UJ8-08",
+   "klip": "UJ8-08.mp4",
+   "start_s": 39.9167,
+   "koniec_s": 43.6667,
+   "klatki": 90,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 90
+  },
+  {
+   "ujecie": "UJ8-09",
+   "klip": "UJ8-09_zastepcze_v1.mp4",
+   "start_s": 43.6667,
+   "koniec_s": 44.8333,
+   "klatki": 28,
+   "in_klatka_klipu": 22,
+   "out_klatka_klipu": 50
+  },
+  {
+   "ujecie": "UJ8-10",
+   "klip": "UJ8-10.mp4",
+   "start_s": 44.8333,
+   "koniec_s": 51.75,
+   "klatki": 166,
+   "in_klatka_klipu": 26,
+   "out_klatka_klipu": 192
+  },
+  {
+   "ujecie": "UJ8-11",
+   "klip": "UJ8-11.mp4",
+   "start_s": 51.75,
+   "koniec_s": 55.75,
+   "klatki": 96,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 96
+  },
+  {
+   "ujecie": "UJ8-12",
+   "klip": "UJ8-12.mp4",
+   "start_s": 55.75,
+   "koniec_s": 60.0833,
+   "klatki": 104,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 104
+  },
+  {
+   "ujecie": "UJ8-13",
+   "klip": "UJ8-13.mp4",
+   "start_s": 60.0833,
+   "koniec_s": 65.0,
+   "klatki": 118,
+   "in_klatka_klipu": 26,
+   "out_klatka_klipu": 144
+  },
+  {
+   "ujecie": "UJ8-14",
+   "klip": "UJ8-14.mp4",
+   "start_s": 65.0,
+   "koniec_s": 69.0,
+   "klatki": 96,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 96
+  },
+  {
+   "ujecie": "UJ8-15",
+   "klip": "UJ8-15.mp4",
+   "start_s": 69.0,
+   "koniec_s": 74.0,
+   "klatki": 120,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 120
+  },
+  {
+   "ujecie": "UJ8-16",
+   "klip": "UJ8-16.mp4",
+   "start_s": 74.0,
+   "koniec_s": 81.0,
+   "klatki": 168,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 168
+  },
+  {
+   "ujecie": "UJ8-17",
+   "klip": "UJ8-17.mp4",
+   "start_s": 81.0,
+   "koniec_s": 86.9167,
+   "klatki": 142,
+   "in_klatka_klipu": 26,
+   "out_klatka_klipu": 168
+  },
+  {
+   "ujecie": "UJ8-18",
+   "klip": "UJ8-18_lokalny_v3.mp4",
+   "start_s": 86.9167,
+   "koniec_s": 91.9167,
+   "klatki": 120,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 120
+  },
+  {
+   "ujecie": "UJ8-19",
+   "klip": "UJ8-19_lokalny_v1.mp4",
+   "start_s": 91.9167,
+   "koniec_s": 95.9167,
+   "klatki": 96,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 96
+  },
+  {
+   "ujecie": "UJ8-20",
+   "klip": "UJ8-20.mp4",
+   "start_s": 95.9167,
+   "koniec_s": 99.9167,
+   "klatki": 96,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 96
+  },
+  {
+   "ujecie": "UJ8-21",
+   "klip": "UJ8-21_lokalny_v1.mp4",
+   "start_s": 99.9167,
+   "koniec_s": 104.8333,
+   "klatki": 118,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 118
+  },
+  {
+   "ujecie": "UJ8-22",
+   "klip": "UJ8-22.mp4",
+   "start_s": 104.8333,
+   "koniec_s": 108.5417,
+   "klatki": 89,
+   "in_klatka_klipu": 31,
+   "out_klatka_klipu": 120
+  },
+  {
+   "ujecie": "UJ8-23",
+   "klip": "UJ8-23.mp4",
+   "start_s": 108.5417,
+   "koniec_s": 114.5417,
+   "klatki": 144,
+   "in_klatka_klipu": 24,
+   "out_klatka_klipu": 168
+  },
+  {
+   "ujecie": "UJ8-24",
+   "klip": "UJ8-24.mp4",
+   "start_s": 114.5417,
+   "koniec_s": 118.5417,
+   "klatki": 96,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 96
+  },
+  {
+   "ujecie": "UJ8-25",
+   "klip": "UJ8-25_r2_lokalny_v1.mp4",
+   "start_s": 118.5417,
+   "koniec_s": 123.7083,
+   "klatki": 124,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 124
+  },
+  {
+   "ujecie": "UJ8-26",
+   "klip": "UJ8-26_lokalny_v1.mp4",
+   "start_s": 123.7083,
+   "koniec_s": 127.7917,
+   "klatki": 98,
+   "in_klatka_klipu": 22,
+   "out_klatka_klipu": 120
+  },
+  {
+   "ujecie": "UJ8-27",
+   "klip": "UJ8-27.mp4",
+   "start_s": 127.7917,
+   "koniec_s": 132.7917,
+   "klatki": 120,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 120
+  },
+  {
+   "ujecie": "UJ8-28",
+   "klip": "UJ8-28.mp4",
+   "start_s": 132.7917,
+   "koniec_s": 139.7917,
+   "klatki": 168,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 168
+  },
+  {
+   "ujecie": "UJ8-29",
+   "klip": "UJ8-29_r2.mp4",
+   "start_s": 139.7917,
+   "koniec_s": 143.7917,
+   "klatki": 96,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 96
+  },
+  {
+   "ujecie": "UJ8-30",
+   "klip": "UJ8-30_lokalny_v1.mp4",
+   "start_s": 143.7917,
+   "koniec_s": 147.7917,
+   "klatki": 96,
+   "in_klatka_klipu": 0,
+   "out_klatka_klipu": 96
+  }
+ ],
+ "nowe_ciecia_wewnatrz_klipow": [
+  {
+   "t_s": 15.125,
+   "klatka": 363,
+   "opis": "UJ8-03: ciecie Vera -> Marek sluchajacy (UJ8-10 kl. 192-264 x1,274, 93 kl.); ostatnia klatka z otwartymi ustami Very = kl. 206 klipu r3; wstawka 15,125-19,0 s z korekta koloru (colorchannelmixer 1,01/1,12/1,12)"
+  },
+  {
+   "t_s": 19.0,
+   "klatka": 456,
+   "opis": "UJ8-03: powrot do Very (r3 kl. 300-326), mowa P2-001 konczy sie 18,91 s"
+  },
+  {
+   "t_s": 88.667,
+   "klatka": 2128,
+   "opis": "UJ8-18: twarde ciecie (Vera znika, drzwi zamkniete); w tym punkcie uderzenie zamkniecia drzwi (przesuniete o -0,912 s); B (kl. 105-120 x2,4) 88,667-90,25 s, hold ostatniej klatki 90,25-91,917 s (40 kl.)"
+  },
+  {
+   "t_s": 144.75,
+   "klatka": 3474,
+   "opis": "UJ8-30: ciecie plan sredni (r2 kl. 0-22) -> zblizenie Very (UJ8-26 kl. 0-31)"
+  },
+  {
+   "t_s": 145.875,
+   "klatka": 3501,
+   "opis": "UJ8-30: przenikanie 5 kl. zblizenie A -> B (UJ8-26 kl. 86-120 x1,3)"
+  }
+ ],
+ "dissolve": [
+  {
+   "t_s": 28.667,
+   "klatek": 6,
+   "opis": "UJ8-04_r2 -> UJ8-05/06 (jak v3)"
+  }
+ ],
+ "audio_P2_002": {
+  "faza_A": {
+   "plik_od_s": 22.005,
+   "plik_do_s": 23.28,
+   "offset_s": 0.955
+  },
+  "faza_B": {
+   "plik_od_s": 23.28,
+   "plik_do_s": 29.045,
+   "offset_s": 0.78
+  },
+  "usta_start_s": 23.083,
+  "glos_start_s": 23.08,
+  "mowa_do_s": 29.315
+ },
+ "wstawki_reakcji_P2_002": [
+  {
+   "od_s": 24.1667,
+   "do_s": 25.9167,
+   "zrodlo": "UJ8-03_r2 kl. 14-55 (Vera slucha)"
+  },
+  {
+   "od_s": 26.75,
+   "do_s": 27.7917,
+   "zrodlo": "UJ8-03 kl. 29-53 (Vera slucha)"
+  }
+ ]
+}
