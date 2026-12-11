@@ -34,6 +34,8 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 
 - **Modele wg ról (ECHO-355):** Evaluator i Final Control = model wyższej klasy (parametr modelu w zleceniu, nazwę podał właściciel w czacie); Operator i obrona = standardowy. Nie zapisuj identyfikatorów modeli w repo. Effort = medium dla wszystkich ról (ECHO-356). Obowiązuje od nowych zleceń.
 
+- **Pokoje (ECHO-360):** każdy pokój = rzut z góry + numerowane klatki ścian (W1…Wn); generator dostaje schemat i numer ściany, nie opis z pamięci.
+
 ## Twardy bit
 
 - Co 30 min (minuty 13 i 43): git pull, szukanie nowych zdjęć, poprawek i raportów agentów; jeśli coś nowego — Evaluator → FC i krótki meldunek dla właściciela.

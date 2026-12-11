@@ -78,3 +78,6 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 ## Modele językowe wg ról (ECHO-355)
 - Evaluator i Final Control: model wyższej klasy (wskazany przez właściciela w czacie); Operator i obrona: model standardowy. Orkiestrator wskazuje model w każdym zleceniu; identyfikatorów modeli nie zapisujemy w repozytorium.
 - Poziom wysiłku (effort): medium dla wszystkich ról (ECHO-356), ustawiany w każdym zleceniu agenta.
+
+## Pokoje: rzut z góry i numerowane ściany (ECHO-360)
+- Każdy pokój ma dokładny schemat (rzut z góry: meble, drzwi, okna) oraz klatki referencyjne każdej ściany, ściany numerowane (W1…Wn) z listą tego, co jest i czego nie ma. Generator dostaje schemat i numer ściany; Evaluator sprawdza zgodność.
