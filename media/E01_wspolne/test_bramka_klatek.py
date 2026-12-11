@@ -233,7 +233,28 @@ class GenerujSufiksR(unittest.TestCase):
         r2 = self.m.tekst_klipu(k['UJ8-04'], '_r2')
         self.assertTrue(r2.startswith(bazowy) and 'NO CUT' in r2 and len(r2) > len(bazowy))
         self.assertIn('NO CUT', self.m.tekst_klipu(k['UJ8-25'], '_r2'))
-        self.assertEqual(self.m.tekst_klipu(k['UJ8-02'], '_r2'), k['UJ8-02']['prompt_en']['ANIME'])
+        self.assertEqual(self.m.tekst_klipu(k['UJ8-02']), k['UJ8-02']['prompt_en']['ANIME'])
+        self.assertEqual(self.m.tekst_klipu(k['UJ8-07'], '_r2'), k['UJ8-07']['prompt_en']['ANIME'])
+
+    def test_dopiski_paczki_platnej_tylko_z_sufiksem(self):
+        k = {k['id']: k for k in self.spec()['clips']}
+        frazy = {'UJ8-02': 'THIN, CONTINUOUS', 'UJ8-03': 'NO yellow X', 'UJ8-18': 'REPLACEMENT VARIANT',
+                 'UJ8-29': 'KEEPS until the end', 'UJ8-30': 'KEEPS until the end'}
+        for i, f in frazy.items():
+            bazowy = k[i]['prompt_en']['ANIME']
+            self.assertEqual(self.m.tekst_klipu(k[i]), bazowy)
+            r2 = self.m.tekst_klipu(k[i], '_r2')
+            self.assertTrue(r2.startswith(bazowy) and f in r2)
+            self.assertLessEqual(len(r2.split()) - len(bazowy.split()), 120)
+        d = self.m.tekst_klipu(k['UJ8-18'], '_r2')
+        self.assertIn('handle on its RIGHT edge, hinges on its LEFT edge', d)
+        for i in ('UJ8-29', 'UJ8-30'):
+            self.assertNotRegex(self.m.DOPISEK_R[i], r'\b\d+[- ]year')
+
+    def test_koszty_paczki_platnej_w_limicie(self):
+        k = {k['id']: k for k in self.spec()['clips']}
+        koszt = sum(k[i]['duration_s'] for i in ('UJ8-02', 'UJ8-03', 'UJ8-18', 'UJ8-29', 'UJ8-30')) * self.m.USD_S
+        self.assertAlmostEqual(koszt, 2.0925, places=3)
 
     def test_bramka_nadal_dziala_z_sufiksem(self):
         with mock.patch('urllib.request.urlopen', side_effect=AssertionError('siec!')) as u, self.assertRaises(SystemExit) as e:

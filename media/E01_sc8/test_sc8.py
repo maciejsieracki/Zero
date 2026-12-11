@@ -226,6 +226,14 @@ class GenerujSufiksR(unittest.TestCase):
         self.assertTrue(r2.startswith(bazowy) and 'NO CUT' in r2 and len(r2) > len(bazowy))
         self.assertEqual(self.m.tekst_klipu(k['UJ9-02'], '_r2'), k['UJ9-02']['prompt_en']['ANIME'])
 
+    def test_dopisek_uj9_10_tylko_z_sufiksem(self):
+        k = {k['id']: k for k in self.spec['clips']}
+        bazowy = k['UJ9-10']['prompt_en']['ANIME']
+        self.assertEqual(self.m.tekst_klipu(k['UJ9-10']), bazowy)
+        r2 = self.m.tekst_klipu(k['UJ9-10'], '_r2')
+        self.assertTrue(r2.startswith(bazowy) and 'NO CUT' in r2 and 'very beginning' in r2)
+        self.assertLessEqual(len(r2.split()) - len(bazowy.split()), 120)
+
     def test_bramka_nadal_dziala_z_sufiksem(self):
         w = dict(BR.ODBIORY[('UJ9-15', 'start')])
         with mock.patch.dict(BR.ODBIORY, {('UJ9-15', 'start'): {**w, 'sha256': 'e' * 64}}), \

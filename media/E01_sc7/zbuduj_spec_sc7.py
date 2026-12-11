@@ -456,6 +456,23 @@ DOPISEK_R = {
                'the same table side and the same kitchen (same rug, same chairs, Vera in the same dark graphite trousers) '
                'for all 7 seconds. Aga keeps speaking the WHOLE speaking window 1.51-5.15 s: her lips move continuously '
                'from 1.51 s to 5.15 s, with mouth shapes of fluent speech.'),
+    'UJ8-02': ('The chalk leaves a THIN, CONTINUOUS, HAND-DRAWN line; only a little fine chalk dust falls straight down '
+               'from the underside of the line; NO spray, NO cloud, NO mist, NO smoke trail, NO puff. The board stays '
+               'unchanged from the first frame: NO new board, no other board, and no further walls revealed.'),
+    'UJ8-03': ('Vera holds the chalk STILL at her side or against the board and does NOT write: she adds no mark, no '
+               'stroke and no letter. The board stays EXACTLY as in the first frame (the yellow check mark is already '
+               'there) and NO yellow X appears anywhere on it.'),
+    'UJ8-18': ('REPLACEMENT VARIANT, overriding the door actions above: the door leaf is NEVER shown moving. Keep the '
+               'framing tight on Marek at the bench looking towards the exit; Vera leaves the frame towards the frame-LEFT '
+               'edge and is out of sight by 1.3 s. The door is either out of frame or fully CLOSED the whole time, handle '
+               'on its RIGHT edge, hinges on its LEFT edge. If any part of the leaf is seen moving, it is one rigid leaf '
+               'rotating around the LEFT hinge edge into the room, its handle edge swinging towards the frame-LEFT. '
+               'Marek stays at his place and keeps looking towards the exit.'),
+    'UJ8-29': ('Vera looks at the child held in Marek\'s arms with a warm, soft smile that she KEEPS until the end '
+               'of the clip (relief and tenderness); the smile does not fade into seriousness.'),
+    'UJ8-30': ('Vera looks at the child held in Marek\'s arms with a warm, soft smile that she KEEPS until the end '
+               'of the clip (relief and tenderness); the smile does not fade into seriousness, it stays on her face '
+               'in the last second as well.'),
 }
 
 

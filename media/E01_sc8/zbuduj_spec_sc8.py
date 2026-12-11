@@ -376,6 +376,11 @@ DOPISEK_R = {
                'in the same position in the same control room for all 6 seconds. Marta keeps speaking the WHOLE '
                'speaking window 1.51-3.48 s: her lips move continuously through the whole window (pausing only '
                '2.20-2.60 s), with mouth shapes of fluent speech until 3.48 s, and the lips close only at 3.48 s.'),
+    'UJ9-10': ('SINGLE CONTINUOUS SHOT from the first to the last frame, NO CUT, never another room: the camera stays '
+               'in the same position in the same control room for the whole clip. Marta\'s lips start moving at the '
+               'very beginning of the speaking window 1.50 s (the first words, no late start) and move continuously '
+               'through the whole window 1.50-7.65 s (pausing only 4.73-5.00 s and 6.38-6.80 s), with mouth shapes of '
+               'fluent speech; the lips close only at 7.65 s.'),
 }
 
 
