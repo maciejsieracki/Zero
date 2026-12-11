@@ -1,0 +1,9 @@
+DRY-RUN ECHO-380: 0 zadań sieciowych, rejestr nietknięty. Ceny wg cennika (kwota szacowana, nie rachunek dostawcy).
+klatka      słowa  wej.  USD/runda  USD 3 rundy  referencje
+W1v2          512     2      0.051        0.153  OK; brak istniejących: -; powstaną po rundzie ścian: 0
+W2v2          484     3      0.059        0.177  OK; brak istniejących: -; powstaną po rundzie ścian: 0
+W4v2          509     3      0.059        0.177  OK; brak istniejących: -; powstaną po rundzie ścian: 0
+UJ8-24v2      433     4      0.067        0.201  OK; brak istniejących: -; powstaną po rundzie ścian: 3
+UJ8-28v2      488     6      0.083        0.249  OK; brak istniejących: -; powstaną po rundzie ścian: 3
+RAZEM jedna runda wszystkich pięciu: 0.319 USD, 5 wywołań. Maksimum 3 rundy każdej: 0.957 USD, 15 wywołań.
+Zgoda właściciela na limit: BRAK (płatne wywołania zablokowane)
