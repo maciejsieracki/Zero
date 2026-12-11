@@ -2015,3 +2015,7 @@ Decyzje techniczne (ECHO-245):
 - **Odrzucone, zostaje stara:** UJ13-10S v2 (PWN; skala Very prawie bez zmian, v1 pasuje geometrią do przyjętego KONIEC).
 - **Koszt płatnej rundy:** 0,228 USD (B2 0,051; UJ13-01/06/10S po 0,059 USD), rejestr 13,453 USD. Liczniki: B2 3/3 (wyczerpany), UJ13-01/06/10S 2/3.
 - **Otwarte w sc. 9:** UJ13-07, UJ13-09 (FA, ECHO-230, czekają na właściciela); UJ13-12 bez zmian (kosmetyka); kontrola spójności tła UJ13-01/03/06/08 względem B2 v3 (zalecenie Evaluatora).
+
+## ECHO-305 — FA (zdjęcie Agi z dziewczynkami): Q = A (2026-12-11)
+- **Odpowiedź właściciela:** „A” na pytanie o FA (przyjęcie obrazu `E01_SC09_FOTO_Aga_z_dziewczynkami_flash_v1.png`, Seedream 5 Flash, 0,018 USD). Evaluator: PWN (dziewczynki starsze i podobne, Aga nie kuca) — właściciel przyjął mimo uwag.
+- **Skutek:** FA zaakceptowane do ECHO-230 (wygląd przed wideo). UJ13-07 START rusza z FA jako referencją (nowa klatka, Flash wg ECHO-300); UJ13-09 START po przyjętej UJ13-07. Rozmiar docelowy FA i ścieżka — decyzja techniczna orkiestratora.
