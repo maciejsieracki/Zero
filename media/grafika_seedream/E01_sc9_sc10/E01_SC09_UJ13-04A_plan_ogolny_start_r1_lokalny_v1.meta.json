@@ -1,0 +1,27 @@
+{
+ "klatka": "UJ13-04A_plan_ogolny_r1",
+ "koszt_usd": 0,
+ "generacja": false,
+ "narzedzia": "opencv, numpy",
+ "skrypt": "media/E01_sc9/montaz/retusz_spinka_UJ13-04A.py",
+ "opis": "usunieta mala papierowa spinka na stosie A (okolica 897,1128); inpainting TELEA, maska maly wielokat",
+ "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04A_plan_ogolny_start_r1.png",
+ "wejscie_sha256": "f45ab1612f59af6290de8340d4c58d932f32ddb1f16f83809743b0dfa185ad79",
+ "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04A_plan_ogolny_start_r1_lokalny_v1.png",
+ "wyjscie_sha256": "356c59bbf9cd37247525b49185bc4a800227bef8dfdb063d00e2ddf2d477f9f5",
+ "maska": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04A_plan_ogolny_start_r1_lokalny_v1_maska.png",
+ "maska_sha256": "73a9ad36b9bcd4ead52123d6abda271e4e520c19febd04df20f91b0976f48278",
+ "bbox_x0y0x1y1": [
+  881,
+  1115,
+  913,
+  1142
+ ],
+ "piksele_maski": 532,
+ "piksele_zmienione": 527,
+ "zmienione_poza_maska": 0,
+ "rozmiar": [
+  2560,
+  1440
+ ]
+}

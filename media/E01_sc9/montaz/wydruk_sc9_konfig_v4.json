@@ -1,0 +1,18 @@
+{
+ "opis": "Trzy ujecia wydruku sceny 9 (ECHO-340/354): W1 plan ogolny (UJ13-04A po retuszu spinki), W2 zblizenie na nazwisko (UJ13-04B), W3 zblizenie na przypis (UJ13-04C). Tekst = lokalna, wymienna warstwa PL/EN (ECHO-339), pliki naklad_sc9/WYDRUK_<klucz>_<jezyk>.txt. Pas = srodek, szerokosc, wysokosc, kat w pikselach klatki 2560x1440; podglad obrysu: --debug-quad.",
+ "wyjscie": {"w": 854, "h": 480, "fps": 24},
+ "czcionka": "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
+ "czcionka_pogrubiona": "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf",
+ "kolor_tuszu": [0.17, 0.17, 0.20],
+ "krycie": 0.90,
+ "ujecia": [
+  {"id": "W1_plan_ogolny", "dlugosc_s": 2.5, "zastepcze": false, "czysc_pas": false,
+   "kadr": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04A_plan_ogolny_start_r1_lokalny_v1.png", "crop": null, "rozmycie_px": 0, "warstwy": []},
+  {"id": "W2_nazwisko", "dlugosc_s": 2.5, "zastepcze": false, "czysc_pas": false,
+   "kadr": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04B_naglowek_start_r1.png", "crop": null, "rozmycie_px": 1.0,
+   "warstwy": [{"klucz": "nazwisko", "pogrubiona": false, "pas": {"srodek": [1250, 505], "szer": 900, "wys": 270, "kat_deg": -4.3}, "wys_czcionki_wzgl": 0.36}]},
+  {"id": "W3_przypis", "dlugosc_s": 2.5, "zastepcze": false, "czysc_pas": false,
+   "kadr": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-04C_przypis_start_r1.png", "crop": null, "rozmycie_px": 1.0,
+   "warstwy": [{"klucz": "przypis", "pogrubiona": false, "pas": {"srodek": [1277, 845], "szer": 1460, "wys": 215, "kat_deg": -0.45}, "wys_czcionki_wzgl": 0.34}]}
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "opis": "Mapowanie v4 sc. 9: UJ13-02 -> ekran laptopa wariant A v2 (naglowek TE01 jako warstwa wpieta w klip, ECHO-335); UJ13-06 -> r2 (jak w v3). Reszta oryginaly.",
+ "mapowanie": {
+  "UJ13-02": "UJ13-02_ekran_A_lokalny_v2.mp4",
+  "UJ13-06": "UJ13-06_r2.mp4"
+ }
+}
