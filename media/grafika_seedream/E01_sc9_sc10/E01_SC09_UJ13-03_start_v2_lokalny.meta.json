@@ -1,0 +1,23 @@
+{
+  "zadanie": "UJ13-03 v2: usuniecie ciemnych nog i buta za krzesłem (retusz lokalny, 0 USD, bez generacji)",
+  "wejscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-03_start_v2.png",
+  "wejscie_sha256": "1f7b6a68134690788a976a7a0a1287d6f8db418f2a06f2f50b96cc3bfacd4ffb",
+  "wyjscie": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_UJ13-03_start_v2_lokalny.png",
+  "wyjscie_sha256": "e443a20f6b7f26c795f1c87fc008957eb17cc5081eeb3d1fbc7f533dbbb5b508",
+  "skrypt": "media/grafika_seedream/E01_sc9_sc10/retusz_UJ13-03.py",
+  "bbox_maski_xyxy": [
+    783,
+    913,
+    1285,
+    1397
+  ],
+  "piksele_maski": 90836,
+  "piksele_zmienione_razem": 88403,
+  "piksele_zmienione_w_pasie_zmiekczenia_krawedzi_siedziska": 3321,
+  "piksele_zmienione_poza_maska": 0,
+  "obraz_px": [
+    2560,
+    1440
+  ],
+  "metoda": "tlo z kolumn sasiednich (lewa i prawa czysta sciana/podloga), skos linii podloga/sciana 0,15, ziarno 1,0; krzeslo chronione maska koloru; krawedz miekka tylko wewnatrz maski"
+}
