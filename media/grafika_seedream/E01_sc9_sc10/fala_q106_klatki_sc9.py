@@ -42,3 +42,11 @@ T08b = T08.replace('1 = the background: the dark room, out of focus, cool window
                    'dark, out-of-focus room behind.', 'behind her only the dark out-of-focus window, curtain and lamp glow, the room behind her is EMPTY: no other person, no chair with a person.')
 ZLECENIA['05b'] = Z('05b', 'UJ13-05_START_v2', KL + 'E01_SC09_UJ13-05_start_v2.png', [P + 'UJ13-05_wycinek_v5_r2.png'], T05b, NEG + ', people, hands, fingers, extra papers, readable text, chair, floor, paper clip', 'wycinek_v5_blat_ciasny_r2', klucz='UJ13-05_START_')
 ZLECENIA['08b'] = Z('08b', 'UJ13-08_START_v2', KL + 'E01_SC09_UJ13-08_start_v2.png', [P + 'UJ13-08_tlo_okno_B2v2_r2.png'] + VF, T08b, NEG_V + ', phone in frame, hand at the face, second person, person in the background, two women, person at the desk, phone', 'tlo_okno_bez_postaci_r2', klucz='UJ13-08_START_')
+
+# runda 2: UJ13-03 (FAIL v1: nogi/buty za krzeslem, krzeslo obrotowe)
+T03c = T03.replace('behind her the dark room of image 1, out of focus (no door in focus).',
+                   'behind her the dark room of image 1, out of focus (no door in focus). In the background, the desk with the stacks of printouts and the lamp, and ONE plain dark WOODEN chair with a straight backrest and four legs (no swivel base, no wheels), EMPTY; the space under the desk and behind the chair is EMPTY dark floor: dark carpet only, NO legs, NO feet, NO shoes, NO trousers, no second person, nobody sitting or hidden anywhere in the background.')
+T03c = T03c.replace('STYLE:', 'STYLE:', 1)
+ZLECENIA['03b'] = Z('03b', 'UJ13-03_START_v2', KL + 'E01_SC09_UJ13-03_start_v2.png', [P + 'UJ13-03_tlo_B2v2.png'] + VF, T03c,
+                    NEG_V + ', hand at the face, legs, feet, shoes, boots, trousers behind the chair, person under the desk, second person, two women, swivel chair, office chair with wheels, round chair base',
+                    'wycinek_B2v2_tlo_twarz_r2_bez_nog', klucz='UJ13-03_START_')

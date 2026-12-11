@@ -1,0 +1,10 @@
+{
+ "rundy": {
+  "UJ8-21_START": 1,
+  "UJ8-23_START": 1,
+  "UJ8-24_START": 1,
+  "UJ8-27_START": 1,
+  "UJ8-28_START": 1
+ },
+ "zasada": "ECHO-280: maks. 3 rundy na zdjecie, po przekroczeniu STOP; kod nie ma sciezki zerowania"
+}
