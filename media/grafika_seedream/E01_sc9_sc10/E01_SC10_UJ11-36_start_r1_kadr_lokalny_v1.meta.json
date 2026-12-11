@@ -1,0 +1,31 @@
+{
+  "zadanie": "UJ11-36 kadr lokalny: Aga sama od piersi, Vera poza kadrem (0 USD)",
+  "status": "KANDYDAT",
+  "skrypt": "kadr_lokalny_UJ11-36.py",
+  "wejscie": "E01_SC10_UJ11-36_start_r1.png",
+  "wejscie_sha256": "62c8226839feec91f8992311a9d4f72db8687c465a074cde63875c9d849b23ac",
+  "wyjscie": "E01_SC10_UJ11-36_start_r1_kadr_lokalny_v1.png",
+  "wyjscie_sha256": "204d5b2c7aa571ae8edba9f9e004c48ebbf73488e24fae403b534a0474e81a8d",
+  "rozmiar_wejscia": [
+    2560,
+    1440
+  ],
+  "kadr_x0y0x1y1": [
+    1070,
+    480,
+    1970,
+    986
+  ],
+  "rozmiar_wyciecia": [
+    900,
+    506
+  ],
+  "skala": 2.8444,
+  "skalowanie": "Lanczos",
+  "wyostrzenie": "UnsharpMask {\"radius\": 1.0, \"percent\": 30, \"threshold\": 3}",
+  "rozdzielczosc_wyjscia": [
+    2560,
+    1440
+  ],
+  "koszt_usd": 0
+}
