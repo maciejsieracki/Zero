@@ -2243,3 +2243,8 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-354 — Akceptacja poprawek sceny 9; priorytet (2026-12-11)
 - **Słowa właściciela:** „Okej, akceptuję poprawki do Dziewiątki, na tym się skup teraz.”
 - **ODCZYT ORKIESTRATORA (do sprostowania):** zgoda na punkty 1–6 listy z odpowiedzi „poprawki sceny 9”: (1) trzy ujęcia wydruku (plan ogólny, zbliżenie na nazwisko, zbliżenie na przypis), tekst jako lokalna warstwa; (2) czytelniejsze chowanie wydruku (jedna kartka, nie cały stos); (3) zdjęcie w telefonie: wnuczki zamiast córek (płatna klatka, koszt zgłoszę po generacji); (4) wyczyszczenie klatki napisu „Aga” ok. 31 s; (5) ekran laptopa UJ13-02 v2 do końcowej kontroli; (6) dźwięk: muzyka nadal jako P3 bez odpowiedzi — nie dodaję muzyki. Teksty sceny 9 bez zmian (ECHO-353). Scena 9 ma priorytet; sceny 7 v9 i 8 (P5) kończą bieżące zadania.
+
+## ECHO-355 — P8: przypisanie modeli językowych do ról (2026-12-11)
+- **Słowa właściciela (czat):** „Do ewaluatora możesz przypisać opus pięć i pół. Tak samo jak do Final Control, a operator i obrona idzie na Sonet.” Nazwy modeli podane w czacie (w repozytorium nie zapisuję identyfikatorów modeli, zgodnie z zasadą projektu).
+- **Decyzja:** Evaluator i Final Control — model wyższej klasy wskazany przez właściciela; Operator i „obrona” (rola obrońcy/wykonawcy poprawek) — model standardowy wskazany przez właściciela. Obowiązuje od następnych zleceń; już trwające zadania kończą się na dotychczasowym modelu. ODCZYT ORKIESTRATORA: „obrona” = agent broniący/naprawiający wytwór po werdykcie (jeśli chodziło o coś innego — do sprostowania). Orkiestrator (ja) pozostaje na modelu sesji.
+- **Wykonanie:** parametr modelu w każdym nowym zleceniu Evaluatora i Final Control; wpis do WYBORY_TRWALE.md (bez identyfikatorów).
