@@ -1,0 +1,534 @@
+{
+ "dlugosci": {
+  "obraz_s": 77.041667,
+  "audio_s": 77.042,
+  "klatek": 1849,
+  "kontener_s": 77.042,
+  "roznica_ms": -0.3,
+  "rozmiar_MB": 10.53,
+  "wideo": "854x480 24/1",
+  "audio": "48000 Hz, 2 kan."
+ },
+ "ebur128": {
+  "I_LUFS": -24.2,
+  "LRA": 17.2,
+  "TP_dBTP": -3.4
+ },
+ "przestery": {
+  "probki_ge_0_999": 0,
+  "szczyt_probki_dBFS": -3.4
+ },
+ "lag_film_vs_miks_ms": 0,
+ "mowa_lufs": {
+  "sciezka_mowy_stereo_rownowaznik": -20.09,
+  "dzwiek_filmu_na_oknach_mowy": -20.0,
+  "cel": "-20,5 +-1 (ECHO-199); kwestie z korekta -1,5 dB (cicho): 003, 008"
+ },
+ "kwestie_poziomy": [
+  {
+   "id": "E01-S06-001",
+   "I_LUFS_stereo": -20.5,
+   "TP_dBTP": -7.6
+  },
+  {
+   "id": "E01-S06-002",
+   "I_LUFS_stereo": -20.5,
+   "TP_dBTP": -3.6
+  },
+  {
+   "id": "E01-S06-003",
+   "I_LUFS_stereo": -22.0,
+   "TP_dBTP": -7.3
+  },
+  {
+   "id": "E01-S06-004",
+   "I_LUFS_stereo": -20.5,
+   "TP_dBTP": -6.3
+  },
+  {
+   "id": "E01-S06-005",
+   "I_LUFS_stereo": -20.5,
+   "TP_dBTP": -6.0
+  },
+  {
+   "id": "E01-S06-006",
+   "I_LUFS_stereo": -20.5,
+   "TP_dBTP": -4.5
+  },
+  {
+   "id": "E01-S06-007",
+   "I_LUFS_stereo": -20.5,
+   "TP_dBTP": -3.5
+  },
+  {
+   "id": "E01-S06-008",
+   "I_LUFS_stereo": -21.7,
+   "TP_dBTP": -6.2
+  }
+ ],
+ "kolejnosc": {
+  "oczekiwana": [
+   "E01-S06-001",
+   "E01-S06-002",
+   "E01-S06-003",
+   "E01-S06-004",
+   "E01-S06-005",
+   "E01-S06-006",
+   "E01-S06-007",
+   "E01-S06-008"
+  ],
+  "liczba_odcinkow_mowy_w_stemie": 16,
+  "odcinki_s": [
+   [
+    5.37,
+    5.93
+   ],
+   [
+    6.18,
+    6.87
+   ],
+   [
+    7.0,
+    7.78
+   ],
+   [
+    8.26,
+    8.87
+   ],
+   [
+    17.62,
+    18.84
+   ],
+   [
+    27.75,
+    28.18
+   ],
+   [
+    34.04,
+    34.7
+   ],
+   [
+    35.13,
+    35.99
+   ],
+   [
+    45.81,
+    46.25
+   ],
+   [
+    47.19,
+    50.36
+   ],
+   [
+    50.8,
+    52.08
+   ],
+   [
+    52.49,
+    53.32
+   ],
+   [
+    55.75,
+    56.83
+   ],
+   [
+    57.17,
+    57.99
+   ],
+   [
+    58.29,
+    58.84
+   ],
+   [
+    59.25,
+    60.33
+   ]
+  ],
+  "kwestie_rosnaco": true,
+  "bez_nakladania": true
+ },
+ "przerwy_kwestii_s": [
+  8.75,
+  8.91,
+  5.87,
+  9.89,
+  0.97,
+  2.44,
+  0.38
+ ],
+ "luki_ponizej_-50dBFS_ge_0_3s": [],
+ "volumedetect": {
+  "mean_dB": -29.3,
+  "max_dB": -3.4
+ },
+ "synchronizacja_ust": [
+  {
+   "id": "E01-S06-001",
+   "ujecie": "UJ9-02",
+   "poczatek_mowy_s": 5.378,
+   "kotwica_druga_fraza": false,
+   "koniec_mowy_s": 8.878,
+   "poczatek_ruchu_ust_w_filmie_s": 5.395,
+   "roznica_start_s": -0.017
+  },
+  {
+   "id": "E01-S06-002",
+   "ujecie": "UJ9-04",
+   "poczatek_mowy_s": 17.627,
+   "kotwica_druga_fraza": false,
+   "koniec_mowy_s": 18.837,
+   "poczatek_ruchu_ust_w_filmie_s": 17.644,
+   "roznica_start_s": -0.017
+  },
+  {
+   "id": "E01-S06-003",
+   "ujecie": "UJ9-06",
+   "poczatek_mowy_s": 27.75,
+   "kotwica_druga_fraza": false,
+   "koniec_mowy_s": 28.16,
+   "poczatek_ruchu_ust_w_filmie_s": 27.767,
+   "roznica_start_s": -0.017
+  },
+  {
+   "id": "E01-S06-004",
+   "ujecie": "UJ9-07",
+   "poczatek_mowy_s": 34.033,
+   "kotwica_druga_fraza": false,
+   "koniec_mowy_s": 35.943,
+   "poczatek_ruchu_ust_w_filmie_s": 33.383,
+   "roznica_start_s": 0.65
+  },
+  {
+   "id": "E01-S06-005",
+   "ujecie": "UJ9-09",
+   "poczatek_mowy_s": 45.833,
+   "kotwica_druga_fraza": false,
+   "koniec_mowy_s": 46.223,
+   "poczatek_ruchu_ust_w_filmie_s": 45.85,
+   "roznica_start_s": -0.017
+  },
+  {
+   "id": "E01-S06-007",
+   "ujecie": "UJ9-11/12",
+   "poczatek_mowy_s": 55.748,
+   "kotwica_druga_fraza": false,
+   "koniec_mowy_s": 57.948,
+   "poczatek_ruchu_ust_w_filmie_s": 55.765,
+   "roznica_start_s": -0.017
+  },
+  {
+   "id": "E01-S06-008",
+   "ujecie": "UJ9-13",
+   "poczatek_mowy_s": 59.258,
+   "kotwica_druga_fraza": true,
+   "koniec_mowy_s": 60.238,
+   "poczatek_ruchu_ust_w_filmie_s": 59.27,
+   "roznica_start_s": -0.012
+  }
+ ],
+ "usta_vs_mowa_006": {
+  "metoda": "mowa (frazy z osi v7) vs usta otwarte (okna), tolerancja 0,2 s; \"przy zamknietych\" = brak otwartych ust w +-0,2 s",
+  "okna_ust_film_s": [
+   [
+    48.25,
+    49.4
+   ],
+   [
+    50.5,
+    51.47
+   ],
+   [
+    52.65,
+    53.25
+   ]
+  ],
+  "frazy_mowy_s": [
+   [
+    47.192,
+    50.302
+   ],
+   [
+    50.792,
+    51.812
+   ],
+   [
+    52.502,
+    53.312
+   ]
+  ],
+  "widoczna_Marta_s": [
+   [
+    46.5,
+    47.167
+   ],
+   [
+    48.083,
+    49.667
+   ],
+   [
+    50.75,
+    51.458
+   ],
+   [
+    51.917,
+    53.708
+   ]
+  ],
+  "v4": {
+   "widoczne_s": 4.75,
+   "mowa_przy_widocznej_Marcie_s": 3.05,
+   "mowa_przy_zamknietych_ustach_s": 0.06,
+   "usta_otwarte_widoczne_s": 2.45,
+   "usta_otwarte_bez_mowy_s": 0.0
+  },
+  "v3_cala_006_widoczna": {
+   "widoczne_s": 7.21,
+   "mowa_przy_widocznej_Marcie_s": 4.94,
+   "mowa_przy_zamknietych_ustach_s": 1.7,
+   "usta_otwarte_widoczne_s": 2.72,
+   "usta_otwarte_bez_mowy_s": 0.09
+  },
+  "wstawki_s": [
+   [
+    47.1667,
+    48.0833,
+    "Tomek UJ9-11-12 126-148"
+   ],
+   [
+    49.6667,
+    50.5,
+    "Tomek UJ9-11-12 148-168"
+   ],
+   [
+    50.5,
+    50.75,
+    "Tomek UJ9-11-12 161-167 od tylu"
+   ],
+   [
+    51.4583,
+    51.9167,
+    "Tomek UJ9-11-12 128-139 od tylu"
+   ]
+  ]
+ },
+ "poczatek_koniec_dzwieku": {
+  "rms_poczatek_dBFS_co_0_25s": [
+   -56.9,
+   -52.2,
+   -51.7,
+   -50.7,
+   -49.5,
+   -48.9,
+   -47.7,
+   -47.4
+  ],
+  "rms_koniec_dBFS_co_0_25s": [
+   [
+    74.04,
+    -51.6
+   ],
+   [
+    74.29,
+    -52.3
+   ],
+   [
+    74.54,
+    -51.5
+   ],
+   [
+    74.79,
+    -46.4
+   ],
+   [
+    75.04,
+    -51.8
+   ],
+   [
+    75.29,
+    -51.9
+   ],
+   [
+    75.54,
+    -51.8
+   ],
+   [
+    75.79,
+    -51.5
+   ],
+   [
+    76.04,
+    -52.1
+   ],
+   [
+    76.29,
+    -51.8
+   ],
+   [
+    76.54,
+    -52.4
+   ],
+   [
+    76.79,
+    -58.2
+   ]
+  ],
+  "min_rms_ostatnie_2s_bez_ostatnich_0_35s": -52.2,
+  "min_rms_pierwsza_1s": -56.9
+ },
+ "rytm": {
+  "zblizenia_Marty_z_telefonem_s": [
+   [
+    "UJ9-05",
+    19.6667,
+    25.25,
+    5.58
+   ],
+   [
+    "UJ9-06",
+    25.25,
+    32.5833,
+    7.33
+   ],
+   [
+    "UJ9-07",
+    32.5833,
+    38.5833,
+    6.0
+   ]
+  ],
+  "przerwa_002_003_s": 8.91,
+  "dlugosc_sceny_s": 77.0417
+ },
+ "linia_001": {
+  "ciecie_na_Marte_s": 7.6667,
+  "fraza1_mowa_s": [
+   5.378,
+   7.798
+  ],
+  "numer_trzy_s": [
+   8.258,
+   8.878
+  ],
+  "ciemne_piksle_ust_proc_ostatnie_8_klatek_UJ9_02": [
+   2.6,
+   8.6,
+   9.1,
+   8.3,
+   6.5,
+   2.5,
+   2.3,
+   0.0
+  ],
+  "ujecie_po_ciecieniu": "UJ9-03"
+ },
+ "szwy": [
+  {
+   "ujecie": "UJ9-02",
+   "start_s": 3.7083,
+   "roznica_klatek_na_szwie": 56.3,
+   "roznica_w_ujeciu": 2.1
+  },
+  {
+   "ujecie": "UJ9-03",
+   "start_s": 7.6667,
+   "roznica_klatek_na_szwie": 67.0,
+   "roznica_w_ujeciu": 1.0
+  },
+  {
+   "ujecie": "UJ9-04",
+   "start_s": 14.6667,
+   "roznica_klatek_na_szwie": 35.5,
+   "roznica_w_ujeciu": 2.0
+  },
+  {
+   "ujecie": "UJ9-05",
+   "start_s": 19.6667,
+   "roznica_klatek_na_szwie": 42.7,
+   "roznica_w_ujeciu": 0.1
+  },
+  {
+   "ujecie": "UJ9-06",
+   "start_s": 25.25,
+   "roznica_klatek_na_szwie": 69.7,
+   "roznica_w_ujeciu": 0.1
+  },
+  {
+   "ujecie": "UJ9-07",
+   "start_s": 32.5833,
+   "roznica_klatek_na_szwie": 76.0,
+   "roznica_w_ujeciu": 1.2
+  },
+  {
+   "ujecie": "UJ9-08",
+   "start_s": 38.5833,
+   "roznica_klatek_na_szwie": 39.3,
+   "roznica_w_ujeciu": 1.4
+  },
+  {
+   "ujecie": "UJ9-09",
+   "start_s": 43.5833,
+   "roznica_klatek_na_szwie": 60.0,
+   "roznica_w_ujeciu": 1.1
+  },
+  {
+   "ujecie": "UJ9-10",
+   "start_s": 46.5,
+   "roznica_klatek_na_szwie": 52.2,
+   "roznica_w_ujeciu": 0.1
+  },
+  {
+   "ujecie": "UJ9-11/12",
+   "start_s": 53.7083,
+   "roznica_klatek_na_szwie": 63.0,
+   "roznica_w_ujeciu": 1.4
+  },
+  {
+   "ujecie": "UJ9-13",
+   "start_s": 58.9167,
+   "roznica_klatek_na_szwie": 58.6,
+   "roznica_w_ujeciu": 0.1
+  },
+  {
+   "ujecie": "UJ9-14",
+   "start_s": 62.7083,
+   "roznica_klatek_na_szwie": 35.2,
+   "roznica_w_ujeciu": 0.7
+  },
+  {
+   "ujecie": "UJ9-15",
+   "start_s": 68.7083,
+   "roznica_klatek_na_szwie": 62.8,
+   "roznica_w_ujeciu": 1.4
+  },
+  {
+   "ujecie": "UJ9-16",
+   "start_s": 72.7083,
+   "roznica_klatek_na_szwie": 68.4,
+   "roznica_w_ujeciu": 0.1
+  },
+  {
+   "ujecie": "UJ9-17",
+   "start_s": 73.7083,
+   "roznica_klatek_na_szwie": 65.1,
+   "roznica_w_ujeciu": 0.8
+  }
+ ],
+ "kolejnosc_ujec": [
+  "UJ9-01",
+  "UJ9-02",
+  "UJ9-03",
+  "UJ9-04",
+  "UJ9-05",
+  "UJ9-06",
+  "UJ9-07",
+  "UJ9-08",
+  "UJ9-09",
+  "UJ9-10",
+  "UJ9-11/12",
+  "UJ9-13",
+  "UJ9-14",
+  "UJ9-15",
+  "UJ9-16",
+  "UJ9-17"
+ ]
+}
