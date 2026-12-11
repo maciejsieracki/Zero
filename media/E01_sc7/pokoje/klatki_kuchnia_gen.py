@@ -63,13 +63,13 @@ ZLEC = {
   'neg_extra': 'round table, dining chairs, sink, hutch on the left, fridge on the right, window on the back wall'},
  'W2': {'refs': [M10, CROP['W2']], 'tekst': STYL +
   'CAMERA LOOKS AT WALL W2 (right wall), standing near the opposite left wall. Use the attached images as the exact room: same furniture, same colours, same style, only a wider and more distant view. '
-  'LEFT TO RIGHT ALONG THE RIGHT WALL W2: (1) at the left end the tall wooden hutch with open shelves of folded linen standing in the corner with the back wall; '
-  '(2) right of it one window with a white sheer curtain on its left and a dark brown drape on its right, daylight, a view of tiled roofs and old apartment buildings; '
-  '(3) under the window a white sink with a steel tap on a wooden cabinet, a crock of wooden spoons and a soap bottle beside it; (4) at the right end a steel waste bin. '
+  'LEFT TO RIGHT ALONG THE RIGHT WALL W2: (1) at the left end plain ochre plaster up to the corner with the back wall, NO hutch and NO cupboard on this wall; '
+  '(2) one window with a white sheer curtain on its left and a dark brown drape on its right, daylight, a view of old apartment buildings and rooftops; '
+  '(3) under the window a white sink with a steel tap on a wooden cabinet, a crock of wooden spoons and a soap bottle beside it; the wall above the worktop and around the sink is plain painted ochre plaster, NO wall tiles and NO tile backsplash anywhere; (4) at the right end a steel waste bin. '
   'IN FRONT OF THE WALL on the parquet: a round wooden table with a plate, a mug and a few sheets of paper, and exactly three wooden chairs around it, a patterned rug beside it. '
-  'LEFT EDGE strip = back wall W1: only a narrow strip of plain ochre plaster with the edge of the doorway frame. RIGHT EDGE strip = front wall W3: plain ochre plaster only, nothing on it. '
+  'LEFT EDGE strip = back wall W1: only a very narrow strip of plain ochre plaster, nothing standing in front of it. RIGHT EDGE strip = front wall W3: plain ochre plaster only, nothing on it. '
   'W2 DOES NOT HAVE (NOT): no door, no fridge, no stove, no picture, no high chair, no second window. The room is EMPTY: no people. ',
-  'neg_extra': 'door, fridge, stove, four chairs, second window'},
+  'neg_extra': 'door, fridge, stove, four chairs, second window, hutch, tall wooden cupboard, linen shelves, tiles, tiled backsplash'},
  'W4': {'refs': [M10, CROP['W4']], 'tekst': STYL +
   'CAMERA LOOKS AT WALL W4 (left wall), standing near the opposite right wall. Use the attached images as the exact room: same furniture, same colours, same style, only a wider and more distant view. '
   'LEFT TO RIGHT ALONG THE LEFT WALL W4: (1) at the left end a grey-black electric stove with spiral burners and a white oven door, a black kettle and a pot with a lid on the burners; '

@@ -1,0 +1,11 @@
+{
+ "id": "KUCHNIA_UJ8-28_START_gen_r1_lokalny_v1",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "zrodlo": "KUCHNIA_UJ8-28_START_gen_r1.png",
+ "zrodlo_sha256": "cd14b3326ea9059d4dc7891665711815306dc592a7064458e2a678a34c4ded2b",
+ "wynik_sha256": "fd93169d20280d8a5c6872f60b5b5071c36128daeebfd95d3270162c7f1588e2",
+ "koszt_USD": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_kuchnia_lokalny_r2.py",
+ "opis": "UJ8-28: bez plytek na W4, polka z deskami i miska z KUCHNIA_W1_gen_r2, garnek na lodowce (z prawej strony kosza, bo lewe miejsce zaslania glowa Very)",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

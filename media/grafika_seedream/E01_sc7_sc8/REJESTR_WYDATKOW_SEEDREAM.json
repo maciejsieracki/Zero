@@ -3818,6 +3818,20 @@
    "plik": "media/E01_sc7/pokoje/KUCHNIA_UJ8-28_START_gen_r1.png",
    "wejscia": 6,
    "uwaga": "ECHO-372; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "KUCHNIA_W2_gen_r2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc7-KLATKI-KUCHNIA",
+   "tryb": "od_nowa_z_referencjami",
+   "status": "ok",
+   "runda": 2,
+   "sha256": "f3d9e8342b25cfc12f9b80f17bcbd6b994658892d6d7c37f909139e3355ca5c4",
+   "czas": "2026-12-11 23:09:36",
+   "usd": 0.051,
+   "plik": "media/E01_sc7/pokoje/KUCHNIA_W2_gen_r2.png",
+   "wejscia": 2,
+   "uwaga": "ECHO-372; kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }

@@ -1,0 +1,11 @@
+{
+ "id": "KUCHNIA_W2_gen_r2_lokalny_v1",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "zrodlo": "KUCHNIA_W2_gen_r2.png",
+ "zrodlo_sha256": "f3d9e8342b25cfc12f9b80f17bcbd6b994658892d6d7c37f909139e3355ca5c4",
+ "wynik_sha256": "d5419c0052d3de011b0b736c3125a0e93e5fbec1b2f2272590932c1b7a8dabac",
+ "koszt_USD": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_kuchnia_lokalny_r2.py",
+ "opis": "W2 r2: zamalowany waski pas plytek za zlewem (plytek NIE MA w kuchni, BG-006/EVAL)",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}

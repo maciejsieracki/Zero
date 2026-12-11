@@ -1,0 +1,11 @@
+{
+ "id": "KUCHNIA_W4_gen_r1_lokalny_v1",
+ "typ": "retusz lokalny (0 USD, bez generacji)",
+ "zrodlo": "KUCHNIA_W4_gen_r1.png",
+ "zrodlo_sha256": "52a6eee08a770ba778ab5330cf974af185214e6ec8fc9d7e713cb93cefcc33ac",
+ "wynik_sha256": "f7c5d27ab16316f79cbc28f784d9e6f17f01a6a8ce62198a76ca644f19292373",
+ "koszt_USD": 0,
+ "skrypt": "media/E01_sc7/pokoje/klatki_kuchnia_lokalny_r2.py",
+ "opis": "W4: przod kuchenki ciemnoszary (BG-006); krzesele dzieciece z KUCHNIA_W1_gen_r2 dolozone przy scianie W1 (prawy skraj)",
+ "uwaga": "niezatwierdzone do czasu niezaleznego EVAL i FC (ECHO-314)"
+}
