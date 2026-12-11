@@ -10,3 +10,15 @@ Sprawdzone samodzielnie na wytworze.
 6. Macierz DIFF RAZEM = 0, skan kod 0.
 
 Akcja: poprawić trzy prompty, oznaczyć stary PDF nieaktualnym.
+
+## Runda 2
+
+Werdykt: Z ZASTRZEŻENIEM. Sprawdzone samodzielnie na wytworze.
+
+- G-VERA-P2, G-VERA-P3, G-AGA-MALA: Native Polish (instrukcja i kwestie.txt). OK.
+- Szept Very (G-VERA-DZIS, sc. 1, ECHO-109): Native Norwegian dozwolone.
+- G-VERA-P1: "Native Norwegian, speaking Polish" to akcent w polskim (SC L190), nie sc. 1; mowa polska, OK.
+- Zastrzeżenie: G-VERA-P4 ("Moje.", ECHO-319: po polsku) nadal ma prompt "Native Norwegian" (instrukcja l. 174, kwestie l. 176). Jedno słowo; poprawić przy odsłuchu, bez nowej rundy.
+- Parsery 150/150, testy 201 OK bez sieci. Macierz DIFF RAZEM = 0, skan kod 0.
+- NIEAKTUALNE.txt wskazuje e01_audiobook_jezyk7.pdf; stary PDF nietknięty. Kopie _jezyk8 są.
+- Licznik r1, r2, r3 zgodny; limit, bez dalszych rund operatora.
