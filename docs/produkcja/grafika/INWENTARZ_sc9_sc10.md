@@ -131,7 +131,7 @@ BV1–BV4 dodatkowo wymagają akceptacji właściciela przed jakąkolwiek klatk�
 | sc. 10 | 45 | 2 | 47 | 0 | 1 | 17 | 9 | 20 |
 | **Razem** | 64 | 3 | 67 | 7 | 1 | 28 | 9 | 22 |
 
-CZEKA: 1 klatka sc. 10 (UJ11-08a: bez K2 wg Q105 = B; v1 odrzucona, próba 1/3). Po fali 3B r1 pozostałe klatki zależne od K1/K3 mają obraz v1 (KANDYDAT albo ODRZUCONA). UJ10-07 START: v1 FAIL w EVAL, v2 (r2c) odrzucona, v3 (r3) KANDYDAT z zastrzeżeniem. Stan po fali 2A r3.
+CZEKA: 1 klatka sc. 10 (UJ11-08a: bez K2 wg Q105 = B; v1 odrzucona, v2 kandydat z zastrzeżeniem, próba 2/3). Po fali 3B r1 pozostałe klatki zależne od K1/K3 mają obraz v1 (KANDYDAT albo ODRZUCONA). UJ10-07 START: v1 FAIL w EVAL, v2 (r2c) odrzucona, v3 (r3) KANDYDAT z zastrzeżeniem. Stan po fali 2A r3.
 
 Podział 22 wstrzymanych klatek: 20 czeka na BV1–BV4 (UJ11-26…44 z UJ11-35 KONIEC), 2 na FA (UJ13-07, UJ13-09). Klatka KANDYDAT: UJ11-25 START.
 
@@ -162,6 +162,8 @@ Bazy: 13, z tego KANDYDAT 5 (BT1, BT2, BT3 v1; K1 v2, K3 v2), ODRZUCONA/BLOCK 3 
 **Fala 3B, runda 3b (2026-12-11, ostatnia dla UJ11-11):** UJ11-11 v3, jedna próba (`fala3_klatki_b_r3b.py`, 5.5, wycinek K1 ze zlewem, poprawka z `EVAL_FALA3B_UJ11-11_r2.md`), plik `E01_SC10_UJ11-11_start_v3.png`, v1/v2 nietknięte. Wg Operatora KANDYDAT z zastrzeżeniem (kadr szeroki, tło ostre). Oceny: `OCENA_FALA3_KLATKI_B_r3b.md`. Koszt 0,059 USD z limitu 0,15; razem w projekcie 5,896 USD z 7. Wyczerpane 3 z 3 rund; przyjęcie: Evaluator i FC.
 
 **Q105/Q106 (2026-12-11, ECHO-276/277):** `fala_q105_q106.py`, Seedream 5.5, po jednej próbie, 0,126 USD (A 0,051, B 0,075; razem w projekcie 6,081 USD z 7). A: nowa referencja pokoju Very `E01_SC09_BAZA_widok_od_drzwi_v4_pas.png` (nowe wejście w temacie FALA1-BAZY, B1 3/3 zachowane, B1/B2 nie generowane): ODRZUCONA. B: UJ11-08a START v1 bezpośrednio z UJ8-30 (bez K2): ODRZUCONA (próba 1/3). Liczby stanów baz i klatek bez zmian (UJ11-08a: CZEKA → ODRZUCONA, patrz tabela). Oceny: `OCENA_FALA_Q105_Q106.md`.
+
+**Q105/Q106, próba 2 (2026-12-11, ECHO-276/277):** `fala_q105_q106_r2.py`, Seedream 5.5, po jednej próbie, 0,110 USD (A 0,051, B 0,059; razem w projekcie 6,191 USD z 7). A: lokalnie (0 USD) zmodyfikowana referencja `ref_pochodne/M17_widok_W_pas_pusty.png` (skrypt `ref_pochodne/przygotuj_widok_W_pas.py`: bez stolika, lampy, skrzyni, skrócone biurko) + M17 glowny, `E01_SC09_BAZA_widok_od_drzwi_v5_pas.png`: KANDYDAT z zastrzeżeniem (prawa strona pokoju pusta, pas przy kotarze węższy niż 1 m); Q106 próba 2 (B1 3/3 bez zmian; B1/B2 nie generowane). B: UJ11-08a START v2 (tylko UJ8-30 i twarz Agi, kuchnia słownie) `E01_SC10_UJ11-08a_start_v2.png`: KANDYDAT z zastrzeżeniem (kadr średni, jedna lodówka, jedna postać; kuchnia odbiega od K1), próba 2/3. Oceny: `OCENA_FALA_Q105_Q106_r2.md`.
 
 Bilans przed aktualizacją (runda 2 PRZYG): klatki GOTOWA 1, WSTRZYMANA 66; bazy GOTOWE 3, WSTRZYMANE 10.
 

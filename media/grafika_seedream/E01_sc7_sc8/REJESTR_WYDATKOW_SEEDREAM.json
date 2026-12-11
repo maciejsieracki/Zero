@@ -1400,6 +1400,34 @@
    "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-08a_start_v1.png",
    "wejscia": 5,
    "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "B1_v5_zmodyfikowana_ref",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA1-BAZY",
+   "runda": "Q105-Q106-r2",
+   "tryb": "zmodyfikowana_ref_widok_W_pusty_pas_Q106_proba2",
+   "status": "ok",
+   "sha256": "556dd7d9ec340bc730b173a412e3b5a2071f8fe027db8fa0ed21cbbad19f6c1d",
+   "czas": "2026-12-11 03:34:11",
+   "usd": 0.051,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC09_BAZA_widok_od_drzwi_v5_pas.png",
+   "wejscia": 2,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ11-08a_START_v2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc9-sc10-FALA0",
+   "runda": "Q105-Q106-r2",
+   "tryb": "UJ8-30_i_twarz_Agi_kuchnia_slownie_proba2",
+   "status": "ok",
+   "sha256": "2e9d9ccd488e2efd30553b6019add1ffa616bc6e3d080ae87e98cb3b80bf4a6e",
+   "czas": "2026-12-11 03:34:36",
+   "usd": 0.059,
+   "plik": "media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-08a_start_v2.png",
+   "wejscia": 3,
+   "uwaga": "kwota wg cennika (obraz + wejscia), nie wg rachunku dostawcy"
   }
  ]
 }
