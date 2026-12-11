@@ -1,0 +1,23 @@
+{
+  "wejscie": "E01_SC10_UJ11-23_start_v3.png",
+  "wejscie_sha256": "21fe2d31f51e6819c726f6679274c737f7fa200e1f8eefc23bf9f2739da99c2d",
+  "wyjscie": "E01_SC10_UJ11-23_start_v3_kadr.png",
+  "wyjscie_sha256": "6e562bc27f1cdba9d39b2154bf3e5b2ab5768cc51b794821e205fe811b4fda2e",
+  "rozmiar_wejscia": [
+    2560,
+    1440
+  ],
+  "kadr_x0y0x1y1": [
+    725,
+    330,
+    1925,
+    1005
+  ],
+  "rozdzielczosc_wyjscia": [
+    1200,
+    675
+  ],
+  "skalowanie": "brak",
+  "proporcje": 1.7778,
+  "koszt_usd": 0
+}
