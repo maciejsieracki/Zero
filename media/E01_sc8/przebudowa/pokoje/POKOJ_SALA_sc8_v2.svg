@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 840" width="1300" height="840" font-family="Arial, Helvetica, sans-serif">
+<title>Rzut z góry: sala dyspozytorska PSE (scena 8), wersja 2, układ równoległy</title>
+<desc>Schemat sali: ściany W1 (północ, telebim), W2 (wschód, okna), W3 (południe, drzwi i okno wewnętrzne), W4 (zachód, przegroda); pięć równoległych rzędów biurek, Marta w rzędzie 4, kamery K0..K3.</desc>
+<rect width="1300" height="840" fill="#ffffff"/>
+<text x="30" y="36" font-size="20" font-weight="bold" fill="#222">POKÓJ SALA PSE, scena 8: rzut z góry v2 (układ RÓWNOLEGŁY wg klatek 0–3 s; północ u góry)</text>
+<text x="30" y="58" font-size="12" font-weight="normal" fill="#555">Wymiary względne (szacunek z klatek i kart, nie pomiar). 1 m = 50 px. Status v2 (po EVAL_PLAN v1): po operatorze, niezatwierdzone (0 USD, bez generowania). Biurka tylko w prostych rzędach, bez L.</text>
+<rect x="60.0" y="100.0" width="700.0" height="625.0" fill="#f4efe4" stroke="#222" stroke-width="4" />
+<rect x="230.0" y="120.0" width="60.0" height="605.0" fill="#e3e6ea" stroke="#9aa" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="260.0" y="410.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#456" transform="rotate(-90 260.0 410.0)">przejście środkowe (kanały kablowe)</text>
+<rect x="220.0" y="100.0" width="330.0" height="15.0" fill="#9ccf9c" stroke="#2f5a2f" stroke-width="2" />
+<text x="385.0" y="87.5" font-size="11" text-anchor="middle" font-weight="bold" fill="#2f5a2f">telebim 6,6 m: ZIELONA mapa Polski, białe linie sieci</text>
+<rect x="185.0" y="100.0" width="20.0" height="15.0" fill="#333" stroke="#000" stroke-width="1" />
+<rect x="565.0" y="100.0" width="20.0" height="15.0" fill="#333" stroke="#000" stroke-width="1" />
+<text x="195.0" y="94.0" font-size="9" text-anchor="middle" font-weight="normal" fill="#222">głośnik</text>
+<text x="575.0" y="94.0" font-size="9" text-anchor="middle" font-weight="normal" fill="#222">głośnik</text>
+<rect x="85.0" y="105.0" width="50.0" height="30.0" fill="#9aa3ab" stroke="#444" stroke-width="1.5" />
+<text x="110.0" y="147.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#222">szafa 2-drz.</text>
+<circle cx="155.0" cy="120.0" r="9" fill="#5a9a4a" stroke="#2f5a2f"/>
+<circle cx="605.0" cy="120.0" r="9" fill="#5a9a4a" stroke="#2f5a2f"/>
+<text x="155.0" y="142.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#222">roślina</text>
+<text x="605.0" y="142.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#222">roślina</text>
+<text x="385.0" y="175.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#777">wolny pas podłogi pod telebimem</text>
+<rect x="757.0" y="145.0" width="6" height="45.0" fill="#bfe3ff" stroke="#356" stroke-width="1"/>
+<rect x="757.0" y="197.5" width="6" height="45.0" fill="#bfe3ff" stroke="#356" stroke-width="1"/>
+<rect x="757.0" y="250.0" width="6" height="45.0" fill="#bfe3ff" stroke="#356" stroke-width="1"/>
+<rect x="757.0" y="302.5" width="6" height="45.0" fill="#bfe3ff" stroke="#356" stroke-width="1"/>
+<rect x="757.0" y="355.0" width="6" height="45.0" fill="#bfe3ff" stroke="#356" stroke-width="1"/>
+<rect x="757.0" y="407.5" width="6" height="45.0" fill="#bfe3ff" stroke="#356" stroke-width="1"/>
+<rect x="757.0" y="460.0" width="6" height="45.0" fill="#bfe3ff" stroke="#356" stroke-width="1"/>
+<text x="782.5" y="350.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#245" transform="rotate(90 782.5 350.0)">W2 okna zewnętrzne (rząd dużych okien, 7 skrzydeł)</text>
+<rect x="135.0" y="721.0" width="225.0" height="8.0" fill="#cfeaf5" stroke="#356" stroke-width="1.5" />
+<rect x="390.0" y="720.0" width="60.0" height="10.0" fill="#bfe3ff" stroke="#222" stroke-width="2" />
+<text x="247.5" y="742.5" font-size="10" text-anchor="middle" font-weight="normal" fill="#222">okno wewnętrzne (długie)</text>
+<text x="420.0" y="742.5" font-size="10" text-anchor="middle" font-weight="normal" fill="#222">szklane drzwi</text>
+<rect x="55.0" y="230.0" width="10.0" height="325.0" fill="#d9efe3" stroke="#356" stroke-width="1.5" />
+<text x="32.5" y="390.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#245" transform="rotate(-90 32.5 390.0)">W4 szklana przegroda (sąsiednie pomieszczenie)</text>
+<rect x="300.0" y="210.0" width="370.0" height="40.0" fill="#7c8791" stroke="#333" stroke-width="1.5" />
+<rect x="105.0" y="210.0" width="110.0" height="40.0" fill="#7c8791" stroke="#333" stroke-width="1.5" />
+<text x="695.0" y="235.0" font-size="10" text-anchor="start" font-weight="bold" fill="#333">rząd 1</text>
+<rect x="330.0" y="211.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="420.0" y="211.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="510.0" y="211.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="600.0" y="211.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="125.0" y="211.0" width="35.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="170.0" y="211.0" width="35.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="300.0" y="300.0" width="370.0" height="40.0" fill="#7c8791" stroke="#333" stroke-width="1.5" />
+<rect x="105.0" y="300.0" width="110.0" height="40.0" fill="#7c8791" stroke="#333" stroke-width="1.5" />
+<text x="695.0" y="325.0" font-size="10" text-anchor="start" font-weight="bold" fill="#333">rząd 2</text>
+<rect x="330.0" y="301.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="420.0" y="301.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="510.0" y="301.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="600.0" y="301.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="125.0" y="301.0" width="35.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="170.0" y="301.0" width="35.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="300.0" y="390.0" width="370.0" height="40.0" fill="#7c8791" stroke="#333" stroke-width="1.5" />
+<rect x="105.0" y="390.0" width="110.0" height="40.0" fill="#7c8791" stroke="#333" stroke-width="1.5" />
+<text x="695.0" y="415.0" font-size="10" text-anchor="start" font-weight="bold" fill="#333">rząd 3</text>
+<rect x="330.0" y="391.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="420.0" y="391.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="510.0" y="391.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="600.0" y="391.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="125.0" y="391.0" width="35.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="170.0" y="391.0" width="35.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="300.0" y="480.0" width="370.0" height="40.0" fill="#7c8791" stroke="#333" stroke-width="1.5" />
+<rect x="105.0" y="480.0" width="110.0" height="40.0" fill="#7c8791" stroke="#333" stroke-width="1.5" />
+<text x="695.0" y="505.0" font-size="10" text-anchor="start" font-weight="bold" fill="#333">rząd 4</text>
+<rect x="330.0" y="481.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="420.0" y="481.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="510.0" y="481.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="600.0" y="481.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="125.0" y="481.0" width="35.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="170.0" y="481.0" width="35.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="300.0" y="570.0" width="370.0" height="40.0" fill="#7c8791" stroke="#333" stroke-width="1.5" />
+<rect x="105.0" y="570.0" width="110.0" height="40.0" fill="#7c8791" stroke="#333" stroke-width="1.5" />
+<text x="695.0" y="595.0" font-size="10" text-anchor="start" font-weight="bold" fill="#333">rząd 5</text>
+<rect x="330.0" y="571.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="420.0" y="571.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="510.0" y="571.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="600.0" y="571.0" width="50.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="125.0" y="571.0" width="35.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="170.0" y="571.0" width="35.0" height="5.0" fill="#222" stroke="#000" stroke-width="1" />
+<rect x="300.0" y="480.0" width="90.0" height="40.0" fill="#8f9aa5" stroke="#c00" stroke-width="2.2" />
+<text x="345.0" y="472.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#900">S1 PUSTE (telefon, krzesło odsunięte)</text>
+<rect x="390.0" y="480.0" width="90.0" height="40.0" fill="#a3b6a0" stroke="#1a7a1a" stroke-width="2.6" />
+<text x="435.0" y="469.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#1a5a1a">S2 MARTA</text>
+<rect x="397.5" y="486.0" width="22" height="12" fill="#111"/>
+<text x="387.5" y="492.5" font-size="9" text-anchor="end" font-weight="bold" fill="#a00">aparat Marty</text>
+<circle cx="437.5" cy="532.5" r="13" fill="#222"/>
+<text x="477.5" y="547.5" font-size="9" text-anchor="start" font-weight="normal" fill="#222">krzesło Marty</text>
+<text x="525.0" y="472.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#222">S3 sąsiad (siedzi)</text>
+<text x="615.0" y="472.5" font-size="9" text-anchor="middle" font-weight="normal" fill="#222">S4 operator</text>
+<circle cx="437.5" cy="532.5" r="9" fill="#e2574c" stroke="#800"/>
+<circle cx="250.0" cy="170.0" r="9" fill="#3b6fd4" stroke="#124"/>
+<text x="240.0" y="155.0" font-size="10" text-anchor="end" font-weight="bold" fill="#124">T0 Tomek (0–3,7 s, przy mapie)</text>
+<polyline points="260.0,180.0 260.0,527.5 370.0,527.5" fill="none" stroke="#3b6fd4" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="375.0" cy="527.5" r="9" fill="#3b6fd4" stroke="#124"/>
+<text x="282" y="556" font-size="9" text-anchor="end" font-weight="bold" fill="#124">T1 Tomek ok. 1 m od Marty (N5)</text>
+<circle cx="430.0" cy="522.5" r="9" fill="none" stroke="#e2574c" stroke-width="2.5"/>
+<circle cx="560.0" cy="630.0" r="9" fill="#bbb" stroke="#555"/>
+<text x="560.0" y="655.0" font-size="9" text-anchor="middle" font-weight="normal" fill="#222">R5 operator (biała koszula)</text>
+<circle cx="155.0" cy="630.0" r="9" fill="#bbb" stroke="#555"/>
+<text x="155.0" y="655.0" font-size="9" text-anchor="middle" font-weight="normal" fill="#222">R5 operator z papierami</text>
+<polygon points="355.0,695.0 280.0,404.5 465.0,415.9" fill="#b3261e" fill-opacity="0.10" stroke="#b3261e" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="355.0" cy="695.0" r="7" fill="#b3261e"/>
+<text x="365.0" y="700.0" font-size="10" text-anchor="start" font-weight="bold" fill="#b3261e">K0</text>
+<polygon points="290.0,548.0 373.9,503.4 381.5,573.5" fill="#1b5e20" fill-opacity="0.10" stroke="#1b5e20" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="290" cy="548" r="7" fill="#1b5e20"/>
+<text x="232" y="590" font-size="10" text-anchor="start" font-weight="bold" fill="#1b5e20">K1 (E)</text>
+<polygon points="372.0,552.0 421.6,518.2 432.0,552.1" fill="#6a1b9a" fill-opacity="0.10" stroke="#6a1b9a" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="372" cy="552" r="7" fill="#6a1b9a"/>
+<text x="338" y="590" font-size="10" text-anchor="start" font-weight="bold" fill="#6a1b9a">K2 (E)</text>
+<polygon points="470.0,650.0 390.2,535.0 480.2,510.4" fill="#0b6e8a" fill-opacity="0.10" stroke="#0b6e8a" stroke-width="1" stroke-dasharray="4 3"/>
+<circle cx="470" cy="650" r="7" fill="#0b6e8a"/>
+<text x="395" y="665" font-size="10" text-anchor="start" font-weight="bold" fill="#0b6e8a">K3 (N)</text>
+<rect x="800" y="90" width="470" height="215" rx="4" fill="#eaf5ea" stroke="#1b5e20" stroke-width="1.2"/>
+<text x="810" y="110" font-size="13" font-weight="bold" fill="#1b5e20">JEST (na ścianach)</text>
+<text x="810" y="132" font-size="11.5" font-weight="normal" fill="#222">W1 (N, czołowa): telebim z zieloną mapą Polski, 2 czarne głośniki,</text>
+<text x="810" y="150" font-size="11.5" font-weight="normal" fill="#222">   szara szafa dwudrzwiowa z dwoma uchwytami (lewy róg), 2 rośliny</text>
+<text x="810" y="168" font-size="11.5" font-weight="normal" fill="#222">W2 (E): rząd dużych okien, ciepłe smugi słońca na podłodze,</text>
+<text x="810" y="186" font-size="11.5" font-weight="normal" fill="#222">   w oknie zieleń bez budynków</text>
+<text x="810" y="204" font-size="11.5" font-weight="normal" fill="#222">W3 (S): szklane drzwi (pochwyt pionowy, ZAMKNIĘTE), długie okno</text>
+<text x="810" y="222" font-size="11.5" font-weight="normal" fill="#222">   wewnętrzne obok</text>
+<text x="810" y="240" font-size="11.5" font-weight="normal" fill="#222">W4 (W): szklana przegroda do sąsiedniego pomieszczenia</text>
+<text x="810" y="258" font-size="11.5" font-weight="normal" fill="#222">sufit: kratownice kablowe, kasetonowy klimatyzator; podłoga jasna</text>
+<text x="810" y="276" font-size="11.5" font-weight="normal" fill="#222">płytki, w przejściu środkowym kanały kablowe</text>
+<rect x="800" y="315" width="470" height="200" rx="4" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="810" y="335" font-size="13" font-weight="bold" fill="#b3261e">NIE MA</text>
+<text x="810" y="357" font-size="11.5" font-weight="normal" fill="#222">telefonu ściennego; biurek zawiniętych w L lub ustawionych</text>
+<text x="810" y="375" font-size="11.5" font-weight="normal" fill="#222">   prostopadle do telebimu; biurek ustawionych tyłem do telebimu</text>
+<text x="810" y="393" font-size="11.5" font-weight="normal" fill="#222">drugiego telebimu, drzwi w W1, W2, W4; firan w oknach W2</text>
+<text x="810" y="411" font-size="11.5" font-weight="normal" fill="#222">Pałacu Kultury i budynków w oknie; mapy innego koloru</text>
+<text x="810" y="429" font-size="11.5" font-weight="normal" fill="#222">ruchu szklanych drzwi: nikt ich nie otwiera w całej scenie</text>
+<text x="810" y="447" font-size="11.5" font-weight="normal" fill="#222">dyspozytorki: wstawka usunięta (ECHO-390)</text>
+<text x="810" y="465" font-size="11.5" font-weight="normal" fill="#222">żadnej Marty w innym miejscu niż rząd 4, S2 (poza chwilą</text>
+<text x="810" y="483" font-size="11.5" font-weight="normal" fill="#222">   przy wstawaniu w N5-N7: tuż przy swoim krześle)</text>
+<rect x="800" y="525" width="470" height="150" rx="4" fill="#fff7e0" stroke="#8a6d00" stroke-width="1.2"/>
+<text x="810" y="545" font-size="13" font-weight="bold" fill="#8a6d00">Kolejność rzędów i stanowisko Marty</text>
+<text x="810" y="567" font-size="11.5" font-weight="normal" fill="#222">rząd 1 najbliżej telebimu; rząd 4 = Marty; rząd 5 za nią (kamera K0</text>
+<text x="810" y="585" font-size="11.5" font-weight="normal" fill="#222">   stoi za rzędem 5 przy drzwiach). Wszystkie rzędy RÓWNOLEGŁE do W1.</text>
+<text x="810" y="603" font-size="11.5" font-weight="normal" fill="#222">Rząd 4 od przejścia: S1 puste (telefon na biurku, krzesło odsunięte),</text>
+<text x="810" y="621" font-size="11.5" font-weight="normal" fill="#222">   S2 Marta (jej aparat na jej biurku), S3 i S4 siedzą operatorzy.</text>
+<rect x="800" y="685" width="470" height="125" rx="4" fill="#eef3ff" stroke="#1b4f9c" stroke-width="1.2"/>
+<text x="810" y="705" font-size="13" font-weight="bold" fill="#1b4f9c">Ujęcia nowe -> kamera</text>
+<text x="810" y="727" font-size="11.5" font-weight="normal" fill="#222">K0 ogólny, na N (N1, N5) | K1 średni i K2 zbliżenie, na E (N2-N4)</text>
+<text x="810" y="745" font-size="11.5" font-weight="normal" fill="#222">K3 na N (N6, N7). Oś: Marta w PRAWEJ połowie kadru, patrzy w LEWO;</text>
+<text x="810" y="763" font-size="11.5" font-weight="normal" fill="#222">   Marta siedzi twarzą na N (K1/K2: kamera od zachodu, okna W2 ZA nią).</text>
+<text x="810" y="781" font-size="11.5" font-weight="normal" fill="#222">Tomek z LEWEJ (zachód), twarzą na E.</text>
+</svg>
