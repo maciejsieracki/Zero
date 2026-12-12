@@ -1,0 +1,20 @@
+{
+ "wejscie": "media/E01_sc8/klatki_koncowka/UJ9-13_v8_kl1438_pierwsza_Marta.png",
+ "sha256_wejscia": "c61c2af90f488e1e20a9d84f37da3eda88a954488b69ab3a751f445003abc33c",
+ "wynik": "media/E01_sc8/klatki_koncowka/UJ9-13_START_kl1438_lokalny_v2.png",
+ "sha256_wyniku": "523f853936a36df4ab93bc6884c1032b142020f50589d865177e89648c6fb471",
+ "maska": "media/E01_sc8/klatki_koncowka/UJ9-13_START_kl1438_lokalny_v2.maska.png",
+ "sha256_maski": "453d9f77f8b6761ed8512c360ba46047ecb0f79af36c927cafa7f683c7026542",
+ "rozmiar": [
+  854,
+  480
+ ],
+ "pikseli_w_masce": 11238,
+ "pikseli_zmienionych": 11223,
+ "pikseli_zmienionych_poza_maska": 0,
+ "metoda": "retusz lokalny v2 bez inpaintu: usuniety tylko operator; krzeslo zostaje puste i odsuniete; tlo za monitorem z odbicia i interpolacji sasiednich wierszy; krawedz blatu jedna linia; klawiatura przedluzona kopia klawiszy; 0 USD, bez sieci",
+ "skrypt": "media/E01_sc8/retusz_UJ9-13_kl1438_v2.py",
+ "wersja": "v2",
+ "koszt_usd": 0.0,
+ "podglad": "media/E01_sc8/klatki_koncowka/PODGLAD_UJ9-13_kl1438_przed_po_v2.png"
+}

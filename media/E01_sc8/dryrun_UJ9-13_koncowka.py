@@ -13,7 +13,7 @@ KONIEC = 'media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_START_5.5_r
 KONIEC_SHA = '8346eb207cfdb3456005c54d1f7619fd44dfddec2f65121990f3de752f476370'
 OUT = D + f'UJ9-13_klip_r4_DRYRUN_{VER}.json'
 if os.path.exists(OUT): sys.exit('istnieje, nie nadpisuje: ' + OUT)
-MODEL = 'dreamina-seedance-2-5-flash-261115'
+MODEL = 'Seedance Flash 480p (nazwa opisowa; wlasciwa wartosc pola dostarcza spec generatora, nie ten szkic)'
 USD_S, DUR, RUNDY = 0.0675, 6, 3
 
 def sha(p): return hashlib.sha256(open(p, 'rb').read()).hexdigest()
