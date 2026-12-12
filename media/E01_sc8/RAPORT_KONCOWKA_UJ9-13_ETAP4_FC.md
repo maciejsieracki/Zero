@@ -10,7 +10,7 @@
 - Macierz DIFF RAZEM=0, skan_zestawu exit 0.
 
 ## Zastrzeżenie
-Klatka jest przerysowana w całości. Marta to ta sama postać, ale twarz ma ostrzejszą niż w wejściu. Kolczyk słabiej widoczny, przy klawiaturze doszła myszka. Ciąg kadrów nie cierpi, bo klatka 1437 to zbliżenie Tomka (wyjątek ECHO-384/386, wariant A).
+Klatka przerysowana w całości; Marta ta sama, twarz ostrzejsza niż w wejściu, doszła myszka. Ciąg kadrów nie cierpi, bo klatka 1437 to zbliżenie Tomka (wyjątek ECHO-384/386, wariant A).
 
 ## Dla właściciela
 Pokazać wejście i r2_854x480 obok siebie; właściciel decyduje o przerysowanej Marcie. Do tego czasu nie dodawać odbioru i nie generować klipu.
