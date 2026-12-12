@@ -1,0 +1,23 @@
+{
+ "wejscie": "media/E01_sc8/klatki_koncowka/UJ9-13_v8_kl1438_pierwsza_Marta.png",
+ "sha256_wejscia": "c61c2af90f488e1e20a9d84f37da3eda88a954488b69ab3a751f445003abc33c",
+ "referencja_ukladu": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_START_5.5_r1_lokalny.png",
+ "sha256_referencji": "8346eb207cfdb3456005c54d1f7619fd44dfddec2f65121990f3de752f476370",
+ "wynik": "media/E01_sc8/klatki_koncowka/UJ9-13_START_kl1438_gen_r1.png",
+ "sha256_wyniku": "fd3551d09fe8a75d13542897af5fc407945efde454e984cd9ebf2eae54503432",
+ "metoda": "edycja Seedream 5.5, obraz wejsciowy kl1438 + referencja ukladu UJ9-14 START",
+ "size": "2560x1440",
+ "koszt_usd": 0.051,
+ "runda": 1,
+ "prompt_sha256": "976495c19055901339233a7e6f101375c860d47d033952f6cafa55f2e399d369",
+ "slowa_promptu": 286,
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "sek": 19.7,
+ "skrypt": "media/E01_sc8/edycja_UJ9-13_kl1438_seedream.py",
+ "status_oceny": "oczekuje na EVAL/FC; brak odbioru w bramka_klatek.py"
+}

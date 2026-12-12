@@ -3972,6 +3972,34 @@
    "plik": "media/E01_sc7/pokoje/KUCHNIA_W1v2_gen_r3.png",
    "wejscia": 2,
    "uwaga": "ECHO-372; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ9-13_START_kl1438_gen_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc8-UJ9-13-KL1438-EDYCJA",
+   "tryb": "edycja_obrazu",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "fd3551d09fe8a75d13542897af5fc407945efde454e984cd9ebf2eae54503432",
+   "czas": "2026-12-12 00:51:00",
+   "usd": 0.051,
+   "plik": "media/E01_sc8/klatki_koncowka/UJ9-13_START_kl1438_gen_r1.png",
+   "wejscia": 2,
+   "uwaga": "ECHO-384/386/388 etap 4; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "UJ9-13_START_kl1438_gen_r2",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc8-UJ9-13-KL1438-EDYCJA",
+   "tryb": "edycja_obrazu",
+   "status": "ok",
+   "runda": 2,
+   "sha256": "a35f3fa5e06aeeb9876b8a3bb788d8ea5d7faa1f355ad6bc397b080724e61e66",
+   "czas": "2026-12-12 00:51:49",
+   "usd": 0.051,
+   "plik": "media/E01_sc8/klatki_koncowka/UJ9-13_START_kl1438_gen_r2.png",
+   "wejscia": 2,
+   "uwaga": "ECHO-384/386/388 etap 4; kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }
