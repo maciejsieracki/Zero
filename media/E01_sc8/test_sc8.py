@@ -176,6 +176,8 @@ class Generuj(unittest.TestCase):
         self.assertEqual(e.exception.code, 2)
         u.assert_not_called()
 
+    @mock.patch('bramka_kontynuacji.LOG', os.devnull)   # ECHO-388: obejscie jawnym parametrem, bez zapisu do logu repo
+    @mock.patch('bramka_kontynuacji.argument_zmiany', lambda a: 'test zmiana sceny i widoku (ECHO-388)')
     def test_limit_kosztu_odmowa_przed_siecia(self):
         with self.siec() as u, self.assertRaises(SystemExit) as e:
             self.m.generuj(self.spec, ['UJ9-15'], 0.01, False)   # 4 s * 0,0675 = 0,27 USD
@@ -207,6 +209,8 @@ class GenerujSufiksR(unittest.TestCase):
             self.m.generuj(self.spec, ['UJ9-07'], 99.0, False, '../x')
         u.assert_not_called()
 
+    @mock.patch('bramka_kontynuacji.LOG', os.devnull)   # ECHO-388: obejscie jawnym parametrem, bez zapisu do logu repo
+    @mock.patch('bramka_kontynuacji.argument_zmiany', lambda a: 'test zmiana sceny i widoku (ECHO-388)')
     def test_istniejacy_wynik_r_odmowa_bez_nadpisania(self):
         with tempfile.TemporaryDirectory() as d:
             os.makedirs(os.path.join(d, 'wideo'))

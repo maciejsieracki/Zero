@@ -8,6 +8,7 @@ description: Jak budować gotowe filmy (scena jako całość) w serialu ZERO (E0
 Skrót. Szczegóły w plikach. Karty i prompty: skill `zero-budowanie-scenariuszy`. Ocena klatek: skill `zero-weryfikacja-zdjec`.
 
 ## 0. Zasady nadrzędne
+- **REGUŁA KONTYNUACJI (ECHO-385/387/388, obowiązek; bez tego nie generuj; blok: `autobot/BLOK_REGULA_KONTYNUACJI.md`, bramka w kodzie `media/E01_wspolne/bramka_kontynuacji.py`):** gdy scena i widok się nie zmieniają, nowy klip kontynuacyjny zaczyna się OSTATNIĄ DOBRĄ klatką poprzedniego ujęcia jako PIERWSZĄ klatką generacji (wyciągnięta bez przetwarzania, z SHA). Referencje pokoju i postaci tylko uzupełniają. Generowanie z samych referencji/opisu wyłącznie przy zmianie sceny lub widoku, z uzasadnieniem w raporcie. Wada ostatniej klatki idzie do raportu i do pokazania właścicielowi, bez cichej podmiany. Evaluator i FC sprawdzają SHA pierwszej klatki = SHA ostatniej klatki poprzedniego ujęcia (lub opisany wyjątek).
 - **Płatna generacja tylko na wyraźne polecenie właściciela.** Koszt (kwota, liczba ujęć, model) podajesz PRZED startem; pieniądze to decyzja właściciela. Bramka kosztu w skrypcie (`--budget-usd`), bez obchodzenia blokad. Zablokowane = opisz i zgłoś.
 - Sekretów nie zapisujesz (repo publiczne). Kluczy nie ma w plikach ani w logach.
 - Fabuły i dialogów nie zmieniasz. Propozycje trafiają na listę dla właściciela.

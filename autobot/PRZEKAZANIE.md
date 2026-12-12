@@ -19,6 +19,7 @@ Stan na 2026-12-10. Zasada (ECHO-241): ten plik aktualizuję i wypycham na Git p
 - Nowe klatki sc7–8 od agenta graficznego: po każdej dostawie Evaluator → FC.
 
 ## Reguły stałe (skrót; pełny tekst w DECYZJE)
+- **REGUŁA KONTYNUACJI (ECHO-385/387/388) — bez tego nie generuj:** scena i widok bez zmian = pierwszą klatką nowego klipu jest ostatnia dobra klatka poprzedniego ujęcia (bez przetwarzania, z SHA); z samych referencji/opisu tylko przy zmianie sceny/widoku, z uzasadnieniem w raporcie; wada tej klatki do raportu i właściciela, bez cichej podmiany; Evaluator/FC: SHA pierwszej klatki ≠ SHA ostatniej klatki poprzedniego ujęcia = FAIL (chyba że opisany wyjątek). Pełny blok: `autobot/BLOK_REGULA_KONTYNUACJI.md`.
 
 - Generowanie obrazów przez API od 2026-12-10 (ECHO-237). Przed pierwszym użyciem podaję koszt; klucz wyłącznie przez request_credential.
 - Rundy naprawcze aż do skutku, bez pytania (ECHO-240). Licznik rund jawny, nota w DECYZJE przed każdą rundą powyżej 3. Powtórzony błąd = zmiana podejścia.

@@ -35,6 +35,7 @@ G = '../grafika_wyniki/E01_sc7_sc8/'
 # UJ8-10 START: eksport v2 PRZYJĘTA (FC GRAF-API-014 r3, SHA eed8e95e…b474; wpis ODBIORY po BRAMKA-ODBIORY-SYNC)
 sys.path.insert(0, os.path.join(H, '..', 'E01_wspolne'))
 import bramka_klatek as BR  # noqa: E402
+import bramka_kontynuacji as BK  # noqa: E402
 PREF = 'UJ8'
 PRZYJETE = {k: (os.path.relpath(os.path.join(REPO, w['plik']), H), w['opis'])
             for k, w in BR.ODBIORY.items() if k[0].startswith(PREF + '-')}
@@ -508,6 +509,7 @@ def generuj(spec, ids, limit, audio218, sufiks=None):
     if len(wyb) != len(ids):
         sys.exit(f'nieznane ID: {sorted(set(ids) - {k["id"] for k in wyb})}')
     odm = [p for k in wyb for p in BR.bramka(k, KARTA, PREF)]   # liczone od nowa (STATUS, EVAL/FC, SHA pliku, karta)
+    odm += BK.bramka([(k['id'], k.get('first_frame')) for k in wyb], BK.argument_zmiany(sys.argv), baza=H) if not odm else []   # ECHO-388: kontynuacja; --zmiana-sceny-widoku "uzasadnienie"
     if odm:
         print('ODMOWA bramki (przed jakimkolwiek zadaniem)' + (' [takze z --audio-echo218]' if audio218 else '') + ':')
         for p in odm:

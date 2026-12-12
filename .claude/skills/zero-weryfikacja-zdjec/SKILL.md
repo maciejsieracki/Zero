@@ -23,6 +23,7 @@ Skill zwięzły; szczegóły i numery BG/ECHO są w plikach (odsyłacze na dole)
 - Przy retuszu: FAIL także, gdy retusz pogarsza obraz (mglisty prostokąt, szew, "walec bez stawu") lub zmienia piksele poza maską.
 
 ## 3. Formalny EVAL (maks. 250 słów) i FC
+- **PUNKT BLOKUJĄCY, kryterium ciągłości (ECHO-385/387/388), bez tego nie zatwierdzaj:** dla klipu kontynuacyjnego sprawdź SHA pierwszej klatki = SHA ostatniej klatki poprzedniego ujęcia (wyciągniętej bez przetwarzania); inaczej automatyczny FAIL, chyba że jest opisany i uzasadniony wyjątek (zmiana sceny/widoku, decyzja właściciela). FC sprawdza ten wpis w EVAL.
 - Werdykt i lista wad na początku. Potem: weryfikacja (SHA, kolejność), kanon karty, obraz, zalecenie.
 - Limity operatora (wskazówka do oceny bramki): prompt do generatora 650 słów, raport 400 słów.
 - Zmierz `wc -w` PRZED commitem; przekroczenie limitu to błąd procesu (BG-522).

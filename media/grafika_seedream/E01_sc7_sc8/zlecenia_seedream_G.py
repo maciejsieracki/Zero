@@ -1261,6 +1261,14 @@ def generuj(argv):
     if bledy:
         print(f'ODMOWA: zlecenia niekompletne ({len(bledy)} bledow; uruchom dry-run). Nic nie wyslano.')
         return 2
+    sys.path.insert(0, os.path.join(REPO, 'media', 'E01_wspolne'))
+    import bramka_kontynuacji as BK   # ECHO-388: START z referencji tylko przy zmianie sceny/widoku (wpis lub parametr)
+    zm = BK.argument_zmiany(argv)
+    pk = [p for z in wyb for p in BK.start_zlecenia(z['id'], zm)[0]]
+    if pk:
+        print('ODMOWA (ECHO-388): ' + ' | '.join(pk) + '. Nic nie wyslano.')
+        return 2
+    BK.zapisz_wyjatki([w for z in wyb for w in [BK.start_zlecenia(z['id'], zm)[1]] if w])
     if not ECHO_259_KOMPLET_REFERENCJI:
         a, n, _ = ECHO_259_ZRODLO
         print(f'ODMOWA: ECHO-259 ({a}:{n}): generacja czeka na zatwierdzenie kompletu referencji. Nic nie wyslano.')

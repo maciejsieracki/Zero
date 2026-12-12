@@ -6,6 +6,7 @@ description: Jak budować karty ujęć, podział sceny na krótkie ujęcia, prom
 # ZERO — budowanie kart ujęć i promptów wideo z dźwiękiem
 
 ## 0. Zasady nadrzędne
+- **REGUŁA KONTYNUACJI (ECHO-385/387/388, obowiązek; bez tego nie generuj; blok: `autobot/BLOK_REGULA_KONTYNUACJI.md`, bramka w kodzie `media/E01_wspolne/bramka_kontynuacji.py`):** gdy scena i widok się nie zmieniają, karta i prompt klipu kontynuacyjnego wskazują jako START (pierwszą klatkę generacji) OSTATNIĄ DOBRĄ klatkę poprzedniego ujęcia, wyciągniętą bez przetwarzania, z SHA; prompt opisuje tylko ruch, referencje pokoju/postaci tylko uzupełniają. Start z samych referencji/opisu tylko przy zmianie sceny lub widoku, z uzasadnieniem w karcie i raporcie. Wada tej klatki idzie do raportu i do właściciela, bez cichej podmiany.
 - ECHO-314: każda karta i scenariusz przechodzi pełną ścieżkę Operator → Evaluator → Final Control; bez niej wytwór jest „niezatwierdzony”.
 - Płatne generowanie (wideo, obrazy, audio) tylko na wyraźne polecenie właściciela z kwotą, skryptem z bramką, bez obchodzenia blokad. Sekretów nie zapisuj (repo publiczne).
 - Fabuły i dialogów nie zmieniasz. Propozycje idą na listę dla właściciela (G2, G3 w `autobot/WYBORY_TRWALE.md`; BG-527).

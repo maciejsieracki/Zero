@@ -2,6 +2,10 @@
 
 Data zalozenia: 2026-11-27. Orkiestrator: glowny agent sesji. Wlasciciel: Maciej Sieracki ("Naster").
 
+## Twarde reguły (czytaj najpierw)
+
+- **REGUŁA KONTYNUACJI (ECHO-385/387/388) — bez tego nie generuj:** scena i widok bez zmian = pierwszą klatką nowego klipu jest ostatnia dobra klatka poprzedniego ujęcia (bez przetwarzania, z SHA); z samych referencji/opisu tylko przy zmianie sceny/widoku, z uzasadnieniem w raporcie; wada tej klatki do raportu i właściciela, bez cichej podmiany; Evaluator/FC: SHA pierwszej klatki ≠ SHA ostatniej klatki poprzedniego ujęcia = FAIL (chyba że opisany wyjątek). Pełny blok: `autobot/BLOK_REGULA_KONTYNUACJI.md`.
+
 ## Czym projekt jest, a czym nie jest
 
 - **Jest:** polski mini-serial sci-fi "ZERO" (E01 ADAM, E02 EWA, E03 ARES) tworzony z AI. Bierzacy cel: wypuscic serial. Pierwszy etap procesu: **analiza rozbieznosci scenariuszy E01 i E02** (logika, timing, budowanie napiecia).

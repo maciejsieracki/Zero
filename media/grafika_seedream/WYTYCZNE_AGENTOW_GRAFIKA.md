@@ -42,3 +42,6 @@ Podaj: stronę klamki i stronę zawiasów (przeciwną niż klamka), kierunek otw
 - Ściany numerowane W1…Wn, rzut z góry, listy „JEST / NIE MA”. Generator dostaje rzut i numer ściany (karta: „kamera patrzy na ścianę Wn”).
 - Operator tworzy rzut i klatki ścian przed klatkami z postaciami; Evaluator sprawdza referencje ścian i zgodność z rzutem.
 - Orkiestrator przed wideo pokazuje właścicielowi wszystkie klatki sceny, referencje pomieszczenia i wszystkie postacie (ECHO-362). Szczegóły: skill `zero-budowanie-scenariuszy` §4a.
+
+## Dogrywanie z kontynuacji (ECHO-388, obowiązek)
+- Scena i widok bez zmian: klip kontynuacyjny zaczyna się OSTATNIĄ DOBRĄ klatką poprzedniego ujęcia jako PIERWSZĄ klatką generacji (bez przetwarzania, z SHA); referencje tylko uzupełniają. Generowanie z samych referencji/opisu tylko przy zmianie sceny lub widoku, z uzasadnieniem w raporcie. Wada tej klatki idzie do raportu i właściciela, bez cichej podmiany. Evaluator/FC: SHA pierwszej klatki = SHA ostatniej klatki poprzedniego ujęcia lub opisany wyjątek.

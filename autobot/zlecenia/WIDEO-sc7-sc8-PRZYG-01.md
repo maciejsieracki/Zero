@@ -66,3 +66,7 @@ Dla sc7 (UJ8) i sc8 (UJ9) mają istnieć:
 - Evaluator wskazuje rozbieżne ujęcia.
 - Operator poprawia tylko je, z tym samym ID.
 - Licznik rund widoczny. Przed rundą 4 nota orkiestratora.
+
+## REGUŁA KONTYNUACJI (wklej w każdy prompt operatora klipów)
+
+REGUŁA KONTYNUACJI (ECHO-385, 387, 388; obowiązek, nadrzędna): gdy scena i widok się nie zmieniają, nowy klip zaczyna się OSTATNIĄ DOBRĄ klatką poprzedniego ujęcia z zatwierdzonego montażu jako PIERWSZĄ klatką generacji (wyciągnięta bez przetwarzania, z SHA-256). Referencje pokoju i postaci tylko uzupełniają. Generowanie z samych referencji/opisu wyłącznie przy zmianie sceny lub widoku, z uzasadnieniem w raporcie. Wada ostatniej klatki idzie do raportu i do pokazania właścicielowi, bez cichej podmiany. Evaluator/FC: SHA pierwszej klatki różne od SHA ostatniej klatki poprzedniego ujęcia = automatyczny FAIL (chyba że opisany wyjątek zmiany sceny/widoku). Bez tego nie generuj. Kod: `media/E01_wspolne/bramka_kontynuacji.py` odmawia generacji bez wpisu w `media/E01_wspolne/KONTYNUACJE.json` albo bez jawnego `--zmiana-sceny-widoku "uzasadnienie"`.
