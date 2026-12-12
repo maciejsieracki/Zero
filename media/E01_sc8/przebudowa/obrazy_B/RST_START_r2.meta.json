@@ -1,0 +1,45 @@
+{
+ "klatka": "RST",
+ "plik": "media/E01_sc8/przebudowa/obrazy_B/RST_START_r2.png",
+ "sha256": "a550c06877c1d77f3dfd9c3817ac18280c80762524557aefada65dc6ff177710",
+ "podglad": "media/E01_sc8/przebudowa/obrazy_B/PODGLAD_RST_START_r2.png",
+ "runda": 2,
+ "koszt_usd": 0.067,
+ "size": "2560x1440",
+ "wejscia": [
+  {
+   "rola": "R1",
+   "plik": "media/E01_sc8/przebudowa/obrazy_A/G2_START_r3.png",
+   "sha256": "1af9bc43c0312653728b3286600762912a832255482e3739ffe272d157abd484"
+  },
+  {
+   "rola": "R2",
+   "plik": "media/E01_sc8/przebudowa/obrazy_A/G5_START_r1.png",
+   "sha256": "d27d42f836a9e8c936e34264318a1eec3d266e40aaa6e6d03395c8f37e0867ca"
+  },
+  {
+   "rola": "R3",
+   "plik": "media/scena5/klatki/S6-stanowisko_ref_v6.jpg",
+   "sha256": "6585fb6be8d8227d0d6d612404d5a44afb6e97fc5e96e6d95ac5188ccbb9e6fb"
+  },
+  {
+   "rola": "R4",
+   "plik": "media/E01_sc8/przebudowa/obrazy_B/RST_START_r1.png",
+   "sha256": "34f84febd2753e37e6825aa5e727de1d21ac0d73e10949b72017b2a310c04af7"
+  }
+ ],
+ "zmiana_widoku": "zmiana widoku: referencja stanowiska bez postaci, pokoj od przejscia srodkowego na wschod (okna za biurkiem) ze stanem po zdjeciu sluchawek nausznych; to nie klip, wiec brak klatki poprzedniej",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted frame of this dispatch room seen looking east: keep its camera, framing, windows, floor, desk, keyboard, black desk telephone and the over-ear headset; the woman is removed. 2) the same room from the back: ONLY the parallel desk rows and black chairs, not its camera or people. 3) model of the black desk telephone with a spiral cord: ONLY the telephone model, not its camera or desk. 4) a nearly correct picture of this same shot, to be corrected: keep exactly its camera, framing, room, light, windows, chair and the telephone and headset in front; make ONLY the corrections named below.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: the same dispatch room seen looking EAST: behind Marta the whole east wall is a row of tall windows with thin muntins and warm afternoon sun, only green treetops and sky behind the glass; all desks stand in straight PARALLEL rows facing the front wall (left, partly out of frame), the rows behind her run away to the right, softly out of focus; every desk in view has a seated working operator, small and soft; each desk has two monitors, a keyboard and ONE black desk telephone.\nCAMERA: static, seated eye height, in the central aisle about three metres west of the desk, looking east, exactly the framing of image 1. SHOT: medium shot of the empty workstation of Marta in the fourth row, with NO person at it and none in the aisle: the same continuous straight desk top, two monitors facing the empty black office chair, one keyboard, one mouse, ONE black desk telephone beside the keyboard with its handset resting in the cradle and its spiral cord, and an over-ear headset lying on the desk beside the keyboard. The black office chair stands slightly turned and pushed back from the desk. The desk of the absent colleague beside it is also empty with its black chair pulled back. Further rows behind stay softly out of focus with small seated operators. CORRECTIONS to image 4: the desk top holds exactly ONE telephone, the one in front beside the keyboard; the second telephone and the small pad behind the keyboard at the foot of the far monitors are removed, only bare desk top remains there; the desk has exactly TWO monitors, both facing the chair, and the loose dark monitor standing at the left front corner of the desk is removed, leaving only bare desk top and floor; the windows show only green trees and sky, no buildings.\nRULES: furniture is solid; no readable text, letters, numbers or logos; static camera; exactly ONE black desk telephone on Marta's desk, no mobile phone anywhere; every monitor on every desk faces its seated user; the windows show only green treetops and sky.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, second woman, extra chair, mobile phone, smartphone, second telephone on her desk, L-shaped desk, desk standing sideways to the rows, monitor with its back to the camera, loose monitor at the desk edge, tower or large building in the window, wall telephone, second wall screen, any person at the foreground desk, handset at an ear, headset on a head, second telephone on the desk, third monitor, building in the window.",
+ "prompt_sha256": "941f101b2b79b8356678b5af783694fbce4bacc670770410fc90231ccdd07237",
+ "slowa_promptu": 637,
+ "usage": {
+  "input_images": 4,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "sek": 36.4,
+ "skrypt": "media/E01_sc8/przebudowa/zlecenia_obrazy_A.py",
+ "zgoda": "media/E01_sc8/przebudowa/ZGODA_LIMIT_SC8_OBRAZY_V1.json",
+ "status_oceny": "oczekuje na niezalezna ocene (Evaluator, FC); wlasna ocena operatora nie jest werdyktem"
+}
