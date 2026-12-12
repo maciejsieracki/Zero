@@ -1,0 +1,90 @@
+KONTROLA GEOMETRII KUCHNI sc7 (v6); 0 zadan sieciowych, 0 USD; plik SVG: POKOJ_KUCHNIA_sc7_v6.svg
+  chair_L: odstep od okregu stolu +7 px (>= 0: nie nachodzi)
+  chair_T: odstep od okregu stolu +21 px (>= 0: nie nachodzi)
+  chair_F: odstep od okregu stolu +5 px (>= 0: nie nachodzi)
+
+1. WACHLARZE (katy od pionu w gore; + = w strone W4, - = w strone W2)
+  R1: kamera (420,655); brzeg lewy +37.9 st, prawy -30.6 st, rozwarcie 68.5 st; wielokat [(420, 655), (190, 360), (190, 170), (630, 170), (630, 300)]
+  R2: kamera (300,655); brzeg lewy +7.1 st, prawy -60.7 st, rozwarcie 67.8 st; wielokat [(300, 655), (240, 170), (630, 170), (630, 470)]
+  R4: kamera (450,655); brzeg lewy +62.0 st, prawy +17.5 st, rozwarcie 44.5 st; wielokat [(450, 655), (190, 517), (190, 170), (297, 170)]
+  KA: kamera (420,650); brzeg lewy +34.0 st, prawy -30.0 st, rozwarcie 64.0 st; wielokat [(420, 650), (190, 309), (190, 170), (630, 170), (630, 286)]
+
+2. LODOWKA (front i bok, co 1 px, tylko punkty w kadrze) a szafka, kuchenka, stol i KAZDE krzeslo osobno
+  R4: punktow lodowki w kadrze 147, zasloniete 0, w tym front 0/76; minimalny odstep katowy od zaslaniajacego 2.5 st; zaslaniaja: nic; wymagane 0 zaslonietych i odstep >= 1.0 st (W4)
+  R1: punktow lodowki w kadrze 147, zasloniete 0, w tym front 0/76; minimalny odstep katowy od zaslaniajacego 1.7 st; zaslaniaja: nic; wymagane 0 zaslonietych i odstep >= 1.0 st (W1)
+  KA: punktow lodowki w kadrze 147, zasloniete 0, w tym front 0/76; minimalny odstep katowy od zaslaniajacego 1.8 st; zaslaniaja: nic; wymagane 0 zaslonietych i odstep >= 1.0 st (UJ8-24/28)
+  R2: punktow lodowki w kadrze 93, zasloniete 0, w tym front 0/22; minimalny odstep katowy od zaslaniajacego 2.6 st; zaslaniaja: nic (informacyjnie, prompt W2 nie twierdzi pelnej widocznosci)
+
+3. KATY ELEMENTOW OD KAMER (kuchenka w R1 i KA)
+  R1 stove   : +31.6..+50.2 st
+  R1 cabinet : +30.3..+40.2 st
+  R1 fridge  : +17.3..+28.6 st
+  R1 sink    : -39.2..-19.4 st
+  KA stove   : +32.1..+50.9 st
+  KA cabinet : +30.7..+40.7 st
+  KA fridge  : +17.4..+28.9 st
+  KA sink    : -39.8..-19.7 st
+  R4 stove   : +36.0..+53.6 st
+  R4 cabinet : +34.2..+43.7 st
+  R4 fridge  : +20.4..+31.7 st
+  R4 sink    : -34.9..-15.8 st
+
+4. KAZDY ELEMENT RZUTU OSOBNO w kazdym wachlarzu (gesto co 2 px; P = pelny, c = czesciowy [ulamek], - = poza)
+  element    R1        R2        R4        KA        
+  fridge     P         c 0.35    P         P         
+  hanging    c 0.83    c 0.83    -         c 0.83    
+  picture    c 0.83    c 0.83    -         c 0.83    
+  switch     P         P         -         P         
+  highchair  P         P         -         P         
+  doorway    c 0.88    c 0.88    -         c 0.88    
+  hutch      P         P         -         P         
+  window     c 0.16    c 0.38    -         c 0.11    
+  sink       c 0.70    P         -         c 0.63    
+  bin        -         c 0.99    -         -         
+  stove      c 0.27    -         P         c 0.04    
+  cabinet    c 0.88    -         P         c 0.25    
+  shelf      c 0.68    -         P         -         
+  gap        P         -         P         c 0.69    
+  table      P         P         -         P         
+  chair_L    P         P         -         P         
+  chair_T    P         P         -         P         
+  chair_F    P         P         -         P         
+  rug        c 0.99    P         c 0.35    c 0.99    
+
+5. ELEMENTY W KADRZE I ZGODNOSC Z PROMPTAMI / TABELA / KRZESLA OSOBNO
+  W1 (R1), w kadrze: fridge, hanging, picture, switch, highchair, doorway, hutch, window, sink, stove, cabinet, shelf, gap, table, chairs, rug
+    krzesla: chair_L=pelny, chair_T=pelny, chair_F=pelny
+    niezgodnosci: 0
+  W2 (R2), w kadrze: fridge, hanging, picture, switch, highchair, doorway, hutch, window, sink, bin, table, chairs, rug
+    krzesla: chair_L=pelny, chair_T=pelny, chair_F=pelny
+    niezgodnosci: 0
+  W4 (R4), w kadrze: fridge, stove, cabinet, shelf, gap, rug
+    krzesla: chair_L=poza, chair_T=poza, chair_F=poza
+    niezgodnosci: 0
+  UJ8-24 (KA) (KA), w kadrze: fridge, hanging, picture, switch, highchair, doorway, hutch, window, sink, stove, cabinet, gap, table, chairs, rug
+    krzesla: chair_L=pelny, chair_T=pelny, chair_F=pelny
+    niezgodnosci: 0
+  UJ8-28 (KA) (KA), w kadrze: fridge, hanging, picture, switch, highchair, doorway, hutch, window, sink, stove, cabinet, gap, table, chairs, rug
+    krzesla: chair_L=pelny, chair_T=pelny, chair_F=pelny
+    niezgodnosci: 0
+
+6. DYWANIK, LIMIT SLOW, STARE WARTOSCI
+  W1: opis dywanika ['striped']; slow 649 (limit 650)
+  W2: opis dywanika ['striped']; slow 575 (limit 650)
+  W4: opis dywanika ['striped']; slow 623 (limit 650)
+  UJ8-24 (KA): opis dywanika ['striped']; slow 463 (limit 650)
+  UJ8-28 (KA): opis dywanika ['striped']; slow 518 (limit 650)
+
+7. ZASLANIANIE KREDENSU, KRZESELKA I FUTRYNY (R1, R2, KA; pokrycie POWIERZCHNI widocznej celu: azymut x elewacja, kamera 1,6 m, wysokosci kredens 1,9 / krzeselko 0,9 / futryna 2,1 / krzesla, szafka, kuchenka 0,9 / stol 0,75; odstep w st gdy rozlaczne)
+  R1 hutch    : chair_L=0.00/8.5st, chair_T=0.00/9.7st, chair_F=0.00/0.8st, cabinet=0.00/40.9st, stove=0.00/42.1st, table=0.15
+  R1 highchair: chair_L=0.13, chair_T=0.13, chair_F=0.00/16.9st, cabinet=0.00/19.0st, stove=0.00/20.3st, table=0.00/8.7st
+  R1 doorway  : chair_L=0.03, chair_T=0.02, chair_F=0.00/2.0st, cabinet=0.00/30.3st, stove=0.00/31.6st, table=0.08
+  R2 hutch    : chair_L=0.10, chair_T=0.00, chair_F=0.00/6.7st, cabinet=0.00/34.9st, stove=0.00/33.2st, table=0.12
+  R2 highchair: chair_L=0.00/9.0st, chair_T=0.00/5.2st, chair_F=0.00/30.2st, cabinet=0.00/15.7st, stove=0.00/14.0st, table=0.00/17.3st
+  R2 doorway  : chair_L=0.07, chair_T=0.21, chair_F=0.00/17.7st, cabinet=0.00/25.2st, stove=0.00/23.5st, table=0.00/4.7st
+  KA hutch    : chair_L=0.00/8.6st, chair_T=0.00/9.8st, chair_F=0.00/1.0st, cabinet=0.00/41.4st, stove=0.00/42.7st, table=0.14
+  KA highchair: chair_L=0.13, chair_T=0.14, chair_F=0.00/17.2st, cabinet=0.00/19.3st, stove=0.00/20.6st, table=0.00/8.9st
+  KA doorway  : chair_L=0.03, chair_T=0.02, chair_F=0.00/2.3st, cabinet=0.00/30.7st, stove=0.00/32.1st, table=0.08
+  odleglosc srodka stolu od W1 w rzucie: 2.4 m
+
+WYNIK: niezgodnosci: 0
