@@ -2401,3 +2401,14 @@ Decyzje techniczne (ECHO-245):
 - **Decyzja techniczna orkiestratora (ECHO-245: technika moja):** cztery cykle poprawek rzutu w etapie 0 (v2–v5, każdy z EVAL i FC) zużyły tokeny bez obrazów; właściciel zwrócił uwagę na marnowanie tokenów. Kończę pętlę: jedna szybka poprawka 3 punktów (tylne krzesło poza linią widzenia kredensu, sprzeczność „corner cabinet” w W1, linia 216 kart 0,6→1,0 m, stół 2,4/2,5 m), potem generacja ścian W1, W2, W4 na limicie 1,00 USD (ECHO-382), po jednym wywołaniu, z oceną OBRAZÓW przez Evaluatora (obraz, nie rzut, rozstrzyga).
 - **Plik zgody** `media/E01_sc7/pokoje/ZGODA_LIMIT_KUCHNIA_V2.json` zapisał orkiestrator (limit 1,00 USD, jak w ECHO-382).
 - **Reguła kontynuacji (ECHO-388):** ściany to nowe pomieszczenie (zmiana widoku względem poprzednich klatek), więc generowanie z referencji kształtu pokoju jest dozwolone; klatki startowe UJ8-24/28 powstają dopiero po zaakceptowanych ścianach i ostatnich dobrych klatkach.
+
+## ECHO-390 — przebudowa sceny 8 (film), decyzja właściciela (2026-12-12)
+- **Właściciel (po obejrzeniu klatek v8 sekunda po sekundzie):** scena jest nielogiczna i idzie do przebudowy.
+  1. Wyciąć wstawkę od 4. sekundy (dyspozytorka woła do bohaterki) — zwykły telefon może odebrać z własnego biurka.
+  2. Układ sali z klatek 0–3 s (biurka w równoległych rzędach) nie zgadza się z ujęciami od 8. s (biurko zawinięte w L). Obowiązuje układ równoległy; bohaterka siedzi przy biurku w rzędzie równoległym.
+  3. Nowy początek: po planie ogólnym dzwoni telefon na jej biurku, odbiera go sama, nigdzie nie idzie.
+  4. Przez zły układ biurek do przeróbki jest reszta do 70. s; część rozmowy 44–59 s jest OK i można ją wykorzystać; do przeróbki 60–69 s; od 70. s zostaje.
+  5. Rozpisać zmiany, uzupełnić wszystkie zdjęcia referencyjne do tych ujęć, ułożyć w kolejności i dać do weryfikacji.
+- **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** właściciel powiedział „Vera”, ale w scenie 8 przy biurku siedzi Marta — czytam jako Martę. „Od L2” czytam jako „od ok. 2.–4. sekundy”. Zostają: 0–3 s, 44–59 s, 70–78 s; nowe: 4–43 s i 60–69 s.
+- **Skutki:** decyzje ECHO-384/386 (klatka 1438, dogranie UJ9-13) i wątek UJ9-04 r4 zastąpione tą przebudową; pliki zostają w repo jako historia. Reguła kontynuacji ECHO-388 obowiązuje: nowe klipy startują od ostatniej dobrej klatki (3. s i 59. s), referencje tylko uzupełniają.
+- **Kolejność:** rozpiska ujęć + rzut sali z numerowanymi ścianami (ECHO-360) → zdjęcia referencyjne i klatki startowe (płatne, po limicie od właściciela) → pokaz właścicielowi (ECHO-362) → dopiero klipy.
