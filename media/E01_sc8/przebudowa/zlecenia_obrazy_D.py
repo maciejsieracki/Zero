@@ -24,19 +24,19 @@ RULES_SALA = ('RULES: no person is added and no person is removed; all mouths cl
 AVOID_D = ('text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, '
            'film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, mobile phone, smartphone, '
            'L-shaped desk, desk standing sideways to the rows, man in profile, man facing the side, tower or large building in the window, '
-           'changed room, changed camera, changed light')
+           'man turned to the right, man reaching sideways, desk running toward the windows, desk beside his chair, changed room, changed camera, changed light')
 
 ZMIANA = ('zmiana widoku: poprawa referencji sali, ten sam kadr; jedyna zmiana to ustawienie jednego operatora (widok od tylu zamiast z boku) '
           'wg wzorca z ujecia 0-3,7 s filmu, decyzja wlasciciela ECHO-394')
 
+# Runda 2 (po EVAL_REF_OPERATOR_R679: r1 prawie bez zmiany, biurko nie dostawione). Prompt r1 zostaje w obrazy_D/*_r1.meta.json.
 OPERATOR = (
-    'ONE change only: the seated man in the white shirt at the right edge of the frame, working at the desk that stands behind and beside the '
-    'central desk. In image 2 he sits sideways, seen in profile from his right side. Redraw him exactly as the man at the right edge of image 1 is '
-    'drawn: he sits with his BACK toward the camera, in a three-quarter view from behind, the back of his short brown hair and the back of his '
-    'white shirt clearly visible, his head turned slightly toward frame-left, his hands on his own desk in front of him, not in profile. '
-    'He sits in the same black office chair, in the same place of the frame, in the same shirt and trousers. His desk stays where it is, a straight '
-    'part of the same row placed directly behind the central desk, never standing sideways to the rows. He is seen from behind exactly like the '
-    'seated people at the central desk, and everyone seated there faces the front wall.')
+    'ONE change only: the seated man in the white shirt at the right edge of the frame. In image 2 his torso is turned to his right and his hand reaches '
+    'sideways to a desk beside his chair, running toward the windows. Redraw him exactly as the man at the right edge of image 1: '
+    'seen from directly behind, shoulders square and parallel to the front wall, torso facing the screen, the back of his short brown hair '
+    'and white shirt clearly visible, both forearms resting forward on HIS OWN desk straight in front of him. '
+    'That desk is a straight part of the row behind the central desk, parallel to all other rows, pushed up close from behind to the central desk '
+    'and to the back of the woman\'s chair, so he sits directly behind her, back toward the camera. Same black chair, same place, same shirt.')
 
 
 def prompt_fn(tresc_zachowaj, dodatek=''):

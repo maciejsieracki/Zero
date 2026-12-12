@@ -1,0 +1,35 @@
+{
+ "klatka": "R7",
+ "plik": "media/E01_sc8/przebudowa/obrazy_D/R7_START_r2.png",
+ "sha256": "614d93fdef61a3372952dfad4e0b803b7005c332eb0abe53dc1a2d9e69015ea6",
+ "podglad": "media/E01_sc8/przebudowa/obrazy_D/PODGLAD_R7_START_r2.png",
+ "runda": 2,
+ "koszt_usd": 0.051,
+ "size": "2560x1440",
+ "wejscia": [
+  {
+   "rola": "R1",
+   "plik": "media/E01_sc8/przebudowa/klatki/UJ9-01_n95_ostatnia_klatka_film_3s667.png",
+   "sha256": "c943eb473a0c8dbc8736f8999caa0122f3762c2dd660960a56428cca29994958"
+  },
+  {
+   "rola": "R2",
+   "plik": "media/referencje/miejsca/M02_PSE_SALA_PL_glowny_v6.jpg",
+   "sha256": "d2cb714d2bd78dfcaa974004e5f22d1d6b66c0ca15b9d11a25ca4475f8b562c5"
+  }
+ ],
+ "zmiana_widoku": "zmiana widoku: poprawa referencji sali, ten sam kadr; jedyna zmiana to ustawienie jednego operatora (widok od tylu zamiast z boku) wg wzorca z ujecia 0-3,7 s filmu, decyzja wlasciciela ECHO-394",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) frame of this same dispatch room seen from the back of the room: ONLY how the seated man at its right edge sits, in a three-quarter view from behind with his back to the camera, and where his desk stands; not its camera, light, Marta or any other person. 2) the picture to edit (wide view of the dispatch room, main version): keep it exactly, change only the one man named below.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: the same dispatch room as in image 2: the front wall screen with its one green map of Poland, the grey cabinet at the left, all desks in straight parallel rows facing the screen, tall windows at the right showing only green treetops and sky, the glass door frame at the right edge, the central cable aisle on the left\nCAMERA: static, standing eye height at the back of the room near the glass door, looking toward the front wall, exactly the same view as image 2. SHOT: wide shot of the whole dispatch room; image 2 is the picture to edit and EVERYTHING in it stays exactly as it is: the room, the camera, the light and sun streaks, the wall screen, windows, cabinet, plants, every desk, chair, monitor, telephone and headset, and every other seated operator with his or her pose. ONE change only: the seated man in the white shirt at the right edge of the frame. In image 2 his torso is turned to his right and his hand reaches sideways to a desk beside his chair, running toward the windows. Redraw him exactly as the man at the right edge of image 1: seen from directly behind, shoulders square and parallel to the front wall, torso facing the screen, the back of his short brown hair and white shirt clearly visible, both forearms resting forward on HIS OWN desk straight in front of him. That desk is a straight part of the row behind the central desk, parallel to all other rows, pushed up close from behind to the central desk and to the back of the woman's chair, so he sits directly behind her, back toward the camera. Same black chair, same place, same shirt.\nRULES: no person is added and no person is removed; all mouths closed; five fingers on each visible hand, no extra hands or limbs; frame-left and frame-right are the viewer's; furniture is solid; no readable text, letters, numbers or logos; static camera; exactly ONE green map on the wall screen.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, extra chair, mobile phone, smartphone, L-shaped desk, desk standing sideways to the rows, man in profile, man facing the side, tower or large building in the window, man turned to the right, man reaching sideways, desk running toward the windows, desk beside his chair, changed room, changed camera, changed light.",
+ "prompt_sha256": "a6d602027aac041337b8cb8c2258b5a1e335c4703695e32dbc7eb1893f7aa583",
+ "slowa_promptu": 577,
+ "usage": {
+  "input_images": 2,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "sek": 22.7,
+ "skrypt": "media/E01_sc8/przebudowa/zlecenia_obrazy_A.py",
+ "zgoda": "media/E01_sc8/przebudowa/ZGODA_LIMIT_SC8_OBRAZY_V1.json",
+ "status_oceny": "oczekuje na niezalezna ocene (Evaluator, FC); wlasna ocena operatora nie jest werdyktem"
+}

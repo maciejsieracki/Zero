@@ -4300,6 +4300,36 @@
    "plik": "media/E01_sc8/przebudowa/obrazy_D/R9_START_r1.png",
    "wejscia": 2,
    "uwaga": "ECHO-392 etap A; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "R9_START_r2",
+   "klatka": "R9",
+   "model": "Seedream 5.5",
+   "temat": "SEEDREAM-sc8-PRZEBUDOWA-OBRAZY-D",
+   "tryb": "obraz_z_referencji",
+   "status": "ok",
+   "runda": 2,
+   "sha256": "774b1b425b8cec17a6566ab5367846c549011f6d5a2fdb1b396f9437b518d42d",
+   "czas": "2026-12-12 09:56:38",
+   "usd": 0.051,
+   "plik": "media/E01_sc8/przebudowa/obrazy_D/R9_START_r2.png",
+   "wejscia": 2,
+   "uwaga": "ECHO-392 etap A; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "R7_START_r2",
+   "klatka": "R7",
+   "model": "Seedream 5.5",
+   "temat": "SEEDREAM-sc8-PRZEBUDOWA-OBRAZY-D",
+   "tryb": "obraz_z_referencji",
+   "status": "ok",
+   "runda": 2,
+   "sha256": "614d93fdef61a3372952dfad4e0b803b7005c332eb0abe53dc1a2d9e69015ea6",
+   "czas": "2026-12-12 09:57:12",
+   "usd": 0.051,
+   "plik": "media/E01_sc8/przebudowa/obrazy_D/R7_START_r2.png",
+   "wejscia": 2,
+   "uwaga": "ECHO-392 etap A; kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }
