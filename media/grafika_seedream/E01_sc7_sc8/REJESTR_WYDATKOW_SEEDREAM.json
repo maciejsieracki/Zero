@@ -3874,6 +3874,48 @@
    "plik": "media/E01_sc7/pokoje/LAB_UJ8-16_START_gen_r1.png",
    "wejscia": 5,
    "uwaga": "ECHO-372/376; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "KUCHNIA_W1v2_gen_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc7-KLATKI-KUCHNIA-V2",
+   "tryb": "od_nowa_z_referencjami",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "9009cabac803dfa6e3cbdbcbd45f6b6768c93eecf51dfbdf97765a3ec06cd746",
+   "czas": "2026-12-12 00:31:09",
+   "usd": 0.043,
+   "plik": "media/E01_sc7/pokoje/KUCHNIA_W1v2_gen_r1.png",
+   "wejscia": 1,
+   "uwaga": "ECHO-372; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "KUCHNIA_W2v2_gen_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc7-KLATKI-KUCHNIA-V2",
+   "tryb": "od_nowa_z_referencjami",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "dbdafb4f1657a41ebf1bcd37b0a95d75b84a596daaac2737bc8b377f4b112e55",
+   "czas": "2026-12-12 00:31:53",
+   "usd": 0.043,
+   "plik": "media/E01_sc7/pokoje/KUCHNIA_W2v2_gen_r1.png",
+   "wejscia": 1,
+   "uwaga": "ECHO-372; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "KUCHNIA_W4v2_gen_r1",
+   "model": "dola-seedream-5-5-261028",
+   "temat": "SEEDREAM-sc7-KLATKI-KUCHNIA-V2",
+   "tryb": "od_nowa_z_referencjami",
+   "status": "ok",
+   "runda": 1,
+   "sha256": "47aebb8cfd0b4aac04ab4838a7a1441bd4b7c2c43a28616abe063ebd873e6ceb",
+   "czas": "2026-12-12 00:32:30",
+   "usd": 0.043,
+   "plik": "media/E01_sc7/pokoje/KUCHNIA_W4v2_gen_r1.png",
+   "wejscia": 1,
+   "uwaga": "ECHO-372; kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }

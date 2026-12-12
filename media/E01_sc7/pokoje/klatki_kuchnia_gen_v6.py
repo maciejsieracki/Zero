@@ -115,6 +115,7 @@ def main(a):
     if not os.path.exists(ZGODA): print('ODMOWA: brak pliku zgody na limit właściciela (ZGODA_LIMIT_KUCHNIA_V2.json); płatne wywołania zablokowane'); return 2
     lim = float(json.load(open(ZGODA, encoding='utf-8'))['limit_usd'])
     g.LIMIT_LACZNY = lim; g.MAX_RUND = MAX_RUND
+    g.NEG = NEG  # ten sam prompt co w dry-runie v6 (bez 'extra furniture'); wczesniej g.buduj uzywal NEG bazowego (+2 slowa)
     refs = []
     for r in ZLEC[i]['refs']:
         for k in ('R1', 'R2', 'R4'):
