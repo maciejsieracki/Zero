@@ -4210,6 +4210,21 @@
    "plik": "media/E01_sc8/przebudowa/obrazy_B/G6_START_r2.png",
    "wejscia": 5,
    "uwaga": "ECHO-392 etap A; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "G6_START_r3",
+   "klatka": "G6",
+   "model": "Seedream 5.5",
+   "temat": "SEEDREAM-sc8-PRZEBUDOWA-OBRAZY-B",
+   "tryb": "obraz_z_referencji",
+   "status": "ok",
+   "runda": 3,
+   "sha256": "41723f0d2a5e0e97127c0724a81c59d729aaf2811142c5c91d6da20067d539b3",
+   "czas": "2026-12-12 08:05:34",
+   "usd": 0.075,
+   "plik": "media/E01_sc8/przebudowa/obrazy_B/G6_START_r3.png",
+   "wejscia": 5,
+   "uwaga": "ECHO-392 etap A; kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }

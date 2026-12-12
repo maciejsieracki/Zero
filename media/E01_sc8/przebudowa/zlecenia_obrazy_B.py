@@ -67,15 +67,14 @@ A.KLATKI = {
         'IMAGES: {IMAGES}',
         A.STYLE, A.LIGHT, A.SALA_N,
         'CHARACTERS (the same as in the attached references): ' + A.MARTA + '.',
-        'CAMERA: static, standing eye height, behind the fifth row about two metres south of Marta, looking north toward the front wall. '
-        'SHOT: medium wide shot. Marta STANDS at her desk in the fourth row in the RIGHT half of the frame, seen from behind and the '
-        'side in three-quarter view, turned toward frame-LEFT, one hand resting on the back of her black chair pushed back from the '
-        'desk; she looks toward the central aisle, serious and thoughtful, lips together. On her desk: two '
-        'monitors, a keyboard, ONE black desk telephone with its handset in the cradle, and an over-ear headset. The front wall screen '
-        'with its ONE green map fills the background at the left, the tall windows with warm sun at the right. The aisle and the area '
-        'in front of the wall screen are EMPTY: no Tomek, no other standing person. All others are small seated operators, softly out of focus. '
-        'CORRECTIONS to image 5: on her desk only ONE telephone remains, at the frame-left of her keyboard with the headset beside it; the telephone to the right of her monitors '
-        'is removed, bare desk top remains; the empty black chair at the right end of her desk and the dark monitor seen from behind at the far right edge are removed.',
+        'CAMERA: static, standing eye height, behind the fifth row about two metres south of Marta, looking north, slightly to the right of the aisle. '
+        'SHOT: MEDIUM shot, closer than image 5: only the left two thirds of her desk are in frame, its right end and the chair there are outside. '
+        'Marta STANDS at her desk in the fourth row, filling the right half of the frame from head to hips, in three-quarter view turned toward frame-LEFT: '
+        'her FACE is clearly visible in three-quarter profile (cheek, eye, nose, closed lips), looking toward the aisle, serious and thoughtful; one hand on the back of her black chair. '
+        'On her desk: two monitors, a keyboard, ONE black desk telephone at the frame-left of the keyboard with its handset in the cradle, and an over-ear headset beside it. '
+        'The wall screen with its ONE green map is behind at the left, tall windows with warm sun at the right. The aisle and the area '
+        'in front of the wall screen are EMPTY: no Tomek, no other standing person. Others are small seated operators, out of focus. '
+        'CORRECTIONS to image 5: show her face in three-quarter profile, bring the camera closer as described; no telephone right of her monitors, bare desk top there.',
         A.RULES, 
         'Avoid: ' + A.AVOID_SZEROKI + ', Marta sitting, Tomek, second standing person, person in the aisle, monitor with its back to the camera, building in the window.']))
 }
