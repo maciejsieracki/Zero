@@ -2422,3 +2422,8 @@ Decyzje techniczne (ECHO-245):
 - **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** „12” = UJ9-12 (wariant A) trafia do nowych; „reszta się zgadza” = przyjmuję domyślne rozstrzygnięcia planu v2: Marta po rozmowie wstaje przy biurku, telefon = aparat po lewej od klawiatury, plan ogólny 0–3,71 s bez przycinania, S06-008 przesunięte o +1,0 s. Brak sprzeciwu nie jest zgodą na klipy: klipów NIE generuję, tylko obrazy.
 - **Limit (kwota w mojej propozycji, ECHO-245/382):** obrazy do **1,50 USD** (7 klatek planu + UJ9-12 + ściana W4, ≤3 rundy na obraz, jedno wywołanie naraz, dry-run przed każdym); plik zgody `media/E01_sc8/przebudowa/ZGODA_LIMIT_SC8_OBRAZY_V1.json`. Kwotę na klipy ustali właściciel po obejrzeniu obrazów.
 - **Po wygenerowaniu:** poprawki, potem zebrać wszystkie zdjęcia w kolejności filmu i pokazać (ECHO-362). Reguła kontynuacji (ECHO-388) obowiązuje.
+
+## ECHO-393 — poprawa obrazów sceny 8, pokaz tylko zaliczonych (2026-12-12)
+- **Właściciel:** „Te, które sam uznałeś za nieprawidłowe, po prostu popraw i daj mi wszystkie ponownie, które przeszły kontrolę.”
+- **Odczyt orkiestratora:** to zgoda na poprawę obrazów z werdyktem FAIL/PWN (G2, G3, G4, G5k, G6, R-ST) w ramach dotychczasowego limitu obrazów 1,50 USD (zostaje 0,551). Najpierw retusz lokalny (0 USD, maski, `_lokalny_vN`, limit 2 na klatkę, wyjątek BG-016 dla tego zlecenia: do 3), płatna dodatkowa runda dopuszczalna tylko dla G5k i G6 (max 2 każda, wyjątek od 3 rund; łącznie nie więcej niż limit 1,50 USD). Nic ponad limit i żadnych klipów.
+- **Pokaz:** właścicielowi idą WYŁĄCZNIE obrazy z werdyktem PASS/PWN i FC ZAAKCEPTOWANA; reszta tylko wymieniona z powodem.
