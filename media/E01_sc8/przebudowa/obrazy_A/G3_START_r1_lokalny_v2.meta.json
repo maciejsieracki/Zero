@@ -1,0 +1,14 @@
+{
+ "klatka": "G3",
+ "zadanie": "ECHO-393 r2 retusz lokalny: dach w prawym oknie, plamy",
+ "plik_wejscia": "media/E01_sc8/przebudowa/obrazy_A/G3_START_r1_lokalny_v1.png",
+ "sha256_wejscia": "2cc4e07315bb5be8e1e3a444bee68ba2ad56cfd642c2a1f9c7781daf17337297",
+ "plik_wyjscia": "media/E01_sc8/przebudowa/obrazy_A/G3_START_r1_lokalny_v2.png",
+ "sha256_wyjscia": "60e8be42be246577c081dff3cf3e3a69af578625ccffc1f47c4da26b62083ad4",
+ "skrypt": "media/E01_sc8/przebudowa/retusz/retusz_G3_v2.py",
+ "maska_px": 68036,
+ "zmienione_px": 65536,
+ "pikseli_poza_maska_zmienionych": 0,
+ "koszt_usd": 0.0,
+ "status_oceny": "oczekuje na niezalezna ocene"
+}
