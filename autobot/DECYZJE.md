@@ -2382,3 +2382,7 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-385 — zasada stała: poprawka startuje od ostatniej klatki poprzedniego ujęcia (2026-12-12)
 - **Słowa właściciela:** „Generalnie podstawową kwestią jest to, że jeżeli dogrywasz jakieś poprawki, to zawsze powinieneś dać zdjęcie ostatniego miejsca, w którym ma ta poprawka rozpocząć ten film. Mam nadzieję, że to robisz.”
 - **Reguła:** każdy nowy lub poprawiany klip zaczyna od DOKŁADNIE ostatniej klatki ujęcia poprzedzającego w zatwierdzonym montażu (wyciągniętej bez przetwarzania, z SHA); pierwszą i końcową klatkę pokazuję właścicielowi razem z wynikiem. Wada tej klatki idzie do raportu, nie jest podmieniana po cichu. Dotyczy kuchni sc7 (UJ8-24/28), sc8, wszystkich kolejnych scen. Przyznanie: dotąd stosowane niekonsekwentnie; od teraz w każdym prompcie operatora i kryteriach Evaluatora/FC.
+
+## ECHO-386 — scena 8, start klipu UJ9-13 (2026-12-12)
+- **Odpowiedź właściciela (formularz, po obejrzeniu podglądu klatek 1437/1438/UJ9-14 START):** „Klatka 1438 bez operatora”.
+- **Reguła:** wyjątek od ECHO-385 przyjęty świadomie (ostatnia klatka przed cięciem to przeciwplan Tomka, a klatka 1438 ma operatora przy biurku). Klatka 1438 poprawiona (retusz lokalny 0 USD lub edycja do 0,20 USD) → EVAL/FC klatki → wpis odbioru w bramce klatek → klip UJ9-13 (Seedance Flash 480p ≈6 s, do 3 rund po 0,405 USD, koniec = UJ9-14 START) → montaż v9; łącznie limit 1,30 USD (ECHO-384). Właścicielowi pokazuję pierwszą i końcową klatkę razem z wynikiem.
