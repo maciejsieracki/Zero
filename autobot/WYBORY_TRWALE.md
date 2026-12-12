@@ -88,3 +88,4 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 - W workflow każdy etap dostaje w prompcie pełne wymogi i wytyczne swojego etapu (zadanie, kryteria, skille/pliki wytycznych, limity, zakazy, format raportu) — ECHO-368.
 - Poprawka klipu startuje od dokładnie ostatniej klatki poprzedzającego ujęcia z zatwierdzonego montażu; klatkę pierwszą i końcową pokazać właścicielowi (ECHO-385).
 - Błąd ciągłości w ujęciu: wyciąć wadliwy fragment i dograć ciąg dalszy od ostatniej dobrej klatki jako pierwszej klatki nowego klipu, bez generowania całego ujęcia (ECHO-387).
+- OBOWIAZEK (ECHO-388): gdy scena i widok sie nie zmieniaja, nowy klip kontynuacyjny zaczyna sie ostatnia dobra klatka poprzedniego ujecia jako pierwsza klatka generacji; generowanie z samych referencji tylko przy zmianie sceny/widoku, z uzasadnieniem.
