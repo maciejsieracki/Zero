@@ -1,0 +1,3908 @@
+[
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-01",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-02",
+  "dl_plan": 5.0,
+  "dl_nowa": 7.09,
+  "pre_roll": 1.0,
+  "dl_generowania": 9,
+  "okna": [
+   {
+    "kwestia": "E01-P1-001",
+    "postac": "VERA",
+    "od": 2.0,
+    "do": 6.09,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/037_1795782942_SqYxswpn1mk9xEOsveEG.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-03",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.23,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P1-002",
+    "postac": "STUDENTKA",
+    "od": 1.5,
+    "do": 4.13,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/043_1795782952_4Oyd1yhyPIxNnwHnRtD0.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-04",
+  "dl_plan": 4.0,
+  "dl_nowa": 5.49,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P1-003",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 4.19,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/044_1795782952_myvazLOarjkmZ1fwSfGn.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-05",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-06",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-07",
+  "dl_plan": 3.0,
+  "dl_nowa": 5.28,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P1-004",
+    "postac": "DĄBROWSKI",
+    "od": 1.5,
+    "do": 4.58,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/042_1795782951_9L8vZ6FQw6xYQOXEQjhM.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-08",
+  "dl_plan": 7.0,
+  "dl_nowa": 10.51,
+  "pre_roll": 1.0,
+  "dl_generowania": 12,
+  "okna": [
+   {
+    "kwestia": "E01-P1-005",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 10.21,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/041_1795782950_UePv0087Q941YxQcLS5s.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-09",
+  "dl_plan": 4.0,
+  "dl_nowa": 5.55,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P1-006",
+    "postac": "DĄBROWSKI",
+    "od": 2.0,
+    "do": 5.55,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/036_1795782941_qbR1zaKSHbOnZrItu4jk.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-10",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-11",
+  "dl_plan": 7.0,
+  "dl_nowa": 10.35,
+  "pre_roll": 1.0,
+  "dl_generowania": 12,
+  "okna": [
+   {
+    "kwestia": "E01-P1-007",
+    "postac": "DĄBROWSKI",
+    "od": 1.5,
+    "do": 9.25,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/047_1795782963_8avC1Bq4JCn4e2OZnz3p.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-12",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.86,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P1-008",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 2.76,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/048_1795782970_0oKDRbBjLwjawRzqKM4L.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-13",
+  "dl_plan": 10.0,
+  "dl_nowa": 10.76,
+  "pre_roll": 1.0,
+  "dl_generowania": 12,
+  "okna": [
+   {
+    "kwestia": "E01-P1-009",
+    "postac": "DĄBROWSKI",
+    "od": 1.5,
+    "do": 11.06,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/049_1795782979_Zw1zmrYntr3J3HLQtCJW.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-14",
+  "dl_plan": 3.0,
+  "dl_nowa": 4.01,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P1-010",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 2.91,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/046_1795782959_V4s1JwppYkpxWFTjffjw.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-15",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P1-011",
+    "postac": "DĄBROWSKI",
+    "od": 2.0,
+    "do": 4.8,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/045_1795782956_t8AwcpfIeDRE0LQS2UTy.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-16",
+  "dl_plan": 7.0,
+  "dl_nowa": 7.82,
+  "pre_roll": 1.0,
+  "dl_generowania": 9,
+  "okna": [
+   {
+    "kwestia": "E01-P1-012",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 6.72,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/034_1795782939_AxcWNpj2bicVpiZeEwuh.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-17",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-18",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.37,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P1-013",
+    "postac": "DĄBROWSKI",
+    "od": 1.5,
+    "do": 3.47,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/033_1795782938_TH3VEN50RkOz7B1auQrf.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-19",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ03_blok_p1",
+  "ujecie": "UJ3-20",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-01",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-02",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-03",
+  "dl_plan": 8.0,
+  "dl_nowa": 8.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 8,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-04",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-05",
+  "dl_plan": 7.0,
+  "dl_nowa": 7.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 7,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-06",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-07",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-08",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S03-001",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 2.88,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/064_1795783536_yYbe00yNBZks231aknVN.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-09",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-10",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ04_scena3",
+  "ujecie": "UJ3-11",
+  "dl_plan": 2.0,
+  "dl_nowa": 2.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-01",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-02",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-03",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-S04-001",
+    "postac": "PAWEŁ",
+    "od": 1.5,
+    "do": 4.63,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/068_1795799784_w3CzYHQd8aJa0ramd5r3.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-04",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.08,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-S04-002",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 3.58,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/067_1795799784_8eKq3DHhQyYtkQZcFyfd.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-05",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.61,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S04-003",
+    "postac": "PAWEŁ",
+    "od": 1.5,
+    "do": 2.91,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/066_1795799783_yas3gTw5ptBMT7qemrEr.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-06",
+  "dl_plan": 5.0,
+  "dl_nowa": 6.31,
+  "pre_roll": 1.0,
+  "dl_generowania": 8,
+  "okna": [
+   {
+    "kwestia": "E01-S04-004",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 4.01,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/065_1795799783_s8QRHqnP6fyaItZACCK4.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-07",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-08",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S04-005",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 3.1,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/078_1795799813_esa3NF3b35qHQJfwfZLB.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-09",
+  "dl_plan": 9.0,
+  "dl_nowa": 9.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 10,
+  "okna": [
+   {
+    "kwestia": "E01-S04-006",
+    "postac": "JOANNA",
+    "od": 1.5,
+    "do": 8.18,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/072_1795799798_A8cODRyvp7oSukyLVM7G.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-10",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.52,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S04-007",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 2.82,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/074_1795799807_F38ejXwvpt311fFKJkg1.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-11",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.2,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S04-008",
+    "postac": "JOANNA",
+    "od": 1.5,
+    "do": 2.1,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-12",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-13",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.33,
+  "pre_roll": 1.0,
+  "dl_generowania": 8,
+  "okna": [
+   {
+    "kwestia": "E01-S04-009",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 5.83,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/073_1795799801_bRxC2HOJyKNTA93fDD5B.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-14",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.76,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-S04-010",
+    "postac": "JOANNA",
+    "od": 1.5,
+    "do": 5.46,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/077_1795799812_tG9A0eI8R9BL5Iq4X2li.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ05_scena4",
+  "ujecie": "UJ5-15",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.68,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-S04-011",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 4.18,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/076_1795799808_YUblRv8sNgSODdEgEIR6.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ06_wstawka_t10",
+  "ujecie": "UJ6-01",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ06_wstawka_t10",
+  "ujecie": "UJ6-02",
+  "dl_plan": 11.0,
+  "dl_nowa": 11.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 12,
+  "okna": [
+   {
+    "kwestia": "E01-W10-001",
+    "postac": "PREZENTERKA",
+    "od": 1.5,
+    "do": 12.0,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": true,
+    "plik": "media/elevenlabs_historia/086_1795800183_jmSyFZaWKgFI9X7ASWP9.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ06_wstawka_t10",
+  "ujecie": "UJ6-03",
+  "dl_plan": 9.0,
+  "dl_nowa": 13.21,
+  "pre_roll": 1.0,
+  "dl_generowania": 15,
+  "okna": [
+   {
+    "kwestia": "E01-W10-001",
+    "postac": "PREZENTERKA",
+    "od": 1.0,
+    "do": 7.51,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/086_1795800183_jmSyFZaWKgFI9X7ASWP9.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ06_wstawka_t10",
+  "ujecie": "UJ6-04",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-01",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-02",
+  "dl_plan": 9.0,
+  "dl_nowa": 10.35,
+  "pre_roll": 1.0,
+  "dl_generowania": 12,
+  "okna": [
+   {
+    "kwestia": "E01-S05-001",
+    "postac": "MARCIN",
+    "od": 1.5,
+    "do": 8.45,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/085_1795800180_QBrx0BLJ7UoB64g0G1Pe.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-03",
+  "dl_plan": 7.0,
+  "dl_nowa": 7.07,
+  "pre_roll": 1.0,
+  "dl_generowania": 9,
+  "okna": [
+   {
+    "kwestia": "E01-S05-002",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 4.77,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-04",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-05",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.66,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S05-003",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 3.36,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/089_1795800187_ALav1qmrEMc9xwPdiETi.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-06",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-S05-004",
+    "postac": "KAROLINA",
+    "od": 1.5,
+    "do": 4.97,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/091_1795800193_B6YCwMNVFJy3ntNMuodw.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-07",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.08,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S05-005",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 2.78,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/079_1795800169_DUj0AFdoXlBRDl2S1HU8.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-08",
+  "dl_plan": 9.0,
+  "dl_nowa": 9.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 10,
+  "okna": [
+   {
+    "kwestia": "E01-S05-006",
+    "postac": "KAROLINA",
+    "od": 1.5,
+    "do": 7.52,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/081_1795800170_sxfHPfG3njPSF8gdpicQ.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-09",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-10",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S05-007",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 3.3,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-11",
+  "dl_plan": 6.0,
+  "dl_nowa": 7.97,
+  "pre_roll": 1.0,
+  "dl_generowania": 9,
+  "okna": [
+   {
+    "kwestia": "E01-S05-008",
+    "postac": "KAROLINA",
+    "od": 1.5,
+    "do": 6.27,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/092_1795800193_u4glfqDuN9gkcoGVnWwf.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-12",
+  "dl_plan": 6.0,
+  "dl_nowa": 7.64,
+  "pre_roll": 1.0,
+  "dl_generowania": 9,
+  "okna": [
+   {
+    "kwestia": "E01-S05-009",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 5.54,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-13",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-14",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ07_scena5",
+  "ujecie": "UJ7-15",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-01",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-02",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-03",
+  "dl_plan": 11.0,
+  "dl_nowa": 12.65,
+  "pre_roll": 1.0,
+  "dl_generowania": 14,
+  "okna": [
+   {
+    "kwestia": "E01-P2-001",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 11.95,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-04",
+  "dl_plan": 5.0,
+  "dl_nowa": 8.75,
+  "pre_roll": 1.0,
+  "dl_generowania": 10,
+  "okna": [
+   {
+    "kwestia": "E01-P2-002",
+    "postac": "DĄBROWSKI",
+    "od": 2.0,
+    "do": 8.55,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-002.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-05",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.51,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P2-003",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 3.21,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-003.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-06",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.59,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P2-004",
+    "postac": "DĄBROWSKI",
+    "od": 1.2,
+    "do": 3.39,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-004.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-07",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-08",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P2-005",
+    "postac": "DĄBROWSKI",
+    "od": 1.5,
+    "do": 3.46,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-005.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-09",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.32,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P2-006",
+    "postac": "VERA",
+    "od": 1.3,
+    "do": 2.02,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-10",
+  "dl_plan": 10.0,
+  "dl_nowa": 10.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 11,
+  "okna": [
+   {
+    "kwestia": "E01-P2-007",
+    "postac": "DĄBROWSKI",
+    "od": 1.5,
+    "do": 6.76,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-007.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-11",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-12",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P2-008",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 3.62,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-008.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-13",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.65,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P2-009",
+    "postac": "DĄBROWSKI",
+    "od": 1.5,
+    "do": 3.35,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-009.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-14",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-15",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-16",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.14,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P2-010",
+    "postac": "DĄBROWSKI",
+    "od": 1.3,
+    "do": 4.64,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-010.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-17",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.56,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P2-011",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 2.86,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-011.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-18",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-19",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-20",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-21",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.59,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P2-012",
+    "postac": "DĄBROWSKI",
+    "od": 1.3,
+    "do": 4.19,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-012.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-22",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.85,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P2-013",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 4.35,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-013.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-23",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.97,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P2-014",
+    "postac": "DĄBROWSKI",
+    "od": 1.5,
+    "do": 3.77,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-014.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-24",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-25",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.59,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P2-015",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 4.79,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-015.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-26",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.65,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P2-016",
+    "postac": "VERA",
+    "od": 1.3,
+    "do": 3.65,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-016.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-27",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.5,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P2-017",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 4.0,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-017.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-28",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.87,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P2-018",
+    "postac": "DĄBROWSKI",
+    "od": 1.3,
+    "do": 3.17,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P2-018.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-29",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ08_blok_p2",
+  "ujecie": "UJ8-30",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-01",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-02",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.83,
+  "pre_roll": 1.0,
+  "dl_generowania": 8,
+  "okna": [
+   {
+    "kwestia": "E01-S06-001",
+    "postac": "DYŻURNA",
+    "od": 1.5,
+    "do": 5.13,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S06-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-03",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-04",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.61,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S06-002",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 2.91,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S06-002.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-05",
+  "dl_plan": 9.0,
+  "dl_nowa": 9.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 9,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-06",
+  "dl_plan": 9.0,
+  "dl_nowa": 9.12,
+  "pre_roll": 1.0,
+  "dl_generowania": 11,
+  "okna": [
+   {
+    "kwestia": "E01-S06-003",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 2.02,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S06-003.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-07",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.89,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-S06-004",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 3.59,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S06-004.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-08",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-09",
+  "dl_plan": 2.0,
+  "dl_nowa": 2.32,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S06-005",
+    "postac": "TOMEK",
+    "od": 1.5,
+    "do": 2.22,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-10",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.3,
+  "pre_roll": 1.0,
+  "dl_generowania": 8,
+  "okna": [
+   {
+    "kwestia": "E01-S06-006",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 6.2,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S06-006.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-11",
+  "dl_plan": 2.0,
+  "dl_nowa": 2.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-12",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.66,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S06-007",
+    "postac": "TOMEK",
+    "od": 1.5,
+    "do": 3.76,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S06-007.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-13",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.22,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-S06-008",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 3.62,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S06-008.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-14",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-15",
+  "dl_plan": 2.0,
+  "dl_nowa": 2.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-16",
+  "dl_plan": 1.0,
+  "dl_nowa": 1.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ09_scena6",
+  "ujecie": "UJ9-17",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-01",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P3-023",
+    "postac": "VERA",
+    "od": 1.5,
+    "do": 6.0,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": true,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-023.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-02",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.7,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P3-023",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 4.0,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-023.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-03",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-04",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-05",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-06",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.57,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P3-001",
+    "postac": "AGA",
+    "od": 1.0,
+    "do": 4.87,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-07",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.67,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P3-002",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 3.27,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-002.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-08",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-09",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-P3-003",
+    "postac": "AGA",
+    "od": 1.0,
+    "do": 1.7,
+    "plik_wspolny": true,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/092_1795800193_u4glfqDuN9gkcoGVnWwf.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-10",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.2,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P3-004",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 1.6,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-11",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.2,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P3-005",
+    "postac": "AGA",
+    "od": 1.0,
+    "do": 4.2,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-005.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-12",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.45,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P3-006",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 2.65,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-006.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-13",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.26,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P3-007",
+    "postac": "AGA",
+    "od": 1.0,
+    "do": 1.56,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-007.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-14",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.6,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P3-008",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 2.8,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-008.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-15",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-16",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-17",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P3-009",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 2.15,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-009.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-18",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.75,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P3-010",
+    "postac": "DĄBROWSKI",
+    "od": 1.0,
+    "do": 2.15,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-010.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-19",
+  "dl_plan": 7.0,
+  "dl_nowa": 7.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 8,
+  "okna": [
+   {
+    "kwestia": "E01-P3-011",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 4.51,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-011.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-20",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-21",
+  "dl_plan": 4.0,
+  "dl_nowa": 5.55,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P3-012",
+    "postac": "DĄBROWSKI",
+    "od": 1.0,
+    "do": 3.35,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-012.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-22",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-23",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P3-013",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 1.87,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-013.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-24",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-25",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-26",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-27",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-28",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-29",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.58,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P3-014",
+    "postac": "AGA",
+    "od": 1.0,
+    "do": 2.38,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-014.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-30",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.2,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P3-015",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 1.6,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-31",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.25,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P3-016",
+    "postac": "AGA",
+    "od": 1.0,
+    "do": 2.05,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-016.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-32",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.66,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P3-017",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 4.06,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-017.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-33",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P3-018",
+    "postac": "AGA",
+    "od": 1.0,
+    "do": 2.02,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-018.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-34",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P3-019",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 2.19,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-019.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-35",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-36",
+  "dl_plan": 10.0,
+  "dl_nowa": 10.34,
+  "pre_roll": 1.0,
+  "dl_generowania": 12,
+  "okna": [
+   {
+    "kwestia": "E01-P3-020",
+    "postac": "AGA",
+    "od": 1.0,
+    "do": 5.34,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-020.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-37",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.28,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P3-021",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 1.68,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-021.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-38",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.32,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P3-022",
+    "postac": "AGA",
+    "od": 1.0,
+    "do": 1.72,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-39",
+  "dl_plan": 10.0,
+  "dl_nowa": 10.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 10,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-40",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-41",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.41,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-P3-024",
+    "postac": "AGA",
+    "od": 1.0,
+    "do": 1.81,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-024.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-42",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.6,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-P3-025",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 2.8,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P3-025.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-43",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ11_blok_p3",
+  "ujecie": "UJ11-44",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-01",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-02",
+  "dl_plan": 8.0,
+  "dl_nowa": 9.48,
+  "pre_roll": 1.0,
+  "dl_generowania": 11,
+  "okna": [
+   {
+    "kwestia": "E01-S07-001",
+    "postac": "LEKARZ Z BERLINA",
+    "od": 1.5,
+    "do": 8.48,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S07-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-03",
+  "dl_plan": 2.0,
+  "dl_nowa": 2.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S07-002",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 1.9,
+    "plik_wspolny": true,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/047_1795782963_8avC1Bq4JCn4e2OZnz3p.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-04",
+  "dl_plan": 9.0,
+  "dl_nowa": 9.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 10,
+  "okna": [
+   {
+    "kwestia": "E01-S07-003",
+    "postac": "LEKARZ Z BERLINA",
+    "od": 1.5,
+    "do": 10.0,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": true,
+    "plik": "media/elevenlabs_nowe/E01/E01-S07-003.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-05",
+  "dl_plan": 7.0,
+  "dl_nowa": 7.62,
+  "pre_roll": 1.0,
+  "dl_generowania": 9,
+  "okna": [
+   {
+    "kwestia": "E01-S07-003",
+    "postac": "LEKARZ Z BERLINA",
+    "od": 1.0,
+    "do": 4.92,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S07-003.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-06",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-07",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S07-004",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 3.15,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S07-004.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-08",
+  "dl_plan": 7.0,
+  "dl_nowa": 8.44,
+  "pre_roll": 1.0,
+  "dl_generowania": 10,
+  "okna": [
+   {
+    "kwestia": "E01-S07-005",
+    "postac": "LEKARZ Z BERLINA",
+    "od": 1.5,
+    "do": 6.94,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S07-005.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-09",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-10",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-11",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-12",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ12_scena7",
+  "ujecie": "UJ12-13",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ14_wstawka_t5",
+  "ujecie": "UJ14-01",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ14_wstawka_t5",
+  "ujecie": "UJ14-02",
+  "dl_plan": 7.0,
+  "dl_nowa": 7.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 8,
+  "okna": [
+   {
+    "kwestia": "E01-W05-001",
+    "postac": "EPIDEMIOLOG",
+    "od": 1.5,
+    "do": 8.0,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": true,
+    "plik": "media/elevenlabs_nowe/E01/E01-W05-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ14_wstawka_t5",
+  "ujecie": "UJ14-03",
+  "dl_plan": 8.0,
+  "dl_nowa": 12.06,
+  "pre_roll": 1.0,
+  "dl_generowania": 14,
+  "okna": [
+   {
+    "kwestia": "E01-W05-001",
+    "postac": "EPIDEMIOLOG",
+    "od": 1.0,
+    "do": 6.56,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-W05-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ14_wstawka_t5",
+  "ujecie": "UJ14-04",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ14_wstawka_t5",
+  "ujecie": "UJ14-05",
+  "dl_plan": 8.0,
+  "dl_nowa": 8.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 8,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ14_wstawka_t5",
+  "ujecie": "UJ14-06",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ14_wstawka_t5",
+  "ujecie": "UJ14-07",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-01",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-02",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-03",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-04",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-05",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-06",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-07",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-08",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-09",
+  "dl_plan": 9.0,
+  "dl_nowa": 9.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 9,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-10",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-11",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-12",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-P4-001",
+    "postac": "VERA",
+    "od": 1.0,
+    "do": 2.2,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-P4-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-13",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-14",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-15",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-16",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-17",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ15_blok_p4",
+  "ujecie": "UJ15-18",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-01",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-02",
+  "dl_plan": 7.0,
+  "dl_nowa": 7.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 8,
+  "okna": [
+   {
+    "kwestia": "E01-S09-001",
+    "postac": "KAROLINA",
+    "od": 1.5,
+    "do": 5.13,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S09-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-03",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-04",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.41,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S09-002",
+    "postac": "KAROLINA",
+    "od": 1.5,
+    "do": 2.41,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S09-002.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-05",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.69,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S09-003",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 2.69,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S09-003.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-06",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S09-004",
+    "postac": "KAROLINA",
+    "od": 1.5,
+    "do": 2.81,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S09-004.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-07",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S09-005",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 3.0,
+    "plik_wspolny": true,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/076_1795799808_YUblRv8sNgSODdEgEIR6.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-08",
+  "dl_plan": 10.0,
+  "dl_nowa": 10.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 11,
+  "okna": [
+   {
+    "kwestia": "E01-S09-006",
+    "postac": "KAROLINA",
+    "od": 4.5,
+    "do": 8.37,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S09-006.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-09",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.41,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S09-007",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 2.41,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S09-007.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-10",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.22,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S09-008",
+    "postac": "KAROLINA",
+    "od": 1.5,
+    "do": 2.22,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-11",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.41,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S09-009",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 2.41,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S09-009.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-12",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-13",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ16_scena9",
+  "ujecie": "UJ16-14",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-01",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-02",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-03",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-04",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-S10-001",
+    "postac": "AUTOMAT",
+    "od": 1.5,
+    "do": 3.93,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S10-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-05",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-06",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-07",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-08",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-09",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-10",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-11",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ17_scena10",
+  "ujecie": "UJ17-12",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-01",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-02",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.03,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S11-001",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 2.73,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S11-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-03",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-S11-002",
+    "postac": "BEATA",
+    "od": 1.5,
+    "do": 7.0,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": true,
+    "plik": "media/elevenlabs_nowe/E01/E01-S11-002.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-04",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-S11-002",
+    "postac": "BEATA",
+    "od": 1.0,
+    "do": 1.76,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S11-002.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-05",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-06",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-S11-003",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 5.55,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S11-003.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-07",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-S11-004",
+    "postac": "BEATA",
+    "od": 1.5,
+    "do": 4.13,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S11-004.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-08",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S11-005",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 2.99,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S11-005.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-09",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-10",
+  "dl_plan": 7.0,
+  "dl_nowa": 8.43,
+  "pre_roll": 1.0,
+  "dl_generowania": 10,
+  "okna": [
+   {
+    "kwestia": "E01-S11-006",
+    "postac": "MARTA",
+    "od": 1.5,
+    "do": 7.93,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S11-006.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-11",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-12",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-13",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ18_scena11",
+  "ujecie": "UJ18-14",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-01",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-02",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-03",
+  "dl_plan": 8.0,
+  "dl_nowa": 8.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 9,
+  "okna": [
+   {
+    "kwestia": "E01-S12-001",
+    "postac": "PAWEŁ",
+    "od": 1.5,
+    "do": 5.63,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-04",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S12-002",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 3.04,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-002.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-05",
+  "dl_plan": 7.0,
+  "dl_nowa": 7.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 8,
+  "okna": [
+   {
+    "kwestia": "E01-S12-003",
+    "postac": "PAWEŁ",
+    "od": 1.5,
+    "do": 4.11,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-003.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-06",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S12-004",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 1.97,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-004.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-07",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.12,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S12-005",
+    "postac": "PAWEŁ",
+    "od": 1.5,
+    "do": 2.22,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_historia/031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-08",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.15,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S12-006",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 3.15,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-006.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-09",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-10",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-S12-007",
+    "postac": "PAWEŁ",
+    "od": 1.5,
+    "do": 4.19,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-007.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-11",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.11,
+  "pre_roll": 1.0,
+  "dl_generowania": 8,
+  "okna": [
+   {
+    "kwestia": "E01-S12-008",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 5.21,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-008.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-12",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.71,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S12-009",
+    "postac": "PAWEŁ",
+    "od": 1.5,
+    "do": 2.81,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-009.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-13",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-14",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.12,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S12-010",
+    "postac": "PAWEŁ",
+    "od": 1.5,
+    "do": 2.22,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-010.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-15",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.12,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S12-011",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 2.12,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-011.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-16",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.28,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S12-012",
+    "postac": "PAWEŁ",
+    "od": 1.5,
+    "do": 2.38,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-012.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-17",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-S12-013",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 3.66,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S12-013.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-18",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ19_scena12",
+  "ujecie": "UJ19-19",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-01",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-02",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-03",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S13-001",
+    "postac": "JOANNA",
+    "od": 1.5,
+    "do": 2.17,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S13-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-04",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S13-002",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 3.15,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S13-002.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-05",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-06",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-07",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 6,
+  "okna": [
+   {
+    "kwestia": "E01-S13-003",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 3.38,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S13-003.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-08",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 4,
+  "okna": [
+   {
+    "kwestia": "E01-S13-004",
+    "postac": "JOANNA",
+    "od": 1.5,
+    "do": 2.5,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S13-004.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-09",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 7,
+  "okna": [
+   {
+    "kwestia": "E01-S13-005",
+    "postac": "AGA",
+    "od": 1.5,
+    "do": 5.55,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S13-005.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-10",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ20_scena13",
+  "ujecie": "UJ20-11",
+  "dl_plan": 7.0,
+  "dl_nowa": 7.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 7,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ21_wstawka_t1",
+  "ujecie": "UJ21-01",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ21_wstawka_t1",
+  "ujecie": "UJ21-02",
+  "dl_plan": 12.0,
+  "dl_nowa": 12.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 13,
+  "okna": [
+   {
+    "kwestia": "E01-W01-001",
+    "postac": "PREMIER",
+    "od": 2.5,
+    "do": 7.91,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-W01-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ21_wstawka_t1",
+  "ujecie": "UJ21-03",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-01",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-02",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-03",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-04",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-05",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-06",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-07",
+  "dl_plan": 7.0,
+  "dl_nowa": 7.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 7,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-08",
+  "dl_plan": 5.0,
+  "dl_nowa": 5.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 5,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-09",
+  "dl_plan": 14.0,
+  "dl_nowa": 16.71,
+  "pre_roll": 1.0,
+  "dl_generowania": 18,
+  "okna": [
+   {
+    "kwestia": "E01-S14-001",
+    "postac": "RZECZNIK WHO",
+    "od": 4.0,
+    "do": 13.71,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S14-001.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-10",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-11",
+  "dl_plan": 10.0,
+  "dl_nowa": 10.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 10,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-12",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-13",
+  "dl_plan": 2.0,
+  "dl_nowa": 2.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-14",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-15",
+  "dl_plan": 4.0,
+  "dl_nowa": 4.0,
+  "pre_roll": 1.0,
+  "dl_generowania": 5,
+  "okna": [
+   {
+    "kwestia": "E01-S14-002",
+    "postac": "AGA",
+    "od": 2.0,
+    "do": 3.51,
+    "plik_wspolny": false,
+    "kwestia_trwa_dalej": false,
+    "plik": "media/elevenlabs_nowe/E01/E01-S14-002.mp3"
+   }
+  ]
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-16",
+  "dl_plan": 6.0,
+  "dl_nowa": 6.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 6,
+  "okna": []
+ },
+ {
+  "sekwencja": "UJ22_scena14_zero_day",
+  "ujecie": "UJ22-17",
+  "dl_plan": 3.0,
+  "dl_nowa": 3.0,
+  "pre_roll": 0.0,
+  "dl_generowania": 4,
+  "okna": []
+ }
+]
