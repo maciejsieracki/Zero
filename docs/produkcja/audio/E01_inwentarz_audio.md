@@ -106,7 +106,7 @@
 | E01-P2-016 | VERA | Powiedział? To znaczy, że idziemy. | 1700 | **BRAK** |  |  |
 | E01-P2-017 | AGA | Pappaaaaa. Jutro park? | 2000 | **BRAK** |  |  |
 | E01-P2-018 | DĄBROWSKI | Jutro park. Obiecuję. | 1000 | **BRAK** |  |  |
-| E01-S06-001 | DYŻURNA | Marta -- masz pilny na wewnętrznym. Numer trzy. | 2800 | **BRAK** |  |  |
+| E01-S06-001 | DYŻURNA | Marta -- masz pilny na wewnętrznym. Numer trzy. | 2800 | **BRAK** |  |  **NIEUŻYWANA (ECHO-391: dyspozytorka wypada ze sceny 8; plik nagrania zostaje, nie usuwać)** |
 | E01-S06-002 | MARTA | Kowalska, słucham. | 800 | **BRAK** |  |  |
 | E01-S06-003 | MARTA | Kiedy? | 400 | **BRAK** |  |  |
 | E01-S06-004 | MARTA | Rozumiem. Przekażę dalej. | 1200 | **BRAK** |  |  |

@@ -1,5 +1,8 @@
 # ZERO — E01 ADAM — SCENA 6 — podzial na ujecia (UJ09)
 
+> **ECHO-391 (2026-12-12, przebudowa sceny 8, ECHO-390):** wypada dyspozytorka/dyżurna i jej kwestia (K01, Z04, UJ9-02); Marta odbiera telefon dzwoniący NA JEJ BIURKU, siedząc, nie przechodzi nigdzie i odkłada słuchawkę na to samo miejsce (Z05 „Marta idzie do telefonu”, UJ9-03 wstawanie/chodzenie i UJ9-14 powrót — nieaktualne; wszędzie, gdzie ten plan mówi o dyżurnej, drodze do telefonu, telefonie na ścianie lub pustym stanowisku, czytaj wg karty `docs/produkcja/wideo/KARTY_UJEC_scena6.md` sek. A0.6). Biurka w równoległych rzędach. Reszta planu bez zmian.
+
+
 > **Nota (ZERO-E01-UJECIA-014, 2026-12-07):** w filmie: scena 8. Obowiązuje karta `docs/produkcja/wideo/KARTY_UJEC_scena6.md`, sek. A0 (przegląd po scenach 0–6 i T−10: GPT do obrazów, pełna sala, rekwizyty, czasy mowy z pomiaru, muzyka Q18 B, ECHO-111) — przy sprzeczności z tym planem rozstrzyga karta [`DECYZJE_karty_ujec.md`; ECHO-141, ECHO-171, ECHO-180, ECHO-182, ECHO-201].
 
 Temat: ZERO-UJECIA-008-scena-06 (ECHO-044). Rola: Operator (model Sonnet 5.5, ECHO-042). Data: 2026-11-28.

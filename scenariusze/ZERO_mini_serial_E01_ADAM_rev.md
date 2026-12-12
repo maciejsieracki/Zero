@@ -54,7 +54,6 @@ OBSADA -- ODCINEK 1
   Pielęgniarka Joanna        Szpital Bielański (sceny 4, 17).
   Beata                      Dyspozytorka PSE (scena 15).
   Marcin                     Technik PSE w terenie, tylko głos przez radio (scena 6).
-  Dyżurna PSE                (scena 8).
   Agnieszka, Ela             Dyspozytorki PSE przejmujące stanowiska (scena 15).
   Pacjent                    Ok. 45 lat, pierwszy przypadek (scena 4).
   Studenci Pawła             Dwie studentki i student (scena 4).
@@ -1359,17 +1358,14 @@ T−9
 
   Normalna popołudniowa zmiana.
 
-Marta przy konsolach. Telebimy spokojne. Oblicza coś,
-rozmawia z Tomkiem przy mapie sieci.
+Marta siedzi przy swoim biurku, przy konsolach. Telebimy spokojne.
+Oblicza coś, rozmawia z Tomkiem przy mapie sieci.
 
-Nagle: zadzwoniła dyżurna z drugiego końca sali.
+Nagle: zadzwonił telefon na jej biurku.
+(ECHO-391: bez dyżurnej; Marta odbiera sama, siedząc, i przez całą
+rozmowę nie zmienia miejsca. Biurka sali stoją w równoległych rzędach.)
 
-  DYŻURNA
-  Marta -- masz pilny na wewnętrznym. Numer trzy.
-
-Marta idzie do telefonu.
-
-  MARTA (odbiera)
+  MARTA (odbiera, siedząc)
   Kowalska, słucham.
 
 Słucha. Jej twarz się nie zmienia -- ale coś w niej
@@ -1383,7 +1379,7 @@ Słucha dalej.
   MARTA
   Rozumiem. Przekażę dalej.
 
-Odkłada słuchawkę. Stoi przez chwilę.
+Odkłada słuchawkę na to samo miejsce na biurku. Siedzi przez chwilę.
 
 Tomek podchodzi.
 
@@ -1405,7 +1401,7 @@ Tomek patrzy na nią.
   MARTA (bardzo spokojnie)
   Tak. Pewnie zakłócenia.
 
-Wraca do swoich monitorów. Twarz neutralna, zawodowa.
+Odwraca się do swoich monitorów. Twarz neutralna, zawodowa.
 
 Tylko raz -- przez jedną sekundę -- patrzy na szafę
 gdzie leży żółta teczka.

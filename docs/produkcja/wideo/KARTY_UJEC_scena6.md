@@ -17,6 +17,32 @@ z gotowych klipów S2-H 2,0 s / 3,5 s i S2-L). Ten plik niczego nie generuje i n
 
 Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi różni. Każdy punkt ma źródło (ECHO z `autobot/DECYZJE.md` albo plik oceny). Treść scenariusza i dialogów bez zmian. Zestawienie wszystkich kart: `docs/produkcja/wideo/PRZEGLAD_planow_po_scenach_0-6.md`. Koszt 0, nic nie generowano.
 
+## A0.6 PRZEBUDOWA SCENY — ECHO-390/391 (2026-12-12): NADRZĘDNA wobec A0.1–A0.5 i sek. 0–7
+
+Decyzja właściciela (ECHO-390, 391): wypada dyspozytorka/dyżurna wołająca Martę do telefonu (cała wstawka od ok. 4. s razem z kwestią
+E01-S06-001); telefon dzwoni NA BIURKU Marty, odbiera go sama, SIEDZĄC, nigdzie nie idzie ani nie zmienia stanowiska przez całą rozmowę
+i odkłada słuchawkę na to samo miejsce; biurka sali stoją w RÓWNOLEGŁYCH rzędach (układ z klatek 0–3 s). Dialog i sens sceny bez zmian.
+Zachowane z filmu: 0–3 s, 44–59 s, 70–78 s; do przebudowy: 4–43 s i 60–69 s (ECHO-390). Scenariusz: scena 8, nowe didaskalia.
+
+| Ujęcie | Było | Jest (ECHO-391) |
+|---|---|---|
+| UJ9-01 | plan ogólny, puste stanowisko z telefonem w kadrze | bez zmian poza ułożeniem biurek w równoległych rzędach; telefon, który zadzwoni, stoi na biurku Marty (przy jej prawym monitorze) |
+| UJ9-02 | dyżurna woła przez salę (E01-S06-001, 8 s) | **WYPADA** (ujęcie i kwestia; nie generować, nie montować) |
+| UJ9-03 | Marta wstaje, dwa kroki do telefonu na pustym stanowisku obok | telefon dzwoni na jej biurku; Marta siedząc patrzy na niego, odkłada długopis, podnosi słuchawkę; NIE wstaje, nie idzie |
+| UJ9-04…07 | Marta stoi przy telefonie pustego stanowiska | Marta siedzi przy swoim biurku, słuchawka z jej telefonu; w UJ9-07 odkłada ją na te same widełki |
+| UJ9-08 | Tomek podchodzi do Marty stojącej przy pustym stanowisku | Tomek podchodzi do siedzącej Marty (z równoległego rzędu, bez przechodzenia przez meble); Marta siedzi nieruchomo |
+| UJ9-09…13 | Marta stoi | Marta siedzi, Tomek stoi obok biurka; kwestie bez zmian |
+| UJ9-14 | Marta wraca do konsoli i siada | Marta odwraca się do monitorów (siedzi cały czas) |
+| UJ9-15…17 | bez zmian | bez zmian |
+
+**Dźwięk:** kwestia E01-S06-001 NIEUŻYWANA (plik nagrania zostaje); dzwonek telefonu biurkowego to efekt (PROPOZYCJA: najpierw z biblioteki,
+bez zlecenia płatnego); poprzednie zapisy „telefon nie dzwoni, wywołanie zapowiada dyżurna” nieaktualne. Muzyka: znacznik „od S06-001”
+(ECHO-173) przesuwa się na pierwszą kwestię Marty (E01-S06-002). Okna ust A0.4 UJ9-04…13 pozostają co do czasów kwestii, ale oś sceny
+(`E01_SCENA08_os_v3.json`) nie obejmuje już okna 5,50–9,03 s i wymaga nowej osi (film v8: osobny montaż przebudowany).
+**Prompty wideo:** sek. 4 i `media/E01_sc8/spec_sc8_flash480.json` opisują stan sprzed ECHO-391 (stojąca Marta, dyżurna, puste stanowisko);
+przed generacją przepisać wg tabeli; nowe klipy startują od ostatniej dobrej klatki (3. s i 59. s; ECHO-388). Kontrola: „exactly one telephone on
+Marta's desk, she stays seated, no second woman, desks in parallel rows”.
+
 ### A0.1 Zasady ogólne z produkcji scen 0–6 i T−10
 
 - **Klatki i referencje:** od wznowienia prac obrazy (klatki startowe, ostatnie klatki, poprawki referencji) robimy przez API GPT; Seedream tylko jako zapas. Płatnie zlecamy wyłącznie wideo, zawsze za zgodą z kwotą. Wszędzie, gdzie ta karta podaje „Seedream, ok. 0,04 USD”, czytaj „GPT (opłacone z góry), test na jednym obrazie przed pierwszą serią” [ECHO-141, ECHO-201].
@@ -350,6 +376,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
 - **Kontrola:** jedna Marta, jeden Tomek; mapa Polski zielona; Tomek stoi na wolnej podłodze, nie w biurku.
 
 ### UJ9-02 — dyżurna woła przez salę (okno dyżurnej) — 8 s
+> **ECHO-391 (A0.6):** UJ9-02 i kwestia E01-S06-001 WYPADAJĄ (dyspozytorka usunięta). Treść poniżej to historia, nie do generacji.
 - **Kadr:** plan średni (od pasa) DYŻURNEJ samej, przy jej biurku w ostatnim rzędzie; 3/4, patrzy w LEWO kadru (w stronę
   przodu sali, ku Marcie poza kadrem) (`DYZURNA_30_3_4_lewo`); tło: tylna ściana z długim oknem wewnętrznym, nieostra
   (`M02_PSE_SALA_PL_widok_S`, BEZ szklanych drzwi w kadrze). Kamera statyczna. „EXACTLY ONE person in the foreground”.
@@ -365,6 +392,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
   drzwi w kadrze; czytelny tekst na monitorach.
 
 ### UJ9-03 — Marta reaguje, odkłada długopis, wstaje i robi dwa kroki do telefonu biurkowego na pustym stanowisku obok (bez mowy) — 7 s — TRYB KLATEK [ECHO-224]
+> **ECHO-391 (A0.6):** telefon dzwoni na biurku Marty; Marta odbiera SIEDZĄC, nie wstaje, nie robi kroków (nadrzędne wobec opisu poniżej: wstawanie, kroki, puste stanowisko).
 > **Ślad (ECHO-224):** było — kadr z przodu-lewej, Marta wstaje, obchodzi krzesło i wychodzi z kadru w prawo wolnym przejściem przy oknach w stronę telefonu ściennego (pełny tekst: commit `9e6e671`, ten plik) → jest — kamera z tyłu, Marta zostaje w kadrze, dwa kroki w LEWO kadru do pustego stanowiska sąsiedniego (A0.5).
 - **Kadr:** plan średni szeroki z tyłu-z prawej: kamera w przejściu między 4. rzędem (Marty) a 5. rzędem [D6B r2: było „między drugim a trzecim
   rzędem”], ok. 2,5 m za krzesłem Marty,
@@ -392,6 +420,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
   start ruchu krzesła w 3,80 ±0,2 s.
 
 ### UJ9-04 — „Kowalska, słucham.” (okno Marty) — 5 s [ECHO-224]
+> **ECHO-391 (A0.6):** Marta siedzi przy swoim biurku, słuchawka z jej własnego telefonu; „przy pustym stanowisku obok” nieaktualne.
 > **Ślad (ECHO-224):** było — plan średni przy telefonie ściennym na ścianie czołowej, kamera wzdłuż ściany (baza B4) → jest — przy telefonie biurkowym na pustym stanowisku obok (A0.5). Okno ust bez zmian (A0.4).
 - **Kadr:** plan średni (od pasa) MARTY samej, stojącej przy pustym stanowisku obok swojego. Kamera w przejściu środkowym przy
   lewym końcu konsoli, na wysokości oczu, patrzy wzdłuż konsoli w stronę okien: blat pustego stanowiska z czarnym telefonem
@@ -450,6 +479,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
   stuk słuchawki poza 4,60–5,00.
 
 ### UJ9-08 — Marta stoi przez chwilę; Tomek podchodzi przejściem środkowym (bez mowy) — 5 s — TRYB KLATEK [ECHO-224]
+> **ECHO-391 (A0.6):** Marta siedzi przy swoim biurku (odłożyła słuchawkę na to samo miejsce); Tomek podchodzi do niej.
 > **Ślad (ECHO-224):** było — kamera na ścianę czołową z telefonem ściennym, Tomek idzie wolnym pasem wzdłuż ściany czołowej (baza B3) → jest — Tomek schodzi od telebimu przejściem środkowym do lewego końca konsoli Marty (A0.5). **D6B r2:** było — start przed telebimem (ok. 8–10 m w 2,8 s) → jest — start w przejściu przy lewym końcu 3. rzędu (ok. 2,5–3 m, zwykły krok); audio i montaż bez zmian.
 - **Kadr:** plan średni szeroki, DWÓJKA: kamera w przejściu środkowym (to z kanałami kablowymi, widoczne na `UJ7-01_start_v5`),
   ok. 4 m za konsolą Marty, na wysokości oczu, patrzy na ścianę czołową; w głębi telebim z zieloną mapą; Marta przy PRAWEJ
@@ -519,6 +549,7 @@ cyfr), muzyki i logo; „desks, chairs, the cabinet and the desk phones are soli
 - **NIGDY:** odwraca się przed końcem mowy (3,50); łzy; Tomek wchodzi w kadr.
 
 ### UJ9-14 — wraca dwa kroki do swojego biurka i siada; cisza 3 s (bez mowy) — 6 s — TRYB KLATEK [ECHO-224]
+> **ECHO-391 (A0.6):** Marta nie wraca z drogi — cały czas siedzi; ruch ogranicza się do odwrócenia się do monitorów.
 > **Ślad (ECHO-224):** było — Marta wchodzi z prawej krawędzi kadru wolnym przejściem przy oknach, siada 2,6–3,6, klawisze od ok. 4,5 s → jest — ten sam ustaw co nowe UJ9-03, Marta przechodzi dwa kroki w PRAWO od pustego stanowiska; siadanie przesunięte na zmierzony skrzyp 3,00–3,93; klawiszy w tym ujęciu w audio v3 nie ma.
 - **Kadr:** ten sam ustaw co UJ9-03 (z tyłu-z prawej, ok. 2,5 m za krzesłem Marty). Kamera STATYCZNA. Tomka nie ma w kadrze
   (stoi w przejściu środkowym poza lewą krawędzią). Każde inne biurko w kadrze zajęte (A0.1).
