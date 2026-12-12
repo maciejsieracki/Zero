@@ -1,0 +1,40 @@
+{
+ "klatka": "G3",
+ "plik": "media/E01_sc8/przebudowa/obrazy_A/G3_START_r1.png",
+ "sha256": "6d9a38765868dd610a2b79fe808f0442568c78348e92dd7f0891e44295113039",
+ "podglad": "media/E01_sc8/przebudowa/obrazy_A/PODGLAD_G3_START_r1.png",
+ "runda": 1,
+ "koszt_usd": 0.059,
+ "size": "2560x1440",
+ "wejscia": [
+  {
+   "rola": "R1",
+   "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png",
+   "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e"
+  },
+  {
+   "rola": "R2",
+   "plik": "media/scena5/klatki/S6-stanowisko_ref_v6.jpg",
+   "sha256": "6585fb6be8d8227d0d6d612404d5a44afb6e97fc5e96e6d95ac5188ccbb9e6fb"
+  },
+  {
+   "rola": "R3",
+   "plik": "media/E01_sc8/przebudowa/obrazy_A/G2_START_r3.png",
+   "sha256": "1af9bc43c0312653728b3286600762912a832255482e3739ffe272d157abd484"
+  }
+ ],
+ "zmiana_widoku": "zmiana widoku: plan sredni (przejscie srodkowe) zmienia sie na zblizenie twarzy z poblizu na wschod, tlo okien rozmyte",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted frame of Marta in profile in front of the window wall: her face, hair and graphite jacket, the very soft blurred window wall and desk rows; keep this camera direction and closeness. 2) model of the black desk telephone with a spiral cord and a handset: ONLY the handset and cord model, not its camera, desk or the mobile phones. 3) previous frame of this phone call from a wider view: the same woman, the same black handset held in her left hand at her left ear, the same room; use it for continuity only, not its framing.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: the same dispatch room seen looking EAST: behind Marta a row of tall windows with thin muntins and warm afternoon sun, only green treetops and sky behind the glass, and softly out of focus rows of desks with seated operators; the background is strongly blurred.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nCAMERA: static, eye height, about one and a half metres west of Marta, looking east. SHOT: close-up from the shoulders up of Marta in clean profile facing frame-LEFT, listening on the telephone: the black desk handset is held by her LEFT hand at her left ear, five fingers visible, the spiral cord hanging down out of the frame; eyes lowered and focused, a slight tension in the brow, lips together. The edge of one monitor may appear at the far left. Marta is the only person in the foreground.\nRULES: draw the named people exactly once each, no extra named person, no reflection of a person; all mouths closed; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's; furniture is solid; no readable text, letters, numbers or logos; static camera; exactly ONE desk telephone on Marta's desk, no mobile phone anywhere.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, second woman, extra chair, bowing, mobile phone, smartphone, second telephone on her desk, L-shaped desk, desk standing sideways to the rows, desks facing away from the wall screen, tower or large building in the window, headset on her head, hand over the face, handset in front of her mouth, Tomek.",
+ "prompt_sha256": "6acd9042d390553f729fa807456c10be95a0ea617a19253911c026bc13c3a1d5",
+ "slowa_promptu": 510,
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "sek": 30.8,
+ "skrypt": "media/E01_sc8/przebudowa/zlecenia_obrazy_A.py",
+ "zgoda": "media/E01_sc8/przebudowa/ZGODA_LIMIT_SC8_OBRAZY_V1.json",
+ "status_oceny": "oczekuje na niezalezna ocene (Evaluator, FC); wlasna ocena operatora nie jest werdyktem"
+}

@@ -1,0 +1,40 @@
+{
+ "klatka": "G2",
+ "plik": "media/E01_sc8/przebudowa/obrazy_A/G2_START_r2.png",
+ "sha256": "51b572f2d4fe5fd52ae1f22ed5d8261a7d2a8f2e57beb1d7750bd11414ff8334",
+ "podglad": "media/E01_sc8/przebudowa/obrazy_A/PODGLAD_G2_START_r2.png",
+ "runda": 2,
+ "koszt_usd": 0.059,
+ "size": "2560x1440",
+ "wejscia": [
+  {
+   "rola": "R1",
+   "plik": "media/E01_sc8/przebudowa/klatki/UJ9-01_n95_ostatnia_klatka_film_3s667.png",
+   "sha256": "c943eb473a0c8dbc8736f8999caa0122f3762c2dd660960a56428cca29994958"
+  },
+  {
+   "rola": "R2",
+   "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png",
+   "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e"
+  },
+  {
+   "rola": "R3",
+   "plik": "media/scena5/klatki/S6-stanowisko_ref_v6.jpg",
+   "sha256": "6585fb6be8d8227d0d6d612404d5a44afb6e97fc5e96e6d95ac5188ccbb9e6fb"
+  }
+ ],
+ "zmiana_widoku": "zmiana widoku: plan ogolny od strony drzwi na polnoc zmienia sie na plan sredni z przejscia srodkowego na wschod (okna za Marta)",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) frame of this same dispatch room seen from the back of the room: ONLY the furniture, the straight parallel rows of desks, her desk, the black office chairs, the black desk telephone and the over-ear headset, not its camera or poses. 2) accepted frame of Marta in profile in front of the window wall: her face, hair and graphite jacket, and the look of the window wall and the softly blurred rows of desks; keep this camera direction. 3) model of the black desk telephone with a spiral cord and handset lying along its left side: ONLY the telephone model, not its camera, desk or the mobile phones.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: the same dispatch room seen looking EAST: behind Marta the whole east wall is a row of tall windows with thin muntins and warm afternoon sun, only green treetops and sky behind the glass; all desks stand in straight PARALLEL rows facing the front wall, which is outside the frame on the left, so the rows of desks behind her run away from the camera to the right and are softly out of focus; every desk in view has a seated working operator, small and soft; each desk has two monitors, a keyboard and ONE black desk telephone.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nCAMERA: static, seated eye height, in the central aisle about three metres west of Marta, looking east. SHOT: medium shot of Marta seated at her desk in the fourth row, seen in clean profile from her LEFT side, facing frame-LEFT toward her two monitors, which stand on the desk in front of her at the left of the frame. The ONLY telephone on her desk is the black desk telephone whose base stands beside her keyboard on the side nearest the camera; she has lifted ITS handset with her LEFT hand to her left ear, elbow on the desk, the spiral cord running down to that base; no other telephone, base or boxy device stands on her desk. She listens, eyes lowered and attentive, mouth closed. An over-ear headset lies on the desk beside the keyboard, NOT on her head. The desk is one continuous straight desk top; her black office chair is under her. Marta is the only foreground person.\nRULES: draw the named people exactly once each, no extra named person, no reflection of a person; all mouths closed; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's; furniture is solid; no readable text, letters, numbers or logos; static camera; exactly ONE desk telephone on Marta's desk, no mobile phone anywhere.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, second woman, extra chair, bowing, mobile phone, smartphone, second telephone on her desk, L-shaped desk, desk standing sideways to the rows, desks facing away from the wall screen, tower or large building in the window, headset on her head, handset on its cradle, Tomek, standing operator.",
+ "prompt_sha256": "693e52a99409b4c45456c3c108145552e6bbda3e656daafa6a406bd8b3f2fb8e",
+ "slowa_promptu": 640,
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "sek": 30.8,
+ "skrypt": "media/E01_sc8/przebudowa/zlecenia_obrazy_A.py",
+ "zgoda": "media/E01_sc8/przebudowa/ZGODA_LIMIT_SC8_OBRAZY_V1.json",
+ "status_oceny": "oczekuje na niezalezna ocene (Evaluator, FC); wlasna ocena operatora nie jest werdyktem"
+}

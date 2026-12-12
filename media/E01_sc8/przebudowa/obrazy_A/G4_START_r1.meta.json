@@ -1,0 +1,40 @@
+{
+ "klatka": "G4",
+ "plik": "media/E01_sc8/przebudowa/obrazy_A/G4_START_r1.png",
+ "sha256": "a286b7242553f86bce3e8e59e251d2e1cf796c24f9afcb3521b62bf81c77a9f2",
+ "podglad": "media/E01_sc8/przebudowa/obrazy_A/PODGLAD_G4_START_r1.png",
+ "runda": 1,
+ "koszt_usd": 0.059,
+ "size": "2560x1440",
+ "wejscia": [
+  {
+   "rola": "R1",
+   "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png",
+   "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e"
+  },
+  {
+   "rola": "R2",
+   "plik": "media/scena5/klatki/S6-stanowisko_ref_v6.jpg",
+   "sha256": "6585fb6be8d8227d0d6d612404d5a44afb6e97fc5e96e6d95ac5188ccbb9e6fb"
+  },
+  {
+   "rola": "R3",
+   "plik": "media/E01_sc8/przebudowa/obrazy_A/G2_START_r3.png",
+   "sha256": "1af9bc43c0312653728b3286600762912a832255482e3739ffe272d157abd484"
+  }
+ ],
+ "zmiana_widoku": "zmiana widoku: po zblizeniu twarzy powrot do planu sredniego z przejscia srodkowego na wschod (ten sam kadr co G2), poza po rozmowie",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted frame of Marta in profile in front of the window wall: her face, hair and graphite jacket and the look of the window wall and the blurred rows of desks; keep this camera direction. 2) model of the black desk telephone with a spiral cord and a handset lying along its left side: ONLY the telephone model, not its camera, desk or the mobile phones. 3) previous medium shot of the same call: keep exactly its camera, framing, room, desk, monitors, telephone position, headset on the desk and the woman; change only what is named below.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: the same dispatch room seen looking EAST: behind Marta the whole east wall is a row of tall windows with thin muntins and warm afternoon sun, only green treetops and sky behind the glass; all desks stand in straight PARALLEL rows facing the front wall (left, partly out of frame), the rows behind her run away to the right, softly out of focus; every desk in view has a seated working operator, small and soft; each desk has two monitors, a keyboard and ONE black desk telephone.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nCAMERA: static, seated eye height, in the central aisle about three metres west of Marta, looking east, the same framing as image 3. SHOT: medium shot of Marta seated at her desk in the fourth row, in clean profile facing frame-LEFT, the call is ending: she has lowered the handset away from her ear and holds it in her LEFT hand a little above the black telephone, the spiral cord hanging from it, ready to put it down. The cradle on the left side of the telephone is EMPTY, with no handset in it. Her eyes are on the telephone, serious and thoughtful, a very small nod, lips together. The over-ear headset lies on the desk beside the keyboard. One continuous straight desk top, two monitors in front of her. Marta is the only foreground person.\nRULES: draw the named people exactly once each, no extra named person, no reflection of a person; all mouths closed; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's; furniture is solid; no readable text, letters, numbers or logos; static camera; exactly ONE desk telephone on Marta's desk, no mobile phone anywhere.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, second woman, extra chair, bowing, mobile phone, smartphone, second telephone on her desk, L-shaped desk, desk standing sideways to the rows, desks facing away from the wall screen, tower or large building in the window, headset on her head, handset already in the cradle, handset at her ear, Tomek.",
+ "prompt_sha256": "20b513d72d19c5a5f93ef15748d20ee1ccfa9caf695ae87c0fd71baf2ac745e8",
+ "slowa_promptu": 596,
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "sek": 34.2,
+ "skrypt": "media/E01_sc8/przebudowa/zlecenia_obrazy_A.py",
+ "zgoda": "media/E01_sc8/przebudowa/ZGODA_LIMIT_SC8_OBRAZY_V1.json",
+ "status_oceny": "oczekuje na niezalezna ocene (Evaluator, FC); wlasna ocena operatora nie jest werdyktem"
+}
