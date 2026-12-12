@@ -2412,3 +2412,7 @@ Decyzje techniczne (ECHO-245):
 - **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** właściciel powiedział „Vera”, ale w scenie 8 przy biurku siedzi Marta — czytam jako Martę. „Od L2” czytam jako „od ok. 2.–4. sekundy”. Zostają: 0–3 s, 44–59 s, 70–78 s; nowe: 4–43 s i 60–69 s.
 - **Skutki:** decyzje ECHO-384/386 (klatka 1438, dogranie UJ9-13) i wątek UJ9-04 r4 zastąpione tą przebudową; pliki zostają w repo jako historia. Reguła kontynuacji ECHO-388 obowiązuje: nowe klipy startują od ostatniej dobrej klatki (3. s i 59. s), referencje tylko uzupełniają.
 - **Kolejność:** rozpiska ujęć + rzut sali z numerowanymi ścianami (ECHO-360) → zdjęcia referencyjne i klatki startowe (płatne, po limicie od właściciela) → pokaz właścicielowi (ECHO-362) → dopiero klipy.
+
+## ECHO-391 — scenariusz sceny 8 dostosować do przebudowy (2026-12-12)
+- **Właściciel:** „W związku z usunięciem dyspozytorki oraz odbieraniem telefonu z biurka zmień też scenariusz odpowiednio.”
+- **Wykonanie:** scenariusz E01 (scena filmu 8, ujęcia UJ9-*) i karty ujęć: wypada dyspozytorka i jej kwestia, bohaterka odbiera telefon dzwoniący na własnym biurku i nie przechodzi po sali; kopia zapasowa przed zmianą; czytanki/pochodne do odświeżenia po akceptacji. Spójnie z planem przebudowy (ECHO-390).
