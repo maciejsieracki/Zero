@@ -1,0 +1,50 @@
+{
+ "klatka": "G6",
+ "plik": "media/E01_sc8/przebudowa/obrazy_C/G6_START_r4.png",
+ "sha256": "14246ab92673e66cd089f930adbfa83e86270d98c5d890e99de08c1832d252fe",
+ "podglad": "media/E01_sc8/przebudowa/obrazy_C/PODGLAD_G6_START_r4.png",
+ "runda": 4,
+ "koszt_usd": 0.075,
+ "size": "2560x1440",
+ "wejscia": [
+  {
+   "rola": "R1",
+   "plik": "media/E01_sc8/przebudowa/klatki/UJ9-11-12_n124_ostatnia_klatka_film_59s875.png",
+   "sha256": "588b95f38fafcf9a9ed07224d21c82343e6c42a3734e02f708f00f8b02caf0c6"
+  },
+  {
+   "rola": "R2",
+   "plik": "media/E01_sc8/przebudowa/obrazy_A/G5_START_r1.png",
+   "sha256": "d27d42f836a9e8c936e34264318a1eec3d266e40aaa6e6d03395c8f37e0867ca"
+  },
+  {
+   "rola": "R3",
+   "plik": "media/referencje/postacie/MARTA_38_sc2_H_37s.png",
+   "sha256": "694819fbb97132c96c7f7a41e4ebf3a3d803b0faebbfca1c1d12f7b04501b2da"
+  },
+  {
+   "rola": "R4",
+   "plik": "media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png",
+   "sha256": "67fca97492100d0f007ec154de94ab245082c48727a550bd2021957db087486e"
+  },
+  {
+   "rola": "R5",
+   "plik": "media/E01_sc8/przebudowa/obrazy_B/G6_START_r3.png",
+   "sha256": "41723f0d2a5e0e97127c0724a81c59d729aaf2811142c5c91d6da20067d539b3"
+  }
+ ],
+ "zmiana_widoku": "zmiana widoku: po zblizeniach Tomka (widok z przejscia, Tomek mowi) kamera wraca na plan sredni z tylu sali na polnoc, Marta stoi przy swoim biurku, Tomka w kadrze brak; tlo wg ostatniej klatki 59 s",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) last frame of the preceding shot: ONLY the room, wall screen, cabinet, windows, desks and light; ignore the man. 2) the same room from the back: ONLY the parallel desk rows and her desk, not its camera or people. 3) Marta standing: figure, hair, jacket only, not its camera. 4) Marta: face and hair only, not its camera. 5) a nearly correct picture of this same shot: keep its room, light, wall screen, windows, her desk with two monitors, keyboard, headset and ONE telephone; make ONLY the corrections named below.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM: as in images 1 and 5: the front wall screen with its ONE green map and a grey cabinet at the left, ALL desks in straight PARALLEL rows facing the screen, tall windows with afternoon sun at the right, seated operators softly out of focus.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes.\nCAMERA: static, standing eye height, behind the fifth row about two metres south of Marta, looking north. SHOT: MEDIUM shot, clearly closer than image 5: frame from the wall screen at the far left to the windows at the far right, with Marta large in the right half, cut at the hips. Marta STANDS at her desk in the fourth row, her body and her FACE turned about three-quarters toward frame-LEFT: both her cheek, her eye, her nose and her lips are clearly visible in the light from the windows, lips slightly parted as if she is about to speak, serious and thoughtful; one hand rests on the back of her black chair. At the left of her stands the rest of her desk with two monitors, one keyboard, ONE black desk telephone at the frame-left of the keyboard with its handset in the cradle, and the headset; beside it, on her left, the empty desk of the absent colleague with its black chair pulled back, nobody in it. At her right the neighbouring desk has a small seated operator with his back to the camera, working. The aisle and the floor in front of the wall screen are EMPTY: no Tomek, no other standing person.\nCORRECTIONS to image 5: face in three-quarter view with visible lips; closer camera; the telephone that stood right of her monitors is removed, bare desk top there; no loose monitor at any frame edge.\nRULES: draw the named people exactly once each, no extra named person, no reflection of a person; all mouths closed; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's; furniture is solid; no readable text, letters, numbers or logos; static camera; exactly ONE desk telephone on Marta's desk, no mobile phone anywhere.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, second woman, extra chair, bowing, mobile phone, second telephone, L-shaped desk, standing operators, headset on her head, Marta sitting, Tomek, second standing person, person in the aisle, second telephone, monitor with its back to the camera, building in the window.",
+ "prompt_sha256": "9aed6ce5933bb611cfa2800fa559e267531145fd66419112de2ab836dd02a60a",
+ "slowa_promptu": 642,
+ "usage": {
+  "input_images": 5,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "sek": 33.4,
+ "skrypt": "media/E01_sc8/przebudowa/zlecenia_obrazy_A.py",
+ "zgoda": "media/E01_sc8/przebudowa/ZGODA_LIMIT_SC8_OBRAZY_V1.json",
+ "status_oceny": "oczekuje na niezalezna ocene (Evaluator, FC); wlasna ocena operatora nie jest werdyktem"
+}

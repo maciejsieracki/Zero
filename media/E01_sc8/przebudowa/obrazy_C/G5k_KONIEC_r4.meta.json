@@ -1,0 +1,40 @@
+{
+ "klatka": "G5k",
+ "plik": "media/E01_sc8/przebudowa/obrazy_C/G5k_KONIEC_r4.png",
+ "sha256": "8ee9ad0271d4be0a735b2ff4928d5730b273b1fd10e6b30a5faefcbce2841778",
+ "podglad": "media/E01_sc8/przebudowa/obrazy_C/PODGLAD_G5k_KONIEC_r4.png",
+ "runda": 4,
+ "koszt_usd": 0.059,
+ "size": "2560x1440",
+ "wejscia": [
+  {
+   "rola": "R1",
+   "plik": "media/referencje/postacie/MARTA_TOMEK_sc2_I_43s.png",
+   "sha256": "4676eb3a02a93123016f859ad8be5601a25e3e16b3bb38b485c87fffa5ae2f73"
+  },
+  {
+   "rola": "R2",
+   "plik": "media/E01_sc8/przebudowa/obrazy_A/G5_START_r1.png",
+   "sha256": "d27d42f836a9e8c936e34264318a1eec3d266e40aaa6e6d03395c8f37e0867ca"
+  },
+  {
+   "rola": "R3",
+   "plik": "media/E01_sc8/przebudowa/obrazy_A/G5k_KONIEC_r2.png",
+   "sha256": "8331d738da87cd395958b82d6dad5013c1b0bbf189fe269de7af9bcca8b48818"
+  }
+ ],
+ "zmiana_widoku": "klatka koncowa klipu N5 (tryb klatek): ten sam widok co G5, zmienia sie poza (Marta wstaje, Tomek podchodzi)",
+ "prompt": "MODE: new picture from this text; attached images are references, not drafts. Draw ONE new picture.\nIMAGES: 1) accepted frame of the two of them from another scene, standing close and looking at each other: ONLY their faces, hair, clothes and the way they face each other, not its camera or room. 2) the first frame of this same shot: keep exactly its camera, room, light, desks, rows, background operators and props. 3) a nearly correct picture of this same shot, to be corrected: keep exactly its camera, room, light, desks, rows, background operators, Marta with her pose and her black chair, the ONE telephone and the headset on her desk; make ONLY the one correction named below.\nSTYLE: modern Japanese anime and manga, clean line art, soft cel shading, hand-painted feature-film anime backgrounds, semi-realistic proportions, muted natural colours, painted look, the same drawing style as the attached images. FORMAT: one still image, 16:9 landscape, full frame, no bars, no borders.\nLIGHT: present day, afternoon; cool working light plus warm sun streaks from the windows; the wall screen shows ONE calm green map of Poland.\nROOM (image 1 wins over words): the same dispatch room as in image 1, looking NORTH from the back of the room: the front wall screen with its ONE green map and a grey cabinet at its left; ALL desks in straight PARALLEL rows facing the screen, none L-shaped, none sideways; tall windows with afternoon sun on the RIGHT side wall; a central aisle with cable trays on the left; every desk in view has a seated operator, softly out of focus, except the empty desk beside Marta.\nCHARACTERS (the same as in the attached references): Marta, a woman of about 38: focused intelligent face, alert brown eyes; dark-brown hair in a LOW loose bun with a few strands at the face; dark-graphite loose zip jacket with a stand collar over a dark T-shirt; dark straight trousers; dark shoes. Tomek, a man of about 35: slightly tired everyday face, soft jaw, warm hazel eyes; short tousled brown hair; light-blue collared shirt, sleeves rolled to the elbows, top button open; navy trousers; brown shoes; empty hands.\nCAMERA: static, standing eye height at the back of the room near the glass doors, looking toward the front wall, exactly the same view as images 2 and 3. SHOT: wide shot. Image 3 already shows the right room and the right Marta: she STANDS at her desk in the fourth row, in the RIGHT half of the frame, her black office chair clearly visible beside her, one hand on its back; ONE black desk telephone with its handset in the cradle and the over-ear headset on her desk. ONE correction only: Tomek does NOT stand at the wall screen any more. He stands close to Marta, on the floor right beside the pulled-back black chair of the empty desk next to hers, only about one metre to the frame-LEFT of Marta, facing frame-RIGHT toward her, arms relaxed at his sides; the two look at each other. The floor in front of the wall screen is EMPTY. All others are seated operators.\nRULES: draw the named people exactly once each, no extra named person, no reflection of a person; all mouths closed; five fingers on each visible hand, no extra hands or limbs; nobody bows; frame-left and frame-right are the viewer's; furniture is solid; no readable text, letters, numbers or logos; static camera; exactly ONE desk telephone on Marta's desk, no mobile phone anywhere.\nAvoid: text, letters, numbers, logo, watermark, caption, speech bubble, panel border, black bars, photorealistic, 3D render, film grain, extra fingers, extra hands, extra limbs, duplicated person, extra person, second woman, extra chair, bowing, mobile phone, second telephone, L-shaped desk, standing operators, headset on her head, Marta sitting, Tomek at the wall screen, Tomek far from Marta, Tomek touching Marta, second telephone, missing chair.",
+ "prompt_sha256": "739cd58c4d53cf8e4874ede55906136a55eb3e42b1204d6d60e00f91eabb06fd",
+ "slowa_promptu": 647,
+ "usage": {
+  "input_images": 3,
+  "generated_images": 1,
+  "output_tokens": 14400,
+  "total_tokens": 14400
+ },
+ "sek": 35.9,
+ "skrypt": "media/E01_sc8/przebudowa/zlecenia_obrazy_A.py",
+ "zgoda": "media/E01_sc8/przebudowa/ZGODA_LIMIT_SC8_OBRAZY_V1.json",
+ "status_oceny": "oczekuje na niezalezna ocene (Evaluator, FC); wlasna ocena operatora nie jest werdyktem"
+}

@@ -1,0 +1,20 @@
+{
+ "klatka": "G6",
+ "zadanie": "ECHO-393: kadr sredni z r5 (bez monitora tylem na prawej krawedzi)",
+ "metoda": "kadrowanie + powiekszenie Lanczos (bez maski i bez zmiany tresci)",
+ "plik_wejscia": "media/E01_sc8/przebudowa/obrazy_C/G6_START_r5.png",
+ "sha256_wejscia": "4d553c7d962568443016136b2a446c97698043c4c736f17e5ece72795a6d5841",
+ "plik_wyjscia": "media/E01_sc8/przebudowa/obrazy_C/G6_START_r5_lokalny_v1.png",
+ "sha256_wyjscia": "4e4ae705baaed8206bbd734f4811951b4d425542746fec9252728327161c8787",
+ "kadr_xyxy": [
+  560,
+  330,
+  2200,
+  1253
+ ],
+ "powiekszenie": 1.561,
+ "piksele_poza_maska": "nie dotyczy (kadrowanie, nie retusz); rozdzielczosc 2560x1440 pochodna",
+ "koszt_usd": 0.0,
+ "skrypt": "media/E01_sc8/przebudowa/retusz/kadr_G6_r5.py",
+ "status_oceny": "oczekuje na niezalezna ocene (Evaluator, FC); wlasna ocena operatora nie jest werdyktem"
+}

@@ -4225,6 +4225,51 @@
    "plik": "media/E01_sc8/przebudowa/obrazy_B/G6_START_r3.png",
    "wejscia": 5,
    "uwaga": "ECHO-392 etap A; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "G5k_KONIEC_r4",
+   "klatka": "G5k",
+   "model": "Seedream 5.5",
+   "temat": "SEEDREAM-sc8-PRZEBUDOWA-OBRAZY-C",
+   "tryb": "obraz_z_referencji",
+   "status": "ok",
+   "runda": 4,
+   "sha256": "8ee9ad0271d4be0a735b2ff4928d5730b273b1fd10e6b30a5faefcbce2841778",
+   "czas": "2026-12-12 08:27:39",
+   "usd": 0.059,
+   "plik": "media/E01_sc8/przebudowa/obrazy_C/G5k_KONIEC_r4.png",
+   "wejscia": 3,
+   "uwaga": "ECHO-392 etap A; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "G6_START_r4",
+   "klatka": "G6",
+   "model": "Seedream 5.5",
+   "temat": "SEEDREAM-sc8-PRZEBUDOWA-OBRAZY-C",
+   "tryb": "obraz_z_referencji",
+   "status": "ok",
+   "runda": 4,
+   "sha256": "14246ab92673e66cd089f930adbfa83e86270d98c5d890e99de08c1832d252fe",
+   "czas": "2026-12-12 08:28:23",
+   "usd": 0.075,
+   "plik": "media/E01_sc8/przebudowa/obrazy_C/G6_START_r4.png",
+   "wejscia": 5,
+   "uwaga": "ECHO-392 etap A; kwota wg cennika, nie wg rachunku dostawcy"
+  },
+  {
+   "id": "G6_START_r5",
+   "klatka": "G6",
+   "model": "Seedream 5.5",
+   "temat": "SEEDREAM-sc8-PRZEBUDOWA-OBRAZY-C",
+   "tryb": "obraz_z_referencji",
+   "status": "ok",
+   "runda": 5,
+   "sha256": "4d553c7d962568443016136b2a446c97698043c4c736f17e5ece72795a6d5841",
+   "czas": "2026-12-12 08:29:59",
+   "usd": 0.075,
+   "plik": "media/E01_sc8/przebudowa/obrazy_C/G6_START_r5.png",
+   "wejscia": 5,
+   "uwaga": "ECHO-392 etap A; kwota wg cennika, nie wg rachunku dostawcy"
   }
  ]
 }

@@ -1,0 +1,39 @@
+{
+ "klatka": "G4",
+ "zadanie": "ECHO-393 retusz lokalny: usuniecie zbednego monitora tylem i budynkow w oknach",
+ "plik_wejscia": "media/E01_sc8/przebudowa/obrazy_A/G4_START_r1.png",
+ "sha256_wejscia": "a286b7242553f86bce3e8e59e251d2e1cf796c24f9afcb3521b62bf81c77a9f2",
+ "plik_wyjscia": "media/E01_sc8/przebudowa/obrazy_A/G4_START_r1_lokalny_v1.png",
+ "sha256_wyjscia": "a25a9ebf2178f23bff3acb9273bd279f00cff4d03a156caee5710220c8bf96de",
+ "skrypt": "media/E01_sc8/przebudowa/retusz/retusz_poprawa_sc8.py",
+ "bbox_maski": [
+  477,
+  394,
+  1695,
+  1138
+ ],
+ "maska_px": 151501,
+ "zmienione_px": 151211,
+ "pikseli_poza_maska_zmienionych": 0,
+ "koszt_usd": 0.0,
+ "szczegoly": {
+  "monitor": {
+   "maska_px": 53121,
+   "ziarno_sd": 6.06
+  },
+  "okna": {
+   "maska_px": 98380,
+   "pola": [
+    [
+     850,
+     1700,
+     390,
+     566,
+     412,
+     18
+    ]
+   ]
+  }
+ },
+ "status_oceny": "oczekuje na niezalezna ocene (Evaluator, FC); wlasna ocena operatora nie jest werdyktem"
+}
