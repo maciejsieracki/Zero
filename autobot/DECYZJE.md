@@ -2416,3 +2416,9 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-391 — scenariusz sceny 8 dostosować do przebudowy (2026-12-12)
 - **Właściciel:** „W związku z usunięciem dyspozytorki oraz odbieraniem telefonu z biurka zmień też scenariusz odpowiednio.”
 - **Wykonanie:** scenariusz E01 (scena filmu 8, ujęcia UJ9-*) i karty ujęć: wypada dyspozytorka i jej kwestia, bohaterka odbiera telefon dzwoniący na własnym biurku i nie przechodzi po sali; kopia zapasowa przed zmianą; czytanki/pochodne do odświeżenia po akceptacji. Spójnie z planem przebudowy (ECHO-390).
+
+## ECHO-392 — zdjęcia referencyjne do przebudowy sceny 8 (2026-12-12)
+- **Właściciel:** „12 też jest do wygenerowania.” / „Reszta się zgadza, więc możesz przygotować zdjęcia referencyjne do tych scen. Nowe” / „Potem jak to zrobisz, poprawisz, zbierz całość, wszystkie zdjęcia.”
+- **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** „12” = UJ9-12 (wariant A) trafia do nowych; „reszta się zgadza” = przyjmuję domyślne rozstrzygnięcia planu v2: Marta po rozmowie wstaje przy biurku, telefon = aparat po lewej od klawiatury, plan ogólny 0–3,71 s bez przycinania, S06-008 przesunięte o +1,0 s. Brak sprzeciwu nie jest zgodą na klipy: klipów NIE generuję, tylko obrazy.
+- **Limit (kwota w mojej propozycji, ECHO-245/382):** obrazy do **1,50 USD** (7 klatek planu + UJ9-12 + ściana W4, ≤3 rundy na obraz, jedno wywołanie naraz, dry-run przed każdym); plik zgody `media/E01_sc8/przebudowa/ZGODA_LIMIT_SC8_OBRAZY_V1.json`. Kwotę na klipy ustali właściciel po obejrzeniu obrazów.
+- **Po wygenerowaniu:** poprawki, potem zebrać wszystkie zdjęcia w kolejności filmu i pokazać (ECHO-362). Reguła kontynuacji (ECHO-388) obowiązuje.
