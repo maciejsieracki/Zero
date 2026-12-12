@@ -1,0 +1,29 @@
+{
+ "opis": "ECHO-384/385: klatki kontrolne konca UJ9-11/12 i poczatku UJ9-13 w v8_lokalny (wyciagniete ffmpeg select=eq(n,N), bez przetwarzania, PNG 854x480)",
+ "montaz": "media/E01_sc8/montaz/E01_SCENA08_v8_lokalny_z_dzwiekiem.mp4",
+ "sha256_montazu": "bf3113b491f1dd06074b0553196bde86f99e924b2aa56a9a3220bc1e6659151f",
+ "fps": 24,
+ "klatki": [
+  {
+   "plik": "UJ9-13_PIERWSZA_v8_kl1437.png",
+   "kl": 1437,
+   "czas_s": 59.875,
+   "sha256": "25cc55aa4b3e6245cfd24a330905f147c6193e63f962518af371aa9debbcfc0d",
+   "tresc": "ostatnia klatka przed 59,92 s = Tomek (UJ9-11/12, kl. 124 zrodla); nie Marta",
+   "wada": "inna postac/kadr niz klip UJ9-13; jako first_frame dalaby klip z Tomkiem"
+  },
+  {
+   "plik": "UJ9-13_v8_kl1438_pierwsza_Marta.png",
+   "kl": 1438,
+   "czas_s": 59.9167,
+   "sha256": "c61c2af90f488e1e20a9d84f37da3eda88a954488b69ab3a751f445003abc33c",
+   "tresc": "pierwsza klatka UJ9-13 w v8 (Marta, zrodlo kl. 53)",
+   "wada": "operator siedzi przy biurku z telefonem na lewym koncu (stanowisko ma byc puste)"
+  }
+ ],
+ "klatka_koncowa": {
+  "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_START_5.5_r1_lokalny.png",
+  "sha256": "8346eb207cfdb3456005c54d1f7619fd44dfddec2f65121990f3de752f476370"
+ },
+ "koszt_usd": 0
+}
