@@ -1,0 +1,42 @@
+KONTROLA GEOMETRII KUCHNI sc7 (v4); 0 zadan sieciowych, 0 USD; plik SVG: POKOJ_KUCHNIA_sc7_v4.svg
+
+1. WACHLARZE (katy od pionu w gore; + = w strone W4, - = w strone W2)
+  R1: kamera (420,655); brzeg lewy +37.9 st, prawy -30.6 st, rozwarcie 68.5 st; wielokat [(420, 655), (190, 360), (190, 170), (630, 170), (630, 300)]
+  R2: kamera (300,655); brzeg lewy +7.1 st, prawy -60.7 st, rozwarcie 67.8 st; wielokat [(300, 655), (240, 170), (630, 170), (630, 470)]
+  R4: kamera (450,655); brzeg lewy +62.0 st, prawy +17.5 st, rozwarcie 44.5 st; wielokat [(450, 655), (190, 517), (190, 170), (297, 170)]
+  KA: kamera (420,650); brzeg lewy +34.0 st, prawy -30.0 st, rozwarcie 64.0 st; wielokat [(420, 650), (190, 309), (190, 170), (630, 170), (630, 286)]
+
+2. LODOWKA a STOL i KRZESLA (31 promieni do frontu i boku lodowki; promien stolu 55 px)
+  R4: zasloniete przez stol/krzesla 0/31; minimalny odstep promienia od okregu stolu +68 px (ujemny = promien przechodzi przez stol); zasloniete przez szafke/kuchenke W4 6/31; katy lodowki +20.4..+31.7 st
+  R1: zasloniete przez stol/krzesla 0/31; minimalny odstep promienia od okregu stolu +85 px (ujemny = promien przechodzi przez stol); zasloniete przez szafke/kuchenke W4 7/31; katy lodowki +17.3..+28.6 st
+  R2: zasloniete przez stol/krzesla 0/31; minimalny odstep promienia od okregu stolu +150 px (ujemny = promien przechodzi przez stol); zasloniete przez szafke/kuchenke W4 11/31; katy lodowki +3.6..+14.3 st
+  KA: zasloniete przez stol/krzesla 0/31; minimalny odstep promienia od okregu stolu +84 px (ujemny = promien przechodzi przez stol); zasloniete przez szafke/kuchenke W4 7/31; katy lodowki +17.4..+28.9 st
+  R4: linia wzroku na srodek frontu lodowki (232,242) mija srodek stolu o 150 px (promien 55)
+
+3. KATY ELEMENTOW OD KAMER (do kontroli kuchenki w R1 i KA)
+  R1 stove   : +31.6..+50.2 st
+  R1 cabinet : +25.2..+40.2 st
+  R1 fridge  : +17.3..+28.6 st
+  R1 sink    : -39.2..-19.4 st
+  KA stove   : +32.1..+50.9 st
+  KA cabinet : +25.5..+40.7 st
+  KA fridge  : +17.4..+28.9 st
+  KA sink    : -39.8..-19.7 st
+  R4 stove   : +36.0..+53.6 st
+  R4 cabinet : +29.0..+43.7 st
+  R4 fridge  : +20.4..+31.7 st
+  R4 sink    : -34.9..-15.8 st
+
+4. ELEMENTY W KADRZE I ZGODNOSC Z PROMPTAMI / TABELA
+  W1 (R1), w kadrze: fridge, hanging, picture, switch, highchair, doorway, hutch, window, sink, stove, cabinet, shelf, gap, table, chairs, rug
+    niezgodnosci: 0
+  W2 (R2), w kadrze: fridge, hanging, picture, switch, highchair, doorway, hutch, window, sink, bin, table, chairs, rug
+    niezgodnosci: 0
+  W4 (R4), w kadrze: fridge, stove, cabinet, shelf, gap, rug
+    niezgodnosci: 0
+  UJ8-24 (KA) (KA), w kadrze: fridge, hanging, picture, switch, highchair, doorway, hutch, window, sink, stove, cabinet, shelf, gap, table, chairs, rug
+    niezgodnosci: 0
+  UJ8-28 (KA) (KA), w kadrze: fridge, hanging, picture, switch, highchair, doorway, hutch, window, sink, stove, cabinet, shelf, gap, table, chairs, rug
+    niezgodnosci: 0
+
+WYNIK: niezgodnosci w wachlarzach R1/R2/R4 + geometria lodowki: 0
