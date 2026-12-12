@@ -2427,3 +2427,8 @@ Decyzje techniczne (ECHO-245):
 - **Właściciel:** „Te, które sam uznałeś za nieprawidłowe, po prostu popraw i daj mi wszystkie ponownie, które przeszły kontrolę.”
 - **Odczyt orkiestratora:** to zgoda na poprawę obrazów z werdyktem FAIL/PWN (G2, G3, G4, G5k, G6, R-ST) w ramach dotychczasowego limitu obrazów 1,50 USD (zostaje 0,551). Najpierw retusz lokalny (0 USD, maski, `_lokalny_vN`, limit 2 na klatkę, wyjątek BG-016 dla tego zlecenia: do 3), płatna dodatkowa runda dopuszczalna tylko dla G5k i G6 (max 2 każda, wyjątek od 3 rund; łącznie nie więcej niż limit 1,50 USD). Nic ponad limit i żadnych klipów.
 - **Pokaz:** właścicielowi idą WYŁĄCZNIE obrazy z werdyktem PASS/PWN i FC ZAAKCEPTOWANA; reszta tylko wymieniona z powodem.
+
+## ECHO-394 — poprawa referencji sali R6/R7/R9: operator „plecami do plecami” (2026-12-12)
+- **Właściciel:** „Poprawki R7 i R8. Mężczyzna, który pracuje za plecami Very. Na innych ujęciach pracuje on plecami do niej, czyli plecy do plecy, a nie z boku, i trzeba to zachować. Biurko jest dostawione do tego pomieszczenia za plecami Very. Popraw te dwa.”
+- **ODCZYT ORKIESTRATORA (do sprostowania jednym zdaniem):** „Vera” = Marta (stanowisko S2, rząd 4). Na planszy referencji sali nie ma R8 (po R7 idzie R9); widoki ogólne K0 z operatorem siedzącym bokiem za Martą to R6, R7 i R9, więc poprawiam te trzy. Wymóg: operator siedzi tyłem do Marty (plecy do pleców), jego biurko jest dostawione do jej biurka od tyłu; zgodnie z zostającymi ujęciami 0–3 s.
+- **Koszt:** edycje Seedream 5.5 w ramach pozostałego limitu obrazów (ZGODA_LIMIT_SC8_OBRAZY_V1.json, zostaje 0,342 USD); przekroczenie wymaga zgody właściciela. Bez klipów.
