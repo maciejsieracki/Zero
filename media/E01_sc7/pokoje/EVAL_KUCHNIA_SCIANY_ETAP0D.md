@@ -13,7 +13,7 @@
 3. `KARTY_UJEC_P2.md` w linii 216 nadal podaje 0,6 m i rzut v2.
 
 ## Uwagi
-- Stół: prompt W1 podaje 2,5 m, rzut 2,4 m.
+- Stół: prompt W1 2,5 m, rzut 2,4 m.
 - Kadr KA: z kuchenki widać ok. 4%, garnek jest poza kadrem (35,8 st > 34,0 st), a w UJ8-24 i UJ8-28 Vera w nim miesza.
 - Szafka 45 cm i przerwa 1,0 m: decyzja operatora, właściciel jej nie potwierdził.
 
