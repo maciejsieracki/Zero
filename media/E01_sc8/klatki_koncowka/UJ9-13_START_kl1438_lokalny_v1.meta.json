@@ -1,0 +1,20 @@
+{
+ "wejscie": "media/E01_sc8/klatki_koncowka/UJ9-13_v8_kl1438_pierwsza_Marta.png",
+ "sha256_wejscia": "c61c2af90f488e1e20a9d84f37da3eda88a954488b69ab3a751f445003abc33c",
+ "wynik": "media/E01_sc8/klatki_koncowka/UJ9-13_START_kl1438_lokalny_v1.png",
+ "sha256_wyniku": "fd8f1355cd51a6b071d83b8f12fb623dc0a3af50c5b1385e13dbae63589a27e0",
+ "maska": "media/E01_sc8/klatki_koncowka/UJ9-13_START_kl1438_lokalny_v1.maska.png",
+ "sha256_maski": "b7c6ae31172b4555bba6a1029905a086982a8ee4a0c9c8e348836fb537523fef",
+ "rozmiar": [
+  854,
+  480
+ ],
+ "pikseli_w_masce": 22180,
+ "pikseli_zmienionych": 22156,
+ "pikseli_zmienionych_poza_maska": 0,
+ "metoda": "retusz lokalny: obrys operatora i krzesla (wielokat), inpaint tla + malowanie blatu, ramki monitora, pustki pod blatem i podlogi; 0 USD, bez sieci",
+ "skrypt": "media/E01_sc8/retusz_UJ9-13_kl1438.py",
+ "wersja": "v1",
+ "koszt_usd": 0.0,
+ "podglad": "media/E01_sc8/klatki_koncowka/PODGLAD_UJ9-13_kl1438_przed_po_v1.png"
+}

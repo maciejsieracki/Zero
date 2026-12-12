@@ -1,0 +1,59 @@
+{
+ "tryb": "DRY-RUN (bez sieci, bez klucza, 0 USD)",
+ "echo": "ECHO-384/386",
+ "start": {
+  "plik": "media/E01_sc8/klatki_koncowka/UJ9-13_START_kl1438_lokalny_v1.png",
+  "sha256": "fd8f1355cd51a6b071d83b8f12fb623dc0a3af50c5b1385e13dbae63589a27e0",
+  "rozmiar": [
+   854,
+   480
+  ],
+  "base64_znakow": 613248
+ },
+ "koniec_ostatnia_klatka": {
+  "plik": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_START_5.5_r1_lokalny.png",
+  "sha256": "8346eb207cfdb3456005c54d1f7619fd44dfddec2f65121990f3de752f476370",
+  "rozmiar": [
+   2560,
+   1440
+  ],
+  "base64_znakow": 5441316
+ },
+ "prompt_en": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, light, people and props; continue from it naturally. The last frame is also given as an image: the clip ends exactly on that frame (wider view, Marta standing at the LEFT end of the long console desk, next to an empty pushed-back chair). Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. The desk immediately LEFT of her in the first frame is EMPTY: nobody sits there, continuous desktop, the desk phone stands at the left end of it; nobody sits down there at any time. Every other desk is occupied by a SEATED operator working calmly, nobody in the background stands up, walks, enters or leaves. EXACTLY ONE person in the foreground, nobody close to the camera. Tomek is NOT in the frame. Second by second: 0-0.38 s she stands looking to the left, lips closed; speaking window 0.38-1.28 s: very calmly, too calmly; 1.28-1.9 s her eyes slide to the side, lips closed; 1.9-5.6 s ONE continuous calm walk towards frame-LEFT along the console (never to the right, never turning back, no stop, no jump, no cut), while the camera very slowly and smoothly pulls back and widens so that the framing flows into the last frame; 5.6-6.0 s she stands still exactly as in the last frame. LIP-SYNC RULE: Marta moves the lips ONLY inside the speaking window 0.38-1.28 s; before and after it the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). No tears, no trembling lips, no melodramatic gestures. PHYSICAL RULE: desks, chairs, the cabinet and the desk phones are solid; every person walks around them, nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing. No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos.",
+ "slow_prompt": 417,
+ "okno_ust_Marta_s": [
+  0.38,
+  1.28
+ ],
+ "audio_S06_008": {
+  "Tak.": "v8 59,3-59,8 s (przed startem klipu 59,92 s; bez ruchu ust w klipie)",
+  "Pewnie zaklocenia.": "v8 60,3-61,2 s = klip 0.38-1.28 s"
+ },
+ "ciało_zadania_szkic": {
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "content": [
+   "<text: prompt_en>",
+   {
+    "image_url": "data:image/png;base64,<...>",
+    "role": "first_frame"
+   },
+   {
+    "image_url": "data:image/png;base64,<...>",
+    "role": "last_frame"
+   }
+  ],
+  "resolution": "480p",
+  "ratio": "adaptive",
+  "duration": 6,
+  "generate_audio": false,
+  "watermark": false
+ },
+ "koszt_rundy_usd": 0.405,
+ "max_rund": 3,
+ "koszt_max_usd": 1.215,
+ "limit_usd": 1.3,
+ "wydano_dotad_w_ECHO384_usd": 0,
+ "bramka_klatek_odmowa_oczekiwana_do_EVAL": [
+  "UJ9-13 koniec: klatka bez odbioru w STATUS/FC"
+ ]
+}
