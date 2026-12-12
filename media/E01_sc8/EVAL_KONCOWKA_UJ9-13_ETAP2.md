@@ -12,7 +12,7 @@ Kolejność: karta, obraz, hash, raport.
 
 Weryfikacja (własny skrypt): SHA wejścia c61c2af9…abc33c, wyniku fd8f1355…27e0, maski b7c6ae31…3fef, końca 8346eb20…6f476370 (= plik źródłowy UJ9-14 START): zgodne. Maska 22180 px, zmienionych 22156, **0 poza maską**. Rozmiar 854x480.
 
-Obraz: operator usunięty, stanowisko bez osoby, telefon na lewym końcu nietknięty, Marta bez zmian; blat ciągły geometrycznie, ale z wadami 1–3. Liczba osób i kostium poprawne.
+Obraz: operator usunięty, stanowisko bez osoby, telefon na lewym końcu nietknięty, Marta bez zmian; blat ciągły geometrycznie, ale z wadami 1–3. Osoby i kostium poprawne.
 
 Dry-run: brak kodu sieciowego i klucza (skrypt i bramka bez importów HTTP), 0 USD; rejestr wydatków bez wpisów ECHO-384; plan 3 x 0,405 = 1,215 USD ≤ 1,30 USD. Bramka poprawnie odmawia (koniec bez odbioru). Uwaga: identyfikator modelu w pliku (jak w istniejącym zbuduj_spec_sc8.py); spec nadal wskazuje starą klatkę r2.
 
