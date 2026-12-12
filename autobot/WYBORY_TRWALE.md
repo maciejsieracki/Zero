@@ -87,3 +87,4 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 - Prace AutoBot prowadzę jako workflow: Operator → Evaluator → Obrona → Evaluator → Final Control, automatycznie (ECHO-368); granice kosztów, blokad środowiska i bramki pokazania (ECHO-362) bez zmian.
 - W workflow każdy etap dostaje w prompcie pełne wymogi i wytyczne swojego etapu (zadanie, kryteria, skille/pliki wytycznych, limity, zakazy, format raportu) — ECHO-368.
 - Poprawka klipu startuje od dokładnie ostatniej klatki poprzedzającego ujęcia z zatwierdzonego montażu; klatkę pierwszą i końcową pokazać właścicielowi (ECHO-385).
+- Błąd ciągłości w ujęciu: wyciąć wadliwy fragment i dograć ciąg dalszy od ostatniej dobrej klatki jako pierwszej klatki nowego klipu, bez generowania całego ujęcia (ECHO-387).

@@ -2386,3 +2386,7 @@ Decyzje techniczne (ECHO-245):
 ## ECHO-386 — scena 8, start klipu UJ9-13 (2026-12-12)
 - **Odpowiedź właściciela (formularz, po obejrzeniu podglądu klatek 1437/1438/UJ9-14 START):** „Klatka 1438 bez operatora”.
 - **Reguła:** wyjątek od ECHO-385 przyjęty świadomie (ostatnia klatka przed cięciem to przeciwplan Tomka, a klatka 1438 ma operatora przy biurku). Klatka 1438 poprawiona (retusz lokalny 0 USD lub edycja do 0,20 USD) → EVAL/FC klatki → wpis odbioru w bramce klatek → klip UJ9-13 (Seedance Flash 480p ≈6 s, do 3 rund po 0,405 USD, koniec = UJ9-14 START) → montaż v9; łącznie limit 1,30 USD (ECHO-384). Właścicielowi pokazuję pierwszą i końcową klatkę razem z wynikiem.
+
+## ECHO-387 — metoda: tnij i kontynuuj od pierwszej klatki (2026-12-12)
+- **Słowa właściciela:** „Bo systemy w ten sposób właśnie działają, żeby nie było przeskoków. Możesz płynnie rozpocząć, wyciąć coś i rozpocząć dalsze dogrywanie poprzez stawianie pierwszej klatki.”
+- **Reguła:** przy błędzie ciągłości w ujęciu wycinam wadliwy fragment i dogrywam dalszy ciąg jako nowy klip, którego pierwszą klatką jest ostatnia dobra klatka przed cięciem (ECHO-385); nie generuję całego ujęcia od zera. Stosuję to wprost do: UJ9-04/UJ9-07 (biurko, telefon, sc8), UJ8-24/UJ8-28 (sc7), UJ8-16 (usta). Koszt liczy się tylko za dogrywaną część (Seedance Flash 480p 0,0675 USD/s).
