@@ -1,0 +1,806 @@
+{
+ "version": 1,
+ "project": "ZERO",
+ "comment": "Scena 8 (dawna scena 6, UJ9): zbuduj_spec_sc8.py z KARTY_UJEC_scena6.md (A0.4, A0.5, sek. 4) i osi E01_SCENA08_os_v3.json; klatki wg STATUS_WERYFIKACJI_2026-12-10.md",
+ "zrodla": {
+  "karta": "docs/produkcja/wideo/KARTY_UJEC_scena6.md",
+  "os_audio": "media/audio_scen/E01/E01_SCENA08_os_v3.json",
+  "status_klatek": "media/grafika_api/STATUS_WERYFIKACJI_2026-12-10.md"
+ },
+ "kontrola": {
+  "klipy_spec": 16,
+  "ujecia_karta_sek4": 16,
+  "wiersze_A04": 16,
+  "ujecia_os": 16,
+  "suma_montazu_karta_s": 88.834,
+  "suma_montazu_os_s": 88.8334,
+  "dlugosc_osi_s": 88.8333,
+  "generowanie_s": 98,
+  "koszt_usd": 6.615,
+  "stawka_usd_s": 0.0675
+ },
+ "clips": [
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-01",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-01 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 4.0,
+    "w_montazu_s": 4.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii_ECHO218": [],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-01_START_5.5_r3.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 01 START; SHA w UJ9-01_START_5.5_r3.meta.json",
+    "sha_odbioru": "244930a9ad85802a2a026624ab511efde1374c94957fa9897344fcdfbb6e9f79",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-01_START_5.5_r3.meta.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-01_START_5.5_r3.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Wide shot of the room from standing eye height from the side of the glass door towards the front wall with the video wall; a very slow push-in of a few percent is allowed, without changing the shot size. The room stays exactly as in the first frame (never mirrored): ONE large video wall with a CALM GREEN map of POLAND (it stays green, no orange or red points), the grey two-door metal cabinet left of the video wall stays CLOSED, the row of large windows on the right, rows of console desks with two monitors and ONE black desk phone each; every desk in view is occupied by a SEATED operator working calmly, except the empty desk directly to the left of Marta's desk (its empty chair stands about 0.5 m out from the desk, facing it, and nobody moves it); nobody in the background stands up, walks, enters or leaves; nobody in the background looks like Marta, Tomek or the duty officer; the glass door stays CLOSED. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. Tomek as in the first frame: short slightly tousled brown hair, light blue collared shirt with sleeves rolled to the elbows and the top button open, navy trousers, brown shoes, empty hands. The desk phone of the empty desk: black office phone with a low slanted body, the handset lying along its LEFT side on the hook, keypad on the right and a small grey display WITHOUT readable characters, a black COILED cord, a small green line light; it stands at the LEFT end of the empty desk next to its left monitor. Marta's own desk phone next to her RIGHT monitor is never touched. The phones do not ring. EXACTLY TWO people in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Marta sits at her desk in the 4th row from the video wall, in the RIGHT half of the frame, seen from behind in three-quarter view, a black pen in her RIGHT hand. Tomek stands on the free floor in front of the video wall in the LEFT half of the frame, side-on to the video wall, facing right towards Marta, empty hands. The empty desk with its phone (handset on the hook) is directly to Marta's left. Second by second: 0-1.2 s Marta looks at her left monitor and taps the pen lightly on the desk; 1.2-2.2 s Tomek raises his RIGHT hand and calmly points at part of the map; Marta looks up at the video wall; 2.2-3.0 s Marta nods once, Tomek lowers his hand; 3.0-4.0 s Marta looks back at her monitor, Tomek looks at the video wall. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. PHYSICAL RULE: desks, chairs, the cabinet and the desk phones are solid; every person walks around them, nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-02",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-02 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 8,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 8.0,
+    "w_montazu_s": 8.0
+   },
+   "okna_ust_s": [
+    {
+     "kto": "DYZURNA",
+     "od": 1.5,
+     "do": 5.03,
+     "pauzy": [
+      [
+       3.92,
+       4.38
+      ]
+     ]
+    }
+   ],
+   "kwestie": [
+    "E01-S06-001"
+   ],
+   "tekst_kwestii_ECHO218": [
+    "Marta -- masz pilny na wewnętrznym. Numer trzy."
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-02_START_5.5_r3.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 02 START; SHA w UJ9-02_START_5.5_r3.meta.json",
+    "sha_odbioru": "a186fe75b48808a9c320ee89f5320f38ee31798d9c6f59126e20d1036e3f776a",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-02_START_5.5_r3.meta.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-02_START_5.5_r3.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium shot from the waist up of the DUTY OFFICER alone at her desk in the last row, three-quarter view, looking frame-LEFT towards the front of the room (towards Marta off screen); background: the back wall with a long interior window, out of focus, NO glass door in the frame. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The duty officer as in the first frame: long dark brown hair in a HIGH PONYTAIL with a few strands by the face, a cream-white collared blouse, dark high-waisted trousers, black flat shoes (she is NOT Marta: no low bun, no graphite jacket). EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. She stands next to her chair. Second by second: 0-1.0 s she stands and takes a breath; 1.0-1.4 s she raises her RIGHT hand to shoulder height (a \"hey, you\" gesture) and keeps it up. Speaking window 1.50-5.03 s (pause with closed lips 3.92-4.38 s): she calls loudly and clearly across the room without shouting. 5.2-6.0 s she lowers her hand; 6.0-8.0 s she keeps looking left, waits, lips closed, nods slightly as if Marta gave a sign. She does not pick up any phone and does not walk. LIP-SYNC RULE: the duty officer moves the lips ONLY inside the speaking window given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: desks, chairs, the cabinet and the desk phones are solid; every person walks around them, nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-03",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-03 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 7,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 7.0,
+    "w_montazu_s": 7.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii_ECHO218": [],
+   "tryb_klatek": "pierwsza + ostatnia",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-03_START_5.5_r1_lokalny.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 03 START; SHA w UJ9-03_START_5.5_r1_lokalny.meta.json",
+    "sha_odbioru": "35421234ad834867eea1382a27b2fa7c287c829a5abd464ea6584c1adf8e5214",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-03_START_5.5_r1_lokalny.meta.json"
+   },
+   "KONIEC": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-03_KONIEC_5.5_r2.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 03 KONIEC; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "1793247ecba3151d9b65ff37ec86b285cd6b9431530f1e4513a8041a8124ccfe",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-03_START_5.5_r1_lokalny.png",
+   "last_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-03_KONIEC_5.5_r2.png",
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Wide medium shot from behind-right: the camera stands in the aisle between Marta's row and the row behind it, about 2.5 m behind her chair, at standing eye height; Marta at her desk in the RIGHT half of the frame, seen three-quarter from behind; the empty neighbouring desk (same console, to her LEFT) in the centre-left of the frame with its phone at its LEFT end; the video wall with the green map high in the background left, windows on the right. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The last frame is also given as an image: the clip ends exactly on that frame. The room stays exactly as in the first frame (never mirrored): ONE large video wall with a CALM GREEN map of POLAND (no orange or red points), the grey cabinet CLOSED, large windows on the right, rows of console desks; every desk in view is occupied by a SEATED operator working calmly, except the empty desk directly to the left of Marta's desk (its empty chair stays 0.5 m out, nobody moves it); nobody in the background stands up, walks, enters or leaves; the glass door stays CLOSED. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. The desk phone of the empty desk: black office phone, handset lying along its LEFT side on the hook, black COILED cord, small green line light; it stands at the LEFT end of the empty desk. Marta's own desk phone is never touched. The phones do not ring. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. The green line light of the empty desk's phone blinks. Second by second: 0-1.0 s she looks at her monitor; 1.0-2.0 s she turns her head over her RIGHT shoulder to the right towards the back of the room, brows slightly up (her face in profile to the camera); 2.0-2.5 s one short nod; 2.5-3.0 s her RIGHT hand with the pen goes down to the desk; at 3.00 s the pen touches the desk to the right of the keyboard; 3.3-3.8 s both hands on the desk edge, weight forward; 3.80-4.73 s she stands up and her chair rolls back about 0.5 m from the push of her calves and stays pushed back, it does not fall; 4.8-6.2 s she takes TWO calm steps frame-LEFT along the edge of the console to the empty desk, passing behind the backrest of its empty chair on the camera side without touching it; 6.2-7.0 s she stands facing that phone, looks at the blinking light, her RIGHT hand rises above the handset (she does not pick it up yet). She does not run. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. PHYSICAL RULE: desks, chairs, the cabinet and the desk phones are solid; every person walks around them, nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-04",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-04 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 5,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 5.0,
+    "w_montazu_s": 5.0
+   },
+   "okna_ust_s": [
+    {
+     "kto": "MARTA",
+     "od": 1.49,
+     "do": 2.72,
+     "pauzy": []
+    }
+   ],
+   "kwestie": [
+    "E01-S06-002"
+   ],
+   "tekst_kwestii_ECHO218": [
+    "Kowalska, słucham."
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-04_START_5.5_r2.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 04 START; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "39d2824ff713543cc2e70a9ae48c95da3c1c76c9682596528b3b4b48660f8e53",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-04_START_5.5_r2.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Medium shot from the waist up of MARTA alone, standing at the empty desk next to hers. The camera stands in the central aisle at the left end of the console at eye height, looking along the console towards the windows: the empty desk with the black desk phone at the LEFT edge of the frame (lower left), Marta in the RIGHT half, face three-quarter to the LEFT (towards the phone and monitors); in the background right her pushed-back empty chair, rows of desks with operators and the sunny windows, out of focus. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The room stays exactly as in the first frame (never mirrored): ONE large video wall with a CALM GREEN map of POLAND (no orange or red points), the grey cabinet CLOSED, large windows on the right, rows of console desks; every desk in view is occupied by a SEATED operator working calmly, except the empty desk directly to the left of Marta's desk (its empty chair stays 0.5 m out, nobody moves it); nobody in the background stands up, walks, enters or leaves; the glass door stays CLOSED. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. The desk phone of the empty desk: black office phone, handset lying along its LEFT side on the hook, black COILED cord, small green line light; it stands at the LEFT end of the empty desk. Marta's own desk phone is never touched. The phones do not ring. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Start: she stands facing the desk about 0.3 m from its edge, handset on the hook, the green line light on, her RIGHT hand just above the handset, left arm along her body. Second by second: 0.09-0.23 s her fingers close around the handset; 0.43 s the handset leaves the hook; 0.5-1.2 s she brings it to her RIGHT ear; 1.2-1.49 s still. Speaking window 1.49-2.72 s: she speaks professionally, evenly, without warmth; no hand movement during speech. 3.0-5.0 s she listens, eyes on one point of the neighbouring monitor, left arm along her body. The handset stays in her RIGHT hand at her RIGHT ear (the far side of her head from the camera): only her fingers and the edge of the handset are visible behind her cheek; the coiled cord hangs down to the phone; her mouth and the near cheek stay fully visible. LIP-SYNC RULE: Marta moves the lips ONLY inside the speaking window given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: desks, chairs, the cabinet and the desk phones are solid; every person walks around them, nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-05",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-05 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 9,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 9.0,
+    "w_montazu_s": 9.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii_ECHO218": [],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-05_START_5.5_r1.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 05 START; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "3a86b0408b30807d4f5ec82a7b4c28692f3c43df3fd3a36362f2744af59e8bdf",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-05_START_5.5_r1.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close-up from the shoulders of MARTA alone, three-quarter to the LEFT, level, from the same side as the previous shot but closer and more from the front; background: rows of desks with operators and the windows, completely out of focus. CAMERA LOCKED: no movement, no push-in, no cut. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. The handset stays in her RIGHT hand at her RIGHT ear (the far side of her head from the camera): only her fingers and the edge of the handset are visible behind her cheek; the coiled cord hangs down to the phone; her mouth and the near cheek stay fully visible. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-3.0 s she listens, face still; 3.0-4.0 s her brows draw together very slightly and smooth out; 4.0-5.0 s eyes still, breath held; 5.0-6.0 s a slow quiet breath out; 6.0-9.0 s professional neutrality. The handset never changes hand. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. No tears, no trembling lips, no melodramatic gestures.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-06",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-06 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 11,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 11.0,
+    "w_montazu_s": 11.0
+   },
+   "okna_ust_s": [
+    {
+     "kto": "MARTA",
+     "od": 1.51,
+     "do": 1.94,
+     "pauzy": []
+    }
+   ],
+   "kwestie": [
+    "E01-S06-003"
+   ],
+   "tekst_kwestii_ECHO218": [
+    "Kiedy?"
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-06_START_5.5_r3.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 06 START; SHA w UJ9-06_START_5.5_r3.meta.json",
+    "sha_odbioru": "6985a846e180f5198bdda8b25cab0002d607c28e1fa9c53c7c2c5e450e12a8f9",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-06_START_5.5_r3.meta.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-06_START_5.5_r3.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Extreme close-up of her face from a slightly lower position, almost frontal (slightly from the left), in the RIGHT half of the frame; background completely out of focus (room, windows). STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. The handset stays in her RIGHT hand at her RIGHT ear (the far side of her head from the camera): only her fingers and the edge of the handset are visible behind her cheek; the coiled cord hangs down to the phone; her mouth and the near cheek stay fully visible. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.2 s she listens; 1.2-1.5 s she holds her breath. Speaking window 1.51-1.94 s: one quiet word. 2.1-11.0 s she keeps listening, lips closed; at about 6.5 s one slow blink. LIP-SYNC RULE: Marta moves the lips ONLY inside the speaking window given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). No tears, no trembling lips, no melodramatic gestures.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-07",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-07 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 6,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 6.0,
+    "w_montazu_s": 6.0
+   },
+   "okna_ust_s": [
+    {
+     "kto": "MARTA",
+     "od": 1.51,
+     "do": 3.48,
+     "pauzy": [
+      [
+       2.2,
+       2.6
+      ]
+     ]
+    }
+   ],
+   "kwestie": [
+    "E01-S06-004"
+   ],
+   "tekst_kwestii_ECHO218": [
+    "Rozumiem. Przekażę dalej."
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-07_START_5.5_r2_lokalny.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 07 START; SHA w UJ9-07_START_5.5_r2_lokalny.meta.json",
+    "sha_odbioru": "724c47d2a967f1711683ff32b6658974fcac098f99edd278cbc3b4b23dfc993d",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-07_START_5.5_r2_lokalny.meta.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-07_START_5.5_r2_lokalny.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close shot from the chest up from the side, from a second position in the central aisle (camera lower and closer to the desk, more in profile than the earlier medium shot), so that the phone body on the desk is in the frame at the LOWER LEFT edge; Marta in the RIGHT half, three-quarter to the LEFT. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. The desk phone of the empty desk: black office phone with a low slanted body, the handset lying along its LEFT side on the hook, keypad on the right and a small grey display WITHOUT readable characters, a black COILED cord, a small green line light; it stands at the LEFT end of the empty desk next to its left monitor. Marta's own desk phone next to her RIGHT monitor is never touched. The phones do not ring. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Start: the handset at her right ear, the phone body on the desk with an empty hook, the coiled cord from the phone to the handset. Second by second: 0-1.2 s she listens; 1.2-1.5 s a short breath in. Speaking window 1.51-3.48 s (pause with closed lips 2.20-2.60 s): calm, professional; a small nod after the first word. 3.6-3.7 s a short breath out through the nose; 3.7-4.6 s with her RIGHT hand she moves the handset away from her ear and down to the phone (the coiled cord shortens); 4.6-4.8 s she lowers it onto the hook; at 4.80 s the handset lands on the hook (visibly, it does not vanish); 4.9-6.0 s her right hand rests on the handset a moment, her eyes drop for a split second and come back. No hand movement with the handset before 3.48 s. LIP-SYNC RULE: Marta moves the lips ONLY inside the speaking window given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: desks, chairs, the cabinet and the desk phones are solid; every person walks around them, nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-08",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-08 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 5,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 5.0,
+    "w_montazu_s": 5.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii_ECHO218": [],
+   "tryb_klatek": "pierwsza + ostatnia",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-08_START_5.5_r3_lokalny_v2.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 08 START; SHA w UJ9-08_START_5.5_r3_lokalny_v2.meta.json",
+    "sha_odbioru": "75c938ce75d262bbedc8b8d5c805dcc645858a49d0ec854d78540c3b679c91fa",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-08_START_5.5_r3_lokalny_v2.meta.json"
+   },
+   "KONIEC": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-08_KONIEC_5.5_r2.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 08 KONIEC; SHA w UJ9-08_KONIEC_5.5_r2.meta.json",
+    "sha_odbioru": "a5fd1d2a7bb70ed1fa16775e855efcfdd4590550bf03d5439c4d1318213d5d88",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-08_KONIEC_5.5_r2.meta.json"
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-08_START_5.5_r3_lokalny_v2.png",
+   "last_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-08_KONIEC_5.5_r2.png",
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Wide medium two-shot: the camera stands in the central aisle (the one with cable channels) about 4 m behind Marta's console at eye height, looking towards the front wall; the video wall with the green map in the background; Marta in the RIGHT half, standing at the empty desk, seen from the side three-quarter from behind; Tomek at first in the central aisle at the left end of the 3rd row (about 3 m in front of Marta), centre-left, in the depth. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The last frame is also given as an image: the clip ends exactly on that frame. The room stays exactly as in the first frame (never mirrored): ONE large video wall with a CALM GREEN map of POLAND (it stays green, no orange or red points), the grey two-door metal cabinet left of the video wall stays CLOSED, the row of large windows on the right, rows of console desks with two monitors and ONE black desk phone each; every desk in view is occupied by a SEATED operator working calmly, except the empty desk directly to the left of Marta's desk (its empty chair stands about 0.5 m out from the desk, facing it, and nobody moves it); nobody in the background stands up, walks, enters or leaves; nobody in the background looks like Marta, Tomek or the duty officer; the glass door stays CLOSED. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. Tomek as in the first frame: short slightly tousled brown hair, light blue collared shirt with sleeves rolled to the elbows and the top button open, navy trousers, brown shoes, empty hands. Screen direction: Marta is on the frame-RIGHT side and faces frame-left; Tomek on the frame-LEFT side faces frame-right. EXACTLY TWO people in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. The handset is on the hook. Second by second: 0-1.0 s Marta stands still facing the phone, eyes on one point, shallow breathing; Tomek looks at her, brows slightly drawn; 1.0-3.8 s Tomek walks calmly along the central aisle towards the camera, about 2.5-3 m, four normal steps; 3.8-4.3 s he turns towards Marta and stops about 1 m to her left; 4.0-4.5 s Marta turns her head and shoulders to the left towards him; 4.5-5.0 s they stand and look at each other. Marta does not touch the phone. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. PHYSICAL RULE: desks, chairs, the cabinet and the desk phones are solid; every person walks around them, nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-09",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-09 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 2.4167,
+    "w_montazu_s": 2.4167
+   },
+   "okna_ust_s": [
+    {
+     "kto": "TOMEK",
+     "od": 1.47,
+     "do": 2.1,
+     "pauzy": []
+    }
+   ],
+   "kwestie": [
+    "E01-S06-005"
+   ],
+   "tekst_kwestii_ECHO218": [
+    "Co?"
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-09_START_5.5_r1_lokalny_v3.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 09 START; SHA w UJ9-09_START_5.5_r1_lokalny_v3.meta.json",
+    "sha_odbioru": "00cd5b919e39d61062f3e99430371970f31e2dd03e9d4c09cf9954dc4210a160",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-09_START_5.5_r1_lokalny_v3.meta.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-09_START_5.5_r1_lokalny_v3.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close two-shot from the chest up, from the side, tight: Tomek in the LEFT half facing right, Marta in the RIGHT half facing left; behind Marta the edge of the empty desk with the black phone (handset on the hook); background: rows of desks and the video wall, out of focus. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. Tomek as in the first frame: short slightly tousled brown hair, light blue collared shirt with sleeves rolled to the elbows and the top button open, navy trousers, brown shoes, empty hands. Screen direction: Marta is on the frame-RIGHT side and faces frame-left; Tomek on the frame-LEFT side faces frame-right. EXACTLY TWO people in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.2 s Tomek leans his torso slightly towards Marta. Speaking window of TOMEK 1.47-2.10 s: one quiet word. 2.3-4.0 s he waits. Marta keeps her lips closed the whole clip. LIP-SYNC RULE: Tomek moves the lips ONLY inside the speaking window given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). PHYSICAL RULE: desks, chairs, the cabinet and the desk phones are solid; every person walks around them, nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-10",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-10 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 8,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 1.0833,
+    "out_s": 8.0,
+    "w_montazu_s": 6.9167
+   },
+   "okna_ust_s": [
+    {
+     "kto": "MARTA",
+     "od": 1.5,
+     "do": 7.65,
+     "pauzy": [
+      [
+       4.73,
+       5.0
+      ],
+      [
+       6.38,
+       6.8
+      ]
+     ]
+    }
+   ],
+   "kwestie": [
+    "E01-S06-006"
+   ],
+   "tekst_kwestii_ECHO218": [
+    "Ares IV milczy od czterdziestu ośmiu godzin. ESA nie ma kontaktu. Z Piotrem też."
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-10_START_5.5_r1.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 10 START; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "316530570a98e744fc7b62904ef156843c3b5a2e396282cbdcb346637bf492f4",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-10_START_5.5_r1.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close-up from the shoulders of MARTA alone, three-quarter to the LEFT (towards Tomek off screen left), level; the camera stands in the central aisle to the right of Tomek; background: a row of desks and the windows with warm light, out of focus. No shoulder of Tomek in the foreground. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. She stands turned left, arms along her body. Second by second: 0-1.2 s she looks at Tomek; 1.2-1.5 s a quiet breath in. Speaking window 1.50-7.65 s (pauses with closed lips 4.73-5.00 s and 6.38-6.80 s): she speaks very calmly; on the words about no contact the corner of her mouth tightens and her right hand clenches minimally; the last short phrase 6.80-7.65 s quieter. 7.7-8.0 s lips closed, eyes on Tomek. No hand to the face. LIP-SYNC RULE: Marta moves the lips ONLY inside the speaking window given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). No tears, no trembling lips, no melodramatic gestures.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-11/12",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-11/12 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 7,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 1.0,
+    "out_s": 5.5833,
+    "w_montazu_s": 4.5833
+   },
+   "okna_ust_s": [
+    {
+     "kto": "TOMEK",
+     "od": 3.0,
+     "do": 5.26,
+     "pauzy": [
+      [
+       4.09,
+       4.43
+      ]
+     ]
+    }
+   ],
+   "kwestie": [
+    "E01-S06-007"
+   ],
+   "tekst_kwestii_ECHO218": [
+    "Pewnie zakłócenia. Zdarzało się."
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-11-12_START_5.5_r1.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 11/12 START; SHA w UJ9-11-12_START_5.5_r1.meta.json",
+    "sha_odbioru": "c5ccc1acbec57d7ef41fc095cf2e49b30e6d51fd5d0c7303c6d07c3336b064e4",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-11-12_START_5.5_r1.meta.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-11-12_START_5.5_r1.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close-up from the shoulders of TOMEK alone, three-quarter to the RIGHT (towards Marta off screen right); background: the central aisle and the edge of the video wall with the green map, out of focus. No shoulder of Marta in the foreground. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Tomek as in the first frame: short slightly tousled brown hair, light blue collared shirt with sleeves rolled to the elbows and the top button open, navy trousers, brown shoes, empty hands. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. He stands turned right, hands loose. Second by second: 0-1.0 s he looks; 1.0-3.0 s he looks at Marta, lips closed; 2.8-3.0 s a short breath in. Speaking window 3.00-5.26 s (pause with closed lips 4.09-4.43 s): he speaks gently; at about 4.0 s his RIGHT hand makes half a gesture and drops before 5.26 s. 5.3-7.0 s he waits. He does not walk away. LIP-SYNC RULE: Tomek moves the lips ONLY inside the speaking window given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing).  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-13",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-13 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 6,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 1.0833,
+    "out_s": 6.0,
+    "w_montazu_s": 4.9167
+   },
+   "okna_ust_s": [
+    {
+     "kto": "MARTA",
+     "od": 1.47,
+     "do": 3.5,
+     "pauzy": [
+      [
+       2.13,
+       2.42
+      ]
+     ]
+    }
+   ],
+   "kwestie": [
+    "E01-S06-008"
+   ],
+   "tekst_kwestii_ECHO218": [
+    "Tak. Pewnie zakłócenia."
+   ],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-13_START_5.5_r2.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 13 START; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "e230374e2de04db2a1e1b195ad895ece9ab9066065289bb092d1e1e8d03a60f6",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-13_START_5.5_r2.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close shot from the chest up (wider than her close-up), three-quarter to the LEFT, from a slightly higher position, from the same side as her close-up; RIGHT half of the frame; background: the console and the windows, out of focus. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.2 s she looks at Tomek, shoulders slightly raised, fingers clenched; 1.2-1.5 s held breath. Speaking window 1.47-3.50 s (pause with closed lips 2.13-2.42 s): very calmly, too calmly. 3.7-4.2 s her eyes slide to the side; 4.2-6.0 s she calmly turns to the RIGHT (away from Tomek, along the console towards her own desk) and takes the first step; at the end she is seen three-quarter from behind at the right edge of the frame. She does not turn before 3.50 s. Tomek does not enter the frame. LIP-SYNC RULE: Marta moves the lips ONLY inside the speaking window given above; before and after it and in the listed pauses the lips are closed and still; everybody else keeps the lips closed the whole clip. Polish dialogue (the voice is added in editing). No tears, no trembling lips, no melodramatic gestures. PHYSICAL RULE: desks, chairs, the cabinet and the desk phones are solid; every person walks around them, nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-14",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-14 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 6,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 6.0,
+    "w_montazu_s": 6.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii_ECHO218": [],
+   "tryb_klatek": "pierwsza + ostatnia",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_START_5.5_r1_lokalny.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 14 START; SHA w UJ9-14_START_5.5_r1_lokalny.meta.json",
+    "sha_odbioru": "8346eb207cfdb3456005c54d1f7619fd44dfddec2f65121990f3de752f476370",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_START_5.5_r1_lokalny.meta.json"
+   },
+   "KONIEC": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_KONIEC_5.5_r2_lokalny.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 14 KONIEC; SHA w UJ9-14_KONIEC_5.5_r2_lokalny.meta.json",
+    "sha_odbioru": "799a0f9be623b19460990df403d2003f26e87d016a185d154fc905abab3cc8b3",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_KONIEC_5.5_r2_lokalny.meta.json"
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_START_5.5_r1_lokalny.png",
+   "last_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-14_KONIEC_5.5_r2_lokalny.png",
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. The same set-up as the shot in which she stood up: from behind-right, about 2.5 m behind her chair. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. The last frame is also given as an image: the clip ends exactly on that frame. The room stays exactly as in the first frame (never mirrored): ONE large video wall with a CALM GREEN map of POLAND (it stays green, no orange or red points), the grey two-door metal cabinet left of the video wall stays CLOSED, the row of large windows on the right, rows of console desks with two monitors and ONE black desk phone each; every desk in view is occupied by a SEATED operator working calmly, except the empty desk directly to the left of Marta's desk (its empty chair stands about 0.5 m out from the desk, facing it, and nobody moves it); nobody in the background stands up, walks, enters or leaves; nobody in the background looks like Marta, Tomek or the duty officer; the glass door stays CLOSED. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. The desk phone of the empty desk: black office phone with a low slanted body, the handset lying along its LEFT side on the hook, keypad on the right and a small grey display WITHOUT readable characters, a black COILED cord, a small green line light; it stands at the LEFT end of the empty desk next to its left monitor. Marta's own desk phone next to her RIGHT monitor is never touched. The phones do not ring. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Tomek is NOT in the frame. Start: she stands at the empty desk already turned RIGHT towards her own pushed-back chair, the pen lies on her desk to the right of the keyboard. Second by second: 0-1.0 s she stands and looks at her chair; 1.0-2.3 s two calm steps frame-RIGHT along the console, behind the backrest of the neighbour's empty chair (without touching it); 2.3-2.9 s she stops at her pushed-back chair (on its left side) and holds the backrest with her left hand; 3.00-3.93 s she sits down, the chair takes her weight; 3.9-4.6 s she pulls herself with the chair to the desk with her feet and puts her hands on the keyboard; 4.6-6.0 s she looks at the monitor, neutral face, straight back, hands still (she does not type). She does not sit on the neighbour's chair. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. PHYSICAL RULE: desks, chairs, the cabinet and the desk phones are solid; every person walks around them, nobody passes through furniture or another person. Every person has exactly ONE head, two arms, two legs and five fingers on each hand. No bowing.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-15",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-15 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 4.0,
+    "w_montazu_s": 4.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii_ECHO218": [],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png",
+    "zrodlo_statusu": "STATUS sek. A (UJ9-15 START v2); FC GRAF-API-012: CLEAR; SHA w EVAL_c w. 11",
+    "sha_odbioru": "67fca974…87486e",
+    "zrodlo_sha": "media/grafika_api/2026-12-10_weryfikacja_zalegle_1434/EVAL_c.md"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/E01_SC08_UJ9-15_start_v2.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close-up of her face at the monitor, from the front-left (from the side of the monitors), RIGHT half of the frame, three-quarter to the LEFT, lightly lit by the screen; background out of focus. CAMERA LOCKED. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Second by second: 0-1.0 s still; 1.0-2.2 s her eyes work over the screen; 2.2-2.8 s only her eyes move further LEFT and slightly up, above the monitors (towards the cabinet on the front wall) - the head does not move, breath held for half a second; 2.8-4.0 s her gaze holds that point. She never looks to the right. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. No tears, no trembling lips, no melodramatic gestures.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-16",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-16 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 1.5,
+    "out_s": 2.5,
+    "w_montazu_s": 1.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii_ECHO218": [],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-16_START_5.5_r2.png",
+    "zrodlo_statusu": "SC8_ZAMKNIECIE (ECHO-303) wiersz 16 START; SHA w REJESTR_WYDATKOW_SEEDREAM.json",
+    "sha_odbioru": "c28690cc3abd57f3be2c8e80f2a5434cf26dccd87abc9d888b2d4e5ea11c2748",
+    "zrodlo_sha": "media/grafika_seedream/E01_sc7_sc8/REJESTR_WYDATKOW_SEEDREAM.json"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_seedream/E01_sc7_sc8/wyniki/przejecie/UJ9-16_START_5.5_r2.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. Close shot of the cabinet: a grey two-door metal cabinet with two vertical handles in the middle, both doors closed, by the wall next to the video wall (the edge of the green map at the right edge of the frame, out of focus); slightly from below, from the side of Marta's desk. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. NO people. The whole clip: the cabinet stays closed and still, nobody touches it, no folder visible; the doors never open; no stickers, labels or numbers on the cabinet. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  },
+  {
+   "model": "dreamina-seedance-2-5-flash-261115",
+   "style": "ANIME",
+   "resolution": "480p",
+   "ratio": "adaptive",
+   "proporcje": "16:9",
+   "fps": 24,
+   "return_last_frame": false,
+   "watermark": false,
+   "id": "UJ9-17",
+   "scene": "Scena 8 (dawna scena 6), ujecie UJ9-17 (KARTY_UJEC_scena6.md A0.4, A0.5 + sek. 4)",
+   "duration_s": 4,
+   "generate_audio": false,
+   "montaz_karta": {
+    "in_s": 0.0,
+    "out_s": 4.0,
+    "w_montazu_s": 4.0
+   },
+   "okna_ust_s": [],
+   "kwestie": [],
+   "tekst_kwestii_ECHO218": [],
+   "tryb_klatek": "pierwsza",
+   "START": {
+    "status": "PRZYJĘTA",
+    "plik": "../grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/UJ9-17_START_R4/E01_SC08_UJ9-17_start_v4.png",
+    "zrodlo_statusu": "STATUS sek. A (UJ9-17 START R4, DT-STATUS-A-WPIS); FC a9c44f8 ODBIOR-GRAFIK-5 r1: PRZYJETA; SHA w FC",
+    "sha_odbioru": "7858145ebbfb00d3d255741698fcc186aff0c7a01c6a72b73475d4342ba4ada0",
+    "zrodlo_sha": "media/grafika_api/2026-12-10_odbior_grafik_5/FC_ODBIOR_GRAFIK_5_r1.md"
+   },
+   "KONIEC": {
+    "status": "nie dotyczy",
+    "plik": null
+   },
+   "first_frame": "../grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/UJ9-17_START_R4/E01_SC08_UJ9-17_start_v4.png",
+   "last_frame": null,
+   "prompt_en": {
+    "ANIME": "Modern Japanese anime style, clean line art, soft cel shading, detailed hand-painted anime background. Polish power grid dispatch control room (PSE), Warsaw, present day, afternoon: cool working light of the room plus warm streaks of afternoon sunlight from the large windows. The first frame is given as an image: keep EXACTLY that room, camera position, framing, light, people and props for the whole clip; continue from it naturally. The same framing as the close-up of her face at the monitor: from the front-left, RIGHT half of the frame, three-quarter to the LEFT, lit by the screen. STATIC CAMERA: the camera does not move, zoom, pan or tilt at all. Marta as in the first frame: dark brown hair pinned LOW in a loose bun with a few loose strands framing the face, a loose dark graphite zip-up jacket with a stand-up collar, dark T-shirt under it, dark straight trousers, dark shoes. EXACTLY ONE person in the foreground, each appears ONCE, nobody close to the camera, no shoulder or head in the foreground. Start: her eyes still up and to the left. Second by second: 0-1.0 s still, a shadow in her eyes; 1.0-2.0 s her gaze returns to the monitor, the eyes regain professional focus; 2.0-3.0 s brows minimally drawn, lips pressed, breathing steady; from about 2.5 s her fingers start typing on the keyboard (hands at the bottom edge of the frame); 3.0-4.0 s she works. MOUTH RULE: nobody speaks in this clip; every mouth stays closed and still for the WHOLE clip. No tears, no trembling lips, no melodramatic gestures.  No cut inside the clip, no transition. No background music, no on-screen text, no readable letters or numbers anywhere on monitors, keys, phones, the cabinet or the video wall, no logos."
+   },
+   "bramka_powody": [],
+   "gotowy_do_generacji": true
+  }
+ ]
+}

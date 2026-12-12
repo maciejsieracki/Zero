@@ -1362,8 +1362,6 @@ Marta siedzi przy swoim biurku, przy konsolach. Telebimy spokojne.
 Oblicza coś, rozmawia z Tomkiem przy mapie sieci.
 
 Nagle: zadzwonił telefon na jej biurku.
-(ECHO-391: bez dyżurnej; Marta odbiera sama, siedząc, i przez całą
-rozmowę nie zmienia miejsca. Biurka sali stoją w równoległych rzędach.)
 
   MARTA (odbiera, siedząc)
   Kowalska, słucham.
@@ -1379,7 +1377,8 @@ Słucha dalej.
   MARTA
   Rozumiem. Przekażę dalej.
 
-Odkłada słuchawkę na to samo miejsce na biurku. Siedzi przez chwilę.
+Odkłada słuchawkę na to samo miejsce na biurku. Wstaje przy swoim
+biurku -- nigdzie nie idzie. Stoi przez chwilę.
 
 Tomek podchodzi.
 
@@ -1401,7 +1400,7 @@ Tomek patrzy na nią.
   MARTA (bardzo spokojnie)
   Tak. Pewnie zakłócenia.
 
-Odwraca się do swoich monitorów. Twarz neutralna, zawodowa.
+Odwraca się do swoich monitorów i siada. Twarz neutralna, zawodowa.
 
 Tylko raz -- przez jedną sekundę -- patrzy na szafę
 gdzie leży żółta teczka.

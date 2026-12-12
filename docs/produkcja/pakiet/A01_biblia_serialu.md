@@ -1,5 +1,7 @@
 # ZERO — A01 Biblia serialu (pakiet produkcyjny E01, narzędzie docelowe Kling 4.0)
 
+> **ECHO-391 (R2): dyżurna/dyspozytorka wypada ze sceny 8 (kwestia E01-S06-001 nieużywana, plik nagrania zostaje); telefon dzwoni na biurku Marty. Wiersze o Dyżurnej poniżej (obsada, głos DR-03/RO-12, GO-04, referencje CH-13/KBP-18, relacje „dyżurna informuje o połączeniu”) = historia, nie generować.**
+
 **ID tematu:** ZERO-PAKIET-001-biblia-serialu (pozycja A01 pakietu; fala 1; ECHO-040, ECHO-041, ECHO-042)
 **Data:** 2026-11-28
 **Rola i runda:** Operator (Sonnet 5.5), runda 3 z 3 — poprawki po werdykcie NAPRAW (runda 2): E-2-1 (Q2 B i C: twierdzenia o Klingu oznaczone BRAK DANYCH/NIEPOTWIERDZONE), E-2-2 (KB-02, KB-19 i zasada 4 w 7.1: PROPOZYCJA REZYSERSKA), E-2-3 (TE-25, napis „Adam” z `SC L273`), E-2-4 (ls w 0.5, stany i ścieżka w 8.2), E-2-5 (legenda prefiksów, `TN-nn` zamiast `T-nn`); P-2-1 dotyczy orkiestratora (poza allowlistą). Poprawki rundy 2: E-1-1 (rozdzielone ID: motywy `MO-nn`, miejsca `LK-nn`), E-1-2 (wiersz ARS w 0.3/0.4, ujednolicone opisy rozpiski), E-1-3 (legenda toru M, status PROPOZYCJA/ROZBIEŻNOŚĆ w 3.2), P-1 (odświeżone hashe i stan decyzji po ECHO-043..045 w 0.2/0.4/0.5)

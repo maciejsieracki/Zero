@@ -1,4 +1,5 @@
 ZERO E01 ADAM — KWESTIE DO GENEROWANIA W ELEVENLABS (ZERO-PAKIET-026)
+[ECHO-391 R2: ECHO-391 (R2): dyżurna/dyspozytorka wypada ze sceny 8 (kwestia E01-S06-001 nieużywana, plik nagrania zostaje); telefon dzwoni na biurku Marty. Wiersze o Dyżurnej poniżej (obsada, głos DR-03/RO-12, GO-04, referencje CH-13/KBP-18, relacje „dyżurna informuje o połączeniu”) = historia, nie generować.]
 Data: 2026-12-05. Operator, runda 2 z 5. Plik tekstowy UTF-8, bez tabel i bez bloków kodu: każdy blok to osobna wypowiedź gotowa do wklejenia.
 
 CO TO JEST I JAK Z TEGO KORZYSTAĆ
@@ -3565,6 +3566,7 @@ ZMIANA KANONICZNA: bez zmian
 PLIK WYJŚCIOWY: E01-P2-018_DABROWSKI_v01.mp3 (rozszerzenie wg formatu z pytania ABC Q1; domyślnie mp3_44100_128 wg dokumentacji)
 
 ========================================================================
+[ECHO-391 R2: BLOK NIEUŻYWANY — dyżurna wypada ze sceny 8; nie generować, nie wklejać. Kwestia MARTY „Kowalska, słucham.” nie odnosi się do niej.]
 ID: E01-S06-001
 SCENA: SCENA 6 (SC L531-L586)
 LINIA SCENARIUSZA: L543 (etykieta mówcy w L542; scenariusz ZERO_mini_serial_E01_ADAM_rev.md)
@@ -3629,7 +3631,7 @@ USTAWIENIA (PROPOZYCJA startowa; komplet zasad stałych w sekcji ZASADY STAŁE I
 KONTEKST (ECHO-068):
   Scena, miejsce i moment T: INT. CENTRUM PSE — POPOŁUDNIE, T MINUS 9 DNI (SC L532-L533)
   Kto słyszy i z jakiej odległości: mówi do słuchawki telefonu wewnętrznego; rozmówcy nie słychać (BRAK DANYCH w SC; A04 GO-05)
-  Kwestia poprzednia: E01-S06-001 (DYŻURNA): „Marta -- masz pilny na wewnętrznym. Numer trzy.”
+  Kwestia poprzednia: [ECHO-391: brak — dyżurna wypada, wcześniej dzwonek telefonu na biurku Marty; dawniej E01-S06-001]
   Kwestia następna: E01-S06-003 (MARTA): „Kiedy?”
   Relacja rozmówców: koleżanki z sali; dyżurna informuje o połączeniu (SC L543)
   Rola i funkcja postaci: 38 lat, analityczka sieci PSE, skupiona, pragmatyczna (SC L33); matka Karoliny; funkcja: łącznik między domem a infrastrukturą kryzysu

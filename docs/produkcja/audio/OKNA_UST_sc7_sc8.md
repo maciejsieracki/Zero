@@ -1,5 +1,7 @@
 # Okna ust sc. 7 i sc. 8 z finalnego audio (ECHO-213)
 
+> **ECHO-391 (R2): dyżurna/dyspozytorka wypada ze sceny 8 (E01-S06-001 NIEUŻYWANA, plik nagrania zostaje); telefon dzwoni na biurku Marty, odbiera siedząc. Opisy dyżurnej poniżej = historia. Wiersz UJ9-02 oraz „Marta idzie do telefonu” (przerwa S06-001→002) nieaktualne; okna ust Marty/Tomka bez zmian, czasy w nowym filmie wg planu przebudowy.**
+
 Operator (AutoBot), 2026-12-09, temat KARTY-ECHO213-sc7-sc8. Wyzwalacz: ECHO-213; zgoda właściciela z 2026-12-09:
 „Tak, ruszaj z czasami mówienia dla 7 i 8”. Plik zawiera pomiar. Okna obowiązujące dla wideo są w kartach
 `docs/produkcja/wideo/KARTY_UJEC_P2.md` (A0.4) i `KARTY_UJEC_scena6.md` (A0.4).
@@ -66,7 +68,7 @@ Operator (AutoBot), 2026-12-09, temat KARTY-ECHO213-sc7-sc8. Wyzwalacz: ECHO-213
 | 7 | UJ8-26 | E01-P2-016 (`E01-P2-016.mp3`) | Vera — w kadrze (zbliżenie) | 124,099 / 124,099 | 126,321 / 126,336 | **124,10–126,34** | 123,708; 0,917–5,000 | **1,31–3,54** | 1,97–2,21 [„Powiedział?” / „To znaczy…”] | 1,31–1,98; 2,21–3,54 |
 | 7 | UJ8-27 | E01-P2-017 (`E01-P2-017_v7.mp3`) | Aga — w kadrze (plan średni-ogólny KA, twarz z profilu ku tacie; trzy osoby) [ECHO-213 r2: było „profil, trzy osoby”] | 129,301 / 129,301 | 131,908 / 131,961 | **129,30–131,96** | 127,792; 0,000–5,000 | **1,51–4,17** | 1,67–1,88; 2,77–3,11 [wewnątrz „Pap-paaaa” (zwarcie p, odczyt z tekstu) / „Pappaaaaa.” / „Jutro park?”] | 1,51–1,68; 1,87–2,77; 3,10–3,57; 3,66–4,00; 4,08–4,17 |
 | 7 | UJ8-28 | E01-P2-018 (`E01-P2-018.mp3`) | Marek — w kadrze (zbliżona dwójka z Agą) | 135,097 / 135,100 | 136,923 / 136,940 | **135,10–136,94** | 132,792; 0,000–7,000 | **2,31–4,15** | 3,17–3,43 [„Jutro park.” / „Obiecuję.”] | 2,31–2,99; 3,06–3,18; 3,49–4,15 |
-| 8 | UJ9-02 | E01-S06-001 (`E01-S06-001_v3.mp3`) | dyżurna — w kadrze (plan średni, sama) | 5,500 / 5,501 | 8,984 / 9,032 | **5,50–9,03** | 4,000; 0,000–8,000 | **1,50–5,03** | 3,92–4,38 [„…na wewnętrznym.” / „Numer trzy.”] | 1,50–2,13; 2,30–3,05; 3,12–3,93; 4,38–5,00 |
+| 8 | UJ9-02 **[WYPADA, ECHO-391: nie używać]** | E01-S06-001 (`E01-S06-001_v3.mp3`) | dyżurna — w kadrze (plan średni, sama) | 5,500 / 5,501 | 8,984 / 9,032 | **5,50–9,03** | 4,000; 0,000–8,000 | **1,50–5,03** | 3,92–4,38 [„…na wewnętrznym.” / „Numer trzy.”] | 1,50–2,13; 2,30–3,05; 3,12–3,93; 4,38–5,00 |
 | 8 | UJ9-04 | E01-S06-002 (`E01-S06-002_v2.mp3`) | Marta — w kadrze (plan średni, sama) | 20,492 / 20,496 | 21,705 / 21,724 | **20,49–21,72** | 19,000; 0,000–5,000 | **1,49–2,72** | — | 1,49–2,72 |
 | 8 | UJ9-06 | E01-S06-003 (`E01-S06-003_v2.mp3`) | Marta — w kadrze (duże zbliżenie) | 34,508 / 34,510 | 34,929 / 34,938 | **34,51–34,94** | 33,000; 0,000–11,000 | **1,51–1,94** | — | 1,51–1,94 |
 | 8 | UJ9-07 | E01-S06-004 (`E01-S06-004.mp3`) | Marta — w kadrze (plan zbliżony z boku) | 45,505 / 45,507 | 47,453 / 47,484 | **45,51–47,48** | 44,000; 0,000–6,000 | **1,51–3,48** | 2,20–2,60 [„Rozumiem.” / „Przekażę dalej.”] | 1,50–2,20; 2,59–3,47 |

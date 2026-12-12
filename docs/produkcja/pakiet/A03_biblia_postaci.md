@@ -1,5 +1,7 @@
 # ZERO — E01 ADAM — A03 Biblia postaci z arkuszami referencji
 
+> **ECHO-391 (R2): dyżurna/dyspozytorka wypada ze sceny 8 (kwestia E01-S06-001 nieużywana, plik nagrania zostaje); telefon dzwoni na biurku Marty. Wiersze o Dyżurnej poniżej (obsada, głos DR-03/RO-12, GO-04, referencje CH-13/KBP-18, relacje „dyżurna informuje o połączeniu”) = historia, nie generować.**
+
 **ID tematu:** ZERO-PAKIET-003-biblia-postaci (pozycja A03 pakietu produkcyjnego; ECHO-040, wymog ECHO-041)
 **Data:** 2026-11-28 (utworzenie); ostatnia aktualizacja 2026-12-07 (ECHO-148: fakt kanonu ECHO-147 o ojcu Very; zachowanie postaci w Scenie z Karolina i Michalem wg filmu, ECHO-146)
 **Rola:** Operator (Sonnet 5.5, ECHO-042). Narzedzie docelowe Seedance 2.5 obowiazuje w calej tresci wytworu (ECHO-048, 16A). Jawne rozbieznosci zrodel: RZ-01..RZ-21 (sekcja 3); pytania ABC do wlasciciela: Q-01..Q-18 (sekcja 11).

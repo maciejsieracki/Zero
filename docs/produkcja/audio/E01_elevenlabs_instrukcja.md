@@ -285,6 +285,8 @@ Kolejność jak w tabeli zbiorczej: role główne, potem drobne. „Opis źród�
 
 #### G-DYZURNA — Dyżurna PSE (Scena 6)
 
+> **ECHO-391 (R2): dyżurna/dyspozytorka wypada ze sceny 8 (E01-S06-001 NIEUŻYWANA, plik nagrania zostaje); telefon dzwoni na biurku Marty, odbiera siedząc. Opisy dyżurnej poniżej = historia. Nie generować.**
+
 - Arkusz źródłowy: DR-03 (A04 5.1). Wypowiedzi: 1 (E01-S06-001).
 - Tembr (A04, PROPOZYCJA REZYSERSKA): donośny, rzeczowy, niesiony przez salę, bez paniki.
 - Język i akcent: polski standardowy; akcent w SC i materiałach: BRAK DANYCH (A04, szukano: SZ-AK); PROPOZYCJA: neutralna polszczyzna warszawska.
@@ -566,7 +568,7 @@ Suma 378 600 ms (6 min 18,6 s) to WYLICZENIE: suma wierszy źródłowych, bez pa
 | E01-P2-016 | VERA | G-VERA-P2 | L517 | 1700 | UJ08 w.385 | `E01-P2-016_VERA_v01.mp3` | NO |
 | E01-P2-017 | AGA | G-AGA-MALA | L520 | 2000 | UJ08 w.386 | `E01-P2-017_AGA_v01.mp3` | NO, Q4 |
 | E01-P2-018 | DĄBROWSKI | G-DABROWSKI-P2 | L523 | 1000 | UJ08 w.387 | `E01-P2-018_DABROWSKI_v01.mp3` |  |
-| E01-S06-001 | DYŻURNA | G-DYZURNA | L543 | 2800 | UJ09 w.297 | `E01-S06-001_DYZURNA_v01.mp3` | UJ w toku |
+| E01-S06-001 | DYŻURNA | G-DYZURNA | L543 | 2800 | UJ09 w.297 | `E01-S06-001_DYZURNA_v01.mp3` | NIEUŻYWANA (ECHO-391) |
 | E01-S06-002 | MARTA | G-MARTA | L548 | 800 | UJ09 w.298 | `E01-S06-002_MARTA_v01.mp3` | UJ w toku |
 | E01-S06-003 | MARTA | G-MARTA | L554 | 400 | UJ09 w.299 | `E01-S06-003_MARTA_v01.mp3` | UJ w toku |
 | E01-S06-004 | MARTA | G-MARTA | L559 | 1200 | UJ09 w.300 | `E01-S06-004_MARTA_v01.mp3` | UJ w toku |

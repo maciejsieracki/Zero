@@ -1,5 +1,7 @@
 # R01 - referencje postaci E01 w stylu anime: specyfikacja generowania
 
+> **ECHO-391 (R2): dyżurna/dyspozytorka wypada ze sceny 8 (kwestia E01-S06-001 nieużywana, plik nagrania zostaje); telefon dzwoni na biurku Marty. Wiersze o Dyżurnej poniżej (obsada, głos DR-03/RO-12, GO-04, referencje CH-13/KBP-18, relacje „dyżurna informuje o połączeniu”) = historia, nie generować.**
+
 Temat: ZERO-REF-001-referencje-postaci-e01-anime (zlecenie wg ECHO-075). Runda 3 z 3, Sonnet 5.5 (ECHO-042). Data: 2026-12-05.
 Wytwory: ten katalog (do przegladu wlasciciela) i `R01_postacie_E01_anime_spec.json` (lista zadan dla skryptu generujacego, wykona osobny temat).
 

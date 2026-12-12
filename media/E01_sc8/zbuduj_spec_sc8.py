@@ -477,6 +477,9 @@ def main():
     spec = {'version': 1, 'project': 'ZERO',
             'comment': 'Scena 8 (dawna scena 6, UJ9): zbuduj_spec_sc8.py z KARTY_UJEC_scena6.md (A0.4, A0.5, sek. 4) i osi '
                        'E01_SCENA08_os_v3.json; klatki wg STATUS_WERYFIKACJI_2026-12-10.md',
+            'ECHO391_blokada': ('Prompty UJ9-02..14 w tym pliku opisuja stan SPRZED ECHO-391 (dyzurna, stojaca Marta, puste '
+                                'stanowisko, biurko w L). UJ9-02 wypada. Nie generowac, dopoki nie przepisane wg karty A0.6 '
+                                'i planu przebudowy (N1-N7).'),
             'zrodla': {'karta': KARTA, 'os_audio': OS, 'status_klatek': STATUS},
             'kontrola': {'klipy_spec': len(klipy), 'ujecia_karta_sek4': len(nag), 'wiersze_A04': len(a04),
                          'ujecia_os': len(os_['ujecia']), 'suma_montazu_karta_s': round(s_karta, 4),
@@ -494,6 +497,8 @@ def main():
             if x.startswith('--'):
                 break
             ids.append(x)
+        if any(re.fullmatch(r'UJ9-(0[2-9]|1[0-4])([_-].*)?', x) for x in ids):
+            sys.exit('ECHO-391: UJ9-02..14 zablokowane (prompty sprzed przebudowy); przepisz wg karty A0.6')
         if '--limit-usd' not in a:
             sys.exit('--generuj wymaga --limit-usd KWOTA (zgoda wlasciciela)')
         suf = a[a.index('--sufiks') + 1] if '--sufiks' in a else None

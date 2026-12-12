@@ -168,7 +168,7 @@ Suma ujęć: plan 125 s → po audio 138.2 s (+13.2 s).
 
 ## UJ09_scena6
 
-> **ECHO-391:** UJ9-02 i kwestia E01-S06-001 (dyżurna) WYPADAJĄ; Marta odbiera telefon na swoim biurku, siedząc. Czasy poniżej to stan sprzed przebudowy; nowa oś po montażu przebudowanej sceny (karta, A0.6).
+> **ECHO-391:** UJ9-02 i kwestia E01-S06-001 (dyżurna) WYPADAJĄ; Marta odbiera telefon na swoim biurku, siedząc. Czasy poniżej to stan sprzed przebudowy; nowa oś po montażu przebudowanej sceny (karta, A0.6). R2: Marta po rozmowie wstaje przy biurku (A0.6).
 
 Suma ujęć: plan 66 s → po audio 70.0 s (+4.0 s).
 

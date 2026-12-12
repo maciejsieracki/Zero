@@ -21,19 +21,22 @@ Ta sekcja jest nadrzędna wobec sekcji 0–7 tej karty tam, gdzie się z nimi r�
 
 Decyzja właściciela (ECHO-390, 391): wypada dyspozytorka/dyżurna wołająca Martę do telefonu (cała wstawka od ok. 4. s razem z kwestią
 E01-S06-001); telefon dzwoni NA BIURKU Marty, odbiera go sama, SIEDZĄC, nigdzie nie idzie ani nie zmienia stanowiska przez całą rozmowę
-i odkłada słuchawkę na to samo miejsce; biurka sali stoją w RÓWNOLEGŁYCH rzędach (układ z klatek 0–3 s). Dialog i sens sceny bez zmian.
+i odkłada słuchawkę na to samo miejsce (R2: po odłożeniu może wstać PRZY swoim biurku, bez kroku, jak w zostającym materiale 44–59 s i planie przebudowy N5; pytanie do właściciela); biurka sali stoją w RÓWNOLEGŁYCH rzędach (układ z klatek 0–3 s). Dialog i sens sceny bez zmian.
 Zachowane z filmu: 0–3 s, 44–59 s, 70–78 s; do przebudowy: 4–43 s i 60–69 s (ECHO-390). Scenariusz: scena 8, nowe didaskalia.
 
 | Ujęcie | Było | Jest (ECHO-391) |
 |---|---|---|
-| UJ9-01 | plan ogólny, puste stanowisko z telefonem w kadrze | bez zmian poza ułożeniem biurek w równoległych rzędach; telefon, który zadzwoni, stoi na biurku Marty (przy jej prawym monitorze) |
+| UJ9-01 | plan ogólny, puste stanowisko z telefonem w kadrze | bez zmian poza ułożeniem biurek w równoległych rzędach; telefon, który zadzwoni, stoi na biurku Marty (położenie: plan przebudowy v1 = po lewej od klawiatury; do potwierdzenia przez właściciela) |
 | UJ9-02 | dyżurna woła przez salę (E01-S06-001, 8 s) | **WYPADA** (ujęcie i kwestia; nie generować, nie montować) |
-| UJ9-03 | Marta wstaje, dwa kroki do telefonu na pustym stanowisku obok | telefon dzwoni na jej biurku; Marta siedząc patrzy na niego, odkłada długopis, podnosi słuchawkę; NIE wstaje, nie idzie |
-| UJ9-04…07 | Marta stoi przy telefonie pustego stanowiska | Marta siedzi przy swoim biurku, słuchawka z jej telefonu; w UJ9-07 odkłada ją na te same widełki |
-| UJ9-08 | Tomek podchodzi do Marty stojącej przy pustym stanowisku | Tomek podchodzi do siedzącej Marty (z równoległego rzędu, bez przechodzenia przez meble); Marta siedzi nieruchomo |
-| UJ9-09…13 | Marta stoi | Marta siedzi, Tomek stoi obok biurka; kwestie bez zmian |
-| UJ9-14 | Marta wraca do konsoli i siada | Marta odwraca się do monitorów (siedzi cały czas) |
+| UJ9-03 (= N1) | Marta wstaje, dwa kroki do telefonu na pustym stanowisku obok | telefon dzwoni na jej biurku; Marta siedząc patrzy na niego, odkłada długopis, ściąga słuchawki nauszne, podnosi słuchawkę; NIE wstaje, nie idzie |
+| UJ9-04…07 (= N2…N4) | Marta stoi przy telefonie pustego stanowiska | Marta siedzi przy swoim biurku, słuchawka z jej telefonu; w UJ9-07 odkłada ją na te same widełki |
+| UJ9-08 (= N5) | Tomek podchodzi do Marty stojącej przy pustym stanowisku | Marta wstaje przy swoim biurku (bez kroku); Tomek podchodzi przejściem środkowym i staje obok (bez przechodzenia przez meble) |
+| UJ9-09…12 (zostają: film 44–59 s) | Marta stoi | Marta STOI przy swoim biurku, Tomek stoi obok; kwestie bez zmian |
+| UJ9-13 (= N6) | Marta stoi, odwraca się ku biurku | Marta stoi przy swoim biurku („Tak. Pewnie zakłócenia.”); tło jak w ujęciach 44–59 s |
+| UJ9-14 (= N7) | Marta wraca dwa kroki do biurka i siada | Marta odwraca się do monitorów i siada przy własnym biurku (bez kroków); skrzyp krzesła, cisza |
 | UJ9-15…17 | bez zmian | bez zmian |
+
+**Numeracja:** plan przebudowy `media/E01_sc8/przebudowa/PLAN_PRZEBUDOWY_SC8_v1.md` używa N1–N7; obowiązuje tabela wyżej (N1=UJ9-03, N2=UJ9-04, N3=UJ9-06 [UJ9-05 „słucha” wchodzi w N2/N3], N4=UJ9-07, N5=UJ9-08, N6=UJ9-13, N7=UJ9-14). Czasy ujęć: plan v1 (nowy film ok. 66 s), nie sek. 4.
 
 **Dźwięk:** kwestia E01-S06-001 NIEUŻYWANA (plik nagrania zostaje); dzwonek telefonu biurkowego to efekt (PROPOZYCJA: najpierw z biblioteki,
 bez zlecenia płatnego); poprzednie zapisy „telefon nie dzwoni, wywołanie zapowiada dyżurna” nieaktualne. Muzyka: znacznik „od S06-001”
@@ -42,6 +45,8 @@ bez zlecenia płatnego); poprzednie zapisy „telefon nie dzwoni, wywołanie zap
 **Prompty wideo:** sek. 4 i `media/E01_sc8/spec_sc8_flash480.json` opisują stan sprzed ECHO-391 (stojąca Marta, dyżurna, puste stanowisko);
 przed generacją przepisać wg tabeli; nowe klipy startują od ostatniej dobrej klatki (3. s i 59. s; ECHO-388). Kontrola: „exactly one telephone on
 Marta's desk, she stays seated, no second woman, desks in parallel rows”.
+
+**Sek. 4 poniżej (UJ9-02…14) opisuje stan SPRZED ECHO-391: nie generować i nie kopiować z niej promptów, dopóki nie zostaną przepisane wg A0.6 (R2).**
 
 ### A0.1 Zasady ogólne z produkcji scen 0–6 i T−10
 
@@ -348,6 +353,8 @@ Marta = E01-S06-002/003/004/006/008 (głos „Alicja”), Tomek = E01-S06-005/00
 | Telebim (mapa Polski) | zielona, spokojna | — | w tle, zielona | — | — | — | z lewej, zielona | w tle Tomka zielona | zielona | zielona (nieostra) |
 
 ## 4. Karty ujęć
+
+> **ECHO-391 R2: prompty UJ9-02…14 w tej sekcji są NIEAKTUALNE (dyżurna, stojąca Marta, puste stanowisko, L-biurko). Nadrzędna: A0.6. Nie generować z tej sekcji.**
 
 Oznaczenia: **czas klipu** = sekundy od początku generowanego klipu (z zapasem 1 s przed mową; zapas wycinany w montażu).
 „Okno ust” = jedyny czas, gdy dana osoba porusza ustami; liczby przepisane z tabeli „## UJ09_scena6” w

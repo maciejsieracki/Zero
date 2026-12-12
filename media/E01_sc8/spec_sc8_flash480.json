@@ -2,6 +2,7 @@
  "version": 1,
  "project": "ZERO",
  "comment": "Scena 8 (dawna scena 6, UJ9): zbuduj_spec_sc8.py z KARTY_UJEC_scena6.md (A0.4, A0.5, sek. 4) i osi E01_SCENA08_os_v3.json; klatki wg STATUS_WERYFIKACJI_2026-12-10.md",
+ "ECHO391_blokada": "Prompty UJ9-02..14 w tym pliku opisuja stan SPRZED ECHO-391 (dyzurna, stojaca Marta, puste stanowisko, biurko w L). UJ9-02 wypada. Nie generowac, dopoki nie przepisane wg karty A0.6 i planu przebudowy (N1-N7).",
  "zrodla": {
   "karta": "docs/produkcja/wideo/KARTY_UJEC_scena6.md",
   "os_audio": "media/audio_scen/E01/E01_SCENA08_os_v3.json",

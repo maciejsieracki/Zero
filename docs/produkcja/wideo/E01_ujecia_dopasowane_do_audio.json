@@ -1420,7 +1420,8 @@
     "kwestia_trwa_dalej": false,
     "plik": "media/elevenlabs_nowe/E01/E01-S06-001.mp3"
    }
-  ]
+  ],
+  "ECHO391": "WYPADA: dyzurna usunieta, kwestia E01-S06-001 nieuzywana; nie generowac, nie montowac"
  },
  {
   "sekwencja": "UJ09_scena6",
@@ -1429,7 +1430,8 @@
   "dl_nowa": 3.0,
   "pre_roll": 0.0,
   "dl_generowania": 4,
-  "okna": []
+  "okna": [],
+  "ECHO391": "Marta przy wlasnym biurku, telefon na jej biurku (karta A0.6); czasy do przeliczenia wg planu przebudowy"
  },
  {
   "sekwencja": "UJ09_scena6",
@@ -1448,7 +1450,8 @@
     "kwestia_trwa_dalej": false,
     "plik": "media/elevenlabs_nowe/E01/E01-S06-002.mp3"
    }
-  ]
+  ],
+  "ECHO391": "Marta przy wlasnym biurku, telefon na jej biurku (karta A0.6); czasy do przeliczenia wg planu przebudowy"
  },
  {
   "sekwencja": "UJ09_scena6",
@@ -1504,7 +1507,8 @@
   "dl_nowa": 3.0,
   "pre_roll": 0.0,
   "dl_generowania": 4,
-  "okna": []
+  "okna": [],
+  "ECHO391": "Marta przy wlasnym biurku, telefon na jej biurku (karta A0.6); czasy do przeliczenia wg planu przebudowy"
  },
  {
   "sekwencja": "UJ09_scena6",
@@ -1598,7 +1602,8 @@
   "dl_nowa": 3.0,
   "pre_roll": 0.0,
   "dl_generowania": 4,
-  "okna": []
+  "okna": [],
+  "ECHO391": "Marta przy wlasnym biurku, telefon na jej biurku (karta A0.6); czasy do przeliczenia wg planu przebudowy"
  },
  {
   "sekwencja": "UJ09_scena6",

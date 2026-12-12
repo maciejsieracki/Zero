@@ -1,5 +1,7 @@
 # ZERO — A04 Arkusze głosów (pakiet produkcyjny E01, narzędzie docelowe Seedance 2.5)
 
+> **ECHO-391 (R2): dyżurna/dyspozytorka wypada ze sceny 8 (kwestia E01-S06-001 nieużywana, plik nagrania zostaje); telefon dzwoni na biurku Marty. Wiersze o Dyżurnej poniżej (obsada, głos DR-03/RO-12, GO-04, referencje CH-13/KBP-18, relacje „dyżurna informuje o połączeniu”) = historia, nie generować.**
+
 **ID tematu:** ZERO-PAKIET-004-arkusze-glosow (pozycja A04 pakietu; fala 1; ECHO-040, ECHO-041, ECHO-042)
 **Data:** 2026-11-28 (pierwsza wersja); aktualizacja 2026-12-05
 **Rola:** Operator (Sonnet 5.5). Zmiany względem wcześniejszych wersji: narzędzie docelowe Seedance 2.5 zamiast Klinga 4.0 w całej treści wytworu (ECHO-048; sekcje 1.2, 4, 5, 6, 7, 8, 9, 10, 12); pola wymowy, rytmu i mimiki (ECHO-047); wiek i język ról drobnych z plików beatów (1.3, 3, 4.9, 5, 6.3; rozbieżność języka Lekarza z Berlina RG-11 i pytanie Q11); rozbieżności z `A01` i `A07` zapisane w 11.1; definicje skrótów i opis kontroli (0.1, 0.4, 0.5); spójność reguły pul głosów drobnych (6.3), zakresu wieku Prezenterki (5.3) i opisu liczników (0.5).
