@@ -1,0 +1,9 @@
+DRY-RUN ECHO-383 (etap 0C, prompty v4, klucze klatek v2 bez zmian): 0 zadań sieciowych, rejestr nietknięty. Ceny wg cennika (kwota szacowana, nie rachunek dostawcy).
+klatka      słowa  wej.  USD/runda  USD 3 rundy  referencje
+W1v2          643     1      0.043        0.129  OK; brak istniejących: -; powstaną po rundzie ścian: 0
+W2v2          569     1      0.043        0.129  OK; brak istniejących: -; powstaną po rundzie ścian: 0
+W4v2          601     1      0.043        0.129  OK; brak istniejących: -; powstaną po rundzie ścian: 0
+UJ8-24v2      460     4      0.067        0.201  OK; brak istniejących: -; powstaną po rundzie ścian: 3
+UJ8-28v2      515     6      0.083        0.249  OK; brak istniejących: -; powstaną po rundzie ścian: 3
+RAZEM jedna runda wszystkich pięciu: 0.279 USD, 5 wywołań. Maksimum 3 rundy każdej: 0.837 USD, 15 wywołań.
+Zgoda właściciela na limit: BRAK (płatne wywołania zablokowane)
