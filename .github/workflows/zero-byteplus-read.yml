@@ -21,7 +21,7 @@ jobs:
               raise SystemExit("Secret unavailable")
           try:
               c = http.client.HTTPSConnection("ark.ap-southeast.bytepluses.com", timeout=20)
-              c.request("GET", "/api/v3/content_generation/tasks?page_size=1", headers={"Authorization":"Bearer "+key})
+              c.request("GET", "/api/v3/contents/generations/tasks?page_size=1", headers={"Authorization":"Bearer "+key})
               r = c.getresponse()
               print("ModelArk HTTP", r.status)
               data = json.loads(r.read())
