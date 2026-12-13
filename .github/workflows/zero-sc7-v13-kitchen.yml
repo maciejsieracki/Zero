@@ -1,0 +1,85 @@
+name: ZERO sc7 v13 kitchen once
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: zero-paid-seedance
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.ref == 'refs/heads/claude/friendly-franklin-mn4e88' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - name: One attempt each for UJ8-24 and UJ8-28
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARK_API_KEY: ${{ secrets.BYTEPLUS }}
+        run: |
+          python3 -I - <<'PY'
+          import base64, json, os, hashlib, http.client, time, re
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          jobs={"24":{"sha":"89772fbfcbb6511db2399737564e7b064592da2a","hash":"46b5d41a4ff23c37ba52e0b9c81b6380c0264b0d4c6bb8bfd9e831945dd11cf1","prompt":"One uninterrupted wide shot from the supplied first frame. Preserve ZERO anime character design, line weight, room geometry, costumes, props and light direction. 0–1 s: Continue the existing run toward Wera with the camera locked. Keep Wera at constant height relative to the fridge. 1–2 s: Aga slows down beside Wera, who continues stirring the pot. 2–4 s: Hold the two figures in place. Steam rises only from the pot. No generated sound, letters, added people or extra furniture.","duration":4},"28":{"sha":"fd6e78c508eae64c0a5fb3fa82bdd966aa45da54","hash":"515431aa28fbf6968019c73ed5f323fd65ac255993ed0d780ce022256d037444","prompt":"One continuous locked wide shot, no cuts, zoom, pan or reframing. Wera remains fully visible at the stove from first to last frame. Preserve ZERO anime character design, line weight, room geometry, costumes, props and light direction. 0–2 s: Marek bends and lifts Aga securely. Wera remains visible and stirring at the stove on the left throughout. 2–5 s: Holding Aga safely, Marek speaks to her and smiles. Keep all three people visible. 5–7 s: Aga settles against Marek. Wera remains at the stove. Hold the wide composition. Silent Polish lip articulation only from 2.830 to 4.650 seconds: “Jutro park. Obiecuję.”. Closed mouth during the pause at 3.69–3.95 seconds. No generated sound, letters, added people or extra furniture.","duration":7}}
+          model="dreamina-seedance-2-5-flash-261115"
+          ark="ark.ap-southeast.bytepluses.com"
+          api="/api/v3/contents/generations/tasks"
+          repo="/repos/maciejsieracki/Zero"
+          pin="2415758b90bcae1ad673b138878d1a06afe99a44"
+          out=Path("result")
+          out.mkdir()
+          key=os.environ["ARK_API_KEY"].strip()
+          assert key and sum(j["duration"] for j in jobs.values())==11
+          assert sum(j["duration"] for j in jobs.values())*675 <= 7425
+          def call(host,path,body=None):
+              c=http.client.HTTPSConnection(host,timeout=60)
+              token=key if host==ark else os.environ["GH_TOKEN"]
+              c.request("GET" if body is None else "POST",path, None if body is None else json.dumps(body).encode(),{"User-Agent":"zero-sc7","Authorization":"Bearer "+token,"Content-Type":"application/json"})
+              r=c.getresponse()
+              if r.status not in (200,201): raise SystemExit("Stopped HTTP "+str(r.status))
+              return json.loads(r.read())
+          prior=call(ark,api+"?page_size=100")
+          assert any(t.get("model")==model and t.get("status")=="succeeded" for t in prior["items"])
+          assert not any(t.get("status") in ("queued","running") for t in prior["items"])
+          for n,j in jobs.items():
+              raw=base64.b64decode(call("api.github.com",repo+"/git/blobs/"+j["sha"])["content"])
+              assert hashlib.sha256(raw).hexdigest()==j["hash"]
+              j["url"]="data:image/png;base64,"+base64.b64encode(raw).decode()
+          # Permanent batch reservation before the first billable POST, including uncertain responses.
+          call("api.github.com",repo+"/git/refs",{"ref":"refs/tags/zero-sc7-v13-kitchen-once-20261213","sha":pin})
+          for n,j in jobs.items():
+              body=dict(model=model,content=[dict(type="text",text=j["prompt"]),dict(type="image_url",image_url={"url":j["url"]},role="first_frame")],resolution="480p",ratio="adaptive",duration=j["duration"],watermark=False,generate_audio=False)
+              task=call(ark,api,body)["id"]
+              assert re.fullmatch("[a-zA-Z0-9_-]+",task)
+              print("UJ8-"+n,task,flush=True)
+              log=out/(n+".json")
+              rec=dict(id=task,shot=n,model=model,duration=j["duration"],source=j["hash"],prompt=j["prompt"],status="submitted")
+              log.write_text(json.dumps(rec))
+              for _ in range(120):
+                  time.sleep(10)
+                  info=call(ark,api+"/"+task)
+                  rec.update(status=info["status"],usage=info.get("usage"))
+                  log.write_text(json.dumps(rec))
+                  if info["status"]=="succeeded":break
+                  if info["status"] not in ("queued","running"):raise SystemExit("Stopped")
+              else: raise SystemExit("Pending, do not resubmit")
+              u=urlsplit(info["content"]["video_url"])
+              assert u.scheme=="https" and u.hostname and not u.username
+              conn=http.client.HTTPSConnection(u.hostname,timeout=90)
+              conn.request("GET",u.path+("?"+u.query if u.query else ""))
+              resp=conn.getresponse()
+              assert resp.status==200
+              data=resp.read()
+              assert data[4:8]==b"ftyp"
+              (out/("UJ8-"+n+".mp4")).write_bytes(data)
+              rec.update(sha256=hashlib.sha256(data).hexdigest())
+              log.write_text(json.dumps(rec))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: zero-sc7-v13-kitchen
+          path: result/
+          retention-days: 7
+          if-no-files-found: warn
