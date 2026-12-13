@@ -1,0 +1,38 @@
+name: ZERO BytePlus read access
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: [.github/workflows/zero-byteplus-read.yml]
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Verify ModelArk video task listing
+        env:
+          ARK_API_KEY: ${{ secrets.BYTEPLUS }}
+        run: |
+          python3 -I - <<'PY'
+          import http.client, os, json, re
+          key = os.environ.get("ARK_API_KEY","").strip()
+          if not key:
+              raise SystemExit("Secret unavailable")
+          try:
+              c = http.client.HTTPSConnection("ark.ap-southeast.bytepluses.com", timeout=20)
+              c.request("GET", "/api/v3/content_generation/tasks?page_size=1", headers={"Authorization":"Bearer "+key})
+              r = c.getresponse()
+              print("ModelArk HTTP", r.status)
+              data = json.loads(r.read())
+              if r.status != 200:
+                  code = data.get("error",{}).get("code","")
+                  if re.fullmatch(r"[a-zA-Z.0-9_]{1,60}",code):
+                      print("Error code", code)
+                  raise SystemExit(1)
+              if not isinstance(data.get("items"),list) and not isinstance(data.get("total"),int):
+                  raise SystemExit("Unexpected response")
+              print("Video task read authorized")
+          except Exception:
+              raise SystemExit("Transport or response error")
+          PY
