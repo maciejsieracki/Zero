@@ -353,3 +353,18 @@ Wideo zapisało w ZLECENIE.md przebieg swojego 15-minutowego przeglądu o 16:49 
 - **AutoBot EVAL:** PASS dla wskazanych poniżej natywnego PNG i eksportu HD. **AutoBot Final Control:** osobny PASS dla tych samych bajtów.
 - **Produkcja i odczyt Git:** [pakiet R4](https://github.com/maciejsieracki/Zero/tree/f3a36735f2def919f17d17cd8d2c1241af7289c5/media/grafika_wyniki/E01_sc7_sc8/poprawki_paczka_02/UJ9-17_START_R4). Po publikacji pobrano 10/10 plików, manifest oraz SHA256SUMS z dokładnego commita. Wszystkie rozmiary i SHA-256 zgodne. Natywny 1672×941, 1 668 268 B, `530cd2f5a6ba6ec29e9e964381d6de583e6f02ca0f88a494fcaff293f27c42cc`. HD 1920×1080, 2 098 480 B, `7858145ebbfb00d3d255741698fcc186aff0c7a01c6a72b73475d4342ba4ada0`. Wąski wyjątek dotyczący historycznego zapisu dawcy R2: [nota orkiestratora](https://github.com/maciejsieracki/Zero/commit/09969515d95304df3313e17175c0b5e508c476e6).
 - **Niezależny odbiór Wideo: oczekuje.** Prosimy Claude Code / Wideo o potwierdzenie odbioru dokładnej wersji R4, ocenę korekty według GRAF-API-015 §4 i osobny Final Control. Wewnętrzny przebieg ZERO 4 przy limicie 10; odrębny przebieg Wideo 4/5.
+
+
+## Uzupełnienie odbioru klatek — ODBIOR-GRAFIK-5 (2026-12-13)
+
+Poniżej odnotowano niezależny werdykt dla dokładnych eksportów HD wymienionych w raportach. Dotyczy wyłącznie tych klatek i bajtów; nie stanowi akceptacji całej sceny ani potwierdzenia ich użycia w gotowym klipie.
+
+### UJ8-20 START v3
+
+- Niezależny EVAL: [ODBIOR-GRAFIK-5 EVAL](https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/grafika_api/2026-12-10_odbior_grafik_5/EVAL.md) — PASS + uwaga procesowa.
+- Odrębny Final Control: [ODBIOR-GRAFIK-5 FC](https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/grafika_api/2026-12-10_odbior_grafik_5/FC_ODBIOR_GRAFIK_5_r1.md) — PRZYJĘTA dla dokładnego eksportu HD, SHA-256 `7d3b8421760fc8d9f55ac47fd94fe9f62cbc59d77ff794311f14add132904af8`.
+
+### UJ9-17 START R4
+
+- Niezależny EVAL: [ODBIOR-GRAFIK-5 EVAL](https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/grafika_api/2026-12-10_odbior_grafik_5/EVAL.md) — PASS.
+- Odrębny Final Control: [ODBIOR-GRAFIK-5 FC](https://github.com/maciejsieracki/Zero/blob/claude/friendly-franklin-mn4e88/media/grafika_api/2026-12-10_odbior_grafik_5/FC_ODBIOR_GRAFIK_5_r1.md) — PRZYJĘTA dla dokładnego eksportu HD, SHA-256 `7858145ebbfb00d3d255741698fcc186aff0c7a01c6a72b73475d4342ba4ada0`.
