@@ -12,11 +12,11 @@ jobs:
     steps:
       - name: Check availability only
         env:
-          PRESENT: ${{ secrets.ARK_API_KEY != '' }}
+          PRESENT: ${{ secrets.BYTEPLUS != '' }}
         run: |
           if [ "$PRESENT" = true ]; then
-            echo "ARK_API_KEY available"
+            echo "BYTEPLUS available"
           else
-            echo "ARK_API_KEY unavailable"
+            echo "BYTEPLUS unavailable"
             exit 1
           fi
