@@ -21,6 +21,22 @@ Film v12, 24 kl./s, numeracja od zera. Analiza na podstawie [czasów](../../E01_
 - UJ8-28 · 3156–3323 · zachować Werę przy kuchence i ciągłość z UJ8-29.
 - Dźwięk osobno · UJ8-23 „Już wiem”, UJ8-25 i 27 dykcja Agi. UJ8-09 w nazwie montażu nadal zastępcze.
 
+## Porównanie filmu v12 ze zdjęciami v3 · 13 grudnia
+
+Odczytano i zdekodowano 3516 klatek [montażu v12](../../E01_sc7/montaz/E01_SCENA07_v12_zastepcze_UJ8-09.mp4), SHA-256 `05ddbd722b1c5ec1fded29f72ca29e355bbf407738d8c27bb1a66ee7c73bd6d0`. Ogląd próbek początku, środka i końca 29 ujęć oraz wybranych sekwencji co pół sekundy. Bez oceny dźwięku. Wnioski montażowe, bez zmiany odbioru zdjęć. Wcześniejszą listę uzupełnia obowiązkowa podmiana zastępczego UJ8-09.
+
+- UJ8-07 · Usunięto biurko przy drzwiach. Zachować poprawione tło pomimo różnicy względem zdjęcia.
+- UJ8-08 · Za profesorem pozostaje ściana. Nie przywracać biurka ze zdjęcia.
+- UJ8-09 · Brak zbliżenia Wery. Powtórzenie UJ8-08 z napisem roboczym i wygaszeniem zastąpić właściwym ujęciem.
+- UJ8-12 · Zdjęcie 12 też zawiera drzwi i blat. Zastosować wcześniejszą uwagę o samej ścianie i tablicy.
+- UJ8-16 · Blat przy drzwiach jest też na zdjęciu. Sprawdzić ruch ust 75,30–78,52 s i geometrię według planu.
+- UJ8-18 · Profesor patrzy w dół na dokumenty. Po wyjściu Wery pokazać jego spojrzenie na drzwi jak na zdjęciu 20.
+- UJ8-21 · Film przeplata dwa osobne kadry. Zdjęcie 23 pokazuje obie postacie razem. Zalecany wspólny plan.
+- UJ8-24 · Wera zmienia wysokość względem lodówki. Zachować skalę podczas biegu Agi.
+- UJ8-26 · W filmie widać też Agę. Zachować ją dla ciągłości z poprzednim ujęciem.
+- UJ8-28 · Wery brakuje także na zdjęciu 33. Zachować ją przy kuchence przez cały klip jak w UJ8-27 i 29.
+- UJ8-30 · Zamiast szerszego finału ze zdjęcia 35 wraca zbliżenie z łyżką. Przywrócić szerszy plan.
+
 ## Historia wcześniejszych decyzji
 
 ### Scena 7 ponownie otwarta · 2026-12-13
