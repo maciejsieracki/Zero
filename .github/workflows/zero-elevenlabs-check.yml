@@ -36,10 +36,8 @@ jobs:
               raise SystemExit("Transport or response error")
           PY
       - name: Prepare official CLI without credentials
-        if: always() && !cancelled()
         run: npm install --no-audit --no-fund @elevenlabs/cli@latest
       - name: Check onboarding without displaying credentials
-        if: always() && !cancelled()
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVEN }}
         run: |
