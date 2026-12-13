@@ -1,3 +1,11 @@
+# Scena 7 · korekta UJ8-16 · 13 grudnia 2026
+
+**Decyzja Macieja zastępuje wcześniejszy odbiór pozycji 16.** Wycofane zdjęcie UJ8-16_START_5.5_r2.png (SHA-256 0e4d469bd7d9314301d1bb88e433cbb9a542022709f6d4a9db24ee83d7a50c01) i klipy UJ8-16.mp4 oraz UJ8-16_biurko_v9.mp4. Zakaz użycia również jako referencji i wykadrowania. W v12 i v13 usunąć 1776–1943 włącznie (24 fps od zera, 01:14–01:21). Biurko nie może stać na ścianie z drzwiami.
+
+Montaż v14 w przygotowaniu. Rewers UJ8-17 START (17S, SHA-256 8420bc912980722aaa5bc136d31d9ddc7c1224e1fafe8a455a08b1baec0b8ee1) potwierdzony przez fc20solo w zakresie geometrii. Profesor tyłem, Wera słucha. Zachować dźwięk. Osobno sprawdzić cięcia i ciągłość ruchu. Brak odbioru nowego filmu.
+
+## Historia
+
 # Scena 7 · odbiór plansz v2 przez Macieja · 2026-12-13
 
 **34 z 35 zdjęć przyjęte przez Macieja. Jedyna poprawka dotyczy zdjęcia 20 (UJ8-18 START).** Numeracja według ZERO-7-35.pdf, SHA-256 `6065ab639235206d1fe865619e4d1d39592fa68da7eb8ef752bc1bf2a9871c91`.
