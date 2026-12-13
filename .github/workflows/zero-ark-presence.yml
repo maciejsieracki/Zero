@@ -1,0 +1,22 @@
+name: ZERO ModelArk secret presence
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: [.github/workflows/zero-ark-presence.yml]
+permissions: {}
+jobs:
+  presence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - name: Check availability only
+        env:
+          PRESENT: ${{ secrets.ARK_API_KEY != '' }}
+        run: |
+          if [ "$PRESENT" = true ]; then
+            echo "ARK_API_KEY available"
+          else
+            echo "ARK_API_KEY unavailable"
+            exit 1
+          fi
