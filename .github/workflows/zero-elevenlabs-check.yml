@@ -16,18 +16,19 @@ jobs:
         run: |
           python3 -I - <<'PY'
           import http.client, os, json
-          key = os.environ.get("ELEVENLABS_API_KEY","")
+          key = os.environ.get("ELEVENLABS_API_KEY","").strip()
           if not key:
               raise SystemExit("Secret unavailable")
           print("Secret available")
           try:
               c = http.client.HTTPSConnection("api.elevenlabs.io", timeout=20)
-              c.request("GET", "/v2/voices?page_size=1", headers={"xi-api-key":key})
+              c.request("GET", "/v2/voices", headers={"xi-api-key":key})
               r = c.getresponse()
               print("ElevenLabs HTTP",r.status)
               data = json.loads(r.read())
               if r.status != 200 or not isinstance(data.get("voices"),list):
-                  if data.get("detail",{}).get("status") in ("missing_permissions","invalid_api_key","unusual_activity","unauthorized"):
+                  import re
+                  if re.fullmatch("[a-z_]{2,45}",str(data.get("detail",{}).get("status",""))):
                       print("Status",data["detail"]["status"])
                   raise SystemExit(1)
               print("Voices read authorized")
