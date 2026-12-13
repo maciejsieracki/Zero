@@ -8,6 +8,19 @@
 
 Decyzja dotyczy podglądów. Publikacja PNG, Final Control i odbiór Wideo mają osobne statusy.
 
+## Zdjęcie 20 i montaż v12 · aktualizacja 13 grudnia
+
+W PDF ZERO-7-35-v3 zmieniona tylko strona 20. PNG z samym profesorem, SHA-256 `e7a9b3f0caf7d228cf81893dcf63f577de2e1ab6273e69f4422d92d9d29794ee`. EVAL i FC potwierdziły usunięcie Wery i spojrzenie na drzwi. Do decyzji Macieja. Nie podmieniono filmu. Pozostaje uwaga o kierunku krzeseł.
+
+Film v12, 24 kl./s, numeracja od zera. Analiza na podstawie [czasów](../../E01_sc7/montaz/czasy_v12.csv), [porównania cięcia](../../E01_sc7/podglad_v12/przed_po_ciecie.png), raportów v11b/v12 oraz decyzji ECHO. Zakresy oznaczają ujęcia do kontroli, a nie nakaz regeneracji całych klipów.
+
+- UJ8-12 · 1338–1441 · bez drzwi i biurka za Werą, zachować treść tablicy.
+- UJ8-16 · 1776–1943 · usunąć blat przy drzwiach, zachować tablicę i dopasować usta do mowy 75,30–78,52 s.
+- UJ8-18 · 2086–2174 · klatka 2085 zostaje. Na 2086 profesor patrzy na dokumenty. Po wyjściu Wery pokazać spojrzenie na drzwi.
+- UJ8-24 · 2718–2813 · sprawdzić od lokalnej klatki 36, utrzymać wzrost Wery i zsynchronizować kroki Agi.
+- UJ8-28 · 3156–3323 · zachować Werę przy kuchence i ciągłość z UJ8-29.
+- Dźwięk osobno · UJ8-23 „Już wiem”, UJ8-25 i 27 dykcja Agi. UJ8-09 w nazwie montażu nadal zastępcze.
+
 ## Historia wcześniejszych decyzji
 
 ### Scena 7 ponownie otwarta · 2026-12-13
