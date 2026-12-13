@@ -1,4 +1,17 @@
-# SC7 ZAMKNIECIE (stan po ECHO-301, 2026-12-11)
+# Scena 7 ponownie otwarta · 2026-12-13
+
+Decyzja Macieja po przeglądzie plansz wycofuje dwie pozycje. Z poprzednich 35 pozostają 33 z dotychczasowymi zastrzeżeniami. Poniższe zamknięcie jest historyczne.
+
+- Plansza 20 · UJ8-18 START · ODRZUCONE. Laboratorium, obie osoby odwracają głowy. Powodu nie podano. Decyzja nie obejmuje UJ8-17 KONIEC.
+- Plansza 23 · UJ8-21 START · ODRZUCONE. Przy kuchence brakuje Marty. Piekarnik różni się od późniejszego. Przy korekcie porównać ustawienie postaci i wygląd kuchenki z UJ8-20, UJ8-22, UJ8-23 i UJ8-24.
+
+Identyfikacja według treści podglądów. SHA-256 dotyczą plików z zestawienia Git, nie zrzutów ekranu.
+
+- 18S `6a15495bca6bf23d7014157d5027e29f25c917cf7db9620d6d59d02c81f24a1b`
+- 21S `1a5497ef021a31395430c3a33074892db872ce4064fe30afc00e8be946000313`
+
+## Archiwum po ECHO-301
+
 
 **Werdykt: scena 7 zamknięta. 35 z 35 klatek ma obowiązujący plik; brak klatek bez pliku i bez oceny.**
 
@@ -25,10 +38,10 @@ klatka|plik|werdykt
 16S|UJ8-16_START_5.5_r2.png|PWN
 17S|UJ8-17_START_5.5_r3_lokalny.png|PASS*
 17K|UJ8-17_KONIEC_5.5_r2_lokalny.png|PWN*
-18S|UJ8-18_START_5.5_r3_lokalny_v2.png|A
+18S|UJ8-18_START_5.5_r3_lokalny_v2.png|ODRZUCONE (wcześniej A)
 19S|UJ8-19_START_5.5_r2_lokalny.png|A
 20S|E01_SC07_UJ8-20_start_v3.png|A‡
-21S|UJ8-21_START_5.5_r3_lokalny.png|PWN*
+21S|UJ8-21_START_5.5_r3_lokalny.png|ODRZUCONE (wcześniej PWN*)
 22S|E01_SC07_UJ8-22_start_1920x1080.png|A‡
 23S|UJ8-23_START_5.5_r2.png|PWN
 23K|UJ8-23_KONIEC_5.5_r2_lokalny.png|PWN*
