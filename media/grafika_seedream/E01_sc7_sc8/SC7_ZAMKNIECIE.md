@@ -1,3 +1,9 @@
+# Scena 7 · UJ8-24 · v15
+
+Poprawka wzrostu Wery w 113,25–117,25 s (2718–2813). EVAL i FC przyjęły zakres stabilizacji, skala stała przez 96 klatek. Bieg Agi bez zmian. Od lokalnej 42 wcześniejszy ruch mieszania odtworzony wolniej wstecz w masce. Audio zgodne z v14. Na granicach pozostają przeskoki garnka i łyżki. Brak odbioru całego filmu. Przed płatną dogrywką uwzględnić korektę montażową.
+
+[Skrypt](../../E01_sc7/montaz/v15/v15-preview.py) · SHA-256 filmu 153f42f57720984bbbc1f699400de7304924f040ec1c98bcffa0a7a3dd0fae2d · wycinek 111–120 s a1faeba1dffd5ecaacc5657a764766293da4a23db080ea90e5b3938aceb738d3
+
 # Scena 7 · korekta UJ8-16 · 13 grudnia 2026
 
 **Decyzja Macieja zastępuje wcześniejszy odbiór pozycji 16.** Wycofane zdjęcie UJ8-16_START_5.5_r2.png (SHA-256 0e4d469bd7d9314301d1bb88e433cbb9a542022709f6d4a9db24ee83d7a50c01) i klipy UJ8-16.mp4 oraz UJ8-16_biurko_v9.mp4. Zakaz użycia również jako referencji i wykadrowania. W v12 i v13 usunąć 1776–1943 włącznie (24 fps od zera, 01:14–01:21). Biurko nie może stać na ścianie z drzwiami.
