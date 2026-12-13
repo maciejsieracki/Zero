@@ -37,6 +37,17 @@ Odczytano i zdekodowano 3516 klatek [montażu v12](../../E01_sc7/montaz/E01_SCEN
 - UJ8-28 · Wery brakuje także na zdjęciu 33. Zachować ją przy kuchence przez cały klip jak w UJ8-27 i 29.
 - UJ8-30 · Zamiast szerszego finału ze zdjęcia 35 wraca zbliżenie z łyżką. Przywrócić szerszy plan.
 
+## Przegląd archiwum klipów · 13 grudnia
+
+27 plików MP4, 8 ujęć. Sprawdzono każdy identyfikator Git i zdekodowano nagrania. Porównanie sześciu próbek na klip, gęstsze próbki wybranych wariantów. Bez ingerencji w montaż i bez płatnych wywołań.
+
+- UJ8-09 (5) · wyłącznie wygaszenia. Brak właściwego zbliżenia.
+- UJ8-12 i 16 (po 2) · zmiana barwy mebli nie naprawia geometrii.
+- UJ8-18 (7) · brak całego planu ze zdjęcia 20. Nie przywracać wyjścia Wery.
+- UJ8-21 (4) · pozostawić v11 jako wariant oszczędny. Brak wspólnego planu ze zdjęcia 23.
+- UJ8-24 (1) · zachować początek do klatki lokalnej 36 włącznie, sprawdzić przejście. UJ8-28 (1) · brak Wery od początku.
+- UJ8-30 (5) · R2 do próby z pierwszą sekundą szerokiego planu. R3 nie spełnia wymogu uśmiechu. V10 pozostaje opcją ze zbliżeniem.
+
 ## Historia wcześniejszych decyzji
 
 ### Scena 7 ponownie otwarta · 2026-12-13
