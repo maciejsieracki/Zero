@@ -1,4 +1,16 @@
-# Scena 7 ponownie otwarta · 2026-12-13
+# Scena 7 · odbiór plansz v2 przez Macieja · 2026-12-13
+
+**34 z 35 zdjęć przyjęte przez Macieja. Jedyna poprawka dotyczy zdjęcia 20 (UJ8-18 START).** Numeracja według ZERO-7-35.pdf, SHA-256 `6065ab639235206d1fe865619e4d1d39592fa68da7eb8ef752bc1bf2a9871c91`.
+
+- 16 i 17 · zatwierdzona kolejność UJ8-16 START, następnie UJ8-15 KONIEC. Bez regeneracji.
+- 20 · Wera już wyszła. Jedyny widoczny człowiek to profesor patrzący na puste drzwi. Usunąć Werę i jej cień. Odrzucony wariant z Werą ma SHA-256 `c60fb8e5c125be898462126e9713dfba1af5385f73377ed716d5ee0ee4da00cd`.
+- 23 · przyjęty nowy wariant kuchni z planszy v2, źródło SHA-256 `640b7940ebb95fe2abad09c3fed27d55e122c7c3b9af54f9d05bfa968b4bbbb5`. Poprzedni plik bez postaci przy kuchence pozostaje odrzucony.
+
+Decyzja dotyczy podglądów. Publikacja PNG, Final Control i odbiór Wideo mają osobne statusy.
+
+## Historia wcześniejszych decyzji
+
+### Scena 7 ponownie otwarta · 2026-12-13
 
 Decyzja Macieja po przeglądzie plansz wycofuje dwie pozycje do poprawki (20 i 23). Zamiana 16 i 17 oczekuje na potwierdzenie. Poniższe zamknięcie jest historyczne.
 
