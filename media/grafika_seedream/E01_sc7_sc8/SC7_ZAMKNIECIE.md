@@ -1,7 +1,8 @@
 # Scena 7 ponownie otwarta · 2026-12-13
 
-Decyzja Macieja po przeglądzie plansz wycofuje dwie pozycje. Z poprzednich 35 pozostają 33 z dotychczasowymi zastrzeżeniami. Poniższe zamknięcie jest historyczne.
+Decyzja Macieja po przeglądzie plansz wycofuje trzy pozycje. Z poprzednich 35 pozostają 32 z dotychczasowymi zastrzeżeniami. Poniższe zamknięcie jest historyczne.
 
+- UJ8-16 START · `UJ8-16_START_5.5_r2.png` · ODRZUCONE. Wykonać ujęcie ponownie. Przy prawej ścianie na pierwszym planie nie może być ani biurka, ani stojącego przy nim mężczyzny. Biurko znajduje się przy innej ścianie. Przed ponownym wykonaniem potwierdzić położenie biurka i postaci na rzucie laboratorium.
 - Plansza 20 · UJ8-18 START · ODRZUCONE. Laboratorium, obie osoby odwracają głowy. Powodu nie podano. Decyzja nie obejmuje UJ8-17 KONIEC.
 - Plansza 23 · UJ8-21 START · ODRZUCONE. Przy kuchence brakuje Marty. Piekarnik różni się od późniejszego. Przy korekcie porównać ustawienie postaci i wygląd kuchenki z UJ8-20, UJ8-22, UJ8-23 i UJ8-24.
 
@@ -35,7 +36,7 @@ klatka|plik|werdykt
 14S|E01_SC07_UJ8-14_start.png|PWN‡
 15S|UJ8-15_START_5.5_r1.png|PWN
 15K|UJ8-15_KONIEC_5.5_r1.png|A
-16S|UJ8-16_START_5.5_r2.png|PWN
+16S|UJ8-16_START_5.5_r2.png|ODRZUCONE (wcześniej PWN)
 17S|UJ8-17_START_5.5_r3_lokalny.png|PASS*
 17K|UJ8-17_KONIEC_5.5_r2_lokalny.png|PWN*
 18S|UJ8-18_START_5.5_r3_lokalny_v2.png|ODRZUCONE (wcześniej A)
