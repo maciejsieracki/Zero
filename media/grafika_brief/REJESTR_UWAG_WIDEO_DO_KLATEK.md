@@ -2,6 +2,10 @@
 
 To wspólny rejestr zespołów Wideo i Grafiki. Nie zastępuje briefu, kanonu ani kontroli AutoBot. Dopisuj nowe uwagi osobnym commitem w tym pliku. Zawsze najpierw pobierz najnowszą wersję; nie nadpisuj dopisków drugiej strony.
 
+## Obowiązkowa kontrola przed zamknięciem uwagi · 14.12.2026
+
+Do istniejącego ID dołącz wynik [testów E01](../../docs/produkcja/CHECKLISTY_KONTROLI_E01.md#kontrola-ciaglosci) dla zdjęcia i jego użycia w filmie. [Mechanizmy, wystąpienia i stan napraw B-245–264](../../docs/produkcja/REJESTR_BLEDOW_E01.md#kontrola-ciaglosci) są prowadzone w rejestrze głównym. Ten odsyłacz nie zmienia statusów GRAF-API ani odbioru Wideo.
+
 ## Jak przekazać uwagę
 
 1. **Wideo** dodaje jedną pozycję na jeden problem. Podaje ID ujęcia i START/END, dokładną wersję klatki (ścieżka i commit Git, opcjonalnie SHA-256), wersję klipu i czas problemu. Opisuje, co widać, co klatka powinna pokazywać, i jak sprawdzić poprawkę. Jeśli dotyczy ciągłości, dodaje sąsiednie ujęcie oraz zgodny materiał referencyjny. Gdy nie wiadomo, czy przyczyną jest obraz, animacja lub prompt, oznacza „do diagnozy”.

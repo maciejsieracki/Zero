@@ -31,3 +31,8 @@ ECHO-313. Źródła: EVAL, FC, RAPORT_* w `E01_sc7_sc8/`, AUDYT_KOMPLETU_SC7-10.
 - Retusz lokalny działa dla małych obiektów, nie dla postaci i dłoni.
 - Regeneracja płatna wymienia pokój; najpierw RL, potem jedna zmiana w prompcie.
 - Karta zgodna z przyjętą bazą (K1b, kuchnia, drzwi) oszczędza rundy.
+
+
+## Powiązanie z kontrolą E01 · 14.12.2026
+
+Dalsze zgłoszenia i rozstrzygnięcia zapisano w [rejestrze głównym B-245–264](../../docs/produkcja/REJESTR_BLEDOW_E01.md#kontrola-ciaglosci). Przed przyjęciem każdego źródła, START i END wypełnij [K-56–61 oraz T-13–14](../../docs/produkcja/CHECKLISTY_KONTROLI_E01.md#kontrola-ciaglosci). Sprawdzaj osobno możliwość wykonania ruchu i kontaktu w planowanym klipie. Wycofany wariant pozostaje wykluczony po zmianie numeracji plansz.

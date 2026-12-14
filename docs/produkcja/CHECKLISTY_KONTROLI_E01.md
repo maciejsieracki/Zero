@@ -4,6 +4,13 @@ Stan: 2026-12-07. Podstawa: `docs/produkcja/REJESTR_BLEDOW_E01.md` (pozycje B-nn
 
 **Zasady:**
 
+<a id="kontrola-ciaglosci"></a>
+
+**Obowiązkowo przed odbiorem.** Każdy punkt oceniaj na właściwym materiale. Zapisz ID, wersję i SHA-256, wynik OK albo FAIL, zakres, dowód oraz osobę sprawdzającą. Jeśli cecha nie występuje, udokumentuj jej brak. Puste pole, brak dowodu lub niezgodność oznacza FAIL i blokuje odbiór. Po poprawce niezależny Ewaluator powtarza test, sprawdza skutki uboczne i przekazuje te same bajty do osobnego Final Control. Wynik cząstkowy nie zamyka całości.
+
+Aktualizacja 14.12.2026 · W każdej scenie stosuj również §5a K-56–61, §5b W-34–38, §5c A-28–32 i §5d T-11–14. [Rejestr mechanizmów i napraw](REJESTR_BLEDOW_E01.md#kontrola-ciaglosci).
+
+
 - Każdy punkt ma wynik **OK** albo **FAIL** — nie ma „prawie”. Jeden FAIL = wynik nie idzie do właściciela.
 - Pytania są ogólne: obowiązują w każdej scenie, nie tylko tam, gdzie błąd wystąpił (np. „krzesło za daleko” → „Sprawdź, czy mebel stoi w odległości do siadania”).
 - Kontrola zawsze w pełnej rozdzielczości, cały klip od 0 s do końca; powiększenia „×2/×3” = wycinek fragmentu powiększony 2–3 razy.
@@ -242,6 +249,12 @@ Stosuj razem z K-31/K-32 i dowodem natywnej klatki. Dla istniejącego miejsca ob
 | K-53 | Sprawdź, czy plan i skala kadru są takie jak w karcie i czy kadru nie zbliżono ani nie przycięto po to, żeby usta spełniły próg K-17/K-51. | Pełny PNG obok karty i bloku: kto stoi najbliżej kamery, na jakiej wysokości kadr przecina każdą postać (np. uda, kolana, pełna sylwetka), czy obiekty wymagane w całości są w całości (np. „stove fully in frame”). Wykonany prompt zdanie po zdaniu wobec bloku: każde dodane zdanie o kamerze, planie lub inscenizacji bez noty orkiestratora = FAIL (V-51/K-19). Plan lub skala inne niż w karcie = FAIL, niezależnie od tego, czy usta spełniają próg; próg nieosiągalny w planie z karty = DECISION_REQUIRED, nie zmiana kadru. Na START/END bez okna mowy próg ust nie obowiązuje (dopis do B-112). | B-227 (dopis 2026-12-10, GRAF-API-013) | ☐ OK ☐ FAIL |
 | K-54 | Sprawdź, czy rekwizyt jest w ręce anatomicznie zgodnej z kartą, ustalonej od strony twarzy bliższej kamerze i barku, z którego wychodzi ramię. | (1) Które ucho widać, czyli która strona twarzy jest bliżej kamery; (2) z którego barku wychodzi ramię z rekwizytem (bark od strony kamery = strona widocznego ucha); (3) wycinek ×3 ramię–łokieć–dłoń, w raporcie współrzędne barku, łokcia i dłoni; (4) tabela „ucho → strona bliższa kamerze → bark → ręka anatomiczna → karta”. Niezgodność z kartą = FAIL; ciąg bark–łokieć–dłoń nieprześledzalny = WAIT. FC sprawdza rękę niezależnie także przy BLOCK z innego powodu. | B-185 (dopis 2026-12-10, GRAF-API-013), K-27 | ☐ OK ☐ FAIL |
 | K-55 | Przed oceną pikseli sprawdź, czy metoda wykonania jest zgodna z metodą zapisaną w paczce poprawek (albo w późniejszej decyzji orkiestratora z commitem, która ją jawnie zmienia; dokument wykonawcy, np. przekazanie, nie zmienia metody). | (1) Metoda z paczki: typ poprawki w tabeli, punkt (c) klatki, §0.4, decyzje orkiestratora z commitem; (2) metoda podana w MANIFEST i `_produkcja.md`; (3) pliki: przy „full regeneration, no masks” brak maski, łaty, bazy do edycji i zdania EDIT SCOPE, a porównanie z poprzednim przebiegiem tej klatki nie pokazuje kadru identycznego poza małym obszarem; przy lokalnej edycji obecne baza, maska i diff według §0.4 paczki. Niezgodność = FAIL (BLOCK) niezależnie od wyglądu (według wiadomości orkiestratora do sesji graficznej 2026-12-10 (zlecenie GRAF-API-013 pkt 3)); przykład: UJ8-11 v2 (łata ust, cd04f9a) oraz kolejna poprawka „wyłącznie w masce ust” zapowiedziana w przekazaniu Dot 21ffa34 = FAIL; brak zapisu metody = WAIT procesowy (K-52). Bez decyzji orkiestratora dozwolona tylko zmiana przewidziana w paczce (§0.5 i punkty (c)/(g) klatki: przejście z lokalnej edycji na pełną regenerację). | B-243 | ☐ OK ☐ FAIL |
+| K-56 | Weryfikuj źródło, dawcę i poprzednika po identyfikatorze, fazie, wersji i SHA, również po zmianie numeracji. | Zestaw manifest z ostatnimi decyzjami. Wyklucz wycofane pochodne i przebuduj zależne kadry z przyjętej bazy. | B-245 | ☐ OK ☐ FAIL |
+| K-57 | Porównaj każdy kierunek kamery z rzutem i dwiema stałymi kotwicami przestrzennymi. | Zaznacz ściany, otwory, zawiasy, kierunek ruchu i dostęp do stanowiska. Przy sprzeczności zmień ustawienie kamery lub odbuduj kadr. | B-246 | ☐ OK ☐ FAIL |
+| K-58 | Zablokuj model, proporcje, materiał, front, uchwyty i kolor wyposażenia we wszystkich planach. | Porównaj wycinki 1:1 w świetle i cieniu z bazą. Przy zmianie konstrukcji odtwórz przedmiot z referencji zamiast zmieniać tylko kolor. | B-247 | ☐ OK ☐ FAIL |
+| K-59 | Rozpisz obsadę, pozycje, kierunki spojrzeń i fazy czynności przed i po zdarzeniu. | Nałóż kierunek spojrzenia na cel. Sprawdź cień, odbicie i przedmioty pozostałe po wyjściu. Przywróć właściwy stan i sprawdź sąsiednie plany. | B-248 | ☐ OK ☐ FAIL |
+| K-60 | Przed animacją sprawdź, czy w docelowej skali da się obserwować wargi i żuchwę przez wymagane frazy. | Pokaż wycinek twarzy po eksporcie oraz plan zasłonięć. Zmień kąt lub skalę. Mowę spoza kadru uznaj tylko zgodnie z kartą. | B-249 | ☐ OK ☐ FAIL |
+| K-61 | Zapisz stan otwarcia, położenie, orientację, zawartość, liczbę i rękę właściciela dla każdego rekwizytu czynnego. | Zestaw END z następnym START. Każda różnica wymaga akcji lub uzasadnionego upływu czasu. Odtwórz zgodny stan po obu stronach. | B-250 | ☐ OK ☐ FAIL |
 
 ### 5b. Wideo z klatek
 
@@ -252,6 +265,11 @@ Stosuj razem z K-31/K-32 i dowodem natywnej klatki. Dla istniejącego miejsca ob
 | W-31 | Sprawdź, czy ruch ust w każdej kwestii pokrywa nagranie: \|Δ start\| ≤ 0,15 s i brak odcinka niezgodności ≥ 0,4 s (wyjątek: kwestia z decyzją o równym rozkładzie nadwyżki). | Arkusz wycinków ust co 0,1 s vs obwiednia mowy w miksie. | B-196 | ☐ OK ☐ FAIL |
 | W-32 | Sprawdź PRZED generowaniem, czy okna ust w karcie i specyfikacji są policzone z pliku audio, który faktycznie wchodzi do miksu (próg −35 dBFS, ≥ 3 ramki 10 ms) i różnią się od pomiaru o ≤ 40 ms. | Skrypt Δ start/Δ koniec dla każdej kwestii; nazwa pliku w karcie = plik w skrypcie miksu. | B-197 | ☐ OK ☐ FAIL |
 | W-33 | Sprawdź PRZED generowaniem, czy długość klipu ≥ wycinek z mową + 1 s zapasu. | Tabela ujęć: długość_generowana − wycinek ≥ 1,0 s. | B-198 | ☐ OK ☐ FAIL |
+| W-34 | Po wyrównaniu tła śledź w całym klipie wysokość głowy, szerokość barków i punkty podparcia względem dwóch stałych elementów. | Pokaż przebieg i skrajne klatki. Odróżnij perspektywę i zmianę pozy od rozciągania. Ustabilizuj warstwę lub dograj bez deformacji. | B-251 | ☐ OK ☐ FAIL |
+| W-35 | Śledź każdą wymaganą postać i jej czynność od pierwszej do ostatniej klatki, również przy zmianie głównego bohatera. | Zapisz momenty zasłonięcia i powrotu. Brak uzasadnionej trajektorii lub wymaganego ruchu wymaga odtworzenia ruchomej warstwy albo dogrywki. | B-252 | ☐ OK ☐ FAIL |
+| W-36 | Sprawdź każdą fazę chwytu, kontaktu, okluzji, przeniesienia ciężaru i puszczenia przedmiotu lub osoby. | Przejrzyj zbliżenie klatka po klatce. Popraw razem dłoń, obiekt, przesłonięcie i cień. Sprawdź krawędzie maski, rozmycie i liczbę palców. | B-253 | ☐ OK ☐ FAIL |
+| W-37 | Dla każdej frazy i krótkiej odpowiedzi porównaj wargi mówiącego oraz słuchaczy z rzeczywistym miksem na początku, w środku, w pauzach i na końcu. | Dołącz wycinki z czasami i obwiednię dźwięku. Przy braku ruchu dograj obraz. Przy błędnym czasie dopasuj lokalnie i sprawdź ponownie, bez przesuwania całej sceny. | B-254 | ☐ OK ☐ FAIL |
+| W-38 | Oddziel ruch kamery od ruchu postaci i tła. Porównaj wykonanie z czasownikami w karcie ujęcia. | Po wyrównaniu kadru sprawdź gesty, oddech i kierunek ruchu. Usuń pętle, cofanie ruchu i zamrożenia. Statyczny plan oznacz jawnie i dopuść tylko przy zgodnej intencji. | B-255 | ☐ OK ☐ FAIL |
 
 ### 5c. Audio i miks
 
@@ -267,6 +285,11 @@ Stosuj razem z K-31/K-32 i dowodem natywnej klatki. Dla istniejącego miejsca ob
 | A-25 | Sprawdź, czy dżingiel/sygnał ma charakter z decyzji (np. serwis TV: rytmiczne sygnały 3–4 s, bez motywów realnych stacji), wybór właściciela jest zapisany, a plik źródłowy nie przesterowuje miksu. | Opis charakteru w raporcie + ECHO z wyborem; szczyt źródła po dekodowaniu; 0 próbek ≥ 0,999 w miksie. | B-206 | ☐ OK ☐ FAIL |
 | A-26 | Sprawdź, czy w miksie nie ma limitera ani normalizacji (poziomy ustawione stałym wzmocnieniem). | Szczyt stemu = szczyt pliku + wzmocnienie (±0,2 dB); log skryptu miksu bez `alimiter`/`loudnorm`/`dynaudnorm`. | B-200, B-203, B-204 | ☐ OK ☐ FAIL |
 | A-27 | Sprawdź, czy wyjątki od wzorca muzyki są zastosowane i NIE zgłoszone jako FAIL: scena 1 — muzyka celowo cicha pod szeptem (ok. −29,5 dB wzgl. pliku, ECHO-199); scena 0 (czołówka) — bez zmian, wzorca wzgl. pliku nie stosuje się (ECHO-199). Nowy wyjątek tylko z ECHO. | Lista wyjątków z ECHO obok wyników A-19; scena z wyjątkiem mierzona względem swojego zaakceptowanego poziomu (±0,5 dB). | B-200 | ☐ OK ☐ FAIL |
+| A-28 | Odsłuchaj eksport bez podpowiedzi, zapisz słowa i mówcę, porównaj z ostatnią decyzją i tym, co postać widzi lub wie. | Podaj plik głosu i czas. Usuń poprzednią frazę, dopasuj nową do pauzy i sprawdź brak podwójnego głosu, także po scaleniu części. | B-256 | ☐ OK ☐ FAIL |
+| A-29 | Porównaj głos mówiący, oddech i reakcję z zatwierdzonym głosem tej samej postaci na danym etapie historii. | Przeprowadź odsłuch porównawczy bez tekstu. Gdy słowa są niezrozumiałe lub barwa zmienia wiek, popraw interpretację i nagraj ponownie. Sam pomiar wysokości nie rozstrzyga. | B-257 | ☐ OK ☐ FAIL |
+| A-30 | Przed nagraniem określ bodziec, intencję, siłę i wygaszenie reakcji. Odsłuchaj z poprzednią kwestią i następnym gestem. | Porównaj moment wdechu, akcent i wybrzmienie z mimiką. Usuń powtórzony akcent lub wymień wykonanie, jeśli odbiorca rozpoznaje inną emocję. | B-258 | ☐ OK ☐ FAIL |
+| A-31 | Po każdym cięciu zestaw wszystkie efekty, ich początki i pogłosy z widoczną akcją lub uzasadnionym źródłem poza kadrem. | Odsłuchaj osobne ścieżki i miks po obu stronach cięcia. Usuń osierocony efekt z wybrzmieniem, zachowaj atmosferę i muzykę. | B-259 | ☐ OK ☐ FAIL |
+| A-32 | Sprawdź ciągłość oddechu i obwiedni po połączeniu próbek oraz głośność względem sąsiednich wypowiedzi. | Porównaj solo i miks w słuchawkach. Usuń sztuczne luki, trzaski, pętle i zbyt długi ogon. Skontroluj oba kanały i poziomy po kodowaniu. | B-260 | ☐ OK ☐ FAIL |
 
 ### 5d. Montaż i timing
 
@@ -282,6 +305,10 @@ Stosuj razem z K-31/K-32 i dowodem natywnej klatki. Dla istniejącego miejsca ob
 | T-08 | Sprawdź, czy synchronizacja A/V jest co do klatki: audio = obraz (±1 ms) w każdej scenie, a w złożeniu przesunięcie audio względem źródła = 0 próbek na początku i końcu każdej sceny. | ffprobe długości; korelacja audio część ↔ źródło; SSIM klatka do klatki przy przesunięciu 0 i ±1. | B-214, B-215 | ☐ OK ☐ FAIL |
 | T-09 | Sprawdź, czy każdy tekst ekranu wymagany przez scenariusz (wyświetlacz, pasek, napis czasu) jest w filmie, czytelny, w granicach ekranu, obrócony zgodnie z urządzeniem i znika przed zasłonięciem. | Lista napisów scenariusza vs klatki co 0,2 s; kąt ±2°. | B-216 | ☐ OK ☐ FAIL |
 | T-10 | Sprawdź, czy źródła (sceny) mają ciągłe znaczniki czasu: każda klatka co 1/24 s, bez zdublowanych/wydłużonych klatek, przed złożeniem. | ffprobe `pts_time` klatka po klatce: liczba odstępów ≠ 1/24 s = 0; luki wyrównane `fps=24`. | B-214 | ☐ OK ☐ FAIL |
+| T-11 | Obejrzyj sekwencję w normalnym tempie. Dla każdego cięcia nazwij nową informację i potwierdź czas na jej odczyt. | Zapisz długości planów. Scal zbędne przebitki lub wydłuż plan w istniejącym oknie. Przy zmianie długości przelicz muzykę, efekty i dialogi. | B-261 | ☐ OK ☐ FAIL |
+| T-12 | Porównaj ostatnią fazę gestu przed cięciem i pierwszą po nim, z uwzględnieniem zmiany osi i skali. | Dołącz parę klatek i fragment w ruchu. Dopasuj kierunek, prędkość, punkty podparcia i stan otoczenia. Przesuń cięcie lub odbuduj brakujący gest. | B-262 | ☐ OK ☐ FAIL |
+| T-13 | Przed montażem sprawdź SHA bazy i listę przyjętych poprawek. Po eksporcie porównaj zakres zmian z planem. | Porównaj klatki, próbki, czas i synchronizację poza edycją. Przy ponownym kodowaniu udokumentuj różnice. Cofnij niezamierzoną zmianę i sprawdź cały eksport. | B-263 | ☐ OK ☐ FAIL |
+| T-14 | Otwórz dostarczony plik z miejsca docelowego, sprawdź wersję, rozmiar, dekodowanie obrazu i audio oraz zgodność SHA z oceną. | Zastąp niedziałający link, sprawdź odczyt ponownie. Oddziel wynik fragmentu, całej sceny, publikacji i odbioru zewnętrznego. Bez dowodu nie zamykaj etapu. | B-264 | ☐ OK ☐ FAIL |
 
 ### 5e. Wymowa
 
@@ -576,6 +603,26 @@ Każda pozycja rejestru ma co najmniej jeden punkt kontrolny (trzecia kolumna = 
 | B-185 (dopis 2026-12-10, GRAF-API-013) | PROCES-013: ZDJĘCIA: pomylona ręka (ramię od strony kamery) | K-54, K-27 |
 | B-243 | GRAF-API-013 (2026-12-10): PROCES: metoda poprawki inna niż zapisana w paczce | K-55 |
 | B-244 | PROCES-sc-WIDEO-PRZYG (2026-12-10): PROCES: brak specyfikacji wideo i skryptu montażu przed etapem filmu | sekcja 0: BG-08 |
+| B-245 | Powrót wycofanego źródła | K-56 |
+| B-246 | Fałszywy rewers | K-57 |
+| B-247 | Zmiana materiału lub modelu | K-58 |
+| B-248 | Błędny stan po wyjściu | K-59 |
+| B-249 | Niewykonalna artykulacja | K-60 |
+| B-250 | Sprzeczny stan rekwizytu | K-61 |
+| B-251 | Zmiana skali podczas ruchu | W-34 |
+| B-252 | Zanik czynności w tle | W-35 |
+| B-253 | Przenikanie w ruchu | W-36 |
+| B-254 | Zanik mowy wewnątrz frazy | W-37 |
+| B-255 | Pozorna animacja | W-38 |
+| B-256 | Nieaktualna kwestia w miksie | A-28 |
+| B-257 | Niespójny wiek i dykcja | A-29 |
+| B-258 | Niewłaściwa przyczyna emocji | A-30 |
+| B-259 | Efekt po wyciętej akcji | A-31 |
+| B-260 | Nierówny rytm reakcji | A-32 |
+| B-261 | Nadmiar krótkich planów | T-11 |
+| B-262 | Skok fazy akcji na cięciu | T-12 |
+| B-263 | Regresja po wymianie fragmentu | T-13 |
+| B-264 | Nieweryfikowalny odbiór | T-14 |
 
 ## Dla nowego agenta — 10 najczęstszych błędów E01
 

@@ -79,6 +79,38 @@ przy wysyłce pliku. Nie pytaj o rzeczy, które da się obejrzeć na kadrze.
 
 ## 7. Lista kontrolna przed wysłaniem sceny właścicielowi
 
+### Obowiązkowe testy każdego filmu · 14.12.2026
+
+**Obowiązkowo przed odbiorem.** Każdy punkt oceniaj na właściwym materiale. Zapisz ID, wersję i SHA-256, wynik OK albo FAIL, zakres, dowód oraz osobę sprawdzającą. Jeśli cecha nie występuje, udokumentuj jej brak. Puste pole, brak dowodu lub niezgodność oznacza FAIL i blokuje odbiór. Po poprawce niezależny Ewaluator powtarza test, sprawdza skutki uboczne i przekazuje te same bajty do osobnego Final Control. Wynik cząstkowy nie zamyka całości.
+
+[Checklista główna E01](../CHECKLISTY_KONTROLI_E01.md#kontrola-ciaglosci) · Wpisz wyniki pod tymi samymi ID w jednym raporcie. Przy ocenie zdjęcia stosuj także kontrolę źródeł i pliku wynikowego. W filmie wymagaj wcześniejszego odbioru klatek oraz sprawdzenia gotowego eksportu.
+
+| ID | Sprawdź | Test i naprawa | Rejestr | Wynik |
+|---|---|---|---|---|
+| K-56 | Weryfikuj źródło, dawcę i poprzednika po identyfikatorze, fazie, wersji i SHA, również po zmianie numeracji. | Zestaw manifest z ostatnimi decyzjami. Wyklucz wycofane pochodne i przebuduj zależne kadry z przyjętej bazy. | B-245 | ☐ OK ☐ FAIL |
+| K-57 | Porównaj każdy kierunek kamery z rzutem i dwiema stałymi kotwicami przestrzennymi. | Zaznacz ściany, otwory, zawiasy, kierunek ruchu i dostęp do stanowiska. Przy sprzeczności zmień ustawienie kamery lub odbuduj kadr. | B-246 | ☐ OK ☐ FAIL |
+| K-58 | Zablokuj model, proporcje, materiał, front, uchwyty i kolor wyposażenia we wszystkich planach. | Porównaj wycinki 1:1 w świetle i cieniu z bazą. Przy zmianie konstrukcji odtwórz przedmiot z referencji zamiast zmieniać tylko kolor. | B-247 | ☐ OK ☐ FAIL |
+| K-59 | Rozpisz obsadę, pozycje, kierunki spojrzeń i fazy czynności przed i po zdarzeniu. | Nałóż kierunek spojrzenia na cel. Sprawdź cień, odbicie i przedmioty pozostałe po wyjściu. Przywróć właściwy stan i sprawdź sąsiednie plany. | B-248 | ☐ OK ☐ FAIL |
+| K-60 | Przed animacją sprawdź, czy w docelowej skali da się obserwować wargi i żuchwę przez wymagane frazy. | Pokaż wycinek twarzy po eksporcie oraz plan zasłonięć. Zmień kąt lub skalę. Mowę spoza kadru uznaj tylko zgodnie z kartą. | B-249 | ☐ OK ☐ FAIL |
+| K-61 | Zapisz stan otwarcia, położenie, orientację, zawartość, liczbę i rękę właściciela dla każdego rekwizytu czynnego. | Zestaw END z następnym START. Każda różnica wymaga akcji lub uzasadnionego upływu czasu. Odtwórz zgodny stan po obu stronach. | B-250 | ☐ OK ☐ FAIL |
+| W-34 | Po wyrównaniu tła śledź w całym klipie wysokość głowy, szerokość barków i punkty podparcia względem dwóch stałych elementów. | Pokaż przebieg i skrajne klatki. Odróżnij perspektywę i zmianę pozy od rozciągania. Ustabilizuj warstwę lub dograj bez deformacji. | B-251 | ☐ OK ☐ FAIL |
+| W-35 | Śledź każdą wymaganą postać i jej czynność od pierwszej do ostatniej klatki, również przy zmianie głównego bohatera. | Zapisz momenty zasłonięcia i powrotu. Brak uzasadnionej trajektorii lub wymaganego ruchu wymaga odtworzenia ruchomej warstwy albo dogrywki. | B-252 | ☐ OK ☐ FAIL |
+| W-36 | Sprawdź każdą fazę chwytu, kontaktu, okluzji, przeniesienia ciężaru i puszczenia przedmiotu lub osoby. | Przejrzyj zbliżenie klatka po klatce. Popraw razem dłoń, obiekt, przesłonięcie i cień. Sprawdź krawędzie maski, rozmycie i liczbę palców. | B-253 | ☐ OK ☐ FAIL |
+| W-37 | Dla każdej frazy i krótkiej odpowiedzi porównaj wargi mówiącego oraz słuchaczy z rzeczywistym miksem na początku, w środku, w pauzach i na końcu. | Dołącz wycinki z czasami i obwiednię dźwięku. Przy braku ruchu dograj obraz. Przy błędnym czasie dopasuj lokalnie i sprawdź ponownie, bez przesuwania całej sceny. | B-254 | ☐ OK ☐ FAIL |
+| W-38 | Oddziel ruch kamery od ruchu postaci i tła. Porównaj wykonanie z czasownikami w karcie ujęcia. | Po wyrównaniu kadru sprawdź gesty, oddech i kierunek ruchu. Usuń pętle, cofanie ruchu i zamrożenia. Statyczny plan oznacz jawnie i dopuść tylko przy zgodnej intencji. | B-255 | ☐ OK ☐ FAIL |
+| A-28 | Odsłuchaj eksport bez podpowiedzi, zapisz słowa i mówcę, porównaj z ostatnią decyzją i tym, co postać widzi lub wie. | Podaj plik głosu i czas. Usuń poprzednią frazę, dopasuj nową do pauzy i sprawdź brak podwójnego głosu, także po scaleniu części. | B-256 | ☐ OK ☐ FAIL |
+| A-29 | Porównaj głos mówiący, oddech i reakcję z zatwierdzonym głosem tej samej postaci na danym etapie historii. | Przeprowadź odsłuch porównawczy bez tekstu. Gdy słowa są niezrozumiałe lub barwa zmienia wiek, popraw interpretację i nagraj ponownie. Sam pomiar wysokości nie rozstrzyga. | B-257 | ☐ OK ☐ FAIL |
+| A-30 | Przed nagraniem określ bodziec, intencję, siłę i wygaszenie reakcji. Odsłuchaj z poprzednią kwestią i następnym gestem. | Porównaj moment wdechu, akcent i wybrzmienie z mimiką. Usuń powtórzony akcent lub wymień wykonanie, jeśli odbiorca rozpoznaje inną emocję. | B-258 | ☐ OK ☐ FAIL |
+| A-31 | Po każdym cięciu zestaw wszystkie efekty, ich początki i pogłosy z widoczną akcją lub uzasadnionym źródłem poza kadrem. | Odsłuchaj osobne ścieżki i miks po obu stronach cięcia. Usuń osierocony efekt z wybrzmieniem, zachowaj atmosferę i muzykę. | B-259 | ☐ OK ☐ FAIL |
+| A-32 | Sprawdź ciągłość oddechu i obwiedni po połączeniu próbek oraz głośność względem sąsiednich wypowiedzi. | Porównaj solo i miks w słuchawkach. Usuń sztuczne luki, trzaski, pętle i zbyt długi ogon. Skontroluj oba kanały i poziomy po kodowaniu. | B-260 | ☐ OK ☐ FAIL |
+| T-11 | Obejrzyj sekwencję w normalnym tempie. Dla każdego cięcia nazwij nową informację i potwierdź czas na jej odczyt. | Zapisz długości planów. Scal zbędne przebitki lub wydłuż plan w istniejącym oknie. Przy zmianie długości przelicz muzykę, efekty i dialogi. | B-261 | ☐ OK ☐ FAIL |
+| T-12 | Porównaj ostatnią fazę gestu przed cięciem i pierwszą po nim, z uwzględnieniem zmiany osi i skali. | Dołącz parę klatek i fragment w ruchu. Dopasuj kierunek, prędkość, punkty podparcia i stan otoczenia. Przesuń cięcie lub odbuduj brakujący gest. | B-262 | ☐ OK ☐ FAIL |
+| T-13 | Przed montażem sprawdź SHA bazy i listę przyjętych poprawek. Po eksporcie porównaj zakres zmian z planem. | Porównaj klatki, próbki, czas i synchronizację poza edycją. Przy ponownym kodowaniu udokumentuj różnice. Cofnij niezamierzoną zmianę i sprawdź cały eksport. | B-263 | ☐ OK ☐ FAIL |
+| T-14 | Otwórz dostarczony plik z miejsca docelowego, sprawdź wersję, rozmiar, dekodowanie obrazu i audio oraz zgodność SHA z oceną. | Zastąp niedziałający link, sprawdź odczyt ponownie. Oddziel wynik fragmentu, całej sceny, publikacji i odbioru zewnętrznego. Bez dowodu nie zamykaj etapu. | B-264 | ☐ OK ☐ FAIL |
+
+### Pozostałe warunki odbioru
+
+
 - [ ] Arkusz klatek co 0,8 s + ostatnia klatka: postacie widoczne, naszywka z dinozaurem (przód i tył) obecna
 - [ ] Tło i szyldy zgodne z referencją miejsca (bez nowych budynków)
 - [ ] Cięcia: nowy kąt, nie ten sam punkt widzenia

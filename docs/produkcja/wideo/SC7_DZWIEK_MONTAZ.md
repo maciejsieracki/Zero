@@ -17,6 +17,9 @@ Wyjscie robocze: `media/E01_sc7/montaz/E01_SCENA07_v1.mp4`. Plik do pokazania wl
 Stan: dry-run OK (os, spec, audio zgodne); klipow wideo brak 29 z 29, wiec montazu nie wykonano.
 
 ## Kontrola synchronizacji
+
+Przed odbiorem wypełnij [obowiązkowe testy E01](../CHECKLISTY_KONTROLI_E01.md#kontrola-ciaglosci), w tym W-34–38, A-28–32 i T-11–14. Brak ruchu ust wymaga korekty obrazu. Przesunięcie ścieżki stosuj wyłącznie przy potwierdzonym stałym przesunięciu.
+
 1. Po kazdym klipie: wykadry ust co 0,1 s, porownanie z oknami z planu; |Delta startu| <= 0,15 s.
 2. Rozjazd poprawiac przesunieciem dzwieku, nigdy rozciaganiem.
 3. Po miksie: ffprobe, volumedetect, ebur128; plik <= 90 MB.
