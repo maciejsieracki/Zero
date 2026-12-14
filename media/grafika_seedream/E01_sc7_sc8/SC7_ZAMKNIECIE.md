@@ -1,3 +1,9 @@
+# Scena 7 · UJ8-18 · v19 · 14 grudnia 2026
+
+[Skrypt](../../E01_sc7/montaz/v19/v19-preview.py) · w miejsce trzech krótkich planów jeden najazd na nieruchomy kadr profesora po wyjściu Wery (UJ8-18-candidate/solo.png). Klatki 2086–2174, potem tablica. Usunięto klamkę i zatrzaśnięcie z użyciem E01_SCENA07_stem_efekty_v6.flac (lokalnie ef19-verified.flac, Git f7c455cfb0fb49f423c233126605e5d0884fd0ff). Poza 86,869–89,685 s audio identyczne z v18. Długość 146,5 s. EVAL eval_plansze i FC fc20solo przyjęły podgląd UJ8-18. Pozostałe uwagi do sceny bez zmian.
+
+SHA-256 v19-preview.mp4 488a6956bf530261146fa8697b4bf4fa8a66122048dbd9c1e551cc8fa0e31fbb. Wycinek 82–101 s 21c9fd00be68f8a94d425eeb85df685f7df05061c72a1a94e08ed539b017f056.
+
 # Scena 7 · UJ8-16 · v18 · 14 grudnia 2026
 
 Decyzja Macieja wyklucza 17S jako referencję wypowiedzi. Nie wracać też do 16S. [Jedna dogrywka Seedance](https://github.com/maciejsieracki/Zero/actions/runs/49240656088), bez ponowień. Źródło UJ8-15 KONIEC SHA-256 2a42d1cff86c87a5c9694c569f59f5ded07a98fef53bf12038fa50fff818c6b6, prostokąt (1560,335)–(2552,893) z wyłącznym prawym i dolnym brzegiem. START 5ab0f332d0dbd42e8954b7025778a49ae56b2a782b4745a6ff19dabf9b052741. Wynik surowy af3add2a2d1580e2182b309f52b3b2fd9a2c41588bdde479fa3b95b4cf00862c.
