@@ -1,4 +1,4 @@
-name: ZERO sc7 v14 UJ8-16 once
+name: ZERO sc7 v18 UJ8-16 once
 on:
   workflow_dispatch:
 permissions:
@@ -12,16 +12,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y python3-pil
       - name: One attempt for UJ8-16
         env:
           GH_TOKEN: ${{ github.token }}
           ARK_API_KEY: ${{ secrets.BYTEPLUS }}
         run: |
-          python3 -I - <<'PY'
+          /usr/bin/python3 -I - <<'PY'
           import base64, json, os, hashlib, http.client, time, re
           from pathlib import Path
           from urllib.parse import urlsplit
-          jobs={"16":{"sha":"409b36cb13c7bb96af58f15463af3793db9d56c9","hash":"8420bc912980722aaa5bc136d31d9ddc7c1224e1fafe8a455a08b1baec0b8ee1","duration":7,"prompt":"One continuous locked reverse angle from this exact first frame. Preserve ZERO anime drawing, lighting and perspective. Keep the desk on the far wall perpendicular to the door wall. Chalkboard stays on right, closed door on left. 0–1.3s Marek turns his head and shoulders naturally towards seated Wera, showing a clear side profile before speaking. His feet stay planted. Keep lips visible throughout both phrases. Animate Polish lip and jaw articulation in silence: 1.30–2.25s „Jest późno.” Close lips for the pause 2.25–2.85s. 2.85–4.51s „Jutro o ósmej mamy radę wydziału.” Articulate every syllable through the end, then close lips. Seated Wera listens silently with lips closed, blinks once. 4.52–7s Marek turns back towards the desk and slightly adjusts the already raised papers in his hands then settles back into the starting pose. Wera remains seated throughout. No turns to camera, no furniture changes, no cuts, no text, no sound."}}
+          jobs={"16":{"sha":"e453b31ad193d1a249930ee9a1ed722e0add4b67","hash":"2a42d1cff86c87a5c9694c569f59f5ded07a98fef53bf12038fa50fff818c6b6","duration":7,"prompt":"Single locked medium close-up. Match this precise hand-drawn anime frame, lighting and facial identity. The laboratory counter is matte neutral gray metal, gray backsplash, no wood finish. Keep his lips and jaw clearly visible in profile. 0–1.30s: Marek looks up slightly from the papers and turns slightly toward camera to a three-quarter profile, never looking at lens. 1.30–2.25s: his mouth visibly articulates the Polish phrase “Jest późno.” Lips close for the pause 2.25–2.85s. 2.85–4.51s: distinct rapid syllabic lip and jaw movements through the entire phrase “Jutro o ósmej mamy radę wydziału.” Close lips at 4.51s. 4.52–7s: he looks down, gently lifts the existing papers, holds them below his chest. No camera movement, no back view, no new people, no added furniture, no text, silent video."}}
           model="dreamina-seedance-2-5-flash-261115"
           ark="ark.ap-southeast.bytepluses.com"
           api="/api/v3/contents/generations/tasks"
@@ -45,6 +46,13 @@ jobs:
           for n,j in jobs.items():
               raw=base64.b64decode(call("api.github.com",repo+"/git/blobs/"+j["sha"])["content"])
               assert hashlib.sha256(raw).hexdigest()==j["hash"]
+              from PIL import Image
+              import io
+              im=Image.open(io.BytesIO(raw))
+              assert im.size==(2560,1440)
+              im.crop((1560,335,2552,893)).save(out/"START.png")
+              raw=(out/"START.png").read_bytes()
+              j["crop_hash"]=hashlib.sha256(raw).hexdigest()
               j["url"]="data:image/png;base64,"+base64.b64encode(raw).decode()
           # Permanent batch reservation before the first billable POST, including uncertain responses.
           call("api.github.com",repo+"/git/refs",{"ref":"refs/tags/zero-sc7-v14-uj8-16-once-20261213","sha":pin})
@@ -54,7 +62,7 @@ jobs:
               assert re.fullmatch("[a-zA-Z0-9_-]+",task)
               print("UJ8-"+n,task,flush=True)
               log=out/(n+".json")
-              rec=dict(id=task,shot=n,model=model,duration=j["duration"],source=j["hash"],prompt=j["prompt"],status="submitted")
+              rec=dict(id=task,shot=n,model=model,duration=j["duration"],source=j["hash"],crop_sha256=j["crop_hash"],crop=[1560,335,2552,893],prompt=j["prompt"],status="submitted")
               log.write_text(json.dumps(rec))
               for _ in range(120):
                   time.sleep(10)
