@@ -24,7 +24,7 @@ jobs:
           flash=[x for x in items if x['model']=='dreamina-seedance-2-5-flash-261115']
           assert flash
           print('FLASH_HISTORY',len(flash),'SINCE_WINDOW',sum(int(x['created_at'])>=start for x in flash),'LATEST_UTC',datetime.datetime.fromtimestamp(max(int(x['created_at']) for x in flash),datetime.timezone.utc).isoformat())
-          PY
           for x in flash:
               if int(x['created_at'])>=start:
                   print('SC08_PROGRESS',x.get('status'),x.get('duration'),x.get('generate_audio'),(x.get('usage') or {}).get('completion_tokens'))
+          PY
