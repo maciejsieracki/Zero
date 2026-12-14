@@ -7,6 +7,24 @@ description: Jak budować gotowe filmy (scena jako całość) w serialu ZERO (E0
 
 Skrót. Szczegóły w plikach. Karty i prompty: skill `zero-budowanie-scenariuszy`. Ocena klatek: skill `zero-weryfikacja-zdjec`.
 
+## Synchronizacja mowy i dogrywki START/END · 14.12.2026
+
+Obowiązuje przy tworzeniu i poprawianiu filmów ZERO. Przy błędzie mowy stosuj poniższą kolejność. Zakończ po pierwszej skutecznej naprawie. Odnotuj przyczynę pominięcia niewykonalnego kroku. Przed płatnym wywołaniem potwierdź dostęp, zakres i zgodę na koszt. Akceptacja procedury nie upoważnia do wydatków.
+
+1. **Dopasuj dźwięk bez generowania.** Zmierz w miksie każdą frazę, pauzy i widoczną artykulację. Przesuń tylko głos mówcy o różnicę między środkiem czasu ruchu ust a środkiem czasu mowy. Przy nierównych długościach rozłóż różnicę po obu stronach. Chroń tempo, oddechy, sąsiednie kwestie, muzykę i efekty. Sprawdź początek, środek i ostatnią sylabę.
+2. **Popraw usta lokalnie bez płatnego API.** Gdy brakuje ruchu, animuj wargi lub wykorzystaj zgodny materiał. Śledź twarz, dopasuj kształty do głosek, domknięcia i spoczynek w pauzach. Zachowaj zatwierdzony głos.
+3. **BytePlus AI MediaKit Video Lip Sync.** Jeśli lokalna korekta nie wystarcza, sprawdź zgodność modelu z postacią i kątem twarzy. Wyślij tylko potrzebny fragment czasowy z jedną twarzą i czystym głosem. Wyceń czas wyniku. Samo kadrowanie twarzy nie obniża stawki za czas.
+4. **Wkomponuj wynik w oryginał.** Przenieś tylko zatwierdzony obszar ust przez maskę śledzącą ruch. Przywróć oryginalny miks. Sprawdź krawędzie, migotanie, mimikę, tożsamość i brak zmian poza maską przed kompresją. Po eksporcie sprawdź też słuchacza i zgodność czasu.
+5. **Dograj w Seedance tylko konieczny odcinek.** Dopiero gdy wcześniejsze metody nie wystarczą, przygotuj minimalną dogrywkę według reguły poniżej. Chroń zaakceptowane sąsiednie ujęcia.
+
+### Obowiązkowa kontrola granic generacji
+
+- [ ] Dla ciągłego ujęcia pobierz z zatwierdzonego montażu dokładne klatki bez retuszu. **START** to ostatnia prawidłowa klatka przed wstawką. **END** to pierwsza prawidłowa klatka po niej. Podaj je generatorowi odpowiednio jako pierwszą i ostatnią klatkę. Przy zastępowaniu klatek od A do B włącznie pobierz A−1 i B+1. Generuj tylko brakujący ruch między nimi.
+- [ ] Zapisz wersję źródła, FPS, numery klatek, czasy i SHA-256 obu plików. Sprawdź osobno obie pary plik źródłowy ↔ wejście generatora. Niezgodność oznacza FAIL. Nie zastępuj klatki opisem ani podobnym obrazem. Jeśli model nie przyjmuje obu wymaganych klatek, wybierz zgodny tryb albo wstrzymaj tę dogrywkę.
+- [ ] Przy generowaniu od początku, gdy kolejny fragment jeszcze nie istnieje, użyj zatwierdzonego END z karty, jeśli jest wymagany. Po odbiorze ostatnia dobra klatka staje się START następnej kontynuacji. Przy świadomej zmianie sceny lub widoku opisz wyjątek dla danej granicy. Nie wymuszaj płynnego przejścia przez zamierzone cięcie.
+- [ ] W montażu pozostaw każdą klatkę graniczną tylko raz. Jeżeli wynik zawiera obie kotwice, zachowaj oryginały w sąsiednich klipach i wstaw wyłącznie środek o długości B−A+1 klatek. Sprawdź czas, FPS i synchronizację po eksporcie.
+- [ ] Ewaluator i osobny Final Control sprawdzają oba połączenia klatka po klatce i w normalnym tempie z dźwiękiem. Porównaj pozycje i skalę postaci, gesty, wzrok, rekwizyty, perspektywę, światło, kierunek i prędkość ruchu kamery oraz postaci. Zapisz wynik wejścia i wyjścia oddzielnie. Skok, powtórzenie, zamrożenie lub rozjazd głosu blokuje odbiór. SHA wejść nie zastępuje kontroli zdekodowanego filmu.
+
 ## 0. Zasady nadrzędne
 - **REGUŁA KONTYNUACJI (ECHO-385/387/388, obowiązek; bez tego nie generuj; blok: `autobot/BLOK_REGULA_KONTYNUACJI.md`, bramka w kodzie `media/E01_wspolne/bramka_kontynuacji.py`):** gdy scena i widok się nie zmieniają, nowy klip kontynuacyjny zaczyna się OSTATNIĄ DOBRĄ klatką poprzedniego ujęcia jako PIERWSZĄ klatką generacji (wyciągnięta bez przetwarzania, z SHA). Referencje pokoju i postaci tylko uzupełniają. Generowanie z samych referencji/opisu wyłącznie przy zmianie sceny lub widoku, z uzasadnieniem w raporcie. Wada ostatniej klatki idzie do raportu i do pokazania właścicielowi, bez cichej podmiany. Evaluator i FC sprawdzają SHA pierwszej klatki = SHA ostatniej klatki poprzedniego ujęcia (lub opisany wyjątek).
 - **Płatna generacja tylko na wyraźne polecenie właściciela.** Koszt (kwota, liczba ujęć, model) podajesz PRZED startem; pieniądze to decyzja właściciela. Bramka kosztu w skrypcie (`--budget-usd`), bez obchodzenia blokad. Zablokowane = opisz i zgłoś.
