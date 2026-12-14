@@ -25,6 +25,23 @@ Obowiązuje przy tworzeniu i poprawianiu filmów ZERO. Przy błędzie mowy stosu
 - [ ] W montażu pozostaw każdą klatkę graniczną tylko raz. Jeżeli wynik zawiera obie kotwice, zachowaj oryginały w sąsiednich klipach i wstaw wyłącznie środek o długości B−A+1 klatek. Sprawdź czas, FPS i synchronizację po eksporcie.
 - [ ] Ewaluator i osobny Final Control sprawdzają oba połączenia klatka po klatce i w normalnym tempie z dźwiękiem. Porównaj pozycje i skalę postaci, gesty, wzrok, rekwizyty, perspektywę, światło, kierunek i prędkość ruchu kamery oraz postaci. Zapisz wynik wejścia i wyjścia oddzielnie. Skok, powtórzenie, zamrożenie lub rozjazd głosu blokuje odbiór. SHA wejść nie zastępuje kontroli zdekodowanego filmu.
 
+## MediaKit w postprodukcji ZERO · 14.12.2026
+
+Najpierw wykonaj zwykły montaż i bezpłatną korektę lokalną. Jeśli nie dają wymaganego efektu, możesz użyć dodatkowych funkcji BytePlus AI MediaKit przed decyzją o dogrywce. Wybierz najmniejszy potrzebny zakres i zakończ po pierwszej skutecznej naprawie. Przy dialogach zachowaj kolejność z sekcji o synchronizacji.
+
+| Problem | Narzędzie i kontrola wyniku |
+|---|---|
+| Głos złączony z tłem | Voice and Background Audio Separation. Sprawdź spółgłoski, oddechy, pogłos i zachowanie efektów po ponownym miksie. |
+| Szarpanie ruchu | Frame Interpolation lub Video Smoothness Enhancement. Sprawdź dłonie, kontury, tempo i synchronizację. Nie interpoluj przez cięcie. |
+| Zbędny obiekt lub artefakt | Precision Erasure lub Smart Erasure. Sprawdź maskę, odbicia, cienie i stabilność tła przez całe ujęcie. |
+| Potrzeba oddzielenia postaci od tła | Video Matting. Sprawdź włosy, krawędzie, skalę i zasłanianie obiektów. |
+| Niedostateczna jakość obrazu | Video Enhancement. Najpierw porównaj krótki test z oryginałem. Skaluj zaakceptowany materiał tylko przy zachowaniu twarzy, faktury i stylu. |
+| Złożony montaż | Multi-track Editing do warstw, przejść, tempa, koloru, dźwięku i napisów. Sprawdź rytm, ekspozycję, głośność i ciągłość rekwizytów. |
+
+Inne efekty dobieraj do konkretnej wady po sprawdzeniu dostępności i ograniczeń w aktualnej dokumentacji. Przed płatnym zadaniem sprawdź cennik, zatwierdzony zakres, limit kosztów i ponowień. Zgoda na metodę nie rozszerza budżetu. Chroń sekret MEDIAKIT, korzystaj z prywatnego przesyłania materiału.
+
+Zachowaj oryginał. Zapisz zakres czasowy, powód użycia narzędzia, parametry, identyfikator zadania, koszt i wersję wyniku. Porównaj oryginał i wynik w ruchu z dźwiękiem oraz klatka po klatce na obu łączeniach. Sprawdź obszary chronione i przeprowadź niezależną ocenę oraz Final Control. Przy regresji wróć do ostatniej zatwierdzonej wersji.
+
 ## 0. Zasady nadrzędne
 - **REGUŁA KONTYNUACJI (ECHO-385/387/388, obowiązek; bez tego nie generuj; blok: `autobot/BLOK_REGULA_KONTYNUACJI.md`, bramka w kodzie `media/E01_wspolne/bramka_kontynuacji.py`):** gdy scena i widok się nie zmieniają, nowy klip kontynuacyjny zaczyna się OSTATNIĄ DOBRĄ klatką poprzedniego ujęcia jako PIERWSZĄ klatką generacji (wyciągnięta bez przetwarzania, z SHA). Referencje pokoju i postaci tylko uzupełniają. Generowanie z samych referencji/opisu wyłącznie przy zmianie sceny lub widoku, z uzasadnieniem w raporcie. Wada ostatniej klatki idzie do raportu i do pokazania właścicielowi, bez cichej podmiany. Evaluator i FC sprawdzają SHA pierwszej klatki = SHA ostatniej klatki poprzedniego ujęcia (lub opisany wyjątek).
 - **Płatna generacja tylko na wyraźne polecenie właściciela.** Koszt (kwota, liczba ujęć, model) podajesz PRZED startem; pieniądze to decyzja właściciela. Bramka kosztu w skrypcie (`--budget-usd`), bez obchodzenia blokad. Zablokowane = opisz i zgłoś.
