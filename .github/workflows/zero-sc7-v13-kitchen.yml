@@ -1,4 +1,4 @@
-name: ZERO sc7 v13 kitchen once
+name: ZERO sc7 kitchen UJ8-28 only once
 on:
   workflow_dispatch:
 permissions:
@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
-      - name: One attempt each for UJ8-24 and UJ8-28
+      - name: Only UJ8-28 once, UJ8-24 fixed in edit
         env:
           GH_TOKEN: ${{ github.token }}
           ARK_API_KEY: ${{ secrets.BYTEPLUS }}
@@ -21,7 +21,7 @@ jobs:
           import base64, json, os, hashlib, http.client, time, re
           from pathlib import Path
           from urllib.parse import urlsplit
-          jobs={"24":{"sha":"89772fbfcbb6511db2399737564e7b064592da2a","hash":"46b5d41a4ff23c37ba52e0b9c81b6380c0264b0d4c6bb8bfd9e831945dd11cf1","prompt":"One uninterrupted wide shot from the supplied first frame. Preserve ZERO anime character design, line weight, room geometry, costumes, props and light direction. 0–1 s: Continue the existing run toward Wera with the camera locked. Keep Wera at constant height relative to the fridge. 1–2 s: Aga slows down beside Wera, who continues stirring the pot. 2–4 s: Hold the two figures in place. Steam rises only from the pot. No generated sound, letters, added people or extra furniture.","duration":4},"28":{"sha":"fd6e78c508eae64c0a5fb3fa82bdd966aa45da54","hash":"515431aa28fbf6968019c73ed5f323fd65ac255993ed0d780ce022256d037444","prompt":"One continuous locked wide shot, no cuts, zoom, pan or reframing. Wera remains fully visible at the stove from first to last frame. Preserve ZERO anime character design, line weight, room geometry, costumes, props and light direction. 0–2 s: Marek bends and lifts Aga securely. Wera remains visible and stirring at the stove on the left throughout. 2–5 s: Holding Aga safely, Marek speaks to her and smiles. Keep all three people visible. 5–7 s: Aga settles against Marek as he finishes his second phrase. Wera remains at the stove. Hold the wide composition. Marek silently articulates “Jutro park.” only at 2.83–3.62 s and “Obiecuję.” only at 4.67–5.30 s. Rest his lips between phrases. Aga starts laughing at 5.54 s. No generated sound, letters, added people or extra furniture.","duration":7}}
+          jobs={"28":{"sha":"fd6e78c508eae64c0a5fb3fa82bdd966aa45da54","hash":"515431aa28fbf6968019c73ed5f323fd65ac255993ed0d780ce022256d037444","prompt":"One continuous locked wide shot, no cuts, zoom, pan or reframing. Wera remains fully visible at the stove from first to last frame. Preserve ZERO anime character design, line weight, room geometry, costumes, props and light direction. 0–2 s: Marek bends and lifts Aga securely. Wera remains visible and stirring at the stove on the left throughout. 2–5 s: Holding Aga safely, Marek speaks to her and smiles. Keep all three people visible. 5–7 s: Aga settles against Marek as he finishes his second phrase. Wera remains at the stove. Hold the wide composition. Marek silently articulates “Jutro park.” only at 2.83–3.62 s and “Obiecuję.” only at 4.67–5.30 s. Rest his lips between phrases. Aga starts laughing at 5.54 s. No generated sound, letters, added people or extra furniture. Keep Wera at her original height against the fridge, feet planted. Preserve the same stove, oven, pot and spoon. Do not hide Wera behind the father or child.","duration":7}}
           model="dreamina-seedance-2-5-flash-261115"
           ark="ark.ap-southeast.bytepluses.com"
           api="/api/v3/contents/generations/tasks"
@@ -30,8 +30,8 @@ jobs:
           out=Path("result")
           out.mkdir()
           key=os.environ["ARK_API_KEY"].strip()
-          assert key and sum(j["duration"] for j in jobs.values())==11
-          assert sum(j["duration"] for j in jobs.values())*675 <= 7425
+          assert key and sum(j["duration"] for j in jobs.values())==7
+          assert sum(j["duration"] for j in jobs.values())*675 <= 4725
           def call(host,path,body=None):
               c=http.client.HTTPSConnection(host,timeout=60)
               token=key if host==ark else os.environ["GH_TOKEN"]
