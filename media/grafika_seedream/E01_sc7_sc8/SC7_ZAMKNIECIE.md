@@ -1,3 +1,9 @@
+# Scena 7 · UJ8-23 · v20 · 14 grudnia 2026
+
+Dąbrowski przy stole odpowiada „Pod czerwonym. Już wiem.” Zostawiono pierwszą frazę. [Skrypt](../../E01_sc7/montaz/v20/v20-preview.py) wykorzystuje E01-P2-014.mp3 do usunięcia „Już widzę” oraz [E01-P2-014B_v1.mp3](../../elevenlabs_nowe/E01/E01-P2-014B_v1.mp3) z tempem 1,08 bez zmiany wysokości. Bez nowej syntezy. Mowa 109,693–110,557 s. Obraz i dźwięk poza oknem audio 109,504–110,677 s identyczne z v19. EVAL eval_plansze i FC fc20solo przyjęły podgląd tej zmiany, zgodność do jednej klatki. Odbiór całej sceny osobno.
+
+SHA-256 v20-preview.mp4 568aa5f62a3c09eaa813cdab4a24801bea2bea7f94bd2269eed3e28427e86a8c. Wycinek 103–114 s 650265eaa83ed9b0a038440db18d413f108709d4e6a031cd133f665011b29db7.
+
 # Scena 7 · UJ8-18 · v19 · 14 grudnia 2026
 
 [Skrypt](../../E01_sc7/montaz/v19/v19-preview.py) · w miejsce trzech krótkich planów jeden najazd na nieruchomy kadr profesora po wyjściu Wery (UJ8-18-candidate/solo.png). Klatki 2086–2174, potem tablica. Usunięto klamkę i zatrzaśnięcie z użyciem E01_SCENA07_stem_efekty_v6.flac (lokalnie ef19-verified.flac, Git f7c455cfb0fb49f423c233126605e5d0884fd0ff). Poza 86,869–89,685 s audio identyczne z v18. Długość 146,5 s. EVAL eval_plansze i FC fc20solo przyjęły podgląd UJ8-18. Pozostałe uwagi do sceny bez zmian.
