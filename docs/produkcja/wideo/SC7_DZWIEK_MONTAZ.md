@@ -29,3 +29,9 @@ Stosuj [§21 instrukcji wideo](INSTRUKCJA_unikanie_bledow_generowania_wideo.md#s
 - UJ8-24 · utrzymaj naprawę wzrostu z v15. Porównaj położenie garnka i gest łyżką z 23 i 25.
 - UJ8-28 · 131,50–138,50 s, koniec wyłączny. Wera gotuje także podczas obu fraz ojca. Sprawdź trzy postacie i rzeczywisty ruch w każdym ujęciu 27–29.
 - W raporcie rozdziel przesunięcie audio, brak artykulacji oraz zasłonięte usta. Nie przesuwaj całej ścieżki dla lokalnej wady obrazu.
+
+### UJ8-18 · rytm obrazu i efekty po zmianie cięcia
+
+Po usunięciu czynności sprawdź jej dźwięki także w kolejnych planach. W v18 pozostały klik klamki, odgłos otwierania i zamknięcie drzwi mimo usunięcia ruchu skrzydła. Przy montażu v19 zachowaj 89 klatek 2086–2174 jako jeden plan profesora po wyjściu Wery. Pierwsza klatka tablicy to 2175. Nie wydłużaj muzyki ani pauzy w dialogu.
+
+Źródła to [skrypt v12](../../../media/E01_sc7/montaz/zloz_sc7_v12.py) i [efekty v6](../../../media/audio_scen/E01/E01_SCENA07_stem_efekty_v6.flac). Uwzględnij +0,55 s dla klamki oraz cięcie 62 000 próbek przy 48 kHz. Sprawdź sygnał w okolicy 86,96 s, 87,51 s i 88,26–88,81 s, razem z wybrzmieniem. Usuń tylko odpowiednie efekty. Porównaj tło i muzykę przed i po, odsłuchaj przejście do kuchni i potwierdź zgodność czasu następnej kwestii. Unikaj wyciszenia całego miksu.
