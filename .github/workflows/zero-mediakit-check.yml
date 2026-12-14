@@ -12,12 +12,14 @@ jobs:
     steps:
       - name: Check authentication without submitting media
         env:
-          MK_KEY: ${{ secrets.BYTEPLUS_MEDIAKIT_API_KEY }}
+          MK_KEY: ${{ secrets.MEDIAKIT }}
         run: |
           python3 - <<'PY'
           import http.client, os, uuid
           key = os.getenv('MK_KEY','').strip()
-          if not key or not key.isascii() or any(c.isspace() for c in key):
+          if not key: raise SystemExit('MEDIAKIT missing')
+          print('MEDIAKIT present')
+          if not key.isascii() or any(c.isspace() for c in key):
               raise SystemExit('Missing or malformed MediaKit secret')
           path = '/api/v1/tasks/amk-tool-lip-sync-' + uuid.uuid4().hex
           def check(token):
