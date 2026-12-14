@@ -1,0 +1,38 @@
+name: ZERO MediaKit access check
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/friendly-franklin-mn4e88']
+    paths: ['.github/workflows/zero-mediakit-check.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check authentication without submitting media
+        env:
+          MK_KEY: ${{ secrets.BYTEPLUS_MEDIAKIT_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import http.client, os, uuid
+          key = os.getenv('MK_KEY','').strip()
+          if not key or not key.isascii() or any(c.isspace() for c in key):
+              raise SystemExit('Missing or malformed MediaKit secret')
+          path = '/api/v1/tasks/amk-tool-lip-sync-' + uuid.uuid4().hex
+          def check(token):
+              conn = http.client.HTTPSConnection('mediakit.ap-southeast-1.bytepluses.com',timeout=15)
+              try:
+                  conn.request('GET',path,headers={'Authorization':'Bearer '+token})
+                  return conn.getresponse().status
+              except Exception:
+                  raise SystemExit('MediaKit connection failed') from None
+              finally:
+                  conn.close()
+          control = check('invalid')
+          actual = check(key)
+          print('Control HTTP',control,'MediaKit HTTP',actual)
+          if control not in (401,403) or actual != 404:
+              raise SystemExit('Access not established')
+          print('Authentication indicated. Lip sync submission permission untested.')
+          PY
