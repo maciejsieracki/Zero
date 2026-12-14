@@ -1,3 +1,11 @@
+# Scena 7 · UJ8-16 · v18 · 14 grudnia 2026
+
+Decyzja Macieja wyklucza 17S jako referencję wypowiedzi. Nie wracać też do 16S. [Jedna dogrywka Seedance](https://github.com/maciejsieracki/Zero/actions/runs/49240656088), bez ponowień. Źródło UJ8-15 KONIEC SHA-256 2a42d1cff86c87a5c9694c569f59f5ded07a98fef53bf12038fa50fff818c6b6, prostokąt (1560,335)–(2552,893) z wyłącznym prawym i dolnym brzegiem. START 5ab0f332d0dbd42e8954b7025778a49ae56b2a782b4745a6ff19dabf9b052741. Wynik surowy af3add2a2d1580e2182b309f52b3b2fd9a2c41588bdde479fa3b95b4cf00862c.
+
+[Skrypt](../../E01_sc7/montaz/v18/v18-preview.py) zastępuje klatki 1776–1943. Lokalne okna mowy 31–50 i 64–107, usta zamknięte w pauzie. Dźwięk i 3348 innych klatek zgodne z v17. EVAL eval_plansze i FC fc20solo potwierdzają profil, artykulację obu fraz, szary blat i cięcia do podglądu. Drobne rozmycie dłoni przy podnoszeniu kartek. Brak odbioru całej sceny.
+
+SHA-256 v18-preview.mp4 f4398547870af078884c4a957f6b3c1eca59c85bc6a2c9794c3c06a318eac140. Wycinek 70–84 s 0ae594e4c078231522786c893bcfef4176536a3a7c14feef06e638e48d398da1.
+
 # Scena 7 · UJ8-28 · v17 · 14 grudnia 2026
 
 EVAL eval_plansze i FC fc20solo przyjęły podgląd w zakresie obecności i gotowania Wery przez 3156–3323 (131,50–138,50 s). Dźwięk i 3348 pozostałych klatek zgodne z v15. Naprawa wzrostu zachowana. Brak odbioru całej sceny. W 138,50 s sprawdzić Agę, wolną rękę Wery, pokrywkę i nakrycie stołu. Przy podnoszeniu Agi lekkie rozmycie.
