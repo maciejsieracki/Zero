@@ -246,3 +246,18 @@ Pełne wpisy: `docs/produkcja/REJESTR_BLEDOW_E01.md` B-194…B-226; punkty kontr
 - **Dostarczenie:** części ok. 4 min na granicy scen, pełna jakość (bez limitu 25 MB; SSIM ≥ 0,999), ≤ 90 MB, nowe pliki i plansze jako `_vN`, wersje obowiązujące wg ostatniego ECHO (B-224…B-226).
 - **Wyjątki (runda 2 PROCES-013, nie zgłaszać jako błąd):** muzyka sceny 1 celowo cicha pod szeptem, czołówka sc. 0 bez zmian (ECHO-199; A-27); uśmiech prezenterki T−10 UJ6-02 zostaje (Q31 = A, ECHO-193/196; KK-04).
 - **Zakres płatnych generacji (ECHO-201, 202; PR-06):** zdjęcia tylko przez API GPT po odnowieniu limitu; audio dozwolone po zakończeniu tematów PROCES-013 i UJECIA-014; wideo i grafika wstrzymane do odwołania.
+
+<a id="sc7-qc"></a>
+## §21. Scena 7 · kontrola ruchu, ciągłości i napraw · 14 grudnia 2026
+
+Otwórz ostatni zaakceptowany obraz, cały klip i oba sąsiednie ujęcia. Obejrzyj z dźwiękiem w normalnym tempie, następnie klatka po klatce przez zmianę i oba cięcia. Porównaj także eksport docelowy. Pierwsza i ostatnia klatka nie ujawnią zniknięcia w środku.
+
+| Przykład | Jak wykryć i naprawić | Warunek odbioru |
+|---|---|---|
+| UJ8-24, 01:53,25–01:57,25 · wzrost Wery naprawiony w v15 | Po wyrównaniu tła śledź czubek głowy względem lodówki oraz stopy, barki i blat. Odstęp wzrósł z ok. 8 do 22 px w 480p. W v15 od lokalnej klatki 42 wykorzystano w masce wolniejszy, odwrócony ruch mieszania z początku. | Sprawdź wszystkie 96 klatek. Bez rozciągania postaci, przesuwania stóp, cofania pary i zasłaniania Agi. Nie przenoś wartości pikseli na inne rozdzielczości. Osobno oceń przeskok garnka na wejściu i łyżki na wyjściu. |
+| UJ8-27 → 28 → 29 · „Jutro park” | W starym UJ8-28 brakuje Wery przez 3156–3323 włącznie przy 24 kl./s od zera. Zachowaj ruch ojca i Agi. Dopasuj ruchomą warstwę Wery do kuchni albo dograj z potwierdzonego kadru 3155 z trzema postaciami. | Wera widoczna przy kuchence i kontynuuje gotowanie przez 168 klatek. Sprawdź rękę, łyżkę, garnek, pokrywkę, parę, front piekarnika, światło, krawędzie maski i ciągłość ruchu na obu cięciach. Statyczna wklejka nie wystarcza. |
+| UJ8-16 i 18 · układ laboratorium | Wyklucz błędny plan z biurkiem przy drzwiach także z referencji. Sprawdź rewers względem rzutu, ruch kartek i moment wyjścia Wery. | Po wyjściu brak Wery i jej cienia. Profesor patrzy na drzwi. Odjazd ze zdjęcia w v14 był podglądem, nie dowodem artykulacji. |
+
+**Dialog.** Oznacz początek, pauzy i koniec każdej frazy na rzeczywistym miksie. Sprawdź aktywnego mówcę i milczących słuchaczy. Obejrzyj krótkie „Co?” Wery (44,05–44,42 s) klatka po klatce. U Dąbrowskiego sprawdź 31,63–33,06 s, oba krańce pytania 41,42–43,26 s, 47,25–48,13 s, domknięcie po 61,16 s oraz 75,30–78,51 s. W UJ8-28 rozdziel „Jutro park” i „Obiecuję”, zachowaj pauzę oraz śmiech Agi. Stałe przesunięcie koryguj zgodnie z planem miksu. Brak ruchu wymaga naprawy obrazu lub dogrywki. Twarz niewidoczna oznacza brak możliwości oceny ust.
+
+**Po naprawie.** Porównaj zakres zmienionych klatek, czas, FPS i audio z bazą. Zapisz SHA-256 wejścia i wyniku, dawcę, maskę, metodę, ograniczenia i dowód przed/po. Ewaluator i osobny Final Control sprawdzają ten sam eksport. Podaj zakres werdyktu, otwarte uwagi, odbiór Wideo i publikację oddzielnie. Przy wadzie wróć do operatora z numerem klatki i warunkiem odbioru. Przed płatną dogrywką sprawdź zgodę, rezerwację, historię zadań i limit. Nie ponawiaj przy nieznanym wyniku.
