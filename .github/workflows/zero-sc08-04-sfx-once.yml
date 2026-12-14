@@ -1,0 +1,115 @@
+name: ZERO SC08 one take 04 SFX
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc08-04-sfx-once.yml']
+permissions:
+  contents: write
+concurrency:
+  group: zero-paid-seedance
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'd64ba29a79e824178e5c0bf0b66f8710bfbe0f51' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - name: Media tools
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+      - name: Single pass, synchronized sound effects only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARK_API_KEY: ${{ secrets.BYTEPLUS }}
+        run: |
+          python3 -I - <<'PY'
+          import base64,json,os,hashlib,http.client,time,re,subprocess
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          jobs=json.loads(r'''[["N1",4,0,null,"Static wide. The seated dark-haired woman in black on the right notices her own desk phone ringing and removes her headset without getting up. She reaches toward that receiver only. Man at map stays there. SFX two subdued desk phone trills, plastic headset rustle."],["N2",6,"N1",1,"Continuous smooth dolly toward the same seated woman. She lifts the receiver at 0.9s and brings it to her ear while staying seated. Match the end view. Marta mouths [2.71-3.92 Kowalska, słucham.] then listens. SFX last ring stops immediately on pickup, receiver click, cord brushing desk."],["N3",4,2,null,"Close-up of Marta listening intently on the handset. Minimal head movement, small blink. SFX faint receiver hiss only."],["N4",6,1,3,"Medium shot. Marta seated, handset at ear. Marta mouths [0.87-1.49 Rozumiem.] [1.97-2.78 Przekażę dalej.] Then slowly lowers the receiver toward its cradle on her own desk. SFX coiled cable movement, sleeve rustle."],["N5",5,4,5,"Wide. Marta completes replacing handset immediately, only then rises at her own desk. Man in pale blue walks from map to her. She turns to him without moving away from her chair. SFX cradle click, chair rolling slightly, approaching footsteps stopping."],["D1",4,5,null,"Medium two-shot. Marta and Tomek stand still. Marta mouths WITHOUT SOUND [0.38-1.79 brief inaudible confidential phrase, three small mouth openings] He leans in, then only Tomek mouths [2.25-2.64 Co?]. SFX fabric shift only."],["D2",7,5,null,"Tight profile of Marta on right facing left, speaking discreetly. Only Marta mouths [0.20-3.31 Ares cztery milczy od czterdziestu ośmiu godzin.] [3.80-4.82 ESA nie ma kontaktu.] [5.51-6.32 Z Piotrem też.] SFX subtle room tone."],["D3",8,5,null,"Tight profile of Tomek on left facing right. Listening silently, one blink and small worried head tilt. Only Tomek mouths [4.25-5.30 Pewnie zakłócenia.] [5.68-6.45 Zdarzało się.] Holds eye contact. SFX subtle room tone."],["N6",4,5,null,"Medium two-shot. Only Marta mouths [0.20-0.65 Tak.] [1.13-2.11 Pewnie zakłócenia.] then turns towards her own chair. Tomek stays silent. SFX clothes rustle."],["N7",6,"N6","end","Follow Marta turning and sitting at her own desk. No walking to another row. Her eyes move to the screen. Match final close-up. SFX chair creak and soft contact when she sits."]]''')
+          files=[["media/E01_sc8/przebudowa/klatki/UJ9-01_n95_ostatnia_klatka_film_3s667.png","c943eb473a0c8dbc8736f8999caa0122f3762c2dd660960a56428cca29994958"],["media/E01_sc8/przebudowa/obrazy_A/G2_START_r3_lokalny_v1.png","757e627d14c47244ec282493280c68f90769f747fd1a255105efbe759c8e2a80"],["media/E01_sc8/przebudowa/obrazy_A/G3_START_r1_lokalny_v2.png","60e8be42be246577c081dff3cf3e3a69af578625ccffc1f47c4da26b62083ad4"],["media/E01_sc8/przebudowa/obrazy_A/G4_START_r1_lokalny_v1.png","a25a9ebf2178f23bff3acb9273bd279f00cff4d03a156caee5710220c8bf96de"],["media/E01_sc8/przebudowa/obrazy_A/G5_START_r1.png","d27d42f836a9e8c936e34264318a1eec3d266e40aaa6e6d03395c8f37e0867ca"],["media/E01_sc8/przebudowa/obrazy_C/G5k_KONIEC_r4.png","8ee9ad0271d4be0a735b2ff4928d5730b273b1fd10e6b30a5faefcbce2841778"]]
+          pin="d64ba29a79e824178e5c0bf0b66f8710bfbe0f51"
+          model="dreamina-seedance-2-5-flash-261115"
+          ark="ark.ap-southeast.bytepluses.com"
+          api="/api/v3/contents/generations/tasks"
+          repo="/repos/maciejsieracki/Zero"
+          out=Path("result")
+          out.mkdir()
+          key=os.environ["ARK_API_KEY"].strip()
+          assert key and len(set(x[0] for x in jobs))==len(jobs)==10 and sum(x[1] for x in jobs)==54
+          def call(host,path,body=None):
+              c=http.client.HTTPSConnection(host,timeout=60)
+              token=key if host==ark else os.environ["GH_TOKEN"]
+              c.request("GET" if body is None else "POST",path, None if body is None else json.dumps(body).encode(),{"User-Agent":"zero-sc8","Authorization":"Bearer "+token,"Content-Type":"application/json"})
+              r=c.getresponse()
+              if r.status not in (200,201): raise SystemExit("Stopped HTTP "+str(r.status))
+              return json.loads(r.read())
+          prior=call(ark,api+"?page_size=100")
+          assert any(t.get("model")==model and t.get("status")=="succeeded" for t in prior["items"])
+          assert not any(t.get("status") in ("queued","running") for t in prior["items"])
+          def get(host,path):
+              conn=http.client.HTTPSConnection(host,timeout=90)
+              conn.request("GET",path)
+              r=conn.getresponse()
+              assert r.status==200
+              return r.read()
+          sha=lambda x:hashlib.sha256(x).hexdigest()
+          def frame(path,vf):
+              return subprocess.check_output(["ffmpeg","-v","error","-i",str(path),"-vf",vf+",scale=854:480","-frames:v","1","-c:v","png","-f","image2pipe","-"])
+          images={}
+          for i,(path,digest) in enumerate(files+[["media/E01_sc8/montaz/montaz04/ZERO-E01-SC08-montaz04.mp4","2cdc57f74c6f3df7909e532ffaeb3a53275c01959c228d160b47adda5b0c3625"]]):
+              data=get("raw.githubusercontent.com","/maciejsieracki/Zero/"+pin+"/"+path)
+              assert sha(data)==digest
+              fn=Path(str(i)+Path(path).suffix)
+              fn.write_bytes(data)
+              if i==6:images["end"]=frame(fn,"select=eq(n\\,1388)")
+              else:images[i]=frame(fn,"null")
+          for n,crop in [("D1","crop=1088:612:1160:552"),("D2","crop=480:270:1710:658"),("D3","crop=480:270:1240:642")]:
+              images[n+"start"]=frame("5.png",crop)
+          call("api.github.com",repo+"/git/refs",{"ref":"refs/tags/zero-sc08-04-sfx-reserved","sha":pin})
+          used=0
+          for n,sec,first,last,prompt in jobs:
+              if n.startswith("D"):first=n+"start"
+              assert used+sec*70000<=4000000
+              prompt+=" Preserve the exact ZERO anime style, faces and clothing. One continuous shot. Straight parallel rectangular rows, two screens per station, one landline left of keyboard. No bent, curved or L-shaped desk, extra furniture, people, cuts, letters or captions. Bracketed Polish text is silent lip choreography only, seconds relative to clip. Lips closed otherwise. Sound effects ONLY. Absolutely no human voice, speech, whisper, vocalization, narration or music."
+              content=[dict(type="text",text=prompt)]
+              for idx,role in [(first,"first_frame"),(last,"last_frame")]:
+                  if idx is not None:content.append(dict(type="image_url",image_url={"url":"data:image/png;base64,"+base64.b64encode(images[idx]).decode()},role=role))
+              body=dict(model=model,content=content,resolution="480p",ratio="16:9",duration=sec,watermark=False,generate_audio=True)
+              log=out/(n+".json")
+              rec=dict(shot=n,source=sha(images[first]),end=sha(images[last]) if last!=None else None,duration=sec,prompt=prompt,model=model,generate_audio=True,status="reserved")
+              log.write_text(json.dumps(rec))
+              task=call(ark,api,body)["id"]
+              assert re.fullmatch("[a-zA-Z0-9_-]+",task)
+              rec.update(id=task,status="submitted")
+              log.write_text(json.dumps(rec))
+              print(n,task,flush=True)
+              for _ in range(120):
+                  time.sleep(10)
+                  info=call(ark,api+"/"+task)
+                  rec.update(status=info["status"],usage=info.get("usage"))
+                  log.write_text(json.dumps(rec))
+                  if info["status"]=="succeeded":break
+                  if info["status"] not in ("queued","running"):raise SystemExit("Stopped")
+              else: raise SystemExit("Pending, do not resubmit")
+              u=urlsplit(info["content"]["video_url"])
+              assert u.scheme=="https" and u.hostname and not u.username
+              conn=http.client.HTTPSConnection(u.hostname,timeout=90)
+              conn.request("GET",u.path+("?"+u.query if u.query else ""))
+              resp=conn.getresponse()
+              assert resp.status==200
+              data=resp.read()
+              assert data[4:8]==b"ftyp"
+              dst=out/(n+".mp4")
+              dst.write_bytes(data)
+              used+=int(info['usage'].get('total_tokens') or info['usage']['completion_tokens'])*7
+              rec.update(sha256=sha(data),micro_usd=used)
+              log.write_text(json.dumps(rec))
+              if n in ("N1","N6"):images[n]=frame(dst,"reverse")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: zero-sc08-04-sfx
+          path: result/
+          retention-days: 7
+          if-no-files-found: warn
