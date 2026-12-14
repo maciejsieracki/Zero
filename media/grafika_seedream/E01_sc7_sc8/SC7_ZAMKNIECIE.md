@@ -1,3 +1,9 @@
+# Scena 7 · reakcja Agi po obietnicy · v21b
+
+[Skrypt](../../E01_sc7/montaz/v21/v21b-preview.py) · źródło media/audio_scen/E01/sfx/P2_smiech_dziewczynki_v1.mp3 lokalnie Aga-laugh.mp3. Po „Obiecuję” krótki wdech, jeden cichszy akcent radości przy uśmiechu ok. 138,4 s i wydech. Usunięto drugi wybuch. EVAL eval_plansze i FC fc20solo potwierdzają zakres do odsłuchu. Ocena emocji należy do Macieja. Obraz v20 i dźwięk poza 136,98–140,01 s bez zmian. Pytanie Agi UJ8-27 nadal do osobnej dogrywki.
+
+SHA-256 v21b-preview.mp4 82aac1b3728ef2d7d2f6d37355cd498d66833955e944cf1b25ed75214965e349. Wycinek 133–144 s 46bc9fd366faad04ccdbe42a27c92d9e17828ffb718711aedf19147dfea1165f.
+
 # Scena 7 · UJ8-23 · v20 · 14 grudnia 2026
 
 Dąbrowski przy stole odpowiada „Pod czerwonym. Już wiem.” Zostawiono pierwszą frazę. [Skrypt](../../E01_sc7/montaz/v20/v20-preview.py) wykorzystuje E01-P2-014.mp3 do usunięcia „Już widzę” oraz [E01-P2-014B_v1.mp3](../../elevenlabs_nowe/E01/E01-P2-014B_v1.mp3) z tempem 1,08 bez zmiany wysokości. Bez nowej syntezy. Mowa 109,693–110,557 s. Obraz i dźwięk poza oknem audio 109,504–110,677 s identyczne z v19. EVAL eval_plansze i FC fc20solo przyjęły podgląd tej zmiany, zgodność do jednej klatki. Odbiór całej sceny osobno.
