@@ -108,6 +108,8 @@ Dublowanie osoby lub rekwizytu, zamiana stron, ruch ust dłuższy lub krótszy n
 - Sprawdź: długość obrazu = długość dźwięku, ostatnia klatka, `ffprobe`, rozmiar, SHA-256.
 
 ## 8. Kolejność oceny filmu
+
+Przy odbiorze istniejącego montażu i po poprawkach wypełnij [checklistę odbioru filmu i diagnostyki MediaKit](../../../docs/produkcja/wideo/CHECKLISTA_ODBIORU_FILMU_MEDIAKIT.md). Obowiązkowe są testy i dowody. Płatne narzędzia dobieraj tylko w granicach udzielonej zgody.
 1. Operator składa film i raport (koszt, wersje, pomiary).
 2. **Evaluator** (niezależny) ogląda film: najpierw karta i film, potem raport (kolejność jak w skillu weryfikacji). Werdykt PASS/PWN/FAIL, EVAL ≤ 250 słów, `wc -w` przed commitem.
 3. **FC** sprawdza EVAL i próbkuje film; zbyt łagodne PWN odrzuca.
