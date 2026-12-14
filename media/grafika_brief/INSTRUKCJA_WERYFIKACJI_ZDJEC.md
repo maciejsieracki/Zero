@@ -426,3 +426,11 @@ Covered: **66 of 66** (55 original + 11 supplementary), three original items par
 - **K-34**: what the generator prompt contains is the brief authors' responsibility; the verifier checks the image against the block and flags contradictions in the block (V-52).
 
 **Points without a source in the repository:** only the "real identifiable person / real product design" part of V-45 (marked "proposal, no source").
+
+## E01 scene 7 · continuity checks before acceptance · 2026-12-14
+
+- Identify each source by shot, START/END, revision and PNG SHA-256. A board number can change. Check the latest owner exclusions before taking a donor or predecessor. Reject derivatives of a withdrawn shot. Compare the full image with the room plan, previous accepted frame and planned next angle.
+- UJ8-16 failed because the desk was on the door wall. In the reverse it belongs on the perpendicular wall. Rebuild the angle using the approved reverse. Do not recolor the wrong desk. In UJ8-18 after Wera exits, only the professor looks toward the empty doorway. Check shadows and reflections too.
+- Kitchen wide shots require Wera at the stove while Aga runs in and while Marek lifts her. Reject the old UJ8-28 still without Wera. Compare head against fridge top AND feet against floor, shoulder width, oven front, pot, lid, spoon and hand. Use the same angle or align fixed landmarks first. Record allowed occlusions and entry/exit actions.
+- For a local defect retain the source, donor, mask, exact prompt and parameters. Check unchanged pixels outside a strict mask on the lossless master. For a wrong wall, missing character or impossible pose rebuild from a verified reference. Inspect the entire result again, including hands and edges.
+- Attach annotated evidence of location, defect, repair and acceptance test. Independent evaluation and separate Final Control review identical bytes. A still approval does not certify motion. Track publication and independent Video acceptance separately. See [editing checks §21](../../docs/produkcja/wideo/INSTRUKCJA_unikanie_bledow_generowania_wideo.md#sc7-qc).
