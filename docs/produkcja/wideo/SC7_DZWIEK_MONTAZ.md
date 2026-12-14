@@ -21,3 +21,11 @@ Stan: dry-run OK (os, spec, audio zgodne); klipow wideo brak 29 z 29, wiec monta
 2. Rozjazd poprawiac przesunieciem dzwieku, nigdy rozciaganiem.
 3. Po miksie: ffprobe, volumedetect, ebur128; plik <= 90 MB.
 4. Odsluch pelnej sceny z kontrola miejsc ciec i wejsc kwestii.
+
+## Kontrola po montażu sceny 7 · 14 grudnia 2026
+
+Stosuj [§21 instrukcji wideo](INSTRUKCJA_unikanie_bledow_generowania_wideo.md#sc7-qc) i [odbiór klatek](../../../media/grafika_brief/INSTRUKCJA_WERYFIKACJI_ZDJEC.md). Wersje v12–v15 mają czasy liczone od zera przy 24 kl./s. Po zmianie osi przelicz zakresy. Sprawdź pełną scenę z miksem, potem każde cięcie z zapasem po obu stronach.
+
+- UJ8-24 · utrzymaj naprawę wzrostu z v15. Porównaj położenie garnka i gest łyżką z 23 i 25.
+- UJ8-28 · 131,50–138,50 s, koniec wyłączny. Wera gotuje także podczas obu fraz ojca. Sprawdź trzy postacie i rzeczywisty ruch w każdym ujęciu 27–29.
+- W raporcie rozdziel przesunięcie audio, brak artykulacji oraz zasłonięte usta. Nie przesuwaj całej ścieżki dla lokalnej wady obrazu.
