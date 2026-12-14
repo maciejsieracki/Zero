@@ -1,3 +1,11 @@
+# Scena 7 · UJ8-28 · v17 · 14 grudnia 2026
+
+EVAL eval_plansze i FC fc20solo przyjęły podgląd w zakresie obecności i gotowania Wery przez 3156–3323 (131,50–138,50 s). Dźwięk i 3348 pozostałych klatek zgodne z v15. Naprawa wzrostu zachowana. Brak odbioru całej sceny. W 138,50 s sprawdzić Agę, wolną rękę Wery, pokrywkę i nakrycie stołu. Przy podnoszeniu Agi lekkie rozmycie.
+
+[Jedna próba Seedance](https://github.com/maciejsieracki/Zero/actions/runs/49239334202) z klatki 3155, SHA-256 515431aa28fbf6968019c73ed5f323fd65ac255993ed0d780ce022256d037444. Nie ponawiać. Surowy wynik 7b4619fe91e2475610d6d960649891e41e3a2e22b113049586940c3d27d9ba73 ma błąd pokrywki. W montażu wykorzystano otwarty garnek i przedramię z UJ8-27. Przemapowano 169 na 168 klatek. Usta ojca otwierają się w klatkach lokalnych 68 i 112, brak odbioru fonem po fonemie.
+
+SHA-256 podglądu v17 612ca45869440e71c9f5b09da2df459f737872b7b331a14a9325f54debb5c372. Wycinek 129–141 s d6089f84827ef15bea252e492fdd8a558eaef398d19d8a98acf2dbaafc5e614c.
+
 # Scena 7 · UJ8-24 · v15
 
 Poprawka wzrostu Wery w 113,25–117,25 s (2718–2813). EVAL i FC przyjęły zakres stabilizacji, skala stała przez 96 klatek. Bieg Agi bez zmian. Od lokalnej 42 wcześniejszy ruch mieszania odtworzony wolniej wstecz w masce. Audio zgodne z v14. Na granicach pozostają przeskoki garnka i łyżki. Brak odbioru całego filmu. Przed płatną dogrywką uwzględnić korektę montażową.
