@@ -1,0 +1,33 @@
+name: ZERO SC08 Marta single pickup
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc08-marta-dziekuje.yml']
+permissions: {}
+jobs:
+  record:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7a1b35e70346a706e673bca6945ca66cc4eb8967' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Marta S06-004 one word
+        env:
+          EL: ${{ secrets.ELEVEN }}
+        run: |
+          python3 -I - <<'PY'
+          import http.client,os,json,pathlib
+          c=http.client.HTTPSConnection('api.elevenlabs.io',timeout=60)
+          key=os.environ['EL'].strip()
+          assert key
+          b=dict(text="Dziękuję.",language_code="pl",model_id="eleven_v4",voice_settings=dict(stability=0.5,similarity_boost=0.75))
+          c.request('POST','/v1/text-to-speech/ldzFbnOs5w23MLcNBXQx?output_format=mp3_44100_128',json.dumps(b),{'xi-api-key':key,'Content-Type':'application/json'})
+          r=c.getresponse()
+          print(r.status,r.getheader('character-cost'))
+          assert r.status==200
+          pathlib.Path('Marta.mp3').write_bytes(r.read())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Marta
+          path: Marta.mp3
+          retention-days: 7
