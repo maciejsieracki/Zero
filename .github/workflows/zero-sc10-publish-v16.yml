@@ -1,0 +1,89 @@
+name: ZERO SC10 montaz v16
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-publish-v16.yml']
+permissions:
+  contents: write
+jobs:
+  cut:
+    if: github.event.before == 'c52af5c8c4e5718ce53a37ef227e21a022c62b68' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - run: python3 -m pip install imageio-ffmpeg==0.6.0 numpy opencv-python-headless
+      - run: |
+          ln -s "$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" ffmpeg
+          export PATH="$PWD:$PATH"
+          set -eo pipefail
+          curl --retry 3 -fsSL "https://raw.githubusercontent.com/maciejsieracki/Zero/c52af5c8c4e5718ce53a37ef227e21a022c62b68/media/E01_sc10/montaz/SCENA10_v15.mp4?raw=true" -o ZERO_SCENA10_v15.mp4
+          echo '62eafb9d4098bd13a6f390efb1edb0402657620cf41f1f11b7b33fb856e434be  ZERO_SCENA10_v15.mp4' | sha256sum -c
+          python3 - <<'PY'
+          import cv2 as c,numpy as np,subprocess as sp
+          v=c.VideoCapture('ZERO_SCENA10_v15.mp4')
+          v.set(1,696)
+          F=[v.read()[1] for i in range(267)]
+          v.set(1,1164)
+          G=[v.read()[1] for i in range(168)]
+          src=G[0][275:390,435:692].copy()
+          def mask(pts):
+           m=np.zeros((115,257),np.float32)
+           c.fillPoly(m,[np.int32(pts)],1)
+           return c.GaussianBlur(m,(9,9),1.45)
+          m=mask([(48,57),(64,46),(83,40),(110,39),(130,44),(155,55),(203,58),(207,77),(184,85),(105,84),(66,77),(48,69)])
+          p=mask([(55,54),(82,46),(110,47),(120,53),(120,67),(104,81),(86,79),(54,69)])[:,:,None]
+          stable=np.uint8(src*(1-p)+c.warpAffine(src,np.float32([[.91,0,7],[0,1,0]]),(257,115))*p)
+          for col in range(50,130):
+           top=44+round(max(0,93-col)*.22)
+           stable[:top,col]=stable[top,col]
+          for i,f in enumerate(F):
+           x,w,y=[np.interp(i,[0,60,76,85,96,120,150,200,266],a) for a in [[57,64,66,68,69,72,75,75,75],[216,246,254,259,265,277,286,286,286],[111,104,102,100,99,97,96,96,96]]]
+           s=w/212
+           M=np.float32([[s,0,x-40*s],[0,s,y-97*s]])
+           def warp(z):return c.warpAffine(z,M,(353,128))
+           a=f[264:392,420:773]
+           alpha=warp(m)[:,:,None]
+           b=warp(stable).astype('f')
+           grad=np.clip((np.arange(353)[None,:]-x-.40*w)/(.32*w),0,1)[:,:,None]
+           b-=grad*np.array([3,18,24])
+           a[:]=np.round(a*(1-alpha)+b.clip(0,255)*alpha)
+          
+          m=mask([(55,54),(82,46),(110,47),(120,53),(120,67),(104,81),(86,79),(54,69)])
+          M=np.float32([[.91,0,7],[0,1,0]])
+          b=c.warpAffine(src,M,(257,115)).astype('f')
+          for i,g in enumerate(G):
+           a=g[275:390,435:692]
+           shadow=c.GaussianBlur(a[:,:,1].astype('f'),(21,21),5)/c.GaussianBlur(src[:,:,1].astype('f'),(21,21),5).clip(1)
+           k=np.interp(i,[0,96,102,125,133,167],[0,0,1,1,0,0])
+           shade=1+k*(shadow.clip(.50,1)-1)
+           edge=np.interp(i,[0,108,111,113,115,117,119,123,126,129,167],[128,128,124,111,105,106,108,108,114,128,128])
+           alpha=(m*np.clip((edge-np.arange(257))/3,0,1))[:,:,None]
+           a[:]=np.round(a*(1-alpha)+b*shade[:,:,None]*alpha)
+          def ff(cmd):return sp.check_output(['ffmpeg','-v','error','-y']+cmd.split())
+          with open('parts15.txt','w') as file:
+           for l,r,frames in [(0,696,None),(696,963,F),(963,1164,None),(1164,1332,G),(1332,4974,None)]:
+            q='part15_%d.mp4'%l
+            if frames:
+             p=sp.Popen(('ffmpeg -v error -y -f rawvideo -s 854x480 -r 24 -pix_fmt bgr24 -i - -c:v libx264 -preset veryfast -crf 13 -pix_fmt yuv420p -video_track_timescale 12288 '+q).split(),stdin=sp.PIPE)
+             for a in frames:p.stdin.write(a.tobytes())
+             p.stdin.close();assert p.wait()==0
+            else:ff('-ss %.8f -i ZERO_SCENA10_v15.mp4 -map 0:v -frames:v %d -c copy %s'%(l/24,r-l,q))
+            print('file',q,file=file);print('duration',(r-l)/24,file=file)
+          ff('-f concat -safe 0 -i parts15.txt -i ZERO_SCENA10_v15.mp4 -map 0:v -map 1:a -c copy -movflags +faststart SCENA10_v16.mp4')
+          ff('-xerror -i SCENA10_v16.mp4 -f null -')
+          PY
+      - uses: actions/checkout@v4
+        with:
+          path: work
+          sparse-checkout: |
+            .github
+      - run: |
+          cd work
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          file=media/E01_sc10/montaz/SCENA10_v16.mp4
+          if git cat-file -e HEAD:$file; then exit 0; fi
+          mkdir -p media/E01_sc10/montaz
+          cp ../SCENA10_v16.mp4 "$file"
+          git add --sparse -f "$file"
+          git commit -m 'SC10 v16 • stabilizacja talerza, łyżki i podkładki'
+          git push origin HEAD:refs/heads/claude/friendly-franklin-mn4e88
