@@ -1,0 +1,22 @@
+{
+  "prompt": "Edit the FIRST kitchen film frame. Keep the blonde woman Vera as the primary subject just left of center, still SEATED with BOTH palms planted separately on the completely empty round tabletop, bracing herself just before rising. Maintain her exact expression, age, bun, black suit, ivory blouse and upward gaze to screen right. Reframe slightly right so that at the right edge we clearly see the grey-haired man Marek from image 2 with his BACK resting against the white sink under the night window, leaning backwards, both hands braced behind him on the sink rim, facing left toward Vera, eyes looking down at her. Same navy V-neck, white collar, brown trousers and mature face as image 2. Two adults only. No person in the passage to the left. Keep a clear route to stand up and leave. Exactly three wooden chairs in total counting Vera’s chair, remove the extra empty chair on the sink side. Preserve tall wooden towel hutch, narrow stone counter on exactly ONE cabinet with one knobbed drawer over ONE door immediately left of sink as in image 3. Image 4 is for room layout alone, do not copy the man's pose from it. Keep original warm night art style and shading, translucent white curtain and night skyline. NO additional props, no utensils on counter, no food, no dishes, no child, no text. Wide landscape 16:9 medium two-shot.",
+  "referenced_image_paths": [
+    {
+      "sha256": "21fe2d31f51e6819c726f6679274c737f7fa200e1f8eefc23bf9f2739da99c2d",
+      "source": "https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-23_start_v3.png"
+    },
+    {
+      "sha256": "e10affcbf724adf5e2e425c5d7d5ba4337d00590d838c47db91cc4ec13ceecdd",
+      "source": "https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-24/v1/UJ11-24.png"
+    },
+    {
+      "sha256": "bafbd9d559c0449b39a171d3d652f71ef1e70255593d12f817d06fd2969d993d",
+      "source": "https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-15/v1/UJ11-15.png"
+    },
+    {
+      "sha256": "7e1af70e7fb241598b3586036e5985ce2bbf48568ed4a5b26ede9808e33443ce",
+      "source": "https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-16/v1/UJ11-16.png"
+    }
+  ],
+  "transparent_background": false
+}

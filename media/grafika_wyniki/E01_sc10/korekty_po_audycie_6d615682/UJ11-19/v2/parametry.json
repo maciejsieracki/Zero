@@ -1,0 +1,18 @@
+{
+  "referenced_image_paths": [
+    {
+      "sha256": "7e1af70e7fb241598b3586036e5985ce2bbf48568ed4a5b26ede9808e33443ce",
+      "source": "https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-16/v1/UJ11-16.png"
+    },
+    {
+      "sha256": "796f638f8ab7f9065fc2abd5d7cf3c58c46a8f67509965b8e406b2d0f787e830",
+      "source": "https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v1/UJ11-20.png"
+    },
+    {
+      "sha256": "c6a56d34d827e8bf0bfbf2403bd52f11ea85f44f01f13372dc720a6640f4ce60",
+      "source": "21 R1 — odrzucony układ, wyłącznie referencja postaci"
+    }
+  ],
+  "transparent_background": false,
+  "prompt": "Zoom into the right-hand kitchen corner of the FIRST still. Preserve first reference's exact spatial relations. Medium waist-up shot of seated Vera, main subject at screen x=35%, and standing Marek behind her at x=72%, and finally the arched silver faucet at x=91% on FAR RIGHT. Marek is LEFT OF THE FAUCET as in first and second images, never to its right. Marek in navy sweater, grey hair, seen three quarters FROM BEHIND facing screen RIGHT toward the night window, both hands resting on ceramic sink rim. To the RIGHT of his body clearly show curved tap with TWO metal knobs as in second reference, tap off. From left to right: oak linen hutch with folded towels and FOUR small drawers in a two by two grid over two doors, ONE narrow counter cabinet with a shallow horizontal top drawer above ONE panel door, then immediately white apron sink. Keep white sheer curtain gathered at left third of window and two thirds uncovered night skyline. Third image reference ONLY for Vera, her face and pose. Preserve her stern closed lips and upward gaze toward Marek on right, navy jacket and ivory blouse, separate hands visibly resting on bare round wood table, same chair, blonde silver bun. No food, other people, text or added furniture. Same cinematic hand drawn animation, warm light and cool night contrast. Full frame 16:9 1920x1080."
+}
