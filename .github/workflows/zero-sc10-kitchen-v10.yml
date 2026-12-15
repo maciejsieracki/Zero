@@ -1,0 +1,47 @@
+name: ZERO SC10 kitchen-v10
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-kitchen-v10.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    if: github.event.before == 'b59dc3e36052a3c3eead90f70ef1bc1bb6206893' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          KEY: ${{ secrets.BYTEPLUS }}
+        run: |
+          python3 - <<'PY'
+          import json,base64,os,http.client,hashlib,time,urllib.request,re
+          def put(n,data):
+           c=http.client.HTTPSConnection('api.github.com',timeout=120)
+           c.request('PUT','/repos/maciejsieracki/Zero/contents/media/E01_sc10/montaz/'+n,json.dumps(dict(message='SC10 • '+n,branch='claude/friendly-franklin-mn4e88',content=base64.b64encode(data).decode())),{'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'ZERO','Content-Type':'application/json'})
+           r=c.getresponse();print(r.status,r.read()[:130]);assert r.status==201
+          content=[dict(type='text',text="6 seconds continuous kitchen scene, gentle push in from start to end. Exactly TWO different people. Seated elderly blonde mother in black blazer remains seated on right, perfectly still holding tea throughout. ONLY a young 19 year old brunette with dark short bob grey sweatshirt blue jeans white sneakers, exactly the young girl in end reference, enters from the dark doorway at center. She walks left to fridge, leaves black backpack on floor below light switch on the way and reaches fridge handle. No blonde person in doorway. Closed lips. No clones, no change of clothing, no cut, no moving furniture. Synchronized footsteps, soft bag landing only. Absolutely no dialogue or music.")]
+          for n,role,sha in [["ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-05_start_v2.png","first_frame","3560391df3ee90a84426a74e4df0abd24a41c60e27c2a76d8ce73c8d599b22a9"],["ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-06_start_v3.png","last_frame","29a0efe84d90e5c7cf237f2a214b1b2ea683889f379384cebfc64418c525f9e0"]]:
+           data=urllib.request.urlopen('https://raw.githubusercontent.com/maciejsieracki/Zero/'+n).read()
+           assert hashlib.sha256(data).hexdigest()==sha
+           content.append(dict(type='image_url',role=role,image_url=dict(url='data:image/png;base64,'+base64.b64encode(data).decode())))
+          def ark(path='',body=None):
+           c=http.client.HTTPSConnection('ark.ap-southeast.bytepluses.com',timeout=90)
+           c.request('POST' if body else 'GET','/api/v3/contents/generations/tasks'+path,json.dumps(body) if body else None,{'Authorization':'Bearer '+os.environ['KEY'].strip(),'Content-Type':'application/json'})
+           r=c.getresponse();print(r.status,flush=True);assert r.status in (200,201)
+           return json.loads(r.read())
+          task=ark(body=dict(model='dreamina-seedance-2-5-flash-261115',duration=6,resolution='480p',content=content,generate_audio=True,watermark=False))['id']
+          assert re.fullmatch('[a-zA-Z0-9_-]+',task)
+          print(task,flush=True)
+          for _ in range(120):
+           time.sleep(10)
+           info=ark('/'+task)
+           if info['status']=='succeeded':break
+           assert info['status'] in ('queued','running')
+          else:raise TimeoutError()
+          data=urllib.request.urlopen(info['content']['video_url']).read()
+          assert data[4:8]==b'ftyp'
+          open('aga.mp4','wb').write(data)
+          print(info['usage'])
+          put('kitchen-v10.mp4',data)
+          PY
