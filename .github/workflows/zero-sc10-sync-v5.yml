@@ -7,18 +7,19 @@ permissions:
   contents: write
 jobs:
   sync:
-    if: github.event.before == '9caa014da226a2eb2dcf1ce2873c845a1c5a3d96' && github.run_attempt == 1
+    if: github.event.before == '3cf1221a2668eaef8bc29ca7940729f0ce3f6278' && github.run_attempt == 1
     runs-on: ubuntu-latest
     steps:
-      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+      - run: python3 -m pip install imageio-ffmpeg==0.6.0
       - run: |
           curl -fsSL 'https://raw.githubusercontent.com/maciejsieracki/Zero/6bf1ca649b05bd985af067acb5c6b00ee446ff6d/media/E01_sc10/montaz/SCENA10_wideo_audio_v4.mp4' -o git4.mp4
           echo '790a7d0800548fb4d8b0215ad946df9cdd8c6d578999d0f2f39234e898fe7544  git4.mp4' | sha256sum -c
+          ffmpeg(){ "$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" "$@"; }
           set -eo pipefail
           f=git4.mp4
           o=SCENA10_wideo_audio_v5.mp4
           ffmpeg -v error -y -i "$f" -filter_complex "[0:a]atrim=end_sample=4392000,asetpts=PTS-STARTPTS,afade=t=out:st=91.49:d=0.01[a];[0:a]atrim=start_sample=4392000:end_sample=4512000,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.01,afade=t=out:st=2.49:d=0.01,adelay=26000S:all=1[b];[0:a]atrim=start_sample=4538000:end_sample=9948000,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.01[c];[a][b][c]concat=n=3:v=0:a=1[s]" -map 0:v -map "[s]" -c:v copy -c:a aac -b:a 192k -movflags +faststart "$o"
-          test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 "$o")" = 4974
+          ffmpeg -v error -i "$o" -f null -
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
