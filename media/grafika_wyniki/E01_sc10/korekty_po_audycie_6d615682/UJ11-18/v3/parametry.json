@@ -1,0 +1,14 @@
+{
+  "prompt": "Edit the FIRST image only. Strictly local continuity correction at extreme left edge. Keep its full 16:9 canvas framing and all existing details exactly. Replace the narrow strip of bare wall at the left end of the stone counter with the visible right side of the tall warm dark brown wooden kitchen hutch referenced in image two. Almost all the hutch is outside the left frame, show only a narrow vertical slice of its plain wooden right side panel extending from top to bottom with its slim projecting horizontal wooden trim, flush directly against the left end of the countertop and lower cabinet without any gap. Keep some warm wall before the curtain above counter. Do not show the front of the hutch. Preserve all remaining pixels of first frame: older man with gray hair facing right, head, posture, hands and fingers on sink, window, curtains, soap, faucet, sink, lighting, painted anime style. No other people, furniture, objects, lettering or reframing.",
+  "referenced_image_paths": [
+    {
+      "source": "https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-18/v1/UJ11-18.png",
+      "sha256": "4aa76c72c0688b98519c11887e1fbd67289213b6e7468b596e67cd5e4a6e5d8a"
+    },
+    {
+      "source": "https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-15/v1/UJ11-15.png",
+      "sha256": "bafbd9d559c0449b39a171d3d652f71ef1e70255593d12f817d06fd2969d993d"
+    }
+  ],
+  "transparent_background": false
+}

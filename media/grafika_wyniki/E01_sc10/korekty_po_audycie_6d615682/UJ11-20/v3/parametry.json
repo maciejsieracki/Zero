@@ -1,0 +1,14 @@
+{
+  "prompt": "Edit image 1 only. Subtle local geometry fix at the low cabinet left of the white sink. Make the single cabinet narrower, about ONE THIRD the visible width of the sink apron (approximately 240 pixels wide in this 1672px frame, from x600 to x840). The tall hutch should move slightly right to meet it. Keep the cabinet flush against BOTH the hutch and sink, continuous stone counter, no gap, no filler strip, no intervening wall. It is exactly ONE narrow wooden unit with one top drawer with a centered round knob over ONE door with a round knob on its RIGHT, as in the cabinetry of reference 2. Leave every other detail in image 1 untouched including the empty round table corner bottom left, grey-haired man with his back to camera looking out at night with both hands resting apart on the sink, arched faucet with two knobs, soap dispenser, curtains, folded towels and lighting. No people or objects from reference 2. No text. Preserve 16:9 composition and original illustration style.",
+  "referenced_image_paths": [
+    {
+      "source": "https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v2/UJ11-20.png",
+      "sha256": "644adddc147de3d8968b12dc9e36dbdee62d4c21dd9b9a65443a6dcef39a2ae8"
+    },
+    {
+      "source": "https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-15/v1/UJ11-15.png",
+      "sha256": "bafbd9d559c0449b39a171d3d652f71ef1e70255593d12f817d06fd2969d993d"
+    }
+  ],
+  "transparent_background": false
+}
