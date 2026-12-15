@@ -1,5 +1,7 @@
 # ZERO • E01 • Scena 10 „Zdrada”
 
+[Kontrola zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Tekst 34 po zmianie, nagranie i czas wymagają aktualizacji.
+
 Warszawa, 15 lat wcześniej. Scenopis do przeglądu 47 zdjęć w kolejności 45 ujęć. Podane czasy są liczone od początku sceny w montażu v4. Ruch i dźwięk opisują zamierzoną realizację. [Spis plików](KLATKI.tsv) · [Karty ujęć](../../../../docs/analiza/ZERO-ANALIZA-004-E01-SC10/UJECIA.md)
 
 ## I. Korytarz wydziału
@@ -222,9 +224,9 @@ Widać plecy Marka i fragment profilu. Opiera obie dłonie na brzegu zlewu. Zacz
 
 UJ11-19 START · 84,000–91,083 s
 
-[![UJ11-19 START](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-19/v1/UJ11-19.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-19/v1/UJ11-19.png)
+[![UJ11-19 START](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-19/v2/UJ11-19.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-19/v2/UJ11-19.png)
 
-Vera siedzi z obiema dłońmi na pustym blacie. Patrzy w prawo. Przerywa próbę wyjaśnienia. Chce od Marka jednej konkretnej odpowiedzi.
+Vera siedzi z dłońmi na pustym stole. Patrzy w prawo na Marka stojącego tyłem do niej przy zlewie. Za Verą widać kredens, wąską szafkę i częściowo odsłonięte okno. Vera przerywa Markowi i żąda odpowiedzi.
 
 > **Vera**  
 > „Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.”
@@ -233,9 +235,9 @@ Vera siedzi z obiema dłońmi na pustym blacie. Patrzy w prawo. Przerywa próbę
 
 UJ11-20 START · 91,083–95,083 s
 
-[![UJ11-20 START](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v1/UJ11-20.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v1/UJ11-20.png)
+[![UJ11-20 START](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v2/UJ11-20.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v2/UJ11-20.png)
 
-Przy zlewie widać baterię z dwoma pokrętłami. Marek odrywa się od pozycji, w której stał, i obraca w stronę Very. Pozostaje przy oknie. Oboje milczą.
+Marek opiera dłonie na zlewie pod oknem. Po lewej widać wąską szafkę, kredens z ręcznikami i fragment stołu. Marek obraca się w stronę Very. Oboje milczą.
 
 *Bez dialogu.*
 
@@ -264,9 +266,9 @@ Bliższy plan Very. Przyjmuje odpowiedź drobnym skinieniem głowy. Spodziewała
 
 UJ11-23 START · 106,083–113,083 s
 
-[![UJ11-23 START](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-23_start_v3.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-23_start_v3.png)
+[![UJ11-23 START](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-23/v2/UJ11-23.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-23/v2/UJ11-23.png)
 
-Najpierw mówi, dopiero potem opiera dłonie o stół. Odsuwa krzesło w stronę kredensu i wstaje. Skręca w lewo, przechodzi za krzesłem i wychodzi przez przejście. Słychać odsunięcie krzesła i spokojne kroki.
+Vera siedzi z obiema dłońmi na pustym stole. Po prawej Marek opiera się tyłem o zlew. Po krótkiej odpowiedzi Vera odpycha się od stołu, odsuwa krzesło i wychodzi w lewo. Marek pozostaje na miejscu.
 
 > **Vera**  
 > „To ja wiem.”
@@ -275,9 +277,9 @@ Najpierw mówi, dopiero potem opiera dłonie o stół. Odsuwa krzesło w stronę
 
 UJ11-24 START · 113,083–117,083 s
 
-[![UJ11-24 START](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-24/v1/UJ11-24.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-24/v1/UJ11-24.png)
+[![UJ11-24 START](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-24/v2/UJ11-24.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-24/v2/UJ11-24.png)
 
-Marek sam przy zlewie. Przez chwilę patrzy za Verą, potem kieruje wzrok ku szybie. Nie idzie za nią. Kuchnia cichnie.
+Marek zostaje sam, oparty tyłem o zlew. Obok jest szafka z szufladą z gałką nad jednymi drzwiczkami. Patrzy za Verą, potem kieruje wzrok ku szybie. Nie idzie za nią.
 
 *Bez dialogu.*
 
@@ -307,9 +309,9 @@ Gabinet Very. Regał po lewej, na biurku otwarte pudło A, pod ścianą zaklejon
 
 UJ11-27 START · 126,083–130,083 s
 
-[![UJ11-27 START](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-27/v1/UJ11-27.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-27/v1/UJ11-27.png)
+[![UJ11-27 START](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-27/v2/UJ11-27.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-27/v2/UJ11-27.png)
 
-Zbliżenie dłoni. Vera zdejmuje ramkę z gwoździa. Widz ogląda jej tył, treść zdjęcia pozostaje tajemnicą. Na ścianie widać jaśniejszy prostokąt. Ramka trafia płasko na książki w pudle A.
+Vera trzyma ramkę tyłem do kamery. Nad nią widać ślad i gwóźdź. Biurko z pudłem A stoi przy lewej ścianie. Po prawej otwarte drzwi, próg jeszcze pusty. Vera kładzie ramkę płasko na książkach.
 
 *Bez dialogu.*
 
@@ -365,7 +367,7 @@ UJ11-32 START · 139,583–145,875 s
 Z nieco wyższego kąta widać otwarte pudło. Vera trzyma granatową książkę nad rzędem grzbietów i wsuwa ją w wolną szczelinę. Podaje córce zawodowy powód wyjazdu.
 
 > **Vera**  
-> „Jest projekt w Oslo. Dostałam finansowanie.”
+> „Jest projekt w Oslo. Dostałam dofinansowanie.”
 
 ### 35 · Aga nie daje się zbyć
 

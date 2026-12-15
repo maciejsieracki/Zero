@@ -93,3 +93,9 @@ Numery w pierwszej kolumnie odpowiadają [spisowi](../grafika_wyniki/E01_sc10/ko
 | 47 | UJ11-44 START | uwaga | Pozycje i bagaż zgodne. Regał poza zasięgiem, ustalić źródło książki. | W odrzuconym wariancie około 500 px do półki przy ramieniu około 260 px. Sprawdzić dosięgnięcie w tej samej płaszczyźnie. |
 
 **Kontrola procesu.** Nie zamieniać opisu usterki w polecenie generatora. Sformułowanie „brak X” w rejestrze wymaga ustalenia, czy X ma wrócić. Nie utożsamiać numeru planszy z numerem ujęcia. Nie stosować wyjątku dotyczącego pojedynczej wersji do całej sceny. Każdy odrzucony wariant wykluczyć z referencji.
+
+### Kontrola po korektach v2
+
+29 → 30 pozostaje do kontroli przed montażem. Na 29 widać jasny ślad i gwóźdź. Na 30 nie są czytelne. Przy podobnym ustawieniu drzwi karton wypada o ok. 4% szerokości kadru bardziej w lewo. Sprawdzić projekcję na wspólnych punktach. Porównać obrys śladu z ramką. Przy braku zgodności ograniczyć pole widzenia detalu 29. Zachować 30 jako wzorzec.
+
+25 → 26 wymaga porównania parapetu. W 26 przy firance widać pojemnik z dwiema łyżkami, w 25 go nie widać. Sprawdzić przesłonięcie i odtworzyć przedmiot przy braku przesłony. W 26 zmiany pikseli wychodzą poza szafkę. Odbiór dotyczy wyglądu szafki i pozy Marka. Nie potwierdzono identyczności tła.
