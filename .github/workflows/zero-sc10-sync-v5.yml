@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   sync:
-    if: github.event.before == '6bf1ca649b05bd985af067acb5c6b00ee446ff6d' && github.run_attempt == 1
+    if: github.event.before == '9caa014da226a2eb2dcf1ce2873c845a1c5a3d96' && github.run_attempt == 1
     runs-on: ubuntu-latest
     steps:
       - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
@@ -27,5 +27,5 @@ jobs:
           n='SCENA10_wideo_audio_v5.mp4'
           c=http.client.HTTPSConnection('api.github.com',timeout=120)
           c.request('PUT','/repos/maciejsieracki/Zero/contents/media/E01_sc10/montaz/'+n,json.dumps(dict(message='SC10 v5 • UJ11-19 drugie zdanie +13 klatek',branch='claude/friendly-franklin-mn4e88',content=base64.b64encode(open(n,'rb').read()).decode())),{'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'ZERO','Content-Type':'application/json'})
-          assert c.getresponse().status==201
+          r=c.getresponse();print(r.status,r.read()[:180]);assert r.status==201
           PY
