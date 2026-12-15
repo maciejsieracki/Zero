@@ -1,0 +1,52 @@
+name: ZERO SC10 aga-entry
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-aga-entry.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    if: github.event.before == 'e9c300fc6769bc78add32a1b2bafe5f98d02eac8' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          KEY: ${{ secrets.BYTEPLUS }}
+        run: |
+          python3 - <<'PY'
+          import json,base64,os,http.client,hashlib,time,urllib.request,re
+          def put(n,data):
+           c=http.client.HTTPSConnection('api.github.com',timeout=120)
+           c.request('PUT','/repos/maciejsieracki/Zero/contents/media/E01_sc10/montaz/'+n,json.dumps(dict(message='SC10 • '+n,branch='claude/friendly-franklin-mn4e88',content=base64.b64encode(data).decode())),{'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'ZERO','Content-Type':'application/json'})
+           r=c.getresponse();print(r.status,r.read()[:130]);assert r.status==201
+          content=[dict(type='text',text='Locked static wide anime shot. Hold empty doorway 0.45 seconds. One 19-year-old young woman with short dark bob, loose gray sweater, blue jeans and white sneakers walks into view naturally from behind the RIGHT door jamb in the bright hallway. She takes two visible forward steps across the threshold into the office, slows, stops exactly in final pose by 3.6 seconds, looking left. Show realistic alternating leg and foot contact. No sudden appearance, fades, morphs, cuts, camera movement, door movement or furniture changes. Nobody else. Closed lips. Sound effects only: very soft clothing rustle. No voices, dialogue, footsteps or music.')]
+          for n,role,sha in [('blank','first_frame','bd1b298d272c97bcd6445bb1a6604bb99dac52cc728cc3d40cd08d3e730dac9f'),('entry1','last_frame','29a000210f6ba0c77da45d2f3fac6efac1eb649003e2fa1350e85d967d3ea202')]:
+           data=urllib.request.urlopen('https://raw.githubusercontent.com/maciejsieracki/Zero/'+os.environ['GITHUB_SHA']+'/media/E01_sc10/montaz/aga/'+n+'.png').read()
+           assert hashlib.sha256(data).hexdigest()==sha
+           content.append(dict(type='image_url',role=role,image_url=dict(url='data:image/png;base64,'+base64.b64encode(data).decode())))
+          def ark(path='',body=None):
+           c=http.client.HTTPSConnection('ark.ap-southeast.bytepluses.com',timeout=90)
+           c.request('POST' if body else 'GET','/api/v3/contents/generations/tasks'+path,json.dumps(body) if body else None,{'Authorization':'Bearer '+os.environ['KEY'].strip(),'Content-Type':'application/json'})
+           r=c.getresponse();print(r.status,flush=True);assert r.status in (200,201)
+           return json.loads(r.read())
+          task=ark(body=dict(model='dreamina-seedance-2-5-flash-261115',duration=4,resolution='480p',content=content,generate_audio=True,watermark=False))['id']
+          assert re.fullmatch('[a-zA-Z0-9_-]+',task)
+          print(task,flush=True)
+          for _ in range(120):
+           time.sleep(10)
+           info=ark('/'+task)
+           if info['status']=='succeeded':break
+           assert info['status'] in ('queued','running')
+          else:raise TimeoutError()
+          data=urllib.request.urlopen(info['content']['video_url']).read()
+          assert data[4:8]==b'ftyp'
+          open('aga.mp4','wb').write(data)
+          print(info['usage'])
+          put('aga/aga.mp4',data)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aga-entry
+          path: aga.mp4
