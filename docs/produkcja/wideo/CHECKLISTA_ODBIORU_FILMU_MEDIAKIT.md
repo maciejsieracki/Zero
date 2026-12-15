@@ -53,3 +53,7 @@ Podstawą jest [zaakceptowana v40](../../../media/E01_sc7/montaz/OBOWIAZUJACA_SC
 | ID / SHA | Czas i klatki | Oczekiwane / zaobserwowane | Pomiar i dowód | Werdykt | Naprawa i właściciel | Ponowny test / EVAL / FC |
 |---|---|---|---|---|---|---|
 | | | | | | | |
+
+## Obowiązkowa kontrola ciągłości po scenach 7–10
+
+- [ ] Przed nagraniem opisz oczekiwane stany i wyjątki. Po montażu rozlicz każdy test R01–R16 na rzeczywistym eksporcie. Dołącz pomiar stałych punktów, sprawdzenie prostych linii, zgodności dialogu i gestów, pauz oraz ostatnich sylab. Brak dowodu oznacza WAIT. Zobacz [przykłady, procedurę i narzędzie pomiarowe](REGRESJE_SC07_SC10.md).
