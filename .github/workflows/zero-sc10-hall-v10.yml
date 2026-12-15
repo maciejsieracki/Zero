@@ -1,0 +1,47 @@
+name: ZERO SC10 hall-v10
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-hall-v10.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    if: github.event.before == 'ac289adee8c50e3d1bcad3b00fe0ab92b7b2fa8e' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          KEY: ${{ secrets.BYTEPLUS }}
+        run: |
+          python3 - <<'PY'
+          import json,base64,os,http.client,hashlib,time,urllib.request,re
+          def put(n,data):
+           c=http.client.HTTPSConnection('api.github.com',timeout=120)
+           c.request('PUT','/repos/maciejsieracki/Zero/contents/media/E01_sc10/montaz/'+n,json.dumps(dict(message='SC10 • '+n,branch='claude/friendly-franklin-mn4e88',content=base64.b64encode(data).decode())),{'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'ZERO','Content-Type':'application/json'})
+           r=c.getresponse();print(r.status,r.read()[:130]);assert r.status==201
+          content=[dict(type='text',text="Single fluid tracking shot following the blonde woman from behind, walking nine natural measured steps down the hall, black handbag in her left hand. Keep second brown door on right visibly AJAR inward from first frame to last. Bright room visible through gap along right jamb. Absolutely stationary door leaf and jambs, all other doors remain closed. End near that gap as she slows. No cuts, no text or captions, no other hallway figures. Sound effects: distinct synchronized low heel footsteps on hard tiled corridor floor with soft room echoes. No speech or music.")]
+          for n,role,sha in [["ac289adee8c50e3d1bcad3b00fe0ab92b7b2fa8e/media/E01_sc10/montaz/door10.png","first_frame","c103c332bb112ac5f69a1c045d861fdd14244b0b35808c0bef5a6aef8a069855"]]:
+           data=urllib.request.urlopen('https://raw.githubusercontent.com/maciejsieracki/Zero/'+n).read()
+           assert hashlib.sha256(data).hexdigest()==sha
+           content.append(dict(type='image_url',role=role,image_url=dict(url='data:image/png;base64,'+base64.b64encode(data).decode())))
+          def ark(path='',body=None):
+           c=http.client.HTTPSConnection('ark.ap-southeast.bytepluses.com',timeout=90)
+           c.request('POST' if body else 'GET','/api/v3/contents/generations/tasks'+path,json.dumps(body) if body else None,{'Authorization':'Bearer '+os.environ['KEY'].strip(),'Content-Type':'application/json'})
+           r=c.getresponse();print(r.status,flush=True);assert r.status in (200,201)
+           return json.loads(r.read())
+          task=ark(body=dict(model='dreamina-seedance-2-5-flash-261115',duration=5,resolution='480p',content=content,generate_audio=True,watermark=False))['id']
+          assert re.fullmatch('[a-zA-Z0-9_-]+',task)
+          print(task,flush=True)
+          for _ in range(120):
+           time.sleep(10)
+           info=ark('/'+task)
+           if info['status']=='succeeded':break
+           assert info['status'] in ('queued','running')
+          else:raise TimeoutError()
+          data=urllib.request.urlopen(info['content']['video_url']).read()
+          assert data[4:8]==b'ftyp'
+          open('aga.mp4','wb').write(data)
+          print(info['usage'])
+          put('hall-v10.mp4',data)
+          PY
