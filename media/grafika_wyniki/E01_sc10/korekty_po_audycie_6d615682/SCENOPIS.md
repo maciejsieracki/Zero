@@ -1,8 +1,8 @@
 # ZERO • E01 • Scena 10 „Zdrada”
 
-**Wybór właściciela — 22 v2, 20 i 25 v3.** [Dokumentacja wideo](../../../E01_sc10/README.md) · [Historia szafki](POROWNANIE-v3.md) · [Historia zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Tekst 34 po zmianie, nagranie i czas wymagają aktualizacji.
+**Wybór właściciela — 22 v2, 20 i 25 v3.** [Dokumentacja wideo](../../../E01_sc10/README.md) · [Historia szafki](POROWNANIE-v3.md) · [Historia zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Plansza 34 ma nowe nagranie Very i pomiar w dialogu v5.
 
-Warszawa, 15 lat wcześniej. Scenopis do przeglądu 47 zdjęć w kolejności 45 ujęć. Podane czasy są liczone od początku sceny w montażu v4. Ruch i dźwięk opisują zamierzoną realizację. [Spis plików](KLATKI.tsv) · [Karty ujęć](../../../../docs/analiza/ZERO-ANALIZA-004-E01-SC10/UJECIA.md)
+Warszawa, 15 lat wcześniej. Scenopis do przeglądu 47 zdjęć w kolejności 45 ujęć. Podane czasy są liczone od początku sceny w osi dialogowej v5. Ruch i dźwięk opisują zamierzoną realizację. [Spis plików](KLATKI.tsv) · [Karty ujęć](../../../../docs/analiza/ZERO-ANALIZA-004-E01-SC10/UJECIA.md)
 
 ## I. Korytarz wydziału
 

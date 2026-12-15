@@ -36,13 +36,13 @@ def check(p):
             assert [plate,key,role,h,url]==[f["plate"],i,f["role"],f["sha256"],f["url"]],i
             assert re.fullmatch("[a-f0-9]{64}",h) and min(f["size"])>0,i
             shots+=1
+        assert c["audio_mode"]==("SFX_ONLY" if c["generate_audio"] else "SILENT") and "dialogue" in c["prompt"]
         d=c["dialog"]
         if not d: continue
         voices.append(d["id"])
         assert d["txt"] in c["prompt"] and t[8]==d["txt"],i
         if i=="UJ11-32":
-            assert "dofinansowanie" in d["txt"] and d["file"] is None and d["local_ms"] is None and d["scene_ms"] is None and c["status"]=="WAIT_AUDIO_017"
-            continue
+            assert "dofinansowanie" in d["txt"] and d["file"].endswith("017_v3.flac") and d["local_ms"]==[995,3942] and d["scene_ms"]==[139870,142817] and d["pause_local_ms"]==[2269,2585]
         assert d["file"] in files and d["local_ms"][0]<d["local_ms"][1],i
         for x,y in zip(d["local_ms"],d["scene_ms"]):
             assert a*1000<=x*24<=b*1000 and abs(x+(u-a)*1000/24-y)<=1,i
@@ -56,4 +56,4 @@ def check(p):
             assert sha256((repo/path).read_bytes()).hexdigest()==h,path
 p=json.loads((root/"PLAN.json").read_text(encoding="utf-8"))
 check(p)
-print("OK dokumentacja · 45 klipów · 47 PNG · 4828 klatek · 24 okna · 017 WAIT · wysyłka zablokowana")
+print("OK dokumentacja · 45 klipów · 47 PNG · 4828 klatek · 25 okien · 017 v3 · wysyłka zablokowana")

@@ -1,6 +1,6 @@
 # ZERO E01 • Scena 10 „Zdrada”
 
-**Wybór właściciela — 22 v2, 20 i 25 v3.** [Dokumentacja wideo](../../../E01_sc10/README.md) · [Historia szafki](POROWNANIE-v3.md) · [Historia zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Tekst 34 po zmianie, nagranie i czas wymagają aktualizacji.
+**Wybór właściciela — 22 v2, 20 i 25 v3.** [Dokumentacja wideo](../../../E01_sc10/README.md) · [Historia szafki](POROWNANIE-v3.md) · [Historia zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Plansza 34 ma nowe nagranie Very i pomiar w dialogu v5.
 
 47 klatek do przeglądu w kolejności montażu. 45 początkowych i dwie końcowe. 36 korekt, jedno odzyskane zbliżenie (38) oraz 10 zachowanych oryginałów. Źródła i sumy kontrolne w [spisie](KLATKI.tsv).
 

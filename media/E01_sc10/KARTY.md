@@ -19,7 +19,7 @@ Efekty · tło korytarza (cisza uczelni, bez buczenia); kroków nie dodajemy; mu
 Kontrola · Teczka w lewej dłoni. Druga para drzwi uchylona, napis tylko po montażu. Kolejny plan — Narrow POV through gap.
 
 ```text
-Rear tracking wide, smooth tracking, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Follow Vera steadily along the clear corridor, folder in left hand. Pass closed first door. At 3 s approach the second door on the right, stop at 4 s by its fixed 25 cm gap. Left hinges, no touch or swing. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music.
+Rear tracking wide, smooth tracking, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Follow Vera steadily along the clear corridor, folder in left hand. Pass closed first door. At 3 s approach the second door on the right, stop at 4 s by its fixed 25 cm gap. Left hinges, no touch or swing. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music.
 ```
 
 ## UJ11-02 · 5 s · PLAN
@@ -39,7 +39,7 @@ Efekty · przytłumiony śmiech kobiety (ok. 2,5 s, na zmierzone klatki), szept 
 Kontrola · Dwie osoby w szparze. Szept 1–2,5 s, śmiech 2,5–3,5 s, prawa dłoń Marka zostaje na lewym ramieniu doktorantki. Kolejny plan — Reverse reaction close-up.
 
 ```text
-Narrow POV through gap, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Keep the leaf fixed on left, about 55% of frame. Both look at paper. Marek makes a faint whisper gesture 1–2.5 s, the researcher reacts with a muted laugh 2.5–3.5 s. His right hand comes to rest on her left shoulder at 3 s. No kiss. Only the indicated silent facial gestures. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music.
+Narrow POV through gap, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Keep the leaf fixed on left, about 55% of frame. Both look at paper. Marek makes a faint whisper gesture 1–2.5 s, the researcher reacts with a muted laugh 2.5–3.5 s. His right hand comes to rest on her left shoulder at 3 s. No kiss. Only the indicated silent facial gestures. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music.
 ```
 
 ## UJ11-03 · 5 s · PLAN
@@ -59,7 +59,7 @@ Efekty · ambient prawie do zera, ledwie słyszalny oddech (opcja).
 Kontrola · Cztery sekundy spojrzenia, mrugnięcie, przełknięcie. Nie powtarzaj zatrzymania. Kolejny plan — Rear medium long.
 
 ```text
-Reverse reaction close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera looks right, one blink at 2 s. After 4 s swallow once and break eye contact without speaking. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music.
+Reverse reaction close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera looks right, one blink at 2 s. After 4 s swallow once and break eye contact without speaking. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music.
 ```
 
 ## UJ11-04 · 4 s · PLAN
@@ -79,7 +79,7 @@ Efekty · tło korytarza; bez kroków.
 Kontrola · Ten sam kierunek, teczka i szpara. Brak nowej postaci w drzwiach. Kolejny plan — Wide kitchen entrance.
 
 ```text
-Rear medium long, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera walks away from 0.5 s at the previous pace, folder left, no glance back. Doors stay fixed. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music.
+Rear medium long, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera walks away from 0.5 s at the previous pace, folder left, no glance back. Doors stay fixed. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music.
 ```
 
 ## UJ11-05 · 6 s · PLAN
@@ -99,7 +99,7 @@ Efekty · cisza domu (bez szumu i buczenia), plecak o podłogę (ok. 1,8 s), otw
 Kontrola · Plecak na prawym ramieniu ląduje pod włącznikiem. Lodówka otwiera się w lewo. Kolejny plan — Lower medium two-shot.
 
 ```text
-Wide kitchen entrance, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga enters from rear passage by 1.5 s. Drop backpack from right shoulder below switch by 2 s. Walk left to fridge by 4.5 s, grasp handle with right hand. Begin opening it to the gap seen in next shot. Keep hinges fixed. Vera remains still. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized backpack landing, soft fridge seal. No footsteps, voices, narration or music.
+Wide kitchen entrance, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga enters from rear passage by 1.5 s. Drop backpack from right shoulder below switch by 2 s. Walk left to fridge by 4.5 s, grasp handle with right hand. Begin opening it to the gap seen in next shot. Keep hinges fixed. Vera remains still. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized backpack landing, soft fridge seal. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music.
 ```
 
 ## UJ11-06 · 7 s · PLAN
@@ -119,7 +119,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Aga przy otwartej lodówce, patrzy na matkę. Vera milczy. ECHO-278. Sprawdzić stronę uchwytu i dłoni na cięciach. Bez przechwytu w kadrze. Kolejny plan — Reverse close-up on Vera.
 
 ```text
-Lower medium two-shot, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga opens the door wider keeping the existing grip by 0.8 s without reversing the existing hinge. Turn toward Vera at 0.9 s and glance inside once. Vera remains seated and silent. Only AGA silently articulates the Polish timing cue “Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.” during 1.000–4.727 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 3.727 s including natural rests.
+Lower medium two-shot, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga opens the door wider keeping the existing grip by 0.8 s without reversing the existing hinge. Turn toward Vera at 0.9 s and glance inside once. Vera remains seated and silent. Only AGA silently articulates the Polish timing cue “Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.” during 1.000–4.727 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 3.727 s including natural rests.
 ```
 
 ## UJ11-07 · 7 s · PLAN
@@ -139,7 +139,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Wzrok w kubek, kciuk porusza się raz. Bez picia. Kolejny plan — Stove medium from table.
 
 ```text
-Reverse close-up on Vera, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look down into mug throughout. Slide thumb once after 3.3 s. Never drink. Only VERA silently articulates the Polish timing cue “Zupa w garnku. Podgrzej.” during 1.003–2.993 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 1.990 s including natural rests.
+Reverse close-up on Vera, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look down into mug throughout. Slide thumb once after 3.3 s. Never drink. Only VERA silently articulates the Polish timing cue “Zupa w garnku. Podgrzej.” during 1.003–2.993 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 1.990 s including natural rests.
 ```
 
 ## UJ11-08a · 6 s · PLAN
@@ -159,7 +159,7 @@ Efekty · domknięcie lodówki (ok. 0,9 s), kliknięcie pokrętła (ok. 2,3 s), 
 Kontrola · Domknięcie lodówki, pokrętło, brak płomienia. Prawidłowa strona kuchenki. Kolejny plan — Wide table and stove.
 
 ```text
-Stove medium from table, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Close fridge with right hand by 1 s. Two steps left to stove by 2 s. Turn electric control by 2.5 s, stir until 5 s, return ladle to pot. No flame. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized fridge latch, stove knob and ladle. No footsteps, voices, narration or music.
+Stove medium from table, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Close fridge with right hand by 1 s. Two steps left to stove by 2 s. Turn electric control by 2.5 s, stir until 5 s, return ladle to pot. No flame. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized fridge latch, stove knob and ladle. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music.
 ```
 
 ## UJ11-08b · 7 s · PLAN
@@ -181,7 +181,7 @@ Efekty · garnek na podstawce (ok. 3,7 s), krzesło (ok. 4,2 i 5,5 s) — z klat
 Kontrola · Wyłączenie, ścierka, dwa uchwyty, trzy kroki, podstawka, odsunięcie krzesła i siad. Dwa końce. Kolejny plan — Seated Aga close-up.
 
 ```text
-Wide table and stove, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Release ladle into pot before turning control off by 0.8 s. Lift by both handles using dry cloth. Three steps. Set on trivet at 3.7 s. Place cloth to the right of pot. With right hand pull chair and sit by END. Keep backpack fixed. No serving. No speech or talking mouth motion. Kitchen already mirrored, use as is. Reach the supplied END exactly through natural motion, no dissolve. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized pot contact and chair movement. No footsteps, voices, narration or music.
+Wide table and stove, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Release ladle into pot before turning control off by 0.8 s. Lift by both handles using dry cloth. Three steps. Set on trivet at 3.7 s. Place cloth to the right of pot. With right hand pull chair and sit by END. Keep backpack fixed. No serving. No speech or talking mouth motion. Kitchen already mirrored, use as is. Reach the supplied END exactly through natural motion, no dissolve. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized pot contact and chair movement. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music.
 ```
 
 ## UJ11-09 · 4 s · PLAN
@@ -201,7 +201,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Spojrzenie Agi w prawo. Pozycja garnka i talerza zachowana. Kolejny plan — Reverse tight Vera.
 
 ```text
-Seated Aga close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look right at mother with concern. Wait after the question. No eating. Only AGA silently articulates the Polish timing cue “Wszystko dobrze?” during 0.963–1.960 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 0.997 s including natural rests.
+Seated Aga close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look right at mother with concern. Wait after the question. No eating. Only AGA silently articulates the Polish timing cue “Wszystko dobrze?” during 0.963–1.960 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 0.997 s including natural rests.
 ```
 
 ## UJ11-10 · 5 s · PLAN
@@ -221,7 +221,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Nie pomyl tego krótkiego Tak z gabinetowym. Wyciąć obcy detal tła. Kolejny plan — Aga serving medium.
 
 ```text
-Reverse tight Vera, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Lift gaze to daughter before reply. Look down at mug around 3.5 s. Only VERA silently articulates the Polish timing cue “Tak.” during 0.978–1.580 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 0.602 s including natural rests.
+Reverse tight Vera, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Lift gaze to daughter before reply. Look down at mug around 3.5 s. Only VERA silently articulates the Polish timing cue “Tak.” during 0.978–1.580 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 0.602 s including natural rests.
 ```
 
 ## UJ11-11 · 7 s · PLAN
@@ -241,7 +241,7 @@ Efekty · chochla, zupa do talerza (0,5–1,6 s).
 Kontrola · Nalewanie przed głosem, chochla wraca do garnka. Nie zmieniaj podziału drzwi lodówki. Kolejny plan — Vera medium close-up.
 
 ```text
-Aga serving medium, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. 0.2–1.8 s ladle soup into own plate right-handed, return ladle to pot. Look at mother, keep plate still. Only AGA silently articulates the Polish timing cue “Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.” during 2.005–5.136 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized ladle and soup. No footsteps, voices, narration or music. Mouth moves for 3.131 s including natural rests.
+Aga serving medium, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. 0.2–1.8 s ladle soup into own plate right-handed, return ladle to pot. Look at mother, keep plate still. Only AGA silently articulates the Polish timing cue “Tata dzwonił. Pyta, czy przyjdę w sobotę na obiad.” during 2.005–5.136 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized ladle and soup. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Mouth moves for 3.131 s including natural rests.
 ```
 
 ## UJ11-12 · 6 s · PLAN
@@ -261,7 +261,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Zostaw pauzę. Wydech 3,5 s wypada po OUT i nie powinien przejść na córkę. Kolejny plan — Low close-up on Aga.
 
 ```text
-Vera medium close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Eyes down at mug. Brief nasal exhale at 3.5 s stays in unused tail. Only VERA silently articulates the Polish timing cue “Idź, jeśli chcesz.” during 1.505–3.062 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 1.557 s including natural rests.
+Vera medium close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Eyes down at mug. Brief nasal exhale at 3.5 s stays in unused tail. Only VERA silently articulates the Polish timing cue “Idź, jeśli chcesz.” during 1.505–3.062 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 1.557 s including natural rests.
 ```
 
 ## UJ11-13 · 5 s · PLAN
@@ -281,7 +281,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Troska już przed 0,928 s, łyżka bez ruchu. Nie przeciągnij pierwszej fazy do 1 s. Kolejny plan — Tight reverse Vera.
 
 ```text
-Low close-up on Aga, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Set concerned gaze before 0.928 s. Hold spoon still, wait for answer. Only AGA silently articulates the Polish timing cue “Mamo.” during 0.928–1.494 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 0.566 s including natural rests.
+Low close-up on Aga, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Set concerned gaze before 0.928 s. Hold spoon still, wait for answer. Only AGA silently articulates the Polish timing cue “Mamo.” during 0.928–1.494 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 0.566 s including natural rests.
 ```
 
 ## UJ11-14 · 5 s · PLAN
@@ -301,7 +301,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Dwa krótkie człony Very. Pilnuj wieku i prawego brzegu kadru. Kolejny plan — Table two-shot.
 
 ```text
-Tight reverse Vera, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Keep eyes low, firm but quiet response. No nod or sip. Only VERA silently articulates the Polish timing cue “Aga. Zjedz zupę.” during 0.972–2.719 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 1.747 s including natural rests.
+Tight reverse Vera, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Keep eyes low, firm but quiet response. No nod or sip. Only VERA silently articulates the Polish timing cue “Aga. Zjedz zupę.” during 0.972–2.719 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 1.747 s including natural rests.
 ```
 
 ## UJ11-15 · 6 s · PLAN
@@ -321,7 +321,7 @@ Efekty · łyżka o talerz (z klatek); cisza domu.
 Kontrola · Aga zaczyna jeść dopiero po spojrzeniu, Vera nie pije. Bez dodatkowych sztućców. Kolejny plan — Night wide reset.
 
 ```text
-Table two-shot, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga watches mother until 2 s then eats slowly with right hand. Vera cradles mug throughout. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized spoon against dish. No footsteps, voices, narration or music.
+Table two-shot, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga watches mother until 2 s then eats slowly with right hand. Vera cradles mug throughout. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized spoon against dish. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music.
 ```
 
 ## UJ11-16 · 4 s · PLAN
@@ -341,7 +341,7 @@ Efekty · gęsta cisza, cichy szum lodówki (bez buczenia), bez muzyki.
 Kontrola · Nowa pora, pusty stół, pokrywka na garnku, brak Agi i plecaka w torze przejścia. Kolejny plan — Night Vera close-up.
 
 ```text
-Night wide reset, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Later that evening. Vera stays seated, hands joined on cleared table. Marek faces window, hands on sink, tap off. Only breathing. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music.
+Night wide reset, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Later that evening. Vera stays seated, hands joined on cleared table. Marek faces window, hands on sink, tap off. Only breathing. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music.
 ```
 
 ## UJ11-17 · 5 s · PLAN
@@ -361,7 +361,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Spokojne stwierdzenie Very, Marek nie odpowiada w jej kadrze. Kolejny plan — Rear three-quarter medium.
 
 ```text
-Night Vera close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look right at his back. Deliver without tears. Keep looking. Only VERA silently articulates the Polish timing cue “Wiem o Kaśce.” during 0.992–1.970 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 0.978 s including natural rests.
+Night Vera close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look right at his back. Deliver without tears. Keep looking. Only VERA silently articulates the Polish timing cue “Wiem o Kaśce.” during 0.992–1.970 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 0.978 s including natural rests.
 ```
 
 ## UJ11-18 · 7 s · PLAN
@@ -381,7 +381,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Plecy i profil. Widoczna żuchwa, przerwane słowo bez obrotu. Zachować koniec głosu przed OUT. Kolejny plan — Lower seated Vera medium.
 
 ```text
-Rear three-quarter medium, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Marek lowers head, both hands stay on sink. Show jaw moving in profile for the interrupted name. Do not turn yet. Only DABROWSKI silently articulates the Polish timing cue “Vera --” during 2.997–3.792 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 0.795 s including natural rests.
+Rear three-quarter medium, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Marek lowers head, both hands stay on sink. Show jaw moving in profile for the interrupted name. Do not turn yet. Only DABROWSKI silently articulates the Polish timing cue “Vera --” during 2.997–3.792 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 0.795 s including natural rests.
 ```
 
 ## UJ11-19 · 8 s · PLAN
@@ -401,7 +401,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Wejście Very przerywa Marka. Zabezpiecz początek po IN, brak dodatkowego oddechu. Kolejny plan — Sink rear medium.
 
 ```text
-Lower seated Vera medium, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look right at his back and interrupt him. Keep both palms still on table. Marek remains turned away with hands on sink. Only VERA silently articulates the Polish timing cue “Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.” during 0.997–4.510 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 3.513 s including natural rests.
+Lower seated Vera medium, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look right at his back and interrupt him. Keep both palms still on table. Marek remains turned away with hands on sink. Only VERA silently articulates the Polish timing cue “Nie chcę wyjaśnień. Chcę wiedzieć, czy to już koniec.” during 0.997–4.510 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 3.513 s including natural rests.
 ```
 
 ## UJ11-20 · 4 s · PLAN
@@ -421,7 +421,7 @@ Efekty · szelest swetra (z klatek); cisza.
 Kontrola · Dopiero teraz obrót Marka, dłonie bez przenikania przez zlew. Kolejny plan — Marek face close-up.
 
 ```text
-Sink rear medium, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Keep the approved cabinet width. Hold facing window for 1 s. Turn slowly left toward Vera during 1–3 s, slide hands naturally along rim, settle facing her against sink. Keep faucet off. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized sweater rustle. No footsteps, voices, narration or music.
+Sink rear medium, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Keep the approved cabinet width. Hold facing window for 1 s. Turn slowly left toward Vera during 1–3 s, slide hands naturally along rim, settle facing her against sink. Keep faucet off. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized sweater rustle. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music.
 ```
 
 ## UJ11-21 · 7 s · PLAN
@@ -441,7 +441,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Przełknięcie zakończ przed 2,367 s. Cisza po odpowiedzi. Kolejny plan — Higher frontal Vera close-up.
 
 ```text
-Marek face close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look down once, swallow and return gaze left before 2.367 s. Answer quietly. Stay by sink. Only DABROWSKI silently articulates the Polish timing cue “Nie wiem.” during 2.367–3.299 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Mouth moves for 0.932 s including natural rests.
+Marek face close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look down once, swallow and return gaze left before 2.367 s. Answer quietly. Stay by sink. Only DABROWSKI silently articulates the Polish timing cue “Nie wiem.” during 2.367–3.299 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Mouth moves for 0.932 s including natural rests.
 ```
 
 ## UJ11-22 · 4 s · PLAN
@@ -461,7 +461,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Jedno skinienie, bez ruchu warg i zmiany wieku. Kolejny plan — Seated medium with exit lane.
 
 ```text
-Higher frontal Vera close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look slightly right, nod once slowly from 1.5 to 2.5 s, then hold still. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music.
+Higher frontal Vera close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look slightly right, nod once slowly from 1.5 to 2.5 s, then hold still. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music.
 ```
 
 ## UJ11-23 · 7 s · PLAN
@@ -481,7 +481,7 @@ Efekty · krzesło po podłodze (ok. 3,0 s, z klatek); bez kroków.
 Kontrola · Usta do 1,822 s. Dopiero potem wstanie i odejście za lewym krzesłem. Bez dalszego kadrowania. Sprawdź ruch stóp przy wyjściu. Kolejny plan — Wider single on Marek.
 
 ```text
-Seated medium with exit lane, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera looks right. Both palms on table. Only after 2.5 s push back chair and rise by 3.5 s. Turn left by 4.5 s. Walk behind left chair, exit left by 7 s. Marek stays leaning back against sink throughout. Only VERA silently articulates the Polish timing cue “To ja wiem.” during 0.997–1.822 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized chair scrape. No footsteps, voices, narration or music. Mouth moves for 0.825 s including natural rests.
+Seated medium with exit lane, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera looks right. Both palms on table. Only after 2.5 s push back chair and rise by 3.5 s. Turn left by 4.5 s. Walk behind left chair, exit left by 7 s. Marek stays leaning back against sink throughout. Only VERA silently articulates the Polish timing cue “To ja wiem.” during 0.997–1.822 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized chair scrape. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Mouth moves for 0.825 s including natural rests.
 ```
 
 ## UJ11-24 · 4 s · PLAN
@@ -501,7 +501,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Marek sam przy zlewie, bez odbicia wracającej Very. Plan szerszy niż 18. Kolejny plan — Window POV.
 
 ```text
-Wider single on Marek, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Watch Vera leave offscreen then pivot back toward window by 1.5 s. Rest both hands on rim and look out. No returning figure. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music.
+Wider single on Marek, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Watch Vera leave offscreen then pivot back toward window by 1.5 s. Rest both hands on rim and look out. No returning figure. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music.
 ```
 
 ## UJ11-25 · 4 s · PLAN
@@ -521,7 +521,7 @@ Efekty · daleki szum miasta, cisza kuchni wygasa przed cięciem.
 Kontrola · Warszawa nocą przez właściwe okno. Bez głosu i postaci. Kolejny plan — Office wide establishing.
 
 ```text
-Window POV, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Hold city view, subtle distant light flicker only. No person, lettering or camera drift. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized distant city. No footsteps, voices, narration or music.
+Window POV, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Hold city view, subtle distant light flicker only. No person, lettering or camera drift. No speech or talking mouth motion. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized distant city. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music.
 ```
 
 ## UJ11-26 · 5 s · PLAN
@@ -541,7 +541,7 @@ Efekty · książka o tekturę (ok. 2,8 s), echo pustego pokoju; bez muzyki.
 Kontrola · Później o kilka tygodni. Książka do otwartego pudła A. Trzy ramki w stanie początkowym. Kolejny plan — Hands insert.
 
 ```text
-Office wide establishing, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Start fingers on spine. Take one book by 1.5 s, step and turn to A, pack spine up by 3 s, return toward shelf. Keep three frames, B and suitcase fixed. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized book against cardboard. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
+Office wide establishing, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Start fingers on spine. Take one book by 1.5 s, step and turn to A, pack spine up by 3 s, return toward shelf. Keep three frames, B and suitcase fixed. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized book against cardboard. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
 ```
 
 ## UJ11-27 · 4 s · PLAN
@@ -561,7 +561,7 @@ Efekty · szelest, ramka o książki (ok. 3,5 s).
 Kontrola · Tył zdjęcia do kamery, ramka trafia do pudła A. Sprawdź jego krawędź i stan ściany. Gwóźdź już pusty. Nie zdejmować drugi raz. Kolejny plan — Full doorway reverse.
 
 ```text
-Hands insert, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Frame already clear of nail. Lower it gently with both hands, back to camera. Preserve mark and nail. Carry to A by 3 s, lay flat on books by 4 s. Do not lift it again. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized frame against books. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
+Hands insert, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Frame already clear of nail. Lower it gently with both hands, back to camera. Preserve mark and nail. Carry to A by 3 s, lay flat on books by 4 s. Do not lift it again. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized frame against books. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
 ```
 
 ## UJ11-28 · 4 s · PLAN
@@ -581,7 +581,7 @@ Efekty · pakowanie poza kadrem (cicho).
 Kontrola · Aga sama w progu. Udokumentuj elipsę, jeśli między 27 a 28 ubywa kolejna ramka. Ukryć różnicę śladu i kartonu cięciem na próg, nie usuwać ramki z pudełka. Kolejny plan — Waist-up doorway.
 
 ```text
-Full doorway reverse, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga holds at threshold with arms down, looking left. Door already fully open against right wall remains fixed. No step. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized faint offscreen packing. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
+Full doorway reverse, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga holds at threshold with arms down, looking left. Door already fully open against right wall remains fixed. No step. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized faint offscreen packing. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
 ```
 
 ## UJ11-29 · 6 s · PLAN
@@ -601,7 +601,7 @@ Efekty · quiet offscreen packing
 Kontrola · Zdanie oznajmujące. Aga jeszcze stoi. Kontrola maski przy framudze. Kolejny plan — Reverse at desk.
 
 ```text
-Waist-up doorway, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Stay in threshold looking left. State a fact, do not ask. Hands low. Only AGA silently articulates the Polish timing cue “Naprawdę wyjeżdżasz.” during 0.987–2.445 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized quiet offscreen packing. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 1.458 s including natural rests.
+Waist-up doorway, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Stay in threshold looking left. State a fact, do not ask. Hands low. Only AGA silently articulates the Polish timing cue “Naprawdę wyjeżdżasz.” during 0.987–2.445 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized quiet offscreen packing. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 1.458 s including natural rests.
 ```
 
 ## UJ11-30 · 5 s · PLAN
@@ -621,7 +621,7 @@ Efekty · book rustle
 Kontrola · Krótkie Tak po polsku, pakowanie trwa. Użyć nowego dubla 015. Kolejny plan — Chest-up doorway.
 
 ```text
-Reverse at desk, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera finishes sliding the partly inserted green book into A with right hand, keeps packing slowly through reply. Only VERA silently articulates the Polish timing cue “Tak.” during 0.995–1.546 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized book rustle. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.551 s including natural rests.
+Reverse at desk, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera finishes sliding the partly inserted green book into A with right hand, keeps packing slowly through reply. Only VERA silently articulates the Polish timing cue “Tak.” during 0.995–1.546 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized book rustle. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.551 s including natural rests.
 ```
 
 ## UJ11-31 · 5 s · PLAN
@@ -641,10 +641,10 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Aga w progu, bez wcześniejszego podejścia. Kolejny plan — High medium at box.
 
 ```text
-Chest-up doorway, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Hold gaze left, stay in threshold, wait after statement. Only AGA silently articulates the Polish timing cue “Do Norwegii.” during 0.988–1.959 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.971 s including natural rests.
+Chest-up doorway, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Hold gaze left, stay in threshold, wait after statement. Only AGA silently articulates the Polish timing cue “Do Norwegii.” during 0.988–1.959 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.971 s including natural rests.
 ```
 
-## UJ11-32 · 7 s · WAIT_AUDIO_017
+## UJ11-32 · 7 s · PLAN
 
 [34 START](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-32/v1/UJ11-32.png) 1672×941 · `0f2c73411210dce8d01c6ea12107a2e6f3c2ef8206d2098964d0379dc55b5fbc`
 
@@ -654,14 +654,14 @@ Klatki źródła 17–168 → montaż 3350–3501
 
 Z nieco wyższego kąta widać otwarte pudło. Vera trzyma granatową książkę nad rzędem grzbietów i wsuwa ją w wolną szczelinę. Podaje córce zawodowy powód wyjazdu.
 
-E01-P3-017 VERA „Jest projekt w Oslo. Dostałam dofinansowanie.” · usta lokalnie / głos w scenie WAIT · nowy pomiar
+E01-P3-017 VERA „Jest projekt w Oslo. Dostałam dofinansowanie.” · usta lokalnie / głos w scenie 995–3942 / 139870–142817
 
-Efekty · Książka o karton po głosie, klatka kontaktu do pomiaru.
+Efekty · Książka o karton około 5,3 s. Ustawić na kontakcie.
 
-Kontrola · Nowa kwestia 017. Zmierzyć głos, odłożenie granatowej książki po wypowiedzi i ponownie obliczyć oś. Kolejny plan — Tighter doorway reaction.
+Kontrola · Zamknąć usta w pauzie 2,269–2,585 s. Dokończyć „dofinansowanie” do 3,942 s, potem opuścić granatową książkę. Kolejny plan — Tighter doorway reaction.
 
 ```text
-High medium at box, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera holds a different navy book over open slot during both sentences. Only after the last syllable lower book into A. Keep eyes down. Only VERA silently articulates the Polish timing cue “Jest projekt w Oslo. Dostałam dofinansowanie.” during [MEASURE_NEW_017]. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized book against cardboard. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
+High medium at box, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera holds a different navy book over open slot during both sentences. Only after the last syllable lower book into A. Keep eyes down. Only VERA silently articulates the Polish timing cue “Jest projekt w Oslo. Dostałam dofinansowanie.” during 0.995–3.942 s, resting between sentences from 2.269 to 2.585 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized book against cardboard. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
 ```
 
 ## UJ11-33 · 5 s · PLAN
@@ -681,7 +681,7 @@ Efekty · pakowanie poza kadrem cichnie.
 Kontrola · Zacisk ust odpuścić przed 1,495 s. Kontrola retuszu. Kolejny plan — Reverse close-up on Vera.
 
 ```text
-Tighter doorway reaction, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga presses lips together briefly then releases before 1.495 s. Hold position and gaze. Only AGA silently articulates the Polish timing cue “To nie dlatego.” during 1.495–2.445 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized offscreen packing fades. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.950 s including natural rests.
+Tighter doorway reaction, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga presses lips together briefly then releases before 1.495 s. Hold position and gaze. Only AGA silently articulates the Polish timing cue “To nie dlatego.” during 1.495–2.445 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized offscreen packing fades. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.950 s including natural rests.
 ```
 
 ## UJ11-34 · 5 s · PLAN
@@ -701,7 +701,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Zatrzymanie pakowania i spojrzenie dopiero po uwadze córki. Kolejny plan — Wide side two-shot.
 
 ```text
-Reverse close-up on Vera, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Stop packing and raise gaze to daughter by 1.2 s, hands still below frame. Hold. Only VERA silently articulates the Polish timing cue “Nie tylko dlatego.” during 1.745–3.009 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 1.264 s including natural rests.
+Reverse close-up on Vera, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Stop packing and raise gaze to daughter by 1.2 s, hands still below frame. Hold. Only VERA silently articulates the Polish timing cue “Nie tylko dlatego.” during 1.745–3.009 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 1.264 s including natural rests.
 ```
 
 ## UJ11-35 · 6 s · PLAN
@@ -723,7 +723,7 @@ Efekty · krzesło (ok. 3,5 i 4,5 s, z klatek); bez kroków.
 Kontrola · Stała kamera, trzy kroki, prawa ręka odsuwa krzesło, siad, obrót w lewo. Dopasować regał i drzwi. Kolejny plan — Seated Aga single.
 
 ```text
-Wide side two-shot, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Hold until 0.5 s. Three steps through open floor by 3 s. Right hand slides angled chair slightly out by 4 s. Sit by 5 s, turn slightly left by 6 s. Match END. Vera stays planted, follows with eyes. No speech or talking mouth motion. Reach the supplied END exactly through natural motion, no dissolve. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized chair movement. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
+Wide side two-shot, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Hold until 0.5 s. Three steps through open floor by 3 s. Right hand slides angled chair slightly out by 4 s. Sit by 5 s, turn slightly left by 6 s. Match END. Vera stays planted, follows with eyes. No speech or talking mouth motion. Reach the supplied END exactly through natural motion, no dissolve. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized chair movement. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
 ```
 
 ## UJ11-36 · 12 s · PLAN
@@ -743,7 +743,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Sama Aga. Po OUT 5,625 s odpada dalsza część klipu. Zachować nacisk na ty. Kolejny plan — Reverse Vera at seated eye level.
 
 ```text
-Seated Aga single, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look up left, lean forward once with hands on knees. Stress ty. Hold silently after line. Only AGA silently articulates the Polish timing cue “Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść.” during 0.995–5.221 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 4.226 s including natural rests.
+Seated Aga single, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look up left, lean forward once with hands on knees. Stress ty. Hold silently after line. Only AGA silently articulates the Polish timing cue “Nie musisz uciekać. To ty powinnaś zostać. On powinien wyjść.” during 0.995–5.221 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 4.226 s including natural rests.
 ```
 
 ## UJ11-37 · 5 s · PLAN
@@ -763,7 +763,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Krótka odpowiedź Very. Nie gubić pierwszej głoski po IN. Kolejny plan — Tight seated Aga.
 
 ```text
-Reverse Vera at seated eye level, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look down right at daughter. Brief restrained interruption. No movement away from desk. Only VERA silently articulates the Polish timing cue “Aga.” during 0.998–1.504 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.506 s including natural rests.
+Reverse Vera at seated eye level, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look down right at daughter. Brief restrained interruption. No movement away from desk. Only VERA silently articulates the Polish timing cue “Aga.” during 0.998–1.504 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.506 s including natural rests.
 ```
 
 ## UJ11-38 · 5 s · PLAN
@@ -783,7 +783,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Zbliżenie Agi. Polski dubel 022. Kadr bez drugiego pustego krzesła. Kolejny plan — Waist-up Vera.
 
 ```text
-Tight seated Aga, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look up left and articulate the short question visibly. Wait in silence. Only AGA silently articulates the Polish timing cue “Co?” during 0.970–1.393 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.423 s including natural rests.
+Tight seated Aga, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look up left and articulate the short question visibly. Wait in silence. Only AGA silently articulates the Polish timing cue “Co?” during 0.970–1.393 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.423 s including natural rests.
 ```
 
 ## UJ11-39 · 10 s · PLAN
@@ -803,7 +803,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Zawahanie przy drugim bez. Wzrok ucieka i wraca. Ciągły dźwięk bez cięcia wewnątrz słowa. Kolejny plan — Side medium pair.
 
 ```text
-Waist-up Vera, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Shift weight slightly through already planted hands before speaking. Lower gaze during hesitation between the two bez sounds then return gaze. Keep hands planted. Only VERA silently articulates the Polish timing cue “Muszę wyjechać. To było moje. Ten projekt, ta praca. Muszę to zrobić sama, bez -- bez tego wszystkiego.” during 0.977–8.500 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 7.523 s including natural rests.
+Waist-up Vera, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Shift weight slightly through already planted hands before speaking. Lower gaze during hesitation between the two bez sounds then return gaze. Keep hands planted. Only VERA silently articulates the Polish timing cue “Muszę wyjechać. To było moje. Ten projekt, ta praca. Muszę to zrobić sama, bez -- bez tego wszystkiego.” during 0.977–8.500 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 7.523 s including natural rests.
 ```
 
 ## UJ11-40 · 4 s · PLAN
@@ -823,7 +823,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Długa reakcja córki. Obie osoby pozostają w przypisanych pozycjach. Kolejny plan — Seated Aga close-up.
 
 ```text
-Side medium pair, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga watches Vera steadily. Vera looks down at box with hands still on desk. No reply. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
+Side medium pair, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga watches Vera steadily. Vera looks down at box with hands still on desk. No reply. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
 ```
 
 ## UJ11-41 · 6 s · PLAN
@@ -843,7 +843,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Cicho, pytająco. Bez dokładania odpowiedzi Very do tego planu. Kolejny plan — Reverse at desk.
 
 ```text
-Seated Aga close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look up left, ask quietly, keep waiting without breaking eye contact. Only AGA silently articulates the Polish timing cue “Wrócisz?” during 0.997–1.821 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.824 s including natural rests.
+Seated Aga close-up, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Look up left, ask quietly, keep waiting without breaking eye contact. Only AGA silently articulates the Polish timing cue “Wrócisz?” during 0.997–1.821 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 0.824 s including natural rests.
 ```
 
 ## UJ11-42 · 7 s · PLAN
@@ -863,7 +863,7 @@ Efekty · Cichy kontakt książki z pudłem po wypowiedzi.
 Kontrola · Pauza przed wymijającą odpowiedzią. Nie dopowiadać obietnicy powrotu. Kolejny plan — High side pair.
 
 ```text
-Reverse at desk, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera looks right until 1.5 s then looks down toward the visible box on screen right by 2.7 s. Reply looking away. At 4.9 s guide an existing book into place with right hand, no new object. Only VERA silently articulates the Polish timing cue “Zadzwonię, kiedy dojadę.” during 3.003–4.628 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only a soft book contact after the line. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 1.625 s including natural rests.
+Reverse at desk, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera looks right until 1.5 s then looks down toward the visible box on screen right by 2.7 s. Reply looking away. At 4.9 s guide an existing book into place with right hand, no new object. Only VERA silently articulates the Polish timing cue “Zadzwonię, kiedy dojadę.” during 3.003–4.628 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only a soft book contact after the line. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 1.625 s including natural rests. Effects only, no audible dialogue.
 ```
 
 ## UJ11-43 · 4 s · PLAN
@@ -883,7 +883,7 @@ Efekty · Tło miejsca, bez dodatkowego akcentu.
 Kontrola · Cisza ma znaczenie, nie skracać automatycznie. Kolejny plan — Wide office release.
 
 ```text
-High side pair, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Both stay still. Vera rests hands on box edge. Aga watches in silence. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
+High side pair, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Both stay still. Vera rests hands on box edge. Aga watches in silence. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No dialogue, voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
 ```
 
 ## UJ11-44 · 6 s · PLAN
@@ -903,5 +903,5 @@ Efekty · Pakowanie cichnie do ciszy przed cięciem do szpitala w SC11. Bez muzy
 Kontrola · Vera wraca do pakowania. Aga siedzi. Dwa pudła, jedna walizka. Wybrzmienie przed szpitalem. Elipsa po 43. Sprawdzić docelowe cięcie do SC11 wg numeracji filmowej. Kolejny plan — SC11.
 
 ```text
-Wide office release, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Begin with fingers on spine. Take book by 2 s. Pivot and lean without stepping, place in A by 3.5 s. Reach toward next book without stretching arm. Aga remains seated. Let silence linger. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized packing fading to silence. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
+Wide office release, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Begin with fingers on spine. Take book by 2 s. Pivot and lean without stepping, place in A by 3.5 s. Reach toward next book without stretching arm. Aga remains seated. Let silence linger. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized packing fading to silence. Effects only. No audible dialogue, speech, whispers, footsteps, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
 ```
