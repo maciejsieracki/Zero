@@ -39,3 +39,7 @@ Dla każdego ujęcia wypełnij [kartę i protokół](references/karta.md). Rozpi
 Przygotuj CSV według karty. Uruchom `python3 scripts/sprawdz_os.py os.csv --fps 24 --czas 201.167` z wartościami badanego filmu. Narzędzie liczy jedno okno na wiersz ujęcia. Przy wielu kwestiach sprawdź każdą oddzielnie na tej samej osi. Nie łącz nakładających się głosów. Walidator nie ocenia treści, obrazu ani fonemów.
 
 Wykonaj bramki z karty. Każdy wynik oznacz jako potwierdzony, błąd, wyjątek właściciela, brak dowodu lub nie dotyczy z powodem. Przy błędzie podaj przyczynę, zakres, naprawę, wykonawcę i mierzalny test. Odseparuj zgodę na scenariusz, zgodę na koszt i odbiór pliku. Zwróć raport, oś, wykaz braków i pierwszy wykonalny krok. Nie ogłaszaj odbioru filmu na podstawie samej analizy.
+
+## Obowiązkowa kontrola ciągłości po scenach 7–10
+
+- [ ] Przed nagraniem opisz oczekiwane stany i wyjątki. Po montażu rozlicz każdy test R01–R16 na rzeczywistym eksporcie. Dołącz pomiar stałych punktów, sprawdzenie prostych linii, zgodności dialogu i gestów, pauz oraz ostatnich sylab. Brak dowodu oznacza WAIT. Zobacz [przykłady, procedurę i narzędzie pomiarowe](../../../docs/produkcja/wideo/REGRESJE_SC07_SC10.md).
