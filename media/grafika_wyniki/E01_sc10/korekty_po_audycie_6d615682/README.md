@@ -1,6 +1,6 @@
 # ZERO E01 • Scena 10 „Zdrada”
 
-[Kontrola zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Tekst 34 po zmianie, nagranie i czas wymagają aktualizacji.
+[Aktualne porównanie szafki](POROWNANIE-v3.md) · [Historia zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Tekst 34 po zmianie, nagranie i czas wymagają aktualizacji.
 
 47 klatek do przeglądu w kolejności montażu. 45 początkowych i dwie końcowe. 36 korekt, jedno odzyskane zbliżenie (38) oraz 10 zachowanych oryginałów. Źródła i sumy kontrolne w [spisie](KLATKI.tsv).
 
@@ -84,7 +84,7 @@ Dla 08b KONIEC obowiązuje v2. Pary 08b i 35 czekają na odbiór właściciela p
 
 ### 20 · UJ11-18 START
 
-[![UJ11-18 START](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-18/v1/UJ11-18.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-18/v1/UJ11-18.png)
+[![UJ11-18 START](https://github.com/maciejsieracki/Zero/blob/6e14379e960c737949b687bdbd9df540c2b9965b/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-18/v3/UJ11-18.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/6e14379e960c737949b687bdbd9df540c2b9965b/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-18/v3/UJ11-18.png)
 
 ### 21 · UJ11-19 START
 
@@ -92,7 +92,7 @@ Dla 08b KONIEC obowiązuje v2. Pary 08b i 35 czekają na odbiór właściciela p
 
 ### 22 · UJ11-20 START
 
-[![UJ11-20 START](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v2/UJ11-20.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v2/UJ11-20.png)
+[![UJ11-20 START](https://github.com/maciejsieracki/Zero/blob/6e14379e960c737949b687bdbd9df540c2b9965b/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v3/UJ11-20.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/6e14379e960c737949b687bdbd9df540c2b9965b/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v3/UJ11-20.png)
 
 ### 23 · UJ11-21 START
 
@@ -104,7 +104,7 @@ Dla 08b KONIEC obowiązuje v2. Pary 08b i 35 czekają na odbiór właściciela p
 
 ### 25 · UJ11-23 START
 
-[![UJ11-23 START](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-23/v2/UJ11-23.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-23/v2/UJ11-23.png)
+[![UJ11-23 START](https://github.com/maciejsieracki/Zero/blob/6e14379e960c737949b687bdbd9df540c2b9965b/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-23/v3/UJ11-23.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/6e14379e960c737949b687bdbd9df540c2b9965b/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-23/v3/UJ11-23.png)
 
 ### 26 · UJ11-24 START
 

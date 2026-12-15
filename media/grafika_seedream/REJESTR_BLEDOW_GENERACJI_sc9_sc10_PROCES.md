@@ -99,3 +99,7 @@ Numery w pierwszej kolumnie odpowiadają [spisowi](../grafika_wyniki/E01_sc10/ko
 29 → 30 pozostaje do kontroli przed montażem. Na 29 widać jasny ślad i gwóźdź. Na 30 nie są czytelne. Przy podobnym ustawieniu drzwi karton wypada o ok. 4% szerokości kadru bardziej w lewo. Sprawdzić projekcję na wspólnych punktach. Porównać obrys śladu z ramką. Przy braku zgodności ograniczyć pole widzenia detalu 29. Zachować 30 jako wzorzec.
 
 25 → 26 wymaga porównania parapetu. W 26 przy firance widać pojemnik z dwiema łyżkami, w 25 go nie widać. Sprawdzić przesłonięcie i odtworzyć przedmiot przy braku przesłony. W 26 zmiany pikseli wychodzą poza szafkę. Odbiór dotyczy wyglądu szafki i pozy Marka. Nie potwierdzono identyczności tła.
+
+### SC10 · zabudowa kuchenna v3
+
+Na 20 zabrakło boku kredensu przy końcu blatu. Na 22 szeroki front sprawiał wrażenie podwójnego modułu. Na 25 między zabudową a kredensem było widać ścianę aż do podłogi. EVAL i FC potwierdziły styk w trzech wersjach v3. Na 20 front częściowo poza kadrem i różnice pikseli także poza lewym pasem. Na 25 przywrócono dwie łyżki, Vera częściowo zasłania układ szuflad kredensu. Obowiązuje jedna wąska szafka z szufladą i pojedynczymi drzwiczkami jak na 17, dosunięta do kredensu i zlewu. [Porównanie](../grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/POROWNANIE-v3.md).

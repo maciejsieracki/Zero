@@ -475,3 +475,5 @@ Stosować do wszystkich scen. Dla każdej kontroli wpisać TAK, NIE, NIEWIDOCZNE
 - [ ] **Tekst i dźwięk.** Porównaj dosłownie zatwierdzoną kwestię z kartą, scenopisem, nagraniem i napisami. Po zmianie słowa oznacz nagranie i czasy jako wymagające ponownej weryfikacji. Nie przenoś dawnego odbioru na nowy tekst.
 - [ ] **Odbiór po poprawce.** Ponownie porównaj oba styki i całą scenę dla zmienionego elementu. Dla retuszu lokalnego sprawdź obszar chroniony na tej samej bazie. EVAL i odrębny Final Control oceniają te same bajty. Zapisz rozbieżności, wersję, werdykt i dowód. Zweryfikuj odczyt Git, spis, ZIP i scenopis. Ruch i dźwięk odbierz oddzielnie na filmie.
 
+
+- [ ] **Styk i proporcje mebli.** Dla każdej pary sąsiadujących brył oznacz bezpośredni styk albo przerwę i jej szerokość względem sąsiedniego frontu. Porównaj krawędzie przy blacie i przy podłodze we wszystkich widokach. Uwzględnij perspektywę i różnice głębokości. Jeden front nie wystarcza do zaliczenia, jeśli jego szerokość sugeruje podwójny moduł. Gdy styk zasłania postać, odnotuj brak widoczności. Zmiana odstępu bez działania w scenie oznacza FAIL.
