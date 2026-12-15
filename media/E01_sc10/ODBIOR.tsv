@@ -22,12 +22,12 @@ UJ11-19	Wejście Very przerywa Marka. Zabezpiecz początek po IN, brak dodatkowe
 UJ11-20	Dopiero teraz obrót Marka, dłonie bez przenikania przez zlew.											
 UJ11-21	Przełknięcie zakończ przed 2,367 s. Cisza po odpowiedzi.											
 UJ11-22	Jedno skinienie, bez ruchu warg i zmiany wieku.											
-UJ11-23	Usta do 1,822 s. Dopiero potem wstanie i odejście za lewym krzesłem. Nie ucinać nóg.											
+UJ11-23	Usta do 1,822 s. Dopiero potem wstanie i odejście za lewym krzesłem. Bez dalszego kadrowania. Sprawdź ruch stóp przy wyjściu.											
 UJ11-24	Marek sam przy zlewie, bez odbicia wracającej Very. Plan szerszy niż 18.											
 UJ11-25	Warszawa nocą przez właściwe okno. Bez głosu i postaci.											
 UJ11-26	Później o kilka tygodni. Książka do otwartego pudła A. Trzy ramki w stanie początkowym.											
 UJ11-27	Tył zdjęcia do kamery, ramka trafia do pudła A. Sprawdź jego krawędź i stan ściany. Gwóźdź już pusty. Nie zdejmować drugi raz.											
-UJ11-28	Aga sama w progu. Udokumentuj elipsę, jeśli między 27 a 28 ubywa kolejna ramka.											
+UJ11-28	Aga sama w progu. Udokumentuj elipsę, jeśli między 27 a 28 ubywa kolejna ramka. Ukryć różnicę śladu i kartonu cięciem na próg, nie usuwać ramki z pudełka.											
 UJ11-29	Zdanie oznajmujące. Aga jeszcze stoi. Kontrola maski przy framudze.											
 UJ11-30	Krótkie Tak po polsku, pakowanie trwa. Użyć nowego dubla 015.											
 UJ11-31	Aga w progu, bez wcześniejszego podejścia.											
@@ -43,4 +43,4 @@ UJ11-40	Długa reakcja córki. Obie osoby pozostają w przypisanych pozycjach.
 UJ11-41	Cicho, pytająco. Bez dokładania odpowiedzi Very do tego planu.											
 UJ11-42	Pauza przed wymijającą odpowiedzią. Nie dopowiadać obietnicy powrotu.											
 UJ11-43	Cisza ma znaczenie, nie skracać automatycznie.											
-UJ11-44	Vera wraca do pakowania. Aga siedzi. Dwa pudła, jedna walizka. Wybrzmienie przed szpitalem.											
+UJ11-44	Vera wraca do pakowania. Aga siedzi. Dwa pudła, jedna walizka. Wybrzmienie przed szpitalem. Elipsa po 43. Sprawdzić docelowe cięcie do SC11 wg numeracji filmowej.											

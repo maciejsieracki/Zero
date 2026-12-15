@@ -1,6 +1,6 @@
 # ZERO E01 • Scena 10 „Zdrada”
 
-[Aktualne porównanie szafki](POROWNANIE-v3.md) · [Historia zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Tekst 34 po zmianie, nagranie i czas wymagają aktualizacji.
+**Wybór właściciela — 22 v2, 20 i 25 v3.** [Dokumentacja wideo](../../../E01_sc10/README.md) · [Historia szafki](POROWNANIE-v3.md) · [Historia zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Tekst 34 po zmianie, nagranie i czas wymagają aktualizacji.
 
 47 klatek do przeglądu w kolejności montażu. 45 początkowych i dwie końcowe. 36 korekt, jedno odzyskane zbliżenie (38) oraz 10 zachowanych oryginałów. Źródła i sumy kontrolne w [spisie](KLATKI.tsv).
 
@@ -92,7 +92,7 @@ Dla 08b KONIEC obowiązuje v2. Pary 08b i 35 czekają na odbiór właściciela p
 
 ### 22 · UJ11-20 START
 
-[![UJ11-20 START](https://github.com/maciejsieracki/Zero/blob/6e14379e960c737949b687bdbd9df540c2b9965b/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v3/UJ11-20.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/6e14379e960c737949b687bdbd9df540c2b9965b/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v3/UJ11-20.png)
+[![UJ11-20 START](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v2/UJ11-20.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v2/UJ11-20.png)
 
 ### 23 · UJ11-21 START
 

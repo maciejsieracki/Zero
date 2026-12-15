@@ -181,7 +181,7 @@ Efekty · garnek na podstawce (ok. 3,7 s), krzesło (ok. 4,2 i 5,5 s) — z klat
 Kontrola · Wyłączenie, ścierka, dwa uchwyty, trzy kroki, podstawka, odsunięcie krzesła i siad. Dwa końce. Kolejny plan — Seated Aga close-up.
 
 ```text
-Wide table and stove, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Release ladle into pot before turning control off by 0.8 s. Lift by both handles using dry cloth. Three steps. Set on trivet at 3.7 s. Pull chair and sit by END. Keep backpack fixed. No serving. No speech or talking mouth motion. Kitchen already mirrored, use as is. Reach the supplied END exactly through natural motion, no dissolve. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized pot contact and chair movement. No footsteps, voices, narration or music.
+Wide table and stove, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Release ladle into pot before turning control off by 0.8 s. Lift by both handles using dry cloth. Three steps. Set on trivet at 3.7 s. Place cloth to the right of pot. With right hand pull chair and sit by END. Keep backpack fixed. No serving. No speech or talking mouth motion. Kitchen already mirrored, use as is. Reach the supplied END exactly through natural motion, no dissolve. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized pot contact and chair movement. No footsteps, voices, narration or music.
 ```
 
 ## UJ11-09 · 4 s · PLAN
@@ -478,7 +478,7 @@ E01-P3-013 VERA „To ja wiem.” · usta lokalnie / głos w scenie 997–1822 /
 
 Efekty · krzesło po podłodze (ok. 3,0 s, z klatek); bez kroków.
 
-Kontrola · Usta do 1,822 s. Dopiero potem wstanie i odejście za lewym krzesłem. Nie ucinać nóg. Kolejny plan — Wider single on Marek.
+Kontrola · Usta do 1,822 s. Dopiero potem wstanie i odejście za lewym krzesłem. Bez dalszego kadrowania. Sprawdź ruch stóp przy wyjściu. Kolejny plan — Wider single on Marek.
 
 ```text
 Seated medium with exit lane, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera looks right. Both palms on table. Only after 2.5 s push back chair and rise by 3.5 s. Turn left by 4.5 s. Walk behind left chair, exit left by 7 s. Marek stays leaning back against sink throughout. Only VERA silently articulates the Polish timing cue “To ja wiem.” during 0.997–1.822 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Kitchen already mirrored, use as is. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized chair scrape. No footsteps, voices, narration or music. Mouth moves for 0.825 s including natural rests.
@@ -578,7 +578,7 @@ Bez kwestii słownej
 
 Efekty · pakowanie poza kadrem (cicho).
 
-Kontrola · Aga sama w progu. Udokumentuj elipsę, jeśli między 27 a 28 ubywa kolejna ramka. Kolejny plan — Waist-up doorway.
+Kontrola · Aga sama w progu. Udokumentuj elipsę, jeśli między 27 a 28 ubywa kolejna ramka. Ukryć różnicę śladu i kartonu cięciem na próg, nie usuwać ramki z pudełka. Kolejny plan — Waist-up doorway.
 
 ```text
 Full doorway reverse, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Aga holds at threshold with arms down, looking left. Door already fully open against right wall remains fixed. No step. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized faint offscreen packing. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.
@@ -858,12 +858,12 @@ Vera przez chwilę patrzy na córkę w milczeniu. Odwraca wzrok od Agi w dół k
 
 E01-P3-025 VERA „Zadzwonię, kiedy dojadę.” · usta lokalnie / głos w scenie 3003–4628 / 187170–188795
 
-Efekty · Tło miejsca, bez dodatkowego akcentu.
+Efekty · Cichy kontakt książki z pudłem po wypowiedzi.
 
 Kontrola · Pauza przed wymijającą odpowiedzią. Nie dopowiadać obietnicy powrotu. Kolejny plan — High side pair.
 
 ```text
-Reverse at desk, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera looks right until 1.5 s then looks down toward the visible box on screen right by 2.7 s. Reply looking away. At 4.9 s guide an existing book into place with right hand, no new object. Only VERA silently articulates the Polish timing cue “Zadzwonię, kiedy dojadę.” during 3.003–4.628 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Silent output. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 1.625 s including natural rests.
+Reverse at desk, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Vera looks right until 1.5 s then looks down toward the visible box on screen right by 2.7 s. Reply looking away. At 4.9 s guide an existing book into place with right hand, no new object. Only VERA silently articulates the Polish timing cue “Zadzwonię, kiedy dojadę.” during 3.003–4.628 s. Match jaw, lips, internal pauses and final syllable. Rest lips otherwise. Listeners silent. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only a soft book contact after the line. No voices or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving. Mouth moves for 1.625 s including natural rests.
 ```
 
 ## UJ11-43 · 4 s · PLAN
@@ -900,7 +900,7 @@ Bez kwestii słownej
 
 Efekty · Pakowanie cichnie do ciszy przed cięciem do szpitala w SC11. Bez muzyki.
 
-Kontrola · Vera wraca do pakowania. Aga siedzi. Dwa pudła, jedna walizka. Wybrzmienie przed szpitalem. Kolejny plan — SC11.
+Kontrola · Vera wraca do pakowania. Aga siedzi. Dwa pudła, jedna walizka. Wybrzmienie przed szpitalem. Elipsa po 43. Sprawdzić docelowe cięcie do SC11 wg numeracji filmowej. Kolejny plan — SC11.
 
 ```text
 Wide office release, locked camera, preserve the exact START camera height, subject height fraction and background blur at 1:1 with the supplied frame. Begin with fingers on spine. Take book by 2 s. Pivot and lean without stepping, place in A by 3.5 s. Reach toward next book without stretching arm. Aga remains seated. Let silence linger. No speech or talking mouth motion. Single continuous take. No cuts, zoom, mirrored layout, size change, extra people, fused hands, object drift, text or subtitles. Only synchronized packing fading to silence. No footsteps, voices, narration or music. Keep the open door stationary. Preserve the desk, boxes and seated or standing positions unless explicitly moving.

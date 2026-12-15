@@ -1,6 +1,6 @@
 # ZERO • E01 • Scena 10 „Zdrada”
 
-[Aktualne porównanie szafki](POROWNANIE-v3.md) · [Historia zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Tekst 34 po zmianie, nagranie i czas wymagają aktualizacji.
+**Wybór właściciela — 22 v2, 20 i 25 v3.** [Dokumentacja wideo](../../../E01_sc10/README.md) · [Historia szafki](POROWNANIE-v3.md) · [Historia zmian 21, 22, 25, 26 i 29](KONTROLA-v2.md) · Wersja do przeglądu. Tekst 34 po zmianie, nagranie i czas wymagają aktualizacji.
 
 Warszawa, 15 lat wcześniej. Scenopis do przeglądu 47 zdjęć w kolejności 45 ujęć. Podane czasy są liczone od początku sceny w montażu v4. Ruch i dźwięk opisują zamierzoną realizację. [Spis plików](KLATKI.tsv) · [Karty ujęć](../../../../docs/analiza/ZERO-ANALIZA-004-E01-SC10/UJECIA.md)
 
@@ -64,7 +64,7 @@ UJ11-06 START · 25,000–30,125 s
 
 [![UJ11-06 START](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-06_start_v3.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_seedream/E01_sc9_sc10/E01_SC10_UJ11-06_start_v3.png)
 
-Aga otwiera lodówkę prawą ręką. Na górze stoją kosz i pojemnik. Szuka czegoś do zjedzenia, mówi do matki swobodnie, jak po każdym długim dniu na uczelni. Vera pozostaje przy stole.
+Aga szerzej otwiera lodówkę bez zmiany chwytu. Na górze stoją kosz i pojemnik. Szuka czegoś do zjedzenia, mówi do matki swobodnie, jak po każdym długim dniu na uczelni. Vera pozostaje przy stole.
 
 > **Aga**  
 > „Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.”
@@ -235,7 +235,7 @@ Vera siedzi z dłońmi na pustym stole. Patrzy w prawo na Marka stojącego tyłe
 
 UJ11-20 START · 91,083–95,083 s
 
-[![UJ11-20 START](https://github.com/maciejsieracki/Zero/blob/6e14379e960c737949b687bdbd9df540c2b9965b/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v3/UJ11-20.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/6e14379e960c737949b687bdbd9df540c2b9965b/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v3/UJ11-20.png)
+[![UJ11-20 START](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v2/UJ11-20.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/b064fb188d4033caaaf43a3b4d2f52e6f8a2cb6f/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-20/v2/UJ11-20.png)
 
 Marek opiera dłonie na zlewie pod oknem. Po lewej widać wąską szafkę, kredens z ręcznikami i fragment stołu. Marek obraca się w stronę Very. Oboje milczą.
 
@@ -482,7 +482,7 @@ UJ11-42 START · 185,167–191,167 s
 
 [![UJ11-42 START](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-42/v1/UJ11-42.png?raw=true)](https://github.com/maciejsieracki/Zero/blob/ba0601cc11a3faa9be275b252c36a899770f2281/media/grafika_wyniki/E01_sc10/korekty_po_audycie_6d615682/UJ11-42/v1/UJ11-42.png)
 
-Vera przez chwilę patrzy na córkę w milczeniu. Obraca głowę i tułów w lewo, ku pudłu A. Dopiero wtedy odpowiada, już bez kontaktu wzrokowego. Prawą ręką wkłada książkę do pudła.
+Vera przez chwilę patrzy na córkę w milczeniu. Odwraca wzrok od Agi w dół ku pudłu A widocznemu po prawej. Dopiero wtedy odpowiada, już bez kontaktu wzrokowego. Prawą ręką wkłada książkę do pudła.
 
 > **Vera**  
 > „Zadzwonię, kiedy dojadę.”
