@@ -546,3 +546,7 @@ Wniosek ogólny: większość kosztów brała się z tego, że (1) geometria mie
 - Błędy generacji sc. 9–10 i błędy procesu agentów (BG-500…528): `media/grafika_seedream/REJESTR_BLEDOW_GENERACJI_sc9_sc10_PROCES.md`.
 - Lista kontrolna pisania kart ujęć i opisu dla generatora: `media/grafika_seedream/LISTA_KONTROLNA_KARTY_UJECIA.md`.
 - Wytyczne dla operatora, Evaluatora i orkiestratora (do wklejenia w prompt): `media/grafika_seedream/WYTYCZNE_AGENTOW_GRAFIKA.md`.
+
+## Obowiązkowa kontrola ciągłości po scenach 7–10
+
+Integralna część rejestru obejmuje przypadki R01–R16. Zachowaj ich odrębne identyfikatory przy raportowaniu. Zobacz [przykłady, procedurę i narzędzie pomiarowe](wideo/REGRESJE_SC07_SC10.md).
