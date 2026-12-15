@@ -1,5 +1,9 @@
 # P3 • 45 kart kontroli przed nagraniem
 
+**Aktualizacja właściciela SC10.** UJ11-32, K17 — „Jest projekt w Oslo. Dostałam dofinansowanie.” Poprzedni plik E01-P3-017.mp3 i czasy v4 są historyczne. Przed wideo wymagane nagranie nowego tekstu, pomiar i synchronizacja. Poniższe porównania ze starszym scenariuszem odnoszą się do poprzedniej wersji.
+
+W UJ11-19 i 20 Marek stoi twarzą do okna po lewej od baterii z dwoma pokrętłami. Firanka zajmuje lewą część szyby poniżej połowy. Od kredensu z ręcznikami do zlewu jest jeden moduł wg planszy 17 z szufladą z gałką nad pojedynczymi drzwiczkami. W UJ11-20 pokazać brzeg stołu bez fałszywej ściany. W UJ11-23 i 24 Marek opiera się tyłem o zlew. W UJ11-27 jak w 28 biurko stoi pod lewą ścianą, drzwi po prawej na prostopadłej ścianie. W 27 Aga jeszcze nie weszła.
+
 [Raport](RAPORT.md) · [Oś do sprawdzenia skryptem](os.csv) · [Pełna choreografia](../../produkcja/wideo/KARTY_UJEC_P3.md)
 
 Wszystkie czasy w sekundach. Czas sceny liczymy od początku montażu, lokalny od początku surowego klipu. OUT to granica wyłączna. Okna ust są celem dla generatora. Faktyczny ruch trzeba zmierzyć po realizacji. Opis kadru i dźwięku pochodzi z kart. W razie kolizji obowiązują pomiary v4 i zalecenia raportu.
@@ -284,7 +288,7 @@ Bez zrozumiałej kwestii dialogowej.
 
 **START** · baza K3 · klip 7 s · wykorzystać 0,000–7,000 s.
 
-plan średni Very przy stole (od kolan), KA bliżej, kamera STATYCZNA; na lewo od Very wolna podłoga za lewym krzesłem w stronę przejścia w tylnej ścianie. Jeden plan przez cały klip — bez najazdu i odjazdu. Sama w kadrze.
+plan średni Very przy stole (od kolan), KA bliżej, kamera STATYCZNA; na lewo od Very wolna podłoga za lewym krzesłem w stronę przejścia w tylnej ścianie. Jeden plan przez cały klip — bez najazdu i odjazdu. Przy prawej krawędzi widać Marka opartego tyłem o zlew przez całe ujęcie, jak w UJ11-24.
 
 **VERA** [E01-P3-013](../../../media/elevenlabs_nowe/E01/E01-P3-013.mp3) „To ja wiem.”
 
@@ -394,7 +398,7 @@ Usta lokalnie 0,988–1,959 s · mowa w scenie 138,280–139,251 s.
 
 plan średni Very przy biurku z wyższego kąta (widać pudło A), patrzy w pudło; książka w PRAWEJ ręce. Sama.
 
-**VERA** [E01-P3-017](../../../media/elevenlabs_nowe/E01/E01-P3-017.mp3) „Jest projekt w Oslo. Dostałam finansowanie.”
+**VERA** [E01-P3-017](../../../media/elevenlabs_nowe/E01/E01-P3-017.mp3) „Jest projekt w Oslo. Dostałam dofinansowanie.”
 
 Usta lokalnie 0,995–3,920 s · mowa w scenie 139,870–142,795 s.
 

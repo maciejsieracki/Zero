@@ -1,5 +1,9 @@
 # E01 — Blok P3 („Zdrada”, Warszawa, ok. 25 lat po przyjeździe): karty ujęć z rozpisaniem sekunda po sekundzie
 
+**Aktualizacja właściciela SC10.** UJ11-32, K17 — „Jest projekt w Oslo. Dostałam dofinansowanie.” Poprzedni plik E01-P3-017.mp3 i czasy v4 są historyczne. Przed wideo wymagane nagranie nowego tekstu, pomiar i synchronizacja. Poniższe porównania ze starszym scenariuszem odnoszą się do poprzedniej wersji.
+
+W UJ11-19 i 20 Marek stoi twarzą do okna po lewej od baterii z dwoma pokrętłami. Firanka zajmuje lewą część szyby poniżej połowy. Od kredensu z ręcznikami do zlewu jest jeden moduł wg planszy 17 z szufladą z gałką nad pojedynczymi drzwiczkami. W UJ11-20 pokazać brzeg stołu bez fałszywej ściany. W UJ11-23 i 24 Marek opiera się tyłem o zlew. W UJ11-27 jak w 28 biurko stoi pod lewą ścianą, drzwi po prawej na prostopadłej ścianie. W 27 Aga jeszcze nie weszła.
+
 Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
 sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
 
@@ -238,7 +242,7 @@ Ta podsekcja jest nadrzędna wobec sek. 0–7 tam, gdzie się różnią. Treść
 
 **2. Liczba osób w KLATCE STARTOWEJ (nie w całym klipie)** — w poleceniu „EXACTLY N people in the whole frame” liczymy osoby widoczne na klatce startowej; osoby wchodzące później do kadru opisuje tylko prompt wideo [K-03; B-006…B-008; ocena briefu sc. 7–8 r1 U3]. Różnice względem sek. 4:
    - UJ11-05: start **1** osoba (Vera; Aga jeszcze w korytarzyku za przejściem, wchodzi w 0–1,5 s); w klipie 2.
-   - UJ11-23: start 1 (Vera siedzi), koniec klipu 0 (wychodzi lewą krawędzią).
+   - UJ11-23: start 2 (Vera siedzi, Marek przy zlewie), koniec klipu 1 (Vera wychodzi lewą krawędzią, Marek zostaje).
    - UJ11-27: start 1 osoba, widoczne tylko dłonie Very (bez twarzy).
    - UJ11-25: 0 osób.
    - Pozostałe ujęcia: liczba jak w sek. 4 („Sama w kadrze” = 1; dwójki = 2; UJ11-02 = 2, Very nie ma).
@@ -622,7 +626,7 @@ muzyki i logo; przy mowie „one short line, mouth moves only about X s” i „
 
 ### UJ11-23 — „To ja wiem.”, wstaje i wychodzi (okno Very) — 7 s (zamiast 6)
 - **Kadr:** plan średni Very przy stole (od kolan), KA bliżej, kamera STATYCZNA; na lewo od Very wolna podłoga za
-  lewym krzesłem w stronę przejścia w tylnej ścianie. Jeden plan przez cały klip — bez najazdu i odjazdu. Sama w kadrze.
+  lewym krzesłem w stronę przejścia w tylnej ścianie. Jeden plan przez cały klip — bez najazdu i odjazdu. Przy prawej krawędzi widać Marka opartego tyłem o zlew przez całe ujęcie, jak w UJ11-24.
 - **Start:** siedzi, dłonie na blacie, patrzy w PRAWO.
 - **Sekunda po sekundzie:** 0–1,0 patrzy na Marka; 0,997–1,822 [KARTY-sc9-sc10-SYNC-01: było 1,00–1,87] **mówi**; 1,9–2,5 nieruchomo; 2,5–3,5 odpycha się dłońmi
   od blatu, krzesło odjeżdża do tyłu, w stronę kredensu, wstaje; 3,5–4,5 odwraca się w LEWO; 4,5–7,0 idzie 2–3

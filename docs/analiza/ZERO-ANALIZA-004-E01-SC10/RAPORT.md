@@ -1,5 +1,9 @@
 # E01 • Scena 10 „Zdrada” • analiza przed nagraniem
 
+**Aktualizacja właściciela SC10.** UJ11-32, K17 — „Jest projekt w Oslo. Dostałam dofinansowanie.” Poprzedni plik E01-P3-017.mp3 i czasy v4 są historyczne. Przed wideo wymagane nagranie nowego tekstu, pomiar i synchronizacja. Poniższe porównania ze starszym scenariuszem odnoszą się do poprzedniej wersji.
+
+W UJ11-19 i 20 Marek stoi twarzą do okna po lewej od baterii z dwoma pokrętłami. Firanka zajmuje lewą część szyby poniżej połowy. Od kredensu z ręcznikami do zlewu jest jeden moduł wg planszy 17 z szufladą z gałką nad pojedynczymi drzwiczkami. W UJ11-20 pokazać brzeg stołu bez fałszywej ściany. W UJ11-23 i 24 Marek opiera się tyłem o zlew. W UJ11-27 jak w 28 biurko stoi pod lewą ścianą, drzwi po prawej na prostopadłej ścianie. W 27 Aga jeszcze nie weszła.
+
 [45 kart kontroli](UJECIA.md) · [Oś montażowa](os.csv) · [Procedura](../../../.agents/skills/zero-analiza-scenariusza/SKILL.md) · [Mapa źródeł i zasad](../../../.agents/skills/zero-analiza-scenariusza/references/zero.md) · [Pakiet skilla](zero-analiza-scenariusza.zip)
 
 **Decyzja — przygotować poprawione karty i zamknąć wybór referencji przed zleceniem wideo.** Oś dialogów v4 nadaje się do planowania. Otwarte pozostają zgodność ruchu z mową, geometria gabinetu oraz komplet wejść do generatora. Nie badano gotowego filmu.

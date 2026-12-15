@@ -1,5 +1,7 @@
 # Rejestr błędów E01 — wszystkie błędy obrazu, wideo, audio, montażu i procesu
 
+**SC10** · [Historia błędów i decyzji dla 47 plansz](../../media/grafika_seedream/REJESTR_BLEDOW_GENERACJI_sc9_sc10_PROCES.md#sc10-47) · [Obowiązkowa kontrola przed wideo](../../media/grafika_brief/INSTRUKCJA_WERYFIKACJI_ZDJEC.md#sc-continuity). Przy ponownej ocenie stosować najnowszą decyzję dla danego wariantu.
+
 Stan: 2026-12-07. Źródła: wszystkie wiadomości właściciela z sesji produkcji E01 (bezpośrednie i kolejkowane, ok. 570), odpowiedzi ABC, `autobot/DECYZJE.md` (ECHO), `docs/produkcja/wideo/INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (§0–§19), pliki `REGENERACJA_sceny_*.md`, karty ujęć (`KARTY_UJEC_*`).
 
 **Numeracja scen:** nowa (kolejność w filmie) z dawną w nawiasie kwadratowym, wg `NUMERACJA_SCEN_E01.md`. Uwaga: prefiks `UJ3-` występuje w sc. 1 (`media/scena3`, Oslo) i w sc. 5 (`media/blokP1`, gabinet Dąbrowskiego) — zawsze podawaj folder.

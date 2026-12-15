@@ -1,5 +1,9 @@
 # ZERO — E01 ADAM — SCENA P3 / BLOK PRZESZLOSCI P3 — podzial na ujecia (UJ11)
 
+**Aktualizacja właściciela SC10.** UJ11-32, K17 — „Jest projekt w Oslo. Dostałam dofinansowanie.” Poprzedni plik E01-P3-017.mp3 i czasy v4 są historyczne. Przed wideo wymagane nagranie nowego tekstu, pomiar i synchronizacja. Poniższe porównania ze starszym scenariuszem odnoszą się do poprzedniej wersji.
+
+W UJ11-19 i 20 Marek stoi twarzą do okna po lewej od baterii z dwoma pokrętłami. Firanka zajmuje lewą część szyby poniżej połowy. Od kredensu z ręcznikami do zlewu jest jeden moduł wg planszy 17 z szufladą z gałką nad pojedynczymi drzwiczkami. W UJ11-20 pokazać brzeg stołu bez fałszywej ściany. W UJ11-23 i 24 Marek opiera się tyłem o zlew. W UJ11-27 jak w 28 biurko stoi pod lewą ścianą, drzwi po prawej na prostopadłej ścianie. W 27 Aga jeszcze nie weszła.
+
 > **Nota (ZERO-E01-UJECIA-014, 2026-12-07):** w filmie: scena 10. Obowiązuje karta `docs/produkcja/wideo/KARTY_UJEC_P3.md`, sek. A0 (przegląd po scenach 0–6 i T−10: GPT do obrazów, pełna sala, rekwizyty, czasy mowy z pomiaru, muzyka Q18 B, ECHO-111) — przy sprzeczności z tym planem rozstrzyga karta [`DECYZJE_karty_ujec.md`; ECHO-141, ECHO-171, ECHO-180, ECHO-182, ECHO-201].
 
 Temat: ZERO-UJECIA-010-blok-p3 (ECHO-044). Rola: Operator, runda 2 z 3 (model Sonnet 5.5, ECHO-042). Data: 2026-11-28 (data zlecenia); zrodla i hashe sprawdzone 2026-12-03.
@@ -117,7 +121,7 @@ Podstawa kontroli pelnosci. Kolumna "Ujecie" wskazuje, gdzie pozycja trafia w se
 | K14 | 711-712 | AGA: "Naprawdę wyjeżdżasz." (ECHO-319; było: po norwesku -- napisy polskie) | UJ11-29 |
 | K15 | 714-715 | VERA (nie przerywając pakowania): "Tak." (ECHO-319; było: po norwesku) | UJ11-30 |
 | K16 | 717-718 | AGA: "Do Norwegii." | UJ11-31 |
-| K17 | 720-721 | VERA: "Jest projekt w Oslo. Dostałam finansowanie." | UJ11-32 |
+| K17 | 720-721 | VERA: "Jest projekt w Oslo. Dostałam dofinansowanie." | UJ11-32 |
 | K18 | 723-724 | AGA (po chwili): "To nie dlatego." | UJ11-33 |
 | Z27 | 726 | "Vera zatrzymuje się. Patrzy na córkę." | UJ11-34 |
 | K19 | 728-729 | VERA: "Nie tylko dlatego." | UJ11-34 |
@@ -225,7 +229,7 @@ Kwestie: PL = kanon doslowny (SCEN); EN = PROPOZYCJA (ECHO-003; brzmienie angiel
 | UJ11-29 | Aga w drzwiach mowi do matki; po polsku, bez napisow (ECHO-319; bylo w SCEN "po norwesku -- napisy polskie", L711-L712) | K14 AGA: PL "Naprawdę wyjeżdżasz." EN: "You're really leaving." (ECHO-003; jezyk klipu: polski, ECHO-319) | pakowanie trwa |
 | UJ11-30 | Vera odpowiada, nie przerywajac pakowania (SCEN L714-L715) | K15 VERA (nie przerywając pakowania; po polsku, ECHO-319): PL "Tak." EN: "Yes." | odglos pakowania ciagle w tle |
 | UJ11-31 | Aga pyta w drzwiach (SCEN L717-L718) | K16 AGA: PL "Do Norwegii." EN: "To Norway." | pakowanie ciszej |
-| UJ11-32 | Vera mowi rowno, kladac ksiazke do pudelka (SCEN L720-L721; BEAT 23) | K17 VERA: PL "Jest projekt w Oslo. Dostałam finansowanie." EN: "There's a project in Oslo. I got funding." | stuk ksiazki o dno pudelka (PROPOZYCJA) |
+| UJ11-32 | Vera mowi rowno, kladac ksiazke do pudelka (SCEN L720-L721; BEAT 23) | K17 VERA: PL "Jest projekt w Oslo. Dostałam dofinansowanie." EN: "There's a project in Oslo. I got funding." | stuk ksiazki o dno pudelka (PROPOZYCJA) |
 | UJ11-33 | Aga po chwili, wprost (SCEN L723-L724; BEAT 24) | K18 AGA (po chwili): PL "To nie dlatego." EN: "That's not why." | cisza, pakowanie ustaje |
 | UJ11-34 | Vera zatrzymuje sie, patrzy na corke i mowi (SCEN L726-L729; BEAT 25) | K19 VERA: PL "Nie tylko dlatego." EN: "Not only because of that." | cisza po zatrzymaniu rak |
 | UJ11-35 | Aga podchodzi i siada na krzesle przy biurku (SCEN L731) | brak kwestii | kroki, krzeslo |
@@ -334,7 +338,7 @@ Przejscie wyjsciowe = z danego ujecia do nastepnego. "Ciecie twarde, 0 s" bez oz
 | K14 | Jezyk: polski, bez napisow (ECHO-319; bylo wg SCEN L711: norweski, napisy PL); tempo 2,5 slowa/s, cicho, bez nacisku; akcent na "Naprawdę"; stwierdzenie, nie pytanie (kanon: kropka). Okno t=1,0-2,2 s | Aga, miekki, nizszy niz w kuchni (PR), jezyk klipu: polski (ECHO-319) | stwierdza fakt, ktory widzi (pakowanie); skad Aga o wyjezdzie wie: BRAK DANYCH w SCEN; POD: BRAK DANYCH; SCEN L709 "Patrzy" | Aga w drzwiach gabinetu, Vera pakuje (SCEN L709-L714) |
 | K15 | Polski (ECHO-319; bylo wg SCEN L714: "po norwesku, nie przerywając pakowania"); tempo 2,5 slowa/s; 1 slowo, krotko, opadajaco; bez wzroku na Age. Okno t=0,5-0,9 s | Vera, niski, rowny; jezyk klipu: polski (ECHO-319) | Rzeczowosc zamiast odpowiedzi osobistej; SCEN L706-L707 "spokojnie, metodycznie"; POD: BRAK DANYCH | Rece pakuja (SCEN L714) |
 | K16 | Polski (ECHO-319; bylo: norweski wg kontekstu SCEN L711-L718); tempo 2,5; 2 slowa; akcent na "Norwegii"; opadajaco z lekka niedowierzajaca nuta (PR). Okno t=0,5-1,3 s | Aga, cichy, mlody; jezyk klipu: polski (ECHO-319) | Aga rejestruje skale decyzji; POD: BRAK DANYCH; ROZP U7 6-9 | Aga nadal w drzwiach (SCEN L731: siada po K19) |
-| K17 | PL: 2,5 slowa/s; rowno, rzeczowo; akcent na "Oslo" i "finansowanie"; pauza 0,3 s po 1. zdaniu; opadajaco. Okno t=0,5-3,7 s | Vera, niski, rowny, bez tonu usprawiedliwienia (BEAT 23 "Mówi równo") | Podaje powod oficjalny, ktory nie jest calym powodem (SCEN L728 "Nie tylko dlatego"); POD: BRAK DANYCH | Vera kladzie ksiazke do pudelka (BEAT 23) |
+| K17 | PL: 2,5 slowa/s; rowno, rzeczowo; akcent na "Oslo" i "dofinansowanie"; pauza 0,3 s po 1. zdaniu; opadajaco. Okno t=0,5-3,7 s | Vera, niski, rowny, bez tonu usprawiedliwienia (BEAT 23 "Mówi równo") | Podaje powod oficjalny, ktory nie jest calym powodem (SCEN L728 "Nie tylko dlatego"); POD: BRAK DANYCH | Vera kladzie ksiazke do pudelka (BEAT 23) |
 | K18 | PL: 2,5 slowa/s; po chwili ciszy (SCEN L723 "(po chwili)"); wprost, bez nacisku; akcent na "nie". Okno t=1,5-2,7 s | Aga, cichy, stanowczy (BEAT 24 "wprost") | Aga nie przyjmuje oficjalnego powodu (BEAT 24 "wprost"); skad wie o zdradzie: BRAK DANYCH (LK-04), interpretacja "wie lub czuje" na podstawie K20 (SCEN L733-L735) to PR; POD: BRAK DANYCH | Vera dalej pakuje, potem sie zatrzyma |
 | K19 | PL: 2,5 slowa/s; wolno, uczciwie; akcent na "tylko"; wdech przed (PR); opadajaco. Okno t=1,5-3,5 s | Vera, niski, szczery, mniej chlodny niz K17 (BEAT 25 "Uczciwie, bez uciekania od wzroku") | Przyznanie, ze jest drugi powod, bez nazwania go; SCEN L726 "Vera zatrzymuje się. Patrzy na córkę."; POD: BRAK DANYCH | Vera zatrzymana, patrzy na Age |
 | K20 | PL: 2,5 slowa/s, 10 slow (PL) 19 (EN); lekko podniesiony glos (BEAT 26) i narastajacy: "Nie musisz uciekać." (akcent na "uciekać"), pauza 0,5 s, "To ty powinnaś zostać." (akcent na "ty"), pauza 0,5 s, "On powinien wyjść." (akcent na "On"), glos opada; oddech przed 2. i 3. zdaniem (PR). Okno t=0,5-8,1 s | Aga, jasniejszy niz w K14-K19, rejestr wyzszy, stanowczy | Gniew i lojalnosc wobec matki; SCEN L733-L735; BEAT 26 "lekko podniesionym głosem"; POD: BRAK DANYCH (RZ-18) | Aga siedzi na krzesle przy biurku, patrzy na matke |

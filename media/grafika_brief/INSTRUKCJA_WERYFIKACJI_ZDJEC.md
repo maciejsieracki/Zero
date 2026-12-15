@@ -1,5 +1,7 @@
 # Image verification instructions: E01 scenes 7 and 8 (AutoBot method)
 
+[Obowiązkowa kontrola ciągłości dla wszystkich scen E01](#sc-continuity) obowiązuje także poza scenami 7 i 8.
+
 **Dla właściciela (PL):** ten plik czyta zewnętrzny czat-weryfikator. Po każdym wygenerowanym obrazie scen 7–8 wklej mu ten plik (albo link raw) i obraz; czat sprawdza obraz od zera wobec bloku z briefu i referencji, tak jak nasi Evaluatorzy, i zwraca werdykt PASS / PASS-WITH-NOTES / FAIL z gotową poprawką do wklejenia generatorowi. Sam niczego nie poprawia. Kontrola zewnętrzna jest tylko etapem wstępnym; akceptacja wymaga niezależnej weryfikacji po stronie Claude i odrębnego Final Control. Limit: 5 ocenionych przebiegów na klatkę, potem BLOCK i pytanie do właściciela (ECHO-215). Każdy punkt listy ma źródło w repozytorium (ID z rejestru błędów `B-nnn`, z checklist `K-/G-/KK-`, decyzje `ECHO-nnn`). Pozycje bez źródła są oznaczone „(proposal, no source)”. Tabela pokrycia źródeł jest w Dodatku A.
 
 ---
@@ -452,3 +454,24 @@ Covered: **66 of 66** (55 original + 11 supplementary), three original items par
 - Kitchen wide shots require Wera at the stove while Aga runs in and while Marek lifts her. Reject the old UJ8-28 still without Wera. Compare head against fridge top AND feet against floor, shoulder width, oven front, pot, lid, spoon and hand. Use the same angle or align fixed landmarks first. Record allowed occlusions and entry/exit actions.
 - For a local defect retain the source, donor, mask, exact prompt and parameters. Check unchanged pixels outside a strict mask on the lossless master. For a wrong wall, missing character or impossible pose rebuild from a verified reference. Inspect the entire result again, including hands and edges.
 - Attach annotated evidence of location, defect, repair and acceptance test. Independent evaluation and separate Final Control review identical bytes. A still approval does not certify motion. Track publication and independent Video acceptance separately. See [editing checks §21](../../docs/produkcja/wideo/INSTRUKCJA_unikanie_bledow_generowania_wideo.md#sc7-qc).
+
+
+<a id="sc-continuity"></a>
+
+
+## Obowiązkowa kontrola ciągłości zdjęć przed przekazaniem do wideo
+
+Stosować do wszystkich scen. Dla każdej kontroli wpisać TAK, NIE, NIEWIDOCZNE albo NIE DOTYCZY, identyfikator wzorca i dowód z obrazu. NIE oznacza FAIL. NIEWIDOCZNE nie potwierdza zgodności. Jeśli zasłonięty element jest potrzebny do rozstrzygnięcia, wstrzymać odbiór do uzyskania innego kąta lub właściwej klatki. NIE DOTYCZY wymaga uzasadnienia.
+
+- [ ] **Tożsamość kadru.** Zestaw numer planszy, ID ujęcia, START/KONIEC, wariant i SHA-256. Rozdziel opis poprzedniego błędu od oczekiwanego stanu. Sprawdź najnowszą uwagę właściciela przed starszą kartą. Zapamiętaj wyjątki tylko w ich zatwierdzonym zakresie.
+- [ ] **Źródła.** Otwórz oryginał, plan ogólny tej samej fazy akcji, wzorzec detalu oraz najbliższe obrazy przed i po. Przy kontrplanie dodaj widok z drugiej osi. Dla pary START/KONIEC porównaj oba końce. Obejrzyj cały obraz i detale w powiększeniu 1:1.
+- [ ] **Rzut pomieszczenia.** Przypisz do ścian okna, drzwi, zlew, regały i biurko. Sprawdź ściany prostopadłe, narożniki, osie i odległości od przejść. Zmiana kamery może zmienić projekcję, ale nie może przenieść mebla na inną ścianę. Brak widocznej krawędzi kadru nie upoważnia do domalowania ściany.
+- [ ] **Budowa wyposażenia.** Zapisz kolejność modułów między dwoma stałymi punktami. Porównaj liczbę i szerokość frontów, szuflad, półek, gałek, zawiasów, pokręteł, kształt i wysokość blatu. Porównaj mebel także od góry do dołu.
+- [ ] **Okna i drzwi.** Osobno sprawdź stronę zawiasów, klamkę, szczelinę, kąt otwarcia, zasłony i stopień odsłonięcia szyby względem ramy. Przy innym kącie używaj podziałów okna, a nie odsetka szerokości kadru. Skontroluj noc, światła i odbicia.
+- [ ] **Obsada i widoczność.** Dla każdej postaci zapisz pozycję względem mebla, stronę stałego punktu, kierunek tułowia, pozycję stojącą lub siedzącą i miejsce dłoni. Widoczny fragment stanowiska zajętego przez człowieka musi zawierać adekwatną część sylwetki albo wiarygodną przesłonę. Zbliżenie może pominąć stanowisko w całości. Nie usuwaj osoby z widocznego miejsca.
+- [ ] **Anatomia i gra.** Porównaj wiek, twarz, fryzurę, strój, skalę, linię spojrzenia, usta przed pierwszą sylabą, dłonie, palce i nogi. Prześledź każdą kończynę do tułowia. Sprawdź podparcie i stronę chwytu.
+- [ ] **Stan przedmiotów.** Policz przedmioty i sprawdź ich kontur, materiał, kolor, uchwyty, zawartość, wzajemne przesłanianie i położenie. Uwzględnij pozostawiony ślad po zabraniu przedmiotu. Każda zmiana stanu wymaga akcji albo udokumentowanego skoku czasu. Odróżnij metalowy trzonek od rękojeści i perspektywę od zmiany kształtu.
+- [ ] **Wykonalność ruchu.** Sprawdź zasięg dłoni, trasę nóg, wolną przestrzeń na obrót, odsunięcie krzesła i ruch skrzydła drzwi. START musi poprzedzać pierwszą akcję. Nie zmieniaj choreografii, by usprawiedliwić błędny kadr.
+- [ ] **Tekst i dźwięk.** Porównaj dosłownie zatwierdzoną kwestię z kartą, scenopisem, nagraniem i napisami. Po zmianie słowa oznacz nagranie i czasy jako wymagające ponownej weryfikacji. Nie przenoś dawnego odbioru na nowy tekst.
+- [ ] **Odbiór po poprawce.** Ponownie porównaj oba styki i całą scenę dla zmienionego elementu. Dla retuszu lokalnego sprawdź obszar chroniony na tej samej bazie. EVAL i odrębny Final Control oceniają te same bajty. Zapisz rozbieżności, wersję, werdykt i dowód. Zweryfikuj odczyt Git, spis, ZIP i scenopis. Ruch i dźwięk odbierz oddzielnie na filmie.
+

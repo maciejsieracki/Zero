@@ -1572,7 +1572,7 @@ AGA stoi w drzwiach. Patrzy.
   Do Norwegii.
 
   VERA
-  Jest projekt w Oslo. Dostałam finansowanie.
+  Jest projekt w Oslo. Dostałam dofinansowanie.
 
   AGA (po chwili)
   To nie dlatego.
