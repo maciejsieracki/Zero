@@ -4,7 +4,7 @@
 
 [MP3](Vera-017.mp3) · [W rozmowie](Oslo-preview.mp3) · [Źródło montażowe](../elevenlabs_nowe/E01/E01-P3-017_v3.flac) · [Dialog v5](../audio_scen/E01/E01_SCENA10_dialog_v5.flac) · [Oś](../audio_scen/E01/E01_SCENA10_dialog_os_v5.json)
 
-Jeden dubel ElevenLabs, Luiza P3, eleven_v4, pl, stability 0,5 i similarity 0,75. Wykonanie 7ecd1de2f0c0886ef2b65997cdda2578aae4725f. Surowy MP3 v2 powtarza pierwsze „Jest”. Wykluczyć go z montażu. Wycięto 460 ms do przerwy, zastosowano łagodne wejście i wyjście 5 ms, tempo i wysokość bez zmian. Nie ponawiano syntezy. Brak potwierdzonej liczby pobranych kredytów. EVAL i FC potwierdziły wymowę na odsłuchu.
+Jeden dubel ElevenLabs, Luiza P3, eleven_v4, pl, stability 0,5 i similarity 0,75. Wykonanie 7ecd1de2f0c0886ef2b65997cdda2578aae4725f. Surowy MP3 v2 powtarza pierwsze „Jest”. Wykluczyć go z montażu. Wycięto 460 ms do przerwy, zastosowano łagodne wejście i wyjście 5 ms, tempo i wysokość bez zmian. Nie ponawiano syntezy. [GitHub Actions](https://github.com/maciejsieracki/Zero/actions/runs/49624773473) potwierdził HTTP 200 i wartość character-cost równą 34. EVAL i FC potwierdziły wymowę na odsłuchu.
 
 | Pomiar | Zdanie 1 | Zdanie 2 |
 |---|---|---|
