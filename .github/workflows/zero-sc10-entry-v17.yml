@@ -1,0 +1,48 @@
+name: ZERO SC10 entry-v17
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-entry-v17.yml']
+permissions:
+  contents: write
+jobs:
+  run:
+    if: github.event.before == '31ab5911a6a78a96afe0cfabf65fd6b7d1eb77f0' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          KEY: ${{ secrets.BYTEPLUS }}
+        run: |
+          curl --retry 3 -fsSL "https://raw.githubusercontent.com/maciejsieracki/Zero/9d4bd4d225aa37a941a4f06103d91584468a1bfe/media/E01_sc10/montaz/SCENA10_v16.mp4?raw=true" -o ZERO_SCENA10_v16.mp4
+          echo '4bc52cb3c2bfae91e250c906a837b1499570bdea6fd26764814d7049f6db0dd2  ZERO_SCENA10_v16.mp4' | sha256sum -c
+          python3 -m pip install imageio-ffmpeg==0.6.0
+          "$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" -v error -ss 136.916667 -i ZERO_SCENA10_v16.mp4 -frames:v 1 first.png
+          python3 - <<'PY'
+          import json,base64,os,http.client,hashlib,time,urllib.request,re
+          def put(n,data):
+           c=http.client.HTTPSConnection('api.github.com',timeout=120)
+           c.request('PUT','/repos/maciejsieracki/Zero/contents/media/E01_sc10/montaz/'+n,json.dumps(dict(message='SC10 • '+n,branch='claude/friendly-franklin-mn4e88',content=base64.b64encode(data).decode())),{'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'ZERO','Content-Type':'application/json'})
+           r=c.getresponse();print(r.status,r.read()[:130]);assert r.status==201
+          data=open('first.png','rb').read()
+          content=[dict(type='text',text="Strictly static tripod shot matching this first frame. Absolutely fixed straight walls, desk, box, books, chair, floor and door throughout. Young Polish woman age 20 with straight chin-length dark brown bob, loose plain taupe grey crewneck sweater, blue jeans and white sneakers walks in from behind the open door on right and stops exactly at threshold facing us, concerned and silent. In foreground older woman's two hands slowly lower the wooden picture frame down out of shot during the last second. No camera movement, no zoom, no perspective changes, no furniture movement, no cuts. Soft footsteps only, no voices, no music, no captions."),dict(type='image_url',role='first_frame',image_url=dict(url='data:image/png;base64,'+base64.b64encode(data).decode()))]
+          def ark(path='',body=None):
+           c=http.client.HTTPSConnection('ark.ap-southeast.bytepluses.com',timeout=90)
+           c.request('POST' if body else 'GET','/api/v3/contents/generations/tasks'+path,json.dumps(body) if body else None,{'Authorization':'Bearer '+os.environ['KEY'].strip(),'Content-Type':'application/json'})
+           r=c.getresponse();print(r.status,flush=True);assert r.status in (200,201)
+           return json.loads(r.read())
+          task=ark(body=dict(model='dreamina-seedance-2-5-flash-261115',duration=4,resolution='480p',content=content,generate_audio=True,watermark=False))['id']
+          assert re.fullmatch('[a-zA-Z0-9_-]+',task)
+          print(task,flush=True)
+          for _ in range(120):
+           time.sleep(10)
+           info=ark('/'+task)
+           if info['status']=='succeeded':break
+           assert info['status'] in ('queued','running')
+          else:raise TimeoutError()
+          data=urllib.request.urlopen(info['content']['video_url']).read()
+          assert data[4:8]==b'ftyp'
+          open('aga.mp4','wb').write(data)
+          print(info['usage'])
+          put('entry-v17.mp4',data)
+          PY
