@@ -1,0 +1,48 @@
+name: ZERO SC10 sync v8
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-sync-v8.yml']
+permissions:
+  contents: write
+jobs:
+  cut:
+    if: github.event.before == 'c861dc4bcd9ae91bb8a7d48206250bd2e41fd5f3' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - run: python3 -m pip install imageio-ffmpeg==0.6.0 numpy
+      - run: |
+          ln -s "$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" ffmpeg
+          export PATH="$PWD:$PATH"
+          curl -fsSL "https://raw.githubusercontent.com/maciejsieracki/Zero/c861dc4bcd9ae91bb8a7d48206250bd2e41fd5f3/media/E01_sc10/montaz/SCENA10_wideo_audio_v7.mp4" -o git7.mp4
+          echo 'd04ba475530fca3389ba6e4854f276bd221ddeeb750c10105ca9339ff01ad9d5  git7.mp4' | sha256sum -c
+          python3 - <<'PY'
+          import subprocess as s, numpy as np
+          f='git7.mp4'
+          def ff(*a):return s.check_output(['ffmpeg','-v','error','-y',*a])
+          with open('parts8.txt','w') as w:
+           for a,b,pts in [(0,2428,None),(2428,2596,[(0,0),(81,83),(94,93),(104,101),(167,167)]),(2596,3496,None),(3496,3647,[(0,0),(5,3),(37,31),(47,64),(78,102),(122,122),(150,150)]),(3647,3767,None),(3767,3887,[(0,0),(62,48),(73,59),(76,74),(94,108),(119,119)]),(3887,4974,None)]:
+            p='s8_'+str(a)+'.mp4'
+            args=['-ss','%.6f'%(a/24),'-i',f,'-map','0:v','-frames:v',str(b-a)]
+            if pts:
+             data=ff(*args,'-pix_fmt','yuv420p','-f','rawvideo','-')
+             x=np.frombuffer(data,np.uint8).reshape((b-a,854*720))
+             ids=np.interp(np.arange(b-a),*zip(*pts)).round().astype(int)
+             s.run(['ffmpeg','-v','error','-y','-f','rawvideo','-s','854x480','-pix_fmt','yuv420p','-r','24','-i','-','-c:v','libx264','-preset','veryfast','-crf','13','-video_track_timescale','12288',p],input=x[ids].tobytes(),check=True)
+            else:ff(*args,'-c:v','copy',p)
+            print('file',p,file=w)
+            print('duration',(b-a)/24,file=w)
+          o='SCENA10_wideo_audio_v8.mp4'
+          ff('-f','concat','-safe','0','-i','parts8.txt','-i',f,'-map','0:v','-map','1:a','-c','copy','-movflags','+faststart',o)
+          ff('-i',o,'-f','null','-')
+          PY
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import http.client,base64,os,json
+          n='SCENA10_wideo_audio_v8.mp4'
+          c=http.client.HTTPSConnection('api.github.com',timeout=120)
+          c.request('PUT','/repos/maciejsieracki/Zero/contents/media/E01_sc10/montaz/'+n,json.dumps(dict(message='SC10 v8 • 21 32 34',branch='claude/friendly-franklin-mn4e88',content=base64.b64encode(open(n,'rb').read()).decode())),{'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'ZERO','Content-Type':'application/json'})
+          r=c.getresponse();print(r.status,r.read()[:160]);assert r.status==201
+          PY
