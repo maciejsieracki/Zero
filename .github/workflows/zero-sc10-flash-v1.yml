@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   render:
-    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '20ab3aef6f7b4b6e637375072d9d7e7e5b8cb54a' && github.run_attempt == 1
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'baa68df26f9df3876012c1b1a1fbe96e9e7643ee' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
@@ -69,7 +69,7 @@ jobs:
               assert sha(data)==f["sha256"]
               Path(f["sha256"]).write_bytes(data)
           with cf.ThreadPoolExecutor(5) as pool:list(pool.map(prep,[f for c in jobs for f in c["frames"]]))
-          call("api.github.com",repo+"/git/refs",{"ref":"refs/tags/zero-sc10-reserved-v2","sha":pin})
+          call("api.github.com",repo+"/git/refs",{"ref":"refs/tags/zero-sc10-reserved-v3","sha":pin})
           lock=threading.Lock()
           used=0
           stop=threading.Event()
@@ -97,7 +97,7 @@ jobs:
                       used+=sec*70000
                   rec.update(status="sending")
                   record()
-                  task=call(ark,api,dict(model=model,content=content,resolution="480p",ratio="16:9",duration=sec,watermark=False,generate_audio=c["generate_audio"]))["id"]
+                  task=call(ark,api,dict(model=model,content=content,resolution="480p",duration=sec,watermark=False,generate_audio=c["generate_audio"]))["id"]
                   assert re.fullmatch("[a-zA-Z0-9_-]+",task)
                   rec.update(id=task,status="submitted")
                   record()
@@ -129,7 +129,7 @@ jobs:
           if (out/(jobs[0]["id"]+".mp4")).exists():
               with cf.ThreadPoolExecutor(4) as pool:list(pool.map(render,jobs[1:]))
           report=[json.loads(f.read_text()) for f in sorted(out.glob("*.json"))]
-          save("raport2.json",json.dumps(report,indent=2).encode())
+          save("raport3.json",json.dumps(report,indent=2).encode())
           assert len(report)==45 and all(r.get("sha256") and not r.get("error") for r in report)
           PY
       - uses: actions/upload-artifact@v4
