@@ -1304,7 +1304,7 @@ Chwila ciszy. On odwraca się. Ich twarze blisko.
 Coś jest w tej ciszy -- nie po raz pierwszy, widz to czuje.
 Ale ani jedno, ani drugie nie robi nic.
 
-Marek wstaje. Zbiera papiery.
+Marek wstaje. Zbiera papiery przy tym samym szarym biurku.
 
   DĄBROWSKI
   Jest późno. Jutro o ósmej mamy radę wydziału.
@@ -1312,7 +1312,7 @@ Marek wstaje. Zbiera papiery.
   VERA
   Będę na ósmą. Dobranoc.
 
-Wychodzi. On patrzy za nią przez chwilę.
+Vera wychodzi. Marek przez chwilę patrzy na puste drzwi.
 Potem patrzy na tablicę. Na dwa kolory pisma.
 
 
@@ -1330,9 +1330,10 @@ z codziennością i nie pamięta początku.
   Na twoim biurku, pod czerwonym segregatorem.
 
   DĄBROWSKI
-  Pod czerwonym. (wstaje, idzie) Już wiem.
+  Pod czerwonym. (jeszcze przy stole) Już wiem.
 
-Z pokoju: AGA (mała, może 4-5 lat) wybiega do kuchni.
+Aga (4–5 lat) przybiega z pokoju do Very. Słychać kroki.
+Vera cały czas miesza w garnku. Marek zostaje przy stole.
 
   AGA (po polsku)
   Mamma! Pappa powiedział, że możemy jutro do parku!
@@ -1340,14 +1341,17 @@ Z pokoju: AGA (mała, może 4-5 lat) wybiega do kuchni.
   VERA (po polsku, automatycznie, bez zastanowienia)
   Powiedział? To znaczy, że idziemy.
 
-  AGA (do Marka, który wraca z wydrukiem)
-  Pappaaaaa. Jutro park?
+  AGA (odwraca się do Marka, wyraźnie, z nadzieją)
+  Tata, jutro idziemy do parku?
 
   DĄBROWSKI (po polsku, bierze ją na ręce)
   Jutro park. Obiecuję.
 
-Aga się śmieje. Vera patrzy na nich przez chwilę
-z łyżką w ręce. Zwykła scena. Zupełnie zwykła.
+  AGA (z radością)
+  Hura!
+
+Aga przytula się do taty. Vera, wciąż przy kuchence,
+zerka na nich znad garnka, z łyżką w ręce.
 
 Koniec bloku przeszłości.
 
@@ -1359,7 +1363,8 @@ T−9
   Normalna popołudniowa zmiana.
 
 Marta siedzi przy swoim biurku, przy konsolach. Telebimy spokojne.
-Oblicza coś, rozmawia z Tomkiem przy mapie sieci.
+Oblicza coś. Rozmawia z Tomkiem przy mapie sieci.
+Biurka stykają się w prostych, równoległych rzędach.
 
 Nagle: zadzwonił telefon na jej biurku.
 
@@ -1375,15 +1380,18 @@ zatrzymuje się na sekundę.
 Słucha dalej.
 
   MARTA
-  Rozumiem. Przekażę dalej.
+  Rozumiem. Dziękuję.
 
-Odkłada słuchawkę na to samo miejsce na biurku. Wstaje przy swoim
-biurku -- nigdzie nie idzie. Stoi przez chwilę.
+Raz odkłada słuchawkę na widełki. Krótki stuk przy kontakcie.
+Wstaje przy swoim biurku. Stoi przez chwilę.
 
-Tomek podchodzi.
+Tomek podchodzi przejściem między rzędami. Gdy staje obok,
+Marta porusza ustami. Nie słyszymy jej słów. Zbliżenie na Tomka.
 
   TOMEK
   Co?
+
+Wracamy do Marty.
 
   MARTA
   Ares IV milczy od czterdziestu ośmiu godzin.
@@ -1413,6 +1421,7 @@ INT. MIESZKANIE VERY, OSLO -- WIECZÓR
 T−8
 
   Mieszkanie ascetyczne. Tu się pracuje, nie żyje.
+  Za oknem lekki deszcz. Słychać go ledwie w tle.
 
 Vera przy laptopie. Portal newsowy. Nagłówek:
 "TAJEMNICZA CHOROBA MĘŻCZYZN -- TRZECI PRZYPADEK W BERLINIE."
@@ -1424,7 +1433,8 @@ Nazwisko autora: prof. Marek Dąbrowski.
 W przypisach, drobnym drukiem: "V. Strand (dane własne, niepublikowane)."
 
 Vera przesuwa wydruk. Chowa pod innymi papierami.
-Bierze telefon. Patrzy na ekran.
+Bierze telefon. Patrzy na ekran. Trzyma go w tej samej dłoni
+od podniesienia do odłożenia. Pozostałe papiery leżą nieruchomo.
 
 Kontakt: "Aga". Zdjęcie profilowe -- Aga z dwiema małymi
 dziewczynkami, wszyscy w parku, słońce.
@@ -1462,7 +1472,7 @@ BLOK PRZESZŁOŚCI (3) -- WARSZAWA, ZDRADA
 ---
 
 
-SCENA 10  [dawniej: blok P3]  [CZAS: ok. 5 min]
+SCENA 10  [dawniej: blok P3]  [CZAS MONTAŻU v17: 3 min 27,25 s]
 INT. KORYTARZ WYDZIAŁU / GABINET / MIESZKANIE -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 49 LAT)
 
@@ -1470,15 +1480,18 @@ INT. KORYTARZ WYDZIAŁU / GABINET / MIESZKANIE -- PRZESZŁOŚĆ
   Vera w pełni siebie -- doświadczona, pewna, u szczytu kariery.
   Ale coś w jej twarzy czytamy inaczej niż wtedy.
 
-Korytarz wydziału. Vera idzie z teczką. Mija gabinet Marka.
-Drzwi uchylone.
+Korytarz wydziału. Słychać równe kroki Very. Przed nią,
+na końcu po prawej, ostatnie drzwi są uchylone do środka.
+To gabinet Marka. Bliższe drzwi pozostają zamknięte.
 
 Przez szparę: Marek przy biurku. Obok niego -- DOKTORANTKA,
 może 27 lat. Przechylona nad jego biurkiem. Zbyt blisko.
-On coś do niej mówi, cicho. Ona się śmieje.
-Jego ręka na jej ramieniu. Nie dotykiem koleżeńskim.
+Marek szepcze. Słychać rytm mowy, słów nie da się rozróżnić.
+Dziewczyna porusza ustami i cicho się śmieje.
+Marek lekko się uśmiecha. Kładzie dłoń na jej ramieniu,
+przesuwa ją wzdłuż przedramienia i nakrywa jej dłoń na biurku.
 
-Vera zatrzymuje się. Patrzy przez może cztery sekundy.
+Vera przystaje. Przez dłuższą chwilę obserwuje ich przez szparę.
 
 Potem idzie dalej. Równym krokiem. Twarz -- kamienna.
 Tak wygląda coś, co człowiek wiedział od jakiegoś czasu
@@ -1487,8 +1500,10 @@ i właśnie przestał móc nie wiedzieć.
 
 Cięcie. Mieszkanie. Wieczór.
 
-Vera siedzi przy stole. Aga (19 lat) właśnie wróciła --
-odrzuca plecak przy drzwiach, otwiera lodówkę.
+Vera siedzi przy stole z kubkiem. Na blacie talerz, łyżka
+oraz podkładka. Do kuchni wchodzi Aga (19 lat).
+Stawia plecak przy drzwiach. Otwiera lodówkę zwróconą frontem
+ku oknu. Drzwiczki mają swobodny prześwit.
 
   AGA (po polsku, naturalnie)
   Mamo, jest coś do jedzenia? Byłam na wykładzie do ósmej.
@@ -1496,12 +1511,13 @@ odrzuca plecak przy drzwiach, otwiera lodówkę.
   VERA (po polsku, spokojnie)
   Zupa w garnku. Podgrzej.
 
-Aga podgrzewa. Siada przy stole. Patrzy na matkę.
+Aga staje nad garnkiem. Po chwili przenosi go na podkładkę.
+Talerz i łyżka zostają na swoich miejscach. Aga siada i patrzy na matkę.
 
   AGA
   Wszystko dobrze?
 
-  VERA
+  VERA (cicho, przeciąga samogłoskę ze smutkiem i rezygnacją)
   Tak.
 
   AGA (nie jest przekonana, ale nie drąży)
@@ -1509,7 +1525,7 @@ Aga podgrzewa. Siada przy stole. Patrzy na matkę.
 
   VERA
   (krótka cisza)
-  Idź, jeśli chcesz.
+  Przyjdź, jeśli chcesz.
 
   AGA
   Mamo.
@@ -1524,12 +1540,15 @@ Vera siedzi przy stole z herbatą. Nie pije jej.
 Cięcie. Później tej samej nocy.
 
 Vera i Marek w kuchni. Aga śpi. Cisza między nimi
-gęstsza niż powinna być o tej porze w domu.
+gęstsza niż powinna być o tej porze w domu. Stół jest pusty.
+Między wysoką szafą z ręcznikami a zlewem jedna wąska szafka.
+Biała firanka osłania mniej niż połowę okna.
 
   VERA (bez dramatyzmu, po polsku)
   Wiem o Kaśce.
 
-Marek stoi przy zlewie. Nie odwraca się od razu.
+Marek stoi przy zlewie, tyłem do Very, dłońmi wsparty o brzeg.
+Nie odwraca się od razu.
 
   DĄBROWSKI
   Vera --
@@ -1540,11 +1559,12 @@ Marek stoi przy zlewie. Nie odwraca się od razu.
 Marek odwraca się. Patrzy na nią.
 
   DĄBROWSKI
-  (długa chwila)
+  (po chwili powoli opuszcza głowę, mówi ze spuszczonym wzrokiem)
   Nie wiem.
 
-Vera kiwa głową. Jakby to była odpowiedź, której
-się spodziewała i której się bała jednocześnie.
+Marek pozostaje tak przez chwilę, dopiero potem podnosi głowę.
+Vera spuszcza głowę. Zamyka oczy. Długo milczy.
+Powoli podnosi wzrok. Tej odpowiedzi się spodziewała i bała.
 
   VERA
   To ja wiem.
@@ -1552,7 +1572,7 @@ się spodziewała i której się bała jednocześnie.
 Wstaje. Wychodzi z kuchni.
 
 Marek zostaje przy zlewie. Patrzy przez okno.
-Za oknem Warszawa w nocy.
+Za oknem Warszawa w nocy. W większości okien światła się nie zmieniają.
 
 
 Cięcie. Kilka tygodni później.
@@ -1560,7 +1580,10 @@ Cięcie. Kilka tygodni później.
 Vera w gabinecie, pakuje rzeczy do pudełka. Spokojnie,
 metodycznie. Zdjęcia ze ściany. Książki z półki.
 
-AGA stoi w drzwiach. Patrzy.
+Biurko stoi pod ścianą, z prawej otwarte drzwi. Korytarz pusty.
+Vera ogląda trzymaną w dłoniach ramkę. Widzimy jej tył.
+W tym samym ujęciu zza otwartych drzwi wychodzi Aga i staje
+na progu. Vera opuszcza ramkę. Dopiero teraz zbliżenie na Agę.
 
   AGA
   Naprawdę wyjeżdżasz.
@@ -1571,7 +1594,7 @@ AGA stoi w drzwiach. Patrzy.
   AGA
   Do Norwegii.
 
-  VERA
+  VERA (łagodnie, jakby tłumaczyła się córce, z wahaniem)
   Jest projekt w Oslo. Dostałam dofinansowanie.
 
   AGA (po chwili)
@@ -1586,17 +1609,18 @@ Aga podchodzi. Siada na krześle przy biurku.
 
   AGA
   Nie musisz uciekać. To ty powinnaś zostać.
-  On powinien wyjść.
+  On powinien się wyprowadzić.
 
   VERA
   Aga.
 
   AGA
+  (przeciąga pytająco, czeka na odpowiedź matki)
   Co?
 
   VERA
   Muszę wyjechać. To było moje. Ten projekt, ta praca.
-  Muszę to zrobić sama, bez -- bez tego wszystkiego.
+  Muszę to zrobić sama, bez… (zawiesza głos) bez tego wszystkiego.
 
 Aga patrzy na matkę przez długą chwilę.
 
