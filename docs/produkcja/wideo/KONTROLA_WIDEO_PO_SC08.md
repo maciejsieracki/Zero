@@ -11,3 +11,7 @@ Stosować łącznie z [checklistą E01](../CHECKLISTY_KONTROLI_E01.md), [rejestr
 - [ ] Zestaw każdy efekt z klatką kontaktu i długością ruchu. Jeden gest, jeden kontakt, jeden efekt. Sprawdź kroki, krzesła, drzwi, słuchawkę, oddechy, śmiech i ciszę po usunięciu akcji. Odsłuchaj osobno dogrywki i cały miks. Zmierz LUFS, LRA i true peak po kodowaniu. Sprawdź muzykę, szum, cięcia i ciągłość tła.
 - [ ] Sprawdź tempo i brak ponownego rozpoczynania gestu. Najpierw wycentruj dźwięk, potem rozważ cięcie, lokalną korektę ust i dopiero dogrywkę z ostatnią dobrą klatką poprzednią i pierwszą następną. Usuń duble klatek granicznych. Nie interpoluj przez cięcie. Przy masce sprawdź różnicę poza nią przed kompresją.
 - [ ] Po zmianach przetestuj oba styki i całą scenę, także w odcinku. Zachowaj źródła i dowody. Operator, niezależna ocena i odrębna kontrola końcowa sprawdzają tę samą wersję. Osobno zapisz akceptację właściciela, commit i odczyt zwrotny. Płatne funkcje tylko w zatwierdzonym zakresie.
+
+## Obowiązkowa kontrola ciągłości po scenach 7–10
+
+- [ ] Przed nagraniem opisz oczekiwane stany i wyjątki. Po montażu rozlicz każdy test R01–R16 na rzeczywistym eksporcie. Dołącz pomiar stałych punktów, sprawdzenie prostych linii, zgodności dialogu i gestów, pauz oraz ostatnich sylab. Brak dowodu oznacza WAIT. Zobacz [przykłady, procedurę i narzędzie pomiarowe](REGRESJE_SC07_SC10.md).
