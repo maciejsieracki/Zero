@@ -477,3 +477,6 @@ Stosować do wszystkich scen. Dla każdej kontroli wpisać TAK, NIE, NIEWIDOCZNE
 
 
 - [ ] **Styk i proporcje mebli.** Dla każdej pary sąsiadujących brył oznacz bezpośredni styk albo przerwę i jej szerokość względem sąsiedniego frontu. Porównaj krawędzie przy blacie i przy podłodze we wszystkich widokach. Uwzględnij perspektywę i różnice głębokości. Jeden front nie wystarcza do zaliczenia, jeśli jego szerokość sugeruje podwójny moduł. Gdy styk zasłania postać, odnotuj brak widoczności. Zmiana odstępu bez działania w scenie oznacza FAIL.
+
+- [ ] **Orientacja i dostęp do urządzeń oraz mebli.** Ustal położenie frontu, uchwytu i zawiasów względem stałych punktów pomieszczenia. Sprawdź, czy skrzydło lub szuflada mogą otworzyć się w wymaganym zakresie bez kolizji z blatem, ścianą, meblami lub postacią. Porównaj START, środek ruchu, END i sąsiednie ujęcia, również przed zasłonięciem i po odsłonięciu obiektu. Obrót korpusu bez działania postaci, zmiana strony uchwytu albo zablokowanie dostępu oznacza FAIL. Popraw bazę przed generacją i ponownie sprawdź tor ruchu. Przy braku widoku potrzebnego do oceny oznacz WAIT.
+  - Kuchnia Wery w scenie 10 i przyszłych ujęciach tej kuchni — front lodówki skierowany do okna. Wzorzec UJ11-05 v12 przy odkładaniu plecaka. Późniejsze ujęcia rozmowy z Markiem pozostają bez zmian decyzją autora i nie są wzorcem orientacji lodówki.
