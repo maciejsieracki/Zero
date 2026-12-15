@@ -1,0 +1,51 @@
+name: ZERO SC10 Vera single pickup
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-oslo-v13.yml']
+permissions:
+  contents: write
+jobs:
+  record:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '69bfd3abac88ed70c6bf36705508c34580bd70ec' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Vera P3-017 PL
+        env:
+          EL: ${{ secrets.ELEVEN }}
+        run: |
+          python3 -I - <<'PY'
+          import http.client,os,json,pathlib
+          c=http.client.HTTPSConnection('api.elevenlabs.io',timeout=60)
+          key=os.environ['EL'].strip()
+          assert key
+          b=dict(text="[softly, tender, slightly apologetic, explaining to her daughter] Jest projekt w Oslo… [hesitates] Dostałam dofinansowanie.",language_code="pl",model_id="eleven_v4",voice_settings=dict(stability=0.5,similarity_boost=0.75))
+          c.request('POST','/v1/text-to-speech/C8ZVSJxcymeT86xT429O?output_format=mp3_44100_128',json.dumps(b),{'xi-api-key':key,'Content-Type':'application/json'})
+          r=c.getresponse()
+          print(r.status,r.getheader('character-cost'))
+          assert r.status==200 and r.getheader('content-type','').startswith('audio/')
+          pathlib.Path('E01-P3-017_v13.mp3').write_bytes(r.read())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: E01-P3-017_v13
+          path: E01-P3-017_v13.mp3
+          retention-days: 7
+
+      - name: Save only new SC10 recording
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -I - <<'PY'
+          import http.client,os,json,pathlib,base64,hashlib
+          data=pathlib.Path('E01-P3-017_v13.mp3').read_bytes()
+          assert 5000 < len(data) < 400000
+          print(hashlib.sha256(data).hexdigest())
+          body=dict(branch='claude/friendly-franklin-mn4e88',message='SC10 Vera P3-017 v13 dofinansowanie',content=base64.b64encode(data).decode())
+          c=http.client.HTTPSConnection('api.github.com',timeout=40)
+          c.request('PUT','/repos/maciejsieracki/Zero/contents/media/elevenlabs_nowe/E01/E01-P3-017_v13.mp3',json.dumps(body),{'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'ZERO-SC10','Content-Type':'application/json'})
+          r=c.getresponse()
+          print(r.status)
+          assert r.status==201
+          PY
