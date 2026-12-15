@@ -640,3 +640,7 @@ Przeczytaj, zanim cokolwiek wygenerujesz lub zmontujesz. Każdy punkt odsyła do
 8. **Timing montażu** — odpowiedź > 1 s po pytaniu, a z drugiej strony skracanie ujęć bez dialogu (przejścia, odejścia) bez polecenia; audio dłuższe od obrazu; zdublowana klatka w źródle. (B-133, B-134, B-208, B-209, B-214, B-215; T-01, T-02, T-08, T-10)
 9. **Niechciany ruch i kultura** — ukłon „azjatycki”, obrót głowy na końcu ujęcia, gesty spoza karty, za długie ujęcie przed mową, pasek dłużej niż trzeba. Tnij przed ruchem; w Polsce bez ukłonów. (B-068, B-193, B-210, B-211, B-212; KK-01, T-03, T-04, T-05, W-13)
 10. **Tekst i wymowa** — WHO czytane „łu-ha-o” (ma być „wu-ha-o”), kwestia cudzym głosem, powtórzone słowa, zły język; czytelne litery/logo w obrazie. Lista skrótów z WY-02 przed każdym nagraniem, odsłuch fragmentu przez właściciela. (B-120…B-123, B-187, B-199, B-207; A-01, A-18, K-29, WY-01…WY-03)
+
+## Obowiązkowa kontrola ciągłości po scenach 7–10
+
+- [ ] Przed nagraniem opisz oczekiwane stany i wyjątki. Po montażu rozlicz każdy test R01–R16 na rzeczywistym eksporcie. Dołącz pomiar stałych punktów, sprawdzenie prostych linii, zgodności dialogu i gestów, pauz oraz ostatnich sylab. Brak dowodu oznacza WAIT. Zobacz [przykłady, procedurę i narzędzie pomiarowe](wideo/REGRESJE_SC07_SC10.md).
