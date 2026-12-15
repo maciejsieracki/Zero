@@ -1,0 +1,35 @@
+name: ZERO SC10 cut v2
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-cut-v2.yml']
+permissions:
+  contents: write
+jobs:
+  cut:
+    if: github.event.before == 'adacb9ec8cc5af77bfc764836b18148ee921a8b3' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+      - run: |
+          curl -fsSL 'https://raw.githubusercontent.com/maciejsieracki/Zero/adacb9ec8cc5af77bfc764836b18148ee921a8b3/media/E01_sc10/montaz/SCENA10_wideo_audio_v1.mp4' -o SCENA10_wideo_audio_v1.mp4
+          echo '1d7704724d78fde086cc31b2799718cd6babe19d428480724745725734a0505c  SCENA10_wideo_audio_v1.mp4' | sha256sum -c
+          curl -fsSL 'https://api.github.com/repos/maciejsieracki/Zero/git/blobs/e564aa46350a4b1ce96df3b7ba7b9c0f114e4caa' | python3 -c 'import json,sys,base64;open("opening.flac","wb").write(base64.b64decode(json.load(sys.stdin)["content"]))'
+          set -eo pipefail
+          f=SCENA10_wideo_audio_v1.mp4
+          ffmpeg -v error -i "$f" -an -vf "trim=end_frame=360,setpts='if(lt(N,120),N,120+2*(N-120))/(24*TB)',tpad=stop_mode=clone:stop_duration=0.1,fps=24" -frames:v 600 -c:v libx264 -preset veryfast -crf 15 -video_track_timescale 12288 intro.mp4
+          ffmpeg -v error -ss 15 -i "$f" -an -c:v copy tail.mp4
+          printf 'file intro.mp4\nfile tail.mp4\n' >list.txt
+          ffmpeg -v error -f concat -safe 0 -i list.txt -i opening.flac -i "$f" -filter_complex "[2:a]atrim=start=15,asetpts=PTS-STARTPTS[t];[1:a][t]concat=n=2:v=0:a=1[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -movflags +faststart SCENA10_wideo_audio_v2.mp4
+          ffprobe -v error -show_entries stream=codec_name,duration,nb_frames -of csv SCENA10_wideo_audio_v2.mp4
+          test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 SCENA10_wideo_audio_v2.mp4)" = 5068
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import http.client,base64,os,json
+          for n in ('SCENA10_wideo_audio_v2.mp4','opening.flac'):
+              c=http.client.HTTPSConnection('api.github.com',timeout=120)
+              c.request('PUT','/repos/maciejsieracki/Zero/contents/media/E01_sc10/montaz/'+n,json.dumps(dict(message='SC10 v2 '+n,branch='claude/friendly-franklin-mn4e88',content=base64.b64encode(open(n,'rb').read()).decode())),{'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'ZERO','Content-Type':'application/json'})
+              assert c.getresponse().status==201
+          PY
