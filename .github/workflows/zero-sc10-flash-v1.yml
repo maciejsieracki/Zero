@@ -10,10 +10,11 @@ concurrency:
   cancel-in-progress: false
 jobs:
   render:
-    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '195fe65eca363649ba308eaf2eec4e99a7585b0e' && github.run_attempt == 1
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '20ab3aef6f7b4b6e637375072d9d7e7e5b8cb54a' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
       - name: Single pass, synchronized sound effects only
         env:
           GH_TOKEN: ${{ github.token }}
@@ -36,7 +37,11 @@ jobs:
               token=key if host==ark else os.environ["GH_TOKEN"]
               c.request(method or ("GET" if body is None else "POST"),path, None if body is None else json.dumps(body).encode(),{"User-Agent":"zero-sc8","Authorization":"Bearer "+token,"Content-Type":"application/json"})
               r=c.getresponse()
-              if r.status not in (200,201): raise RuntimeError("Stopped HTTP "+str(r.status))
+              if r.status not in (200,201):
+                  if host==ark:
+                      err=json.loads(r.read()).get("error",{})
+                      print(err.get("code"),str(err.get("message"))[:180],flush=True)
+                  raise RuntimeError("Stopped HTTP "+str(r.status))
               return json.loads(r.read())
           prior=call(ark,api+"?page_size=100")
           assert any(t.get("model")==model and t.get("status")=="succeeded" for t in prior["items"])
@@ -64,7 +69,7 @@ jobs:
               assert sha(data)==f["sha256"]
               Path(f["sha256"]).write_bytes(data)
           with cf.ThreadPoolExecutor(5) as pool:list(pool.map(prep,[f for c in jobs for f in c["frames"]]))
-          call("api.github.com",repo+"/git/refs",{"ref":"refs/tags/zero-sc10-reserved-v1","sha":pin})
+          call("api.github.com",repo+"/git/refs",{"ref":"refs/tags/zero-sc10-reserved-v2","sha":pin})
           lock=threading.Lock()
           used=0
           stop=threading.Event()
@@ -84,7 +89,7 @@ jobs:
               try:
                   content=[dict(type="text",text=c["prompt"]+" Absolutely no audible voices, speech, narration, singing or music.")]
                   for f in c["frames"]:
-                      data=Path(f["sha256"]).read_bytes()
+                      data=subprocess.check_output(["ffmpeg","-v","error","-i",f["sha256"],"-vf","scale=854:480","-frames:v","1","-c:v","png","-f","image2pipe","-"])
                       content.append(dict(type="image_url",image_url={"url":"data:image/png;base64,"+base64.b64encode(data).decode()},role={"START":"first_frame","END":"last_frame"}[f["role"]]))
                   with lock:
                       if stop.is_set():return
@@ -124,7 +129,7 @@ jobs:
           if (out/(jobs[0]["id"]+".mp4")).exists():
               with cf.ThreadPoolExecutor(4) as pool:list(pool.map(render,jobs[1:]))
           report=[json.loads(f.read_text()) for f in sorted(out.glob("*.json"))]
-          save("raport.json",json.dumps(report,indent=2).encode())
+          save("raport2.json",json.dumps(report,indent=2).encode())
           assert len(report)==45 and all(r.get("sha256") and not r.get("error") for r in report)
           PY
       - uses: actions/upload-artifact@v4
