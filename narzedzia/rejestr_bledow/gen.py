@@ -403,6 +403,7 @@ for i, (t, ks, why) in enumerate(TOP, 1):
 A("")
 A("Wniosek ogólny: większość kosztów brała się z tego, że (1) geometria miejsca nie była spisana przed generowaniem, (2) kontrola była na miniaturach lub fragmencie klipu, (3) poprawka nie była sprawdzana przed wysłaniem. Dlatego checklisty zaczynają się od mapy miejsca i wymagają kontroli całego klipu z krokiem 0,1–0,25 s.")
 A("")
+L.append("\n## Obowiązkowa kontrola ciągłości po scenach 7–10\n\nIntegralna część rejestru obejmuje przypadki R01–R16. Zachowaj ich odrębne identyfikatory przy raportowaniu. Zobacz [przykłady, procedurę i narzędzie pomiarowe](wideo/REGRESJE_SC07_SC10.md).\n")
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../docs/produkcja/REJESTR_BLEDOW_E01.md"), "w").write("\n".join(L))
 
 # ---------- CHECKLISTY ----------
@@ -444,6 +445,7 @@ A("|---|---|---|")
 for e in order:
     A("| %s | %s | %s |" % (BID[e[0]], e[1], ", ".join(cov[e[0]])))
 A("")
+L.append("\n## Obowiązkowa kontrola ciągłości po scenach 7–10\n\n- [ ] Przed nagraniem opisz oczekiwane stany i wyjątki. Po montażu rozlicz każdy test R01–R16 na rzeczywistym eksporcie. Dołącz pomiar stałych punktów, sprawdzenie prostych linii, zgodności dialogu i gestów, pauz oraz ostatnich sylab. Brak dowodu oznacza WAIT. Zobacz [przykłady, procedurę i narzędzie pomiarowe](wideo/REGRESJE_SC07_SC10.md).\n")
 open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../docs/produkcja/CHECKLISTY_KONTROLI_E01.md"), "w").write("\n".join(L))
 
 print("pozycji", len(R))
