@@ -1,0 +1,36 @@
+name: ZERO SC10 oven cut v3
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-oven-v3.yml']
+permissions:
+  contents: write
+jobs:
+  cut:
+    if: github.event.before == '0bf15ff5d436d32fb6228659a48f242ba17f4b17' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+      - run: |
+          curl -fsSL 'https://raw.githubusercontent.com/maciejsieracki/Zero/0bf15ff5d436d32fb6228659a48f242ba17f4b17/media/E01_sc10/montaz/SCENA10_wideo_audio_v2.mp4' -o SCENA10_wideo_audio_v2.mp4
+          echo 'a53121e22ec6c67292ef0ad4b9abe16f0effccda5cd9f4cff2868b0e29a86b38  SCENA10_wideo_audio_v2.mp4' | sha256sum -c
+          set -eo pipefail
+          f=SCENA10_wideo_audio_v2.mp4
+          o=SCENA10_wideo_audio_v3.mp4
+          ffmpeg -v error -y -i "$f" -map 0:v -frames:v 1114 -c:v copy p1.mp4
+          ffmpeg -v error -y -ss 46.416667 -i "$f" -map 0:v -frames:v 50 -c:v libx264 -preset veryfast -crf 14 -video_track_timescale 12288 p2.mp4
+          ffmpeg -v error -y -ss 52.416667 -i "$f" -map 0:v -c:v copy p3.mp4
+          printf 'file p1.mp4\nduration 46.416667\nfile p2.mp4\nduration 2.083333\nfile p3.mp4\n' >cuts.txt
+          ffmpeg -v error -y -f concat -safe 0 -i cuts.txt -i "$f" -filter_complex "[1:a]atrim=end_sample=2328000,asetpts=PTS-STARTPTS,afade=t=out:st=47.16:d=0.06[a];[1:a]atrim=start_sample=2516000:end_sample=10136000,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.01[b];[a][b]concat=n=2:v=0:a=1[s]" -map 0:v -map "[s]" -c:v copy -c:a aac -b:a 192k -movflags +faststart "$o"
+          ffprobe -v error -show_entries stream=codec_name,duration,nb_frames -of csv "$o"
+          test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=0 "$o")" = 4974
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import http.client,base64,os,json
+          n='SCENA10_wideo_audio_v3.mp4'
+          c=http.client.HTTPSConnection('api.github.com',timeout=120)
+          c.request('PUT','/repos/maciejsieracki/Zero/contents/media/E01_sc10/montaz/'+n,json.dumps(dict(message='SC10 v3 • cięcie przed gestem przy piekarniku',branch='claude/friendly-franklin-mn4e88',content=base64.b64encode(open(n,'rb').read()).decode())),{'Authorization':'Bearer '+os.environ['GH_TOKEN'],'User-Agent':'ZERO','Content-Type':'application/json'})
+          assert c.getresponse().status==201
+          PY
