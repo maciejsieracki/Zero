@@ -1,0 +1,52 @@
+name: ZERO S12 Flash s12-w4-r0
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: [.github/workflows/zero-s12-w4-r0.yml]
+permissions:
+  contents: write
+jobs:
+  operator:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Fetch and verify M15
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/git/blobs/37e58bd7bcba5a70b7e061442335a8030a7a4284 --jq .content | base64 -d > E.jpg
+          test "$(git hash-object E.jpg)" = 37e58bd7bcba5a70b7e061442335a8030a7a4284
+          identify E.jpg || file E.jpg
+          mkdir result
+      - name: Single Flash edit
+        if: github.run_attempt == 1
+        env:
+          ARK_KEY: ${{ secrets.BYTEPLUS }}
+        shell: python
+        run: |
+          import os, http.client, json,base64,hashlib,pathlib
+          data=dict(model="dola-seedream-5-0-flash-260915",image="data:image/jpeg;base64,"+base64.b64encode(open("E.jpg","rb").read()).decode(),response_format="b64_json",watermark=False,prompt="One 16:9 painted cinematic background, seated eye level. Move only camera. Preserve furniture footprints angles parquet patterned rust rug cream ornamental mouldings same full plate single fork dark book fixed on rectangular coffee table. Warm window lamp and cool TV spill at night. Empty room no occupants no readable marks no collage. From armchair side face burgundy sofa and window wall. Entrance wall on left, ochre curtains around dark wood window with white radiator below, glowing cream shade on round side table to window right, then plant topped bookcase at TV corner on frame right. Keep table in foreground.")
+          c=http.client.HTTPSConnection("ark.ap-southeast.bytepluses.com",timeout=220)
+          c.request("POST","/api/v3/images/generations",json.dumps(data),{"Content-Type":"application/json","Authorization":"Bearer "+os.environ["ARK_KEY"]})
+          r=c.getresponse()
+          print("HTTP",r.status)
+          out=json.loads(r.read())
+          if r.status!=200:
+              print(str(out.get('error',{}).get('code',''))[:75])
+              print(str(out.get('error',{}).get('message','')).split('data:image')[0][:210])
+              raise SystemExit(1)
+          b=base64.b64decode(out['data'][0]['b64_json'])
+          ext='png' if b.startswith(b'\x89PNG') else 'jpg'
+          pathlib.Path('result/B1.'+ext).write_bytes(b)
+          print("SHA256",hashlib.sha256(b).hexdigest(),out.get("usage"))
+      - uses: actions/upload-artifact@v4
+        with:
+          name: s12-w4-r0
+          path: result/
+          if-no-files-found: error
+      - name: Save internal candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          file result/B1.*
+          base64 -w0 result/B1.* | gh api --method PUT repos/$GITHUB_REPOSITORY/contents/media/grafika_wyniki/S12/WEWNETRZNE/s12-w4-r0.jpg -f branch="$GITHUB_REF_NAME" -f message="Operator s12-w4-r0 pending EVAL" -F content=@- --jq .content.sha
