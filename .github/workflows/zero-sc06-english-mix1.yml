@@ -1,0 +1,112 @@
+name: ZERO sc06-english-mix1
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc06-english-mix1.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless scipy
+      - env:
+          EL: ${{ secrets.ELEVEN }}
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np,zipfile,io,cv2
+          rows=[["MARCIN",5.4,0,7.158,"085_1795800180_QBrx0BLJ7UoB64g0G1Pe.mp3","4uhvFPkbY1bS6SM5NREF"],["MARTA",13.14,0,1.28,"094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3","ldzFbnOs5w23MLcNBXQx"],["MARTA",14.073,1.28,3.474,"094_1795800219_LGAjeUktkHHq6PLfrjEH.mp3","ldzFbnOs5w23MLcNBXQx"],["MARTA",25.58,0,1.06,"089_1795800187_ALav1qmrEMc9xwPdiETi.mp3","ldzFbnOs5w23MLcNBXQx"],["MARTA",26.99,1.06,2.116,"089_1795800187_ALav1qmrEMc9xwPdiETi.mp3","ldzFbnOs5w23MLcNBXQx"],["KAROLINA",28.38,0,3.474,"091_1795800193_B6YCwMNVFJy3ntNMuodw.mp3","AwWFxYalAvioLDuxV9WV"],["MARTA",32.49,0,1.489,"079_1795800169_DUj0AFdoXlBRDl2S1HU8.mp3","ldzFbnOs5w23MLcNBXQx"],["KAROLINA",34.61,0,6.348,"081_1795800170_sxfHPfG3njPSF8gdpicQ.mp3","AwWFxYalAvioLDuxV9WV"],["MARTA",44.57,0,0.78,"093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3","ldzFbnOs5w23MLcNBXQx"],["MARTA",45.75,0.78,2.116,"093_1795800199_lLXPIVe5mn6EXn8KDrwU.mp3","ldzFbnOs5w23MLcNBXQx"],["KAROLINA",47.35,0.46,5.068,"092_1795800193_u4glfqDuN9gkcoGVnWwf.mp3","AwWFxYalAvioLDuxV9WV"],["MARTA",52.49,0,0.8,"084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3","ldzFbnOs5w23MLcNBXQx"],["MARTA",53.457,0.8,2.63,"084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3","ldzFbnOs5w23MLcNBXQx"],["MARTA",55.495,2.63,4.284,"084_1795800180_F4u3RAU12W9AuY4nTPpJ.mp3","ldzFbnOs5w23MLcNBXQx"]]
+          lines=["It's the insulation on R seventeen, just as we thought. I can fix it, but I need clearance for a temporary shutdown.","Give me half an hour.","I'll check the load on that section.","Hi.","What's up?","Mum, Michał and I went to that exhibition I told you about.","At Zachęta?","Yeah. There's this huge painting of a waterfall, and Michał said it reminded him of Dad.","Well?","Does it?","I don't know. Maybe a bit. [pause] Mum, is everything all right?","Yes.","Go and enjoy the exhibition.","Goodnight, darling."]
+          tags=["professional radio report","decisive","focused","motherly","tender","cheerful","warm","thoughtful","guarded","guarded","worried","reassuring","gently encouraging","loving and quiet"]
+          from scipy import signal
+          def S(t):return round(t*48000)
+          def dec(d,af='anull'):
+           return np.frombuffer(s.check_output([F,'-v','error','-i','-','-af',af,'-ar','48000','-ac','2','-f','f32le','-'],input=d),'f').reshape(-1,2).copy()
+          def span(x):
+           r=np.sqrt((x[:len(x)//480*480].reshape(-1,960)**2).mean(1))
+           a=np.where(r>max(r)*.025)[0]
+           return int(max(0,a[0]-1)*480),int(min(len(x),(a[-1]+3)*480))
+          def fit(x,n):
+           speed=len(x)/n
+           x=np.frombuffer(s.check_output([F,'-v','error','-f','f32le','-ar', '48000','-ac','2','-i','-','-af',f'atempo={speed}','-f','f32le','-'],input=x.tobytes()),'f').reshape(-1,2).copy()
+           return x[:n]
+          n=1753*2000
+          src='repo/'+root+'ZERO-01-PL.mp4'
+          a=np.frombuffer(s.check_output([F,'-v','error','-ss',str(10262/24),'-i',src,'-ar','48000','-ac','2','-f','f32le','-']),'f').reshape(-1,2).copy()[:n]
+          assert len(a)==n
+          z=zipfile.ZipFile(io.BytesIO(raw(root+'S06-EN-takes-v1.zip')))
+          names=set(row[4] for row in rows)
+          with cf.ThreadPoolExecutor(4) as pool:pol=dict(zip(names,pool.map(lambda x:dec(raw('media/elevenlabs_historia/'+x)),names)))
+          music=dec(raw('media/muzyka/E01/E01_M_scena06_TM01_popoludnie_telefon_v1_CS05.mp3'))[:n]
+          bed=dec(raw('media/elevenlabs_nowe/efekty/S2_tlo_biuro_bez_buczenia.mp3'),'highpass=f=120')[:S(21)]
+          bg=np.zeros_like(a)
+          for i in range(4):
+           l=i*S(20)
+           u=min(l+len(bed),n)
+           bg[l:u]+=bed[:u-l]*np.interp(np.arange(u-l)/48000,[0,1,20,21],[0,1,1,0])[:,None]
+          bg*=.0016/bg.std()
+          bg+=music*np.interp(np.arange(n)/48000,[5.01,5.51,56.905,57.405],10**(np.array([-18.84,-23.19,-23.19,-18.73])/20))[:,None]
+          rng=np.random.default_rng(6001)
+          sc=signal.sosfilt(signal.butter(4,[400,3000],fs=48000,output='sos',btype='bandpass'),rng.normal(size=S(7.4)))
+          bg[S(5.25):S(12.65)]+=(sc*.0025/sc.std())[:,None]
+          speech=np.zeros_like(a)
+          timing=[]
+          for i,(who,t,x,y,p,vid) in enumerate(rows):
+           u,v=span(pol[p][S(x):S(y)])
+           l=S(t)+u
+           h=S(t)+v
+           if i==1:h=min(h,S(14.07))
+           en=dec(z.read(str(i)+'.mp3'),dict(MARTA='anull',MARCIN='highpass=f=290,lowpass=f=3550',KAROLINA='highpass=f=215,lowpass=f=5200')[who])
+           start,end=span(en)
+           en=en[start:end]
+           rate=len(en)/(h-l)
+           en=fit(en,round(len(en)/np.clip(rate,.82,1.20)))
+           en*=min(.85/np.max(abs(en)),(.067 if who=='MARTA' else .053)/np.std(en))
+           en[-480:]*=np.linspace(1,0,480)[:,None]
+           speech[l:l+len(en)]+=en
+           timing.append([who,lines[i],round(l/48000,3),round(h/48000,3),round((l+len(en))/48000,3),round(rate,3)])
+          save('S06-EN-v1-timing.json',timing)
+          for l,h in [(5.38,12.58),(13.11,16.3),(25.55,26.67),(26.965,28.09),(28.35,31.86),(32.46,34.01),(34.58,40.98),(44.54,45.37),(45.72,47.12),(47.32,51.98),(52.46,53.32),(53.43,55.32),(55.46,57.18)]:
+           L,H=S(l),S(h)
+           w=np.clip(np.minimum(np.arange(H-L),np.arange(H-L)[::-1])/1200,0,1)[:,None]
+           a[L:H]=a[L:H]*(1-w)+bg[L:H]*w
+          a+=speech
+          a*=min(1,.95/np.max(abs(a)))
+          open('a.raw','wb').write(a.tobytes())
+          run('-f','f32le','-ar',48000,'-ac',2,'-i','a.raw','-b:a','96k','-ac',1,'a.mp3')
+          save('S06-EN-v1.mp3',open('a.mp3','rb').read())
+          run('-ss',10262/24,'-i',src,'-f','f32le','-ar',48000,'-ac',2,'-i','a.raw','-map','0:v','-map','1:a','-t',1753/24,'-c:v','libx264','-preset','veryfast','-crf',15,'-c:a','aac','-b:a','192k','-movflags','+faststart','clip.mp4')
+          assert cv2.VideoCapture('clip.mp4').get(7)==1753
+          run('-xerror','-i','clip.mp4','-f','null','-')
+          save('S06-EN-v1.mp4',open('clip.mp4','rb').read())
+          PY
