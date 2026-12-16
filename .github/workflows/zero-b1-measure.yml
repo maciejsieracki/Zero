@@ -1,0 +1,29 @@
+name: ZERO B1 Q05
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: [.github/workflows/zero-b1-measure.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eo pipefail
+          for h in d466e727ce4088b76234378a7c950dd0863b7b7a 6414f2a0bc87a6fe2e049393fada868ea77c12f6 37e58bd7bcba5a70b7e061442335a8030a7a4284; do
+            gh api repos/$GITHUB_REPOSITORY/git/blobs/$h --jq .content | base64 -d > $h
+          done
+          python -m pip install -q Pillow
+          python - <<'PY'
+          from PIL import Image,ImageChops
+          from glob import glob
+          a,m,b=[Image.open(glob(x+'*')[0]) for x in ('d466','6414','37e5')]
+          m=m.convert('L')
+          assert m.size==a.size==b.size and len(m.getcolors())==2
+          d=ImageChops.difference(a.convert('RGB'),b.convert('RGB'))
+          d.paste((0,0,0),(0,0,*m.size),m)
+          print('QA',m.size,m.getcolors(),d.getextrema(),sum(p!=(0,0,0) for p in d.getdata()))
+          PY
