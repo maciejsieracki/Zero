@@ -18,6 +18,16 @@ Podstawa [scenariusz](../../../scenariusze/ZERO_mini_serial_E01_ADAM_rev.md) · 
 2. **Salon.** M15, widok E. Jeden pełny talerz z domowym obiadem, książka, lampa, TV i jeden telefon z jasnoniebieskim tyłem i różowo-miedzianą ramką. Przygotuj czysty blat oraz maski talerza i widelca z B1. Przy przejściu 10–13 telefon zostaje w lewej dłoni na kolanach. Wstawka na talerz pozwala ukryć zwolnienie prawej dłoni. Ruch widelca zaczyna się dopiero po chwycie.
 3. **T−5.** Studio M08, jedna oś i zmiana planu. Karolina w M16 na brzegu łóżka w dzień. Wariant domyślny przewiduje klip pustego interfejsu. Tekst zawsze w postprodukcji. Po tej sekwencji odrębna retrospekcja SC13.
 
+## Kontrola przed zdjęciami
+
+[Atlas 39 bloków z oryginalnymi zdjęciami i zależnościami](REFERENCJE.md). Przed generacją potwierdź wersję każdej bazy. Oznaczenie PLAN nie oznacza odbioru. Poniższe wskazówki realizacyjne zachowują dialog i cięcia z MONTAZ.tsv. Czasy dotyczą surowego klipu.
+
+- **UJ12-09–13.** Klik około klatki 34, laptop zostaje otwarty, ekran ciemnieje do 1,9 s. Krzesło cofa się o 0,5 m. Po dwóch krokach Aga zatrzymuje się około 30 cm od szyby z opuszczonymi rękami. Porównaj END z BZ2 i BZ3. Paweł i rezydentka pozostają za szkłem bez słyszalnych słów. Po pustym szkle w detalu wchodzi prawa dłoń z białym mankietem w 2,6–3,0 s. W profilu prawy łokieć nadal uniesiony.
+- **UJ16-08–14.** Zabezpiecz blat, talerz i widelec względem B1. Pod osłoną przeciwujęcia przenieś telefon z obu dłoni do lewej na kolanach. Prawa sięga po widelec od góry, podnosi go dopiero po chwycie. W finale położenie talerza i ilość jedzenia jak w otwarciu.
+- **UJ16-10 i 11.** Oba IN wypadają w klatce 25 (1,042 s). Proponowana korekta ruchu przed animacją — przy „Co?” rozpocznij unoszenie głowy po IN, w klatkach 26–34, usta 1,50–2,04 s, OUT 57. Przy „Jedz.” przenieś zmianę spojrzenia do klatek 26–35, usta 1,50–2,13 s. Sprawdź czytelność gestów w montażu. Gdy ruch jest za szybki, zacznij w poprzednim widocznym planie tej postaci i zachowaj stan po cięciu.
+- **UJ14-02–03.** Jeden ciągły W05 przez cięcie, bez drugiego startu i powtórki oddechu. Wersja „bardzo wysoka”. Krzesło z T10-04 jest jedynym elementem do przeniesienia z tego obrazu.
+- **UJ14-05–07.** Wiadomość o 09:47 widoczna od 0,5 do 4,2 s. Lewy kciuk dotyka ekranu w 5,8 s. Połączenie od 6 s. Pokaż drogę telefonu do lewego ucha bez zmiany ręki.
+
 ## Kolejność pracy
 
 - Najpierw odsłuchaj ścieżki. Do animacji wybierz FLAC 48 kHz stereo. MP3 służą do odsłuchu i ewentualnego ponownego złożenia kwestii. Nie dodawaj ich drugi raz do FLAC. [FC dialogów](../../../docs/produkcja/audio/FC_AUDIO_sc11_sc12_T5.md). Pomiary FLAC w kolejności tabeli wynoszą −20,7 / −20,8 / −20,5 LUFS i −2,8 / −4,7 / −4,0 dBTP. Utrzymaj różnicę głośności S07-004. Sprawdź przerwę S09-002 → 003 na pliku, blisko limitu 1 s. Nie skracaj ciszy na połączeniu.
