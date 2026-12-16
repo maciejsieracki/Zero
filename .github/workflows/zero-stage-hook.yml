@@ -1,0 +1,59 @@
+name: ZERO AutoBot stage hook
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['autobot/zero-events/*.json']
+permissions:
+  contents: read
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Route verified stage events
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import json, os, subprocess, base64, re, pathlib
+          repo='repos/'+os.environ['GITHUB_REPOSITORY']
+          def get(path):
+              return json.loads(subprocess.check_output(['gh','api',repo+path]))
+          def read(path):
+              return base64.b64decode(get('/contents/'+path+'?ref='+os.environ['GITHUB_SHA'])['content']).decode()
+          def route(stage,result,n,notes):
+              if result=='BLOCK': return 'BLOCK'
+              if result in ('FAIL','PWN') or notes: return 'BLOCK' if n>=5 else 'OBRONA'
+              return {('OPERATOR','DONE'):'EVAL',('OBRONA','DONE'):'EVAL',('EVAL','PASS'):'FC',('FC','PASS'):'INTEGRACJA'}.get((stage,result),'BLOCK')
+          assert route('EVAL','PASS',0,[])=='FC'
+          assert route('EVAL','PASS',0,['x'])=='OBRONA'
+          assert route('EVAL','FAIL',5,[])=='BLOCK'
+          assert route('OBRONA','DONE',2,[])=='EVAL'
+          assert route('FC','PASS',2,[])=='INTEGRACJA'
+          assert route('EVAL','DONE',1,[])=='BLOCK'
+          print('TESTS PASS 6')
+          skill=read('.claude/skills/zero-weryfikacja-zdjec/SKILL.md')
+          assert '### Obowiązkowa treść' in skill
+          dest=pathlib.Path('queue')
+          dest.mkdir()
+          for f in get('/commits/'+os.environ['GITHUB_SHA'])['files']:
+              if not re.fullmatch(r'autobot/zero-events/[A-Za-z0-9_-]+\.json',f['filename']): continue
+              assert f['status']=='added','Use immutable new events'
+              for e in json.loads(read(f['filename'])):
+                  key=e['id']
+                  assert re.fullmatch(r'S1[2-5]-[A-Za-z0-9_-]+',key)
+                  assert 0<=e['revision']<=5 and e['evidence'] and e['criteria']
+                  if e['stage'] in ('EVAL','FC'): assert e['actor']!=e['operator']
+                  if e['stage']=='FC': assert e['actor']!=e['evaluator']
+                  nextrole=route(e['stage'],e['result'],e['revision'],e['notes'])
+                  p=dest/(key+'.md')
+                  assert not p.exists()
+                  p.write_text('# '+key+' → '+nextrole+'\n\n'+json.dumps(e,ensure_ascii=False,indent=2)+'\n\n'+skill)
+                  print('ROUTE',key,nextrole)
+                  with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:
+                      print(key,'→',nextrole,'  ',file=out)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dispatch-${{ github.sha }}
+          path: queue/
+          if-no-files-found: error
