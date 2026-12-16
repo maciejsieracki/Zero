@@ -122,3 +122,15 @@ Właściciel nie ma scenariusza w głowie (ECHO-306, 307). Do każdego filmu:
 - **Koszt:** kwota tej rundy i łączny rejestr.
 - **Wybór A/B/C:** gdy trzeba decyzji, krótkie warianty z rekomendacją; decyzje techniczne podejmuje i ogłasza orkiestrator, wygląd, fabuła, pieniądze i zakres należą do właściciela.
 - Plik (< 90 MB), nazwa wersji, lista ujęć z długościami.
+
+## ZERO · Kontrola po montażu odcinków 1–2
+
+1. Pracuj z ostatnią dobrą klatką i czystym źródłem. Dla tej samej osi przenieś klatkę graniczną bez powtarzania jej w montażu. Przy zmianie kadru porównaj stan akcji. Ruch całego pokoju sprawdź na ościeżnicy, blacie i podłodze przed stabilizacją krzesła. Gdy tło się wygina, wróć do źródła. Lokalną poprawkę dopuść po kontroli konturów, cieni, zasłonięć i sąsiednich klatek.
+
+2. Przed generacją zmierz docelową kwestię i pauzy. Jeśli głos prowadzącego przechodzi z szerokiego planu w zbliżenie, zachowaj ciągłą ścieżkę i odrębne okna artykulacji obu planów. Seedance dostaje rytm i wzorzec głosu. Zostaw jego efekty bez powielania dialogu. Nie nakładaj kolejnych korekt na rozmyte usta. Porównaj próbę ze źródłem w tempie 1× i klatkami. Odrzuć drżenie, grymas i utratę ostrości.
+
+3. Dubbing wykonuj kwestia po kwestii w tym samym głosie, dla EN z naturalną brytyjską wymową. Zachowaj oryginalny norweski szept. Sprawdź obie granice mowy i brak zmiany rozmówcy. Miksuj efekty względem kontaktu. Muzyka podąża za dramaturgią, od pierwszej do ostatniej kwestii ma mnożnik amplitudy 0,50, także w pauzach. Zachowaj zaplanowaną ciszę.
+
+4. Sprawdź eksport PL i EN oddzielnie. Porównaj klatki obrazu przy wymianie audio, sąsiedztwo każdego cięcia ±2 s, synchronizację PTS na początku i końcu, LUFS, dBTP i sumę czasu. Przy 24 fps i 48 kHz przypada 2000 próbek na kanał na klatkę przed kodowaniem. Otwórz pobrany plik, zweryfikuj SHA i właściwą wersję.
+
+Stosuj [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md) oraz [mapę wersji](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md). Przy każdym błędzie zapisz ID ujęcia, wersję, objaw, pomiar, poprawkę, dowód po poprawce i wynik ponownego testu. Bez dowodu pozostaw WAIT. Akceptację właściciela odnotuj osobno. [Arkusz odcinka 3](../../../docs/produkcja/ODCINEK_03/KONTROLA_UJEC.tsv) służy jako wzór.

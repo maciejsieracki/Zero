@@ -103,3 +103,11 @@ Drzwi generator odwraca i łamie fizykę najczęściej. Każda karta i prompt z 
 - którą ręką postać otwiera i którą zamyka (zamykając z drugiej strony zwykle drugą ręką), ruch ręki (naciska klamkę, ciągnie, puszcza) i ciała (krok, obrót) z sekundami;
 - stan drzwi na START i KONIEC.
 Gdy scena nie wymaga pokazania ruchu skrzydła, nie pokazuj go: tnij na drzwi już otwarte lub zamknięte, postać wychodzi poza kadrem, dźwięk drzwi spoza kadru (wariant zastępczy). Bez przesady: nie unikaj drzwi całkiem, tylko opisuj je precyzyjnie. Kontrola klipu: klatki co 0,1–0,2 s w czasie ruchu skrzydła; zła strona zawiasów to wada PWN do poprawki lokalnej (cięcie przed ruchem i po nim), a dopiero potem regeneracji.
+
+## ZERO · Kontrola po montażu odcinków 1–2
+
+Każda karta wskazuje źródło poprzedniej klatki, pozycję kamery na rzucie, stan na wejściu i wyjściu, obiekty chronione oraz powód zmiany osi. Rozpisz gest na podejście, kontakt, ruch i spoczynek. Dla telefonu słuchawka leży na widełkach, dłoń ją chwyta, unosi do ucha i odkłada na widełki przed puszczeniem. Gdy gest jest zbędny, można zaproponować dłuższe czytanie zamiast przekładania papierów.
+
+W dialogu zapisz adresata, intencję, pauzy, język, ID głosu i widoczność ust. Smutek Very to jedno opuszczenie głowy, dwie sekundy w dole i powrót. Odróżnij szept myślowy od rozmowy. Rozpisz wejście głosu na telebimie i kontynuację po cięciu oraz czasy ciszy i muzyki. Aktualizuj równocześnie źródło, kartę, numerację i manifest wersji.
+
+Stosuj [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md) oraz [mapę wersji](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md). Przy każdym błędzie zapisz ID ujęcia, wersję, objaw, pomiar, poprawkę, dowód po poprawce i wynik ponownego testu. Bez dowodu pozostaw WAIT. Akceptację właściciela odnotuj osobno. [Arkusz odcinka 3](../../../docs/produkcja/ODCINEK_03/KONTROLA_UJEC.tsv) służy jako wzór.

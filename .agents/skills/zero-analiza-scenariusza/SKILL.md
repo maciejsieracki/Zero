@@ -61,3 +61,11 @@ Wykonaj bramki z karty. Każdy wynik oznacz jako potwierdzony, błąd, wyjątek 
 ## Obowiązkowa kontrola ciągłości po scenach 7–10
 
 - [ ] Przed nagraniem opisz oczekiwane stany i wyjątki. Po montażu rozlicz każdy test R01–R16 na rzeczywistym eksporcie. Dołącz pomiar stałych punktów, sprawdzenie prostych linii, zgodności dialogu i gestów, pauz oraz ostatnich sylab. Brak dowodu oznacza WAIT. Zobacz [przykłady, procedurę i narzędzie pomiarowe](../../../docs/produkcja/wideo/REGRESJE_SC07_SC10.md).
+
+## ZERO · Kontrola po montażu odcinków 1–2
+
+Przed rozpisaniem ujęć porównaj kolejność dystrybucyjną z numeracją scen i wstawkami. Zsumuj czasy po cięciach, osobno policz czerń i ciszę. Usunięta czerń ma 0 klatek. Rozróżnij czas generacji, czas w montażu i pomiar eksportu. Zgłoś rozbieżność wraz z identyfikatorem wiersza.
+
+Dla każdego działania opisz stan przed i po, rękę, punkt kontaktu oraz drogę między pozycjami. Sprawdź czy drzwi przed postacią są właściwymi drzwiami i czy można otworzyć sprzęt. Przy zmianie osi zachowaj strony ciała, położenie przedmiotów i kierunek spojrzeń. Dla myśli, głosu spoza kadru i telewizora oddziel słyszaną osobę od widocznej twarzy.
+
+Stosuj [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md) oraz [mapę wersji](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md). Przy każdym błędzie zapisz ID ujęcia, wersję, objaw, pomiar, poprawkę, dowód po poprawce i wynik ponownego testu. Bez dowodu pozostaw WAIT. Akceptację właściciela odnotuj osobno. [Arkusz odcinka 3](../../../docs/produkcja/ODCINEK_03/KONTROLA_UJEC.tsv) służy jako wzór.

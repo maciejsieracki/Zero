@@ -15,3 +15,11 @@ description: "Weryfikuj klatki ilustracji ZERO E01, zwłaszcza sceny 7–8: por�
 ## Obowiązkowa kontrola ciągłości po scenach 7–10
 
 - [ ] Przed nagraniem opisz oczekiwane stany i wyjątki. Po montażu rozlicz każdy test R01–R16 na rzeczywistym eksporcie. Dołącz pomiar stałych punktów, sprawdzenie prostych linii, zgodności dialogu i gestów, pauz oraz ostatnich sylab. Brak dowodu oznacza WAIT. Zobacz [przykłady, procedurę i narzędzie pomiarowe](../../../docs/produkcja/wideo/REGRESJE_SC07_SC10.md).
+
+## ZERO · Kontrola po montażu odcinków 1–2
+
+Utwórz trzy osobne wyniki dla zdjęcia, ruchu i audio. Porównaj kadr wejściowy, fazę kontaktu, kadr wyjściowy i oba sąsiednie cięcia. Wykryj ruch tła względem kilku stałych punktów, potem ruch obiektu względem tła. Sprawdź pulsowanie konturów i zmiany w obszarach chronionych. Na błędnym ujęciu ustal zakres wadliwych klatek.
+
+Zapisz dla każdej kwestii postać, ID głosu, język, początek i koniec mowy i artykulacji oraz obie różnice w klatkach. Odsłuchaj kwestie w kontekście. Zweryfikuj myśli bez ruchu ust, głosy w tle i języki chronione. Sprawdź ponownie gotowy plik, kolejność i sumę klatek, PTS, dekodowanie do końca, LUFS, dBTP oraz SHA. Pomiar techniczny nie zastępuje oceny gestu, głosu ani mimiki.
+
+Stosuj [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md) oraz [mapę wersji](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md). Przy każdym błędzie zapisz ID ujęcia, wersję, objaw, pomiar, poprawkę, dowód po poprawce i wynik ponownego testu. Bez dowodu pozostaw WAIT. Akceptację właściciela odnotuj osobno. [Arkusz odcinka 3](../../../docs/produkcja/ODCINEK_03/KONTROLA_UJEC.tsv) służy jako wzór.

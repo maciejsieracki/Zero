@@ -84,3 +84,11 @@ Jedno zdjęcie naraz. Zwykły język, bez ścieżek i ID w zdaniach. Układ:
 
 ## Odsyłacze
 `media/grafika_seedream/`: `REJESTR_BLEDOW_GENERACJI_sc7_sc8.md`, `REJESTR_BLEDOW_GENERACJI_sc9_sc10_PROCES.md`, `LISTA_KONTROLNA_KARTY_UJECIA.md`, `WYTYCZNE_AGENTOW_GRAFIKA.md`, `AUDYT_KOMPLETU_SC7-10.md`. Dalej: `docs/produkcja/REJESTR_BLEDOW_E01.md`, `autobot/WYBORY_TRWALE.md`, `autobot/DECYZJE.md` (ECHO-250…314).
+
+## ZERO · Kontrola po montażu odcinków 1–2
+
+Przed zatwierdzeniem lokacji porównaj rzut z kamerami oraz widoki czterech ścian. Zidentyfikuj każde okno i widok za nim, drzwi i kierunek otwierania, lampy, sprzęty i meble. Oznacz krzesła i zapisz, które są zasłonięte lub poza kadrem. Sprawdź położenie ekranu względem klawiatury, zewnętrzna pokrywa laptopa pozostaje niezmienna przy wyłączeniu.
+
+Zestaw zdjęcia według kolejności montażu. Sprawdź liczbę osób, tożsamość wchodzącej postaci, przebieg przedramienia do dłoni, kontakt palców z rekwizytem oraz odległości talerza i łyżki od krawędzi stołu z uwzględnieniem perspektywy. Porównaj obszary poza poprawką. Do PDF i generacji wybierz ten sam zatwierdzony wariant, także po powrocie do wcześniejszej wersji.
+
+Stosuj [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md) oraz [mapę wersji](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md). Przy każdym błędzie zapisz ID ujęcia, wersję, objaw, pomiar, poprawkę, dowód po poprawce i wynik ponownego testu. Bez dowodu pozostaw WAIT. Akceptację właściciela odnotuj osobno. [Arkusz odcinka 3](../../../docs/produkcja/ODCINEK_03/KONTROLA_UJEC.tsv) służy jako wzór.
