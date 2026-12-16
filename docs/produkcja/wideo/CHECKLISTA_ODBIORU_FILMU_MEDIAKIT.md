@@ -1,5 +1,8 @@
 # ZERO E01 · Odbiór nagranego filmu z użyciem AI MediaKit
 
+> **ZERO-DOC-12/R1** · Sprawdź cztery ściany, kamery, strony rekwizytów i kontakt palców. Porównaj pierwszą, środkową i ostatnią klatkę oraz momenty przesłonięć. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 ## Synchronizacja dialogów — decyzja Macieja po scenie 11
 
 Zaakceptowana wersja sceny 11 to [SC11-PL-v8b.mp4](../../../media/film11/SC11-PL-v8b.mp4). Zachować bez zmian. [Przykład korekty czasu w montażu](../../../.github/workflows/zero-sc11-sync8c.yml). Poniższa kolejność ma pierwszeństwo przy korekcie ust w animacji ZERO.

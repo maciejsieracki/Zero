@@ -1,4 +1,7 @@
 # ZERO • Montaż scen 7–10 • uwagi Macieja
+
+> **ZERO-DOC-12/R1** · Etap pośredni. Aktualny eksport PL to ZERO-02-PL. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
 Wszystkie czasy dotyczą montażu po skróceniu. Oryginał trwał 11 234 klatki. Wersja po zmianach ma 11 174 klatki przy 24 kl./s.
 
 | Miejsce | Zgłoszenie i zmiana | Kryterium kontroli |

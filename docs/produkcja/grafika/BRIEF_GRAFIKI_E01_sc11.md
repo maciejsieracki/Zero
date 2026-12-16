@@ -1,5 +1,8 @@
 # Brief grafiki E01 — scena 11 (dawna scena 7, T−7, sala wideokonferencji): klatki startowe do wklejenia w czat generujący obrazy
 
+> **ZERO-DOC-12/R1** · S11 po akceptacji v8b. Kontroluj liczbę krzeseł, jednolity tył laptopa i dłoń na szybie. Lekarz mówi od szerokiego planu. Myśl Agi bez ruchu ust. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Plik dla zewnętrznego systemu generowania obrazów (czat GPT). Ten plik nic nie generuje i nic nie kosztuje. Czat pobiera wszystko sam z GitHuba według `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc11.md`; właściciel niczego nie przenosi. Od odblokowania połączenia z GPT klatki może generować także sesja Claude według tego samego briefu (ECHO-220).
 
 - **Scena (numer w filmie):** scena 11 = dawna scena 7 (oznaczenia ujęć `UJ12-…`, karta `docs/produkcja/wideo/KARTY_UJEC_scena7.md`) — wg `docs/produkcja/NUMERACJA_SCEN_E01.md`. Scenę 12 i wstawkę T−5 opracowuje osobny brief.

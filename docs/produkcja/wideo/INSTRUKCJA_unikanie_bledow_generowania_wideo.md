@@ -1,5 +1,8 @@
 # ZERO — instrukcja: jak unikać błędów przy generowaniu wideo i audio
 
+> **ZERO-DOC-12/R1** · Sprawdź cztery ściany, kamery, strony rekwizytów i kontakt palców. Porównaj pierwszą, środkową i ostatnią klatkę oraz momenty przesłonięć. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Obowiązkowa lektura przed każdym zleceniem generowania (Seedance, Seedream, ElevenLabs) i przed każdym
 montażem sceny. Powstała 2026-12-05 na podstawie scen 0, 1 i 2 (E01) i prośby właściciela:
 „zapisz, jakie problemy napotkaliśmy i jak je rozwiązaliśmy, żebyśmy zawsze to czytali”.

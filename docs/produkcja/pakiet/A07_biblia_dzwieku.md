@@ -1,5 +1,8 @@
 # A07 — Biblia dzwieku E01 ADAM (narzedzie docelowe: Seedance 2.5)
 
+> **ZERO-DOC-12/R1** · Głos przypisz do postaci i języka w każdej kwestii. Porównaj oryginał z EN, oddechy, akcent i granice widocznej mowy. Szept norweski pozostaje. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 | Pole | Wartosc |
 |---|---|
 | ID tematu | ZERO-PAKIET-007-biblia-dzwieku (pozycja A07 pakietu, fundament serialu, fala 1; zlecenie: `autobot/zlecenia/ZERO-PAKIET-007-biblia-dzwieku.md`) |

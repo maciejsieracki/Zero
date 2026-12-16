@@ -1,5 +1,8 @@
 # E01 — Blok P3 („Zdrada”, Warszawa, ok. 25 lat po przyjeździe): karty ujęć z rozpisaniem sekunda po sekundzie
 
+> **ZERO-DOC-12/R1** · S10. Zachowaj pierwotne 22, jedną lampę wiszącą i widoczną tylko prawą dłoń przy zlewie w zbliżeniu. Wejście Agi od tyłu ramki, biurko nieruchome. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 **Aktualizacja właściciela SC10.** UJ11-32, K17 — „Jest projekt w Oslo. Dostałam dofinansowanie.” Poprzedni plik E01-P3-017.mp3 i czasy v4 są historyczne. Przed wideo wymagane nagranie nowego tekstu, pomiar i synchronizacja. Poniższe porównania ze starszym scenariuszem odnoszą się do poprzedniej wersji.
 
 W UJ11-19 i 20 Marek stoi twarzą do okna po lewej od baterii z dwoma pokrętłami. Firanka zajmuje lewą część szyby poniżej połowy. Od kredensu z ręcznikami do zlewu jest jeden moduł wg planszy 17 z szufladą z gałką nad pojedynczymi drzwiczkami. W UJ11-20 pokazać brzeg stołu bez fałszywej ściany. W UJ11-23 i 24 Marek opiera się tyłem o zlew. W UJ11-27 jak w 28 biurko stoi pod lewą ścianą, drzwi po prawej na prostopadłej ścianie. W 27 Aga jeszcze nie weszła.

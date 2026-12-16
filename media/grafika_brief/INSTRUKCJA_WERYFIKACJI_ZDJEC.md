@@ -1,5 +1,8 @@
 # Image verification instructions: E01 scenes 7 and 8 (AutoBot method)
 
+> **ZERO-DOC-12/R1** · Sprawdź cztery ściany, kamery, strony rekwizytów i kontakt palców. Porównaj pierwszą, środkową i ostatnią klatkę oraz momenty przesłonięć. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 [Obowiązkowa kontrola ciągłości dla wszystkich scen E01](#sc-continuity) obowiązuje także poza scenami 7 i 8.
 
 **Dla właściciela (PL):** ten plik czyta zewnętrzny czat-weryfikator. Po każdym wygenerowanym obrazie scen 7–8 wklej mu ten plik (albo link raw) i obraz; czat sprawdza obraz od zera wobec bloku z briefu i referencji, tak jak nasi Evaluatorzy, i zwraca werdykt PASS / PASS-WITH-NOTES / FAIL z gotową poprawką do wklejenia generatorowi. Sam niczego nie poprawia. Kontrola zewnętrzna jest tylko etapem wstępnym; akceptacja wymaga niezależnej weryfikacji po stronie Claude i odrębnego Final Control. Limit: 5 ocenionych przebiegów na klatkę, potem BLOCK i pytanie do właściciela (ECHO-215). Każdy punkt listy ma źródło w repozytorium (ID z rejestru błędów `B-nnn`, z checklist `K-/G-/KK-`, decyzje `ECHO-nnn`). Pozycje bez źródła są oznaczone „(proposal, no source)”. Tabela pokrycia źródeł jest w Dodatku A.

@@ -1,5 +1,8 @@
 # Fix instructions for the image chat: E01 scenes 7 and 8, three rejected START frames (version 2)
 
+> **ZERO-DOC-12/R1** · S07. W odcinku 2 po v40 zastosowano v41 i bliższy plan w przedziale [2025, 2086) klatek, aby ominąć dryf krzesła. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 **Dla właściciela (PL):** wklej czatowi graficznemu cały ten plik albo jego link raw (na dole). Czat sam pobiera wszystkie pliki z GitHuba. Dotyczy trzech klatek START odrzuconych w wewnętrznej ocenie r1 (`docs/produkcja/grafika/OCENA_KLATEK_sc7_sc8_r1.md`, rejestr `WIDEO-E01-K-001…003`). Źródła decyzji: ECHO-216, ECHO-217, ECHO-219.
 
 ---

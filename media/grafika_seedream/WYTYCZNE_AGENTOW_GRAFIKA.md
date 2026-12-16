@@ -1,5 +1,8 @@
 # Wytyczne dla agentów: generacja grafiki
 
+> **ZERO-DOC-12/R1** · Sprawdź cztery ściany, kamery, strony rekwizytów i kontakt palców. Porównaj pierwszą, środkową i ostatnią klatkę oraz momenty przesłonięć. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Do wklejenia w prompt. Wpisy BG-xxx: `REJESTR_BLEDOW_GENERACJI_sc7_sc8.md`, `REJESTR_BLEDOW_GENERACJI_sc9_sc10_PROCES.md`. Przed pisaniem karty czytaj `LISTA_KONTROLNA_KARTY_UJECIA.md`.
 
 ## Zasady wspólne

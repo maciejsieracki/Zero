@@ -1,5 +1,8 @@
 # E01 — Wstawka medialna T-10 (studio informacyjne): karty ujęć z rozpisaniem sekunda po sekundzie
 
+> **ZERO-DOC-12/R1** · T−10 należy do odcinka 1 między S03 i S04. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
 sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
 

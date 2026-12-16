@@ -1,5 +1,8 @@
 # Instructions for the image chat: E01 scene 9 (Oslo, T-8) and insert T-7 (step by step)
 
+> **ZERO-DOC-12/R1** · S09. Usuń przekładanie dokumentów, wydłuż czytanie o 36 klatek. Spokojny wydech. T−7 zamyka odcinek 2 po S11. Polsat, TVN24 i CNN kolejno z głosem. Różne studia i budynki. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Everything you need is in the GitHub repository `maciejsieracki/Zero`, branch `claude/friendly-franklin-mn4e88`. The owner will NOT download or attach any file by hand: fetch every file yourself from the raw URLs below. All files are loose in the repository (no zip package).
 
 **Path to URL rule:** any path written in the brief (for example `media/referencje/postacie/VERA_dzis64_glowny.jpg`) becomes a raw URL by putting this prefix in front of it:

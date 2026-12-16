@@ -1,5 +1,8 @@
 # ZERO — A04 Arkusze głosów (pakiet produkcyjny E01, narzędzie docelowe Seedance 2.5)
 
+> **ZERO-DOC-12/R1** · Głos przypisz do postaci i języka w każdej kwestii. Porównaj oryginał z EN, oddechy, akcent i granice widocznej mowy. Szept norweski pozostaje. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 > **ECHO-391 (R2): dyżurna/dyspozytorka wypada ze sceny 8 (kwestia E01-S06-001 nieużywana, plik nagrania zostaje); telefon dzwoni na biurku Marty. Wiersze o Dyżurnej poniżej (obsada, głos DR-03/RO-12, GO-04, referencje CH-13/KBP-18, relacje „dyżurna informuje o połączeniu”) = historia, nie generować.**
 
 **ID tematu:** ZERO-PAKIET-004-arkusze-glosow (pozycja A04 pakietu; fala 1; ECHO-040, ECHO-041, ECHO-042)

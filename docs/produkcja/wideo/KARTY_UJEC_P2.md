@@ -1,5 +1,8 @@
 # E01 — Blok P2 (Warszawa, ok. 11 lat po przyjeździe): karty ujęć z rozpisaniem sekunda po sekundzie
 
+> **ZERO-DOC-12/R1** · S07. W odcinku 2 po v40 zastosowano v41 i bliższy plan w przedziale [2025, 2086) klatek, aby ominąć dryf krzesła. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
 sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
 

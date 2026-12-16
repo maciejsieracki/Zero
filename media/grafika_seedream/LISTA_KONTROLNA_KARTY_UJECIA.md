@@ -1,5 +1,8 @@
 # Lista kontrolna karty ujęcia i opisu dla generatora
 
+> **ZERO-DOC-12/R1** · Sprawdź cztery ściany, kamery, strony rekwizytów i kontakt palców. Porównaj pierwszą, środkową i ostatnią klatkę oraz momenty przesłonięć. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Skróty: BG = wpisy w `REJESTR_BLEDOW_GENERACJI_sc7_sc8.md` (001-018) i `REJESTR_BLEDOW_GENERACJI_sc9_sc10_PROCES.md` (500-528). RL = retusz lokalny.
 
 ## Zawsze podaj

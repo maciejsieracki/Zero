@@ -1,5 +1,8 @@
 # E01 — Wstawka medialna T-7 (ekrany, kolejki, telefon Karoliny): karty ujęć z rozpisaniem sekunda po sekundzie
 
+> **ZERO-DOC-12/R1** · T−7 zamyka odcinek 2 po S11. Polsat, TVN24 i CNN kolejno z głosem. Różne studia i budynki. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Polecenie właściciela (2026-12-06): „tak dokładnie musisz opisywać wszystkie sceny na podstawie obecnych błędów […] sekundę po
 sekundzie, co się ma dziać, co ktoś ma robić, jak ma otwierać, jak ma przechodzić, skąd ma wchodzić”.
 

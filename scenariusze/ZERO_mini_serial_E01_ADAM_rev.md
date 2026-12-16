@@ -98,9 +98,9 @@ jako sceny, wstawki medialne nie mają numeru; w nawiasie dawny numer:
 SCENA 0 czołówka -> SCENA 1 Oslo (T−14; dawniej 3) -> SCENA 2 Nowy Świat
 (dawniej 1) -> SCENA 3 PSE (dawniej 2) -> wstawka T−10 -> SCENA 4 szpital
 (T−9) -> SCENA 5 Vera, przeszłość (dawniej blok P1) -> SCENA 6 PSE (T−9;
-dawniej 5) -> SCENA 7 przeszłość (dawniej blok P2) -> SCENA 8 (T−9; dawniej 6)
--> SCENA 9 (T−8; dawniej 8) -> wstawka T−7 -> SCENA 10 przeszłość (dawniej
-blok P3) -> SCENA 11 (T−7; dawniej 7) -> SCENA 12 (T−6; dawniej 9) ->
+dawniej 5) [koniec odcinka dystrybucyjnego 1] -> SCENA 7 przeszłość (dawniej blok P2) -> SCENA 8 (T−9; dawniej 6)
+-> SCENA 9 (T−8; dawniej 8) -> SCENA 10 przeszłość (dawniej
+blok P3) -> SCENA 11 (T−7; dawniej 7) -> wstawka T−7 [koniec odcinka dystrybucyjnego 2] -> SCENA 12 (T−6; dawniej 9) ->
 wstawka T−5 -> SCENA 13 przeszłość (dawniej blok P4) -> SCENA 14 (T−5;
 dawniej 10) -> SCENA 15 (T−4; dawniej 11) -> SCENA 16 (T−1; dawniej 12) ->
 wstawka T−1 -> SCENA 17 (T0; dawniej 13) -> SCENA 18 Zero Day (T0; dawniej
@@ -505,7 +505,7 @@ Normalna środa. Marta wraca do swoich monitorów.
   Dźwięk: tło sali bez buczenia, efekty na zmierzonych klatkach.
 
 
-WSTAWKA MEDIALNA -- T−10  [CZAS: ok. 0,75 min]
+WSTAWKA MEDIALNA -- T−10  [CZAS MONTAŻU PL 23,5 s]
 
   Kadr telewizyjny. Ton: profesjonalny. Zarządzany niepokój.
 
@@ -658,7 +658,7 @@ BLOK PRZESZŁOŚCI (1) -- WARSZAWA, 40 LAT WCZEŚNIEJ
 ---
 
 
-SCENA 5  [dawniej: blok P1]  [CZAS: 2:14 -- film zamknięty, ECHO-144]
+SCENA 5  [dawniej: blok P1]  [CZAS MONTAŻU PL 108,833 s]
 INT. KORYTARZ WYDZIAŁU BIOLOGII UW / GABINET DĄBROWSKIEGO -- PRZESZŁOŚĆ
 (VERA MA 24 LATA)
 
@@ -827,7 +827,7 @@ z Polski (kanon od ECHO-147).
   pierwotnej głośności.
 
 
-SCENA 6  [dawniej: SCENA 5]  [CZAS: 1:14 wg zmierzonego audio (73,7 s) -- ECHO-156]
+SCENA 6  [dawniej: SCENA 5]  [CZAS MONTAŻU PL 73,042 s]
 INT. CENTRUM PSE -- POPOŁUDNIE
 T−9
 
@@ -1248,7 +1248,7 @@ BLOK PRZESZŁOŚCI (2) -- WARSZAWA, 29 LAT WCZEŚNIEJ
 ---
 
 
-SCENA 7  [dawniej: blok P2]  [CZAS: ok. 4 min]
+SCENA 7  [dawniej: blok P2]  [CZAS MONTAŻU PL 146,5 s]
 INT. LABORATORIUM UW / MIESZKANIE -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 35 LAT)
 
@@ -1312,6 +1312,8 @@ Marek wstaje. Zbiera papiery przy tym samym szarym biurku.
   VERA
   Będę na ósmą. Dobranoc.
 
+Vera wstaje. Bliższy plan podczas odejścia. Krzesła i tło nieruchome.
+
 Vera wychodzi. Marek przez chwilę patrzy na puste drzwi.
 Potem patrzy na tablicę. Na dwa kolory pisma.
 
@@ -1356,7 +1358,7 @@ zerka na nich znad garnka, z łyżką w ręce.
 Koniec bloku przeszłości.
 
 
-SCENA 8  [dawniej: SCENA 6]  [CZAS: ok. 2 min]
+SCENA 8  [dawniej: SCENA 6]  [CZAS MONTAŻU PL 55,833 s]
 INT. CENTRUM PSE -- POPOŁUDNIE
 T−9
 
@@ -1367,6 +1369,8 @@ Oblicza coś. Rozmawia z Tomkiem przy mapie sieci.
 Biurka stykają się w prostych, równoległych rzędach.
 
 Nagle: zadzwonił telefon na jej biurku.
+Słuchawka od początku leży na widełkach. Marta podnosi ją do ucha.
+Po rozmowie odkłada ją raz na podstawę po lewej stronie klawiatury.
 
   MARTA (odbiera, siedząc)
   Kowalska, słucham.
@@ -1416,7 +1420,7 @@ gdzie leży żółta teczka.
 Potem wraca do pracy.
 
 
-SCENA 9  [dawniej: SCENA 8]  [CZAS: ok. 1,5 min]
+SCENA 9  [dawniej: SCENA 8]  [CZAS MONTAŻU PL 56 s]
 INT. MIESZKANIE VERY, OSLO -- WIECZÓR
 T−8
 
@@ -1432,7 +1436,7 @@ Obok laptopa: wydruki. Na wierzchu strona tytułowa publikacji.
 Nazwisko autora: prof. Marek Dąbrowski.
 W przypisach, drobnym drukiem: "V. Strand (dane własne, niepublikowane)."
 
-Vera przesuwa wydruk. Chowa pod innymi papierami.
+Vera nadal czyta przy biurku. Stosy dokumentów pozostają nieruchome.
 Bierze telefon. Patrzy na ekran. Trzyma go w tej samej dłoni
 od podniesienia do odłożenia. Pozostałe papiery leżą nieruchomo.
 
@@ -1442,29 +1446,11 @@ dziewczynkami, wszyscy w parku, słońce.
 Vera patrzy na zdjęcie przez chwilę.
 Kciuk przy przycisku. Nie naciska.
 
-Odkłada telefon ekranem do dołu.
+Odkłada telefon ekranem do dołu. Cichy wydech na tle deszczu.
 Podchodzi do okna. Oslo w nocy -- spokojne, nieświadome.
 
 Trzeci przypadek w Berlinie. Vera wie, co to znaczy.
 Tylko ona wie.
-
-
-WSTAWKA MEDIALNA -- T−7  [CZAS: ok. 1 min]
-
-  Kilka ekranów naraz. Ton zmienił się --
-  nie panika, ale już nie spokój.
-
-Pasek TVN: "WIRUS Y (HYV-1): ŚMIERTELNOŚĆ U MĘŻCZYZN WYSOKA -- WHO POTWIERDZA"
-Pasek TVN24: "WIRUS Y -- ŚMIERTELNOŚĆ BARDZO WYSOKA U HOSPITALIZOWANYCH MĘŻCZYZN"
-Pasek CNN po angielsku: "MALE DEATHS SURGE ACROSS EUROPE"
-
-Kolejka przed szpitalem w Warszawie -- długa, spokojna.
-Kolejka przed apteką -- wykupione maseczki.
-
-Kadr: telefon Karoliny. Wiadomość od Michała, godzina 18:23:
-"Cześć :) słyszałaś o tym? Tata mówi żeby się nie panikować.
-Mam trochę gardło ale pewnie z klimy. Jutro normalnie tak?"
-Karolina pisze odpowiedź. Widz nie widzi treści.
 
 
 ---
@@ -1472,7 +1458,7 @@ BLOK PRZESZŁOŚCI (3) -- WARSZAWA, ZDRADA
 ---
 
 
-SCENA 10  [dawniej: blok P3]  [CZAS MONTAŻU v17: 3 min 27,25 s]
+SCENA 10  [dawniej: blok P3]  [CZAS MONTAŻU PL 207,25 s]
 INT. KORYTARZ WYDZIAŁU / GABINET / MIESZKANIE -- PRZESZŁOŚĆ
 (VERA MA OKOŁO 49 LAT)
 
@@ -1488,7 +1474,7 @@ Przez szparę: Marek przy biurku. Obok niego -- DOKTORANTKA,
 może 27 lat. Przechylona nad jego biurkiem. Zbyt blisko.
 Marek szepcze. Słychać rytm mowy, słów nie da się rozróżnić.
 Dziewczyna porusza ustami i cicho się śmieje.
-Marek lekko się uśmiecha. Kładzie dłoń na jej ramieniu,
+Marek ciepło, ledwie dostrzegalnie się uśmiecha. Kładzie dłoń na jej ramieniu,
 przesuwa ją wzdłuż przedramienia i nakrywa jej dłoń na biurku.
 
 Vera przystaje. Przez dłuższą chwilę obserwuje ich przez szparę.
@@ -1502,6 +1488,7 @@ Cięcie. Mieszkanie. Wieczór.
 
 Vera siedzi przy stole z kubkiem. Na blacie talerz, łyżka
 oraz podkładka. Do kuchni wchodzi Aga (19 lat).
+Od początku jedna lampa wisząca. Lodówka frontem do okna.
 Stawia plecak przy drzwiach. Otwiera lodówkę zwróconą frontem
 ku oknu. Drzwiczki mają swobodny prześwit.
 
@@ -1548,6 +1535,7 @@ Biała firanka osłania mniej niż połowę okna.
   Wiem o Kaśce.
 
 Marek stoi przy zlewie, tyłem do Very, dłońmi wsparty o brzeg.
+W zbliżeniu tułów zasłania lewą dłoń. Widać tylko prawą.
 Nie odwraca się od razu.
 
   DĄBROWSKI
@@ -1562,8 +1550,8 @@ Marek odwraca się. Patrzy na nią.
   (po chwili powoli opuszcza głowę, mówi ze spuszczonym wzrokiem)
   Nie wiem.
 
-Marek pozostaje tak przez chwilę, dopiero potem podnosi głowę.
-Vera spuszcza głowę. Zamyka oczy. Długo milczy.
+Marek trwa tak przez dwie sekundy, potem raz podnosi głowę.
+Vera spuszcza głowę. Zamyka oczy. Po dwóch sekundach powoli podnosi głowę. Oboje bez kiwania.
 Powoli podnosi wzrok. Tej odpowiedzi się spodziewała i bała.
 
   VERA
@@ -1616,6 +1604,7 @@ Aga podchodzi. Siada na krześle przy biurku.
 
   AGA
   (przeciąga pytająco, czeka na odpowiedź matki)
+  (łagodnie, pytająco, bez pretensji)
   Co?
 
   VERA
@@ -1640,11 +1629,12 @@ do dwóch pudełek i jednej walizki.
 Koniec bloku przeszłości.
 
 
-SCENA 11  [dawniej: SCENA 7]  [CZAS: ok. 3 min]
+SCENA 11  [dawniej: SCENA 7]  [CZAS MONTAŻU PL 66,125 s]
 INT. SZPITAL BIELAŃSKI, ODDZIAŁ CHORÓB ZAKAŹNYCH -- WIECZÓR
 T−7
 
   Wideokonferencja. Twarze lekarzy z Europy na ekranie.
+  Lekarz zaczyna już w szerokim planie i mówi dalej na zbliżeniu.
 
   LEKARZ Z BERLINA
   Śmiertelność wynosi już kilkadziesiąt procent wśród
@@ -1668,17 +1658,44 @@ Cisza na połączeniu.
   Mechanizm wyklucza ewolucję naturalną.
   WHO i Interpol prowadzą śledztwo.
 
-Aga rozłącza połączenie. Siedzi bez ruchu.
+Aga rozłącza połączenie. Siedzi bez ruchu. Tył laptopa nie zmienia koloru.
 
 Wstaje. Idzie do okna. Na korytarzu za szybą -- Paweł.
 Żywy. Rozmawia z rezydentką, gestykuluje, tłumaczy.
 
-Aga kładzie dłoń na szybie.
+Delikatna dłoń Agi dotyka szyby.
 
-Chromosom Y. Selektywna sekwencja. Kaskada odpornościowa.
+  AGA (szept w myślach, usta pozostają zamknięte)
+  Chromosom Y. Selektywna sekwencja. Kaskada odpornościowa.
 
 Jej twarz -- skupienie lekarki. Ale pod spodem coś jeszcze.
 Coś, czego widz jeszcze nie potrafi nazwać.
+
+
+WSTAWKA MEDIALNA -- T−7  [CZAS MONTAŻU PL 38 s]
+
+  Kolejno trzy różne studia i trzech prowadzących. Narasta napięcie.
+
+
+POLSAT (6 s)
+Światowa Organizacja Zdrowia potwierdza wysoką śmiertelność wśród zakażonych mężczyzn.
+Pasek Polsat: "WIRUS Y (HYV-1): ŚMIERTELNOŚĆ U MĘŻCZYZN WYSOKA -- WHO POTWIERDZA"
+
+TVN24 (6 s)
+Sytuacja staje się coraz poważniejsza. Szpitale odnotowują gwałtowny wzrost liczby zgonów.
+Pasek TVN24: "WIRUS Y -- ŚMIERTELNOŚĆ BARDZO WYSOKA U HOSPITALIZOWANYCH MĘŻCZYZN"
+
+CNN (4 s)
+Male deaths are surging across Europe.
+Pasek CNN po angielsku: "MALE DEATHS SURGE ACROSS EUROPE"
+
+Kolejka przed szpitalem w Warszawie -- długa, spokojna. (4 s)
+Kolejka przed apteką -- wykupione maseczki. Inny budynek. (4 s)
+
+SMS (10 s). Kadr: telefon Karoliny. Wiadomość od Michała, godzina 18:23:
+"Cześć :) słyszałaś o tym? Tata mówi żeby się nie panikować.
+Mam trochę gardło ale pewnie z klimy. Jutro normalnie tak?"
+Karolina pisze odpowiedź. Widz nie widzi treści. (4 s)
 
 
 SCENA 12  [dawniej: SCENA 9]  [CZAS: ok. 3 min]

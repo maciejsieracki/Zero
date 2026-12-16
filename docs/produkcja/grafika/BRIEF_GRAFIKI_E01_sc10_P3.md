@@ -1,5 +1,8 @@
 # Brief grafiki E01 — scena 10 (dawny blok P3, „Zdrada”): klatki startowe do wklejenia w czat generujący obrazy
 
+> **ZERO-DOC-12/R1** · S10. Zachowaj pierwotne 22, jedną lampę wiszącą i widoczną tylko prawą dłoń przy zlewie w zbliżeniu. Wejście Agi od tyłu ramki, biurko nieruchome. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Plik dla zewnętrznego czatu generującego obrazy (albo dla własnego generowania wg ECHO-220). Ten plik nic nie generuje i nic nie kosztuje. Wariant, w którym czat sam pobiera pliki z GitHuba: `media/grafika_brief/INSTRUKCJA_DLA_CZATU_sc10.md`.
 
 - **Wersja:** GRAF-sc10-KUCHNIA-ECHO229, runda 1 (2026-12-09). Wyzwalacz: ECHO-228 (Q43 B) i ECHO-229 (Q44 B). Zastępuje poprzednią wersję briefu w całości.

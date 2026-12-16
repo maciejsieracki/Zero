@@ -1,5 +1,8 @@
 # Instructions for the image chat: E01 scene 11 (old scene 7, T−7, hospital video-conference room), step by step
 
+> **ZERO-DOC-12/R1** · S11 po akceptacji v8b. Kontroluj liczbę krzeseł, jednolity tył laptopa i dłoń na szybie. Lekarz mówi od szerokiego planu. Myśl Agi bez ruchu ust. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Everything you need is in the public GitHub repository `maciejsieracki/Zero`, branch `claude/friendly-franklin-mn4e88`. The owner will NOT download, move or attach any file by hand: fetch every file yourself from the raw URLs below.
 
 **Path to URL rule:** any repository path written in the brief (for example `media/referencje/postacie/AGA_dzis34_glowny.jpg`) becomes a raw URL by putting this prefix in front of it:

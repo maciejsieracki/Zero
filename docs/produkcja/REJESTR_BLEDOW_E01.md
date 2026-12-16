@@ -1,5 +1,8 @@
 # Rejestr błędów E01 — wszystkie błędy obrazu, wideo, audio, montażu i procesu
 
+> **ZERO-DOC-12/R1** · Rozszerzenie rejestru. Q01–05 obejmują m.in. lampę i laptop, Q06–09 dryf tła oraz ruch dłoni, Q10–15 głosy, synchronizację i odbiór. Powtarzające się błędy wiąż z testem i ponownie sprawdź po eksporcie. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 **SC10** · [Historia błędów i decyzji dla 47 plansz](../../media/grafika_seedream/REJESTR_BLEDOW_GENERACJI_sc9_sc10_PROCES.md#sc10-47) · [Obowiązkowa kontrola przed wideo](../../media/grafika_brief/INSTRUKCJA_WERYFIKACJI_ZDJEC.md#sc-continuity). Przy ponownej ocenie stosować najnowszą decyzję dla danego wariantu.
 
 Stan: 2026-12-07. Źródła: wszystkie wiadomości właściciela z sesji produkcji E01 (bezpośrednie i kolejkowane, ok. 570), odpowiedzi ABC, `autobot/DECYZJE.md` (ECHO), `docs/produkcja/wideo/INSTRUKCJA_unikanie_bledow_generowania_wideo.md` (§0–§19), pliki `REGENERACJA_sceny_*.md`, karty ujęć (`KARTY_UJEC_*`).

@@ -1,5 +1,8 @@
 # Instrukcja: generowanie i weryfikacja klatek (obrazów startowych i referencyjnych) — proces AutoBot (ECHO-155 i ECHO-215)
 
+> **ZERO-DOC-12/R1** · Sprawdź cztery ściany, kamery, strony rekwizytów i kontakt palców. Porównaj pierwszą, środkową i ostatnią klatkę oraz momenty przesłonięć. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Dotyczy każdej sceny E01 i kolejnych odcinków. Polecenie właściciela (2026-12-07): „przygotuj instrukcję weryfikacji bardzo
 szczegółową dla subagentów, jak będą generować zdjęcia, żeby wiedzieli, jak je mają generować i jak je mają weryfikować.
 Poza tym dobrze było zastosować metodę AutoBot do weryfikacji. […] zaoszczędzi mi to mnóstwo pracy i opisywania, co jest nie tak”.

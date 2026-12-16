@@ -1,5 +1,8 @@
 # E01 — instrukcja generowania audio w ElevenLabs
 
+> **ZERO-DOC-12/R1** · Głos przypisz do postaci i języka w każdej kwestii. Porównaj oryginał z EN, oddechy, akcent i granice widocznej mowy. Szept norweski pozostaje. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 | Pole | Wartość |
 |---|---|
 | ID tematu | ZERO-PAKIET-026-instrukcja-elevenlabs-e01 |

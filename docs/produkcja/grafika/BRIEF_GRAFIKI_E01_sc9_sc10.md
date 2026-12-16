@@ -1,5 +1,8 @@
 # Brief grafiki E01 — sceny 9 (z wstawką T−7) i 10: klatki START/KONIEC pod zdjęcia przez API (runda 3 fali 0, stan po rundzie 3)
 
+> **ZERO-DOC-12/R1** · S09. Usuń przekładanie dokumentów, wydłuż czytanie o 36 klatek. Spokojny wydech. S10. Zachowaj pierwotne 22, jedną lampę wiszącą i widoczną tylko prawą dłoń przy zlewie w zbliżeniu. Wejście Agi od tyłu ramki, biurko nieruchome. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Pakiet przygotowawczy dla generacji obrazów przez API (ECHO-237, ECHO-254, ECHO-257). Ten plik niczego nie generuje i nic nie kosztuje; szacunek kosztu jest w sek. 7. Wyzwalacz: ECHO-271 (właściciel, 2026-12-10: po scenach 7–8 przygotować scenariusz sc. 9–10 pod zdjęcia). Wzór formatu: `docs/produkcja/grafika/BRIEF_GRAFIKI_E01_sc7_sc8.md` i `media/grafika_api/INWENTARZ_KLATEK_sc7_sc8.md`; lista klatek ze stanem: `docs/produkcja/grafika/INWENTARZ_sc9_sc10.md`.
 
 - **Sceny (numery w filmie):** scena 9 = dawna scena 8 (Vera w Oslo, ujęcia `UJ13-01…12`, karta `docs/produkcja/wideo/KARTY_UJEC_scena8.md`); wstawka T−7 (bez numeru, po scenie 9; `UJ10-01…07`, karta `docs/produkcja/wideo/KARTY_UJEC_wstawka_T7.md`); scena 10 = dawny blok P3 (`UJ11-01…44`, karta `docs/produkcja/wideo/KARTY_UJEC_P3.md`, nadrzędna A0.6) — wg `docs/produkcja/NUMERACJA_SCEN_E01.md`.

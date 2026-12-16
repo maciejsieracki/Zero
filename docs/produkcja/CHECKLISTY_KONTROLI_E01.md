@@ -1,5 +1,8 @@
 # Checklisty kontroli E01 — klatki, wideo, audio, montaż
 
+> **ZERO-DOC-12/R1** · Dołącz Q01–Q15 do odbioru. Każdy wynik powiąż z plikiem, wersją i dowodem. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Stan: 2026-12-07. Podstawa: `docs/produkcja/REJESTR_BLEDOW_E01.md` (pozycje B-nnn). Lektura obowiązkowa dla Operatora i Evaluatora.
 
 **Zasady:**

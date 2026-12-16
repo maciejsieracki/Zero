@@ -1,5 +1,8 @@
 # Rejestr błędów generacji sc. 9–10 i błędów procesu (BG-500…)
 
+> **ZERO-DOC-12/R1** · S09. Usuń przekładanie dokumentów, wydłuż czytanie o 36 klatek. Spokojny wydech. S10. Zachowaj pierwotne 22, jedną lampę wiszącą i widoczną tylko prawą dłoń przy zlewie w zbliżeniu. Wejście Agi od tyłu ramki, biurko nieruchome. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Stan 2026-12-11 (ECHO-293, -313). Źródła: `E01_sc9_sc10/` (EVAL, FC, RAPORT), `autobot/DECYZJE.md`. Sc. 7–8: osobny rejestr. [S] = obserwacja sesji bez pliku źródłowego.
 
 ## A. Obraz

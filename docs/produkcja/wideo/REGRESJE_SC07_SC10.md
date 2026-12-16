@@ -1,5 +1,8 @@
 # E01 · rejestr przykładów i obowiązkowe testy filmu po scenach 7–10
 
+> **ZERO-DOC-12/R1** · S07. W odcinku 2 po v40 zastosowano v41 i bliższy plan w przedziale [2025, 2086) klatek, aby ominąć dryf krzesła. S09. Usuń przekładanie dokumentów, wydłuż czytanie o 36 klatek. Spokojny wydech. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Źródła to uwagi Macieja, [scenariusz](../../../scenariusze/ZERO_mini_serial_E01_ADAM_rev.md), [decyzja SC07](../../../media/E01_sc7/montaz/OBOWIAZUJACA_SCENA07.md), [SC08](../../../media/E01_sc8/montaz/montaz10/ZERO-E01-SC08-montaz10.mp4) i [SC10 v17](../../../media/E01_sc10/montaz/SCENA10_v17.mp4). Zapis obejmuje również odrzucone próby i zmiany reżyserskie. Nie jest listą usterek ostatniego eksportu ani nową akceptacją. W SC09 ukrycie wydruku pozostaje warunkowe produkcyjnie. Dla SC10 zachowaj wybrany wcześniejszy wariant 22. Późniejsze ustawienie lodówki w rozmowie z Markiem właściciel pozostawił bez zmian.
 
 ## Przed generowaniem i po eksporcie

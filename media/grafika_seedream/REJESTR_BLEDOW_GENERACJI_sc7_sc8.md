@@ -1,5 +1,8 @@
 # Rejestr błędów generacji obrazów, sc. 7 i 8 (E01)
 
+> **ZERO-DOC-12/R1** · S07. W odcinku 2 po v40 zastosowano v41 i bliższy plan w przedziale [2025, 2086) klatek, aby ominąć dryf krzesła. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 ECHO-313. Źródła: EVAL, FC, RAPORT_* w `E01_sc7_sc8/`, AUDYT_KOMPLETU_SC7-10. Wzorzec: OCENA_PROCES-013. Skróty: S/K = start/koniec, ZT = zakaz tekstowy w prompcie, RL = retusz lokalny (0 USD).
 
 ## Tabela

@@ -1,5 +1,8 @@
 # E01_SCENA02_ADAM — Centrum dyspozytorskie PSE („Normalna środa”) — karty ujęć (wersja 3)
 
+> **ZERO-DOC-12/R1** · S03. Tomek mówi What? raz. Marta zachowuje kobiecy głos. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Stan: **do akceptacji właściciela; nic z tej wersji nie wygenerowano.** Przegląd wg rejestru błędów scen 00–01 (instrukcja §12) wykonany 2026-12-05 (ECHO-103).
 Pliki: specyfikacja `media/scena2/spec_scena2_flash480.json` budowana skryptem `media/scena2/zbuduj_spec_scena2.py` (zmiany TYLKO w skrypcie, potem przebudowa); referencje sali z mapą Polski `media/scena2/spec_ref_M02_mapa_Polski.json`. Poprzednie wersje: `spec_scena2_flash480_v1_statyczne.json`.
 Audio: `media/scena2/SCENA2_audio_FINAL.mp3` (61 s) — kwestie bez zmiany tempa.

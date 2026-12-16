@@ -1,5 +1,8 @@
 # Instructions for the image chat: E01 scene 10 (old block P3, "betrayal"), step by step
 
+> **ZERO-DOC-12/R1** · S10. Zachowaj pierwotne 22, jedną lampę wiszącą i widoczną tylko prawą dłoń przy zlewie w zbliżeniu. Wejście Agi od tyłu ramki, biurko nieruchome. W razie rozbieżności pierwszeństwo mają [decyzje montażowe](../../docs/produkcja/ODCINKI_01_02_MONTAZ.md) i [testy Q01–Q15](../../docs/produkcja/QA_ODCINKI_01_02.md). Starsze zatwierdzenia dotyczą ówczesnych wersji.
+
+
 Version GRAF-sc10-KUCHNIA-ECHO229, round 1 (2026-12-09). It replaces the previous version in full. The kitchen is the SAME kitchen as in scene 7 (owner decision ECHO-229); Vera's office is made first as four reference images BV1-BV4 for the owner to accept (owner decision ECHO-228).
 
 Everything you need is in the GitHub repository `maciejsieracki/Zero`, branch `claude/friendly-franklin-mn4e88`. The owner will NOT download or attach any file by hand: fetch every file yourself from the raw URLs below.
