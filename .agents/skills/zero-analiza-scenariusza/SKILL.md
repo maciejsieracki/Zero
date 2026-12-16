@@ -7,6 +7,24 @@ description: Analizuj scenariusz filmowy przed zdjęciami i generowaniem wideo. 
 
 Wynikiem jest analiza, karta każdego ujęcia, plan dźwięku, macierz materiałów i lista decyzji z dowodami. Nie zmieniaj scenariusza ani nie uruchamiaj produkcji na podstawie samego zlecenia analizy. Pracuj w języku projektu. Nie przenoś osobistych danych, kluczy ani treści innych projektów.
 
+## 0. Obowiązkowa próba sceny na papierze
+
+Po ustaleniu wersji, przed zamówieniem pierwszej klatki, przejdź scenę jako widz, aktor i montażysta. Dla każdej zmiany zapisz w scenariuszu widoczną przyczynę, działanie i skutek. W karcie technicznej umieść pozycje, czas, ograniczenia i dowód. Rozdziel decyzje autora od propozycji realizacyjnych. Przeczytaj rejestry od ostatniej aktualizacji. Każdy nowy błąd przypisz do testu poniżej lub dodaj test wraz z przykładem niepowodzenia.
+
+| Ryzyko z rejestrów E01 | Test przed zdjęciami i powód zatrzymania |
+|---|---|
+| B001–018, 182, 192, 231, 233, 251–252, BG001–003, 012–014, 500, 510, 512–514, R01–02 | Wypisz osoby widoczne, poza polem i w odbiciach. Podaj wiek w tej osi czasu, sylwetkę względem stałego obiektu, strój, zajęte dłonie, wzrok i czynność w tle aż do wyjścia. Zablokuj duplikat, nieuzasadnione zniknięcie i sprzeczne użycie ręki. Liczbę pustych miejsc wyprowadź z danej sceny. |
+| B019–057, 183–185, 228–230, 232, 239–240, 247–248, BG004–011, 501–506, R03–08 | Narysuj plan z góry z osią kamery, stroną zawiasów, łukiem otwarcia, przejściem i linią widzenia. Sprawdź każdy widok na tym samym planie. Wpisz liczbę frontów, odstępy, materiał, stałe punkty styku i stan drzwi przed wejściem. Jeśli bohater widzi przez drzwi, szczelina musi być przed nim już w podejściu. |
+| B058–064, 186–188, BG507–508 | Rozdziel ekran, odbicie i nakładkę. Zapisz dokładny tekst, godzinę, czytelny czas ekspozycji i moment reakcji. Próba czytania w czasie montażowym. Bez przypadkowych liter i drugiego urządzenia. |
+| B065–093, 193, 249, 253, 257–258, 262, R09–11 | Opisz intencję wobec partnera, rytm gestu, kontakt, pauzę i puszczenie. Przejdź trasę fizycznie na planie. Dla smutnego „nie wiem” rozpisz opuszczenie głowy, bezruch i powrót. Odrzuć potakiwanie sprzeczne z sensem kwestii. |
+| B094–105, 148–157, 194, 208–217, 227, 236, 245–246, 250, 260–261, BG015, R06–07, 16 | Porównaj ostatnią używaną klatkę z pierwszą kolejną. Przy kontynuacji przekaż ją jako START, przy wstawce również zakotwicz END w następnym ujęciu. Usuń podwójny kontakt i zdublowaną klatkę. Przy zmianie osi opisz nowe projekcje stałych punktów. Przelicz akcję po cięciu, nie według długości surowego pliku. |
+| B106–134, 195–199, 207, 254–256, R10–13 | Przeczytaj dialog w rolach. Kto do kogo, skąd wie, gdzie mieszka, czego oczekuje i dlaczego odpowiada właśnie tak? Zapisz wiążące brzmienie, wymowę, wiek głosu, emocję, osobę w kadrze, pauzy i okna ust z nagrania. Rozróżnij szept, niemą artykulację, głos spoza kadru i myśl. Nie planuj odpowiedzi bez bodźca. |
+| B135–147, 200–206, 259, R14–15 | Przypisz każdy krok, trzask, klik i szelest do źródła i fazy ruchu. Po usunięciu akcji usuń efekt. Podaj tło, perspektywę, głośność względem mowy i dozwolone zmiany światła. Seedance tylko efekty, dialog oddzielnie. |
+| B189–191, 234–235, 263, BG016, 509 | Zaplanuj czyste tło, obszar ruchu, zasłonięcia i chronione piksele. Dla nieruchomego talerza dopuszczaj stabilizację względem stołu po teście krawędzi. Dla pulsujących drzwi sprawdź perspektywę całej ściany. Nie deformuj ściany, żeby ratować mebel. |
+| B158–181, 218–226, 237–238, 241–244, 264, BG017–018, 511, 520–528 | Przypnij wersję, właściciela, zgodę, wejścia i dowód niezależnej kontroli. Zachowaj HOLD i decyzje historyczne. Przy zmianie wskazuj zależne kadry, dialog, efekty i eksport. Nie ponawiaj płatnego zadania o nieznanym wyniku. |
+
+**Warunek przejścia** — każda pozycja ma dowód w tekście, planie lub pomiarze albo uzasadnienie braku zastosowania. Nierozstrzygnięta sprzeczność blokuje ujęcie i jego zależności. Po renderze osobno sprawdź anatomię, dryf, migotanie, synchronizację początku, środka i ostatniej sylaby, poziomy oraz odtworzenie pliku. Sam plan nie potwierdza jakości wyniku.
+
 ## 1. Ustal wersję i zakres
 
 1. Zapisz repozytorium, gałąź, pełny commit i SHA-256 scenariusza. Przeczytaj scenę poprzednią, badaną i następną oraz wstawki między nimi. Zmapuj numer emisyjny, dawny numer, miejsce, czas fabularny, prefiksy ujęć, głosów i plików. Sprawdź nagłówki wewnątrz plików.
