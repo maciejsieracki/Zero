@@ -25,7 +25,7 @@ jobs:
         shell: python
         run: |
           import os, http.client, json,base64,hashlib,pathlib
-          data=dict(model="dola-seedream-5-0-flash-260915",image="data:image/jpeg;base64,"+base64.b64encode(open("E.jpg","rb").read()).decode(),size="2K",response_format="b64_json",watermark=False,sequential_image_generation="disabled",prompt="Edit this exact empty living room reference, same camera, aspect, framing, anime drawing, evening light. Change only the contents of the existing dinner plate to a full untouched cold home cooked dinner, no steam. Move the single fork off the plate onto the table immediately to the right of that plate. The TV screen shows a softly blurred news anchor at a desk with a blank dark lower bar. No letters or captions. No people physically in room or right passage. Preserve every other detail, the dark book, table, sofa, armchair, lamp, windows, curtains and architecture exactly. No added objects.")
+          data=dict(model="dola-seedream-5-0-flash-260915",image="data:image/jpeg;base64,"+base64.b64encode(open("E.jpg","rb").read()).decode(),response_format="b64_json",watermark=False,prompt="Edit this exact empty living room reference, same camera, aspect, framing, anime drawing, evening light. Change only the contents of the existing dinner plate to a full untouched cold home cooked dinner, no steam. Move the single fork off the plate onto the table immediately to the right of that plate. The TV screen shows a softly blurred news anchor at a desk with a blank dark lower bar. No letters or captions. No people physically in room or right passage. Preserve every other detail, the dark book, table, sofa, armchair, lamp, windows, curtains and architecture exactly. No added objects.")
           c=http.client.HTTPSConnection("ark.ap-southeast.bytepluses.com",timeout=220)
           c.request("POST","/api/v3/images/generations",json.dumps(data),{"Content-Type":"application/json","Authorization":"Bearer "+os.environ["ARK_KEY"]})
           r=c.getresponse()
@@ -33,9 +33,10 @@ jobs:
           out=json.loads(r.read())
           if r.status!=200:
               print(str(out.get('error',{}).get('code',''))[:75])
+              print(str(out.get('error',{}).get('message','')).split('data:image')[0][:210])
               raise SystemExit(1)
           b=base64.b64decode(out['data'][0]['b64_json'])
-          ext='png' if b.startswith(b'\\x89PNG') else 'jpg'
+          ext='png' if b.startswith(b'\x89PNG') else 'jpg'
           pathlib.Path('result/B1.'+ext).write_bytes(b)
           print("SHA256",hashlib.sha256(b).hexdigest(),out.get("usage"))
       - uses: actions/upload-artifact@v4
