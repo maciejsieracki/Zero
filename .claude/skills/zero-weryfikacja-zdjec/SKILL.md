@@ -47,8 +47,28 @@ Wada do usunięcia lokalnie: najpierw retusz (0 USD), niezależna ocena, dopiero
 - Unikaj: remodelu kciuka i dłoni (BG-510, ECHO-310: "walec bez stawu", FAIL), miękkiego rozmycia całej łatki (BG-509: mglisty prostokąt; usuwaj, nie rozmywaj), kolejnych retuszy tej samej plamy (BG-016: maks. 2 RL na klatkę), retuszu postaci (BG-003).
 - Retusz anatomii wolno spróbować, ale gdy wygląda nienaturalnie, zgłoś właścicielowi wybór; nie generuj na własną rękę (ECHO-308).
 
-## 6. Limit rund
-Maks. 3 rundy płatne na klatkę (ECHO-280). Wyjątek: jawne dodatkowe rundy od właściciela (ECHO-285, ECHO-297; ID i licznik zachowane, bez resetu). Po 3/3 STOP i zgłoszenie; licznika nie zeruj; po wyczerpaniu orkiestrator przyjmuje wariant najlepszy ciągłością i informuje właściciela. Zmieniaj jedną cechę na rundę (BG-017). Odrzuconej klatki nie używaj jako referencji (BG-504).
+## 6. AutoBot ZERO · aktualna procedura zdjęć
+
+Poniższe zasady mają pierwszeństwo przed wcześniejszymi zasadami PWN, limitem 3 rund i automatycznym wyborem najlepszego wariantu. Operator tworzy grafikę wyłącznie w projektowym systemie API. Bez generatora czatu. Zachowaj niezależne ograniczenia kosztów i uprawnień.
+
+- Oryginał ma licznik 0/5. Każda zmieniona wersja przedstawiona do oceny, także retusz, zużywa jedną poprawkę. Ten sam ID przez cały proces. Obrona bez zmiany obrazu i powtórna ocena nie zużywają poprawki.
+- Niezależny Ewaluator działa jako adwokat diabła. Aktywnie szuka dowodów przeciw zgodności, również poza zgłoszoną poprawką. Ocenia obraz samodzielnie przed lekturą argumentów Operatora. Wady opisuje przez lokalizację, oczekiwanie, obserwację i dowód. Brak danych to BLOCK. Nie wymyślaj wad.
+- Wyłącznie PASS bez uwag prowadzi do osobnego Final Control. Każde zastrzeżenie, także PWN, wraca do tego samego Operatora w Obronie. Operator odpowiada dowodami lub poprawia obraz. Ponowny pełny EVAL jest obowiązkowy. Obrona sama nie zatwierdza. FC sprawdza dowody, kompletność testów oraz SHA. Cofnięcie przez FC wymaga ponownej oceny. Po 5/5 bez pozytywnego wyniku zatrzymaj zmiany i zgłoś blokadę tekstowo. Nie wybieraj automatycznie wariantu. Pokazuj wyłącznie plik o SHA zatwierdzonym przez FC.
+
+### Obowiązkowa treść każdego dispatchu EVAL, również po Obronie
+
+Wklej wszystkie poniższe punkty do zlecenia. Uzupełnij je wartościami z karty, rzutu i kanonu. Sam link do skilla nie wystarcza. Przekaż ID, wersję, SHA, licznik, źródła, pliki porównawcze, sąsiednie kadry, listę obszarów chronionych i oczekiwany wynik. Braki uzupełnij przed oceną.
+
+1. Porównaj plik z kartą i zatwierdzonymi wzorcami. Sprawdź wersję, proporcje, rozdzielczość, styl, ostrość i czytelność.
+2. Sprawdź rzut, cztery strony pomieszczenia, ścianę Wn, pozycję i wysokość kamery, oś, perspektywę, lewo/prawo. Wypisz co musi być widać, co jest zasłonięte i czego być nie może.
+3. Porównaj liczbę, położenie, otwieranie drzwi i okien, klamki, zasłony, widok za szybą, lampy, ściany, podłogę, porę, cienie i odbicia.
+4. Policz meble i rekwizyty. Sprawdź odstępy, orientację i dostępność sprzętu, fronty szafek, krzesła, stronę ekranu laptopa, słuchawkę, położenie zastawy. Sprawdź każdy właściwy przypadek BG z pkt 7 i Q01–Q05 z rejestru.
+5. Sprawdź tożsamość, liczbę osób, twarze, wiek, proporcje, fryzurę, ubiór, gest, emocję, spojrzenie i stan ust. Wyklucz sobowtóry, obce kończyny i osoby w tle.
+6. Prześledź każdą rękę od barku do palców, strony ciała, zasłonięcia, chwyt, kontakt z przedmiotem, ciężar i fizyczną możliwość kolejnego ruchu.
+7. Sprawdź stan przed i po akcji, ciągłość sąsiednich klatek i wymagane SHA z pkt 3. Porównaj całość poza poprawką. Szukaj deformacji, szwów, rozmycia, obcych napisów i artefaktów w powiększeniu.
+8. Dopisz wszystkie pozostałe wymagania konkretnej karty, decyzje właściciela i ryzyka historyczne lokacji. Dla każdego testu wpisz wynik i dowód albo N/D z powodem. Oddziel szczegółową listę od krótkiego werdyktu EVAL. Żadnego PASS przy pominiętym teście.
+
+Przykład S12 · M15. Wzorzec E po korekcie. W jego perspektywie kanapa z Martą po lewej, Karolina w fotelu po prawej, telewizor w głębi i stolik między nimi. Przy obrocie kamery zachowaj położenie w pokoju. W pustych widokach bez postaci. W kadrach akcji sprawdź jeden pełny talerz, widelec po prawej, książkę i telefon. Od UJ16-13 widelec w prawej dłoni Karoliny, telefon w lewej.
 
 ## 7. Najczęstsze błędy generatora (sprawdzaj w tej kolejności)
 - Kreda i gąbka: za dużo, kreda-widmo (BG-001). Dodatkowe lub puste krzesła (BG-002).
