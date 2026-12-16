@@ -15,19 +15,20 @@ Zastępuje wcześniejszy podział na części 90 i 180 sekund. Pełne sceny. Obr
 - 0:00 • 7. Laboratorium, drugi filtr, wspólne badania. Po „Dobranoc” przejście do domu. Wydruk, „Już wiem”, obietnica parku i radość córki.
 - 2:26,50 • 8. Marta przy swoim biurku, telefon, „Dziękuję”, rozmowa z dyspozytorem.
 - 3:22,33 • 9. Oslo. Vera chowa wydruk, telefon od Agi, deszcz i panorama.
-- 4:20,83 • T−7. Siedem kadrów poniżej, 38 s, bez głosów.
+- 4:20,83 • T−7. Siedem kadrów poniżej, 38 s. Trzy głosy prezenterów przez pierwsze 16 s.
 - 4:58,83 • 10. Uchylenie drzwi przed Verą, cichy szept i śmiech. Kolacja Agi, rozmowa Very z Markiem, okno. Gabinet, ramka i pożegnanie przed wyjazdem. Zachować „Przyjdź”, „dofinansowanie”, „powinien się wyprowadzić”.
 - 8:26,08 • 11. Wideokonferencja i powrót myślami do słów lekarza.
 
-### T−7 • czasy lokalne, materiały do oceny
-- [T7-01](../../grafika_seedream/E01_sc9_sc10/E01_T07_UJ10-01_start_v1.png) • 0–6 • TVN. WIRUS Y (HYV-1): ŚMIERTELNOŚĆ U MĘŻCZYZN WYSOKA — WHO POTWIERDZA
-- [T7-02](../../grafika_seedream/E01_sc9_sc10/E01_T07_UJ10-02_start_v1.png) • 6–12 • TVN24. WIRUS Y — ŚMIERTELNOŚĆ BARDZO WYSOKA U HOSPITALIZOWANYCH MĘŻCZYZN
-- [T7-03](../../grafika_seedream/E01_sc9_sc10/montaz/E01_T07_UJ10-03_start_v1_montaz.png) • 12–16 • CNN. MALE DEATHS SURGE ACROSS EUROPE
-- [T7-04](../../grafika_seedream/E01_sc9_sc10/montaz/E01_T07_UJ10-04_start_v3_montaz.png) • 16–20 • 13 osób spokojnie czeka przed szpitalem.
-- [T7-05](../../grafika_seedream/E01_sc9_sc10/E01_T07_UJ10-05_start_v2.png) • 20–24 • 6 osób przed apteką, pusty stojak.
-- [T7-06](../../grafika_seedream/E01_sc9_sc10/montaz/E01_T07_UJ10-06_start_v2_montaz.png) • 24–34 • Telefon Karoliny. Od Michała, 18:23. „Cześć :) słyszałaś o tym? Tata mówi żeby się nie panikować. Mam trochę gardło ale pewnie z klimy. Jutro normalnie tak?”
-- [T7-07](../../grafika_seedream/E01_sc9_sc10/montaz/E01_T07_UJ10-07_start_v3_montaz.png) • 34–38 • Odpowiedź bez widocznego tekstu. Sprawdzić oryginał v3, ponieważ wycinek pokazuje tylko jedną dłoń.
-Napisy i SMS wyłącznie w montażu. Na telefonie zapewnić czytelność całej wiadomości. W każdym ujęciu tylko jego własny pasek. Brak narratora. Sprawdzić reakcje rąk, liczbę osób, położenie telefonów i brak mowy.
+### T−7 • zaakceptowane kadry i głosy v3
+[Pakiet referencji 01–07 i P01–03](../../film11/T7-v2.zip) zastępuje starsze kadry wszystkich siedmiu ujęć. [Dialogi FLAC](../../film11/T7-dialogi-v3.flac) od zera. Seedance tylko obraz i efekty, bez generowania głosów. Prezenterzy artykułują w poniższych oknach. Paski wchodzą tylko na własnym ujęciu.
+- T7-01 • 0–6 s • Polsat • „Światowa Organizacja Zdrowia potwierdza wysoką śmiertelność wśród zakażonych mężczyzn.” • głos 0.155–5.845 s wstawki • pasek „WIRUS Y — KOMUNIKAT WHO”
+- T7-02 • 6–12 s • TVN24 • „Sytuacja staje się coraz poważniejsza. Szpitale odnotowują gwałtowny wzrost liczby zgonów.” • głos 6.142–11.858 s wstawki • pasek „SZPITALE ZGŁASZAJĄ WZROST LICZBY ZGONÓW”
+- T7-03 • 12–16 s • CNN • „Male deaths are surging across Europe.” • głos 12.583–15.417 s wstawki • pasek „MALE DEATHS SURGE ACROSS EUROPE”
+- T7-04 • 16–20 • 13 osób spokojnie czeka przed szpitalem.
+- T7-05 • 20–24 • 6 osób przed apteką, pusty stojak.
+- T7-06 • 24–34 • Telefon Karoliny. Od Michała, 18:23. „Cześć :) słyszałaś o tym? Tata mówi żeby się nie panikować. Mam trochę gardło ale pewnie z klimy. Jutro normalnie tak?”
+- T7-07 • 34–38 • Odpowiedź bez widocznego tekstu. Obie dłonie widoczne zgodnie z pakietem v2.
+Napisy i SMS wyłącznie w montażu. Na telefonie zapewnić czytelność całej wiadomości. W każdym ujęciu tylko jego własny pasek. Brak narratora. Sprawdzić reakcje rąk, liczbę osób, położenie telefonów i brak mowy od 16 do 38 s.
 
 ### 11 • tabela ujęć, klatki od zera do końca wyłącznie
 - UJ12-01 • 0–96 • Aga siedzi przy laptopie, patrzy na lewy ekran. Dłonie złożone. Uczestnicy milczą.  Klimatyzacja i cichy szum sali
