@@ -1,0 +1,5 @@
+# S12 · Operator i kontrola B1
+
+Baza M15 E d466e727ce4088b76234378a7c950dd0863b7b7a. Oryginał Flash z poprawnym talerzem i widelcem, r1 Flash z prawidłowym ekranem, r2 lokalna JPEG zablokowana przez FC z powodu ochrony tła. Tylko r3 PNG do następnych widoków.
+
+**EVAL PASS, FC PASS · 3/5**. media/grafika_wyniki/S12/WEWNETRZNE/B1_r3_out.png · Git 37e58bd7bcba5a70b7e061442335a8030a7a4284 · SHA-256 7aee76cbc57c03e0caa0ba729c979adb900f5b8d379691c68035c7033e2d3ffa. W tym samym katalogu B1_r3_mask.png (6414f2a0bc87a6fe2e049393fada868ea77c12f6) i B1_r3_bright.png. Metoda .github/workflows/zero-b1-r3.yml. Q05 run 49910838055, skala 1:1, 2560×1440, czarny chroniony 3 626 441 pikseli, biały 59 959 edytowalnych, poza maską zero zmian i maksimum RGB 0. Kontrola ×3 bez szwów. Geometria, narożniki, noc, oświetlenie, pejzaż i kontrast zgodne. Jedna pełna porcja, widelec na blacie po prawej, ciemna książka, prezenter rozmyty i gładki ciemny pas. Bez osób w pokoju. FC obejmuje tylko bazę. Pozostałe widoki wymagają osobnej kontroli.
