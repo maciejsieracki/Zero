@@ -89,3 +89,10 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 - Poprawka klipu startuje od dokładnie ostatniej klatki poprzedzającego ujęcia z zatwierdzonego montażu; klatkę pierwszą i końcową pokazać właścicielowi (ECHO-385).
 - Błąd ciągłości w ujęciu: wyciąć wadliwy fragment i dograć ciąg dalszy od ostatniej dobrej klatki jako pierwszej klatki nowego klipu, bez generowania całego ujęcia (ECHO-387).
 - OBOWIAZEK (ECHO-388): gdy scena i widok sie nie zmieniaja, nowy klip kontynuacyjny zaczyna sie ostatnia dobra klatka poprzedniego ujecia jako pierwsza klatka generacji; generowanie z samych referencji tylko przy zmianie sceny/widoku, z uzasadnieniem.
+
+## ZERO · Pierwsza paczka referencji do każdej sceny
+
+1. Najpierw postacie i pomieszczenia. Dla każdej powracającej osoby odszukaj zatwierdzone zdjęcia z wcześniejszych scen i użyj dokładnie tych samych plików. Zachowaj źródło, scenę, wersję i SHA. Bez ponownego generowania portretu. Brak pliku lub niepewny kanon zgłoś jako BLOCK dla tej pozycji.
+2. Dla każdego pomieszczenia przygotuj jeden rzut z kamerami i cztery spójne widoki, po jednym na ścianę. Zweryfikuj wzajemne położenie wyposażenia, otworów, oświetlenia i widok za oknami. Nowe grafiki wykonuje Operator tylko przez projektowe API. Bez generatora czatu.
+3. W każdym dispatchu niezależnego Ewaluatora umieść pełną, wypełnioną dla danego zdjęcia checklistę z pkt 6 skilla zero-weryfikacja-zdjec. Dodaj porównanie SHA powracających postaci z zatwierdzonymi oryginałami oraz porównanie czterech stron z rzutem. Ewaluator szuka błędów także poza obszarem poprawki. Wszystkie uwagi wracają do Operatora w Obronie, potem pełna ponowna ocena. Limit pięciu poprawek na zdjęcie po oryginale. Bez resetowania licznika. Po wyczerpaniu bez PASS zgłoś blokadę bez obrazu.
+4. Tylko czysty PASS kieruj do osobnego Final Control. Pokaż właścicielowi kompletną paczkę zatwierdzonych wersji po FC. Dopiero potem przejdź do kadrów ujęć.
