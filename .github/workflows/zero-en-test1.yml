@@ -1,0 +1,58 @@
+name: ZERO en-test1
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-en-test1.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '90d1e70dde94b5e3d161481ffd5d6028eeebfbae' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless
+      - env:
+          KEY: ${{ secrets.BYTEPLUS }}
+          EL: ${{ secrets.ELEVEN }}
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np
+          h={'xi-api-key':os.environ['EL'].strip()}
+          api='https://api.elevenlabs.io/v1/dubbing/'+json.loads(raw(root+'EN01-dub.json'))['id']
+          for _ in range(90):
+           r=q.get(api,headers=h,timeout=60)
+           if not r.ok:raise ValueError(r.status_code)
+           status=r.json()['status']
+           if _==0:save('EN-progress.json',dict(status=status))
+           if status in ('dubbed','failed'):break
+           time.sleep(10)
+          if status=='dubbed':
+           r=q.get(api+'/audio/en',headers=h,timeout=100)
+           r.raise_for_status()
+           open('en.mp3','wb').write(r.content)
+           run('-i','en.mp3','-af',"aselect='between(t,55,65)+between(t,200,210)+between(t,330,340)+between(t,470,480)',asetpts=N/SR/TB",'-ac',1,'-b:a','64k','test.mp3')
+           save('ENtest.mp3',open('test.mp3','rb').read())
+          PY
