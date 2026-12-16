@@ -3,7 +3,17 @@
 Źródło [karta dawnej sceny 10](../../wideo/KARTY_UJEC_scena10.md), sekcje 1–4. Specyfikacja przed produkcją. Bez zleceń i korekt.
 
 ## Karolina 19
-Jedyna osoba. Odszukać KAROLINA_19_{glowny,3_4_prawo,profil_prawo,sylwetka,tyl}. Dla każdego BLOCK do ustalenia ścieżki oryginału, sceny zatwierdzenia, wersji i zgodności SHA kopii. Plansze UJ17 nie dowodzą zatwierdzenia. Michał wyłącznie jako wzór swetra.
+Jedyna osoba. Wszystkie pięć źródeł z karty UJ17 odczytano jako JPEG przez GitHub (base64, gałąź `claude/friendly-franklin-mn4e88`). Paczka wskazuje bezpośrednio pliki źródłowe, bez kopii i regeneracji. BLOCK do potwierdzenia sceny zatwierdzenia oraz zgodności z zatwierdzoną wersją.
+
+|Źródło|Wersja (Git blob SHA-1)|
+|---|---|
+|[media/referencje/postacie/KAROLINA_19_glowny.jpg](../../../../media/referencje/postacie/KAROLINA_19_glowny.jpg)|`269821db0609beadaf5f43888db7228fc437f2f8`|
+|[media/referencje/postacie/KAROLINA_19_3_4_prawo.jpg](../../../../media/referencje/postacie/KAROLINA_19_3_4_prawo.jpg)|`08f6acd1df5ef3b1753cfc91d40860e3b7d6db01`|
+|[media/referencje/postacie/KAROLINA_19_profil_prawo.jpg](../../../../media/referencje/postacie/KAROLINA_19_profil_prawo.jpg)|`b041d48a01a7afdc4aeae0e5aeb6f0fc88fbae6e`|
+|[media/referencje/postacie/KAROLINA_19_sylwetka.jpg](../../../../media/referencje/postacie/KAROLINA_19_sylwetka.jpg)|`1533dfd2c3e70038225c6111df99a710e9f0cd76`|
+|[media/referencje/postacie/KAROLINA_19_tyl.jpg](../../../../media/referencje/postacie/KAROLINA_19_tyl.jpg)|`9f2c48f10d4aa21b3b8045e56e7cfabd9b086047`|
+
+Michał wyłącznie jako wzór swetra.
 
 ## M16 · specyfikacja rzutu i czterech pustych widoków
 Numeracja robocza zgodnie z ruchem wskazówek zegara od okna. Każdy widok z oddali obejmuje oba narożniki. Dawne glowny oraz widok_N/S/W pokazują kierunek od drzwi. Zweryfikować widok_E. Wszystkie pięć grafik BLOCK do sprawdzenia plików i kolejki API.
