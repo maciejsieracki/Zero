@@ -1,0 +1,130 @@
+name: ZERO t7-final5
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-t7-final5.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '4825e96c8b225cc46fb5aa054198064ffbe47052' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless
+      - env:
+          KEY: ${{ secrets.BYTEPLUS }}
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film11/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import zipfile,io
+          images={1:zipfile.ZipFile(io.BytesIO(raw(root+'T7-v2.zip'))).read('01_Kadry/T7-07.png')}
+          api='https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks'
+          headers={'Authorization':'Bearer '+os.environ['KEY'].strip()}
+          def job(t):
+           n,d,a,b,p=t
+           try:
+            content=[dict(type='text',text='Locked camera. Preserve the reference animation style, exact framing, faces, clothing, furniture, chairs and props throughout. No cuts, no captions or generated writing. '+p+' AUDIO: ONLY diegetic environmental sound effects, absolutely NO human voice, speech, dialogue, singing, narration, whispers or music. Any indicated mouth motion is SILENT for later dubbing.')]
+            for k,role in [(a,'first_frame'),(b,'last_frame')]:
+             if k:
+              data=images[k]
+              content.append(dict(type='image_url',role=role,image_url=dict(url='data:image/'+('png' if data.startswith(b'\x89') else 'jpeg')+';base64,'+base64.b64encode(data).decode())))
+            r=q.post(api,headers=headers,json=dict(model='dreamina-seedance-2-5-flash-261115',duration=d,resolution='480p',content=content,generate_audio=True,watermark=False),timeout=120)
+            if not r.ok:return [n,r.status_code,r.text[:220]]
+            tid=r.json()['id']
+            save(n+'-task.json',[n,tid])
+            for _ in range(120):
+             time.sleep(8)
+             r=q.get(api+'/'+tid,headers=headers,timeout=60).json()
+             if r.get('status')=='succeeded':
+              b=q.get(r['content']['video_url'],timeout=90).content
+              save(n+'.mp4',b)
+              return [n,tid,len(b)]
+             if r.get('status') in ('failed','expired','cancelled'):return [n,tid,r.get('error')]
+            return [n,tid,'timeout']
+           except Exception as x:return [n,locals().get('tid',''),type(x).__name__,traceback.extract_tb(x.__traceback__)[-1].lineno]
+          
+          
+          res=job(('T7-final07',4,1,1,'Static macro side view. Slim phone exactly in center edge on, screen invisible. Both hands stay in frame, fingers behind phone. Tiny typing movements by thumbs only. Quiet soft taps.'))
+          save('T7-last-result.json',res)
+          assert type(res[-1])==int and res[-1]>10000
+          import numpy as np,cv2,glob
+          from PIL import Image,ImageFont,ImageDraw
+          files=['T7-v3-0%d.mp4'%i for i in range(1,6)]+['T7-06.mp4','T7-final07.mp4','T7-dialogi-v3.flac']
+          def get(n):open(n,'wb').write(raw(root+n))
+          with cf.ThreadPoolExecutor(5) as pool:list(pool.map(get,files))
+          def read(n):return np.frombuffer(s.check_output([F,'-v','error','-i',n,'-ar','48000','-ac','2','-f','f32le','-']),'f').reshape(-1,2)
+          a=np.zeros((38*48000,2),np.float32)
+          d=read(files[-1])
+          a[:min(len(d),16*48000)]=d[:16*48000]
+          def font(z):return ImageFont.truetype(glob.glob('/usr/share/fonts/**/DejaVuSans-Bold.ttf',recursive=True)[0],z)
+          out=s.Popen([F,'-v','error','-f','rawvideo','-pix_fmt','rgb24','-s','854x480','-r','24','-i','-','-c:v','libx264','-preset','fast','-crf','15','-pix_fmt','yuv420p','video.mp4'],stdin=s.PIPE)
+          t=0
+          qa=[]
+          for i,sec in enumerate([6,6,4,4,4,10,4]):
+           n=files[i]
+           if i>=3:
+            fx=read(n)[:sec*48000].copy()
+            fx*=min(6,.12/(np.max(abs(fx))+1e-8),.013/(np.mean(fx*fx)**.5+1e-8))
+            fx[:2400]*=np.linspace(0,1,2400)[:,None]
+            fx[-2400:]*=np.linspace(1,0,2400)[:,None]
+            a[t*48000:t*48000+len(fx)]=fx
+           v=cv2.VideoCapture(n)
+           samples=[]
+           for j in range(sec*24):
+            ok,f=v.read()
+            if ok and (i!=5 or j==0):im=Image.fromarray(cv2.resize(f,(854,480))[:,:,::-1])
+            p=im.copy()
+            g1=ImageDraw.Draw(p)
+            if i<3:
+             g1.rectangle((0,390,854,459),'#101e31')
+             g1.rectangle((0,390,145,459),['#cc4e0a','#124c9c','#bd1021'][i])
+             g1.text((73,425),['Polsat','TVN24','CNN'][i],font=font(29),anchor='mm')
+             txt=['WIRUS Y (HYV-1): ŚMIERTELNOŚĆ U MĘŻCZYZN WYSOKA\nWHO POTWIERDZA','WIRUS Y — ŚMIERTELNOŚĆ BARDZO WYSOKA\nU HOSPITALIZOWANYCH MĘŻCZYZN','MALE DEATHS SURGE ACROSS EUROPE'][i]
+             g1.multiline_text((164,425),txt,font=font(21 if i<2 else 26),anchor='lm')
+            if i==5:
+             g1.rounded_rectangle((346,107,511,306),10,fill='#e8edf5')
+             g1.rounded_rectangle((350,74,519,103),7,fill='#23344b')
+             g1.text((359,79),'18:23     Michał',font=font(14))
+             g1.multiline_text((355,116),'Cześć :) słyszałaś\no tym? Tata mówi\nżeby się nie\npanikować. Mam\ntrochę gardło ale\npewnie z klimy.\nJutro normalnie\ntak?',font=font(14),fill='#162031',spacing=6)
+             if j==1:
+              p.save('sms.jpg',quality=95)
+              save('T7-sms5.jpg',open('sms.jpg','rb').read())
+            if j in [0,sec*12,sec*24-1]:samples.append(np.array(p.resize((320,180))))
+            out.stdin.write(p.tobytes())
+           qa.append(np.hstack(samples))
+           t+=sec
+          out.stdin.close()
+          assert out.wait()==0
+          Image.fromarray(np.vstack(qa)).save('qa.jpg',quality=90)
+          save('T7-qa5.jpg',open('qa.jpg','rb').read())
+          a*=min(1,.96/np.max(abs(a)))
+          open('a.raw','wb').write(a.tobytes())
+          run('-f','f32le','-ar',48000,'-ac',2,'-i','a.raw','-ac',1,'-b:a','80k','qa.mp3')
+          save('T7-qa5.mp3',open('qa.mp3','rb').read())
+          run('-i','video.mp4','-f','f32le','-ar',48000,'-ac',2,'-i','a.raw','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart','film.mp4')
+          run('-xerror','-i','film.mp4','-f','null','-')
+          assert cv2.VideoCapture('film.mp4').get(7)==912
+          save('T7-PL-v5.mp4',open('film.mp4','rb').read())
+          PY
