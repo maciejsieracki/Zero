@@ -1,0 +1,60 @@
+name: ZERO sc10-guide-en
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-guide-en.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg numpy opencv-python-headless
+      - env:
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np
+          src='repo/'+root+'ZERO-02-PL.mp4'
+          a=np.frombuffer(s.check_output([F,'-v','error','-ss',str(6200/24),'-i',src,'-t',str(4974/24),'-ar','48000','-ac','2','-f','f32le','-']),'f').reshape(-1,2).copy()
+          assert len(a)==4974*2000
+          for j in range(3):
+           open('a.raw','wb').write(a[j*70*48000:(j+1)*70*48000].tobytes())
+           run('-f','f32le','-ar',48000,'-ac',2,'-i','a.raw','-ac',1,'-b:a','64k','test.mp3')
+           save('s10-guide'+str(j)+'.mp3',open('test.mp3','rb').read())
+          def cuts(a):
+           z=np.sqrt(np.mean(a[:len(a)//480*480].reshape(-1,960)**2,axis=1))
+           idx=np.where(z>0.004)[0]
+           return [[float(p[0]/100),float(p[-1]/100),float(round(p.max()-p.min())/100)] for p in np.split(idx,np.where(np.diff(idx)>22)[0]+1) if len(p)>5]
+          paths=s.check_output(['git','-C','repo','ls-tree','-r','--name-only','HEAD']).decode().splitlines()
+          save('s10-guides.json',dict(cuts=cuts(a),paths=[p for p in paths if any(k in p.lower() for k in ['sc10','scena10','film10','s06-','s10-']) and p.endswith(('.json','.mp3','.py','.tsv','.wav','.yml'))]))
+          PY
