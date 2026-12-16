@@ -1,0 +1,107 @@
+name: ZERO odc1-pl-en-v3
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-odc1-pl-en-v3.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '0e4bd631021fa41652c237dd28921113faa393a1' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: pip install requests imageio-ffmpeg elevenlabs
+      - env:
+          GH: ${{ github.token }}
+          ELEVEN: ${{ secrets.ELEVEN }}
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film11/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if n.endswith('.mp4'):
+            import tempfile
+            with tempfile.TemporaryDirectory() as d:
+             def git(*args):
+              return s.check_output(['git',*args],cwd=d,env=dict(os.environ,GIT_CONFIG_COUNT='1',GIT_CONFIG_KEY_0='http.https://github.com/.extraheader',GIT_CONFIG_VALUE_0='AUTHORIZATION: basic '+base64.b64encode(('x-access-token:'+os.environ['GH']).encode()).decode())).decode().strip()
+             git('init','-q')
+             git('remote','add','origin','https://github.com/maciejsieracki/Zero.git')
+             git('fetch','--filter=blob:none','--depth=1','origin',br)
+             git('read-tree','FETCH_HEAD')
+             open(d+'/'+n,'wb').write(b)
+             sha=git('hash-object','-w',n)
+             git('update-index','--add','--cacheinfo','100644,'+sha+','+root+n)
+             commit=git('-c','user.name=ZERO','-c','user.email=41898282+github-actions[bot]@users.noreply.github.com','commit-tree',git('write-tree'),'-p','FETCH_HEAD','-m','ZERO '+n)
+             git('push','origin',commit+':refs/heads/'+br)
+             return
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          files=["media/E01_ADAM_sceny_finalne/E01_SCENA00_ADAM_Czolowka.mp4","media/E01_ADAM_sceny_finalne/E01_SCENA01_ADAM_Oslo_BSL4_v2.mp4","media/E01_ADAM_sceny_finalne/E01_SCENA02_ADAM_Nowy_Swiat_Michal_i_Karolina_v2.mp4","media/E01_ADAM_sceny_finalne/E01_SCENA03_ADAM_Centrum_PSE_Normalna_sroda_v2.mp4","media/E01_ADAM_sceny_finalne/E01_WSTAWKA_T10_ADAM_serwis_TV_v8.mp4","media/E01_ADAM_sceny_finalne/E01_SCENA04_ADAM_Szpital_Aga_v2.mp4","media/E01_ADAM_sceny_finalne/E01_SCENA05_ADAM_UW_Vera_i_Dabrowski_v7.mp4","media/E01_ADAM_sceny_finalne/E01_SCENA06_ADAM_PSE_Marta_i_Karolina_v5.mp4"]
+          def prepare(item):
+           i,path=item
+           b=raw(path)
+           open(str(i)+'.mp4','wb').write(b)
+          with cf.ThreadPoolExecutor(4) as pool:list(pool.map(prepare,enumerate(files)))
+          a=[]
+          for i in range(8):a+=['-i',str(i)+'.mp4']
+          filters=''.join(f'[{i}:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=24,format=yuv420p,setpts=PTS-STARTPTS[v{i}];[{i}:a]aresample=48000,aformat=channel_layouts=stereo,asetpts=PTS-STARTPTS[a{i}];' for i in range(8))
+          filters+=''.join(f'[v{i}][a{i}]' for i in range(8))+'concat=n=8:v=1:a=1[v][a]'
+          def export():
+           run(*a,'-filter_complex',filters,'-map','[v]','-map','[a]','-c:v','libx264','-preset','veryfast','-b:v','1150k','-maxrate','1400k','-bufsize','2800k','-c:a','aac','-b:a','160k','-movflags','+faststart','pl.mp4')
+          def check(f):
+           run('-xerror','-i',f,'-f','null','-')
+           r=s.run([F,'-i',f],stderr=s.PIPE).stderr.decode()
+           import re
+           return [re.findall('Duration: ([0-9:.]+)',r),os.path.getsize(f)]
+          try:
+           export()
+           info=check('pl.mp4')
+           save('E01_PL.mp4',open('pl.mp4','rb').read())
+           save('E01_PL.json',[files,info])
+          except Exception as x:
+           save('pl-error3.json',[str(x)[:160],traceback.format_exc()[-250:]])
+           raise
+          from elevenlabs.client import ElevenLabs
+          e=ElevenLabs(api_key=os.environ['ELEVEN'].strip()).dubbing.project
+          try:
+           run('-i','pl.mp4','-ss',35,'-vn','-b:a','192k','src.mp3')
+           p=e.create(file=open('src.mp3','rb'),source_language='pl',model_id='dubbing_v2.5',reference='ZERO 01 SC01-06 T10 EN')
+           save('ep1-project.json',[p.project_id])
+           for _ in range(180):
+            p=e.get(p.project_id)
+            if p.status=='ready':break
+            if p.status=='failed':raise ValueError('failed')
+            time.sleep(4)
+           l=e.language.create(p.project_id,target_language='en')
+           save('ep1-lang.json',[l.language_id])
+           for _ in range(260):
+            l=e.language.get(p.project_id,l.language_id)
+            if l.status=='completed':break
+            if l.status=='failed':raise ValueError('failed')
+            time.sleep(4)
+           r=q.get(str(l.outputs.lossless_audio),timeout=120)
+           r.raise_for_status()
+           open('en.wav','wb').write(r.content)
+           run('-i','pl.mp4','-i','en.wav','-filter_complex','[0:a]atrim=end=35,asetpts=PTS-STARTPTS[a];[1:a]aresample=48000,asetpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=0:a=1,apad[out]','-map','0:v','-map','[out]','-c:v','copy','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart','en.mp4')
+           save('E01_EN.json',[check('en.mp4'),check('en.wav')])
+           save('E01_EN.mp4',open('en.mp4','rb').read())
+          except Exception as x:
+           save('en-error.json',[type(x).__name__,getattr(x,'status_code',None),str(getattr(x,'body',''))[:260],traceback.extract_tb(x.__traceback__)[-1].lineno])
+          
+          PY
