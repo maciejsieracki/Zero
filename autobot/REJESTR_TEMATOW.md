@@ -211,3 +211,18 @@ W kolejce: **ZERO-PLAN-002-pakiet-produkcyjny** (pelny katalog plikow potrzebnyc
 
 - ZERO-DOC-12/R1 · retrospekcja · 523685a3 · dokumentacja zmian PL/EN i Q01–Q15 w docs/produkcja/QA_ODCINKI_01_02.md. Sprawdzono zapis. Odbiór EN2 osobno u Macieja.
 - ZERO-DOC-03/R1 · scenopis · 8ac90ca0 · docs/produkcja/ODCINEK_03/SCENOPIS.md i KONTROLA_UJEC.tsv. 122 pozycje, 610,533 s w wariancie PSE 69 s. Przed produkcją zespół sprawdza rzuty i referencje oraz mierzy okna dialogów. Po montażu obowiązuje ponowny test eksportu.
+
+## ZERO · Odcinek 3 · paczka osób i lokacji · R1
+
+Czterej operatorzy rozpoczęli inwentaryzację. Stan produkcji BLOCK przed generacją. Nie ma potwierdzonego połączenia z wykonawcą API. To rejestr pracy, bez sygnału START dla zewnętrznego generatora. Nie powielać zleceń.
+
+| ID | Operator | Zakres | Karta w docs/produkcja/ODCINEK_03 |
+|---|---|---|---|
+| ZERO-S12-REF/R1 | s12 | Marta i Karolina, M15 salon na podstawie E | S12/REFERENCJE_UJ16.md |
+| ZERO-S13-REF/R1 | s13 | Vera P4, M18 gabinet i M19 laboratorium | S13/PACZKA_01.md |
+| ZERO-S14-REF/R1 | s14 | Karolina, M16 | S14/UJ17_operator.md |
+| ZERO-S15-REF/R1 | s15 | zespół PSE, M02 | S15/REJESTR_REFERENCJI_UJ18.md |
+
+Następna kontrola przy przywróceniu API. Koordynator sprawdza aktualny stan kolejki i potwierdza START raz na ID. Operator porównuje SHA powracających osób i zatwierdzone wersje, utrzymuje wspólny kanon Marty i Karoliny. Dla każdej lokacji rzut z kamerami i cztery różne ściany. Nie wznawiać wstrzymanych pozycji R7/R9. Do wykonania wyłącznie brakujące lub błędne materiały przez projektowe API. Bez generatora czatu.
+
+Warunkiem odbioru jest komplet dowodów dla każdego obrazu. Liczniki 0/5 dla nowych zdjęć przed pierwszą wersją, dla powracających zachować historię. W dispatchu EVAL rozwinąć wszystkie punkty §6 zero-weryfikacja-zdjec danymi z karty. Uwagi do Obrony u tego samego operatora i ponownej niezależnej oceny. Tylko czysty PASS do odrębnego FC. Bez FC kompletu nie pokazywać paczki.
