@@ -1,0 +1,13 @@
+[
+  "file",
+  "source_url",
+  "reference",
+  "source_language",
+  "model_id",
+  "keyterms",
+  "webhook_ids",
+  "target_language",
+  "priority",
+  "transcript",
+  "request_options"
+]
