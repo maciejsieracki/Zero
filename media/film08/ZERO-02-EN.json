@@ -1,0 +1,44 @@
+[
+  {
+    "file": "S07-EN-v1.mp3",
+    "frames": 3516,
+    "start": 0.0,
+    "delta_ms": 0.0,
+    "corr": 0.9999651130922319
+  },
+  {
+    "file": "S08-EN-v1.flac",
+    "frames": 1340,
+    "start": 146.5,
+    "delta_ms": 0.0,
+    "corr": 0.9999318560785945
+  },
+  {
+    "file": "S09-EN-v1.flac",
+    "frames": 1344,
+    "start": 202.33333333333334,
+    "delta_ms": 0.0,
+    "corr": 0.9992046710307175
+  },
+  {
+    "file": "S10-EN-v1.flac",
+    "frames": 4974,
+    "start": 258.3333333333333,
+    "delta_ms": 0.0,
+    "corr": 0.9999880612426469
+  },
+  {
+    "file": "S11-EN-v1.flac",
+    "frames": 1587,
+    "start": 465.5833333333333,
+    "delta_ms": 0.0,
+    "corr": 0.9999716567016876
+  },
+  {
+    "file": "T7-EN-v1.flac",
+    "frames": 912,
+    "start": 531.7083333333334,
+    "delta_ms": 0.0,
+    "corr": 0.9999866526643635
+  }
+]
