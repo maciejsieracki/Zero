@@ -1,0 +1,61 @@
+name: ZERO t7-fonemy
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-t7-fonemy.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'ea2108bfc303d2a70b241003f01546fa48a73e53' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless praat-parselmouth
+      - env:
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np,cv2
+          paths=s.check_output(['git','-C','repo','ls-tree','-r','--name-only','HEAD','.github/workflows']).decode().splitlines()
+          save('spis-s11.txt','\n'.join(x for x in paths if any(k in x for k in ('11','lip','sync','usta','v8b'))).encode())
+          
+          open('t.mp4','wb').write(raw('media/film11/T7-PL-v5.mp4'))
+          v=cv2.VideoCapture('t.mp4')
+          print(v.get(3),v.get(4),v.get(5),v.get(7),flush=True)
+          
+          for k,(st,cx,cy) in enumerate([(0,424,142),(144,630,134),(288,308,213)]):
+           a=[]
+           for i in range(st,st+[144,144,96][k]):
+            f=v.read()[1]
+            if (i-st)%6==0:a.append(f[cy-40:cy+40,cx-45:cx+45])
+           cv2.imwrite('m.jpg',np.vstack([np.hstack(a[j:j+8]) for j in range(0,len(a),8)]))
+           save('usta'+str(k)+'.jpg',open('m.jpg','rb').read())
+          PY
