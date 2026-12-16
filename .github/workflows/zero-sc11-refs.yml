@@ -1,0 +1,61 @@
+name: ZERO sc11-refs
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc11-refs.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '6586bb65121ba88738fb12f155bdf61a46be63f2' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: pip install requests imageio-ffmpeg pillow numpy
+      - env:
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film11/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          from PIL import Image,ImageDraw
+          from io import BytesIO
+          tasks=[["UJ12-01",4,"34f3e75cb52f334cb1ea5df0b0ca9b6b7a29931e","","Aga siedzi przy laptopie, patrzy na lewy ekran. Dłonie złożone. Uczestnicy milczą. faint quiet indoor air only."],["UJ12-02",11,"80e613d5c4f7eb814f3b594256b5f844a5d585b0","","Lekarz mówi do kamerki, spokojnie i rzeczowo. Spokojna rozmowa z konkretną osobą. Naturalne pauzy.  Silent lip articulation ONLY at 1.138-8.537 seconds, silently mime Polish phonemes of \"Śmiertelność wynosi już kilkadziesiąt procent wśród hospitalizowanych. Samo leczenie objawowe nie daje efektów.\" with accurate syllables, lips closed at all other times. faint quiet indoor air only."],["UJ12-03",4,"72dbd8d230389270d9a37880d183ab12afd17dde","","Aga pyta krótko, wzrok w lewo. Silent lip articulation ONLY at 1.5-2.64 seconds, silently mime Polish phonemes of \"Mechanizm?\" with accurate syllables, lips closed at all other times. faint quiet indoor air only."],["UJ12-04-05",15,"09ce340ff0ea09aa4cf2541ab03cef0a7237f4d8","","Lekarz kontynuuje w ciaśniejszym planie. Zachowaj okulary i lampkę. Spokojna rozmowa z konkretną osobą. Naturalne pauzy.  Silent lip articulation ONLY at 1.527-14.161 seconds, silently mime Polish phonemes of \"Chromosom Y. Wirus rozpoznaje specyficzną sekwencję na ramieniu krótkim i uruchamia kaskadę w komórkach odpornościowych. To nie jest mutacja naturalna. Nikt nie ewoluuje z taką precyzją.\" with accurate syllables, lips closed at all other times. faint quiet indoor air only."],["UJ12-06",4,"f0d616b5c3b64a135aec4f78f13b9cb6476e89a1","","Cisza. Aga nieruchomieje. Na ekranach te same osoby, bez ruchu ust. faint quiet indoor air only."],["UJ12-07",5,"55b2f466b599d71693f92fd42e678d32ba5ad537","","Aga mówi bardzo cicho. Minimalny ruch ust, wzrok w lewo. Silent lip articulation ONLY at 1.5-3.03 seconds, silently mime Polish phonemes of \"Ktoś to zaprojektował.\" with accurate syllables, lips closed at all other times. faint quiet indoor air only."],["UJ12-08",10,"80e613d5c4f7eb814f3b594256b5f844a5d585b0","","Lekarz potwierdza. Wróć do kadru 02. Spokojna rozmowa z konkretną osobą. Naturalne pauzy.  Silent lip articulation ONLY at 1.566-7.307 seconds, silently mime Polish phonemes of \"Mechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.\" with accurate syllables, lips closed at all other times. faint quiet indoor air only."],["UJ12-09",4,"a22d985961c4ce374f66dff7f5d40c10e29ce183","","Aga dotyka gładzika w 1,4 s. Do 1,9 s ekrany gasną. Pokrywa zostaje otwarta.Jeden klik w 1,4 s, koniec szumu łącza"],["UJ12-10",6,"9f34901e1d6cbd4417e73f62217d6fe58864ad9c","54687f7de316ceabd07f9a3171a971a68cf877c8","Aga odsuwa środkowe krzesło o pół metra, wstaje, omija je i robi dwa kroki do szyby. Ręce w dole. Zachowaj po pięć krzeseł po obu stronach i nieruchomy laptop.Przesuw 0,8–1,8 s, kroki według stóp"],["UJ12-11",5,"9f61cde1ae43fd230d9b18a88f219f1cdde42a06","","Paweł po lewej tłumaczy i gestykuluje. Rezydentka słucha. Rozmowa niesłyszalna. Silent conversation behind soundproof glass.Stłumione tło bez słów i śmiechu"],["UJ12-12",5,"c236bf4587e0681e3156ae98671b400edbec0641","","Pusta szyba. W 2,6–3,0 s prawa dłoń Agi w białym mankiecie dotyka szkła i zostaje.Bardzo delikatny kontakt"],["UJ12-13",6,"d34a5ac34e24f6a652838d23a2b14946253fcbca","","Profil Agi. Usta widoczne, lekko domknięte i nieruchome przez 144 klatki. Żuchwa spokojna. Wzrok na moment traci ostrość, jedno mrugnięcie, lekkie napięcie brwi, spojrzenie wraca do Pawła po prawej. Prawa dłoń na szybie poza kadrem. faint quiet indoor air only."],["T7-01",6,"media/grafika_seedream/E01_sc9_sc10/E01_T07_UJ10-01_start_v1.png","","Empty TV studio, no people. Locked screen, subtle reflections, very soft broadcast equipment ambience."],["T7-02",6,"media/grafika_seedream/E01_sc9_sc10/E01_T07_UJ10-02_start_v1.png","","Empty studio on angled TV, slight glass reflections only. Faint TV hum."],["T7-03",4,"media/grafika_seedream/E01_sc9_sc10/montaz/E01_T07_UJ10-03_start_v1_montaz.png","","Empty news studio, slight reflections only, quiet broadcast ambience."],["T7-04",4,"media/grafika_seedream/E01_sc9_sc10/montaz/E01_T07_UJ10-04_start_v3_montaz.png","","Exactly thirteen people in a calm queue at hospital. Subtle weight shifts, faint street ambience."],["T7-05",4,"media/grafika_seedream/E01_sc9_sc10/E01_T07_UJ10-05_start_v2.png","","Exactly six people waiting quietly at pharmacy. Very slight movements, outdoor ambience."],["T7-06",10,"media/grafika_seedream/E01_sc9_sc10/montaz/E01_T07_UJ10-06_start_v2_montaz.png","","Hold completely still. Keep blank phone screen geometry identical. Single subtle notification vibration at start."],["T7-07",4,"media/grafika_seedream/E01_sc9_sc10/montaz/E01_T07_UJ10-07_start_v3_montaz.png","","Two hands typing with thumbs on phone. Keep screen hidden. Quiet fingertip taps."]]
+          jobs=[(n,a) for n,d,a,b,p in tasks[12:]]+[('T7-07 original','media/grafika_seedream/E01_sc9_sc10/E01_T07_UJ10-07_start_v3.png')]+[(n,a) for n,d,a,b,p in tasks[:12]]+[('UJ12-10 END',tasks[8][3])]
+          def img(j):return Image.open(BytesIO(raw(j[1]))).convert('RGB')
+          with cf.ThreadPoolExecutor(4) as pool:images=list(pool.map(img,jobs))
+          pages=[]
+          for (n,a),im in zip(jobs,images):
+           page=Image.new('RGB',(1600,970),'#101924')
+           page.paste(im.resize((1600,900)),(0,0))
+           ImageDraw.Draw(page).text((40,918),'ZERO    /    '+n+'     •     '+str(len(pages)+1)+' / 21',fill='white',font_size=30)
+           pages.append(page)
+          pages[0].save('kadry.pdf',save_all=True,append_images=pages[1:],quality=90)
+          save('T7-SC11-kadry.pdf',open('kadry.pdf','rb').read())
+          for k in [0,8,16]:
+           page=Image.new('RGB',(800,4*225),'#101924')
+           for i,im in enumerate(images[k:k+8]):page.paste(im.resize((400,225)),(i%2*400,i//2*225))
+           page.save('p.jpg',quality=90)
+           save('ref'+str(k)+'.jpg',open('p.jpg','rb').read())
+          save('SC11-v4.flac',raw('7114fe4173d2b68e7cba4f29980f3c42519678d4'))
+          save('SC11-v4.tsv',"UJ12-01\t01_Kadry/UJ12-01-START.png\t\t4\t0\t96\t0\t96\t\t\t\t\tAga siedzi przy laptopie, patrzy na lewy ekran. Dłonie złożone. Uczestnicy milczą.\tKlimatyzacja i cichy szum sali\tDrzwi zamknięte, dwa ekrany\nUJ12-02\t01_Kadry/UJ12-02-START.png\t\t11\t0\t210\t96\t306\tE01-S07-001\t1.138\t8.537\tŚmiertelność wynosi już kilkadziesiąt procent wśród hospitalizowanych. Samo leczenie objawowe nie daje efektów.\tLekarz mówi do kamerki, spokojnie i rzeczowo. Spokojna rozmowa z konkretną osobą. Naturalne pauzy. Kierować się głosem v4.\tLekki filtr rozmowy sieciowej\tCiemne oprawki, lampka w tle\nUJ12-03\t01_Kadry/UJ12-03-START.png\t\t4\t25\t71\t306\t352\tE01-S07-002\t1.5\t2.64\tMechanizm?\tAga pyta krótko, wzrok w lewo.\tZostaw oddech po pytaniu\tBez potakiwania\nUJ12-04-05\t01_Kadry/UJ12-04-05-START.png\t\t15\t25\t360\t352\t687\tE01-S07-003\t1.527\t14.161\tChromosom Y. Wirus rozpoznaje specyficzną sekwencję na ramieniu krótkim i uruchamia kaskadę w komórkach odpornościowych. To nie jest mutacja naturalna. Nikt nie ewoluuje z taką precyzją.\tLekarz kontynuuje w ciaśniejszym planie. Zachowaj okulary i lampkę. Spokojna rozmowa z konkretną osobą. Naturalne pauzy. Kierować się głosem v4.\tTen sam filtr i poziom\tJeden ciągły klip bez cięcia w środku\nUJ12-06\t01_Kadry/UJ12-06-START.png\t\t4\t0\t96\t687\t783\t\t\t\t\tCisza. Aga nieruchomieje. Na ekranach te same osoby, bez ruchu ust.\tZachowaj szum łącza\tBrak ruchu ust poza oddechem\nUJ12-07\t01_Kadry/UJ12-07-START.png\t\t5\t0\t80\t783\t863\tE01-S07-004\t1.5\t3.03\tKtoś to zaprojektował.\tAga mówi bardzo cicho. Minimalny ruch ust, wzrok w lewo.\tPozostaw niższy poziom głosu\tNie szeptać do kamery\nUJ12-08\t01_Kadry/UJ12-08-START.png\t\t10\t20\t240\t863\t1083\tE01-S07-005\t1.566\t7.307\tMechanizm wyklucza ewolucję naturalną. WHO i Interpol prowadzą śledztwo.\tLekarz potwierdza. Wróć do kadru 02. Spokojna rozmowa z konkretną osobą. Naturalne pauzy. Kierować się głosem v4.\tSprawdź wymowę WHO\tZgodność twarzy i tła\nUJ12-09\t01_Kadry/UJ12-09-START.png\t\t4\t0\t96\t1083\t1179\t\t\t\t\tAga dotyka gładzika w 1,4 s. Do 1,9 s ekrany gasną. Pokrywa zostaje otwarta.\tJeden klik w 1,4 s, koniec szumu łącza\tLaptop pozostaje otwarty\nUJ12-10\t01_Kadry/UJ12-10-START.png\t01_Kadry/UJ12-10-END.png\t6\t0\t144\t1179\t1323\t\t\t\t\tAga odsuwa środkowe krzesło o pół metra, wstaje, omija je i robi dwa kroki do szyby. Ręce w dole. Zachowaj po pięć krzeseł po obu stronach i nieruchomy laptop.\tPrzesuw 0,8–1,8 s, kroki według stóp\tWolne przejście, dwa zatwierdzone kadry\nUJ12-11\t01_Kadry/UJ12-11-START.png\t\t5\t0\t120\t1323\t1443\t\t\t\t\tPaweł po lewej tłumaczy i gestykuluje. Rezydentka słucha. Rozmowa niesłyszalna.\tStłumione tło bez słów i śmiechu\tZielony i miętowy strój, żadnego sobowtóra\nUJ12-12\t01_Kadry/UJ12-12-START.png\t\t5\t0\t120\t1443\t1563\t\t\t\t\tPusta szyba. W 2,6–3,0 s prawa dłoń Agi w białym mankiecie dotyka szkła i zostaje.\tBardzo delikatny kontakt\tBrak dodatkowej dłoni w odbiciu\nUJ12-13\t01_Kadry/UJ12-13-START.png\t\t6\t0\t144\t1563\t1707\t\t\t\t\tProfil Agi. Usta widoczne, lekko domknięte i nieruchome przez 144 klatki. Żuchwa spokojna. Wzrok na moment traci ostrość, jedno mrugnięcie, lekkie napięcie brwi, spojrzenie wraca do Pawła po prawej. Prawa dłoń na szybie poza kadrem.\tTylko tło w Seedance. Szept jest już w FLAC.\tLip Sync OFF. Sprawdzić każdą klatkę pod kątem ruchu warg i żuchwy.\tS07-006 v3 • 65.355–70.895 s • Chromosom Y… Selektywna sekwencja… Kaskada odpornościowa…".encode())
+          PY
