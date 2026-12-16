@@ -1,0 +1,32 @@
+name: ZERO B1 local assembly
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: [.github/workflows/zero-b1-r3.yml]
+permissions:
+  contents: write
+jobs:
+  operator:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eo pipefail
+          command -v convert || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)
+          for hash in d466e727ce4088b76234378a7c950dd0863b7b7a d1cafb8948219fcb4e8db5ce347299dc752ca7ae 3558bffbf666ced146eb966832e9a9a717af8628; do
+            gh api repos/$GITHUB_REPOSITORY/git/blobs/$hash --jq .content | base64 -d > $hash.jpg
+            test "$(git hash-object $hash.jpg)" = "$hash"
+          done
+          convert d466*.jpg -resize 2816x1584 base.png
+          convert -size 2816x1584 xc:black -fill white -draw 'polygon 1433,763 1697,766 1697,933 1433,938' -blur 0x1 tv.png
+          convert -size 2816x1584 xc:black -fill white -draw 'polygon 1634,1085 1665,1064 1831,1058 1909,1088 1904,1108 1845,1110 1828,1124 1661,1128 1630,1110' -blur 0x3 plate.png
+          convert tv.png plate.png -compose Lighten -composite -resize 2560x1440 -threshold 0 mask.png
+          convert base.png 3558*.jpg tv.png -composite d1ca*.jpg plate.png -composite -resize 2560x1440 patch.png
+          convert d466*.jpg patch.png mask.png -composite PNG24:out.png
+          convert d466*.jpg out.png -compose Difference -composite mask.png -compose MinusSrc -composite -format "%[fx:maxima]" info:
+          convert out.png -crop 620x400+1200+660 +repage -evaluate multiply 3 bright.png
+          for f in mask bright out; do
+          sha256sum $f.png
+          base64 -w0 $f.png | gh api --method PUT repos/$GITHUB_REPOSITORY/contents/media/grafika_wyniki/S12/WEWNETRZNE/B1_r3_$f.png -f branch="$GITHUB_REF_NAME" -f message="S12 B1 lokalny 3/5 do EVAL" -F content=@- --jq .content.sha
+          done
