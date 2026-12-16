@@ -439,10 +439,10 @@ Razem obrazy: 7 (ok. 0,28 USD).
 | UJ22-15 | 4 | 5 | 0,34 |
 | UJ22-16 | 6 | 6 | 0,41 |
 | UJ22-17 | 3 | 0 (montaż) | 0,00 |
-| **Razem wideo** | **97 s** | **98 s (15 klipów)** | **ok. 6,62 USD** (98 × 0,0675 = 6,615; suma zaokrągleń wierszy 6,65) |
+| **Razem wideo** | **95 s** | **98 s (15 klipów)** | **ok. 6,62 USD** (98 × 0,0675 = 6,615; suma zaokrągleń wierszy 6,65) |
 | Obrazy przygotowawcze (sek. 5) | | 7 obrazów | ok. 0,28 USD |
 
-Długość sekwencji po montażu: ok. 99,7 s (plan 97 s + 2,7 s dłuższa kwestia rzeczniczki; plik dopasowania). Deklarowane
+Długość sekwencji po montażu: ok. 97,7 s (plan 95 s po usunięciu 2 s UJ22-13 + 2,7 s dłuższa kwestia rzeczniczki; plik dopasowania). Deklarowane
 `ok. 4 min` — luka bez zmian (Q-01). Plik dopasowania podaje dla czerni UJ22-13 i UJ22-17 „Generować 4 s” — nie generujemy
 (−8 s, ok. −0,54 USD). Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne polecenie z kwotą.
 

@@ -392,10 +392,10 @@ do 6 obrazów, ok. 0,24 USD.
 | UJ19-17 | 6 | 5,0 | 0,41 |
 | UJ19-18 | 4 | 4,0 | 0,27 |
 | UJ19-19 | 4 | 3,0 | 0,27 |
-| **Razem wideo (19 klipów)** | **102 s** | **80,6 s** | **ok. 6,89 USD** (102 × 0,0675 = 6,885) |
+| **Razem wideo (19 klipów)** | **102 s** | **80,5 s** | **ok. 6,89 USD** (102 × 0,0675 = 6,885) |
 | Obrazy przygotowawcze (sek. 5) | 3–6 obrazów | — | ok. 0,12–0,24 USD |
 
-Metraż: scena po montażu ok. 80,6 s wobec deklarowanych 300 s (RZ-01, Q-01 w planie — bez zmian, nie dopełniam treścią).
+Metraż: scena po montażu ok. 80,5 s wobec deklarowanych 300 s (RZ-01, Q-01 w planie — bez zmian, nie dopełniam treścią).
 Kadry PK19-1…PK19-6 z planu (sek. 6.2) nie są tu rozpisane — tylko na decyzję właściciela.
 Generowanie: po jednym ujęciu, każde pokazane osobno (§11), tylko na wyraźne polecenie z kwotą.
 
