@@ -112,3 +112,10 @@ Przed zatwierdzeniem lokacji porównaj rzut z kamerami oraz widoki czterech ści
 Zestaw zdjęcia według kolejności montażu. Sprawdź liczbę osób, tożsamość wchodzącej postaci, przebieg przedramienia do dłoni, kontakt palców z rekwizytem oraz odległości talerza i łyżki od krawędzi stołu z uwzględnieniem perspektywy. Porównaj obszary poza poprawką. Do PDF i generacji wybierz ten sam zatwierdzony wariant, także po powrocie do wcześniejszej wersji.
 
 Stosuj [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md) oraz [mapę wersji](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md). Przy każdym błędzie zapisz ID ujęcia, wersję, objaw, pomiar, poprawkę, dowód po poprawce i wynik ponownego testu. Bez dowodu pozostaw WAIT. Akceptację właściciela odnotuj osobno. [Arkusz odcinka 3](../../../docs/produkcja/ODCINEK_03/KONTROLA_UJEC.tsv) służy jako wzór.
+
+## ZERO · Pierwsza paczka referencji do każdej sceny
+
+1. Najpierw postacie i pomieszczenia. Dla każdej powracającej osoby odszukaj zatwierdzone zdjęcia z wcześniejszych scen i użyj dokładnie tych samych plików. Zachowaj źródło, scenę, wersję i SHA. Bez ponownego generowania portretu. Brak pliku lub niepewny kanon zgłoś jako BLOCK dla tej pozycji.
+2. Dla każdego pomieszczenia przygotuj jeden rzut z kamerami i cztery spójne widoki, po jednym na ścianę. Zweryfikuj wzajemne położenie wyposażenia, otworów, oświetlenia i widok za oknami. Nowe grafiki wykonuje Operator tylko przez projektowe API. Bez generatora czatu.
+3. W każdym dispatchu niezależnego Ewaluatora umieść pełną, wypełnioną dla danego zdjęcia checklistę z pkt 6 skilla zero-weryfikacja-zdjec. Dodaj porównanie SHA powracających postaci z zatwierdzonymi oryginałami oraz porównanie czterech stron z rzutem. Ewaluator szuka błędów także poza obszarem poprawki. Wszystkie uwagi wracają do Operatora w Obronie, potem pełna ponowna ocena. Limit pięciu poprawek na zdjęcie po oryginale. Bez resetowania licznika. Po wyczerpaniu bez PASS zgłoś blokadę bez obrazu.
+4. Tylko czysty PASS kieruj do osobnego Final Control. Pokaż właścicielowi kompletną paczkę zatwierdzonych wersji po FC. Dopiero potem przejdź do kadrów ujęć.
