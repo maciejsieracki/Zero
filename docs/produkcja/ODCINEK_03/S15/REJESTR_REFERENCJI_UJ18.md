@@ -1,18 +1,33 @@
 # S15 · UJ18 · M02 PSE · rejestr wejściowy Operatora
 
-**BLOCK przed EVAL**. To spis potrzebnych plików. Brak potwierdzenia oryginałów i ich SHA, brak zweryfikowanego rzutu i kompletu zdjęć. Bez generacji i kosztów.
+**BLOCK przed EVAL**. To spis potrzebnych plików. Potwierdzono 13 plików JPEG i ich Git blob SHA, brakuje potwierdzenia akceptacji, brak zweryfikowanego rzutu i kompletu zdjęć. Bez generacji i kosztów.
 
 Źródło [karta sceny 15](../../wideo/KARTY_UJEC_scena11.md), A0 oraz §§ 1–2. Numeracja W1–W4 robocza, zgodnie z kierunkami widoków z karty. Sprawdzić z wcześniejszym rzutem M02 przed użyciem.
 
-## Oryginały do odnalezienia
+## Referencje wskazane w karcie
 
-Każdy wiersz ma status BLOCK do potwierdzenia sceny źródłowej, wersji, ścieżki, akceptacji i zgodności SHA oryginału z plikiem paczki.
+Paczka odwołuje się bezpośrednio do plików źródłowych w Git. BLOCK do ustalenia sceny i dowodu zatwierdzenia każdej wersji oraz porównania SHA z zatwierdzonym wzorcem.
 
 - Marta (38) — `MARTA_38_glowny`, `_3_4_lewo` (patrzy w lewo), `_profil_lewo` (UJ18-10, -14), `_tyl` (UJ18-09a, -12)
 - Beata (40) — `BEATA_40_glowny`, `_3_4_prawo` (patrzy w prawo), `_profil_prawo`
 - Agnieszka (30–35) — `AGNIESZKA_30_35_glowny`, `_3_4_prawo`, `_tyl`
 - Ela (30–35) — `ELA_30_35_glowny`, `_3_4_prawo`, `_tyl`
-- Beata / jej krzesło — stanowisko Beaty poza kadrem
+
+| Plik źródłowy | Wersja (Git blob SHA) |
+|---|---|
+| [media/referencje/postacie/MARTA_38_glowny.jpg](../../../../media/referencje/postacie/MARTA_38_glowny.jpg) | `067193b4d20844dc3bee9022f0559fff8490523c` |
+| [media/referencje/postacie/MARTA_38_3_4_lewo.jpg](../../../../media/referencje/postacie/MARTA_38_3_4_lewo.jpg) | `25ad82f188cc569d734dc8c9255aa2cb42ca325d` |
+| [media/referencje/postacie/MARTA_38_profil_lewo.jpg](../../../../media/referencje/postacie/MARTA_38_profil_lewo.jpg) | `a80478aeea273adf1c0d510a10e1d20513dc989a` |
+| [media/referencje/postacie/MARTA_38_tyl.jpg](../../../../media/referencje/postacie/MARTA_38_tyl.jpg) | `ae2cb1ff3014c44c7e7dbda4d1bea7935a0aba09` |
+| [media/referencje/postacie/BEATA_40_glowny.jpg](../../../../media/referencje/postacie/BEATA_40_glowny.jpg) | `85134f91b829a77bcdd69f1ace1cd553902c3503` |
+| [media/referencje/postacie/BEATA_40_3_4_prawo.jpg](../../../../media/referencje/postacie/BEATA_40_3_4_prawo.jpg) | `dfb69b0ef96fdd5a541d5c7d6a4a9dea090416e5` |
+| [media/referencje/postacie/BEATA_40_profil_prawo.jpg](../../../../media/referencje/postacie/BEATA_40_profil_prawo.jpg) | `55093051cefa4e9371ef5a7e4a8d27f73702eadb` |
+| [media/referencje/postacie/AGNIESZKA_30_35_glowny.jpg](../../../../media/referencje/postacie/AGNIESZKA_30_35_glowny.jpg) | `5054282e2878241f9a8e91da85a9f0dd0d7b5d7a` |
+| [media/referencje/postacie/AGNIESZKA_30_35_3_4_prawo.jpg](../../../../media/referencje/postacie/AGNIESZKA_30_35_3_4_prawo.jpg) | `ebdfdf8469b9e55b59f36b1c88f6e29ff640e91e` |
+| [media/referencje/postacie/AGNIESZKA_30_35_tyl.jpg](../../../../media/referencje/postacie/AGNIESZKA_30_35_tyl.jpg) | `041643bd5e6db6ba1870326037a13a1edf567195` |
+| [media/referencje/postacie/ELA_30_35_glowny.jpg](../../../../media/referencje/postacie/ELA_30_35_glowny.jpg) | `e420a97c4a23ef2720e5c98fb8ed7eaf70afa8cb` |
+| [media/referencje/postacie/ELA_30_35_3_4_prawo.jpg](../../../../media/referencje/postacie/ELA_30_35_3_4_prawo.jpg) | `88dce6289c32d46fa1cc5bf854a69a99765d6ee2` |
+| [media/referencje/postacie/ELA_30_35_tyl.jpg](../../../../media/referencje/postacie/ELA_30_35_tyl.jpg) | `290a7f53ae7891922426d4190110d42f152cbe93` |
 
 Agnieszka ma różne fryzury w widokach. Zweryfikować kanon przed wyborem. Tomek poza kadrem. Statyści według A0, tylko dwa wolne miejsca na początku. Wyjaśnić lokalizację R-19 i R-22. Plansza pełnej sali v6 według A0 czekała na akceptację.
 
