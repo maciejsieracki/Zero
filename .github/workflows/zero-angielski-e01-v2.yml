@@ -1,0 +1,115 @@
+name: ZERO angielski-e01-v2
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-angielski-e01-v2.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '1269853f5e3236e518262e411a38aba46536d692' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless praat-parselmouth
+      - env:
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np,cv2,io,zipfile
+          lines=[(3.37,7.99,'The World Health Organization called an emergency meeting in Geneva today.'),(8.33,9.12,'The issue?'),(9.26,14.74,'An unexplained illness affecting men in Germany, France and Scandinavia.'),(15.30,21.46,'A W H O spokesperson said the situation is being monitored and there is no cause for alarm.')]
+          D='repo/'+root
+          src=D+'ZERO-01-PL.mp4'
+          def dec(n,*a):
+           return np.frombuffer(s.check_output([F,'-v','error',*a,'-i',n,'-ar','48000','-ac','2','-f','f32le','-']),'f').reshape(-1,2).copy()
+          def S(t):return round(t*48000)
+          open('studio.mp3','wb').write(raw('media/elevenlabs_projekt/tla/S6_tlo_studio_TV_2026-12-05T09-01-58.mp3'))
+          a=dec(src)[S(222.75):S(246.25)].copy()
+          bg=np.tile(dec('studio.mp3'),(10,1))[:len(a)]*1.5
+          w=np.interp(np.arange(len(a))/48000,[3,3.2,21.6,21.95],[0,1,1,0])[:,None]
+          a=a*(1-w)+bg*w
+          z=zipfile.ZipFile(D+'T10-EN-takes.zip')
+          for i,(l,h,line) in enumerate(lines):
+           open('a.mp3','wb').write(z.read(str(i)))
+           x=dec('a.mp3')
+           ind=np.where(abs(x[:,0])>.007)[0]
+           x=x[max(0,ind[0]-1400):ind[-1]+2600]
+           speed=len(x)/S(h-l)
+           print(i,speed,flush=True)
+           open('a.raw','wb').write(x.tobytes())
+           x=np.frombuffer(s.check_output([F,'-v','error','-f','f32le','-ar','48000','-ac','2','-i','a.raw','-af',f'atempo={speed}','-f','f32le','-']),'f').reshape(-1,2).copy()[:S(h-l)]
+           x*=min(.068/np.std(x),.83/np.max(abs(x)))
+           x[-480:]*=np.linspace(1,0,480)[:,None]
+           a[S(l):S(l)+len(x)]+=x
+          open('t.raw','wb').write(a.astype('f').tobytes())
+          run('-ss',222.75,'-i',src,'-f','f32le','-ar',48000,'-ac',2,'-i','t.raw','-map','0:v','-map','1:a','-t',23.5,'-c:v','libx264','-crf',14,'-c:a','aac','-b:a','192k','-movflags','+faststart','t.mp4')
+          run('-i','t.mp4','-vn','-b:a','128k','t.mp3')
+          save('T10-EN-v1.mp3',open('t.mp3','rb').read())
+          clips=['S00-EN-v1','S01-Oslo-NO-v3','S02-EN-v6','S03-EN-v2','T10','S04-EN-v3','S05-EN-v2','S06-EN-v1']
+          counts=[840,1068,1945,1493,564,1740,2612,1753]
+          with open('mix.raw','wb') as f:
+           for n,c in zip(clips,counts):
+            k='t.mp4' if n=='T10' else D+n+'.mp4'
+            cap=cv2.VideoCapture(k)
+            assert cap.get(7)==c,(n,cap.get(7))
+            x=dec(k)
+            assert abs(len(x)-c*2000)<3000
+            b=np.zeros((c*2000,2),'f')
+            b[:len(x)]=x[:len(b)]
+            b[:144]*=np.linspace(0,1,144)[:,None]
+            b[-144:]*=np.linspace(1,0,144)[:,None]
+            f.write(b.tobytes())
+          run('-i',src,'-f','f32le','-ar',48000,'-ac',2,'-i','mix.raw','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','224k','-movflags','+faststart','final.mp4')
+          run('-i','final.mp4','-vn','-b:a','192k','en.mp3')
+          run('-xerror','-i','final.mp4','-f','null','-')
+          assert cv2.VideoCapture('final.mp4').get(7)==12015
+          out=dec('final.mp4')
+          assert abs(len(out)-24030000)<1024
+          for pos in np.cumsum([0]+counts[:-1]):
+           start=pos*2000
+           end=start+480000
+           x=np.memmap('mix.raw',dtype='f',mode='r').reshape(-1,2)
+           assert np.corrcoef(x[start:end:4,0],out[start:end:4,0])[0,1]>.95
+          def push(names):
+           import shutil
+           def git(*args):s.run(['git','-C','repo',*args],check=True)
+           paths=[]
+           for n,p in names.items():
+            paths.append(root+n)
+            shutil.copyfile(p,'repo/'+root+n)
+           git('config','user.name','github-actions[bot]')
+           git('config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
+           git('add','--',*paths)
+           git('commit','-m','ZERO '+list(names)[0],'--',*paths)
+           git('pull','--rebase','origin',br)
+           git('push','origin','HEAD:refs/heads/'+br)
+           for n,p in names.items():assert raw(root+n)==open(p,'rb').read()
+          push({'ZERO-01-EN-v2.mp4':'final.mp4','ZERO-01-EN-v2.mp3':'en.mp3','T10-EN-v1.mp4':'t.mp4'})
+          PY
