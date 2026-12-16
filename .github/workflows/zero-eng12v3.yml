@@ -1,0 +1,127 @@
+name: ZERO eng12v3
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-eng12v3.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'bf0f6200769371b11d80db0be67665114c06e401' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless praat-parselmouth
+      - env:
+          EL: ${{ secrets.ELEVEN }}
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np
+          root='media/film08/'
+          lines=[["media/elevenlabs_nowe/E01_S03_vera_norweski/E01-S03-001_VERA_NO_szept.mp3",33.69,"V","It's all over now."],["media/elevenlabs_historia/006_1795776627_h6uSY32MKrd5P85fTpQ9.mp3",19.695,"K","Where do you even get these things?"],["media/elevenlabs_nowe/E01_S1_przytulenie/E01-S1_MICHAL_mama_kupila_cz1.mp3",22.695,"M","Mum got it for me for St Nicholas Day."],["media/elevenlabs_nowe/E01_S1_przytulenie/E01-S1_MICHAL_powiedzialem_ze_ladny_cz2.mp3",26.705,"M","I said I liked it."],["media/elevenlabs_historia/012_1795776632_LrUTUEbi8N7FwhOMGcjV.mp3",28.745,"K","St Nicholas only brings presents to kids under six."],["media/elevenlabs_historia/016_1795776641_D03U3BkY6v54l1XHgQHO.mp3",33.045,"M","I still get them. Mum says I've been good."],["media/elevenlabs_historia/007_1795776627_pxJnqOJjPzwWZMByfo2i.mp3",45.383,"K","It's Mum."],["media/elevenlabs_nowe/Michal_no_wez_odbierz_takeB.mp3",47.043,"M","Go on, pick up."],["media/elevenlabs_historia/011_1795776630_QMrqxTmFUcVhGHuLLdLM.mp3",50.293,"K","Mum, yes, I was just leaving. I know…"],["media/elevenlabs_historia/018_1795776654_n0h8hQtK0DVba7FOuVjY.mp3",52.884,"A","Karolina, did you take the cellar keys?"],["media/elevenlabs_historia/013_1795776636_BtgOkFBQNxHqzus9YleK.mp3",54.783,"K","Mum, my class starts in eight minutes."],["media/elevenlabs_historia/010_1795776630_G8VH2Edqq6oo8mLiUZ1Z.mp3",58.376,"A","Yes, all right, love. See you tonight."],["media/elevenlabs_historia/009_1795776629_mdzJ1FXGd1dORR1F1Ydd.mp3",65.663,"M","So, coffee after the lecture?"],["media/elevenlabs_historia/017_1795776643_A1DIASp1P9SlePkouq3C.mp3",69.263,"K","Coffee after the lecture."]]
+          voices=dict(V="C8ZVSJxcymeT86xT429O",M="TfkrMC39TgmIwxRUP4Bd",K="AwWFxYalAvioLDuxV9WV",A="ldzFbnOs5w23MLcNBXQx")
+          tags=['whispers, devastated','warm, teasing','sheepish, amused','dry','deadpan, teasing','playful','fondly','encouraging','hurried','quickly, caring','slightly exasperated','warm','hopeful','smiling']
+          import zipfile,io,cv2
+          src='repo/'+root+'ZERO-01-PL.mp4'
+          def dec(d,af='anull'):
+           return np.frombuffer(s.check_output([F,'-v','error','-i','-', '-af',af,'-ar','48000','-ac','2','-f','f32le','-'],input=d),'f').reshape(-1,2).copy()
+          def span(x):
+           r=np.sqrt((x[:len(x)//480*480].reshape(-1,960)**2).mean(1))
+           a=np.where(r>max(r)*.038)[0]
+           return max(0,a[0]-2)*480,min(len(x),(a[-1]+4)*480)
+          def wav(x,n):
+           open(n,'wb').write(x.astype('f').tobytes())
+          def S(t):return round(t*48000)
+          orig=dec(open(src,'rb').read())
+          bed=dec(raw('media/elevenlabs_projekt/tla/S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3'))
+          music=dec(raw('media/muzyka/E01/E01_M_scena02_TM01_terazniejszosc_v1.mp3'))
+          def stretch(x,n):return np.tile(x,(1+n//len(x),1))[:n]
+          n=S(81.05)
+          bg=stretch(bed,n)*.38+stretch(music,n)*.07
+          z=zipfile.ZipFile(io.BytesIO(raw(root+'EN-S1-S2-takes.zip')))
+          qa=[]
+          report=[]
+          with cf.ThreadPoolExecutor(4) as pool:pol=list(pool.map(raw,[l[0] for l in lines]))
+          (def make(i):
+           _,_,who,line=lines[i]
+           b=dict(text='[conversational, natural British English accent, '+tags[i]+'] '+line,language_code='en',model_id='eleven_v4',voice_settings=dict(stability=.5,similarity_boost=.75))
+           r=q.post('https://api.elevenlabs.io/v1/text-to-speech/'+voices[who]+'?output_format=mp3_44100_128',headers={'xi-api-key':os.environ['EL'].strip()},json=b,timeout=60)
+           if not r.ok:raise ValueError(r.status_code,r.text[:150])
+           return r.content
+          
+          updates={}
+          for i,line in [(5,"Well, I still get presents. Mum says it's because I've been good."),(6,"It's my mum."),(10,"Mum, class starts in eight minutes.")]:
+           lines[i][3]=line
+           updates[i]=make(i)
+          for scene,start,N in [(1,35,1068),(2,79.5,1945)]:
+           a=orig[S(start):S(start)+N*2000].copy()
+           if scene==1:
+            run('-ss',35,'-i',src,'-t',44.5,'-c:v','libx264','-preset','veryfast','-crf',15,'-c:a','aac','-b:a','256k','oslo.mp4')
+            assert cv2.VideoCapture('oslo.mp4').get(7)==1068
+            assert np.corrcoef(dec(open('oslo.mp4','rb').read())[S(33):S(35),0],a[S(33):S(35),0])[0,1]>.99
+            save('S01-Oslo-NO-v3.mp4',open('oslo.mp4','rb').read())
+            continue
+           if scene==2:
+            for t,u in [(19.65,37.25),(45.32,61.76),(65.6,70.92)]:
+             l,h=S(t),S(u)
+             w=np.clip(np.minimum(np.arange(h-l),np.arange(h-l)[::-1])/1800,0,1)[:,None]
+             a[l:h]=a[l:h]*(1-w)+bg[l:h]*w
+           else:
+            l=S(33.64)
+            a[l:l+62400]=a[l-62400:l][::-1].copy()
+           for i,(p,t,who,line) in enumerate(lines):
+            if (scene==1)!=(i==0):continue
+            rate=[1,1,1,1,1,1,1.30,1.4,1.2,1.2,1.25,1,1,1.3][i]
+            pl=dec(pol[i],f'atempo={rate}')
+            l,h=span(pl)
+            st=S(t)+l
+            end=min(S(t)+h,S([34.95,22.58,25.4,28.5,32.7,37.18,46.8,48.74,52.95,54.69,57.22,61.73,68.12,70.85][i]))
+            en=dec(updates.get(i,z.read(str(i)+'.mp3')))
+            x,y=span(en)
+            en=en[x:y]
+            speed=len(en)/(end-st)
+            report.append([i,who,round(st/48000,3),round(end/48000,3),round(speed,2)])
+            wav(en,'tmp.raw')
+            en=np.frombuffer(s.check_output([F,'-v','error','-f','f32le','-ar','48000','-ac','2','-i','tmp.raw','-af',f'atempo={max(.85,speed):.6f}','-f','f32le','-']),'f').reshape(-1,2).copy()[:end-st]
+            en*=min(.75/np.max(abs(en)),(.048 if who=='A' else .066)/np.std(en))
+            en[-480:]*=np.linspace(1,0,480)[:,None]
+            a[st:st+len(en)]+=en
+            qa.extend([en,np.zeros((10000,2))])
+           wav(a,'sound.raw')
+           run('-ss',start,'-i',src,'-f','f32le','-ar',48000,'-ac',2,'-i','sound.raw','-map','0:v','-map','1:a','-t',N/24,'-c:v','libx264','-preset','veryfast','-crf',15,'-c:a','aac','-b:a','192k','-movflags','+faststart','clip.mp4')
+           assert cv2.VideoCapture('clip.mp4').get(7)==N
+           run('-xerror','-i','clip.mp4','-f','null','-')
+           save(f'S0{scene}-EN-v3.mp4',open('clip.mp4','rb').read())
+          save('en-times3.json',report)
+          wav(np.vstack(qa),'qa.raw')
+          run('-f','f32le','-ar',48000,'-ac',2,'-i','qa.raw','-ac',1,'-b:a','96k','qa.mp3')
+          save('en12-qa3.mp3',open('qa.mp3','rb').read())
+          PY
