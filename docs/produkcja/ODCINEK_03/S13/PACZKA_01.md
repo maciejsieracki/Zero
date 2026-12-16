@@ -4,7 +4,19 @@
 
 ## Vera · jedyna osoba
 
-BLOCK · Operator musi odszukać oryginały VERA_P4_52_glowny, _3_4_prawo, _profil_prawo, _tyl i _sylwetka. Karta powołuje się na siedem widoków na tymczasowych planszach /tmp/claude-0/plansze/UJ15_blok_p4_*.jpg. Nie ustalono wcześniejszej akceptacji, sceny źródłowej, wersji ani SHA plików. Porównać bajty z zatwierdzonymi plikami przed użyciem. Nie odtwarzać portretu. Sprawdzić długość rękawów, różną na portrecie i sylwetce.
+Znaleziono komplet VERA_P4_52 w media/referencje/postacie. Wersję każdego oryginału wskazuje Git blob SHA-1, niezależnie przeliczony z pobranych bajtów JPEG i zgodny z GitHubem w 7/7 przypadków. Odsyłacze wskazują źródła bez zmian. Karta P4 §2 wymienia pierwszych pięć widoków. BLOCK pozostaje dla udokumentowania akceptacji we wcześniejszej scenie i porównania z zatwierdzonymi SHA.
+
+| Widok | Bajty | Git blob SHA-1 |
+|---|---:|---|
+| [glowny](../../../../media/referencje/postacie/VERA_P4_52_glowny.jpg) | 338705 | 186047077a1b4cbbf082e0070df97632944239e4 |
+| [3_4_prawo](../../../../media/referencje/postacie/VERA_P4_52_3_4_prawo.jpg) | 303722 | 584ba63bf38f463b97c02376501edb279cfab837 |
+| [profil_prawo](../../../../media/referencje/postacie/VERA_P4_52_profil_prawo.jpg) | 194472 | 44ba82db6188bf520cad7fc1e0c63eba68077ef2 |
+| [tyl](../../../../media/referencje/postacie/VERA_P4_52_tyl.jpg) | 205988 | 6f5e31ce62a2b4437250b305f3b7d2b2f5811ff4 |
+| [sylwetka](../../../../media/referencje/postacie/VERA_P4_52_sylwetka.jpg) | 213887 | 4f5fb53b383617d1102977407ddb8f95c70ac300 |
+| [profil_lewo](../../../../media/referencje/postacie/VERA_P4_52_profil_lewo.jpg) | 191938 | 200aaf81fc4504259fc178236fe97f66d1d20b01 |
+| [3_4_lewo](../../../../media/referencje/postacie/VERA_P4_52_3_4_lewo.jpg) | 299417 | 27ed53781581f825018386087fc1123c914be4a4 |
+
+Nie odtwarzać portretu. Sprawdzić długość rękawów, różną na portrecie i sylwetce.
 
 ## M18 · gabinet · 01–13
 
