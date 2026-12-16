@@ -1,0 +1,76 @@
+name: ZERO t7-glosy-v3
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-t7-glosy-v3.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'e0dfb1e9b47d5b0778a1eaf747cda894c505b0cf' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: pip install requests imageio-ffmpeg pillow numpy
+      - env:
+          EL: ${{ secrets.ELEVEN }}
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film11/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np,re
+          lines=[('Polsat','EXAVITQu4vr4xnSDxMaL','pl','Światowa Organizacja Zdrowia potwierdza wysoką śmiertelność wśród zakażonych mężczyzn.',0,6),('TVN24','JBFqnCBsd6RMkjVDRZzb','pl','Sytuacja staje się coraz poważniejsza. Szpitale odnotowują gwałtowny wzrost liczby zgonów.',6,6),('CNN','Xb7hH8MSUJpSbSDYk0k2','en','Male deaths are surging across Europe.',12,4)]
+          mix=np.zeros(38*48000,'f')
+          report=[]
+          for name,v,lang,t,start,d in lines:
+           fn='T7-'+name+'-v3.mp3'
+           try:b=raw(root+fn)
+           except q.HTTPError as ex:
+            if ex.response.status_code!=404:raise
+            r=q.post('https://api.elevenlabs.io/v1/text-to-speech/'+v+'?output_format=mp3_44100_128',headers={'xi-api-key':os.environ['EL'].strip()},json=dict(text='[serious, natural television news anchor, clear and brisk] '+t,language_code=lang,model_id='eleven_v4',voice_settings=dict(stability=0.5,similarity_boost=0.75)),timeout=90)
+            if not r.ok:
+             save('T7-error-'+name+'.json',[r.status_code,r.text[:150]])
+             continue
+            b=r.content
+            save(fn,b)
+           def decode(speed):
+            return np.frombuffer(s.check_output([F,'-v','error','-i','-','-af','atempo='+str(speed),'-ar','48000','-ac','1','-f','f32le','-'],input=b),'f')
+           def trim(x):
+            p=np.where(abs(x)>.0007)[0]
+            return x[max(0,p[0]-2400):p[-1]+3600]
+           x=trim(decode(1))
+           speed=max(1,len(x)/48000/(d-.28))
+           if speed>1:x=trim(decode(speed))
+           r=s.run([F,'-f','f32le','-ar','48000','-ac','1','-i','-','-af','ebur128','-f','null','-'],input=x.tobytes(),stderr=s.PIPE)
+           lu=float(re.findall(rb'I:\s*(-?[\d.]+) LUFS',r.stderr)[-1])
+           x=x*min(10**((-23.5-lu)/20),.85/abs(x).max())
+           i=int((start+d/2)*48000)-len(x)//2
+           assert i>=start*48000
+           mix[i:i+len(x)]=x
+           report.append([name,t,i/48000,(i+len(x))/48000,speed])
+          save('T7-timing-v3.json',report)
+          if len(report)==3:
+           for fn,k in [('T7-odsluch-v3.mp3',16),('T7-dialogi-v3.flac',38)]:
+            s.run([F,'-v','error','-f','f32le','-ar','48000','-ac','1','-i','-','-ac','2',fn],input=mix[:k*48000].tobytes(),check=True)
+            save(fn,open(fn,'rb').read())
+          PY
