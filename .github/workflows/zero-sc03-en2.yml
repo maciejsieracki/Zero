@@ -1,0 +1,113 @@
+name: ZERO sc03-en2
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc03-en2.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.created == false && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless praat-parselmouth
+      - env:
+          EL: ${{ secrets.ELEVEN }}
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np,zipfile,io,cv2
+          src='repo/'+root+'ZERO-01-PL.mp4'
+          voices=['Felxk19qinu917ocW9Ma','ldzFbnOs5w23MLcNBXQx']
+          lines=[
+           ('friendly, matter-of-fact','Morning. Rogowiec’s playing up again.'),
+           ('focused, calm','I know. I saw it last night. Is Marcin on site?'),
+           ('casual','Since seven.'),
+           ('businesslike','We’ll wait for the report. Anything else?'),
+           ('relaxed, dry','Nothing urgent. Just another Wednesday.'),
+           ('hesitant, casually','Listen… Has Aga Bryk called lately?'),
+           ('puzzled','What?'),
+           ('tired, dismissive','Never mind. Too much on my mind. I’m heading in.')]
+          paths=["media/elevenlabs_historia/022_1795776945_T9VMZBk9HnTVi7GigAYv.mp3","media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/S2_MARTA_C_wiem.mp3","media/elevenlabs_historia/021_1795776943_WxOSkn8rclTHofDX38aS.mp3","media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/S2_MARTA_E_raport.mp3","media/elevenlabs_historia/030_1795776968_tPchUh1XZ1VlSF13Xutz.mp3","media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/S2_MARTA_I_aga.mp3","media/elevenlabs_historia/031_1795776973_f0UqNzqYf8HyC83PXKbC.mp3","media/elevenlabs_nowe/E01_S02_marta_czysta/izolowane/S2_MARTA_J_niewazne.mp3"]
+          starts=[11.881,16.409,20.418,25.363,28.555,43.78,47.197,48.897]
+          z=zipfile.ZipFile(io.BytesIO(raw(root+'S03-EN-takes1.zip')))
+          takes=[z.read(str(i)+'.mp3') for i in range(8)]
+          orig=dec(open(src,'rb').read())[3853*2000:5346*2000].copy()
+          bed=dec(raw('media/elevenlabs_nowe/efekty/S2_tlo_biuro_bez_buczenia.mp3'))
+          music=dec(raw('media/muzyka/E01/E01_M_scena03_TM01_poranek_PSE_v1.mp3'))
+          bg=np.tile(bed,(1+len(orig)//len(bed),1))[:len(orig)]*1.8+music[:len(orig)]*.0543
+          with cf.ThreadPoolExecutor(4) as pool:pol=list(pool.map(raw,paths))
+          qa=[]
+          report=[]
+          for i,mp in enumerate(takes):
+           pl=dec(pol[i])
+           l,h=span(pl)
+           st=S(starts[i])+l
+           end=min(S(starts[i])+h,S([15.20,20.36,21.95,27.98,31.72,46.84,48.84,52.07][i]))
+           en=dec(mp)
+           x,y=span(en)
+           if i==6:
+            en=en[x:x+S(.68)]
+            x,y=span(en)
+           en=en[x:y]
+           speed=len(en)/(end-st)
+           wav(en,'tmp.raw')
+           tempo=max(.81,min(1.32,speed))
+           en=np.frombuffer(s.check_output([F,'-v','error','-f','f32le','-ar','48000','-ac','2','-i','tmp.raw','-af',f'atempo={tempo:.6f}','-f','f32le','-']),'f').reshape(-1,2).copy()
+           report.append([i,lines[i][1],round(st/48000,3),round(end/48000,3),round(speed,2),round(len(en)/48000,3)])
+           en*=min(.8/np.max(abs(en)),.065/np.std(en))
+           en[-480:]*=np.linspace(1,0,480)[:,None]
+           qa.extend([en,np.zeros((10000,2))])
+           a=max(0,st-S(.048));b=end+S(.05)
+           w=np.clip(np.minimum(np.arange(b-a),np.arange(b-a)[::-1])/1360,0,1)[:,None]
+           orig[a:b]=orig[a:b]*(1-w)+bg[a:b]*w
+           orig[st:st+len(en)]+=en
+          save('S03-EN-timing2.json',report)
+          wav(np.vstack(qa),'qa.raw')
+          run('-f','f32le','-ar',48000,'-ac',2,'-i','qa.raw','-ac',1,'-b:a','96k','qa.mp3')
+          save('S03-EN-audio2.mp3',open('qa.mp3','rb').read())
+          wav(orig,'sound.raw')
+          run('-ss',3853/24,'-i',src,'-f','f32le','-ar',48000,'-ac',2,'-i','sound.raw','-map','0:v','-map','1:a','-t',1493/24,'-c:v','libx264','-preset','veryfast','-crf',15,'-c:a','aac','-b:a','192k','-movflags','+faststart','clip.mp4')
+          assert cv2.VideoCapture('clip.mp4').get(7)==1493
+          run('-xerror','-i','clip.mp4','-f','null','-')
+          run('-i','clip.mp4','-ac',1,'-b:a','80k','final.mp3')
+          save('S03-EN-mix2.mp3',open('final.mp3','rb').read())
+          save('S03-EN-v2.mp4',open('clip.mp4','rb').read())
+          v=cv2.VideoCapture('clip.mp4')
+          rows=[]
+          for _,_,t,u,_,_ in report:
+           row=[]
+           for z in np.linspace(t-.04,u+.04,6):
+            v.set(1,round(z*24))
+            row.append(cv2.resize(v.read()[1],(192,108),interpolation=cv2.INTER_AREA))
+           rows.append(np.hstack(row))
+          save('S03-EN-qa2.jpg',cv2.imencode('.jpg',np.vstack(rows))[1].tobytes())
+          PY
