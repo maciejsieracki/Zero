@@ -1,0 +1,99 @@
+name: ZERO odcinek1-en
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-odcinek1-en.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '57bc531a47cbdc1445a5956b342dc1d667549762' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless praat-parselmouth
+      - env:
+          EL: ${{ secrets.ELEVEN }}
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import cv2,numpy as np
+          root='media/film08/'
+          for i,n in enumerate(['1_v3','2_v2']):
+           open(str(i)+'.mp4','wb').write(raw('media/E01_ADAM_odcinki/E01_ADAM_czesc'+n+'.mp4'))
+           c=cv2.VideoCapture(str(i)+'.mp4')
+           print(c.get(7),flush=True)
+           assert c.get(7)==[5910,6105][i]
+          open('parts.txt','w').write('file 0.mp4\nduration 246.25\nfile 1.mp4\n')
+          run('-f','concat','-i','parts.txt','-map','0:v','-c:v','copy','video.mp4')
+          run('-i','0.mp4','-i','1.mp4','-filter_complex','[0:a]atrim=end_sample=11820000,asetpts=PTS-STARTPTS[a];[1:a]atrim=end_sample=12210000,asetpts=PTS-STARTPTS[b];[a][b]concat=n=2:v=0:a=1','-b:a','192k','pol.mp3')
+          run('-i','video.mp4','-i','pol.mp3','-map','0:v','-map','1:a','-c:v','libx264','-preset','veryfast','-crf',17,'-c:a','aac','-b:a','192k','-movflags','+faststart','pl.mp4')
+          def check(n):
+           run('-xerror','-i',n,'-f','null','-')
+           assert cv2.VideoCapture(n).get(7)==12015
+          check('pl.mp4')
+          api='https://api.elevenlabs.io/v1/dubbing'
+          h={'xi-api-key':os.environ['EL'].strip()}
+          r=q.post(api,headers=h,files={'file':('ZERO-01-PL.mp3',open('pol.mp3','rb'),'audio/mpeg')},data=dict(name='ZERO EP01 00-06 EN',source_lang='pl',target_lang='en',num_speakers='0',watermark='false'),timeout=180)
+          if not r.ok:print(r.status_code,r.text[:350],flush=True)
+          r.raise_for_status()
+          tid=r.json()['dubbing_id']
+          save('EN01-dub.json',dict(id=tid))
+          def push(names):
+           import shutil
+           def git(*args):s.run(['git','-C','repo',*args],check=True)
+           paths=[]
+           for n,p in names.items():
+            paths.append(root+n)
+            shutil.copyfile(p,'repo/'+root+n)
+           git('config','user.name','github-actions[bot]')
+           git('config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
+           git('add','--',*paths)
+           git('commit','-m','ZERO '+list(names)[0],'--',*paths)
+           git('pull','--rebase','origin',br)
+           git('push','origin','HEAD:refs/heads/'+br)
+           for n,p in names.items():assert raw(root+n)==open(p,'rb').read()
+          push({'ZERO-01-PL.mp4':'pl.mp4'})
+          for _ in range(150):
+           r=q.get(api+'/'+tid,headers=h,timeout=60).json()
+           if r.get('status')=='dubbed':break
+           if r.get('status')=='failed':raise ValueError(r.get('error'))
+           time.sleep(10)
+          r=q.get(api+'/'+tid+'/audio/en',headers=h,timeout=180)
+          r.raise_for_status()
+          open('en.mp3','wb').write(r.content)
+          audio=s.check_output([F,'-v','error','-i','en.mp3','-ar','24000','-ac','1','-f','s16le','-'])
+          print(len(audio)/48000,flush=True)
+          assert abs(len(audio)/48000-500.625)<1
+          run('-i','pl.mp4','-i','en.mp3','-map','0:v','-map','1:a','-c:v','copy','-af','apad,atrim=end=500.625','-c:a','aac','-b:a','192k','-movflags','+faststart','english.mp4')
+          check('english.mp4')
+          push({'ZERO-01-EN.mp4':'english.mp4','ZERO-01-EN.mp3':'en.mp3'})
+          
+          PY
