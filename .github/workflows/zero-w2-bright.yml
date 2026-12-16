@@ -1,0 +1,19 @@
+name: ZERO B1 local assembly
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: [.github/workflows/zero-w2-bright.yml]
+permissions:
+  contents: write
+jobs:
+  operator:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eo pipefail
+          command -v convert || (sudo apt-get update -qq && sudo apt-get install -y imagemagick)
+          gh api repos/$GITHUB_REPOSITORY/git/blobs/857f9ac4d3e9ede8c1915f2095ecc9d86dba4855 --jq .content | base64 -d > W2.jpg
+          convert W2.jpg -evaluate multiply 3 -quality 94 bright.jpg
+          base64 -w0 bright.jpg | gh api --method PUT repos/$GITHUB_REPOSITORY/contents/media/grafika_wyniki/S12/WEWNETRZNE/W2_x3.jpg -f branch="$GITHUB_REF_NAME" -f message="S12 kontrola jasności W2" -F content=@- --jq .content.sha
