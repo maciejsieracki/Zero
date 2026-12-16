@@ -1,4 +1,15 @@
 # ZERO E01 · Odbiór nagranego filmu z użyciem AI MediaKit
+
+## Synchronizacja dialogów — decyzja Macieja po scenie 11
+
+Zaakceptowana wersja sceny 11 to [SC11-PL-v8b.mp4](../../../media/film11/SC11-PL-v8b.mp4). Zachować bez zmian. [Przykład korekty czasu w montażu](../../../.github/workflows/zero-sc11-sync8c.yml). Poniższa kolejność ma pierwszeństwo przy korekcie ust w animacji ZERO.
+
+- [ ] Przed generacją zatwierdzić ostateczny głos, tekst, wymowę, emocje i naturalne pauzy. Zmierzyć rzeczywisty początek i koniec każdej frazy oraz przerw w pliku dialogowym, przeliczyć na klatki i zapisać w karcie ujęcia. Nie szacować długości na podstawie liczby znaków.
+- [ ] Seedance odpowiada przede wszystkim za naturalną artykulację. Dostarczyć najlepsze kadry z czytelnymi ustami, właściwego mówcę, język, dokładny tekst, ruchy i czasy fraz. Jeśli tryb obsługuje audio referencyjne, dołączyć czysty głos jako wzorzec. W przeciwnym razie przekazać rozpisane czasy z audio. W miksie z Seedance zostawić tylko sprawdzone efekty. Wykluczyć zdublowany głos. Myśli i słuchacze bez artykulacji.
+- [ ] Sprawdzić oryginał z właściwym dźwiękiem w normalnym tempie i na granicach słów. Przy zmianie planu zachować jedną ciągłą wypowiedź, również na telebimie. Przy kontynuacji bez zmiany kadru przenieść ostatnią klatkę na początek następnego klipu.
+- [ ] Przy stałym przesunięciu skorygować położenie dialogu, jeśli nie naruszy innych zdarzeń. Przy zmiennym rozjeździe stosować metodę 8B. Z oryginału Seedance dobrać zakresy klatek i zmieniać tempo całego ujęcia odcinkami według początku, pauz i końca mowy. Zachować rysunek twarzy i naturalne tempo głosu. Nie przenosić numerów klatek z innego ujęcia.
+- [ ] Sprawdzić drżenie, utratę ostrości, zastygnięcia, skoki gestów, efekty i końcówki słów. Jeżeli brakuje artykulacji, poprawić najpierw materiał dla Seedance. MediaKit Lip Sync wyłącznie jako próbka porównawcza po wyczerpaniu prostszych metod. Odrzucić przy rozmyciu lub drżeniu, wrócić do oryginału.
+
 14.12.2026 · uzupełnienie [checklist §§2–5](../CHECKLISTY_KONTROLI_E01.md) i [procedury §§21–22](INSTRUKCJA_unikanie_bledow_generowania_wideo.md). [Rejestr błędów](../REJESTR_BLEDOW_E01.md) · [kontrola referencji](../../../media/grafika_brief/INSTRUKCJA_WERYFIKACJI_ZDJEC.md).
 
 Każdy punkt wymaga wyniku i dowodu. N/D wymaga powodu. Brak danych oznacza NIEZWERYFIKOWANE. Nie wymagamy płatnej usługi, jeśli ten sam test da się przeprowadzić lokalnie. Błąd blokuje odbiór sprawdzanego zakresu do usunięcia lub jawnej decyzji właściciela.
