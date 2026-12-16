@@ -1,0 +1,75 @@
+name: ZERO sc02-motion3
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc02-motion3.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'b186186627da0e61090fad0b7e4538eb79197ca4' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless
+      - env:
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np,cv2
+          open('en.mp4','wb').write(raw(root+'S02-EN-v4.mp4'))
+          v=cv2.VideoCapture('en.mp4')
+          def jpg(name,x):save(name+'.jpg',cv2.imencode('.jpg',x,[1,94])[1].tobytes())
+          def read(d):
+           return np.frombuffer(s.check_output([F,'-v','error','-i','-', '-ar','48000','-ac','2','-f','f32le','-'],input=d),'f').reshape(-1,2).copy()
+          a=read(open('en.mp4','rb').read())
+          def stretch(x,n):return np.tile(x,(1+n//len(x),1))[:n]
+          bed=read(raw('media/elevenlabs_projekt/tla/S1_tlo_ulica_Warszawa_tramwaj_2026-11-27T14-20-08.mp3'))
+          music=read(raw('media/muzyka/E01/E01_M_scena02_TM01_terazniejszosc_v1.mp3'))
+          bg=stretch(bed,len(a))*.38+stretch(music,len(a))*.07
+          def S(t):return round(t*48000)
+          for t,u in [(19.65,37.25),(45.32,61.76),(65.6,70.92)]:
+           l,h=S(t),S(u)
+           a[l+1800:h-1800]-=bg[l+1800:h-1800]
+          
+          rows=[]
+          for t,x,y in [(22,377,132),(28,432,185),(69,500,174),(70,500,174)]:
+           v.set(1,t*24)
+           row=[]
+           for j in range(24):
+            f=v.read()[1]
+            p=f[y-54:y+54,x-42:x+42].copy()
+            r=(t*24+j)*2000
+            e=min(1,np.std(a[r:r+2000])/.04)
+            p[-5:]=(0,round(e*255),0)
+            row.append(p)
+           rows.append(np.hstack(row))
+          jpg('S02-motion3',np.vstack(rows))
+          r=np.sqrt((a[:len(a)//480*480].reshape(-1,960)**2).mean(1))
+          res=[]
+          for i,who,l,h,factor in json.loads(raw(root+'en-times4.json')):
+           z=np.where(r[round(l*100):round(h*100)]>.007)[0]/100+round(l*100)/100
+           res.append([i,round(z[0],3),round(z[-1]+.01,3)])
+          save('S02-v4-onsets.json',res)
+          PY
