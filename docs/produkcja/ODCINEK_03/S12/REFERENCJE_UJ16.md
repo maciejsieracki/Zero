@@ -33,3 +33,13 @@ Stolik między kanapą i fotelem. Zachować te same odległości, otwory, źród
 Na rzucie zaznaczyć kamerę ogólną przy W3 w kierunku W1 na wysokości oczu siedzącego. Kamera Marty przed stolikiem po jej prawej w kierunku W4. Kamera Karoliny skierowana ku W2. Wszystkie kamery akcji po stronie W3 osi Marta–Karolina. W3 wyłącznie do kontroli przestrzeni.
 
 Brak nowych obrazów w tym przebiegu. Przed zleceniem sprawdzić kolejkę i stan liczników poprawek. Nie uruchamiać kadrów akcji przed akceptacją paczki.
+
+## Obrona Operatora · B1 Flash · oryginał 0
+
+`media/grafika_wyniki/S12/WEWNETRZNE/B1_flash_0.jpg` · SHA blob d1cafb8948219fcb4e8db5ce347299dc752ca7ae. EVAL FAIL podtrzymany. Poprawki wykorzystane **0/5**. Bez FC i bez użycia jako wzorzec ścian.
+
+- S12-D1 A i A0 pkt 4, 7. Na TV widać rysy twarzy prezenterki, rozmyte jest jedynie tło studia. W lewym dolnym rogu ekranu widać jasny blok pseudoznaków. Czerwone, białe i niebieskie linie zajmują miejsce na jednolity ciemny pas pod TE01. Każda z tych uwag jest zasadna.
+- W porównaniu z M15 E zmienił się pejzaż w ramie nad TV (kontury drzew i jasne pasy pola). Wzrósł kontrast m.in. na kanapie i listwach ściennych. Uwaga dotyczy obrazu na ścianie. Nie stwierdzam na tej podstawie zmiany widoku za oknem.
+- Zachowano układ mebli, książkę i jeden pełny talerz z widelcem po prawej.
+
+Zalecenie do poprawki 1/5 przez projektowe API. Wyjść z oryginału E, ograniczyć edycję do wnętrza ekranu i obszaru talerza z widelcem. Na TV mała rozmyta sylwetka przy biurku, u dołu jeden gładki ciemny pas. TE01 dopiero w montażu. Po poprawce porównać cały kadr z E, w tym pejzaż, światło i kontrast, następnie pełny niezależny EVAL. W ramach Obrony niczego nie generowano.
