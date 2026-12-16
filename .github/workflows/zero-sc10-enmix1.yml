@@ -1,0 +1,114 @@
+name: ZERO sc10-enmix1
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc10-enmix1.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg numpy opencv-python-headless
+      - env:
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np
+          src='repo/'+root+'ZERO-02-PL.mp4'
+          a=np.frombuffer(s.check_output([F,'-v','error','-ss',str(6200/24),'-i',src,'-t',str(4974/24),'-ar','48000','-ac','2','-f','f32le','-']),'f').reshape(-1,2).copy()
+          assert len(a)==4974*2000
+          import zipfile,io,numpy as np
+          voices=dict(D="jGk1sjruA9wQTyWDbhL9",A="hq1SDzCP9HutY7Ea9PAW",V="C8ZVSJxcymeT86xT429O")
+          lines=["Mum, is there anything to eat? My lecture didn't finish till eight.","There's soup in the pan. Heat it up.","Everything all right?","Yeah.","Dad rang. He asked if I'm coming for lunch on Saturday.","Come if you like.","Mum.","Aga. Eat your soup.","I know about Kaśka.","Vera…","I don't want an explanation. [pause] I want to know if it's over.","I don't know.","Well, I do.","You're really leaving.","Yes.","For Norway.","There's a project in Oslo. [hesitates] I've got some funding for it.","That's not why.","Not the only reason.","You don't have to run away. You're the one who should stay. He should move out!","Aga.","What?","I have to go. This was mine. The project, the work. [short pause] I have to do it on my own, without… without all this.","Will you come back?","I'll call when I get there."]
+          tags=["tired, familiar","subdued, distracted","gently concerned","softly resigned, sad","a little hesitant","soft, sad","pleading","tender but firm","quietly, controlled","caught off guard","restrained but insistent","helpless, honest","quietly decisive","hurt, in disbelief","restrained","trying to understand","a mother trying to explain herself, hesitant","quietly certain","quiet, pained","upset, pleading, urgent","gentle","soft, curious, a daughter answering her mother","quietly determined, pained, explaining herself","vulnerable and soft","tender but evasive"]
+          who='AVAVAVAVVDVDVAVAVAVAVAVAV'
+          
+          windows=[(36,39.71),(40.21,42.2),(56.19,57.2),(58.05,58.84),(60.96,64.09),(67.21,68.93),(69.52,70.08),(71.18,72.91),(85.87,86.84),(89.17,89.89),(89.90,94.15),(104.59,105.49),(112.98,113.76),(141.0,142.59),(143.20,143.74),(144.28,145.23),(145.71,149.69),(155.2,156.12),(159.62,160.90),(168.87,173.52),(173.88,174.37),(174.97,175.52),(176.16,183.66),(189.96,190.75),(193.50,195.12)]
+          z=zipfile.ZipFile(io.BytesIO(raw(root+'EN-S10-takes-v1.zip')))
+          def span(x):
+           r=np.sqrt((x[:len(x)//480*480].reshape(-1,960)**2).mean(1))
+           a=np.where(r>max(r)*.038)[0]
+           return max(0,a[0]-2)*480,min(len(x),(a[-1]+3)*480)
+          def dec(d):
+           return np.frombuffer(s.check_output([F,'-v','error','-i','-', '-ar','48000','-ac','2','-f','f32le','-'],input=d),'f').reshape(-1,2).astype(float)
+          def tempo(x,speed):
+           return np.frombuffer(s.check_output([F,'-v','error','-f','f32le','-ar','48000','-ac','2','-i','-', '-af',f'atempo={speed:.6f}','-f','f32le','-'],input=x.astype('f').tobytes()),'f').reshape(-1,2).copy()
+          
+          def S(t):return round(t*48000)
+          orig=a.copy()
+          for i,(t,e) in enumerate(windows):
+           start=S(t-.085);end=S(e+.125)
+           if i==3:end=S(58.95)
+           if i==13:start=S(140.865)
+           if i==24:end=S(195.21)
+           m=np.clip(np.minimum(np.arange(end-start),np.arange(end-start)[::-1])/1180,0,1)
+           a[start:end]*=(1-m[:,None])
+          report=[]
+          regions=[]
+          for i,(t,e) in enumerate(windows):
+           en=dec(z.read(str(i)+'.mp3'))
+           r=np.sqrt((en[:len(en)//480*480].reshape(-1,960)**2).mean(1))
+           active=np.where(r>.034*r.max())[0]
+           cuts=np.where(np.diff(active)>9)[0]
+           regs=[(float(t[0])/100,float(t[-1])/100) for t in np.split(active,cuts+1)]
+           regions.append(regs)
+           if i in (3,12,16,17,21):
+            boundary=min(cuts,key=lambda k:abs(active[k]-(len(r)*(.33 if i==21 else .5))))
+            en=en[:(active[boundary]+active[boundary+1])*240]
+           if i==9:
+            boundary=max(cuts,key=lambda k:active[k+1]-active[k])
+            en=en[(active[boundary]+active[boundary+1])*240:]
+           l,h=span(en)
+           en=en[l:h]
+           speed=len(en)/(S(e)-S(t))
+           st=S(t)
+           target=np.sqrt(np.mean(orig[st:S(e)]**2))
+           en=tempo(en,np.clip(speed,.85,1.35))
+           if i in (0,8,13,16,19,21,22):pass
+           end=min(S(windows[i+1][0]-.035) if i<24 else S(195.2),S(e+.20))
+           if len(en)>end-st:en=en[:end-st]
+           en*=min(.78/np.max(abs(en)),np.clip(target,.042,.079)/np.std(en))
+           en[-480:]*=np.linspace(1,0,480)[:,None]
+           en[:240]*=np.linspace(0,1,240)[:,None]
+           a[st:st+len(en)]+=en
+           report.append(dict(speaker=who[i],line=lines[i],start=t,end=e,actual_end=round(float(st+len(en))/48000,3),speed=round(float(speed),3)))
+          save('S10-EN-regions-v1.json',regions)
+          save('S10-EN-measure-v1.json',report)
+          open('sound.raw','wb').write(a.tobytes())
+          run('-f','f32le','-ar',48000,'-ac',2,'-i','sound.raw','-sample_fmt','s16','mix.flac')
+          assert len(dec(open('mix.flac','rb').read()))==4974*2000
+          for j in range(3):
+           run('-ss',j*70,'-i','mix.flac','-t',70,'-ac',1,'-b:a','64k','test.mp3')
+           save('s10-check-v1-'+str(j)+'.mp3',open('test.mp3','rb').read())
+          save('S10-EN-v1.flac',open('mix.flac','rb').read())
+          PY
