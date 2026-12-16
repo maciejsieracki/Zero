@@ -1,0 +1,58 @@
+name: ZERO intro-eng-0
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-intro-eng-0.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '052ba48431f2d472650e0a3719305d587e715741' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless praat-parselmouth
+      - env:
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import cv2,numpy as np
+          for lang in ['PL','EN']:
+           src='repo/'+root+'ZERO-01-'+lang+'.mp4'
+           run('-i',src,'-t',35,'-vn','-ac',1,'-b:a','80k','qa.mp3')
+           save('intro-'+lang+'.mp3',open('qa.mp3','rb').read())
+           if lang=='EN':
+            run('-i',src,'-t',35,'-c:v','libx264','-crf',13,'-c:a','aac','-b:a','192k','-movflags','+faststart','intro.mp4')
+            assert cv2.VideoCapture('intro.mp4').get(7)==840
+            run('-xerror','-i','intro.mp4','-f','null','-')
+            save('S00-EN-v1.mp4',open('intro.mp4','rb').read())
+            run('-i','intro.mp4','-vf','fps=1/3,scale=192:108,tile=4x3','-frames:v',1,'intro.jpg')
+            save('intro.jpg',open('intro.jpg','rb').read())
+          PY
