@@ -1,0 +1,101 @@
+name: ZERO vera-kadr-v8
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-vera-kadr-v8.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '5dd0bb40df23d2c6bf2383db0c7e61a9efe690fb' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless praat-parselmouth
+      - env:
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np,cv2,shutil
+          os.chdir("repo")
+          def git(*a):s.run(['git',*a],check=True)
+          paths=s.check_output(['git','ls-tree','-r','--name-only','HEAD']).decode(errors='replace').splitlines()
+          save('spis-t7.txt',('\n'.join(k for k in paths if any(p in k.lower() for p in ['t7','t-7','tm07','tm7','t07','film11/','t_7','lip']) and k.endswith(('.mp4','.mp3','.tsv','.yml','.py','.json','.md')))).encode())
+          src=root+'ZERO-07-10-v7.mp4'
+          v=cv2.VideoCapture(src)
+          v.set(1,1820)
+          start=1820
+          v.set(1,0)
+          prev=0
+          for i in range(2086,2300):
+           v.set(1,i)
+           if i==2086:break
+          p=s.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','packet=pts_time,flags','-of','csv=p=0',src]).decode().splitlines() if shutil.which('ffprobe') else []
+          keys=[round(float(k.split(',')[0])*24) for k in p if 'K' in k]
+          start=max([k for k in keys if k<2000]+[0])
+          end=min([k for k in keys if k>=2086]+[3516])
+          print(start,end,flush=True)
+          fs=[]
+          v.set(1,start)
+          enc=s.Popen([F,'-v','error','-f','rawvideo','-s','854x480','-pix_fmt','bgr24','-r','24','-i','-','-c:v','libx264','-pix_fmt','yuv420p','-crf','14','-video_track_timescale','12288','fix.mp4'],stdin=s.PIPE)
+          for i in range(start,end):
+           f=v.read()[1]
+           if 2025<=i<2086:
+            t=np.clip((i-2031)/43,0,1)
+            x=round(213-165*t*t*(3-2*t))
+            f=cv2.resize(f[6:270,x:x+470],(854,480),interpolation=cv2.INTER_LANCZOS4)
+           if i in (2014,2024,2025,2032,2043,2052,2060,2072,2085):fs.append(cv2.resize(f,(288,162)))
+           enc.stdin.write(f.tobytes())
+          enc.stdin.close()
+          assert enc.wait()==0
+          cv2.imwrite('review.jpg',np.vstack([np.hstack(fs[i:i+3]) for i in [0,3,6]]))
+          save('vera-v8.jpg',open('review.jpg','rb').read())
+          if start:run('-i',src,'-frames:v',start,'-an','-c:v','copy','left.mp4')
+          run('-ss',end/24,'-i',src,'-an','-c:v','copy','right.mp4')
+          open('parts.txt','w').write(('file left.mp4\n' if start else '')+'file fix.mp4\nfile right.mp4\n')
+          name=root+'ZERO-07-10-v8.mp4'
+          run('-f','concat','-i','parts.txt','-i',src,'-map','0:v','-map','1:a','-c','copy','-movflags','+faststart',name)
+          run('-xerror','-i',name,'-f','null','-')
+          out=cv2.VideoCapture(name)
+          assert out.get(7)==11174
+          for i in [3757,8295]:
+           out.set(1,i)
+           v.set(1,i)
+           assert all(np.array_equal(out.read()[1],v.read()[1]) for _ in range(112))
+          doc=root+'POPRAWKI-07-10-v8.md'
+          open(doc,'w').write("# ZERO • Montaż scen 7–10 • uwagi Macieja\nWszystkie czasy dotyczą montażu po skróceniu. Oryginał trwał 11 234 klatki. Wersja po zmianach ma 11 174 klatki przy 24 kl./s.\n\n| Miejsce | Zgłoszenie i zmiana | Kryterium kontroli |\n|---|---|---|\n| 01:21–01:26,92 | Po „Będę na ósmą. Dobranoc” krzesło i tło falowały. Wstawka z SC07-v41 i cięcie na bliższy plan w 01:24,375 do końca ujęcia. | Krzesło poza kadrem podczas obrotu i przejścia Very. |\n| 02:26,50–02:36,54 | T−9. Odbieranie na bazie zbliżenia Marty. Cofnięty ruch od słuchawki przy uchu, właściwy kierunek w montażu. | Słuchawka od początku na bazie, dłoń dotyka przed podniesieniem. |\n| 02:36,54–02:41,21 | Chronione „Kowalska, słucham”. | 112 klatek zgodnych pikselowo po dekodowaniu. |\n| do 02:47,75 | Po „Rozumiem, dziękuję” słuchawka wraca na aparat. Przesunięcie stuknięcia. | Jeden kontakt z widełkami, bez odkładania na klawiaturę. |\n| 03:43,83 | Wycięto 96 klatek przekładania papierów, dodano 36 klatek czytania. | Stosy nie układają się same. Zachować deszcz. |\n| 03:52,5 | Zastąpienie gwałtownego wdechu Very łagodnym wydechem. | Spokojny pojedynczy oddech na tle deszczu. |\n| 04:30,5 | Zmniejszono szerokość i wysokość uśmiechu Dąbrowskiego. | Delikatny, ciepły gest, bez przesadnie uniesionego kącika. |\n| 04:47,33 | Wejście Agi. Usunięcie plafonu, odtworzenie lampy wiszącej z późniejszej klatki. | Jedna oprawa od początku. Kontrola maski przy ruchu kamery. |\n| 05:45,50–05:48,42 | Usunięcie lewej dłoni i mankietu nad zlewem. | Jedna widoczna prawa dłoń, ciągłość krawędzi zlewu. |\n| 06:06,50–06:10,50 | Vera opuszcza głowę, pozostaje w dole 48 klatek i podnosi głowę. | Bez potakiwania. Nie zmieniać rytmu dialogu. |\n| 07:13,3 | Aga odpowiada mamie „Co?”. Zmiękczenie ataku, obniżenie i ograniczenie wzrostu tonu. | Zwykłe pytanie, bez krzyku. Zachować głos i czas kwestii. |\n\nTechnika: lokalne maski i rekonstrukcja tła OpenCV w procesie montażu GitHub Actions, korekta intonacji Praat, montaż FFmpeg. Bez nowego nagrania aktorki i bez wywołania Media Kit dla lampy. Wersja do oceny, bez zmiany wcześniejszych akceptacji.")
+          git('config','user.name','github-actions[bot]')
+          git('config','user.email','41898282+github-actions[bot]@users.noreply.github.com')
+          git('add','--',name,doc)
+          git('commit','-m','ZERO 07-10 v8 i rejestr','--',name,doc)
+          git('pull','--rebase','origin',br)
+          git('push','origin','HEAD:refs/heads/'+br)
+          assert raw(name)==open(name,'rb').read()
+          PY
