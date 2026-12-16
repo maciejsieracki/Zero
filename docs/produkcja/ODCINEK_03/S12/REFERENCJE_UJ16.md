@@ -15,6 +15,8 @@ Pierwsza paczka w przygotowaniu. BLOCK przed EVAL i FC. Źródła z media/refere
 | postacie/MARTA_38_tyl.jpg | ae2cb1ff3014c44c7e7dbda4d1bea7935a0aba09 | S12 karta, BLOCK brak potwierdzenia akceptacji tej wersji |
 | miejsca/M15_SALON_MARTY_widok_E.jpg | d466e727ce4088b76234378a7c950dd0863b7b7a | S12 wzorzec przed korektą B1 |
 
+Porównanie z 76150dc67a907fe87b988b17f4259ec5955dab53 potwierdziło identyczne SHA dla głównych zdjęć obu postaci, prawego profilu Marty, obu półprofili Karoliny i widoku E salonu. Zgodność z tym commitem potwierdza ciągłość plików. Zakres decyzji ECHO-273 jak wyżej.
+
 ## Wytyczne do API projektu
 
 Po potwierdzeniu skorygowanego E wykonać rzut z góry i cztery osobne widoki pustego pokoju bez ludzi. Numery robocze ścian liczone od TV zgodnie z ruchem wskazówek zegara na rzucie. Nie przenosić mebli ze starszych N/S/W.
