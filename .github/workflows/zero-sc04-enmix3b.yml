@@ -1,0 +1,163 @@
+name: ZERO sc04-enmix3b
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc04-enmix3b.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+          ref: claude/friendly-franklin-mn4e88
+          sparse-checkout: media/film08
+          fetch-depth: 5
+      - run: pip install requests imageio-ffmpeg numpy opencv-python-headless
+      - env:
+          EL: ${{ secrets.ELEVEN }}
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import zipfile,io,numpy as np,cv2
+          src='repo/'+root+'ZERO-01-PL.mp4'
+          voices=[["media/elevenlabs_historia/068_1795799784_w3CzYHQd8aJa0ramd5r3.mp3",6.5,-22.2],["media/elevenlabs_historia/067_1795799784_8eKq3DHhQyYtkQZcFyfd.mp3",10.3,-26.6],["media/elevenlabs_historia/066_1795799783_yas3gTw5ptBMT7qemrEr.mp3",13.167,-25.8],["media/scena4/audio/dialogi/E01-S04-004_Ty_tez.wav",16.557,-27.6],["media/elevenlabs_historia/078_1795799813_esa3NF3b35qHQJfwfZLB.mp3",35.967,-28],["media/elevenlabs_historia/072_1795799798_A8cODRyvp7oSukyLVM7G.mp3",38.267,-29.7],["media/elevenlabs_historia/074_1795799807_F38ejXwvpt311fFKJkg1.mp3",45.767,-24.5],["media/elevenlabs_historia/071_1795799794_SxFLBAt7TKDcQxSntgOv.mp3",47.217,-39.1],["media/elevenlabs_historia/073_1795799801_bRxC2HOJyKNTA93fDD5B.mp3",53.217,-26],["media/scena4/audio/dialogi/E01-S04-010a_Juz_zlecilam.wav",58.283,-31.6],["media/scena4/audio/dialogi/E01-S04-010b_Pani_doktor.wav",60.533,-34],["media/elevenlabs_historia/076_1795799808_YUblRv8sNgSODdEgEIR6.mp3",63.57,-31.6]]
+          lines=["Can't do lunch. Surgery at two, then a report.","I know. There's soup in the flask.","You're a star.","So are you.","When did the rash appear?","Last night. Dr Bryk, we've got a similar case in room eight, and another in A and E since this morning.","Are they all men?","Yes.","Notify the public health team. And get swabs from all three of them.","Already ordered.","Doctor, do you think it's serious?","I don't know yet. [short pause] That's why I'm asking."]
+          tags=["hurried but warm","brisk and affectionate","warm, grateful","soft smile","calm, focused","professional, brisk, worried","alert, controlled","quiet, grave","firm, calm and precise","efficient","hesitant, concerned","quiet, sincere"]
+          who='PAPAAJAJAJJA'
+          
+          def make(i):
+           b=dict(text='[conversational, natural British English accent, '+tags[i]+'] '+lines[i],language_code='en',model_id='eleven_v4',voice_settings=dict(stability=.5,similarity_boost=.75))
+           r=q.post('https://api.elevenlabs.io/v1/text-to-speech/'+"hq1SDzCP9HutY7Ea9PAW"+'?output_format=mp3_44100_128',headers={'xi-api-key':os.environ['EL'].strip()},json=b,timeout=60)
+           if not r.ok:raise ValueError(r.status_code,r.text[:150])
+           return r.content
+          
+          take=make(6)
+          save('S04-Q7-v3.mp3',take)
+          NF,HOP=2048,1024
+          WIN=np.sqrt(np.hanning(NF+1)[:NF])
+          def stft(x):
+              n = int(np.ceil(len(x) / HOP)) + 1; xp = np.zeros((n + 1) * HOP + NF); xp[NF // 2:NF // 2 + len(x)] = x
+              idx = np.arange(NF)[None, :] + HOP * np.arange(n + 1)[:, None]
+              return np.fft.rfft(xp[idx] * WIN, axis=1)
+          
+          
+          def istft(X, L):
+              fr = np.fft.irfft(X, NF, axis=1) * WIN; out = np.zeros(HOP * len(X) + NF)
+              for i, f in enumerate(fr): out[i * HOP:i * HOP + NF] += f
+              return out[NF // 2:NF // 2 + L]
+          
+          
+          def lokalizuj(y, c, sr, start, zakres):
+              """y mono miksu, c mono klipu; zwraca probke startu i wsp. korelacji znormalizowanej"""
+              if start is None: i0, i1 = 0, len(y) - len(c)
+              else: i0, i1 = max(0, int((start - zakres) * sr)), min(len(y) - len(c), int((start + zakres) * sr))
+              seg = y[i0:i1 + len(c)]; n = len(seg) + len(c)
+              nf = 1 << int(np.ceil(np.log2(n)))
+              cc = np.fft.irfft(np.fft.rfft(seg, nf) * np.conj(np.fft.rfft(c, nf)), nf)[:i1 - i0 + 1]
+              e = np.concatenate([[0], np.cumsum(seg ** 2)]); loc = e[len(c):len(c) + len(cc)] - e[:len(cc)]
+              rho = cc / np.sqrt(np.maximum(loc, 1e-12) * np.dot(c, c)); k = int(np.argmax(rho))
+              return i0 + k, float(rho[k])
+          
+          
+          def dopasuj(Y, clip, pos, sr, wygladz=1):
+              """Y: reszta miksu (n,2); clip mono; pos: start. Zwraca skladowa (n,2) i miary jakosci."""
+              n = len(Y); a = max(0, pos - int(0.1 * sr)); b = min(n, pos + len(clip) + int(0.3 * sr))
+              out = np.zeros((n, 2)); q = {}; s0 = pos - a
+              for ch in range(2):
+                  cl = clip[:, ch] if clip.ndim == 2 else clip
+                  x = np.zeros(b - a); x[s0:s0 + len(cl)] = cl[:len(x) - s0]
+                  X = stft(x); Ex = np.abs(X) ** 2
+                  Yc = stft(Y[a:b, ch])
+                  H = np.sum(np.conj(X) * Yc, 0) / (np.sum(Ex, 0) + 1e-3 * np.max(np.sum(Ex, 0)))
+                  S = X * H[None, :]
+                  es = np.sum(np.abs(S) ** 2, 1); g = np.real(np.sum(np.conj(S) * Yc, 1)) / np.maximum(es, 1e-20)
+                  wazne = es > 1e-4 * es.max(); gm = np.median(g[wazne]) if wazne.any() else 1.0
+                  g = np.where(wazne, np.clip(g, 0, 1.5), gm)
+                  if wygladz > 1: g = np.convolve(g, np.ones(wygladz) / wygladz, 'same')
+                  S *= g[:, None]
+                  mask=np.minimum(1,2.4*np.abs(S)/(np.abs(Yc)+1e-8))
+                  S=Yc-(Yc-S)*(1-mask)
+                  s = istft(S, b - a); out[a:b, ch] = s
+                  r = Y[a:b, ch] - s; m = slice(s0, s0 + len(clip))
+                  q[f'wyjasniona_energia_{"LP"[ch]}'] = round(float(1 - np.sum(r[m] ** 2) / np.sum(Y[a:b, ch][m] ** 2)), 3)
+              return out, q
+          
+          
+          
+          def span(x):
+           r=np.sqrt((x[:len(x)//480*480].reshape(-1,960)**2).mean(1))
+           a=np.where(r>max(r)*.038)[0]
+           return max(0,a[0]-2)*480,min(len(x),(a[-1]+3)*480)
+          def dec(d):
+           return np.frombuffer(s.check_output([F,'-v','error','-i','-', '-ar','48000','-ac','2','-f','f32le','-'],input=d),'f').reshape(-1,2).astype(float)
+          def tempo(x,speed):
+           return np.frombuffer(s.check_output([F,'-v','error','-f','f32le','-ar','48000','-ac','2','-i','-', '-af',f'atempo={speed:.6f}','-f','f32le','-'],input=x.astype('f').tobytes()),'f').reshape(-1,2).copy()
+          a=np.frombuffer(s.check_output([F,'-v','error','-ss','246.25','-i',src,'-t','72.5','-ar','48000','-ac','2','-f','f32le','-']),'f').reshape(-1,2).astype(float)
+          assert len(a)==3480000
+          z=zipfile.ZipFile(io.BytesIO(raw(root+'EN-S04-takes-v2.zip')))
+          with cf.ThreadPoolExecutor(4) as pool:pol=list(pool.map(raw,[l[0] for l in voices]))
+          qa=[]
+          report=[]
+          for i,(p,t,db) in enumerate(voices):
+           pl=dec(pol[i])
+           pos,rho=lokalizuj(a.mean(1),pl.mean(1),48000,t,.1)
+           print(i,pos/48000,rho,flush=True)
+           assert rho>.75
+           s1,fit=dopasuj(a,pl,pos,48000)
+           a-=s1
+           l,h=span(pl)
+           st=pos+l
+           end=min(pos+h,round((voices[i+1][1]-.03 if i<11 else 66.55)*48000))
+           en=dec(take if i==6 else z.read(str(i)+'.mp3'))
+           if i in (7,10):
+            r=np.sqrt((en[:len(en)//480*480].reshape(-1,960)**2).mean(1))
+            active=np.where(r>.044*r.max())[0]
+            sep=np.where(np.diff(active)>16)[0]
+            print(i,'breaks',[(active[k]/100,active[k+1]/100) for k in sep],flush=True)
+            boundary=(active[sep[0]]+active[sep[0]+1])*240
+            if i==7:en=en[:boundary]
+            if i==10:en=en[boundary:]
+           x,y=span(en)
+           en=en[x:y]
+           speed=len(en)/(end-st)
+           print('speed',i,speed,flush=True)
+           en=tempo(en,np.clip(speed,.875,1.3))[:end-st+2400]
+           en*=min(.75/np.max(abs(en)),np.clip(10**((db+3.1)/20),.034,.080)/np.std(en))
+           en[-480:]*=np.linspace(1,0,480)[:,None]
+           a[st:st+len(en)]+=en
+           report.append(dict(speaker=who[i],line=lines[i],start=round(float(st)/48000,3),end=round(float(end)/48000,3),actual_end=round(float(st+len(en))/48000,3),speed=round(float(speed),3),correlation=round(float(rho),3)))
+          save('S04-measure-v3.json',report)
+          open('sound.raw','wb').write(a.astype('f').tobytes())
+          run('-ss',246.25,'-i',src,'-f','f32le','-ar',48000,'-ac',2,'-i','sound.raw','-map','0:v','-map','1:a','-t',72.5,'-c:v','libx264','-preset','veryfast','-crf',15,'-c:a','aac','-b:a','192k','-movflags','+faststart','clip.mp4')
+          assert cv2.VideoCapture('clip.mp4').get(7)==1740
+          run('-xerror','-i','clip.mp4','-f','null','-')
+          run('-i','clip.mp4','-vn','-ac',1,'-b:a','80k','qa.mp3')
+          save('S04-EN-v3.mp3',open('qa.mp3','rb').read())
+          save('S04-EN-v3.mp4',open('clip.mp4','rb').read())
+          PY
