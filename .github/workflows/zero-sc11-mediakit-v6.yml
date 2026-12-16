@@ -1,0 +1,77 @@
+name: ZERO sc11-mediakit-v6
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-sc11-mediakit-v6.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'ac63def3510151b6f226c74fe13d9a1c491d24be' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless
+      - env:
+          MK: ${{ secrets.MEDIAKIT }}
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film11/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          api='https://mediakit.ap-southeast-1.bytepluses.com/api/v1/'
+          headers={'Authorization':'Bearer '+os.environ['MK'].strip()}
+          rows=[l.split('\t') for l in raw(root+'SC11-v4.tsv').decode().splitlines()]
+          open('orig.mp4','wb').write(raw(root+'SC11-PL-v3.mp4'))
+          open('a.flac','wb').write(raw(root+'SC11-v4.flac'))
+          def submit(i):
+           l,h=map(int,rows[i][6:8])
+           n='mk6-'+str(i)
+           run('-ss',l/24,'-i','orig.mp4','-frames:v',h-l,'-an','-c:v','libx264','-crf',13,n+'.mp4')
+           run('-i','a.flac','-af',f'atrim=start_sample={l*2000}:end_sample={h*2000},asetpts=PTS-STARTPTS','-ac',1,n+'.wav')
+           def link(f):
+            path=url+'contents/'+root+f+'?ref='+br
+            if g.get(path).status_code==404:save(f,open(f,'rb').read())
+            u=g.get(path).json()['download_url']
+            assert q.get(u,timeout=30).ok
+            return u
+           r=q.post(api+'tools/lip-sync',headers=headers,json=dict(video_url=link(n+'.mp4'),audio_url=link(n+'.wav'),client_token='zero-sc11-mk6-'+str(i)),timeout=90)
+           j=r.json()
+           if not j.get('task_id'):
+            save(n+'-error.json',[r.status_code,str(j).split('https')[0][:250]])
+            return
+           tid=j['task_id']
+           save(n+'-id.json',[tid])
+           for _ in range(120):
+            time.sleep(6)
+            j=q.get(api+'tasks/'+tid,headers=headers,timeout=30).json()
+            if j.get('status')=='completed':
+             b=q.get(j['result']['video_url'],timeout=90)
+             b.raise_for_status()
+             save(n+'-out.mp4',b.content)
+             return True
+            if j.get('status') in ('failed','expired','cancelled') or j.get('success')==False:
+             save(n+'-fail.json',str(j).split('https')[0][:400])
+             return
+          if submit(1):
+           with cf.ThreadPoolExecutor(4) as pool:list(pool.map(submit,[2,3,5,6]))
+          PY
