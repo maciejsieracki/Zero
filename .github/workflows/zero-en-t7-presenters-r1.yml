@@ -1,0 +1,101 @@
+name: ZERO en-t7-presenters-r1
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-en-t7-presenters-r1.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: pip install requests imageio-ffmpeg pillow numpy
+      - env:
+          EL: ${{ secrets.ELEVEN }}
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import numpy as np,re
+          import hashlib
+          lines=[('Polsat','EXAVITQu4vr4xnSDxMaL','The World Health Organization has confirmed a high death rate among men who contract the virus.'),('TVN24','JBFqnCBsd6RMkjVDRZzb','The situation is becoming increasingly serious. Hospitals are reporting a sharp rise in deaths.')]
+          def read(n):
+           return np.frombuffer(s.check_output([F,'-v','error','-i',n,'-ar','48000','-ac','2','-f','f32le','-']),'f').reshape(-1,2).copy()
+          def span(x):
+           a=np.sqrt(np.mean(x[:len(x)//480*480].reshape(-1,480,2)**2,axis=(1,2)))
+           i=np.where(a>a.max()*.028)[0]
+           return int(i[0]*480),int((i[-1]+1)*480)
+          def loud(x):
+           r=s.run([F,'-f','f32le','-ar','48000','-ac','2','-i','-','-af','ebur128','-f','null','-'],input=x.astype('f').tobytes(),stderr=s.PIPE)
+           return float(re.findall(rb'I:\s*(-?[\d.]+) LUFS',r.stderr)[-1])
+          open('src.mp4','wb').write(raw(root+'ZERO-02-PL.mp4'))
+          orig=read('src.mp4')[12761*2000:13673*2000]
+          assert len(orig)==38*48000
+          mix=orig.copy()
+          report=[]
+          for j,(name,vid,line) in enumerate(lines):
+           fn='T7-EN-'+name+'-take1.mp3'
+           try:b=raw(root+fn)
+           except q.HTTPError as ex:
+            if ex.response.status_code!=404:raise
+            r=q.post('https://api.elevenlabs.io/v1/text-to-speech/'+vid+'?output_format=mp3_44100_128',headers={'xi-api-key':os.environ['EL'].strip()},json=dict(text='[natural British English accent, serious and composed television news presenter, brisk and clear] '+line,language_code='en',model_id='eleven_v4',voice_settings=dict(stability=0.5,similarity_boost=0.75)),timeout=90)
+            r.raise_for_status()
+            b=r.content
+            save(fn,b)
+           open('take.mp3','wb').write(b)
+           x=read('take.mp3')
+           t=j*288000
+           pl=orig[t:t+288000]
+           L,H=span(pl)
+           a,d=span(x)
+           speed=(d-a)/(H-L)
+           print(name,L,H,a,d,speed,flush=True)
+           run('-i','take.mp3','-af','atempo='+str(np.clip(speed,.72,1.4)),'-ar',48000,'-ac',2,'temp.wav')
+           x=read('temp.wav')
+           a,d=span(x)
+           ofs=min(1400,a,L)
+           x=x[a-ofs:d+1700]
+           i=L-ofs
+           assert i+len(x)<=288000
+           x*=min(10**((loud(pl)-loud(x))/20),.85/abs(x).max())
+           x[:480]*=np.linspace(0,1,480)[:,None]
+           x[-480:]*=np.linspace(1,0,480)[:,None]
+           seg=mix[t:t+288000]
+           seg.fill(0)
+           seg[i:i+len(x)]=x
+           report.append(dict(station=name,words=line,voice=vid,tempo=speed,source=[(v+t)/48000 for v in [L,H]],english=[(v+t)/48000 for v in span(seg)],LUFS_PL=loud(pl),LUFS_EN=loud(seg)))
+          out='T7-EN-v1.flac'
+          s.run([F,'-v','error','-f','f32le','-ar','48000','-ac','2','-i','-','-sample_fmt','s32',out],check=True,input=mix.tobytes())
+          z=read(out)
+          assert z.shape==orig.shape
+          delta=float(np.max(abs(z[576000:]-orig[576000:])))
+          assert delta<.0000002
+          report.append(dict(samples=len(z),channels=2,max_delta_CNN_to_end=delta))
+          run('-i',out,'-b:a','112k','qa.mp3')
+          save('T7-EN-v1-qa.mp3',open('qa.mp3','rb').read())
+          save('T7-EN-v1-timing.json',report)
+          save(out,open(out,'rb').read())
+          assert raw(root+out)==open(out,'rb').read()
+          PY
