@@ -1,0 +1,50 @@
+name: ZERO t7-wave
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: ['.github/workflows/zero-t7-wave.yml']
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'eded9c6c28c47e714e404321bb2b1c95dfedc8df' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: pip install requests imageio-ffmpeg pillow numpy opencv-python-headless
+      - env:
+          GH: ${{ github.token }}
+
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,traceback,concurrent.futures as cf
+          F=ff.get_ffmpeg_exe()
+          br='claude/friendly-franklin-mn4e88'
+          g=q.Session()
+          g.headers.update(Authorization='Bearer '+os.environ['GH'])
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          root='media/film08/'
+          def raw(k):
+           r=g.get(url+('git/blobs/'+k if '/' not in k else 'contents/'+k+'?ref='+br),headers={'Accept':'application/vnd.github.raw+json'},timeout=120)
+           r.raise_for_status()
+           return r.content
+          def save(n,b):
+           if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+           for i in range(10):
+            r=g.put(url+'contents/'+root+n,json=dict(branch=br,message='ZERO '+n,content=base64.b64encode(b).decode()),timeout=160)
+            if r.status_code==201:return
+            if r.status_code not in (409,502,503):r.raise_for_status()
+            time.sleep(2+i)
+           raise RuntimeError(n)
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          import cv2,numpy as np
+          open('t.mp4','wb').write(raw('media/film11/T7-PL-v5.mp4'))
+          v=cv2.VideoCapture('t.mp4')
+          print(v.get(3),v.get(4),v.get(5),v.get(7),flush=True)
+          a=np.frombuffer(s.check_output([F,'-v','error','-i','t.mp4','-ac','1','-ar','24000','-f','f32le','-']),'f')[:384000].reshape(384,1000)
+          z=np.abs(np.fft.rfft(a*np.hanning(1000)))**2
+          def en(l,h):return np.sqrt(z[:,l:h].sum(1))
+          def show(x):return ''.join(' .:-=+*#%@'[round(c)] for c in np.clip(9*x/np.percentile(x,94),0,9))
+          save('t7calc.txt','\n'.join(str(i)+' '+show(en(5,43)[i:i+24])+' | '+show(en(110,410)[i:i+24]) for i in range(0,384,24)).encode())
+          
+          PY
