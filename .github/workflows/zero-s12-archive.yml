@@ -1,0 +1,23 @@
+name: ZERO S12 internal review source
+on:
+  push:
+    branches: [claude/friendly-franklin-mn4e88]
+    paths: [.github/workflows/zero-s12-archive.yml]
+permissions:
+  actions: read
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49907553930
+          name: S12-B1-Flash-internal
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "8db405805a15d2ebcf84f5d03cbfc8fe96af5c8e0fb3665976ca77f927300eeb  B1.jpg" | sha256sum -c -
+          file B1.jpg
+          base64 -w0 B1.jpg | gh api --method PUT repos/$GITHUB_REPOSITORY/contents/media/grafika_wyniki/S12/WEWNETRZNE/B1_flash_0.jpg -f branch="$GITHUB_REF_NAME" -f message="S12 B1 Flash operator internal pending EVAL" -F content=@- --jq .content.sha
