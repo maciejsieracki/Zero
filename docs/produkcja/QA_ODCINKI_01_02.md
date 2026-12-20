@@ -37,3 +37,8 @@ Zastosuj przy rozpisywaniu scenariusza, przy odbiorze zdjęć, w montażu i po k
 `scena / ujęcie / postać / test Q / wersja / baza / start–koniec / kryterium / pomiar / dowód / wynik / poprawka / ponowna kontrola / właściciel`
 
 PASS wymaga dowodu, PASS-WITH-NOTES wskazuje konkretną pozostałość, FAIL opisuje błąd i zakres naprawy, WAIT wymienia brak i warunek odblokowania. Formalne HOLD i decyzje właściciela zachowaj oddzielnie. Przy teście spoza zakresu podaj przyczynę. Przed wysłaniem sprawdź ponownie także sąsiednie cięcia i niezmienione obszary.
+
+
+## ZERO • Obowiązkowa kontrola produkcji P1–P5
+
+[Standard P1–P5](ZERO_P1_P5.md) i [karta ujęcia](KARTA_P1_P5.md) obowiązują dla wszystkich scen. Przed Q01–Q15 odnotuj P1 i P2. W razie usterki zastosuj P4 i w razie potrzeby P3. Po montażu zweryfikuj P5 na całym eksporcie. Każdy punkt wymaga wyniku i dowodu lub uzasadnionego N/D.
