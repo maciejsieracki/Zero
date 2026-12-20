@@ -1,5 +1,7 @@
 # Karta ujęcia ZERO • [ID] • [wersja]
 
+Scena 12 pozostaje w dotychczasowym trybie. Karta P1–P5 obowiązuje od kolejnego bloku.
+
 Dołącz do przydziału wraz z [procedurą P1–P5](ZERO_P1_P5.md). Kopiuj na ujęcie, uzupełnij przed pracą i po każdej ocenie. W rejestrze ujęć wpisz ścieżkę karty w polu „Wersja i dowód”.
 
 - Klucz, zakres, rola, sesja Operatora, próba zdjęcia /5, właściciel kolejnego kroku, zgody, HOLD, termin kontroli.
