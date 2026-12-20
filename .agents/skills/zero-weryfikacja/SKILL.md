@@ -1,6 +1,6 @@
 ---
 name: zero-weryfikacja
-description: "Weryfikuj klatki ilustracji ZERO E01, zwłaszcza sceny 7–8: porównaj brief, referencje postaci, scenografię i kamery, sprawdź różnice pikselowe w chronionej strefie, wydaj werdykt i przygotuj kontrolę kompletnej sceny w AutoBot. Użyj także przy ocenie gotowości klatki lub maski i przekazaniach AutoBot."
+description: "Weryfikuj klatki ilustracji ZERO, makiety, prewizualizacje, nagrania, audio i eksporty wszystkich odcinków: porównaj brief, referencje postaci, scenografię i kamery, sprawdź różnice pikselowe w chronionej strefie, wydaj werdykt i przygotuj kontrolę kompletnej sceny w AutoBot. Użyj także przy ocenie gotowości klatki lub maski i przekazaniach AutoBot."
 ---
 
 # ZERO: weryfikacja klatek
@@ -23,3 +23,8 @@ Utwórz trzy osobne wyniki dla zdjęcia, ruchu i audio. Porównaj kadr wejściow
 Zapisz dla każdej kwestii postać, ID głosu, język, początek i koniec mowy i artykulacji oraz obie różnice w klatkach. Odsłuchaj kwestie w kontekście. Zweryfikuj myśli bez ruchu ust, głosy w tle i języki chronione. Sprawdź ponownie gotowy plik, kolejność i sumę klatek, PTS, dekodowanie do końca, LUFS, dBTP oraz SHA. Pomiar techniczny nie zastępuje oceny gestu, głosu ani mimiki.
 
 Stosuj [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md) oraz [mapę wersji](../../../docs/produkcja/ODCINKI_01_02_MONTAZ.md). Przy każdym błędzie zapisz ID ujęcia, wersję, objaw, pomiar, poprawkę, dowód po poprawce i wynik ponownego testu. Bez dowodu pozostaw WAIT. Akceptację właściciela odnotuj osobno. [Arkusz odcinka 3](../../../docs/produkcja/ODCINEK_03/KONTROLA_UJEC.tsv) służy jako wzór.
+
+
+## ZERO • Obowiązkowa kontrola produkcji P1–P5
+
+[Standard P1–P5](../../../docs/produkcja/ZERO_P1_P5.md) i [karta ujęcia](../../../docs/produkcja/KARTA_P1_P5.md) obowiązują dla wszystkich scen. Weryfikuj makietę i referencje, próbę z docelową mową, maskę oraz klasyfikację usterki. Porównaj eksport i próbę klatka w klatkę. Przy braku dowodu wpisz WAIT.
