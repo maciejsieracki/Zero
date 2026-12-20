@@ -15,6 +15,8 @@ Numer wersji oznacza próbę. O wyborze decyduje ocena konkretnego obrazu. Mater
 
 ### 12 • M15
 
+Aktualny rzut znajduje się na stronie 1 PDF. Na źródłowym planie pozostał dawny skos. Obowiązuje stolik równolegle do W1, mniejszy dywan tylko pod nim, siedziska na parkiecie. Za fotelem w W1 pełna ściana. W2 pokazuje szuflady RTV jak W1. W3 zachowuje ciemne przejście z W2 bez gzymsu.
+
 - W1–W4. Stolik zmieniał skos, a książka, talerz i widelec obracały się z kamerą. Zaznacz na rzucie cztery narożniki blatu, położenie przedmiotów i kierunek ząbków. Porównaj przeciwległe osie W1/W3 oraz W2/W4. W3 ząbki ku kamerze, W4 w prawo. W4 książka i widelec przed talerzem. Sprawdź wzór rantu.
 - W2 i W3. Zmieniały się kwiaty, pojawiała się komoda. Porównaj lilie przy telewizorze, lampę obok regału, otwarte przejście W2 i zamknięte drzwi W3. Sprawdź widok przez okno.
 
@@ -42,10 +44,10 @@ Numer wersji oznacza próbę. O wyborze decyduje ocena konkretnego obrazu. Mater
 
 ## Identyfikatory zachowanych widoków w Git
 
-- [R3-M15-W1.png](R3/R3-M15-W1.png) — `d8b00f3ecd207b739e66c4fcf20e475f670ed351`
-- [R3-M15-W2.png](R3/R3-M15-W2.png) — `c1c91b995084c14b84746cfbfbbffdde90c9161d`
-- [R5-M15-W3.png](R5/R5-M15-W3.png) — `5cf498cfac383e83c227c20c826018eb84f6569f`
-- [R4-M15-W4.png](R4/R4-M15-W4.png) — `aad817983018a06918a678e3bb5c290518035d07`
+- [M15-W1.png](12-Salon/M15-W1.png) — `1ed24b4ca89b9c4e3dd9b282abb4c93603cf194c`
+- [M15-W2.png](12-Salon/M15-W2.png) — `a9bc213cad25311e94ddea33738b56b6865bd364`
+- [M15-W3.png](12-Salon/M15-W3.png) — `dd79bb37d489c385a54303f99849c637c0ab5e06`
+- [M15-W4.png](12-Salon/M15-W4.png) — `8833fadfd6fc25a1fecce69195deb17baa6dc8cb`
 - [R2-M18-W1.png](R2/R2-M18-W1.png) — `2344f5f6a4d89bc682ced61a9d876bff49b74712`
 - [R2-M18-W2.png](R2/R2-M18-W2.png) — `c8715d8b7fe905e9559b49d4149da285a5ae92a6`
 - [R4-M18-W3.png](R4/R4-M18-W3.png) — `aba0d40575a5f2640fd1dec3e7e5aeb2a0ec474c`
