@@ -1,18 +1,18 @@
 Blok	ID	Kontrola szczególna	Priorytety	Zdjęcie	Film	Audio	Brak lub wynik	Wersja i dowód	Odpowiedzialny	Ponowny test
-12 · Marta w salonie	UJ16-01	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q12 brak artykulacji, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-02	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-03	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q12 brak artykulacji, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-04	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-05	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q08, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-06	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-07	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-08	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-09	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-10	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-11	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-12	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q12 brak artykulacji, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-13	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q12 brak artykulacji, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
-12 · Marta w salonie	UJ16-14	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q12 brak artykulacji, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-01	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q12 brak artykulacji, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-02	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q10–Q13, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-03	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q12 brak artykulacji, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-04	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-05	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q08, Q10–Q13, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-06	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q10–Q13, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-07	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q10–Q13, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-08	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-09	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-10	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-11	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-12	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q12 brak artykulacji, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-13	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q12 brak artykulacji, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
+12 · Marta w salonie	UJ16-14	Salon i pozycje rozmówczyń	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q12 brak artykulacji, metoda tradycyjna + Final Control (wyjątek S12)	WAIT	WAIT	WAIT	brak materiału do oceny			
 T−5 · Epidemiolog i Karolina	UJ14-01	Tożsamość mówiącego i ciągłość emisji	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q08, Q12 brak artykulacji, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
 T−5 · Epidemiolog i Karolina	UJ14-02	Tożsamość mówiącego i ciągłość emisji	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
 T−5 · Epidemiolog i Karolina	UJ14-03	Tożsamość mówiącego i ciągłość emisji	Q01–Q05, Q06, Q09, Q14–Q15, Q07, Q10–Q13, P1–P5 (../ZERO_P1_P5.md)	WAIT	WAIT	WAIT	brak materiału do oceny			
