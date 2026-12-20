@@ -1,6 +1,8 @@
 # ZERO • Pięć zasad produkcji każdego ujęcia
 
-Zakres obejmuje wszystkie odcinki, wersje językowe, wstawki i dogrywki. Przy wznowieniu użyj zatwierdzonych materiałów. Nowsza decyzja właściciela ma pierwszeństwo. Nie otwieraj zamkniętych ujęć bez zlecenia.
+Scenę 12 (M15, salon Marty), w tym jej korekty i dogrywki, kończymy dotychczasową metodą. Zachowaj rzut, zatwierdzone referencje, kontrolę ciągłości, niezależną ocenę i Final Control. Nie wymagaj makiety 3D ani animowanej prewizualizacji. Ich brak w tej scenie nie powoduje WAIT ani FAIL.
+
+Od następnego bloku po scenie 12, w tym T−5 oraz sceny 13 (13A i 13B), stosuj pełny proces P1–P5. Nie otwieraj ponownie zakończonych prac. Zasada dotyczy także wersji językowych, wstawek i dogrywek. Przy wznowieniu użyj zatwierdzonych materiałów. Nowsza decyzja właściciela ma pierwszeństwo. Nie otwieraj zamkniętych ujęć bez zlecenia.
 
 ## P1. Jedna przestrzeń i cztery kamery
 
@@ -36,7 +38,7 @@ Wykrywanie automatyczne podaje zakres, pomiar i proponowaną klasę. Ewaluator s
 
 ## P5. Kolejność produkcji i odpowiedzialność
 
-Scenariusz → P1 → zdjęcia referencyjne GPT → dialogi → P2 → kontrola przed nagraniem → Seedance → porównanie klipu z próbą w tych samych klatkach → P4 i w razie potrzeby P3 → montaż, muzyka i efekty → kontrola pełnego eksportu. Muzyka odpowiada dramaturgii ujęć. Od pierwszej do ostatniej kwestii poziom 50% amplitudy, także w pauzach. Poza tym odcinkiem do 100%.
+Scenariusz → rzut pomieszczenia 2D → makieta 3D → kamery i trajektorie ruchu → zdjęcia referencyjne GPT → dialogi ElevenLabs → animowana prewizualizacja → kontrola AutoBot → generacja Seedance → porównanie z prewizualizacją → lokalne poprawki C++ / OpenCV według diagnozy P4, jeśli potrzebne → montaż i udźwiękowienie → Final Control pełnego eksportu. Wcześniejsze referencje sprawdź względem makiety przed użyciem. Zachowaj zgodne materiały i istniejące wstrzymania. Muzyka odpowiada dramaturgii ujęć. Od pierwszej do ostatniej kwestii poziom 50% amplitudy, także w pauzach. Poza tym odcinkiem do 100%.
 
 Do każdego przydziału dołącz wypełnioną [kartę](KARTA_P1_P5.md), pełną checklistę właściwego etapu i obowiązujące [testy Q01–Q15](QA_ODCINKI_01_02.md). Brak dowodu oznacza WAIT. Dla nieistotnego kryterium zapisz N/D wraz z uzasadnieniem. Nie zatwierdzaj brakującego widoku. Jedyny koordynator rezerwuje klucz projektu, ujęcia, etapu i rundy. Sygnał i ACK rejestruje osobno od START z UTC i pierwszą czynnością.
 
