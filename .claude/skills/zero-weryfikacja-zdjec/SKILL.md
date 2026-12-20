@@ -123,4 +123,6 @@ Stosuj [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md) oraz [map�
 
 ## ZERO • Obowiązkowa kontrola produkcji P1–P5
 
-[Standard P1–P5](../../../docs/produkcja/ZERO_P1_P5.md) i [karta ujęcia](../../../docs/produkcja/KARTA_P1_P5.md) obowiązują dla wszystkich scen. Przed generacją wymagaj rzutu i jednej makiety 3D. Porównaj W1–W4 z planem i portretami. Kontroluj styk nóg z podłogą, fronty szafek, widok przez otwór, stronę ekranu i kierunek sztućców. Przy korekcie nazwij maskę, wzorzec oraz wszystkie elementy chronione. Sprawdź również obszar poza maską.
+Scenę 12 (M15, salon Marty), w tym jej korekty i dogrywki, kończymy dotychczasową metodą. Zachowaj rzut, zatwierdzone referencje, kontrolę ciągłości, niezależną ocenę i Final Control. Nie wymagaj makiety 3D ani animowanej prewizualizacji. Ich brak w tej scenie nie powoduje WAIT ani FAIL.
+
+[Standard P1–P5](../../../docs/produkcja/ZERO_P1_P5.md) i [karta ujęcia](../../../docs/produkcja/KARTA_P1_P5.md) obowiązują od kolejnego bloku po scenie 12. Przed generacją wymagaj rzutu i jednej makiety 3D. Porównaj W1–W4 z planem i portretami. Kontroluj styk nóg z podłogą, fronty szafek, widok przez otwór, stronę ekranu i kierunek sztućców. Przy korekcie nazwij maskę, wzorzec oraz wszystkie elementy chronione. Sprawdź również obszar poza maską.
