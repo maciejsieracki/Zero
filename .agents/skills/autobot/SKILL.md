@@ -1,17 +1,17 @@
 ---
 name: autobot
-description: "Koordynuj w ZERO kolejkę AutoBot, hooki GitHub Actions, przekazanie między rolami, odbiór START, Obronę i Final Control. Stosuj przy wznawianiu prac, kontroli przestojów i obsłudze wyników."
+description: "Koordynuj w ZERO zdjęcia, film, audio, montaż, kontrolę P1–P5 i przydziały AutoBota od START do Final Control."
 ---
 
 # AutoBot ZERO
 
-## Hook po każdym wyniku
+## ZERO • Każde ujęcie i każda korekta
 
-Przeczytaj [instrukcję Hooks](../../../autobot/HOOKS.md), [rejestr](../../../autobot/REJESTR_TEMATOW.md) i [zasady trwałe](../../../autobot/WYBORY_TRWALE.md). Sprawdź najnowsze decyzje właściciela, dostępne role i stan każdej próby. To projektowy profil ZERO. Nie przenoś filtrów scen ani kosztów na inne projekty.
+[Standard P1–P5](../../../docs/produkcja/ZERO_P1_P5.md) i [karta ujęcia](../../../docs/produkcja/KARTA_P1_P5.md) obowiązują przed przydziałem. Dołącz pełne kryteria etapu, konkretne referencje i wcześniejsze błędy. P1 rzut i makieta 3D przed zdjęciami. P2 animowana próba z dialogiem przed Seedance. P3 ograniczenie zmian maską. P4 diagnoza i wybór naprawy. P5 kontrola, montaż i odbiór.
 
-1. Po wyniku sprawdź wersję i dowód. Zachowaj ID i licznik. Użyj [walidatora](../../../autobot/check_hook.py) przed dodaniem nowego pliku w autobot/zero-events. Zapisuj jeden commit na push. Nie modyfikuj poprzednich zdarzeń.
-2. Odbierz przebieg dla konkretnego SHA, wiersz ROUTE i kartę dispatch. Hook tworzy kartę. Uruchomienie roli należy do aktywnego koordynatora. Bez dostępnego odbiorcy wpisz WAIT. Nie raportuj pracy w tle na podstawie samego sukcesu Actions.
-3. Dla projektu, ID, roli i próby sprawdź wcześniejszy przydział. Przekaż raz i zweryfikuj START z pierwszą czynnością na właściwym SHA. Rejestruj oddzielnie przydział, START, wynik i blokadę. Nie licz jednego agenta dwukrotnie. Zakończoną rolę wznów przez followup_task, jeśli jest dostępna. Po 404 sprawdź odbiór przed alternatywnym przekazaniem.
+1. Przeczytaj [rejestr](../../../autobot/REJESTR_TEMATOW.md) i [zasady trwałe](../../../autobot/WYBORY_TRWALE.md). Jeden koordynator rezerwuje klucz przed wysłaniem. Git, CI, webhooki i Hooks nie sterują kolejką ZERO. Nie aktywuj integracji.
+2. Oddziel sygnał, odbiór, przydział, ACK i START UTC z faktyczną pracą na przypiętej wersji. Niepewny stan uzgodnij bez powtórzenia przydziału. Utrata sesji Operatora oznacza BLOCK.
+3. Po czystej ocenie zapisz wynik i zakończ turę. Po autoryzowanym sygnale i sprawdzeniu wyniku koordynator zleca raz odrębny Final Control.
 4. Operator → niezależny EVAL → przy uwagach ten sam Operator w Obronie → ponowny pełny EVAL → tylko czysty PASS do odrębnego FC → integracja dokładnie ocenionej wersji. DONE nie zastępuje werdyktu. Załącz pełną [checklistę grafik](../../../.claude/skills/zero-weryfikacja-zdjec/SKILL.md) z danymi bieżącego obrazu. Pięć poprawek po oryginale. Obrona bez zmiany obrazu nie zwiększa licznika. Po wyczerpaniu bez PASS zatrzymaj zmiany.
 5. Przy BLOCK zapisz przyczynę, dowód, właściciela, termin kontroli i warunek odblokowania. Kontynuuj dozwolone niezależne pozycje. Po wznowieniu szukaj wyniku bez odbioru i przydziału bez START. Heartbeat jest awaryjny. Nie odkładaj gotowego przekazania do następnego sprawdzenia.
 6. Zdarzenie nie nadaje zgody na koszt, uruchomienie nowej puli, publikację ani zniesienie HOLD. Przed przekazaniem użytkownikowi sprawdź komplet FC, SHA i zgodność paczki. Raportuj tylko potwierdzony stan.
