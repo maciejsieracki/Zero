@@ -96,3 +96,8 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 2. Dla każdego pomieszczenia przygotuj jeden rzut z kamerami i cztery spójne widoki, po jednym na ścianę. Zweryfikuj wzajemne położenie wyposażenia, otworów, oświetlenia i widok za oknami. Nowe grafiki wykonuje Operator tylko przez projektowe API. Bez generatora czatu.
 3. W każdym dispatchu niezależnego Ewaluatora umieść pełną, wypełnioną dla danego zdjęcia checklistę z pkt 6 skilla zero-weryfikacja-zdjec. Dodaj porównanie SHA powracających postaci z zatwierdzonymi oryginałami oraz porównanie czterech stron z rzutem. Ewaluator szuka błędów także poza obszarem poprawki. Wszystkie uwagi wracają do Operatora w Obronie, potem pełna ponowna ocena. Limit pięciu poprawek na zdjęcie po oryginale. Bez resetowania licznika. Po wyczerpaniu bez PASS zgłoś blokadę bez obrazu.
 4. Tylko czysty PASS kieruj do osobnego Final Control. Pokaż właścicielowi kompletną paczkę zatwierdzonych wersji po FC. Dopiero potem przejdź do kadrów ujęć.
+
+
+## ZERO • Obowiązkowa kontrola produkcji P1–P5
+
+[Standard P1–P5](../docs/produkcja/ZERO_P1_P5.md) i [karta ujęcia](../docs/produkcja/KARTA_P1_P5.md) obowiązują dla wszystkich scen. Każda scena i dogrywka podlega pięciu zasadom. Dla zdjęć obowiązuje limit pięciu ocenionych poprawek po oryginale. Git przechowuje dokumentację i pliki. Przydziały prowadzi jeden koordynator bez zależności od Git i Hooks.
