@@ -100,4 +100,6 @@ Nie poprawiamy scenariuszy w analizie; nie analizujemy E03; nie generujemy wideo
 
 ## ZERO • Obowiązkowa kontrola produkcji P1–P5
 
-[Standard P1–P5](../docs/produkcja/ZERO_P1_P5.md) i [karta ujęcia](../docs/produkcja/KARTA_P1_P5.md) obowiązują dla wszystkich scen. Każda scena i dogrywka podlega pięciu zasadom. Dla zdjęć obowiązuje limit pięciu ocenionych poprawek po oryginale. Git przechowuje dokumentację i pliki. Przydziały prowadzi jeden koordynator bez zależności od Git i Hooks.
+Scenę 12 (M15, salon Marty), w tym jej korekty i dogrywki, kończymy dotychczasową metodą. Zachowaj rzut, zatwierdzone referencje, kontrolę ciągłości, niezależną ocenę i Final Control. Nie wymagaj makiety 3D ani animowanej prewizualizacji. Ich brak w tej scenie nie powoduje WAIT ani FAIL. Od następnego bloku po scenie 12, w tym T−5 oraz sceny 13 (13A i 13B), stosuj pełny proces P1–P5. Nie otwieraj ponownie zakończonych prac.
+
+[Standard P1–P5](../docs/produkcja/ZERO_P1_P5.md) i [karta ujęcia](../docs/produkcja/KARTA_P1_P5.md) obowiązują od kolejnego bloku po scenie 12. Dla zdjęć obowiązuje limit pięciu ocenionych poprawek po oryginale. Git przechowuje dokumentację i pliki. Przydziały prowadzi jeden koordynator bez zależności od Git i Hooks.
