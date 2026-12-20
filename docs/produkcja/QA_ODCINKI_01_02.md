@@ -41,4 +41,6 @@ PASS wymaga dowodu, PASS-WITH-NOTES wskazuje konkretną pozostałość, FAIL opi
 
 ## ZERO • Obowiązkowa kontrola produkcji P1–P5
 
-[Standard P1–P5](ZERO_P1_P5.md) i [karta ujęcia](KARTA_P1_P5.md) obowiązują dla wszystkich scen. Przed Q01–Q15 odnotuj P1 i P2. W razie usterki zastosuj P4 i w razie potrzeby P3. Po montażu zweryfikuj P5 na całym eksporcie. Każdy punkt wymaga wyniku i dowodu lub uzasadnionego N/D.
+Scenę 12 (M15, salon Marty), w tym jej korekty i dogrywki, kończymy dotychczasową metodą. Zachowaj rzut, zatwierdzone referencje, kontrolę ciągłości, niezależną ocenę i Final Control. Nie wymagaj makiety 3D ani animowanej prewizualizacji. Ich brak w tej scenie nie powoduje WAIT ani FAIL.
+
+[Standard P1–P5](ZERO_P1_P5.md) i [karta ujęcia](KARTA_P1_P5.md) obowiązują od kolejnego bloku po scenie 12. Przed Q01–Q15 odnotuj P1 i P2. W razie usterki zastosuj P4 i w razie potrzeby P3. Po montażu zweryfikuj P5 na całym eksporcie. Każdy punkt wymaga wyniku i dowodu lub uzasadnionego N/D.
