@@ -1,4 +1,0 @@
-interface:
-  display_name: "ZERO • Analiza scenariusza"
-  short_description: "Rozpisz scenę na ujęcia i sprawdź gotowość zdjęć"
-  default_prompt: "Użyj $zero-analiza-scenariusza do sprawdzenia scenariusza i przygotowania planu zdjęć, dialogów i montażu."

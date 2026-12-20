@@ -1,6 +1,0 @@
-# E01 SC09 • zamknięcie po korektach
-[Wersja obowiązująca v6](E01_SCENA09_v6_z_dzwiekiem.mp4). Maciej zaakceptował scenę v5b z poleceniem wyciszenia tła do 20% i dopuścił dodatkowe korekty z [audytu](../AUDYT_V5B_PO_SC08.md). Bez osobnego odbioru v6 przez właściciela ani nowego niezależnego FC.
-
-- Odtworzono miks z plików źródłowych v5b. Wspólna warstwa miasta i szumu za szybą ×0,20 przed sumowaniem. Bez zmiany głośności efektów. Podniesienie telefonu +1,08 s, odłożenie +0,44 s. Lokalne maksima 27,40 i 42,42 s. Tło w czterech oknach 19,97–20,03% poprzedniego RMS. Miks −32,2 LUFS i −2,2 dBTP.
-- Lokalna rekonstrukcja gestu na podstawie UJ13-05. Jedna kartka z nieruchomego stosu przykryta plikiem papierów. Poprawiona pozycja telefonu przy lampce. Zbliżenia UJ13-07 i 09 odwrócone z korektą napisu Aga, krawędzi i światła podczas obrotu. Bez płatnej generacji. Kompozyt może zdradzać różnice krawędzi przy palcach i papierach. Pozostawiono zaakceptowany pusty plan, język PL oraz krótkie zatrzymanie przed zbliżeniem telefonu.
-- Pełne dekodowanie, pomiary i przegląd wybranych klatek. Bez niezależnego odsłuchu. H.264/AAC, 854×480, 24 fps, 1404 klatki, 58,5 s. SHA-256 ca63e2cf445c6d224d8e8cc7cf9a08aa85f45a54f378286dbc2018b8586f9212.
