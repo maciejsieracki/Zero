@@ -27,4 +27,6 @@ Stosuj [testy Q01–Q15](../../../docs/produkcja/QA_ODCINKI_01_02.md) oraz [map�
 
 ## ZERO • Obowiązkowa kontrola produkcji P1–P5
 
-[Standard P1–P5](../../../docs/produkcja/ZERO_P1_P5.md) i [karta ujęcia](../../../docs/produkcja/KARTA_P1_P5.md) obowiązują dla wszystkich scen. Weryfikuj makietę i referencje, próbę z docelową mową, maskę oraz klasyfikację usterki. Porównaj eksport i próbę klatka w klatkę. Przy braku dowodu wpisz WAIT.
+Scenę 12 (M15, salon Marty), w tym jej korekty i dogrywki, kończymy dotychczasową metodą. Zachowaj rzut, zatwierdzone referencje, kontrolę ciągłości, niezależną ocenę i Final Control. Nie wymagaj makiety 3D ani animowanej prewizualizacji. Ich brak w tej scenie nie powoduje WAIT ani FAIL.
+
+[Standard P1–P5](../../../docs/produkcja/ZERO_P1_P5.md) i [karta ujęcia](../../../docs/produkcja/KARTA_P1_P5.md) obowiązują od kolejnego bloku po scenie 12. Weryfikuj makietę i referencje, próbę z docelową mową, maskę oraz klasyfikację usterki. Porównaj eksport i próbę klatka w klatkę. Przy braku dowodu wpisz WAIT.
