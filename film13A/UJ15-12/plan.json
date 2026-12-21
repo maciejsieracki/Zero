@@ -1,0 +1,20 @@
+{
+  "id": "UJ15-12",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 5,
+  "resolution": "480p",
+  "estimateUSD": 0.3375,
+  "prompt": "Locked camera. Keep exact illustrated style, face, clothing, furniture, props, light and geometry. No cuts, zoom, added text or logos. Right profile, looking through rainy glass. Inhale at 0.6s. Only from 1.00 to 1.96s silently articulate the Polish whisper To było moje with very small lip movements. Lips shut before and after. Slow exhale, eyes lower slightly, hold. AUDIO: quiet rainy room ambience only, no voices, speech, narration, whispers or music.",
+  "frames": [
+    {
+      "file": "UJ15-12_START_f1152.png",
+      "sha256": "e213e115437d8f9d750534cd4b1ac0a10e8a8b8961659d5d36021719ad79584b",
+      "role": "first_frame"
+    },
+    {
+      "file": "UJ15-12_KONIEC_f1247.png",
+      "sha256": "cb3a1bcee1b45409ebeff1d2b464ffedb5c06ddd2d75b76d4dd4b9e6db6d4155",
+      "role": "last_frame"
+    }
+  ]
+}
