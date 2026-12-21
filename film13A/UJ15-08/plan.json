@@ -1,0 +1,20 @@
+{
+  "id": "UJ15-08",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27,
+  "prompt": "Locked camera. Keep exact illustrated style, face, clothing, furniture, props, light and geometry. No cuts, zoom, added text or logos. 0-1s near right hand reaches from trackpad to top edge of lid. 1-2s steadily shut lid with finger contact. Lid covers keyboard completely at 2s, right hand rests on top to end. Left hand stationary. Lips closed. AUDIO: quiet rainy room ambience only, no voices, speech, narration, whispers or music.",
+  "frames": [
+    {
+      "file": "UJ15-08_START_f0672.png",
+      "sha256": "d4d090d78e02e00f0fa2b30959d0f1f2e540c6770f82a5ba6085710dbf64ef47",
+      "role": "first_frame"
+    },
+    {
+      "file": "UJ15-08_KONIEC_f0743.png",
+      "sha256": "3eed29341e99ca403b435c3de29270f22223d7739dca0a6f88dee0a58513c554",
+      "role": "last_frame"
+    }
+  ]
+}
