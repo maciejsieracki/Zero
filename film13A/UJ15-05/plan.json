@@ -1,0 +1,20 @@
+{
+  "id": "UJ15-05",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27,
+  "prompt": "Locked camera. Keep exact illustrated style, face, clothing, furniture, props, light and geometry. No cuts, zoom, added text or logos. Eyes read until 1.5s, then fix on one point in quiet recognition. No grimace. Lips closed. AUDIO: quiet rainy room ambience only, no voices, speech, narration, whispers or music.",
+  "frames": [
+    {
+      "file": "UJ15-05_START_f0360.png",
+      "sha256": "2200c49f8e681c9e8d5b2012a4f7361d12dbff2f487c69a535291d23f8fbda5c",
+      "role": "first_frame"
+    },
+    {
+      "file": "UJ15-05_KONIEC_f0431.png",
+      "sha256": "52c5fc478ece3fdd36b2e8fdb5da2335ad2e801ce7c93d9d4057ddfc3fe4b291",
+      "role": "last_frame"
+    }
+  ]
+}
