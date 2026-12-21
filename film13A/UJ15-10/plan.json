@@ -1,0 +1,20 @@
+{
+  "id": "UJ15-10",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.405,
+  "prompt": "Locked camera. Keep exact illustrated style, face, clothing, furniture, props, light and geometry. No cuts, zoom, added text or logos. 0-1s seated. 1-2s push from desk, roll chair back half meter. 2-2.8s stand. 2.8-3.3s turn right nudging backrest aside with right hand. 3.3-5.2s calmly walk around RIGHT edge of desk to right window pane. 5.2-6s stop with back to camera arms down. No footsteps audio. Laptop stays shut. AUDIO: quiet rainy room ambience only, no voices, speech, narration, whispers or music.",
+  "frames": [
+    {
+      "file": "UJ15-10_START_f0960.png",
+      "sha256": "47e57e67387db6b60c9b56198688347e7923b8f2241439093d05e9b0203a485d",
+      "role": "first_frame"
+    },
+    {
+      "file": "UJ15-10_KONIEC_f1079.png",
+      "sha256": "b9cfb3a72077030c66e93197abbc5b12baa3c699616e7a98778e481ee07671df",
+      "role": "last_frame"
+    }
+  ]
+}
