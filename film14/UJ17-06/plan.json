@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-06",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.407715,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. Tight near-profile of Karolina, 19, looking screen right toward the armchair outside the frame. Eyes shift gently right then settle. Slight brow tension. One subtle swallow at 3 s, one slow blink at 4 s. Keep lips closed and eyes dry. No look to camera, no turn left. Hold the final gaze until 6 s. The upper eyelid descends and rises in a continuous succession of tiny increments over a single 0.45 second blink. Preserve the eye outline and pupil. The throat movement is minute and continuous.",
+  "frames": [
+    {
+      "file": "UJ17-06-A.png",
+      "role": "first_frame",
+      "sha256": "73da78af278bd54a61d3945702071b69f07698e26a7f3577446bf75d2e1eb75f"
+    }
+  ]
+}
