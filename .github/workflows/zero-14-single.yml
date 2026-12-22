@@ -1,0 +1,33 @@
+name: ZERO 14 UJ17-03 retake A R1
+on:
+  push:
+    branches: [film/zero-14-UJ17-03-retake-a-r1]
+    paths: [.github/workflows/zero-14-single.yml]
+permissions:
+  contents: read
+jobs:
+  clip:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Fetch pinned inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for name in UJ17-03-A.png plan.json single.py; do
+            curl -fsS -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/film14/UJ17-03/$name?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > "$name"
+          done
+          echo '8616c5ceb510a3c1c70cc4168719a14af960e1862e18dd130078a102a97c59c6  plan.json' | sha256sum -c
+          echo '709a2478fa8b560ece28728451c07d564607b624c16e09abbc3791a654e9c193  single.py' | sha256sum -c
+      - name: Generate one clip
+        env:
+          BYTEPLUS: ${{ secrets.BYTEPLUS }}
+        run: python3 single.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UJ17-03-retake-a-r1
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
