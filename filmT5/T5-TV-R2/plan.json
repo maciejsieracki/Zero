@@ -1,0 +1,27 @@
+{
+  "id": "T5-TV-R2",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 13,
+  "resolution": "480p",
+  "estimateUSD": 0.877082,
+  "maxUSD": 0.95,
+  "generate_audio": true,
+  "prompt": "Single uncut 13-second 16:9 illustrated Polish television studio shot. Match Image 1 at the beginning and Image 2 by 12.25s. Keep the wide camera locked, no zoom, cuts, transitions, or camera shake. Preserve the tripod camera at lower left, the three cold ceiling lights, the same blue geometric video wall, desk and dark chair. No text, graphics, subtitles, logo, papers or microphone. One tired, composed female epidemiologist around 50 with chin-length dark hair, grey streak at temple, navy jacket and grey round-neck shirt. Both hands rest flat on the empty desk throughout. She looks briefly down at first. Within 0.50s lift her eyes naturally to the broadcast camera slightly off frame right, not the tripod on the left. Maintain steady eye contact through the report with a natural blink in a pause. Restrained breathing, slight tension in her jaw, realistic fluid continuous motion at 24 fps. No changes in identity, anatomy, hair or light. Lip-sync exactly to Polish Audio 1 at original speed. The recording takes priority over approximate cues. 0.501–1.99 Śmiertelność u mężczyzn / breath / 2.20–4.41 we wszystkich udokumentowanych przypadkach / breath / 4.53–5.728 jest bardzo wysoka. 6.253–8.762 Wirus rozpoznaje sekwencję chromosomu Y. (Y pronounced igrek.) 9.102–10.671 Nie mamy leczenia przyczynowego. 11.048–11.624 Pracujemy. Close lips briefly for p, b and m. Rest lips between phrases. After the last word lower her eyes gently toward desk left, lips closed, matching Image 2 by 12.25s. Hold with subtle breathing until 13s. Use only the original voice in Audio 1. No extra voices, extra words, repetition, voiceover, music, sound effects or hum.",
+  "frames": [
+    {
+      "file": "T5-UJ14-01-A.png",
+      "role": "reference_image",
+      "sha256": "560dabc2d4a211e181503a621c1aac9d14c472ebd0aa44c53f1b1e4cfb11d801"
+    },
+    {
+      "file": "T5-UJ14-04-B.png",
+      "role": "reference_image",
+      "sha256": "54bf0a7ed41df9ca70985857bf38085520a0403ca00fa9781a74a1f263e413db"
+    }
+  ],
+  "audio": {
+    "file": "T5-TV-R2.wav",
+    "role": "reference_audio",
+    "sha256": "4513f4f70116b33b59416f9ee88a158f5b50dee3c7501f8b064e8888a2870023"
+  }
+}

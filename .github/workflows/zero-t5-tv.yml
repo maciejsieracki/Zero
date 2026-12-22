@@ -1,0 +1,33 @@
+name: ZERO T5-TV-R2 TV R2
+on:
+  push:
+    branches: [film/zero-t5-tv-r2]
+    paths: [.github/workflows/zero-t5-tv.yml]
+permissions:
+  contents: read
+jobs:
+  clip:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Fetch pinned inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for name in T5-UJ14-01-A.png T5-UJ14-04-B.png T5-TV-R2.wav plan.json single.py; do
+            curl -fsS -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/filmT5/T5-TV-R2/$name?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > "$name"
+          done
+          echo 'fe39698d63a772c3cdcd3d8a0c02f1b5cd20caf85f0efacbca35d0853108fc0a  plan.json' | sha256sum -c
+          echo '34b370e0a144652470db8cd35590f2a64ce36ec9b0aeef11b03726ac1d345d65  single.py' | sha256sum -c
+      - name: Generate one clip
+        env:
+          BYTEPLUS: ${{ secrets.BYTEPLUS }}
+        run: python3 single.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: T5-TV-R2
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
