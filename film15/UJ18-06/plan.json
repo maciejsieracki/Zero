@@ -1,0 +1,27 @@
+{
+  "id": "UJ18-06",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 5,
+  "resolution": "480p",
+  "estimateUSD": 0.339062,
+  "maxUSD": 0.4,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Begin as close as possible to Image 1 and finish as close as possible to Image 2, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Standing dark-haired Marta faces left towards Beata. Brief nod on the first beat, takes charge, pauses, then a firm question with minimal brow lift. Hands stay down. Quiet shirt rustle and distant typing. Synchronize lip shapes precisely to Polish Audio 1 including breaths and pauses. Only Marta lip-syncs the following Polish phrases at the exact local times. Others silent. No lip motion outside those intervals, no subtitles. Natural Polish syllable timing, close lips briefly on m, b and p. Keep nose, cheeks and eyes stable. 0.343-0.763s: Dobrze. 1.073-2.373s: Przejmujemy ich stanowiska. 2.843-4.333s: Ty dajesz radę przy er szesnaście? Use only the reference voice, unaltered in timing, wording, pitch and identity. Add realistic synchronized room and action effects underneath. No additional voices, extra speech, narration, singing, music or captions.",
+  "frames": [
+    {
+      "file": "UJ18-06-A.png",
+      "role": "reference_image",
+      "sha256": "96ea2a89d14d0fe40ec80cb9b74868e4edd624aa8e364e514ed0ca42ca2eeb4c"
+    },
+    {
+      "file": "UJ18-06-B.png",
+      "role": "reference_image",
+      "sha256": "69cfadf89b9931d8c5c8ca1745282b5e9010ba58e260a06a3089f84276d208e7"
+    }
+  ],
+  "audio": {
+    "file": "UJ18-06.wav",
+    "role": "reference_audio",
+    "sha256": "a2fca0da797e6f360fbace370dbe1afdafe44ddfbe75aa63d18c1865475e9e0c"
+  }
+}
