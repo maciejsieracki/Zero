@@ -1,0 +1,20 @@
+{
+  "id": "UJ17-07",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.407715,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. Single wide shot. Karolina, 19, seated below window. 0–0.5 s breathe. By 1.5 s put the dark phone from her right knee on the floor beside her right hip with her right hand. Leave it there. 1.5–3 s brace left palm on floor, rise via one knee. 3–3.6 s step forward onto rug clear of phone. 3.6–5.2 s walk screen right on the room side IN FRONT of the table, feet planted at each step. Stop half a metre before the chair facing it, arms down. No contact with furniture or sweater. Do not slide through table, step on phone or move props. Lips closed. Use continuous full-frame-rate movement: transfer weight through hips and knees before each step, plant each shoe, then move the other. Keep each trajectory smooth across all intermediate poses; no three-frame pauses during transitions. The tabletop and chair stay behind her as she walks across the rug.",
+  "frames": [
+    {
+      "file": "UJ17-07-A.png",
+      "role": "first_frame",
+      "sha256": "621ed27e36651beafaa250405b7eaa25899a82216aed0e85415adbdf8396bad0"
+    },
+    {
+      "file": "UJ17-07-B.png",
+      "role": "last_frame",
+      "sha256": "ad18a08eabc549e78856f80f1cf4326ec824d9546a1b0f6d15314eb6a5685a38"
+    }
+  ]
+}
