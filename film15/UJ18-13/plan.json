@@ -1,0 +1,22 @@
+{
+  "id": "UJ18-13",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "maxUSD": 0.32,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Match first and final images, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Fixed camera. Perfectly static uninterrupted insert. Hold identical provided map image for the full duration, no people, no movement, no blinking, no new dots, no pulsing, no camera motion or drifting focus. Only subtle diffuse room air, no tonal hum or buzz. Visual acting only, for separate dubbing. All lips at rest. No dialogue, mouthing or subtitles. Audio is synchronized realistic environmental effects only. No human voices, speech, murmurs, narration, singing, dialogue or music. No captions or overlays.",
+  "frames": [
+    {
+      "file": "UJ18-13-A.png",
+      "role": "first_frame",
+      "sha256": "28b9e3b81c81a741b255f8016ead031f77f4fc962b279836c01b26056779384e"
+    },
+    {
+      "file": "UJ18-13-B.png",
+      "role": "last_frame",
+      "sha256": "28b9e3b81c81a741b255f8016ead031f77f4fc962b279836c01b26056779384e"
+    }
+  ]
+}
