@@ -1,0 +1,27 @@
+{
+  "id": "UJ18-10",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 9,
+  "resolution": "480p",
+  "estimateUSD": 0.608073,
+  "maxUSD": 0.72,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Begin as close as possible to Image 1 and finish as close as possible to Image 2, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Seated dark-haired Marta in left profile. Slight nod right 0.29–1.08s. Eyes back on screen, no torso turn. Firm, economical instructions, final phrase more subdued. After 8s shoulders release and both hands type. Mug stays put. Real keyboard taps only while typing. Subdued room ambience. Synchronize lip shapes precisely to Polish Audio 1 including breaths and pauses. Only Marta lip-syncs the following Polish phrases at the exact local times. Others silent. No lip motion outside those intervals, no subtitles. Natural Polish syllable timing, close lips briefly on m, b and p. Keep nose, cheeks and eyes stable. 1.498-2.078s: Agnieszka 2.268-3.648s: bierz er dziewiętnaście. 3.988-4.348s: Ela 4.598-5.518s: er dwadzieścia dwa. 5.978-7.768s: Loginy na karteczkach przy klawiaturach. Use only the reference voice, unaltered in timing, wording, pitch and identity. Add realistic synchronized room and action effects underneath. No additional voices, extra speech, narration, singing, music or captions.",
+  "frames": [
+    {
+      "file": "UJ18-10-A.png",
+      "role": "reference_image",
+      "sha256": "c0e56f774aad370dabc994a54f9996dcf03e9aedea79480152a9c11ce4060c0b"
+    },
+    {
+      "file": "UJ18-10-B.png",
+      "role": "reference_image",
+      "sha256": "0901bb2a797f4a37d39a39e786ceef2829937313627ae6b9cc1b80018337fa9b"
+    }
+  ],
+  "audio": {
+    "file": "UJ18-10.wav",
+    "role": "reference_audio",
+    "sha256": "e23ce47e8fbfac2a1c51272796a55b13063b0aaf7b465078372d9a2eb0abd2ff"
+  }
+}
