@@ -1,0 +1,22 @@
+{
+  "id": "UJ18-11",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.406315,
+  "maxUSD": 0.43,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated dispatch room shot. Fixed camera, natural contact shadows, continuous free movement with smooth acceleration and weight transfer each frame at 24fps. Two women from behind with both hands empty approach their assigned desktop workstations. Agnieszka ponytail left, Ela short bob right. From 0.3 to 2s they each grip and roll their respective chair out with right hand in slightly staggered timing. Turn and sit with weight transfer by 3.8s. Roll forward and reach stationary desktop keyboards and mice. Begin natural typing by 5s. Keep TWO fixed desktop monitors, a desk phone and keyboard per station. Sync casters, quiet seat cushioning and real keyboard keypresses under the hands. Both women carry nothing. No laptops, no folders, no bags, no extra devices, no duplicated limbs or props. No cuts, stutter, frame skipping, sudden jumps or text overlays. Lips at rest. Only realistic synchronized environmental effects. No dialogue, speech, murmurs, narration or music. End exactly as Image 2.",
+  "frames": [
+    {
+      "file": "UJ18-11-A.png",
+      "role": "first_frame",
+      "sha256": "c7ac29a293331e12f7395707bd8f651492ff326ac121ce4669be4cfea285a811"
+    },
+    {
+      "file": "UJ18-11-B.png",
+      "role": "last_frame",
+      "sha256": "d84d6e055eb0245bb370c3df56bc44eef20aef9a9e34af89bb43335eb865edf3"
+    }
+  ]
+}
