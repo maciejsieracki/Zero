@@ -1,0 +1,20 @@
+{
+  "id": "UJ15-14",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.272,
+  "prompt": "Keep exact illustrated style, identity, geometry and lighting. No cuts, no added props, letters or text. No talking, no voice, no music. Side profile woman seated looking at screen. First 2s still. Next 2s leans forward a little with brows narrowing. Slow camera push in 6 percent. Hands stay put. Fixed keyboard, lamp, rack and microscope.",
+  "frames": [
+    {
+      "file": "UJ15-14_START_f0000.png",
+      "role": "first_frame",
+      "sha256": "4bc1bb1a4b095c4bf5d343fa36a8a2510bd71a6d0c01a07c513d1ff8284b6c14"
+    },
+    {
+      "file": "UJ15-14_KONIEC_f0095.png",
+      "role": "last_frame",
+      "sha256": "6613099815e769f903d062fecf7a1f111f6dfdb785171ce31e2ab1dbc6891994"
+    }
+  ]
+}
