@@ -1,0 +1,27 @@
+{
+  "id": "UJ18-04-05",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.406315,
+  "maxUSD": 0.48,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Begin as close as possible to Image 1 and finish as close as possible to Image 2, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Left seated blonde Beata continues the same explanation. She breaks off at 3.06s, then both remain silent until 6s. Both exchange an uneasy silent look for the rest. Dark-haired Marta stands on right, arms lowered, lips closed. Distant typing, subtle sleeve movement. Synchronize lip shapes precisely to Polish Audio 1 including breaths and pauses. Only Beata seated on the left lip-syncs the following Polish phrases at the exact local times. Others silent. No lip motion outside those intervals, no subtitles. Natural Polish syllable timing, close lips briefly on m, b and p. Keep nose, cheeks and eyes stable. 0.073-1.333s: I Marek też nie będzie. 1.653-3.063s: I Kacper powiedział, że… Breath between phrases, no syllables. Cut the sentence off after że and exchange a silent look. Use only the reference voice, unaltered in timing, wording, pitch and identity. Add realistic synchronized room and action effects underneath. No additional voices, extra speech, narration, singing, music or captions.",
+  "frames": [
+    {
+      "file": "UJ18-04-05-A.png",
+      "role": "reference_image",
+      "sha256": "c034fb8998a95b40750e9dc02d8ab2c885012b0c5bae58b5962b978d6bd08eb1"
+    },
+    {
+      "file": "UJ18-04-05-B.png",
+      "role": "reference_image",
+      "sha256": "5ff7f596013758c798d319f7e9d60e6e3b6f0083942cea595803f0e2aa1f248c"
+    }
+  ],
+  "audio": {
+    "file": "UJ18-04-05.wav",
+    "role": "reference_audio",
+    "sha256": "1300cace665ae4eb7d87abd427520e1a02181ca65759e0e927b7218a480d85dd"
+  }
+}

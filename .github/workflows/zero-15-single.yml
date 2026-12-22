@@ -1,0 +1,33 @@
+name: ZERO 15 UJ18-04-05 AB v2
+on:
+  push:
+    branches: [film/zero-15-UJ18-04-05-ab-v2]
+    paths: [.github/workflows/zero-15-single.yml]
+permissions:
+  contents: read
+jobs:
+  clip:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Fetch pinned inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for name in UJ18-04-05-A.png UJ18-04-05-B.png UJ18-04-05.wav plan.json single.py; do
+            curl -fsS -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/film15/UJ18-04-05/$name?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > "$name"
+          done
+          echo 'a6a1f3eb960ef6114d5e08a0a6fa58c7df36af402e2cb38fdeb7797c8297ed17  plan.json' | sha256sum -c
+          echo '07e33d8f004f8952c926839ee8016192a8a58b2334adc9eac3b234411340e69a  single.py' | sha256sum -c
+      - name: Generate one clip
+        env:
+          BYTEPLUS: ${{ secrets.BYTEPLUS }}
+        run: python3 single.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UJ18-04-05-ab-v2
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
