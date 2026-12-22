@@ -1,0 +1,30 @@
+name: ZERO SC13B keyboard foley
+on:
+  push:
+    branches: [sc13b-keys-8df321]
+    paths: [.github/workflows/sc13b-keys.yml]
+permissions: {}
+jobs:
+  sound:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - env:
+          ELEVEN: ${{ secrets.ELEVEN }}
+        run: |
+          python3 -I - <<'PY'
+          import http.client,json,os,pathlib
+          c=http.client.HTTPSConnection('api.elevenlabs.io',timeout=100)
+          body=dict(text="Natural realistic location foley of one person typing on a normal quiet plastic desktop computer keyboard. Distinct individual soft tactile key presses and releases at a moderate irregular pace, short pauses, occasional deeper spacebar and one firm Enter press. Dry clean close microphone in a silent lab. Only typing, no speech, music, beeps or background noise.",duration_seconds=8,model_id="eleven_text_to_sound_v2")
+          c.request('POST','/v1/sound-generation',json.dumps(body),{'xi-api-key':os.environ['ELEVEN'],'Content-Type':'application/json'})
+          r=c.getresponse()
+          print(r.status,r.getheader('character-cost'))
+          if r.status!=200: raise SystemExit(1)
+          pathlib.Path('typing.mp3').write_bytes(r.read())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: typing
+          path: typing.mp3
+          retention-days: 1
