@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-09",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. Tight detail of the same pale yellow sweater held by two hands at the upper corners. Keep the single green dinosaur unchanged with round black glasses, folded arms and orange spikes. At 2–2.5 s fingers gently tighten once, making tiny folds only beneath their tips. Hold still through 4 s. Keep face and wrists outside the detail, no added cuffs, no morphing or stretching the motif. Keep a firm unbroken two-handed grip with the same fingers visible at both upper edges. Advance the fingertips by a fraction of a millimeter per frame throughout the squeeze. Only a tiny local wrinkle forms, with no abrupt fabric jump or motif deformation.",
+  "frames": [
+    {
+      "file": "UJ17-09-A.png",
+      "role": "first_frame",
+      "sha256": "bdf4647771599d3d1d420996dd344d522ed53c746403fb3db051aaa07b35360e"
+    }
+  ]
+}
