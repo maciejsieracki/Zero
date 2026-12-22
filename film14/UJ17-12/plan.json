@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-12",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. Wide view. Karolina, 19, seated under left side of window, hugging the single yellow sweater to her chest, eyes on sky, lips closed. Black phone remains dark and fixed on floor by right hip. Green armchair remains empty. Still until 1.5 s, then one deeper inhale until 2.5 s and a long gentle exhale to 4 s. No change of pose or furniture, no second person. Keep the exact light beige trousers, grey canvas sneakers, white radiator, olive rolled sleeves and original window geometry throughout. Preserve every furniture edge at the same pixel coordinates. Her shoulders move smoothly in tiny increments on every frame of the breath, the hands stay wrapped around the sweater. Dry eyes, lips closed.",
+  "frames": [
+    {
+      "file": "UJ17-12-A.png",
+      "role": "first_frame",
+      "sha256": "b34ed349d77439b04349619675ebd4ca2be252b55a66bb470439d055a2afa929"
+    }
+  ]
+}
