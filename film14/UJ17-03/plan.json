@@ -1,0 +1,20 @@
+{
+  "id": "UJ17-03",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. One right hand holds a single dark phone above the right knee. Focus on the thumb. Keep the chat unreadable and blurred. 0–0.5 s hover, 0.5–1.3 s one short lateral swipe to exit chat and reveal two blurred call-list rows. 1.3–2.3 s move the same thumb to the upper row of the pair. Hover until 2.6 s, tap once to PLACE an outgoing call, then rest on that row. Never show an incoming call, accept/reject buttons, green or red icons, readable names or a second hand. Throughout the swipe and press, advance the thumb a tiny distance on each individual frame. Keep the knuckle on a continuous arc with gentle acceleration and deceleration; do not repeat poses in groups of three.",
+  "frames": [
+    {
+      "file": "UJ17-03-A.png",
+      "role": "first_frame",
+      "sha256": "ceaebdee60d0ba6ec798a88a8175ffd509e81718d06aca9b4678d7f1c8cc02fd"
+    },
+    {
+      "file": "UJ17-03-B.png",
+      "role": "last_frame",
+      "sha256": "32d09bc7a98ca3875c634839e9e6d4f22b38a21e7e7e8b4e55ec6222973745e6"
+    }
+  ]
+}
