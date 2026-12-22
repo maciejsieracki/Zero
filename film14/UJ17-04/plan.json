@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-04",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 7,
+  "resolution": "480p",
+  "estimateUSD": 0.4756675,
+  "prompt": "One uninterrupted seven-second shot in the exact illustration style and framing of the supplied image. Locked eye-level camera, no movement, zoom, cuts, transitions or reframing. Preserve the window, radiator, lighting, clothing and Karolina's identity. She remains seated facing slightly screen right. Her lips stay fully closed, no speech, no tears, eyes down.\n0–0.3 s: a small breath, holding her single black phone at chest height in her right hand. 0.3–1.3 s: in one smooth natural elbow and wrist motion she lifts that same phone to her own RIGHT ear, the visible near ear on the LEFT side of the image. Keep the screen against her ear, the dark back facing the camera, right fingers gripping the edges. No hand swap or duplicated device. 1.3–4.3 s: maintain clear, steady phone-to-ear contact. She listens silently, looking down to screen right. Her brows draw together slightly around 3 s. 4.3–5 s: lower the phone to chest height with the same hand and end the call with her thumb. 5–5.4 s: lower it to her right knee below the frame. 5.4–7 s: shoulders sink subtly, gaze falls, silent hold. Keep the camera fixed throughout.",
+  "frames": [
+    {
+      "file": "UJ17-04-A.png",
+      "role": "first_frame",
+      "sha256": "33ccd71f740a87a460ef3dedcb9a5be5389e73ab71524f7feb5bc89404441143"
+    }
+  ]
+}
