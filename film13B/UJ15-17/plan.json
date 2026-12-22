@@ -1,0 +1,20 @@
+{
+  "id": "UJ15-17",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.272,
+  "prompt": "Keep exact illustrated style, identity, geometry and lighting. No cuts, no added props, letters or text. No talking, no voice, no music. Locked camera. Focused gaze right, tiny eye tracking movement and small shoulder motion from typing. Blink once at 2.45s. Freeze shoulders and hold gaze from 3s to end. Lips sealed.",
+  "frames": [
+    {
+      "file": "UJ15-17_START_f0312.png",
+      "role": "first_frame",
+      "sha256": "9a671ad12cc9b57d82608835841c84cffd92bd8f7ef56b93ba7406bb8d19e54b"
+    },
+    {
+      "file": "UJ15-17_KONIEC_f0383.png",
+      "role": "last_frame",
+      "sha256": "93dc261a4daf74181a2fc7803fcee49c52b1af70d7c53a03abf6c57c669cb7fe"
+    }
+  ]
+}
