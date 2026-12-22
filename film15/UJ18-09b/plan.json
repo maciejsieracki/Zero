@@ -1,0 +1,22 @@
+{
+  "id": "UJ18-09b",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.406315,
+  "maxUSD": 0.43,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated dispatch room shot. Fixed camera, natural contact shadows, continuous free movement with smooth acceleration and weight transfer each frame at 24fps. Start exactly as Image 1. Glass door ALREADY open in LEFT side wall of recess. Blonde Agnieszka is holding lever with her LEFT hand. Ela with short black bob stands in threshold. Keep solid blank wall straight ahead and dark two-door filing cabinet on right untouched. At 0–1.6s Agnieszka holds the lever steadily while Ela clears the threshold. Only after Ela is fully clear, release lever, complete step toward camera and turn naturally to screen left. Ela follows along the same curve. Both walk left in the room. Ela takes the handle with her right hand after crossing, gently draws the door shut by 4.5s and releases it only once latched. No automatic closing or reopening. Synchronize soft heel strikes on tile, brief lever return and quiet latch after clearance. Both women carry nothing. No laptops, no folders, no bags, no extra devices, no duplicated limbs or props. No cuts, stutter, frame skipping, sudden jumps or text overlays. Lips at rest. Only realistic synchronized environmental effects. No dialogue, speech, murmurs, narration or music. End exactly as Image 2.",
+  "frames": [
+    {
+      "file": "UJ18-09b-A.png",
+      "role": "first_frame",
+      "sha256": "336ca62ee8132aac37d43e051ea2f3ff2d7cc32e41017a3cfd465aaa918a0137"
+    },
+    {
+      "file": "UJ18-09b-B.png",
+      "role": "last_frame",
+      "sha256": "78423e9831d36c565a247c17e22ee08aad453302e0f20bcf584d56e1b593dee9"
+    }
+  ]
+}
