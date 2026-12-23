@@ -8,7 +8,7 @@ permissions:
   actions: read
 jobs:
   clip:
-    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'a7d7e4870e726e7b1c423413e1b4e0bba94aa35a' && github.run_attempt == 1
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '40691691760df9601642919c74ade3456acbcb63' && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -27,9 +27,10 @@ jobs:
           echo '4513f4f70116b33b59416f9ee88a158f5b50dee3c7501f8b064e8888a2870023  original-repo.wav' | sha256sum -c
           echo 'c14a3221229144b4ef4f509cfc20092539aa2d9e54aef9394f7893a63e1b5849  reporter-1.mp3' | sha256sum -c
           echo 'c5e146b2bef40582d3d47b6af02f334e3781197b30252add0f2304d313508d4a  reporter-2.mp3' | sha256sum -c
-          command -v ffmpeg
+          python3 -m pip install --quiet imageio-ffmpeg==0.6.0
+          export FFMPEG=$(python3 -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')
           python3 -I - <<'PY'
-          import array, json, math, wave, subprocess, sys
+          import array, json, math, wave, subprocess, sys, os
           from pathlib import Path
           p=Path(sys.argv[1] if len(sys.argv)>1 else '.')
           RATE=48000
@@ -38,7 +39,7 @@ jobs:
                   assert (w.getframerate(),w.getnchannels(),w.getsampwidth())==(RATE,1,2)
                   return array.array('h',w.readframes(w.getnframes()))
           def decode(path):
-              raw=subprocess.check_output(['ffmpeg','-v','error','-i',str(path),'-ar','48000','-ac','1','-f','s16le','-'])
+              raw=subprocess.check_output([os.environ['FFMPEG'],'-v','error','-i',str(path),'-ar','48000','-ac','1','-f','s16le','-'])
               return array.array('h',raw)
           def adjust(x,reference):
               def rms(a):
