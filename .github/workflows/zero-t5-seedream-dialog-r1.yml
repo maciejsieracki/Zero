@@ -1,0 +1,74 @@
+name: ZERO T5 Seedream dialogue stills R1
+on:
+  push:
+    branches: [film/zero-t5-seedream-dialog-r1]
+    paths: [.github/workflows/zero-t5-seedream-dialog-r1.yml]
+permissions:
+  contents: read
+jobs:
+  stills:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '6bd73447cf2cdba4c3b7321cd774be48ba47760a' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Fetch pinned approved reference
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fsS -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/filmT5/T5-TV-R2/T5-UJ14-01-A.png?ref=6bd73447cf2cdba4c3b7321cd774be48ba47760a" > ref.png
+          echo '560dabc2d4a211e181503a621c1aac9d14c472ebd0aa44c53f1b1e4cfb11d801  ref.png' | sha256sum -c
+      - name: Generate exactly two stills with Seedream
+        env:
+          ARK_KEY: ${{ secrets.BYTEPLUS }}
+        shell: python
+        run: |
+          import os, json, base64, http.client, pathlib, hashlib, re
+          key = os.environ.get('ARK_KEY','').strip()
+          if not key:
+              raise SystemExit('Missing BytePlus configuration')
+          out = pathlib.Path('out')
+          out.mkdir()
+          host = 'ark.ap-southeast.bytepluses.com'
+          model = 'dola-seedream-5-5-261028'
+          def still(reference, prompt, file):
+              payload = {'model':model,'prompt':prompt,'size':'1664x936','response_format':'b64_json','watermark':False,'output_format':'png','image':'data:image/png;base64,'+base64.b64encode(reference).decode('ascii')}
+              conn = http.client.HTTPSConnection(host, timeout=220)
+              try:
+                  conn.request('POST','/api/v3/images/generations',json.dumps(payload,separators=(',',':')),{'Authorization':'Bearer '+key,'Content-Type':'application/json'})
+                  resp=conn.getresponse()
+                  status=resp.status
+                  result=json.loads(resp.read())
+              except Exception as exc:
+                  print('Request outcome uncertain; no retry:', type(exc).__name__)
+                  raise SystemExit(1)
+              finally:
+                  conn.close()
+              print('HTTP', status)
+              if status != 200:
+                  code=str((result.get('error') or {}).get('code','unknown'))
+                  print('API error code:',re.sub('[^A-Za-z0-9._-]','',code)[:100])
+                  raise SystemExit(1)
+              data=result.get('data') or []
+              if len(data)!=1 or not data[0].get('b64_json'):
+                  raise SystemExit('Expected exactly one image; no retry')
+              img=base64.b64decode(data[0]['b64_json'],validate=True)
+              if not img.startswith(b'\x89PNG\r\n\x1a\n'):
+                  raise SystemExit('Image is not PNG; no retry')
+              (out/file).write_bytes(img)
+              usage=result.get('usage') or {}
+              print(file,'bytes',len(img),'SHA256',hashlib.sha256(img).hexdigest(),'generated_images',usage.get('generated_images'),'input_images',usage.get('input_images'))
+              return img
+          a=still(pathlib.Path('ref.png').read_bytes(),
+             'Edit the existing 16:9 anime drama TV studio frame. Keep the exact existing studio architecture, camera viewpoint, visible studio camera on its tripod on the left, perspective, blue polygon LED wall and lines, lights, floor and single white-top navy desk. Preserve the same woman epidemiologist on the right, scale, face identity, short brown hair, dark navy blazer and gray top. Add one adult male TV host aged 35–45 seated LEFT of her behind the SAME desk, with matching dark chair, dark charcoal suit, pale shirt, short tidy dark-blond hair, no beard. Both adults seated comfortably side by side, natural proportions and hands on desk; a small sheet of interview notes on his side only. Both torsos mostly facing camera, slightly oriented inward. He looks toward her with a very subtle head angle and is about to ask a question; she listens attentively, looks toward him with only a slight gentle turn, not down to the right. Match the exact semi-realistic anime art, lighting and composition of the reference. No extra people, captions, logos, watermarks or new objects. Wide full-bleed frame.',
+             'T5-dialog-A.png')
+          still(a,
+             'Make the final frame of the SAME locked-off shot from the provided opening frame. Preserve BOTH characters EXACTLY: faces, identities, hair, clothes, seated positions, scale, hands and chairs. Preserve the desk, camera on left, lighting, floor, blue geometric wall and every background line and object, no camera movement or zoom. Only a very subtle change of expression and gaze: the female doctor on right has just finished a calm but serious answer and now closes her mouth naturally, the male TV host on left listens with a restrained attentive expression, mouths closed. Both barely change head angle, bodies remain facing front with a slight inward orientation; no jerking head, no profile, no new poses, no visual redesign. Exact same 16:9 anime-style shot, no overlays or text.',
+             'T5-dialog-B.png')
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: T5-Seedream-dialog-R1-stills
+          path: out/*.png
+          retention-days: 1
+          if-no-files-found: warn
