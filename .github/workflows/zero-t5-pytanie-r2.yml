@@ -1,0 +1,38 @@
+name: ZERO T5 shorter first question R2
+on:
+  push:
+    branches: [film/zero-t5-pytanie-r2]
+    paths: [.github/workflows/zero-t5-pytanie-r2.yml]
+permissions:
+  contents: read
+jobs:
+  audio:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'ed314b15a42e18226611775fcc49195c58997dc2' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Record shorter Polish question once
+        env:
+          ELEVEN: ${{ secrets.ELEVEN }}
+        run: |
+          python3 -I - <<'PY'
+          import http.client, os, json, pathlib
+          key=os.environ.get("ELEVEN","").strip()
+          assert key, "Missing secret"
+          out=pathlib.Path("out");out.mkdir()
+          text="[serious, natural television news anchor, clear and brisk] Co dziś wiemy o tej sprawie?"
+          c=http.client.HTTPSConnection("api.elevenlabs.io",timeout=75)
+          payload=dict(text=text,language_code="pl",model_id="eleven_v4",voice_settings=dict(stability=0.5,similarity_boost=0.75))
+          c.request("POST","/v1/text-to-speech/JBFqnCBsd6RMkjVDRZzb?output_format=mp3_44100_128",json.dumps(payload,ensure_ascii=False).encode(),{"xi-api-key":key,"Content-Type":"application/json"})
+          r=c.getresponse();data=r.read()
+          if r.status!=200: raise SystemExit("Audio HTTP "+str(r.status))
+          assert len(data)>1000
+          (out/"T5-pytanie1-R2.mp3").write_bytes(data)
+          print("Recorded revised question",len(data),"bytes")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: T5-pytanie1-R2
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
