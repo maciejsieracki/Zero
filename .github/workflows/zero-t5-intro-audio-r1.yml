@@ -1,0 +1,38 @@
+name: ZERO T5 presenter introduction R1
+on:
+  push:
+    branches: [film/zero-t5-intro-audio-r1]
+    paths: [.github/workflows/zero-t5-intro-audio-r1.yml]
+permissions:
+  contents: read
+jobs:
+  audio:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '40195b38ee02dd7c4e443998f43ce7a36e8654fa' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Record new Polish presenter introduction only
+        env:
+          ELEVEN: ${{ secrets.ELEVEN }}
+        run: |
+          python3 -I - <<'PY'
+          import http.client, os, json, pathlib
+          key=os.environ.get("ELEVEN","").strip()
+          assert key, "Missing secret"
+          out=pathlib.Path("out");out.mkdir()
+          text="[serious, natural television news anchor, clear and brisk] Dzień dobry Państwu. Dzisiaj porozmawiamy z epidemiolożką, doktor Anną Krawiec, o ostatnich zakażeniach wśród mężczyzn."
+          c=http.client.HTTPSConnection("api.elevenlabs.io",timeout=75)
+          payload=dict(text=text,language_code="pl",model_id="eleven_v4",voice_settings=dict(stability=0.5,similarity_boost=0.75))
+          c.request("POST","/v1/text-to-speech/JBFqnCBsd6RMkjVDRZzb?output_format=mp3_44100_128",json.dumps(payload,ensure_ascii=False).encode(),{"xi-api-key":key,"Content-Type":"application/json"})
+          r=c.getresponse();data=r.read()
+          if r.status!=200: raise SystemExit("Audio HTTP "+str(r.status))
+          assert len(data)>1000
+          (out/"T5-intro-reporter-R1.mp3").write_bytes(data)
+          print("Recorded introduction",len(data),"bytes")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: T5-intro-audio-R1
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
