@@ -1,0 +1,74 @@
+name: ZERO T5 intro facing camera R1
+on:
+  push:
+    branches: [film/zero-t5-intro-video-r1]
+    paths: [.github/workflows/zero-t5-intro-video-r1.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  clip:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '3ffd9c3fd16f94676f6e18195c6b4b6a5905bd86' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Fetch and verify exact accepted assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/17660682849/zip" > frames.zip
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/17662580984/zip" > intro.zip
+          echo 'b233fc2c261223975fc34a39730fe0ef51e2da31140b1ba51cc21a28d551c5be  frames.zip' | sha256sum -c
+          echo '3449ccfa292c82bd323b3df1c7bce12819a2840d0a7062844672887c5cffe116  intro.zip' | sha256sum -c
+          unzip -j frames.zip 'T5-dialog-A.png'
+          unzip -j intro.zip
+      - name: Single intro generation
+        env:
+          BYTEPLUS: ${{ secrets.BYTEPLUS }}
+        run: |
+          python3 -I - <<'PY'
+          import os,json,base64,hashlib,time,http.client,urllib.request,re
+          from pathlib import Path
+          assert os.environ.get('BYTEPLUS'), 'Secret unavailable'
+          content=[dict(type='text',text="Single continuous 9-second anime illustrated Polish television studio wide shot, 16:9 at 24fps. Use Image 1 as the exact stage, wide camera composition, set geometry, character identity, blonde television presenter on left and dark-haired female doctor on right, clothing, furniture, paper, foreground tripod and background lights. Absolutely no zoom, cuts, camera movement, new objects, or graphics. Important: Image 1 represents the pose at the END of this shot, not his starting eye direction. From the opening frame, the presenter turns his face to the actual broadcast/viewer camera (direct eye contact into the lens, facing us, do NOT look at his guest or the visible foreground tripod). Keep his face and eyes directed to the viewer while speaking his Polish introduction from Audio 1. Only the presenter moves his mouth, precise lip sync to Audio 1, natural restrained expression and gentle blinking. The doctor listens silently with her mouth closed, seated in the same position, looking at presenter; no other movement beyond breathing and tiny natural blinks. 0–0.22 seconds presenter poised with lips closed; 0.22–1.36 “Dzień dobry Państwu.” 1.36–1.61 short breath; 1.61–5.26 “Dzisiaj porozmawiamy z epidemiolożką, doktor Anną Krawiec,” 5.26–5.47 breath; 5.47–7.80 “o ostatnich zakażeniach wśród mężczyzn.” Through the last word keep direct eye contact with viewer. Close lips and then smoothly turn his head and eyes toward the woman at his right, between 7.80 and 8.15 seconds; hold that endpoint naturally until 9 seconds. This is the transition to the next existing question shot, NOT a question in this clip. Final composition and posture match Image 1. Do not speak any additional words, do not add music or sound effects, do not have the doctor talk. Audio 1 is the only speech guide, no paraphrase, no repetition. Stable hands, eyes, anatomy, lighting and scenery throughout.")]
+          data=Path('T5-dialog-A.png').read_bytes()
+          assert hashlib.sha256(data).hexdigest()=='27f6563c5f5fcba35e44b012f274526fcb7794c71759b28d091c0ceef1d523d5'
+          content.append(dict(type='image_url',role='reference_image',image_url=dict(url='data:image/png;base64,'+base64.b64encode(data).decode())))
+          audio=Path('T5-intro-reporter-R1.mp3').read_bytes()
+          assert hashlib.sha256(audio).hexdigest()=='41eb5575e6e3f725d1500c2bf997d017df4fda9b93fc622cb6dcd263d3f22a3b'
+          content.append(dict(type='audio_url',role='reference_audio',audio_url=dict(url='data:audio/mp3;base64,'+base64.b64encode(audio).decode())))
+          api='/api/v3/contents/generations/tasks'
+          def request(path,body=None):
+           conn=http.client.HTTPSConnection('ark.ap-southeast.bytepluses.com',timeout=120)
+           conn.request('POST' if body else 'GET',path,json.dumps(body) if body else None,{'Authorization':'Bearer '+os.environ['BYTEPLUS'],'Content-Type':'application/json'})
+           r=conn.getresponse();j=json.loads(r.read())
+           if r.status not in (200,201,202):raise SystemExit('HTTP '+str(r.status)+' '+str(j.get('error',{}).get('code',''))[:75])
+           return j
+          # Exactly one paid attempt, 9s 480p estimated USD 0.61 from existing T5.
+          tid=request(api,dict(model='dreamina-seedance-2-5-flash-261115',content=content,duration=9,resolution='480p',generate_audio=True,ratio='16:9',omni_reference_task_type='reference',watermark=False))['id']
+          assert re.fullmatch('[a-zA-Z0-9_-]+',tid)
+          print('START',tid,flush=True)
+          for _ in range(110):
+           time.sleep(8)
+           j=request(api+'/'+tid)
+           if j['status'] in ['running','queued','pending']:continue
+           info={k:j.get(k) for k in ('id','status','usage','duration','resolution','model','framespersecond')}
+           print(info,flush=True)
+           if j['status']!='succeeded':raise SystemExit('STOP')
+           url=j['content']['video_url'];assert url.startswith('https://')
+           with urllib.request.urlopen(url,timeout=100) as r:data=r.read()
+           assert data[4:8]==b'ftyp'
+           Path('out').mkdir()
+           Path('out/T5-intro-seedance-raw.mp4').write_bytes(data)
+           info['sha256']=hashlib.sha256(data).hexdigest()
+           Path('out/result.json').write_text(json.dumps(info))
+           break
+          else:raise SystemExit('UNKNOWN')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: T5-intro-video-R1
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
