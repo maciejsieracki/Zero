@@ -1,0 +1,124 @@
+name: ZERO T5 continuous dialog R1
+on:
+  push:
+    branches: [film/zero-t5-dialog-video-r1]
+    paths: [.github/workflows/zero-t5-dialog-video-r1.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  clip:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'a7d7e4870e726e7b1c423413e1b4e0bba94aa35a' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Fetch and verify exact accepted assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/17660682849/zip" > frames.zip
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts/17662112558/zip" > reporter.zip
+          echo 'b233fc2c261223975fc34a39730fe0ef51e2da31140b1ba51cc21a28d551c5be  frames.zip' | sha256sum -c
+          echo 'faf37b71b0dd6fb9586df617accc0e819ee328b66bce2a2674fdd5bfc5fded5b  reporter.zip' | sha256sum -c
+          unzip -j frames.zip 'T5-dialog-A.png' 'T5-dialog-B.png'
+          unzip -j reporter.zip
+          curl -fsS -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/filmT5/T5-TV-R2/T5-TV-R2.wav?ref=6bd73447cf2cdba4c3b7321cd774be48ba47760a" > original-repo.wav
+          echo '4513f4f70116b33b59416f9ee88a158f5b50dee3c7501f8b064e8888a2870023  original-repo.wav' | sha256sum -c
+          echo 'c14a3221229144b4ef4f509cfc20092539aa2d9e54aef9394f7893a63e1b5849  reporter-1.mp3' | sha256sum -c
+          echo 'c5e146b2bef40582d3d47b6af02f334e3781197b30252add0f2304d313508d4a  reporter-2.mp3' | sha256sum -c
+          command -v ffmpeg
+          python3 -I - <<'PY'
+          import array, json, math, wave, subprocess, sys
+          from pathlib import Path
+          p=Path(sys.argv[1] if len(sys.argv)>1 else '.')
+          RATE=48000
+          def wavread(path):
+              with wave.open(str(path),'rb') as w:
+                  assert (w.getframerate(),w.getnchannels(),w.getsampwidth())==(RATE,1,2)
+                  return array.array('h',w.readframes(w.getnframes()))
+          def decode(path):
+              raw=subprocess.check_output(['ffmpeg','-v','error','-i',str(path),'-ar','48000','-ac','1','-f','s16le','-'])
+              return array.array('h',raw)
+          def adjust(x,reference):
+              def rms(a):
+                  s=[abs(v) for v in a if abs(v)>400]
+                  return math.sqrt(sum(v*v for v in s)/len(s))
+              gain=min(rms(reference)/rms(x),27000/max(map(abs,x)))
+              return array.array('h',(max(-32767,min(32767,round(v*gain))) for v in x))
+          def crop(x,a,b):
+              return x[round(a*RATE):round(b*RATE)]
+          source=wavread(p/'original-repo.wav')
+          w1=crop(source,.46,8.80);w2=crop(source,9.06,11.69)
+          m1=adjust(crop(decode(p/'reporter-1.mp3'),0,2.54),w1)
+          m2=adjust(crop(decode(p/'reporter-2.mp3'),0,1.89),w2)
+          out=array.array('h');timing=[]
+          def gap(s):out.extend([0]*round(s*RATE))
+          def line(who,x):
+              start=len(out)/RATE
+              out.extend(x)
+              timing.append(dict(speaker=who,start=start,end=len(out)/RATE))
+          gap(.2);line('Prowadzący: Co dziś wiemy o zagrożeniu dla mężczyzn?',m1)
+          gap(.2);line('Lekarka: Śmiertelność u mężczyzn, we wszystkich udokumentowanych przypadkach, jest bardzo wysoka. Wirus rozpoznaje sekwencję chromosomu Y.',w1)
+          gap(.2);line('Prowadzący: Czy można już leczyć chorych?',m2)
+          gap(.2);line('Lekarka: Nie mamy leczenia przyczynowego. Pracujemy.',w2)
+          gap(.3)
+          duration=math.ceil(len(out)/RATE)
+          gap(duration-len(out)/RATE)
+          with wave.open(str(p/'T5-dialog-master.wav'),'wb') as w:
+              w.setparams((1,2,RATE,0,'NONE','not compressed'));w.writeframes(out.tobytes())
+          (p/'timing.json').write_text(json.dumps(dict(duration=duration,lines=timing),ensure_ascii=False,indent=2))
+          print((p/'timing.json').read_text())
+          PY
+      - name: Single approved Seedance generation
+        env:
+          BYTEPLUS: ${{ secrets.BYTEPLUS }}
+        run: |
+          python3 -I - <<'PY'
+          import os,json,base64,hashlib,time,http.client,urllib.request,re
+          from pathlib import Path
+          assert os.environ.get('BYTEPLUS'), 'Secret unavailable'
+          prompt="ONE continuous locked-off 17.000-second, 24 fps, 480p, 16:9 animated TV studio wide shot. Image A is the opening composition and Image B is the final composition. Match both precisely; retain every object, angle, crop, character identity, anatomical proportion, clothing, hairstyles, desk positions, sheet of paper, three overhead lamps, foreground tripod camera, cables, blue geometric wall and white diagonal lines. No camera movement, zoom, cuts, lighting flicker, graphics, captions, logos, new objects, hand gestures or background movement. Only subtle continuous breathing, natural blinks, and very small eye/head movements. The presenter on screen-left looks at the doctor; the doctor on screen-right looks at him. The source Polish Audio 1 is the master for phoneme-accurate lip sync, do not paraphrase, translate, repeat or add words, do not change playback speed. Do not mix in ambience, music or additional voices. Only the current speaker moves the mouth; listener’s lips stay closed, with restrained attentive facial expressions. 0.000–0.297 both listen/look ready; 0.297–2.658 left presenter asks “Co dziś wiemy o zagrożeniu dla mężczyzn?” with subtle questioning eyebrows, doctor silent; 2.658–2.978 both close lips, doctor prepares to reply; 2.978–4.470 right doctor says “Śmiertelność u mężczyzn”; 4.470–4.680 breath; 4.680–6.890 “we wszystkich udokumentowanych przypadkach”; 6.890–7.010 breath; 7.010–8.208 “jest bardzo wysoka”; 8.208–8.733 brief breath, composed serious expression; 8.733–11.242 “Wirus rozpoznaje sekwencję chromosomu Y” (Y pronounced igrek); presenter completely silent with one tiny natural nod; 11.242–11.582 both close lips, speaker transition; 11.582–13.288 left presenter asks “Czy można już leczyć chorych?”, doctor attentive, silent; 13.288–13.610 transition, both close lips; 13.610–15.195 right doctor says “Nie mamy leczenia przyczynowego”; 15.195–15.549 brief pause, lips rest; 15.549–16.146 right doctor says “Pracujemy.”; 16.146–17.000 both lips closed, finish exactly in Image B composition, no dramatic motion, natural breathing only. Treat exact source waveform as priority over approximate phrase boundaries; phonemes p/b/m require closed lips and other vowels naturally shaped. Maintain character face, hands and scene consistency frame-to-frame. End without fade, transition or a new shot. All spoken audio in source is fictional dialogue."
+          content=[dict(type='text',text=prompt)]
+          for f,sha in [('T5-dialog-A.png','27f6563c5f5fcba35e44b012f274526fcb7794c71759b28d091c0ceef1d523d5'),('T5-dialog-B.png','ff48d251925fef83f0fd80d45e21115e4e7c1c221b41d5fa31135e69770e0f61')]:
+           data=Path(f).read_bytes()
+           assert hashlib.sha256(data).hexdigest()==sha
+           content.append(dict(type='image_url',role='reference_image',image_url=dict(url='data:image/png;base64,'+base64.b64encode(data).decode())))
+          audio=Path('T5-dialog-master.wav').read_bytes()
+          assert len(audio)==1632044
+          assert json.loads(Path('timing.json').read_text())['duration']==17
+          content.append(dict(type='audio_url',role='reference_audio',audio_url=dict(url='data:audio/wav;base64,'+base64.b64encode(audio).decode())))
+          api='/api/v3/contents/generations/tasks'
+          def request(path,body=None):
+           conn=http.client.HTTPSConnection('ark.ap-southeast.bytepluses.com',timeout=120)
+           conn.request('POST' if body else 'GET',path,json.dumps(body) if body else None,{'Authorization':'Bearer '+os.environ['BYTEPLUS'],'Content-Type':'application/json'})
+           r=conn.getresponse();j=json.loads(r.read())
+           if r.status not in (200,201,202):raise SystemExit('HTTP '+str(r.status)+' '+str(j.get('error',{}).get('code',''))[:75])
+           return j
+          # Exactly one paid attempt, 17 seconds, 480p, prior estimate scaled to about USD 1.15.
+          tid=request(api,dict(model='dreamina-seedance-2-5-flash-261115',content=content,duration=17,resolution='480p',generate_audio=True,ratio='16:9',omni_reference_task_type='reference',watermark=False))['id']
+          assert re.fullmatch('[a-zA-Z0-9_-]+',tid)
+          print('START',tid,flush=True)
+          for _ in range(110):
+           time.sleep(8)
+           j=request(api+'/'+tid)
+           if j['status'] in ['running','queued','pending']:continue
+           info={k:j.get(k) for k in ('id','status','usage','duration','resolution','model','framespersecond')}
+           print(info,flush=True)
+           if j['status']!='succeeded':raise SystemExit('STOP')
+           url=j['content']['video_url'];assert url.startswith('https://')
+           with urllib.request.urlopen(url,timeout=100) as r:data=r.read()
+           assert data[4:8]==b'ftyp'
+           Path('out').mkdir()
+           Path('out/T5-dialog-seedance-raw.mp4').write_bytes(data)
+           info['sha256']=hashlib.sha256(data).hexdigest()
+           Path('out/result.json').write_text(json.dumps(info))
+           break
+          else:raise SystemExit('UNKNOWN')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: T5-dialog-video-R1
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
