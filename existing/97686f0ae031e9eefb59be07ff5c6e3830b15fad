@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-02",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 5,
+  "resolution": "480p",
+  "estimateUSD": 0.339762,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. A motionless overhead insert for five seconds. Preserve the exact phone corners, case, lit screen and perspective on the right knee. Keep the dark blue header and single white chat bubble completely blank and fixed, with empty space below. No new messages, icons, typing, letters, digits, hand or notification. No exposure shifts.",
+  "frames": [
+    {
+      "file": "UJ17-02-A.png",
+      "role": "first_frame",
+      "sha256": "2bb78e1a4e2bea5fc1abab0566652e21c7f29610558b7b021985e065afec69a2"
+    }
+  ]
+}

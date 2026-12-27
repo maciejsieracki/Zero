@@ -1,0 +1,21 @@
+{
+  "id": "UJ17-04",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.407715,
+  "prompt": "One continuous locked-off illustrated close-up, exactly 6 seconds at 24 fps. Start on A, finish on B. Match the same girl, framing, hair, lighting and window. Animate on ones. Keep stable facial anatomy with crisp eyes, eyebrows, nose and cheek contours throughout. The phone and fingers are solid foreground objects that occlude the face naturally. Keep focus fixed on the face. The phone does not bend, smear or displace facial features. Only one phone in her right hand, steady grip, dark back toward camera.\n0.00–0.25: Karolina looks down at her phone, seated, mouth closed.\n0.25–1.40: smoothly carry the handset across below chin level first, then up along the outer cheek to her visible right ear on image left. Continuous curved path with gentle acceleration and deceleration. Keep the phone clear of her eyes, brows and nose.\n1.40–4.15: maintain contact at the ear. She listens silently, restrained disappointment. No talking. A recorded announcement will be mixed separately at 1.508–3.480.\n4.15–5.65: lower the phone along the cheek, then below chin height toward her lap, until both hand and phone leave the frame. Gaze follows. Stay seated.\n5.65–6.00: settle into B with a small breath. No cuts, zoom, stepped poses, repeated moving frames, sudden snapping, dissolves or double edges. Silent output.",
+  "frames": [
+    {
+      "file": "UJ17-04-A.png",
+      "role": "first_frame",
+      "sha256": "a14bccbbdbf8d6780ab23bab221f5e4c88535cfb6eff3449a4660667ae6604e5"
+    },
+    {
+      "file": "UJ17-04-B.png",
+      "role": "last_frame",
+      "sha256": "f51c82be5d45368c71356327391b0ee1fba1f6a3ea6aaf2101870df499d890fb"
+    }
+  ],
+  "maxUSD": 0.48
+}

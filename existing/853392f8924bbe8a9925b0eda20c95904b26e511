@@ -1,0 +1,85 @@
+name: ZERO SC12 UJ16 v1
+on:
+  push:
+    branches: [film/sc12-uj16-v1]
+    paths: [.github/workflows/sc12.yml]
+permissions:
+  contents: write
+jobs:
+  film:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == 'ccfc87abe700c8d90d687daeb76de690f526ea08' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - run: pip install requests imageio-ffmpeg
+      - env:
+          GH: ${{ github.token }}
+          KEY: ${{ secrets.BYTEPLUS }}
+        run: |
+          python - <<'PY'
+          import requests as q,os,time,json,base64,subprocess as s,imageio_ffmpeg as ff,concurrent.futures as cf,threading,pathlib
+          F=ff.get_ffmpeg_exe()
+          br='film/sc12-uj16-v1'
+          url='https://api.github.com/repos/maciejsieracki/Zero/'
+          gh={'Authorization':'Bearer '+os.environ['GH'],'Accept':'application/vnd.github.raw+json'}
+          lock=threading.Lock()
+          def raw(path,ref=os.environ['GITHUB_SHA']):
+              r=q.get(url+'contents/'+path,params={'ref':ref},headers=gh,timeout=90)
+              r.raise_for_status()
+              return r.content
+          def save(n,b):
+              if not isinstance(b,bytes):b=json.dumps(b,ensure_ascii=False).encode()
+              with lock:
+                  r=q.put(url+'contents/film12/'+n,json=dict(branch=br,message='[skip ci] SC12 '+n,content=base64.b64encode(b).decode()),headers=gh,timeout=160)
+                  r.raise_for_status()
+          def run(*a):s.run([F,'-v','error','-y',*map(str,a)],check=True)
+          tasks=[["UJ16-01",5,0,120,"Plan szeroki na wysokości oczu siedzącego. Marta na czerwonej kanapie, Karolina w zielonym fotelu. 1,5–2,0 Marta mruga raz. 2,5–3,0 prawy kciuk Karoliny przesuwa się po telefonie. Obie milczą. Ustalić poziom odległego telewizora. Mouths closed throughout."],["UJ16-02",8,0,192,"Karolina od pasa, telefon w kadrze. 0–1,3 patrzy w dół i płytko wdycha powietrze. Mówi cicho i równo, cały czas czyta ekran. Po kwestii zamyka usta, około 5,3 przełyka ślinę, około 6,5 przewija raz. Nie szuka wzroku matki. Only KAROLINA silently articulates Polish \"Michał mówi, że jego tata jest w szpitalu od wczoraj.\" precisely from 1.5 to 4.85 seconds. Closed lips otherwise."],["UJ16-03",4,0,96,"Niższy i ciaśniejszy plan obu kobiet. Pełne cztery sekundy ciszy w dialogu. Marta nie odrywa wzroku od telewizora, około 2,5 przełyka ślinę. Karolina czeka z pochyloną głową. Podtrzymać odgłos pokoju. Mouths closed throughout."],["UJ16-04",5,0,61,"Karolina od piersi, telefon pod kadrem. 0–0,4 wzrok w dół, do 1,3 podnosi głowę w lewo ku matce. Wypowiada słowo bez pytającej intonacji. Po nim zamyka usta i czeka. Only KAROLINA silently articulates Polish \"Mamo.\" precisely from 1.5 to 2.21 seconds. Closed lips otherwise."],["UJ16-05",5,25,61,"Marta od piersi, trzy czwarte w prawo. Od 0,4 do 1,3 przenosi uwagę z TV na córkę. Po cięciu widać końcówkę obrotu. Odpowiada miękko, brwi spokojne, bez uśmiechu. Utrzymuje spojrzenie. Only MARTA silently articulates Polish \"Słyszę.\" precisely from 1.5 to 2.23 seconds. Closed lips otherwise."],["UJ16-06",4,25,72,"Bliżej i trochę niżej, twarz i szyja Karoliny. Do 1,3 wdech. Lekko marszczy brwi, ostatnie słowo cichnie. Po końcu głosu wargi lekko rozchylone bez artykulacji. Cięcie przed pełnym zamknięciem ust. Only KAROLINA silently articulates Polish \"Czy to jest...\" precisely from 1.5 to 2.69 seconds. Closed lips otherwise."],["UJ16-07",4,25,96,"Ciaśniejsze zbliżenie Marty z dołu. Patrzy w prawo na córkę. Przy „jeszcze” powieki lekko opadają i wracają. Po kwestii delikatnie napina szczękę. Bez kiwania głową. Poza kadrem Karolina zmienia chwyt telefonu. Only MARTA silently articulates Polish \"Nie wiem jeszcze.\" precisely from 1.5 to 2.61 seconds. Closed lips otherwise."],["UJ16-08",11,0,202,"Karolina w planie średnim lekko z góry. 0–1 patrzy na telefon, 1–3,8 oczy śledzą ekran i zatrzymują się. Kciuk zastyga. 3,8–4,3 krótki wdech. Dopiero po 4,5 s zaczyna mówić. Bardzo cicho, patrząc w dół. Urywa na „nie…”. Ekran bez czytelnych znaków. Only KAROLINA silently articulates Polish \"On jest zdrowy. Ma gorączkę, ale powiedzieli, że to nie...\" precisely from 4.5 to 8.11 seconds. Closed lips otherwise."],["UJ16-09",5,25,59,"Marta od pasa, dłonie widoczne na tle kanapy. Wzrok na córce. Imię wypowiedziane spokojnie i stanowczo. Po kwestii zaciska lekko wargi. Dłonie pozostają nieruchome. Only MARTA silently articulates Polish \"Karolina.\" precisely from 1.5 to 2.15 seconds. Closed lips otherwise."],["UJ16-10",5,25,57,"Zbliżenie jak w 04. Od 0,4 do 1,2 Karolina unosi wzrok w lewo. W montażu zachować ostatnią fazę ruchu. Ciche pytanie, ledwie uniesione brwi, bez pretensji. Po odpowiedzi wzrok na matce. Only KAROLINA silently articulates Polish \"Co?\" precisely from 1.5 to 2.04 seconds. Closed lips otherwise."],["UJ16-11",5,25,120,"Marta jak w 05. Od 0,5 do 1,3 przesuwa wzrok w prawo w dół ku talerzowi. Broda podąża za wzrokiem tylko raz. Krótkie, spokojne polecenie. Do końca oczy miękną, wzrok pozostaje na talerzu. Only MARTA silently articulates Polish \"Jedz.\" precisely from 1.5 to 2.13 seconds. Closed lips otherwise."],["UJ16-12",4,0,96,"Niski detal blatu od strony planu szerokiego. Cztery sekundy nieruchomego talerza i widelca po prawej. Bez dłoni, pary i zmian porcji. Jedynie słaby refleks telewizora. Mouths closed throughout."],["UJ16-13",4,0,96,"Detal wyżej od strony fotela. Start bez ręki. 0–1,5 prawa dłoń Karoliny wchodzi z prawego górnego brzegu. 1,5–2,5 palce obejmują trzonek. Dopiero po chwycie, w 2,5–4,0, podnosi widelec kilka centymetrów nad talerz. Cichy kontakt metalu z blatem. Nie nabiera jedzenia. Mouths closed throughout."],["UJ16-14",4,0,96,"Powrót do planu 01. Karolina lekko pochylona, widelec zatrzymany nad obiadem, telefon w lewej dłoni na kolanach. Marta patrzy na TV, około 2,0 mruga raz. Obie oddychają, żadna nie mówi. Telewizor jak w 01. Po czterech sekundach ostre cięcie. Mouths closed throughout."]]
+          api='https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks'
+          assert os.environ['KEY'].strip(),'BYTEPLUS unavailable'
+          headers={'Authorization':'Bearer '+os.environ['KEY'].strip()}
+          audio=raw('media/audio_scen/E01/E01_SCENA12_dialog_v1.flac','7bc0eb599d913b8e95a37260aec667c549f95b43')
+          assert audio[:4]==b'fLaC' and int.from_bytes(audio[18:26],'big')%(2**36)==2548000
+          open('voice.flac','wb').write(audio)
+          imgs={n:raw('SC12/'+n+'.png') for n,*_ in tasks}
+          assert all(x.startswith(b'\x89PNG') for x in imgs.values())
+          assert len(tasks)==14 and sum(b-a for n,d,a,b,p in tasks)==1274
+          def job(t):
+              n,d,a,b,p=t
+              tid=None
+              try:
+                  content=[dict(type='text',text='Locked camera. Keep exact anime style, faces, clothes, framing and furniture. No cuts, no text. Plate and book fixed. '+p+' AUDIO: quiet room ambience and synchronized object sounds only. No human voice, speech, narration, whispers or music. Mouth movements are silent.'),dict(type='image_url',role='first_frame',image_url=dict(url='data:image/png;base64,'+base64.b64encode(imgs[n]).decode()))]
+                  r=q.post(api,headers=headers,json=dict(model='dreamina-seedance-2-5-flash-261115',duration=d,resolution='480p',content=content,generate_audio=True,watermark=False),timeout=120)
+                  if not r.ok:
+                      print(n,r.status_code,flush=True)
+                      return [n,None,r.status_code]
+                  tid=r.json()['id']
+                  print(n,tid,flush=True)
+                  save(n+'.json',dict(id=tid))
+                  for _ in range(120):
+                      time.sleep(8)
+                      r=q.get(api+'/'+tid,headers=headers,timeout=60).json()
+                      if r.get('status')=='succeeded':
+                          v=q.get(r['content']['video_url'],timeout=120)
+                          v.raise_for_status()
+                          open(n+'.mp4','wb').write(v.content)
+                          save(n+'.mp4',v.content)
+                          return [n,tid,'ok',r.get('usage')]
+                      if r.get('status') in ('failed','expired','cancelled'):return [n,tid,r['status']]
+                  return [n,tid,'timeout']
+              except Exception as e:return [n,tid,type(e).__name__]
+          results=[job(tasks[0])]
+          if results[0][2]=='ok':
+              with cf.ThreadPoolExecutor(3) as pool:results+=list(pool.map(job,tasks[1:]))
+          save('report.json',results)
+          assert len(results)==14 and all(x[2]=='ok' for x in results)
+          args=[];filters=[];names=''
+          for i,(n,d,a,b,p) in enumerate(tasks):
+              args+=['-i',n+'.mp4']
+              filters+=[f'[{i}:v]fps=24,trim=start_frame={a}:end_frame={b},setpts=PTS-STARTPTS,scale=854:480,setsar=1[v{i}]',f'[{i}:a]aresample=48000,atrim=start_sample={a*2000}:end_sample={b*2000},asetpts=PTS-STARTPTS,apad=whole_len={(b-a)*2000}[a{i}]']
+              names+=f'[v{i}][a{i}]'
+          filters+=[names+'concat=n=14:v=1:a=1[v][fx]','[fx]volume=0.2[quiet]','[14:a][quiet]amix=inputs=2:duration=first:normalize=0[a]']
+          run(*args,'-i','voice.flac','-filter_complex',';'.join(filters),'-map','[v]','-map','[a]','-c:v','libx264','-crf',16,'-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart','SC12.mp4')
+          save('SC12.mp4',open('SC12.mp4','rb').read())
+          run('-i','SC12.mp4','-vf','fps=1,scale=224:126,tile=6x9','-frames:v',1,'review.jpg')
+          save('review.jpg',open('review.jpg','rb').read())
+          PY

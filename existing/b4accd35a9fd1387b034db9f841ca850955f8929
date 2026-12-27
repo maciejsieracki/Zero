@@ -1,0 +1,22 @@
+{
+  "id": "UJ18-09a",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.406315,
+  "maxUSD": 0.48,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Match first and final images, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Beata returns to monitor by 1s. Marta turns right by 0.5s, takes three natural steps to the empty chair by 2.5s. Grasp and pivot chair with right hand by 3.2s, sit by 4.2s, roll closer, release, hands on keyboard by 5s. Leave mug, paper and adjacent dark console untouched. Match footfalls, fabric, cushion compression, chair swivel and soft casters precisely. Visual acting only, for separate dubbing. All lips at rest. No dialogue, mouthing or subtitles. Audio is synchronized realistic environmental effects only. No human voices, speech, murmurs, narration, singing, dialogue or music. No captions or overlays.",
+  "frames": [
+    {
+      "file": "UJ18-09a-A.png",
+      "role": "first_frame",
+      "sha256": "40fe810cbb4e62a4079f7b52d51613506c5a7c3ee039f3a2c3bd6ba52279af87"
+    },
+    {
+      "file": "UJ18-09a-B.png",
+      "role": "last_frame",
+      "sha256": "be1e40fcd01cf8ae560970811de971c71f4a5f708e06d22d1e60b6d64d1909d3"
+    }
+  ]
+}

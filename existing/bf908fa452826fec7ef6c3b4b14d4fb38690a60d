@@ -1,0 +1,20 @@
+{
+  "id": "UJ15-13",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 5,
+  "resolution": "480p",
+  "estimateUSD": 0.3375,
+  "prompt": "Locked camera. Keep exact illustrated style, face, clothing, furniture, props, light and geometry. No cuts, zoom, added text or logos. Vera stays motionless with back to camera at right window, slight breathing and rain only. Empty chair, closed laptop. AUDIO: quiet rainy room ambience only, no voices, speech, narration, whispers or music.",
+  "frames": [
+    {
+      "file": "UJ15-13_START_f1248.png",
+      "sha256": "9ece0d842be4f0de77d01f3c44fae042113bd3ffad39f9640d0d174f703fc18f",
+      "role": "first_frame"
+    },
+    {
+      "file": "UJ15-13_KONIEC_f1367.png",
+      "sha256": "fe63ad4cd00d1bc592ce2d003c8eec5d85538b74db067ada35157d34fd9be29c",
+      "role": "last_frame"
+    }
+  ]
+}

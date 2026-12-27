@@ -1,0 +1,27 @@
+{
+  "id": "UJ18-07",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "maxUSD": 0.32,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Begin as close as possible to Image 1 and finish as close as possible to Image 2, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Blonde Beata glances down very briefly at the start then back to Marta on her right, brows slightly knitted. She mouths one uncertain reply. Never turn to monitor. Soft HVAC and distant work sounds. Synchronize lip shapes precisely to Polish Audio 1 including breaths and pauses. Only Beata lip-syncs the following Polish phrases at the exact local times. Others silent. No lip motion outside those intervals, no subtitles. Natural Polish syllable timing, close lips briefly on m, b and p. Keep nose, cheeks and eyes stable. 0.298-2.788s: Dawałam radę na szkoleniu trzy lata temu. Reach pose B by 3.208s and stay there until the end. Use only the reference voice, unaltered in timing, wording, pitch and identity. Add realistic synchronized room and action effects underneath. No additional voices, extra speech, narration, singing, music or captions.",
+  "frames": [
+    {
+      "file": "UJ18-07-A.png",
+      "role": "reference_image",
+      "sha256": "eff962b7c6c6a8bb9e01b3931eed741ead3923f0e7a9c22c9b1c4ebb48c4fb9a"
+    },
+    {
+      "file": "UJ18-07-B.png",
+      "role": "reference_image",
+      "sha256": "9e2a731e9e116872c6311dbf20c4ffc7801a32bff0c120e6294af24fbd8f4c19"
+    }
+  ],
+  "audio": {
+    "file": "UJ18-07.wav",
+    "role": "reference_audio",
+    "sha256": "46348fa94e356770448a63ae753328b203b2554485e2ca5cf3e0abafd193dd4e"
+  }
+}

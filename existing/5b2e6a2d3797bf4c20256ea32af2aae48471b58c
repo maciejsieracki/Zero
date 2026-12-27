@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-05",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. Four seconds of complete stillness. Preserve the green armchair and the pale yellow cable-knit sweater resting across its back and seat. Both sleeves remain attached, supported and draped over the edges, two cuffs visible. Preserve exactly one green dinosaur with round black glasses, orange spikes and folded arms. No person, fabric motion, new objects or light flicker.",
+  "frames": [
+    {
+      "file": "UJ17-05-A.png",
+      "role": "first_frame",
+      "sha256": "ef8e4dc3a4d3b41f485b7bd9e1aa69568829c2fe6dfdc4a3858d0479c75d6df8"
+    }
+  ]
+}

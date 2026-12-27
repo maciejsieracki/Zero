@@ -1,0 +1,27 @@
+{
+  "id": "UJ18-08",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "maxUSD": 0.32,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Begin as close as possible to Image 1 and finish as close as possible to Image 2, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Dark-haired Marta looks steadily left, silently delivers a decisive reply without questioning inflection. Calm reaction, mouth closes before any turn. Very quiet room tone and distant desk activity. Synchronize lip shapes precisely to Polish Audio 1 including breaths and pauses. Only Marta lip-syncs the following Polish phrases at the exact local times. Others silent. No lip motion outside those intervals, no subtitles. Natural Polish syllable timing, close lips briefly on m, b and p. Keep nose, cheeks and eyes stable. 0.342-1.732s: To dajesz radę teraz. Reach pose B by 3.208s and stay there until the end. Use only the reference voice, unaltered in timing, wording, pitch and identity. Add realistic synchronized room and action effects underneath. No additional voices, extra speech, narration, singing, music or captions.",
+  "frames": [
+    {
+      "file": "UJ18-08-A.png",
+      "role": "reference_image",
+      "sha256": "01e2d6f4903787619604d5d8740c57e6e1ef0178a15cb4d6711091b678d50dfb"
+    },
+    {
+      "file": "UJ18-08-B.png",
+      "role": "reference_image",
+      "sha256": "1f8ce3507a7620a806f898cb6da4d2fe701317bca61f506dbb384025454f76dc"
+    }
+  ],
+  "audio": {
+    "file": "UJ18-08.wav",
+    "role": "reference_audio",
+    "sha256": "8b2866d5ddd0717bdf283880109b23c5a19793fa78b4044df3bd6707bdf928d1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-08",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. One fixed close shot at seat height. Keep the seat, table and sill at their exact screen coordinates. No hands until 0.5 s. From above two bare hands with exposed forearms, rolled olive shirt sleeves above wrists, grasp the two shoulder seams by 1.3 s. Only after contact gently lift the yellow sweater off the green chair by 2.5 s. Preserve both attached sleeves, support folds until lifted, two cuffs and one green dinosaur with black round glasses and orange spikes facing camera. Hold in both hands until 4 s. Empty chair behind, no second sweater, no face, no dressing, no camera pullback. Every frame during the lift shows a small, continuous change in both grips and the cloth below them. The hands lift the knit slowly inside this crop; the outer edges of fabric may pass beyond the fixed image boundaries. Keep the two forearms bare from wrist to rolled sleeve and the green chair stationary.",
+  "frames": [
+    {
+      "file": "UJ17-08-A.png",
+      "role": "first_frame",
+      "sha256": "60f76da52d8f67a1e590a5d288f70624d724240d60cf40dfda7d764fd58c2d30"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "UJ18-11",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.406315,
+  "maxUSD": 0.48,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Match first and final images, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Rear view. Agnieszka ponytail left, Ela bob right. Each takes her own closed laptop from under her left arm with right hand, supporting it until released on the desk LEFT of her keyboard (0.29–1.0s and 0.58–1.29s), pulls chair with right hand (1–2s and 1.42–2.42s), sits, opens lid once (3–4s and 3.5–4.5s). Keep all monitors, keyboards, notes and desk phones fixed. Two soft laptop contacts, staggered chair rolls and two quiet hinges timed to visible movement. Visual acting only, for separate dubbing. All lips at rest. No dialogue, mouthing or subtitles. Audio is synchronized realistic environmental effects only. No human voices, speech, murmurs, narration, singing, dialogue or music. No captions or overlays.",
+  "frames": [
+    {
+      "file": "UJ18-11-A.png",
+      "role": "first_frame",
+      "sha256": "55853af5d118d2471c3ff4ae9a151b3e3672de7d7aa10102aaf4676cc1b59ca3"
+    },
+    {
+      "file": "UJ18-11-B.png",
+      "role": "last_frame",
+      "sha256": "8ef7eddb518f8b1e62f3bf2a77895cca0f1f9a6fa9a50d07d95d040e4db6fea9"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "UJ17-03",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 5,
+  "resolution": "480p",
+  "estimateUSD": 0.339762,
+  "prompt": "One uninterrupted five-second POV insert, locked camera looking down at the seated girl's knees. Match A exactly. One dark phone, face up on the right knee. One right hand enters from lower right. Preserve the illustration, trouser folds and radiator. Animate every frame at 24 fps with small even increments and gentle easing. No cuts, zoom, camera motion, duplicate hands, ghost edges, morphs or audio.\n0.00–0.35 s: the phone rests still, preserve the original message.\n0.35–1.10 s: open right hand reaches toward the phone. Phone stays planted. Touch its right rim with the thumb, curl the other fingers progressively under the lower edge and behind the case. Show the grip closing before any lift.\n1.10–2.25 s: the wrist lifts the rigid phone gently off the knee in the same grip. Show the shadow separating and the uncovered fabric. Keep the whole device in view. No sliding fingers or popping fingertips.\n2.25–3.30 s: shift focus to thumb. At 2.50 s the thumb makes one short lateral swipe from chat to a softly out-of-focus two-row call list. No new readable text.\n3.30–4.58 s: thumb settles over the first row. Tap once at 4.58 s to place an outgoing call. No incoming-call controls.\n4.58–5.00 s: hold the phone upright in portrait orientation in the same right hand before the chest, screen facing the girl. End before she lifts it to her ear.",
+  "frames": [
+    {
+      "file": "UJ17-03-A.png",
+      "role": "first_frame",
+      "sha256": "e8765a5f4a90a3037bd0012b6efd9abad69a58cea616646a41cf6eb9acda554d"
+    }
+  ],
+  "maxUSD": 0.4
+}

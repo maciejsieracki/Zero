@@ -1,0 +1,27 @@
+{
+  "id": "UJ18-03",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "maxUSD": 0.32,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Begin as close as possible to Image 1 and finish as close as possible to Image 2, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Blonde Beata looks to her right at Marta. Small intake visible in shoulders, restrained tension, level delivery in two clauses, hands stay at keys. Gaze right as lips settle. Low room air and distant keyboard taps only. Synchronize lip shapes precisely to Polish Audio 1 including breaths and pauses. Only Beata lip-syncs the following Polish phrases at the exact local times. Others silent. No lip motion outside those intervals, no subtitles. Natural Polish syllable timing, close lips briefly on m, b and p. Keep nose, cheeks and eyes stable. 0.393-1.533s: Dzwoniła jego żona. 1.833-3.313s: Ma gorączkę od przedwczoraj. Breath between phrases, no syllables. Reach pose B by 3.458s and stay there until the end. Use only the reference voice, unaltered in timing, wording, pitch and identity. Add realistic synchronized room and action effects underneath. No additional voices, extra speech, narration, singing, music or captions.",
+  "frames": [
+    {
+      "file": "UJ18-03-A.png",
+      "role": "reference_image",
+      "sha256": "a163009209a93446434685e288c5365b728be2a365fc74a1ae4e22fedc2af860"
+    },
+    {
+      "file": "UJ18-03-B.png",
+      "role": "reference_image",
+      "sha256": "bc34361479f6fba1b82fc8a909d671feb4a11cd420a115276b4eadbb11e78d3a"
+    }
+  ],
+  "audio": {
+    "file": "UJ18-03.wav",
+    "role": "reference_audio",
+    "sha256": "b1685a8dfd6dc029af86ae2e83749a3a0bbe873d54b9ec09adc12e5bafeb7f7a"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "UJ18-01",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "maxUSD": 0.32,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Match first and final images, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Wide rear view. Pan very slowly LEFT until 2.50s, ease to a gentle stop, then lock. Reveal two empty stations on left, one chair pulled out beside a black mug, the other tucked under a dark console. Other operators work quietly. Restrained real typing and soft ventilation. Visual acting only, for separate dubbing. All lips at rest. No dialogue, mouthing or subtitles. Audio is synchronized realistic environmental effects only. No human voices, speech, murmurs, narration, singing, dialogue or music. No captions or overlays.",
+  "frames": [
+    {
+      "file": "UJ18-01-A.png",
+      "role": "first_frame",
+      "sha256": "5f2604fd5265c125962e15ba1f88b481e90c20799e3459c9aea1048715d9c860"
+    },
+    {
+      "file": "UJ18-01-B.png",
+      "role": "last_frame",
+      "sha256": "34cdd8a125abe7dac35c01a8fd744aa90c86f2cf04110ef0d6b5a87175ab68a2"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "id": "E01-P4-001",
+ "plik": "E01-P4-001_v3.mp3",
+ "plik_surowy": "E01-P4-001_v2_proba3.mp3",
+ "tekst_sceny": "To było moje.",
+ "postac": "VERA (G-VERA-P4)",
+ "glos": "jak E01-P4-001_v2 (ta sama surowa proba, ten sam glos i ustawienia)",
+ "ujecie": "UJ15-12, okno ust klipu 1,00-2,20 s (scena 13)",
+ "cel_ms": 1200,
+ "dlugosc_pliku_s": 1.23,
+ "LUFS_plik": -20.5,
+ "LUFS_cel": -20.5,
+ "true_peak_dBTP": -2.4,
+ "korekta": "obróbka bez nowego generowania: dluzsze, lagodne wygaszenie 240 ms (krzywa qsin, od 0,98 s) zamiast 80 ms, +5,4 dB, limiter, mp3 128 kb/s; poziom ostatnich 0,13 s ok. -45 dB zamiast mowy",
+ "kredyty_nowe": 0,
+ "kredyty_razem_serii_sc13": 104,
+ "licznik_konta": "pomiar z naglowkow odpowiedzi: 23+43+38 = 104; licznik konta w logu kosztow pokazuje 53597 przed i po wszystkich probach (nie odswiezyl sie); 53701 jest wyliczone, nie zmierzone",
+ "odsluch": "pomiar maszynowy; odsluch dykcji i szeptu przez czlowieka niewykonany",
+ "status": "po operatorze, niezatwierdzone; nie zmontowane do filmu"
+}

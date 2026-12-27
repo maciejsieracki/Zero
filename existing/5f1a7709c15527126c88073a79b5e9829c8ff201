@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-04",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 7,
+  "resolution": "480p",
+  "estimateUSD": 0.475668,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. Karolina, 19, stays seated. Keep her lips closed and eyes dry. 0–0.3 s breathe in. 0.3–1.3 s lift the one black phone in her RIGHT hand along a smooth continuous arc to her own visible RIGHT ear on the LEFT of the image. Keep the dark back facing camera and the earpiece physically touching her ear from 1.3 through 4.3 s. Listen silently, gaze down to screen right. A recorded announcement will be added from 1.50 to 3.90 s. Around 3.0–3.45 s brows draw together, swallow subtly. Pause until 4.3 s. Lower in the same hand to chest height by 5.0 s, thumb ends call, screen goes black. Lower to her right knee below frame by 5.4 s. Shoulders settle and gaze drops until 7 s. No hand swap, duplicate phone or moving lips. During both lift and lowering, the wrist, fingertips and phone travel together on a single eased arc, continuously advancing on each of the 24 frames per second. Rotate the rigid phone gradually with a steady grip and keep the near ear visible until contact. No sudden snap, no stepped triples, no sliding fingers or doubled edges.",
+  "frames": [
+    {
+      "file": "UJ17-04-A.png",
+      "role": "first_frame",
+      "sha256": "33ccd71f740a87a460ef3dedcb9a5be5389e73ab71524f7feb5bc89404441143"
+    }
+  ]
+}

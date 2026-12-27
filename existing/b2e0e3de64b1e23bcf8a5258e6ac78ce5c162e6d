@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-11",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. Four-second upward window view. Keep the glass, mullions, sill and pot immobile. Only clouds drift extremely slowly across the sky and leaves outside stir subtly. No people, reflections, birds or additional objects. The first frame is an immovable plate. Keep every window corner and vertical rail on the same pixel coordinates from first to last frame. No tilt, zoom, pull-back, tracking or parallax. Only clouds and distant leaf tips change within the panes.",
+  "frames": [
+    {
+      "file": "UJ17-11-A.png",
+      "role": "first_frame",
+      "sha256": "04c1d331b2ca20778ee1f81cdeef35b84b85bf0d1a5288edd05d28edc8ee8869"
+    }
+  ]
+}

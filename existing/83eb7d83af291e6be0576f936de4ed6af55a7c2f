@@ -1,0 +1,22 @@
+{
+  "id": "UJ18-14",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 5,
+  "resolution": "480p",
+  "estimateUSD": 0.339062,
+  "maxUSD": 0.4,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Match first and final images, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Dark-haired Marta in left profile types, stops. From 0.29 to 1s reach into right jacket pocket and draw one phone with right hand. Look briefly down at it until 2.21s. Return it to that same pocket and release by 3s. Resume typing with both hands and eyes on monitor. Continuous grip and realistic occlusion. Keys stop and resume in sync, soft pocket rustle, no ringtone or notification. Visual acting only, for separate dubbing. All lips at rest. No dialogue, mouthing or subtitles. Audio is synchronized realistic environmental effects only. No human voices, speech, murmurs, narration, singing, dialogue or music. No captions or overlays.",
+  "frames": [
+    {
+      "file": "UJ18-14-A.png",
+      "role": "first_frame",
+      "sha256": "8b98db204d00983e85dc503973f72162338f295b58ffc7bbd3384c59999088be"
+    },
+    {
+      "file": "UJ18-14-B.png",
+      "role": "last_frame",
+      "sha256": "0d29dedc517fe1dd310f55fa6e69dde7986e26762a68e716212521b837923bd8"
+    }
+  ]
+}

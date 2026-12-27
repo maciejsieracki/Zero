@@ -1,0 +1,20 @@
+{
+  "id": "UJ15-01",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27,
+  "prompt": "Locked camera. Keep exact illustrated style, face, clothing, furniture, props, light and geometry. No cuts, zoom, added text or logos. Vera is seated in right profile. 0-2 seconds: neutral gaze on laptop, subtle breathing. 2-2.5 seconds: only the near RIGHT index finger taps touchpad exactly once at 2.2s. Far left hand stays resting on desk. 2.5-3s chin slightly lifts, eyes scan up. 3-4s starts reading with very subtle brow tension. No typing. Lips closed. AUDIO: quiet rainy room ambience only, no voices, speech, narration, whispers or music.",
+  "frames": [
+    {
+      "file": "UJ15-01_START_f0000.png",
+      "sha256": "74d2cbf1f69a842b7e546702284ddad0430cae1ee2b124ad2fbb7e3e00c9d42c",
+      "role": "first_frame"
+    },
+    {
+      "file": "UJ15-01_KONIEC_f0095.png",
+      "sha256": "30b7c9c9913d937660def530ad68d3d348a9f25c860b05522fb670a4bae115d0",
+      "role": "last_frame"
+    }
+  ]
+}

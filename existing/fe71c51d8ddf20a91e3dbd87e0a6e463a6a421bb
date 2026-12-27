@@ -1,0 +1,20 @@
+{
+  "id": "UJ15-11",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27,
+  "prompt": "Locked camera. Keep exact illustrated style, face, clothing, furniture, props, light and geometry. No cuts, zoom, added text or logos. Focus on raindrops running down glass. Constant gentle rain. Distant Oslo skyline stays blurred. No people. AUDIO: quiet rainy room ambience only, no voices, speech, narration, whispers or music.",
+  "frames": [
+    {
+      "file": "UJ15-11_START_f1080.png",
+      "sha256": "5d13ecb276270d66976061de1391cf11f77c9244a5756b9c9a4717f6bcb21285",
+      "role": "first_frame"
+    },
+    {
+      "file": "UJ15-11_KONIEC_f1151.png",
+      "sha256": "5f1d4c2c6218719557ead66e73d17d87b97929c4eb5f609bdfdd5cf62d7fc1cd",
+      "role": "last_frame"
+    }
+  ]
+}

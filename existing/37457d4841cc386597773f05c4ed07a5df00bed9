@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-01",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. Full seated figure under the window. Keep Karolina, 19, in the same posture against the radiator. Her gaze stays down at the lit black phone lying face up on her right knee. Her hands and the device stay still. From 0 to 2 s her shoulders rise almost imperceptibly with shallow breathing. One slow blink around 2 s, then one gentle breath to 4 s. Dry eyes, lips closed. No chair or yellow sweater enters the frame.",
+  "frames": [
+    {
+      "file": "UJ17-01-A.png",
+      "role": "first_frame",
+      "sha256": "d39ff5efb2951d968025fb31e90623890e50ea32d564a7eea44b24cc0b1581ff"
+    }
+  ]
+}

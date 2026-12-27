@@ -1,0 +1,273 @@
+{
+ "plik": "media/audio_scen/E01/E01_SCENA12_dialog_v1.flac",
+ "mp3": "media/audio_scen/E01/E01_SCENA12_dialog_v1.mp3",
+ "dlugosc_s": 53.0833,
+ "suma_odcinkow_klipow_s": 53.0832,
+ "suma_klipow_generowanych_s": 73,
+ "mowa_plik_LUFS_stereo": -20.8,
+ "tp_flac_dBTP": -4.7,
+ "tp_mp3_dBTP": -5.0,
+ "rozmiar_B": [
+  1384519,
+  1275309
+ ],
+ "kwestie": [
+  {
+   "id": "E01-S09-001",
+   "postac": "KAROLINA",
+   "ujecie": "UJ16-02",
+   "tekst": "Michał mówi, że jego tata jest w szpitalu od wczoraj.",
+   "mowa_od_s": 6.5,
+   "mowa_do_s": 9.85,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -8.4,
+   "status": "aktualna"
+  },
+  {
+   "id": "E01-S09-002",
+   "postac": "KAROLINA",
+   "ujecie": "UJ16-04",
+   "tekst": "Mamo.",
+   "mowa_od_s": 18.5,
+   "mowa_do_s": 19.21,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -11.1,
+   "status": "aktualna"
+  },
+  {
+   "id": "E01-S09-003",
+   "postac": "MARTA",
+   "ujecie": "UJ16-05",
+   "tekst": "Słyszę.",
+   "mowa_od_s": 20.0,
+   "mowa_do_s": 20.73,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -8.3,
+   "status": "aktualna"
+  },
+  {
+   "id": "E01-S09-004",
+   "postac": "KAROLINA",
+   "ujecie": "UJ16-06",
+   "tekst": "Czy to jest...",
+   "mowa_od_s": 21.5,
+   "mowa_do_s": 22.69,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -5.1,
+   "status": "aktualna"
+  },
+  {
+   "id": "E01-S09-005",
+   "postac": "MARTA",
+   "ujecie": "UJ16-07",
+   "tekst": "Nie wiem jeszcze.",
+   "mowa_od_s": 23.458,
+   "mowa_do_s": 24.568,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -9.4,
+   "status": "czeka na odsluch wlasciciela (Q25, glos Marty)"
+  },
+  {
+   "id": "E01-S09-006",
+   "postac": "KAROLINA",
+   "ujecie": "UJ16-08",
+   "tekst": "On jest zdrowy. Ma gorączkę, ale powiedzieli, że to nie...",
+   "mowa_od_s": 30.458,
+   "mowa_do_s": 34.068,
+   "lufs_stereo": -22.0,
+   "cel": -22.0,
+   "tp_dBTP": -6.0,
+   "status": "aktualna"
+  },
+  {
+   "id": "E01-S09-007",
+   "postac": "MARTA",
+   "ujecie": "UJ16-09",
+   "tekst": "Karolina.",
+   "mowa_od_s": 34.833,
+   "mowa_do_s": 35.483,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -9.4,
+   "status": "aktualna"
+  },
+  {
+   "id": "E01-S09-008",
+   "postac": "KAROLINA",
+   "ujecie": "UJ16-10",
+   "tekst": "Co?",
+   "mowa_od_s": 36.25,
+   "mowa_do_s": 36.79,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -8.0,
+   "status": "czeka na odsluch wlasciciela (Q25; poczatek 0,08-0,27 s wyciety - STT slyszal w nim drugie \"Co?\")"
+  },
+  {
+   "id": "E01-S09-009",
+   "postac": "MARTA",
+   "ujecie": "UJ16-11",
+   "tekst": "Jedz.",
+   "mowa_od_s": 37.583,
+   "mowa_do_s": 38.213,
+   "lufs_stereo": -20.5,
+   "cel": -20.5,
+   "tp_dBTP": -4.7,
+   "status": "nowe nagranie (stary plik: STT \"Jest.\") - czeka na odsluch wlasciciela"
+  }
+ ],
+ "pary": [
+  {
+   "z": "E01-S09-002",
+   "do": "E01-S09-003",
+   "przerwa_s": 0.79
+  },
+  {
+   "z": "E01-S09-003",
+   "do": "E01-S09-004",
+   "przerwa_s": 0.77
+  },
+  {
+   "z": "E01-S09-004",
+   "do": "E01-S09-005",
+   "przerwa_s": 0.768
+  },
+  {
+   "z": "E01-S09-006",
+   "do": "E01-S09-007",
+   "przerwa_s": 0.765
+  },
+  {
+   "z": "E01-S09-007",
+   "do": "E01-S09-008",
+   "przerwa_s": 0.767
+  },
+  {
+   "z": "E01-S09-008",
+   "do": "E01-S09-009",
+   "przerwa_s": 0.793
+  }
+ ],
+ "przerwy_kolejne": [
+  {
+   "z": "E01-S09-001",
+   "do": "E01-S09-002",
+   "przerwa_s": 8.65
+  },
+  {
+   "z": "E01-S09-002",
+   "do": "E01-S09-003",
+   "przerwa_s": 0.79
+  },
+  {
+   "z": "E01-S09-003",
+   "do": "E01-S09-004",
+   "przerwa_s": 0.77
+  },
+  {
+   "z": "E01-S09-004",
+   "do": "E01-S09-005",
+   "przerwa_s": 0.768
+  },
+  {
+   "z": "E01-S09-005",
+   "do": "E01-S09-006",
+   "przerwa_s": 5.89
+  },
+  {
+   "z": "E01-S09-006",
+   "do": "E01-S09-007",
+   "przerwa_s": 0.765
+  },
+  {
+   "z": "E01-S09-007",
+   "do": "E01-S09-008",
+   "przerwa_s": 0.767
+  },
+  {
+   "z": "E01-S09-008",
+   "do": "E01-S09-009",
+   "przerwa_s": 0.793
+  }
+ ],
+ "granice_wklejek": [
+  {
+   "id": "E01-S09-001",
+   "ujecie": "UJ16-02",
+   "pierwsze_10ms_dBFS": -111.2,
+   "ostatnie_10ms_dBFS": -83.1,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-S09-002",
+   "ujecie": "UJ16-04",
+   "pierwsze_10ms_dBFS": -62.3,
+   "ostatnie_10ms_dBFS": -66.8,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-S09-003",
+   "ujecie": "UJ16-05",
+   "pierwsze_10ms_dBFS": -61.0,
+   "ostatnie_10ms_dBFS": -76.1,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-S09-004",
+   "ujecie": "UJ16-06",
+   "pierwsze_10ms_dBFS": -88.6,
+   "ostatnie_10ms_dBFS": -32.7,
+   "urwanie_w_pliku": true
+  },
+  {
+   "id": "E01-S09-005",
+   "ujecie": "UJ16-07",
+   "pierwsze_10ms_dBFS": -70.0,
+   "ostatnie_10ms_dBFS": -94.2,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-S09-006",
+   "ujecie": "UJ16-08",
+   "pierwsze_10ms_dBFS": -110.9,
+   "ostatnie_10ms_dBFS": -100.7,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-S09-007",
+   "ujecie": "UJ16-09",
+   "pierwsze_10ms_dBFS": -95.9,
+   "ostatnie_10ms_dBFS": -64.8,
+   "urwanie_w_pliku": true
+  },
+  {
+   "id": "E01-S09-008",
+   "ujecie": "UJ16-10",
+   "pierwsze_10ms_dBFS": -59.9,
+   "ostatnie_10ms_dBFS": -91.2,
+   "urwanie_w_pliku": false
+  },
+  {
+   "id": "E01-S09-009",
+   "ujecie": "UJ16-11",
+   "pierwsze_10ms_dBFS": -106.4,
+   "ostatnie_10ms_dBFS": -107.6,
+   "urwanie_w_pliku": false
+  }
+ ],
+ "kryteria": {
+  "mowa_plik_lufs_w_tolerancji": true,
+  "kwestie_na_celu_0_2LU": true,
+  "tp_flac_le_minus1": true,
+  "tp_mp3_le_minus1": true,
+  "dlugosc_rowna_sumie_odcinkow_klipow": true,
+  "pary_le_1s": true,
+  "granice_wklejek_ponizej_minus50_poza_urwaniem": true,
+  "rozmiar_ponizej_90MB": true
+ }
+}

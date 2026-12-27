@@ -1,0 +1,22 @@
+{
+  "id": "UJ18-09b",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.406315,
+  "maxUSD": 0.48,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Match first and final images, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Two women behind closed glass door, long ponytail Agnieszka leading, short dark bob Ela follows. Each secures one closed laptop under left arm throughout. At 1s Agnieszka depresses handle with right hand, pushes into room through 2.2s. She enters and holds door for Ela, handing over from 2.6 to 3.6s. Ela passes through, closes with right hand by 4.58s. Both turn left inside the room. One hinged door, solid contact. Soft latch, shoes on tiles, muted closer and final latch. Visual acting only, for separate dubbing. All lips at rest. No dialogue, mouthing or subtitles. Audio is synchronized realistic environmental effects only. No human voices, speech, murmurs, narration, singing, dialogue or music. No captions or overlays.",
+  "frames": [
+    {
+      "file": "UJ18-09b-A.png",
+      "role": "first_frame",
+      "sha256": "47f2dc890af615aa6895a468d51817bba7d6d403f0df8210167690dea6a81300"
+    },
+    {
+      "file": "UJ18-09b-B.png",
+      "role": "last_frame",
+      "sha256": "cb2148e491290efbb970548f6f4d809fbb2c6483100c8348f3fe0a9b324cd744"
+    }
+  ]
+}

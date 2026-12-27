@@ -1,0 +1,15 @@
+{
+  "id": "UJ17-10",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "prompt": "Animate on ones. Give moving parts new small evenly timed inbetweens every frame at 24fps, natural ease in/out. No held cels on moving parts, pose jumps, jitter, cuts, dissolves or reframing. Locked camera, fixed background, consistent illustrated style, no dialogue or generated text. Locked camera at seated eye level. Window grid, sill, radiator and wall absolutely fixed. Karolina, 19, initially standing with back to radiator, holding the single yellow sweater in both hands. 0–0.5 s pause. 0.5–2.5 s bend knees and slide down to sit on the FLOOR, feet grounded. Let her body move down within the fixed frame, never follow or tilt. 2.5–3.2 s hug sweater to chest, then look upward to screen right, lips closed. Phone stays on floor beside right hip. Never wear sweater or sit on radiator. Keep the camera completely locked to the window. Her shoulders descend in many evenly spaced increments as the knees bend below frame. Weight settles gradually with no sudden drop. Preserve both hands on the same sweater and keep its knitted folds responsive to the continuous descent. Hold the final embrace and lift her eyes slowly.",
+  "frames": [
+    {
+      "file": "UJ17-10-A.png",
+      "role": "first_frame",
+      "sha256": "559e18a21547eeaf3645a109712cc67ec074566627719447d913af8850827847"
+    }
+  ]
+}

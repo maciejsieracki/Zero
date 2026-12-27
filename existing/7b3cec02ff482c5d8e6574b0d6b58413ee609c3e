@@ -1,0 +1,28 @@
+{
+ "id": "E01-P4-001",
+ "plik": "E01-P4-001_v2.mp3",
+ "plik_surowy": "E01-P4-001_v2_proba3.mp3",
+ "tekst_sceny": "To było moje.",
+ "tekst_wyslany": "[whispering, very quiet, barely voiced, slow, heavy, drawn out, grieving] To było moje.",
+ "postac": "VERA (G-VERA-P4)",
+ "glos": "jak zatwierdzone nagrania Very (voice_id C8ZVSJxcymeT86xT429O, eleven_v4, stability 0.5, similarity_boost 0.75, language_code pl, mp3_44100_128, previous_text/next_text wg spec_tts_E01_brakujace.json)",
+ "ujecie": "UJ15-12, okno ust klipu 1,00-2,20 s (scena 13)",
+ "cel_ms": 1200,
+ "dlugosc_pliku_s": 1.2,
+ "dlugosc_mowy_ms": {"prog_-35dB": 990, "STT_scribe_slowa_s": "To 0,22-0,34; było 0,40-0,66; moje 0,78-1,14"},
+ "LUFS_surowy": -25.3,
+ "LUFS_plik": -20.5,
+ "LUFS_cel": -20.5,
+ "true_peak_dBTP": -2.0,
+ "korekta": "wygaszenie 80 ms na koncu (surowy plik uciety w srodku dzwieku), wzmocnienie +5,3 dB, limiter -1,6 dB, mp3 128 kb/s",
+ "proby": [
+  {"nr": 1, "znacznik": "[whispering, very quiet, barely voiced]", "mowa_ms": 810, "kredyty": 23, "wynik": "za krotka, odrzucona"},
+  {"nr": 2, "znacznik": "[whispering, very quiet, barely voiced, slow, unhurried, long pause after each word]", "mowa_ms": 940, "kredyty": 43, "wynik": "ucieta na koncu, odrzucona"},
+  {"nr": 3, "znacznik": "[whispering, very quiet, barely voiced, slow, heavy, drawn out, grieving]", "mowa_ms": 1010, "kredyty": 38, "wynik": "najblizsza celu, wybrana (koniec uciety, naprawiony wygaszeniem)"}
+ ],
+ "kredyty_razem": 104,
+ "kredyty_stt_kontrola": 0,
+ "licznik_konta_przed_po": [53597, 53701],
+ "odsluch": "pomiar maszynowy i transkrypcja STT (zgodna z tekstem); odsluch dykcji i szeptu przez czlowieka niewykonany",
+ "status": "po operatorze, niezatwierdzone; nie zmontowane do filmu"
+}

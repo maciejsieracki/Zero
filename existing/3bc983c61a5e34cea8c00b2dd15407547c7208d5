@@ -1,0 +1,20 @@
+{
+  "id": "UJ15-16",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.272,
+  "prompt": "Keep exact illustrated style, identity, geometry and lighting. No cuts, no added props, letters or text. No talking, no voice, no music. Locked camera, closeup of two hands. Hover until 0.5s, type with alternating fingers 0.5 to 1.8s. Pause until 2.4s. Type again 2.4 to 3.6s. One firm right index press at 3.6s then rest. Preserve individual fingers and rigid keyboard. Only key taps audible.",
+  "frames": [
+    {
+      "file": "UJ15-16_START_f0216.png",
+      "role": "first_frame",
+      "sha256": "dfb5faf9ac57a6aa18d6ac629b7785f67164fe31612500a6e35000ef9254b337"
+    },
+    {
+      "file": "UJ15-16_KONIEC_f0311.png",
+      "role": "last_frame",
+      "sha256": "155819eb3aab37805fd2545cdb5109de4153da581bd1a827a902ecbf2cebf326"
+    }
+  ]
+}
