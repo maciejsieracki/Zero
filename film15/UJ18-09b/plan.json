@@ -1,0 +1,22 @@
+{
+  "id": "UJ18-09b",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "maxUSD": 0.32,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Match first and final images, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Only seated dark-haired Marta is in view. She reaches below the bottom edge of frame, brings a single black mono headset up into view gripped by its headband, slips it onto her anatomical LEFT ear by 2.5s, placing the boom near the corner of her lips. In one continuous smooth movement swivel her chair and torso away from the desk towards the offscreen doorway by 4s as shown in the last frame. Her head stays level, absolutely no nodding. No other characters, no entry, no visible doorway or wall crossing, no speech, no music, no captions. Soft cloth and chair movement only.",
+  "frames": [
+    {
+      "file": "UJ18-09b-A.png",
+      "role": "first_frame",
+      "sha256": "691e3b6ff5ab49e2c49dc83d854574d894980c38f4b9ef14763e008e83c19d19"
+    },
+    {
+      "file": "UJ18-09b-B.png",
+      "role": "last_frame",
+      "sha256": "30059c231cb1a7f67413109736499231f4d54ceadf63f30c72cdab3f12f23171"
+    }
+  ]
+}
