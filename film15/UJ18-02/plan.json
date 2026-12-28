@@ -1,0 +1,27 @@
+{
+  "id": "UJ18-02",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "maxUSD": 0.32,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Begin as close as possible to Image 1 and finish as close as possible to Image 2, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Dark-haired Marta takes two natural steps from the right toward seated blonde Beata, reaching the chair at 1.50s. Start the question immediately as she arrives, no waiting behind her. At 1.55s Beata turns her head to her own left towards Marta, lifts both hands clear from the keyboard, settles both hands in her lap and swivels the whole chair and torso to face Marta, looking up at her by 2.95s. No nodding. Keys stop as hands lift. Synchronize lip shapes precisely to Polish Audio 1 including breaths and pauses. Only Marta standing on the right lip-syncs the following Polish phrases at the exact local times. Others silent. No lip motion outside those intervals, no subtitles. Natural Polish syllable timing, close lips briefly on m, b and p. Keep nose, cheeks and eyes stable. 1.505-2.485s: Gdzie jest Tomek? Reach pose B by 2.958s and stay there until the end. Use only the reference voice, unaltered in timing, wording, pitch and identity. Add realistic synchronized room and action effects underneath. No additional voices, extra speech, narration, singing, music or captions.",
+  "frames": [
+    {
+      "file": "UJ18-02-A.png",
+      "role": "reference_image",
+      "sha256": "12e72502956f7a66326a77b4ca91b752967ba75c44790063f09f69c6132acca0"
+    },
+    {
+      "file": "UJ18-02-B.png",
+      "role": "reference_image",
+      "sha256": "923ea38bacd855d3097defd3a699ab4332290443953f5b870199dcf8f76c9fc5"
+    }
+  ],
+  "audio": {
+    "file": "UJ18-02.wav",
+    "role": "reference_audio",
+    "sha256": "dd7eab04b388c7ad798be445bdd82600bd9332f84286c8d229b0662d9c6ec85f"
+  }
+}
