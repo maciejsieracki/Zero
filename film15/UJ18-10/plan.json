@@ -1,0 +1,27 @@
+{
+  "id": "UJ18-10",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 9,
+  "resolution": "480p",
+  "estimateUSD": 0.608073,
+  "maxUSD": 0.72,
+  "generate_audio": true,
+  "prompt": "One continuous illustrated shot in the same daylight dispatch room. Begin as close as possible to Image 1 and finish as close as possible to Image 2, preserving identity, furniture, layout and lighting. No cuts, morphs, duplicated props or new text. Preserve natural contact shadows, reflections and occlusions. Allow natural free movement between these endpoints, continuous weight, realistic momentum and eased contact at 24 fps. No held poses during motion. Fixed camera. Only seated dark-haired Marta. From first frame to 7.77 seconds she faces the same offscreen doorway speaking to two listeners outside frame. Maintain fixed head height, steady direct gaze, perfectly level chin, completely still head, no nodding before speech or during speech. Animate lips and blinks only while speaking. Keep the same headset on her anatomical LEFT ear and microphone boom securely fixed relative to her face, mouth visible. From 7.77 to 8.86s swivel whole chair and torso back to screen, bring hands to keyboard, resume work. Keep cup still. Soft keyboard taps at the very end only. Synchronize lip shapes precisely to Polish Audio 1 including breaths and pauses. Only Marta lip-syncs the following Polish phrases at the exact local times. Others silent. No lip motion outside those intervals, no subtitles. Natural Polish syllable timing, close lips briefly on m, b and p. Keep nose, cheeks and eyes stable. 1.498-2.078s: Agnieszka 2.268-3.648s: bierz er dziewiętnaście. 3.988-4.348s: Ela 4.598-5.518s: er dwadzieścia dwa. 5.978-7.768s: Loginy na karteczkach przy klawiaturach. Use only the reference voice, unaltered in timing, wording, pitch and identity. Add realistic synchronized room and action effects underneath. No additional voices, extra speech, narration, singing, music or captions.",
+  "frames": [
+    {
+      "file": "UJ18-10-A.png",
+      "role": "reference_image",
+      "sha256": "30059c231cb1a7f67413109736499231f4d54ceadf63f30c72cdab3f12f23171"
+    },
+    {
+      "file": "UJ18-10-B.png",
+      "role": "reference_image",
+      "sha256": "fb176a27bebf34f30be0c52a897c448f731ea297c77f95a17dec9188ad9004d3"
+    }
+  ],
+  "audio": {
+    "file": "UJ18-10.wav",
+    "role": "reference_audio",
+    "sha256": "e23ce47e8fbfac2a1c51272796a55b13063b0aaf7b465078372d9a2eb0abd2ff"
+  }
+}
