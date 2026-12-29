@@ -1,0 +1,52 @@
+{
+  "id": "UJ19-B",
+  "duration": 20,
+  "resolution": "480p",
+  "estimateUSD": 1.34785,
+  "maxUSD": 1.6,
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "frames": [
+    {
+      "role": "reference_image",
+      "file": "AGA_dzis34.jpg",
+      "sha256": "d4df30ef7f9fa794fef07f15c077b5fbd97de379517e09d30a755c8801cd20e4"
+    },
+    {
+      "role": "reference_image",
+      "file": "PAWEL_38.jpg",
+      "sha256": "0879c706a079067996b633ff00bb2bf744d9406b29983fb8aed654d940acb0fc"
+    },
+    {
+      "role": "reference_image",
+      "file": "W4.png",
+      "sha256": "417c1ce04a416a8aec0f05c10ee3a225e991758c972e1b7a19c42d758070d052"
+    },
+    {
+      "role": "reference_image",
+      "file": "W3.png",
+      "sha256": "ff685dde5e39828d27aa3cd71ddb751b27cedcf989ac6e2b95ed8374bbb51cd5"
+    },
+    {
+      "role": "reference_image",
+      "file": "W1.png",
+      "sha256": "f85f77d4388bcffde121d797b8ba01296da63a58e967921ede0806828cda2d52"
+    },
+    {
+      "role": "reference_image",
+      "file": "UJ19-01-START.png",
+      "sha256": "72f507a8c1b6a5f75ca1697f3119ab61bd0d90df554fded17d0597eda1918ca0"
+    },
+    {
+      "role": "reference_image",
+      "file": "UJ19-19-END.png",
+      "sha256": "5558a80329a44da609140d264deab6acef226af1d02ad54e0b59227e7054859a"
+    }
+  ],
+  "audio": {
+    "role": "reference_audio",
+    "file": "audio.wav",
+    "sha256": "24c68ac6eff40f44c0a30f5bdef405633afeb4cd27c1fe28fcd1c32ff175388d"
+  },
+  "generate_audio": true,
+  "prompt": "Context only: Warsaw ICU at night. Feverish Paweł apologizes for small things. His wife and doctor Aga stops his farewell, reassures him about the children and promises to stay. He keeps breathing. No phone, visitors or other staff. Never show death or an alarm.\nCinematic hand-drawn anime, 16:9, 24 fps. @Image 1 Aga and @Image 2 Paweł are identity sheets, not extra people. @Image 3, @Image 4 and @Image 5 are equipment wall, blank wall, window. @Image 6 ECG detail. @Image 7 sets layout and wardrobe. Paweł left looking right, one pillow, pale blue PATIENT gown only, never green scrubs, ECG lead on chest. Aga right looking left, seated in white coat with stethoscope. Her left hand holds his left on duvet throughout.\nAnimate ONLY the timed shots below. Straight cuts at local seconds, locked camera per shot, smooth restrained motion. Show only one face in singles. The ECG beats steadily once per second. No morphs, captions, text, music or additional voices. @Audio 1 is the sole Polish performance. Lip-sync only the named speaker to these exact words ONCE in the listed windows. Mouth still during breaths, pauses and listening. Never voice directions.\nBegin on Aga. His eyes stay open until the last shot.\n0–1.167s Aga close-up. Draw brows together, quietly interrupt. Aga 0.375–0.765s “Paweł.”\n1.167–2.5s Paweł waist-up. Eyes open. Brief weak question, slight lift. Paweł 1.542–2.062s “Co?”\n2.5–4.833s Aga waist-up. Measured refusal, no nod. Keep holding his hand. Aga 2.917–4.237s “Nie rób podsumowania.”\n4.833–7.833s Higher wide two-shot. Silence. He looks at her, then slowly shifts gaze to ceiling from 6.333 to 7.333s. Eyes open. She watches.\n7.833–12.625s Paweł chest-up. Gaze returns right by 8.833s. Ask softly about the girls. Wait. Paweł 9–10.23 / 10.44–10.65 / 10.79–12.18s “Dziewczynki są u twojej mamy sąsiadki?”\n12.625–15.917s Aga chest-up. Tiny nod with first word. Warm final sentence, then stop completely. Aga 13.042–13.422 / 13.842–14.482 / 14.782–15.702s “Tak. U Bożeny. Śpią już pewnie.”\n15.917–19.875s Paweł close-up. Exhale before speech. Only AFTER the word, lower eyelids from 18.125 to 19.125s. Stay closed. He breathes. Paweł 17.375–18.125s “Dobrze.”\nContinue quiet breathing in the short silent tail. No new action."
+}
