@@ -1,0 +1,60 @@
+name: ZERO SC17 Joanna R3
+on:
+  push:
+    branches: [sc17-joanna-r3-97ccf1]
+    paths: [.github/workflows/sc17-joanna-r3.yml]
+permissions: {}
+jobs:
+  record:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1 && github.event.forced == false && github.event.created == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Record Aga and Joanna 001 to 005
+        env:
+          ELEVEN: ${{ secrets.ELEVEN }}
+        run: |
+          python3 -I - <<'PY'
+          import http.client,json,os,pathlib
+          key=os.environ['ELEVEN'].strip()
+          if not key: raise SystemExit('Missing ElevenLabs secret')
+          out=pathlib.Path('out')
+          out.mkdir()
+          lines={'001': '[slow, quiet, weary, tender concern, restrained grief, steady breath] O której?', '002': '[very slowly, deeply bereaved, exhausted, quiet, steady breath] O czwartej czternaście.', '003': '[slow, hollow, exhausted by grief, gently asking] Ilu mamy nowych od północy?', '004': '[slow, subdued, exhausted, slight hesitation, quietly apologetic] Nie liczyłam.', '005': '[slowly, subdued, grieving, drained, soft and weary, almost pleading] Policz. I przygotuj drugie piętro — będziemy potrzebować miejsca.'}
+          if list(lines)!=['001', '002', '003', '004', '005'] or sum(map(len,lines.values()))!=457:raise SystemExit('Text guard')
+          enough=None
+          try:
+              c=http.client.HTTPSConnection('api.elevenlabs.io',timeout=15)
+              c.request('GET','/v1/user/subscription',headers={'xi-api-key':key})
+              r=c.getresponse()
+              if r.status==200:
+                  j=json.loads(r.read())
+                  enough=(int(j['character_limit'])-int(j['character_count']))>=457
+              c.close()
+          except Exception: pass
+          print('Credit check:',{True:'sufficient',False:'below conservative reserve',None:'unavailable'}[enough])
+          if enough is not True:raise SystemExit('HOLD reserve')
+          summary=[]
+          for i,text in lines.items():
+              voice='hq1SDzCP9HutY7Ea9PAW' if i in ('002','003','005') else 'NOWYzprzTwfZQqU76pBX'
+              data=dict(text=text,model_id='eleven_v4',language_code='pl',voice_settings=dict(stability=0.5,similarity_boost=0.75,speed=0.84 if i in ('001','004') else 0.79))
+              c=http.client.HTTPSConnection('api.elevenlabs.io',timeout=90)
+              c.request('POST','/v1/text-to-speech/'+voice+'?output_format=mp3_44100_128',json.dumps(data),{'xi-api-key':key,'Content-Type':'application/json'})
+              r=c.getresponse()
+              if r.status!=200 or not r.getheader('Content-Type','').startswith('audio/'): raise SystemExit('TTS status '+str(r.status))
+              audio=r.read()
+              if len(audio)<1024: raise SystemExit('Short audio')
+              (out/(i+'.mp3')).write_bytes(audio)
+              cost=r.getheader('character-cost','')
+              summary.append(dict(line=i,characters=len(text),cost=int(cost) if cost.isdigit() else None))
+              (out/'cost.json').write_text(json.dumps(summary))
+              print(i,summary[-1],flush=True)
+              c.close()
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: SC17-Joanna-R3
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
