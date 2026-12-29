@@ -1,0 +1,60 @@
+{
+  "id": "UJ20-B",
+  "duration": 27,
+  "resolution": "480p",
+  "estimateUSD": 1.8186175,
+  "maxUSD": 2.16,
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "frames": [
+    {
+      "role": "reference_image",
+      "file": "../obrazy/AGA_dzis34.jpg",
+      "sha256": "a04b3df14c848bf1938c7d8f40d5fe0c33818e79eba931a4a67451d20f5416d9"
+    },
+    {
+      "role": "reference_image",
+      "file": "../obrazy/JOANNA_40plus.jpg",
+      "sha256": "5e30a25cfed3c3e0bfb5ad99f2f7307f9a585e6c6b5e94da2feb07b641f00a14"
+    },
+    {
+      "role": "reference_image",
+      "file": "../obrazy/W1.png",
+      "sha256": "305e95a446194013727bc107e2ba86c804139166fe4efc17ce188797c71744e7"
+    },
+    {
+      "role": "reference_image",
+      "file": "../obrazy/W2.png",
+      "sha256": "57714a4aecd160575d712f19f027fef4a4f65cb2870cf2db3ad468f9b4a41872"
+    },
+    {
+      "role": "reference_image",
+      "file": "../obrazy/W3.png",
+      "sha256": "1009926a0491b38550f4843354612a6b056c127cc925835c78f53f9a45c0526f"
+    },
+    {
+      "role": "reference_image",
+      "file": "../obrazy/W4.png",
+      "sha256": "679319917dd93402ac4d9fccfa129b47365fd2754c075301379c93c86e608cb3"
+    },
+    {
+      "role": "reference_image",
+      "file": "../obrazy/UJ20-01-A.png",
+      "sha256": "90df2a42a8e07389f3efbdec14f7b62c7fca1e37e9266ffbcf0150e63045f708"
+    },
+    {
+      "role": "reference_image",
+      "file": "../obrazy/UJ20-11-B.png",
+      "sha256": "62c02f3e2cb29af0c0f638c9d62ef7b9267c2e5d092dad93925f35ce9aae58c2"
+    }
+  ],
+  "audio": {
+    "role": "reference_audio",
+    "file": "audio.wav",
+    "sha256": "ffb4093950a85fe7b270febba31da24de3e7ea4f37ff614bd53ca8153c888497"
+  },
+  "generate_audio": true,
+  "ratio": "16:9",
+  "omni_reference_task_type": "reference",
+  "watermark": false,
+  "prompt": "Match illustrated Polish hospital at dawn. @Image 1 = ONE Aga, doctor in white. @Image 2 = ONE Joanna in blue. Keep faces, hair, clothes, proportions. @Image 3 north, @Image 4 east bench wall, @Image 5 south, @Image 6 west windows. @Image 7 scene opening, @Image 8 scene ending. No collage, other people, physical contact or door movement. One linked three-seat bench: front view Aga right, Joanna middle, left empty.\nContext only: after Pawel dies at 04:14 Aga grieves, answers Joanna, regains control and returns to work. Animate ONLY shots below. Static cameras, hard cuts, natural continuous 24fps motion. Seated Aga slightly bowed, eyes DOWN, heavy tired eyelids, grief even at work. Subtle breathing and blinks. Neither woman nods or bobs her head. No wide eyes or camera gaze.\nSync only active lips to @Audio 1 Polish exactly. Close lips in pauses and when listening. No sob during speech, no extra voices, music, captions or lettering. Quiet room tone.\nPart B. Local seconds. Already seated after wiping tears. No replay of opening.\n0–5.125 Aga alone close-up. 3.042–4.162 and 4.252–4.892 “Ilu mamy nowych od północy?” Small pause. Downcast throughout, no chin lift, raised brows or glance at Joanna.\n5.125–7.5 Joanna alone looking right. 5.792–6.872 “Nie liczyłam.”\n7.5–15.292 Aga alone. 7.792–8.462 “Policz.” briefly glance left at Joanna with head still lowered. Eyes down again. 8.992–10.462 “I przygotuj drugie piętro” 10.832–12.502 “będziemy potrzebować miejsca.” Quiet resolve. Pause.\n15.292–19.292 Front wide, both. Aga leans forward 16.29 hands on knees, rises 16.89–17.89, straightens 18.49, turns in place toward screen right (south), no step. Joanna stays seated and follows with eyes.\n19.292–26.292 Cut forward 2.95m to full rear wide. Aga alone. East ward doors left, windows right, closed south double doors ahead, no end window. From 19.79 walk away steadily, soft footfalls. Do not look back. Match @Image 8 by 26.292 still 4.3m short of doors. Hold to 27.\n"
+}
