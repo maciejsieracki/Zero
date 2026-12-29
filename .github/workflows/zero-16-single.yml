@@ -1,0 +1,41 @@
+name: ZERO 16 UJ19-B SC16 test2
+on:
+  push:
+    branches: [film/zero-16-UJ19-B-test2]
+    paths: [.github/workflows/zero-16-single.yml]
+permissions:
+  contents: read
+jobs:
+  clip:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 42
+    steps:
+      - name: Fetch pinned inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for name in AGA_dzis34.jpg PAWEL_38.jpg W4.png W3.png W1.png UJ19-01-START.png UJ19-19-END.png audio.wav plan.json single.py; do
+            curl -fsS -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/film16/UJ19-B/$name?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > "$name"
+          done
+          echo 'd4df30ef7f9fa794fef07f15c077b5fbd97de379517e09d30a755c8801cd20e4  AGA_dzis34.jpg' | sha256sum -c
+          echo '0879c706a079067996b633ff00bb2bf744d9406b29983fb8aed654d940acb0fc  PAWEL_38.jpg' | sha256sum -c
+          echo '417c1ce04a416a8aec0f05c10ee3a225e991758c972e1b7a19c42d758070d052  W4.png' | sha256sum -c
+          echo 'ff685dde5e39828d27aa3cd71ddb751b27cedcf989ac6e2b95ed8374bbb51cd5  W3.png' | sha256sum -c
+          echo 'f85f77d4388bcffde121d797b8ba01296da63a58e967921ede0806828cda2d52  W1.png' | sha256sum -c
+          echo '72f507a8c1b6a5f75ca1697f3119ab61bd0d90df554fded17d0597eda1918ca0  UJ19-01-START.png' | sha256sum -c
+          echo '5558a80329a44da609140d264deab6acef226af1d02ad54e0b59227e7054859a  UJ19-19-END.png' | sha256sum -c
+          echo '24c68ac6eff40f44c0a30f5bdef405633afeb4cd27c1fe28fcd1c32ff175388d  audio.wav' | sha256sum -c
+          echo 'c4f313f52409d25b654e53e2029090d2d44637cac630622d96da5b79a51b0915  plan.json' | sha256sum -c
+          echo '5bdc2db24665f77fcb0f73f3d54821b3ab1a5f5a58e6913d01f74b14fdd7ccf8  single.py' | sha256sum -c
+      - name: Generate one clip
+        env:
+          BYTEPLUS: ${{ secrets.BYTEPLUS }}
+        run: python3 single.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: UJ19-B-test2
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
