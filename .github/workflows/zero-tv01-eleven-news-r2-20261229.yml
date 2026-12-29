@@ -1,0 +1,202 @@
+name: ZERO TV01 P2 news R2 one-shot encrypted ElevenLabs audio
+on:
+  push:
+    branches: [zero-tv01-eleven-news-r2-20261229-2116-51493021]
+    paths: [.github/workflows/zero-tv01-eleven-news-r2-20261229.yml]
+permissions: {}
+jobs:
+  record:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Five fixed cues, preflight credits and no overage, encrypt audio
+        env:
+          ELEVEN: ${{ secrets.ELEVEN }}
+        shell: bash
+        run: |
+          set +x
+          umask 077
+          cat > "${RUNNER_TEMP}/tts-cert.pem" <<'CERT'
+          -----BEGIN CERTIFICATE-----
+          MIIETzCCAregAwIBAgIULluMOBpUv9PMVu4nclFy1V7hXaMwDQYJKoZIhvcNAQEL
+          BQAwNzE1MDMGA1UEAwwsWkVSTyBUVjAxIG5ldyBpbnRlcnByZXRhdGlvbiBlbmNy
+          eXB0ZWQgYXVkaW8wHhcNMjYxMjI5MjExNzE0WhcNMjcwMTAxMjExNzE0WjA3MTUw
+          MwYDVQQDDCxaRVJPIFRWMDEgbmV3IGludGVycHJldGF0aW9uIGVuY3J5cHRlZCBh
+          dWRpbzCCAaIwDQYJKoZIhvcNAQEBBQADggGPADCCAYoCggGBAK/XnLSF7tQz/3PS
+          cIhr4fXmnXIfIGxyjuNC09w9BwIDEUB/wgN2k2CKnzHEs38dzFvl/6TUWcIBs0dt
+          0BvtyJ0nM/y2DFztWocSRjKaRcl3Yf2pm7ERNPXk/SlmIrH+qkbyULtKkGV5c2l4
+          kTNzkwz6fnziiKF1gWdpQKglNuLVppW311hmLbaKDbn7mcHbgBURABqkAmMAjFkV
+          UcmWmUAsydgw1ThuppChrRrAj8PxaUakrSfiyk3DGkulzuky4dQ5ndjYXuazt8cS
+          wUNnIwPpUDWo9RnFLEK4WKt1nQIZEMxtrU7S3mAv/ASYzBS241K21feAy97zUj8y
+          TZHpHxWHsFM/mtuZ7JOdnpgDrUROs0F4XtLEv9SqDZIjNuUC98s89gIvY76ExYP4
+          nm1sw8v2fM63WYDJae1IWlQUkZmVeHqW/n1BRpwU3x3s5vClNtBukhtGON0yMv/Z
+          gOq8aZB7C0GT/ZLLfQnQCtjOkUed9yQxxsCPFtz6V9s3xe74/QIDAQABo1MwUTAd
+          BgNVHQ4EFgQUFHfET51wjPhcLsXJoi0l2MWTSiUwHwYDVR0jBBgwFoAUFHfET51w
+          jPhcLsXJoi0l2MWTSiUwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOC
+          AYEAT6y0prGzEtkw3FMpEZ2AGkaW+BhYWdIPas+HX494EDU8V59KyUPVAfeOfjBH
+          ikJVTqOdCWZMrc5D1B4Fb8Hma1Z8uPAqXVc0bGQWo/itT7p7hdWIMeCmh3f9k8y2
+          Qsog6361kcRiMRLvDGGN3wD2BtHgkaAF5R9yvKkKKECuRASFamWnV4hoiety8B3N
+          Gj2fyR2luwhfZBefOSf07Z2GLOSLba3dR+d5X0p0JYkj/bE7cyrWvCqG+w39HNLr
+          l5yznvp4Iwa7IySEH+rSqhY5bg8YVUs0yQNKn7dMSEdepKATB3wSoX7Qo+dBk2Jx
+          IiwPe7o8UPmL4GcvMLJ0jUBi7JfUDkAmMB1fWL6kqi6NkhV8OdMG0mgpPUx5uXCh
+          RyglYl4GUJkCt74KJw7oXAWHmAocGUR2C/FTpWURN6W/RIWocT7T5PUAUElLzGoZ
+          OTKfGxyOUNmRIlXgjglUCS6Sksss0qUEmde6OjjRkTZgoWT6SGgR28u7UMZ//OdX
+          Gxlx
+          -----END CERTIFICATE-----
+          CERT
+          python3 -I - <<'PYTHON'
+          import datetime,hashlib,http.client,io,json,os,re,subprocess,urllib.parse,zipfile
+          from pathlib import Path
+          PLAN = json.loads('{"schema":"ZERO-TV01-P2-ELEVEN-R2","source_card_sha256":"f55b812aef81e16cee45eba608e2f3804b99c0eeccaa51422ea31d4497c04483","voice_name":"Matilda - Knowledgable, Professional","voice_id_sha256":"f5b329fb06fca9f98a0b449c48e3e289f7a7ccbadc60f4b76bbc4cd2898447cf","model_id":"eleven_v4","language_code":"pl","voice_settings":{"stability":0.5,"similarity_boost":0.75},"output_format":"mp3_44100_128","credits_estimate":664,"budget_hard":700,"estimated_utf8_bytes":696,"cues":[{"id":"TV01-PREZ-01","text":"Dzień dobry Państwu. Od dziś zawieszamy emisję większości naszych programów.","tts":"[brisk firm newsreader, clear Polish, short pause] Dzień dobry Państwu. Od dziś zawieszamy emisję większości naszych programów.","window_s":[5.1,10.4],"on_camera":true,"codepoints":127,"utf8_bytes":134},{"id":"TV01-PREZ-02","text":"Będziemy nadawać tylko jedno wydanie wiadomości na dobę.","tts":"[brisk firm newsreader, clear Polish, short pause] Będziemy nadawać tylko jedno wydanie wiadomości na dobę.","window_s":[10.65,14.4],"on_camera":true,"codepoints":107,"utf8_bytes":111},{"id":"TV01-PREZ-03","text":"Nie jesteśmy w stanie obsadzić wszystkich stanowisk w związku z niedyspozycją mężczyzn, którzy stanowili osiemdziesiąt pięć procent obsługi technicznej.","tts":"[brisk firm newsreader, clear Polish, short pause] Nie jesteśmy w stanie obsadzić wszystkich stanowisk w związku z niedyspozycją mężczyzn, którzy stanowili osiemdziesiąt pięć procent obsługi technicznej.","window_s":[14.65,23.1],"on_camera":false,"codepoints":203,"utf8_bytes":214},{"id":"TV01-PREZ-04","text":"Zatrudniamy półtora tysiąca osób. Dziś do pracy przyszło zaledwie trzech mężczyzn.","tts":"[brisk firm newsreader, clear Polish, short pause] Zatrudniamy półtora tysiąca osób. Dziś do pracy przyszło zaledwie trzech mężczyzn.","window_s":[23.35,29.3],"on_camera":true,"codepoints":133,"utf8_bytes":141},{"id":"TV01-PREZ-05","text":"A teraz najważniejsze informacje ze świata.","tts":"[brisk firm newsreader, clear Polish, short pause] A teraz najważniejsze informacje ze świata.","window_s":[29.55,33.2],"on_camera":true,"codepoints":94,"utf8_bytes":96}],"prior_reconciliation":{"request_hashes":["8874227f8c2ff92d4e269dcf0db1b0bb662d76c1f2fd631ecae2b1135926afa3","9436412edb9a1c8f99ab44f73d36f3aec9d47fb3b7c74a815bdd3df0f10d02d6","d04fba629aacf3a794eda2f469a6bd497572a269a525a3f4c3b5215d7b27f541","86fd77b5fed5d5c90def1092a0f1c3bb08aa511706feb39e8d8ceee424d911a1","6dc0e7f767dfc3223a86643f9faa237b4d5669e464a6c69d2e57d79d47f62c02"],"ledger_commitment_sha256":"195bcc39cd8f07c5c4ff5b323d35dd11f36b65c4ba687ede485c046766031ff6","date_after_unix":1798577730,"date_before_unix":1798577863,"require_contiguous":true}}')
+          LIMIT=700
+          key=os.environ.get("ELEVEN","").strip()
+          now=lambda:datetime.datetime.now(datetime.timezone.utc).isoformat()
+          report={"schema":"ZERO-TV01-P2-ELEVEN-R2-RESULT","started_utc":now(),"status":"BLOCK_PREFLIGHT","calls":[],"plan_sha256":"2b07c33e22d44027e92defaa65c54bb0b5b5fd3c12c3c1de840a1009e3ced28f"}
+          files={}
+          def request(method,path,body=None):
+              c=http.client.HTTPSConnection("api.elevenlabs.io",timeout=75 if method=="POST" else 20)
+              try:
+                  headers={"xi-api-key":key,"Accept":"audio/mpeg" if method=="POST" else "application/json"}
+                  if body is not None: headers["Content-Type"]="application/json"
+                  c.request(method,path,body=body,headers=headers)
+                  r=c.getresponse()
+                  raw=r.read(8*1024*1024+1)
+                  return {"http":r.status,"content_type":r.getheader("Content-Type",""),"character_cost":r.getheader("character-cost"),"request_id":r.getheader("request-id")},raw if len(raw)<=8*1024*1024 else None
+              except Exception:
+                  return {"status":"UNKNOWN_TRANSPORT_OR_RESPONSE"},None
+              finally:
+                  c.close()
+          def get(path):
+              meta,raw=request("GET",path)
+              if meta.get("http")!=200 or raw is None: return meta,None
+              try: return meta,json.loads(raw)
+              except Exception: return {"status":"UNKNOWN_PARSE"},None
+          def sub_summary(obj):
+              if not isinstance(obj,dict): return None
+              fields=("tier","status","character_count","character_limit","can_extend_character_limit","max_credit_limit_extension")
+              return {k:obj.get(k) for k in fields}
+          def remaining(obj):
+              if not isinstance(obj,dict):return -1
+              n=obj.get("character_count"); cap=obj.get("character_limit")
+              return cap-n if type(n) is int and type(cap) is int else -1
+          def no_overage(obj):
+              return isinstance(obj,dict) and obj.get("status")=="active" and obj.get("can_extend_character_limit") is False and type(obj.get("max_credit_limit_extension")) is int and obj["max_credit_limit_extension"]==0
+          def main():
+              global report
+              cues=PLAN["cues"]
+              chars=sum(len(x["tts"]) for x in cues)
+              bcount=sum(len(x["tts"].encode("utf-8")) for x in cues)
+              if not key:
+                  report["reason"]="secret_unavailable";return
+              if not (len(cues)==5 and len(set(x["id"] for x in cues))==5 and chars==PLAN["credits_estimate"] and bcount==PLAN["estimated_utf8_bytes"] and bcount<=LIMIT==PLAN["budget_hard"] and PLAN["model_id"]=="eleven_v4" and PLAN["language_code"]=="pl" and PLAN["voice_settings"]=={"stability":0.5,"similarity_boost":0.75}):
+                  report["reason"]="plan_validation_failed";return
+              report["expected_credits"]=chars;report["hard_cap"]=LIMIT
+              meta,sub=get("/v1/user/subscription")
+              report["sub_before_status"]=meta;report["sub_before"]=sub_summary(sub)
+              if not no_overage(sub) or remaining(sub)<LIMIT:
+                  report["reason"]="insufficient_included_balance_or_overage_setting";return
+              vm,vs=get("/v2/voices?page_size=100")
+              report["voice_status"]=vm
+              found=[v for v in (vs.get("voices",[]) if isinstance(vs,dict) else []) if isinstance(v,dict) and v.get("name")==PLAN["voice_name"] and v.get("category")=="premade" and isinstance(v.get("voice_id"),str) and hashlib.sha256(v["voice_id"].encode()).hexdigest()==PLAN["voice_id_sha256"]]
+              if len(found)!=1:
+                  report["reason"]="exact_voice_unavailable";return
+              voice=found[0]["voice_id"]
+              if not re.fullmatch(r"[A-Za-z0-9]{20}",voice):
+                  report["reason"]="voice_id_format";return
+              report["voice_name"]=PLAN["voice_name"]
+              # The previous run is UNRECONCILED. Verify the provider's exact request ledger
+              # prior to any POST, without embedding old account balances or raw request IDs.
+              prior=PLAN["prior_reconciliation"]
+              query=urllib.parse.urlencode({"page_size":100,"source":"TTS","voice_id":voice,"date_after_unix":prior["date_after_unix"],"date_before_unix":prior["date_before_unix"]})
+              hm,hist=get("/v1/history?"+query)
+              report["prior_history_status"]={"http":hm.get("http"),"status":hm.get("status")}
+              expected=prior["request_hashes"]
+              rows={}
+              if isinstance(hist,dict) and isinstance(hist.get("history"),list):
+                  for v in hist["history"]:
+                      if not isinstance(v,dict) or not isinstance(v.get("request_id"),str):continue
+                      h=hashlib.sha256(v["request_id"].encode()).hexdigest()
+                      if h in expected:rows.setdefault(h,[]).append(v)
+              if len(expected)!=5 or len(set(expected))!=5 or any(len(rows.get(h,[]))!=1 for h in expected):
+                  report["reason"]="prior_history_missing_or_ambiguous";return
+              ordered=[rows[h][0] for h in expected]
+              pairs=[(v.get("character_count_change_from"),v.get("character_count_change_to")) for v in ordered]
+              if any(type(a) is not int or type(b) is not int or b<a for a,b in pairs) or any(pairs[i][1]!=pairs[i+1][0] for i in range(4)):
+                  report["reason"]="prior_ledger_noncontiguous_or_invalid";return
+              proof={"request_ids":[v["request_id"] for v in ordered],"costs":[b-a for a,b in pairs],"before_count":pairs[0][0],"after_expected_count":pairs[-1][1]}
+              commitment=hashlib.sha256(json.dumps(proof,sort_keys=True,separators=(",",":")).encode()).hexdigest()
+              if commitment!=prior["ledger_commitment_sha256"]:
+                  report["reason"]="prior_ledger_commitment_mismatch";return
+              if sub["character_count"]<pairs[-1][1]:
+                  report["reason"]="prior_snapshot_still_stale";return
+              report["prior_reconciled"]=True
+              report["prior_credits_confirmed"]=sum(proof["costs"])
+              report["prior_snapshot_extra_usage"]=sub["character_count"]-pairs[-1][1]
+              used=0
+              report["status"]="PARTIAL_OR_UNKNOWN"
+              for e in cues:
+                  # Fixed order; one POST for each exact approved cue; no retries.
+                  estimate=len(e["tts"])
+                  if used+len(e["tts"].encode("utf-8"))>LIMIT:
+                      report["reason"]="hard_cap_before_next";break
+                  payload=json.dumps({"text":e["tts"],"model_id":PLAN["model_id"],"language_code":PLAN["language_code"],"voice_settings":PLAN["voice_settings"]},ensure_ascii=False).encode()
+                  entry={"id":e["id"],"started_utc":now(),"estimated_credits":estimate}
+                  report["calls"].append(entry)
+                  path="/v1/text-to-speech/"+voice+"?output_format=mp3_44100_128"
+                  meta,raw=request("POST",path,payload)
+                  entry["response"]=meta
+                  raw_cost=meta.get("character_cost")
+                  actual=int(raw_cost) if isinstance(raw_cost,str) and raw_cost.isdigit() else None
+                  entry["actual_credits_header"]=actual
+                  
+                  # Check transport/content. Any ambiguity stops the entire remaining queue.
+                  if meta.get("http")!=200 or raw is None or len(raw)<1024 or not (raw.startswith(b"ID3") or raw[0]==255 and raw[1]&224==224):
+                      entry["status"]="UNKNOWN_OR_FAILED_STOP";report["reason"]="stop_after_nonconfirmed_response";break
+                  name=e["id"]+".mp3"
+                  files[name]=raw;entry["status"]="AUDIO_RECEIVED";entry["sha256"]=hashlib.sha256(raw).hexdigest();entry["bytes"]=len(raw)
+                  if actual is None:
+                      report["status"]="STOP_UNKNOWN_COST"
+                      report["reason"]="confirmed_audio_preserved_missing_character_cost";break
+                  used+=actual
+                  if actual>len(e["tts"].encode("utf-8")) or used>LIMIT:
+                      report["status"]="STOP_COST_ANOMALY"
+                      report["reason"]="actual_credit_exceeds_conservative_bound";break
+              report["known_reported_credits"]=used
+              complete=(len(files)==5 and len(report["calls"])==5 and all(c.get("actual_credits_header") is not None for c in report["calls"]) and report["status"]=="PARTIAL_OR_UNKNOWN" and used<=LIMIT)
+              # Independent read-only after snapshot, no second POST/retry. Do not retry if missing.
+              am,after=get("/v1/user/subscription")
+              report["sub_after_status"]=am;report["sub_after"]=sub_summary(after)
+              delta=remaining(sub)-remaining(after) if remaining(after)>=0 else None
+              report["observed_account_delta"]=delta
+              if complete:
+                  if no_overage(after) and sub.get("character_limit")==after.get("character_limit") and delta==used:
+                      report["status"]="FIVE_AUDIO_RECEIVED_AND_RECONCILED"
+                  else:
+                      report["status"]="FIVE_AUDIO_RECEIVED_UNRECONCILED"
+                      report["reason"]="missing_or_inconsistent_post_snapshot"
+          try:main()
+          except Exception:
+              report["status"]="PARTIAL_OR_UNKNOWN";report["reason"]="unexpected_exception_stop"
+          report["finished_utc"]=now()
+          # Build plaintext zip only inside memory, encrypt AES-256-GCM + RSA-OAEP.
+          buf=io.BytesIO()
+          with zipfile.ZipFile(buf,"w",compression=zipfile.ZIP_DEFLATED) as z:
+              z.writestr("PRIVATE-result.json",json.dumps(report,ensure_ascii=False,indent=2))
+              for n,b in files.items():z.writestr(n,b)
+          target=Path(os.environ["RUNNER_TEMP"])/"zero-tv01-eleven-news-r2.cms"
+          cert=Path(os.environ["RUNNER_TEMP"])/"tts-cert.pem"
+          cmd=["openssl","cms","-encrypt","-binary","-aes-256-gcm","-outform","DER","-out",str(target),"-recip",str(cert),"-keyopt","rsa_padding_mode:oaep","-keyopt","rsa_oaep_md:sha256"]
+          try:
+              p=subprocess.run(cmd,input=buf.getvalue(),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=25,check=False)
+              if p.returncode!=0 or not target.is_file():raise RuntimeError()
+          except Exception:raise SystemExit("Encrypted output unavailable; do not retry")
+          print("Encrypted result ready; check private result status, do not rerun")
+          PYTHON
+      - name: Ciphertext only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: zero-tv01-eleven-news-r2-ciphertext
+          path: ${{ runner.temp }}/zero-tv01-eleven-news-r2.cms
+          if-no-files-found: error
+          retention-days: 1
