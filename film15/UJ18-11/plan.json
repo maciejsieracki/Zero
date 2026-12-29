@@ -1,0 +1,17 @@
+{
+  "id": "UJ18-11",
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "duration": 6,
+  "resolution": "480p",
+  "estimateUSD": 0.406315,
+  "maxUSD": 0.48,
+  "generate_audio": true,
+  "prompt": "Single locked-off six second animated shot from behind, identical composition and perspective to first frame. Absolutely static camera. Treat the entire illustrated room and desks as a fixed background plate. Preserve the same FOUR foreground monitors with identical widths, bezels, stands and positions, THREE stationary desk phones identical in width, size and position, two keyboards, paper, drawer cabinets under the desks already fully present from frame one. Keep every rear row chair, monitor, operator, map, window and plant in the exact same place, visible whenever not physically occluded. Nothing grows, slides, changes shape or disappears. Only the two women, their own foreground chairs and mice move. Smooth continuous 24fps natural weight shifts, no skips. Left woman in blue ponytail reaches right hand to her own chair back to her right immediately, draws chair slightly out and left behind her, bends knees and sits at 2.4s. Right woman with black bob waits briefly then begins reaching at 1.4s for her own chair back to her right, pulls it into place and sits at 4.2s. Each rolls in slightly after sitting, reaches right hand forward onto her own mouse, makes small mouse movements and one click. Both finish seated looking at their own pair of screens with backs to camera. Hands empty at start. No typing, no laptops, no synchronized movements, no added objects, no camera motion or cuts. Only quiet room ambience, staggered caster rolls, chair creaks and mouse clicks on contact. No speech, voices or music.",
+  "frames": [
+    {
+      "file": "UJ18-11-A.png",
+      "role": "first_frame",
+      "sha256": "c7ac29a293331e12f7395707bd8f651492ff326ac121ce4669be4cfea285a811"
+    }
+  ]
+}
