@@ -1,0 +1,59 @@
+name: ZERO SC17 Aga R2 002
+on:
+  push:
+    branches: [sc17-aga-r2-002-b1529d]
+    paths: [.github/workflows/sc17-aga-r2-002.yml]
+permissions: {}
+jobs:
+  record:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1 && github.event.forced == false && github.event.created == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Record one Polish line 002
+        env:
+          ELEVEN: ${{ secrets.ELEVEN }}
+        run: |
+          python3 -I - <<'PY'
+          import http.client,json,os,pathlib
+          key=os.environ['ELEVEN'].strip()
+          if not key: raise SystemExit('Missing ElevenLabs secret')
+          out=pathlib.Path('out')
+          out.mkdir()
+          lines={'002': '[sobs quietly] [shaky inhale] [pause] [softly, voice trembling with grief, holding back tears] O czwartej czternaście.'}
+          if list(lines)!=['002'] or sum(map(len,lines.values()))!=118:raise SystemExit('Text guard')
+          enough=None
+          try:
+              c=http.client.HTTPSConnection('api.elevenlabs.io',timeout=15)
+              c.request('GET','/v1/user/subscription',headers={'xi-api-key':key})
+              r=c.getresponse()
+              if r.status==200:
+                  j=json.loads(r.read())
+                  enough=(int(j['character_limit'])-int(j['character_count']))>=len(lines['002'])
+              c.close()
+          except Exception: pass
+          print('Credit check:',{True:'sufficient',False:'below conservative reserve',None:'unavailable'}[enough])
+          if enough is False:raise SystemExit('HOLD reserve')
+          summary=[]
+          for i,text in lines.items():
+              data=dict(text=text,model_id='eleven_v4',language_code='pl',voice_settings=dict(stability=0.5,similarity_boost=0.75,speed=0.90))
+              c=http.client.HTTPSConnection('api.elevenlabs.io',timeout=90)
+              c.request('POST','/v1/text-to-speech/hq1SDzCP9HutY7Ea9PAW?output_format=mp3_44100_128',json.dumps(data),{'xi-api-key':key,'Content-Type':'application/json'})
+              r=c.getresponse()
+              if r.status!=200 or not r.getheader('Content-Type','').startswith('audio/'): raise SystemExit('TTS status '+str(r.status))
+              audio=r.read()
+              if len(audio)<1024: raise SystemExit('Short audio')
+              (out/(i+'.mp3')).write_bytes(audio)
+              cost=r.getheader('character-cost','')
+              summary.append(dict(line=i,characters=len(text),cost=int(cost) if cost.isdigit() else None))
+              (out/'cost.json').write_text(json.dumps(summary))
+              print(i,summary[-1],flush=True)
+              c.close()
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: SC17-Aga-R2-002
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
