@@ -1,0 +1,57 @@
+name: SC16 B lookup
+on:
+  push:
+    branches: [film/zero-16-UJ19-B-lookup1]
+    paths: [.github/workflows/zero-16-lookup.yml]
+permissions:
+  contents: read
+jobs:
+  lookup:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Match
+        env:
+          BYTEPLUS: ${{ secrets.BYTEPLUS }}
+        shell: python
+        run: |
+          import os,http.client,json,urllib.request,hashlib,datetime,sys
+          from pathlib import Path
+          def main():
+           c=http.client.HTTPSConnection('ark.ap-southeast.bytepluses.com',timeout=40)
+           c.request('GET','/api/v3/contents/generations/tasks?page_size=20&page_num=1',headers={'Authorization':'Bearer '+os.environ['BYTEPLUS']})
+           r=c.getresponse()
+           if r.status!=200:print('GET refused',r.status);return 1
+           j=json.loads(r.read()); model='dreamina-seedance-2-5-flash-261115'
+           start=int(datetime.datetime.fromisoformat('2026-12-29T12:46:42+00:00').timestamp())
+           items=j['items']
+           matches=[x for x in items if start<=int(x['created_at'])<=start+122 and x['model']==model]
+           if len(matches)==0:
+            print('SC16 B no match' if len(items)==j['total'] else 'SC16 B no match in first page, coverage not guaranteed')
+            return 0
+           if len(matches)!=1:print('SC16 B ambiguous');return 0
+           x=matches[0]
+           if x.get('duration')!=20 or x.get('resolution')!='480p' or x.get('ratio')!='16:9' or x.get('framespersecond')!=24 or x.get('generate_audio') is False:print('SC16 B no exact confirmation');return 0
+           if x['status']!='succeeded':print('SC16 B not succeeded');return 0
+           url=x['content']['video_url']
+           if not url.startswith('https://'):return 1
+           with urllib.request.urlopen(url,timeout=100) as response:data=response.read()
+           if data[4:8]!=b'ftyp':return 1
+           info={k:x.get(k) for k in ('id','status','usage','duration','resolution','model','framespersecond')}
+           info['sha256']=hashlib.sha256(data).hexdigest()
+           Path('out').mkdir()
+           Path('out/UJ19-B.mp4').write_bytes(data)
+           Path('out/result.json').write_text(json.dumps(info))
+           print('SC16 B exact candidate')
+           return 0
+          try:code=main()
+          except Exception:print('SC16 B lookup error');code=1
+          sys.exit(code)
+
+      - uses: actions/upload-artifact@v4
+        if: hashFiles('out/result.json') != ''
+        with:
+          name: UJ19-B-readonly
+          path: out/
+          retention-days: 1
