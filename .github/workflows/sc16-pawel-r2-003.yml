@@ -1,0 +1,47 @@
+name: ZERO SC16 Pawel R2 003
+on:
+  push:
+    branches: [sc16-pawel-r2-003-d0a8c1]
+    paths: [.github/workflows/sc16-pawel-r2-003.yml]
+permissions: {}
+jobs:
+  record:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1 && github.event.forced == false && github.event.created == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Record one Polish line 003
+        env:
+          ELEVEN: ${{ secrets.ELEVEN }}
+        run: |
+          python3 -I - <<'PY'
+          import http.client,json,os,pathlib
+          key=os.environ['ELEVEN'].strip()
+          if not key: raise SystemExit('Missing ElevenLabs secret')
+          out=pathlib.Path('out')
+          out.mkdir()
+          lines={'003': '[very slowly, fading strength, shallow breaths between words, exhausted near whisper] Miałaś rację, [weak breath] że ta kuchnia jest za mała.'}
+          if list(lines)!=['003'] or sum(map(len,lines.values()))!=141:raise SystemExit('Text guard')
+          summary=[]
+          for i,text in lines.items():
+              data=dict(text=text,model_id='eleven_v4',language_code='pl',voice_settings=dict(stability=0.5,similarity_boost=0.75,speed=0.83))
+              c=http.client.HTTPSConnection('api.elevenlabs.io',timeout=90)
+              c.request('POST','/v1/text-to-speech/ihTsqWCgsTDbANOCuZD2?output_format=mp3_44100_128',json.dumps(data),{'xi-api-key':key,'Content-Type':'application/json'})
+              r=c.getresponse()
+              if r.status!=200 or not r.getheader('Content-Type','').startswith('audio/'): raise SystemExit('TTS status '+str(r.status))
+              audio=r.read()
+              if len(audio)<1024: raise SystemExit('Short audio')
+              (out/(i+'.mp3')).write_bytes(audio)
+              cost=r.getheader('character-cost','')
+              summary.append(dict(line=i,characters=len(text),cost=int(cost) if cost.isdigit() else None))
+              (out/'cost.json').write_text(json.dumps(summary))
+              print(i,summary[-1],flush=True)
+              c.close()
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: SC16-Pawel-R2-003
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
