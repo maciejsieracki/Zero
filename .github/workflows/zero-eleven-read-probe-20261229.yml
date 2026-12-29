@@ -1,0 +1,99 @@
+name: ZERO ElevenLabs read-only encrypted probe
+on:
+  push:
+    branches: [zero-eleven-read-probe-20261229-2045-81a35251]
+    paths: [.github/workflows/zero-eleven-read-probe-20261229.yml]
+permissions: {}
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Read subscription and voices, encrypt results
+        env:
+          ELEVEN: ${{ secrets.ELEVEN }}
+        shell: bash
+        run: |
+          set +x
+          umask 077
+          cat > "${RUNNER_TEMP}/probe-cert.pem" <<'CERT'
+          -----BEGIN CERTIFICATE-----
+          MIIEQzCCAqugAwIBAgIUE1CVKvZjb3V3pYIBFvlVW8wcvBUwDQYJKoZIhvcNAQEL
+          BQAwMTEvMC0GA1UEAwwmWkVSTyBwcm9iZSBlcGhlbWVyYWwgb3V0cHV0IGVuY3J5
+          cHRpb24wHhcNMjYxMjI5MjA0NTUwWhcNMjcwMTAxMjA0NTUwWjAxMS8wLQYDVQQD
+          DCZaRVJPIHByb2JlIGVwaGVtZXJhbCBvdXRwdXQgZW5jcnlwdGlvbjCCAaIwDQYJ
+          KoZIhvcNAQEBBQADggGPADCCAYoCggGBALRN/Tu/Hqq3qOPL2tzQkdI1LSVYgtvK
+          WYMlS875rcJykf7QRgUM99jCn6hB01a4hO2Gwq+7n6TwmIWd8uMoOcT50W3I4PyI
+          VkwAta03EIsh3l1vnhHun3A1UJxh8wdcFRsOgOXhk5YEQQKPhmCqdbz1UYA71ony
+          ePbJv5hglBnUtmudAdgGyqN+kI+MV5HLs0XCVqCFDYdMoWNowFudQ4QfFILz46Ks
+          ZDOZ6VsaNTRrr3nKUL50w/6jRcJYUjuJb+pp9OrlHWu7geDmzOAxxI6BjhaWpyhX
+          07TEHb1vnsPMRRtfgzOi0VG77Pkn+AZqjzpT9z7h8DRH0knEX3HCRE+GawvC5JDo
+          6Nrc55JnaNQSEVyBg7ihGvq3dGmmEsv4ZFce1MB4X2k3rDYV8GV/Cp55LfuVPf2R
+          bjAEB5BS5j0QctTTy8k5hH2Sg0kUDhMvqTZceDYJtj+EHrIQXZDsdaooouExcFW9
+          JwrZQPGRIJBzAFGRq6EfCQRKZptW8Lb0RwIDAQABo1MwUTAdBgNVHQ4EFgQUCwNs
+          vGmCYDfpHlr1LC1dXkugzGkwHwYDVR0jBBgwFoAUCwNsvGmCYDfpHlr1LC1dXkug
+          zGkwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAYEAFv8p0LuD1SnY
+          nF5DONGBVbKB6eCxBAYzFonvGG0np78+vR2ZAMnQl9wTkU9SC6FL+hBjSuKVqiUH
+          HfA0HXnIPyHEjZnbLU9i8mzpKQ3LLZEGlGJrr9F43ZUofRihzoVlmvALacCwM/0m
+          TawjJCQh2iP9I/ugbfcumYyWc/ReS4F/Rwl9GE/kCL0JfXyjFcndX/Hm95YdOOO9
+          PseyEDCN3+BLtnSiTXng4L8mj8NNKpF4UcbIX8ibVquBYrfCtyvHboFCOreVKyUZ
+          4Km7PjzX87qkEoOw8czYrB9uNBw14syoyUGs6NeK+BXrdimFRSm7EWEYSO+KR2r3
+          BJVdwMGyM3lW02+j0VenHwm9CbK+pErAYzzpgs9exqMZMsIhmRRxEjA/jpGBuDkH
+          AYUTRg3+DM+cPM+c+N+yuRxRe0tyIVeZIMXjtGKa5tlaTNmUfxNb68FzlXlGZA/j
+          McIqUsM05/1jgHG9clzqDcM2zuu98b1byJVmmAPUSFVvtQD+0U4D
+          -----END CERTIFICATE-----
+          CERT
+          python3 -I - <<'PYTHON'
+          import datetime,http.client,json,os,subprocess
+          from pathlib import Path
+          key=os.environ.get("ELEVEN","").strip()
+          if not key:
+              raise SystemExit("Secret unavailable")
+          def get(path):
+              c=http.client.HTTPSConnection("api.elevenlabs.io",timeout=20)
+              try:
+                  c.request("GET",path,headers={"xi-api-key":key,"Accept":"application/json"})
+                  r=c.getresponse()
+                  if r.status != 200: return {"http":r.status},None
+                  raw=r.read(8*1024*1024+1)
+                  if len(raw)>8*1024*1024: return {"http":r.status,"status":"size_limit"},None
+                  return {"http":r.status},json.loads(raw)
+              except Exception:
+                  return {"status":"transport_or_parse_error"},None
+              finally:
+                  c.close()
+          # Two fixed read-only requests, no retries, no TTS, no redirect, no key output.
+          sub_status,sub=get("/v1/user/subscription")
+          voice_status,voices=get("/v2/voices?page_size=100")
+          result={"observed_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                  "subscription_status":sub_status,"voices_status":voice_status}
+          if isinstance(sub,dict):
+              allow=["tier","character_count","character_limit","next_character_count_reset_unix","status","can_extend_character_limit","max_credit_limit_extension"]
+              result["subscription"]={k:sub[k] for k in allow if k in sub}
+              n=sub.get("character_count"); cap=sub.get("character_limit")
+              if type(n) is int and type(cap) is int:
+                  result["subscription"]["remaining_included_credits"]=max(0,cap-n)
+          if isinstance(voices,dict) and isinstance(voices.get("voices"),list):
+              keep=("voice_id","name","category","labels","description")
+              result["voices"]=[{k:v[k] for k in keep if k in v} for v in voices["voices"] if isinstance(v,dict)]
+              result["voices_has_more"]=bool(voices.get("has_more"))
+              result["voice_page_count"]=len(result["voices"])
+          target=Path(os.environ["RUNNER_TEMP"])/"zero-eleven-read.cms"
+          cert=Path(os.environ["RUNNER_TEMP"])/"probe-cert.pem"
+          # Send JSON over stdin; do not write plaintext, expose account fields or echo stdout/stderr.
+          cmd=["openssl","cms","-encrypt","-binary","-aes-256-gcm","-outform","DER","-out",str(target),
+               "-recip",str(cert),"-keyopt","rsa_padding_mode:oaep","-keyopt","rsa_oaep_md:sha256"]
+          try:
+              p=subprocess.run(cmd,input=json.dumps(result,ensure_ascii=False).encode(),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=20,check=False)
+              if p.returncode!=0 or not target.is_file(): raise RuntimeError()
+          except Exception:
+              raise SystemExit("Encryption failed")
+          print("Encrypted read-only report ready")
+          PYTHON
+      - name: Upload ciphertext only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: zero-eleven-read-ciphertext
+          path: ${{ runner.temp }}/zero-eleven-read.cms
+          if-no-files-found: error
+          retention-days: 1
