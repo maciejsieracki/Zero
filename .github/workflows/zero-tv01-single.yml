@@ -1,0 +1,40 @@
+name: ZERO TV01 TV01-B Warszawa test1
+on:
+  push:
+    branches: [film/zero-tv01-TV01-B-test1]
+    paths: [.github/workflows/zero-tv01-single.yml]
+permissions:
+  contents: read
+jobs:
+  clip:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 42
+    steps:
+      - name: Fetch pinned inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for name in START.png END.png PREZENTERKA_35_40_glowny.jpg M08-N.jpg M08-W.jpg M08-E.jpg audio.wav plan.json single.py; do
+            curl -fsS -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/tv01/TV01-B/$name?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > "$name"
+          done
+          echo 'ff6be666ed0c43a422fc739e1e6702d499ccc01c0955f751622da0edd6d097d9  START.png' | sha256sum -c
+          echo 'a94716fb4d4dc744d063f9a877ecbc7572d05cea8108cf5d6386fbe09798e2f5  END.png' | sha256sum -c
+          echo 'd90b42b1fadbc3b391551d113134f6ab0c3c25d56349f91cc1a941520c555150  PREZENTERKA_35_40_glowny.jpg' | sha256sum -c
+          echo '2d9fdaf16df9a90a6ab7f91c46e8bf2d80ac1c6f8b9099154296272bdac51868  M08-N.jpg' | sha256sum -c
+          echo '150fd7c28fb1e299dfe7f2e54b1bb59325a656aea42c270609daa4bf521adb22  M08-W.jpg' | sha256sum -c
+          echo '7f669c4715e3f749fb2e740f77b4eb2bde96c4613b6f0c2d5501f70bede99696  M08-E.jpg' | sha256sum -c
+          echo '7436a5d67a6a4fd89e5aa2f25212a0c2ce7143aa2d9481831289d3f4aa25a552  audio.wav' | sha256sum -c
+          echo 'e6037faf1711bb27cab26e4167381cf01d01d1fa7730be1ec37b9760a307ba6f  plan.json' | sha256sum -c
+          echo '32fcfe0f4c56c5f068274d397f08f76711a8642b7097e4c83b3ad2d3769abea1  single.py' | sha256sum -c
+      - name: Generate one clip
+        env:
+          BYTEPLUS: ${{ secrets.BYTEPLUS }}
+        run: python3 single.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TV01-B-test1
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
