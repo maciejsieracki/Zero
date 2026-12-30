@@ -1,0 +1,51 @@
+{
+  "id": "TV01-A",
+  "duration": 4,
+  "resolution": "480p",
+  "estimateUSD": 0.27181,
+  "maxUSD": 0.32,
+  "one_attempt": true,
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "frames": [
+    {
+      "role": "reference_image",
+      "file": "START.png",
+      "sha256": "ff6be666ed0c43a422fc739e1e6702d499ccc01c0955f751622da0edd6d097d9"
+    },
+    {
+      "role": "reference_image",
+      "file": "END.png",
+      "sha256": "a94716fb4d4dc744d063f9a877ecbc7572d05cea8108cf5d6386fbe09798e2f5"
+    },
+    {
+      "role": "reference_image",
+      "file": "PREZENTERKA_35_40_glowny.jpg",
+      "sha256": "d90b42b1fadbc3b391551d113134f6ab0c3c25d56349f91cc1a941520c555150"
+    },
+    {
+      "role": "reference_image",
+      "file": "M08-N.jpg",
+      "sha256": "2d9fdaf16df9a90a6ab7f91c46e8bf2d80ac1c6f8b9099154296272bdac51868"
+    },
+    {
+      "role": "reference_image",
+      "file": "M08-W.jpg",
+      "sha256": "150fd7c28fb1e299dfe7f2e54b1bb59325a656aea42c270609daa4bf521adb22"
+    },
+    {
+      "role": "reference_image",
+      "file": "M08-E.jpg",
+      "sha256": "7f669c4715e3f749fb2e740f77b4eb2bde96c4613b6f0c2d5501f70bede99696"
+    }
+  ],
+  "audio": {
+    "role": "reference_audio",
+    "file": "audio.wav",
+    "sha256": "8cecc751ced87cef765a16c743587dbaf0b960b937261890da100639d28e1ea8"
+  },
+  "generate_audio": true,
+  "ratio": "16:9",
+  "omni_reference_task_type": "reference",
+  "watermark": false,
+  "prompt": "Polish TV news studio, cinematic hand-painted realistic anime exactly like @Image 1 wide and @Image 2 frontal. @Image 3 is the same seated chestnut-haired presenter, dark burgundy blouse, lavalier mic, dark chair, two papers on white desk. @Image 4 front, @Image 5 west, @Image 6 east are set references only. Keep blue triangular backdrop, navy fascia, three softboxes, monitor orientation and stable props. Only two women. Dark bob woman behind tripod camera on viewer left, teal blouse, two EMPTY workstations to right. Never swap positions. Natural fluid 24 fps motion, quiet breathing, occasional blinks. No nodding, no lip or face warping, no extra people, text, logo, graphics, fades, music or additional speech.\nOne locked-off wide shot beginning exactly @Image 1 throughout all four seconds. @Audio 1 room tone only. Both silent with mouths closed. Operator checks viewfinder, right hand remains on handle. Free hand gives one subtle readiness cue at 1.65-2.25s then settles. Presenter stays facing main camera, hands on papers. No camera movement or cuts. Last 1.2s quiet editing handle."
+}
