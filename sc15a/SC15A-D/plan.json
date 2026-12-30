@@ -1,0 +1,66 @@
+{
+  "id": "SC15A-D",
+  "duration": 22,
+  "resolution": "480p",
+  "estimateUSD": 1.4823572,
+  "maxUSD": 1.76,
+  "one_attempt": true,
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "frames": [
+    {
+      "role": "reference_image",
+      "file": "START.png",
+      "sha256": "2442ed2b8d8075bf3dfaa71ac53b095c7cc9c99d94d724d372ef09f22f4da94c"
+    },
+    {
+      "role": "reference_image",
+      "file": "MARTA.jpg",
+      "sha256": "c820f236b4fd4ace248511f192c3a084268e7c8a45a11768ba7a875926358664"
+    },
+    {
+      "role": "reference_image",
+      "file": "BEATA.jpg",
+      "sha256": "59e5b47520fe0cba1843ec419e91f8a4197974dc5a313467e4f67c9b2d7723de"
+    },
+    {
+      "role": "reference_image",
+      "file": "ELA.jpg",
+      "sha256": "dc87dcbf73149d5682123b36f3075cd48367a71a0806b68a81ed67e922bb4e8f"
+    },
+    {
+      "role": "reference_image",
+      "file": "AGNIESZKA.jpg",
+      "sha256": "437c06f6dff078efa91d6909db788ee02a698a5c23be0d9de75a19adf3556907"
+    },
+    {
+      "role": "reference_image",
+      "file": "W1.png",
+      "sha256": "eef545749f440511fb0ea405cc981fc16583cee3e35b0b558db8f123c40d4757"
+    },
+    {
+      "role": "reference_image",
+      "file": "W2.png",
+      "sha256": "79a63639902285db7280a675caeae600a72d940cdcd37184e40f298c2ff5c1e4"
+    },
+    {
+      "role": "reference_image",
+      "file": "W3.png",
+      "sha256": "5fab9cadb42e1d16f8f538937e724cf36201a6b96edf9091b7251166cdd9ce98"
+    },
+    {
+      "role": "reference_image",
+      "file": "W4.png",
+      "sha256": "cf56fbafb22fa12f7b7aa1755e921653aa8a99f40d35bd866e3d01bde484219f"
+    }
+  ],
+  "audio": {
+    "role": "reference_audio",
+    "file": "audio.wav",
+    "sha256": "32dfc1c85279c70848adae7775079968122748c4c63a11215ba9700c1fcfb093"
+  },
+  "generate_audio": true,
+  "ratio": "16:9",
+  "omni_reference_task_type": "reference",
+  "watermark": false,
+  "prompt": "ZERO Polish animated drama. Naturalistic hand painted anime. Preserve reference faces, hair, clothes, perspective and daylight. Each sheet shows ONE person only. Never show sheets or split screen. PSE power dispatch room. Marta always wears a slim headset on her LEFT ear, boom mic by left cheek. Never touch or remove it. Four continuous rows of five stations plus three on side, Poland map ahead. Two screens per station facing operator, keyboard near edge, fixed phone base, no laptops. Keep furniture, screens, background, ear and facial anatomy stable. Fluid 24 fps, continuous physical movement, distinct blinks and breathing. Clean cuts only as directed. No captions, text overlays, logos, nods, frozen people, object jumps or shape changes. Generate ONLY instrumental score and natural diegetic sound effects. Very quiet, sparse felt piano over a soft low D minor string pad, 60 bpm, no percussion, no big accents, consistent sound across cuts, under dialogue level. Soft office ventilation and precise desk, chair and phone sounds as depicted. NO human voices whatsoever. No words, speech, singing, breaths, chatter, radio or caller sounds. Polish @Audio 1 and text are silent lip timing guides ONLY. Never reproduce their voices in output. Match silent lip sync exactly. Only the named visible speaker moves lips during her words. Others listen with closed lips. Never show phone callers.\n@Image 1 cast and room only, do NOT recreate wide shot. @Image 2 Marta brunette in dark hoodie, @Image 3 Beata blonde short bob and blazer, @Image 4 Ela black bob, @Image 5 Agnieszka ponytail, @Image 6 front, @Image 7 window side, @Image 8 rear, @Image 9 opposite side. Walls are background geometry only. Cast and staffing take precedence.\nMarta sits in back row center facing desk, Beata stands beside her on her right (viewer LEFT from front). Keep their eyeline and axis. Desk phone on Marta's right at boundary of R4 seats 3 and 4, smartphone untouched screen up to left. Black corded receiver ALWAYS in right hand at right ear when in use, mouth visible, cord leads to stationary base. 0–5.58 medium two-shot. Receiver on base. Marta tells Beata her plan. 5.58–8.79 insert: right index selects contact at 6.7 on desk phone, wraps right hand around receiver at 7.5, lifts smoothly. 8.79–11 CUTAWAY to Tomek's empty chair R3 center with paired monitors, no people visible, ringback. 11–17 cut back to Marta, receiver already at right ear, murmurs to herself, waits, no answer, lowers receiver 15.50–16.708, releases only after cradle contact. 17–22 medium two-shot, Marta turns to Beata to report, no new call.\n0.300–5.500s Marta Kowalska „Zadzwonię do Marcina na komórkę. Może da radę przyjść na zmianę.”\n11.800–14.660s Marta Kowalska „Odbierz, Marcin… Proszę…”\n19.000–20.045s Marta Kowalska „Nie odbiera.”"
+}
