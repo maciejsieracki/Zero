@@ -1,0 +1,123 @@
+name: ZERO TV02 Paris PL pickup metadata read only
+on:
+  push:
+    branches: [zero-tv02-pickup-20261230-cfea4602]
+    paths: [.github/workflows/zero-tv02-pickup-cfea4602.yml]
+permissions: {}
+jobs:
+  record:
+    if: github.run_attempt == 1 && github.event.created == false && github.repository == 'maciejsieracki/Zero' && github.event.before == '14415e503284c0e41358da3d4a3c9bd2ee12f96e'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Preflight read only
+        env:
+          ELEVEN: ${{ secrets.ELEVEN }}
+        shell: bash
+        run: |
+          set +x
+          umask 077
+          cat > "${RUNNER_TEMP}/tts-cert.pem" <<'CERT'
+          -----BEGIN CERTIFICATE-----
+          MIIEBzCCAm+gAwIBAgIUEojnbenLZNBLFeaFL5dns0RCT+wwDQYJKoZIhvcNAQEL
+          BQAwEzERMA8GA1UEAwwIdHYwMmRpYWcwHhcNMjYxMjMwMTAwODEyWhcNMjcwMTAx
+          MTAwODEyWjATMREwDwYDVQQDDAh0djAyZGlhZzCCAaIwDQYJKoZIhvcNAQEBBQAD
+          ggGPADCCAYoCggGBALXzzf2bayxrngBciUSWq92gND51iGH+RLqPlKx+h2pY2dAV
+          CA2DMn/ypYE4cSYdJFOhTMbD9uBEsyYBd7SOfT+9lMUfhAo58DMP1eHOIuLpywR6
+          WOXzP2Rsa82fXDJwArUw/BX4Yoa/R5UmRiTSO/73CbbQ+5hEnUzTGUtuienNJFES
+          tcOMBO/HQfhwHQEzximxK+uZcOxq7w/kOYjFeI8exzR1gV7seJapOTmIuaLZQy+o
+          jNQEWmcyhFpLALmW7haGiVmol2zZsRF3UEZwb9o9epX63/BjUu4STxlG+n105y8C
+          Ct0DBRKi+P0AScf9VV3ei3JyI8yHgPdRC28qTpUxskhAmyC/+VP8AGU5kT44pJ/8
+          MA65QAoLLA7WFYUTQ137LpZW5AGUDAFz2d63BaRmJdK0pAQN97BSu7Q1/eaf8Flb
+          cFxw5TTjNScWVYAnVU8Ct72dHJkBji/Ky7TM36MoBQqdlzEVtaSP+qCWitlyCvrt
+          ceKDfxoZzE2qxHp3EwIDAQABo1MwUTAdBgNVHQ4EFgQULWrPSrn9MNaOS0zx7SqL
+          zs5WjNUwHwYDVR0jBBgwFoAULWrPSrn9MNaOS0zx7SqLzs5WjNUwDwYDVR0TAQH/
+          BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAYEATcL8VgkSX4/wBZGdtWLGSnoqnoZH
+          ic0bqqJHmIXNLt2qsrB38QwvC62zFbe4RSeL1UF+sgiHLJgeRZdU14laN8maELrM
+          POKaRzQgLX4kEFe/4UFCwgJf3jArkIFYtu1v7ZFHS+7lP9oUCRfu+qUoWfK6+txw
+          1zMqE9f20L5j0KPl848zCsdNcsWwLCmyS2xKcgqucs0LMh8TOzHYccgbb2zzgaRi
+          GcMGezogqf9IjJ/yWPtb/hMhEhMU4swdcaJykPPt4/7oqN3VTGtfO2/cXon+P8LQ
+          G6uRHc0tQWaAkFVaO8BNjJ8VZaC6klYvUPfxPrgYSqkicfPR0wWjIlJxPqrpx4+U
+          U1WSRqTCZ9NFkaW1VX99XowCT3UlIa9zbF/9W55/jc4ojAB0vzb4Lpx+OdZUkEQJ
+          NtAXmzuLOyBBt/xr1VArLcflxglXCQKBymjQS5s1RDoMzuTzdiobgvLDfDKR9JVo
+          QedZ/YM5XiGAo7ZzSYCN69sEXfjO5EJjEanV
+          -----END CERTIFICATE-----
+          CERT
+          python3 -I - <<'PYTHON'
+          import datetime,hashlib,http.client,io,json,os,re,subprocess,urllib.parse,zipfile
+          from pathlib import Path
+          PLAN=json.loads('"830acb744626d5e2ef118054ce4a4c330a3dfd55fc2baa103ceafa3f267df09d"')
+          voices={'anchor': 'f5b329fb06fca9f98a0b449c48e3e289f7a7ccbadc60f4b76bbc4cd2898447cf', 'reporter': 'a379c4a959d1711283dada18e1673dfae4ba7d07d154824ef06bb49bed0532c7'}
+          LIMIT=279
+          key=os.environ.get("ELEVEN","").strip()
+          now=lambda:datetime.datetime.now(datetime.timezone.utc).isoformat()
+          report={"schema":"ZERO-TV02-PICKUP","started_utc":now(),"status":"BLOCK_PREFLIGHT","calls":[],"plan_sha256":"830acb744626d5e2ef118054ce4a4c330a3dfd55fc2baa103ceafa3f267df09d"}
+          files={}
+          def request(method,path,body=None):
+              c=http.client.HTTPSConnection("api.elevenlabs.io",timeout=20)
+              try:
+                  headers={"xi-api-key":key,"Accept":"application/json"}
+                  if body is not None: headers["Content-Type"]="application/json"
+                  c.request("GET",path,headers=headers)
+                  r=c.getresponse()
+                  raw=r.read(8*1024*1024+1)
+                  return {"http":r.status,"content_type":r.getheader("Content-Type",""),"character_cost":r.getheader("character-cost"),"request_id":r.getheader("request-id")},raw if len(raw)<=8*1024*1024 else None
+              except Exception:
+                  return {"status":"UNKNOWN_TRANSPORT_OR_RESPONSE"},None
+              finally:
+                  c.close()
+          def get(path):
+              meta,raw=request("GET",path)
+              if meta.get("http")!=200 or raw is None: return meta,None
+              try: return meta,json.loads(raw)
+              except Exception: return {"status":"UNKNOWN_PARSE"},None
+          def sub_summary(obj):
+              if not isinstance(obj,dict): return None
+              fields=("tier","status","character_count","character_limit","can_extend_character_limit","max_credit_limit_extension")
+              return {k:obj.get(k) for k in fields}
+          def remaining(obj):
+              if not isinstance(obj,dict):return -1
+              n=obj.get("character_count"); cap=obj.get("character_limit")
+              return cap-n if type(n) is int and type(cap) is int else -1
+          def no_overage(obj):
+              return isinstance(obj,dict) and obj.get("status")=="active" and obj.get("can_extend_character_limit") is False and type(obj.get("max_credit_limit_extension")) is int and obj["max_credit_limit_extension"]==0
+          def main():
+              meta,sub=get("/v1/user/subscription")
+              report["sub_before"]=sub_summary(sub)
+              h=lambda s:hashlib.sha256(str(s).encode()).hexdigest()
+              hm,hist=get("/v1/history?page_size=100&source=TTS&date_after_unix=1798585158&date_before_unix=1798585302")
+              report["http"]=hm.get("http")
+              if not isinstance(hist,dict) or not isinstance(hist.get("history"),list):
+                  report["reason"]="no_history";return
+              result=[]
+              for v in hist["history"]:
+                  if not 1798585158<=v.get("date_unix",0)<=1798585302:continue
+                  a,b=v.get("character_count_change_from"),v.get("character_count_change_to")
+                  if type(a)!=int or type(b)!=int or (b-a) not in [19,59,109,15]:continue
+                  result.append(dict(r=h(v.get("request_id")),voice=h(v.get("voice_id")),t=h(v.get("text")),before=a,after=b,seconds=v.get("date_unix")))
+              report["rows"]=result;report["status"]="GET"
+          try:main()
+          except Exception:
+              report["status"]="PARTIAL_OR_UNKNOWN";report["reason"]="unexpected_exception_stop"
+          report["finished_utc"]=now()
+          # Build plaintext zip only inside memory, encrypt AES-256-GCM + RSA-OAEP.
+          buf=io.BytesIO()
+          with zipfile.ZipFile(buf,"w",compression=zipfile.ZIP_DEFLATED) as z:
+              z.writestr("PRIVATE-result.json",json.dumps(report,ensure_ascii=False,indent=2))
+              for n,b in files.items():z.writestr(n,b)
+          target=Path(os.environ["RUNNER_TEMP"])/"zero-tv02-pickup.cms"
+          cert=Path(os.environ["RUNNER_TEMP"])/"tts-cert.pem"
+          cmd=["openssl","cms","-encrypt","-binary","-aes-256-gcm","-outform","DER","-out",str(target),"-recip",str(cert),"-keyopt","rsa_padding_mode:oaep","-keyopt","rsa_oaep_md:sha256"]
+          try:
+              p=subprocess.run(cmd,input=buf.getvalue(),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=25,check=False)
+              if p.returncode!=0 or not target.is_file():raise RuntimeError()
+          except Exception:raise SystemExit("Encrypted output unavailable; do not retry")
+          print("Encrypted result ready; check private result status, do not rerun")
+          PYTHON
+      - name: Ciphertext only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: zero-tv02-pickup-ciphertext
+          path: ${{ runner.temp }}/zero-tv02-pickup.cms
+          if-no-files-found: error
+          retention-days: 1
