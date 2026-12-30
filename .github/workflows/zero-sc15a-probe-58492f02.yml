@@ -1,0 +1,120 @@
+name: ZERO SC15A PL metadata read only
+on:
+  push:
+    branches: [zero-sc15a-probe-20261230-58492f02]
+    paths: [.github/workflows/zero-sc15a-probe-58492f02.yml]
+permissions: {}
+jobs:
+  record:
+    if: github.run_attempt == 1 && github.event.created == false && github.repository == 'maciejsieracki/Zero' && github.event.before == '497bf5bc5ac00cae5ffa85f8f17cc36f0f9d669e'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Preflight read only
+        env:
+          ELEVEN: ${{ secrets.ELEVEN }}
+        shell: bash
+        run: |
+          set +x
+          umask 077
+          cat > "${RUNNER_TEMP}/tts-cert.pem" <<'CERT'
+          -----BEGIN CERTIFICATE-----
+          MIIECTCCAnGgAwIBAgIUHUu9q65PIpFwSUfRZ/b/uKp/740wDQYJKoZIhvcNAQEL
+          BQAwFDESMBAGA1UEAwwJc2MxNWFkaWFnMB4XDTI2MTIzMDEwMzgwOFoXDTI3MDEw
+          MTEwMzgwOFowFDESMBAGA1UEAwwJc2MxNWFkaWFnMIIBojANBgkqhkiG9w0BAQEF
+          AAOCAY8AMIIBigKCAYEAjPBG1Znw0EqjAn8k3dozu8EE6kEQPrnfE7/BSn5vHCyO
+          UFh/93RwbGMC2YAU7fwqVCqrFrN8o1bGuIZLgJjOZMRjLpaxbmmyBEMGjjVQUK8R
+          cWkW+OjxLWI2m3BXAZU3cTO9I2FtF1O471q5dlhMs0SnOrZrg4xTaOH0RzYhhGCv
+          KXaeDeQU1Qby53yeHGxvgZssNZ5ulYLuILIuBNJHWRinViOb7/EriJaaQfe+GGad
+          3+LtjkbdjfW5jZASgQRWiHTkaFiRRmcDKD5Re1pTc4mEZFOBByCKCFUrKYTyoYo2
+          O07aR9Bn6pjH8VU/Wcidy7WC+c6PxIwxFB6N3LwmQO9QzHQxMfITyLXGi0bcgSwU
+          ZeS//8nWw2ZueyRAxm4UgNswPVvrr+76/r3waeZbDHc3paLkDIMElVjTEIwUfSBJ
+          F6MgPKVTJjVK+C0V6ImpSLb1AjhPMezVuSwv+F7JfaKrfkFOaLGkfgKdvXdVeerP
+          A0YYPjE90gAE49Wt1SLRAgMBAAGjUzBRMB0GA1UdDgQWBBQW+0fwMbXVpmirW6q9
+          RgOeChj1KTAfBgNVHSMEGDAWgBQW+0fwMbXVpmirW6q9RgOeChj1KTAPBgNVHRMB
+          Af8EBTADAQH/MA0GCSqGSIb3DQEBCwUAA4IBgQAxdU5bpslZi/I5SpQe/CUURER6
+          1pL63H9uQUn98OjhaPotedjD2jUePUmZA+iv1uM1fKpf2zGd3HcrooFnI96Usgz8
+          rL75yVpi3bYghQ7+GQZKBe6JsVZtdlGmE4+SaL2sifDFvMx3b/WenguQr9UbRuEf
+          syYBH+WlSQPI4zrhYx8jJlG0kER8bnF5uEtWfHflfuxR03EXK5a6Q6xt6GAliN7s
+          uHXwEoWIjkDzJM5SvnL9s+/u0hVjx9aYta754q3S0LiPeFRO0nTzqfEMQxziGg49
+          wOMssUpErQMJDAB304Nt5H9N46z5OhWyq4jXOh9/4vjpwRYzyRZDdXZPeBMH/fmO
+          xtEevA5hYdIAvaT32Ridp/LnbvYS+DuNGUlId9i8S82s7FC7bcjX0Lh27d0kuiL6
+          AWUsOV2rGdf0rkTtt1UNHj/16nGah7j+trx4jEOSngzfPmJhFHHm6RHvJfQHDaF5
+          nFot8fCHgzG+G9m4uhEpeLRbgJqpMfpK7rZ2HCE=
+          -----END CERTIFICATE-----
+          CERT
+          python3 -I - <<'PYTHON'
+          import datetime,hashlib,http.client,io,json,os,re,subprocess,urllib.parse,zipfile
+          from pathlib import Path
+          LIMIT=279
+          key=os.environ.get("ELEVEN","").strip()
+          now=lambda:datetime.datetime.now(datetime.timezone.utc).isoformat()
+          report={"schema":"ZERO-SC15A","started_utc":now(),"status":"BLOCK_PREFLIGHT","calls":[],"plan_sha256":"830acb744626d5e2ef118054ce4a4c330a3dfd55fc2baa103ceafa3f267df09d"}
+          files={}
+          def request(method,path,body=None):
+              c=http.client.HTTPSConnection("api.elevenlabs.io",timeout=20)
+              try:
+                  headers={"xi-api-key":key,"Accept":"application/json"}
+                  if body is not None: headers["Content-Type"]="application/json"
+                  c.request("GET",path,headers=headers)
+                  r=c.getresponse()
+                  raw=r.read(8*1024*1024+1)
+                  return {"http":r.status,"content_type":r.getheader("Content-Type",""),"character_cost":r.getheader("character-cost"),"request_id":r.getheader("request-id")},raw if len(raw)<=8*1024*1024 else None
+              except Exception:
+                  return {"status":"UNKNOWN_TRANSPORT_OR_RESPONSE"},None
+              finally:
+                  c.close()
+          def get(path):
+              meta,raw=request("GET",path)
+              if meta.get("http")!=200 or raw is None: return meta,None
+              try: return meta,json.loads(raw)
+              except Exception: return {"status":"UNKNOWN_PARSE"},None
+          def sub_summary(obj):
+              if not isinstance(obj,dict): return None
+              fields=("tier","status","character_count","character_limit","can_extend_character_limit","max_credit_limit_extension")
+              return {k:obj.get(k) for k in fields}
+          def remaining(obj):
+              if not isinstance(obj,dict):return -1
+              n=obj.get("character_count"); cap=obj.get("character_limit")
+              return cap-n if type(n) is int and type(cap) is int else -1
+          def no_overage(obj):
+              return isinstance(obj,dict) and obj.get("status")=="active" and obj.get("can_extend_character_limit") is False and type(obj.get("max_credit_limit_extension")) is int and obj["max_credit_limit_extension"]==0
+          def main():
+              meta,sub=get("/v1/user/subscription")
+              report["sub_before"]=sub_summary(sub)
+              h=lambda s:hashlib.sha256(str(s).encode()).hexdigest()
+              hm,hist=get("/v1/history?page_size=100&source=TTS&date_after_unix=1798625369&date_before_unix=1798625489")
+              if isinstance(hist,dict):
+                  report["ledger"]=[[v.get("character_count_change_from"),v.get("character_count_change_to")] for v in hist.get("history",[]) if h(v.get("request_id"))=="0f32ab16886df85fc391987e507e0fadfed44172d3fbd89cf5d0a5792eeb82de"]
+              vm,vs=get("/v2/voices?page_size=100&include_custom_rates=false")
+              report["candidates"]=[]
+              for v in vs.get("voices",[]):
+                  labels=v.get("labels") or {}
+                  if labels.get("gender")=="female" or v["voice_id"] in ["ldzFbnOs5w23MLcNBXQx","ITNQJp1lNjWbRXyrydj4"]:
+                      report["candidates"].append({k:v.get(k) for k in ("name","voice_id","labels","category")})
+              report["status"]="GET"
+          try:main()
+          except Exception:
+              report["status"]="PARTIAL_OR_UNKNOWN";report["reason"]="unexpected_exception_stop"
+          report["finished_utc"]=now()
+          # Build plaintext zip only inside memory, encrypt AES-256-GCM + RSA-OAEP.
+          buf=io.BytesIO()
+          with zipfile.ZipFile(buf,"w",compression=zipfile.ZIP_DEFLATED) as z:
+              z.writestr("PRIVATE-result.json",json.dumps(report,ensure_ascii=False,indent=2))
+              for n,b in files.items():z.writestr(n,b)
+          target=Path(os.environ["RUNNER_TEMP"])/"zero-tv02-pickup.cms"
+          cert=Path(os.environ["RUNNER_TEMP"])/"tts-cert.pem"
+          cmd=["openssl","cms","-encrypt","-binary","-aes-256-gcm","-outform","DER","-out",str(target),"-recip",str(cert),"-keyopt","rsa_padding_mode:oaep","-keyopt","rsa_oaep_md:sha256"]
+          try:
+              p=subprocess.run(cmd,input=buf.getvalue(),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=25,check=False)
+              if p.returncode!=0 or not target.is_file():raise RuntimeError()
+          except Exception:raise SystemExit("Encrypted output unavailable; do not retry")
+          print("Encrypted result ready; check private result status, do not rerun")
+          PYTHON
+      - name: Ciphertext only
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: zero-tv02-pickup-ciphertext
+          path: ${{ runner.temp }}/zero-tv02-pickup.cms
+          if-no-files-found: error
+          retention-days: 1
