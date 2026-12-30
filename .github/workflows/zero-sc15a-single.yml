@@ -1,0 +1,43 @@
+name: ZERO SC15A SC15A-B PSE test1
+on:
+  push:
+    branches: [film/zero-sc15a-SC15A-B-test1]
+    paths: [.github/workflows/zero-sc15a-single.yml]
+permissions:
+  contents: read
+jobs:
+  clip:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 42
+    steps:
+      - name: Fetch pinned inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for name in START.png MARTA.jpg BEATA.jpg ELA.jpg AGNIESZKA.jpg W1.png W2.png W3.png W4.png audio.wav plan.json single.py; do
+            curl -fsS -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/sc15a/SC15A-B/$name?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > "$name"
+          done
+          echo '2442ed2b8d8075bf3dfaa71ac53b095c7cc9c99d94d724d372ef09f22f4da94c  START.png' | sha256sum -c
+          echo 'c820f236b4fd4ace248511f192c3a084268e7c8a45a11768ba7a875926358664  MARTA.jpg' | sha256sum -c
+          echo '59e5b47520fe0cba1843ec419e91f8a4197974dc5a313467e4f67c9b2d7723de  BEATA.jpg' | sha256sum -c
+          echo 'dc87dcbf73149d5682123b36f3075cd48367a71a0806b68a81ed67e922bb4e8f  ELA.jpg' | sha256sum -c
+          echo '437c06f6dff078efa91d6909db788ee02a698a5c23be0d9de75a19adf3556907  AGNIESZKA.jpg' | sha256sum -c
+          echo 'eef545749f440511fb0ea405cc981fc16583cee3e35b0b558db8f123c40d4757  W1.png' | sha256sum -c
+          echo '79a63639902285db7280a675caeae600a72d940cdcd37184e40f298c2ff5c1e4  W2.png' | sha256sum -c
+          echo '5fab9cadb42e1d16f8f538937e724cf36201a6b96edf9091b7251166cdd9ce98  W3.png' | sha256sum -c
+          echo 'cf56fbafb22fa12f7b7aa1755e921653aa8a99f40d35bd866e3d01bde484219f  W4.png' | sha256sum -c
+          echo 'f693b50b70ae6ce45b2517bd2fd9c82a8075e939781fe5aceafd4f29d506688b  audio.wav' | sha256sum -c
+          echo 'b89309082e5fa27d408b6a1940e23203feab818f72f6486e8b8c08b22cd39b59  plan.json' | sha256sum -c
+          echo 'df3bab38c6b11b0c3b8b52e5ca0c139b3db376510c0b795ce52dba3683a8e71c  single.py' | sha256sum -c
+      - name: Generate one clip
+        env:
+          BYTEPLUS: ${{ secrets.BYTEPLUS }}
+        run: python3 single.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SC15A-B-test1
+          path: out/
+          retention-days: 1
+          if-no-files-found: error
