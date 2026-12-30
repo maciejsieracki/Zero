@@ -1,0 +1,37 @@
+name: ZERO TV02 TV02-A Paris test1
+on:
+  push:
+    branches: [film/zero-tv02-TV02-A-test1]
+    paths: [.github/workflows/zero-tv02-single.yml]
+permissions:
+  contents: read
+jobs:
+  clip:
+    if: github.repository == 'maciejsieracki/Zero' && github.event.before == '7bc0eb599d913b8e95a37260aec667c549f95b43' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 42
+    steps:
+      - name: Fetch pinned inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for name in START.png END.png Paris-1.png audio.wav plan.json single.py; do
+            curl -fsS -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/tv02/TV02-A/$name?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > "$name"
+          done
+          echo '87fecd0cbbfa9ee71b93be9de6329923ede909480feb96ee2a59d3dd02ecc9c8  START.png' | sha256sum -c
+          echo 'ccd9b1c0086931f1eb24b32ca01c09b400861b248a98a5c43cefdd314caa706e  END.png' | sha256sum -c
+          echo 'b765f85672e21355337ec553b76260d131a5d4919dc53c1567af1daa1349f9a7  Paris-1.png' | sha256sum -c
+          echo '128b5cba8fc044d2a16d7369502c31c1169aaac739c033b51b63a4a112073ea5  audio.wav' | sha256sum -c
+          echo '6a854b58f482f4f8903abe201784b914a10fa2add452be4f020b526a3bfccaa0  plan.json' | sha256sum -c
+          echo 'e518336586fbf13c1723b918cd58e9c138fcc4ea03800b457ef81e286d25a5b0  single.py' | sha256sum -c
+      - name: Generate one clip
+        env:
+          BYTEPLUS: ${{ secrets.BYTEPLUS }}
+        run: python3 single.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TV02-A-test1
+          path: out/
+          retention-days: 1
+          if-no-files-found: error

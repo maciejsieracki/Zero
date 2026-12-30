@@ -1,0 +1,36 @@
+{
+  "id": "TV02-A",
+  "duration": 21,
+  "resolution": "480p",
+  "estimateUSD": 1.4151025,
+  "maxUSD": 1.68,
+  "one_attempt": true,
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "frames": [
+    {
+      "role": "reference_image",
+      "file": "START.png",
+      "sha256": "87fecd0cbbfa9ee71b93be9de6329923ede909480feb96ee2a59d3dd02ecc9c8"
+    },
+    {
+      "role": "reference_image",
+      "file": "END.png",
+      "sha256": "ccd9b1c0086931f1eb24b32ca01c09b400861b248a98a5c43cefdd314caa706e"
+    },
+    {
+      "role": "reference_image",
+      "file": "Paris-1.png",
+      "sha256": "b765f85672e21355337ec553b76260d131a5d4919dc53c1567af1daa1349f9a7"
+    }
+  ],
+  "audio": {
+    "role": "reference_audio",
+    "file": "audio.wav",
+    "sha256": "128b5cba8fc044d2a16d7369502c31c1169aaac739c033b51b63a4a112073ea5"
+  },
+  "generate_audio": true,
+  "ratio": "16:9",
+  "omni_reference_task_type": "reference",
+  "watermark": false,
+  "prompt": "Fictional animated TV news outside Paris. Naturalistic hand painted anime as @Image 1 (START). Same Polish reporter Aneta, brown bob, green blazer, pale top, right hand holding black mic, left on hip, direct serious gaze. @Image 2 is END after sign-off only. @Image 3 is frontal train geometry ONLY. Stay on this same camera axis. Maintain same FOUR-car wreck: tilted derailed outer cabs, two central coaches lying sideways with underbodies facing us. Thin smoke drifts on right. Train stationary. Preserve exact rescue group from @Image 1 on pavement left: two female rescuers in orange and navy kneeling beside one seated woman, three seated patients further back (four seated total), one bandaged patient under gray blanket on wheeled stretcher, red and blue kits. At right exactly five closed black body bags, untouched, motionless, no emphasis. Subtle unsynchronized breathing, blinks and eye movements, rescuers gently check patient. No blood, no extra people, captions, logos, music or additional voices. Fluid 24 fps, no morphing. Only reporter speaks; sync lips naturally to Polish @Audio 1 when visible. No nodding or head turns. Hard cuts only.\n0-7.25 s locked frontal match @Image 1. Mic stays up. 0.10-7.15: Za mną widać wykolejony wagon pociągu podmiejskiego. Według wstępnych ustaleń maszynista mógł zasłabnąć przed wypadkiem.\n7.25-13.29 s editorial cut to rescuers and seated woman at left, reporter outside frame. One gloved hand supports her shoulder, colleague checks response. 13.29-21 s cut slightly wider to stretcher, group and tilted train behind them. No reporter visible. Continuous reporter voice offscreen 7.36-20.70: Ratownicy wyprowadzają pasażerów, a rannych przewożą do szpitali. Ruch na linii całkowicie wstrzymano. Dojazd karetek jest utrudniony. Akcja trwa dłużej z powodu braku ekip ratunkowych. Policja nie podała jeszcze liczby poszkodowanych."
+}
