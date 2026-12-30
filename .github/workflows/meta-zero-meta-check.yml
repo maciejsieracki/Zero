@@ -1,0 +1,24 @@
+name: ZERO Meta model metadata check
+on:
+  push:
+    branches: ['check/zero-meta-muse-names-01']
+permissions: {}
+jobs:
+  check:
+    if: github.event.created && github.run_attempt == '1' && github.repository == 'maciejsieracki/Zero'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check presence only
+        env:
+          HAS_MUSE: ${{ secrets.MUSE != '' }}
+          HAS_MUSE_API_KEY: ${{ secrets.MUSE_API_KEY != '' }}
+          HAS_MUSE_KEY: ${{ secrets.MUSE_KEY != '' }}
+          HAS_MUSE_API: ${{ secrets.MUSE_API != '' }}
+          HAS_META_MUSE_API_KEY: ${{ secrets.META_MUSE_API_KEY != '' }}
+          HAS_MUSE_TOKEN: ${{ secrets.MUSE_TOKEN != '' }}
+        shell: python
+        run: |
+          import os
+          for n in "MUSE MUSE_API_KEY MUSE_KEY MUSE_API META_MUSE_API_KEY MUSE_TOKEN".split():
+              print(n+'='+str(os.environ['HAS_'+n].lower()=='true'))
