@@ -1,0 +1,77 @@
+name: ZERO Muse 10s comparison
+on:
+  push:
+    branches: ['film/zero-muse-phone-10s-afterbilling']
+permissions: {}
+jobs:
+  render:
+    if: github.event.created && github.run_attempt == '1' && github.repository == 'maciejsieracki/Zero'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - name: Read verified inputs
+        shell: bash
+        run: |
+          curl -fsS --max-time 60 "https://raw.githubusercontent.com/maciejsieracki/Zero/60059faa7dee743c9bd80a49b299de32142be700/Muse-10s.json" -o Muse-10s.json
+      - name: One ten-second clip
+        env:
+          META_KEY: ${{ secrets.MUSE }}
+        shell: python
+        run: |
+          import os, http.client, json,base64,hashlib,time,re,wave,io,sys
+          from pathlib import Path
+          def build():
+              raw=Path("Muse-10s.json").read_bytes()
+              if hashlib.sha256(raw).hexdigest()!="3a18f979bef0f80fbd2054176c4804d41b2dbe39199df5395c75ff8a2768bb1e": sys.exit(1)
+              return json.loads(raw)
+          def request(path,body=None):
+              con=http.client.HTTPSConnection('api.meta.ai',timeout=90)
+              con.request('GET' if body is None else 'POST','/v1/'+path,body=body,headers={'Authorization':'Bearer '+os.environ['META_KEY'],'Content-Type':'application/json'})
+              r=con.getresponse()
+              print('HTTP',r.status,flush=True)
+              if r.status not in (200,201,202):
+                  err=json.loads(r.read()).get('error',{})
+                  for k in ('type','code','param'):
+                      val=str(err.get(k,''))
+                      if re.fullmatch('[a-zA-Z0-9._-]{1,60}',val):print(k,val)
+                  sys.exit(1)
+              result=r.read()
+              con.close()
+              return result if path.endswith('/content') else json.loads(result)
+          def main():
+              if not os.getenv('META_KEY') or os.getenv('GITHUB_RUN_ATTEMPT')!='1': sys.exit(1)
+              p=build()
+              if p['duration']*8>80 or 'reference_videos' in p or 'previous_video' in p: sys.exit(1)
+              jobs=request('videos?limit=1&order=desc')
+              if jobs.get('data')!=[] or jobs.get('has_more') is not False:
+                  sys.exit("Previous job not excluded, no submission.")
+              print("Empty project, previous submission rejected before video creation",flush=True)
+              print('Single submission',flush=True)
+              job=request('videos',json.dumps(p).encode())
+              if not re.fullmatch('[a-zA-Z0-9_-]+',job['id']): sys.exit(1)
+              route='videos/'+job['id']
+              Path('out').mkdir()
+              Path('out/job.json').write_text(json.dumps({'id':job['id']}))
+              for _ in range(60):
+                  if job['status']=='completed': break
+                  if job['status'] not in ('queued','in_progress'):
+                      code=str((job.get('error') or {}).get('code',''))
+                      if re.fullmatch('[a-zA-Z0-9._-]{1,60}',code):print('code',code)
+                      sys.exit(1)
+                  time.sleep(12)
+                  job=request(route)
+              else: sys.exit(1)
+              raw=request(route+'/content')
+              if b'ftyp' not in raw[:32]: sys.exit(1)
+              Path('out/Muse-10s-raw.mp4').write_bytes(raw)
+          if __name__=='__main__':
+              try: main()
+              except Exception: sys.exit('No retry. Check provider status.')
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: zero-sc15a-muse-10s
+          path: out/
+          retention-days: 1
+          if-no-files-found: warn
