@@ -1,0 +1,31 @@
+name: ZERO Meta model metadata check
+on:
+  push:
+    branches: ['check/zero-meta-muse-model-01']
+permissions: {}
+jobs:
+  check:
+    if: github.event.created && github.run_attempt == '1' && github.repository == 'maciejsieracki/Zero'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check model metadata
+        env:
+          META_API_KEY: ${{ secrets.MUSE }}
+        shell: python
+        run: |
+          import http.client, os, sys
+          token = os.environ.get('META_API_KEY', '')
+          print('present=' + str(bool(token)))
+          if not token:
+              sys.exit(1)
+          status = 0
+          try:
+              conn = http.client.HTTPSConnection('api.meta.ai', timeout=20)
+              conn.request('GET', '/v1/models/muse-video-2.0', headers={'Authorization': 'Bearer ' + token})
+              status = conn.getresponse().status
+              conn.close()
+          except Exception:
+              pass
+          print('HTTP=' + str(status))
+          sys.exit(0 if status == 200 else 1)
