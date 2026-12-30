@@ -1,0 +1,66 @@
+{
+  "id": "SC15A-A",
+  "duration": 23,
+  "resolution": "480p",
+  "estimateUSD": 1.5496097,
+  "maxUSD": 1.84,
+  "one_attempt": true,
+  "model": "dreamina-seedance-2-5-flash-261115",
+  "frames": [
+    {
+      "role": "reference_image",
+      "file": "START.png",
+      "sha256": "2442ed2b8d8075bf3dfaa71ac53b095c7cc9c99d94d724d372ef09f22f4da94c"
+    },
+    {
+      "role": "reference_image",
+      "file": "MARTA.jpg",
+      "sha256": "c820f236b4fd4ace248511f192c3a084268e7c8a45a11768ba7a875926358664"
+    },
+    {
+      "role": "reference_image",
+      "file": "BEATA.jpg",
+      "sha256": "59e5b47520fe0cba1843ec419e91f8a4197974dc5a313467e4f67c9b2d7723de"
+    },
+    {
+      "role": "reference_image",
+      "file": "ELA.jpg",
+      "sha256": "dc87dcbf73149d5682123b36f3075cd48367a71a0806b68a81ed67e922bb4e8f"
+    },
+    {
+      "role": "reference_image",
+      "file": "AGNIESZKA.jpg",
+      "sha256": "437c06f6dff078efa91d6909db788ee02a698a5c23be0d9de75a19adf3556907"
+    },
+    {
+      "role": "reference_image",
+      "file": "W1.png",
+      "sha256": "eef545749f440511fb0ea405cc981fc16583cee3e35b0b558db8f123c40d4757"
+    },
+    {
+      "role": "reference_image",
+      "file": "W2.png",
+      "sha256": "79a63639902285db7280a675caeae600a72d940cdcd37184e40f298c2ff5c1e4"
+    },
+    {
+      "role": "reference_image",
+      "file": "W3.png",
+      "sha256": "5fab9cadb42e1d16f8f538937e724cf36201a6b96edf9091b7251166cdd9ce98"
+    },
+    {
+      "role": "reference_image",
+      "file": "W4.png",
+      "sha256": "cf56fbafb22fa12f7b7aa1755e921653aa8a99f40d35bd866e3d01bde484219f"
+    }
+  ],
+  "audio": {
+    "role": "reference_audio",
+    "file": "audio.wav",
+    "sha256": "2b8337a155540c23eb8f577991b544c3293104ea1eccf9b6958cc05bd2d58137"
+  },
+  "generate_audio": true,
+  "ratio": "16:9",
+  "omni_reference_task_type": "reference",
+  "watermark": false,
+  "prompt": "ZERO Polish animated drama. Naturalistic hand painted anime. Preserve reference faces, hair, clothes, perspective and daylight. Each sheet shows ONE person only. Never show sheets or split screen. PSE power dispatch room. Marta always wears a slim headset on her LEFT ear, boom mic by left cheek. Never touch or remove it. Four continuous rows of five stations plus three on side, Poland map ahead. Two screens per station facing operator, keyboard near edge, fixed phone base, no laptops. Keep furniture, screens, background, ear and facial anatomy stable. Fluid 24 fps, continuous physical movement, distinct blinks and breathing. Clean cuts only as directed. No captions, text overlays, logos, music, extra voices, nods, frozen people, object jumps or shape changes. Match Polish @Audio 1 exactly. Only the named visible speaker moves lips during her words. Others listen with closed lips. Never show phone callers.\n@Image 1 opening composition. @Image 2 Marta brunette in dark hoodie, @Image 3 Beata blonde short bob and blazer, @Image 4 Ela black bob, @Image 5 Agnieszka ponytail, @Image 6 front, @Image 7 window side, @Image 8 rear, @Image 9 opposite side. Walls are background geometry only. Cast and staffing take precedence.\nLooking from rear count rows FROM MAP. Seven staff only. Ela and Agnieszka R2 seats 2 and 4. Three male dispatchers: R1 seat 4 dark hair teal top, R3 seat 2 auburn hair navy, side 3 sandy hair slate. Tomek's R3 center remains empty. Back R4 seats 2 Beata and 3 Marta. 0–10 match opening wide high rear view. Operators use mouse and work independently. Distant ring 3–7. Beata rises and walks behind seated Marta to her right shoulder. 10–21 cut to frontal medium two-shot, standing Beata on screen left gets Marta's attention. Marta turns from monitor, sets pen on desk 15.2–16.9. Phone rings 18–21. 21–22.375 insert: her empty right hand wraps fingers round black desk receiver right of her monitors, border of seats 3 and 4, lifts it continuously from fixed cradle. 22.375–23 cut to Marta close-up with receiver arriving at her right ear. Lips closed at end.\n11.300–15.640s Beata „Dwie osoby z kolejnej zmiany nie przyszły. Ela bierze telefony.”"
+}
